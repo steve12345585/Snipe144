@@ -1,44 +1,33 @@
-<div style="display: flex; align-items: center;">
-    <a href="https://www.win32subsystem.live/supermium/"><img src="https://github.com/win32ss/supermium/assets/68521531/f34ceb1c-15b2-4818-af1f-c0251c77af2f" width="200" alt="Supermium Browser" ></a>
-    <h1><a href="https://www.win32subsystem.live/supermium/">The Supermium Browser</a></h1>
-</div>
+# SnipeBrowser
 
-<div style="display: flex; align-items: center;">
-  <mark>Latest progwrp.dll (version 1.1.0.5024) - included in Supermium 126 R7!</mark>
-  <table>
-    <caption>
-      <h4>This Supermium component receives enhancements and improvements from time to time, primarily for operating systems prior to Windows Vista. It is compatible with an up-to-date Chromium-based web browser for Windows XP, 2003, Vista, 7, and 8.x.</h4>
-    </caption>
-    <tr>
-      <th scope="row">64-bits</th>
-      <th scope="col"><a href="https://github.com/user-attachments/files/16959052/progwrp_64.zip">progwrp_64.zip</a></th>
-    </tr>
-    <tr>
-      <th scope="row">32-bits</th>
-      <th scope="col"><a href="https://github.com/user-attachments/files/16959048/progwrp_32.zip">progwrp_32.zip</a></th>
-    </tr>
-  </table>
-</div>
+SnipeBrowser is a multi-architecture web browser built on the Supermium/Chromium
+144 LTS line, developed by Snipe Group Limited.
 
-**Official Links:**
-- [supermiu.me](https://supermiu.me)
-- [supermium.net](https://supermium.net)
-- [win32subsystem.live](https://win32subsystem.live)
+## What makes it different
 
-## The Supermium web browser also provides the following features:
-> -  Aero Glass and Aero Glass-style titlebars instead of Windows 10-style ones (#force-xp-theme in chrome://flags for the latter)  
-> -  Turnaround for major vulnerability patches generally less than one week from upstream disclosure  
-> -  A functional sandbox for enhanced security  
-> -  Google Sync  
-> -  On Windows 7 and up, Widevine CDM support for viewing DRM content  
-> -  GDI font rendering, using #force-gdi in chrome://flags
-> -  Persistent dark mode on the browser's UI elements, using #force-dark-mode in chrome://flags  
-> -  Custom tab options including trapezoidal tabs, transparent tabs, and outlined tabs  
-> -  Many flags from ungoogled-chromium  
-> -  Support for SSE2-only processors in the 32-bit build  
-> -  Manifest V2
+- **Mesh-native networking.** SnipeBrowser speaks the `.dht` namespace directly:
+  names typed in the omnibox resolve through the distributed mesh rather than
+  legacy DNS, with certificate trust anchored in signed mesh records (Ed25519
+  SPKI pinning) instead of the certificate authority system.
+- **Multi-architecture.** Built for Linux i386 and x86_64 from a single unified
+  tree, alongside the Windows lineage inherited from the Supermium project.
+- **De-googled by construction.** Domain substitution applied tree-wide;
+  upstream service endpoints are neutered at the source level.
 
-## Support
-If you enjoy using Supermium and want to support the development, consider donating on [Patreon](https://www.patreon.com/win32).
+## Repository layout
 
-Thank you to all the contributors for the hard work and dedication for Supermium!
+This repository is a fork of [win32ss/supermium](https://github.com/win32ss/supermium)
+carrying the SnipeBrowser modifications on the `snipe/144` branch. The full
+corresponding source for all released binaries is published here in compliance
+with the licenses of the constituent components.
+
+## Building
+
+Build documentation, toolchain wiring, `args.gn` configurations for each
+architecture, and packaging scripts are included in `docs/snipe/`.
+
+## License
+
+SnipeBrowser modifications are offered under the same terms as the upstream
+project. Chromium is BSD-licensed; individual components carry their own
+licenses as documented in their respective directories.
