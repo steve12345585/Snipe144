@@ -1418,7 +1418,7 @@ TEST(ProcessMitigationsTest, FsctlDisabled) {
 // security domain.
 // The policy setting can fail on device which doesn't have the right scheduler
 // as described in
-// https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winnt/ns-winnt-process_
 // mitigation_side_channel_isolation_policy
 // This test passes if we are able to set the policy or the policy set fails
 // with ERROR_NOT_SUPPORTED due to incorrect scheduler type.

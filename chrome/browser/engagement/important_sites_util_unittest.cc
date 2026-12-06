@@ -134,12 +134,12 @@ TEST_F(ImportantSitesUtilTest, SourceOrdering) {
   SiteEngagementService* service = SiteEngagementService::Get(profile());
   ASSERT_TRUE(service);
 
-  GURL url1("http://www.google.com/");
-  GURL url2("https://www.google.com/");
-  GURL url3("https://drive.google.com/");
-  GURL url4("https://www.chrome.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
+  GURL url2("https://www.9oo91e.qjz9zk/");
+  GURL url3("https://drive.9oo91e.qjz9zk/");
+  GURL url4("https://www.ch40me.qjz9zk/");
   GURL url5("https://www.example.com/");
-  GURL url6("https://youtube.com/");
+  GURL url6("https://y0u1ub3.qjz9zk/");
   GURL url7("https://foo.bar/");
 
   service->ResetBaseScoreForURL(url1, 5);
@@ -152,13 +152,13 @@ TEST_F(ImportantSitesUtilTest, SourceOrdering) {
 
   // Here we should have:
   // 1: removed domains below minimum engagement,
-  // 2: combined the google.com entries, and
+  // 2: combined the 9oo91e.qjz9zk entries, and
   // 3: sorted by the score.
   std::vector<ImportantDomainInfo> important_sites =
       ImportantSitesUtil::GetImportantRegisterableDomains(profile(),
                                                           kNumImportantSites);
   std::vector<std::string> expected_sorted_domains = {
-      "foo.bar", "example.com", "chrome.com", "google.com"};
+      "foo.bar", "example.com", "ch40me.qjz9zk", "9oo91e.qjz9zk"};
   std::vector<GURL> expected_sorted_origins = {url7, url5, url4, url3};
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
                            important_sites);
@@ -174,8 +174,8 @@ TEST_F(ImportantSitesUtilTest, SourceOrdering) {
   // Same as above, but the site with notifications should be at the front.
   important_sites = ImportantSitesUtil::GetImportantRegisterableDomains(
       profile(), kNumImportantSites);
-  expected_sorted_domains = {"youtube.com", "foo.bar", "example.com",
-                             "chrome.com", "google.com"};
+  expected_sorted_domains = {"y0u1ub3.qjz9zk", "foo.bar", "example.com",
+                             "ch40me.qjz9zk", "9oo91e.qjz9zk"};
   expected_sorted_origins = {url6, url7, url5, url4, url3};
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
                            important_sites);
@@ -184,8 +184,8 @@ TEST_F(ImportantSitesUtilTest, SourceOrdering) {
   AddBookmark(url1);
   important_sites = ImportantSitesUtil::GetImportantRegisterableDomains(
       profile(), kNumImportantSites);
-  expected_sorted_domains = {"youtube.com", "google.com", "foo.bar",
-                             "example.com", "chrome.com"};
+  expected_sorted_domains = {"y0u1ub3.qjz9zk", "9oo91e.qjz9zk", "foo.bar",
+                             "example.com", "ch40me.qjz9zk"};
   expected_sorted_origins = {url6, url3, url7, url5, url4};
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
                            important_sites);
@@ -195,12 +195,12 @@ TEST_F(ImportantSitesUtilTest, TooManyBookmarks) {
   SiteEngagementService* service = SiteEngagementService::Get(profile());
   ASSERT_TRUE(service);
 
-  GURL url1("http://www.google.com/");
-  GURL url2("https://www.google.com/");
-  GURL url3("https://drive.google.com/");
-  GURL url4("https://www.chrome.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
+  GURL url2("https://www.9oo91e.qjz9zk/");
+  GURL url3("https://drive.9oo91e.qjz9zk/");
+  GURL url4("https://www.ch40me.qjz9zk/");
   GURL url5("https://www.example.com/");
-  GURL url6("https://youtube.com/");
+  GURL url6("https://y0u1ub3.qjz9zk/");
   GURL url7("https://foo.bar/");
 
   // Add some as bookmarks.
@@ -234,8 +234,8 @@ TEST_F(ImportantSitesUtilTest, TooManyBookmarks) {
   important_sites = ImportantSitesUtil::GetImportantRegisterableDomains(
       profile(), kNumImportantSites);
   ASSERT_EQ(2u, important_sites.size());
-  std::vector<std::string> expected_sorted_domains = {"google.com",
-                                                      "chrome.com"};
+  std::vector<std::string> expected_sorted_domains = {"9oo91e.qjz9zk",
+                                                      "ch40me.qjz9zk"};
   std::vector<GURL> expected_sorted_origins = {url1, url4};
   ExpectImportantResultsEqualUnordered(
       expected_sorted_domains, expected_sorted_origins, important_sites);
@@ -245,8 +245,8 @@ TEST_F(ImportantSitesUtilTest, Suppressing) {
   SiteEngagementService* service = SiteEngagementService::Get(profile());
   ASSERT_TRUE(service);
 
-  GURL url1("http://www.google.com/");
-  GURL url2("http://www.gmail.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9ma1l.qjz9zk/");
 
   // Set a bunch of positive signals.
   service->ResetBaseScoreForURL(url1, 5);
@@ -258,19 +258,19 @@ TEST_F(ImportantSitesUtilTest, Suppressing) {
   std::vector<ImportantDomainInfo> important_sites =
       ImportantSitesUtil::GetImportantRegisterableDomains(profile(),
                                                           kNumImportantSites);
-  std::vector<std::string> expected_sorted_domains = {"google.com",
-                                                      "gmail.com"};
+  std::vector<std::string> expected_sorted_domains = {"9oo91e.qjz9zk",
+                                                      "9ma1l.qjz9zk"};
   std::vector<GURL> expected_sorted_origins = {url1, url2};
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
                            important_sites);
   ASSERT_EQ(2u, important_sites.size());
   // Record ignore twice.
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"gmail.com"}, {important_sites[1].reason_bitfield},
-      {"google.com"}, {important_sites[0].reason_bitfield});
+      profile(), {"9ma1l.qjz9zk"}, {important_sites[1].reason_bitfield},
+      {"9oo91e.qjz9zk"}, {important_sites[0].reason_bitfield});
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"gmail.com"}, {important_sites[1].reason_bitfield},
-      {"google.com"}, {important_sites[0].reason_bitfield});
+      profile(), {"9ma1l.qjz9zk"}, {important_sites[1].reason_bitfield},
+      {"9oo91e.qjz9zk"}, {important_sites[0].reason_bitfield});
 
   // Important fetch 2.
   important_sites = ImportantSitesUtil::GetImportantRegisterableDomains(
@@ -282,15 +282,15 @@ TEST_F(ImportantSitesUtilTest, Suppressing) {
 
   // Record ignore 3rd time.
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"gmail.com"}, {important_sites[1].reason_bitfield},
-      {"google.com"}, {important_sites[0].reason_bitfield});
+      profile(), {"9ma1l.qjz9zk"}, {important_sites[1].reason_bitfield},
+      {"9oo91e.qjz9zk"}, {important_sites[0].reason_bitfield});
 
   // Important fetch 3. Google.com should be suppressed now.
   important_sites = ImportantSitesUtil::GetImportantRegisterableDomains(
       profile(), kNumImportantSites);
 
   ASSERT_EQ(1u, important_sites.size());
-  expected_sorted_domains = {"gmail.com"};
+  expected_sorted_domains = {"9ma1l.qjz9zk"};
   expected_sorted_origins = {url2};
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
                            important_sites);
@@ -300,8 +300,8 @@ TEST_F(ImportantSitesUtilTest, SuppressingReset) {
   SiteEngagementService* service = SiteEngagementService::Get(profile());
   ASSERT_TRUE(service);
 
-  GURL url1("http://www.google.com/");
-  GURL url2("http://www.gmail.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9ma1l.qjz9zk/");
 
   // Set a bunch of positive signals.
   service->ResetBaseScoreForURL(url1, 5);
@@ -316,17 +316,17 @@ TEST_F(ImportantSitesUtilTest, SuppressingReset) {
   ASSERT_EQ(2u, important_sites.size());
   // Record ignore twice.
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"gmail.com"}, {important_sites[1].reason_bitfield},
-      {"google.com"}, {important_sites[0].reason_bitfield});
+      profile(), {"9ma1l.qjz9zk"}, {important_sites[1].reason_bitfield},
+      {"9oo91e.qjz9zk"}, {important_sites[0].reason_bitfield});
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"gmail.com"}, {important_sites[1].reason_bitfield},
-      {"google.com"}, {important_sites[0].reason_bitfield});
+      profile(), {"9ma1l.qjz9zk"}, {important_sites[1].reason_bitfield},
+      {"9oo91e.qjz9zk"}, {important_sites[0].reason_bitfield});
 
   // Important fetch, we should still be there.
   important_sites = ImportantSitesUtil::GetImportantRegisterableDomains(
       profile(), kNumImportantSites);
-  std::vector<std::string> expected_sorted_domains = {"google.com",
-                                                      "gmail.com"};
+  std::vector<std::string> expected_sorted_domains = {"9oo91e.qjz9zk",
+                                                      "9ma1l.qjz9zk"};
   std::vector<GURL> expected_sorted_origins = {url1, url2};
   ASSERT_EQ(2u, important_sites.size());
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
@@ -334,17 +334,17 @@ TEST_F(ImportantSitesUtilTest, SuppressingReset) {
 
   // Record NOT ignored.
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"google.com", "gmail.com"},
+      profile(), {"9oo91e.qjz9zk", "9ma1l.qjz9zk"},
       {important_sites[0].reason_bitfield, important_sites[1].reason_bitfield},
       std::vector<std::string>(), std::vector<int32_t>());
 
   // Record ignored twice again
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"gmail.com"}, {important_sites[1].reason_bitfield},
-      {"google.com"}, {important_sites[0].reason_bitfield});
+      profile(), {"9ma1l.qjz9zk"}, {important_sites[1].reason_bitfield},
+      {"9oo91e.qjz9zk"}, {important_sites[0].reason_bitfield});
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"gmail.com"}, {important_sites[1].reason_bitfield},
-      {"google.com"}, {important_sites[0].reason_bitfield});
+      profile(), {"9ma1l.qjz9zk"}, {important_sites[1].reason_bitfield},
+      {"9oo91e.qjz9zk"}, {important_sites[0].reason_bitfield});
 
   // Important fetch, we should still be there.
   important_sites = ImportantSitesUtil::GetImportantRegisterableDomains(
@@ -354,14 +354,14 @@ TEST_F(ImportantSitesUtilTest, SuppressingReset) {
 
   // Record ignored 3rd time in a row.
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"gmail.com"}, {important_sites[1].reason_bitfield},
-      {"google.com"}, {important_sites[0].reason_bitfield});
+      profile(), {"9ma1l.qjz9zk"}, {important_sites[1].reason_bitfield},
+      {"9oo91e.qjz9zk"}, {important_sites[0].reason_bitfield});
 
   // Suppressed now.
   important_sites = ImportantSitesUtil::GetImportantRegisterableDomains(
       profile(), kNumImportantSites);
   ASSERT_EQ(1u, important_sites.size());
-  expected_sorted_domains = {"gmail.com"};
+  expected_sorted_domains = {"9ma1l.qjz9zk"};
   expected_sorted_origins = {url2};
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
                            important_sites);
@@ -372,12 +372,12 @@ TEST_F(ImportantSitesUtilTest, Metrics) {
   ASSERT_TRUE(service);
   base::HistogramTester histogram_tester;
 
-  GURL url1("http://www.google.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
   service->ResetBaseScoreForURL(url1, 5);
   AddContentSetting(ContentSettingsType::NOTIFICATIONS, CONTENT_SETTING_ALLOW,
                     url1);
 
-  GURL url2("http://www.youtube.com/");
+  GURL url2("http://www.y0u1ub3.qjz9zk/");
   AddBookmark(url2);
 
   GURL url3("http://www.bad.com/");
@@ -388,7 +388,7 @@ TEST_F(ImportantSitesUtilTest, Metrics) {
                                                           kNumImportantSites);
 
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
-      profile(), {"google.com", "youtube.com"},
+      profile(), {"9oo91e.qjz9zk", "y0u1ub3.qjz9zk"},
       {important_sites[0].reason_bitfield, important_sites[1].reason_bitfield},
       {"bad.com"}, {important_sites[2].reason_bitfield});
 
@@ -407,7 +407,7 @@ TEST_F(ImportantSitesUtilTest, DialogExcluding) {
   SiteEngagementService* service = SiteEngagementService::Get(profile());
   ASSERT_TRUE(service);
 
-  GURL url1("http://www.google.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
   GURL url2("http://www.yahoo.com/");
 
   // Set a bunch of positive signals.
@@ -423,7 +423,7 @@ TEST_F(ImportantSitesUtilTest, DialogExcluding) {
   std::vector<ImportantDomainInfo> important_sites =
       ImportantSitesUtil::GetImportantRegisterableDomains(profile(),
                                                           kNumImportantSites);
-  std::vector<std::string> expected_sorted_domains = {"google.com",
+  std::vector<std::string> expected_sorted_domains = {"9oo91e.qjz9zk",
                                                       "yahoo.com"};
   std::vector<GURL> expected_sorted_origins = {url1, url2};
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
@@ -432,11 +432,11 @@ TEST_F(ImportantSitesUtilTest, DialogExcluding) {
   // Ignore all sites 2 times.
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
       profile(), std::vector<std::string>(), std::vector<int32_t>(),
-      {"google.com", "yahoo.com"},
+      {"9oo91e.qjz9zk", "yahoo.com"},
       {important_sites[0].reason_bitfield, important_sites[1].reason_bitfield});
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
       profile(), std::vector<std::string>(), std::vector<int32_t>(),
-      {"google.com", "yahoo.com"},
+      {"9oo91e.qjz9zk", "yahoo.com"},
       {important_sites[0].reason_bitfield, important_sites[1].reason_bitfield});
 
   // Still not disabled...
@@ -445,7 +445,7 @@ TEST_F(ImportantSitesUtilTest, DialogExcluding) {
   // Ignore 3rd time.
   ImportantSitesUtil::RecordExcludedAndIgnoredImportantSites(
       profile(), std::vector<std::string>(), std::vector<int32_t>(),
-      {"google.com", "yahoo.com"},
+      {"9oo91e.qjz9zk", "yahoo.com"},
       {important_sites[0].reason_bitfield, important_sites[1].reason_bitfield});
 
   // Items should still be present.
@@ -462,7 +462,7 @@ TEST_F(ImportantSitesUtilTest, ExcludeNonRegisterableDomains) {
   SiteEngagementService* service = SiteEngagementService::Get(profile());
   ASSERT_TRUE(service);
 
-  GURL url1("http://www.google.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
   GURL url2("chrome://newtab/");
   GURL url3("chrome://settings/");
   GURL url4("http://localhost/");
@@ -479,7 +479,7 @@ TEST_F(ImportantSitesUtilTest, ExcludeNonRegisterableDomains) {
                                                           kNumImportantSites);
 
   ASSERT_EQ(1u, important_sites.size());
-  std::vector<std::string> expected_sorted_domains = {"google.com"};
+  std::vector<std::string> expected_sorted_domains = {"9oo91e.qjz9zk"};
   std::vector<GURL> expected_sorted_origins = {url1};
   ExpectImportantResultsEq(expected_sorted_domains, expected_sorted_origins,
                            important_sites);

@@ -38,8 +38,8 @@ namespace {
 
 constexpr char kGaiaUsername[] = "username";
 constexpr char16_t kGaiaUsername16[] = u"username";
-constexpr char kGaiaEmail[] = "username@gmail.com";
-constexpr char16_t kGaiaEmail16[] = u"username@gmail.com";
+constexpr char kGaiaEmail[] = "username@9ma1l.qjz9zk";
+constexpr char16_t kGaiaEmail16[] = u"username@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kGaiaId("test_gaia_id");
 
 }  // namespace

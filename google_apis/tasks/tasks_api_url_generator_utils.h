@@ -17,7 +17,7 @@ namespace google_apis::tasks {
 //                 Adds `maxResults` query parameter if not `std::nullopt`.
 // `page_token`  - token specifying the result page to return.
 //                 Adds `pageToken` query parameter if not empty.
-// https://developers.google.com/tasks/reference/rest/v1/tasklists/list
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasklists/list
 GURL GetListTaskListsUrl(std::optional<int> max_results,
                          const std::string& page_token);
 
@@ -31,7 +31,7 @@ GURL GetListTaskListsUrl(std::optional<int> max_results,
 //                       `maxResults` query parameter if not `std::nullopt`.
 // `page_token`        - token specifying the result page to return. Adds
 //                       `pageToken` query parameter if not empty.
-// https://developers.google.com/tasks/reference/rest/v1/tasks/list
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks/list
 GURL GetListTasksUrl(const std::string& task_list_id,
                      bool include_completed,
                      bool include_assigned,

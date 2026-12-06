@@ -51,7 +51,7 @@ class TestRequestHandler {
               "id": "course-work-item-1",
               "title": "Math assignment",
               "state": "PUBLISHED",
-              "alternateLink": "https://classroom.google.com/c/ab/a/cd/details"
+              "alternateLink": "https://classroom.9oo91e.qjz9zk/c/ab/a/cd/details"
             }
           ]
         })");

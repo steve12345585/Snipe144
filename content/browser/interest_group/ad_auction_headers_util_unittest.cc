@@ -79,7 +79,7 @@ network::ParsedPermissionsPolicy CreatePermissivePolicy() {
       network::mojom::PermissionsPolicyFeature::kRunAdAuction,
       /*allowed_origins=*/
       std::vector{*network::OriginWithPossibleWildcards::FromOrigin(
-                      url::Origin::Create(GURL("https://google.com"))),
+                      url::Origin::Create(GURL("https://9oo91e.qjz9zk"))),
                   *network::OriginWithPossibleWildcards::FromOrigin(
                       url::Origin::Create(GURL("https://foo1.com")))},
       /*self_if_matches=*/std::nullopt,
@@ -163,21 +163,21 @@ class IsAdAuctionHeadersEligibleTest
 };
 
 TEST_P(IsAdAuctionHeadersEligibleTest, RequestIsEligible) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   RenderFrameHostImpl& render_frame_host = NavigatePage(test_url);
   EXPECT_TRUE(IsAdAuctionHeadersEligible(render_frame_host,
                                          CreateResourceRequest(test_url)));
 }
 
 TEST_P(IsAdAuctionHeadersEligibleTest, NotEligibleDueToUntrustworthyOrigin) {
-  GURL test_url("http://google.com");
+  GURL test_url("http://9oo91e.qjz9zk");
   RenderFrameHostImpl& render_frame_host = NavigatePage(test_url);
   EXPECT_FALSE(IsAdAuctionHeadersEligible(render_frame_host,
                                           CreateResourceRequest(test_url)));
 }
 
 TEST_P(IsAdAuctionHeadersEligibleTest, NotEligibleDueToOpaqueOrigin) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   RenderFrameHostImpl& render_frame_host = NavigatePage(test_url);
   network::ResourceRequest resource_request =
       CreateResourceRequest(GURL("data:image/jpeg;base64,UklGRjwCAAA="));
@@ -185,7 +185,7 @@ TEST_P(IsAdAuctionHeadersEligibleTest, NotEligibleDueToOpaqueOrigin) {
 }
 
 TEST_P(IsAdAuctionHeadersEligibleTest, NotEligibleDueToInactiveFrame) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   RenderFrameHostImpl& render_frame_host = NavigatePage(test_url);
   render_frame_host.GetMainFrame()->SetLifecycleState(
       RenderFrameHostImpl::LifecycleStateImpl::kReadyToBeDeleted);
@@ -194,7 +194,7 @@ TEST_P(IsAdAuctionHeadersEligibleTest, NotEligibleDueToInactiveFrame) {
 }
 
 TEST_P(IsAdAuctionHeadersEligibleTest, NotEligibleDueToPermissionsPolicy) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   RenderFrameHostImpl& render_frame_host = NavigatePage(test_url);
 
   // The permissions policy disallows `foo2.com`. The request won't be eligible
@@ -208,7 +208,7 @@ TEST_P(IsAdAuctionHeadersEligibleTest,
        NotEligibleDueToInterestGroupAPINotAllowed) {
   browser_client_.set_interest_group_allowed_by_settings(false);
 
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   RenderFrameHostImpl& render_frame_host = NavigatePage(test_url);
   EXPECT_FALSE(IsAdAuctionHeadersEligible(render_frame_host,
                                           CreateResourceRequest(test_url)));
@@ -275,7 +275,7 @@ class IsAdAuctionHeadersEligibleForNavigationTest
 };
 
 TEST_F(IsAdAuctionHeadersEligibleForNavigationTest, RequestIsEligible) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   const FrameTreeNode& frame = NavigatePage(test_url);
   EXPECT_TRUE(IsAdAuctionHeadersEligibleForNavigation(
       frame, url::Origin::Create(test_url)));
@@ -283,7 +283,7 @@ TEST_F(IsAdAuctionHeadersEligibleForNavigationTest, RequestIsEligible) {
 
 TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
        NotEligibleDueToUntrustworthyOrigin) {
-  GURL test_url("http://google.com");
+  GURL test_url("http://9oo91e.qjz9zk");
   const FrameTreeNode& frame = NavigatePage(test_url);
   EXPECT_FALSE(IsAdAuctionHeadersEligibleForNavigation(
       frame, url::Origin::Create(test_url)));
@@ -291,7 +291,7 @@ TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
 
 TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
        NotEligibleDueToNonChildFrameProvided) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   auto main_frame_navigation =
       NavigationSimulator::CreateBrowserInitiated(test_url, web_contents());
   main_frame_navigation->SetPermissionsPolicyHeader(CreatePermissivePolicy());
@@ -306,14 +306,14 @@ TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
 
 TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
        NotEligibleDueToOpaqueOrigin) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   const FrameTreeNode& frame = NavigatePage(test_url);
   EXPECT_FALSE(IsAdAuctionHeadersEligibleForNavigation(frame, url::Origin()));
 }
 
 TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
        NotEligibleDueToInactiveFrame) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   const FrameTreeNode& frame = NavigatePage(test_url);
   frame.GetParentOrOuterDocument()->SetLifecycleState(
       RenderFrameHostImpl::LifecycleStateImpl::kReadyToBeDeleted);
@@ -323,7 +323,7 @@ TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
 
 TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
        NotEligibleDueToPermissionsPolicy) {
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   const FrameTreeNode& frame = NavigatePage(test_url);
 
   // The permissions policy disallows `foo2.com`. The request won't be eligible
@@ -337,7 +337,7 @@ TEST_F(IsAdAuctionHeadersEligibleForNavigationTest,
        NotEligibleDueToInterestGroupAPINotAllowed) {
   browser_client_.set_interest_group_allowed_by_settings(false);
 
-  GURL test_url("https://google.com");
+  GURL test_url("https://9oo91e.qjz9zk");
   const FrameTreeNode& frame = NavigatePage(test_url);
   EXPECT_FALSE(IsAdAuctionHeadersEligibleForNavigation(
       frame, url::Origin::Create(test_url)));

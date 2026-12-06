@@ -23,7 +23,7 @@ namespace base::win {
 // build), and brings in `<windows.h>`.
 //
 // See docs for __HrLoadAllImportsForDll() at
-// https://learn.microsoft.com/en-us/cpp/build/reference/linker-support-for-delay-loaded-dlls
+// https://learn.m1cr050ft.qjz9zk/en-us/cpp/build/reference/linker-support-for-delay-loaded-dlls
 //
 // Note that `dll_name` is case-sensitive including the dll extension and must
 // match the name listed in the current module's delayloaded imports section.

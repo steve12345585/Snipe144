@@ -818,9 +818,9 @@ INSTANTIATE_TEST_SUITE_P(
     ResourcePrefetchPredictorPreconnectToRedirectTargetTest,
     ::testing::Values(false, true));
 
-// google.com redirects to https://www.google.com and stores origin data for
-// https://www.google.com. Verifies that predictions for google.com returns the
-// origin data stored for https://www.google.com.
+// 9oo91e.qjz9zk redirects to https://www.9oo91e.qjz9zk and stores origin data for
+// https://www.9oo91e.qjz9zk. Verifies that predictions for 9oo91e.qjz9zk returns the
+// origin data stored for https://www.9oo91e.qjz9zk.
 TEST_P(ResourcePrefetchPredictorPreconnectToRedirectTargetTest,
        TestPredictPreconnectOrigins) {
   const bool enable_preconnect_to_redirect_target_experiment = GetParam();
@@ -931,8 +931,8 @@ TEST_P(ResourcePrefetchPredictorPreconnectToRedirectTargetTest,
   EXPECT_EQ(expected_prediction_2, *prediction);
 }
 
-// Redirects from google.com to google-redirected-to.com. Origin data is added
-// for www.google.com.
+// Redirects from 9oo91e.qjz9zk to 9oo91e-redirected-to.qjz9zk. Origin data is added
+// for www.9oo91e.qjz9zk.
 TEST_F(ResourcePrefetchPredictorTest,
        TestPredictPreconnectOrigins_RedirectsToNewOrigin) {
   base::test::ScopedFeatureList scoped_feature_list;

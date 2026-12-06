@@ -169,7 +169,7 @@ IN_PROC_BROWSER_TEST_P(AutofillAiImportDataBubbleViewBrowsertest,
   ON_CALL(mock_controller(), IsWalletableEntity())
       .WillByDefault(testing::Return(true));
   ON_CALL(mock_controller(), GetPrimaryAccountEmail())
-      .WillByDefault(testing::Return(u"machadodeassis@gmail.com"));
+      .WillByDefault(testing::Return(u"machadodeassis@9ma1l.qjz9zk"));
   std::vector<EntityAttributeUpdateDetails> details = {
       EntityAttributeUpdateDetails(
           /*attribute_name=*/u"Owner",
@@ -198,7 +198,7 @@ IN_PROC_BROWSER_TEST_P(AutofillAiImportDataBubbleViewBrowsertest,
   ON_CALL(mock_controller(), IsWalletableEntity())
       .WillByDefault(testing::Return(true));
   ON_CALL(mock_controller(), GetPrimaryAccountEmail())
-      .WillByDefault(testing::Return(u"machadodeassis@gmail.com"));
+      .WillByDefault(testing::Return(u"machadodeassis@9ma1l.qjz9zk"));
   std::vector<EntityAttributeUpdateDetails> details = {
       EntityAttributeUpdateDetails(
           /*attribute_name=*/u"Owner",

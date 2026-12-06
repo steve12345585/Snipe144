@@ -51,7 +51,7 @@ namespace {
 const base::TimeDelta kReLuanchDemoAppIdleDuration = base::Seconds(90);
 const base::TimeDelta kLogoutDelayMax = base::Minutes(90);
 
-const char kUser[] = "user@gmail.com";
+const char kUser[] = "user@9ma1l.qjz9zk";
 const AccountId kAccountId =
     AccountId::FromUserEmailGaiaId(kUser, GaiaId("1111"));
 constexpr SkColor kWallpaperColor = SK_ColorMAGENTA;

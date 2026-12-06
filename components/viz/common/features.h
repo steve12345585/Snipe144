@@ -14,7 +14,7 @@
 #include "components/viz/common/viz_common_export.h"
 
 // See the following for guidance on adding new viz feature flags:
-// https://cs.chromium.org/chromium/src/components/viz/README.md#runtime-features
+// https://cs.ch40m1um.qjz9zk/chromium/src/components/viz/README.md#runtime-features
 
 namespace features {
 

@@ -86,7 +86,7 @@ declare_args() {
   # We'll gradually expand supported platform of modules
   # (https://crbug.com/40440396).
   # For details on the current state of modules in Chromium see
-  # https://chromium.googlesource.com/chromium/src/+/main/docs/modules.md
+  # https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/modules.md
   #
   # TODO(https://crbug.com/440260716): Enable for Cronet in AOSP once gn2bp
   # supports copy targets.

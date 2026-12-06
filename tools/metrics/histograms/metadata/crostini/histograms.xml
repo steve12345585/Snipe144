@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Crostini histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -36,8 +36,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.AppLaunch" enum="CrostiniAppLaunchAppType"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time a Crostini app is launched, recording whether the app is
     the built in (old) terminal, a registered app, or an unknown app. The
@@ -47,8 +47,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.AppLaunchResult" enum="CrostiniResult"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The result of attempting to launch a Crostini app (excluding Terminal).
   </summary>
@@ -56,8 +56,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.AppLaunchResult.{Variant}" enum="CrostiniResult"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>The result of attempting to launch {Variant}.</summary>
   <token key="Variant">
     <variant name="Registered" summary="a registered GUI app"/>
@@ -68,8 +68,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.AvailableDiskCancel" units="MiB"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The available disk space at the start of the crostini install flow, recorded
     when installation was canceled. This is recorded any time the user cancels
@@ -83,8 +83,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.AvailableDiskError" units="MiB"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The available disk space at the start of the crostini install flow, recorded
     when installation returned an error. This is recorded any time the user
@@ -98,8 +98,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.AvailableDiskSuccess" units="MiB"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The available disk space at the start of the crostini install flow, recorded
     when installation succeeded. This is recorded any time the user successfully
@@ -110,15 +110,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Backup" enum="CrostiniExportContainerResult"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Result of crostini backup.</summary>
 </histogram>
 
 <histogram name="Crostini.BackupCompressedSizeLog2" units="units"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     log base 2 of compressed container backup size in bytes, rounded to the
     nearest integer. Value is between 0 and 50, to give good granularity for
@@ -128,8 +128,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.BackupContainerSizeLog2" units="units"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     log base 2 of uncompressed container image size in bytes, rounded to the
     nearest integer. Value is between 0 and 50, to give good granularity for
@@ -139,8 +139,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.BackupSizeRatio" units="units"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     100 * compressed size / container size. The conventional compression ratio
     of input / output has not been used as the resulting value is unbounded.
@@ -149,29 +149,29 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.BackupTimeFailed" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Time taken for failed backup.</summary>
 </histogram>
 
 <histogram name="Crostini.BackupTimeSuccess" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Time taken for successful backup.</summary>
 </histogram>
 
 <histogram name="Crostini.BaguetteReadyWait" units="ms"
     expires_after="2026-07-25">
-  <owner>zihanchen@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>zihanchen@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Time taken to wait for Baguette to become ready.</summary>
 </histogram>
 
 <histogram name="Crostini.ContainerOsVersion" enum="CrostiniContainerOsVersion"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time a Crostini container is launched, recording the OS
     version running inside the container.
@@ -180,36 +180,36 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Disk.StatefulReadsDaily" units="KiB"
     expires_after="2026-07-01">
-  <owner>drmasquatch@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>drmasquatch@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Crostini stateful KiB read per day. Reported daily.</summary>
 </histogram>
 
 <histogram name="Crostini.Disk.StatefulWritesDaily" units="KiB"
     expires_after="2026-07-01">
-  <owner>drmasquatch@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>drmasquatch@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Crostini stateful KiB written per day. Reported daily.</summary>
 </histogram>
 
 <histogram name="Crostini.Disk.SwapReadsDaily" units="KiB"
     expires_after="2026-07-01">
-  <owner>drmasquatch@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>drmasquatch@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Crostini swap file KiB read per day. Reported daily.</summary>
 </histogram>
 
 <histogram name="Crostini.Disk.SwapWritesDaily" units="KiB"
     expires_after="2026-07-01">
-  <owner>drmasquatch@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>drmasquatch@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Crostini swap file KiB written per day. Reported daily.</summary>
 </histogram>
 
 <histogram name="Crostini.DiskResize.Result" enum="CrostiniDiskImageStatus"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Records the result (e.g. succeeded) whenever an attempt to resize a Crostini
     disk finishes.
@@ -218,8 +218,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.DiskResize.Started" enum="BooleanAttempted"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time a user tries resizing a Crostini disk to infer attempts
     that started but never finished (e.g. code bug missing a timeout). This
@@ -230,8 +230,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.DiskType" enum="CrostiniDiskImageType"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Records the type (e.g. sparse qcow2) of the user's disk. Emitted often, you
     probably want to look at the unique user numbers of this metric. Certain
@@ -243,8 +243,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.EngagementTime.{Variant}" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     {Variant} Engagement time metrics, along with foreground and background
     time, are only collected on users with Crostini enabled. All four metrics
@@ -275,9 +275,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.FilesystemCorruption" enum="CorruptionStates"
     expires_after="2026-07-01">
-  <owner>sidereal@google.com</owner>
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>sidereal@9oo91e.qjz9zk</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Filesystem corruption events in the crostini VM, recorded every time
     corruption is observed to affect the state of the system.
@@ -286,8 +286,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.InputMethodOnBlur" enum="InputMethodID2"
     expires_after="2026-07-01">
-  <owner>timloh@chromium.org</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>timloh@ch40m1um.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Breakdown of active input method by input method IDs. Recorded when a
     Crostini window loses focus, including switching between Crostini windows
@@ -298,8 +298,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.InvalidStateTransition" enum="CrostiniInstallerState"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when an invalid request to transition states during the Crostini
     restarter flow is received. For example, when a container start signal is
@@ -311,8 +311,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.RecoverySource" enum="CrostiniUISurface"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time the CrostiniRecoveryView is show, on detecting that a VM
     is still running after a Chrome crash.
@@ -321,8 +321,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Restarter.Started" enum="BooleanAttempted"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Emitted whenever a run of CrostiniRestarter is triggered except during the
     initial install.
@@ -334,8 +334,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.RestarterResult" enum="CrostiniResult"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The result of a single run of CrostiniRestarter. This is recorded every time
     the crostini restart flow is triggered except for the initial install and
@@ -345,8 +345,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.RestarterResult.Installer" enum="CrostiniResult"
     expires_after="2026-07-01">
-  <owner>timloh@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>timloh@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The result of a single run of CrostiniRestarter. This is recorded once for
     each restart triggered by the Crostini installer.
@@ -355,8 +355,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.RestarterResult.MultiContainerCreation"
     enum="CrostiniResult" expires_after="2026-07-01">
-  <owner>timloh@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>timloh@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The result of a single run of CrostiniRestarter. This is recorded once for
     each restart triggered for multi-container creation.
@@ -368,8 +368,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.RestarterTimeInState2.{state}" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Base histogram for measuring how much time the restarter flow spends in the
     {state} state, used to set timeouts. Note that this since this is for any
@@ -386,8 +386,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Restore" enum="CrostiniImportContainerResult"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Result of crostini restore.
 
@@ -398,30 +398,30 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.RestoreTimeFailed" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Time taken for failed restore.</summary>
 </histogram>
 
 <histogram name="Crostini.RestoreTimeSuccess" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>Time taken for successful restore.</summary>
 </histogram>
 
 <histogram name="Crostini.SettingsEvent" enum="CrostiniSettingsEvent"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
-  <owner>victorhsieh@chromium.org</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
+  <owner>victorhsieh@ch40m1um.qjz9zk</owner>
   <summary>Record user's choice in Crostini Settings</summary>
 </histogram>
 
 <histogram name="Crostini.Setup.Started" enum="BooleanAttempted"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Emitted whenever a run of CrostiniRestarter is triggered during the initial
     install.
@@ -430,8 +430,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.SetUpLxdContainerUser.UnknownResult"
     enum="BooleanYesNo" expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Yes if we got an unknown result for the SetUpLxdContainerUser step, No
     otherwise. Recorded by CrostiniManager after getting the result for the the
@@ -445,8 +445,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.SetupResult" enum="CrostiniSetupResult"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time the user completes the Crostini setup UI, recording the
     result of the setup. From M104, Crostini.RestartResult.Installer provides
@@ -456,8 +456,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.SetupSource" enum="CrostiniUISurface"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time the user initiates the Crostini setup UI, recording the
     UI surface that invoked the setup.
@@ -466,8 +466,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Sshfs.Mount.Result.{Visibility}"
     enum="CrostiniSshfsResult" expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The result of mounting sshfs {Visibility}. Recorded when mounting a Crostini
     directory using sshfs.
@@ -488,8 +488,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Sshfs.Mount.TimeTaken" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to mount sshfs (successfully or not, UserVisible or
     Background). Recorded when mounting a Crostini directory using sshfs.
@@ -501,8 +501,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Sshfs.Unmount.Result" enum="BooleanSuccess"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The result of unmounting sshfs. Recorded when removing a Crostini sshfs
     mount.
@@ -514,8 +514,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Sshfs.Unmount.TimeTaken" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to unmount sshfs (either successfully or failing). Recorded
     when removing a Crostini sshfs mount.
@@ -527,8 +527,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.Stability" enum="GuestOsFailureClasses"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     A record of post-startup failures in crostini components. Buckets are
     recorded to whenever we become aware that the corresponding component has
@@ -538,8 +538,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.TerminalSettingsChanged"
     enum="CrostiniTerminalSetting" expires_after="2026-07-01">
-  <owner>joelhockey@chromium.org</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>joelhockey@ch40m1um.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Record which settings in terminal are changed by users. This is captured
     each time terminal is launched and fetches the current settings, and not
@@ -550,8 +550,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.TimeFromDeviceSetupToInstall" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The time from a user setting up their device, to the user enabling Crostini.
   </summary>
@@ -559,8 +559,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.TimeToInstallCancel" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The time taken for the crostini installer to be canceled by the user. This
     is recorded any time the user cancels the install before it finishes. This
@@ -570,8 +570,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.TimeToInstallError" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The time taken for the crostini installer to fail due to an error. This is
     recorded any time the user tries to install install crostini and gets an
@@ -582,8 +582,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.TimeToInstallSuccess" units="ms"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The time taken for the crostini installer to finish successfully. This is
     recorded any time the user successfully installs crostini. This includes
@@ -593,8 +593,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.UninstallResult" enum="CrostiniUninstallResult"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time the user completes the Crostini uninstall UI, recording
     the result of the uninstall. Error cases are broken down more in
@@ -604,8 +604,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.UninstallResult.Reason" enum="CrostiniResult"
     expires_after="2026-07-01">
-  <owner>timloh@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>timloh@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     The result of a completed Crostini uninstallation. This is recorded when an
     uninstall completes either successfully or unsuccessfully, including both
@@ -617,8 +617,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Crostini.UnsupportedNotification.Reason{CrostiniUnsupportedNotificationCategories}"
     enum="CrostiniUnsupportedNotificationReason" expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time we display (or would display, see suffixes) a
     notification that the user is trying to do something Crostini doesn't
@@ -638,8 +638,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Crostini.UpgradeAvailable"
     enum="CrostiniUpgradeAvailableNotificationClosed"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time the user sees the Crostini upgrade Notifiation, recording
     the action that closed the notification.
@@ -648,8 +648,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.UpgradeDialogEvent" enum="CrostiniUpgradeDialogEvent"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     A collection of events that can occur while upgrading the crostini
     container, recorded as they occur.
@@ -658,8 +658,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Crostini.UpgradeSource" enum="CrostiniUISurface"
     expires_after="2026-07-01">
-  <owner>denniskempin@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>denniskempin@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <summary>
     Recorded each time the user sees the Crostini upgrade UI, recording the UI
     surface that initiated the upgrade.

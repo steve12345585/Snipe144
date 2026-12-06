@@ -382,7 +382,13 @@ static bool IsLegacyWindowsVersion();
   PA_ALWAYS_INLINE static constexpr size_t CorePoolSize() {
     return kCorePoolSize;
   }
-#endif  // PA_CONFIG(IS_IOS)
+#endif  // PA_BUILDFLAG(IS_IOS)
+#else   // !PA_CONFIG(DYNAMICALLY_SELECT_POOL_SIZE)
+  // SnipeBrowser Linux: host/target 64-bit Linux does not use dynamic pool
+  // sizing (Win/iOS only). CorePoolSize() must still exist for callers above.
+  PA_ALWAYS_INLINE static constexpr size_t CorePoolSize() {
+    return kCorePoolSize;
+  }
 #endif  // PA_CONFIG(DYNAMICALLY_SELECT_POOL_SIZE)
 
   // Almost always equals to `CorePoolSize()`, except on iOS.

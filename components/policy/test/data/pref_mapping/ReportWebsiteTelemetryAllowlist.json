@@ -17,15 +17,15 @@
         "note": "Simple value.",
         "policies": {
           "ReportWebsiteTelemetryAllowlist": [
-            "https://www.google.com",
-            "[*.]chromium.org"
+            "https://www.9oo91e.qjz9zk",
+            "[*.]ch40m1um.qjz9zk"
           ]
         },
         "prefs": {
           "reporting.report_website_telemetry_allowlist": {
             "value": [
-              "https://www.google.com",
-              "[*.]chromium.org"
+              "https://www.9oo91e.qjz9zk",
+              "[*.]ch40m1um.qjz9zk"
             ]
           }
         }

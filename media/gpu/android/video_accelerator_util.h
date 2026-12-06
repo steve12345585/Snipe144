@@ -56,7 +56,7 @@ struct MediaCodecDecoderInfo {
 //
 // Some devices may not fill out MediaCodecInfo.CodecCapabilities.profileLevels
 // correctly. In such cases, the Android platform defaults are assumed:
-// https://developer.android.com/guide/topics/media/media-formats
+// https://developer.8n6r01d.qjz9zk/guide/topics/media/media-formats
 MEDIA_GPU_EXPORT const std::vector<MediaCodecDecoderInfo>&
 GetDecoderInfoCache();
 

@@ -98,7 +98,7 @@ HRESULT ProtectIfNecessaryAndCopyPassword(
 // functions.  It does no bounds-checking because its callers have precise
 // requirements and are written to respect its limitations. You can read more
 // about the UNICODE_STRING type at:
-// https://docs.microsoft.com/en-us/windows/desktop/api/subauth/ns-subauth-_unicode_string
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/api/subauth/ns-subauth-_unicode_string
 void UnicodeStringPackedUnicodeStringCopy(const UNICODE_STRING& rus,
                                           wchar_t* buffer,
                                           UNICODE_STRING* pus) {

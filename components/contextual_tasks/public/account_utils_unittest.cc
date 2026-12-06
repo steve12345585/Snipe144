@@ -45,7 +45,7 @@ TEST_F(AccountUtilsTest,
 TEST_F(AccountUtilsTest, GetAccountFromCookieJar_NoAccounts) {
   std::optional<gaia::ListedAccount> account =
       GetAccountFromCookieJar(identity_test_environment_.identity_manager(),
-                              GURL("https://google.com"));
+                              GURL("https://9oo91e.qjz9zk"));
   EXPECT_FALSE(account.has_value());
 }
 
@@ -61,7 +61,7 @@ TEST_F(AccountUtilsTest, GetAccountFromCookieJar_NoIndex_ReturnsFirstAccount) {
 
   std::optional<gaia::ListedAccount> account =
       GetAccountFromCookieJar(identity_test_environment_.identity_manager(),
-                              GURL("https://google.com"));
+                              GURL("https://9oo91e.qjz9zk"));
   ASSERT_TRUE(account.has_value());
   EXPECT_EQ(account->gaia_id, primary_account_info.gaia);
 }
@@ -79,7 +79,7 @@ TEST_F(AccountUtilsTest,
 
   std::optional<gaia::ListedAccount> account =
       GetAccountFromCookieJar(identity_test_environment_.identity_manager(),
-                              GURL("https://google.com?authuser=1"));
+                              GURL("https://9oo91e.qjz9zk?authuser=1"));
   ASSERT_TRUE(account.has_value());
   EXPECT_EQ(account->gaia_id, secondary_account_info.gaia);
 }
@@ -96,7 +96,7 @@ TEST_F(AccountUtilsTest, GetAccountFromCookieJar_OutOfBoundsIndex) {
 
   std::optional<gaia::ListedAccount> account =
       GetAccountFromCookieJar(identity_test_environment_.identity_manager(),
-                              GURL("https://google.com?authuser=2"));
+                              GURL("https://9oo91e.qjz9zk?authuser=2"));
   EXPECT_FALSE(account.has_value());
 }
 
@@ -104,7 +104,7 @@ TEST_F(AccountUtilsTest, IsUrlForPrimaryAccount_NoPrimaryAccount) {
   // No primary account available.
   EXPECT_FALSE(
       IsUrlForPrimaryAccount(identity_test_environment_.identity_manager(),
-                             GURL("https://google.com")));
+                             GURL("https://9oo91e.qjz9zk")));
 }
 
 TEST_F(AccountUtilsTest, IsUrlForPrimaryAccount_SingleAccount_Matches) {
@@ -116,7 +116,7 @@ TEST_F(AccountUtilsTest, IsUrlForPrimaryAccount_SingleAccount_Matches) {
 
   EXPECT_TRUE(
       IsUrlForPrimaryAccount(identity_test_environment_.identity_manager(),
-                             GURL("https://google.com")));
+                             GURL("https://9oo91e.qjz9zk")));
 }
 
 TEST_F(AccountUtilsTest,
@@ -134,7 +134,7 @@ TEST_F(AccountUtilsTest,
   // account.
   EXPECT_TRUE(
       IsUrlForPrimaryAccount(identity_test_environment_.identity_manager(),
-                             GURL("https://google.com")));
+                             GURL("https://9oo91e.qjz9zk")));
 }
 
 TEST_F(AccountUtilsTest,
@@ -149,7 +149,7 @@ TEST_F(AccountUtilsTest,
 
   EXPECT_TRUE(
       IsUrlForPrimaryAccount(identity_test_environment_.identity_manager(),
-                             GURL("https://google.com?authuser=0")));
+                             GURL("https://9oo91e.qjz9zk?authuser=0")));
 }
 
 TEST_F(AccountUtilsTest,
@@ -164,7 +164,7 @@ TEST_F(AccountUtilsTest,
 
   EXPECT_FALSE(
       IsUrlForPrimaryAccount(identity_test_environment_.identity_manager(),
-                             GURL("https://google.com?authuser=1")));
+                             GURL("https://9oo91e.qjz9zk?authuser=1")));
 }
 
 TEST_F(AccountUtilsTest,
@@ -179,7 +179,7 @@ TEST_F(AccountUtilsTest,
 
   EXPECT_FALSE(
       IsUrlForPrimaryAccount(identity_test_environment_.identity_manager(),
-                             GURL("https://google.com?authuser=2")));
+                             GURL("https://9oo91e.qjz9zk?authuser=2")));
 }
 
 TEST_F(AccountUtilsTest,
@@ -194,7 +194,7 @@ TEST_F(AccountUtilsTest,
 
   EXPECT_TRUE(
       IsUrlForPrimaryAccount(identity_test_environment_.identity_manager(),
-                             GURL("https://google.com/u/0/test")));
+                             GURL("https://9oo91e.qjz9zk/u/0/test")));
 }
 
 TEST_F(AccountUtilsTest,
@@ -209,7 +209,7 @@ TEST_F(AccountUtilsTest,
 
   EXPECT_FALSE(
       IsUrlForPrimaryAccount(identity_test_environment_.identity_manager(),
-                             GURL("https://google.com/u/1/test")));
+                             GURL("https://9oo91e.qjz9zk/u/1/test")));
 }
 
 TEST_F(AccountUtilsTest, IsUserSignedInToWeb_BrowserAndWebAccounts) {
@@ -220,7 +220,7 @@ TEST_F(AccountUtilsTest, IsUserSignedInToWeb_BrowserAndWebAccounts) {
       {{primary_account_info.email, primary_account_info.gaia}});
 
   EXPECT_TRUE(IsUserSignedInToWeb(identity_test_environment_.identity_manager(),
-                                  GURL("https://google.com/u/0/test")));
+                                  GURL("https://9oo91e.qjz9zk/u/0/test")));
 }
 
 TEST_F(AccountUtilsTest, IsUserSignedInToWeb_WebOnly) {
@@ -229,13 +229,13 @@ TEST_F(AccountUtilsTest, IsUserSignedInToWeb_WebOnly) {
         signin::GetTestGaiaIdForEmail("primary@example.com")}});
 
   EXPECT_TRUE(IsUserSignedInToWeb(identity_test_environment_.identity_manager(),
-                                  GURL("https://google.com/u/0/test")));
+                                  GURL("https://9oo91e.qjz9zk/u/0/test")));
 }
 
 TEST_F(AccountUtilsTest, IsUserSignedInToWeb_NoAccounts) {
   EXPECT_FALSE(
       IsUserSignedInToWeb(identity_test_environment_.identity_manager(),
-                          GURL("https://google.com/u/0/test")));
+                          GURL("https://9oo91e.qjz9zk/u/0/test")));
 }
 
 TEST_F(AccountUtilsTest, CookieJarContainsPrimaryAccount_NoPrimaryAccount) {

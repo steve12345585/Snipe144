@@ -106,7 +106,7 @@ void CheckRestrictedUrls(const Extension* extension,
   const std::string& name = extension->name();
   const GURL chrome_settings_url(chrome::kChromeUISettingsURL);
   const GURL chrome_extension_url("chrome-extension://foo/bar.html");
-  const GURL google_url("https://www.google.com/");
+  const GURL google_url("https://www.9oo91e.qjz9zk/");
   const GURL self_url("chrome-extension://" + extension->id() + "/foo.html");
   const GURL invalid_url("chrome-debugger://foo/bar.html");
   const GURL chrome_untrusted_url(kChromeUntrustedURL);
@@ -195,15 +195,15 @@ TEST(PermissionsDataTest, EffectiveHostPermissions) {
                     ->GetEffectiveHostPermissions()
                     .patterns()
                     .size());
-  EXPECT_FALSE(hosts.MatchesURL(GURL("http://www.google.com")));
+  EXPECT_FALSE(hosts.MatchesURL(GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_FALSE(extension->permissions_data()
                    ->active_permissions()
                    .HasEffectiveAccessToAllHosts());
 
   extension = LoadManifest("effective_host_permissions", "one_host.json");
   hosts = extension->permissions_data()->GetEffectiveHostPermissions();
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.google.com")));
-  EXPECT_FALSE(hosts.MatchesURL(GURL("https://www.google.com")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.9oo91e.qjz9zk")));
+  EXPECT_FALSE(hosts.MatchesURL(GURL("https://www.9oo91e.qjz9zk")));
   EXPECT_FALSE(extension->permissions_data()
                    ->active_permissions()
                    .HasEffectiveAccessToAllHosts());
@@ -211,15 +211,15 @@ TEST(PermissionsDataTest, EffectiveHostPermissions) {
   extension = LoadManifest("effective_host_permissions",
                            "one_host_wildcard.json");
   hosts = extension->permissions_data()->GetEffectiveHostPermissions();
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://google.com")));
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://foo.google.com")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://9oo91e.qjz9zk")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://foo.9oo91e.qjz9zk")));
   EXPECT_FALSE(extension->permissions_data()
                    ->active_permissions()
                    .HasEffectiveAccessToAllHosts());
 
   extension = LoadManifest("effective_host_permissions", "two_hosts.json");
   hosts = extension->permissions_data()->GetEffectiveHostPermissions();
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.google.com")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.reddit.com")));
   EXPECT_FALSE(extension->permissions_data()
                    ->active_permissions()
@@ -228,8 +228,8 @@ TEST(PermissionsDataTest, EffectiveHostPermissions) {
   extension = LoadManifest("effective_host_permissions",
                            "https_not_considered.json");
   hosts = extension->permissions_data()->GetEffectiveHostPermissions();
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://google.com")));
-  EXPECT_TRUE(hosts.MatchesURL(GURL("https://google.com")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://9oo91e.qjz9zk")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("https://9oo91e.qjz9zk")));
   EXPECT_FALSE(extension->permissions_data()
                    ->active_permissions()
                    .HasEffectiveAccessToAllHosts());
@@ -237,7 +237,7 @@ TEST(PermissionsDataTest, EffectiveHostPermissions) {
   extension = LoadManifest("effective_host_permissions",
                            "two_content_scripts.json");
   hosts = extension->permissions_data()->GetEffectiveHostPermissions();
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://google.com")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://9oo91e.qjz9zk")));
   EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.reddit.com")));
   EXPECT_TRUE(extension->permissions_data()
                   ->active_permissions()
@@ -255,7 +255,7 @@ TEST(PermissionsDataTest, EffectiveHostPermissions) {
   hosts = extension->permissions_data()->GetEffectiveHostPermissions();
   EXPECT_TRUE(hosts.MatchesURL(GURL("http://test/")));
   EXPECT_FALSE(hosts.MatchesURL(GURL("https://test/")));
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.google.com")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(extension->permissions_data()
                   ->active_permissions()
                   .HasEffectiveAccessToAllHosts());
@@ -263,7 +263,7 @@ TEST(PermissionsDataTest, EffectiveHostPermissions) {
   extension = LoadManifest("effective_host_permissions", "all_hosts2.json");
   hosts = extension->permissions_data()->GetEffectiveHostPermissions();
   EXPECT_TRUE(hosts.MatchesURL(GURL("http://test/")));
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.google.com")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(extension->permissions_data()
                   ->active_permissions()
                   .HasEffectiveAccessToAllHosts());
@@ -272,7 +272,7 @@ TEST(PermissionsDataTest, EffectiveHostPermissions) {
   hosts = extension->permissions_data()->GetEffectiveHostPermissions();
   EXPECT_FALSE(hosts.MatchesURL(GURL("http://test/")));
   EXPECT_TRUE(hosts.MatchesURL(GURL("https://test/")));
-  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.google.com")));
+  EXPECT_TRUE(hosts.MatchesURL(GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(extension->permissions_data()
                   ->active_permissions()
                   .HasEffectiveAccessToAllHosts());
@@ -393,7 +393,7 @@ TEST(PermissionsDataTest, GetPermissionMessages_ManyHosts) {
       LoadManifest("permissions", "many-hosts.json");
   EXPECT_TRUE(VerifyOnePermissionMessage(
       extension->permissions_data(),
-      "Read and change your data on encrypted.google.com and www.google.com"));
+      "Read and change your data on encrypted.9oo91e.qjz9zk and www.9oo91e.qjz9zk"));
 }
 
 TEST(PermissionsDataTest, ExtensionScheme) {
@@ -418,14 +418,14 @@ TEST(PermissionsDataTest, ExtensionScheme) {
 class ExtensionScriptAndCaptureVisibleTest : public testing::Test {
  protected:
   ExtensionScriptAndCaptureVisibleTest()
-      : http_url("http://www.google.com"),
-        http_url_with_path("http://www.google.com/index.html"),
-        https_url("https://www.google.com"),
+      : http_url("http://www.9oo91e.qjz9zk"),
+        http_url_with_path("http://www.9oo91e.qjz9zk/index.html"),
+        https_url("https://www.9oo91e.qjz9zk"),
         example_com("https://example.com"),
         test_example_com("https://test.example.com"),
         sample_example_com("https://sample.example.com"),
         file_url("file:///foo/bar"),
-        favicon_url(GetFaviconURL("http://www.google.com")),
+        favicon_url(GetFaviconURL("http://www.9oo91e.qjz9zk")),
         extension_url("chrome-extension://" +
                       crx_file::id_util::GenerateIdForPath(
                           base::FilePath(FILE_PATH_LITERAL("foo")))),
@@ -969,38 +969,38 @@ TEST(PermissionsDataTest, ChromeWebstoreUrl) {
       normal_extension.get(), policy_extension.get(), unpacked_extension.get(),
   };
   const GURL kWebstoreUrls[] = {
-      GURL("https://chrome.google.com/webstore"),
-      GURL("https://chrome.google.com./webstore"),
-      GURL("https://chrome.google.com/webstore/category/extensions"),
-      GURL("https://chrome.google.com./webstore/category/extensions"),
-      GURL("https://chrome.google.com/webstore/search/foo"),
-      GURL("https://chrome.google.com./webstore/search/foo"),
-      GURL("https://chrome.google.com/webstore/detail/"
+      GURL("https://chrome.9oo91e.qjz9zk/webstore"),
+      GURL("https://chrome.9oo91e.qjz9zk./webstore"),
+      GURL("https://chrome.9oo91e.qjz9zk/webstore/category/extensions"),
+      GURL("https://chrome.9oo91e.qjz9zk./webstore/category/extensions"),
+      GURL("https://chrome.9oo91e.qjz9zk/webstore/search/foo"),
+      GURL("https://chrome.9oo91e.qjz9zk./webstore/search/foo"),
+      GURL("https://chrome.9oo91e.qjz9zk/webstore/detail/"
            "empty-new-tab-page/dpjamkmjmigaoobjbekmfgabipmfilij"),
-      GURL("https://chrome.google.com./webstore/detail/"
+      GURL("https://chrome.9oo91e.qjz9zk./webstore/detail/"
            "empty-new-tab-page/dpjamkmjmigaoobjbekmfgabipmfilij"),
-      GURL("https://chromewebstore.google.com"),
-      GURL("https://chromewebstore.google.com."),
-      GURL("https://chromewebstore.google.com/category/foo/bar"),
-      GURL("https://chromewebstore.google.com./category/foo/bar"),
-      GURL("https://chromewebstore.google.com/collection/foo"),
-      GURL("https://chromewebstore.google.com./collection/foo"),
-      GURL("https://chromewebstore.google.com/detail/"
+      GURL("https://chromewebstore.9oo91e.qjz9zk"),
+      GURL("https://chromewebstore.9oo91e.qjz9zk."),
+      GURL("https://chromewebstore.9oo91e.qjz9zk/category/foo/bar"),
+      GURL("https://chromewebstore.9oo91e.qjz9zk./category/foo/bar"),
+      GURL("https://chromewebstore.9oo91e.qjz9zk/collection/foo"),
+      GURL("https://chromewebstore.9oo91e.qjz9zk./collection/foo"),
+      GURL("https://chromewebstore.9oo91e.qjz9zk/detail/"
            "empty-new-tab-page/dpjamkmjmigaoobjbekmfgabipmfilij"),
-      GURL("https://chromewebstore.google.com/search/foo"),
-      GURL("https://chromewebstore.google.com/user/installed"),
-      GURL("https://chromewebstore.google.com/user/library"),
-      GURL("https://chromewebstore.google.com/report/"
+      GURL("https://chromewebstore.9oo91e.qjz9zk/search/foo"),
+      GURL("https://chromewebstore.9oo91e.qjz9zk/user/installed"),
+      GURL("https://chromewebstore.9oo91e.qjz9zk/user/library"),
+      GURL("https://chromewebstore.9oo91e.qjz9zk/report/"
            "dpjamkmjmigaoobjbekmfgabipmfilij"),
 
       // Unintuitively, the script blocking also applies to deeper subdomains
-      // and other paths on chrome.google.com.
+      // and other paths on chrome.9oo91e.qjz9zk.
       // TODO(crbug.com/40235977): We probably want to adjust the logic so these
       // are not the case, but it's better to have the current behavior
       // explicitly documented in tests for now.
-      GURL("https://foo.chrome.google.com/webstore"),
-      GURL("https://foo.bar.chromewebstore.google.com"),
-      GURL("https://chrome.google.com/foo"),
+      GURL("https://foo.chrome.9oo91e.qjz9zk/webstore"),
+      GURL("https://foo.bar.chromewebstore.9oo91e.qjz9zk"),
+      GURL("https://chrome.9oo91e.qjz9zk/foo"),
   };
 
   const int kTabId = 1;
@@ -1008,16 +1008,16 @@ TEST(PermissionsDataTest, ChromeWebstoreUrl) {
   URLPatternSet tab_hosts;
   tab_hosts.AddOrigin(
       UserScript::ValidUserScriptSchemes(),
-      GURL("https://chrome.google.com/webstore").DeprecatedGetOriginAsURL());
+      GURL("https://chrome.9oo91e.qjz9zk/webstore").DeprecatedGetOriginAsURL());
   tab_hosts.AddOrigin(
       UserScript::ValidUserScriptSchemes(),
-      GURL("https://chrome.google.com./webstore").DeprecatedGetOriginAsURL());
+      GURL("https://chrome.9oo91e.qjz9zk./webstore").DeprecatedGetOriginAsURL());
   tab_hosts.AddOrigin(
       UserScript::ValidUserScriptSchemes(),
-      GURL("https://chromewebstore.google.com/").DeprecatedGetOriginAsURL());
+      GURL("https://chromewebstore.9oo91e.qjz9zk/").DeprecatedGetOriginAsURL());
   tab_hosts.AddOrigin(
       UserScript::ValidUserScriptSchemes(),
-      GURL("https://chromewebstore.google.com./").DeprecatedGetOriginAsURL());
+      GURL("https://chromewebstore.9oo91e.qjz9zk./").DeprecatedGetOriginAsURL());
   PermissionSet tab_permissions(APIPermissionSet(), ManifestPermissionSet(),
                                 tab_hosts.Clone(), tab_hosts.Clone());
   for (const Extension* extension : extensions) {

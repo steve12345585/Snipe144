@@ -62,7 +62,7 @@ FakeRealTimeUrlLookupService::GetClientMetadata() const {
 
 std::string safe_browsing::testing::FakeRealTimeUrlLookupService::
     GetContentAreaAccountEmail(const GURL& tab_url) const {
-  return "content_area_account_email@gmail.com";
+  return "content_area_account_email@9ma1l.qjz9zk";
 }
 
 std::string FakeRealTimeUrlLookupService::GetMetricSuffix() const {

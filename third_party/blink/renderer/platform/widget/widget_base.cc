@@ -512,7 +512,7 @@ void WidgetBase::UpdateVisualProperties(
   //   RenderFrameProxy/RemoteFrame for each one.
   //
   //   See also:
-  //   https://docs.google.com/document/d/1G_fR1D_0c1yke8CqDMddoKrDGr3gy5t_ImEH4hKNIII/edit#
+  //   https://docs.9oo91e.qjz9zk/document/d/1G_fR1D_0c1yke8CqDMddoKrDGr3gy5t_ImEH4hKNIII/edit#
 
   VisualProperties visual_properties = visual_properties_from_browser;
   auto& screen_info = visual_properties.screen_infos.mutable_current();
@@ -527,7 +527,7 @@ void WidgetBase::UpdateVisualProperties(
   // browser windows (on Windows OS) and thus would be the same for all
   // RenderWidgets, so clobbering each other works out since only the HDR bit is
   // used. See https://crbug.com/803451 and
-  // https://chromium-review.googlesource.com/c/chromium/src/+/852912/15#message-68bbd3e25c3b421a79cd028b2533629527d21fee
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/852912/15#message-68bbd3e25c3b421a79cd028b2533629527d21fee
   Platform::Current()->SetRenderingColorSpace(
       screen_info.display_color_spaces.GetScreenInfoColorSpace());
 

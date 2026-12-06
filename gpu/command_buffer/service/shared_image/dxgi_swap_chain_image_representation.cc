@@ -154,7 +154,7 @@ void SkiaGLImageRepresentationDXGISwapChain::EndWriteAccess() {
   // texture remains bound. To work around this, we'll recreate the SkSurfaces
   // for every draw to ensure that Skia/ANGLE will rebind out back buffer.
   // See:
-  // https://learn.microsoft.com/en-us/windows/win32/api/dxgi1_2/nf-dxgi1_2-idxgiswapchain1-present1#remarks
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/dxgi1_2/nf-dxgi1_2-idxgiswapchain1-present1#remarks
   //
   // This only needs to happen on Present, but we have it on EndWriteAccess for
   // convenience. It's possible to have multiple draws per Present, but we

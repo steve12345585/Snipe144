@@ -15,7 +15,7 @@ namespace captions {
 // This class has no knowledge of future partial results.  It simply
 // receives one partial at a time and is forced to make a prediction on
 // the number of stable tokens using only the past partial results.
-// Implementation based off of https://goto.google.com/w2t.
+// Implementation based off of https://goto.9oo91e.qjz9zk/w2t.
 class GreedyTextStabilizer {
  public:
   // Initializes min_token_frequency and sets it to 0 if it is non-negative.

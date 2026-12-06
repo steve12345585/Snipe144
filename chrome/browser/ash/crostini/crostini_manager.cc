@@ -225,7 +225,7 @@ void EmitTimeInStageHistogram(base::TimeDelta duration,
 vm_tools::concierge::VmInfo::VmType ToConciergeServiceVmType(
     vm_tools::apps::VmType type) {
   // Keep in sync with
-  // https://source.chromium.org/chromiumos/chromiumos/codesearch/+/HEAD:src/platform2/vm_tools/concierge/vm_util.cc;l=1303
+  // https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/HEAD:src/platform2/vm_tools/concierge/vm_util.cc;l=1303
   using VmType = vm_tools::concierge::VmInfo::VmType;
   using AppsVmType = vm_tools::apps::VmType;
   switch (type) {

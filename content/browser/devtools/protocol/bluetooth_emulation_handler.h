@@ -18,7 +18,7 @@ namespace content::protocol {
 // Class that implements the BluetoothEmulation domain, to allow
 // configuring virtual Bluetooth devices to test the web-bluetooth API.
 // See
-// [device/bluetooth/test/README.md](https://chromium.googlesource.com/chromium/src/+/main/device/bluetooth/test/README.md)
+// [device/bluetooth/test/README.md](https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/device/bluetooth/test/README.md)
 class CONTENT_EXPORT BluetoothEmulationHandler
     : public DevToolsDomainHandler,
       public BluetoothEmulation::Backend,

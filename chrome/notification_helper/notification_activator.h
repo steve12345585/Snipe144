@@ -25,7 +25,7 @@ class NotificationActivator
 
   // Called when a user interacts with a toast in the Windows action center.
   // For the meaning of the input parameters, see
-  // https://msdn.microsoft.com/library/windows/desktop/mt643712.aspx
+  // https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/mt643712.aspx
   IFACEMETHODIMP Activate(LPCWSTR app_user_model_id,
                           LPCWSTR invoked_args,
                           const NOTIFICATION_USER_INPUT_DATA* data,

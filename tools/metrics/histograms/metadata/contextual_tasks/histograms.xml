@@ -10,13 +10,13 @@ content_extraction histograms along with a detailed description for each
 histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -25,8 +25,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.ActiveTab.UserAction.LinkClicked"
     enum="Boolean" expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a user clicks on a link embedded in the active tab shown
     alongside the contextual tasks panel. Always recorded as true.
@@ -35,8 +35,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.ActiveTasksCount" units="count"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of active tasks (tasks that are open in a full tab or in
     the side panel). This is recorded every time a task is created on the local
@@ -46,8 +46,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.AiPage.NavigationInterceptionSource"
     enum="ContextualTasksEntrypointSource" expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a navigation to an AI page is intercepted in the
     contextual tasks framework. Records the source of the initial entrypoint.
@@ -57,8 +57,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ContextualTasks.AiResponse.UserAction.LinkClicked.{ContextualTasksUiSurface}"
     enum="Boolean" expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a user clicks on a link embedded in the AI response on
     the contextual tasks page. Split out by the contextual tasks form factor
@@ -76,8 +76,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.ContextCalculationLatency" units="ms"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is made in the contextual tasks framework and
     context was calculated successfully. Records the duration it took to
@@ -87,8 +87,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.ContextDeterminationStatus"
     enum="ContextualTasksContextDeterminationStatus" expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is entered by the user (before being sent) in
     the contextual tasks framework. Records the status of context determination
@@ -98,8 +98,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.DurationSinceLastActive"
     units="seconds" expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks.
     Records seconds (upto 3600) since each of the tab was active.
@@ -108,8 +108,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.EmbeddingSimilarityScore"
     units="count" expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks.
     Records 100*best_similarity_score between query embeddings and passage
@@ -119,8 +119,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.ExplicitTabsCount" units="count"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks
     framework and context was calculated successfully. Records the number of
@@ -131,8 +131,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.MatchingWordsCount" units="count"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks
     framework and context was calculated successfully. Records the number of
@@ -142,8 +142,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.RelevantTabsCount" units="count"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks
     framework and context was calculated successfully. Records the number of
@@ -153,8 +153,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.TabExcessCount" units="count"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks
     framework and context was calculated successfully. Records the number of
@@ -165,8 +165,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.TabOverlapCount" units="count"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks
     framework and context was calculated successfully. Records the number of
@@ -177,8 +177,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.TabOverlapPercentage" units="%"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks
     framework and context was calculated successfully. Records the percentage of
@@ -191,8 +191,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.Context.TabScore" units="count"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>abhayprakash@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>abhayprakash@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a query is successfully made in the contextual tasks
     framework when using multi-signal scoring. Records the final computed score
@@ -202,9 +202,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.TabAffiliationCount" units="count"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>nyquist@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>nyquist@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a tab is affiliated with a task. Records the number of
     tabs that are affiliated with the task that has the new affilation.
@@ -213,8 +213,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.TabChange.UserAction{ActionType}"
     enum="Boolean" expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a tab change occurs and affects the contextual tasks
     panel state. {ActionType} Always recorded as true.
@@ -237,8 +237,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.WebUI.OAuthError"
     units="GoogleServiceAuthError" expires_after="2026-06-01">
-  <owner>mercerd@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>mercerd@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the OAuth error when a token is requested for use in the embedded
     page of the WebUI. &quot;None&quot; indicates that the request was
@@ -248,8 +248,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.WebUI.UserAction{ActionType}" enum="Boolean"
     expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time the user interacted with the contextual tasks web UI
     directly. {ActionType} Always recorded as true.
@@ -271,8 +271,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextualTasks.{EntrypointType}.UserAction{ActionType}"
     enum="Boolean" expires_after="2026-03-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-contextual-tasks-eng@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-contextual-tasks-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time the user interacted with the {EntrypointType}.
     {ActionType} Always recorded as true.

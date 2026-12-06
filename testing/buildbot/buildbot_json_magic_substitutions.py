@@ -450,7 +450,7 @@ def GPUWebGLRuntimeFile(test_config, _, tester_config):
 #
 # Adding a new substitution or changing the implementation of one requires a
 # corresponding change to the magic_args.star file, which is now located at
-# chromium.googlesource.com/infra/chromium/+/HEAD/starlark-libs/chromium-luci
+# chromium.9oo91esource.qjz9zk/infra/chromium/+/HEAD/starlark-libs/chromium-luci
 #
 # First a change to update magic_args.star should be submitted, then a CL can be
 # made that updates the @chromium-luci pin in PACKAGE.star to use the new

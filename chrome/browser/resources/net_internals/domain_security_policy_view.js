@@ -15,7 +15,7 @@ let instance = null;
  * This UI allows a user to query and update the browser's list of per-domain
  * security policies. These policies include:
  * - HSTS: HTTPS Strict Transport Security. A way for sites to elect to always
- *   use HTTPS. See https://www.chromium.org/hsts
+ *   use HTTPS. See https://www.ch40m1um.qjz9zk/hsts
  * - PKP. A way for sites to pin to specific certification authorities. Only
  * available via manual preloading.
  */

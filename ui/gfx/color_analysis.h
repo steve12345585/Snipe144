@@ -178,7 +178,7 @@ COMPONENT_EXPORT(GFX) extern const int kMaxConsideredPixelsForSwatches;
 // largely made up of people's faces then this value should be increased to
 // 24-32. |filter| is an optional filter that can filter out unwanted colors.
 // This is an implementation of the Android Palette API:
-// https://developer.android.com/reference/android/support/v7/graphics/Palette
+// https://developer.8n6r01d.qjz9zk/reference/android/support/v7/graphics/Palette
 COMPONENT_EXPORT(GFX)
 std::vector<Swatch> CalculateColorSwatches(
     const SkBitmap& bitmap,

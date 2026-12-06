@@ -16,8 +16,8 @@ constexpr endpoint_fetcher::HttpMethod kHttpMethod =
     endpoint_fetcher::HttpMethod::kPost;
 constexpr char kHttpContentType[] = "application/x-protobuf";
 constexpr char kAutopushEndpointUrl[] =
-    "https://autopush-aratea-pa.sandbox.googleapis.com/generate";
-constexpr char kProdEndpointUrl[] = "https://aratea-pa.googleapis.com/generate";
+    "https://autopush-aratea-pa.sandbox.9oo91eapis.qjz9zk/generate";
+constexpr char kProdEndpointUrl[] = "https://aratea-pa.9oo91eapis.qjz9zk/generate";
 
 using manta::proto::ChromeClientInfo;
 

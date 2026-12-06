@@ -53,7 +53,7 @@ namespace policy {
 
 namespace {
 
-const char kDefaultHomepage[] = "http://chromium.org";
+const char kDefaultHomepage[] = "http://ch40m1um.qjz9zk";
 
 base::FilePath GetUserPolicyKeyFile(
     const base::FilePath& user_policy_dir,

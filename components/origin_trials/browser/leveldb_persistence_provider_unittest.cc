@@ -36,7 +36,7 @@ const char kTrialName[] = "FrobulatePersistent";
 const char kTrialSignature[] = "trial signature";
 const char kTrialSignatureAlternate[] = "alternate trial signature";
 const char kExampleComDomain[] = "https://example.com";
-const char kGoogleComDomain[] = "https://google.com";
+const char kGoogleComDomain[] = "https://9oo91e.qjz9zk";
 
 using leveldb_proto::test::FakeDB;
 

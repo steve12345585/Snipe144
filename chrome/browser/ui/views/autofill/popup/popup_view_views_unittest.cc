@@ -1602,9 +1602,9 @@ TEST_F(PopupViewViewsTest, ComposeSuggestion_EscapeClosesComposePopup) {
 // Ensure that the voice_over value of suggestions is presented to the
 // accessibility layer.
 TEST_F(PopupViewViewsTest, VoiceOverTest) {
-  const std::u16string voice_over_value = u"Password for user@gmail.com";
+  const std::u16string voice_over_value = u"Password for user@9ma1l.qjz9zk";
   // Create a realistic suggestion for a password.
-  Suggestion suggestion(u"user@gmail.com", SuggestionType::kAutocompleteEntry);
+  Suggestion suggestion(u"user@9ma1l.qjz9zk", SuggestionType::kAutocompleteEntry);
   suggestion.voice_over = voice_over_value;
   suggestion.labels = {{Suggestion::Text(u"\u2022\u2022\u2022\u2022")}};
   suggestion.additional_label = u"example.com";

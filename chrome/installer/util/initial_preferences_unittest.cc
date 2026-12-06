@@ -172,8 +172,8 @@ TEST_F(InitialPreferencesTest, FirstRunTabs) {
       "something here": true
     },
     "first_run_tabs": [
-      "http://google.com/f1",
-      "https://google.com/f2",
+      "http://9oo91e.qjz9zk/f1",
+      "https://9oo91e.qjz9zk/f2",
       "new_tab_page"
     ]
   })";
@@ -183,8 +183,8 @@ TEST_F(InitialPreferencesTest, FirstRunTabs) {
   typedef std::vector<std::string> TabsVector;
   TabsVector tabs = prefs.GetFirstRunTabs();
   ASSERT_EQ(3u, tabs.size());
-  EXPECT_EQ("http://google.com/f1", tabs[0]);
-  EXPECT_EQ("https://google.com/f2", tabs[1]);
+  EXPECT_EQ("http://9oo91e.qjz9zk/f1", tabs[0]);
+  EXPECT_EQ("https://9oo91e.qjz9zk/f2", tabs[1]);
   EXPECT_EQ("new_tab_page", tabs[2]);
 }
 
@@ -281,7 +281,7 @@ TEST_F(InitialPreferencesTest, ValidateBookmarksJSON) {
           {
             "name": "ABC",
             "type": "url",
-            "url": "https://google.com"
+            "url": "https://9oo91e.qjz9zk"
           },
           {
             "name": "Folder1",
@@ -290,12 +290,12 @@ TEST_F(InitialPreferencesTest, ValidateBookmarksJSON) {
               {
                 "name": "ABC",
                 "type": "url",
-                "url": "https://google.com"
+                "url": "https://9oo91e.qjz9zk"
               },
               {
                 "name": "XYZ",
                 "type": "url",
-                "url": "https://facebook.com"
+                "url": "https://f8c3b00k.qjz9zk"
               }
             ]
           }
@@ -321,7 +321,7 @@ TEST_F(InitialPreferencesTest, ValidateBookmarksJSON) {
   ASSERT_TRUE(first_child);
   EXPECT_EQ(*first_child->FindString("name"), "ABC");
   EXPECT_EQ(*first_child->FindString("type"), "url");
-  EXPECT_EQ(*first_child->FindString("url"), "https://google.com");
+  EXPECT_EQ(*first_child->FindString("url"), "https://9oo91e.qjz9zk");
 
   const base::Value::Dict* second_child = (*children)[1].GetIfDict();
   ASSERT_TRUE(second_child);

@@ -56,7 +56,7 @@ using testing::VariantWith;
 using testing::WithArg;
 using JobId = PasswordStoreAndroidBackendDispatcherBridge::JobId;
 
-constexpr char kTestAccount[] = "test@gmail.com";
+constexpr char kTestAccount[] = "test@9ma1l.qjz9zk";
 const std::u16string kTestUsername(u"Todd Tester");
 const std::u16string kTestPassword(u"S3cr3t");
 constexpr char kTestUrl[] = "https://example.com";
@@ -304,7 +304,7 @@ TEST_F(PasswordStoreAndroidAccountBackendTest, FillMatchingLoginsNoPSL) {
       CreateTestLogin(kTestUsername, kTestPassword, TestURL1, kTestDateCreated);
   PasswordForm matching_federated = CreateTestLogin(
       kTestUsername, kTestPassword,
-      "federation://secondexample.com/google.com/", kTestDateCreated);
+      "federation://secondexample.com/9oo91e.qjz9zk/", kTestDateCreated);
   PasswordForm not_matching =
       CreateTestLogin(kTestUsername, kTestPassword,
                       "https://mobile.secondexample.com/", kTestDateCreated);
@@ -362,7 +362,7 @@ TEST_F(PasswordStoreAndroidAccountBackendTest, FillMatchingLoginsPSL) {
                       "https://nomatchfirstexample.com/", kTestDateCreated);
   PasswordForm psl_matching_federated = CreateTestLogin(
       kTestUsername, kTestPassword,
-      "federation://mobile.secondexample.com/google.com/", kTestDateCreated);
+      "federation://mobile.secondexample.com/9oo91e.qjz9zk/", kTestDateCreated);
 
   const JobId kSecondJobId{1338};
   EXPECT_CALL(*bridge_helper(), GetLoginsForSignonRealm)
@@ -396,7 +396,7 @@ TEST_F(PasswordStoreAndroidAccountBackendTest,
   EXPECT_CALL(*bridge_helper(), GetLoginsForSignonRealm)
       .WillOnce(Return(kFirstJobId));
 
-  std::string TestURL1("https://google.com");
+  std::string TestURL1("https://9oo91e.qjz9zk");
 
   std::vector<PasswordFormDigest> forms;
   forms.push_back(PasswordFormDigest(PasswordForm::Scheme::kHtml, TestURL1,
@@ -406,10 +406,10 @@ TEST_F(PasswordStoreAndroidAccountBackendTest,
 
   // Imitate login retrieval.
   PasswordForm exact_match = CreateTestLogin(
-      kTestUsername, kTestPassword, "https://google.com/", kTestDateCreated);
+      kTestUsername, kTestPassword, "https://9oo91e.qjz9zk/", kTestDateCreated);
   PasswordForm psl_match =
       CreateTestLogin(kTestUsername, kTestPassword,
-                      "https://accounts.google.com/", kTestDateCreated);
+                      "https://accounts.9oo91e.qjz9zk/", kTestDateCreated);
 
   // Retrieving logins for the last form should trigger the final callback.
   EXPECT_CALL(mock_reply,

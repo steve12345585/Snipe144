@@ -47,38 +47,38 @@ TEST(ContentSettingsPatternParserTest, ParsePatterns) {
   EXPECT_CALL(builder, WithScheme("http"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  EXPECT_CALL(builder, WithHost("www.youtube.com"))
+  EXPECT_CALL(builder, WithHost("www.y0u1ub3.qjz9zk"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
   EXPECT_CALL(builder, WithPort("8080"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("http://www.youtube.com:8080",
+  content_settings::PatternParser::Parse("http://www.y0u1ub3.qjz9zk:8080",
                                          &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   EXPECT_CALL(builder, WithSchemeWildcard())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  EXPECT_CALL(builder, WithHost("www.gmail.com"))
+  EXPECT_CALL(builder, WithHost("www.9ma1l.qjz9zk"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
   EXPECT_CALL(builder, WithPort("80"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("*://www.gmail.com:80", &builder);
+  content_settings::PatternParser::Parse("*://www.9ma1l.qjz9zk:80", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   EXPECT_CALL(builder, WithScheme("http"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  EXPECT_CALL(builder, WithHost("www.gmail.com"))
+  EXPECT_CALL(builder, WithHost("www.9ma1l.qjz9zk"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
   EXPECT_CALL(builder, WithPortWildcard())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("http://www.gmail.com:*", &builder);
+  content_settings::PatternParser::Parse("http://www.9ma1l.qjz9zk:*", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   EXPECT_CALL(builder, WithScheme("http"))
@@ -86,13 +86,13 @@ TEST(ContentSettingsPatternParserTest, ParsePatterns) {
       .WillOnce(::testing::Return(&builder));
   EXPECT_CALL(builder, WithDomainWildcard())
       .WillOnce(::testing::Return(&builder));
-  EXPECT_CALL(builder, WithHost("google.com"))
+  EXPECT_CALL(builder, WithHost("9oo91e.qjz9zk"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
   EXPECT_CALL(builder, WithPort("80"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("http://[*.]google.com:80", &builder);
+  content_settings::PatternParser::Parse("http://[*.]9oo91e.qjz9zk:80", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   EXPECT_CALL(builder, WithScheme("https"))
@@ -123,25 +123,25 @@ TEST(ContentSettingsPatternParserTest, ParsePatterns) {
   EXPECT_CALL(builder, WithSchemeWildcard())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  EXPECT_CALL(builder, WithHost("www.youtube.com"))
+  EXPECT_CALL(builder, WithHost("www.y0u1ub3.qjz9zk"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
   EXPECT_CALL(builder, WithPort("8080"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("www.youtube.com:8080", &builder);
+  content_settings::PatternParser::Parse("www.y0u1ub3.qjz9zk:8080", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   EXPECT_CALL(builder, WithSchemeWildcard())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  EXPECT_CALL(builder, WithHost("www.youtube.com"))
+  EXPECT_CALL(builder, WithHost("www.y0u1ub3.qjz9zk"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
   EXPECT_CALL(builder, WithPortWildcard())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("www.youtube.com", &builder);
+  content_settings::PatternParser::Parse("www.y0u1ub3.qjz9zk", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   EXPECT_CALL(builder, WithSchemeWildcard())
@@ -150,13 +150,13 @@ TEST(ContentSettingsPatternParserTest, ParsePatterns) {
   EXPECT_CALL(builder, WithDomainWildcard())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  EXPECT_CALL(builder, WithHost("youtube.com"))
+  EXPECT_CALL(builder, WithHost("y0u1ub3.qjz9zk"))
       .Times(1)
       .WillOnce(::testing::Return(&builder));
   EXPECT_CALL(builder, WithPortWildcard())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("[*.]youtube.com", &builder);
+  content_settings::PatternParser::Parse("[*.]y0u1ub3.qjz9zk", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   // Test invalid patterns
@@ -166,7 +166,7 @@ TEST(ContentSettingsPatternParserTest, ParsePatterns) {
   EXPECT_CALL(builder, Invalid())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("*youtube.com", &builder);
+  content_settings::PatternParser::Parse("*y0u1ub3.qjz9zk", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   EXPECT_CALL(builder, WithSchemeWildcard())
@@ -175,7 +175,7 @@ TEST(ContentSettingsPatternParserTest, ParsePatterns) {
   EXPECT_CALL(builder, Invalid())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("*.youtube.com", &builder);
+  content_settings::PatternParser::Parse("*.y0u1ub3.qjz9zk", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   EXPECT_CALL(builder, WithSchemeWildcard())
@@ -184,19 +184,19 @@ TEST(ContentSettingsPatternParserTest, ParsePatterns) {
   EXPECT_CALL(builder, Invalid())
       .Times(1)
       .WillOnce(::testing::Return(&builder));
-  content_settings::PatternParser::Parse("www.youtube.com*", &builder);
+  content_settings::PatternParser::Parse("www.y0u1ub3.qjz9zk*", &builder);
   ::testing::Mock::VerifyAndClear(&builder);
 
   // Tests for superfluous dot after domain wildcard
   {
     auto real_builder = ContentSettingsPattern::CreateBuilder();
-    content_settings::PatternParser::Parse("[*.].youtube.com",
+    content_settings::PatternParser::Parse("[*.].y0u1ub3.qjz9zk",
                                            real_builder.get());
     EXPECT_FALSE(real_builder->Build().IsValid());
   }
   {
     auto real_builder = ContentSettingsPattern::CreateBuilder();
-    content_settings::PatternParser::Parse("[*.]%2Eyoutube.com",
+    content_settings::PatternParser::Parse("[*.]%2Ey0u1ub3.qjz9zk",
                                            real_builder.get());
     EXPECT_FALSE(real_builder->Build().IsValid());
   }
@@ -403,9 +403,9 @@ TEST(ContentSettingsPatternParserTest,
 TEST(ContentSettingsPatternParserTest, SerializePatterns) {
   ContentSettingsPattern::PatternParts parts;
   parts.scheme = "http";
-  parts.host = "www.youtube.com";
+  parts.host = "www.y0u1ub3.qjz9zk";
   parts.port = "8080";
-  EXPECT_STREQ("http://www.youtube.com:8080",
+  EXPECT_STREQ("http://www.y0u1ub3.qjz9zk:8080",
                content_settings::PatternParser::ToString(parts).c_str());
 
   parts = ContentSettingsPattern::PatternParts();
@@ -436,7 +436,7 @@ TEST(ContentSettingsPatternParserTest, SerializePatterns) {
 TEST(ContentSettingsPatternParserTest, IdempotencyOfCanonicalization) {
   const std::string pattern_specs[] = {
       "abc",
-      "https://chromium.org",
+      "https://ch40m1um.qjz9zk",
       "file:///foo/",
       "file:///foo/:/bar/:/baz",
       "https://foo/:/bar/:/baz",

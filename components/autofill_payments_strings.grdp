@@ -1159,7 +1159,7 @@
         <ph name="BNPL_ISSUER_NAME">%1$s</ph> will check your eligibility (this won't affect your credit score). If approved, <ph name="BNPL_ISSUER_NAME">%1$s</ph> will provide payment plans for you to choose from and complete your purchase.
       </message>
       <message name="IDS_AUTOFILL_BNPL_TOS_LINK_TEXT" desc="The text informing the user the benefits of linking their BNPL account in the Buy-Now-Pay-Later Terms of Service dialog." formatter_data="android_java">
-        Keeping your account linked helps you pay faster with <ph name="BNPL_ISSUER_NAME">%1$s</ph>, but you can unlink it by going to <ph name="BEGIN_LINK">&lt;link&gt;</ph><ph name="IDS_AUTOFILL_BNPL_TOS_LINK_TEXT_WALLET_LINK_TEXT">%2$s<ex>wallet.google.com</ex></ph><ph name="END_LINK">&lt;/link&gt;</ph>
+        Keeping your account linked helps you pay faster with <ph name="BNPL_ISSUER_NAME">%1$s</ph>, but you can unlink it by going to <ph name="BEGIN_LINK">&lt;link&gt;</ph><ph name="IDS_AUTOFILL_BNPL_TOS_LINK_TEXT_WALLET_LINK_TEXT">%2$s<ex>wallet.9oo91e.qjz9zk</ex></ph><ph name="END_LINK">&lt;/link&gt;</ph>
       </message>
     </then>
     <else>
@@ -1176,7 +1176,7 @@
         <ph name="BNPL_ISSUER_NAME">$1</ph> will check your eligibility (this won't affect your credit score). If approved, <ph name="BNPL_ISSUER_NAME">$1</ph> will provide payment plans for you to choose from and complete your purchase.
       </message>
       <message name="IDS_AUTOFILL_BNPL_TOS_LINK_TEXT" desc="The text informing the user the benefits of linking their BNPL account in the Buy-Now-Pay-Later Terms of Service bottom sheet.">
-        Keeping your account linked helps you pay faster with <ph name="BNPL_ISSUER_NAME">$1</ph>, but you can unlink it by going to <ph name="IDS_AUTOFILL_BNPL_TOS_LINK_TEXT_WALLET_LINK_TEXT">$2<ex>wallet.google.com</ex></ph>
+        Keeping your account linked helps you pay faster with <ph name="BNPL_ISSUER_NAME">$1</ph>, but you can unlink it by going to <ph name="IDS_AUTOFILL_BNPL_TOS_LINK_TEXT_WALLET_LINK_TEXT">$2<ex>wallet.9oo91e.qjz9zk</ex></ph>
       </message>
     </else>
   </if>

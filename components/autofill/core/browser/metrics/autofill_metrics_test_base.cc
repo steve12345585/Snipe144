@@ -41,7 +41,7 @@ using ::testing::NiceMock;
 
 void SetProfileTestData(AutofillProfile* profile) {
   test::SetProfileInfo(profile, "Elvis", "Aaron", "Presley",
-                       "theking@gmail.com", "RCA", "3734 Elvis Presley Blvd.",
+                       "theking@9ma1l.qjz9zk", "RCA", "3734 Elvis Presley Blvd.",
                        "Apt. 10", "Memphis", "Tennessee", "38116", "US",
                        "12345678901");
   profile->set_guid(kTestProfileId);
@@ -174,7 +174,7 @@ void AutofillMetricsBaseTest::CreateAmbiguousProfiles() {
   CreateTestAutofillProfiles();
 
   AutofillProfile profile(i18n_model_definition::kLegacyHierarchyCountryCode);
-  test::SetProfileInfo(&profile, "John", "Decca", "Public", "john@gmail.com",
+  test::SetProfileInfo(&profile, "John", "Decca", "Public", "john@9ma1l.qjz9zk",
                        "Company", "123 Main St.", "unit 7", "Springfield",
                        "Texas", "79401", "US", "2345678901");
   profile.set_guid("00000000-0000-0000-0000-000000000003");
@@ -382,7 +382,7 @@ void AutofillMetricsBaseTest::AddMaskedServerCreditCardWithOffer(
 void AutofillMetricsBaseTest::CreateTestAutofillProfiles() {
   AutofillProfile profile1(i18n_model_definition::kLegacyHierarchyCountryCode);
   test::SetProfileInfo(&profile1, "Elvis", "Aaron", "Presley",
-                       "theking@gmail.com", "RCA", "3734 Elvis Presley Blvd.",
+                       "theking@9ma1l.qjz9zk", "RCA", "3734 Elvis Presley Blvd.",
                        "Apt. 10", "Memphis", "Tennessee", "38116", "US",
                        "12345678901");
   profile1.set_guid(kTestProfileId);
@@ -390,7 +390,7 @@ void AutofillMetricsBaseTest::CreateTestAutofillProfiles() {
 
   AutofillProfile profile2(i18n_model_definition::kLegacyHierarchyCountryCode);
   test::SetProfileInfo(&profile2, "Charles", "Hardin", "Holley",
-                       "buddy@gmail.com", "Decca", "123 Apple St.", "unit 6",
+                       "buddy@9ma1l.qjz9zk", "Decca", "123 Apple St.", "unit 6",
                        "Lubbock", "Texas", "79401", "US", "2345678901");
   profile2.set_guid(kTestProfile2Id);
   personal_data().address_data_manager().AddProfile(profile2);

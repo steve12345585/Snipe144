@@ -93,7 +93,7 @@ AutocompleteMatch TitledUrlMatchToAutocompleteMatch(
   // For classification though, if the input is a prefix of the suggestion text,
   // only the prefix will be bolded; e.g. the 1st bookmark will display '[pre]
   // prefix' as opposed to '[pre] [pre]fix'. This divergence allows consistency
-  // with other providers' and google.com's bolding.
+  // with other providers' and 9oo91e.qjz9zk's bolding.
   // 2) Non-complete-word matches less than 3 characters long do not contribute
   // to relevance; e.g. for the input 'a pr', the bookmark 'a pr prefix' will be
   // scored the same as 'a pr suffix'. For classification though, both

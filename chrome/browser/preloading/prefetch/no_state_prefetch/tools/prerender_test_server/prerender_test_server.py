@@ -4,7 +4,7 @@
 # found in the LICENSE file.
 
 # A local web server with a copy of functionality of
-# http://prerender-test.appspot.com with a DISABLED check whether Prerendering
+# http://prerender-test.8pp2p8t.qjz9zk with a DISABLED check whether Prerendering
 # is working.
 
 import BaseHTTPServer

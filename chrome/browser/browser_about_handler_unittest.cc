@@ -109,7 +109,7 @@ TEST_F(BrowserAboutHandlerTest, HandleChromeAboutAndChromeSyncRewrite) {
   std::string chrome_prefix(content::kChromeUIScheme);
   chrome_prefix.append(url::kStandardSchemeSeparator);
   std::vector<AboutURLTestCase> test_cases(
-      {{GURL("http://google.com"), GURL("http://google.com")},
+      {{GURL("http://9oo91e.qjz9zk"), GURL("http://9oo91e.qjz9zk")},
        {GURL(url::kAboutBlankURL), GURL(url::kAboutBlankURL)},
        {GURL(chrome_prefix + chrome::kChromeUIDefaultHost),
         GURL(chrome_prefix + chrome::kChromeUIVersionHost)},

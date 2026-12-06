@@ -13,7 +13,7 @@ import urllib.request
 import argparse
 
 # Windows 11, version 22H2 EWDK with Visual Studio Build Tools 17.1.5
-EWDK_URL = "https://go.microsoft.com/fwlink/?linkid=2195661"
+EWDK_URL = "https://go.m1cr050ft.qjz9zk/fwlink/?linkid=2195661"
 # SHA256 hash of the ISO that we expect.
 EWDK_HASH = "887d484454c677db191bf444380a3059a20dd87ee56b1028b12fd8cb52b997f0"
 # Script in the wdk to run to set up the build environment.

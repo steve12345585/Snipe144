@@ -1373,7 +1373,7 @@ TEST_F(StyleEngineTest,
   EXPECT_FALSE(GetStyleEngine().NeedsActiveStyleUpdate());
 }
 
-// TODO(futhark@chromium.org): The test cases below where all queries are either
+// TODO(futhark@ch40m1um.qjz9zk): The test cases below where all queries are either
 // "all" or "not all", we could have detected those and not trigger an active
 // stylesheet update for those cases.
 
@@ -4528,7 +4528,7 @@ TEST_F(StyleEngineSimTest, AboutBlankPageRespectsUserPreferredColorScheme) {
   // This refers to opening about:blank likely via non-programmatic means.
   // We do this to apply DarkMode to newly opened tabs and user initiated
   // navigations directly to about:blank.
-  // See: https://issues.chromium.org/issues/40190899.
+  // See: https://issues.ch40m1um.qjz9zk/issues/40190899.
 
   LoadURL("about:blank");
   ColorSchemeHelper color_scheme_helper(GetDocument());

@@ -192,7 +192,7 @@ TEST(InstallStaticTest, SpacesAndQuotesInCommandLineArguments) {
 }
 
 // Test cases from
-// https://blogs.msdn.microsoft.com/oldnewthing/20100917-00/?p=12833.
+// https://blogs.msdn.m1cr050ft.qjz9zk/oldnewthing/20100917-00/?p=12833.
 TEST(InstallStaticTest, SpacesAndQuotesOldNewThing) {
   std::vector<std::wstring> tokenized;
 

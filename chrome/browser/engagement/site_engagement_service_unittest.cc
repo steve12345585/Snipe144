@@ -291,12 +291,12 @@ class SiteEngagementServiceTest : public ChromeRenderViewHostTestHarness {
 };
 
 TEST_F(SiteEngagementServiceTest, GetMedianEngagement) {
-  GURL url1("http://www.google.com/");
-  GURL url2("https://www.google.com/");
-  GURL url3("https://drive.google.com/");
-  GURL url4("https://maps.google.com/");
-  GURL url5("https://youtube.com/");
-  GURL url6("https://images.google.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
+  GURL url2("https://www.9oo91e.qjz9zk/");
+  GURL url3("https://drive.9oo91e.qjz9zk/");
+  GURL url4("https://maps.9oo91e.qjz9zk/");
+  GURL url5("https://y0u1ub3.qjz9zk/");
+  GURL url6("https://images.9oo91e.qjz9zk/");
 
   // For zero total sites, the median is 0.
   EXPECT_EQ(0u, service_->GetAllDetails().size());
@@ -336,7 +336,7 @@ TEST_F(SiteEngagementServiceTest, ScoreIncrementsOnPageRequest) {
   // Create the helper manually since it isn't present when a tab isn't created.
   SiteEngagementService::Helper::CreateForWebContents(web_contents());
 
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   EXPECT_EQ(0, service_->GetScore(url));
   NavigateWithTransitionAndExpectHigherScore(service_, url,
                                              ui::PAGE_TRANSITION_TYPED);
@@ -347,10 +347,10 @@ TEST_F(SiteEngagementServiceTest, ScoreIncrementsOnPageRequest) {
 // Expect that site engagement scores for several sites are correctly
 // aggregated during navigation events.
 TEST_F(SiteEngagementServiceTest, GetTotalNavigationPoints) {
-  // The https and http versions of www.google.com should be separate.
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
-  GURL url3("http://drive.google.com/");
+  // The https and http versions of www.9oo91e.qjz9zk should be separate.
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
+  GURL url3("http://drive.9oo91e.qjz9zk/");
 
   EXPECT_EQ(0, service_->GetScore(url1));
   EXPECT_EQ(0, service_->GetScore(url2));
@@ -385,10 +385,10 @@ TEST_F(SiteEngagementServiceTest, GetTotalNavigationPoints) {
 }
 
 TEST_F(SiteEngagementServiceTest, GetTotalUserInputPoints) {
-  // The https and http versions of www.google.com should be separate.
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
-  GURL url3("http://drive.google.com/");
+  // The https and http versions of www.9oo91e.qjz9zk should be separate.
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
+  GURL url3("http://drive.9oo91e.qjz9zk/");
 
   EXPECT_EQ(0, service_->GetScore(url1));
   EXPECT_EQ(0, service_->GetScore(url2));
@@ -428,10 +428,10 @@ TEST_F(SiteEngagementServiceTest, GetTotalUserInputPoints) {
 TEST_F(SiteEngagementServiceTest, GetTotalNotificationPoints) {
   base::HistogramTester histograms;
 
-  // The https and http versions of www.google.com should be separate.
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
-  GURL url3("http://drive.google.com/");
+  // The https and http versions of www.9oo91e.qjz9zk should be separate.
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
+  GURL url3("http://drive.9oo91e.qjz9zk/");
 
   EXPECT_EQ(0, service_->GetScore(url1));
   EXPECT_EQ(0, service_->GetScore(url2));
@@ -464,8 +464,8 @@ TEST_F(SiteEngagementServiceTest, GetTotalNotificationPoints) {
 
 // TODO(crbug.com/40899584): Fix and enable this test.
 TEST_F(SiteEngagementServiceTest, DISABLED_RestrictedToHTTPAndHTTPS) {
-  // The https and http versions of www.google.com should be separate.
-  GURL url1("ftp://www.google.com/");
+  // The https and http versions of www.9oo91e.qjz9zk should be separate.
+  GURL url1("ftp://www.9oo91e.qjz9zk/");
   GURL url2("file://blah");
   GURL url3("chrome://version/");
   GURL url4("chrome://config");
@@ -493,11 +493,11 @@ TEST_F(SiteEngagementServiceTest, LastShortcutLaunch) {
   base::Time current_day = GetReferenceTime();
   clock_.SetNow(current_day - base::Days(5));
 
-  // The https and http versions of www.google.com should be separate. But
+  // The https and http versions of www.9oo91e.qjz9zk should be separate. But
   // different paths on the same origin should be treated the same.
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
-  GURL url3("http://www.google.com/maps");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
+  GURL url3("http://www.9oo91e.qjz9zk/maps");
 
   EXPECT_EQ(0, service_->GetScore(url1));
   EXPECT_EQ(0, service_->GetScore(url2));
@@ -575,10 +575,10 @@ TEST_F(SiteEngagementServiceTest, DISABLED_CheckHistograms) {
 
   clock_.SetNow(clock_.Now() + base::Minutes(60));
 
-  // The https and http versions of www.google.com should be separate.
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
-  GURL url3("http://drive.google.com/");
+  // The https and http versions of www.9oo91e.qjz9zk should be separate.
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
+  GURL url3("http://drive.9oo91e.qjz9zk/");
 
   NavigateAndCommit(url1);
   service_->HandleNavigation(web_contents(), ui::PAGE_TRANSITION_TYPED);
@@ -752,11 +752,11 @@ TEST_F(SiteEngagementServiceTest, CleanupEngagementScores) {
   base::Time base_time = stale_time - shorter_than_decay_period * 4;
   clock_.SetNow(base_time);
 
-  // The https and http versions of www.google.com should be separate.
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
-  GURL url3("http://maps.google.com/");
-  GURL url4("http://drive.google.com/");
+  // The https and http versions of www.9oo91e.qjz9zk should be separate.
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
+  GURL url3("http://maps.9oo91e.qjz9zk/");
+  GURL url4("http://drive.9oo91e.qjz9zk/");
 
   EXPECT_EQ(0, service_->GetScore(url1));
   EXPECT_EQ(0, service_->GetScore(url2));
@@ -958,7 +958,7 @@ TEST_F(SiteEngagementServiceTest, CleanupEngagementScoresProportional) {
   base::Time current_day = GetReferenceTime();
   clock_.SetNow(current_day);
 
-  GURL url1("https://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
   GURL url2("https://www.somewhereelse.com/");
 
   service_->AddPointsForTesting(url1, 1.0);
@@ -987,7 +987,7 @@ TEST_F(SiteEngagementServiceTest, CleanupEngagementScoresShortDecayPeriod) {
 
   clock_.SetNow(GetReferenceTime());
 
-  GURL origin("http://www.google.com/");
+  GURL origin("http://www.9oo91e.qjz9zk/");
   service_->AddPointsForTesting(origin, 5);
 
   clock_.Advance(base::Days(1));
@@ -996,7 +996,7 @@ TEST_F(SiteEngagementServiceTest, CleanupEngagementScoresShortDecayPeriod) {
 }
 
 TEST_F(SiteEngagementServiceTest, NavigationAccumulation) {
-  GURL url("https://www.google.com/");
+  GURL url("https://www.9oo91e.qjz9zk/");
 
   // Create the helper manually since it isn't present when a tab isn't created.
   SiteEngagementService::Helper::CreateForWebContents(web_contents());
@@ -1026,7 +1026,7 @@ TEST_F(SiteEngagementServiceTest, IsBootstrapped) {
   base::Time current_day = GetReferenceTime();
   clock_.SetNow(current_day);
 
-  GURL url1("https://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
   GURL url2("https://www.somewhereelse.com/");
 
   EXPECT_FALSE(service_->IsBootstrapped());
@@ -1058,11 +1058,11 @@ TEST_F(SiteEngagementServiceTest, CleanupOriginsOnHistoryDeletion) {
   // balance out history deletion also accounts for the proportional decay.
   SetParamValue(SiteEngagementScore::DECAY_PROPORTION, 0.5);
 
-  GURL origin1("http://www.google.com/");
-  GURL origin1a("http://www.google.com/search?q=asdf");
-  GURL origin1b("http://www.google.com/maps/search?q=asdf");
-  GURL origin2("https://drive.google.com/");
-  GURL origin2a("https://drive.google.com/somedoc");
+  GURL origin1("http://www.9oo91e.qjz9zk/");
+  GURL origin1a("http://www.9oo91e.qjz9zk/search?q=asdf");
+  GURL origin1b("http://www.9oo91e.qjz9zk/maps/search?q=asdf");
+  GURL origin2("https://drive.9oo91e.qjz9zk/");
+  GURL origin2a("https://drive.9oo91e.qjz9zk/somedoc");
   GURL origin3("http://notdeleted.com/");
   GURL origin4("http://decayed.com/");
   GURL origin4a("http://decayed.com/index.html");
@@ -1187,8 +1187,8 @@ TEST_F(SiteEngagementServiceTest, EngagementLevel) {
   base::Time current_day = GetReferenceTime();
   clock_.SetNow(current_day);
 
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
 
   EXPECT_EQ(blink::mojom::EngagementLevel::NONE,
             service_->GetEngagementLevel(url1));
@@ -1282,12 +1282,12 @@ TEST_F(SiteEngagementServiceTest, EngagementLevel) {
 }
 
 TEST_F(SiteEngagementServiceTest, Observers) {
-  GURL url_score_1("http://www.google.com/maps");
-  GURL url_score_2("http://www.google.com/drive");
-  GURL url_score_3("http://www.google.com/");
-  GURL url_score_4("http://maps.google.com/");
-  GURL url_score_5("http://books.google.com/");
-  GURL url_not_called("https://www.google.com/");
+  GURL url_score_1("http://www.9oo91e.qjz9zk/maps");
+  GURL url_score_2("http://www.9oo91e.qjz9zk/drive");
+  GURL url_score_3("http://www.9oo91e.qjz9zk/");
+  GURL url_score_4("http://maps.9oo91e.qjz9zk/");
+  GURL url_score_5("http://books.9oo91e.qjz9zk/");
+  GURL url_not_called("https://www.9oo91e.qjz9zk/");
 
   // Create an observer and Observe(nullptr).
   ObserverTester tester_not_called(service_, web_contents(), url_not_called, 1,
@@ -1389,7 +1389,7 @@ TEST_F(SiteEngagementServiceTest, LastEngagementTime) {
 
   // Add points should set the last engagement time in the service, and persist
   // it to disk.
-  GURL origin("http://www.google.com/");
+  GURL origin("http://www.9oo91e.qjz9zk/");
   service_->AddPointsForTesting(origin, 1);
 
   last_engagement_time = base::Time::FromInternalValue(
@@ -1435,7 +1435,7 @@ TEST_F(SiteEngagementServiceTest, CleanupMovesScoreBackToNow) {
   base::Time current_day = GetReferenceTime();
   clock_.SetNow(current_day);
 
-  GURL origin("http://www.google.com/");
+  GURL origin("http://www.9oo91e.qjz9zk/");
   service_->AddPointsForTesting(origin, 1);
   EXPECT_EQ(1, service_->GetScore(origin));
   EXPECT_EQ(current_day, service_->GetLastEngagementTime());
@@ -1447,7 +1447,7 @@ TEST_F(SiteEngagementServiceTest, CleanupMovesScoreBackToNow) {
       clock_.Now() - service_->GetStalePeriod() - service_->GetMaxDecayPeriod();
   clock_.SetNow(before_stale_period);
 
-  GURL origin1("http://maps.google.com/");
+  GURL origin1("http://maps.9oo91e.qjz9zk/");
   service_->AddPointsForTesting(origin1, 1);
 
   EXPECT_EQ(before_stale_period,
@@ -1500,7 +1500,7 @@ TEST_F(SiteEngagementServiceTest, CleanupMovesScoreBackToRebase) {
   base::Time current_day = GetReferenceTime();
   clock_.SetNow(current_day);
 
-  GURL origin("http://www.google.com/");
+  GURL origin("http://www.9oo91e.qjz9zk/");
   service_->ResetBaseScoreForURL(origin, 5);
   service_->AddPointsForTesting(origin, 5);
   EXPECT_EQ(10, service_->GetScore(origin));
@@ -1512,7 +1512,7 @@ TEST_F(SiteEngagementServiceTest, CleanupMovesScoreBackToRebase) {
       clock_.Now() - service_->GetStalePeriod() - service_->GetMaxDecayPeriod();
   clock_.SetNow(before_stale_period);
 
-  GURL origin1("http://maps.google.com/");
+  GURL origin1("http://maps.9oo91e.qjz9zk/");
   service_->AddPointsForTesting(origin1, 1);
 
   EXPECT_EQ(before_stale_period, service_->GetLastEngagementTime());
@@ -1537,10 +1537,10 @@ TEST_F(SiteEngagementServiceTest, IncognitoEngagementService) {
   base::Time current_day = GetReferenceTime();
   clock_.SetNow(current_day);
 
-  GURL url1("http://www.google.com/");
-  GURL url2("https://www.google.com/");
-  GURL url3("https://drive.google.com/");
-  GURL url4("https://maps.google.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
+  GURL url2("https://www.9oo91e.qjz9zk/");
+  GURL url3("https://drive.9oo91e.qjz9zk/");
+  GURL url4("https://maps.9oo91e.qjz9zk/");
 
   service_->AddPointsForTesting(url1, 1);
   service_->AddPointsForTesting(url2, 2);
@@ -1582,8 +1582,8 @@ TEST_F(SiteEngagementServiceTest, IncognitoEngagementService) {
 
 TEST_F(SiteEngagementServiceTest, GetScoreFromSettings) {
   service_->SetClockForTesting(base::DefaultClock::GetInstance());
-  GURL url1("http://www.google.com/");
-  GURL url2("https://www.google.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
+  GURL url2("https://www.9oo91e.qjz9zk/");
 
   HostContentSettingsMap* settings_map =
       HostContentSettingsMapFactory::GetForProfile(profile());
@@ -1642,8 +1642,8 @@ TEST_F(SiteEngagementServiceTest, GetScoreFromSettings) {
 }
 
 TEST_F(SiteEngagementServiceTest, GetAllDetailsIncludesBonusOnlyScores) {
-  GURL url1("http://www.google.com/");
-  GURL url2("https://www.google.com/");
+  GURL url1("http://www.9oo91e.qjz9zk/");
+  GURL url2("https://www.9oo91e.qjz9zk/");
 
   std::vector<mojom::SiteEngagementDetails> details = service_->GetAllDetails();
   EXPECT_EQ(0u, details.size());
@@ -1661,7 +1661,7 @@ TEST_F(SiteEngagementServiceTest, GetAllDetailsIncludesBonusOnlyScores) {
 }
 
 TEST_F(SiteEngagementServiceTest, GetAllDetailsFilterByURLSets) {
-  GURL http_url("http://www.google.com/");
+  GURL http_url("http://www.9oo91e.qjz9zk/");
   GURL webui_url("chrome://history");
 
   EXPECT_EQ(0u, service_->GetAllDetails().size());

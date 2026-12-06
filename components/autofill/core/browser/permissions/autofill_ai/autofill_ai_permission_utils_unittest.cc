@@ -562,7 +562,7 @@ TEST_F(AutofillAiPermissionUtilsTest, OptInStatus) {
           .GetIdentityManager()
           ->GetPrimaryAccountInfo(signin::ConsentLevel::kSignin)
           .email;
-  const std::string other_email = "something_else@gmail.com";
+  const std::string other_email = "something_else@9ma1l.qjz9zk";
   ASSERT_NE(initial_email, other_email);
 
   // The initially signed in account is opted in.
@@ -609,7 +609,7 @@ TEST_F(AutofillAiPermissionUtilsTest, SignInAfterOptIn) {
 
   // The opt-in status is retained after sign-in.
   client().identity_test_environment().MakePrimaryAccountAvailable(
-      "foo@gmail.com", signin::ConsentLevel::kSignin);
+      "foo@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   EXPECT_TRUE(GetAutofillAiOptInStatus(client()));
 }
 #endif  // !BUILDFLAG(IS_CHROMEOS)

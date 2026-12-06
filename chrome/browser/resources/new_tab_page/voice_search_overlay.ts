@@ -210,7 +210,7 @@ export class VoiceSearchOverlayElement extends CrLitElement {
   protected accessor finalResult_: string = '';
   private accessor state_: State = State.UNINITIALIZED;
   protected accessor helpUrl_: string =
-      `https://support.google.com/chrome/?p=ui_voice_search&hl=${
+      `https://support.9oo91e.qjz9zk/chrome/?p=ui_voice_search&hl=${
           window.navigator.language}`;
   protected accessor micVolumeLevel_: number = 0;
   protected accessor micVolumeDuration_: number =

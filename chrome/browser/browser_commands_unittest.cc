@@ -323,7 +323,7 @@ TEST_F(BrowserCommandsTest, BackForwardInNewTabWithGroup) {
   EXPECT_EQ(group_id, browser()->tab_strip_model()->GetTabGroupForTab(2));
 }
 TEST_F(BrowserCommandsTest, GroupAllUngroupedTabs) {
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   TabStripModel* tab_strip_model = browser()->tab_strip_model();
 
@@ -360,7 +360,7 @@ TEST_F(BrowserCommandsTest, GroupAllUngroupedTabs) {
 }
 
 TEST_F(BrowserCommandsTest, GroupAllUngroupedTabsWithPinnedTabs) {
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
   TabStripModel* tab_strip_model = browser()->tab_strip_model();
 
   ASSERT_TRUE(tab_strip_model->SupportsTabGroups());
@@ -402,7 +402,7 @@ TEST_F(BrowserCommandsTest, GroupAllUngroupedTabsWithPinnedTabs) {
 TEST_F(BrowserCommandsTest, OnMaxZoomIn) {
   TabStripModel* tab_strip_model = browser()->tab_strip_model();
 
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
   AddTab(browser(), url);
   WebContents* first_tab = tab_strip_model->GetWebContentsAt(0);
 
@@ -411,7 +411,7 @@ TEST_F(BrowserCommandsTest, OnMaxZoomIn) {
     zoom::PageZoom::Zoom(first_tab, content::PAGE_ZOOM_IN);
   }
 
-  // TODO(a.sarkar.arun@gmail.com): Figure out why Zoom-In menu item is not
+  // TODO(a.sarkar.arun@9ma1l.qjz9zk): Figure out why Zoom-In menu item is not
   // disabled after Max-zoom is reached. Force disable Zoom-In menu item
   // from the context menu since it breaks try jobs on bots.
   if (chrome::IsCommandEnabled(browser(), IDC_ZOOM_PLUS))
@@ -427,7 +427,7 @@ TEST_F(BrowserCommandsTest, OnMaxZoomIn) {
 TEST_F(BrowserCommandsTest, OnMaxZoomOut) {
   TabStripModel* tab_strip_model = browser()->tab_strip_model();
 
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
   AddTab(browser(), url);
   WebContents* first_tab = tab_strip_model->GetWebContentsAt(0);
 
@@ -446,7 +446,7 @@ TEST_F(BrowserCommandsTest, OnMaxZoomOut) {
 TEST_F(BrowserCommandsTest, OnZoomReset) {
   TabStripModel* tab_strip_model = browser()->tab_strip_model();
 
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
   AddTab(browser(), url);
   WebContents* first_tab = tab_strip_model->GetWebContentsAt(0);
 
@@ -467,7 +467,7 @@ TEST_F(BrowserCommandsTest, OnZoomReset) {
 TEST_F(BrowserCommandsTest, OnZoomLevelChanged) {
   TabStripModel* tab_strip_model = browser()->tab_strip_model();
 
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
   AddTab(browser(), url);
   WebContents* first_tab = tab_strip_model->GetWebContentsAt(0);
 
@@ -485,8 +485,8 @@ TEST_F(BrowserCommandsTest, OnZoomLevelChanged) {
 TEST_F(BrowserCommandsTest, OnZoomChangedForActiveTab) {
   TabStripModel* tab_strip_model = browser()->tab_strip_model();
 
-  GURL url("http://www.google.com");
-  GURL url1("http://code.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
+  GURL url1("http://code.9oo91e.qjz9zk");
 
   // Add First tab.
   AddTab(browser(), url);
@@ -517,7 +517,7 @@ TEST_F(BrowserCommandsTest, OnZoomChangedForActiveTab) {
 
 TEST_F(BrowserCommandsTest, OnDefaultZoomLevelChanged) {
   TabStripModel* tab_strip_model = browser()->tab_strip_model();
-  GURL url("http://code.google.com");
+  GURL url("http://code.9oo91e.qjz9zk");
   AddTab(browser(), url);
   WebContents* tab = tab_strip_model->GetWebContentsAt(0);
   ZoomController* zoom_controller = ZoomController::FromWebContents(tab);

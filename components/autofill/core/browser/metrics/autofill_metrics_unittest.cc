@@ -220,7 +220,7 @@ TEST_F(AutofillMetricsTest, TimingMetrics) {
       {CreateTestFormField("Autofilled", "autofilled", "Elvis Aaron Presley",
                            FormControlType::kInputText),
        CreateTestFormField("Autofill Failed", "autofillfailed",
-                           "buddy@gmail.com", FormControlType::kInputText),
+                           "buddy@9ma1l.qjz9zk", FormControlType::kInputText),
        CreateTestFormField("Phone", "phone", "2345678901",
                            FormControlType::kInputTelephone)});
   test_api(form).field(0).set_is_autofilled(true);
@@ -300,7 +300,7 @@ TEST_F(AutofillMetricsTest, EditedAutofilledFieldAtSubmission) {
                   .form_control_type = FormControlType::kSelectOne,
                   .is_autofilled = true},
                  {.role = EMAIL_ADDRESS,
-                  .value = u"buddy@gmail.com",
+                  .value = u"buddy@9ma1l.qjz9zk",
                   .is_autofilled = true}},
       .renderer_id = test::MakeFormRendererId(),
       .main_frame_origin = url::Origin::Create(autofill_driver().url())};
@@ -1882,7 +1882,7 @@ TEST_F(AutofillMetricsTest, MAYBE_FormFillDuration) {
 
   FormData filled_form = empty_form;
   test_api(filled_form).field(0).set_value(u"Elvis Aaron Presley");
-  test_api(filled_form).field(1).set_value(u"theking@gmail.com");
+  test_api(filled_form).field(1).set_value(u"theking@9ma1l.qjz9zk");
   test_api(filled_form).field(2).set_value(u"12345678901");
 
   // Fill additional form.
@@ -1895,7 +1895,7 @@ TEST_F(AutofillMetricsTest, MAYBE_FormFillDuration) {
 
   // Fill the field values for form submission.
   test_api(second_form).field(0).set_value(u"Elvis Aaron Presley");
-  test_api(second_form).field(1).set_value(u"theking@gmail.com");
+  test_api(second_form).field(1).set_value(u"theking@9ma1l.qjz9zk");
   test_api(second_form).field(2).set_value(u"12345678901");
   test_api(second_form).field(3).set_value(u"51512345678");
 
@@ -2418,7 +2418,7 @@ TEST_F(AutofillMetricsParseQueryResponseTest, PartialNoServerData) {
 // Tests that logging CardUploadDecision UKM works as expected.
 TEST_F(AutofillMetricsTest, RecordCardUploadDecisionMetric) {
   int upload_decision = 1;
-  autofill_driver().set_url(GURL("https://www.google.com"));
+  autofill_driver().set_url(GURL("https://www.9oo91e.qjz9zk"));
 
   LogCardUploadDecisionsUkm(&test_ukm_recorder(),
                             autofill_driver().GetPageUkmSourceId(),
@@ -2443,7 +2443,7 @@ TEST_F(AutofillMetricsTest, RecordCardUploadDecisionMetric_InvalidUrl) {
 
 // Tests that no UKM is logged when the ukm service is null.
 TEST_F(AutofillMetricsTest, RecordCardUploadDecisionMetric_NoUkmService) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   test_ukm_recorder().Purge();
   LogCardUploadDecisionsUkm(nullptr, -1, url, 1);
   EXPECT_EQ(0ul, test_ukm_recorder().sources_count());

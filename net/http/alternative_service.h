@@ -71,7 +71,7 @@ struct NET_EXPORT AlternativeService {
 
   std::strong_ordering operator<=>(const AlternativeService& other) const;
 
-  // Output format: "protocol host:port", e.g. "h2 www.google.com:1234".
+  // Output format: "protocol host:port", e.g. "h2 www.9oo91e.qjz9zk:1234".
   std::string ToString() const;
 
   NextProto protocol = NextProto::kProtoUnknown;

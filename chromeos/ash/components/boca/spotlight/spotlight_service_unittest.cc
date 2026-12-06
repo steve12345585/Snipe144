@@ -39,7 +39,7 @@ using ::testing::WithArg;
 namespace ash::boca {
 namespace {
 constexpr GaiaId::Literal kGaiaId("123");
-constexpr char kUserEmail[] = "cat@gmail.com";
+constexpr char kUserEmail[] = "cat@9ma1l.qjz9zk";
 constexpr char kDeviceId[] = "device0";
 constexpr char kStudentDeviceId[] = "device1";
 constexpr char kStudentId[] = "student";

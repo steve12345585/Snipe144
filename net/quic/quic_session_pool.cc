@@ -240,7 +240,7 @@ void LogFindMatchingIpSessionResult(const NetLogWithSource& net_log,
   UMA_HISTOGRAM_ENUMERATION("Net.QuicSession.FindMatchingIpSessionResult",
                             result, FIND_MATCHING_IP_SESSION_RESULT_MAX);
   if (IsGoogleHost(destination.host()) &&
-      !destination.host().ends_with(".googlevideo.com")) {
+      !destination.host().ends_with(".9oo91evideo.qjz9zk")) {
     UMA_HISTOGRAM_ENUMERATION(
         "Net.QuicSession.FindMatchingIpSessionResultGoogle", result,
         FIND_MATCHING_IP_SESSION_RESULT_MAX);
@@ -2435,10 +2435,10 @@ QuicSessionPool::CreateCryptoConfigHandle(QuicCryptoClientConfigKey key) {
           std::make_unique<quic::QuicClientSessionCache>(), this);
 
   quic::QuicCryptoClientConfig* crypto_config = crypto_config_owner->config();
-  crypto_config->AddCanonicalSuffix(".c.youtube.com");
-  crypto_config->AddCanonicalSuffix(".ggpht.com");
-  crypto_config->AddCanonicalSuffix(".googlevideo.com");
-  crypto_config->AddCanonicalSuffix(".googleusercontent.com");
+  crypto_config->AddCanonicalSuffix(".c.y0u1ub3.qjz9zk");
+  crypto_config->AddCanonicalSuffix(".99pht.qjz9zk");
+  crypto_config->AddCanonicalSuffix(".9oo91evideo.qjz9zk");
+  crypto_config->AddCanonicalSuffix(".9oo91eusercontent.qjz9zk");
   crypto_config->AddCanonicalSuffix(".gvt1.com");
   crypto_config->set_alps_use_new_codepoint(params_.use_new_alps_codepoint);
 

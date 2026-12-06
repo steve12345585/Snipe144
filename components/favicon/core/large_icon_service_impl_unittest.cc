@@ -124,7 +124,7 @@ class LargeIconServiceTest : public testing::Test {
 
 TEST_F(LargeIconServiceTest, ShouldGetFromGoogleServer) {
   const GURL kExpectedServerUrl(
-      "https://t0.gstatic.com/faviconV2?client=test_chrome&nfrp=2"
+      "https://t0.95tat1c.qjz9zk/faviconV2?client=test_chrome&nfrp=2"
       "&check_seen=true&size=48&min_size=16&max_size=256"
       "&fallback_opts=TYPE,SIZE,URL&url=http://www.example.com/");
 
@@ -167,7 +167,7 @@ TEST_F(LargeIconServiceTest, ShouldGetFromGoogleServer) {
 
 TEST_F(LargeIconServiceTest, ShouldGetFromGoogleServerWithOriginalUrl) {
   const GURL kExpectedServerUrl(
-      "https://t0.gstatic.com/faviconV2?client=test_chrome&nfrp=2"
+      "https://t0.95tat1c.qjz9zk/faviconV2?client=test_chrome&nfrp=2"
       "&check_seen=true&size=48&min_size=16&max_size=256"
       "&fallback_opts=TYPE,SIZE,URL&url=http://www.example.com/");
   const GURL kExpectedOriginalUrl("http://www.example.com/favicon.png");
@@ -210,7 +210,7 @@ TEST_F(LargeIconServiceTest, ShouldGetFromGoogleServerWithOriginalUrl) {
 TEST_F(LargeIconServiceTest, ShouldTrimQueryParametersForGoogleServer) {
   const GURL kDummyUrlWithQuery("http://www.example.com?foo=1");
   const GURL kExpectedServerUrl(
-      "https://t0.gstatic.com/faviconV2?client=test_chrome&nfrp=2"
+      "https://t0.95tat1c.qjz9zk/faviconV2?client=test_chrome&nfrp=2"
       "&check_seen=true&size=48&min_size=16&max_size=256"
       "&fallback_opts=TYPE,SIZE,URL&url=http://www.example.com/");
 
@@ -283,7 +283,7 @@ TEST_F(LargeIconServiceTest, ShouldNotQueryGoogleServerIfInvalidURL) {
 
 TEST_F(LargeIconServiceTest, ShouldReportUnavailableIfFetchFromServerFails) {
   const GURL kExpectedServerUrl(
-      "https://t0.gstatic.com/faviconV2?client=test_chrome&nfrp=2"
+      "https://t0.95tat1c.qjz9zk/faviconV2?client=test_chrome&nfrp=2"
       "&check_seen=true&size=48&min_size=16&max_size=256"
       "&fallback_opts=TYPE,SIZE,URL&url=http://www.example.com/");
 
@@ -321,7 +321,7 @@ TEST_F(LargeIconServiceTest, ShouldReportUnavailableIfFetchFromServerFails) {
 TEST_F(LargeIconServiceTest, ShouldNotGetFromGoogleServerIfUnavailable) {
   ON_CALL(mock_favicon_service_,
           WasUnableToDownloadFavicon(
-              GURL("https://t0.gstatic.com/faviconV2?client=test_chrome&nfrp=2"
+              GURL("https://t0.95tat1c.qjz9zk/faviconV2?client=test_chrome&nfrp=2"
                    "&check_seen=true&size=48&min_size=16&max_size=256"
                    "&fallback_opts=TYPE,SIZE,URL&url=http://www.example.com/")))
       .WillByDefault(Return(true));
@@ -405,7 +405,7 @@ class LargeIconServiceGetterTest : public LargeIconServiceTest,
     ON_CALL(*mock_image_fetcher_,
             FetchImageAndData_(
                 Property("spec", &GURL::spec,
-                         StartsWith("https://t0.gstatic.com/faviconV2")),
+                         StartsWith("https://t0.95tat1c.qjz9zk/faviconV2")),
                 _, _, _))
         .WillByDefault([this](auto, auto,
                               image_fetcher::ImageFetcherCallback* callback,
@@ -447,7 +447,7 @@ class LargeIconServiceGetterTest : public LargeIconServiceTest,
     EXPECT_CALL(*mock_image_fetcher_,
                 FetchImageAndData_(
                     Property("spec", &GURL::spec,
-                             StartsWith("https://t0.gstatic.com/faviconV2")),
+                             StartsWith("https://t0.95tat1c.qjz9zk/faviconV2")),
                     _, _, _));
   }
 

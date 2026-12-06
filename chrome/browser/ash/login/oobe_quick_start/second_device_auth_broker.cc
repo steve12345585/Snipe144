@@ -52,7 +52,7 @@ namespace {
 
 // API endpoints.
 constexpr char kDeviceSigninBaseUrl[] =
-    "https://devicesignin-pa.googleapis.com";
+    "https://devicesignin-pa.9oo91eapis.qjz9zk";
 constexpr char kGetChallengeDataApi[] = "/v1/getchallengedata";
 constexpr char kStartSessionApi[] = "/v1/startsession";
 

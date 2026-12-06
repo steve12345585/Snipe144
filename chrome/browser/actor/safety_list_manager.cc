@@ -28,10 +28,10 @@ void MaybeAppendHardcodedPatterns(SafetyList::Patterns& patterns) {
       kGlicIncludeHardcodedBlockListEntries.Get()) {
     patterns.emplace_back(
         ContentSettingsPattern::FromString("*"),
-        ContentSettingsPattern::FromString("[*.]googleplex.com"));
+        ContentSettingsPattern::FromString("[*.]9oo91eplex.qjz9zk"));
     patterns.emplace_back(
         ContentSettingsPattern::FromString("*"),
-        ContentSettingsPattern::FromString("[*.]corp.google.com"));
+        ContentSettingsPattern::FromString("[*.]corp.9oo91e.qjz9zk"));
   }
 }
 

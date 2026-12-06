@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Search histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -87,10 +87,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.Ambient.Query" enum="AmbientSearchEntryPoint"
     expires_after="2026-05-24">
-  <owner>juanmojica@google.com</owner>
-  <owner>schechter@google.com</owner>
-  <owner>stanfield@google.com</owner>
-  <owner>lens-chrome-eng@google.com</owner>
+  <owner>juanmojica@9oo91e.qjz9zk</owner>
+  <owner>schechter@9oo91e.qjz9zk</owner>
+  <owner>stanfield@9oo91e.qjz9zk</owner>
+  <owner>lens-chrome-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records ambient search queries enumerated by the entry point used to make
     the query. This is recorded every time the user makes a query regardless of
@@ -100,9 +100,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.Availability.Favicons" enum="Boolean"
     expires_after="2026-03-08">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a favicon is fetched successfully. The histogram is logged
     when Chrome is paused and a favicon is fetched for a Tab for the auxiliary
@@ -112,8 +112,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.CustomTabFetchResults.Count"
     units="count" expires_after="2026-03-22">
-  <owner>hanxi@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of entries returned from fetching history database which
     was initiated by a Custom Tab for auxiliary search. The histogram is logged
@@ -124,8 +124,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.DeleteTime{AuxiliarySearchDataType}"
     units="ms" expires_after="2026-02-10">
-  <owner>gangwu@chromium.org</owner>
-  <owner>chrome-mobile-search@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mobile-search@9oo91e.qjz9zk</owner>
   <summary>Time taken for deleting contents from the auxiliary search.</summary>
   <token key="AuxiliarySearchDataType" variants="AuxiliarySearchDataType"/>
 </histogram>
@@ -133,8 +133,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Search.AuxiliarySearch.DeletionFailure{AuxiliarySearchDataType}"
     units="count" expires_after="2026-02-10">
-  <owner>gangwu@chromium.org</owner>
-  <owner>chrome-mobile-search@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mobile-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the count of failed deletions from the auxiliary search.
   </summary>
@@ -144,8 +144,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Search.AuxiliarySearch.DeletionRequestStatus{AuxiliarySearchDataType}"
     enum="AuxiliarySearchRequestStatus" expires_after="2026-02-10">
-  <owner>gangwu@chromium.org</owner>
-  <owner>chrome-mobile-search@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mobile-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of the request of the Auxiliary Search content deletion.
     Recorded twice for every deletion request: once to capture the request sent,
@@ -156,17 +156,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.DonateTime" units="ms"
     expires_after="2026-05-17">
-  <owner>gangwu@chromium.org</owner>
-  <owner>chrome-mobile-search@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mobile-search@9oo91e.qjz9zk</owner>
   <summary>Time taken for donating contents to the auxiliary search.</summary>
 </histogram>
 
 <histogram
     name="Search.AuxiliarySearch.DonationCount.{AuxiliarySearchEntryType}"
     units="count" expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the count of contents which are sent to the auxiliary search. The
     histogram is logged when Chrome is paused and a set of data are donated to
@@ -178,8 +178,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Search.AuxiliarySearch.DonationFailure{AuxiliarySearchDataType}"
     units="count" expires_after="2026-02-10">
-  <owner>gangwu@chromium.org</owner>
-  <owner>chrome-mobile-search@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mobile-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the count of failed donations from the auxiliary search.
   </summary>
@@ -188,8 +188,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.DonationRequestStatus"
     enum="AuxiliarySearchRequestStatus" expires_after="2026-05-24">
-  <owner>gangwu@chromium.org</owner>
-  <owner>chrome-mobile-search@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mobile-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of the request of the Auxiliary Search content donation.
     Recorded twice for every donation request: once to capture the request sent,
@@ -199,9 +199,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.Favicon.FirstDonateCount" units="Count"
     expires_after="2026-03-22">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the total count of the available favicons for the first donation.
     The histogram is logged when Chrome is paused and a small set of favicon
@@ -212,9 +212,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Search.AuxiliarySearch.LaunchedFromExternalApp.{ExternalAppType}.{AuxiliarySearchEntryType}"
     enum="EntryClickedPosition" expires_after="2026-03-08">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the type and the position of a donated data when it is clicked by
     users from the external app. The histogram is logged when Chrome is launched
@@ -226,9 +226,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.Module.ClickInfo" enum="ClickInfo"
     expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of the button that the user clicked on the auxiliary search
     module which is shown on the magic stack. The histogram is logged when the
@@ -238,9 +238,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.QueryTime.{AuxiliarySearchQueryType}"
     units="ms" expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken for query contents for the auxiliary search. The
     histogram is logged when Chrome is on paused and the query of a set of data
@@ -251,9 +251,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.Schedule.DelayTime" units="ms"
     expires_after="2026-03-22">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration between a background task is created and executed for
     tab donation. The histogram is logged when the background task is started,
@@ -263,9 +263,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.Schedule.DonateTime" units="ms"
     expires_after="2026-03-22">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken between all of the favicons are fetched and the
     donation to the auxiliary search is completed. The histogram is logged when
@@ -275,9 +275,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.Schedule.Favicon.DonateCount"
     units="count" expires_after="2026-03-22">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of favicons that a background task donated for auxiliary
     search. The histogram is logged when all of the favicons are fetched.
@@ -287,9 +287,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.Schedule.Favicon.FetchTime" units="ms"
     expires_after="2026-03-22">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Time taken for fetching up to 100 favicons for the auxiliary search from a
     scheduled background task. The histogram is logged when all of the favicons
@@ -299,9 +299,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.Schedule.FaviconDonateResult"
     enum="DonateResult" expires_after="2026-03-22">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of a background task for tab donation. The histogram is
     logged when a donation is completed, or when all of the favicon fetches are
@@ -311,9 +311,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.ShareTabsWithOs" enum="Boolean"
     expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the whether the sharing Tabs with OS config is enabled. The
     histogram is logged when the user changes the config on Tabs settings.
@@ -323,8 +323,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.TimeToCreateControllerInCustomTab"
     units="ms" expires_after="2026-03-08">
-  <owner>hanxi@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from CustomTabActivity is created until the
     AuxiliarySearchController is created in the deferred startup. The histogram
@@ -335,9 +335,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Search.AuxiliarySearch.TopSites.ExpirationDuration" units="ms"
     expires_after="2026-03-08">
-  <owner>hanxi@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the expiration duration of the lastest fetch results of the most
     visited sites. The histogram is logged when Chrome is paused and a set of
@@ -349,11 +349,11 @@ chromium-metrics-reviews@google.com.
     enum="SearchEngineChoiceDate" expires_after="2026-05-01">
 <!-- When bumping expiry date, also update the enum (making the enumeration in
 sync with existing values). Escalate when data count exceeds 1000 entries:
-https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/README.md#When-To-Use-Sparse-Histograms -->
+https://chromium.9oo91esource.qjz9zk/chromium/src/tools/+/HEAD/metrics/histograms/README.md#When-To-Use-Sparse-Histograms -->
 
-  <owner>dgn@google.com</owner>
-  <owner>tju@google.com</owner>
-  <owner>chrome-regionalcapabilities@google.com</owner>
+  <owner>dgn@9oo91e.qjz9zk</owner>
+  <owner>tju@9oo91e.qjz9zk</owner>
+  <owner>chrome-regionalcapabilities@9oo91e.qjz9zk</owner>
   <summary>
     Recorded on each profile load (tied to service construction), indicates the
     last engine choice timestamp formatted as YYYYMM integer. For convenience,
@@ -371,8 +371,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceDebug.ScrollStateWithMoreButtonClick"
     enum="SearchEngineChoiceScrollState" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records an enum that represents the search engine choice page scroll state
     when the &quot;More&quot; button is clicked. In some cases, the page doesn't
@@ -384,8 +384,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 <histogram
     name="Search.ChoiceDebug.UnexpectedRecordDisplayStateReentryHasCompletion"
     enum="Boolean" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     At the moment re-entry into MaybeRecordChoiceScreenDisplayState from user
     choice moment is detected, records whether we already have valid completion
@@ -399,9 +399,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceDebug.UnknownCountryIdStored"
     enum="UnknownCountryIdStored" expires_after="2026-08-19">
-  <owner>cschlosser@chromium.org</owner>
-  <owner>chromeos-privacyhub@google.com</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>cschlosser@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-privacyhub@9oo91e.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the pref storing the current country ID of the device is invalid.
     Through some code paths it's possible that a placeholder value could be
@@ -416,8 +416,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoicePrefsCheck.PendingChoiceScreenDisplayStateStatus"
     enum="PendingChoiceScreenDisplayStateStatus" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-regionalcapabilities@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-regionalcapabilities@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of attempting to upload the pending choice screen
     display state metrics. The display state data is cached when there is a
@@ -436,8 +436,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoicePrefsCheck.WipeOnMissingDse" enum="Boolean"
     expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-regionalcapabilities@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-regionalcapabilities@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the search engine choice preferences would be wiped due to
     the missing default search engine pref. Checked on profile load, and
@@ -449,8 +449,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceReprompt{Category}"
     enum="SearchEngineChoiceReprompt" expires_after="2026-08-19">
-  <owner>droger@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of the search engine reprompt check, when the profile is
     opened, based on remote experiment parameters. Reported for {Category}.
@@ -465,8 +465,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceScreenDefaultSearchEngineType"
     enum="OmniboxSearchEngineType" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of the default search engine that was chosen by the user.
     Recorded the first time a user in the EEA region changes their default
@@ -477,8 +477,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceScreenDefaultSearchEngineType2"
     enum="OmniboxSearchEngineType" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of the default search engine that was chosen by the user.
     Recorded the first time a user in the EEA region changes their default
@@ -491,9 +491,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceScreenEvents{Context}"
     enum="SearchEngineChoiceScreenEvents" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>samarchehade@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>samarchehade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records that the search engine choice screen was displayed, and whether this
     happened as part of the FRE. Also records when the user clicks/taps the 'Set
@@ -508,9 +508,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceScreenNavigationConditions{Context}"
     enum="SearchEngineChoiceScreenConditions" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>ljjlee@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>ljjlee@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the conditon state at page navigation for whether to display the
     search engine choice screen. This is recorded every time the eligibility
@@ -525,9 +525,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceScreenProfileInitConditions{Context}"
     enum="SearchEngineChoiceScreenConditions" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>ljjlee@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>ljjlee@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the conditon state at profile initialization for displaying the
     search engine choice screen that the profile is in. The enum is shared with
@@ -541,8 +541,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceScreenSelectedEngineIndex" units="index"
     expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the index among the options listed on the choice screen for the
     search engine that was chosen by the user. Gets recorded when a search
@@ -552,8 +552,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceScreenShowedEngineAt.CountryMismatch"
     enum="BooleanSkipped" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether Search.ChoiceScreenShowedEngineAt.Index{Index} had to be
     skipped due to a mismatch between the Variations/UMA country and the
@@ -564,8 +564,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceScreenShowedEngineAt.Index{Index}"
     enum="OmniboxSearchEngineType" expires_after="2026-08-19">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     With its other per-index variants, records information about the positions
     of all search engines on the choice screen. Specifically, this one records
@@ -595,8 +595,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ChoiceWipeReason" enum="SearchEngineChoiceWipeReason"
     expires_after="2026-08-19">
-  <owner>droger@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason for wiping the search engine choice preferences, forcing
     a reprompt at the next startup. Recorded every time the wiping occurs.
@@ -609,9 +609,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user opened the panel when it was shown. Recorded for
     all gestures for all users when the UX is hidden. Implemented for Android.
@@ -629,9 +629,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 <!-- TODO(donnd): change expires_after to "never" once established and
        approved. -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     Records that a Search Result page was shown in a bottom sheet for either
     Contextual Search or Related Searches. Each entry corresponds to exactly one
@@ -645,8 +645,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     enum="ContextualSearchCardTag" expires_after="never">
 <!-- expires-never: tracks key server results returned to the user. -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     The type of card returned in the Search Term Resolution Response from the
     server when a search is resolved in response to a Tap gesture that uses
@@ -659,8 +659,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     enum="ContextualSearchCardTag" expires_after="never">
 <!-- expires-never: tracks key server results returned to the user. -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     The type of card shown in the Bar when the panel has been opened. Recorded
     when the panel is closed. Implemented for Android.
@@ -669,8 +669,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.Counted.Event"
     enum="ContextualSearchCountedEvent" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records that a Search was done and whether the search was unintelligent or
     intelligent, and whether it was likely counted by Rasta. Recorded for all
@@ -684,8 +684,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 <!-- TODO(donnd): change expires_after to "never" once established and
          approved. -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records that a Contextual Search was initiated by the user, and whether that
     search should be counted as a real user-viewed search or not.
@@ -704,9 +704,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.NetError" enum="NetErrorCodes"
     expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
-  <owner>basiaz@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
+  <owner>basiaz@9oo91e.qjz9zk</owner>
   <summary>
     Network status codes recorded for each Contextual Search request after the
     url loader calls the completion callback. Recorded value is the absolute
@@ -716,8 +716,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.ResolveReceived" enum="Boolean"
     expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records that a resolve response was received from the server, and whether
     that was due to a Tap gesture or not (vs longpress). Recorded when the user
@@ -728,8 +728,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.ResolveRequested"
     enum="ContextualSearchGestureIsTap" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records that a resolve request was sent to the server, and whether that was
     due to a Tap or not (vs longpress). Recorded when the user triggers the
@@ -740,8 +740,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.SelectionExpanded"
     enum="ContextualSearchGestureIsTap" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records that a resolve request from the server caused the selection to be
     expanded, and whether that original selection was due to a Tap or not (vs
@@ -752,9 +752,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.SuppressedViewTooSmall" enum="Boolean"
     expires_after="M106">
-  <owner>donnd@chromium.org</owner>
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>donnd@ch40m1um.qjz9zk</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether triggering the Touch To Search feature was suppressed due to
     the base page view being too small. This may happen in landscape mode, on
@@ -768,8 +768,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.Tap.ResultsSeen" enum="Boolean"
     expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user opened the panel when it was shown in response to a
     tap gesture, for all users. Recorded when the UX is hidden. Implemented for
@@ -779,8 +779,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.UnifiedConsent.PreviouslyUndecided"
     enum="Boolean" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the previous state of the user's enabled preference to indicate
     whether they were decided or undecided about fully enabling this feature.
@@ -792,8 +792,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.UnifiedConsent.ThrottledRequests"
     enum="Boolean" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether throttling for Unified Consent was done for all requests.
     Recorded when the user taps on text and the system would like the server to
@@ -806,8 +806,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearch.UnifiedConsent.ThrottleEligible"
     enum="Boolean" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether this user had a request throttled or not when needed.
     Recorded when the user taps on text and the system would like the server to
@@ -822,8 +822,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     enum="Boolean" expires_after="never">
 <!-- expires-never: key metric on usefulness of Touch to Search. -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Whether Contextual Cards data was shown in the Contextual Search Bar.
     Contextual Cards data is included with the search term resolution response.
@@ -835,8 +835,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     enum="ContextualSearchPreferenceState" expires_after="never">
 <!-- expires-never: dashboard metric (internal: go/cs-metrics-dashboard) -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     The state of the Contextual Search Preference. Can be logged multiple times.
     Used to determine the population size (user view). Logged whenever the
@@ -848,8 +848,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     enum="ContextualSearchPreferenceState" expires_after="never">
 <!-- expires-never: dashboard metric (internal: go/cs-metrics-dashboard) -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     The Contextual Search preference state after a modification from the
     preference menu. Implemented for Android.
@@ -858,8 +858,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearchPrivacyOptInPreferenceStateChange"
     enum="BooleanOptedIn" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     The Contextual Search privacy opt-in preference state after a modification
     from the preference menu. Recorded when the opt-in switch in Settings page
@@ -870,8 +870,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearchPromoCardChoice" enum="BooleanOptedIn"
     expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     The user's choice in the Contextual Search promo card. Recorded when the 'No
     thanks' or 'Turn on' button on the Contextual Search Promo Card is chosen.
@@ -881,8 +881,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearchPromoOpenCount2" units="opens"
     expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@chromium.org</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@ch40m1um.qjz9zk</owner>
   <summary>
     The total count of times that the revised promo has been shown. Once the
     user decides, this counter is no longer updated. Logged for each show of the
@@ -893,8 +893,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.ContextualSearchQuickActions.Category"
     enum="ContextualSearchQuickActionCategory" expires_after="2026-04-12">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@chromium.org</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@ch40m1um.qjz9zk</owner>
   <summary>
     The category of quick actions shown in the Contextual Search bar. Recorded
     when the quick action is set. Implemented for Android. (Expired in
@@ -907,8 +907,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     enum="BooleanClicked" expires_after="never">
 <!-- expires-never: indicates completion of a user journey. -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Whether a quick action in the Contextual Search bar was clicked, which
     activates the associated intent. Recorded when Contextual Search is
@@ -925,8 +925,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     name="Search.ContextualSearchQuickActions.IntentResolution{ContextualSearchQuickActionCategory}"
     enum="ContextualSearchQuickActionIntentResolution"
     expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Whether a Contextual Search quick action intent resolved to zero, one, or
     many apps. Recorded when the quick action intent URI is resolved.
@@ -942,8 +942,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 <histogram
     name="Search.ContextualSearchQuickActions.ResultsSeen{ContextualSearchQuickActionCategory}"
     enum="ContextualSearchResultsSeen" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Whether search results were seen as part of a Contextual Search when a quick
     action was shown. Recorded when Contextual Search is dismissed. Implemented
@@ -960,8 +960,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     enum="ContextualSearchResultsSeen" expires_after="never">
 <!-- expires-never: dashboard metric (internal: go/cs-metrics-dashboard) -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Whether search results were seen as part of a contextual search. Implemented
     for Android.
@@ -972,8 +972,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
     enum="ContextualSearchSeenByGesture" expires_after="never">
 <!-- expires-never: dashboard metric (internal: go/cs-metrics-dashboard) -->
 
-  <owner>gangwu@chromium.org</owner>
-  <owner>contextual-search-eng@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>contextual-search-eng@9oo91e.qjz9zk</owner>
   <summary>
     Whether search results were seen, broken down by original triggering
     gesture. Only includes users that have enabled. Implemented for Android.
@@ -982,8 +982,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.DefaultSearchEngineMirrorCheckOutcome"
     enum="DefaultSearchEngineMirrorCheckOutcomeType" expires_after="2026-09-30">
-  <owner>fikremengistu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>fikremengistu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of default search engine (DSE) tampering detection done
     at profile startup. The detection is done by comparing the DSE pref with its
@@ -997,8 +997,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.DefaultSearchEngineMirrored" enum="Boolean"
     expires_after="2026-05-10">
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>wfh@chromium.org</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <summary>
     True if the default search engine pref is the same as the mirrored pref,
     &quot;default_search_provider_data.mirrored_template_url_data&quot;, false
@@ -1012,8 +1012,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.DefaultSearchEngineResetNotificationShown"
     enum="BooleanShown" expires_after="2026-09-30">
-  <owner>fikremengistu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>fikremengistu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records if the Default Search Engine (DSE) reset notification dialog is
     shown to a user. It is recorded once, at the moment the notification dialog
@@ -1028,8 +1028,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.DefaultSearchProviderType2{Population}"
     enum="OmniboxSearchEngineType" expires_after="2026-04-26">
-  <owner>mpearson@chromium.org</owner>
-  <owner>ftirelo@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>ftirelo@ch40m1um.qjz9zk</owner>
   <summary>
     The type of the default search engine that is loaded when a regular, guest,
     or ChromeOS sign-in screen profile is opened or after a profile reset. (A
@@ -1064,10 +1064,10 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.Image.Camera.Open" enum="CameraOpenEntryPoint"
     expires_after="2026-05-24">
-  <owner>juanmojica@google.com</owner>
-  <owner>schechter@google.com</owner>
-  <owner>stanfield@google.com</owner>
-  <owner>lens-chrome-eng@google.com</owner>
+  <owner>juanmojica@9oo91e.qjz9zk</owner>
+  <owner>schechter@9oo91e.qjz9zk</owner>
+  <owner>stanfield@9oo91e.qjz9zk</owner>
+  <owner>lens-chrome-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records all intents fired to open the Lens viewfinder enumerated by entry
     point, regardless of whether the intent was successful.
@@ -1076,11 +1076,11 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.Image.Camera.Result" enum="CameraResult"
     expires_after="2024-12-08">
-  <owner>juanmojica@google.com</owner>
-  <owner>schechter@google.com</owner>
-  <owner>stanfield@google.com</owner>
-  <owner>hujasonx@google.com</owner>
-  <owner>lens-chrome-eng@google.com</owner>
+  <owner>juanmojica@9oo91e.qjz9zk</owner>
+  <owner>schechter@9oo91e.qjz9zk</owner>
+  <owner>stanfield@9oo91e.qjz9zk</owner>
+  <owner>hujasonx@9oo91e.qjz9zk</owner>
+  <owner>lens-chrome-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records camera results such as successful image capture, user exited, etc.
     This is recorded every time the user opens the Lens viewfinder camera.
@@ -1089,8 +1089,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.iOS.SelectDefaultSearchEngine"
     enum="OmniboxSearchEngineType" expires_after="2026-05-10">
-  <owner>sczs@chromium.org</owner>
-  <owner>gambard@chromium.org</owner>
+  <owner>sczs@ch40m1um.qjz9zk</owner>
+  <owner>gambard@ch40m1um.qjz9zk</owner>
   <summary>
     When an iOS user changes the default search engine in chrome Settings,
     records the search engine's type.
@@ -1099,9 +1099,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.KeywordTable.HashValidationStatus"
     enum="KeywordTableHashValidationStatus" expires_after="2026-03-22">
-  <owner>wfh@chromium.org</owner>
-  <owner>jdonnelly@chromium.org</owner>
-  <owner>chrome-desktop-search@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>jdonnelly@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the hash validation status for a row in the keywords table in the
     Web Data sqlite database. This metric is recorded for each row read from the
@@ -1113,9 +1113,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.KeywordTable.MigrationSuccess.V137"
     enum="BooleanSuccess" expires_after="2026-05-24">
-  <owner>wfh@chromium.org</owner>
-  <owner>jdonnelly@chromium.org</owner>
-  <owner>chrome-desktop-search@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>jdonnelly@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-search@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not the migration of the keywords table in the Web Data
     sqlite database successfully completed without dropping any rows. This
@@ -1127,8 +1127,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.Lens.ViewportDimensionsSent.Success" enum="Boolean"
     expires_after="2024-08-04">
-  <owner>mercerd@google.com</owner>
-  <owner>lens-chrome-eng@google.com</owner>
+  <owner>mercerd@9oo91e.qjz9zk</owner>
+  <owner>lens-chrome-eng@9oo91e.qjz9zk</owner>
   <summary>
     When the user performs a Lens search on Desktop, records if the viewport
     dimensions of the side panel were included in the request. A false value
@@ -1140,9 +1140,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.OsDefaultsChoice.DelayFromDialogShownToFirstStatus"
     units="ms" expires_after="2026-05-24">
-  <owner>dgn@chromium.org</owner>
-  <owner>triploblastic@google.com</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>triploblastic@9oo91e.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Measures latency for the dialog that blocks Chrome usage to require the
     Android OS default apps choice to be completed. [Android only]
@@ -1160,9 +1160,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.OsDefaultsChoice.DelayFromObservationToFirstStatus"
     units="ms" expires_after="2026-05-24">
-  <owner>dgn@chromium.org</owner>
-  <owner>triploblastic@google.com</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>triploblastic@9oo91e.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     This value represents the time between when Chrome starts waiting on the
     backend for a response and when the UI actually gets a response from the
@@ -1177,9 +1177,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.OsDefaultsChoice.DialogShownAttempt" units="attempts"
     expires_after="2026-03-22">
-  <owner>dgn@chromium.org</owner>
-  <owner>triploblastic@google.com</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>triploblastic@9oo91e.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the triggering attempt number of the dialog that blocks Chrome usage
     to require the Android OS default apps choice to be completed. [Android
@@ -1197,9 +1197,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.OsDefaultsChoice.DialogStatusChange"
     enum="OsDefaultsChoiceDialogStatus" expires_after="2026-05-24">
-  <owner>dgn@chromium.org</owner>
-  <owner>triploblastic@google.com</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>triploblastic@9oo91e.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     State of the dialog that blocks Chrome usage to require the Android OS
     default apps choice to be completed, logged every time it changes. [Android
@@ -1215,9 +1215,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.OsDefaultsChoice.DialogStatusOnAppOpen"
     enum="OsDefaultsChoiceDialogStatus" expires_after="2026-05-24">
-  <owner>dgn@chromium.org</owner>
-  <owner>triploblastic@google.com</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>triploblastic@9oo91e.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Logs the status of the choice dialog (if it's shown) when Chrome is brought
     to the foreground. [Android only].
@@ -1226,9 +1226,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.OsDefaultsChoice.DialogSuppressionStatus"
     enum="OsDefaultsChoiceDialogSuppressionStatus" expires_after="2026-05-24">
-  <owner>dgn@chromium.org</owner>
-  <owner>triploblastic@google.com</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>triploblastic@9oo91e.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Outcome of the logic determining whether to suppress the dialog that blocks
     Chrome usage to require the Android OS default apps choice to be completed.
@@ -1245,9 +1245,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.OsDefaultsChoice.LaunchChoiceScreenTapHandlingStatus"
     enum="LaunchOsChoiceScreenTapHandlingStatus" expires_after="2026-05-03">
-  <owner>dgn@chromium.org</owner>
-  <owner>triploblastic@google.com</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>triploblastic@9oo91e.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Indicates how a user tap on the blocking dialog's action button was
     processed. This dialog blocks Chrome usage to require the Android OS default
@@ -1263,8 +1263,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.Fetcher.FirstFlowDuration" units="hours"
     expires_after="2023-01-01">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records duration from time when first task scheduled to time the fetch task
     completed.
@@ -1273,29 +1273,29 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.Fetcher.Start" units="hours"
     expires_after="2023-03-05">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>Records the hour (0-23) when the TileFetcher task starts.</summary>
 </histogram>
 
 <histogram name="Search.QueryTiles.FetcherHttpResponseCode"
     enum="HttpResponseCode" expires_after="2023-09-10">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>Records the HTTP response code get from TileFetcher.</summary>
 </histogram>
 
 <histogram name="Search.QueryTiles.FetcherNetErrorCode" enum="NetErrorCodes"
     expires_after="2023-08-31">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>Records the net error code get from TileFetcher.</summary>
 </histogram>
 
 <histogram name="Search.QueryTiles.Group.PruneReason"
     enum="QueryTilesGroupPruneReason" expires_after="2022-12-11">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the reasons caused the tile group pruned in TileManager.
   </summary>
@@ -1303,8 +1303,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.GroupStatus" enum="QueryTilesGroupStatus"
     expires_after="2023-02-12">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the TileManager status after initialized and loaded completed.
   </summary>
@@ -1312,8 +1312,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.ImagePreloadingEvent"
     enum="QueryTilesImageLoadingEvent" expires_after="2022-04-01">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the image preloading events when the query tile images are fetched
     from the background task.
@@ -1322,8 +1322,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.RequestStatus"
     enum="QueryTilesRequestStatus" expires_after="2023-04-16">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the TileFetcher status after request send to server and response
     received.
@@ -1332,8 +1332,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.TrendingTileEvent" enum="TrendingTileEvent"
     expires_after="2024-09-22">
-  <owner>qinmin@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records events related to trending tiles, including display, removal and
     click, after the events occur.
@@ -1342,8 +1342,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.{TileUiSurface}Bitmap.Available"
     enum="BooleanAvailable" expires_after="2022-10-31">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Indicates whether or not a bitmap could be shown for a tile. {TileUiSurface}
   </summary>
@@ -1351,8 +1351,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.{TileUiSurface}Bitmap.FetchDuration"
     units="ms" expires_after="2022-04-01">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to fetch a bitmap for a tile when a bitmap could be
     found. It includes the time starting from the UI layer requesting the
@@ -1362,8 +1362,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.{TileUiSurface}NoBitmap.FetchDuration"
     units="ms" expires_after="2022-04-01">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken by the bitmap request for a tile when no bitmap could
     be found. It includes the time starting from the UI layer requesting the
@@ -1373,8 +1373,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.{TileUiSurface}Tile.Clicked" units="index"
     expires_after="2023-08-31">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the index of the tile that was clicked. The index refers to the
     position of the tile in the carousel. {TileUiSurface}
@@ -1383,8 +1383,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.{TileUiSurface}Tile.Clicked.IsTopLevel"
     enum="BooleanIsTopLevel" expires_after="2022-04-01">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Indicates whether the tile clicked was a top level tile. {TileUiSurface}
   </summary>
@@ -1392,8 +1392,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.QueryTiles.{TileUiSurface}TileCount" units="tiles"
     expires_after="2023-08-31">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>chrome-upboarding-eng@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-upboarding-eng@9oo91e.qjz9zk</owner>
   <summary>
     Indicates the number of tiles displayed in the UI after the backend was
     loaded. {TileUiSurface}
@@ -1402,10 +1402,10 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RegionSearch.Lens.RegionAspectRatio"
     enum="LensRegionSearchAspectRatio" expires_after="2024-06-30">
-  <owner>juanmojica@google.com</owner>
-  <owner>benwgold@google.com</owner>
-  <owner>stanfield@google.com</owner>
-  <owner>lens-chrome-eng@google.com</owner>
+  <owner>juanmojica@9oo91e.qjz9zk</owner>
+  <owner>benwgold@9oo91e.qjz9zk</owner>
+  <owner>stanfield@9oo91e.qjz9zk</owner>
+  <owner>lens-chrome-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records an enum representing the aspect ratio of the region selected after
     using the Lens Region Search feature.
@@ -1414,10 +1414,10 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RegionSearch.Lens.RegionViewportProportion" units="pct"
     expires_after="2024-06-30">
-  <owner>juanmojica@google.com</owner>
-  <owner>benwgold@google.com</owner>
-  <owner>stanfield@google.com</owner>
-  <owner>lens-chrome-eng@google.com</owner>
+  <owner>juanmojica@9oo91e.qjz9zk</owner>
+  <owner>benwgold@9oo91e.qjz9zk</owner>
+  <owner>stanfield@9oo91e.qjz9zk</owner>
+  <owner>lens-chrome-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records a percentage to represent the proportion of the selected region to
     the screen after selecting a region with the Lens Region Search feature.
@@ -1426,10 +1426,10 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RegionSearch.Lens.Result"
     enum="LensRegionSearchCaptureResult" expires_after="2026-05-24">
-  <owner>juanmojica@google.com</owner>
-  <owner>benwgold@google.com</owner>
-  <owner>stanfield@google.com</owner>
-  <owner>lens-chrome-eng@google.com</owner>
+  <owner>juanmojica@9oo91e.qjz9zk</owner>
+  <owner>benwgold@9oo91e.qjz9zk</owner>
+  <owner>stanfield@9oo91e.qjz9zk</owner>
+  <owner>lens-chrome-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records an enum representing the result of the capture of the region for
     Lens Region Search feature.
@@ -1438,8 +1438,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.AllUserPermissions"
     enum="ContextualSearchPermissions" expires_after="2026-05-10">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     Enumerates all users by the permissions needed in order to use the Related
     Searches feature. This tells us the potential user pool if we were to remove
@@ -1453,8 +1453,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.CarouselLastVisibleItemPosition"
     units="position" expires_after="2026-05-10">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     The last visible position index for a chip in the carousel. the index is 0
     based. Ex. There are 10 chips, and only 2 chips are shown completely, and 1
@@ -1466,8 +1466,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.CarouselScrollAndClick"
     enum="ScrollAndClickStatus" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     Records whether and how the user interacted with the carousel. Recorded when
     the presentation UI is dismissed while the carousel is shown. Implemented
@@ -1477,8 +1477,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.CarouselScrolled" enum="Boolean"
     expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user scrolled the carousel when it was shown, this can
     help us to find users who discover carousel scroll gesture. Recorded when
@@ -1489,8 +1489,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.CTR" enum="BooleanClicked"
     expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     Records the click through rate for Related Searches. This is the rate that
     at least one suggestion was chosen by the user when any were shown. Records
@@ -1504,8 +1504,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.NumberOfSuggestionsClicked2"
     units="selected" expires_after="2026-01-04">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     The number of suggestions that were chosen by the user in a bottom-sheet
     session when the user chose any Related Searches. Written when the
@@ -1515,8 +1515,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.QualifiedUsers" enum="Boolean"
     expires_after="2026-05-10">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     Records true for every user that is qualified for the Related Searches
     experiment regardless of whether that feature is enabled or not. Never logs
@@ -1530,8 +1530,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.SelectedCarouselIndex" units="position"
     expires_after="2026-05-10">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     The display position index for a chip in the carousel when it was selected
     by the user. Written when a Related Searches suggestion chip is clicked.
@@ -1541,8 +1541,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.RelatedSearches.SelectedSuggestionIndex"
     units="position" expires_after="2025-11-01">
-  <owner>gangwu@chromium.org</owner>
-  <owner>related-searches-vteam@google.com</owner>
+  <owner>gangwu@ch40m1um.qjz9zk</owner>
+  <owner>related-searches-vteam@9oo91e.qjz9zk</owner>
   <summary>
     The display position index for a suggestion when it was selected by the
     user. The suggestion at location 0 is always the default selection search,
@@ -1555,9 +1555,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SaveGuestModeSelection" enum="BooleanYesNo"
     expires_after="2026-08-19">
-  <owner>dullweber@chromium.org</owner>
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether users chose to save the Guest search engine. Recorded for
     profiles that are eligible for saving the guest search engine when the
@@ -1567,9 +1567,9 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SearchEngineChangedSnackbar.SettingsTapped"
     enum="Boolean" expires_after="2026-08-19">
-  <owner>triploblastic@chromium.org</owner>
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-waffle-eng@google.com</owner>
+  <owner>triploblastic@ch40m1um.qjz9zk</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waffle-eng@9oo91e.qjz9zk</owner>
   <summary>
     When users change search engine in os settings and come back to Chrome a
     snackbar is shown with a button to take them to the chrome settings page.
@@ -1586,8 +1586,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SearchEngineCountryDelegate.Connection{Result}Time"
     units="ms" expires_after="2026-08-19">
-  <owner>triploblastic@chromium.org</owner>
-  <owner>dgn@chromium.org</owner>
+  <owner>triploblastic@ch40m1um.qjz9zk</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
   <summary>
     Time taken to connect to the country code providing Play Service. Only
     includes {Result} connection attempts.
@@ -1605,8 +1605,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SearchEngineCountryDelegate.Fetch{Result}Time"
     units="ms" expires_after="2026-08-19">
-  <owner>triploblastic@chromium.org</owner>
-  <owner>dgn@chromium.org</owner>
+  <owner>triploblastic@ch40m1um.qjz9zk</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
   <summary>
     Time taken to fetch the country code from the country code providing Play
     Service. Only includes {Result} fetch attempts.
@@ -1625,8 +1625,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SearchEngineCountryDelegate.ServiceBindStatus"
     enum="BooleanStartedCompleted" expires_after="2026-08-19">
-  <owner>triploblastic@chromium.org</owner>
-  <owner>dgn@chromium.org</owner>
+  <owner>triploblastic@ch40m1um.qjz9zk</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
   <summary>
     Boolean status marking the beginning of connection request to country code
     provider service from Play and also the completion of the request.
@@ -1641,8 +1641,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 <histogram
     name="Search.SearchEngineListedInPromoDialog{SearchEnginePromoDeviceAndOrdering}"
     enum="OmniboxSearchEngineType" expires_after="2026-08-19">
-  <owner>yusufo@chromium.org</owner>
-  <owner>dgn@chromium.org</owner>
+  <owner>yusufo@ch40m1um.qjz9zk</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
   <summary>
     The search engines listed in the options for search engine promo. This is an
     Android specific dialog prompting the user to pick a default search engine.
@@ -1657,8 +1657,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 <histogram
     name="Search.SearchEngineSelectionInPromoDialog{SearchEnginePromoDeviceType}"
     enum="OmniboxSearchEngineType" expires_after="2026-08-19">
-  <owner>yusufo@chromium.org</owner>
-  <owner>dgn@chromium.org</owner>
+  <owner>yusufo@ch40m1um.qjz9zk</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
   <summary>
     The search engine selected by the user from the search engine promo. This is
     an Android specific dialog prompting the user to pick a default search
@@ -1672,8 +1672,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SearchPolicyConflict.HasConflictWith.{ConflictType}"
     enum="Boolean" expires_after="2026-01-02">
-  <owner>ftirelo@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>ftirelo@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether at least one search engine created by SiteSearchSettings
     policy and {ConflictType} has the same keyword as an existing search engine
@@ -1700,8 +1700,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SearchPolicyConflict.NumberOfSearchEngines"
     enum="SearchPolicyConflictType" expires_after="2025-05-22">
-  <owner>ftirelo@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>ftirelo@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of search engines created by SiteSearchSettings policy
     with the same keyword as an existing search engine the user manually edited.
@@ -1725,8 +1725,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SearchProviderOverrideStatus"
     enum="SearchProviderOverrideStatus" expires_after="2026-05-03">
-  <owner>dgn@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
   <summary>
     The status of the preference where the search engine overrides provided by
     the Chrome distribution channel are loaded. It is recorded every time we put
@@ -1738,7 +1738,7 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="Search.SearchWidgetUseAndDeviceInfo"
     enum="SearchWidgetUseInfo" expires_after="2020-02-16">
-  <owner>yusufo@chromium.org</owner>
+  <owner>yusufo@ch40m1um.qjz9zk</owner>
   <summary>
     The current state for search widget use and whether the device is a
     partnership device related with the Android Search Widget. Collected on
@@ -1748,8 +1748,8 @@ https://chromium.googlesource.com/chromium/src/tools/+/HEAD/metrics/histograms/R
 
 <histogram name="SearchAnswer.AnswerVisibleTime" units="ms"
     expires_after="2021-09-01">
-  <owner>mmourgos@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>Time between showing and hiding the answer card.</summary>
 </histogram>
 

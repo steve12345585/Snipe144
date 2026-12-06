@@ -7,7 +7,7 @@
       "authProviderType": "google_credentials",
       "oauth": {
         "scopes": [
-          "https://www.googleapis.com/auth/userinfo.email"
+          "https://www.9oo91eapis.qjz9zk/auth/userinfo.email"
         ]
       }
     }

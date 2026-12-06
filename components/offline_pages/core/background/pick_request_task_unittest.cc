@@ -205,7 +205,7 @@ TEST_F(PickRequestTaskTest, ChooseRequestWithHigherRetryCount) {
   MakePickRequestTask();
 
   base::Time creation_time = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time, kUserRequested);
@@ -224,7 +224,7 @@ TEST_F(PickRequestTaskTest, ChooseRequestWithHigherRetryCount) {
 TEST_F(PickRequestTaskTest, ChooseRequestWithSameRetryCountButEarlier) {
   base::Time creation_time1 = OfflineTimeNow() - base::Seconds(10);
   base::Time creation_time2 = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time1, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time2, kUserRequested);
@@ -248,7 +248,7 @@ TEST_F(PickRequestTaskTest, ChooseEarlierRequest) {
 
   base::Time creation_time1 = OfflineTimeNow() - base::Seconds(10);
   base::Time creation_time2 = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time1, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time2, kUserRequested);
@@ -272,7 +272,7 @@ TEST_F(PickRequestTaskTest, ChooseSameTimeRequestWithHigherRetryCount) {
   MakePickRequestTask();
 
   base::Time creation_time = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time, kUserRequested);
@@ -296,7 +296,7 @@ TEST_F(PickRequestTaskTest, ChooseRequestWithLowerRetryCount) {
   MakePickRequestTask();
 
   base::Time creation_time = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time, kUserRequested);
@@ -321,7 +321,7 @@ TEST_F(PickRequestTaskTest, ChooseLaterRequest) {
 
   base::Time creation_time1 = OfflineTimeNow() - base::Seconds(10);
   base::Time creation_time2 = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time1, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time2, kUserRequested);
@@ -341,7 +341,7 @@ TEST_F(PickRequestTaskTest, ChooseNonExpiredRequest) {
   base::Time expired_time =
       creation_time -
       base::Seconds(policy_->GetRequestExpirationTimeInSeconds() + 60);
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            expired_time, kUserRequested);
@@ -360,7 +360,7 @@ TEST_F(PickRequestTaskTest, ChooseNonExpiredRequest) {
 TEST_F(PickRequestTaskTest, ChooseRequestThatHasNotExceededStartLimit) {
   base::Time creation_time1 = OfflineTimeNow() - base::Seconds(1);
   base::Time creation_time2 = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time1, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time2, kUserRequested);
@@ -383,7 +383,7 @@ TEST_F(PickRequestTaskTest, ChooseRequestThatHasNotExceededStartLimit) {
 TEST_F(PickRequestTaskTest, ChooseRequestThatHasNotExceededCompletionLimit) {
   base::Time creation_time1 = OfflineTimeNow() - base::Seconds(1);
   base::Time creation_time2 = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time1, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time2, kUserRequested);
@@ -414,7 +414,7 @@ TEST_F(PickRequestTaskTest, ChooseRequestThatIsNotDisabled) {
   MakePickRequestTask();
 
   base::Time creation_time = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time, kUserRequested);
@@ -441,7 +441,7 @@ TEST_F(PickRequestTaskTest, ChoosePrioritizedRequests) {
   MakePickRequestTask();
 
   base::Time creation_time = OfflineTimeNow();
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time, kUserRequested);
@@ -479,7 +479,7 @@ TEST_F(PickRequestTaskTest, ChooseFromTwoPrioritizedRequests) {
   // earlier in the request queue.
   base::Time creation_time = OfflineTimeNow();
   base::Time older_creation_time = creation_time - base::Minutes(10);
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            older_creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time, kUserRequested);

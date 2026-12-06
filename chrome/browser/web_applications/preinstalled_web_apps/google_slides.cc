@@ -107,7 +107,7 @@ constexpr Translation kNameTranslations[] = {
 
 ExternalInstallOptions GetConfigForGoogleSlides(bool is_standalone_tabbed) {
   ExternalInstallOptions options(
-      /*install_url=*/GURL("https://docs.google.com/presentation/"
+      /*install_url=*/GURL("https://docs.9oo91e.qjz9zk/presentation/"
                            "installwebapp?usp=chrome_default"),
       /*user_display_mode=*/
       is_standalone_tabbed ? mojom::UserDisplayMode::kStandalone
@@ -121,14 +121,14 @@ ExternalInstallOptions GetConfigForGoogleSlides(bool is_standalone_tabbed) {
   options.app_info_factory = base::BindRepeating(
       [](bool is_standalone_tabbed) {
         GURL start_url =
-            GURL("https://docs.google.com/presentation/?usp=installed_webapp");
+            GURL("https://docs.9oo91e.qjz9zk/presentation/?usp=installed_webapp");
         // `manifest_id` must remain fixed even if start_url changes.
         webapps::ManifestId manifest_id = GenerateManifestIdFromStartUrlOnly(
-            GURL("https://docs.google.com/presentation/?usp=installed_webapp"));
+            GURL("https://docs.9oo91e.qjz9zk/presentation/?usp=installed_webapp"));
         auto info = std::make_unique<WebAppInstallInfo>(manifest_id, start_url);
         info->title =
             base::UTF8ToUTF16(GetTranslatedName("Slides", kNameTranslations));
-        info->scope = GURL("https://docs.google.com/presentation/");
+        info->scope = GURL("https://docs.9oo91e.qjz9zk/presentation/");
         info->display_mode =
             is_standalone_tabbed ? DisplayMode::kTabbed : DisplayMode::kBrowser;
         info->icon_bitmaps.any = LoadBundledIcons(

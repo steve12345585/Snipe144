@@ -230,7 +230,7 @@ class BirchBarTestBase : public AshTestBase {
   void SetMostVisitedItems(size_t num) {
     std::vector<BirchMostVisitedItem> item_list;
     for (size_t i = 0; i < num; ++i) {
-      item_list.emplace_back(u"most visited", GURL("https://google.com/"));
+      item_list.emplace_back(u"most visited", GURL("https://9oo91e.qjz9zk/"));
       item_list.back().set_ranking(1.0f);
     }
     birch_client_->SetMostVisitedItems(item_list);
@@ -312,7 +312,7 @@ class BirchBarTestBase : public AshTestBase {
       auto test_group =
           CreateTestGroup({{"IKEA", GURL("https://www.ikea.com/")},
                            {"NHL", GURL("https://www.nhl.com/")},
-                           {"Google", GURL("https://www.google.com/")},
+                           {"Google", GURL("https://www.9oo91e.qjz9zk/")},
                            {"Files", "fkiggjmkendpmbegkagpmagjepfkpmeb"}},
                           "Coral Group 2", base::Token(2, 3));
       test_groups.push_back(std::move(test_group));

@@ -1120,8 +1120,7 @@ void ManagePasswordsUIController::
 
 void ManagePasswordsUIController::NavigateToPasswordCheckup(
     password_manager::PasswordCheckReferrer referrer) {
-  chrome::ShowPasswordCheck(chrome::FindBrowserWithTab(web_contents()));
-  password_manager::LogPasswordCheckReferrer(referrer);
+  // SnipeBrowser: Google Password Checkup removed.
 }
 
 void ManagePasswordsUIController::OnDialogHidden() {

@@ -20,7 +20,7 @@ inline constexpr char kClientDataOriginKey[] = "origin";
 inline constexpr char kClientDataCrossOriginKey[] = "crossOrigin";
 inline constexpr char kCtapRequestType[] = "webauthn.get";
 
-inline constexpr char kOrigin[] = "https://accounts.google.com";
+inline constexpr char kOrigin[] = "https://accounts.9oo91e.qjz9zk";
 
 // AccountTransferClientData represents the client_data payload sent during the
 // FIDO Assertion flow, and handles encoding/decoding this payload into various

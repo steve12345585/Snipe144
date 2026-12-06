@@ -610,7 +610,7 @@ MediaCodecResult MediaCodecBridgeImpl::GetOutputColorSpace(
   switch (transfer) {
     case 1:  // MediaFormat.COLOR_TRANSFER_LINEAR
       // TODO(liberato): LINEAR or LINEAR_HDR?
-      // Based on https://android.googlesource.com/platform/frameworks/native/
+      // Based on https://android.9oo91esource.qjz9zk/platform/frameworks/native/
       //            +/master/libs/nativewindow/include/android/data_space.h#57
       // we pick LINEAR_HDR.
       transfer_id = gfx::ColorSpace::TransferID::LINEAR_HDR;

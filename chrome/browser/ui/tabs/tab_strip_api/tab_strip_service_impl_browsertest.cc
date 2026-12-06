@@ -439,9 +439,9 @@ IN_PROC_BROWSER_TEST_F(TabStripServiceImplBrowserTest, Observation) {
 
   // Navigate to a new url which will modify the tab state.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com/")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk/")));
   receiver.FlushForTesting();
-  ASSERT_EQ("https://www.google.com/",
+  ASSERT_EQ("https://www.9oo91e.qjz9zk/",
             client.tabs.find(std::string(created_tab->id.Id()))->second->url);
 
   TabStripService::CloseTabsResult close_result;

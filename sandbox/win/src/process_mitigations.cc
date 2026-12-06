@@ -94,7 +94,7 @@ const ULONG64* GetSupportedMitigations() {
 // Needed because ACG does not work with emulated code. This is not needed for
 // x64 Chrome running on ARM64 with emulation.
 // See
-// https://learn.microsoft.com/en-us/windows/arm/apps-on-arm-troubleshooting-x86
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/arm/apps-on-arm-troubleshooting-x86
 // See https://crbug.com/977723.
 bool IsRunning32bitEmulatedOnArm64() {
 #if defined(ARCH_CPU_X86)

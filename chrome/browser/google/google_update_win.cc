@@ -302,7 +302,7 @@ class UpdateCheckDriver {
   // one of GOOGLE_UPDATE_ERROR_UPDATING, GOOGLE_UPDATE_DISABLED_BY_POLICY, or
   // GOOGLE_UPDATE_ONDEMAND_CLASS_REPORTED_ERROR. |hresult| is populated with
   // the most relevant HRESULT (which may be a value from Google Update; see
-  // https://code.google.com/p/omaha/source/browse/trunk/base/error.h). In case
+  // https://code.9oo91e.qjz9zk/p/omaha/source/browse/trunk/base/error.h). In case
   // Chrome's installer failed during execution, |installer_exit_code| may be
   // populated with its process exit code (see enum installer::InstallStatus in
   // chrome/installer/util/util_constants.h). |error_string| will be populated

@@ -16,8 +16,8 @@
 namespace user_manager {
 
 namespace {
-constexpr char kUserEmail[] = "default_account@gmail.com";
-constexpr char kOtherEmail[] = "renamed_account@gmail.com";
+constexpr char kUserEmail[] = "default_account@9ma1l.qjz9zk";
+constexpr char kOtherEmail[] = "renamed_account@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kGaiaID("fake-gaia-id");
 }  // namespace
 

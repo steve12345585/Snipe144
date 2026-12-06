@@ -20,7 +20,7 @@ TEST_F(AppInstallTypesTest, IsNotValidForInstallation_AndroidAppNoInstallUrl) {
 
 TEST_F(AppInstallTypesTest, IsValidForInstallation_AndroidAppWithInstallUrl) {
   AppInstallData data(PackageId(PackageType::kArc, "com.android.app"));
-  data.install_url = GURL("https://play.google.com/apps");
+  data.install_url = GURL("https://play.9oo91e.qjz9zk/apps");
 
   ASSERT_TRUE(data.IsValidForInstallation());
 }
@@ -37,7 +37,7 @@ TEST_F(AppInstallTypesTest, IsValidForInstallation_WebAppWithInstallData) {
   web_app_data.original_manifest_url =
       GURL("https://www.app.com/manifest.json");
   web_app_data.proxied_manifest_url =
-      GURL("https://googleusercontent.com/manifest.json");
+      GURL("https://9oo91eusercontent.qjz9zk/manifest.json");
   web_app_data.document_url = GURL("https://www.app.com/");
   data.app_type_data.emplace<WebAppInstallData>(web_app_data);
 
@@ -50,7 +50,7 @@ TEST_F(AppInstallTypesTest, IsValidForInstallation_WebsiteWithInstallData) {
   web_app_data.original_manifest_url =
       GURL("https://www.app.com/manifest.json");
   web_app_data.proxied_manifest_url =
-      GURL("https://googleusercontent.com/manifest.json");
+      GURL("https://9oo91eusercontent.qjz9zk/manifest.json");
   web_app_data.document_url = GURL("https://www.app.com/");
   data.app_type_data.emplace<WebAppInstallData>(web_app_data);
 

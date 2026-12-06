@@ -17,7 +17,7 @@
  * listenable/event target. See also: documentation for
  * {@code goog.events.Listenable}.
  *
- * @author arv@google.com (Erik Arvidsson) [Original implementation]
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson) [Original implementation]
  * @see ../demos/eventtarget.html
  * @see goog.events.Listenable
  */

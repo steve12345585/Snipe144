@@ -129,7 +129,7 @@ bool PopulateInputSample(IMFSample* sample, const DecoderBuffer& input) {
   RETURN_ON_HR_FAILURE(hr, "Failed to lock buffer", false);
   // SAFETY: IMFMediaBuffer::Lock returns a pointer that points to at least
   // `max_length` many bytes.
-  // https://learn.microsoft.com/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfmediabuffer-lock
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfmediabuffer-lock
   auto destination = UNSAFE_BUFFERS(base::span(destination_ptr, max_length));
 
   RETURN_ON_FAILURE(!current_length, "Input length is zero", false);
@@ -364,7 +364,7 @@ HRESULT MediaFoundationAudioDecoder::CreateDecoder() {
   HRESULT hr = acts[0]->ActivateObject(IID_PPV_ARGS(&decoder_));
 
   // SAFETY:
-  // https://learn.microsoft.com/en-us/windows/win32/api/mfapi/nf-mfapi-mftenumex
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfapi/nf-mfapi-mftenumex
   // The documentation states that `acts` points to a pointer array and
   // `acts_num` returns the number of elements in the array.
   for (auto* curr_act : UNSAFE_BUFFERS(base::span(acts.get(), acts_num))) {
@@ -539,7 +539,7 @@ MediaFoundationAudioDecoder::PumpOutput(PumpState pump_state) {
       "Failed to lock output buffer", OutputStatus::kFailed);
   // SAFETY: IMFMediaBuffer::Lock returns a pointer that points to at least
   // `current_length` many bytes (and up to a larger max, which we discard).
-  // https://learn.microsoft.com/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfmediabuffer-lock
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfmediabuffer-lock
   auto destination =
       UNSAFE_BUFFERS(base::span(destination_ptr, current_length));
 

@@ -409,7 +409,7 @@ void Database::StatementRef::Close(bool forced) {
     // clean database_. And if this is inactive statement this won't cause any
     // disk access and destructor most probably will be called on thread not
     // allowing disk access.
-    // TODO(paivanof@gmail.com): This should move to the beginning
+    // TODO(paivanof@9ma1l.qjz9zk): This should move to the beginning
     // of the function. http://crbug.com/136655.
     std::optional<base::ScopedBlockingCall> scoped_blocking_call;
     InitScopedBlockingCall(FROM_HERE, &scoped_blocking_call);
@@ -571,7 +571,7 @@ void Database::CloseInternal(bool forced) {
     // function because Close() must be called from destructor to clean
     // statement_cache_, it won't cause any disk access and it most probably
     // will happen on thread not allowing disk access.
-    // TODO(paivanof@gmail.com): This should move to the beginning
+    // TODO(paivanof@9ma1l.qjz9zk): This should move to the beginning
     // of the function. http://crbug.com/136655.
     std::optional<base::ScopedBlockingCall> scoped_blocking_call;
     InitScopedBlockingCall(FROM_HERE, &scoped_blocking_call);
@@ -1115,7 +1115,7 @@ bool Database::RazeInternal() {
   // Page size of |db_| and |null_db| differ.
   if (sqlite_result_code == SqliteResultCode::kReadOnly) {
     // Enter TRUNCATE mode to change page size.
-    // TODO(shuagga@microsoft.com): Need a guarantee here that there is no other
+    // TODO(shuagga@m1cr050ft.qjz9zk): Need a guarantee here that there is no other
     // database connection open.
     std::ignore = Execute("PRAGMA journal_mode=TRUNCATE;");
     const std::string page_size_sql = base::StrCat(
@@ -2038,7 +2038,7 @@ bool Database::OpenInternal(const std::string& db_file_path) {
     // Windows, SQLite attempts to open the database in read-only mode if the
     // initial read/write attempt fails. See the winOpen SQLite function for
     // details:
-    // https://source.chromium.org/chromium/chromium/src/+/main:third_party/sqlite/src/src/os_win.c;l=5266-5269;drc=9bf5bea60709d4afa37a085b86de3651b0ddd5c9
+    // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/sqlite/src/src/os_win.c;l=5266-5269;drc=9bf5bea60709d4afa37a085b86de3651b0ddd5c9
     if (sqlite_result_code == SqliteResultCode::kOk && db) {
       const bool is_readonly =
           sqlite3_db_readonly(db, kSqliteMainDatabaseName) == 1;
@@ -2170,7 +2170,7 @@ bool Database::OpenInternal(const std::string& db_file_path) {
       // See https://www.sqlite.org/pragma.html#pragma_synchronous for more
       // details.
       //
-      // TODO(shuagga@microsoft.com): Evaluate if this loss of durability is a
+      // TODO(shuagga@m1cr050ft.qjz9zk): Evaluate if this loss of durability is a
       // concern.
       if (!Execute(options_.no_sync_on_wal_mode_
                        ? base::cstring_view("PRAGMA synchronous=OFF")

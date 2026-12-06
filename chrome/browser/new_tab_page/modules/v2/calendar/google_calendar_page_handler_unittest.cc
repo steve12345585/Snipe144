@@ -73,8 +73,8 @@ base::Value::Dict CreateConferenceData() {
   base::Value::Dict entryPoint =
       base::Value::Dict()
           .Set("entryPointType", "video")
-          .Set("uri", "https://meet.google.com/jbe-test")
-          .Set("label", "meet.google.com/jbe-test");
+          .Set("uri", "https://meet.9oo91e.qjz9zk/jbe-test")
+          .Set("label", "meet.9oo91e.qjz9zk/jbe-test");
   return base::Value::Dict().Set(
       "entryPoints", base::Value::List().Append(std::move(entryPoint)));
 }
@@ -118,7 +118,7 @@ bool CreateEventsJson(std::string* json) {
       base::Value::Dict()
           .Set("kind", "calendar#events")
           .Set("etag", "\"p32ofplf5q6gf20g\"")
-          .Set("summary", "test1@google.com")
+          .Set("summary", "test1@9oo91e.qjz9zk")
           .Set("updated", "2021-06-18T07:17:10.718Z")
           .Set("timeZone", "America/Los_Angeles")
           .Set("accessRole", "owner")
@@ -363,7 +363,7 @@ TEST_F(GoogleCalendarPageHandlerTest, GetEvents) {
               "https://foo.com/" + base::NumberToString(i + 2));
     ASSERT_TRUE(response[i]->conference_url);
     EXPECT_EQ(response[i]->conference_url->spec(),
-              "https://meet.google.com/jbe-test");
+              "https://meet.9oo91e.qjz9zk/jbe-test");
     EXPECT_EQ(response[i]->is_accepted, (i + 2) % 2 == 0);
     EXPECT_EQ(response[i]->has_other_attendee, (i + 2) % 2 == 0);
 

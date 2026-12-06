@@ -302,7 +302,7 @@ TEST_F(KeywordProviderTest, AddKeyword) {
   data.SetShortName(u"Test");
   std::u16string keyword(u"foo");
   data.SetKeyword(keyword);
-  data.SetURL("http://www.google.com/foo?q={searchTerms}");
+  data.SetURL("http://www.9oo91e.qjz9zk/foo?q={searchTerms}");
   TemplateURL* template_url = client_->GetTemplateURLService()->Add(
       std::make_unique<TemplateURL>(data));
   ASSERT_TRUE(

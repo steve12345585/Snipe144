@@ -27,16 +27,16 @@ BASE_FEATURE(kTestEdition, "TestEdition", base::FEATURE_DISABLED_BY_DEFAULT);
 void RegisterWhatsNewModulesForTests(whats_new::WhatsNewRegistry* registry) {
   // Test Module
   registry->RegisterModule(
-      whats_new::WhatsNewModule(kTestModule, "mickeyburks@chromium.org"));
+      whats_new::WhatsNewModule(kTestModule, "mickeyburks@ch40m1um.qjz9zk"));
   registry->RegisterModule(
-      whats_new::WhatsNewModule("TestDefaultModule", "mickeyburks@chromium.org",
+      whats_new::WhatsNewModule("TestDefaultModule", "mickeyburks@ch40m1um.qjz9zk",
                                 BrowserCommand::kNoOpCommand));
 }
 
 void RegisterWhatsNewEditionsForTests(whats_new::WhatsNewRegistry* registry) {
   // Test Edition
   registry->RegisterEdition(
-      whats_new::WhatsNewEdition(kTestEdition, "mickeyburks@chromium.org"));
+      whats_new::WhatsNewEdition(kTestEdition, "mickeyburks@ch40m1um.qjz9zk"));
 }
 
 }  // namespace

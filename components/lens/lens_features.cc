@@ -128,12 +128,12 @@ const base::FeatureParam<int> kLensOverlayMinRamMb{&kLensOverlay, "min_ram_mb",
                                                    /*default=value=*/-1};
 const base::FeatureParam<std::string> kActivityUrl{
     &kLensOverlay, "activity-url",
-    "https://myactivity.google.com/myactivity?pli=1"};
+    "https://myactivity.9oo91e.qjz9zk/myactivity?pli=1"};
 const base::FeatureParam<std::string> kHelpCenterUrl{
     &kLensOverlay, "help-center-url",
-    "https://support.google.com/chrome?p=search_from_page"};
+    "https://support.9oo91e.qjz9zk/chrome?p=search_from_page"};
 const base::FeatureParam<std::string> kResultsSearchUrl{
-    &kLensOverlay, "results-search-url", "https://www.google.com/search"};
+    &kLensOverlay, "results-search-url", "https://www.9oo91e.qjz9zk/search"};
 const base::FeatureParam<int> kLensOverlayScreenshotRenderQuality{
     &kLensOverlay, "overlay-screenshot-render-quality", 90};
 const base::FeatureParam<int> kLensOverlayImageCompressionQuality{
@@ -184,12 +184,12 @@ const base::FeatureParam<bool> kLensOverlayEnableShimmerSparkles{
     &kLensOverlay, "enable-shimmer-sparkles", true};
 const base::FeatureParam<std::string> kResultsSearchLoadingUrl{
     &kLensOverlay, "results-search-loading-url",
-    "https://www.gstatic.com/lens/chrome/"
+    "https://www.95tat1c.qjz9zk/lens/chrome/"
     "lens_overlay_sidepanel_results_ghostloader_light-"
     "71af0ff0f00a1a03d3fe8abad71a2665.svg"};
 const base::FeatureParam<std::string> kResultsSearchLoadingDarkModeUrl{
     &kLensOverlay, "results-search-loading-dark-mode-url",
-    "https://www.gstatic.com/lens/chrome/"
+    "https://www.95tat1c.qjz9zk/lens/chrome/"
     "lens_overlay_sidepanel_results_ghostloader_dark-"
     "b7b5c4f8c8891c881b7a20344f5298b0.svg"};
 
@@ -226,7 +226,7 @@ const base::FeatureParam<bool>
 
 constexpr base::FeatureParam<std::string> kLensOverlayEndpointUrl{
     &kLensOverlay, "endpoint-url",
-    "https://lensfrontend-pa.googleapis.com/v1/crupload"};
+    "https://lensfrontend-pa.9oo91eapis.qjz9zk/v1/crupload"};
 
 constexpr base::FeatureParam<bool> kUseOauthForLensOverlayRequests{
     &kLensOverlay, "use-oauth-for-requests", true};
@@ -311,7 +311,7 @@ constexpr base::FeatureParam<int> kLensOverlayPageContentRequestTimeoutMs{
 
 constexpr base::FeatureParam<std::string> kLensOverlayClusterInfoEndpointUrl{
     &kLensOverlayContextualSearchbox, "cluster-info-endpoint-url",
-    "https://lensfrontend-pa.googleapis.com/v1/gsessionid"};
+    "https://lensfrontend-pa.9oo91eapis.qjz9zk/v1/gsessionid"};
 
 constexpr base::FeatureParam<bool> kLensOverlaySendLensInputsForLensSuggest{
     &kLensOverlaySuggestionsMigration, "send-lens-inputs-for-lens-suggest",
@@ -391,7 +391,7 @@ constexpr base::FeatureParam<bool>
 
 constexpr base::FeatureParam<std::string> kTranslateEndpointUrl{
     &kLensOverlayTranslateLanguages, "translate-endpoint-url",
-    "https://translate-pa.googleapis.com/v1/supportedLanguages"};
+    "https://translate-pa.9oo91eapis.qjz9zk/v1/supportedLanguages"};
 constexpr base::FeatureParam<std::string> kSupportedSourceTranslateLanguages{
     &kLensOverlayTranslateLanguages, "supported-source-languages",
     "aa,ab,ace,ach,af,ak,alz,am,ar,as,av,awa,ay,az,ba,ban,bbc,bci,be,bem,ber-"
@@ -467,7 +467,7 @@ constexpr base::FeatureParam<bool>
         true};
 
 constexpr base::FeatureParam<std::string> kHomepageURLForLens{
-    &kLensStandalone, "lens-homepage-url", "https://lens.google.com/v3/"};
+    &kLensStandalone, "lens-homepage-url", "https://lens.9oo91e.qjz9zk/v3/"};
 
 constexpr base::FeatureParam<bool> kEnableLensHtmlRedirectFix{
     &kLensStandalone, "lens-html-redirect-fix", false};
@@ -476,7 +476,7 @@ constexpr base::FeatureParam<bool> kShouldIssuePreconnectForLens{
     &kLensStandalone, "lens-issue-preconnect", true};
 
 constexpr base::FeatureParam<std::string> kPreconnectKeyForLens{
-    &kLensStandalone, "lens-preconnect-key", "https://google.com"};
+    &kLensStandalone, "lens-preconnect-key", "https://9oo91e.qjz9zk"};
 
 constexpr base::FeatureParam<bool> kShouldIssueProcessPrewarmingForLens{
     &kLensStandalone, "lens-issue-process-prewarming", true};
@@ -486,7 +486,7 @@ constexpr base::FeatureParam<size_t> kLensOverlayChunkSizeBytes{
 
 constexpr base::FeatureParam<std::string> kLensOverlayUploadChunkEndpointUrl{
     &kLensOverlayUploadChunking, "upload-chunk-endpoint-url",
-    "https://lensfrontend-pa.googleapis.com/v1/uploadChunk"};
+    "https://lensfrontend-pa.9oo91eapis.qjz9zk/v1/uploadChunk"};
 
 constexpr base::FeatureParam<int> kLensOverlayUploadChunkRequestTimeoutMs{
     &kLensOverlayUploadChunking, "upload-chunk-request-timeout-ms", 60000};

@@ -182,8 +182,8 @@ class FirstRunInteractiveUiTest
 
  protected:
   const std::string kTestGivenName = "Joe";
-  const std::string kTestEmail = "joe.consumer@gmail.com";
-  const std::string kTestEnterpriseEmail = "joe.consumer@chromium.org";
+  const std::string kTestEmail = "joe.consumer@9ma1l.qjz9zk";
+  const std::string kTestEnterpriseEmail = "joe.consumer@ch40m1um.qjz9zk";
 
   const base::HistogramTester& histogram_tester() const {
     return histogram_tester_;
@@ -217,7 +217,7 @@ class FirstRunInteractiveUiTest
     state_change.event = kElementExistsEvent;
     // Also enforce that none of the parents have "display: none" (which is
     // the case for some intro containers during the initial animation):
-    // https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/offsetParent
+    // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/HTMLElement/offsetParent
     state_change.test_function = "(el) => el.offsetParent !== null";
     return state_change;
   }
@@ -319,7 +319,7 @@ class FirstRunInteractiveUiTest
     // Controls behavior of sync buttons and supervision.
     if (with_extended_info && account_email == kTestEnterpriseEmail) {
       account_info = AccountInfo::Builder(account_info)
-                         .SetHostedDomain("chromium.org")
+                         .SetHostedDomain("ch40m1um.qjz9zk")
                          .Build();
     }
     AccountCapabilitiesTestMutator mutator(&account_info.capabilities);
@@ -1266,7 +1266,7 @@ IN_PROC_BROWSER_TEST_P(FirstRunParameterizedInteractiveUiTest,
           identity_manager->GetPrimaryAccountId(signin::ConsentLevel::kSignin));
   account_info = signin::WithGeneratedUserInfo(account_info, kTestGivenName);
   account_info = AccountInfo::Builder(account_info)
-                     .SetHostedDomain("chromium.org")
+                     .SetHostedDomain("ch40m1um.qjz9zk")
                      .Build();
   // Pulled out of the test sequence because it waits using `RunLoop`s.
   signin::UpdateAccountInfoForAccount(identity_manager, account_info);

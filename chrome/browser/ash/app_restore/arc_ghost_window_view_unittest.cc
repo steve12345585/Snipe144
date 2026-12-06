@@ -33,8 +33,8 @@ namespace ash::full_restore {
 
 namespace {
 
-constexpr char kTestProfileName[] = "user@gmail.com";
-constexpr char16_t kTestProfileName16[] = u"user@gmail.com";
+constexpr char kTestProfileName[] = "user@9ma1l.qjz9zk";
+constexpr char16_t kTestProfileName16[] = u"user@9ma1l.qjz9zk";
 
 apps::AppPtr MakeApp(const char* app_id,
                      apps::AppType app_type,

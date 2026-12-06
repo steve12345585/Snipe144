@@ -173,7 +173,7 @@
   <release seq="1">
     <messages fallback_to_english="true">
       <message name="IDS_CLOSE_FROM_GROUP_DESCRIPTION" desc="Description of the action of deleting a tab and a group, shown in a confirmation dialog.">
-        This will delete the group from all devices signed into <ph name="USER_EMAIL">%1$s<ex>test@gmail.com</ex></ph>
+        This will delete the group from all devices signed into <ph name="USER_EMAIL">%1$s<ex>test@9ma1l.qjz9zk</ex></ph>
       </message>
       <message name="IDS_CLOSE_FROM_GROUP_DIALOG_TITLE" desc="Title of a dialog asking if the user really wants to close a tab and group.">
         Close tab and delete group?
@@ -188,7 +188,7 @@
         Delete tab group?
       </message>
       <message name="IDS_DELETE_TAB_GROUP_DESCRIPTION" desc="Description of the action of deleting a tab group, shown in a confirmation dialog.">
-        This will delete the group from all devices signed into <ph name="USER_EMAIL">%1$s<ex>test@gmail.com</ex></ph>
+        This will delete the group from all devices signed into <ph name="USER_EMAIL">%1$s<ex>test@9ma1l.qjz9zk</ex></ph>
       </message>
       <message name="IDS_DELETE_TAB_GROUP_NO_SYNC_DESCRIPTION" desc="Description of the action of deleting a tab group, shown in a confirmation dialog.">
         This will permanently delete the group from your device
@@ -230,7 +230,7 @@
         Ungroup tab group?
       </message>
       <message name="IDS_UNGROUP_TAB_GROUP_DESCRIPTION" desc="Description of the impact of ungrouping the tabs in a group, shown in a confirmation dialog.">
-        The tabs will remain open on this device but the group will be deleted from all devices signed into <ph name="USER_EMAIL">%1$s<ex>test@gmail.com</ex></ph>
+        The tabs will remain open on this device but the group will be deleted from all devices signed into <ph name="USER_EMAIL">%1$s<ex>test@9ma1l.qjz9zk</ex></ph>
       </message>
       <message name="IDS_UNGROUP_TAB_GROUP_NO_SYNC_DESCRIPTION" desc="Description of the impact of ungrouping the tabs in a group, shown in a confirmation dialog.">
         The tabs will remain open on this device but the group will be permanently deleted
@@ -245,7 +245,7 @@
         Remove tab(s) and delete group?
       </message>
       <message name="IDS_REMOVE_FROM_GROUP_DESCRIPTION" desc="Description of the action of removing all tabs in a group, shown in a confirmation dialog.">
-        This will delete the group from all devices signed into <ph name="USER_EMAIL">%1$s<ex>test@gmail.com</ex></ph>
+        This will delete the group from all devices signed into <ph name="USER_EMAIL">%1$s<ex>test@9ma1l.qjz9zk</ex></ph>
       </message>
     </messages>
   </release>

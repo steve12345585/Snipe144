@@ -1,0 +1,40 @@
+{
+  "searchUrl": "https://snipesearch.com/search?q=",
+  "sections": [
+    {
+      "id": "social",
+      "title": "Social",
+      "tiles": [
+        { "label": "Toot Snipe",        "engine": "Mastodon",  "url": "https://toot.snipesearch.co.uk/@tootsnipe", "host": "toot.snipesearch.co.uk" },
+        { "label": "Snipe Diaspora",    "engine": "Diaspora",  "url": "https://diaspora.snipesearch.net/",         "host": "diaspora.snipesearch.net" },
+        { "label": "Snipe Pics",        "engine": "Pixelfed",  "url": "https://snipe.pics/",                        "host": "snipe.pics" },
+        { "label": "SnipeSocial",                              "url": "https://www.snipesocial.co.uk/",             "host": "snipesocial.co.uk" },
+        { "label": "TTWrite",                                  "url": "https://ttwrite.4up.eu",                    "host": "ttwrite.4up.eu" },
+        { "label": "SnipeSearch Video", "engine": "PeerTube",  "url": "https://snipesearch.video/",                 "host": "snipesearch.video" }
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Services",
+      "tiles": [
+        { "label": "SnipeSearch",                              "url": "https://snipesearch.com/",                   "host": "snipesearch.com" },
+        { "label": "Snipe Adclicks",                           "url": "https://adclick.snipesearch.co.uk/",         "host": "adclick.snipesearch.co.uk" },
+        { "label": "SnipeOffice",                              "url": "https://snipeoffice.org/",                   "host": "snipeoffice.org" },
+        { "label": "SnipeSearch Ark",                          "url": "https://ark.snipesearch.net/platforms/SNIPE", "host": "ark.snipesearch.net" },
+        { "label": "SnipeSearch Maps",                         "url": "https://maps.snipesearch.net/viewer/home",   "host": "maps.snipesearch.net" },
+        { "label": "SnipeSearch Asia",                         "url": "https://snipesearch.asia/",                  "host": "snipesearch.asia" },
+        { "label": "SnipeSearch Info",                         "url": "https://snipesearch.info/",                  "host": "snipesearch.info" },
+        { "label": "Snipe Email",                             "url": "https://snipe.email/",                         "host": "snipe.email" }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Resources",
+      "tiles": [
+        { "label": "SnipeSearch Movies",                       "url": "https://movies.snipesearch.co.uk/",          "host": "movies.snipesearch.co.uk" },
+        { "label": "SnipeSearch Music",                        "url": "https://music.snipesearch.net/",             "host": "music.snipesearch.net" },
+        { "label": "Snipe Support",                            "url": "https://support.snipesearch.co.uk/",         "host": "support.snipesearch.co.uk" }
+      ]
+    }
+  ]
+}

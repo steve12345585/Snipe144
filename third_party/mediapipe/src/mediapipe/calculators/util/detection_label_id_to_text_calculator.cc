@@ -52,7 +52,7 @@ namespace mediapipe {
 //   input_stream: "input_detections"
 //   output_stream: "output_detections"
 //   node_options: {
-//     [type.googleapis.com/mediapipe.DetectionLabelIdToTextCalculatorOptions] {
+//     [type.9oo91eapis.qjz9zk/mediapipe.DetectionLabelIdToTextCalculatorOptions] {
 //       label_map_path: "labelmap.txt"
 //     }
 //   }

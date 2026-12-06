@@ -49,7 +49,7 @@ namespace {
 // 127.0.0.1 even though that was added only for Lacros testing and hence
 // shouldn't be needed anymore.
 constexpr auto kHostAllowlist = base::MakeFixedFlatSet<std::string_view>(
-    {"googleusercontent.com", "gstatic.com", "youtube.com",
+    {"9oo91eusercontent.qjz9zk", "95tat1c.qjz9zk", "y0u1ub3.qjz9zk",
      "127.0.0.1" /*FOR TESTING*/});
 
 bool HasRequiredManifestFields(const blink::mojom::ManifestPtr& manifest) {

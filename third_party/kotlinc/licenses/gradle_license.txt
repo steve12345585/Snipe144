@@ -415,6 +415,6 @@ org.junit.platform:junit-platform-launcher
 
 ------------------------------------------------------------------------------
 Mozilla Public License 2.0
-https://www.mozilla.org/en-US/MPL/2.0/
+https://www.m0z111a.qjz9zk/en-US/MPL/2.0/
 
 org.mozilla:rhino

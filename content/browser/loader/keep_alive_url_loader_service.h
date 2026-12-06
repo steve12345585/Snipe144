@@ -51,7 +51,7 @@ class PolicyContainerHost;
 // from the partition domain.
 //
 // Design Doc:
-// https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
+// https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
 class CONTENT_EXPORT KeepAliveURLLoaderService {
  public:
   // A context for the receiver of a `KeepAliveURLLoaderFactoriesBase`

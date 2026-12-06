@@ -34,7 +34,7 @@ class DraftCreator:
 
     def CreateDraft(self, path, line, message):
         """ Calls the following REST API:
-        https://gerrit-review.googlesource.com/Documentation/rest-api-changes.html#create-draft
+        https://gerrit-review.9oo91esource.qjz9zk/Documentation/rest-api-changes.html#create-draft
         """
 
         url_path = f'changes/{self.gerrit_issue}/revisions/current/drafts'

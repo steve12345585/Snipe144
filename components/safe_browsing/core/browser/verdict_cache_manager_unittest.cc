@@ -204,12 +204,12 @@ class ArtificialEnterpriseVerdictCacheManagerTest
 };
 
 TEST_F(VerdictCacheManagerTest, TestCanRetrieveCachedVerdict) {
-  GURL url("https://www.google.com/");
+  GURL url("https://www.9oo91e.qjz9zk/");
   ReusedPasswordAccountType password_type;
   password_type.set_account_type(ReusedPasswordAccountType::GSUITE);
   password_type.set_is_account_syncing(true);
   LoginReputationClientResponse cached_verdict;
-  cached_verdict.set_cache_expression("www.google.com/");
+  cached_verdict.set_cache_expression("www.9oo91e.qjz9zk/");
   EXPECT_EQ(LoginReputationClientResponse::VERDICT_TYPE_UNSPECIFIED,
             cache_manager_->GetCachedPhishGuardVerdict(
                 url, LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
@@ -217,7 +217,7 @@ TEST_F(VerdictCacheManagerTest, TestCanRetrieveCachedVerdict) {
 
   CachePhishGuardVerdict(LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
                          password_type, LoginReputationClientResponse::SAFE, 60,
-                         "www.google.com/", base::Time::Now());
+                         "www.9oo91e.qjz9zk/", base::Time::Now());
 
   EXPECT_EQ(LoginReputationClientResponse::SAFE,
             cache_manager_->GetCachedPhishGuardVerdict(
@@ -226,11 +226,11 @@ TEST_F(VerdictCacheManagerTest, TestCanRetrieveCachedVerdict) {
 }
 
 TEST_F(VerdictCacheManagerTest, TestCanRetrieveCachedOtpVerdict) {
-  GURL url("https://www.google.com/");
+  GURL url("https://www.9oo91e.qjz9zk/");
   ReusedPasswordAccountType password_type;
   password_type.set_account_type(ReusedPasswordAccountType::UNKNOWN);
   LoginReputationClientResponse cached_verdict;
-  cached_verdict.set_cache_expression("www.google.com/");
+  cached_verdict.set_cache_expression("www.9oo91e.qjz9zk/");
   EXPECT_EQ(
       LoginReputationClientResponse::VERDICT_TYPE_UNSPECIFIED,
       cache_manager_->GetCachedPhishGuardVerdict(
@@ -239,7 +239,7 @@ TEST_F(VerdictCacheManagerTest, TestCanRetrieveCachedOtpVerdict) {
 
   CachePhishGuardVerdict(
       LoginReputationClientRequest::ONE_TIME_PASSWORD_FIELD_DETECTED,
-      password_type, LoginReputationClientResponse::SAFE, 60, "www.google.com/",
+      password_type, LoginReputationClientResponse::SAFE, 60, "www.9oo91e.qjz9zk/",
       base::Time::Now());
 
   EXPECT_EQ(
@@ -250,12 +250,12 @@ TEST_F(VerdictCacheManagerTest, TestCanRetrieveCachedOtpVerdict) {
 }
 
 TEST_F(VerdictCacheManagerTest, TestCacheSplitByTriggerType) {
-  GURL url("https://www.google.com/");
+  GURL url("https://www.9oo91e.qjz9zk/");
   ReusedPasswordAccountType password_type;
   password_type.set_account_type(ReusedPasswordAccountType::GSUITE);
   password_type.set_is_account_syncing(true);
   LoginReputationClientResponse cached_verdict;
-  cached_verdict.set_cache_expression("www.google.com/");
+  cached_verdict.set_cache_expression("www.9oo91e.qjz9zk/");
   EXPECT_EQ(LoginReputationClientResponse::VERDICT_TYPE_UNSPECIFIED,
             cache_manager_->GetCachedPhishGuardVerdict(
                 url, LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
@@ -263,7 +263,7 @@ TEST_F(VerdictCacheManagerTest, TestCacheSplitByTriggerType) {
 
   CachePhishGuardVerdict(LoginReputationClientRequest::UNFAMILIAR_LOGIN_PAGE,
                          password_type, LoginReputationClientResponse::SAFE, 60,
-                         "www.google.com/", base::Time::Now());
+                         "www.9oo91e.qjz9zk/", base::Time::Now());
 
   EXPECT_EQ(LoginReputationClientResponse::VERDICT_TYPE_UNSPECIFIED,
             cache_manager_->GetCachedPhishGuardVerdict(
@@ -272,12 +272,12 @@ TEST_F(VerdictCacheManagerTest, TestCacheSplitByTriggerType) {
 }
 
 TEST_F(VerdictCacheManagerTest, TestCacheSplitByPasswordType) {
-  GURL url("https://www.google.com/");
+  GURL url("https://www.9oo91e.qjz9zk/");
   ReusedPasswordAccountType password_type;
   password_type.set_account_type(ReusedPasswordAccountType::GSUITE);
   password_type.set_is_account_syncing(true);
   LoginReputationClientResponse cached_verdict;
-  cached_verdict.set_cache_expression("www.google.com/");
+  cached_verdict.set_cache_expression("www.9oo91e.qjz9zk/");
   EXPECT_EQ(LoginReputationClientResponse::VERDICT_TYPE_UNSPECIFIED,
             cache_manager_->GetCachedPhishGuardVerdict(
                 url, LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
@@ -287,7 +287,7 @@ TEST_F(VerdictCacheManagerTest, TestCacheSplitByPasswordType) {
       ReusedPasswordAccountType::NON_GAIA_ENTERPRISE);
   CachePhishGuardVerdict(LoginReputationClientRequest::UNFAMILIAR_LOGIN_PAGE,
                          password_type, LoginReputationClientResponse::SAFE, 60,
-                         "www.google.com/", base::Time::Now());
+                         "www.9oo91e.qjz9zk/", base::Time::Now());
   password_type.set_account_type(ReusedPasswordAccountType::GSUITE);
   EXPECT_EQ(LoginReputationClientResponse::VERDICT_TYPE_UNSPECIFIED,
             cache_manager_->GetCachedPhishGuardVerdict(
@@ -297,7 +297,7 @@ TEST_F(VerdictCacheManagerTest, TestCacheSplitByPasswordType) {
 
 TEST_F(VerdictCacheManagerTest, TestGetStoredPhishGuardVerdictCount) {
   LoginReputationClientResponse cached_verdict;
-  cached_verdict.set_cache_expression("www.google.com/");
+  cached_verdict.set_cache_expression("www.9oo91e.qjz9zk/");
   EXPECT_EQ(0u, cache_manager_->GetStoredPhishGuardVerdictCount(
                     LoginReputationClientRequest::PASSWORD_REUSE_EVENT));
   ReusedPasswordAccountType password_type;
@@ -306,21 +306,21 @@ TEST_F(VerdictCacheManagerTest, TestGetStoredPhishGuardVerdictCount) {
   password_type.set_is_account_syncing(true);
   CachePhishGuardVerdict(LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
                          password_type, LoginReputationClientResponse::SAFE, 60,
-                         "www.google.com/", base::Time::Now());
+                         "www.9oo91e.qjz9zk/", base::Time::Now());
 
   EXPECT_EQ(1u, cache_manager_->GetStoredPhishGuardVerdictCount(
                     LoginReputationClientRequest::PASSWORD_REUSE_EVENT));
 
   CachePhishGuardVerdict(LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
                          password_type, LoginReputationClientResponse::SAFE, 60,
-                         "www.google.com/", base::Time::Now());
+                         "www.9oo91e.qjz9zk/", base::Time::Now());
 
   EXPECT_EQ(1u, cache_manager_->GetStoredPhishGuardVerdictCount(
                     LoginReputationClientRequest::PASSWORD_REUSE_EVENT));
 
   CachePhishGuardVerdict(LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
                          password_type, LoginReputationClientResponse::SAFE, 60,
-                         "www.google.com/path", base::Time::Now());
+                         "www.9oo91e.qjz9zk/path", base::Time::Now());
 
   EXPECT_EQ(2u, cache_manager_->GetStoredPhishGuardVerdictCount(
                     LoginReputationClientRequest::PASSWORD_REUSE_EVENT));
@@ -330,7 +330,7 @@ TEST_F(VerdictCacheManagerTest, TestParseInvalidVerdictEntry) {
   // Directly save an invalid cache entry.
   LoginReputationClientResponse verdict;
   verdict.set_verdict_type(LoginReputationClientResponse::SAFE);
-  verdict.set_cache_expression("www.google.com/");
+  verdict.set_cache_expression("www.9oo91e.qjz9zk/");
   verdict.set_cache_duration_sec(60);
 
   std::string verdict_serialized;
@@ -341,12 +341,12 @@ TEST_F(VerdictCacheManagerTest, TestParseInvalidVerdictEntry) {
   verdict_entry.Set("cache_creation_time", "invalid_time");
   verdict_entry.Set("verdict_proto", std::move(verdict_serialized));
   base::Value::Dict verdict_dictionary;
-  verdict_dictionary.Set("www.google.com/", std::move(verdict_entry));
+  verdict_dictionary.Set("www.9oo91e.qjz9zk/", std::move(verdict_entry));
   base::Value::Dict cache_dictionary;
   cache_dictionary.Set("2", std::move(verdict_dictionary));
 
   content_setting_map_->SetWebsiteSettingDefaultScope(
-      GURL("http://www.google.com/"), GURL(),
+      GURL("http://www.9oo91e.qjz9zk/"), GURL(),
       ContentSettingsType::PASSWORD_PROTECTION,
       base::Value(std::move(cache_dictionary)));
 
@@ -357,7 +357,7 @@ TEST_F(VerdictCacheManagerTest, TestParseInvalidVerdictEntry) {
   LoginReputationClientResponse cached_verdict;
   EXPECT_EQ(LoginReputationClientResponse::VERDICT_TYPE_UNSPECIFIED,
             cache_manager_->GetCachedPhishGuardVerdict(
-                GURL("https://www.google.com/"),
+                GURL("https://www.9oo91e.qjz9zk/"),
                 LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
                 password_type, &cached_verdict));
 }
@@ -647,7 +647,7 @@ TEST_F(VerdictCacheManagerTest, TestCleanUpExpiredVerdictWithInvalidEntry) {
   // Directly save an invalid cache entry.
   LoginReputationClientResponse verdict;
   verdict.set_verdict_type(LoginReputationClientResponse::SAFE);
-  verdict.set_cache_expression("www.google.com/");
+  verdict.set_cache_expression("www.9oo91e.qjz9zk/");
   verdict.set_cache_duration_sec(60);
 
   std::string verdict_serialized;
@@ -658,12 +658,12 @@ TEST_F(VerdictCacheManagerTest, TestCleanUpExpiredVerdictWithInvalidEntry) {
   verdict_entry.Set("cache_creation_time", "invalid_time");
   verdict_entry.Set("verdict_proto", std::move(verdict_serialized));
   base::Value::Dict verdict_dictionary;
-  verdict_dictionary.Set("www.google.com/path", std::move(verdict_entry));
+  verdict_dictionary.Set("www.9oo91e.qjz9zk/path", std::move(verdict_entry));
   base::Value::Dict cache_dictionary;
   cache_dictionary.Set("1", std::move(verdict_dictionary));
 
   content_setting_map_->SetWebsiteSettingDefaultScope(
-      GURL("http://www.google.com/"), GURL(),
+      GURL("http://www.9oo91e.qjz9zk/"), GURL(),
       ContentSettingsType::PASSWORD_PROTECTION,
       base::Value(std::move(cache_dictionary)));
 
@@ -672,11 +672,11 @@ TEST_F(VerdictCacheManagerTest, TestCleanUpExpiredVerdictWithInvalidEntry) {
   // Save one valid entry
   CachePhishGuardVerdict(LoginReputationClientRequest::PASSWORD_REUSE_EVENT,
                          password_type, LoginReputationClientResponse::SAFE, 60,
-                         "www.google.com/", base::Time::Now());
+                         "www.9oo91e.qjz9zk/", base::Time::Now());
 
   // Verify we saved two entries under PasswordType PRIMARY_ACCOUNT_PASSWORD
   base::Value setting_entry = content_setting_map_->GetWebsiteSetting(
-      GURL("http://www.google.com/"), GURL(),
+      GURL("http://www.9oo91e.qjz9zk/"), GURL(),
       ContentSettingsType::PASSWORD_PROTECTION, nullptr);
   const base::Value::Dict* setting_dict = setting_entry.GetIfDict();
   ASSERT_TRUE(setting_dict);
@@ -686,7 +686,7 @@ TEST_F(VerdictCacheManagerTest, TestCleanUpExpiredVerdictWithInvalidEntry) {
 
   // One should have been cleaned up
   setting_entry = content_setting_map_->GetWebsiteSetting(
-      GURL("http://www.google.com/"), GURL(),
+      GURL("http://www.9oo91e.qjz9zk/"), GURL(),
       ContentSettingsType::PASSWORD_PROTECTION, nullptr);
   ASSERT_TRUE(setting_entry.is_dict());
   setting_dict = setting_entry.GetIfDict();
@@ -1152,7 +1152,7 @@ TEST_F(VerdictCacheManagerTest, TestCleanupWithInvalidRealTimeUrlVerdict) {
   base::Value::Dict cache_dictionary;
   cache_dictionary.Set("real_time_url_cache_key", base::Value(12345));
   content_setting_map_->SetWebsiteSettingDefaultScope(
-      GURL("http://www.google.com/"), GURL(),
+      GURL("http://www.9oo91e.qjz9zk/"), GURL(),
       ContentSettingsType::SAFE_BROWSING_URL_CHECK_DATA,
       base::Value(std::move(cache_dictionary)));
 

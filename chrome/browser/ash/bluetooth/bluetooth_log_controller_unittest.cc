@@ -43,7 +43,7 @@ TEST_F(BluetoothLogControllerTest, GoogleInternalUser) {
   upstart_client->StartRecordingUpstartOperations();
 
   auto* user = user_manager().AddGaiaUser(
-      AccountId::FromUserEmailGaiaId("test@google.com", GaiaId("fakegaia")),
+      AccountId::FromUserEmailGaiaId("test@9oo91e.qjz9zk", GaiaId("fakegaia")),
       user_manager::UserType::kRegular);
   // TODO(b/278643115): use UserManager::UserLoggedIn() to notify observer.
   controller().OnUserLoggedIn(*user);

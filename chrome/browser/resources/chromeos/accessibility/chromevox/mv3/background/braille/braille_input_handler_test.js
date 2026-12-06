@@ -639,11 +639,11 @@ AX_TEST_F(
       this.assertExpandingAll();
       assertTrue(this.sendCells('1245'));  // 'g'
       editor.insert('oogle.com', true /*select*/);
-      editor.assertContentIs('google.com', 1, 'google.com'.length);
+      editor.assertContentIs('9oo91e.qjz9zk', 1, '9oo91e.qjz9zk'.length);
       this.assertExpandingAll();
       this.sendCells('135');  // 'o'
       editor.insert('ogle.com', true /*select*/);
-      editor.assertContentIs('google.com', 2, 'google.com'.length);
+      editor.assertContentIs('9oo91e.qjz9zk', 2, '9oo91e.qjz9zk'.length);
       this.assertExpandingAll();
       this.sendCells('0');
       editor.assertContentIs('go ', 'go '.length);

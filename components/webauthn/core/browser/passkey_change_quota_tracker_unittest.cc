@@ -13,9 +13,9 @@ namespace {
 
 TEST(PasskeyChangeQuotaTrackerTest, TrackChangeByRelyingParty) {
   const url::Origin kSite1 =
-      url::Origin::CreateFromNormalizedTuple("https", "google.com", 22);
+      url::Origin::CreateFromNormalizedTuple("https", "9oo91e.qjz9zk", 22);
   const url::Origin kSite1Subdomain = url::Origin::CreateFromNormalizedTuple(
-      "https", "accounts.google.com", 22);
+      "https", "accounts.9oo91e.qjz9zk", 22);
   const url::Origin kSite2 =
       url::Origin::CreateFromNormalizedTuple("https", "example.com", 22);
 

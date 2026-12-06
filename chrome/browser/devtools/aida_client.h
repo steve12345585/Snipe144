@@ -41,11 +41,11 @@ class AidaClient {
   static ScopedOverride OverrideCountryForTesting(std::string country_code);
 
   static constexpr std::string_view kDoConversationUrl =
-      "https://aida.googleapis.com/v1/aida:doConversation";
+      "https://aida.9oo91eapis.qjz9zk/v1/aida:doConversation";
   static constexpr std::string_view kCompleteCodeUrl =
-      "https://aida.googleapis.com/v1/aida:completeCode";
+      "https://aida.9oo91eapis.qjz9zk/v1/aida:completeCode";
   static constexpr std::string_view kRegisterClientEventUrl =
-      "https://aida.googleapis.com/v1:registerClientEvent";
+      "https://aida.9oo91eapis.qjz9zk/v1:registerClientEvent";
 
   struct Availability {
     bool available = false;

@@ -17,7 +17,7 @@ namespace calendar {
 // Make sure the hard-coded urls are returned.
 TEST(CalendarApiUrlGeneratorTest, GetColorListUrl) {
   CalendarApiUrlGenerator url_generator_;
-  EXPECT_EQ("https://www.googleapis.com/calendar/v3/colors",
+  EXPECT_EQ("https://www.9oo91eapis.qjz9zk/calendar/v3/colors",
             url_generator_.GetCalendarColorListUrl().spec());
 }
 
@@ -31,7 +31,7 @@ TEST(CalendarApiUrlGeneratorTest, GetEventListUrl) {
   base::Time end;
   EXPECT_TRUE(base::Time::FromString("16 Jun 2021 10:00 PST", &end));
   EXPECT_EQ(
-      "https://www.googleapis.com/calendar/v3/calendars/test1@google.com/"
+      "https://www.9oo91eapis.qjz9zk/calendar/v3/calendars/test1@9oo91e.qjz9zk/"
       "events?timeMin=2021-06-13T18%3A00%3A00.000Z"
       "&timeMax=2021-06-16T18%3A00%3A00.000Z"
       "&singleEvents=true"
@@ -43,7 +43,7 @@ TEST(CalendarApiUrlGeneratorTest, GetEventListUrl) {
       "&experiment=test",
       url_generator_
           .GetCalendarEventListUrl(
-              /*calendar_id=*/"test1@google.com", start, end,
+              /*calendar_id=*/"test1@9oo91e.qjz9zk", start, end,
               /*single_events=*/true,
               /*max_attendees=*/1,
               /*max_results=*/123, event_types,
@@ -60,13 +60,13 @@ TEST(CalendarApiUrlGeneratorTest,
   base::Time end;
   EXPECT_TRUE(base::Time::FromString("16 Jun 2021 10:00 PST", &end));
   EXPECT_EQ(
-      "https://www.googleapis.com/calendar/v3/calendars/test1@google.com/"
+      "https://www.9oo91eapis.qjz9zk/calendar/v3/calendars/test1@9oo91e.qjz9zk/"
       "events?timeMin=2021-06-13T18%3A00%3A00.000Z"
       "&timeMax=2021-06-16T18%3A00%3A00.000Z"
       "&singleEvents=true",
       url_generator_
           .GetCalendarEventListUrl(
-              /*calendar_id=*/"test1@google.com", start, end,
+              /*calendar_id=*/"test1@9oo91e.qjz9zk", start, end,
               /*single_events=*/true,
               /*max_attendees=*/std::nullopt,
               /*max_results=*/std::nullopt,
@@ -79,7 +79,7 @@ TEST(CalendarApiUrlGeneratorTest,
 TEST(CalendarApiUrlGeneratorTest, GetCalendarListUrl) {
   CalendarApiUrlGenerator url_generator_;
   EXPECT_EQ(
-      "https://www.googleapis.com/calendar/v3/users/me/calendarList"
+      "https://www.9oo91eapis.qjz9zk/calendar/v3/users/me/calendarList"
       "?maxResults=50",
       url_generator_.GetCalendarListUrl(/*max_results=*/50).spec());
 }
@@ -88,7 +88,7 @@ TEST(CalendarApiUrlGeneratorTest,
      GetCalendarListUrlWithDefaultOptionalParameters) {
   CalendarApiUrlGenerator url_generator_;
   EXPECT_EQ(
-      "https://www.googleapis.com/calendar/v3/users/me/calendarList",
+      "https://www.9oo91eapis.qjz9zk/calendar/v3/users/me/calendarList",
       url_generator_.GetCalendarListUrl(/*max_results=*/std::nullopt).spec());
 }
 }  // namespace calendar

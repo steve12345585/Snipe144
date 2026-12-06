@@ -84,7 +84,7 @@ class TurnSyncOnHelperTest;
 
 namespace {
 
-const char kEmail[] = "foo@gmail.com";
+const char kEmail[] = "foo@9ma1l.qjz9zk";
 const char kPreviousEmail[] = "notme@bar.com";
 const GaiaId::Literal kPreviousGaiaId("gaia_id_for_not_me_at_bar_com");
 const char kEnterpriseEmail[] = "enterprise@managed.com";

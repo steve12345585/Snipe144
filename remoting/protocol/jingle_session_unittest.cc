@@ -59,11 +59,11 @@ namespace remoting::protocol {
 
 namespace {
 
-const char kHostJid[] = "Host@gmail.com/123";
-const char kClientJid[] = "Client@gmail.com/321";
+const char kHostJid[] = "Host@9ma1l.qjz9zk/123";
+const char kClientJid[] = "Client@9ma1l.qjz9zk/321";
 
 // kHostJid the way it would be stored in the directory.
-const char kNormalizedHostJid[] = "host@gmail.com/123";
+const char kNormalizedHostJid[] = "host@9ma1l.qjz9zk/123";
 
 NOINLINE base::Location GetTestLocation() {
   return FROM_HERE;

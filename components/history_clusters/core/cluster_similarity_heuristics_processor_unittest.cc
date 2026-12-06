@@ -41,7 +41,7 @@ TEST_F(ClusterSimilarityHeuristicsProcessorTest, Merged) {
   history::AnnotatedVisit visit =
       testing::CreateDefaultAnnotatedVisit(1, GURL("https://github.com/"));
   history::AnnotatedVisit visit2 =
-      testing::CreateDefaultAnnotatedVisit(2, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(2, GURL("https://9oo91e.qjz9zk/"));
   history::AnnotatedVisit visit4 =
       testing::CreateDefaultAnnotatedVisit(4, GURL("https://github.com/"));
   history::Cluster cluster1;
@@ -75,7 +75,7 @@ TEST_F(ClusterSimilarityHeuristicsProcessorTest, MergedSameSearchTerms) {
   history::AnnotatedVisit visit =
       testing::CreateDefaultAnnotatedVisit(1, GURL("https://github.com/"));
   history::AnnotatedVisit visit2 =
-      testing::CreateDefaultAnnotatedVisit(2, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(2, GURL("https://9oo91e.qjz9zk/"));
   history::AnnotatedVisit visit3 =
       testing::CreateDefaultAnnotatedVisit(3, GURL("https://github.com/"));
   visit3.content_annotations.search_terms = u"search term";
@@ -125,7 +125,7 @@ TEST_F(ClusterSimilarityHeuristicsProcessorTest, NotMerged) {
   history::AnnotatedVisit visit =
       testing::CreateDefaultAnnotatedVisit(1, GURL("https://github.com/"));
   history::AnnotatedVisit visit2 =
-      testing::CreateDefaultAnnotatedVisit(2, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(2, GURL("https://9oo91e.qjz9zk/"));
   history::Cluster cluster1;
   cluster1.visits = {testing::CreateClusterVisit(visit),
                      testing::CreateClusterVisit(visit2)};
@@ -175,7 +175,7 @@ TEST_F(ClusterSimilarityHeuristicsProcessorTest, NotMerged) {
   // Should be clustered with the first cluster since everything in the
   // resulting first cluster after initial merge is contained in this one.
   history::AnnotatedVisit visit15 =
-      testing::CreateDefaultAnnotatedVisit(15, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(15, GURL("https://9oo91e.qjz9zk/"));
   history::Cluster cluster15;
   cluster15.visits = {testing::CreateClusterVisit(visit15)};
   clusters.push_back(cluster15);

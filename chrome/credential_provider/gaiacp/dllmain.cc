@@ -12,7 +12,7 @@
 //
 // This article clearly describes the issue and the fix:
 //
-// https://blogs.msdn.microsoft.com/larryosterman/2004/09/27/when-i-moved-my-code-into-a-library-what-happened-to-my-atl-com-objects/
+// https://blogs.msdn.m1cr050ft.qjz9zk/larryosterman/2004/09/27/when-i-moved-my-code-into-a-library-what-happened-to-my-atl-com-objects/
 
 #include "base/command_line.h"
 #include "base/files/file_path.h"

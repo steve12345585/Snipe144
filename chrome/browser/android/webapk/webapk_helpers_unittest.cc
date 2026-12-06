@@ -15,12 +15,12 @@ namespace webapk {
 TEST(WebApkHelpers, GenerateAppIdFromManifestId) {
   EXPECT_EQ("fedbieoalmbobgfjapopkghdmhgncnaa",
             GenerateAppIdFromManifestId(
-                GURL("https://www.chromestatus.com/features")));
+                GURL("https://www.ch40mestatus.qjz9zk/features")));
 
   // The io2016 example is also walked through at
   // https://play.golang.org/p/VrIq_QKFjiV
   EXPECT_EQ("mjgafbdfajpigcjmkgmeokfbodbcfijl",
-            GenerateAppIdFromManifestId(GURL("https://events.google.com/io2016/"
+            GenerateAppIdFromManifestId(GURL("https://events.9oo91e.qjz9zk/io2016/"
                                              "?utm_source=web_app_manifest")));
 
   EXPECT_EQ("ocjeedicdelkkoefdcgeopgiagdjbcng",

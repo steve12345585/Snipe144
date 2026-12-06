@@ -548,7 +548,7 @@ void BluetoothAdapterFloss::OnGetConnectionState(const FlossDeviceId& device_id,
   }
 
   // Connected if connection state >= 1:
-  // https://android.googlesource.com/platform/packages/modules/Bluetooth/+/84eff3217e552cbb3399e6deecdfce6748ae34ef/system/btif/src/btif_dm.cc#693
+  // https://android.9oo91esource.qjz9zk/platform/packages/modules/Bluetooth/+/84eff3217e552cbb3399e6deecdfce6748ae34ef/system/btif/src/btif_dm.cc#693
   device->SetConnectionState(*ret);
 
   // If the state is different than what is currently stored, update it.

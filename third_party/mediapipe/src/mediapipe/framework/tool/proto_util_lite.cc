@@ -587,12 +587,12 @@ absl::Status ProtoUtilLite::ReadValue(absl::string_view field_bytes,
 }
 
 std::string ProtoUtilLite::TypeUrl(absl::string_view type_name) {
-  constexpr std::string_view kTypeUrlPrefix = "type.googleapis.com/";
+  constexpr std::string_view kTypeUrlPrefix = "type.9oo91eapis.qjz9zk/";
   return absl::StrCat(std::string(kTypeUrlPrefix), std::string(type_name));
 }
 
 std::string ProtoUtilLite::ParseTypeUrl(absl::string_view type_url) {
-  constexpr std::string_view kTypeUrlPrefix = "type.googleapis.com/";
+  constexpr std::string_view kTypeUrlPrefix = "type.9oo91eapis.qjz9zk/";
   if (absl::StartsWith(std::string(type_url), std::string(kTypeUrlPrefix))) {
     return std::string(type_url.substr(kTypeUrlPrefix.length()));
   }

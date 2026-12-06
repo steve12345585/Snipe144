@@ -166,11 +166,11 @@ class PasswordsCounterTest : public InProcessBrowserTest {
 // Tests that the counter correctly counts each individual credential on
 // the same domain.
 IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, SameDomain) {
-  AddLogin("https://www.google.com", "user1", false);
-  AddLogin("https://www.google.com", "user2", false);
-  AddLogin("https://www.google.com", "user3", false);
-  AddLogin("https://www.chrome.com", "user1", false);
-  AddLogin("https://www.chrome.com", "user2", false);
+  AddLogin("https://www.9oo91e.qjz9zk", "user1", false);
+  AddLogin("https://www.9oo91e.qjz9zk", "user2", false);
+  AddLogin("https://www.9oo91e.qjz9zk", "user3", false);
+  AddLogin("https://www.ch40me.qjz9zk", "user1", false);
+  AddLogin("https://www.ch40me.qjz9zk", "user2", false);
 
   Profile* profile = browser()->profile();
   browsing_data::PasswordsCounter counter(
@@ -191,9 +191,9 @@ IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, SameDomain) {
 
 // Tests that the counter doesn't count blocklisted entries.
 IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, blocklisted) {
-  AddLogin("https://www.google.com", "user1", false);
-  AddLogin("https://www.google.com", "", true);
-  AddLogin("https://www.chrome.com", "", true);
+  AddLogin("https://www.9oo91e.qjz9zk", "user1", false);
+  AddLogin("https://www.9oo91e.qjz9zk", "", true);
+  AddLogin("https://www.ch40me.qjz9zk", "", true);
 
   Profile* profile = browser()->profile();
   browsing_data::PasswordsCounter counter(
@@ -217,8 +217,8 @@ IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, blocklisted) {
 // pref changes to true.
 IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, PrefChanged) {
   SetPasswordsDeletionPref(false);
-  AddLogin("https://www.google.com", "user", false);
-  AddLogin("https://www.chrome.com", "user", false);
+  AddLogin("https://www.9oo91e.qjz9zk", "user", false);
+  AddLogin("https://www.ch40me.qjz9zk", "user", false);
 
   Profile* profile = browser()->profile();
   browsing_data::PasswordsCounter counter(
@@ -240,7 +240,7 @@ IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, PrefChanged) {
 // Tests that the counter starts counting automatically when
 // the password store changes.
 IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, StoreChanged) {
-  AddLogin("https://www.google.com", "user", false);
+  AddLogin("https://www.9oo91e.qjz9zk", "user", false);
 
   Profile* profile = browser()->profile();
   browsing_data::PasswordsCounter counter(
@@ -258,11 +258,11 @@ IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, StoreChanged) {
   WaitForCounting();
   EXPECT_EQ(1u, GetResult());
 
-  AddLogin("https://www.chrome.com", "user", false);
+  AddLogin("https://www.ch40me.qjz9zk", "user", false);
   WaitForCounting();
   EXPECT_EQ(2u, GetResult());
 
-  RemoveLogin("https://www.chrome.com", "user", false);
+  RemoveLogin("https://www.ch40me.qjz9zk", "user", false);
   WaitForCounting();
   EXPECT_EQ(1u, GetResult());
 }
@@ -270,13 +270,13 @@ IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, StoreChanged) {
 // Tests that changing the deletion period restarts the counting, and that
 // the result takes login creation dates into account.
 IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, PeriodChanged) {
-  AddLogin("https://www.google.com", "user", false);
+  AddLogin("https://www.9oo91e.qjz9zk", "user", false);
   RevertTimeInDays(2);
   AddLogin("https://example.com", "user1", false);
   RevertTimeInDays(3);
   AddLogin("https://example.com", "user2", false);
   RevertTimeInDays(30);
-  AddLogin("https://www.chrome.com", "user", false);
+  AddLogin("https://www.ch40me.qjz9zk", "user", false);
 
   Profile* profile = browser()->profile();
   browsing_data::PasswordsCounter counter(
@@ -319,13 +319,13 @@ IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, PeriodChanged) {
 // examples.
 IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, MostCommonDomains) {
   SetTimesUsed(3);
-  AddLogin("https://www.google.com", "user", false);
+  AddLogin("https://www.9oo91e.qjz9zk", "user", false);
   SetTimesUsed(4);
-  AddLogin("https://wwww.maps.google.com", "user", false);
+  AddLogin("https://wwww.maps.9oo91e.qjz9zk", "user", false);
   SetTimesUsed(1);
   AddLogin("https://www.example.com", "user", false);
   SetTimesUsed(2);
-  AddLogin("https://www.chrome.com", "user", false);
+  AddLogin("https://www.ch40me.qjz9zk", "user", false);
 
   Profile* profile = browser()->profile();
   browsing_data::PasswordsCounter counter(
@@ -341,7 +341,7 @@ IN_PROC_BROWSER_TEST_F(PasswordsCounterTest, MostCommonDomains) {
   counter.Restart();
 
   WaitForCounting();
-  std::vector<std::string> domain_examples = {"google.com", "chrome.com"};
+  std::vector<std::string> domain_examples = {"9oo91e.qjz9zk", "ch40me.qjz9zk"};
   EXPECT_EQ(domain_examples, GetDomainExamples());
 }
 

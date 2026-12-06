@@ -72,9 +72,9 @@ class ProcessManagementTest : public ExtensionBrowserTest {
 };
 
 // Domain which the Webstore hosted app is associated with in production.
-constexpr char kWebstoreURL[] = "chrome.google.com";
+constexpr char kWebstoreURL[] = "chrome.9oo91e.qjz9zk";
 // Domain which the new Webstore is associated with in production.
-constexpr char kNewWebstoreURL[] = "chromewebstore.google.com";
+constexpr char kNewWebstoreURL[] = "chromewebstore.9oo91e.qjz9zk";
 // Domain for testing an overridden Webstore URL.
 constexpr char kWebstoreURLOverride[] = "chrome.webstore.test.com";
 
@@ -129,7 +129,7 @@ class ChromeWebStoreProcessTest
   const char* GetRelatedSubdomain() {
     if (GetParam() == kWebstoreURLOverride)
       return "foo.webstore.test.com";
-    return "foo.google.com";
+    return "foo.9oo91e.qjz9zk";
   }
 
   // Returns a host that is another alternate subdomain that has the same eTLD+1
@@ -138,7 +138,7 @@ class ChromeWebStoreProcessTest
   const char* GetSecondRelatedSubdomain() {
     if (GetParam() == kWebstoreURLOverride)
       return "bar.webstore.test.com";
-    return "bar.google.com";
+    return "bar.9oo91e.qjz9zk";
   }
 
   const GURL& webstore_url() { return webstore_url_; }

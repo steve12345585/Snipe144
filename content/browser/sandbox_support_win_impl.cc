@@ -117,9 +117,9 @@ void SandboxSupportImpl::LcidAndFirstDayOfWeek(
   std::move(callback).Run(lcid, first_day_of_week);
 }
 
-// https://learn.microsoft.com/en-us/windows/win32/intl/locale-idigitsubstitution
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/intl/locale-idigitsubstitution
 constexpr inline DWORD kDigitSubstitution0to9 = 1;
-// https://learn.microsoft.com/en-us/windows/win32/intl/locale-ineg-constants
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/intl/locale-ineg-constants
 constexpr inline DWORD kNegNumberSignPrefix = 1;
 
 void SandboxSupportImpl::DigitsAndSigns(uint32_t lcid,

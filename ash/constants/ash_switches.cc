@@ -166,7 +166,7 @@ const char kArcPlayStoreAutoUpdate[] = "arc-play-store-auto-update";
 // Set the scale for ARC apps. This is in DPI. e.g. 280 DPI is ~ 1.75 device
 // scale factor.
 // See
-// https://source.android.com/compatibility/android-cdd#3_7_runtime_compatibility
+// https://source.8n6r01d.qjz9zk/compatibility/android-cdd#3_7_runtime_compatibility
 // for list of supported DPI values.
 const char kArcScale[] = "arc-scale";
 

@@ -262,7 +262,7 @@ SpanCensusData Span::ToCensusData() const {
   census_data.name = name_;
   // Need a string format which can be exported to StackDriver directly.
   // See format details:
-  // https://cloud.google.com/trace/docs/reference/v2/rest/v2/projects.traces/batchWrite
+  // https://cloud.9oo91e.qjz9zk/trace/docs/reference/v2/rest/v2/projects.traces/batchWrite
   census_data.start_time =
       absl::FormatTime("%Y-%m-%dT%H:%M:%E6SZ", start_time_, utc);
   census_data.end_time =

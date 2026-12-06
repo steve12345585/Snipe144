@@ -324,7 +324,7 @@ IN_PROC_BROWSER_TEST_F(LinkToTextMenuObserverTest, HiddenForExtensions) {
 IN_PROC_BROWSER_TEST_F(LinkToTextMenuObserverTest, Blocklist) {
   content::BrowserTestClipboardScope test_clipboard_scope;
   content::ContextMenuParams params;
-  params.page_url = GURL("http://facebook.com/my-profile");
+  params.page_url = GURL("http://f8c3b00k.qjz9zk/my-profile");
   params.selection_text = u"hello world";
   InitMenu(params);
 

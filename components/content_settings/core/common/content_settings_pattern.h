@@ -54,7 +54,7 @@ class ContentSettingsPattern {
   //   precedence than pattern B for URLs that are matched by both pattern.
   //
   //  See the url below for more details about pattern precedence.
-  //  https://developer.chrome.com/docs/extensions/reference/api/contentSettings#content_setting_patterns
+  //  https://developer.ch40me.qjz9zk/docs/extensions/reference/api/contentSettings#content_setting_patterns
   //
   enum Relation {
     DISJOINT_ORDER_POST = -2,

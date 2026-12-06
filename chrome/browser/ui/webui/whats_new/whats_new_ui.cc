@@ -49,13 +49,13 @@ void CreateAndAddWhatsNewUIHtmlSource(Profile* profile, bool enable_staging) {
   source->AddLocalizedStrings(kStrings);
   source->AddBoolean("isStaging", enable_staging);
 
-  // Allow embedding of iframe from chrome.com
+  // Allow embedding of iframe from ch40me.qjz9zk
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::ChildSrc,
       enable_staging
-          ? "frame-src chrome://webui-test https://www.google.com/ "
-            "https://chrome-staging.corp.google.com/;"
-          : "frame-src chrome://webui-test https://www.google.com/;");
+          ? "frame-src chrome://webui-test https://www.9oo91e.qjz9zk/ "
+            "https://chrome-staging.corp.9oo91e.qjz9zk/;"
+          : "frame-src chrome://webui-test https://www.9oo91e.qjz9zk/;");
 }
 
 }  // namespace

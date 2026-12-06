@@ -52,7 +52,7 @@ struct LocaleTestData {
     {"ar-Arab", USCRIPT_ARABIC, "ar-Arab"},
 
     // Examples from `fonts.xml`.
-    // https://android.googlesource.com/platform/frameworks/base/+/master/data/fonts/fonts.xml
+    // https://android.9oo91esource.qjz9zk/platform/frameworks/base/+/master/data/fonts/fonts.xml
     {"und-Arab", USCRIPT_ARABIC, "und-Arab"},
     {"und-Thai", USCRIPT_THAI, "und-Thai"},
 

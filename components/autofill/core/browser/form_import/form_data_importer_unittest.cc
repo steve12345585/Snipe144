@@ -987,7 +987,7 @@ TEST_F(FormDataImporterTest, ImportStructuredNameProfile) {
   form.set_fields(
       {CreateTestFormField("Name:", "name", "Pablo Diego Ruiz y Picasso",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Address:", "address1", "21 Laussat St",
                            FormControlType::kInputText),
@@ -1027,9 +1027,9 @@ TEST_F(FormDataImporterTest,
   form.set_fields(
       {CreateTestFormField("Name:", "name", "Pablo Diego Ruiz y Picasso",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Street name:", "street_name", "Laussat St",
                            FormControlType::kInputText),
@@ -1072,9 +1072,9 @@ TEST_F(
   form.set_fields(
       {CreateTestFormField("Name:", "name", "Pablo Diego Ruiz y Picasso",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Street name:", "street_name", "Laussat St",
                            FormControlType::kInputText),
@@ -1118,9 +1118,9 @@ TEST_F(FormDataImporterTest,
   form.set_fields(
       {CreateTestFormField("Name:", "name", "Pablo Diego Ruiz y Picasso",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Street name:", "street_name", "Hermann Strasse",
                            FormControlType::kInputText),
@@ -1160,7 +1160,7 @@ TEST_F(FormDataImporterTest, ImportStructuredAddressProfile_I18nAddressFormMX) {
   form.set_fields(
       {CreateTestFormField("Nombre y apellidos:", "name", "Pablo Ruiz",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Ciudad:", "ciudad", "Guadalajara",
                            FormControlType::kInputText),
@@ -1181,7 +1181,7 @@ TEST_F(FormDataImporterTest, ImportStructuredAddressProfile_I18nAddressFormMX) {
   mx_profile.SetRawInfoWithVerificationStatus(NAME_FULL, u"Pablo Ruiz",
                                               VerificationStatus::kObserved);
   mx_profile.SetRawInfoWithVerificationStatus(
-      EMAIL_ADDRESS, u"theprez@gmail.com", VerificationStatus::kObserved);
+      EMAIL_ADDRESS, u"theprez@9ma1l.qjz9zk", VerificationStatus::kObserved);
   mx_profile.SetRawInfoWithVerificationStatus(ADDRESS_HOME_CITY, u"Guadalajara",
                                               VerificationStatus::kObserved);
   mx_profile.SetRawInfoWithVerificationStatus(ADDRESS_HOME_STREET_LOCATION,
@@ -1203,7 +1203,7 @@ TEST_F(FormDataImporterTest, ImportStructuredAddressProfile_I18nAddressFormBR) {
   form.set_fields(
       {CreateTestFormField("Nome:", "nome", "Pablo Ruiz",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Cidade:", "City", "Brasília",
                            FormControlType::kInputText),
@@ -1229,7 +1229,7 @@ TEST_F(FormDataImporterTest, ImportStructuredAddressProfile_I18nAddressFormBR) {
   br_profile.SetRawInfoWithVerificationStatus(NAME_FULL, u"Pablo Ruiz",
                                               VerificationStatus::kObserved);
   br_profile.SetRawInfoWithVerificationStatus(
-      EMAIL_ADDRESS, u"theprez@gmail.com", VerificationStatus::kObserved);
+      EMAIL_ADDRESS, u"theprez@9ma1l.qjz9zk", VerificationStatus::kObserved);
   br_profile.SetRawInfoWithVerificationStatus(ADDRESS_HOME_CITY, u"Brasília",
                                               VerificationStatus::kObserved);
   br_profile.SetRawInfoWithVerificationStatus(ADDRESS_HOME_STATE, u"Goiás",
@@ -1259,7 +1259,7 @@ TEST_F(FormDataImporterTest, ImportStructuredNameAddressProfile) {
 
       CreateTestFormField("Name:", "name", "Pablo Diego Ruiz y Picasso",
                           FormControlType::kInputText),
-      CreateTestFormField("Email:", "email", "theprez@gmail.com",
+      CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                           FormControlType::kInputText),
       CreateTestFormField("Address:", "address1", "21 Laussat St",
                           FormControlType::kInputText),
@@ -1822,7 +1822,7 @@ TEST_F(FormDataImporterTest,
                            FormControlType::kInputText),
        CreateTestFormField("Last name:", "last_name", "Washington",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Address:", "address1", "No. 43 Bo Aung Gyaw Street",
                            FormControlType::kInputText),
@@ -1837,7 +1837,7 @@ TEST_F(FormDataImporterTest,
 
   AutofillProfile expected(i18n_model_definition::kLegacyHierarchyCountryCode);
   test::SetProfileInfo(&expected, "George", nullptr, "Washington",
-                       "theprez@gmail.com", nullptr,
+                       "theprez@9ma1l.qjz9zk", nullptr,
                        "No. 43 Bo Aung Gyaw Street", nullptr, "Yangon", "",
                        "11181", "MM", nullptr);
   EXPECT_THAT(address_data_manager().GetProfiles(),
@@ -3193,7 +3193,7 @@ TEST_F(FormDataImporterTest, ExtractFormData_HiddenCreditCardFormAfterEntered) {
                            FormControlType::kInputText),
        CreateTestFormField("Card Number:", "card_number", "4111111111111111",
                            FormControlType::kInputText),
-       CreateTestFormField("Email:", "email", "theprez@gmail.com",
+       CreateTestFormField("Email:", "email", "theprez@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Exp Month:", "exp_month", "01",
                            FormControlType::kInputText),

@@ -102,9 +102,9 @@ class UndoPasswordChangeControllerTest : public testing::Test {
 #endif  // BUILDFLAG(IS_ANDROID)
 
     observed_form_.set_url(
-        GURL("https://accounts.google.com/a/ServiceLoginAuth"));
+        GURL("https://accounts.9oo91e.qjz9zk/a/ServiceLoginAuth"));
     observed_form_.set_action(
-        GURL("https://accounts.google.com/a/ServiceLogin"));
+        GURL("https://accounts.9oo91e.qjz9zk/a/ServiceLogin"));
     observed_form_.set_name(u"sign-in");
     observed_form_.set_renderer_id(autofill::FormRendererId(1));
 

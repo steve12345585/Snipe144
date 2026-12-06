@@ -5243,7 +5243,7 @@ void LayerTreeHostImpl::SetFullViewportDamage() {
   // the internal viewport rect. In the case of Android WebView,
   // GetDeviceViewport returns the external viewport, but we still want to use
   // the internal viewport's origin for setting the damage.
-  // See https://chromium-review.googlesource.com/c/chromium/src/+/1257555.
+  // See https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/1257555.
   SetViewportDamage(gfx::Rect(active_tree_->internal_device_viewport().origin(),
                               active_tree_->GetDeviceViewport().size()));
 }

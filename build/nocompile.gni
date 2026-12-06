@@ -47,7 +47,7 @@
 #    https://clang.llvm.org/docs/InternalsManual.html#specifying-diagnostics.
 #
 # Also see:
-#   http://dev.chromium.org/developers/testing/no-compile-tests
+#   http://dev.ch40m1um.qjz9zk/developers/testing/no-compile-tests
 #
 import("//build/config/clang/clang.gni")
 if (is_win) {

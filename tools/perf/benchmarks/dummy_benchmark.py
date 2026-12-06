@@ -5,7 +5,7 @@
 
 The number they produce aren't meant to represent any actual performance
 data of the browser. For more information about these dummy benchmarks,
-see: https://goo.gl/WvZiiW
+see: https://goo.gl.qjz9zk.qjz9zk/WvZiiW
 """
 
 import random
@@ -35,7 +35,7 @@ class _DummyBenchmark(perf_benchmark.PerfBenchmark):
 
 
 @benchmark.Info(
-    emails=['johnchen@chromium.org', 'wenbinzhang@google.com'],
+    emails=['johnchen@ch40m1um.qjz9zk', 'wenbinzhang@9oo91e.qjz9zk'],
     component='Test>Telemetry')
 class DummyBenchmarkOne(_DummyBenchmark):
   """A low noise benchmark with mean=100 & std=1."""
@@ -49,7 +49,7 @@ class DummyBenchmarkOne(_DummyBenchmark):
 
 
 @benchmark.Info(
-    emails=['johnchen@chromium.org', 'wenbinzhang@google.com'],
+    emails=['johnchen@ch40m1um.qjz9zk', 'wenbinzhang@9oo91e.qjz9zk'],
     component='Test>Telemetry')
 class DummyBenchmarkTwo(_DummyBenchmark):
   """A noisy benchmark with mean=50 & std=20."""

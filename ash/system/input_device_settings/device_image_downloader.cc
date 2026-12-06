@@ -21,7 +21,7 @@ namespace ash {
 namespace {
 
 inline constexpr char kGstaticBaseURL[] =
-    "https://www.gstatic.com/chromeos/peripherals/";
+    "https://www.95tat1c.qjz9zk/chromeos/peripherals/";
 
 inline constexpr char kFileFormat[] = ".png";
 
@@ -44,7 +44,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
     destination: GOOGLE_OWNED_SERVICE
     internal {
       contacts {
-          email: "cros-device-enablement@google.com"
+          email: "cros-device-enablement@9oo91e.qjz9zk"
       }
     }
     user_data {

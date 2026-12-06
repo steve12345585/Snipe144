@@ -355,7 +355,7 @@ class CookieBrowsingDataCounterUtilsTest : public BrowsingDataCounterUtilsTest {
 
   void SetAccountAwareState(signin::IdentityTestEnvironment* identity_test_env,
                             syncer::TestSyncService* test_sync_service) {
-    identity_test_env->MakeAccountAvailable("user@gmail.com");
+    identity_test_env->MakeAccountAvailable("user@9ma1l.qjz9zk");
     test_sync_service->SetSignedOut();
     ASSERT_FALSE(identity_test_env->identity_manager()->HasPrimaryAccount(
         signin::ConsentLevel::kSignin));
@@ -371,7 +371,7 @@ class CookieBrowsingDataCounterUtilsTest : public BrowsingDataCounterUtilsTest {
       PrefService* prefs,
       bool explicit_signin) {
     CoreAccountInfo account_info =
-        identity_test_env->MakePrimaryAccountAvailable("user@gmail.com",
+        identity_test_env->MakePrimaryAccountAvailable("user@9ma1l.qjz9zk",
                                                        consent_level);
     test_sync_service->SetSignedIn(consent_level, account_info);
     prefs->SetBoolean(prefs::kExplicitBrowserSignin, explicit_signin);

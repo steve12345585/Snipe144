@@ -28,7 +28,7 @@ inline constexpr int kImageMinimalHeight = 72 * 2;
 // Lightweight data structure definition to separate API and ash/ui-friendly
 // types. It contains information that describes a single image. Details about
 // the values can be found at:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/Image
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/Image
 struct ASH_EXPORT Image {
   Image();
   Image(const int width, const int height, const GURL& url);
@@ -46,7 +46,7 @@ struct ASH_EXPORT Image {
 // Lightweight data structure definition to separate API and ash/ui-friendly
 // types. It contains information that describes a single music section. Details
 // about the values can be found at:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/musicSections/load#MusicSection
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/musicSections/load#MusicSection
 struct ASH_EXPORT MusicSection {
   MusicSection(const std::string& name, const std::string& title);
   ~MusicSection();
@@ -61,7 +61,7 @@ struct ASH_EXPORT MusicSection {
 // Lightweight data structure definition to separate API and ash/ui-friendly
 // types. It contains information that describes a single playlist. Details
 // about the values can be found at:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/playlists#Playlist
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/playlists#Playlist
 struct ASH_EXPORT Playlist {
   Playlist(const std::string& name,
            const std::string& title,
@@ -84,11 +84,11 @@ struct ASH_EXPORT Playlist {
 // Lightweight data structure definition to separate API and ash/ui-friendly
 // types. It contains information that describes a single playback context.
 // Details about the values can be found at:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#Queue
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#PlaybackContext
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#QueueItem
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#PlaybackManifest
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#Stream
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#Queue
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#PlaybackContext
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#QueueItem
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#PlaybackManifest
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#Stream
 struct ASH_EXPORT PlaybackContext {
   PlaybackContext(const std::string& track_name,
                   const std::string& track_title,

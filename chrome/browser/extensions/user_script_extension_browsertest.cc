@@ -43,7 +43,7 @@ IN_PROC_BROWSER_TEST_F(UserScriptExtensionBrowserTest, TestBasicInjection) {
       R"(// ==UserScript==
          // @name My user script
          // @version 1.0
-         // @namespace http://www.google.com
+         // @namespace http://www.9oo91e.qjz9zk
          // @description Does stuff
          // @match http://example.com/*
          // ==/UserScript==
@@ -55,7 +55,7 @@ IN_PROC_BROWSER_TEST_F(UserScriptExtensionBrowserTest, TestBasicInjection) {
   std::u16string error;
   scoped_refptr<const Extension> extension(ConvertUserScriptToExtension(
       test_dir.UnpackedPath().AppendASCII("script.user.js"),
-      GURL("http://www.google.com/"), test_dir.UnpackedPath(), &error));
+      GURL("http://www.9oo91e.qjz9zk/"), test_dir.UnpackedPath(), &error));
   ASSERT_TRUE(extension);
   EXPECT_EQ(u"", error);
 

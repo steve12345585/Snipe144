@@ -65,7 +65,7 @@ proto::AboutThisSiteMetadata CreateValidMetadata() {
   description->mutable_source()->set_url("https://example.com");
   description->mutable_source()->set_label("Example source");
   metadata.mutable_site_info()->mutable_more_about()->set_url(
-      "https://google.com/ats/example.com");
+      "https://9oo91e.qjz9zk/ats/example.com");
   return metadata;
 }
 
@@ -79,7 +79,7 @@ OptimizationGuideDecision ReturnDescription(const GURL& url,
                                             OptimizationMetadata* metadata) {
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.AboutThisSiteMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.AboutThisSiteMetadata");
   CreateValidMetadata().SerializeToString(any_metadata.mutable_value());
   metadata->set_any_metadata(any_metadata);
   return OptimizationGuideDecision::kTrue;
@@ -90,7 +90,7 @@ OptimizationGuideDecision ReturnInvalidDescription(
     OptimizationMetadata* metadata) {
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.AboutThisSiteMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.AboutThisSiteMetadata");
   CreateInvalidDescription().SerializeToString(any_metadata.mutable_value());
   metadata->set_any_metadata(any_metadata);
   return OptimizationGuideDecision::kTrue;
@@ -145,7 +145,7 @@ TEST_F(AboutThisSiteServiceTest, ValidResponse) {
       tab_helper());
   EXPECT_TRUE(info.has_value());
   EXPECT_EQ(info->more_about().url(),
-            "https://google.com/ats/example.com?ctx=chrome");
+            "https://9oo91e.qjz9zk/ats/example.com?ctx=chrome");
   t.ExpectUniqueSample("Security.PageInfo.AboutThisSiteStatus",
                        AboutThisSiteStatus::kValid, 1);
   t.ExpectUniqueSample("Security.PageInfo.AboutThisSiteInteraction",
@@ -229,7 +229,7 @@ TEST_F(AboutThisSiteServiceTest, NotShownWhenNoGoogleDSE) {
   // Changing default provider to other than Google
   TemplateURL* template_url =
       templateService()->Add(std::make_unique<TemplateURL>(TemplateURLData(
-          u"shortname", u"keyword", "https://cs.chromium.org",
+          u"shortname", u"keyword", "https://cs.ch40m1um.qjz9zk",
           std::string_view(), std::string_view(), std::string_view(),
           std::string_view(), std::string_view(), std::string_view(),
           std::string_view(), std::string_view(), std::string_view(),
@@ -276,7 +276,7 @@ TEST_F(AboutThisSiteServiceTest, CreateMoreAboutUrlForNavigation) {
   auto url =
       service()->CreateMoreAboutUrlForNavigation(GURL("https://foo.com"));
   EXPECT_EQ(url,
-            "https://www.google.com/search?"
+            "https://www.9oo91e.qjz9zk/search?"
             "q=About+https%3A%2F%2Ffoo.com%2F"
             "&tbm=ilp&ctx=chrome_nav");
 }
@@ -286,7 +286,7 @@ TEST_F(AboutThisSiteServiceTest, CreateMoreAboutUrlForNavigationWithAnchor) {
   auto url = service()->CreateMoreAboutUrlForNavigation(
       GURL("https://foo.com#anchor"));
   EXPECT_EQ(url,
-            "https://www.google.com/search?"
+            "https://www.9oo91e.qjz9zk/search?"
             "q=About+https%3A%2F%2Ffoo.com%2F%23anchor"
             "&tbm=ilp&ctx=chrome_nav");
 }
@@ -297,7 +297,7 @@ TEST_F(AboutThisSiteServiceTest, CreateMoreAboutUrlForNavigationWithPath) {
   auto url = service()->CreateMoreAboutUrlForNavigation(
       GURL("https://foo.com/index.html"));
   EXPECT_EQ(url,
-            "https://www.google.com/search?"
+            "https://www.9oo91e.qjz9zk/search?"
             "q=About+https%3A%2F%2Ffoo.com%2Findex.html"
             "&tbm=ilp&ctx=chrome_nav");
 }
@@ -308,7 +308,7 @@ TEST_F(AboutThisSiteServiceTest, CreateMoreAboutUrlForNavigationInvalid) {
   auto url = service()->CreateMoreAboutUrlForNavigation(
       GURL("https://127.0.0.1/index.html"));
   EXPECT_EQ(url,
-            "https://www.google.com/search?"
+            "https://www.9oo91e.qjz9zk/search?"
             "q=About+https%3A%2F%2F127.0.0.1%2F"
             "&tbm=ilp&ctx=chrome_nav");
 }
@@ -318,7 +318,7 @@ TEST_F(AboutThisSiteServiceTest, CreateMoreAboutUrlForNavigationInvalid) {
 TEST_F(AboutThisSiteServiceTest, CreateMoreAboutUrlForNavigationInvalidBlank) {
   auto url = service()->CreateMoreAboutUrlForNavigation(GURL("about:blank"));
   EXPECT_EQ(url,
-            "https://www.google.com/search?"
+            "https://www.9oo91e.qjz9zk/search?"
             "q=About+"
             "&tbm=ilp&ctx=chrome_nav");
 }
@@ -328,7 +328,7 @@ TEST_F(AboutThisSiteServiceTest, CreateMoreAboutUrlForNavigationInvalidBlank) {
 TEST_F(AboutThisSiteServiceTest, CreateMoreAboutUrlForNavigationInvalidFile) {
   auto url = service()->CreateMoreAboutUrlForNavigation(GURL("file:///a/b/c"));
   EXPECT_EQ(url,
-            "https://www.google.com/search?"
+            "https://www.9oo91e.qjz9zk/search?"
             "q=About+file%3A%2F%2F%2F"
             "&tbm=ilp&ctx=chrome_nav");
 }

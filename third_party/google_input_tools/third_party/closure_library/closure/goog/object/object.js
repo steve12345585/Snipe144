@@ -14,7 +14,7 @@
 
 /**
  * @fileoverview Utilities for manipulating objects/maps/hashes.
- * @author arv@google.com (Erik Arvidsson)
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson)
  */
 
 goog.provide('goog.object');

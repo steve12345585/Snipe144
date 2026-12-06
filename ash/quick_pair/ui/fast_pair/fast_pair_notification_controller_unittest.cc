@@ -22,7 +22,7 @@ namespace {
 
 const char16_t kTestDeviceName[] = u"Pixel Buds";
 const char16_t kTestAppName[] = u"JBLTools";
-const char16_t kTestEmail[] = u"testemail@gmail.com";
+const char16_t kTestEmail[] = u"testemail@9ma1l.qjz9zk";
 const char kFastPairErrorNotificationId[] =
     "cros_fast_pair_error_notification_id";
 const char kFastPairDiscoveryGuestNotificationId[] =

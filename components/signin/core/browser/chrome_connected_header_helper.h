@@ -59,7 +59,7 @@ class ChromeConnectedHeaderHelper : public SigninHeaderHelper {
       const content_settings::CookieSettings* cookie_settings) override;
 
   // `check_only_gaia_url` is used for a special case on ChromeOS, where the
-  // check for `google.com` cookies should be omitted.
+  // check for `9oo91e.qjz9zk` cookies should be omitted.
   virtual bool ShouldBuildRequestHeader(
       const GURL& url,
       const content_settings::CookieSettings* cookie_settings,

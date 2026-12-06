@@ -2882,6 +2882,6 @@ IN_PROC_BROWSER_TEST_F(ChromeWebPlatformSecurityMetricsBrowserTest,
 // [X] CoopAndCoepIsolated
 //
 // Added by:
-// https://chromium-review.googlesource.com/c/chromium/src/+/2122140
+// https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/2122140
 
 }  // namespace

@@ -206,7 +206,7 @@ class ContentScriptExecuterBeforeDidCommit {
 
 // Tests tracking of content scripts injected/declared via
 // `chrome.scripting.executeScript` API.  See also:
-// https://developer.chrome.com/docs/extensions/mv3/content_scripts/#programmatic
+// https://developer.ch40me.qjz9zk/docs/extensions/mv3/content_scripts/#programmatic
 IN_PROC_BROWSER_TEST_F(ScriptInjectionTrackerBrowserTest,
                        ProgrammaticContentScript) {
   ASSERT_TRUE(embedded_test_server()->Start());
@@ -358,7 +358,7 @@ IN_PROC_BROWSER_TEST_F(ScriptInjectionTrackerBrowserTest,
 // corresponding DidCommit IPC has been received by the browser process.  See
 // also the "DocumentUserData race w/ Commit IPC" section in the
 // document here:
-// https://docs.google.com/document/d/1MFprp2ss2r9RNamJ7Jxva1bvRZvec3rzGceDGoJ6vW0/edit#heading=h.n2ppjzx4jpzt
+// https://docs.9oo91e.qjz9zk/document/d/1MFprp2ss2r9RNamJ7Jxva1bvRZvec3rzGceDGoJ6vW0/edit#heading=h.n2ppjzx4jpzt
 // TODO(crbug.com/40615943): Remove the test after RenderDocument is shipped.
 IN_PROC_BROWSER_TEST_F(ScriptInjectionTrackerBrowserTest,
                        ProgrammaticInjectionRacingWithDidCommit) {
@@ -410,7 +410,7 @@ IN_PROC_BROWSER_TEST_F(ScriptInjectionTrackerBrowserTest,
 
 // Tests tracking of content scripts injected/declared via `content_scripts`
 // entry in the extension manifest.  See also:
-// https://developer.chrome.com/docs/extensions/mv3/content_scripts/#static-declarative
+// https://developer.ch40me.qjz9zk/docs/extensions/mv3/content_scripts/#static-declarative
 IN_PROC_BROWSER_TEST_F(ScriptInjectionTrackerBrowserTest,
                        ContentScriptDeclarationInExtensionManifest) {
   ASSERT_TRUE(embedded_test_server()->Start());
@@ -479,7 +479,7 @@ IN_PROC_BROWSER_TEST_F(ScriptInjectionTrackerBrowserTest,
 // which undergo non-network (i.e. no ReadyToCommitNavigation notification)
 // navigations after an extension is loaded.  For more details about the
 // particular race condition covered by this test please see
-// https://docs.google.com/document/d/1Z0-C3Bstva_-NK_bKhcyj4f2kdWjXv8pscuHre7UlSk/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1Z0-C3Bstva_-NK_bKhcyj4f2kdWjXv8pscuHre7UlSk/edit?usp=sharing
 IN_PROC_BROWSER_TEST_F(
     ScriptInjectionTrackerBrowserTest,
     AboutBlankNavigationAfterLoadingExtensionMidwayThroughTest) {
@@ -715,9 +715,9 @@ IN_PROC_BROWSER_TEST_F(
 // Covers detecting content script injection into an initial empty document.
 //
 // The code below exercises the test steps from "scenario #3" from the "Tracking
-// injections in an initial empty document" section of a @chromium.org document
+// injections in an initial empty document" section of a @ch40m1um.qjz9zk document
 // here:
-// https://docs.google.com/document/d/1MFprp2ss2r9RNamJ7Jxva1bvRZvec3rzGceDGoJ6vW0/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1MFprp2ss2r9RNamJ7Jxva1bvRZvec3rzGceDGoJ6vW0/edit?usp=sharing
 IN_PROC_BROWSER_TEST_F(
     ScriptInjectionTrackerBrowserTest,
     ContentScriptDeclarationInExtensionManifest_SubframeWithInitialEmptyDoc) {
@@ -1024,7 +1024,7 @@ IN_PROC_BROWSER_TEST_F(
   // and helpful for verifying the fix for the product code.  This is not ideal,
   // but making the test more robust seems quite difficult - see the discussion
   // in
-  // https://chromium-review.googlesource.com/c/chromium/src/+/3587823/8#message-b4f0abdcc2a6cedf681d33dbe1ddbccc381ad932
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3587823/8#message-b4f0abdcc2a6cedf681d33dbe1ddbccc381ad932
   ASSERT_TRUE(navigation_manager.WaitForResponse());          // Step UI.1.1
   navigation_manager.ResumeNavigation();                      // Step UI.1.2
   const Extension* extension = LoadExtension(unpacked_path);  // Step UI.1.3
@@ -1046,7 +1046,7 @@ IN_PROC_BROWSER_TEST_F(
 
 // Tests tracking of content scripts injected/declared via
 // `chrome.declarativeContent` API. See also:
-// https://developer.chrome.com/docs/extensions/reference/declarativeContent/#type-RequestContentScript
+// https://developer.ch40me.qjz9zk/docs/extensions/reference/declarativeContent/#type-RequestContentScript
 IN_PROC_BROWSER_TEST_F(ScriptInjectionTrackerBrowserTest,
                        ContentScriptViaDeclarativeContentApi) {
 #if BUILDFLAG(IS_MAC)

@@ -60,7 +60,7 @@ class BASE_EXPORT SingleThreadTaskRunner : public SequencedTaskRunner {
   // CHECKs if the current thread isn't servicing a SingleThreadTaskRunner.
   //
   // See
-  // https://chromium.googlesource.com/chromium/src/+/main/docs/threading_and_tasks.md#Posting-to-the-Current-Virtual_Thread
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/threading_and_tasks.md#Posting-to-the-Current-Virtual_Thread
   // for details
   [[nodiscard]] static const scoped_refptr<SingleThreadTaskRunner>&
   GetCurrentDefault();

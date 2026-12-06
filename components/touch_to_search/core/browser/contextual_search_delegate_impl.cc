@@ -225,10 +225,10 @@ void ContextualSearchDelegateImpl::ResolveSearchTermFromContext(
             }
             internal {
               contacts {
-                email: "ender@chromium.org"
+                email: "ender@ch40m1um.qjz9zk"
               }
               contacts {
-                email: "contextual-search-dev@chromium.org"
+                email: "contextual-search-dev@ch40m1um.qjz9zk"
               }
             }
             last_reviewed: "2024-08-12"
@@ -267,10 +267,10 @@ void ContextualSearchDelegateImpl::ResolveSearchTermFromContext(
             }
             internal {
               contacts {
-                email: "ender@chromium.org"
+                email: "ender@ch40m1um.qjz9zk"
               }
               contacts {
-                email: "contextual-search-dev@chromium.org"
+                email: "contextual-search-dev@ch40m1um.qjz9zk"
               }
             }
             last_reviewed: "2024-08-12"

@@ -6116,7 +6116,7 @@ TEST_P(TabStripModelTest, ToggleSiteMutedWithOtherDisjointRule) {
 
   // Add a wildcard to mute all HTTPS sites as a custom behavior
   ContentSettingsPattern primary_pattern =
-      ContentSettingsPattern::FromString("https://www.google.com");
+      ContentSettingsPattern::FromString("https://www.9oo91e.qjz9zk");
   ContentSettingsPattern secondary_pattern =
       ContentSettingsPattern::FromString("*");
   settings->SetContentSettingCustomScope(primary_pattern, secondary_pattern,

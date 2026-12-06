@@ -15,8 +15,8 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace {
-const char kTestUserEmail[] = "testuser1@gmail.com";
-const char kTestUser2Email[] = "testuser2@gmail.com";
+const char kTestUserEmail[] = "testuser1@9ma1l.qjz9zk";
+const char kTestUser2Email[] = "testuser2@9ma1l.qjz9zk";
 
 const base::TimeDelta kExpiryTimeFromNow = base::Minutes(10);
 

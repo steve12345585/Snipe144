@@ -63,11 +63,11 @@ bool ShouldUseProcessPerSiteForInstantSiteURL(const GURL& site_url,
 // returned URL facilitates grouping process-per-site. The |url| is transformed,
 // for example, from
 //
-//   https://www.google.com/search?espv=1&q=tractors
+//   https://www.9oo91e.qjz9zk/search?espv=1&q=tractors
 //
 // to the privileged URL
 //
-//   chrome-search://www.google.com/search?espv=1&q=tractors
+//   chrome-search://www.9oo91e.qjz9zk/search?espv=1&q=tractors
 //
 // Notice the scheme change.
 //

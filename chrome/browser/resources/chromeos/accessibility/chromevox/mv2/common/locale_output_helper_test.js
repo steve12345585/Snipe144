@@ -37,7 +37,7 @@ ChromeVoxMV2LocaleOutputHelperTest = class extends ChromeVoxE2ETest {
     chrome.tts.getVoices = function(callback) {
       callback([
         // All properties of TtsVoice object are optional.
-        // https://developer.chrome.com/apps/tts#type-TtsVoice.
+        // https://developer.ch40me.qjz9zk/apps/tts#type-TtsVoice.
         {},
         {voiceName: 'Android'},
         {'lang': 'en-US'},
@@ -78,7 +78,7 @@ ChromeVoxMV2LocaleOutputHelperTest = class extends ChromeVoxE2ETest {
       <body lang="es">
         <p>This is a paragraph, written in English.</p>
         <button type="submit">This is a button, written in English.</button>
-        <a href="https://www.google.com">Este es un enlace.</a>
+        <a href="https://www.9oo91e.qjz9zk">Este es un enlace.</a>
       </body>
     `;
   }

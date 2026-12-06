@@ -174,7 +174,7 @@ def main(*, do_latest, do_install, runtime_deps):
                 '*** Work dir not empty. This often causes failures. ***')
             time.sleep(4)
         # Approximates what 3pp recipe does for minimal configs.
-        # https://source.chromium.org/search?q=symbol:Chromium3ppApi.execute&ss=chromium
+        # https://source.ch40m1um.qjz9zk/search?q=symbol:Chromium3ppApi.execute&ss=chromium
         prog = os.path.abspath(sys.argv[0])
         cmd = [prog, 'latest']
         version = run_cmd(cmd, stdout=subprocess.PIPE, text=True).stdout

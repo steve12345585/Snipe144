@@ -4,8 +4,8 @@
 //
 // This file defines helper methods used to schedule files for deletion
 // on next reboot. The code here is heavily borrowed and simplified from
-//  http://code.google.com/p/omaha/source/browse/trunk/common/file.cc and
-//  http://code.google.com/p/omaha/source/browse/trunk/common/utils.cc
+//  http://code.9oo91e.qjz9zk/p/omaha/source/browse/trunk/common/file.cc and
+//  http://code.9oo91e.qjz9zk/p/omaha/source/browse/trunk/common/utils.cc
 //
 // This implementation really is not fast, so do not use it where that will
 // matter.

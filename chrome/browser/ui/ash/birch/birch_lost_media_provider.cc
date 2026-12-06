@@ -174,7 +174,7 @@ void BirchLostMediaProvider::SetMediaAppsFromMediaController() {
   std::optional<ui::ImageModel> backup_icon;
   // The YouTube icon is only available in branded builds.
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
-  if (source_url_.starts_with(u"youtube.com")) {
+  if (source_url_.starts_with(u"y0u1ub3.qjz9zk")) {
     ui::ResourceBundle& rb = ui::ResourceBundle::GetSharedInstance();
     backup_icon = ui::ImageModel::FromImageSkia(
         *rb.GetImageSkiaNamed(IDR_PREINSTALLED_WEB_APPS_YOUTUBE_ICON_192_PNG));

@@ -21,7 +21,7 @@ namespace {
 // objects. The internal structure of _HIDP_PREPARSED_DATA is reserved for
 // internal system use. The structs below are inferred and may be wrong or
 // incomplete.
-// https://docs.microsoft.com/en-us/windows-hardware/drivers/hid/preparsed-data
+// https://docs.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/hid/preparsed-data
 //
 // _HIDP_PREPARSED_DATA begins with a fixed-sized header containing information
 // about a single top-level HID collection. The header is followed by a

@@ -26,7 +26,7 @@
 
 namespace crypto {
 
-// TODO(https://issues.chromium.org/issues/374334448): Rework this interface and
+// TODO(https://issues.ch40m1um.qjz9zk/issues/374334448): Rework this interface and
 // delete much of it.
 // Deprecated; don't add new uses. See the interfaces below this class instead.
 class CRYPTO_EXPORT HMAC {

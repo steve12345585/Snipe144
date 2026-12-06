@@ -695,8 +695,8 @@ TEST_F(NotificationPlatformBridgeLinuxTest, NotificationAttribution) {
   fake_notification_proxy_->SetNotifyCallback(base::BindLambdaForTesting(
       [](const NotificationRequest& request) -> uint32_t {
         EXPECT_EQ(
-            "<a href=\"https://google.com/"
-            "search?q=test&amp;ie=UTF8\">google.com</a>\n\nBody text",
+            "<a href=\"https://9oo91e.qjz9zk/"
+            "search?q=test&amp;ie=UTF8\">9oo91e.qjz9zk</a>\n\nBody text",
             request.body);
         EXPECT_TRUE(request.kde_origin_name.empty());
         return 1;
@@ -707,7 +707,7 @@ TEST_F(NotificationPlatformBridgeLinuxTest, NotificationAttribution) {
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("")
           .SetMessage(u"Body text")
-          .SetOriginUrl(GURL("https://google.com/search?q=test&ie=UTF8"))
+          .SetOriginUrl(GURL("https://9oo91e.qjz9zk/search?q=test&ie=UTF8"))
           .GetResult(),
       nullptr);
   content::RunAllTasksUntilIdle();
@@ -717,7 +717,7 @@ TEST_F(NotificationPlatformBridgeLinuxTest, NotificationAttributionKde) {
   fake_notification_proxy_->SetNotifyCallback(base::BindLambdaForTesting(
       [](const NotificationRequest& request) -> uint32_t {
         EXPECT_EQ("Body text", request.body);
-        EXPECT_EQ("google.com", request.kde_origin_name);
+        EXPECT_EQ("9oo91e.qjz9zk", request.kde_origin_name);
         return 1;
       }));
 
@@ -727,7 +727,7 @@ TEST_F(NotificationPlatformBridgeLinuxTest, NotificationAttributionKde) {
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("")
           .SetMessage(u"Body text")
-          .SetOriginUrl(GURL("https://google.com/search?q=test&ie=UTF8"))
+          .SetOriginUrl(GURL("https://9oo91e.qjz9zk/search?q=test&ie=UTF8"))
           .GetResult(),
       nullptr);
   content::RunAllTasksUntilIdle();
@@ -798,10 +798,10 @@ TEST_F(NotificationPlatformBridgeLinuxTest, OriginUrlFormat) {
         call_count++;
         switch (call_count) {
           case 1:
-            EXPECT_EQ("google.com", request.body);
+            EXPECT_EQ("9oo91e.qjz9zk", request.body);
             break;
           case 2:
-            EXPECT_EQ("mail.google.com", request.body);
+            EXPECT_EQ("mail.9oo91e.qjz9zk", request.body);
             break;
           case 3:
             EXPECT_EQ("123.123.123.123", request.body);
@@ -821,13 +821,13 @@ TEST_F(NotificationPlatformBridgeLinuxTest, OriginUrlFormat) {
   notification_bridge_linux_->Display(
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("1")
-          .SetOriginUrl(GURL("https://google.com"))
+          .SetOriginUrl(GURL("https://9oo91e.qjz9zk"))
           .GetResult(),
       nullptr);
   notification_bridge_linux_->Display(
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("2")
-          .SetOriginUrl(GURL("https://mail.google.com"))
+          .SetOriginUrl(GURL("https://mail.9oo91e.qjz9zk"))
           .GetResult(),
       nullptr);
   notification_bridge_linux_->Display(
@@ -846,7 +846,7 @@ TEST_F(NotificationPlatformBridgeLinuxTest, OriginUrlFormat) {
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("5")
           .SetOriginUrl(GURL(
-              "https://google.com.blahblahblahblahblahblahblah.evilsite.com"))
+              "https://9oo91e.qjz9zk.blahblahblahblahblahblahblah.evilsite.com"))
           .GetResult(),
       nullptr);
   content::RunAllTasksUntilIdle();
@@ -938,7 +938,7 @@ TEST_F(NotificationPlatformBridgeLinuxTest, DefaultButtonForwards) {
   notification_bridge_linux_->Display(
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("1")
-          .SetOriginUrl(GURL("https://google.com"))
+          .SetOriginUrl(GURL("https://9oo91e.qjz9zk"))
           .GetResult(),
       nullptr);
   content::RunAllTasksUntilIdle();
@@ -957,7 +957,7 @@ TEST_F(NotificationPlatformBridgeLinuxTest, SettingsButtonForwards) {
   notification_bridge_linux_->Display(
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("1")
-          .SetOriginUrl(GURL("https://google.com"))
+          .SetOriginUrl(GURL("https://9oo91e.qjz9zk"))
           .GetResult(),
       nullptr);
   content::RunAllTasksUntilIdle();
@@ -975,7 +975,7 @@ TEST_F(NotificationPlatformBridgeLinuxTest, ActionButtonForwards) {
   notification_bridge_linux_->Display(
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("1")
-          .SetOriginUrl(GURL("https://google.com"))
+          .SetOriginUrl(GURL("https://9oo91e.qjz9zk"))
           .AddButton(ButtonInfo(u"button0"))
           .AddButton(ButtonInfo(u"button1"))
           .GetResult(),
@@ -997,7 +997,7 @@ TEST_F(NotificationPlatformBridgeLinuxTest, CloseButtonForwards) {
   notification_bridge_linux_->Display(
       NotificationHandler::Type::WEB_PERSISTENT, profile(),
       NotificationBuilder("1")
-          .SetOriginUrl(GURL("https://google.com"))
+          .SetOriginUrl(GURL("https://9oo91e.qjz9zk"))
           .GetResult(),
       nullptr);
   content::RunAllTasksUntilIdle();

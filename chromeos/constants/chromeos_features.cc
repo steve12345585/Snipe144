@@ -36,7 +36,7 @@ BASE_FEATURE(kBlinkExtension, base::FEATURE_DISABLED_BY_DEFAULT);
 BASE_FEATURE(kBlinkExtensionKiosk, base::FEATURE_DISABLED_BY_DEFAULT);
 
 // Enables the use of cros-component UI elements. Contact:
-// cros-jellybean-team@google.com.
+// cros-jellybean-team@9oo91e.qjz9zk.
 BASE_FEATURE(kCrosComponents, base::FEATURE_DISABLED_BY_DEFAULT);
 
 // Enables denying file access to dlp protected files in MyFiles.

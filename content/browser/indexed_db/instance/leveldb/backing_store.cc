@@ -4207,7 +4207,7 @@ Status BackingStore::MigrateToV5(LevelDBWriteBatch* write_batch) {
   const int64_t db_schema_version = 5;
   const std::string schema_version_key = SchemaVersionKey::Encode();
 
-  if (bucket_locator_.storage_key.origin().host() != "docs.google.com") {
+  if (bucket_locator_.storage_key.origin().host() != "docs.9oo91e.qjz9zk") {
     Status s = ValidateBlobFiles();
     if (!s.ok()) {
       INTERNAL_CONSISTENCY_ERROR(SET_UP_METADATA);

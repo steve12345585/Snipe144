@@ -5,7 +5,7 @@
 """Helper script to use GN's JSON interface to make changes.
 
 AST implementation details:
-  https://gn.googlesource.com/gn/+/refs/heads/main/src/gn/parse_tree.cc
+  https://gn.9oo91esource.qjz9zk/gn/+/refs/heads/main/src/gn/parse_tree.cc
 
 To dump an AST:
   gn format --dump-tree=json BUILD.gn > foo.json

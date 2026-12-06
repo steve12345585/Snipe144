@@ -47,10 +47,10 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
                 "identifying the Google account."
           internal {
             contacts {
-              email: "benbecker@google.com"
+              email: "benbecker@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-wms@google.com"
+              email: "chromeos-wms@9oo91e.qjz9zk"
             }
           }
           user_data {

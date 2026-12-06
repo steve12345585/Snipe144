@@ -79,7 +79,7 @@ def main():
   reapi_instance = args.reapi_instance
   reapi_address = args.reapi_address
   if not reapi_address or \
-    reapi_address.endswith("remotebuildexecution.googleapis.com:443") and \
+    reapi_address.endswith("remotebuildexecution.9oo91eapis.qjz9zk:443") and \
     args.rbe_instance:
     elems = args.rbe_instance.split("/")
     if len(elems) == 4 and elems[0] == "projects":

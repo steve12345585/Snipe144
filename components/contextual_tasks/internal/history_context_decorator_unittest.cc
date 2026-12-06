@@ -41,9 +41,9 @@ class HistoryContextDecoratorTest : public testing::Test {
 };
 
 TEST_F(HistoryContextDecoratorTest, DecorateContextWithHistory) {
-  const GURL kUrl1("https://www.google.com");
+  const GURL kUrl1("https://www.9oo91e.qjz9zk");
   const UrlResource url_resource1(base::Uuid::GenerateRandomV4(), kUrl1);
-  const GURL kUrl2("https://www.chromium.org");
+  const GURL kUrl2("https://www.ch40m1um.qjz9zk");
   const UrlResource url_resource2(base::Uuid::GenerateRandomV4(), kUrl2);
   const std::u16string kTitle1 = u"Google";
 
@@ -91,7 +91,7 @@ TEST_F(HistoryContextDecoratorTest, DecorateContextWithHistory) {
 }
 
 TEST_F(HistoryContextDecoratorTest, NoHistoryService) {
-  const GURL kUrl("https://www.google.com");
+  const GURL kUrl("https://www.9oo91e.qjz9zk");
   const UrlResource url_resource(base::Uuid::GenerateRandomV4(), kUrl);
   ContextualTask task(base::Uuid::GenerateRandomV4());
   task.AddUrlResource(url_resource);

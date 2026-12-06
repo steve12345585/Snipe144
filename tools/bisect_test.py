@@ -735,7 +735,7 @@ class SnapshotBuildTest(BisectTestCase):
     self.assertIsInstance(build, bisect_builds.SnapshotBuild)
     rev_list = build.get_rev_list()
     mock_urlopen.assert_any_call(
-        'http://commondatastorage.googleapis.com/chromium-browser-snapshots/'
+        'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-snapshots/'
         '?delimiter=/&prefix=Linux_x64/&marker=Linux_x64/1313161')
     self.assertEqual(mock_urlopen.call_count, 1)
     self.assertEqual(rev_list, [1313161, 1313163, 1313185])
@@ -751,13 +751,13 @@ class SnapshotBuildTest(BisectTestCase):
     rev_list = build._get_rev_list(0, 9)
     self.assertEqual(rev_list, list(range(1, 10)))
     mock_fetch_and_parse.assert_called_once_with(
-        'http://commondatastorage.googleapis.com/chromium-browser-snapshots/'
+        'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-snapshots/'
         '?delimiter=/&prefix=Linux_x64/&marker=Linux_x64/0')
     mock_fetch_and_parse.reset_mock()
     rev_list = build._get_rev_list(1, 9)
     self.assertEqual(rev_list, list(range(1, 10)))
     mock_fetch_and_parse.assert_called_once_with(
-        'http://commondatastorage.googleapis.com/chromium-browser-snapshots/'
+        'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-snapshots/'
         '?delimiter=/&prefix=Linux_x64/&marker=Linux_x64/1')
 
   @patch('bisect-builds.SnapshotBuild._fetch_and_parse',
@@ -771,7 +771,7 @@ class SnapshotBuildTest(BisectTestCase):
     rev_list = build._get_rev_list(0, 11)
     self.assertEqual(sorted(rev_list), list(range(1, 11)))
     mock_fetch_and_parse.assert_called_once_with(
-        'http://commondatastorage.googleapis.com/chromium-browser-snapshots/'
+        'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-snapshots/'
         '?delimiter=/&prefix=Linux_x64/')
 
   def test_get_download_url(self):
@@ -782,7 +782,7 @@ class SnapshotBuildTest(BisectTestCase):
     download_urls = build.get_download_url(123)
     self.assertEqual(
         download_urls,
-        'http://commondatastorage.googleapis.com/chromium-browser-snapshots'
+        'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-snapshots'
         '/Linux_x64/123/chrome-linux.zip',
     )
 
@@ -794,10 +794,10 @@ class SnapshotBuildTest(BisectTestCase):
     self.assertDictEqual(
         download_urls, {
             'chrome':
-            'http://commondatastorage.googleapis.com/chromium-browser-snapshots'
+            'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-snapshots'
             '/Linux_x64/123/chrome-linux.zip',
             'chromedriver':
-            'http://commondatastorage.googleapis.com/chromium-browser-snapshots'
+            'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-snapshots'
             '/Linux_x64/123/chromedriver_linux64.zip'
         })
 
@@ -824,7 +824,7 @@ class SnapshotBuildTest(BisectTestCase):
     build = bisect_builds.create_archive_build(options)
     self.assertIsInstance(build, bisect_builds.SnapshotBuild)
     mock_GetChromiumRevision.assert_called_once_with(
-        'http://commondatastorage.googleapis.com/chromium-browser-snapshots'
+        'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-snapshots'
         '/Linux_x64/LAST_CHANGE')
     self.assertEqual(build.bad_revision, 1313185)
 
@@ -883,7 +883,7 @@ class ChromeForTestingBuild(BisectTestCase):
     self.assertIsInstance(build, bisect_builds.ChromeForTestingBuild)
     rev_list = build.get_rev_list()
     mock_urlopen.assert_any_call(
-        'https://storage.googleapis.com/chrome-for-testing-per-commit-public/'
+        'https://storage.9oo91eapis.qjz9zk/chrome-for-testing-per-commit-public/'
         '?delimiter=/&prefix=linux64/&marker=linux64/r1390729')
     self.assertEqual(mock_urlopen.call_count, 1)
     self.assertEqual(rev_list, [1390729, 1390746, 1390757])
@@ -904,7 +904,7 @@ class ChromeForTestingBuild(BisectTestCase):
     download_urls = build.get_download_url(123)
     self.assertEqual(
         download_urls,
-        'https://storage.googleapis.com/chrome-for-testing-per-commit-public'
+        'https://storage.9oo91eapis.qjz9zk/chrome-for-testing-per-commit-public'
         '/linux64/r123/chrome-linux64.zip',
     )
 
@@ -917,10 +917,10 @@ class ChromeForTestingBuild(BisectTestCase):
     self.assertEqual(
         download_urls, {
             'chrome':
-            'https://storage.googleapis.com/chrome-for-testing-per-commit-public'
+            'https://storage.9oo91eapis.qjz9zk/chrome-for-testing-per-commit-public'
             '/linux64/r123/chrome-linux64.zip',
             'chromedriver':
-            'https://storage.googleapis.com/chrome-for-testing-per-commit-public'
+            'https://storage.9oo91eapis.qjz9zk/chrome-for-testing-per-commit-public'
             '/linux64/r123/chromedriver-linux64.zip',
         })
 
@@ -931,7 +931,7 @@ class ChromeForTestingBuild(BisectTestCase):
     build = bisect_builds.create_archive_build(options)
     self.assertIsInstance(build, bisect_builds.ChromeForTestingBuild)
     mock_GetChromiumRevision.assert_called_once_with(
-        'https://storage.googleapis.com/chrome-for-testing-per-commit-public'
+        'https://storage.9oo91eapis.qjz9zk/chrome-for-testing-per-commit-public'
         '/linux64/LAST_CHANGE')
     self.assertEqual(build.bad_revision, 1390757)
 
@@ -987,7 +987,7 @@ class ASANBuildTest(BisectTestCase):
     rev_list = build.get_rev_list()
     # print(mock_urlopen.call_args_list)
     mock_urlopen.assert_any_call(
-        'http://commondatastorage.googleapis.com/chromium-browser-asan/'
+        'http://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-asan/'
         '?delimiter=.zip&prefix=mac-release/asan-mac-release'
         '&marker=mac-release/asan-mac-release-1313161.zip')
     self.assertEqual(mock_urlopen.call_count, 1)
@@ -1769,7 +1769,7 @@ class MethodTest(BisectTestCase):
     with self.assertRaises(SystemExit):
       bisect_builds.ParseCommandLine(['--update-script'])
     mock_urlopen.assert_called_once_with(
-        'https://chromium.googlesource.com/chromium/src/+/HEAD/'
+        'https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/'
         'tools/bisect-builds.py?format=TEXT')
     mock_open.assert_called_once()
     mock_open.return_value.__enter__().write.assert_called_once_with('content')
@@ -1786,9 +1786,9 @@ class MethodTest(BisectTestCase):
     self.assertEqual(123,
                      bisect_builds.GetRevisionFromVersion('127.0.6533.134'))
     mock_urlopen.assert_has_calls([
-        call('https://chromiumdash.appspot.com/fetch_version'
+        call('https://chromiumdash.8pp2p8t.qjz9zk/fetch_version'
              '?version=127.0.6533.134'),
-        call('https://chromiumdash.appspot.com/fetch_version'
+        call('https://chromiumdash.8pp2p8t.qjz9zk/fetch_version'
              '?version=127.0.6533.0'),
     ])
 
@@ -1804,11 +1804,11 @@ class MethodTest(BisectTestCase):
     self.assertEqual(870763,
                      bisect_builds.GetRevisionFromVersion('91.0.4472.38'))
     mock_urlopen.assert_has_calls([
-        call('https://chromiumdash.appspot.com/fetch_version'
+        call('https://chromiumdash.8pp2p8t.qjz9zk/fetch_version'
              '?version=91.0.4472.38'),
-        call('https://chromium.googlesource.com/chromium/src/'
+        call('https://chromium.9oo91esource.qjz9zk/chromium/src/'
              '+/refs/tags/91.0.4472.38?format=JSON'),
-        call('https://chromium.googlesource.com/chromium/src/'
+        call('https://chromium.9oo91esource.qjz9zk/chromium/src/'
              '+/refs/tags/91.0.4472.38^?format=JSON'),
     ])
 

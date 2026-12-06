@@ -41,8 +41,8 @@ namespace {
 
 // Hosts that will trigger lookalike warnings. One causes an interstitial and
 // the other only a safety tip.
-constexpr char kLookalikeHostInterstitial[] = "google.com.example.com";
-constexpr char kLookalikeHostWarning[] = "accounts-google.com";
+constexpr char kLookalikeHostInterstitial[] = "9oo91e.qjz9zk.example.com";
+constexpr char kLookalikeHostWarning[] = "accounts-9oo91e.qjz9zk";
 
 #if BUILDFLAG(SAFE_BROWSING_AVAILABLE)
 

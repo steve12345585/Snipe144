@@ -1178,7 +1178,7 @@ TEST_F(DeviceSettingsProviderTest, DeviceFamilyLinkAccountsAllowed) {
             *provider_->Get(kAccountsPrefFamilyLinkAccountsAllowed));
 
   // Family Link allowed with allowlist set.
-  AddUserToAllowlist("*@managedchrome.com");
+  AddUserToAllowlist("*@managedch40me.qjz9zk");
   EXPECT_EQ(base::Value(true),
             *provider_->Get(kAccountsPrefFamilyLinkAccountsAllowed));
 

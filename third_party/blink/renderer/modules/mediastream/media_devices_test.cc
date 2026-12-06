@@ -1136,7 +1136,7 @@ TEST_F(MediaDevicesTest, SetCaptureHandleConfigCaptureWithPermittedOrigins) {
   CaptureHandleConfig* input_config =
       MakeGarbageCollected<CaptureHandleConfig>();
   input_config->setPermittedOrigins(
-      {"https://chromium.org", "ftp://chromium.org:1234"});
+      {"https://ch40m1um.qjz9zk", "ftp://ch40m1um.qjz9zk:1234"});
 
   // Expected output.
   auto expected_config = mojom::blink::CaptureHandleConfig::New();
@@ -1144,8 +1144,8 @@ TEST_F(MediaDevicesTest, SetCaptureHandleConfigCaptureWithPermittedOrigins) {
   expected_config->capture_handle = "";
   expected_config->all_origins_permitted = false;
   expected_config->permitted_origins = {
-      SecurityOrigin::CreateFromString("https://chromium.org"),
-      SecurityOrigin::CreateFromString("ftp://chromium.org:1234")};
+      SecurityOrigin::CreateFromString("https://ch40m1um.qjz9zk"),
+      SecurityOrigin::CreateFromString("ftp://ch40m1um.qjz9zk:1234")};
   dispatcher_host().ExpectSetCaptureHandleConfig(std::move(expected_config));
 
   media_devices->setCaptureHandleConfig(scope.GetScriptState(), input_config,
@@ -1163,7 +1163,7 @@ TEST_F(MediaDevicesTest,
 
   CaptureHandleConfig* input_config =
       MakeGarbageCollected<CaptureHandleConfig>();
-  input_config->setPermittedOrigins({"*", "https://chromium.org"});
+  input_config->setPermittedOrigins({"*", "https://ch40m1um.qjz9zk"});
 
   // Note: dispatcher_host().ExpectSetCaptureHandleConfig() not called.
 
@@ -1185,7 +1185,7 @@ TEST_F(MediaDevicesTest,
   CaptureHandleConfig* input_config =
       MakeGarbageCollected<CaptureHandleConfig>();
   input_config->setPermittedOrigins(
-      {"https://chromium.org:99999"});  // Invalid.
+      {"https://ch40m1um.qjz9zk:99999"});  // Invalid.
 
   // Note: dispatcher_host().ExpectSetCaptureHandleConfig() not called.
 

@@ -107,7 +107,7 @@ TEST_F(CertificateManagerTest, GetCertificate) {
       *mock_attestation_flow(),
       GetCertificate(ash::attestation::PROFILE_CONTENT_PROTECTION_CERTIFICATE,
                      /*account_id=*/_,
-                     /*request_origin=*/"youtubemediaconnect.googleapis.com",
+                     /*request_origin=*/"youtubemediaconnect.9oo91eapis.qjz9zk",
                      /*force_new_key=*/false,
                      /*key_crypto_type=*/::attestation::KEY_TYPE_ECC,
                      /*key_name=*/_,

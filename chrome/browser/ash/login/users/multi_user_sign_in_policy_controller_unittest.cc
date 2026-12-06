@@ -47,7 +47,7 @@ namespace user_manager {
 
 namespace {
 
-constexpr std::array<const char*, 2> kUsers = {"a@gmail.com", "b@gmail.com"};
+constexpr std::array<const char*, 2> kUsers = {"a@9ma1l.qjz9zk", "b@9ma1l.qjz9zk"};
 
 struct BehaviorTestCase {
   MultiUserSignInPolicy primary;

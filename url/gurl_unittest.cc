@@ -136,19 +136,19 @@ TEST_F(GURLTest, Components) {
   EXPECT_TRUE(empty_url.is_empty());
   EXPECT_FALSE(empty_url.is_valid());
 
-  GURL url(u"http://user:pass@google.com:99/foo;bar?q=a#ref");
+  GURL url(u"http://user:pass@9oo91e.qjz9zk:99/foo;bar?q=a#ref");
   EXPECT_FALSE(url.is_empty());
   EXPECT_TRUE(url.is_valid());
   EXPECT_TRUE(url.SchemeIs("http"));
   EXPECT_FALSE(url.SchemeIsFile());
 
   // This is the narrow version of the URL, which should match the wide input.
-  EXPECT_EQ("http://user:pass@google.com:99/foo;bar?q=a#ref", url.spec());
+  EXPECT_EQ("http://user:pass@9oo91e.qjz9zk:99/foo;bar?q=a#ref", url.spec());
 
   EXPECT_EQ("http", url.GetScheme());
   EXPECT_EQ("user", url.GetUsername());
   EXPECT_EQ("pass", url.GetPassword());
-  EXPECT_EQ("google.com", url.GetHost());
+  EXPECT_EQ("9oo91e.qjz9zk", url.GetHost());
   EXPECT_EQ("99", url.GetPort());
   EXPECT_EQ(99, url.IntPort());
   EXPECT_EQ("/foo;bar", url.GetPath());
@@ -156,11 +156,11 @@ TEST_F(GURLTest, Components) {
   EXPECT_EQ("ref", url.GetRef());
 
   // Test parsing userinfo with special characters.
-  GURL url_special_pass("http://user:%40!$&'()*+,;=:@google.com:12345");
+  GURL url_special_pass("http://user:%40!$&'()*+,;=:@9oo91e.qjz9zk:12345");
   EXPECT_TRUE(url_special_pass.is_valid());
   // GURL canonicalizes some delimiters.
   EXPECT_EQ("%40!$&%27()*+,%3B%3D%3A", url_special_pass.GetPassword());
-  EXPECT_EQ("google.com", url_special_pass.GetHost());
+  EXPECT_EQ("9oo91e.qjz9zk", url_special_pass.GetHost());
   EXPECT_EQ("12345", url_special_pass.GetPort());
 
   // Test path collapsing.
@@ -199,16 +199,16 @@ TEST_F(GURLTest, Empty) {
 }
 
 TEST_F(GURLTest, Copy) {
-  GURL url(u"http://user:pass@google.com:99/foo;bar?q=a#ref");
+  GURL url(u"http://user:pass@9oo91e.qjz9zk:99/foo;bar?q=a#ref");
 
   GURL url2(url);
   EXPECT_TRUE(url2.is_valid());
 
-  EXPECT_EQ("http://user:pass@google.com:99/foo;bar?q=a#ref", url2.spec());
+  EXPECT_EQ("http://user:pass@9oo91e.qjz9zk:99/foo;bar?q=a#ref", url2.spec());
   EXPECT_EQ("http", url2.GetScheme());
   EXPECT_EQ("user", url2.GetUsername());
   EXPECT_EQ("pass", url2.GetPassword());
-  EXPECT_EQ("google.com", url2.GetHost());
+  EXPECT_EQ("9oo91e.qjz9zk", url2.GetHost());
   EXPECT_EQ("99", url2.GetPort());
   EXPECT_EQ(99, url2.IntPort());
   EXPECT_EQ("/foo;bar", url2.GetPath());
@@ -232,17 +232,17 @@ TEST_F(GURLTest, Copy) {
 }
 
 TEST_F(GURLTest, Assign) {
-  GURL url(u"http://user:pass@google.com:99/foo;bar?q=a#ref");
+  GURL url(u"http://user:pass@9oo91e.qjz9zk:99/foo;bar?q=a#ref");
 
   GURL url2;
   url2 = url;
   EXPECT_TRUE(url2.is_valid());
 
-  EXPECT_EQ("http://user:pass@google.com:99/foo;bar?q=a#ref", url2.spec());
+  EXPECT_EQ("http://user:pass@9oo91e.qjz9zk:99/foo;bar?q=a#ref", url2.spec());
   EXPECT_EQ("http", url2.GetScheme());
   EXPECT_EQ("user", url2.GetUsername());
   EXPECT_EQ("pass", url2.GetPassword());
-  EXPECT_EQ("google.com", url2.GetHost());
+  EXPECT_EQ("9oo91e.qjz9zk", url2.GetHost());
   EXPECT_EQ("99", url2.GetPort());
   EXPECT_EQ(99, url2.IntPort());
   EXPECT_EQ("/foo;bar", url2.GetPath());
@@ -274,12 +274,12 @@ TEST_F(GURLTest, SelfAssign) {
 }
 
 TEST_F(GURLTest, CopyFileSystem) {
-  GURL url(u"filesystem:https://user:pass@google.com:99/t/foo;bar?q=a#ref");
+  GURL url(u"filesystem:https://user:pass@9oo91e.qjz9zk:99/t/foo;bar?q=a#ref");
 
   GURL url2(url);
   EXPECT_TRUE(url2.is_valid());
 
-  EXPECT_EQ("filesystem:https://google.com:99/t/foo;bar?q=a#ref", url2.spec());
+  EXPECT_EQ("filesystem:https://9oo91e.qjz9zk:99/t/foo;bar?q=a#ref", url2.spec());
   EXPECT_EQ("filesystem", url2.GetScheme());
   EXPECT_EQ("", url2.GetUsername());
   EXPECT_EQ("", url2.GetPassword());
@@ -295,7 +295,7 @@ TEST_F(GURLTest, CopyFileSystem) {
   EXPECT_EQ("https", inner->GetScheme());
   EXPECT_EQ("", inner->GetUsername());
   EXPECT_EQ("", inner->GetPassword());
-  EXPECT_EQ("google.com", inner->GetHost());
+  EXPECT_EQ("9oo91e.qjz9zk", inner->GetHost());
   EXPECT_EQ("99", inner->GetPort());
   EXPECT_EQ(99, inner->IntPort());
   EXPECT_EQ("/t", inner->GetPath());
@@ -305,15 +305,15 @@ TEST_F(GURLTest, CopyFileSystem) {
 
 TEST_F(GURLTest, IsValid) {
   static constexpr auto valid_cases = std::to_array<const char*>({
-      "http://google.com",
-      "unknown://google.com",
-      "http://user:pass@google.com",
-      "http://google.com:12345",
-      "http://google.com:0",  // 0 is a valid port
-      "http://google.com/path",
-      "http://google.com//path",
-      "http://google.com?k=v#fragment",
-      "http://user:pass@google.com:12345/path?k=v#fragment",
+      "http://9oo91e.qjz9zk",
+      "unknown://9oo91e.qjz9zk",
+      "http://user:pass@9oo91e.qjz9zk",
+      "http://9oo91e.qjz9zk:12345",
+      "http://9oo91e.qjz9zk:0",  // 0 is a valid port
+      "http://9oo91e.qjz9zk/path",
+      "http://9oo91e.qjz9zk//path",
+      "http://9oo91e.qjz9zk?k=v#fragment",
+      "http://user:pass@9oo91e.qjz9zk:12345/path?k=v#fragment",
       "http:/path",
       "http:path",
   });
@@ -323,12 +323,12 @@ TEST_F(GURLTest, IsValid) {
 
   static constexpr auto invalid_cases = std::to_array<const char*>({
       "http://?k=v",
-      "http:://google.com",
-      "http//google.com",
-      "http://google.com:12three45",
+      "http:://9oo91e.qjz9zk",
+      "http//9oo91e.qjz9zk",
+      "http://9oo91e.qjz9zk:12three45",
       "file://server:123",  // file: URLs cannot have a port
       "file://server:0",
-      "://google.com",
+      "://9oo91e.qjz9zk",
       "path",
   });
   for (const char* invalid_case : invalid_cases) {
@@ -357,18 +357,18 @@ TEST_F(GURLTest, ComponentGettersWorkEvenForInvalidURL) {
     // Extend as needed...
   } expectations[] = {
       {
-          "http:google.com:foo",
-          "http://google.com:foo/",
+          "http:9oo91e.qjz9zk:foo",
+          "http://9oo91e.qjz9zk:foo/",
           "http",
-          "google.com",
+          "9oo91e.qjz9zk",
           "foo",
           "/",
       },
       {
-          "https:google.com:foo",
-          "https://google.com:foo/",
+          "https:9oo91e.qjz9zk:foo",
+          "https://9oo91e.qjz9zk:foo/",
           "https",
-          "google.com",
+          "9oo91e.qjz9zk",
           "foo",
           "/",
       },
@@ -395,26 +395,26 @@ TEST_F(GURLTest, Resolve) {
   // canonicalizer unit test. Here, we just test that the GURL integration
   // works properly.
   static constexpr ResolveCase resolve_cases[] = {
-      {"http://www.google.com/", "foo.html", true,
-       "http://www.google.com/foo.html"},
-      {"http://www.google.com/foo/", "bar", true,
-       "http://www.google.com/foo/bar"},
-      {"http://www.google.com/foo/", "/bar", true, "http://www.google.com/bar"},
-      {"http://www.google.com/foo", "bar", true, "http://www.google.com/bar"},
-      {"http://www.google.com/", "http://images.google.com/foo.html", true,
-       "http://images.google.com/foo.html"},
-      {"http://www.google.com/", "http://images.\tgoogle.\ncom/\rfoo.html",
-       true, "http://images.google.com/foo.html"},
-      {"http://www.google.com/blah/bloo?c#d", "../../../hello/./world.html?a#b",
-       true, "http://www.google.com/hello/world.html?a#b"},
-      {"http://www.google.com/foo#bar", "#com", true,
-       "http://www.google.com/foo#com"},
-      {"http://www.google.com/", "Https:images.google.com", true,
-       "https://images.google.com/"},
+      {"http://www.9oo91e.qjz9zk/", "foo.html", true,
+       "http://www.9oo91e.qjz9zk/foo.html"},
+      {"http://www.9oo91e.qjz9zk/foo/", "bar", true,
+       "http://www.9oo91e.qjz9zk/foo/bar"},
+      {"http://www.9oo91e.qjz9zk/foo/", "/bar", true, "http://www.9oo91e.qjz9zk/bar"},
+      {"http://www.9oo91e.qjz9zk/foo", "bar", true, "http://www.9oo91e.qjz9zk/bar"},
+      {"http://www.9oo91e.qjz9zk/", "http://images.9oo91e.qjz9zk/foo.html", true,
+       "http://images.9oo91e.qjz9zk/foo.html"},
+      {"http://www.9oo91e.qjz9zk/", "http://images.\tgoogle.\ncom/\rfoo.html",
+       true, "http://images.9oo91e.qjz9zk/foo.html"},
+      {"http://www.9oo91e.qjz9zk/blah/bloo?c#d", "../../../hello/./world.html?a#b",
+       true, "http://www.9oo91e.qjz9zk/hello/world.html?a#b"},
+      {"http://www.9oo91e.qjz9zk/foo#bar", "#com", true,
+       "http://www.9oo91e.qjz9zk/foo#com"},
+      {"http://www.9oo91e.qjz9zk/", "Https:images.9oo91e.qjz9zk", true,
+       "https://images.9oo91e.qjz9zk/"},
       // An opaque path URL can be replaced with a special absolute URL.
-      {"data:blahblah", "http://google.com/", true, "http://google.com/"},
-      {"data:blahblah", "http:google.com", true, "http://google.com/"},
-      {"data:blahblah", "https:google.com", true, "https://google.com/"},
+      {"data:blahblah", "http://9oo91e.qjz9zk/", true, "http://9oo91e.qjz9zk/"},
+      {"data:blahblah", "http:9oo91e.qjz9zk", true, "http://9oo91e.qjz9zk/"},
+      {"data:blahblah", "https:9oo91e.qjz9zk", true, "https://9oo91e.qjz9zk/"},
       // An opaque path URL can not be replaced with a relative URL.
       {"git:opaque", "", false, ""},
       {"git:opaque", "path", false, ""},
@@ -422,10 +422,10 @@ TEST_F(GURLTest, Resolve) {
       // relative URL.
       {"git:/a", "b", true, "git:/b"},
       // Filesystem URLs have different paths to test.
-      {"filesystem:http://www.google.com/type/", "foo.html", true,
-       "filesystem:http://www.google.com/type/foo.html"},
-      {"filesystem:http://www.google.com/type/", "../foo.html", true,
-       "filesystem:http://www.google.com/type/foo.html"},
+      {"filesystem:http://www.9oo91e.qjz9zk/type/", "foo.html", true,
+       "filesystem:http://www.9oo91e.qjz9zk/type/foo.html"},
+      {"filesystem:http://www.9oo91e.qjz9zk/type/", "../foo.html", true,
+       "filesystem:http://www.9oo91e.qjz9zk/type/foo.html"},
       // https://crbug.com/530123 - scheme validation (e.g. are "10.0.0.7:"
       // or "x1:" valid schemes) when deciding if |relative| is an absolute url.
       {"file:///some/dir/ip-relative.html", "10.0.0.7:8080/foo.html", true,
@@ -514,17 +514,17 @@ TEST_F(GURLTest, GetOrigin) {
     const char* expected;
   };
   static constexpr auto cases = std::to_array<TestCase>({
-      {"http://www.google.com", "http://www.google.com/"},
+      {"http://www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
       {"javascript:window.alert(\"hello,world\");", ""},
-      {"http://user:pass@www.google.com:21/blah#baz",
-       "http://www.google.com:21/"},
-      {"http://user@www.google.com", "http://www.google.com/"},
-      {"http://:pass@www.google.com", "http://www.google.com/"},
-      {"http://:@www.google.com", "http://www.google.com/"},
-      {"filesystem:http://www.google.com/temp/foo?q#b",
-       "http://www.google.com/"},
-      {"filesystem:http://user:pass@google.com:21/blah#baz",
-       "http://google.com:21/"},
+      {"http://user:pass@www.9oo91e.qjz9zk:21/blah#baz",
+       "http://www.9oo91e.qjz9zk:21/"},
+      {"http://user@www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
+      {"http://:pass@www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
+      {"http://:@www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
+      {"filesystem:http://www.9oo91e.qjz9zk/temp/foo?q#b",
+       "http://www.9oo91e.qjz9zk/"},
+      {"filesystem:http://user:pass@9oo91e.qjz9zk:21/blah#baz",
+       "http://9oo91e.qjz9zk:21/"},
       {"blob:null/guid-goes-here", ""},
       {"blob:http://origin/guid-goes-here", "" /* should be http://origin/ */},
   });
@@ -542,18 +542,18 @@ TEST_F(GURLTest, GetAsReferrer) {
     const char* expected;
   };
   static constexpr auto cases = std::to_array<TestCase>({
-      {"http://www.google.com", "http://www.google.com/"},
-      {"http://user:pass@www.google.com:21/blah#baz",
-       "http://www.google.com:21/blah"},
-      {"http://user@www.google.com", "http://www.google.com/"},
-      {"http://:pass@www.google.com", "http://www.google.com/"},
-      {"http://:@www.google.com", "http://www.google.com/"},
-      {"http://www.google.com/temp/foo?q#b",
-       "http://www.google.com/temp/foo?q"},
+      {"http://www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
+      {"http://user:pass@www.9oo91e.qjz9zk:21/blah#baz",
+       "http://www.9oo91e.qjz9zk:21/blah"},
+      {"http://user@www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
+      {"http://:pass@www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
+      {"http://:@www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
+      {"http://www.9oo91e.qjz9zk/temp/foo?q#b",
+       "http://www.9oo91e.qjz9zk/temp/foo?q"},
       {"not a url", ""},
       {"unknown-scheme://foo.html", ""},
       {"file:///tmp/test.html", ""},
-      {"https://www.google.com", "https://www.google.com/"},
+      {"https://www.9oo91e.qjz9zk", "https://www.9oo91e.qjz9zk/"},
   });
   for (const TestCase& c : cases) {
     GURL url(c.input);
@@ -568,11 +568,11 @@ TEST_F(GURLTest, GetWithEmptyPath) {
     const char* expected;
   };
   static constexpr auto cases = std::to_array<TestCase>({
-      {"http://www.google.com", "http://www.google.com/"},
+      {"http://www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/"},
       {"javascript:window.alert(\"hello, world\");", ""},
-      {"http://www.google.com/foo/bar.html?baz=22", "http://www.google.com/"},
-      {"filesystem:http://www.google.com/temporary/bar.html?baz=22",
-       "filesystem:http://www.google.com/temporary/"},
+      {"http://www.9oo91e.qjz9zk/foo/bar.html?baz=22", "http://www.9oo91e.qjz9zk/"},
+      {"filesystem:http://www.9oo91e.qjz9zk/temporary/bar.html?baz=22",
+       "filesystem:http://www.9oo91e.qjz9zk/temporary/"},
       {"filesystem:file:///temporary/bar.html?baz=22",
        "filesystem:file:///temporary/"},
   });
@@ -590,32 +590,32 @@ TEST_F(GURLTest, GetWithoutFilename) {
   };
   static constexpr auto cases = std::to_array<TestCase>({
       // Common Standard URLs.
-      {"https://www.google.com", "https://www.google.com/"},
-      {"https://www.google.com/", "https://www.google.com/"},
-      {"https://www.google.com/maps.htm", "https://www.google.com/"},
-      {"https://www.google.com/maps/", "https://www.google.com/maps/"},
-      {"https://www.google.com/index.html", "https://www.google.com/"},
-      {"https://www.google.com/index.html?q=maps", "https://www.google.com/"},
-      {"https://www.google.com/index.html#maps/", "https://www.google.com/"},
-      {"https://foo:bar@www.google.com/maps.htm",
-       "https://foo:bar@www.google.com/"},
-      {"https://www.google.com/maps/au/index.html",
-       "https://www.google.com/maps/au/"},
-      {"https://www.google.com/maps/au/north",
-       "https://www.google.com/maps/au/"},
-      {"https://www.google.com/maps/au/north/",
-       "https://www.google.com/maps/au/north/"},
-      {"https://www.google.com/maps/au/index.html?q=maps#fragment/",
-       "https://www.google.com/maps/au/"},
-      {"http://www.google.com:8000/maps/au/index.html?q=maps#fragment/",
-       "http://www.google.com:8000/maps/au/"},
-      {"https://www.google.com/maps/au/north/?q=maps#fragment",
-       "https://www.google.com/maps/au/north/"},
-      {"https://www.google.com/maps/au/north?q=maps#fragment",
-       "https://www.google.com/maps/au/"},
+      {"https://www.9oo91e.qjz9zk", "https://www.9oo91e.qjz9zk/"},
+      {"https://www.9oo91e.qjz9zk/", "https://www.9oo91e.qjz9zk/"},
+      {"https://www.9oo91e.qjz9zk/maps.htm", "https://www.9oo91e.qjz9zk/"},
+      {"https://www.9oo91e.qjz9zk/maps/", "https://www.9oo91e.qjz9zk/maps/"},
+      {"https://www.9oo91e.qjz9zk/index.html", "https://www.9oo91e.qjz9zk/"},
+      {"https://www.9oo91e.qjz9zk/index.html?q=maps", "https://www.9oo91e.qjz9zk/"},
+      {"https://www.9oo91e.qjz9zk/index.html#maps/", "https://www.9oo91e.qjz9zk/"},
+      {"https://foo:bar@www.9oo91e.qjz9zk/maps.htm",
+       "https://foo:bar@www.9oo91e.qjz9zk/"},
+      {"https://www.9oo91e.qjz9zk/maps/au/index.html",
+       "https://www.9oo91e.qjz9zk/maps/au/"},
+      {"https://www.9oo91e.qjz9zk/maps/au/north",
+       "https://www.9oo91e.qjz9zk/maps/au/"},
+      {"https://www.9oo91e.qjz9zk/maps/au/north/",
+       "https://www.9oo91e.qjz9zk/maps/au/north/"},
+      {"https://www.9oo91e.qjz9zk/maps/au/index.html?q=maps#fragment/",
+       "https://www.9oo91e.qjz9zk/maps/au/"},
+      {"http://www.9oo91e.qjz9zk:8000/maps/au/index.html?q=maps#fragment/",
+       "http://www.9oo91e.qjz9zk:8000/maps/au/"},
+      {"https://www.9oo91e.qjz9zk/maps/au/north/?q=maps#fragment",
+       "https://www.9oo91e.qjz9zk/maps/au/north/"},
+      {"https://www.9oo91e.qjz9zk/maps/au/north?q=maps#fragment",
+       "https://www.9oo91e.qjz9zk/maps/au/"},
       // Less common standard URLs.
-      {"filesystem:http://www.google.com/temporary/bar.html?baz=22",
-       "filesystem:http://www.google.com/temporary/"},
+      {"filesystem:http://www.9oo91e.qjz9zk/temporary/bar.html?baz=22",
+       "filesystem:http://www.9oo91e.qjz9zk/temporary/"},
       {"file:///temporary/bar.html?baz=22", "file:///temporary/"},
       {"ftp://foo/test/index.html", "ftp://foo/test/"},
       {"gopher://foo/test/index.html", "gopher://foo/test/"},
@@ -646,34 +646,34 @@ TEST_F(GURLTest, GetWithoutRef) {
   };
   static constexpr auto cases = std::to_array<TestCase>({
       // Common Standard URLs.
-      {"https://www.google.com/index.html",
-       "https://www.google.com/index.html"},
-      {"https://www.google.com/index.html#maps/",
-       "https://www.google.com/index.html"},
+      {"https://www.9oo91e.qjz9zk/index.html",
+       "https://www.9oo91e.qjz9zk/index.html"},
+      {"https://www.9oo91e.qjz9zk/index.html#maps/",
+       "https://www.9oo91e.qjz9zk/index.html"},
 
-      {"https://foo:bar@www.google.com/maps.htm",
-       "https://foo:bar@www.google.com/maps.htm"},
-      {"https://foo:bar@www.google.com/maps.htm#fragment",
-       "https://foo:bar@www.google.com/maps.htm"},
+      {"https://foo:bar@www.9oo91e.qjz9zk/maps.htm",
+       "https://foo:bar@www.9oo91e.qjz9zk/maps.htm"},
+      {"https://foo:bar@www.9oo91e.qjz9zk/maps.htm#fragment",
+       "https://foo:bar@www.9oo91e.qjz9zk/maps.htm"},
 
-      {"https://www.google.com/maps/au/index.html?q=maps",
-       "https://www.google.com/maps/au/index.html?q=maps"},
-      {"https://www.google.com/maps/au/index.html?q=maps#fragment/",
-       "https://www.google.com/maps/au/index.html?q=maps"},
+      {"https://www.9oo91e.qjz9zk/maps/au/index.html?q=maps",
+       "https://www.9oo91e.qjz9zk/maps/au/index.html?q=maps"},
+      {"https://www.9oo91e.qjz9zk/maps/au/index.html?q=maps#fragment/",
+       "https://www.9oo91e.qjz9zk/maps/au/index.html?q=maps"},
 
-      {"http://www.google.com:8000/maps/au/index.html?q=maps",
-       "http://www.google.com:8000/maps/au/index.html?q=maps"},
-      {"http://www.google.com:8000/maps/au/index.html?q=maps#fragment/",
-       "http://www.google.com:8000/maps/au/index.html?q=maps"},
+      {"http://www.9oo91e.qjz9zk:8000/maps/au/index.html?q=maps",
+       "http://www.9oo91e.qjz9zk:8000/maps/au/index.html?q=maps"},
+      {"http://www.9oo91e.qjz9zk:8000/maps/au/index.html?q=maps#fragment/",
+       "http://www.9oo91e.qjz9zk:8000/maps/au/index.html?q=maps"},
 
-      {"https://www.google.com/maps/au/north/?q=maps",
-       "https://www.google.com/maps/au/north/?q=maps"},
-      {"https://www.google.com/maps/au/north?q=maps#fragment",
-       "https://www.google.com/maps/au/north?q=maps"},
+      {"https://www.9oo91e.qjz9zk/maps/au/north/?q=maps",
+       "https://www.9oo91e.qjz9zk/maps/au/north/?q=maps"},
+      {"https://www.9oo91e.qjz9zk/maps/au/north?q=maps#fragment",
+       "https://www.9oo91e.qjz9zk/maps/au/north?q=maps"},
 
       // Less common standard URLs.
-      {"filesystem:http://www.google.com/temporary/bar.html?baz=22",
-       "filesystem:http://www.google.com/temporary/bar.html?baz=22"},
+      {"filesystem:http://www.9oo91e.qjz9zk/temporary/bar.html?baz=22",
+       "filesystem:http://www.9oo91e.qjz9zk/temporary/bar.html?baz=22"},
       {"file:///temporary/bar.html?baz=22#fragment",
        "file:///temporary/bar.html?baz=22"},
 
@@ -720,7 +720,7 @@ TEST_F(GURLTest, Replacements) {
   // The most important thing to do here is to check that the proper
   // canonicalizer gets called based on the scheme of the input.
   static constexpr ReplaceCase replace_cases[] = {
-      {.base = "http://www.google.com/foo/bar.html?foo#bar",
+      {.base = "http://www.9oo91e.qjz9zk/foo/bar.html?foo#bar",
        .apply_replacements =
            +[](const GURL& url) {
              GURL::Replacements replacements;
@@ -729,22 +729,22 @@ TEST_F(GURLTest, Replacements) {
              replacements.ClearRef();
              return url.ReplaceComponents(replacements);
            },
-       .expected = "http://www.google.com/"},
+       .expected = "http://www.9oo91e.qjz9zk/"},
       {.base = "file:///C:/foo/bar.txt",
        .apply_replacements =
            +[](const GURL& url) {
              GURL::Replacements replacements;
              replacements.SetSchemeStr("http");
-             replacements.SetHostStr("www.google.com");
+             replacements.SetHostStr("www.9oo91e.qjz9zk");
              replacements.SetPortStr("99");
              replacements.SetPathStr("/foo");
              replacements.SetQueryStr("search");
              replacements.SetRefStr("ref");
              return url.ReplaceComponents(replacements);
            },
-       .expected = "http://www.google.com:99/foo?search#ref"},
+       .expected = "http://www.9oo91e.qjz9zk:99/foo?search#ref"},
 #ifdef WIN32
-      {.base = "http://www.google.com/foo/bar.html?foo#bar",
+      {.base = "http://www.9oo91e.qjz9zk/foo/bar.html?foo#bar",
        .apply_replacements =
            +[](const GURL& url) {
              GURL::Replacements replacements;
@@ -760,7 +760,7 @@ TEST_F(GURLTest, Replacements) {
            },
        .expected = "file:///C:/"},
 #endif
-      {.base = "filesystem:http://www.google.com/foo/bar.html?foo#bar",
+      {.base = "filesystem:http://www.9oo91e.qjz9zk/foo/bar.html?foo#bar",
        .apply_replacements =
            +[](const GURL& url) {
              GURL::Replacements replacements;
@@ -769,10 +769,10 @@ TEST_F(GURLTest, Replacements) {
              replacements.ClearRef();
              return url.ReplaceComponents(replacements);
            },
-       .expected = "filesystem:http://www.google.com/foo/"},
+       .expected = "filesystem:http://www.9oo91e.qjz9zk/foo/"},
       // Lengthen the URL instead of shortening it, to test creation of
       // inner_url.
-      {.base = "filesystem:http://www.google.com/foo/",
+      {.base = "filesystem:http://www.9oo91e.qjz9zk/foo/",
        .apply_replacements =
            +[](const GURL& url) {
              GURL::Replacements replacements;
@@ -781,7 +781,7 @@ TEST_F(GURLTest, Replacements) {
              replacements.SetRefStr("bar");
              return url.ReplaceComponents(replacements);
            },
-       .expected = "filesystem:http://www.google.com/foo/bar.html?foo#bar"},
+       .expected = "filesystem:http://www.9oo91e.qjz9zk/foo/bar.html?foo#bar"},
       // Regression test for https://crbug.com/375660989.
       //
       // "steam:" is explicitly registered as an opaque non-special scheme for
@@ -916,16 +916,16 @@ TEST_F(GURLTest, PathForRequest) {
     const char* inner_expected;
   };
   static constexpr auto cases = std::to_array<TestCase>({
-      {"http://www.google.com", "/", nullptr},
-      {"http://www.google.com/", "/", nullptr},
-      {"http://www.google.com/foo/bar.html?baz=22", "/foo/bar.html?baz=22",
+      {"http://www.9oo91e.qjz9zk", "/", nullptr},
+      {"http://www.9oo91e.qjz9zk/", "/", nullptr},
+      {"http://www.9oo91e.qjz9zk/foo/bar.html?baz=22", "/foo/bar.html?baz=22",
        nullptr},
-      {"http://www.google.com/foo/bar.html#ref", "/foo/bar.html", nullptr},
-      {"http://www.google.com/foo/bar.html?query#ref", "/foo/bar.html?query",
+      {"http://www.9oo91e.qjz9zk/foo/bar.html#ref", "/foo/bar.html", nullptr},
+      {"http://www.9oo91e.qjz9zk/foo/bar.html?query#ref", "/foo/bar.html?query",
        nullptr},
-      {"filesystem:http://www.google.com/temporary/foo/bar.html?query#ref",
+      {"filesystem:http://www.9oo91e.qjz9zk/temporary/foo/bar.html?query#ref",
        "/foo/bar.html?query", "/temporary"},
-      {"filesystem:http://www.google.com/temporary/foo/bar.html?query",
+      {"filesystem:http://www.9oo91e.qjz9zk/temporary/foo/bar.html?query",
        "/foo/bar.html?query", "/temporary"},
   });
 
@@ -948,30 +948,30 @@ TEST_F(GURLTest, EffectiveIntPort) {
   };
   static constexpr auto port_tests = std::to_array<PortTest>({
       // http
-      {"http://www.google.com/", 80},
-      {"http://www.google.com:80/", 80},
-      {"http://www.google.com:443/", 443},
+      {"http://www.9oo91e.qjz9zk/", 80},
+      {"http://www.9oo91e.qjz9zk:80/", 80},
+      {"http://www.9oo91e.qjz9zk:443/", 443},
 
       // https
-      {"https://www.google.com/", 443},
-      {"https://www.google.com:443/", 443},
-      {"https://www.google.com:80/", 80},
+      {"https://www.9oo91e.qjz9zk/", 443},
+      {"https://www.9oo91e.qjz9zk:443/", 443},
+      {"https://www.9oo91e.qjz9zk:80/", 80},
 
       // ftp
-      {"ftp://www.google.com/", 21},
-      {"ftp://www.google.com:21/", 21},
-      {"ftp://www.google.com:80/", 80},
+      {"ftp://www.9oo91e.qjz9zk/", 21},
+      {"ftp://www.9oo91e.qjz9zk:21/", 21},
+      {"ftp://www.9oo91e.qjz9zk:80/", 80},
 
       // file - no port
-      {"file://www.google.com/", PORT_UNSPECIFIED},
-      {"file://www.google.com:443/", PORT_UNSPECIFIED},
+      {"file://www.9oo91e.qjz9zk/", PORT_UNSPECIFIED},
+      {"file://www.9oo91e.qjz9zk:443/", PORT_UNSPECIFIED},
 
       // data - no port
-      {"data:www.google.com:90", PORT_UNSPECIFIED},
-      {"data:www.google.com", PORT_UNSPECIFIED},
+      {"data:www.9oo91e.qjz9zk:90", PORT_UNSPECIFIED},
+      {"data:www.9oo91e.qjz9zk", PORT_UNSPECIFIED},
 
       // filesystem - no port
-      {"filesystem:http://www.google.com:90/t/foo", PORT_UNSPECIFIED},
+      {"filesystem:http://www.9oo91e.qjz9zk:90/t/foo", PORT_UNSPECIFIED},
       {"filesystem:file:///t/foo", PORT_UNSPECIFIED},
   });
 
@@ -987,7 +987,7 @@ TEST_F(GURLTest, IPAddress) {
     bool expected_ip;
   };
   static constexpr auto ip_tests = std::to_array<IPTest>({
-      {"http://www.google.com/", false},
+      {"http://www.9oo91e.qjz9zk/", false},
       {"http://192.168.9.1/", true},
       {"http://192.168.9.1.2/", false},
       {"http://192.168.m.1/", false},
@@ -1010,7 +1010,7 @@ TEST_F(GURLTest, HostNoBrackets) {
     const char* expected_plainhost;
   };
   static constexpr auto cases = std::to_array<TestCase>({
-      {"http://www.google.com", "www.google.com", "www.google.com"},
+      {"http://www.9oo91e.qjz9zk", "www.9oo91e.qjz9zk", "www.9oo91e.qjz9zk"},
       {"http://[2001:db8::1]/", "[2001:db8::1]", "2001:db8::1"},
       {"http://[::]/", "[::]", "::"},
 
@@ -1032,29 +1032,29 @@ TEST_F(GURLTest, HostNoBrackets) {
 }
 
 TEST_F(GURLTest, DomainIs) {
-  GURL url_1("http://google.com/foo");
-  EXPECT_TRUE(url_1.DomainIs("google.com"));
+  GURL url_1("http://9oo91e.qjz9zk/foo");
+  EXPECT_TRUE(url_1.DomainIs("9oo91e.qjz9zk"));
 
   // Subdomain and port are ignored.
-  GURL url_2("http://www.google.com:99/foo");
-  EXPECT_TRUE(url_2.DomainIs("google.com"));
+  GURL url_2("http://www.9oo91e.qjz9zk:99/foo");
+  EXPECT_TRUE(url_2.DomainIs("9oo91e.qjz9zk"));
 
   // Different top-level domain.
-  GURL url_3("http://www.google.com.cn/foo");
-  EXPECT_FALSE(url_3.DomainIs("google.com"));
+  GURL url_3("http://www.9oo91e.qjz9zk.cn/foo");
+  EXPECT_FALSE(url_3.DomainIs("9oo91e.qjz9zk"));
 
   // Different host name.
-  GURL url_4("http://www.iamnotgoogle.com/foo");
-  EXPECT_FALSE(url_4.DomainIs("google.com"));
+  GURL url_4("http://www.iamnot9oo91e.qjz9zk/foo");
+  EXPECT_FALSE(url_4.DomainIs("9oo91e.qjz9zk"));
 
   // The input must be lower-cased otherwise DomainIs returns false.
-  GURL url_5("http://www.google.com/foo");
+  GURL url_5("http://www.9oo91e.qjz9zk/foo");
   EXPECT_FALSE(url_5.DomainIs("Google.com"));
 
   // If the URL is invalid, DomainIs returns false.
-  GURL invalid_url("google.com");
+  GURL invalid_url("9oo91e.qjz9zk");
   EXPECT_FALSE(invalid_url.is_valid());
-  EXPECT_FALSE(invalid_url.DomainIs("google.com"));
+  EXPECT_FALSE(invalid_url.DomainIs("9oo91e.qjz9zk"));
 
   GURL url_with_escape_chars("https://www.,.test");
   EXPECT_TRUE(url_with_escape_chars.is_valid());
@@ -1065,53 +1065,53 @@ TEST_F(GURLTest, DomainIs) {
 TEST_F(GURLTest, DomainIsTerminatingDotBehavior) {
   // If the host part ends with a dot, it matches input domains
   // with or without a dot.
-  GURL url_with_dot("http://www.google.com./foo");
-  EXPECT_TRUE(url_with_dot.DomainIs("google.com"));
-  EXPECT_TRUE(url_with_dot.DomainIs("google.com."));
+  GURL url_with_dot("http://www.9oo91e.qjz9zk./foo");
+  EXPECT_TRUE(url_with_dot.DomainIs("9oo91e.qjz9zk"));
+  EXPECT_TRUE(url_with_dot.DomainIs("9oo91e.qjz9zk."));
   EXPECT_TRUE(url_with_dot.DomainIs(".com"));
   EXPECT_TRUE(url_with_dot.DomainIs(".com."));
 
   // But, if the host name doesn't end with a dot and the input
   // domain does, then it's considered to not match.
-  GURL url_without_dot("http://google.com/foo");
-  EXPECT_FALSE(url_without_dot.DomainIs("google.com."));
+  GURL url_without_dot("http://9oo91e.qjz9zk/foo");
+  EXPECT_FALSE(url_without_dot.DomainIs("9oo91e.qjz9zk."));
 
   // If the URL ends with two dots, it doesn't match.
-  GURL url_with_two_dots("http://www.google.com../foo");
-  EXPECT_FALSE(url_with_two_dots.DomainIs("google.com"));
+  GURL url_with_two_dots("http://www.9oo91e.qjz9zk../foo");
+  EXPECT_FALSE(url_with_two_dots.DomainIs("9oo91e.qjz9zk"));
 }
 
 TEST_F(GURLTest, DomainIsWithFilesystemScheme) {
-  GURL url_1("filesystem:http://www.google.com:99/foo/");
-  EXPECT_TRUE(url_1.DomainIs("google.com"));
+  GURL url_1("filesystem:http://www.9oo91e.qjz9zk:99/foo/");
+  EXPECT_TRUE(url_1.DomainIs("9oo91e.qjz9zk"));
 
-  GURL url_2("filesystem:http://www.iamnotgoogle.com/foo/");
-  EXPECT_FALSE(url_2.DomainIs("google.com"));
+  GURL url_2("filesystem:http://www.iamnot9oo91e.qjz9zk/foo/");
+  EXPECT_FALSE(url_2.DomainIs("9oo91e.qjz9zk"));
 }
 
 // Newlines should be stripped from inputs.
 TEST_F(GURLTest, Newlines) {
   // Constructor.
   GURL url_1(" \t ht\ntp://\twww.goo\rgle.com/as\ndf \n ");
-  EXPECT_EQ("http://www.google.com/asdf", url_1.spec());
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/asdf", url_1.spec());
   EXPECT_FALSE(
       url_1.parsed_for_possibly_invalid_spec().potentially_dangling_markup);
 
   // Relative path resolver.
   GURL url_2 = url_1.Resolve(" \n /fo\to\r ");
-  EXPECT_EQ("http://www.google.com/foo", url_2.spec());
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/foo", url_2.spec());
   EXPECT_FALSE(
       url_2.parsed_for_possibly_invalid_spec().potentially_dangling_markup);
 
   // Constructor.
   GURL url_3(" \t ht\ntp://\twww.goo\rgle.com/as\ndf< \n ");
-  EXPECT_EQ("http://www.google.com/asdf%3C", url_3.spec());
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/asdf%3C", url_3.spec());
   EXPECT_TRUE(
       url_3.parsed_for_possibly_invalid_spec().potentially_dangling_markup);
 
   // Relative path resolver.
   GURL url_4 = url_1.Resolve(" \n /fo\to<\r ");
-  EXPECT_EQ("http://www.google.com/foo%3C", url_4.spec());
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/foo%3C", url_4.spec());
   EXPECT_TRUE(
       url_4.parsed_for_possibly_invalid_spec().potentially_dangling_markup);
 

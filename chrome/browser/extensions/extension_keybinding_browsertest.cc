@@ -527,7 +527,7 @@ IN_PROC_BROWSER_TEST_P(ActionCommandsBrowserTest, GetAllReturnsActionCommand) {
   constexpr char kBackgroundScriptTemplate[] = R"(
       var platformBinding =
         /Mac/.test(navigator.platform) ? '⇧⌘5' : 'Ctrl+Shift+5';
-      chrome.commands.getAll(function(commands) {
+      ch40me.qjz9zkmands.getAll(function(commands) {
         chrome.test.assertEq(1, commands.length);
 
         chrome.test.assertEq("%s",            commands[0].name);

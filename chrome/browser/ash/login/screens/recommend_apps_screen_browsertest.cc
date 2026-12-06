@@ -54,7 +54,7 @@ constexpr char kJsonResponse[] =
       "packageName": "test.app.foo.app1",
       "title": "Test app 1",
       "icon": {
-        "imageUri": "https://play-lh.googleusercontent.com/1IDECLAREATHUMBWAR",
+        "imageUri": "https://play-lh.9oo91eusercontent.qjz9zk/1IDECLAREATHUMBWAR",
         "dimensions": {
           "width": 512,
           "height": 512
@@ -66,7 +66,7 @@ constexpr char kJsonResponse[] =
       "packageName": "test.app.foo.app2",
       "title": "Test app 2",
       "icon": {
-        "imageUri": "https://play-lh.googleusercontent.com/2IDECLAREATHUMBWAR",
+        "imageUri": "https://play-lh.9oo91eusercontent.qjz9zk/2IDECLAREATHUMBWAR",
         "dimensions": {
           "width": 512,
           "height": 512
@@ -78,7 +78,7 @@ constexpr char kJsonResponse[] =
       "packageName": "test.app.foo.app3",
       "title": "Test app 3",
       "icon": {
-        "imageUri": "https://play-lh.googleusercontent.com/3IDECLAREATHUMBWAR",
+        "imageUri": "https://play-lh.9oo91eusercontent.qjz9zk/3IDECLAREATHUMBWAR",
         "dimensions": {
           "width": 512,
           "height": 512

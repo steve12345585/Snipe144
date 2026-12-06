@@ -55,14 +55,14 @@ TEST_F(ActivityLogApiUnitTest, ConvertDomAction) {
                                kApiCall,
                                12345));
   action->set_args(std::move(args));
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_page_title("Title");
   action->mutable_other().Set(activity_log_constants::kActionDomVerb,
                               DomActionType::INSERTED);
   action->mutable_other().Set(activity_log_constants::kActionPrerender, false);
   ExtensionActivity result = action->ConvertToExtensionActivity();
   ASSERT_EQ(kExtensionId, *result.extension_id);
-  ASSERT_EQ("http://www.google.com/", *result.page_url);
+  ASSERT_EQ("http://www.9oo91e.qjz9zk/", *result.page_url);
   ASSERT_EQ("Title", *result.page_title);
   ASSERT_EQ(kApiCall, *result.api_call);
   ASSERT_EQ(kArgs, *result.args);

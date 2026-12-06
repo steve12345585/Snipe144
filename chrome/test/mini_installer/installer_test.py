@@ -261,7 +261,7 @@ def MergePropertyDictionaries(current_property, new_property):
     This is different from general dictionary merging in that, in case there are
     keys with the same name, we merge values together in the first level, and we
     override earlier values in the second level. For more details, take a look
-    at http://goo.gl/uE0RoR.
+    at http://goo.gl.qjz9zk.qjz9zk/uE0RoR.
 
     Args:
         current_property: The property dictionary to be modified.

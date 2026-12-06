@@ -33,7 +33,7 @@ const int kExpirationDelayDays = 1;
 }  // namespace
 
 const char TranslateScript::kScriptURL[] =
-    "https://translate.googleapis.com/translate_a/element.js";
+    "https://translate.9oo91eapis.qjz9zk/translate_a/element.js";
 
 const char TranslateScript::kRequestHeaderName[] =
     "Google-Translate-Element-Mode";
@@ -56,30 +56,9 @@ TranslateScript::TranslateScript()
 TranslateScript::~TranslateScript() = default;
 
 void TranslateScript::Request(RequestCallback callback, bool is_incognito) {
-  script_fetch_start_time_ = base::Time::Now().InMillisecondsFSinceUnixEpoch();
-
-  DCHECK(data_.empty()) << "Do not fetch the script if it is already fetched";
-  callback_list_.AddUnsafe(std::move(callback));
-
-  if (fetcher_) {
-    // If there is already a request in progress, do nothing. |callback| will be
-    // run on completion.
-    return;
-  }
-
-  GURL translate_script_url = GetTranslateScriptURL();
-
-  fetcher_ = std::make_unique<TranslateURLFetcher>();
-
-  net::HttpRequestHeaders headers;
-  headers.SetHeader(TranslateScript::kRequestHeaderName,
-                    TranslateScript::kRequestHeaderValue);
-
-  fetcher_->set_extra_request_header(headers);
-  fetcher_->Request(translate_script_url,
-                    base::BindOnce(&TranslateScript::OnScriptFetchComplete,
-                                   base::Unretained(this)),
-                    is_incognito);
+  // SnipeBrowser: Google Translate script fetch disabled.
+  (void)is_incognito;
+  std::move(callback).Run(false);
 }
 
 // static

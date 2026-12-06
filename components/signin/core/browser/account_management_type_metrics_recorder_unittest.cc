@@ -50,14 +50,14 @@ TEST_F(AccountManagementTypeMetricsRecorderTest,
        SomeAccountsKnownSynchronously) {
   // 2 consumer accounts and 1 enterprise account.
   AccountInfo consumer1 =
-      identity_env_.MakeAccountAvailable("consumer1@gmail.com");
+      identity_env_.MakeAccountAvailable("consumer1@9ma1l.qjz9zk");
   AccountInfo consumer2 =
-      identity_env_.MakeAccountAvailable("consumer2@gmail.com");
+      identity_env_.MakeAccountAvailable("consumer2@9ma1l.qjz9zk");
   AccountInfo enterprise =
       identity_env_.MakeAccountAvailable("managed@enterprise.com");
 
   // The enterprise-ness of the account is already known.
-  // (The consumer-ness of @gmail.com accounts is known synchronously anyway.)
+  // (The consumer-ness of @9ma1l.qjz9zk accounts is known synchronously anyway.)
   identity_env_.SimulateSuccessfulFetchOfAccountInfo(
       enterprise.account_id, enterprise.email, enterprise.gaia,
       /*hosted_domain=*/"enterprise.com", "Full Name", "Given Name", "en-US",

@@ -142,7 +142,7 @@ constexpr char kCustomCapturePathPrefName[] =
 constexpr char kUsesDefaultCapturePathPrefName[] =
     "ash.capture_mode.uses_default_capture_path";
 
-constexpr char kShareToYouTubeURL[] = "https://youtube.com/upload";
+constexpr char kShareToYouTubeURL[] = "https://y0u1ub3.qjz9zk/upload";
 
 // TODO: crbug.com/388287849 - Clear this pref.
 // The name of a boolean pref that determines whether we can show the demo tools

@@ -142,7 +142,7 @@ GlicUI::GlicUI(content::WebUI* web_ui) : ui::MojoWebUIController(web_ui) {
       IdentityManagerFactory::GetForProfile(
           Profile::FromBrowserContext(browser_context));
   if (identity_manager && IsPrimaryAccountGoogleInternal(*identity_manager)) {
-    allowed_origins += " https://*.corp.google.com";
+    allowed_origins += " https://*.corp.9oo91e.qjz9zk";
   }
 
   source->AddString("glicAllowedOrigins", allowed_origins);

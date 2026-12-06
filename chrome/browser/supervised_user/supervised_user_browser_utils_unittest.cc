@@ -20,7 +20,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace {
-constexpr char kChildEmail[] = "name@gmail.com";
+constexpr char kChildEmail[] = "name@9ma1l.qjz9zk";
 constexpr char kChildGivenName[] = "Name";
 }  // namespace
 

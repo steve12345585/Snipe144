@@ -56,7 +56,7 @@ void ComponentsHandler::HandleRequestComponentsData(
 // This function is called when user presses button from html UI.
 // TODO(shrikant): We need to make this button available based on current
 // state e.g. If component state is currently updating then we need to disable
-// button. (https://code.google.com/p/chromium/issues/detail?id=272540)
+// button. (https://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=272540)
 void ComponentsHandler::HandleCheckUpdate(const base::Value::List& args) {
   if (args.size() != 1) {
     NOTREACHED();

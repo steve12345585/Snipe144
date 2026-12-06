@@ -57,7 +57,7 @@ concept OsCompositorVisualsWrapper = requires(T layer, const T* below_layer) {
 // interfaces).
 //
 // See:
-// https://docs.google.com/document/d/18wX75CqPIdFAk0W4Je5q_4FZZzLHtbBJsdp6Y7o80xM/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/18wX75CqPIdFAk0W4Je5q_4FZZzLHtbBJsdp6Y7o80xM/edit?usp=sharing
 template <HasParentLayerId OverlayParams, OsCompositorVisualsWrapper Layer>
 class OsCompositorTreeBase {
  public:

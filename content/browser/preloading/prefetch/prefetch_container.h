@@ -66,7 +66,7 @@ struct PrefetchResponseSizes {
 // The state enum of the current prefetch, to replace `PrefetchStatus`.
 // https://crbug.com/1494771
 // Design doc for PrefetchContainer state transitions:
-// https://docs.google.com/document/d/1dK4mAVoRrgTVTGdewthI_hA8AHirgXW8k6BmpK9gnBE/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1dK4mAVoRrgTVTGdewthI_hA8AHirgXW8k6BmpK9gnBE/edit?usp=sharing
 //
 // Note that this is decoupled from `PrefetchContainer` to allow forward
 // declaration to prevent circular include.

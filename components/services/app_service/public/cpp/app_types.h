@@ -20,7 +20,7 @@ namespace apps {
 // This is used for metrics and we should not
 //   - change the assigned value, nor
 //   - reuse the value which was used (even in past historically)
-// Email chromeos-data-team@google.com to request a corresponding change to
+// Email chromeos-data-team@9oo91e.qjz9zk to request a corresponding change to
 // backend enums.
 enum class AppType {
   kUnknown = 0,
@@ -101,7 +101,7 @@ std::ostream& operator<<(std::ostream& os, Readiness v);
 // This is used for metrics and we should not
 //   - change the assigned value, nor
 //   - reuse the value which was used (even in past historically)
-// Email chromeos-data-team@google.com to request a corresponding change to
+// Email chromeos-data-team@9oo91e.qjz9zk to request a corresponding change to
 // backend enums.
 enum class InstallReason {
   kUnknown = 0,
@@ -130,7 +130,7 @@ std::ostream& operator<<(std::ostream& os, InstallReason v);
 // This is used for metrics and we should not
 //   - change the assigned value, nor
 //   - reuse the value which was used (even in past historically)
-// Email chromeos-data-team@google.com to request a corresponding change to
+// Email chromeos-data-team@9oo91e.qjz9zk to request a corresponding change to
 // backend enums.
 enum class InstallSource {
   kUnknown = 0,
@@ -155,7 +155,7 @@ std::ostream& operator<<(std::ostream& os, InstallSource v);
 // This is used for metrics and we should not
 //   - change the assigned value, nor
 //   - reuse the value which was used (even in past historically)
-// Email chromeos-data-team@google.com to request a corresponding change to
+// Email chromeos-data-team@9oo91e.qjz9zk to request a corresponding change to
 // backend enums.
 enum class UninstallSource {
   kUnknown = 0,

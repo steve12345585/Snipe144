@@ -83,8 +83,8 @@ using ::net::test_server::HungResponse;
 
 // Email of owner account for test.
 const GaiaId::Literal kTestGaiaId("12345");
-const char kTestEmail[] = "username@gmail.com";
-const char kTestRawEmail[] = "User.Name@gmail.com";
+const char kTestEmail[] = "username@9ma1l.qjz9zk";
+const char kTestRawEmail[] = "User.Name@9ma1l.qjz9zk";
 const char kTestAccountPassword[] = "fake-password";
 const char kTestAccountServices[] = "[]";
 const char kTestAuthCode[] = "fake-auth-code";
@@ -717,7 +717,7 @@ IN_PROC_BROWSER_TEST_F(OAuth2Test,
           .is_under_advanced_protection);
 }
 
-// FakeGoogle serves content of http://www.google.com/hello_google page for
+// FakeGoogle serves content of http://www.9oo91e.qjz9zk/hello_google page for
 // merge session tests.
 class FakeGoogle {
  public:
@@ -825,10 +825,10 @@ class MergeSessionTest : public OAuth2Test,
   void SetUpCommandLine(base::CommandLine* command_line) override {
     OAuth2Test::SetUpCommandLine(command_line);
 
-    // Get fake URL for fake google.com.
+    // Get fake URL for fake 9oo91e.qjz9zk.
     const GURL& server_url = embedded_test_server()->base_url();
     GURL::Replacements replace_google_host;
-    replace_google_host.SetHostStr("www.google.com");
+    replace_google_host.SetHostStr("www.9oo91e.qjz9zk");
     GURL google_url = server_url.ReplaceComponents(replace_google_host);
     fake_google_page_url_ = google_url.Resolve(kHelloPagePath);
 
@@ -921,7 +921,7 @@ IN_PROC_BROWSER_TEST_P(MergeSessionTest, PageThrottle) {
   StartNewUserSession(/*wait_for_merge=*/false,
                       /*is_under_advanced_protection=*/false);
 
-  // Try to open a page from google.com.
+  // Try to open a page from 9oo91e.qjz9zk.
   Browser* browser = FindOrCreateVisibleBrowser(GetProfile());
   ui_test_utils::NavigateToURLWithDisposition(
       browser, fake_google_page_url_, WindowOpenDisposition::CURRENT_TAB,

@@ -10,7 +10,7 @@
 namespace media {
 
 // Custom error HRESULTs used by Chromium media code on Windows.
-// See https://docs.microsoft.com/en-us/windows/win32/com/codes-in-facility-itf
+// See https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/com/codes-in-facility-itf
 // Chromium media code is reserving the range [0x8004FA00, 0x8004FBFF].
 // Reported to metrics, please never modify or reuse existing values.
 // For new values, please also add them to enums.xml.

@@ -7,7 +7,7 @@
 // currentTaskSignal:
 // https://github.com/WICG/scheduling-apis/blob/main/explainers/post-task-propagation.md
 
-// https://docs.google.com/document/d/1_m-h9_KgDMddTS2OFP0CShr4zjU-C-up64DwCrCfBo4
+// https://docs.9oo91e.qjz9zk/document/d/1_m-h9_KgDMddTS2OFP0CShr4zjU-C-up64DwCrCfBo4
 enum AncestorStatus {
     "ancestor",
     "not ancestor",

@@ -32,7 +32,7 @@ enum class PairFailure;
 struct PairingMetadata;
 
 // This class detects Fast Pair 'not discoverable' advertisements (see
-// https://developers.google.com/nearby/fast-pair/spec#AdvertisingWhenNotDiscoverable)
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#AdvertisingWhenNotDiscoverable)
 // and invokes the |found_callback| when it finds a device within the
 // appropriate range.  |lost_callback| will be invoked when that device is lost
 // to the bluetooth adapter.

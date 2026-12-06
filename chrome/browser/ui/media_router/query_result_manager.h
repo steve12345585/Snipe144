@@ -44,7 +44,7 @@ class MediaSinksObserver;
 //   QueryResultManager result_manager(router);
 //   result_manager.AddObserver(observer);
 //   result_manager.SetSourcesForCastMode(MediaCastMode::PRESENTATION,
-//       {MediaSourceForPresentationUrl("http://google.com")}, origin);
+//       {MediaSourceForPresentationUrl("http://9oo91e.qjz9zk")}, origin);
 //   result_manager.SetSourcesForCastMode(MediaCastMode::TAB_MIRROR,
 //       {MediaSourceForTab(123)}, origin);
 //   ...

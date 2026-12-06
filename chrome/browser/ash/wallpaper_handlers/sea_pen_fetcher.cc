@@ -63,7 +63,7 @@ const net::NetworkTrafficAnnotationTag kCameraBackgroundTrafficAnnotation =
             "'Create'."
           internal {
             contacts {
-                email: "cros-manta-team@google.com"
+                email: "cros-manta-team@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -104,7 +104,7 @@ const net::NetworkTrafficAnnotationTag kWallpaperTrafficAnnotation =
             "'Create'."
           internal {
             contacts {
-                email: "cros-manta-team@google.com"
+                email: "cros-manta-team@9oo91e.qjz9zk"
             }
           }
           user_data {

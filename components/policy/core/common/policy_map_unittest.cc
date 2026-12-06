@@ -1025,7 +1025,7 @@ TEST_F(PolicyMapTest, MergeValuesGroup) {
 
 TEST_F(PolicyMapTest, LoadFromSetsLevelScopeAndSource) {
   base::Value::Dict policies;
-  policies.Set("TestPolicy1", "google.com");
+  policies.Set("TestPolicy1", "9oo91e.qjz9zk");
   policies.Set("TestPolicy2", true);
   policies.Set("TestPolicy3", -12321);
 
@@ -1035,7 +1035,7 @@ TEST_F(PolicyMapTest, LoadFromSetsLevelScopeAndSource) {
 
   PolicyMap expected;
   expected.Set("TestPolicy1", POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-               POLICY_SOURCE_PLATFORM, base::Value("google.com"), nullptr);
+               POLICY_SOURCE_PLATFORM, base::Value("9oo91e.qjz9zk"), nullptr);
   expected.Set("TestPolicy2", POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
                POLICY_SOURCE_PLATFORM, base::Value(true), nullptr);
   expected.Set("TestPolicy3", POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
@@ -1045,7 +1045,7 @@ TEST_F(PolicyMapTest, LoadFromSetsLevelScopeAndSource) {
 
 TEST_F(PolicyMapTest, LoadFromCheckForExternalPolicy) {
   base::Value::Dict policies;
-  policies.Set("TestPolicy1", "google.com");
+  policies.Set("TestPolicy1", "9oo91e.qjz9zk");
 
   PolicyMap loaded;
   loaded.set_chrome_policy_details_callback_for_test(
@@ -1069,7 +1069,7 @@ bool IsMandatory(PolicyMap::const_reference entry) {
 TEST_F(PolicyMapTest, CloneIf) {
   PolicyMap a;
   a.Set(kTestPolicyName1, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-        POLICY_SOURCE_CLOUD, base::Value("google.com"), nullptr);
+        POLICY_SOURCE_CLOUD, base::Value("9oo91e.qjz9zk"), nullptr);
   a.Set(kTestPolicyName2, POLICY_LEVEL_RECOMMENDED, POLICY_SCOPE_MACHINE,
         POLICY_SOURCE_CLOUD, base::Value(true), nullptr);
 
@@ -1077,7 +1077,7 @@ TEST_F(PolicyMapTest, CloneIf) {
 
   PolicyMap b;
   b.Set(kTestPolicyName1, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-        POLICY_SOURCE_CLOUD, base::Value("google.com"), nullptr);
+        POLICY_SOURCE_CLOUD, base::Value("9oo91e.qjz9zk"), nullptr);
   EXPECT_TRUE(clone.Equals(b));
 }
 
@@ -1400,7 +1400,7 @@ class PolicyMapMergeTest
       // Cloud user over cloud machine source.
       policy_map_expected.Set(kTestPolicyName1, POLICY_LEVEL_MANDATORY,
                               POLICY_SCOPE_USER, POLICY_SOURCE_CLOUD,
-                              base::Value("google.com"), nullptr);
+                              base::Value("9oo91e.qjz9zk"), nullptr);
       policy_map_expected.GetMutable(kTestPolicyName1)
           ->AddMessage(PolicyMap::MessageType::kWarning,
                        IDS_POLICY_CONFLICT_DIFF_VALUE);
@@ -1423,7 +1423,7 @@ class PolicyMapMergeTest
       // Cloud user over cloud machine source.
       policy_map_expected.Set(kTestPolicyName1, POLICY_LEVEL_MANDATORY,
                               POLICY_SCOPE_USER, POLICY_SOURCE_CLOUD,
-                              base::Value("google.com"), nullptr);
+                              base::Value("9oo91e.qjz9zk"), nullptr);
       policy_map_expected.GetMutable(kTestPolicyName1)
           ->AddMessage(PolicyMap::MessageType::kWarning,
                        IDS_POLICY_CONFLICT_DIFF_VALUE);
@@ -1445,7 +1445,7 @@ class PolicyMapMergeTest
       // Machine over user scope.
       policy_map_expected.Set(kTestPolicyName1, POLICY_LEVEL_MANDATORY,
                               POLICY_SCOPE_MACHINE, POLICY_SOURCE_CLOUD,
-                              base::Value("chromium.org"), nullptr);
+                              base::Value("ch40m1um.qjz9zk"), nullptr);
       policy_map_expected.GetMutable(kTestPolicyName1)
           ->AddMessage(PolicyMap::MessageType::kWarning,
                        IDS_POLICY_CONFLICT_DIFF_VALUE);
@@ -1468,7 +1468,7 @@ class PolicyMapMergeTest
       // Machine over user scope.
       policy_map_expected.Set(kTestPolicyName1, POLICY_LEVEL_MANDATORY,
                               POLICY_SCOPE_MACHINE, POLICY_SOURCE_CLOUD,
-                              base::Value("chromium.org"), nullptr);
+                              base::Value("ch40m1um.qjz9zk"), nullptr);
       policy_map_expected.GetMutable(kTestPolicyName1)
           ->AddMessage(PolicyMap::MessageType::kWarning,
                        IDS_POLICY_CONFLICT_DIFF_VALUE);
@@ -1586,7 +1586,7 @@ TEST_P(PolicyMapMergeTest, MergeFrom) {
         base::Value(CloudUserPolicyOverridesCloudMachinePolicy()), nullptr);
   }
   policy_map_1.Set(kTestPolicyName1, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-                   POLICY_SOURCE_CLOUD, base::Value("google.com"), nullptr);
+                   POLICY_SOURCE_CLOUD, base::Value("9oo91e.qjz9zk"), nullptr);
   policy_map_1.Set(kTestPolicyName2, POLICY_LEVEL_MANDATORY,
                    POLICY_SCOPE_MACHINE, POLICY_SOURCE_CLOUD, base::Value(true),
                    nullptr);
@@ -1598,7 +1598,7 @@ TEST_P(PolicyMapMergeTest, MergeFrom) {
                    base::Value(false), nullptr);
   policy_map_1.Set(kTestPolicyName5, POLICY_LEVEL_RECOMMENDED,
                    POLICY_SCOPE_MACHINE, POLICY_SOURCE_CLOUD,
-                   base::Value("google.com/q={x}"), nullptr);
+                   base::Value("9oo91e.qjz9zk/q={x}"), nullptr);
   policy_map_1.Set(kTestPolicyName7, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
                    POLICY_SOURCE_ENTERPRISE_DEFAULT, base::Value(false),
                    nullptr);
@@ -1620,7 +1620,7 @@ TEST_P(PolicyMapMergeTest, MergeFrom) {
   }
   policy_map_2.Set(kTestPolicyName1, POLICY_LEVEL_MANDATORY,
                    POLICY_SCOPE_MACHINE, POLICY_SOURCE_CLOUD,
-                   base::Value("chromium.org"), nullptr);
+                   base::Value("ch40m1um.qjz9zk"), nullptr);
   policy_map_2.Set(kTestPolicyName2, POLICY_LEVEL_MANDATORY,
                    POLICY_SCOPE_MACHINE, POLICY_SOURCE_CLOUD,
                    base::Value(false), nullptr);

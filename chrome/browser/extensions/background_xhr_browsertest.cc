@@ -355,13 +355,13 @@ IN_PROC_BROWSER_TEST_F(BackgroundFetchPolicyTest,
 }
 
 // URL the new webstore is associated with in production.
-constexpr char kNewWebstoreURL[] = "https://chromewebstore.google.com/";
+constexpr char kNewWebstoreURL[] = "https://chromewebstore.9oo91e.qjz9zk/";
 // URL the webstore hosted app is associated with in production, minus the
 // /webstore/ path which is added in the tests themselves.
-constexpr char kWebstoreAppBaseURL[] = "https://chrome.google.com/";
+constexpr char kWebstoreAppBaseURL[] = "https://chrome.9oo91e.qjz9zk/";
 // URL to test the command line override for the webstore.
 constexpr char kWebstoreOverrideURL[] = "https://chrome.webstore.test.com/";
-constexpr char kNonWebstoreURL[] = "https://google.com";
+constexpr char kNonWebstoreURL[] = "https://9oo91e.qjz9zk";
 constexpr char kWebstorePath[] = "/webstore/mock_store.html";
 
 class BackgroundFetchWebstoreTest : public BackgroundFetchPolicyTest,
@@ -372,7 +372,7 @@ class BackgroundFetchWebstoreTest : public BackgroundFetchPolicyTest,
     // Override the test server SSL config with the webstore domain under test
     // and another non-webstore domain used in the tests.
     net::EmbeddedTestServer::ServerCertificateConfig cert_config;
-    cert_config.dns_names = {GetParam().GetHost(), "google.com"};
+    cert_config.dns_names = {GetParam().GetHost(), "9oo91e.qjz9zk"};
     embedded_test_server()->SetSSLConfig(cert_config);
     // Add the extensions directory to the test server as it has a /webstore/
     // directory to serve files from, which the webstore hosted app requires as

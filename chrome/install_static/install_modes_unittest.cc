@@ -86,7 +86,7 @@ TEST(InstallModes, VerifyModes) {
 
     // The Browser ProgID prefix must not be empty, must be no greater than 11
     // characters long, must contain no punctuation, and may not start with a
-    // digit (https://msdn.microsoft.com/library/windows/desktop/dd542719.aspx).
+    // digit (https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd542719.aspx).
     ASSERT_THAT(mode.browser_prog_id_prefix, StrNe(L""));
     ASSERT_THAT(lstrlen(mode.browser_prog_id_prefix), Le(11));
     ASSERT_THAT(mode.browser_prog_id_prefix, Not(ContainsIllegalProgIdChar()));

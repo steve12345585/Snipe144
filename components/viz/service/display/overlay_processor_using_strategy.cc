@@ -620,7 +620,7 @@ void OverlayProcessorUsingStrategy::UpdateDamageRect(
     //    complete size of the underlay. https://crbug.com/1130733
     //  - The primary plane may be visible underneath transparent overlays, so
     //    we need to damage it to remove any trace this quad left behind.
-    //    https://buganizer.corp.google.com/issues/192294199
+    //    https://buganizer.corp.9oo91e.qjz9zk/issues/192294199
     if ((!status.prev_was_underlay && status.is_underlay) ||
         (status.prev_was_opaque && !status.is_opaque) ||
         (status.is_new && (status.is_underlay || !status.is_opaque)) ||

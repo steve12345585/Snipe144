@@ -81,7 +81,7 @@ using input_method::InputMethodManager;
 using ::testing::WithParamInterface;
 
 // Use a real domain to avoid policy loading problems.
-constexpr char kTestUserName[] = "owner@gmail.com";
+constexpr char kTestUserName[] = "owner@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kTestUserGaiaId("9876543210");
 constexpr char kSodaUnsupportedLocale[] = "af-ZA";
 

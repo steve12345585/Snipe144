@@ -258,7 +258,7 @@ std::optional<AlignedByteLength<OperandId>> CalculateAlignedByteLength(
 
     // The buffer has a minimum base address alignment requirement of 16 bytes
     // in the macro `DML_MINIMUM_BUFFER_TENSOR_ALIGNMENT`:
-    // https://learn.microsoft.com/en-us/windows/win32/direct3d12/direct3d-directml-constants
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/direct3d12/direct3d-directml-constants
     total_byte_length +=
         base::bits::AlignUp<size_t>(constant_operand->ByteSpan().size(),
                                     DML_MINIMUM_BUFFER_TENSOR_ALIGNMENT);
@@ -663,9 +663,9 @@ std::optional<OperandId> GetFusibleTransposeInputId(
 }
 
 // According to the DirectML documentations:
-// https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_add1_operator_desc,
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_add1_operator_desc,
 // and
-// https://learn.microsoft.com/en-us/windows/ai/directml/dml-fused-activations,
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-fused-activations,
 // for the element wise binary operation, only `DML_OPERATOR_ELEMENT_WISE_ADD1`
 // supports fused activation when the output data type is FLOAT16 or FLOAT32.
 bool CanElementWiseBinarySupportFusion(
@@ -681,7 +681,7 @@ bool CanElementWiseBinarySupportFusion(
 
 // Return true if the operation can be fused with any of the following
 // standalone activations operators according to
-// https://learn.microsoft.com/en-us/windows/ai/directml/dml-fused-activations:
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-fused-activations:
 // DML_OPERATOR_BATCH_NORMALIZATION
 // DML_OPERATOR_BATCH_NORMALIZATION_TRAINING
 // DML_OPERATOR_CONVOLUTION
@@ -709,10 +709,10 @@ bool CanFuseStandaloneActivation(const Operation* operation,
 
 // Return a valid output id if the operation is a fusible activation according
 // to
-// https://learn.microsoft.com/en-us/windows/ai/directml/dml-fused-activations.
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-fused-activations.
 // DML_OPERATOR_ELEMENT_WISE_CLIP will be supported after the DirectML version
 // upper than DML_FEATURE_LEVEL_6_0 according to
-// https://learn.microsoft.com/en-us/windows/ai/directml/dml-feature-level-history#dml_feature_level_6_0.
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-feature-level-history#dml_feature_level_6_0.
 //
 // TODO(crbug.com/345640552): Fuse clip and other operators when possible.
 std::optional<OperandId> GetFusibleActivationOutputId(
@@ -1268,7 +1268,7 @@ struct GraphFusionInfo {
 // on that the `operations` in `mojom::GraphInfo` have been in topological
 // order which means if operation 'j' depends on 'i', 'i' must appear before
 // 'j'.
-// TODO(issues.chromium.org/41494177): Validate the topological order of
+// TODO(issues.ch40m1um.qjz9zk/41494177): Validate the topological order of
 // operations in `mojom::GraphInfo` on services side.
 GraphFusionInfo GetGraphFusionInfo(const mojom::GraphInfoPtr& graph_info) {
   // If it's disabled, just return empty 'GraphFusionInfo' object which means no
@@ -1340,7 +1340,7 @@ GraphFusionInfo GetGraphFusionInfo(const mojom::GraphInfoPtr& graph_info) {
   // Output = FusedActivation(Alpha * TransA(A) x TransB(B) + Beta * C)
   //
   // See more details at:
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gemm_operator_desc
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gemm_operator_desc
   //
   //     [input a]    [input b]
   //         |          /
@@ -1514,7 +1514,7 @@ void CreateOperatorNodeForBatchNormalization(
   // In WebNN spec, mean operand is specified as a 1-D tensor and its size equal
   // to the size of the input dimension denoted by axis. But for DML,
   // InputTensor and MeanTensor must have the same DimensionCount -
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc.
   mean_tensor_desc.MakeBroadcastCompatible(input_rank, axes);
 
   const NodeOutput* variance = GetNodeOutputForOperand(
@@ -1526,7 +1526,7 @@ void CreateOperatorNodeForBatchNormalization(
   // In WebNN spec, variance operand is specified as a 1-D tensor and its size
   // equal to the size of the input dimension denoted by axis. But for DML,
   // InputTensor and VarianceTensor must have the same DimensionCount -
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc.
   variance_tensor_desc.MakeBroadcastCompatible(input_rank, axes);
 
   OperandId scale_operand_id;
@@ -1552,7 +1552,7 @@ void CreateOperatorNodeForBatchNormalization(
   // In WebNN spec, scale operand is specified as a 1-D tensor and its size
   // equal to the size of the input dimension denoted by axis. But for DML,
   // InputTensor and ScaleTensor must have the same DimensionCount -
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc.
   scale_tensor_desc.MakeBroadcastCompatible(input_rank, axes);
 
   OperandId bias_operand_id;
@@ -1578,7 +1578,7 @@ void CreateOperatorNodeForBatchNormalization(
   // In WebNN spec, bias operand is specified as a 1-D tensor and its size
   // equal to the size of the input dimension denoted by axis. But for DML,
   // InputTensor and BiasTensor must have the same DimensionCount -
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc.
   bias_tensor_desc.MakeBroadcastCompatible(input_rank, axes);
 
   std::array<const NodeOutput*, 5> inputs = {input, mean, variance, scale,
@@ -1808,7 +1808,7 @@ void CreateOperatorNodeForConv2d(
     // In WebNN spec bias specifies the additional 1-D tensor with the shape of
     // {outputChannels}. But for DML the expected dimensions of the BiasTensor
     // are { 1, OutputChannelCount, 1, 1 } for 4D. So reshape the bias:
-    // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_convolution_operator_desc
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_convolution_operator_desc
     std::vector<uint32_t> reshaped_bias_dims = {1, bias_dims[0], 1, 1};
     reshaped_bias_tensor_desc =
         TensorDesc(bias_tensor_desc.GetDataType(), bias_tensor_desc.GetFlags(),
@@ -1836,7 +1836,7 @@ void CreateOperatorNodeForConv2d(
   // there is no ambiguity of the output shape and we set the output_padding to
   // {0, 0}:
   // https://www.w3.org/TR/webnn/#dom-mlconvtranspose2doptions-outputpadding
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_convolution_operator_desc
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_convolution_operator_desc
   std::array<uint32_t, 2> default_out_padding = {0, 0};
 
   std::optional<const Operation*> fusible_activation =
@@ -1999,7 +1999,7 @@ const NodeOutput* CreateExpandNode(GraphBuilderDml& graph_builder,
   CHECK(input);
   auto input_tensor_desc = input->GetTensorDesc();
   // Use identity to implement the expand operation with broadcasting strides
-  // https://learn.microsoft.com/en-us/windows/ai/directml/dml-strides#broadcasting-with-strides.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-strides#broadcasting-with-strides.
   if (input_tensor_desc.GetDimensions() != new_shape) {
     input_tensor_desc.BroadcastTo(new_shape);
   }
@@ -2629,8 +2629,8 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForPool2d(
       // If the dilations are { 1, 1 } by default, prefer using
       // `DML_MAX_POOLING_OPERATOR_DESC` without dilations supported for best
       // compatibility.
-      // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_max_pooling_operator_desc.
-      // TODO(issues.chromium.org/327244278): Remove the workaround of using
+      // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_max_pooling_operator_desc.
+      // TODO(issues.ch40m1um.qjz9zk/327244278): Remove the workaround of using
       // `DML_MAX_POOLING_OPERATOR_DESC` without dilations.
       if (dilations[0] == 1 && dilations[1] == 1) {
         DML_MAX_POOLING_OPERATOR_DESC max_pooling_desc = {
@@ -3080,7 +3080,7 @@ void CreateOperatorNodeForElementWiseUnary(
     // TODO(crbug.com/40943114): Implement the negate operator directly by
     // DML_ELEMENT_WISE_NEGATE_OPERATOR_DESC which is available in
     // DML_FEATURE_LEVEL_5_0.
-    // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_negate_operator_desc#availability
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_negate_operator_desc#availability
     case mojom::ElementWiseUnary::Kind::kNeg: {
       CHECK(context_properties.data_type_limits.neg_input.data_types.Has(
           input_data_type));
@@ -3385,7 +3385,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForGather(
   size_t indices_rank = indices_tensor_desc.GetDimensions().size();
 
   // According to the DirectML documentation
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gather_operator_desc,
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gather_operator_desc,
   // the parameters `InputTensor`, `OutputTensor` and `IndicesTensor` must
   // have the same dimension count.
   input_tensor_desc.EnsureMinimumRank(expanded_rank,
@@ -3559,7 +3559,7 @@ void CreateOperatorNodeForGelu(
     absl::flat_hash_map<OperandId, uint32_t>& constant_id_to_input_index_map) {
   const auto& operands = graph_info->operands;
   // Check feature level by referring to MSDN doc:
-  // https://learn.microsoft.com/en-us/windows/ai/directml/api/ns-directml-dml_activation_gelu_operator_desc
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/api/ns-directml-dml_activation_gelu_operator_desc
   if (adapter->IsDMLFeatureLevelSupported(DML_FEATURE_LEVEL_5_1)) {
     return CreateOperatorNodeForUnary<DML_ACTIVATION_GELU_OPERATOR_DESC,
                                       DML_OPERATOR_ACTIVATION_GELU>(
@@ -3753,8 +3753,8 @@ void CreateOperatorNodeForGemm(
   // Use 4D GEMM which is available since feature level 1.0 for best
   // compatibility. There is no performance difference in the shader between
   // 2D/3D/4D, as 2D is just a variant of 4D with a batch/channel size of 1.
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gemm_operator_desc.
-  // TODO(issues.chromium.org/327244277): Remove the workaround of coercing
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gemm_operator_desc.
+  // TODO(issues.ch40m1um.qjz9zk/327244277): Remove the workaround of coercing
   // GEMM's tensors to 4D.
   input_a_tensor_desc.EnsureMinimumRank(4, TensorDesc::Alignment::kTrailing);
   input_b_tensor_desc.EnsureMinimumRank(4, TensorDesc::Alignment::kTrailing);
@@ -3866,7 +3866,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForGru(
       GetNodeOutputForOperand(id_to_node_output_map, gru->input_operand_id);
   // Since the InputTensor doesn't support the DML_TENSOR_FLAG_OWNED_BY_DML
   // flag, add an identity operator to change the input type:
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
   input = AppendIdentityToConstantOperand(graph_builder, input);
   TensorDesc input_tensor_desc = input->GetTensorDesc();
   // The input tensor is 3-D for gru and 2-D for gruCell, while DirectML
@@ -3878,7 +3878,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForGru(
       GetNodeOutputForOperand(id_to_node_output_map, gru->weight_operand_id);
   // Since the WeightTensor doesn't support the DML_TENSOR_FLAG_OWNED_BY_DML
   // flag, add an identity operator to change the input type:
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
   weight = AppendIdentityToConstantOperand(graph_builder, weight);
   TensorDesc weight_tensor_desc = weight->GetTensorDesc();
   // The weight tensor is 3-D for gru and 2-D for gruCell, while DirectML
@@ -3891,7 +3891,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForGru(
   // Since the RecurrenceTensor doesn't support the
   // DML_TENSOR_FLAG_OWNED_BY_DML flag, add an identity operator to change the
   // input type:
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
   recurrent_weight =
       AppendIdentityToConstantOperand(graph_builder, recurrent_weight);
   TensorDesc recurrent_weight_tensor_desc = recurrent_weight->GetTensorDesc();
@@ -4007,7 +4007,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForGru(
     // Since the HiddenInitTensor doesn't support the
     // DML_TENSOR_FLAG_OWNED_BY_DML flag, add an identity operator to change
     // the input type:
-    // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
     initial_hidden_state =
         AppendIdentityToConstantOperand(graph_builder, initial_hidden_state);
     initial_hidden_state_tensor_desc = initial_hidden_state->GetTensorDesc();
@@ -4024,7 +4024,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForGru(
 
   // Use a nullptr to indicate all sequences in the batch have length
   // seq_length:
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc
   inputs.push_back(nullptr);
 
   std::vector<OperandId> output_ids;
@@ -4276,7 +4276,7 @@ CreateOperatorNodeForMeanVarianceNormalization(
   // DML_MEAN_VARIANCE_NORMALIZATION1_OPERATOR_DESC requires `ScaleTensor` and
   // `BiasTensor` to be both present or not present when DML_FEATURE_LEVEL is
   // less than DML_FEATURE_LEVEL_5_2.
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_mean_variance_normalization1_operator_desc.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_mean_variance_normalization1_operator_desc.
   //
   // If one of scale/bias is not present, create a constant operand for it and
   // insert the operand into the graph.
@@ -4492,7 +4492,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForLstm(
       GetNodeOutputForOperand(id_to_node_output_map, lstm.input_operand_id);
   // Append an identity node if the input is a constant operand since
   // InputTensor doesn't support the DML_TENSOR_FLAG_OWNED_BY_DML flag.
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_lstm_operator_desc
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_lstm_operator_desc
   input = AppendIdentityToConstantOperand(graph_builder, input);
   TensorDesc input_tensor_desc = input->GetTensorDesc();
   const DML_TENSOR_DATA_TYPE input_dml_data_type =
@@ -5095,8 +5095,8 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForMatmul(
   // Use 4D GEMM which is available since feature level 1.0 for best
   // compatibility. There is no performance difference in the shader between
   // 2D/3D/4D, as 2D is just a variant of 4D with a batch/channel size of 1.
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gemm_operator_desc.
-  // TODO(issues.chromium.org/327244277): Remove the workaround of coercing
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gemm_operator_desc.
+  // TODO(issues.ch40m1um.qjz9zk/327244277): Remove the workaround of coercing
   // GEMM's tensors to 4D.
   else if (output_tensor_dims.size() < 4) {
     input_a_tensor_desc.EnsureMinimumRank(4, TensorDesc::Alignment::kTrailing);
@@ -5200,7 +5200,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForSoftmax(
   } else {
     // Emulate softmax with N-D input and axis parameter supported when
     // feature level less than DML_FEATURE_LEVEL_5_1:
-    // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_softmax_operator_desc.
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_softmax_operator_desc.
     //
     // Transpose the input tensor to make the axis to be the last dimension if
     // needed.
@@ -5637,7 +5637,7 @@ base::expected<void, mojom::ErrorPtr> CreateOperatorNodeForTriangular(
        std::min(base::checked_cast<uint32_t>(std::abs(diagonal)),
                 longest_dimension_length)) *
       2;
-  // TODO(issues.chromium.org/335524385): All error handlings of checked_math
+  // TODO(issues.ch40m1um.qjz9zk/335524385): All error handlings of checked_math
   // values inside the implementation of triangular here should be removed and
   // performing proper validation at graph creation time.
   if (!checked_mask_width.IsValid<uint32_t>()) {
@@ -5888,7 +5888,7 @@ struct GraphImplDml::GraphResources {
 
   // Temporary buffers can be reused between DML dispatches. However,
   // they cannot be used between multiple queues at a time.
-  // https://learn.microsoft.com/en-us/windows/ai/directml/dml-binding
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-binding
   Microsoft::WRL::ComPtr<ID3D12Resource> temporary_buffer;
   std::optional<DML_BUFFER_BINDING> temporary_buffer_binding;
   std::optional<DML_BINDING_DESC> temporary_buffer_binding_desc;
@@ -6840,7 +6840,7 @@ base::expected<void, mojom::ErrorPtr> GraphImplDml::CreateAndBuildInternal(
     // TODO: A DML graph's output tensor may have adjusted strides rather than
     // default strides which are calculated by its' dimensions. For example,
     // dimensions [1,2,3,4] should have default strides [24,12,4,1] according to
-    // https://docs.microsoft.com/en-us/windows/win32/direct3d12/dml-helper-functions#calculatestrides,
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/direct3d12/dml-helper-functions#calculatestrides,
     // but the strides may be adjusted for supporting some ops such as
     // transpose. Append an identity operator to consume the adjusted strides to
     // ensure a correct output result.

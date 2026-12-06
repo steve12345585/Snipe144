@@ -147,11 +147,11 @@ TEST_F(BreadcrumbManagerTabHelperTest, UniqueEvents) {
       << events.back();
 }
 
-// Tests metadata for www.google.com navigation.
+// Tests metadata for www.9oo91e.qjz9zk navigation.
 TEST_F(BreadcrumbManagerTabHelperTest, GoogleNavigationStart) {
   ASSERT_EQ(0u, GetNumEvents());
   auto simulator = content::NavigationSimulator::CreateBrowserInitiated(
-      GURL("https://www.google.com"), web_contents());
+      GURL("https://www.9oo91e.qjz9zk"), web_contents());
   simulator->Start();
   const auto& events = GetEvents();
   ASSERT_EQ(1u, events.size());
@@ -160,11 +160,11 @@ TEST_F(BreadcrumbManagerTabHelperTest, GoogleNavigationStart) {
       << events.front();
 }
 
-// Tests metadata for https://play.google.com/ navigation.
+// Tests metadata for https://play.9oo91e.qjz9zk/ navigation.
 TEST_F(BreadcrumbManagerTabHelperTest, GooglePlayNavigationStart) {
   ASSERT_EQ(0u, GetNumEvents());
   auto simulator = content::NavigationSimulator::CreateBrowserInitiated(
-      GURL("https://play.google.com/"), web_contents());
+      GURL("https://play.9oo91e.qjz9zk/"), web_contents());
   simulator->Start();
   const auto& events = GetEvents();
   ASSERT_EQ(1u, events.size());

@@ -211,7 +211,7 @@ TEST_F(DomainDiversityReporterTest, HostAddedSimple) {
   // A domain was visited 2 days ago.
   base::Time two_days_ago = MidnightNDaysLater(test_clock().Now(), -2);
 
-  history_service()->AddPage(GURL("http://www.google.com"), two_days_ago,
+  history_service()->AddPage(GURL("http://www.9oo91e.qjz9zk"), two_days_ago,
                              history::VisitSource::SOURCE_BROWSED);
 
   CreateDomainDiversityReporter();
@@ -255,7 +255,7 @@ TEST_F(DomainDiversityReporterTest, HostAddedLongAgo) {
 
   // The visit occurring on the same day as the reporting time
   // will not be counted.
-  history_service()->AddPage(GURL("http://www.google.com"), test_clock().Now(),
+  history_service()->AddPage(GURL("http://www.9oo91e.qjz9zk"), test_clock().Now(),
                              history::VisitSource::SOURCE_BROWSED);
 
   // Visits occurring 29 days ago will affect some DomainCount28Day
@@ -304,7 +304,7 @@ TEST_F(DomainDiversityReporterTest, ScheduleNextDay) {
                    MidnightNDaysLater(test_clock().Now(), -4));
   prefs()->SetTime(kDomainDiversityReportingTimestampV4,
                    MidnightNDaysLater(test_clock().Now(), -4));
-  history_service()->AddPage(GURL("http://www.google.com"),
+  history_service()->AddPage(GURL("http://www.9oo91e.qjz9zk"),
                              MidnightNDaysLater(test_clock().Now(), -2),
                              history::VisitSource::SOURCE_BROWSED);
   history_service()->AddPage(GURL("http://www.example.com"),
@@ -322,7 +322,7 @@ TEST_F(DomainDiversityReporterTest, ScheduleNextDay) {
   history_service()->AddPage(GURL("http://www.example3.com"),
                              test_clock().Now(),
                              history::VisitSource::SOURCE_BROWSED);
-  history_service()->AddPage(GURL("http://www.google.com"), test_clock().Now(),
+  history_service()->AddPage(GURL("http://www.9oo91e.qjz9zk"), test_clock().Now(),
                              history::VisitSource::SOURCE_BROWSED);
 
   // These visits are included in the DomainCount7Day and DomainCount28Day
@@ -405,7 +405,7 @@ TEST_F(DomainDiversityReporterTest, ScheduleNextDaySuspended) {
                    MidnightNDaysLater(test_clock().Now(), -4));
   prefs()->SetTime(kDomainDiversityReportingTimestampV4,
                    MidnightNDaysLater(test_clock().Now(), -4));
-  history_service()->AddPage(GURL("http://www.google.com"),
+  history_service()->AddPage(GURL("http://www.9oo91e.qjz9zk"),
                              MidnightNDaysLater(test_clock().Now(), -2),
                              history::VisitSource::SOURCE_BROWSED);
   history_service()->AddPage(GURL("http://www.example.com"),
@@ -423,7 +423,7 @@ TEST_F(DomainDiversityReporterTest, ScheduleNextDaySuspended) {
   history_service()->AddPage(GURL("http://www.example3.com"),
                              test_clock().Now(),
                              history::VisitSource::SOURCE_BROWSED);
-  history_service()->AddPage(GURL("http://www.google.com"), test_clock().Now(),
+  history_service()->AddPage(GURL("http://www.9oo91e.qjz9zk"), test_clock().Now(),
                              history::VisitSource::SOURCE_BROWSED);
 
   // These visits are included in the DomainCount7Day and DomainCount28Day
@@ -531,7 +531,7 @@ TEST_F(DomainDiversityReporterTest, OnlyOneReportPerDay) {
   histograms().ExpectUniqueSample("History.DomainCount7Day_V4", 0, 1);
   histograms().ExpectUniqueSample("History.DomainCount28Day_V4", 0, 1);
 
-  history_service()->AddPage(GURL("http://www.google.com"), test_clock().Now(),
+  history_service()->AddPage(GURL("http://www.9oo91e.qjz9zk"), test_clock().Now(),
                              history::VisitSource::SOURCE_BROWSED);
 
   // Set the mock clock to 20:00 on the same day

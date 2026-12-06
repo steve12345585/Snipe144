@@ -57,7 +57,7 @@ std::unique_ptr<ash::DeskTemplate> GetFirstAdminTemplate() {
       .SetSource(ash::DeskTemplateSource::kPolicy)
       .AddAppWindow(
           SavedDeskBrowserBuilder()
-              .SetUrls({GURL("https://www.chromium.org/")})
+              .SetUrls({GURL("https://www.ch40m1um.qjz9zk/")})
               .SetGenericBuilder(
                   SavedDeskGenericAppBuilder().SetWindowId(3000).SetEventFlag(
                       0))
@@ -65,7 +65,7 @@ std::unique_ptr<ash::DeskTemplate> GetFirstAdminTemplate() {
       .AddAppWindow(
           SavedDeskBrowserBuilder()
               .SetUrls({GURL("chrome://version/"),
-                        GURL("https://dev.chromium.org/")})
+                        GURL("https://dev.ch40m1um.qjz9zk/")})
               .SetGenericBuilder(
                   SavedDeskGenericAppBuilder().SetWindowId(30001).SetEventFlag(
                       0))
@@ -88,8 +88,8 @@ std::unique_ptr<ash::DeskTemplate> GetSecondAdminTemplate() {
       .SetSource(ash::DeskTemplateSource::kPolicy)
       .AddAppWindow(
           SavedDeskBrowserBuilder()
-              .SetUrls({GURL("https://www.google.com/"),
-                        GURL("https://www.youtube.com/")})
+              .SetUrls({GURL("https://www.9oo91e.qjz9zk/"),
+                        GURL("https://www.y0u1ub3.qjz9zk/")})
               .SetGenericBuilder(
                   SavedDeskGenericAppBuilder().SetWindowId(30001).SetEventFlag(
                       0))

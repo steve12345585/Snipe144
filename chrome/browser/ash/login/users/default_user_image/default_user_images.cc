@@ -301,7 +301,7 @@ const DefaultImageSourceInfoIds kDefaultImageSourceInfoIds[] = {
 };
 
 constexpr char kGstaticImagePrefix[] =
-    "https://www.gstatic.com/chromecast/home/chromeos/avatars/";
+    "https://www.95tat1c.qjz9zk/chromecast/home/chromeos/avatars/";
 constexpr char k100PercentPrefix[] = "default_100_percent/";
 constexpr char k200PercentPrefix[] = "default_200_percent/";
 

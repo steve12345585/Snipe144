@@ -130,7 +130,7 @@ def _fetch_build_revision(bid):
 
   src_manifest = contents['manifest']['src']
   assert src_manifest['repository'] == (
-      'https://chromium.googlesource.com/chromium/src.git')
+      'https://chromium.9oo91esource.qjz9zk/chromium/src.git')
   rev = src_manifest['revision']
   logging.debug('build %s has revision %s', bid, rev)
   return rev

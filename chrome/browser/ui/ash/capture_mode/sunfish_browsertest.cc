@@ -123,7 +123,7 @@ IN_PROC_BROWSER_TEST_F(SunfishBrowserTest, OpenLinksInNewTabs) {
 
           // Perform simple click on an anchor within the same target.
           const anchor = document.createElement("a");
-          anchor.href = "https://google.com/";
+          anchor.href = "https://9oo91e.qjz9zk/";
           anchor.click();
 
           // Wait for first click event to be flushed.
@@ -131,7 +131,7 @@ IN_PROC_BROWSER_TEST_F(SunfishBrowserTest, OpenLinksInNewTabs) {
 
             // Perform simple click on an anchor with "_blank" target.
             const anchor = document.createElement("a");
-            anchor.href = "https://assistant.google.com/";
+            anchor.href = "https://assistant.9oo91e.qjz9zk/";
             anchor.target = "_blank";
             anchor.click();
           }, 0);
@@ -174,7 +174,7 @@ IN_PROC_BROWSER_TEST_F(SunfishBrowserTest, OpensLinksOffTheRecord) {
   content::WebContents* web_contents = web_view->web_contents();
   ASSERT_TRUE(web_contents);
   content::OpenURLParams params(
-      GURL("https://assistant.google.com"), content::Referrer(),
+      GURL("https://assistant.9oo91e.qjz9zk"), content::Referrer(),
       WindowOpenDisposition::OFF_THE_RECORD, ui::PAGE_TRANSITION_LINK,
       /*is_renderer_initiated=*/false);
   content::WebContents* new_contents =

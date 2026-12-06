@@ -6298,7 +6298,7 @@ CSSValue* ParseFontLanguageOverrideString(CSSParserTokenStream& stream) {
   // https://www.w3.org/TR/css-fonts-4/#font-language-override-prop
   // is ambiguous about when to pad strings shorter than 4 characters.
   // To match Firefox's interpretation (Mozilla bug 1814408):
-  // https://bugzilla.mozilla.org/show_bug.cgi?id=1814408
+  // https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=1814408
   // we do not apply padding during parsing. Instead, 1–4 ASCII characters
   // are accepted as-is, this ensures consistency with shipped behavior.
   size_t end = language_override.length() - 1;
@@ -6309,11 +6309,11 @@ CSSValue* ParseFontLanguageOverrideString(CSSParserTokenStream& stream) {
 
   // "All tags are four-character strings composed of a limited set of ASCII
   // characters" per
-  // https://learn.microsoft.com/en-us/typography/opentype/spec/languagetags
+  // https://learn.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/languagetags
   // Rejecting non-ASCII characters here also aligns with Firefox's behavior,
   // even though they allow tags shorter than four characters. This apparent
   // inconsistency is documented and justified here
-  // https://bugzilla.mozilla.org/show_bug.cgi?id=1814408
+  // https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=1814408
   if (!language_override.ContainsOnlyASCIIOrEmpty()) {
     return nullptr;
   }

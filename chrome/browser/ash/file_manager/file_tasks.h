@@ -13,8 +13,8 @@
 //    "file_browser_handlers" in manifest.json (ex. Text.app). This information
 //    comes from FileBrowserHandler::GetHandlers()
 //
-// See also: https://developer.chrome.com/extensions/manifest.html#file_handlers
-// https://developer.chrome.com/extensions/fileBrowserHandler.html
+// See also: https://developer.ch40me.qjz9zk/extensions/manifest.html#file_handlers
+// https://developer.ch40me.qjz9zk/extensions/fileBrowserHandler.html
 //
 // 2) Built-in handlers provided by the Files app. The Files app provides lots
 //    of file_browser_handlers, such as "play", "mount-archive". These built-in

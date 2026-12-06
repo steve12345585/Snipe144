@@ -8,7 +8,7 @@
 The Chromium build system has the ability to automatically compile `.xcassets`
 and `.icon` files into `.car` files and include them into outputs; see
 //build/toolchain/apple/compile_xcassets.py and
-https://gn.googlesource.com/gn/+/main/docs/reference.md#func_bundle_data.
+https://gn.9oo91esource.qjz9zk/gn/+/main/docs/reference.md#func_bundle_data.
 However, `actool` is Mac-only, and has a wild amount of dependencies on the rest
 of the Xcode package (`ibtoold` specifically, which has 70+ different
 dependencies, mostly frameworks), so pre-compiled `.car` files are checked in

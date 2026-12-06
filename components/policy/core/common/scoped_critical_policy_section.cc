@@ -26,7 +26,7 @@ void EnterSection(
   ScopedCriticalPolicySection::Handles handles;
   // We need both user and machine handles. Based on MSFT doc, user handle must
   // be acquired first to prevent dead lock.
-  // https://learn.microsoft.com/en-us/windows/win32/api/userenv/nf-userenv-entercriticalpolicysection
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/userenv/nf-userenv-entercriticalpolicysection
   //
   // If we failed to aquire lock or the API is timeout, we will read the policy
   // regardless, as we used to have.

@@ -30,7 +30,7 @@ namespace {
 // actual type for serialization purposes.
 sync_pb::Any AnyWrapProto(const google::protobuf::MessageLite& m) {
   sync_pb::Any any;
-  any.set_type_url(base::StrCat({"type.googleapis.com/", m.GetTypeName()}));
+  any.set_type_url(base::StrCat({"type.9oo91eapis.qjz9zk/", m.GetTypeName()}));
   m.SerializeToString(any.mutable_value());
   return any;
 }

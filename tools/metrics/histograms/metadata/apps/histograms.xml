@@ -9,12 +9,12 @@ This file is used to generate a comprehensive list of Apps histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -184,10 +184,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppManagement.AppDetailViews{AppType}"
     enum="AppManagementUserAction" expires_after="2026-04-26">
-  <owner>sharminzaman@google.com</owner>
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>sharminzaman@9oo91e.qjz9zk</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The actions taken by the user when they are viewing the app details of an
     app in App Management (chrome://os-settings/app-management). On
@@ -205,16 +205,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppManagement.EntryPoints" enum="AppManagementEntryPoint"
     expires_after="2024-05-05">
-  <owner>sharminzaman@google.com</owner>
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>sharminzaman@9oo91e.qjz9zk</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>The ways the user opens up the App Management interface.</summary>
 </histogram>
 
 <histogram name="AppPreloadService.FirstLoginFlowTime.{Status}" units="ms"
     expires_after="2026-03-02">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes for the first login flow of the App Preload service to
     complete with the final status of {Status}.
@@ -230,8 +230,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppPreloadService.ServerResponseCodes"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-17">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     The combined http and net error codes the App Provisioning Server responds
     with after a request is made.
@@ -240,8 +240,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.ActivatedCount.{AppType}" units="units"
     expires_after="2022-07-01">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the app window activated times for {AppType} in Chrome OS. This is
     logged when more than 24 hours pass after last log, or during the system
@@ -252,8 +252,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppDiscovery.MallUsageTime" units="ms"
     expires_after="2026-03-26">
-  <owner>joelhockey@chromium.org</owner>
-  <owner>crosdev-commerce-eng@google.com</owner>
+  <owner>joelhockey@ch40m1um.qjz9zk</owner>
+  <owner>crosdev-commerce-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the Mall running duration in Chrome OS for the last 2 hours. This is
     logged every 2 hours, and on shutdown.
@@ -262,15 +262,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppDiscovery.Uninstall" enum="AppType"
     expires_after="2026-03-26">
-  <owner>joelhockey@chromium.org</owner>
-  <owner>crosdev-commerce-eng@google.com</owner>
+  <owner>joelhockey@ch40m1um.qjz9zk</owner>
+  <owner>crosdev-commerce-eng@9oo91e.qjz9zk</owner>
   <summary>Records when an app is uninstalled, grouped by app type.</summary>
 </histogram>
 
 <histogram name="Apps.AppDiscovery.{InstallReason}.Install" enum="AppType"
     expires_after="2026-03-26">
-  <owner>joelhockey@chromium.org</owner>
-  <owner>crosdev-commerce-eng@google.com</owner>
+  <owner>joelhockey@ch40m1um.qjz9zk</owner>
+  <owner>crosdev-commerce-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records when an app is installed for InstallReason {InstallReason}, grouped
     by app type.
@@ -280,8 +280,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppInfoDialog.CreateWebAppShortcutSuccess" enum="Boolean"
     expires_after="2026-05-12">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of creating shortcuts for a WebApp, specifically from the
     user clicking on &quot;Create Shortcut&quot; on the chrome://apps page, in
@@ -292,8 +292,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppInstallService.AppInstallResult{AppInstallSurface}"
     enum="AppInstallResult" expires_after="2026-04-12">
-  <owner>alancutter@chromium.org</owner>
-  <owner>crosdev-commerce-eng@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>crosdev-commerce-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of a request to install an app via AppInstallService for
     a given install surface.
@@ -304,8 +304,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppInstallService.ArcAppInstaller.InstallResult{AppInstallSurface}"
     enum="ArcAppInstallResultCode" expires_after="2025-11-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>crosdev-commerce-eng@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>crosdev-commerce-eng@9oo91e.qjz9zk</owner>
   <summary>
     The overall result of installing an arc app through the App Install Service
     for a given install surface.
@@ -316,8 +316,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppInstallService.WebAppInstaller.CommandResultCode{AppInstallSurface}"
     enum="WebAppInstallResultCode" expires_after="2025-11-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>crosdev-commerce-eng@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>crosdev-commerce-eng@9oo91e.qjz9zk</owner>
   <summary>
     The result code of the web app install command used to install a web app
     through the App Install Service for a given install surface. This gives
@@ -329,8 +329,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppInstallService.WebAppInstaller.InstallResult{AppInstallSurface}"
     enum="WebAppInstallResultCode" expires_after="2026-05-10">
-  <owner>alancutter@chromium.org</owner>
-  <owner>crosdev-commerce-eng@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>crosdev-commerce-eng@9oo91e.qjz9zk</owner>
   <summary>
     The overall result of installing a web app through the App Install Service
     for a given install surface.
@@ -339,8 +339,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Apps.AppLaunch" enum="AppLaunch" expires_after="2026-05-24">
-  <owner>tapted@chromium.org</owner>
-  <owner>benwells@chromium.org</owner>
+  <owner>tapted@ch40m1um.qjz9zk</owner>
+  <owner>benwells@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times v2 packaged apps are launched grouped by
     extension_misc::AppLaunchBuckets. See also Extensions.AppLaunch.
@@ -349,7 +349,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppLaunch.ChromeAppsDeprecationCheck"
     enum="ChromeAppDeprecationLaunchOutcome" expires_after="2026-05-01">
-  <owner>giovax@google.com</owner>
+  <owner>giovax@9oo91e.qjz9zk</owner>
   <owner>src/apps/DEPRECATION_OWNERS</owner>
   <summary>
     The outcome of the deprecation checks performed during the launch of a
@@ -359,8 +359,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppLaunchPerAppType" enum="AppType"
     expires_after="2026-05-24">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Records an app launch grouped by app type. This is recorded when an app is
     launched.
@@ -369,8 +369,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppLaunchPerAppTypeV2" enum="AppTypeV2"
     expires_after="2026-05-24">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Records an app launch grouped by app type V2. This is recorded when an app
     is launched.
@@ -379,14 +379,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppLaunchSource" enum="LaunchSource"
     expires_after="2026-01-18">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>Records an app launch grouped by launch source.</summary>
 </histogram>
 
 <histogram name="Apps.AppList.AggregatedMlAppRankFail" units="units"
     expires_after="M92">
-  <owner>pdyson@chromium.org</owner>
+  <owner>pdyson@ch40m1um.qjz9zk</owner>
   <summary>
     The number of apps the were not able to be ranked by the Aggregated ML app
     ranker (Top Cat).
@@ -395,7 +395,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AggregatedMlAppRankSuccess" units="units"
     expires_after="M92">
-  <owner>pdyson@chromium.org</owner>
+  <owner>pdyson@ch40m1um.qjz9zk</owner>
   <summary>
     The number of apps successfully ranked by the Aggregated ML app ranker (Top
     Cat).
@@ -404,7 +404,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AggregatedSearchRankerError"
     enum="AggregatedSearchRankerError" expires_after="2020-12-01">
-  <owner>thanhdng@chromium.org</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     The type of errors that occur during the inference of Search Ranking
     aggregated model.
@@ -413,9 +413,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AnnotationStorage.DatabaseSize" units="MB"
     expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Record the size of the SQLite database in MB. Emitted when tha database
     initialization is complete.
@@ -424,8 +424,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AnnotationStorage.IcaStatus"
     enum="ImageAnnotationWorkerIcaStatus" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records status of launcher image search ICA processing. Logged at each stage
     for debug purpose. The bucket proportion is not meaningful as it is a
@@ -437,9 +437,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.AnnotationStorage.ImageAnnotationWorker.ImageContentAnnotator.NumberOfRetries"
     units="count" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of retries that has taken place before ICA DLC is ready.
     Reported once each time the ICA DLC is successfully loaded.
@@ -449,9 +449,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.AnnotationStorage.ImageAnnotationWorker.ImageContentAnnotator.Status"
     enum="ImageContentAnnotatorStatus" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     To track the errors that may occur during the DLC installation. Logged once
     per installation.
@@ -461,9 +461,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.AnnotationStorage.ImageAnnotationWorker.IndexingStatus"
     enum="ImageAnnotationWorkerIndexingStatus" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records status of image annotation worker indexing. Logged when the indexing
     starts and when it succeeds. The bucket proportion is not meaningful as
@@ -475,9 +475,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.AnnotationStorage.ImageAnnotationWorker.QueueNumberOfObjectsToProcess"
     units="units" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The number of objects in the queue at the moment of poping the top. The max
     value is 100k. It is usefull to check for the upper bound.
@@ -487,9 +487,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.AnnotationStorage.ImageAnnotationWorker.QueueProcessingTime"
     units="ms" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The time passed to process the whole image queue. The max value is 1h, 100
     buckets.
@@ -498,9 +498,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AnnotationStorage.ImageAnnotationWorker.Status"
     enum="ImageAnnotationWorkerStatus" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The type of errors that occur in the annotation worker. Logged once per
     error.
@@ -509,8 +509,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AnnotationStorage.ImageAnnotationWorker.Timeout"
     units="count" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of already indexed images before the timeout happens.
     Logged once per Timeout.
@@ -519,9 +519,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AnnotationStorage.SqlDatabase.Status"
     enum="SqlDatabaseStatus" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The type of errors that occur in the SQLite. Logged once per error.
   </summary>
@@ -529,9 +529,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AnnotationStorage.Status"
     enum="AnnotationStorageStatus" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The type of errors that occur in storage. Logged once per error.
   </summary>
@@ -539,8 +539,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AnswerCardSearchProvider.SearchAnswerLoadingTime"
     units="ms" expires_after="2021-03-15">
-  <owner>jennyz@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>jennyz@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The time between sending an answer card request and receiving the
     notification that answer card has finished loading.
@@ -550,8 +550,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.AnswerCardSearchProvider.SearchAnswerNavigationTime"
     units="ms" expires_after="2021-04-04">
-  <owner>jennyz@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>jennyz@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The time between sending an answer card request and receiving the
     notification navigation has been finished with a valid answer card.
@@ -560,8 +560,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AppListSortDiscoveryDurationAfterActivation"
     units="ms" expires_after="2023-06-25">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The time duration between the earliest user session activation with the app
     list sort enabled and the first sort usage. This metric is recorded when app
@@ -571,9 +571,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AppsCollections.DismissedReason"
     enum="AppsCollectionsDismissedReason" expires_after="2026-02-20">
-  <owner>anasalazar@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>anasalazar@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The different reasons why the apps collections view is dismissed for a user.
     Recorded when a user dismisses the Apps Collections page either by clicking
@@ -583,10 +583,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AppSearchProvider.QueryTime" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The time between sending a non-empty query to AppSearchProvider and
     receiving results back. Warning: this histogram was expired from 2024-12-08
@@ -596,11 +596,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.AppSearchProvider.ZeroStateLatency" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>jennyz@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>jennyz@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The time between sending an empty query to AppSearchProvider and receiving
     Zero State recommendation results back. Warning: this histogram was expired
@@ -611,8 +611,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.CardifiedStateAnimation.AnimationSmoothness{EnterOrExitCardifiedState}"
     units="%" expires_after="2024-12-08">
-  <owner>anasalazar@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>anasalazar@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     Relative smoothness of animations of entering or exiting the cardified state
     in the apps grid. 100% represents ideally smooth 60 frames per second. 50%
@@ -632,8 +632,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ContinueIsDriveEnabled" enum="BooleanEnabled"
     expires_after="2025-04-13">
-  <owner>tby@chromium.org</owner>
-  <owner>gzadina@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded once upon login, records the state of the Disconnect Google Drive
     Account setting.
@@ -642,8 +642,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ContinueSectionHiddenByUser.{TabletOrClamshell}"
     enum="Boolean" expires_after="2025-11-01">
-  <owner>jamescook@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>jamescook@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the user has manually hidden the productivity launcher
     &quot;continue where you left off&quot; section. Recorded once per launcher
@@ -653,9 +653,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.DriveSearchProvider.DriveFSLatency" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     How long it takes DriveFS to return search results. This is the first half
     of the I/O logic of the Drive provider. Logged once per Drive search query.
@@ -664,9 +664,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.DriveSearchProvider.FileInfoLatency" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     How long it takes to generate on-disk file paths for search results. This is
     the second half of the I/O logic of the Drive provider. Logged once per
@@ -677,9 +677,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.DriveSearchProvider.Latency" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Latency in milliseconds from the beginning of a launcher search query to
     Drive file results being returned. Logged once per Drive search query. This
@@ -689,9 +689,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.DriveSearchProvider.Relevance" units="score"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Relevance score for a Drive file result that was returned in response to a
     search query. Logged once for each file per search query. Warning: this
@@ -701,9 +701,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.DriveSearchProvider.Status"
     enum="DriveSearchProviderStatus" expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The outcome of a query for Drive file results. Logged once per Drive search
     query.
@@ -712,9 +712,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.DriveZeroStateProvider.Latency" units="ms"
     expires_after="2026-02-10">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The time between sending a zero state query and receiving file
     recommendations back from DriveZeroStateProvider.
@@ -723,9 +723,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.FileResult.DefaultRelevanceUsed"
     enum="BooleanUsage" expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the default relevance was used when calculating the relevance
     score between a filename and the search query. The default relevance is used
@@ -737,9 +737,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.FileResult.ThumbnailLoadedError"
     enum="PlatformFileError" expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Result of requesting a thumbnail icon for some types of file results in the
     Chrome OS launcher. Emitted on each attempt to load a thumbnail, if it
@@ -750,9 +750,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.FileSearchProvider.Latency" units="ms"
     expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Latency in milliseconds from the beginning of a launcher search query to
     local file results being returned. Logged once per file search query.
@@ -761,9 +761,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.FileSearchProvider.Relevance" units="score"
     expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Relevance score for a local file result that was returned in response to a
     search query. Logged once for each file per search query.
@@ -772,9 +772,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.FileSearchProvider.TimedOut"
     enum="BooleanTimedOut" expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not local file search was exited early due to a time out. Logged
     once per file search query.
@@ -783,9 +783,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.GameProvider.SearchStatus"
     enum="GameProviderSearchStatus" expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The outcome of a query for game results. Logged once per game search query.
   </summary>
@@ -793,9 +793,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.GameProvider.UpdateStatus" enum="DiscoveryError"
     expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The outcome of an index update from the Discovery service. Logged once per
     update. Warning: this histogram was expired from 2024-11-12 to 2025-01-29;
@@ -805,9 +805,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.GameResult.IconLoadStatus" enum="DiscoveryError"
     expires_after="2026-02-28">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The outcome of the icon load from the Discovery service. Logged once per
     icon loaded in game result.
@@ -816,8 +816,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.GeminiSearchBoxIcon" enum="SearchBoxIconEvent"
     expires_after="2026-03-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Impression or click events for a Gemini search box icon. This metric was
     previously recorded as Assistant.NewEntryPoint.Eligibility and
@@ -827,10 +827,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.HelpAppProvider.ListSearchResultState"
     enum="HelpAppProviderListSearchResultState" expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>zufeng@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>zufeng@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The end result of list searches by the provider for the help app in the CrOS
     launcher. Logged once per time a list search finishes. Not logged if the
@@ -842,10 +842,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.HelpAppProvider.QueryTime" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>zufeng@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>zufeng@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The latency of a search in the HelpAppProvider. Recorded each time a search
     is completed, even if it returns no results. Not recorded if the query is
@@ -856,9 +856,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ItemSuggestCache.ResponseSize" units="bytes"
     expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the size of a response from the ItemSuggest API. Reported once per
     successful response. Will not be reported if the response exceeds the
@@ -870,9 +870,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ItemSuggestCache.Status"
     enum="ItemSuggestCacheStatus" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of a call to ItemSuggest. Reported once per call to
     UpdateCache that passes the minimum time between udpates check.
@@ -881,9 +881,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ItemSuggestCache.UpdateCacheLatency" units="ms"
     expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the latency from the start of a call to UpdateCache to the time when
     results are finalised. Reported once each time results are successfully
@@ -895,8 +895,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Keyword.NumberOfKeywordsInQuery" units="count"
     expires_after="2024-12-08">
-  <owner>chenjih@chromium.org</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of keyword tokens that are detected in a user query.
     Reported once each time for each query generated.
@@ -906,8 +906,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.LaunchedResultInNewUsersFirstSearch.{TabletOrClamshell}"
     enum="AppListSearchResult" expires_after="2024-04-28">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>gzadina@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
   <summary>
     Type of the result that a user opened during their first launcher search in
     their first user session on the device. It includes a bucket for the case
@@ -917,9 +917,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.LocalImageSearchProvider.Latency" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Latency in milliseconds from the beginning of a launcher search query to
     local results being returned. Logged once per search query.
@@ -928,9 +928,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.NumberOfApps" units="count"
     expires_after="2026-05-24">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
-  <owner>gzadina@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
   <summary>
     The number of apps which exist within the launcher app list. This number
     also includes apps within folders. This metric is recorded every 30 minutes.
@@ -939,9 +939,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.NumberOfAppsInNonSystemFolders" units="count"
     expires_after="2025-08-10">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>jamescook@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>jamescook@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
   <summary>
     The total number of apps in folders ignoring system-created folders like the
     OEM folder and the Linux apps folder. Recorded every 30 minutes.
@@ -950,9 +950,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.NumberOfFolders" units="count"
     expires_after="2024-04-28">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>jamescook@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>jamescook@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
   <summary>
     The number of folders that users have in their Launcher. Includes
     system-created folders like the OEM folder and the Linux apps folder.
@@ -962,9 +962,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.NumberOfNonSystemFolders" units="count"
     expires_after="2025-08-22">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>jamescook@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>jamescook@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The number of folders that users have in their launcher. Does not include
     system-created folders like the OEM folder and the Linux apps folder.
@@ -975,9 +975,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.NumberOfRootLevelItems" units="count"
     expires_after="2023-06-01">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
-  <owner>gzadina@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
   <summary>
     The number of items which exist within the root level of the app list. This
     number includes both app items and folder items. Apps within folders are not
@@ -987,10 +987,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.OmniboxProvider.QueryTime" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The time between sending an non-empty query and receiving search results
     back from OmniboxProvider which queries chrome AutocompelteController's
@@ -1000,9 +1000,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.OsSettingsProvider.Error"
     enum="OsSettingsProviderStatus" expires_after="2026-01-14">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Various error states of the provider for OS settings in the cros launcher.
     Emitted either the case of an unexpected error or an successful non-empty
@@ -1016,9 +1016,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.OsSettingsProvider.IconLoadStatus"
     enum="OsSettingsProviderIconLoadStatus" expires_after="2026-01-14">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Various states of the icon related parameters for OS settings in the cros
     launcher. Emitted at each branch to help investigate the cause of icon load
@@ -1031,9 +1031,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.OsSettingsProvider.QueryTime" units="ms"
     expires_after="2026-01-05">
-  <owner>thanhdng@chromium.org</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>tby@chromium.org</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <summary>
     The latency of a search in the OsSettingsProvider. Recorded each time a
     search is completed, even if it returns no results. Not recorded if the
@@ -1044,9 +1044,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.PersistentProto.ReadStatus"
     enum="PersistentProtoReadStatus" expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Various error states on reading a backing file from disk, in the score
     normalizer used by the Chrome OS launcher. Emitted once when a persistent
@@ -1058,9 +1058,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.PersistentProto.WriteStatus"
     enum="PersistentProtoWriteStatus" expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Various error states on writing a backing file to disk, in the score
     normalizer used by the Chrome OS launcher. Emitted each time a persistent
@@ -1071,8 +1071,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.PersonalizationProvider.QueryTime" units="ms"
     expires_after="2023-02-10">
-  <owner>cowmoo@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>cowmoo@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     The latency of a search in the PersonalizationProvider. Recorded each time a
     search is completed, even if it returns no results. Not recorded if the
@@ -1082,10 +1082,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.RemovedResultsProto.SizeInKB" units="KB"
     expires_after="2026-03-01">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Record the size of the removed results proto in KB. Emitted when the proto
     initialization completes. Warning: this histogram was expired from
@@ -1095,9 +1095,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Scoring.ScoreAboveBestMatchThreshold{Type}"
     enum="BooleanHit" expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The number of the results above the BestMatch threshold with {Type} case.
     Recorded once per result's score above the BestMatch threshold.
@@ -1115,8 +1115,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.Search.Continue.FileSuggestionType.{SearchAction}"
     enum="AppListContinueFileSuggestionType" expires_after="2026-01-11">
-  <owner>tbarzic@google.com</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Tracks launches, impressions, abandons, and ignores for search result sub
     types in the launcher continue section. These metrics are all emitted once
@@ -1145,9 +1145,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.ContinueResultCount.{Type}" units="count"
     expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the user has seen the zero-state launcher. Records the number
     of {Type} results shown.
@@ -1162,8 +1162,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.ContinueResultRemoved"
     enum="LauncherContinueSectionResultType" expires_after="2025-05-15">
-  <owner>anasalazar@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>anasalazar@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     Records the type of a zero-state result when it is removed from the Continue
     section. Recorded once every time a result is removed. Chrome OS only.
@@ -1175,8 +1175,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.ContinueSectionFilesRemovedPerSession"
     units="files" expires_after="2025-01-05">
-  <owner>anasalazar@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>anasalazar@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     Represents the number of file suggestions removed per user per session in
     the in ChromeOS launcher UI. Recorded every time the user removes a
@@ -1190,9 +1190,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.DriveContinueResultsShown"
     enum="BooleanShown" expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the user has seen the zero-state launcher. Records whether or
     not the user would have seen any Drive files. This is equivalent to
@@ -1202,9 +1202,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.Error" enum="AppListUserEventError"
     expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records errors in processing other Apps.AppList.Search.* metrics. These are
     expected to be rare and bucket proportion is not meaningful.
@@ -1214,8 +1214,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.Search.SearchCategoriesEnableState.{SearchCategory}"
     enum="AppListSearchCategoryState" expires_after="2025-12-31">
-  <owner>wcwang@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>wcwang@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Records the enable state for each SearchCategory when the states are
     commited by closing the search category filter menu and the search is
@@ -1236,8 +1236,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.SearchCategoryFilterMenuOpenedCount"
     units="count" expires_after="2025-06-22">
-  <owner>wcwang@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>wcwang@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Records how many times users open the search category filter menu in
     launcher search. Emitted when users open the menu. Note that only bucket
@@ -1247,10 +1247,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.Session2.Error"
     enum="AppListUserEventError" expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records errors in processing other Apps.AppList.Search.Session2.* metrics.
     These are expected to be rare and bucket proportion is not meaningful.
@@ -1261,11 +1261,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.Session2.QueryLength{SessionConclusion}"
     units="characters" expires_after="2026-09-01">
-  <owner>amandadeacon@google.com</owner>
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>amandadeacon@9oo91e.qjz9zk</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the length of a query at the conclusion of a launcher search
     session.
@@ -1294,11 +1294,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.Session2.{LauncherSearchEntryPoint}"
     enum="LauncherSearchSessionConclusion" expires_after="2026-09-01">
-  <owner>tby@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Tracks search result launches, answer card impressions, and search session
     abandons for launcher search sessions.
@@ -1323,9 +1323,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.{SearchView}" enum="AppListSearchAction"
     expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Emitted on a usage of launcher search, and records overall impressions,
     launches, abandons, and ignores for the {SearchView} view.
@@ -1350,9 +1350,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.{SearchView}.LaunchIndex" units="index"
     expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when launching a search result. Records the index of the launched
     result in the {SearchView} view. The top-most result is index zero.
@@ -1362,9 +1362,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.Search.{SearchView}.{SearchAction}"
     enum="AppListSearchResult" expires_after="2026-12-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Tracks launches, impressions, abandons, and ignores for search result types
     in the launcher. This histogram is specific to the {SearchView} view. These
@@ -1392,17 +1392,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.SearchFileScan.ExecutionTime" units="ms"
     expires_after="2026-02-23">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>The time spent for the whole file scan process.</summary>
 </histogram>
 
 <histogram name="Apps.AppList.SearchFileScan.{SearchFileExtension}"
     units="units" expires_after="2026-03-02">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the total number of files within user's local directory, and the
     total number of files with the extensions that we are interested in. They
@@ -1416,9 +1416,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.SearchQueryLength.Apps" units="characters"
     expires_after="2026-09-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The length of the query that resulted in an app launch from search box. This
     metric only records non-empty queries.
@@ -1427,8 +1427,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.SearchResultRemovalDecision"
     enum="AppListResultRemovalConfirmation" expires_after="2024-05-19">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>gzadina@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
   <summary>
     The decision of the user whether to remove a search result from search
     results UI when productivity launcher is enabled. When productivity launcher
@@ -1441,9 +1441,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.SearchSuccess.Apps" enum="AppListLaunchedFrom"
     expires_after="2026-05-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The number of app launches from the search box with non-empty queries. This
     was updated in 12/2022 to include more result types that were apps.
@@ -1452,8 +1452,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.SortDiscoveryDurationAfterEducationNudge"
     units="ms" expires_after="2023-07-30">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The time duration between showing the app list sort education nudge and the
     first sort usage. This metric is recorded when app list sort is triggered
@@ -1464,8 +1464,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.SortDiscoveryDurationAfterEducationNudgeV2.{TabletOrClamshell}"
     units="ms" expires_after="2025-07-13">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The time duration between showing the app list sort education nudge and the
     first sort usage. This metric is recorded when app list sort is triggered
@@ -1479,8 +1479,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.SortOrderOnSessionStart.{TabletOrClamshell}"
     enum="AppListSortOrder" expires_after="2025-12-31">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The app list sort order preserved in the pref service. Triggered when the
     pref service for the new session is ready. Warning: this histogram was
@@ -1492,9 +1492,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.SuccessfulFirstUsageByNewUsers.{TabletOrClamshell}"
     enum="Boolean" expires_after="2025-12-31">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>gzadina@google.com</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Whether the user successfully used the launcher when they opened it for the
     first time. Successful usage entails launching an app, or search result from
@@ -1507,9 +1507,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.SuggestedContent.Enabled" enum="BooleanEnabled"
     expires_after="2026-05-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the user has enabled Suggested Content in the launcher. This
     is logged once per UMA upload, and only for any user that has the Suggested
@@ -1521,9 +1521,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppList.SystemInfoProvider.CrosHealthdProbeError.{ProbeErrorSourceStruct}"
     enum="CrosDiagnosticsCrosHealthdProbeError" expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records the ProbeError::ErrorType returned on request for
     {ProbeErrorSourceStruct}. Recorded on the event a request to cros_healthd
@@ -1539,9 +1539,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.SystemInfoProvider.Error.{ErrorSource}"
     enum="CrosDiagnosticsDataError" expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Records error type such as no data error, not a number error and expectation
     not met error when receiving system information including battery info,
@@ -1555,9 +1555,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.TimeToUserAction.{TabletOrClamshell}" units="ms"
     expires_after="2025-12-31">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>gzadina@google.com</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Amount of time passed from when the launcher was shown to the user
     performing a launcher workflow action, which includes launching an app from
@@ -1570,9 +1570,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.UserAction.{TabletOrClamshell}"
     enum="LauncherUserAction" expires_after="2026-03-15">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>gzadina@google.com</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Tracks different launcher worflow actions the user performs in the launcher.
     Logged when the user performs an action. Recorded for {TabletOrClamshell}.
@@ -1583,8 +1583,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.UserEvent.Query" enum="Boolean"
     expires_after="2023-07-31">
-  <owner>tby@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     Emits true when the user enters a query into the Chrome OS launcher search
     box. Entering any number of characters is considered only one query, but
@@ -1599,8 +1599,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.UserEvent.TypeAbandon{LauncherUISurface}"
     enum="AppListSearchResult" expires_after="2023-07-31">
-  <owner>tby@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     Emitted after an impression, if the user then closes the launcher or moves
     to a different view without launching any search result. This is emitted
@@ -1621,8 +1621,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.UserEvent.TypeImpression{LauncherUISurface}"
     enum="AppListSearchResult" expires_after="2023-07-31">
-  <owner>tby@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     When a set of results is displayed for 2 seconds and the user has probably
     seen it, or the user interacted with the results and has definitely seen it,
@@ -1649,8 +1649,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.UserEvent.TypeLaunch{LauncherUISurface}"
     enum="AppListSearchResult" expires_after="2023-07-31">
-  <owner>tby@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     Emitted after an impression, if the user launches a result. Records the type
     of the launched result. See Apps.AppList.UserEvent.TypeImpression for more
@@ -1670,9 +1670,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ZeroStateDriveProvider.Relevance" units="score"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Relevance score for a zero state Drive result in the results list. Logged
     whenever ItemSuggest is queried, once for each zero-state result created.
@@ -1684,9 +1684,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ZeroStateFileProvider.Latency" units="ms"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The time between sending a zero state query and receiving file
     recommendations back from the ZeroStateFileProvider.
@@ -1695,9 +1695,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ZeroStateFileProvider.Relevance" units="score"
     expires_after="2026-03-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     Relevance score for a zero state file result in suggestion chips or the
     results list. Logged once each time zero state is loaded.
@@ -1709,9 +1709,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ZeroStateResults.LaunchedItemType"
     enum="ZeroStateResultType" expires_after="2026-05-01">
-  <owner>chenjih@google.com</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chromeos-launcher-search@google.com</owner>
+  <owner>chenjih@9oo91e.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-launcher-search@9oo91e.qjz9zk</owner>
   <summary>
     The type of item that was launched from a zero state launcher search result.
   </summary>
@@ -1719,8 +1719,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppList.ZeroStateSuggestionOpenType"
     enum="AppListSearchResult" expires_after="2021-03-15">
-  <owner>jennyz@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>jennyz@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The type of the app list suggestion that was opened by user in zero state.
   </summary>
@@ -1728,9 +1728,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListAppLaunchedV2{AppListState}"
     enum="AppListLaunchedFrom" expires_after="2026-01-18">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The number of apps launched from the launcher and shelf for each launcher
     state. This is incremented each time an app is launched. Each bucket
@@ -1751,9 +1751,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListAppMovingType" enum="AppListAppMovingType"
     expires_after="2024-09-01">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The different ways to move an app in app list's apps grid. Logged when the
     app moving succeeds.
@@ -1762,8 +1762,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListAppTypeClicked" enum="AppListAppType"
     expires_after="2023-04-24">
-  <owner>charleszhao@chromium.org</owner>
-  <owner>pdyson@chromium.org</owner>
+  <owner>charleszhao@ch40m1um.qjz9zk</owner>
+  <owner>pdyson@ch40m1um.qjz9zk</owner>
   <summary>
     The type of app clicked in the launcher on ChromeOS, recorded after the icon
     is clicked, before it is launched.
@@ -1773,10 +1773,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppListBubble.{AppListPage}.AppLaunchesByCategory{ExperimentalArm}"
     enum="AppListAppCollections" expires_after="2025-05-18">
-  <owner>anasalazar@google.com</owner>
-  <owner>anooshree@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>anasalazar@9oo91e.qjz9zk</owner>
+  <owner>anooshree@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The number of apps launched from Apps Collection divided by category. This
     is incremented each time an app is launched. Each bucket represents a
@@ -1797,10 +1797,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppListBubble.{AppListPage}.AppLaunchesByEntity{ExperimentalArm}"
     enum="AppListEntity" expires_after="2026-02-01">
-  <owner>anasalazar@google.com</owner>
-  <owner>anooshree@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>anasalazar@9oo91e.qjz9zk</owner>
+  <owner>anooshree@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The number of apps launched from the bubble launcher for each apps page.
     This is incremented each time an app is launched. Each bucket represents the
@@ -1821,10 +1821,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppListBubble.{AppListPage}.AppLaunchesByVisibility.{Visibility}{ExperimentalArm}"
     enum="DefaultAppName" expires_after="2025-05-06">
-  <owner>anasalazar@google.com</owner>
-  <owner>anooshree@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>anasalazar@9oo91e.qjz9zk</owner>
+  <owner>anooshree@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user attempts to launch a particular Chrome OS app from the
     App List Bubble's {AppListPage}. The metric represents that the app is
@@ -1852,10 +1852,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.AppListBubble.{AppListPage}.AppVisibilityOnLauncherShown.{Visibility}{ExperimentalArm}"
     enum="DefaultAppName" expires_after="2025-05-06">
-  <owner>anasalazar@google.com</owner>
-  <owner>anooshree@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>anasalazar@9oo91e.qjz9zk</owner>
+  <owner>anooshree@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user opens the App List Bubble in clamshell mode. The metric
     represents that the app is located {Visibility} at launch moment. Each
@@ -1879,9 +1879,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListBubbleAppMovingType" enum="AppListAppMovingType"
     expires_after="2025-12-31">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>wcwang@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>wcwang@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The different ways to move an app in app list's apps grid, specifically for
     the scrollable apps grid in bubble launcher. Logged when the app moving
@@ -1892,9 +1892,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListBubbleCreationTime" units="ms"
     expires_after="2025-12-31">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>wcwang@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>wcwang@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time it takes to build the app list bubble UI. This is logged
     each time the app list bubble gets shown.. Warning: this histogram was
@@ -1904,9 +1904,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListBubbleShowSource" enum="AppListShowSource"
     expires_after="2025-12-31">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The number of times the different sources for showing the bubble app list
     are used. This is logged when the bubble app list is shown, which only
@@ -1918,9 +1918,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListContinueTaskOpenType.{TabletOrClamshell}"
     enum="AppListSearchResult" expires_after="2025-12-31">
-  <owner>anasalazar@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>anasalazar@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The type of app list continue search result that was opened by the user.
     This is gathered per continue section task opened. Warning: this histogram
@@ -1931,9 +1931,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListCreationTime" units="ms"
     expires_after="2025-04-27">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time it takes to build the app list UI. This is logged each
     time the app list is built from scratch. Warning: this histogram was expired
@@ -1943,8 +1943,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListDefaultSearchResultOpenType"
     enum="AppListSearchResult" expires_after="2023-04-17">
-  <owner>jennyz@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>jennyz@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The type of the default result opened by user by pressing ENTER key.
     Launcher UI shows suggested apps, recent queries, etc when user activates
@@ -1959,9 +1959,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListFolder.ShowHide.AnimationSmoothness" units="%"
     expires_after="2026-05-24">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>jamescook@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>jamescook@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Relative smoothness of animations of showing and hiding app list folder.
     100% represents ideally smooth 60 frames per second. 50% represents only 30
@@ -1976,9 +1976,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListFolderNameLength.{TabletOrClamshell}"
     units="characters" expires_after="2024-07-21">
-  <owner>mmourgos@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The folder name length in characters when an app list folder gets renamed.
     Logged when the folder name is changed and the texfield is no longer in
@@ -1988,9 +1988,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListFolderOpened" enum="AppListFolderOpened"
     expires_after="2024-06-30">
-  <owner>mmourgos@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times folders are opened in the app list. This is logged when
     the folder is clicked.
@@ -1999,10 +1999,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListHide.InputLatency" units="ms"
     expires_after="2025-12-31">
-  <owner>newcomer@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Elapsed time from the input event to hide the launcher UI. This is logged
     each time the launcher is dismissed by pressing search key, clicking shelf
@@ -2013,8 +2013,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListLauncherClickedSearchQueryLength"
     units="characters" expires_after="2025-02-10">
-  <owner>laurencom@chromium.org</owner>
-  <owner>tby@chromium.org</owner>
+  <owner>laurencom@ch40m1um.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <summary>
     Logs the length of user typed queries that result in launcher clicks.
     Emitted each time the user opens a launcher search result after typing a
@@ -2024,9 +2024,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListLauncherIssuedSearchQueryLength"
     units="characters" expires_after="2025-03-09">
-  <owner>jennyz@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>jennyz@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The UMA histogram that logs the length of user typed queries app list
     launcher issues to the search providers.
@@ -2035,8 +2035,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListOpenTime.{OpenMethod}" units="ms"
     expires_after="2023-06-26">
-  <owner>angusmclean@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>angusmclean@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <owner>src/ash/app_list/OWNERS</owner>
   <summary>
     The time a user spends with the AppList open after opening it using the
@@ -2055,9 +2055,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListPageSwitcherSource"
     enum="AppListPageSwitcherSource" expires_after="2025-07-13">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
   <summary>
     The source used to switch pages in the app list's app grid. Logged when the
     page switch succeeds.
@@ -2066,17 +2066,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListPlayStoreQueryState"
     enum="AppListPlayStoreQueryState" expires_after="2026-05-01">
-  <owner>tby@chromium.org</owner>
-  <owner>ypitsishin@google.com</owner>
-  <owner>chrome-knowledge-eng@google.com</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>ypitsishin@9oo91e.qjz9zk</owner>
+  <owner>chrome-knowledge-eng@9oo91e.qjz9zk</owner>
   <summary>The state of a Play Store app search request.</summary>
 </histogram>
 
 <histogram name="Apps.AppListRecommendedResponse"
     enum="ReinstallResponseParseResult" expires_after="2022-01-02">
-  <owner>napper@chromium.org</owner>
-  <owner>robsc@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>robsc@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     Response when parsing the recommended app list from Play Store for candidate
     app list, recorded every time a response from the play store is parsed in
@@ -2086,9 +2086,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListRecommendedResponse.Count" units="units"
     expires_after="2022-02-20">
-  <owner>napper@chromium.org</owner>
-  <owner>robsc@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>robsc@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     Number of responses from server in Apps.AppListRecommendedResponse.count
     when fetching appListRecommendded GetAppReinstallCandidates.
@@ -2097,9 +2097,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListRecommendedResponse.Latency" units="ms"
     expires_after="2022-02-27">
-  <owner>napper@chromium.org</owner>
-  <owner>robsc@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>robsc@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     Milliseconds elapsed to fetch appListRecommended GetAppReinstallCandidates.
   </summary>
@@ -2107,8 +2107,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListSearchAutocomplete" enum="SearchBoxTextMatch"
     expires_after="2024-04-28">
-  <owner>yulunwu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>yulunwu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The outcome of app list search attempting to autocomplete queries by
     matching user entered text with search result text. This metric is split by
@@ -2119,8 +2119,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListSearchQueryLengthV2.{TabletOrClamshell}"
     units="characters" expires_after="2023-10-01">
-  <owner>yulunwu@chromium.org</owner>
-  <owner>calamity@chromium.org</owner>
+  <owner>yulunwu@ch40m1um.qjz9zk</owner>
+  <owner>calamity@ch40m1um.qjz9zk</owner>
   <summary>
     The length of the app list search query when a result is opened. This is
     gathered per click of a search result in launcher search results UI.
@@ -2130,9 +2130,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListSearchResultOpenTypeV2.{TabletOrClamshell}"
     enum="AppListSearchResult" expires_after="2025-09-14">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
   <summary>
     The type of app list search result that was opened by the user. This is
     gathered per SearchResult opened. Only recorded for search results shown in
@@ -2143,9 +2143,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListShow.InputLatency" units="ms"
     expires_after="2024-03-05">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
   <summary>
     Elapsed time from the input event to show the launcher UI. This is logged
     each time the app list is shown by pressing search key, clicking shelf
@@ -2155,8 +2155,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppListShowSource" enum="AppListShowSource"
     expires_after="2025-07-13">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times the different sources for showing the app list are used.
     This is logged when the app list is shown. Does not count the app list shown
@@ -2168,8 +2168,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppsCount.{AppType}" units="Apps"
     expires_after="2026-05-03">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <component>1389907</component>
   <summary>
     The total number of installed {AppType} for each app type in Chrome OS. This
@@ -2182,8 +2182,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppsCountPerInstallReason.{AppType}.{InstallReason}"
     units="Apps" expires_after="2026-04-26">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <component>1389907</component>
   <summary>
     The total number of installed {AppType} for each app type {InstallReason} in
@@ -2198,7 +2198,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppShimRegistry.HmacKeyStore.LoadResult"
     enum="AppShimRegistryGetHmacKeyResult" expires_after="2026-08-26">
-  <owner>mek@chromium.org</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/OWNERS</owner>
   <summary>
     The result of loading the HMAC key from the app shim registry in the web
@@ -2209,7 +2209,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppShimRegistry.HmacKeyStore.SaveResult"
     enum="AppShimRegistrySaveHmacKeyResult" expires_after="2026-08-26">
-  <owner>mek@chromium.org</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/OWNERS</owner>
   <summary>
     The result of saving the HMAC key from the app shim registry in the web
@@ -2219,8 +2219,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.AppShimSignatureValidationResult"
     enum="WebAppShimSignatureValidationResult" expires_after="2026-05-24">
-  <owner>markrowe@chromium.org</owner>
-  <owner>chrome-platform-security-core@google.com</owner>
+  <owner>markrowe@ch40m1um.qjz9zk</owner>
+  <owner>chrome-platform-security-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of validating the code signature of a web app shim
     connecting to the browser on macOS.
@@ -2229,8 +2229,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.ArcGhostWindowLaunch" enum="Boolean"
     expires_after="2025-09-14">
-  <owner>nancylingwang@chromium.org</owner>
-  <owner>sstan@chromium.org</owner>
+  <owner>nancylingwang@ch40m1um.qjz9zk</owner>
+  <owner>sstan@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the ARC ghost window is launched when the ARC app are
     restored during the system startup phase.
@@ -2244,9 +2244,9 @@ chromium-metrics-reviews@google.com.
      keep these metrics alive until we stop monitoring
      performance of home launcher animations -->
 
-  <owner>tbarzic@chromium.org</owner>
-  <owner>jamescook@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>jamescook@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when the clamshell launcher {Transition} animation completes.
     Reports the smoothness of this animation. 100% represents the ideally smooth
@@ -2265,9 +2265,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.ContextMenuExecuteCommand.{ContextMenuFromApp}{Mode}"
     enum="ChromeOSUICommands" expires_after="2026-04-26">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times a certain command was executed by a context menu, split
     by whether the context menu came from an app, or another part of the system
@@ -2289,9 +2289,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.ContextMenuShowSourceV2.{AppUIComponent}.{TabletOrClamshell}"
     enum="MenuSourceType" expires_after="2025-08-10">
-  <owner>wcwang@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>wcwang@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The show source (touch, mouse, keyboard, etc) for a context menu. Split by
     the component from which the context menu originated. {AppUIComponent}
@@ -2302,9 +2302,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.ContextMenuUserJourneyTimeV2.{AppUIComponent}.{TabletOrClamshell}"
     units="ms" expires_after="2025-08-24">
-  <owner>wcwang@chromium.org</owner>
-  <owner>mmourgos@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>wcwang@ch40m1um.qjz9zk</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The user journey time for a ContextMenu, defined as the time between
     launching a context menu and the context menu's close callback being
@@ -2314,8 +2314,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.CreateShortcutIcon.Linux.Result"
     enum="WebAppCreateShortcutIconLinuxResult" expires_after="2026-04-26">
-  <owner>estade@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of creating shortcut image for web app on Linux. Note
     that this metric was expired between 2023-10-01 and 2024-05-03, so some data
@@ -2325,8 +2325,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.CreateShortcuts.Linux.Result"
     enum="WebAppCreateShortcutLinuxResult" expires_after="2026-05-09">
-  <owner>phillis@chromium.org</owner>
-  <owner>cmumford@chromium.org</owner>
+  <owner>phillis@ch40m1um.qjz9zk</owner>
+  <owner>cmumford@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result of creating shortcut for web app on Linux. Note that this
     metric was expired between 2024-01-14 and 2025-03-09 (it was briefly
@@ -2337,8 +2337,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.CreateShortcuts.Mac.CopyShortcutResult"
     enum="CopyShortcutResult" expires_after="2026-03-29">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of copying the app shortcut. This is recorded once for
     every shim that is attempted to be created when ad-hoc signing is used for
@@ -2348,8 +2348,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.CreateShortcuts.Mac.Result2"
     enum="WebAppCreateShortcutMacResult" expires_after="2026-05-24">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of creating shortcut for web app on MacOS.
   </summary>
@@ -2357,8 +2357,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.CreateShortcuts.Mac.UpdateSignatureResult"
     enum="UpdateSignatureResult" expires_after="2025-12-02">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of updating the app shortcut's signature. This is
     recorded when ad-hoc signing is used for web app shims.
@@ -2367,9 +2367,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.DefaultAppLaunch{DefaultAppLaunchSource}"
     enum="DefaultAppName" expires_after="2026-04-26">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <component>1389907</component>
   <summary>
     Records when a user attempts to launch a particular Chrome OS app.
@@ -2424,8 +2424,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.FileHandler.Registration.Linux.Result"
     enum="FileHandlerRegistrationLinuxResult" expires_after="2026-05-12">
-  <owner>estade@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of MIME info database update when enabling an app's use
     of the PWA File Handling API. Warning: this histogram was expired from M110
@@ -2435,8 +2435,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.FileHandler.Registration.Win.Result"
     enum="FileHandlerRegistrationWinResult" expires_after="2026-05-12">
-  <owner>estade@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of file handler registration for PWA on Windows. Warning:
     this histogram was expired from 2023-07-09 through 2025-05-12, data may be
@@ -2446,8 +2446,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.FileHandler.Unregistration.Linux.Result"
     enum="FileHandlerRegistrationLinuxResult" expires_after="2026-05-12">
-  <owner>estade@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of MIME info database update when disabling an app's use
     of the PWA File Handling API. Warning: this histogram was expired from M110
@@ -2457,9 +2457,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.FullRestoreTabCount" units="count"
     expires_after="2025-10-15">
-  <owner>dandersson@chromium.org</owner>
-  <owner>fanafan@chromium.org</owner>
-  <owner>chromeos-wm-corexp@google.com</owner>
+  <owner>dandersson@ch40m1um.qjz9zk</owner>
+  <owner>fanafan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-wm-corexp@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of tabs restored by full restore. Note that this is not
     recorded for lacros browsers.
@@ -2468,9 +2468,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.FullRestoreWindowCount2" units="count"
     expires_after="2026-04-26">
-  <owner>dandersson@chromium.org</owner>
-  <owner>fanafan@chromium.org</owner>
-  <owner>chromeos-wm-corexp@google.com</owner>
+  <owner>dandersson@ch40m1um.qjz9zk</owner>
+  <owner>fanafan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-wm-corexp@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of windows restored by full restore. Records 0 if the
     full restore file is empty, but we chose the always or ask every time
@@ -2486,9 +2486,9 @@ chromium-metrics-reviews@google.com.
      keep these metrics alive until we stop monitoring
      performance of home launcher animations -->
 
-  <owner>andrewxu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     Relative smoothness of animations of launcher transitions in tablet mode.
     100% represents ideally smooth 60 frames per second. 50% represents only 30
@@ -2517,15 +2517,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.IconLoadingMethod" enum="IconLoadingMethod"
     expires_after="2024-10-22">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>Records the app icon loading method when loading app icons.</summary>
 </histogram>
 
 <histogram name="Apps.Launcher.AppListSortClearAction.{TabletOrClamshell}"
     enum="AppListOrderUpdateEvent" expires_after="2025-12-31">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The events that reset the app list pref sort order. Triggered when the pref
     sort order is reset. Warning: this histogram was expired from M125 to
@@ -2536,8 +2536,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.Launcher.DragReorderAnimationSmoothness.{TabletOrClamshell}"
     units="%" expires_after="2026-04-26">
-  <owner>mmourgos@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when an app list drag reorder animation completes. Reports the
     smoothness of this animation. 100% represents the ideally smooth 60 frames
@@ -2548,8 +2548,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.Launcher.ProductivityReorderAction.{TabletOrClamshell}"
     enum="AppListSortOrder" expires_after="2025-04-13">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The user-set sort order of the productivity launcher. Triggered when the
     launcher is set with a new order. {TabletOrClamshell}
@@ -2559,8 +2559,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.Launcher.ProductivityReorderAnimationSmoothness.{TabletOrClamshell}"
     units="%" expires_after="2025-12-31">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when the app list sort reorder animation completes. Reports the
     smoothness of this animation. 100% represents the ideally smooth 60 frames
@@ -2571,8 +2571,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.MediaApp.Load.OtherOpenWindowCount" units="windows"
     expires_after="2026-02-15">
-  <owner>tapted@chromium.org</owner>
-  <owner>patricialor@chromium.org</owner>
+  <owner>tapted@ch40m1um.qjz9zk</owner>
+  <owner>patricialor@ch40m1um.qjz9zk</owner>
   <summary>
     The number of other media app windows that exist when a new media app window
     is created. Counts windows open with any supported file type, or in the
@@ -2582,8 +2582,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.NewUserFirstLauncherAction.{TabletOrClamshell}"
     enum="AppListLaunchedFrom" expires_after="2025-07-06">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     Records which launcher action a new user takes for the first time within a
     session. Launcher actions include the following: activating a launcher app,
@@ -2597,8 +2597,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.NoteTakingApp.DefaultLaunchResult"
     enum="NoteTakingAppLaunchResult" expires_after="2024-10-28">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     The result of attempting to launch a default note-taking app on Chrome OS.
     Only reported if the preferred app was unspecified or failed to launch.
@@ -2607,8 +2607,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.NoteTakingApp.PreferredLaunchResult"
     enum="NoteTakingAppLaunchResult" expires_after="2024-08-29">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     The result of attempting to launch the user-specified preferred note-taking
     app, if any, on Chrome OS.
@@ -2616,9 +2616,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Apps.NumberOfPages" units="page(s)" expires_after="2025-02-23">
-  <owner>mmourgos@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     The number of pages that users have in the top level apps grid of their
     Launcher. This metric is recorded every time the launcher is shown.
@@ -2627,8 +2627,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.OobeAppRecommendationsService.ServerResponseCodes"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-07-06">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     The combined http and net error codes the Almanac server responds with after
     a request is made during the Onboarding flow in ChromeOS OOBE when user
@@ -2639,8 +2639,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.OpenedAppListSearchResultFromSearchBoxV2.{AnyNonAppBrowserWindowOpenAndNotMinimized}"
     enum="AppListSearchResult" expires_after="2023-12-17">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     Records the opened launcher search results from the search box. Data is
     gathered when a search result is opened from the search box.
@@ -2660,9 +2660,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.PaginationTransition.AnimationSmoothness.TabletMode"
     units="%" expires_after="2024-04-16">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>wutao@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>wutao@ch40m1um.qjz9zk</owner>
   <summary>
     Relative smoothness of animations of launcher pagination transitions. 100%
     represents ideally smooth 60 frames per second. 50% represents only 30
@@ -2675,9 +2675,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.PaginationTransition.DragScroll.PresentationTime.MaxLatency.{TabletOrClamshell}"
     units="ms" expires_after="2023-12-17">
-  <owner>omrilio@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>omrilio@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     Maximum latecy reported during one drag to scroll operation on apps grid.
     {TabletOrClamshell}
@@ -2687,9 +2687,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.PaginationTransition.DragScroll.PresentationTime.{TabletOrClamshell}"
     units="ms" expires_after="2023-06-25">
-  <owner>omrilio@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>omrilio@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     Presentation time for the apps grid scrolling operation. This starts when
     drag starts by gesture and ends before the patination animation starts. The
@@ -2701,8 +2701,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.PromiseApp.LifecycleEvent"
     enum="PromiseAppLifecycleEvent" expires_after="2026-02-23">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how often each key lifecycle event occurs across all promise apps. A
     promise app is a temporary item in the Launcher/ Shelf which represents an
@@ -2713,8 +2713,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.PromiseApp.PromiseAppIconType" enum="PromiseAppIconType"
     expires_after="2026-02-23">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how often placeholder icons (as opposed to real app icons) are used
     across all promise apps. A promise app is a temporary item in the Launcher/
@@ -2726,8 +2726,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.PromiseApp.PromiseAppType" enum="PromiseAppType"
     expires_after="2026-02-23">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Records what app type a promise app is when the app installation
     successfully finishes. A promise app is a temporary item in the Launcher/
@@ -2739,7 +2739,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.QuickAppIconLoadTime" units="ms"
     expires_after="2024-05-19">
-  <owner>mmourgos@chromium.org</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
   <owner>src/ash/app_list/OWNERS</owner>
   <summary>
     The amount of time it takes for a quick app's icon to be loaded (The quick
@@ -2751,8 +2751,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.RestoreArcWindowCount" units="units"
     expires_after="2024-12-24">
-  <owner>nancylingwang@chromium.org</owner>
-  <owner>sstan@chromium.org</owner>
+  <owner>nancylingwang@ch40m1um.qjz9zk</owner>
+  <owner>sstan@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of restored ARC app windows in Chrome OS. This is logged
     during the system startup phase. This histogram is capped at 100; values
@@ -2762,9 +2762,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.RestoreBrowserResult" enum="RestoreTabResult"
     expires_after="2025-10-15">
-  <owner>dandersson@chromium.org</owner>
-  <owner>fanafan@chromium.org</owner>
-  <owner>chromeos-wm-corexp@google.com</owner>
+  <owner>dandersson@ch40m1um.qjz9zk</owner>
+  <owner>fanafan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-wm-corexp@9oo91e.qjz9zk</owner>
   <summary>
     Records the browser restore result, whether tabs can be restored, when the
     browser is restored during the system startup phase.
@@ -2773,9 +2773,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.RestoredAppLaunch" enum="AppType"
     expires_after="2026-04-26">
-  <owner>dandersson@chromium.org</owner>
-  <owner>fanafan@chromium.org</owner>
-  <owner>chromeos-wm-corexp@google.com</owner>
+  <owner>dandersson@ch40m1um.qjz9zk</owner>
+  <owner>fanafan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-wm-corexp@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of app launching restored grouped by app type, when the
     system startup.
@@ -2784,9 +2784,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.RestoreInitSetting" enum="RestoreSetting"
     expires_after="2026-04-26">
-  <owner>dandersson@chromium.org</owner>
-  <owner>fanafan@chromium.org</owner>
-  <owner>chromeos-wm-corexp@google.com</owner>
+  <owner>dandersson@ch40m1um.qjz9zk</owner>
+  <owner>fanafan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-wm-corexp@9oo91e.qjz9zk</owner>
   <summary>
     Records the restore apps and pages preference setting, when a profile is
     loaded.
@@ -2795,9 +2795,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.RestoreSetting" enum="RestoreSetting"
     expires_after="2026-04-26">
-  <owner>dandersson@chromium.org</owner>
-  <owner>fanafan@chromium.org</owner>
-  <owner>chromeos-wm-corexp@google.com</owner>
+  <owner>dandersson@ch40m1um.qjz9zk</owner>
+  <owner>fanafan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-wm-corexp@9oo91e.qjz9zk</owner>
   <summary>
     Records the restore apps and pages preference setting, when the preference
     setting is changed.
@@ -2806,8 +2806,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.RunningDuration.{AppType}" units="ms"
     expires_after="2026-05-03">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <component>1389907</component>
   <summary>
     Recorded the app running duration for {AppType} in Chrome OS. This is logged
@@ -2819,8 +2819,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.RunningPercentage.{AppType}" units="%"
     expires_after="2022-07-01">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the app running duration percentage for {AppType} in Chrome OS.
     This is logged when more than 24 hours pass after last log, or during the
@@ -2832,9 +2832,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.ScrollableShelf.AnimationSmoothness{HomeLauncherVisibility}"
     units="%" expires_after="2025-05-15">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>anasalazar@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>anasalazar@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     Relative smoothness of animations of the scrollable shelf when scrolling.
     100% represents ideally smooth 60 frames per second. 50% represents only 30
@@ -2853,9 +2853,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.ScrollableShelf.Drag.PresentationTime.MaxLatency{HomeLauncherVisibility}"
     units="ms" expires_after="2025-05-15">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>anasalazar@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>anasalazar@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     Maximum latency of the presentation time of the drag scroll in the
     scrollable shelf. {HomeLauncherVisibility}
@@ -2869,9 +2869,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.ScrollableShelf.Drag.PresentationTime{HomeLauncherVisibility}"
     units="ms" expires_after="2025-05-15">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>anasalazar@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>anasalazar@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <summary>
     Presentation time of the drag scroll in the scrollable shelf in
     milliseconds.
@@ -2887,9 +2887,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.SessionRestoreExitResult" enum="SessionRestoreExitResult"
     expires_after="2026-04-26">
-  <owner>dandersson@chromium.org</owner>
-  <owner>fanafan@chromium.org</owner>
-  <owner>chromeos-wm-corexp@google.com</owner>
+  <owner>dandersson@ch40m1um.qjz9zk</owner>
+  <owner>fanafan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-wm-corexp@9oo91e.qjz9zk</owner>
   <summary>
     Records the last session restore exit result. This is logged when the
     restoration process finishes during the system startup phase.
@@ -2898,9 +2898,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.SessionRestoreWindowCount"
     enum="SessionRestoreWindowCount" expires_after="2026-05-17">
-  <owner>dandersson@chromium.org</owner>
-  <owner>fanafan@chromium.org</owner>
-  <owner>chromeos-wm-corexp@google.com</owner>
+  <owner>dandersson@ch40m1um.qjz9zk</owner>
+  <owner>fanafan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-wm-corexp@9oo91e.qjz9zk</owner>
   <summary>
     Records the restored browser window count from session restore. This is
     logged when the restoration process finishes during the system startup
@@ -2910,8 +2910,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.StateTransition.AnimationSmoothness" units="%"
     expires_after="2024-06-30">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
   <owner>src/ash/app_list/OWNERS</owner>
   <summary>
     Relative smoothness of animations of tablet mode launcher state transitions.
@@ -2924,9 +2924,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.TimeBetweenAppInstallAndLaunch.{TabletOrClamshell}"
     units="ms" expires_after="2025-08-22">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>jamescook@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>jamescook@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     Time between when an app is installed and when the user launches the app.
     Recorded the first time the user launches the app. The clamshell or tablet
@@ -2938,8 +2938,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.TimeBetweenNewUserSessionActivationAndFirstLauncherAction.{TabletOrClamshell}"
     units="ms" expires_after="2024-04-17">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The time duration between session activation and the first launcher action
     on a new user session. Launcher actions include the following: activating a
@@ -2952,9 +2952,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.TimeDurationBetweenNewUserSessionActivationAndAppsCollectionShown"
     units="ms" expires_after="2026-02-20">
-  <owner>anasalazar@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
-  <owner>chromeos-launcher@google.com</owner>
+  <owner>anasalazar@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-launcher@9oo91e.qjz9zk</owner>
   <summary>
     The time duration between session activation and opening the Launcher with
     Apps Collections for the first time on a new user session. This metric is
@@ -2966,8 +2966,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Apps.TimeDurationBetweenNewUserSessionActivationAndFirstLauncherOpening.{TabletOrClamshell}"
     units="ms" expires_after="2024-12-29">
-  <owner>andrewxu@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>andrewxu@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The time duration between session activation and opening the Launcher for
     the first time on a new user session. This metric is recorded when a new
@@ -2977,8 +2977,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.UsageTime.{AppType}" units="ms"
     expires_after="2026-05-03">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <component>1389907</component>
   <summary>
     Records the amount of time that {AppType} were used in the last five minutes
@@ -2989,8 +2989,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Apps.UsageTimeV2.{AppTypeV2}" units="ms"
     expires_after="2026-05-03">
-  <owner>ovn@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>ovn@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <component>1389907</component>
   <summary>
     Records the amount of time that {AppTypeV2} were used in the last five

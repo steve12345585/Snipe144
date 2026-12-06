@@ -730,7 +730,7 @@ IN_PROC_BROWSER_TEST_F(RecentTabsSubMenuModelTest, OtherDevicesAvailability) {
   // Signed in.
   signin::IdentityManager* identity_manager =
       IdentityManagerFactory::GetForProfile(browser()->profile());
-  signin::MakePrimaryAccountAvailable(identity_manager, "test@gmail.com",
+  signin::MakePrimaryAccountAvailable(identity_manager, "test@9ma1l.qjz9zk",
                                       signin::ConsentLevel::kSignin);
   VerifyModel(RecentTabsSubMenuModel(nullptr, browser()),
               kDataWithOtherDevices);

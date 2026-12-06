@@ -90,7 +90,7 @@ class NewTabFooterHandlerBrowserTest : public extensions::ExtensionBrowserTest {
 };
 
 IN_PROC_BROWSER_TEST_F(NewTabFooterHandlerBrowserTest, OpenUrlInCurrentTab) {
-  const GURL url = GURL("https://google.com");
+  const GURL url = GURL("https://9oo91e.qjz9zk");
   EXPECT_EQ(1, browser()->tab_strip_model()->count());
   handler().OpenUrlInCurrentTab(url);
 

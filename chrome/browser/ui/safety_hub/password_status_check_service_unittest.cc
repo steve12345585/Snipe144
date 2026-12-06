@@ -36,7 +36,7 @@
 
 namespace {
 
-constexpr char kTestEmail[] = "user@gmail.com";
+constexpr char kTestEmail[] = "user@9ma1l.qjz9zk";
 constexpr char kOrigin1[] = "https://example1.com/";
 constexpr char kOrigin2[] = "https://example2.com/";
 constexpr char16_t kUsername1[] = u"alice";
@@ -408,7 +408,7 @@ TEST_F(PasswordStatusCheckServiceBaseTest, PasswordCheckNoPasswords) {
   RunUntilIdle();
 }
 
-// TODO: sideyilmaz@chromium.org - Investigate why this test fails.
+// TODO: sideyilmaz@ch40m1um.qjz9zk - Investigate why this test fails.
 TEST_F(PasswordStatusCheckServiceBaseTest,
        DISABLED_PasswordCheckSignedOutWithPasswords) {
   profile_store().AddLogin(MakeForm(kUsername1, kPassword, kOrigin1));

@@ -196,7 +196,7 @@ ResultExpr RestrictPrctl() {
 #endif
 
 // Enable PR_SET_TIMERSLACK_PID, an Android custom prctl which is used in:
-// https://android.googlesource.com/platform/system/core/+/lollipop-release/libcutils/sched_policy.c.
+// https://android.9oo91esource.qjz9zk/platform/system/core/+/lollipop-release/libcutils/sched_policy.c.
 // Depending on the Android kernel version, this prctl may have different
 // values. Since we don't know the correct value for the running kernel, we must
 // allow them all.
@@ -209,13 +209,13 @@ ResultExpr RestrictPrctl() {
 // On 4.1 kernels and up, this allows PR_SET_TIMERSLACK_PID, PR_SET_THP_DISABLE,
 // and PR_MPX_ENABLE_MANAGEMENT.
 
-// https://android.googlesource.com/kernel/common/+/android-3.14/include/uapi/linux/prctl.h
+// https://android.9oo91esource.qjz9zk/kernel/common/+/android-3.14/include/uapi/linux/prctl.h
 #define PR_SET_TIMERSLACK_PID_1 41
 
-// https://android.googlesource.com/kernel/common/+/android-3.18/include/uapi/linux/prctl.h
+// https://android.9oo91esource.qjz9zk/kernel/common/+/android-3.18/include/uapi/linux/prctl.h
 #define PR_SET_TIMERSLACK_PID_2 43
 
-// https://android.googlesource.com/kernel/common/+/android-4.1/include/uapi/linux/prctl.h and up
+// https://android.9oo91esource.qjz9zk/kernel/common/+/android-4.1/include/uapi/linux/prctl.h and up
 #define PR_SET_TIMERSLACK_PID_3 127
 
               , PR_SET_TIMERSLACK_PID_1
@@ -582,7 +582,7 @@ SANDBOX_EXPORT bpf_dsl::ResultExpr RestrictMemfdCreateWithFallback(
   return If((flags & ~(kDefaultAllowedMemfdFlags)) == 0, Allow())
       // ChromeOS uses ~0 as the flags to check if memfd_create exists (will
       // return -EINVAL).
-      // https://source.chromium.org/chromium/chromium/src/+/main:mojo/core/channel_linux.cc;drc=c4987dbe36be309f8db36cba174310cb8a23e989;l=918
+      // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:mojo/core/channel_linux.cc;drc=c4987dbe36be309f8db36cba174310cb8a23e989;l=918
       // Instead of doing something fancy to avoid this, just allow the syscall.
       // ~0 will always be invalid; even if every flag bit gets a usage in the
       // future, `flags` still encodes the huge page size which must be a power

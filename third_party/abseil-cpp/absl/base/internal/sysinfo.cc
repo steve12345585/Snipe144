@@ -88,7 +88,7 @@ DWORD Win32CountSetBits(ULONG_PTR bitMask) {
 
 // Returns the number of logical CPUs using GetLogicalProcessorInformation(), or
 // 0 if the number of processors is not available or can not be computed.
-// https://docs.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getlogicalprocessorinformation
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getlogicalprocessorinformation
 int Win32NumCPUs() {
 #pragma comment(lib, "kernel32.lib")
   using Info = SYSTEM_LOGICAL_PROCESSOR_INFORMATION;

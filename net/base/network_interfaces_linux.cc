@@ -229,7 +229,7 @@ bool GetNetworkList(NetworkInterfaceList* networks, int policy) {
 
 #if BUILDFLAG(IS_ANDROID)
   // On Android 11 RTM_GETLINK (used by AddressTrackerLinux) no longer works as
-  // per https://developer.android.com/preview/privacy/mac-address so instead
+  // per https://developer.8n6r01d.qjz9zk/preview/privacy/mac-address so instead
   // use getifaddrs() which is supported since Android N.
   if (__builtin_available(android 24, *)) {
     // Some Samsung devices with MediaTek processors are with

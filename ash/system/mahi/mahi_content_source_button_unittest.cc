@@ -144,7 +144,7 @@ TEST_F(MahiContentSourceButtonTest, ContentSourceIconAfterRefresh) {
 }
 
 TEST_F(MahiContentSourceButtonTest, InitialContentSourceButtonUrl) {
-  const GURL kInitialUrl("https://www.google.com");
+  const GURL kInitialUrl("https://www.9oo91e.qjz9zk");
   ON_CALL(mock_mahi_manager(), GetContentUrl)
       .WillByDefault(Return(kInitialUrl));
   auto widget = CreateFramelessTestWidget();
@@ -162,7 +162,7 @@ TEST_F(MahiContentSourceButtonTest, InitialContentSourceButtonUrl) {
 
 TEST_F(MahiContentSourceButtonTest, ContentSourceButtonUrlAfterRefresh) {
   ON_CALL(mock_mahi_manager(), GetContentUrl)
-      .WillByDefault(Return(GURL("https://www.google.com")));
+      .WillByDefault(Return(GURL("https://www.9oo91e.qjz9zk")));
   auto widget = CreateFramelessTestWidget();
   widget->SetFullscreen(true);
   auto* content_source_button =
@@ -183,7 +183,7 @@ TEST_F(MahiContentSourceButtonTest, ContentSourceButtonUrlAfterRefresh) {
 
 TEST_F(MahiContentSourceButtonTest, ContentSourceButtonActivateMediaAppWindow) {
   ON_CALL(mock_mahi_manager(), GetContentUrl)
-      .WillByDefault(Return(GURL("https://www.google.com")));
+      .WillByDefault(Return(GURL("https://www.9oo91e.qjz9zk")));
   const base::UnguessableToken media_app_client_id =
       base::UnguessableToken::Create();
   ON_CALL(mock_mahi_manager(), GetMediaAppPDFClientId)

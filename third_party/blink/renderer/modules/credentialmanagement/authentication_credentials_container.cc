@@ -1167,7 +1167,7 @@ DOMException* AuthenticatorStatusToDOMException(
           "Public-key credentials are only available to HTTPS origins with "
           "valid certificates, HTTP origins that fall under 'localhost', or "
           "pages served from an extension. See "
-          "https://chromium.googlesource.com/chromium/src/+/main/content/"
+          "https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/"
           "browser/webauth/origins.md for details");
     case AuthenticatorStatus::BAD_RELYING_PARTY_ID:
       return MakeGarbageCollected<DOMException>(
@@ -1859,7 +1859,7 @@ AuthenticationCredentialsContainer::create(
               "default algorithm identifiers: ES256 and RS256. This can "
               "result in registration failures on incompatible "
               "authenticators. See "
-              "https://chromium.googlesource.com/chromium/src/+/main/"
+              "https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/"
               "content/browser/webauth/pub_key_cred_params.md for details"));
     }
   }

@@ -16,7 +16,7 @@
 
 namespace {
 
-const char kDefaultTestUrl[] = "https://google.com";
+const char kDefaultTestUrl[] = "https://9oo91e.qjz9zk";
 
 class TestMultiTabLoadingPageLoadMetricsObserver
     : public MultiTabLoadingPageLoadMetricsObserver {

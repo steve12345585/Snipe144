@@ -433,13 +433,13 @@ TEST_F(MessagingBackendServiceImplTest, TestActivityLogAcceptsMaxLength) {
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
                                             Eq(GaiaId("gaia_1"))))
       .WillRepeatedly(
-          Return(CreatePartialMember(GaiaId("gaia_1"), "gaia1@gmail.com",
+          Return(CreatePartialMember(GaiaId("gaia_1"), "gaia1@9ma1l.qjz9zk",
                                      "Display Name", "Given Name 1")));
   EXPECT_CALL(*mock_data_sharing_service_,
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
                                             Eq(GaiaId("gaia_2"))))
       .WillRepeatedly(
-          Return(CreatePartialMember(GaiaId("gaia_2"), "gaia2@gmail.com",
+          Return(CreatePartialMember(GaiaId("gaia_2"), "gaia2@9ma1l.qjz9zk",
                                      "Display Name 2", "Given Name 2")));
 
   ActivityLogQueryParams params;
@@ -494,13 +494,13 @@ TEST_F(MessagingBackendServiceImplTest, TestActivityLogCollaborationEvents) {
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
                                             Eq(GaiaId("gaia_1"))))
       .WillRepeatedly(
-          Return(CreatePartialMember(GaiaId("gaia_1"), "gaia1@gmail.com",
+          Return(CreatePartialMember(GaiaId("gaia_1"), "gaia1@9ma1l.qjz9zk",
                                      "Display Name 1", "Given Name 1")));
   EXPECT_CALL(*mock_data_sharing_service_,
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
                                             Eq(GaiaId("gaia_2"))))
       .WillRepeatedly(Return(CreatePartialMember(
-          GaiaId("gaia_2"), "gaia2@gmail.com", "Display Name 2", "")));
+          GaiaId("gaia_2"), "gaia2@9ma1l.qjz9zk", "Display Name 2", "")));
 
   tab_groups::SavedTabGroup tab_group =
       CreateSharedTabGroup(collaboration_group_id);
@@ -520,11 +520,11 @@ TEST_F(MessagingBackendServiceImplTest, TestActivityLogCollaborationEvents) {
             activity_log[1].collaboration_event);
 
   EXPECT_EQ(u"Given Name 1 joined the group", activity_log[0].title_text);
-  EXPECT_EQ(u"gaia1@gmail.com", activity_log[0].description_text);
+  EXPECT_EQ(u"gaia1@9ma1l.qjz9zk", activity_log[0].description_text);
   EXPECT_EQ(u"Display Name 2 left the group", activity_log[1].title_text);
-  EXPECT_EQ(u"gaia2@gmail.com", activity_log[1].description_text);
+  EXPECT_EQ(u"gaia2@9ma1l.qjz9zk", activity_log[1].description_text);
   // We should also fill in the MessageAttribution.
-  EXPECT_EQ("gaia2@gmail.com",
+  EXPECT_EQ("gaia2@9ma1l.qjz9zk",
             activity_log[1].activity_metadata.affected_user->email);
 }
 
@@ -572,7 +572,7 @@ TEST_F(MessagingBackendServiceImplTest, TestTabActivityLogCollaborationEvents) {
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
                                             Eq(GaiaId("gaia_1"))))
       .WillRepeatedly(
-          Return(CreatePartialMember(GaiaId("gaia_1"), "gaia1@gmail.com",
+          Return(CreatePartialMember(GaiaId("gaia_1"), "gaia1@9ma1l.qjz9zk",
                                      "Display Name", "Given Name 1")));
 
   std::vector<tab_groups::SavedTabGroup> all_groups = {tab_group};
@@ -746,7 +746,7 @@ TEST_F(MessagingBackendServiceImplTest, TestActivityLogTabGroupEvents) {
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
                                             Eq(GaiaId("gaia_2"))))
       .WillRepeatedly(
-          Return(CreatePartialMember(GaiaId("gaia_2"), "gaia2@gmail.com",
+          Return(CreatePartialMember(GaiaId("gaia_2"), "gaia2@9ma1l.qjz9zk",
                                      "Display Name", "Given Name 2")));
 
   std::vector<tab_groups::SavedTabGroup> all_groups = {tab_group};
@@ -1524,13 +1524,13 @@ TEST_F(MessagingBackendServiceImplTest, TestActivityLogTabEvents) {
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
                                             Eq(GaiaId("gaia_1"))))
       .WillRepeatedly(
-          Return(CreatePartialMember(GaiaId("gaia_1"), "gaia1@gmail.com",
+          Return(CreatePartialMember(GaiaId("gaia_1"), "gaia1@9ma1l.qjz9zk",
                                      "Display Name 1", "Given Name 1")));
   EXPECT_CALL(*mock_data_sharing_service_,
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
                                             Eq(GaiaId("gaia_2"))))
       .WillRepeatedly(
-          Return(CreatePartialMember(GaiaId("gaia_2"), "gaia2@gmail.com",
+          Return(CreatePartialMember(GaiaId("gaia_2"), "gaia2@9ma1l.qjz9zk",
                                      "Display Name 1", "Given Name 2")));
   EXPECT_CALL(*mock_data_sharing_service_,
               GetPossiblyRemovedGroupMember(Eq(collaboration_group_id),
@@ -1555,7 +1555,7 @@ TEST_F(MessagingBackendServiceImplTest, TestActivityLogTabEvents) {
   EXPECT_EQ(u"example.com", activity_log[0].description_text);
   EXPECT_EQ(u"Given Name 1 added a tab", activity_log[0].title_text);
   EXPECT_EQ(u"5m ago", activity_log[0].time_delta_text);
-  EXPECT_EQ("gaia1@gmail.com",
+  EXPECT_EQ("gaia1@9ma1l.qjz9zk",
             activity_log[0].activity_metadata.triggering_user->email);
 
   // Verify tab 2.
@@ -1566,7 +1566,7 @@ TEST_F(MessagingBackendServiceImplTest, TestActivityLogTabEvents) {
   EXPECT_EQ(u"example2.com", activity_log[1].description_text);
   EXPECT_EQ(u"Given Name 2 changed a tab", activity_log[1].title_text);
   EXPECT_EQ(u"10h ago", activity_log[1].time_delta_text);
-  EXPECT_EQ("gaia2@gmail.com",
+  EXPECT_EQ("gaia2@9ma1l.qjz9zk",
             activity_log[1].activity_metadata.triggering_user->email);
 
   // Verify tab 3.
@@ -1577,7 +1577,7 @@ TEST_F(MessagingBackendServiceImplTest, TestActivityLogTabEvents) {
   EXPECT_EQ(u"example3.com", activity_log[2].description_text);
   EXPECT_EQ(u"Given Name 2 removed a tab", activity_log[2].title_text);
   EXPECT_EQ(u"20d ago", activity_log[2].time_delta_text);
-  EXPECT_EQ("gaia2@gmail.com",
+  EXPECT_EQ("gaia2@9ma1l.qjz9zk",
             activity_log[2].activity_metadata.triggering_user->email);
 
   // Verify tab 4.

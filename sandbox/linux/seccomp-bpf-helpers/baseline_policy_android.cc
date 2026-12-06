@@ -77,10 +77,10 @@ ResultExpr RestrictAndroidIoctl(bool allow_userfaultfd_ioctls) {
 
   // ANDROID_ALARM_GET_TIME(ANDROID_ALARM_ELAPSED_REALTIME), a legacy interface
   // for getting clock information from /dev/alarm. It was removed in Android O
-  // (https://android-review.googlesource.com/c/221812), and it can be safely
+  // (https://android-review.9oo91esource.qjz9zk/c/221812), and it can be safely
   // blocked in earlier releases because there is a fallback. Constant expanded
   // from
-  // https://cs.android.com/android/platform/superproject/+/android-7.0.0_r1:external/kernel-headers/original/uapi/linux/android_alarm.h;l=57.
+  // https://cs.8n6r01d.qjz9zk/android/platform/superproject/+/android-7.0.0_r1:external/kernel-headers/original/uapi/linux/android_alarm.h;l=57.
   // The size is a `struct timespec`, which has a different width on 32- and
   // 64-bit systems, so handle both.
   const unsigned int kAndroidAlarmGetTimeElapsedRealtime32 = 0x40086134;

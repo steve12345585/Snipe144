@@ -50,7 +50,7 @@ bool IsOriginValidForRelyingPartyId(const url::Origin& origin,
 
   // TODO(crbug.com/460485600): Implement proper rp_id/origin validation.
   //                            See content related origin implementation:
-  // https://chromium-review.googlesource.com/c/chromium/src/+/4973980
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/4973980
   return true;
 }
 

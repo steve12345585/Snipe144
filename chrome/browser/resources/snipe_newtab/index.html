@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="snipe-arch" content="x86">
+  <title>New Tab — Snipe</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/product_logo_32.png">
+  <link rel="stylesheet" href="style.css">
+  <!-- Version comes from navigator.userAgent (Snipe/…); do not bake a release number here. -->
+  <script>window.SNIPE_VERSION = "";</script>
+</head>
+<body>
+  <div class="splash">
+    <header class="splash__header">
+      <img
+        class="splash__logo"
+        src="assets/snipe.png"
+        width="360"
+        height="131"
+        alt="Snipe"
+      >
+      <form class="search" id="snipe-search-form" action="https://snipesearch.com/search" method="get" role="search">
+        <input
+          class="search__input"
+          id="snipe-search"
+          type="search"
+          name="q"
+          placeholder="Search with SnipeSearch…"
+          autocomplete="off"
+          enterkeyhint="search"
+        >
+        <button class="search__submit" type="submit">Search</button>
+      </form>
+    </header>
+
+    <main class="splash__main" id="tile-sections">
+      <section class="section" id="section-social">
+        <h2 class="section__title">Social</h2>
+        <div class="tile-grid">
+          <a class="tile" href="https://toot.snipesearch.co.uk/@tootsnipe" title="Toot Snipe — toot.snipesearch.co.uk" rel="noopener">
+            <img class="tile__icon" src="icons/toot.snipesearch.co.uk.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">Toot Snipe</span>
+            <span class="tile__engine">(Mastodon)</span>
+          </a>
+          <a class="tile" href="https://diaspora.snipesearch.net/" title="Snipe Diaspora — diaspora.snipesearch.net" rel="noopener">
+            <img class="tile__icon" src="icons/diaspora.snipesearch.net.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">Snipe Diaspora</span>
+            <span class="tile__engine">(Diaspora)</span>
+          </a>
+          <a class="tile" href="https://snipe.pics/" title="Snipe Pics — snipe.pics" rel="noopener">
+            <img class="tile__icon" src="icons/snipe.pics.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">Snipe Pics</span>
+            <span class="tile__engine">(Pixelfed)</span>
+          </a>
+          <a class="tile" href="https://www.snipesocial.co.uk/" title="SnipeSocial — snipesocial.co.uk" rel="noopener">
+            <img class="tile__icon" src="icons/snipesocial.co.uk.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSocial</span>
+          </a>
+          <a class="tile" href="https://ttwrite.4up.eu" title="TTWrite — ttwrite.4up.eu" rel="noopener">
+            <img class="tile__icon" src="icons/ttwrite.4up.eu.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">TTWrite</span>
+          </a>
+          <a class="tile" href="https://snipesearch.video/" title="SnipeSearch Video — snipesearch.video" rel="noopener">
+            <img class="tile__icon" src="icons/snipesearch.video.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSearch Video</span>
+            <span class="tile__engine">(PeerTube)</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="section-services">
+        <h2 class="section__title">Services</h2>
+        <div class="tile-grid">
+          <a class="tile" href="https://snipesearch.com/" title="SnipeSearch — snipesearch.com" rel="noopener">
+            <img class="tile__icon" src="icons/snipesearch.com.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSearch</span>
+          </a>
+          <a class="tile" href="https://adclick.snipesearch.co.uk/" title="Snipe Adclicks — adclick.snipesearch.co.uk" rel="noopener">
+            <img class="tile__icon" src="icons/adclick.snipesearch.co.uk.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">Snipe Adclicks</span>
+          </a>
+          <a class="tile" href="https://snipeoffice.org/" title="SnipeOffice — snipeoffice.org" rel="noopener">
+            <img class="tile__icon" src="icons/snipeoffice.org.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeOffice</span>
+          </a>
+          <a class="tile" href="https://ark.snipesearch.net/platforms/SNIPE" title="SnipeSearch Ark — Extensions for Snipe" rel="noopener">
+            <img class="tile__icon" src="icons/ark.snipesearch.net.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSearch Ark</span>
+          </a>
+          <a class="tile" href="https://maps.snipesearch.net/viewer/home" title="SnipeSearch Maps — maps.snipesearch.net" rel="noopener">
+            <img class="tile__icon" src="icons/maps.snipesearch.net.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSearch Maps</span>
+          </a>
+          <a class="tile" href="https://snipesearch.asia/" title="SnipeSearch Asia — snipesearch.asia" rel="noopener">
+            <img class="tile__icon" src="icons/snipesearch.asia.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSearch Asia</span>
+          </a>
+          <a class="tile" href="https://snipesearch.info/" title="SnipeSearch Info — snipesearch.info" rel="noopener">
+            <img class="tile__icon" src="icons/snipesearch.info.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSearch Info</span>
+          </a>
+          <a class="tile" href="https://snipe.email/" title="Snipe Email — snipe.email" rel="noopener">
+            <img class="tile__icon" src="icons/snipe.email.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">Snipe Email</span>
+          </a>
+          <a class="tile" href="https://8kflikz.com/" title="8KFlikz — 8kflikz.com" rel="noopener">
+            <img class="tile__icon" src="icons/8kflikz.com.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">8KFlikz</span>
+          </a>
+          <a class="tile" href="https://thesterlinggazette.com/" title="The Sterling Gazette — thesterlinggazette.com" rel="noopener">
+            <img class="tile__icon" src="icons/thesterlinggazette.com.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">Sterling Gazette</span>
+          </a>
+          <a class="tile" href="https://music.snipesearch.net/" title="SnipeSearch Music — music.snipesearch.net" rel="noopener">
+            <img class="tile__icon" src="icons/music.snipesearch.net.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSearch Music</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="section-resources">
+        <h2 class="section__title">Resources</h2>
+        <div class="tile-grid">
+          <a class="tile" href="https://play.snipesearch.co.uk/" title="Snipe Play — play.snipesearch.co.uk" rel="noopener">
+            <img class="tile__icon" src="icons/play.snipesearch.co.uk.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">Snipe Play</span>
+            <span class="tile__engine">(Flash games)</span>
+          </a>
+          <a class="tile" href="https://movies.snipesearch.co.uk/" title="SnipeSearch Movies — movies.snipesearch.co.uk" rel="noopener">
+            <img class="tile__icon" src="icons/movies.snipesearch.co.uk.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">SnipeSearch Movies</span>
+          </a>
+          <a class="tile" href="https://support.snipesearch.co.uk/" title="Snipe Support — support.snipesearch.co.uk" rel="noopener">
+            <img class="tile__icon" src="icons/support.snipesearch.co.uk.png" width="36" height="36" alt="" loading="lazy">
+            <span class="tile__label">Snipe Support</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="splash__footer">
+      <p class="splash__footer-line">
+        © 2026 <a href="https://snipesearch.org/" rel="noopener">Snipe Group Limited</a>
+        · Covent Garden, London
+      </p>
+      <p class="splash__footer-line">
+        <button class="footer__btn" id="snipe-update-check" type="button">
+          Check for updates
+        </button>
+        <span class="footer__version" id="snipe-version-label" aria-hidden="true"></span>
+      </p>
+    </footer>
+  </div>
+  <script src="snipe.js" defer></script>
+</body>
+</html>
+

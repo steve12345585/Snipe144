@@ -18,7 +18,7 @@ class MetricsServiceAccessorDelegateImpl
 
   // SupervisedUserMetricsService::MetricsServiceAccessorDelegate:
   // Note: all new calls to this method should get a review from
-  // chromium-metrics-reviews@google.com
+  // chromium-metrics-reviews@9oo91e.qjz9zk
   void RegisterSyntheticFieldTrial(std::string_view trial_name,
                                    std::string_view group_name) override;
 };

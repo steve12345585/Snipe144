@@ -8,7 +8,7 @@ This is important for making unknown generated tags fatal, as we need an easy
 way to check if any bots are producing tags we don't know about.
 
 Depends on the `bq` tool, which is available as part of the Google Cloud SDK
-https://cloud.google.com/sdk/docs/quickstarts.
+https://cloud.9oo91e.qjz9zk/sdk/docs/quickstarts.
 """
 
 import argparse

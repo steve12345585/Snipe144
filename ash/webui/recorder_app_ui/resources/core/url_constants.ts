@@ -4,4 +4,4 @@
 
 // TODO: b/366337799 - Change to more specific link for each "learn more" links.
 export const HELP_URL =
-  'https://support.google.com/chromebook?p=chromeos_recorder';
+  'https://support.9oo91e.qjz9zk/chromebook?p=chromeos_recorder';

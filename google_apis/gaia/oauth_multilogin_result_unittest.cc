@@ -86,7 +86,7 @@ constexpr char kResponseWithEncryptedCookiesFormat[] =
             {
               "name":"SID",
               "value":"%s",
-              "domain":".google.com",
+              "domain":".9oo91e.qjz9zk",
               "path":"/",
               "isSecure":true,
               "isHttpOnly":false,
@@ -96,7 +96,7 @@ constexpr char kResponseWithEncryptedCookiesFormat[] =
             {
               "name":"SAPISID",
               "value":"%s",
-              "host":"google.com",
+              "host":"9oo91e.qjz9zk",
               "path":"/",
               "isSecure":false,
               "isHttpOnly":true,
@@ -107,7 +107,7 @@ constexpr char kResponseWithEncryptedCookiesFormat[] =
             {
               "name":"APISID",
               "value":"%s",
-              "host":"google.com",
+              "host":"9oo91e.qjz9zk",
               "path":"/",
               "isSecure":false,
               "isHttpOnly":true,
@@ -147,7 +147,7 @@ TEST(OAuthMultiloginResultTest, TryParseCookiesFromValue) {
             {
               "name":"SAPISID",
               "value":"vAlUe2",
-              "host":"google.com",
+              "host":"9oo91e.qjz9zk",
               "path":"/",
               "isSecure":false,
               "isHttpOnly":true,
@@ -201,7 +201,7 @@ TEST(OAuthMultiloginResultTest, TryParseCookiesFromValue) {
           /*httponly=*/false, net::CookieSameSite::UNSPECIFIED,
           net::CookiePriority::COOKIE_PRIORITY_HIGH),
       *CanonicalCookie::CreateUnsafeCookieForTesting(
-          "SAPISID", "vAlUe2", "google.com", "/", time_now, time_now,
+          "SAPISID", "vAlUe2", "9oo91e.qjz9zk", "/", time_now, time_now,
           expiration_time, time_now, /*secure=*/false,
           /*httponly=*/true, net::CookieSameSite::LAX_MODE,
           net::CookiePriority::COOKIE_PRIORITY_HIGH),
@@ -602,7 +602,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "SID",
       "value": "FAKE_SID_VALUE",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": false,
       "isHttpOnly": false,
@@ -612,7 +612,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Secure-1PSID",
       "value": "FAKE___Secure-1PSID",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -622,7 +622,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Secure-3PSID",
       "value": "FAKE___Secure-3PSID_VALUE",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -633,7 +633,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "HSID",
       "value": "FAKE_HSID_VALUE",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": false,
       "isHttpOnly": true,
@@ -643,7 +643,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "SSID",
       "value": "FAKE_SID_VALUE",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -653,7 +653,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "APISID",
       "value": "FAKE_APISID_VALUE",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": false,
       "isHttpOnly": false,
@@ -663,7 +663,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "SAPISID",
       "value": "FAKE_APISID_VALUE",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": false,
@@ -673,7 +673,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Secure-1PAPISID",
       "value": "FAKE___Secure-1PAPISID_VALUE",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": false,
@@ -683,7 +683,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Secure-3PAPISID",
       "value": "FAKE___Secure-3PAPISID_VALUE",
-      "domain": ".youtube.com",
+      "domain": ".y0u1ub3.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": false,
@@ -694,7 +694,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "SID",
       "value": "FAKE_SID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": false,
       "isHttpOnly": false,
@@ -704,7 +704,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Secure-1PSID",
       "value": "FAKE___Secure-1PSID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -714,7 +714,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Secure-3PSID",
       "value": "FAKE___Secure-3PSID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -725,7 +725,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "LSID",
       "value": "FAKE_LSID_VALUE",
-      "host": "accounts.google.com",
+      "host": "accounts.9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -735,7 +735,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Host-1PLSID",
       "value": "FAKE___Host-1PLSID_VALUE",
-      "host": "accounts.google.com",
+      "host": "accounts.9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -745,7 +745,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Host-3PLSID",
       "value": "FAKE___Host-3PLSID_VALUE",
-      "host": "accounts.google.com",
+      "host": "accounts.9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -756,7 +756,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "HSID",
       "value": "FAKE_HSID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": false,
       "isHttpOnly": true,
@@ -766,7 +766,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "SSID",
       "value": "FAKE_SAPISID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -776,7 +776,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "APISID",
       "value": "FAKE_APISID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": false,
       "isHttpOnly": false,
@@ -786,7 +786,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "SAPISID",
       "value": "FAKE_APISID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": false,
@@ -796,7 +796,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Secure-1PAPISID",
       "value": "FAKE___Secure-1PAPISID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": false,
@@ -806,7 +806,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Secure-3PAPISID",
       "value": "FAKE___Secure-3PAPISID_VALUE",
-      "domain": ".google.com",
+      "domain": ".9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": false,
@@ -817,7 +817,7 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "name": "__Host-GAPS",
       "value": "FAKE___Host-GAPS_VALUE",
-      "host": "accounts.google.com",
+      "host": "accounts.9oo91e.qjz9zk",
       "path": "/",
       "isSecure": true,
       "isHttpOnly": true,
@@ -829,8 +829,8 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "type": "PERSON_ACCOUNT",
       "display_name": "PERSON_1",
-      "display_email": "person_1@gmail.com",
-      "photo_url": "https://lh3.googleusercontent.com/.../photo.jpg",
+      "display_email": "person_1@9ma1l.qjz9zk",
+      "photo_url": "https://lh3.9oo91eusercontent.qjz9zk/.../photo.jpg",
       "selected": false,
       "default_user": true,
       "authuser": 0,
@@ -841,8 +841,8 @@ TEST(OAuthMultiloginResultTest, ParseRealResponseFromGaia_2021_10) {
     {
       "type": "PERSON_ACCOUNT",
       "display_name": "PERSON_2",
-      "display_email": "bling.person_2@gmail.com",
-      "photo_url": "https://lh3.googleusercontent.com/.../photo.jpg",
+      "display_email": "bling.person_2@9ma1l.qjz9zk",
+      "photo_url": "https://lh3.9oo91eusercontent.qjz9zk/.../photo.jpg",
       "selected": false,
       "default_user": false,
       "authuser": 1,
@@ -953,7 +953,7 @@ TEST(OAuthMultiloginResultTest, ParseCookiesIgnoresDecryptor) {
             {
               "name":"SID",
               "value":"%s",
-              "domain":".google.com",
+              "domain":".9oo91e.qjz9zk",
               "path":"/",
               "isSecure":true,
               "isHttpOnly":false,
@@ -963,7 +963,7 @@ TEST(OAuthMultiloginResultTest, ParseCookiesIgnoresDecryptor) {
             {
               "name":"SAPISID",
               "value":"%s",
-              "host":"google.com",
+              "host":"9oo91e.qjz9zk",
               "path":"/",
               "isSecure":false,
               "isHttpOnly":true,
@@ -1049,7 +1049,7 @@ TEST(OAuthMultiloginResultTest, NoDeviceBoundSessionInfo) {
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1089,7 +1089,7 @@ TEST(OAuthMultiloginResultTest, ReuseExistingDeviceBoundSession) {
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1142,7 +1142,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewDeviceBoundSession) {
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1153,7 +1153,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewDeviceBoundSession) {
             {
               "name": "__Secure-Google-Cookie",
               "value": "secure-google-cookie-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1174,7 +1174,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewDeviceBoundSession) {
                     "type": "cookie",
                     "name": "__Secure-1PSIDTS",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -1212,7 +1212,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewDeviceBoundSession) {
                                   Field(&Credential::name, "__Secure-1PSIDTS"),
                                   Field(&Credential::scope,
                                         AllOf(Field(&Scope::domain,
-                                                    ".google.com"),
+                                                    ".9oo91e.qjz9zk"),
                                               Field(&Scope::path, "/")))))))))),
           AllOf(Field(&DeviceBoundSession::is_device_bound, true),
                 Field(&DeviceBoundSession::domain, kGoogle))));
@@ -1244,7 +1244,7 @@ TEST(OAuthMultiloginResultTest, GetDeviceBoundSessionsToRegister) {
                     "type": "cookie",
                     "name": "__Secure-1PSIDTS",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -1342,7 +1342,7 @@ TEST(OAuthMultiloginResultTest, IsNotDeviceBoundSession) {
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1391,7 +1391,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewDeviceBoundSessionInvalidPayload) {
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1411,7 +1411,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewDeviceBoundSessionInvalidPayload) {
                     "type": "cookie",
                     "name": "__Secure-1PSIDTS",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -1452,7 +1452,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewStandardDeviceBoundSession) {
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1463,7 +1463,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewStandardDeviceBoundSession) {
             {
               "name": "__Secure-Google-Cookie",
               "value": "secure-google-cookie-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1481,12 +1481,12 @@ TEST(OAuthMultiloginResultTest, RegisterNewStandardDeviceBoundSession) {
                 "session_identifier": "id",
                 "refresh_url": "/RotateBoundCookies",
                 "scope": {
-                  "origin": "https://google.com",
+                  "origin": "https://9oo91e.qjz9zk",
                   "include_site": true,
                   "scope_specification" : [
                     {
                       "type": "include",
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   ]
@@ -1494,7 +1494,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewStandardDeviceBoundSession) {
                 "credentials": [{
                   "type": "cookie",
                   "name": "__Secure-1PSIDTS",
-                  "attributes": "Domain=.google.com; Path=/; Secure"
+                  "attributes": "Domain=.9oo91e.qjz9zk; Path=/; Secure"
                 }]
               }
             }
@@ -1523,12 +1523,12 @@ TEST(OAuthMultiloginResultTest, RegisterNewStandardDeviceBoundSession) {
                   Field(
                       &RegisterBoundSessionPayload::scope,
                       AllOf(
-                          Field(&SessionScope::origin, "https://google.com"),
+                          Field(&SessionScope::origin, "https://9oo91e.qjz9zk"),
                           Field(&SessionScope::include_site, true),
                           Field(&SessionScope::specifications,
                                 UnorderedElementsAre(AllOf(
                                     Field(&Scope::type, Scope::Type::kInclude),
-                                    Field(&Scope::domain, ".google.com"),
+                                    Field(&Scope::domain, ".9oo91e.qjz9zk"),
                                     Field(&Scope::path, "/")))))),
                   Field(
                       &RegisterBoundSessionPayload::credentials,
@@ -1536,7 +1536,7 @@ TEST(OAuthMultiloginResultTest, RegisterNewStandardDeviceBoundSession) {
                           Field(&Credential::name, "__Secure-1PSIDTS"),
                           Field(&Credential::type, "cookie"),
                           Field(&Credential::attributes,
-                                "Domain=.google.com; Path=/; Secure"))))))))));
+                                "Domain=.9oo91e.qjz9zk; Path=/; Secure"))))))))));
 
   histogram_tester.ExpectUniqueSample(
       "Signin.BoundSessionCredentials.OAuthMultilogin.UnknownDomain",
@@ -1562,12 +1562,12 @@ TEST(OAuthMultiloginResultTest, GetStandardDeviceBoundSessionsToRegister) {
                 "session_identifier": "id",
                 "refresh_url": "/RotateBoundCookies",
                 "scope": {
-                  "origin": "https://google.com",
+                  "origin": "https://9oo91e.qjz9zk",
                   "include_site": true,
                   "scope_specification" : [
                     {
                       "type": "include",
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   ]
@@ -1575,7 +1575,7 @@ TEST(OAuthMultiloginResultTest, GetStandardDeviceBoundSessionsToRegister) {
                 "credentials": [{
                   "type": "cookie",
                   "name": "__Secure-1PSIDTS",
-                  "attributes": "Domain=.google.com; Path=/; Secure"
+                  "attributes": "Domain=.9oo91e.qjz9zk; Path=/; Secure"
                 }]
               }
             },
@@ -1620,7 +1620,7 @@ TEST(OAuthMultiloginResultTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1631,7 +1631,7 @@ TEST(OAuthMultiloginResultTest,
             {
               "name": "__Secure-Google-Cookie",
               "value": "secure-google-cookie-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -1649,14 +1649,14 @@ TEST(OAuthMultiloginResultTest,
                 "session_identifier": "id",
                 "refresh_url": "/RotateBoundCookies",
                 "scope": {
-                  "origin": "https://google.com",
+                  "origin": "https://9oo91e.qjz9zk",
                   "include_site": true,
                   "scope_specification" : [ "malformed" ]
                 },
                 "credentials": [{
                   "type": "cookie",
                   "name": "__Secure-1PSIDTS",
-                  "attributes": "Domain=.google.com; Path=/; Secure"
+                  "attributes": "Domain=.9oo91e.qjz9zk; Path=/; Secure"
                 }]
               }
             }

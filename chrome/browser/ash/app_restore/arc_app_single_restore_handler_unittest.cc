@@ -21,7 +21,7 @@ namespace ash::app_restore {
 
 namespace {
 
-constexpr char kTestProfileName[] = "user@gmail.com";
+constexpr char kTestProfileName[] = "user@9ma1l.qjz9zk";
 
 std::unique_ptr<TestingProfileManager> CreateTestingProfileManager() {
   auto profile_manager = std::make_unique<TestingProfileManager>(

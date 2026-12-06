@@ -116,7 +116,7 @@ class ArcVolumeMounterBridgeTest : public testing::Test {
 
     // Set a non-empty fake user ID.
     ArcServiceManager::Get()->set_account_id(
-        AccountId::FromUserEmail("test@gmail.com"));
+        AccountId::FromUserEmail("test@9ma1l.qjz9zk"));
 
     // Assume ARC++ P by default to simplify test cases that check sending mount
     // point information to ARC.

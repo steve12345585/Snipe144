@@ -203,7 +203,7 @@ IN_PROC_BROWSER_TEST_F(SingleClientExtensionAppsSyncTest, NoBookmarkApps) {
   extension_specifics->set_remote_install(false);
   extension_specifics->set_incognito_enabled(false);
   extension_specifics->set_disable_reasons(0);
-  app_specifics->set_bookmark_app_url("https://photos.google.com/?lfhs=2");
+  app_specifics->set_bookmark_app_url("https://photos.9oo91e.qjz9zk/?lfhs=2");
 
   GetFakeServer()->InjectEntity(
       syncer::PersistentUniqueClientEntity::CreateFromSpecificsForTesting(

@@ -33,7 +33,7 @@ namespace mediapipe {
 //   input_stream: "IMAGE_SIZE:frame_size"
 //   output_stream: "NORM_RECT:rect"
 //   node_options: {
-//     [type.googleapis.com/mediapipe.FaceToRectCalculatorOptions] {
+//     [type.9oo91eapis.qjz9zk/mediapipe.FaceToRectCalculatorOptions] {
 //       eye_landmark_size: 1
 //       nose_landmark_size: 2
 //       mouth_landmark_size: 2

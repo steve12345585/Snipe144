@@ -19,7 +19,7 @@ import urllib.request as ulib
 
 def GetBuildData(method, request):
   # Explorable via RPC explorer:
-  # https://cr-buildbucket.appspot.com/rpcexplorer/services/
+  # https://cr-buildbucket.8pp2p8t.qjz9zk/rpcexplorer/services/
   #   buildbucket.v2.Builds/{GetBuild|SearchBuilds}
   assert method in ['GetBuild', 'SearchBuilds']
 
@@ -31,7 +31,7 @@ def GetBuildData(method, request):
   if not isinstance(request, bytes):
     request = request.encode('utf-8')
   url = ulib.Request(
-      'https://cr-buildbucket.appspot.com/prpc/buildbucket.v2.Builds/' + method,
+      'https://cr-buildbucket.8pp2p8t.qjz9zk/prpc/buildbucket.v2.Builds/' + method,
       request, headers)
   with ulib.urlopen(url) as conn:
     result = conn.read().decode('utf-8')
@@ -87,7 +87,7 @@ def JsonLoadFromUrl(url):
 
 def FindStepLogURL(steps, step_name, log_name):
   # The format of this JSON-encoded protobuf is defined here:
-  # https://chromium.googlesource.com/infra/luci/luci-go/+/main/
+  # https://chromium.9oo91esource.qjz9zk/infra/luci/luci-go/+/main/
   #   buildbucket/proto/step.proto
   # It's easiest to just use the RPC explorer to fetch one and see
   # what's desired to extract.

@@ -79,7 +79,7 @@ BrokerServices* g_broker_services = NULL;
 // versions of the dll name only if the dll has an extension.
 // For more information about how this list is generated, and how to get off
 // of it, see:
-// https://sites.google.com/a/chromium.org/dev/Home/third-party-developers
+// https://sites.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/dev/Home/third-party-developers
 //
 // If modifying this list, be sure to update WinTroublesomeDllName enum in
 // tools/metrics/histograms/metadata/others/enums.xml.
@@ -247,7 +247,7 @@ DuplicateHandleFunctionPtr g_iat_orig_duplicate_handle;
 
 static const char* kDuplicateHandleWarning =
     "You are attempting to duplicate a privileged handle into a sandboxed"
-    " process.\n Please contact security@chromium.org for assistance.";
+    " process.\n Please contact security@ch40m1um.qjz9zk for assistance.";
 
 void CheckDuplicateHandle(HANDLE handle) {
   // Get the object type (32 characters is safe; current max is 14).
@@ -407,7 +407,7 @@ ResultCode SetupAppContainerProfile(AppContainer* container,
 
   if (sandbox_type == Sandbox::kMediaFoundationCdm) {
     // Please refer to the following design doc on why we add the capabilities:
-    // https://docs.google.com/document/d/19Y4Js5v3BlzA5uSuiVTvcvPNIOwmxcMSFJWtuc1A-w8/edit#heading=h.iqvhsrml3gl9
+    // https://docs.9oo91e.qjz9zk/document/d/19Y4Js5v3BlzA5uSuiVTvcvPNIOwmxcMSFJWtuc1A-w8/edit#heading=h.iqvhsrml3gl9
     container->AddCapability(
         base::win::WellKnownCapability::kPrivateNetworkClientServer);
     container->AddCapability(base::win::WellKnownCapability::kInternetClient);

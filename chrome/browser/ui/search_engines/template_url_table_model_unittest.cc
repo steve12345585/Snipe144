@@ -54,8 +54,8 @@ class OrderByManagedAndAlphabeticallyTest : public testing::Test {
 
 // Test basic alphabetical sorting
 TEST_F(OrderByManagedAndAlphabeticallyTest, BasicAlphabeticalSorting) {
-  auto google = CreateTemplateURL(u"Google", u"google.com",
-                                  "https://google.com/search?q={searchTerms}");
+  auto google = CreateTemplateURL(u"Google", u"9oo91e.qjz9zk",
+                                  "https://9oo91e.qjz9zk/search?q={searchTerms}");
   auto bing = CreateTemplateURL(u"Bing", u"bing.com",
                                 "https://bing.com/search?q={searchTerms}");
   auto yahoo = CreateTemplateURL(u"Yahoo", u"yahoo.com",
@@ -88,8 +88,8 @@ TEST_F(OrderByManagedAndAlphabeticallyTest, ManagedEnginesFirst) {
 // Test sorting within managed and non-managed groups
 TEST_F(OrderByManagedAndAlphabeticallyTest, SortingWithinGroups) {
   auto managed_google =
-      CreateTemplateURL(u"Google", u"google.com",
-                        "https://google.com/search?q={searchTerms}", true);
+      CreateTemplateURL(u"Google", u"9oo91e.qjz9zk",
+                        "https://9oo91e.qjz9zk/search?q={searchTerms}", true);
   auto managed_bing = CreateTemplateURL(
       u"Bing", u"bing.com", "https://bing.com/search?q={searchTerms}", true);
   auto regular_yahoo =
@@ -112,7 +112,7 @@ TEST_F(OrderByManagedAndAlphabeticallyTest, SortingWithinGroups) {
 // Test case-insensitive sorting
 TEST_F(OrderByManagedAndAlphabeticallyTest, CaseInsensitiveSorting) {
   auto lower_google = CreateTemplateURL(
-      u"google", u"google.com", "https://google.com/search?q={searchTerms}");
+      u"google", u"9oo91e.qjz9zk", "https://9oo91e.qjz9zk/search?q={searchTerms}");
   auto upper_bing = CreateTemplateURL(
       u"BING", u"bing.com", "https://bing.com/search?q={searchTerms}");
 
@@ -124,7 +124,7 @@ TEST_F(OrderByManagedAndAlphabeticallyTest, CaseInsensitiveSorting) {
 // Test Unicode string handling
 TEST_F(OrderByManagedAndAlphabeticallyTest, UnicodeStringHandling) {
   auto ascii_engine = CreateTemplateURL(
-      u"Google", u"google.com", "https://google.com/search?q={searchTerms}");
+      u"Google", u"9oo91e.qjz9zk", "https://9oo91e.qjz9zk/search?q={searchTerms}");
   auto unicode_engine = CreateTemplateURL(
       u"Яндекс", u"yandex.ru", "https://yandex.ru/search?q={searchTerms}");
   auto accented_engine = CreateTemplateURL(

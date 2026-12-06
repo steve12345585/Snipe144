@@ -1055,7 +1055,7 @@ TEST_F(AddressSuggestionGeneratorTest,
       features::kAutofillEnableSupportForNameAndEmail);
 
   AutofillProfile profile_account_name_email = test::GetFullProfile();
-  profile_account_name_email.SetRawInfo(EMAIL_ADDRESS, u"hoa@gmail.com");
+  profile_account_name_email.SetRawInfo(EMAIL_ADDRESS, u"hoa@9ma1l.qjz9zk");
 
   test_api(profile_account_name_email)
       .set_record_type(AutofillProfile::RecordType::kAccountNameEmail);
@@ -1321,8 +1321,8 @@ TEST_P(
     CreateSuggestionsFromProfiles_SuggestionsNeedMoreLabelsForDifferentiation) {
   AutofillProfile profile1 = test::GetFullProfile();
   AutofillProfile profile2 = test::GetFullProfile();
-  profile1.SetRawInfo(EMAIL_ADDRESS, u"hoa@gmail.com");
-  profile2.SetRawInfo(EMAIL_ADDRESS, u"pham@gmail.com");
+  profile1.SetRawInfo(EMAIL_ADDRESS, u"hoa@9ma1l.qjz9zk");
+  profile2.SetRawInfo(EMAIL_ADDRESS, u"pham@9ma1l.qjz9zk");
 
   // The only difference between the two profiles is the email address.
   // That's why the email address is part of the differentiating label.
@@ -1337,8 +1337,8 @@ TEST_P(
           {profile1, profile2}, {NAME_FULL, ADDRESS_HOME_STREET_ADDRESS},
           SuggestionType::kAddressEntry, triggering_field_type, ignored),
       ElementsAre(
-          AllOf(EqualLabels({{full_form_filling_label + u"hoa@gmail.com"}})),
-          AllOf(EqualLabels({{full_form_filling_label + u"pham@gmail.com"}}))));
+          AllOf(EqualLabels({{full_form_filling_label + u"hoa@9ma1l.qjz9zk"}})),
+          AllOf(EqualLabels({{full_form_filling_label + u"pham@9ma1l.qjz9zk"}}))));
 }
 
 // The logic which adds the country as a differentiating label is slightly
@@ -1464,7 +1464,7 @@ TEST_F(AddressSuggestionGeneratorTest,
 
   // Simulate that `PlusAddressSuggestionGenerator` fetched a plus address.
   std::vector<SuggestionGenerator::SuggestionData> plus_address_data;
-  plus_address_data.emplace_back(PlusAddress("email_override@gmail.com"));
+  plus_address_data.emplace_back(PlusAddress("email_override@9ma1l.qjz9zk"));
   base::flat_map<SuggestionGenerator::SuggestionDataSource,
                  std::vector<SuggestionGenerator::SuggestionData>>
       all_suggestion_data;
@@ -1478,7 +1478,7 @@ TEST_F(AddressSuggestionGeneratorTest,
                   FillingProduct::kAddress,
                   testing::ElementsAre(
                       EqualsSuggestion(SuggestionType::kAddressEntry,
-                                       u"email_override@gmail.com"),
+                                       u"email_override@9ma1l.qjz9zk"),
                       EqualsSuggestion(SuggestionType::kSeparator),
                       EqualsSuggestion(SuggestionType::kManageAddress)))));
   generator.GenerateSuggestions(form_data, field, form_structure.get(),

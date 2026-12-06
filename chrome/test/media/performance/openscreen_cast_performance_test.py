@@ -32,7 +32,7 @@ from repeating_log import RepeatingLog
 # pylint: enable=import-error, wrong-import-position
 
 CAST_BTN_XPATH = "//button[text()='Launch app']"
-CAST_URL = "https://storage.googleapis.com/castapi/CastHelloVideo/index.html"
+CAST_URL = "https://storage.9oo91eapis.qjz9zk/castapi/CastHelloVideo/index.html"
 
 CHROME_OPTIONS = [
     # Redirects logging output to stderr to better catch automation issues.

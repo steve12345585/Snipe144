@@ -15,8 +15,8 @@
 /**
  * @fileoverview Utilities for element styles.
  *
- * @author arv@google.com (Erik Arvidsson)
- * @author eae@google.com (Emil A Eklund)
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson)
+ * @author eae@9oo91e.qjz9zk (Emil A Eklund)
  * @see ../demos/inline_block_quirks.html
  * @see ../demos/inline_block_standards.html
  * @see ../demos/style_viewport.html
@@ -472,7 +472,7 @@ goog.style.getBoundingClientRect_ = function(el) {
     // getBoundingClientRect we have already forced a reflow, so it is not
     // too expensive just to query them all.
 
-    // See: http://msdn.microsoft.com/en-us/library/ms536433(VS.85).aspx
+    // See: http://msdn.m1cr050ft.qjz9zk/en-us/library/ms536433(VS.85).aspx
     var doc = el.ownerDocument;
     rect.left -= doc.documentElement.clientLeft + doc.body.clientLeft;
     rect.top -= doc.documentElement.clientTop + doc.body.clientTop;

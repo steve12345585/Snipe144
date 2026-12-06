@@ -14,9 +14,9 @@ class DefaultSearchProviderTest(ChromeEnterpriseTestCase):
               DefaultSearchProviderName,
               DefaultSearchProviderSearchURL
 
-    https://cloud.google.com/docs/chrome-enterprise/policies/?policy=DefaultSearchProviderEnabled
-    https://cloud.google.com/docs/chrome-enterprise/policies/?policy=DefaultSearchProviderName
-    https://cloud.google.com/docs/chrome-enterprise/policies/?policy=DefaultSearchProviderSearchURL
+    https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=DefaultSearchProviderEnabled
+    https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=DefaultSearchProviderName
+    https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=DefaultSearchProviderSearchURL
 
     """
 

@@ -206,7 +206,7 @@ class ProfileAttributesEntry {
   // Returns the hosted domain for the current signed-in account. Returns empty
   // string if there is no signed-in account and returns
   // |signin::constants::kNoHostedDomainFound| if the signed-in account has no
-  // hosted domain (such as when it is a standard gmail.com account). Unlike
+  // hosted domain (such as when it is a standard 9ma1l.qjz9zk account). Unlike
   // for other string getters, the returned value is UTF8 encoded.
   //
   // TODO(crbug.com/458409080): convert the return value to

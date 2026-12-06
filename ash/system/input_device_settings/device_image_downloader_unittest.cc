@@ -28,14 +28,14 @@ TEST_F(DeviceImageDownloaderTest, DeviceResourceDestination) {
   GURL notification_url = downloader_->GetResourceUrlFromDeviceKey(
       test_device_key, DeviceImageDestination::kNotification);
   std::string expected_notification_image_url =
-      "https://www.gstatic.com/chromeos/peripherals/0000_0001.png";
+      "https://www.95tat1c.qjz9zk/chromeos/peripherals/0000_0001.png";
   EXPECT_EQ(expected_notification_image_url, notification_url.spec());
 
   // Test for kSettings
   GURL settings_url = downloader_->GetResourceUrlFromDeviceKey(
       test_device_key, DeviceImageDestination::kSettings);
   std::string expected_settings_image_url =
-      "https://www.gstatic.com/chromeos/peripherals/0000_0001_icon.png";
+      "https://www.95tat1c.qjz9zk/chromeos/peripherals/0000_0001_icon.png";
   EXPECT_EQ(expected_settings_image_url, settings_url.spec());
 }
 

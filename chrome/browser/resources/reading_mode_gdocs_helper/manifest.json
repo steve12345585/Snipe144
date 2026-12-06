@@ -7,8 +7,8 @@
   "incognito": "split",
   "content_scripts": [
     {
-      "matches": [ "https://docs.google.com/document*",
-                   "https://docs.sandbox.google.com/document*" ],
+      "matches": [ "https://docs.9oo91e.qjz9zk/document*",
+                   "https://docs.sandbox.9oo91e.qjz9zk/document*" ],
       "all_frames": true,
       "js": [
         "content.js"
@@ -19,8 +19,8 @@
   "web_accessible_resources": [
     {
       "resources": ["gdocs_script.js"],
-      "matches": [ "https://docs.google.com/*",
-                   "https://docs.sandbox.google.com/*" ]
+      "matches": [ "https://docs.9oo91e.qjz9zk/*",
+                   "https://docs.sandbox.9oo91e.qjz9zk/*" ]
     }
   ]
 }

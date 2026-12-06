@@ -40,7 +40,7 @@ enum class TextEditCommand;
 
 #if BUILDFLAG(IS_WIN)
 // Mirrors `dwFlags` for ITextStoreACP::GetACPFromPoint:
-// https://learn.microsoft.com/en-us/windows/win32/api/textstor/nf-textstor-itextstoreacp-getacpfrompoint
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/textstor/nf-textstor-itextstoreacp-getacpfrompoint
 enum class IndexFromPointFlags : uint8_t {
   kNone = 0,
   // Mirror of: GXFPF_ROUND_NEAREST
@@ -395,7 +395,7 @@ class COMPONENT_EXPORT(UI_BASE_IME) TextInputClient {
 #if BUILDFLAG(IS_WIN)
   // Notifies accessibility about active composition. This API is currently
   // only defined for TSF which is available only on Windows
-  // https://docs.microsoft.com/en-us/windows/desktop/api/UIAutomationCore/
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/api/UIAutomationCore/
   // nf-uiautomationcore-itexteditprovider-getactivecomposition
   // It notifies the composition range, composition text and whether the
   // composition has been committed or not.

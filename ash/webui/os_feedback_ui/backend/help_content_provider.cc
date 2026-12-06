@@ -43,9 +43,9 @@ using ::ash::os_feedback_ui::mojom::SearchResponse;
 using ::ash::os_feedback_ui::mojom::SearchResponsePtr;
 
 constexpr char kHelpContentProviderUrl[] =
-    "https://scone-pa.clients6.google.com/v1/search/list?key=";
+    "https://scone-pa.clients6.9oo91e.qjz9zk/v1/search/list?key=";
 
-constexpr char kGoogleSupportSiteUrl[] = "https://support.google.com";
+constexpr char kGoogleSupportSiteUrl[] = "https://support.9oo91e.qjz9zk";
 
 // We need to drop items in different languages from the device language.
 // Therefore, we request more items in search request in order to return
@@ -78,7 +78,7 @@ const net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "cros-device-enablement@google.com"
+              email: "cros-device-enablement@9oo91e.qjz9zk"
             }
           }
           user_data {

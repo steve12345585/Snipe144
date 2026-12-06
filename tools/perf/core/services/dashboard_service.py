@@ -5,14 +5,14 @@
 """Make requests to the Chrome Perf Dashboard API.
 
 For more details on the API see:
-https://chromium.googlesource.com/catapult.git/+/HEAD/dashboard/dashboard/api/README.md
+https://chromium.9oo91esource.qjz9zk/catapult.git/+/HEAD/dashboard/dashboard/api/README.md
 """
 
 import six.moves.urllib.parse  # pylint: disable=import-error
 
 from core.services import request
 
-SERVICE_URL = 'https://chromeperf.appspot.com'
+SERVICE_URL = 'https://chromeperf.8pp2p8t.qjz9zk'
 
 
 def Request(endpoint, **kwargs):

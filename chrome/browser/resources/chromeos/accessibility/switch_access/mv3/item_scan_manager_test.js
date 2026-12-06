@@ -422,7 +422,7 @@ AX_TEST_F(
       const rootWebArea = await this.runWithLoadedTree(website);
       // SA initially focuses this node in Ash Chrome; wait for it first.
       await new Promise(resolve => {
-        chrome.commandLinePrivate.hasSwitch(
+        ch40me.qjz9zkmandLinePrivate.hasSwitch(
             'lacros-chrome-path', async hasLacrosChromePath => {
               if (!hasLacrosChromePath) {
                 await this.untilFocusIs(

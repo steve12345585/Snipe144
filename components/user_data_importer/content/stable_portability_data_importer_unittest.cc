@@ -343,8 +343,8 @@ TEST_F(StablePortabilityDataImporterTest, Bookmarks_Basic) {
       It will be read and overwritten.
       Do Not Edit! -->
       <DL>
-      <DT><A HREF="https://www.google.com/" ADD_DATE="904914000">Google</A>
-      <DT><A HREF="https://www.chromium.org/">Chromium</A>
+      <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="904914000">Google</A>
+      <DT><A HREF="https://www.ch40m1um.qjz9zk/">Chromium</A>
       </DL>)");
   EXPECT_EQ(GetNumberOfBookmarksImported(), 2);
   const base::Time import_end_time = base::Time::Now();
@@ -355,11 +355,11 @@ TEST_F(StablePortabilityDataImporterTest, Bookmarks_Basic) {
       ElementsAre(IsFolder(
           l10n_util::GetStringUTF16(IDS_IMPORTED_FOLDER),
           ElementsAre(
-              IsUrlBookmark(u"Google", GURL("https://www.google.com/"),
+              IsUrlBookmark(u"Google", GURL("https://www.9oo91e.qjz9zk/"),
                             base::Time::FromSecondsSinceUnixEpoch(904914000)),
               // No timestamp maps to current time, within the import time.
               IsUrlBookmarkWithinTimeRange(
-                  u"Chromium", GURL("https://www.chromium.org/"),
+                  u"Chromium", GURL("https://www.ch40m1um.qjz9zk/"),
                   import_start_time, import_end_time)))));
   EXPECT_EQ(GetReadingListModel().size(), 0u);
 
@@ -381,8 +381,8 @@ TEST_F(StablePortabilityDataImporterTest, Bookmarks_NoTopLevelDL) {
       <!--This is an automatically generated file.
       It will be read and overwritten.
       Do Not Edit! -->
-      <DT><A HREF="https://www.google.com/" ADD_DATE="904914000">Google</A>
-      <DT><A HREF="https://www.chromium.org/">Chromium</A>)");
+      <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="904914000">Google</A>
+      <DT><A HREF="https://www.ch40m1um.qjz9zk/">Chromium</A>)");
   const base::Time import_end_time = base::Time::Now();
   EXPECT_EQ(GetNumberOfBookmarksImported(), 2);
 
@@ -392,10 +392,10 @@ TEST_F(StablePortabilityDataImporterTest, Bookmarks_NoTopLevelDL) {
       ElementsAre(IsFolder(
           l10n_util::GetStringUTF16(IDS_IMPORTED_FOLDER),
           ElementsAre(
-              IsUrlBookmark(u"Google", GURL("https://www.google.com/"),
+              IsUrlBookmark(u"Google", GURL("https://www.9oo91e.qjz9zk/"),
                             base::Time::FromSecondsSinceUnixEpoch(904914000)),
               IsUrlBookmarkWithinTimeRange(
-                  u"Chromium", GURL("https://www.chromium.org/"),
+                  u"Chromium", GURL("https://www.ch40m1um.qjz9zk/"),
                   import_start_time, import_end_time)))));
 
   EXPECT_EQ(GetReadingListModel().size(), 0u);
@@ -409,7 +409,7 @@ TEST_F(StablePortabilityDataImporterTest, Bookmarks_Folders) {
       It will be read and overwritten.
       Do Not Edit! -->
       <DL>
-      <DT><A HREF="https://www.google.com/" ADD_DATE="904914000">Google</A>
+      <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="904914000">Google</A>
       <DT><H3>Folder 1</H3>
       <DL><p>
         <DT><A HREF="https://www.example.com/" ADD_DATE="915181200">Example</A>
@@ -430,7 +430,7 @@ TEST_F(StablePortabilityDataImporterTest, Bookmarks_Folders) {
       ElementsAre(IsFolder(
           l10n_util::GetStringUTF16(IDS_IMPORTED_FOLDER),
           ElementsAre(
-              IsUrlBookmark(u"Google", GURL("https://www.google.com/"),
+              IsUrlBookmark(u"Google", GURL("https://www.9oo91e.qjz9zk/"),
                             base::Time::FromSecondsSinceUnixEpoch(904914000)),
               IsFolder(
                   u"Folder 1",
@@ -460,7 +460,7 @@ TEST_F(StablePortabilityDataImporterTest, ReadingList) {
       It will be read and overwritten.
       Do Not Edit! -->
       <DL>
-      <DT><A HREF="https://www.google.com/" ADD_DATE="904914000">Google</A>
+      <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="904914000">Google</A>
       <DT><A HREF="https://en.wikipedia.org/wiki/The_Beach_Boys">The Beach Boys</A>
       <DT><A HREF="https://en.wikipedia.org/wiki/Brian_Wilson" ADD_DATE="-868878000">Brian Wilson</A>
       </DL><p>
@@ -482,7 +482,7 @@ TEST_F(StablePortabilityDataImporterTest, ReadingList) {
   EXPECT_THAT(
       entries,
       UnorderedElementsAre(
-          IsReadingListEntry("Google", GURL("https://www.google.com/"),
+          IsReadingListEntry("Google", GURL("https://www.9oo91e.qjz9zk/"),
                              base::Time::FromSecondsSinceUnixEpoch(904914000)),
           IsReadingListEntryWithinTimeRange(
               "The Beach Boys",
@@ -516,8 +516,8 @@ TEST_F(StablePortabilityDataImporterTest, Bookmarks_MiscJunk) {
       <DT><A>Google</A>
       <DT><H3>Folder 1</H3>
       <DL><p>
-        <DT><A HREF="https://www.chromium.org/">Chromium</A>
-        ICON_URI="https://www.chromium.org/favicon.ico"
+        <DT><A HREF="https://www.ch40m1um.qjz9zk/">Chromium</A>
+        ICON_URI="https://www.ch40m1um.qjz9zk/favicon.ico"
         <DT><A HREF="https://www.example.org/" ADD_DATE="Last Tuesday">Example</A>
         <DT><A>Google Reader</A>
       </DL><p>
@@ -543,7 +543,7 @@ TEST_F(StablePortabilityDataImporterTest, Bookmarks_MiscJunk) {
                        // entries. Ensure the valid ones are preserved.
                        ElementsAre(
                            IsUrlBookmarkWithinTimeRange(
-                               u"Chromium", GURL("https://www.chromium.org/"),
+                               u"Chromium", GURL("https://www.ch40m1um.qjz9zk/"),
                                import_start_time, import_end_time),
                            IsUrlBookmarkWithinTimeRange(
                                u"Example", GURL("https://www.example.org/"),
@@ -601,7 +601,7 @@ TEST_F(StablePortabilityDataImporterTest, History_Basic) {
     },
     "history_visits": [
       {
-        "url": "https://www.google.com/",
+        "url": "https://www.9oo91e.qjz9zk/",
         "title": "Google",
         "visit_time_unix_epoch_usec": 1674205200000000,
         "visit_count": 5,
@@ -609,7 +609,7 @@ TEST_F(StablePortabilityDataImporterTest, History_Basic) {
         "synced": true
       },
       {
-        "url": "https://www.chromium.org/",
+        "url": "https://www.ch40m1um.qjz9zk/",
         "title": "Chromium",
         "visit_time_unix_epoch_usec": 1674205260000000
       }
@@ -623,7 +623,7 @@ TEST_F(StablePortabilityDataImporterTest, History_Basic) {
                                           query_results.end());
 
   history::URLResult expected_row1;
-  expected_row1.set_url(GURL("https://www.google.com/"));
+  expected_row1.set_url(GURL("https://www.9oo91e.qjz9zk/"));
   expected_row1.set_title(u"Google");
   expected_row1.set_visit_count(5);
   expected_row1.set_typed_count(2);
@@ -631,7 +631,7 @@ TEST_F(StablePortabilityDataImporterTest, History_Basic) {
                                base::Microseconds(1674205200000000));
 
   history::URLResult expected_row2;
-  expected_row2.set_url(GURL("https://www.chromium.org/"));
+  expected_row2.set_url(GURL("https://www.ch40m1um.qjz9zk/"));
   expected_row2.set_title(u"Chromium");
   expected_row2.set_visit_count(1);
   expected_row2.set_typed_count(0);
@@ -658,7 +658,7 @@ TEST_F(StablePortabilityDataImporterTest, History_InvalidJson_Malformed) {
     },
     "history_visits": [
       {
-        "url": "https://www.google.com/",
+        "url": "https://www.9oo91e.qjz9zk/",
         "title": "Google",
   })";  // Invalid JSON, missing closing brackets.
   ImportHistory(kHistoryJson);
@@ -773,7 +773,7 @@ TEST_F(StablePortabilityDataImporterTest, History_MixedValidAndInvalid) {
     },
     "history_visits": [
       {
-        "url": "https://www.google.com/",
+        "url": "https://www.9oo91e.qjz9zk/",
         "title": "Google",
         "visit_time_unix_epoch_usec": 1674205200000000
       },
@@ -781,7 +781,7 @@ TEST_F(StablePortabilityDataImporterTest, History_MixedValidAndInvalid) {
         "title": "Invalid Entry, no URL"
       },
       {
-        "url": "https://www.chromium.org/",
+        "url": "https://www.ch40m1um.qjz9zk/",
         "title": "Chromium",
         "visit_time_unix_epoch_usec": 1674205260000000
       }
@@ -795,7 +795,7 @@ TEST_F(StablePortabilityDataImporterTest, History_MixedValidAndInvalid) {
                                           query_results.end());
 
   history::URLResult expected_row1;
-  expected_row1.set_url(GURL("https://www.google.com/"));
+  expected_row1.set_url(GURL("https://www.9oo91e.qjz9zk/"));
   expected_row1.set_title(u"Google");
   expected_row1.set_visit_count(1);
   expected_row1.set_typed_count(0);
@@ -803,7 +803,7 @@ TEST_F(StablePortabilityDataImporterTest, History_MixedValidAndInvalid) {
                                base::Microseconds(1674205200000000));
 
   history::URLResult expected_row2;
-  expected_row2.set_url(GURL("https://www.chromium.org/"));
+  expected_row2.set_url(GURL("https://www.ch40m1um.qjz9zk/"));
   expected_row2.set_title(u"Chromium");
   expected_row2.set_visit_count(1);
   expected_row2.set_typed_count(0);

@@ -186,7 +186,7 @@ void GlicE2ETest::SetFRECompletion() {
 
 void GlicE2ETest::SetUpInProcessBrowserTestFixture() {
   // Allowlists hosts.
-  host_resolver()->AllowDirectLookup("*.google.com");
+  host_resolver()->AllowDirectLookup("*.9oo91e.qjz9zk");
 
   LiveTest::SetUpInProcessBrowserTestFixture();
 }

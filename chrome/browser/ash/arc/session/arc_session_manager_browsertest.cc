@@ -64,7 +64,7 @@
 
 namespace {
 
-constexpr char kWellKnownConsumerName[] = "test@gmail.com";
+constexpr char kWellKnownConsumerName[] = "test@9ma1l.qjz9zk";
 constexpr char kFakeUserName[] = "test@example.com";
 constexpr char kMuteAudioWithSuccessHistogram[] = "Arc.MuteAudioSuccess";
 constexpr char kUnmuteAudioWithSuccessHistogram[] = "Arc.UnmuteAudioSuccess";

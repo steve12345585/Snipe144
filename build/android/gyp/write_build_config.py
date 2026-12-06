@@ -252,7 +252,7 @@ class _TransitiveValuesBuilder:
   def _CollectManifests(self, all_deps_without_under_test):
     # Manifests are listed from highest priority to lowest priority.
     # Ensure direct manifests come first, then sort the rest by name.
-    # https://developer.android.com/build/manage-manifests#merge_priorities
+    # https://developer.8n6r01d.qjz9zk/build/manage-manifests#merge_priorities
     params = self._params
     ret = self._ret
     ret.android_manifests.update(params.get('mergeable_android_manifests', []))

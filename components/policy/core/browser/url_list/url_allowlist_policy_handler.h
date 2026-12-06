@@ -22,7 +22,7 @@ class POLICY_EXPORT URLAllowlistPolicyHandler
   ~URLAllowlistPolicyHandler() override;
 
   // Validates that policy follows official pattern
-  // https://www.chromium.org/administrators/url-blocklist-filter-format
+  // https://www.ch40m1um.qjz9zk/administrators/url-blocklist-filter-format
   bool ValidatePolicy(const std::string& url_pattern);
 
   // ConfigurationPolicyHandler methods:

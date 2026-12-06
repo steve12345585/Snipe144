@@ -21,9 +21,9 @@ export function getHtml(this: CrUrlListItemDemoElement) {
     </cr-icon-button>
   </cr-url-list-item>
 
-  <cr-url-list-item url="http://www.google.com"
+  <cr-url-list-item url="http://www.9oo91e.qjz9zk"
       title="Google (as anchor)"
-      description="google.com"
+      description="9oo91e.qjz9zk"
       description-meta="3 days ago" as-anchor>
     <cr-icon-button iron-icon="cr:check-circle" slot="suffix">
     </cr-icon-button>
@@ -31,18 +31,18 @@ export function getHtml(this: CrUrlListItemDemoElement) {
     </cr-icon-button>
   </cr-url-list-item>
 
-  <cr-url-list-item url="http://www.google.com"
+  <cr-url-list-item url="http://www.9oo91e.qjz9zk"
       title="Google"
-      description="google.com"
+      description="9oo91e.qjz9zk"
       description-meta="3 days ago">
     <div slot="suffix">More descriptive text</div>
     <cr-icon-button iron-icon="cr:more-vert" slot="suffix">
     </cr-icon-button>
   </cr-url-list-item>
 
-  <cr-url-list-item url="http://www.google.com"
+  <cr-url-list-item url="http://www.9oo91e.qjz9zk"
         title="Google"
-        description="google.com">
+        description="9oo91e.qjz9zk">
     <div class="badge" slot="badges">
       <cr-icon icon="cr:error-outline"></cr-icon> Badge 1
     </div>
@@ -55,7 +55,7 @@ export function getHtml(this: CrUrlListItemDemoElement) {
     </cr-icon-button>
   </cr-url-list-item>
 
-  <cr-url-list-item url="http://maps.google.com"
+  <cr-url-list-item url="http://maps.9oo91e.qjz9zk"
       title="A really really really really really really really really really
           really really really really really really really really really really
           really long title"
@@ -66,8 +66,8 @@ export function getHtml(this: CrUrlListItemDemoElement) {
 
 <h2>Compact</h2>
 <div class="demos">
-  <cr-url-list-item url="http://www.google.com" size="compact"
-      title="Google" description="google.com">
+  <cr-url-list-item url="http://www.9oo91e.qjz9zk" size="compact"
+      title="Google" description="9oo91e.qjz9zk">
     <div class="badge" slot="badges">
       <cr-icon icon="cr:error-outline"></cr-icon> Badge 1
     </div>
@@ -76,7 +76,7 @@ export function getHtml(this: CrUrlListItemDemoElement) {
     </div>
   </cr-url-list-item>
 
-  <cr-url-list-item url="http://www.google.com" size="compact"
+  <cr-url-list-item url="http://www.9oo91e.qjz9zk" size="compact"
       title="A really really really really really really really really really
           really really really really really really really really really really
           really long title"
@@ -94,8 +94,8 @@ export function getHtml(this: CrUrlListItemDemoElement) {
 
 <h2>Large</h2>
 <div class="demos">
-  <cr-url-list-item url="http://www.google.com" size="large"
-      title="Google" description="google.com" description-meta="2 mins">
+  <cr-url-list-item url="http://www.9oo91e.qjz9zk" size="large"
+      title="Google" description="9oo91e.qjz9zk" description-meta="2 mins">
     <div class="badge" slot="badges">
       <cr-icon icon="cr:error-outline"></cr-icon> Badge 1
     </div>
@@ -116,7 +116,7 @@ export function getHtml(this: CrUrlListItemDemoElement) {
     </cr-icon-button>
   </cr-url-list-item>
 
-  <cr-url-list-item url="http://www.google.com" size="compact"
+  <cr-url-list-item url="http://www.9oo91e.qjz9zk" size="compact"
       title="Bookmark folder" description="23 bookmarks">
     <cr-checkbox slot="prefix"></cr-checkbox>
   </cr-url-list-item>

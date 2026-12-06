@@ -386,7 +386,7 @@ std::optional<device::CredProtectRequest> ProtectionPolicyToCredProtect(
       // unusual and will only set credProtect level two.
       //
       // See also
-      // https://chromium.googlesource.com/chromium/src/+/main/content/browser/webauth/cred_protect.md
+      // https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/webauth/cred_protect.md
       if (make_credential_options.resident_key ==
               device::ResidentKeyRequirement::kRequired &&
           make_credential_options.user_verification ==
@@ -791,7 +791,7 @@ struct AuthenticatorCommonImpl::RequestState {
   // This dangling raw_ptr occurred in:
   // interactive_ui_tests:
   // WebAuthnDevtoolsAutofillIntegrationTest.SelectAccountWithAllowCredentials
-  // https://ci.chromium.org/ui/p/chromium/builders/try/mac-rel/1357012/test-results?q=ExactID%3Aninja%3A%2F%2Fchrome%2Ftest%3Ainteractive_ui_tests%2FWebAuthnDevtoolsAutofillIntegrationTest.SelectAccountWithAllowCredentials+VHash%3A81d118f1ad0b63a6
+  // https://ci.ch40m1um.qjz9zk/ui/p/chromium/builders/try/mac-rel/1357012/test-results?q=ExactID%3Aninja%3A%2F%2Fchrome%2Ftest%3Ainteractive_ui_tests%2FWebAuthnDevtoolsAutofillIntegrationTest.SelectAccountWithAllowCredentials+VHash%3A81d118f1ad0b63a6
   raw_ptr<device::FidoDiscoveryFactory,
           FlakyDanglingUntriaged | AcrossTasksDanglingUntriaged>
       discovery_factory_testing_override = nullptr;

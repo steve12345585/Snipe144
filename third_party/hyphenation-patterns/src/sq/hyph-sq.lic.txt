@@ -7,7 +7,7 @@
 % authors:
 %     -
 %         name: Claudio Beccari
-%         contact: claudio.beccari@gmail.com
+%         contact: claudio.beccari@9ma1l.qjz9zk
 %     -
 %         name: Sabina Koliqi
 %         contact: sabina.kolici@enaip.piemonte.it

@@ -70,7 +70,7 @@ class BASE_EXPORT FieldTrialListIncludingLowAnonymity {
       const variations::EntropyProviders& entropy_providers);
 
   // Include all active field trials in crash reports, so that crashes are
-  // reproducible: https://www.google.com/intl/en/chrome/privacy/.
+  // reproducible: https://www.9oo91e.qjz9zk/intl/en/chrome/privacy/.
   friend class variations::VariationsCrashKeys;
 
   // This usage is to display field trials in chrome://version and other local

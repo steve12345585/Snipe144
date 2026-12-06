@@ -20,13 +20,13 @@
       {
         "policies": {
           "URLBlocklist": [
-            "google.com"
+            "9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "policy.url_blocklist": {
             "value": [
-              "google.com"
+              "9oo91e.qjz9zk"
             ]
           }
         }

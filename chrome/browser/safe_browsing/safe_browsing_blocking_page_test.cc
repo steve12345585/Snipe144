@@ -161,7 +161,7 @@ const char kMaliciousPage[] = "/safe_browsing/malware.html";
 const char kCrossSiteMaliciousPage[] = "/safe_browsing/malware2.html";
 const char kMaliciousIframe[] = "/safe_browsing/malware_iframe.html";
 const char kRedirectToMalware[] = "/safe_browsing/redirect_to_malware.html";
-const char kUnrelatedUrl[] = "https://www.google.com";
+const char kUnrelatedUrl[] = "https://www.9oo91e.qjz9zk";
 const char kEnhancedProtectionUrl[] = "chrome://settings/security?q=enhanced";
 const char kMaliciousJsPage[] = "/safe_browsing/malware_js.html";
 const char kMaliciousJs[] = "/safe_browsing/script.js";
@@ -3152,7 +3152,7 @@ class SafeBrowsingBlockingPageAsyncChecksTimingTestBase
 
   void ReturnUrlRealTimeVerdictInUrlLoader(GURL url, bool is_unsafe) {
     constexpr char kRealTimeLookupUrl[] =
-        "https://safebrowsing.google.com/safebrowsing/clientreport/realtime";
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/clientreport/realtime";
     RTLookupResponse response;
     RTLookupResponse::ThreatInfo* new_threat_info = response.add_threat_info();
     RTLookupResponse::ThreatInfo threat_info;

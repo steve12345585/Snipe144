@@ -197,11 +197,11 @@ void MostRelevantTabResumptionPageHandler::GetURLVisits(
     const int kSampleVisitsCount = 3;
     for (int i = 0; i < kSampleVisitsCount; i++) {
       auto url_visit_mojom = TabToMojom(
-          CreateSampleURLVisitAggregateTab(GURL("https://www.google.com")));
+          CreateSampleURLVisitAggregateTab(GURL("https://www.9oo91e.qjz9zk")));
       url_visit_mojom->source =
           ntp::most_relevant_tab_resumption::mojom::VisitSource::kTab;
-      url_visit_mojom->url = GURL("https://www.google.com");
-      url_visit_mojom->url_key = "https://www.google.com";
+      url_visit_mojom->url = GURL("https://www.9oo91e.qjz9zk");
+      url_visit_mojom->url_key = "https://www.9oo91e.qjz9zk";
       url_visit_mojom->relative_time = base::Minutes(5);
       url_visit_mojom->training_request_id = 0;
       url_visit_mojom->decoration =

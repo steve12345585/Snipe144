@@ -32,7 +32,7 @@ class PasswordFeatureManagerImplTest : public ::testing::Test {
         ::prefs::kExplicitBrowserSignin, false);
 #endif  // !BUILDFLAG(IS_IOS) && !BUILDFLAG(IS_ANDROID)
 
-    account_.email = "account@gmail.com";
+    account_.email = "account@9ma1l.qjz9zk";
     account_.gaia = GaiaId("account");
     account_.account_id = CoreAccountId::FromGaiaId(account_.gaia);
 

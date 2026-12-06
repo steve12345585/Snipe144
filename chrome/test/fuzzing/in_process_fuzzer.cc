@@ -72,7 +72,7 @@ InProcessFuzzer::GetChromiumCommandLineArguments() {
 
 void InProcessFuzzer::SetUp() {
   // Overrides the default 60s run loop timeout set by `BrowserTestBase`. See
-  // https://source.chromium.org/chromium/chromium/src/+/main:content/public/test/browser_test_base.cc?q=ScopedRunLoopTimeout.
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:content/public/test/browser_test_base.cc?q=ScopedRunLoopTimeout.
   // All of the fuzzing engines that we use are having timeouts features, and
   // this timeout can vary depending on the number of tested testcases. We must
   // let the engines handle timeouts, and set the maximum here.
@@ -140,7 +140,7 @@ void InProcessFuzzer::SetUpOnMainThread() {
   // As of now, since both in-process stack traces and the crashpad handler are
   // being disabled, this is the only signal that we need to reset since it's
   // being set in
-  // https://source.chromium.org/chromium/chromium/src/+/main:content/public/test/browser_test_base.cc?q=SignalHandler
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:content/public/test/browser_test_base.cc?q=SignalHandler
   signal(SIGSEGV, SIG_DFL);
 #endif  // BUILDFLAG(MEMORY_TOOL_REPLACES_ALLOCATOR)
 #endif  // BUILDFLAG(IS_POSIX)

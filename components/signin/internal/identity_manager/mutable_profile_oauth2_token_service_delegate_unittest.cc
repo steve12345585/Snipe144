@@ -1030,7 +1030,7 @@ TEST_F(MutableProfileOAuth2TokenServiceDelegateTest,
   tokens["AccountId-gaia_id"] = TokenWithBindingKey("refresh_token");
 
   // Primary account is available in account tracker service.
-  account_tracker_service_.SeedAccountInfo(gaia_id, "test@google.com");
+  account_tracker_service_.SeedAccountInfo(gaia_id, "test@9oo91e.qjz9zk");
   oauth2_service_delegate_->loading_primary_account_id_ = account_id;
 
   base::HistogramTester histogram_tester;
@@ -1069,7 +1069,7 @@ TEST_F(MutableProfileOAuth2TokenServiceDelegateTest,
       TokenWithBindingKey(GaiaConstants::kInvalidRefreshToken);
 
   // Secondary account is available in account tracker service.
-  account_tracker_service_.SeedAccountInfo(gaia_id, "test@google.com");
+  account_tracker_service_.SeedAccountInfo(gaia_id, "test@9oo91e.qjz9zk");
 
   base::HistogramTester histogram_tester;
   oauth2_service_delegate_->LoadAllCredentialsIntoMemory(tokens);
@@ -2051,7 +2051,7 @@ TEST_F(MutableProfileOAuth2TokenServiceDelegateBoundTokensTest,
   InitializeOAuth2ServiceDelegateWithTokenBinding();
 
   const CoreAccountId kAccountId = account_tracker_service_.SeedAccountInfo(
-      GaiaId("account_id"), "test@google.com");
+      GaiaId("account_id"), "test@9oo91e.qjz9zk");
   const std::vector<uint8_t> kFakeWrappedBindingKey = {1, 2, 3};
 
   oauth2_service_delegate_->UpdateCredentials(
@@ -2079,7 +2079,7 @@ TEST_P(MutableProfileOAuth2TokenServiceDelegateWithChallengeParamTest,
   InitializeOAuth2ServiceDelegateWithTokenBinding();
 
   const CoreAccountId account_id = account_tracker_service_.SeedAccountInfo(
-      GaiaId("account_id"), "test@google.com");
+      GaiaId("account_id"), "test@9oo91e.qjz9zk");
   const std::vector<uint8_t> kFakeWrappedBindingKey = {1, 2, 3};
 
   oauth2_service_delegate_->UpdateCredentials(
@@ -2113,7 +2113,7 @@ TEST_P(MutableProfileOAuth2TokenServiceDelegateWithChallengeParamTest,
   InitializeOAuth2ServiceDelegate(signin::AccountConsistencyMethod::kDice);
 
   const CoreAccountId account_id = account_tracker_service_.SeedAccountInfo(
-      GaiaId("account_id"), "test@google.com");
+      GaiaId("account_id"), "test@9oo91e.qjz9zk");
 
   oauth2_service_delegate_->UpdateCredentials(
       account_id, "refresh_token",

@@ -44,7 +44,7 @@ namespace {
 using BrowserNavigatorTestChromeOS = BrowserNavigatorTest;
 
 GURL GetGoogleURL() {
-  return GURL("http://www.google.com/");
+  return GURL("http://www.9oo91e.qjz9zk/");
 }
 
 // Verifies that new browser is not opened for Signin profile.

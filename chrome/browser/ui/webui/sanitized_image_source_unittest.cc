@@ -204,10 +204,10 @@ TEST_F(SanitizedImageSourceTest, WrongUrl) {
 // Verifies that the image source sends a Google Photos auth token with its data
 // request if and only if asked to by URL specification.
 TEST_F(SanitizedImageSourceTest, GooglePhotosImage) {
-  constexpr char kImageUrl[] = "https://lh3.googleusercontent.com/img.png";
+  constexpr char kImageUrl[] = "https://lh3.9oo91eusercontent.qjz9zk/img.png";
   base::MockCallback<content::URLDataSource::GotDataCallback> callback;
   signin::IdentityTestEnvironment identity_test_env;
-  identity_test_env.MakePrimaryAccountAvailable("test@gmail.com",
+  identity_test_env.MakePrimaryAccountAvailable("test@9ma1l.qjz9zk",
                                                 signin::ConsentLevel::kSync);
   sanitized_image_source_->set_identity_manager_for_test(
       identity_test_env.identity_manager());

@@ -130,7 +130,7 @@
             setResult('OK', '#000000');
             return;
         }
-        setResult('Not OK - out of good range. Please contact chromeos-wmp@google.com for assistance',
+        setResult('Not OK - out of good range. Please contact chromeos-wmp@9oo91e.qjz9zk for assistance',
                    '#ff0000');
     }
     function check() {
@@ -148,10 +148,10 @@
         document.getElementById('dp-size').innerHTML = dp_width + 'x' + dp_height;
 
         if (dsf_info.isException) {
-            setResult('OK but exception panel. Please contact chromeos-wmp@google.com for assistance', '#CCAA00');
+            setResult('OK but exception panel. Please contact chromeos-wmp@9oo91e.qjz9zk for assistance', '#CCAA00');
         } else if ((Math.round(dp_width) - dp_width) != 0 ||
                   (Math.round(dp_height) - dp_height) != 0) {
-            setResult('Not OK - fractional dp size. Please contact chromeos-wmp@google.com for assistance', '#ff0000');
+            setResult('Not OK - fractional dp size. Please contact chromeos-wmp@9oo91e.qjz9zk for assistance', '#ff0000');
         } else {
             findRange(dpi);
         }

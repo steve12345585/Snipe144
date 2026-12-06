@@ -13,16 +13,16 @@
       "etag": "\"9267634956510000\"",
       "id": "7bt5e5ruq915nl8a0mecaxqu2r",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=vBJhUaQw3WgEX12Z4wLtest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=vBJhUaQw3WgEX12Z4wLtest",
       "created": "2024-01-25T10:29:57.020Z",
       "updated": "2024-01-25T10:42:53.637Z",
       "summary": "Ice Cream Sundae Bar",
       "description": "Come enjoy a mid-day treat at the Ice Cream Sundae Bar!",
       "creator": {
-        "email": "test2@google.com"
+        "email": "test2@9oo91e.qjz9zk"
       },
       "organizer": {
-        "email": "c_oz2iwbysdg20tn8zdjvtqnkj12test@group.calendar.google.com",
+        "email": "c_oz2iwbysdg20tn8zdjvtqnkj12test@group.calendar.9oo91e.qjz9zk",
         "displayName": "SJC Food Pop-Ups",
         "self": true
       },
@@ -35,7 +35,7 @@
         "timeZone": "America/Los_Angeles"
       },
       "visibility": "public",
-      "iCalUID": "x78w4ficjqdzfl29pq4f8qkxn0@google.com",
+      "iCalUID": "x78w4ficjqdzfl29pq4f8qkxn0@9oo91e.qjz9zk",
       "sequence": 0,
       "reminders": {
        "useDefault": true
@@ -47,17 +47,17 @@
       "etag": "\"7263624895720000\"",
       "id": "z27t6aqhloxm19wpwcrk7gyycy",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=cQ9YoX2rtmEdgsWGzQhtest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=cQ9YoX2rtmEdgsWGzQhtest",
       "created": "2024-01-25T10:34:45.623Z",
       "updated": "2024-01-25T11:42:02.957Z",
       "summary": "Strawberry Refreshers @ 4th Floor Cafe",
       "description": "Need an afternoon pick-me-up? Come grab a strawberry refresher from the 4th Floor Cafe!",
       "colorId": "7",
       "creator": {
-        "email": "test2@google.com"
+        "email": "test2@9oo91e.qjz9zk"
       },
       "organizer": {
-        "email": "c_oz2iwbysdg20tn8zdjvtqnkj12test@group.calendar.google.com",
+        "email": "c_oz2iwbysdg20tn8zdjvtqnkj12test@group.calendar.9oo91e.qjz9zk",
         "displayName": "SJC Food Pop-Ups",
         "self": true
       },
@@ -70,7 +70,7 @@
         "timeZone": "America/Los_Angeles"
       },
       "visibility": "public",
-      "iCalUID": "y5ghueqit2os54k575c6peozrj@google.com",
+      "iCalUID": "y5ghueqit2os54k575c6peozrj@9oo91e.qjz9zk",
       "sequence": 0,
       "reminders": {
        "useDefault": true
@@ -82,16 +82,16 @@
       "etag": "\"96722251647310000\"",
       "id": "kff9ghr5gt8fhhechomqnld9et",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=ebV5XBs9YofXFHOh5t0test",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=ebV5XBs9YofXFHOh5t0test",
       "created": "2024-01-25T10:39:15.593Z",
       "updated": "2024-01-25T10:41:24.916Z",
       "summary": "Popcorn Pop-Up",
       "description": "Come celebrate National Popcorn Day at the Popcorn Pop-Up!",
       "creator": {
-        "email": "test2@google.com"
+        "email": "test2@9oo91e.qjz9zk"
       },
       "organizer": {
-        "email": "c_oz2iwbysdg20tn8zdjvtqnkj12test@group.calendar.google.com",
+        "email": "c_oz2iwbysdg20tn8zdjvtqnkj12test@group.calendar.9oo91e.qjz9zk",
         "displayName": "SJC Food Pop-Ups",
         "self": true
       },
@@ -104,7 +104,7 @@
         "timeZone": "America/Los_Angeles"
       },
       "visibility": "public",
-      "iCalUID": "m5mgf51vhfbfhype0p648swnv0@google.com",
+      "iCalUID": "m5mgf51vhfbfhype0p648swnv0@9oo91e.qjz9zk",
       "sequence": 0,
       "reminders": {
        "useDefault": true

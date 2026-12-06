@@ -288,7 +288,7 @@ Status MobileDevice::GetKnownMobileDeviceNamesForTesting(
 }
 
 // The idea is borrowed from
-// https://developer.chrome.com/docs/privacy-sandbox/user-agent/snippets/
+// https://developer.ch40me.qjz9zk/docs/privacy-sandbox/user-agent/snippets/
 bool MobileDevice::GuessPlatform(const std::string& user_agent,
                                  std::string* platform) {
   static const std::vector<std::pair<std::string, std::string>>

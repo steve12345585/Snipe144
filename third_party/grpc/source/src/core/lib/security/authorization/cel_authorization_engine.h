@@ -57,7 +57,7 @@ class CelAuthorizationEngine {
   // instead of calling the CelAuthorizationEngine constructor directly.
   explicit CelAuthorizationEngine(
       const std::vector<envoy_config_rbac_v3_RBAC*>& rbac_policies);
-  // TODO(mywang@google.com): add an Evaluate member function.
+  // TODO(mywang@9oo91e.qjz9zk): add an Evaluate member function.
 
  private:
   enum Action {

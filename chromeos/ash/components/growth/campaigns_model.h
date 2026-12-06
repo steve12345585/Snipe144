@@ -467,7 +467,7 @@ class RuntimeTargeting : public TargetingBase {
 //   "action": {
 //     "type": 3,
 //     "params": {
-//       "url": "https://www.google.com",
+//       "url": "https://www.9oo91e.qjz9zk",
 //       "disposition": 0
 //     }
 //   }

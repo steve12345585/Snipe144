@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of WebNN histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -55,14 +55,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebNN.ConstantDataSizeInKB" units="KB"
     expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>Records the constant data sizes in KB.</summary>
 </histogram>
 
 <histogram name="WebNN.CoreML.TimingMs.{WebNNCoreMLActions}" units="ms"
     expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>
     The time taken to perform a WebNN CoreML action. This includes
@@ -73,14 +73,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebNN.DeviceType" enum="DeviceTypeUma"
     expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>Records what device type WebNN is running on.</summary>
 </histogram>
 
 <histogram name="WebNN.DML.TimingMs.{WebNNDMLActions}" units="ms"
     expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>
     The time taken to perform a WebNN DML action. This includes
@@ -91,7 +91,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebNN.DMLCreateDevice.Error" enum="Hresult"
     expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>
     The HRESULT returned when an attempt to create a dml device fails.
@@ -100,14 +100,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebNN.MLTensor.TimingMs.Read" units="ms"
     expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>The time taken to read the ml tensor.</summary>
 </histogram>
 
 <histogram name="WebNN.Operator" enum="MLGraphOperatorUma"
     expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>
     When an MLGraph is built using WebNN, this histogram records whether a given
@@ -119,7 +119,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebNN.ORT.TimingMs.{WebNNOrtActions}" units="ms"
     expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>
     The time taken to perform a WebNN ORT action. This includes
@@ -130,7 +130,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebNN.ORT.WinAppRuntimeInstallState"
     enum="WinAppRuntimeInstallStateUma" expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>
     This histogram records the installation state during installation of the
@@ -142,7 +142,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebNN.ORT.{PackageDependencyAction}.ErrorResult"
     enum="Hresult" expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>
     This histogram records the HRESULT of {PackageDependencyAction}. This action
@@ -158,7 +158,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebNN.ORT.{WebNNOrtExecutionProvider}.Status"
     enum="ExecutionProviderStatusUma" expires_after="2026-06-27">
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/services/webnn/OWNERS</owner>
   <summary>
     WebNN ORT backend can run on different execution providers (EPs). This

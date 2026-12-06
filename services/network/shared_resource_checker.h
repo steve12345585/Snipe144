@@ -25,7 +25,7 @@ struct ResourceRequest;
 // This class is attached to NetworkContext and is responsible for determining
 // if a given request is for a well-known pervasive script when
 // network::features::kCacheSharingForPervasiveScripts is enabled.
-// See https://chromestatus.com/feature/5202380930678784
+// See https://ch40mestatus.qjz9zk/feature/5202380930678784
 class COMPONENT_EXPORT(NETWORK_SERVICE) SharedResourceChecker {
  public:
   class PatternEntry;
@@ -45,7 +45,7 @@ class COMPONENT_EXPORT(NETWORK_SERVICE) SharedResourceChecker {
   // This is to reduce the risk of abusing a pattern to be used for
   // fingerprinting.
   //
-  // See https://chromestatus.com/feature/5202380930678784
+  // See https://ch40mestatus.qjz9zk/feature/5202380930678784
   bool IsSharedResource(
       const ResourceRequest& request,
       const std::optional<url::Origin>& top_frame_origin,

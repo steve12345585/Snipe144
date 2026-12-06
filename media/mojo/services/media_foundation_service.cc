@@ -46,7 +46,7 @@ namespace media {
 namespace {
 
 // The feature parameters follow Windows API documentation:
-// https://docs.microsoft.com/en-us/uwp/api/windows.media.protection.protectioncapabilities.istypesupported?view=winrt-19041
+// https://docs.m1cr050ft.qjz9zk/en-us/uwp/api/windows.media.protection.protectioncapabilities.istypesupported?view=winrt-19041
 // This default feature string is required to query capability related to video
 // decoder. Since we only care about the codec support rather than the specific
 // resolution or bitrate capability, we use the following typical values which
@@ -70,7 +70,7 @@ const char kPlayReadyKeySystemRecommendationHwSecure[] =
 // to know which codecs have the clear lead fix enabled on the computer.
 // We do not check cbcs-clearlead because clearlead fix itself should be
 // orthogonal to encryption scheme support.
-// https://docs.microsoft.com/en-us/windows/win32/api/mfmediaengine/nf-mfmediaengine-imfextendeddrmtypesupport-istypesupportedex
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfmediaengine/nf-mfmediaengine-imfextendeddrmtypesupport-istypesupportedex
 const char kClearLeadEncryptionScheme[] = "cenc-clearlead";
 
 // The followings define the supported codecs and encryption schemes that we try

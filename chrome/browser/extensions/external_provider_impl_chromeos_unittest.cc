@@ -242,7 +242,7 @@ TEST_F(ExternalProviderImplChromeOSTest, PolicyDisabled) {
   auto identity_test_env_profile_adaptor =
       std::make_unique<IdentityTestEnvironmentProfileAdaptor>(profile());
   identity_test_env_profile_adaptor->identity_test_env()
-      ->MakePrimaryAccountAvailable("test_user@gmail.com",
+      ->MakePrimaryAccountAvailable("test_user@9ma1l.qjz9zk",
                                     signin::ConsentLevel::kSync);
 
   // Sync is dsabled by policy.
@@ -282,7 +282,7 @@ TEST_F(ExternalProviderImplChromeOSTest, PriorityCompleted) {
   auto identity_test_env_profile_adaptor =
       std::make_unique<IdentityTestEnvironmentProfileAdaptor>(profile());
   identity_test_env_profile_adaptor->identity_test_env()->SetPrimaryAccount(
-      "test_user@gmail.com", signin::ConsentLevel::kSync);
+      "test_user@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
 
   // OOBE screen completed with OS sync enabled.
   PrefService* prefs = profile()->GetPrefs();

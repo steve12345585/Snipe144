@@ -146,7 +146,7 @@ CompositingReasons CompositingReasonsFor3DSceneLeaf(
   // cc::RenderSurfaceReason::k3dTransformFlattening) is required for an
   // element that doesn't preserve 3D but is treated as a 3D object by its
   // parent.  See
-  // https://bugs.chromium.org/p/chromium/issues/detail?id=1256990#c2 for some
+  // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1256990#c2 for some
   // notes on why this is needed.  Briefly, we need to ensure that we don't
   // output quads with a 3d sorting_context of 0 in the middle of the quads
   // that need to be 3D sorted; this is needed to contain any such quads in a
@@ -314,7 +314,7 @@ bool IsEligibleForElementCapture(const LayoutObject& object) {
   // See ViewTransitionUtils::IsViewTransitionParticipant and
   // NeedsEffectIgnoringClipPath for how View Transitions meets this
   // requirement.
-  // TODO(https://issuetracker.google.com/291602746): handle backdrop root case.
+  // TODO(https://issuetracker.9oo91e.qjz9zk/291602746): handle backdrop root case.
 
   // The element has exactly one box fragment.
   if (object.IsBox() && To<LayoutBox>(object).PhysicalFragmentCount() > 1) {

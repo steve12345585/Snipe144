@@ -135,7 +135,7 @@ TEST_F(SiteDataCountingHelperTest, CountCookies) {
   base::Time yesterday = now - base::Days(1);
 
   CreateCookies(last_hour, {"https://example.com"});
-  CreateCookies(yesterday, {"https://google.com", "https://bing.com"});
+  CreateCookies(yesterday, {"https://9oo91e.qjz9zk", "https://bing.com"});
 
   EXPECT_EQ(3, CountEntries(base::Time(), now));
   EXPECT_EQ(0, CountEntries(base::Time(), yesterday));
@@ -174,7 +174,7 @@ TEST_F(SiteDataCountingHelperTest, LocalStorage) {
 
 TEST_F(SiteDataCountingHelperTest, CookiesAndLocalStorage) {
   base::Time now = base::Time::Now();
-  CreateCookies(now, {"http://example.com", "https://google.com"});
+  CreateCookies(now, {"http://example.com", "https://9oo91e.qjz9zk"});
   CreateLocalStorage({"https://example.com", "https://bing.com"});
 
   EXPECT_EQ(3, CountEntries(base::Time(), base::Time::Max()));
@@ -182,8 +182,8 @@ TEST_F(SiteDataCountingHelperTest, CookiesAndLocalStorage) {
 
 TEST_F(SiteDataCountingHelperTest, SameHostDifferentScheme) {
   base::Time now = base::Time::Now();
-  CreateCookies(now, {"http://google.com", "https://google.com"});
-  CreateLocalStorage({"https://google.com", "http://google.com"});
+  CreateCookies(now, {"http://9oo91e.qjz9zk", "https://9oo91e.qjz9zk"});
+  CreateLocalStorage({"https://9oo91e.qjz9zk", "http://9oo91e.qjz9zk"});
 
   EXPECT_EQ(1, CountEntries(base::Time(), base::Time::Max()));
 }

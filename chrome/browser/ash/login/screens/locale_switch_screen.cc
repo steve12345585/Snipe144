@@ -45,7 +45,7 @@ namespace ash {
 namespace {
 
 constexpr char kPeopleApiURL[] =
-    "https://people.googleapis.com/v1/people/me?personFields=locales";
+    "https://people.9oo91eapis.qjz9zk/v1/people/me?personFields=locales";
 
 constexpr base::TimeDelta kWaitTimeout = base::Seconds(5);
 
@@ -128,7 +128,7 @@ class GetLocaleOAuth2PeopleAPICall : public OAuth2ApiCallFlow {
           }
           internal {
             contacts {
-              email: "cros-oobe@google.com"
+              email: "cros-oobe@9oo91e.qjz9zk"
             }
           }
           data:

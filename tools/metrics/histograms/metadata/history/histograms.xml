@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of History histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -50,8 +50,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.AttemptedToFixProfileError"
     enum="BooleanDatabaseKilled" expires_after="2026-08-21">
-  <owner>etienneb@chromium.org</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Logged whenever history database initialization fails. The frequency of
@@ -70,8 +70,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.BrowsingDataLifetime.Duration.BrowserShutdownDeletion"
     units="ms" expires_after="2025-07-01">
-  <owner>ydago@chromium.org</owner>
-  <owner>dullweber@chromium.org</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The time that passed while performing a browsing data deletion using the
@@ -82,8 +82,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.BrowsingDataLifetime.Duration.Scheduled{DeletionType}Deletion"
     units="ms" expires_after="2025-07-01">
-  <owner>ydago@chromium.org</owner>
-  <owner>dullweber@chromium.org</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The time that passed while performing a scheduled data deletion using the
@@ -98,8 +98,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ClearBrowsingData.Duration.ChromeTask.{Task}"
     units="ms" expires_after="2026-05-24">
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Records the duration of a ChromeBrowsingDataRemoverDelegate task for {Task}
@@ -149,8 +149,8 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The time that passed while performing a browsing data deletion with an
@@ -162,8 +162,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The time that passed while performing a full browsing data deletion.
@@ -174,8 +174,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The time that passed while performing a browsing data deletion for a set of
@@ -187,8 +187,8 @@ chromium-metrics-reviews@google.com.
     enum="BrowsingDataRemoverTasks" expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Record tasks from BrowsingDataRemoverImpl that took more than 180s to
@@ -200,8 +200,8 @@ chromium-metrics-reviews@google.com.
     enum="ChromeBrowsingDataRemoverTasks" expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Record tasks from ChromeBrowsingDataRemoverDelegate that took more than 180s
@@ -214,8 +214,8 @@ chromium-metrics-reviews@google.com.
     enum="StoragePartitionRemoverTasks" expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Record tasks from StoragePartition that took more than 180s to finish.
@@ -224,8 +224,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ClearBrowsingData.Duration.Task.{Task}" units="ms"
     expires_after="2026-05-24">
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Records the duration of a BrowsingDataRemoverImpl task for {Task} deletion.
@@ -261,8 +261,8 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The time that passed while performing a browsing data deletion for a
@@ -273,8 +273,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ClearBrowsingData.FailedTasksChrome"
     enum="ChromeBrowsingDataRemoverTasks" expires_after="2022-09-25">
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Records tasks from ChromeBrowsingDataRemoverDelegate that did not complete
@@ -285,8 +285,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ClearBrowsingData.ImportantDeselectedNum"
     units="units" expires_after="2024-10-04">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Recorded when the user presses the 'clear' button when presented with the
@@ -301,8 +301,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ClearBrowsingData.ImportantDeselectedPercent"
     units="%/5" expires_after="2024-10-04">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Recorded when the user presses the 'clear' button when presented with the
@@ -318,8 +318,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ClearBrowsingData.ImportantDialogShown"
     enum="BooleanShown" expires_after="2026-02-22">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Recorded when the user presses the 'clear' button in the clear browsing
@@ -332,8 +332,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ClearBrowsingData.NumImportant" units="units"
     expires_after="2025-10-12">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Recorded when we successfully fetched important sites in the clear browsing
@@ -349,8 +349,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>dullweber@chromium.org</owner>
-  <owner>msramek@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The number of tasks that are in the task queue when the BrowsingDataRemover
@@ -362,7 +362,7 @@ chromium-metrics-reviews@google.com.
     enum="CookieOrCacheDeletion" expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>msramek@chromium.org</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Recorded when the user deletes their browsing data. Shows whether cookies
@@ -374,7 +374,7 @@ chromium-metrics-reviews@google.com.
     enum="CookieOrCacheDeletion" expires_after="never">
 <!-- expires-never: tracked as an important privacy metric. -->
 
-  <owner>msramek@chromium.org</owner>
+  <owner>msramek@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Recorded when the user deletes their browsing data manually from the
@@ -385,8 +385,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Actions.DidMakeQuery" enum="BooleanQueried"
     expires_after="2025-06-08">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logged when the user closes the chrome://history/journeys page (e.g. closed
@@ -397,8 +397,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Actions.FinalState.Number{Event}"
     units="count" expires_after="2025-12-28">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logged when the user closes the chrome://history/journeys page (e.g. closed
@@ -420,8 +420,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Actions.FinalState.WasSuccessful"
     enum="BooleanSuccess" expires_after="2025-09-14">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logged when the user closes the chrome://history/journeys page (e.g., closed
@@ -433,8 +433,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Actions.InitialState"
     enum="HistoryClustersInitialState" expires_after="2026-05-24">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logged when the user closes the chrome://history/journeys page (e.g. closed
@@ -446,8 +446,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Actions.LinksOpened" units="links opened"
     expires_after="2024-04-28">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logged when the user closed the chrome://history/journeys page (e.g. closed
@@ -458,8 +458,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Actions.NumQueries"
     units="number queries made" expires_after="2026-01-18">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logged when the user closes the chrome://history/journeys page (e.g. closed
@@ -472,8 +472,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.ClusterSimilarityHeuristicsProcessor.ClusterSearchTermOverriden"
     enum="Boolean" expires_after="2024-04-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs whether the canonical search term for the cluster was overridden when
@@ -492,8 +492,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.ComputeClusters.ThreadTime"
     units="ms" expires_after="2024-04-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the time taken to cluster visits once the visits have been finalized
@@ -507,8 +507,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.ComputeClustersForUI.ThreadTime"
     units="ms" expires_after="2024-04-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the time taken to determine how clusters should be displayed once the
@@ -524,8 +524,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.ComputeClusterTriggerability2.ThreadTime"
     units="ms" expires_after="2024-04-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the time taken to run the steps during a clustering pass that are
@@ -541,8 +541,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.ContextClusterer.ThreadTime"
     units="ms" expires_after="2025-03-09">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the time taken to run the initial context clustering pass, which is
@@ -558,8 +558,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.FilterClusterProcessor.ClusterFilterReason{Source}"
     enum="ClusterFilterReason" expires_after="2024-12-08">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the reason why a cluster was filtered out of the return set for each
@@ -573,8 +573,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.FilterClusterProcessor.NumClusters.{Segment}{Source}"
     units="counts" expires_after="2024-06-02">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the number of clusters {Segment} each time {Source} invokes the
@@ -592,8 +592,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.GetMostRecentClusters.{Segment}{Source}"
     units="ms" expires_after="2024-10-06">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Near startup and every 1 hour afterwards, unclustered visits are clustered,
@@ -629,8 +629,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.GetMostRecentClustersForUI.GetMostRecentPersistedClustersTimeHorizon{Source}"
     units="hours" expires_after="2024-10-06">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     On navigation, context clusters are created, grown, and persisted.
@@ -663,8 +663,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.GetMostRecentClustersForUI.{Segment}{Source}"
     units="ms" expires_after="2024-10-06">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     On navigation, context clusters are created, grown, and persisted.
@@ -706,8 +706,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.KeywordCache.AllKeywordsCount"
     units="count" expires_after="2025-07-13">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the number of keywords stored in the primary cache. Each keyword may
@@ -721,8 +721,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.KeywordCache.ShortKeywordsCount"
     units="count" expires_after="2024-11-03">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the number of keyword stored in the short cache. Each keyword may
@@ -738,8 +738,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.NumClustersReturned"
     units="number clusters returned" expires_after="2024-04-28">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the total number of clusters returned for requested visits. Logged when
@@ -751,8 +751,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.NumVisitsBelowFold"
     units="number visits" expires_after="2025-06-08">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the number of visits that are &quot;below the fold&quot; in each
@@ -763,8 +763,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.NumVisitsBelowFoldPercentage"
     units="%" expires_after="2024-04-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the percentage of visits that are &quot;below the fold&quot; in each
@@ -775,8 +775,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.NumVisitsToCluster"
     units="number visits" expires_after="2024-04-28">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the total number of visits requested to be clustered by the backend.
@@ -788,8 +788,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.ProcessBatchOfVisits.ThreadTime"
     units="ms" expires_after="2025-07-13">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs the time taken to process a batch of visits (joining existing History
@@ -804,8 +804,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.QueryAnnotatedVisits.ThreadTime"
     units="ms" expires_after="2026-03-29">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     This histogram records the time taken (excluding queuing delay) to retrieve
@@ -818,8 +818,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.UpdateClusters.Counts.{Segment}"
     units="count" expires_after="2024-04-28">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Near startup and every 1 hour afterwards, unclustered visits are clustered,
@@ -857,8 +857,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.Backend.UpdateClusters.{Segment}" units="ms"
     expires_after="2024-03-31">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Near startup and every 1 hour afterwards, unclustered visits are clustered,
@@ -896,8 +896,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.UpdateClusterTriggerability.DidUpdateClusterTriggerability{Segment}"
     enum="Boolean" expires_after="2024-11-17">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     On navigation, context clusters are created, grown, and persisted.
@@ -936,8 +936,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.UpdateClusterTriggerability.HadUnclusteredVisitsToCluster"
     enum="Boolean" expires_after="2024-06-02">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     On navigation, context clusters are created, grown, and persisted.
@@ -970,8 +970,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.UpdateClusterTriggerability.{Segment}"
     units="ms" expires_after="2025-09-07">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     On navigation, context clusters are created, grown, and persisted.
@@ -1028,8 +1028,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.Backend.WasClusterFiltered.{ClusterFilterReason}"
     enum="BooleanFiltered" expires_after="2024-10-06">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Logs whether a cluster was filtered for having {ClusterFilterReason}. Logged
@@ -1047,8 +1047,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.ContextClusterer.ClusterCleanedUpBeforePersistence"
     enum="Boolean" expires_after="2024-06-02">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     When the user visits a page, `ContextClustererHistoryServiceObserver`
@@ -1060,8 +1060,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.ContextClusterer.DbLatency.{Segment}"
     units="ms" expires_after="2024-12-08">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     When the user visits a page, `ContextClustererHistoryServiceObserver`
@@ -1088,8 +1088,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.ContextClusterer.NumUnpersistedVisitsBeforeClusterPersisted"
     units="num unpersisted visits" expires_after="2024-06-02">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     When we decide a new visit belongs to a new cluster, we asyncly reserve a
@@ -1110,8 +1110,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.ContextClusterer.VisitProcessingLatency.{Segment}"
     units="ms" expires_after="2024-10-06">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     When the user visits a page, `ContextClustererHistoryServiceObserver`
@@ -1134,8 +1134,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.JourneysEligibleAndEnabledAtSessionStart"
     enum="BooleanEnabled" expires_after="2025-01-05">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Records whether a user that is Journeys eligible has Journeys enabled. This
@@ -1145,8 +1145,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.KeywordCache.Latency" units="ms"
     expires_after="2025-07-06">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Records the total amount of time spent populating the keyword cache,
@@ -1171,8 +1171,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.KeywordCache.LoadCachesFromPrefs.Latency"
     units="ms" expires_after="2025-06-08">
-  <owner>pnoland@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>pnoland@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Records the amount of time spent reading all caches from the pref service
@@ -1183,8 +1183,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.KeywordCache.ThreadTime" units="ms"
     expires_after="2025-07-06">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     This measures the amount of main thread time spent populating the keyword
@@ -1196,8 +1196,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.KeywordCache.WriteCache.{CacheType}.Latency"
     units="ms" expires_after="2024-10-06">
-  <owner>pnoland@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>pnoland@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Records the amount of time spent serializing and writing a keyword cache to
@@ -1214,8 +1214,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.ProcessClustersDuration" units="ms"
     expires_after="2024-11-03">
-  <owner>olivierli@chromium.org</owner>
-  <owner>manukh@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     This histogram records the total time taken to convert and process visits in
@@ -1236,8 +1236,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.ServiceLatency" units="ms"
     expires_after="2025-07-13">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Records the time taken between the History Clusters UI requests a batch of
@@ -1267,8 +1267,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.UIActions.Cluster.{ClusterAction}"
     units="index" expires_after="2025-08-24">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Recorded every time the user {ClusterAction} in chrome://history/journeys.
@@ -1290,8 +1290,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Clusters.UIActions.RelatedSearch.{RelatedSearchAction}"
     units="index" expires_after="2025-06-08">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Recorded every time the user {RelatedSearchAction} a related search
@@ -1306,8 +1306,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.UIActions.ToggledVisibility"
     enum="BooleanVisible" expires_after="2024-04-28">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Recorded every time the user toggles the visibility of the history clusters
@@ -1318,8 +1318,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.UIActions.{VisitType}Visit.{VisitAction}"
     units="index" expires_after="2025-06-22">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Recorded every time the user {VisitAction} a {VisitType} in a history
@@ -1341,8 +1341,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.UpdateClusters.TimeBetweenTasks" units="ms"
     expires_after="2024-09-01">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     The time elapsed between subsequent cluster update tasks
@@ -1362,8 +1362,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Clusters.WebUISessionDuration" units="ms"
     expires_after="2025-06-08">
-  <owner>manukh@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1457319</component>
   <summary>
     Records the amount of time the Journeys WebUI is open.
@@ -1381,8 +1381,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="History.DatabaseFileMB" units="MB" expires_after="2025-06-22">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>chrome-journeys@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-journeys@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Size of History DB file. Duplicate of Profile.HistorySize and
@@ -1393,8 +1393,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DatabaseSqliteError" enum="SqliteLoggedResultCode"
     expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>asully@chromium.org</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>asully@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The exact database error encountered when initializing the database, if
@@ -1404,8 +1404,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DatabaseTooOld" enum="HistoryDatabaseVersion"
     expires_after="2026-09-12">
-  <owner>jpgravel@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>jpgravel@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The version of the database found on disk if it's too old to be migrated to
@@ -1415,8 +1415,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DatabaseVersion" enum="HistoryDatabaseVersion"
     expires_after="2026-09-12">
-  <owner>jpgravel@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>jpgravel@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The version of the database loaded during initialization. This is the
@@ -1427,9 +1427,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount1Day_V2" units="domains"
     expires_after="2026-05-03">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <improvement direction="HIGHER_IS_BETTER"/>
   <summary>
@@ -1470,9 +1470,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount1Day_V3" units="domains"
     expires_after="2026-05-03">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <improvement direction="HIGHER_IS_BETTER"/>
   <summary>
@@ -1511,9 +1511,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount1Day_V4" units="domains"
     expires_after="2026-05-10">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <improvement direction="HIGHER_IS_BETTER"/>
   <summary>
@@ -1548,9 +1548,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount28Day_V2" units="domains"
     expires_after="2026-03-01">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of unique domains visited by the user within a 28 calendar day period
@@ -1591,9 +1591,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount28Day_V3" units="domains"
     expires_after="2026-05-24">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of unique domains visited by the user within a 28 calendar day period
@@ -1632,9 +1632,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount28Day_V4" units="domains"
     expires_after="2026-05-24">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of unique domains visited by the user within a 28 calendar day period
@@ -1669,9 +1669,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount7Day_V2" units="domains"
     expires_after="2026-05-03">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of unique domains visited by the user within a 7 calendar day period
@@ -1712,9 +1712,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount7Day_V3" units="domains"
     expires_after="2026-05-24">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of unique domains visited by the user within a 7 calendar day period
@@ -1753,9 +1753,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.DomainCount7Day_V4" units="domains"
     expires_after="2026-05-24">
-  <owner>mpearson@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of unique domains visited by the user within a 7 calendar day period
@@ -1790,7 +1790,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.ComputeAnswerStatus"
     enum="ComputeAnswerStatus" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The status returned by the answerer after calling ComputeAnswer.
@@ -1805,7 +1805,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.ComputeAnswerTime{ComputeAnswerStatus}"
     units="ms" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The time the HistoryEmbeddingsService waited to receive a response from the
@@ -1831,8 +1831,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseAsCacheAccessTime.StorageRead"
     units="ms" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     The time spent on the Storage sequence to read existing passages and
     embeddings from the database so it can be used as a cache to avoid
@@ -1844,8 +1844,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseAsCacheAccessTime.TotalWait"
     units="ms" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     The time the HistoryEmbeddingsService waited to receive existing passages
     and embeddings from its database Storage sequence. Logged each time page
@@ -1856,8 +1856,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseCachedPassageHitCount"
     units="passages" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     Number of passages that skip the embedder because the stored data for the
     URL was retrieved and used as a cache. This is effectively the numerator for
@@ -1867,8 +1867,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseCachedPassageRatio" units="%"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     Percentage of passages that skip the embedder because the stored data for
     the URL was retrieved and used as a cache. These passages reuse the
@@ -1880,8 +1880,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseCachedPassageTryCount"
     units="passages" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     Number of passages that attempted to bypass the embedder by using the
     database as an embeddings cache. This is effectively the denominator for
@@ -1891,8 +1891,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseCacheHit" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     Whether one passage attempting to bypass the embedder actually bypassed the
     embedder due to having its embedding already available in the database.
@@ -1903,8 +1903,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseInitialized" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     When the HistoryEmbeddings database is opened, this histogram is logged to
     indicate whether initialization succeeded.
@@ -1913,8 +1913,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseIterationSkippedEmbeddings"
     units="rows" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>manukh@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
   <summary>
     Number of database statement iteration rows skipped due to embeddings data
     load failure. If a row is skipped, only one counter is incremented to
@@ -1927,8 +1927,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseIterationSkippedMismatches"
     units="rows" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>manukh@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
   <summary>
     Number of database statement iteration rows skipped due to embeddings count
     mismatching passages count. If a row is skipped, only one counter is
@@ -1941,8 +1941,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseIterationSkippedMissizedEmbeddings"
     units="rows" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>manukh@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
   <summary>
     Number of database statement iteration rows skipped due to embeddings having
     unexpected dimensions. If a row is skipped, only one counter is incremented
@@ -1955,8 +1955,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseIterationSkippedPassages"
     units="rows" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>manukh@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
   <summary>
     Number of database statement iteration rows skipped due to passages data
     load failure. If a row is skipped, only one counter is incremented to
@@ -1969,8 +1969,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseIterationYielded" units="rows"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>manukh@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
   <summary>
     Number of database statement iteration rows yielded with valid data. Logged
     once for each full iteration, which happens when the database is queried;
@@ -1981,7 +1981,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseStoredAsciiPassages"
     units="passages" expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of passages that contained only ASCII characters when passages are
@@ -1995,7 +1995,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseStoredNonAsciiPassageRatio"
     units="%" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Percentage of passages that contain non-ASCII characters when passages are
@@ -2009,7 +2009,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.DatabaseStoredNonAsciiPassages"
     units="passages" expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of passages that contained any non-ASCII characters when passages are
@@ -2023,8 +2023,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.CacheHit" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether one embeddings generation attempt involves a passage in the cache.
     Logged each time the embedder attempts to generate one embeddings vector. On
@@ -2035,8 +2035,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.CpuUsage2" units="1/100 %"
     expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Periodically samples CPU utilization of the embedder process. A sample is
     taken every 30 seconds while the embedder service is running. The
@@ -2047,9 +2047,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.CpuUsage2.NotRunning"
     units="1/100 %" expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
-  <owner>orinj@chromium.org</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     History.Embeddings.Embedder.CpuUsage2, sliced by embedder running state.
@@ -2060,9 +2060,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.CpuUsage2.Running" units="1/100 %"
     expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
-  <owner>orinj@chromium.org</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     History.Embeddings.Embedder.CpuUsage2, sliced by embedder running state.
@@ -2073,9 +2073,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.CpuUsage2.RunningPartial"
     units="1/100 %" expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
-  <owner>orinj@chromium.org</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     History.Embeddings.Embedder.CpuUsage2, sliced by embedder running state.
@@ -2086,8 +2086,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.EmbeddingsGenerationSucceeded"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether an attempt to generate embeddings was successful. Logged each time
     the embedder attempts to generate embeddings.
@@ -2096,8 +2096,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.EmbeddingsModelLoadDuration"
     units="ms" expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     The time it took to load the embeddings model. Logged each time the
     embeddings model is successfully loaded.
@@ -2106,8 +2106,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.EmbeddingsModelLoadSucceeded"
     enum="Boolean" expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether the attempt to load the embeddings model succeeded. Logged each time
     loading of the embeddings model was attempted.
@@ -2116,8 +2116,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.InputTruncated" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether the tokenized input was truncated during embeddings generation.
     Logged each time an input tokenization succeeds.
@@ -2126,7 +2126,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.LaunchDuration" units="ms"
     expires_after="2026-05-03">
-  <owner>wittman@chromium.org</owner>
+  <owner>wittman@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The time it took to launch the PassageEmbeddingsService. Logged each time
@@ -2136,8 +2136,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.ModelInfoStatus"
     enum="EmbeddingsModelInfoStatus" expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether the model metadata received from optimization guide model provider
     is valid. Logged each time the embedder receives an model update from
@@ -2148,8 +2148,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Embeddings.Embedder.PassageEmbeddingsGenerationDuration"
     units="ms" expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     The number of milliseconds spent to generate embeddings for a passage.
     Logged each time embeddings generation succeeds for a passage.
@@ -2159,8 +2159,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Embeddings.Embedder.PassageEmbeddingsGenerationThreadDuration"
     units="ms" expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     The number of milliseconds spent to generate embeddings for a passage,
     measured in thread time. Logged each time embeddings generation succeeds for
@@ -2170,8 +2170,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.PassageTokenCount" units="tokens"
     expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     The length of the token array that each passage is encoded into. Logged each
     time an input tokenization succeeds.
@@ -2180,8 +2180,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.QueryEmbeddingsGenerationDuration"
     units="ms" expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     The number of milliseconds spent to generate one embeddings vector for a
     user query. Logged each time embeddings generation succeeds for a user
@@ -2192,8 +2192,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="History.Embeddings.Embedder.QueryEmbeddingsGenerationThreadDuration"
     units="ms" expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     The number of milliseconds spent to generate one embeddings vector for a
     user query, measured in thread time. Logged each time embeddings generation
@@ -2203,8 +2203,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.SentencePieceModelLoadDuration"
     units="ms" expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     The time it took to load the sentencepiece model. Logged each time the
     sentencepiece model is successfully loaded.
@@ -2213,8 +2213,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.SentencePieceModelLoadSucceeded"
     enum="Boolean" expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether the attempt to load the sentencepiece model succeeded. Logged each
     time loading of the sentencepiece model was attempted.
@@ -2223,8 +2223,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.TokenizationDuration" units="ms"
     expires_after="2026-05-03">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     The number of milliseconds spent tokenizing an input string. Logged each
     time the embedder successfully tokenizes an input string.
@@ -2233,8 +2233,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Embedder.TokenizationSucceeded"
     enum="Boolean" expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether an attempt to tokenize an input string to the embedder was
     successful. Logged each time the embedder attempts to tokenize a string.
@@ -2243,7 +2243,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.EmbeddingScoreSufficient" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Whether a search result could be included in the final result set based on
@@ -2257,8 +2257,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.ExtractionCancelled"
     enum="EmbeddingsExtractionCancelled" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     Signals a reason code when passage extraction, embedding, etc. is cancelled
     before completion and storage to database. Logged with different codes at
@@ -2268,8 +2268,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.LoadedMissizedEmbedding" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>sophiechang@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
   <summary>
     Whether any embeddings loaded from the SQL database are of the wrong size
     (number of dimensions expected to be consistent). Logged each time
@@ -2279,8 +2279,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.NumMatchedUrlsVisible" units="counts"
     expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Number of URLs that matched the query and are allowed to be shown based on
     the content visibility policy. Logged each time a query leveraging history
@@ -2290,7 +2290,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.NumUrlsAddedByWordMatch" units="counts"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of URLs that were added to a result set due to having a sufficient
@@ -2301,8 +2301,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.NumUrlsDiscardedForLowScore" units="counts"
     expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>orinj@chromium.org</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <summary>
     Number of URLs that were found but discarded for insufficient score (i.e.
     not reaching the configured search score threshold). Logged each time a
@@ -2312,7 +2312,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.NumUrlsKeptByWordMatch" units="counts"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of URLs that were kept in a result set due to having a sufficient
@@ -2328,8 +2328,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.NumUrlsMatched" units="counts"
     expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of URLs that matched the query. Logged each time a query leveraging
@@ -2339,7 +2339,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Passages.ExtractionTime" units="ms"
     expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Round trip request and response time for a single passage extraction. The
@@ -2351,7 +2351,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Passages.PassageCount" units="passages"
     expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of passages retrieved from a single page passage extraction. Logged
@@ -2361,7 +2361,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Passages.TitleInserted" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Whether a dedicated web contents title passage was inserted at the beginning
@@ -2371,7 +2371,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Passages.TotalTextSize" units="bytes"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The sum of passage text sizes for all passages retrieved from an extraction.
@@ -2381,8 +2381,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Quality.LogEntryPrepared" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>manukh@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>manukh@ch40m1um.qjz9zk</owner>
   <summary>
     Whether a quality log entry was prepared when a history embeddings result
     was selected while quality logging was enabled.
@@ -2391,7 +2391,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.QueryAnswerable" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Indicates query was answerable and passed to answerer. Logged each time a
@@ -2402,8 +2402,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.QueryEmbeddingSucceeded" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether the attempt to compute the query embedding succeeded. Logged each
     time an embedding was requested for a query.
@@ -2412,8 +2412,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.QueryFiltered"
     enum="EmbeddingsQueryFiltered" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
-  <owner>robertogden@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
+  <owner>robertogden@ch40m1um.qjz9zk</owner>
   <summary>
     Indicates query filter status every time a query is checked for filtering.
   </summary>
@@ -2421,7 +2421,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.ScheduledJobCount" units="jobs"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of jobs (groups of passages) that were already scheduled by the
@@ -2431,7 +2431,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.ScheduledJobDuration{PassagePriority}"
     units="ms" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of milliseconds that a job existed in the SchedulingEmbedder job
@@ -2443,7 +2443,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.ScheduledJobStatus{PassagePriority}"
     enum="ComputeEmbeddingsStatus" expires_after="2026-02-28">
-  <owner>mahmadi@chromium.org</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The status of a job when leaving the SchedulingEmbedder job queue. Logged
@@ -2455,7 +2455,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.ScheduledPassageCount" units="passages"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of passages that were already scheduled by the SchedulingEmbedder at
@@ -2465,7 +2465,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.Completed" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Whether the search completed without interruption. Logged each time a vector
@@ -2475,7 +2475,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.Duration" units="ms"
     expires_after="2026-05-24">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of milliseconds spent searching. Logged each time a vector
@@ -2485,7 +2485,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.EmbeddingCount" units="embeddings"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of embeddings searched. Logged each time a vector database search
@@ -2495,7 +2495,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.ModifiedNonAsciiPassageCount"
     units="passages" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of passages that were modified by removing non-ASCII characters.
@@ -2509,7 +2509,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.PassageScanningTime" units="ms"
     expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of milliseconds spent on the passage scanning portion of the
@@ -2521,7 +2521,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.ScoringTime" units="ms"
     expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of milliseconds spent on the scoring portion of the search.
@@ -2532,7 +2532,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.SkippedNonAsciiPassageCount"
     units="passages" expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of passages that had their embeddings scored zero during search
@@ -2543,7 +2543,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.TotalSearchTime" units="ms"
     expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of milliseconds spent on the core of the vector database search.
@@ -2553,7 +2553,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.Search.UrlCount" units="urls"
     expires_after="2026-02-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The number of URLs searched. Logged each time a vector database search is
@@ -2563,7 +2563,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.StaleComputedEmbeddings" units="counts"
     expires_after="2026-02-28">
-  <owner>wittman@chromium.org</owner>
+  <owner>wittman@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Number of embeddings that were computed for a tab that were stale by the
@@ -2574,7 +2574,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.TaskDuration" units="ms"
     expires_after="2026-05-03">
-  <owner>wittman@chromium.org</owner>
+  <owner>wittman@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The time it took to compute embeddings for one service round trip. Logged
@@ -2584,7 +2584,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.TaskDuration.Other" units="ms"
     expires_after="2026-05-03">
-  <owner>wittman@chromium.org</owner>
+  <owner>wittman@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The time it took to compute embeddings with a priority other than the
@@ -2595,7 +2595,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.TaskDuration.Passive" units="ms"
     expires_after="2026-05-03">
-  <owner>wittman@chromium.org</owner>
+  <owner>wittman@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The time it took to compute embeddings with kPassive priority, for one
@@ -2606,7 +2606,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.TaskDuration.Urgent" units="ms"
     expires_after="2026-02-28">
-  <owner>wittman@chromium.org</owner>
+  <owner>wittman@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The time it took to compute embeddings with kUrgent priority, for one
@@ -2617,7 +2617,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.TaskDuration.UserInitiated" units="ms"
     expires_after="2026-05-03">
-  <owner>wittman@chromium.org</owner>
+  <owner>wittman@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     The time it took to compute embeddings with kUserInitiated priority, for one
@@ -2628,7 +2628,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.UserActions{UiSurface}"
     enum="EmbeddingsUserActions" expires_after="2026-05-03">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <owner>src/components/history_embeddings/OWNERS</owner>
   <summary>
     Tracks user actions related to History Embeddings in various bins within a
@@ -2647,8 +2647,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Embeddings.VisibilityModelAvailableAtQuery"
     enum="Boolean" expires_after="2026-02-28">
-  <owner>sophiechang@chromium.org</owner>
-  <owner>zekunjiang@google.com</owner>
+  <owner>sophiechang@ch40m1um.qjz9zk</owner>
+  <owner>zekunjiang@9oo91e.qjz9zk</owner>
   <summary>
     Whether the visibility model was available to determine whether the search
     results should be shown to the user for a given query. Logged each time a
@@ -2657,8 +2657,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="History.FaviconDatabaseSizeMB" units="MB" expires_after="M130">
-  <owner>rogerm@chromium.org</owner>
-  <owner>sky@chromium.org</owner>
+  <owner>rogerm@ch40m1um.qjz9zk</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Size of the Favicons database in MB. This is calculated as the number of
@@ -2669,7 +2669,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ForeignVisitsLegacy" units="visits"
     expires_after="2026-05-10">
-  <owner>treib@chromium.org</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The number of foreign visits (i.e. visits coming from another device) in the
@@ -2682,7 +2682,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ForeignVisitsNotRemapped" units="visits"
     expires_after="2026-05-10">
-  <owner>treib@chromium.org</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The number of foreign visits (i.e. visits coming from another device) in the
@@ -2695,7 +2695,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ForeignVisitsRemappableFrom" units="visits"
     expires_after="2026-05-10">
-  <owner>treib@chromium.org</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The number of foreign visits (i.e. visits coming from another device) in the
@@ -2708,7 +2708,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ForeignVisitsRemappableOpener" units="visits"
     expires_after="2026-05-10">
-  <owner>treib@chromium.org</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The number of foreign visits (i.e. visits coming from another device) in the
@@ -2721,7 +2721,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ForeignVisitsTotal" units="visits"
     expires_after="2026-05-24">
-  <owner>treib@chromium.org</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The number of foreign visits (i.e. visits coming from another device) in the
@@ -2732,7 +2732,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.HistoryPageView" enum="HistoryPageView"
     expires_after="2026-05-24">
-  <owner>calamity@chromium.org</owner>
+  <owner>calamity@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/resources/history/OWNERS</owner>
   <component>1456716</component>
   <summary>
@@ -2746,8 +2746,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.InitializationFailureStep" enum="HistoryInitStep"
     expires_after="2026-04-26">
-  <owner>sky@chromium.org</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The phase of history initialization that failed. This histogram is only
@@ -2759,8 +2759,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.InMemoryDBItemCount" units="typed URLs"
     expires_after="2026-02-22">
-  <owner>sky@chromium.org</owner>
-  <owner>mpearson@chromium.org</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The number of typed URLs in the history database that are read into the
@@ -2773,8 +2773,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.InMemoryURLHistoryItems" units="items"
     expires_after="2026-05-24">
-  <owner>mpearson@chromium.org</owner>
-  <owner>chrome-omnibox-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>chrome-omnibox-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of history items in the in-memory url index. Recorded on profile open
@@ -2785,8 +2785,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.Is4XXOr5XXStatusCode" enum="Boolean"
     expires_after="2026-04-05">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     Whether HistoryTabHelper::DidFinishNavigation() encountered a navigation
     with a 4XX - 5XX status code. This value is recorded in both the chrome/ and
@@ -2798,8 +2798,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.MetaTableExists" enum="Boolean"
     expires_after="2026-09-12">
-  <owner>etienneb@chromium.org</owner>
-  <owner>jpgravel@chromium.org</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>jpgravel@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Indicates whether an existing history database has a meta table or not.
@@ -2809,8 +2809,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.MigrateFailureFromVersion"
     enum="HistoryDatabaseVersion" expires_after="2026-06-25">
-  <owner>etienneb@chromium.org</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     History database version from which history migration failed. If there are
@@ -2823,8 +2823,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.MonthlyHostCount" units="hosts"
     expires_after="2026-03-29">
-  <owner>mpearson@chromium.org</owner>
-  <owner>sky@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Unique hostnames in History database urls table with last-visit times in the
@@ -2835,8 +2835,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.MonthlyURLCount" units="urls"
     expires_after="2026-03-29">
-  <owner>mpearson@chromium.org</owner>
-  <owner>sky@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Unique URLs in History database urls table with last-visit times in the last
@@ -2847,8 +2847,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.MostVisitedTilesVisualDeduplication" units="tiles"
     expires_after="2026-04-05">
-  <owner>hitarthkothari@google.com</owner>
-  <owner>ckitagawa@chromium.org</owner>
+  <owner>hitarthkothari@9oo91e.qjz9zk</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of most visited site suggestions that are removed because
     they are considered visual duplicates of a higher-scoring suggestion. The
@@ -2864,8 +2864,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.QueryAppDuration" units="ms"
     expires_after="2026-04-05">
-  <owner>jinsukkim@google.com</owner>
-  <owner>chrome-connective-tissue-team@google.com</owner>
+  <owner>jinsukkim@9oo91e.qjz9zk</owner>
+  <owner>chrome-connective-tissue-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     The time in milliseconds the query takes to fetch the list of app IDs. The
@@ -2875,15 +2875,15 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="History.QueryHistory" units="ms" expires_after="M124">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-desktop-search@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-search@9oo91e.qjz9zk</owner>
   <summary>Time used by the HistoryBackend::QueryHistory() call.</summary>
 </histogram>
 
 <histogram name="History.QueryMostRepeatedQueriesTimeV2" units="ms"
     expires_after="2023-12-20">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-desktop-search@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-search@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time for HistoryBackend::QueryMostRepeatedQueriesForKeyword()
     to extract up to the requested number of search terms from the
@@ -2897,8 +2897,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.QueryMostVisitedURLsTime" units="ms"
     expires_after="2026-05-24">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-desktop-search@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-search@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time for HistoryBackend::QueryMostVisitedURLs() to extract up
     to the requested number of most visited URLs from the HistoryDatabase db_
@@ -2910,7 +2910,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.RemoveVisitsFromWebHistory.EntryCount" units="entries"
     expires_after="2026-06-20">
-  <owner>treib@chromium.org</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <owner>src/components/sync/OWNERS</owner>
   <summary>
     Records the number of history entries that the user deleted via the history
@@ -2924,7 +2924,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.SearchResultClicked.Index{HistoryResultType}"
     units="index" expires_after="2025-12-28">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <summary>
     Logs the zero-based index of the result clicked.
 
@@ -2955,7 +2955,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.SearchResultClicked.Type" enum="HistoryResultType"
     expires_after="2026-05-17">
-  <owner>orinj@chromium.org</owner>
+  <owner>orinj@ch40m1um.qjz9zk</owner>
   <summary>
     Logs the type of the History result clicked from History UI surfaces. Note,
     this does NOT include any results clicked from the omnibox suggest surface,
@@ -2965,8 +2965,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.ShouldUpdateHistory" enum="Boolean"
     expires_after="2026-01-29">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     Whether HistoryTabHelper::DidFinishNavigation() returned early due to
     !ShouldUpdateHistory() in chrome/ or IsError() in ios/. This will help us
@@ -2977,8 +2977,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.TopSites.QueryFromHistoryTime" units="ms"
     expires_after="2025-06-08">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-omnibox-team@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-omnibox-team@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time it takes to asynchronously query the most visited URLs
     and the most repeated queries, if applicable, from the history service.
@@ -2990,8 +2990,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.URLRowAddedAsHidden" enum="Boolean"
     expires_after="2026-09-19">
-  <owner>svend@chromium.org</owner>
-  <owner>kyraseevers@chromium.org</owner>
+  <owner>svend@ch40m1um.qjz9zk</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
   <summary>
     Whether a newly added URLRow is hidden. Emitted when a URLRow is added to
     the History database. Intended to monitor how much the number of hidden rows
@@ -3001,8 +3001,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="History.URLTableCount" units="URLs" expires_after="2026-05-03">
-  <owner>mpearson@chromium.org</owner>
-  <owner>sky@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of rows in urls table in History DB. Metrics are logged on
@@ -3012,8 +3012,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitAddedDueTo404" enum="Boolean"
     expires_after="2026-09-25">
-  <owner>svend@chromium.org</owner>
-  <owner>kyraseevers@chromium.org</owner>
+  <owner>svend@ch40m1um.qjz9zk</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
   <summary>
     Whether a page visit recorded in the History DB was added due to a
     navigation with an HTTP response code of 404. Visits added due to a 404
@@ -3029,8 +3029,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinks.AdditionCausedBy404" enum="Boolean"
     expires_after="2026-09-23">
-  <owner>svend@chromium.org</owner>
-  <owner>kyraseevers@chromium.org</owner>
+  <owner>svend@ch40m1um.qjz9zk</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
   <summary>
     When we attempt to add a VisitedLink to the in-memory partitioned hashtable,
     records whether that record is added due to a visit with an HTTP response
@@ -3045,8 +3045,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinks.HashTableLengthOnReaderInit"
     units="entries" expires_after="2026-04-26">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     When VisitedLinkReader's in-memory hashtable is initialized, this metric
     records the value for table_length_ (the maximum number of entries that can
@@ -3056,8 +3056,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinks.HashTableSizeOnTableCreate" units="MB"
     expires_after="2026-04-26">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     When a new in-memory hashtable is created in VisitedLinkWriter, this metric
     records the size of the memory allocated for that new hashtable in MB.
@@ -3066,8 +3066,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinks.HashTableUsageOnLinkAdded"
     units="fingerprints" expires_after="2026-04-26">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     When a new URL fingerprint is added to the VisitedLink hashtable, this
     metric logs value for used_items_ (the number of entries in the hashtable
@@ -3077,8 +3077,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinks.NumSaltsForNavigationsDuringBuild"
     units="salts" expires_after="2026-03-01">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     After the partitioned hashtable has completed building on the DB thread, we
     return to the main thread and determine the per-origin salts corresponding
@@ -3091,8 +3091,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinks.TryToAddFingerprint"
     enum="AddFingerprint" expires_after="2026-03-29">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     When VisitedLinkWriter is asked to add a URL, it calculates that URL's
     fingerprint and tries to add that fingerprint to the hashtable. This metric
@@ -3106,8 +3106,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinks.VisitLoggedFromMainFrame" enum="Boolean"
     expires_after="2026-03-08">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     For each visit being logged in the VisitedLinks hashtable by the
     HistoryService, record whether its ui::PageTransition type came from the
@@ -3117,8 +3117,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinks.VisitLoggedFromTransition"
     enum="PageTransitionForVisitedLinks" expires_after="2026-03-08">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <summary>
     For each visit being logged in the VisitedLinks hashtable by the
     HistoryService, record its PageTransitionForVisitedLinks type. This enum
@@ -3129,8 +3129,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitedLinkTableCount" units="VisitedLinks"
     expires_after="2026-05-24">
-  <owner>kyraseevers@chromium.org</owner>
-  <owner>janiceliu@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
+  <owner>janiceliu@ch40m1um.qjz9zk</owner>
   <component>1456589</component>
   <summary>
     Number of rows in visited_links table in History DB. Metrics are logged on
@@ -3140,8 +3140,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.VisitTableCount" units="visits"
     expires_after="2026-05-24">
-  <owner>mpearson@chromium.org</owner>
-  <owner>sky@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Number of rows in visits table in History DB. Metrics are logged on
@@ -3151,7 +3151,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.WebHistoryMergeResult.{LocalOrRemote}.{VisitAge}"
     units="visits" expires_after="2026-07-01">
-  <owner>treib@chromium.org</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <owner>src/components/sync/OWNERS</owner>
   <component>1456716</component>
   <summary>
@@ -3174,8 +3174,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.WeeklyHostCount" units="hosts"
     expires_after="2026-05-10">
-  <owner>mpearson@chromium.org</owner>
-  <owner>sky@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Unique hostnames in History database urls table with last-visit times in the
@@ -3186,8 +3186,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="History.WeeklyURLCount" units="URLs"
     expires_after="2026-04-05">
-  <owner>mpearson@chromium.org</owner>
-  <owner>sky@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Unique URLs in History database urls table with last-visit times in the last
@@ -3198,8 +3198,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HistoryPage.ActorContextMenuActions"
     enum="VisitContextMenuAction" expires_after="2026-06-01">
-  <owner>zalmashni@google.com</owner>
-  <owner>chrome-browser-privacy-team@google.com</owner>
+  <owner>zalmashni@9oo91e.qjz9zk</owner>
+  <owner>chrome-browser-privacy-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded for each context menu action click on an actor-annotated visit in
     the chrome://history page.
@@ -3208,8 +3208,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HistoryPage.ActorItemsShown" enum="BooleanVisible"
     expires_after="2026-06-01">
-  <owner>zalmashni@google.com</owner>
-  <owner>chrome-browser-privacy-team@google.com</owner>
+  <owner>zalmashni@9oo91e.qjz9zk</owner>
+  <owner>chrome-browser-privacy-team@9oo91e.qjz9zk</owner>
   <summary>
     Records if actor-annotated visits are contained in the history items shown
     on the chrome://history page. Recorded every time the history page queries
@@ -3219,8 +3219,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HistoryPage.NonActorContextMenuActions"
     enum="VisitContextMenuAction" expires_after="2026-06-01">
-  <owner>zalmashni@google.com</owner>
-  <owner>chrome-browser-privacy-team@google.com</owner>
+  <owner>zalmashni@9oo91e.qjz9zk</owner>
+  <owner>chrome-browser-privacy-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded for each context menu action click on a regular (non-actor
     annotated) visit in the chrome://history page.
@@ -3231,8 +3231,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>rpop@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>rpop@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <component>1456716</component>
   <summary>
     Histogram for usage of the section in the history page that allows the user

@@ -98,11 +98,11 @@ TEST(OmniboxAutofocusHttpHeadersTest,
 }
 
 TEST(OmniboxAutofocusHttpHeadersTest, ShouldAppendHeader) {
-  EXPECT_TRUE(ShouldAppendHeader(GURL("https://www.google.com")));
-  EXPECT_TRUE(ShouldAppendHeader(GURL("https://www.search.google.com")));
-  EXPECT_FALSE(ShouldAppendHeader(GURL("https://www.youtube.com")));
-  EXPECT_FALSE(ShouldAppendHeader(GURL("http://www.google.com")));
-  EXPECT_FALSE(ShouldAppendHeader(GURL("https://www.not-google.com")));
+  EXPECT_TRUE(ShouldAppendHeader(GURL("https://www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(ShouldAppendHeader(GURL("https://www.search.9oo91e.qjz9zk")));
+  EXPECT_FALSE(ShouldAppendHeader(GURL("https://www.y0u1ub3.qjz9zk")));
+  EXPECT_FALSE(ShouldAppendHeader(GURL("http://www.9oo91e.qjz9zk")));
+  EXPECT_FALSE(ShouldAppendHeader(GURL("https://www.not-9oo91e.qjz9zk")));
 }
 
 #if BUILDFLAG(IS_ANDROID)
@@ -112,7 +112,7 @@ TEST(OmniboxAutofocusHttpHeadersTest,
   feature_list.InitAndDisableFeature(kReportOmniboxAutofocusHeader);
 
   network::ResourceRequest request;
-  request.url = GURL("https://www.google.com");
+  request.url = GURL("https://www.9oo91e.qjz9zk");
   AppendOmniboxAutofocusHeaderIfNeeded(request.url, &request);
   EXPECT_FALSE(
       request.cors_exempt_headers.HasHeader(kOmniboxAutofocusHeaderName));
@@ -123,7 +123,7 @@ TEST(OmniboxAutofocusHttpHeadersTest, ShouldAppendHeader_ForControlGroup) {
   feature_list.InitAndEnableFeature(kReportOmniboxAutofocusHeader);
 
   network::ResourceRequest request;
-  request.url = GURL("https://www.google.com");
+  request.url = GURL("https://www.9oo91e.qjz9zk");
   AppendOmniboxAutofocusHeaderIfNeeded(request.url, &request);
   std::optional<std::string> header_value =
       request.cors_exempt_headers.GetHeader(kOmniboxAutofocusHeaderName);
@@ -139,7 +139,7 @@ TEST(OmniboxAutofocusHttpHeadersTest, ShouldAppendHeader_ForTreatmentGroup) {
       {});
 
   network::ResourceRequest request;
-  request.url = GURL("https://www.google.com");
+  request.url = GURL("https://www.9oo91e.qjz9zk");
   AppendOmniboxAutofocusHeaderIfNeeded(request.url, &request);
   std::optional<std::string> header_value =
       request.cors_exempt_headers.GetHeader(kOmniboxAutofocusHeaderName);
@@ -152,7 +152,7 @@ TEST(OmniboxAutofocusHttpHeadersTest, ShouldNotAppendHeader_ForNonGoogleUrl) {
   feature_list.InitAndEnableFeature(kReportOmniboxAutofocusHeader);
 
   network::ResourceRequest request;
-  request.url = GURL("https://www.not-google.com");
+  request.url = GURL("https://www.not-9oo91e.qjz9zk");
   AppendOmniboxAutofocusHeaderIfNeeded(request.url, &request);
   EXPECT_FALSE(
       request.cors_exempt_headers.HasHeader(kOmniboxAutofocusHeaderName));
@@ -168,7 +168,7 @@ TEST(OmniboxAutofocusHttpHeadersTest, ShoulNotdAppendHeader_IfNotAndroid) {
       {});
 
   network::ResourceRequest request;
-  request.url = GURL("https://www.google.com");
+  request.url = GURL("https://www.9oo91e.qjz9zk");
   AppendOmniboxAutofocusHeaderIfNeeded(request.url, &request);
   std::optional<std::string> header_value =
       request.cors_exempt_headers.GetHeader(kOmniboxAutofocusHeaderName);

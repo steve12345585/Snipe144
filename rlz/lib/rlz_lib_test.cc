@@ -73,7 +73,7 @@ const rlz_lib::AccessPoint kAccessPoints[] = {rlz_lib::IETB_SEARCH_BOX,
 const char kDefaultGoodPingResponse[] =
     "version: 3.0.914.7250\r\n"
     "url: "
-    "http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"
@@ -429,7 +429,7 @@ TEST_F(RlzLibTest, IsPingResponseValid) {
   const char* kBadPingResponses[] = {
     // No checksum.
     "version: 3.0.914.7250\r\n"
-    "url: http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "url: http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"
@@ -438,7 +438,7 @@ TEST_F(RlzLibTest, IsPingResponseValid) {
 
     // Invalid checksum.
     "version: 3.0.914.7250\r\n"
-    "url: http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "url: http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"
@@ -451,7 +451,7 @@ TEST_F(RlzLibTest, IsPingResponseValid) {
 
     // Misplaced checksum.
     "version: 3.0.914.7250\r\n"
-    "url: http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "url: http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"
@@ -467,7 +467,7 @@ TEST_F(RlzLibTest, IsPingResponseValid) {
 
   const char* kGoodPingResponses[] = {
     "version: 3.0.914.7250\r\n"
-    "url: http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "url: http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"
@@ -479,7 +479,7 @@ TEST_F(RlzLibTest, IsPingResponseValid) {
     "crc32: D6FD55A3",
 
     "version: 3.0.914.7250\r\n"
-    "url: http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "url: http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"
@@ -504,7 +504,7 @@ TEST_F(RlzLibTest, IsPingResponseValid) {
 TEST_F(RlzLibTest, ParsePingResponse) {
   const char* kPingResponse =
     "version: 3.0.914.7250\r\n"
-    "url: http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "url: http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"
@@ -569,7 +569,7 @@ TEST_F(RlzLibTest, ParsePingResponse) {
 TEST_F(RlzLibTest, ParsePingResponseWithStatefulEvents) {
   const char* kPingResponse =
     "version: 3.0.914.7250\r\n"
-    "url: http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "url: http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"
@@ -970,7 +970,7 @@ TEST_F(RlzLibTest, BrandingWithStatefulEvents) {
 
   const char* kPingResponse =
     "version: 3.0.914.7250\r\n"
-    "url: http://www.corp.google.com/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
+    "url: http://www.corp.9oo91e.qjz9zk/~av/45/opt/SearchWithGoogleUpdate.exe\r\n"
     "launch-action: custom-action\r\n"
     "launch-target: SearchWithGoogleUpdate.exe\r\n"
     "signature: c08a3f4438e1442c4fe5678ee147cf6c5516e5d62bb64e\r\n"

@@ -42,7 +42,7 @@ enum class ConsentLevel {
   //
   // Considering the upcoming deletion of kSync, features should not be adding
   // new dependencies on this value. See
-  // docs.google.com/document/d/1waia7V_2SfK1vQpT40Gv1fKV_hqRQ1JgE86FRediGp0
+  // docs.9oo91e.qjz9zk/document/d/1waia7V_2SfK1vQpT40Gv1fKV_hqRQ1JgE86FRediGp0
   // for the current migration state on different platforms.
   //
   // This value was used by features that needed Chrome browser sync consent to

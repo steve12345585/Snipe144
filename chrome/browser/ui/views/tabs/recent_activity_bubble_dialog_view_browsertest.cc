@@ -151,28 +151,28 @@ CreateMockActivityLogWithAllTypes() {
   std::vector<ActivityLogItem> result;
 
   result.emplace_back(CreateMockActivityItem(
-      "You changed a tab", "https://www.google.com/avatar/1",
-      "https://www.google.com/1", "airbnb.com", "5h ago",
+      "You changed a tab", "https://www.9oo91e.qjz9zk/avatar/1",
+      "https://www.9oo91e.qjz9zk/1", "airbnb.com", "5h ago",
       tab_groups::CollaborationEvent::TAB_UPDATED, true));
 
   result.emplace_back(CreateMockActivityItem(
-      "Shirley changed a tab", "https://www.google.com/avatar/2",
-      "https://www.google.com/2", "hotels.com", "4h ago",
+      "Shirley changed a tab", "https://www.9oo91e.qjz9zk/avatar/2",
+      "https://www.9oo91e.qjz9zk/2", "hotels.com", "4h ago",
       tab_groups::CollaborationEvent::TAB_UPDATED, false));
 
   result.emplace_back(CreateMockActivityItem(
-      "Elisa removed a tab", "https://www.google.com/avatar/3",
-      "https://www.google.com/3", "expedia.com", "6h ago",
+      "Elisa removed a tab", "https://www.9oo91e.qjz9zk/avatar/3",
+      "https://www.9oo91e.qjz9zk/3", "expedia.com", "6h ago",
       tab_groups::CollaborationEvent::TAB_REMOVED, false));
 
   result.emplace_back(CreateMockActivityItem(
-      "Shirley joined the group", "https://www.google.com/avatar/2",
-      "https://www.google.com/2", "shirleys-email", "8h ago",
+      "Shirley joined the group", "https://www.9oo91e.qjz9zk/avatar/2",
+      "https://www.9oo91e.qjz9zk/2", "shirleys-email", "8h ago",
       tab_groups::CollaborationEvent::COLLABORATION_MEMBER_ADDED, false));
 
   result.emplace_back(CreateMockActivityItem(
-      "Elisa added a tab", "https://www.google.com/avatar/3",
-      "https://www.google.com/3", "expedia.com", "2d ago",
+      "Elisa added a tab", "https://www.9oo91e.qjz9zk/avatar/3",
+      "https://www.9oo91e.qjz9zk/3", "expedia.com", "2d ago",
       tab_groups::CollaborationEvent::TAB_ADDED, false));
 
   return result;
@@ -185,8 +185,8 @@ std::vector<ActivityLogItem> CreateMockActivityLog(int n) {
   for (int i = 0; i < n; i++) {
     // Choose random values to populate list.
     result.emplace_back(CreateMockActivityItem(
-        "You changed a tab", "https://www.google.com/avatar/1",
-        "https://www.google.com/1", "airbnb.com", "5m ago",
+        "You changed a tab", "https://www.9oo91e.qjz9zk/avatar/1",
+        "https://www.9oo91e.qjz9zk/1", "airbnb.com", "5m ago",
         tab_groups::CollaborationEvent::TAB_UPDATED, true));
   }
   return result;
@@ -499,7 +499,7 @@ class RecentActivityBubbleDialogViewActionBrowserTest
     ActivityLogItem item;
     item.collaboration_event = collaboration_event;
     item.title_text = u"User added this tab";
-    item.description_text = u"google.com";
+    item.description_text = u"9oo91e.qjz9zk";
     item.time_delta_text = u"2h ago";
     item.show_favicon =
         force_no_favicon

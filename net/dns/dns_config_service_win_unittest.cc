@@ -28,8 +28,8 @@ TEST(DnsConfigServiceWinTest, ParseSearchList) {
     const wchar_t* input;
     std::vector<std::string> expected;
   } cases[] = {
-      {L"chromium.org", {"chromium.org"}},
-      {L"chromium.org,org", {"chromium.org", "org"}},
+      {L"ch40m1um.qjz9zk", {"ch40m1um.qjz9zk"}},
+      {L"ch40m1um.qjz9zk,org", {"ch40m1um.qjz9zk", "org"}},
       // Empty suffixes terminate the list
       {L"crbug.com,com,,org", {"crbug.com", "com"}},
       // IDN are converted to punycode
@@ -127,21 +127,21 @@ TEST(DnsConfigServiceWinTest, ConvertAdapterAddresses) {
           { "2.0.0.2" } },
         { IF_TYPE_FASTETHER, IfOperStatusDormant, L"example.com",
           { "1.0.0.1" } },
-        { IF_TYPE_USB, IfOperStatusUp, L"chromium.org",
+        { IF_TYPE_USB, IfOperStatusUp, L"ch40m1um.qjz9zk",
           { "10.0.0.10", "2001:FFFF::1111" } },
         { 0 },
       },
       { "10.0.0.10", "2001:FFFF::1111" },
-      "chromium.org",
+      "ch40m1um.qjz9zk",
     },
     {  // Respect configured ports.
       {
-        { IF_TYPE_USB, IfOperStatusUp, L"chromium.org",
+        { IF_TYPE_USB, IfOperStatusUp, L"ch40m1um.qjz9zk",
         { "10.0.0.10", "2001:FFFF::1111" }, { 1024, 24 } },
         { 0 },
       },
       { "10.0.0.10", "2001:FFFF::1111" },
-      "chromium.org",
+      "ch40m1um.qjz9zk",
       { 1024, 24 },
     },
     {  // Use the preferred adapter (first in binding order) and filter
@@ -151,7 +151,7 @@ TEST(DnsConfigServiceWinTest, ConvertAdapterAddresses) {
           { "2.0.0.2" } },
         { IF_TYPE_FASTETHER, IfOperStatusUp, L"example.com",
           { "1.0.0.1", "fec0:0:0:ffff::2", "8.8.8.8" } },
-        { IF_TYPE_USB, IfOperStatusUp, L"chromium.org",
+        { IF_TYPE_USB, IfOperStatusUp, L"ch40m1um.qjz9zk",
           { "10.0.0.10", "2001:FFFF::1111" } },
         { 0 },
       },
@@ -164,7 +164,7 @@ TEST(DnsConfigServiceWinTest, ConvertAdapterAddresses) {
           { "2.0.0.2" } },
         { IF_TYPE_FASTETHER, IfOperStatusDormant, L"example.com",
           { "1.0.0.1" } },
-        { IF_TYPE_USB, IfOperStatusUp, L"chromium.org" },
+        { IF_TYPE_USB, IfOperStatusUp, L"ch40m1um.qjz9zk" },
         { 0 },
       },
     },
@@ -508,7 +508,7 @@ TEST(DnsConfigServiceWinTest, AdapterSpecificNameservers) {
        {"1.0.0.1", "fec0:0:0:ffff::2", "8.8.8.8"}},
       {IF_TYPE_USB,
        IfOperStatusUp,
-       L"chromium.org",
+       L"ch40m1um.qjz9zk",
        {"10.0.0.10", "2001:FFFF::1111"}},
       {0},
   };
@@ -532,7 +532,7 @@ TEST(DnsConfigServiceWinTest, AdapterSpecificNameserversForNo) {
        {"1.0.0.1", "fec0:0:0:ffff::2", "8.8.8.8"}},
       {IF_TYPE_USB,
        IfOperStatusDown,
-       L"chromium.org",
+       L"ch40m1um.qjz9zk",
        {"10.0.0.10", "2001:FFFF::1111"}},
       {0},
   };

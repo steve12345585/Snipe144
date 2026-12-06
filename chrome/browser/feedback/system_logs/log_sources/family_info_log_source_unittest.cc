@@ -63,7 +63,7 @@ class FamilyInfoLogSourceTest : public ::testing::Test {
     supervised_user::SetFamilyMemberAttributesForTesting(
         response.add_members(), kidsmanagement::CHILD, "user_child");
     test_url_loader_factory_.SimulateResponseForPendingRequest(
-        "https://kidsmanagement-pa.googleapis.com/kidsmanagement/v1/families/"
+        "https://kidsmanagement-pa.9oo91eapis.qjz9zk/kidsmanagement/v1/families/"
         "mine/members?alt=proto&allow_empty_family=true",
         response.SerializeAsString());
   }
@@ -81,7 +81,7 @@ class FamilyInfoLogSourceTest : public ::testing::Test {
 };
 
 TEST_F(FamilyInfoLogSourceTest, FetchMemberSignedInBeforeDeadline) {
-  identity_test_env_.MakePrimaryAccountAvailable("user_child@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("user_child@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
 
   base::HistogramTester histogram_tester;
@@ -113,7 +113,7 @@ TEST_F(FamilyInfoLogSourceTest, FetchMemberSignedInBeforeDeadline) {
 TEST_F(FamilyInfoLogSourceTest,
        FetchMemberSignedInBeforeDeadlineWithFamilyMemberPref) {
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "user_child@gmail.com", signin::ConsentLevel::kSignin);
+      "user_child@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   identity_test_env_.UpdateAccountInfoForAccount(
       WithFamilyInfoFetching(primary_account));
@@ -149,7 +149,7 @@ TEST_F(FamilyInfoLogSourceTest,
 }
 
 TEST_F(FamilyInfoLogSourceTest, FetchMemberSignedInRequestTimeout) {
-  identity_test_env_.MakePrimaryAccountAvailable("user_child@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("user_child@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
 
   base::HistogramTester histogram_tester;
@@ -182,7 +182,7 @@ TEST_F(FamilyInfoLogSourceTest, FetchMemberSignedInRequestTimeout) {
 
 TEST_F(FamilyInfoLogSourceTest,
        FetchMemberSignedInWithRequestCompleteAfterDeadline) {
-  identity_test_env_.MakePrimaryAccountAvailable("user_child@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("user_child@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
 
   base::RunLoop run_loop;

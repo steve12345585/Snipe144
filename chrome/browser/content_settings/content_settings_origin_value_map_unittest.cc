@@ -42,30 +42,30 @@ TEST_F(OriginValueMapTest, SetGetValue) {
   content_settings::OriginValueMap map;
   base::AutoLock lock(map.GetLock());
 
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.google.com"),
-                                  GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                  GURL("http://www.9oo91e.qjz9zk"),
                                   ContentSettingsType::COOKIES));
 
-  map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-               ContentSettingsPattern::FromString("[*.]google.com"),
+  map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+               ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                ContentSettingsType::COOKIES, base::Value(1), {});
 
   const base::Value* value =
-      map.GetValue(GURL("http://www.google.com"), GURL("http://www.google.com"),
+      map.GetValue(GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
                    ContentSettingsType::COOKIES);
   ASSERT_TRUE(value);
   EXPECT_EQ(base::Value(1), *value);
 
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.google.com"),
-                                  GURL("http://www.youtube.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                  GURL("http://www.y0u1ub3.qjz9zk"),
                                   ContentSettingsType::COOKIES));
 
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.youtube.com"),
-                                  GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.y0u1ub3.qjz9zk"),
+                                  GURL("http://www.9oo91e.qjz9zk"),
                                   ContentSettingsType::COOKIES));
 
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.google.com"),
-                                  GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                  GURL("http://www.9oo91e.qjz9zk"),
                                   ContentSettingsType::POPUPS));
 }
 
@@ -73,30 +73,30 @@ TEST_F(OriginValueMapTest, GetRule) {
   content_settings::OriginValueMap map;
   base::AutoLock lock(map.GetLock());
 
-  EXPECT_EQ(nullptr, map.GetRule(GURL("http://www.google.com"),
-                                 GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetRule(GURL("http://www.9oo91e.qjz9zk"),
+                                 GURL("http://www.9oo91e.qjz9zk"),
                                  ContentSettingsType::COOKIES));
 
-  map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-               ContentSettingsPattern::FromString("[*.]google.com"),
+  map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+               ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                ContentSettingsType::COOKIES, base::Value(1), {});
 
   auto rule =
-      map.GetRule(GURL("http://www.google.com"), GURL("http://www.google.com"),
+      map.GetRule(GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
                   ContentSettingsType::COOKIES);
   ASSERT_TRUE(rule);
   EXPECT_EQ(base::Value(1), rule->value);
 
-  EXPECT_EQ(nullptr, map.GetRule(GURL("http://www.google.com"),
-                                 GURL("http://www.youtube.com"),
+  EXPECT_EQ(nullptr, map.GetRule(GURL("http://www.9oo91e.qjz9zk"),
+                                 GURL("http://www.y0u1ub3.qjz9zk"),
                                  ContentSettingsType::COOKIES));
 
-  EXPECT_EQ(nullptr, map.GetRule(GURL("http://www.youtube.com"),
-                                 GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetRule(GURL("http://www.y0u1ub3.qjz9zk"),
+                                 GURL("http://www.9oo91e.qjz9zk"),
                                  ContentSettingsType::COOKIES));
 
-  EXPECT_EQ(nullptr, map.GetRule(GURL("http://www.google.com"),
-                                 GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetRule(GURL("http://www.9oo91e.qjz9zk"),
+                                 GURL("http://www.9oo91e.qjz9zk"),
                                  ContentSettingsType::POPUPS));
 }
 
@@ -107,28 +107,28 @@ TEST_F(OriginValueMapTest, GetRuleIterator) {
 
   {
     base::AutoLock lock(map.GetLock());
-    EXPECT_TRUE(map.SetValue(pattern("maps.google.com"), kWildcard,
+    EXPECT_TRUE(map.SetValue(pattern("maps.9oo91e.qjz9zk"), kWildcard,
                              ContentSettingsType::COOKIES, base::Value(1), {}));
-    EXPECT_TRUE(map.SetValue(pattern("photos.google.com"), kWildcard,
+    EXPECT_TRUE(map.SetValue(pattern("photos.9oo91e.qjz9zk"), kWildcard,
                              ContentSettingsType::COOKIES, base::Value(1), {}));
-    EXPECT_TRUE(map.SetValue(pattern("[*.]maps.google.com"), kWildcard,
+    EXPECT_TRUE(map.SetValue(pattern("[*.]maps.9oo91e.qjz9zk"), kWildcard,
                              ContentSettingsType::COOKIES, base::Value(1), {}));
-    EXPECT_TRUE(map.SetValue(pattern("[*.]photos.google.com"), kWildcard,
+    EXPECT_TRUE(map.SetValue(pattern("[*.]photos.9oo91e.qjz9zk"), kWildcard,
                              ContentSettingsType::COOKIES, base::Value(1), {}));
     EXPECT_TRUE(map.SetValue(pattern("zoogle.com"), kWildcard,
                              ContentSettingsType::COOKIES, base::Value(1), {}));
     EXPECT_TRUE(map.SetValue(pattern("[*.]zoogle.com"), kWildcard,
                              ContentSettingsType::COOKIES, base::Value(1), {}));
-    EXPECT_TRUE(map.SetValue(pattern("[*.]google.com"), kWildcard,
+    EXPECT_TRUE(map.SetValue(pattern("[*.]9oo91e.qjz9zk"), kWildcard,
                              ContentSettingsType::COOKIES, base::Value(1), {}));
   }
 
   EXPECT_THAT(ToPrimaryPatternVector(
                   *map.GetRuleIterator(ContentSettingsType::COOKIES)),
               testing::ElementsAre(
-                  pattern("maps.google.com"), pattern("[*.]maps.google.com"),
-                  pattern("photos.google.com"),
-                  pattern("[*.]photos.google.com"), pattern("[*.]google.com"),
+                  pattern("maps.9oo91e.qjz9zk"), pattern("[*.]maps.9oo91e.qjz9zk"),
+                  pattern("photos.9oo91e.qjz9zk"),
+                  pattern("[*.]photos.9oo91e.qjz9zk"), pattern("[*.]9oo91e.qjz9zk"),
                   pattern("zoogle.com"), pattern("[*.]zoogle.com")));
 }
 
@@ -137,22 +137,22 @@ TEST_F(OriginValueMapTest, SetValueReturnsChanges) {
   base::AutoLock lock(map.GetLock());
 
   // Initial call return true.
-  EXPECT_TRUE(map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-                           ContentSettingsPattern::FromString("[*.]google.com"),
+  EXPECT_TRUE(map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+                           ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                            ContentSettingsType::COOKIES, base::Value(1), {}));
 
   // An identical call return false.
   EXPECT_FALSE(
-      map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-                   ContentSettingsPattern::FromString("[*.]google.com"),
+      map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+                   ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                    ContentSettingsType::COOKIES, base::Value(1), {}));
 
   // A change in value returns true and new values is recorded.
-  EXPECT_TRUE(map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-                           ContentSettingsPattern::FromString("[*.]google.com"),
+  EXPECT_TRUE(map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+                           ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                            ContentSettingsType::COOKIES, base::Value(2), {}));
   auto rule =
-      map.GetRule(GURL("http://www.google.com"), GURL("http://www.google.com"),
+      map.GetRule(GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
                   ContentSettingsType::COOKIES);
   ASSERT_TRUE(rule);
   EXPECT_EQ(base::Value(2), rule->value);
@@ -160,8 +160,8 @@ TEST_F(OriginValueMapTest, SetValueReturnsChanges) {
   // A change in metadata returns true.
   content_settings::RuleMetaData metadata;
   metadata.set_session_model(content_settings::mojom::SessionModel::ONE_TIME);
-  EXPECT_TRUE(map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-                           ContentSettingsPattern::FromString("[*.]google.com"),
+  EXPECT_TRUE(map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+                           ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                            ContentSettingsType::COOKIES, base::Value(2),
                            std::move(metadata)));
 }
@@ -170,36 +170,36 @@ TEST_F(OriginValueMapTest, SetDeleteValue) {
   content_settings::OriginValueMap map;
   base::AutoLock lock(map.GetLock());
 
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.google.com"),
-                                  GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                  GURL("http://www.9oo91e.qjz9zk"),
                                   ContentSettingsType::GEOLOCATION));
 
   // Set sample values.
-  map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-               ContentSettingsPattern::FromString("[*.]google.com"),
+  map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+               ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                ContentSettingsType::GEOLOCATION, base::Value(1), {});
 
   {
-    const base::Value* value = map.GetValue(GURL("http://www.google.com"),
-                                            GURL("http://www.google.com"),
+    const base::Value* value = map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                            GURL("http://www.9oo91e.qjz9zk"),
                                             ContentSettingsType::GEOLOCATION);
     ASSERT_TRUE(value->is_int());
     EXPECT_EQ(1, value->GetInt());
   }
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.google.com"),
-                                  GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                  GURL("http://www.9oo91e.qjz9zk"),
                                   ContentSettingsType::NOTIFICATIONS));
   // Delete non-existing value.
   EXPECT_FALSE(
-      map.DeleteValue(ContentSettingsPattern::FromString("[*.]google.com"),
-                      ContentSettingsPattern::FromString("[*.]google.com"),
+      map.DeleteValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+                      ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                       ContentSettingsType::NOTIFICATIONS));
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.google.com"),
-                                  GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                  GURL("http://www.9oo91e.qjz9zk"),
                                   ContentSettingsType::NOTIFICATIONS));
   {
-    const base::Value* value = map.GetValue(GURL("http://www.google.com"),
-                                            GURL("http://www.google.com"),
+    const base::Value* value = map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                            GURL("http://www.9oo91e.qjz9zk"),
                                             ContentSettingsType::GEOLOCATION);
     ASSERT_TRUE(value->is_int());
     EXPECT_EQ(1, value->GetInt());
@@ -207,12 +207,12 @@ TEST_F(OriginValueMapTest, SetDeleteValue) {
 
   // Delete existing value.
   EXPECT_TRUE(
-      map.DeleteValue(ContentSettingsPattern::FromString("[*.]google.com"),
-                      ContentSettingsPattern::FromString("[*.]google.com"),
+      map.DeleteValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+                      ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                       ContentSettingsType::GEOLOCATION));
 
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.google.com"),
-                                  GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                  GURL("http://www.9oo91e.qjz9zk"),
                                   ContentSettingsType::GEOLOCATION));
 }
 
@@ -222,15 +222,15 @@ TEST_F(OriginValueMapTest, Clear) {
   EXPECT_TRUE(map.empty());
 
   // Set two values.
-  map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-               ContentSettingsPattern::FromString("[*.]google.com"),
+  map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+               ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                ContentSettingsType::GEOLOCATION, base::Value(1), {});
-  map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-               ContentSettingsPattern::FromString("[*.]google.com"),
+  map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+               ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                ContentSettingsType::COOKIES, base::Value(1), {});
   EXPECT_FALSE(map.empty());
   const base::Value* value =
-      map.GetValue(GURL("http://www.google.com"), GURL("http://www.google.com"),
+      map.GetValue(GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
                    ContentSettingsType::GEOLOCATION);
   ASSERT_TRUE(value->is_int());
   EXPECT_EQ(1, value->GetInt());
@@ -238,8 +238,8 @@ TEST_F(OriginValueMapTest, Clear) {
   // Clear the map.
   map.clear();
   EXPECT_TRUE(map.empty());
-  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.google.com"),
-                                  GURL("http://www.google.com"),
+  EXPECT_EQ(nullptr, map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                  GURL("http://www.9oo91e.qjz9zk"),
                                   ContentSettingsType::GEOLOCATION));
 }
 
@@ -247,25 +247,25 @@ TEST_F(OriginValueMapTest, ListEntryPrecedences) {
   content_settings::OriginValueMap map;
   base::AutoLock lock(map.GetLock());
 
-  map.SetValue(ContentSettingsPattern::FromString("[*.]google.com"),
-               ContentSettingsPattern::FromString("[*.]google.com"),
+  map.SetValue(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
+               ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                ContentSettingsType::COOKIES, base::Value(1), {});
 
-  map.SetValue(ContentSettingsPattern::FromString("www.google.com"),
-               ContentSettingsPattern::FromString("[*.]google.com"),
+  map.SetValue(ContentSettingsPattern::FromString("www.9oo91e.qjz9zk"),
+               ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                ContentSettingsType::COOKIES, base::Value(2), {});
 
   {
-    const base::Value* value = map.GetValue(GURL("http://mail.google.com"),
-                                            GURL("http://www.google.com"),
+    const base::Value* value = map.GetValue(GURL("http://mail.9oo91e.qjz9zk"),
+                                            GURL("http://www.9oo91e.qjz9zk"),
                                             ContentSettingsType::COOKIES);
     ASSERT_TRUE(value->is_int());
     EXPECT_EQ(1, value->GetInt());
   }
 
   {
-    const base::Value* value = map.GetValue(GURL("http://www.google.com"),
-                                            GURL("http://www.google.com"),
+    const base::Value* value = map.GetValue(GURL("http://www.9oo91e.qjz9zk"),
+                                            GURL("http://www.9oo91e.qjz9zk"),
                                             ContentSettingsType::COOKIES);
     ASSERT_TRUE(value->is_int());
     EXPECT_EQ(2, value->GetInt());
@@ -285,9 +285,9 @@ TEST_F(OriginValueMapTest, IterateNonempty) {
 
   map.GetLock().Acquire();
   ContentSettingsPattern pattern =
-      ContentSettingsPattern::FromString("[*.]google.com");
+      ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk");
   ContentSettingsPattern sub_pattern =
-      ContentSettingsPattern::FromString("sub.google.com");
+      ContentSettingsPattern::FromString("sub.9oo91e.qjz9zk");
   base::Time t1 = base::Time::Now();
   base::Time t2 = t1 + base::Seconds(1);
   content_settings::RuleMetaData metadata;
@@ -319,9 +319,9 @@ TEST_F(OriginValueMapTest, UpdateLastModified) {
   content_settings::OriginValueMap map;
   map.GetLock().Acquire();
   ContentSettingsPattern pattern =
-      ContentSettingsPattern::FromString("[*.]google.com");
+      ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk");
   ContentSettingsPattern sub_pattern =
-      ContentSettingsPattern::FromString("sub.google.com");
+      ContentSettingsPattern::FromString("sub.9oo91e.qjz9zk");
 
   base::Time t1 = base::Time::Now();
   content_settings::RuleMetaData metadata;

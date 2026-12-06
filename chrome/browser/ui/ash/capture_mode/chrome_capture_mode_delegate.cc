@@ -125,7 +125,7 @@ constexpr char kQueryParamStartTimeName[] = "st";
 // a successful status code.
 constexpr int kHttpPostFailNoConnection = -1;
 
-constexpr char kLensWebQFMetadataURL[] = "https://lens.google.com/qfmetadata";
+constexpr char kLensWebQFMetadataURL[] = "https://lens.9oo91e.qjz9zk/qfmetadata";
 
 constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
     net::DefineNetworkTrafficAnnotation("chromeos_lens_web_image_search",
@@ -144,7 +144,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
             "a region on their screen, then presses the search button."
           internal {
             contacts {
-                email: "chromeos-wm@google.com"
+                email: "chromeos-wm@9oo91e.qjz9zk"
             }
           }
           user_data {

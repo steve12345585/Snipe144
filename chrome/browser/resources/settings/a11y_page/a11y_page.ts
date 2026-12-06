@@ -210,7 +210,7 @@ export class SettingsA11yPageElement extends SettingsA11yPageElementBase {
   /** private */
   private onMoreFeaturesLinkClick_() {
     window.open(
-        'https://chrome.google.com/webstore/category/collection/3p_accessibility_extensions');
+        'https://chrome.9oo91e.qjz9zk/webstore/category/collection/3p_accessibility_extensions');
   }
 
   // <if expr="is_win or is_linux">

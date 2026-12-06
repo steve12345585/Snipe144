@@ -70,13 +70,13 @@ class MockRequestHandler {
     "studentGroups": [{
       "students": [
         {
-          "email": "cat@gmail.com",
+          "email": "cat@9ma1l.qjz9zk",
           "fullName": "cat",
           "gaiaId": "2",
           "photoUrl": "data:image/123"
         },
         {
-          "email": "dog@gmail.com",
+          "email": "dog@9ma1l.qjz9zk",
           "fullName": "dog",
           "gaiaId": "3",
           "photoUrl": "data:image/123"
@@ -102,7 +102,7 @@ class MockRequestHandler {
                 "navigationType": "OPEN_NAVIGATION"
               },
               "title": "google",
-              "url": "https://google.com"
+              "url": "https://9oo91e.qjz9zk"
             },
             {
               "faviconUrl": "data:image/123",
@@ -110,7 +110,7 @@ class MockRequestHandler {
                 "navigationType": "BLOCK_NAVIGATION"
               },
               "title": "youtube",
-              "url": "https://youtube.com"
+              "url": "https://y0u1ub3.qjz9zk"
             }
           ],
           "locked": true
@@ -120,7 +120,7 @@ class MockRequestHandler {
   },
   "teacher":
   {
-          "email": "teacher@gmail.com",
+          "email": "teacher@9ma1l.qjz9zk",
           "fullName": "teacher",
           "gaiaId": "1",
           "photoUrl": "data:image/123"
@@ -194,7 +194,7 @@ class MockRequestHandler {
                 "navigationType": "OPEN_NAVIGATION"
               },
               "title": "google",
-              "url": "https://google.com"
+              "url": "https://9oo91e.qjz9zk"
             }
           ],
           "locked": true
@@ -204,7 +204,7 @@ class MockRequestHandler {
   },
   "teacher":
   {
-          "email": "teacher@gmail.com",
+          "email": "teacher@9ma1l.qjz9zk",
           "fullName": "teacher",
           "gaiaId": "1",
           "photoUrl": "data:image/123"
@@ -320,7 +320,7 @@ TEST_F(GetSessionRequestTest, GetSessionWithFullProducerInputAndSucceed) {
   EXPECT_EQ(kMainStudentGroupName,
             session->roster().student_groups()[0].title());
 
-  EXPECT_EQ("cat@gmail.com",
+  EXPECT_EQ("cat@9ma1l.qjz9zk",
             session->roster().student_groups()[0].students()[0].email());
   EXPECT_EQ("cat",
             session->roster().student_groups()[0].students()[0].full_name());
@@ -328,7 +328,7 @@ TEST_F(GetSessionRequestTest, GetSessionWithFullProducerInputAndSucceed) {
   EXPECT_EQ("data:image/123",
             session->roster().student_groups()[0].students()[0].photo_url());
 
-  EXPECT_EQ("dog@gmail.com",
+  EXPECT_EQ("dog@9ma1l.qjz9zk",
             session->roster().student_groups()[0].students()[1].email());
   EXPECT_EQ("dog",
             session->roster().student_groups()[0].students()[1].full_name());
@@ -363,17 +363,17 @@ TEST_F(GetSessionRequestTest, GetSessionWithFullProducerInputAndSucceed) {
 
   EXPECT_EQ("data:image/123", content_config[0].favicon_url());
   EXPECT_EQ("google", content_config[0].title());
-  EXPECT_EQ("https://google.com", content_config[0].url());
+  EXPECT_EQ("https://9oo91e.qjz9zk", content_config[0].url());
   EXPECT_EQ(::boca::LockedNavigationOptions::OPEN_NAVIGATION,
             content_config[0].locked_navigation_options().navigation_type());
 
   EXPECT_EQ("data:image/123", content_config[1].favicon_url());
   EXPECT_EQ("youtube", content_config[1].title());
-  EXPECT_EQ("https://youtube.com", content_config[1].url());
+  EXPECT_EQ("https://y0u1ub3.qjz9zk", content_config[1].url());
   EXPECT_EQ(::boca::LockedNavigationOptions::BLOCK_NAVIGATION,
             content_config[1].locked_navigation_options().navigation_type());
 
-  EXPECT_EQ("teacher@gmail.com", session->teacher().email());
+  EXPECT_EQ("teacher@9ma1l.qjz9zk", session->teacher().email());
   EXPECT_EQ("teacher", session->teacher().full_name());
   EXPECT_EQ("1", session->teacher().gaia_id());
   EXPECT_EQ("data:image/123", session->teacher().photo_url());
@@ -438,11 +438,11 @@ TEST_F(GetSessionRequestTest, GetSessionWithFullConsumerInputAndSucceed) {
 
   EXPECT_EQ("data:image/123", content_config[0].favicon_url());
   EXPECT_EQ("google", content_config[0].title());
-  EXPECT_EQ("https://google.com", content_config[0].url());
+  EXPECT_EQ("https://9oo91e.qjz9zk", content_config[0].url());
   EXPECT_EQ(::boca::LockedNavigationOptions::OPEN_NAVIGATION,
             content_config[0].locked_navigation_options().navigation_type());
 
-  EXPECT_EQ("teacher@gmail.com", session->teacher().email());
+  EXPECT_EQ("teacher@9ma1l.qjz9zk", session->teacher().email());
   EXPECT_EQ("teacher", session->teacher().full_name());
   EXPECT_EQ("1", session->teacher().gaia_id());
   EXPECT_EQ("data:image/123", session->teacher().photo_url());

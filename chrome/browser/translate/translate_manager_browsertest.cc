@@ -192,7 +192,7 @@ static const char kTestScriptLoadError[] =
     "        },"
     "        translatePage : function(sourceLang, targetLang,"
     "                                 onTranslateProgress) {"
-    "          var url = \"https://translate.googleapis.com/INVALID\";"
+    "          var url = \"https://translate.9oo91eapis.qjz9zk/INVALID\";"
     "          cr.googleTranslate.onLoadJavascript(url);"
     "        }"
     "      };"
@@ -271,7 +271,7 @@ class TranslateManagerBrowserTest : public InProcessBrowserTest {
     ASSERT_TRUE(
         AddTabAtIndex(0,
                       GURL(embedded_test_server()->GetURL(
-                          "www.google.com", "/href_translate_test.html")),
+                          "www.9oo91e.qjz9zk", "/href_translate_test.html")),
                       ui::PAGE_TRANSITION_TYPED));
     ResetObserver();
     chrome_translate_client = GetChromeTranslateClient();
@@ -314,7 +314,7 @@ class TranslateManagerBrowserTest : public InProcessBrowserTest {
     ResetObserver();
     error_type_ = TranslateErrors::NONE;
 
-    host_resolver()->AddRule("www.google.com", "127.0.0.1");
+    host_resolver()->AddRule("www.9oo91e.qjz9zk", "127.0.0.1");
     embedded_test_server()->RegisterRequestHandler(base::BindRepeating(
         &TranslateManagerBrowserTest::HandleRequest, base::Unretained(this)));
     embedded_test_server()->StartAcceptingConnections();
@@ -586,7 +586,7 @@ IN_PROC_BROWSER_TEST_F(TranslateManagerBrowserTest, HrefTranslateUnsupported) {
   // Load a page with hrefTranslate tags.
   ASSERT_TRUE(AddTabAtIndex(0,
                             GURL(embedded_test_server()->GetURL(
-                                "www.google.com", "/href_translate_test.html")),
+                                "www.9oo91e.qjz9zk", "/href_translate_test.html")),
                             ui::PAGE_TRANSITION_TYPED));
   ResetObserver();
   chrome_translate_client = GetChromeTranslateClient();
@@ -639,7 +639,7 @@ IN_PROC_BROWSER_TEST_F(TranslateManagerBrowserTest, HrefTranslateConflict) {
   // Load a page with hrefTranslate tags.
   ASSERT_TRUE(AddTabAtIndex(0,
                             GURL(embedded_test_server()->GetURL(
-                                "www.google.com", "/href_translate_test.html")),
+                                "www.9oo91e.qjz9zk", "/href_translate_test.html")),
                             ui::PAGE_TRANSITION_TYPED));
   ResetObserver();
   chrome_translate_client = GetChromeTranslateClient();
@@ -687,7 +687,7 @@ IN_PROC_BROWSER_TEST_F(TranslateManagerBrowserTest, HrefTranslateNoHrefLang) {
   // Load a page with hrefTranslate tags.
   ASSERT_TRUE(AddTabAtIndex(0,
                             GURL(embedded_test_server()->GetURL(
-                                "www.google.com", "/href_translate_test.html")),
+                                "www.9oo91e.qjz9zk", "/href_translate_test.html")),
                             ui::PAGE_TRANSITION_TYPED));
   ResetObserver();
   chrome_translate_client = GetChromeTranslateClient();
@@ -790,7 +790,7 @@ IN_PROC_BROWSER_TEST_F(TranslateManagerBrowserTest, HrefTranslateSiteBlocked) {
       ->GetTranslateManager()
       ->SetIgnoreMissingKeyForTesting(true);
   GetChromeTranslateClient()->GetTranslatePrefs()->AddSiteToNeverPromptList(
-      "www.google.com");
+      "www.9oo91e.qjz9zk");
 
   ClickFrenchHrefTranslateLinkOnGooglePage();
 
@@ -813,7 +813,7 @@ IN_PROC_BROWSER_TEST_F(TranslateManagerBrowserTest,
   GetChromeTranslateClient()->GetTranslatePrefs()->AddToLanguageList("fr",
                                                                      true);
   GetChromeTranslateClient()->GetTranslatePrefs()->AddSiteToNeverPromptList(
-      "www.google.com");
+      "www.9oo91e.qjz9zk");
 
   ClickFrenchHrefTranslateLinkOnGooglePage();
 
@@ -1086,7 +1086,7 @@ IN_PROC_BROWSER_TEST_F(TranslateManagerBrowserTest,
   // Load a German page and detect it's language
   ASSERT_TRUE(AddTabAtIndex(0,
                             GURL(embedded_test_server()->GetURL(
-                                "www.google.com", "/href_translate_test.html")),
+                                "www.9oo91e.qjz9zk", "/href_translate_test.html")),
                             ui::PAGE_TRANSITION_TYPED));
   ResetObserver();
   chrome_translate_client = GetChromeTranslateClient();

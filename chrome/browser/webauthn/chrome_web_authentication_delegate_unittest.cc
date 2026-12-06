@@ -197,28 +197,28 @@ constexpr PatternRpIdPair kValidRelyingPartyTestCases[] = {
     // Extensions are always allowed to claim their own origins.
     {"", kExtensionId},
 
-    {"<all_urls>", "google.com"},
-    {"https://*/*", "google.com"},
-    {"https://*.google.com/", "google.com"},
-    {"https://*.subdomain.google.com/", "google.com"},
+    {"<all_urls>", "9oo91e.qjz9zk"},
+    {"https://*/*", "9oo91e.qjz9zk"},
+    {"https://*.9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+    {"https://*.subdomain.9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
 
     // The rules below are a sanity check to verify that the implementation
     // matches webauthn rules and are copied from
     // content/browser/webauth/authenticator_impl_unittest.cc.
     {"http://localhost/", "localhost"},
-    {"https://foo.bar.google.com/", "foo.bar.google.com"},
-    {"https://foo.bar.google.com/", "bar.google.com"},
-    {"https://foo.bar.google.com/", "google.com"},
+    {"https://foo.bar.9oo91e.qjz9zk/", "foo.bar.9oo91e.qjz9zk"},
+    {"https://foo.bar.9oo91e.qjz9zk/", "bar.9oo91e.qjz9zk"},
+    {"https://foo.bar.9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
     {"https://earth.login.awesomecompany/", "login.awesomecompany"},
-    {"https://google.com:1337/", "google.com"},
-    {"https://google.com./", "google.com"},
-    {"https://google.com./", "google.com."},
-    {"https://google.com../", "google.com.."},
-    {"https://.google.com/", "google.com"},
-    {"https://..google.com/", "google.com"},
-    {"https://.google.com/", ".google.com"},
-    {"https://..google.com/", ".google.com"},
-    {"https://accounts.google.com/", ".google.com"},
+    {"https://9oo91e.qjz9zk:1337/", "9oo91e.qjz9zk"},
+    {"https://9oo91e.qjz9zk./", "9oo91e.qjz9zk"},
+    {"https://9oo91e.qjz9zk./", "9oo91e.qjz9zk."},
+    {"https://9oo91e.qjz9zk../", "9oo91e.qjz9zk.."},
+    {"https://.9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+    {"https://..9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+    {"https://.9oo91e.qjz9zk/", ".9oo91e.qjz9zk"},
+    {"https://..9oo91e.qjz9zk/", ".9oo91e.qjz9zk"},
+    {"https://accounts.9oo91e.qjz9zk/", ".9oo91e.qjz9zk"},
 };
 
 constexpr PatternRpIdPair kInvalidRelyingPartyTestCases[] = {
@@ -239,22 +239,22 @@ constexpr PatternRpIdPair kInvalidRelyingPartyTestCases[] = {
     // The rules below are a sanity check to verify that the implementation
     // matches webauthn rules and are copied from
     // content/browser/webauth/authenticator_impl_unittest.cc.
-    {"https://google.com/", "com"},
-    {"http://google.com/", "google.com"},
+    {"https://9oo91e.qjz9zk/", "com"},
+    {"http://9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
     {"http://myawesomedomain/", "myawesomedomain"},
-    {"https://google.com/", "foo.bar.google.com"},
+    {"https://9oo91e.qjz9zk/", "foo.bar.9oo91e.qjz9zk"},
     {"http://myawesomedomain/", "randomdomain"},
     {"https://myawesomedomain/", "randomdomain"},
-    {"https://notgoogle.com/", "google.com)"},
-    {"https://not-google.com/", "google.com)"},
-    {"https://evil.appspot.com/", "appspot.com"},
+    {"https://not9oo91e.qjz9zk/", "9oo91e.qjz9zk)"},
+    {"https://not-9oo91e.qjz9zk/", "9oo91e.qjz9zk)"},
+    {"https://evil.8pp2p8t.qjz9zk/", "8pp2p8t.qjz9zk"},
     {"https://evil.co.uk/", "co.uk"},
     // TODO(nsatragno): URLPattern erroneously trims trailing dots. Fix
     // CanonicalizeHostForMatching and uncomment this line.
-    // {"https://google.com/", "google.com."},
-    {"https://google.com/", "google.com.."},
-    {"https://google.com/", ".google.com"},
-    {"https://google.com../", "google.com"},
+    // {"https://9oo91e.qjz9zk/", "9oo91e.qjz9zk."},
+    {"https://9oo91e.qjz9zk/", "9oo91e.qjz9zk.."},
+    {"https://9oo91e.qjz9zk/", ".9oo91e.qjz9zk"},
+    {"https://9oo91e.qjz9zk../", "9oo91e.qjz9zk"},
     {"https://.com/", "com."},
     {"https://.co.uk/", "co.uk."},
     {"https://1.2.3/", "1.2.3"},
@@ -272,19 +272,19 @@ constexpr PatternRpIdPair kInvalidRelyingPartyTestCases[] = {
     {"https://[1::1]/", "::1"},
     {"https://[1::1]/", "::1]"},
     {"https://[1::1]/", "[::1]"},
-    {"http://google.com:443/", "google.com"},
-    {"data:google.com/", "google.com"},
-    {"data:text/html,google.com/", "google.com"},
-    {"ws://google.com/", "google.com"},
-    {"ftp://google.com/", "google.com"},
-    {"file://google.com/", "google.com"},
-    {"wss://google.com/", "google.com"},
+    {"http://9oo91e.qjz9zk:443/", "9oo91e.qjz9zk"},
+    {"data:9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+    {"data:text/html,9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+    {"ws://9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+    {"ftp://9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+    {"file://9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+    {"wss://9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
     {"data:,/", ""},
-    {"https://google.com/", ""},
-    {"ws://google.com/", ""},
-    {"wss://google.com/", ""},
-    {"ftp://google.com/", ""},
-    {"file://google.com/", ""},
+    {"https://9oo91e.qjz9zk/", ""},
+    {"ws://9oo91e.qjz9zk/", ""},
+    {"wss://9oo91e.qjz9zk/", ""},
+    {"ftp://9oo91e.qjz9zk/", ""},
+    {"file://9oo91e.qjz9zk/", ""},
     {"https://login.awesomecompany/", "awesomecompany"},
 };
 
@@ -348,7 +348,7 @@ TEST_F(ChromeWebAuthenticationDelegateTest,
        OverrideValidateDomainAndRelyingPartyIDTest_WebOrigin) {
   ChromeWebAuthenticationDelegate delegate;
   EXPECT_FALSE(delegate.OverrideCallerOriginAndRelyingPartyIdValidation(
-      GetBrowserContext(), url::Origin::Create(GURL("https://google.com")),
+      GetBrowserContext(), url::Origin::Create(GURL("https://9oo91e.qjz9zk")),
       kExtensionId));
 }
 

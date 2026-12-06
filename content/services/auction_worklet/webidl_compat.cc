@@ -596,7 +596,7 @@ IdlConvert::Status IdlConvert::ConvertSequence(
   // third_party/blink/renderer/bindings/core/v8/script_iterator.cc
   //
   // It's probably best understood from:
-  //   https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols
+  //   https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Iteration_protocols
   v8::Isolate* isolate = v8_helper->isolate();
   v8::Local<v8::Context> current_context = isolate->GetCurrentContext();
   v8::TryCatch try_catch(isolate);

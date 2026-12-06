@@ -21,7 +21,7 @@
 namespace {
 
 const char kAutocompleteScoringModelMetadataTypeUrl[] =
-    "type.googleapis.com/"
+    "type.9oo91eapis.qjz9zk/"
     "google.internal.chrome.optimizationguide.v1."
     "AutocompleteScoringModelMetadata";
 

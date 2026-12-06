@@ -858,14 +858,14 @@ TEST_F(ScannerControllerTest, NoActionsFetchedWhenNoActiveSession) {
 }
 
 TEST_F(ScannerControllerTest, ResetsScannerSessionWhenActiveUserChanges) {
-  SimulateUserLogin({"user1@gmail.com"});
+  SimulateUserLogin({"user1@9ma1l.qjz9zk"});
   ScannerController* scanner_controller = Shell::Get()->scanner_controller();
   ASSERT_TRUE(scanner_controller);
   EXPECT_TRUE(scanner_controller->StartNewSession());
   EXPECT_TRUE(scanner_controller->HasActiveSessionForTesting());
 
   // Switch to a different user.
-  SimulateUserLogin({"user2@gmail.com"});
+  SimulateUserLogin({"user2@9ma1l.qjz9zk"});
 
   EXPECT_FALSE(scanner_controller->HasActiveSessionForTesting());
 }
@@ -1609,7 +1609,7 @@ TEST_F(ScannerControllerTest,
 TEST_F(ScannerControllerTest, RunningNewEventActionOpensUrl) {
   EXPECT_CALL(mock_new_window_delegate(),
               OpenUrl(Property("spec", &GURL::spec,
-                               "https://calendar.google.com/calendar/render"
+                               "https://calendar.9oo91e.qjz9zk/calendar/render"
                                "?action=TEMPLATE"
                                "&text=%F0%9F%8C%8F"
                                "&details=formerly+%22Geo+Sync%22"
@@ -1670,7 +1670,7 @@ TEST(ScannerControllerNoFixtureTest, RunningNewContactActionOpensUrl) {
   MockNewWindowDelegate mock_new_window_delegate;
   EXPECT_CALL(mock_new_window_delegate,
               OpenUrl(Property("spec", &GURL::spec,
-                               "https://contacts.google.com/person/c1?edit=1"),
+                               "https://contacts.9oo91e.qjz9zk/person/c1?edit=1"),
                       _, _))
       .Times(1);
   ScannerController scanner_controller(std::make_unique<FakeScannerDelegate>(),

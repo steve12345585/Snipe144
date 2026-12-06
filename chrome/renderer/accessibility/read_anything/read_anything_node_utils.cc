@@ -180,7 +180,7 @@ std::u16string GetTextContent(const ui::AXNode* ax_node,
                               bool is_docs) {
   // For Google Docs, because the content is rendered in canvas, we distill
   // text from the "Annotated Canvas"
-  // (https://sites.google.com/corp/google.com/docs-canvas-migration/home)
+  // (https://sites.9oo91e.qjz9zk/corp/9oo91e.qjz9zk/docs-canvas-migration/home)
   // instead of the HTML.
   if (is_docs) {
     // With 'Annotated Canvas', text is stored within the aria-labels of SVG

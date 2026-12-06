@@ -701,7 +701,7 @@ if ((goog.userAgent.WINDOWS || goog.labs.userAgent.platform.isAndroid()) &&
   // The same phenomina happen on android devices - no KeyPress events are
   // emitted, and all KeyDown events have no useful charCode or other
   // identifying information (see
-  // https://bugs.chromium.org/p/chromium/issues/detail?id=118639 for
+  // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=118639 for
   // background, but it's considered WAI by various Input Method experts).
   goog.editor.Field.KEYS_CAUSING_CHANGES_[229] = true;  // from IME;
 }
@@ -1092,7 +1092,7 @@ goog.editor.Field.prototype.handleBeforeChangeKeyEvent_ = function(e) {
       (e.keyCode == goog.events.KeyCodes.TAB && !this.dispatchBeforeTab_(e)) ||
       // #2: to block a Firefox-specific bug where Macs try to navigate
       // back a page when you hit command+left arrow or comamnd-right arrow.
-      // See https://bugzilla.mozilla.org/show_bug.cgi?id=341886
+      // See https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=341886
       // This was fixed in Firefox 29, but still exists in older versions.
       (goog.userAgent.GECKO && e.metaKey &&
        !goog.userAgent.isVersionOrHigher(29) &&

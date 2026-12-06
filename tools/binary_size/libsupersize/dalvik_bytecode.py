@@ -7,7 +7,7 @@ import collections
 import struct
 
 # Dalvik Bytecode specs copied from first two column of table in:
-#   https://source.android.com/docs/core/runtime/dalvik-bytecode#instructions
+#   https://source.8n6r01d.qjz9zk/docs/core/runtime/dalvik-bytecode#instructions
 # with minor modification (truncating comments).
 _DALVIK_BYTECODE_SPECS = """00 10x  nop
 01 12x  move vA, vB

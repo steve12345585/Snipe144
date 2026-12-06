@@ -30,7 +30,7 @@ constexpr char kGetMethod[] = "GET";
 constexpr char kContentType[] = "application/json; charset=UTF-8";
 
 constexpr char kDefaultDiscoveryEndpoint[] =
-    "https://castedumessaging-pa.googleapis.com";
+    "https://castedumessaging-pa.9oo91eapis.qjz9zk";
 
 constexpr char kDiscoveryServicePath[] = "/v1/receivers";
 constexpr char kEmptyPostData[] = "";

@@ -28,7 +28,7 @@ interface AudioContextOptions {
  * readable.
  *
  * Also see
- * https://chromium-review.googlesource.com/c/chromium/src/+/4318288/comment/c7a4600e_6ce078bc/
+ * https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/4318288/comment/c7a4600e_6ce078bc/
  *
  * [1]: https://lit.dev/docs/components/rendering/#renderable-values
  * [2]: https://github.com/lit/lit/discussions/2359

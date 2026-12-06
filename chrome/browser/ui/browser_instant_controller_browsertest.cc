@@ -51,7 +51,7 @@ struct TabReloadTestCase {
 const auto kTabReloadTestCasesFinalProviderNotGoogle =
     std::to_array<TabReloadTestCase>({
         {"NTP", chrome::kChromeUINewTabPageURL, false, true},
-        {"Remote SERP", "https://www.google.com/url?bar=search+terms", false,
+        {"Remote SERP", "https://www.9oo91e.qjz9zk/url?bar=search+terms", false,
          false},
         {"Other NTP", "https://bar.com/newtab", false, false},
     });

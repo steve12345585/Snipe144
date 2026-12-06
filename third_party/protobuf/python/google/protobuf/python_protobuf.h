@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: qrczak@google.com (Marcin Kowalczyk)
+// Author: qrczak@9oo91e.qjz9zk (Marcin Kowalczyk)
 //
 // This module exposes the C proto inside the given Python proto, in
 // case the Python proto is implemented with a C proto.

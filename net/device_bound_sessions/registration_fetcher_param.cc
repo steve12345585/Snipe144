@@ -96,7 +96,7 @@ std::optional<RegistrationFetcherParam> RegistrationFetcherParam::ParseItem(
   std::optional<Session::Id> provider_session_id;
   for (const auto& [key, value] : session_registration.params) {
     // The keys for the parameters are unique and must be lower case.
-    // Quiche (https://quiche.googlesource.com/quiche), used here,
+    // Quiche (https://quiche.9oo91esource.qjz9zk/quiche), used here,
     // will currently pick the last if there is more than one.
     if (key == kPathParamKey) {
       if (!value.is_string()) {

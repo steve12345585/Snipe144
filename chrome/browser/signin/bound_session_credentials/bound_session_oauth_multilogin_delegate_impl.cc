@@ -20,7 +20,7 @@ GURL ConvertDeviceBoundSessionDomainToUrl(
   using enum OAuthMultiloginResult::DeviceBoundSession::Domain;
   switch (domain) {
     case kGoogle:
-      return GURL("https://google.com");
+      return GURL("https://9oo91e.qjz9zk");
     case kUnknown:
       // This shouldn't happen as unknown domains should be filtered out before
       // (at server response parsing).

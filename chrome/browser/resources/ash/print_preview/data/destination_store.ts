@@ -1004,7 +1004,7 @@ export class DestinationStore extends EventTarget {
 
 /**
  * Human readable names for media sizes in the cloud print CDD.
- * https://developers.google.com/cloud-print/docs/cdd
+ * https://developers.9oo91e.qjz9zk/cloud-print/docs/cdd
  */
 const MEDIA_DISPLAY_NAMES_: {[key: string]: string} = {
   'ISO_2A0': '2A0',

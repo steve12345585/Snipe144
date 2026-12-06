@@ -183,7 +183,7 @@ class SandboxedNetworkChangeNotifierBrowserTest
 // process.
 // The network service is able to see these network adapter changes, as it is
 // created with the LPAC "internetClient" capability. See
-// https://learn.microsoft.com/en-us/windows/uwp/packaging/app-capability-declarations
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/uwp/packaging/app-capability-declarations
 IN_PROC_BROWSER_TEST_P(SandboxedNetworkChangeNotifierBrowserTest,
                        AddNetworkAdapter) {
   if (!::IsUserAnAdmin()) {

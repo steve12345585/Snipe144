@@ -88,7 +88,7 @@ const char kHttpsComponent[] = "https:";
 const char kFileComponent[] = "file:";
 const char kLVFSRemoteId[] = "lvfs";
 const char kLVFSMirrorBaseURL[] =
-    "https://storage.googleapis.com/chromeos-localmirror/lvfs/";
+    "https://storage.9oo91eapis.qjz9zk/chromeos-localmirror/lvfs/";
 constexpr std::string_view kMirrorJcatFileName = "firmware.xml.xz.jcat";
 constexpr std::string_view kMirrorZipFileName = "firmware.xml.gz";
 const char kLocalFirmwareBasePath[] = "/var/lib/fwupd/metadata/";

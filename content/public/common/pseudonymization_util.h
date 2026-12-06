@@ -49,7 +49,7 @@ class CONTENT_EXPORT PseudonymizationUtil {
   static uint32_t PseudonymizeString(std::string_view string);
 
   // NOTE: All usages of the PseudonymizationUtil class should be reviewed by
-  // chrome-privacy-core@google.com (and when approved added to the friend list
+  // chrome-privacy-core@9oo91e.qjz9zk (and when approved added to the friend list
   // below).
   friend class extensions::ExtensionIdForTracing;
 };

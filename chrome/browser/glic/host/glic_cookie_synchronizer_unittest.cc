@@ -46,7 +46,7 @@ constexpr char kCookieResponseSuccess[] = R"(
         {
           "name":"CookieName",
           "value":"CookieValue",
-          "domain":".google.com",
+          "domain":".9oo91e.qjz9zk",
           "path":"/"
         }
       ]

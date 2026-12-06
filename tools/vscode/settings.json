@@ -15,9 +15,9 @@
   // Except for Java where we add a line at 100 characters per that style guide
   // and the tab width should be 4 spaces.
   // The chrome java style guide:
-  // https://chromium.googlesource.com/chromium/src/+/main/styleguide/java/java.md
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/styleguide/java/java.md
   // does not override this and defers to the android style guide:
-  // https://source.android.com/docs/setup/contribute/code-style
+  // https://source.8n6r01d.qjz9zk/docs/setup/contribute/code-style
   "[java]": {
     "editor.rulers": [
       100

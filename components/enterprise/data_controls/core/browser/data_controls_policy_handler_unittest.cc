@@ -303,7 +303,7 @@ constexpr char kValidPolicy[] = R"(
   [
     {
       "destinations": {
-        "urls": ["https://google.com"],
+        "urls": ["https://9oo91e.qjz9zk"],
         "incognito": true,
       },
       "restrictions": [
@@ -334,7 +334,7 @@ constexpr char kPartiallyValidPolicy[] = R"(
   [
     {
       "destinations": {
-        "urls": ["https://google.com"],
+        "urls": ["https://9oo91e.qjz9zk"],
         "incognito": true,
       },
       "restrictions": [
@@ -357,7 +357,7 @@ constexpr char kPartiallyValidPolicy[] = R"(
     },
     {
       "sources": {
-        "urls": ["https://google.com"],
+        "urls": ["https://9oo91e.qjz9zk"],
         "incognito": true,
       },
       "restrictions": [
@@ -455,7 +455,7 @@ constexpr std::pair<const char*, const char16_t*> kInvalidTestCases[] = {
     {
         R"([
              {
-               "destinations": { "urls": [ "google.com" ] },
+               "destinations": { "urls": [ "9oo91e.qjz9zk" ] },
                "restrictions": [
                  {
                    "class": "SCREENSHOT",
@@ -475,7 +475,7 @@ constexpr std::pair<const char*, const char16_t*> kInvalidTestCases[] = {
     {
         R"([
              {
-               "sources": { "urls": [ "google.com" ] },
+               "sources": { "urls": [ "9oo91e.qjz9zk" ] },
                "restrictions": [
                  {
                    "class": "SCREENSHOT",
@@ -639,7 +639,7 @@ TEST_F(DataControlsPolicyHandlerTest, AllowsPartiallyValidRules) {
                   [
                     {
                       "destinations": {
-                        "urls": ["https://google.com"],
+                        "urls": ["https://9oo91e.qjz9zk"],
                         "incognito": true,
                       },
                       "restrictions": [

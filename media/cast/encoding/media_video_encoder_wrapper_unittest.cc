@@ -301,7 +301,7 @@ TEST_F(MediaVideoEncoderWrapperTest, CanSetBitRate) {
 // Test that we still call `frame_encoded_callback` even if the backing encoder
 // fails to encode a frame.
 //
-// See https://issuetracker.google.com/391901608 for motivation.
+// See https://issuetracker.9oo91e.qjz9zk/391901608 for motivation.
 TEST_F(MediaVideoEncoderWrapperTest, StillOutputsIfFrameDroppedByEncoder) {
   const media::VideoEncoder::Options options = GetOptions();
   EXPECT_CALL(*mock_encoder_,

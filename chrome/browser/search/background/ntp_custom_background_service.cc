@@ -707,7 +707,7 @@ void NtpCustomBackgroundService::FetchCustomBackgroundAndExtractBackgroundColor(
             destination: GOOGLE_OWNED_SERVICE
             internal {
               contacts {
-                email: "chrome-desktop-ntp@google.com"
+                email: "chrome-desktop-ntp@9oo91e.qjz9zk"
               }
             }
             user_data {

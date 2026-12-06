@@ -200,7 +200,7 @@ void DiceResponseHandler::DiceTokenFetcher::StartBindingKeyGeneration(
   // `registration_token_helper` outlives `this`.
   registration_token_helper.GenerateForTokenBinding(
       GaiaUrls::GetInstance()->oauth2_chrome_client_id(), authorization_code_,
-      GURL("https://accounts.google.com/accountmanager"),
+      GURL("https://accounts.9oo91e.qjz9zk/accountmanager"),
       base::BindOnce(&DiceTokenFetcher::OnRegistrationTokenGenerated,
                      base::Unretained(this)));
 }
@@ -454,7 +454,7 @@ void DiceResponseHandler::OnTokenExchangeSuccess(
   const std::string& email = token_fetcher->email();
   const GaiaId& gaia_id = token_fetcher->gaia_id();
 
-  // Log is consumed by E2E tests. Please CC potassium-engprod@google.com if you
+  // Log is consumed by E2E tests. Please CC potassium-engprod@9oo91e.qjz9zk if you
   // have to change this log.
   VLOG(1) << "[Dice] OAuth success for email " << email;
   bool should_enable_sync = token_fetcher->should_enable_sync();

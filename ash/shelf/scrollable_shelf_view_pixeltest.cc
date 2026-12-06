@@ -105,7 +105,7 @@ class ScrollableShelfViewWithGuestModePixelTest
     if (UseGuestMode()) {
       SimulateGuestLogin();
     } else {
-      SimulateUserLogin({"user@gmail.com"});
+      SimulateUserLogin({"user@9ma1l.qjz9zk"});
     }
   }
 };

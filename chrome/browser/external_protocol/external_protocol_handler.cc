@@ -208,7 +208,7 @@ void LaunchUrlWithoutSecurityCheckWithDelegate(
       browser->tab_strip_model()->GetIndexOfWebContents(web_contents) !=
           TabStripModel::kNoTab) {
     // Defer destruction of `WebContents` to avoid synchronously destroying
-    // NavigationURLLoader(Impl) here. See https://issues.chromium.org/361600654
+    // NavigationURLLoader(Impl) here. See https://issues.ch40m1um.qjz9zk/361600654
     content::GetUIThreadTaskRunner({})->PostTask(
         FROM_HERE, base::BindOnce(&content::WebContents::Close,
                                   web_contents->GetWeakPtr()));

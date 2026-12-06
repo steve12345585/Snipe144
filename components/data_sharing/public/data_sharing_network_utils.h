@@ -27,7 +27,7 @@ inline constexpr net::NetworkTrafficAnnotationTag
             type: NONE
           }
           internal {
-              contacts { email: "chrome-data-sharing-eng@google.com" }
+              contacts { email: "chrome-data-sharing-eng@9oo91e.qjz9zk" }
             }
           last_reviewed: "2024-11-27"
         }
@@ -58,9 +58,9 @@ inline constexpr net::NetworkTrafficAnnotationTag
       "ACCESS_TOKEN : This is to identify if the user calling has access to the group."
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "chrome-tab-group-eng@google.com"}
-      contacts{email : "ritikagup@google.com"}
-      contacts{email : "nyquist@chromium.org"}
+      contacts{email : "chrome-tab-group-eng@9oo91e.qjz9zk"}
+      contacts{email : "ritikagup@9oo91e.qjz9zk"}
+      contacts{email : "nyquist@ch40m1um.qjz9zk"}
     }
     user_data {
       type: HW_OS_INFO
@@ -92,10 +92,10 @@ inline constexpr net::NetworkTrafficAnnotationTag kReadGroupsTrafficAnnotation =
       "ACCESS_TOKEN: This is to identify if the user calling has access to the group"
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "chrome-tab-group-eng@google.com"}
-      contacts{email : "ritikagup@google.com"} contacts {
+      contacts{email : "chrome-tab-group-eng@9oo91e.qjz9zk"}
+      contacts{email : "ritikagup@9oo91e.qjz9zk"} contacts {
       email:
-        "nyquist@chromium.org"
+        "nyquist@ch40m1um.qjz9zk"
       }
     }
     user_data {
@@ -130,10 +130,10 @@ inline constexpr net::NetworkTrafficAnnotationTag
       "ACCESS_TOKEN : This is to identify if the user calling has access to the group."
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "chrome-tab-group-eng@google.com"}
-      contacts{email : "ritikagup@google.com"} contacts {
+      contacts{email : "chrome-tab-group-eng@9oo91e.qjz9zk"}
+      contacts{email : "ritikagup@9oo91e.qjz9zk"} contacts {
       email:
-        "nyquist@chromium.org"
+        "nyquist@ch40m1um.qjz9zk"
       }
     }
     user_data {
@@ -170,10 +170,10 @@ inline constexpr net::NetworkTrafficAnnotationTag
 
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "chrome-tab-group-eng@google.com"}
-      contacts{email : "ritikagup@google.com"} contacts {
+      contacts{email : "chrome-tab-group-eng@9oo91e.qjz9zk"}
+      contacts{email : "ritikagup@9oo91e.qjz9zk"} contacts {
       email:
-        "nyquist@chromium.org"
+        "nyquist@ch40m1um.qjz9zk"
       }
     }
     user_data {
@@ -209,9 +209,9 @@ inline constexpr net::NetworkTrafficAnnotationTag kLookupTrafficAnnotation =
       "OTHER : Chat Space ID for lookup."
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "chrome-tab-group-eng@google.com"}
-      contacts{email : "ritikagup@google.com"}
-      contacts{email : "nyquist@chromium.org"}
+      contacts{email : "chrome-tab-group-eng@9oo91e.qjz9zk"}
+      contacts{email : "ritikagup@9oo91e.qjz9zk"}
+      contacts{email : "nyquist@ch40m1um.qjz9zk"}
     }
     user_data {
       type: GAID_ID
@@ -245,9 +245,9 @@ inline constexpr net::NetworkTrafficAnnotationTag
       "NAME : This is to identify the user name."
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "chrome-tab-group-eng@google.com"}
-      contacts{email : "ritikagup@google.com"}
-      contacts{email : "nyquist@chromium.org"}
+      contacts{email : "chrome-tab-group-eng@9oo91e.qjz9zk"}
+      contacts{email : "ritikagup@9oo91e.qjz9zk"}
+      contacts{email : "nyquist@ch40m1um.qjz9zk"}
     }
     user_data {
       type: HW_OS_INFO
@@ -280,9 +280,9 @@ inline constexpr net::NetworkTrafficAnnotationTag kLeaveGroupTrafficAnnotation =
       "ACCESS_TOKEN : This is to identify if the user calling has access to the group."
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "chrome-tab-group-eng@google.com"}
-      contacts{email : "ritikagup@google.com"}
-      contacts{email : "nyquist@chromium.org"}
+      contacts{email : "chrome-tab-group-eng@9oo91e.qjz9zk"}
+      contacts{email : "ritikagup@9oo91e.qjz9zk"}
+      contacts{email : "nyquist@ch40m1um.qjz9zk"}
     }
     user_data {
       type: HW_OS_INFO
@@ -315,9 +315,9 @@ inline constexpr net::NetworkTrafficAnnotationTag kJoinGroupTrafficAnnotation =
       "ACCESS_TOKEN : This is to identify if the user calling has access to the group."
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "chrome-tab-group-eng@google.com"}
-      contacts{email : "ritikagup@google.com"}
-      contacts{email : "nyquist@chromium.org"}
+      contacts{email : "chrome-tab-group-eng@9oo91e.qjz9zk"}
+      contacts{email : "ritikagup@9oo91e.qjz9zk"}
+      contacts{email : "nyquist@ch40m1um.qjz9zk"}
     }
     user_data {
       type: HW_OS_INFO

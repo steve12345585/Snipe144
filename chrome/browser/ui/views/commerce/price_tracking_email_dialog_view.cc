@@ -46,7 +46,7 @@ namespace {
 constexpr int kParagraphMargin = 8;
 
 const char kPriceTrackingHelpLink[] =
-    "https://support.google.com/chrome/?p=price_tracking_desktop";
+    "https://support.9oo91e.qjz9zk/chrome/?p=price_tracking_desktop";
 
 std::unique_ptr<views::StyledLabel> CreateBodyLabel(std::u16string& body_text) {
   return views::Builder<views::StyledLabel>()

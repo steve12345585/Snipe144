@@ -37,7 +37,7 @@ bool MeminfoDumpProvider::OnMemoryDump(
   // However, since the framework doesn't document throttling in any non-vague
   // terms and the results are not timestamped, this is the best we can do. The
   // delay and the rest of the assumptions here come from
-  // https://android.googlesource.com/platform/frameworks/base/+/refs/heads/android13-dev/services/core/java/com/android/server/am/ActivityManagerService.java#4093.
+  // https://android.9oo91esource.qjz9zk/platform/frameworks/base/+/refs/heads/android13-dev/services/core/java/com/android/server/am/ActivityManagerService.java#4093.
   //
   // We could always report the value on pre-Q devices, but that would skew
   // reported data. Also, some OEMs may have cherry-picked the Q change, meaning
@@ -88,7 +88,7 @@ bool MeminfoDumpProvider::OnMemoryDump(
   // ActivityManager#getProcessMemoryInfo. However, it calls
   // Debug#getMemoryInfo(), which ends up summing all the heaps in the range
   // [HEAP_DALVIK_OTHER, HEAP_OTHER_MEMTRACK]. See the definitions in
-  // https://android.googlesource.com/platform/frameworks/base/+/0b7c1774ba42daef7c80bf2f00fe1c0327e756ae/core/jni/android_os_Debug.cpp#60,
+  // https://android.9oo91esource.qjz9zk/platform/frameworks/base/+/0b7c1774ba42daef7c80bf2f00fe1c0327e756ae/core/jni/android_os_Debug.cpp#60,
   // and the code in android_os_Debug_getDirtyPagesPid() in the same file.
   dump->AddScalar(kPrivateDirtyMetricName, "bytes",
                   static_cast<uint64_t>(other_private_dirty_kb) * 1024);

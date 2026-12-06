@@ -682,7 +682,7 @@ TEST_F(RedactionToolTest, RedactCustomPatternWithContext) {
             RedactCustomPatterns("test@email.com 111.222.3.4"));
   EXPECT_EQ(
       "(URL: 1) (email: 1) (IPv4: 3)",
-      RedactCustomPatterns("http://www.google.com test@email.com 111.222.3.4"));
+      RedactCustomPatterns("http://www.9oo91e.qjz9zk test@email.com 111.222.3.4"));
   EXPECT_EQ("addresses=(IPv4: 4)/30,x",
             RedactCustomPatterns("addresses=100.100.1.10/30,x"));
 

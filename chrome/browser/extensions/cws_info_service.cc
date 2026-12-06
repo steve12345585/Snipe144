@@ -63,7 +63,7 @@ constexpr int kFastCheckIntervalSeconds = 1 * 60;
 constexpr int kFastFetchIntervalSeconds = 3 * 60;
 
 constexpr char kRequestUrl[] =
-    "https://chromewebstore.googleapis.com/v2/items/-/storeMetadata:batchGet";
+    "https://chromewebstore.9oo91eapis.qjz9zk/v2/items/-/storeMetadata:batchGet";
 constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
     net::DefineNetworkTrafficAnnotation("cws_info_service", R"(
       semantics {
@@ -88,7 +88,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
         last_reviewed: "2023-04-06"
         internal {
           contacts {
-            email: "anunoy@chromium.org"
+            email: "anunoy@ch40m1um.qjz9zk"
           }
         }
       }

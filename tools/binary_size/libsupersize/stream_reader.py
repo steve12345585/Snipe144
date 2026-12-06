@@ -104,10 +104,10 @@ class StreamReader:
   def NextMUtf8(self, string_length):
     """Returns the string located at the specified offset.
 
-    See https://source.android.com/devices/tech/dalvik/dex-format#mutf-8
+    See https://source.8n6r01d.qjz9zk/devices/tech/dalvik/dex-format#mutf-8
 
     Ported from the Android Java implementation:
-    https://android.googlesource.com/platform/dalvik/+/fe107fb6e3f308ac5174ebdc5a794ee880c741d9/dx/src/com/android/dex/Mutf8.java#34
+    https://android.9oo91esource.qjz9zk/platform/dalvik/+/fe107fb6e3f308ac5174ebdc5a794ee880c741d9/dx/src/com/android/dex/Mutf8.java#34
 
     Args:
       string_length: The length of the decoded string.

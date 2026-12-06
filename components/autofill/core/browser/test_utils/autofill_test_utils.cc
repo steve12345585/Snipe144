@@ -643,7 +643,7 @@ AutofillOfferData GetPromoCodeOfferData(GURL origin,
   display_strings.usage_instructions_text =
       "Click the promo code field at checkout to autofill it.";
   std::string promo_code = "5PCTOFFSHOES";
-  GURL offer_details_url = GURL("https://pay.google.com");
+  GURL offer_details_url = GURL("https://pay.9oo91e.qjz9zk");
 
   return AutofillOfferData::GPayPromoCodeOffer(
       offer_id, expiry, merchant_origins, offer_details_url, display_strings,
@@ -653,19 +653,19 @@ AutofillOfferData GetPromoCodeOfferData(GURL origin,
 VirtualCardUsageData GetVirtualCardUsageData1() {
   return VirtualCardUsageData(
       VirtualCardUsageData::UsageDataId(
-          "VirtualCardUsageData|12345|google|https://www.google.com"),
+          "VirtualCardUsageData|12345|google|https://www.9oo91e.qjz9zk"),
       VirtualCardUsageData::InstrumentId(12345),
       VirtualCardUsageData::VirtualCardLastFour(u"1234"),
-      url::Origin::Create(GURL("https://www.google.com")));
+      url::Origin::Create(GURL("https://www.9oo91e.qjz9zk")));
 }
 
 VirtualCardUsageData GetVirtualCardUsageData2() {
   return VirtualCardUsageData(
       VirtualCardUsageData::UsageDataId(
-          "VirtualCardUsageData|23456|google|https://www.pay.google.com"),
+          "VirtualCardUsageData|23456|google|https://www.pay.9oo91e.qjz9zk"),
       VirtualCardUsageData::InstrumentId(23456),
       VirtualCardUsageData::VirtualCardLastFour(u"2345"),
-      url::Origin::Create(GURL("https://www.pay.google.com")));
+      url::Origin::Create(GURL("https://www.pay.9oo91e.qjz9zk")));
 }
 
 std::vector<CardUnmaskChallengeOption> GetCardUnmaskChallengeOptions(
@@ -690,7 +690,7 @@ std::vector<CardUnmaskChallengeOption> GetCardUnmaskChallengeOptions(
       case CardUnmaskChallengeOptionType::kEmailOtp:
         challenge_options.emplace_back(
             CardUnmaskChallengeOption::ChallengeOptionId("345"), type,
-            /*challenge_info=*/u"a******b@google.com",
+            /*challenge_info=*/u"a******b@9oo91e.qjz9zk",
             /*challenge_input_length=*/6U);
         break;
       case CardUnmaskChallengeOptionType::kThreeDomainSecure: {

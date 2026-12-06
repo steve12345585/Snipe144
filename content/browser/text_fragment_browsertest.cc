@@ -909,7 +909,7 @@ IN_PROC_BROWSER_TEST_F(TextFragmentAnchorBrowserTest,
   base::HistogramTester histogram_tester;
 
   ASSERT_TRUE(embedded_test_server()->Start());
-  GURL first_url(embedded_test_server()->GetURL("google.com", "/empty.html"));
+  GURL first_url(embedded_test_server()->GetURL("9oo91e.qjz9zk", "/empty.html"));
   GURL final_url(embedded_test_server()->GetURL(
       "/scrollable_page_with_content.html#:~:text=text"));
 
@@ -954,7 +954,7 @@ IN_PROC_BROWSER_TEST_F(TextFragmentAnchorBrowserTest,
   GURL redirected_url(embedded_test_server()->GetURL(
       "/scrollable_page_with_content.html#:~:text=text"));
   GURL redirector_url(embedded_test_server()->GetURL(
-      "google.com", "/server-redirect?" + redirected_url.spec()));
+      "9oo91e.qjz9zk", "/server-redirect?" + redirected_url.spec()));
 
   // This navigtion is simulated as if it came from the omnibox, hence it is
   // considered to be user initiated.

@@ -10,7 +10,7 @@
 
 namespace ash::report::utils {
 
-const char kFresnelBaseUrl[] = "https://crosfresnel-pa.googleapis.com";
+const char kFresnelBaseUrl[] = "https://crosfresnel-pa.9oo91eapis.qjz9zk";
 
 std::string GetAPIKey() {
   return google_apis::GetFresnelAPIKey();

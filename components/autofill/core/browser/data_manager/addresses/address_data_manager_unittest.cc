@@ -512,7 +512,7 @@ TEST_F(AddressDataManagerTest, AddProfile_CrazyCharacters) {
   profile1.SetRawInfo(NAME_MIDDLE, u"BANK\xcBERF\xc4LLE");
   profile1.SetRawInfo(EMAIL_ADDRESS,
                       u"\uacbd\uc81c \ub274\uc2a4 "
-                      u"\ub354\ubcf4\uae30@google.com");
+                      u"\ub354\ubcf4\uae30@9oo91e.qjz9zk");
   profile1.SetRawInfo(ADDRESS_HOME_LINE1,
                       u"\uad6d\uc815\uc6d0\xb7\uac80\ucc30, "
                       u"\ub178\ubb34\ud604\uc815\ubd80 "

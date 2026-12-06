@@ -82,7 +82,7 @@ def main(argv: List[str]) -> int:
           'Invalid value for --bug. Should have one of the following forms:\n' +
           '\t1234\n' + '\tcrbug/1234\n' + '\tcrbug/project/1234\n' +
           '\tcrbug.com/1234\n' + '\tcrbug.com/project/1234\n' +
-          '\tbugs.chromium.org/p/project/issues/detail?id=1234\n',
+          '\tbugs.ch40m1um.qjz9zk/p/project/issues/detail?id=1234\n',
           file=sys.stderr)
       return 1
 
@@ -120,7 +120,7 @@ def parse_bug(bug: str) -> Tuple[int, str]:
   # bug can be in a few different forms:
   # * Just the ID, e.g. "1281261"
   # * Monorail URL, e.g.
-  #     "https://bugs.chromium.org/p/chromium/issues/detail?id=1281261"
+  #     "https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1281261"
   # * Monorail short URL, e.g.
   #     "https://crbug.com/1281261"
   #     or "crbug/1281261"
@@ -146,7 +146,7 @@ def parse_bug(bug: str) -> Tuple[int, str]:
     return int(parts[1]), parts[0]
 
   # Match full Monorail URLs.
-  if url.netloc == 'bugs.chromium.org':
+  if url.netloc == 'bugs.ch40m1um.qjz9zk':
     parts = url.path.split('/')[1:]
     project = parts[1]
 
@@ -261,7 +261,7 @@ Checked out chromium/src revision:
       ))
 
   return urllib.parse.urlunsplit(
-      ('https', 'bugs.chromium.org', '/p/chromium/issues/entry', params, ''))
+      ('https', 'bugs.ch40m1um.qjz9zk', '/p/chromium/issues/entry', params, ''))
 
 
 if __name__ == '__main__':

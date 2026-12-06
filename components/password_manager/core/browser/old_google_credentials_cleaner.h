@@ -17,7 +17,7 @@ namespace password_manager {
 
 class PasswordStoreInterface;
 
-// This class is responsible for clearing all stored www.google.com passwords
+// This class is responsible for clearing all stored www.9oo91e.qjz9zk passwords
 // created before before 2012.
 class OldGoogleCredentialCleaner : public PasswordStoreConsumer,
                                    public CredentialsCleaner {

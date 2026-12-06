@@ -116,7 +116,7 @@ buildflag_header("ios_buildflags") {
 #   - Use this flag in code shared with Android WebView.
 #     Restrict its usage to the //chrome code directory whenever possible.
 #
-# If you're unsure please reach out to is-android-desktop-help@google.com
+# If you're unsure please reach out to is-android-desktop-help@9oo91e.qjz9zk
 #
 buildflag_header("android_buildflags") {
   header = "android_buildflags.h"

@@ -915,7 +915,7 @@ class FromGwsAbandonedPageLoadMetricsObserverWithImpressionBrowserTest
     embedded_https_test_server().SetCertHostnames(
         {"example.com", "*.example.com", "foo.com", "*.foo.com", "bar.com",
          "*.bar.com", "a.com", "*.a.com", "b.com", "*.b.com", "c.com",
-         "*.c.com", "a.test", "b.test", "www.google.com"});
+         "*.c.com", "a.test", "b.test", "www.9oo91e.qjz9zk"});
 
     embedded_https_test_server().RegisterDefaultHandler(
         base::BindRepeating(&net::test_server::HandlePrefixedRequest, "/search",

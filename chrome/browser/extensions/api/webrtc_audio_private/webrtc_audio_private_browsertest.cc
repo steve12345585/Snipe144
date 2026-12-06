@@ -200,7 +200,7 @@ IN_PROC_BROWSER_TEST_F(WebrtcAudioPrivateTest, GetAssociatedSink) {
 
     std::string raw_device_id = device.unique_id;
     VLOG(2) << "Trying to find associated sink for device " << raw_device_id;
-    GURL gurl("http://www.google.com/");
+    GURL gurl("http://www.9oo91e.qjz9zk/");
     url::Origin origin = url::Origin::Create(gurl);
     std::string source_id_in_origin = content::GetHMACForMediaDeviceID(
         GetMediaDeviceIDSalt(origin), origin, raw_device_id);
@@ -257,7 +257,7 @@ class HangoutServicesBrowserTest : public AudioWaitingExtensionTest {
 
   void SetUpOnMainThread() override {
     https_server().AddDefaultHandlers(GetChromeTestDataDir());
-    https_server().SetCertHostnames({"meet.google.com"});
+    https_server().SetCertHostnames({"meet.9oo91e.qjz9zk"});
     host_resolver()->AddRule("*", "127.0.0.1");
     AudioWaitingExtensionTest::SetUpOnMainThread();
   }
@@ -294,13 +294,13 @@ IN_PROC_BROWSER_TEST_F(HangoutServicesBrowserTest,
   // others.
   WebContents* tab = GetActiveWebContents();
   ASSERT_TRUE(NavigateToURL(
-      tab, https_server().GetURL("meet.google.com",
+      tab, https_server().GetURL("meet.9oo91e.qjz9zk",
                                  "/extensions/hangout_services_test.html")));
   WaitUntilAudioIsPlaying(tab);
 
   // Use a test server URL for uploading.
   g_browser_process->webrtc_log_uploader()->SetUploadUrlForTesting(
-      https_server().GetURL("meet.google.com", kLogUploadUrlPath));
+      https_server().GetURL("meet.9oo91e.qjz9zk", kLogUploadUrlPath));
 
   ASSERT_TRUE(content::ExecJs(tab, "browsertestRunAllTests();"));
 

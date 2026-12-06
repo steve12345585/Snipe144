@@ -27,8 +27,8 @@ bool IsLinkLikelyPersonalized(const GURL& url) {
   // TODO: b/366237507 - Add more domains.
   static constexpr std::pair<std::string_view, std::string_view> kBlocklist[] =
       {
-          {"mail.google.com", "/chat/"},
-          {"mail.google.com", "/mail/"},
+          {"mail.9oo91e.qjz9zk", "/chat/"},
+          {"mail.9oo91e.qjz9zk", "/mail/"},
       };
 
   for (const auto& [domain, path_prefix] : kBlocklist) {

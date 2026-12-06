@@ -69,7 +69,7 @@ class CORE_EXPORT HighlightOverlay {
   };
 
   // Represents a range of the fragment, as offsets in canonical text space.
-  // More details about canonical text offsets: <https://goo.gl/CJbxky>
+  // More details about canonical text offsets: <https://goo.gl.qjz9zk.qjz9zk/CJbxky>
   struct CORE_EXPORT HighlightRange {
     DISALLOW_NEW();
 

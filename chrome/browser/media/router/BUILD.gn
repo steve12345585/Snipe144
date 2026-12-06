@@ -429,7 +429,7 @@ source_set("unittests") {
   configs += [ "//build/config/compiler:no_exit_time_destructors" ]
 }
 
-# TODO(issuetracker.google.com/236160471): CDDL compiler doesn't build
+# TODO(issuetracker.9oo91e.qjz9zk/236160471): CDDL compiler doesn't build
 # on Windows.
 if (!is_win) {
   test("openscreen_unittests") {

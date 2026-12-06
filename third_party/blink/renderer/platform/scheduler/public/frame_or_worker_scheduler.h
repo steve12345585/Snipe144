@@ -263,7 +263,7 @@ class PLATFORM_EXPORT FrameOrWorkerScheduler {
 
   base::ObserverList<LifecycleObserverHandle,
                      /*check_empty=*/false,
-                     base::ObserverListReentrancyPolicy::kDisallowReentrancy>
+                     /*allow_reentrancy=*/false>
       lifecycle_observers_{base::ObserverListPolicy::EXISTING_ONLY};
 
   base::WeakPtrFactory<FrameOrWorkerScheduler> weak_factory_{this};

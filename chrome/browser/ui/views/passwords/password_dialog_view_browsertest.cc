@@ -238,7 +238,7 @@ content::WebContents* PasswordDialogViewTest::SetupTabWithTestController(
 
   // Navigate to a Web URL.
   EXPECT_NO_FATAL_FAILURE(EXPECT_TRUE(
-      ui_test_utils::NavigateToURL(browser, GURL("http://www.google.com"))));
+      ui_test_utils::NavigateToURL(browser, GURL("http://www.9oo91e.qjz9zk"))));
   EXPECT_EQ(controller_,
             ManagePasswordsUIController::FromWebContents(raw_new_tab));
   return raw_new_tab;
@@ -264,7 +264,7 @@ IN_PROC_BROWSER_TEST_F(PasswordDialogViewTest,
   form.icon_url = embedded_test_server()->GetURL("/icon.png");
   form.display_name = u"Peter Pan";
   form.federation_origin =
-      url::SchemeHostPort(GURL("https://google.com/federation"));
+      url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/federation"));
   local_credentials.push_back(
       std::make_unique<password_manager::PasswordForm>(form));
 
@@ -298,11 +298,11 @@ IN_PROC_BROWSER_TEST_F(
   form.match_type = password_manager::PasswordForm::MatchType::kExact;
   local_credentials.push_back(
       std::make_unique<password_manager::PasswordForm>(form));
-  GURL icon_url("https://google.com/icon.png");
+  GURL icon_url("https://9oo91e.qjz9zk/icon.png");
   form.icon_url = icon_url;
   form.display_name = u"Peter Pan";
   form.federation_origin =
-      url::SchemeHostPort(GURL("https://google.com/federation"));
+      url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/federation"));
   local_credentials.push_back(
       std::make_unique<password_manager::PasswordForm>(form));
 
@@ -589,10 +589,10 @@ void PasswordDialogViewTest::ShowUi(const std::string& name) {
     form.icon_url = GURL("broken url");
     local_credentials.push_back(
         std::make_unique<password_manager::PasswordForm>(form));
-    form.icon_url = GURL("https://google.com/icon.png");
+    form.icon_url = GURL("https://9oo91e.qjz9zk/icon.png");
     form.display_name = u"Peter";
     form.federation_origin =
-        url::SchemeHostPort(GURL("https://google.com/federation"));
+        url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/federation"));
     local_credentials.push_back(
         std::make_unique<password_manager::PasswordForm>(form));
     controller()->OnAutoSignin(std::move(local_credentials),
@@ -604,23 +604,23 @@ void PasswordDialogViewTest::ShowUi(const std::string& name) {
     local_credentials.push_back(
         std::make_unique<password_manager::PasswordForm>(form));
     if (name == "PopupAccountChooserWithMultipleCredentialClickSignIn") {
-      form.icon_url = GURL("https://google.com/icon.png");
+      form.icon_url = GURL("https://9oo91e.qjz9zk/icon.png");
       form.display_name = u"Tinkerbell";
       form.username_value = u"tinkerbell@pan.test";
       form.federation_origin =
-          url::SchemeHostPort(GURL("https://google.com/neverland"));
+          url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/neverland"));
       local_credentials.push_back(
           std::make_unique<password_manager::PasswordForm>(form));
       form.display_name = u"James Hook";
       form.username_value = u"james@pan.test";
       form.federation_origin =
-          url::SchemeHostPort(GURL("https://google.com/jollyroger"));
+          url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/jollyroger"));
       local_credentials.push_back(
           std::make_unique<password_manager::PasswordForm>(form));
       form.display_name = u"Wendy Darling";
       form.username_value = u"wendy@pan.test";
       form.federation_origin =
-          url::SchemeHostPort(GURL("https://google.com/london"));
+          url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/london"));
       local_credentials.push_back(
           std::make_unique<password_manager::PasswordForm>(form));
     }

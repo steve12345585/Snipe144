@@ -32,7 +32,7 @@
 #define GRPC_OPENID_CONFIG_URL_SUFFIX "/.well-known/openid-configuration"
 #define GRPC_GOOGLE_SERVICE_ACCOUNTS_EMAIL_DOMAIN "gserviceaccount.com"
 #define GRPC_GOOGLE_SERVICE_ACCOUNTS_KEY_URL_PREFIX \
-  "www.googleapis.com/robot/v1/metadata/x509"
+  "www.9oo91eapis.qjz9zk/robot/v1/metadata/x509"
 
 // --- grpc_jwt_verifier_status. ---
 

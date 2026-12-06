@@ -147,11 +147,11 @@ class ChromeRegisterProtocolHandlerBrowserTest : public InProcessBrowserTest {
 IN_PROC_BROWSER_TEST_F(ChromeRegisterProtocolHandlerBrowserTest,
                        ContextMenuEntryAppearsForHandledUrls) {
   std::unique_ptr<TestRenderViewContextMenu> menu(
-      CreateContextMenu(GURL("https://www.google.com/")));
+      CreateContextMenu(GURL("https://www.9oo91e.qjz9zk/")));
   ASSERT_FALSE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKWITH));
 
   AddProtocolHandler(std::string("web+search"),
-                     GURL("https://www.google.com/%s"));
+                     GURL("https://www.9oo91e.qjz9zk/%s"));
   GURL url("web+search:testing");
   ProtocolHandlerRegistry* registry =
       ProtocolHandlerRegistryFactory::GetForBrowserContext(
@@ -164,11 +164,11 @@ IN_PROC_BROWSER_TEST_F(ChromeRegisterProtocolHandlerBrowserTest,
 IN_PROC_BROWSER_TEST_F(ChromeRegisterProtocolHandlerBrowserTest,
                        UnregisterProtocolHandler) {
   std::unique_ptr<TestRenderViewContextMenu> menu(
-      CreateContextMenu(GURL("https://www.google.com/")));
+      CreateContextMenu(GURL("https://www.9oo91e.qjz9zk/")));
   ASSERT_FALSE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKWITH));
 
   AddProtocolHandler(std::string("web+search"),
-                     GURL("https://www.google.com/%s"));
+                     GURL("https://www.9oo91e.qjz9zk/%s"));
   GURL url("web+search:testing");
   ProtocolHandlerRegistry* registry =
       ProtocolHandlerRegistryFactory::GetForBrowserContext(
@@ -177,7 +177,7 @@ IN_PROC_BROWSER_TEST_F(ChromeRegisterProtocolHandlerBrowserTest,
   menu.reset(CreateContextMenu(url));
   ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKWITH));
   RemoveProtocolHandler(std::string("web+search"),
-                        GURL("https://www.google.com/%s"));
+                        GURL("https://www.9oo91e.qjz9zk/%s"));
   ASSERT_EQ(0u, registry->GetHandlersFor(url.GetScheme()).size());
   menu.reset(CreateContextMenu(url));
   ASSERT_FALSE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKWITH));

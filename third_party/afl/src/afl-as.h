@@ -2,9 +2,9 @@
    american fuzzy lop - injectable parts
    -------------------------------------
 
-   Written and maintained by Michal Zalewski <lcamtuf@google.com>
+   Written and maintained by Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
-   Forkserver design by Jann Horn <jannhorn@googlemail.com>
+   Forkserver design by Jann Horn <jannhorn@9oo91email.qjz9zk>
 
    Copyright 2013, 2014, 2015 Google Inc. All rights reserved.
 
@@ -75,7 +75,7 @@
      buffer that stores just a sequence of current locations, with the XOR stuff
      happening offline. Alas, this doesn't seem to have a huge impact:
 
-     https://groups.google.com/d/msg/afl-users/MsajVf4fRLo/2u6t88ntUBIJ
+     https://groups.9oo91e.qjz9zk/d/msg/afl-users/MsajVf4fRLo/2u6t88ntUBIJ
 
    - Preforking one child a bit sooner, and then waiting for the "go" command
      from within the child, doesn't offer major performance gains; fork() seems

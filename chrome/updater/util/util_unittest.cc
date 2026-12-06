@@ -94,7 +94,7 @@ TEST_P(UtilTagArgsTest, GetTagArgsForCommandLine) {
                                 "appguid={8a69}&appname=Chrome");
   command_line.AppendSwitchUTF8(kAppArgsSwitch,
                                 "&appguid={8a69}&installerdata=%7B%22homepage%"
-                                "22%3A%22http%3A%2F%2Fwww.google.com%");
+                                "22%3A%22http%3A%2F%2Fwww.9oo91e.qjz9zk%");
   command_line.AppendSwitch(kSilentSwitch);
   command_line.AppendSwitchUTF8(kSessionIdSwitch, "{123-456}");
 
@@ -104,7 +104,7 @@ TEST_P(UtilTagArgsTest, GetTagArgsForCommandLine) {
   EXPECT_EQ(result.tag_args->apps[0].app_id, "{8a69}");
   EXPECT_EQ(result.tag_args->apps[0].app_name, "Chrome");
   EXPECT_EQ(result.tag_args->apps[0].encoded_installer_data,
-            "%7B%22homepage%22%3A%22http%3A%2F%2Fwww.google.com%");
+            "%7B%22homepage%22%3A%22http%3A%2F%2Fwww.9oo91e.qjz9zk%");
 }
 
 TEST(Util, WriteInstallerDataToTempFile) {

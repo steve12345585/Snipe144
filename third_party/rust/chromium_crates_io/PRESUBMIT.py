@@ -3,7 +3,7 @@
 # found in the LICENSE file.
 """Presubmit for //third_party/rust/chromium_crates_io
 
-See https://www.chromium.org/developers/how-tos/depottools/presubmit-scripts
+See https://www.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts
 for more details about the presubmit API built into depot_tools.
 """
 

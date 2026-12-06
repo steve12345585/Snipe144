@@ -23,23 +23,23 @@ TEST(ContentSettingsPatternTest, RealWorldPatterns) {
 
 TEST(ContentSettingsPatternTest, GURL) {
   // Document and verify GURL behavior.
-  GURL url("http://mail.google.com:80");
+  GURL url("http://mail.9oo91e.qjz9zk:80");
   EXPECT_EQ(-1, url.IntPort());
   EXPECT_EQ("", url.GetPort());
 
-  url = GURL("http://mail.google.com");
+  url = GURL("http://mail.9oo91e.qjz9zk");
   EXPECT_EQ(-1, url.IntPort());
   EXPECT_EQ("", url.GetPort());
 
-  url = GURL("https://mail.google.com:443");
+  url = GURL("https://mail.9oo91e.qjz9zk:443");
   EXPECT_EQ(-1, url.IntPort());
   EXPECT_EQ("", url.GetPort());
 
-  url = GURL("https://mail.google.com");
+  url = GURL("https://mail.9oo91e.qjz9zk");
   EXPECT_EQ(-1, url.IntPort());
   EXPECT_EQ("", url.GetPort());
 
-  url = GURL("http://mail.google.com");
+  url = GURL("http://mail.9oo91e.qjz9zk");
   EXPECT_EQ(-1, url.IntPort());
   EXPECT_EQ("", url.GetPort());
 }
@@ -53,30 +53,30 @@ TEST(ContentSettingsPatternTest, FromURL) {
   // - A port wildcard is used instead of the schemes default port.
   //   In case of non-default ports the specific GURL port is used.
   ContentSettingsPattern pattern =
-      ContentSettingsPattern::FromURL(GURL("http://www.youtube.com"));
+      ContentSettingsPattern::FromURL(GURL("http://www.y0u1ub3.qjz9zk"));
   EXPECT_TRUE(pattern.IsValid());
-  EXPECT_STREQ("[*.]www.youtube.com", pattern.ToString().c_str());
+  EXPECT_STREQ("[*.]www.y0u1ub3.qjz9zk", pattern.ToString().c_str());
 
   // Patterns created from a URL.
-  pattern = ContentSettingsPattern::FromURL(GURL("http://www.google.com"));
-  EXPECT_TRUE(pattern.Matches(GURL("http://www.google.com")));
-  EXPECT_TRUE(pattern.Matches(GURL("http://foo.www.google.com")));
-  EXPECT_TRUE(pattern.Matches(GURL("http://www.google.com:80")));
-  EXPECT_TRUE(pattern.Matches(GURL("http://www.google.com:81")));
-  EXPECT_FALSE(pattern.Matches(GURL("https://mail.google.com")));
-  EXPECT_TRUE(pattern.Matches(GURL("https://www.google.com")));
+  pattern = ContentSettingsPattern::FromURL(GURL("http://www.9oo91e.qjz9zk"));
+  EXPECT_TRUE(pattern.Matches(GURL("http://www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(pattern.Matches(GURL("http://foo.www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(pattern.Matches(GURL("http://www.9oo91e.qjz9zk:80")));
+  EXPECT_TRUE(pattern.Matches(GURL("http://www.9oo91e.qjz9zk:81")));
+  EXPECT_FALSE(pattern.Matches(GURL("https://mail.9oo91e.qjz9zk")));
+  EXPECT_TRUE(pattern.Matches(GURL("https://www.9oo91e.qjz9zk")));
 
-  pattern = ContentSettingsPattern::FromURL(GURL("http://www.google.com:80"));
-  EXPECT_TRUE(pattern.Matches(GURL("http://www.google.com")));
-  EXPECT_TRUE(pattern.Matches(GURL("http://www.google.com:80")));
-  EXPECT_TRUE(pattern.Matches(GURL("http://www.google.com:81")));
+  pattern = ContentSettingsPattern::FromURL(GURL("http://www.9oo91e.qjz9zk:80"));
+  EXPECT_TRUE(pattern.Matches(GURL("http://www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(pattern.Matches(GURL("http://www.9oo91e.qjz9zk:80")));
+  EXPECT_TRUE(pattern.Matches(GURL("http://www.9oo91e.qjz9zk:81")));
 
-  pattern = ContentSettingsPattern::FromURL(GURL("https://www.google.com:443"));
-  EXPECT_TRUE(pattern.Matches(GURL("https://www.google.com")));
-  EXPECT_TRUE(pattern.Matches(GURL("https://foo.www.google.com")));
-  EXPECT_TRUE(pattern.Matches(GURL("https://www.google.com:443")));
-  EXPECT_FALSE(pattern.Matches(GURL("https://www.google.com:444")));
-  EXPECT_FALSE(pattern.Matches(GURL("http://www.google.com:443")));
+  pattern = ContentSettingsPattern::FromURL(GURL("https://www.9oo91e.qjz9zk:443"));
+  EXPECT_TRUE(pattern.Matches(GURL("https://www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(pattern.Matches(GURL("https://foo.www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(pattern.Matches(GURL("https://www.9oo91e.qjz9zk:443")));
+  EXPECT_FALSE(pattern.Matches(GURL("https://www.9oo91e.qjz9zk:444")));
+  EXPECT_FALSE(pattern.Matches(GURL("http://www.9oo91e.qjz9zk:443")));
 
   pattern = ContentSettingsPattern::FromURL(GURL("https://127.0.0.1"));
   EXPECT_TRUE(pattern.IsValid());
@@ -118,33 +118,33 @@ TEST(ContentSettingsPatternTest, FromURL) {
 
 TEST(ContentSettingsPatternTest, FilesystemUrls) {
   ContentSettingsPattern pattern =
-      ContentSettingsPattern::FromURL(GURL("http://www.google.com"));
+      ContentSettingsPattern::FromURL(GURL("http://www.9oo91e.qjz9zk"));
   EXPECT_TRUE(
-      pattern.Matches(GURL("filesystem:http://www.google.com/temporary/")));
+      pattern.Matches(GURL("filesystem:http://www.9oo91e.qjz9zk/temporary/")));
   EXPECT_TRUE(
-      pattern.Matches(GURL("filesystem:http://foo.www.google.com/temporary/")));
+      pattern.Matches(GURL("filesystem:http://foo.www.9oo91e.qjz9zk/temporary/")));
   EXPECT_TRUE(
-      pattern.Matches(GURL("filesystem:http://www.google.com:80/temporary/")));
+      pattern.Matches(GURL("filesystem:http://www.9oo91e.qjz9zk:80/temporary/")));
   EXPECT_TRUE(
-      pattern.Matches(GURL("filesystem:http://www.google.com:81/temporary/")));
+      pattern.Matches(GURL("filesystem:http://www.9oo91e.qjz9zk:81/temporary/")));
 
-  pattern = ContentSettingsPattern::FromURL(GURL("https://www.google.com"));
+  pattern = ContentSettingsPattern::FromURL(GURL("https://www.9oo91e.qjz9zk"));
   EXPECT_TRUE(
-      pattern.Matches(GURL("filesystem:https://www.google.com/temporary/")));
+      pattern.Matches(GURL("filesystem:https://www.9oo91e.qjz9zk/temporary/")));
   EXPECT_TRUE(pattern.Matches(
-      GURL("filesystem:https://www.google.com:443/temporary/")));
+      GURL("filesystem:https://www.9oo91e.qjz9zk:443/temporary/")));
   EXPECT_TRUE(pattern.Matches(
-      GURL("filesystem:https://foo.www.google.com/temporary/")));
+      GURL("filesystem:https://foo.www.9oo91e.qjz9zk/temporary/")));
   EXPECT_FALSE(
-      pattern.Matches(GURL("filesystem:https://www.google.com:81/temporary/")));
+      pattern.Matches(GURL("filesystem:https://www.9oo91e.qjz9zk:81/temporary/")));
 
   // A pattern from a filesystem URLs is equivalent to a pattern from the inner
   // URL of the filesystem URL.
   ContentSettingsPattern pattern2 = ContentSettingsPattern::FromURL(
-      GURL("filesystem:https://www.google.com/temporary/"));
+      GURL("filesystem:https://www.9oo91e.qjz9zk/temporary/"));
   EXPECT_EQ(ContentSettingsPattern::IDENTITY, pattern.Compare(pattern2));
 
-  EXPECT_STREQ("https://[*.]www.google.com:443", pattern2.ToString().c_str());
+  EXPECT_STREQ("https://[*.]www.9oo91e.qjz9zk:443", pattern2.ToString().c_str());
 
   // TODO(msramek): Filesystem URLs do not return correct paths. For example,
   // GURL("filesystem:file:///temporary/test.txt").inner_url().path() returns
@@ -190,18 +190,18 @@ TEST(ContentSettingsPatternTest, FromURLNoWildcard) {
 
   // Pattern for filesystem URLs
   pattern = ContentSettingsPattern::FromURLNoWildcard(
-      GURL("filesystem:http://www.google.com/temporary/"));
+      GURL("filesystem:http://www.9oo91e.qjz9zk/temporary/"));
   EXPECT_TRUE(pattern.IsValid());
-  EXPECT_TRUE(pattern.Matches(GURL("http://www.google.com")));
-  EXPECT_FALSE(pattern.Matches(GURL("http://foo.www.google.com")));
+  EXPECT_TRUE(pattern.Matches(GURL("http://www.9oo91e.qjz9zk")));
+  EXPECT_FALSE(pattern.Matches(GURL("http://foo.www.9oo91e.qjz9zk")));
   EXPECT_TRUE(
-      pattern.Matches(GURL("filesystem:http://www.google.com/persistent/")));
+      pattern.Matches(GURL("filesystem:http://www.9oo91e.qjz9zk/persistent/")));
   EXPECT_FALSE(
-      pattern.Matches(GURL("filesystem:https://www.google.com/persistent/")));
+      pattern.Matches(GURL("filesystem:https://www.9oo91e.qjz9zk/persistent/")));
   EXPECT_FALSE(
-      pattern.Matches(GURL("filesystem:https://www.google.com:81/temporary/")));
+      pattern.Matches(GURL("filesystem:https://www.9oo91e.qjz9zk:81/temporary/")));
   EXPECT_FALSE(pattern.Matches(
-      GURL("filesystem:https://foo.www.google.com/temporary/")));
+      GURL("filesystem:https://foo.www.9oo91e.qjz9zk/temporary/")));
 
   pattern = ContentSettingsPattern::FromURLNoWildcard(GURL("chrome://test"));
   EXPECT_TRUE(pattern.IsValid());
@@ -220,51 +220,51 @@ TEST(ContentSettingsPatternTest, FromURLNoWildcard) {
 
 TEST(ContentSettingsPatternTest, URLToSchemefulSitePattern) {
   // Only uses the eTLD+1 (aka registrable domain)
-  EXPECT_EQ("http://[*.]google.com",
+  EXPECT_EQ("http://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("http://mail.google.com"))
+                GURL("http://mail.9oo91e.qjz9zk"))
                 .ToString());
-  EXPECT_EQ("http://[*.]google.com",
+  EXPECT_EQ("http://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("http://www.foo.mail.google.com"))
+                GURL("http://www.foo.mail.9oo91e.qjz9zk"))
                 .ToString());
-  EXPECT_EQ("http://[*.]google.com",
+  EXPECT_EQ("http://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("http://google.com"))
+                GURL("http://9oo91e.qjz9zk"))
                 .ToString());
 
   // Includes the (right) scheme
-  EXPECT_EQ("http://[*.]google.com",
+  EXPECT_EQ("http://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("http://google.com"))
+                GURL("http://9oo91e.qjz9zk"))
                 .ToString());
-  EXPECT_EQ("https://[*.]google.com",
+  EXPECT_EQ("https://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("https://google.com"))
+                GURL("https://9oo91e.qjz9zk"))
                 .ToString());
 
   // Strips the port
-  EXPECT_EQ("http://[*.]google.com",
+  EXPECT_EQ("http://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("http://google.com:3000"))
+                GURL("http://9oo91e.qjz9zk:3000"))
                 .ToString());
-  EXPECT_EQ("http://[*.]google.com",
+  EXPECT_EQ("http://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("http://google.com:80"))
+                GURL("http://9oo91e.qjz9zk:80"))
                 .ToString());
-  EXPECT_EQ("https://[*.]google.com",
+  EXPECT_EQ("https://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("https://google.com:443"))
+                GURL("https://9oo91e.qjz9zk:443"))
                 .ToString());
 
   // Strips the path
-  EXPECT_EQ("http://[*.]google.com",
+  EXPECT_EQ("http://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("http://google.com/example/"))
+                GURL("http://9oo91e.qjz9zk/example/"))
                 .ToString());
-  EXPECT_EQ("http://[*.]google.com",
+  EXPECT_EQ("http://[*.]9oo91e.qjz9zk",
             ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                GURL("http://google.com/example/example.html"))
+                GURL("http://9oo91e.qjz9zk/example/example.html"))
                 .ToString());
 
   // Opaque origins shouldn't match anything.
@@ -302,7 +302,7 @@ TEST(ContentSettingsPatternTest, URLToSchemefulSitePattern) {
 
   // URL patterns that are not currently matched
   EXPECT_EQ("", ContentSettingsPattern::FromURLToSchemefulSitePattern(
-                    GURL("filesystem:http://www.google.com/temporary/"))
+                    GURL("filesystem:http://www.9oo91e.qjz9zk/temporary/"))
                     .ToString());
   EXPECT_EQ("", ContentSettingsPattern::FromURLToSchemefulSitePattern(
                     GURL("chrome://test"))
@@ -329,9 +329,9 @@ TEST(ContentSettingsPatternTest, Wildcard) {
   EXPECT_TRUE(ContentSettingsPattern::Wildcard().IsValid());
 
   EXPECT_TRUE(ContentSettingsPattern::Wildcard().Matches(
-      GURL("http://www.google.com")));
+      GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(ContentSettingsPattern::Wildcard().Matches(
-      GURL("https://www.google.com")));
+      GURL("https://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(
       ContentSettingsPattern::Wildcard().Matches(GURL("https://myhost:8080")));
   EXPECT_TRUE(
@@ -536,15 +536,15 @@ TEST(ContentSettingsPatternTest, FromString_WithWildcards) {
   EXPECT_STREQ("https://example.com",
                Pattern("https://example.com").ToString().c_str());
 
-  EXPECT_TRUE(Pattern("*://www.google.com.com:8080").IsValid());
-  EXPECT_STREQ("www.google.com:8080",
-               Pattern("*://www.google.com:8080").ToString().c_str());
-  EXPECT_TRUE(Pattern("*://www.google.com:8080")
-                  .Matches(GURL("http://www.google.com:8080")));
-  EXPECT_TRUE(Pattern("*://www.google.com:8080")
-                  .Matches(GURL("https://www.google.com:8080")));
+  EXPECT_TRUE(Pattern("*://www.9oo91e.qjz9zk.com:8080").IsValid());
+  EXPECT_STREQ("www.9oo91e.qjz9zk:8080",
+               Pattern("*://www.9oo91e.qjz9zk:8080").ToString().c_str());
+  EXPECT_TRUE(Pattern("*://www.9oo91e.qjz9zk:8080")
+                  .Matches(GURL("http://www.9oo91e.qjz9zk:8080")));
+  EXPECT_TRUE(Pattern("*://www.9oo91e.qjz9zk:8080")
+                  .Matches(GURL("https://www.9oo91e.qjz9zk:8080")));
   EXPECT_FALSE(
-      Pattern("*://www.google.com").Matches(GURL("file:///foo/bar.html")));
+      Pattern("*://www.9oo91e.qjz9zk").Matches(GURL("file:///foo/bar.html")));
 
   EXPECT_TRUE(Pattern("www.example.com:8080").IsValid());
 
@@ -578,22 +578,22 @@ TEST(ContentSettingsPatternTest, FromString_WithWildcards) {
   EXPECT_FALSE(Pattern("[*.]example.com").Matches(GURL("http://example.org/")));
 
   EXPECT_TRUE(
-      Pattern("[*.]google.com:80").Matches(GURL("http://mail.google.com:80")));
+      Pattern("[*.]9oo91e.qjz9zk:80").Matches(GURL("http://mail.9oo91e.qjz9zk:80")));
   EXPECT_FALSE(
-      Pattern("[*.]google.com:80").Matches(GURL("http://mail.google.com:81")));
+      Pattern("[*.]9oo91e.qjz9zk:80").Matches(GURL("http://mail.9oo91e.qjz9zk:81")));
   EXPECT_TRUE(
-      Pattern("[*.]google.com:80").Matches(GURL("http://www.google.com")));
+      Pattern("[*.]9oo91e.qjz9zk:80").Matches(GURL("http://www.9oo91e.qjz9zk")));
 
-  EXPECT_TRUE(Pattern("[*.]google.com:8080")
-                  .Matches(GURL("http://mail.google.com:8080")));
+  EXPECT_TRUE(Pattern("[*.]9oo91e.qjz9zk:8080")
+                  .Matches(GURL("http://mail.9oo91e.qjz9zk:8080")));
 
-  EXPECT_TRUE(Pattern("[*.]google.com:443")
-                  .Matches(GURL("https://mail.google.com:443")));
+  EXPECT_TRUE(Pattern("[*.]9oo91e.qjz9zk:443")
+                  .Matches(GURL("https://mail.9oo91e.qjz9zk:443")));
   EXPECT_TRUE(
-      Pattern("[*.]google.com:443").Matches(GURL("https://www.google.com")));
+      Pattern("[*.]9oo91e.qjz9zk:443").Matches(GURL("https://www.9oo91e.qjz9zk")));
 
-  EXPECT_TRUE(Pattern("[*.]google.com:4321")
-                  .Matches(GURL("https://mail.google.com:4321")));
+  EXPECT_TRUE(Pattern("[*.]9oo91e.qjz9zk:4321")
+                  .Matches(GURL("https://mail.9oo91e.qjz9zk:4321")));
   EXPECT_TRUE(Pattern("[*.]example.com").Matches(GURL("http://example.com/")));
   EXPECT_TRUE(
       Pattern("[*.]example.com").Matches(GURL("http://www.example.com/")));
@@ -644,11 +644,11 @@ TEST(ContentSettingsPatternTest, FromString_WebUISchemes) {
 TEST(ContentSettingsPatternTest, ToDomainWildcardPattern) {
   // Patterns with scheme, port and path.
   ContentSettingsPattern pattern =
-      Pattern("https://www.google.com:81/temporary/");
+      Pattern("https://www.9oo91e.qjz9zk:81/temporary/");
   ContentSettingsPattern domain_wildcard_pattern =
       ContentSettingsPattern::ToDomainWildcardPattern(pattern);
   EXPECT_TRUE(domain_wildcard_pattern.IsValid());
-  EXPECT_EQ("[*.]google.com", domain_wildcard_pattern.ToString());
+  EXPECT_EQ("[*.]9oo91e.qjz9zk", domain_wildcard_pattern.ToString());
 
   // Pattern with host only.
   pattern = Pattern("www.example.com");
@@ -674,11 +674,11 @@ TEST(ContentSettingsPatternTest, ToDomainWildcardPattern) {
 TEST(ContentSettingsPatternTest, ToHostOnlyPattern) {
   // Patterns with scheme, port and path.
   ContentSettingsPattern pattern =
-      Pattern("https://www.google.com:81/temporary/");
+      Pattern("https://www.9oo91e.qjz9zk:81/temporary/");
   ContentSettingsPattern host_only_pattern =
       ContentSettingsPattern::ToHostOnlyPattern(pattern);
   EXPECT_TRUE(host_only_pattern.IsValid());
-  EXPECT_EQ("www.google.com", host_only_pattern.ToString());
+  EXPECT_EQ("www.9oo91e.qjz9zk", host_only_pattern.ToString());
 
   // Pattern with host only.
   pattern = Pattern("www.example.com");
@@ -709,7 +709,7 @@ TEST(ContentSettingsPatternTest, HasDomainWildcard) {
   EXPECT_FALSE(pattern.HasDomainWildcard());
 
   // Patterns with scheme, port and path.
-  pattern = Pattern("https://www.google.com:81/temporary/");
+  pattern = Pattern("https://www.9oo91e.qjz9zk:81/temporary/");
   EXPECT_FALSE(pattern.HasDomainWildcard());
 }
 
@@ -767,18 +767,18 @@ TEST(ContentSettingsPatternTest, UnequalOperator) {
 
 TEST(ContentSettingsPatternTest, Compare) {
   // Test identical patterns patterns.
-  ContentSettingsPattern pattern1 = Pattern("http://www.google.com");
+  ContentSettingsPattern pattern1 = Pattern("http://www.9oo91e.qjz9zk");
   EXPECT_EQ(ContentSettingsPattern::IDENTITY, pattern1.Compare(pattern1));
   EXPECT_EQ(ContentSettingsPattern::IDENTITY,
-            Pattern("http://www.google.com:80")
-                .Compare(Pattern("http://www.google.com:80")));
+            Pattern("http://www.9oo91e.qjz9zk:80")
+                .Compare(Pattern("http://www.9oo91e.qjz9zk:80")));
   EXPECT_EQ(
       ContentSettingsPattern::IDENTITY,
-      Pattern("*://[*.]google.com:*").Compare(Pattern("*://[*.]google.com:*")));
+      Pattern("*://[*.]9oo91e.qjz9zk:*").Compare(Pattern("*://[*.]9oo91e.qjz9zk:*")));
 
   ContentSettingsPattern invalid_pattern1;
   ContentSettingsPattern invalid_pattern2 =
-      ContentSettingsPattern::FromString("google.com*");
+      ContentSettingsPattern::FromString("9oo91e.qjz9zk*");
 
   // Compare invalid patterns.
   EXPECT_TRUE(!invalid_pattern1.IsValid());
@@ -789,19 +789,19 @@ TEST(ContentSettingsPatternTest, Compare) {
 
   // Compare a pattern with an IPv4 addresse to a pattern with a domain name.
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_POST,
-            Pattern("http://www.google.com").Compare(Pattern("127.0.0.1")));
+            Pattern("http://www.9oo91e.qjz9zk").Compare(Pattern("127.0.0.1")));
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
-            Pattern("127.0.0.1").Compare(Pattern("http://www.google.com")));
-  EXPECT_TRUE(Pattern("127.0.0.1") > Pattern("http://www.google.com"));
-  EXPECT_TRUE(Pattern("http://www.google.com") < Pattern("127.0.0.1"));
+            Pattern("127.0.0.1").Compare(Pattern("http://www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(Pattern("127.0.0.1") > Pattern("http://www.9oo91e.qjz9zk"));
+  EXPECT_TRUE(Pattern("http://www.9oo91e.qjz9zk") < Pattern("127.0.0.1"));
 
   // Compare a pattern with an IPv6 address to a patterns with a domain name.
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_POST,
-            Pattern("http://www.google.com").Compare(Pattern("[::1]")));
+            Pattern("http://www.9oo91e.qjz9zk").Compare(Pattern("[::1]")));
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
-            Pattern("[::1]").Compare(Pattern("http://www.google.com")));
-  EXPECT_TRUE(Pattern("[::1]") > Pattern("http://www.google.com"));
-  EXPECT_TRUE(Pattern("http://www.google.com") < Pattern("[::1]"));
+            Pattern("[::1]").Compare(Pattern("http://www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(Pattern("[::1]") > Pattern("http://www.9oo91e.qjz9zk"));
+  EXPECT_TRUE(Pattern("http://www.9oo91e.qjz9zk") < Pattern("[::1]"));
 
   // Compare a pattern with an IPv6 addresse to a pattern with an IPv4 addresse.
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
@@ -812,66 +812,66 @@ TEST(ContentSettingsPatternTest, Compare) {
   EXPECT_TRUE(Pattern("127.0.0.1") > Pattern("[::1]"));
 
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
-            Pattern("http://www.google.com")
-                .Compare(Pattern("http://www.youtube.com")));
+            Pattern("http://www.9oo91e.qjz9zk")
+                .Compare(Pattern("http://www.y0u1ub3.qjz9zk")));
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
-            Pattern("http://[*.]google.com")
-                .Compare(Pattern("http://[*.]youtube.com")));
+            Pattern("http://[*.]9oo91e.qjz9zk")
+                .Compare(Pattern("http://[*.]y0u1ub3.qjz9zk")));
 
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_POST,
             Pattern("http://[*.]host.com")
                 .Compare(Pattern("http://[*.]evilhost.com")));
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_POST,
-            Pattern("*://www.google.com:80")
-                .Compare(Pattern("*://www.google.com:8080")));
+            Pattern("*://www.9oo91e.qjz9zk:80")
+                .Compare(Pattern("*://www.9oo91e.qjz9zk:8080")));
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
-            Pattern("https://www.google.com:80")
-                .Compare(Pattern("http://www.google.com:80")));
+            Pattern("https://www.9oo91e.qjz9zk:80")
+                .Compare(Pattern("http://www.9oo91e.qjz9zk:80")));
 
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
-            Pattern("http://[*.]google.com:90")
-                .Compare(Pattern("http://mail.google.com:80")));
+            Pattern("http://[*.]9oo91e.qjz9zk:90")
+                .Compare(Pattern("http://mail.9oo91e.qjz9zk:80")));
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
-            Pattern("https://[*.]google.com:80")
-                .Compare(Pattern("http://mail.google.com:80")));
+            Pattern("https://[*.]9oo91e.qjz9zk:80")
+                .Compare(Pattern("http://mail.9oo91e.qjz9zk:80")));
   EXPECT_EQ(ContentSettingsPattern::DISJOINT_ORDER_PRE,
-            Pattern("https://mail.google.com:*")
-                .Compare(Pattern("http://mail.google.com:80")));
+            Pattern("https://mail.9oo91e.qjz9zk:*")
+                .Compare(Pattern("http://mail.9oo91e.qjz9zk:80")));
 
   // Test patterns with different precedences.
   EXPECT_EQ(ContentSettingsPattern::PREDECESSOR,
-            Pattern("mail.google.com").Compare(Pattern("[*.]google.com")));
+            Pattern("mail.9oo91e.qjz9zk").Compare(Pattern("[*.]9oo91e.qjz9zk")));
   EXPECT_EQ(ContentSettingsPattern::SUCCESSOR,
-            Pattern("[*.]google.com").Compare(Pattern("mail.google.com")));
-  EXPECT_TRUE(Pattern("mail.google.com") > Pattern("[*.]google.com"));
+            Pattern("[*.]9oo91e.qjz9zk").Compare(Pattern("mail.9oo91e.qjz9zk")));
+  EXPECT_TRUE(Pattern("mail.9oo91e.qjz9zk") > Pattern("[*.]9oo91e.qjz9zk"));
 
   EXPECT_EQ(ContentSettingsPattern::PREDECESSOR,
-            Pattern("[*.]mail.google.com").Compare(Pattern("[*.]google.com")));
+            Pattern("[*.]mail.9oo91e.qjz9zk").Compare(Pattern("[*.]9oo91e.qjz9zk")));
   EXPECT_EQ(ContentSettingsPattern::SUCCESSOR,
-            Pattern("[*.]google.com").Compare(Pattern("[*.]mail.google.com")));
-  EXPECT_TRUE(Pattern("[*.]mail.google.com") > Pattern("[*.]google.com"));
+            Pattern("[*.]9oo91e.qjz9zk").Compare(Pattern("[*.]mail.9oo91e.qjz9zk")));
+  EXPECT_TRUE(Pattern("[*.]mail.9oo91e.qjz9zk") > Pattern("[*.]9oo91e.qjz9zk"));
 
   EXPECT_EQ(
       ContentSettingsPattern::PREDECESSOR,
-      Pattern("mail.google.com:80").Compare(Pattern("mail.google.com:*")));
+      Pattern("mail.9oo91e.qjz9zk:80").Compare(Pattern("mail.9oo91e.qjz9zk:*")));
   EXPECT_EQ(
       ContentSettingsPattern::SUCCESSOR,
-      Pattern("mail.google.com:*").Compare(Pattern("mail.google.com:80")));
-  EXPECT_TRUE(Pattern("mail.google.com:80") > Pattern("mail.google.com:*"));
+      Pattern("mail.9oo91e.qjz9zk:*").Compare(Pattern("mail.9oo91e.qjz9zk:80")));
+  EXPECT_TRUE(Pattern("mail.9oo91e.qjz9zk:80") > Pattern("mail.9oo91e.qjz9zk:*"));
 
   EXPECT_EQ(ContentSettingsPattern::PREDECESSOR,
-            Pattern("https://mail.google.com:*")
-                .Compare(Pattern("*://mail.google.com:*")));
+            Pattern("https://mail.9oo91e.qjz9zk:*")
+                .Compare(Pattern("*://mail.9oo91e.qjz9zk:*")));
   EXPECT_EQ(ContentSettingsPattern::SUCCESSOR,
-            Pattern("*://mail.google.com:*")
-                .Compare(Pattern("https://mail.google.com:*")));
+            Pattern("*://mail.9oo91e.qjz9zk:*")
+                .Compare(Pattern("https://mail.9oo91e.qjz9zk:*")));
 
   EXPECT_EQ(ContentSettingsPattern::PREDECESSOR,
-            Pattern("*://mail.google.com:80")
-                .Compare(Pattern("https://mail.google.com:*")));
+            Pattern("*://mail.9oo91e.qjz9zk:80")
+                .Compare(Pattern("https://mail.9oo91e.qjz9zk:*")));
   EXPECT_EQ(ContentSettingsPattern::SUCCESSOR,
-            Pattern("https://mail.google.com:*")
-                .Compare(Pattern("*://mail.google.com:80")));
+            Pattern("https://mail.9oo91e.qjz9zk:*")
+                .Compare(Pattern("*://mail.9oo91e.qjz9zk:80")));
 }
 
 TEST(ContentSettingsPatternTest, CompareSubdomains) {
@@ -908,27 +908,27 @@ TEST(ContentSettingsPatternTest, CompareWithWildcard) {
 
   EXPECT_EQ(
       ContentSettingsPattern::PREDECESSOR,
-      Pattern("[*.]google.com").Compare(ContentSettingsPattern::Wildcard()));
+      Pattern("[*.]9oo91e.qjz9zk").Compare(ContentSettingsPattern::Wildcard()));
   EXPECT_EQ(ContentSettingsPattern::PREDECESSOR,
-            Pattern("[*.]google.com").Compare(Pattern("*")));
+            Pattern("[*.]9oo91e.qjz9zk").Compare(Pattern("*")));
 
   EXPECT_EQ(
       ContentSettingsPattern::SUCCESSOR,
-      ContentSettingsPattern::Wildcard().Compare(Pattern("[*.]google.com")));
+      ContentSettingsPattern::Wildcard().Compare(Pattern("[*.]9oo91e.qjz9zk")));
   EXPECT_EQ(ContentSettingsPattern::SUCCESSOR,
-            Pattern("*").Compare(Pattern("[*.]google.com")));
+            Pattern("*").Compare(Pattern("[*.]9oo91e.qjz9zk")));
 
   EXPECT_EQ(
       ContentSettingsPattern::PREDECESSOR,
-      Pattern("mail.google.com").Compare(ContentSettingsPattern::Wildcard()));
+      Pattern("mail.9oo91e.qjz9zk").Compare(ContentSettingsPattern::Wildcard()));
   EXPECT_EQ(ContentSettingsPattern::PREDECESSOR,
-            Pattern("mail.google.com").Compare(Pattern("*")));
+            Pattern("mail.9oo91e.qjz9zk").Compare(Pattern("*")));
 
   EXPECT_EQ(
       ContentSettingsPattern::SUCCESSOR,
-      ContentSettingsPattern::Wildcard().Compare(Pattern("mail.google.com")));
+      ContentSettingsPattern::Wildcard().Compare(Pattern("mail.9oo91e.qjz9zk")));
   EXPECT_EQ(ContentSettingsPattern::SUCCESSOR,
-            Pattern("*").Compare(Pattern("mail.google.com")));
+            Pattern("*").Compare(Pattern("mail.9oo91e.qjz9zk")));
 }
 
 // Legacy tests to ensure backwards compatibility.
@@ -1007,7 +1007,7 @@ TEST(ContentSettingsPatternTest, Schemes) {
             Pattern("www.example.com").GetSchemeType());
   EXPECT_EQ(
       ContentSettingsPattern::SCHEME_OTHER,
-      Pattern("filesystem:http://www.google.com/temporary/").GetSchemeType());
+      Pattern("filesystem:http://www.9oo91e.qjz9zk/temporary/").GetSchemeType());
   EXPECT_EQ(ContentSettingsPattern::SCHEME_CHROME,
             Pattern("chrome://sample/").GetSchemeType());
   EXPECT_EQ(ContentSettingsPattern::SCHEME_CHROMEUNTRUSTED,

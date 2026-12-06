@@ -57,7 +57,7 @@ class AboutThisSiteSidePanelCoordinatorBrowserTest
 
   std::string CreateAboutThisSiteUrl(const GURL& url) {
     return base::StringPrintf(
-        "https://www.google.com/search?"
+        "https://www.9oo91e.qjz9zk/search?"
         "q=About+%s"
         "&tbm=ilp&ctx=chrome_nav",
         base::EscapeQueryParamValue(url.spec(), true).c_str());

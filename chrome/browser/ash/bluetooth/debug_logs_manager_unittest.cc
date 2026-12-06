@@ -32,8 +32,8 @@ namespace bluetooth {
 
 namespace {
 
-constexpr char kTestGooglerEmail[] = "user@google.com";
-constexpr char kTestNonGooglerEmail[] = "user@gmail.com";
+constexpr char kTestGooglerEmail[] = "user@9oo91e.qjz9zk";
+constexpr char kTestNonGooglerEmail[] = "user@9ma1l.qjz9zk";
 
 }  // namespace
 

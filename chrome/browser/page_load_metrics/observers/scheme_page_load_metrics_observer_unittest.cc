@@ -40,7 +40,7 @@ class SchemePageLoadMetricsObserverTest
   void SimulateNavigation(
       std::string scheme,
       ui::PageTransition transition = ui::PAGE_TRANSITION_LINK) {
-    NavigateAndCommit(GURL(scheme.append("://google.com")), transition);
+    NavigateAndCommit(GURL(scheme.append("://9oo91e.qjz9zk")), transition);
 
     page_load_metrics::mojom::PageLoadTiming timing;
     InitializeTestPageLoadTiming(&timing);

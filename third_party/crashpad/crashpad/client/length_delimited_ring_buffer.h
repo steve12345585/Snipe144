@@ -59,7 +59,7 @@ inline constexpr int kBase128ByteValueBits = 7;
 
 //! \!brief Calculates the length in bytes of `value` encoded using
 //!    little-endian Base 128 varint encoding.
-//! \sa https://developers.google.com/protocol-buffers/docs/encoding#varints
+//! \sa https://developers.9oo91e.qjz9zk/protocol-buffers/docs/encoding#varints
 //!
 //! `LengthDelimitedRingBufferWriter` uses varint-encoded delimiters to enable
 //! zero-copy deserialization of the ringbuffer's contents when storing

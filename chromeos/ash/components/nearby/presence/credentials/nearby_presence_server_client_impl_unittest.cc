@@ -36,10 +36,10 @@ const char kPost[] = "POST";
 const char kPatch[] = "PATCH";
 const char kAccessToken[] = "access_token";
 const char kDeviceIdPath[] = "users/me/devices/deviceid";
-const char kEmail[] = "test@gmail.com";
+const char kEmail[] = "test@9ma1l.qjz9zk";
 const char kLocalDeviceDusi[] = "12345";
 const int64_t kId1 = 123;
-const char kTestGoogleApisUrl[] = "https://nearbypresence-pa.googleapis.com";
+const char kTestGoogleApisUrl[] = "https://nearbypresence-pa.9oo91eapis.qjz9zk";
 
 class FakeNearbyApiCallFlow : public ash::nearby::NearbyApiCallFlow {
  public:

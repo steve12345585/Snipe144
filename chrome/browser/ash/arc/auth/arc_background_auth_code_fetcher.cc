@@ -45,7 +45,7 @@ constexpr char kDeviceType[] = "device_type";
 constexpr char kDeviceTypeArc[] = "arc_plus_plus";
 constexpr char kClientId[] = "client_id";
 constexpr char kClientIdArc[] =
-    "1070009224336-sdh77n7uot3oc99ais00jmuft6sk2fg9.apps.googleusercontent.com";
+    "1070009224336-sdh77n7uot3oc99ais00jmuft6sk2fg9.apps.9oo91eusercontent.qjz9zk";
 constexpr char kRefreshToken[] = "refresh_token";
 constexpr char kGetAuthCodeKey[] = "Content-Type";
 constexpr char kGetAuthCodeValue[] = "application/json; charset=utf-8";
@@ -54,7 +54,7 @@ constexpr char kContentTypeJSON[] = "application/json";
 }  // namespace
 
 const char kTokenBootstrapEndPoint[] =
-    "https://oauthtokenbootstrap.googleapis.com/v1/tokenbootstrap";
+    "https://oauthtokenbootstrap.9oo91eapis.qjz9zk/v1/tokenbootstrap";
 
 ArcBackgroundAuthCodeFetcher::ArcBackgroundAuthCodeFetcher(
     scoped_refptr<network::SharedURLLoaderFactory> url_loader_factory,
@@ -147,7 +147,7 @@ void ArcBackgroundAuthCodeFetcher::OnAccessTokenFetchComplete(
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "arc-core@google.com"
+            email: "arc-core@9oo91e.qjz9zk"
           }
         }
         user_data {

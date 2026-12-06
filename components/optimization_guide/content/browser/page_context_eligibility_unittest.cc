@@ -18,7 +18,7 @@ TEST(PageContextEligibilityTest, GetFrameMetadataFromPageContent) {
 
   blink::mojom::FrameMetadataPtr frame_metadata =
       blink::mojom::FrameMetadata::New();
-  frame_metadata->url = GURL("https://www.google.com/search?q=text#someref");
+  frame_metadata->url = GURL("https://www.9oo91e.qjz9zk/search?q=text#someref");
 
   std::vector<blink::mojom::MetaTagPtr> meta_tags;
   blink::mojom::MetaTagPtr meta_tag = blink::mojom::MetaTag::New();
@@ -36,7 +36,7 @@ TEST(PageContextEligibilityTest, GetFrameMetadataFromPageContent) {
   ASSERT_EQ(1ul, frame_metadata_structs.size());
 
   const auto frame_metadata_struct = frame_metadata_structs[0];
-  EXPECT_EQ("www.google.com", frame_metadata_struct.host);
+  EXPECT_EQ("www.9oo91e.qjz9zk", frame_metadata_struct.host);
   EXPECT_EQ("/search", frame_metadata_struct.path);
   ASSERT_EQ(1ul, frame_metadata_struct.meta_tags.size());
 

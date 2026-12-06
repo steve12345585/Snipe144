@@ -12,7 +12,7 @@ namespace google_apis::tasks {
 
 // Status of the task.
 // For more details see the `status` field at
-// https://developers.google.com/tasks/reference/rest/v1/tasks#resource:-task.
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks#resource:-task.
 enum class TaskStatus {
   kUnknown,
   kNeedsAction,

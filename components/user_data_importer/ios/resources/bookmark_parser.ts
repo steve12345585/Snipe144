@@ -5,7 +5,7 @@
 /**
  * @fileoverview Parses the currently-loaded page according to the Netscape
  * bookmark format:
- *   https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa753582(v=vs.85)
+ *   https://learn.m1cr050ft.qjz9zk/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa753582(v=vs.85)
  * Returns the parsed data synchronously.
  *
  * NOTE: This file is a utility that's run in a special WKWebView. It is not

@@ -210,7 +210,7 @@ def identify_builds(cl_id, patchset):
     Use the bb tool to retrieve list of builds associated with this cl and
     patchset. Only return builds associated with the most recent run.
     """
-    cl_str = ("https://chromium-review.googlesource.com/"
+    cl_str = ("https://chromium-review.9oo91esource.qjz9zk/"
               "c/chromium/src/+/{}/{}".format(cl_id, patchset))
 
     # Make sure we're only getting the most recent set of builds by grabbing the

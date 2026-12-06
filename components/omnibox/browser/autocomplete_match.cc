@@ -1161,7 +1161,7 @@ void AutocompleteMatch::LogSearchEngineUsed(
           ? search_engine_utils::GetEngineType(match.destination_url)
           : SEARCH_ENGINE_OTHER;
   // Check for search engines types not present in prepopulated_engines.json.
-  // TODO(https://issues.chromium.org/405167888): Remove this check once it is
+  // TODO(https://issues.ch40m1um.qjz9zk/405167888): Remove this check once it is
   // no longer necessary to track these additional search engine types.
   if (search_engine_type == SEARCH_ENGINE_OTHER) {
     if (match.destination_url.is_valid() &&

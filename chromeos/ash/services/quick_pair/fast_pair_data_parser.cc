@@ -278,7 +278,7 @@ void FastPairDataParser::ParseNotDiscoverableAdvertisement(
   }
 
   // The salt byte requirements need to stay aligned with the Fast Pair Spec:
-  // https://developers.devsite.corp.google.com/nearby/fast-pair/specifications/service/provider#AccountKeyFilter
+  // https://developers.devsite.corp.9oo91e.qjz9zk/nearby/fast-pair/specifications/service/provider#AccountKeyFilter
   if (salt_bytes.size() > 2) {
     CD_LOG(WARNING, Feature::FP)
         << " Parsed a salt field larger than two bytes: " << salt_bytes.size();
@@ -300,7 +300,7 @@ void FastPairDataParser::ParseNotDiscoverableAdvertisement(
       BatteryNotification::FromBytes(battery_bytes, show_ui_for_battery)));
 }
 
-// https://developers.google.com/nearby/fast-pair/spec#MessageStream
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#MessageStream
 void FastPairDataParser::ParseMessageStreamMessages(
     const std::vector<uint8_t>& message_bytes,
     ParseMessageStreamMessagesCallback callback) {
@@ -308,7 +308,7 @@ void FastPairDataParser::ParseMessageStreamMessages(
 
   // The minimum mojom::MessageStreamMessage size is four bytes based on the
   // Fast Pair message stream format found here:
-  // https://developers.google.com/nearby/fast-pair/spec#MessageStream
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#MessageStream
   if (message_bytes.size() < kMinMessageByteCount) {
     CD_LOG(WARNING, Feature::FP)
         << __func__
@@ -380,7 +380,7 @@ void FastPairDataParser::ParseMessageStreamMessages(
   std::move(callback).Run(std::move(parsed_messages));
 }
 
-// https://developers.google.com/nearby/fast-pair/spec#MessageStream
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#MessageStream
 mojom::MessageStreamMessagePtr FastPairDataParser::ParseMessageStreamMessage(
     mojom::MessageGroup message_group,
     uint8_t message_code,
@@ -405,7 +405,7 @@ mojom::MessageStreamMessagePtr FastPairDataParser::ParseMessageStreamMessage(
   }
 }
 
-// https://developers.google.com/nearby/fast-pair/spec#SilenceMode
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#SilenceMode
 mojom::MessageStreamMessagePtr FastPairDataParser::ParseBluetoothEvent(
     uint8_t message_code) {
   if (message_code == kEnableSilenceModeCode) {
@@ -422,7 +422,7 @@ mojom::MessageStreamMessagePtr FastPairDataParser::ParseBluetoothEvent(
   return nullptr;
 }
 
-// https://developers.google.com/nearby/fast-pair/spec#companion_app_events
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#companion_app_events
 mojom::MessageStreamMessagePtr FastPairDataParser::ParseCompanionAppEvent(
     uint8_t message_code) {
   if (message_code == kLogBufferFullCode) {
@@ -435,7 +435,7 @@ mojom::MessageStreamMessagePtr FastPairDataParser::ParseCompanionAppEvent(
   return nullptr;
 }
 
-// https://developers.google.com/nearby/fast-pair/spec#MessageStreamDeviceInformation
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#MessageStreamDeviceInformation
 mojom::MessageStreamMessagePtr FastPairDataParser::ParseDeviceInformationEvent(
     uint8_t message_code,
     const base::span<uint8_t>& additional_data) {
@@ -538,7 +538,7 @@ mojom::MessageStreamMessagePtr FastPairDataParser::ParseDeviceInformationEvent(
     // is active or only the right bud is active, depending on the type of
     // device, which the MessageStream does not contain information
     // differentiating the two. See
-    // https://developers.google.com/nearby/fast-pair/spec#MessageStreamActiveComponents
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#MessageStreamActiveComponents
     if (additional_data.size() != 1) {
       CD_LOG(WARNING, Feature::FP)
           << __func__
@@ -560,7 +560,7 @@ mojom::MessageStreamMessagePtr FastPairDataParser::ParseDeviceInformationEvent(
     // customized per platform. For now, it describes the SDK version for
     // android, but when other platforms are supported, this will need to be
     // expanded on. See
-    // https://developers.google.com/nearby/fast-pair/spec#PlatformType
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#PlatformType
     if (additional_data.size() != 2) {
       CD_LOG(WARNING, Feature::FP)
           << __func__
@@ -588,7 +588,7 @@ mojom::MessageStreamMessagePtr FastPairDataParser::ParseDeviceInformationEvent(
   return nullptr;
 }
 
-// https://developers.google.com/nearby/fast-pair/spec#DeviceAction
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#DeviceAction
 mojom::MessageStreamMessagePtr FastPairDataParser::ParseDeviceActionEvent(
     uint8_t message_code,
     const base::span<uint8_t>& additional_data) {
@@ -600,7 +600,7 @@ mojom::MessageStreamMessagePtr FastPairDataParser::ParseDeviceActionEvent(
   // if the device is a single component or multiple components, so it is the
   // responsibility of the mojom::MessageStreamMessage consumer to determine
   // what the ring value means. See
-  // https://developers.google.com/nearby/fast-pair/spec#ringing_a_device
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#ringing_a_device
   if (additional_data.size() != 1 && additional_data.size() != 2) {
     CD_LOG(WARNING, Feature::FP)
         << __func__
@@ -631,7 +631,7 @@ mojom::MessageStreamMessagePtr FastPairDataParser::ParseDeviceActionEvent(
       std::move(ring_device));
 }
 
-// https://developers.google.com/nearby/fast-pair/spec#MessageStreamAcknowledgements
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#MessageStreamAcknowledgements
 mojom::MessageStreamMessagePtr FastPairDataParser::ParseAcknowledgementEvent(
     uint8_t message_code,
     const base::span<uint8_t>& additional_data) {

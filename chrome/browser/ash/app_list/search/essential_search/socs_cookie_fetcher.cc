@@ -28,7 +28,7 @@ namespace {
 
 const char kChromeVersionKey[] = "chromeos_version";
 const char kEssentialSearchURL[] =
-    "https://chromeoscompliance-pa.googleapis.com/v1/essentialsearch/"
+    "https://chromeoscompliance-pa.9oo91eapis.qjz9zk/v1/essentialsearch/"
     "socscookieheader";
 const char kApiKeyParameter[] = "key";
 const char kContentTypeJSON[] = "application/json";

@@ -466,12 +466,12 @@ INSTANTIATE_TEST_SUITE_P(
                     "NoComputeEngineDict"),
         TokenParams(GetBase64EncodedHeader(),
                     Base64EncodeDict(CreateJwtPayloadDict().SetByDottedPath(
-                        "google.compute_engine",
+                        "9oo91e.qjz9zkpute_engine",
                         base::Value::Dict())),
                     "EmptyComputeEngineDict"),
         TokenParams(GetBase64EncodedHeader(),
                     Base64EncodeDict(CreateJwtPayloadDict().SetByDottedPath(
-                        "google.compute_engine",
+                        "9oo91e.qjz9zkpute_engine",
                         base::Value::Dict().Set("instance_id",
                                                 "test-instance-id"))),
                     "ComputeEngineDictMissingValues")),

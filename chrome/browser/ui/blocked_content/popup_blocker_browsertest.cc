@@ -442,8 +442,8 @@ IN_PROC_BROWSER_TEST_F(PopupBlockerBrowserTest,
 }
 
 // This test fails on linux AURA with this change
-// https://codereview.chromium.org/23903056
-// BUG=https://code.google.com/p/chromium/issues/detail?id=295299
+// https://codereview.ch40m1um.qjz9zk/23903056
+// BUG=https://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=295299
 // TODO(ananta). Debug and fix this test.
 #if defined(USE_AURA) && \
     (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN))

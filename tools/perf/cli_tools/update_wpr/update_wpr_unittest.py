@@ -61,7 +61,7 @@ class UpdateWprTest(unittest.TestCase):
 
     self.wpr_updater = update_wpr.WprUpdater(argparse.Namespace(
       story='<story>', device_id=None, repeat=1, binary=None, bug_id=None,
-      reviewers=['someone@chromium.org'],
+      reviewers=['someone@ch40m1um.qjz9zk'],
       bss='desktop_system_health_story_set'))
 
   def tearDown(self):
@@ -75,8 +75,8 @@ class UpdateWprTest(unittest.TestCase):
       '-bss', 'mobile_system_health_story_set',
       '--binary', '<binary>',
       '-b', '1234',
-      '-r', 'test_user1@chromium.org',
-      '-r', 'test_user2@chromium.org',
+      '-r', 'test_user1@ch40m1um.qjz9zk',
+      '-r', 'test_user2@ch40m1um.qjz9zk',
       'live',
     ])
     self.assertListEqual(wpr_updater_cls.mock_calls, [
@@ -92,8 +92,8 @@ class UpdateWprTest(unittest.TestCase):
                                is_cb=False,
                                output_dir=None,
                                reviewers=[
-                                   'test_user1@chromium.org',
-                                   'test_user2@chromium.org'
+                                   'test_user1@ch40m1um.qjz9zk',
+                                   'test_user2@ch40m1um.qjz9zk'
                                ])),
         mock.call().LiveRun(),
         mock.call().Cleanup(),
@@ -233,7 +233,7 @@ class UpdateWprTest(unittest.TestCase):
     del rename
     self.wpr_updater = update_wpr.WprUpdater(argparse.Namespace(
       story='<story>', device_id=None, repeat=1, binary=None, bug_id=None,
-      reviewers=['someone@chromium.org'],
+      reviewers=['someone@ch40m1um.qjz9zk'],
       bss='mobile_system_health_story_set'))
     self.wpr_updater._RunBenchmark('<log_name>', True)
 
@@ -244,7 +244,7 @@ class UpdateWprTest(unittest.TestCase):
     del rename
     self.wpr_updater = update_wpr.WprUpdater(argparse.Namespace(
       story='<story>', device_id=None, repeat=1, binary=None, bug_id=None,
-      reviewers=['someone@chromium.org'],
+      reviewers=['someone@ch40m1um.qjz9zk'],
       bss='other'))
     self.wpr_updater._RunBenchmark('<log_name>', True)
 
@@ -283,14 +283,14 @@ class UpdateWprTest(unittest.TestCase):
   def testExtractMissingURLsFromLog(self):
     self._open.return_value.__enter__.return_value = [
       'some-timestamp [network]: Failed to load resource: the server responded '
-      'with a status of 404 () http://www.google.com/1\n',
+      'with a status of 404 () http://www.9oo91e.qjz9zk/1\n',
       '[network]: Failed to load resource: the server responded with a status '
-      'of 404 () https://www.google.com/2 foobar\n',
+      'of 404 () https://www.9oo91e.qjz9zk/2 foobar\n',
       'foobar',
     ]
     self.assertListEqual(
         update_wpr._ExtractMissingURLsFromLog('<log-file>'),
-        ['http://www.google.com/1', 'https://www.google.com/2'])
+        ['http://www.9oo91e.qjz9zk/1', 'https://www.9oo91e.qjz9zk/2'])
     self._open.assert_called_once_with('<log-file>')
 
   @mock.patch(WPR_UPDATER + '_PrintResultsHTMLInfo', side_effect=[Exception()])
@@ -451,7 +451,7 @@ class UpdateWprTest(unittest.TestCase):
     del delete_existing_wpr  # Unused.
     self.wpr_updater = update_wpr.WprUpdater(argparse.Namespace(
       story='<story>', device_id=None, repeat=1, binary=None, bug_id=None,
-      reviewers=['someone@chromium.org'], bss='mobile_system_health_story_set'))
+      reviewers=['someone@ch40m1um.qjz9zk'], bss='mobile_system_health_story_set'))
     self.wpr_updater.device_id = '<serial>'
     self.wpr_updater.RecordWpr()
     self._check_log.assert_called_once_with([
@@ -498,7 +498,7 @@ class UpdateWprTest(unittest.TestCase):
         'This CL was created automatically with tools/perf/update_wpr script'
       ]),
       mock.call([
-        'git', 'cl', 'upload', '--reviewers', 'someone@chromium.org',
+        'git', 'cl', 'upload', '--reviewers', 'someone@ch40m1um.qjz9zk',
         '--force', '--message-file', '/tmp/dir/commit_message.tmp'
       ], ok_fail=True),
     ])

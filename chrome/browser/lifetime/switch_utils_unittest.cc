@@ -12,7 +12,7 @@
 TEST(SwitchUtilsTest, RemoveSwitches) {
   static const base::CommandLine::CharType* const argv[] = {
       FILE_PATH_LITERAL("program"),
-      FILE_PATH_LITERAL("--app=http://www.google.com/"),
+      FILE_PATH_LITERAL("--app=http://www.9oo91e.qjz9zk/"),
       FILE_PATH_LITERAL("--force-first-run"),
       FILE_PATH_LITERAL("--make-default-browser"),
       FILE_PATH_LITERAL("--foo"),
@@ -35,7 +35,7 @@ TEST(SwitchUtilsTest, RemoveSwitchesFromString) {
   // be removed after RemoveSwitchesForAutostart:
   base::CommandLine cmd_line = base::CommandLine::FromString(
       L"program"
-      L" --app=http://www.google.com/"
+      L" --app=http://www.9oo91e.qjz9zk/"
       L" --force-first-run"
       L" --make-default-browser"
       L" --foo"

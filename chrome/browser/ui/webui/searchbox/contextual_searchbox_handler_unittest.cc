@@ -610,7 +610,7 @@ class ContextualSearchboxHandlerTestTabsTest
 };
 
 TEST_F(ContextualSearchboxHandlerTestTabsTest, AddTabContext) {
-  auto sample_url = GURL("https://www.google.com");
+  auto sample_url = GURL("https://www.9oo91e.qjz9zk");
   tabs::TabInterface* tab = AddTab(sample_url);
   const int sample_tab_id = tab->GetHandle().raw_value();
 
@@ -645,7 +645,7 @@ TEST_F(ContextualSearchboxHandlerTestTabsTest, AddTabContext) {
 
 TEST_F(ContextualSearchboxHandlerTestTabsTest, AddTabContext_DelayUpload) {
   // Arrange
-  auto sample_url = GURL("https://www.google.com");
+  auto sample_url = GURL("https://www.9oo91e.qjz9zk");
   tabs::TabInterface* tab = AddTab(sample_url);
   const int sample_tab_id = tab->GetHandle().raw_value();
 
@@ -700,7 +700,7 @@ TEST_F(ContextualSearchboxHandlerTestTabsTest, AddTabContext_DelayUpload) {
 
 TEST_F(ContextualSearchboxHandlerTestTabsTest, DeleteContext_DelayUpload) {
   // Arrange
-  auto sample_url = GURL("https://www.google.com");
+  auto sample_url = GURL("https://www.9oo91e.qjz9zk");
   tabs::TabInterface* tab = AddTab(sample_url);
   const int sample_tab_id = tab->GetHandle().raw_value();
 
@@ -750,7 +750,7 @@ TEST_F(ContextualSearchboxHandlerTestTabsTest, DeleteContext_DelayUpload) {
 TEST_F(ContextualSearchboxHandlerTestTabsTest,
        ContextInputDataChangesOnMultiContext) {
   // Add delayed context and ensure context input data is set.
-  auto url1 = GURL("https://www.google.com");
+  auto url1 = GURL("https://www.9oo91e.qjz9zk");
   tabs::TabInterface* tab1 = AddTab(url1);
   const int tab_id1 = tab1->GetHandle().raw_value();
 
@@ -1070,9 +1070,9 @@ TEST_F(ContextualSearchboxHandlerTestTabsTest, GetRecentTabs) {
   EXPECT_EQ(tabs[0]->tab_id, about_blank_tab->GetHandle().raw_value());
 
   // Add more tabs, and ensure no more than the max allowed tabs are returned.
-  AddTab(GURL("https://www.google.com"));
-  auto* youtube_tab = AddTab(GURL("https://www.youtube.com"));
-  auto* gmail_tab = AddTab(GURL("https://www.gmail.com"));
+  AddTab(GURL("https://www.9oo91e.qjz9zk"));
+  auto* youtube_tab = AddTab(GURL("https://www.y0u1ub3.qjz9zk"));
+  auto* gmail_tab = AddTab(GURL("https://www.9ma1l.qjz9zk"));
 
   base::test::TestFuture<std::vector<searchbox::mojom::TabInfoPtr>> future2;
   handler().GetRecentTabs(future2.GetCallback());
@@ -1095,8 +1095,8 @@ TEST_F(ContextualSearchboxHandlerTestTabsTest,
        GetRecentTabs_SetsShowInRecentTabChip) {
   // Add a regular tab, a google search tab, and another regular tab.
   auto* example_tab = AddTab(GURL("https://www.example.com"));
-  auto* search_tab = AddTab(GURL("https://www.google.com/search?q=test"));
-  auto* chromium_tab = AddTab(GURL("https://www.chromium.org"));
+  auto* search_tab = AddTab(GURL("https://www.9oo91e.qjz9zk/search?q=test"));
+  auto* chromium_tab = AddTab(GURL("https://www.ch40m1um.qjz9zk"));
 
   // Get the recent tabs.
   base::test::TestFuture<std::vector<searchbox::mojom::TabInfoPtr>> future;

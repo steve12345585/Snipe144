@@ -4,7 +4,7 @@
 
 """Presubmit script for changes affecting chrome/app/
 
-See http://dev.chromium.org/developers/how-tos/depottools/presubmit-scripts
+See http://dev.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts
 for more details about the presubmit API built into depot_tools.
 """
 
@@ -18,7 +18,7 @@ def _CheckNoProductNameInGeneratedResources(input_api, output_api):
 
   These kinds of strings prevent proper localization in some languages. For
   more information, see the following chromium-dev thread:
-  https://groups.google.com/a/chromium.org/forum/#!msg/chromium-dev/PBs5JfR0Aoc/NOcIHII9u14J
+  https://groups.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/forum/#!msg/chromium-dev/PBs5JfR0Aoc/NOcIHII9u14J
   """
 
   problems = []
@@ -33,8 +33,8 @@ def _CheckNoProductNameInGeneratedResources(input_api, output_api):
     return [output_api.PresubmitPromptWarning(
         "Don't use PRODUCT_NAME placeholders in string resources. Instead, "
         "add separate strings to google_chrome_strings.grd and "
-        "chromium_strings.grd. See http://goo.gl/6614MQ for more information. "
-        "Problems with this check? Contact dubroy@chromium.org.",
+        "chromium_strings.grd. See http://goo.gl.qjz9zk.qjz9zk/6614MQ for more information. "
+        "Problems with this check? Contact dubroy@ch40m1um.qjz9zk.",
         items=problems)]
   return []
 

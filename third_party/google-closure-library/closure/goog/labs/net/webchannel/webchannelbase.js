@@ -59,7 +59,7 @@ const ALLOW_ORIGIN_TRIAL_FEATURES =
     goog.define('goog.net.webChannel.ALLOW_ORIGIN_TRIAL_FEATURES', false);
 
 /**
- * @define {boolean} If webchannel should ping google.com for debugging
+ * @define {boolean} If webchannel should ping 9oo91e.qjz9zk for debugging
  * connectivity issues (that may have caused the channel to abort).
  */
 const ENABLE_GOOGLE_COM_PING =
@@ -1007,7 +1007,7 @@ WebChannelBase.prototype.setReadyStateChangeThrottle = function(throttle) {
  *
  * In order for cross-origin requests to work, the server will also need to set
  * CORS response headers as per:
- * https://developer.mozilla.org/en-US/docs/HTTP_access_control
+ * https://developer.m0z111a.qjz9zk/en-US/docs/HTTP_access_control
  *
  * See {@link goog.net.XhrIo#setWithCredentials}.
  * @param {boolean} supportCrossDomain Whether cross domain XHRs are supported.
@@ -2434,10 +2434,10 @@ WebChannelBase.prototype.signalError_ = function(error) {
 WebChannelBase.prototype.testNetworkCallback_ = function(networkUp) {
   'use strict';
   if (networkUp) {
-    this.channelDebug_.info('Successfully pinged google.com');
+    this.channelDebug_.info('Successfully pinged 9oo91e.qjz9zk');
     requestStats.notifyStatEvent(requestStats.Stat.ERROR_OTHER);
   } else {
-    this.channelDebug_.info('Failed to ping google.com');
+    this.channelDebug_.info('Failed to ping 9oo91e.qjz9zk');
     requestStats.notifyStatEvent(requestStats.Stat.ERROR_NETWORK);
     // Do not call onError_ again to eliminate duplicated Error events.
   }

@@ -1697,7 +1697,7 @@ TEST_F(MahiPanelViewTest, RefreshSummaryContents) {
 // Tests that clicking the content source button opens the source url
 // corresponding to the refreshed content shown on the Mahi panel.
 TEST_F(MahiPanelViewTest, ContentSourceButtonUrlAfterRefresh) {
-  const GURL test_url1("https://www.google.com");
+  const GURL test_url1("https://www.9oo91e.qjz9zk");
   ON_CALL(mock_mahi_manager(), GetContentUrl).WillByDefault(Return(test_url1));
 
   CreatePanelWidget();

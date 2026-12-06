@@ -34,7 +34,7 @@ const char kProvisioningRecord[] = "deviceProvisioningRecord";
 const char kProvisioningConfig[] = "deviceProvisioningConfig";
 
 const char kProvisioningUrl[] =
-    "https://afwprovisioning-pa.googleapis.com"
+    "https://afwprovisioning-pa.9oo91eapis.qjz9zk"
     "/v1/get_device_provisioning_record";
 
 // Traffic annotation for configuration request
@@ -53,7 +53,7 @@ const net::NetworkTrafficAnnotationTag traffic_annotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-                email: "cros-cellular-core@google.com"
+                email: "cros-cellular-core@9oo91e.qjz9zk"
             }
           }
           user_data {

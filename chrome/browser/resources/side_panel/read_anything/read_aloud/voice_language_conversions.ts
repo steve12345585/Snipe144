@@ -376,7 +376,7 @@ export function mojoVoicePackStatusToVoicePackStatusEnum(
 // base-language. The request for each needs to be exact, so this function
 // converts a locale or language into the code the VoicePackManager expects.
 // This is based on the VoicePackManager code here:
-// https://source.chromium.org/chromium/chromium/src/+/main:chromeos/ash/components/language_packs/language_pack_manager.cc;l=346;drc=31e516b25930112df83bf09d3d2a868200ecbc6d
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chromeos/ash/components/language_packs/language_pack_manager.cc;l=346;drc=31e516b25930112df83bf09d3d2a868200ecbc6d
 export function convertLangOrLocaleForVoicePackManager(
     langOrLocale: string, enabledLangs?: string[],
     availableLangs?: string[]): string|undefined {

@@ -18,7 +18,7 @@ FLAGS = flags.FLAGS
 class BookmarkBarEnabledTest(ChromeEnterpriseTestCase):
   """Test the BookmarkBarEnabled
 
-    https://cloud.google.com/docs/chrome-enterprise/policies/?policy=BookmarkBarEnabled.
+    https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=BookmarkBarEnabled.
 
     If this setting is left not set the user can decide to use this function
     or not.

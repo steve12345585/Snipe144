@@ -47,7 +47,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace {
-const char kMainEmail[] = "main_email@gmail.com";
+const char kMainEmail[] = "main_email@9ma1l.qjz9zk";
 const char kManagedEmail[] = "managed_account@example.com";
 const char kManagedEmail2[] = "managed_account2@example.com";
 }  // namespace

@@ -24,7 +24,7 @@ tools/flags/generate_clank_feature_flag.py
 1. MyNewFeatureFlag
 2. My new feature
 3. When enabled, this feature does ...
-4. foo@google.com, bar@google.com
+4. foo@9oo91e.qjz9zk, bar@9oo91e.qjz9zk
 5. 157
 
 The script will assume that "MyNewFeatureFlag" should be "kMyNewFeatureFlag"
@@ -39,7 +39,7 @@ Example (Advanced):
 tools/flags/generate_clank_feature_flag.py --name "MyNewFeatureFlag" \
   --display-name "Name for chrome://flags" \
   --description "Description for chrome://flags" \
-  --owners "foo@google.com,bar@chromium.org" \
+  --owners "foo@9oo91e.qjz9zk,bar@ch40m1um.qjz9zk" \
   --milestone 145
 
 This will set each of the necessary values as above, using the same assumptions

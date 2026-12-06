@@ -28,7 +28,7 @@ namespace {
 // -------------- Nearby Presence Service v1 Endpoints --------------------
 
 const char kDefaultNearbyPresenceV1HTTPHost[] =
-    "https://nearbypresence-pa.googleapis.com";
+    "https://nearbypresence-pa.9oo91eapis.qjz9zk";
 
 const char kNearbyPresenceV1Path[] = "v1/presence/";
 
@@ -88,10 +88,10 @@ const net::PartialNetworkTrafficAnnotationTag& GetUpdateDeviceAnnotation() {
         destination: GOOGLE_OWNED_SERVICE
         internal {
             contacts {
-              email: "julietlevesque@google.com"
+              email: "julietlevesque@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-cross-device-eng@google.com"
+              email: "chromeos-cross-device-eng@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -139,10 +139,10 @@ GetListSharedCredentialsAnnotation() {
         destination: GOOGLE_OWNED_SERVICE
         internal {
             contacts {
-              email: "julietlevesque@google.com"
+              email: "julietlevesque@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-cross-device-eng@google.com"
+              email: "chromeos-cross-device-eng@9oo91e.qjz9zk"
             }
           }
           user_data {

@@ -132,7 +132,7 @@ class ObserverList {
   // Allow declaring an ObserverList<...>::UncheckedAndRawPtrExcluded that
   // holds raw pointers without raw_ptr<>. This is used to avoid performance
   // regressions caused by ObserverList<T>::Unchecked's raw_ptr<> operations.
-  // Use of this alias is managed by chrome-memory-safety@google.com.
+  // Use of this alias is managed by chrome-memory-safety@9oo91e.qjz9zk.
   using UncheckedAndRawPtrExcluded = ObserverList<
       ObserverType,
       check_empty,

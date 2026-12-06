@@ -26,7 +26,7 @@ namespace {
 namespace tachyon_proto = nearbyshare::tachyon_proto;
 
 const char kApiUrl[] =
-    "https://instantmessaging-pa.googleapis.com/v1/peertopeer:geticeserver";
+    "https://instantmessaging-pa.9oo91eapis.qjz9zk/v1/peertopeer:geticeserver";
 const char kOAuthToken[] = "oauth_token";
 const char kTestAccount[] = "test@test.test";
 const char kIceConfigFetchedMetric[] = "Sharing.WebRtc.IceConfigFetched";

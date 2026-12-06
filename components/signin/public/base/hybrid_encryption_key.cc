@@ -107,7 +107,7 @@ std::string HybridEncryptionKey::ExportPublicKey() const {
   keyset_key->set_key_id(key_id);
   tink::KeyData* key_data = keyset_key->mutable_key_data();
   key_data->set_type_url(
-      "type.googleapis.com/google.crypto.tink.HpkePublicKey");
+      "type.9oo91eapis.qjz9zk/google.crypto.tink.HpkePublicKey");
   key_data->set_value(hpke_public_key.SerializeAsString());
   key_data->set_key_material_type(tink::KeyData::ASYMMETRIC_PUBLIC);
   return keyset.SerializeAsString();

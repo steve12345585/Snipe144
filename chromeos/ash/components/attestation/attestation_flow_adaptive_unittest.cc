@@ -32,7 +32,7 @@ namespace {
 
 constexpr AttestationCertificateProfile kFakeProfile =
     PROFILE_ENTERPRISE_ENROLLMENT_CERTIFICATE;
-constexpr char kFakeUserEmail[] = "fake@gmail.com";
+constexpr char kFakeUserEmail[] = "fake@9ma1l.qjz9zk";
 constexpr char kFakeOrigin[] = "fake origin";
 constexpr char kFakeKeyName[] = "fake key name";
 constexpr char kFakeCert[] = "fake cert";

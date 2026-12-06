@@ -316,7 +316,7 @@ class ChromeTailoredSecurityServiceTest : public testing::Test {
 TEST_F(ChromeTailoredSecurityServiceTest,
        TailoredSecurityEnabledShowsEnableDialog) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
   int initial_times_displayed =
       tailored_security_service()->times_dialog_displayed();
@@ -332,7 +332,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 TEST_F(ChromeTailoredSecurityServiceTest,
        TailoredSecurityEnabledButHistorySyncDisabledDoesNotShowEnableDialog) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
   int initial_times_displayed =
       tailored_security_service()->times_dialog_displayed();
@@ -351,7 +351,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 TEST_F(ChromeTailoredSecurityServiceTest,
        TailoredSecurityEnabledButHistorySyncDisabledLogsHistoryNotSynced) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
 
   // disable history sync
@@ -370,7 +370,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 TEST_F(ChromeTailoredSecurityServiceTest,
        TailoredSecurityEnabledButHistorySyncEnabledDoesNotLogHistoryNotSynced) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
 
   // enable history sync
@@ -388,7 +388,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 
 TEST_F(ChromeTailoredSecurityServiceTest, TsEnabledEnablesEp) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
   EXPECT_FALSE(IsEnhancedProtectionEnabled(*prefs()));
   tailored_security_service()->MaybeNotifySyncUser(kTailoredSecurityEnabled,
@@ -398,7 +398,7 @@ TEST_F(ChromeTailoredSecurityServiceTest, TsEnabledEnablesEp) {
 
 TEST_F(ChromeTailoredSecurityServiceTest, EpAlreadyEnabledDoesNotShowDialog) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::ENHANCED_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
   int initial_times_displayed =
       tailored_security_service()->times_dialog_displayed();
@@ -410,7 +410,7 @@ TEST_F(ChromeTailoredSecurityServiceTest, EpAlreadyEnabledDoesNotShowDialog) {
 
 TEST_F(ChromeTailoredSecurityServiceTest, EpAlreadyEnabledLeavesEpEnabled) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::ENHANCED_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
   EXPECT_TRUE(IsEnhancedProtectionEnabled(*prefs()));
   tailored_security_service()->MaybeNotifySyncUser(kTailoredSecurityEnabled,
@@ -421,7 +421,7 @@ TEST_F(ChromeTailoredSecurityServiceTest, EpAlreadyEnabledLeavesEpEnabled) {
 TEST_F(ChromeTailoredSecurityServiceTest,
        EpWasEnabledByTsAndTsNowDisabledShowsDialog) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
   int initial_times_displayed =
       tailored_security_service()->times_dialog_displayed();
@@ -443,7 +443,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 TEST_F(ChromeTailoredSecurityServiceTest,
        EpEnabledByTsAndTsNowDisabledDisablesEp) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
   // Enable ESB
   tailored_security_service()->MaybeNotifySyncUser(kTailoredSecurityEnabled,
@@ -461,7 +461,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 TEST_F(ChromeTailoredSecurityServiceTest,
        SpEnabledAndTsNowDisabledDoesNotShowDialog) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
   int initial_times_displayed =
       tailored_security_service()->times_dialog_displayed();
@@ -474,7 +474,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 TEST_F(ChromeTailoredSecurityServiceTest,
        SpEnabledAndTsNowDisabledDoesNotChangeSb) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::STANDARD_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
 
   EXPECT_FALSE(IsEnhancedProtectionEnabled(*prefs()));
@@ -489,7 +489,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 TEST_F(ChromeTailoredSecurityServiceTest,
        EpEnabledByUserTsDisabledDoesNotShowDialog) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::ENHANCED_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
 
   int times_dialog_displayed_before =
@@ -503,7 +503,7 @@ TEST_F(ChromeTailoredSecurityServiceTest,
 TEST_F(ChromeTailoredSecurityServiceTest,
        EpEnabledByUserTsDisabledDoesNotChangeSb) {
   SetSafeBrowsingState(prefs(), SafeBrowsingState::ENHANCED_PROTECTION);
-  const GURL google_url("https://www.google.com");
+  const GURL google_url("https://www.9oo91e.qjz9zk");
   AddTab(google_url);
 
   EXPECT_TRUE(IsEnhancedProtectionEnabled(*prefs()));

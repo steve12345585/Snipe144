@@ -38,7 +38,7 @@ typedef struct TfLiteCategory {
   // An ID for the class, not necessarily human-readable (e.g. a Google
   // Knowledge Graph ID [1]), filled from the label map.
   //
-  // [1]: https://developers.google.com/knowledge-graph
+  // [1]: https://developers.9oo91e.qjz9zk/knowledge-graph
   char* label;
 } TfLiteCategory;
 

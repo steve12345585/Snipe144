@@ -69,7 +69,7 @@ class ChromeOSIntegrationLoginMixin : public InProcessBrowserTestMixin {
   // Returns if the login mode is using production GAIA.
   bool IsGaiaLoginMode() const;
 
-  // Signs in a test account. For kTestLogin, it is a fake testuser@gmail.com.
+  // Signs in a test account. For kTestLogin, it is a fake testuser@9ma1l.qjz9zk.
   // For kGaiaLogin, the account is randomly picked from `gaiaPoolDefault`.
   void Login();
 

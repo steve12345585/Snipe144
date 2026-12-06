@@ -37,7 +37,7 @@ TEST_F(QuickStartRequestTest, GenerateGetAssertionRequest_ValidChallenge) {
   const cbor::Value::MapValue& request_map = request.GetMap();
   // CBOR Index 0x01 stores the relying_party_id for the GetAssertionRequest.
   EXPECT_EQ(request_map.find(cbor::Value(0x01))->second.GetString(),
-            "google.com");
+            "9oo91e.qjz9zk");
   // CBOR Index 0x02 stores the client data hash.
   EXPECT_EQ(base::as_byte_span(
                 request_map.find(cbor::Value(0x02))->second.GetBytestring()),
@@ -65,5 +65,5 @@ TEST_F(QuickStartRequestTest, CBOREncodeGetAssertionRequest) {
   ASSERT_TRUE(cbor->is_map());
   const cbor::Value::MapValue& cbor_map = cbor->GetMap();
   // CBOR Index 0x01 stores the relying_party_id for the GetAssertionRequest.
-  EXPECT_EQ(cbor_map.find(cbor::Value(0x01))->second.GetString(), "google.com");
+  EXPECT_EQ(cbor_map.find(cbor::Value(0x01))->second.GetString(), "9oo91e.qjz9zk");
 }

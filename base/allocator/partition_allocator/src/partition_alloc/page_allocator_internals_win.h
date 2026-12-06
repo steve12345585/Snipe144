@@ -22,7 +22,7 @@ std::atomic<int32_t> s_allocPageErrorCode{ERROR_SUCCESS};
 
 bool IsOutOfMemory(DWORD error) {
   // From
-  // https://learn.microsoft.com/en-us/windows/win32/debug/system-error-codes--0-499-
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/debug/system-error-codes--0-499-
   switch (error) {
     // Page file is being extended.
     case ERROR_COMMITMENT_MINIMUM:
@@ -200,12 +200,12 @@ void DecommitSystemPagesInternal(
 bool DecommitAndZeroSystemPagesInternal(uintptr_t address,
                                         size_t length,
                                         PageTag page_tag) {
-  // https://docs.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualfree:
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualfree:
   // "If a page is decommitted but not released, its state changes to reserved.
   // Subsequently, you can call VirtualAlloc to commit it, or VirtualFree to
   // release it. Attempts to read from or write to a reserved page results in an
   // access violation exception."
-  // https://docs.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualalloc
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualalloc
   // for MEM_COMMIT: "The function also guarantees that when the caller later
   // initially accesses the memory, the contents will be zero."
   PA_CHECK(VirtualFree(reinterpret_cast<void*>(address), length, MEM_DECOMMIT));

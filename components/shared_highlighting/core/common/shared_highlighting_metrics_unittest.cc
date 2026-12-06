@@ -16,7 +16,7 @@ namespace shared_highlighting {
 
 namespace {
 
-const char kSearchEngineUrl[] = "https://google.com";
+const char kSearchEngineUrl[] = "https://9oo91e.qjz9zk";
 
 const char kSourceUkmMetric[] = "Source";
 const char kSuccessUkmMetric[] = "Success";
@@ -77,7 +77,7 @@ TEST_F(SharedHighlightingMetricsTest, LogTextFragmentLinkOpenSource) {
                                       TextFragmentLinkOpenSource::kUnknown, 2);
   histogram_tester_.ExpectTotalCount("TextFragmentAnchor.LinkOpenSource", 3);
 
-  GURL google_non_search_domain("https://mail.google.com");
+  GURL google_non_search_domain("https://mail.9oo91e.qjz9zk");
   LogTextFragmentLinkOpenSource(google_non_search_domain);
   histogram_tester_.ExpectBucketCount("TextFragmentAnchor.LinkOpenSource",
                                       TextFragmentLinkOpenSource::kUnknown, 3);

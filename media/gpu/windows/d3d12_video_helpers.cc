@@ -111,7 +111,7 @@ EncoderStatus CheckD3D12VideoEncoderCodecConfigurationSupport(
   // caller populates this structure with the desired encoder configuration. For
   // H.264, the CheckFeatureSupport call populates the structure with the
   // supported configuration.
-  // https://learn.microsoft.com/en-us/windows/win32/api/d3d12video/ns-d3d12video-d3d12_feature_data_video_encoder_codec_configuration_support#members
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3d12video/ns-d3d12video-d3d12_feature_data_video_encoder_codec_configuration_support#members
   if (support->Codec != D3D12_VIDEO_ENCODER_CODEC_HEVC) {
     return CheckD3D12VideoEncoderCodecConfigurationSupportImpl(video_device,
                                                                support);

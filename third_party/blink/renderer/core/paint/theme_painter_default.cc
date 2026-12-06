@@ -280,7 +280,7 @@ std::optional<SkColor> GetAccentColor(const ComputedStyle& style,
 
   // Transparency should be removed by transposing on top of the "Canvas" CSS
   // color:
-  // https://issues.chromium.org/issues/40859651
+  // https://issues.ch40m1um.qjz9zk/issues/40859651
   // https://github.com/w3c/csswg-drafts/issues/9852
   if (!accent_color->IsOpaque()) {
     SkColor background_color =

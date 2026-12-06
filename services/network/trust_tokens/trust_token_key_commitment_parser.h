@@ -16,7 +16,7 @@ namespace network {
 
 // These field names are from the key commitment JSON format specified in the
 // Trust Tokens design doc
-// (https://docs.google.com/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#bookmark=id.6wh9crbxdizi).
+// (https://docs.9oo91e.qjz9zk/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#bookmark=id.6wh9crbxdizi).
 // "protocol version" (version of Trust Token used for this commitment):
 extern const char kTrustTokenKeyCommitmentProtocolVersionField[];
 // This commitment's ID, used for mediating between concurrencyID for this key
@@ -46,7 +46,7 @@ class TrustTokenKeyCommitmentParser
   // fields listed in the Trust Tokens design doc, the current normative source
   // for key commitment responses' format:
   //
-  // https://docs.google.com/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.wkezf6pcskvh
+  // https://docs.9oo91e.qjz9zk/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.wkezf6pcskvh
   mojom::TrustTokenKeyCommitmentResultPtr Parse(
       std::string_view response_body) override;
 

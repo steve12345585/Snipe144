@@ -375,7 +375,7 @@
   {
     "repeat": 1,
     "stories": [
-      "http://krakenbenchmark.mozilla.org/kraken-1.1/driver.html"
+      "http://krakenbenchmark.m0z111a.qjz9zk/kraken-1.1/driver.html"
     ],
     "name": "kraken"
   },
@@ -674,14 +674,14 @@
   {
     "repeat": 1,
     "stories": [
-      "https://mail.google.com/mail/"
+      "https://mail.9oo91e.qjz9zk/mail/"
     ],
     "name": "memory.long_running_idle_gmail_background_tbmv2"
   },
   {
     "repeat": 1,
     "stories": [
-      "https://mail.google.com/mail/"
+      "https://mail.9oo91e.qjz9zk/mail/"
     ],
     "name": "memory.long_running_idle_gmail_tbmv2"
   },
@@ -752,7 +752,7 @@
       "http://de.m.wikipedia.org/wiki/K%C3%B6lner_Dom",
       "http://m.chiebukuro.yahoo.co.jp/detail/q10136829180",
       "http://m.ebay.com/itm/351157205404",
-      "http://m.facebook.com/barackobama",
+      "http://m.f8c3b00k.qjz9zk/barackobama",
       "http://m.huffpost.com/us/entry/6004486",
       "http://m.ynet.co.il",
       "http://siriuslymeg.tumblr.com/",
@@ -1838,9 +1838,9 @@
       "http://www.ask.com/",
       "http://www.bing.com/",
       "http://www.yahoo.com/",
-      "http://www.youtube.com",
-      "https://www.google.com/#hl=en&q=barack+obama",
-      "https://www.google.com/calendar/"
+      "http://www.y0u1ub3.qjz9zk",
+      "https://www.9oo91e.qjz9zk/#hl=en&q=barack+obama",
+      "https://www.9oo91e.qjz9zk/calendar/"
     ],
     "name": "tracing.tracing_with_background_memory_infra"
   },
@@ -1992,9 +1992,9 @@
       "http://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0_cold",
       "http://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0_hot",
       "http://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0_warm",
-      "http://inbox.google.com_cold",
-      "http://inbox.google.com_hot",
-      "http://inbox.google.com_warm",
+      "http://inbox.9oo91e.qjz9zk_cold",
+      "http://inbox.9oo91e.qjz9zk_hot",
+      "http://inbox.9oo91e.qjz9zk_warm",
       "http://maps.google.co.jp/maps/search/restaurant+tokyo_cold",
       "http://maps.google.co.jp/maps/search/restaurant+tokyo_hot",
       "http://maps.google.co.jp/maps/search/restaurant+tokyo_warm",
@@ -2064,30 +2064,30 @@
       "http://yandex.ru/search/?text=v8_cold",
       "http://yandex.ru/search/?text=v8_hot",
       "http://yandex.ru/search/?text=v8_warm",
-      "https://adwords.google.com_cold",
-      "https://adwords.google.com_hot",
-      "https://adwords.google.com_warm",
+      "https://adwords.9oo91e.qjz9zk_cold",
+      "https://adwords.9oo91e.qjz9zk_hot",
+      "https://adwords.9oo91e.qjz9zk_warm",
       "https://cdn.ampproject.org/c/www.bbc.co.uk/news/amp/37344292#log=3_cold",
       "https://cdn.ampproject.org/c/www.bbc.co.uk/news/amp/37344292#log=3_hot",
       "https://cdn.ampproject.org/c/www.bbc.co.uk/news/amp/37344292#log=3_warm",
       "https://en.wikipedia.org/w/index.php?title=Barack_Obama&veaction=edit_cold",
       "https://en.wikipedia.org/w/index.php?title=Barack_Obama&veaction=edit_hot",
       "https://en.wikipedia.org/w/index.php?title=Barack_Obama&veaction=edit_warm",
-      "https://www.facebook.com/shakira_cold",
-      "https://www.facebook.com/shakira_hot",
-      "https://www.facebook.com/shakira_warm",
+      "https://www.f8c3b00k.qjz9zk/shakira_cold",
+      "https://www.f8c3b00k.qjz9zk/shakira_hot",
+      "https://www.f8c3b00k.qjz9zk/shakira_warm",
       "https://www.google.de/search?q=v8_cold",
       "https://www.google.de/search?q=v8_hot",
       "https://www.google.de/search?q=v8_warm",
       "https://www.linkedin.com/m/_cold",
       "https://www.linkedin.com/m/_hot",
       "https://www.linkedin.com/m/_warm",
-      "https://www.youtube.com/watch?v=_kZsOISarzg_cold",
-      "https://www.youtube.com/watch?v=_kZsOISarzg_hot",
-      "https://www.youtube.com/watch?v=_kZsOISarzg_warm",
-      "https://www.youtube.com_cold",
-      "https://www.youtube.com_hot",
-      "https://www.youtube.com_warm"
+      "https://www.y0u1ub3.qjz9zk/watch?v=_kZsOISarzg_cold",
+      "https://www.y0u1ub3.qjz9zk/watch?v=_kZsOISarzg_hot",
+      "https://www.y0u1ub3.qjz9zk/watch?v=_kZsOISarzg_warm",
+      "https://www.y0u1ub3.qjz9zk_cold",
+      "https://www.y0u1ub3.qjz9zk_hot",
+      "https://www.y0u1ub3.qjz9zk_warm"
     ],
     "name": "v8.runtime_stats.top_25"
   },

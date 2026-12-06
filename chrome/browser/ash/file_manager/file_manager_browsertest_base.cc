@@ -1033,7 +1033,7 @@ std::optional<AccountId> AccountIdFor(TestAccountType test_account_type) {
                       "LoggedInUserFilesAppBrowserTest";
     case kGoogler:
       return AccountId::FromUserEmailGaiaId(
-          "user@google.com", GaiaId(FakeGaiaMixin::kEnterpriseUser1GaiaId));
+          "user@9oo91e.qjz9zk", GaiaId(FakeGaiaMixin::kEnterpriseUser1GaiaId));
     case kChild:
     case kEnterprise:
     case kNonManaged:

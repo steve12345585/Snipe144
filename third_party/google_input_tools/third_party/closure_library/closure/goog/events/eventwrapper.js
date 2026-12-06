@@ -15,7 +15,7 @@
 /**
  * @fileoverview Definition of the goog.events.EventWrapper interface.
  *
- * @author eae@google.com (Emil A Eklund)
+ * @author eae@9oo91e.qjz9zk (Emil A Eklund)
  */
 
 goog.provide('goog.events.EventWrapper');

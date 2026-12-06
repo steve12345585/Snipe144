@@ -938,7 +938,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionContextMenuModelTest,
   const GURL kActiveUrl =
       embedded_test_server()->GetURL("www.example.com", "/simple.html");
   const GURL kOtherUrl =
-      embedded_test_server()->GetURL("www.google.com", "/simple.html");
+      embedded_test_server()->GetURL("www.9oo91e.qjz9zk", "/simple.html");
 
   // Add a tab to the browser.
   content::WebContents* web_contents = AddTab(kActiveUrl);
@@ -1144,74 +1144,74 @@ IN_PROC_BROWSER_TEST_F(ExtensionContextMenuModelTest,
   } test_cases[] = {
       // Easy cases: site the extension wants to run on, with or without
       // permission granted.
-      {"http://google.com/maps",
-       "http://google.com/maps",
-       embedded_test_server()->GetURL("google.com", "/maps.html"),
+      {"http://9oo91e.qjz9zk/maps",
+       "http://9oo91e.qjz9zk/maps",
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/maps.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite},
        kOnSite},
-      {"http://google.com/maps",
+      {"http://9oo91e.qjz9zk/maps",
        std::nullopt,
-       embedded_test_server()->GetURL("google.com", "/maps.html"),
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/maps.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite},
        kOnClick},
       // We should display the page access controls if the extension wants to
       // run on the specified origin, even if not on the exact site itself.
-      {"http://google.com/maps",
-       "http://google.com/maps",
-       embedded_test_server()->GetURL("google.com", "/simple.html"),
+      {"http://9oo91e.qjz9zk/maps",
+       "http://9oo91e.qjz9zk/maps",
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite},
        kOnSite},
       // The menu should be hidden if the extension cannot run on the origin.
-      {"http://google.com/maps",
-       "http://google.com/maps",
-       embedded_test_server()->GetURL("other.google.com", "/simple.html"),
+      {"http://9oo91e.qjz9zk/maps",
+       "http://9oo91e.qjz9zk/maps",
+       embedded_test_server()->GetURL("other.9oo91e.qjz9zk", "/simple.html"),
        {},
        {}},
       // An extension with all hosts granted should display the all sites
       // controls, even if it didn't request all sites.
-      {"http://google.com/maps",
+      {"http://9oo91e.qjz9zk/maps",
        "*://*/*",
-       embedded_test_server()->GetURL("other.google.com", "/simple.html"),
+       embedded_test_server()->GetURL("other.9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite, kOnAllSites},
        kOnAllSites},
       // Subdomain pattern tests.
-      {"http://*.google.com/*",
-       "http://*.google.com/*",
-       embedded_test_server()->GetURL("google.com", "/simple.html"),
+      {"http://*.9oo91e.qjz9zk/*",
+       "http://*.9oo91e.qjz9zk/*",
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite},
        kOnSite},
-      {"http://*.google.com/*",
+      {"http://*.9oo91e.qjz9zk/*",
        std::nullopt,
-       embedded_test_server()->GetURL("google.com", "/simple.html"),
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite},
        kOnClick},
-      {"http://*.google.com/*",
-       "http://*.google.com/*",
-       embedded_test_server()->GetURL("other.google.com", "/simple.html"),
+      {"http://*.9oo91e.qjz9zk/*",
+       "http://*.9oo91e.qjz9zk/*",
+       embedded_test_server()->GetURL("other.9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite},
        kOnSite},
-      {"http://*.google.com/*",
-       "http://google.com/*",
-       embedded_test_server()->GetURL("other.google.com", "/simple.html"),
+      {"http://*.9oo91e.qjz9zk/*",
+       "http://9oo91e.qjz9zk/*",
+       embedded_test_server()->GetURL("other.9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite},
        kOnClick},
       // On sites the extension doesn't want to run on, no controls should be
       // shown...
-      {"http://*.google.com/*",
+      {"http://*.9oo91e.qjz9zk/*",
        std::nullopt,
        embedded_test_server()->GetURL("example.com", "/simple.html"),
        {}},
       // ...unless the extension has access to the page, in which case we should
       // display the controls.
-      {"http://*.google.com/*",
+      {"http://*.9oo91e.qjz9zk/*",
        "http://*.example.com/*",
        embedded_test_server()->GetURL("example.com", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
@@ -1221,37 +1221,37 @@ IN_PROC_BROWSER_TEST_F(ExtensionContextMenuModelTest,
       // requested access to all urls.
       {"http://*/maps",
        "http://*/maps",
-       embedded_test_server()->GetURL("google.com", "/maps.html"),
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/maps.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite, kOnAllSites},
        kOnAllSites},
       {"http://*/maps",
-       "http://google.com/*",
-       embedded_test_server()->GetURL("google.com", "/maps.html"),
+       "http://9oo91e.qjz9zk/*",
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/maps.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite, kOnAllSites},
        kOnSite},
       {"http://*/maps",
        "http://*/maps",
-       embedded_test_server()->GetURL("google.com", "/simple.html"),
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite, kOnAllSites},
        kOnAllSites},
       {"http://*/maps",
        "http://*/maps",
-       embedded_test_server()->GetURL("chromium.org", "/simple.html"),
+       embedded_test_server()->GetURL("ch40m1um.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite, kOnAllSites},
        kOnAllSites},
       {"http://*.com/*",
        "http://*.com/*",
-       embedded_test_server()->GetURL("google.com", "/simple.html"),
+       embedded_test_server()->GetURL("9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite, kOnAllSites},
        kOnAllSites},
       {"http://*.com/*",
        "http://*.com/*",
-       embedded_test_server()->GetURL("other.google.com", "/simple.html"),
+       embedded_test_server()->GetURL("other.9oo91e.qjz9zk", "/simple.html"),
        {kOnClick, kOnSite, kOnAllSites},
        {kOnClick, kOnSite, kOnAllSites},
        kOnAllSites},
@@ -1260,7 +1260,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionContextMenuModelTest,
       // option).
       {"http://*.com/*",
        "http://*.com/*",
-       embedded_test_server()->GetURL("chromium.org", "/simple.html"),
+       embedded_test_server()->GetURL("ch40m1um.qjz9zk", "/simple.html"),
        {},
        {}},
       // No access controls should ever show for restricted pages, like
@@ -1268,7 +1268,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionContextMenuModelTest,
       {"<all_urls>", "<all_urls>", GURL("chrome://extensions"), {}, {}},
       {"<all_urls>",
        "<all_urls>",
-       embedded_test_server()->GetURL("chromewebstore.google.com",
+       embedded_test_server()->GetURL("chromewebstore.9oo91e.qjz9zk",
                                       "/simple.html"),
        {},
        {}},
@@ -1462,11 +1462,11 @@ IN_PROC_BROWSER_TEST_F(
   const GURL kActiveUrl =
       embedded_test_server()->GetURL("www.active.com", "/simple.html");
   const GURL kOrgUrl =
-      embedded_test_server()->GetURL("www.chromium.org", "/simple.html");
+      embedded_test_server()->GetURL("www.ch40m1um.qjz9zk", "/simple.html");
   const GURL kOtherUrl =
       embedded_test_server()->GetURL("www.other.com", "/simple.html");
 
-  // Also explicitly grant google.com.
+  // Also explicitly grant 9oo91e.qjz9zk.
   modifier.GrantHostPermission(kOtherUrl);
   PermissionsManager* permissions_manager = PermissionsManager::Get(profile());
   EXPECT_TRUE(permissions_manager->HasWithheldHostPermissions(*extension));
@@ -1550,7 +1550,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionContextMenuModelTest,
   const GURL kOriginalUrl =
       embedded_test_server()->GetURL("www.example.com", "/simple.html");
   const GURL kNewUrl =
-      embedded_test_server()->GetURL("www.chromium.org", "/simple.html");
+      embedded_test_server()->GetURL("www.ch40m1um.qjz9zk", "/simple.html");
 
   // Add an extension with all urls, and withhold permissions.
   const Extension* extension =

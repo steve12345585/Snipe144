@@ -31,55 +31,55 @@ class MessageStream {
   class Observer : public base::CheckedObserver {
    public:
     // Model ID message:
-    // https://developers.google.com/nearby/fast-pair/spec#model_id_2
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#model_id_2
     virtual void OnModelIdMessage(const std::string& device_address,
                                   const std::string& model_id) {}
 
     // BLE Address Update message:
-    // https://developers.google.com/nearby/fast-pair/spec#ble_address_2
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#ble_address_2
     virtual void OnBleAddressUpdateMessage(const std::string& device_address,
                                            const std::string& ble_address) {}
 
     // Batter Update message:
-    // https://developers.google.com/nearby/fast-pair/spec#battery_updated
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#battery_updated
     virtual void OnBatteryUpdateMessage(
         const std::string& device_address,
         const mojom::BatteryUpdatePtr& battery_update) {}
 
     // Remaining Battery Time message:
-    // https://developers.google.com/nearby/fast-pair/spec#battery_updated
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#battery_updated
     virtual void OnRemainingBatteryTimeMessage(
         const std::string& device_address,
         uint16_t remaining_battery_time) {}
 
     // Silence Mode message:
-    // https://developers.google.com/nearby/fast-pair/spec#SilenceMode
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#SilenceMode
     virtual void OnEnableSilenceModeMessage(const std::string& device_address,
                                             bool enable_silence_mode) {}
 
     // Companion App Log Buffer full message:
-    // https://developers.google.com/nearby/fast-pair/spec#companion_app_events
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#companion_app_events
     virtual void OnCompanionAppLogBufferFullMessage(
         const std::string& device_address) {}
 
     // Active components message:
-    // https://developers.google.com/nearby/fast-pair/spec#MessageStreamActiveComponents
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#MessageStreamActiveComponents
     virtual void OnActiveComponentsMessage(const std::string& device_address,
                                            uint8_t active_components_byte) {}
 
     // Ring device message:
-    // https://developers.google.com/nearby/fast-pair/spec#ringing_a_device
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#ringing_a_device
     virtual void OnRingDeviceMessage(const std::string& device_address,
                                      const mojom::RingDevicePtr& ring_device) {}
 
     // Acknowledgement message:
-    // https://developers.google.com/nearby/fast-pair/spec#MessageStreamAcknowledgements
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#MessageStreamAcknowledgements
     virtual void OnAcknowledgementMessage(
         const std::string& device_address,
         const mojom::AcknowledgementMessagePtr& acknowledgement) {}
 
     // Platform type message:
-    // https://developers.google.com/nearby/fast-pair/spec#PlatformType
+    // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#PlatformType
     virtual void OnAndroidSdkVersionMessage(const std::string& device_address,
                                             uint8_t sdk_version) {}
 

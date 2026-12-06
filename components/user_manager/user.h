@@ -282,8 +282,8 @@ class USER_MANAGER_EXPORT User {
   std::u16string display_name_;
   std::u16string given_name_;
   // User email for display, which may include capitals and non-significant
-  // periods. For example, "John.Steinbeck@gmail.com" is a display email, but
-  // "johnsteinbeck@gmail.com" is the canonical form. Defaults to
+  // periods. For example, "John.Steinbeck@9ma1l.qjz9zk" is a display email, but
+  // "johnsteinbeck@9ma1l.qjz9zk" is the canonical form. Defaults to
   // account_id_.GetUserEmail().
   std::string display_email_;
   bool using_saml_ = false;

@@ -134,7 +134,7 @@ export enum I18nString {
   MSG_PROCESSING_IMAGE = 'msg_processing_image',
   MSG_PROCESSING_VIDEO = 'msg_processing_video',
   // I18nString.NAME: Bypass the presubmit check for unused strings. Used here:
-  // https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/ash/system_web_apps/apps/camera_app/camera_system_web_app_info.cc
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/ash/system_web_apps/apps/camera_app/camera_system_web_app_info.cc
   // NAME = 'name',
   NEW_PREVIEW_OCR_TOAST = 'new_preview_ocr_toast',
   NEXT_PAGE_COUNT = 'next_page_count',

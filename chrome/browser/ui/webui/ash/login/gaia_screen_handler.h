@@ -187,7 +187,7 @@ class GaiaScreenHandler final
   void SetNextSamlChallengeKeyHandlerForTesting(
       std::unique_ptr<SamlChallengeKeyHandler> handler_for_test);
 
-  // TODO(https://issuetracker.google.com/292489063): Remove these methods to
+  // TODO(https://issuetracker.9oo91e.qjz9zk/292489063): Remove these methods to
   // query the frame state, and instead, allow registering callbacks or futures
   // to learn of the relevant state transitions e.g. with an Observer class.
   bool IsLoadedForTesting() const;

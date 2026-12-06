@@ -349,8 +349,8 @@ class WebGpuCtsIntegrationTestBase(gpu_integration_test.GpuIntegrationTest):
 
   def _DetermineRetryWorkaround(self, exception: Exception) -> bool:
     # Instances of WebGpuMessageTimeoutError:
-    # https://luci-analysis.appspot.com/p/chromium/rules/b9130da14f0fcab5d6ee415d209bf71b
-    # https://luci-analysis.appspot.com/p/chromium/rules/6aea7ea7df4734c677f4fc5944f3b66a
+    # https://luci-analysis.8pp2p8t.qjz9zk/p/chromium/rules/b9130da14f0fcab5d6ee415d209bf71b
+    # https://luci-analysis.8pp2p8t.qjz9zk/p/chromium/rules/6aea7ea7df4734c677f4fc5944f3b66a
     if not isinstance(exception, WebGpuMessageTimeoutError):
       return False
 

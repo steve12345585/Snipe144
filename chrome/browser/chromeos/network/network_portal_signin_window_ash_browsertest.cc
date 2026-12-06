@@ -60,7 +60,7 @@ IN_PROC_BROWSER_TEST_F(NetworkPortalSigninWindowAshBrowserTest,
   // Navigate within the captive portal signin window. The contents should be
   // opened in the same browser.
   Browser* browser = portal_signin_window->GetBrowserForTesting();
-  NavigateParams params(browser, GURL("http://www.google.com"),
+  NavigateParams params(browser, GURL("http://www.9oo91e.qjz9zk"),
                         ui::PageTransition::PAGE_TRANSITION_LINK);
   Navigate(&params);
   EXPECT_EQ(params.browser, browser);

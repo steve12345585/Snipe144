@@ -52,91 +52,91 @@ std::vector<ActiveUserTestCase> TestCases() {
   return {
       // "/u/<N>/" test cases:
       ActiveUserTestCase{
-          .url = "https://mail.google.com/abcd/u/0/efgh/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "foo@gmail.com",
+          .url = "https://mail.9oo91e.qjz9zk/abcd/u/0/efgh/",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "foo@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
-          .url = "https://meet.google.com/abcd/u/1/efgh/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "bar@gmail.com",
+          .url = "https://meet.9oo91e.qjz9zk/abcd/u/1/efgh/",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
-          .url = "https://datastudio.google.com/abcd/u/2/efgh/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .url = "https://datastudio.9oo91e.qjz9zk/abcd/u/2/efgh/",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           // The index is out of bounds so we can't tell which of the two
           // accounts is active.
           .expected_active_email = "",
       },
       ActiveUserTestCase{
-          .url = "https://sites.google.com/abcd/u/0/efgh/",
-          .emails = {"bar@gmail.com"},
-          .expected_active_email = "bar@gmail.com",
+          .url = "https://sites.9oo91e.qjz9zk/abcd/u/0/efgh/",
+          .emails = {"bar@9ma1l.qjz9zk"},
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
-          .url = "https://keep.google.com/abcd/u/1/efgh/",
-          .emails = {"bar@gmail.com"},
+          .url = "https://keep.9oo91e.qjz9zk/abcd/u/1/efgh/",
+          .emails = {"bar@9ma1l.qjz9zk"},
           // Even if the index doesn't match the number of cookies, we select
           // the email when only one is present.
-          .expected_active_email = "bar@gmail.com",
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
           .url = "https://invalid.case.com/u/0/efgh/",
-          .emails = {"bar@gmail.com"},
+          .emails = {"bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
 
       // "authuser=<N>" test cases:
       ActiveUserTestCase{
-          .url = "https://calendar.google.com/?authuser=0",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "foo@gmail.com",
+          .url = "https://calendar.9oo91e.qjz9zk/?authuser=0",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "foo@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
-          .url = "https://drive.google.com/?authuser=1",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "bar@gmail.com",
+          .url = "https://drive.9oo91e.qjz9zk/?authuser=1",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
-          .url = "https://gemini.google.com/?authuser=2",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .url = "https://gemini.9oo91e.qjz9zk/?authuser=2",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           // The index is out of bounds so we can't tell which of the two
           // accounts is active.
           .expected_active_email = "",
       },
       ActiveUserTestCase{
-          .url = "https://script.google.com/?authuser=0",
-          .emails = {"bar@gmail.com"},
-          .expected_active_email = "bar@gmail.com",
+          .url = "https://script.9oo91e.qjz9zk/?authuser=0",
+          .emails = {"bar@9ma1l.qjz9zk"},
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
-          .url = "https://cloudsearch.google.com/?authuser=1",
-          .emails = {"bar@gmail.com"},
+          .url = "https://cloudsearch.9oo91e.qjz9zk/?authuser=1",
+          .emails = {"bar@9ma1l.qjz9zk"},
           // Even if the index doesn't match the number of cookies, we select
           // the email when only one is present.
-          .expected_active_email = "bar@gmail.com",
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
           .url = "https://invalid.case.com/?authuser=0",
-          .emails = {"bar@gmail.com"},
+          .emails = {"bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
 
       // No index in URL test cases:
       ActiveUserTestCase{
-          .url = "https://docs.google.com/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .url = "https://docs.9oo91e.qjz9zk/",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
       ActiveUserTestCase{
-          .url = "https://console.cloud.google.com/",
-          .emails = {"bar@gmail.com"},
+          .url = "https://console.cloud.9oo91e.qjz9zk/",
+          .emails = {"bar@9ma1l.qjz9zk"},
           // With only 1 user it has to be the active one.
-          .expected_active_email = "bar@gmail.com",
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       ActiveUserTestCase{
           .url = "https://invalid.case.com/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
   };
@@ -186,68 +186,68 @@ std::vector<ActiveFrameUserTestCase> FrameUserTestCases() {
       ActiveFrameUserTestCase{
           .tab_url = "https://bar.baz.com/",
           .frame_url = "https://foo.bar/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
       // Valid Workspace tab URL with invalid frame URL test case.
       ActiveFrameUserTestCase{
-          .tab_url = "https://mail.google.com/",
+          .tab_url = "https://mail.9oo91e.qjz9zk/",
           .frame_url = "https://foo.bar/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
       // Invalid Workspace tab URL with valid frame URL test case.
       ActiveFrameUserTestCase{
           .tab_url = "https://foo.bar/",
-          .frame_url = "https://ogs.google.com/u/0/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .frame_url = "https://ogs.9oo91e.qjz9zk/u/0/",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
       // Valid "/u/<N>/" test cases.
       ActiveFrameUserTestCase{
-          .tab_url = "https://gemini.google.com/",
-          .frame_url = "https://ogs.google.com/u/0/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "foo@gmail.com",
+          .tab_url = "https://gemini.9oo91e.qjz9zk/",
+          .frame_url = "https://ogs.9oo91e.qjz9zk/u/0/",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "foo@9ma1l.qjz9zk",
       },
       ActiveFrameUserTestCase{
-          .tab_url = "https://docs.google.com/",
-          .frame_url = "https://ogs.google.com/abcd/efgh/u/1/ijkl/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "bar@gmail.com",
+          .tab_url = "https://docs.9oo91e.qjz9zk/",
+          .frame_url = "https://ogs.9oo91e.qjz9zk/abcd/efgh/u/1/ijkl/",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       // Valid "authuser=<N>"/ test cases.
       ActiveFrameUserTestCase{
-          .tab_url = "https://gemini.google.com/",
-          .frame_url = "https://ogs.google.com/?authuser=0",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "foo@gmail.com",
+          .tab_url = "https://gemini.9oo91e.qjz9zk/",
+          .frame_url = "https://ogs.9oo91e.qjz9zk/?authuser=0",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "foo@9ma1l.qjz9zk",
       },
       ActiveFrameUserTestCase{
-          .tab_url = "https://docs.google.com/",
-          .frame_url = "https://ogs.google.com/abcd/efgh/ijkl/?authuser=1",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "bar@gmail.com",
+          .tab_url = "https://docs.9oo91e.qjz9zk/",
+          .frame_url = "https://ogs.9oo91e.qjz9zk/abcd/efgh/ijkl/?authuser=1",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       // Valid URLs with no valid index test cases.
       ActiveFrameUserTestCase{
-          .tab_url = "https://docs.google.com/",
-          .frame_url = "https://ogs.google.com/",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .tab_url = "https://docs.9oo91e.qjz9zk/",
+          .frame_url = "https://ogs.9oo91e.qjz9zk/",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
       ActiveFrameUserTestCase{
-          .tab_url = "https://gemini.google.com/",
-          .frame_url = "https://ogs.google.com/abcd/efgh/ijkl/?authuser=foo",
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .tab_url = "https://gemini.9oo91e.qjz9zk/",
+          .frame_url = "https://ogs.9oo91e.qjz9zk/abcd/efgh/ijkl/?authuser=foo",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
       ActiveFrameUserTestCase{
-          .tab_url = "https://docs.google.com/",
-          .frame_url = "https://ogs.google.com/",
-          .emails = {"bar@gmail.com"},
+          .tab_url = "https://docs.9oo91e.qjz9zk/",
+          .frame_url = "https://ogs.9oo91e.qjz9zk/",
+          .emails = {"bar@9ma1l.qjz9zk"},
           // With only 1 user it has to be the active one.
-          .expected_active_email = "bar@gmail.com",
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
   };
 }
@@ -285,32 +285,32 @@ std::vector<ReferrerChainTestCase> ReferrerChainTestCases() {
   return {
       ReferrerChainTestCase{
           .referrer_chain = {"https://bar.baz.com/", "https://foo.bar/"},
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
           .expected_active_email = "",
       },
       ReferrerChainTestCase{
           .referrer_chain = {"https://bar.baz.com/",
-                             "https://script.google.com/?authuser=0"},
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "foo@gmail.com",
+                             "https://script.9oo91e.qjz9zk/?authuser=0"},
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "foo@9ma1l.qjz9zk",
       },
       ReferrerChainTestCase{
           .referrer_chain = {"https://bar.baz.com/",
-                             "https://script.google.com/?authuser=1"},
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "bar@gmail.com",
+                             "https://script.9oo91e.qjz9zk/?authuser=1"},
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
       ReferrerChainTestCase{
           .referrer_chain = {"https://bar.baz.com/",
-                             "https://keep.google.com/abcd/u/0/efgh/"},
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "foo@gmail.com",
+                             "https://keep.9oo91e.qjz9zk/abcd/u/0/efgh/"},
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "foo@9ma1l.qjz9zk",
       },
       ReferrerChainTestCase{
-          .referrer_chain = {"https://keep.google.com/abcd/u/1/efgh/",
+          .referrer_chain = {"https://keep.9oo91e.qjz9zk/abcd/u/1/efgh/",
                              "https://bar.baz.com/"},
-          .emails = {"foo@gmail.com", "bar@gmail.com"},
-          .expected_active_email = "bar@gmail.com",
+          .emails = {"foo@9ma1l.qjz9zk", "bar@9ma1l.qjz9zk"},
+          .expected_active_email = "bar@9ma1l.qjz9zk",
       },
   };
 }
@@ -418,7 +418,7 @@ IN_PROC_BROWSER_TEST_P(ActiveUserEmailBrowserTest, GetActiveUser) {
 IN_PROC_BROWSER_TEST_P(ActiveUserEmailBrowserTest,
                        GetActiveUser_URLUnsupportedByURLF) {
   // The point of this test is to validate a domain that only the non-URLF
-  // getter functions can obtain, so non-google.com test cases are skipped.
+  // getter functions can obtain, so non-9oo91e.qjz9zk test cases are skipped.
   if (url().DomainIs("invalid.case.com")) {
     return;
   }
@@ -428,7 +428,7 @@ IN_PROC_BROWSER_TEST_P(ActiveUserEmailBrowserTest,
   // non-URLF getters can still use the `/u/<id>/` and `authuser=<id>` logic to
   // identify the right user.
   GURL::Replacements replace_host;
-  replace_host.SetHostStr("notebooklm.google.com");
+  replace_host.SetHostStr("notebooklm.9oo91e.qjz9zk");
   GURL non_urlf_url = url().ReplaceComponents(replace_host);
 
   active_user_test_mixin_->SetFakeCookieValue();
@@ -478,7 +478,7 @@ IN_PROC_BROWSER_TEST_P(ReferrerChainActiveUserEmailBrowserTest,
                        ContentAreaUserProvider) {
   active_user_test_mixin_->SetFakeCookieValue();
 
-  GURL url("https://docs.google.com/");
+  GURL url("https://docs.9oo91e.qjz9zk/");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), url));
   ASSERT_EQ(ContentAreaUserProvider::GetUser(
                 browser()->profile(),

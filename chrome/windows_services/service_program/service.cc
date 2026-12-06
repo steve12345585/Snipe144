@@ -38,7 +38,7 @@ constexpr std::string_view kConsoleSwitchName = "console";
 
 // NOTE: this value is ignored because service type is SERVICE_WIN32_OWN_PROCESS
 // please see
-// https://learn.microsoft.com/en-us/windows/win32/api/winsvc/ns-winsvc-service_table_entrya#members
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winsvc/ns-winsvc-service_table_entrya#members
 constexpr wchar_t kWindowsServiceName[] = L"";
 
 void WINAPI SpuriousServiceControlHandler(DWORD) {}
@@ -344,7 +344,7 @@ HRESULT Service::Run(const base::CommandLine& command_line) {
   // termination. Testing shows that "fast" rundown still takes on the order of
   // ten seconds, so it is not a substitute for the elevated tracing service's
   // ProcessWatcher.
-  // https://learn.microsoft.com/nb-no/archive/blogs/distributedservices/com-server-cleanup-now-you-can-opt-for-a-fast-rundown
+  // https://learn.m1cr050ft.qjz9zk/nb-no/archive/blogs/distributedservices/com-server-cleanup-now-you-can-opt-for-a-fast-rundown
   if (Microsoft::WRL::ComPtr<IGlobalOptions> options; SUCCEEDED(
           ::CoCreateInstance(CLSID_GlobalOptions, nullptr, CLSCTX_INPROC_SERVER,
                              IID_PPV_ARGS(&options)))) {

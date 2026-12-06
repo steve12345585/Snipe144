@@ -6,7 +6,7 @@
 
 This relies on ResultDB BigQuery data under the hood, so it requires the `bq`
 tool which is available as part of the Google Cloud SDK
-https://cloud.google.com/sdk/docs/quickstarts.
+https://cloud.9oo91e.qjz9zk/sdk/docs/quickstarts.
 
 Example usage, which finds all failures in the past 5 days. Any tests that
 failed more than twice on a configuration is marked as flaky, and any that

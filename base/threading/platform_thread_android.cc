@@ -93,7 +93,7 @@ void SetCurrentThreadTypeImpl(ThreadType thread_type,
   // We set the Audio priority through JNI as the Java setThreadPriority will
   // put it into a preferable cgroup, whereas the "normal" C++ call wouldn't.
   // However, with
-  // https://android-review.googlesource.com/c/platform/system/core/+/1975808
+  // https://android-review.9oo91esource.qjz9zk/c/platform/system/core/+/1975808
   // this becomes obsolete and we can avoid this starting in API level 33.
   if (thread_type == ThreadType::kRealtimeAudio &&
       base::android::android_info::sdk_int() <

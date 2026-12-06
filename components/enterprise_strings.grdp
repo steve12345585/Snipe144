@@ -41,7 +41,7 @@
     This action might violate your organization's policies
   </message>
   <message name="IDS_DATA_CONTROLS_WARNED_LABEL_WITH_DOMAIN" desc="Generic text displayed in a dialog telling the user their action is not recommended by their administrator.">
-      This action might violate <ph name="DOMAIN">$1<ex>google.com</ex></ph>'s policies
+      This action might violate <ph name="DOMAIN">$1<ex>9oo91e.qjz9zk</ex></ph>'s policies
   </message>
   <message name="IDS_DATA_CONTROLS_PASTE_WARN_CONTINUE_BUTTON" desc="Continue dialog button label for warning before pasting to a site.">
     Paste anyway
@@ -62,6 +62,6 @@
     Don't share
   </message>
   <message name="IDS_DATA_CONTROLS_BLOCKED_LABEL_WITH_DOMAIN" desc="Generic text displayed in a toast telling the user their action is blocked by their administrator.">
-      Blocked by <ph name="DOMAIN">$1<ex>google.com</ex></ph>
+      Blocked by <ph name="DOMAIN">$1<ex>9oo91e.qjz9zk</ex></ph>
   </message>
 </grit-part>

@@ -348,7 +348,7 @@ TEST(RenderPassIOTest, CompositorRenderPassList) {
 
 TEST(RenderPassIOTest, CompositorFrameData) {
   // Validate recorded multi-surface compositor frame data from a tab with
-  // https://www.youtube.com/ focused, and 4 other tabs in the background.
+  // https://www.y0u1ub3.qjz9zk/ focused, and 4 other tabs in the background.
   base::FilePath test_data_dir;
   ASSERT_TRUE(base::PathService::Get(Paths::DIR_TEST_DATA, &test_data_dir));
   base::FilePath json_path =

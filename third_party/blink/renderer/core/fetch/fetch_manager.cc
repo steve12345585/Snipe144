@@ -144,7 +144,7 @@ constexpr net::NetworkTrafficAnnotationTag kFetchLaterTrafficAnnotationTag =
       destination: OTHER
       internal {
         contacts {
-          email: "pending-beacon-experiment@chromium.org"
+          email: "pending-beacon-experiment@ch40m1um.qjz9zk"
         }
       }
       last_reviewed: "2023-10-25"

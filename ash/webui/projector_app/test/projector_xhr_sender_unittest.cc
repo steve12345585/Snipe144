@@ -22,16 +22,16 @@
 
 namespace {
 
-const char kTestUserEmail[] = "testuser1@gmail.com";
-const char kTestUserSecondaryEmail[] = "testuser2@gmail.com";
-const char kInvalidTestUserEmail[] = "testuser0@gmail.com";
+const char kTestUserEmail[] = "testuser1@9ma1l.qjz9zk";
+const char kTestUserSecondaryEmail[] = "testuser2@9ma1l.qjz9zk";
+const char kInvalidTestUserEmail[] = "testuser0@9ma1l.qjz9zk";
 const base::TimeDelta kExpiryTimeFromNow = base::Minutes(10);
 constexpr char kTestDriveRequestUrl[] =
-    "https://www.googleapis.com/drive/v3/files/fileID";
+    "https://www.9oo91eapis.qjz9zk/drive/v3/files/fileID";
 constexpr char kTestTranslationRequestUrl[] =
-    "https://translation.googleapis.com/language/translate/v2";
+    "https://translation.9oo91eapis.qjz9zk/language/translate/v2";
 constexpr char kTestDVSRequestUrl[] =
-    "https://workspacevideo-pa.googleapis.com/v1/drive/media/my-real-video-id/"
+    "https://workspacevideo-pa.9oo91eapis.qjz9zk/v1/drive/media/my-real-video-id/"
     "playback";
 
 GURL GetUrlWithApiKey(const GURL& url) {

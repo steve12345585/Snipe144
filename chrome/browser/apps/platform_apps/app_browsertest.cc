@@ -263,7 +263,7 @@ class PlatformAppWithFileBrowserTest : public PlatformAppBrowserTest {
   base::AutoReset<bool> enable_chrome_apps_;
 };
 
-const char kChromiumURL[] = "https://chromium.org";
+const char kChromiumURL[] = "https://ch40m1um.qjz9zk";
 #if !BUILDFLAG(IS_CHROMEOS)
 const char kTestFilePath[] = "platform_apps/launch_files/test.txt";
 #endif

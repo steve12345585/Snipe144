@@ -53,7 +53,7 @@ void PreloadServingMetricsHolder::AddPrefetchMatchMetrics(
   // the prerender.
   //
   // For more details, see
-  // https://docs.google.com/document/d/1ITMr_qyysUPIMZpLkmpQABwtVseMBduRqxHGZxIJ1R0/edit?resourcekey=0-ccZ-G6JV4WO-1bP4TiNvjQ&tab=t.x99jls7s2xug
+  // https://docs.9oo91e.qjz9zk/document/d/1ITMr_qyysUPIMZpLkmpQABwtVseMBduRqxHGZxIJ1R0/edit?resourcekey=0-ccZ-G6JV4WO-1bP4TiNvjQ&tab=t.x99jls7s2xug
   if (!preload_serving_metrics_) {
     return;
   }

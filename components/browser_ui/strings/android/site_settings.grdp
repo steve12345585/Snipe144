@@ -169,11 +169,11 @@
   <message name="IDS_WEBSITE_SETTINGS_CATEGORY_ALLOWED_RECOMMENDED" desc="Summary text explaining that a permission is allowed, which is the recommended setting.">
     Allowed (recommended)
   </message>
-  <message name="IDS_WEBSITE_SETTINGS_SITE_ALLOWED" desc="Summary text explaining that a permission is allowed for a site, e.g. google.com allowed.">
-    <ph name="SITE_NAME">%1$s<ex>google.com</ex></ph> allowed
+  <message name="IDS_WEBSITE_SETTINGS_SITE_ALLOWED" desc="Summary text explaining that a permission is allowed for a site, e.g. 9oo91e.qjz9zk allowed.">
+    <ph name="SITE_NAME">%1$s<ex>9oo91e.qjz9zk</ex></ph> allowed
   </message>
-  <message name="IDS_WEBSITE_SETTINGS_SITE_BLOCKED" desc="Summary text explaining that a permission is blocked for a site, e.g. google.com blocked.">
-    <ph name="SITE_NAME">%1$s<ex>google.com</ex></ph> blocked
+  <message name="IDS_WEBSITE_SETTINGS_SITE_BLOCKED" desc="Summary text explaining that a permission is blocked for a site, e.g. 9oo91e.qjz9zk blocked.">
+    <ph name="SITE_NAME">%1$s<ex>9oo91e.qjz9zk</ex></ph> blocked
   </message>
   <message name="IDS_WEBSITE_SETTINGS_CATEGORY_ASK" desc="Summary text explaining that Chrome will ask the user before allowing a site to use a certain permission, e.g. JavaScript: ask first.">
     Ask first
@@ -247,7 +247,7 @@
     You can turn on precise location in <ph name="BEGIN_LINK">&lt;link&gt;</ph>Android Settings<ph name="END_LINK">&lt;/link&gt;</ph>.
   </message>
   <message name="IDS_WEBSITE_SETTINGS_EMBEDDED_ON" desc="String used to indicate the embedder origin of a site">
-      Embedded on <ph name="WEBSITE_URL">%1$s<ex>google.com</ex></ph>
+      Embedded on <ph name="WEBSITE_URL">%1$s<ex>9oo91e.qjz9zk</ex></ph>
   </message>
   <message name="IDS_CLEAR_BROWSING_DATA_LINK" desc="Title of the button that will open the delete browsing data dialog.">
     Delete browsing data…
@@ -256,10 +256,10 @@
     <ph name="FIRST_PART">%1$s<ex>http</ex></ph> • <ph name="SECOND_PART">%2$s<ex>10 MB</ex></ph>
   </message>
   <message name="IDS_DOMAIN_SETTINGS_TITLE" desc="Title of the domain-level Site Settings page.">
-    Settings for <ph name="DOMAIN">%1$s<ex>google.com</ex></ph>
+    Settings for <ph name="DOMAIN">%1$s<ex>9oo91e.qjz9zk</ex></ph>
   </message>
   <message name="IDS_DOMAIN_SETTINGS_SITES_IN_GROUP" desc="Title for the section that lists sites in the group for a given domain.">
-    Sites under <ph name="DOMAIN">%1$s<ex>google.com</ex></ph>
+    Sites under <ph name="DOMAIN">%1$s<ex>9oo91e.qjz9zk</ex></ph>
   </message>
   <message name="IDS_COOKIES_COUNT" desc="Used to display how many cookies are associated with a given site/domain.">
     {COOKIES, plural, =1 {# cookie} other {# cookies}}
@@ -294,7 +294,7 @@
     Precise
   </message>
   <message name="IDS_WEBSITE_SETTINGS_DOMAIN_EXCEPTION_LABEL" desc="The label for site exceptions that apply to the entire domain.">
-    All sites under <ph name="DOMAIN">%1$s<ex>google.com</ex></ph>
+    All sites under <ph name="DOMAIN">%1$s<ex>9oo91e.qjz9zk</ex></ph>
   </message>
   <message name="IDS_SITE_SETTINGS_EXPIRES_TODAY_LABEL" desc="Third party cookies exception label, shown in the Third-Party cookies site settings exceptions list. Shown when an exceptions expires today.">
     Expires today
@@ -321,7 +321,7 @@
     Add
   </message>
   <message name="IDS_WEBSITE_SETTINGS_ADD_SITE_TOAST" desc="The toast shown when a new site has been added to the exception list.">
-    Site <ph name="SITE_NAME">%1$s<ex>google.com</ex></ph> added
+    Site <ph name="SITE_NAME">%1$s<ex>9oo91e.qjz9zk</ex></ph> added
   </message>
   <message name="IDS_WEBSITE_SETTINGS_ADD_SITE_SITE_URL" desc="The label for the input field where the user can type a website URL.">
     Site URL
@@ -336,7 +336,7 @@
     Site preference
   </message>
   <message name="IDS_WEBSITE_SETTINGS_EDIT_SITE_DIALOG_DESCRIPTION" desc="The description of the dialog to edit permissions for a website from a list.">
-    Select an option for <ph name="SITE_NAME">%1$s<ex>google.com</ex></ph>
+    Select an option for <ph name="SITE_NAME">%1$s<ex>9oo91e.qjz9zk</ex></ph>
   </message>
   <message name="IDS_WEBSITE_SETTINGS_EDIT_SITE_DIALOG_GEOLOCATION_ACCESS_DESCRIPTION" desc="The description of the dialog to edit geolocation access for a website from a list.">
     Location access for this site
@@ -348,22 +348,22 @@
     Delete site data?
   </message>
   <message name="IDS_WEBSTORAGE_DELETE_DATA_CONTENT_DESCRIPTION" desc="Content description for the button that deletes all data for an origin">
-    Delete site data? <ph name="SITE_NAME">%1$s<ex>google.com</ex></ph>
+    Delete site data? <ph name="SITE_NAME">%1$s<ex>9oo91e.qjz9zk</ex></ph>
   </message>
   <message name="IDS_WEBSTORAGE_DELETE_DATA_DIALOG_OK_BUTTON" desc="Button confirming site data cleanup [CHAR_LIMIT=20]">
     Delete
   </message>
   <message name="IDS_WEBSTORAGE_DELETE_DATA_DIALOG_MESSAGE_SINGLE" desc="Text of the confirmation dialog when the user asks to delete all data (and app) for a single origin">
-    This will delete all data and cookies stored by <ph name="ORIGIN">%1$s<ex>google.com</ex></ph>.
+    This will delete all data and cookies stored by <ph name="ORIGIN">%1$s<ex>9oo91e.qjz9zk</ex></ph>.
   </message>
   <message name="IDS_WEBSTORAGE_DELETE_DATA_DIALOG_MESSAGE_SINGLE_WITH_APP" desc="Text of the confirmation dialog when the user asks to delete all data (and app) for a single origin, when there's an app associated with it.">
-    This will delete all data and cookies stored by <ph name="ORIGIN">%1$s<ex>google.com</ex></ph> or by its app on your Home screen.
+    This will delete all data and cookies stored by <ph name="ORIGIN">%1$s<ex>9oo91e.qjz9zk</ex></ph> or by its app on your Home screen.
   </message>
   <message name="IDS_WEBSTORAGE_DELETE_DATA_DIALOG_MESSAGE_GROUP" desc="Text of the confirmation dialog when the user asks to delete all data (and app) for a group of sites">
-    This action will delete all data and cookies for <ph name="ORIGIN">%1$s<ex>google.com</ex></ph> and all sites under it
+    This action will delete all data and cookies for <ph name="ORIGIN">%1$s<ex>9oo91e.qjz9zk</ex></ph> and all sites under it
   </message>
   <message name="IDS_WEBSTORAGE_DELETE_DATA_DIALOG_MESSAGE_GROUP_WITH_APP" desc="Text of the confirmation dialog when the user asks to delete all data (and app) for a group of sites, when there's an app associated with it.">
-    This action will delete all data and cookies stored by all sites under <ph name="ORIGIN">%1$s<ex>google.com</ex></ph> or by its app on your Home screen
+    This action will delete all data and cookies stored by all sites under <ph name="ORIGIN">%1$s<ex>9oo91e.qjz9zk</ex></ph> or by its app on your Home screen
   </message>
   <message name="IDS_WEBSTORAGE_DELETE_DATA_DIALOG_OFFLINE_MESSAGE" desc="Text of the confirmation dialog, explaining that all offline data will be deleted (when clearing a site/sites).">
     Any offline data will be deleted
@@ -408,10 +408,10 @@
     Are you sure you want to delete all local data, including cookies, and reset all permissions for this website?
   </message>
   <message name="IDS_WEBSITE_SINGLE_RESET_CONFIRMATION" desc="The confirmation text asking if the user is sure about deleting all data and resetting the permissions for a single origin.">
-    This action will delete all local data, including cookies, and reset all permissions for <ph name="ORIGIN">%1$s<ex>mail.google.com</ex></ph>
+    This action will delete all local data, including cookies, and reset all permissions for <ph name="ORIGIN">%1$s<ex>mail.9oo91e.qjz9zk</ex></ph>
   </message>
   <message name="IDS_WEBSITE_GROUP_RESET_CONFIRMATION" desc="The confirmation text asking if the user is sure about deleting all data and resetting the permissions for a group of sites.">
-    This action will delete all local data, including cookies, and reset all permissions for <ph name="DOMAIN">%1$s<ex>google.com</ex></ph> and all sites under it
+    This action will delete all local data, including cookies, and reset all permissions for <ph name="DOMAIN">%1$s<ex>9oo91e.qjz9zk</ex></ph> and all sites under it
   </message>
   <message name="IDS_CHOSEN_OBJECT_WEBSITE_RESET_CONFIRMATION_FOR" desc="The confirmation asking if the user is sure about clearing all site permissions for the chosen object">
     Are you sure you want to reset all site permissions for <ph name="CHOSEN_OBJECT_NAME">%1$s<ex>Weblight</ex></ph>?
@@ -725,7 +725,7 @@
       Related sites
    </message>
   <message name="IDS_COOKIE_INFO_RWS_SUMMARY" desc="Related Website Sets summary in the cookies info page.">
-    This site is in a group that can see your activity. The group is defined by <ph name="RWS_OWNER">%1$s<ex>google.com</ex></ph>
+    This site is in a group that can see your activity. The group is defined by <ph name="RWS_OWNER">%1$s<ex>9oo91e.qjz9zk</ex></ph>
   </message>
 
   <!-- Desktop Site -->
@@ -1189,10 +1189,10 @@
     Sites you visit can embed content from other sites, for example images, ads, and text. These other sites can ask for permission to use information they've saved about you as you browse the site. <ph name="BEGIN_LINK">&lt;link&gt;</ph>Learn more about embedded content<ph name="END_LINK">&lt;/link&gt;</ph>
   </message>
   <message name="IDS_WEBSITE_SETTINGS_STORAGE_ACCESS_ALLOWED_SUBTITLE" desc="Text that explains that a webite is allowed to “use their information“ on one or more sites that follow this text. Previously, the user 1) visited a site, such as www.myfavoritesite.com 2)  www.myfavoritesite.com embeds content and services, such as Google Docs. 3) Google Docs prompted the user for permission to use data Google Docs has previously saved related to the user. 4) The user says yes. 5) Later in settings, the user sees the site exception with this text and can revoke its access.">
-    <ph name="SITE">%1$s<ex>google.com</ex></ph> can use your information as you browse
+    <ph name="SITE">%1$s<ex>9oo91e.qjz9zk</ex></ph> can use your information as you browse
   </message>
   <message name="IDS_WEBSITE_SETTINGS_STORAGE_ACCESS_BLOCKED_SUBTITLE" desc="Text that explains that a webite is not allowed to “use their information“ on one or more sites that follow this text. Previously, the user 1) visited a site, such as www.myfavoritesite.com 2)  www.myfavoritesite.com embeds content and services, such as Google Docs. 3) Google Docs prompted the user for permission to use data Google Docs has previously saved related to the user. 4) The user says yes. 5) Later in settings, the user sees the site exception with this text and can unblock the site.">
-    <ph name="SITE">%1$s<ex>google.com</ex></ph> is blocked from using your information on
+    <ph name="SITE">%1$s<ex>9oo91e.qjz9zk</ex></ph> is blocked from using your information on
   </message>
   <message name="IDS_NUMBER_SITES" desc="Number of embedded sites associated with a permission">
     {COUNT, plural,

@@ -4,7 +4,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Test for google.protobuf.text_format."""
 
@@ -1520,7 +1520,7 @@ class Proto2Tests(TextFormatBase):
   def testExtensionInsideAnyMessage(self):
     message = test_extend_any.TestAny()
     text = ('value {\n'
-            '  [type.googleapis.com/google.protobuf.internal.TestAny] {\n'
+            '  [type.9oo91eapis.qjz9zk/google.protobuf.internal.TestAny] {\n'
             '    [google.protobuf.internal.TestAnyExtension1.extension1] {\n'
             '      i: 10\n'
             '    }\n'
@@ -1738,11 +1738,11 @@ class Proto2Tests(TextFormatBase):
     # Handle Any messages inside unknown extensions.
     message = any_test_pb2.TestAny()
     text = ('any_value {\n'
-            '  [type.googleapis.com/google.protobuf.internal.TestAny] {\n'
+            '  [type.9oo91eapis.qjz9zk/google.protobuf.internal.TestAny] {\n'
             '    [unknown_extension] {\n'
             '      str: "string"\n'
             '      any_value {\n'
-            '        [type.googleapis.com/proto2_unittest.OneString] {\n'
+            '        [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
             '          data: "string"\n'
             '        }\n'
             '      }\n'
@@ -1756,11 +1756,11 @@ class Proto2Tests(TextFormatBase):
     # Fail if invalid Any message type url inside unknown extensions.
     message = any_test_pb2.TestAny()
     text = ('any_value {\n'
-            '  [type.googleapis.com.invalid/google.protobuf.internal.TestAny] {\n'
+            '  [type.9oo91eapis.qjz9zk.invalid/google.protobuf.internal.TestAny] {\n'
             '    [unknown_extension] {\n'
             '      str: "string"\n'
             '      any_value {\n'
-            '        [type.googleapis.com/proto2_unittest.OneString] {\n'
+            '        [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
             '          data: "string"\n'
             '        }\n'
             '      }\n'
@@ -1770,7 +1770,7 @@ class Proto2Tests(TextFormatBase):
             'int32_value: 123')
     self.assertRaisesRegex(
         text_format.ParseError,
-        '[type.googleapis.com.invalid/google.protobuf.internal.TestAny]',
+        '[type.9oo91eapis.qjz9zk.invalid/google.protobuf.internal.TestAny]',
         text_format.Parse,
         text,
         message,
@@ -1910,7 +1910,7 @@ class Proto3Tests(unittest.TestCase):
         text_format.MessageToString(message,
                                     descriptor_pool=descriptor_pool.Default()),
         'any_value {\n'
-        '  [type.googleapis.com/proto2_unittest.OneString] {\n'
+        '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
         '    data: "string"\n'
         '  }\n'
         '}\n')
@@ -1930,7 +1930,7 @@ class Proto3Tests(unittest.TestCase):
             message, descriptor_pool=descriptor_pool.Default()
         ),
         'any_value {\n'
-        '  [type.googleapis.com/google.protobuf.Struct] {\n'
+        '  [type.9oo91eapis.qjz9zk/google.protobuf.Struct] {\n'
         '    fields {\n'
         '      key: "name"\n'
         '      value {\n'
@@ -1959,12 +1959,12 @@ class Proto3Tests(unittest.TestCase):
     self.assertEqual(
         text_format.MessageToString(message),
         'repeated_any_value {\n'
-        '  [type.googleapis.com/proto2_unittest.OneString] {\n'
+        '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
         '    data: "string0"\n'
         '  }\n'
         '}\n'
         'repeated_any_value {\n'
-        '  [type.googleapis.com/proto2_unittest.OneString] {\n'
+        '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
         '    data: "string1"\n'
         '  }\n'
         '}\n')
@@ -1978,7 +1978,7 @@ class Proto3Tests(unittest.TestCase):
     self.assertEqual(
         text_format.MessageToString(message, descriptor_pool=empty_pool),
         'any_value {\n'
-        '  type_url: "type.googleapis.com/proto2_unittest.OneString"\n'
+        '  type_url: "type.9oo91eapis.qjz9zk/proto2_unittest.OneString"\n'
         '  value: "\\n\\006string"\n'
         '}\n')
 
@@ -1991,7 +1991,7 @@ class Proto3Tests(unittest.TestCase):
         text_format.MessageToString(message,
                                     pointy_brackets=True),
         'any_value <\n'
-        '  [type.googleapis.com/proto2_unittest.OneString] <\n'
+        '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] <\n'
         '    data: "string"\n'
         '  >\n'
         '>\n')
@@ -2005,7 +2005,7 @@ class Proto3Tests(unittest.TestCase):
         text_format.MessageToString(message,
                                     as_one_line=True),
         'any_value {'
-        ' [type.googleapis.com/proto2_unittest.OneString]'
+        ' [type.9oo91eapis.qjz9zk/proto2_unittest.OneString]'
         ' { data: "string" } '
         '}')
 
@@ -2020,7 +2020,7 @@ class Proto3Tests(unittest.TestCase):
                                     pointy_brackets=True,
                                     descriptor_pool=descriptor_pool.Default()),
         'any_value <'
-        ' [type.googleapis.com/proto2_unittest.OneString]'
+        ' [type.9oo91eapis.qjz9zk/proto2_unittest.OneString]'
         ' < data: "string" > '
         '>')
 
@@ -2053,7 +2053,7 @@ class Proto3Tests(unittest.TestCase):
   def testMergeExpandedAny(self):
     message = any_test_pb2.TestAny()
     text = ('any_value {\n'
-            '  [type.googleapis.com/proto2_unittest.OneString] {\n'
+            '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
             '    data: "string"\n'
             '  }\n'
             '}\n')
@@ -2070,12 +2070,12 @@ class Proto3Tests(unittest.TestCase):
   def testMergeExpandedAnyRepeated(self):
     message = any_test_pb2.TestAny()
     text = ('repeated_any_value {\n'
-            '  [type.googleapis.com/proto2_unittest.OneString] {\n'
+            '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
             '    data: "string0"\n'
             '  }\n'
             '}\n'
             'repeated_any_value {\n'
-            '  [type.googleapis.com/proto2_unittest.OneString] {\n'
+            '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
             '    data: "string1"\n'
             '  }\n'
             '}\n')
@@ -2089,7 +2089,7 @@ class Proto3Tests(unittest.TestCase):
   def testMergeExpandedAnyPointyBrackets(self):
     message = any_test_pb2.TestAny()
     text = ('any_value {\n'
-            '  [type.googleapis.com/proto2_unittest.OneString] <\n'
+            '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] <\n'
             '    data: "string"\n'
             '  >\n'
             '}\n')
@@ -2113,7 +2113,7 @@ class Proto3Tests(unittest.TestCase):
   def testMergeExpandedAnyDescriptorPoolMissingType(self):
     message = any_test_pb2.TestAny()
     text = ('any_value {\n'
-            '  [type.googleapis.com/proto2_unittest.OneString] {\n'
+            '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
             '    data: "string"\n'
             '  }\n'
             '}\n')
@@ -2126,7 +2126,7 @@ class Proto3Tests(unittest.TestCase):
 
   def testMergeUnexpandedAny(self):
     text = ('any_value {\n'
-            '  type_url: "type.googleapis.com/proto2_unittest.OneString"\n'
+            '  type_url: "type.9oo91eapis.qjz9zk/proto2_unittest.OneString"\n'
             '  value: "\\n\\006string"\n'
             '}\n')
     message = any_test_pb2.TestAny()
@@ -2138,7 +2138,7 @@ class Proto3Tests(unittest.TestCase):
   def testMergeMissingAnyEndToken(self):
     message = any_test_pb2.TestAny()
     text = ('any_value {\n'
-            '  [type.googleapis.com/proto2_unittest.OneString] {\n'
+            '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString] {\n'
             '    data: "string"\n')
     with self.assertRaises(text_format.ParseError) as e:
       text_format.Merge(text, message)
@@ -2149,7 +2149,7 @@ class Proto3Tests(unittest.TestCase):
     any_msg.Pack(struct_pb2.ListValue())
     msg = any_test_pb2.TestAny(any_value=any_msg)
     text = ('any_value {\n'
-            '  [type.googleapis.com/google.protobuf.ListValue] {}\n'
+            '  [type.9oo91eapis.qjz9zk/google.protobuf.ListValue] {}\n'
             '}\n')
     parsed_msg = text_format.Parse(text, any_test_pb2.TestAny())
     self.assertEqual(msg, parsed_msg)
@@ -2907,7 +2907,7 @@ class OptionalColonMessageToStringTest(unittest.TestCase):
         message,
         force_colon=True)
     expected = ('any_value: {\n'
-                '  [type.googleapis.com/proto2_unittest.OneString]: {\n'
+                '  [type.9oo91eapis.qjz9zk/proto2_unittest.OneString]: {\n'
                 '    data: "string"\n'
                 '  }\n'
                 '}\n')

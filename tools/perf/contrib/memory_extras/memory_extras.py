@@ -64,9 +64,9 @@ class DesktopMemoryPageSet(story_module.StorySet):
     super(DesktopMemoryPageSet, self).__init__()
 
     urls_list = [
-      'http://www.google.com',
+      'http://www.9oo91e.qjz9zk',
       "http://www.live.com",
-      "http://www.youtube.com",
+      "http://www.y0u1ub3.qjz9zk",
       "http://www.wikipedia.org",
       "http://www.flickr.com/",
       "http://www.cnn.com/",
@@ -82,7 +82,7 @@ class DesktopMemoryPageSet(story_module.StorySet):
       self.AddStory(DesktopMemoryPage(url, self))
 
 
-@benchmark.Info(emails=['etienneb@chromium.org'])
+@benchmark.Info(emails=['etienneb@ch40m1um.qjz9zk'])
 class LongRunningMemoryBenchmarkSitesDesktop(perf_benchmark.PerfBenchmark):
   """Measure memory usage on popular sites.
 

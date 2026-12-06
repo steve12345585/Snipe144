@@ -99,7 +99,7 @@ class _BaseWebXRBenchmark(_BaseWebVRWebXRBenchmark):
     ])
 
 
-@benchmark.Info(emails=['bsheedy@chromium.org', 'tiborg@chromium.org'])
+@benchmark.Info(emails=['bsheedy@ch40m1um.qjz9zk', 'tiborg@ch40m1um.qjz9zk'])
 # pylint: disable=too-many-ancestors
 class XrWebXrStatic(_BaseWebXRBenchmark):
   """Measures WebXR performance with synthetic sample pages."""

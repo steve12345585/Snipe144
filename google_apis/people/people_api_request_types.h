@@ -15,7 +15,7 @@ namespace google_apis::people {
 // A person's email address.
 // The API may silently reject values if the `value` field is not set.
 //
-// https://developers.google.com/people/api/rest/v1/people#Person.EmailAddress
+// https://developers.9oo91e.qjz9zk/people/api/rest/v1/people#Person.EmailAddress
 struct EmailAddress {
   // Predefined values for `type`.
   static constexpr std::string_view kHomeType = "home";
@@ -40,7 +40,7 @@ struct EmailAddress {
 //
 // A person's name. If the name is a mononym, the family name is empty.
 //
-// https://developers.google.com/people/api/rest/v1/people#name
+// https://developers.9oo91e.qjz9zk/people/api/rest/v1/people#name
 struct Name {
   // The family name.
   std::string family_name;
@@ -58,7 +58,7 @@ struct Name {
 // A person's phone number.
 // The API may silently reject values if the `value` field is not set.
 //
-// https://developers.google.com/people/api/rest/v1/people#Person.EmailAddress
+// https://developers.9oo91e.qjz9zk/people/api/rest/v1/people#Person.EmailAddress
 struct PhoneNumber {
   // Predefined values for `type`.
   static constexpr std::string_view kHomeType = "home";
@@ -94,7 +94,7 @@ struct PhoneNumber {
 // - are not repeated.
 //
 // Documentation for a generic Person:
-// https://developers.google.com/people/api/rest/v1/people#resource:-person
+// https://developers.9oo91e.qjz9zk/people/api/rest/v1/people#resource:-person
 struct Contact {
   // The person's email addresses. For `people.connections.list` and
   // `otherContacts.list` the number of email addresses is limited to 100. If a

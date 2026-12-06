@@ -10,7 +10,7 @@
 // Windows Timer Primer
 //
 // A good article:  http://www.ddj.com/windows/184416651
-// A good mozilla bug:  http://bugzilla.mozilla.org/show_bug.cgi?id=363258
+// A good mozilla bug:  http://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=363258
 //
 // The default windows timer, GetSystemTimePreciseAsFileTime is quite precise.
 // However it is not always fast on some hardware and is slower than the
@@ -180,7 +180,7 @@ int64_t QPCNowRaw() {
   LARGE_INTEGER perf_counter_now = {};
   // According to the MSDN documentation for QueryPerformanceCounter(), this
   // will never fail on systems that run XP or later.
-  // https://msdn.microsoft.com/library/windows/desktop/ms644904.aspx
+  // https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/ms644904.aspx
   ::QueryPerformanceCounter(&perf_counter_now);
   return perf_counter_now.QuadPart;
 }
@@ -191,7 +191,7 @@ int64_t QPFRaw() {
   LARGE_INTEGER perf_counter_frequency = {};
   // According to the MSDN documentation for QueryPerformanceFrequency(), this
   // will never fail on systems that run XP or later.
-  // https://learn.microsoft.com/en-us/windows/win32/api/profileapi/nf-profileapi-queryperformancefrequency
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/profileapi/nf-profileapi-queryperformancefrequency
   ::QueryPerformanceFrequency(&perf_counter_frequency);
   return perf_counter_frequency.QuadPart;
 }
@@ -577,7 +577,7 @@ void InitializeNowFunctionPointer() {
   LARGE_INTEGER ticks_per_sec = {};
   // `QueryPerformanceFrequency` always succeeds and sets its out parameter to a
   // nonzero value on Windows versions more recent than Windows XP:
-  // https://learn.microsoft.com/en-us/windows/win32/api/profileapi/nf-profileapi-queryperformancefrequency
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/profileapi/nf-profileapi-queryperformancefrequency
   // Once these `CHECK`s are shown to not trigger in the wild, this condition
   // can be changed to a CHECK and `ticks_per_sec.QuadPart <= 0 ` can be removed
   // from the ternary below that selects the function pointer.
@@ -779,7 +779,7 @@ bool TimeTicks::IsConsistentAcrossProcesses() {
   // being high resolution.
   //
   // [1]
-  // https://msdn.microsoft.com/en-us/library/windows/desktop/dn553408(v=vs.85).aspx
+  // https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/dn553408(v=vs.85).aspx
   //
   // "In general, the performance counter results are consistent across all
   // processors in multi-core and multi-processor systems, even when measured on

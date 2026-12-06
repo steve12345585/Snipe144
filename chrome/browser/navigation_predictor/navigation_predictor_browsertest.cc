@@ -620,7 +620,7 @@ IN_PROC_BROWSER_TEST_F(NavigationPredictorBrowserTest, SingleObserver) {
   EXPECT_EQ(1u, observer.count_predictions());
   EXPECT_EQ(url, observer.last_prediction()->source_document_url());
   EXPECT_THAT(observer.last_prediction()->sorted_predicted_urls(),
-              ::testing::UnorderedElementsAre("https://google.com/",
+              ::testing::UnorderedElementsAre("https://9oo91e.qjz9zk/",
                                               "https://example.com/"));
 
   // Doing another navigation after removing the observer should not cause a
@@ -655,7 +655,7 @@ IN_PROC_BROWSER_TEST_F(NavigationPredictorBrowserTest,
   EXPECT_EQ(url, observer.last_prediction()->source_document_url());
   EXPECT_THAT(observer.last_prediction()->sorted_predicted_urls(),
               ::testing::UnorderedElementsAre(
-                  "https://google.com/", "https://example2.com/",
+                  "https://9oo91e.qjz9zk/", "https://example2.com/",
                   GetTestURL("/long_page_with_anchors-2.html")));
 
   // Doing another navigation after removing the observer should not cause a
@@ -688,7 +688,7 @@ IN_PROC_BROWSER_TEST_F(NavigationPredictorBrowserTest, TwoObservers) {
   EXPECT_EQ(url, observer_1.last_prediction()->source_document_url());
   EXPECT_EQ(2u, observer_1.last_prediction()->sorted_predicted_urls().size());
   EXPECT_THAT(observer_1.last_prediction()->sorted_predicted_urls(),
-              ::testing::UnorderedElementsAre("https://google.com/",
+              ::testing::UnorderedElementsAre("https://9oo91e.qjz9zk/",
                                               "https://example.com/"));
   EXPECT_EQ(1u, observer_2.count_predictions());
   EXPECT_EQ(url, observer_2.last_prediction()->source_document_url());
@@ -701,7 +701,7 @@ IN_PROC_BROWSER_TEST_F(NavigationPredictorBrowserTest, TwoObservers) {
   EXPECT_EQ(1u, observer_1.count_predictions());
   EXPECT_EQ(2u, observer_2.count_predictions());
   EXPECT_THAT(observer_2.last_prediction()->sorted_predicted_urls(),
-              ::testing::UnorderedElementsAre("https://google.com/",
+              ::testing::UnorderedElementsAre("https://9oo91e.qjz9zk/",
                                               "https://example.com/"));
 }
 

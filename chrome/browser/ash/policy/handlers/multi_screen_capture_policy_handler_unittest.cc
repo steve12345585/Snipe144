@@ -81,7 +81,7 @@ INSTANTIATE_TEST_SUITE_P(
          /*expected_number_of_errors=*/0u},
         {/*policy_values=*/{
              // Invalid values:
-             "https://www.chromium.org", "an invalid value",
+             "https://www.ch40m1um.qjz9zk", "an invalid value",
              "isolated-app://anincompletehash",
              "isolated-app://"
              "pt2jysa7yu326m2cbu5mce4rrajvguagronrsqwn5dhbaris6eaaaaid",

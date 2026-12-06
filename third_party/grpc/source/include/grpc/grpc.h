@@ -549,7 +549,7 @@ GRPCAPI const grpc_arg_pointer_vtable* grpc_resource_quota_arg_vtable(void);
     https://github.com/grpc/grpc/blob/master/src/proto/grpc/channelz/channelz.proto.
 
     For easy conversion to protobuf, The JSON is formatted according to:
-    https://developers.google.com/protocol-buffers/docs/proto3#json. */
+    https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto3#json. */
 
 /* Gets all root channels (i.e. channels the application has directly
    created). This does not include subchannels nor non-top level channels.

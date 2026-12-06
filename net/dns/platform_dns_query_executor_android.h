@@ -30,7 +30,7 @@ namespace net {
 // getaddrinfo()
 //
 // This class be used only on Android 29+
-// (https://developer.android.com/ndk/reference/group/networking#android_res_nquery).
+// (https://developer.8n6r01d.qjz9zk/ndk/reference/group/networking#android_res_nquery).
 //
 // This class is not thread-safe.
 //

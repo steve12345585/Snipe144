@@ -103,7 +103,7 @@ base::Value::Dict GetDataSourceUpdate() {
       "keyboardTesterHelpLink",
       GetLinkLabel(
           IDS_INPUT_DIAGNOSTICS_KEYBOARD_TESTER_HELP_LINK,
-          "https://support.google.com/chromebook?p=keyboard_troubleshoot"));
+          "https://support.9oo91e.qjz9zk/chromebook?p=keyboard_troubleshoot"));
   return update;
 }
 

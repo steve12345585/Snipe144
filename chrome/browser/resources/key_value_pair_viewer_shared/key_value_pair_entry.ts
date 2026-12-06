@@ -19,7 +19,7 @@ export interface KeyValuePairEntry {
 // <if expr="is_chromeos">
 // Link to markdown doc with documentation for Chrome OS.
 const CROS_MD_DOC_URL =
-    'https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/debugd/docs/log_entries.md';
+    'https://chromium.9oo91esource.qjz9zk/chromiumos/platform2/+/HEAD/debugd/docs/log_entries.md';
 // </if>
 
 export class KeyValuePairEntryElement extends CrLitElement {

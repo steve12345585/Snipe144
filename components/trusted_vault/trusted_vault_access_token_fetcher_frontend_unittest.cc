@@ -57,7 +57,7 @@ TEST_F(TrustedVaultAccessTokenFetcherFrontendTest,
        ShouldFetchAccessTokenForPrimaryAccount) {
   const CoreAccountId kAccountId =
       identity_env()
-          ->MakePrimaryAccountAvailable("test@gmail.com",
+          ->MakePrimaryAccountAvailable("test@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin)
           .account_id;
   const std::string kAccessToken = "access_token";
@@ -76,7 +76,7 @@ TEST_F(TrustedVaultAccessTokenFetcherFrontendTest,
        ShouldFetchAccessTokenForUnconsentedPrimaryAccount) {
   const CoreAccountId kAccountId =
       identity_env()
-          ->MakePrimaryAccountAvailable("test@gmail.com",
+          ->MakePrimaryAccountAvailable("test@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin)
           .account_id;
   const std::string kAccessToken = "access_token";
@@ -93,10 +93,10 @@ TEST_F(TrustedVaultAccessTokenFetcherFrontendTest,
 
 TEST_F(TrustedVaultAccessTokenFetcherFrontendTest,
        ShouldRejectFetchAttemptForNonPrimaryAccount) {
-  identity_env()->MakePrimaryAccountAvailable("test1@gmail.com",
+  identity_env()->MakePrimaryAccountAvailable("test1@9ma1l.qjz9zk",
                                               signin::ConsentLevel::kSignin);
   const CoreAccountId kSecondaryAccountId =
-      identity_env()->MakeAccountAvailable("test2@gmail.com").account_id;
+      identity_env()->MakeAccountAvailable("test2@9ma1l.qjz9zk").account_id;
 
   // Fetch should be rejected immediately.
   base::MockCallback<TrustedVaultAccessTokenFetcher::TokenCallback>
@@ -112,7 +112,7 @@ TEST_F(TrustedVaultAccessTokenFetcherFrontendTest,
        ShouldReplyOnUnsuccessfulFetchAttemptWithTransientAuthError) {
   const CoreAccountId kAccountId =
       identity_env()
-          ->MakePrimaryAccountAvailable("test@gmail.com",
+          ->MakePrimaryAccountAvailable("test@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin)
           .account_id;
   const std::string kAccessToken = "access_token";
@@ -134,7 +134,7 @@ TEST_F(TrustedVaultAccessTokenFetcherFrontendTest,
        ShouldReplyOnUnsuccessfulFetchAttemptWithPersistentAuthError) {
   const CoreAccountId kAccountId =
       identity_env()
-          ->MakePrimaryAccountAvailable("test@gmail.com",
+          ->MakePrimaryAccountAvailable("test@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin)
           .account_id;
   const std::string kAccessToken = "access_token";
@@ -154,7 +154,7 @@ TEST_F(TrustedVaultAccessTokenFetcherFrontendTest,
 TEST_F(TrustedVaultAccessTokenFetcherFrontendTest, ShouldAllowMultipleFetches) {
   const CoreAccountId kAccountId =
       identity_env()
-          ->MakePrimaryAccountAvailable("test@gmail.com",
+          ->MakePrimaryAccountAvailable("test@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin)
           .account_id;
   const std::string kAccessToken = "access_token";
@@ -183,10 +183,10 @@ TEST_F(TrustedVaultAccessTokenFetcherFrontendTest,
       std::make_unique<TrustedVaultAccessTokenFetcherFrontend>(
           identity_env()->identity_manager());
 
-  identity_env()->MakePrimaryAccountAvailable("test1@gmail.com",
+  identity_env()->MakePrimaryAccountAvailable("test1@9ma1l.qjz9zk",
                                               signin::ConsentLevel::kSignin);
   const CoreAccountId kSecondaryAccountId =
-      identity_env()->MakeAccountAvailable("test2@gmail.com").account_id;
+      identity_env()->MakeAccountAvailable("test2@9ma1l.qjz9zk").account_id;
 
   base::MockCallback<TrustedVaultAccessTokenFetcher::TokenCallback>
       token_callback;

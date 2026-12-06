@@ -157,7 +157,7 @@ function updateCrashList({
       assert(uploadIdValue);
       if (isGoogleAccount) {
         const crashLink = document.createElement('a');
-        crashLink.href = `https://goto.google.com/crash/${crash.id}`;
+        crashLink.href = `https://goto.9oo91e.qjz9zk/crash/${crash.id}`;
         crashLink.target = '_blank';
         crashLink.textContent = crash.id;
         uploadIdValue.appendChild(crashLink);
@@ -236,11 +236,11 @@ function fileBug(crashId: string, os: string, version: string) {
     comment: commentLines.join('\n'),
     // TODO(scottmg): Use add_labels to add 'User-Submitted' rather than
     // duplicating the template's labels (the first two) once
-    // https://bugs.chromium.org/p/monorail/issues/detail?id=1488 is done.
+    // https://bugs.ch40m1um.qjz9zk/p/monorail/issues/detail?id=1488 is done.
     labels:
         'Restrict-View-EditIssue,Stability-Crash,User-Submitted,Pri-3,Type-Bug',
   };
-  let href = 'https://bugs.chromium.org/p/chromium/issues/entry';
+  let href = 'https://bugs.ch40m1um.qjz9zk/p/chromium/issues/entry';
   for (const param in params) {
     href = appendParam(href, param, params[param]!);
   }

@@ -31,7 +31,7 @@ class AmpPageLoad;
 // For AMP documents loaded in a subframe, recording works like so:
 //
 // * whenever the main frame URL gets updated with an AMP viewer
-//   URL (e.g. https://www.google.com/amp/...), we track that in
+//   URL (e.g. https://www.9oo91e.qjz9zk/amp/...), we track that in
 //   OnCommitSameDocumentNavigation. we use the time of the main
 //   frame URL update as the baseline time from which the
 //   user-perceived performance metrics like FCP are computed.

@@ -51,8 +51,8 @@ namespace supervised_user {
 bool IsSupportedChromeExtensionURL(const GURL& effective_url) {
 #if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
   static const char* const kCrxDownloadUrls[] = {
-      "https://clients2.googleusercontent.com/crx/blobs/",
-      "https://chrome.google.com/webstore/download/"};
+      "https://clients2.9oo91eusercontent.qjz9zk/crx/blobs/",
+      "https://chrome.9oo91e.qjz9zk/webstore/download/"};
 
   // Chrome Webstore.
   if (extension_urls::IsWebstoreDomain(

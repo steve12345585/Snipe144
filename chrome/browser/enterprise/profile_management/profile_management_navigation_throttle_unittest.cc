@@ -33,7 +33,7 @@ namespace {
 
 constexpr char kSupportedDomain[] = "https://supported.test";
 constexpr char kSwitchDomain[] = "switch.test";
-constexpr char kGoogleServiceLoginUrl[] = "www.google.com/a/%s/ServiceLogin";
+constexpr char kGoogleServiceLoginUrl[] = "www.9oo91e.qjz9zk/a/%s/ServiceLogin";
 constexpr char kTokenUrl[] = "token.test/";
 constexpr char kUnmanagedUrl[] = "unmanaged.test/";
 constexpr char kTestUrl[] = "foo/1";

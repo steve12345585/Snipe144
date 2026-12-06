@@ -123,7 +123,7 @@ const char kSignedInImageUrl[] = "SIGNED_IN_IMAGE_URL";
 
 constexpr std::string_view kTestPassphrase = "testpassphrase";
 
-constexpr std::u16string_view kTestEmail = u"test@gmail.com";
+constexpr std::u16string_view kTestEmail = u"test@9ma1l.qjz9zk";
 std::u16string test_email() {
   return std::u16string(kTestEmail);
 }
@@ -889,7 +889,7 @@ IN_PROC_BROWSER_TEST_F(
   // Normal state.
   ASSERT_TRUE(avatar->GetText().empty());
 
-  std::u16string email(u"test@gmail.com");
+  std::u16string email(u"test@9ma1l.qjz9zk");
   std::u16string name(u"TestName");
   AccountInfo account_info = EnableSync(email, name);
   // The button is in a waiting for image state, the name is not yet displayed.
@@ -939,7 +939,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonWithSyncBrowserTest, SyncPaused) {
   ASSERT_TRUE(avatar_button->GetText().empty());
 
   AccountInfo account_info =
-      EnableSyncWithImageAndClearGreeting(avatar_button, u"test@gmail.com");
+      EnableSyncWithImageAndClearGreeting(avatar_button, u"test@9ma1l.qjz9zk");
   SimulateSyncPaused();
   ExpectSyncPaused(avatar_button);
 
@@ -955,7 +955,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonWithSyncBrowserTest,
   ASSERT_TRUE(avatar_button->GetText().empty());
 
   AccountInfo account_info =
-      EnableSyncWithImageAndClearGreeting(avatar_button, u"test@gmail.com");
+      EnableSyncWithImageAndClearGreeting(avatar_button, u"test@9ma1l.qjz9zk");
   SimulatePassphraseError();
   SimulateSyncPaused();
   ExpectSyncPaused(avatar_button);
@@ -970,7 +970,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
   ASSERT_TRUE(avatar_button->GetText().empty());
 
   AccountInfo account_info = SigninWithImageAndClearGreetingAndSyncPromo(
-      avatar_button, u"test@gmail.com");
+      avatar_button, u"test@9ma1l.qjz9zk");
   SimulatePassphraseError();
   SimulateSigninPending(/*web_sign_out=*/false);
   EXPECT_EQ(avatar_button->GetText(),
@@ -983,7 +983,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonWithSyncBrowserTest, SyncError) {
   // Normal state.
   ASSERT_TRUE(avatar_button->GetText().empty());
 
-  EnableSyncWithImageAndClearGreeting(avatar_button, u"test@gmail.com");
+  EnableSyncWithImageAndClearGreeting(avatar_button, u"test@9ma1l.qjz9zk");
   SimulateSyncError();
   EXPECT_EQ(avatar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_SYNC_ERROR));
@@ -998,7 +998,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonWithSyncBrowserTest,
   // Normal state.
   ASSERT_TRUE(avatar_button->GetText().empty());
 
-  EnableSyncWithImageAndClearGreeting(avatar_button, u"test@gmail.com");
+  EnableSyncWithImageAndClearGreeting(avatar_button, u"test@9ma1l.qjz9zk");
   SimulateSyncPaused();
   ExpectSyncPaused(avatar_button);
 
@@ -1021,7 +1021,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonWithSyncBrowserTest,
   // Normal state.
   ASSERT_TRUE(avatar_button->GetText().empty());
 
-  EnableSyncWithImageAndClearGreeting(avatar_button, u"test@gmail.com");
+  EnableSyncWithImageAndClearGreeting(avatar_button, u"test@9ma1l.qjz9zk");
   std::u16string profile_switch_text(u"Profile Switch?");
   base::ScopedClosureRunner hide_callback =
       avatar_button->SetExplicitButtonState(
@@ -1114,7 +1114,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest, SignInOutIconEffect) {
   ASSERT_FALSE(IsSignedInImageUsed());
 
-  SigninWithImage(u"test@gmail.com");
+  SigninWithImage(u"test@9ma1l.qjz9zk");
   EXPECT_TRUE(IsSignedInImageUsed());
 
   Signout();
@@ -1124,7 +1124,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest, SignInOutIconEffect) {
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest, SignedInChangeIcon) {
   ASSERT_FALSE(IsSignedInImageUsed());
 
-  AccountInfo account_info = SigninWithImage(u"test@gmail.com");
+  AccountInfo account_info = SigninWithImage(u"test@9ma1l.qjz9zk");
   EXPECT_TRUE(IsSignedInImageUsed());
 
   // Same image but different color as `kSignedInImage`.
@@ -1139,7 +1139,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
                        PRE_SignedInWithNewSessionKeepIcon) {
   ASSERT_FALSE(IsSignedInImageUsed());
 
-  SigninWithImage(u"test@gmail.com");
+  SigninWithImage(u"test@9ma1l.qjz9zk");
   EXPECT_TRUE(IsSignedInImageUsed());
 }
 
@@ -1156,7 +1156,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest, TooltipText) {
   ASSERT_EQ(avatar->GetText(), std::u16string());
 
   const std::u16string account_name(u"Account name");
-  AccountInfo account_info = Signin(u"test@gmail.com", account_name);
+  AccountInfo account_info = Signin(u"test@9ma1l.qjz9zk", account_name);
 
   AddSignedInImage(account_info.account_id);
 
@@ -1179,7 +1179,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
   ASSERT_EQ(avatar->GetText(), std::u16string());
 
-  EnableSyncWithImageAndClearGreeting(avatar, u"test@gmail.com");
+  EnableSyncWithImageAndClearGreeting(avatar, u"test@9ma1l.qjz9zk");
   EXPECT_EQ(avatar->GetText(), std::u16string());
 
   SimulateDisableSyncByPolicyWithError();
@@ -1200,7 +1200,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest, SigninWithSyncError) {
   // Normal state.
   ASSERT_TRUE(avatar_button->GetText().empty());
 
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar_button, u"test@gmail.com");
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar_button, u"test@9ma1l.qjz9zk");
   SimulateSyncError();
   EXPECT_EQ(avatar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_SIGNIN_PAUSED));
@@ -1215,7 +1215,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
   // Normal state.
   ASSERT_TRUE(avatar_button->GetText().empty());
 
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar_button, u"test@gmail.com");
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar_button, u"test@9ma1l.qjz9zk");
   SimulateSigninPending(/*web_sign_out=*/false);
   ASSERT_EQ(avatar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_SIGNIN_PAUSED));
@@ -1240,7 +1240,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
   // Normal state.
   ASSERT_TRUE(avatar_button->GetText().empty());
 
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar_button, u"test@gmail.com");
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar_button, u"test@9ma1l.qjz9zk");
   const std::u16string profile_switch_text(u"Profile Switch?");
   base::ScopedClosureRunner hide_callback =
       avatar_button->SetExplicitButtonState(
@@ -1289,7 +1289,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
   ASSERT_EQ(1u, chrome::GetTotalBrowserCount());
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
 
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@gmail.com",
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@9ma1l.qjz9zk",
                                               u"TestName");
   SimulateSigninPending(/*web_sign_out=*/true);
   ASSERT_TRUE(avatar->GetText().empty());
@@ -1740,7 +1740,7 @@ IN_PROC_BROWSER_TEST_P(MAYBE_AvatarToolbarButtonSyncPromoBrowserTest,
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
   // Normal state.
   ASSERT_TRUE(avatar->GetText().empty());
-  const std::u16string email(u"test@gmail.com");
+  const std::u16string email(u"test@9ma1l.qjz9zk");
   const std::u16string account_name(u"Account name");
   const AccountInfo account_info = SigninWithImage(email, account_name);
   switch (GetParam()) {
@@ -1935,7 +1935,7 @@ TEST_WITH_SIGNED_IN_FROM_PRE(IN_PROC_BROWSER_TEST_P,
 
   Signout();
   const std::u16string account_name_2(u"Account name 2");
-  SigninWithImage(/*email=*/u"test2@gmail.com", account_name_2);
+  SigninWithImage(/*email=*/u"test2@9ma1l.qjz9zk", account_name_2);
   switch (GetParam()) {
     case FeaturePromoType::kHistorySyncPromo:
       ASSERT_EQ(avatar->GetText(), l10n_util::GetStringUTF16(
@@ -2506,7 +2506,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonEnterpriseBadgingBrowserTest,
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
                        MAYBE_SigninPendingFromExternalErrorThenReauth) {
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@gmail.com");
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@9ma1l.qjz9zk");
   ASSERT_EQ(avatar->GetText(), std::u16string());
 
   // Browser opened before the error.
@@ -2544,7 +2544,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
                        MAYBE_SigninPendingFromWebSignout) {
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
 
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@gmail.com");
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@9ma1l.qjz9zk");
   ASSERT_EQ(avatar->GetText(), std::u16string());
 
   // Browser opened before the error.
@@ -2592,7 +2592,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
                        MAYBE_SigninPendingThenSignout) {
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@gmail.com");
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@9ma1l.qjz9zk");
   ASSERT_EQ(avatar->GetText(), std::u16string());
 
   SimulateSigninPending(/*web_sign_out=*/false);
@@ -2618,7 +2618,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest, AccessibilityLabels) {
   EXPECT_EQ(accessibility.GetCachedDescription(), std::u16string());
 
   const std::u16string account_name(u"Test Name");
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@gmail.com",
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@9ma1l.qjz9zk",
                                               account_name);
 
   const std::u16string expected_profile_name_with_account =
@@ -2701,7 +2701,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest, AccessibilityLabels) {
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
                        MAYBE_PassphraseErrorSignedIn) {
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@gmail.com");
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@9ma1l.qjz9zk");
   ASSERT_EQ(avatar->GetText(), std::u16string());
   SimulatePassphraseError();
   EXPECT_EQ(avatar->GetText(),
@@ -2718,7 +2718,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
                        MAYBE_PassphraseErrorSyncing) {
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
-  EnableSyncWithImageAndClearGreeting(avatar, u"test@gmail.com");
+  EnableSyncWithImageAndClearGreeting(avatar, u"test@9ma1l.qjz9zk");
   ASSERT_EQ(avatar->GetText(), std::u16string());
   SimulatePassphraseError();
   EXPECT_EQ(avatar->GetText(),
@@ -2735,7 +2735,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonBrowserTest,
                        MAYBE_UpgradeClientError) {
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
-  EnableSyncWithImageAndClearGreeting(avatar, u"test@gmail.com");
+  EnableSyncWithImageAndClearGreeting(avatar, u"test@9ma1l.qjz9zk");
   ASSERT_EQ(avatar->GetText(), std::u16string());
   SimulateUpgradeClientError();
   EXPECT_EQ(avatar->GetText(),
@@ -2759,7 +2759,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_NE(avatar_toolbar_button, nullptr);
   // Normal state.
   ASSERT_TRUE(avatar_toolbar_button->GetText().empty());
-  SigninWithImage(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  SigninWithImage(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
   EXPECT_EQ(avatar_toolbar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_MAKING_CHROME_YOURS));
   avatar_toolbar_button->ClearActiveStateForTesting();
@@ -2787,7 +2787,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_NE(avatar_toolbar_button, nullptr);
   // Normal state.
   ASSERT_TRUE(avatar_toolbar_button->GetText().empty());
-  SigninWithImage(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  SigninWithImage(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
   EXPECT_EQ(avatar_toolbar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_MAKING_CHROME_YOURS));
 
@@ -2811,7 +2811,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_NE(avatar_toolbar_button, nullptr);
   // Normal state.
   ASSERT_TRUE(avatar_toolbar_button->GetText().empty());
-  SigninWithImage(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  SigninWithImage(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
   EXPECT_EQ(avatar_toolbar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_MAKING_CHROME_YOURS));
 
@@ -2845,7 +2845,7 @@ IN_PROC_BROWSER_TEST_F(
   Profile& profile = profiles::testing::CreateProfileSync(
       profile_manager, profile_manager->GenerateNextProfileDirectoryPath());
   signin::MakePrimaryAccountAvailable(
-      IdentityManagerFactory::GetForProfile(&profile), "test@gmail.com",
+      IdentityManagerFactory::GetForProfile(&profile), "test@9ma1l.qjz9zk",
       signin::ConsentLevel::kSignin);
 
   // Create a new browser window for the new profile.
@@ -2880,7 +2880,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_NE(avatar_toolbar_button, nullptr);
   // Normal state.
   ASSERT_TRUE(avatar_toolbar_button->GetText().empty());
-  EnableSync(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  EnableSync(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
   EXPECT_EQ(avatar_toolbar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_MAKING_CHROME_YOURS));
   avatar_toolbar_button->ClearActiveStateForTesting();
@@ -2903,7 +2903,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_NE(avatar_toolbar_button, nullptr);
   // Normal state.
   ASSERT_TRUE(avatar_toolbar_button->GetText().empty());
-  Signin(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  Signin(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
   EXPECT_EQ(avatar_toolbar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_MAKING_CHROME_YOURS));
 
@@ -2934,7 +2934,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_NE(avatar_toolbar_button, nullptr);
   // Normal state.
   ASSERT_TRUE(avatar_toolbar_button->GetText().empty());
-  EnableSync(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  EnableSync(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
   EXPECT_EQ(avatar_toolbar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_MAKING_CHROME_YOURS));
   SimulateSyncError();
@@ -2964,7 +2964,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_NE(avatar_toolbar_button, nullptr);
   // Normal state.
   ASSERT_TRUE(avatar_toolbar_button->GetText().empty());
-  SigninWithImage(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  SigninWithImage(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
   EXPECT_EQ(avatar_toolbar_button->GetText(),
             l10n_util::GetStringUTF16(IDS_AVATAR_BUTTON_MAKING_CHROME_YOURS));
   avatar_toolbar_button->ClearActiveStateForTesting();
@@ -3171,7 +3171,7 @@ class AvatarToolbarButtonSignInBenefitsIphBrowserTest
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonSignInBenefitsIphBrowserTest,
                        PRE_ShownForUsersSignedInBeforeMigration) {
   // Sign in a user before the sync-to-signin migration.
-  Signin(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  Signin(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
 
   PrefService* prefs = browser()->profile()->GetPrefs();
   ASSERT_FALSE(
@@ -3199,7 +3199,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonSignInBenefitsIphBrowserTest,
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonSignInBenefitsIphBrowserTest,
                        NotShownForUsersSignedInAfterMigration) {
   // Sign in a user after the sync-to-signin migration.
-  Signin(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  Signin(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
 
   AvatarToolbarButton* avatar_toolbar_button =
       GetAvatarToolbarButton(browser());
@@ -3213,7 +3213,7 @@ IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonSignInBenefitsIphBrowserTest,
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonSignInBenefitsIphBrowserTest,
                        PRE_NotShownForUsersMigratedFromDice) {
   // Sign in a user before the sync-to-signin migration.
-  Signin(/*email=*/u"test@gmail.com", /*name=*/u"Account");
+  Signin(/*email=*/u"test@9ma1l.qjz9zk", /*name=*/u"Account");
 
   PrefService* prefs = browser()->profile()->GetPrefs();
   ASSERT_FALSE(
@@ -3296,7 +3296,7 @@ class AvatarToolbarButtonPasskeyUnlockErrorBrowserTest
 IN_PROC_BROWSER_TEST_F(AvatarToolbarButtonPasskeyUnlockErrorBrowserTest,
                        PasskeyUnlockError) {
   AvatarToolbarButton* avatar = GetAvatarToolbarButton(browser());
-  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@gmail.com");
+  SigninWithImageAndClearGreetingAndSyncPromo(avatar, u"test@9ma1l.qjz9zk");
 
   base::HistogramTester histogram_tester;
   // Simulate the error appearing.

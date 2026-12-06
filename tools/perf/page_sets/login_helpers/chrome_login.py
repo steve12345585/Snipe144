@@ -11,7 +11,7 @@ import py_utils
 def GetGaiaContext(tab):
   """Returns Gaia's login page context."""
   for context in tab.GetWebviewContexts():
-    if context.GetUrl().startswith('https://accounts.google.com/'):
+    if context.GetUrl().startswith('https://accounts.9oo91e.qjz9zk/'):
       return context
   return None
 

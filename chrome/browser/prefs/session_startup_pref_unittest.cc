@@ -31,28 +31,28 @@ class SessionStartupPrefTest : public testing::Test {
 
 TEST_F(SessionStartupPrefTest, URLListIsFixedUp) {
   base::Value::List url_pref_list;
-  url_pref_list.Append("google.com");
-  url_pref_list.Append("chromium.org");
+  url_pref_list.Append("9oo91e.qjz9zk");
+  url_pref_list.Append("ch40m1um.qjz9zk");
   pref_service_->SetUserPref(prefs::kURLsToRestoreOnStartup,
                              std::move(url_pref_list));
 
   SessionStartupPref result =
       SessionStartupPref::GetStartupPref(pref_service_.get());
   EXPECT_EQ(2u, result.urls.size());
-  EXPECT_EQ("http://google.com/", result.urls[0].spec());
-  EXPECT_EQ("http://chromium.org/", result.urls[1].spec());
+  EXPECT_EQ("http://9oo91e.qjz9zk/", result.urls[0].spec());
+  EXPECT_EQ("http://ch40m1um.qjz9zk/", result.urls[1].spec());
 }
 
 TEST_F(SessionStartupPrefTest, URLListManagedOverridesUser) {
   base::Value::List url_pref_list1;
-  url_pref_list1.Append("chromium.org");
+  url_pref_list1.Append("ch40m1um.qjz9zk");
   pref_service_->SetUserPref(prefs::kURLsToRestoreOnStartup,
                              std::move(url_pref_list1));
 
   base::Value::List url_pref_list2;
-  url_pref_list2.Append("chromium.org");
-  url_pref_list2.Append("chromium.org");
-  url_pref_list2.Append("chromium.org");
+  url_pref_list2.Append("ch40m1um.qjz9zk");
+  url_pref_list2.Append("ch40m1um.qjz9zk");
+  url_pref_list2.Append("ch40m1um.qjz9zk");
   pref_service_->SetManagedPref(prefs::kURLsToRestoreOnStartup,
                                 std::move(url_pref_list2));
 
@@ -62,7 +62,7 @@ TEST_F(SessionStartupPrefTest, URLListManagedOverridesUser) {
 
   SessionStartupPref override_test =
       SessionStartupPref(SessionStartupPref::URLS);
-  override_test.urls.push_back(GURL("dev.chromium.org"));
+  override_test.urls.push_back(GURL("dev.ch40m1um.qjz9zk"));
   SessionStartupPref::SetStartupPref(pref_service_.get(), override_test);
 
   result = SessionStartupPref::GetStartupPref(pref_service_.get());

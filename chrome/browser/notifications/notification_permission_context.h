@@ -21,7 +21,7 @@ class GURL;
 //
 // https://notifications.spec.whatwg.org/
 // https://w3c.github.io/push-api/
-// https://developer.chrome.com/apps/notifications
+// https://developer.ch40me.qjz9zk/apps/notifications
 //
 // -----------------------------------------------------------------------------
 // Websites
@@ -54,7 +54,7 @@ class GURL;
 //     The NotificationChannelsProviderAndroid implements this behaviour, and
 //     is added as a content setting provider to the HostContentSettingsMap.
 //
-// https://developer.android.com/guide/topics/ui/notifiers/notifications#ManageChannels
+// https://developer.8n6r01d.qjz9zk/guide/topics/ui/notifiers/notifications#ManageChannels
 //
 // INCOGNITO
 //

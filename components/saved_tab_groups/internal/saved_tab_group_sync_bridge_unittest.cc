@@ -373,7 +373,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, MergeFullSyncData) {
   SavedTabGroup group(u"Test Title", tab_groups::TabGroupColorId::kBlue, {}, 0);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
@@ -515,7 +515,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, MergeFullSyncDataWithExistingData) {
                       /*creator_cache_guid=*/cache_guid);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
@@ -538,7 +538,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, MergeFullSyncDataWithExistingData) {
       /*saved_guid=*/group_guid,
       /*local_group_guid=*/std::nullopt, cache_guid, cache_guid,
       /*created_before_syncing_tab_groups=*/false, group_creation_time);
-  SavedTabGroupTab updated_tab_1(GURL("https://support.google.com"), u"Support",
+  SavedTabGroupTab updated_tab_1(GURL("https://support.9oo91e.qjz9zk"), u"Support",
                                  group_guid, /*position=*/0, tab_1_guid,
                                  std::nullopt, cache_guid, cache_guid,
                                  tab_1_creation_time);
@@ -558,7 +558,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, MergeFullSyncDataWithExistingData) {
 
   // Ensure tab_2 was left untouched.
   SavedTabGroupTab tab_2_replica(
-      GURL("https://google.com"), u"Google", group_guid, /*position=*/1,
+      GURL("https://9oo91e.qjz9zk"), u"Google", group_guid, /*position=*/1,
       tab_2_guid, std::nullopt, cache_guid, cache_guid, tab_2_creation_time);
   EXPECT_TRUE(AreSavedTabGroupTabsEqual(tab_2_replica,
                                         *group_from_model->GetTab(tab_2_guid)));
@@ -638,7 +638,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, OrphanedTabAddedIntoGroupWhenFound) {
   // Merge an orphaned tab. Then merge its missing group. This aims to
   // simulate data spread out over multiple changes.
   base::Uuid orphaned_guid = base::Uuid::GenerateRandomV4();
-  SavedTabGroupTab orphaned_tab(GURL("https://mail.google.com"), u"Mail",
+  SavedTabGroupTab orphaned_tab(GURL("https://mail.9oo91e.qjz9zk"), u"Mail",
                                 orphaned_guid, /*position=*/0);
 
   syncer::EntityChangeList orphaned_tab_change_list;
@@ -684,7 +684,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, OprhanedTabDiscardedAfter30Days) {
   // Merge an orphaned tab. Then merge its missing group. This aims to
   // simulate data spread out over multiple changes.
   base::Uuid orphaned_guid = base::Uuid::GenerateRandomV4();
-  SavedTabGroupTab orphaned_tab(GURL("https://mail.google.com"), u"Mail",
+  SavedTabGroupTab orphaned_tab(GURL("https://mail.9oo91e.qjz9zk"), u"Mail",
                                 orphaned_guid, /*position=*/0);
   orphaned_tab.SetUpdateTime(base::Time::Now() - kDiscardOrphanedTabsThreshold);
 
@@ -739,7 +739,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, OprhanedTabGroupFoundAfter30Days) {
   EXPECT_TRUE(saved_tab_group_model_.Contains(orphaned_guid));
   EXPECT_EQ(saved_tab_group_model_.saved_tab_groups().size(), 1u);
 
-  SavedTabGroupTab orphaned_tab(GURL("https://mail.google.com"), u"Mail",
+  SavedTabGroupTab orphaned_tab(GURL("https://mail.9oo91e.qjz9zk"), u"Mail",
                                 orphaned_guid, /*position=*/0);
   orphaned_tab.SetUpdateTime(base::Time::Now() - kDiscardOrphanedTabsThreshold);
   syncer::EntityChangeList orphaned_tab_change_list;
@@ -776,7 +776,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, AddSyncData) {
                       /*position=*/0);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.SetCreatorCacheGuid("remote_cache_guid");
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
@@ -802,12 +802,12 @@ TEST_F(SavedTabGroupSyncBridgeTest, AddSyncData) {
 
   // Ensure a tab added to an existing group in the bridge is added into the
   // model correctly.
-  SavedTabGroupTab additional_tab(GURL("https://maps.google.com"), u"Maps",
+  SavedTabGroupTab additional_tab(GURL("https://maps.9oo91e.qjz9zk"), u"Maps",
                                   group.saved_guid(), /*position=*/2);
 
   // Orphaned tabs are tabs that do not have a respective group stored in the
   // model. As such, these tabs are kept in local storage but not the model.
-  SavedTabGroupTab orphaned_tab(GURL("https://mail.google.com"), u"Mail",
+  SavedTabGroupTab orphaned_tab(GURL("https://mail.9oo91e.qjz9zk"), u"Mail",
                                 base::Uuid::GenerateRandomV4(), /*position=*/0);
 
   syncer::EntityChangeList entity_change_list;
@@ -842,7 +842,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, UpdateSyncData) {
                       /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
   group.SetPosition(0);
@@ -857,7 +857,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, UpdateSyncData) {
 
   group.SetTitle(u"A new title");
   group.SetColor(tab_groups::TabGroupColorId::kRed);
-  group.saved_tabs()[0].SetURL(GURL("https://youtube.com"));
+  group.saved_tabs()[0].SetURL(GURL("https://y0u1ub3.qjz9zk"));
 
   bridge_->ApplyIncrementalSyncChanges(
       bridge_->CreateMetadataChangeList(),
@@ -883,7 +883,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, DeleteSyncData) {
                       /*position=*/0);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
@@ -939,9 +939,9 @@ TEST_F(SavedTabGroupSyncBridgeTest, DeleteSyncDataProcessedLast) {
                       /*position=*/0);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_3(GURL("https://youtube.com"), u"Youtube",
+  SavedTabGroupTab tab_3(GURL("https://y0u1ub3.qjz9zk"), u"Youtube",
                          group.saved_guid(), /*position=*/2);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
   EXPECT_EQ(group.saved_tabs().size(), 2u);
@@ -994,7 +994,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, AddGroupLocally) {
                       /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
@@ -1041,7 +1041,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, RemoveGroupLocally) {
                       /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
@@ -1085,7 +1085,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, UpdateGroupLocally) {
                       /*local_group_id=*/test::GenerateRandomTabGroupID());
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
@@ -1113,7 +1113,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, AddTabFromSync) {
                       /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   SavedTabGroupTab tab_3(tab_2);
   tab_3.SetPosition(0);
@@ -1146,9 +1146,9 @@ TEST_F(SavedTabGroupSyncBridgeTest, AddTabLocally) {
                       /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_3(GURL("https://youtube.com"), u"Youtube",
+  SavedTabGroupTab tab_3(GURL("https://y0u1ub3.qjz9zk"), u"Youtube",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
@@ -1174,7 +1174,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, RemoveTabLocally) {
                       /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Goole",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Goole",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
@@ -1198,12 +1198,12 @@ TEST_F(SavedTabGroupSyncBridgeTest, UpdateTabLocally) {
                       /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
   SavedTabGroupTab updated_tab_1(group.saved_tabs()[0]);
-  updated_tab_1.SetURL(GURL("https://youtube.com"));
+  updated_tab_1.SetURL(GURL("https://y0u1ub3.qjz9zk"));
   updated_tab_1.SetTitle(u"Youtube");
 
   base::Uuid group_guid = group.saved_guid();
@@ -1231,12 +1231,12 @@ TEST_F(SavedTabGroupSyncBridgeTest, ReorderTabsInGroupLocally) {
                       /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
   SavedTabGroupTab updated_tab_1(group.saved_tabs()[0]);
-  updated_tab_1.SetURL(GURL("https://youtube.com"));
+  updated_tab_1.SetURL(GURL("https://y0u1ub3.qjz9zk"));
   updated_tab_1.SetTitle(u"Youtube");
 
   base::Uuid group_guid = group.saved_guid();
@@ -1261,12 +1261,12 @@ TEST_F(SavedTabGroupSyncBridgeTest, ReorderGroupLocally) {
                         /*position=*/std::nullopt);
   SavedTabGroupTab tab_1(GURL("https://website.com"), u"Website Title",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("https://google.com"), u"Google",
+  SavedTabGroupTab tab_2(GURL("https://9oo91e.qjz9zk"), u"Google",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1).AddTabLocally(tab_2);
 
   SavedTabGroupTab updated_tab_1(group.saved_tabs()[0]);
-  updated_tab_1.SetURL(GURL("https://youtube.com"));
+  updated_tab_1.SetURL(GURL("https://y0u1ub3.qjz9zk"));
   updated_tab_1.SetTitle(u"Youtube");
 
   base::Uuid group_guid = group.saved_guid();
@@ -1688,7 +1688,7 @@ TEST_F(SavedTabGroupSyncBridgeTest,
       remote_tab_specifics.mutable_saved_tab_group();
   tab_specifics->set_guid("guid");
   tab_specifics->set_update_time_windows_epoch_micros(1234567890);
-  tab_specifics->mutable_tab()->set_url("http://google.com/1");
+  tab_specifics->mutable_tab()->set_url("http://9oo91e.qjz9zk/1");
   tab_specifics->mutable_tab()->set_title("title");
   tab_specifics->mutable_tab()->set_group_guid("group_guid");
   tab_specifics->mutable_tab()->set_position(20);
@@ -1740,7 +1740,7 @@ TEST_F(SavedTabGroupSyncBridgeTest,
   sync_pb::test_utils::SavedTabGroupSpecifics extended_tab_specifics;
   extended_tab_specifics.set_guid("guid");
   extended_tab_specifics.set_update_time_windows_epoch_micros(1234567890);
-  extended_tab_specifics.mutable_tab()->set_url("http://google.com/1");
+  extended_tab_specifics.mutable_tab()->set_url("http://9oo91e.qjz9zk/1");
   extended_tab_specifics.mutable_tab()->set_title("title");
   extended_tab_specifics.mutable_tab()->set_group_guid("group_guid");
   extended_tab_specifics.mutable_tab()->set_position(20);
@@ -1823,7 +1823,7 @@ TEST_F(SavedTabGroupSyncBridgeTest, ShouldPopulateUnknownFieldsOnLocalChanges) {
       CreateEntityChange(remote_tab_group_specifics.saved_tab_group(),
                          syncer::EntityChange::ChangeType::ACTION_ADD));
 
-  SavedTabGroupTab tab(GURL("https://youtube.com"), u"Youtube", group_guid,
+  SavedTabGroupTab tab(GURL("https://y0u1ub3.qjz9zk"), u"Youtube", group_guid,
                        /*position=*/5);
   change_list.push_back(CreateEntityChange(
       SavedTabGroupSyncBridge::SavedTabGroupTabToSpecificsForTest(tab),

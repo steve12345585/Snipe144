@@ -18,7 +18,7 @@ Google Chrome
 Copyright %s Google LLC. All rights reserved.
 
 Chrome is made possible by the Chromium open source project
-(https://www.chromium.org/) and other open source software
+(https://www.ch40m1um.qjz9zk/) and other open source software
 (chrome://credits).
 
 See the Terms of Service at chrome://terms.

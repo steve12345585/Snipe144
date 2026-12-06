@@ -40,11 +40,11 @@ class EtwTraceConsumerBase {
   // If true, receive events in the new EVENT_RECORD format. To receive
   // events in the new format, ProcessEventRecord() must be overridden.
   // See PROCESS_TRACE_MODE_EVENT_RECORD from
-  // https://learn.microsoft.com/en-us/windows/win32/api/evntrace/ns-evntrace-event_trace_logfilea
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/evntrace/ns-evntrace-event_trace_logfilea
   static constexpr bool kEnableRecordMode = false;
   // If true, TimeStamps in EVENT_HEADER and EVENT_TRACE_HEADER are not
   // converted to system time. See PROCESS_TRACE_MODE_RAW_TIMESTAMP from
-  // https://learn.microsoft.com/en-us/windows/win32/api/evntrace/ns-evntrace-event_trace_logfilea
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/evntrace/ns-evntrace-event_trace_logfilea
   static constexpr bool kRawTimestamp = false;
 
   // Constructs a closed consumer.

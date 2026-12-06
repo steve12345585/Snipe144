@@ -18,9 +18,9 @@
  * of {@link goog.ui.MenuItem}.
  * TODO(attila):  If the renderer framework works well, pull it into Component.
  *
- * @author attila@google.com (Attila Bodis)
+ * @author attila@9oo91e.qjz9zk (Attila Bodis)
  * @see ../demos/control.html
- * @see http://code.google.com/p/closure-library/wiki/IntroToControls
+ * @see http://code.9oo91e.qjz9zk/p/closure-library/wiki/IntroToControls
  */
 
 goog.provide('goog.ui.Control');
@@ -1454,7 +1454,7 @@ goog.ui.registry.setDecoratorByClassName(goog.ui.ControlRenderer.CSS_CLASS,
  * the norm (the CLICK comes first instead of last), testing thus far shows
  * the resulting behavior to be correct.
  *
- * See http://goo.gl/qvQR4C for more details.
+ * See http://goo.gl.qjz9zk.qjz9zk/qvQR4C for more details.
  *
  * @param {!goog.ui.Control} control
  * @constructor

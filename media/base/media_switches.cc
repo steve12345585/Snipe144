@@ -280,7 +280,7 @@ const char kAlsaOutputDevice[] = "alsa-output-device";
 // Use exclusive mode audio streaming for Windows Vista and higher.
 // Leads to lower latencies for audio streams which uses the
 // AudioParameters::AUDIO_PCM_LOW_LATENCY audio path.
-// See http://msdn.microsoft.com/en-us/library/windows/desktop/dd370844.aspx
+// See http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/dd370844.aspx
 // for details.
 const char kEnableExclusiveAudio[] = "enable-exclusive-audio";
 
@@ -960,7 +960,7 @@ BASE_FEATURE(kAutoPictureInPicturePageInfoDetails,
 
 // Enables sending provisioning requests in the body of the POST request rather
 // than encoding it inside the URL.
-// Owner: vpasupathy@chromium.org
+// Owner: vpasupathy@ch40m1um.qjz9zk
 // Bug: 448700051
 BASE_FEATURE(kUsePostBodyForUrlProvisionFetcher,
              base::FEATURE_ENABLED_BY_DEFAULT);
@@ -1108,7 +1108,7 @@ BASE_FEATURE(kUseSequencedTaskRunnerForVEA,
 // Experimental support for GL based scaling for NV12 on Trogdor.
 // Normally LibYUV is used to scale these frames. This flag enables
 // an experimental GL-based scaling method.
-// Owner: bchoobineh@chromium.org
+// Owner: bchoobineh@ch40m1um.qjz9zk
 // Expiry: When GLImageProcessor is deleted
 BASE_FEATURE(kUseGLForScaling, base::FEATURE_ENABLED_BY_DEFAULT);
 // Experimental support for GL based image processing. On some architectures,
@@ -1125,12 +1125,12 @@ BASE_FEATURE(kPreferSoftwareMT21, base::FEATURE_DISABLED_BY_DEFAULT);
 // Enable populating the |needs_detiling| field in |VideoFrameMetadata|. This in
 // turn triggers Skia to use the |VulkanImageProcessor| for detiling protected
 // content.
-// Owner: greenjustin@google.com
+// Owner: greenjustin@9oo91e.qjz9zk
 // Expiry: When Vulkan detiling is thoroughly tested and verified to work.
 BASE_FEATURE(kEnableProtectedVulkanDetiling, base::FEATURE_ENABLED_BY_DEFAULT);
 // Enable AR30 overlays for 10-bit ARM HWDRM content. If disabled, we will use
 // ARGB8888 instead.
-// Owner: greenjustin@google.com
+// Owner: greenjustin@9oo91e.qjz9zk
 // Expiry: When AR30 overlays are stable on devices that support them.
 BASE_FEATURE(kEnableArmHwdrm10bitOverlays, base::FEATURE_ENABLED_BY_DEFAULT);
 #if BUILDFLAG(USE_CHROMEOS_PROTECTED_MEDIA)

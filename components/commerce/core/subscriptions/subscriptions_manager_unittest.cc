@@ -809,7 +809,7 @@ TEST_F(SubscriptionsManagerTest, TestIdentityChange) {
   }
 
   CreateManagerAndVerify(true);
-  identity_test_env_.MakePrimaryAccountAvailable("mock_email@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("mock_email@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSync);
 }
 
@@ -837,7 +837,7 @@ TEST_F(SubscriptionsManagerTest,
   }
 
   CreateManagerAndVerify(true);
-  identity_test_env_.MakePrimaryAccountAvailable("mock_email@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("mock_email@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
 }
 

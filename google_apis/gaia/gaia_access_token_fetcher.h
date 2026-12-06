@@ -22,7 +22,7 @@ class SharedURLLoaderFactory;
 // An implementation of OAuth2AccessTokenFetcherImpl for retrieving OAuth2
 // tokens from Google's authorization server.  See "Refreshing an access token"
 // for more Google specific info:
-// https://developers.google.com/identity/protocols/oauth2/web-server?csw=1#obtainingaccesstokens
+// https://developers.9oo91e.qjz9zk/identity/protocols/oauth2/web-server?csw=1#obtainingaccesstokens
 class COMPONENT_EXPORT(GOOGLE_APIS) GaiaAccessTokenFetcher
     : public OAuth2AccessTokenFetcherImpl {
  public:

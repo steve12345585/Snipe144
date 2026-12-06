@@ -69,7 +69,7 @@ TEST_F(PowerBookmarkUtilsTest, TestAddAndDelete) {
 
 TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesFilterTags) {
   const bookmarks::BookmarkNode* node1 = model()->AddURL(
-      model()->other_node(), 0, u"foo bar", GURL("http://www.google.com"));
+      model()->other_node(), 0, u"foo bar", GURL("http://www.9oo91e.qjz9zk"));
   std::unique_ptr<PowerBookmarkMeta> meta1 =
       std::make_unique<PowerBookmarkMeta>();
   meta1->add_tags()->set_display_name("search");
@@ -129,7 +129,7 @@ TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesFilterTags) {
 
 TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesSearchTags) {
   const bookmarks::BookmarkNode* node1 = model()->AddURL(
-      model()->other_node(), 0, u"foo bar", GURL("http://www.google.com"));
+      model()->other_node(), 0, u"foo bar", GURL("http://www.9oo91e.qjz9zk"));
   std::unique_ptr<PowerBookmarkMeta> meta1 =
       std::make_unique<PowerBookmarkMeta>();
   meta1->add_tags()->set_display_name("search");
@@ -169,7 +169,7 @@ TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesSearchTags) {
 TEST_F(PowerBookmarkUtilsTest,
        GetBookmarksMatchingPropertiesSearchMultipleTags) {
   const bookmarks::BookmarkNode* node1 = model()->AddURL(
-      model()->other_node(), 0, u"foo bar", GURL("http://www.google.com"));
+      model()->other_node(), 0, u"foo bar", GURL("http://www.9oo91e.qjz9zk"));
   std::unique_ptr<PowerBookmarkMeta> meta1 =
       std::make_unique<PowerBookmarkMeta>();
   meta1->add_tags()->set_display_name("search");
@@ -202,7 +202,7 @@ TEST_F(PowerBookmarkUtilsTest,
 
 TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesStringSearch) {
   const bookmarks::BookmarkNode* node1 = model()->AddURL(
-      model()->other_node(), 0, u"foo bar", GURL("http://www.google.com"));
+      model()->other_node(), 0, u"foo bar", GURL("http://www.9oo91e.qjz9zk"));
 
   const bookmarks::BookmarkNode* node2 = model()->AddURL(
       model()->other_node(), 0, u"baz buz", GURL("http://www.cnn.com"));
@@ -243,7 +243,7 @@ TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesStringSearch) {
 
 TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesFolderSearch) {
   model()->AddURL(model()->other_node(), 0, u"foo example",
-                  GURL("http://www.google.com"));
+                  GURL("http://www.9oo91e.qjz9zk"));
 
   model()->AddURL(model()->other_node(), 0, u"baz example",
                   GURL("http://www.cnn.com"));
@@ -269,7 +269,7 @@ TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesFolderSearch) {
 
 TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesTypeSearch) {
   const bookmarks::BookmarkNode* node1 = model()->AddURL(
-      model()->other_node(), 0, u"foo bar", GURL("http://www.google.com"));
+      model()->other_node(), 0, u"foo bar", GURL("http://www.9oo91e.qjz9zk"));
   std::unique_ptr<PowerBookmarkMeta> meta1 =
       std::make_unique<PowerBookmarkMeta>();
   meta1->mutable_shopping_specifics()->set_title("Example Title");
@@ -283,7 +283,7 @@ TEST_F(PowerBookmarkUtilsTest, GetBookmarksMatchingPropertiesTypeSearch) {
   SetNodePowerBookmarkMeta(model(), node2, std::move(meta2));
 
   const bookmarks::BookmarkNode* node3 = model()->AddURL(
-      model()->other_node(), 0, u"chromium", GURL("http://www.chromium.org"));
+      model()->other_node(), 0, u"chromium", GURL("http://www.ch40m1um.qjz9zk"));
   std::unique_ptr<PowerBookmarkMeta> meta3 =
       std::make_unique<PowerBookmarkMeta>();
   SetNodePowerBookmarkMeta(model(), node3, std::move(meta3));

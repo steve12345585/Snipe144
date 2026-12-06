@@ -11,10 +11,10 @@ import extract_actions
 # Empty value to be inserted to |ACTIONS_MOCK|.
 NO_VALUE = ''
 
-ONE_OWNER = '<owner>name1@google.com</owner>\n'
+ONE_OWNER = '<owner>name1@9oo91e.qjz9zk</owner>\n'
 TWO_OWNERS = """
-<owner>name1@google.com</owner>\n
-<owner>name2@google.com</owner>\n
+<owner>name1@9oo91e.qjz9zk</owner>\n
+<owner>name2@9oo91e.qjz9zk</owner>\n
 """
 
 DESCRIPTION = '<description>Description.</description>\n'
@@ -51,15 +51,15 @@ NO_OWNER_EXPECTED_XML = ('<actions>\n\n'
 
 ONE_OWNER_EXPECTED_XML = ('<actions>\n\n'
                           '<action name="action1">\n'
-                          '  <owner>name1@google.com</owner>\n'
+                          '  <owner>name1@9oo91e.qjz9zk</owner>\n'
                           '  <description>Description.</description>\n'
                           '</action>\n\n'
                           '</actions>\n')
 
 TWO_OWNERS_EXPECTED_XML = ('<actions>\n\n'
                            '<action name="action1">\n'
-                           '  <owner>name1@google.com</owner>\n'
-                           '  <owner>name2@google.com</owner>\n'
+                           '  <owner>name1@9oo91e.qjz9zk</owner>\n'
+                           '  <owner>name2@9oo91e.qjz9zk</owner>\n'
                            '  <description>Description.</description>\n'
                            '</action>\n\n'
                            '</actions>\n')
@@ -67,8 +67,8 @@ TWO_OWNERS_EXPECTED_XML = ('<actions>\n\n'
 NO_DESCRIPTION_EXPECTED_XML = (
     '<actions>\n\n'
     '<action name="action1">\n'
-    '  <owner>name1@google.com</owner>\n'
-    '  <owner>name2@google.com</owner>\n'
+    '  <owner>name1@9oo91e.qjz9zk</owner>\n'
+    '  <owner>name2@9oo91e.qjz9zk</owner>\n'
     '  <description>Please enter the description of the metric.</description>\n'
     '</action>\n\n'
     '</actions>\n')
@@ -77,8 +77,8 @@ OBSOLETE_EXPECTED_XML = (
     '<actions>\n\n'
     '<action name="action1">\n'
     '  <obsolete>Not used anymore. Replaced by action2.</obsolete>\n'
-    '  <owner>name1@google.com</owner>\n'
-    '  <owner>name2@google.com</owner>\n'
+    '  <owner>name1@9oo91e.qjz9zk</owner>\n'
+    '  <owner>name2@9oo91e.qjz9zk</owner>\n'
     '  <description>Description.</description>\n'
     '</action>\n\n'
     '</actions>\n')
@@ -86,8 +86,8 @@ OBSOLETE_EXPECTED_XML = (
 ADD_ACTION_EXPECTED_XML = (
     '<actions>\n\n'
     '<action name="action1">\n'
-    '  <owner>name1@google.com</owner>\n'
-    '  <owner>name2@google.com</owner>\n'
+    '  <owner>name1@9oo91e.qjz9zk</owner>\n'
+    '  <owner>name2@9oo91e.qjz9zk</owner>\n'
     '  <description>Description.</description>\n'
     '</action>\n\n'
     '<action name="action2">\n'
@@ -100,8 +100,8 @@ ADD_ACTION_EXPECTED_XML = (
 COMMENT_EXPECTED_XML = ('<!--comment-->\n\n'
                         '<actions>\n\n'
                         '<action name="action1">\n'
-                        '  <owner>name1@google.com</owner>\n'
-                        '  <owner>name2@google.com</owner>\n'
+                        '  <owner>name1@9oo91e.qjz9zk</owner>\n'
+                        '  <owner>name2@9oo91e.qjz9zk</owner>\n'
                         '  <description>Description.</description>\n'
                         '</action>\n\n'
                         '</actions>\n')
@@ -119,12 +119,12 @@ NOT_USER_TRIGGERED_EXPECTED_XML = (
 BASIC_VARIANT_EXPANDED_XML = (
     '<actions>\n\n'
     '<action name="action1_variant1">\n'
-    '  <owner>name1@chromium.org</owner>\n'
+    '  <owner>name1@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description for {TestToken}.'
     ' Variant Description 1.</description>\n'
     '</action>\n\n'
     '<action name="action1{TestToken}">\n'
-    '  <owner>name1@chromium.org</owner>\n'
+    '  <owner>name1@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description for {TestToken}.</description>\n'
     '  <token key="TestToken">\n'
     '    <variant name="_variant1" summary="Variant Description 1."/>\n'
@@ -142,37 +142,37 @@ MULTI_ACTION_MULTI_VARIANT_XML = (
     '  <variant name=".variant3" summary="Variant Description 3."/>\n'
     '</variants>\n\n'
     '<action name="action1.variant1">\n'
-    '  <owner>name1@chromium.org</owner>\n'
+    '  <owner>name1@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description1. Variant Description 1.</description>\n'
     '</action>\n\n'
     '<action name="action1.variant2">\n'
-    '  <owner>name1@chromium.org</owner>\n'
+    '  <owner>name1@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description1. Variant Description 2.</description>\n'
     '</action>\n\n'
     '<action name="action1{Token1}">\n'
-    '  <owner>name1@chromium.org</owner>\n'
+    '  <owner>name1@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description1.</description>\n'
     '  <token key="Token1" variants="Variants1"/>\n'
     '</action>\n\n'
     '<action name="action2.variant1">\n'
-    '  <owner>name2@chromium.org</owner>\n'
+    '  <owner>name2@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description2. Variant Description 1.</description>\n'
     '</action>\n\n'
     '<action name="action2.variant2">\n'
-    '  <owner>name2@chromium.org</owner>\n'
+    '  <owner>name2@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description2. Variant Description 2.</description>\n'
     '</action>\n\n'
     '<action name="action2{Token2}">\n'
-    '  <owner>name2@chromium.org</owner>\n'
+    '  <owner>name2@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description2.</description>\n'
     '  <token key="Token2" variants="Variants1"/>\n'
     '</action>\n\n'
     '<action name="action3.variant3">\n'
-    '  <owner>name3@chromium.org</owner>\n'
+    '  <owner>name3@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description3. Variant Description 3.</description>\n'
     '</action>\n\n'
     '<action name="action3{Token3}">\n'
-    '  <owner>name3@chromium.org</owner>\n'
+    '  <owner>name3@ch40m1um.qjz9zk</owner>\n'
     '  <description>Description3.</description>\n'
     '  <token key="Token3" variants="Variants2"/>\n'
     '</action>\n\n'
@@ -436,7 +436,7 @@ class ActionXmlTest(unittest.TestCase):
     original_xml = """
     <actions>
     <action name="action1{TestToken}">
-      <owner>name1@chromium.org</owner>
+      <owner>name1@ch40m1um.qjz9zk</owner>
       <description>Description for {TestToken}.</description>
       <token key="TestToken">
         <variant name="_variant1" summary="Variant Description 1."/>
@@ -450,7 +450,7 @@ class ActionXmlTest(unittest.TestCase):
   def testCreateActionFromVariantWithTokenInMiddle(self):
     actions_dict = {}
     action = action_utils.Action('TestAction{Token}Name', 'Test description.',
-                                 ['owner@chromium.org'])
+                                 ['owner@ch40m1um.qjz9zk'])
     variant = action_utils.Variant('Variant', 'Variant summary.')
     token = action_utils.Token('Token')
 
@@ -469,7 +469,7 @@ class ActionXmlTest(unittest.TestCase):
     <variant name="_variant1" summary="Variant Description 1."/>
   </variants>
   <action name="action1{TestToken}">
-    <owner>name1@chromium.org</owner>
+    <owner>name1@ch40m1um.qjz9zk</owner>
     <description>Description.</description>
     <token key="TestToken" variants="TestVariants"/>
   </action>
@@ -483,7 +483,7 @@ class ActionXmlTest(unittest.TestCase):
 </variants>
 
 <action name="action1{TestToken}">
-  <owner>name1@chromium.org</owner>
+  <owner>name1@ch40m1um.qjz9zk</owner>
   <description>Description.</description>
   <token key="TestToken" variants="TestVariants"/>
 </action>
@@ -504,17 +504,17 @@ class ActionXmlTest(unittest.TestCase):
         <variant name=".variant3" summary="Variant Description 3."/>
       </variants>
       <action name="action1{Token1}">
-        <owner>name1@chromium.org</owner>
+        <owner>name1@ch40m1um.qjz9zk</owner>
         <description>Description1.</description>
         <token key="Token1" variants="Variants1"/>
       </action>
       <action name="action2{Token2}">
-        <owner>name2@chromium.org</owner>
+        <owner>name2@ch40m1um.qjz9zk</owner>
         <description>Description2.</description>
         <token key="Token2" variants="Variants1"/>
       </action>
       <action name="action3{Token3}">
-        <owner>name3@chromium.org</owner>
+        <owner>name3@ch40m1um.qjz9zk</owner>
         <description>Description3.</description>
         <token key="Token3" variants="Variants2"/>
       </action>

@@ -176,8 +176,8 @@ std::string ptr_to_string(const std::string* ptr) {
 // A mapping from `mime_type` to the human readable `file_type_description` for
 // selected MIME types.
 // Mappings documentation:
-// https://developers.google.com/drive/api/guides/mime-types
-// https://developers.google.com/drive/api/guides/ref-export-formats
+// https://developers.9oo91e.qjz9zk/drive/api/guides/mime-types
+// https://developers.9oo91e.qjz9zk/drive/api/guides/ref-export-formats
 const auto kMimeTypeMapping = base::MakeFixedFlatMap<std::string_view, int>({
     {"application/json", IDS_CONTENT_SUGGESTION_DESCRIPTION_JSON},
     {"application/rtf", IDS_CONTENT_SUGGESTION_DESCRIPTION_RICH_TEXT_FORMAT},
@@ -952,9 +952,9 @@ EnterpriseSearchAggregatorProvider::ParseResultList(
       // used for the match icon, falling back to the favicon if not present.
       image_url = ptr_to_string(result.FindStringByDottedPath(
           "document.derivedStructData.displayPhoto.url"));
-      // Ensure that image URLs from lh3.googleusercontent.com include an image
+      // Ensure that image URLs from lh3.9oo91eusercontent.qjz9zk include an image
       // size parameter.
-      if (base::StartsWith(image_url, "https://lh3.googleusercontent.com")) {
+      if (base::StartsWith(image_url, "https://lh3.9oo91eusercontent.qjz9zk")) {
         // Check for existing size parameters (e.g., -s128, =w256, -h64).
         RE2 size_regex("=(?:[swh]\\d+|[^=]*?-[swh]\\d+)");
         if (!RE2::PartialMatch(image_url, size_regex)) {

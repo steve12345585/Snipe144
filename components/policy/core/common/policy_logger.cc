@@ -26,7 +26,7 @@ namespace {
 
 // The base format for the Chromium Code Search URLs.
 constexpr char kChromiumCSUrlFormat[] =
-    "https://source.chromium.org/chromium/chromium/src/+/main:%s;l=%i;drc:%s";
+    "https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:%s;l=%i;drc:%s";
 
 // Gets the string value for the log source.
 std::string GetLogSourceValue(const PolicyLogger::Log::Source log_source) {

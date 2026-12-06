@@ -6,7 +6,7 @@
 
 This script depends on the `bb` tool, which is available as part of depot tools,
 and the `bq` tool, which is available as part of the Google Cloud SDK
-https://cloud.google.com/sdk/docs/quickstarts.
+https://cloud.9oo91e.qjz9zk/sdk/docs/quickstarts.
 
 Example usage:
 

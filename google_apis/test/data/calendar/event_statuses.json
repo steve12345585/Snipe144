@@ -7,7 +7,7 @@
       "kind": "calendar#event",
       "id": "1",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "confirmed",
       "colorId": "3",
       "start": {
@@ -23,7 +23,7 @@
       "kind": "calendar#event",
       "id": "2",
       "status": "cancelled",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "cancelled",
       "colorId": "3",
       "start": {
@@ -39,7 +39,7 @@
       "kind": "calendar#event",
       "id": "3",
       "status": "tentative",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "tentative",
       "colorId": "3",
       "start": {
@@ -55,7 +55,7 @@
       "kind": "calendar#event",
       "id": "4",
       "status": "qwerty",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "wrong type",
       "colorId": "3",
       "start": {

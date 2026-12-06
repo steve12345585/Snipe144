@@ -686,7 +686,7 @@ class AppListControllerImplTestWithNotificationBadging
 
   void UpdateAppHasBadge(const std::string& app_id, bool app_has_badge) {
     AppListControllerImpl* controller = Shell::Get()->app_list_controller();
-    AccountId account_id = AccountId::FromUserEmail("test@gmail.com");
+    AccountId account_id = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
 
     apps::App test_app(apps::AppType::kArc, app_id);
     test_app.has_badge = app_has_badge;

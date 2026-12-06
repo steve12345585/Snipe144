@@ -136,8 +136,8 @@ TEST_F(MediaEngagementPreloadedListTest, CheckOriginIsPresent_UnsecureSchemes) {
   EXPECT_FALSE(IsEmpty());
 
   // An origin that has both HTTP and HTTPS entries should allow either.
-  EXPECT_TRUE(CheckOriginIsPresent(GURL("https://google.com")));
-  EXPECT_TRUE(CheckOriginIsPresent(GURL("http://google.com")));
+  EXPECT_TRUE(CheckOriginIsPresent(GURL("https://9oo91e.qjz9zk")));
+  EXPECT_TRUE(CheckOriginIsPresent(GURL("http://9oo91e.qjz9zk")));
 
   // An origin that only has a HTTP origin should allow either.
   EXPECT_TRUE(CheckOriginIsPresent(GURL("https://123.123.123.123")));

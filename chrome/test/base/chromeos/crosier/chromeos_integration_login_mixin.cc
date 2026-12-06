@@ -205,7 +205,7 @@ void ChromeOSIntegrationLoginMixin::DoTestLogin() {
   ash::test::WaitForOobeJSReady();
 
   // Any gmail account and password works for test login.
-  constexpr char kTestUser[] = "testuser@gmail.com";
+  constexpr char kTestUser[] = "testuser@9ma1l.qjz9zk";
   constexpr char kTestPassword[] = "testpass";
   constexpr GaiaId::Literal kTestGaiaId("12345");
 

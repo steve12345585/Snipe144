@@ -135,24 +135,24 @@ TEST_F(RemoteOpenUrlClientTest,
        OpenWhenHostServicesApiIsNotProvided_FallsBack) {
   EXPECT_CALL(*api_provider_, set_disconnect_handler(_));
   EXPECT_CALL(*api_provider_, GetSessionServices()).WillOnce(Return(nullptr));
-  EXPECT_CALL(*delegate_, OpenUrlOnFallbackBrowser(GURL("http://google.com/")))
+  EXPECT_CALL(*delegate_, OpenUrlOnFallbackBrowser(GURL("http://9oo91e.qjz9zk/")))
       .Times(1);
   base::MockCallback<base::OnceClosure> done;
   EXPECT_CALL(done, Run()).Times(1);
 
-  client_->Open(ToCommandLineString("http://google.com/"), done.Get());
+  client_->Open(ToCommandLineString("http://9oo91e.qjz9zk/"), done.Get());
 }
 
 TEST_F(RemoteOpenUrlClientTest, OpenUrlThenReceiverClosed_FallsBack) {
   BindMockRemoteUrlOpener();
 
   base::RunLoop run_loop;
-  EXPECT_CALL(*delegate_, OpenUrlOnFallbackBrowser(GURL("http://google.com/")))
+  EXPECT_CALL(*delegate_, OpenUrlOnFallbackBrowser(GURL("http://9oo91e.qjz9zk/")))
       .WillOnce(base::test::RunOnceClosure(run_loop.QuitClosure()));
   base::MockCallback<base::OnceClosure> done;
   EXPECT_CALL(done, Run()).Times(1);
 
-  client_->Open(ToCommandLineString("http://google.com/"), done.Get());
+  client_->Open(ToCommandLineString("http://9oo91e.qjz9zk/"), done.Get());
   remote_url_opener_receiver_.reset();
   run_loop.Run();
 }
@@ -160,7 +160,7 @@ TEST_F(RemoteOpenUrlClientTest, OpenUrlThenReceiverClosed_FallsBack) {
 TEST_F(RemoteOpenUrlClientTest, OpenUrl_Success) {
   BindMockRemoteUrlOpener();
 
-  EXPECT_CALL(remote_url_opener_, OpenUrl(GURL("http://google.com/"), _))
+  EXPECT_CALL(remote_url_opener_, OpenUrl(GURL("http://9oo91e.qjz9zk/"), _))
       .WillOnce(base::test::RunOnceCallback<1>(mojom::OpenUrlResult::SUCCESS));
 
   base::RunLoop test_run_loop;
@@ -168,16 +168,16 @@ TEST_F(RemoteOpenUrlClientTest, OpenUrl_Success) {
   EXPECT_CALL(done, Run())
       .WillOnce(base::test::RunOnceClosure(test_run_loop.QuitClosure()));
 
-  client_->Open(ToCommandLineString("http://google.com/"), done.Get());
+  client_->Open(ToCommandLineString("http://9oo91e.qjz9zk/"), done.Get());
   test_run_loop.Run();
 }
 
 TEST_F(RemoteOpenUrlClientTest, OpenUrl_Failure) {
   BindMockRemoteUrlOpener();
 
-  EXPECT_CALL(remote_url_opener_, OpenUrl(GURL("http://google.com/"), _))
+  EXPECT_CALL(remote_url_opener_, OpenUrl(GURL("http://9oo91e.qjz9zk/"), _))
       .WillOnce(base::test::RunOnceCallback<1>(mojom::OpenUrlResult::FAILURE));
-  EXPECT_CALL(*delegate_, ShowOpenUrlError(GURL("http://google.com/")))
+  EXPECT_CALL(*delegate_, ShowOpenUrlError(GURL("http://9oo91e.qjz9zk/")))
       .Times(1);
 
   base::RunLoop test_run_loop;
@@ -185,17 +185,17 @@ TEST_F(RemoteOpenUrlClientTest, OpenUrl_Failure) {
   EXPECT_CALL(done, Run())
       .WillOnce(base::test::RunOnceClosure(test_run_loop.QuitClosure()));
 
-  client_->Open(ToCommandLineString("http://google.com/"), done.Get());
+  client_->Open(ToCommandLineString("http://9oo91e.qjz9zk/"), done.Get());
   test_run_loop.Run();
 }
 
 TEST_F(RemoteOpenUrlClientTest, OpenUrl_LocalFallback) {
   BindMockRemoteUrlOpener();
 
-  EXPECT_CALL(remote_url_opener_, OpenUrl(GURL("http://google.com/"), _))
+  EXPECT_CALL(remote_url_opener_, OpenUrl(GURL("http://9oo91e.qjz9zk/"), _))
       .WillOnce(
           base::test::RunOnceCallback<1>(mojom::OpenUrlResult::LOCAL_FALLBACK));
-  EXPECT_CALL(*delegate_, OpenUrlOnFallbackBrowser(GURL("http://google.com/")))
+  EXPECT_CALL(*delegate_, OpenUrlOnFallbackBrowser(GURL("http://9oo91e.qjz9zk/")))
       .Times(1);
 
   base::RunLoop test_run_loop;
@@ -203,7 +203,7 @@ TEST_F(RemoteOpenUrlClientTest, OpenUrl_LocalFallback) {
   EXPECT_CALL(done, Run())
       .WillOnce(base::test::RunOnceClosure(test_run_loop.QuitClosure()));
 
-  client_->Open(ToCommandLineString("http://google.com/"), done.Get());
+  client_->Open(ToCommandLineString("http://9oo91e.qjz9zk/"), done.Get());
   test_run_loop.Run();
 }
 
@@ -211,12 +211,12 @@ TEST_F(RemoteOpenUrlClientTest, OpenUrlTimeout_LocalFallback) {
   BindMockRemoteUrlOpener();
 
   mojom::RemoteUrlOpener::OpenUrlCallback captured_callback;
-  EXPECT_CALL(remote_url_opener_, OpenUrl(GURL("http://google.com/"), _))
+  EXPECT_CALL(remote_url_opener_, OpenUrl(GURL("http://9oo91e.qjz9zk/"), _))
       .WillOnce([&](const GURL& url,
                     mojom::RemoteUrlOpener::OpenUrlCallback callback) {
         captured_callback = std::move(callback);
       });
-  EXPECT_CALL(*delegate_, OpenUrlOnFallbackBrowser(GURL("http://google.com/")))
+  EXPECT_CALL(*delegate_, OpenUrlOnFallbackBrowser(GURL("http://9oo91e.qjz9zk/")))
       .Times(1);
 
   base::RunLoop test_run_loop;
@@ -224,7 +224,7 @@ TEST_F(RemoteOpenUrlClientTest, OpenUrlTimeout_LocalFallback) {
   EXPECT_CALL(done, Run())
       .WillOnce(base::test::RunOnceClosure(test_run_loop.QuitClosure()));
 
-  client_->Open(ToCommandLineString("http://google.com/"), done.Get());
+  client_->Open(ToCommandLineString("http://9oo91e.qjz9zk/"), done.Get());
   test_run_loop.Run();
 
   // OpenUrlCallback fails a DCHECK if the callback is destroyed before it gets

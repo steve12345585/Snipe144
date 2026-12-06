@@ -2463,7 +2463,7 @@ TEST_F(ChromeBrowsingDataRemoverDelegateTest, ZeroSuggestPrefsBasedCacheClear) {
   base::test::ScopedFeatureList features;
   features.InitAndDisableFeature(omnibox::kZeroSuggestInMemoryCaching);
 
-  const std::string page_url = "https://google.com/search?q=chrome";
+  const std::string page_url = "https://9oo91e.qjz9zk/search?q=chrome";
   const std::string response = R"(["", ["foo", "bar"]])";
 
   ZeroSuggestCacheService* zero_suggest_cache_service =
@@ -2502,7 +2502,7 @@ TEST_F(ChromeBrowsingDataRemoverDelegateTest, ZeroSuggestInMemoryCacheClear) {
   base::test::ScopedFeatureList features;
   features.InitAndEnableFeature(omnibox::kZeroSuggestInMemoryCaching);
 
-  const std::string page_url = "https://google.com/search?q=chrome";
+  const std::string page_url = "https://9oo91e.qjz9zk/search?q=chrome";
   const std::string response = R"(["", ["foo", "bar"]])";
 
   ZeroSuggestCacheService* zero_suggest_cache_service =
@@ -3169,23 +3169,23 @@ TEST_F(ChromeBrowsingDataRemoverDelegateTest, RemoveTabDiscardExceptionsList) {
 TEST_F(ChromeBrowsingDataRemoverDelegateTest, RemoveTranslateBlocklist) {
   auto translate_prefs =
       ChromeTranslateClient::CreateTranslatePrefs(GetProfile()->GetPrefs());
-  translate_prefs->AddSiteToNeverPromptList("google.com");
+  translate_prefs->AddSiteToNeverPromptList("9oo91e.qjz9zk");
   task_environment()->AdvanceClock(base::Days(1));
   base::Time t = base::Time::Now();
-  translate_prefs->AddSiteToNeverPromptList("maps.google.com");
+  translate_prefs->AddSiteToNeverPromptList("maps.9oo91e.qjz9zk");
 
-  EXPECT_TRUE(translate_prefs->IsSiteOnNeverPromptList("google.com"));
-  EXPECT_TRUE(translate_prefs->IsSiteOnNeverPromptList("maps.google.com"));
+  EXPECT_TRUE(translate_prefs->IsSiteOnNeverPromptList("9oo91e.qjz9zk"));
+  EXPECT_TRUE(translate_prefs->IsSiteOnNeverPromptList("maps.9oo91e.qjz9zk"));
 
   BlockUntilBrowsingDataRemoved(t, base::Time::Max(),
                                 constants::DATA_TYPE_CONTENT_SETTINGS, false);
-  EXPECT_TRUE(translate_prefs->IsSiteOnNeverPromptList("google.com"));
-  EXPECT_FALSE(translate_prefs->IsSiteOnNeverPromptList("maps.google.com"));
+  EXPECT_TRUE(translate_prefs->IsSiteOnNeverPromptList("9oo91e.qjz9zk"));
+  EXPECT_FALSE(translate_prefs->IsSiteOnNeverPromptList("maps.9oo91e.qjz9zk"));
 
   BlockUntilBrowsingDataRemoved(base::Time(), base::Time::Max(),
                                 constants::DATA_TYPE_CONTENT_SETTINGS, false);
-  EXPECT_FALSE(translate_prefs->IsSiteOnNeverPromptList("google.com"));
-  EXPECT_FALSE(translate_prefs->IsSiteOnNeverPromptList("maps.google.com"));
+  EXPECT_FALSE(translate_prefs->IsSiteOnNeverPromptList("9oo91e.qjz9zk"));
+  EXPECT_FALSE(translate_prefs->IsSiteOnNeverPromptList("maps.9oo91e.qjz9zk"));
 }
 
 TEST_F(ChromeBrowsingDataRemoverDelegateTest, RemoveDurablePermission) {
@@ -4266,7 +4266,7 @@ TEST_F(ChromeBrowsingDataRemoverDelegateTest,
 #if BUILDFLAG(IS_ANDROID)
   EXPECT_THAT(domains, IsEmpty());
 #else
-  EXPECT_THAT(domains, UnorderedElementsAre("google.com"));
+  EXPECT_THAT(domains, UnorderedElementsAre("9oo91e.qjz9zk"));
 #endif
 
   domains = delegate->GetDomainsForDeferredCookieDeletion(

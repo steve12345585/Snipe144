@@ -14,7 +14,7 @@ namespace tab_groups {
 namespace {
 constexpr char kGroupGuid[] = "00000000-0000-0000-0000-000000000001";
 constexpr char kTabGuid[] = "00000000-0000-0000-0000-000000000002";
-constexpr char kTabUrl[] = "https://www.google.com/";
+constexpr char kTabUrl[] = "https://www.9oo91e.qjz9zk/";
 constexpr char kGroupTitle[] = "Test Group";
 constexpr char kTabTitle[] = "Google";
 constexpr int64_t kCreationTime = 1234567890;

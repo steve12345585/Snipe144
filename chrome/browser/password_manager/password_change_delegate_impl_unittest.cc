@@ -39,7 +39,7 @@ using ::testing::Return;
 using UkmEntry = ukm::builders::PasswordManager_ChangeFlowOutcome;
 
 constexpr char kChangePasswordURL[] = "https://example.com/password/";
-const std::u16string kTestEmail = u"elisa.buckett@gmail.com";
+const std::u16string kTestEmail = u"elisa.buckett@9ma1l.qjz9zk";
 const std::u16string kPassword = u"cE1L45Vgxyzlu8";
 
 class MockPageNavigator : public content::PageNavigator {

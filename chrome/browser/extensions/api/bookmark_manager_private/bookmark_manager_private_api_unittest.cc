@@ -47,7 +47,7 @@ class BookmarkManagerPrivateApiUnitTest : public ExtensionServiceTestBase {
     model_ = BookmarkModelFactory::GetForBrowserContext(profile());
     bookmarks::test::WaitForBookmarkModelToLoad(model_);
 
-    url_ = GURL("https://www.google.com");
+    url_ = GURL("https://www.9oo91e.qjz9zk");
     const bookmarks::BookmarkNode* node =
         model_->AddURL(model_->other_node(), 0, u"Goog", url_);
     // Store node->id() as we will delete |node| in RunOnDeletedNode().

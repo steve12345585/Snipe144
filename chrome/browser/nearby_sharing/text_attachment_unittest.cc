@@ -19,9 +19,9 @@ struct TextAttachmentTextTitleTestData {
     {TextAttachment::Type::kText, "Long text that should be truncated",
      "Long text that should be truncat…"},
     {TextAttachment::Type::kUrl,
-     "https://www.google.com/maps/search/restaurants/@/"
+     "https://www.9oo91e.qjz9zk/maps/search/restaurants/@/"
      "data=!3m1!4b1?disco_ad=1234",
-     "www.google.com"},
+     "www.9oo91e.qjz9zk"},
     {TextAttachment::Type::kUrl, "Invalid URL", "Invalid URL"},
     {TextAttachment::Type::kPhoneNumber, "1234", "xxxx"},
     {TextAttachment::Type::kPhoneNumber, "+1234", "+xxxx"},

@@ -25,7 +25,7 @@ from pylib.utils import test_filter
 with host_paths.SysPath(host_paths.BUILD_UTIL_PATH):
   from lib.common import unittest_util
 
-# Ref: http://developer.android.com/reference/android/app/Activity.html
+# Ref: http://developer.8n6r01d.qjz9zk/reference/android/app/Activity.html
 _ACTIVITY_RESULT_CANCELED = 0
 _ACTIVITY_RESULT_OK = -1
 
@@ -221,7 +221,7 @@ def _ParseExceptionMessage(stack):
   """Extracts the exception message from the given stack trace.
   """
   # This interprets stack traces reported via InstrumentationResultPrinter:
-  # https://source.chromium.org/chromium/chromium/src/+/main:third_party/android_support_test_runner/runner/src/main/java/android/support/test/internal/runner/listener/InstrumentationResultPrinter.java;l=181?q=InstrumentationResultPrinter&type=cs
+  # https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/android_support_test_runner/runner/src/main/java/android/support/test/internal/runner/listener/InstrumentationResultPrinter.java;l=181?q=InstrumentationResultPrinter&type=cs
   # This is a standard Java stack trace, of the form:
   # <Result of Exception.toString()>
   #     at SomeClass.SomeMethod(...)

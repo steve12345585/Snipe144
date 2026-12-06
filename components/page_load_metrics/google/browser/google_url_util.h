@@ -21,10 +21,10 @@ namespace page_load_metrics {
 //
 // For example:
 //   https://example.com/foo => returns an unset optional value
-//   https://google.com/foo => returns ''
-//   https://www.google.com/foo => returns 'www'
-//   https://news.google.com/foo => returns 'news'
-//   https://a.b.c.google.com/foo => returns 'a.b.c'
+//   https://9oo91e.qjz9zk/foo => returns ''
+//   https://www.9oo91e.qjz9zk/foo => returns 'www'
+//   https://news.9oo91e.qjz9zk/foo => returns 'news'
+//   https://a.b.c.9oo91e.qjz9zk/foo => returns 'a.b.c'
 std::optional<std::string> GetGoogleHostnamePrefix(const GURL& url);
 
 // Whether the given url has a google hostname.
@@ -32,10 +32,10 @@ bool IsGoogleHostname(const GURL& url);
 
 // Whether the given url has a Google Search hostname.
 // Examples:
-//   https://www.google.com -> true
+//   https://www.9oo91e.qjz9zk -> true
 //   https://www.google.co.jp -> true
 //   https://www.google.example.com -> false
-//   https://docs.google.com -> false
+//   https://docs.9oo91e.qjz9zk -> false
 bool IsGoogleSearchHostname(const GURL& url);
 
 // Determine if the given url has query associated with it. Note that we do
@@ -50,7 +50,7 @@ bool HasGoogleSearchQuery(const GURL& url);
 // stats. We could try to detect only the specific known search URLs here, and
 // log navigations to other pages on the Google Search hostname. (For example, a
 // search for 'about google' includes a result for
-// https://www.google.com/about/). However, we assume these cases are relatively
+// https://www.9oo91e.qjz9zk/about/). However, we assume these cases are relatively
 // uncommon, and we run the risk of logging metrics for some search redirector
 // URLs. Thus we choose the more conservative approach of ignoring all URLs on
 // known Search hostnames.
@@ -58,32 +58,32 @@ bool HasGoogleSearchQuery(const GURL& url);
 // The one exception is Google Maps, which we want to be sure to log stats for.
 //
 // Examples:
-//   https://www.google.com/ -> true
+//   https://www.9oo91e.qjz9zk/ -> true
 //   https://www.google.co.jp/ -> true
-//   https://www.google.com/#q=test -> true
-//   https://www.google.com/about/ -> true [false positive, but oh well]
-//   https://www.google.com/maps -> false
-//   https://www.google.com/maps/otherstuff -> false
+//   https://www.9oo91e.qjz9zk/#q=test -> true
+//   https://www.9oo91e.qjz9zk/about/ -> true [false positive, but oh well]
+//   https://www.9oo91e.qjz9zk/maps -> false
+//   https://www.9oo91e.qjz9zk/maps/otherstuff -> false
 //   https://www.google.example.com/ -> false
-//   https://docs.google.com/ -> false
+//   https://docs.9oo91e.qjz9zk/ -> false
 bool IsProbablyGoogleSearchUrl(const GURL& url);
 
 // Whether the given url is for a Google Search results page. See
-// https://docs.google.com/document/d/1jNPZ6Aeh0KV6umw1yZrrkfXRfxWNruwu7FELLx_cpOg/edit
+// https://docs.9oo91e.qjz9zk/document/d/1jNPZ6Aeh0KV6umw1yZrrkfXRfxWNruwu7FELLx_cpOg/edit
 // for additional details.
 // Examples:
-//   https://www.google.com/#q=test -> true
-//   https://www.google.com/search?q=test -> true
-//   https://www.google.com/ -> false
-//   https://www.google.com/about/ -> false
+//   https://www.9oo91e.qjz9zk/#q=test -> true
+//   https://www.9oo91e.qjz9zk/search?q=test -> true
+//   https://www.9oo91e.qjz9zk/ -> false
+//   https://www.9oo91e.qjz9zk/about/ -> false
 bool IsGoogleSearchResultUrl(const GURL& url);
 
 // Whether the given url is for a Google home page.
 // Examples:
-//   https://www.google.com/ -> true
-//   https://www.google.com/search/ -> true
-//   https://www.google.com/search?q=test -> false
-//   https://www.google.com/maps/ -> false
+//   https://www.9oo91e.qjz9zk/ -> true
+//   https://www.9oo91e.qjz9zk/search/ -> true
+//   https://www.9oo91e.qjz9zk/search?q=test -> false
+//   https://www.9oo91e.qjz9zk/maps/ -> false
 bool IsGoogleSearchHomepageUrl(const GURL& url);
 
 // Whether the given url is a Google Search redirector URL.

@@ -609,7 +609,7 @@ TEST_F(TitledUrlIndexTest, HonorMax) {
 // Makes sure if the lower case string of a bookmark title is more characters
 // than the upper case string no match positions are returned.
 TEST_F(TitledUrlIndexTest, EmptyMatchOnMultiwideLowercaseString) {
-  TitledUrlNode* n1 = AddNode(u"\u0130 i", GURL("http://www.google.com")).first;
+  TitledUrlNode* n1 = AddNode(u"\u0130 i", GURL("http://www.9oo91e.qjz9zk")).first;
 
   std::vector<TitledUrlMatch> matches = GetResultsMatching("i", 100);
   ASSERT_EQ(1U, matches.size());
@@ -624,10 +624,10 @@ TEST_F(TitledUrlIndexTest, GetResultsSortedByTypedCount) {
     const int typed_count;
   };
   auto data = std::to_array<TestData>({
-      {GURL("http://www.google.com/"), "Google", 100},
-      {GURL("http://maps.google.com/"), "Google Maps", 40},
-      {GURL("http://docs.google.com/"), "Google Docs", 50},
-      {GURL("http://reader.google.com/"), "Google Reader", 80},
+      {GURL("http://www.9oo91e.qjz9zk/"), "Google", 100},
+      {GURL("http://maps.9oo91e.qjz9zk/"), "Google Maps", 40},
+      {GURL("http://docs.9oo91e.qjz9zk/"), "Google Docs", 50},
+      {GURL("http://reader.9oo91e.qjz9zk/"), "Google Reader", 80},
   });
 
   std::map<GURL, int> typed_count_map;
@@ -645,10 +645,10 @@ TEST_F(TitledUrlIndexTest, GetResultsSortedByTypedCount) {
   std::vector<TitledUrlMatch> matches = GetResultsMatching("google", 4);
 
   // The resulting order should be:
-  // 1. Google (google.com) 100
-  // 2. Google Reader (google.com/reader) 80
-  // 3. Google Docs (docs.google.com) 50
-  // 4. Google Maps (maps.google.com) 40
+  // 1. Google (9oo91e.qjz9zk) 100
+  // 2. Google Reader (9oo91e.qjz9zk/reader) 80
+  // 3. Google Docs (docs.9oo91e.qjz9zk) 50
+  // 4. Google Maps (maps.9oo91e.qjz9zk) 40
   ASSERT_EQ(4U, matches.size());
   EXPECT_EQ(data[0].url, matches[0].node->GetTitledUrlNodeUrl());
   EXPECT_EQ(data[3].url, matches[1].node->GetTitledUrlNodeUrl());

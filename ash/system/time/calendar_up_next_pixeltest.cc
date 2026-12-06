@@ -210,7 +210,7 @@ TEST_F(CalendarUpNextViewPixelTest, ShouldShowJoinMeetingButton) {
   auto end_time =
       base::subtle::TimeNowIgnoringOverride().LocalMidnight() + base::Hours(1);
   events.push_back(CreateEvent(start_time, end_time, "First event", false,
-                               GURL("https://meet.google.com/abc-123")));
+                               GURL("https://meet.9oo91e.qjz9zk/abc-123")));
 
   CreateCalendarUpNextView(std::move(events));
 

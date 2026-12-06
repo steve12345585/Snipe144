@@ -92,7 +92,7 @@ void ShouldNeverRun(T t) {
 // being a OnceCallback).
 //
 // See also
-// https://chromium.googlesource.com/chromium/src/+/HEAD/docs/callback.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/callback.md
 template <typename T,
           typename RawArg = std::remove_cvref_t<T>,
           typename DoneArg = std::vector<RawArg>,

@@ -6,7 +6,7 @@ from core.services import luci_auth
 from core.services import request
 
 
-SERVICE_URL = 'https://pinpoint-dot-chromeperf.appspot.com/api'
+SERVICE_URL = 'https://pinpoint-dot-chromeperf.8pp2p8t.qjz9zk/api'
 
 
 def Request(endpoint, **kwargs):

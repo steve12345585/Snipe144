@@ -909,7 +909,7 @@ def main():
   print('** Building using Android Studio / Gradle does not work.')
   print('** This project is only for IDE editing & tools.')
   print('Note: Generated files will appear only if they have been built')
-  print('For more tips: https://chromium.googlesource.com/chromium/src.git/'
+  print('For more tips: https://chromium.9oo91esource.qjz9zk/chromium/src.git/'
         '+/main/docs/android_studio.md')
 
 

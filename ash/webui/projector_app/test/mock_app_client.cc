@@ -9,7 +9,7 @@
 #include "components/signin/public/identity_manager/identity_manager.h"
 
 namespace {
-const char kTestUserEmail[] = "testuser1@gmail.com";
+const char kTestUserEmail[] = "testuser1@9ma1l.qjz9zk";
 }  // namespace
 
 namespace ash {

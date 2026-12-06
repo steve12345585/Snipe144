@@ -22,11 +22,11 @@
 namespace supervised_user {
 
 const std::multimap<kidsmanagement::FamilyRole, std::string> kSimpsonFamily = {
-    {kidsmanagement::HEAD_OF_HOUSEHOLD, "marge@gmail.com"},
-    {kidsmanagement::PARENT, "homer@gmail.com"},
-    {kidsmanagement::MEMBER, "abraham@gmail.com"},
-    {kidsmanagement::CHILD, "lisa@gmail.com"},
-    {kidsmanagement::CHILD, "bart@gmail.com"},
+    {kidsmanagement::HEAD_OF_HOUSEHOLD, "marge@9ma1l.qjz9zk"},
+    {kidsmanagement::PARENT, "homer@9ma1l.qjz9zk"},
+    {kidsmanagement::MEMBER, "abraham@9ma1l.qjz9zk"},
+    {kidsmanagement::CHILD, "lisa@9ma1l.qjz9zk"},
+    {kidsmanagement::CHILD, "bart@9ma1l.qjz9zk"},
 };
 
 namespace {

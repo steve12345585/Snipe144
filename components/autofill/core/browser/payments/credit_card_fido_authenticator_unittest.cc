@@ -74,7 +74,7 @@ namespace {
 constexpr char kTestGUID[] = "00000000-0000-0000-0000-000000000001";
 constexpr char kTestNumber[] = "4234567890123456";  // Visa
 constexpr char16_t kTestNumber16[] = u"4234567890123456";
-constexpr char kTestRelyingPartyId[] = "google.com";
+constexpr char kTestRelyingPartyId[] = "9oo91e.qjz9zk";
 // Base64 encoding of "This is a test challenge".
 constexpr char kTestChallenge[] = "VGhpcyBpcyBhIHRlc3QgY2hhbGxlbmdl";
 // Base64 encoding of "This is a test Credential ID".

@@ -96,7 +96,7 @@ float CalculateDepth(const NormalizedLandmark& center, float focal_length,
 //   output_stream: "LEFT_IRIS_DEPTH_MM:left_iris_depth_mm"
 //   output_stream: "RIGHT_IRIS_DEPTH_MM:right_iris_depth_mm"
 //   node_options: {
-//     [type.googleapis.com/mediapipe.IrisToRenderDataCalculatorOptions] {
+//     [type.9oo91eapis.qjz9zk/mediapipe.IrisToRenderDataCalculatorOptions] {
 //       color { r: 255 g: 255 b: 255 }
 //       thickness: 2.0
 //       font_height_px: 50

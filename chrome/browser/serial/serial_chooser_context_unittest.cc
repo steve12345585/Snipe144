@@ -222,7 +222,7 @@ class SerialChooserContextAffiliatedTest : public SerialChooserContextTestBase,
 TEST_F(SerialChooserContextTest, GrantAndRevokeEphemeralPermission) {
   base::HistogramTester histogram_tester;
 
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   auto port_1 = device::mojom::SerialPortInfo::New();
   port_1->token = base::UnguessableToken::Create();
@@ -280,7 +280,7 @@ TEST_F(SerialChooserContextTest, GrantAndRevokeEphemeralPermission) {
 TEST_F(SerialChooserContextTest, RevokeEphemeralPermissionByWebsite) {
   base::HistogramTester histogram_tester;
 
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   auto port_1 = device::mojom::SerialPortInfo::New();
   port_1->token = base::UnguessableToken::Create();
@@ -331,7 +331,7 @@ TEST_F(SerialChooserContextTest, RevokeEphemeralPermissionByWebsite) {
 }
 
 TEST_F(SerialChooserContextTest, GrantAndCheckPersistentUsbPermission) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a USB serial port and a Bluetooth serial port. Both are eligible
   // for persistent permissions.
@@ -355,7 +355,7 @@ TEST_F(SerialChooserContextTest, GrantAndCheckPersistentUsbPermission) {
 }
 
 TEST_F(SerialChooserContextTest, GrantAndCheckPersistentBluetoothPermission) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a USB serial port and a Bluetooth serial port. Both are eligible
   // for persistent permissions.
@@ -381,7 +381,7 @@ TEST_F(SerialChooserContextTest, GrantAndCheckPersistentBluetoothPermission) {
 TEST_F(SerialChooserContextTest, GrantAndRevokePersistentUsbPermission) {
   base::HistogramTester histogram_tester;
 
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   device::mojom::SerialPortInfoPtr port_1 =
       CreatePersistentUsbPort("Persistent Port", "ABC123");
@@ -435,7 +435,7 @@ TEST_F(SerialChooserContextTest, GrantAndRevokePersistentUsbPermission) {
 TEST_F(SerialChooserContextTest, GrantAndRevokePersistentBluetoothPermission) {
   base::HistogramTester histogram_tester;
 
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   auto port_1 = CreatePersistentBluetoothPort("Persistent Bluetooth Port",
                                               "aa:aa:aa:aa:aa:aa");
@@ -489,7 +489,7 @@ TEST_F(SerialChooserContextTest, GrantAndRevokePersistentBluetoothPermission) {
 TEST_F(SerialChooserContextTest, RevokePersistentPermissionByWebsite) {
   base::HistogramTester histogram_tester;
 
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   device::mojom::SerialPortInfoPtr port_1 =
       CreatePersistentUsbPort("Persistent Port", "ABC123");
@@ -543,7 +543,7 @@ TEST_F(SerialChooserContextTest, RevokePersistentPermissionByWebsite) {
 TEST_F(SerialChooserContextTest, EphemeralPermissionRevokedOnDisconnect) {
   base::HistogramTester histogram_tester;
 
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   auto port = device::mojom::SerialPortInfo::New();
   port->token = base::UnguessableToken::Create();
@@ -582,7 +582,7 @@ TEST_F(SerialChooserContextTest, EphemeralPermissionRevokedOnDisconnect) {
 }
 
 TEST_F(SerialChooserContextTest, PersistenceRequiresDisplayName) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   device::mojom::SerialPortInfoPtr port =
       CreatePersistentUsbPort(/*name=*/std::nullopt, "ABC123");
@@ -619,7 +619,7 @@ TEST_F(SerialChooserContextTest, PersistenceRequiresDisplayName) {
 }
 
 TEST_F(SerialChooserContextTest, PersistentPermissionNotRevokedOnDisconnect) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   const char persistent_id[] = "ABC123";
 
   device::mojom::SerialPortInfoPtr port =
@@ -663,7 +663,7 @@ TEST_F(SerialChooserContextTest, PersistentPermissionNotRevokedOnDisconnect) {
 }
 
 TEST_F(SerialChooserContextTest, GuardPermission) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   auto port = device::mojom::SerialPortInfo::New();
   port->token = base::UnguessableToken::Create();
@@ -687,7 +687,7 @@ TEST_F(SerialChooserContextTest, GuardPermission) {
 }
 
 TEST_F(SerialChooserContextTest, PolicyGuardPermission) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   auto port = device::mojom::SerialPortInfo::New();
   port->token = base::UnguessableToken::Create();
 
@@ -798,7 +798,7 @@ TEST_F(SerialChooserContextTest, ConflictingSerialAskAndSerialBlockedPolicies) {
 }
 
 TEST_F(SerialChooserContextTest, BluetoothPortConnectedState) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Create a Bluetooth serial port.
   auto port = CreatePersistentBluetoothPort("Persistent Bluetooth Port",
@@ -939,7 +939,7 @@ TEST_P(SerialChooserContextAffiliatedTest,
                                 ParseJson(R"([
                {
                  "devices": [{ "vendor_id": 6353 }],
-                 "urls": [ "https://google.com" ]
+                 "urls": [ "https://9oo91e.qjz9zk" ]
                },
                {
                  "devices": [{ "vendor_id": 6354 }],
@@ -947,7 +947,7 @@ TEST_P(SerialChooserContextAffiliatedTest,
                },
                {
                  "devices": [{ "vendor_id": 6353, "product_id": 5678 }],
-                 "urls": [ "https://unknown-product.google.com" ]
+                 "urls": [ "https://unknown-product.9oo91e.qjz9zk" ]
                },
                {
                  "devices": [{ "vendor_id": 6354, "product_id": 5678 }],
@@ -957,7 +957,7 @@ TEST_P(SerialChooserContextAffiliatedTest,
 
   if (is_affiliated()) {
     auto google_objects = context()->GetGrantedObjects(
-        url::Origin::Create(GURL("https://google.com")));
+        url::Origin::Create(GURL("https://9oo91e.qjz9zk")));
     ASSERT_EQ(1u, google_objects.size());
 #if BUILDFLAG(IS_ANDROID)
     // Android doesn't include the USB device list because it takes too much
@@ -977,7 +977,7 @@ TEST_P(SerialChooserContextAffiliatedTest,
         context()->GetObjectDisplayName(unknown_vendor_objects[0]->value));
 
     auto unknown_product_objects = context()->GetGrantedObjects(
-        url::Origin::Create(GURL("https://unknown-product.google.com")));
+        url::Origin::Create(GURL("https://unknown-product.9oo91e.qjz9zk")));
     ASSERT_EQ(1u, unknown_product_objects.size());
 #if BUILDFLAG(IS_ANDROID)
     // Android doesn't include the USB device list because it takes too much
@@ -1001,7 +1001,7 @@ TEST_P(SerialChooserContextAffiliatedTest,
   } else {
     // Policy-defined port permissions are not set for unaffiliated users.
     auto google_objects = context()->GetGrantedObjects(
-        url::Origin::Create(GURL("https://google.com")));
+        url::Origin::Create(GURL("https://9oo91e.qjz9zk")));
     EXPECT_EQ(0u, google_objects.size());
 
     auto unknown_vendor_objects = context()->GetGrantedObjects(
@@ -1009,7 +1009,7 @@ TEST_P(SerialChooserContextAffiliatedTest,
     EXPECT_EQ(0u, unknown_vendor_objects.size());
 
     auto unknown_product_objects = context()->GetGrantedObjects(
-        url::Origin::Create(GURL("https://unknown-product.google.com")));
+        url::Origin::Create(GURL("https://unknown-product.9oo91e.qjz9zk")));
     EXPECT_EQ(0u, unknown_product_objects.size());
 
     auto unknown_product_and_vendor_objects =
@@ -1074,7 +1074,7 @@ TEST_P(SerialChooserContextAffiliatedTest, PolicyAllowOverridesBlocked) {
 }
 
 TEST_F(SerialChooserContextTest, Blocklist) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   auto port = device::mojom::SerialPortInfo::New();
   port->token = base::UnguessableToken::Create();
@@ -1104,13 +1104,13 @@ TEST_F(SerialChooserContextTest, Blocklist) {
 }
 
 TEST_P(SerialChooserContextAffiliatedTest, BlocklistOverridesPolicy) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   local_state()->SetManagedPref(prefs::kManagedSerialAllowUsbDevicesForUrls,
                                 ParseJson(R"([
                {
                  "devices": [{ "vendor_id": 6353, "product_id": 22768 }],
-                 "urls": [ "https://google.com" ]
+                 "urls": [ "https://9oo91e.qjz9zk" ]
                }
              ])"));
 

@@ -63,93 +63,93 @@ class GaiaUrlsTest : public ::testing::Test {
 };
 
 TEST_F(GaiaUrlsTest, InitializeDefault_AllUrls) {
-  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://google.com/");
-  EXPECT_EQ(gaia_urls()->secure_google_url().spec(), "https://google.com/");
-  EXPECT_EQ(gaia_urls()->gaia_url().spec(), "https://accounts.google.com/");
+  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://9oo91e.qjz9zk/");
+  EXPECT_EQ(gaia_urls()->secure_google_url().spec(), "https://9oo91e.qjz9zk/");
+  EXPECT_EQ(gaia_urls()->gaia_url().spec(), "https://accounts.9oo91e.qjz9zk/");
   EXPECT_EQ(gaia_urls()->google_apis_origin_url(),
-            "https://www.googleapis.com/");
+            "https://www.9oo91eapis.qjz9zk/");
   EXPECT_EQ(gaia_urls()->classroom_api_origin_url(),
-            "https://classroom.googleapis.com/");
+            "https://classroom.9oo91eapis.qjz9zk/");
   EXPECT_EQ(gaia_urls()->tasks_api_origin_url(),
-            "https://tasks.googleapis.com/");
+            "https://tasks.9oo91eapis.qjz9zk/");
   EXPECT_EQ(gaia_urls()->people_api_origin_url(),
-            "https://people.googleapis.com/");
+            "https://people.9oo91eapis.qjz9zk/");
   EXPECT_EQ(gaia_urls()->embedded_setup_chromeos_url().spec(),
-            "https://accounts.google.com/embedded/setup/v2/chromeos");
+            "https://accounts.9oo91e.qjz9zk/embedded/setup/v2/chromeos");
   EXPECT_EQ(gaia_urls()->embedded_setup_chromeos_kid_signup_url().spec(),
-            "https://accounts.google.com/embedded/setup/kidsignup/chromeos");
+            "https://accounts.9oo91e.qjz9zk/embedded/setup/kidsignup/chromeos");
   EXPECT_EQ(gaia_urls()->embedded_setup_chromeos_kid_signin_url().spec(),
-            "https://accounts.google.com/embedded/setup/kidsignin/chromeos");
+            "https://accounts.9oo91e.qjz9zk/embedded/setup/kidsignin/chromeos");
   EXPECT_EQ(gaia_urls()->embedded_setup_windows_url().spec(),
-            "https://accounts.google.com/embedded/setup/windows");
+            "https://accounts.9oo91e.qjz9zk/embedded/setup/windows");
   EXPECT_EQ(gaia_urls()->embedded_reauth_chromeos_url().spec(),
-            "https://accounts.google.com/embedded/reauth/chromeos");
+            "https://accounts.9oo91e.qjz9zk/embedded/reauth/chromeos");
   EXPECT_EQ(gaia_urls()->saml_redirect_chromeos_url().spec(),
-            "https://accounts.google.com/samlredirect");
+            "https://accounts.9oo91e.qjz9zk/samlredirect");
   EXPECT_EQ(gaia_urls()->signin_chrome_sync_dice().spec(),
-            "https://accounts.google.com/signin/chrome/sync?ssp=1");
+            "https://accounts.9oo91e.qjz9zk/signin/chrome/sync?ssp=1");
   EXPECT_EQ(gaia_urls()->signin_chrome_sync_keys_retrieval_url().spec(),
-            std::string("https://accounts.google.com/encryption/unlock/") +
+            std::string("https://accounts.9oo91e.qjz9zk/encryption/unlock/") +
                 kSigninChromeSyncKeysPlatformSuffix);
   EXPECT_EQ(
       gaia_urls()->signin_chrome_sync_keys_recoverability_degraded_url().spec(),
-      std::string("https://accounts.google.com/encryption/unlock/") +
+      std::string("https://accounts.9oo91e.qjz9zk/encryption/unlock/") +
           kSigninChromeSyncKeysPlatformSuffix +
           std::string("?kdi=CAIaDgoKY2hyb21lc3luYxAB"));
   EXPECT_EQ(gaia_urls()->service_logout_url().spec(),
-            "https://accounts.google.com/Logout");
+            "https://accounts.9oo91e.qjz9zk/Logout");
   EXPECT_EQ(gaia_urls()->LogOutURLWithSource("").spec(),
-            "https://accounts.google.com/Logout?continue=https://"
-            "accounts.google.com/chrome/blank.html");
+            "https://accounts.9oo91e.qjz9zk/Logout?continue=https://"
+            "accounts.9oo91e.qjz9zk/chrome/blank.html");
   EXPECT_EQ(gaia_urls()->oauth_multilogin_url().spec(),
-            "https://accounts.google.com/oauth/multilogin");
+            "https://accounts.9oo91e.qjz9zk/oauth/multilogin");
   EXPECT_EQ(gaia_urls()->oauth_user_info_url().spec(),
-            "https://www.googleapis.com/oauth2/v1/userinfo");
+            "https://www.9oo91eapis.qjz9zk/oauth2/v1/userinfo");
   EXPECT_EQ(
       gaia_urls()->ListAccountsURLWithSource("").spec(),
-      "https://accounts.google.com/ListAccounts?json=standard&laf=b64bin");
+      "https://accounts.9oo91e.qjz9zk/ListAccounts?json=standard&laf=b64bin");
   EXPECT_EQ(gaia_urls()->embedded_signin_url().spec(),
-            "https://accounts.google.com/embedded/setup/chrome/usermenu");
+            "https://accounts.9oo91e.qjz9zk/embedded/setup/chrome/usermenu");
   EXPECT_EQ(gaia_urls()->add_account_url().spec(),
-            "https://accounts.google.com/AddSession");
+            "https://accounts.9oo91e.qjz9zk/AddSession");
   EXPECT_EQ(gaia_urls()->reauth_url().spec(),
-            "https://accounts.google.com/embedded/xreauth/chrome");
+            "https://accounts.9oo91e.qjz9zk/embedded/xreauth/chrome");
   EXPECT_EQ(gaia_urls()->account_capabilities_batch_get_url().spec(),
-            "https://accountcapabilities-pa.googleapis.com/v1/"
+            "https://accountcapabilities-pa.9oo91eapis.qjz9zk/v1/"
             "accountcapabilities:batchGet");
   EXPECT_EQ(gaia_urls()->account_capabilities_get_all_visible_url().spec(),
-            "https://accountcapabilities-pa.googleapis.com/v1/"
+            "https://accountcapabilities-pa.9oo91eapis.qjz9zk/v1/"
             "accountcapabilities:getAllVisible");
   EXPECT_EQ(gaia_urls()->GetCheckConnectionInfoURLWithSource("").spec(),
-            "https://accounts.google.com/GetCheckConnectionInfo");
+            "https://accounts.9oo91e.qjz9zk/GetCheckConnectionInfo");
   EXPECT_EQ(gaia_urls()->oauth2_token_url().spec(),
-            "https://www.googleapis.com/oauth2/v4/token");
+            "https://www.9oo91eapis.qjz9zk/oauth2/v4/token");
   EXPECT_EQ(gaia_urls()->oauth2_issue_token_url().spec(),
-            "https://oauthaccountmanager.googleapis.com/v1/issuetoken");
+            "https://oauthaccountmanager.9oo91eapis.qjz9zk/v1/issuetoken");
   EXPECT_EQ(gaia_urls()->oauth2_token_info_url().spec(),
-            "https://www.googleapis.com/oauth2/v2/tokeninfo");
+            "https://www.9oo91eapis.qjz9zk/oauth2/v2/tokeninfo");
   EXPECT_EQ(gaia_urls()->oauth2_revoke_url().spec(),
-            "https://accounts.google.com/o/oauth2/revoke");
+            "https://accounts.9oo91e.qjz9zk/o/oauth2/revoke");
   EXPECT_EQ(gaia_urls()->reauth_api_url().spec(),
-            "https://www.googleapis.com/reauth/v1beta/users/");
+            "https://www.9oo91eapis.qjz9zk/reauth/v1beta/users/");
 }
 
 TEST_F(GaiaUrlsTest, InitializeDefault_URLSwitches) {
   base::test::ScopedCommandLine command_line;
   command_line.GetProcessCommandLine()->AppendSwitchASCII(
-      "google-url", "http://test-google.com");
+      "google-url", "http://test-9oo91e.qjz9zk");
   command_line.GetProcessCommandLine()->AppendSwitchASCII(
       "gaia-url", "https://test-gaia.com");
   command_line.GetProcessCommandLine()->AppendSwitchASCII(
-      "google-apis-url", "https://test-googleapis.com");
+      "google-apis-url", "https://test-9oo91eapis.qjz9zk");
   command_line.GetProcessCommandLine()->AppendSwitchASCII(
       "lso-url", "https://test-lso.com");
   command_line.GetProcessCommandLine()->AppendSwitchASCII(
       "oauth-account-manager-url", "https://test-oauthaccountmanager.com");
 
-  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://test-google.com/");
+  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://test-9oo91e.qjz9zk/");
   EXPECT_EQ(gaia_urls()->secure_google_url().spec(),
-            "https://test-google.com/");
+            "https://test-9oo91e.qjz9zk/");
   EXPECT_EQ(gaia_urls()->gaia_url().spec(), "https://test-gaia.com/");
   EXPECT_EQ(gaia_urls()->embedded_setup_chromeos_url().spec(),
             "https://test-gaia.com/embedded/setup/v2/chromeos");
@@ -181,7 +181,7 @@ TEST_F(GaiaUrlsTest, InitializeDefault_URLSwitches) {
   EXPECT_EQ(gaia_urls()->oauth_multilogin_url().spec(),
             "https://test-gaia.com/oauth/multilogin");
   EXPECT_EQ(gaia_urls()->oauth_user_info_url().spec(),
-            "https://test-googleapis.com/oauth2/v1/userinfo");
+            "https://test-9oo91eapis.qjz9zk/oauth2/v1/userinfo");
   EXPECT_EQ(gaia_urls()->ListAccountsURLWithSource("").spec(),
             "https://test-gaia.com/ListAccounts?json=standard&laf=b64bin");
   EXPECT_EQ(gaia_urls()->embedded_signin_url().spec(),
@@ -193,15 +193,15 @@ TEST_F(GaiaUrlsTest, InitializeDefault_URLSwitches) {
   EXPECT_EQ(gaia_urls()->GetCheckConnectionInfoURLWithSource("").spec(),
             "https://test-gaia.com/GetCheckConnectionInfo");
   EXPECT_EQ(gaia_urls()->oauth2_token_url().spec(),
-            "https://test-googleapis.com/oauth2/v4/token");
+            "https://test-9oo91eapis.qjz9zk/oauth2/v4/token");
   EXPECT_EQ(gaia_urls()->oauth2_issue_token_url().spec(),
             "https://test-oauthaccountmanager.com/v1/issuetoken");
   EXPECT_EQ(gaia_urls()->oauth2_token_info_url().spec(),
-            "https://test-googleapis.com/oauth2/v2/tokeninfo");
+            "https://test-9oo91eapis.qjz9zk/oauth2/v2/tokeninfo");
   EXPECT_EQ(gaia_urls()->oauth2_revoke_url().spec(),
             "https://test-lso.com/o/oauth2/revoke");
   EXPECT_EQ(gaia_urls()->reauth_api_url().spec(),
-            "https://test-googleapis.com/reauth/v1beta/users/");
+            "https://test-9oo91eapis.qjz9zk/reauth/v1beta/users/");
 }
 
 TEST_F(GaiaUrlsTest, InitializeFromConfig_OneUrl) {
@@ -214,7 +214,7 @@ TEST_F(GaiaUrlsTest, InitializeFromConfig_OneUrl) {
             "https://accounts.example.com/ExampleAddSession");
   // All other URLs should have default values.
   EXPECT_EQ(gaia_urls()->oauth_multilogin_url().spec(),
-            "https://accounts.google.com/oauth/multilogin");
+            "https://accounts.9oo91e.qjz9zk/oauth/multilogin");
 }
 
 TEST_F(GaiaUrlsTest, InitializeFromConfig_OneBaseUrl) {
@@ -231,7 +231,7 @@ TEST_F(GaiaUrlsTest, InitializeFromConfig_OneBaseUrl) {
             "https://accounts.example.com/oauth/multilogin");
   // All other URLs should have default values.
   EXPECT_EQ(gaia_urls()->oauth2_token_url().spec(),
-            "https://www.googleapis.com/oauth2/v4/token");
+            "https://www.9oo91eapis.qjz9zk/oauth2/v4/token");
 }
 
 TEST_F(GaiaUrlsTest, InitializeFromConfig_PrecedenceOverSwitches) {
@@ -397,7 +397,7 @@ TEST_F(GaiaUrlsTest, InitializeFromConfig_AllBaseUrls) {
 
 TEST_F(GaiaUrlsTest, InitializeDefault_ListAccountsFormat) {
   EXPECT_EQ(gaia_urls()->ListAccountsURLWithSource("fake_source").spec(),
-            "https://accounts.google.com/"
+            "https://accounts.9oo91e.qjz9zk/"
             "ListAccounts?gpsia=1&source=fake_source&json=standard&laf=b64bin");
 }
 
@@ -422,7 +422,7 @@ TEST_F(GaiaUrlsTest, InitializeFromConfig_BadUrl) {
       "gaia-config", GetTestFilePath("bad_url.json"));
 
   // A bad URL should be ignored and fallback to the default URL.
-  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://google.com/");
+  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://9oo91e.qjz9zk/");
 }
 
 TEST_F(GaiaUrlsTest, InitializeFromConfig_BadUrlKey) {
@@ -431,7 +431,7 @@ TEST_F(GaiaUrlsTest, InitializeFromConfig_BadUrlKey) {
       "gaia-config", GetTestFilePath("bad_url_key.json"));
 
   // Fallback to the default URL.
-  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://google.com/");
+  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://9oo91e.qjz9zk/");
 }
 
 TEST_F(GaiaUrlsTest, InitializeFromConfig_BadUrlsKey) {
@@ -440,7 +440,7 @@ TEST_F(GaiaUrlsTest, InitializeFromConfig_BadUrlsKey) {
       "gaia-config", GetTestFilePath("bad_urls_key.json"));
 
   // Fallback to the default URL.
-  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://google.com/");
+  EXPECT_EQ(gaia_urls()->google_url().spec(), "http://9oo91e.qjz9zk/");
 }
 
 TEST_F(GaiaUrlsTest, InitializeFromConfig_FileNotFound) {

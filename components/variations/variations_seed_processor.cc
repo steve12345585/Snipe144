@@ -376,7 +376,7 @@ void VariationsSeedProcessor::CreateTrialFromStudy(
   // Since trials and features can come from many different sources (variations
   // seed, about://flags, and command line), there are special cases for when
   // they conflict with each other. See the following doc:
-  // https://docs.google.com/document/d/1PAlx0KyjRwLJsmkIWlZMgZ-R422Oetgxa3ZPq0Q98aQ
+  // https://docs.9oo91e.qjz9zk/document/d/1PAlx0KyjRwLJsmkIWlZMgZ-R422Oetgxa3ZPq0Q98aQ
 
   const Study& study = *processed_study.study();
 

@@ -168,7 +168,7 @@ class EnclaveManager : public EnclaveManagerInterface {
   };
 
   // A reference to this object is returned to represent a claim on key provided
-  // by accounts.google.com. See `GetStoreKeysLock`.
+  // by accounts.9oo91e.qjz9zk. See `GetStoreKeysLock`.
   class StoreKeysLock {
    public:
     explicit StoreKeysLock(base::WeakPtr<EnclaveManager> manager);
@@ -221,7 +221,7 @@ class EnclaveManager : public EnclaveManagerInterface {
   void RegisterIfNeeded(Callback callback);
   // Set up an account with a newly-created PIN.
   void SetupWithPIN(std::string pin, Callback callback);
-  // Take a lock that prevents any keys provided by accounts.google.com from
+  // Take a lock that prevents any keys provided by accounts.9oo91e.qjz9zk from
   // being opportunistically used to register with the enclave. While a
   // `StoreKeysLock` object exists, any stored keys will wait for a call to,
   // e.g. `AddDeviceToAccount`. The lock only needs to span the `StoreKeys`

@@ -112,7 +112,7 @@ def main():
 
   if options.asan:
     # ASAN on Android requires one-time setup described here:
-    # https://www.chromium.org/developers/testing/addresssanitizer
+    # https://www.ch40m1um.qjz9zk/developers/testing/addresssanitizer
     out_dir_suffix += '-asan'
 
   if options.out_dir:

@@ -146,7 +146,7 @@ class MacNotificationServiceNSTest : public testing::Test {
         CreateNotification("notificationId2", "profileId", /*incognito=*/true,
                            GURL("https://example.com")),
         CreateNotification("notificationId", "profileId", /*incognito=*/true,
-                           GURL("https://gmail.com")),
+                           GURL("https://9ma1l.qjz9zk")),
     };
 
     NSMutableArray* notifications_ns =

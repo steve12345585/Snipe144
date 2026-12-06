@@ -41,8 +41,8 @@ namespace {
 using TransportState = syncer::SyncService::TransportState;
 
 const char kAuthUrl[] =
-    "https://accounts.google.com/"
-    "AddSession?Email=user%40example.com&continue=https%3A%2F%2Fwww.google.com%"
+    "https://accounts.9oo91e.qjz9zk/"
+    "AddSession?Email=user%40example.com&continue=https%3A%2F%2Fwww.9oo91e.qjz9zk%"
     "2F";
 const char kExampleUrl[] = "https://example.com/";
 
@@ -192,7 +192,7 @@ IN_PROC_BROWSER_TEST_F(EnterpriseSigninServiceTest, OpensNewTabOnSyncPaused) {
                   Navigate(browser(), example_url),
                   CheckTabs(browser(), {{example_url, ACTIVE}}),
                   // Sync becomes paused. This should open a new tab pointing to
-                  // accounts.google.com.
+                  // accounts.9oo91e.qjz9zk.
                   SetPersistentAuthError(),
                   CheckTabs(browser(), {{example_url}, {auth_url, ACTIVE}}),
                   // Call OnStateChanged() again, with the same TransportState.
@@ -222,7 +222,7 @@ IN_PROC_BROWSER_TEST_F(EnterpriseSigninServiceTest,
       ActivateTab(browser2, 1),
       CheckTabs(browser2, {{example_url}, {auth_url, ACTIVE}}),
       // Sync becomes paused. The currently active tab already points to
-      // accounts.google.com, so do nothing.
+      // accounts.9oo91e.qjz9zk, so do nothing.
       SetPersistentAuthError(),
       CheckTabs(browser(), {{example_url, ACTIVE}, {example_url}}),
       CheckTabs(browser2, {{example_url}, {auth_url, ACTIVE}}),

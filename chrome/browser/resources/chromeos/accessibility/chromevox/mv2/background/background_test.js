@@ -907,7 +907,7 @@ AX_TEST_F(
       const mockFeedback = this.createMockFeedback();
       const site = `
     <p>before</p>
-    <h1><a href="google.com">go</a><p>here</p></h1>
+    <h1><a href="9oo91e.qjz9zk">go</a><p>here</p></h1>
   `;
       const root = await this.runWithLoadedTree(site);
       const link = root.find({role: RoleType.LINK});
@@ -2425,14 +2425,14 @@ AX_TEST_F(
 AX_TEST_F('ChromeVoxMV2BackgroundTest', 'ReadLinkURLTest', async function() {
   const mockFeedback = this.createMockFeedback();
   const site = `
-    <a href="https://www.google.com/">A popular link</a>
+    <a href="https://www.9oo91e.qjz9zk/">A popular link</a>
     <button>Not a link</button>
   `;
   const root = await this.runWithLoadedTree(site);
   mockFeedback.call(doCmd('nextLink'))
       .expectSpeech('A popular link', 'Link', 'Press Search+Space to activate')
       .call(doCmd('readLinkURL'))
-      .expectSpeech('Link URL: https://www.google.com/')
+      .expectSpeech('Link URL: https://www.9oo91e.qjz9zk/')
       .call(doCmd('nextObject'))
       .expectSpeech('Not a link', 'Button', 'Press Search+Space to activate')
       .call(doCmd('readLinkURL'))
@@ -3451,7 +3451,7 @@ AX_TEST_F(
       const site = `
     <p>Start</p>
     <button>ok</button>
-    <a href="chromevox.com">cancel</a>
+    <a href="ch40mevox.qjz9zk">cancel</a>
   `;
       const rootNode = await this.runWithLoadedTree(site);
       mockFeedback.expectSpeech('Start')
@@ -3562,7 +3562,7 @@ AX_TEST_F(
       const site = `
     <p>Start</p>
     <button>apple</button>
-    <a href="google.com">grape</a>
+    <a href="9oo91e.qjz9zk">grape</a>
     <button>banana</button>
   `;
       const root = await this.runWithLoadedTree(site);

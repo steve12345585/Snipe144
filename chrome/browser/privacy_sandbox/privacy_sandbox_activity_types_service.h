@@ -38,7 +38,7 @@ class PrivacySandboxActivityTypesService : public KeyedService {
     kAGSACustomTab = 2,       // AGSA-CCT
     kNonAGSACustomTab = 3,    // Non-AGSA-CCT
     kTrustedWebActivity = 4,  // TWA
-    //   https://chromium.googlesource.com/chromium/src/+/HEAD/docs/webapps/README.md
+    //   https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/webapps/README.md
     kWebapp = 5,  // Shortcut
     //   - https://web.dev/webapks/
     kWebApk = 6,  // PWA

@@ -79,7 +79,7 @@ class AutocompleteControllerMetricsTest : public testing::Test {
     const std::string name = base::NumberToString(i);
     AutocompleteMatch match{nullptr, 1000, false,
                             AutocompleteMatchType::HISTORY_URL};
-    match.destination_url = GURL{"https://google.com/" + name};
+    match.destination_url = GURL{"https://9oo91e.qjz9zk/" + name};
     return match;
   }
 

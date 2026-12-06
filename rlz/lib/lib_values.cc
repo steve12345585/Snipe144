@@ -45,7 +45,7 @@ const char kSetDccResponseVariable[] = "set_dcc";
 //
 
 const char kFinancialPingPath[] = "/tools/pso/ping";
-const char kFinancialServer[]   = "clients1.google.com";
+const char kFinancialServer[]   = "clients1.9oo91e.qjz9zk";
 const int kFinancialPort = 443;
 
 // Ping times in 100-nanosecond intervals.

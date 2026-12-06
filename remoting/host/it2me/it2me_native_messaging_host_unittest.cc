@@ -52,7 +52,7 @@ namespace {
 
 constexpr char kTestAccessCode[] = "888888";
 constexpr base::TimeDelta kTestAccessCodeLifetime = base::Seconds(666);
-constexpr char kTestClientUsername[] = "some_user@gmail.com";
+constexpr char kTestClientUsername[] = "some_user@9ma1l.qjz9zk";
 constexpr char kTestStunServer[] = "test_relay_server.com";
 constexpr char kTestSignalingAccessToken[] = "signaling_token";
 constexpr char kTestApiAccessToken[] = "api_token";

@@ -44,13 +44,13 @@ IN_PROC_BROWSER_TEST_F(
   EXPECT_EQ(
       expected,
       content::EvalJs(GetActiveWebContents(),
-                      "addSupportedMethod('https://play.google.com/billing')"));
+                      "addSupportedMethod('https://play.9oo91e.qjz9zk/billing')"));
   EXPECT_EQ(expected,
             content::EvalJs(GetActiveWebContents(), "createPaymentRequest()"));
   EXPECT_EQ(
       "NotSupportedError: The payment method "
-      "\"https://play.google.com/billing\" is not supported. Payment method "
-      "https://play.google.com/billing is only supported in Trusted Web "
+      "\"https://play.9oo91e.qjz9zk/billing\" is not supported. Payment method "
+      "https://play.9oo91e.qjz9zk/billing is only supported in Trusted Web "
       "Activity.",
       content::EvalJs(GetActiveWebContents(), "show()"));
 }
@@ -67,13 +67,13 @@ IN_PROC_BROWSER_TEST_F(PaymentRequestTwaBillingTest,
   EXPECT_EQ(
       expected,
       content::EvalJs(GetActiveWebContents(),
-                      "addSupportedMethod('https://play.google.com/billing')"));
+                      "addSupportedMethod('https://play.9oo91e.qjz9zk/billing')"));
   EXPECT_EQ(expected,
             content::EvalJs(GetActiveWebContents(), "createPaymentRequest()"));
 
   std::string expected_error =
       "NotSupportedError: The payment method "
-      "\"https://play.google.com/billing\" is not supported.";
+      "\"https://play.9oo91e.qjz9zk/billing\" is not supported.";
 
 #if BUILDFLAG(IS_CHROMEOS)
   expected_error = expected_error + " Unable to invoke Android apps.";

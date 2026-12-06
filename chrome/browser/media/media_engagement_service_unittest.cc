@@ -344,7 +344,7 @@ TEST_P(MediaEngagementServiceTest, MojoSerialization) {
 
 TEST_P(MediaEngagementServiceTest, RestrictedToHTTPAndHTTPS) {
   std::vector<url::Origin> origins = {
-      url::Origin::Create(GURL("ftp://www.google.com/")),
+      url::Origin::Create(GURL("ftp://www.9oo91e.qjz9zk/")),
       url::Origin::Create(GURL("file://blah")),
       url::Origin::Create(GURL("chrome://")),
       url::Origin::Create(GURL("about://config")),
@@ -366,7 +366,7 @@ TEST_P(MediaEngagementServiceTest, RestrictedToHTTPAndHTTPS) {
 
 TEST_P(MediaEngagementServiceTest,
        HandleRecordVisitAndPlaybackAndAdvanceClockion) {
-  url::Origin origin1 = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin1 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   ExpectScores(origin1, 0.0, 0, 0, TimeNotSet());
   RecordVisitAndPlaybackAndAdvanceClock(origin1);
   ExpectScores(origin1, 0.05, 1, 1, Now());
@@ -386,9 +386,9 @@ TEST_P(MediaEngagementServiceTest,
 
 TEST_P(MediaEngagementServiceTest, IncognitoEngagementService) {
   url::Origin origin1 = url::Origin::Create(GURL("https://www.google.fr/"));
-  url::Origin origin2 = url::Origin::Create(GURL("https://www.google.com/"));
-  url::Origin origin3 = url::Origin::Create(GURL("https://drive.google.com/"));
-  url::Origin origin4 = url::Origin::Create(GURL("https://maps.google.com/"));
+  url::Origin origin2 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk/"));
+  url::Origin origin3 = url::Origin::Create(GURL("https://drive.9oo91e.qjz9zk/"));
+  url::Origin origin4 = url::Origin::Create(GURL("https://maps.9oo91e.qjz9zk/"));
 
   RecordVisitAndPlaybackAndAdvanceClock(origin1);
   base::Time origin1_time = Now();
@@ -495,13 +495,13 @@ TEST_P(MediaEngagementServiceTest, IncognitoOverrideRegularProfile) {
 }
 
 TEST_P(MediaEngagementServiceTest, CleanupOriginsOnHistoryDeletion) {
-  url::Origin origin1 = url::Origin::Create(GURL("https://www.google.com/"));
-  url::Origin origin2 = url::Origin::Create(GURL("https://drive.google.com/"));
+  url::Origin origin1 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk/"));
+  url::Origin origin2 = url::Origin::Create(GURL("https://drive.9oo91e.qjz9zk/"));
   url::Origin origin3 = url::Origin::Create(GURL("https://deleted.com/"));
   url::Origin origin4 = url::Origin::Create(GURL("https://notdeleted.com"));
 
-  GURL url1a = GURL("https://www.google.com/search?q=asdf");
-  GURL url1b = GURL("https://www.google.com/maps/search?q=asdf");
+  GURL url1a = GURL("https://www.9oo91e.qjz9zk/search?q=asdf");
+  GURL url1b = GURL("https://www.9oo91e.qjz9zk/maps/search?q=asdf");
   GURL url3a = GURL("https://deleted.com/test");
 
   // origin1 will have a score that is high enough to not return zero
@@ -631,8 +631,8 @@ TEST_P(MediaEngagementServiceTest, MAYBE_CleanUpDatabaseWhenHistoryIsExpired) {
   // not be deleted. |origin2| will have history either side of the threshold
   // and should also not be deleted. |origin3| will have history before the
   // threshold and should be deleted.
-  url::Origin origin1 = url::Origin::Create(GURL("https://www.google.com"));
-  url::Origin origin2 = url::Origin::Create(GURL("https://drive.google.com"));
+  url::Origin origin1 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
+  url::Origin origin2 = url::Origin::Create(GURL("https://drive.9oo91e.qjz9zk"));
   url::Origin origin3 = url::Origin::Create(GURL("https://deleted.com"));
 
   // Populate test MEI data.
@@ -673,13 +673,13 @@ TEST_P(MediaEngagementServiceTest, MAYBE_CleanUpDatabaseWhenHistoryIsExpired) {
 }
 
 TEST_P(MediaEngagementServiceTest, CleanUpDatabaseWhenHistoryIsDeleted) {
-  url::Origin origin1 = url::Origin::Create(GURL("https://www.google.com/"));
-  url::Origin origin2 = url::Origin::Create(GURL("https://drive.google.com/"));
+  url::Origin origin1 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk/"));
+  url::Origin origin2 = url::Origin::Create(GURL("https://drive.9oo91e.qjz9zk/"));
   url::Origin origin3 = url::Origin::Create(GURL("https://deleted.com/"));
   url::Origin origin4 = url::Origin::Create(GURL("https://notdeleted.com"));
 
-  GURL url1a = GURL("https://www.google.com/search?q=asdf");
-  GURL url1b = GURL("https://www.google.com/maps/search?q=asdf");
+  GURL url1a = GURL("https://www.9oo91e.qjz9zk/search?q=asdf");
+  GURL url1b = GURL("https://www.9oo91e.qjz9zk/maps/search?q=asdf");
   GURL url3a = GURL("https://deleted.com/test");
 
   // origin1 will have a score that is high enough to not return zero
@@ -745,13 +745,13 @@ TEST_P(MediaEngagementServiceTest, CleanUpDatabaseWhenHistoryIsDeleted) {
 }
 
 TEST_P(MediaEngagementServiceTest, HistoryExpirationIsNoOp) {
-  url::Origin origin1 = url::Origin::Create(GURL("https://www.google.com/"));
-  url::Origin origin2 = url::Origin::Create(GURL("https://drive.google.com/"));
+  url::Origin origin1 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk/"));
+  url::Origin origin2 = url::Origin::Create(GURL("https://drive.9oo91e.qjz9zk/"));
   url::Origin origin3 = url::Origin::Create(GURL("https://deleted.com/"));
   url::Origin origin4 = url::Origin::Create(GURL("https://notdeleted.com"));
 
-  GURL url1a = GURL("https://www.google.com/search?q=asdf");
-  GURL url1b = GURL("https://www.google.com/maps/search?q=asdf");
+  GURL url1a = GURL("https://www.9oo91e.qjz9zk/search?q=asdf");
+  GURL url1b = GURL("https://www.9oo91e.qjz9zk/maps/search?q=asdf");
   GURL url3a = GURL("https://deleted.com/test");
 
   SetScores(origin1, MediaEngagementScore::GetScoreMinVisits() + 2, 14);
@@ -796,7 +796,7 @@ TEST_P(MediaEngagementServiceTest, HistoryExpirationIsNoOp) {
 
 TEST_P(MediaEngagementServiceTest,
        CleanupDataOnSiteDataCleanup_OutsideBoundary) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
 
   base::Time today = GetReferenceTime();
   SetNow(today);
@@ -810,7 +810,7 @@ TEST_P(MediaEngagementServiceTest,
 
 TEST_P(MediaEngagementServiceTest,
        CleanupDataOnSiteDataCleanup_WithinBoundary) {
-  url::Origin origin1 = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin1 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   url::Origin origin2 = url::Origin::Create(GURL("https://www.google.co.uk"));
 
   base::Time today = GetReferenceTime();
@@ -829,7 +829,7 @@ TEST_P(MediaEngagementServiceTest,
 }
 
 TEST_P(MediaEngagementServiceTest, CleanupDataOnSiteDataCleanup_NoTimeSet) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
 
   base::Time today = GetReferenceTime();
 
@@ -841,7 +841,7 @@ TEST_P(MediaEngagementServiceTest, CleanupDataOnSiteDataCleanup_NoTimeSet) {
 }
 
 TEST_P(MediaEngagementServiceTest, CleanupDataOnSiteDataCleanup_All) {
-  url::Origin origin1 = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin1 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   url::Origin origin2 = url::Origin::Create(GURL("https://www.google.co.uk"));
 
   base::Time today = GetReferenceTime();
@@ -860,7 +860,7 @@ TEST_P(MediaEngagementServiceTest, CleanupDataOnSiteDataCleanup_All) {
 }
 
 TEST_P(MediaEngagementServiceTest, HasHighEngagement) {
-  url::Origin origin1 = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin1 = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   url::Origin origin2 = url::Origin::Create(GURL("https://www.google.co.uk"));
   url::Origin origin3 = url::Origin::Create(GURL("https://www.example.com"));
 
@@ -883,7 +883,7 @@ TEST_P(MediaEngagementServiceTest, HasHighEngagement) {
 #endif
 TEST_P(MediaEngagementServiceTest,
        MAYBE_HasHighEngagement_PreloadListOriginPresent) {
-  url::Origin origin = url::Origin::Create(GURL("https://google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   EXPECT_FALSE(HasHighEngagement(origin));
 
   // Load Media Engagement Preloaded List.
@@ -904,7 +904,7 @@ TEST_P(MediaEngagementServiceTest,
 #define MAYBE_HasHighEngagement_ScoreVisits HasHighEngagement_ScoreVisits
 #endif
 TEST_P(MediaEngagementServiceTest, MAYBE_HasHighEngagement_ScoreVisits) {
-  url::Origin origin = url::Origin::Create(GURL("https://google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   EXPECT_FALSE(HasHighEngagement(origin));
 
   // Load Media Engagement Preloaded List.
@@ -933,7 +933,7 @@ TEST_P(MediaEngagementServiceTest, MAYBE_HasHighEngagement_ScoreVisits) {
 }
 
 TEST_P(MediaEngagementServiceTest, SchemaVersion_Changed) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 1, 2);
 
   SetSchemaVersion(0);
@@ -946,7 +946,7 @@ TEST_P(MediaEngagementServiceTest, SchemaVersion_Changed) {
 }
 
 TEST_P(MediaEngagementServiceTest, SchemaVersion_Same) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 1, 2);
 
   std::unique_ptr<MediaEngagementService> new_service =

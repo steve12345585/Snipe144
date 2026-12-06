@@ -44,7 +44,7 @@ class CookiesFetcherRestoreUtilBrowserTest : public AndroidBrowserTest {
         Profile::FromBrowserContext(GetActiveWebContents()->GetBrowserContext())
             ->GetPrimaryOTRProfile(/*create_if_needed=*/false);
     CookiesFetcherRestoreCookiesImpl(
-        env, profile, "test", "test", "google.com", "/",
+        env, profile, "test", "test", "9oo91e.qjz9zk", "/",
         /*creation=*/0, /*expiration=*/0, /*last_access=*/0,
         /*last_update=*/0, /*secure=*/true, /*httponly=*/false,
         /*same_site=*/0, /*priority=*/0, partition_key,
@@ -97,7 +97,7 @@ IN_PROC_BROWSER_TEST_F(CookiesFetcherRestoreUtilBrowserTest,
 // A cookie with an SchemefulSite partition key should be restorable.
 IN_PROC_BROWSER_TEST_F(CookiesFetcherRestoreUtilBrowserTest,
                        ValidPartitionKey) {
-  std::string partition_key = "https://google.com";
+  std::string partition_key = "https://9oo91e.qjz9zk";
   Navigate();
   AddCookie(partition_key);
   EXPECT_TRUE(HasCookie(partition_key));

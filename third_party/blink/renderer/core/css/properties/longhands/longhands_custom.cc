@@ -5147,7 +5147,7 @@ void InternalVisitedColor::ApplyValue(StyleResolverState& state,
     // Unresolved color functions are a special case for this property.
     // See Color::ApplyValue.
     // Using Color instead of InternalVisitedColor here, see
-    // https://bugs.chromium.org/p/chromium/issues/detail?id=1236297#c5.
+    // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1236297#c5.
     StyleColor color =
         StyleBuilderConverter::ConvertStyleColor(state, value, true);
     if (color.IsUnresolvedColorFunction()) {

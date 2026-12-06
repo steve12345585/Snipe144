@@ -54,10 +54,10 @@ namespace permissions {
 
 namespace {
 
-constexpr const char* kTopLevelUrl = "https://google.com";
-constexpr const char* kSameOriginFrameUrl = "https://google.com/a/same.html";
-constexpr const char* kCrossOriginFrameUrl = "https://embedded.google.com";
-constexpr const char* kCrossOriginFrameUrl2 = "https://embedded2.google.com";
+constexpr const char* kTopLevelUrl = "https://9oo91e.qjz9zk";
+constexpr const char* kSameOriginFrameUrl = "https://9oo91e.qjz9zk/a/same.html";
+constexpr const char* kCrossOriginFrameUrl = "https://embedded.9oo91e.qjz9zk";
+constexpr const char* kCrossOriginFrameUrl2 = "https://embedded2.9oo91e.qjz9zk";
 
 constexpr const char* kGeolocationUsageHistogramName =
     "Permissions.Experimental.Usage.Geolocation.IsCrossOriginFrame";

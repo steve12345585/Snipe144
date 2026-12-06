@@ -17,7 +17,7 @@ namespace {
 // Supported locales list of Translate v2 API.
 //
 // This list is manually pulled and crafted from
-// https://cloud.google.com/translate/docs/languages.
+// https://cloud.9oo91e.qjz9zk/translate/docs/languages.
 //
 // We use this hard-coded list for checking supported locales of Translate v2
 // API. This list should be periodically updated if the list of the API changes.

@@ -36,7 +36,7 @@ TEST_F(SyncUtilsTest, AreSigninAndSyncSetUpForSafeBrowsingTokenFetches) {
 
   // Sync is enabled.
   AccountInfo account_info = identity_test_env->MakePrimaryAccountAvailable(
-      "foo@gmail.com", signin::ConsentLevel::kSync);
+      "foo@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
   sync_service.SetSignedIn(signin::ConsentLevel::kSync, account_info);
   EXPECT_TRUE(SyncUtils::AreSigninAndSyncSetUpForSafeBrowsingTokenFetches(
       &sync_service, identity_manager,

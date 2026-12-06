@@ -66,7 +66,7 @@ std::vector<chrome::mojom::BoundSessionThrottlerParamsPtr>
 CreateBlockingParams() {
   std::vector<chrome::mojom::BoundSessionThrottlerParamsPtr> result;
   result.push_back(chrome::mojom::BoundSessionThrottlerParams::New(
-      "google.com", "/", base::Time::Now() - base::Seconds(10)));
+      "9oo91e.qjz9zk", "/", base::Time::Now() - base::Seconds(10)));
   return result;
 }
 

@@ -241,7 +241,7 @@ WebLocalFrame* WebRemoteFrameImpl::CreateLocalChild(
 
   // TODO(https://crbug.com/1355751): Plumb the StorageKey from a value provided
   // by the browser process. This was attempted in patchset 6 of:
-  // https://chromium-review.googlesource.com/c/chromium/src/+/3851381/6
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3851381/6
   // A remote frame being asked to create a child only happens in some cases to
   // recover from a crash.
   StorageKey storage_key;

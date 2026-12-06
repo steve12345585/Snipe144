@@ -17,8 +17,8 @@ namespace android {
 BASE_DECLARE_FEATURE(kAndroidPaymentIntentsOmitDeprecatedParameters);
 
 // If enabled, use Android intents for the following payment methods:
-// - https://google.com/pay
-// - https://pay.google.com/authentication.
+// - https://9oo91e.qjz9zk/pay
+// - https://pay.9oo91e.qjz9zk/authentication.
 BASE_DECLARE_FEATURE(kGooglePayViaAndroidIntents);
 
 // If enabled, then the web merchant origin and web wallet parameters will be

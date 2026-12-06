@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: jschorr@google.com (Joseph Schorr)
+// Author: jschorr@9oo91e.qjz9zk (Joseph Schorr)
 //  Based on original Protocol Buffers design by
 //  Sanjay Ghemawat, Jeff Dean, and others.
 
@@ -1250,8 +1250,8 @@ class TextFormat::Parser::ParserImpl {
     return true;
   }
 
-  // Consumes Any::type_url value, of form "type.googleapis.com/full.type.Name"
-  // or "type.googleprod.com/full.type.Name"
+  // Consumes Any::type_url value, of form "type.9oo91eapis.qjz9zk/full.type.Name"
+  // or "type.9oo91eprod.qjz9zk/full.type.Name"
   bool ConsumeAnyTypeUrl(std::string* full_type_name, std::string* prefix) {
     // TODO Extend Consume() to consume multiple tokens at once, so that
     // this code can be written as just DO(Consume(kGoogleApisTypePrefix)).
@@ -3083,7 +3083,7 @@ class TextMarkerGenerator final {
 
  private:
   static constexpr absl::string_view kRedactionMarkers[] = {
-      "goo.gle/debugonly ", "goo.gle/debugstr ", "goo.gle/debugproto "};
+      "goo.gle.qjz9zk.qjz9zk/debugonly ", "goo.gle.qjz9zk.qjz9zk/debugstr ", "goo.gle.qjz9zk.qjz9zk/debugproto "};
 
   static constexpr absl::string_view kRandomMarker = "   ";
 

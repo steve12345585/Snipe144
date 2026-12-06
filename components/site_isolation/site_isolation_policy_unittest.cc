@@ -1422,13 +1422,13 @@ TEST_F(BuiltInIsolatedOriginsTest, DefaultThreshold) {
   // Check that a couple of well-known origins are on the list.
   EXPECT_THAT(
       isolated_origins,
-      ::testing::Contains(url::Origin::Create(GURL("https://google.com/"))));
+      ::testing::Contains(url::Origin::Create(GURL("https://9oo91e.qjz9zk/"))));
   EXPECT_THAT(
       isolated_origins,
       ::testing::Contains(url::Origin::Create(GURL("https://amazon.com/"))));
   EXPECT_THAT(
       isolated_origins,
-      ::testing::Contains(url::Origin::Create(GURL("https://facebook.com/"))));
+      ::testing::Contains(url::Origin::Create(GURL("https://f8c3b00k.qjz9zk/"))));
 
   cpsp->ClearIsolatedOriginsForTesting();
 }
@@ -1559,7 +1559,7 @@ TEST_F(OptInOriginIsolationPolicyTest, BelowThreshold_Android) {
   // require a dedicated process.  This should be the end result, and it
   // implicitly checks that ChildProcessSecurityPolicy::IsIsolatedOrigin()
   // doesn't return true for this origin.
-  const GURL kUrl("https://www.google.com/");
+  const GURL kUrl("https://www.9oo91e.qjz9zk/");
   std::unique_ptr<content::WebContents> web_contents =
       content::WebContentsTester::CreateTestWebContents(browser_context(),
                                                         nullptr);
@@ -1601,7 +1601,7 @@ TEST_F(OptInOriginIsolationPolicyTest, AboveThreshold_Android) {
   // Verify that the resulting SiteInstance requires a dedicated process.  Note
   // that this test disables strict site isolation, so this would happen only
   // if opt-in isolation took place.
-  const GURL kUrl("https://www.google.com/");
+  const GURL kUrl("https://www.9oo91e.qjz9zk/");
   std::unique_ptr<content::WebContents> web_contents =
       content::WebContentsTester::CreateTestWebContents(browser_context(),
                                                         nullptr);
@@ -1627,7 +1627,7 @@ TEST_F(OptInOriginIsolationPolicyTest, NonAndroid) {
   // Verify that the resulting SiteInstance requires a dedicated process.  Note
   // that this test disables strict site isolation, so this would happen only
   // if opt-in isolation took place.
-  const GURL kUrl("https://www.google.com/");
+  const GURL kUrl("https://www.9oo91e.qjz9zk/");
   std::unique_ptr<content::WebContents> web_contents =
       content::WebContentsTester::CreateTestWebContents(browser_context(),
                                                         nullptr);

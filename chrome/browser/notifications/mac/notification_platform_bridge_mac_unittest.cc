@@ -172,7 +172,7 @@ class NotificationPlatformBridgeMacTest : public testing::Test {
 
 TEST_F(NotificationPlatformBridgeMacTest, TestDisplayNoButtons) {
   std::unique_ptr<Notification> notification =
-      CreateBanner("Title", "Context", "https://gmail.com", nullptr, nullptr);
+      CreateBanner("Title", "Context", "https://9ma1l.qjz9zk", nullptr, nullptr);
 
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -186,7 +186,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestDisplayNoButtons) {
   const auto& delivered_notification = notifications[0];
   EXPECT_EQ(u"Title", delivered_notification->title);
   EXPECT_EQ(u"Context", delivered_notification->body);
-  EXPECT_EQ(u"gmail.com", delivered_notification->subtitle);
+  EXPECT_EQ(u"9ma1l.qjz9zk", delivered_notification->subtitle);
   EXPECT_TRUE(delivered_notification->buttons.empty());
   EXPECT_TRUE(delivered_notification->show_settings_button);
 }
@@ -196,7 +196,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestIncognitoProfile) {
       CreateBannerDispatcher(), CreateAlertDispatcher(),
       CreateWebAppDispatcherFactory());
   std::unique_ptr<Notification> notification =
-      CreateBanner("Title", "Context", "https://gmail.com", nullptr, nullptr);
+      CreateBanner("Title", "Context", "https://9ma1l.qjz9zk", nullptr, nullptr);
 
   TestingProfile::Builder profile_builder;
   profile_builder.SetPath(profile()->GetPath());
@@ -226,7 +226,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestIncognitoProfile) {
 
 TEST_F(NotificationPlatformBridgeMacTest, TestDisplayNoSettings) {
   std::unique_ptr<Notification> notification = CreateNotification(
-      "Title", "Context", "https://gmail.com", nullptr, nullptr,
+      "Title", "Context", "https://9ma1l.qjz9zk", nullptr, nullptr,
       /*require_interaction=*/false, /*show_settings_button=*/false);
 
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
@@ -241,14 +241,14 @@ TEST_F(NotificationPlatformBridgeMacTest, TestDisplayNoSettings) {
   const auto& delivered_notification = notifications[0];
   EXPECT_EQ(u"Title", delivered_notification->title);
   EXPECT_EQ(u"Context", delivered_notification->body);
-  EXPECT_EQ(u"gmail.com", delivered_notification->subtitle);
+  EXPECT_EQ(u"9ma1l.qjz9zk", delivered_notification->subtitle);
   EXPECT_TRUE(delivered_notification->buttons.empty());
   EXPECT_FALSE(delivered_notification->show_settings_button);
 }
 
 TEST_F(NotificationPlatformBridgeMacTest, TestDisplayOneButton) {
   std::unique_ptr<Notification> notification = CreateBanner(
-      "Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      "Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
 
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -261,14 +261,14 @@ TEST_F(NotificationPlatformBridgeMacTest, TestDisplayOneButton) {
   const auto& delivered_notification = notifications[0];
   EXPECT_EQ(u"Title", delivered_notification->title);
   EXPECT_EQ(u"Context", delivered_notification->body);
-  EXPECT_EQ(u"gmail.com", delivered_notification->subtitle);
+  EXPECT_EQ(u"9ma1l.qjz9zk", delivered_notification->subtitle);
   EXPECT_EQ(1u, delivered_notification->buttons.size());
   EXPECT_TRUE(delivered_notification->show_settings_button);
 }
 
 TEST_F(NotificationPlatformBridgeMacTest, TestDisplayProgress) {
   std::unique_ptr<Notification> notification =
-      CreateBanner("Title", "Context", "https://gmail.com", nullptr, nullptr);
+      CreateBanner("Title", "Context", "https://9ma1l.qjz9zk", nullptr, nullptr);
   const int kSamplePercent = 10;
 
   notification->set_progress(kSamplePercent);
@@ -293,7 +293,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestDisplayProgress) {
 TEST_F(NotificationPlatformBridgeMacTest,
        TestDisplayUpdatesExistingNotification) {
   std::unique_ptr<Notification> notification = CreateNotification(
-      "Title", "Context", "https://gmail.com", nullptr, nullptr,
+      "Title", "Context", "https://9ma1l.qjz9zk", nullptr, nullptr,
       /*require_interaction=*/false, /*show_settings_button=*/false);
 
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
@@ -311,7 +311,7 @@ TEST_F(NotificationPlatformBridgeMacTest,
   }
 
   notification = CreateNotification(
-      "New Title", "Context", "https://gmail.com", nullptr, nullptr,
+      "New Title", "Context", "https://9ma1l.qjz9zk", nullptr, nullptr,
       /*require_interaction=*/false, /*show_settings_button=*/false);
   bridge->Display(NotificationHandler::Type::WEB_PERSISTENT, profile(),
                   *notification, nullptr);
@@ -324,7 +324,7 @@ TEST_F(NotificationPlatformBridgeMacTest,
   }
 
   notification = CreateNotification(
-      "New Title", "Context", "https://gmail.com", nullptr, nullptr,
+      "New Title", "Context", "https://9ma1l.qjz9zk", nullptr, nullptr,
       /*require_interaction=*/true, /*show_settings_button=*/false);
   bridge->Display(NotificationHandler::Type::WEB_PERSISTENT, profile(),
                   *notification, nullptr);
@@ -339,7 +339,7 @@ TEST_F(NotificationPlatformBridgeMacTest,
 
 TEST_F(NotificationPlatformBridgeMacTest, TestCloseNotification) {
   std::unique_ptr<Notification> notification = CreateBanner(
-      "Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      "Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
 
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -355,7 +355,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestCloseNotification) {
 
 TEST_F(NotificationPlatformBridgeMacTest, TestGetDisplayed) {
   std::unique_ptr<Notification> notification = CreateBanner(
-      "Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      "Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
       CreateWebAppDispatcherFactory());
@@ -371,7 +371,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestGetDisplayed) {
   }
   {
     base::test::TestFuture<std::set<std::string>, bool> notifications;
-    bridge->GetDisplayedForOrigin(profile(), GURL("https://gmail.com"),
+    bridge->GetDisplayedForOrigin(profile(), GURL("https://9ma1l.qjz9zk"),
                                   notifications.GetCallback());
     EXPECT_EQ(1u, notifications.Get<0>().size());
   }
@@ -385,7 +385,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestGetDisplayed) {
 
 TEST_F(NotificationPlatformBridgeMacTest, TestQuitRemovesNotifications) {
   std::unique_ptr<Notification> notification = CreateBanner(
-      "Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      "Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
   {
     auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
         CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -404,7 +404,7 @@ TEST_F(NotificationPlatformBridgeMacTest,
       CreateWebAppDispatcherFactory());
 
   std::unique_ptr<Notification> notification = CreateBanner(
-      "Title", "Context", "https://gmail.com", "Button 1", "Button 2");
+      "Title", "Context", "https://9ma1l.qjz9zk", "Button 1", "Button 2");
 
   TestingProfile::Builder profile_builder;
   profile_builder.SetPath(profile()->GetPath());
@@ -439,7 +439,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestNullProfileShutdown) {
 
 TEST_F(NotificationPlatformBridgeMacTest, TestDisplayAlert) {
   std::unique_ptr<Notification> alert =
-      CreateAlert("Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      CreateAlert("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
       CreateWebAppDispatcherFactory());
@@ -451,9 +451,9 @@ TEST_F(NotificationPlatformBridgeMacTest, TestDisplayAlert) {
 
 TEST_F(NotificationPlatformBridgeMacTest, TestDisplayBannerAndAlert) {
   std::unique_ptr<Notification> alert =
-      CreateAlert("Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      CreateAlert("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
   std::unique_ptr<Notification> banner = CreateBanner(
-      "Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      "Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
       CreateWebAppDispatcherFactory());
@@ -467,7 +467,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestDisplayBannerAndAlert) {
 
 TEST_F(NotificationPlatformBridgeMacTest, TestCloseAlert) {
   std::unique_ptr<Notification> alert =
-      CreateAlert("Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      CreateAlert("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
       CreateWebAppDispatcherFactory());
@@ -482,9 +482,9 @@ TEST_F(NotificationPlatformBridgeMacTest, TestCloseAlert) {
 
 TEST_F(NotificationPlatformBridgeMacTest, TestQuitRemovesBannersAndAlerts) {
   std::unique_ptr<Notification> notification = CreateBanner(
-      "Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      "Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
   std::unique_ptr<Notification> alert =
-      CreateAlert("Title", "Context", "https://gmail.com", "Button 1", nullptr);
+      CreateAlert("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr);
 
   auto banner_dispatcher = std::make_unique<MockNotificationDispatcherMac>();
   MockNotificationDispatcherMac* banner_dispatcher_ptr =
@@ -521,7 +521,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestDisplayETLDPlusOne) {
   bridge->Display(NotificationHandler::Type::WEB_PERSISTENT, profile(),
                   Notification("notification_id1", *notification), nullptr);
 
-  notification = CreateBanner("Title", "Context", "https://mail.appspot.com",
+  notification = CreateBanner("Title", "Context", "https://mail.8pp2p8t.qjz9zk",
                               "Button 1", nullptr);
   bridge->Display(NotificationHandler::Type::WEB_PERSISTENT, profile(),
                   Notification("notification_id2", *notification), nullptr);
@@ -551,7 +551,7 @@ TEST_F(NotificationPlatformBridgeMacTest, TestDisplayETLDPlusOne) {
   const auto& notifications = banner_dispatcher()->notifications();
   EXPECT_EQ(6u, notifications.size());
   EXPECT_EQ(u"test.co.uk", notifications[0]->subtitle);
-  EXPECT_EQ(u"mail.appspot.com", notifications[1]->subtitle);
+  EXPECT_EQ(u"mail.8pp2p8t.qjz9zk", notifications[1]->subtitle);
   EXPECT_EQ(u"tests.peter.sh", notifications[2]->subtitle);
   EXPECT_EQ(u"peter.sh", notifications[3]->subtitle);
   EXPECT_EQ(u"localhost:8080", notifications[4]->subtitle);
@@ -572,7 +572,7 @@ class NotificationPlatformBridgeMacTestWithNotificationAttribution
     NotificationPlatformBridgeMacTest::SetUp();
     web_app::test::AwaitStartWebAppProviderAndSubsystems(profile());
     installed_app_id_ = web_app::test::InstallDummyWebApp(
-        profile(), "Web App Name", GURL("https://gmail.com"));
+        profile(), "Web App Name", GURL("https://9ma1l.qjz9zk"));
     // TODO(https://crbug.com/328437955): Remove this when OS integration
     // happens safely by default.
     AppShimRegistry::Get()->OnAppInstalledForProfile(installed_app_id_,
@@ -589,10 +589,10 @@ class NotificationPlatformBridgeMacTestWithNotificationAttribution
 TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
        BannersAndAlertsAreAttributed) {
   std::unique_ptr<Notification> alert =
-      CreateAlert("Title", "Context", "https://gmail.com", "Button 1", nullptr,
+      CreateAlert("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr,
                   installed_app_id_);
   std::unique_ptr<Notification> banner =
-      CreateBanner("Title", "Context", "https://gmail.com", "Button 1", nullptr,
+      CreateBanner("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr,
                    installed_app_id_);
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -611,7 +611,7 @@ TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
 TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
        CloseNotificationInWebApp) {
   std::unique_ptr<Notification> banner =
-      CreateBanner("Title", "Context", "https://gmail.com", "Button 1", nullptr,
+      CreateBanner("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr,
                    installed_app_id_);
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -629,7 +629,7 @@ TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
 TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
        DisplayMovesNotificationToWebApp) {
   std::unique_ptr<Notification> banner = CreateBanner(
-      "Title", "Context", "https://gmail.com", "Button 1", /*button2=*/nullptr,
+      "Title", "Context", "https://9ma1l.qjz9zk", "Button 1", /*button2=*/nullptr,
       /*web_app_id=*/"");
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -641,7 +641,7 @@ TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
   EXPECT_TRUE(alert_dispatcher()->notifications().empty());
   EXPECT_EQ(1u, banner_dispatcher()->notifications().size());
 
-  banner = CreateBanner("Title", "Context", "https://gmail.com", "Button 1",
+  banner = CreateBanner("Title", "Context", "https://9ma1l.qjz9zk", "Button 1",
                         /*button2=*/nullptr, installed_app_id_);
   bridge->Display(NotificationHandler::Type::WEB_PERSISTENT, profile(),
                   Notification("notification_id1", *banner), nullptr);
@@ -656,7 +656,7 @@ TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
 TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
        GetDisplayed) {
   std::unique_ptr<Notification> banner =
-      CreateBanner("Title", "Context", "https://gmail.com", "Button 1", nullptr,
+      CreateBanner("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr,
                    installed_app_id_);
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -676,7 +676,7 @@ TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
   }
   {
     base::test::TestFuture<std::set<std::string>, bool> future;
-    bridge->GetDisplayedForOrigin(profile(), GURL("https://gmail.com"),
+    bridge->GetDisplayedForOrigin(profile(), GURL("https://9ma1l.qjz9zk"),
                                   future.GetCallback());
     auto [notifications, supports_synchronization] = future.Get();
     EXPECT_EQ(1u, notifications.size());
@@ -696,7 +696,7 @@ TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
 TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
        GetDisplayedWithoutExistingDispatcher) {
   std::unique_ptr<Notification> banner =
-      CreateBanner("Title", "Context", "https://gmail.com", "Button 1", nullptr,
+      CreateBanner("Title", "Context", "https://9ma1l.qjz9zk", "Button 1", nullptr,
                    installed_app_id_);
   auto bridge = std::make_unique<NotificationPlatformBridgeMac>(
       CreateBannerDispatcher(), CreateAlertDispatcher(),
@@ -705,7 +705,7 @@ TEST_F(NotificationPlatformBridgeMacTestWithNotificationAttribution,
 
   {
     base::test::TestFuture<std::set<std::string>, bool> future;
-    bridge->GetDisplayedForOrigin(profile(), GURL("https://gmail.com"),
+    bridge->GetDisplayedForOrigin(profile(), GURL("https://9ma1l.qjz9zk"),
                                   future.GetCallback());
     auto [notifications, supports_synchronization] = future.Get();
     EXPECT_EQ(0u, notifications.size());

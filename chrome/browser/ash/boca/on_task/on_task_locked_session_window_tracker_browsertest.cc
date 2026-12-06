@@ -72,8 +72,8 @@ constexpr char kTabUrl1Host[] = "www.example.com";
 constexpr char kTabUrl1SubDomainHost[] = "example.child.com";
 constexpr char kTabUrl1FrontSubDomainHost[] = "sub.example.com";
 constexpr char kTabUrl2Host[] = "www.company.org";
-constexpr char kTabGoogleHost[] = "www.google.com";
-constexpr char kTabGoogleDocsHost[] = "docs.google.com";
+constexpr char kTabGoogleHost[] = "www.9oo91e.qjz9zk";
+constexpr char kTabGoogleDocsHost[] = "docs.9oo91e.qjz9zk";
 constexpr char kChromeBocaAppQueryUrl[] =
     "chrome-untrusted://boca-app/q?queryForm";
 
@@ -781,7 +781,7 @@ IN_PROC_BROWSER_TEST_F(OnTaskLockedSessionWindowTrackerBrowserTest,
   EXPECT_EQ(on_task_blocklist->GetURLBlocklistState(google_search_url),
             policy::URLBlocklist::URLBlocklistState::URL_IN_ALLOWLIST);
   const GURL google_redirect_url = embedded_test_server()->GetURL(
-      kTabGoogleHost, "/url?q=https://classroom.google.com");
+      kTabGoogleHost, "/url?q=https://classroom.9oo91e.qjz9zk");
   EXPECT_EQ(on_task_blocklist->GetURLBlocklistState(google_redirect_url),
             policy::URLBlocklist::URLBlocklistState::URL_IN_ALLOWLIST);
   const GURL url_1_subdomain =

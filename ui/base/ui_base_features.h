@@ -251,7 +251,7 @@ COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FEATURE(kAsyncFullscreenWindowState);
 
 // Enable ClipboardChange event API
-// https://chromestatus.com/feature/5085102657503232
+// https://ch40mestatus.qjz9zk/feature/5085102657503232
 COMPONENT_EXPORT(UI_BASE_FEATURES)
 BASE_DECLARE_FEATURE(kPlatformClipboardMonitor);
 

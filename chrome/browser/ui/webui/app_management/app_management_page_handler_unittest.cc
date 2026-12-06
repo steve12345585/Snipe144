@@ -680,9 +680,9 @@ TEST_P(AppManagementPageHandlerTestBase, GetScopeExtensions) {
       web_app::ScopeExtensionInfo::CreateForScope(
           GURL("https://localhost:9999")),
       web_app::ScopeExtensionInfo::CreateForScope(
-          GURL("https://google.com/search?q=search+query")),
+          GURL("https://9oo91e.qjz9zk/search?q=search+query")),
       web_app::ScopeExtensionInfo::CreateForScope(
-          GURL("https://google.com/search?q=search+query#fragment")),
+          GURL("https://9oo91e.qjz9zk/search?q=search+query#fragment")),
   });
 
   web_app::WebAppInstallParams install_params;
@@ -708,7 +708,7 @@ TEST_P(AppManagementPageHandlerTestBase, GetScopeExtensions) {
   std::vector<std::string> expected_scope_extensions = {
       "xn--n3h.net" /* Unicode */,
       "app.siteb.com",
-      "google.com",
+      "9oo91e.qjz9zk",
       "localhost",
       "sitea.com",
       "*.sitec.com",
@@ -935,7 +935,7 @@ TEST_P(AppManagementPageHandlerArcTest, OpenStorePageArcAppPlayStore) {
   EXPECT_EQ(intents.size(), 1U);
   EXPECT_EQ(intents[0].activity->package_name, arc::kPlayStorePackage);
   EXPECT_EQ(intents[0].intent->data.value(),
-            "https://play.google.com/store/apps/details?id=" +
+            "https://play.9oo91e.qjz9zk/store/apps/details?id=" +
                 fake_apps[1]->package_name);
 }
 
@@ -948,8 +948,8 @@ TEST_P(AppManagementPageHandlerArcTest, OpenStorePageWebAppPlayStore) {
   package->last_backup_time = 1;
   package->sync = true;
   package->web_app_info = arc::mojom::WebAppInfo::New(
-      "Fake App Title", "https://www.google.com/index.html",
-      "https://www.google.com/", 0xFFAABBCC);
+      "Fake App Title", "https://www.9oo91e.qjz9zk/index.html",
+      "https://www.9oo91e.qjz9zk/", 0xFFAABBCC);
   packages.push_back(std::move(package));
 
   std::vector<arc::mojom::AppInfoPtr> apps;
@@ -974,7 +974,7 @@ TEST_P(AppManagementPageHandlerArcTest, OpenStorePageWebAppPlayStore) {
   EXPECT_EQ(intents.size(), 1U);
   EXPECT_EQ(intents[0].activity->package_name, arc::kPlayStorePackage);
   EXPECT_EQ(intents[0].intent->data.value(),
-            "https://play.google.com/store/apps/details?id=package_name");
+            "https://play.9oo91e.qjz9zk/store/apps/details?id=package_name");
 }
 
 TEST_P(AppManagementPageHandlerArcTest, SetAppLocale) {

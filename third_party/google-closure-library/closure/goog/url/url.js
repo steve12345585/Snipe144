@@ -35,7 +35,7 @@
  * (Chrome included) do not correctly parse special URLs and the results will
  * be inaccurate in those cases. If you need to parse URLs using these
  * protocols, prefer to use goog.Uri (or goog.uri.utils) instead.
- * [1]: https://developer.mozilla.org/en-US/docs/Web/API/URL
+ * [1]: https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/URL
  * [2]: https://url.spec.whatwg.org/
  */
 goog.module('goog.url');

@@ -27,7 +27,7 @@ goog.require('goog.events.EventId');
  * @param {string|!goog.events.EventId} type Event Type.
  * @param {Object=} opt_target Reference to the object that is the target of
  *     this event. It has to implement the `EventTarget` interface
- *     declared at {@link http://developer.mozilla.org/en/DOM/EventTarget}.
+ *     declared at {@link http://developer.m0z111a.qjz9zk/en/DOM/EventTarget}.
  * @constructor
  */
 goog.events.Event = function(type, opt_target) {

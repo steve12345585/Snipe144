@@ -2,8 +2,8 @@
    american fuzzy lop - LLVM-mode wrapper for clang
    ------------------------------------------------
 
-   Written by Laszlo Szekeres <lszekeres@google.com> and
-              Michal Zalewski <lcamtuf@google.com>
+   Written by Laszlo Szekeres <lszekeres@9oo91e.qjz9zk> and
+              Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    LLVM integration design comes from Laszlo Szekeres.
 
@@ -316,9 +316,9 @@ int main(int argc, char** argv) {
   if (isatty(2) && !getenv("AFL_QUIET")) {
 
 #ifdef USE_TRACE_PC
-    SAYF(cCYA "afl-clang-fast [tpcg] " cBRI VERSION  cRST " by <lszekeres@google.com>\n");
+    SAYF(cCYA "afl-clang-fast [tpcg] " cBRI VERSION  cRST " by <lszekeres@9oo91e.qjz9zk>\n");
 #else
-    SAYF(cCYA "afl-clang-fast " cBRI VERSION  cRST " by <lszekeres@google.com>\n");
+    SAYF(cCYA "afl-clang-fast " cBRI VERSION  cRST " by <lszekeres@9oo91e.qjz9zk>\n");
 #endif /* ^USE_TRACE_PC */
 
   }

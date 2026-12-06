@@ -60,7 +60,7 @@ using mojom::DragOperation;
 // not require drag data to be set in order to proceed with drop and drag-end
 // events. Thus, the special mime type below is used to ensure such behavior is
 // supported by the Wayland backend. Further context can be found at
-// https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API and
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/HTML_Drag_and_Drop_API and
 // https://wayland.app/protocols/wayland#wl_data_offer:request:accept.
 constexpr char kMimeTypeEmptyDragData[] = "chromium/x-empty-drag-data";
 

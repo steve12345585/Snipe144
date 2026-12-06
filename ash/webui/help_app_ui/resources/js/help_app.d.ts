@@ -121,7 +121,7 @@ declare interface DeviceInfo {
   /**
    * The user type of the profile currently running. e.g. "unmanaged".
    * The possible values for this can be found at
-   * https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/apps/user_type_filter.cc;l=30;drc=fe09990eb42846949283fa0bbd315f9bc06c54e5.
+   * https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/apps/user_type_filter.cc;l=30;drc=fe09990eb42846949283fa0bbd315f9bc06c54e5.
    */
   userType: string;
   /** If Steam is allowed for the device, regardless of install status. */

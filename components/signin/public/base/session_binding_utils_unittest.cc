@@ -103,7 +103,7 @@ TEST(SessionBindingUtilsTest,
   std::optional<std::string> result =
       CreateKeyRegistrationHeaderAndPayloadForTokenBinding(
           "test_client_id", "test_auth_code",
-          GURL("https://accounts.google.com/RegisterKey"),
+          GURL("https://accounts.9oo91e.qjz9zk/RegisterKey"),
           crypto::SignatureVerifier::SignatureAlgorithm::ECDSA_SHA256,
           std::vector<uint8_t>({1, 2, 3}),
           base::Time::UnixEpoch() + base::Days(200) + base::Milliseconds(123));
@@ -122,13 +122,13 @@ TEST(SessionBindingUtilsTest,
   base::Value::Dict expected_payload =
       base::Value::Dict()
           .Set("sub", "test_client_id")
-          .Set("aud", "https://accounts.google.com/RegisterKey")
+          .Set("aud", "https://accounts.9oo91e.qjz9zk/RegisterKey")
           // Base64UrlEncode(SHA256("test_auth_code"));
           .Set("jti", "TQurqawiFBU95_obuobFjt-aOhaU14_YdtMTCEjyTkM")
           .Set("iat", 17280000)
           .Set("key", base::Value::Dict()
                           .Set("kty",
-                               "accounts.google.com/.well-known/kty/"
+                               "accounts.9oo91e.qjz9zk/.well-known/kty/"
                                "SubjectPublicKeyInfo")
                           .Set("SubjectPublicKeyInfo", "AQID"));
 
@@ -140,7 +140,7 @@ TEST(SessionBindingUtilsTest,
      CreateKeyRegistrationHeaderAndPayloadForSessionBinding) {
   std::optional<std::string> result =
       CreateKeyRegistrationHeaderAndPayloadForSessionBinding(
-          "test_challenge", GURL("https://accounts.google.com/RegisterKey"),
+          "test_challenge", GURL("https://accounts.9oo91e.qjz9zk/RegisterKey"),
           crypto::SignatureVerifier::SignatureAlgorithm::RSA_PKCS1_SHA256,
           std::vector<uint8_t>({1, 2, 3}),
           base::Time::UnixEpoch() + base::Days(200) + base::Milliseconds(123));
@@ -158,12 +158,12 @@ TEST(SessionBindingUtilsTest,
       base::Value::Dict().Set("alg", "RS256").Set("typ", "jwt");
   base::Value::Dict expected_payload =
       base::Value::Dict()
-          .Set("aud", "https://accounts.google.com/RegisterKey")
+          .Set("aud", "https://accounts.9oo91e.qjz9zk/RegisterKey")
           .Set("jti", "test_challenge")
           .Set("iat", 17280000)
           .Set("key", base::Value::Dict()
                           .Set("kty",
-                               "accounts.google.com/.well-known/kty/"
+                               "accounts.9oo91e.qjz9zk/.well-known/kty/"
                                "SubjectPublicKeyInfo")
                           .Set("SubjectPublicKeyInfo", "AQID"));
 
@@ -186,7 +186,7 @@ TEST_P(SessionBindingUtilsEphemeralKeyParamTest,
   std::optional<std::string> result = CreateKeyAssertionHeaderAndPayload(
       crypto::SignatureVerifier::SignatureAlgorithm::ECDSA_SHA256,
       std::vector<uint8_t>({1, 2, 3}), "test_client_id", "test_challenge",
-      GURL("https://accounts.google.com/VerifyKey"), "test_namespace",
+      GURL("https://accounts.9oo91e.qjz9zk/VerifyKey"), "test_namespace",
       ephemeral_key.has_value() ? ephemeral_key->ExportPublicKey()
                                 : std::string_view());
   ASSERT_TRUE(result.has_value());
@@ -207,7 +207,7 @@ TEST_P(SessionBindingUtilsEphemeralKeyParamTest,
   base::Value::Dict expected_payload =
       base::Value::Dict()
           .Set("sub", "test_client_id")
-          .Set("aud", "https://accounts.google.com/VerifyKey")
+          .Set("aud", "https://accounts.9oo91e.qjz9zk/VerifyKey")
           .Set("jti", "test_challenge")
           // Base64UrlEncode(SHA256(public_key));
           .Set("iss", "A5BYxvLAy0ksUzsKTRTvd8wPeKvMztUofYShogEc-4E")
@@ -218,7 +218,7 @@ TEST_P(SessionBindingUtilsEphemeralKeyParamTest,
         base::Value::Dict()
             .Set(
                 "kty",
-                "type.googleapis.com/google.crypto.tink.EciesAeadHkdfPublicKey")
+                "type.9oo91eapis.qjz9zk/google.crypto.tink.EciesAeadHkdfPublicKey")
             .Set("TinkKeysetPublicKeyInfo",
                  Base64UrlEncode(ephemeral_key->ExportPublicKey())));
   }

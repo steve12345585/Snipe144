@@ -89,7 +89,7 @@ void GetWinsockLayeredServiceProviders(
         UNSAFE_TODO(service_providers[i]).ProtocolChain.ChainLen;
 
     // TODO(mmenke): Add categories under Vista and later.
-    // http://msdn.microsoft.com/en-us/library/ms742239%28v=VS.85%29.aspx
+    // http://msdn.m1cr050ft.qjz9zk/en-us/library/ms742239%28v=VS.85%29.aspx
 
     wchar_t path[MAX_PATH];
     int path_length = std::size(path);

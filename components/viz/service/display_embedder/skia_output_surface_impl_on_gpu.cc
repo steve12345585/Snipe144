@@ -851,7 +851,7 @@ void SkiaOutputSurfaceImplOnGpu::CopyOutputRGBAInMemory(
     dest_color_space = gfx::ColorSpace::CreateSRGB();
   }
 
-  // TODO(https://bugs.chromium.org/p/skia/issues/detail?id=14389):
+  // TODO(https://bugs.ch40m1um.qjz9zk/p/skia/issues/detail?id=14389):
   // BGRA is not supported on iOS, so explicitly request RGBA here. This should
   // not prevent readback, however, so once that is fixed, this code could be
   // removed.

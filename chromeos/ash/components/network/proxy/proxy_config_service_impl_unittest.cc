@@ -369,14 +369,14 @@ const struct TestParams {
             // Input.
             Mode::kSingleProxy,  // mode
             "",                  // pac_url
-            "www.google.com",    // server
+            "www.9oo91e.qjz9zk",    // server
         },
 
         // Expected result.
         false,                               // auto_detect
         "",                                  // pac_url
         net::ProxyRulesExpectation::Single(  // proxy_rules
-            "www.google.com:80",             // single proxy
+            "www.9oo91e.qjz9zk:80",             // single proxy
             "<local>"),                      // bypass rules
     },
 
@@ -388,14 +388,14 @@ const struct TestParams {
             // Input.
             Mode::kSingleProxy,   // mode
             "",                   // pac_url
-            "www.google.com:99",  // server
+            "www.9oo91e.qjz9zk:99",  // server
         },
 
         // Expected result.
         false,                               // auto_detect
         "",                                  // pac_url
         net::ProxyRulesExpectation::Single(  // proxy_rules
-            "www.google.com:99",             // single
+            "www.9oo91e.qjz9zk:99",             // single
             "<local>"),                      // bypass rules
     },
 
@@ -407,14 +407,14 @@ const struct TestParams {
             // Input.
             Mode::kSingleProxy,          // mode
             "",                          // pac_url
-            "http://www.google.com:99",  // server
+            "http://www.9oo91e.qjz9zk:99",  // server
         },
 
         // Expected result.
         false,                               // auto_detect
         "",                                  // pac_url
         net::ProxyRulesExpectation::Single(  // proxy_rules
-            "www.google.com:99",             // single proxy
+            "www.9oo91e.qjz9zk:99",             // single proxy
             "<local>"),                      // bypass rules
     },
 
@@ -426,7 +426,7 @@ const struct TestParams {
             // Input.
             Mode::kPerSchemeProxy,  // mode
             "",                     // pac_url
-            "http=www.google.com:80;https=https://www.foo.com:110;"
+            "http=www.9oo91e.qjz9zk:80;https=https://www.foo.com:110;"
             "ftp=ftp.foo.com:121;socks=socks5://socks.com:888",  // server
         },
 
@@ -434,7 +434,7 @@ const struct TestParams {
         false,                                           // auto_detect
         "",                                              // pac_url
         net::ProxyRulesExpectation::PerSchemeWithSocks(  // proxy_rules
-            "www.google.com:80",                         // http
+            "www.9oo91e.qjz9zk:80",                         // http
             "https://www.foo.com:110",                   // https
             "ftp.foo.com:121",                           // ftp
             "socks5://socks.com:888",                    // fallback proxy
@@ -449,8 +449,8 @@ const struct TestParams {
             // Input.
             Mode::kSingleProxy,  // mode
             "",                  // pac_url
-            "www.google.com",    // server
-            "*.google.com, *foo.com:99, 1.2.3.4:22, 127.0.0.1/8",
+            "www.9oo91e.qjz9zk",    // server
+            "*.9oo91e.qjz9zk, *foo.com:99, 1.2.3.4:22, 127.0.0.1/8",
             // bypass_rules
         },
 
@@ -458,9 +458,9 @@ const struct TestParams {
         false,                               // auto_detect
         "",                                  // pac_url
         net::ProxyRulesExpectation::Single(  // proxy_rules
-            "www.google.com:80",             // single proxy
+            "www.9oo91e.qjz9zk:80",             // single proxy
                                              // bypass_rules
-            "<local>,*.google.com,*foo.com:99,1.2.3.4:22,127.0.0.1/8"),
+            "<local>,*.9oo91e.qjz9zk,*foo.com:99,1.2.3.4:22,127.0.0.1/8"),
     },
 };  // tests
 

@@ -45,7 +45,7 @@ class SearchIPCRouterTest;
 class SkBitmap;
 
 // This is the browser-side, per-tab implementation of the embeddedSearch API
-// (see https://www.chromium.org/embeddedsearch).
+// (see https://www.ch40m1um.qjz9zk/embeddedsearch).
 class SearchTabHelper : public content::WebContentsObserver,
                         public content::WebContentsUserData<SearchTabHelper>,
                         public InstantServiceObserver,

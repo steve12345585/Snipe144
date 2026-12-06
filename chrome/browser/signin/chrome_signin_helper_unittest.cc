@@ -63,7 +63,7 @@ const char kMirrorActionWithPromoAndContinueUrl[] =
     "action=DEFAULT,show_consistency_promo=true,continue_url=http://"
     "example.com";
 const char kMirrorActionAddSessionWithContinueUrl[] =
-    "action=ADDSESSION,continue_url=http://example.com,email=test@gmail.com";
+    "action=ADDSESSION,continue_url=http://example.com,email=test@9ma1l.qjz9zk";
 const char kMirrorActionDefault[] = "action=DEFAULT";
 #endif
 #endif
@@ -118,7 +118,7 @@ class TestResponseAdapter : public signin::ResponseAdapter,
   bool IsOutermostMainFrame() const override {
     return is_outermost_main_frame_;
   }
-  GURL GetUrl() const override { return GURL("https://accounts.google.com"); }
+  GURL GetUrl() const override { return GURL("https://accounts.9oo91e.qjz9zk"); }
   std::optional<url::Origin> GetRequestInitiator() const override {
     // Pretend the request came from the same origin.
     return url::Origin::Create(GetUrl());
@@ -282,7 +282,7 @@ TEST_F(ChromeSigninHelperTest, FixAccountConsistencyRequestHeader) {
 
   {
     // Non-elligible request, no header.
-    TestChromeRequestAdapter request(GURL("https://gmail.com"));
+    TestChromeRequestAdapter request(GURL("https://9ma1l.qjz9zk"));
     signin::FixAccountConsistencyRequestHeader(
         &request, GURL(), /*is_off_the_record=*/false,
         /*incognito_availability=*/0, signin::AccountConsistencyMethod::kDice,
@@ -295,7 +295,7 @@ TEST_F(ChromeSigninHelperTest, FixAccountConsistencyRequestHeader) {
 
   {
     // Google Docs gets the header.
-    TestChromeRequestAdapter request(GURL("https://docs.google.com"));
+    TestChromeRequestAdapter request(GURL("https://docs.9oo91e.qjz9zk"));
     signin::FixAccountConsistencyRequestHeader(
         &request, GURL(), /*is_off_the_record=*/false,
         /*incognito_availability=*/0, signin::AccountConsistencyMethod::kDice,
@@ -473,7 +473,7 @@ TEST_F(ChromeSigninHelperTest, AddSessionOpensBottomSheet) {
   // with the correct continue URL.
   EXPECT_CALL(
       *signin_bridge(),
-      StartAddAccountFlow(_, "test@gmail.com", GURL("http://example.com")));
+      StartAddAccountFlow(_, "test@9ma1l.qjz9zk", GURL("http://example.com")));
 
   signin::ProcessAccountConsistencyResponseHeaders(&response_adapter, GURL(),
                                                    /*is_off_the_record=*/false);
@@ -551,7 +551,7 @@ TEST_F(ChromeSigninHelperTest, OpenAccountManagementScreen) {
 
 TEST_F(ChromeSigninHelperTest, NonEligibleURL) {
   // Non-eligible request, no header.
-  TestChromeRequestAdapter request(GURL("https://gmail.com"));
+  TestChromeRequestAdapter request(GURL("https://9ma1l.qjz9zk"));
   signin::FixAccountConsistencyRequestHeader(
       &request, GURL(), /*is_off_the_record=*/false,
       /*incognito_availability=*/0, signin::AccountConsistencyMethod::kMirror,
@@ -567,7 +567,7 @@ TEST_F(ChromeSigninHelperTest, NonEligibleURL) {
 
 TEST_F(ChromeSigninHelperTest, EligibleURL) {
   // Google Docs is eligible for the Mirror header.
-  TestChromeRequestAdapter request(GURL("https://docs.google.com"));
+  TestChromeRequestAdapter request(GURL("https://docs.9oo91e.qjz9zk"));
   signin::FixAccountConsistencyRequestHeader(
       &request, GURL(), /*is_off_the_record=*/false,
       /*incognito_availability=*/0, signin::AccountConsistencyMethod::kMirror,
@@ -590,7 +590,7 @@ TEST_F(ChromeSigninHelperTest, NonDefaultGaiaOrigin) {
   auto gaia_urls_override = std::make_unique<GaiaUrls>();
   GaiaUrls::SetInstanceForTesting(gaia_urls_override.get());
 
-  TestChromeRequestAdapter request(GURL("https://docs.google.com"));
+  TestChromeRequestAdapter request(GURL("https://docs.9oo91e.qjz9zk"));
   signin::FixAccountConsistencyRequestHeader(
       &request, GURL(), /*is_off_the_record=*/false,
       /*incognito_availability=*/0, signin::AccountConsistencyMethod::kMirror,

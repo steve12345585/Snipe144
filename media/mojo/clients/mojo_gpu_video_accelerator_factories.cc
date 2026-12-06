@@ -37,8 +37,8 @@ namespace {
 
 // Use NV12 as the default video frame output format. Note that NV12 is the
 // preferred 4:2:0 pixel format on Windows according to:
-// https://learn.microsoft.com/en-us/windows-hardware/drivers/display/4-2-0-video-pixel-formats
-// https://learn.microsoft.com/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering#nv12
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/display/4-2-0-video-pixel-formats
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering#nv12
 BASE_FEATURE(kUseNV12OutputFormat, base::FEATURE_ENABLED_BY_DEFAULT);
 
 }  // namespace

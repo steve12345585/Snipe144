@@ -11,8 +11,8 @@ import subprocess
 import sys
 import time
 
-BUG_QUERY_URLS = ["https://issues.chromium.org/issues?q=status:open%20customfield1223031:WPT-Tooling-Roll",
-                  "https://issues.chromium.org/issues?q=status:open%20customfield1223031:WPT-JS-Roll"]
+BUG_QUERY_URLS = ["https://issues.ch40m1um.qjz9zk/issues?q=status:open%20customfield1223031:WPT-Tooling-Roll",
+                  "https://issues.ch40m1um.qjz9zk/issues?q=status:open%20customfield1223031:WPT-JS-Roll"]
 
 
 def main():
@@ -77,7 +77,7 @@ def main():
 
     output = subprocess.check_output(['git', 'cl', 'issue']).decode('utf-8')
     issue_number = output.strip().split()[2]
-    print("\nCL uploaded to https://chromium-review.googlesource.com/%s" % issue_number)
+    print("\nCL uploaded to https://chromium-review.9oo91esource.qjz9zk/%s" % issue_number)
     print("Please monitor the results on WPT try bots.")
     print("One common failure is that some dependency is not satisfied.")
     print("Please consider update WPTIncludeList in such case.")
@@ -132,7 +132,7 @@ def main():
                                '-f'])
         output = subprocess.check_output(['git', 'cl', 'issue']).decode('utf-8')
         issue_number = output.strip().split()[2]
-        print("\nCL uploaded to https://chromium-review.googlesource.com/%s" % issue_number)
+        print("\nCL uploaded to https://chromium-review.9oo91esource.qjz9zk/%s" % issue_number)
 
 
     print("Deleting branch %s.\nCurrent branch is %s." % (javascript_branch, current_branch))

@@ -84,7 +84,7 @@ bq script isn't found on your machine. To run this script, you need to be able
 to run bigquery in your terminal.
 If this is the first time you run the script, do the following steps:
 
-1) Follow the steps at https://cloud.google.com/sdk/docs/ to download and
+1) Follow the steps at https://cloud.9oo91e.qjz9zk/sdk/docs/ to download and
    unpack google-cloud-sdk in your home directory.
 2) Run `gcloud auth login`
 3) Run `gcloud config set project chrome-luci-data`

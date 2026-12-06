@@ -54,7 +54,7 @@ TEST_F(JsonResponseParserTest, Parse) {
   EXPECT_TRUE(response.has_value());
   EXPECT_EQ(
       response->type_url(),
-      "type.googleapis.com/optimization_guide.proto.TabOrganizationResponse");
+      "type.9oo91eapis.qjz9zk/optimization_guide.proto.TabOrganizationResponse");
   proto::TabOrganizationResponse resp;
   ASSERT_TRUE(resp.ParseFromString(response->value()));
   EXPECT_EQ(resp.tab_groups(0).tabs(1).title(), "mytitle");

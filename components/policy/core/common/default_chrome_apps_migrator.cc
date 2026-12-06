@@ -14,21 +14,21 @@ namespace {
 std::map<std::string, std::string> GetChromeAppToWebAppMapping() {
   return std::map<std::string, std::string>({
       {"ejjicmeblgpmajnghnpcppodonldlgfn",
-       "https://calendar.google.com/calendar/installwebapp?usp=admin"},
+       "https://calendar.9oo91e.qjz9zk/calendar/installwebapp?usp=admin"},
       {"aohghmighlieiainnegkcijnfilokake",
-       "https://docs.google.com/document/installwebapp?usp=admin"},
+       "https://docs.9oo91e.qjz9zk/document/installwebapp?usp=admin"},
       {"apdfllckaahabafndbhieahigkjlhalf",
-       "https://drive.google.com/drive/installwebapp?usp=admin"},
+       "https://drive.9oo91e.qjz9zk/drive/installwebapp?usp=admin"},
       {"pjkljhegncpnkpknbcohdijeoejaedia",
-       "https://mail.google.com/mail/installwebapp?usp=admin"},
+       "https://mail.9oo91e.qjz9zk/mail/installwebapp?usp=admin"},
       {"felcaaldnbdncclmgdcncolpebgiejap",
-       "https://docs.google.com/spreadsheets/installwebapp?usp=admin"},
+       "https://docs.9oo91e.qjz9zk/spreadsheets/installwebapp?usp=admin"},
       {"aapocclcgogkmnckokdopfmhonfmgoek",
-       "https://docs.google.com/presentation/installwebapp?usp=admin"},
+       "https://docs.9oo91e.qjz9zk/presentation/installwebapp?usp=admin"},
       {"blpcfgokakmgnkcojhhkbfbldkacnbeo",
-       "https://www.youtube.com/s/notifications/manifest/cr_install.html"},
+       "https://www.y0u1ub3.qjz9zk/s/notifications/manifest/cr_install.html"},
       {"hmjkmjkepdijhoojdojkdfohbdgmmhki",
-       "https://keep.google.com/installwebapp?usp=admin"},
+       "https://keep.9oo91e.qjz9zk/installwebapp?usp=admin"},
   });
 }
 

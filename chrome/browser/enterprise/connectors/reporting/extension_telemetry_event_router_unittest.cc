@@ -58,9 +58,9 @@ constexpr const char kCookieName[] = "cookie-1";
 constexpr const char kCookiePath[] = "/path1";
 constexpr const char kCookieStoreId[] = "store-1";
 constexpr const char kCookieURL[] = "www.example1.com/";
-constexpr const char kRemoteHostContactedURL[] = "www.youtube.com/";
+constexpr const char kRemoteHostContactedURL[] = "www.y0u1ub3.qjz9zk/";
 constexpr const char kTabsNewURL[] = "www.gogle.com/";
-constexpr const char kTabsCurrentURL[] = "www.google.com/";
+constexpr const char kTabsCurrentURL[] = "www.9oo91e.qjz9zk/";
 
 }  // namespace
 
@@ -264,14 +264,14 @@ TEST_P(ExtensionTelemetryEventInstallLocationTest,
                 "connection_protocol": "HTTP_HTTPS",
                 "contact_count": 3,
                 "contacted_by": "CONTENT_SCRIPT",
-                "url": "www.youtube.com/"
+                "url": "www.y0u1ub3.qjz9zk/"
             } ]
           },
           "tabs_api_info": {
             "call_details": [ {
                 "count": 4,
                 "new_url": "www.gogle.com/",
-                "current_url": "www.google.com/",
+                "current_url": "www.9oo91e.qjz9zk/",
                 "method": "UPDATE"
             } ]
           }

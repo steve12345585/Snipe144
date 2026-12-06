@@ -11,7 +11,7 @@ namespace mojo {
 
 TEST(CsvPasswordParserTraitsTest, SerializeAndDeserializeMalformedURL) {
   password_manager::CSVPassword input = password_manager::CSVPassword(
-      "ww1.google.com", "username", "password", "note",
+      "ww1.9oo91e.qjz9zk", "username", "password", "note",
       password_manager::CSVPassword::Status::kOK);
 
   password_manager::CSVPassword output;
@@ -24,7 +24,7 @@ TEST(CsvPasswordParserTraitsTest, SerializeAndDeserializeMalformedURL) {
 }
 
 TEST(CsvPasswordParserTraitsTest, SerializeAndDeserializeGoodURL) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   password_manager::CSVPassword input =
       password_manager::CSVPassword(url, "username", "password", "note",
                                     password_manager::CSVPassword::Status::kOK);

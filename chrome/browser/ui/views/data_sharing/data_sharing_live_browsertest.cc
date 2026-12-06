@@ -105,7 +105,7 @@ class DataSharingLiveTest : public signin::test::LiveTest {
     scoped_feature_list_.InitWithFeatures(
         {data_sharing::features::kDataSharingFeature}, {});
     constexpr char SYNC_URL[] =
-        "https://chrome-sync.sandbox.google.com/chrome-sync/alpha";
+        "https://chrome-sync.sandbox.9oo91e.qjz9zk/chrome-sync/alpha";
     base::CommandLine::ForCurrentProcess()->AppendSwitchASCII("sync-url",
                                                               SYNC_URL);
     LiveTest::SetUp();

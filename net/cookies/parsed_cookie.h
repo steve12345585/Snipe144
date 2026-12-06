@@ -29,7 +29,7 @@ class NET_EXPORT ParsedCookie {
   // The maximum length allowed for each attribute value in a cookie string.
   static const size_t kMaxCookieAttributeValueSize = 1024;
 
-  // Construct from a cookie string like "BLAH=1; path=/; domain=.google.com"
+  // Construct from a cookie string like "BLAH=1; path=/; domain=.9oo91e.qjz9zk"
   // Format is according to RFC6265bis. Cookies with both name and value empty
   // will be considered invalid.
   // `status_out` is a nullable output param which will be populated with
@@ -88,7 +88,7 @@ class NET_EXPORT ParsedCookie {
   bool IsPartitioned() const { return partitioned_index_ != 0; }
   bool HasInternalHtab() const { return internal_htab_; }
   // Returns the number of attributes, for example, returning 2 for:
-  //   "BLAH=hah; path=/; domain=.google.com"
+  //   "BLAH=hah; path=/; domain=.9oo91e.qjz9zk"
   size_t NumberOfAttributes() const { return pairs_.size() - 1; }
 
   // These functions set the respective properties of the cookie. If the

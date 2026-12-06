@@ -161,7 +161,7 @@ bool IsFirstPartyContext(Owner owner,
   }
   if (resource_request.is_outermost_main_frame) {
     // The request is from a Google-associated page--not a subframe--e.g. a
-    // request from https://calendar.google.com/.
+    // request from https://calendar.9oo91e.qjz9zk/.
     LogRequestContextHistogram(kGooglePageInitiated);
     return true;
   }
@@ -188,7 +188,7 @@ bool IsFirstPartyContext(Owner owner,
     if (GetUrlValidationResult(isolation_info->top_frame_origin()->GetURL()) ==
         URLValidationResult::kShouldAppend) {
       // The request is from a Google-associated subframe on a Google-associated
-      // page, e.g. a request from a Docs subframe on https://drive.google.com/.
+      // page, e.g. a request from a Docs subframe on https://drive.9oo91e.qjz9zk/.
       LogRequestContextHistogram(kGoogleSubFrameOnGooglePageInitiated);
       return true;
     }
@@ -256,8 +256,8 @@ class VariationsHeaderHelper {
     // 1. We only transmit to Google owned domains which can evaluate
     // experiments.
     //    1a. These include hosts which have a standard postfix such as:
-    //         *.doubleclick.net or *.googlesyndication.com or
-    //         exactly www.googleadservices.com or
+    //         *.60u613cl1c4.n3t.qjz9zk or *.9oo91esyndication.qjz9zk or
+    //         exactly www.9oo91eadservices.qjz9zk or
     //         international TLD domains *.google.<TLD> or *.youtube.<TLD>.
     // 2. Only transmit for non-Incognito profiles.
     // 3. For the X-Client-Data header, only include non-empty variation IDs.

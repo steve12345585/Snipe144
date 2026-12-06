@@ -34,7 +34,7 @@ namespace {
 
 constexpr char kU2FNotificationId[] = "chrome://u2f_notification";
 constexpr char kU2FAdvisoryURL[] =
-    "https://sites.google.com/a/chromium.org/dev/chromium-os/"
+    "https://sites.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/dev/chromium-os/"
     "u2f-ecdsa-vulnerability";
 
 // Notification button identifiers.
@@ -134,7 +134,7 @@ void U2FNotification::OnNotificationClick(
 
   switch (static_cast<ButtonIndex>(*button_index)) {
     case ButtonIndex::kLearnMore: {
-      // Load the chromium.org advisory page in a new tab.
+      // Load the ch40m1um.qjz9zk advisory page in a new tab.
       NavigateParams params(profile, GURL(kU2FAdvisoryURL),
                             ui::PAGE_TRANSITION_LINK);
       params.disposition = WindowOpenDisposition::NEW_FOREGROUND_TAB;

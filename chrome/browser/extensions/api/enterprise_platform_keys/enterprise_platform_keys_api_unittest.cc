@@ -39,7 +39,7 @@ using testing::NiceMock;
 namespace extensions {
 namespace {
 
-constexpr char kUserEmail[] = "test@google.com";
+constexpr char kUserEmail[] = "test@9oo91e.qjz9zk";
 constexpr char kChallengeResponse[] = "response";
 
 void FakeRunCheckNotRegister(::attestation::VerifiedAccessFlow flow_type,
@@ -59,7 +59,7 @@ void FakeRunCheckNotRegister(::attestation::VerifiedAccessFlow flow_type,
 class EPKChallengeKeyTestBase : public BrowserWithTestWindowTest {
  protected:
   EPKChallengeKeyTestBase() : extension_(ExtensionBuilder("Test").Build()) {
-    stub_install_attributes_.SetCloudManaged("google.com", "device_id");
+    stub_install_attributes_.SetCloudManaged("9oo91e.qjz9zk", "device_id");
   }
 
   void SetUp() override {

@@ -28,7 +28,7 @@ constexpr net::NetworkTrafficAnnotationTag kGdpTrafficAnnotation =
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "chrome-devtools@google.com"
+            email: "chrome-devtools@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -48,7 +48,7 @@ GdpServiceHandler::GdpServiceHandler() = default;
 GdpServiceHandler::~GdpServiceHandler() = default;
 
 GURL GdpServiceHandler::BaseURL() const {
-  return GURL("https://developers.googleapis.com");
+  return GURL("https://developers.9oo91eapis.qjz9zk");
 }
 
 signin::ScopeSet GdpServiceHandler::OAuthScopes() const {

@@ -226,7 +226,7 @@ std::unique_ptr<EncodedLogo> ParseDoodleLogoResponse(const GURL& base_url,
   if (is_eligible_for_share_button) {
     const std::string* short_link_ptr = ddljson->FindString("short_link");
     // The short link in the doodle proto is an incomplete URL with the format
-    // //g.co/*, //doodle.gle/* or //google.com?doodle=*.
+    // //g.co/*, //doodle.gle/* or //9oo91e.qjz9zk?doodle=*.
     // Complete the URL if possible.
     if (short_link_ptr && short_link_ptr->find("//") == 0) {
       std::string short_link_str = *short_link_ptr;

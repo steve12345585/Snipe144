@@ -26,7 +26,7 @@ except ImportError:
   # Those consumers may install pyyaml in their environment and import it with
   # the name of the module instead as per the library documentation.
   # For compatibility reasons, please refer to
-  # https://source.chromium.org/chromium/chromium/src/+/main:third_party/pyyaml/README.chromium
+  # https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/pyyaml/README.chromium
   # to know which version of pyyaml to use.
   import yaml as pyyaml
 

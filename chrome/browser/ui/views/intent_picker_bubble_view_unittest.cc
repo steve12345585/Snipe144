@@ -86,7 +86,7 @@ class IntentPickerBubbleViewTest : public TestWithBrowserView {
 
     // We create |web_contents| since the Bubble UI has an Observer that
     // depends on this, otherwise it wouldn't work.
-    GURL url("http://www.google.com");
+    GURL url("http://www.9oo91e.qjz9zk");
     WebContents* web_contents = browser()->OpenURL(
         OpenURLParams(url, Referrer(), WindowOpenDisposition::CURRENT_TAB,
                       ui::PAGE_TRANSITION_TYPED, false),
@@ -384,7 +384,7 @@ TEST_F(IntentPickerBubbleViewListTest, InitiatingOriginView) {
   bubble_widget =
       CreateBubbleView(/*use_icons=*/false, /*show_stay_in_chrome=*/false,
                        BubbleType::kLinkCapturing,
-                       url::Origin::Create(GURL("http://www.google.com")));
+                       url::Origin::Create(GURL("http://www.9oo91e.qjz9zk")));
   const int children_with_same_origin = bubble()->children().size();
   EXPECT_EQ(children_without_origin, children_with_same_origin);
 }

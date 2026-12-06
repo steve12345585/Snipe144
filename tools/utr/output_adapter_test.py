@@ -111,7 +111,7 @@ fake std_out text
 @@@SET_BUILD_PROPERTY@fake_property@"value"@@@
 @@@STEP_LOG_LINE@run_recipe@fake_step_log_line@@@
 @@@STEP_LOG_END@run_recipe@@@
-@@@STEP_LINK@task UI: fake_suite/fakeos/1234567890123456/fake_builder/-1:0:32@https://chromium-swarm.appspot.com/task?id=1234567890123456@@@
+@@@STEP_LINK@task UI: fake_suite/fakeos/1234567890123456/fake_builder/-1:0:32@https://chromium-swarm.8pp2p8t.qjz9zk/task?id=1234567890123456@@@
 fake std_out text
 @@@STEP_CLOSED@@@"""
       for line in fake_output.split('\n'):
@@ -119,7 +119,7 @@ fake std_out text
       self.assertEqual(
           info_log.output,
           [('INFO:basic_logger:Triggered fake_test (2): '
-            'https://chromium-swarm.appspot.com/task?id=1234567890123456'),
+            'https://chromium-swarm.8pp2p8t.qjz9zk/task?id=1234567890123456'),
            'INFO:basic_logger:fake std_out text'])
       self.assertIn('fake_test', adapter._step_to_processors)
       self.assertIn('fake_test', adapter._step_to_log_level)
@@ -135,19 +135,19 @@ fake std_out text
 @@@SET_BUILD_PROPERTY@fake_property@"value"@@@
 @@@STEP_LOG_LINE@run_recipe@fake_step_log_line@@@
 @@@STEP_LOG_END@run_recipe@@@
-0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.appspot.com swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111", "22222"]}
+0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.8pp2p8t.qjz9zk swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111", "22222"]}
 0000-00-00 00:00:00,660 - root: [INFO] sleeping for 15 seconds
-0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.appspot.com swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111", "22222"]}
+0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.8pp2p8t.qjz9zk swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111", "22222"]}
 0000-00-00 00:00:00,660 - root: [INFO] sleeping for 15 seconds
-0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.appspot.com swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
+0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.8pp2p8t.qjz9zk swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
 0000-00-00 00:00:00,660 - root: [INFO] sleeping for 15 seconds
-0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.appspot.com swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
+0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.8pp2p8t.qjz9zk swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
 0000-00-00 00:00:00,660 - root: [INFO] sleeping for 15 seconds
-0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.appspot.com swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
+0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.8pp2p8t.qjz9zk swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
 0000-00-00 00:00:00,660 - root: [INFO] sleeping for 15 seconds
-0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.appspot.com swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
+0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.8pp2p8t.qjz9zk swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
 0000-00-00 00:00:00,660 - root: [INFO] sleeping for 15 seconds
-0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.appspot.com swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
+0000-00-00 00:00:00,884 - root: [INFO] prpc cmd: prpc call chromium-swarm.8pp2p8t.qjz9zk swarming.v2.Tasks.ListTaskStates, stdin: {"task_id": ["1111"]}
 0000-00-00 00:00:00,660 - root: [INFO] sleeping for 15 seconds
 @@@STEP_CLOSED@@@"""
         for line in fake_output.split('\n'):

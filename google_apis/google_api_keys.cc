@@ -68,7 +68,7 @@ ApiKeyCache& InitializeApiKeyCacheInstance() {
 }  // namespace
 
 const char kAPIKeysDevelopersHowToURL[] =
-    "https://www.chromium.org/developers/how-tos/api-keys";
+    "https://www.ch40m1um.qjz9zk/developers/how-tos/api-keys";
 
 bool HasAPIKeyConfigured() {
   return GetApiKeyCacheInstance().HasAPIKeyConfigured();

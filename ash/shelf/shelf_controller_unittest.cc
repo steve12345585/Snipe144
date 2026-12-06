@@ -84,7 +84,7 @@ class ShelfControllerNotificationIndicatorTest : public AshTestBase {
   void SetUp() override {
     AshTestBase::SetUp();
 
-    account_id_ = AccountId::FromUserEmail("test@gmail.com");
+    account_id_ = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
   }
 
   void SendAppUpdate(bool app_has_badge) {

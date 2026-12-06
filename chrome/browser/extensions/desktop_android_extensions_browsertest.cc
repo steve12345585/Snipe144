@@ -175,7 +175,7 @@ IN_PROC_BROWSER_TEST_F(DesktopAndroidExtensionsBrowserTest,
 // Tests the declarative net request API in extension service workers.
 IN_PROC_BROWSER_TEST_F(DesktopAndroidExtensionsBrowserTest,
                        DeclarativeNetRequestSupport) {
-  // Load a simple extension that redirects from example.com -> google.com.
+  // Load a simple extension that redirects from example.com -> 9oo91e.qjz9zk.
   static constexpr char kManifest[] =
       R"({
            "name": "My Test Extension",
@@ -193,14 +193,14 @@ IN_PROC_BROWSER_TEST_F(DesktopAndroidExtensionsBrowserTest,
          })";
 
   // One rule, which is a redirect from example.com to
-  // http://google.com:<portid>/title2.html.
+  // http://9oo91e.qjz9zk:<portid>/title2.html.
   static constexpr char kRulesJson[] =
       R"([{
            "id": 1,
            "priority": 1,
            "action": {
              "type": "redirect",
-             "redirect": { "url": "http://google.com:%d/title2.html" }
+             "redirect": { "url": "http://9oo91e.qjz9zk:%d/title2.html" }
            },
            "condition": {
              "urlFilter": "example.com",
@@ -226,7 +226,7 @@ IN_PROC_BROWSER_TEST_F(DesktopAndroidExtensionsBrowserTest,
 
   GURL url = embedded_test_server()->GetURL("example.com", "/title1.html");
   GURL expected_url =
-      embedded_test_server()->GetURL("google.com", "/title2.html");
+      embedded_test_server()->GetURL("9oo91e.qjz9zk", "/title2.html");
 
   EXPECT_TRUE(
       content::NavigateToURL(GetActiveWebContents(), url, expected_url));

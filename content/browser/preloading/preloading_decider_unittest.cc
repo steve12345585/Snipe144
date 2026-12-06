@@ -570,7 +570,7 @@ TEST_F(PreloadingDeciderTest, UmaRecallStats) {
   preloading_decider->UpdateSpeculationCandidates(candidates);
 
   NavigationSimulator::NavigateAndCommitFromDocument(
-      GURL("https://www.google.com"), &GetPrimaryMainFrame());
+      GURL("https://www.9oo91e.qjz9zk"), &GetPrimaryMainFrame());
 
   // Check recall.
   const std::string kUmaName = base::StrCat(
@@ -1032,7 +1032,7 @@ TEST_F(PreloadingDeciderTest,
           /*mouse_acceleration=*/0.0),
       /*is_eager=*/blink::mojom::SpeculationEagerness::kModerate);
 
-  GURL url2{"https://www.google.com"};
+  GURL url2{"https://www.9oo91e.qjz9zk"};
   preloading_decider->OnPointerHover(
       url2,
       blink::mojom::AnchorElementPointerData::New(
@@ -1261,7 +1261,7 @@ TEST_P(PreloadingDeciderMLModelTest, OnPreloadingHeuristicsModelDone) {
   GetPrimaryMainFrame().OnPreloadingHeuristicsModelDone(
       /*url=*/url1, /*score=*/0.2);
 
-  GURL url2{"https://www.google.com"};
+  GURL url2{"https://www.9oo91e.qjz9zk"};
   GetPrimaryMainFrame().OnPreloadingHeuristicsModelDone(
       /*url=*/url2, /*score=*/0.9);
 

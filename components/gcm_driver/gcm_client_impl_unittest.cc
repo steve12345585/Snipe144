@@ -83,7 +83,7 @@ const char kDeleteTokenResponse[] = "token=foo";
 const int kTestTokenInvalidationPeriod = 5;
 const char kMessageId[] = "0:12345%5678";
 
-const char kRegisterUrl[] = "https://android.clients.google.com/c2dm/register3";
+const char kRegisterUrl[] = "https://android.clients.9oo91e.qjz9zk/c2dm/register3";
 
 // Helper for building arbitrary data messages.
 MCSMessage BuildDownstreamMessage(
@@ -1134,7 +1134,7 @@ TEST_F(GCMClientImplTest, SendMessage) {
   EXPECT_EQ(500, mcs_client()->last_data_message_stanza().ttl());
   EXPECT_EQ(CurrentTime(), mcs_client()->last_data_message_stanza().sent());
   EXPECT_EQ("007", mcs_client()->last_data_message_stanza().id());
-  EXPECT_EQ("gcm@chrome.com", mcs_client()->last_data_message_stanza().from());
+  EXPECT_EQ("gcm@ch40me.qjz9zk", mcs_client()->last_data_message_stanza().from());
   EXPECT_EQ(kSender, mcs_client()->last_data_message_stanza().to());
   EXPECT_EQ("key", mcs_client()->last_data_message_stanza().app_data(0).key());
   EXPECT_EQ("value",
@@ -1255,8 +1255,8 @@ TEST_F(GCMClientImplCheckinTest, CheckinWithAccountsEmpty) {
                       GServicesSettings::CalculateDigest(settings), settings));
 
   std::vector<GCMClient::AccountTokenInfo> account_tokens;
-  account_tokens.push_back(MakeAccountToken("test_user1@gmail.com", "token1"));
-  account_tokens.push_back(MakeAccountToken("test_user2@gmail.com", "token2"));
+  account_tokens.push_back(MakeAccountToken("test_user1@9ma1l.qjz9zk", "token1"));
+  account_tokens.push_back(MakeAccountToken("test_user2@9ma1l.qjz9zk", "token2"));
   gcm_client()->SetAccountTokens(account_tokens);
 
   EXPECT_TRUE(device_checkin_info().accounts_set);
@@ -1496,7 +1496,7 @@ TEST_F(GCMClientImplStartAndStopTest, OnGCMReadyAccountsAndTokenFetchingTime) {
   gcm_client()->SetLastTokenFetchTime(expected_time);
   AccountMapping expected_mapping;
   expected_mapping.account_id = CoreAccountId::FromGaiaId(GaiaId("accId"));
-  expected_mapping.email = "email@gmail.com";
+  expected_mapping.email = "email@9ma1l.qjz9zk";
   expected_mapping.status = AccountMapping::MAPPED;
   expected_mapping.status_change_timestamp = expected_time;
   gcm_client()->UpdateAccountMapping(expected_mapping);

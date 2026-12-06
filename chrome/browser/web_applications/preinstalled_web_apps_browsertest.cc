@@ -85,57 +85,57 @@ IN_PROC_BROWSER_TEST_F(PreinstalledWebAppsBrowserTest, CheckInstalledFields) {
 #if BUILDFLAG(IS_CHROMEOS)
       {
           ash::kGoogleCalendarAppId,
-          "https://calendar.google.com/calendar/"
+          "https://calendar.9oo91e.qjz9zk/calendar/"
           "installwebapp?usp=chrome_default",
-          "https://calendar.google.com/calendar/r?usp=installed_webapp",
+          "https://calendar.9oo91e.qjz9zk/calendar/r?usp=installed_webapp",
       },
       {
           ash::kGeminiAppId,
-          "https://gemini.google.com/",
-          "https://gemini.google.com/?cros_source=c",
+          "https://gemini.9oo91e.qjz9zk/",
+          "https://gemini.9oo91e.qjz9zk/?cros_source=c",
       },
       {
           ash::kNotebookLmAppId,
-          "https://notebooklm.google.com/install",
-          "https://notebooklm.google.com/",
+          "https://notebooklm.9oo91e.qjz9zk/install",
+          "https://notebooklm.9oo91e.qjz9zk/",
       },
 #endif  // BUILDFLAG(IS_CHROMEOS)
       {
           ash::kGoogleDocsAppId,
-          "https://docs.google.com/document/installwebapp?usp=chrome_default",
-          "https://docs.google.com/document/?usp=installed_webapp",
+          "https://docs.9oo91e.qjz9zk/document/installwebapp?usp=chrome_default",
+          "https://docs.9oo91e.qjz9zk/document/?usp=installed_webapp",
       },
       {
           ash::kGoogleSlidesAppId,
-          "https://docs.google.com/presentation/"
+          "https://docs.9oo91e.qjz9zk/presentation/"
           "installwebapp?usp=chrome_default",
-          "https://docs.google.com/presentation/?usp=installed_webapp",
+          "https://docs.9oo91e.qjz9zk/presentation/?usp=installed_webapp",
       },
       {
           ash::kGoogleSheetsAppId,
-          "https://docs.google.com/spreadsheets/"
+          "https://docs.9oo91e.qjz9zk/spreadsheets/"
           "installwebapp?usp=chrome_default",
-          "https://docs.google.com/spreadsheets/?usp=installed_webapp",
+          "https://docs.9oo91e.qjz9zk/spreadsheets/?usp=installed_webapp",
       },
       {
           ash::kGoogleDriveAppId,
-          "https://drive.google.com/drive/installwebapp?usp=chrome_default",
-          "https://drive.google.com/?lfhs=2&usp=installed_webapp",
+          "https://drive.9oo91e.qjz9zk/drive/installwebapp?usp=chrome_default",
+          "https://drive.9oo91e.qjz9zk/?lfhs=2&usp=installed_webapp",
       },
       {
           ash::kGmailAppId,
-          "https://mail.google.com/mail/installwebapp?usp=chrome_default",
-          "https://mail.google.com/mail/?usp=installed_webapp",
+          "https://mail.9oo91e.qjz9zk/mail/installwebapp?usp=chrome_default",
+          "https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp",
       },
       {
           ash::kYoutubeAppId,
-          "https://www.youtube.com/s/notifications/manifest/cr_install.html",
-          "https://www.youtube.com/?feature=ytca",
+          "https://www.y0u1ub3.qjz9zk/s/notifications/manifest/cr_install.html",
+          "https://www.y0u1ub3.qjz9zk/?feature=ytca",
       },
       {
           ash::kOldGoogleChatAppId,
-          "https://mail.google.com/chat/download?usp=chrome_default",
-          "https://mail.google.com/chat/",
+          "https://mail.9oo91e.qjz9zk/chat/download?usp=chrome_default",
+          "https://mail.9oo91e.qjz9zk/chat/",
       },
   });
   if (base::FeatureList::IsEnabled(features::kWebAppMigratePreinstalledChat)) {
@@ -143,8 +143,8 @@ IN_PROC_BROWSER_TEST_F(PreinstalledWebAppsBrowserTest, CheckInstalledFields) {
     CHECK_EQ(chat_expectation.app_id, ash::kOldGoogleChatAppId);
     chat_expectation.app_id = ash::kGoogleChatAppId;
     chat_expectation.install_url =
-        "https://chat.google.com/download?usp=chrome_default";
-    chat_expectation.launch_url = "https://chat.google.com/";
+        "https://chat.9oo91e.qjz9zk/download?usp=chrome_default";
+    chat_expectation.launch_url = "https://chat.9oo91e.qjz9zk/";
   }
 #else
   std::array<OfflineOnlyExpectation, 0> kOfflineOnlyExpectations;
@@ -156,7 +156,7 @@ IN_PROC_BROWSER_TEST_F(PreinstalledWebAppsBrowserTest, CheckInstalledFields) {
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING) && BUILDFLAG(IS_CHROMEOS)
   auto kOnlineOnlyExpectations = std::to_array<OnlineOnlyExpectation>({
       {
-          "https://meet.google.com/download/webapp?usp=chrome_default",
+          "https://meet.9oo91e.qjz9zk/download/webapp?usp=chrome_default",
       },
       {
           "https://calculator.apps.chrome/install",
@@ -274,9 +274,9 @@ class PreinstalledChatWebAppBrowserTest
 
  protected:
   const webapps::AppId old_app_id_ =
-      GenerateAppIdFromManifestId(GURL("https://mail.google.com/chat/"));
+      GenerateAppIdFromManifestId(GURL("https://mail.9oo91e.qjz9zk/chat/"));
   const webapps::AppId new_app_id_ =
-      GenerateAppIdFromManifestId(GURL("https://chat.google.com/"));
+      GenerateAppIdFromManifestId(GURL("https://chat.9oo91e.qjz9zk/"));
 
  private:
   base::test::ScopedFeatureList scoped_feature_list_;

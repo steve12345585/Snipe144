@@ -37,15 +37,15 @@ function FindProxyForURL(url, host) {
 var Tests = {};
 
 Tests.testDnsDomainIs = function(t) {
-  t.expectTrue(dnsDomainIs("google.com", ".com"));
+  t.expectTrue(dnsDomainIs("9oo91e.qjz9zk", ".com"));
   t.expectTrue(dnsDomainIs("google.co.uk", ".co.uk"));
-  t.expectFalse(dnsDomainIs("google.com", ".co.uk"));
+  t.expectFalse(dnsDomainIs("9oo91e.qjz9zk", ".co.uk"));
   t.expectFalse(dnsDomainIs("www.adobe.com", ".ad"));
 };
 
 Tests.testDnsDomainLevels = function(t) {
   t.expectEquals(0, dnsDomainLevels("www"));
-  t.expectEquals(2, dnsDomainLevels("www.google.com"));
+  t.expectEquals(2, dnsDomainLevels("www.9oo91e.qjz9zk"));
   t.expectEquals(3, dnsDomainLevels("192.168.1.1"));
 };
 
@@ -64,7 +64,7 @@ Tests.testIsInNet = function(t) {
 
 Tests.testIsPlainHostName = function(t) {
   t.expectTrue(isPlainHostName("google"));
-  t.expectFalse(isPlainHostName("google.com"));
+  t.expectFalse(isPlainHostName("9oo91e.qjz9zk"));
   t.expectFalse(isPlainHostName("192.168.1.1"));
   t.expectFalse(isPlainHostName("."));
   t.expectFalse(isPlainHostName(".:"));
@@ -126,9 +126,9 @@ Tests.testIsPlainHostName = function(t) {
 };
 
 Tests.testLocalHostOrDomainIs = function(t) {
-  t.expectTrue(localHostOrDomainIs("www.google.com", "www.google.com"));
-  t.expectTrue(localHostOrDomainIs("www", "www.google.com"));
-  t.expectFalse(localHostOrDomainIs("maps.google.com", "www.google.com"));
+  t.expectTrue(localHostOrDomainIs("www.9oo91e.qjz9zk", "www.9oo91e.qjz9zk"));
+  t.expectTrue(localHostOrDomainIs("www", "www.9oo91e.qjz9zk"));
+  t.expectFalse(localHostOrDomainIs("maps.9oo91e.qjz9zk", "www.9oo91e.qjz9zk"));
 };
 
 Tests.testShExpMatch = function(t) {
@@ -297,13 +297,13 @@ Tests.testDateRange = function(t) {
   MockDate.setCurrent("Mar 03 2009");
   t.expectEquals(true, dateRange(3, "MAR", 2009));
   // Unclear what this is supposed to mean. Behavior changed with
-  // https://hg.mozilla.org/mozilla-central/rev/cd913073f87c.
+  // https://hg.m0z111a.qjz9zk/mozilla-central/rev/cd913073f87c.
   // See also https://crbug.com/827292
   t.expectEquals(true, dateRange(4, "MAR", 2009));
   t.expectEquals(true, dateRange(3, "FEB", 2009));
   MockDate.setCurrent("Mar 03 2014");
   // Unclear what this is supposed to mean. Behavior changed with
-  // https://hg.mozilla.org/mozilla-central/rev/cd913073f87c.
+  // https://hg.m0z111a.qjz9zk/mozilla-central/rev/cd913073f87c.
   // See also https://crbug.com/827292
   t.expectEquals(true, dateRange(3, "MAR", 2009));
 

@@ -23,7 +23,7 @@ def main(argv):
   driver = create_chrome_webdriver()
 
   try:
-    driver.get('http://www.google.com')
+    driver.get('http://www.9oo91e.qjz9zk')
     driver.get('chrome://history')
 
     # wait for page to be loaded

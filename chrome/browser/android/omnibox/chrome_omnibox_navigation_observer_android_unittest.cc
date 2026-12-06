@@ -99,7 +99,7 @@ void ChromeOmniboxNavigationObserverAndroidTest::TearDown() {
 }
 
 TEST_F(ChromeOmniboxNavigationObserverAndroidTest, NotCommitted) {
-  content::MockNavigationHandle mock_handle(GURL("https://www.google.com"),
+  content::MockNavigationHandle mock_handle(GURL("https://www.9oo91e.qjz9zk"),
                                             nullptr);
   mock_handle.set_has_committed(false);
   mock_handle.set_response_headers(GetHeadersForResponseCode(200));
@@ -110,7 +110,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest, NotCommitted) {
 }
 
 TEST_F(ChromeOmniboxNavigationObserverAndroidTest, NoHeaders) {
-  content::MockNavigationHandle mock_handle(GURL("https://www.google.com"),
+  content::MockNavigationHandle mock_handle(GURL("https://www.9oo91e.qjz9zk"),
                                             nullptr);
   mock_handle.set_has_committed(true);
 
@@ -122,7 +122,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest, NoHeaders) {
 
 TEST_F(ChromeOmniboxNavigationObserverAndroidTest, AllHttp200AreFine) {
   for (int http_code = 200; http_code < 300; http_code++) {
-    content::MockNavigationHandle mock_handle(GURL("https://www.google.com"),
+    content::MockNavigationHandle mock_handle(GURL("https://www.9oo91e.qjz9zk"),
                                               nullptr);
     mock_handle.set_has_committed(true);
     mock_handle.set_response_headers(GetHeadersForResponseCode(http_code));
@@ -136,7 +136,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest, AllHttp200AreFine) {
 TEST_F(ChromeOmniboxNavigationObserverAndroidTest,
        SelectNonHttp200CodesAreFine) {
   for (int http_code = 300; http_code < 600; http_code++) {
-    content::MockNavigationHandle mock_handle(GURL("https://www.google.com"),
+    content::MockNavigationHandle mock_handle(GURL("https://www.9oo91e.qjz9zk"),
                                               nullptr);
     mock_handle.set_has_committed(true);
     mock_handle.set_response_headers(GetHeadersForResponseCode(http_code));
@@ -156,7 +156,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest,
   match.keyword = kTestKeyword;
 
   auto navigation = content::NavigationSimulator::CreateBrowserInitiated(
-      GURL("https://www.google.com"), web_contents());
+      GURL("https://www.9oo91e.qjz9zk"), web_contents());
   navigation->SetResponseHeaders(GetHeadersForResponseCode(200));
 
   navigation->Start();
@@ -172,7 +172,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest,
        NotCommittedDidFinishNavigation) {
   CreateBackend();
 
-  content::MockNavigationHandle mock_handle(GURL("https://www.google.com"),
+  content::MockNavigationHandle mock_handle(GURL("https://www.9oo91e.qjz9zk"),
                                             nullptr);
   mock_handle.set_is_in_primary_main_frame(true);
   mock_handle.set_has_committed(false);
@@ -189,7 +189,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest,
        NotInPrimaryMainFrameDidFinishNavigation) {
   CreateBackend();
 
-  content::MockNavigationHandle mock_handle(GURL("https://www.google.com"),
+  content::MockNavigationHandle mock_handle(GURL("https://www.9oo91e.qjz9zk"),
                                             nullptr);
   mock_handle.set_is_in_primary_main_frame(false);
   mock_handle.set_has_committed(true);
@@ -206,7 +206,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest,
        NoResponseHeadersDidFinishNavigation) {
   CreateBackend();
 
-  content::MockNavigationHandle mock_handle(GURL("https://www.google.com"),
+  content::MockNavigationHandle mock_handle(GURL("https://www.9oo91e.qjz9zk"),
                                             nullptr);
   mock_handle.set_is_in_primary_main_frame(true);
   mock_handle.set_has_committed(true);
@@ -227,7 +227,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest, ShortcutReport) {
       std::make_unique<TemplateURLRef::SearchTermsArgs>(u"text");
 
   auto navigation = content::NavigationSimulator::CreateBrowserInitiated(
-      GURL("https://www.google.com"), web_contents());
+      GURL("https://www.9oo91e.qjz9zk"), web_contents());
   navigation->SetResponseHeaders(GetHeadersForResponseCode(200));
 
   navigation->Start();
@@ -246,7 +246,7 @@ TEST_F(ChromeOmniboxNavigationObserverAndroidTest, NoBackend) {
       std::make_unique<TemplateURLRef::SearchTermsArgs>(u"text");
 
   auto navigation = content::NavigationSimulator::CreateBrowserInitiated(
-      GURL("https://www.google.com"), web_contents());
+      GURL("https://www.9oo91e.qjz9zk"), web_contents());
   navigation->SetResponseHeaders(GetHeadersForResponseCode(200));
 
   navigation->Start();

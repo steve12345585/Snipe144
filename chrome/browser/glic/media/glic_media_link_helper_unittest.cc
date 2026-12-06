@@ -87,16 +87,16 @@ class GlicMediaLinkHelperTest : public ChromeRenderViewHostTestHarness {
 TEST_F(GlicMediaLinkHelperTest, DifferentHostsReturnsFalse) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
 
-  // Case 1: Committed is example.com, target is youtube.com
+  // Case 1: Committed is example.com, target is y0u1ub3.qjz9zk
   web_contents_tester->NavigateAndCommit(GURL("https://www.example.com/page"));
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123")));
 
   // Case 2: Different subdomains of YouTube are considered different hosts.
   web_contents_tester->NavigateAndCommit(
-      GURL("https://m.youtube.com/watch?v=video123"));
+      GURL("https://m.y0u1ub3.qjz9zk/watch?v=video123"));
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, SameOriginNoHelperReturnsFalse) {
@@ -118,7 +118,7 @@ TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_FeatureDisabled) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
@@ -126,7 +126,7 @@ TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_FeatureDisabled) {
   // fall through to the normal helper, which will fail because the main
   // frame's host is example.com.
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_SuccessWithWatchTarget) {
@@ -135,12 +135,12 @@ TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_SuccessWithWatchTarget) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(30)))).Times(1);
 
   EXPECT_TRUE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_SuccessWithEmbedTarget) {
@@ -149,12 +149,12 @@ TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_SuccessWithEmbedTarget) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(45)))).Times(1);
 
   EXPECT_TRUE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/embed/video123?t=45")));
+      GURL("https://www.y0u1ub3.qjz9zk/embed/video123?t=45")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_MismatchedVideoId) {
@@ -163,12 +163,12 @@ TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_MismatchedVideoId) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=DIFFERENT&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=DIFFERENT&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_NoTimeParam) {
@@ -177,12 +177,12 @@ TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_NoTimeParam) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_NoRoutedFrame) {
@@ -196,56 +196,56 @@ TEST_F(GlicMediaLinkHelperTest, YouTubeEmbedHelper_NoRoutedFrame) {
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_DifferentSchemeSucceeds) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("http://www.youtube.com/watch?v=video123"));
+      GURL("http://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(30)))).Times(1);
 
   EXPECT_TRUE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_MobileYouTubeIsNotHandled) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://m.youtube.com/watch?v=video123"));
+      GURL("https://m.y0u1ub3.qjz9zk/watch?v=video123"));
 
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://m.youtube.com/watch?v=video123&t=30")));
+      GURL("https://m.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_NoVideoIdInCommittedUrl) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   // Committed URL without 'v=' parameter
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/feed/subscriptions"));
+      GURL("https://www.y0u1ub3.qjz9zk/feed/subscriptions"));
 
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_NoVideoIdInTargetUrl) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Target URL without 'v=' parameter
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/feed/subscriptions?t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/feed/subscriptions?t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_DifferentVideoIds) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=different&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=different&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_EmptyVideoId) {
@@ -253,107 +253,107 @@ TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_EmptyVideoId) {
 
   // Committed URL with empty 'v='
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v="));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v="));
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 
   // Target URL with empty 'v='
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_NoTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Target URL without 't=' parameter
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&q=test")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&q=test")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_EmptyTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Target URL with empty 't=' parameter
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_NonIntegerTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Target URL with non-integer 't=' parameter
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=abc")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=abc")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_NoMediaSession) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // No MediaSession attached, so MediaSession::GetIfExists will return nullptr.
   media_link_helper()->clear_media_session();
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=60")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=60")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_WithMediaSession) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Attach a mock media session and expect SeekTo to be called.
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(30)))).Times(1);
 
   EXPECT_TRUE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30")));
 }
 
 TEST_F(GlicMediaLinkHelperTest, YouTubeHelper_WithMediaSession_ZeroTime) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(0)))).Times(1);
 
   EXPECT_TRUE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=0")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=0")));
 }
 
 TEST_F(GlicMediaLinkHelperTest,
        YouTubeHelper_WithMediaSession_NegativeTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Expect SeekTo to NOT be called because base::StringToUint fails for
   // negative numbers.
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=-10")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=-10")));
 }
 
 TEST_F(GlicMediaLinkHelperTest,
        YouTubeHelper_WithMediaSession_FractionalTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Expect SeekTo to NOT be called because base::StringToUint fails for
   // non-integers, which also don't work for `t=` parameters.
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(media_link_helper()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=10.5")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=10.5")));
 }
 
 // Test fixture for static methods on GlicMediaLinkHelper.
@@ -361,78 +361,78 @@ class GlicMediaLinkHelperStaticTest : public testing::Test {};
 
 TEST_F(GlicMediaLinkHelperStaticTest, ExtractVideoNameIfExists) {
   // Test case for a standard YouTube "watch" URL.
-  GURL watch_url("https://www.youtube.com/watch?v=dQw4w9WgXcQ");
+  GURL watch_url("https://www.y0u1ub3.qjz9zk/watch?v=dQw4w9WgXcQ");
   std::optional<std::string> video_name =
       GlicMediaLinkHelper::ExtractVideoNameIfExists(watch_url);
   ASSERT_TRUE(video_name.has_value());
   EXPECT_EQ(*video_name, "dQw4w9WgXcQ");
 
   // Test case for a YouTube "embed" URL.
-  GURL embed_url("https://www.youtube.com/embed/dQw4w9WgXcQ");
+  GURL embed_url("https://www.y0u1ub3.qjz9zk/embed/dQw4w9WgXcQ");
   video_name = GlicMediaLinkHelper::ExtractVideoNameIfExists(embed_url);
   ASSERT_TRUE(video_name.has_value());
   EXPECT_EQ(*video_name, "dQw4w9WgXcQ");
 
   // Test case with other query parameters.
-  GURL watch_url_with_time("https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=42s");
+  GURL watch_url_with_time("https://www.y0u1ub3.qjz9zk/watch?v=dQw4w9WgXcQ&t=42s");
   video_name =
       GlicMediaLinkHelper::ExtractVideoNameIfExists(watch_url_with_time);
   ASSERT_TRUE(video_name.has_value());
   EXPECT_EQ(*video_name, "dQw4w9WgXcQ");
 
   // Test case with no 'v' parameter.
-  GURL no_v_param("https://www.youtube.com/watch?feature=youtu.be");
+  GURL no_v_param("https://www.y0u1ub3.qjz9zk/watch?feature=youtu.be");
   video_name = GlicMediaLinkHelper::ExtractVideoNameIfExists(no_v_param);
   EXPECT_FALSE(video_name.has_value());
 
   // Test case with an empty 'v' parameter.
-  GURL empty_v_param("https://www.youtube.com/watch?v=");
+  GURL empty_v_param("https://www.y0u1ub3.qjz9zk/watch?v=");
   video_name = GlicMediaLinkHelper::ExtractVideoNameIfExists(empty_v_param);
   EXPECT_FALSE(video_name.has_value());
 
   // Test case with an invalid path.
-  GURL invalid_path("https://www.youtube.com/invalid/dQw4w9WgXcQ");
+  GURL invalid_path("https://www.y0u1ub3.qjz9zk/invalid/dQw4w9WgXcQ");
   video_name = GlicMediaLinkHelper::ExtractVideoNameIfExists(invalid_path);
   EXPECT_FALSE(video_name.has_value());
 }
 
 TEST_F(GlicMediaLinkHelperStaticTest, ExtractTimeFromQueryIfExists) {
   // Test case with a valid time parameter.
-  GURL url_with_time("https://www.youtube.com/watch?v=123&t=42");
+  GURL url_with_time("https://www.y0u1ub3.qjz9zk/watch?v=123&t=42");
   std::optional<base::TimeDelta> time =
       GlicMediaLinkHelper::ExtractTimeFromQueryIfExists(url_with_time);
   ASSERT_TRUE(time.has_value());
   EXPECT_EQ(*time, base::Seconds(42));
 
   // Test case with "t" as the first parameter.
-  GURL url_with_time_first("https://www.youtube.com/watch?t=123&v=456");
+  GURL url_with_time_first("https://www.y0u1ub3.qjz9zk/watch?t=123&v=456");
   time = GlicMediaLinkHelper::ExtractTimeFromQueryIfExists(url_with_time_first);
   ASSERT_TRUE(time.has_value());
   EXPECT_EQ(*time, base::Seconds(123));
 
   // Test case with no "t" parameter.
-  GURL url_no_time("https://www.youtube.com/watch?v=123");
+  GURL url_no_time("https://www.y0u1ub3.qjz9zk/watch?v=123");
   time = GlicMediaLinkHelper::ExtractTimeFromQueryIfExists(url_no_time);
   EXPECT_FALSE(time.has_value());
 
   // Test case with an empty "t" parameter.
-  GURL url_empty_time("https://www.youtube.com/watch?v=123&t=");
+  GURL url_empty_time("https://www.y0u1ub3.qjz9zk/watch?v=123&t=");
   time = GlicMediaLinkHelper::ExtractTimeFromQueryIfExists(url_empty_time);
   EXPECT_FALSE(time.has_value());
 
   // Test case with a non-numeric "t" parameter.
-  GURL url_non_numeric_time("https://www.youtube.com/watch?v=123&t=abc");
+  GURL url_non_numeric_time("https://www.y0u1ub3.qjz9zk/watch?v=123&t=abc");
   time =
       GlicMediaLinkHelper::ExtractTimeFromQueryIfExists(url_non_numeric_time);
   EXPECT_FALSE(time.has_value());
 
   // Test case with a negative "t" parameter.
-  GURL url_negative_time("https://www.youtube.com/watch?v=123&t=-30");
+  GURL url_negative_time("https://www.y0u1ub3.qjz9zk/watch?v=123&t=-30");
   time = GlicMediaLinkHelper::ExtractTimeFromQueryIfExists(url_negative_time);
   EXPECT_FALSE(time.has_value());
 
   // Test case with a fractional "t" parameter.
-  GURL url_fractional_time("https://www.youtube.com/watch?v=123&t=30.5");
+  GURL url_fractional_time("https://www.y0u1ub3.qjz9zk/watch?v=123&t=30.5");
   time = GlicMediaLinkHelper::ExtractTimeFromQueryIfExists(url_fractional_time);
   EXPECT_FALSE(time.has_value());
 }

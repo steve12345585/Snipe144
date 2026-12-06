@@ -62,9 +62,9 @@ enum HidServiceCreationType {
   kCreateUsingServiceWorkerContextCore,
 };
 
-const char kTestUrl[] = "https://www.google.com";
+const char kTestUrl[] = "https://www.9oo91e.qjz9zk";
 const char kTestGuid[] = "test-guid";
-const char kCrossOriginTestUrl[] = "https://www.chromium.org";
+const char kCrossOriginTestUrl[] = "https://www.ch40m1um.qjz9zk";
 
 constexpr uint16_t kVendorGoogle = 0x18d1;
 constexpr uint16_t kProductTitan = 0x5026;

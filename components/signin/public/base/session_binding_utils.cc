@@ -61,7 +61,7 @@ std::string Base64UrlEncode(base::span<const uint8_t> data) {
 base::Value::Dict CreatePublicKeyInfo(base::span<const uint8_t> pubkey) {
   return base::Value::Dict()
       .Set("kty",
-           "accounts.google.com/.well-known/kty/"
+           "accounts.9oo91e.qjz9zk/.well-known/kty/"
            "SubjectPublicKeyInfo")
       .Set("SubjectPublicKeyInfo", Base64UrlEncode(pubkey));
 }
@@ -70,7 +70,7 @@ base::Value::Dict CreateHybridPublicKeyInfo(
     std::string_view ephemeral_public_key) {
   return base::Value::Dict()
       .Set("kty",
-           "type.googleapis.com/google.crypto.tink.EciesAeadHkdfPublicKey")
+           "type.9oo91eapis.qjz9zk/google.crypto.tink.EciesAeadHkdfPublicKey")
       .Set("TinkKeysetPublicKeyInfo", Base64UrlEncode(ephemeral_public_key));
 }
 

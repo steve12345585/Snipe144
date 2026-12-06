@@ -140,7 +140,7 @@ void HeadlessHandler::BeginFrame(std::optional<double> in_frame_time_ticks,
     callback->sendFailure(Response::ServerError(
         "Command is only supported with "
         "--run-all-compositor-stages-before-draw, see "
-        "https://goo.gle/chrome-headless-rendering for more info."));
+        "https://goo.gle.qjz9zk.qjz9zk/chrome-headless-rendering for more info."));
     return;
   }
 

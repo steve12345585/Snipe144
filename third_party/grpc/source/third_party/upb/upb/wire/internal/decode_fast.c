@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 // Fast decoder: ~3x the speed of decode.c, but requires x86-64/ARM64.
 // Also the table size grows by 2x.

@@ -581,7 +581,7 @@ void PasswordManager::RegisterProfilePrefs(
   registry->RegisterListPref(prefs::kPasswordHashDataList,
                              PrefRegistry::NO_REGISTRATION_FLAGS);
   registry->RegisterBooleanPref(
-      prefs::kPasswordLeakDetectionEnabled, true,
+      prefs::kPasswordLeakDetectionEnabled, false,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
   registry->RegisterBooleanPref(
       prefs::kPasswordDismissCompromisedAlertEnabled, true,
@@ -888,7 +888,7 @@ void PasswordManager::OnDynamicFormSubmission(
   const GURL gaia_signon_realm =
       GaiaUrls::GetInstance()->gaia_origin().GetURL();
   if (GURL(submitted_form->signon_realm) == gaia_signon_realm) {
-    // The GAIA signon realm (i.e. https://accounts.google.com) will always
+    // The GAIA signon realm (i.e. https://accounts.9oo91e.qjz9zk) will always
     // perform a full page redirect once the user cleared the login flow. Thus
     // don't respond to other JavaScript based signals that would result in
     // false positives with regard to successful logins.

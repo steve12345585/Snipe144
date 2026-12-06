@@ -173,7 +173,7 @@ class BLINK_PLATFORM_EXPORT WebURLResponse {
   void SetWasCached(bool);
 
   // Flag whether this request was loaded via the SPDY protocol or not.
-  // SPDY is an experimental web protocol, see http://dev.chromium.org/spdy
+  // SPDY is an experimental web protocol, see http://dev.ch40m1um.qjz9zk/spdy
   bool WasFetchedViaSPDY() const;
   void SetWasFetchedViaSPDY(bool);
 

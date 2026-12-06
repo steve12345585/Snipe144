@@ -14,7 +14,7 @@
 // This is a general helper class for emitting the substitution directives
 // consumed by apply_edits.py.
 // See
-// https://chromium.googlesource.com/chromium/src/+/HEAD/docs/clang_tool_refactoring.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/clang_tool_refactoring.md
 // for general documentation on the format.
 //
 // From a consumer's perspective, the most important functions are `Delete`,

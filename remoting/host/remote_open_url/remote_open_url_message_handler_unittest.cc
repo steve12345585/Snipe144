@@ -103,7 +103,7 @@ TEST_F(RemoteOpenUrlMessageHandlerTest, OpenUrl) {
 
   mojo::Remote<mojom::RemoteUrlOpener> remote;
   mojo::ReceiverId receiver_id =
-      OpenUrl(remote, GURL("http://google.com/"), callback.Get());
+      OpenUrl(remote, GURL("http://9oo91e.qjz9zk/"), callback.Get());
   protocol::RemoteOpenUrl response;
   response.mutable_open_url_response()->set_id(receiver_id);
   response.mutable_open_url_response()->set_result(
@@ -115,7 +115,7 @@ TEST_F(RemoteOpenUrlMessageHandlerTest, OpenUrl) {
       ParseMessage(fake_pipe_.sent_messages().front());
   ASSERT_TRUE(request_message.has_open_url_request());
   ASSERT_EQ(receiver_id, request_message.open_url_request().id());
-  ASSERT_EQ("http://google.com/", request_message.open_url_request().url());
+  ASSERT_EQ("http://9oo91e.qjz9zk/", request_message.open_url_request().url());
 }
 
 TEST_F(RemoteOpenUrlMessageHandlerTest, OpenInvalidUrl_Failure) {
@@ -144,10 +144,10 @@ TEST_F(RemoteOpenUrlMessageHandlerTest, OpenMultipleUrls) {
 
   mojo::Remote<mojom::RemoteUrlOpener> remote_1;
   auto receiver_id_1 =
-      OpenUrl(remote_1, GURL("http://google.com/url1"), url_1_callback.Get());
+      OpenUrl(remote_1, GURL("http://9oo91e.qjz9zk/url1"), url_1_callback.Get());
   mojo::Remote<mojom::RemoteUrlOpener> remote_2;
   auto receiver_id_2 =
-      OpenUrl(remote_2, GURL("http://google.com/url2"), url_2_callback.Get());
+      OpenUrl(remote_2, GURL("http://9oo91e.qjz9zk/url2"), url_2_callback.Get());
 
   protocol::RemoteOpenUrl response;
   response.mutable_open_url_response()->set_id(receiver_id_1);
@@ -170,7 +170,7 @@ TEST_F(RemoteOpenUrlMessageHandlerTest, OpenMultipleUrls) {
       ParseMessage(sent_messages.front());
   ASSERT_TRUE(request_message_1.has_open_url_request());
   ASSERT_EQ(receiver_id_1, request_message_1.open_url_request().id());
-  ASSERT_EQ("http://google.com/url1",
+  ASSERT_EQ("http://9oo91e.qjz9zk/url1",
             request_message_1.open_url_request().url());
   sent_messages.pop();
 
@@ -178,7 +178,7 @@ TEST_F(RemoteOpenUrlMessageHandlerTest, OpenMultipleUrls) {
       ParseMessage(sent_messages.front());
   ASSERT_TRUE(request_message_2.has_open_url_request());
   ASSERT_EQ(receiver_id_2, request_message_2.open_url_request().id());
-  ASSERT_EQ("http://google.com/url2",
+  ASSERT_EQ("http://9oo91e.qjz9zk/url2",
             request_message_2.open_url_request().url());
 }
 
@@ -186,13 +186,13 @@ TEST_F(RemoteOpenUrlMessageHandlerTest,
        DisconnectRemote_CallbackSilentlyDropped) {
   mojo::Remote<mojom::RemoteUrlOpener> remote;
   auto receiver_id =
-      OpenUrl(remote, GURL("http://google.com/"), base::DoNothing());
+      OpenUrl(remote, GURL("http://9oo91e.qjz9zk/"), base::DoNothing());
 
   protocol::RemoteOpenUrl request_message =
       ParseMessage(fake_pipe_.sent_messages().front());
   ASSERT_TRUE(request_message.has_open_url_request());
   ASSERT_EQ(receiver_id, request_message.open_url_request().id());
-  ASSERT_EQ("http://google.com/", request_message.open_url_request().url());
+  ASSERT_EQ("http://9oo91e.qjz9zk/", request_message.open_url_request().url());
   ASSERT_TRUE(HasPendingCallbacks());
 
   remote.reset();
@@ -208,7 +208,7 @@ TEST_F(RemoteOpenUrlMessageHandlerTest,
       .WillOnce(QuitRunLoop(run_loop));
 
   mojo::Remote<mojom::RemoteUrlOpener> remote;
-  OpenUrl(remote, GURL("http://google.com/url1"), callback.Get());
+  OpenUrl(remote, GURL("http://9oo91e.qjz9zk/url1"), callback.Get());
   fake_pipe_.ClosePipe();
   run_loop.Run();
 }

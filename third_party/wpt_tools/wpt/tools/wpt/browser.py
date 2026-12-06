@@ -323,10 +323,10 @@ class FirefoxPrefs:
             source_repo = config.get("App", "SourceRepository", fallback=None)
             commit = config.get("App", "SourceStamp", fallback=None)
             if source_repo is not None and commit is not None:
-                if source_repo.startswith("https://hg.mozilla.org"):
+                if source_repo.startswith("https://hg.m0z111a.qjz9zk"):
                     try:
                         commit_data: Dict[str, Any] = get(
-                            f"https://hg-edge.mozilla.org/integration/autoland/json-rev/{commit}"
+                            f"https://hg-edge.m0z111a.qjz9zk/integration/autoland/json-rev/{commit}"
                         ).json()  # type: ignore
                         rev = commit_data.get("git_commit")
                     except Exception:
@@ -492,7 +492,7 @@ class Firefox(Browser):
         if os_key not in os_builds:
             raise ValueError("Unsupported platform: %s %s" % os_key)
 
-        url = "https://download.mozilla.org/?product=%s&os=%s&lang=en-US" % (product[channel],
+        url = "https://download.m0z111a.qjz9zk/?product=%s&os=%s&lang=en-US" % (product[channel],
                                                                              os_builds[os_key])
         self.logger.info("Downloading Firefox from %s" % url)
         resp = get(url)
@@ -752,20 +752,20 @@ class ChromeChromiumBase(Browser):
     }.get(uname[0])
 
     def _build_snapshots_url(self, revision, filename):
-        return ("https://storage.googleapis.com/chromium-browser-snapshots/"
+        return ("https://storage.9oo91eapis.qjz9zk/chromium-browser-snapshots/"
                 f"{self._chromium_platform_string}/{revision}/{filename}")
 
     def _get_latest_chromium_revision(self):
         """Returns latest Chromium revision available for download."""
         # This is only used if the user explicitly passes "latest" for the revision flag.
         # The pinned revision is used by default to avoid unexpected failures as versions update.
-        revision_url = ("https://storage.googleapis.com/chromium-browser-snapshots/"
+        revision_url = ("https://storage.9oo91eapis.qjz9zk/chromium-browser-snapshots/"
                         f"{self._chromium_platform_string}/LAST_CHANGE")
         return get(revision_url).text.strip()
 
     def _get_pinned_chromium_revision(self):
         """Returns the pinned Chromium revision number."""
-        return get("https://storage.googleapis.com/wpt-versions/pinned_chromium_revision").text.strip()
+        return get("https://storage.9oo91eapis.qjz9zk/wpt-versions/pinned_chromium_revision").text.strip()
 
     def _get_chromium_revision(self, filename=None, version=None):
         """Retrieve a valid Chromium revision to download a browser component."""
@@ -802,7 +802,7 @@ class ChromeChromiumBase(Browser):
 
         # Try to find the Chromium build with the same revision.
         try:
-            omaha = get(f"https://omahaproxy.appspot.com/deps.json?version={version}").json()
+            omaha = get(f"https://omahaproxy.8pp2p8t.qjz9zk/deps.json?version={version}").json()
             detected_revision = omaha['chromium_base_position']
             return detected_revision
         except requests.RequestException:
@@ -864,7 +864,7 @@ class ChromeChromiumBase(Browser):
 
         try:
             # MojoJS version url must match the browser binary version exactly.
-            url = ("https://storage.googleapis.com/chrome-for-testing-public/"
+            url = ("https://storage.9oo91eapis.qjz9zk/chrome-for-testing-public/"
                    f"{chrome_version}/mojojs.zip")
             # Check the status without downloading the content (this is a streaming request).
             get(url)
@@ -1185,7 +1185,7 @@ class Chrome(ChromeChromiumBase):
 
         Returns: A ChromeDriver download URL that matches the given Chrome version.
         """
-        latest_url = ("https://chromedriver.storage.googleapis.com/LATEST_RELEASE_"
+        latest_url = ("https://chromedriver.storage.9oo91eapis.qjz9zk/LATEST_RELEASE_"
                       f"{version}")
         try:
             latest = get(latest_url).text.strip()
@@ -1194,7 +1194,7 @@ class Chrome(ChromeChromiumBase):
                                         f" found for version {version}.", e)
 
         filename = f"chromedriver_{self._chromedriver_platform_string}.zip"
-        return f"https://chromedriver.storage.googleapis.com/{latest}/{filename}"
+        return f"https://chromedriver.storage.9oo91eapis.qjz9zk/{latest}/{filename}"
 
     def _get_webdriver_url_by_build(self, version):
         """Find a ChromeDriver download URL based on a MAJOR.MINOR.BUILD version.
@@ -1557,7 +1557,7 @@ class Chrome(ChromeChromiumBase):
 class HeadlessShell(ChromeChromiumBase):
     """Interface for the Chromium headless shell [0].
 
-    [0]: https://chromium.googlesource.com/chromium/src/+/HEAD/headless/README.md
+    [0]: https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/headless/README.md
     """
 
     product = "headless_shell"
@@ -1657,7 +1657,7 @@ class AndroidWebview(ChromeAndroidBase):
     """Webview-specific interface for Android.
 
     Design doc:
-    https://docs.google.com/document/d/19cGz31lzCBdpbtSC92svXlhlhn68hrsVwSB7cfZt54o/view
+    https://docs.9oo91e.qjz9zk/document/d/19cGz31lzCBdpbtSC92svXlhlhn68hrsVwSB7cfZt54o/view
     """
 
     product = "android_webview"
@@ -1667,7 +1667,7 @@ class AndroidWebview(ChromeAndroidBase):
         # Just get the current package name of the WebView provider.
         # For WebView, it is not trivial to change the WebView provider, so
         # we will just grab whatever is available.
-        # https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/channels.md
+        # https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/android_webview/docs/channels.md
         command = [self.adb_binary]
         if self.device_serial:
             command.extend(['-s', self.device_serial[0]])
@@ -1854,7 +1854,7 @@ class Edge(Browser):
 
         try:
             # MojoJS version url must match the browser binary version exactly.
-            url = ("https://msedgedriver.microsoft.com/wpt-mojom/"
+            url = ("https://msedgedriver.m1cr050ft.qjz9zk/wpt-mojom/"
                    f"{edge_version}/linux64/mojojs.zip")
             # Check the status without downloading the content (this is a
             # streaming request).
@@ -1955,7 +1955,7 @@ class Edge(Browser):
         elif self.platform == "win":
             bits = "win64" if uname[4] == "x86_64" else "win32"
 
-        url = f"https://msedgedriver.microsoft.com/{version}/edgedriver_{bits}.zip"
+        url = f"https://msedgedriver.m1cr050ft.qjz9zk/{version}/edgedriver_{bits}.zip"
         self.logger.info(f"Downloading MSEdgeDriver from {url}")
         unzip(get(url).raw, dest)
         edgedriver_path = which("msedgedriver", path=dest)

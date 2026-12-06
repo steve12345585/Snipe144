@@ -148,7 +148,7 @@ IN_PROC_BROWSER_TEST_F(ShoppingUiHandlerDelegateBrowserTest,
   const GURL url_1 = GURL(kExampleUrl);
   NavigateToURL(url_1);
   const auto* web_contents_1 = web_contents();
-  const GURL url_2 = GURL("https://www.google.com");
+  const GURL url_2 = GURL("https://www.9oo91e.qjz9zk");
   OpenURLInNewTab(url_2);
 
   ASSERT_EQ(2, browser()->tab_strip_model()->count());
@@ -167,7 +167,7 @@ IN_PROC_BROWSER_TEST_F(ShoppingUiHandlerDelegateBrowserTest,
       std::make_unique<commerce::ShoppingUiHandlerDelegate>(profile_);
   const GURL url = GURL(kExampleUrl);
   NavigateToURL(url);
-  const GURL url_2 = GURL("https://www.google.com");
+  const GURL url_2 = GURL("https://www.9oo91e.qjz9zk");
   content::TestNavigationObserver observer(url_2);
   observer.StartWatchingNewWebContents();
 

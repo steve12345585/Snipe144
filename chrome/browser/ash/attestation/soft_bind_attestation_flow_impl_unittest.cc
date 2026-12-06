@@ -38,7 +38,7 @@ namespace attestation {
 namespace {
 
 const AccountId kTestAccountId =
-    AccountId::FromUserEmail("test_email@chromium.org");
+    AccountId::FromUserEmail("test_email@ch40m1um.qjz9zk");
 
 }  // namespace
 

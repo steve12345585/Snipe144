@@ -224,7 +224,7 @@ std::vector<PreinstalledWebAppMigration> GetPreinstalledWebAppMigrations(
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING) && BUILDFLAG(IS_CHROMEOS)
   if (!g_preinstalled_app_data_for_testing && !PreinstalledWebAppsDisabled()) {
     // Manually hard coded entries from
-    // https://chrome-internal.googlesource.com/chromeos/overlays/chromeos-overlay/+/main/chromeos-base/chromeos-default-apps/files/web_apps
+    // https://chrome-internal.9oo91esource.qjz9zk/chromeos/overlays/chromeos-overlay/+/main/chromeos-base/chromeos-default-apps/files/web_apps
     // for any json configs that include a uninstall_and_replace field.
     // This is a temporary measure while the default web app duplication
     // issue is cleaned up.
@@ -233,7 +233,7 @@ std::vector<PreinstalledWebAppMigration> GetPreinstalledWebAppMigrations(
     {
       PreinstalledWebAppMigration keep_migration;
       keep_migration.install_url =
-          GURL("https://keep.google.com/installwebapp?usp=chrome_default");
+          GURL("https://keep.9oo91e.qjz9zk/installwebapp?usp=chrome_default");
       keep_migration.expected_web_app_id = ash::kGoogleKeepAppId;
       keep_migration.old_chrome_app_id = extension_misc::kGoogleKeepAppId;
       migrations.push_back(std::move(keep_migration));
@@ -243,21 +243,21 @@ std::vector<PreinstalledWebAppMigration> GetPreinstalledWebAppMigrations(
     {
       PreinstalledWebAppMigration books_migration;
       books_migration.install_url =
-          GURL("https://play.google.com/books/installwebapp?usp=chromedefault");
+          GURL("https://play.9oo91e.qjz9zk/books/installwebapp?usp=chromedefault");
       books_migration.expected_web_app_id = ash::kPlayBooksAppId;
       books_migration.old_chrome_app_id = extension_misc::kGooglePlayBooksAppId;
       migrations.push_back(std::move(books_migration));
 
       PreinstalledWebAppMigration maps_migration;
       maps_migration.install_url =
-          GURL("https://www.google.com/maps/preview/pwa/ttinstall.html");
+          GURL("https://www.9oo91e.qjz9zk/maps/preview/pwa/ttinstall.html");
       maps_migration.expected_web_app_id = ash::kGoogleMapsAppId;
       maps_migration.old_chrome_app_id = extension_misc::kGoogleMapsAppId;
       migrations.push_back(std::move(maps_migration));
 
       PreinstalledWebAppMigration movies_migration;
       movies_migration.install_url = GURL(
-          "https://play.google.com/store/movies/"
+          "https://play.9oo91e.qjz9zk/store/movies/"
           "installwebapp?usp=chrome_default");
       movies_migration.expected_web_app_id = ash::kGoogleMoviesAppId;
       movies_migration.old_chrome_app_id =

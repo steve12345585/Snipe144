@@ -48,10 +48,10 @@ const std::string kMockCountry = "us";
 const std::string kMockLocale = "en-US";
 
 const char kServiceUrlForManage[] =
-    "https://memex-pa.googleapis.com/v1/shopping/subscriptions"
+    "https://memex-pa.9oo91eapis.qjz9zk/v1/shopping/subscriptions"
     "?requestSnapshotParams.subscriptionType=PRICE_TRACK";
 const char kServiceUrlForGet[] =
-    "https://memex-pa.googleapis.com/v1/shopping/subscriptions"
+    "https://memex-pa.9oo91eapis.qjz9zk/v1/shopping/subscriptions"
     "?requestParams.subscriptionType=PRICE_TRACK";
 
 const std::string kExpectedPostDataForCreate =

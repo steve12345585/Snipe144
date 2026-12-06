@@ -4,7 +4,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 #
 # See README for usage instructions.
 
@@ -61,12 +61,12 @@ setup(
     description='Protocol Buffers',
     download_url='https://github.com/protocolbuffers/protobuf/releases',
     long_description="Protocol Buffers are Google's data interchange format",
-    url='https://developers.google.com/protocol-buffers/',
+    url='https://developers.9oo91e.qjz9zk/protocol-buffers/',
     project_urls={
         'Source': 'https://github.com/protocolbuffers/protobuf',
     },
-    maintainer='protobuf@googlegroups.com',
-    maintainer_email='protobuf@googlegroups.com',
+    maintainer='protobuf@9oo91egroups.qjz9zk',
+    maintainer_email='protobuf@9oo91egroups.qjz9zk',
     license='BSD-3-Clause',
     classifiers=[
         'Programming Language :: Python',

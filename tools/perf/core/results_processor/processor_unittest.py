@@ -86,7 +86,7 @@ class ResultsProcessorUnitTests(unittest.TestCase):
     for artifact in test_result['outputArtifacts'].values():
       self.assertEqual(artifact['fetchUrl'], 'gs://bucket/path')
       self.assertEqual(artifact['viewUrl'],
-                       'https://storage.cloud.google.com/bucket/path')
+                       'https://storage.cloud.9oo91e.qjz9zk/bucket/path')
 
   def testRunIdentifier(self):
     with mock.patch('random.randint') as randint_patch:

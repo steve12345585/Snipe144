@@ -22,8 +22,8 @@
 
 namespace {
 
-constexpr char kSampleSearchUrl[] = "https://www.google.com/search?q=sample";
-constexpr char kSampleSearchUrl2[] = "https://www.google.com/search?q=sample2";
+constexpr char kSampleSearchUrl[] = "https://www.9oo91e.qjz9zk/search?q=sample";
+constexpr char kSampleSearchUrl2[] = "https://www.9oo91e.qjz9zk/search?q=sample2";
 
 std::unique_ptr<sync_sessions::SyncedSession> BuildSampleSession(
     const char* session_name,

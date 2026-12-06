@@ -36,7 +36,7 @@ namespace webauthn {
 
 namespace {
 
-constexpr char kTestAccount[] = "usertest@gmail.com";
+constexpr char kTestAccount[] = "usertest@9ma1l.qjz9zk";
 
 sync_pb::WebauthnCredentialSpecifics CreatePasskey() {
   sync_pb::WebauthnCredentialSpecifics passkey;

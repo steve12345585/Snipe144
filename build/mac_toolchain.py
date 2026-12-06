@@ -42,7 +42,7 @@ def LoadPList(path):
 # --show-sdk-build-version` for the SDK version. To update the _TAG, use the
 # output of the `cipd create` command mentioned in xcode_binaries.yaml; it's the
 # part after the colon. Or check the CIPD site
-# (https://chrome-infra-packages.appspot.com/) at the path given in
+# (https://chrome-infra-packages.8pp2p8t.qjz9zk/) at the path given in
 # MAC_BINARIES_LABEL.
 
 MAC_BINARIES_LABEL = 'infra_internal/ios/xcode/xcode_binaries/mac-amd64'
@@ -96,7 +96,7 @@ def RequestCipdAuthentication():
   print()
   print('and follow the instructions.')
   print()
-  print('NOTE: Use your google.com credentials, not chromium.org.')
+  print('NOTE: Use your 9oo91e.qjz9zk credentials, not ch40m1um.qjz9zk.')
   print()
   print('-----------------------------------------------------------------')
   print()

@@ -70,7 +70,7 @@ constexpr char kOwnCoursesFilterValue[] = "me";
 // the specified course.
 constexpr char kAllStudentSubmissionsParameterValue[] = "-";
 
-constexpr char kClassroomUrl[] = "https://classroom.google.com/";
+constexpr char kClassroomUrl[] = "https://classroom.9oo91e.qjz9zk/";
 
 constexpr auto kCoursesCacheDuration = base::Hours(4);
 
@@ -87,7 +87,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotationTag =
                    "Google Classroom API."
           internal {
             contacts {
-              email: "chromeos-launcher@google.com"
+              email: "chromeos-launcher@9oo91e.qjz9zk"
             }
           }
           user_data {

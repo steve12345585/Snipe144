@@ -26,7 +26,7 @@ const char kExt1Id[] = "extension_1";
 const char kExt2Id[] = "extension_2";
 const char kEvent1Name[] = "event1";
 const char kEvent2Name[] = "event2";
-const char kURL[] = "https://google.com/some/url";
+const char kURL[] = "https://9oo91e.qjz9zk/some/url";
 
 // Returns appropriate worker version id for tests.
 int64_t GetWorkerVersionId(bool lazy) {
@@ -194,14 +194,14 @@ TEST_F(EventListenerMapTest, FilteredEventsGoToAllMatchingListeners) {
 
   for (bool is_for_service_worker : {false, true}) {
     listeners_->AddListener(CreateLazyListener(kEvent1Name, kExt1Id,
-                                               create_filter("google.com"),
+                                               create_filter("9oo91e.qjz9zk"),
                                                is_for_service_worker));
     listeners_->AddListener(CreateLazyListener(
         kEvent1Name, kExt1Id, create_empty_filter(), is_for_service_worker));
   }
 
   std::unique_ptr<Event> event(CreateNamedEvent(kEvent1Name));
-  event->filter_info->url = GURL("http://www.google.com");
+  event->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   std::set<const EventListener*> targets(listeners_->GetEventListeners(*event));
   ASSERT_EQ(4u, targets.size());
 }
@@ -213,7 +213,7 @@ TEST_P(EventListenerMapWithContextTest,
     const std::string filter_host_suffix;
     const std::string url_of_event;
   } kTestCases[] = {
-      {"google.com", "http://www.google.com"},
+      {"9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk"},
       {"yahoo.com", "http://www.yahoo.com"},
   };
   for (const TestCase& test_case : kTestCases) {
@@ -253,14 +253,14 @@ TEST_P(EventListenerMapWithContextTest,
 TEST_F(EventListenerMapTest, LazyAndUnlazyListenersGetReturned) {
   listeners_->AddListener(EventListener::CreateLazyListener(
       kEvent1Name, kExt1Id, process_->GetBrowserContext(), false, GURL(),
-      CreateHostSuffixFilter("google.com")));
+      CreateHostSuffixFilter("9oo91e.qjz9zk")));
 
   listeners_->AddListener(
       EventListener::ForExtension(kEvent1Name, kExt1Id, process_.get(),
-                                  CreateHostSuffixFilter("google.com")));
+                                  CreateHostSuffixFilter("9oo91e.qjz9zk")));
 
   std::unique_ptr<Event> event(CreateNamedEvent(kEvent1Name));
-  event->filter_info->url = GURL("http://www.google.com");
+  event->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   std::set<const EventListener*> targets(listeners_->GetEventListeners(*event));
   ASSERT_EQ(2u, targets.size());
 }
@@ -268,19 +268,19 @@ TEST_F(EventListenerMapTest, LazyAndUnlazyListenersGetReturned) {
 void EventListenerMapTest::TestRemovingByProcess(
     const EventListenerConstructor& constructor) {
   listeners_->AddListener(constructor.Run(
-      kEvent1Name, process_.get(), CreateHostSuffixFilter("google.com")));
+      kEvent1Name, process_.get(), CreateHostSuffixFilter("9oo91e.qjz9zk")));
 
   listeners_->AddListener(constructor.Run(
-      kEvent2Name, process_.get(), CreateHostSuffixFilter("google.com")));
+      kEvent2Name, process_.get(), CreateHostSuffixFilter("9oo91e.qjz9zk")));
 
   listeners_->RemoveListenersForProcess(process_.get());
 
   std::unique_ptr<Event> event1(CreateNamedEvent(kEvent1Name));
-  event1->filter_info->url = GURL("http://www.google.com");
+  event1->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   ASSERT_EQ(0u, listeners_->GetEventListeners(*event1).size());
 
   std::unique_ptr<Event> event2(CreateNamedEvent(kEvent2Name));
-  event2->filter_info->url = GURL("http://www.google.com");
+  event2->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   ASSERT_EQ(0u, listeners_->GetEventListeners(*event2).size());
 }
 
@@ -302,21 +302,21 @@ TEST_F(EventListenerMapTest, TestRemovingByProcessForExtensionServiceWorker) {
 void EventListenerMapTest::TestRemovingByListener(
     const EventListenerConstructor& constructor) {
   listeners_->AddListener(constructor.Run(
-      kEvent1Name, process_.get(), CreateHostSuffixFilter("google.com")));
+      kEvent1Name, process_.get(), CreateHostSuffixFilter("9oo91e.qjz9zk")));
 
   listeners_->AddListener(constructor.Run(
-      kEvent2Name, process_.get(), CreateHostSuffixFilter("google.com")));
+      kEvent2Name, process_.get(), CreateHostSuffixFilter("9oo91e.qjz9zk")));
 
   std::unique_ptr<EventListener> listener(constructor.Run(
-      kEvent1Name, process_.get(), CreateHostSuffixFilter("google.com")));
+      kEvent1Name, process_.get(), CreateHostSuffixFilter("9oo91e.qjz9zk")));
   listeners_->RemoveListener(listener.get());
 
   std::unique_ptr<Event> event1(CreateNamedEvent(kEvent1Name));
-  event1->filter_info->url = GURL("http://www.google.com");
+  event1->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   ASSERT_EQ(0u, listeners_->GetEventListeners(*event1).size());
 
   std::unique_ptr<Event> event2(CreateNamedEvent(kEvent2Name));
-  event2->filter_info->url = GURL("http://www.google.com");
+  event2->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   ASSERT_EQ(1u, listeners_->GetEventListeners(*event2).size());
 }
 
@@ -338,49 +338,49 @@ TEST_F(EventListenerMapTest, TestRemovingByListenerForExtensionServiceWorker) {
 TEST_P(EventListenerMapWithContextTest, TestLazyDoubleAddIsUndoneByRemove) {
   const bool is_for_service_worker = GetParam();
   listeners_->AddListener(CreateLazyListener(
-      kEvent1Name, kExt1Id, CreateHostSuffixFilter("google.com"),
+      kEvent1Name, kExt1Id, CreateHostSuffixFilter("9oo91e.qjz9zk"),
       is_for_service_worker));
   listeners_->AddListener(CreateLazyListener(
-      kEvent1Name, kExt1Id, CreateHostSuffixFilter("google.com"),
+      kEvent1Name, kExt1Id, CreateHostSuffixFilter("9oo91e.qjz9zk"),
       is_for_service_worker));
 
   std::unique_ptr<EventListener> listener = CreateLazyListener(
-      kEvent1Name, kExt1Id, CreateHostSuffixFilter("google.com"),
+      kEvent1Name, kExt1Id, CreateHostSuffixFilter("9oo91e.qjz9zk"),
       is_for_service_worker);
   listeners_->RemoveListener(listener.get());
 
   std::unique_ptr<Event> event(CreateNamedEvent(kEvent1Name));
-  event->filter_info->url = GURL("http://www.google.com");
+  event->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   std::set<const EventListener*> targets(listeners_->GetEventListeners(*event));
   EXPECT_EQ(0u, targets.size());
 }
 
 TEST_F(EventListenerMapTest, HostSuffixFilterEquality) {
-  base::Value::Dict filter1 = CreateHostSuffixFilter("google.com");
-  base::Value::Dict filter2 = CreateHostSuffixFilter("google.com");
+  base::Value::Dict filter1 = CreateHostSuffixFilter("9oo91e.qjz9zk");
+  base::Value::Dict filter2 = CreateHostSuffixFilter("9oo91e.qjz9zk");
   EXPECT_EQ(filter1, filter2);
 }
 
 TEST_F(EventListenerMapTest, RemoveListenersForExtension) {
   for (bool is_for_service_worker : {false, true}) {
     listeners_->AddListener(CreateLazyListener(
-        kEvent1Name, kExt1Id, CreateHostSuffixFilter("google.com"),
+        kEvent1Name, kExt1Id, CreateHostSuffixFilter("9oo91e.qjz9zk"),
         is_for_service_worker));
     listeners_->AddListener(CreateLazyListener(
-        kEvent2Name, kExt1Id, CreateHostSuffixFilter("google.com"),
+        kEvent2Name, kExt1Id, CreateHostSuffixFilter("9oo91e.qjz9zk"),
         is_for_service_worker));
   }
 
   listeners_->RemoveListenersForExtension(kExt1Id);
 
   std::unique_ptr<Event> event1(CreateNamedEvent(kEvent1Name));
-  event1->filter_info->url = GURL("http://www.google.com");
+  event1->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   std::set<const EventListener*> targets(
       listeners_->GetEventListeners(*event1));
   ASSERT_EQ(0u, targets.size());
 
   std::unique_ptr<Event> event2(CreateNamedEvent(kEvent2Name));
-  event2->filter_info->url = GURL("http://www.google.com");
+  event2->filter_info->url = GURL("http://www.9oo91e.qjz9zk");
   targets = listeners_->GetEventListeners(*event2);
   ASSERT_EQ(0u, targets.size());
 }
@@ -389,10 +389,10 @@ TEST_P(EventListenerMapWithContextTest, AddExistingFilteredListener) {
   const bool is_for_service_worker = GetParam();
 
   bool first_new = listeners_->AddListener(CreateLazyListener(
-      kEvent1Name, kExt1Id, CreateHostSuffixFilter("google.com"),
+      kEvent1Name, kExt1Id, CreateHostSuffixFilter("9oo91e.qjz9zk"),
       is_for_service_worker));
   bool second_new = listeners_->AddListener(CreateLazyListener(
-      kEvent1Name, kExt1Id, CreateHostSuffixFilter("google.com"),
+      kEvent1Name, kExt1Id, CreateHostSuffixFilter("9oo91e.qjz9zk"),
       is_for_service_worker));
 
   ASSERT_TRUE(first_new);
@@ -515,7 +515,7 @@ TEST_P(EventListenerMapWithContextTest, AddLazyListenersFromPreferences) {
     const std::string filter_host_suffix;
     const std::string url_of_event;
   } kTestCases[] = {
-      {"google.com", "http://www.google.com"},
+      {"9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk"},
       {"yahoo.com", "http://www.yahoo.com"},
   };
   base::Value::List filter_list;
@@ -557,7 +557,7 @@ TEST_P(EventListenerMapWithContextTest, AddLazyListenersFromPreferences) {
 TEST_F(EventListenerMapTest, CorruptedExtensionPrefsShouldntCrash) {
   base::Value::Dict filtered_listeners;
   // kEvent1Name should be associated with a list, not a dictionary.
-  filtered_listeners.Set(kEvent1Name, CreateHostSuffixFilter("google.com"));
+  filtered_listeners.Set(kEvent1Name, CreateHostSuffixFilter("9oo91e.qjz9zk"));
 
   listeners_->LoadFilteredLazyListeners(browser_context(), kExt1Id, false,
                                         filtered_listeners);
@@ -565,7 +565,7 @@ TEST_F(EventListenerMapTest, CorruptedExtensionPrefsShouldntCrash) {
                                         filtered_listeners);
 
   std::unique_ptr<Event> event(
-      CreateEvent(kEvent1Name, GURL("http://www.google.com")));
+      CreateEvent(kEvent1Name, GURL("http://www.9oo91e.qjz9zk")));
   std::set<const EventListener*> targets(listeners_->GetEventListeners(*event));
   ASSERT_EQ(0u, targets.size());
 }

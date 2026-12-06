@@ -62,7 +62,7 @@ int Close(sqlite3_file* sqlite_file) {
   // and it's better that the application release it on exit.
   //
   // see:
-  // https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-lockfileex
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/fileapi/nf-fileapi-lockfileex
   //
   // A side effect of not releasing the lock is that the next startup may get
   // a database open error (kBusy). This will cause the next launch to not use

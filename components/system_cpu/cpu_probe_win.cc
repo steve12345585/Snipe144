@@ -62,7 +62,7 @@ class CpuProbeWin::BlockingTaskRunnerHelper final {
   // PdhCollectQueryData should be called twice before calling
   // PdhGetFormattedCounterValue.
   // Detailed information can be found in the following website:
-  // https://learn.microsoft.com/en-us/windows/win32/perfctrs/collecting-performance-data
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/perfctrs/collecting-performance-data
   bool got_baseline_ GUARDED_BY_CONTEXT(sequence_checker_) = false;
 };
 
@@ -87,7 +87,7 @@ std::optional<CpuSample> CpuProbeWin::BlockingTaskRunnerHelper::Update() {
     // must measure the usage of the physical CPU rather than the virtual CPU
     // of the particular guest we are running in. The Microsoft documentation
     // explains how to get this data when running under Hyper-V:
-    // https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/configuration#cpu-statistics
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/configuration#cpu-statistics
     const bool is_running_in_vm = base::CPU().is_running_in_vm();
     const auto* query_info = is_running_in_vm
                                  ? kHypervisorLogicalProcessorCounter

@@ -75,7 +75,7 @@ class BirchCalendarFetcherTest : public testing::Test {
   void MakePrimaryAccountAvailable() {
     auto* identity_manager =
         IdentityManagerFactory::GetForProfile(profile_.get());
-    signin::MakePrimaryAccountAvailable(identity_manager, "user@gmail.com",
+    signin::MakePrimaryAccountAvailable(identity_manager, "user@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin);
   }
 

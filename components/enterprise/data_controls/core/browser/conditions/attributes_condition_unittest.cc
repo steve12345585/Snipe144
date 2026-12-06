@@ -14,8 +14,8 @@ namespace data_controls {
 
 namespace {
 
-constexpr char kGoogleUrl[] = "https://google.com";
-constexpr char kChromiumUrl[] = "https://chromium.org";
+constexpr char kGoogleUrl[] = "https://9oo91e.qjz9zk";
+constexpr char kChromiumUrl[] = "https://ch40m1um.qjz9zk";
 
 base::Value CreateDict(const std::string& value) {
   auto dict = base::JSONReader::Read(value, base::JSON_ALLOW_TRAILING_COMMAS);
@@ -181,9 +181,9 @@ TEST(AttributesConditionTest, AnyURL) {
 
 TEST(AttributesConditionTest, SpecificSourceURL) {
   auto google_url_source = SourceAttributesCondition::Create(
-      CreateDict(R"({"urls": ["google.com"]})"));
+      CreateDict(R"({"urls": ["9oo91e.qjz9zk"]})"));
   auto chromium_url_source = SourceAttributesCondition::Create(
-      CreateDict(R"({"urls": ["chromium.org"]})"));
+      CreateDict(R"({"urls": ["ch40m1um.qjz9zk"]})"));
 
   ASSERT_TRUE(google_url_source);
   ASSERT_TRUE(chromium_url_source);
@@ -201,9 +201,9 @@ TEST(AttributesConditionTest, SpecificSourceURL) {
 
 TEST(AttributesConditionTest, SpecificDestinationURL) {
   auto google_url_destination = DestinationAttributesCondition::Create(
-      CreateDict(R"({"urls": ["google.com"]})"));
+      CreateDict(R"({"urls": ["9oo91e.qjz9zk"]})"));
   auto chromium_url_destination = DestinationAttributesCondition::Create(
-      CreateDict(R"({"urls": ["chromium.org"]})"));
+      CreateDict(R"({"urls": ["ch40m1um.qjz9zk"]})"));
 
   ASSERT_TRUE(google_url_destination);
   ASSERT_TRUE(chromium_url_destination);
@@ -271,7 +271,7 @@ TEST(AttributesConditionTest, URLAndAllComponents) {
 TEST(AttributesConditionTest, URLAndOneComponent) {
   for (Component condition_component : kAllComponents) {
     constexpr char kTemplate[] =
-        R"({"urls": ["google.com"], "components": ["%s"]})";
+        R"({"urls": ["9oo91e.qjz9zk"], "components": ["%s"]})";
     auto google_and_one_component =
         DestinationAttributesCondition::Create(CreateDict(base::StringPrintf(
             kTemplate, GetComponentMapping(condition_component).c_str())));
@@ -357,7 +357,7 @@ TEST(AttributesConditionTest, IncognitoSource) {
 TEST(AttributesConditionTest, URLAndIncognitoDestination) {
   auto url_and_incognito = DestinationAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "incognito": true,
       })"));
   ASSERT_TRUE(url_and_incognito);
@@ -381,7 +381,7 @@ TEST(AttributesConditionTest, URLAndIncognitoDestination) {
   auto url_and_not_incognito =
       DestinationAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "incognito": false,
       })"));
   ASSERT_TRUE(url_and_not_incognito);
@@ -406,7 +406,7 @@ TEST(AttributesConditionTest, URLAndIncognitoDestination) {
 TEST(AttributesConditionTest, URLAndIncognitoSource) {
   auto url_and_incognito = SourceAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "incognito": true,
       })"));
   ASSERT_TRUE(url_and_incognito);
@@ -429,7 +429,7 @@ TEST(AttributesConditionTest, URLAndIncognitoSource) {
 
   auto url_and_not_incognito = SourceAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "incognito": false,
       })"));
   ASSERT_TRUE(url_and_not_incognito);
@@ -554,7 +554,7 @@ TEST(AttributesConditionTest, URLAndOtherProfileDestination) {
   auto url_and_other_profile =
       DestinationAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "other_profile": true,
       })"));
   ASSERT_TRUE(url_and_other_profile);
@@ -578,7 +578,7 @@ TEST(AttributesConditionTest, URLAndOtherProfileDestination) {
   auto url_and_not_other_profile =
       DestinationAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "other_profile": false,
       })"));
   ASSERT_TRUE(url_and_not_other_profile);
@@ -603,7 +603,7 @@ TEST(AttributesConditionTest, URLAndOtherProfileDestination) {
 TEST(AttributesConditionTest, URLAndOtherProfileSource) {
   auto url_and_other_profile = SourceAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "other_profile": true,
       })"));
   ASSERT_TRUE(url_and_other_profile);
@@ -627,7 +627,7 @@ TEST(AttributesConditionTest, URLAndOtherProfileSource) {
   auto url_and_not_other_profile =
       SourceAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "other_profile": false,
       })"));
   ASSERT_TRUE(url_and_not_other_profile);
@@ -690,7 +690,7 @@ TEST(AttributesConditionTest, URLAndNoOtherProfileSource) {
 TEST(AttributesConditionTest, URLOtherProfileIncognitoSource) {
   auto condition = SourceAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "incognito": true,
         "other_profile": true,
       })"));
@@ -725,7 +725,7 @@ TEST(AttributesConditionTest, URLOtherProfileIncognitoSource) {
 TEST(AttributesConditionTest, URLOtherProfileIncognitoDestination) {
   auto condition = DestinationAttributesCondition::Create(CreateDict(R"(
       {
-        "urls": ["google.com"],
+        "urls": ["9oo91e.qjz9zk"],
         "incognito": true,
         "other_profile": true,
       })"));

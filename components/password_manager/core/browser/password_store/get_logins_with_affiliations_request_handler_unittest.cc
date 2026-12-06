@@ -516,7 +516,7 @@ TEST_F(GetLoginsWithAffiliationsRequestHandlerTest,
   federated_credential.signon_realm = kAffiliatedAndroidApp;
   federated_credential.username_value = u"test";
   federated_credential.federation_origin =
-      url::SchemeHostPort(GURL("https://google.com/"));
+      url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/"));
   federated_credential.skip_zero_click = false;
 
   backend()->AddLoginAsync(username_only, base::DoNothing());

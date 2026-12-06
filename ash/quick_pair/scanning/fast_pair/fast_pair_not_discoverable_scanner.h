@@ -19,7 +19,7 @@ class Device;
 using DeviceCallback = base::RepeatingCallback<void(scoped_refptr<Device>)>;
 
 // This class detects Fast Pair 'discoverable' advertisements (see
-// https://developers.google.com/nearby/fast-pair/spec#AdvertisingWhenDiscoverable)
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#AdvertisingWhenDiscoverable)
 // and invokes the |found_callback| when it finds a device within the
 // appropriate range.  |lost_callback| will be invoked when that device is lost
 // to the bluetooth adapter.

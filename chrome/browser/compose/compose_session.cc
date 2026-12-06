@@ -80,17 +80,17 @@ bool IsValidComposePrompt(const std::string& prompt) {
                                           config.input_max_words);
 }
 
-const char kComposeBugReportURL[] = "https://goto.google.com/ccbrfd";
-const char kOnDeviceComposeBugReportURL[] = "https://goto.google.com/ccbrfdod";
+const char kComposeBugReportURL[] = "https://goto.9oo91e.qjz9zk/ccbrfd";
+const char kOnDeviceComposeBugReportURL[] = "https://goto.9oo91e.qjz9zk/ccbrfdod";
 const char kComposeLearnMorePageURL[] =
-    "https://support.google.com/chrome?p=help_me_write";
+    "https://support.9oo91e.qjz9zk/chrome?p=help_me_write";
 // TODO(crbug.com/40500621): Replace with p-link
 const char kEnterpriseComposeLearnMorePageURL[] =
-    "https://support.google.com/chrome/a/answer/14443058";
-const char kComposeFeedbackSurveyURL[] = "https://goto.google.com/ccfsfd";
-const char kSignInPageURL[] = "https://accounts.google.com";
+    "https://support.9oo91e.qjz9zk/chrome/a/answer/14443058";
+const char kComposeFeedbackSurveyURL[] = "https://goto.9oo91e.qjz9zk/ccfsfd";
+const char kSignInPageURL[] = "https://accounts.9oo91e.qjz9zk";
 const char kOnDeviceComposeFeedbackSurveyURL[] =
-    "https://goto.google.com/ccfsfdod";
+    "https://goto.9oo91e.qjz9zk/ccfsfdod";
 
 compose::EvalLocation GetEvalLocation(
     const optimization_guide::OptimizationGuideModelExecutionResult& result) {

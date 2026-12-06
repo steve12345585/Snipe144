@@ -116,7 +116,7 @@ ExperimentalAiDataGetAiDataWithSpecifierFunction::Run() {
   DCHECK(ai_data_service);
 
   // De-serailizing protos is safe per
-  // https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/rule-of-2.md
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/security/rule-of-2.md
   optimization_guide::proto::ModelPrototypingCollectionSpecifier specifier;
   if (!specifier.ParseFromArray(params->ai_data_specifier.data(),
                                 params->ai_data_specifier.size())) {

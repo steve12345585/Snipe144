@@ -1015,7 +1015,7 @@ TEST_F(ManagementUIHandlerTests,
 
 TEST_F(ManagementUIHandlerTests,
        ManagementContextualSourceUpdateManagedKnownDomain) {
-  const std::string domain = "gmail.com.manager.com.gmail.com";
+  const std::string domain = "9ma1l.qjz9zk.manager.com.9ma1l.qjz9zk";
   ResetTestConfig();
   GetTestConfig().profile_name = "managed@" + domain;
   GetTestConfig().override_policy_connector_is_managed = true;
@@ -1415,7 +1415,7 @@ TEST_F(ManagementUIHandlerTests,
   GetTestConfig().report_website_telemetry = std::move(allowed_telemetry_types);
 
   base::Value::List allowed_urls;
-  allowed_urls.Append("[*.]google.com");
+  allowed_urls.Append("[*.]9oo91e.qjz9zk");
   GetTestConfig().report_website_telemetry_allowlist = std::move(allowed_urls);
   const base::Value::List info = SetUpForReportingInfo();
   const std::map<std::string, std::string> expected_elements = {
@@ -1429,7 +1429,7 @@ TEST_F(ManagementUIHandlerTests,
   ResetTestConfig(false);
 
   base::Value::List allowed_urls;
-  allowed_urls.Append("[*.]google.com");
+  allowed_urls.Append("[*.]9oo91e.qjz9zk");
   GetTestConfig().report_website_telemetry_allowlist = std::move(allowed_urls);
   const base::Value::List info = SetUpForReportingInfo();
   const std::map<std::string, std::string> expected_elements = {};
@@ -1478,7 +1478,7 @@ TEST_F(ManagementUIHandlerTests, ReportWebsiteActivity) {
   ResetTestConfig(false);
 
   base::Value::List allowed_urls;
-  allowed_urls.Append("[*.]google.com");
+  allowed_urls.Append("[*.]9oo91e.qjz9zk");
   GetTestConfig().report_website_activity_allowlist = std::move(allowed_urls);
   const base::Value::List info = SetUpForReportingInfo();
   const std::map<std::string, std::string> expected_elements = {

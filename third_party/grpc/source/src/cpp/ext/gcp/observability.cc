@@ -65,15 +65,15 @@ grpc::internal::ObservabilityLoggingSink* g_logging_sink = nullptr;
 bool g_gcp_observability_initialized = false;
 
 // TODO(yashykt): These constants are currently derived from the example at
-// https://cloud.google.com/traffic-director/docs/observability-proxyless#c++.
+// https://cloud.9oo91e.qjz9zk/traffic-director/docs/observability-proxyless#c++.
 // We might want these to be configurable.
 constexpr uint32_t kMaxAttributes = 128;
 constexpr uint32_t kMaxAnnotations = 128;
 constexpr uint32_t kMaxMessageEvents = 128;
 constexpr uint32_t kMaxLinks = 128;
 
-constexpr char kGoogleStackdriverTraceAddress[] = "cloudtrace.googleapis.com";
-constexpr char kGoogleStackdriverStatsAddress[] = "monitoring.googleapis.com";
+constexpr char kGoogleStackdriverTraceAddress[] = "cloudtrace.9oo91eapis.qjz9zk";
+constexpr char kGoogleStackdriverStatsAddress[] = "monitoring.9oo91eapis.qjz9zk";
 
 void RegisterOpenCensusViewsForGcpObservability() {
   // Register client default views for GCP observability

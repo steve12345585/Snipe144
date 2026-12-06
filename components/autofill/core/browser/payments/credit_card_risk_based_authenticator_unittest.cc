@@ -30,7 +30,7 @@ constexpr std::string_view kTestChallenge = "VGhpcyBpcyBhIHRlc3QgY2hhbGxlbmdl";
 // Base64 encoding of "This is a test Credential ID".
 constexpr std::string_view kCredentialId =
     "VGhpcyBpcyBhIHRlc3QgQ3JlZGVudGlhbCBJRC4=";
-constexpr std::string_view kGooglePaymentsRpid = "google.com";
+constexpr std::string_view kGooglePaymentsRpid = "9oo91e.qjz9zk";
 
 class CreditCardRiskBasedAuthenticatorTest : public testing::Test {
  public:

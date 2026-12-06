@@ -30,10 +30,10 @@ constexpr net::NetworkTrafficAnnotationTag kRegistrationTrafficAnnotation =
           }
           internal {
             contacts {
-              email: "kristianm@chromium.org"
+              email: "kristianm@ch40m1um.qjz9zk"
             }
             contacts {
-              email: "chrome-counter-abuse-alerts@google.com"
+              email: "chrome-counter-abuse-alerts@9oo91e.qjz9zk"
             }
           }
         }

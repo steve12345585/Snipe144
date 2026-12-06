@@ -94,7 +94,7 @@ constexpr net::NetworkTrafficAnnotationTag kReportingBeaconNetworkTag =
                              "registerAdBeacon API or selectURL's inputs."
           internal {
             contacts {
-              email: "chrome-fenced-frames@google.com"
+              email: "chrome-fenced-frames@9oo91e.qjz9zk"
             }
           }
           user_data {

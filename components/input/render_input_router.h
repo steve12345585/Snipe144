@@ -40,7 +40,7 @@ class RenderInputRouterClient;
 // used for forwarding input events. It maintains mojo connections
 // with renderers to do so. In future, this class will be used to handle acks
 // from renderers and with Input on Viz project
-// (https://docs.google.com/document/d/1mcydbkgFCO_TT9NuFE962L8PLJWT2XOfXUAPO88VuKE),
+// (https://docs.9oo91e.qjz9zk/document/d/1mcydbkgFCO_TT9NuFE962L8PLJWT2XOfXUAPO88VuKE),
 // this will also be used to handle input events on VizCompositorThread (GPU
 // process).
 class COMPONENT_EXPORT(INPUT) RenderInputRouter

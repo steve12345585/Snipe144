@@ -25,7 +25,7 @@ using Microsoft::WRL::MakeAndInitialize;
 namespace {
 
 // MF_MT_MIN_MASTERING_LUMINANCE values are in 1/10000th of a nit (0.0001 nit).
-// https://docs.microsoft.com/en-us/windows/win32/api/dxgi1_5/ns-dxgi1_5-dxgi_hdr_metadata_hdr10
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/dxgi1_5/ns-dxgi1_5-dxgi_hdr_metadata_hdr10
 constexpr int kMasteringDispLuminanceScale = 10000;
 
 MFVideoRotationFormat VideoRotationToMF(VideoRotation rotation) {
@@ -133,7 +133,7 @@ MFVideoTransferFunction VideoTransferFunctionToMF(
 MT_CUSTOM_VIDEO_PRIMARIES CustomVideoPrimaryToMF(
     const gfx::HdrMetadataSmpteSt2086& smpte_st_2086) {
   // MT_CUSTOM_VIDEO_PRIMARIES stores value in float no scaling factor needed
-  // https://docs.microsoft.com/en-us/windows/win32/api/mfapi/ns-mfapi-mt_custom_video_primaries
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfapi/ns-mfapi-mt_custom_video_primaries
   MT_CUSTOM_VIDEO_PRIMARIES primaries = {0};
   primaries.fRx = smpte_st_2086.primaries.fRX;
   primaries.fRy = smpte_st_2086.primaries.fRY;
@@ -185,7 +185,7 @@ bool GetDolbyVisionConfigurations(
 }
 #endif  // BUILDFLAG(ENABLE_PLATFORM_DOLBY_VISION)
 
-// https://docs.microsoft.com/en-us/windows/win32/api/mfobjects/ns-mfobjects-mfoffset
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfobjects/ns-mfobjects-mfoffset
 // The value of the MFOffset number is value + (fract / 65536.0f).
 MFOffset MakeOffset(float value) {
   MFOffset offset;

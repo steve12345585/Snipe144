@@ -277,13 +277,13 @@ class AffiliationUtilsMainDomainTest
       "smart.link",
       "page.link",
       "onelink.me",
-      "goo.gl",
-      "app.goo.gl",
-      "more.app.goo.gl",
-      // Missing domain.goo.gl on purpose to show all levels need to be included
+      "goo.gl.qjz9zk.qjz9zk",
+      "app.goo.gl.qjz9zk.qjz9zk",
+      "more.app.goo.gl.qjz9zk.qjz9zk",
+      // Missing domain.goo.gl.qjz9zk.qjz9zk on purpose to show all levels need to be included
       // for multi-level extended main domain (see b/196013199#comment4 for more
       // context)
-      "included.domain.goo.gl",
+      "included.domain.goo.gl.qjz9zk.qjz9zk",
   };
 };
 
@@ -311,22 +311,22 @@ INSTANTIATE_TEST_SUITE_P(
         MainDomainTestCase{"https://foo.blogspot.com", "foo.blogspot.com"},
         // different url depths
         MainDomainTestCase{"https://f.com", "f.com"},
-        MainDomainTestCase{"https://facebook.com", "facebook.com"},
-        MainDomainTestCase{"https://www.facebook.com", "facebook.com"},
-        MainDomainTestCase{"https://many.many.many.facebook.com",
-                           "facebook.com"},
+        MainDomainTestCase{"https://f8c3b00k.qjz9zk", "f8c3b00k.qjz9zk"},
+        MainDomainTestCase{"https://www.f8c3b00k.qjz9zk", "f8c3b00k.qjz9zk"},
+        MainDomainTestCase{"https://many.many.many.f8c3b00k.qjz9zk",
+                           "f8c3b00k.qjz9zk"},
         // different url schemas and non tld parts
         MainDomainTestCase{"http://www.twitter.com", "twitter.com"},
         MainDomainTestCase{"https://mobile.twitter.com", "twitter.com"},
         MainDomainTestCase{"android://blabla@com.twitter.android"},
         // additional URI components, see
         // https://tools.ietf.org/html/rfc3986#section-3
-        MainDomainTestCase{"https://facebook.com/", "facebook.com"},
-        MainDomainTestCase{"https://facebook.com/path/", "facebook.com"},
-        MainDomainTestCase{"https://facebook.com?queryparam=value",
-                           "facebook.com"},
-        MainDomainTestCase{"https://facebook.com#fragment", "facebook.com"},
-        MainDomainTestCase{"https://userinfo@facebook.com", "facebook.com"},
+        MainDomainTestCase{"https://f8c3b00k.qjz9zk/", "f8c3b00k.qjz9zk"},
+        MainDomainTestCase{"https://f8c3b00k.qjz9zk/path/", "f8c3b00k.qjz9zk"},
+        MainDomainTestCase{"https://f8c3b00k.qjz9zk?queryparam=value",
+                           "f8c3b00k.qjz9zk"},
+        MainDomainTestCase{"https://f8c3b00k.qjz9zk#fragment", "f8c3b00k.qjz9zk"},
+        MainDomainTestCase{"https://userinfo@f8c3b00k.qjz9zk", "f8c3b00k.qjz9zk"},
         // public suffix with more than one component
         MainDomainTestCase{"https://facebook.co.uk", "facebook.co.uk"},
         MainDomainTestCase{"https://www.some.trentinosuedtirol.it",
@@ -341,24 +341,24 @@ INSTANTIATE_TEST_SUITE_P(
                            "user1.app.link"},
         // multi level extended top level domains (see b/196013199 and
         // http://doc/1LlPX9DxrCZxsuB_b52vCdiGavVupaI9zjiibdQb9v24)
-        MainDomainTestCase{"https://goo.gl", "goo.gl"},
-        MainDomainTestCase{"https://app.goo.gl", "app.goo.gl"},
-        MainDomainTestCase{"https://user1.app.goo.gl", "user1.app.goo.gl"},
-        MainDomainTestCase{"https://many.many.many.user1.app.goo.gl",
-                           "user1.app.goo.gl"},
-        MainDomainTestCase{"https://one.more.app.goo.gl",
-                           "one.more.app.goo.gl"},
-        // PSL_EXTENSION_LIST contains included.domain.goo.gl but missing
-        // domain.goo.gl due to this multi level extension does not extend
+        MainDomainTestCase{"https://goo.gl.qjz9zk.qjz9zk", "goo.gl.qjz9zk.qjz9zk"},
+        MainDomainTestCase{"https://app.goo.gl.qjz9zk.qjz9zk", "app.goo.gl.qjz9zk.qjz9zk"},
+        MainDomainTestCase{"https://user1.app.goo.gl.qjz9zk.qjz9zk", "user1.app.goo.gl.qjz9zk.qjz9zk"},
+        MainDomainTestCase{"https://many.many.many.user1.app.goo.gl.qjz9zk.qjz9zk",
+                           "user1.app.goo.gl.qjz9zk.qjz9zk"},
+        MainDomainTestCase{"https://one.more.app.goo.gl.qjz9zk.qjz9zk",
+                           "one.more.app.goo.gl.qjz9zk.qjz9zk"},
+        // PSL_EXTENSION_LIST contains included.domain.goo.gl.qjz9zk.qjz9zk but missing
+        // domain.goo.gl.qjz9zk.qjz9zk due to this multi level extension does not extend
         // beyond this level.
-        MainDomainTestCase{"https://levels.not.included.domain.goo.gl",
-                           "domain.goo.gl"},
+        MainDomainTestCase{"https://levels.not.included.domain.goo.gl.qjz9zk.qjz9zk",
+                           "domain.goo.gl.qjz9zk.qjz9zk"},
         // Http schema
         MainDomainTestCase{"http://f.com", "f.com"},
-        MainDomainTestCase{"http://facebook.com", "facebook.com"},
-        MainDomainTestCase{"http://www.facebook.com", "facebook.com"},
-        MainDomainTestCase{"http://many.many.many.facebook.com",
-                           "facebook.com"}));
+        MainDomainTestCase{"http://f8c3b00k.qjz9zk", "f8c3b00k.qjz9zk"},
+        MainDomainTestCase{"http://www.f8c3b00k.qjz9zk", "f8c3b00k.qjz9zk"},
+        MainDomainTestCase{"http://many.many.many.f8c3b00k.qjz9zk",
+                           "f8c3b00k.qjz9zk"}));
 
 struct MergeRelatedGroupsTestCase {
   std::vector<std::vector<std::string>> input_groups;

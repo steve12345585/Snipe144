@@ -26,9 +26,9 @@ using ::testing::Return;
 namespace ash::boca {
 constexpr char kTestUrl1[] = "https://www.test1.com";
 constexpr char kTestUrl2[] = "https://www.test2.com";
-constexpr char kTestEmail1[] = "test1@gmail.com";
-constexpr char kTestEmail2[] = "test2@gmail.com";
-constexpr char kTestEmail3[] = "test3@gmail.com";
+constexpr char kTestEmail1[] = "test1@9ma1l.qjz9zk";
+constexpr char kTestEmail2[] = "test2@9ma1l.qjz9zk";
+constexpr char kTestEmail3[] = "test3@9ma1l.qjz9zk";
 
 class MockBocaAppClient : public BocaAppClient {
  public:

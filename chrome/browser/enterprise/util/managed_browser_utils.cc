@@ -186,7 +186,7 @@ net::NetworkTrafficAnnotationTag GetTrafficAnnotationForPolicy(
           destination: OTHER
           internal {
             contacts {
-              email: "cec-growth@google.com"
+              email: "cec-growth@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -223,7 +223,7 @@ net::NetworkTrafficAnnotationTag GetTrafficAnnotationForPolicy(
           destination: OTHER
           internal {
             contacts {
-              email: "cec-growth@google.com"
+              email: "cec-growth@9oo91e.qjz9zk"
             }
           }
           user_data {

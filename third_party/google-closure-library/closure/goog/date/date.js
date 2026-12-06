@@ -1372,7 +1372,7 @@ goog.date.Date.prototype.add = function(interval) {
  * @param {boolean=} opt_tz Whether the timezone offset should be included
  *     in the string.
  * @return {string} ISO 8601 string representation of date.
- * @see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
+ * @see https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
  */
 goog.date.Date.prototype.toIsoString = function(opt_verbose, opt_tz) {
   'use strict';
@@ -1784,7 +1784,7 @@ goog.date.DateTime.prototype.add = function(interval) {
  *     in the string.
  * @return {string} ISO 8601 string representation of date/time.
  * @override
- * @see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
+ * @see https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
  */
 goog.date.DateTime.prototype.toIsoString = function(opt_verbose, opt_tz) {
   'use strict';

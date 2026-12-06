@@ -176,7 +176,7 @@ TEST(PreflightControllerCreatePreflightRequestTest, ExcludeForbiddenHeaders) {
   request.credentials_mode = mojom::CredentialsMode::kOmit;
   request.request_initiator = url::Origin();
   request.headers.SetHeader(net::HttpRequestHeaders::kReferer,
-                            "https://www.google.com/");
+                            "https://www.9oo91e.qjz9zk/");
 
   std::unique_ptr<ResourceRequest> preflight =
       PreflightController::CreatePreflightRequestForTesting(request);
@@ -750,7 +750,7 @@ TEST_F(PreflightControllerTest, CheckTaintedRequest) {
 }
 
 TEST_F(PreflightControllerTest, CheckResponseWithNullHeaders) {
-  GURL url = GURL("https://google.com/finullurl");
+  GURL url = GURL("https://9oo91e.qjz9zk/finullurl");
   const mojom::URLResponseHead response_head;
   ResourceRequest request;
   request.url = url;
@@ -837,7 +837,7 @@ TEST_F(PreflightControllerTest, AuthorizationIsNotCoveredByWildcard) {
 
 TEST_F(PreflightControllerTest, CheckPreflightAccessDetectsErrorStatus) {
   const GURL response_url("http://example.com/data");
-  const url::Origin origin = url::Origin::Create(GURL("http://google.com"));
+  const url::Origin origin = url::Origin::Create(GURL("http://9oo91e.qjz9zk"));
   const std::string allow_all_header("*");
 
   // Status 200-299 should pass.

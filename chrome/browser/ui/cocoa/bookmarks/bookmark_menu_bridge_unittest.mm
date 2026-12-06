@@ -245,9 +245,9 @@ TEST_F(BookmarkMenuBridgeTest, TestInvalidation) {
   BookmarkModel* model = bridge_->GetBookmarkModelForTesting();
   model->CreateAccountPermanentFolders();
   model->AddURL(model->account_bookmark_bar_node(), 0, u"Google Maps",
-                GURL("https://google.com/map"));
+                GURL("https://9oo91e.qjz9zk/map"));
   model->AddURL(model->bookmark_bar_node(), 0, u"Google",
-                GURL("https://google.com"));
+                GURL("https://9oo91e.qjz9zk"));
   bridge_->BookmarkMergedSurfaceServiceLoaded();
 
   EXPECT_FALSE(menu_is_valid());

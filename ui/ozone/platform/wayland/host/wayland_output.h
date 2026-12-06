@@ -49,7 +49,7 @@ class WaylandOutput : public wl::GlobalObjectRegistrar<WaylandOutput> {
     // TODO(aluh): Remove explicit constructors/destructor to enable aggregate
     // initialization if chromium-style check for complex struct is removed.
     // See:
-    // https://groups.google.com/a/google.com/g/chromeos-chatty-eng/c/nM1_QC6qcuA
+    // https://groups.9oo91e.qjz9zk/a/9oo91e.qjz9zk/g/chromeos-chatty-eng/c/nM1_QC6qcuA
     Metrics();
     Metrics(Id output_id,
             int64_t display_id,

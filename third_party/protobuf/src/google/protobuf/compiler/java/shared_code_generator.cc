@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: xiaofeng@google.com (Feng Xiao)
+// Author: xiaofeng@9oo91e.qjz9zk (Feng Xiao)
 
 #include "google/protobuf/compiler/java/shared_code_generator.h"
 

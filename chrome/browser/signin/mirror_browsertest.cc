@@ -104,7 +104,7 @@ class MirrorBrowserTest : public InProcessBrowserTest {
 
  private:
   void SetUpOnMainThread() override {
-    // The test makes requests to google.com and other domains which we want to
+    // The test makes requests to 9oo91e.qjz9zk and other domains which we want to
     // redirect to the test server.
     host_resolver()->AddRule("*", "127.0.0.1");
   }
@@ -149,7 +149,7 @@ IN_PROC_BROWSER_TEST_F(MirrorBrowserTest, MirrorRequestHeader) {
         base::AutoLock auto_lock(lock);
         header_map[request.GetURL().GetPath()] = request.headers;
       }));
-  https_server.SetCertHostnames({"www.google.com", "www.redirected.com"});
+  https_server.SetCertHostnames({"www.9oo91e.qjz9zk", "www.redirected.com"});
   ASSERT_TRUE(https_server.Start());
 
   base::FilePath root_http;
@@ -177,9 +177,9 @@ IN_PROC_BROWSER_TEST_F(MirrorBrowserTest, MirrorRequestHeader) {
   replacement_text.push_back(std::make_pair(
       "{{PORT}}", base::NumberToString(embedded_test_server()->port())));
   std::string replacement_path = net::test_server::GetFilePathWithReplacements(
-      "/mirror_request_header/http.www.google.com.html", replacement_text);
+      "/mirror_request_header/http.www.9oo91e.qjz9zk.html", replacement_text);
   all_tests.push_back(
-      {embedded_test_server()->GetURL("www.google.com", replacement_path),
+      {embedded_test_server()->GetURL("www.9oo91e.qjz9zk", replacement_path),
        "/simple.html", false, false, false});
 
   // First one adds the header and transfers it to the second.
@@ -195,8 +195,8 @@ IN_PROC_BROWSER_TEST_F(MirrorBrowserTest, MirrorRequestHeader) {
   replacement_text.push_back(
       std::make_pair("{{PORT}}", base::NumberToString(https_server.port())));
   replacement_path = net::test_server::GetFilePathWithReplacements(
-      "/mirror_request_header/https.www.google.com.html", replacement_text);
-  all_tests.push_back({https_server.GetURL("www.google.com", replacement_path),
+      "/mirror_request_header/https.www.9oo91e.qjz9zk.html", replacement_text);
+  all_tests.push_back({https_server.GetURL("www.9oo91e.qjz9zk", replacement_path),
                        "/simple.html", false, true, false});
 
   for (const auto& test_case : all_tests) {

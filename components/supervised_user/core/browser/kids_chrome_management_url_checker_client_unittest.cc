@@ -41,7 +41,7 @@ using kidsmanagement::ClassifyUrlResponse;
 using testing::_;
 
 static constexpr std::string_view kKidsApiEndpoint{
-    "https://kidsmanagement-pa.googleapis.com/kidsmanagement/v1/people/"
+    "https://kidsmanagement-pa.9oo91eapis.qjz9zk/kidsmanagement/v1/people/"
     "me:classifyUrl?alt=proto"};
 
 // By default, bootstraps client in "FamilyLink" mode, which implies at least
@@ -59,7 +59,7 @@ class KidsChromeManagementURLCheckerClientTest : public ::testing::Test {
 
   void MakePrimaryAccountAvailable() {
     identity_test_env_.MakePrimaryAccountAvailable(
-        "homer@gmail.com", signin::ConsentLevel::kSignin);
+        "homer@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     identity_test_env_.SetAutomaticIssueOfAccessTokens(/*grant=*/true);
   }
 

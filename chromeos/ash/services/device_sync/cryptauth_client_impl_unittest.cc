@@ -45,13 +45,13 @@ namespace device_sync {
 
 namespace {
 
-const char kTestGoogleApisUrl[] = "https://www.testgoogleapis.com";
+const char kTestGoogleApisUrl[] = "https://www.test9oo91eapis.qjz9zk";
 const char kTestCryptAuthV2EnrollmentUrl[] =
-    "https://cryptauthenrollment.testgoogleapis.com";
+    "https://cryptauthenrollment.test9oo91eapis.qjz9zk";
 const char kTestCryptAuthV2DeviceSyncUrl[] =
-    "https://cryptauthdevicesync.testgoogleapis.com";
+    "https://cryptauthdevicesync.test9oo91eapis.qjz9zk";
 const char kAccessToken[] = "access_token";
-const char kEmail[] = "test@gmail.com";
+const char kEmail[] = "test@9ma1l.qjz9zk";
 const char kPublicKey1[] = "public_key1";
 const char kPublicKey2[] = "public_key2";
 const char kBluetoothAddress1[] = "AA:AA:AA:AA:AA:AA";
@@ -236,7 +236,7 @@ class DeviceSyncCryptAuthClientTest : public testing::Test {
 
 TEST_F(DeviceSyncCryptAuthClientTest, GetMyDevicesSuccess) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "getmydevices");
 
   base::test::TestFuture<const cryptauth::GetMyDevicesResponse&> future;
@@ -279,7 +279,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, GetMyDevicesSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, GetMyDevicesFailure) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "getmydevices");
 
   base::test::TestFuture<NetworkRequestError> future;
@@ -297,7 +297,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, GetMyDevicesFailure) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, FindEligibleUnlockDevicesSuccess) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "findeligibleunlockdevices");
 
   base::test::TestFuture<const cryptauth::FindEligibleUnlockDevicesResponse&>
@@ -344,7 +344,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, FindEligibleUnlockDevicesSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, FindEligibleUnlockDevicesFailure) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "findeligibleunlockdevices");
 
   base::test::TestFuture<NetworkRequestError> future;
@@ -365,7 +365,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, FindEligibleUnlockDevicesFailure) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, FindEligibleForPromotionSuccess) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "findeligibleforpromotion");
 
   base::test::TestFuture<const cryptauth::FindEligibleForPromotionResponse&>
@@ -386,7 +386,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, FindEligibleForPromotionSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, SendDeviceSyncTickleSuccess) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "senddevicesynctickle");
 
   base::test::TestFuture<const cryptauth::SendDeviceSyncTickleResponse&> future;
@@ -407,7 +407,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, SendDeviceSyncTickleSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, ToggleEasyUnlockSuccess) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "toggleeasyunlock");
 
   base::test::TestFuture<const cryptauth::ToggleEasyUnlockResponse&> future;
@@ -433,7 +433,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, ToggleEasyUnlockSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, SetupEnrollmentSuccess) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/enrollment/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/enrollment/"
       "setup");
 
   std::string kApplicationId = "mkaes";
@@ -481,7 +481,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, SetupEnrollmentSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, FinishEnrollmentSuccess) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/enrollment/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/enrollment/"
       "finish");
 
   static const char kEnrollmentSessionId[] = "enrollment_session_id";
@@ -515,7 +515,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, FinishEnrollmentSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, SyncKeysSuccess) {
   ExpectPostRequest(
-      "https://cryptauthenrollment.testgoogleapis.com/v1:syncKeys");
+      "https://cryptauthenrollment.test9oo91eapis.qjz9zk/v1:syncKeys");
 
   static const char kApplicationName[] = "application_name";
   static const char kRandomSessionId[] = "random_session_id";
@@ -545,7 +545,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, SyncKeysSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, EnrollKeysSuccess) {
   ExpectPostRequest(
-      "https://cryptauthenrollment.testgoogleapis.com/v1:enrollKeys");
+      "https://cryptauthenrollment.test9oo91eapis.qjz9zk/v1:enrollKeys");
 
   static const char kRandomSessionId[] = "random_session_id";
   static const char kCertificateName[] = "certificate_name";
@@ -581,7 +581,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, EnrollKeysSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, SyncMetadataSuccess) {
   ExpectPostRequest(
-      "https://cryptauthdevicesync.testgoogleapis.com/"
+      "https://cryptauthdevicesync.test9oo91eapis.qjz9zk/"
       "v1:syncMetadata");
 
   static const char kMyDeviceEncryptedMetadata[] = "my_encrypted_metadata";
@@ -645,7 +645,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, SyncMetadataSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, ShareGroupPrivateKeySuccess) {
   ExpectPostRequest(
-      "https://cryptauthdevicesync.testgoogleapis.com/"
+      "https://cryptauthdevicesync.test9oo91eapis.qjz9zk/"
       "v1:shareGroupPrivateKey");
 
   cryptauthv2::EncryptedGroupPrivateKey encrypted_group_private_key;
@@ -688,7 +688,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, ShareGroupPrivateKeySuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, BatchNotifyGroupDevicesSuccess) {
   ExpectGetRequest(
-      "https://cryptauthdevicesync.testgoogleapis.com/"
+      "https://cryptauthdevicesync.test9oo91eapis.qjz9zk/"
       "v1:batchNotifyGroupDevices");
 
   cryptauthv2::BatchNotifyGroupDevicesRequest request;
@@ -739,7 +739,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, BatchNotifyGroupDevicesSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, BatchGetFeatureStatusesSuccess) {
   ExpectGetRequest(
-      "https://cryptauthdevicesync.testgoogleapis.com/"
+      "https://cryptauthdevicesync.test9oo91eapis.qjz9zk/"
       "v1:batchGetFeatureStatuses");
 
   cryptauthv2::BatchGetFeatureStatusesRequest request;
@@ -820,7 +820,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, BatchGetFeatureStatusesSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, BatchSetFeatureStatusesSuccess) {
   ExpectPostRequest(
-      "https://cryptauthdevicesync.testgoogleapis.com/"
+      "https://cryptauthdevicesync.test9oo91eapis.qjz9zk/"
       "v1:batchSetFeatureStatuses");
 
   cryptauthv2::BatchSetFeatureStatusesRequest request;
@@ -896,7 +896,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, BatchSetFeatureStatusesSuccess) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, GetDevicesActivityStatusSuccess) {
   ExpectGetRequest(
-      "https://cryptauthdevicesync.testgoogleapis.com/"
+      "https://cryptauthdevicesync.test9oo91eapis.qjz9zk/"
       "v1:getDevicesActivityStatus");
 
   cryptauthv2::GetDevicesActivityStatusRequest request;
@@ -979,7 +979,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, FetchAccessTokenFailure) {
 
 TEST_F(DeviceSyncCryptAuthClientTest, ParseResponseProtoFailure) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "getmydevices");
 
   base::test::TestFuture<NetworkRequestError> future;
@@ -999,7 +999,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, ParseResponseProtoFailure) {
 TEST_F(DeviceSyncCryptAuthClientTest,
        MakeSecondRequestBeforeFirstRequestSucceeds) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "getmydevices");
 
   // Make first request.
@@ -1039,7 +1039,7 @@ TEST_F(DeviceSyncCryptAuthClientTest,
   // Make first request successfully.
   {
     ExpectPostRequest(
-        "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+        "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
         "getmydevices");
     base::test::TestFuture<const cryptauth::GetMyDevicesResponse&> future;
     client_->GetMyDevices(cryptauth::GetMyDevicesRequest(),
@@ -1072,7 +1072,7 @@ TEST_F(DeviceSyncCryptAuthClientTest,
 
 TEST_F(DeviceSyncCryptAuthClientTest, DeviceClassifierIsSet) {
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "getmydevices");
 
   base::test::TestFuture<const cryptauth::GetMyDevicesResponse&> future;
@@ -1102,7 +1102,7 @@ TEST_F(DeviceSyncCryptAuthClientTest, GetAccessTokenUsed) {
   EXPECT_TRUE(client_->GetAccessTokenUsed().empty());
 
   ExpectPostRequest(
-      "https://www.testgoogleapis.com/cryptauth/v1/deviceSync/"
+      "https://www.test9oo91eapis.qjz9zk/cryptauth/v1/deviceSync/"
       "getmydevices");
 
   base::test::TestFuture<const cryptauth::GetMyDevicesResponse&> future;

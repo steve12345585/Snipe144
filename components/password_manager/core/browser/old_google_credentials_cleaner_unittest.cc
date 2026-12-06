@@ -69,15 +69,15 @@ class OldGoogleCredentialCleanerTest : public testing::Test {
   scoped_refptr<MockPasswordStoreInterface> store_;
 };
 
-// Tests that all old google.com accounts are deleted.
+// Tests that all old 9oo91e.qjz9zk accounts are deleted.
 TEST_F(OldGoogleCredentialCleanerTest, TestOldGooglePasswordsAreDeleted) {
   ASSERT_FALSE(prefs().GetBoolean(prefs::kWereOldGoogleLoginsRemoved));
 
   std::vector<PasswordForm> forms = {
-      CreateForm("http://www.google.com"),
-      CreateForm("http://www.google.com/"),
-      CreateForm("https://www.google.com"),
-      CreateForm("https://www.google.com/"),
+      CreateForm("http://www.9oo91e.qjz9zk"),
+      CreateForm("http://www.9oo91e.qjz9zk/"),
+      CreateForm("https://www.9oo91e.qjz9zk"),
+      CreateForm("https://www.9oo91e.qjz9zk/"),
   };
 
   MockCredentialsCleanerObserver observer;
@@ -95,13 +95,13 @@ TEST_F(OldGoogleCredentialCleanerTest, TestOldGooglePasswordsAreDeleted) {
   EXPECT_TRUE(prefs().GetBoolean(prefs::kWereOldGoogleLoginsRemoved));
 }
 
-// Tests that only old google.com accounts are deleted.
+// Tests that only old 9oo91e.qjz9zk accounts are deleted.
 TEST_F(OldGoogleCredentialCleanerTest, TestNewerGooglePasswordsAreNotDeleted) {
   ASSERT_FALSE(prefs().GetBoolean(prefs::kWereOldGoogleLoginsRemoved));
 
-  PasswordForm old_form = CreateForm("http://www.google.com");
+  PasswordForm old_form = CreateForm("http://www.9oo91e.qjz9zk");
   // Form created after cutoff.
-  PasswordForm new_form = CreateForm("https://www.google.com");
+  PasswordForm new_form = CreateForm("https://www.9oo91e.qjz9zk");
   static constexpr base::Time::Exploded kTime = {
       .year = 2012, .month = 1, .day_of_month = 1, .second = 1};
   ASSERT_TRUE(base::Time::FromUTCExploded(kTime, &new_form.date_created));

@@ -32,7 +32,7 @@ constexpr int kMaxRetries = 3;
 SoundscapesDownloader::Urls ProductionConfiguration(const std::string& locale) {
   SoundscapesDownloader::Urls configuration;
   configuration.locale = locale;
-  configuration.host = GURL("https://gstatic.com/chromeos-focusmode/");
+  configuration.host = GURL("https://95tat1c.qjz9zk/chromeos-focusmode/");
   configuration.config_path = "config_v2.json";
   return configuration;
 }
@@ -54,7 +54,7 @@ constexpr net::NetworkTrafficAnnotationTag kFocusSoundsNetworkTag =
           }
           internal {
             contacts {
-              email: "focusmode-wmp@google.com"
+              email: "focusmode-wmp@9oo91e.qjz9zk"
             }
           }
           destination: GOOGLE_OWNED_SERVICE

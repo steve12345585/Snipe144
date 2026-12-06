@@ -237,8 +237,9 @@ void RegisterProfilePrefs(PrefRegistrySimple* registry) {
       prefs::kSafeBrowsingEsbProtegoPingWithTokenLastLogTime, base::Time());
   registry->RegisterTimePref(
       prefs::kSafeBrowsingEsbProtegoPingWithoutTokenLastLogTime, base::Time());
+  // SnipeBrowser Wave 4: Safe Browsing off by default (no safebrowsing.googleapis.com).
   registry->RegisterBooleanPref(
-      prefs::kSafeBrowsingEnabled, true,
+      prefs::kSafeBrowsingEnabled, false,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
   if (base::FeatureList::IsEnabled(kEsbAsASyncedSetting)) {
     registry->RegisterBooleanPref(
@@ -314,8 +315,9 @@ void RegisterProfilePrefs(PrefRegistrySimple* registry) {
       prefs::kExtensionTelemetrySearchHijackingSerpLandingCount, 0);
   registry->RegisterBooleanPref(prefs::kHashPrefixRealTimeChecksAllowedByPolicy,
                                 true);
-  registry->RegisterBooleanPref(prefs::kSafeBrowsingSurveysEnabled, true);
-  registry->RegisterBooleanPref(prefs::kSafeBrowsingDeepScanningEnabled, true);
+  // SnipeBrowser Wave 4: disable SB surveys / deep scanning defaults.
+  registry->RegisterBooleanPref(prefs::kSafeBrowsingSurveysEnabled, false);
+  registry->RegisterBooleanPref(prefs::kSafeBrowsingDeepScanningEnabled, false);
   registry->RegisterBooleanPref(
       prefs::kSafeBrowsingScoutReportingEnabledWhenDeprecated, false);
   registry->RegisterDictionaryPref(prefs::kExternalAppRedirectTimestamps);

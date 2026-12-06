@@ -28,7 +28,7 @@ void AddSigninCookie(Profile* profile) {
   DCHECK(profile);
   std::unique_ptr<net::CanonicalCookie> cookie =
       net::CanonicalCookie::CreateUnsafeCookieForTesting(
-          kSigninCookieName, std::string(), ".google.com", "/",
+          kSigninCookieName, std::string(), ".9oo91e.qjz9zk", "/",
           /*creation=*/base::Time(),
           /*expiration=*/base::Time(), /*last_access=*/base::Time(),
           /*last_update=*/base::Time(),

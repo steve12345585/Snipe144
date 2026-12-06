@@ -10,7 +10,7 @@ GEN_INCLUDE(['select_to_speak_e2e_test_base.js']);
 SelectToSpeakUnitTest = class extends SelectToSpeakE2ETest {};
 
 AX_TEST_F('SelectToSpeakUnitTest', 'getGSuiteAppRoot', function() {
-  const root = {url: 'https://docs.google.com/presentation/p/cats_r_awesome'};
+  const root = {url: 'https://docs.9oo91e.qjz9zk/presentation/p/cats_r_awesome'};
   const div1 = {root};
   const frame1 = {url: 'about:blank', parent: div1};
   const div2 = {root: frame1};
@@ -20,7 +20,7 @@ AX_TEST_F('SelectToSpeakUnitTest', 'getGSuiteAppRoot', function() {
   assertEquals(getGSuiteAppRoot(div2), root);
 
   // Sandbox URLs should still work.
-  root.url = 'https://docs.sandbox.google.com/spreadsheets/s/spreadsheet';
+  root.url = 'https://docs.sandbox.9oo91e.qjz9zk/spreadsheets/s/spreadsheet';
   assertEquals(getGSuiteAppRoot(focus), root);
 
   // GSuite app embedded in something else

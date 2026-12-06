@@ -703,10 +703,10 @@ class GlicApiUiRedirectTest : public test::InteractiveGlicTest,
  public:
   void SetUp() override {
     admin_hostname_ =
-        GetParam() ? "admin.google.com" : "access.workspace.google.com";
+        GetParam() ? "admin.9oo91e.qjz9zk" : "access.workspace.9oo91e.qjz9zk";
 
     embedded_https_test_server().SetCertHostnames(
-        {admin_hostname_, "gemini.google.com", "127.0.0.1"});
+        {admin_hostname_, "gemini.9oo91e.qjz9zk", "127.0.0.1"});
     embedded_https_test_server().AddDefaultHandlers();
     ASSERT_TRUE(embedded_https_test_server().InitializeAndListen());
 
@@ -718,7 +718,7 @@ class GlicApiUiRedirectTest : public test::InteractiveGlicTest,
     SetGlicPagePath("/server-redirect-302");
     add_mock_glic_query_param(admin_url.spec());
 
-    replacements.SetHostStr("gemini.google.com");
+    replacements.SetHostStr("gemini.9oo91e.qjz9zk");
     destination_url_ =
         embedded_https_test_server().GetURL("/echo").ReplaceComponents(
             replacements);
@@ -741,7 +741,7 @@ class GlicApiUiRedirectTest : public test::InteractiveGlicTest,
 
   void SetUpOnMainThread() override {
     host_resolver()->AddRule(admin_hostname_, "127.0.0.1");
-    host_resolver()->AddRule("gemini.google.com", "127.0.0.1");
+    host_resolver()->AddRule("gemini.9oo91e.qjz9zk", "127.0.0.1");
 
     test::InteractiveGlicTest::SetUpOnMainThread();
   }

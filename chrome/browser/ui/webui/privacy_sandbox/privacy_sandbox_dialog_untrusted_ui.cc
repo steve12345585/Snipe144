@@ -56,7 +56,7 @@ PrivacySandboxDialogUntrustedUI::PrivacySandboxDialogUntrustedUI(
 
   std::string privacy_policy_domain = should_use_china_domain
                                           ? "https://policies.google.cn;"
-                                          : "https://policies.google.com;";
+                                          : "https://policies.9oo91e.qjz9zk;";
 
   // Allows google pages to be embedded within the untrusted source.
   untrusted_source->OverrideContentSecurityPolicy(

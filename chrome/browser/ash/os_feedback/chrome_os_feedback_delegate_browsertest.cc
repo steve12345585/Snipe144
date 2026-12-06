@@ -79,8 +79,8 @@ constexpr char kExtraDiagnosticsKey[] = "EXTRA_DIAGNOSTICS";
 constexpr char kFakeExtraDiagnosticsValue[] =
     "Failed to connect to wifi network.";
 constexpr char kFakeCategoryTag[] = "FakeCategoryTag";
-constexpr char kPageUrl[] = "https://www.google.com/?q=123";
-constexpr char kSignedInUserEmail[] = "test_user_email@gmail.com";
+constexpr char kPageUrl[] = "https://www.9oo91e.qjz9zk/?q=123";
+constexpr char kSignedInUserEmail[] = "test_user_email@9ma1l.qjz9zk";
 constexpr char kFeedbackUserConsentKey[] = "feedbackUserCtlConsent";
 constexpr char kFeedbackUserConsentGrantedValue[] = "true";
 constexpr char kFeedbackUserConsentDeniedValue[] = "false";

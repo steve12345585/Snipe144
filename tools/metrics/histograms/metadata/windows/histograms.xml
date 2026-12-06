@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Windows histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -40,8 +40,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.AcLayersLoaded" enum="BooleanLoaded"
     expires_after="2026-05-04">
-  <owner>ajgo@chromium.org</owner>
-  <owner>wfh@chromium.org</owner>
+  <owner>ajgo@ch40m1um.qjz9zk</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <summary>
     Records if AcLayers.dll is loaded in the browser process, indicating that
     Chrome has been shimmed by Window's AppCompat mechanism. Reported once per
@@ -51,8 +51,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.AutoDeElevateResult" enum="Hresult"
     expires_after="2026-05-07">
-  <owner>wfh@chromium.org</owner>
-  <owner>ssmole@microsoft.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>ssmole@m1cr050ft.qjz9zk</owner>
   <summary>
     Records the HRESULT from the attempt to automatically de-elevate the browser
     process, which only happens on startup, if it's launched with an elevated
@@ -62,8 +62,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.CetAvailable" enum="BooleanAvailable"
     expires_after="2026-09-09">
-  <owner>ajgo@chromium.org</owner>
-  <owner>wfh@chromium.org</owner>
+  <owner>ajgo@ch40m1um.qjz9zk</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <summary>
     Records if CET (Control-flow Enforcement Technology / Hardware Enforced
     Shadow Stack) is available, based on IsUserCetAvailableInEnvironment().
@@ -73,8 +73,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.CetEnabled" enum="BooleanEnabled"
     expires_after="2026-09-09">
-  <owner>ajgo@chromium.org</owner>
-  <owner>wfh@chromium.org</owner>
+  <owner>ajgo@ch40m1um.qjz9zk</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <summary>
     Records if CET (Control-flow Enforcement Technology / Hardware Enforced
     Shadow Stack) is enabled or if it has been disabled by IFEO. Reported only
@@ -85,8 +85,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.DisplayIdFromDeviceId" enum="DisplayIdResult"
     expires_after="2025-05-31">
-  <owner>msw@google.com</owner>
-  <owner>btriebw@google.com</owner>
+  <owner>msw@9oo91e.qjz9zk</owner>
+  <owner>btriebw@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of deriving a display ID from DISPLAY_DEVICE::DeviceId.
     Recorded once for each monitor detected by the OS during startup of chrome
@@ -96,8 +96,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.DisplayIdFromDeviceKey" enum="DisplayIdResult"
     expires_after="2025-05-31">
-  <owner>msw@google.com</owner>
-  <owner>btriebw@google.com</owner>
+  <owner>msw@9oo91e.qjz9zk</owner>
+  <owner>btriebw@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of deriving a display ID from DISPLAY_DEVICE::DeviceKey.
     Recorded once for each monitor detected by the OS during startup of chrome
@@ -107,8 +107,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.Enclave.{Type}.Available" enum="BooleanAvailable"
     expires_after="2026-04-26">
-  <owner>ajgo@chromium.org</owner>
-  <owner>wfh@chromium.org</owner>
+  <owner>ajgo@ch40m1um.qjz9zk</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <summary>
     Whether or not support for {Type} is/are available for use on the system, by
     calling IsEnclaveTypeSupported. Reported once per browser session, on
@@ -131,8 +131,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.FeatureNotificationsSettingChange"
     enum="BooleanEnabled" expires_after="2026-07-14">
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>jessemckenna@google.com</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
   <summary>
     Reported when the user toggles the feature notifications setting in Chrome's
     System settings. Its value represents what the setting was changed to.
@@ -141,8 +141,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.HasHighResolutionTimeTicks" enum="Boolean"
     expires_after="2026-05-24">
-  <owner>brucedawson@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>brucedawson@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <summary>
     The value of TimeTicks::IsHighResolution(). Reported once per browser
     session, on startup.
@@ -151,8 +151,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.HasThreadTicks" enum="Boolean"
     expires_after="2025-02-23">
-  <owner>olivierli@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <summary>
     The value of ThreadTicks::IsSupported(). Reported once per browser session,
     on startup.
@@ -161,8 +161,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.HighResolutionTimerUsage" units="%"
     expires_after="2026-02-22">
-  <owner>olivierli@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Percentage of elapsed time the high resolution timer is activated. The usage
     is reported by each of Chrome processes individually (without aggregation)
@@ -172,9 +172,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.HypervPresent" enum="BooleanEnabled"
     expires_after="2025-06-01">
-  <owner>rkc@chromium.org</owner>
-  <owner>vnagarnaik@google.com</owner>
-  <owner>rockot@chromium.org</owner>
+  <owner>rkc@ch40m1um.qjz9zk</owner>
+  <owner>vnagarnaik@9oo91e.qjz9zk</owner>
+  <owner>rockot@ch40m1um.qjz9zk</owner>
   <summary>
     Whether Hyper-V is enabled on this machine. Logged shortly after startup.
     This metric will only be logged on Windows 10+.
@@ -183,8 +183,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.InstallerDownloader.DestinationMatches" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Logged once per installer download attempt. True when the DownloaderManager
     successfully saved the file under the suggested name.
@@ -193,8 +193,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.InstallerDownloader.DownloadSucceed" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Outcome of the download that runs after the user accepts: true for a fully
     completed download, false for any failure or interruption. Logged once per
@@ -204,8 +204,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.InstallerDownloader.FailureReason"
     enum="InstallerDownloaderFailureReason" expires_after="2026-05-03">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason why an installer download failed after it had already
     started. This is recorded when the download enters a terminal state other
@@ -215,8 +215,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.InstallerDownloader.InfobarShown" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Logged once per browser session when the Installer Downloader infobar is
     displayed for the first time. Always true, since the metric records how
@@ -226,8 +226,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.InstallerDownloader.InterruptReason"
     enum="InterruptReason" expires_after="2026-05-17">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the download interrupt reason when an installer download fails to
     start. This is recorded when the DownloadManager returns an interrupt reason
@@ -238,8 +238,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.InstallerDownloader.RequestAccepted" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the user’s response to the infobar. Logged exactly once per prompt:
     - true: user accepted the prompt. - false: user dismissed the prompt.
@@ -248,8 +248,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.InstallerPinUnpinned" enum="IsPinnedToTaskbarResult"
     expires_after="2023-11-12">
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>jessemckenna@chromium.org</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>jessemckenna@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether or not the user unpinned Chrome after the installer pinned
     Chrome, on Win10+. Recorded when Chrome checks if Chrome is pinned to the
@@ -265,8 +265,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Used to assess Chrome usage on Windows -->
 
-  <owner>markchang@google.com</owner>
-  <owner>pmonette@chromium.org</owner>
+  <owner>markchang@9oo91e.qjz9zk</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
   <summary>
     Indicates whether Chrome is pinned to the Windows taskbar for the current
     user. Recorded shortly after startup.
@@ -275,8 +275,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.OneDriveSyncState.{SyncedState}" enum="BooleanEnabled"
     expires_after="2026-05-03">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>iclelland@chromium.org</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>iclelland@ch40m1um.qjz9zk</owner>
   <summary>
     Records Windows OneDrive personal sync state. This is recorded once per
     browser session, on startup.
@@ -293,8 +293,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.OpenWithLauncherResult" enum="OpenWithLauncherResult"
     expires_after="2026-03-28">
-  <owner>jessemckenna@google.com</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result of opening the Settings app via the IOpenWithLauncher COM
     interface.
@@ -305,8 +305,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Needed to measure third party incompatibilities on Windows which could happen at any time. -->
 
-  <owner>forshaw@chromium.org</owner>
-  <owner>wfh@chromium.org</owner>
+  <owner>forshaw@ch40m1um.qjz9zk</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether or not parallel DLL loading is enabled for the browser
     process executable. This is recorded once per browser session, on startup.
@@ -317,8 +317,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Needed to measure third party incompatibilities on Windows which could happen at any time. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>brucedawson@chromium.org</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>brucedawson@ch40m1um.qjz9zk</owner>
   <summary>
     The 32-bit hash of the lower-case parent process basename (e.g.
     explorer.exe) of the main Chrome executable. Reported once during startup as
@@ -330,8 +330,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Needed to measure Windows ecosystem. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>brucedawson@chromium.org</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>brucedawson@ch40m1um.qjz9zk</owner>
   <summary>
     A 32-bit value formed from combining the minor and patch level of the
     currently running Windows operating system as reported by GetVersionEx().
@@ -346,8 +346,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Needed to measure Windows ecosystem. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>brucedawson@chromium.org</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>brucedawson@ch40m1um.qjz9zk</owner>
   <summary>
     A 32-bit value formed from combining the minor and patch level of the
     currently running Windows operating system as reported by VerQueryValue() of
@@ -361,8 +361,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.PlatformExperienceHelper.InstallerLaunchStatus.System"
     enum="SystemInstallerLaunchStatus" expires_after="2026-04-05">
-  <owner>alsan@chromium.org</owner>
-  <owner>chrome-desktop-ui-waterloo@google.com</owner>
+  <owner>alsan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ui-waterloo@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of attempting to launch the platform experience helper
     installer via Google Update for system installs.
@@ -371,8 +371,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.PlatformExperienceHelper.InstallerLaunchStatus.User"
     enum="UserInstallerLaunchStatus" expires_after="2026-04-12">
-  <owner>alsan@chromium.org</owner>
-  <owner>chrome-desktop-ui-waterloo@google.com</owner>
+  <owner>alsan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ui-waterloo@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of attempting to launch the platform experience helper
     installer executable directly for user installs.
@@ -381,9 +381,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.ProcessorFamily" enum="ProcessorFamily"
     expires_after="2026-05-24">
-  <owner>rkc@chromium.org</owner>
-  <owner>vnagarnaik@google.com</owner>
-  <owner>rockot@chromium.org</owner>
+  <owner>rkc@ch40m1um.qjz9zk</owner>
+  <owner>vnagarnaik@9oo91e.qjz9zk</owner>
+  <owner>rockot@ch40m1um.qjz9zk</owner>
   <summary>
     The processor family type. Logged shortly after startup. The value is
     specified in the SMBIOS specification, section 7.5.2:
@@ -394,9 +394,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.ProcessorVirtualizationFirmwareEnabled"
     enum="BooleanEnabled" expires_after="2025-06-01">
-  <owner>rkc@chromium.org</owner>
-  <owner>vnagarnaik@google.com</owner>
-  <owner>rockot@chromium.org</owner>
+  <owner>rkc@ch40m1um.qjz9zk</owner>
+  <owner>vnagarnaik@9oo91e.qjz9zk</owner>
+  <owner>rockot@ch40m1um.qjz9zk</owner>
   <summary>
     Whether virtualization has been enabled in the system firmware. Logged
     shortly after startup. This metric will only be logged on Windows 10+.
@@ -405,8 +405,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.ShouldPinToTaskbarResult{PinAppToTaskbarChannel}"
     enum="TaskbarPinResult" expires_after="2026-04-05">
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>jessemckenna@google.com</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
   <summary>
     The result of calling ShouldOfferToPin(), logged when it is
     called{PinAppToTaskbarChannel}. It is called when deciding whether or not to
@@ -416,8 +416,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.TaskbarPinFromFRESucceeded" enum="Boolean"
     expires_after="2026-04-05">
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>jessemckenna@google.com</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
   <summary>
     The bool result passed to PinAppToTaskbar()'s PinResultCallback argument,
     called from first run experience's set default browser page. The result will
@@ -428,8 +428,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.TaskbarPinFromSettingsSucceeded" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>jessemckenna@google.com</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
   <summary>
     The result of calling PinAppToTaskbar() from settings, logged when it is
     called. It is called when the user has asked to set Chrome as the default
@@ -439,8 +439,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.TaskbarPinResult{PinAppToTaskbarChannel}"
     enum="TaskbarPinResult" expires_after="2026-04-05">
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>jessemckenna@google.com</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
   <summary>
     The result of calling PinAppToTaskbar(), logged when it is
     called{PinAppToTaskbarChannel}. It is called when the user has agreed to pin
@@ -450,8 +450,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.TimeInSelectFileDialog" units="ms"
     expires_after="2026-05-03">
-  <owner>fdoray@chromium.org</owner>
-  <owner>pmonette@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
   <summary>
     Duration of a call to ui::ExecuteSelectFile. This includes the time to
     open/close the file select dialog and the time spent by the user in it.
@@ -463,8 +463,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.Win11HardwareRequirements.{Type}Check"
     enum="BooleanEnabled" expires_after="2026-04-12">
-  <owner>estalin@chromium.org</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>
     Records only on Win10 if the current hardware {Type} passes requirements for
     Win11. This is recorded once per browser session, on startup.
@@ -480,8 +480,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Windows.Win11UpgradeEligible" enum="BooleanEnabled"
     expires_after="2026-04-12">
-  <owner>estalin@chromium.org</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>
     Records only on Win10 if the current hardware is capable of being upgraded
     to Win11. This is recorded once per browser session, on startup.

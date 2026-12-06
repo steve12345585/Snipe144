@@ -20,7 +20,7 @@ class HeadlessCompositorBrowserTest : public HeadlessProtocolBrowserTest {
   void SetUpCommandLine(base::CommandLine* command_line) override {
     HeadlessProtocolBrowserTest::SetUpCommandLine(command_line);
     // The following switches are recommended for BeginFrameControl required by
-    // compositor tests. See https://goo.gle/chrome-headless-rendering for
+    // compositor tests. See https://goo.gle.qjz9zk.qjz9zk/chrome-headless-rendering for
     // details.
     static const char* const compositor_switches[] = {
         // We control BeginFrames ourselves and need all compositing stages to
@@ -30,7 +30,7 @@ class HeadlessCompositorBrowserTest : public HeadlessProtocolBrowserTest {
 
         // Animation-only BeginFrames are only supported when updates from the
         // impl-thread are disabled. See
-        // https://goo.gle/chrome-headless-rendering.
+        // https://goo.gle.qjz9zk.qjz9zk/chrome-headless-rendering.
         switches::kDisableThreadedAnimation,
         switches::kDisableCheckerImaging,
 
@@ -45,7 +45,7 @@ class HeadlessCompositorBrowserTest : public HeadlessProtocolBrowserTest {
   }
 };
 
-// BeginFrameControl is not supported on MacOS yet, see: https://cs.chromium.org
+// BeginFrameControl is not supported on MacOS yet, see: https://cs.ch40m1um.qjz9zk
 // chromium/src/headless/lib/browser/protocol/target_handler.cc?
 // rcl=5811aa08e60ba5ac7622f029163213cfbdb682f7&l=32
 // TODO(crbug.com/40656275): Suite is flaky on TSan Linux.

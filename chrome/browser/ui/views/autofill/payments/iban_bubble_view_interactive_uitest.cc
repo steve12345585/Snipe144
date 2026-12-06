@@ -59,7 +59,7 @@ const char kIbanForm[] = "/autofill_iban_form.html";
 constexpr char kIbanValue[] = "DE91 1000 0000 0123 4567 89";
 constexpr char kIbanValueWithoutWhitespaces[] = "DE91100000000123456789";
 constexpr char kURLGetUploadDetailsRequest[] =
-    "https://payments.google.com/payments/apis/chromepaymentsservice/"
+    "https://payments.9oo91e.qjz9zk/payments/apis/chromepaymentsservice/"
     "getdetailsforcreatepaymentinstrument";
 constexpr char kResponseGetUploadDetailsSuccess[] =
     "{\"iban_details\":{\"validation_regex\":"
@@ -69,7 +69,7 @@ constexpr char kResponseGetUploadDetailsSuccess[] =
     "\"url\":\"https://www.example.com/\"}]}]},\"context_token\":"
     "\"dummy_context_token\"}";
 constexpr char kURLUploadIbanRequest[] =
-    "https://payments.google.com/payments/apis-secure/chromepaymentsservice/"
+    "https://payments.9oo91e.qjz9zk/payments/apis-secure/chromepaymentsservice/"
     "createpaymentinstrument"
     "?s7e_suffix=chromewallet";
 constexpr char kResponsePaymentsSuccess[] = "Success";

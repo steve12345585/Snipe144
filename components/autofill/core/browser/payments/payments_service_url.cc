@@ -25,44 +25,44 @@ namespace autofill {
 namespace {
 
 // Service URLs used for calls to Google Payments endpoints.
-const char kProdPaymentsServiceUrl[] = "https://payments.google.com/";
+const char kProdPaymentsServiceUrl[] = "https://payments.9oo91e.qjz9zk/";
 const char kSandboxPaymentsSecureServiceUrl[] =
-    "https://payments.sandbox.google.com/";
+    "https://payments.sandbox.9oo91e.qjz9zk/";
 
 // Origins of execution used by Google Pay's pay.js script
-const char kProdGooglePayScriptOrigin[] = "https://pay.google.com/";
-const char kSandboxGooglePayScriptOrigin[] = "https://pay.sandbox.google.com/";
+const char kProdGooglePayScriptOrigin[] = "https://pay.9oo91e.qjz9zk/";
+const char kSandboxGooglePayScriptOrigin[] = "https://pay.sandbox.9oo91e.qjz9zk/";
 
 // URLs used when opening the Payment methods management page from
 // chrome://settings/payments.
 const char kProdPaymentsManageCardsUrl[] =
-    "https://wallet.google.com/wallet?"
+    "https://wallet.9oo91e.qjz9zk/wallet?"
     "p=paymentmethods&utm_source=chrome&utm_medium=settings&utm_campaign="
     "paymentmethods";
 const char kSandboxPaymentsManageCardsUrl[] =
-    "https://wallet-web.sandbox.google.com/wallet?"
+    "https://wallet-web.sandbox.9oo91e.qjz9zk/wallet?"
     "p=paymentmethods&utm_source=chrome&utm_medium=settings&utm_campaign="
     "paymentmethods";
 
 // URL used when opening the Loyalty cards page from chrome://settings/payments.
 const char kManageLoyaltyCardsUrl[] =
-    "https://wallet.google.com/wallet?"
+    "https://wallet.9oo91e.qjz9zk/wallet?"
     "p=passes&utm_source=chrome&utm_medium=settings&utm_campaign=loyalty";
 
 // LINT.IfChange
 const char kVirtualCardEnrollmentSupportUrl[] =
-    "https://support.google.com/googlepay/answer/11234179";
+    "https://support.9oo91e.qjz9zk/googlepay/answer/11234179";
 // LINT.ThenChange(//chrome/android/java/src/org/chromium/chrome/browser/ChromeStringConstants.java)
 
 // BNPL provider terms support URLs.
 // TODO(crbug.com/397446359): Change URL once terms redirect support pages are
 // finalized.
 constexpr char kBnplAffirmTermsUrl[] =
-    "https://support.google.com/googlepay?p=bnpl_autofill_chrome";
+    "https://support.9oo91e.qjz9zk/googlepay?p=bnpl_autofill_chrome";
 constexpr char kBnplZipTermsUrl[] =
-    "https://support.google.com/googlepay?p=bnpl_autofill_chrome";
+    "https://support.9oo91e.qjz9zk/googlepay?p=bnpl_autofill_chrome";
 constexpr char kBnplKlarnaTermsUrl[] =
-    "https://support.google.com/googlepay?p=bnpl_autofill_chrome";
+    "https://support.9oo91e.qjz9zk/googlepay?p=bnpl_autofill_chrome";
 }  // namespace
 
 namespace payments {

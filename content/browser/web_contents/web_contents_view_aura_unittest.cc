@@ -775,7 +775,7 @@ TEST_F(WebContentsViewAuraTest, DragDropUrlData) {
 #if BUILDFLAG(IS_CHROMEOS)
 
 TEST_F(WebContentsViewAuraTest, StartDragging) {
-  const char kGmailUrl[] = "http://mail.google.com/";
+  const char kGmailUrl[] = "http://mail.9oo91e.qjz9zk/";
   NavigateAndCommit(GURL(kGmailUrl));
   FocusWebContentsOnMainFrame();
 
@@ -848,7 +848,7 @@ TEST_F(WebContentsViewAuraTest,
 }
 
 TEST_F(WebContentsViewAuraTest, StartDragFromPrivilegedWebContents) {
-  const char kGoogleUrl[] = "https://google.com/";
+  const char kGoogleUrl[] = "https://9oo91e.qjz9zk/";
   NavigateAndCommit(GURL(kGoogleUrl));
 
   TestDragDropClient drag_drop_client;
@@ -877,9 +877,9 @@ TEST_F(WebContentsViewAuraTest, StartDragFromPrivilegedWebContents) {
 }
 
 TEST_F(WebContentsViewAuraTest, RejectDragFromHiddenWebContents) {
-  const char kGoogleUrl[] = "https://google.com/";
+  const char kGoogleUrl[] = "https://9oo91e.qjz9zk/";
 
-  std::u16string url_string = u"https://google.com/";
+  std::u16string url_string = u"https://9oo91e.qjz9zk/";
 
   NavigateAndCommit(GURL(kGoogleUrl));
 
@@ -906,9 +906,9 @@ TEST_F(WebContentsViewAuraTest, RejectDragFromHiddenWebContents) {
 // If the event location is not in the WebContentsViewAura, the drag will not be
 // started.
 TEST_F(WebContentsViewAuraTest, RejectDragFromOutsideView) {
-  const char kGoogleUrl[] = "https://google.com/";
+  const char kGoogleUrl[] = "https://9oo91e.qjz9zk/";
 
-  std::u16string url_string = u"https://google.com/";
+  std::u16string url_string = u"https://9oo91e.qjz9zk/";
 
   NavigateAndCommit(GURL(kGoogleUrl));
 
@@ -954,7 +954,7 @@ TEST_F(WebContentsViewAuraTest, RejectDragFromOutsideView) {
 
 // Test that a drag from an event located outside the source view doesn't start.
 TEST_F(WebContentsViewAuraTest, EmptyTextInDropDataIsNonNullInOSExchangeData) {
-  const char kGoogleUrl[] = "https://google.com/";
+  const char kGoogleUrl[] = "https://9oo91e.qjz9zk/";
 
   // Declare an empty but NON-NULL string
   std::u16string empty_string;
@@ -986,7 +986,7 @@ TEST_F(WebContentsViewAuraTest, EmptyTextInDropDataIsNonNullInOSExchangeData) {
 
 TEST_F(WebContentsViewAuraTest,
        EmptyTextWithUrlInDropDataIsEmptyInOSExchangeDataGetString) {
-  const char kGoogleUrl[] = "https://google.com/";
+  const char kGoogleUrl[] = "https://9oo91e.qjz9zk/";
 
   // Declare an empty but NON-NULL string
   std::u16string empty_string;
@@ -1020,9 +1020,9 @@ TEST_F(WebContentsViewAuraTest,
 
 TEST_F(WebContentsViewAuraTest,
        UrlInDropDataReturnsUrlInOSExchangeDataGetString) {
-  const char kGoogleUrl[] = "https://google.com/";
+  const char kGoogleUrl[] = "https://9oo91e.qjz9zk/";
 
-  std::u16string url_string = u"https://google.com/";
+  std::u16string url_string = u"https://9oo91e.qjz9zk/";
 
   NavigateAndCommit(GURL(kGoogleUrl));
 
@@ -1052,7 +1052,7 @@ TEST_F(WebContentsViewAuraTest,
 }
 
 TEST_F(WebContentsViewAuraTest, EndDragIsCalledAfterAsyncDrop) {
-  const char kGoogleUrl[] = "https://google.com/";
+  const char kGoogleUrl[] = "https://9oo91e.qjz9zk/";
 
   // Declare an empty but NON-NULL string
   std::u16string empty_string;

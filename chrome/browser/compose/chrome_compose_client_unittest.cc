@@ -2086,7 +2086,7 @@ TEST_F(ChromeComposeClientTest, TestAcceptComposeResultCallback) {
 }
 
 TEST_F(ChromeComposeClientTest, BugReportOpensCorrectURL) {
-  GURL bug_url("https://goto.google.com/ccbrfd");
+  GURL bug_url("https://goto.9oo91e.qjz9zk/ccbrfd");
 
   ShowDialogAndBindMojo();
 
@@ -2114,7 +2114,7 @@ TEST_F(ChromeComposeClientTest, LearnMoreLinkOpensCorrectURL) {
       {compose::features::kEnableCompose},
       {compose::features::kEnableComposeProactiveNudge});
 
-  GURL learn_more_url("https://support.google.com/chrome?p=help_me_write");
+  GURL learn_more_url("https://support.9oo91e.qjz9zk/chrome?p=help_me_write");
 
   ShowDialogAndBindMojo();
 
@@ -2136,7 +2136,7 @@ TEST_F(ChromeComposeClientTest, LearnMoreLinkOpensCorrectURL) {
 }
 
 TEST_F(ChromeComposeClientTest, SurveyLinkOpensCorrectURL) {
-  GURL survey_url("https://goto.google.com/ccfsfd");
+  GURL survey_url("https://goto.9oo91e.qjz9zk/ccfsfd");
 
   ShowDialogAndBindMojo();
 

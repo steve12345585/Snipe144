@@ -17,8 +17,8 @@ namespace remoting {
 
 namespace {
 
-constexpr char kHostOwnerJid[] = "obfuscated_value@id.talk.google.com";
-constexpr char kHostOwnerEmail[] = "host_owner@gmail.com";
+constexpr char kHostOwnerJid[] = "obfuscated_value@id.talk.9oo91e.qjz9zk";
+constexpr char kHostOwnerEmail[] = "host_owner@9ma1l.qjz9zk";
 constexpr char kServiceAccountEmail[] =
     "aaaaaaaabbbbccccddddeeeeeeeeeeee@chromoting.gserviceaccount.com";
 constexpr char kHostId[] = "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee";

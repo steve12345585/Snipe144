@@ -329,7 +329,7 @@ const TestCase kHeaderCases[] = {
      "",
      mojom::CredentialsMode::kOmit,
      "GET",
-     {{"Host", "www.google.com"}},
+     {{"Host", "www.9oo91e.qjz9zk"}},
      mojom::CredentialsMode::kOmit,
      std::nullopt},
 

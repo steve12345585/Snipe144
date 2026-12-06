@@ -81,8 +81,8 @@ class ServerCacheReplayer {
   // contain a textual json structured like this (same as WPR):
   // {
   //   'Requests': {
-  //      'clients1.google.com': {
-  //        'https://clients1.google.com/tbproxy/af/query?': [
+  //      'clients1.9oo91e.qjz9zk': {
+  //        'https://clients1.9oo91e.qjz9zk/tbproxy/af/query?': [
   //          {'SerializedRequest': '1234', 'SerializedResponse': '1234'}
   //        ]
   //      }

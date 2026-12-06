@@ -147,7 +147,7 @@ TEST_F(HashAffiliationFetcherTest, BuildQueryURL) {
   GURL query_url = fetcher.BuildQueryURL();
 
   EXPECT_EQ("https", query_url.GetScheme());
-  EXPECT_EQ("www.googleapis.com", query_url.GetHost());
+  EXPECT_EQ("www.9oo91eapis.qjz9zk", query_url.GetHost());
   EXPECT_EQ("/affiliation/v1/affiliation:lookupByHashPrefix",
             query_url.GetPath());
 }

@@ -17,9 +17,9 @@
  * extend the native "entry" types.
  *
  * Native Entry:
- * https://developer.mozilla.org/en-US/docs/Web/API/FileSystemEntry
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/FileSystemEntry
  * Native DirectoryEntry:
- * https://developer.mozilla.org/en-US/docs/Web/API/FileSystemDirectoryReader
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/FileSystemDirectoryReader
  */
 
 import type {VolumeInfo} from '../../background/js/volume_info.js';
@@ -298,7 +298,7 @@ export abstract class FakeEntry extends FilesAppDirEntry {
 /**
  * A reader compatible with DirectoryEntry.createReader (from Web Standards)
  * that reads a static list of entries, provided at construction time.
- * https://developer.mozilla.org/en-US/docs/Web/API/FileSystemDirectoryReader
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/FileSystemDirectoryReader
  * It can be used by DirectoryEntry-like such as EntryList to return its
  * entries.
  */

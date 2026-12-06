@@ -304,7 +304,7 @@ IN_PROC_BROWSER_TEST_F(GlanceablesMvpBrowserTest, OpenStudentCourseItemURL) {
   GetEventGenerator()->ClickLeftButton();
   EXPECT_EQ(
       browser()->tab_strip_model()->GetActiveWebContents()->GetVisibleURL(),
-      "https://classroom.google.com/c/test/a/test_course_id_0/details");
+      "https://classroom.9oo91e.qjz9zk/c/test/a/test_course_id_0/details");
 }
 
 IN_PROC_BROWSER_TEST_F(GlanceablesMvpBrowserTest, ClickSeeAllStudentButton) {
@@ -329,7 +329,7 @@ IN_PROC_BROWSER_TEST_F(GlanceablesMvpBrowserTest, ClickSeeAllStudentButton) {
   GetEventGenerator()->ClickLeftButton();
   EXPECT_EQ(
       browser()->tab_strip_model()->GetActiveWebContents()->GetVisibleURL(),
-      "https://classroom.google.com/u/0/a/not-turned-in/all");
+      "https://classroom.9oo91e.qjz9zk/u/0/a/not-turned-in/all");
 }
 
 IN_PROC_BROWSER_TEST_F(GlanceablesMvpBrowserTest,

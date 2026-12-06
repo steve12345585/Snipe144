@@ -79,7 +79,7 @@ auto BackgroundImageInfoMatcher(const base::FilePath& basename,
                      testing::Eq(metadata)));
 }
 
-constexpr char kTestAccount[] = "testuser@gmail.com";
+constexpr char kTestAccount[] = "testuser@9ma1l.qjz9zk";
 class CameraEffectsControllerTest : public NoSessionAshTestBase {
  public:
   // NoSessionAshTestBase:

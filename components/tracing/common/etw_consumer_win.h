@@ -139,7 +139,7 @@ class TRACING_EXPORT EtwConsumer
       VALID_CONTEXT_REQUIRED(sequence_checker_);
 
   // Decodes a CSwitch Event and emits a Perfetto trace event; see
-  // https://learn.microsoft.com/en-us/windows/win32/etw/cswitch.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/etw/cswitch.
   // Returns true on success, or false if `packet_data` is invalid.
   bool DecodeCSwitchEvent(const EVENT_HEADER& header,
                           const ETW_BUFFER_CONTEXT& buffer_context,
@@ -147,7 +147,7 @@ class TRACING_EXPORT EtwConsumer
       VALID_CONTEXT_REQUIRED(sequence_checker_);
 
   // Decodes a ReadyThread Event and emits a Perfetto trace event; see
-  // https://learn.microsoft.com/en-us/windows/win32/etw/readythread.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/etw/readythread.
   // Returns true on success, or false if `packet_data` is invalid.
   bool DecodeReadyThreadEvent(const EVENT_HEADER& header,
                               const ETW_BUFFER_CONTEXT& buffer_context,

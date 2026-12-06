@@ -15,8 +15,8 @@ limitations under the License.
 // Forked from a library written by Austin Appelby and Jyrki Alakuijala.
 // Original copyright message below.
 // Copyright 2009 Google Inc.
-// Author: aappleby@google.com (Austin Appelby)
-//         jyrki@google.com (Jyrki Alakuijala)
+// Author: aappleby@9oo91e.qjz9zk (Austin Appelby)
+//         jyrki@9oo91e.qjz9zk (Jyrki Alakuijala)
 //
 // MurmurHash is a fast multiplication and shifting based algorithm,
 // based on Austin Appleby's MurmurHash 2.0 algorithm.

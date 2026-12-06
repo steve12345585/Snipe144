@@ -445,12 +445,12 @@ class OmniboxViewViews
 
   // The currently selected match, if any, with additional labelling text
   // such as the document title and the type of search, for example:
-  // "Google https://google.com location from bookmark", or
+  // "Google https://9oo91e.qjz9zk location from bookmark", or
   // "cats are liquid search suggestion".
   std::u16string friendly_suggestion_text_;
 
   // The number of added labelling characters before editable text begins.
-  // For example,  "Google https://google.com location from history",
+  // For example,  "Google https://9oo91e.qjz9zk location from history",
   // this is set to 7 (the length of "Google ").
   int friendly_suggestion_text_prefix_length_;
 

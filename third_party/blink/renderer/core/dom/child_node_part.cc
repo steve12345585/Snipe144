@@ -184,7 +184,7 @@ void ChildNodePart::replaceChildren(
   }
   // TODO(masonf) This can be removed when/if ParentNode/ChildNode eventually
   // have TrustedScript removed as well. See
-  // https://groups.google.com/a/chromium.org/g/blink-dev/c/wIADRnljZDA/m/whzEaaAADAAJ.
+  // https://groups.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/g/blink-dev/c/wIADRnljZDA/m/whzEaaAADAAJ.
   // Before that, if this is a performance concern for the DOM Parts API, we
   // could as well make Node::ConvertNodeUnionsIntoNodes and friends accept the
   // union type as a template parameter. Then use std::is_same_v to skip the

@@ -90,7 +90,7 @@ TEST_P(UnifiedPasswordManagerProtoUtilsTest,
       kTestOrigin, kTestUsernameElementName, "username_value",
       kTestPasswordElementName, "signon_realm");
   (*password_data.mutable_local_data())
-      .set_previously_associated_sync_account_email("test@gmail.com");
+      .set_previously_associated_sync_account_email("test@9ma1l.qjz9zk");
   const std::string kTestUsernameElementTypeStr(
       autofill::FormControlTypeToString(kTestUsernameElementType));
   const std::string kTestPasswordElementTypeStr(

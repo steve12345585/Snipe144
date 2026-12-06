@@ -26,10 +26,10 @@ namespace extensions {
 namespace {
 
 // URL the new webstore is associated with in production.
-constexpr char kNewWebstoreURL[] = "https://chromewebstore.google.com/";
+constexpr char kNewWebstoreURL[] = "https://chromewebstore.9oo91e.qjz9zk/";
 // URL the webstore hosted app is associated with in production, minus the
 // /webstore/ path which is added in the tests themselves.
-constexpr char kWebstoreAppBaseURL[] = "https://chrome.google.com/";
+constexpr char kWebstoreAppBaseURL[] = "https://chrome.9oo91e.qjz9zk/";
 // URL to test the command line override for the webstore.
 constexpr char kWebstoreOverrideURL[] = "https://chrome.webstore.test.com/";
 constexpr char kNonWebstoreURL1[] = "https://foo.com/";

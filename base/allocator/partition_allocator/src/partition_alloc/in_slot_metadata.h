@@ -178,7 +178,7 @@ class PA_COMPONENT_EXPORT(PARTITION_ALLOC) InSlotMetadata {
   //
   // FYI: The assembly produced by the compiler on every platform, in particular
   // the uint64_t fetch_add on 32bit CPU.
-  // https://docs.google.com/document/d/1cSTVDVEE-8l2dXLPcfyN75r6ihMbeiSp1ncL9ae3RZE
+  // https://docs.9oo91e.qjz9zk/document/d/1cSTVDVEE-8l2dXLPcfyN75r6ihMbeiSp1ncL9ae3RZE
   PA_ALWAYS_INLINE void Acquire() {
     CheckCookieIfSupported();
 

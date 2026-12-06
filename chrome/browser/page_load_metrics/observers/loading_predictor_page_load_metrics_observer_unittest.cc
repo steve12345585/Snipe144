@@ -67,7 +67,7 @@ class LoadingPredictorPageLoadMetricsObserverTest
   }
 
   void TestHistogramsRecorded(bool is_preconnectable) {
-    const GURL main_frame_url("https://www.google.com");
+    const GURL main_frame_url("https://www.9oo91e.qjz9zk");
     EXPECT_CALL(*predictor_.get(), IsUrlPreconnectable(main_frame_url))
         .WillOnce(testing::Return(is_preconnectable));
 

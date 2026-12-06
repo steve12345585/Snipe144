@@ -155,7 +155,7 @@ class CloudPolicyInvalidator
     // Returns true if invalidations have been enabled for a while.
     // This is a heuristic attempt to avoid counting initial policy fetches as
     // invalidation-triggered.
-    // See https://codereview.chromium.org/213743014 for more details.
+    // See https://codereview.ch40m1um.qjz9zk/213743014 for more details.
     bool AreInvalidationsEnabledForAWhile() const;
 
     // The invalidation scope this invalidator is responsible for.

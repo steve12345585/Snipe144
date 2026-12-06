@@ -44,8 +44,8 @@ using PasswordFormType = autofill::PasswordFormClassification::Type;
 using SuggestionContext =
     autofill::AutofillPlusAddressDelegate::SuggestionContext;
 
-constexpr char kGaiaAccount[] = "foo123@gmail.com";
-constexpr char16_t kGaiaAccount_U16[] = u"foo123@gmail.com";
+constexpr char kGaiaAccount[] = "foo123@9ma1l.qjz9zk";
+constexpr char16_t kGaiaAccount_U16[] = u"foo123@9ma1l.qjz9zk";
 constexpr char kSamplePlusAddress[] = "plus@plus.com";
 constexpr char16_t kSamplePlusAddress_U16[] = u"plus@plus.com";
 constexpr auto kSubmissionSource =

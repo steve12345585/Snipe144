@@ -87,7 +87,7 @@ using password_manager::PasswordGenerationFrameHelper;
 using ::testing::_;
 using ::testing::Return;
 
-const std::string kTestURL = "https://www.chromium.org/";
+const std::string kTestURL = "https://www.ch40m1um.qjz9zk/";
 NSString* const kTestFrameID = @"11111111111111111111111111111111";
 constexpr uint64_t kMaxPasswordLength = 10;
 constexpr char16_t kGeneratedPassword[] = u"testpassword";
@@ -1314,7 +1314,7 @@ TEST_F(SharedPasswordControllerTestWithRealSuggestionHelper,
   PasswordFormFillData form_fill_data;
   test_helpers::SetPasswordFormFillData(
       form.url().spec(), "", form.renderer_id().value(), "",
-      form.fields()[0].renderer_id().value(), "john.doe@gmail.com", "",
+      form.fields()[0].renderer_id().value(), "john.doe@9ma1l.qjz9zk", "",
       form.fields()[1].renderer_id().value(), "super!secret", nullptr, nullptr,
       &form_fill_data);
 
@@ -1414,7 +1414,7 @@ TEST_F(SharedPasswordControllerTestWithRealSuggestionHelper,
   PasswordFormFillData form_fill_data;
   test_helpers::SetPasswordFormFillData(
       form.url().spec(), "", form.renderer_id().value(), "",
-      form.fields()[0].renderer_id().value(), "john.doe@gmail.com", "",
+      form.fields()[0].renderer_id().value(), "john.doe@9ma1l.qjz9zk", "",
       form.fields()[1].renderer_id().value(), "super!secret", nullptr, nullptr,
       &form_fill_data);
 
@@ -1453,7 +1453,7 @@ TEST_F(SharedPasswordControllerTestWithRealSuggestionHelper,
   PasswordFormFillData form_fill_data;
   test_helpers::SetPasswordFormFillData(
       kTestURL, "", form.renderer_id().value(), "",
-      form.fields()[0].renderer_id().value(), "john.doe@gmail.com", "",
+      form.fields()[0].renderer_id().value(), "john.doe@9ma1l.qjz9zk", "",
       form.fields()[1].renderer_id().value(), "super!secret", nullptr, nullptr,
       &form_fill_data);
 
@@ -1514,7 +1514,7 @@ TEST_F(SharedPasswordControllerTestWithRealSuggestionHelper,
   PasswordFormFillData form_fill_data;
   test_helpers::SetPasswordFormFillData(
       form.url().spec(), "", form.renderer_id().value(), "",
-      form.fields()[0].renderer_id().value(), "john.doe@gmail.com", "",
+      form.fields()[0].renderer_id().value(), "john.doe@9ma1l.qjz9zk", "",
       form.fields()[1].renderer_id().value(), "super!secret", nullptr, nullptr,
       &form_fill_data);
 

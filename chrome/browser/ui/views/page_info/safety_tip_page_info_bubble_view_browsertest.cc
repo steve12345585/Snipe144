@@ -229,12 +229,12 @@ void ConfigureAllowlistWithScopes() {
 
   // Note: allowed_pattern must be sorted, so "googlee" comes before "gooogle".
 
-  // googlee.com may spoof google.com
-  config_proto->add_canonical_pattern()->set_pattern("google.com/");
+  // 9oo91ee.qjz9zk may spoof 9oo91e.qjz9zk
+  config_proto->add_canonical_pattern()->set_pattern("9oo91e.qjz9zk/");
   auto* pattern = config_proto->add_allowed_pattern();
-  pattern->set_pattern("googlee.com/");
+  pattern->set_pattern("9oo91ee.qjz9zk/");
   auto* cohort = config_proto->add_cohort();
-  cohort->add_canonical_index(0);  // google.com
+  cohort->add_canonical_index(0);  // 9oo91e.qjz9zk
   pattern->add_cohort_index(0);
 
   // gooogle.com may spoof blogspot, but not google.
@@ -267,7 +267,7 @@ class SafetyTipPageInfoBubbleViewBrowserTest : public InProcessBrowserTest {
 
     LookalikeTestHelper::SetUpLookalikeTestParams();
     // Check that the test top domain list contains google.
-    ASSERT_TRUE(url_formatter::IsTopDomain(GetURL("google.com")));
+    ASSERT_TRUE(url_formatter::IsTopDomain(GetURL("9oo91e.qjz9zk")));
 
     InProcessBrowserTest::SetUpOnMainThread();
   }
@@ -445,7 +445,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // Ensure blocked sites with high engagement are not blocked.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        NoShowOnHighEngagement) {
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
 
   SetEngagementScore(browser(), kNavigatedUrl, kHighEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
@@ -461,7 +461,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
   Browser* incognito_browser = Browser::Create(Browser::CreateParams(
       browser()->profile()->GetPrimaryOTRProfile(/*create_if_needed=*/true),
       true));
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(incognito_browser, kNavigatedUrl, kHighEngagement);
   NavigateToURL(incognito_browser, kNavigatedUrl,
                 WindowOpenDisposition::CURRENT_TAB);
@@ -474,14 +474,14 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 
 // Ensure blocked sites get blocked.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest, ShowOnBlock) {
-  auto kNavigatedUrl = GetURL("accounts-google.com");
+  auto kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   EXPECT_TRUE(IsUIShowing());
 
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       browser(), security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
 
   // Navigate away to record UKM.
   NavigateToURL(browser(), GURL("about:blank"),
@@ -494,7 +494,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest, ShowOnBlock) {
 // Ensure blocked sites that don't load don't get blocked.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest, NoShowOnError) {
   auto kNavigatedUrl =
-      embedded_test_server()->GetURL("accounts-google.com", "/close-socket");
+      embedded_test_server()->GetURL("accounts-9oo91e.qjz9zk", "/close-socket");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   EXPECT_FALSE(IsUIShowing());
@@ -507,7 +507,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest, NoShowOnError) {
 // TODO(crbug.com/40886576): Fix this test and re-enable.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        DISABLED_ShowOnBlockIncognito) {
-  auto kNavigatedUrl = GetURL("accounts-google.com");
+  auto kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   Browser* incognito_browser = Browser::Create(Browser::CreateParams(
       browser()->profile()->GetPrimaryOTRProfile(/*create_if_needed=*/true),
@@ -518,7 +518,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       incognito_browser, security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
 
   // Navigate away to record UKM. Incognito doesn't record UKM.
   NavigateToURL(incognito_browser, GURL("about:blank"),
@@ -531,7 +531,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // Regression test for crbug.com/1137661
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        StillShowAfterSameDocNav) {
-  auto kNavigatedUrl = GetURL("accounts-google.com");
+  auto kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   EXPECT_TRUE(IsUIShowing());
@@ -543,7 +543,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       browser(), security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
 
   // Navigate away to record metrics.
   NavigateToURL(browser(), GURL("about:blank"),
@@ -557,13 +557,13 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        NoShowOnEnterpriseAllowlist) {
   const std::vector<const char*> kUrls = {
       // These two sites show a safety tip.
-      "accounts1-google.com", "bla.accounts2-google.com",
+      "accounts1-9oo91e.qjz9zk", "bla.accounts2-9oo91e.qjz9zk",
       // This doesn't show a safety tip.
       "g0ogle.com"};
 
   lookalikes::SetEnterpriseAllowlistForTesting(
       browser()->profile()->GetPrefs(),
-      {"accounts1-google.com", "bla.accounts2-google.com", "g0ogle.com"});
+      {"accounts1-9oo91e.qjz9zk", "bla.accounts2-9oo91e.qjz9zk", "g0ogle.com"});
 
   for (auto* const url : kUrls) {
     NavigateToURL(browser(), GetURL(url), WindowOpenDisposition::CURRENT_TAB);
@@ -579,7 +579,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // After the user clicks 'leave site', the user should end up on a safe domain.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        LeaveSiteLeavesSite) {
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   ASSERT_TRUE(IsUIShowing());
@@ -600,7 +600,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // Test that clicking 'learn more' opens a help center article.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        LearnMoreOpensHelpCenter) {
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   ASSERT_TRUE(IsUIShowing());
@@ -622,7 +622,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // Flaky in general, test depends on subtle timing, https://crbug.com/1142769
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        DISABLED_LeaveSiteStillWarnsAfter) {
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -638,7 +638,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       browser(), security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
 
   test_helper()->CheckSafetyTipUkmCount(1);
   test_helper()->CheckInterstitialUkmCount(0);
@@ -647,7 +647,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // After the user closes the warning, they should still be on the same domain.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        IgnoreWarningStaysOnPage) {
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -660,7 +660,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       browser(), security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
 
   test_helper()->CheckSafetyTipUkmCount(1);
   test_helper()->CheckInterstitialUkmCount(0);
@@ -670,7 +670,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // re-visits the page, but will still show up in PageInfo.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        IgnoreWarningStopsWarning) {
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -684,7 +684,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                                ->GetLastCommittedURL());
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       browser(), security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
 
   // We visited kNavigatedUrl twice.
   test_helper()->CheckSafetyTipUkmCount(2);
@@ -696,7 +696,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        IgnoreIFrameNavigations) {
   const GURL kNavigatedUrl = embedded_test_server()->GetURL(
-      "accounts-google.com", "/iframe_cross_site.html");
+      "accounts-9oo91e.qjz9zk", "/iframe_cross_site.html");
   const GURL kFrameUrl =
       embedded_test_server()->GetURL("b.com", "/title1.html");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
@@ -706,7 +706,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       browser(), security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
 }
 
 // Background tabs shouldn't open a bubble initially, but should when they
@@ -719,7 +719,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 #endif
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        MAYBE_BubbleWaitsForVisible) {
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl,
                 WindowOpenDisposition::NEW_BACKGROUND_TAB);
@@ -730,7 +730,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
   EXPECT_TRUE(IsUIShowing());
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       browser(), security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
 }
 
 // Background tabs that are errors shouldn't open a tip initially, and shouldn't
@@ -738,7 +738,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        NoBubbleOnErrorEvenAfterVisible) {
   const GURL kNavigatedUrl =
-      embedded_test_server()->GetURL("accounts-google.com", "/close-socket");
+      embedded_test_server()->GetURL("accounts-9oo91e.qjz9zk", "/close-socket");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl,
                 WindowOpenDisposition::NEW_BACKGROUND_TAB);
@@ -773,14 +773,14 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // interstitial and Page Info shows Safety Tip information.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        TriggersOnLookalike) {
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   EXPECT_TRUE(IsUIShowing());
 
   ASSERT_NO_FATAL_FAILURE(CheckPageInfoShowsSafetyTipInfo(
       browser(), security_state::SafetyTipStatus::kLookalike,
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
   test_helper()->CheckNoLookalikeUkm();
 
   // Navigate away so that the safety tip bubble records UKM.
@@ -796,7 +796,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        NoTriggersOnLookalikeAllowlist) {
   // Ensure a Safety Tip is triggered initially...
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   EXPECT_TRUE(IsUIShowing());
@@ -804,7 +804,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
   // ...but suppressed by the allowlist.
   views::test::WidgetDestroyedWaiter waiter(
       PageInfoBubbleViewBase::GetPageInfoBubbleForTesting()->GetWidget());
-  lookalikes::SetSafetyTipAllowlistPatterns({"accounts-google.com/"}, {}, {});
+  lookalikes::SetSafetyTipAllowlistPatterns({"accounts-9oo91e.qjz9zk/"}, {}, {});
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   waiter.Wait();
@@ -828,7 +828,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
   // This domain is one edit distance from one of a top 500 domain.
   const GURL kNavigatedUrl = GetURL("gooogle.com");
 
-  lookalikes::SetSafetyTipAllowlistPatterns({}, {"google\\.com"}, {});
+  lookalikes::SetSafetyTipAllowlistPatterns({}, {"9oo91e\\.qjz9zk"}, {});
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
 
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
@@ -841,9 +841,9 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // Tests that Safety Tips trigger on lookalike domains with edit distance.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        TriggersOnEditDistance) {
-  // This domain is one edit from google.com.
+  // This domain is one edit from 9oo91e.qjz9zk.
   const GURL kNavigatedUrl = GetURL("goooglé.com");
-  const GURL kTargetUrl = GetURL("google.com");
+  const GURL kTargetUrl = GetURL("9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   SetEngagementScore(browser(), kTargetUrl, kHighEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
@@ -859,9 +859,9 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // Tests that Safety Tips don't trigger when using a scoped allowlist.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        DoesntTriggerOnScopedAllowlist) {
-  // This domain is one edit from google.com, but is allowed to spoof google.
-  const GURL kNavigatedUrl = GetURL("googlee.com");
-  const GURL kTargetUrl = GetURL("google.com");
+  // This domain is one edit from 9oo91e.qjz9zk, but is allowed to spoof google.
+  const GURL kNavigatedUrl = GetURL("9oo91ee.qjz9zk");
+  const GURL kTargetUrl = GetURL("9oo91e.qjz9zk");
   ConfigureAllowlistWithScopes();
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   SetEngagementScore(browser(), kTargetUrl, kHighEngagement);
@@ -878,9 +878,9 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // scoped to a different domain.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        TriggersOnWrongScopedAllowlist) {
-  // This domain is one edit from google.com, and may spoof blogspot.com...
+  // This domain is one edit from 9oo91e.qjz9zk, and may spoof blogspot.com...
   const GURL kNavigatedUrl = GetURL("gooogle.com");
-  const GURL kTargetUrl = GetURL("google.com");
+  const GURL kTargetUrl = GetURL("9oo91e.qjz9zk");
   ConfigureAllowlistWithScopes();
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   SetEngagementScore(browser(), kTargetUrl, kHighEngagement);
@@ -935,7 +935,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
   base::HistogramTester histograms;
 
   const GURL kNavigatedUrl = GetURL("goolge.com");
-  const GURL kTargetUrl = GetURL("google.com");
+  const GURL kTargetUrl = GetURL("9oo91e.qjz9zk");
   // Both the lookalike and the target have low engagement.
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   SetEngagementScore(browser(), kTargetUrl, kLowEngagement);
@@ -996,7 +996,7 @@ IN_PROC_BROWSER_TEST_F(
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        TriggersOnTailEmbedding) {
   // Tail-embedding has the canonical domain at the very end of the lookalike.
-  const GURL kNavigatedUrl = GetURL("accounts-google.com");
+  const GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   EXPECT_TRUE(IsUIShowing());
@@ -1011,7 +1011,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // target embedding.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        DoesntTriggersOnGenericTargetEmbedding) {
-  const GURL kNavigatedUrl = GetURL("google.com.evil.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e.qjz9zk.evil.com");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   EXPECT_FALSE(IsUIShowing());
@@ -1031,7 +1031,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
   histograms.ExpectBucketCount(kSafetyTipShownHistogram,
                                security_state::SafetyTipStatus::kNone, 1);
 
-  const GURL kLookalikeUrl = GetURL("accounts-google.com");
+  const GURL kLookalikeUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kLookalikeUrl, kLowEngagement);
   NavigateToURL(browser(), kLookalikeUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1050,7 +1050,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        SafetyTipIgnoredPageLoadHistogram) {
   base::HistogramTester histograms;
-  auto kNavigatedUrl = GetURL("accounts-google.com");
+  auto kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1069,7 +1069,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        InteractionsHistogram_LeaveSite) {
   base::HistogramTester histogram_tester;
-  const GURL kLookalikeUrl = GetURL("accounts-google.com");
+  const GURL kLookalikeUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kLookalikeUrl, kLowEngagement);
   NavigateToURL(browser(), kLookalikeUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1092,7 +1092,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        InteractionsHistogram_DismissWithClose) {
   base::HistogramTester histogram_tester;
-  auto kNavigatedUrl = GetURL("accounts1-google.com");
+  auto kNavigatedUrl = GetURL("accounts1-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1118,7 +1118,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        InteractionsHistogram_DismissWithEsc) {
   // Test that the specific dismissal type is recorded correctly.
   base::HistogramTester histogram_tester;
-  auto kNavigatedUrl = GetURL("accounts2-google.com");
+  auto kNavigatedUrl = GetURL("accounts2-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1148,7 +1148,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
           browser()->tab_strip_model()->GetActiveWebContents());
 
   // Trigger the warning in the prepped web contents.
-  auto kNavigatedUrl = GetURL("accounts3-google.com");
+  auto kNavigatedUrl = GetURL("accounts3-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1183,7 +1183,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
       loop.QuitClosure());
 
   // Trigger the warning in the prepped web contents.
-  auto kNavigatedUrl = GetURL("accounts4-google.com");
+  auto kNavigatedUrl = GetURL("accounts4-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1213,7 +1213,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
   safety_tip_observer->RegisterSafetyTipCloseCallbackForTesting(
       loop.QuitClosure());
 
-  auto kNavigatedUrl = GetURL("accounts5-google.com");
+  auto kNavigatedUrl = GetURL("accounts5-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1235,7 +1235,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        MetricsOnlyHeuristicDoesntShowInPageInfo) {
   // This URL will trigger Combo Squatting. Combo Squatting UI is disabled by
   // default so this should only record metrics.
-  const GURL kNavigatedUrl = GetURL("google-login.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e-login.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   base::HistogramTester histograms;
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
@@ -1256,15 +1256,15 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // triggered.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        HeuristicsUkmRecorded) {
-  SetEngagementScore(browser(), GURL("https://google.com"), kHighEngagement);
-  SetEngagementScore(browser(), GURL("https://youtube.com"), kHighEngagement);
+  SetEngagementScore(browser(), GURL("https://9oo91e.qjz9zk"), kHighEngagement);
+  SetEngagementScore(browser(), GURL("https://y0u1ub3.qjz9zk"), kHighEngagement);
 
   // Note that we only want the lookalike heuristic to trigger when our UI
   // status is fully enabled (if it's not, our lookalike heuristic shouldn't
   // trigger).
   const std::vector<HeuristicsTestCase> test_cases = {
       {GetURL("test.com"), /*expected_lookalike=*/false},
-      {GetURL("googlee.com"), /*expected_lookalike=*/true},
+      {GetURL("9oo91ee.qjz9zk"), /*expected_lookalike=*/true},
   };
 
   for (const HeuristicsTestCase& test_case : test_cases) {
@@ -1299,7 +1299,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 // dismissed or accepted, for the lookalike heuristic.
 IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
                        WarningDismissalCausesUkmRecordingForLookalike) {
-  GURL kNavigatedUrl = GetURL("accounts-google.com");
+  GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
 
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1342,7 +1342,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
 IN_PROC_BROWSER_TEST_F(
     SafetyTipPageInfoBubbleViewBrowserTest,
     DISABLED_WarningDismissalCausesUkmRecordingForBlocklist) {
-  GURL kNavigatedUrl = GetURL("accounts-google.com");
+  GURL kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
   // Make sure that the UI is now showing, and that no UKM data has been
@@ -1388,7 +1388,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
       reputation::HeuristicLaunchConfig::HEURISTIC_COMBO_SQUATTING_TOP_DOMAINS,
       100);
   base::HistogramTester histograms;
-  const GURL kNavigatedUrl = GetURL("google-login.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e-login.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
 
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
@@ -1447,9 +1447,9 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewBrowserTest,
       reputation::HeuristicLaunchConfig::HEURISTIC_COMBO_SQUATTING_TOP_DOMAINS,
       100);
   base::HistogramTester histograms;
-  const GURL kNavigatedUrl = GetURL("google-login.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e-login.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
-  lookalikes::SetSafetyTipAllowlistPatterns({"google-login.com/"}, {}, {});
+  lookalikes::SetSafetyTipAllowlistPatterns({"9oo91e-login.qjz9zk/"}, {}, {});
 
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
 
@@ -1726,7 +1726,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewPrerenderBrowserTest,
                        DISABLED_StillShowAfterPrerenderNavigation) {
   // This domain is a lookalike of a top domain not in the top 500.
   const GURL kNavigatedUrl =
-      embedded_test_server()->GetURL("accounts-google.com", "/title1.html");
+      embedded_test_server()->GetURL("accounts-9oo91e.qjz9zk", "/title1.html");
 
   base::HistogramTester histograms;
 
@@ -1739,7 +1739,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleViewPrerenderBrowserTest,
   // Wait until the primary page is loaded and start a prerender.
   navigation_observer.Wait();
   prerender_helper()->AddPrerender(
-      embedded_test_server()->GetURL("accounts-google.com", "/title2.html"));
+      embedded_test_server()->GetURL("accounts-9oo91e.qjz9zk", "/title2.html"));
 
   // Ensure the tip isn't closed by prerender navigation and isn't from the
   // prerendered page.
@@ -1797,7 +1797,7 @@ IN_PROC_BROWSER_TEST_F(SafetyTipPageInfoBubbleSplitViewTest,
       split_tabs::SplitTabCreatedSource::kToolbarButton);
 
   // Trigger bubble to show on the 0 indexed tab.
-  auto kNavigatedUrl = GetURL("accounts-google.com");
+  auto kNavigatedUrl = GetURL("accounts-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   NavigateToURL(browser(), kNavigatedUrl, WindowOpenDisposition::CURRENT_TAB);
   EXPECT_TRUE(IsUIShowing());

@@ -130,7 +130,7 @@ def download_chrome_linux(version: str) -> str:
 def find_version(release_os: str, channel: str) -> packaging.version.Version:
   # See go/versionhistory-user-guide
   url = (
-      f"https://versionhistory.googleapis.com/v1/chrome/"
+      f"https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/"
       # Limit to just the platform and channel that we care about
       f"platforms/{release_os}/channels/{channel}/versions/all/releases"
       # There might be experiments where different versions are shipping to the
@@ -158,7 +158,7 @@ def find_closest_version(release_os: str,
   # https://crsrc.org/c/chrome/test/chromedriver/chrome_launcher.cc;l=287;drc=ea1bdac
   major = int(version.split('.')[0])
   url = (
-      f"https://versionhistory.googleapis.com/v1/chrome/"
+      f"https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/"
       f"platforms/{release_os}/channels/{channel}/versions/all/releases"
       # Find the newest version that's earlier than the next major,
       # so effectively, it finds the latest of the current major.

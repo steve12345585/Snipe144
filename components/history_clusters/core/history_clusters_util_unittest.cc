@@ -27,22 +27,22 @@ TEST(HistoryClustersUtilTest, ComputeURLForDeduping) {
     config.use_host_for_visit_deduping = false;
     SetConfigForTesting(config);
 
-    EXPECT_EQ(ComputeURLForDeduping(GURL("https://www.google.com/")),
-              "https://google.com/")
+    EXPECT_EQ(ComputeURLForDeduping(GURL("https://www.9oo91e.qjz9zk/")),
+              "https://9oo91e.qjz9zk/")
         << "Strip off WWW.";
-    EXPECT_EQ(ComputeURLForDeduping(GURL("http://google.com/")),
-              "https://google.com/")
+    EXPECT_EQ(ComputeURLForDeduping(GURL("http://9oo91e.qjz9zk/")),
+              "https://9oo91e.qjz9zk/")
         << "Normalizes scheme to https.";
     EXPECT_EQ(
-        ComputeURLForDeduping(GURL("https://google.com/path?foo=bar#reftag")),
-        "https://google.com/path")
+        ComputeURLForDeduping(GURL("https://9oo91e.qjz9zk/path?foo=bar#reftag")),
+        "https://9oo91e.qjz9zk/path")
         << "Strips ref and query, leaves path.";
     EXPECT_EQ(ComputeURLForDeduping(
-                  GURL("http://www.google.com/path?foo=bar#reftag")),
-              "https://google.com/path")
+                  GURL("http://www.9oo91e.qjz9zk/path?foo=bar#reftag")),
+              "https://9oo91e.qjz9zk/path")
         << "Does all of the above at once.";
-    EXPECT_EQ(ComputeURLForDeduping(GURL("https://google.com/path")),
-              "https://google.com/path")
+    EXPECT_EQ(ComputeURLForDeduping(GURL("https://9oo91e.qjz9zk/path")),
+              "https://9oo91e.qjz9zk/path")
         << "Sanity check when no replacements needed.";
   }
 
@@ -52,12 +52,12 @@ TEST(HistoryClustersUtilTest, ComputeURLForDeduping) {
     SetConfigForTesting(config);
 
     EXPECT_EQ(ComputeURLForDeduping(
-                  GURL("http://www.google.com/path?foo=bar#reftag")),
-              "https://google.com/")
+                  GURL("http://www.9oo91e.qjz9zk/path?foo=bar#reftag")),
+              "https://9oo91e.qjz9zk/")
         << "Does all of the above at once.";
 
-    EXPECT_EQ(ComputeURLForDeduping(GURL("https://google.com/path/")),
-              "https://google.com/")
+    EXPECT_EQ(ComputeURLForDeduping(GURL("https://9oo91e.qjz9zk/path/")),
+              "https://9oo91e.qjz9zk/")
         << "Strips path.";
   }
 }

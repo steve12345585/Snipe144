@@ -44,7 +44,7 @@ const net::NetworkTrafficAnnotationTag kTrafficAnnotation =
             "to the WebAuthn request, if that request is successful."
           internal {
             contacts {
-              email: "chrome-webauthn@google.com"
+              email: "chrome-webauthn@9oo91e.qjz9zk"
             }
           }
           user_data {

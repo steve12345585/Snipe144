@@ -48,9 +48,9 @@ std::array<uint8_t, kBlockByteSize> DecryptBytes(
 }
 
 // Decrypts the encrypted response
-// (https://developers.google.com/nearby/fast-pair/spec#table1.4) and returns
+// (https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#table1.4) and returns
 // the parsed decrypted response
-// (https://developers.google.com/nearby/fast-pair/spec#table1.3)
+// (https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#table1.3)
 std::optional<DecryptedResponse> ParseDecryptedResponse(
     const std::array<uint8_t, kBlockByteSize>& aes_key_bytes,
     const std::array<uint8_t, kBlockByteSize>& encrypted_response_bytes) {
@@ -116,9 +116,9 @@ std::optional<DecryptedResponse> ParseDecryptedResponse(
 }
 
 // Decrypts the encrypted passkey
-// (https://developers.google.com/nearby/fast-pair/spec#table2.1) and returns
+// (https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#table2.1) and returns
 // the parsed decrypted passkey
-// (https://developers.google.com/nearby/fast-pair/spec#table2.2)
+// (https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#table2.2)
 std::optional<DecryptedPasskey> ParseDecryptedPasskey(
     const std::array<uint8_t, kBlockByteSize>& aes_key_bytes,
     const std::array<uint8_t, kBlockByteSize>& encrypted_passkey_bytes) {

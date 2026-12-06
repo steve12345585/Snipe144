@@ -166,7 +166,7 @@ class MappableBufferTest : public testing::Test {
 #if BUILDFLAG(IS_OZONE)
     // Pixmap backend could fail to allocate because of platform difference
     // But it is expected behaviour, so we cannot fail.
-    // https://chromium-review.googlesource.com/c/chromium/src/+/5348599
+    // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5348599
 #else
     EXPECT_NE(handle.type, gfx::EMPTY_BUFFER);
 #endif

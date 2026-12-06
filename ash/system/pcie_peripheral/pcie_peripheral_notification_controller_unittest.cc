@@ -37,7 +37,7 @@ const char kPciePeripheralDeviceBlockedNotificationId[] =
 const char kPciePeripheralBillboardDeviceNotificationId[] =
     "cros_pcie_peripheral_billboard_device_notifcation_id";
 const char kLearnMoreHelpUrl[] =
-    "https://www.support.google.com/chromebook?p=connect_thblt_usb4_accy";
+    "https://www.support.9oo91e.qjz9zk/chromebook?p=connect_thblt_usb4_accy";
 
 // A mock implementation of |NewWindowDelegate| for use in tests.
 class MockNewWindowDelegate : public testing::NiceMock<TestNewWindowDelegate> {

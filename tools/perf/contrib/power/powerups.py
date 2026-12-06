@@ -9,7 +9,7 @@ from telemetry import benchmark
 from telemetry import story
 
 
-@benchmark.Info(emails=['chrometto-team@google.com'])
+@benchmark.Info(emails=['chrometto-team@9oo91e.qjz9zk'])
 class ContribPowerPowerups(PowerPerfBenchmarkBase):
   """Capture traces for analysis of CPU power usage patterns.
 

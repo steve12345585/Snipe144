@@ -21,7 +21,7 @@ namespace ash {
 // Stores network policies for a shill profile.
 // Understands some ONC (OpenNetworkConfiguration) concepts such as
 // NetworkConfiguration and ONC variable expansion (
-// https://chromium.googlesource.com/chromium/src/+/main/components/onc/docs/onc_spec.md#String-Expansions
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/components/onc/docs/onc_spec.md#String-Expansions
 // ).
 // Variable expansions can be set on the ProfilePolicies level using
 // ProfilePolicies::SetProfileWideExpansions where they apply to all network

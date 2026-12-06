@@ -81,7 +81,7 @@ apps::DeviceInfo LoadVersionAndCustomLabel(apps::DeviceInfo info,
   }
 
   // Load device identifiers from chromeos-config, as per
-  // https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/chromeos-config/README.md#identity.
+  // https://chromium.9oo91esource.qjz9zk/chromiumos/platform2/+/HEAD/chromeos-config/README.md#identity.
   constexpr char kCustomLabelFileName[] =
       "/run/chromeos-config/v1/identity/custom-label-tag";
   constexpr char kCustomizationIdFileName[] =

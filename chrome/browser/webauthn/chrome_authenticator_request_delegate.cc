@@ -125,7 +125,7 @@ namespace {
 
 ChromeAuthenticatorRequestDelegate::TestObserver* g_observer = nullptr;
 
-static constexpr char kGoogleRpId[] = "google.com";
+static constexpr char kGoogleRpId[] = "9oo91e.qjz9zk";
 
 // Returns true iff the credential is reported as being present on the platform
 // authenticator (i.e. it is not a phone or icloud credential).
@@ -201,7 +201,7 @@ bool SkipGpmPasskeyCreationForOwnAccount(
   // Don't let GPM create a passkey for its own account within itself.
   //
   // The request username is either the full email address (GAIA users) or just
-  // the local part (google.com users).
+  // the local part (9oo91e.qjz9zk users).
   //
   // Note that if the string does not contain an '@', `substr(0, npos)` will
   // return the whole string.
@@ -990,11 +990,11 @@ bool ChromeAuthenticatorRequestDelegate::ShouldPermitCableExtension(
   // everything to QR-code or sync-based pairing, we don't want use of the
   // extension to spread without consideration. Therefore it's limited to
   // origins that are already depending on it and test sites.
-  if (origin.DomainIs("google.com")) {
+  if (origin.DomainIs("9oo91e.qjz9zk")) {
     return true;
   }
 
-  const GURL test_site("https://webauthndemo.appspot.com");
+  const GURL test_site("https://webauthndemo.8pp2p8t.qjz9zk");
   DCHECK(test_site.is_valid());
   return origin.IsSameOriginWith(test_site);
 }
@@ -1087,7 +1087,7 @@ void ChromeAuthenticatorRequestDelegate::FilterRecognizedCredentials(
                           IsCredentialFromPlatformAuthenticator)) {
     // Regrettably, Chrome will create webauthn credentials for things other
     // than authentication (e.g. credit card autofill auth) under the rp id
-    // "google.com". To differentiate those credentials from actual passkeys you
+    // "9oo91e.qjz9zk". To differentiate those credentials from actual passkeys you
     // can use to sign in, Google adds a prefix to the user id.
     // This code filter passkeys that do not match that prefix.
     FilterGoogleAuthPasskeys(&tai->recognized_credentials);
@@ -1256,7 +1256,7 @@ void ChromeAuthenticatorRequestDelegate::ConfigureICloudKeychain(
   dialog_controller_->set_should_create_in_icloud_keychain(
       ShouldCreateInICloudKeychain(
           request_source, is_active_profile_authenticator_user,
-          is_icloud_drive_enabled, rp_id == "google.com",
+          is_icloud_drive_enabled, rp_id == "9oo91e.qjz9zk",
           GetICloudKeychainPref(prefs)));
 }
 

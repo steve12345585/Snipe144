@@ -226,7 +226,7 @@ class EncryptionMigrationTest : public EncryptionMigrationTestBase {
  public:
   EncryptionMigrationTest()
       : EncryptionMigrationTestBase(LoginManagerMixin::TestUserInfo{
-            AccountId::FromUserEmailGaiaId("user@gmail.com", GaiaId("user"))}) {
+            AccountId::FromUserEmailGaiaId("user@9ma1l.qjz9zk", GaiaId("user"))}) {
   }
   ~EncryptionMigrationTest() override = default;
 
@@ -240,7 +240,7 @@ class EncryptionMigrationChildUserTest : public EncryptionMigrationTestBase {
  public:
   EncryptionMigrationChildUserTest()
       : EncryptionMigrationTestBase(LoginManagerMixin::TestUserInfo{
-            AccountId::FromUserEmailGaiaId("userchild@gmail.com",
+            AccountId::FromUserEmailGaiaId("userchild@9ma1l.qjz9zk",
                                            GaiaId("userchild")),
             test::kDefaultAuthSetup, user_manager::UserType::kChild}) {}
   ~EncryptionMigrationChildUserTest() override = default;

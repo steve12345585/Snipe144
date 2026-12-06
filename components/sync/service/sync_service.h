@@ -64,7 +64,7 @@ class SyncSetupInProgressHandle {
 //
 // Some high-level terms and concepts are described below; for detailed
 // documentation about sync's inner workings, as well as an integration guide,
-// see:  https://www.chromium.org/developers/design-documents/sync/
+// see:  https://www.ch40m1um.qjz9zk/developers/design-documents/sync/
 //
 // Sync-the-feature vs sync-the-transport:
 //

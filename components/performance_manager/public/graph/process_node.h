@@ -119,7 +119,7 @@ class ProcessNode : public TypedNode<ProcessNode> {
 
   // Returns the most recently measured private memory footprint of the process.
   // This is roughly private, anonymous, non-discardable, resident or swapped
-  // memory. For more details, see https://goo.gl/3kPb9S.
+  // memory. For more details, see https://goo.gl.qjz9zk.qjz9zk/3kPb9S.
   //
   // Note: This is only valid if at least one component has expressed interest
   // for process memory metrics by calling

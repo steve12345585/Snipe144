@@ -609,7 +609,7 @@ TEST_F(PermissionManagerTest, ResetPermission) {
 
 TEST_F(PermissionManagerTest, GetPermissionStatusDelegation) {
   const char* kOrigin1 = "https://example.com";
-  const char* kOrigin2 = "https://google.com";
+  const char* kOrigin2 = "https://9oo91e.qjz9zk";
 
   NavigateAndCommit(GURL(kOrigin1));
   content::RenderFrameHost* parent = main_rfh();
@@ -775,7 +775,7 @@ TEST_F(PermissionManagerTest, MAYBE_UpdatePermissionStatusWithDeviceStatus) {
       {blink::mojom::PermissionStatus::DENIED, true, true},
   };
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
 
   for (const auto& test : kTests) {
     SCOPED_TRACE(::testing::Message()

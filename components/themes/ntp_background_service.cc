@@ -32,10 +32,10 @@ namespace {
 constexpr char kCollectionsBaseUrlCmdlineSwitch[] = "collections-base-url";
 
 // The default base URL to download prod collections.
-constexpr char kCollectionsBaseUrl[] = "https://clients3.google.com";
+constexpr char kCollectionsBaseUrl[] = "https://clients3.9oo91e.qjz9zk";
 
 // The default base URL to download alpha collections.
-constexpr char kAlphaCollectionsBaseUrl[] = "https://clients5.google.com";
+constexpr char kAlphaCollectionsBaseUrl[] = "https://clients5.9oo91e.qjz9zk";
 
 // The MIME type of the POST data sent to the server.
 constexpr char kProtoMimeType[] = "application/x-protobuf";
@@ -118,7 +118,7 @@ void NtpBackgroundService::FetchCollectionInfo(
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-            email: "chrome-desktop-ntp@google.com"
+            email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -320,7 +320,7 @@ void NtpBackgroundService::VerifyImageURL(
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-            email: "chrome-desktop-ntp@google.com"
+            email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -488,7 +488,7 @@ void NtpBackgroundService::FetchNextCollectionImage(
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-            email: "chrome-desktop-ntp@google.com"
+            email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -594,7 +594,7 @@ void NtpBackgroundService::FetchCollectionImageInfoInternal(
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-            email: "chrome-desktop-ntp@google.com"
+            email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           user_data {

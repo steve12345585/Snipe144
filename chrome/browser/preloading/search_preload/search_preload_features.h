@@ -47,13 +47,13 @@ extern const base::FeatureParam<bool> kDsePreload2OnPressTouchDown;
 // Corresponds to `SearchNavigationPrefetch.allow_incognito`.
 //
 // For more details, see
-// https://docs.google.com/document/d/1f4dcNYP3O_Ft4yMmC42ETxGC5lM7YF5FDbEgnxUua7M/edit?tab=t.38v8gca76tmi
+// https://docs.9oo91e.qjz9zk/document/d/1f4dcNYP3O_Ft4yMmC42ETxGC5lM7YF5FDbEgnxUua7M/edit?tab=t.38v8gca76tmi
 BASE_DECLARE_FEATURE(kDsePreload2OnPressIncognito);
 
 // Enables on-suggest prefetch for non default match.
 //
 // For more details, see
-// https://docs.google.com/document/d/1f4dcNYP3O_Ft4yMmC42ETxGC5lM7YF5FDbEgnxUua7M/edit?tab=t.38v8gca76tmi
+// https://docs.9oo91e.qjz9zk/document/d/1f4dcNYP3O_Ft4yMmC42ETxGC5lM7YF5FDbEgnxUua7M/edit?tab=t.38v8gca76tmi
 BASE_DECLARE_FEATURE(kDsePreload2OnSuggestNonDefalutMatch);
 
 // Returns true iff we should enter DsePreload2 code path.

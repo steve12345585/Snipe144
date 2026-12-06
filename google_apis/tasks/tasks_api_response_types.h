@@ -22,7 +22,7 @@ class Value;
 
 namespace google_apis::tasks {
 
-// https://developers.google.com/tasks/reference/rest/v1/tasklists
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasklists
 class TaskList {
  public:
   TaskList();
@@ -78,7 +78,7 @@ class TaskLists {
   std::vector<std::unique_ptr<TaskList>> items_;
 };
 
-// https://developers.google.com/tasks/reference/rest/v1/tasks (see "links[]*").
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks (see "links[]*").
 class TaskLink {
  public:
   // Type of the link.
@@ -104,7 +104,7 @@ class TaskLink {
   Type type_ = Type::kUnknown;
 };
 
-// https://developers.google.com/tasks/reference/rest/v1/tasks (see
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks (see
 // "assignmentInfo").
 class TaskAssignmentInfo {
  public:
@@ -137,7 +137,7 @@ class TaskAssignmentInfo {
   SurfaceType surface_type_ = SurfaceType::kUnknown;
 };
 
-// https://developers.google.com/tasks/reference/rest/v1/tasks
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks
 class Task {
  public:
   Task();

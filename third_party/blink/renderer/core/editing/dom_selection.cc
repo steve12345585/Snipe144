@@ -187,7 +187,7 @@ String DOMSelection::type() const {
     return String();
   // This is a WebKit DOM extension, incompatible with an IE extension
   // IE has this same attribute, but returns "none", "text" and "control"
-  // http://msdn.microsoft.com/en-us/library/ms534692(VS.85).aspx
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/ms534692(VS.85).aspx
   if (rangeCount() == 0)
     return "None";
   // Do not use isCollapsed() here. We'd like to return "Range" for

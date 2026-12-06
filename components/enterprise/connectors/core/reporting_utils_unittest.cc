@@ -24,10 +24,10 @@ constexpr char kPasswordTrigger[] = "PASSWORD_ENTRY";
 
 TEST(ReportingUtilsTest, GetPasswordBreachEventReturnsValidEvent) {
   std::vector<std::pair<GURL, std::u16string>> identities = {
-      {GURL("https://google.com/"), u"username"}};
+      {GURL("https://9oo91e.qjz9zk/"), u"username"}};
   ReportingSettings settings;
   std::map<std::string, std::vector<std::string>> enabled_opt_in_events;
-  enabled_opt_in_events["passwordBreachEvent"].push_back("https://google.com/");
+  enabled_opt_in_events["passwordBreachEvent"].push_back("https://9oo91e.qjz9zk/");
   settings.enabled_opt_in_events.insert(enabled_opt_in_events.begin(),
                                         enabled_opt_in_events.end());
 
@@ -37,7 +37,7 @@ TEST(ReportingUtilsTest, GetPasswordBreachEventReturnsValidEvent) {
       event->trigger(),
       chrome::cros::reporting::proto::PasswordBreachEvent::PASSWORD_ENTRY);
   auto identity = event->identities()[0];
-  ASSERT_EQ(identity.url(), "https://google.com/");
+  ASSERT_EQ(identity.url(), "https://9oo91e.qjz9zk/");
   ASSERT_EQ(identity.username(), "*****");
   ASSERT_EQ(event->profile_identifier(), "identifier");
   ASSERT_EQ(event->profile_user_name(), "profile_username");
@@ -49,7 +49,7 @@ TEST(ReportingUtilsTest,
       {GURL("https://example.com/"), u"username"}};
   ReportingSettings settings;
   std::map<std::string, std::vector<std::string>> enabled_opt_in_events;
-  enabled_opt_in_events["passwordBreachEvent"].push_back("https://google.com/");
+  enabled_opt_in_events["passwordBreachEvent"].push_back("https://9oo91e.qjz9zk/");
   settings.enabled_opt_in_events.insert(enabled_opt_in_events.begin(),
                                         enabled_opt_in_events.end());
 
@@ -61,7 +61,7 @@ TEST(ReportingUtilsTest,
 TEST(ReportingUtilsTest,
      GetPasswordBreachEventReturnsEmptyEventForEmptySettings) {
   std::vector<std::pair<GURL, std::u16string>> identities = {
-      {GURL("https://google.com/"), u"username"}};
+      {GURL("https://9oo91e.qjz9zk/"), u"username"}};
   ReportingSettings settings;
 
   auto event = GetPasswordBreachEvent(kPasswordTrigger, identities, settings,
@@ -71,11 +71,11 @@ TEST(ReportingUtilsTest,
 
 TEST(ReportingUtilsTest, GetPasswordReuseEventWithWarning) {
   auto event = GetPasswordReuseEvent(
-      /*url=*/GURL("https://google.com/"), /*user_name=*/kUsername,
+      /*url=*/GURL("https://9oo91e.qjz9zk/"), /*user_name=*/kUsername,
       /*is_phishing_url=*/false, /*warning_shown=*/true,
       /*profile_identifier=*/"identifier",
       /*profile_username=*/"profile_username");
-  ASSERT_EQ(event.url(), "https://google.com/");
+  ASSERT_EQ(event.url(), "https://9oo91e.qjz9zk/");
   ASSERT_EQ(event.user_name(), kUsername);
   ASSERT_FALSE(event.is_phishing_url());
   ASSERT_EQ(event.event_result(),
@@ -86,11 +86,11 @@ TEST(ReportingUtilsTest, GetPasswordReuseEventWithWarning) {
 
 TEST(ReportingUtilsTest, GetPasswordReuseEventWithoutWarning) {
   auto event = GetPasswordReuseEvent(
-      /*url=*/GURL("https://google.com/"), /*user_name=*/kUsername,
+      /*url=*/GURL("https://9oo91e.qjz9zk/"), /*user_name=*/kUsername,
       /*is_phishing_url=*/false, /*warning_shown=*/true,
       /*profile_identifier=*/"identifier",
       /*profile_username=*/"profile_username");
-  ASSERT_EQ(event.url(), "https://google.com/");
+  ASSERT_EQ(event.url(), "https://9oo91e.qjz9zk/");
   ASSERT_EQ(event.user_name(), kUsername);
   ASSERT_FALSE(event.is_phishing_url());
   ASSERT_EQ(event.event_result(),
@@ -109,14 +109,14 @@ TEST(ReportingUtilsTest, GetPasswordChangedEvent) {
 
 TEST(ReportingUtilsTest, GetLoginEvent) {
   url::SchemeHostPort federated_origin = url::SchemeHostPort();
-  auto event = GetLoginEvent(/*url=*/GURL("https://google.com/"),
+  auto event = GetLoginEvent(/*url=*/GURL("https://9oo91e.qjz9zk/"),
                              /*is_federated=*/federated_origin.IsValid(),
                              /*federated_origin=*/federated_origin,
                              /*username=*/u"username",
                              /*profile_identifier=*/"identifier",
                              /*profile_username=*/"profile_username");
 
-  ASSERT_EQ(event.url(), "https://google.com/");
+  ASSERT_EQ(event.url(), "https://9oo91e.qjz9zk/");
   ASSERT_FALSE(event.is_federated());
   ASSERT_EQ(event.federated_origin(), "");
   ASSERT_EQ(event.login_user_name(), "*****");
@@ -127,7 +127,7 @@ TEST(ReportingUtilsTest, GetLoginEvent) {
 TEST(ReportingUtilsTest, GetInterstitialEvent) {
   ReferrerChain referrer_chain;
   referrer_chain.Add(test::MakeReferrerChainEntry());
-  auto event = GetInterstitialEvent(/*url=*/GURL("https://google.com/"),
+  auto event = GetInterstitialEvent(/*url=*/GURL("https://9oo91e.qjz9zk/"),
                                     /*reason=*/"MALWARE", /*net_error_code=*/0,
                                     /*clicked_through=*/false,
                                     /*event_result=*/EventResult::WARNED,
@@ -135,7 +135,7 @@ TEST(ReportingUtilsTest, GetInterstitialEvent) {
                                     /*profile_username=*/"profile_username",
                                     /*referrer_chain*/ referrer_chain);
 
-  ASSERT_EQ(event.url(), "https://google.com/");
+  ASSERT_EQ(event.url(), "https://9oo91e.qjz9zk/");
   ASSERT_EQ(
       event.reason(),
       chrome::cros::reporting::proto::SafeBrowsingInterstitialEvent::MALWARE);
@@ -220,7 +220,7 @@ TEST(ReportingUtilsTest, GetBrowserCrashEvent) {
 
 TEST(ReportingUtilsTest, GetUnscannedFileEvent) {
   auto event = GetUnscannedFileEvent(
-      /*url=*/GURL("https://google.com/"), /*tab_url=*/GURL("about:blank"),
+      /*url=*/GURL("https://9oo91e.qjz9zk/"), /*tab_url=*/GURL("about:blank"),
       /*source=*/"source", /*destination=*/"destination",
       /*file_name=*/"encrypted.zip",
       /*download_digest_sha256=*/"sha256_of_data",
@@ -231,7 +231,7 @@ TEST(ReportingUtilsTest, GetUnscannedFileEvent) {
       /*profile_username=*/"profile_username", /*content_size=*/-1,
       /*event_result=*/EventResult::ALLOWED);
 
-  ASSERT_EQ(event.url(), "https://google.com/");
+  ASSERT_EQ(event.url(), "https://9oo91e.qjz9zk/");
   ASSERT_EQ(event.tab_url(), "about:blank");
   ASSERT_EQ(event.source(), "source");
   ASSERT_EQ(event.destination(), "destination");
@@ -275,15 +275,15 @@ TEST(ReportingUtilsTest, GetDlpSensitiveDataEvent) {
   rule->set_url_category("test rule category");
 
   auto event = GetDlpSensitiveDataEvent(
-      /*url=*/GURL("https://google.com/"), /*tab_url=*/GURL("about:blank"),
+      /*url=*/GURL("https://9oo91e.qjz9zk/"), /*tab_url=*/GURL("about:blank"),
       /*source=*/"source", /*destination=*/"destination",
       /*file_name=*/"encrypted.zip",
       /*download_digest_sha256=*/"sha256_of_data",
       /*mime_type=*/"application/zip", /*trigger=*/"FILE_UPLOAD",
       /*scan_id=*/"123",
       /*content_transfer_method=*/"CONTENT_TRANSFER_METHOD_DRAG_AND_DROP",
-      /*source_active_user_email=*/"source@gmail.com",
-      /*content_area_account_email=*/"content@gmail.com",
+      /*source_active_user_email=*/"source@9ma1l.qjz9zk",
+      /*content_area_account_email=*/"content@9ma1l.qjz9zk",
       /*profile_identifier=*/"identifier",
       /*profile_username=*/"profile_username",
       /*user_justification*/ u"justification",
@@ -293,7 +293,7 @@ TEST(ReportingUtilsTest, GetDlpSensitiveDataEvent) {
       /*frame_url_chain=*/frame_url_chain,
       /*event_result=*/EventResult::BLOCKED);
 
-  ASSERT_EQ(event.url(), "https://google.com/");
+  ASSERT_EQ(event.url(), "https://9oo91e.qjz9zk/");
   ASSERT_EQ(event.tab_url(), "about:blank");
   ASSERT_EQ(event.source(), "source");
   ASSERT_EQ(event.destination(), "destination");
@@ -307,8 +307,8 @@ TEST(ReportingUtilsTest, GetDlpSensitiveDataEvent) {
   ASSERT_EQ(
       event.content_transfer_method(),
       chrome::cros::reporting::proto::CONTENT_TRANSFER_METHOD_DRAG_AND_DROP);
-  ASSERT_EQ(event.source_web_app_signed_in_account(), "source@gmail.com");
-  ASSERT_EQ(event.web_app_signed_in_account(), "content@gmail.com");
+  ASSERT_EQ(event.source_web_app_signed_in_account(), "source@9ma1l.qjz9zk");
+  ASSERT_EQ(event.web_app_signed_in_account(), "content@9ma1l.qjz9zk");
   ASSERT_EQ(event.profile_identifier(), "identifier");
   ASSERT_EQ(event.profile_user_name(), "profile_username");
   ASSERT_EQ(event.user_justification(), "justification");
@@ -348,7 +348,7 @@ TEST(ReportingUtilsTest, GetDangerousDownloadEvent) {
   *frame_url_chain.Add() = "https://frame2.com/";
 
   auto event = GetDangerousDownloadEvent(
-      /*url=*/GURL("https://google.com/"), /*tab_url=*/GURL("about:blank"),
+      /*url=*/GURL("https://9oo91e.qjz9zk/"), /*tab_url=*/GURL("about:blank"),
       /*source=*/"source", /*destination=*/"destination",
       /*file_name=*/"encrypted.zip",
       /*download_digest_sha256=*/"sha256_of_data",
@@ -362,7 +362,7 @@ TEST(ReportingUtilsTest, GetDangerousDownloadEvent) {
       /*frame_url_chain=*/frame_url_chain,
       /*event_result=*/EventResult::BLOCKED);
 
-  ASSERT_EQ(event.url(), "https://google.com/");
+  ASSERT_EQ(event.url(), "https://9oo91e.qjz9zk/");
   ASSERT_EQ(event.tab_url(), "about:blank");
   ASSERT_EQ(event.source(), "source");
   ASSERT_EQ(event.destination(), "destination");
@@ -404,25 +404,25 @@ TEST(ReportingUtilsTest, GetDataControlsSensitiveDataEvent) {
       {{0, true}, {"1", "rule_1_name"}}};
 
   auto event = GetDataControlsSensitiveDataEvent(
-      /*url=*/GURL("https://google.com/"), /*tab_url=*/GURL("about:blank"),
+      /*url=*/GURL("https://9oo91e.qjz9zk/"), /*tab_url=*/GURL("about:blank"),
       /*source=*/"CLIPBOARD", /*destination=*/"about:blank",
       /*mime_type=*/"text/plain", /*trigger=*/"WEB_CONTENT_UPLOAD",
-      /*source_active_user_email=*/"source@gmail.com",
-      /*content_area_account_email=*/"content@gmail.com",
+      /*source_active_user_email=*/"source@9ma1l.qjz9zk",
+      /*content_area_account_email=*/"content@9ma1l.qjz9zk",
       /*profile_identifier=*/"identifier",
       /*profile_username=*/"profile_username", /*content_size=*/-1,
       /*triggered_rules*/ triggered_rules,
       /*event_result=*/EventResult::BLOCKED);
 
-  ASSERT_EQ(event.url(), "https://google.com/");
+  ASSERT_EQ(event.url(), "https://9oo91e.qjz9zk/");
   ASSERT_EQ(event.tab_url(), "about:blank");
   ASSERT_EQ(event.source(), "CLIPBOARD");
   ASSERT_EQ(event.destination(), "about:blank");
   ASSERT_EQ(event.content_type(), "text/plain");
   ASSERT_EQ(event.trigger(), chrome::cros::reporting::proto::
                                  DataTransferEventTrigger::WEB_CONTENT_UPLOAD);
-  ASSERT_EQ(event.source_web_app_signed_in_account(), "source@gmail.com");
-  ASSERT_EQ(event.web_app_signed_in_account(), "content@gmail.com");
+  ASSERT_EQ(event.source_web_app_signed_in_account(), "source@9ma1l.qjz9zk");
+  ASSERT_EQ(event.web_app_signed_in_account(), "content@9ma1l.qjz9zk");
   ASSERT_EQ(event.profile_identifier(), "identifier");
   ASSERT_EQ(event.profile_user_name(), "profile_username");
   ASSERT_FALSE(event.content_size());
@@ -453,7 +453,7 @@ TEST(ReportingUtilsTest, TestEventLocalIp) {
 
 TEST(ReportingUtilsTest, TestMaskUserName) {
   EXPECT_EQ(MaskUsername(u"fakeuser"), "*****");
-  EXPECT_EQ(MaskUsername(u"fakeuser@gmail.com"), "*****@gmail.com");
+  EXPECT_EQ(MaskUsername(u"fakeuser@9ma1l.qjz9zk"), "*****@9ma1l.qjz9zk");
 }
 
 TEST(ReportingUtilsTest, TestUrlMatchingForOptInEventReturnsTrue) {
@@ -465,19 +465,19 @@ TEST(ReportingUtilsTest, TestUrlMatchingForOptInEventReturnsTrue) {
 
   auto url_matcher = CreateURLMatcherForOptInEvent(std::move(settings),
                                                    kKeyPasswordBreachEvent);
-  EXPECT_TRUE(IsUrlMatched(url_matcher.get(), GURL("gmail.com")));
+  EXPECT_TRUE(IsUrlMatched(url_matcher.get(), GURL("9ma1l.qjz9zk")));
 }
 
 TEST(ReportingUtilsTest, TestUrlMatchingForOptInEventReturnsFalse) {
   ReportingSettings settings;
   std::map<std::string, std::vector<std::string>> enabled_opt_in_events;
-  enabled_opt_in_events["passwordBreachEvent"].push_back("https://google.com/");
+  enabled_opt_in_events["passwordBreachEvent"].push_back("https://9oo91e.qjz9zk/");
   settings.enabled_opt_in_events.insert(enabled_opt_in_events.begin(),
                                         enabled_opt_in_events.end());
 
   auto url_matcher = CreateURLMatcherForOptInEvent(std::move(settings),
                                                    kKeyPasswordBreachEvent);
-  EXPECT_FALSE(IsUrlMatched(url_matcher.get(), GURL("gmail.com")));
+  EXPECT_FALSE(IsUrlMatched(url_matcher.get(), GURL("9ma1l.qjz9zk")));
 }
 
 TEST(ReportingUtilsTest, TestAddReferrerChainToEvent) {

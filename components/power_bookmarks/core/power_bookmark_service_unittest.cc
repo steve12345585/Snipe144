@@ -137,7 +137,7 @@ TEST_F(PowerBookmarkServiceTest, GetPowersForURL) {
   EXPECT_CALL(success_cb, Run(IsTrue()));
 
   service()->CreatePower(
-      MakePower(GURL("https://google.com"),
+      MakePower(GURL("https://9oo91e.qjz9zk"),
                 sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK),
       success_cb.Get());
   RunUntilIdle();
@@ -146,7 +146,7 @@ TEST_F(PowerBookmarkServiceTest, GetPowersForURL) {
   EXPECT_CALL(powers_cb, Run(SizeIs(1)));
 
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED, powers_cb.Get());
   RunUntilIdle();
 }
@@ -155,14 +155,14 @@ TEST_F(PowerBookmarkServiceTest, GetPowerOverviewsForType) {
   base::MockCallback<SuccessCallback> success_cb;
   EXPECT_CALL(success_cb, Run(IsTrue()));
   service()->CreatePower(
-      MakePower(GURL("https://google.com"),
+      MakePower(GURL("https://9oo91e.qjz9zk"),
                 sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK),
       success_cb.Get());
   RunUntilIdle();
 
   EXPECT_CALL(success_cb, Run(IsTrue()));
   service()->CreatePower(
-      MakePower(GURL("https://google.com"),
+      MakePower(GURL("https://9oo91e.qjz9zk"),
                 sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK),
       success_cb.Get());
   RunUntilIdle();
@@ -273,7 +273,7 @@ TEST_F(PowerBookmarkServiceTest, CreatePower) {
   EXPECT_CALL(cb, Run(IsTrue()));
 
   service()->CreatePower(
-      MakePower(GURL("https://google.com"),
+      MakePower(GURL("https://9oo91e.qjz9zk"),
                 sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK),
       cb.Get());
   RunUntilIdle();
@@ -293,7 +293,7 @@ TEST_F(PowerBookmarkServiceTest, CreatePower) {
         ASSERT_FALSE(powers[0]->time_modified().is_null());
       });
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED,
       std::move(powers_cb));
   RunUntilIdle();
@@ -302,7 +302,7 @@ TEST_F(PowerBookmarkServiceTest, CreatePower) {
 TEST_F(PowerBookmarkServiceTest, ShouldNotCreatePowerIfPresent) {
   base::MockCallback<SuccessCallback> cb;
   EXPECT_CALL(cb, Run(IsTrue()));
-  auto power1 = MakePower(GURL("https://google.com"),
+  auto power1 = MakePower(GURL("https://9oo91e.qjz9zk"),
                           sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK);
   auto power2 = power1->Clone();
   service()->CreatePower(std::move(power1), cb.Get());
@@ -323,7 +323,7 @@ TEST_F(PowerBookmarkServiceTest, ShouldNotCreatePowerIfPresent) {
         ASSERT_FALSE(powers[0]->time_modified().is_null());
       });
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED,
       std::move(powers_cb));
   RunUntilIdle();
@@ -332,7 +332,7 @@ TEST_F(PowerBookmarkServiceTest, ShouldNotCreatePowerIfPresent) {
 TEST_F(PowerBookmarkServiceTest, CreatePowerShouldNotUpdateTimeIfPresent) {
   base::MockCallback<SuccessCallback> cb;
   EXPECT_CALL(cb, Run(IsTrue()));
-  auto power1 = MakePower(GURL("https://google.com"),
+  auto power1 = MakePower(GURL("https://9oo91e.qjz9zk"),
                           sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK);
   base::Time time = base::Time::FromDeltaSinceWindowsEpoch(base::Days(1));
   power1->set_time_added(time);
@@ -347,7 +347,7 @@ TEST_F(PowerBookmarkServiceTest, CreatePowerShouldNotUpdateTimeIfPresent) {
         ASSERT_EQ(time, powers[0]->time_modified());
       });
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED,
       std::move(powers_cb));
   RunUntilIdle();
@@ -356,7 +356,7 @@ TEST_F(PowerBookmarkServiceTest, CreatePowerShouldNotUpdateTimeIfPresent) {
 TEST_F(PowerBookmarkServiceTest, UpdatePower) {
   base::MockCallback<SuccessCallback> cb;
   EXPECT_CALL(cb, Run(IsTrue()));
-  auto power1 = MakePower(GURL("https://google.com"),
+  auto power1 = MakePower(GURL("https://9oo91e.qjz9zk"),
                           sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK);
   auto power2 = power1->Clone();
   service()->CreatePower(std::move(power1), cb.Get());
@@ -380,7 +380,7 @@ TEST_F(PowerBookmarkServiceTest, UpdatePower) {
         ASSERT_FALSE(powers[0]->time_modified().is_null());
       });
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED,
       std::move(powers_cb));
   RunUntilIdle();
@@ -390,7 +390,7 @@ TEST_F(PowerBookmarkServiceTest, ShouldNotUpdatePowerIfNotPresent) {
   base::MockCallback<SuccessCallback> cb;
   EXPECT_CALL(cb, Run(IsFalse()));
   service()->UpdatePower(
-      MakePower(GURL("https://google.com"),
+      MakePower(GURL("https://9oo91e.qjz9zk"),
                 sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK),
       cb.Get());
   RunUntilIdle();
@@ -404,7 +404,7 @@ TEST_F(PowerBookmarkServiceTest, ShouldNotUpdatePowerIfNotPresent) {
         ASSERT_EQ(0u, powers.size());
       });
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED,
       std::move(powers_cb));
   RunUntilIdle();
@@ -415,7 +415,7 @@ TEST_F(PowerBookmarkServiceTest, DeletePower) {
   EXPECT_CALL(success_cb, Run(IsTrue()));
 
   base::Uuid guid = base::Uuid::GenerateRandomV4();
-  auto power = MakePower(GURL("https://google.com"),
+  auto power = MakePower(GURL("https://9oo91e.qjz9zk"),
                          sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK);
   power->set_guid(guid);
   service()->CreatePower(std::move(power), success_cb.Get());
@@ -424,7 +424,7 @@ TEST_F(PowerBookmarkServiceTest, DeletePower) {
   base::MockCallback<PowersCallback> powers_cb;
   EXPECT_CALL(powers_cb, Run(SizeIs(1)));
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED, powers_cb.Get());
   RunUntilIdle();
 
@@ -437,7 +437,7 @@ TEST_F(PowerBookmarkServiceTest, DeletePower) {
 
   EXPECT_CALL(powers_cb, Run(SizeIs(0)));
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED, powers_cb.Get());
   RunUntilIdle();
 }
@@ -447,14 +447,14 @@ TEST_F(PowerBookmarkServiceTest, DeletePowersForURL) {
   EXPECT_CALL(success_cb, Run(IsTrue()));
 
   service()->CreatePower(
-      MakePower(GURL("https://google.com"),
+      MakePower(GURL("https://9oo91e.qjz9zk"),
                 sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK),
       success_cb.Get());
   RunUntilIdle();
 
   EXPECT_CALL(success_cb, Run(IsTrue()));
   service()->CreatePower(
-      MakePower(GURL("https://google.com"),
+      MakePower(GURL("https://9oo91e.qjz9zk"),
                 sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK),
       success_cb.Get());
   RunUntilIdle();
@@ -463,13 +463,13 @@ TEST_F(PowerBookmarkServiceTest, DeletePowersForURL) {
   EXPECT_CALL(powers_cb, Run(SizeIs(2)));
 
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED, powers_cb.Get());
   RunUntilIdle();
 
   EXPECT_CALL(success_cb, Run(IsTrue()));
   service()->DeletePowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED,
       success_cb.Get());
   RunUntilIdle();
@@ -485,7 +485,7 @@ TEST_F(PowerBookmarkServiceTest, DeletePowersForURL) {
 
   EXPECT_CALL(powers_cb, Run(SizeIs(0)));
   service()->GetPowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_UNSPECIFIED, powers_cb.Get());
   RunUntilIdle();
 }
@@ -499,7 +499,7 @@ TEST_F(PowerBookmarkServiceTest, ObserverCalled) {
   EXPECT_CALL(success_cb, Run(IsTrue()));
 
   base::Uuid guid = base::Uuid::GenerateRandomV4();
-  auto power = MakePower(GURL("https://google.com"),
+  auto power = MakePower(GURL("https://9oo91e.qjz9zk"),
                          sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK);
   power->set_guid(guid);
   auto power2 = power->Clone();
@@ -515,7 +515,7 @@ TEST_F(PowerBookmarkServiceTest, ObserverCalled) {
   EXPECT_CALL(obs, OnPowersChanged());
   EXPECT_CALL(success_cb, Run(IsTrue()));
   service()->DeletePowersForURL(
-      GURL("https://google.com"),
+      GURL("https://9oo91e.qjz9zk"),
       sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK, success_cb.Get());
   RunUntilIdle();
 

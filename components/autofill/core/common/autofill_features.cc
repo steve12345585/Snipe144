@@ -704,7 +704,7 @@ BASE_FEATURE_PARAM(int,
 // param. We are logging information of field types, autofill status and
 // forms with a defined sampling rate of 10% on sessions.
 // Autofill FormSummary/FieldInfo UKM schema:
-// https://docs.google.com/document/d/1ZH0JbL6bES3cD4KqZWsGR6n8I-rhnkx6no6nQOgYq5w/.
+// https://docs.9oo91e.qjz9zk/document/d/1ZH0JbL6bES3cD4KqZWsGR6n8I-rhnkx6no6nQOgYq5w/.
 BASE_FEATURE(kAutofillLogUKMEventsWithSamplingOnSession,
              base::FEATURE_ENABLED_BY_DEFAULT);
 BASE_FEATURE_PARAM(int,

@@ -648,7 +648,7 @@ TEST_F(FilePathWatcherTest, WindowsBufferOverflow) {
         2;
 
     // The max size that's allowed for network drives:
-    // https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-readdirectorychangesw#remarks.
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winbase/nf-winbase-readdirectorychangesw#remarks.
     const size_t kMaxBufferSize = 64 * 1024;
 
     for (size_t bytes_in_buffer = 0; bytes_in_buffer < kMaxBufferSize;

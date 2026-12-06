@@ -76,7 +76,7 @@ class SyncHandlerTest : public ChromeRenderViewHostTestHarness {
 
   AccountInfo CreateTestSyncAccount() {
     auto account_info = identity_test_env()->MakePrimaryAccountAvailable(
-        "user@gmail.com", signin::ConsentLevel::kSync);
+        "user@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
     ON_CALL(*sync_service(), HasSyncConsent).WillByDefault(Return(true));
     ON_CALL(*sync_service()->GetMockUserSettings(),
             IsInitialSyncFeatureSetupComplete())

@@ -61,59 +61,59 @@ TEST_F(DevToolsUIBindingsTest, SanitizeFrontendURL) {
       {"devtools://devtools/?remoteBase="
        "http://example.com:1234/remote-base#hash",
        "devtools://devtools/?remoteBase="
-       "https://chrome-devtools-frontend.appspot.com/"
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/"
        "serve_file//#hash"},
       {"devtools://devtools/?ws=1%26evil%3dtrue",
        "devtools://devtools/?ws=1%26evil%3dtrue"},
       {"devtools://devtools/?ws=encoded-ok'",
        "devtools://devtools/?ws=encoded-ok%27"},
       {"devtools://devtools/?remoteBase="
-       "https://chrome-devtools-frontend.appspot.com/some/path/"
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/some/path/"
        "@123719741873/more/path.html",
        "devtools://devtools/?remoteBase="
-       "https://chrome-devtools-frontend.appspot.com/serve_file/path/"},
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_file/path/"},
       {"devtools://devtools/?remoteBase="
-       "https://chrome-devtools-frontend.appspot.com/serve_file/"
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_file/"
        "@123719741873/inspector.html%3FdebugFrontend%3Dfalse",
        "devtools://devtools/?remoteBase="
-       "https://chrome-devtools-frontend.appspot.com/serve_file/"
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_file/"
        "@123719741873/"},
       {"devtools://devtools/bundled/inspector.html?"
-       "&remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/"
+       "&remoteBase=https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_file/"
        "@b4907cc5d602ff470740b2eb6344b517edecb7b9/&can_dock=true",
        "devtools://devtools/bundled/inspector.html?"
-       "remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/"
+       "remoteBase=https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_file/"
        "@b4907cc5d602ff470740b2eb6344b517edecb7b9/&can_dock=true"},
       {"devtools://devtools/?remoteFrontendUrl="
-       "https://chrome-devtools-frontend.appspot.com/serve_rev/"
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_rev/"
        "@12345/inspector.html%3FdebugFrontend%3Dfalse",
        "devtools://devtools/?remoteFrontendUrl="
-       "https%3A%2F%2Fchrome-devtools-frontend.appspot.com%2Fserve_rev"
+       "https%3A%2F%2Fchrome-devtools-frontend.8pp2p8t.qjz9zk%2Fserve_rev"
        "%2F%4012345%2Finspector.html%3FdebugFrontend%3Dtrue"},
       {"devtools://devtools/?remoteFrontendUrl="
-       "https://chrome-devtools-frontend.appspot.com/serve_rev/"
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_rev/"
        "@12345/inspector.html%22></iframe>something",
        "devtools://devtools/?remoteFrontendUrl="
-       "https%3A%2F%2Fchrome-devtools-frontend.appspot.com%2Fserve_rev"
+       "https%3A%2F%2Fchrome-devtools-frontend.8pp2p8t.qjz9zk%2Fserve_rev"
        "%2F%4012345%2Finspector.html"},
       {"devtools://devtools/?remoteFrontendUrl="
        "http://domain:1234/path/rev/a/filename.html%3Fparam%3Dvalue#hash",
        "devtools://devtools/?remoteFrontendUrl="
-       "https%3A%2F%2Fchrome-devtools-frontend.appspot.com%2Fserve_rev"
+       "https%3A%2F%2Fchrome-devtools-frontend.8pp2p8t.qjz9zk%2Fserve_rev"
        "%2Frev%2Finspector.html#hash"},
       {"devtools://devtools/?remoteFrontendUrl="
-       "https://chrome-devtools-frontend.appspot.com/serve_rev/"
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_rev/"
        "@12345/devtools.html%3Fws%3Danyvalue"
        "&unencoded=value&debugFrontend=true",
        "devtools://devtools/?remoteFrontendUrl="
-       "https%3A%2F%2Fchrome-devtools-frontend.appspot.com%2Fserve_rev"
+       "https%3A%2F%2Fchrome-devtools-frontend.8pp2p8t.qjz9zk%2Fserve_rev"
        "%2F%4012345%2Fdevtools.html%3Fws%3Danyvalue"
        "&debugFrontend=true"},
       {"devtools://devtools/?remoteFrontendUrl="
-       "https://chrome-devtools-frontend.appspot.com/serve_rev/"
+       "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_rev/"
        "@12345/inspector.html%23%27",
        "devtools://devtools/?remoteFrontendUrl="
-       "https%3A%2F%2Fchrome-devtools-frontend.appspot.com%2Fserve_rev"
+       "https%3A%2F%2Fchrome-devtools-frontend.8pp2p8t.qjz9zk%2Fserve_rev"
        "%2F%4012345%2Finspector.html"},
       {"devtools://devtools/"
        "?enabledExperiments=explosionsWhileTyping;newA11yTool",
@@ -446,7 +446,7 @@ TEST_F(DevToolsUIBindingsDispatchHttpRequestTest,
        DispatchHttpRequestTokenFetchFailure) {
   ExpectCanMakeRequest(true);
   identity_test_env_adaptor()->identity_test_env()->MakePrimaryAccountAvailable(
-      "test@google.com", signin::ConsentLevel::kSignin);
+      "test@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
   base::RunLoop run_loop;
   base::Value::Dict result;
   DevToolsDispatchHttpRequestParams params;
@@ -474,7 +474,7 @@ TEST_F(DevToolsUIBindingsDispatchHttpRequestTest,
        DispatchHttpRequestSuccessful) {
   ExpectCanMakeRequest(true);
   identity_test_env_adaptor()->identity_test_env()->MakePrimaryAccountAvailable(
-      "test@google.com", signin::ConsentLevel::kSignin);
+      "test@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
 
   base::RunLoop run_loop;
   base::Value::Dict result;
@@ -506,7 +506,7 @@ TEST_F(DevToolsUIBindingsDispatchHttpRequestTest,
   SetResponse(GURL("http://localhost:8000/postBar"), "", "", net::ERR_FAILED);
   ExpectCanMakeRequest(true);
   identity_test_env_adaptor()->identity_test_env()->MakePrimaryAccountAvailable(
-      "test@google.com", signin::ConsentLevel::kSignin);
+      "test@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
 
   base::RunLoop run_loop;
   base::Value::Dict result;
@@ -539,7 +539,7 @@ TEST_F(DevToolsUIBindingsDispatchHttpRequestTest,
 
   ExpectCanMakeRequest(true);
   identity_test_env_adaptor()->identity_test_env()->MakePrimaryAccountAvailable(
-      "test@google.com", signin::ConsentLevel::kSignin);
+      "test@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
 
   base::RunLoop run_loop;
   base::Value::Dict result;
@@ -569,7 +569,7 @@ TEST_F(DevToolsUIBindingsDispatchHttpRequestTest,
 TEST_F(DevToolsUIBindingsDispatchHttpRequestTest, DispatchHttpRequestWithBody) {
   ExpectCanMakeRequest(true);
   identity_test_env_adaptor()->identity_test_env()->MakePrimaryAccountAvailable(
-      "test@google.com", signin::ConsentLevel::kSignin);
+      "test@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
 
   base::RunLoop run_loop;
   base::Value::Dict result;
@@ -604,7 +604,7 @@ TEST_F(DevToolsUIBindingsDispatchHttpRequestTest,
        DispatchHttpRequestWithoutBody) {
   ExpectCanMakeRequest(true);
   identity_test_env_adaptor()->identity_test_env()->MakePrimaryAccountAvailable(
-      "test@google.com", signin::ConsentLevel::kSignin);
+      "test@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
 
   base::RunLoop run_loop;
   base::Value::Dict result;
@@ -632,7 +632,7 @@ TEST_F(DevToolsUIBindingsDispatchHttpRequestTest,
        DispatchHttpRequestWithQueryParamsSuccessful) {
   ExpectCanMakeRequest(true);
   identity_test_env_adaptor()->identity_test_env()->MakePrimaryAccountAvailable(
-      "test@google.com", signin::ConsentLevel::kSignin);
+      "test@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
 
   base::RunLoop run_loop;
   base::Value::Dict result;

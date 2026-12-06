@@ -279,7 +279,7 @@ class TemplateWriterUnittests(unittest.TestCase):
     expanded_description = tw.GetExpandedPolicyDescription(policy)
     self.assertEqual(
         expanded_description,
-        'See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=PolicyName'
+        'See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=PolicyName'
     )
 
 

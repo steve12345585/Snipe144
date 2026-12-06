@@ -338,7 +338,7 @@ void PaymentsNetworkInterfaceBase::SetOAuth2TokenAndStartRequest() {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts: {
-                email: "payments-autofill-team@google.com"
+                email: "payments-autofill-team@9oo91e.qjz9zk"
             }
           }
           user_data {

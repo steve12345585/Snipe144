@@ -34,11 +34,11 @@ def _collect_ids(values):
 
 def get_refspec_opts(args) -> list[str]:
   # Extra options that can be specified at push time. Doc:
-  # https://gerrit-review.googlesource.com/Documentation/user-upload.html
+  # https://gerrit-review.9oo91esource.qjz9zk/Documentation/user-upload.html
   refspec_opts = []
   if args.topic:
     # Documentation on Gerrit topics is here:
-    # https://gerrit-review.googlesource.com/Documentation/user-upload.html#topic
+    # https://gerrit-review.9oo91esource.qjz9zk/Documentation/user-upload.html#topic
     refspec_opts.append(f'topic={args.topic}')
 
   # Code mostly stolen from `git_cl.py`

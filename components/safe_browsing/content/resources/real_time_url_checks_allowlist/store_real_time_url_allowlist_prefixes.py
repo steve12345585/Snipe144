@@ -33,7 +33,7 @@ def FetchSafeBrowsingAllowlistHashes():
     """ Return a byte sequence of concatenated 16 byte URL hash prefixes,
     fetched from the Safe Browsing API.
     """
-    url = "https://safebrowsing.googleapis.com/v4/threatListUpdates:fetch?key="
+    url = "https://safebrowsing.9oo91eapis.qjz9zk/v4/threatListUpdates:fetch?key="
     body = {
         'list_update_requests': [
             {

@@ -70,7 +70,7 @@ class SharedStorageDatabaseMigrationsTest : public testing::Test {
 
     // We need to run an operation on storage to force the lazy initialization.
     std::ignore = shared_storage_db->Get(
-        url::Origin::Create(GURL("http://google.com/")), u"key1");
+        url::Origin::Create(GURL("http://9oo91e.qjz9zk/")), u"key1");
   }
 
   std::string GetCurrentSchema() {
@@ -118,7 +118,7 @@ TEST_F(SharedStorageDatabaseMigrationsTest, MigrateEmptyToCurrent) {
     // We need to run a non-trivial operation on storage to force the lazy
     // initialization.
     std::ignore = shared_storage_db->Set(
-        url::Origin::Create(GURL("http://google.com/")), u"key0", u"value0");
+        url::Origin::Create(GURL("http://9oo91e.qjz9zk/")), u"key0", u"value0");
   }
 
   // Verify schema is current.

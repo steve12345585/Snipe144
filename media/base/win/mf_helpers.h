@@ -43,7 +43,7 @@ inline std::string PrintHr(logging::SystemErrorCode error_code) {
 // these when necessary, e.g. in places where we deal with a lot of Windows API
 // calls, for each of which we have to check the returned HRESULT.
 // See discussion thread at:
-// https://groups.google.com/a/chromium.org/d/msg/cxx/zw5Xmcs--S4/r7Fwb-TsCAAJ
+// https://groups.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/d/msg/cxx/zw5Xmcs--S4/r7Fwb-TsCAAJ
 
 #define RETURN_IF_FAILED(expr)                                         \
   do {                                                                 \
@@ -110,7 +110,7 @@ MEDIA_EXPORT HRESULT SetDebugName(ID3D11Device* d3d11_device,
 
 // Represents audio channel configuration constants as understood by Windows.
 // E.g. KSAUDIO_SPEAKER_MONO.  For a list of possible values see:
-// http://msdn.microsoft.com/en-us/library/windows/hardware/ff537083(v=vs.85).aspx
+// http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/hardware/ff537083(v=vs.85).aspx
 using ChannelConfig = uint32_t;
 
 // Converts Microsoft's channel configuration to ChannelLayout.
@@ -133,7 +133,7 @@ MEDIA_EXPORT std::string GetStringFromGUID(REFGUID guid);
 // Note:
 // IMFMediaType is derived from IMFAttributes and hence all the of information
 // in a media type is store as attributes.
-// https://docs.microsoft.com/en-us/windows/win32/medfound/media-type-attributes
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/media-type-attributes
 // has a list of media type attributes.
 MEDIA_EXPORT HRESULT
 GetDefaultAudioType(const AudioDecoderConfig decoder_config,
@@ -171,7 +171,7 @@ struct MediaFoundationSubsampleEntry {
 
 // Converts between MFTIME and TimeDelta. MFTIME defines units of 100
 // nanoseconds. See
-// https://learn.microsoft.com/en-us/windows/win32/medfound/mftime
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/mftime
 MEDIA_EXPORT MFTIME TimeDeltaToMfTime(base::TimeDelta time);
 MEDIA_EXPORT base::TimeDelta MfTimeToTimeDelta(MFTIME mf_time);
 

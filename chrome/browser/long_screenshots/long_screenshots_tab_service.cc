@@ -35,7 +35,7 @@ namespace {
 constexpr size_t kMaxPerCaptureSizeBytes = 50 * 1000L * 1000L;  // 50 MB.
 
 // Host/regex pattern for Google AMP Cache URLs.
-// See https://developers.google.com/amp/cache/overview#amp-cache-url-format
+// See https://developers.9oo91e.qjz9zk/amp/cache/overview#amp-cache-url-format
 // for a definition of the format of AMP Cache URLs.
 const char kGoogleAmpCacheHost[] = "cdn.ampproject.org";
 const char kGoogleAmpCachePathPattern[] = "/[a-z]/(s/)?(.*)";
@@ -43,7 +43,7 @@ const char kGoogleAmpCachePathPattern[] = "/[a-z]/(s/)?(.*)";
 // Regex pattern for the path of Google AMP Viewer URLs.
 const char kGoogleAmpViewerPathPattern[] = "/amp/(s/)?(.*)";
 
-const char kGoogleNewsHost[] = "news.google.com";
+const char kGoogleNewsHost[] = "news.9oo91e.qjz9zk";
 const char kGoogleNewsPathPattern[] = "/articles/(.*)";
 
 }  // namespace
@@ -256,7 +256,7 @@ bool LongScreenshotsTabService::IsAmpUrl(const GURL& url) {
     return true;
   }
 
-  // Check for "news.google.com/articles/*".
+  // Check for "news.9oo91e.qjz9zk/articles/*".
   if (url.DomainIs(kGoogleNewsHost) &&
       re2::RE2::FullMatch(url.GetPath(), google_news_path_regex_)) {
     return true;

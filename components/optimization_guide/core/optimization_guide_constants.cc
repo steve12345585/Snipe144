@@ -12,16 +12,16 @@ const base::FilePath::CharType kUnindexedHintsFileName[] =
 const char kRulesetFormatVersionString[] = "1.0.0";
 
 const char kOptimizationGuideServiceGetHintsDefaultURL[] =
-    "https://optimizationguide-pa.googleapis.com/v1:GetHints";
+    "https://optimizationguide-pa.9oo91eapis.qjz9zk/v1:GetHints";
 
 const char kOptimizationGuideServiceGetModelsDefaultURL[] =
-    "https://optimizationguide-pa.googleapis.com/v1:GetModels";
+    "https://optimizationguide-pa.9oo91eapis.qjz9zk/v1:GetModels";
 
 const char kOptimizationGuideServiceModelExecutionDefaultURL[] =
-    "https://chromemodelexecution-pa.googleapis.com/v1:Execute";
+    "https://chromemodelexecution-pa.9oo91eapis.qjz9zk/v1:Execute";
 
 const char kOptimizationGuideServiceModelQualtiyDefaultURL[] =
-    "https://chromemodelquality-pa.googleapis.com/v1:LogAiData";
+    "https://chromemodelquality-pa.9oo91eapis.qjz9zk/v1:LogAiData";
 
 const char kLoadedHintLocalHistogramString[] =
     "OptimizationGuide.LoadedHint.Result";

@@ -39,7 +39,7 @@ namespace {
 
 // The REST endpoint for requesting spell checking and sending user feedback.
 const char kSpellingServiceRestURL[] =
-    "https://www.googleapis.com/spelling/v%d/spelling/check?key=%s";
+    "https://www.9oo91eapis.qjz9zk/spelling/v%d/spelling/check?key=%s";
 
 // The spellcheck suggestions object key in the JSON response from the spelling
 // service.
@@ -48,8 +48,6 @@ const char kMisspellingsRestPath[] = "spellingCheckResponse.misspellings";
 // The location of error messages in JSON response from spelling service.
 const char kErrorPath[] = "error";
 
-// Languages currently supported by SPELLCHECK.
-const char* const kValidLanguages[] = {"en", "es", "fi", "da"};
 
 }  // namespace
 
@@ -62,141 +60,19 @@ bool SpellingServiceClient::RequestTextCheck(
     ServiceType type,
     const std::u16string& text,
     TextCheckCompleteCallback callback) {
-  DCHECK(type == SUGGEST || type == SPELLCHECK);
-  if (!context || !IsAvailable(context, type)) {
-    std::move(callback).Run(false, text, std::vector<SpellCheckResult>());
-    return false;
-  }
-  const PrefService* pref = user_prefs::UserPrefs::Get(context);
-  DCHECK(pref);
-
-  std::string dictionary;
-  const base::Value::List& dicts_list =
-      pref->GetList(spellcheck::prefs::kSpellCheckDictionaries);
-  if (0u < dicts_list.size() && dicts_list[0].is_string())
-    dictionary = dicts_list[0].GetString();
-
-  std::string language_code;
-  std::string country_code;
-  spellcheck::GetISOLanguageCountryCodeFromLocale(dictionary, &language_code,
-                                                  &country_code);
-
-  // Replace typographical apostrophes with typewriter apostrophes, so that
-  // server word breaker behaves correctly.
-  const char16_t kApostrophe = 0x27;
-  const char16_t kRightSingleQuotationMark = 0x2019;
-  std::u16string text_copy = text;
-  std::replace(text_copy.begin(), text_copy.end(), kRightSingleQuotationMark,
-               kApostrophe);
-
-  std::string encoded_text = base::GetQuotedJSONString(text_copy);
-
-  static const char kSpellingRequestRestBodyTemplate[] =
-      "{"
-      "\"text\":%s,"
-      "\"language\":\"%s\","
-      "\"originCountry\":\"%s\""
-      "}";
-
-  std::string request_body =
-      base::StringPrintf(kSpellingRequestRestBodyTemplate, encoded_text.c_str(),
-                         language_code.c_str(), country_code.c_str());
-
-  // Create traffic annotation tag.
-  net::NetworkTrafficAnnotationTag traffic_annotation =
-      net::DefineNetworkTrafficAnnotation("spellcheck_lookup", R"(
-        semantics {
-          sender: "Online Spellcheck"
-          description:
-            "Chromium can provide smarter spell-checking, by sending the text "
-            "that the users type into the browser, to Google's servers. This"
-            "allows users to use the same spell-checking technology used by "
-            "Google products, such as Docs. If the feature is enabled, "
-            "Chromium will send the entire contents of text fields as user "
-            "types them to Google, along with the browser’s default language. "
-            "Google returns a list of suggested spellings, which will be "
-            "displayed in the context menu."
-          trigger: "User types text into a text field or asks to correct a "
-                   "misspelled word."
-          data: "Text a user has typed into a text field. No user identifier "
-                "is sent along with the text."
-          destination: GOOGLE_OWNED_SERVICE
-        }
-        policy {
-          cookies_allowed: NO
-          setting:
-            "Users can enable or disable this feature via 'Enhanced spell "
-            "check' in Chromium's settings under 'Sync and Google services'. "
-            "The feature is disabled by default."
-          chrome_policy {
-            SpellCheckServiceEnabled {
-                policy_options {mode: MANDATORY}
-                SpellCheckServiceEnabled: false
-            }
-          }
-        })");
-
-  auto resource_request = std::make_unique<network::ResourceRequest>();
-  resource_request->url = BuildEndpointUrl(type);
-  resource_request->credentials_mode = network::mojom::CredentialsMode::kOmit;
-  resource_request->method = "POST";
-
-  std::unique_ptr<network::SimpleURLLoader> simple_url_loader =
-      network::SimpleURLLoader::Create(std::move(resource_request),
-                                       traffic_annotation);
-  simple_url_loader->AttachStringForUpload(request_body, "application/json");
-
-  auto it = spellcheck_loaders_.insert(
-      spellcheck_loaders_.begin(),
-      std::make_unique<TextCheckCallbackData>(std::move(simple_url_loader),
-                                              std::move(callback), text));
-  network::SimpleURLLoader* loader = it->get()->simple_url_loader.get();
-  auto url_loader_factory = url_loader_factory_for_testing_
-                                ? url_loader_factory_for_testing_
-                                : context->GetDefaultStoragePartition()
-                                      ->GetURLLoaderFactoryForBrowserProcess();
-  loader->DownloadToStringOfUnboundedSizeUntilCrashAndDie(
-      url_loader_factory.get(),
-      base::BindOnce(&SpellingServiceClient::OnSimpleLoaderComplete,
-                     base::Unretained(this), std::move(it),
-                     base::TimeTicks::Now()));
-  return true;
+  // SnipeBrowser: Google enhanced spellcheck disabled.
+  (void)context;
+  (void)type;
+  std::move(callback).Run(false, text, std::vector<SpellCheckResult>());
+  return false;
 }
 
 bool SpellingServiceClient::IsAvailable(content::BrowserContext* context,
                                         ServiceType type) {
-  const PrefService* pref = user_prefs::UserPrefs::Get(context);
-  DCHECK(pref);
-  // If prefs don't allow spell checking, if enhanced spell check is disabled,
-  // or if the context is off the record, the spelling service should be
-  // unavailable.
-  if (!pref->GetBoolean(spellcheck::prefs::kSpellCheckEnable) ||
-      !pref->GetBoolean(spellcheck::prefs::kSpellCheckUseSpellingService) ||
-      context->IsOffTheRecord())
-    return false;
-
-  // If the locale for spelling has not been set, the user has not decided to
-  // use spellcheck so we don't do anything remote (suggest or spelling).
-  std::string locale;
-  const auto& dicts_list =
-      pref->GetList(spellcheck::prefs::kSpellCheckDictionaries);
-  if (!dicts_list.empty() && dicts_list[0].is_string()) {
-    locale = dicts_list[0].GetString();
-  }
-
-  if (locale.empty())
-    return false;
-
-  // Finally, if all options are available, we only enable only SUGGEST
-  // if SPELLCHECK is not available for our language because SPELLCHECK results
-  // are a superset of SUGGEST results.
-  for (const char* language : kValidLanguages) {
-    if (!locale.compare(0, 2, language))
-      return type == SPELLCHECK;
-  }
-
-  // Only SUGGEST is allowed.
-  return type == SUGGEST;
+  // SnipeBrowser: Google enhanced spellcheck disabled.
+  (void)context;
+  (void)type;
+  return false;
 }
 
 void SpellingServiceClient::SetURLLoaderFactoryForTesting(

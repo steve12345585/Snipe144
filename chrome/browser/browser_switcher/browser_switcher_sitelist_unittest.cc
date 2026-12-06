@@ -202,7 +202,7 @@ TEST_P(BrowserSwitcherSitelistTest, ShouldRedirectWildcard) {
   EXPECT_TRUE(ShouldSwitch(GURL("http://example.com/")));
   EXPECT_TRUE(ShouldSwitch(GURL("https://example.com/foobar/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://example.com/foobar/")));
-  EXPECT_TRUE(ShouldSwitch(GURL("http://google.com/")));
+  EXPECT_TRUE(ShouldSwitch(GURL("http://9oo91e.qjz9zk/")));
 }
 
 TEST_P(BrowserSwitcherSitelistTest, ShouldRedirectHost) {
@@ -213,7 +213,7 @@ TEST_P(BrowserSwitcherSitelistTest, ShouldRedirectHost) {
   EXPECT_TRUE(ShouldSwitch(GURL("http://subdomain.example.com/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://example.com/foobar/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://example.com:8000/")));
-  EXPECT_FALSE(ShouldSwitch(GURL("http://google.com/")));
+  EXPECT_FALSE(ShouldSwitch(GURL("http://9oo91e.qjz9zk/")));
   EXPECT_FALSE(ShouldSwitch(GURL("http://example.ca/")));
 
   // For backwards compatibility, this should also match, even if it's not the
@@ -249,12 +249,12 @@ TEST_P(BrowserSwitcherSitelistTest, ShouldRedirectPrefix) {
             ShouldSwitch(GURL("http://subdomain.example.com/foobar")));
   EXPECT_EQ(parsing_mode() == ParsingMode::kIESiteListMode,
             ShouldSwitch(GURL("http://subdomain.example.com:8000/foobar")));
-  EXPECT_FALSE(ShouldSwitch(GURL("http://google.com/")));
+  EXPECT_FALSE(ShouldSwitch(GURL("http://9oo91e.qjz9zk/")));
 }
 
 TEST_P(BrowserSwitcherSitelistTest, ShouldRedirectMicrosoftExamples) {
   // Inspired by examples from:
-  // https://docs.microsoft.com/en-us/internet-explorer/ie11-deploy-guide/enterprise-mode-schema-version-2-guidance#updated-schema-elements
+  // https://docs.m1cr050ft.qjz9zk/en-us/internet-explorer/ie11-deploy-guide/enterprise-mode-schema-version-2-guidance#updated-schema-elements
   //
   // Rules are host + port + path. Test lots of permutations of host, port, and
   // path being present/absent, for each rule.
@@ -403,7 +403,7 @@ TEST_P(BrowserSwitcherSitelistTest, ShouldPickUpPrefChanges) {
   EXPECT_TRUE(ShouldSwitch(GURL("http://example.com/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://bar.example.com/")));
   EXPECT_FALSE(ShouldSwitch(GURL("http://foo.example.com/")));
-  EXPECT_FALSE(ShouldSwitch(GURL("http://google.com/")));
+  EXPECT_FALSE(ShouldSwitch(GURL("http://9oo91e.qjz9zk/")));
 }
 
 TEST_P(BrowserSwitcherSitelistTest, ShouldIgnoreNonManagedPrefs) {
@@ -425,7 +425,7 @@ TEST_P(BrowserSwitcherSitelistTest, SetIeemSitelist) {
   sitelist()->SetIeemSitelist(RawRuleSet({"example.com"}, {}));
   EXPECT_TRUE(ShouldSwitch(GURL("http://example.com/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://bar.example.com/")));
-  EXPECT_FALSE(ShouldSwitch(GURL("http://google.com/")));
+  EXPECT_FALSE(ShouldSwitch(GURL("http://9oo91e.qjz9zk/")));
 }
 
 TEST_P(BrowserSwitcherSitelistTest, SetExternalSitelist) {
@@ -433,7 +433,7 @@ TEST_P(BrowserSwitcherSitelistTest, SetExternalSitelist) {
   sitelist()->SetExternalSitelist(RawRuleSet({"example.com"}, {}));
   EXPECT_TRUE(ShouldSwitch(GURL("http://example.com/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://bar.example.com/")));
-  EXPECT_FALSE(ShouldSwitch(GURL("http://google.com/")));
+  EXPECT_FALSE(ShouldSwitch(GURL("http://9oo91e.qjz9zk/")));
 }
 
 TEST_P(BrowserSwitcherSitelistTest, SetExternalGreylist) {
@@ -442,24 +442,24 @@ TEST_P(BrowserSwitcherSitelistTest, SetExternalGreylist) {
   EXPECT_TRUE(ShouldSwitch(GURL("http://example.com/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://bar.example.com/")));
   EXPECT_FALSE(ShouldSwitch(GURL("http://foo.example.com/")));
-  EXPECT_FALSE(ShouldSwitch(GURL("http://google.com/")));
+  EXPECT_FALSE(ShouldSwitch(GURL("http://9oo91e.qjz9zk/")));
 }
 
 TEST_P(BrowserSwitcherSitelistTest, All3Sources) {
-  Initialize({"google.com"}, {"mail.google.com"});
-  sitelist()->SetIeemSitelist(RawRuleSet({"!maps.google.com"}, {}));
+  Initialize({"9oo91e.qjz9zk"}, {"mail.9oo91e.qjz9zk"});
+  sitelist()->SetIeemSitelist(RawRuleSet({"!maps.9oo91e.qjz9zk"}, {}));
   sitelist()->SetExternalSitelist(RawRuleSet({"yahoo.com"}, {}));
-  EXPECT_TRUE(ShouldSwitch(GURL("http://google.com/")));
-  EXPECT_TRUE(ShouldSwitch(GURL("http://drive.google.com/")));
-  EXPECT_FALSE(ShouldSwitch(GURL("http://mail.google.com/")));
-  EXPECT_FALSE(ShouldSwitch(GURL("http://maps.google.com/")));
+  EXPECT_TRUE(ShouldSwitch(GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(ShouldSwitch(GURL("http://drive.9oo91e.qjz9zk/")));
+  EXPECT_FALSE(ShouldSwitch(GURL("http://mail.9oo91e.qjz9zk/")));
+  EXPECT_FALSE(ShouldSwitch(GURL("http://maps.9oo91e.qjz9zk/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://yahoo.com/")));
   EXPECT_TRUE(ShouldSwitch(GURL("http://news.yahoo.com/")));
 }
 
 TEST_P(BrowserSwitcherSitelistTest, ReCanonicalizeWhenParsingModeChanges) {
   // Configure all sitelists/greylists at the same time.
-  Initialize({"google.com"}, {"mail.google.com"});
+  Initialize({"9oo91e.qjz9zk"}, {"mail.9oo91e.qjz9zk"});
   sitelist()->SetIeemSitelist(RawRuleSet({"example.com"}, {"grey.com"}));
   sitelist()->SetExternalSitelist(RawRuleSet({"yahoo.com"}, {}));
   sitelist()->SetExternalGreylist(RawRuleSet({}, {"duckduckgo.com"}));
@@ -470,8 +470,8 @@ TEST_P(BrowserSwitcherSitelistTest, ReCanonicalizeWhenParsingModeChanges) {
   CheckRuleSetSize(1u, 0u, sitelist()->GetExternalSitelist());
   CheckRuleSetSize(0u, 1u, sitelist()->GetExternalGreylist());
   if (parsing_mode() == ParsingMode::kDefault) {
-    EXPECT_EQ("google.com", prefs()->GetRules().sitelist[0]->ToString());
-    EXPECT_EQ("mail.google.com", prefs()->GetRules().greylist[0]->ToString());
+    EXPECT_EQ("9oo91e.qjz9zk", prefs()->GetRules().sitelist[0]->ToString());
+    EXPECT_EQ("mail.9oo91e.qjz9zk", prefs()->GetRules().greylist[0]->ToString());
     EXPECT_EQ("example.com",
               sitelist()->GetIeemSitelist()->sitelist[0]->ToString());
     EXPECT_EQ("grey.com",
@@ -481,8 +481,8 @@ TEST_P(BrowserSwitcherSitelistTest, ReCanonicalizeWhenParsingModeChanges) {
     EXPECT_EQ("duckduckgo.com",
               sitelist()->GetExternalGreylist()->greylist[0]->ToString());
   } else {
-    EXPECT_EQ("*://google.com/", prefs()->GetRules().sitelist[0]->ToString());
-    EXPECT_EQ("*://mail.google.com/",
+    EXPECT_EQ("*://9oo91e.qjz9zk/", prefs()->GetRules().sitelist[0]->ToString());
+    EXPECT_EQ("*://mail.9oo91e.qjz9zk/",
               prefs()->GetRules().greylist[0]->ToString());
     EXPECT_EQ("*://example.com/",
               sitelist()->GetIeemSitelist()->sitelist[0]->ToString());
@@ -510,8 +510,8 @@ TEST_P(BrowserSwitcherSitelistTest, ReCanonicalizeWhenParsingModeChanges) {
   CheckRuleSetSize(1u, 0u, sitelist()->GetExternalSitelist());
   CheckRuleSetSize(0u, 1u, sitelist()->GetExternalGreylist());
   if (new_parsing_mode == ParsingMode::kDefault) {
-    EXPECT_EQ("google.com", prefs()->GetRules().sitelist[0]->ToString());
-    EXPECT_EQ("mail.google.com", prefs()->GetRules().greylist[0]->ToString());
+    EXPECT_EQ("9oo91e.qjz9zk", prefs()->GetRules().sitelist[0]->ToString());
+    EXPECT_EQ("mail.9oo91e.qjz9zk", prefs()->GetRules().greylist[0]->ToString());
     EXPECT_EQ("example.com",
               sitelist()->GetIeemSitelist()->sitelist[0]->ToString());
     EXPECT_EQ("grey.com",
@@ -521,8 +521,8 @@ TEST_P(BrowserSwitcherSitelistTest, ReCanonicalizeWhenParsingModeChanges) {
     EXPECT_EQ("duckduckgo.com",
               sitelist()->GetExternalGreylist()->greylist[0]->ToString());
   } else {
-    EXPECT_EQ("*://google.com/", prefs()->GetRules().sitelist[0]->ToString());
-    EXPECT_EQ("*://mail.google.com/",
+    EXPECT_EQ("*://9oo91e.qjz9zk/", prefs()->GetRules().sitelist[0]->ToString());
+    EXPECT_EQ("*://mail.9oo91e.qjz9zk/",
               prefs()->GetRules().greylist[0]->ToString());
     EXPECT_EQ("*://example.com/",
               sitelist()->GetIeemSitelist()->sitelist[0]->ToString());
@@ -548,7 +548,7 @@ TEST_P(BrowserSwitcherSitelistTest, CheckReason) {
   EXPECT_EQ(Decision(kStay, kProtocol, nullptr),
             GetDecision(GURL("ftp://example.com/")));
   EXPECT_EQ(Decision(kStay, kDefault, nullptr),
-            GetDecision(GURL("http://google.com/")));
+            GetDecision(GURL("http://9oo91e.qjz9zk/")));
   EXPECT_EQ(Decision(kStay, kDefault, nullptr),
             GetDecision(GURL("http://bar.invalid.com/")));
   std::unique_ptr<Rule> rule = CanonicalizeRule("!example.com", parsing_mode());

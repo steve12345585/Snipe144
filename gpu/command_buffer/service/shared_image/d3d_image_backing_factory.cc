@@ -79,7 +79,7 @@ class GpuMemoryBufferHandleSharedState {
       // If adapter is not null, driver type must be D3D_DRIVER_TYPE_UNKNOWN
       // otherwise D3D11CreateDevice will return E_INVALIDARG.
       // See
-      // https://docs.microsoft.com/en-us/windows/win32/api/d3d11/nf-d3d11-d3d11createdevice#return-value
+      // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3d11/nf-d3d11-d3d11createdevice#return-value
       const D3D_DRIVER_TYPE driver_type =
           dxgi_adapter ? D3D_DRIVER_TYPE_UNKNOWN : D3D_DRIVER_TYPE_HARDWARE;
 
@@ -986,7 +986,7 @@ D3DImageBackingFactory::CreateSharedBufferD3D12(
 
   if (usage.Has(SHARED_IMAGE_USAGE_WEBNN_SHARED_TENSOR)) {
     // DML requires buffers to be in multiple of 4 bytes.
-    // https://learn.microsoft.com/en-us/windows/ai/directml/dml-helper-functions#dmlcalcbuffertensorsize
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-helper-functions#dmlcalcbuffertensorsize
     constexpr uint64_t kDMLBufferAlignment = 4ull;
     if (std::numeric_limits<uint64_t>::max() - kDMLBufferAlignment <
         buffer_width) {

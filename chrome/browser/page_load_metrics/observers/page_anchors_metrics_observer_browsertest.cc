@@ -214,7 +214,7 @@ IN_PROC_BROWSER_TEST_F(PageAnchorsMetricsObserverBrowserTest,
                               R"(
           let a = document.createElement("a");
           a.id = "link";
-          a.href = "https://www.google.com";
+          a.href = "https://www.9oo91e.qjz9zk";
           a.text = "Google";
           document.body.appendChild(a);
         )"));

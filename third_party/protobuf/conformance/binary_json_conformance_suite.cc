@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include "binary_json_conformance_suite.h"
 
@@ -61,7 +61,7 @@ using TestAllTypesProto3Editions =
 
 namespace {
 
-constexpr absl::string_view kTypeUrlPrefix = "type.googleapis.com";
+constexpr absl::string_view kTypeUrlPrefix = "type.9oo91eapis.qjz9zk";
 
 // The number of repetitions to use for performance tests.
 // Corresponds approx to 500KB wireformat bytes.
@@ -3434,7 +3434,7 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
   RunValidJsonTest("AnyNested", REQUIRED,
                    absl::Substitute(R"({
         "optionalAny": {
-          "@type": "type.googleapis.com/google.protobuf.Any",
+          "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Any",
           "value": {
             "@type": "$0",
             "optionalInt32": 12345
@@ -3444,7 +3444,7 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
                                     type_url),
                    absl::Substitute(R"(
         optional_any: {
-          [type.googleapis.com/google.protobuf.Any] {
+          [type.9oo91eapis.qjz9zk/google.protobuf.Any] {
             [$0] {
               optional_int32: 12345
             }
@@ -3473,13 +3473,13 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
   RunValidJsonTest("AnyWithInt32ValueWrapper", REQUIRED,
                    R"({
         "optionalAny": {
-          "@type": "type.googleapis.com/google.protobuf.Int32Value",
+          "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Int32Value",
           "value": 12345
   }
       })",
                    R"(
         optional_any: {
-    [type.googleapis.com/google.protobuf.Int32Value] {
+    [type.9oo91eapis.qjz9zk/google.protobuf.Int32Value] {
             value: 12345
     }
   }
@@ -3487,13 +3487,13 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
   RunValidJsonTest("AnyWithDuration", REQUIRED,
                    R"({
         "optionalAny": {
-          "@type": "type.googleapis.com/google.protobuf.Duration",
+          "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Duration",
           "value": "1.5s"
   }
       })",
                    R"(
         optional_any: {
-    [type.googleapis.com/google.protobuf.Duration] {
+    [type.9oo91eapis.qjz9zk/google.protobuf.Duration] {
             seconds: 1
             nanos: 500000000
     }
@@ -3502,13 +3502,13 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
   RunValidJsonTest("AnyWithTimestamp", REQUIRED,
                    R"({
         "optionalAny": {
-          "@type": "type.googleapis.com/google.protobuf.Timestamp",
+          "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Timestamp",
           "value": "1970-01-01T00:00:00Z"
   }
       })",
                    R"(
         optional_any: {
-    [type.googleapis.com/google.protobuf.Timestamp] {
+    [type.9oo91eapis.qjz9zk/google.protobuf.Timestamp] {
             seconds: 0
             nanos: 0
     }
@@ -3517,13 +3517,13 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
   RunValidJsonTest("AnyWithFieldMask", REQUIRED,
                    R"({
         "optionalAny": {
-          "@type": "type.googleapis.com/google.protobuf.FieldMask",
+          "@type": "type.9oo91eapis.qjz9zk/google.protobuf.FieldMask",
           "value": "foo,barBaz"
   }
       })",
                    R"(
         optional_any: {
-    [type.googleapis.com/google.protobuf.FieldMask] {
+    [type.9oo91eapis.qjz9zk/google.protobuf.FieldMask] {
             paths: ["foo", "bar_baz"]
     }
   }
@@ -3531,7 +3531,7 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
   RunValidJsonTest("AnyWithStruct", REQUIRED,
                    R"({
         "optionalAny": {
-          "@type": "type.googleapis.com/google.protobuf.Struct",
+          "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Struct",
           "value": {
             "foo": 1
     }
@@ -3539,7 +3539,7 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
       })",
                    R"(
         optional_any: {
-    [type.googleapis.com/google.protobuf.Struct] {
+    [type.9oo91eapis.qjz9zk/google.protobuf.Struct] {
             fields: {
               key: "foo"
               value: {
@@ -3552,7 +3552,7 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
   RunValidJsonTest("AnyWithValueForJsonObject", REQUIRED,
                    R"({
         "optionalAny": {
-          "@type": "type.googleapis.com/google.protobuf.Value",
+          "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Value",
           "value": {
             "foo": 1
     }
@@ -3560,7 +3560,7 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
       })",
                    R"(
         optional_any: {
-    [type.googleapis.com/google.protobuf.Value] {
+    [type.9oo91eapis.qjz9zk/google.protobuf.Value] {
             struct_value: {
               fields: {
                 key: "foo"
@@ -3575,13 +3575,13 @@ void BinaryAndJsonConformanceSuiteImpl<MessageType>::RunJsonTestsForAny() {
   RunValidJsonTest("AnyWithValueForInteger", REQUIRED,
                    R"({
         "optionalAny": {
-          "@type": "type.googleapis.com/google.protobuf.Value",
+          "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Value",
           "value": 1
   }
       })",
                    R"(
         optional_any: {
-    [type.googleapis.com/google.protobuf.Value] {
+    [type.9oo91eapis.qjz9zk/google.protobuf.Value] {
             number_value: 1
     }
   }

@@ -29,12 +29,12 @@ void AddCustodians(Profile* profile) {
   DCHECK(profile->IsChild());
   PrefService* prefs = profile->GetPrefs();
   prefs->SetString(prefs::kSupervisedUserCustodianEmail,
-                   "test_parent_0@google.com");
+                   "test_parent_0@9oo91e.qjz9zk");
   prefs->SetString(prefs::kSupervisedUserCustodianObfuscatedGaiaId,
                    "239029320");
 
   prefs->SetString(prefs::kSupervisedUserSecondCustodianEmail,
-                   "test_parent_1@google.com");
+                   "test_parent_1@9oo91e.qjz9zk");
   prefs->SetString(prefs::kSupervisedUserSecondCustodianObfuscatedGaiaId,
                    "85948533");
 }

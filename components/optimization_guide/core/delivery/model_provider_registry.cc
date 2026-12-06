@@ -16,36 +16,36 @@ namespace {
 // Returns whether the model metadata proto is on the server allowlist.
 bool IsModelMetadataTypeOnServerAllowlist(const proto::Any& model_metadata) {
   static const auto* const kAllowList = new base::flat_set<std::string>{
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1."
       "OnDeviceTailSuggestModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1."
       "PageTopicsModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1."
       "SegmentationModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.privacy.webpermissionpredictions.v1."
       "WebPermissionPredictionsModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1."
       "ClientSidePhishingModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "lens.prime.csc.VisualSearchModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1."
       "OnDeviceBaseModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1."
       "AutofillFieldClassificationModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1."
       "AutocompleteScoringModelMetadata",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.privacy.webpermissionpredictions.v1."
       "WebPermissionPredictionsClientInfo",
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.privacy.webpermissionpredictions.aiv3.v1."
       "PermissionsAiv3ModelMetadata"};
 

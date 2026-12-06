@@ -2314,7 +2314,7 @@ TEST_P(AdsPageLoadMetricsObserverTest, HeavyAdNetworkUsage_InterventionFired) {
   const char kInterventionMessage[] =
       "Ad was removed because its network usage exceeded the limit. "
       "See "
-      "https://www.chromestatus.com/feature/"
+      "https://www.ch40mestatus.qjz9zk/feature/"
       "4800491902992384?utm_source=devtools";
   EXPECT_TRUE(HasInterventionReportsAfterFlush(ad_frame));
   EXPECT_EQ(kInterventionMessage, PopLastInterventionReportMessage());
@@ -2551,7 +2551,7 @@ TEST_P(AdsPageLoadMetricsObserverTest,
       "Ad was removed because its "
       "total CPU usage exceeded the limit. "
       "See "
-      "https://www.chromestatus.com/feature/"
+      "https://www.ch40mestatus.qjz9zk/feature/"
       "4800491902992384?utm_source=devtools";
   EXPECT_TRUE(HasInterventionReportsAfterFlush(ad_frame));
   histogram_tester().ExpectUniqueSample(
@@ -3000,7 +3000,7 @@ TEST_P(AdsPageLoadMetricsObserverTest,
       "A future version of Chrome may remove this ad because its network "
       "usage exceeded the limit. "
       "See "
-      "https://www.chromestatus.com/feature/"
+      "https://www.ch40mestatus.qjz9zk/feature/"
       "4800491902992384?utm_source=devtools";
 
   EXPECT_TRUE(HasInterventionReportsAfterFlush(ad_frame));

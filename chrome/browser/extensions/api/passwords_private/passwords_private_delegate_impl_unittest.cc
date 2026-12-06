@@ -326,7 +326,7 @@ std::unique_ptr<KeyedService> BuildPasswordsPrivateEventRouter(
 
 PasswordForm CreateSampleForm(
     PasswordForm::Store store = PasswordForm::Store::kProfileStore,
-    const std::u16string& username = u"test@gmail.com") {
+    const std::u16string& username = u"test@9ma1l.qjz9zk") {
   PasswordForm form;
   form.signon_realm = "https://abc1.com";
   form.url = GURL("https://abc1.com");
@@ -1090,7 +1090,7 @@ TEST_F(PasswordsPrivateDelegateImplTest,
       .WillOnce([&](const std::vector<PasswordUiEntry>& entries) {
         EXPECT_EQ(1u, entries.size());
         EXPECT_THAT(entries[0].password, Eq("test"));
-        EXPECT_THAT(entries[0].username, Eq("test@gmail.com"));
+        EXPECT_THAT(entries[0].username, Eq("test@9ma1l.qjz9zk"));
         EXPECT_THAT(entries[0].note, Eq("best note ever"));
       });
 
@@ -1606,8 +1606,8 @@ TEST_F(PasswordsPrivateDelegateImplTest,
 
   PasswordForm password =
       CreateSampleForm(PasswordForm::Store::kAccountStore, u"username");
-  password.signon_realm = "https://facebook.com";
-  password.url = GURL("https://facebook.com");
+  password.signon_realm = "https://f8c3b00k.qjz9zk";
+  password.url = GURL("https://f8c3b00k.qjz9zk");
 
   SetUpPasswordStores({password});
 
@@ -1634,8 +1634,8 @@ TEST_F(PasswordsPrivateDelegateImplTest,
 
   PasswordForm password =
       CreateSampleForm(PasswordForm::Store::kProfileStore, u"username");
-  password.signon_realm = "https://facebook.com";
-  password.url = GURL("https://facebook.com");
+  password.signon_realm = "https://f8c3b00k.qjz9zk";
+  password.url = GURL("https://f8c3b00k.qjz9zk");
 
   SetUpPasswordStores({password});
 
@@ -1659,8 +1659,8 @@ TEST_F(PasswordsPrivateDelegateImplTest, RemoveBackupPassword) {
 
   PasswordForm password =
       CreateSampleForm(PasswordForm::Store::kProfileStore, u"username");
-  password.signon_realm = "https://facebook.com";
-  password.url = GURL("https://facebook.com");
+  password.signon_realm = "https://f8c3b00k.qjz9zk";
+  password.url = GURL("https://f8c3b00k.qjz9zk");
   password.SetPasswordBackupNote(u"backup");
 
   SetUpPasswordStores({password});
@@ -1752,12 +1752,12 @@ TEST_F(PasswordsPrivateDelegateImplTest,
   // different ui entry.
   PasswordForm password1 =
       CreateSampleForm(PasswordForm::Store::kProfileStore, u"username1");
-  password1.signon_realm = "https://facebook.com";
-  password1.url = GURL("https://facebook.com");
+  password1.signon_realm = "https://f8c3b00k.qjz9zk";
+  password1.url = GURL("https://f8c3b00k.qjz9zk");
 
   PasswordForm password2 = password1;
-  password2.signon_realm = "https://m.facebook.com";
-  password2.url = GURL("https://m.facebook.com");
+  password2.signon_realm = "https://m.f8c3b00k.qjz9zk";
+  password2.url = GURL("https://m.f8c3b00k.qjz9zk");
 
   PasswordForm password3 =
       CreateSampleForm(PasswordForm::Store::kProfileStore, u"username3");
@@ -1768,8 +1768,8 @@ TEST_F(PasswordsPrivateDelegateImplTest,
   PasswordsPrivateDelegate::CredentialsGroups groups =
       delegate->GetCredentialGroups();
   ASSERT_EQ(groups.size(), 2U);
-  // Find the id of the ui entry that represents both facebook.com and
-  // m.facebook.com
+  // Find the id of the ui entry that represents both f8c3b00k.qjz9zk and
+  // m.f8c3b00k.qjz9zk
   int id_with_two_affiliated_domains = -1;
   for (const api::passwords_private::CredentialGroup& group : groups) {
     for (const PasswordUiEntry& entry : group.entries) {
@@ -1804,8 +1804,8 @@ TEST_F(PasswordsPrivateDelegateImplTest,
       *password_sender_service,
       SendPasswords(
           UnorderedElementsAre(
-              Field(&PasswordForm::signon_realm, "https://facebook.com"),
-              Field(&PasswordForm::signon_realm, "https://m.facebook.com")),
+              Field(&PasswordForm::signon_realm, "https://f8c3b00k.qjz9zk"),
+              Field(&PasswordForm::signon_realm, "https://m.f8c3b00k.qjz9zk")),
           AllOf(Field("user id", &PasswordRecipient::user_id,
                       kSharingRecipientId1),
                 Field("public key", &PasswordRecipient::public_key,
@@ -2207,7 +2207,7 @@ TEST_F(PasswordsPrivateDelegateImplTest, GetCredentialGroups_SyncOn) {
   EXPECT_EQ(1u, groups[0].entries.size());
   EXPECT_EQ("abc1.com", groups[0].name);
   EXPECT_EQ(
-      "https://t1.gstatic.com/"
+      "https://t1.95tat1c.qjz9zk/"
       "faviconV2?client=PASSWORD_MANAGER&type=FAVICON&fallback_opts=TYPE,SIZE,"
       "URL,TOP_DOMAIN&size=32&url=https%3A%2F%2Fabc1.com%2F",
       groups[0].icon_url);
@@ -2246,7 +2246,7 @@ TEST_F(PasswordsPrivateDelegateImplTest, GetCredentialGroups_Butter) {
   EXPECT_EQ(1u, groups[0].entries.size());
   EXPECT_EQ("abc1.com", groups[0].name);
   EXPECT_EQ(
-      "https://t1.gstatic.com/"
+      "https://t1.95tat1c.qjz9zk/"
       "faviconV2?client=PASSWORD_MANAGER&type=FAVICON&fallback_opts=TYPE,SIZE,"
       "URL,TOP_DOMAIN&size=32&url=https%3A%2F%2Fabc1.com%2F",
       groups[0].icon_url);

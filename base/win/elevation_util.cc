@@ -44,7 +44,7 @@ bool IsProcessRunningAtMediumOrLower(ProcessId process_id) {
 }
 
 // Based on
-// https://learn.microsoft.com/en-us/archive/blogs/aaron_margosis/faq-how-do-i-start-a-program-as-the-desktop-user-from-an-elevated-app.
+// https://learn.m1cr050ft.qjz9zk/en-us/archive/blogs/aaron_margosis/faq-how-do-i-start-a-program-as-the-desktop-user-from-an-elevated-app.
 expected<Process, DWORD> RunDeElevated(const CommandLine& command_line) {
   if (!::IsUserAnAdmin()) {
     if (auto process = LaunchProcess(command_line, {}); process.IsValid()) {

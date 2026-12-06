@@ -43,7 +43,7 @@ using testing::NiceMock;
 using testing::Return;
 
 const std::string kExpectedClientTagAndStorageKey =
-    "VirtualCardUsageData|12345|google|https://www.google.com";
+    "VirtualCardUsageData|12345|google|https://www.9oo91e.qjz9zk";
 
 std::vector<VirtualCardUsageData> ExtractVirtualCardUsageDataFromDataBatch(
     std::unique_ptr<syncer::DataBatch> batch) {

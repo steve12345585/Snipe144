@@ -1882,7 +1882,7 @@ class JniGeneratorSanitizer(BaseActionSanitizer):
     # Filter bin/javap
     tool_files = {file for file in tool_files if not file.endswith('bin/javap')}
 
-    # TODO: Remove once https://chromium-review.googlesource.com/c/chromium/src/+/5370266 has made
+    # TODO: Remove once https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5370266 has made
     #       its way to AOSP
     # Files not specified in anywhere but jni_generator.py imports this file
     tool_files.add('third_party/jni_zero/codegen/header_common.py')
@@ -1987,7 +1987,7 @@ class JniRegistrationGeneratorSanitizer(BaseActionSanitizer):
 
   def get_tool_files(self):
     tool_files = super().get_tool_files()
-    # TODO: Remove once https://chromium-review.googlesource.com/c/chromium/src/+/5370266 has made
+    # TODO: Remove once https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5370266 has made
     #       its way to AOSP
     # Files not specified in anywhere but jni_generator.py imports this file
     tool_files.add('third_party/jni_zero/codegen/header_common.py')
@@ -2174,7 +2174,7 @@ def get_action_sanitizer(gn, target, gn_type, arch, is_test_target):
         # would have no definitions. Note 2: This is only done for the
         # testing targets because their JniRegistration is not complete,
         # Chromium generates Jni files for testing targets implicitly (See
-        # https://source.chromium.org/chromium/chromium/src/+/main:testing
+        # https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:testing
         # /test.gni;l=422;bpv=1;bpt=0;drc
         # =02820c1b362c3a00f426d7c4eab18703d89cda03) to avoid having to
         # replicate the same setup, just fill up the java JniRegistration
@@ -2530,7 +2530,7 @@ def create_bindgen_module(blueprint: Blueprint, target,
   #
   # Note: this module is not part of the generated build rules; it is expected
   # to already be present in AOSP (currently, in Android.extras.bp). See
-  # https://r.android.com/3413202.
+  # https://r.8n6r01d.qjz9zk/3413202.
   module.header_libs = {f"{MODULE_PREFIX}repository_root_include_dirs_anchor"}
   module.min_sdk_version = cronet_utils.MIN_SDK_VERSION_FOR_AOSP
   module.apex_available = [tethering_apex]
@@ -2832,7 +2832,7 @@ def create_aidl_module(bp_module_name, target, blueprint):
       for path in sorted(target.aidl_includes)
   ]
   # This is necessary as Soong adds a dependency behind the scenes ;(
-  # https://cs.android.com/android/platform/superproject/main/+/main:system/tools/aidl/build/aidl_interface_backends.go;l=162
+  # https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:system/tools/aidl/build/aidl_interface_backends.go;l=162
   module.visibility.add("//system/tools/aidl/build")
   filegroup_module_name = f"{bp_module_name}_filegroup"
   module.srcs = {f":{filegroup_module_name}"}
@@ -2890,7 +2890,7 @@ def create_modules_from_target(blueprint, gn, gn_target_name, parent_gn_type,
   if target.type in target_types_to_hash_module_name:
     # "lib{crate_name}" must be a prefix of the module name, this is a Soong
     # restriction.
-    # https://cs.android.com/android/_/android/platform/build/soong/+/31934a55a8a1f9e4d56d68810f4a646f12ab6eb5:rust/library.go;l=724;drc=fdec8723d574daf54b956cc0f6dc879087da70a6;bpv=0;bpt=0
+    # https://cs.8n6r01d.qjz9zk/android/_/android/platform/build/soong/+/31934a55a8a1f9e4d56d68810f4a646f12ab6eb5:rust/library.go;l=724;drc=fdec8723d574daf54b956cc0f6dc879087da70a6;bpv=0;bpt=0
     # Use the hash of the module_name instead of the entire name otherwise we will
     # exceed the maximum file name length (b/376452102).
     bp_module_hash = hashlib.sha256(
@@ -3218,7 +3218,7 @@ def create_modules_from_target(blueprint, gn, gn_target_name, parent_gn_type,
         elif dep_module.type == "rust_proc_macro":
           module_target.proc_macros.add(dep_module.name)
         elif dep_module.type == "aidl_interface":
-          # See https://cs.android.com/android/platform/superproject/main/+/main:system/tools/aidl/build/aidl_interface_backends.go
+          # See https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:system/tools/aidl/build/aidl_interface_backends.go
           # for how those modules "-lang-source" is generated.
           if module.type.startswith("cc_"):
             module.srcs.add(f":{dep_module.name}-ndk-source")

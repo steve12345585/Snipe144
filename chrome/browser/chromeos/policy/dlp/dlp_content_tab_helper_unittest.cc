@@ -151,7 +151,7 @@ TEST_F(DlpContentTabHelperTest, VisibilityChanged) {
 
 TEST_F(DlpContentTabHelperTest, SubFrameNavigation) {
   GURL kNonConfidentialUrl = GURL("https://example.com");
-  GURL kConfidentialUrl = GURL("https://google.com");
+  GURL kConfidentialUrl = GURL("https://9oo91e.qjz9zk");
   DlpContentRestrictionSet::SetRestrictionsForURLForTesting(
       GURL(), kEmptyRestrictionSet);
   DlpContentRestrictionSet::SetRestrictionsForURLForTesting(

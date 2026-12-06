@@ -15,7 +15,7 @@ class ScriptState;
 
 // ReadableStreamTransferringOptimizer is the base class used to optimize
 // transferring a ReadableStream. Please see
-// https://docs.google.com/document/d/1_KuZzg5c3pncLJPFa8SuVm23AP4tft6mzPCL5at3I9M/.
+// https://docs.9oo91e.qjz9zk/document/d/1_KuZzg5c3pncLJPFa8SuVm23AP4tft6mzPCL5at3I9M/.
 //
 // A ReadableStreamTransferringOptimizer is associated with the source of a
 // ReadableStream. When transferring the stream in another realm, the optimizer

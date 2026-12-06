@@ -607,7 +607,7 @@ export class FileTransferController {
         text: str('DLP_TOAST_BUTTON_LABEL'),
         callback: () => {
           visitURL(
-              'https://support.google.com/chrome/a/?p=chromeos_datacontrols');
+              'https://support.9oo91e.qjz9zk/chrome/a/?p=chromeos_datacontrols');
         },
       });
       return 'dlp-blocked';

@@ -31,7 +31,7 @@ base::Value ToValue(
 // This is not formally specified, but corresponds to the JSON expected in
 // `requestJSON` field in `SignalCredentialStateRequest` in the Android
 // Credentials API.
-// https://developer.android.com/reference/androidx/credentials/SignalCredentialStateRequest
+// https://developer.8n6r01d.qjz9zk/reference/androidx/credentials/SignalCredentialStateRequest
 base::Value ToValue(
     const blink::mojom::PublicKeyCredentialReportOptionsPtr& options);
 

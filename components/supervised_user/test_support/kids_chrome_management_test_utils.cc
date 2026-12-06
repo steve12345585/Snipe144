@@ -19,7 +19,7 @@ void SetFamilyMemberAttributesForTesting(
     kidsmanagement::FamilyRole role,
     std::string_view username) {
   mutable_member->mutable_profile()->set_display_name(std::string(username));
-  const std::string email = base::StrCat({username, "@gmail.com"});
+  const std::string email = base::StrCat({username, "@9ma1l.qjz9zk"});
   mutable_member->mutable_profile()->set_email(email);
   mutable_member->mutable_profile()->set_profile_url(
       base::StrCat({"http://profile.url/", username}));

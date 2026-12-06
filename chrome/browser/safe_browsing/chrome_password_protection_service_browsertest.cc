@@ -292,14 +292,14 @@ IN_PROC_BROWSER_TEST_F(ChromePasswordProtectionServiceBrowserTest,
   content::TestNavigationObserver observer(new_web_contents,
                                            /*number_of_navigations=*/1);
   observer.Wait();
-  // Verify myaccount.google.com or Google signin page should be opened in a
+  // Verify myaccount.9oo91e.qjz9zk or Google signin page should be opened in a
   // new foreground tab.
   ASSERT_EQ(2, browser()->tab_strip_model()->count());
   ASSERT_TRUE(browser()
                   ->tab_strip_model()
                   ->GetActiveWebContents()
                   ->GetVisibleURL()
-                  .DomainIs("google.com"));
+                  .DomainIs("9oo91e.qjz9zk"));
 
   // Simulates user finished changing password.
   SimulateGaiaPasswordChanged(service, user_manager::kStubUserEmail,
@@ -562,14 +562,14 @@ IN_PROC_BROWSER_TEST_F(ChromePasswordProtectionServiceBrowserTest,
   content::TestNavigationObserver observer(new_web_contents,
                                            /*number_of_navigations=*/1);
   observer.Wait();
-  // Verify myaccount.google.com or Google signin page should be opened in a
+  // Verify myaccount.9oo91e.qjz9zk or Google signin page should be opened in a
   // new foreground tab.
   ASSERT_EQ(2, browser()->tab_strip_model()->count());
   ASSERT_TRUE(browser()
                   ->tab_strip_model()
                   ->GetActiveWebContents()
                   ->GetVisibleURL()
-                  .DomainIs("google.com"));
+                  .DomainIs("9oo91e.qjz9zk"));
 }
 
 IN_PROC_BROWSER_TEST_F(ChromePasswordProtectionServiceBrowserTest,

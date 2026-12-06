@@ -13,9 +13,9 @@ namespace ui {
 // (Similar to temporarily adding a locale in Control Panel), otherwise
 // |ToUnicodeEx()| will fall-back to the default locale.
 // See MSDN LoadKeyboardLayout():
-// https://msdn.microsoft.com/en-us/library/windows/desktop/ms646305(v=vs.85).aspx
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms646305(v=vs.85).aspx
 // And language constants and strings:
-// https://msdn.microsoft.com/en-us/library/windows/desktop/dd318693(v=vs.85).aspx
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/dd318693(v=vs.85).aspx
 PlatformKeyboardLayout GetPlatformKeyboardLayout(KeyboardLayout layout) {
   switch (layout) {
     case KEYBOARD_LAYOUT_ARABIC:

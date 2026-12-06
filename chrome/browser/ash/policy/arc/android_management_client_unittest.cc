@@ -34,7 +34,7 @@ namespace policy {
 
 namespace {
 
-const char kAccountEmail[] = "fake-account-id@gmail.com";
+const char kAccountEmail[] = "fake-account-id@9ma1l.qjz9zk";
 const char kOAuthToken[] = "fake-oauth-token";
 
 }  // namespace

@@ -61,7 +61,7 @@ class ScriptingPermissionsModifier {
 
   // Revokes permission to run on the origin of `url`, including any permissions
   // that match or overlap with the origin. For instance, removing access to
-  // https://google.com will remove access to *://*.com/* as well.
+  // https://9oo91e.qjz9zk will remove access to *://*.com/* as well.
   // DCHECKs if `url` has not been granted.
   // This may only be called for extensions that can be affected (i.e., for
   // which CanAffectExtension() returns true). Anything else will CHECK.

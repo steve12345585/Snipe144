@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of SafeBrowsing histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -123,8 +123,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.AdvancedProtection.Enabled"
     enum="AdvancedProtectionEnabledStatus" expires_after="2024-02-04">
-  <owner>meacer@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>meacer@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the user has Advanced Protection enabled on desktop. Logged
     on startup when the enabled status changes. Can be logged multiple times for
@@ -135,8 +135,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.Android.AdvancedProtection.Enabled"
     enum="BooleanEnabled" expires_after="2026-04-05">
-  <owner>pkotwicz@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>pkotwicz@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user has Advanced Protection enabled in Android
     settings. Logged on startup. In practice, this counts the number of Chrome
@@ -148,8 +148,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.Android.RealTimeAllowlist.InstallerLoadFromDiskPbFileEmpty"
     units="bool" expires_after="2025-10-31">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether LoadFromDisk is attempting to read an empty pb file path.
     Logged whenever a component update or initial component load occurs for the
@@ -160,8 +160,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.Android.RealTimeAllowlist.IsInAllowlist.{AllowlistSource}Result"
     enum="AndroidRealTimeIsInAllowlistResult" expires_after="2026-05-10">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Measures the result from performing an allowlist check when the
     {AllowlistSource}.
@@ -171,8 +171,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.Android.RealTimeAllowlist.IsInAllowlistElapsed"
     units="ms" expires_after="2026-05-10">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time it takes to perform a real time url allowlist check.
   </summary>
@@ -181,8 +181,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.Android.RealTimeAllowlist.Populate.{AllowlistSource}Result"
     enum="AndroidRealTimePopulateAllowlistResult" expires_after="2026-05-10">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Measures the outcome of populating the allowlist, when the
     {AllowlistSource}.
@@ -193,8 +193,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.Android.RealTimeAllowlist.Populate.{AllowlistSource}Size"
     units="entries" expires_after="2025-10-31">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Measures the number of entries in the allowlist when the {AllowlistSource}.
     This metric is only recorded when populating the allowlist is successful.
@@ -205,8 +205,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.Android.RealTimeAllowlist.Populate.{AllowlistSource}Version"
     units="versioncode" expires_after="2025-10-31">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the version of the allowlist when the {AllowlistSource}. This metric
     is only recorded when populating the allowlist is successful.
@@ -217,8 +217,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.Android.RealTimeAllowlist.PopulateResourceFileElapsed"
     units="ms" expires_after="2025-10-31">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time it takes to initialize a real time url allowlist.
   </summary>
@@ -226,8 +226,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.AndroidTelemetry.ApkDownload.IncompleteReason"
     enum="ApkDownloadTelemetryIncompleteReason" expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records if the telemetry ping sent for APK download contained a full
     referrer chain, or if there was an error collecting the referrer chain.
@@ -244,8 +244,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.AndroidTelemetry.ApkDownload.Outcome"
     enum="ApkDownloadTelemetryOutcome" expires_after="2026-05-24">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a telemetry ping for APK download was sent, or if not, then
     why not. Logged each time a user downloads an APK file on Android. Warning:
@@ -257,8 +257,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.AndroidTelemetry.DownloadDirectlyTriggeredByIntent"
     enum="Boolean" expires_after="2026-06-08">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records whether an APK download on Android was triggered by an intent.
     It is true even when the intent URL does server-side redirects to the final
@@ -271,8 +271,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.ApplicationAdvancedProtectionStatusDetector.Changed.{ApplicationAPStatus}"
     enum="ApplicationAdvancedProtectionEvent" expires_after="2026-10-20">
-  <owner>minap@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>minap@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records events that change application-wide Advanced Protection status
     to {ApplicationAPStatus}.
@@ -287,8 +287,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.AsyncCheck.CommittedNavigationIdsSize"
     units="count" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of committed navigation ids stored in async check tracker. Logged
     each time DidFinishNavigation is called. The size keeps growing until the
@@ -299,8 +299,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.AsyncCheck.HasPostCommitInterstitialSkipped"
     enum="BooleanSkipped" expires_after="2026-03-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether post commit interstitial is skipped when the check is completed
     and the result is don't proceed. Skipped means the check is completed before
@@ -310,8 +310,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.AsyncCheck.PendingCheckersSize" units="count"
     expires_after="2025-12-28">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of pending checkers stored in async check tracker. Logged each time
     TransferUrlChecker is called. This histogram helps us track if we leak any
@@ -321,8 +321,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.AuthenticatedCookieResetEndpoint"
     enum="SafeBrowsingAuthenticatedEndpoint" expires_after="2026-02-22">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records which endpoint changed the Safe Browsing cookie on an authenticated
     request. This is temporary logging to understand a performance change in
@@ -334,8 +334,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.BlockingPage.ThreatType" enum="SBThreatType"
     expires_after="2026-05-03">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the threat type that triggers the safe browsing blocking page. Logged
     each time a safe browsing blocking page is created. Note that this metric
@@ -346,8 +346,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.BrowserThrottle.IntervalBetweenStartAndProcess{ResponseType}"
     units="ms" expires_after="2026-03-22">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the interval between when the browser URL loader starts a request and
     when the browser URL loader is ready to process the response {ResponseType}.
@@ -364,8 +364,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.BrowserThrottle.IsAsyncCheckerTransferred"
     enum="BooleanTransferred" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the async checker is transferred to the tracker when it can be
     transferred (sync check is completed and WillProcessResponse is called). If
@@ -376,8 +376,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.BrowserThrottle.IsAsyncCheckFasterThanSyncCheck"
     enum="BooleanYesNo" expires_after="2026-04-13">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs true if the browser throttle's async checks completed faster than its
     sync checks, and false if the sync checks completed faster. Is not logged if
@@ -389,8 +389,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.BrowserThrottle.IsAsyncCheckTrackerAliveOnTransfer"
     enum="BooleanAvailable" expires_after="2026-07-20">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the async check tracker is alive when the async checker is
     about to be transferred from the browser throttle to the tracker. Only
@@ -403,8 +403,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.BrowserThrottle.IsCheckCompletedOnProcessResponse"
     enum="BooleanCompleted" expires_after="2026-05-24">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the Safe Browsing check is completed when the URL loader starts
     to process a response. If not, the URL loader will be deferred until the
@@ -418,8 +418,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SafeBrowsing.BrowserThrottle.RequestDestination{RequestedSkippedOrChecked}"
     enum="RequestDestination" expires_after="2026-05-24">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the request destination of the URL that is checked by the browser URL
     loader throttle, and whether the URL check was {RequestedSkippedOrChecked}.
@@ -434,8 +434,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.BrowserThrottle.TotalDelay2{ResponseType}"
     units="ms" expires_after="2026-05-17">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the latency between when the browser URL loader was deferred by Safe
     Browsing check and when the check is completed, for URL loaded
@@ -450,8 +450,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.BrowserThrottle.TotalDelay2{UserCategory}"
     units="ms" expires_after="2026-04-12">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the latency between when the browser URL loader was deferred by Safe
     Browsing check and when the check is completed, for {UserCategory} URL check
@@ -471,8 +471,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.CheckBrowseUrl.HasLocalMatch2"
     enum="BooleanMatched" expires_after="2026-05-17">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the Safe Browsing check via CheckBrowseUrl method matched any
     local hash prefixes. Logged each time the Safe Browsing reputation of a URL
@@ -482,8 +482,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.CheckUrl.Action"
     enum="SafeBrowsingCheckUrlAction" expires_after="2026-04-05">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The action of URL check conducted by the Safe Browsing reputation lookup.
   </summary>
@@ -491,8 +491,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SafeBrowsing.CheckUrl.IsDocumentCheckPrefetch"
     enum="BooleanIsPrefetch" expires_after="2025-12-14">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     When a kDocument Safe Browsing URL check completes, logs whether the
     triggering load flags were net::LOAD_PREFETCH, which corresponds to
@@ -505,8 +505,8 @@ chromium-metrics-reviews@google.com.
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of times the Safe Browsing reputation lookup timeout
     happens. Logged each time the Safe Browsing reputation of a URL is checked.
@@ -518,8 +518,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records how long a Safe Browsing {CheckType} lookup took. Logged each time
     this kind of check completes, even if it times out. Note: This is the check
@@ -536,8 +536,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.CheckUrl.UrlRealTimeWithBackgroundHashRealTimeMechanismTriggered"
     enum="Boolean" expires_after="2026-05-10">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a background hash real-time lookup was triggered within the
     UrlRealTimeMechanism for the real-time URL checks.
@@ -546,8 +546,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.CheckUrl.UrlScheme" enum="SafeBrowsingUrlScheme"
     expires_after="2026-05-03">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the scheme of the URL whose Safe Browsing reputation is about to be
     checked. Logged before it has been determined whether or not the scheme is
@@ -557,8 +557,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ClientSafeBrowsingReport.BadRequestReportType"
     enum="ClientSafeBrowsingReportType" expires_after="2026-03-19">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the report type of client safe browsing reports that failed due to
     HTTP error 400: BAD_REQUEST. Logged each time the response is received once
@@ -568,8 +568,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ClientSafeBrowsingReport.DownloadReportSize"
     units="bytes" expires_after="2026-04-26">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of a download client Safe Browsing report. Logged each time before
     a download report is sent.
@@ -579,8 +579,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.DownloadWarningActionSize"
     units="units" expires_after="2026-05-17">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Counts the length of the download_warning_actions field in a client Safe
     Browsing report. Logged each time the field is populated before a report is
@@ -591,8 +591,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.HasThreatDetailsAtFinish.Mainframe"
     enum="BooleanAvailable" expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a threat details job is in progress before sending client
     safe browsing report for blocking page triggered by mainframe. If it is
@@ -603,8 +603,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.HasThreatDetailsForTab.SecurityInterstitial"
     enum="BooleanAvailable" expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a threat details job is running on the current tab before
     sending security interstitial client safe browsing report. The job can be
@@ -618,8 +618,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.NetworkResult.{ReportType}"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-26">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the network result for a client safe browsing report request for
     report type {ReportType}.
@@ -672,8 +672,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the network result for a client safe browsing report request when
     the request {IsAccessTokenIncluded}.
@@ -688,8 +688,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.PasswordReuse.RepeatVisit"
     enum="BooleanRepeatVisit" expires_after="2026-04-12">
-  <owner>nwokedi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>nwokedi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     After a user has interacted with a PhishGuard UI, record whether the user
     has visited the page before.
@@ -699,8 +699,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.PersistDownloadReportResult"
     enum="ClientReportPersistDownloadReportResult" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the call to persisting a download report on disk.
     Logged each time a download report needs to be persisted at shutdown.
@@ -710,8 +710,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.PersisterReadReportSuccessful"
     enum="BooleanSuccess" expires_after="2025-12-28">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether reading a persisted report is successful. Logged each time a
     persisted report is found on startup.
@@ -721,15 +721,15 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.PersisterReportCountOnStartup"
     units="count" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>Record the number of persisted report on startup.</summary>
 </histogram>
 
 <histogram name="SafeBrowsing.ClientSafeBrowsingReport.PersisterWriteResult"
     enum="ClientReportPersisterWriteResult" expires_after="2026-05-03">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of persisting a report on disk. Logged each time the
     persister write a report on disk.
@@ -738,8 +738,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ClientSafeBrowsingReport.ReportType"
     enum="ClientSafeBrowsingReportType" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the report type of client safe browsing reports. Logged each time a
     report is about to be sent. It's not logged on failed cases (e.g.
@@ -749,8 +749,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ClientSafeBrowsingReport.RequestHasToken"
     enum="BooleanSent" expires_after="2026-04-26">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a sent client safe browsing report request contains a
     GAIA-tied OAuth2 token. This token is sent only for signed-in Enhanced Safe
@@ -760,8 +760,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ClientSafeBrowsingReport.ResponseReceived"
     enum="ClientSafeBrowsingReportType" expires_after="2026-05-26">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs per report type when the network request to send the report completes.
     Logged each time the response is received once a report has been sent.
@@ -770,8 +770,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ClientSafeBrowsingReport.ResponseSuccessful"
     enum="ClientSafeBrowsingReportType" expires_after="2026-05-26">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs per report type when the network request to send the report completes
     when the response was 200 OK and no net error. Logged each time the response
@@ -782,8 +782,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ClientSafeBrowsingReport.SendDownloadReportResult"
     enum="ClientReportSendDownloadReportResult" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the call to send a download report to the backend.
     Logged each time a download report needs to be sent.
@@ -792,8 +792,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ClientSidePhishingDetection.AllowlistMatchResult"
     enum="SafeBrowsingAllowlistAsyncMatch" expires_after="2026-04-20">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the result of checking a URL against the local client-side phishing
     detection allowlist. This is triggered whenever the allowlist is checked,
@@ -804,8 +804,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.CookieAgeHours2" units="hours"
     expires_after="2026-06-26">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the age of the Safe Browsing cookie at profile startup or when a new
     profile is created, if there is a cookie present. Recorded for regular or
@@ -816,8 +816,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.Daily.BypassCountLast28Days.{UserState}.AllEvents"
     units="events" expires_after="2026-03-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the total number of bypass events in the last 28 days. Recorded for all
     non-Incognito profiles that are under {UserState} every 24 hours and at
@@ -829,8 +829,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.Daily.SecuritySensitiveCountLast28Days.{UserState}.AllEvents"
     units="events" expires_after="2026-04-12">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the total number of security sensitive events in the last 28 days.
     Recorded for all non-Incognito profiles that are under {UserState} every 24
@@ -841,8 +841,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Desktop.AdvancedProtection.Enabled"
     enum="BooleanEnabled" expires_after="2026-04-05">
-  <owner>pkotwicz@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>pkotwicz@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user's signed-in account is enrolled in the Google
     Advanced Protection Program. Records false if the profile is not signed-in.
@@ -857,8 +857,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an ESB user has sent a Protego ping to the Safe Browsing
     consumer API servers within the last 24 hours. If a ping was sent since the
@@ -876,8 +876,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Similar to the metric SafeBrowsing.Enhanced.ProtegoRequestSentInLast24Hours.
     Records whether an ESB user has sent a Protego ping to the Safe Browsing
@@ -893,8 +893,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Enhanced.ProtegoRequestSentInLast28Days"
     enum="SafeBrowsingEnhancedProtegoPingType" expires_after="2026-05-10">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Similar to the SafeBrowsing.Enhanced.ProtegoRequestSentInLast7Days metric,
     records whether an ESB user has sent a Protego ping to the Safe Browsing
@@ -909,8 +909,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Enhanced.ProtegoRequestSentInLast7Days"
     enum="SafeBrowsingEnhancedProtegoPingType" expires_after="2026-03-08">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Similar to the SafeBrowsing.Enhanced.ProtegoRequestSentInLast24Hours2
     metric, records whether an ESB user has sent a Protego ping to the Safe
@@ -928,8 +928,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the last bypass event type before a user disables Enhanced Safe
     Browsing. Logged each time a user disables Enhanced Safe Browsing. Logged at
@@ -939,8 +939,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.EsbDisabled.LastEnabledInterval" units="days"
     expires_after="2026-01-06">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the time interval between the last time Enhanced Safe Browsing was
     enabled and the current disabling event. Logged each time a user disables
@@ -951,8 +951,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.EsbDisabled.LastSecuritySensitiveEventType"
     enum="SBMetricsCollectorEventType" expires_after="2026-03-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the last security sensitive event type before a user disables
     Enhanced Safe Browsing. Logged each time a user disables Enhanced Safe
@@ -963,8 +963,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.EsbDisabled.TimesDisabledLast28Days.{EnabledDuration}"
     units="times" expires_after="2026-03-14">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of times Enhanced Safe Browsing was disabled the last 28
     days. Logged each time a user disables ESB. The length of the interval that
@@ -978,8 +978,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.EsbDownloadRowPromo.Outcome"
     enum="SafeBrowsingEsbDownloadRowPromoOutcome" expires_after="2026-06-22">
-  <owner>awado@google.com</owner>
-  <owner>chrome-safebrowsing-alerts@google.com</owner>
+  <owner>awado@9oo91e.qjz9zk</owner>
+  <owner>chrome-safebrowsing-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of showing an ESB promotion on a download item on the
     chrome://downloads page. Promotions are only shown on downloads that have
@@ -991,8 +991,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.EsbPromotionFlow.IphShown"
     enum="SafeBrowsingReferralMethod" expires_after="2026-05-17">
-  <owner>awado@google.com</owner>
-  <owner>chrome-safebrowsing-alerts@google.com</owner>
+  <owner>awado@9oo91e.qjz9zk</owner>
+  <owner>chrome-safebrowsing-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of times the In-Product-Help (IPH) bubble is triggered on
     the Chrome security settings page from one of the three Enhanced Safe
@@ -1002,8 +1002,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionPersister.AgedFileFound"
     enum="BooleanFound" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records if a persisted file is older than 3 days. Every file that is found
     on disk will have its age checked.
@@ -1012,8 +1012,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionPersister.CacheSize" units="files"
     expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of persisted files on disk when the telemetry persister
     is first initiated. The cache size is only checked when the persister init
@@ -1023,8 +1023,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionPersister.PersistedFileSize"
     units="bytes" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of a persisted file in bytes. This is recorded for any file found
     on disk, regardless of if it was successfully read.
@@ -1033,8 +1033,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionPersister.ReadResult"
     enum="BooleanSuccess" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the read request succeeded or not. This is recorded once for every
     time the persister attempts to read from a file. Read requests happen when
@@ -1045,8 +1045,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionPersister.WriteResult{Trigger}"
     enum="BooleanSuccess" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the write request succeeded or not. This is recorded once for every
     file written{Trigger}. Write requests happen on Chrome shutdown and when an
@@ -1061,8 +1061,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionSafetyHub.ThreeDotDetails"
     units="Navigation" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extensions that trigger a safety check review are displayed to the user via
     a panel on the chrome://extensions/ page. If a user clicks the three dot
@@ -1072,8 +1072,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionSafetyHub.Trigger.{Action}"
     enum="SafetyCheckWarningReason" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extensions that trigger a safety check review are displayed to the user via
     a panel on the chrome://extensions/ page. These extensions should be
@@ -1090,8 +1090,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.Enterprise.ReportSize"
     units="bytes" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of an enterprise telemetry report. This is recorded once for each
     send to Chrome Enterprise Reporting server, regardless of whether it was
@@ -1102,8 +1102,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.Enterprise.Signals.SignalType"
     enum="SBExtensionTelemetrySignalsSignalType" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the extension telemetry signal type. Logged each time a signal is
     triggered (eg. a cookies.get API call is invoked). Applicable only to
@@ -1113,8 +1113,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.FileData.CollectionDuration"
     units="ms" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram measures how long it takes to collect file
@@ -1129,8 +1129,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ExtensionTelemetry.FileData.LargestFileSizeObserved"
     units="bytes" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram records the largest file size observed while
@@ -1142,8 +1142,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.FileData.NumFilesFound"
     units="files" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram records the number of applicable files found
@@ -1157,8 +1157,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ExtensionTelemetry.FileData.NumFilesOverProcessingLimit"
     units="files" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram records the number of files not processed
@@ -1171,8 +1171,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ExtensionTelemetry.FileData.NumFilesOverSizeLimit"
     units="files" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram records the number of files not processed
@@ -1184,8 +1184,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.FileData.NumFilesProcessed"
     units="files" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram records the number of successfully processed
@@ -1198,8 +1198,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ExtensionTelemetry.FileData.NumOffstoreExtensions"
     units="extensions" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram records the number of off-store extensions
@@ -1211,8 +1211,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.FileData.ProcessedFileSize"
     units="bytes" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram records the size of a successfully processed
@@ -1223,8 +1223,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.FileData.ValidExtension"
     enum="BooleanValid" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Extension telemetry includes file data such as file hashes for off-store
     extension files. This histogram records true for a valid extension, and
@@ -1236,8 +1236,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.FilePersistedAtWriteInterval"
     enum="Boolean" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records if the extension telemetry service is persisting a report at a write
     interval. True represents a persist event during a write interval, false
@@ -1252,8 +1252,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The HTTP response code or net error from each upload attempt. This is
     recorded once for each network request made as part of an upload, i.e. if an
@@ -1267,8 +1267,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ExtensionTelemetry.OffstoreExtensionDisabledReason"
     enum="SBExtensionTelemetryDisableReason" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason an off-store extension is disabled. This histogram is
     emitted when Chrome disables an off-store extension based on a verdict
@@ -1279,8 +1279,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ExtensionTelemetry.OffstoreExtensionReenabled_PastDisabledReason"
     enum="SBExtensionTelemetryDisableReason" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the previous blocklist state for an off-store extension when it is
     re-enabled. This histogram is emitted when Chrome re-enables a previously
@@ -1291,8 +1291,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.RetriesTillUploadSuccess"
     units="retries" expires_after="2026-05-11">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Counts how many retries were needed to successfully complete the upload
     request. This is emitted only for a successful upload. Upload attempts occur
@@ -1304,8 +1304,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ExtensionTelemetry.SearchHijackingDetector.HeuristicMatch"
     enum="Boolean" expires_after="2026-08-18">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the search hijacking detector's heuristic has been matched.
     A match is triggered when the number of omnibox searches exceeds the number
@@ -1318,8 +1318,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.ExtensionTelemetry.SearchHijackingDetector.SearchVsSerpCount"
     enum="SBExtensionTelemetrySearchVsSerpCount" expires_after="2026-08-18">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records a comparison of the omnibox search and search engine results page
     (SERP) landing counts at a given time interval. This is logged each time the
@@ -1330,8 +1330,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.Signals.Discarded"
     enum="SBExtensionTelemetrySignalsSignalType" expires_after="2026-05-11">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records discarded extension telemetry signals by type. Logged each time a
     signal is discarded because it contains invalid data (e.g., invalid
@@ -1345,8 +1345,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.Signals.SignalType"
     enum="SBExtensionTelemetrySignalsSignalType" expires_after="2026-05-11">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the extension telemetry signal type. Logged each time a signal is
     triggered (eg. a tabs.executeScript API call is invoked). The signal can be
@@ -1361,8 +1361,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of the upload request body. This is recorded once for each upload,
     regardless of whether it was successful. Upload attempts occur periodically
@@ -1372,8 +1372,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.UploadSize.{SignalType}"
     units="bytes" expires_after="2026-05-11">
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The data size of the {SignalType} generated for an extension. The size is
     recorded at the time of telemetry report creation, regardless of whether the
@@ -1398,8 +1398,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.UploadSuccess"
     enum="BooleanSuccess" expires_after="2026-05-11">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the overall upload request succeeded or not. This is recorded once
     for an upload request, regardless of how many retries were needed to
@@ -1411,8 +1411,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ExtensionTelemetry.{Result}UploadDuration"
     units="ms" expires_after="2026-05-11">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Measures the total duration (including delay due to retries) of a {Result}
     upload request. This is recorded after the last retry on every {Result}
@@ -1431,8 +1431,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The result of reading/parsing/accepting a new proto for the FileTypePolices
     repo of file extensions and their meta data.
@@ -1445,8 +1445,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.FileTypeUpdate.DynamicUpdateVersion"
     units="FileTypePolicies Version" expires_after="2026-05-24">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Integer version number citing which version of the proto data chrome just
     loaded. Latest version is in download_file_types.asciipb.
@@ -1459,8 +1459,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.FileTypeUpdate.FailedUpdateDestinationVersion"
     units="FileTypePolices Version" expires_after="2026-01-06">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the new config version when we fail to update due to the new version
     being lower than the current version.
@@ -1469,8 +1469,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.FileTypeUpdate.FailedUpdateSourceVersion"
     units="FileTypePolices Version" expires_after="2026-01-06">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the current config version when we fail to update due to the new
     version being lower than the current version.
@@ -1479,8 +1479,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.FileTypeUpdate.ResourceBundleResult"
     enum="SBFileTypeUpdateResult" expires_after="2026-01-06">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The result of reading/parsing/accepting a new proto for the FileTypePolices
     repo of file extensions and their meta data.
@@ -1492,8 +1492,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.FileTypeUpdate.ResourceBundleVersion"
     units="FileTypePolicies Version" expires_after="2026-01-06">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Integer version number citing which version of the proto data chrome just
     loaded. Latest version is in download_file_types.asciipb.
@@ -1505,8 +1505,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GetReferringAppInfo.Duration" units="ms"
     expires_after="2026-02-22">
-  <owner>nwokedi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>nwokedi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration GetReferringAppInfo. Recorded on downloads in Clank, PG
     pings, and viewing the Referrer Chain tab of chrome://safe-browsing.
@@ -1515,8 +1515,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GetReferringAppInfo.WithWebApk.Duration"
     units="ms" expires_after="2026-02-01">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the elapsed time in GetReferringAppInfo() when requesting WebAPK
     info to be retrieved from Java. This is recorded on a subset of calls for
@@ -1526,8 +1526,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GetReferringAppInfo.WithWebApk.FoundWebApk"
     enum="BooleanFound" expires_after="2026-02-01">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether GetReferringAppInfo(), when requesting WebAPK info to be
     retrieved from Java, found a valid WebAPK start_url.
@@ -1536,20 +1536,20 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GmsSafeBrowsingApi.ApiExceptionStatusCode"
     enum="SafeBrowsingApiExceptionStatusCode" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the status code from SafeBrowsing API. Only logged if the API throws
     an ApiException. The code definition can be found in
-    https://developers.google.com/android/reference/com/google/android/gms/common/api/CommonStatusCodes.
+    https://developers.9oo91e.qjz9zk/android/reference/com/google/android/gms/common/api/CommonStatusCodes.
   </summary>
 </histogram>
 
 <histogram
     name="SafeBrowsing.GmsSafeBrowsingApi.CheckDelta.SuccessWithRealTime"
     units="microseconds" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The microseconds between sending the SafeBrowsing API real time call and
     receiving the SUCCESS_WITH_REAL_TIME response. The end time is fixed in java
@@ -1567,8 +1567,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The microseconds between sending the SafeBrowsing API {Protocol} call and
     receiving the response. The end time is fixed in java code and does not
@@ -1585,8 +1585,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GmsSafeBrowsingApi.HasUnknownExceptionType"
     enum="BooleanSafeBrowsingApiUnknownException" expires_after="2026-04-05">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Safe Browsing API throws an unknown exception type. Only
     logged if the API throws an exception.
@@ -1595,8 +1595,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GmsSafeBrowsingApi.IsAvailable{Protocol}"
     enum="BooleanAvailable" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the SafeBrowsing API is available. The API can be
     unavailable if a non-recoverable error was encountered in a previous call.
@@ -1608,8 +1608,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.GmsSafeBrowsingApi.JavaValidationResult{Protocol}"
     enum="SafeBrowsingApiJavaValidationResult" expires_after="2026-06-03">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the result after validating the response from SafeBrowsing API. The
     result can be invalid if there is a version mismatch bewteen Chrome and
@@ -1626,8 +1626,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the {Protocol} lookup result from SafeBrowsing API. In rare
     circumstance (e.g. version mismatch), there may be out of range samples in
@@ -1643,8 +1643,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GmsSafeBrowsingApi.ResponseStatus{Protocol}"
     enum="SafeBrowsingApiResponseStatus" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the {Protocol} response status from SafeBrowsing API if the lookup
     result is successful. In rare circumstance (e.g. version mismatch), there
@@ -1656,8 +1656,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.GmsSafeBrowsingApi.ThreatAttributeCount{Protocol}"
     units="entries" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the length of threat attributes from SafeBrowsing API if the
     {Protocol} lookup result is successful.
@@ -1667,8 +1667,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GmsSafeBrowsingApi.ThreatAttribute{Protocol}"
     enum="SafeBrowsingApiThreatAttribute" expires_after="2026-01-10">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records each threat attribute from SafeBrowsing API if the {Protocol} lookup
     result is successful. May be logged more than once in one single response
@@ -1680,8 +1680,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.GmsSafeBrowsingApi.ThreatType2{Protocol}"
     enum="SafeBrowsingApiThreatType" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the threat type from SafeBrowsing API if the {Protocol} lookup
     result is successful. In rare circumstance (e.g. version mismatch), there
@@ -1693,8 +1693,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HasCookieAtStartup2" enum="Boolean"
     expires_after="2026-06-26">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a Safe Browsing cookie exists at profile startup or when a
     new profile is created. Recorded for regular or incognito profiles.
@@ -1706,8 +1706,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the network result for a Safe Browsing hit report request.
   </summary>
@@ -1715,8 +1715,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HitReport.ThreatType" enum="SBThreatType"
     expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the threat type that triggered the hit report. Logged when a hit
     report is sent.
@@ -1725,8 +1725,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.AllowlistSizeTooSmall"
     enum="BooleanUnavailable" expires_after="2026-05-17">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the size of the high confidence allowlist is too small. It can
     happen if it is misconfigured on the server-side, or the local file is
@@ -1738,8 +1738,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.AllStoresAvailable" enum="BooleanAvailable"
     expires_after="2026-05-17">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the local Safe Browsing stores are available. If not, all URLs
     are marked as safe during the lookup. Logged each time a top frame URL
@@ -1749,8 +1749,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.BackoffState" enum="BooleanBackoff"
     expires_after="2026-05-24">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs if the hash-prefix real-time lookup service is currently in backoff
     state due to previous errors. Logs whenever a hash-prefix real-time request
@@ -1761,8 +1761,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.Cache.FullHashCount" units="entries"
     expires_after="2026-07-05">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of full hashes in the local hash-prefix real-time lookup
     cache for this profile. Logged each time cleanup of expired entries is
@@ -1773,8 +1773,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.Cache.HashPrefixCount" units="entries"
     expires_after="2026-03-07">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of hash prefixes in the local hash-prefix real-time
     lookup cache for this profile. Logged each time cleanup of expired entries
@@ -1785,8 +1785,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.CacheDuration.InitialOnSet" units="ms"
     expires_after="2026-04-26">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the cache duration that an item will have for a hash-prefix real-time
     lookup. Logged when the item is added to the cache.
@@ -1795,8 +1795,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.CacheDuration.RemainingOnHit" units="ms"
     expires_after="2026-03-07">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the remaining cache duration that an item has for a hash-prefix
     real-time lookup. Logged when there is a cache hit for the item.
@@ -1805,8 +1805,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.CacheHit" enum="BooleanCacheHit"
     expires_after="2026-03-07">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether there was a cache hit when a hash prefix was searched for in
     the local cache for hash-prefix real-time lookups. A cache hit means the
@@ -1819,8 +1819,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.CacheHitAllPrefixes" enum="BooleanCacheHit"
     expires_after="2026-03-07">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether all hash prefixes were found in the hash-prefix real-time
     lookups local cache. It indicates that as a result of the cache, there was
@@ -1831,8 +1831,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.CanGetReputationOfUrl"
     enum="BooleanCanCheckUrl" expires_after="2026-01-10">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether Safe Browsing can get the reputation of a URL when a
     hash-prefix real-time check is needed. Logged when URL is loading and
@@ -1843,8 +1843,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.HPRT.FailedNetResultIsFromEarlyOhttpClientDestruct"
     enum="BooleanYesNo" expires_after="2026-02-01">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logged when a SafeBrowsing hash-prefix real-time lookup request results in a
     net error ERR_FAILED. Specifies whether or not the error was caused by the
@@ -1854,8 +1854,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.FoundUnmatchedFullHashes"
     enum="BooleanFound" expires_after="2026-01-11">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the response from the hash-prefix real-time lookup contained
     any full hashes that did not match the requested hash prefixes. This is
@@ -1865,8 +1865,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.GetCache.Time" units="ms"
     expires_after="2026-03-22">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the latency between the start of getting a result from the cache and
     when the cached item is actually obtained for hash-prefix real-time lookups.
@@ -1876,8 +1876,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.HashDatabaseFallbackThreatType{TriggerType}"
     enum="SBThreatType" expires_after="2026-05-17">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the threat type when the hash-prefix real-time lookup falls back to
     hash-prefix local database lookup. This happens when {TriggerType}.
@@ -1891,8 +1891,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.HasOhttpKey" enum="BooleanHasKey"
     expires_after="2026-03-22">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether hash realtime service can obtain a non empty key from OHTTP key
     service. The lookup will fail if there is no key. Logged each time a top
@@ -1903,8 +1903,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.Ineligible.{IneligibleReason}"
     enum="BooleanIneligible" expires_after="2026-05-03">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether hash-prefix real-time lookups are ineligible due to
     {IneligibleReason}. Logged when a browser URL loader throttle is created.
@@ -1928,8 +1928,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.IsLookupServiceFound" enum="BooleanFound"
     expires_after="2026-07-05">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the hash-prefix real-time lookup service is found when a hash-
     prefix real-time check is needed. The lookup service is available if it is
@@ -1943,8 +1943,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the result of checking the URL against the local Safe Browsing high
     confidence allowlist. Logged each time a top frame URL navigation happens
@@ -1954,8 +1954,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.Network.Result.WhenEnteringBackoff"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-03">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Response or error codes from SafeBrowsing hash-prefix real-time lookups.
     Logged when the resource check's lookup request results in entering backoff
@@ -1968,8 +1968,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the roundtrip time it took to perform a Safe Browsing hash-prefix
     real-time lookup. Logged on each resource check for which a lookup request
@@ -1979,8 +1979,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.Network.{ResponseSource}Result"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-24">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Response or error codes from SafeBrowsing hash-prefix real-time lookups that
     are obtained from {ResponseSource}. Logged on each resource check for which
@@ -1999,8 +1999,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.OhttpKeyService.BackoffState"
     enum="BooleanBackoff" expires_after="2026-04-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs if the OHTTP key service is currently in backoff state due to previous
     errors. Logs whenever a key fetch request is about to be attempted (either
@@ -2011,8 +2011,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.OhttpKeyService.FetchKeyTriggerReason"
     enum="SafeBrowsingOhttpFetchKeyTriggerReason" expires_after="2026-04-26">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs how the key fetch is triggered. Logs whenever a key fetch request is
     about to be attempted (either triggered by hash prefix lookup, asynchronous
@@ -2024,8 +2024,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.HPRT.OhttpKeyService.FirstLookupResponseCodeFromCurrentKey"
     enum="HttpResponseCode" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     HTTP response code from the first SafeBrowsing hash-prefix real-time lookup
     using the current ohttp key. Logged only for the first response after a new
@@ -2037,8 +2037,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.OhttpKeyService.HasCachedKey"
     enum="BooleanHasKey" expires_after="2026-03-22">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether OHTTP key service has a valid key cached in memory. Logged each
     time a key is requested through the get OHTTP key API.
@@ -2047,8 +2047,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.OhttpKeyService.Network.Result"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-24">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Response or error codes from OHTTP key hosting endpoint. Logged on each key
     fetch request that is sent to the server.
@@ -2057,8 +2057,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.OhttpKeyService.Network.Time" units="ms"
     expires_after="2026-05-24">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the roundtrip time it took to fetch a new OHTTP key. Logged on each key
     fetch request that is sent to the server.
@@ -2070,8 +2070,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the return status for hash-prefix real-time lookups. This is logged
     when the service is returning a response, which can be: if the result is
@@ -2083,8 +2083,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.Request.CountOfPrefixes" units="prefixes"
     expires_after="2026-03-07">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The number of prefixes included in a hash-prefix real-time lookup request
     sent to the Google Safe Browsing servers. This excludes any prefixes found
@@ -2094,8 +2094,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.HPRT.ThreatInfoSize" units="verdicts"
     expires_after="2026-07-13">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the number of unsafe threat type verdicts received in the check
     response (including cached results) that are relevant to hash-prefix
@@ -2107,9 +2107,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.IOS.IsCheckCompletedOnShouldAllowResponse"
     enum="BooleanCompleted" expires_after="2026-05-10">
-  <owner>danieltwhite@google.com</owner>
-  <owner>joemerramos@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>danieltwhite@9oo91e.qjz9zk</owner>
+  <owner>joemerramos@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the Safe Browsing check is completed when a navigation response
     has arrived. If not, the navigation will be deferred until the Safe Browsing
@@ -2119,9 +2119,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.IOS.RepeatedResponseCalled"
     enum="BooleanSubsequentResponse" expires_after="2026-03-08">
-  <owner>danieltwhite@google.com</owner>
-  <owner>joemerramos@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>danieltwhite@9oo91e.qjz9zk</owner>
+  <owner>joemerramos@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether a subsequent Safe Browsing navigation response without a
     matching call to ShouldAllowRequest was called. Logs on each subsequent
@@ -2131,9 +2131,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.IOS.TotalDelay" units="ms"
     expires_after="2026-05-11">
-  <owner>danieltwhite@google.com</owner>
-  <owner>joemerramos@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>danieltwhite@9oo91e.qjz9zk</owner>
+  <owner>joemerramos@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the latency between when a navigation response policy decision was
     deferred by Safe Browsing check and when the check is completed. Logs each
@@ -2144,9 +2144,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.IOS.TotalDelay2{UserCategory}" units="ms"
     expires_after="2026-03-29">
-  <owner>danieltwhite@google.com</owner>
-  <owner>joemerramos@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>danieltwhite@9oo91e.qjz9zk</owner>
+  <owner>joemerramos@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the latency between when a navigation response policy decision was
     deferred by a Safe Browsing check and when the check is completed, for a
@@ -2165,9 +2165,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.LocalBinaryUploadRequest.DlpResult"
     enum="BooleanSuccess" expires_after="2026-11-20">
-  <owner>domfc@chromium.org</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records whether local DLP scanning succeeded or not. It is logged once
     for each binary upload with DLP scanning enabled (file download or upload
@@ -2177,9 +2177,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.LocalBinaryUploadRequest.Duration" units="ms"
     expires_after="2026-11-20">
-  <owner>domfc@chromium.org</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records the duration of each binary upload request. It is logged once
     for each binary upload (file download or upload with the appropriate
@@ -2189,9 +2189,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.LocalBinaryUploadRequest.Result"
     enum="BooleanSuccess" expires_after="2026-11-20">
-  <owner>domfc@chromium.org</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records whether DLP scanning succeeded or not. It is logged once for
     each binary upload with DLP scanning enabled (file download or upload with
@@ -2205,9 +2205,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>drubery@chromium.org</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The net error or HTTP response code returned when a multipart uploader
     response is received for {UploaderConsumer}.
@@ -2221,8 +2221,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NavigationIdMatchedInUnsafeResource"
     enum="BooleanMatched" expires_after="2025-12-28">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the navigation id of the current navigation matches the one
     that is stored in unsafe resources. A warning will likely be shown if the
@@ -2234,8 +2234,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NavigationObserver.RedirectForTelScheme"
     enum="BooleanAccepted" expires_after="2026-01-11">
-  <owner>nwokedi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>nwokedi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs how many times users are redirected for tel URL. This serves as an
     estimate how often users are (unknowingly) being redirected to possibly
@@ -2245,8 +2245,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NavigationThrottle.IsSameURL"
     enum="BooleanSameURL" expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the URL being navigated to is the same as the URL flagged by
     Safe Browsing. They can be different if a server redirect is encountered.
@@ -2258,8 +2258,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.NotificationContentDetection.AllowlistCheckLatency"
     units="ms" expires_after="2026-04-26">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the latency of performing an allowlist check that happens before
     (possibly) performing inference on the notification content detection model.
@@ -2270,8 +2270,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.NotificationContentDetection.DisplayPersistentNotificationEvent"
     enum="DisplayPersistentNotificationEvents" expires_after="2026-05-10">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records 2 events for displaying a persistent notification for the feature
     that shows warnings for suspicious notifications. The first event is logged
@@ -2285,8 +2285,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NotificationContentDetection.SuspiciousScore"
     units="score" expires_after="2026-04-26">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the suspicious label's score (or probability) from the notification
     content detection LiteRT model for some notification contents. Logged each
@@ -2297,8 +2297,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NotificationRevocationSource"
     enum="NotificationRevocationSource" expires_after="2026-08-21">
-  <owner>skrakowi@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason an unwanted notification revocation occurred. Logged when
     the notification permission is revoked.
@@ -2307,8 +2307,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NotificationsGlobalCacheList.OriginIsListed"
     enum="BooleanMatched" expires_after="2026-08-11">
-  <owner>skrakowi@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an origin is on the notifications global cache list. Logged
     when checking if an origin is on the notifications global cache list, only
@@ -2318,8 +2318,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NotificationsGlobalCacheList.Size"
     units="entries" expires_after="2026-08-11">
-  <owner>skrakowi@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of entries in the notifications global cache list of top
     legitimate notification senders. Logged when checking if an origin is on the
@@ -2329,8 +2329,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NotificationTelemetry.CSBRR.Size" units="bytes"
     expires_after="2026-04-27">
-  <owner>nwokedi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>nwokedi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the size of a ClientSafeBrowsingReportRequest (CSBRR) in bytes. It
     is logged when the the NotificationTelemetryService's timer's interval has
@@ -2341,8 +2341,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.NotificationTelemetry.NetworkResult"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-11">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the net error or HTTP response code after sending a Notification
     Telemetry report.
@@ -2352,8 +2352,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.NotificationTelemetry.ServiceWorkerScopeURL.IsAllowlisted"
     enum="Boolean" expires_after="2026-05-11">
-  <owner>anunoy@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>anunoy@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the service worker's scope URL is present in the
     SafeBrowsing High Confidence Allowlist. Logged each time a service service
@@ -2363,8 +2363,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.PageLoadToken.ClearReason"
     enum="SafeBrowsingPageLoadTokenClearReason" expires_after="2026-01-10">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason that page load tokens are cleared. Logged each time
     tokens are cleared.
@@ -2373,8 +2373,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.PageLoadToken.Duration" units="ms"
     expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration between a token is created and a token is retrieved.
     Logged each time GetPageLoadToken is called and the token is found in the
@@ -2384,8 +2384,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.PageLoadToken.HasExpired" enum="BooleanExpired"
     expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a page load token has expired when it is retrieved. Logged
     each time GetPageLoadToken is called and the token is found in the token
@@ -2395,8 +2395,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.PageLoadToken.PasswordProtectionHasToken"
     enum="BooleanExists" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a page load token is found before password protection
     request is sent. Logged only when real time URL check is enabled.
@@ -2405,8 +2405,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.PageLoadToken.TokenCount" units="entries"
     expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of page load tokens stored in verdict cache manager.
     Logged each time after a periodic clean up on expired tokens is performed.
@@ -2415,9 +2415,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.PakIntegrity.{PakFile}" enum="BooleanSuccess"
     expires_after="2026-05-03">
-  <owner>drubery@chromium.org</owner>
-  <owner>rsesek@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>rsesek@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Reports whether the {PakFile} file's SHA-256 hash matches the digest
     produced at build-time. This detects on-disk corruption of the .pak file.
@@ -2432,8 +2432,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.PhishySite.{UserEvent}" units="count"
     expires_after="2026-03-29">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of times a user {UserEvent} a site that was flagged as
     phishy by safe browsing. Logged after 5 minutes of inactivity or when the
@@ -2448,8 +2448,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Pref.Daily.Extended" enum="BooleanEnabled"
     expires_after="2026-03-29">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Safe Browsing extended reporting service is currently enabled.
     Recorded for all non-Incognito profiles every 24 hours and at startup, if
@@ -2459,8 +2459,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Pref.Daily.PasswordLeakToggle" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>awado@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>awado@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the current state of the password leak toggle under standard
     protection on the chrome://settings/security page. Recorded for all
@@ -2471,8 +2471,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Pref.Daily.SafeBrowsingModeManaged"
     enum="BooleanManagedPref" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Safe Browsing mode is managed by the user's admin. Recorded for
     all non-Incognito profiles every 24 hours and at startup if the last
@@ -2482,8 +2482,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Pref.Daily.SafeBrowsingState"
     enum="SafeBrowsingState" expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The current Safe Browsing state of the profile. Recorded for all
     non-Incognito profiles every 24 hours and at startup, if the last recording
@@ -2493,8 +2493,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Pref.Enhanced" enum="BooleanEnabled"
     expires_after="2026-05-24">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Safe Browsing enhanced protection service is currently enabled.
     Recorded for all non-Incognito profiles on profile startup.
@@ -2505,8 +2505,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Pref.Enhanced.RegularProfile"
     enum="BooleanEnabled" expires_after="2026-04-05">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Safe Browsing enhanced protection service is currently enabled.
     Recorded for non-Incognito user profiles on profile startup.
@@ -2515,8 +2515,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Pref.Extended{SafeBrowsingScoutOptInLocations}"
     enum="BooleanEnabled" expires_after="2026-05-24">
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Safe Browsing extended reporting service is currently enabled.
     Recorded for all non-Incognito profiles on profile startup.
@@ -2536,8 +2536,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Pref.General" enum="BooleanEnabled"
     expires_after="2026-05-24">
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Safe Browsing service is currently enabled. Recorded for all
     non-Incognito profiles on profile startup.
@@ -2550,9 +2550,9 @@ useful for Chirp alerts (go/crca-alerts). -->
     enum="SafeBrowsingState" expires_after="never">
 <!-- expires-never: required for Safe Browsing State filter on UMA -->
 
-  <owner>jeffcyr@google.com</owner>
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jeffcyr@9oo91e.qjz9zk</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The current Safe Browsing state of the main profile. Recorded for all uma
     log at upload time by the SafeBrowsingMetricsProvider for the main profile
@@ -2562,8 +2562,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ReferrerAttributionResult{ReferrerAttribution}"
     enum="SafeBrowsingAttributionResultTypes" expires_after="2026-08-24">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The result of referrer attribution, including different types of success or
     failure. This is incremented each time a safe browsing ping or download ping
@@ -2573,8 +2573,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.ReferrerURLChainSize{ReferrerAttribution}"
     units="units" expires_after="2026-04-05">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The length of referrer URL chain we get from referrer attribution. This is
     logged each time a safe browsing ping or download ping is generated.
@@ -2585,8 +2585,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.RendererThrottle.IsCheckCompletedOnProcessResponse"
     enum="BooleanCompleted" expires_after="2026-01-18">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the Safe Browsing check is completed when the renderer URL
     loader starts to process a response. If not, the renderer URL loader will be
@@ -2598,8 +2598,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RendererThrottle.RequestDestination"
     enum="RequestDestination" expires_after="2026-04-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the request destination of the URL that is checked by the renderer URL
     loader throttle, and whether the URL check was requested. Logged each time
@@ -2612,9 +2612,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>drubery@chromium.org</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The net error or HTTP response code returned when a resumable uploader
     response is received. This only applies to enterprise uploads.
@@ -2623,8 +2623,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.AllowlistSizeTooSmall"
     enum="BooleanUnavailable" expires_after="2026-04-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the size of the high confidence allowlist is too small. It can
     happen if it is misconfigured on the server-side, or the local file is
@@ -2639,8 +2639,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.AllStoresAvailable" enum="BooleanAvailable"
     expires_after="2026-04-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the local Safe Browsing stores are available. If not, all URLs
     are marked as safe during real time URL lookup. Logged each time a top frame
@@ -2656,8 +2656,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs if the real time URL lookup service is currently in backoff state due
     to previous errors. Logs whenever a real time URL request is about to be
@@ -2670,8 +2670,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.CacheManager.CleanupReachedThreshold"
     units="entries" expires_after="2026-03-29">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a cleanup task trying to remove origin-keyed expired
     real-time URL verdict cache entries per reached the maximum number of
@@ -2682,8 +2682,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.CacheManager.CleanUpTime" units="ms"
     expires_after="2026-03-22">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the time it takes to run a cleanup task in cache manager. Logged each
     time a cleanup task is run.
@@ -2692,8 +2692,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.CacheManager.RealTimeVerdictCount2"
     units="entries" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of real time URL verdicts stored for this profile. Logged
     each time a cleanup task is run. It counts both the expired and unexpired
@@ -2703,8 +2703,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.CanCheckDatabase" enum="BooleanEnabled"
     expires_after="2026-04-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether Safe Browsing database can be checked in Safe Browsing URL
     checker. Logged each time a URL is checked by Safe Browsing URL checker.
@@ -2713,8 +2713,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.ConsumerVersionReason"
     enum="SafeBrowsingRTConsumerVersionReason" expires_after="2026-05-24">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the reason why a consumer version is preferred over the enterprise
     version for the RealTime URL Lookup service. Logged on all platforms with
@@ -2726,8 +2726,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.EnterpriseRealTimePolicyEnabled.HasDmToken"
     enum="BooleanHasToken" expires_after="2026-04-05">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     When the EnterpriseRealTimeUrlCheckMode policy is enabled, logs whether a DM
     token is available. If the token is unavailable, the enterprise real time
@@ -2740,8 +2740,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.GetCache.FallbackThreatType"
     enum="SBThreatType" expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the threat type of cached verdicts. If the threat type is not safe, it
     means the cache is a false positive. False positive verdicts are safe
@@ -2756,8 +2756,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the latency between the start of getting a result from the cache and
     when the cache is actually obtained. The time includes bouncing between IO
@@ -2773,8 +2773,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the result of real time URL cache lookup. If the result is
     VERDICT_TYPE_UNSPECIFIED, that means cache miss and a ping will be sent
@@ -2791,8 +2791,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the latency between the start of a token request and when the token is
     actually obtained. Logged each time a user performs a real-time Safe
@@ -2805,8 +2805,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.HasAccessTokenFromFetcher{UserCategory}"
     enum="BooleanHasToken" expires_after="2026-05-17">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether a token received from the token fetcher is nonempty. Logged
     each time a response is received from the token fetcher. It shows the
@@ -2819,8 +2819,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.HashDatabaseFallbackThreatType{TriggerType}"
     enum="SBThreatType" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the threat type when the URL real-time lookup falls back to hash-prefix
     local database lookup. This happens when {TriggerType}.
@@ -2835,8 +2835,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.HasTokenInRequest{UserCategory}"
     enum="BooleanHasToken" expires_after="2026-05-24">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether a token is attached when a URL lookup request is sent. Logged
     each time a URL lookup request is sent. It shows the percentage of URL
@@ -2849,8 +2849,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.IsLookupServiceFound" enum="BooleanFound"
     expires_after="2026-04-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the real time URL lookup service is found when a real time URL
     check is needed. The real time URL lookup service is available if it is not
@@ -2861,8 +2861,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.IsLookupSuccessful.{ReportType}"
     enum="BooleanSuccess" expires_after="2024-11-08">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the response of the real time URL lookup is successful when the
     report type is {ReportType}. Logged on each resource check for which a
@@ -2877,8 +2877,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.IsLookupSuccessful{UserCategory}"
     enum="BooleanSuccess" expires_after="2026-04-12">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the response of the real time URL lookup is successful. Logged
     on each resource check for which a lookup request is sent to the server. A
@@ -2894,8 +2894,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the result of checking the URL against the local Safe Browsing high
     confidence allowlist for real time URL check request. Logged each time a top
@@ -2912,8 +2912,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.Network.Result.{ReportType}"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-02-18">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Response or error codes from SafeBrowsing real time URL lookups when the
     report type is {ReportType}. Logged on each resource check for which a
@@ -2931,8 +2931,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Response or error codes from SafeBrowsing real time URL lookups. Logged on
     each resource check for which a lookup request is sent to the server.
@@ -2949,8 +2949,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the roundtrip time it took to perform a Safe Browsing real time URL
     lookup. Logged on each resource check for which a lookup request is sent to
@@ -2963,8 +2963,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.Request.Concurrent{UserCategory}"
     enum="Boolean" expires_after="2026-04-26">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether a real-time lookup service request is concurrent with an
     existing request for the same sanitized URL. Concurrent requests are batched
@@ -2978,8 +2978,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.Request.HadCookie.{RequestType}{UserType}"
     enum="BooleanPresent" expires_after="2026-06-26">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the Safe Browsing real time request had a cookie, recorded for
     {RequestType} upon completion of the URL request. Logged for {UserType}.
@@ -2997,8 +2997,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.Request.ReferrerChainLength{UserCategory}"
     units="units" expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the length of the referrer chain in a real time URL check request.
     Logged on each resource check for which a lookup request is sent to the
@@ -3011,8 +3011,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.Request.Size{UserCategory}" units="bytes"
     expires_after="2026-05-03">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of a real time URL check request in bytes. Logged on each resource
     check for which a lookup request is sent to the server.
@@ -3024,8 +3024,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.Request.UserPopulation{UserCategory}"
     enum="SafeBrowsingUserPopulation" expires_after="2026-06-03">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the user population that was checked by Safe Browsing real time URL
     lookup. Logged on each resource check for which a lookup request is sent to
@@ -3038,8 +3038,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.Response.VerdictType.{UserPopulation}"
     enum="SafeBrowsingRTLookupResponseVerdictType" expires_after="2026-05-17">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the verdict type of the response from real time URL check from an
     {UserPopulation} user. This histogram tells us whether EnhancedProtection
@@ -3056,8 +3056,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.Response.VerdictType{UserCategory}"
     enum="SafeBrowsingRTLookupResponseVerdictType" expires_after="2026-05-03">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the verdict type of the response from real time URL check. Logged each
     time a response is received and the threat info size is greater than 0.
@@ -3069,8 +3069,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.SampledRequestSent" enum="Boolean"
     expires_after="2025-05-11">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the type of the real time URL check requests. It could be a sampled
     report request that only happens 1% of the time when URLs match the Protego
@@ -3081,8 +3081,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.RT.ThreatInfoSize{UserCategory}" units="verdicts"
     expires_after="2026-04-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the number of verdicts received in the real time URL check response.
     Logged on each resource check for which a lookup request is sent to the
@@ -3095,8 +3095,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Settings.UserAction.{AccessPoint}"
     enum="SafeBrowsingSettingsUserAction" expires_after="2026-05-24">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the user action performed on the Safe Browsing settings page. Depending
     on the enum value, logged when the page is showned to the user or when the
@@ -3129,8 +3129,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.SiteProtection.FamiliarityHeuristic"
     enum="SiteFamiliarityHeuristicName" expires_after="2026-02-01">
-  <owner>pkotwicz@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>pkotwicz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Logged after each non-incognito page navigation. Logs the matching
     user-familiarity heuristics for the site. If the site satisifies multiple
@@ -3142,8 +3142,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.SiteProtection.FamiliarityHeuristic.Engagement15OrVisitedBeforeTodayOrHighConfidence"
     enum="BooleanMatched" expires_after="2026-04-05">
-  <owner>pkotwicz@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>pkotwicz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Logged after each non-off-the-record page navigation. Logs whether the site
     matches a heuristic which requires - The page to be on the safe browsing
@@ -3154,8 +3154,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.SiteProtection.FamiliarityHeuristic.OffTheRecord"
     enum="SiteFamiliarityHeuristicName" expires_after="2026-02-01">
-  <owner>pkotwicz@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>pkotwicz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Logged after each off-the-record page navigation. Logs the matching
     user-familiarity heuristics for the site. If the site satisifies multiple
@@ -3167,8 +3167,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.SiteProtection.FamiliarityMetricDataFetchDuration"
     units="ms" expires_after="2026-04-05">
-  <owner>pkotwicz@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>pkotwicz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Logged when SiteProtectionMetricsObserver has finished asynchronously
     fetching data from local databases in order to compute the user-familiarity
@@ -3181,8 +3181,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.SiteProtection.FamiliarityMetricDataFetchDuration.OffTheRecord"
     units="ms" expires_after="2025-12-14">
-  <owner>pkotwicz@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>pkotwicz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Logged when SiteProtectionMetricsObserver has finished asynchronously
     fetching data from local databases in order to compute the user-familiarity
@@ -3194,8 +3194,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.SiteProtection.FamiliarityMetricDataFetchStart"
     enum="BooleanHit" expires_after="2026-02-01">
-  <owner>pkotwicz@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>pkotwicz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Logged as a result of a page navigation when SiteProtectionMetricsObserver
     starts fetching data.
@@ -3204,8 +3204,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.SuspiciousNotificationWarning.Interactions"
     enum="SuspiciousNotificationWarningInteractions" expires_after="2026-05-10">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Records user interactions with the warning shown for suspicious
     notifications. Logged when a warning is shown and when a user performs a
@@ -3216,8 +3216,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.SuspiciousNotificationWarning.ShowOriginalNotifications.SuspiciousNotificationCount"
     units="count" expires_after="2026-07-08">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of suspicious notifications, displayed on a warning
     notification, which have been suspended until the user taps to show the
@@ -3229,8 +3229,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.SuspiciousNotificationWarning.ShowOriginalNotifications.SuspiciousNotificationsDroppedCount"
     units="count" expires_after="2026-07-08">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of suspicious notifications that were suspended behind a
     warning notification and despite the user tapping to show the original
@@ -3243,8 +3243,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.SyncedEsbDialogDisabledMessageOutcome"
     enum="SyncedEsbOutcome" expires_after="2026-05-17">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of the dialog when the ESB setting is synced. This
     dialog appears on Android when the ESB setting is synced, and it presents
@@ -3256,8 +3256,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.SyncedEsbDialogEnabledMessageDismissReason"
     enum="MessageDismissReason" expires_after="2026-04-05">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the dismiss reason of the message for ESB as a synced setting flow.
     This dialog appears on Android when the ESB setting is synced, and it
@@ -3267,8 +3267,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.SyncedEsbDialogEnabledMessageOutcome"
     enum="SyncedEsbOutcome" expires_after="2026-05-17">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-core@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of the dialog when the ESB setting is synced. This
     dialog appears on Android when the ESB setting is synced, and it presents
@@ -3281,8 +3281,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.TailoredSecurity.ConsentedDesktopDialogDisabledOutcome"
     enum="SafeBrowsingTailoredSecurityOutcome" expires_after="2026-05-17">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-safebrowsing-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-safebrowsing-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of displaying the Chrome enhanced protection
     opt-in/disabled dialog to sync users. It is logged once each time Chrome is
@@ -3293,8 +3293,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.TailoredSecurity.ConsentedDesktopDialogEnabledOutcome"
     enum="SafeBrowsingTailoredSecurityOutcome" expires_after="2026-05-17">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-safebrowsing-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-safebrowsing-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of displaying the Chrome enhanced protection
     opt-in/enabled dialog to sync users. It is logged once each time Chrome is
@@ -3304,8 +3304,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.TailoredSecurity.IsRecoveryTriggered"
     enum="Boolean" expires_after="2026-02-22">
-  <owner>awado@chromium.org</owner>
-  <owner>chrome-safebrowsing-alerts@google.com</owner>
+  <owner>awado@ch40m1um.qjz9zk</owner>
+  <owner>chrome-safebrowsing-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the observer-based retry mechanism for the
     ChromeTailoredSecurityService has been triggered or not which is logged on
@@ -3316,8 +3316,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram name="SafeBrowsing.TailoredSecurity.ShouldRetryOutcome"
     enum="SafeBrowsingTailoredSecurityShouldRetryOutcome"
     expires_after="2026-02-01">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of running the tailored security retry logic. It is
     logged once each time Chrome starts for syncing users in the cases where the
@@ -3329,8 +3329,8 @@ useful for Chirp alerts (go/crca-alerts). -->
     name="SafeBrowsing.TailoredSecurity.SyncPromptEnabledNotificationResult2"
     enum="SafeBrowsingTailoredSecurityNotificationResult"
     expires_after="2026-05-24">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of trying to show the Chrome enhanced protection
     opt-in/enabled notification to sync users. It is logged once each time
@@ -3342,8 +3342,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.TailoredSecurityConsented{Status}{PromptType}Outcome"
     enum="SafeBrowsingTailoredSecurityOutcome" expires_after="2026-05-24">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the outcome of displaying the {PromptType} when a signed-in, syncing
     user changes their account tailored security setting to {Status}.
@@ -3361,8 +3361,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.TailoredSecurityService.OAuthTokenCompletion"
     enum="BooleanSuccess" expires_after="2025-09-29">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Safe Browsing needs a token in order to make a request to get the tailored
     security service bit. This histogram tracks whether getting a token is
@@ -3372,8 +3372,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.TailoredSecurityService.OAuthTokenErrorState"
     enum="GoogleServiceAuthError" expires_after="2026-04-05">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Safe Browsing needs a token in order to make a request to get the tailored
     security service bit. This histogram tracks the HTTP code when getting a
@@ -3386,8 +3386,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The net error or HTTP response code returned when trying to fetch the OAuth
     token for a tailored security service query.
@@ -3396,8 +3396,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.TailoredSecurityUnconsentedModalOutcome"
     enum="SafeBrowsingTailoredSecurityOutcome" expires_after="2025-12-24">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the outcome of displaying a modal dialog on Desktop when a signed-in,
     non-syncing user changes their account tailored security setting in the flow
@@ -3408,8 +3408,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.TailoredSecurityUnconsentedPromotionNotificationOutcome"
     enum="SafeBrowsingTailoredSecurityOutcome" expires_after="2026-02-09">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the outcome of displaying a notification on desktop when a signed-in,
     non-syncing user changes their account tailored security setting not in the
@@ -3419,8 +3419,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.TailoredSecurityUnconsented{Flow}MessageOutcome"
     enum="SafeBrowsingTailoredSecurityOutcome" expires_after="2026-03-08">
-  <owner>jacastro@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the outcome of displaying the message on Android when a signed-in,
     non-syncing user changes their account tailored security setting and is
@@ -3434,8 +3434,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.TokenFetcher.ErrorType"
     enum="GoogleServiceAuthError" expires_after="2026-03-22">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs the error type from the token fetcher. Logs each time safe browsing
     gets a response from the token fetcher. When the error type is none, it
@@ -3448,8 +3448,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the actions taken by the Ad Sampling trigger whenever it is executed.
     Warning: this histogram was expired from 2021-07-01 to 2021-10-25; data may
@@ -3459,8 +3459,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Triggers.SuspiciousSite.DelayTimerState"
     enum="SuspiciousSiteTriggerState" expires_after="2026-04-28">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the state of the Suspicious Site trigger when its report delay timer
     fires. Warning: this histogram was expired from 2021-07-01 to 2023-11-28;
@@ -3470,8 +3470,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Triggers.SuspiciousSite.Event"
     enum="SuspiciousSiteTriggerEvent" expires_after="2026-03-29">
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the events occurring in the Suspicious Site trigger whenever it is
     executed.
@@ -3480,8 +3480,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.Triggers.SuspiciousSite.ReportRejectionReason"
     enum="SuspiciousSiteTriggerManagerReason" expires_after="2026-04-28">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the reasons that a report requested by the Suspicious Site trigger is
     rejected by the Trigger Manager. Warning: this histogram was expired from
@@ -3491,8 +3491,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.URTAndBackgroundHPRT.Result"
     enum="URTAndBackgroundHPRTResult" expires_after="2026-02-01">
-  <owner>zackhan@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>zackhan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the the URL lookup verdicts from URL real-time lookups and the
     background HPRT lookups.
@@ -3501,8 +3501,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4Database.SizeLinear{ThreatTypeKB}"
     units="100 KB" expires_after="2026-05-17">
-  <owner>kristianm@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>kristianm@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of {ThreatTypeKB} SafeBrowsing database or file on disk in 100 KB,
     after reading it from disk on startup and after a database update has
@@ -3519,8 +3519,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>richche@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>richche@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of {ThreatType} SafeBrowsing database or file on disk in megabytes,
     after reading it from disk on startup and after a database update has
@@ -3534,8 +3534,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4Database.Size{SafeBrowsing_V4Store_Metrics}"
     units="KB" expires_after="2026-05-10">
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of the SafeBrowsing database or file on disk in kilobytes, after
     reading it from disk on startup and after a database update has occurred.
@@ -3549,8 +3549,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4Database.UpdateLatency" units="ms"
     expires_after="2026-03-01">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The latency of updating the SafeBrowsing database. This measures the time
     difference between calls to update the SafeBrowsing V4 database. This gets
@@ -3562,8 +3562,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4DatabaseInitializationTime" units="ms"
     expires_after="2026-08-24">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     How long it took to create the V4 database. Logged on each startup, when the
     database is created.
@@ -3572,8 +3572,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4GetHash.CacheFullyHit" enum="BooleanCacheHit"
     expires_after="2026-03-08">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track whether a V4 request was able to be skipped because all parts of it
     were found in the local cache. Logged after the V4 local cache is checked.
@@ -3582,8 +3582,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4GetHash.CacheHit.Result"
     enum="SafeBrowsingV4FullHashCacheResult" expires_after="2026-07-27">
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>Track cache hits for V4 full hashes.</summary>
 </histogram>
 
@@ -3591,15 +3591,15 @@ useful for Chirp alerts (go/crca-alerts). -->
     enum="SafeBrowsingV4GetHashCheckResult" expires_after="never">
 <!-- expires-never: This is critical to track the health of Safe Browsing full hash requests. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>Track get hash response hits for V4 full hash requests.</summary>
 </histogram>
 
 <histogram name="SafeBrowsing.V4GetHash.CountOfPrefixes" units="prefixes"
     expires_after="2026-01-27">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The number of prefixes included in a full hash request sent to the Google
     Safe Browsing servers. This is recorded each time there's a match found in
@@ -3609,9 +3609,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4GetHash.Network.Result"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-24">
-  <owner>vakh@google.com</owner>
-  <owner>kcarattini@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@9oo91e.qjz9zk</owner>
+  <owner>kcarattini@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Response or error codes from the SafeBrowsing Pver4 service. Logged after a
     GetHash or request finishes to capture the response code or error code for
@@ -3623,8 +3623,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4GetHash.Network.Time" units="ms"
     expires_after="2026-04-12">
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The time that it took to receive a response from the Google SafeBrowsing
     servers for a full hash request.
@@ -3637,9 +3637,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 from Safe Browsing. Keeping track of these errors is critical to ensure that
 Safe Browsing lookup mechanism is working as expected -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>kcarattini@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>kcarattini@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the parsing results of a status 200 GetV4Hash request.
   </summary>
@@ -3650,8 +3650,8 @@ Safe Browsing lookup mechanism is working as expected -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track return status from V4 GetHash attempts. The buckets of this histogram
     overlap, so the counts cannot be used as percentages.
@@ -3660,8 +3660,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4GetHash.Result.BackoffErrorCount" units="times"
     expires_after="2026-04-28">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of GetHash attempts skipped (due to being in backoff)
     within the same backoff time window. Logged if there are any backoff errors
@@ -3671,8 +3671,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4LocalDatabaseManager.ThreatInfoSize"
     units="verdicts" expires_after="2026-01-10">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of verdicts received in the full hash check. Logged each
     time a full hash check response is received.
@@ -3682,9 +3682,9 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.V4LocalDatabaseManager.TimeSinceLastUpdateResponse"
     units="ms" expires_after="2026-04-05">
-  <owner>danieltwhite@google.com</owner>
-  <owner>joemerramos@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>danieltwhite@9oo91e.qjz9zk</owner>
+  <owner>joemerramos@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the time since the last network response was received for a request
     to udpate the Safe Browsing local database. This will be logged whenever the
@@ -3696,8 +3696,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 <histogram
     name="SafeBrowsing.V4ProcessFullUpdate.AdditionsHashesCount2{SafeBrowsing_V4Store_Metrics}"
     units="entries" expires_after="2026-06-03">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of additions hashes in a SafeBrowsing list full update.
     This was added in M92 to accomodate a larger maximum size.
@@ -3717,8 +3717,8 @@ update for a store received from PVer4 Safe Browsing service.
 It helps us determine which Safe Browsing list is failing to
 update (when that happens, no list gets updated). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the result of applying a full update for a store received from PVer4
     SafeBrowsing service. {SafeBrowsing_V4Store_Metrics}
@@ -3731,8 +3731,8 @@ update (when that happens, no list gets updated). -->
 
 <histogram name="SafeBrowsing.V4ProcessFullUpdate.ApplyUpdateDuration"
     units="ms" expires_after="2026-09-14">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it took to perform a full update of a V4 store. This is
     recorded in thread time, to avoid recording any disk operations.
@@ -3747,8 +3747,8 @@ received from reason Safe Browsing to apply to the local Safe Browsing
 database. It is crucial to know that the Safe Browsing updates are being parsed
 and applied correctly. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the result of decoding the Rice-encoded list of additions of 4-byte
     hash prefixes. This is logged once per store, per update containing
@@ -3764,8 +3764,8 @@ and applied correctly. -->
 <histogram
     name="SafeBrowsing.V4ProcessFullUpdate.RemovalsHashesCount{SafeBrowsing_V4Store_Metrics}"
     units="entries" expires_after="2026-01-10">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of removals hashes in a SafeBrowsing list full update.
     {SafeBrowsing_V4Store_Metrics}
@@ -3779,8 +3779,8 @@ and applied correctly. -->
 <histogram
     name="SafeBrowsing.V4ProcessPartialUpdate.AdditionsHashesCount{SafeBrowsing_V4Store_Metrics}"
     units="entries" expires_after="2026-04-01">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of additions hashes in a SafeBrowsing list partial
     update. {SafeBrowsing_V4Store_Metrics}
@@ -3797,8 +3797,8 @@ and applied correctly. -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the result of applying a partial update for a store received from
     PVer4 SafeBrowsing service. {SafeBrowsing_V4Store_Metrics}
@@ -3811,8 +3811,8 @@ useful for Chirp alerts (go/crca-alerts). -->
 
 <histogram name="SafeBrowsing.V4ProcessPartialUpdate.ApplyUpdateDuration"
     units="ms" expires_after="2026-09-14">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it took to perform a partial update of a V4 store. This is
     recorded in thread time, to avoid recording any disk operations.
@@ -3827,8 +3827,8 @@ received from reason Safe Browsing to apply to the local Safe Browsing
 database. It is crucial to know that the Safe Browsing updates are being parsed
 and applied correctly. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the result of decoding the Rice-encoded list of additions of 4-byte
     hash prefixes. This is logged once per store, per update containing
@@ -3849,8 +3849,8 @@ received from reason Safe Browsing to apply to the local Safe Browsing
 database. It is crucial to know that the Safe Browsing updates are being parsed
 and applied correctly. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the result of decoding the Rice-encoded list of indexes of hash
     prefixes to remove since the last update. This is logged once per store, per
@@ -3865,8 +3865,8 @@ and applied correctly. -->
 <histogram
     name="SafeBrowsing.V4ProcessPartialUpdate.RemovalsHashesCount{SafeBrowsing_V4Store_Metrics}"
     units="entries" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of removals hashes in a SafeBrowsing list partial update.
     {SafeBrowsing_V4Store_Metrics}
@@ -3879,8 +3879,8 @@ and applied correctly. -->
 
 <histogram name="SafeBrowsing.V4ProcessUpdate.UpdateType"
     enum="SafeBrowsingV4UpdateType" expires_after="2026-04-26">
-  <owner>thefrog@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>thefrog@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of V4 update being processed. Logged each time an update is
     attempted on a store.
@@ -3895,8 +3895,8 @@ Browsing database present on user's disk upon launch. Having this information
 is crucial to know that the Safe Browsing updates are being read, applied, and
 parsed correctly. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the result of applying an ListUpdateResponse read from disk after
     parsing it successfully as a protobuf. {SafeBrowsing_V4Store_Metrics}
@@ -3915,8 +3915,8 @@ received from reason Safe Browsing to apply to the local Safe Browsing
 database. It is crucial to know that the Safe Browsing updates are being parsed
 and applied correctly. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the result of decoding the Rice-encoded list of additions of 4-byte
     hash prefixes. This is logged once per store, per Chrome launch. It is
@@ -3931,8 +3931,8 @@ and applied correctly. -->
 
 <histogram name="SafeBrowsing.V4ReadFromDisk.VerifyChecksumDuration" units="ms"
     expires_after="2026-09-14">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it took to verify the checksum of a V4 store. This is
     recorded in thread time, to avoid recording any disk operations.
@@ -3942,8 +3942,8 @@ and applied correctly. -->
 <histogram
     name="SafeBrowsing.V4Store.DbThread.CheckHighConfidenceAllowlistStoreDuration"
     units="ms" expires_after="2026-01-04">
-  <owner>pkotwicz@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>pkotwicz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it takes to check for matching prefixes in the high
     confidence allowlist v4 store. This metric counts only the time spent on the
@@ -3954,8 +3954,8 @@ and applied correctly. -->
 <histogram
     name="SafeBrowsing.V4Store.IsStoreValid{SafeBrowsing_V4Store_Metrics}"
     enum="BooleanValid" expires_after="2026-03-08">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a store has valid data, when it is queried. This is logged
     once for every 256 times (a heuristic applied starting M104 for making
@@ -3971,8 +3971,8 @@ and applied correctly. -->
 
 <histogram name="SafeBrowsing.V4Store.ReadyOnStartup" enum="BooleanReady"
     expires_after="2026-08-24">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether an individual store has valid data immediately after being
     constructed. This is logged once for each V4 store on each startup. Failures
@@ -3982,8 +3982,8 @@ and applied correctly. -->
 
 <histogram name="SafeBrowsing.V4StoreFileOpenError" enum="PlatformFileError"
     expires_after="2026-04-05">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the file error when a V4 store hash prefix map fails to be opened on
     disk. This can be logged once per map per database sync (roughly every 30
@@ -3993,8 +3993,8 @@ and applied correctly. -->
 
 <histogram name="SafeBrowsing.V4StoreFileWriteError" enum="PlatformFileError"
     expires_after="2026-04-05">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the file error when we fail to write to a previously opened V4 store
     hash prefix map file. This can be logged once per map per database sync
@@ -4007,8 +4007,8 @@ and applied correctly. -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the parsing results of reading the SafeBrowsing V4 store file from
     disk. Recorded every time a store is read from disk.
@@ -4022,8 +4022,8 @@ Browsing database update received from the API backend to the disk. It is crucia
 to detect if we ever start failing to write the updates to disk which puts users'
 security at risk. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the results of writing the SafeBrowsing V4 store file to disk.
     Recorded every time a store is written to disk.
@@ -4032,8 +4032,8 @@ security at risk. -->
 
 <histogram name="SafeBrowsing.V4StoreWriteError"
     enum="V4HashPrefixMapWriteError" expires_after="2026-02-09">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records a more specific error for every UNEXPECTED_WRITE_FAILURE in
     SafeBrowsing.V4StoreWrite.Result. This is logged at most once per hash
@@ -4046,8 +4046,8 @@ security at risk. -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Response or error codes when fetching updates from the SafeBrowsing PVer4
     service. Starting M92, the ERR_HTTP_RESPONSE_CODE_FAILURE net error is
@@ -4062,8 +4062,8 @@ Browsing database update received from the API backend. It is crucial to detect
 if we ever start failing to parse the updates which puts users' security at
 risk. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track the parsing results of a status 200 GetV4Update request.
   </summary>
@@ -4071,8 +4071,8 @@ risk. -->
 
 <histogram name="SafeBrowsing.V4Update.ResponseSizeKB" units="KB"
     expires_after="2026-03-08">
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     The size of the response sent by the SafeBrowsing PVer4 service, in KB.
   </summary>
@@ -4084,8 +4084,8 @@ risk. -->
 database update from the API backend. It is crucial to detect if we ever start
 failing to fetch the updates which puts users' security at risk. -->
 
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Track return status from V4 update attempts. The buckets of this histogram
     overlap, so the counts cannot be used as percentages.
@@ -4095,8 +4095,8 @@ failing to fetch the updates which puts users' security at risk. -->
 <histogram
     name="SafeBrowsing.V8Optimizer.DeferNavigationToComputeSiteFamiliarity"
     enum="BooleanOccurred" expires_after="2026-04-28">
-  <owner>pkotwicz@google.com</owner>
-  <owner>chrome-safebrowsing-alerts@google.com</owner>
+  <owner>pkotwicz@9oo91e.qjz9zk</owner>
+  <owner>chrome-safebrowsing-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Recorded during NavigationRequest::OnResponseStarted(). Records whether the
     navigation was delayed due to computing whether to disable v8-optimizations
@@ -4107,23 +4107,23 @@ failing to fetch the updates which puts users' security at risk. -->
 <histogram
     name="SafeBrowsing.V8Optimizer.DifferentRendererProcess.SameSite.IframeState"
     enum="V8IframeState" expires_after="2026-04-01">
-  <owner>pkotwicz@google.com</owner>
-  <owner>chrome-safebrowsing-alerts@google.com</owner>
+  <owner>pkotwicz@9oo91e.qjz9zk</owner>
+  <owner>chrome-safebrowsing-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a navigation finishes. Records the v8-optimizer state of the
     frame whose navigation just finished as well as the v8-optimizer state of
     the topmost frame. Only recorded for non-topmost frames where the frame
     whose navigation just finished and the topmost frame are same-site. The
     purpose of this metric is to help determine how frequently an &lt;iframe&gt;
-    (ex chat.google.com) has v8-optimization disabled when the toplevel frame
-    (ex mail.google.com) has v8-optimization enabled.
+    (ex chat.9oo91e.qjz9zk) has v8-optimization disabled when the toplevel frame
+    (ex mail.9oo91e.qjz9zk) has v8-optimization enabled.
   </summary>
 </histogram>
 
 <histogram name="SafeBrowsing.V8Optimizer.IframeState" enum="V8IframeState"
     expires_after="2026-04-01">
-  <owner>pkotwicz@google.com</owner>
-  <owner>chrome-safebrowsing-alerts@google.com</owner>
+  <owner>pkotwicz@9oo91e.qjz9zk</owner>
+  <owner>chrome-safebrowsing-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a navigation finishes. Records the v8-optimizer state of the
     frame whose navigation just finished as well as the v8-optimizer state of
@@ -4133,7 +4133,7 @@ failing to fetch the updates which puts users' security at risk. -->
 
 <histogram name="SafeBrowsing.WebView.AppOptIn" enum="SafeBrowsingAppOptIn"
     expires_after="2026-07-30">
-  <owner>ntfschr@chromium.org</owner>
+  <owner>ntfschr@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     Records whether the application has explicitly opted in or out of Safe
@@ -4147,7 +4147,7 @@ failing to fetch the updates which puts users' security at risk. -->
 
 <histogram name="SafeBrowsing.WebView.UserOptInKnown.EveryLoad" enum="Boolean"
     expires_after="2024-12-18">
-  <owner>ntfschr@chromium.org</owner>
+  <owner>ntfschr@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     Records whether user consent for Safe Browsing is known or if we are still
@@ -4161,7 +4161,7 @@ failing to fetch the updates which puts users' security at risk. -->
 
 <histogram name="SafeBrowsing.WebView.UserOptInKnown.FirstLoad" enum="Boolean"
     expires_after="2026-07-28">
-  <owner>ntfschr@chromium.org</owner>
+  <owner>ntfschr@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     Records whether user consent for Safe Browsing is known or if we are still
@@ -4177,9 +4177,9 @@ failing to fetch the updates which puts users' security at risk. -->
 <histogram
     name="SafeBrowsing.{CloudOrLocal}DeepScan.{Connector}.BytesPerSeconds"
     units="bytes" expires_after="2026-05-10">
-  <owner>domfc@chromium.org</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>webprotect-team@google.com</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>webprotect-team@9oo91e.qjz9zk</owner>
   <summary>
     This records the bytes/sec from the size of a {CloudOrLocal} {Connector}
     request divided by the duration of a successful deep scanning upload
@@ -4192,11 +4192,11 @@ failing to fetch the updates which puts users' security at risk. -->
 <histogram
     name="SafeBrowsing.{CloudOrLocal}DeepScan.{Connector}{Result}.Duration"
     units="ms" expires_after="2026-05-24">
-  <owner>domfc@chromium.org</owner>
-  <owner>drubery@chromium.org</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>sseckler@chromium.org</owner>
-  <owner>webprotect-team@google.com</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>sseckler@ch40m1um.qjz9zk</owner>
+  <owner>webprotect-team@9oo91e.qjz9zk</owner>
   <summary>
     This records the {CloudOrLocal} deep scanning duration of a user {Connector}
     request with {Result} result. It is logged once for each binary upload with
@@ -4223,8 +4223,8 @@ failing to fetch the updates which puts users' security at risk. -->
 
 <histogram name="SafeBrowsingBinaryUploadRequest.DlpResult"
     enum="BooleanSuccess" expires_after="2026-09-14">
-  <owner>domfc@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records whether DLP scanning succeeded or not. It is logged once for
     each binary upload with DLP scanning enabled (file download or upload with
@@ -4234,8 +4234,8 @@ failing to fetch the updates which puts users' security at risk. -->
 
 <histogram name="SafeBrowsingBinaryUploadRequest.Duration" units="ms"
     expires_after="2026-05-03">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records the duration of each binary upload request. It is logged once
     for each binary upload (file download or upload with the appropriate
@@ -4245,8 +4245,8 @@ failing to fetch the updates which puts users' security at risk. -->
 
 <histogram name="SafeBrowsingBinaryUploadRequest.MalwareResult"
     enum="BooleanSuccess" expires_after="2026-05-03">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records whether the malware deep scanning succeeded or not. It is
     logged once for each binary upload with malware scanning enabled (file
@@ -4259,8 +4259,8 @@ failing to fetch the updates which puts users' security at risk. -->
 <!-- Note to owner: This histogram can be renewed 1 full year if it is still
 useful for Chirp alerts (go/crca-alerts). -->
 
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This records the outcome of each binary upload request. It is logged once
     for each binary upload (file download or upload with the appropriate

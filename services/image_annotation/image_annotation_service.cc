@@ -15,9 +15,9 @@ namespace image_annotation {
 namespace {
 
 constexpr char kPixelsServerUrl[] =
-    "https://ckintersect-pa.googleapis.com/v1/intersect/pixels";
+    "https://ckintersect-pa.9oo91eapis.qjz9zk/v1/intersect/pixels";
 constexpr char kLangsServerUrl[] =
-    "https://ckintersect-pa.googleapis.com/v1/intersect/langs";
+    "https://ckintersect-pa.9oo91eapis.qjz9zk/v1/intersect/langs";
 constexpr int kThrottleMs = 300;
 constexpr int kBatchSize = 10;
 constexpr double kMinOcrConfidence = 0.7;

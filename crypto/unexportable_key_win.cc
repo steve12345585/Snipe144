@@ -195,7 +195,7 @@ std::optional<std::vector<uint8_t>> GetP256ECDSASPKI(NCRYPT_KEY_HANDLE key) {
 
   // The exported key is a |BCRYPT_ECCKEY_BLOB| followed by the bytes of the
   // public key itself.
-  // https://docs.microsoft.com/en-us/windows/win32/api/bcrypt/ns-bcrypt-bcrypt_ecckey_blob
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/bcrypt/ns-bcrypt-bcrypt_ecckey_blob
   BCRYPT_ECCKEY_BLOB header;
   if (pub_key->size() < sizeof(header)) {
     return std::nullopt;
@@ -259,7 +259,7 @@ std::optional<std::vector<uint8_t>> GetRSASPKI(NCRYPT_KEY_HANDLE key) {
 
   // The exported key is a |BCRYPT_RSAKEY_BLOB| followed by the bytes of the
   // key itself.
-  // https://docs.microsoft.com/en-us/windows/win32/api/bcrypt/ns-bcrypt-bcrypt_rsakey_blob
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/bcrypt/ns-bcrypt-bcrypt_rsakey_blob
   BCRYPT_RSAKEY_BLOB header;
   if (pub_key->size() < sizeof(header)) {
     return std::nullopt;

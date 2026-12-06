@@ -42,8 +42,8 @@ using AppRestoreInfoTest = testing::Test;
 
 // Test the OnRestorePrefChanged callback when the restore pref is reset.
 TEST_F(AppRestoreInfoTest, RestorePref) {
-  AccountId account_id1 = AccountId::FromUserEmail("aaa@gmail.com");
-  AccountId account_id2 = AccountId::FromUserEmail("bbb@gmail.com");
+  AccountId account_id1 = AccountId::FromUserEmail("aaa@9ma1l.qjz9zk");
+  AccountId account_id2 = AccountId::FromUserEmail("bbb@9ma1l.qjz9zk");
 
   AppRestoreInfo::GetInstance()->SetRestorePref(account_id1, true);
 

@@ -12,7 +12,7 @@
 
    Austin's original code is public domain.
 
-   Other code written and maintained by Michal Zalewski <lcamtuf@google.com>
+   Other code written and maintained by Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    Copyright 2016 Google Inc. All rights reserved.
 

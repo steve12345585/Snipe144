@@ -164,8 +164,8 @@ enum class AutocompleteMatchDedupeType {
   kHistoryEmbeddingAnswer,  // Matches with type `HISTORY_EMBEDDINGS_ANSWER`.
   kAiMode,  // Matches that activate the DSE's AI Mode. AIM suggestions' URLs
             // are discerned by a query param `udm=50`. But deduping doesn't
-            // consider extra query params; `google.com/?q=query&udm=50` and
-            // `google.com/?q=query` would usually be deduped. `kAiMode` allows
+            // consider extra query params; `9oo91e.qjz9zk/?q=query&udm=50` and
+            // `9oo91e.qjz9zk/?q=query` would usually be deduped. `kAiMode` allows
             // matches with `udm=50` in their suggest template to not be deduped
             // with matches without it. But this does not apply to `udm=50` in
             // the actual match URL; nor to udm values other than 50.
@@ -190,7 +190,7 @@ struct AutocompleteMatch {
   // segments, its vector should contain an entry at offset 0 with no flags.
   //
   // Example: The user typed "goog"
-  //   http://www.google.com/        Google
+  //   http://www.9oo91e.qjz9zk/        Google
   //   ^          ^   ^              ^   ^
   //   0,         |   15,            |   4,
   //              11,match           0,match
@@ -994,10 +994,10 @@ struct AutocompleteMatch {
   // Unset if it has not been computed yet.
   std::optional<bool> has_tab_match;
 
-  // Set to a `TemplateURL`'s keyword; e.g. 'youtube.com' or '@bookmarks'. Set
+  // Set to a `TemplateURL`'s keyword; e.g. 'y0u1ub3.qjz9zk' or '@bookmarks'. Set
   // by the `AutocompleteController`, not individual providers. This determines
   // which keyword to activate if the user focuses this instant-keyword (e.g.
-  // '@bookmarks') or this match's keyword chip (e.g. 'youtube.com').
+  // '@bookmarks') or this match's keyword chip (e.g. 'y0u1ub3.qjz9zk').
   std::u16string associated_keyword;
 
   // The keyword of the TemplateURL the match originated from.  This is nonempty

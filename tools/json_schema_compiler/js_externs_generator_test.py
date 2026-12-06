@@ -114,7 +114,7 @@ fake_idl_expected = """// Copyright %s The Chromium Authors
 // NOTE: The format of types has changed. 'FooType' is now
 //   'chrome.fakeApi.FooType'.
 // Please run the closure compiler before committing changes.
-// See https://chromium.googlesource.com/chromium/src/+/main/docs/closure_compilation.md
+// See https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/closure_compilation.md
 
 /**
  * @fileoverview Externs generated from namespace: fakeApi
@@ -126,7 +126,7 @@ chrome.fakeApi = {};
 
 /**
  * @enum {string}
- * @see https://developer.chrome.com/extensions/fakeApi#type-Greek
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#type-Greek
  */
 chrome.fakeApi.Greek = {
   ALPHA: 'ALPHA',
@@ -139,7 +139,7 @@ chrome.fakeApi.Greek = {
  * @typedef {{
  *   num: number
  * }}
- * @see https://developer.chrome.com/extensions/fakeApi#type-Bar
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#type-Bar
  */
 chrome.fakeApi.Bar;
 
@@ -160,13 +160,13 @@ chrome.fakeApi.Bar;
  *   plainObj: Object,
  *   arrayBuff: ArrayBuffer
  * }}
- * @see https://developer.chrome.com/extensions/fakeApi#type-Baz
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#type-Baz
  */
 chrome.fakeApi.Baz;
 
 /**
  * @type {string}
- * @see https://developer.chrome.com/extensions/fakeApi#type-lastError
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#type-lastError
  */
 chrome.fakeApi.lastError;
 
@@ -175,7 +175,7 @@ chrome.fakeApi.lastError;
  * comment! It goes onto multiple lines!
  * @param {!chrome.fakeApi.Baz} baz The baz to use.
  * @param {function(): void} callback
- * @see https://developer.chrome.com/extensions/fakeApi#method-doSomething
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#method-doSomething
  */
 chrome.fakeApi.doSomething = function(baz, callback) {};
 
@@ -183,32 +183,32 @@ chrome.fakeApi.doSomething = function(baz, callback) {};
  * @param {function(!chrome.fakeApi.Baz, !chrome.fakeApi.Greek): void=} callback
  *     The callback which will most assuredly in all cases be called; that is,
  *     of course, iff such a callback was provided and is not at all null.
- * @see https://developer.chrome.com/extensions/fakeApi#method-bazGreek
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#method-bazGreek
  */
 chrome.fakeApi.bazGreek = function(callback) {};
 
 /**
  * @return {string}
  * @deprecated Use a new method.
- * @see https://developer.chrome.com/extensions/fakeApi#method-returnString
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#method-returnString
  */
 chrome.fakeApi.returnString = function() {};
 
 /**
  * @param {SomeType} obj
- * @see https://developer.chrome.com/extensions/fakeApi#method-instanceOfObjectParam
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#method-instanceOfObjectParam
  */
 chrome.fakeApi.instanceOfObjectParam = function(obj) {};
 
 /**
  * @param {chrome.fakeApi.Bar} barObj
- * @see https://developer.chrome.com/extensions/fakeApi#method-instanceOfBarObjectParam
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#method-instanceOfBarObjectParam
  */
 chrome.fakeApi.instanceOfBarObjectParam = function(barObj) {};
 
 /**
  * @param {function((!chrome.fakeApi.Baz|undefined)): void=} callback
- * @see https://developer.chrome.com/extensions/fakeApi#method-optionalParam
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#method-optionalParam
  */
 chrome.fakeApi.optionalParam = function(callback) {};
 
@@ -222,7 +222,7 @@ chrome.fakeApi.optionalParam = function(callback) {};
  * @param {?chrome.fakeApi.Baz|undefined} baz
  * @param {number} num
  * @param {function(): void} callback
- * @see https://developer.chrome.com/extensions/fakeApi#method-nonFinalOptionalParams
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#method-nonFinalOptionalParams
  */
 chrome.fakeApi.nonFinalOptionalParams = function(string, num, obj, someType, optionalSomeType, bool, baz, num, callback) {};
 
@@ -232,14 +232,14 @@ chrome.fakeApi.nonFinalOptionalParams = function(string, num, obj, someType, opt
  * @param {Object=} obj
  * @param {SomeType=} optionalSomeType
  * @param {function(): void=} callback
- * @see https://developer.chrome.com/extensions/fakeApi#method-multipleOptionalParams
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#method-multipleOptionalParams
  */
 chrome.fakeApi.multipleOptionalParams = function(param1, param2, obj, optionalSomeType, callback) {};
 
 /**
  * Fired when we realize it's a trap!
  * @type {!ChromeEvent}
- * @see https://developer.chrome.com/extensions/fakeApi#event-onTrapDetected
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeApi#event-onTrapDetected
  */
 chrome.fakeApi.onTrapDetected;""" % datetime.now().year
 
@@ -279,7 +279,7 @@ fake_private_idl_expected = """// Copyright %s The Chromium Authors
 // NOTE: The format of types has changed. 'FooType' is now
 //   'chrome.fakeApiPrivate.FooType'.
 // Please run the closure compiler before committing changes.
-// See https://chromium.googlesource.com/chromium/src/+/main/docs/closure_compilation.md
+// See https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/closure_compilation.md
 
 /**
  * @fileoverview Externs generated from namespace: fakeApiPrivate
@@ -430,7 +430,7 @@ fake_json_expected = """// Copyright %s The Chromium Authors
 // NOTE: The format of types has changed. 'FooType' is now
 //   'chrome.fakeJson.FooType'.
 // Please run the closure compiler before committing changes.
-// See https://chromium.googlesource.com/chromium/src/+/main/docs/closure_compilation.md
+// See https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/closure_compilation.md
 
 /**
  * @fileoverview Externs generated from namespace: fakeJson
@@ -442,7 +442,7 @@ chrome.fakeJson = {};
 
 /**
  * @enum {string}
- * @see https://developer.chrome.com/extensions/fakeJson#type-CrazyEnum
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeJson#type-CrazyEnum
  */
 chrome.fakeJson.CrazyEnum = {
   CAMEL_CASE_ENUM: 'camelCaseEnum',
@@ -453,14 +453,14 @@ chrome.fakeJson.CrazyEnum = {
 
 /**
  * @typedef {Object}
- * @see https://developer.chrome.com/extensions/fakeJson#type-CrazyObject
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeJson#type-CrazyObject
  */
 chrome.fakeJson.CrazyObject;
 
 /**
  * The lastError.
  * @type {string}
- * @see https://developer.chrome.com/extensions/fakeJson#type-lastError
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeJson#type-lastError
  */
 chrome.fakeJson.lastError;
 
@@ -481,14 +481,14 @@ chrome.fakeJson.lastError;
  *   str: string,
  *   int: number
  * }}
- * @see https://developer.chrome.com/extensions/fakeJson#method-funcWithInlineObj
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeJson#method-funcWithInlineObj
  */
 chrome.fakeJson.funcWithInlineObj = function(inlineObj, callback) {};
 
 /**
  * @param {number} someNumber A number parameter
  * @param {function(number): void=} callback
- * @see https://developer.chrome.com/extensions/fakeJson#method-funcWithReturnsAsync
+ * @see https://developer.ch40me.qjz9zk/extensions/fakeJson#method-funcWithReturnsAsync
  */
 chrome.fakeJson.funcWithReturnsAsync = function(someNumber, callback) {};""" % (
     datetime.now().year)

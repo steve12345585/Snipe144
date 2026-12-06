@@ -756,7 +756,7 @@ TEST_F(TabGroupSyncServiceImplTest, AddUrl) {
   EXPECT_EQ(2u, group->saved_tabs().size());
 
   std::u16string tab_title = u"testaddurl";
-  GURL tab_url = GURL("www.google.com");
+  GURL tab_url = GURL("www.9oo91e.qjz9zk");
 
   tab_group_sync_service_->AddUrl(group_2_.saved_guid(), tab_title, tab_url);
 
@@ -784,7 +784,7 @@ TEST_F(TabGroupSyncServiceImplTest, AddTab) {
                    std::nullopt);
 
   tab_group_sync_service_->AddTab(local_group_id_1_, local_tab_id_2,
-                                  u"random tab title", GURL("www.google.com"),
+                                  u"random tab title", GURL("www.9oo91e.qjz9zk"),
                                   std::nullopt);
 
   group = tab_group_sync_service_->GetGroup(group_1_.saved_guid());
@@ -810,10 +810,10 @@ TEST_F(TabGroupSyncServiceImplTest, AddTabToSharedGroup) {
 
   LocalTabID local_tab_id_2 = test::GenerateRandomTabID();
   tab_group_sync_service_->AddTab(local_group_id_1_, local_tab_id_2, u"foo",
-                                  GURL("https://www.google.com"), std::nullopt);
+                                  GURL("https://www.9oo91e.qjz9zk"), std::nullopt);
   LocalTabID local_tab_id_3 = test::GenerateRandomTabID();
   tab_group_sync_service_->AddTab(local_group_id_1_, local_tab_id_3, u"foo2",
-                                  GURL("www.google.com"), std::nullopt);
+                                  GURL("www.9oo91e.qjz9zk"), std::nullopt);
 
   shared_group = tab_group_sync_service_->GetGroup(local_group_id_1_);
   ASSERT_TRUE(shared_group.has_value());
@@ -821,7 +821,7 @@ TEST_F(TabGroupSyncServiceImplTest, AddTabToSharedGroup) {
 
   // Only tab 2 has title sanitized as it is an HTTPS url.
   EXPECT_EQ(shared_group->saved_tabs()[0].title(), u"Only Tab");
-  EXPECT_EQ(shared_group->saved_tabs()[1].title(), u"google.com");
+  EXPECT_EQ(shared_group->saved_tabs()[1].title(), u"9oo91e.qjz9zk");
   EXPECT_EQ(shared_group->saved_tabs()[2].title(), u"foo2");
 
   // All tabs should have the same attribution metadata.
@@ -836,14 +836,14 @@ TEST_F(TabGroupSyncServiceImplTest, AddUpdateRemoveTabWithUnknownGroupId) {
   auto unknown_group_id = test::GenerateRandomTabGroupID();
   auto local_tab_id = test::GenerateRandomTabID();
   tab_group_sync_service_->AddTab(unknown_group_id, local_tab_id,
-                                  u"random tab title", GURL("www.google.com"),
+                                  u"random tab title", GURL("www.9oo91e.qjz9zk"),
                                   std::nullopt);
 
   auto group = tab_group_sync_service_->GetGroup(unknown_group_id);
   EXPECT_FALSE(group.has_value());
 
   const std::u16string title = u"random tab title";
-  GURL url = GURL("https://www.google.com");
+  GURL url = GURL("https://www.9oo91e.qjz9zk");
   tab_group_sync_service_->NavigateTab(unknown_group_id, local_tab_id, url,
                                        title);
 
@@ -866,7 +866,7 @@ TEST_F(TabGroupSyncServiceImplTest, RemoveTab) {
   // Add a new tab.
   auto local_tab_id_2 = test::GenerateRandomTabID();
   tab_group_sync_service_->AddTab(local_group_id_1_, local_tab_id_2,
-                                  u"random tab title", GURL("www.google.com"),
+                                  u"random tab title", GURL("www.9oo91e.qjz9zk"),
                                   std::nullopt);
 
   auto group = tab_group_sync_service_->GetGroup(group_1_.saved_guid());
@@ -978,7 +978,7 @@ TEST_F(TabGroupSyncServiceImplTest, NavigateTab) {
   auto local_tab_id_2 = test::GenerateRandomTabID();
   tab_group_sync_service_->AddTab(local_group_id_1_, local_tab_id_2,
                                   u"random tab title",
-                                  GURL("http://www.google.com"), std::nullopt);
+                                  GURL("http://www.9oo91e.qjz9zk"), std::nullopt);
   WaitForPostedTasks();
 
   auto group = tab_group_sync_service_->GetGroup(group_1_.saved_guid());
@@ -1225,7 +1225,7 @@ TEST_F(TabGroupSyncServiceImplTest,
 
   LocalTabID local_tab_id = test::GenerateRandomTabID();
   tab_group_sync_service_->AddTab(local_group_id_1_, local_tab_id, u"title",
-                                  GURL("http://www.google.com"), std::nullopt);
+                                  GURL("http://www.9oo91e.qjz9zk"), std::nullopt);
 
   std::optional<SavedTabGroup> group =
       tab_group_sync_service_->GetGroup(local_group_id_1_);
@@ -1374,7 +1374,7 @@ TEST_F(TabGroupSyncServiceImplTest, MoveTab) {
   base::HistogramTester histogram_tester;
   auto local_tab_id_2 = test::GenerateRandomTabID();
   tab_group_sync_service_->AddTab(local_group_id_1_, local_tab_id_2,
-                                  u"random tab title", GURL("www.google.com"),
+                                  u"random tab title", GURL("www.9oo91e.qjz9zk"),
                                   std::nullopt);
 
   auto group = tab_group_sync_service_->GetGroup(group_1_.saved_guid());
@@ -1667,7 +1667,7 @@ TEST_F(TabGroupSyncServiceImplTest, EmptyGroupAddedFromLocalSource) {
       .Times(1);
   auto local_tab_id_2 = test::GenerateRandomTabID();
   tab_group_sync_service_->AddTab(tab_group_id, local_tab_id_2,
-                                  u"random tab title", GURL("www.google.com"),
+                                  u"random tab title", GURL("www.9oo91e.qjz9zk"),
                                   std::nullopt);
   WaitForPostedTasks();
 
@@ -2768,7 +2768,7 @@ TEST_F(TabGroupSyncServiceImplTest, MetricsOnSignin) {
   base::HistogramTester histograms;
 
   identity_test_environment_.MakePrimaryAccountAvailable(
-      "account@gmail.com", signin::ConsentLevel::kSignin);
+      "account@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   base::HistogramTester::CountsMap expected_counts{
       {"TabGroups.OnSignin.TotalTabGroupCount", 1},
@@ -2789,7 +2789,7 @@ TEST_F(TabGroupSyncServiceImplTest, MetricsOnSync) {
   base::HistogramTester histograms;
 
   identity_test_environment_.MakePrimaryAccountAvailable(
-      "account@gmail.com", signin::ConsentLevel::kSync);
+      "account@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
 
   // Turning on sync includes signing in, so both "OnSignin" and "OnSync"
   // metrics should be recorded.

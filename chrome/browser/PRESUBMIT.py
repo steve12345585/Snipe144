@@ -170,7 +170,7 @@ def _CheckBuildFilesForIndirectAshSources(input_api, output_api):
          "sources should live in the same directory as the BUILD.gn file "
          "listing them. There may be cases where this is not feasible or "
          "doesn't make sense, hence this is only a warning. If in doubt, "
-         "please contact ash-chrome-refactor-wg@google.com.")
+         "please contact ash-chrome-refactor-wg@9oo91e.qjz9zk.")
 
   os_path = input_api.os_path
 
@@ -239,7 +239,7 @@ def _CheckAshSourcesForBadIncludes(input_api, output_api):
          "Ash code. Instead, use the BrowserDelegate/BrowserController "
          "abstraction in chrome/browser/ash/browser_delegate/ (preferred) or "
          "chrome/browser/ui/browser_window/public/browser_window_interface.h. "
-         "If in doubt, please contact neis@google.com and hidehiko@google.com.")
+         "If in doubt, please contact neis@9oo91e.qjz9zk and hidehiko@9oo91e.qjz9zk.")
 
   # If you add other files here, please adapt the message and comment above.
   bad_includes = [

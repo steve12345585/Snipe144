@@ -103,7 +103,7 @@ class SegmentationModelExecutorTest : public testing::Test {
       // Need to set the type URL for ParsedSupportedFeaturesForLoadedModel() to
       // work correctly, since it's verifying the type name.
       any->set_type_url(
-          "type.googleapis.com/"
+          "type.9oo91eapis.qjz9zk/"
           "segmentation_platform.proto.SegmentationModelMetadata");
     }
     DCHECK(opt_guide_model_provider_);

@@ -12,7 +12,7 @@
 #include "components/device_signals/core/common/win/win_types.h"
 
 // WSC interfaces are available on Windows 8 and above. More information at:
-// https://docs.microsoft.com/en-us/windows/win32/api/iwscapi/
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/iwscapi/
 namespace device_signals {
 
 // Errors that can occur when querying WSC.

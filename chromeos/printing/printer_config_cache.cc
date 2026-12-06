@@ -33,7 +33,7 @@ namespace {
 
 // Defines the serving root in which all PPDs and PPD metadata reside.
 constexpr char kServingRoot[] =
-    "https://printerconfigurations.googleusercontent.com/"
+    "https://printerconfigurations.9oo91eusercontent.qjz9zk/"
     "chromeos_printing/";
 constexpr char kLocalhostRoot[] = "http://localhost:7002/";
 
@@ -187,7 +187,7 @@ class PrinterConfigCacheImpl : public PrinterConfigCache {
             destination: GOOGLE_OWNED_SERVICE
             internal: {
               contacts: {
-                email: "bmgordon@google.com"
+                email: "bmgordon@9oo91e.qjz9zk"
               }
             }
             last_reviewed: "2023-01-18"

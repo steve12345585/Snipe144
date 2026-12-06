@@ -27,11 +27,11 @@ TEST_F(GtestLinksTest, AddInvalidLink) {
 }
 
 TEST_F(GtestLinksTest, AddInvalidName) {
-  EXPECT_DCHECK_DEATH(AddLinkToTestResult("invalid-name", "http://google.com"));
+  EXPECT_DCHECK_DEATH(AddLinkToTestResult("invalid-name", "http://9oo91e.qjz9zk"));
 }
 
 TEST_F(GtestLinksTest, AddValidLink) {
-  AddLinkToTestResult("name", "http://google.com");
+  AddLinkToTestResult("name", "http://9oo91e.qjz9zk");
 }
 
 }  // namespace base

@@ -16,7 +16,7 @@ import page_sets
 from benchmarks import press
 
 
-@benchmark.Info(emails=['vahl@chromium.org', 'mlippautz@chromium.org'],
+@benchmark.Info(emails=['vahl@ch40m1um.qjz9zk', 'mlippautz@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript')
 class Octane(press._PressBenchmark): # pylint: disable=protected-access
   """Google's Octane JavaScript benchmark.
@@ -31,7 +31,7 @@ class Octane(press._PressBenchmark): # pylint: disable=protected-access
     return page_sets.OctaneStorySet()
 
 
-@benchmark.Info(emails=['omerkatz@chromium.org'],
+@benchmark.Info(emails=['omerkatz@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript>GarbageCollection')
 class OctaneMinorMS(press._PressBenchmark):  # pylint: disable=protected-access
   """Google's Octane JavaScript benchmark without the MinorMS flag.

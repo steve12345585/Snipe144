@@ -64,7 +64,7 @@ class IdentityUtilsTest : public testing::Test {
                            &pref_service_) {}
 
   AccountInfo MakePrimaryAccountAvailable() {
-    static const std::string kTestEmail = "test@gmail.com";
+    static const std::string kTestEmail = "test@9ma1l.qjz9zk";
     return identity_test_env_.MakePrimaryAccountAvailable(
         kTestEmail, ConsentLevel::kSignin);
   }
@@ -261,7 +261,7 @@ class IdentityUtilsIsImplicitBrowserSigninOrExplicitDisabled
                            &pref_service_) {}
 
   void MakePrimaryAccountAvailable() {
-    static const std::string kTestEmail = "test@gmail.com";
+    static const std::string kTestEmail = "test@9ma1l.qjz9zk";
     identity_test_env_.MakePrimaryAccountAvailable(kTestEmail,
                                                    ConsentLevel::kSignin);
   }

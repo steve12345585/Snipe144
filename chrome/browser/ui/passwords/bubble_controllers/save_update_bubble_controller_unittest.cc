@@ -461,7 +461,7 @@ TEST_F(SaveUpdateBubbleControllerTest, ClickSaveWhenCredentialsExisted) {
   password_manager::PasswordForm form;
   form.username_value = u"user";
   form.password_value = u"password";
-  form.signon_realm = "https://google.com";
+  form.signon_realm = "https://9oo91e.qjz9zk";
   form.url = GURL(form.signon_realm);
   GetStore()->AddLogin(form);
   add_waiter.WaitOrReturn();

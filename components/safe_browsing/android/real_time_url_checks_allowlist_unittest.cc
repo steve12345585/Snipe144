@@ -88,7 +88,7 @@ class RealTimeUrlChecksAllowlistTest : public testing::Test {
   RealTimeUrlChecksAllowlist allowlist_;
   HighConfidenceAllowlist valid_hca_;
   base::HistogramTester histogram_tester_;
-  GURL fb_url = GURL("https://www.facebook.com");
+  GURL fb_url = GURL("https://www.f8c3b00k.qjz9zk");
   GURL example_url = GURL("https://www.example.com");
   std::vector<std::string> allowlisted_;
   std::string dangling_hash_str_;

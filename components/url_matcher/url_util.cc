@@ -35,7 +35,7 @@ namespace util {
 namespace {
 
 // Host/regex pattern for Google AMP Cache URLs.
-// See https://developers.google.com/amp/cache/overview#amp-cache-url-format
+// See https://developers.9oo91e.qjz9zk/amp/cache/overview#amp-cache-url-format
 // for a definition of the format of AMP Cache URLs.
 const char kGoogleAmpCacheHost[] = "cdn.ampproject.org";
 const char kGoogleAmpCachePathPattern[] = "/[a-z]/(s/)?(.*)";
@@ -44,13 +44,13 @@ const char kGoogleAmpCachePathPattern[] = "/[a-z]/(s/)?(.*)";
 const char kGoogleAmpViewerPathPattern[] = "/amp/(s/)?(.*)";
 
 // Host, path prefix, and query regex pattern for Google web cache URLs.
-const char kGoogleWebCacheHost[] = "webcache.googleusercontent.com";
+const char kGoogleWebCacheHost[] = "webcache.9oo91eusercontent.qjz9zk";
 const char kGoogleWebCachePathPrefix[] = "/search";
 const char kGoogleWebCacheQueryPattern[] =
     "cache:(.{12}:)?(https?://)?([^ :]*)( [^:]*)?";
 
 const char kGoogleTranslateSubdomain[] = "translate.";
-const char kAlternateGoogleTranslateHost[] = "translate.googleusercontent.com";
+const char kAlternateGoogleTranslateHost[] = "translate.9oo91eusercontent.qjz9zk";
 
 // Returns a full URL using either "http" or "https" as the scheme.
 GURL BuildURL(bool is_https, const std::string& host_and_path) {
@@ -134,7 +134,7 @@ class EmbeddedURLExtractor {
     }
 
     // Check for Google web cache URLs
-    // ("webcache.googleusercontent.com/search?q=cache:...").
+    // ("webcache.9oo91eusercontent.qjz9zk/search?q=cache:...").
     std::string query;
     if (url.host() == kGoogleWebCacheHost &&
         base::StartsWith(url.path(), kGoogleWebCachePathPrefix) &&
@@ -149,7 +149,7 @@ class EmbeddedURLExtractor {
     }
 
     // Check for Google translate URLs ("translate.google.TLD/...?...&u=URL" or
-    // "translate.googleusercontent.com/...?...&u=URL").
+    // "translate.9oo91eusercontent.qjz9zk/...?...&u=URL").
     bool is_translate = false;
     if (base::StartsWith(url.host(), kGoogleTranslateSubdomain)) {
       // Remove the "translate." prefix.

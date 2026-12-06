@@ -2176,13 +2176,13 @@ TEST_F(CampaignsManagerTest, GetCampaignWithRegisteredTimeNoOwner) {
 }
 
 TEST_F(CampaignsManagerTest, GetCampaignActiveUrl) {
-  campaigns_manager_->SetActiveUrl(GURL("https://www.google.com/?foo=bar"));
+  campaigns_manager_->SetActiveUrl(GURL("https://www.9oo91e.qjz9zk/?foo=bar"));
 
   LoadComponentWithActiveUrlTargeting(
       R"([
-        "https://www\\.google\\.com/\\?foo=bar",
-        "https://gmail\\.google\\.com/\\?foo=bar",
-        "https://www\\.google\\.com/\\?foo=bar2"
+        "https://www\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "https://gmail\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "https://www\\.9oo91e\\.qjz9zk/\\?foo=bar2"
     ])");
 
   VerifyDemoModePayload(
@@ -2190,14 +2190,14 @@ TEST_F(CampaignsManagerTest, GetCampaignActiveUrl) {
 }
 
 TEST_F(CampaignsManagerTest, GetCampaignActiveUrlOrRelationship) {
-  campaigns_manager_->SetActiveUrl(GURL("https://www.google.com/?foo=bar"));
+  campaigns_manager_->SetActiveUrl(GURL("https://www.9oo91e.qjz9zk/?foo=bar"));
 
   LoadComponentWithActiveUrlTargeting(
       R"([
-        "https://gmail\\.google\\.com/\\?foo=bar",
-        "https://www\\.google\\.com/\\?foo=bar",
-        "https://www\\.google\\.com/\\?foo=bar2",
-        "https://www\\.google\\.com/foo=bar"
+        "https://gmail\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "https://www\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "https://www\\.9oo91e\\.qjz9zk/\\?foo=bar2",
+        "https://www\\.9oo91e\\.qjz9zk/foo=bar"
     ])");
 
   VerifyDemoModePayload(
@@ -2205,13 +2205,13 @@ TEST_F(CampaignsManagerTest, GetCampaignActiveUrlOrRelationship) {
 }
 
 TEST_F(CampaignsManagerTest, GetCampaignActiveUrlMismatch) {
-  campaigns_manager_->SetActiveUrl(GURL("https://www.google.com/?foo=bar"));
+  campaigns_manager_->SetActiveUrl(GURL("https://www.9oo91e.qjz9zk/?foo=bar"));
 
   LoadComponentWithActiveUrlTargeting(
       R"([
-        "1https://gmail\\.google\\.com/\\?foo=bar",
-        "http://www\\.google\\.com/\\?foo=bar",
-        "https://www\\.google\\.com/\\?foo=bar2"
+        "1https://gmail\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "http://www\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "https://www\\.9oo91e\\.qjz9zk/\\?foo=bar2"
     ])");
 
   ASSERT_EQ(nullptr, campaigns_manager_->GetCampaignBySlot(Slot::kDemoModeApp));
@@ -2222,9 +2222,9 @@ TEST_F(CampaignsManagerTest, GetCampaignActiveUrlEmptyActiveUrl) {
 
   LoadComponentWithActiveUrlTargeting(
       R"([
-        "1https://gmail\\.google\\.com/\\?foo=bar",
-        "http://www\\.google\\.com/\\?foo=bar",
-        "https://www\\.google\\.com/\\?foo=bar2"
+        "1https://gmail\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "http://www\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "https://www\\.9oo91e\\.qjz9zk/\\?foo=bar2"
     ])");
 
   VerifyDemoModePayload(
@@ -2234,9 +2234,9 @@ TEST_F(CampaignsManagerTest, GetCampaignActiveUrlEmptyActiveUrl) {
 TEST_F(CampaignsManagerTest, GetCampaignActiveUrlNoActiveUrl) {
   LoadComponentWithActiveUrlTargeting(
       R"([
-        "1https://gmail\\.google\\.com/\\?foo=bar",
-        "http://www\\.google\\.com/\\?foo=bar",
-        "https://www\\.google\\.com/\\?foo=bar2"
+        "1https://gmail\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "http://www\\.9oo91e\\.qjz9zk/\\?foo=bar",
+        "https://www\\.9oo91e\\.qjz9zk/\\?foo=bar2"
     ])");
 
   VerifyDemoModePayload(

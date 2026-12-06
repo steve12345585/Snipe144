@@ -282,7 +282,7 @@ export class EncryptionMigration extends EncryptionMigrationBase {
     // differently, it's recommended to add a command-line flag to Chrome and
     // make session_manager pass it based on a feature-based USE flag which is
     // set in the appropriate board overlays.
-    // https://goo.gl/BbBkzg.
+    // https://goo.gl.qjz9zk.qjz9zk/BbBkzg.
     return this.i18n('migrationBoardName').startsWith('kevin');
   }
 

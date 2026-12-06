@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Service histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -161,9 +161,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.ActivateEvent.Time2" units="ms"
     expires_after="2026-05-17">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Execution time of ServiceWorkerGlobalScope.onactivate. Includes the time for
     waitUntil() promise to settle.
@@ -173,8 +173,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.ActivateEventStatus{ServiceWorker_ShutdownStatus}"
     enum="ServiceWorkerStatusCode" expires_after="2025-11-30">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of dispatching the activate event to the worker. This is recorded
     to both ServiceWorker.ActivateEventStatus and whichever of
@@ -192,8 +192,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.AddNonWindowClient.SharedWorkerScript.IsBlob"
     enum="Boolean" expires_after="2025-09-12">
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     True if Clients.matchAll() captures SharedWorker with blob URL.
 
@@ -205,8 +205,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.CacheStorageInstalledScript.CachedMetadataSize"
     units="bytes" expires_after="2026-05-03">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The length of cached metadata of scripts which are stored to the
     CacheStorage by the installing service worker.
@@ -216,8 +216,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.CacheStorageInstalledScript.CachedMetadataTotalSize"
     units="bytes" expires_after="2024-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The total length of cached metadata of scripts which are stored to the
     CacheStorage by the installing service worker.
@@ -226,8 +226,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.CacheStorageInstalledScript.Count" units="count"
     expires_after="2024-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The counts of scripts which are stored to the CacheStorage by the installing
     service worker.
@@ -236,8 +236,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.CacheStorageInstalledScript.ScriptSize"
     units="bytes" expires_after="2024-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The length of scripts which are stored to the CacheStorage by the installing
     service worker.
@@ -246,8 +246,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.CacheStorageInstalledScript.ScriptTotalSize"
     units="bytes" expires_after="2024-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The total length of scripts which are stored to the CacheStorage by the
     installing service worker.
@@ -256,9 +256,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.ChromeExtensionUpdateIPAddressSpace"
     units="ServiceWorkerIPAddressSpace" expires_after="2026-02-22">
-  <owner>hchao@chromium.org</owner>
-  <owner>cthomp@chromium.org</owner>
-  <owner>chrome-secure-web-and-net@google.com</owner>
+  <owner>hchao@ch40m1um.qjz9zk</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>chrome-secure-web-and-net@9oo91e.qjz9zk</owner>
   <summary>
     How many times we need to update the address space for an extensions service
     worker to kLoopback. Value of histogram is what address space was saved in
@@ -269,8 +269,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.ContainerHostForClient.AllowServiceWorkerCallTime"
     units="microseconds" expires_after="2026-09-06">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Time spent to check ServiceWorker allowed on the context. Recorded when
     ServiceWorker is registered, updated, or deleted for non-ServiceWorker
@@ -283,8 +283,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.CorsExemptHeaderListSize" units="count"
     expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     The size of `cors_exempt_header_list` passed from the browser in the
     ServiceWorker startup.
@@ -297,8 +297,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.CountUse.CallerInterface"
     enum="WorkerOrWorkletInterfaceNameType" expires_after="2024-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     When WorkerOrWorkletGlobalScope::CountUse() is called, this UMA records the
     current object's interface name. This UMA is for investigating
@@ -308,8 +308,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.CountUse.DedicatedWorker.WebFeature"
     units="WebFeature" expires_after="2026-03-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     When WorkerOrWorkletGlobalScope::CountUse() is called for a dedicated
     worker, this UMA records the WebFeature to be recorded with the CountUse().
@@ -321,8 +321,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.CountUse.WebFeature" units="WebFeature"
     expires_after="2026-05-10">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     When WorkerOrWorkletGlobalScope::CountUse() is called for a dedicated
     worker, this UMA records the WebFeature to be recorded with the CountUse().
@@ -332,8 +332,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Database.DestroyDatabaseResult"
     enum="ServiceWorkerDatabaseStatus" expires_after="2026-04-26">
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records result of destroy database operations in ServiceWorkerDatabase.
   </summary>
@@ -343,8 +343,8 @@ chromium-metrics-reviews@google.com.
     enum="ServiceWorkerDatabaseStatus" expires_after="never">
 <!-- expires-never: core storage metric; consumed in separate dashboard (go/chrome-storage-dashboard) -->
 
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records result of opening a database for ServiceWorkerDatabase.
   </summary>
@@ -352,15 +352,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Database.ReadResult"
     enum="ServiceWorkerDatabaseStatus" expires_after="2026-04-26">
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>Records result of read operations in ServiceWorkerDatabase.</summary>
 </histogram>
 
 <histogram name="ServiceWorker.Database.WriteResult"
     enum="ServiceWorkerDatabaseStatus" expires_after="2026-04-26">
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records result of write operations in ServiceWorkerDatabase.
   </summary>
@@ -368,9 +368,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.DiskCache.InitResult" units="units"
     expires_after="2024-08-04">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records result of opening a disk cache for ServiceWorkerDiskCache.
   </summary>
@@ -378,9 +378,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.DiskCache.ReadResponseResult"
     enum="ServiceWorkerReadResponseResult" expires_after="2023-12-04">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records result of reading response from ServiceWorkerDiskCache.
   </summary>
@@ -388,8 +388,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.DiskCache.WriteResponseResult"
     enum="ServiceWorkerWriteResponseResult" expires_after="2024-10-28">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records result of writing response into ServiceWorkerDiskCache. This is not
     recorded when response has no body. Note that this is recorded on every
@@ -400,8 +400,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.EvaluateTopLevelScript.{ResultStatus}.Time"
     units="ms" expires_after="2026-08-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Execution time of the service worker's top level script. The metric is
@@ -416,9 +416,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.ExtendableMessageEvent.Time" units="ms"
     expires_after="2026-08-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken between dispatching an ExtendableMessageEvent to a Service
@@ -429,9 +429,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FetchEvent.Fallback.Time" units="ms"
     expires_after="2026-04-12">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken between dispatching a FetchEvent to a Service Worker and
@@ -443,9 +443,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FetchEvent.HasResponse.Time" units="ms"
     expires_after="2026-02-09">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken between dispatching a FetchEvent to a Service Worker and
@@ -456,9 +456,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FetchEvent.MainResource.Status"
     enum="ServiceWorkerStatusCode" expires_after="2026-04-12">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of dispatching a fetch event to a Service Worker for a main
     resource request (i.e., a request for a navigation or a shared worker).
@@ -467,9 +467,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FetchEvent.QueuingTime" units="ms"
     expires_after="2026-08-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time that a fetch event was queued. The start time is when the event is
     created on the service worker thread and added to the
@@ -480,9 +480,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FetchEvent.Subresource.Status"
     enum="ServiceWorkerStatusCode" expires_after="2026-04-12">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of dispatching a fetch event to a Service Worker for a
     subresource request (i.e., not a navigation or a shared worker request).
@@ -491,8 +491,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FetchEvent.{Resource}.FetchResponseFrom"
     enum="ServiceWorkerFetchResponseFrom" expires_after="2026-04-05">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of the RaceNetworkRequest. RaceNetworkRequest runs a race between
     the network request which bypasses ServiceWorker, and the other request
@@ -508,8 +508,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.FetchEvent.{Resource}.RaceNetworkRequest.CloneResponseForFetchHandlerCancelled"
     enum="Boolean" expires_after="2026-05-24">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Recorded as true when the data cloning from the original response to the
     data pipe for the fetch handler is cancelled not to pause the data transfer
@@ -529,8 +529,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.FetchEvent.{Resource}.RaceNetworkRequest.DataTransferResult"
     enum="RaceNetworkRequestDataTransferResult" expires_after="2026-05-24">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the result of data transfer from the original netowrk response to
     the data pipes for both the network and the fetch handler.
@@ -549,8 +549,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.FetchEvent.{Resource}.RaceNetworkRequest.IsCloningDataFinishedBeforeResponseComplete"
     enum="Boolean" expires_after="2026-05-24">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Recorded as true when the data cloning from the original response to the
     data pipe for the fetch handler is completed, but still the completion
@@ -568,8 +568,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.FetchEvent.{Resource}.RaceNetworkRequest.Redirect"
     enum="Boolean" expires_after="2026-03-29">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result if the RaceNetworkRequest received a redirect response.
     RaceNetworkRequest runs a race between the network request which bypasses
@@ -584,8 +584,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FetchHandler.SkipReason"
     enum="ServiceWorkerFetchHandlerSkipReason" expires_after="2025-05-11">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The reason why the service worker fetch handler has been skipped. If the
     fetch handler has not been skipped for any reasons, it is just recorded as
@@ -595,8 +595,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FetchHandler.TypeAtContinueWithActivatedVersion"
     enum="ServiceWorkerFetchHandlerType" expires_after="2024-09-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The type of the fetch handler recorded just before dispatching the fetch
     handler. This represent the fetch handler type, and does not represent if
@@ -607,8 +607,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.FindRegistrationForClientUrl.IsCalledForNavigation"
     enum="Boolean" expires_after="2026-05-20">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Whether FindRegistrationForClientUrl() is called for navigation or not. This
     is recorded when FindRegistrationForClientUrl() function is called.
@@ -618,8 +618,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.FindRegistrationForClientUrl.SkippedMojoCall.OnNavigation2{StorageKeyIsFirstParty}"
     enum="BooleanSkipped" expires_after="2026-05-20">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Whether FindRegistrationForClientUrl() could skip calling mojo API. This is
     recorded only when FindRegistrationForClientUrl() is used for navigation,
@@ -634,8 +634,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FindRegistrationForClientUrl.Time" units="ms"
     expires_after="2026-05-20">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Execution time of FindRegistrationForClientUrl until continuation is called.
@@ -645,8 +645,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.FoundServiceWorkerRegistrationOnNavigation"
     enum="BooleanFound" expires_after="2026-05-20">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Whether ServiceWorkerControlleeRequestHandler::MaybeCreateLoader found a
     service worker registration after looking up the registration by using
@@ -656,8 +656,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.GetClient.SharedWorkerScript.IsBlob"
     enum="Boolean" expires_after="2026-05-24">
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     True if Clients.match() looks up the SharedWorker client and it is a blob
     URL client.
@@ -669,8 +669,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.GetClients.ExtensionController.{type}"
     units="clients" expires_after="2026-02-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The number of clients controlled by the Chrome Extension. It has been
     measured when `Clients.matchAll()` is called by the Extension ServiceWorker.
@@ -684,8 +684,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.InstallEvent.All.FetchCount" units="fetches"
     expires_after="2023-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The number of network fetches performed by the install event handler.
   </summary>
@@ -693,9 +693,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.InstallEvent.{type}.Status"
     enum="ServiceWorkerStatusCode" expires_after="2023-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of dispatching the install event to the worker. This histogram
     includes data for {type}.
@@ -709,9 +709,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.InstallEvent.{type}.Time" units="ms"
     expires_after="2026-08-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken between dispatching an InstallEvent to a Service Worker and
     receiving a message that it finished handling the event. Includes the time
@@ -728,8 +728,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.AutoPreloadResponseReceivedToFetchHandlerEnd.{ServiceWorkerFetchResponseFromName}"
     units="ms" expires_after="2026-05-01">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) the response of the AutoPreload is received, to (b)
@@ -751,9 +751,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.FetchHandlerEndToFallbackNetwork{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) renderer process sends an IPC message to notify that
@@ -772,8 +772,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.FetchHandlerEndToResponseReceived{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) renderer process sends an IPC message to notify that
@@ -792,8 +792,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.FetchHandlerStartToFetchHandlerEndByFetchResult_{ServiceWorkerFetchEventResult}"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) a fetch event is dispatched, to (b) respondWith() is
@@ -811,8 +811,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.FetchHandlerStartToFetchHandlerEnd{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-04-26">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) a fetch event is dispatched, to (b) respondWith() is
@@ -830,8 +830,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.FindRegistrationToCompleted{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) the start of finding service worker registration, to
@@ -851,8 +851,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.FindRegistrationToFallbackNetwork{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) the start of finding service worker registration, to
@@ -870,8 +870,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.FindRegistrationToRequestStart{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) the start of finding service worker registration, to
@@ -888,8 +888,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.ForwardServiceWorkerToWorkerReady2{EmbeddedWorkerInitialStatus}{NavigationType}"
     units="ms" expires_after="2026-04-26">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) a resource loading request is routed to service
@@ -913,8 +913,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.InitialServiceWorkerStatus{NavigationType}{FrameTreeNodeType}{BrowserStartupCompleted}"
     enum="InitialServiceWorkerStatus" expires_after="2026-05-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The initial service worker status.
 
@@ -952,9 +952,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.ResponseReceivedToCompleted2{ServiceWorkerResponseSource}{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) response headers from service worker are received,
@@ -972,8 +972,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.ServiceWorkerIsStopped.WaitingForWarmUp"
     enum="Boolean" expires_after="2026-05-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Record true if the service worker is waiting for being warmed up. Otherwise
     record false.
@@ -986,8 +986,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.StartToCompleted{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) the start of a navigation request, to (b) reading
@@ -1005,8 +1005,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.StartToFallbackNetwork{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) the start of a navigation request, to (b) browser
@@ -1024,9 +1024,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.StartToForwardServiceWorker{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) the start of a navigation request, to (b) the
@@ -1043,9 +1043,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.MainFrame.MainResource.WorkerReadyToFetchHandlerStart{EmbeddedWorkerInitialStatus}"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) browser process sends an IPC message to dispatch a
@@ -1063,8 +1063,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.Subresource.AutoPreloadResponseReceivedToFetchHandlerEnd.{ServiceWorkerFetchResponseFromName}"
     units="ms" expires_after="2026-05-01">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) the response of the AutoPreload is received, to (b)
@@ -1084,9 +1084,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.Subresource.FetchHandlerEndToFallbackNetwork"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) service worker sends a mojo message to notify that a
@@ -1103,9 +1103,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.Subresource.FetchHandlerEndToResponseReceived"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) service worker sends a mojo message to notify that a
@@ -1122,9 +1122,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.Subresource.ForwardServiceWorkerToWorkerReady"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) a subresource request is routed to the URLLoader (on
@@ -1139,9 +1139,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.Subresource.ResponseReceivedToCompleted2{ServiceWorkerResponseSource}"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) response headers from service worker are received,
@@ -1156,9 +1156,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTiming.Subresource.WorkerReadyToFetchHandlerEnd"
     units="ms" expires_after="2026-05-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time taken from (a) a fetch event is dispatched, to (b) respondWith() is
@@ -1173,8 +1173,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.LoadTopLevelScript.{ResultStatus}.{WhetherAlreadyInstalledOrNot}.Time"
     units="ms" expires_after="2026-08-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Loading time of the service worker's top level script. The metric is
@@ -1197,8 +1197,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.MainFrame.MainResource.FetchResult"
     enum="ServiceWorkerFetchEventResult" expires_after="2026-04-19">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records the fetch result after the fetch handler has been dispatched. This
     is recorded after dispatching the fetch event handler to a service worker,
@@ -1208,8 +1208,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.MaybeStartWorker.Purpose"
     enum="ServiceWorkerMetrics.EventType" expires_after="2025-12-14">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records the purpose for potentially starting a service worker. This is
     recorded every time a running worker is required whether it needs to be
@@ -1219,8 +1219,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.MaybeStartWorker.RunningStatus"
     enum="EmbeddedWorkerStatus" expires_after="2026-05-03">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Record the current status of a service worker when we need it to be running
     for some purpose. If the status is STOPPED or STOPPING then the service
@@ -1235,8 +1235,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.MaybeStartWorker.RunningStatusByPurpose_{ServiceWorkerEventType}"
     enum="EmbeddedWorkerStatus" expires_after="2026-03-29">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Record the current status of a service worker when we need it to be running
     broken down by the purpose for needing a worker. If the status is STOPPED or
@@ -1249,8 +1249,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.NumberOfRegisteredFetchHandlers"
     units="handlers" expires_after="2024-02-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The number of fetch handlers registered in a service worker script. This
     metrics is recorded every time a service worker starts and only includes
@@ -1261,8 +1261,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.OnBrowserStartup.FirstFindRegistrationForClientUrl.Time"
     units="ms" expires_after="2026-05-17">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Execution time of FindRegistrationForClientUrl until continuation is called.
@@ -1273,8 +1273,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.OnBrowserStartup.SkipServiceWorkerOnFirstNavigation"
     enum="BooleanSkipped" expires_after="2026-05-20">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Whether the first navigation requires checking the existence of service
     worker registration in DB. It is recorded only once on browser startup.
@@ -1283,8 +1283,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.OnStarted.UpdatedFetchHandlerType"
     enum="ServiceWorkerFetchHandlerType" expires_after="2026-05-03">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The type of the fetch handler type to be stored in the database for update.
 
@@ -1302,8 +1302,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.OnStarted.UpdatedFetchHandlerTypeBySourceType_{SourceType}"
     enum="ServiceWorkerFetchHandlerType" expires_after="2026-05-03">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The type of the fetch handler type to be stored in the database for update
     per the source fetch handler type {SourceType} (See
@@ -1326,8 +1326,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.OpenWindow.UrlScheme" enum="OpenWindowUrlScheme"
     expires_after="2026-10-31">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The URL scheme of Clients.openWindow()'s URL argument. This is recorded when
     the openWindow() is called.
@@ -1336,9 +1336,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.PaymentRequestEvent.Time" units="ms"
     expires_after="2026-08-25">
-  <owner>rouslan@chromium.org</owner>
-  <owner>chrome-payments-eng@google.com</owner>
-  <owner>zino@chromium.org</owner>
+  <owner>rouslan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-payments-eng@9oo91e.qjz9zk</owner>
+  <owner>zino@ch40m1um.qjz9zk</owner>
   <summary>
     The time taken between dispatching an PaymentRequestEvent to a Service
     Worker and receiving a message that it finished handling the event. Includes
@@ -1348,8 +1348,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.PeriodicBackgroundSyncEvent.Time" units="ms"
     expires_after="2023-10-01">
-  <owner>nator@chromium.org</owner>
-  <owner>platform-capabilities@chromium.org</owner>
+  <owner>nator@ch40m1um.qjz9zk</owner>
+  <owner>platform-capabilities@ch40m1um.qjz9zk</owner>
   <summary>
     The time taken between dispatching a PeriodicSyncEvent to a Service Worker
     and receiving a message that it finished handling the event. Includes the
@@ -1359,9 +1359,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.RegisteredStorageKeyCount" units="origins"
     expires_after="2026-08-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The number of StorageKeys that have a service worker registration. Recorded
     near browser startup, when the service worker storage system is initialized.
@@ -1370,8 +1370,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Registration.Delete.Initiator"
     enum="ServiceWorkerRegistrationDeleteInitiator" expires_after="2026-05-24">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The initiator of a service worker registration deletion. This is recorded
     when a deletion is triggered.
@@ -1380,8 +1380,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Registration.Delete.Result.{DeleteInitiator}"
     enum="ServiceWorkerStatusCode" expires_after="2026-03-29">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of deleting a service worker registration. This is recorded when
     the deletion from the database is complete. The histogram is broken down by
@@ -1414,8 +1414,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.ResourceChecksumMatch" enum="Boolean"
     expires_after="2026-03-31">
-  <owner>elkurin@chromium.org</owner>
-  <owner>chrome-storage-team-tokyo@google.com</owner>
+  <owner>elkurin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-storage-team-tokyo@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the checksum of a service worker resource matches the
     expected checksum. This is used to detect data corruption.
@@ -1427,8 +1427,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.RouterEvaluator.ConditionDepth" units="count"
     expires_after="2025-12-14">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Tha max depth of the conditions in rules registered with the ServiceWorker
     Static Routing API.
@@ -1440,8 +1440,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.RouterEvaluator.Error"
     enum="ServiceWorkerRouterEvaluatorErrorEnums" expires_after="2026-10-13">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     An error that happens in ServiceWorkerRouterEvaluator setup. For calculating
     an error ratio, no error case is also recorded. This metrics will be
@@ -1451,8 +1451,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.RouterEvaluator.EvaluationTime"
     units="microseconds" expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Time spent for the router evaluation to handle a request. Recorded when the
     service worker has associated routing info, and the browser or renderer is
@@ -1465,8 +1465,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.RouterEvaluator.MatchedFirstSourceType"
     enum="ServiceWorkerRouterSourceType" expires_after="2026-01-23">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of the router evaluation of the ServiceWorker Static Routing API.
     This indicates which source type is used to get the resource. This will be
@@ -1476,8 +1476,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.RouterEvaluator.OrConditionWidth" units="count"
     expires_after="2025-12-14">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Tha max width of the &quot;or&quot; conditions in rules registered with the
     ServiceWorker Static Routing API.
@@ -1489,8 +1489,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.RouterEvaluator.RuleCount" units="count"
     expires_after="2025-12-28">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The sum of registered router rules with the ServiceWorker Static Routing
     API. Recorded when the service worker, which has associated routing info, is
@@ -1500,8 +1500,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.RouterEvaluator.SubresourceTotalEvaluationTime"
     units="microseconds" expires_after="2026-05-03">
-  <owner>suzukikeita@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>suzukikeita@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Total time spent for the router evaluation to handle a request for the
     subresources. Recorded when the service worker has associated routing info
@@ -1514,8 +1514,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SharedWorker.ResourceFetch.FromBlob"
     enum="Boolean" expires_after="2026-04-05">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Whether a resource fetch initiated inside a blob script SharedWorker uses
     ServiceWorker.
@@ -1527,8 +1527,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SharedWorker.ResourceFetch.UseServiceWorker"
     enum="Boolean" expires_after="2026-04-05">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Whether a resource fetch initiated inside a SharedWorker uses ServiceWorker.
 
@@ -1539,8 +1539,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SharedWorkerScript.IsBlob" enum="Boolean"
     expires_after="2026-04-05">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Whether a SharedWorker script got via a ServiceWorker is a blob URL or not.
     This metrics is recorded in the main resource loader intereceptor during the
@@ -1550,8 +1550,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SkipCallingFindRegistrationForClientUrl"
     enum="BooleanSkipped" expires_after="2026-08-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Whether the navigation requires checking the existence of service worker
     registration by using FindRegistrationForClientUrl(). This metric is not
@@ -1561,9 +1561,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartNewWorker.Time" units="ms"
     expires_after="2026-08-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to start a Service Worker that has not yet installed, from
     process allocation to ACK of started from the renderer (which occurs after
@@ -1578,8 +1578,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.StartTiming.ClockConsistency{ServiceWorker_StartSituation2}"
     enum="CrossProcessTimeDelta" expires_after="2026-05-24">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Recorded on each successful service worker startup.
     ServiceWorker.StartTiming.* uses timing data from both the renderer process
@@ -1603,8 +1603,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.StartTiming.Duration{ServiceWorker_StartSituation2}"
     units="ms" expires_after="2026-01-04">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to start a service worker that is already installed, from
     start of the start sequence (finding a renderer) to ACK of started from the
@@ -1625,8 +1625,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.StartTiming.ReceivedStartWorkerToScriptEvaluationStart"
     units="ms" expires_after="2025-12-31">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken from (a) the renderer receiving the start worker IPC message,
     to (b) initial JavaScript evaluation starting on the worker thread. Recorded
@@ -1636,8 +1636,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartTiming.ScriptEvaluationEndToEnd" units="ms"
     expires_after="2024-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken from (a) initial JavaScript evaluation finishing on the
     worker thread, to (b) the browser receiving the worker started IPC message
@@ -1649,8 +1649,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.StartTiming.ScriptEvaluationStartToScriptEvaluationEnd"
     units="ms" expires_after="2024-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken from (a) initial JavaScript evaluation starting on the worker
     thread, to (b) initial JavaScript evaluation finishing on the worker thread.
@@ -1661,8 +1661,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.StartTiming.SentStartWorkerToReceivedStartWorker"
     units="ms" expires_after="2024-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken from (a) the browser sending the start worker IPC message, to
     (b) the renderer receiving the start worker IPC message. Recorded when
@@ -1672,8 +1672,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartTiming.StartToReceivedStartWorker"
     units="ms" expires_after="2026-08-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken from (a) the start of service worker startup, to (b) the
     renderer receiving the start worker IPC message. Recorded when
@@ -1685,8 +1685,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartTiming.StartToScriptEvaluationEnd"
     units="ms" expires_after="2025-12-31">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken from (a) the start of service worker startup, to (b) initial
     JavaScript evaluation finishing on the worker thread. Recorded when
@@ -1698,8 +1698,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartTiming.StartToScriptEvaluationStart"
     units="ms" expires_after="2025-12-31">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken from (a) the start of service worker startup, to (b) initial
     JavaScript evaluation starting on the worker thread. Recorded when
@@ -1711,8 +1711,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartTiming.StartToSentStartWorker" units="ms"
     expires_after="2025-12-31">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken from (a) the start of service worker startup, to (b) the
     browser sending the start worker IPC message. Recorded when
@@ -1722,8 +1722,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartWorker.Purpose"
     enum="ServiceWorkerMetrics.EventType" expires_after="2026-01-04">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The purpose for starting up a service worker. Recorded only for installed
     workers.
@@ -1734,9 +1734,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartWorker.Status"
     enum="ServiceWorkerStatusCode" expires_after="2026-08-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of trying to start a Service Worker that is already installed.
     See also ServiceWorker.StartNewWorker.Status for new workers. See also
@@ -1747,8 +1747,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.StartWorker.StatusByPurpose_{ServiceWorkerEventType}"
     enum="ServiceWorkerStatusCode" expires_after="2026-01-04">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of trying to start a service worker for the event type
     {ServiceWorkerEventType} (see ServiceWorker.StartWorker.Status for all start
@@ -1759,8 +1759,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartWorker.Timeout.StartPurpose"
     enum="ServiceWorkerMetrics.EventType" expires_after="2026-08-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records the start purpose for a service worker that timed out while starting
     up. Recorded only for installed workers.
@@ -1771,8 +1771,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StartWorker.TimeoutPhase"
     enum="EmbeddedWorkerStartingPhase" expires_after="2026-01-07">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The phase the ServiceWorker was in when ServiceWorker startup timed out.
 
@@ -1783,9 +1783,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.StartWorker.Time{ServiceWorker_StartSituationDoNotUse}"
     units="ms" expires_after="2026-04-19">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to start a Service Worker that is already installed, from
     process allocation to ACK of started from the renderer (which occurs after
@@ -1803,9 +1803,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.StartWorker.Time{ServiceWorker_StartSituationDoNotUse}_{ServiceWorkerEventType}"
     units="ms" expires_after="2026-04-19">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to start a Service Worker that is already installed, from
     process allocation to ACK of started from the renderer (which occurs after
@@ -1818,8 +1818,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StaticRouter.{Resource}.CacheLookupDuration"
     units="microseconds" expires_after="2026-05-24">
-  <owner>suzukikeita@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>suzukikeita@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Time spent to conduct cache lookup. Recorded when the service worker has
     associated routing info with the `cache` as the rule, and the browser or
@@ -1835,8 +1835,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.StaticRouter.{Resource}.CacheStorageError"
     enum="CacheStorageErrorType" expires_after="2025-04-06">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records the cache storage error when the cache source is set by a rule for
     the ServiceWorker static routing API and the cache storage match call
@@ -1851,9 +1851,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Storage.DeleteAndStartOverResult"
     enum="ServiceWorkerDeleteAndStartOverResult" expires_after="2024-08-04">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records result of storage recovery operations in ServiceWorkerStorage.
   </summary>
@@ -1862,8 +1862,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.Storage.FindForClientUrlInDB.ScopeCountForStorageKey"
     units="count" expires_after="2026-08-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The scope count for a given StorageKey. This is recorded when
     ServiceWorkerStorage::FindForClientUrlInDB() function is called.
@@ -1872,8 +1872,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Storage.FindForClientUrlInDB.Time" units="ms"
     expires_after="2026-08-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Execution time of ServiceWorkerStorage::FindForClientUrlInDB which is used
@@ -1883,8 +1883,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Storage.PurgeResourceResult"
     enum="NetErrorCodes" expires_after="2026-08-01">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records successes and failures of purging a stale resource in
     ServiceWorkerStorage.
@@ -1893,8 +1893,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Storage.ReadInitialDataFromDB.Time" units="ms"
     expires_after="2026-04-05">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Execution time of ServiceWorkerStorage::ReadInitialDataFromDB which reads
@@ -1905,8 +1905,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorker.Storage.RegisteredStorageKeyCacheInitialization.Time2"
     units="ms" expires_after="2026-04-12">
-  <owner>chikamune@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>chikamune@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The cache creation time of service worker registration key on UI thread.
@@ -1918,8 +1918,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Subresource.Fallbacked.Type2"
     enum="ResourceType" expires_after="2025-08-31">
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Type of subresources that is controlled with a service worker, but did not
     handled by a service worker (i.e. did not get replied via respondWith). This
@@ -1931,8 +1931,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.Subresource.Handled.Type2" enum="ResourceType"
     expires_after="2025-08-31">
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Type of subresources that is controlled with a service worker, and handled
     by a service worker (i.e. get replied via respondWith). This metric is taken
@@ -1944,8 +1944,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SyntheticResponse.BlockedInlineResourceType"
     enum="ContentSecurityPolicyInlineType" expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The type of inline resource, that is blocked by Content Security Policy when
     the synthetic response is enabled before receiving a Content Security Policy
@@ -1958,8 +1958,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SyntheticResponse.BlockedResourceCount"
     units="count" expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The total count of blocked resources by the synthetic response.
 
@@ -1972,8 +1972,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SyntheticResponse.BlockedSrcType"
     enum="SyntheticResponseBlockedSrcType" expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The type of source of scripts that is blocked by the synthetic response.
 
@@ -1984,8 +1984,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SyntheticResponse.Eligibility"
     enum="SyntheticResponseEligibility" expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records the eligibility of the synthetic response.
 
@@ -1996,8 +1996,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SyntheticResponse.IsHeaderConsistent"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the committed response headers are consistent with the
     headers from the network.
@@ -2009,8 +2009,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SyntheticResponse.IsHeaderStored" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the response headers are successfully stored to the memory.
 
@@ -2022,8 +2022,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.SyntheticResponse.ReloadReason"
     enum="SyntheticResponseReloadReason" expires_after="2026-05-03">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason why the browser reloads the page when a synthetic
     response is about to be served.
@@ -2036,8 +2036,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.UpdateResourceSha256ChecksumsResult"
     enum="ServiceWorkerStatusCode" expires_after="2026-02-26">
-  <owner>sisidovski@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>sisidovski@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The result of the checksum update operation. Each ServiceWorker resource
     should have a sha256 cehcksum hash string in the database, and that will be
@@ -2048,8 +2048,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.WorkaroundForCrBug1342408Applied" units="cases"
     expires_after="2025-10-26">
-  <owner>yyanagisawa@google.com</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@9oo91e.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     True if the workaround for crbug.com/1342408 has been applied. Otherwise,
     false. The workaround is applied when the response stream call back is
@@ -2062,8 +2062,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorker.{operation}Time" units="ms"
     expires_after="2023-10-01">
-  <owner>cduvall@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to query the content settings in the browser process for the
     {operation} operation. This is recorded each time a sync call is made.
@@ -2078,8 +2078,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorkerCache.Cache.Browser.Match.Initialized" units="ms"
     expires_after="2025-03-23">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time to perform a 'match' operation on a given Cache when that cache is
     known to be fully initialized. This includes measurements for hits, misses,
@@ -2089,8 +2089,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorkerCache.Cache.Browser.Match.RelatedFetchEvent"
     units="ms" expires_after="2024-12-08">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time to perform a 'match' operation on a given Cache when the operation
     was initiated from a service worker currently processing a FetchEvent with a
@@ -2102,8 +2102,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.Cache.{ServiceWorkerCacheProcessType}.Match.{MatchType}"
     units="ms" expires_after="2024-12-29">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for the ServiceWorker Cache API. {MatchType} This histogram was
     temporarily disabled from M96 through early 12/2021.
@@ -2128,8 +2128,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.Cache.{ServiceWorkerCacheProcessType}.{ProcessOps}"
     units="ms" expires_after="2026-05-17">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for the ServiceWorker Cache API. {ProcessOps} This histogram was
     temporarily disabled from M96 through early 12/2021.
@@ -2172,8 +2172,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.CacheStorage.Renderer.{ProcessOps}.AblationDelay"
     units="ms" expires_after="2026-02-09">
-  <owner>elkurin@chromium.org</owner>
-  <owner>chrome-storage-team-tokyo@google.com</owner>
+  <owner>elkurin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-storage-team-tokyo@9oo91e.qjz9zk</owner>
   <summary>
     Records the actual delayed time on completing CacheStorage APIs. The value
     is Time (in ms) added to run CacheStorage used for ablation study purposes.
@@ -2205,8 +2205,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.CacheStorage.{ServiceWorkerCacheProcessType}.{ProcessOps}"
     units="ms" expires_after="2026-05-03">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for the ServiceWorker Cache API. {ProcessOps} This histogram was
     temporarily disabled from M96 through early 12/2021.
@@ -2244,8 +2244,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorkerCache.ErrorStorageType"
     enum="CacheStorageErrorStorageType" expires_after="2026-04-26">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records where the generic kErrorStorage value is triggered within the
     cache_storage code. This histogram was temporarily disabled from late
@@ -2255,8 +2255,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ServiceWorkerCache.ListOriginsIndexValidity"
     enum="CacheStorageIndexResult" expires_after="2025-05-26">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The result from parsing and validating the index protobuf while calculating
     the list of cache_storage origins.
@@ -2266,8 +2266,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.{ServiceWorkerCacheClientType}.Scheduler.OperationDuration2"
     units="ms" expires_after="2025-10-12">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when an operation is started until it completes. This
     histogram differs from the old OperationDuration in that it uses a different
@@ -2280,8 +2280,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.{ServiceWorkerCacheClientType}.Scheduler.QueueDuration2"
     units="ms" expires_after="2025-10-12">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when an operation is started until it completes. This
     histogram differs from the old OperationDuration in that it uses a different
@@ -2294,8 +2294,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.{ServiceWorkerCacheClientType}.Scheduler.QueueLength"
     units="operations" expires_after="2025-08-10">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The number of operations in the scheduling queue just before enqueuing a new
     operation.
@@ -2307,8 +2307,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.{ServiceWorkerCacheSchedulerOpClientType}.Scheduler.OperationDuration2.{ServiceWorkerSchedulerOp}"
     units="ms" expires_after="2025-09-28">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when an operation is started until it completes for the
     {ServiceWorkerCacheSchedulerOpClientType} instance.
@@ -2321,8 +2321,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.{ServiceWorkerCacheSchedulerOpClientType}.Scheduler.QueueDuration2.{ServiceWorkerSchedulerOp}"
     units="ms" expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when an operation is started until it completes for the
     {ServiceWorkerCacheSchedulerOpClientType} instance.
@@ -2335,8 +2335,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="ServiceWorkerCache.{ServiceWorkerCacheSchedulerOpClientType}.Scheduler.QueueLength.{ServiceWorkerSchedulerOp}"
     units="operations" expires_after="2025-08-10">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The number of operations in the scheduling queue just before enqueuing a new
     operation for the {ServiceWorkerCacheSchedulerOpClientType} instance.
@@ -2348,8 +2348,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.BrowserProcess.DevToolsCreateTime" units="ms"
     expires_after="2026-02-22">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms for setting up the devtools agent for the dedicated worker to
     trace the dedicated worker script fetch.
@@ -2358,8 +2358,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.BrowserProcess.StartScriptLoadTime" units="ms"
     expires_after="2026-02-22">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when a dedicated worker host is created inside the
     browser process until when the script is started to load in the browser
@@ -2369,8 +2369,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.BrowserProcess.WorkerHostCreateTime" units="ms"
     expires_after="2026-02-22">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms for creating a DedicatedWorkerHost in the browser process.
     The time include all procedures that is needed for creating the
@@ -2380,8 +2380,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.DevTools.AgentHost.Size" units="count"
     expires_after="2026-02-22">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     If PlzDedicatedWorker is enabled, DedicatedWorkerDebToolsAgent will be
     created and kept in the WorkerDevtoolsManager. This metric shows the number
@@ -2395,8 +2395,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.TopLevelScript.FetchClassicScriptTime" units="ms"
     expires_after="2026-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when a dedicated worker starts to fetch a classic script
     until the script starts to be evaluated. The value can only be taken for
@@ -2406,8 +2406,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.TopLevelScript.Initialization2GlobalScopeCreation"
     units="ms" expires_after="2026-10-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when a worker thread initialization starts until the
     dedicated worker global scope is going to be made. This does not include the
@@ -2419,8 +2419,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.TopLevelScript.LoadStartedTime" units="ms"
     expires_after="2026-10-12">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when a dedicated worker starts until the script load
     started. This includes PlzDedicatedWorker to offload starting to fetch a
@@ -2431,8 +2431,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.TopLevelScript.StartToWorkerScriptFetchFinishedTime"
     units="ms" expires_after="2026-02-01">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when a dedicated worker starts until the worker script
     fetch finished. This includes PlzDedicatedWorker to offload starting to
@@ -2443,8 +2443,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Worker.TopLevelScript.WorkerHostCreatedTime" units="ms"
     expires_after="2026-02-22">
-  <owner>yyanagisawa@chromium.org</owner>
-  <owner>chrome-worker@google.com</owner>
+  <owner>yyanagisawa@ch40m1um.qjz9zk</owner>
+  <owner>chrome-worker@9oo91e.qjz9zk</owner>
   <summary>
     The time in ms from when a dedicated worker starts until the worker host
     creation callback is called from the browser process. This roughly means IPC

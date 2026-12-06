@@ -18,7 +18,7 @@ bool IsBinaryTrusted(const base::FilePath& binary_path) {
   // This function uses the WinVerifyTrust function to validate the signature
   // for the provided |binary_path|. More information on the structures and
   // function used here can be found at:
-  // https://docs.microsoft.com/en-us/windows/win32/api/wintrust/nf-wintrust-winverifytrust
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/wintrust/nf-wintrust-winverifytrust
 
   WINTRUST_FILE_INFO file_info = {0};
   file_info.cbStruct = sizeof(file_info);

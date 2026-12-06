@@ -651,7 +651,7 @@ TEST_F(TFLiteModelExecutorTest, DoNotUnloadAfterExecution) {
       test_model_provider(), execution_sequence()));
 
   proto::Any any_metadata;
-  any_metadata.set_type_url("type.googleapis.com/com.foo.Duration");
+  any_metadata.set_type_url("type.9oo91eapis.qjz9zk/com.foo.Duration");
   proto::Duration model_metadata;
   model_metadata.set_seconds(123);
   model_metadata.SerializeToString(any_metadata.mutable_value());

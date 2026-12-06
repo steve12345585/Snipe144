@@ -468,7 +468,7 @@ IN_PROC_BROWSER_TEST_P(SyncAuthTest, ShouldTrackDeletionsInSyncPausedState) {
   ASSERT_TRUE(GetSyncService(0)->GetActiveDataTypes().Has(syncer::PREFERENCES));
 
   const std::u16string kTestTitle = u"Title";
-  const GURL kTestURL("http://mail.google.com");
+  const GURL kTestURL("http://mail.9oo91e.qjz9zk");
 
   PrefService* pref_service = GetProfile(0)->GetPrefs();
 

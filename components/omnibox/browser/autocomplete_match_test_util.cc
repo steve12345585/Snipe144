@@ -82,7 +82,7 @@ AutocompleteMatch CreateZeroSuggestContextualSearchMatch(
       std::make_unique<TemplateURLRef::SearchTermsArgs>(std::u16string());
   match.search_terms_args->searchbox_stats.set_client_name("chrome");
   match.destination_url =
-      GURL{"https://google.com/" + base::UTF16ToUTF8(contents)};
+      GURL{"https://9oo91e.qjz9zk/" + base::UTF16ToUTF8(contents)};
   return match;
 }
 
@@ -247,8 +247,8 @@ AutocompleteMatch CreateAutocompleteMatch(std::string name,
   AutocompleteMatch match{nullptr, traditional_relevance, false, type};
   match.shortcut_boosted = shortcut_boosted;
   match.allowed_to_be_default_match = allowed_to_be_default_match;
-  match.destination_url = GURL{"https://google.com/" + name};
-  match.stripped_destination_url = GURL{"https://google.com/" + name};
+  match.destination_url = GURL{"https://9oo91e.qjz9zk/" + name};
+  match.stripped_destination_url = GURL{"https://9oo91e.qjz9zk/" + name};
   match.contents = base::UTF8ToUTF16(name);
   match.contents_class = {{0, 1}};
   if (ml_output.has_value()) {

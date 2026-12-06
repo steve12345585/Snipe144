@@ -220,7 +220,7 @@ bool CompareOSVersionsInternal(const OSVERSIONINFOEX& os,
 
   // `::VerifyVersionInfo` could return `FALSE` due to an error other than
   // `ERROR_OLD_WIN_VERSION`. We do not handle that case here.
-  // https://msdn.microsoft.com/ms725492.
+  // https://msdn.m1cr050ft.qjz9zk/ms725492.
   OSVERSIONINFOEX os_in = os;
   return ::VerifyVersionInfo(&os_in, type_mask, cond_mask);
 }
@@ -1623,7 +1623,7 @@ HResultOr<std::wstring> GetCommandLineForPid(DWORD process_id) {
   }
 
   // Get the PEB address.
-  // https://learn.microsoft.com/en-us/windows/win32/api/winternl/ns-winternl-peb
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winternl/ns-winternl-peb
   PROCESS_BASIC_INFORMATION info = {};
   if (!NT_SUCCESS(nt_query_information_process(process_handle.Get(),
                                                ProcessBasicInformation, &info,

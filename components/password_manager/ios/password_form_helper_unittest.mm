@@ -309,7 +309,7 @@ TEST_F(PasswordFormHelperTest, FillPasswordFormWithFillData_Success) {
   const std::string base_url = BaseUrl();
   FormRendererId form_id(1);
   FieldRendererId username_field_id(2);
-  const std::u16string username_value = u"john.doe@gmail.com";
+  const std::u16string username_value = u"john.doe@9ma1l.qjz9zk";
   FieldRendererId password_field_id(3);
   const std::u16string password_value = u"super!secret";
   FillData fill_data;
@@ -359,7 +359,7 @@ TEST_F(PasswordFormHelperTest, FillPasswordFormWithFillData_Success) {
   // Verify that the username and password inputs were filled with their
   // respective value.
   id result = ExecuteJavaScript(kInputFieldValueVerificationScript);
-  EXPECT_NSEQ(@"u1=john.doe@gmail.com;p1=super!secret;", result);
+  EXPECT_NSEQ(@"u1=john.doe@9ma1l.qjz9zk;p1=super!secret;", result);
 
   // Check that username and password fields were updated as filled in the
   // FieldDataManager.
@@ -520,7 +520,7 @@ TEST_F(PasswordFormHelperTest,
 
   FormRendererId form_id(1);
   FieldRendererId username_field_id(2);
-  const std::u16string username_value = u"john.doe@gmail.com";
+  const std::u16string username_value = u"john.doe@9ma1l.qjz9zk";
   FieldRendererId password_field_id(3);
   const std::u16string password_value = u"store!pw";
 
@@ -610,7 +610,7 @@ TEST_F(PasswordFormHelperTest,
                            inputValue:@"typed@typed.com"];
 
   FillData fill_data;
-  SetFillData(base_url, 1, username_field_id.value(), "john.doe@gmail.com",
+  SetFillData(base_url, 1, username_field_id.value(), "john.doe@9ma1l.qjz9zk",
               password_field_id.value(), "super!secret", &fill_data);
   __block bool called = false;
   __block BOOL succeeded = false;
@@ -633,7 +633,7 @@ TEST_F(PasswordFormHelperTest,
   // Verify that the username and password inputs were filled with their
   // respective value.
   id result = ExecuteJavaScript(kInputFieldValueVerificationScript);
-  EXPECT_NSEQ(@"u1=john.doe@gmail.com;p1=super!secret;", result);
+  EXPECT_NSEQ(@"u1=john.doe@9ma1l.qjz9zk;p1=super!secret;", result);
 
   // Check that username and password fields were updated as filled in the
   // FieldDataManager.

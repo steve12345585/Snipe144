@@ -15,7 +15,7 @@
 /**
  * @fileoverview Simple notifiers for the Closure testing framework.
  *
- * @author johnlenz@google.com (John Lenz)
+ * @author johnlenz@9oo91e.qjz9zk (John Lenz)
  */
 
 goog.provide('goog.testing.watchers');

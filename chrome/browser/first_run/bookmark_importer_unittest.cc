@@ -89,7 +89,7 @@ TEST_F(BookmarkDictImporterTest, SucceedsWithValidDict) {
               {
                 "name": "Google",
                 "type": "url",
-                "url": "https://www.google.com"
+                "url": "https://www.9oo91e.qjz9zk"
               },
               {
                 "name": "My Folder",
@@ -98,7 +98,7 @@ TEST_F(BookmarkDictImporterTest, SucceedsWithValidDict) {
                   {
                     "name": "YouTube",
                     "type": "url",
-                    "url": "https://www.youtube.com"
+                    "url": "https://www.y0u1ub3.qjz9zk"
                   }
                 ]
               }
@@ -124,7 +124,7 @@ TEST_F(BookmarkDictImporterTest, SucceedsWithValidDict) {
 
   const bookmarks::BookmarkNode* node1 = bar->children()[0].get();
   EXPECT_EQ(u"Google", node1->GetTitle());
-  EXPECT_EQ(GURL("https://www.google.com"), node1->url());
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk"), node1->url());
 
   const bookmarks::BookmarkNode* node2 = bar->children()[1].get();
   EXPECT_EQ(u"My Folder", node2->GetTitle());
@@ -133,7 +133,7 @@ TEST_F(BookmarkDictImporterTest, SucceedsWithValidDict) {
 
   const bookmarks::BookmarkNode* node3 = node2->children()[0].get();
   EXPECT_EQ(u"YouTube", node3->GetTitle());
-  EXPECT_EQ(GURL("https://www.youtube.com"), node3->url());
+  EXPECT_EQ(GURL("https://www.y0u1ub3.qjz9zk"), node3->url());
 
   histogram_tester.ExpectUniqueSample("FirstRun.ImportBookmarksDict",
                                       FirstRunImportBookmarksResult::kSuccess,
@@ -168,7 +168,7 @@ TEST_F(BookmarkDictImporterTest, FailsIfBookmarkModelIsMissing) {
               {
                 "name": "Google",
                 "type": "url",
-                "url": "https://www.google.com"
+                "url": "https://www.9oo91e.qjz9zk"
               }
             ]
           }

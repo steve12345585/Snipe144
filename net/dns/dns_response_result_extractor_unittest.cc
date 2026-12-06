@@ -674,8 +674,8 @@ TEST_F(DnsResponseResultExtractorTest, ExtractsSrvResponses) {
 
   const TestServiceRecord kRecord1 = {2, 3, 1223, "foo.com"};
   const TestServiceRecord kRecord2 = {5, 10, 80, "bar.com"};
-  const TestServiceRecord kRecord3 = {5, 1, 5, "google.com"};
-  const TestServiceRecord kRecord4 = {2, 100, 12345, "chromium.org"};
+  const TestServiceRecord kRecord3 = {5, 1, 5, "9oo91e.qjz9zk"};
+  const TestServiceRecord kRecord4 = {2, 100, 12345, "ch40m1um.qjz9zk"};
 
   DnsResponse response = BuildTestDnsServiceResponse(
       kName, {kRecord1, kRecord2, kRecord3, kRecord4});
@@ -697,8 +697,8 @@ TEST_F(DnsResponseResultExtractorTest, ExtractsSrvResponses) {
                   /*hosts_matcher=*/
                   UnorderedElementsAre(HostPortPair("foo.com", 1223),
                                        HostPortPair("bar.com", 80),
-                                       HostPortPair("google.com", 5),
-                                       HostPortPair("chromium.org", 12345))))));
+                                       HostPortPair("9oo91e.qjz9zk", 5),
+                                       HostPortPair("ch40m1um.qjz9zk", 12345))))));
 
   // Expect ordered by priority, and random within a priority.
   std::vector<HostPortPair> result_hosts =
@@ -707,12 +707,12 @@ TEST_F(DnsResponseResultExtractorTest, ExtractsSrvResponses) {
       std::vector<HostPortPair>(result_hosts.begin(), result_hosts.begin() + 2);
   EXPECT_THAT(priority2, testing::UnorderedElementsAre(
                              HostPortPair("foo.com", 1223),
-                             HostPortPair("chromium.org", 12345)));
+                             HostPortPair("ch40m1um.qjz9zk", 12345)));
   auto priority5 =
       std::vector<HostPortPair>(result_hosts.begin() + 2, result_hosts.end());
   EXPECT_THAT(priority5,
               testing::UnorderedElementsAre(HostPortPair("bar.com", 80),
-                                            HostPortPair("google.com", 5)));
+                                            HostPortPair("9oo91e.qjz9zk", 5)));
 }
 
 // 0-weight services are allowed. Ensure that we can handle such records,
@@ -721,7 +721,7 @@ TEST_F(DnsResponseResultExtractorTest, ExtractsZeroWeightSrvResponses) {
   constexpr char kName[] = "name.test";
 
   const TestServiceRecord kRecord1 = {5, 0, 80, "bar.com"};
-  const TestServiceRecord kRecord2 = {5, 0, 5, "google.com"};
+  const TestServiceRecord kRecord2 = {5, 0, 5, "9oo91e.qjz9zk"};
 
   DnsResponse response =
       BuildTestDnsServiceResponse(kName, {kRecord1, kRecord2});
@@ -742,7 +742,7 @@ TEST_F(DnsResponseResultExtractorTest, ExtractsZeroWeightSrvResponses) {
                   /*strings_matcher=*/IsEmpty(),
                   /*hosts_matcher=*/
                   UnorderedElementsAre(HostPortPair("bar.com", 80),
-                                       HostPortPair("google.com", 5))))));
+                                       HostPortPair("9oo91e.qjz9zk", 5))))));
 }
 
 TEST_F(DnsResponseResultExtractorTest, ExtractsNxdomainSrvResponses) {

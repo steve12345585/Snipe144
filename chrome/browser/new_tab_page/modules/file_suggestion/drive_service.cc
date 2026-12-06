@@ -63,7 +63,7 @@ constexpr char kRequestBody[] = R"({
 })";
 // Maximum accepted size of an ItemSuggest response. 1MB.
 constexpr int kMaxResponseSize = 1024 * 1024;
-const char server_url[] = "https://appsitemsuggest-pa.googleapis.com/v1/items";
+const char server_url[] = "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items";
 constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
     net::DefineNetworkTrafficAnnotation("drive_service", R"(
       semantics {
@@ -105,7 +105,7 @@ constexpr char kFakeDataWithThreeFiles[] = R"({
   "item": [
     {
       "itemId": "foo",
-      "url": "https://docs.google.com",
+      "url": "https://docs.9oo91e.qjz9zk",
       "driveItem": {
         "title": "Drive Module Design Doc",
         "mimeType": "application/vnd.google-apps.document"
@@ -118,7 +118,7 @@ constexpr char kFakeDataWithThreeFiles[] = R"({
     },
     {
       "itemId": "bar",
-      "url": "https://sheets.google.com",
+      "url": "https://sheets.9oo91e.qjz9zk",
       "driveItem": {
         "title": "Monthly Presentation Schedule",
         "mimeType": "application/vnd.google-apps.spreadsheet"
@@ -131,7 +131,7 @@ constexpr char kFakeDataWithThreeFiles[] = R"({
     },
     {
       "itemId": "baz",
-      "url": "https://slides.google.com",
+      "url": "https://slides.9oo91e.qjz9zk",
       "driveItem": {
         "title": "File With A Really Really Really Really Really Long Name",
         "mimeType": "application/vnd.google-apps.presentation"
@@ -149,7 +149,7 @@ constexpr char kFakeDataWithSixFiles[] = R"({
   "item": [
     {
       "itemId": "foo",
-      "url": "https://docs.google.com",
+      "url": "https://docs.9oo91e.qjz9zk",
       "driveItem": {
         "title": "Drive Module Design Doc",
         "mimeType": "application/vnd.google-apps.document"
@@ -162,7 +162,7 @@ constexpr char kFakeDataWithSixFiles[] = R"({
     },
     {
       "itemId": "bar",
-      "url": "https://sheets.google.com",
+      "url": "https://sheets.9oo91e.qjz9zk",
       "driveItem": {
         "title": "Monthly Presentation Schedule",
         "mimeType": "application/vnd.google-apps.spreadsheet"
@@ -175,7 +175,7 @@ constexpr char kFakeDataWithSixFiles[] = R"({
     },
     {
       "itemId": "baz",
-      "url": "https://slides.google.com",
+      "url": "https://slides.9oo91e.qjz9zk",
       "driveItem": {
         "title": "File With A Really Really Really Really Really Long Name",
         "mimeType": "application/vnd.google-apps.presentation"
@@ -188,7 +188,7 @@ constexpr char kFakeDataWithSixFiles[] = R"({
     },
     {
       "itemId": "qux",
-      "url": "https://slides.google.com",
+      "url": "https://slides.9oo91e.qjz9zk",
       "driveItem": {
         "title": "Cutest Kittens on the Web",
         "mimeType": "application/vnd.google-apps.presentation"
@@ -201,7 +201,7 @@ constexpr char kFakeDataWithSixFiles[] = R"({
     },
     {
       "itemId": "foobar",
-      "url": "https://docs.google.com",
+      "url": "https://docs.9oo91e.qjz9zk",
       "driveItem": {
         "title": "Budgeting Notes",
         "mimeType": "application/vnd.google-apps.document"
@@ -214,7 +214,7 @@ constexpr char kFakeDataWithSixFiles[] = R"({
     },
     {
       "itemId": "bazqux",
-      "url": "https://sheets.google.com",
+      "url": "https://sheets.9oo91e.qjz9zk",
       "driveItem": {
         "title": "1",
         "mimeType": "application/vnd.google-apps.spreadsheet"
@@ -229,7 +229,7 @@ constexpr char kFakeDataWithSixFiles[] = R"({
 })";
 
 const char kBaseFileIconUrl[] =
-    "https://drive-thirdparty.googleusercontent.com/32/type/";
+    "https://drive-thirdparty.9oo91eusercontent.qjz9zk/32/type/";
 }  // namespace
 
 // static

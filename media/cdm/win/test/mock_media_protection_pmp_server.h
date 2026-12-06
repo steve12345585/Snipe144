@@ -13,7 +13,7 @@ namespace media {
 
 // Mock PMP server can be used under the situation where creating a real
 // in-process PMP is not allowed or desired. PMP (Protected Media Path):
-// https://learn.microsoft.com/en-us/windows/win32/medfound/protected-media-path
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/protected-media-path
 class MockMediaProtectionPMPServer final
     : public Microsoft::WRL::RuntimeClass<
           Microsoft::WRL::RuntimeClassFlags<Microsoft::WRL::ClassicCom>,

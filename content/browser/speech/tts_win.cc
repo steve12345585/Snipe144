@@ -47,9 +47,9 @@ const wchar_t kAttributesKey[] = L"Attributes";
 const wchar_t kLanguageValue[] = L"Language";
 
 // Original blog detailing how to use this registry.
-// https://social.msdn.microsoft.com/Forums/en-US/8bbe761c-69c7-401c-8261-1442935c57c8/why-isnt-my-program-detecting-all-tts-voices
+// https://social.msdn.m1cr050ft.qjz9zk/Forums/en-US/8bbe761c-69c7-401c-8261-1442935c57c8/why-isnt-my-program-detecting-all-tts-voices
 // Microsoft docs on how to view system registry keys.
-// https://docs.microsoft.com/en-us/troubleshoot/windows-client/deployment/view-system-registry-with-64-bit-windows
+// https://docs.m1cr050ft.qjz9zk/en-us/troubleshoot/windows-client/deployment/view-system-registry-with-64-bit-windows
 const wchar_t* kSPCategoryOneCoreVoices =
     L"HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices";
 
@@ -285,7 +285,7 @@ void TtsPlatformImplBackgroundWorker::ProcessSpeech(
   std::wstring suffix;
   if (params.pitch >= 0.0) {
     // The TTS api allows a range of -10 to 10 for speech pitch:
-    // https://docs.microsoft.com/en-us/previous-versions/windows/desktop/ms720500(v%3Dvs.85)
+    // https://docs.m1cr050ft.qjz9zk/en-us/previous-versions/windows/desktop/ms720500(v%3Dvs.85)
     // Note that the API requires an integer value, so be sure to cast the pitch
     // value to an int before calling NumberToWString. TODO(dtseng): cleanup if
     // we ever use any other properties that require xml.

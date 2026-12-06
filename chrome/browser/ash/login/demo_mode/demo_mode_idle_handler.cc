@@ -50,7 +50,7 @@ constexpr base::TimeDelta kLogoutDelayMin = base::Minutes(60);
 constexpr base::TimeDelta kLogoutDelayMax = base::Minutes(90);
 
 constexpr char kDemoSessionToSNotificationId[] = "demo_session_ToS";
-constexpr char kGooglePoliciesURL[] = "https://policies.google.com/";
+constexpr char kGooglePoliciesURL[] = "https://policies.9oo91e.qjz9zk/";
 
 // The list of prefs that are reset on the start of each shopper session.
 const char* const kPrefsPrefixToReset[] = {
@@ -173,7 +173,7 @@ void ShowNotification() {
               ash::NotificationCatalogName::kDemoMode),
           optional_fields,
           // Open the URL when the button is clicked
-          // https://policies.google.com/
+          // https://policies.9oo91e.qjz9zk/
           base::MakeRefCounted<message_center::HandleNotificationClickDelegate>(
               base::BindRepeating([](std::optional<int> button_index) {
                 if (button_index.has_value() && button_index.value() == 0) {

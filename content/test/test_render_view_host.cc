@@ -181,7 +181,7 @@ gfx::Rect TestRenderWidgetHostView::GetViewBounds() {
 
 #if BUILDFLAG(IS_MAC)
 void TestRenderWidgetHostView::SetActive(bool active) {
-  // <viettrungluu@gmail.com>: Do I need to do anything here?
+  // <viettrungluu@9ma1l.qjz9zk>: Do I need to do anything here?
 }
 
 void TestRenderWidgetHostView::SpeakSelection() {
@@ -538,7 +538,7 @@ void TestRenderViewHost::TestStartDragging(const DropData& drop_data,
 
 void TestRenderViewHost::TestOnUpdateStateWithFile(
     const base::FilePath& file_path) {
-  auto state = blink::PageState::CreateForTesting(GURL("http://www.google.com"),
+  auto state = blink::PageState::CreateForTesting(GURL("http://www.9oo91e.qjz9zk"),
                                                   false, "data", &file_path);
   GetMainRenderFrameHost()->UpdateState(state);
 }

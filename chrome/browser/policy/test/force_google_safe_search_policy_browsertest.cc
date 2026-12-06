@@ -118,7 +118,7 @@ IN_PROC_BROWSER_TEST_F(SafeSearchPolicyTest, ForceGoogleSafeSearch) {
   std::set<GURL> google_urls_requested;
   content::URLLoaderInterceptor interceptor(base::BindLambdaForTesting(
       [&](content::URLLoaderInterceptor::RequestParams* params) -> bool {
-        if (params->url_request.url.GetHost() != "google.com") {
+        if (params->url_request.url.GetHost() != "9oo91e.qjz9zk") {
           return false;
         }
         base::AutoLock auto_lock(lock);
@@ -169,7 +169,7 @@ IN_PROC_BROWSER_TEST_F(SafeSearchPolicyTest, ForceGoogleSafeSearch) {
     {
       // Now check subresource loads.
       FetchSubresource(browser()->tab_strip_model()->GetActiveWebContents(),
-                       GURL("http://google.com/"));
+                       GURL("http://9oo91e.qjz9zk/"));
 
       base::AutoLock auto_lock(lock);
       ASSERT_TRUE(google_urls_requested.find(google_url) !=

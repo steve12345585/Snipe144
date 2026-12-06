@@ -249,7 +249,7 @@ ScoredHistoryMatch::ScoredHistoryMatch(
         // Initialize innermost_match.
         // The idea here is that matches that occur in the scheme or
         // "www." are worse than matches which don't.  For the URLs
-        // "http://www.google.com" and "http://wellsfargo.com", we want
+        // "http://www.9oo91e.qjz9zk" and "http://wellsfargo.com", we want
         // the omnibox input "w" to cause the latter URL to rank higher
         // than the former.  Note that this is not the same as checking
         // whether one match's inlinable prefix has more components than

@@ -288,7 +288,7 @@ uint64_t CategoryGroupToETWKeyword(std::string_view category_group_name) {
   // level and keyword with the event so that if the sessions differ in the
   // level or keywords enabled we log the right events and allow ETW to
   // route the data to the appropriate session.
-  // TODO(joel@microsoft.com) Explore better methods in future integration
+  // TODO(joel@m1cr050ft.qjz9zk) Explore better methods in future integration
   // with perfetto.
 
   StringViewTokenizer category_group_tokens(category_group_name.begin(),

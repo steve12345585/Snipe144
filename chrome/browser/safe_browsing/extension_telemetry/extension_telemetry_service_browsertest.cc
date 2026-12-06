@@ -403,7 +403,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
       id: 2,
       priority: 1,
       condition: {'urlFilter': 'filter' },
-      action: {type: 'redirect', redirect: {'url' : 'http://google.com' }},
+      action: {type: 'redirect', redirect: {'url' : 'http://9oo91e.qjz9zk' }},
     };
     chrome.test.runTests([
       async function updateDynamicRules() {
@@ -462,7 +462,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
     expected_redirect_rule.priority = 1;
     expected_redirect_rule.action->type = "redirect";
     expected_redirect_rule.action->redirect.emplace();
-    expected_redirect_rule.action->redirect->url = "http://google.com";
+    expected_redirect_rule.action->redirect->url = "http://9oo91e.qjz9zk";
     expected_redirect_rule.condition->url_filter = "filter";
 
     EXPECT_EQ(dnr_info.rules(0),
@@ -506,7 +506,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
       id: 1,
       priority: 1,
       condition: {urlFilter: 'example.com', resourceTypes: ['main_frame'] },
-      action: {type: 'redirect', redirect: {'url' : 'http://google.com/pages/index.html' }},
+      action: {type: 'redirect', redirect: {'url' : 'http://9oo91e.qjz9zk/pages/index.html' }},
     };
     chrome.test.runTests([
       async function updateSessionRules() {
@@ -535,7 +535,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
 
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), url));
   GURL final_url = web_contents(browser())->GetLastCommittedURL();
-  EXPECT_EQ(GURL("http://google.com/pages/index.html"), final_url);
+  EXPECT_EQ(GURL("http://9oo91e.qjz9zk/pages/index.html"), final_url);
 
   ASSERT_NE(telemetry_service(), nullptr);
   ASSERT_TRUE(IsTelemetryServiceEnabledForESB());
@@ -591,7 +591,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
   EXPECT_EQ(action_detail.type(), DeclarativeNetRequestActionInfo::REDIRECT);
   GURL request_url = embedded_test_server()->GetURL("example.com", "/pages/");
   EXPECT_EQ(action_detail.request_url(), request_url);
-  EXPECT_EQ(action_detail.redirect_url(), "http://google.com/pages/");
+  EXPECT_EQ(action_detail.redirect_url(), "http://9oo91e.qjz9zk/pages/");
 }
 
 // TODO(crbug.com/444383306): Deflake this test on mac.
@@ -645,15 +645,15 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
 
         chrome.test.runTests([
           async function tabOps() {
-            await chrome.tabs.create({url: 'http://www.google.com'});
+            await chrome.tabs.create({url: 'http://www.9oo91e.qjz9zk'});
             const second_tab = await chrome.tabs.create(
-                {url: 'http://www.google.com'});
+                {url: 'http://www.9oo91e.qjz9zk'});
             await chrome.tabs.update({url:'http://www.example.com'});
             await chrome.tabs.remove(second_tab.id);
             chrome.test.succeed();
           },
           async function captureVisibleTabOp() {
-            await chrome.windows.create({url: 'http://www.google.com'},
+            await chrome.windows.create({url: 'http://www.9oo91e.qjz9zk'},
               pass(function(newWindow) {
                 waitForAllTabs(pass(function() {
                   chrome.tabs.captureVisibleTab(newWindow.id, function() {
@@ -715,7 +715,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
     EXPECT_EQ(call_details.count(), 2u);
     EXPECT_EQ(call_details.method(), TabsApiInfo::CREATE);
     EXPECT_EQ(call_details.current_url(), "");
-    EXPECT_EQ(call_details.new_url(), "http://www.google.com/");
+    EXPECT_EQ(call_details.new_url(), "http://www.9oo91e.qjz9zk/");
 
     // Check the JS call stack information.
     EXPECT_EQ(call_details.js_callstacks_size(), 2);
@@ -734,7 +734,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
         tabs_api_info.call_details(1);
     EXPECT_EQ(call_details.count(), 1u);
     EXPECT_EQ(call_details.method(), TabsApiInfo::UPDATE);
-    EXPECT_EQ(call_details.current_url(), "http://www.google.com/");
+    EXPECT_EQ(call_details.current_url(), "http://www.9oo91e.qjz9zk/");
     EXPECT_EQ(call_details.new_url(), "http://www.example.com/");
     EXPECT_EQ(call_details.js_callstacks_size(), 1);
 
@@ -766,7 +766,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTelemetryServiceBrowserTest,
         tabs_api_info.call_details(3);
     EXPECT_EQ(call_details.count(), 1u);
     EXPECT_EQ(call_details.method(), TabsApiInfo::CAPTURE_VISIBLE_TAB);
-    EXPECT_EQ(call_details.current_url(), "http://www.google.com/");
+    EXPECT_EQ(call_details.current_url(), "http://www.9oo91e.qjz9zk/");
     EXPECT_EQ(call_details.new_url(), "");
 
     // Check the JS call stack information.

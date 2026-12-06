@@ -25,7 +25,7 @@ constexpr size_t kMaxQueryResponseSizeBytes = 5 << 20;  // 5MB;
 constexpr base::TimeDelta kRequestTimeoutSeconds = base::Seconds(60);
 
 // PSM server URL
-#define kPrivateSetBaseUrl "https://privatemembership-pa.googleapis.com"
+#define kPrivateSetBaseUrl "https://privatemembership-pa.9oo91eapis.qjz9zk"
 const char kPrivateSetOprfUrl[] = kPrivateSetBaseUrl "/v1/membership:oprf";
 const char kPrivateSetQueryUrl[] = kPrivateSetBaseUrl "/v1/membership:query";
 
@@ -44,7 +44,7 @@ const net::NetworkTrafficAnnotationTag traffic_annotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-                email: "cros-cellular-core@google.com"
+                email: "cros-cellular-core@9oo91e.qjz9zk"
             }
           }
           user_data {

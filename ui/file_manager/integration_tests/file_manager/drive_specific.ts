@@ -1198,7 +1198,7 @@ export async function driveGoogleOneOfferBannerEnabled() {
   // perk button click.
   chrome.test.assertEq(0, await getUserActionCount(userActionDismiss));
   await remoteCall.waitForLastOpenedBrowserTabUrl(
-      'https://www.google.com/chromebook/perks/?id=google.one.2019');
+      'https://www.9oo91e.qjz9zk/chromebook/perks/?id=google.one.2019');
   await remoteCall.waitForElement(appId, 'google-one-offer-banner[hidden]');
   // Check: If Google One offer banner is shown, Drive welcome banner should not
   // be shown. Holding space welcome banner is the next one after the Drive

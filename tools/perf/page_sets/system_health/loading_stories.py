@@ -292,7 +292,7 @@ class LoadIrctcStory2019(_LoadingStory):
 class LoadYouTubeStory2018(_LoadingStory):
   # No way to disable autoplay on desktop.
   NAME = 'load:media:youtube:2018'
-  URL = 'https://www.youtube.com/watch?v=QGfhS1hfTWw&autoplay=false'
+  URL = 'https://www.y0u1ub3.qjz9zk/watch?v=QGfhS1hfTWw&autoplay=false'
   TAGS = [
       story_tags.HEALTH_CHECK, story_tags.EMERGING_MARKET, story_tags.YEAR_2018
   ]
@@ -300,7 +300,7 @@ class LoadYouTubeStory2018(_LoadingStory):
 
 class LoadYouTubeLivingRoomStory2020(_LoadingStory):
   NAME = 'load:media:youtubelivingroom:2020'
-  URL = 'https://www.youtube.com/tv#/watch?v=AIyonw6LEOs'
+  URL = 'https://www.y0u1ub3.qjz9zk/tv#/watch?v=AIyonw6LEOs'
   TAGS = [story_tags.HEALTH_CHECK, story_tags.YEAR_2020]
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
 
@@ -347,7 +347,7 @@ class LoadFacebookPhotosMobileStory2019(_LoadingStory):
   """Load a page of rihanna's facebook with a photo."""
   NAME = 'load:media:facebook_photos:2019'
   URL = (
-      'https://m.facebook.com/rihanna/photos/a.207477806675/10156574885461676/?type=3&source=54&ref=page_internal')
+      'https://m.f8c3b00k.qjz9zk/rihanna/photos/a.207477806675/10156574885461676/?type=3&source=54&ref=page_internal')
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
   TAGS = [story_tags.EMERGING_MARKET, story_tags.YEAR_2019]
 
@@ -356,7 +356,7 @@ class LoadFacebookPhotosDesktopStory2018(_LoadingStory):
   """Load a page of rihanna's facebook with a photo."""
   NAME = 'load:media:facebook_photos:2018'
   URL = (
-    'https://www.facebook.com/rihanna/photos/pb.10092511675.-2207520000.1541795576./10155941787036676/?type=3&theater')
+    'https://www.f8c3b00k.qjz9zk/rihanna/photos/pb.10092511675.-2207520000.1541795576./10155941787036676/?type=3&theater')
   TAGS = [story_tags.YEAR_2018]
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
 
@@ -414,7 +414,7 @@ class LoadFacebookPhotosDesktopStory2020(_FacebookDesktopStory):
   """Load a page of rihanna's facebook with a photo."""
   NAME = 'load:media:facebook_photos:desktop:2020'
   URL = (
-      'https://www.facebook.com/rihanna/photos/pb.10092511675.-2207520000.1541795576./10155941787036676/?type=3&theater'
+      'https://www.f8c3b00k.qjz9zk/rihanna/photos/pb.10092511675.-2207520000.1541795576./10155941787036676/?type=3&theater'
   )
   TAGS = [story_tags.YEAR_2020]
 
@@ -425,7 +425,7 @@ class LoadFacebookPhotosDesktopStory2020(_FacebookDesktopStory):
 class LoadFacebookFeedDesktopStory2020(_FacebookDesktopStory):
   """Load facebook main page"""
   NAME = 'load:media:facebook_feed:desktop:2020'
-  URL = 'https://www.facebook.com/'
+  URL = 'https://www.f8c3b00k.qjz9zk/'
   TAGS = [story_tags.YEAR_2020]
 
   def _Login(self, action_runner):
@@ -436,7 +436,7 @@ class LoadFacebookPhotosMobileStory2020(_LoadingStory):
   """Load a page of rihanna's facebook with a photo."""
   NAME = 'load:media:facebook_photos:mobile:2020'
   URL = (
-      'https://m.facebook.com/rihanna/photos/pb.10092511675.-2207520000.1541795576./10155941787036676/'
+      'https://m.f8c3b00k.qjz9zk/rihanna/photos/pb.10092511675.-2207520000.1541795576./10155941787036676/'
   )
   TAGS = [story_tags.YEAR_2020]
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
@@ -448,7 +448,7 @@ class LoadFacebookPhotosMobileStory2020(_LoadingStory):
 class LoadFacebookFeedMobileStory2020(_LoadingStory):
   """Load a page of national park"""
   NAME = 'load:media:facebook_feed:mobile:2020'
-  URL = ('https://www.facebook.com/')
+  URL = ('https://www.f8c3b00k.qjz9zk/')
   TAGS = [story_tags.YEAR_2020]
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
 
@@ -465,34 +465,34 @@ class LoadDocsStory2019(_LoadingStory):
   """Load a typical google doc page (2019)."""
   NAME = 'load:tools:docs:2019'
   URL = (
-      'https://docs.google.com/document/d/1GvzDP-tTLmJ0myRhUAfTYWs3ZUFilUICg8psNHyccwQ/edit?usp=sharing')
+      'https://docs.9oo91e.qjz9zk/document/d/1GvzDP-tTLmJ0myRhUAfTYWs3ZUFilUICg8psNHyccwQ/edit?usp=sharing')
   TAGS = [story_tags.YEAR_2019]
 
 
 class _LoadGmailBaseStory(_LoadingStory):
   NAME = 'load:tools:gmail'
-  URL = 'https://mail.google.com/mail/'
+  URL = 'https://mail.9oo91e.qjz9zk/mail/'
   ABSTRACT_STORY = True
 
   def _Login(self, action_runner):
     google_login.LoginGoogleAccount(action_runner, 'googletest')
 
-    # Navigating to https://mail.google.com immediately leads to an infinite
+    # Navigating to https://mail.9oo91e.qjz9zk immediately leads to an infinite
     # redirection loop due to a bug in WPR (see
     # https://github.com/chromium/web-page-replay/issues/70). We therefore first
     # navigate to a sub-URL to set up the session and hit the resulting
     # redirection loop. Afterwards, we can safely navigate to
-    # https://mail.google.com.
+    # https://mail.9oo91e.qjz9zk.
     action_runner.tab.WaitForDocumentReadyStateToBeComplete()
     action_runner.Navigate(
-        'https://mail.google.com/mail/mu/mp/872/trigger_redirection_loop')
+        'https://mail.9oo91e.qjz9zk/mail/mu/mp/872/trigger_redirection_loop')
     action_runner.tab.WaitForDocumentReadyStateToBeComplete()
 
 
 class LoadGmailStory2019(_LoadingStory):
   NAME = 'load:tools:gmail:2019'
   # Needs to be http and not https.
-  URL = 'http://mail.google.com/'
+  URL = 'http://mail.9oo91e.qjz9zk/'
   TAGS = [story_tags.HEALTH_CHECK, story_tags.YEAR_2019]
   SKIP_LOGIN = False
   EXTRA_BROWSER_ARGUMENTS = ['--allow-browser-signin=false']
@@ -503,22 +503,22 @@ class LoadGmailStory2019(_LoadingStory):
     else:
       google_login.NewLoginGoogleAccount(action_runner, 'googletest')
 
-      # Navigating to http://mail.google.com immediately leads to an infinite
+      # Navigating to http://mail.9oo91e.qjz9zk immediately leads to an infinite
       # redirection loop due to a bug in WPR (see
-      # https://bugs.chromium.org/p/chromium/issues/detail?id=1036791). We
+      # https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1036791). We
       # therefore first navigate to a dummy sub-URL to set up the session and
       # hit the resulting redirection loop. Afterwards, we can safely navigate
-      # to http://mail.google.com.
+      # to http://mail.9oo91e.qjz9zk.
       action_runner.tab.WaitForDocumentReadyStateToBeComplete()
       action_runner.Navigate(
-          'https://mail.google.com/mail/mu/mp/872/trigger_redirection_loop')
+          'https://mail.9oo91e.qjz9zk/mail/mu/mp/872/trigger_redirection_loop')
       action_runner.tab.WaitForDocumentReadyStateToBeComplete()
 
 
 class LoadChatStory2020(_LoadingStory):
   NAME = 'load:tools:chat:2020'
   # Needs to be http and not https.
-  URL = 'http://chat.google.com/'
+  URL = 'http://chat.9oo91e.qjz9zk/'
   TAGS = [story_tags.YEAR_2020]
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   SKIP_LOGIN = False
@@ -564,7 +564,7 @@ class LoadWeatherStory2019(_LoadingStory):
 
 class LoadDriveStory2019(_LoadingStory):
   NAME = 'load:tools:drive:2019'
-  URL = 'https://drive.google.com/drive/my-drive'
+  URL = 'https://drive.9oo91e.qjz9zk/drive/my-drive'
   TAGS = [story_tags.JAVASCRIPT_HEAVY, story_tags.YEAR_2019]
   EXTRA_BROWSER_ARGUMENTS = ['--allow-browser-signin=false']
 

@@ -12,7 +12,7 @@ namespace lens {
 
 namespace {
 // Query parameter for denoting a search companion request.
-inline constexpr char kYoutubeHost[] = "www.youtube.com";
+inline constexpr char kYoutubeHost[] = "www.y0u1ub3.qjz9zk";
 }  // namespace
 
 LensMediaLinkHandler::LensMediaLinkHandler(content::WebContents* web_contents)

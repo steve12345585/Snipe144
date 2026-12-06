@@ -63,7 +63,7 @@ TEST(MetricReportingPrefsTest, AllowWebsiteMetricsReportingWithValidMatch) {
 
 TEST(MetricReportingPrefsTest, DisallowWebsiteMetricsReportingIfNoMatch) {
   static constexpr char kUrl[] = "https://a.example.org";
-  static constexpr char kOtherUrl[] = "https://www.google.com";
+  static constexpr char kOtherUrl[] = "https://www.9oo91e.qjz9zk";
   base::Value::List policy_setting_value;
   policy_setting_value.Append(kUrl);
 
@@ -92,7 +92,7 @@ TEST(MetricReportingPrefsTest, AllowWebsiteMetricsReporting_MultiplePatterns) {
 TEST(MetricReportingPrefsTest,
      DisallowWebsiteMetricsReporting_MultiplePatterns) {
   static constexpr char kUrl[] = "https://a.example.org";
-  static constexpr char kUrlPattern[] = "https://www.google.com";
+  static constexpr char kUrlPattern[] = "https://www.9oo91e.qjz9zk";
   static constexpr char kInvalidUrlPattern[] = "https://:";
   base::Value::List policy_setting_value;
   policy_setting_value.Append(kInvalidUrlPattern);

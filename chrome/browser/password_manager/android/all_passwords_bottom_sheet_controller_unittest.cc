@@ -412,7 +412,7 @@ TEST_F(AllPasswordsBottomSheetControllerTest, IsPlusAddress) {
       {});
 
   // Not a plus address according to the `FakePlusAddressService`.
-  EXPECT_FALSE(all_passwords_controller()->IsPlusAddress("exampe@gmail.com"));
+  EXPECT_FALSE(all_passwords_controller()->IsPlusAddress("exampe@9ma1l.qjz9zk"));
   EXPECT_TRUE(all_passwords_controller()->IsPlusAddress(
       plus_addresses::test::kFakePlusAddress));
 }

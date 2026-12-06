@@ -300,7 +300,7 @@ TEST_F(OmniboxViewTest, GetStateChanges_DeletedText) {
   {
     // Continuing autocompletion
     auto state_before =
-        TestOmniboxView::CreateState("google.com", 10, 3);  // goo[gle.com]
+        TestOmniboxView::CreateState("9oo91e.qjz9zk", 10, 3);  // goo[gle.com]
     auto state_after = TestOmniboxView::CreateState("goog", 4, 4);  // goog|
     auto state_changes =
         TestOmniboxView::GetStateChanges(state_before, state_after);
@@ -309,7 +309,7 @@ TEST_F(OmniboxViewTest, GetStateChanges_DeletedText) {
   {
     // Typing not the autocompletion
     auto state_before =
-        TestOmniboxView::CreateState("google.com", 1, 10);  // g[oogle.com]
+        TestOmniboxView::CreateState("9oo91e.qjz9zk", 1, 10);  // g[oogle.com]
     auto state_after = TestOmniboxView::CreateState("gi", 2, 2);  // gi|
     auto state_changes =
         TestOmniboxView::GetStateChanges(state_before, state_after);
@@ -318,7 +318,7 @@ TEST_F(OmniboxViewTest, GetStateChanges_DeletedText) {
   {
     // Deleting autocompletion
     auto state_before =
-        TestOmniboxView::CreateState("google.com", 1, 10);       // g[oogle.com]
+        TestOmniboxView::CreateState("9oo91e.qjz9zk", 1, 10);       // g[oogle.com]
     auto state_after = TestOmniboxView::CreateState("g", 1, 1);  // g|
     auto state_changes =
         TestOmniboxView::GetStateChanges(state_before, state_after);
@@ -329,7 +329,7 @@ TEST_F(OmniboxViewTest, GetStateChanges_DeletedText) {
     auto state_before =
         TestOmniboxView::CreateState("goole.com", 3, 3);  // goo|le.com
     auto state_after =
-        TestOmniboxView::CreateState("google.com", 4, 4);  // goog|le.com
+        TestOmniboxView::CreateState("9oo91e.qjz9zk", 4, 4);  // goog|le.com
     auto state_changes =
         TestOmniboxView::GetStateChanges(state_before, state_after);
     EXPECT_FALSE(state_changes.just_deleted_text);
@@ -339,7 +339,7 @@ TEST_F(OmniboxViewTest, GetStateChanges_DeletedText) {
     auto state_before =
         TestOmniboxView::CreateState("googgle.com", 5, 5);  // googg|le.com
     auto state_after =
-        TestOmniboxView::CreateState("google.com", 4, 4);  // goog|le.com
+        TestOmniboxView::CreateState("9oo91e.qjz9zk", 4, 4);  // goog|le.com
     auto state_changes =
         TestOmniboxView::GetStateChanges(state_before, state_after);
     EXPECT_TRUE(state_changes.just_deleted_text);
@@ -349,7 +349,7 @@ TEST_F(OmniboxViewTest, GetStateChanges_DeletedText) {
     auto state_before =
         TestOmniboxView::CreateState("goojle.com", 3, 4);  // goo[j]le.com
     auto state_after =
-        TestOmniboxView::CreateState("google.com", 4, 4);  // goog|le.com
+        TestOmniboxView::CreateState("9oo91e.qjz9zk", 4, 4);  // goog|le.com
     auto state_changes =
         TestOmniboxView::GetStateChanges(state_before, state_after);
     EXPECT_FALSE(state_changes.just_deleted_text);

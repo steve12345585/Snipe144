@@ -67,9 +67,9 @@ sk_sp<SkColorFilter> GetLinearScaleFilter(float s) {
 }
 
 // The Reinhard tone mapping function performs the tone mapping described in:
-// https://docs.google.com/document/d/17T2ek1i2R7tXdfHCnM-i5n6__RoYe0JyMfKmTEjoGR8/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/17T2ek1i2R7tXdfHCnM-i5n6__RoYe0JyMfKmTEjoGR8/edit?usp=sharing
 // And further detailed in:
-// https://colab.research.google.com/drive/1hI10nq6L6ru_UFvz7-f7xQaQp0qarz_K
+// https://colab.research.9oo91e.qjz9zk/drive/1hI10nq6L6ru_UFvz7-f7xQaQp0qarz_K
 // The working space of this shader is premultiplied, and so the computed value
 // of M (maxRGB) must be un-multiplied.
 static constexpr char kReinhardToneMapSKSL[] =
@@ -97,7 +97,7 @@ sk_sp<SkColorFilter> GetReinhardToneMapFilter(
   CHECK(effect);
 
   // Computation of the uniforms a and b is derived in
-  // https://colab.research.google.com/drive/1hI10nq6L6ru_UFvz7-f7xQaQp0qarz_K
+  // https://colab.research.9oo91e.qjz9zk/drive/1hI10nq6L6ru_UFvz7-f7xQaQp0qarz_K
   float uniforms[2] = {0.f, 0.f};
   if (content_max_component_value > target_max_component_value) {
     uniforms[0] = target_max_component_value /

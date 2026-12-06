@@ -16,9 +16,9 @@ TEST(FeaturesTest, ForcedEmbeddedPageHost_NoOverride) {
 TEST(FeaturesTest, ForcedEmbeddedPageHost_OverrideToGoogleHost) {
   base::test::ScopedFeatureList scoped_features;
   scoped_features.InitAndEnableFeatureWithParameters(
-      kContextualTasks, {{"forced-embedded-page-host", "corp.google.com"}});
+      kContextualTasks, {{"forced-embedded-page-host", "corp.9oo91e.qjz9zk"}});
 
-  ASSERT_EQ("corp.google.com", GetForcedEmbeddedPageHost());
+  ASSERT_EQ("corp.9oo91e.qjz9zk", GetForcedEmbeddedPageHost());
 }
 
 TEST(FeaturesTest, ForcedEmbeddedPageHost_OverrideToNonGoogleHost) {
@@ -32,7 +32,7 @@ TEST(FeaturesTest, ForcedEmbeddedPageHost_OverrideToNonGoogleHost) {
 TEST(FeaturesTest, ForcedEmbeddedPageHost_OverrideToNonGoogleHost_BadSuffix) {
   base::test::ScopedFeatureList scoped_features;
   scoped_features.InitAndEnableFeatureWithParameters(
-      kContextualTasks, {{"forced-embedded-page-host", "corpgoogle.com"}});
+      kContextualTasks, {{"forced-embedded-page-host", "corp9oo91e.qjz9zk"}});
 
   ASSERT_EQ("", GetForcedEmbeddedPageHost());
 }
@@ -41,7 +41,7 @@ TEST(FeaturesTest, ForcedEmbeddedPageHost_OverrideToNonGoogleHost_Subdomain) {
   base::test::ScopedFeatureList scoped_features;
   scoped_features.InitAndEnableFeatureWithParameters(
       kContextualTasks,
-      {{"forced-embedded-page-host", "google.com.example.com"}});
+      {{"forced-embedded-page-host", "9oo91e.qjz9zk.example.com"}});
 
   ASSERT_EQ("", GetForcedEmbeddedPageHost());
 }

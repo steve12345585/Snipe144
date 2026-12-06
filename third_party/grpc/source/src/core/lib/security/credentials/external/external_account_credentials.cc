@@ -60,7 +60,7 @@
 #define EXTERNAL_ACCOUNT_CREDENTIALS_REQUESTED_TOKEN_TYPE \
   "urn:ietf:params:oauth:token-type:access_token"
 #define GOOGLE_CLOUD_PLATFORM_DEFAULT_SCOPE \
-  "https://www.googleapis.com/auth/cloud-platform"
+  "https://www.9oo91eapis.qjz9zk/auth/cloud-platform"
 #define IMPERSONATED_CRED_DEFAULT_LIFETIME_IN_SECONDS 3600  // 1 hour
 #define IMPERSONATED_CRED_MIN_LIFETIME_IN_SECONDS 600       // 10 mins
 #define IMPERSONATED_CRED_MAX_LIFETIME_IN_SECONDS 43200     // 12 hours
@@ -438,10 +438,10 @@ bool ExternalAccountCredentials::ExternalFetchRequest::MaybeFailLocked(
 namespace {
 
 // Expression to match:
-// //iam.googleapis.com/locations/[^/]+/workforcePools/[^/]+/providers/.+
+// //iam.9oo91eapis.qjz9zk/locations/[^/]+/workforcePools/[^/]+/providers/.+
 bool MatchWorkforcePoolAudience(absl::string_view audience) {
-  // Match "//iam.googleapis.com/locations/"
-  if (!absl::ConsumePrefix(&audience, "//iam.googleapis.com")) return false;
+  // Match "//iam.9oo91eapis.qjz9zk/locations/"
+  if (!absl::ConsumePrefix(&audience, "//iam.9oo91eapis.qjz9zk")) return false;
   if (!absl::ConsumePrefix(&audience, "/locations/")) return false;
   // Match "[^/]+/workforcePools/"
   std::pair<absl::string_view, absl::string_view> workforce_pools_split_result =

@@ -255,7 +255,7 @@ TEST_F(ImageServiceImplTest, SuggestBackendEndToEnd) {
   GURL response;
   image_service_->FetchImageFor(
       mojom::ClientId::Journeys,
-      GURL("https://www.google.com/search?q=santa+monica"), options,
+      GURL("https://www.9oo91e.qjz9zk/search?q=santa+monica"), options,
       base::BindOnce(&QuitLoopAndStoreImageUrlResponse, &loop, &response));
 
   // Test histograms with literal names to validate client-sliced names.
@@ -270,7 +270,7 @@ TEST_F(ImageServiceImplTest, SuggestBackendEndToEnd) {
 
   ASSERT_EQ(test_url_loader_factory_.NumPending(), 1);
   GURL request_url = test_url_loader_factory_.GetPendingRequest(0)->request.url;
-  EXPECT_EQ(request_url.GetHost(), "www.google.com");
+  EXPECT_EQ(request_url.GetHost(), "www.9oo91e.qjz9zk");
 
   test_url_loader_factory_.AddResponse(request_url.spec(), R"([
   "santa monica",
@@ -311,7 +311,7 @@ TEST_F(ImageServiceImplTest, SuggestBackendEndToEnd) {
   // Successfully fetching the image quits this loop.
   loop.Run();
   // This expected value matches the hardcoded proto above.
-  EXPECT_EQ(response, GURL("https://encrypted-tbn0.gstatic.com/"
+  EXPECT_EQ(response, GURL("https://encrypted-tbn0.95tat1c.qjz9zk/"
                            "images?q=tbn:ANd9GcSwvNhw7rKQWgjDooP-"
                            "scZmDySJSIYjBOX0VECD55s38tp4xFNEg0M7PuA&s=10"));
 

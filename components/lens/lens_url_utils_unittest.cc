@@ -65,7 +65,7 @@ class LensUrlUtilsTestWithParams
 
 TEST_P(LensUrlUtilsTestWithParams, AppendInvocationSourceParamToUrl) {
   const auto& test_case = GetParam();
-  constexpr char kResultsSearchBaseUrl[] = "https://www.google.com/search";
+  constexpr char kResultsSearchBaseUrl[] = "https://www.9oo91e.qjz9zk/search";
   const GURL base_url(kResultsSearchBaseUrl);
 
   std::string expected_url =

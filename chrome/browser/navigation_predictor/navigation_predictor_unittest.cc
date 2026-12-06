@@ -51,7 +51,7 @@ class NavigationPredictorTest : public ChromeRenderViewHostTestHarness {
     }
     auto metrics = blink::mojom::AnchorElementMetrics::New();
     metrics->anchor_id = next_id_++;
-    metrics->target_url = GURL("https://google.com");
+    metrics->target_url = GURL("https://9oo91e.qjz9zk");
     metrics->ratio_area = 0.1;
     return metrics;
   }
@@ -1366,7 +1366,7 @@ TEST_F(NavigationPredictorUserInteractionsTest,
 
   // Navigate to trigger metrics recording.
   content::NavigationSimulator::NavigateAndCommitFromDocument(
-      GURL("https://google.com/"), main_rfh());
+      GURL("https://9oo91e.qjz9zk/"), main_rfh());
 
   // Verify the recording of model training metrics.
   using UkmEntry =

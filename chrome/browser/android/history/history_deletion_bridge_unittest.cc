@@ -13,14 +13,14 @@
 
 TEST(HistoryDeletionBridge, TestSanitizeDeletionInfo) {
   history::DeletionInfo info = history::DeletionInfo::ForUrls(
-      {history::URLResult(GURL("https://google.com/"), base::Time()),
-       history::URLResult(GURL("https://google.com/foo"), base::Time()),
+      {history::URLResult(GURL("https://9oo91e.qjz9zk/"), base::Time()),
+       history::URLResult(GURL("https://9oo91e.qjz9zk/foo"), base::Time()),
        history::URLResult(GURL("htt\\invalido\\gle.com"), base::Time()),
        history::URLResult(GURL(""), base::Time())},
       {});
 
-  std::vector<GURL> expected = {GURL("https://google.com/"),
-                                GURL("https://google.com/foo")};
+  std::vector<GURL> expected = {GURL("https://9oo91e.qjz9zk/"),
+                                GURL("https://9oo91e.qjz9zk/foo")};
   std::vector<history::URLRow> actual =
       HistoryDeletionBridge::SanitizeDeletionInfo(info).deleted_rows();
   EXPECT_EQ(expected.size(), actual.size());

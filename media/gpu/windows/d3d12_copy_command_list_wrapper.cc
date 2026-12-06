@@ -87,7 +87,7 @@ void D3D12CopyCommandQueueWrapper::CopyBufferToNV12Texture(
 
   // The COPY_SOURCE/COPY_DEST states can be promote/decayed. So the resource
   // barriers are not necessary here. See
-  // https://learn.microsoft.com/en-us/windows/win32/direct3d12/using-resource-barriers-to-synchronize-resource-states-in-direct3d-12#common-state-promotion
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/direct3d12/using-resource-barriers-to-synchronize-resource-states-in-direct3d-12#common-state-promotion
   CopyTextureRegion(
       {.pResource = target_texture,
        .Type = D3D12_TEXTURE_COPY_TYPE_SUBRESOURCE_INDEX,

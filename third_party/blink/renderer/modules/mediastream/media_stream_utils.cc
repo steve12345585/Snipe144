@@ -32,7 +32,7 @@ namespace blink {
 BASE_FEATURE(kGetDisplayMediaScreenScaleFactor,
 #if BUILDFLAG(IS_CHROMEOS)
              // Causes crash/timeouts on some ChromeOS devices.
-             // See https://issuetracker.google.com/issues/284804471
+             // See https://issuetracker.9oo91e.qjz9zk/issues/284804471
              base::FEATURE_DISABLED_BY_DEFAULT
 #else
              base::FEATURE_ENABLED_BY_DEFAULT

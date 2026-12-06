@@ -35,8 +35,8 @@ using ::testing::Optional;
 using ::testing::Return;
 
 constexpr char kAccessToken[] = "access_token";
-constexpr char kTestEmail[] = "user@gmail.com";
-constexpr char16_t kTestEmail16[] = u"user@gmail.com";
+constexpr char kTestEmail[] = "user@9ma1l.qjz9zk";
+constexpr char16_t kTestEmail16[] = u"user@9ma1l.qjz9zk";
 constexpr char kTestPassword[] = "password123";
 constexpr char16_t kTestPassword16[] = u"password123";
 constexpr char kUniqueString[] = "unique";
@@ -224,7 +224,7 @@ TEST_F(BulkLeakCheckTest, CheckCredentialsAccessDoesNetworkRequest) {
       kTestEmail, signin::ConsentLevel::kSignin);
 
   std::vector<LeakCheckCredential> credentials;
-  credentials.push_back(TestCredential(u"USERNAME@gmail.com"));
+  credentials.push_back(TestCredential(u"USERNAME@9ma1l.qjz9zk"));
   bulk_check().CheckCredentials(
       LeakDetectionInitiator::kBulkSyncedPasswordsCheck,
       std::move(credentials));

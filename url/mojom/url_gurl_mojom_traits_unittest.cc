@@ -76,7 +76,7 @@ class MojoGURLStructTraitsTest : public ::testing::Test {
 // Mojo version of chrome IPC test in url/ipc/url_param_traits_unittest.cc.
 TEST_F(MojoGURLStructTraitsTest, Basic) {
   const char* serialize_cases[] = {
-      "http://www.google.com/",
+      "http://www.9oo91e.qjz9zk/",
       "http://user:pass@host.com:888/foo;bar?baz#nop",
   };
 
@@ -172,7 +172,7 @@ TEST_F(MojoGURLStructTraitsTest, WindowsDriveInPathReplacement) {
 // Test of basic Origin serialization.
 TEST_F(MojoGURLStructTraitsTest, OriginSerialization) {
   Origin non_unique = Origin::UnsafelyCreateTupleOriginWithoutNormalization(
-                          "http", "www.google.com", 80)
+                          "http", "www.9oo91e.qjz9zk", 80)
                           .value();
   Origin output = BounceOrigin(non_unique);
   EXPECT_EQ(non_unique, output);
@@ -192,7 +192,7 @@ TEST_F(MojoGURLStructTraitsTest, OriginSerialization) {
   EXPECT_NE(unique1, output2);
 
   Origin normalized =
-      Origin::CreateFromNormalizedTuple("http", "www.google.com", 80);
+      Origin::CreateFromNormalizedTuple("http", "www.9oo91e.qjz9zk", 80);
   EXPECT_EQ(normalized, non_unique);
   output = BounceOrigin(normalized);
   EXPECT_EQ(normalized, output);

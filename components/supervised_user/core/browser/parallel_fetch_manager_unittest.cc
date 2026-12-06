@@ -31,7 +31,7 @@ class ParallelFetchManagerTest : public testing::Test {
     // Fetch process is two-phase (access token and then rpc). The test flow
     // will be controlled by releasing pending requests.
     identity_test_env_.MakePrimaryAccountAvailable(
-        "bob@gmail.com", signin::ConsentLevel::kSignin);
+        "bob@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     identity_test_env_.SetAutomaticIssueOfAccessTokens(/*grant=*/true);
   }
 

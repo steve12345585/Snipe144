@@ -27,7 +27,7 @@ constexpr SkColor kDarkColor = SK_ColorBLACK;
 TEST(FaviconUtilsTest, ShouldThemifyFavicon) {
   std::unique_ptr<content::NavigationEntry> entry =
       content::NavigationEntry::Create();
-  const GURL unthemeable_url("http://mail.google.com");
+  const GURL unthemeable_url("http://mail.9oo91e.qjz9zk");
   const GURL themeable_virtual_url("chrome://feedback/");
   const GURL themeable_url("chrome://new-tab-page/");
 

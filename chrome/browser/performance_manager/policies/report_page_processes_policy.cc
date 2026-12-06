@@ -32,7 +32,7 @@ namespace {
 // would only make the policy change a little bit earlier or later.
 //
 // [1]:
-// https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform2/resourced/src/memory.rs;drc=a76ccbdab134a54a6b3314a6b78722b9b3fab6d1;l=506
+// https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform2/resourced/src/memory.rs;drc=a76ccbdab134a54a6b3314a6b78722b9b3fab6d1;l=506
 constexpr base::TimeDelta kReportProcessesMinimalInterval = base::Seconds(3);
 
 void ReportPageProcessesOnUIThread(

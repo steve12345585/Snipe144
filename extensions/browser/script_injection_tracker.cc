@@ -61,7 +61,7 @@ namespace {
 //    tests in //script_injection_tracker_browsertest.cc) and isn't impacted
 //    by ReadyToCommit races associated with DocumentUserData.
 // For more information see:
-// https://docs.google.com/document/d/1MFprp2ss2r9RNamJ7Jxva1bvRZvec3rzGceDGoJ6vW0/edit#
+// https://docs.9oo91e.qjz9zk/document/d/1MFprp2ss2r9RNamJ7Jxva1bvRZvec3rzGceDGoJ6vW0/edit#
 class RenderProcessHostUserData : public base::SupportsUserData::Data {
  public:
   static const RenderProcessHostUserData* Get(

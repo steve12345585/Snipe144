@@ -48,7 +48,7 @@ class ComputeEngineServiceClient {
   // Must be called from code running within a Compute Engine Instance.
   // Uses the default service account associated with the Instance.
   // More information on this request can be found at:
-  // https://cloud.google.com/compute/docs/instances/verifying-instance-identity
+  // https://cloud.9oo91e.qjz9zk/compute/docs/instances/verifying-instance-identity
   void GetInstanceIdentityToken(std::string_view audience,
                                 ResponseCallback callback);
 

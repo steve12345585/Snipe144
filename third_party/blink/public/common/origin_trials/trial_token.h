@@ -147,13 +147,13 @@ class BLINK_COMMON_EXPORT TrialToken {
 
   // Indicates whether the token should validate against third party origin.
   // See design doc
-  // https://docs.google.com/document/d/1xALH9W7rWmX0FpjudhDeS2TNTEOXuPn4Tlc9VmuPdHA
+  // https://docs.9oo91e.qjz9zk/document/d/1xALH9W7rWmX0FpjudhDeS2TNTEOXuPn4Tlc9VmuPdHA
   // for more details.
   bool is_third_party_;
 
   // Indicates the alternative usage restriction mode imposed on the token.
   // See design doc
-  // https://docs.google.com/document/d/1xALH9W7rWmX0FpjudhDeS2TNTEOXuPn4Tlc9VmuPdHA
+  // https://docs.9oo91e.qjz9zk/document/d/1xALH9W7rWmX0FpjudhDeS2TNTEOXuPn4Tlc9VmuPdHA
   // for more details.
   UsageRestriction usage_restriction_;
 };

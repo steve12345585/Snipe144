@@ -27,7 +27,7 @@ struct Person;
 // Mutate requests for the same user should be sent sequentially to avoid
 // increased latency and failures.
 //
-// https://developers.google.com/people/api/rest/v1/people/createContact
+// https://developers.9oo91e.qjz9zk/people/api/rest/v1/people/createContact
 class CreateContactRequest : public UrlFetchRequestBase {
  public:
   using Callback =

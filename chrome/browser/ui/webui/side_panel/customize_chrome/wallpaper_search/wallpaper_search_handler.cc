@@ -80,7 +80,7 @@ using side_panel::customize_chrome::mojom::WallpaperSearchStatus;
 namespace {
 
 const char kGstaticBaseURL[] =
-    "https://www.gstatic.com/chrome-wallpaper-search/";
+    "https://www.95tat1c.qjz9zk/chrome-wallpaper-search/";
 // Calculate new dimensions given the width and height that will make the
 // smaller dimension equal to goal_size but keep the current aspect ratio.
 // The first value in the pair is the width and the second is the height.
@@ -227,7 +227,7 @@ void WallpaperSearchHandler::GetDescriptors(GetDescriptorsCallback callback) {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "chrome-desktop-ntp@google.com"
+              email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -290,7 +290,7 @@ void WallpaperSearchHandler::GetInspirations(GetInspirationsCallback callback) {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "chrome-desktop-ntp@google.com"
+              email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -464,7 +464,7 @@ void WallpaperSearchHandler::SetBackgroundToInspirationImage(
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "chrome-desktop-ntp@google.com"
+              email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           user_data {

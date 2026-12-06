@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of UMA histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -49,7 +49,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Needed for tracking missing histogram data. -->
 
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The hash codes of histograms that were found to have bad construction
@@ -60,7 +60,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Histogram.MismatchedConstructionArguments"
     enum="HistogramNameHash" expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The hash codes of histograms that were found to have construction arguments
@@ -72,7 +72,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Histogram.TooManyBuckets.1000" enum="HistogramNameHash"
     expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The hash codes of histograms that were found to request more than 1000
@@ -83,7 +83,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.ActualLogUploadInterval" units="minutes"
     expires_after="2026-05-17">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The actual interval between log upload start and previous log upload
@@ -94,7 +94,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.AndroidPreNative.ChromeActivityCounter2"
     enum="ChromeActivityCounter" expires_after="2026-05-03">
-  <owner>gabrielgs@google.com</owner>
+  <owner>gabrielgs@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Counts of how many times onPostCreate() and onResume() were called (from the
@@ -115,7 +115,7 @@ chromium-metrics-reviews@google.com.
     enum="AntiVirusMetricsProviderResult" expires_after="never">
 <!-- expires-never: needed to proactively diagnose changes in the Windows API used here. -->
 
-  <owner>wfh@chromium.org</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the result of the attempt to enumerate the installed AntiVirus on
@@ -125,8 +125,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.CheckForClonedInstallDuration" units="microseconds"
     expires_after="2026-05-03">
-  <owner>dgn@chromium.org</owner>
-  <owner>mpearson@chromium.org</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the total duration of the CheckForClonedInstall() call that happens
@@ -142,7 +142,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.ChildProcess.Ping.{Source}" enum="UmaChildPingStatus"
     expires_after="2026-05-03">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The current status of a ping sent by the browser process to a child process.
@@ -185,8 +185,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.CleanExitBeaconConsistency3"
     enum="UmaCleanExitConsistency3" expires_after="2026-05-03">
-  <owner>caitlinfischer@google.com</owner>
-  <owner>justincohen@chromium.org</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The combined state of distinct beacons stored in the beacon file and in a
@@ -205,7 +205,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.ClientIdBackupRecoveredWithAge" units="hours"
     expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Recorded when we are somehow missing the client ID stored in Local State yet
@@ -216,7 +216,7 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="UMA.ClientIdCleared" enum="Boolean" expires_after="2026-02-28">
-  <owner>pdyson@chromium.org</owner>
+  <owner>pdyson@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Recorded when the client id is cleared due to the device opting out of UMA
@@ -226,14 +226,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.ClientIdSource" enum="ClientIdSource"
     expires_after="2026-05-03">
-  <owner>pdyson@chromium.org</owner>
+  <owner>pdyson@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>The source of the client id when its creation is forced.</summary>
 </histogram>
 
 <histogram name="UMA.CrosPerUser.DaemonStoreWriteFailed"
     enum="PerUserDaemonStoreFail" expires_after="2023-04-16">
-  <owner>troywang@google.com</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the status of writing the per-user metrics state to daemon-store (or
@@ -244,8 +244,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.CrosPerUser.IdReset" enum="PerUserIdType"
     expires_after="2024-02-04">
-  <owner>troywang@google.com</owner>
-  <owner>asvitkine@chromium.org</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <summary>
     Counts the number of times an ID was reset. The client ID is reset when a
     known user who has sent metrics before re-enables metrics collection. This
@@ -256,8 +256,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.CrosPerUser.UserLogStoreState" enum="PerUserLogStoreState"
     expires_after="2023-04-16">
-  <owner>troywang@google.com</owner>
-  <owner>asvitkine@chromium.org</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <summary>
     Records the state that metrics service is in when user log store was set or
     unset. This should be recorded once when a valid user that can use per-user
@@ -269,7 +269,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: needed for ensuring correct UMA operation -->
 
-  <owner>sweilun@chromium.org</owner>
+  <owner>sweilun@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     This is logged with a random value drawn from an artificial log normal
@@ -283,8 +283,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.DriveIs{Attribute}Result" enum="OptionalBoolRecord"
     expires_after="2026-05-10">
-  <owner>spvm@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the hard drive containing either the user profile or chrome binary
     was able to be queried for whether it is {Attribute}, and if so, the result
@@ -300,9 +300,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: used internally for filtering -->
 
-  <owner>asvitkine@chromium.org</owner>
-  <owner>kaznacheev@chromium.org</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>kaznacheev@ch40m1um.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs the device enrollment status for Chrome OS device. Logged with every
     UMA upload.
@@ -311,7 +311,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.EntropySourceType" enum="UmaEntropySourceType"
     expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Logs the entropy source type that was used for field trial randomization.
@@ -321,7 +321,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.ExternalExperiment.GroupCount" units="groups"
     expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Logged on Android whenever an external experiment is registered. The logged
@@ -333,7 +333,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.FileMetricsProvider.AccessResult"
     enum="FileMetricsProviderAccessResult" expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records attempts to access a file for the purpose of extracting metrics.
@@ -342,7 +342,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.FileMetricsProvider.FRELimitResult"
     enum="FileMetricsProviderFRELimitResult" expires_after="2026-05-03">
-  <owner>rcanoaparicio@google.com</owner>
+  <owner>rcanoaparicio@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records how the number of files in the metrics directory relates to the FRE
@@ -353,7 +353,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.FileMetricsProvider.InitialAccessResult"
     enum="FileMetricsProviderAccessResult" expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records attempts to access a file for the purpose of extracting initial
@@ -363,7 +363,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.FileMetricsProvider.{Source}.MergedHistogramsCount"
     units="histograms" expires_after="2026-02-28">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of histograms merged to the current session from a PMA file from
@@ -379,8 +379,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.GetMachineIdDuration" units="microseconds"
     expires_after="2026-05-03">
-  <owner>dgn@chromium.org</owner>
-  <owner>mpearson@chromium.org</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the duration of the GetMachineId() call that happens during startup
@@ -395,7 +395,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.InitialStabilityRecordBeacon" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>mpearson@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Emitted (with value &quot;true&quot;) in each UMA record that's an initial
@@ -407,7 +407,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.InitSequence" enum="UmaInitSequence"
     expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Logged during MetricsService initialization whether the init task or the
@@ -420,7 +420,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.IsClonedInstall" enum="BooleanCloned"
     expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     This is logged with a value of true in every log when the UMA client code
@@ -432,7 +432,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="UMA.LocalHistogram" enum="Boolean" expires_after="never">
 <!-- expires-never: Used to monitor that local histograms are not reported. -->
 
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     A local histogram that should never be reported to the servers. If this
@@ -444,7 +444,7 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="UMA.LogSize.OnSuccess" units="KB" expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Size in kilobytes (after compression) of an uploaded UMA log. Recorded after
@@ -457,8 +457,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.LogUpload.Canceled.CellularConstraint"
     enum="BooleanCanceled" expires_after="2026-05-03">
-  <owner>holte@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
+  <owner>holte@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Logs whether a log was not uploaded due to cellular log throttling logic.
@@ -468,7 +468,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.LogUpload.ResponseOrErrorCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     HTTP response codes and network errors encountered by UMA when attempting to
@@ -478,7 +478,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.LogUpload.ResponseOrErrorCode.HTTP"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     HTTP response codes and network errors encountered by UMA when attempting to
@@ -488,7 +488,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MachineIdState" enum="UmaMachineIdState"
     expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Tracks if the machine ID is generated successfully and if it changes from
@@ -500,7 +500,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsIDsReset" enum="BooleanHit"
     expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records when the metrics IDs (client id and low entry source) are reset due
@@ -516,7 +516,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsReporting.Toggle" enum="MetricsReportingChange"
     expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Logged when user successfully enables/disables MetricsReporting or when an
@@ -526,7 +526,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.Initialize.Time" units="microseconds"
     expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Time taken by MetricsService::InitializeMetricsState().
@@ -538,7 +538,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.OnBackgroundedScopedTerminationChecker"
     enum="ScopedTerminationCheckerStatus" expires_after="2026-05-03">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Tentative histogram to quantify how often the browser is ungracefully killed
@@ -550,7 +550,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.OnFlushScopedTerminationChecker"
     enum="ScopedTerminationCheckerStatus" expires_after="2026-05-03">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Tentative histogram to quantify how often the browser is ungracefully killed
@@ -562,7 +562,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.PendingOngoingLog" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Whether there is an ongoing log being finalized right as we are about to
@@ -574,7 +574,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.PendingOngoingLogOnBackgrounded"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Whether there is an ongoing log being finalized right as we are about to
@@ -586,7 +586,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.PendingOngoingLogOnDisable" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Whether there is an ongoing log being finalized right as we are about to
@@ -601,7 +601,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.PendingOngoingLogOnForegrounded"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Whether there is an ongoing log being finalized right as we are about to
@@ -613,7 +613,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.PeriodicOngoingLog.CloseTime" units="ms"
     expires_after="2026-02-28">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The amount of time the main thread spent on finalizing a periodic ongoing
@@ -625,14 +625,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.MetricsService.PushPendingLogsToPersistentStorageReason"
     enum="MetricsLogCreateReason" expires_after="2026-02-28">
-  <owner>hiramahmood@google.com</owner>
+  <owner>hiramahmood@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>Logs the trigger source of a manual metrics log upload.</summary>
 </histogram>
 
 <histogram name="UMA.MetricsService.SnapshotDeltasTime" units="ms"
     expires_after="2026-05-17">
-  <owner>lucnguyen@google.com</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The runtime of SnapshotStatisticsRecorderDeltas(). Emitted every time it is
@@ -642,7 +642,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.NegativeSamples.Histogram" enum="HistogramNameHash"
     expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The lower 32 bits of the ID of the histogram that went negative.
@@ -651,7 +651,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.NegativeSamples.Increment" units="increment"
     expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The amount of increment that caused a sample count to become negative.
@@ -660,7 +660,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.NegativeSamples.Reason" enum="NegativeSampleReason"
     expires_after="2026-02-28">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Reasons why a negative sample count would have been created. Currently, only
@@ -671,7 +671,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="UMA.PersistentAllocator.EarlyHistograms.{PersistentAllocatorType}"
     units="histograms" expires_after="2026-05-03">
-  <owner>rogerm@chromium.org</owner>
+  <owner>rogerm@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     A count of the histograms emitted before the persistent memory allocator has
@@ -682,7 +682,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.PersistentAllocator.{PersistentAllocatorType}.UsedPct"
     units="%" expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Percentage of persistent memory segment that has been allocated. This is
@@ -693,7 +693,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.PersistentHistograms.InitResult"
     enum="PersistentHistogramsInitResult" expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     A count of successes and failures for the creation of various forms of
@@ -703,20 +703,20 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.PersistentHistograms.MountExistingCountsStorage"
     enum="MountExistingCountsStorageResult" expires_after="2026-02-28">
-  <owner>rogerm@chromium.org</owner>
+  <owner>rogerm@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Counts the success/failure outcomes of reading data from a persistent sample
     vector.
 
-    https://issues.chromium.org/410544723
+    https://issues.ch40m1um.qjz9zk/410544723
   </summary>
 </histogram>
 
 <histogram name="UMA.PrimaryUserType" enum="UserType"
     expires_after="2026-05-24">
-  <owner>michaelpg@chromium.org</owner>
-  <owner>yilkal@chromium.org</owner>
+  <owner>michaelpg@ch40m1um.qjz9zk</owner>
+  <owner>yilkal@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     This UMA logs the primary user type per metrics recording interval.
@@ -727,7 +727,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: powers UMA dashboard filter -->
 
-  <owner>mpearson@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     An enum representing the sign-in status of all regular profiles with open
@@ -742,7 +742,7 @@ chromium-metrics-reviews@google.com.
     A signed in user may have a currently invalid token; they are in
     authentication error state and need to refresh their credentials. As a
     concrete example, it means the user may not get personalized results and
-    suggestions when using google.com.
+    suggestions when using 9oo91e.qjz9zk.
 
     On desktop, when Chrome is running and there are no profiles with open
     browser windows (this can happen on Mac), this histogram will report
@@ -765,7 +765,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: powers UMA dashboard filter -->
 
-  <owner>mpearson@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     An enum representing the sync status of all regular profiles with open
@@ -794,7 +794,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.ProtoCompressionRatio" units="%"
     expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Compression ratio of the serialized protobuf that will be uploaded to the
@@ -806,7 +806,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="UMA.Pseudo.{Metrics}" units="seconds/MB" expires_after="never">
 <!-- expires-never: needed for ensuring correct UMA operation -->
 
-  <owner>sweilun@chromium.org</owner>
+  <owner>sweilun@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     This is the pseudo {Metrics} metric. It's logged alongside with the real
@@ -829,7 +829,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.SamplingRatePerMille" units="samples per mille"
     expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Sample rate applied to this client, expressed as number of clients per 1000
@@ -858,7 +858,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.Startup.LocalStateFileExistence" enum="BooleanExists"
     expires_after="2026-05-03">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Denotes whether or not the Local State file exists during startup. Emitted
@@ -868,7 +868,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StartupVisibility" enum="StartupVisibility"
     expires_after="2026-05-17">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Whether the session is a background or foreground session. Recorded just
@@ -878,8 +878,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.EventFileSize" units="KB"
     expires_after="2024-02-01">
-  <owner>tby@chromium.org</owner>
-  <owner>troywang@google.com</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
   <summary>
     File size of events recorded outside of Chrome. This metric is recorded for
     every file processed by an external metrics scan, which reads the events
@@ -890,10 +890,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.EventRecordingState2"
     enum="StructuredMetricsEventRecordingState2" expires_after="2024-02-01">
-  <owner>troywang@google.com</owner>
-  <owner>tby@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <summary>
     Emitted when a structured metrics event is sent for recording. This records
     whether that event was recorded successfully, or otherwise why the event was
@@ -903,8 +903,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.EventSerializedSize" units="bytes"
     expires_after="2024-04-28">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
   <summary>
     The serialized size in bytes of a Structured Metrics event. This is the size
     the event uses when serialized to be uploaded.
@@ -913,8 +913,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.EventsRecordedBeforeInit" units="scans"
     expires_after="2024-04-28">
-  <owner>troywang@google.com</owner>
-  <owner>tby@chromium.org</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <summary>
     Number of events recorded before private keys are initialized to hash
     events. This metric should be recorded once per session.
@@ -923,8 +923,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.ExternalMetricScansPerUpload"
     units="count" expires_after="2024-04-28">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
   <summary>
     The number of external metric scans from platform2 were performed since the
     last Structured Metric upload. An external metric scan collects events that
@@ -935,10 +935,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.InternalError2"
     enum="StructuredMetricsInternalError2" expires_after="2025-11-16">
-  <owner>troywang@google.com</owner>
-  <owner>tby@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <summary>
     Records unexpected internal errors of the structured metrics system. The
     bucket proportion of this metric is not meaningful.
@@ -947,10 +947,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.KeyValidationState"
     enum="StructuredMetricsKeyValidationState" expires_after="2024-02-01">
-  <owner>troywang@google.com</owner>
-  <owner>tby@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <summary>
     When a user event key is validated (and possibly updated), whether the key
     was valid and required no changes, missing and required creation, or old and
@@ -963,10 +963,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.NumEventsInUpload" units="count"
     expires_after="2026-05-24">
-  <owner>troywang@google.com</owner>
-  <owner>tby@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <summary>
     How many events are provided when the structured metrics system is called on
     to provide its current session data.
@@ -975,8 +975,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.NumFilesPerExternalMetricsScan"
     units="count" expires_after="2026-01-18">
-  <owner>tby@chromium.org</owner>
-  <owner>troywang@google.com</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
   <summary>
     How many files in the external Structured metrics directory before an
     external metrics scan is triggered. The external metrics scan will read the
@@ -986,9 +986,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.StructuredMetrics.UploadSize" units="bytes"
     expires_after="2024-02-01">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>tby@chromium.org</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <summary>
     The serialized size in bytes of the Structured Metrics payload attached to
     UMA. This correlates to the amount of memory Structured Metrics uses during
@@ -998,8 +998,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.TPMMetricsProvider.ReadSuccess" enum="Boolean"
     expires_after="2026-05-24">
-  <owner>psarouthakis@google.com</owner>
-  <owner>kristianm@google.com</owner>
+  <owner>psarouthakis@9oo91e.qjz9zk</owner>
+  <owner>kristianm@9oo91e.qjz9zk</owner>
   <summary>
     Records if Chrome was able to read the manufacturer ID on the devices TPM.
     This is recorded once during metrics initialization.
@@ -1008,8 +1008,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.TPMMetricsProvider.UnknownID" enum="Boolean"
     expires_after="2026-05-24">
-  <owner>psarouthakis@google.com</owner>
-  <owner>kristianm@google.com</owner>
+  <owner>psarouthakis@9oo91e.qjz9zk</owner>
+  <owner>kristianm@9oo91e.qjz9zk</owner>
   <summary>
     Records if the Windows device has a unknown TPM. TPM ID's are compared to a
     list of trusted ID provided by the Trusted Computing Group. This is recorded
@@ -1020,7 +1020,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.TruncatedEvents.UserAction" units="events"
     expires_after="2026-05-24">
-  <owner>rkaplow@chromium.org</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of user actions events that existed in the metrics log before we
@@ -1030,9 +1030,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UnsentLogs.Dropped" units="logs"
     expires_after="2026-05-03">
-  <owner>holte@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
-  <owner>lucnguyen@google.com</owner>
+  <owner>holte@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of unsent UMA logs removed from persistent storage. Emitted just
@@ -1044,10 +1044,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UnsentLogs.DroppedSize" units="bytes"
     expires_after="2026-05-03">
-  <owner>akirabaruah@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
-  <owner>lucnguyen@google.com</owner>
+  <owner>akirabaruah@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Size of unsent logs removed from persistent storage due to exceeding the
@@ -1059,9 +1059,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UnsentLogs.PersistedSizeInKB" units="KB"
     expires_after="2026-02-28">
-  <owner>michaelbai@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
-  <owner>lucnguyen@google.com</owner>
+  <owner>michaelbai@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The size of all persistent initial or ongoing logs that have been
@@ -1072,9 +1072,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UnsentLogs.SentCount" units="samples"
     expires_after="2026-02-28">
-  <owner>michaelbai@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
-  <owner>lucnguyen@google.com</owner>
+  <owner>michaelbai@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of UMA histogram samples that were sent in the previous browser
@@ -1084,9 +1084,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UnsentLogs.UnsentCount" units="samples"
     expires_after="2026-02-28">
-  <owner>michaelbai@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
-  <owner>lucnguyen@google.com</owner>
+  <owner>michaelbai@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of UMA histogram samples that were not yet sent in the previous
@@ -1096,9 +1096,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UnsentLogs.UnsentPercentage" units="%"
     expires_after="2026-02-28">
-  <owner>michaelbai@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
-  <owner>lucnguyen@google.com</owner>
+  <owner>michaelbai@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>lucnguyen@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The percentage of the unsent samples over the total in the previous browser
@@ -1108,7 +1108,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UserActionsCount" enum="Boolean"
     expires_after="2026-02-28">
-  <owner>mpearson@chromium.org</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Emitted when a user action is recorded.
@@ -1128,8 +1128,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UserDemographics.IsNoisedAgeOver21Under85"
     enum="BooleanNoisedAgeOver21Under85" expires_after="2024-09-30">
-  <owner>tobyhuang@chromium.org</owner>
-  <owner>cros-families-eng@google.com</owner>
+  <owner>tobyhuang@ch40m1um.qjz9zk</owner>
+  <owner>cros-families-eng@9oo91e.qjz9zk</owner>
   <summary>
     True indicates that the current user is over the age of 21 and under the age
     of 85 inclusive, and unknown otherwise. Specifically, this histogram can't
@@ -1141,7 +1141,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UMA.UserDemographics.Status" enum="UserDemographicsStatus"
     expires_after="2026-03-08">
-  <owner>rogerm@google.com</owner>
+  <owner>rogerm@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The status of the retrieval of user demographics from sync that are reported

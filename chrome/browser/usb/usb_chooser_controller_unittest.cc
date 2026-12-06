@@ -29,7 +29,7 @@
 using testing::NiceMock;
 
 namespace {
-const char kDefaultTestUrl[] = "https://www.google.com/";
+const char kDefaultTestUrl[] = "https://www.9oo91e.qjz9zk/";
 }  //  namespace
 
 class UsbChooserControllerTest : public ChromeRenderViewHostTestHarness {

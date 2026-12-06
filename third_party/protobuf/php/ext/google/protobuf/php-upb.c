@@ -533,9 +533,9 @@ Error, UINTPTR_MAX is undefined
 #elif defined(_MSC_VER) && defined(__clang__)
 
 /* See:
- *   https://devblogs.microsoft.com/oldnewthing/20181107-00/?p=100155
- *   https://devblogs.microsoft.com/oldnewthing/20181108-00/?p=100165
- *   https://devblogs.microsoft.com/oldnewthing/20181109-00/?p=100175 */
+ *   https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20181107-00/?p=100155
+ *   https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20181108-00/?p=100165
+ *   https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20181109-00/?p=100175 */
 
 // Usage of __attribute__ here probably means this is Clang-specific, and would
 // not work on MSVC.

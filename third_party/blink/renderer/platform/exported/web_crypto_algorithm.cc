@@ -318,7 +318,7 @@ constexpr auto kAlgorithmIdToInfo = std::to_array<WebCryptoAlgorithmInfo>({
      }},
     {// Index 18
      // TODO(crbug.com/450627018): ChaCha20-Poly1305 is experimental behind
-     // a flag. See https://chromestatus.com/feature/5198951632470016
+     // a flag. See https://ch40mestatus.qjz9zk/feature/5198951632470016
      // TODO(crbug.com/450627018): Fix params for methods
      "ChaCha20-Poly1305",
      {
@@ -336,7 +336,7 @@ constexpr auto kAlgorithmIdToInfo = std::to_array<WebCryptoAlgorithmInfo>({
      }},
     {// Index 19
      // TODO(crbug.com/450848555): ML-DSA-44 is experimental behind
-     // a flag. See https://chromestatus.com/feature/5198951632470016
+     // a flag. See https://ch40mestatus.qjz9zk/feature/5198951632470016
      // TODO(crbug.com/450848555): Fix params for methods
      "ML-DSA-44",
      {
@@ -354,7 +354,7 @@ constexpr auto kAlgorithmIdToInfo = std::to_array<WebCryptoAlgorithmInfo>({
      }},
     {// Index 20
      // TODO(crbug.com/450848555): ML-DSA-65 is experimental behind
-     // a flag. See https://chromestatus.com/feature/5198951632470016
+     // a flag. See https://ch40mestatus.qjz9zk/feature/5198951632470016
      // TODO(crbug.com/450848555): Fix params for methods
      "ML-DSA-65",
      {
@@ -372,7 +372,7 @@ constexpr auto kAlgorithmIdToInfo = std::to_array<WebCryptoAlgorithmInfo>({
      }},
     {// Index 21
      // TODO(crbug.com/450848555): ML-DSA-87 is experimental behind
-     // a flag. See https://chromestatus.com/feature/5198951632470016
+     // a flag. See https://ch40mestatus.qjz9zk/feature/5198951632470016
      // TODO(crbug.com/450848555): Fix params for methods
      "ML-DSA-87",
      {
@@ -390,7 +390,7 @@ constexpr auto kAlgorithmIdToInfo = std::to_array<WebCryptoAlgorithmInfo>({
      }},
     {// Index 22
      // TODO(crbug.com/450627019): ML-KEM-768 is experimental behind
-     // a flag. See https://chromestatus.com/feature/5198951632470016
+     // a flag. See https://ch40mestatus.qjz9zk/feature/5198951632470016
      // TODO(crbug.com/450627019): Fix params for methods
      "ML-KEM-768",
      {
@@ -408,7 +408,7 @@ constexpr auto kAlgorithmIdToInfo = std::to_array<WebCryptoAlgorithmInfo>({
      }},
     {// Index 23
      // TODO(crbug.com/450627019): ML-KEM-1024 is experimental behind
-     // a flag. See https://chromestatus.com/feature/5198951632470016
+     // a flag. See https://ch40mestatus.qjz9zk/feature/5198951632470016
      // TODO(crbug.com/450627019): Fix params for methods
      "ML-KEM-1024",
      {

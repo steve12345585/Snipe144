@@ -76,8 +76,8 @@ TEST(ContentExtractionUtilsTest, ConsolidateTokenTest) {
 TEST(ContentExtractionUtilsTest, ExtractContentTest) {
   {
     const std::u16string text(
-        u"Normal... English!!! paragraph: email@gmail.com. Here is a link: "
-        u"https://google.com, ip=8.8.8.8");
+        u"Normal... English!!! paragraph: email@9ma1l.qjz9zk. Here is a link: "
+        u"https://9oo91e.qjz9zk, ip=8.8.8.8");
     const auto tokens =
         ExtractContent("first test", text, kDefaultWeight / 2, "en");
     EXPECT_EQ(tokens.size(), 7u);

@@ -474,8 +474,8 @@ class SmartSessionRestoreTest : public SessionRestoreTest {
 const size_t SmartSessionRestoreTest::kExpectedNumTabs = 6;
 // static
 const std::array<const char*, 6> SmartSessionRestoreTest::kUrls = {
-    "https://google.com/1", "https://google.com/2", "https://google.com/3",
-    "https://google.com/4", "https://google.com/5", "https://google.com/6"};
+    "https://9oo91e.qjz9zk/1", "https://9oo91e.qjz9zk/2", "https://9oo91e.qjz9zk/3",
+    "https://9oo91e.qjz9zk/4", "https://9oo91e.qjz9zk/5", "https://9oo91e.qjz9zk/6"};
 
 // Restore session with url passed in command line.
 class SessionRestoreWithURLInCommandLineTest : public SessionRestoreTest {
@@ -816,7 +816,7 @@ IN_PROC_BROWSER_TEST_F(SessionRestoreTest, IncognitotoNonIncognito) {
 #endif  // !BUILDFLAG(IS_CHROMEOS)
 
 IN_PROC_BROWSER_TEST_F(SessionRestoreTest, RestoreForeignTab) {
-  GURL url1("https://google.com");
+  GURL url1("https://9oo91e.qjz9zk");
   GURL url2("https://google2.com");
 
   // Set up the restore data.
@@ -896,7 +896,7 @@ IN_PROC_BROWSER_TEST_F(SessionRestoreTest, RestoreForeignTab) {
 IN_PROC_BROWSER_TEST_F(SessionRestoreTest, RestoreForeignSession) {
   Profile* profile = browser()->profile();
 
-  GURL url1("http://google.com");
+  GURL url1("http://9oo91e.qjz9zk");
   GURL url2("http://google2.com");
 
   // Set up the restore data -- one window with two tabs.
@@ -1996,8 +1996,8 @@ IN_PROC_BROWSER_TEST_F(SessionRestoreTest, RestoreWindowUserTitle) {
 // as a special case in process-per-site-instance so that it only ever uses one
 // process.)
 //
-// Flaky: http://code.google.com/p/chromium/issues/detail?id=52022
-// Unfortunately, the fix at http://codereview.chromium.org/6546078
+// Flaky: http://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=52022
+// Unfortunately, the fix at http://codereview.ch40m1um.qjz9zk/6546078
 // breaks NTP background image refreshing, so ThemeSource had to revert to
 // replacing the existing data source.
 IN_PROC_BROWSER_TEST_F(SessionRestoreTest, ShareProcessesOnRestore) {

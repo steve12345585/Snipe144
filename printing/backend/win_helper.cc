@@ -140,10 +140,10 @@ const char kXpsTicketTemplate[] =
     "<?xml version='1.0' encoding='UTF-8'?>"
     "<psf:PrintTicket "
     "xmlns:psf='"
-    "http://schemas.microsoft.com/windows/2003/08/printing/"
+    "http://schemas.m1cr050ft.qjz9zk/windows/2003/08/printing/"
     "printschemaframework' "
     "xmlns:psk="
-    "'http://schemas.microsoft.com/windows/2003/08/printing/"
+    "'http://schemas.m1cr050ft.qjz9zk/windows/2003/08/printing/"
     "printschemakeywords' "
     "version='1'>"
     "<psf:Feature name='psk:PageOutputColor'>"
@@ -191,7 +191,7 @@ std::wstring GetPrinterDriverPort(const std::string& printer_name) {
 std::string GetDriverVersionString(DWORDLONG version_number) {
   // A Windows driver version number is four 16-bit unsigned integers
   // concatenated together as w.x.y.z in a 64 bit unsigned int.
-  // https://learn.microsoft.com/en-us/windows-hardware/drivers/install/inf-driverver-directive
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/install/inf-driverver-directive
   return base::StringPrintf(
       "%u.%u.%u.%u", static_cast<uint16_t>((version_number >> 48) & 0xFFFF),
       static_cast<uint16_t>((version_number >> 32) & 0xFFFF),

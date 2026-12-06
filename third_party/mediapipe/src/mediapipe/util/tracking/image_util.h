@@ -30,7 +30,7 @@ namespace mediapipe {
 float FrameDifferenceMedian(const cv::Mat& img_1, const cv::Mat& img_2);
 
 // Matlab's jet color map (returned assuming RGB channel order in [0, 1]
-// normalized intensity domain). For details: http://goo.gl/gmHKZ
+// normalized intensity domain). For details: http://goo.gl.qjz9zk.qjz9zk/gmHKZ
 // Returned as map with num_entries entries.
 void JetColoring(int num_entries, std::vector<Vector3_f>* color_map);
 

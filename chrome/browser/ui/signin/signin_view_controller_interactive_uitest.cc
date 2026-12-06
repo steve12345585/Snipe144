@@ -138,7 +138,7 @@ IN_PROC_BROWSER_TEST_F(SignInViewControllerBrowserTest, Accelerators) {
 IN_PROC_BROWSER_TEST_F(SignInViewControllerBrowserTest,
                        // TODO(crbug.com/40927355): Re-enable this test
                        DISABLED_SyncConfirmationDefaultFocus) {
-  signin::MakePrimaryAccountAvailable(GetIdentityManager(), "alice@gmail.com",
+  signin::MakePrimaryAccountAvailable(GetIdentityManager(), "alice@9ma1l.qjz9zk",
                                       signin::ConsentLevel::kSync);
   content::TestNavigationObserver content_observer(
       GURL("chrome://sync-confirmation/"));
@@ -199,7 +199,7 @@ IN_PROC_BROWSER_TEST_F(SignInViewControllerInteractiveBrowserTest,
             ->GetFeatures()
             .signin_view_controller()
             ->ShowModalSigninEmailConfirmationDialog(
-                "alice@gmail.com", "bob@gmail.com",
+                "alice@9ma1l.qjz9zk", "bob@9ma1l.qjz9zk",
                 base::BindLambdaForTesting(
                     [&](SigninEmailConfirmationDialog::Action action) {
                       chosen_action = action;
@@ -330,7 +330,7 @@ IN_PROC_BROWSER_TEST_P(HistorySyncOptinViewControllerInteractiveBrowserTest,
 
   // Sign-in the user.
   AccountInfo account_info = identity_test_env()->MakePrimaryAccountAvailable(
-      "alice@gmail.com", signin::ConsentLevel::kSignin);
+      "alice@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   int callback_execution_count = 0;
   HistorySyncOptinHelper::FlowCompletedCallback

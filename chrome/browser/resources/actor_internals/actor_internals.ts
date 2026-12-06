@@ -127,7 +127,7 @@ class ActorEventLog {
       const protobytes = entry.details['proto'];
       const link = document.createElement('a');
       link.textContent = 'Actions Proto';
-      link.href = `https://protoshop.corp.google.com/embed?tabs=viewer,editor&type=chrome_intelligence_proto_features.Actions&protobytes=${
+      link.href = `https://protoshop.corp.9oo91e.qjz9zk/embed?tabs=viewer,editor&type=chrome_intelligence_proto_features.Actions&protobytes=${
           protobytes}`;
       link.target = '_blank';
       detailsCell.appendChild(link);

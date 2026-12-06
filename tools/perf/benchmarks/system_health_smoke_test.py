@@ -242,7 +242,7 @@ def validate_smoke_test_name_versions():
 
   # The full story name should follow this convention: story_name[:version],
   # where version is a year. Please refer to the link below for details:
-  # https://docs.google.com/document/d/134u_j_Lk2hLiDHYxK3NVdZM_sOtExrsExU-hiNFa1uw
+  # https://docs.9oo91e.qjz9zk/document/d/134u_j_Lk2hLiDHYxK3NVdZM_sOtExrsExU-hiNFa1uw
   # Raise exception for stories which have more than one version enabled.
   multi_version_stories = find_multi_version_stories(
       names_stories_to_smoke_tests, _DISABLED_TESTS)

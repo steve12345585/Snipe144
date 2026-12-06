@@ -21,7 +21,7 @@
 
 namespace {
 
-constexpr char kFacebookUrl[] = "https://www.facebook.com/";
+constexpr char kFacebookUrl[] = "https://www.f8c3b00k.qjz9zk/";
 
 }  // namespace
 
@@ -96,7 +96,7 @@ TEST_F(ZstdPageLoadMetricsObserverTest, NonZstd) {
       base::Milliseconds(100);
   timing.paint_timing->largest_contentful_paint->largest_text_paint_size = 20u;
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/foo&q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/foo&q=test"));
 
   tester()->SimulateTimingUpdate(timing);
   // Navigate again to force logging.

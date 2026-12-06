@@ -62,7 +62,7 @@ class ClipboardHostImplTest : public RenderViewHostTestHarness {
   void SetUp() override {
     RenderViewHostTestHarness::SetUp();
     SetContents(CreateTestWebContents());
-    NavigateAndCommit(GURL("https://google.com/"));
+    NavigateAndCommit(GURL("https://9oo91e.qjz9zk/"));
     ClipboardHostImpl::Create(web_contents()->GetPrimaryMainFrame(),
                               remote_.BindNewPipeAndPassReceiver());
   }
@@ -181,7 +181,7 @@ TEST_F(ClipboardHostImplTest, ReadAvailableTypes_TextUriList) {
 }
 
 TEST_F(ClipboardHostImplTest, GetSequenceNumber) {
-  NavigateAndCreateClipboardHostImpl(GURL("https://google.com/"));
+  NavigateAndCreateClipboardHostImpl(GURL("https://9oo91e.qjz9zk/"));
   absl::uint128 id1;
   mojo_clipboard()->GetSequenceNumber(ui::ClipboardBuffer::kCopyPaste, &id1);
 
@@ -287,7 +287,7 @@ TEST_F(ClipboardHostImplWriteTest, NoSourceWithoutDataWrite) {
 TEST_F(ClipboardHostImplWriteTest, MainFrameURL) {
   GURL gurl1("https://example.com");
   GURL gurl2("http://test.org");
-  GURL gurl3("http://google.com");
+  GURL gurl3("http://9oo91e.qjz9zk");
 
   NavigateAndCommit(gurl1);
   content::RenderFrameHost* child_rfh =
@@ -541,7 +541,7 @@ class ClipboardHostImplAsyncWriteTest : public RenderViewHostTestHarness {
   void SetUp() override {
     RenderViewHostTestHarness::SetUp();
     SetContents(CreateTestWebContents());
-    NavigateAndCommit(GURL("https://google.com/"));
+    NavigateAndCommit(GURL("https://9oo91e.qjz9zk/"));
     fake_clipboard_host_impl_ =
         new AsyncWriteClipboardHostImpl(*web_contents()->GetPrimaryMainFrame(),
                                         remote_.BindNewPipeAndPassReceiver());

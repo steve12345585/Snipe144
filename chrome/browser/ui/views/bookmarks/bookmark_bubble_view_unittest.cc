@@ -52,7 +52,7 @@
 using bookmarks::BookmarkModel;
 
 namespace {
-const char kTestBookmarkURL[] = "http://www.google.com";
+const char kTestBookmarkURL[] = "http://www.9oo91e.qjz9zk";
 }  // namespace
 
 class BookmarkBubbleViewTestBase : public BrowserWithTestWindowTest {
@@ -179,7 +179,7 @@ class BookmarkBubbleViewTest : public BookmarkBubbleViewTestBase {
 TEST_F(BookmarkBubbleViewTest, SyncPromoSignedIn) {
   signin::MakePrimaryAccountAvailable(
       IdentityManagerFactory::GetForProfile(profile()),
-      "fake_username@gmail.com", signin::ConsentLevel::kSync);
+      "fake_username@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
   CreateBubbleView();
   EXPECT_FALSE(
       BookmarkBubbleView::bookmark_bubble()->GetFootnoteViewForTesting());

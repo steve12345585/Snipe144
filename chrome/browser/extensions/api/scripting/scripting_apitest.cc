@@ -124,7 +124,7 @@ IN_PROC_BROWSER_TEST_F(ScriptingAPITest, MainFrameTests) {
   OpenURLInCurrentTab(embedded_test_server()->GetURL(
       "example.com", "/extensions/main_world_script_flag.html"));
   OpenURLInNewTab(
-      embedded_test_server()->GetURL("chromium.org", "/title2.html"));
+      embedded_test_server()->GetURL("ch40m1um.qjz9zk", "/title2.html"));
 
   ASSERT_TRUE(RunExtensionTest("scripting/main_frame", {},
                                {.ignore_manifest_warnings = true}))
@@ -188,7 +188,7 @@ IN_PROC_BROWSER_TEST_F(ScriptingAPITest, CSSInjection) {
   OpenURLInCurrentTab(
       embedded_test_server()->GetURL("example.com", "/simple.html"));
   OpenURLInNewTab(
-      embedded_test_server()->GetURL("chromium.org", "/title2.html"));
+      embedded_test_server()->GetURL("ch40m1um.qjz9zk", "/title2.html"));
   OpenURLInNewTab(embedded_test_server()->GetURL("subframes.example",
                                                  "/iframe_cross_site.html"));
   OpenURLInNewTab(embedded_test_server()->GetURL(
@@ -352,10 +352,10 @@ IN_PROC_BROWSER_TEST_F(ScriptingAPITest, MAYBE_RapidLoadUnload) {
   extension_registrar()->DisableExtension(
       extension->id(), {disable_reason::DISABLE_USER_ACTION});
 
-  // Verify that the navigation to google.com, which matches a script in the
+  // Verify that the navigation to 9oo91e.qjz9zk, which matches a script in the
   // css_injection extension, will complete.
   OpenURLInCurrentTab(
-      embedded_test_server()->GetURL("google.com", "/simple.html"));
+      embedded_test_server()->GetURL("9oo91e.qjz9zk", "/simple.html"));
 }
 
 IN_PROC_BROWSER_TEST_F(ScriptingAPITest, DynamicContentScriptsSizeLimits) {

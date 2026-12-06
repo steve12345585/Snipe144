@@ -24,7 +24,7 @@ namespace {
 
 #if BUILDFLAG(IS_WIN)
 // From
-// https://msdn.microsoft.com/en-us/library/windows/desktop/aa373184(v=vs.85).aspx.
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/aa373184(v=vs.85).aspx.
 // Note that this structure definition was accidentally omitted from WinNT.h.
 typedef struct _PROCESSOR_POWER_INFORMATION {
   ULONG Number;

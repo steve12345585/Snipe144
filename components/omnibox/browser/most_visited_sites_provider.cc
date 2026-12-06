@@ -58,7 +58,7 @@ constexpr char kHistogramQueryMostVisitedURLsDuration[] =
 
 constexpr auto kMostVisitedBlocklist =
     base::MakeFixedFlatSet<std::string_view>({
-        "accounts.google.com",
+        "accounts.9oo91e.qjz9zk",
     });
 
 bool IsURLBlocklisted(GURL url) {

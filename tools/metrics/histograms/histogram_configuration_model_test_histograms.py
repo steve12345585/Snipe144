@@ -20,20 +20,20 @@ XML_RIGHT_ORDER = """
 <histograms>
 
 <histogram name="hist.a" enum="enum1" expires_after="2019-11-02">
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <summary>Summary text</summary>
 </histogram>
 
 <histogram name="hist.b" expires_after="M85">
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <summary>Summary text</summary>
 </histogram>
 
 <histogram name="hist.c" enum="enum3" expires_after="never">
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <summary>Summary text</summary>
 </histogram>
 
@@ -70,8 +70,8 @@ PRETTY_XML = """
 <histogram name="hist.a" expires_after="2019-11-02">
 <!-- Comment in histogram -->
 
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <component>Component&gt;Subcomponent</component>
   <summary>Summary text</summary>
 </histogram>
@@ -103,8 +103,8 @@ XML_WRONG_ATTRIBUTE_ORDER = """
 <histogram expires_after="2019-11-02" name="hist.a" >
 <!-- Comment in histogram -->
 
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <component>Component&gt;Subcomponent</component>
   <summary>Summary text</summary>
 </histogram>
@@ -136,8 +136,8 @@ XML_MISSING_SEPARATOR = """
 <histogram name="hist.a" expires_after="2019-11-02">
 <!-- Comment in histogram -->
 
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <summary>Summary text</summary>
 </histogram>
 
@@ -168,8 +168,8 @@ XML_WRONG_INDENT = """
   <histogram name="hist.a" expires_after="2019-11-02">
   <!-- Comment in histogram -->
 
-      <owner>owner1@chromium.org</owner>
-      <owner>owner2@chromium.org</owner>
+      <owner>owner1@ch40m1um.qjz9zk</owner>
+      <owner>owner2@ch40m1um.qjz9zk</owner>
       <component>Component&gt;Subcomponent</component>
     <summary>Summary text</summary>
   </histogram>
@@ -202,9 +202,9 @@ XML_WRONG_SINGLELINE = """
 <!-- Comment in histogram -->
 
   <owner>
-    owner1@chromium.org
+    owner1@ch40m1um.qjz9zk
   </owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <component>
     Component&gt;Subcomponent
   </component>
@@ -238,8 +238,8 @@ XML_WRONG_LINEBREAK = """
 
 <histogram name="hist.a" expires_after="2019-11-02">
 <!-- Comment in histogram -->
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <component>Component&gt;Subcomponent</component>
   <summary>Summary text</summary>
 
@@ -269,10 +269,10 @@ XML_WRONG_CHILDREN_ORDER = """
 <histogram name="hist.a" expires_after="2019-11-02">
 <!-- Comment in histogram -->
 
-  <owner>owner1@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
   <summary>Summary text</summary>
   <component>Component&gt;Subcomponent</component>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
 </histogram>
 
 </histograms>
@@ -300,20 +300,20 @@ XML_WRONG_ORDER = """
 <histograms>
 
 <histogram name="hist.c" enum="enum3" expires_after="never">
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <summary>Summary text</summary>
 </histogram>
 
 <histogram name="hist.a" enum="enum1" expires_after="2019-11-02">
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <summary>Summary text</summary>
 </histogram>
 
 <histogram name="hist.b" expires_after="M85">
-  <owner>owner1@chromium.org</owner>
-  <owner>owner2@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
+  <owner>owner2@ch40m1um.qjz9zk</owner>
   <summary>Summary text</summary>
 </histogram>
 
@@ -354,7 +354,7 @@ PRETTY_XML_WITH_TOKEN = """
 
 <histogram name="Omnibox{version}{content}.Time" units="ms"
     expires_after="2020-12-25">
-  <owner>me@google.com</owner>
+  <owner>me@9oo91e.qjz9zk</owner>
   <summary>
     The length of time taken by {version} of {content} provider's synchronous
     pass.
@@ -362,7 +362,7 @@ PRETTY_XML_WITH_TOKEN = """
   <token key="version" variants="OmniboxProviderVersion"/>
   <token key="content">
     <variant name=".ExtensionApp" summary="ExtensionApp">
-      <owner>you@google.com</owner>
+      <owner>you@9oo91e.qjz9zk</owner>
     </variant>
     <variant name=".HistoryContents" summary="HistoryContents"/>
     <variant name=".HistoryQuick" summary="HistoryQuick"/>
@@ -388,7 +388,7 @@ XML_WRONG_VARIANT_CHILDREN_ORDER = """
 
 <histogram name="Omnibox{version}{content}.Time" units="ms"
     expires_after="2020-12-25">
-  <owner>me@google.com</owner>
+  <owner>me@9oo91e.qjz9zk</owner>
   <summary>
     The length of time taken by {version} of {content} provider's synchronous
     pass.
@@ -396,7 +396,7 @@ XML_WRONG_VARIANT_CHILDREN_ORDER = """
   <token key="version" variants="OmniboxProviderVersion"/>
   <token key="content">
     <variant name=".ExtensionApp" summary="ExtensionApp">
-      <owner>you@google.com</owner>
+      <owner>you@9oo91e.qjz9zk</owner>
     </variant>
     <variant name=".HistoryContents" summary="HistoryContents"/>
     <variant name=".HistoryQuick" summary="HistoryQuick"/>
@@ -422,7 +422,7 @@ XML_WRONG_VARIANT_ORDER = """
 
 <histogram name="Omnibox{version}{content}.Time" units="ms"
     expires_after="2020-12-25">
-  <owner>me@google.com</owner>
+  <owner>me@9oo91e.qjz9zk</owner>
   <summary>
     The length of time taken by {version} of {content} provider's synchronous
     pass.
@@ -430,7 +430,7 @@ XML_WRONG_VARIANT_ORDER = """
   <token key="version" variants="OmniboxProviderVersion"/>
   <token key="content">
     <variant name=".ExtensionApp" summary="ExtensionApp">
-      <owner>you@google.com</owner>
+      <owner>you@9oo91e.qjz9zk</owner>
     </variant>
     <variant name=".HistoryQuick" summary="HistoryQuick"/>
     <variant name=".HistoryContents" summary="HistoryContents"/>
@@ -451,7 +451,7 @@ XML_WRONG_HISTOGRAM_VARIANTS_ORDER = """
 
 <histogram name="Omnibox{version}{content}.Time" units="ms"
     expires_after="2020-12-25">
-  <owner>me@google.com</owner>
+  <owner>me@9oo91e.qjz9zk</owner>
   <summary>
     The length of time taken by {version} of {content} provider's synchronous
     pass.
@@ -459,7 +459,7 @@ XML_WRONG_HISTOGRAM_VARIANTS_ORDER = """
   <token key="version" variants="OmniboxProviderVersion"/>
   <token key="content">
     <variant name=".ExtensionApp" summary="ExtensionApp">
-      <owner>you@google.com</owner>
+      <owner>you@9oo91e.qjz9zk</owner>
     </variant>
     <variant name=".HistoryContents" summary="HistoryContents"/>
     <variant name=".HistoryQuick" summary="HistoryQuick"/>
@@ -567,7 +567,7 @@ class HistogramXmlTest(unittest.TestCase):
 <histograms>
 
 <histogram name="Histogram.With.ImprovementTag" expires_after="M100">
-  <owner>owner1@chromium.org</owner>
+  <owner>owner1@ch40m1um.qjz9zk</owner>
   {improvement_tag}
   <summary>The improvement tag says higher value is good!</summary>
 </histogram>

@@ -43,7 +43,7 @@ constexpr net::NetworkTrafficAnnotationTag kTasksTrafficAnnotation =
                    "Google Tasks API."
           internal {
             contacts {
-              email: "chromeos-launcher@google.com"
+              email: "chromeos-launcher@9oo91e.qjz9zk"
             }
           }
           user_data {

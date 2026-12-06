@@ -29,7 +29,7 @@ std::wstring GetAppNameExtensionForNextInstall(
 
 base::FilePath GetAppSpecificLauncherFilename(const std::wstring& app_name);
 
-// See https://docs.microsoft.com/en-us/windows/win32/com/-progid--key for
+// See https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/com/-progid--key for
 // the allowed characters in a prog_id. Since the prog_id is stored in the
 // Windows registry, the mapping between a given profile+app_id and a prog_id
 // can not be changed.
@@ -41,7 +41,7 @@ std::wstring GetProgIdForApp(const base::FilePath& profile_path,
 // distinct prog_id so that apps can customize the displayed type name and icon
 // for file types (shown when the app is the type's default handler). File
 // extensions should include a leading period, e.g., ".txt". See
-// https://docs.microsoft.com/en-us/windows/win32/com/-progid--key for the
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/com/-progid--key for the
 // allowed characters in a prog_id. Since the prog_id is stored in the Windows
 // registry, the prog_id corresponding to the given profile, app_id, and
 // file_extensions combination can't be changed.

@@ -80,7 +80,7 @@ net::NetworkTrafficAnnotationTag traffic_annotation =
     destination: GOOGLE_OWNED_SERVICE
     internal {
       contacts {
-        email: "chromium-dev@google.com"
+        email: "chromium-dev@9oo91e.qjz9zk"
       }
     }
     user_data {

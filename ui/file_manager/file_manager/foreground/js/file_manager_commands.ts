@@ -1259,7 +1259,7 @@ export class DriveBuyMoreSpaceCommand extends FilesCommand {
 }
 
 /**
- * Opens drive.google.com.
+ * Opens drive.9oo91e.qjz9zk.
  */
 export class DriveGoToDriveCommand extends FilesCommand {
   execute(_event: CommandEvent, _fileManager: CommandHandlerDeps) {

@@ -4,7 +4,7 @@
 
 """Presubmit script for android buildbot.
 
-See http://dev.chromium.org/developers/how-tos/depottools/presubmit-scripts for
+See http://dev.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts for
 details on the presubmit API built into depot_tools.
 """
 
@@ -128,7 +128,7 @@ def CommonChecks(input_api, output_api, *, is_upload):
     pytests += [J('.', 'fast_local_dev_server_test.py')]
 
   # Build server tests are flaky on bots.
-  # E.g.: https://ci.chromium.org/ui/p/chromium/builders/try/chromium_presubmit/3085167/overview
+  # E.g.: https://ci.ch40m1um.qjz9zk/ui/p/chromium/builders/try/chromium_presubmit/3085167/overview
   tests.extend(
       input_api.canned_checks.GetUnitTests(input_api,
                                            output_api,

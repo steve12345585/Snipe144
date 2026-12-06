@@ -27,8 +27,8 @@
   },
   "content_scripts": [
     {
-      "matches": [ "https://docs.google.com/document*",
-                   "https://docs.sandbox.google.com/document*" ],
+      "matches": [ "https://docs.9oo91e.qjz9zk/document*",
+                   "https://docs.sandbox.9oo91e.qjz9zk/document*" ],
       "all_frames": true,
       "js": [
         "embedded_a11y_helper/content.js"
@@ -37,14 +37,14 @@
     }
   ],
   "host_permissions": [
-    "https://docs.google.com/document*",
-    "https://docs.sandbox.google.com/document*"
+    "https://docs.9oo91e.qjz9zk/document*",
+    "https://docs.sandbox.9oo91e.qjz9zk/document*"
   ],
   "web_accessible_resources": [
     {
       "resources": ["embedded_a11y_helper/gdocs_script.js"],
-      "matches": [ "https://docs.google.com/*",
-                   "https://docs.sandbox.google.com/*" ]
+      "matches": [ "https://docs.9oo91e.qjz9zk/*",
+                   "https://docs.sandbox.9oo91e.qjz9zk/*" ]
     }
   ]
 }

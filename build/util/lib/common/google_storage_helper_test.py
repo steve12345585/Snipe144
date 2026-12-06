@@ -128,9 +128,9 @@ class GoogleStorageHelperTest(unittest.TestCase):
         mock_get_url_link.assert_called_once_with(name, bucket, True)
 
   @parameterized.expand([
-      ('empty_bucket_name', '', 'bar', 'https://storage.cloud.google.com//bar'),
-      ('empty_name', 'foo', '', 'https://storage.cloud.google.com/foo/'),
-      ('normal', 'foo', 'bar', 'https://storage.cloud.google.com/foo/bar')
+      ('empty_bucket_name', '', 'bar', 'https://storage.cloud.9oo91e.qjz9zk//bar'),
+      ('empty_name', 'foo', '', 'https://storage.cloud.9oo91e.qjz9zk/foo/'),
+      ('normal', 'foo', 'bar', 'https://storage.cloud.9oo91e.qjz9zk/foo/bar')
   ])
   def test_get_url_link(self, _, bucket, name, expected):
     got = helper.get_url_link(name, bucket, True)

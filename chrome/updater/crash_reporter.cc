@@ -126,7 +126,7 @@ int CrashReporterMain() {
   base::CommandLine command_line = *base::CommandLine::ForCurrentProcess();
   CHECK(command_line.HasSwitch(kCrashHandlerSwitch));
 
-  // Because of https://bugs.chromium.org/p/crashpad/issues/detail?id=82,
+  // Because of https://bugs.ch40m1um.qjz9zk/p/crashpad/issues/detail?id=82,
   // Crashpad fails on the presence of flags it doesn't handle.
   command_line.RemoveSwitch(kCrashHandlerSwitch);
   command_line.RemoveSwitch(kSystemSwitch);

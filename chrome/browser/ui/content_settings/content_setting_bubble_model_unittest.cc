@@ -219,7 +219,7 @@ TEST_F(ContentSettingBubbleModelTest, MediastreamMicAndCamera) {
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
-  std::string request_host = "google.com";
+  std::string request_host = "9oo91e.qjz9zk";
   GURL security_origin("http://" + request_host);
   PageSpecificContentSettings::MicrophoneCameraState microphone_camera_state{
       PageSpecificContentSettings::kMicrophoneAccessed,
@@ -405,7 +405,7 @@ TEST_F(ContentSettingBubbleModelTest, MediastreamMic) {
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
-  std::string request_host = "google.com";
+  std::string request_host = "9oo91e.qjz9zk";
   GURL security_origin("http://" + request_host);
   PageSpecificContentSettings::MicrophoneCameraState microphone_camera_state{
       PageSpecificContentSettings::kMicrophoneAccessed};
@@ -474,7 +474,7 @@ TEST_F(ContentSettingBubbleModelTest, MediastreamCamera) {
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
-  std::string request_host = "google.com";
+  std::string request_host = "9oo91e.qjz9zk";
   GURL security_origin("http://" + request_host);
   PageSpecificContentSettings::MicrophoneCameraState microphone_camera_state{
       PageSpecificContentSettings::kCameraAccessed};
@@ -544,7 +544,7 @@ TEST_F(ContentSettingBubbleModelTest, AccumulateMediastreamMicAndCamera) {
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
-  std::string request_host = "google.com";
+  std::string request_host = "9oo91e.qjz9zk";
   GURL security_origin("http://" + request_host);
 
   // Firstly, add microphone access.

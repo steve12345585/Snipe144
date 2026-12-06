@@ -31,11 +31,11 @@ const char kHeartbeatGCMAppID[] = "com.google.chromeos.monitoring";
 
 // The default destination we send our GCM messages to.
 const char kHeartbeatGCMDestinationID[] = "1013309121859";
-const char kHeartbeatGCMSenderSuffix[] = "@google.com";
+const char kHeartbeatGCMSenderSuffix[] = "@9oo91e.qjz9zk";
 
 // Destination of upstream notification sign up message.
 const char kUpstreamNotificationSignUpDestinationID[] =
-    "https://gcm.googleapis.com/gcm/gcm.event_tracker";
+    "https://gcm.9oo91eapis.qjz9zk/gcm/gcm.event_tracker";
 
 // A bit mask, listening events of upstream notification.
 const char kUpstreamNotificationSignUpListeningEvents[] =
@@ -346,7 +346,7 @@ void HeartbeatScheduler::SendHeartbeat() {
   // time and we send a message with the same ID that we previously used, no
   // big deal (the new message will replace the old, which is the behavior we
   // want anyway, per:
-  // https://developer.chrome.com/apps/cloudMessaging#send_messages
+  // https://developer.ch40me.qjz9zk/apps/cloudMessaging#send_messages
   message.id =
       base::NumberToString(base::Time::NowFromSystemTime().ToInternalValue());
   message.data[kGcmMessageTypeKey] = kHeartbeatTypeValue;

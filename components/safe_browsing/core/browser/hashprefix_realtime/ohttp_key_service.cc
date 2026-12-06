@@ -79,10 +79,10 @@ constexpr net::NetworkTrafficAnnotationTag kOhttpKeyTrafficAnnotation =
     destination: GOOGLE_OWNED_SERVICE
     internal {
       contacts {
-        email: "xinghuilu@chromium.org"
+        email: "xinghuilu@ch40m1um.qjz9zk"
       }
       contacts {
-        email: "chrome-counter-abuse-alerts@google.com"
+        email: "chrome-counter-abuse-alerts@9oo91e.qjz9zk"
       }
     }
     user_data {
@@ -417,7 +417,7 @@ void OhttpKeyService::PopulateKeyFromPref() {
     // of Chrome that used a hardcoded URL. Treat it as such to avoid
     // unnecessary key fetches.
     static constexpr char kHardCodedKeyFetchUrl[] =
-        "https://safebrowsingohttpgateway.googleapis.com/v1/ohttp/"
+        "https://safebrowsingohttpgateway.9oo91eapis.qjz9zk/v1/ohttp/"
         "hpkekeyconfig";
     key_fetch_url = kHardCodedKeyFetchUrl;
     // TODO(crbug.com/461955661): Remove this entire if statement once the URL

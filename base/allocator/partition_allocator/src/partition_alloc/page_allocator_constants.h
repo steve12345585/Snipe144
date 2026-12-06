@@ -84,7 +84,7 @@ extern PageCharacteristics page_characteristics;
     !(defined(PR_SET_VMA) && defined(PR_SET_VMA_ANON_NAME))
 
 // The PR_SET_VMA* symbols are originally from
-// https://android.googlesource.com/platform/bionic/+/lollipop-release/libc/private/bionic_prctl.h
+// https://android.9oo91esource.qjz9zk/platform/bionic/+/lollipop-release/libc/private/bionic_prctl.h
 // and were subsequently added to mainline Linux in Jan 2022, see
 // https://github.com/torvalds/linux/commit/9a10064f5625d5572c3626c1516e0bebc6c9fe9b.
 //

@@ -102,7 +102,7 @@ PA_ALWAYS_INLINE void* PartitionTlsGet(PartitionTlsKey key) {
   // code, or pay the cost of saving/restoring it.
   //
   // Source:
-  // https://docs.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-tlsgetvalue
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-tlsgetvalue
   // "Functions that return indications of failure call SetLastError() when they
   // fail. They generally do not call SetLastError() when they succeed. The
   // TlsGetValue() function is an exception to this general rule. The

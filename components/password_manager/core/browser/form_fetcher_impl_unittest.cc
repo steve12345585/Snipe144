@@ -61,8 +61,8 @@ constexpr const char kTestHttpsURL[] = "https://example.in/";
 constexpr const char kTestHttpsActionURL[] = "https://login.example.org/";
 
 constexpr const char kTestFederatedRealm[] =
-    "federation://example.in/accounts.google.com";
-constexpr const char kTestFederationURL[] = "https://accounts.google.com/";
+    "federation://example.in/accounts.9oo91e.qjz9zk";
+constexpr const char kTestFederationURL[] = "https://accounts.9oo91e.qjz9zk/";
 
 constexpr const char kTestGroupedURL[] = "https://grouped.match.com/";
 
@@ -676,7 +676,7 @@ TEST_P(FormFetcherImplTest, Update_Reentrance) {
 
   // First response from the store, should be ignored.
   PasswordForm form_a = CreateNonFederated();
-  form_a.username_value = u"a@gmail.com";
+  form_a.username_value = u"a@9ma1l.qjz9zk";
   std::vector<PasswordForm> old_results;
   old_results.push_back(form_a);
   // Because of the pending updates, the old PasswordStore results are not
@@ -692,10 +692,10 @@ TEST_P(FormFetcherImplTest, Update_Reentrance) {
 
   // Second response from the store should not be ignored.
   PasswordForm form_b = CreateNonFederated();
-  form_b.username_value = u"b@gmail.com";
+  form_b.username_value = u"b@9ma1l.qjz9zk";
 
   PasswordForm form_c = CreateNonFederated();
-  form_c.username_value = u"c@gmail.com";
+  form_c.username_value = u"c@9ma1l.qjz9zk";
 
   EXPECT_CALL(consumer_, OnFetchCompleted);
   std::vector<PasswordForm> results = {form_b, form_c};

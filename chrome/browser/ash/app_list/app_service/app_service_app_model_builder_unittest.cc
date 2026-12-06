@@ -398,7 +398,7 @@ TEST_F(ExtensionAppTest, HideWebStore) {
 
   // Install a "web store" app.
   scoped_refptr<extensions::Extension> store =
-      MakeApp("webstore", "0.0", "http://google.com",
+      MakeApp("webstore", "0.0", "http://9oo91e.qjz9zk",
               std::string(extensions::kWebStoreAppId));
   registrar()->AddExtension(store.get());
 

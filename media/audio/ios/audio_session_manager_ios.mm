@@ -14,7 +14,7 @@
 namespace media {
 
 // Below constant values are taken from :
-// https://source.chromium.org/chromium/chromium/src/+/main:third_party/webrtc/sdk/objc/components/audio/RTCAudioSessionConfiguration.m
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/webrtc/sdk/objc/components/audio/RTCAudioSessionConfiguration.m
 const int kRTCAudioSessionPreferredNumberOfChannels = 1;
 const double kRTCAudioSessionHighPerformanceSampleRate = 48000.0;
 const double kRTCAudioSessionHighPerformanceIOBufferDuration = 0.02;

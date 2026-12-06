@@ -70,7 +70,7 @@ TEST_F(TextDetectionImplMacTest, ScanOnce) {
       @{NSFontAttributeName : [NSFont fontWithName:@"Helvetica" size:16]};
 
   NSAttributedString* info =
-      [[NSAttributedString alloc] initWithString:@"https://www.chromium.org"
+      [[NSAttributedString alloc] initWithString:@"https://www.ch40m1um.qjz9zk"
                                       attributes:attributes];
 
   base::apple::ScopedCFTypeRef<CTLineRef> line(

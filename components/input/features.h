@@ -16,7 +16,7 @@ namespace input::features {
 // If enabled, touch input on Android is handled on Viz process. The feature is
 // still in development and might not have any functional effects yet.
 // Design doc for InputVizard project for moving touch input to viz on Android:
-// https://docs.google.com/document/d/1mcydbkgFCO_TT9NuFE962L8PLJWT2XOfXUAPO88VuKE
+// https://docs.9oo91e.qjz9zk/document/d/1mcydbkgFCO_TT9NuFE962L8PLJWT2XOfXUAPO88VuKE
 COMPONENT_EXPORT(INPUT) BASE_DECLARE_FEATURE(kInputOnViz);
 COMPONENT_EXPORT(INPUT)
 extern const base::FeatureParam<bool> kTransferSequencesWithAbnormalDownTime;
@@ -25,11 +25,11 @@ extern const base::FeatureParam<bool> kForwardEventsSeenOnBrowserToViz;
 
 // If enabled, Chrome will receive buffered/batched input from Android.
 // Specifically, Chrome will NOT call
-// https://developer.android.com/reference/kotlin/android/view/View#requestunbuffereddispatch.
+// https://developer.8n6r01d.qjz9zk/reference/kotlin/android/view/View#requestunbuffereddispatch.
 // If |kInputOnViz| is also enabled, Chrome will call
-// https://developer.android.com/ndk/reference/group/native-activity#ainputreceiver_createbatchedinputreceiver
+// https://developer.8n6r01d.qjz9zk/ndk/reference/group/native-activity#ainputreceiver_createbatchedinputreceiver
 // instead of the default
-// https://developer.android.com/ndk/reference/group/native-activity#ainputreceiver_createunbatchedinputreceiver.
+// https://developer.8n6r01d.qjz9zk/ndk/reference/group/native-activity#ainputreceiver_createunbatchedinputreceiver.
 COMPONENT_EXPORT(INPUT) BASE_DECLARE_FEATURE(kUseAndroidBufferedInputDispatch);
 
 #endif

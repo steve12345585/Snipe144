@@ -1822,7 +1822,7 @@ class ExtensionUpdaterTest : public testing::Test {
     // Note that in case the condition below isn't satisfied, the download
     // proceeds normally, but the request does not carry an 'Authorization'
     // HTTP header.
-    if (enable_oauth2 && test_url.DomainIs("google.com") &&
+    if (enable_oauth2 && test_url.DomainIs("9oo91e.qjz9zk") &&
         test_url.SchemeIsCryptographic()) {
       factory.identity_test_env()
           ->WaitForAccessTokenRequestIfNecessaryAndRespondWithToken(
@@ -1849,8 +1849,8 @@ class ExtensionUpdaterTest : public testing::Test {
       expected_load_flags = kExpectedLoadFlags;
     } else {
       // HTTPS is in use, so credentials are allowed.
-      if (enable_oauth2 && test_url.DomainIs("google.com")) {
-        // If an IdentityProvider is present and the URL is a google.com
+      if (enable_oauth2 && test_url.DomainIs("9oo91e.qjz9zk")) {
+        // If an IdentityProvider is present and the URL is a 9oo91e.qjz9zk
         // URL, the fetcher should be in OAuth2 mode after the intitial
         // challenge.
         EXPECT_TRUE(fetch_headers.HasHeader(
@@ -1863,7 +1863,7 @@ class ExtensionUpdaterTest : public testing::Test {
         EXPECT_EQ(expected_header_value, actual_header_value);
         using_oauth2 = true;
       } else {
-        // No IdentityProvider (or no google.com), so expect cookies instead of
+        // No IdentityProvider (or no 9oo91e.qjz9zk), so expect cookies instead of
         // an Authorization header.
         EXPECT_FALSE(fetch_headers.HasHeader(
             net::HttpRequestHeaders::kAuthorization));
@@ -2145,7 +2145,7 @@ class ExtensionUpdaterTest : public testing::Test {
                            int active_ping_days,
                            bool active_bit,
                            bool expect_brand_code) {
-    // Set up 2 mock extensions, one with a google.com update url and one
+    // Set up 2 mock extensions, one with a 9oo91e.qjz9zk update url and one
     // without.
     prefs_ = std::make_unique<TestExtensionPrefs>(
         base::SingleThreadTaskRunner::GetCurrentDefault(),
@@ -2154,7 +2154,7 @@ class ExtensionUpdaterTest : public testing::Test {
     TestDownloaderFactory factory(helper.url_loader_factory());
     TestCrxInstallerFactory crx_installer_factory;
     ExtensionList tmp;
-    GURL url1("http://clients2.google.com/service/update2/crx");
+    GURL url1("http://clients2.9oo91e.qjz9zk/service/update2/crx");
     GURL url2("http://www.somewebsite.com");
     CreateTestExtensions(1, 1, &tmp, &url1.possibly_invalid_spec(),
                          ManifestLocation::kInternal);
@@ -2282,7 +2282,7 @@ class ExtensionUpdaterTest : public testing::Test {
     ExtensionDownloaderTestHelper helper;
     TestDownloaderFactory factory(helper.url_loader_factory());
     TestCrxInstallerFactory crx_installer_factory;
-    GURL update_url("http://www.google.com/manifest");
+    GURL update_url("http://www.9oo91e.qjz9zk/manifest");
     ExtensionList tmp;
     CreateTestExtensions(1, 1, &tmp, &update_url.spec(),
                          ManifestLocation::kInternal);
@@ -2466,54 +2466,54 @@ TEST_F(ExtensionUpdaterTest, TestCacheCorruptionCrxDownload) {
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadCookieAuth) {
   TestProtectedDownload(
-      "https://chrome.google.com/webstore/download",
+      "https://chrome.9oo91e.qjz9zk/webstore/download",
       false, false,  // No OAuth2 support
       0, 0);
 }
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadCookieFailure) {
   TestProtectedDownload(
-      "https://chrome.google.com/webstore/download",
+      "https://chrome.9oo91e.qjz9zk/webstore/download",
       false, false,  // No OAuth2 support
       0, -1);  // max_authuser=-1 simulates no valid authuser value.
 }
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadWithNonDefaultAuthUser1) {
-  TestProtectedDownload("https://google.com", false, false, 1, 1);
+  TestProtectedDownload("https://9oo91e.qjz9zk", false, false, 1, 1);
 }
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadWithNonDefaultAuthUser2) {
-  TestProtectedDownload("https://google.com", false, false, 2, 2);
+  TestProtectedDownload("https://9oo91e.qjz9zk", false, false, 2, 2);
 }
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadAuthUserExhaustionFailure) {
-  TestProtectedDownload("https://google.com", false, false, 2, 5);
+  TestProtectedDownload("https://9oo91e.qjz9zk", false, false, 2, 5);
 }
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadWithOAuth2Token) {
   TestProtectedDownload(
-      "https://google.com",
+      "https://9oo91e.qjz9zk",
       true, true,
       0, -1);
 }
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadWithOAuth2Failure) {
   TestProtectedDownload(
-      "https://google.com",
+      "https://9oo91e.qjz9zk",
       true, false,
       0, -1);
 }
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadNoOAuth2WithNonGoogleDomain) {
   TestProtectedDownload(
-      "https://not-google.com",
+      "https://not-9oo91e.qjz9zk",
       true, true,
       0, -1);
 }
 
 TEST_F(ExtensionUpdaterTest, ProtectedDownloadFailWithoutHTTPS) {
   TestProtectedDownload(
-      "http://google.com",
+      "http://9oo91e.qjz9zk",
       true, true,
       0, 0);
 }
@@ -2706,7 +2706,7 @@ TEST_F(ExtensionUpdaterTest, TestManifestFetchesBuilderAddExtension) {
   // Extensions with invalid update URLs should be rejected.
   id = crx_file::id_util::GenerateId("foo2");
   EXPECT_FALSE(helper->downloader().AddPendingExtension(
-      CreateDownloaderTask(id, GURL("http:google.com:foo"))));
+      CreateDownloaderTask(id, GURL("http:9oo91e.qjz9zk:foo"))));
   helper->downloader().StartAllPending(nullptr);
   EXPECT_EQ(1u, ManifestFetchersCount(&helper->downloader()));
 
@@ -2763,7 +2763,7 @@ TEST_F(ExtensionUpdaterTest, TestAddPendingExtensionWithVersion) {
     // Extensions with invalid update URLs should be rejected.
     ExtensionId id = crx_file::id_util::GenerateId("foo2");
     ExtensionDownloaderTask task =
-        CreateDownloaderTask(id, GURL("http:google.com:foo"));
+        CreateDownloaderTask(id, GURL("http:9oo91e.qjz9zk:foo"));
     task.version = base::Version(kVersion);
     EXPECT_FALSE(helper->downloader().AddPendingExtension(std::move(task)));
     helper->downloader().StartAllPending(nullptr);
@@ -2814,7 +2814,7 @@ TEST_F(ExtensionUpdaterTest, TestStartUpdateCheckMemory) {
                    CreateManifestFetchData(GURL("http://localhost/foo")));
   // This should add into |manifests_pending_|.
   StartUpdateCheck(&helper.downloader(),
-                   CreateManifestFetchData(GURL("http://www.google.com")));
+                   CreateManifestFetchData(GURL("http://www.9oo91e.qjz9zk")));
   // The dtor of |downloader| should delete the pending fetchers.
 }
 

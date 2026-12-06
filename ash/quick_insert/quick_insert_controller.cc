@@ -97,7 +97,7 @@ constexpr float kCapsLockRatioThresholdForTop = 0.8;
 constexpr float kCapsLockRatioThresholdForBottom = 0.2;
 
 constexpr std::string_view kSupportUrl =
-    "https://support.google.com/chromebook?p=dugong";
+    "https://support.9oo91e.qjz9zk/chromebook?p=dugong";
 
 ui::TextInputClient* GetFocusedTextInputClient() {
   const ui::InputMethod* input_method =

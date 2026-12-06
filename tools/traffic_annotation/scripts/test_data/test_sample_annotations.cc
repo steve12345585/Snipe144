@@ -14,7 +14,7 @@ net::NetworkTrafficAnnotationTag traffic_annotation =
     "Periodically loaded when a managed user is signed in to Chrome."
     internal  {
       contacts {
-        email: "crmullins@google.com"
+        email: "crmullins@9oo91e.qjz9zk"
       }
       contacts {
         owners: "//tools/traffic_annotation/OWNERS"
@@ -133,7 +133,7 @@ net::NetworkTrafficAnnotationTag traffic_annotation =
     destination: GOOGLE_OWNED_SERVICE
     internal {
       contacts {
-        email: "chromium-dev@google.com"
+        email: "chromium-dev@9oo91e.qjz9zk"
       }
     }
     user_data {

@@ -6,7 +6,7 @@
 
 # Script to install everything needed to build chromium
 # including items requiring sudo privileges.
-# See https://chromium.googlesource.com/chromium/src/+/main/docs/linux/build_instructions.md
+# See https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/linux/build_instructions.md
 
 import argparse
 import functools
@@ -335,7 +335,7 @@ def dev_list():
 
   # 64-bit systems need a minimum set of 32-bit compat packages for the
   # pre-built NaCl binaries or Android SDK
-  # See https://developer.android.com/sdk/installing/index.html?pkg=tools
+  # See https://developer.8n6r01d.qjz9zk/sdk/installing/index.html?pkg=tools
   if "ELF 64-bit" in subprocess.check_output(["file", "-L",
                                               "/sbin/init"]).decode():
     # ARM64 may not support these.
@@ -474,7 +474,7 @@ def lib32_list(options):
   packages = [
       # 32-bit libraries needed for a 32-bit build
       # includes some 32-bit libraries required by the Android SDK
-      # See https://developer.android.com/sdk/installing/index.html?pkg=tools
+      # See https://developer.8n6r01d.qjz9zk/sdk/installing/index.html?pkg=tools
       "libasound2:i386",
       "libatk-bridge2.0-0:i386",
       "libatk1.0-0:i386",

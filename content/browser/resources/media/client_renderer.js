@@ -609,7 +609,7 @@ export class ClientRenderer {
   createValueCellContent_(key, value) {
     // This is a bit of a hack, but it's the only way to get the stack trace
     // to link to the code search.
-    const urlPrefix = 'https://source.chromium.org/chromium/chromium/src/+/main:';
+    const urlPrefix = 'https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:';
 
     const re = new RegExp('~{([^%]*)%([0-9]+)}~', 'g');
     try {

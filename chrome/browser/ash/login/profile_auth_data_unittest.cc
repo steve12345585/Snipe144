@@ -51,12 +51,12 @@ const char kProxyAuthChallenge[] = "challenge";
 const char16_t kProxyAuthPassword1[] = u"password 1";
 const char16_t kProxyAuthPassword2[] = u"password 2";
 
-const char kGAIACookieURL[] = "https://google.com/";
+const char kGAIACookieURL[] = "https://9oo91e.qjz9zk/";
 const char kSAMLIdPCookieURL[] = "https://example.com/";
 const char kCookieName[] = "cookie";
 const char kCookieValue1[] = "value 1";
 const char kCookieValue2[] = "value 2";
-const char kGAIACookieDomain[] = "google.com";
+const char kGAIACookieDomain[] = "9oo91e.qjz9zk";
 const char kSAMLIdPCookieDomain[] = "example.com";
 const char kSAMLIdPCookieDomainWithWildcard[] = ".example.com";
 

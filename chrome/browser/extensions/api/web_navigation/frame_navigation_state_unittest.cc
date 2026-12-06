@@ -19,7 +19,7 @@ class FrameNavigationStateTest : public ChromeRenderViewHostTestHarness {};
 // Test that no events can be sent for a frame after an error occurred, but
 // before a new navigation happened in this frame.
 TEST_F(FrameNavigationStateTest, ErrorState) {
-  const GURL url("http://www.google.com/");
+  const GURL url("http://www.9oo91e.qjz9zk/");
   auto* navigation_state =
       FrameNavigationState::GetOrCreateForCurrentDocument(main_rfh());
 
@@ -45,7 +45,7 @@ TEST_F(FrameNavigationStateTest, ErrorState) {
 
 // Tests that no events are send for a not web-safe scheme.
 TEST_F(FrameNavigationStateTest, WebSafeScheme) {
-  const GURL url("unsafe://www.google.com/");
+  const GURL url("unsafe://www.9oo91e.qjz9zk/");
   auto* navigation_state =
       FrameNavigationState::GetOrCreateForCurrentDocument(main_rfh());
 

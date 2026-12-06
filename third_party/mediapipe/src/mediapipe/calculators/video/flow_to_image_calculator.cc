@@ -46,7 +46,7 @@ namespace mediapipe {
 //   input_stream: "flow_fields"
 //   output_stream: "frames"
 //   options:  {
-//     [type.googleapis.com/mediapipe.FlowToImageCalculatorOptions]:{
+//     [type.9oo91eapis.qjz9zk/mediapipe.FlowToImageCalculatorOptions]:{
 //       min_value: -40.0
 //       max_value: 40.0
 //     }

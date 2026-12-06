@@ -212,7 +212,7 @@ TEST_F(ManifestProtocolHandlersTest, InvalidProtocolHandler) {
             {
               "protocol": "glsearch",
               "name": "Testing handler",
-              "uriTemplate": "https://www.google.com/search?q=%s"
+              "uriTemplate": "https://www.9oo91e.qjz9zk/search?q=%s"
             }
           ])",
           {errors::kProtocolHandlerSchemeNotInSafeList},
@@ -223,7 +223,7 @@ TEST_F(ManifestProtocolHandlersTest, InvalidProtocolHandler) {
             {
               "protocol": "glsearch",
               "name": "",
-              "uriTemplate": "https://www.google.com/search?q=%s"
+              "uriTemplate": "https://www.9oo91e.qjz9zk/search?q=%s"
             }
           ])",
           {errors::kProtocolHandlerEmptyName,
@@ -235,7 +235,7 @@ TEST_F(ManifestProtocolHandlersTest, InvalidProtocolHandler) {
             {
               "protocol": "https",
               "name": "Testing handler",
-              "uriTemplate": "https://www.google.com/search?q=%s"
+              "uriTemplate": "https://www.9oo91e.qjz9zk/search?q=%s"
             }
           ])",
           {errors::kProtocolHandlerSchemeNotInSafeList},
@@ -246,7 +246,7 @@ TEST_F(ManifestProtocolHandlersTest, InvalidProtocolHandler) {
             {
               "protocol": "ssh",
               "name": "Testing handler",
-              "uriTemplate": "https://www.google.com/search"
+              "uriTemplate": "https://www.9oo91e.qjz9zk/search"
             }
           ])",
           {errors::kProtocolHandlerUrlTokenMissing},

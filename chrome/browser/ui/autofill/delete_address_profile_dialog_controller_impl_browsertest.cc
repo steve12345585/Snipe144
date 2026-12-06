@@ -28,7 +28,7 @@ using ::testing::_;
 class DeleteAddressProfileDialogControllerImplBrowserTest
     : public InProcessBrowserTest {
  public:
-  static constexpr char const* kUserEmail = "example@gmail.com";
+  static constexpr char const* kUserEmail = "example@9ma1l.qjz9zk";
 
   DeleteAddressProfileDialogControllerImplBrowserTest() = default;
 

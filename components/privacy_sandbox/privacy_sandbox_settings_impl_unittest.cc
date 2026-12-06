@@ -2400,25 +2400,25 @@ namespace {
 constexpr char kAttestationFailedTemplate[] =
     "Attestation check for Shared Storage on %s failed.\nReturned status %d; "
     "see `PrivacySandboxSettingsImpl::Status` at "
-    "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/"
+    "https://chromium.9oo91esource.qjz9zk/chromium/src/+/refs/heads/main/"
     "components/privacy_sandbox/privacy_sandbox_settings_impl.h.";
 
 constexpr char kSiteSettingsTemplate[] =
     "Site access settings returned status %d for accessing origin "
     "%s and top-frame origin %s; see `PrivacySandboxSettingsImpl::Status` at "
-    "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/"
+    "https://chromium.9oo91esource.qjz9zk/chromium/src/+/refs/heads/main/"
     "components/privacy_sandbox/privacy_sandbox_settings_impl.h.";
 
 constexpr char kSandboxRestrictedTemplate[] =
     "Privacy Sandbox settings returned status %d; see "
     "`PrivacySandboxSettingsImpl::Status` at "
-    "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/"
+    "https://chromium.9oo91esource.qjz9zk/chromium/src/+/refs/heads/main/"
     "components/privacy_sandbox/privacy_sandbox_settings_impl.h.";
 
 constexpr char kSelectUrlTemplate[] =
     "M1 measurement settings returned status %d for accessing origin "
     "%s and top-frame origin %s; see `PrivacySandboxSettingsImpl::Status` at "
-    "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/"
+    "https://chromium.9oo91esource.qjz9zk/chromium/src/+/refs/heads/main/"
     "components/privacy_sandbox/privacy_sandbox_settings_impl.h.";
 
 class PrivacySandboxSettingsSharedStorageDebugTest

@@ -438,7 +438,7 @@ uint32_t g_accessibility_reset_token = 0;
 // WebView, Fuchsia web.ContextProvider and CastOS content shell.
 bool g_allow_injecting_javascript = false;
 
-const char kDotGoogleDotCom[] = ".google.com";
+const char kDotGoogleDotCom[] = ".9oo91e.qjz9zk";
 
 const char kCrashReportingGroupName[] = "crash-reporting";
 
@@ -1038,7 +1038,7 @@ bool ValidateUnfencedTopNavigation(
         "The frame attempting navigation of the top-level window is "
         "sandboxed with the 'allow-top-navigation-by-user-activation' "
         "flag, but has no user activation (aka gesture). See "
-        "https://www.chromestatus.com/feature/5629582019395584.");
+        "https://www.ch40mestatus.qjz9zk/feature/5629582019395584.");
     return false;
   }
 
@@ -4045,7 +4045,7 @@ void RenderFrameHostImpl::InitializePolicyContainerHost(
     // COOP, COEP and DIP are used to determine the SiteInstance. It means that
     // if SiteInstance has been inherited, COOP,COEP and DIP  must also be
     // inherited to avoid creating inconsistencies. See:
-    // https://chromium-review.googlesource.com/c/chromium/src/+/3645368
+    // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3645368
     //
     // TODO(crbug.com/40849161): What makes sense for GuestView?
     const PolicyContainerPolicies& parent_policies =
@@ -9679,7 +9679,7 @@ void RenderFrameHostImpl::OpenURL(blink::mojom::OpenURLParamsPtr params) {
   RenderFrameHostOwner* owner = owner_;
   // Inactive documents are not allowed to initiate navigations.
   // Also, see a similar check in RenderFrameHostImpl::BeginNavigation at
-  // https://source.chromium.org/chromium/chromium/src/+/main:content/browser/renderer_host/render_frame_host_impl.cc;l=7761-7769;drc=6dc39d60fea45c003424272efdb4c366119a9d7f
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:content/browser/renderer_host/render_frame_host_impl.cc;l=7761-7769;drc=6dc39d60fea45c003424272efdb4c366119a9d7f
   if (!owner) {
     return;
   }
@@ -12730,7 +12730,7 @@ void RenderFrameHostImpl::CommitNavigation(
     // Set up the keepalive loader factory. It is used to proxy the keepalive
     // requests, i.e. fetch(..., {keepalive: true}), via the browser process.
     // See
-    // https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY/edit
+    // https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY/edit
     // Note that this loader does not depend on
     // `subresource_proxying_loader_factory_for_renderer`.
     //
@@ -12755,7 +12755,7 @@ void RenderFrameHostImpl::CommitNavigation(
     // Set up the fetchlater loader factory. It is used to proxy FetchLater
     // requests via the browser process.
     // See
-    // https://docs.google.com/document/d/1U8XSnICPY3j-fjzG35UVm6zjwL6LvX6ETU3T8WrzLyQ/edit
+    // https://docs.9oo91e.qjz9zk/document/d/1U8XSnICPY3j-fjzG35UVm6zjwL6LvX6ETU3T8WrzLyQ/edit
     mojo::PendingAssociatedRemote<blink::mojom::FetchLaterLoaderFactory>
         fetch_later_loader_factory;
     if (subresource_proxying_factory_bundle &&
@@ -18390,7 +18390,7 @@ void RenderFrameHostImpl::SetLifecycleState(LifecycleStateImpl new_state) {
   static const base::NoDestructor<base::StateTransitions<LifecycleStateImpl>>
       allowed_transitions(
           // For a graph of state transitions, see
-          // https://chromium.googlesource.com/chromium/src/+/HEAD/docs/render-frame-host-lifecycle-state.png
+          // https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/render-frame-host-lifecycle-state.png
           // To update the graph, see the corresponding .gv file.
 
           // RenderFrameHost is only set speculative during its creation and no

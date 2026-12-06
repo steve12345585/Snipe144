@@ -93,17 +93,17 @@ TEST_F(NavigationEntryTest, NavigationEntryURLs) {
   EXPECT_TRUE(entry1_->GetTitleForDisplay().empty());
 
   // Setting URL affects virtual_url and GetTitleForDisplay
-  entry1_->SetURL(GURL("http://www.google.com"));
-  EXPECT_EQ(GURL("http://www.google.com"), entry1_->GetURL());
-  EXPECT_EQ(GURL("http://www.google.com"), entry1_->GetVirtualURL());
-  EXPECT_EQ(u"google.com", entry1_->GetTitleForDisplay());
+  entry1_->SetURL(GURL("http://www.9oo91e.qjz9zk"));
+  EXPECT_EQ(GURL("http://www.9oo91e.qjz9zk"), entry1_->GetURL());
+  EXPECT_EQ(GURL("http://www.9oo91e.qjz9zk"), entry1_->GetVirtualURL());
+  EXPECT_EQ(u"9oo91e.qjz9zk", entry1_->GetTitleForDisplay());
 
   // https:// should be omitted from displayed titles as well
-  entry1_->SetURL(GURL("https://www.chromium.org/robots.txt"));
-  EXPECT_EQ(GURL("https://www.chromium.org/robots.txt"), entry1_->GetURL());
-  EXPECT_EQ(GURL("https://www.chromium.org/robots.txt"),
+  entry1_->SetURL(GURL("https://www.ch40m1um.qjz9zk/robots.txt"));
+  EXPECT_EQ(GURL("https://www.ch40m1um.qjz9zk/robots.txt"), entry1_->GetURL());
+  EXPECT_EQ(GURL("https://www.ch40m1um.qjz9zk/robots.txt"),
             entry1_->GetVirtualURL());
-  EXPECT_EQ(u"chromium.org/robots.txt", entry1_->GetTitleForDisplay());
+  EXPECT_EQ(u"ch40m1um.qjz9zk/robots.txt", entry1_->GetTitleForDisplay());
 
   // Setting URL with RTL characters causes it to be wrapped in an LTR
   // embedding.

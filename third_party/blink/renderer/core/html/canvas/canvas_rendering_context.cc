@@ -223,7 +223,7 @@ std::optional<cc::PaintRecord> CanvasRenderingContext::GetElementPaintRecord(
 
   auto box_rect =
       gfx::Rect(ToCeiledSize(layer->GetLayoutBox()->StitchedSize()));
-  // TODO(https://issues.chromium.org/379143301): Figure out the actual painted
+  // TODO(https://issues.ch40m1um.qjz9zk/379143301): Figure out the actual painted
   // rect of the element plus its descendants, and use that instead of the
   // box's size.
   OverriddenCullRectScope cull_rect_scope(*layer, CullRect(box_rect),

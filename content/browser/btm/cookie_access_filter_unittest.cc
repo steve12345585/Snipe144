@@ -31,7 +31,7 @@ TEST(CookieAccessType, BitwiseOrOperator) {
 
 TEST(CookieAccessFilter, NoAccesses) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
 
   std::vector<BtmDataAccessType> result;
@@ -42,7 +42,7 @@ TEST(CookieAccessFilter, NoAccesses) {
 
 TEST(CookieAccessFilter, OneRead_Former) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kRead);
 
@@ -54,7 +54,7 @@ TEST(CookieAccessFilter, OneRead_Former) {
 
 TEST(CookieAccessFilter, OneRead_Latter) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url2, CookieOperation::kRead);
 
@@ -66,7 +66,7 @@ TEST(CookieAccessFilter, OneRead_Latter) {
 
 TEST(CookieAccessFilter, OneWrite) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url2, CookieOperation::kChange);
 
@@ -78,7 +78,7 @@ TEST(CookieAccessFilter, OneWrite) {
 
 TEST(CookieAccessFilter, UnexpectedURL) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(GURL("http://other.com"), CookieOperation::kRead);
 
@@ -90,7 +90,7 @@ TEST(CookieAccessFilter, UnexpectedURL) {
 
 TEST(CookieAccessFilter, TwoReads) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kRead);
   filter.AddAccess(url2, CookieOperation::kRead);
@@ -103,7 +103,7 @@ TEST(CookieAccessFilter, TwoReads) {
 
 TEST(CookieAccessFilter, CoalesceReadBeforeWrite) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kRead);
   filter.AddAccess(url1, CookieOperation::kChange);
@@ -117,7 +117,7 @@ TEST(CookieAccessFilter, CoalesceReadBeforeWrite) {
 
 TEST(CookieAccessFilter, CoalesceReadBeforeWrite_Repeated) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kRead);
   filter.AddAccess(url1, CookieOperation::kChange);
@@ -132,7 +132,7 @@ TEST(CookieAccessFilter, CoalesceReadBeforeWrite_Repeated) {
 
 TEST(CookieAccessFilter, CoalesceWrites) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kChange);
   filter.AddAccess(url1, CookieOperation::kChange);
@@ -146,7 +146,7 @@ TEST(CookieAccessFilter, CoalesceWrites) {
 
 TEST(CookieAccessFilter, CoalesceWrites_Repeated) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kChange);
   filter.AddAccess(url1, CookieOperation::kChange);
@@ -161,7 +161,7 @@ TEST(CookieAccessFilter, CoalesceWrites_Repeated) {
 
 TEST(CookieAccessFilter, CoalesceReads) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kRead);
   filter.AddAccess(url1, CookieOperation::kRead);
@@ -175,7 +175,7 @@ TEST(CookieAccessFilter, CoalesceReads) {
 
 TEST(CookieAccessFilter, CoalesceReads_Repeated) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kRead);
   filter.AddAccess(url1, CookieOperation::kRead);
@@ -190,7 +190,7 @@ TEST(CookieAccessFilter, CoalesceReads_Repeated) {
 
 TEST(CookieAccessFilter, CoalesceWriteBeforeRead) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kChange);
   filter.AddAccess(url1, CookieOperation::kRead);
@@ -204,7 +204,7 @@ TEST(CookieAccessFilter, CoalesceWriteBeforeRead) {
 
 TEST(CookieAccessFilter, CoalesceWriteBeforeRead_Repeated) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kChange);
   filter.AddAccess(url1, CookieOperation::kRead);
@@ -219,7 +219,7 @@ TEST(CookieAccessFilter, CoalesceWriteBeforeRead_Repeated) {
 
 TEST(CookieAccessFilter, SameURLTwiceWithDifferentAccessTypes) {
   GURL url1("http://example.com");
-  GURL url2("http://google.com");
+  GURL url2("http://9oo91e.qjz9zk");
   CookieAccessFilter filter;
   filter.AddAccess(url1, CookieOperation::kChange);
   filter.AddAccess(url2, CookieOperation::kRead);

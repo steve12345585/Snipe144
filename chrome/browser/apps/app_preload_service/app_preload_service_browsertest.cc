@@ -58,7 +58,7 @@ class AppPreloadServiceBrowserTest : public InProcessBrowserTest {
         ash::switches::kAlmanacApiUrl, https_server()->GetURL("/").spec());
 
     // Icon URLs should remap to the test server.
-    host_resolver()->AddRule("meltingpot.googleusercontent.com", "127.0.0.1");
+    host_resolver()->AddRule("meltingpot.9oo91eusercontent.qjz9zk", "127.0.0.1");
   }
 
   void TearDown() override {
@@ -87,7 +87,7 @@ class AppPreloadServiceBrowserTest : public InProcessBrowserTest {
   }
 
   std::string AddIconToManifest(const std::string& manifest_template) {
-    GURL icon_url = https_server()->GetURL("meltingpot.googleusercontent.com",
+    GURL icon_url = https_server()->GetURL("meltingpot.9oo91eusercontent.qjz9zk",
                                            "/web_apps/blue-192.png");
     constexpr char kIconsBlock[] = R"([{
         "src": "$1",

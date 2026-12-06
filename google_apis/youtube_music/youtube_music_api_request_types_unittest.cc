@@ -23,17 +23,17 @@ constexpr char kTestJson[] = R"(
     "status": "INVALID_REQUEST",
     "details": [
     {
-      "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+      "@type": "type.9oo91eapis.qjz9zk/google.rpc.ErrorInfo",
       "reason": "INVALID_REQUEST",
-      "domain": "googleapis.com",
+      "domain": "9oo91eapis.qjz9zk",
       "metadata": {
         "method": "google.youtube.mediaconnect.v1.TrackService.DownloadTrack",
-        "service": "youtubemediaconnect.googleapis.com",
+        "service": "youtubemediaconnect.9oo91eapis.qjz9zk",
         "mediaConnectError": "UPDATE_REQUIRED"
       }
     },
     {
-      "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+      "@type": "type.9oo91eapis.qjz9zk/google.rpc.LocalizedMessage",
       "locale": "en-US",
       "message": "Upgrade to a newer version of YouTube Music."
     }

@@ -28,7 +28,7 @@ class VideoBitrateSuggester {
  private:
   // NOTE: the exponential algorithm is currently undergoing an experiment
   // versus the legacy implementation.
-  // TODO(https://issuetracker.google.com/302584587): determine if new algorithm
+  // TODO(https://issuetracker.9oo91e.qjz9zk/302584587): determine if new algorithm
   // is more effective.
   void UpdateSuggestionUsingExponentialAlgorithm();
   void UpdateSuggestionUsingLinearAlgorithm();

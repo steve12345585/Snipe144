@@ -46,7 +46,7 @@ constexpr auto kLobsterTrafficAnnotation =
           "Quick Insert and select Inline Image option."
         internal {
           contacts {
-            email: "e14s-eng@google.com"
+            email: "e14s-eng@9oo91e.qjz9zk"
           }
         }
         user_data {

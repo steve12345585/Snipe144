@@ -50,12 +50,12 @@ def convert_diag_to_cs(diag: Dict[str, Any]) -> str:
 
   sha = git_rev_parse_head(get_src_path() / path)
 
-  # https://source.chromium.org/chromium/chromium/src/+/main:apps/app_restore_service.cc
+  # https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:apps/app_restore_service.cc
   sha_and_path = f'{sha}:{path}'
   return {
       'name':
       name,
-      'path': ('https://source.chromium.org/chromium/chromium/src/+/'
+      'path': ('https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/'
                f'{sha}:{path};l={line}'),
       'replacement':
       replacement

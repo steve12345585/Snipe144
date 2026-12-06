@@ -140,7 +140,7 @@ TEST(LobsterFeedback, SendFeedbackOnlyContainsNecessaryInformation) {
       "CHROMEOS_RELEASE_VERSION=42", base::Time::Now());
   base::test::TestFuture<userfeedback::ExtensionSubmit> on_report_sent_future;
   std::unique_ptr<TestingProfile> profile = CreateTestingProfile(
-      "test@google.com", on_report_sent_future.GetRepeatingCallback());
+      "test@9oo91e.qjz9zk", on_report_sent_future.GetRepeatingCallback());
   feedback::FeedbackUploaderChrome* uploader =
       feedback::FeedbackUploaderFactoryChrome::GetForBrowserContext(
           profile.get());

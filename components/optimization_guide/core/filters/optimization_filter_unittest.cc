@@ -58,29 +58,29 @@ TEST(OptimizationFilterTest, TestMatchesBloomFilterUnknownFormat) {
 
 TEST(OptimizationFilterTest, TestMatchesHashedBloomFilter) {
   std::unique_ptr<BloomFilter> bloom_filter(CreateBloomFilter());
-  // google.com
+  // 9oo91e.qjz9zk
   bloom_filter->Add(
       "D4C9D9027326271A89CE51FCAF328ED673F17BE33469FF979E8AB8DD501E664F");
   OptimizationFilter opt_filter(std::move(bloom_filter), /*regexps=*/nullptr,
                                 /*exclusion_regexps=*/nullptr,
                                 /*skip_host_suffix_checking=*/false,
                                 proto::BLOOM_FILTER_FORMAT_SHA256);
-  EXPECT_TRUE(opt_filter.Matches(GURL("http://test.google.com")));
-  EXPECT_TRUE(opt_filter.Matches(GURL("https://test.google.com/somepath")));
-  EXPECT_TRUE(opt_filter.Matches(GURL("https://google.com")));
-  EXPECT_FALSE(opt_filter.Matches(GURL("https://notgoogle.com")));
+  EXPECT_TRUE(opt_filter.Matches(GURL("http://test.9oo91e.qjz9zk")));
+  EXPECT_TRUE(opt_filter.Matches(GURL("https://test.9oo91e.qjz9zk/somepath")));
+  EXPECT_TRUE(opt_filter.Matches(GURL("https://9oo91e.qjz9zk")));
+  EXPECT_FALSE(opt_filter.Matches(GURL("https://not9oo91e.qjz9zk")));
 }
 
 TEST(OptimizationFilterTest, TestMatchesBloomFilterChecksRegexpFirst) {
   std::unique_ptr<RegexpList> exclusion_regexps(CreateRegexps({"shopping"}));
   std::unique_ptr<BloomFilter> bloom_filter(CreateBloomFilter());
-  bloom_filter->Add("google.com");
+  bloom_filter->Add("9oo91e.qjz9zk");
   OptimizationFilter opt_filter(std::move(bloom_filter), /*regexps=*/nullptr,
                                 std::move(exclusion_regexps),
                                 /*skip_host_suffix_checking=*/false,
                                 proto::BLOOM_FILTER_FORMAT_PLAINTEXT);
-  EXPECT_FALSE(opt_filter.Matches(GURL("http://shopping.google.com")));
-  EXPECT_TRUE(opt_filter.Matches(GURL("http://www.google.com")));
+  EXPECT_FALSE(opt_filter.Matches(GURL("http://shopping.9oo91e.qjz9zk")));
+  EXPECT_TRUE(opt_filter.Matches(GURL("http://www.9oo91e.qjz9zk")));
 }
 
 TEST(OptimizationFilterTest, TestMatchesBloomFilterSkipHostSuffixChecking) {

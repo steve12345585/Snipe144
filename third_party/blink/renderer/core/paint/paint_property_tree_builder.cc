@@ -875,7 +875,7 @@ void FragmentPaintPropertyTreeBuilder::UpdateStickyTranslation(
           // gfx::Vector2dF rounds differently than PhysicalOffset at
           // half-integral negative values. This hack works around that
           // situation.
-          // See https://issues.chromium.org/issues/401693546#comment6
+          // See https://issues.ch40m1um.qjz9zk/issues/401693546#comment6
           //
           // TODO(crbug.com/404418768 ): Remove this in favor of applying the
           // same rounding logic (round up instead of away from 0) for our

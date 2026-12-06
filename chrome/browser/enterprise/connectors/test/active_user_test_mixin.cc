@@ -37,7 +37,7 @@ void ActiveUserTestMixin::SetFakeCookieValue() {
 
   ASSERT_TRUE(ui_test_utils::NavigateToURL(
       test_->browser(),
-      test_server_->GetURL("accounts.google.com",
+      test_server_->GetURL("accounts.9oo91e.qjz9zk",
                            "/oauth/multilogin/?source=ChromiumBrowser")));
 
   run_loop.Run();
@@ -45,7 +45,7 @@ void ActiveUserTestMixin::SetFakeCookieValue() {
 
 void ActiveUserTestMixin::SetUp() {
   test_server_->SetCertHostnames(
-      {"m.google.com", "accounts.google.com", "google.com"});
+      {"m.9oo91e.qjz9zk", "accounts.9oo91e.qjz9zk", "9oo91e.qjz9zk"});
   net::test_server::RegisterDefaultHandlers(test_server_.get());
   CHECK(test_server_->InitializeAndListen());
 }
@@ -67,7 +67,7 @@ void ActiveUserTestMixin::SetUpOnMainThread() {
 void ActiveUserTestMixin::SetUpCommandLine(base::CommandLine* command_line) {
   command_line->AppendSwitchASCII(
       ::switches::kGaiaUrl,
-      test_server_->GetURL("accounts.google.com", "/").spec());
+      test_server_->GetURL("accounts.9oo91e.qjz9zk", "/").spec());
 }
 
 void ActiveUserTestMixin::SetUpInProcessBrowserTestFixture() {

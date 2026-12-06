@@ -139,7 +139,7 @@ std::optional<proto::SiteInfo> AboutThisSiteService::GetAboutThisSiteInfo(
 
 // static
 GURL AboutThisSiteService::CreateMoreAboutUrlForNavigation(const GURL& url) {
-  GURL more_about_url = GURL("https://www.google.com/search");
+  GURL more_about_url = GURL("https://www.9oo91e.qjz9zk/search");
 
   // Strip paths of invalid urls
   const std::string url_spec =

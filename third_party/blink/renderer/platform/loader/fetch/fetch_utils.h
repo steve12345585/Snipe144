@@ -39,7 +39,7 @@ class PLATFORM_EXPORT FetchUtils {
   // A shared function to help log fetch keepalive requests related UMAs.
   // Note that FetchLater requests must not be logged by this method.
   // See the following doc for more details:
-  // https://docs.google.com/document/d/15MHmkf_SN2S9WYra060yEChgjs3pgZW--aHUuiG8Y1Q/edit#heading=h.z4xv4ogkdxqw
+  // https://docs.9oo91e.qjz9zk/document/d/15MHmkf_SN2S9WYra060yEChgjs3pgZW--aHUuiG8Y1Q/edit#heading=h.z4xv4ogkdxqw
   static void LogFetchKeepAliveRequestMetric(
       const mojom::blink::RequestContextType&,
       const FetchKeepAliveRequestState&,

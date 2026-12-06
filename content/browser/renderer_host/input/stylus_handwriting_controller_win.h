@@ -118,12 +118,12 @@ class CONTENT_EXPORT StylusHandwritingControllerWin {
   void BindInterfaces();
 
   // API reference:
-  // https://learn.microsoft.com/en-us/windows/win32/api/shellhandwriting/nn-shellhandwriting-itfhandwritingsink
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/shellhandwriting/nn-shellhandwriting-itfhandwritingsink
   Microsoft::WRL::ComPtr<StylusHandwritingCallbackSinkWin>
       handwriting_callback_sink_;
 
   // API reference:
-  // https://learn.microsoft.com/en-us/windows/win32/api/shellhandwriting/nn-shellhandwriting-itfhandwriting
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/shellhandwriting/nn-shellhandwriting-itfhandwriting
   Microsoft::WRL::ComPtr<::ITfHandwriting> handwriting_;
 };
 

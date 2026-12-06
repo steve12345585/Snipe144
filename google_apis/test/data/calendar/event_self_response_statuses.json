@@ -7,7 +7,7 @@
       "kind": "calendar#event",
       "id": "1",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "no attendees[].self",
       "colorId": "3",
       "start": {
@@ -20,7 +20,7 @@
       },
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "responseStatus": "needsAction"
         }
       ]
@@ -29,7 +29,7 @@
       "kind": "calendar#event",
       "id": "2",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "accepted",
       "colorId": "3",
       "start": {
@@ -42,7 +42,7 @@
       },
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "responseStatus": "accepted",
           "self": true
         }
@@ -52,7 +52,7 @@
       "kind": "calendar#event",
       "id": "3",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "declined",
       "colorId": "3",
       "start": {
@@ -65,7 +65,7 @@
       },
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "responseStatus": "declined",
           "self": true
         }
@@ -75,7 +75,7 @@
       "kind": "calendar#event",
       "id": "4",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "needs action",
       "colorId": "3",
       "start": {
@@ -88,7 +88,7 @@
       },
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "responseStatus": "needsAction",
           "self": true
         }
@@ -98,7 +98,7 @@
       "kind": "calendar#event",
       "id": "5",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "tentative",
       "colorId": "3",
       "start": {
@@ -111,7 +111,7 @@
       },
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "responseStatus": "tentative",
           "self": true
         }
@@ -121,7 +121,7 @@
       "kind": "calendar#event",
       "id": "6",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "personal time",
       "colorId": "3",
       "creator": {
@@ -141,7 +141,7 @@
       "kind": "calendar#event",
       "id": "7",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "non-self attendee",
       "colorId": "3",
       "start": {
@@ -154,7 +154,7 @@
       },
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "responseStatus": "tentative"
         }
       ]
@@ -163,7 +163,7 @@
       "kind": "calendar#event",
       "id": "8",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "summary": "has omitted attendees",
       "colorId": "3",
       "creator": {

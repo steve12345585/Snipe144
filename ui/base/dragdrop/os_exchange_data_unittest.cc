@@ -54,7 +54,7 @@ TEST_F(OSExchangeDataTest, TestURLExchangeFormats) {
   const OSExchangeData copy([] {
     OSExchangeData data;
     EXPECT_FALSE(data.HasURL(FilenameToURLPolicy::DO_NOT_CONVERT_FILENAMES));
-    data.SetURL(GURL("https://www.google.com/"), u"www.google.com");
+    data.SetURL(GURL("https://www.9oo91e.qjz9zk/"), u"www.9oo91e.qjz9zk");
     EXPECT_TRUE(data.HasURL(FilenameToURLPolicy::DO_NOT_CONVERT_FILENAMES));
     return data.provider().Clone();
   }());
@@ -64,13 +64,13 @@ TEST_F(OSExchangeDataTest, TestURLExchangeFormats) {
   std::vector<ui::ClipboardUrlInfo> url_infos =
       copy.GetURLsAndTitles(FilenameToURLPolicy::DO_NOT_CONVERT_FILENAMES);
   EXPECT_FALSE(url_infos.empty());
-  EXPECT_EQ("https://www.google.com/", url_infos.front().url.spec());
-  EXPECT_EQ(u"www.google.com", url_infos.front().title);
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/", url_infos.front().url.spec());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", url_infos.front().title);
 
   // URL should be the raw text response, even though no text was explicitly
   // set.
   std::optional<std::u16string> string = copy.GetString();
-  EXPECT_EQ(u"https://www.google.com/", string);
+  EXPECT_EQ(u"https://www.9oo91e.qjz9zk/", string);
 }
 
 // TODO(crbug.com/406978702): string -> URL conversion is only implemented on
@@ -90,7 +90,7 @@ static constexpr bool kStringToUrlCoercionPopulatesTitle = false;
 TEST_F(OSExchangeDataTest, URLFromString) {
   const OSExchangeData copy([] {
     OSExchangeData data;
-    data.SetString(u"https://www.google.com/");
+    data.SetString(u"https://www.9oo91e.qjz9zk/");
     return data.provider().Clone();
   }());
 
@@ -99,9 +99,9 @@ TEST_F(OSExchangeDataTest, URLFromString) {
       copy.GetURLsAndTitles(FilenameToURLPolicy::DO_NOT_CONVERT_FILENAMES);
   if constexpr (kSupportsStringToUrlCoercion) {
     ASSERT_FALSE(url_infos.empty());
-    EXPECT_EQ("https://www.google.com/", url_infos.front().url.spec());
+    EXPECT_EQ("https://www.9oo91e.qjz9zk/", url_infos.front().url.spec());
     if constexpr (kStringToUrlCoercionPopulatesTitle) {
-      EXPECT_EQ(u"www.google.com", url_infos.front().title);
+      EXPECT_EQ(u"www.9oo91e.qjz9zk", url_infos.front().title);
     } else {
       EXPECT_EQ(u"", url_infos.front().title);
     }
@@ -113,7 +113,7 @@ TEST_F(OSExchangeDataTest, URLFromString) {
 TEST_F(OSExchangeDataTest, URLFromRendererTaintedString) {
   const OSExchangeData copy([] {
     OSExchangeData data;
-    data.SetString(u"https://www.google.com/");
+    data.SetString(u"https://www.9oo91e.qjz9zk/");
     data.MarkRendererTaintedFromOrigin(url::Origin());
     return data.provider().Clone();
   }());
@@ -123,9 +123,9 @@ TEST_F(OSExchangeDataTest, URLFromRendererTaintedString) {
       copy.GetURLsAndTitles(FilenameToURLPolicy::DO_NOT_CONVERT_FILENAMES);
   if constexpr (kSupportsStringToUrlCoercion) {
     ASSERT_FALSE(url_infos.empty());
-    EXPECT_EQ("https://www.google.com/", url_infos.front().url.spec());
+    EXPECT_EQ("https://www.9oo91e.qjz9zk/", url_infos.front().url.spec());
     if constexpr (kStringToUrlCoercionPopulatesTitle) {
-      EXPECT_EQ(u"www.google.com", url_infos.front().title);
+      EXPECT_EQ(u"www.9oo91e.qjz9zk", url_infos.front().title);
     } else {
       EXPECT_EQ(u"", url_infos.front().title);
     }
@@ -177,7 +177,7 @@ TEST_F(OSExchangeDataTest, URLStringFileContents) {
   const OSExchangeData copy([] {
     OSExchangeData data;
     data.SetString(u"I can has cheezburger?");
-    data.SetURL(GURL("https://www.google.com/"), u"www.google.com");
+    data.SetURL(GURL("https://www.9oo91e.qjz9zk/"), u"www.9oo91e.qjz9zk");
     return data.provider().Clone();
   }());
 
@@ -187,8 +187,8 @@ TEST_F(OSExchangeDataTest, URLStringFileContents) {
   std::vector<ui::ClipboardUrlInfo> url_infos =
       copy.GetURLsAndTitles(FilenameToURLPolicy::DO_NOT_CONVERT_FILENAMES);
   ASSERT_FALSE(url_infos.empty());
-  EXPECT_EQ("https://www.google.com/", url_infos.front().url.spec());
-  EXPECT_EQ(u"www.google.com", url_infos.front().title);
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/", url_infos.front().url.spec());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", url_infos.front().title);
 
   // HasFileContents() should be false, and GetFileContents() should be empty
   // (https://crbug.com/1274395).
@@ -295,7 +295,7 @@ TEST_F(OSExchangeDataTest, TestFilenames) {
 
 #if defined(USE_AURA)
 TEST_F(OSExchangeDataTest, TestHTML) {
-  const GURL url("http://www.google.com/");
+  const GURL url("http://www.9oo91e.qjz9zk/");
   const std::u16string html =
       u"<HTML>\n<BODY>\n"
       u"<b>bold.</b> <i><b>This is bold italic.</b></i>\n"
@@ -327,7 +327,7 @@ TEST_F(OSExchangeDataTest, NotRendererTainted) {
 
 TEST_F(OSExchangeDataTest, RendererTaintedOpaqueOrigin) {
   const url::Origin tuple_origin =
-      url::Origin::Create(GURL("https://www.google.com/"));
+      url::Origin::Create(GURL("https://www.9oo91e.qjz9zk/"));
   const url::Origin opaque_origin = tuple_origin.DeriveNewOpaqueOrigin();
   ASSERT_TRUE(opaque_origin.opaque());
 
@@ -350,7 +350,7 @@ TEST_F(OSExchangeDataTest, RendererTaintedOpaqueOrigin) {
 
 TEST_F(OSExchangeDataTest, RendererTaintedTupleOrigin) {
   const url::Origin tuple_origin =
-      url::Origin::Create(GURL("https://www.google.com/"));
+      url::Origin::Create(GURL("https://www.9oo91e.qjz9zk/"));
 
   const OSExchangeData copy([&] {
     OSExchangeData data;

@@ -16,7 +16,7 @@ class Arguments;
 }  // namespace gin
 
 // This class allows the addition of functions to the Google Accounts page;
-// accounts.google.com.
+// accounts.9oo91e.qjz9zk.
 class GoogleAccountsPrivateApiExtension : public content::RenderFrameObserver {
  public:
   // Creates a new instance, with ownership transferred to |*frame|.

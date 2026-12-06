@@ -3,7 +3,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 # This code is meant to work on Python 2.4 and above only.
 #
@@ -25,7 +25,7 @@ details for ALL pure-Python protocol buffers are *here in
 this file*.
 """
 
-__author__ = 'robinson@google.com (Will Robinson)'
+__author__ = 'robinson@9oo91e.qjz9zk (Will Robinson)'
 
 import datetime
 from io import BytesIO

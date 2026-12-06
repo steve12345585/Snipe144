@@ -52,7 +52,7 @@ class TabGroupSharingTest : public PolicyTest {
             browser()->profile());
     auto account_info =
         identity_test_env_adaptor_->identity_test_env()
-            ->MakePrimaryAccountAvailable("user@google.com",
+            ->MakePrimaryAccountAvailable("user@9oo91e.qjz9zk",
                                           signin::ConsentLevel::kSignin);
     identity_test_env_adaptor_->identity_test_env()
         ->UpdateAccountInfoForAccount(account_info);

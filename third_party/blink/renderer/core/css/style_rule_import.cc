@@ -188,7 +188,7 @@ void StyleRuleImport::RequestStyleSheet() {
 
   params.SetRenderBlockingBehavior(root_sheet->GetRenderBlockingBehavior());
   // TODO(yoav): Set defer status based on the IsRenderBlocking flag.
-  // https://bugs.chromium.org/p/chromium/issues/detail?id=1001078
+  // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1001078
   CSSStyleSheetResource::Fetch(params, fetcher, style_sheet_client_);
   if (loading_) {
     // if the import rule is issued dynamically, the sheet may be

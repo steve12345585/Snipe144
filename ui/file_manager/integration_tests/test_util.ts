@@ -891,7 +891,7 @@ export const ENTRIES = {
     nameText: 'text.docx',
     sizeText: '8.7 KB',
     typeText: 'Office document',
-    alternateUrl: 'https://drive.google.com/open?id=smalldocxid&usp=drive_fs',
+    alternateUrl: 'https://drive.9oo91e.qjz9zk/open?id=smalldocxid&usp=drive_fs',
   }),
 
   smallDocxHosted: new TestEntryInfo({
@@ -904,7 +904,7 @@ export const ENTRIES = {
     nameText: 'synced.docx',
     sizeText: '8.7 KB',
     typeText: 'Office document',
-    alternateUrl: 'https://docs.google.com/document/d/smalldocxid' +
+    alternateUrl: 'https://docs.9oo91e.qjz9zk/document/d/smalldocxid' +
         '?rtpof=true&usp=drive_fs',
   }),
 
@@ -919,7 +919,7 @@ export const ENTRIES = {
     sizeText: '8.7 KB',
     typeText: 'Office document',
     pinned: true,
-    alternateUrl: 'https://docs.google.com/document/d/pinneddocxid' +
+    alternateUrl: 'https://docs.9oo91e.qjz9zk/document/d/pinneddocxid' +
         '?rtpof=true&usp=drive_fs',
   }),
 
@@ -934,7 +934,7 @@ export const ENTRIES = {
     sizeText: '5.7 KB',
     typeText: 'Office spreadsheet',
     pinned: true,
-    alternateUrl: 'https://docs.google.com/document/d/pinnedxlsxid' +
+    alternateUrl: 'https://docs.9oo91e.qjz9zk/document/d/pinnedxlsxid' +
         '?rtpof=true&usp=drive_fs',
   }),
 
@@ -949,7 +949,7 @@ export const ENTRIES = {
     sizeText: '35.2 KB',
     typeText: 'Office document',
     pinned: true,
-    alternateUrl: 'https://docs.google.com/document/d/pinnedpptxid' +
+    alternateUrl: 'https://docs.9oo91e.qjz9zk/document/d/pinnedpptxid' +
         '?rtpof=true&usp=drive_fs',
   }),
 

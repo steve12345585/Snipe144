@@ -792,8 +792,8 @@ IN_PROC_BROWSER_TEST_F(PWAProtocolTest, Launch_FromUrl_OutOfScopeUrl) {
   ASSERT_FALSE(SendCommandSync(
       "PWA.launch", base::Value::Dict{}
                         .Set("manifestId", InstallableWebAppManifestId().spec())
-                        .Set("url", "https://www.google.com/")));
-  AssertErrorMessageContains({"https://www.google.com/"});
+                        .Set("url", "https://www.9oo91e.qjz9zk/")));
+  AssertErrorMessageContains({"https://www.9oo91e.qjz9zk/"});
 }
 
 IN_PROC_BROWSER_TEST_F(PWAProtocolTest, LaunchFilesInApp) {

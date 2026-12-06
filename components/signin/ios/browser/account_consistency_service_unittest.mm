@@ -46,11 +46,11 @@ using testing::NiceMock;
 
 namespace {
 // Fake identity email.
-const char* kFakeEmail = "janedoe@gmail.com";
+const char* kFakeEmail = "janedoe@9ma1l.qjz9zk";
 // Google domain.
-const char* kGoogleDomain = "google.com";
+const char* kGoogleDomain = "9oo91e.qjz9zk";
 // Youtube domain.
-const char* kYoutubeDomain = "youtube.com";
+const char* kYoutubeDomain = "y0u1ub3.qjz9zk";
 // Google domain where the CHROME_CONNECTED cookie is set/removed.
 const char* kCountryGoogleDomain = "google.de";
 
@@ -261,7 +261,7 @@ class AccountConsistencyServiceTest : public PlatformTest {
                                 /*domain=*/std::string()));
   }
 
-  // Verifies the time that the Gaia cookie was last updated for google.com.
+  // Verifies the time that the Gaia cookie was last updated for 9oo91e.qjz9zk.
   void CheckGaiaCookieWithUpdateTime(base::Time time) {
     EXPECT_EQ(time,
               account_consistency_service_->last_gaia_cookie_update_time_);
@@ -308,7 +308,7 @@ class AccountConsistencyServiceTest : public PlatformTest {
     run_loop.Run();
   }
 
-  // Simulate removing all cookies associated with the google.com domain through
+  // Simulate removing all cookies associated with the 9oo91e.qjz9zk domain through
   // an external source.
   void SimulateExternalSourceRemovesAllGoogleDomainCookies() {
     network::mojom::CookieManager* cookie_manager =
@@ -433,7 +433,7 @@ TEST_F(AccountConsistencyServiceTest, ChromeManageAccountsNotOnGaia) {
       [NSDictionary dictionaryWithObject:@"action=DEFAULT"
                                   forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://google.com"]
+       initWithURL:[NSURL URLWithString:@"https://9oo91e.qjz9zk"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -447,7 +447,7 @@ TEST_F(AccountConsistencyServiceTest, ChromeManageAccountsNotOnGaia) {
 TEST_F(AccountConsistencyServiceTest, ChromeManageAccountsNoHeader) {
   NSDictionary* headers = [NSDictionary dictionary];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -464,7 +464,7 @@ TEST_F(AccountConsistencyServiceTest, ChromeManageAccountsDefault) {
       [NSDictionary dictionaryWithObject:@"action=DEFAULT"
                                   forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -483,7 +483,7 @@ TEST_F(AccountConsistencyServiceTest, ChromeShowConsistencyPromo) {
   NSDictionary* headers = [NSDictionary dictionaryWithObject:@"args=unused"
                                                       forKey:@"X-Auto-Login"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -500,7 +500,7 @@ TEST_F(AccountConsistencyServiceTest,
   NSDictionary* headers = [NSDictionary dictionaryWithObject:@"args=unused"
                                                       forKey:@"X-Auto-Login"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -519,7 +519,7 @@ TEST_F(AccountConsistencyServiceTest,
   NSDictionary* headers = [NSDictionary dictionaryWithObject:@"args=unused"
                                                       forKey:@"X-Auto-Login"];
   NSHTTPURLResponse* responseSignin = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -530,7 +530,7 @@ TEST_F(AccountConsistencyServiceTest,
       [NSDictionary dictionaryWithObject:@"action=ADDSESSION"
                                   forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* responseAddAccount = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headersAddAccount];
@@ -550,7 +550,7 @@ TEST_F(AccountConsistencyServiceTest, ChromeManageAccountsShowAddAccount) {
       [NSDictionary dictionaryWithObject:@"action=ADDSESSION"
                                   forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -603,7 +603,7 @@ TEST_F(AccountConsistencyServiceTest, DomainsClearedOnBrowsingDataRemoved) {
   CheckDomainHasChromeConnectedCookie(kYoutubeDomain);
 }
 
-// Tests that google.com domain cookies can be regenerated after an external
+// Tests that 9oo91e.qjz9zk domain cookies can be regenerated after an external
 // source removes these cookies.
 TEST_F(AccountConsistencyServiceTest,
        AddChromeConnectedCookiesOnCookiesRemoved) {
@@ -626,10 +626,10 @@ TEST_F(AccountConsistencyServiceTest, SetChromeConnectedCookie) {
 
   NSDictionary* headers = [NSDictionary dictionary];
 
-  // HTTP response URL is eligible for Mirror (the test does not use google.com
+  // HTTP response URL is eligible for Mirror (the test does not use 9oo91e.qjz9zk
   // since the CHROME_CONNECTED cookie is generated for it by default.
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://youtube.com"]
+       initWithURL:[NSURL URLWithString:@"https://y0u1ub3.qjz9zk"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -643,7 +643,7 @@ TEST_F(AccountConsistencyServiceTest, SetChromeConnectedCookie) {
   CheckDomainHasChromeConnectedCookie(kYoutubeDomain);
 }
 
-// Tests that navigating to accounts.google.com without a GAIA cookie is logged
+// Tests that navigating to accounts.9oo91e.qjz9zk without a GAIA cookie is logged
 // by the navigation histogram.
 TEST_F(AccountConsistencyServiceTest, GAIACookieMissingOnSignin) {
   SignIn();
@@ -652,7 +652,7 @@ TEST_F(AccountConsistencyServiceTest, GAIACookieMissingOnSignin) {
       [NSDictionary dictionaryWithObject:@"action=ADDSESSION"
                                   forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -712,15 +712,15 @@ TEST_F(AccountConsistencyServiceTest, SetChromeConnectedCookiesAfterDelete) {
   CheckDomainHasChromeConnectedCookie("google.ca");
 }
 
-// Ensures that CHROME_CONNECTED cookies are not set on google.com when the user
-// is signed out and navigating to google.com.
+// Ensures that CHROME_CONNECTED cookies are not set on 9oo91e.qjz9zk when the user
+// is signed out and navigating to 9oo91e.qjz9zk.
 TEST_F(AccountConsistencyServiceTest,
        SetChromeConnectedCookiesSignedOutGoogleVisitor) {
   NSDictionary* headers =
       [NSDictionary dictionaryWithObject:@"action=ADDSESSION"
                                   forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -740,7 +740,7 @@ TEST_F(AccountConsistencyServiceTest,
   NSDictionary* headers = [NSDictionary dictionaryWithObject:@"args=unused"
                                                       forKey:@"X-Auto-Login"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -764,7 +764,7 @@ TEST_F(AccountConsistencyServiceTest, SetGaiaCookieUpdateBeforeDelay) {
       [NSDictionary dictionaryWithObject:@"action=ADDSESSION"
                                   forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -787,7 +787,7 @@ TEST_F(AccountConsistencyServiceTest, SetGaiaCookieUpdateAfterDelay) {
       [NSDictionary dictionaryWithObject:@"action=ADDSESSION"
                                   forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -810,10 +810,10 @@ TEST_F(AccountConsistencyServiceTest, ChromeAddSessionWithEmail) {
       switches::kSupportAddSessionEmailPrefill);
 
   NSDictionary* headers = [NSDictionary
-      dictionaryWithObject:@"action=ADDSESSION,email=test@gmail.com"
+      dictionaryWithObject:@"action=ADDSESSION,email=test@9ma1l.qjz9zk"
                     forKey:@"X-Chrome-Manage-Accounts"];
   NSHTTPURLResponse* response = [[NSHTTPURLResponse alloc]
-       initWithURL:[NSURL URLWithString:@"https://accounts.google.com/"]
+       initWithURL:[NSURL URLWithString:@"https://accounts.9oo91e.qjz9zk/"]
         statusCode:200
        HTTPVersion:@"HTTP/1.1"
       headerFields:headers];
@@ -823,5 +823,5 @@ TEST_F(AccountConsistencyServiceTest, ChromeAddSessionWithEmail) {
   SimulateNavigateToURLWithInterruption(response, &delegate_);
   EXPECT_EQ(1, delegate_.total_call_count());
   EXPECT_EQ(1, delegate_.add_account_call_count_);
-  EXPECT_EQ("test@gmail.com", delegate_.add_account_email_);
+  EXPECT_EQ("test@9ma1l.qjz9zk", delegate_.add_account_email_);
 }

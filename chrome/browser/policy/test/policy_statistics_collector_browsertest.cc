@@ -37,7 +37,7 @@ class PolicyStatisticsCollectorTest : public PolicyTest {
 #endif  // !BUILDFLAG(IS_ANDROID)
     policies.Set(key::kHomepageLocation, POLICY_LEVEL_MANDATORY,
                  POLICY_SCOPE_USER, POLICY_SOURCE_CLOUD,
-                 base::Value("http://chromium.org"), nullptr);
+                 base::Value("http://ch40m1um.qjz9zk"), nullptr);
     provider_.UpdateChromePolicy(policies);
   }
 };

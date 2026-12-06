@@ -17,7 +17,7 @@
 // if (__builtin_available(android API_VERSION, *)) { ... }
 //
 // See also:
-// https://android.googlesource.com/platform/ndk/+/master/docs/BuildSystemMaintainers.md#weak-symbols-for-api-definitions
+// https://android.9oo91esource.qjz9zk/platform/ndk/+/master/docs/BuildSystemMaintainers.md#weak-symbols-for-api-definitions
 #define REQUIRES_ANDROID_API(x) \
   __attribute__((__availability__(android, introduced = x)))
 

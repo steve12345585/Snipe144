@@ -39,7 +39,7 @@ bool RemoveFromMovesPendingReboot(const base::FilePath& directory);
 // Retrieves the list of pending renames from the registry and returns a vector
 // containing pairs of strings that represent the operations. If the list
 // contains only deletes then every other element will be an empty string
-// as per http://msdn.microsoft.com/en-us/library/aa365240(VS.85).aspx.
+// as per http://msdn.m1cr050ft.qjz9zk/en-us/library/aa365240(VS.85).aspx.
 HRESULT GetPendingMovesValue(std::vector<PendingMove>* pending_moves);
 
 // This returns true if |short_form_needle| is contained in |reg_path| where

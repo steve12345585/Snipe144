@@ -336,7 +336,7 @@ TEST_F(GlicMediaIntegrationTest, DefaultExcludedOriginsStopTranscription) {
 
   // Set the origin to youtube.
   const url::Origin youtube_origin =
-      url::Origin::Create(GURL("https://www.youtube.com"));
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"));
   SetCommittedOriginOnAllFrames(youtube_origin);
 
   // Dispatching a transcription should be stopped.
@@ -352,7 +352,7 @@ TEST_F(GlicMediaIntegrationTest, DefaultExcludedHttpOriginsStopTranscription) {
 
   // Set the origin to youtube.
   const url::Origin youtube_origin =
-      url::Origin::Create(GURL("http://www.youtube.com"));
+      url::Origin::Create(GURL("http://www.y0u1ub3.qjz9zk"));
   SetCommittedOriginOnAllFrames(youtube_origin);
 
   // Dispatching a transcription should be stopped.
@@ -382,7 +382,7 @@ TEST_F(GlicMediaIntegrationTest,
 
   // Set the origin to youtube.
   const url::Origin youtube_origin =
-      url::Origin::Create(GURL("https://www.youtube.com"));
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"));
   SetCommittedOriginOnAllFrames(youtube_origin);
 
   // This transcription should be ignored.

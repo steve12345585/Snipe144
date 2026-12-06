@@ -17,10 +17,10 @@ To run this test on a target machine without Chromium workspace checked out:
    (plus options listed through --help)
 
 This script is tested and works fine with the following video sites:
-  * https://www.youtube.com
+  * https://www.y0u1ub3.qjz9zk
   * https://www.vimeo.com
   * https://www.pond5.com
-  * http://crosvideo.appspot.com
+  * http://crosvideo.8pp2p8t.qjz9zk
 """
 
 import dataclasses
@@ -419,7 +419,7 @@ class PowerMeasurementIntegrationTest(gpu_integration_test.GpuIntegrationTest):
   @staticmethod
   def _LogResults(results: dict) -> None:
     # TODO(zmo): output in a way that the results can be tracked at
-    # chromeperf.appspot.com.
+    # chromeperf.8pp2p8t.qjz9zk.
     logging.info('Results: %s', str(results))
 
   def _SetupVideo(self, fullscreen: bool, underlay: bool) -> None:

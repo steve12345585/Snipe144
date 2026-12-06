@@ -69,7 +69,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           }
           internal {
             contacts {
-              email: "privacy-sandbox-dev@chromium.org"
+              email: "privacy-sandbox-dev@ch40m1um.qjz9zk"
             }
           }
           last_reviewed: "2024-06-08"

@@ -34,7 +34,7 @@ namespace ash {
 namespace {
 
 // API Endpoint
-const char kAccessPointsApiEndpoint[] = "https://accesspoints.googleapis.com/";
+const char kAccessPointsApiEndpoint[] = "https://accesspoints.9oo91eapis.qjz9zk/";
 const char kChromebookEmailServicePath[] = "v2/chromebookEmailPreferences";
 constexpr size_t kResponseMaxBodySize = 4 * 1024 * 1024;  // 4MiB
 

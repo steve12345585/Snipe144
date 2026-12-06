@@ -63,7 +63,7 @@ class AppInstallServiceAshTest : public testing::Test {
   }
 
   // Installs a fake Play Store app into App Service that handles links to
-  // https://play.google.com/.
+  // https://play.9oo91e.qjz9zk/.
   void InstallPlayStore() {
     // Push the app definition into ArcAppListPrefs.
     std::vector<arc::mojom::AppInfoPtr> apps;
@@ -77,7 +77,7 @@ class AppInstallServiceAshTest : public testing::Test {
         std::make_unique<App>(AppType::kArc, arc::kPlayStoreAppId);
     IntentFilters intent_filters;
     intent_filters.push_back(apps_util::MakeIntentFilterForUrlScope(
-        GURL("https://play.google.com/"), /*omit_port_for_testing=*/true));
+        GURL("https://play.9oo91e.qjz9zk/"), /*omit_port_for_testing=*/true));
     play_store->intent_filters = std::move(intent_filters);
 
     std::vector<apps::AppPtr> deltas;
@@ -112,7 +112,7 @@ TEST_F(AppInstallServiceAshTest, LaunchPlayStoreForArcInstallRequest) {
   InstallPlayStore();
   PackageId install_package_id(PackageType::kArc, "com.android.chrome");
   GURL install_url =
-      GURL("https://play.google.com/store/apps/details?id=com.android.chrome");
+      GURL("https://play.9oo91e.qjz9zk/store/apps/details?id=com.android.chrome");
   SetInstallUrlResponse(install_package_id, install_url);
 
   base::test::TestFuture<void> complete_future;

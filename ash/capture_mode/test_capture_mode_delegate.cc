@@ -255,7 +255,7 @@ void TestCaptureModeDelegate::SendLensWebRegionSearch(
     return;
   }
 
-  std::move(search_callback).Run(GURL("https://lens.google.com/"));
+  std::move(search_callback).Run(GURL("https://lens.9oo91e.qjz9zk/"));
   if (!lens_detected_text_.empty()) {
     std::move(text_callback).Run(lens_detected_text_);
   }

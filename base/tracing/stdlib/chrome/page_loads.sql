@@ -61,10 +61,10 @@ CREATE PERFETTO TABLE chrome_page_loads (
   -- Timestamp of the largest contentful paint.
   lcp_ts TIMESTAMP,
   -- Timestamp of the DomContentLoaded event:
-  -- https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event
+  -- https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/Document/DOMContentLoaded_event
   dom_content_loaded_event_ts TIMESTAMP,
   -- Timestamp of the window load event:
-  -- https://developer.mozilla.org/en-US/docs/Web/API/Window/load_event
+  -- https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/Window/load_event
   load_event_ts TIMESTAMP,
   -- Timestamp of the page self-reporting as fully loaded through the
   -- performance.mark('mark_fully_loaded') API.

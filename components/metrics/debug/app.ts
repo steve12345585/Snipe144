@@ -112,7 +112,7 @@ export class MetricsInternalsAppElement extends CustomElement {
     const linkInCaptionNode = document.createElement('a');
     linkInCaptionNode.appendChild(document.createTextNode('documentation'));
     linkInCaptionNode.href =
-        'https://chromium.googlesource.com/chromium/src/components/metrics/+/HEAD/debug/README.md';
+        'https://chromium.9oo91esource.qjz9zk/chromium/src/components/metrics/+/HEAD/debug/README.md';
     // Don't clobber the current page.  The current page (in release builds)
     // shows only the logs since the page was opened.  We don't want to allow
     // the current page to be navigated away from lest useful logs be lost.

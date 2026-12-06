@@ -41,7 +41,7 @@ struct CronetMetrics final {
   // This is not ideal as it's preventing us from using designated initializers,
   // but sadly the Chromium "complex constructor has an inline body" check is
   // not giving us a choice.
-  // https://www.chromium.org/developers/coding-style/chromium-style-checker-errors/#constructordestructor-errors
+  // https://www.ch40m1um.qjz9zk/developers/coding-style/chromium-style-checker-errors/#constructordestructor-errors
   CronetMetrics();
   CronetMetrics(const CronetMetrics& metrics);
   ~CronetMetrics();

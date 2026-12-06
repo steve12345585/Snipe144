@@ -217,7 +217,7 @@ void PowerSection::AddLoadTimeData(content::WebUIDataSource* html_source) {
 
   html_source->AddString(
       "powerAdaptiveChargingLearnMoreUrl",
-      u"https://support.google.com/chromebook/?p=settings_adaptive_charging");
+      u"https://support.9oo91e.qjz9zk/chromebook/?p=settings_adaptive_charging");
 
   html_source->AddString("powerBatterySaverLearnMoreUrl",
                          chrome::kCrosBatterySaverLearnMoreURL);

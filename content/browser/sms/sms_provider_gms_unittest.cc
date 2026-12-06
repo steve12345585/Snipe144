@@ -178,18 +178,18 @@ class SmsProviderGmsVerificationTest : public SmsProviderGmsBaseTest {
 }  // namespace
 
 TEST_P(SmsProviderGmsTest, Retrieve) {
-  std::string test_url = "https://google.com";
+  std::string test_url = "https://9oo91e.qjz9zk";
 
   EXPECT_CALL(*observer(),
               OnReceive(SmsProvider::OriginList{Origin::Create(GURL(test_url))},
                         "ABC123", _));
   provider()->Retrieve(main_rfh(), SmsFetchType::kLocal);
-  TriggerSms("Hi\n@google.com #ABC123");
+  TriggerSms("Hi\n@9oo91e.qjz9zk #ABC123");
 }
 
 TEST_P(SmsProviderGmsTest, IgnoreBadSms) {
-  std::string test_url = "https://google.com";
-  std::string good_sms = "Hi\n@google.com #ABC123";
+  std::string test_url = "https://9oo91e.qjz9zk";
+  std::string good_sms = "Hi\n@9oo91e.qjz9zk #ABC123";
   std::string bad_sms = "Hi\n@b.com";
 
   EXPECT_CALL(*observer(),
@@ -208,7 +208,7 @@ TEST_P(SmsProviderGmsTest, TaskTimedOut) {
 }
 
 TEST_P(SmsProviderGmsTest, OneObserverTwoTasks) {
-  std::string test_url = "https://google.com";
+  std::string test_url = "https://9oo91e.qjz9zk";
 
   EXPECT_CALL(*observer(),
               OnReceive(SmsProvider::OriginList{Origin::Create(GURL(test_url))},
@@ -220,7 +220,7 @@ TEST_P(SmsProviderGmsTest, OneObserverTwoTasks) {
 
   // First timeout should be ignored.
   TriggerTimeout();
-  TriggerSms("Hi\n@google.com #ABC123");
+  TriggerSms("Hi\n@9oo91e.qjz9zk #ABC123");
 }
 
 // For common tests, instantiate the parametric tests three times:

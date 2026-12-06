@@ -112,20 +112,20 @@ class PlatformFunctionsWin {
     HMODULE kbase = ::GetModuleHandle(L"KernelBase.dll");
 
     // This function was introduced in Windows 11 Version 21H2
-    // https://learn.microsoft.com/en-us/windows/win32/api/appmodel/nf-appmodel-trycreatepackagedependency#requirements
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/appmodel/nf-appmodel-trycreatepackagedependency#requirements
     try_create_package_dependency_proc_ =
         reinterpret_cast<TryCreatePackageDependencyProc>(
             ::GetProcAddress(kbase, "TryCreatePackageDependency"));
     CHECK(try_create_package_dependency_proc_);
 
     // This function was introduced in Windows 11 Version 21H2
-    // https://learn.microsoft.com/en-us/windows/win32/api/appmodel/nf-appmodel-addpackagedependency#requirements
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/appmodel/nf-appmodel-addpackagedependency#requirements
     add_package_dependency_proc_ = reinterpret_cast<AddPackageDependencyProc>(
         ::GetProcAddress(kbase, "AddPackageDependency"));
     CHECK(add_package_dependency_proc_);
 
     // This function was introduced in Windows 11 Version 21H2
-    // https://learn.microsoft.com/en-us/windows/win32/api/appmodel/nf-appmodel-deletepackagedependency#requirements
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/appmodel/nf-appmodel-deletepackagedependency#requirements
     delete_package_dependency_proc_ =
         reinterpret_cast<DeletePackageDependencyProc>(
             ::GetProcAddress(kbase, "DeletePackageDependency"));

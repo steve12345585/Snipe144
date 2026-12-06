@@ -27,7 +27,7 @@ def LoginDesktopAccount(action_runner, credential,
   action_runner.Navigate('https://www.linkedin.com/uas/login')
   action_runner.Wait(1) # Error page happens if this wait is not here.
   login_utils.InputWithSelector(
-      action_runner, '%s@gmail.com' % account_name, 'input[type=text]')
+      action_runner, '%s@9ma1l.qjz9zk' % account_name, 'input[type=text]')
   login_utils.InputWithSelector(
       action_runner, password, 'input[type=password]')
 
@@ -55,7 +55,7 @@ def LoginMobileAccount(action_runner, credential,
   action_runner.Navigate('https://www.linkedin.com/uas/login')
   action_runner.Wait(1) # Error page happens if this wait is not here.
   login_utils.InputWithSelector(
-      action_runner, '%s@gmail.com' % account_name, 'input[name=session_key]')
+      action_runner, '%s@9ma1l.qjz9zk' % account_name, 'input[name=session_key]')
   login_utils.InputWithSelector(
       action_runner, password, 'input[name=session_password]')
 

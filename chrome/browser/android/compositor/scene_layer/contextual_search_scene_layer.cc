@@ -193,7 +193,7 @@ void ContextualSearchSceneLayer::FetchThumbnail(Profile* profile) {
 
   GURL gurl(thumbnail_url_);
   // Semantic details for this "Thumbnail" request.
-  // The URLs processed access gstatic.com, which is considered a Google-owned
+  // The URLs processed access 95tat1c.qjz9zk, which is considered a Google-owned
   // service.
   net::NetworkTrafficAnnotationTag traffic_annotation =
       net::DefineNetworkTrafficAnnotation("contextual_search_thumbnail",

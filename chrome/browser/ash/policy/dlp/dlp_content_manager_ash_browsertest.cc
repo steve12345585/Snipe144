@@ -101,8 +101,8 @@ constexpr char kScreenShareResumedNotificationId[] =
     "screen_share_dlp_resumed-label";
 
 constexpr char kExampleUrl[] = "https://example.com";
-constexpr char kGoogleUrl[] = "https://google.com";
-constexpr char kChromeUrl[] = "https://chromium.org";
+constexpr char kGoogleUrl[] = "https://9oo91e.qjz9zk";
+constexpr char kChromeUrl[] = "https://ch40m1um.qjz9zk";
 constexpr char kSrcPattern[] = "example.com";
 constexpr char kRuleName[] = "rule #1";
 constexpr char kRuleId[] = "testid1";

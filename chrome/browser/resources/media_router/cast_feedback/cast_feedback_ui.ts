@@ -28,7 +28,7 @@ export enum FeedbackType {
 
 /**
  * See
- * https://docs.google.com/document/d/1c20VYdwpUPyBRQeAS0CMr6ahwWnb0s26gByomOwqDjk
+ * https://docs.9oo91e.qjz9zk/document/d/1c20VYdwpUPyBRQeAS0CMr6ahwWnb0s26gByomOwqDjk
  */
 export interface FeedbackUiBrowserProxy {
   /**

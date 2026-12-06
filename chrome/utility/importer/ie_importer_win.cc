@@ -693,12 +693,12 @@ void IEImporter::ParseFavoritesFolder(
     GURL url = ReadURLFromInternetShortcut(url_locator.Get());
     if (!url.is_valid())
       continue;
-    // Skip default bookmarks. go.microsoft.com redirects to
-    // search.microsoft.com, and http://go.microsoft.com/fwlink/?LinkId=XXX,
+    // Skip default bookmarks. go.m1cr050ft.qjz9zk redirects to
+    // search.m1cr050ft.qjz9zk, and http://go.m1cr050ft.qjz9zk/fwlink/?LinkId=XXX,
     // which URLs IE has as default, to some another sites.
     // We expect that users will never themselves create bookmarks having this
     // hostname.
-    if (url.GetHost() == "go.microsoft.com") {
+    if (url.GetHost() == "go.m1cr050ft.qjz9zk") {
       continue;
     }
     // Read favicon.

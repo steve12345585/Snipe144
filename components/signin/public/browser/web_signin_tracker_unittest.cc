@@ -84,7 +84,7 @@ class WebSigninTrackerTest : public ::testing::Test {
 TEST_F(WebSigninTrackerTest,
        CookiesWithSigninAccountShouldTriggerSuccessResult) {
   AccountInfo account =
-      identity_test_env_.MakeAccountAvailable("test@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test@9ma1l.qjz9zk");
   base::MockOnceCallback<void(WebSigninTracker::Result)> callback;
   std::unique_ptr<WebSigninTracker> web_signin_bridge =
       CreateWebSigninTracker(account.account_id, callback.Get());
@@ -98,7 +98,7 @@ TEST_F(WebSigninTrackerTest,
 TEST_F(WebSigninTrackerTest,
        DeferredCreationAndCookiesWithSigninAccountShouldTriggerSuccessResult) {
   AccountInfo account =
-      identity_test_env_.MakeAccountAvailable("test@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test@9ma1l.qjz9zk");
   identity_test_env_.SetPrimaryAccount(account.email, GetConsentLevel());
   CookieParamsForTest cookie_params{account.email, account.gaia};
   identity_test_env_.SetCookieAccounts({cookie_params});
@@ -112,9 +112,9 @@ TEST_F(WebSigninTrackerTest,
 TEST_F(WebSigninTrackerTest,
        CookiesWithoutSigninAccountShouldNotTriggerResult) {
   AccountInfo signin_account =
-      identity_test_env_.MakeAccountAvailable("test1@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test1@9ma1l.qjz9zk");
   AccountInfo non_signin_account =
-      identity_test_env_.MakeAccountAvailable("test2@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test2@9ma1l.qjz9zk");
   base::MockOnceCallback<void(WebSigninTracker::Result)> callback;
   std::unique_ptr<WebSigninTracker> web_signin_bridge =
       CreateWebSigninTracker(signin_account.account_id, callback.Get());
@@ -129,7 +129,7 @@ TEST_F(WebSigninTrackerTest,
 
 TEST_F(WebSigninTrackerTest, ReconcilorAuthErrorShouldTriggerAuthErrorResult) {
   AccountInfo account =
-      identity_test_env_.MakeAccountAvailable("test@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test@9ma1l.qjz9zk");
   base::MockOnceCallback<void(WebSigninTracker::Result)> callback;
   std::unique_ptr<WebSigninTracker> web_signin_bridge =
       CreateWebSigninTracker(account.account_id, callback.Get());
@@ -151,7 +151,7 @@ TEST_F(WebSigninTrackerTest, ReconcilorAuthErrorShouldTriggerAuthErrorResult) {
 TEST_F(WebSigninTrackerTest,
        DeferredCreationAndReconcilorAuthErrorShouldTriggerAuthErrorResult) {
   AccountInfo account =
-      identity_test_env_.MakeAccountAvailable("test@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test@9ma1l.qjz9zk");
   identity_test_env_.SetInvalidRefreshTokenForAccount(account.account_id);
   identity_test_env_.UpdatePersistentErrorOfRefreshTokenForAccount(
       account.account_id,
@@ -169,7 +169,7 @@ TEST_F(WebSigninTrackerTest,
 TEST_F(WebSigninTrackerTest,
        ReconcilorNonAuthErrorShouldTriggerOtherErrorResult) {
   AccountInfo account =
-      identity_test_env_.MakeAccountAvailable("test@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test@9ma1l.qjz9zk");
   base::MockOnceCallback<void(WebSigninTracker::Result)> callback;
   std::unique_ptr<WebSigninTracker> web_signin_bridge =
       CreateWebSigninTracker(account.account_id, callback.Get());
@@ -189,7 +189,7 @@ TEST_F(WebSigninTrackerTest,
 TEST_F(WebSigninTrackerTest,
        DeferredCreationAndReconcilorNonAuthErrorShouldTriggerOtherErrorResult) {
   AccountInfo account =
-      identity_test_env_.MakeAccountAvailable("test@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test@9ma1l.qjz9zk");
   identity_test_env_.SetPrimaryAccount(account.email, GetConsentLevel());
   identity_test_env_.SetCookieAccounts({});
 
@@ -204,7 +204,7 @@ TEST_F(WebSigninTrackerTest,
 
 TEST_F(WebSigninTrackerTest, TimeoutResult) {
   AccountInfo account =
-      identity_test_env_.MakeAccountAvailable("test@gmail.com");
+      identity_test_env_.MakeAccountAvailable("test@9ma1l.qjz9zk");
   base::MockOnceCallback<void(WebSigninTracker::Result)> callback;
   base::TimeDelta timeout = base::Seconds(30);
   std::unique_ptr<WebSigninTracker> web_signin_bridge =

@@ -188,7 +188,7 @@ const struct PatternContentTypeTestCase {
     const char* const reason;
   } expected;
 } kPatternsAndContentTypeTestCases[]{
-    {{"https://google.com", "cookies"}, {true, ""}},
+    {{"https://9oo91e.qjz9zk", "cookies"}, {true, ""}},
     {{";", "cookies"}, {true, ""}},
     {{"^", "cookies"}, {false, "Not a valid web address"}},
     {{"*", "cookies"}, {false, "Not a valid web address"}},
@@ -196,7 +196,7 @@ const struct PatternContentTypeTestCase {
     {{"chrome-untrusted://test", "popups"}, {false, "Not a valid web address"}},
     {{"devtools://devtools", "popups"}, {false, "Not a valid web address"}},
     {{"chrome-search://search", "popups"}, {false, "Not a valid web address"}},
-    {{"http://google.com", "location"}, {false, "Origin must be secure"}},
+    {{"http://9oo91e.qjz9zk", "location"}, {false, "Origin must be secure"}},
     {{"http://127.0.0.1", "location"}, {true, ""}},  // Localhost is secure.
     {{"http://[::1]", "location"}, {true, ""}}};
 
@@ -246,7 +246,7 @@ void ValidateSitesWithRws(
       std::string owner_etldplus1 =
           related_website_sets[schemeful_site].GetURL().GetHost();
       ASSERT_EQ(owner_etldplus1, *site_group.FindString("rwsOwner"));
-      if (owner_etldplus1 == "google.com") {
+      if (owner_etldplus1 == "9oo91e.qjz9zk") {
         ASSERT_EQ(2, *site_group.FindInt("rwsNumMembers"));
         ASSERT_EQ(false, *site_group.FindBool("rwsEnterpriseManaged"));
       } else if (owner_etldplus1 == "example.com") {
@@ -964,10 +964,10 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
   base::flat_map<net::SchemefulSite, net::SchemefulSite>
   GetTestRelatedWebsiteSets() {
     base::flat_map<net::SchemefulSite, net::SchemefulSite>
-        related_website_sets = {{ConvertEtldToSchemefulSite("google.com"),
-                                 ConvertEtldToSchemefulSite("google.com")},
-                                {ConvertEtldToSchemefulSite("google.com.au"),
-                                 ConvertEtldToSchemefulSite("google.com")},
+        related_website_sets = {{ConvertEtldToSchemefulSite("9oo91e.qjz9zk"),
+                                 ConvertEtldToSchemefulSite("9oo91e.qjz9zk")},
+                                {ConvertEtldToSchemefulSite("9oo91e.qjz9zk.au"),
+                                 ConvertEtldToSchemefulSite("9oo91e.qjz9zk")},
                                 {ConvertEtldToSchemefulSite("example.com"),
                                  ConvertEtldToSchemefulSite("example.com")},
                                 {ConvertEtldToSchemefulSite("unrelated.com"),
@@ -1045,8 +1045,8 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
   // avoid static GURL creation.
   const browsing_data_model_test_util::BrowsingDataEntry
       kGoogleUnpartitionedEntry{
-          "www.google.com",
-          url::Origin::Create(GURL("https://www.google.com")),
+          "www.9oo91e.qjz9zk",
+          url::Origin::Create(GURL("https://www.9oo91e.qjz9zk")),
           {{BrowsingDataModel::StorageType::kTrustTokens}, 50000000000, 0}};
   const browsing_data_model_test_util::BrowsingDataEntry
       kExampleUnpartitionedEntry{
@@ -1054,9 +1054,9 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
           url::Origin::Create(GURL("https://www.example.com")),
           {{BrowsingDataModel::StorageType::kTrustTokens}, 100, 0}};
   const browsing_data_model_test_util::BrowsingDataEntry kGoogleOnExampleEntry{
-      "google.com",
+      "9oo91e.qjz9zk",
       blink::StorageKey::Create(
-          url::Origin::Create(GURL("https://google.com/")),
+          url::Origin::Create(GURL("https://9oo91e.qjz9zk/")),
           net::SchemefulSite(
               url::Origin::Create(GURL("https://www.example.com/"))),
           blink::mojom::AncestorChainBit::kCrossSite,
@@ -1068,7 +1068,7 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
           blink::StorageKey::Create(
               url::Origin::Create(GURL("https://www.example.com/")),
               net::SchemefulSite(
-                  url::Origin::Create(GURL("https://www.google.com/"))),
+                  url::Origin::Create(GURL("https://www.9oo91e.qjz9zk/"))),
               blink::mojom::AncestorChainBit::kCrossSite,
               /*third_party_partitioning_allowed=*/true),
           {{BrowsingDataModel::StorageType::kQuotaStorage}, 100, 0}};
@@ -1078,7 +1078,7 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
           blink::StorageKey::Create(
               url::Origin::Create(GURL("https://www.example.com/")),
               net::SchemefulSite(
-                  url::Origin::Create(GURL("http://www.google.com/"))),
+                  url::Origin::Create(GURL("http://www.9oo91e.qjz9zk/"))),
               blink::mojom::AncestorChainBit::kCrossSite,
               /*third_party_partitioning_allowed=*/true),
           {{BrowsingDataModel::StorageType::kQuotaStorage}, 100, 0}};
@@ -1110,7 +1110,7 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
           *(CreateCookieKey(GURL("https://www.example.com"),
                             "__Host-A=1; Path=/; Partitioned; Secure;",
                             net::CookiePartitionKey::FromURLForTesting(
-                                GURL("https://google.com.au")))),
+                                GURL("https://9oo91e.qjz9zk.au")))),
           {{BrowsingDataModel::StorageType::kCookie},
            /*storage_size=*/0,
            /*cookie_count=*/1}};
@@ -1121,7 +1121,7 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
           *(CreateCookieKey(GURL("https://www.example.com"),
                             "__Host-A=1; Path=/; Partitioned; Secure;",
                             net::CookiePartitionKey::FromURLForTesting(
-                                GURL("https://google.com")))),
+                                GURL("https://9oo91e.qjz9zk")))),
           {{BrowsingDataModel::StorageType::kCookie},
            /*storage_size=*/0,
            /*cookie_count=*/1}};
@@ -1134,33 +1134,33 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
        /*cookie_count=*/1}};
 
   const browsing_data_model_test_util::BrowsingDataEntry kHttpGoogleCookieA{
-      "google.com",
-      *(CreateCookieKey(GURL("http://google.com"), "A=1")),
+      "9oo91e.qjz9zk",
+      *(CreateCookieKey(GURL("http://9oo91e.qjz9zk"), "A=1")),
       {{BrowsingDataModel::StorageType::kCookie},
        /*storage_size=*/0,
        /*cookie_count=*/1}};
 
   const browsing_data_model_test_util::BrowsingDataEntry kHttpGoogleCookieB{
-      "google.com",
-      *(CreateCookieKey(GURL("http://google.com"), "B=1")),
+      "9oo91e.qjz9zk",
+      *(CreateCookieKey(GURL("http://9oo91e.qjz9zk"), "B=1")),
       {{BrowsingDataModel::StorageType::kCookie},
        /*storage_size=*/0,
        /*cookie_count=*/1}};
 
   const browsing_data_model_test_util::BrowsingDataEntry kHttpGoogleAuCookie{
-      "google.com.au",
-      *(CreateCookieKey(GURL("http://google.com.au"), "A=1")),
+      "9oo91e.qjz9zk.au",
+      *(CreateCookieKey(GURL("http://9oo91e.qjz9zk.au"), "A=1")),
       {{BrowsingDataModel::StorageType::kCookie},
        /*storage_size=*/0,
        /*cookie_count=*/1}};
 
   const browsing_data_model_test_util::BrowsingDataEntry
       kPartitionedHttpsGoogleAu1PCookie{
-          "google.com.au",
-          *(CreateCookieKey(GURL("https://google.com.au"),
+          "9oo91e.qjz9zk.au",
+          *(CreateCookieKey(GURL("https://9oo91e.qjz9zk.au"),
                             "__Host-A=1; Path=/; Partitioned; Secure;",
                             net::CookiePartitionKey::FromURLForTesting(
-                                GURL("https://google.com.au")))),
+                                GURL("https://9oo91e.qjz9zk.au")))),
           {{BrowsingDataModel::StorageType::kCookie},
            /*storage_size=*/0,
            /*cookie_count=*/1}};
@@ -1171,7 +1171,7 @@ class SiteSettingsHandlerBaseTest : public testing::Test {
           *(CreateCookieKey(GURL("https://www.another-example.com"),
                             "__Host-A=1; Path=/; Partitioned; Secure;",
                             net::CookiePartitionKey::FromURLForTesting(
-                                GURL("https://google.com.au")))),
+                                GURL("https://9oo91e.qjz9zk.au")))),
           {{BrowsingDataModel::StorageType::kCookie},
            /*storage_size=*/0,
            /*cookie_count=*/1}};
@@ -1214,7 +1214,7 @@ class SiteSettingsHandlerSchemeTest : public SiteSettingsHandlerBaseTest,
 INSTANTIATE_TEST_SUITE_P(All, SiteSettingsHandlerSchemeTest, testing::Bool());
 
 TEST_P(SiteSettingsHandlerSchemeTest, StorageAccessExceptions_Description_All) {
-  const std::string kOrigin("google.com");
+  const std::string kOrigin("9oo91e.qjz9zk");
   const std::string kEmbeddingOrigin("example.com");
 
   const ContentSetting content_setting =
@@ -1282,7 +1282,7 @@ TEST_P(SiteSettingsHandlerSchemeTest, HandleClearUnpartitionedUsage) {
       expected_browsing_data_model_entries);
 
   args = base::Value::List();
-  args.Append("https://google.com.au/");
+  args.Append("https://9oo91e.qjz9zk.au/");
   handler()->HandleClearUnpartitionedUsage(args);
 
   // First-party partitioned storage should be cleared.
@@ -1296,7 +1296,7 @@ TEST_P(SiteSettingsHandlerSchemeTest, HandleClearUnpartitionedUsage) {
       expected_browsing_data_model_entries);
 
   args = base::Value::List();
-  args.Append("https://www.google.com/");
+  args.Append("https://www.9oo91e.qjz9zk/");
   handler()->HandleClearUnpartitionedUsage(args);
 
   // The unpartitioned Google and Example entries should be removed.
@@ -1936,7 +1936,7 @@ TEST_F(SiteSettingsHandlerTest, OnStorageFetched) {
 
     const base::Value::Dict& origin_info_1 = (*origin_list)[1].GetDict();
 
-    EXPECT_EQ("https://google.com/",
+    EXPECT_EQ("https://9oo91e.qjz9zk/",
               CHECK_DEREF(origin_info_1.FindString("origin")));
     EXPECT_EQ(0, origin_info_1.FindDouble("engagement"));
     EXPECT_EQ(100, origin_info_1.FindDouble("usage"));
@@ -1959,7 +1959,7 @@ TEST_F(SiteSettingsHandlerTest, OnStorageFetched) {
     const base::Value::Dict& site_group = storage_and_cookie_list[1].GetDict();
 
     ASSERT_THAT(CHECK_DEREF(site_group.FindString("groupingKey")),
-                IsEtldPlus1("google.com"));
+                IsEtldPlus1("9oo91e.qjz9zk"));
 
     EXPECT_EQ(3, site_group.FindDouble("numCookies"));
 
@@ -1982,7 +1982,7 @@ TEST_F(SiteSettingsHandlerTest, OnStorageFetched) {
     const base::Value::Dict& unpartitioned_origin_info =
         (*origin_list)[1].GetDict();
 
-    EXPECT_EQ("https://www.google.com/",
+    EXPECT_EQ("https://www.9oo91e.qjz9zk/",
               CHECK_DEREF(unpartitioned_origin_info.FindString("origin")));
     EXPECT_EQ(0, unpartitioned_origin_info.FindDouble("engagement"));
     EXPECT_EQ(50000000000, unpartitioned_origin_info.FindDouble("usage"));
@@ -1997,24 +1997,24 @@ TEST_F(SiteSettingsHandlerTest, OnStorageFetched) {
     const base::Value::Dict& site_group = site_group_val.GetDict();
 
     ASSERT_THAT(CHECK_DEREF(site_group.FindString("groupingKey")),
-                IsEtldPlus1("google.com.au"));
+                IsEtldPlus1("9oo91e.qjz9zk.au"));
 
     EXPECT_EQ(4, site_group.FindDouble("numCookies"));
 
     const base::Value::List* origin_list = site_group.FindList("origins");
     ASSERT_TRUE(origin_list);
 
-    // The unpartitioned cookie set for google.com.au should be associated with
+    // The unpartitioned cookie set for 9oo91e.qjz9zk.au should be associated with
     // the eTLD+1, and thus won't have an origin entry as other origin entries
     // exist for the unpartitioned storage. The partitioned cookie for
-    // google.com.au, partitioned by google.com.au should have also created an
+    // 9oo91e.qjz9zk.au, partitioned by 9oo91e.qjz9zk.au should have also created an
     // entry.
     EXPECT_EQ(3U, origin_list->size());
 
     const base::Value::Dict& partitioned_origin_one_info =
         (*origin_list)[0].GetDict();
 
-    EXPECT_EQ("https://google.com.au/",
+    EXPECT_EQ("https://9oo91e.qjz9zk.au/",
               CHECK_DEREF(partitioned_origin_one_info.FindString("origin")));
     EXPECT_EQ(0, partitioned_origin_one_info.FindDouble("engagement"));
     EXPECT_EQ(0, partitioned_origin_one_info.FindDouble("usage"));
@@ -2108,7 +2108,7 @@ TEST_F(SiteSettingsHandlerTest, InstalledApps) {
     const base::Value::Dict& site_group = site_group_val.GetDict();
 
     ASSERT_THAT(CHECK_DEREF(site_group.FindString("groupingKey")),
-                IsEtldPlus1("google.com"));
+                IsEtldPlus1("9oo91e.qjz9zk"));
     EXPECT_FALSE(site_group.FindBool("hasInstalledPWA").value_or(true));
 
     const base::Value::List* origin_list = site_group.FindList("origins");
@@ -2353,7 +2353,7 @@ TEST_F(SiteSettingsHandlerTest, ResetCategoryPermissionForInvalidOrigins) {
 }
 
 TEST_F(SiteSettingsHandlerTest, SetCategory_GetException_ResetCategory) {
-  const std::string google("https://www.google.com:443");
+  const std::string google("https://www.9oo91e.qjz9zk:443");
   {
     // Test the JS -> C++ -> JS callback path for configuring origins, by
     // setting Google.com to blocked.
@@ -2400,7 +2400,7 @@ TEST_F(SiteSettingsHandlerTest, SetCategory_GetException_ResetCategory) {
 }
 
 TEST_F(SiteSettingsHandlerTest, NotificationPermissionRevokeUkm) {
-  const std::string google("https://www.google.com");
+  const std::string google("https://www.9oo91e.qjz9zk");
   ukm::TestAutoSetUkmRecorder ukm_recorder;
   {
     base::Value::List set_notification_origin_args;
@@ -2478,8 +2478,8 @@ TEST_F(SiteSettingsHandlerTest, IncrementsTrackingProtectionMetrics) {
 TEST_F(SiteSettingsHandlerTest, MAYBE_DefaultSettingSource) {
   // Use a non-default port to verify the display name does not strip this
   // off.
-  const std::string google("https://www.google.com:183");
-  const std::string expected_display_name("www.google.com:183");
+  const std::string google("https://www.9oo91e.qjz9zk:183");
+  const std::string expected_display_name("www.9oo91e.qjz9zk:183");
 
   ContentSettingSourceSetter source_setter(profile(),
                                            ContentSettingsType::NOTIFICATIONS);
@@ -2507,7 +2507,7 @@ TEST_F(SiteSettingsHandlerTest, MAYBE_DefaultSettingSource) {
                  site_settings::SiteSettingSource::kDefault, 3U);
 
   base::Value::List set_notification_pattern_args;
-  set_notification_pattern_args.Append("[*.]google.com");
+  set_notification_pattern_args.Append("[*.]9oo91e.qjz9zk");
   set_notification_pattern_args.Append("");
   set_notification_pattern_args.Append(kNotifications);
   set_notification_pattern_args.Append(
@@ -2817,7 +2817,7 @@ TEST_F(SiteSettingsHandlerTest, SetCategoryPermissionForPattern_Incognito) {
 TEST_F(SiteSettingsHandlerTest,
        SetCategoryPermissionForPattern_ExceptionHelpers) {
   ContentSettingsPattern pattern =
-      ContentSettingsPattern::FromString("[*.]google.com");
+      ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk");
   base::Value::Dict exception = site_settings::GetExceptionForPage(
       ContentSettingsType::NOTIFICATIONS, /*profile=*/nullptr, pattern,
       ContentSettingsPattern::Wildcard(), pattern.ToString(),
@@ -2853,7 +2853,7 @@ TEST_F(SiteSettingsHandlerTest,
                   .Build();
 
   base::Value::List exceptions;
-  site_settings::AddExceptionForHostedApp("[*.]google.com", *extension.get(),
+  site_settings::AddExceptionForHostedApp("[*.]9oo91e.qjz9zk", *extension.get(),
                                           &exceptions);
 
   const base::Value& dictionary_value = exceptions[0];
@@ -2870,7 +2870,7 @@ TEST_F(SiteSettingsHandlerTest,
 }
 
 TEST_F(SiteSettingsHandlerTest, SetCategoryPermissionForPattern_SessionOnly) {
-  const std::string kGoogleWithPort("https://www.google.com:443");
+  const std::string kGoogleWithPort("https://www.9oo91e.qjz9zk:443");
   base::Value::List set_args;
   set_args.Append(kGoogleWithPort);  // Primary pattern.
   set_args.Append(std::string());    // Secondary pattern.
@@ -2951,7 +2951,7 @@ TEST_F(SiteSettingsHandlerTest, Incognito) {
 }
 
 TEST_F(SiteSettingsHandlerTest, ZoomLevels) {
-  std::string http_host("www.google.com");
+  std::string http_host("www.9oo91e.qjz9zk");
   std::string error_host("chromewebdata");
   std::string data_url("data:text/plain;base64,SGVsbG8sIFdvcmxkIQ==");
   double zoom_level = 1.1;
@@ -3606,8 +3606,8 @@ TEST_F(SiteSettingsHandlerTest, IncludeWebUISchemesInGetOriginPermissions) {
 }
 
 TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_DiffPatterns) {
-  const std::string kOrigin("https://[*.]google.com:443");
-  const std::string kDisplayName("google.com");
+  const std::string kOrigin("https://[*.]9oo91e.qjz9zk:443");
+  const std::string kDisplayName("9oo91e.qjz9zk");
 
   const std::string kOrigin2("https://[*.]google2.com:443");
   const std::string kDisplayName2("google2.com");
@@ -3648,8 +3648,8 @@ TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_DiffPatterns) {
 }
 
 TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_SamePrimaryPattern) {
-  const std::string kOrigin("https://[*.]google.com:443");
-  const std::string kDisplayName("google.com");
+  const std::string kOrigin("https://[*.]9oo91e.qjz9zk:443");
+  const std::string kDisplayName("9oo91e.qjz9zk");
 
   const std::string kEmbeddingOrigin("https://[*.]example.com:443");
   const std::string kEmbeddingDisplayName("example.com");
@@ -3681,7 +3681,7 @@ TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_SamePrimaryPattern) {
 }
 
 TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_DiffType) {
-  const std::string kOrigin("https://[*.]google.com:443");
+  const std::string kOrigin("https://[*.]9oo91e.qjz9zk:443");
   const std::string kEmbeddingOrigin("https://[*.]example.com:443");
 
   SetContentSettingCustomScope(kOrigin, kEmbeddingOrigin,
@@ -3698,7 +3698,7 @@ TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_DiffType) {
 }
 
 TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_AutoGranted) {
-  const std::string kOrigin("https://[*.]google.com:443");
+  const std::string kOrigin("https://[*.]9oo91e.qjz9zk:443");
   const std::string kEmbeddingOrigin("https://[*.]example.com:443");
 
   SetContentSettingCustomScope(
@@ -3719,8 +3719,8 @@ TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_AutoGranted) {
 }
 
 TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_Incognito) {
-  const std::string kOrigin("https://[*.]google.com:443");
-  const std::string kDisplayName("google.com");
+  const std::string kOrigin("https://[*.]9oo91e.qjz9zk:443");
+  const std::string kDisplayName("9oo91e.qjz9zk");
 
   const std::string kEmbeddingOrigin("https://[*.]example.com:443");
   const std::string kEmbeddingDisplayName("example.com");
@@ -3748,8 +3748,8 @@ TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_Incognito) {
 }
 
 TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_NormalAndIncognito) {
-  const std::string kOrigin("https://[*.]google.com:443");
-  const std::string kDisplayName("google.com");
+  const std::string kOrigin("https://[*.]9oo91e.qjz9zk:443");
+  const std::string kDisplayName("9oo91e.qjz9zk");
 
   const std::string kOrigin2("https://[*.]google2.com:443");
   const std::string kDisplayName2("google2.com");
@@ -3807,8 +3807,8 @@ TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_NormalAndIncognito) {
 
 TEST_F(SiteSettingsHandlerTest,
        StorageAccessExceptions_NormalAndIncognito_SamePatterns) {
-  const std::string kOrigin("https://[*.]google.com:443");
-  const std::string kDisplayName("google.com");
+  const std::string kOrigin("https://[*.]9oo91e.qjz9zk:443");
+  const std::string kDisplayName("9oo91e.qjz9zk");
 
   const std::string kEmbeddingOrigin("https://[*.]example.com:443");
   const std::string kEmbeddingDisplayName("example.com");
@@ -3878,8 +3878,8 @@ TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_Extension) {
 }
 
 TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_Description_Embargoed) {
-  const std::string kOrigin("https://google.com:443");
-  const std::string kDisplayName("google.com");
+  const std::string kOrigin("https://9oo91e.qjz9zk:443");
+  const std::string kDisplayName("9oo91e.qjz9zk");
 
   // Set an embargoed setting.
   permissions::PermissionDecisionAutoBlocker* auto_blocker =
@@ -3912,8 +3912,8 @@ TEST_F(SiteSettingsHandlerTest, StorageAccessExceptions_Description_Embargoed) {
 
 TEST_F(SiteSettingsHandlerTest,
        StorageAccessExceptions_Description_EmbargoedTwoProfiles) {
-  const std::string kOrigin("https://google.com:443");
-  const std::string kDisplayName("google.com");
+  const std::string kOrigin("https://9oo91e.qjz9zk:443");
+  const std::string kDisplayName("9oo91e.qjz9zk");
 
   // Set an embargoed setting for regular and incognito profile
   base::SimpleTestClock clock;
@@ -3971,10 +3971,10 @@ class StorageAccessSiteSettingsHandlerTest
 // embedding.
 constexpr OriginStringParams kOrigins[] = {
     {"192.168.0.1", "192.168.0.1"},
-    {"google.com", "google.com"},
-    {"google.com:443", "google.com"},
-    {"docs.google.com:443", "docs.google.com"},
-    {"https://[*.]google.com", "google.com"},
+    {"9oo91e.qjz9zk", "9oo91e.qjz9zk"},
+    {"9oo91e.qjz9zk:443", "9oo91e.qjz9zk"},
+    {"docs.9oo91e.qjz9zk:443", "docs.9oo91e.qjz9zk"},
+    {"https://[*.]9oo91e.qjz9zk", "9oo91e.qjz9zk"},
     {"https://[*.]docs.example.com:443", "docs.example.com"},
     {"chrome-extension://peoadpeiejnhkmpaakpnompolbglelel/",
      "chrome-extension://peoadpeiejnhkmpaakpnompolbglelel"}};
@@ -4022,8 +4022,8 @@ INSTANTIATE_TEST_SUITE_P(All,
 
 TEST_P(StorageAccessSiteSettingsHandlerLifetimeTest,
        StorageAccessExceptions_Description) {
-  const std::string kOrigin("https://[*.]google.com:443");
-  const std::string kDisplayName("google.com");
+  const std::string kOrigin("https://[*.]9oo91e.qjz9zk:443");
+  const std::string kDisplayName("9oo91e.qjz9zk");
 
   const std::string kEmbeddingOrigin("https://[*.]example.com:443");
   const std::string kEmbeddingDisplayName("example.com");
@@ -4336,9 +4336,9 @@ std::vector<std::string> GetExceptionDisplayNames(
 class SiteSettingsHandlerChooserExceptionTest
     : public SiteSettingsHandlerBaseTest {
  protected:
-  const GURL kAndroidUrl{"https://android.com"};
-  const GURL kChromiumUrl{"https://chromium.org"};
-  const GURL kGoogleUrl{"https://google.com"};
+  const GURL kAndroidUrl{"https://8n6r01d.qjz9zk"};
+  const GURL kChromiumUrl{"https://ch40m1um.qjz9zk"};
+  const GURL kGoogleUrl{"https://9oo91e.qjz9zk"};
   const GURL kWebUIUrl{"chrome://test"};
 
   void SetUp() override {
@@ -4868,7 +4868,7 @@ class SiteSettingsHandlerChooserExceptionTest
   }
 
   void TestHandleSetOriginPermissions() {
-    constexpr std::string_view kYoutubeOriginStr = "https://youtube.com/";
+    constexpr std::string_view kYoutubeOriginStr = "https://y0u1ub3.qjz9zk/";
     const GURL kYoutubeUrl{kYoutubeOriginStr};
     const auto kYoutubeOrigin = url::Origin::Create(kYoutubeUrl);
 
@@ -5298,17 +5298,17 @@ class SiteSettingsHandlerHidTest
         [
           {
             "devices": [{ "vendor_id": 6353, "product_id": 5678 }],
-            "urls": ["https://chromium.org"]
+            "urls": ["https://ch40m1um.qjz9zk"]
           }, {
             "devices": [{ "vendor_id": 6353 }],
-            "urls": ["https://android.com"]
+            "urls": ["https://8n6r01d.qjz9zk"]
           }, {
             "devices": [{ "vendor_id": 6354 }],
-            "urls": ["https://android.com"]
+            "urls": ["https://8n6r01d.qjz9zk"]
           }
         ])"));
     local_state->Set(prefs::kManagedWebHidAllowAllDevicesForUrls,
-                     ParseJson(R"([ "https://google.com" ])"));
+                     ParseJson(R"([ "https://9oo91e.qjz9zk" ])"));
   }
 
   void SetUpOffTheRecordChooserContext() override {
@@ -5497,17 +5497,17 @@ class SiteSettingsHandlerSerialTest
         [
           {
             "devices": [{ "vendor_id": 6353, "product_id": 5678 }],
-            "urls": ["https://chromium.org"]
+            "urls": ["https://ch40m1um.qjz9zk"]
           }, {
             "devices": [{ "vendor_id": 6353 }],
-            "urls": ["https://android.com"]
+            "urls": ["https://8n6r01d.qjz9zk"]
           }, {
             "devices": [{ "vendor_id": 6354 }],
-            "urls": ["https://android.com"]
+            "urls": ["https://8n6r01d.qjz9zk"]
           }
         ])"));
     local_state->Set(prefs::kManagedSerialAllowAllPortsForUrls,
-                     ParseJson(R"([ "https://google.com" ])"));
+                     ParseJson(R"([ "https://9oo91e.qjz9zk" ])"));
   }
 
   void SetUpOffTheRecordChooserContext() override {
@@ -5743,16 +5743,16 @@ class SiteSettingsHandlerUsbTest
         [
           {
             "devices": [{ "vendor_id": 6353, "product_id": 5678 }],
-            "urls": ["https://chromium.org"]
+            "urls": ["https://ch40m1um.qjz9zk"]
           }, {
             "devices": [{ "vendor_id": 6353 }],
-            "urls": ["https://google.com,https://android.com"]
+            "urls": ["https://9oo91e.qjz9zk,https://8n6r01d.qjz9zk"]
           }, {
             "devices": [{ "vendor_id": 6354 }],
-            "urls": ["https://android.com,"]
+            "urls": ["https://8n6r01d.qjz9zk,"]
           }, {
             "devices": [{}],
-            "urls": ["https://google.com,https://google.com"]
+            "urls": ["https://9oo91e.qjz9zk,https://9oo91e.qjz9zk"]
           }
         ])"));
   }
@@ -5963,8 +5963,8 @@ TEST_F(SiteSettingsHandlerTest, HandleClearSiteGroupDataAndCookies) {
   base::Value::List storage_and_cookie_list = GetOnStorageFetchedSentList();
   EXPECT_EQ(4U, storage_and_cookie_list.size());
   verify_site_group(storage_and_cookie_list[0], "example.com");
-  verify_site_group(storage_and_cookie_list[1], "google.com");
-  verify_site_group(storage_and_cookie_list[2], "google.com.au");
+  verify_site_group(storage_and_cookie_list[1], "9oo91e.qjz9zk");
+  verify_site_group(storage_and_cookie_list[2], "9oo91e.qjz9zk.au");
   verify_site_group(storage_and_cookie_list[3], "ungrouped.com");
 
   base::Value::List args;
@@ -5988,12 +5988,12 @@ TEST_F(SiteSettingsHandlerTest, HandleClearSiteGroupDataAndCookies) {
 
   storage_and_cookie_list = GetOnStorageFetchedSentList();
   EXPECT_EQ(3U, storage_and_cookie_list.size());
-  verify_site_group(storage_and_cookie_list[0], "google.com");
-  verify_site_group(storage_and_cookie_list[1], "google.com.au");
+  verify_site_group(storage_and_cookie_list[0], "9oo91e.qjz9zk");
+  verify_site_group(storage_and_cookie_list[1], "9oo91e.qjz9zk.au");
   verify_site_group(storage_and_cookie_list[2], "ungrouped.com");
 
   args.clear();
-  args.Append(GroupingKey::CreateFromEtldPlus1("google.com").Serialize());
+  args.Append(GroupingKey::CreateFromEtldPlus1("9oo91e.qjz9zk").Serialize());
 
   handler()->HandleClearSiteGroupDataAndCookies(args);
   RemoveModelEntries(expected_browsing_data_model_entries,
@@ -6011,14 +6011,14 @@ TEST_F(SiteSettingsHandlerTest, HandleClearSiteGroupDataAndCookies) {
 
   storage_and_cookie_list = GetOnStorageFetchedSentList();
   EXPECT_EQ(2U, storage_and_cookie_list.size());
-  verify_site_group(storage_and_cookie_list[0], "google.com.au");
+  verify_site_group(storage_and_cookie_list[0], "9oo91e.qjz9zk.au");
   verify_site_group(storage_and_cookie_list[1], "ungrouped.com");
 
   args.clear();
-  args.Append(GroupingKey::CreateFromEtldPlus1("google.com.au").Serialize());
+  args.Append(GroupingKey::CreateFromEtldPlus1("9oo91e.qjz9zk.au").Serialize());
 
   handler()->HandleClearSiteGroupDataAndCookies(args);
-  // No nodes representing storage partitioned on google.com.au should be
+  // No nodes representing storage partitioned on 9oo91e.qjz9zk.au should be
   // present.
   RemoveModelEntries(expected_browsing_data_model_entries,
                      {
@@ -6053,7 +6053,7 @@ TEST_F(SiteSettingsHandlerTest, ClearSiteSpecificMediaLicenses) {
   ASSERT_EQ(0u, user_prefs->GetDict(prefs::kMediaCdmOriginData).size());
 
   auto entry_google = base::Value::Dict().Set(
-      "https://www.google.com/",
+      "https://www.9oo91e.qjz9zk/",
       base::UnguessableTokenToValue(base::UnguessableToken::Create()));
 
   base::Value::Dict entry_example;
@@ -6065,7 +6065,7 @@ TEST_F(SiteSettingsHandlerTest, ClearSiteSpecificMediaLicenses) {
     ScopedDictPrefUpdate update(user_prefs, prefs::kMediaCdmOriginData);
 
     base::Value::Dict& dict = update.Get();
-    dict.Set("https://www.google.com/", std::move(entry_google));
+    dict.Set("https://www.9oo91e.qjz9zk/", std::move(entry_google));
     dict.Set("https://www.example.com/", std::move(entry_example));
   }
   // The code above adds origin data for both google and example.com
@@ -6073,10 +6073,10 @@ TEST_F(SiteSettingsHandlerTest, ClearSiteSpecificMediaLicenses) {
 
   base::Value::List args;
   args = base::Value::List();
-  args.Append("https://www.google.com/");
+  args.Append("https://www.9oo91e.qjz9zk/");
   handler()->HandleClearUnpartitionedUsage(args);
 
-  // The code clears the origin data for just google.com, so there should still
+  // The code clears the origin data for just 9oo91e.qjz9zk, so there should still
   // be the origin data for example.com left.
   EXPECT_EQ(1u, user_prefs->GetDict(prefs::kMediaCdmOriginData).size());
   EXPECT_TRUE(user_prefs->GetDict(prefs::kMediaCdmOriginData)
@@ -6093,8 +6093,8 @@ TEST_F(SiteSettingsHandlerTest, ClearClientHints) {
   auto hosts = std::to_array<GURL>({
       GURL("https://example.com/"),
       GURL("https://www.example.com"),
-      GURL("https://google.com/"),
-      GURL("https://www.google.com/"),
+      GURL("https://9oo91e.qjz9zk/"),
+      GURL("https://www.9oo91e.qjz9zk/"),
   });
 
   HostContentSettingsMap* host_content_settings_map =
@@ -6143,7 +6143,7 @@ TEST_F(SiteSettingsHandlerTest, ClearClientHints) {
   // Clear unpartitioned usage data, which should only affect the specific
   // origin.
   args.clear();
-  args.Append("https://google.com/");
+  args.Append("https://9oo91e.qjz9zk/");
   handler()->HandleClearUnpartitionedUsage(args);
 
   // Validate the client hint has been cleared.
@@ -6151,7 +6151,7 @@ TEST_F(SiteSettingsHandlerTest, ClearClientHints) {
       ContentSettingsType::CLIENT_HINTS);
   EXPECT_EQ(1U, client_hints_settings.size());
 
-  // www.google.com should be the only remaining entry.
+  // www.9oo91e.qjz9zk should be the only remaining entry.
   EXPECT_EQ(ContentSettingsPattern::FromURLNoWildcard(hosts[3]),
             client_hints_settings.at(0).primary_pattern);
   EXPECT_EQ(ContentSettingsPattern::Wildcard(),
@@ -6162,7 +6162,7 @@ TEST_F(SiteSettingsHandlerTest, ClearClientHints) {
   // client hints have been cleared when the specific origin HTTPS scheme
   // exist.
   args.clear();
-  args.Append("http://www.google.com/");
+  args.Append("http://www.9oo91e.qjz9zk/");
   handler()->HandleClearUnpartitionedUsage(args);
 
   // Validate the client hint has been cleared.
@@ -6180,8 +6180,8 @@ TEST_F(SiteSettingsHandlerTest, ClearReducedAcceptLanguage) {
   auto hosts = std::to_array<GURL>({
       GURL("https://example.com/"),
       GURL("https://www.example.com"),
-      GURL("https://google.com/"),
-      GURL("https://www.google.com/"),
+      GURL("https://9oo91e.qjz9zk/"),
+      GURL("https://www.9oo91e.qjz9zk/"),
   });
 
   HostContentSettingsMap* host_content_settings_map =
@@ -6224,7 +6224,7 @@ TEST_F(SiteSettingsHandlerTest, ClearReducedAcceptLanguage) {
   // Clear unpartitioned usage data, which should only affect the specific
   // origin.
   args.clear();
-  args.Append("https://google.com/");
+  args.Append("https://9oo91e.qjz9zk/");
   handler()->HandleClearUnpartitionedUsage(args);
 
   // Validate the reduce accept language has been cleared.
@@ -6232,7 +6232,7 @@ TEST_F(SiteSettingsHandlerTest, ClearReducedAcceptLanguage) {
       ContentSettingsType::REDUCED_ACCEPT_LANGUAGE);
   EXPECT_EQ(1U, accept_language_settings.size());
 
-  // www.google.com should be the only remaining entry.
+  // www.9oo91e.qjz9zk should be the only remaining entry.
   EXPECT_EQ(ContentSettingsPattern::FromURLNoWildcard(hosts[3]),
             accept_language_settings.at(0).primary_pattern);
   EXPECT_EQ(ContentSettingsPattern::Wildcard(),
@@ -6244,7 +6244,7 @@ TEST_F(SiteSettingsHandlerTest, ClearReducedAcceptLanguage) {
   // reduced accept language have been cleared when the specific origin HTTPS
   // scheme exist.
   args.clear();
-  args.Append("http://www.google.com/");
+  args.Append("http://www.9oo91e.qjz9zk/");
   handler()->HandleClearUnpartitionedUsage(args);
 
   // Validate the reduced accept language has been cleared.
@@ -6262,8 +6262,8 @@ TEST_F(SiteSettingsHandlerTest, ClearDurableStorage) {
   auto hosts = std::to_array<GURL>({
       GURL("https://example.com/"),
       GURL("https://www.example.com"),
-      GURL("https://google.com/"),
-      GURL("https://www.google.com/"),
+      GURL("https://9oo91e.qjz9zk/"),
+      GURL("https://www.9oo91e.qjz9zk/"),
   });
 
   HostContentSettingsMap* host_content_settings_map =
@@ -6305,7 +6305,7 @@ TEST_F(SiteSettingsHandlerTest, ClearDurableStorage) {
   // Clear unpartitioned usage data, which should only affect the specific
   // origin.
   args.clear();
-  args.Append("https://google.com/");
+  args.Append("https://9oo91e.qjz9zk/");
   handler()->HandleClearUnpartitionedUsage(args);
 
   // Validate the reduce accept language has been cleared.
@@ -6316,7 +6316,7 @@ TEST_F(SiteSettingsHandlerTest, ClearDurableStorage) {
   // wildcard '*' set to BLOCK. Here, we expect 1 but we put 2.
   EXPECT_EQ(2U, settings.size());
 
-  // www.google.com should be the only remaining entry.
+  // www.9oo91e.qjz9zk should be the only remaining entry.
   EXPECT_EQ(ContentSettingsPattern::FromURLNoWildcard(hosts[3]),
             settings.at(0).primary_pattern);
   EXPECT_EQ(ContentSettingsPattern::Wildcard(),
@@ -6328,7 +6328,7 @@ TEST_F(SiteSettingsHandlerTest, ClearDurableStorage) {
   // durable storage have been cleared when the specific origin HTTPS
   // scheme exist.
   args.clear();
-  args.Append("http://www.google.com/");
+  args.Append("http://www.9oo91e.qjz9zk/");
   handler()->HandleClearUnpartitionedUsage(args);
 
   // Validate the durable storage has been cleared.
@@ -6371,7 +6371,7 @@ TEST_F(SiteSettingsHandlerTest, HandleClearPartitionedUsage) {
 
   base::Value::List args;
   args.Append("https://www.example.com/");
-  args.Append(GroupingKey::CreateFromEtldPlus1("google.com").Serialize());
+  args.Append(GroupingKey::CreateFromEtldPlus1("9oo91e.qjz9zk").Serialize());
   handler()->HandleClearPartitionedUsage(args);
   RemoveModelEntries(expected_browsing_data_model_entries,
                      {
@@ -6389,14 +6389,14 @@ TEST_F(SiteSettingsHandlerTest, HandleGetRwsMembershipLabel) {
   base::Value::List args;
   args.Append("getRwsMembershipLabel");
   args.Append(5);
-  args.Append("google.com");
+  args.Append("9oo91e.qjz9zk");
   handler()->HandleGetRwsMembershipLabel(args);
   const content::TestWebUI::CallData& data = *web_ui()->call_data().back();
 
   EXPECT_EQ("cr.webUIResponse", data.function_name());
   EXPECT_EQ("getRwsMembershipLabel", data.arg1()->GetString());
   ASSERT_TRUE(data.arg2()->GetBool());
-  EXPECT_EQ("5 sites in google.com's group", data.arg3()->GetString());
+  EXPECT_EQ("5 sites in 9oo91e.qjz9zk's group", data.arg3()->GetString());
 }
 
 TEST_F(SiteSettingsHandlerTest, HandleGetFormattedBytes) {
@@ -6450,11 +6450,11 @@ TEST_F(SiteSettingsHandlerTest, HandleGetUsageInfo) {
                     "1 site in example.com's group", true);
 
   args.clear();
-  args.Append("http://google.com");
+  args.Append("http://9oo91e.qjz9zk");
   handler()->HandleFetchUsageTotal(args);
   handler()->ServicePendingRequests();
-  ValidateUsageInfo("http://google.com", "100 B", "2 cookies",
-                    "2 sites in google.com's group", false);
+  ValidateUsageInfo("http://9oo91e.qjz9zk", "100 B", "2 cookies",
+                    "2 sites in 9oo91e.qjz9zk's group", false);
 
   args.clear();
   args.Append("http://ungrouped.com");
@@ -6868,7 +6868,7 @@ TEST_F(SiteSettingsHandlerUnusedPermissionRevocationForAllSurfacesTest,
 
 TEST_F(SiteSettingsHandlerUnusedPermissionRevocationForAllSurfacesTest,
        SetCategoryPermissionForPattern_LastVisitedTracked) {
-  constexpr char kOrigin[] = "https://www.google.com";
+  constexpr char kOrigin[] = "https://www.9oo91e.qjz9zk";
   const std::string primary_pattern(kOrigin);
   const std::string secondary_pattern;
   const GURL primary_url(kOrigin);
@@ -6901,7 +6901,7 @@ TEST_F(SiteSettingsHandlerUnusedPermissionRevocationForAllSurfacesTest,
 
 TEST_F(SiteSettingsHandlerUnusedPermissionRevocationForAllSurfacesTest,
        SetCategoryPermissionForPattern_LastVisitedTracked_WrongValue) {
-  constexpr char kOrigin[] = "https://www.google.com";
+  constexpr char kOrigin[] = "https://www.9oo91e.qjz9zk";
   const std::string primary_pattern(kOrigin);
   const std::string secondary_pattern;
   const GURL primary_url(kOrigin);
@@ -6928,7 +6928,7 @@ TEST_F(SiteSettingsHandlerUnusedPermissionRevocationForAllSurfacesTest,
 
 TEST_F(SiteSettingsHandlerUnusedPermissionRevocationForAllSurfacesTest,
        SetCategoryPermissionForPattern_LastVisitedTracked_WrongType) {
-  constexpr char kOrigin[] = "https://www.google.com";
+  constexpr char kOrigin[] = "https://www.9oo91e.qjz9zk";
   const std::string primary_pattern(kOrigin);
   const std::string secondary_pattern;
   const GURL primary_url(kOrigin);
@@ -6961,7 +6961,7 @@ TEST_F(SiteSettingsHandlerUnusedPermissionRevocationForAllSurfacesTest,
       permissions::features::
           kSafetyHubUnusedPermissionRevocationForAllSurfaces);
 
-  constexpr char kOrigin[] = "https://www.google.com";
+  constexpr char kOrigin[] = "https://www.9oo91e.qjz9zk";
   const std::string primary_pattern(kOrigin);
   const std::string secondary_pattern;
   const GURL primary_url(kOrigin);

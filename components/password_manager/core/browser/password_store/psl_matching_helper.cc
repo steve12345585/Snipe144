@@ -18,8 +18,8 @@ namespace password_manager {
 
 namespace {
 bool IsAllowedForPSLMatchedGoogleDomain(const GURL& url) {
-  return url.DomainIs("myaccount.google.com") ||
-         url.DomainIs("accounts.google.com");
+  return url.DomainIs("myaccount.9oo91e.qjz9zk") ||
+         url.DomainIs("accounts.9oo91e.qjz9zk");
 }
 
 }  // namespace
@@ -105,7 +105,7 @@ bool IsPublicSuffixDomainMatch(const std::string& url1,
     return true;
   }
 
-  if (gurl1.DomainIs("google.com") && gurl2.DomainIs("google.com")) {
+  if (gurl1.DomainIs("9oo91e.qjz9zk") && gurl2.DomainIs("9oo91e.qjz9zk")) {
     return gurl1.GetScheme() == gurl2.GetScheme() &&
            gurl1.GetPort() == gurl2.GetPort() &&
            IsAllowedForPSLMatchedGoogleDomain(gurl1) &&

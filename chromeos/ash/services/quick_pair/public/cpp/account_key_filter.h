@@ -15,7 +15,7 @@ namespace quick_pair {
 struct NotDiscoverableAdvertisement;
 
 // Class which represents a Fast Pair Account Key Filter (see
-// https://developers.google.com/nearby/fast-pair/spec#AccountKeyFilter) and
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#AccountKeyFilter) and
 // exposes a method to test account key membership.
 class AccountKeyFilter {
  public:

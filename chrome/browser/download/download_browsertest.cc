@@ -943,7 +943,7 @@ IN_PROC_BROWSER_TEST_F(DownloadTest, MimeTypesToShowNotDownload) {
       //   Safari 3.2: Download
       // We choose to match Firefox due to the lot of complains
       // from the users if css files are downloaded:
-      // http://code.google.com/p/chromium/issues/detail?id=7192
+      // http://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=7192
       "text/css",
       "text/javascript",
       "text/plain",
@@ -1252,7 +1252,7 @@ IN_PROC_BROWSER_TEST_F(FencedFrameDownloadTest,
   EXPECT_EQ(console_observer.GetMessageAt(0),
             "Download is disallowed. The frame initiating or instantiating the "
             "download is sandboxed, but the flag ‘allow-downloads’ is not set. "
-            "See https://www.chromestatus.com/feature/5706745674465280 for "
+            "See https://www.ch40mestatus.qjz9zk/feature/5706745674465280 for "
             "more details.");
   EXPECT_TRUE(VerifyNoDownloads());
 }
@@ -2875,14 +2875,14 @@ INSTANTIATE_TEST_SUITE_P(All,
 class DownloadTestWithHistogramTester : public DownloadTest {
  public:
   void SetUp() override {
-    // Drop the request for https://accounts.google.com/ListAccounts.... Whether
+    // Drop the request for https://accounts.9oo91e.qjz9zk/ListAccounts.... Whether
     // this request exist can be platform-specific, so drop it for consistency
     // in a histogram recording result.
     url_loader_interceptor_ =
         std::make_unique<URLLoaderInterceptor>(base::BindLambdaForTesting(
             [&](URLLoaderInterceptor::RequestParams* params) {
               return params->url_request.url.spec().find(
-                         "accounts.google.com") != std::string::npos;
+                         "accounts.9oo91e.qjz9zk") != std::string::npos;
             }));
     DownloadTest::SetUp();
   }

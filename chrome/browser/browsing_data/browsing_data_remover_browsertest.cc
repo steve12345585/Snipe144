@@ -346,7 +346,7 @@ class DiceBrowsingDataRemoverBrowserTest
       DCHECK(
           !identity_manager->HasPrimaryAccount(signin::ConsentLevel::kSignin));
       return signin::MakePrimaryAccountAvailable(identity_manager,
-                                                 account_id + "@gmail.com",
+                                                 account_id + "@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
     }
     auto account_info =

@@ -468,7 +468,7 @@ HRESULT GetSidFromDomainAccountInfo(const std::wstring& domain,
                                     wchar_t* sid,
                                     ULONG length) {
   // Max SID length is 256 characters.
-  // https://docs.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-offlineuseraccounts-offlinedomainaccounts-offlinedomainaccount-sid
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-shell-setup-offlineuseraccounts-offlinedomainaccounts-offlinedomainaccount-sid
   wchar_t sid1[256];
   wchar_t sid2[256];
 

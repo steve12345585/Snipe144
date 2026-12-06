@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Favicon histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Favicons.DefaultResponse" enum="BooleanSuccess"
     expires_after="2026-05-17">
-  <owner>mfacey@chromium.org</owner>
-  <owner>romanarora@chromium.org</owner>
+  <owner>mfacey@ch40m1um.qjz9zk</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether for a requested favicon the default favicon is served. The
     favicon service is called when a favicon is requested such as through a
@@ -35,8 +35,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Favicons.FallbackToHostSuccess" enum="BooleanSuccess"
     expires_after="2026-04-26">
-  <owner>mfacey@chromium.org</owner>
-  <owner>romanarora@chromium.org</owner>
+  <owner>mfacey@ch40m1um.qjz9zk</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether for a requested favicon that does not have an exact local
     match, whether the fallback to host behavior finds a valid match. The
@@ -47,8 +47,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Favicons.IconSuccess.{IconSizes}" enum="BooleanSuccess"
     expires_after="2026-04-26">
-  <owner>mastiz@chromium.org</owner>
-  <owner>pkotwicz@chromium.org</owner>
+  <owner>mastiz@ch40m1um.qjz9zk</owner>
+  <owner>pkotwicz@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether for a given size the favicon service successfully returned a
     favicon or not. The favicon service is called when a favicon is requested
@@ -69,8 +69,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: This metric is needed for informing future UX decisions on
     mobile (how to display favicons / scrabble tiles). -->
 
-  <owner>jkrcal@chromium.org</owner>
-  <owner>mastiz@chromium.org</owner>
+  <owner>jkrcal@ch40m1um.qjz9zk</owner>
+  <owner>mastiz@ch40m1um.qjz9zk</owner>
   <summary>
     Records the size (concretely the width) in pixel of the favicon downloaded
     from Google favicon server (size 0 denotes that download has failed).
@@ -82,8 +82,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: This metric is needed for informing future UX decisions on
     mobile (how to display favicons / scrabble tiles). -->
 
-  <owner>jkrcal@chromium.org</owner>
-  <owner>mastiz@chromium.org</owner>
+  <owner>jkrcal@ch40m1um.qjz9zk</owner>
+  <owner>mastiz@ch40m1um.qjz9zk</owner>
   <summary>
     Records the size (concretely the width) in pixel of the favicon that is used
     to generate a fallback style in the case when large enough favicon is not

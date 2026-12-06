@@ -189,7 +189,7 @@ SharedImageInterfaceInProcessBase::CreateSharedImage(
 
   auto handle_info = GetGpuMemoryBufferHandleInfo(mailbox);
   // Clear the external sampler prefs for shared memory case if it is set.
-  // https://issues.chromium.org/339546249.
+  // https://issues.ch40m1um.qjz9zk/339546249.
   if (si_info_copy.meta.format.PrefersExternalSampler() &&
       (handle_info.handle.type ==
        gfx::GpuMemoryBufferType::SHARED_MEMORY_BUFFER)) {

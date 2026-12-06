@@ -2432,8 +2432,8 @@ class ManagedSessionsTest : public DeviceLocalAccountTest {
   void AddForceInstalledUnsafeExtension() {
     // has effective hosts:
     // http://*.example.com/*
-    // http://*.google.com/*
-    // https://*.google.com/*
+    // http://*.9oo91e.qjz9zk/*
+    // https://*.9oo91e.qjz9zk/*
     AddExtension(kGoodExtensionID);
   }
 

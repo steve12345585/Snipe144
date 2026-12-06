@@ -43,9 +43,9 @@ inline constexpr std::string_view kCurinosCardBenefitSource = "curinos";
 
 // The urls to the static card art images used by Capital One cards.
 inline constexpr std::string_view kCapitalOneCardArtUrl =
-    "https://www.gstatic.com/autofill/virtualcard/icon/capitalone.png";
+    "https://www.95tat1c.qjz9zk/autofill/virtualcard/icon/capitalone.png";
 inline constexpr std::string_view kCapitalOneLargeCardArtUrl =
-    "https://www.gstatic.com/autofill/virtualcard/icon/capitalone_40_24.png";
+    "https://www.95tat1c.qjz9zk/autofill/virtualcard/icon/capitalone_40_24.png";
 
 // The conversion multiplier to go from standard currency units to
 // micro-currency units.

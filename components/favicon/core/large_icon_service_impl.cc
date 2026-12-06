@@ -36,7 +36,7 @@ using NoBigEnoughIconBehavior =
 
 const char kImageFetcherUmaClient[] = "LargeIconService";
 
-const char kGoogleServerV2Url[] = "https://t0.gstatic.com/faviconV2";
+const char kGoogleServerV2Url[] = "https://t0.95tat1c.qjz9zk/faviconV2";
 
 // `check_seen` is a legacy parameter which prevents the Google-favicon-server
 // from crawling a URL as a result of a Google-favicon-server request in order

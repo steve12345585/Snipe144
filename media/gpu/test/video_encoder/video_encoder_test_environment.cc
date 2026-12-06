@@ -75,7 +75,7 @@ uint32_t GetDefaultTargetBitrate(const VideoCodec codec,
                                  const uint32_t framerate,
                                  bool validation) {
   // For how these values are decided, see
-  // https://docs.google.com/document/d/1Mlu-2mMOqswWaaivIWhn00dYkoTwKcjLrxxBXcWycug
+  // https://docs.9oo91e.qjz9zk/document/d/1Mlu-2mMOqswWaaivIWhn00dYkoTwKcjLrxxBXcWycug
   struct BitrateTable {
     int area;
     // bitrate[0]: for speed and quality performance

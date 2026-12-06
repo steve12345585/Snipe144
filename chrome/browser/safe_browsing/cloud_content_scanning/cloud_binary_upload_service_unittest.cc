@@ -1062,13 +1062,13 @@ TEST_F(CloudBinaryUploadServiceTest, ConnectorUrlParams) {
     MockRequest request(
         base::DoNothing(),
         CloudAnalysisSettingsWithUrl(
-            "https://safebrowsing.google.com/safebrowsing/uploads/scan"));
+            "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan"));
     request.set_device_token("fake_token1");
     request.set_analysis_connector(enterprise_connectors::FILE_ATTACHED);
     request.add_tag("dlp");
     request.add_tag("malware");
 
-    ASSERT_EQ(GURL("https://safebrowsing.google.com/safebrowsing/uploads/"
+    ASSERT_EQ(GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/"
                    "scan?device_token=fake_token1&connector=OnFileAttached&tag="
                    "dlp&tag=malware"),
               request.GetUrlWithParams());
@@ -1077,12 +1077,12 @@ TEST_F(CloudBinaryUploadServiceTest, ConnectorUrlParams) {
     MockRequest request(
         base::DoNothing(),
         CloudAnalysisSettingsWithUrl(
-            "https://safebrowsing.google.com/safebrowsing/uploads/scan"));
+            "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan"));
     request.set_device_token("fake_token2");
     request.set_analysis_connector(enterprise_connectors::FILE_DOWNLOADED);
     request.add_tag("malware");
 
-    ASSERT_EQ(GURL("https://safebrowsing.google.com/safebrowsing/uploads/"
+    ASSERT_EQ(GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/"
                    "scan?device_token=fake_token2&connector=OnFileDownloaded&"
                    "tag=malware"),
               request.GetUrlWithParams());
@@ -1091,13 +1091,13 @@ TEST_F(CloudBinaryUploadServiceTest, ConnectorUrlParams) {
     MockRequest request(
         base::DoNothing(),
         CloudAnalysisSettingsWithUrl(
-            "https://safebrowsing.google.com/safebrowsing/uploads/scan"));
+            "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan"));
     request.set_device_token("fake_token3");
     request.set_analysis_connector(enterprise_connectors::BULK_DATA_ENTRY);
     request.add_tag("dlp");
 
     ASSERT_EQ(
-        GURL("https://safebrowsing.google.com/safebrowsing/uploads/"
+        GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/"
              "scan?device_token=fake_token3&connector=OnBulkDataEntry&tag=dlp"),
         request.GetUrlWithParams());
   }
@@ -1105,10 +1105,10 @@ TEST_F(CloudBinaryUploadServiceTest, ConnectorUrlParams) {
     MockRequest request(
         base::DoNothing(),
         CloudAnalysisSettingsWithUrl(
-            "https://safebrowsing.google.com/safebrowsing/uploads/scan"));
+            "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan"));
     request.set_device_token("fake_token4");
 
-    ASSERT_EQ(GURL("https://safebrowsing.google.com/safebrowsing/uploads/"
+    ASSERT_EQ(GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/"
                    "scan?device_token=fake_token4"),
               request.GetUrlWithParams());
   }
@@ -1116,12 +1116,12 @@ TEST_F(CloudBinaryUploadServiceTest, ConnectorUrlParams) {
     MockRequest request(
         base::DoNothing(),
         CloudAnalysisSettingsWithUrl(
-            "https://safebrowsing.google.com/safebrowsing/uploads/scan"));
+            "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan"));
     request.set_device_token("fake_token5");
     request.set_analysis_connector(
         enterprise_connectors::ANALYSIS_CONNECTOR_UNSPECIFIED);
 
-    ASSERT_EQ(GURL("https://safebrowsing.google.com/safebrowsing/uploads/"
+    ASSERT_EQ(GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/"
                    "scan?device_token=fake_token5"),
               request.GetUrlWithParams());
   }
@@ -1130,12 +1130,12 @@ TEST_F(CloudBinaryUploadServiceTest, ConnectorUrlParams) {
     MockRequest request(
         base::DoNothing(),
         CloudAnalysisSettingsWithUrl(
-            "https://safebrowsing.google.com/safebrowsing/uploads/scan"));
+            "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan"));
     request.set_device_token("fake_token6");
     request.set_analysis_connector(enterprise_connectors::FILE_TRANSFER);
     request.add_tag("malware");
 
-    ASSERT_EQ(GURL("https://safebrowsing.google.com/safebrowsing/uploads/"
+    ASSERT_EQ(GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/"
                    "scan?device_token=fake_token6&connector=OnFileTransfer&"
                    "tag=malware"),
               request.GetUrlWithParams());
@@ -1147,7 +1147,7 @@ TEST_F(CloudBinaryUploadServiceTest, UrlOverride) {
   MockRequest request(
       base::DoNothing(),
       CloudAnalysisSettingsWithUrl(
-          "https://safebrowsing.google.com/safebrowsing/uploads/scan"));
+          "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan"));
   request.set_device_token("fake_token");
   request.set_analysis_connector(enterprise_connectors::FILE_ATTACHED);
   request.add_tag("dlp");
@@ -1165,7 +1165,7 @@ TEST_F(CloudBinaryUploadServiceTest, UrlOverride) {
   command_line->RemoveSwitch("binary-upload-service-url");
 
   // The flag being empty should not affect the URL at all.
-  ASSERT_EQ(GURL("https://safebrowsing.google.com/safebrowsing/uploads/"
+  ASSERT_EQ(GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/"
                  "scan?device_token=fake_token&connector=OnFileAttached&tag="
                  "dlp&tag=malware"),
             request.GetUrlWithParams());
@@ -1175,13 +1175,13 @@ TEST_F(CloudBinaryUploadServiceTest, GetUploadUrl) {
   // testing enterprise scenario
   ASSERT_EQ(CloudBinaryUploadService::GetUploadUrl(
                 /*is_consumer_scan_eligible */ false),
-            GURL("https://safebrowsing.google.com/safebrowsing/uploads/scan"));
+            GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan"));
 
   // testing APP scenario with Deep Scanning for ESB Feature enabled
   ASSERT_EQ(
       CloudBinaryUploadService::GetUploadUrl(
           /*is_consumer_scan_eligible */ true),
-      GURL("https://safebrowsing.google.com/safebrowsing/uploads/consumer"));
+      GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/consumer"));
 }
 
 TEST_F(CloudBinaryUploadServiceTest, RequestQueue) {

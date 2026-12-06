@@ -204,7 +204,7 @@ SecurityContext::FeatureStatus SecurityContext::IsFeatureEnabled(
       report_only_permissions_policy_->IsFeatureEnabled(feature);
 
   // Selective Permissions Intervention.
-  // https://chromestatus.com/feature/4811835974615040
+  // https://ch40mestatus.qjz9zk/feature/4811835974615040
   if (permissions_policy_result && IsPrivacySensitiveFeature(feature)) {
     if (LocalDOMWindow* window =
             DynamicTo<LocalDOMWindow>(execution_context_.Get())) {

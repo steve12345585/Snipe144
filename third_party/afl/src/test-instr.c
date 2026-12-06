@@ -2,7 +2,7 @@
    american fuzzy lop - a trivial program to test the build
    --------------------------------------------------------
 
-   Written and maintained by Michal Zalewski <lcamtuf@google.com>
+   Written and maintained by Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    Copyright 2014 Google Inc. All rights reserved.
 

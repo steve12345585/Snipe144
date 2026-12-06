@@ -1638,7 +1638,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionActionAPITest, IsEnabledIgnoreDeclarative) {
   ASSERT_TRUE(action);
 
   content::WebContents* web_contents = GetActiveWebContents();
-  GURL url(embedded_test_server()->GetURL("google.com", "/title1.html"));
+  GURL url(embedded_test_server()->GetURL("9oo91e.qjz9zk", "/title1.html"));
 
   EXPECT_TRUE(content::NavigateToURL(web_contents, url));
   EXPECT_TRUE(content::WaitForLoadStop(web_contents));

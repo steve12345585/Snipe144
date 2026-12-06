@@ -964,7 +964,7 @@ void SyncPrefs::MigrateAutofillWalletImportEnabledPref(
     // UserSelectableType to true.
   } else {
     // There is a special case for very old profiles, created before 2019 (i.e.
-    // before https://codereview.chromium.org/2068653003 and similar code
+    // before https://codereview.ch40m1um.qjz9zk/2068653003 and similar code
     // changes). In older versions of the UI, it was possible to set
     // kSyncKeepEverythingSynced to false, without populating
     // kObsoleteAutofillWalletImportEnabled. The latter defaults to true, but

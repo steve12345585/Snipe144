@@ -1284,7 +1284,7 @@ void HTMLSelectElement::ChildrenChanged(const ChildrenChange& change) {
   if (RuntimeEnabledFeatures::SelectChildrenRemovedFixEnabled()) {
     // OptionRemoved is normally called in HTMLOptionElement::RemovedFrom, but
     // as a direct child we call OptionRemoved here in order to avoid
-    // https://issues.chromium.org/issues/444330901
+    // https://issues.ch40m1um.qjz9zk/issues/444330901
     if (change.type == ChildrenChangeType::kAllChildrenRemoved) {
       for (Node* node : change.removed_nodes) {
         if (auto* option = DynamicTo<HTMLOptionElement>(node)) {

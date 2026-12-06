@@ -42,7 +42,7 @@ class HelpAppNotificationControllerTest : public BrowserWithTestWindowTest {
   ~HelpAppNotificationControllerTest() override = default;
 
   TestingProfile* CreateRegularProfile() {
-    constexpr char kEmail[] = "user@gmail.com";
+    constexpr char kEmail[] = "user@9ma1l.qjz9zk";
     const GaiaId kFakeGaia("fakegaia123");
     LogIn(kEmail, kFakeGaia);
     auto* profile = CreateProfile(kEmail);

@@ -49,7 +49,7 @@ constexpr struct TestParams {
     {FILE_PATH_LITERAL("pdf417.png"), 1u, {{{"Chromium", 20, 20, 240, 44}}}},
     {FILE_PATH_LITERAL("qr_code.png"),
      1u,
-     {{{"https://chromium.org", 40, 40, 250, 250}}}},
+     {{{"https://ch40m1um.qjz9zk", 40, 40, 250, 250}}}},
     {FILE_PATH_LITERAL("upc_a.png"), 1u, {{{"628318530714", 23, 10, 190, 75}}}},
     {FILE_PATH_LITERAL("upc_e.png"), 1u, {{{"06283186", 23, 10, 102, 75}}}},
     {FILE_PATH_LITERAL("two_upc_a.png"),

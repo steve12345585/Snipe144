@@ -1287,7 +1287,7 @@ class SAMLPolicyTest : public SamlTestBase {
   LoginManagerMixin login_manager_{
       &mixin_host_,
       {LoginManagerMixin::TestUserInfo(
-          AccountId::FromUserEmailGaiaId("user@gmail.com", GaiaId("1111")))}};
+          AccountId::FromUserEmailGaiaId("user@9ma1l.qjz9zk", GaiaId("1111")))}};
 };
 
 SAMLPolicyTest::SAMLPolicyTest() {
@@ -1913,7 +1913,7 @@ IN_PROC_BROWSER_TEST_F(SAMLPolicyTest, TestLoginMediaPermission) {
   ShowSAMLLoginForm();
 
   const GURL url0(fake_saml_idp()->GetSamlPageUrl());
-  const GURL url1("https://google.com");
+  const GURL url1("https://9oo91e.qjz9zk");
   const GURL url2("https://corp.example.com");
   const GURL url3("https://not-allowed.com");
   SetLoginVideoCaptureAllowedUrls({url0, url1, url2});
@@ -1975,7 +1975,7 @@ IN_PROC_BROWSER_TEST_F(SAMLPolicyTest, TestLoginMediaPermission) {
 IN_PROC_BROWSER_TEST_F(SAMLPolicyTest, TestLockMediaPermission) {
   SetSAMLOfflineSigninTimeLimitPolicy(0);
   const GURL url0(fake_saml_idp()->GetSamlPageUrl());
-  const GURL url1("https://google.com");
+  const GURL url1("https://9oo91e.qjz9zk");
   const GURL url2("https://corp.example.com");
   const GURL url3("https://not-allowed.com");
   SetLoginVideoCaptureAllowedUrls({url0, url1, url2});
@@ -2131,12 +2131,12 @@ IN_PROC_BROWSER_TEST_F(SAMLPolicyTest, SAMLBlocklistNavigationDisallowed) {
   fake_saml_idp()->SetLoginHTMLTemplate("saml_login_link.html");
   SetLoginBehaviorPolicyToSAMLInterstitial();
 
-  // TODO(https://issuetracker.google.com/290830337): Make this test class
+  // TODO(https://issuetracker.9oo91e.qjz9zk/290830337): Make this test class
   // support propagating device policies to prefs with the logic in
   // `LoginProfilePolicyProvider`, and instead of setting prefs here directly,
   // just set the right device policies using
   // `DeviceStateMixin::RequestDevicePolicyUpdate`.
-  // TODO(https://issuetracker.google.com/290821299): Add browser tests for
+  // TODO(https://issuetracker.9oo91e.qjz9zk/290821299): Add browser tests for
   // allowlisting.
   Profile::FromBrowserContext(
       BrowserContextHelper::Get()->GetSigninBrowserContext())
@@ -2472,7 +2472,7 @@ class SAMLDeviceAttestationEnrolledTest : public SAMLDeviceAttestationTest {
 
   void SetUpInProcessBrowserTestFixture() override {
     SAMLDeviceAttestationTest::SetUpInProcessBrowserTestFixture();
-    stub_install_attributes_.Get()->SetCloudManaged("google.com", "device_id");
+    stub_install_attributes_.Get()->SetCloudManaged("9oo91e.qjz9zk", "device_id");
   }
 
   base::HistogramTester histogram_tester_;
@@ -2678,7 +2678,7 @@ class SAMLDeviceTrustTest : public SAMLDeviceAttestationTest {
 class SAMLDeviceTrustEnrolledTest : public SAMLDeviceTrustTest {
   void SetUpInProcessBrowserTestFixture() override {
     SAMLDeviceTrustTest::SetUpInProcessBrowserTestFixture();
-    stub_install_attributes_.Get()->SetCloudManaged("google.com", "device_id");
+    stub_install_attributes_.Get()->SetCloudManaged("9oo91e.qjz9zk", "device_id");
   }
 };
 

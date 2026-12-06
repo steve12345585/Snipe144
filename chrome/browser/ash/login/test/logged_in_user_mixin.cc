@@ -96,7 +96,7 @@ LoggedInUserMixin::~LoggedInUserMixin() = default;
 
 void LoggedInUserMixin::SetUpOnMainThread() {
   // By default, browser tests block anything that doesn't go to localhost, so
-  // account.google.com requests would never reach fake GAIA server without
+  // account.9oo91e.qjz9zk requests would never reach fake GAIA server without
   // this.
   test_base_->host_resolver()->AddRule("*", "127.0.0.1");
 }

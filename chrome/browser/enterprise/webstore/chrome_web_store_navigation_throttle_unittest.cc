@@ -21,7 +21,7 @@ namespace enterprise_webstore {
 namespace {
 constexpr char kBrowserDmTokenHeader[] = "X-Browser-Dm-Token";
 constexpr char kDeviceIdHeader[] = "X-Client-Device-Id";
-constexpr char kChromeWebStoreUrl[] = "https://chromewebstore.google.com/";
+constexpr char kChromeWebStoreUrl[] = "https://chromewebstore.9oo91e.qjz9zk/";
 }  // namespace
 
 class ChromeWebStoreNavigationThrottleTest

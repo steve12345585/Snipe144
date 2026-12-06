@@ -56,7 +56,7 @@ namespace {
 
 constexpr char kEduCoexistenceLoginURLSwitch[] = "edu-coexistence-url";
 constexpr char kEduCoexistenceLoginDefaultURL[] =
-    "https://families.google.com/supervision/coexistence/intro";
+    "https://families.9oo91e.qjz9zk/supervision/coexistence/intro";
 constexpr char kOobe[] = "oobe";
 constexpr char kInSession[] = "in_session";
 constexpr char kOnErrorWebUIListener[] = "show-error-screen";
@@ -301,7 +301,7 @@ void EduCoexistenceLoginHandler::SendInitializeEduArgs() {
 
   // If the secondary edu account is being reauthenticated, the email address
   // will be provided via the url of the webcontent. Example
-  // chrome://chrome-signin/edu-coexistence?email=testuser1%40gmail.com
+  // chrome://chrome-signin/edu-coexistence?email=testuser1%409ma1l.qjz9zk
   content::WebContents* web_contents = web_ui()->GetWebContents();
   if (web_contents) {
     const GURL& current_url = web_contents->GetURL();

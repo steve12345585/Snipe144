@@ -128,7 +128,7 @@ IN_PROC_BROWSER_TEST_F(FedCmAccountSelectionViewBrowserTest, NavigateAway) {
   EXPECT_TRUE(GetDialog()->IsVisible());
   // Navigate away to a real URL, otherwise it does not seem to work.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk")));
   // The dialog should be closed after the browser navigates away from the page.
   EXPECT_FALSE(GetDialog());
 }

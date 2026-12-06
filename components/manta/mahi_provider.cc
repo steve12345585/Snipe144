@@ -48,7 +48,7 @@ const net::NetworkTrafficAnnotationTag kMahiTrafficAnnotationTag =
                    "or asks a question then clicks 'Send' icon."
           internal {
             contacts {
-                email: "cros-manta-team@google.com"
+                email: "cros-manta-team@9oo91e.qjz9zk"
             }
           }
           user_data {

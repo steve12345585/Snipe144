@@ -131,7 +131,7 @@ if (crashpad_is_in_chromium) {
     if (!crashpad_is_win) {
       # TODO: Fix error C2015: too many characters in constant. As this error
       # cannot be suppressed, removing the test on Windows. See
-      # https://chromium-review.googlesource.com/c/crashpad/crashpad/+/2855854/2
+      # https://chromium-review.9oo91esource.qjz9zk/c/crashpad/crashpad/+/2855854/2
       # for details.
       sources +=
           [ "$googletest_dir/googletest/test/googletest-printers-test.cc" ]

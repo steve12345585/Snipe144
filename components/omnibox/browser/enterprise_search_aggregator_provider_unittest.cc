@@ -451,7 +451,7 @@ const std::string kGoodJsonResponseImageUrls = base::StringPrintf(
                 }
               ],
               "displayPhoto": {
-                "url": "https://lh3.googleusercontent.com/some/path-s100"
+                "url": "https://lh3.9oo91eusercontent.qjz9zk/some/path-s100"
               }
             }
           },
@@ -475,7 +475,7 @@ const std::string kGoodJsonResponseImageUrls = base::StringPrintf(
                 }
               ],
               "displayPhoto": {
-                "url": "https://lh3.googleusercontent.com/some/path=s100"
+                "url": "https://lh3.9oo91eusercontent.qjz9zk/some/path=s100"
               }
             }
           },
@@ -499,7 +499,7 @@ const std::string kGoodJsonResponseImageUrls = base::StringPrintf(
                 }
               ],
               "displayPhoto": {
-                "url": "https://lh3.googleusercontent.com/some/path=abc"
+                "url": "https://lh3.9oo91eusercontent.qjz9zk/some/path=abc"
               }
             }
           },
@@ -523,7 +523,7 @@ const std::string kGoodJsonResponseImageUrls = base::StringPrintf(
                 }
               ],
               "displayPhoto": {
-                "url": "https://lh3.googleusercontent.com/some/path=w100-h200"
+                "url": "https://lh3.9oo91eusercontent.qjz9zk/some/path=w100-h200"
               }
             }
           },
@@ -718,9 +718,9 @@ class EnterpriseSearchAggregatorProviderTest : public testing::Test {
     TemplateURLData data;
     data.SetShortName(u"keyword");
     data.SetKeyword(u"keyword");
-    data.SetURL("https://www.google.com/?q={searchTerms}");
-    data.suggestions_url = "https://www.google.com/complete/?q={searchTerms}";
-    data.favicon_url = GURL("https://www.google.com/favicon.ico");
+    data.SetURL("https://www.9oo91e.qjz9zk/?q={searchTerms}");
+    data.suggestions_url = "https://www.9oo91e.qjz9zk/complete/?q={searchTerms}";
+    data.favicon_url = GURL("https://www.9oo91e.qjz9zk/favicon.ico");
     data.is_active = TemplateURLData::ActiveStatus::kTrue;
     data.featured_by_policy = true;
     data.policy_origin = TemplateURLData::PolicyOrigin::kSearchAggregator;
@@ -1058,7 +1058,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, Parse) {
   EXPECT_EQ(matches[0].destination_url,
             GURL("https://example.com/people/jdoe"));
   EXPECT_EQ(matches[0].image_url, GURL("https://example.com/image.png"));
-  EXPECT_EQ(matches[0].icon_url, GURL("https://www.google.com/favicon.ico"));
+  EXPECT_EQ(matches[0].icon_url, GURL("https://www.9oo91e.qjz9zk/favicon.ico"));
   EXPECT_TRUE(PageTransitionCoreTypeIs(matches[0].transition,
                                        ui::PAGE_TRANSITION_KEYWORD));
   EXPECT_EQ(matches[0].fill_into_edit,
@@ -1080,7 +1080,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, Parse) {
   EXPECT_EQ(matches[2].contents, u"John's Document 1");
   EXPECT_EQ(matches[2].description, u"");
   EXPECT_EQ(matches[2].destination_url,
-            GURL("https://www.google.com/?q=John%27s+Document+1"));
+            GURL("https://www.9oo91e.qjz9zk/?q=John%27s+Document+1"));
   EXPECT_EQ(matches[2].image_url, GURL());
   EXPECT_EQ(matches[2].icon_url, GURL());
   EXPECT_TRUE(PageTransitionCoreTypeIs(matches[2].transition,
@@ -1109,7 +1109,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, Parse_MultipleResponses) {
   EXPECT_EQ(matches[0].destination_url,
             GURL("https://example.com/people/jdoe"));
   EXPECT_EQ(matches[0].image_url, GURL("https://example.com/image.png"));
-  EXPECT_EQ(matches[0].icon_url, GURL("https://www.google.com/favicon.ico"));
+  EXPECT_EQ(matches[0].icon_url, GURL("https://www.9oo91e.qjz9zk/favicon.ico"));
   EXPECT_TRUE(PageTransitionCoreTypeIs(matches[0].transition,
                                        ui::PAGE_TRANSITION_KEYWORD));
   EXPECT_EQ(matches[0].fill_into_edit,
@@ -1131,7 +1131,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, Parse_MultipleResponses) {
   EXPECT_EQ(matches[2].contents, u"John's Document 1");
   EXPECT_EQ(matches[2].description, u"");
   EXPECT_EQ(matches[2].destination_url,
-            GURL("https://www.google.com/?q=John%27s+Document+1"));
+            GURL("https://www.9oo91e.qjz9zk/?q=John%27s+Document+1"));
   EXPECT_EQ(matches[2].image_url, GURL());
   EXPECT_EQ(matches[2].icon_url, GURL());
   EXPECT_TRUE(PageTransitionCoreTypeIs(matches[2].transition,
@@ -1152,28 +1152,28 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, ParseAndModifyImageUrls) {
                                        u"keyword"));
   EXPECT_EQ(matches[0].description, u"John Doe");
   EXPECT_EQ(matches[0].image_url,
-            GURL("https://lh3.googleusercontent.com/some/path-s100=s64"));
+            GURL("https://lh3.9oo91eusercontent.qjz9zk/some/path-s100=s64"));
 
   EXPECT_EQ(matches[1].contents,
             l10n_util::GetStringFUTF16(IDS_PERSON_SUGGESTION_DESCRIPTION,
                                        u"keyword"));
   EXPECT_EQ(matches[1].description, u"John Doe2");
   EXPECT_EQ(matches[1].image_url,
-            GURL("https://lh3.googleusercontent.com/some/path=s100"));
+            GURL("https://lh3.9oo91eusercontent.qjz9zk/some/path=s100"));
 
   EXPECT_EQ(matches[2].contents,
             l10n_util::GetStringFUTF16(IDS_PERSON_SUGGESTION_DESCRIPTION,
                                        u"keyword"));
   EXPECT_EQ(matches[2].description, u"John Doe3");
   EXPECT_EQ(matches[2].image_url,
-            GURL("https://lh3.googleusercontent.com/some/path=abc-s64"));
+            GURL("https://lh3.9oo91eusercontent.qjz9zk/some/path=abc-s64"));
 
   EXPECT_EQ(matches[3].contents,
             l10n_util::GetStringFUTF16(IDS_PERSON_SUGGESTION_DESCRIPTION,
                                        u"keyword"));
   EXPECT_EQ(matches[3].description, u"John Doe4");
   EXPECT_EQ(matches[3].image_url,
-            GURL("https://lh3.googleusercontent.com/some/path=w100-h200"));
+            GURL("https://lh3.9oo91eusercontent.qjz9zk/some/path=w100-h200"));
 }
 
 // Test results with missing expected fields are skipped.
@@ -1184,7 +1184,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, ParseWithMissingFields) {
       GetMatches(),
       testing::ElementsAre(u"https://example.com/people/jdoe",
                            u"https://www.example.com/",
-                           u"https://www.google.com/?q=John%27s+Document+1"));
+                           u"https://www.9oo91e.qjz9zk/?q=John%27s+Document+1"));
 }
 
 // Test non-dict results are skipped.
@@ -1279,8 +1279,8 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, Limits) {
           ScoredMatch{u"https://example.com/people/mango-2-people", 606},
           ScoredMatch{u"https://url-mango-1/", 517},
           ScoredMatch{u"https://url-mango-2/", 516},
-          ScoredMatch{u"https://www.google.com/?q=mango-1-query", 507},
-          ScoredMatch{u"https://www.google.com/?q=mango-2-query", 506}));
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-1-query", 507},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-2-query", 506}));
 
   // At most 4 per type when scoped. Filtered matches shouldn't count against
   // the limit.
@@ -1337,10 +1337,10 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, Limits) {
           ScoredMatch{u"https://url-mango-2/", 516},
           ScoredMatch{u"https://url-mango-3/", 515},
           ScoredMatch{u"https://url-mango-4/", 514},
-          ScoredMatch{u"https://www.google.com/?q=mango-1-query", 507},
-          ScoredMatch{u"https://www.google.com/?q=mango-2-query", 506},
-          ScoredMatch{u"https://www.google.com/?q=mango-3-query", 505},
-          ScoredMatch{u"https://www.google.com/?q=mango-4-query", 504}));
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-1-query", 507},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-2-query", 506},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-3-query", 505},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-4-query", 504}));
 
   // Types that have less than 2 results aren't backfilled by other types.
   provider_->adjusted_input_ = CreateInput(u"mango m", false);
@@ -1420,9 +1420,9 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, Limits) {
           ScoredMatch{u"https://url-mango-1/", 517},
           ScoredMatch{u"https://url-mango-2/", 516},
           ScoredMatch{u"https://url-mango-3/", 515},
-          ScoredMatch{u"https://www.google.com/?q=mango-1-query", 507},
-          ScoredMatch{u"https://www.google.com/?q=mango-2-query", 506},
-          ScoredMatch{u"https://www.google.com/?q=mango-3-query", 505}));
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-1-query", 507},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-2-query", 506},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-3-query", 505}));
 
   // Limit low-quality suggestions. Only the 1st 2 matches are allowed to score
   // lower than 500. Even if the 1st 2 matches score higher than 500, the
@@ -1513,8 +1513,8 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, Limits) {
           ScoredMatch{u"https://url-mango-1/", 217},
           ScoredMatch{u"https://url-mango-2/", 216},
           ScoredMatch{u"https://url-mango-3/", 215},
-          ScoredMatch{u"https://www.google.com/?q=mango-1-query", 207},
-          ScoredMatch{u"https://www.google.com/?q=mango-2-query", 206}));
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-1-query", 207},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=mango-2-query", 206}));
 }
 
 TEST_F(EnterpriseSearchAggregatorProviderTest, ServerRelevanceScoring) {
@@ -1546,10 +1546,10 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, ServerRelevanceScoring) {
   EXPECT_THAT(
       GetScoredMatches(),
       testing::ElementsAre(
-          ScoredMatch{u"https://www.google.com/?q=matchQuery", 1010},
-          ScoredMatch{u"https://www.google.com/?q=query", 1009},
-          ScoredMatch{u"https://www.google.com/?q=query2", 1008},
-          ScoredMatch{u"https://www.google.com/?q=query3", 807},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=matchQuery", 1010},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=query", 1009},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=query2", 1008},
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=query3", 807},
           ScoredMatch{u"https://example.com/people/matchUserName", 710},
           ScoredMatch{u"https://url/", 710}, ScoredMatch{u"https://url2/", 709},
           ScoredMatch{u"https://url3/", 308}));
@@ -1579,8 +1579,8 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, MixedRelevanceScoring) {
   StartAndComplete3Requests(200, response);
   EXPECT_THAT(GetScoredMatches(),
               testing::ElementsAre(
-                  ScoredMatch{u"https://www.google.com/?q=matchQuery", 1010},
-                  ScoredMatch{u"https://www.google.com/?q=query", 1009},
+                  ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=matchQuery", 1010},
+                  ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=query", 1009},
                   ScoredMatch{u"https://example.com/people/matchUserName", 710},
                   ScoredMatch{u"https://url/", 710},
                   ScoredMatch{u"https://example.com/people/userName", 609},
@@ -1593,7 +1593,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, MixedRelevanceScoring) {
               testing::ElementsAre(
                   ScoredMatch{u"https://example.com/people/matchUserName", 610},
                   ScoredMatch{u"https://url/", 520},
-                  ScoredMatch{u"https://www.google.com/?q=matchQuery", 510}));
+                  ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=matchQuery", 510}));
 }
 
 TEST_F(EnterpriseSearchAggregatorProviderTest, LocalRelevanceScoring) {
@@ -1619,7 +1619,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, LocalRelevanceScoring) {
               testing::ElementsAre(
                   ScoredMatch{u"https://example.com/people/matchUserName", 609},
                   ScoredMatch{u"https://url/", 519},
-                  ScoredMatch{u"https://www.google.com/?q=matchQuery", 509},
+                  ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=matchQuery", 509},
                   FieldsAre(_, 0), FieldsAre(_, 0), FieldsAre(_, 0)));
 
   // Score using weighted sum of matches.
@@ -1817,7 +1817,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, LocalRelevanceScoring) {
                          CreateContentResultWithOwnerEmail(
                              "title", "user@example.com", "https://url-1/"),
                          CreateContentResultWithOwnerEmail(
-                             "title", "user@gmail.com", "https://url-2/"),
+                             "title", "user@9ma1l.qjz9zk", "https://url-2/"),
                      }));
   EXPECT_THAT(GetScoredMatches(),
               testing::ElementsAre(ScoredMatch{u"https://url-2/", 219},
@@ -1832,7 +1832,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, LocalRelevanceScoring) {
                          CreateContentResultWithOwnerEmail(
                              "title", "user@example.com", "https://url-1/"),
                          CreateContentResultWithOwnerEmail(
-                             "title", "user@gmail.com", "https://url-2/"),
+                             "title", "user@9ma1l.qjz9zk", "https://url-2/"),
                      }));
   EXPECT_THAT(GetScoredMatches(),
               testing::ElementsAre(ScoredMatch{u"https://url-2/", 219},
@@ -1874,7 +1874,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, LocalRelevanceScoring) {
                   ScoredMatch{u"https://example.com/people/userName", 610},
                   ScoredMatch{u"https://example.com/people/userName2", 608},
                   ScoredMatch{u"https://url/", 520},
-                  ScoredMatch{u"https://www.google.com/?q=input", 510},
+                  ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=input", 510},
                   FieldsAre(_, 0), FieldsAre(_, 0)));
 
   // People matches with exact email matches should be boosted.
@@ -1903,7 +1903,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, LocalRelevanceScoring) {
           ScoredMatch{u"https://example.com/people/userNamePrefixMatch", 609},
           ScoredMatch{u"https://example.com/people/NoMatchUserName", 608},
           ScoredMatch{u"https://url/", 420},
-          ScoredMatch{u"https://www.google.com/?q=userName", 410}));
+          ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=userName", 410}));
 
   // People matches must match all input words.
   provider_->adjusted_input_ = CreateInput(u"query q unmatched", true);
@@ -1924,7 +1924,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, LocalRelevanceScoring) {
   EXPECT_THAT(
       GetScoredMatches(),
       testing::ElementsAre(ScoredMatch{u"https://url/", 520},
-                           ScoredMatch{u"https://www.google.com/?q=query", 510},
+                           ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=query", 510},
                            FieldsAre(_, 0), FieldsAre(_, 0)));
 
   // When content and query matches equally match the input, content matches
@@ -1942,7 +1942,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest, LocalRelevanceScoring) {
   EXPECT_THAT(GetScoredMatches(),
               testing::ElementsAre(
                   ScoredMatch{u"https://url/", 420},
-                  ScoredMatch{u"https://www.google.com/?q=query", 410}));
+                  ScoredMatch{u"https://www.9oo91e.qjz9zk/?q=query", 410}));
 }
 
 TEST_F(EnterpriseSearchAggregatorProviderTest,
@@ -2129,7 +2129,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest,
           0, 200,
           {{CreateResponse({CreateQueryResult("Prince of Pop")}, {}, {})}});
       EXPECT_THAT(GetMatches(), testing::ElementsAre(
-                                    u"https://www.google.com/?q=Prince+of+Pop",
+                                    u"https://www.9oo91e.qjz9zk/?q=Prince+of+Pop",
                                     u"https://example.com/people/JT"));
       EXPECT_FALSE(provider_->done_);
       expected_histogram.Verify();
@@ -2145,11 +2145,11 @@ TEST_F(EnterpriseSearchAggregatorProviderTest,
           2, 200,
           CreateResponse({}, {},
                          {CreateContentResult(
-                             "My Love", "https://youtube.com/q=my+love")}));
+                             "My Love", "https://y0u1ub3.qjz9zk/q=my+love")}));
       EXPECT_THAT(GetMatches(), testing::ElementsAre(
-                                    u"https://www.google.com/?q=Prince+of+Pop",
+                                    u"https://www.9oo91e.qjz9zk/?q=Prince+of+Pop",
                                     u"https://example.com/people/JT",
-                                    u"https://youtube.com/q=my+love"));
+                                    u"https://y0u1ub3.qjz9zk/q=my+love"));
       EXPECT_TRUE(provider_->done_);
       expected_histogram.Verify();
     }
@@ -2166,7 +2166,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest,
       // cached query matches since we know there won't be new query matches.
       EXPECT_THAT(GetMatches(),
                   testing::ElementsAre(u"https://example.com/people/JT",
-                                       u"https://youtube.com/q=my+love"));
+                                       u"https://y0u1ub3.qjz9zk/q=my+love"));
       EXPECT_FALSE(provider_->done_);
       expected_histogram.Verify();
     }
@@ -2185,7 +2185,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest,
       // available. Should still show cached content match.
       EXPECT_THAT(GetMatches(),
                   testing::ElementsAre(u"https://example.com/people/Breezy",
-                                       u"https://youtube.com/q=my+love"));
+                                       u"https://y0u1ub3.qjz9zk/q=my+love"));
       EXPECT_FALSE(provider_->done_);
       expected_histogram.Verify();
     }
@@ -2202,11 +2202,11 @@ TEST_F(EnterpriseSearchAggregatorProviderTest,
                       CreateResponse({}, {},
                                      {CreateContentResult(
                                          "Gimme That",
-                                         "https://youtube.com/q=gimme+that")}));
+                                         "https://y0u1ub3.qjz9zk/q=gimme+that")}));
       // Should show no stale matches.
       EXPECT_THAT(GetMatches(),
                   testing::ElementsAre(u"https://example.com/people/Breezy",
-                                       u"https://youtube.com/q=gimme+that"));
+                                       u"https://y0u1ub3.qjz9zk/q=gimme+that"));
       EXPECT_TRUE(provider_->done_);
       expected_histogram.Verify();
     }
@@ -2222,7 +2222,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest,
       // Should still show cached people and content matches.
       EXPECT_THAT(GetMatches(),
                   testing::ElementsAre(u"https://example.com/people/Breezy",
-                                       u"https://youtube.com/q=gimme+that"));
+                                       u"https://y0u1ub3.qjz9zk/q=gimme+that"));
       EXPECT_FALSE(provider_->done_);
       expected_histogram.Verify();
     }
@@ -2234,7 +2234,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest,
       CompleteRequest(1, 200, CreateResponse({}, {}, {}));
       // Should clear people cache.
       EXPECT_THAT(GetMatches(),
-                  testing::ElementsAre(u"https://youtube.com/q=gimme+that"));
+                  testing::ElementsAre(u"https://y0u1ub3.qjz9zk/q=gimme+that"));
       EXPECT_FALSE(provider_->done_);
       expected_histogram.Verify();
     }
@@ -2251,7 +2251,7 @@ TEST_F(EnterpriseSearchAggregatorProviderTest,
                       CreateResponse({}, {},
                                      {CreateContentResult(
                                          "Gimme That",
-                                         "https://youtube.com/q=gimme+that")}));
+                                         "https://y0u1ub3.qjz9zk/q=gimme+that")}));
       EXPECT_THAT(GetMatches(), testing::ElementsAre());
       EXPECT_TRUE(provider_->done_);
       expected_histogram.Verify();

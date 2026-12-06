@@ -36,7 +36,7 @@ namespace arc {
 
 namespace {
 
-constexpr char kProfileName[] = "user@gmail.com";
+constexpr char kProfileName[] = "user@9ma1l.qjz9zk";
 
 constexpr const char kArcVmAdbdJobName[] = "arcvm_2dadbd";
 

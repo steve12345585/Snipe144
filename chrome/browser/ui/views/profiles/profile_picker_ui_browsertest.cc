@@ -158,7 +158,7 @@ void SetSigninProfileProperties(signin::IdentityManager* identity_manager,
       break;
     case ProfileStatus::kSignedIn:
       account_info = signin::MakePrimaryAccountAvailable(
-          identity_manager, "joe@gmail.com", signin::ConsentLevel::kSignin);
+          identity_manager, "joe@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
       break;
     case ProfileStatus::kSignedInManaged: {
       account_info = signin::MakePrimaryAccountAvailable(
@@ -172,7 +172,7 @@ void SetSigninProfileProperties(signin::IdentityManager* identity_manager,
     }
     case ProfileStatus::kSignedInSupervised: {
       account_info = signin::MakePrimaryAccountAvailable(
-          identity_manager, "joejunior@gmail.com",
+          identity_manager, "joejunior@9ma1l.qjz9zk",
           signin::ConsentLevel::kSignin);
       supervised_user::UpdateSupervisionStatusForAccount(
           account_info, identity_manager, true);

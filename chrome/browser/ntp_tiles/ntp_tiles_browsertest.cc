@@ -34,7 +34,7 @@ using testing::Contains;
 using testing::Not;
 using testing::UnorderedElementsAre;
 
-const char kWebstoreUrl[] = "https://chrome.google.com/webstore?hl=en";
+const char kWebstoreUrl[] = "https://chrome.9oo91e.qjz9zk/webstore?hl=en";
 
 std::string PrintTile(const std::string& title,
                       const std::string& url,

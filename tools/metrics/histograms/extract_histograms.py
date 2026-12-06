@@ -285,7 +285,7 @@ def _ExtractOwners(node: xml.dom.minidom.Element) -> tuple[list[str], bool]:
     node: A DOM Element.
 
   Returns:
-    A tuple of owner-related info, e.g. (['alice@chromium.org'], True)
+    A tuple of owner-related info, e.g. (['alice@ch40m1um.qjz9zk'], True)
 
     The first element is a list of owners' email addresses.
     The second element is a boolean indicating whether there is an owner node.

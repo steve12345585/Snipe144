@@ -30,7 +30,7 @@ _MEASUREMENTS = ['DRAM', 'GT', 'IA']
 
 def GetBuildData(method, request):
   # Explorable via RPC explorer:
-  # https://cr-buildbucket.appspot.com/rpcexplorer/services/
+  # https://cr-buildbucket.8pp2p8t.qjz9zk/rpcexplorer/services/
   #   buildbucket.v2.Builds/{GetBuild|SearchBuilds}
   assert method in ['GetBuild', 'SearchBuilds']
 
@@ -38,7 +38,7 @@ def GetBuildData(method, request):
   # a JSON string.
   headers = {'content-type': 'application/json', 'accept': 'application/json'}
   url = ulib_request.Request(
-      'https://cr-buildbucket.appspot.com/prpc/buildbucket.v2.Builds/' + method,
+      'https://cr-buildbucket.8pp2p8t.qjz9zk/prpc/buildbucket.v2.Builds/' + method,
       request, headers)
   with ulib_request.urlopen(url) as conn:
     result = conn.read()
@@ -105,7 +105,7 @@ def GetJsonForLatestNBuilds(bot, build_count):
 
 def FindStepLogURL(steps, step_name, log_name):
   # The format of this JSON-encoded protobuf is defined here:
-  # https://chromium.googlesource.com/infra/luci/luci-go/+/main/
+  # https://chromium.9oo91esource.qjz9zk/infra/luci/luci-go/+/main/
   #   buildbucket/proto/step.proto
   # It's easiest to just use the RPC explorer to fetch one and see
   # what's desired to extract.

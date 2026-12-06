@@ -54,11 +54,11 @@ class HttpAuthCacheStatusTest : public ChromeRenderViewHostTestHarness {
 // This test verifies that when a same-partition subresource load completes with
 // HTTP auth, the use counter is not incremented.
 TEST_F(HttpAuthCacheStatusTest, UseCounterNotIncrementedSamePartition) {
-  NavigateAndCommit(GURL("https://www.google.com/"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/"));
   // Simulate a subresource load with HTTP Auth.
   http_auth_cache_status_->ResourceLoadComplete(
       main_rfh(), content::GlobalRequestID(),
-      *CreateResourceLoadInfo(GURL("https://www.google.com/subresource"),
+      *CreateResourceLoadInfo(GURL("https://www.9oo91e.qjz9zk/subresource"),
                               /*did_use_server_http_auth=*/true));
 
   histogram_tester_.ExpectBucketCount(
@@ -72,11 +72,11 @@ TEST_F(HttpAuthCacheStatusTest, UseCounterNotIncrementedSamePartition) {
 // This test verifies that when a subresource load completes without HTTP auth,
 // the use counter is not incremented.
 TEST_F(HttpAuthCacheStatusTest, UseCounterNotIncrementedNoHttpAuth) {
-  NavigateAndCommit(GURL("https://www.google.com/"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/"));
   // Simulate a subresource load without HTTP Auth.
   http_auth_cache_status_->ResourceLoadComplete(
       main_rfh(), content::GlobalRequestID(),
-      *CreateResourceLoadInfo(GURL("https://www.google.com/subresource"),
+      *CreateResourceLoadInfo(GURL("https://www.9oo91e.qjz9zk/subresource"),
                               /*did_use_server_http_auth=*/false));
 
   histogram_tester_.ExpectBucketCount(
@@ -90,7 +90,7 @@ TEST_F(HttpAuthCacheStatusTest, UseCounterNotIncrementedNoHttpAuth) {
 // This test verifies that when a subresource load completes with HTTP auth,
 // the use counter is incremented for a cross-partition resource.
 TEST_F(HttpAuthCacheStatusTest, UseCounterIncrementedCrossPartition) {
-  NavigateAndCommit(GURL("https://www.google.com/"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/"));
   // Simulate a cross-origin subresource load with HTTP Auth.
   http_auth_cache_status_->ResourceLoadComplete(
       main_rfh(), content::GlobalRequestID(),

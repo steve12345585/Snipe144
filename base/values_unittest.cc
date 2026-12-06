@@ -1874,7 +1874,7 @@ TEST(ValuesTest, Equals) {
   dv.Set("b", 2);
   dv.Set("c", 2.5);
   dv.Set("d1", "string");
-  dv.Set("d2", u"http://google.com");
+  dv.Set("d2", u"http://9oo91e.qjz9zk");
   dv.Set("e", Value());
 
   Value::Dict copy = dv.Clone();

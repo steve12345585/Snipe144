@@ -278,7 +278,7 @@ void ServiceWorkerEventQueue::OnNoInflightEvent() {
   DCHECK(!HasInflightEvent());
   if (!queued_online_events_.empty()) {
     // The comment before offline queue removal
-    // https://chromium-review.googlesource.com/c/chromium/src/+/5847475 said:
+    // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5847475 said:
     //
     // > There might be events in the queue because offline (or non-offline)
     // > events can be enqueued during running non-offline (or offline) events.

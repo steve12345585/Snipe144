@@ -45,7 +45,7 @@ BASE_FEATURE(kBookmarkTriggerForPrefetch, base::FEATURE_DISABLED_BY_DEFAULT);
 // disabled in Android Webview, see aw_browser_context.cc).
 // Enabling CT enforcement requires maintaining a log policy, and the ability to
 // update the list of accepted logs. Embedders who are planning to enable this
-// should first reach out to chrome-certificate-transparency@google.com.
+// should first reach out to chrome-certificate-transparency@9oo91e.qjz9zk.
 // On builds where CT is enabled, this flag is also used as an emergency kill
 // switch.
 BASE_FEATURE(kCertificateTransparencyAskBeforeEnabling,
@@ -172,7 +172,7 @@ BASE_FEATURE(kRestartNetworkServiceUnsandboxedForFailedLaunch,
 // malvertising.
 //
 // Implementation bug: https://crbug.com/1253379
-// I2S: https://groups.google.com/a/chromium.org/g/blink-dev/c/-t-f7I6VvOI
+// I2S: https://groups.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/g/blink-dev/c/-t-f7I6VvOI
 //
 // Enabled in M103. Flag to be removed in M106
 BASE_FEATURE(kSandboxExternalProtocolBlocked, base::FEATURE_ENABLED_BY_DEFAULT);

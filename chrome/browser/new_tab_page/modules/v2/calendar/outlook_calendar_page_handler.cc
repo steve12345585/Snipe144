@@ -34,7 +34,7 @@ const char kBaseAttachmentResourceUrl[] =
     "https://outlook.office.com/mail/deeplink/attachment/";
 
 const char kRequestUrl[] =
-    "https://graph.microsoft.com/v1.0/me/calendar/"
+    "https://graph.m1cr050ft.qjz9zk/v1.0/me/calendar/"
     "calendarview?startdatetime=%s&enddatetime=%s&select=id,hasAttachments,"
     "subject,start,attendees,webLink,onlineMeeting,location,isOrganizer,"
     "responseStatus,end,isCancelled&expand=attachments(select=id,name,"
@@ -61,7 +61,7 @@ constexpr net::NetworkTrafficAnnotationTag traffic_annotation =
           destination_other: "Microsoft Graph API"
           internal {
             contacts {
-              email: "chrome-desktop-ntp@google.com"
+              email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           last_reviewed: "2024-12-17"
@@ -116,7 +116,7 @@ constexpr net::NetworkTrafficAnnotationTag attachment_traffic_annotation =
           destination_other: "Microsoft Server"
           internal {
             contacts {
-              email: "chrome-desktop-ntp@google.com"
+              email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           last_reviewed: "2025-01-06"

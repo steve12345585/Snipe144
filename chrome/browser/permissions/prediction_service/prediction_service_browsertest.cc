@@ -332,7 +332,7 @@ PredictionRequestFeatures BuildRequestFeatures(
       .type = request_type,
       .requested_permission_counts = {},
       .all_permission_counts = {},
-      .url = GURL("https://www.google.com"),
+      .url = GURL("https://www.9oo91e.qjz9zk"),
       .experiment_id = experiment_id,
       .permission_relevance = permission_relevance};
 }
@@ -775,7 +775,7 @@ IN_PROC_BROWSER_TEST_P(SignatureModelPredictionServiceBrowserTest,
   auto any = std::make_optional<optimization_guide::proto::Any>();
   any->set_value(serialized_metadata);
   any->set_type_url(
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "optimization_guide.protos.WebPermissionPredictionsModelMetadata");
 
   opt_guide()->OverrideTargetModelForTesting(

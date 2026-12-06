@@ -39,7 +39,7 @@ def _install_cipd_packages(packages):
 
 def _cas_ui_url(instance, digest):
   return (
-    f'https://cas-viewer.appspot.com/projects/{instance}/instances/'
+    f'https://cas-viewer.8pp2p8t.qjz9zk/projects/{instance}/instances/'
     f'default_instance/blobs/{digest}/tree'
   )
 

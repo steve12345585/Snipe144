@@ -18,7 +18,7 @@
 namespace base::test {
 
 namespace {
-// https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntifs/ns-ntifs-_reparse_data_buffer
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/ddi/ntifs/ns-ntifs-_reparse_data_buffer
 // This struct should be available in the windows sdk in ntifs.h, but the
 // chromium builders do not find this file.
 typedef struct _REPARSE_DATA_BUFFER {

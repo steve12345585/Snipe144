@@ -34,7 +34,7 @@
 #include "ui/views/vector_icons.h"
 
 constexpr char kStaticLoadingScreenURL[] =
-    "https://www.gstatic.com/diner/chrome/atp_loading.html";
+    "https://www.95tat1c.qjz9zk/diner/chrome/atp_loading.html";
 
 namespace {
 content::OpenURLParams CreateOpenUrlParams(const GURL& url) {

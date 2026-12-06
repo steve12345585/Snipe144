@@ -67,7 +67,7 @@ namespace {
 
 const char kManager[] = "admin@example.com";
 const char16_t kManager16[] = u"admin@example.com";
-const char kNewUser[] = "new_test_user@gmail.com";
+const char kNewUser[] = "new_test_user@9ma1l.qjz9zk";
 const GaiaId::Literal kNewGaiaID("11111");
 const char kManagedUser[] = "user@example.com";
 const GaiaId::Literal kManagedGaiaID("33333");
@@ -419,9 +419,9 @@ class SystemTrayClientShowCalendarTest : public ash::LoginManagerTest {
 
   apps::AppPtr MakeApp(const char* app_id, const char* name) {
     auto google_meet_filter =
-        apps_util::MakeIntentFilterForUrlScope(GURL("https://meet.google.com"));
+        apps_util::MakeIntentFilterForUrlScope(GURL("https://meet.9oo91e.qjz9zk"));
     auto calendar_filter = apps_util::MakeIntentFilterForUrlScope(
-        GURL("https://calendar.google.com"));
+        GURL("https://calendar.9oo91e.qjz9zk"));
     apps::AppPtr app =
         std::make_unique<apps::App>(apps::AppType::kChromeApp, app_id);
     app->name = name;
@@ -465,7 +465,7 @@ IN_PROC_BROWSER_TEST_F(SystemTrayClientShowCalendarTest, NoEventUrl) {
   // Show the calendar, no URL and no PWA installed. We expect to navigate to
   // `date`.
   const char kExpectedUrlStr[] =
-      "https://calendar.google.com/calendar/r/week/2021/11/18";
+      "https://calendar.9oo91e.qjz9zk/calendar/r/week/2021/11/18";
   GURL final_url;
   bool opened_pwa = false;
   base::Time date;
@@ -493,7 +493,7 @@ IN_PROC_BROWSER_TEST_F(SystemTrayClientShowCalendarTest, OfficialEventUrl) {
   // Show the calendar, with an event URL that has the "official" prefix, no PWA
   // installed.
   const char kOfficialCalendarEventUrl[] =
-      "https://calendar.google.com/calendar/event?eid=m00n";
+      "https://calendar.9oo91e.qjz9zk/calendar/event?eid=m00n";
   GURL event_url(kOfficialCalendarEventUrl);
   GURL final_url;
   bool opened_pwa = false;
@@ -522,9 +522,9 @@ IN_PROC_BROWSER_TEST_F(SystemTrayClientShowCalendarTest, UnofficialEventUrl) {
   // Show the calendar, with an event URL that does not have the "official"
   // prefix, no PWA installed.
   const char kOfficialCalendarEventUrl[] =
-      "https://calendar.google.com/calendar/event?eid=m00n";
+      "https://calendar.9oo91e.qjz9zk/calendar/event?eid=m00n";
   const char kUnofficialCalendarEventUrl[] =
-      "https://www.google.com/calendar/event?eid=m00n";
+      "https://www.9oo91e.qjz9zk/calendar/event?eid=m00n";
   GURL event_url(kUnofficialCalendarEventUrl);
   GURL final_url;
   bool opened_pwa = false;
@@ -567,7 +567,7 @@ class SystemTrayClientShowVideoConferenceTest
 
 IN_PROC_BROWSER_TEST_F(SystemTrayClientShowVideoConferenceTest,
                        LaunchGoogleMeetUrlInBrowser_WhenAppIsNotInstalled) {
-  const auto kVideoConferenceUrl = GURL("https://meet.google.com/abc-123");
+  const auto kVideoConferenceUrl = GURL("https://meet.9oo91e.qjz9zk/abc-123");
 
   ash::Shell::Get()->system_tray_model()->client()->ShowVideoConference(
       kVideoConferenceUrl);
@@ -580,7 +580,7 @@ IN_PROC_BROWSER_TEST_F(SystemTrayClientShowVideoConferenceTest,
 IN_PROC_BROWSER_TEST_F(
     SystemTrayClientShowVideoConferenceTest,
     LaunchGoogleMeetUrlInBrowser_WhenAppIsInstalledButNotPreferred) {
-  const auto kVideoConferenceUrl = GURL("https://meet.google.com/abc-123");
+  const auto kVideoConferenceUrl = GURL("https://meet.9oo91e.qjz9zk/abc-123");
   InstallApp(ash::kGoogleMeetAppId, "Google Meet");
 
   ash::Shell::Get()->system_tray_model()->client()->ShowVideoConference(
@@ -594,7 +594,7 @@ IN_PROC_BROWSER_TEST_F(
 IN_PROC_BROWSER_TEST_F(
     SystemTrayClientShowVideoConferenceTest,
     LaunchGoogleMeetUrlInApp_WhenAppIsInstalledAndPreferred) {
-  const auto kVideoConferenceUrl = GURL("https://meet.google.com/abc-123");
+  const auto kVideoConferenceUrl = GURL("https://meet.9oo91e.qjz9zk/abc-123");
   InstallApp(ash::kGoogleMeetAppId, "Google Meet");
   SetPreferredApp(ash::kGoogleMeetAppId);
 

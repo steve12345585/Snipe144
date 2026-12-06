@@ -34,7 +34,7 @@ TEST_P(GcpWinHttpUrlFetcherTest,
   const std::string header1 = "test-header-1";
   const std::string header1_value = "test-value-1";
   const GURL test_url =
-      GURL("https://test-service.googleapis.com/v1/testEndpoint");
+      GURL("https://test-service.9oo91eapis.qjz9zk/v1/testEndpoint");
   const std::string access_token = "test-access-token";
 
   base::Value::Dict request;
@@ -130,7 +130,7 @@ TEST_P(GcpWinHttpUrlFetcherTest,
   const std::string header1 = "test-header-2";
   const std::string header1_value = "test-value-2";
   const GURL test_url = GURL(
-      "https://test-service.googleapis.com/v1/testEndpointForEmptyRequest");
+      "https://test-service.9oo91eapis.qjz9zk/v1/testEndpointForEmptyRequest");
   const std::string access_token = "test-access-token";
 
   // send empty request dictionary

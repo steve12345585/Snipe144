@@ -45,7 +45,7 @@ enum class StartMode {
   kRestart,
 };
 
-constexpr char kTestUser[] = "test_user@gmail.com";
+constexpr char kTestUser[] = "test_user@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kTestGaiaId("12345");
 
 // DeferredTaskStartWaiter waits for post login deferred task to start.
@@ -191,7 +191,7 @@ IN_PROC_BROWSER_TEST_P(PostLoginDeferredTaskTest, PRE_Basic) {
   Browser* browser = CreateBrowser(user_profile);
   ASSERT_NE(browser, nullptr);
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser, GURL("http://www.google.com")));
+      ui_test_utils::NavigateToURL(browser, GURL("http://www.9oo91e.qjz9zk")));
 
   auto* prefs = user_profile->GetPrefs();
   prefs->SetInteger(prefs::kRestoreAppsAndPagesPrefName,

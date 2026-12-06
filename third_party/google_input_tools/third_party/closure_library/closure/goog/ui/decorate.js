@@ -15,7 +15,7 @@
 /**
  * @fileoverview Provides a function that decorates an element based on its CSS
  * class name.
- * @author attila@google.com (Attila Bodis)
+ * @author attila@9oo91e.qjz9zk (Attila Bodis)
  */
 
 goog.provide('goog.ui.decorate');

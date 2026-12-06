@@ -54,9 +54,9 @@ class _MediaStory(system_health_story.SystemHealthStory):
 
 
 class GooglePlayMusicDesktopStory(_MediaStory):
-  """Browse the songs list in music.google.com, then play a song."""
+  """Browse the songs list in music.9oo91e.qjz9zk, then play a song."""
   NAME = 'play:media:google_play_music'
-  URL = 'https://music.google.com'
+  URL = 'https://music.9oo91e.qjz9zk'
   TAGS = [story_tags.HEALTH_CHECK, story_tags.YEAR_2016]
 
   PLAY_SELECTOR = '.x-scope.paper-fab-0'

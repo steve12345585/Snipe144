@@ -88,7 +88,7 @@ TEST_F(SerialPolicyAllowedPortsTest, InitializeWithEmptyPrefValues) {
 }
 
 TEST_F(SerialPolicyAllowedPortsTest, InitializeWithPrefValues) {
-  constexpr char kAllPortsPolicySetting[] = R"(["https://www.youtube.com"])";
+  constexpr char kAllPortsPolicySetting[] = R"(["https://www.y0u1ub3.qjz9zk"])";
   constexpr char kUsbDevicesPolicySetting[] = R"(
     [
       {
@@ -97,14 +97,14 @@ TEST_F(SerialPolicyAllowedPortsTest, InitializeWithPrefValues) {
           { "vendor_id": 4321 }
         ],
         "urls": [
-          "https://google.com",
+          "https://9oo91e.qjz9zk",
           "https://crbug.com"
         ]
       }
     ])";
   const auto kYoutubeOrigin =
-      url::Origin::Create(GURL("https://www.youtube.com"));
-  const auto kGoogleOrigin = url::Origin::Create(GURL("https://google.com"));
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"));
+  const auto kGoogleOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   const auto kCrbugOrigin = url::Origin::Create(GURL("https://crbug.com"));
 
   SetAllowAllPortsForUrlsPrefValue(ParseJson(kAllPortsPolicySetting));
@@ -155,7 +155,7 @@ TEST_F(SerialPolicyAllowedPortsTest,
        InitializeWithMissingPrefValuesThenUpdate) {
   InitializePolicy();
 
-  constexpr char kAllPortsPolicySetting[] = R"(["https://www.youtube.com"])";
+  constexpr char kAllPortsPolicySetting[] = R"(["https://www.y0u1ub3.qjz9zk"])";
   constexpr char kUsbDevicesPolicySetting[] = R"(
     [
       {
@@ -164,14 +164,14 @@ TEST_F(SerialPolicyAllowedPortsTest,
           { "vendor_id": 4321 }
         ],
         "urls": [
-          "https://google.com",
+          "https://9oo91e.qjz9zk",
           "https://crbug.com"
         ]
       }
     ])";
   const auto kYoutubeOrigin =
-      url::Origin::Create(GURL("https://www.youtube.com"));
-  const auto kGoogleOrigin = url::Origin::Create(GURL("https://google.com"));
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"));
+  const auto kGoogleOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   const auto kCrbugOrigin = url::Origin::Create(GURL("https://crbug.com"));
 
   SetAllowAllPortsForUrlsPrefValue(ParseJson(kAllPortsPolicySetting));
@@ -218,7 +218,7 @@ TEST_F(SerialPolicyAllowedPortsTest,
 }
 
 TEST_F(SerialPolicyAllowedPortsTest, InitializeWithPrefValuesThenRemovePolicy) {
-  constexpr char kAllPortsPolicySetting[] = R"(["https://www.youtube.com"])";
+  constexpr char kAllPortsPolicySetting[] = R"(["https://www.y0u1ub3.qjz9zk"])";
   constexpr char kUsbDevicesPolicySetting[] = R"(
     [
       {
@@ -227,7 +227,7 @@ TEST_F(SerialPolicyAllowedPortsTest, InitializeWithPrefValuesThenRemovePolicy) {
           { "vendor_id": 4321 }
         ],
         "urls": [
-          "https://google.com",
+          "https://9oo91e.qjz9zk",
           "https://crbug.com"
         ]
       }
@@ -253,7 +253,7 @@ TEST_F(SerialPolicyAllowedPortsTest, MultipleItemsWithOverlap) {
           { "vendor_id": 4321 }
         ],
         "urls": [
-          "https://google.com",
+          "https://9oo91e.qjz9zk",
           "https://crbug.com"
         ]
       },
@@ -264,14 +264,14 @@ TEST_F(SerialPolicyAllowedPortsTest, MultipleItemsWithOverlap) {
         ],
         "urls": [
           "https://crbug.com",
-          "https://www.youtube.com"
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
-  const auto kGoogleOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kGoogleOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   const auto kCrbugOrigin = url::Origin::Create(GURL("https://crbug.com"));
   const auto kYoutubeOrigin =
-      url::Origin::Create(GURL("https://www.youtube.com"));
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"));
 
   SetAllowUsbDevicesForUrlsPrefValue(ParseJson(kUsbDevicesPolicySetting));
   InitializePolicy();

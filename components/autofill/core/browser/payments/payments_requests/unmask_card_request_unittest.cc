@@ -263,9 +263,9 @@ TEST_P(VirtualCardUnmaskCardRequestTest,
       "\"fake_challenge_id_4\", \"cvc_length\": 4, \"cvc_position\": "
       "\"CVC_POSITION_FRONT\"}}, {\"email_otp_challenge_option\": "
       "{\"challenge_id\": \"fake_challenge_id_5\", \"masked_email_address\": "
-      "\"a******b@google.com\"}}, {\"email_otp_challenge_option\": "
+      "\"a******b@9oo91e.qjz9zk\"}}, {\"email_otp_challenge_option\": "
       "{\"challenge_id\": \"fake_challenge_id_6\", \"masked_email_address\": "
-      "\"c******d@google.com\", \"otp_length\": 4}}, "
+      "\"c******d@9oo91e.qjz9zk\", \"otp_length\": 4}}, "
       "{\"popup_challenge_option\": "
       "{\"challenge_id\": \"fake_challenge_id_7\", \"popup_url\": "
       "\"https://example.com/\", \"query_params_for_popup_close\": "
@@ -325,14 +325,14 @@ TEST_P(VirtualCardUnmaskCardRequestTest,
       response_details.card_unmask_challenge_options[4];
   EXPECT_EQ(CardUnmaskChallengeOptionType::kEmailOtp, challenge_option_5.type);
   EXPECT_EQ("fake_challenge_id_5", challenge_option_5.id.value());
-  EXPECT_EQ(u"a******b@google.com", challenge_option_5.challenge_info);
+  EXPECT_EQ(u"a******b@9oo91e.qjz9zk", challenge_option_5.challenge_info);
   EXPECT_EQ(6u, challenge_option_5.challenge_input_length);
 
   const CardUnmaskChallengeOption& challenge_option_6 =
       response_details.card_unmask_challenge_options[5];
   EXPECT_EQ(CardUnmaskChallengeOptionType::kEmailOtp, challenge_option_6.type);
   EXPECT_EQ("fake_challenge_id_6", challenge_option_6.id.value());
-  EXPECT_EQ(u"c******d@google.com", challenge_option_6.challenge_info);
+  EXPECT_EQ(u"c******d@9oo91e.qjz9zk", challenge_option_6.challenge_info);
   EXPECT_EQ(4u, challenge_option_6.challenge_input_length);
 
   if (IsVcn3dsEnabled()) {

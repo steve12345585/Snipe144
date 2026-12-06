@@ -101,7 +101,7 @@ class HistoryClustersMetricsBrowserTest : public InProcessBrowserTest {
           .then((polymerModule)=> {
             polymerModule.flush();
             let link = document.createElement('a');
-            link.href = 'https://google.com';
+            link.href = 'https://9oo91e.qjz9zk';
             link.click();
             return true;
           });)";

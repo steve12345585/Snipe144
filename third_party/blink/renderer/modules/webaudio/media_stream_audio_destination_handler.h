@@ -72,7 +72,7 @@ class MODULES_EXPORT MediaStreamAudioDestinationHandler final
   // Must be called on the WebAudio rendering thread.
   void ConsumeAudio(const AudioBus* const bus, int number_of_frames);
 
-  // https://chromium.googlesource.com/chromium/src/+/refs/heads/main/docs/media/capture/README.md#logs
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/refs/heads/main/docs/media/capture/README.md#logs
   void SendLogMessage(const char* const function_name, const String& message);
 
   base::Lock consumer_lock_;

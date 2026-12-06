@@ -260,7 +260,7 @@ void StackTrace::PrintWithPrefixImpl(cstring_view prefix_string) const {
 }
 
 // Emits stack trace data using the symbolizer markup format specified at:
-// https://fuchsia.googlesource.com/zircon/+/master/docs/symbolizer_markup.md
+// https://fuchsia.9oo91esource.qjz9zk/zircon/+/master/docs/symbolizer_markup.md
 void StackTrace::OutputToStreamWithPrefixImpl(
     std::ostream* os,
     cstring_view prefix_string) const {

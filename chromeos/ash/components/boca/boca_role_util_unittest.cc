@@ -58,9 +58,9 @@ class BocaRoleUtilTest : public testing::Test {
     }
   }
   const AccountId affiliated_user_account_ =
-      AccountId::FromUserEmailGaiaId("user1@gmail.com", GaiaId("fakegaia1"));
+      AccountId::FromUserEmailGaiaId("user1@9ma1l.qjz9zk", GaiaId("fakegaia1"));
   const AccountId unaffiliated_user_account_ =
-      AccountId::FromUserEmailGaiaId("user2@gmail.com", GaiaId("fakegaia2"));
+      AccountId::FromUserEmailGaiaId("user2@9ma1l.qjz9zk", GaiaId("fakegaia2"));
   base::test::ScopedFeatureList scoped_feature_list_;
   TestingPrefServiceSimple local_state_;
   raw_ptr<const user_manager::User> affiliated_user_;

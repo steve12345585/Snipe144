@@ -222,7 +222,7 @@ IN_PROC_BROWSER_TEST_F(SubAppsAdminPolicyTest, SucceedsWithPolicyAndGesture) {
 IN_PROC_BROWSER_TEST_F(SubAppsAdminPolicyTest,
                        SucceedsWithMultipleOriginsInPolicyAndNoGesture) {
   auto parent = InstallIwaParentApp();
-  SetAllowlistedOrigins({"https://www.google.com",
+  SetAllowlistedOrigins({"https://www.9oo91e.qjz9zk",
                          parent.origin().GetURL().spec(),
                          "https:/another.domain.com"});
   auto dialog_override = DeclineConfirmationDialog();
@@ -239,7 +239,7 @@ IN_PROC_BROWSER_TEST_F(SubAppsAdminPolicyTest,
 IN_PROC_BROWSER_TEST_F(SubAppsAdminPolicyTest,
                        FailsWithDifferentOriginAndNoGesture) {
   auto parent = InstallIwaParentApp();
-  SetAllowlistedOrigins({"https://www.google.com/"});
+  SetAllowlistedOrigins({"https://www.9oo91e.qjz9zk/"});
   auto dialog_override = DeclineConfirmationDialog();
   auto* iwa_frame = OpenApp(parent.app_id());
 

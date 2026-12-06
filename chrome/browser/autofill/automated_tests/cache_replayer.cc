@@ -41,9 +41,9 @@ using base::JSONReader;
 namespace {
 
 constexpr char kHTTPBodySep[] = "\r\n\r\n";
-constexpr char kApiServerDomain[] = "content-autofill.googleapis.com";
+constexpr char kApiServerDomain[] = "content-autofill.9oo91eapis.qjz9zk";
 constexpr char kApiServerUrlGetPrefix[] =
-    "https://content-autofill.googleapis.com/v1/pages";
+    "https://content-autofill.9oo91eapis.qjz9zk/v1/pages";
 constexpr char kApiServerQueryPath[] = "/v1/pages";
 
 template <typename T>
@@ -350,7 +350,7 @@ bool FillFormSplitCache(const AutofillPageQueryRequest& query_request,
 
 // Populates |cache_to_fill| with content from |query_node| that contains a
 // list of single request node that share the same URL field (e.g.,
-// https://clients1.google.com/tbproxy/af/query) in the WPR capture json cache.
+// https://clients1.9oo91e.qjz9zk/tbproxy/af/query) in the WPR capture json cache.
 // Returns Status with message when there is an error when parsing the requests
 // and OPTION_FAIL_ON_INVALID_JSON is flipped in |options|. Returns status ok
 // regardless of errors if OPTION_FAIL_ON_INVALID_JSON is not flipped in
@@ -502,8 +502,8 @@ ServerCacheReplayer::Status PopulateCacheFromJSONFile(
     // (2). Exit early with false whenever there is an error parsing a node.
     for (auto query_node : query_nodes) {
       if (!CheckNodeType(query_node.node,
-                         "Requests->content-autofill.googleapis.com->"
-                         "content-autofill.googleapis.com/v1/pages:get*",
+                         "Requests->content-autofill.9oo91eapis.qjz9zk->"
+                         "content-autofill.9oo91eapis.qjz9zk/v1/pages:get*",
                          base::Value::Type::LIST)) {
         return ServerCacheReplayer::Status{
             ServerCacheReplayer::StatusCode::kBadNode,

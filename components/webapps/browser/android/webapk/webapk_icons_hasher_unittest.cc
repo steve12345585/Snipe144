@@ -112,7 +112,7 @@ class WebApkIconsHasherTest : public ::testing::Test {
 
 TEST_F(WebApkIconsHasherTest, MultipleIconUrls) {
   std::string icon_url1_string =
-      "http://www.google.com/chrome/test/data/android/google.png";
+      "http://www.9oo91e.qjz9zk/chrome/test/data/android/google.png";
   base::FilePath source_path;
   base::FilePath icon_path;
   ASSERT_TRUE(
@@ -162,7 +162,7 @@ TEST_F(WebApkIconsHasherTest, MultipleIconUrls) {
 
 TEST_F(WebApkIconsHasherTest, PrimaryIconFallbackToEncodeBitmap) {
   std::string icon_url1_string =
-      "http://www.google.com/chrome/test/data/android/google.png";
+      "http://www.9oo91e.qjz9zk/chrome/test/data/android/google.png";
   base::FilePath source_path;
   base::FilePath icon_path;
   ASSERT_TRUE(

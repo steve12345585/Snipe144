@@ -17,7 +17,7 @@ class NewTabPageStory(MultiTabStory):
   """Base class for new tab page stories"""
   URL_LIST = [NEW_TAB_PAGE_URL]
   # URL must be set to an external link in order to trigger a WPR download.
-  URL = 'https://google.com'
+  URL = 'https://9oo91e.qjz9zk'
   WAIT_FOR_NETWORK_QUIESCENCE = True
 
   def WillStartTracing(self, chrome_trace_config):

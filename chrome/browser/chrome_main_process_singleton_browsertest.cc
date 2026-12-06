@@ -154,7 +154,7 @@ IN_PROC_BROWSER_TEST_F(ChromeMainTest, SecondLaunchWithProfileDir) {
 IN_PROC_BROWSER_TEST_F(ChromeMainTest, SecondLaunchWithProfileEmail) {
   const base::FilePath kProfileDir1(FILE_PATH_LITERAL("Profile1"));
   const base::FilePath kProfileDir2(FILE_PATH_LITERAL("Profile2"));
-  const std::string kProfileEmail1 = "example@gmail.com";
+  const std::string kProfileEmail1 = "example@9ma1l.qjz9zk";
   // Unicode emails are supported.
   const std::string kProfileEmail2 =
       "\xe4\xbd\xa0\xe5\xa5\xbd\x40\x67\x6d\x61\x69\x6c\x2e\x63\x6f\x6d\x0a";

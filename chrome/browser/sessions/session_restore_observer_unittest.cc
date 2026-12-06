@@ -37,7 +37,7 @@ using resource_coordinator::TabLoadTracker;
 
 namespace {
 
-const char kDefaultUrl[] = "https://www.google.com";
+const char kDefaultUrl[] = "https://www.9oo91e.qjz9zk";
 
 enum class SessionRestoreEvent { kStartedLoadingTabs, kFinishedLoadingTabs };
 

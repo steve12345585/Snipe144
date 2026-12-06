@@ -1849,7 +1849,7 @@ TEST_F(HostContentSettingsMapTest, InvalidPattern) {
   TestingProfile profile;
   HostContentSettingsMap* host_content_settings_map =
       HostContentSettingsMapFactory::GetForProfile(&profile);
-  GURL unsupported_url = GURL("view-source:http://www.google.com");
+  GURL unsupported_url = GURL("view-source:http://www.9oo91e.qjz9zk");
   base::Value::Dict test_dict;
   test_dict.Set("test", "value");
   host_content_settings_map->SetWebsiteSettingDefaultScope(
@@ -1872,10 +1872,10 @@ TEST_F(HostContentSettingsMapTest, ClearSettingsForOneTypeWithPredicate) {
       ContentSettingsPattern::FromString("[*.]example.net");
 
   // Patterns without wildcards.
-  GURL url1("https://www.google.com/");
-  GURL url2("https://www.google.com/maps");
-  GURL url3("http://www.google.com/maps");
-  GURL url3_origin_only("http://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("https://www.9oo91e.qjz9zk/maps");
+  GURL url3("http://www.9oo91e.qjz9zk/maps");
+  GURL url3_origin_only("http://www.9oo91e.qjz9zk/");
 
   host_content_settings_map->SetContentSettingCustomScope(
       pattern2, ContentSettingsPattern::Wildcard(),
@@ -1961,9 +1961,9 @@ TEST_F(HostContentSettingsMapTest, ClearSettingsWithTimePredicate) {
   test_clock.SetNow(now);
   map->SetClockForTesting(&test_clock);
 
-  GURL url1("https://www.google.com/");
-  GURL url2("https://maps.google.com/");
-  GURL url3("https://photos.google.com");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("https://maps.9oo91e.qjz9zk/");
+  GURL url3("https://photos.9oo91e.qjz9zk");
 
   // Add setting for url1.
   map->SetContentSettingDefaultScope(url1, GURL(), ContentSettingsType::POPUPS,
@@ -1992,9 +1992,9 @@ TEST_F(HostContentSettingsMapTest, ClearSettingsWithTimePredicate) {
   // Verify we have two pattern (url2, url3) and the default.
   host_settings = map->GetSettingsForOneType(ContentSettingsType::POPUPS);
   EXPECT_EQ(3u, host_settings.size());
-  EXPECT_EQ("https://maps.google.com:443",
+  EXPECT_EQ("https://maps.9oo91e.qjz9zk:443",
             host_settings[0].primary_pattern.ToString());
-  EXPECT_EQ("https://photos.google.com:443",
+  EXPECT_EQ("https://photos.9oo91e.qjz9zk:443",
             host_settings[1].primary_pattern.ToString());
   EXPECT_EQ("*", host_settings[2].primary_pattern.ToString());
 
@@ -2006,7 +2006,7 @@ TEST_F(HostContentSettingsMapTest, ClearSettingsWithTimePredicate) {
   // Verify we only have one pattern (url2) and the default.
   host_settings = map->GetSettingsForOneType(ContentSettingsType::POPUPS);
   EXPECT_EQ(2u, host_settings.size());
-  EXPECT_EQ("https://maps.google.com:443",
+  EXPECT_EQ("https://maps.9oo91e.qjz9zk:443",
             host_settings[0].primary_pattern.ToString());
   EXPECT_EQ("*", host_settings[1].primary_pattern.ToString());
 
@@ -2031,7 +2031,7 @@ TEST_F(HostContentSettingsMapTest, GetSettingLastModified) {
 
   ContentSettingsForOneType host_settings;
 
-  GURL url("https://www.google.com/");
+  GURL url("https://www.9oo91e.qjz9zk/");
 
   // Last modified date for non existent settings should be base::Time().
   base::Time t =
@@ -2067,7 +2067,7 @@ TEST_F(HostContentSettingsMapTest, CanSetNarrowestSetting) {
   TestingProfile profile;
   const auto* map = HostContentSettingsMapFactory::GetForProfile(&profile);
 
-  GURL valid_url("http://google.com");
+  GURL valid_url("http://9oo91e.qjz9zk");
   EXPECT_TRUE(map->CanSetNarrowestContentSetting(valid_url, valid_url,
                                                  ContentSettingsType::POPUPS));
 

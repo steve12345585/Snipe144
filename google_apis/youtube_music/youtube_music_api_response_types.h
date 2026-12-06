@@ -20,7 +20,7 @@ class Value;
 namespace google_apis::youtube_music {
 
 // Image object from the API response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/Image
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/Image
 class Image {
  public:
   Image();
@@ -43,7 +43,7 @@ class Image {
 };
 
 // Owner object from the API response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/playlists#PlaylistOwner
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/playlists#PlaylistOwner
 class Owner {
  public:
   Owner();
@@ -62,7 +62,7 @@ class Owner {
 };
 
 // Playlist object from the API response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/playlists#Playlist
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/playlists#Playlist
 class Playlist {
  public:
   Playlist();
@@ -96,7 +96,7 @@ class Playlist {
 
 // Music recommendation object from the API response. For object details, check
 // below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/musicSections/load#musicrecommendation
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/musicSections/load#musicrecommendation
 class MusicRecommendation {
  public:
   MusicRecommendation();
@@ -116,7 +116,7 @@ class MusicRecommendation {
 };
 
 // Music section object from the API response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/musicSections/load
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/musicSections/load
 class MusicSection {
  public:
   MusicSection();
@@ -150,7 +150,7 @@ class MusicSection {
 
 // Top level music recommendations object from the API response. For object
 // details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/musicSections/load
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/musicSections/load
 class TopLevelMusicRecommendation {
  public:
   TopLevelMusicRecommendation();
@@ -175,7 +175,7 @@ class TopLevelMusicRecommendation {
 
 // Top level music section and music recommendations object from the API
 // response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/musicSections/load
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/musicSections/load
 class TopLevelMusicRecommendations {
  public:
   TopLevelMusicRecommendations();
@@ -208,7 +208,7 @@ class TopLevelMusicRecommendations {
 
 // Artist reference object from the API response. For object details, check
 // below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/ArtistReference
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/ArtistReference
 class ArtistReference {
  public:
   ArtistReference();
@@ -232,7 +232,7 @@ class ArtistReference {
 };
 
 // Track object from the API response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/tracks#Track
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/tracks#Track
 class Track {
  public:
   Track();
@@ -270,7 +270,7 @@ class Track {
 };
 
 // Queue item object from the API response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#QueueItem
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#QueueItem
 class QueueItem {
  public:
   QueueItem();
@@ -292,7 +292,7 @@ class QueueItem {
 };
 
 // Stream object from the API response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#Stream
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#Stream
 class Stream {
  public:
   Stream();
@@ -319,7 +319,7 @@ class Stream {
 
 // Playback manifest object from the API response. For object details, check
 // below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#PlaybackManifest
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#PlaybackManifest
 class PlaybackManifest {
  public:
   PlaybackManifest();
@@ -345,7 +345,7 @@ class PlaybackManifest {
 
 // Playback context object from the API response. For object details, check
 // below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#PlaybackContext
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#PlaybackContext
 class PlaybackContext {
  public:
   PlaybackContext();
@@ -371,7 +371,7 @@ class PlaybackContext {
 };
 
 // Queue object from the API response. For object details, check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues#Queue
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues#Queue
 class Queue {
  public:
   Queue();
@@ -397,7 +397,7 @@ class Queue {
 
 // Playback queue container object from the API response. For object details,
 // check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues/next
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues/next
 class QueueContainer {
  public:
   QueueContainer();
@@ -420,7 +420,7 @@ class QueueContainer {
 
 // Report playback result object from the API response. For object details,
 // check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/reports/playback#response-body
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/reports/playback#response-body
 class ReportPlaybackResult {
  public:
   ReportPlaybackResult();

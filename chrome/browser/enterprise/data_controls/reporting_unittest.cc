@@ -31,9 +31,9 @@ namespace data_controls {
 
 namespace {
 
-constexpr char kGoogleUrl[] = "https://google.com/";
-constexpr char kChromiumUrl[] = "https://chromium.org/";
-constexpr char kUserName[] = "test-user@chromium.org";
+constexpr char kGoogleUrl[] = "https://9oo91e.qjz9zk/";
+constexpr char kChromiumUrl[] = "https://ch40m1um.qjz9zk/";
+constexpr char kUserName[] = "test-user@ch40m1um.qjz9zk";
 
 class DataControlsReportingTest : public testing::Test {
  public:
@@ -721,7 +721,7 @@ TEST_F(DataControlsReportingTest, GetClipboardSource_SameProfile) {
   ASSERT_EQ(
       enterprise_connectors::ReportingEventRouter ::GetClipboardSourceString(
           same_copy_source),
-      "https://google.com/");
+      "https://9oo91e.qjz9zk/");
 }
 
 TEST_F(DataControlsReportingTest, GetClipboardSource_Incognito) {
@@ -753,7 +753,7 @@ TEST_F(DataControlsReportingTest,
   ASSERT_EQ(
       enterprise_connectors::ReportingEventRouter ::GetClipboardSourceString(
           os_clipboard_copy_source),
-      "https://google.com/");
+      "https://9oo91e.qjz9zk/");
 }
 
 TEST_F(DataControlsReportingTest,
@@ -788,7 +788,7 @@ TEST_F(DataControlsReportingTest,
   ASSERT_EQ(
       enterprise_connectors::ReportingEventRouter ::GetClipboardSourceString(
           unmanaged_copy_source),
-      "https://google.com/");
+      "https://9oo91e.qjz9zk/");
 }
 
 TEST_F(DataControlsReportingTest,
@@ -805,7 +805,7 @@ TEST_F(DataControlsReportingTest,
   ASSERT_EQ(
       enterprise_connectors::ReportingEventRouter ::GetClipboardSourceString(
           guest_copy_source),
-      "https://google.com/");
+      "https://9oo91e.qjz9zk/");
 }
 
 TEST_F(DataControlsReportingTest,

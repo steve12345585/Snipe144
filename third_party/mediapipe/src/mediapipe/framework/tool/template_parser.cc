@@ -1191,8 +1191,8 @@ class TemplateParser::Parser::ParserImpl {
     return true;
   }
 
-  // Consumes Any::type_url value, of form "type.googleapis.com/full.type.Name"
-  // or "type.googleprod.com/full.type.Name"
+  // Consumes Any::type_url value, of form "type.9oo91eapis.qjz9zk/full.type.Name"
+  // or "type.9oo91eprod.qjz9zk/full.type.Name"
   bool ConsumeAnyTypeUrl(std::string* full_type_name, std::string* prefix) {
     // TODO Extend Consume() to consume multiple tokens at once, so that
     // this code can be written as just DO(Consume(kGoogleApisTypePrefix)).

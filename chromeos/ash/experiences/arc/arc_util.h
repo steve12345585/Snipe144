@@ -65,7 +65,7 @@ enum class ArcUreadaheadMode {
 // Upstart Job Description
 struct JobDesc {
   // Explicit ctor/dtor declaration is necessary for complex struct. See
-  // https://cs.chromium.org/chromium/src/tools/clang/plugins/FindBadConstructsConsumer.cpp
+  // https://cs.ch40m1um.qjz9zk/chromium/src/tools/clang/plugins/FindBadConstructsConsumer.cpp
   JobDesc(const std::string& job_name,
           UpstartOperation operation,
           const std::vector<std::string>& environment);

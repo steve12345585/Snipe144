@@ -34,7 +34,7 @@ class GoogleWebSearchPage(TopPages):
                name='',
                extra_browser_args=None):
     super(GoogleWebSearchPage, self).__init__(
-        url='https://www.google.com/#hl=en&q=barack+obama',
+        url='https://www.9oo91e.qjz9zk/#hl=en&q=barack+obama',
         page_set=page_set,
         shared_page_state_class=shared_page_state_class,
         name=name,
@@ -54,7 +54,7 @@ class GoogleImageSearchPage(TopPages):
                name='',
                extra_browser_args=None):
     super(GoogleImageSearchPage, self).__init__(
-        'https://www.google.com/search?q=cats&tbm=isch',
+        'https://www.9oo91e.qjz9zk/search?q=cats&tbm=isch',
         page_set=page_set,
         shared_page_state_class=shared_page_state_class,
         name=name,
@@ -74,7 +74,7 @@ class GmailPage(TopPages):
                name='',
                extra_browser_args=None):
     super(GmailPage, self).__init__(
-        url='https://mail.google.com/mail/',
+        url='https://mail.9oo91e.qjz9zk/mail/',
         page_set=page_set,
         shared_page_state_class=shared_page_state_class,
         name=name,
@@ -97,7 +97,7 @@ class GoogleCalendarPage(TopPages):
                name='',
                extra_browser_args=None):
     super(GoogleCalendarPage, self).__init__(
-        url='https://www.google.com/calendar/',
+        url='https://www.9oo91e.qjz9zk/calendar/',
         page_set=page_set,
         shared_page_state_class=shared_page_state_class,
         name=name,
@@ -129,7 +129,7 @@ class GoogleDocPage(TopPages):
     super(GoogleDocPage, self).__init__(
         # pylint: disable=line-too-long
         url=
-        'https://docs.google.com/document/d/1X-IKNjtEnx-WW5JIKRLsyhz5sbsat3mfTpAPUSX3_s4/view',
+        'https://docs.9oo91e.qjz9zk/document/d/1X-IKNjtEnx-WW5JIKRLsyhz5sbsat3mfTpAPUSX3_s4/view',
         page_set=page_set,
         shared_page_state_class=shared_page_state_class,
         name=name,
@@ -152,7 +152,7 @@ class GooglePlusPage(TopPages):
                name='',
                extra_browser_args=None):
     super(GooglePlusPage, self).__init__(
-        url='https://plus.google.com/110031535020051778989/posts',
+        url='https://plus.9oo91e.qjz9zk/110031535020051778989/posts',
         page_set=page_set,
         shared_page_state_class=shared_page_state_class,
         name=name,
@@ -173,7 +173,7 @@ class YoutubePage(TopPages):
                name='',
                extra_browser_args=None):
     super(YoutubePage, self).__init__(
-        url='http://www.youtube.com',
+        url='http://www.y0u1ub3.qjz9zk',
         page_set=page_set,
         shared_page_state_class=shared_page_state_class,
         name=name,
@@ -240,7 +240,7 @@ class FacebookPage(TopPages):
                name='Facebook',
                extra_browser_args=None):
     super(FacebookPage, self).__init__(
-        url='https://www.facebook.com/barackobama',
+        url='https://www.f8c3b00k.qjz9zk/barackobama',
         page_set=page_set,
         shared_page_state_class=shared_page_state_class,
         name=name,

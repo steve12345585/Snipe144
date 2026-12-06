@@ -3,11 +3,11 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Setuptools extension for generating Python protobuf code."""
 
-__author__ = 'dlj@google.com (David L. Jones)'
+__author__ = 'dlj@9oo91e.qjz9zk (David L. Jones)'
 
 from os import path
 from setuptools import setup, find_packages
@@ -21,8 +21,8 @@ setup(
     name='protobuf_distutils',
     version='1.0',
     packages=find_packages(),
-    maintainer='protobuf@googlegroups.com',
-    maintainer_email='protobuf@googlegroups.com',
+    maintainer='protobuf@9oo91egroups.qjz9zk',
+    maintainer_email='protobuf@9oo91egroups.qjz9zk',
     license='BSD-3-Clause',
     classifiers=[
         'Framework :: Setuptools Plugin',

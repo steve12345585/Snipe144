@@ -87,7 +87,7 @@ bool SuspiciousSiteTrigger::MaybeStartReport() {
   // We use primary page's main document to construct `resource` below, since
   // `WebContents::StartLoading()` is invoked for navigations which updates it.
   // For more details, refer to the below document:
-  // https://docs.google.com/document/d/1WqzPSpWtJ9bqaaecYWTWvg6h2Q1UMh7kVB8C61o8QL4/edit?resourcekey=0-q9YIhsh5LS-ZfBXcBQCOew#heading=h.b3xiyzalkc6q
+  // https://docs.9oo91e.qjz9zk/document/d/1WqzPSpWtJ9bqaaecYWTWvg6h2Q1UMh7kVB8C61o8QL4/edit?resourcekey=0-q9YIhsh5LS-ZfBXcBQCOew#heading=h.b3xiyzalkc6q
   content::RenderFrameHost& primary_rfh =
       web_contents()->GetPrimaryPage().GetMainDocument();
   const content::GlobalRenderFrameHostId primary_rfh_id =

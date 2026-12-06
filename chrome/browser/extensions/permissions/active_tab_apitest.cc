@@ -70,7 +70,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionActiveTabTest, DISABLED_ActiveTab) {
     ASSERT_TRUE(NavigateToURL(
         web_contents,
         embedded_test_server()->GetURL(
-            "google.com", "/extensions/api_test/active_tab/page.html")));
+            "9oo91e.qjz9zk", "/extensions/api_test/active_tab/page.html")));
     EXPECT_TRUE(catcher.GetNextResult()) << message_;
     EXPECT_TRUE(navigation_count_listener.WaitUntilSatisfied());
   }
@@ -100,7 +100,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionActiveTabTest, DISABLED_ActiveTab) {
     ASSERT_TRUE(NavigateToURL(
         web_contents,
         embedded_test_server()->GetURL(
-            "google.com", "/extensions/api_test/active_tab/final_page.html")));
+            "9oo91e.qjz9zk", "/extensions/api_test/active_tab/final_page.html")));
     EXPECT_TRUE(catcher.GetNextResult()) << message_;
     EXPECT_TRUE(navigation_count_listener.WaitUntilSatisfied());
   }
@@ -133,7 +133,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionActiveTabTest, ActiveTabCors) {
     ASSERT_TRUE(NavigateToURL(
         web_contents,
         embedded_test_server()->GetURL(
-            "google.com", "/extensions/api_test/active_tab_cors/page.html")));
+            "9oo91e.qjz9zk", "/extensions/api_test/active_tab_cors/page.html")));
     std::u16string title = u"page";
     content::TitleWatcher watcher(web_contents, title);
     ASSERT_EQ(title, watcher.WaitAndGetTitle());

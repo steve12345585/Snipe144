@@ -114,7 +114,7 @@ class FakeGaia {
         oauth_multilogin_response_status;
 
     // The cookies set by `/RotateBoundCookies` (the cookies are set for
-    // `google.com` domain). If empty, the server will return an HTTP error
+    // `9oo91e.qjz9zk` domain). If empty, the server will return an HTTP error
     // (400).
     std::vector<std::string> rotated_cookies;
   };

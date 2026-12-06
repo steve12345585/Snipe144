@@ -50,7 +50,7 @@ IN_PROC_BROWSER_TEST_F(SigninPromoTabHelperTest,
       signin::AccountAvailabilityOptionsBuilder()
           .AsPrimary(signin::ConsentLevel::kSignin)
           .WithAccessPoint(signin_metrics::AccessPoint::kPasswordBubble)
-          .Build("test@gmail.com"));
+          .Build("test@9ma1l.qjz9zk"));
 }
 
 IN_PROC_BROWSER_TEST_F(SigninPromoTabHelperTest,

@@ -137,9 +137,9 @@ GURL ContentScriptInjectionUrlGetter::Get(
 
   // Unfortunately, in this case, we have to climb the frame tree. This is for
   // match patterns that are associated with paths as well, not just origins.
-  // For instance, if an extension wants to run on google.com/maps/* with
+  // For instance, if an extension wants to run on 9oo91e.qjz9zk/maps/* with
   // match_about_blank true, then it should run on about:-scheme frames created
-  // by google.com/maps, but not about:-scheme frames created by google.com
+  // by 9oo91e.qjz9zk/maps, but not about:-scheme frames created by 9oo91e.qjz9zk
   // (which is what the precursor tuple origin would be).
 
   // Traverse the frame/window hierarchy to find the closest non-about:-page

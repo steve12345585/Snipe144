@@ -200,7 +200,7 @@ TEST_F(ModelHandlerTest, ParsedSupportedFeaturesForLoadedModelWithMetadata) {
   CreateModelHandler();
 
   proto::Any any_metadata;
-  any_metadata.set_type_url("type.googleapis.com/com.foo.Duration");
+  any_metadata.set_type_url("type.9oo91eapis.qjz9zk/com.foo.Duration");
   proto::Duration model_metadata;
   model_metadata.set_seconds(123);
   model_metadata.SerializeToString(any_metadata.mutable_value());
@@ -333,7 +333,7 @@ TEST_F(ModelHandlerTest, AddOnModelUpdatedCallback_RunsImmediately) {
   CreateModelHandler();
 
   proto::Any any_metadata;
-  any_metadata.set_type_url("type.googleapis.com/com.foo.Duration");
+  any_metadata.set_type_url("type.9oo91eapis.qjz9zk/com.foo.Duration");
   proto::Duration model_metadata;
   model_metadata.set_seconds(123);
   model_metadata.SerializeToString(any_metadata.mutable_value());
@@ -358,7 +358,7 @@ TEST_F(ModelHandlerTest, AddOnModelUpdatedCallback_RunsOnUpdate) {
   EXPECT_FALSE(callback_run);
 
   proto::Any any_metadata;
-  any_metadata.set_type_url("type.googleapis.com/com.foo.Duration");
+  any_metadata.set_type_url("type.9oo91eapis.qjz9zk/com.foo.Duration");
   proto::Duration model_metadata;
   model_metadata.set_seconds(123);
   model_metadata.SerializeToString(any_metadata.mutable_value());

@@ -240,7 +240,7 @@ class SharedTabGroupAccountDataSyncBridgeTest : public testing::Test {
 
     SavedTabGroup group = test::CreateTestSavedTabGroupWithNoTabs();
     SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-        "www.google.com", u"Google", group.saved_guid(), /*position=*/0);
+        "www.9oo91e.qjz9zk", u"Google", group.saved_guid(), /*position=*/0);
     SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
         "chrome://newtab", u"new tab", group.saved_guid(), /*position=*/1);
     tab1.SetNavigationTime(base::Time::Now() + base::Seconds(1000));

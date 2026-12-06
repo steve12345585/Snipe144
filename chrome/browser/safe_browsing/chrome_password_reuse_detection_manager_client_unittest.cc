@@ -140,7 +140,7 @@ TEST_F(ChromePasswordReuseDetectionManagerClientTest, VerifySignin) {
       .WillOnce(RunOnceClosure(run_loop.QuitClosure()));
 
   // Trigger sign-in event.
-  identity_test_env.SetPrimaryAccount("test_user@gmail.com",
+  identity_test_env.SetPrimaryAccount("test_user@9ma1l.qjz9zk",
                                       signin::ConsentLevel::kSignin);
   run_loop.Run();
 }

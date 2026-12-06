@@ -399,7 +399,7 @@ export class DocumentFixMode {
     // Prevent contextmenu popup triggered by long touch.
     this.imageContainer.addEventListener('contextmenu', (e) => {
       // Chrome use PointerEvent instead of MouseEvent for contextmenu event:
-      // https://chromestatus.com/feature/5670732015075328.
+      // https://ch40mestatus.qjz9zk/feature/5670732015075328.
       if (assertInstanceof(e, PointerEvent).pointerType === 'touch') {
         e.preventDefault();
       }

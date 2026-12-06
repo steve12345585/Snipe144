@@ -26,7 +26,7 @@ namespace media_router {
 
 // To receive the output from GetAdaptersAddresses(), use an initial buffer size
 // of 15KB, as recommended by MSDN. See:
-// https://msdn.microsoft.com/en-us/library/windows/desktop/aa365915(v=vs.85).aspx
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/aa365915(v=vs.85).aspx
 inline constexpr int kGetAdaptersAddressesInitialBufferSize = 15000;
 
 // Returned by GetProfileWifiSSID() for network profiles that do not use WiFi.
@@ -79,7 +79,7 @@ struct WindowsOsApi {
     ~IpHelperApi();
 
     // Callbacks for GetAdaptersAddresses, GetIfTable2, and FreeMibTable.
-    // https://learn.microsoft.com/en-us/windows/win32/api/iphlpapi/nf-iphlpapi-getadaptersaddresses
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/iphlpapi/nf-iphlpapi-getadaptersaddresses
     using GetAdaptersAddressesCallback =
         base::RepeatingCallback<ULONG(ULONG family,
                                       ULONG flags,
@@ -89,13 +89,13 @@ struct WindowsOsApi {
     GetAdaptersAddressesCallback get_adapters_addresses_callback =
         base::BindRepeating(&GetAdaptersAddresses);
 
-    // https://learn.microsoft.com/en-us/windows/win32/api/netioapi/nf-netioapi-getiftable2
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/netioapi/nf-netioapi-getiftable2
     using GetIfTable2Callback =
         base::RepeatingCallback<DWORD(MIB_IF_TABLE2** out_table)>;
     GetIfTable2Callback get_if_table2_callback =
         base::BindRepeating(&GetIfTable2);
 
-    // https://learn.microsoft.com/en-us/windows/win32/api/netioapi/nf-netioapi-freemibtable
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/netioapi/nf-netioapi-freemibtable
     using FreeMibTableCallback = base::RepeatingCallback<void(void* table)>;
     FreeMibTableCallback free_mib_table_callback =
         base::BindRepeating(&FreeMibTable);
@@ -108,7 +108,7 @@ struct WindowsOsApi {
     WinrtApi(const WinrtApi& source);
     ~WinrtApi();
 
-    // https://learn.microsoft.com/en-us/windows/win32/api/roapi/nf-roapi-rogetactivationfactory
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/roapi/nf-roapi-rogetactivationfactory
     using RoGetActivationFactoryCallback =
         base::RepeatingCallback<HRESULT(HSTRING, const IID&, void**)>;
     RoGetActivationFactoryCallback ro_get_activation_factory_callback =

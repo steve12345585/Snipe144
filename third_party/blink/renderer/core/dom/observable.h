@@ -32,7 +32,7 @@ class V8VoidFunction;
 
 // Implementation of the DOM `Observable` API. See
 // https://github.com/WICG/observable and
-// https://docs.google.com/document/d/1NEobxgiQO-fTSocxJBqcOOOVZRmXcTFg9Iqrhebb7bg/edit.
+// https://docs.9oo91e.qjz9zk/document/d/1NEobxgiQO-fTSocxJBqcOOOVZRmXcTFg9Iqrhebb7bg/edit.
 class CORE_EXPORT Observable final : public ScriptWrappable,
                                      public ExecutionContextClient {
   DEFINE_WRAPPERTYPEINFO();

@@ -447,7 +447,7 @@ float TextDecorationInfo::ComputeThickness() const {
     // lines on device.
     // Android uses 2 "display-independent-pixels". See
     // "TextAppearance.Suggestion"
-    // https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/styles.xml;l=309
+    // https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/styles.xml;l=309
     return (base::FeatureList::IsEnabled(features::kAndroidSpellcheckNativeUi))
                ? 2.5f * decorating_box_style_->EffectiveZoom()
                : 1.f * decorating_box_style_->EffectiveZoom();

@@ -101,11 +101,11 @@ TEST_F(ScriptingPermissionsModifierUnitTest, GrantAndWithholdHostPermissions) {
   InitializeEmptyExtensionService();
 
   std::vector<std::string> test_cases[] = {
-      {"http://www.google.com/*"},
+      {"http://www.9oo91e.qjz9zk/*"},
       {"http://*/*"},
       {"<all_urls>"},
       {"http://*.com/*"},
-      {"http://google.com/*", "<all_urls>"},
+      {"http://9oo91e.qjz9zk/*", "<all_urls>"},
   };
 
   for (const auto& test_case : test_cases) {
@@ -157,8 +157,8 @@ TEST_F(ScriptingPermissionsModifierUnitTest, GrantAndWithholdHostPermissions) {
 TEST_F(ScriptingPermissionsModifierUnitTest, WithholdHostPermissionsOnInstall) {
   InitializeEmptyExtensionService();
 
-  constexpr char kHostGoogle[] = "https://google.com/*";
-  constexpr char kHostChromium[] = "https://chromium.org/*";
+  constexpr char kHostGoogle[] = "https://9oo91e.qjz9zk/*";
+  constexpr char kHostChromium[] = "https://ch40m1um.qjz9zk/*";
   scoped_refptr<const Extension> extension =
       ExtensionBuilder("a")
           .AddHostPermissions({kHostGoogle, kHostChromium})
@@ -212,15 +212,15 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
        WithholdOnInstallPreservedOnReload) {
   InitializeEmptyExtensionService();
 
-  constexpr char kHostGoogle[] = "https://google.com/*";
-  constexpr char kHostChromium[] = "https://chromium.org/*";
+  constexpr char kHostGoogle[] = "https://9oo91e.qjz9zk/*";
+  constexpr char kHostChromium[] = "https://ch40m1um.qjz9zk/*";
   TestExtensionDir test_extension_dir;
   test_extension_dir.WriteManifest(
       R"({
            "name": "foo",
            "manifest_version": 2,
            "version": "1",
-           "permissions": ["https://google.com/*", "https://chromium.org/*"]
+           "permissions": ["https://9oo91e.qjz9zk/*", "https://ch40m1um.qjz9zk/*"]
          })");
   ChromeTestExtensionLoader loader(profile());
   loader.add_creation_flag(Extension::WITHHOLD_PERMISSIONS);
@@ -309,15 +309,15 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
        WithholdOnInstallPreservedOnUpdate) {
   InitializeEmptyExtensionService();
 
-  constexpr char kHostGoogle[] = "https://google.com/*";
-  constexpr char kHostChromium[] = "https://chromium.org/*";
+  constexpr char kHostGoogle[] = "https://9oo91e.qjz9zk/*";
+  constexpr char kHostChromium[] = "https://ch40m1um.qjz9zk/*";
   TestExtensionDir test_extension_dir;
   constexpr char kManifestTemplate[] =
       R"({
            "name": "foo",
            "manifest_version": 2,
            "version": "%s",
-           "permissions": ["https://google.com/*", "https://chromium.org/*"]
+           "permissions": ["https://9oo91e.qjz9zk/*", "https://ch40m1um.qjz9zk/*"]
          })";
 
   test_extension_dir.WriteManifest(base::StringPrintf(kManifestTemplate, "1"));
@@ -459,8 +459,8 @@ TEST_F(ScriptingPermissionsModifierUnitTest, GrantHostPermission) {
   ScriptingPermissionsModifier modifier(profile(), extension);
   modifier.SetWithholdHostPermissions(true);
 
-  const GURL kUrl("https://www.google.com/");
-  const GURL kUrl2("https://www.chromium.org/");
+  const GURL kUrl("https://www.9oo91e.qjz9zk/");
+  const GURL kUrl2("https://www.ch40m1um.qjz9zk/");
 
   PermissionsManager* permissions_manager = PermissionsManager::Get(profile());
   EXPECT_FALSE(permissions_manager->HasGrantedHostPermission(*extension, kUrl));
@@ -525,7 +525,7 @@ TEST_F(ScriptingPermissionsModifierUnitTest, GrantedOptionalHostPermission) {
 
   ScriptingPermissionsModifier modifier(profile(), extension);
 
-  const GURL kUrl("https://www.chromium.org/");
+  const GURL kUrl("https://www.ch40m1um.qjz9zk/");
   const GURL kOtherUrl("https://www.example.com/");
 
   PermissionsManager* permissions_manager = PermissionsManager::Get(profile());
@@ -584,7 +584,7 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
   InitializeEmptyExtensionService();
 
   const GURL kExampleCom("https://example.com/");
-  const GURL kChromiumOrg("https://chromium.org/");
+  const GURL kChromiumOrg("https://ch40m1um.qjz9zk/");
   const URLPatternSet kExampleComPatternSet({URLPattern(
       Extension::kValidHostPermissionSchemes, "https://example.com/")});
 
@@ -662,11 +662,11 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
   EXPECT_THAT(GetEffectivePatternsAsStrings(*extension), testing::IsEmpty());
 
   modifier.GrantHostPermission(GURL("https://example.com"));
-  modifier.GrantHostPermission(GURL("https://chromium.org"));
+  modifier.GrantHostPermission(GURL("https://ch40m1um.qjz9zk"));
 
   EXPECT_THAT(GetEffectivePatternsAsStrings(*extension),
               testing::UnorderedElementsAre("https://example.com/*",
-                                            "https://chromium.org/*"));
+                                            "https://ch40m1um.qjz9zk/*"));
 
   modifier.RemoveAllGrantedHostPermissions();
   EXPECT_THAT(GetEffectivePatternsAsStrings(*extension), testing::IsEmpty());
@@ -682,7 +682,7 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
   scoped_refptr<const Extension> extension =
       ExtensionBuilder("test")
           .AddHostPermissions(
-              {"https://example.com/*", "https://chromium.org/*"})
+              {"https://example.com/*", "https://ch40m1um.qjz9zk/*"})
           .Build();
   ScriptingPermissionsModifier modifier(profile(), extension.get());
 
@@ -691,11 +691,11 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
   EXPECT_THAT(GetEffectivePatternsAsStrings(*extension), testing::IsEmpty());
 
   modifier.GrantHostPermission(GURL("https://example.com"));
-  modifier.GrantHostPermission(GURL("https://chromium.org"));
+  modifier.GrantHostPermission(GURL("https://ch40m1um.qjz9zk"));
 
   EXPECT_THAT(GetEffectivePatternsAsStrings(*extension),
               testing::UnorderedElementsAre("https://example.com/*",
-                                            "https://chromium.org/*"));
+                                            "https://ch40m1um.qjz9zk/*"));
 
   modifier.RemoveAllGrantedHostPermissions();
   EXPECT_THAT(GetEffectivePatternsAsStrings(*extension), testing::IsEmpty());
@@ -743,13 +743,13 @@ TEST_F(ScriptingPermissionsModifierUnitTest, HasBroadGrantedHostPermissions) {
     std::vector<std::string> hosts;
     bool expected_broad_permissions;
   } test_cases[] = {{{}, false},
-                    {{"https://www.google.com/*"}, false},
-                    {{"https://www.google.com/*", "*://chromium.org/*"}, false},
+                    {{"https://www.9oo91e.qjz9zk/*"}, false},
+                    {{"https://www.9oo91e.qjz9zk/*", "*://ch40m1um.qjz9zk/*"}, false},
                     {{"*://*.google.*/*"}, false},
                     {{"<all_urls>"}, true},
                     {{"https://*/*"}, true},
                     {{"*://*/*"}, true},
-                    {{"https://www.google.com/*", "<all_urls>"}, true}};
+                    {{"https://www.9oo91e.qjz9zk/*", "<all_urls>"}, true}};
 
   for (const auto& test_case : test_cases) {
     std::string test_case_name = base::JoinString(test_case.hosts, ",");
@@ -788,7 +788,7 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
        RemoveBroadGrantedHostPermissions) {
   InitializeEmptyExtensionService();
 
-  const GURL google_com = GURL("https://google.com/*");
+  const GURL google_com = GURL("https://9oo91e.qjz9zk/*");
   const GURL example_com = GURL("https://example.com/*");
 
   // Define a list of broad patters that should give access to both URLs.
@@ -805,7 +805,7 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
 
     modifier.SetWithholdHostPermissions(true);
 
-    // Explicitly grant google.com and the broad pattern.
+    // Explicitly grant 9oo91e.qjz9zk and the broad pattern.
     modifier.GrantHostPermission(google_com);
     const URLPattern pattern(Extension::kValidHostPermissionSchemes,
                              broad_pattern);
@@ -841,7 +841,7 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
 
   static constexpr char kContentScripts[] = R"([
     {
-      "matches": ["https://google.com/maps"],
+      "matches": ["https://9oo91e.qjz9zk/maps"],
       "js": ["foo.js"]
     }
   ])";
@@ -855,7 +855,7 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
   ScriptingPermissionsModifier modifier(profile(), extension);
   PermissionsManager* manager = PermissionsManager::Get(profile());
   EXPECT_THAT(GetEffectivePatternsAsStrings(*extension),
-              testing::UnorderedElementsAre("https://google.com/maps"));
+              testing::UnorderedElementsAre("https://9oo91e.qjz9zk/maps"));
 
   // Withhold host permissions.
   modifier.SetWithholdHostPermissions(true);
@@ -864,20 +864,20 @@ TEST_F(ScriptingPermissionsModifierUnitTest,
   // Grant the requested host permission. We grant origins (rather than just
   // paths), but we don't over-grant permissions to the actual extension object.
   // The active permissions on the extension should be restricted to the
-  // permissions explicitly requested (google.com/maps), but the granted
-  // permissions in preferences will be the full host (google.com).
-  modifier.GrantHostPermission(GURL("https://google.com/maps"));
+  // permissions explicitly requested (9oo91e.qjz9zk/maps), but the granted
+  // permissions in preferences will be the full host (9oo91e.qjz9zk).
+  modifier.GrantHostPermission(GURL("https://9oo91e.qjz9zk/maps"));
   EXPECT_THAT(GetEffectivePatternsAsStrings(*extension),
-              testing::UnorderedElementsAre("https://google.com/maps"));
+              testing::UnorderedElementsAre("https://9oo91e.qjz9zk/maps"));
   EXPECT_THAT(
       GetPatternsAsStrings(
           manager->GetRevokablePermissions(*extension)->effective_hosts()),
       // Subtle: revokable permissions include permissions either in
       // the runtime granted permissions preference or active on the
-      // extension object. In this case, that includes both google.com/*
-      // and google.com/maps.
-      testing::UnorderedElementsAre("https://google.com/maps",
-                                    "https://google.com/*"));
+      // extension object. In this case, that includes both 9oo91e.qjz9zk/*
+      // and 9oo91e.qjz9zk/maps.
+      testing::UnorderedElementsAre("https://9oo91e.qjz9zk/maps",
+                                    "https://9oo91e.qjz9zk/*"));
 
   // Remove the granted permission. This should remove the permission from both
   // the active permissions on the extension object and the entry in the
@@ -942,7 +942,7 @@ TEST_F(ScriptingPermissionsModifierUnitTest, ChangeHostPermissions_AllHosts) {
 
   // Verify the non-granted url has withheld both sites access and all sites
   // access.
-  const GURL google_com("https://google.com");
+  const GURL google_com("https://9oo91e.qjz9zk");
   {
     const PermissionsManager::ExtensionSiteAccess site_access =
         manager->GetSiteAccess(*extension, google_com);
@@ -1026,13 +1026,13 @@ TEST_F(ScriptingPermissionsModifierUnitTest, AddRuntimeGrantedHostPermission) {
   modifier.SetWithholdHostPermissions(true);
 
   const URLPatternSet google_com_pattern({URLPattern(
-      Extension::kValidHostPermissionSchemes, "https://google.com/*")});
+      Extension::kValidHostPermissionSchemes, "https://9oo91e.qjz9zk/*")});
   ExtensionPrefs::Get(profile())->AddRuntimeGrantedPermissions(
       extension->id(),
       PermissionSet(APIPermissionSet(), ManifestPermissionSet(),
                     google_com_pattern.Clone(), google_com_pattern.Clone()));
 
-  const GURL google_com("https://google.com");
+  const GURL google_com("https://9oo91e.qjz9zk");
   {
     const PermissionsManager::ExtensionSiteAccess site_access =
         PermissionsManager(profile()).GetSiteAccess(*extension, google_com);

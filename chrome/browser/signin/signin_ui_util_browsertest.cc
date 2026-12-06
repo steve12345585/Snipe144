@@ -589,10 +589,10 @@ IN_PROC_BROWSER_TEST_F(SigninUiUtilTest, GetOrderedAccountsForDisplay) {
   EXPECT_TRUE(accounts_empty.empty());
 
   // Fill with accounts.
-  const char kTestEmail1[] = "me1@gmail.com";
-  const char kTestEmail2[] = "me2@gmail.com";
-  const char kTestEmail3[] = "me3@gmail.com";
-  const char kTestEmail4[] = "me4@gmail.com";
+  const char kTestEmail1[] = "me1@9ma1l.qjz9zk";
+  const char kTestEmail2[] = "me2@9ma1l.qjz9zk";
+  const char kTestEmail3[] = "me3@9ma1l.qjz9zk";
+  const char kTestEmail4[] = "me4@9ma1l.qjz9zk";
 
   signin::IdentityTestEnvironment* test_env = identity_test_env();
   signin::IdentityManager* identity_manager = test_env->identity_manager();
@@ -816,12 +816,12 @@ IN_PROC_BROWSER_TEST_F(SigninUiUtilTest, GetSignInTabWithAccessPoint) {
 
   // Add tabs.
   EXPECT_CALL(mock_delegate_, ShowReauthUI).Times(4);
-  ShowReauthForAccount(profile, "test1@gmail.com",
+  ShowReauthForAccount(profile, "test1@9ma1l.qjz9zk",
                        signin_metrics::AccessPoint::kSettings);
   ShowReauthForAccount(
-      profile, "test2@gmail.com",
+      profile, "test2@9ma1l.qjz9zk",
       signin_metrics::AccessPoint::kChromeSigninInterceptBubble);
-  ShowReauthForAccount(profile, "test3@gmail.com",
+  ShowReauthForAccount(profile, "test3@9ma1l.qjz9zk",
                        signin_metrics::AccessPoint::kPasswordBubble);
   EXPECT_EQ(3, tab_strip->count());
 
@@ -829,7 +829,7 @@ IN_PROC_BROWSER_TEST_F(SigninUiUtilTest, GetSignInTabWithAccessPoint) {
   content::WebContents* sign_in_tab = GetSignInTabWithAccessPoint(
       browser(), signin_metrics::AccessPoint::kChromeSigninInterceptBubble);
   EXPECT_EQ(signin::GetAddAccountURLForDice(
-                "test2@gmail.com", GURL(google_util::kGoogleHomepageURL)),
+                "test2@9ma1l.qjz9zk", GURL(google_util::kGoogleHomepageURL)),
             sign_in_tab->GetVisibleURL());
 
   // Look for non existing tab.
@@ -838,14 +838,14 @@ IN_PROC_BROWSER_TEST_F(SigninUiUtilTest, GetSignInTabWithAccessPoint) {
   EXPECT_EQ(nullptr, sign_in_tab);
 
   // Two tabs with the same access point, will return the first tab found.
-  ShowReauthForAccount(profile, "test4@gmail.com",
+  ShowReauthForAccount(profile, "test4@9ma1l.qjz9zk",
                        signin_metrics::AccessPoint::kSettings);
   EXPECT_EQ(4, tab_strip->count());
 
   sign_in_tab = GetSignInTabWithAccessPoint(
       browser(), signin_metrics::AccessPoint::kSettings);
   EXPECT_EQ(signin::GetAddAccountURLForDice(
-                "test1@gmail.com", GURL(google_util::kGoogleHomepageURL)),
+                "test1@9ma1l.qjz9zk", GURL(google_util::kGoogleHomepageURL)),
             sign_in_tab->GetVisibleURL());
 }
 

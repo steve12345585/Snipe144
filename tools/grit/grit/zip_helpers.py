@@ -4,7 +4,7 @@
 """Helper functions for dealing with .zip files.
 
 Copied from
-https://source.chromium.org/chromium/chromium/src/+/main:build/zip_helpers.py;drc=86180695506584e8226a4ed14259e6f0eceabe4e
+https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:build/zip_helpers.py;drc=86180695506584e8226a4ed14259e6f0eceabe4e
 """
 
 import os

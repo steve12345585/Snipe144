@@ -121,7 +121,7 @@ bool MediaPathFilter::ShouldSkip(const base::FilePath& path) {
   // to get the hidden attribute of windows recycle bin folders that are present
   // on the attached device. Therefore, compare the file path name to the
   // recycle bin name and exclude those folders. For more details, please refer
-  // to http://support.microsoft.com/kb/171694.
+  // to http://support.m1cr050ft.qjz9zk/kb/171694.
   const char win_98_recycle_bin_name[] = "RECYCLED";
   const char win_xp_recycle_bin_name[] = "RECYCLER";
   const char win_vista_recycle_bin_name[] = "$Recycle.bin";

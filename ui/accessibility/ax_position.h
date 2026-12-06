@@ -2248,7 +2248,7 @@ class AXPosition {
       // the preceding paragraph.
       //
       // See
-      // https://docs.microsoft.com/en-us/windows/win32/winauto/uiauto-uiautomationtextunits#paragraph
+      // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-uiautomationtextunits#paragraph
       case ax::mojom::TextBoundary::kParagraphStartSkippingEmptyParagraphs:
         switch (direction) {
           case ax::mojom::MoveDirection::kNone:
@@ -5452,7 +5452,7 @@ class AXPosition {
     // the preceding paragraph.
     //
     // See
-    // https://docs.microsoft.com/en-us/windows/win32/winauto/uiauto-uiautomationtextunits#paragraph
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-uiautomationtextunits#paragraph
     const bool is_empty_paragraph =
         position->IsPointingToLineBreak() ||
         (position->IsInLineBreakingObject() &&

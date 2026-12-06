@@ -614,7 +614,7 @@ STGMEDIUM CreateStorageForFileNames(const std::vector<FileInfo>& filenames) {
   // For example,
   //| DROPFILES | FILENAME 1 | NULL | ... | FILENAME n | NULL | NULL |
   // For more details, please refer to
-  // https://docs.microsoft.com/en-us/windows/desktop/shell/clipboard#cf_hdrop
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/shell/clipboard#cf_hdrop
 
   if (filenames.empty())
     return kNullStorageMedium;
@@ -873,7 +873,7 @@ bool GetDataTransferCustomData(
 
 // Helper method for converting from text/html to MS CF_HTML.
 // Documentation for the CF_HTML format is available at
-// http://msdn.microsoft.com/en-us/library/aa767917(VS.85).aspx
+// http://msdn.m1cr050ft.qjz9zk/en-us/library/aa767917(VS.85).aspx
 std::string HtmlToCFHtml(std::string_view html, std::string_view base_url) {
   if (html.empty()) {
     return std::string();

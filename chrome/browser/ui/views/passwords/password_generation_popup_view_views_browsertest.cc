@@ -28,7 +28,7 @@ using ::testing::Return;
 using ::testing::ReturnRef;
 using ::testing::Values;
 
-constexpr char16_t kSampleEmail[] = u"test-account@gmail.com";
+constexpr char16_t kSampleEmail[] = u"test-account@9ma1l.qjz9zk";
 
 class MockPasswordGenerationPopupController
     : public PasswordGenerationPopupController {

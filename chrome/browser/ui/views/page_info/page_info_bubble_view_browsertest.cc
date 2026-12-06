@@ -410,10 +410,10 @@ IN_PROC_BROWSER_TEST_F(PageInfoBubbleViewBrowserTest, ViewSourceURL) {
 // correct URL canonicalization.
 IN_PROC_BROWSER_TEST_F(PageInfoBubbleViewBrowserTest, SiteSettingsLink) {
   SetupSentimentServiceExpectations(/*interacted=*/true);
-  GURL url = GURL("https://www.google.com/");
+  GURL url = GURL("https://www.9oo91e.qjz9zk/");
   std::string expected_url =
       base::StrCat({chrome::kChromeUISettingsURL, chrome::kSiteDetailsSubpage});
-  std::string expected_query = "?site=https%3A%2F%2Fwww.google.com";
+  std::string expected_query = "?site=https%3A%2F%2Fwww.9oo91e.qjz9zk";
   EXPECT_EQ(GURL(expected_url + expected_query),
             OpenSiteSettingsForUrl(browser(), url));
 }

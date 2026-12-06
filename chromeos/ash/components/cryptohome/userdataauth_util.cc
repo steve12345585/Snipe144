@@ -202,7 +202,7 @@ cryptohome::MountError CryptohomeErrorToMountError(CryptohomeErrorCode code) {
       NOTREACHED();
     // TODO(dlunev): remove this temporary case after rolling up system api
     // change and adding proper handling for the new enum value in
-    // https://chromium-review.googlesource.com/c/chromium/src/+/2518524
+    // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/2518524
     default:
       NOTREACHED();
   }

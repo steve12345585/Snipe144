@@ -16,7 +16,7 @@
 namespace extensions {
 
 namespace {
-const std::string kGoogleUrl = "https://google.com";
+const std::string kGoogleUrl = "https://9oo91e.qjz9zk";
 }
 
 class BrowserFrameContextDataTest : public ExtensionsTest {

@@ -715,7 +715,7 @@ TEST_P(SingleRulesetTest, InvalidRedirectRulePriority) {
   TestRule rule = CreateGenericRule();
   rule.action->type = std::string("redirect");
   rule.action->redirect.emplace();
-  rule.action->redirect->url = std::string("https://google.com");
+  rule.action->redirect->url = std::string("https://9oo91e.qjz9zk");
   rule.priority = kMinValidPriority - 1;
   AddRule(rule);
   LoadAndExpectParseFailure(ParseResult::ERROR_INVALID_RULE_PRIORITY, *rule.id);
@@ -1570,7 +1570,7 @@ TEST_P(SingleRulesetTest, DynamicAndSessionRuleLimits) {
     // Redirect rules are considered "unsafe" in this context.
     unsafe_rule.action->type = std::string("redirect");
     unsafe_rule.action->redirect.emplace();
-    unsafe_rule.action->redirect->url = std::string("https://google.com");
+    unsafe_rule.action->redirect->url = std::string("https://9oo91e.qjz9zk");
     return unsafe_rule;
   };
 
@@ -1682,7 +1682,7 @@ TEST_P(SingleRulesetWithoutSafeRulesTest, DynamicAndSessionRuleLimits) {
     TestRule rule = CreateGenericRule(rule_id++);
     rule.action->type = std::string("redirect");
     rule.action->redirect.emplace();
-    rule.action->redirect->url = std::string("https://google.com");
+    rule.action->redirect->url = std::string("https://9oo91e.qjz9zk");
     rules.push_back(rule);
   }
 

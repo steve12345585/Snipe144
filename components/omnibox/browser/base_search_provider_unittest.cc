@@ -655,14 +655,14 @@ TEST_F(BaseSearchProviderTest, CreateActionInSuggest_BuildActionURL) {
       // clang-format off
     // Cases explicitly not meant to produce any changes.
     { "no change: no supplied url, no search params",
-      "https://www.google.com",
+      "https://www.9oo91e.qjz9zk",
       // TemplateAction action_uri and search_params:
       "", {}, {}},
 
     { "no change: supplied url, no search params",
-      "https://www.google.com",
+      "https://www.9oo91e.qjz9zk",
       // TemplateAction action_uri and search_params:
-      "https://maps.google.com", {}, {}},
+      "https://maps.9oo91e.qjz9zk", {}, {}},
 
     // Cases meant to generate new URL:
     // - action_uri has to be empty,

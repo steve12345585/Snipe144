@@ -49,7 +49,7 @@ class PrimaryAccountChangeEventTest : public testing::Test {
     CoreAccountInfo account_info;
     account_info.account_id = CoreAccountId::FromGaiaId(GaiaId(gaia_id));
     account_info.gaia = GaiaId(gaia_id);
-    account_info.email = std::string(gaia_id) + "@gmail.com";
+    account_info.email = std::string(gaia_id) + "@9ma1l.qjz9zk";
     return account_info;
   }
 };

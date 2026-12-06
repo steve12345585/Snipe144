@@ -644,7 +644,7 @@ IN_PROC_BROWSER_TEST_P(DictationTest, Help) {
   // Setup a TestNavigationObserver, which will allow us to know when the help
   // center URL is loaded.
   auto observer = std::make_unique<content::TestNavigationObserver>(
-      GURL("https://support.google.com/chromebook?p=text_dictation_m100"));
+      GURL("https://support.9oo91e.qjz9zk/chromebook?p=text_dictation_m100"));
   observer->WatchExistingWebContents();
   observer->StartWatchingNewWebContents();
 

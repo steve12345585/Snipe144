@@ -201,7 +201,7 @@ void DeviceWeeklyScheduledSuspendController::OnWeeklyIntervalStart(
   // (signaled by a `DarkSuspendImminent` call) and we then need to trigger the
   // full resume ourselves. Note that we suspend to RAM, to ensure consistent
   // behavior across models. For more info about dark/full resumes, see:
-  // https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/power_manager/docs/dark_resume.md
+  // https://chromium.9oo91esource.qjz9zk/chromiumos/platform2/+/HEAD/power_manager/docs/dark_resume.md
   chromeos::PowerManagerClient::Get()->RequestSuspend(
       /*wakeup_count=*/std::nullopt, duration.InSeconds(),
       power_manager::REQUEST_SUSPEND_TO_RAM);

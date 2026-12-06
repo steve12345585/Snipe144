@@ -49,7 +49,7 @@ class DeskTemplateSemanticsTest : public testing::TestWithParam<std::string> {
  protected:
   DeskTemplateSemanticsTest()
       : cache_(std::make_unique<apps::AppRegistryCache>()),
-        account_id_(AccountId::FromUserEmail("test@gmail.com")),
+        account_id_(AccountId::FromUserEmail("test@9ma1l.qjz9zk")),
         store_(syncer::DataTypeStoreTestUtil::CreateInMemoryStoreForTest()) {}
 
   // testing::test.

@@ -1641,7 +1641,7 @@ IN_PROC_BROWSER_TEST_F(PrivacySandboxAttestationsOverrideTest,
   Attach();
 
   base::Value::Dict btm_params;
-  const std::string attestation_url = "https://google.com";
+  const std::string attestation_url = "https://9oo91e.qjz9zk";
   btm_params.Set("url", attestation_url);
 
   SendCommand("Browser.addPrivacySandboxEnrollmentOverride",

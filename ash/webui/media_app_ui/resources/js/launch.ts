@@ -601,7 +601,7 @@ function generateToken(handle: FileSystemFileHandle): number {
  */
 function getMimeTypeFromFilename(filename: string): string|null {
   // This file extension to mime type map is adapted from
-  // https://source.chromium.org/chromium/chromium/src/+/main:net/base/mime_util.cc;l=147;drc=51373c4ea13372d7711c59d9929b0be5d468633e
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:net/base/mime_util.cc;l=147;drc=51373c4ea13372d7711c59d9929b0be5d468633e
   const mapping: {[index: string]: string} = {
     'avif': 'image/avif',
     'crx': 'application/x-chrome-extension',

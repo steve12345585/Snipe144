@@ -366,9 +366,9 @@ TEST(HlsTagsTest, ParseXVersionTag) {
 TEST(HlsTagsTest, ParseXContentSteeringTag) {
   RunTagIdentificationTest(
       ToTagName(MultivariantPlaylistTagName::kXContentSteering),
-      "#EXT-X-CONTENT-STEERING:SERVER-URI=\"https://google.com/"
+      "#EXT-X-CONTENT-STEERING:SERVER-URI=\"https://9oo91e.qjz9zk/"
       "manifest.json\"\n",
-      "SERVER-URI=\"https://google.com/manifest.json\"");
+      "SERVER-URI=\"https://9oo91e.qjz9zk/manifest.json\"");
   RunTagIdentificationTest<XContentSteeringTag>(
       "#EXT-X-CONTENT-STEERING:SERVER-URI=\"http://example.com/"
       "manifest\",PATHWAY-ID=\"pathway1\"\n",
@@ -1208,7 +1208,7 @@ TEST(HlsTagsTest, ParseXSessionDataTag) {
   VariableDictionary::SubstitutionBuffer subs;
 
   ErrorTest<XSessionDataTag>(
-      "DATA-ID=\"com.google\",VALUE=\"FOO\",URI=\"google.com\"", dict, subs,
+      "DATA-ID=\"com.google\",VALUE=\"FOO\",URI=\"9oo91e.qjz9zk\"", dict, subs,
       ParseStatusCode::kInvalidSessionDateAttribute);
 
   ErrorTest<XSessionDataTag>("DATA-ID=\"com.google\",LANGUAGE=\"eng\"", dict,
@@ -1227,9 +1227,9 @@ TEST(HlsTagsTest, ParseXSessionDataTag) {
 
   {
     auto result = OkTest<XSessionDataTag>(
-        "DATA-ID=\"com.google\",URI=\"google.com\",FORMAT=JSON", dict, subs);
+        "DATA-ID=\"com.google\",URI=\"9oo91e.qjz9zk\",FORMAT=JSON", dict, subs);
     EXPECT_EQ(result.tag.data_id.Str(), "com.google");
-    EXPECT_EQ(result.tag.uri.value().Str(), "google.com");
+    EXPECT_EQ(result.tag.uri.value().Str(), "9oo91e.qjz9zk");
     EXPECT_TRUE(result.tag.format_is_json);
   }
 }

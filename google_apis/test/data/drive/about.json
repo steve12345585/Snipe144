@@ -1,7 +1,7 @@
 {
  "kind": "drive#about",
  "etag": "\"ia2FSHMEjvcFQvtI43H5NSXKABC/2QujpLrTbaz3UJ2wpt1HSuAZXYZ\"",
- "selfLink": "https://www.googleapis.com/drive/v2/about",
+ "selfLink": "https://www.9oo91eapis.qjz9zk/drive/v2/about",
  "name": "Test User",
  "quotaBytesTotal": "5368709120",
  "quotaBytesUsedAggregate": "1073741824",

@@ -71,7 +71,7 @@ class ClientCertificateBrowserTest : public MixinBasedPlatformBrowserTest,
   void SetUp() override {
     embedded_https_test_server().SetCertHostnames({});
     net::EmbeddedTestServer::ServerCertificateConfig server_cert_config;
-    server_cert_config.dns_names = {"mtls.google.com"};
+    server_cert_config.dns_names = {"mtls.9oo91e.qjz9zk"};
     net::SSLServerConfig ssl_config;
     ssl_config.client_cert_type =
         net::SSLServerConfig::ClientCertType::REQUIRE_CLIENT_CERT;
@@ -151,7 +151,7 @@ class ClientCertificateBrowserTest : public MixinBasedPlatformBrowserTest,
     ASSERT_TRUE(base::JSONWriter::Write(
         base::Value::Dict()
             .Set("pattern", embedded_https_test_server()
-                                .GetURL("mtls.google.com", "/mtls")
+                                .GetURL("mtls.9oo91e.qjz9zk", "/mtls")
                                 .spec())
             .Set("filter", base::Value::Dict().Set(
                                "ISSUER", base::Value::Dict().Set(
@@ -264,7 +264,7 @@ IN_PROC_BROWSER_TEST_P(ClientCertificateBrowserTest, UseIdentityInMtls) {
 
   ASSERT_TRUE(content::NavigateToURL(
       chrome_test_utils::GetActiveWebContents(this),
-      embedded_https_test_server().GetURL("mtls.google.com", "/mtls")));
+      embedded_https_test_server().GetURL("mtls.9oo91e.qjz9zk", "/mtls")));
 
   ASSERT_TRUE(captured_request_);
   VerifyClientCert(captured_request_->client_certificate);

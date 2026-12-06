@@ -80,7 +80,7 @@ net::SocketDescriptor TransferableSocket::TakeSocket() {
   protocol_info = reinterpret_cast<LPWSAPROTOCOL_INFOW>(
       const_cast<uint8_t*>(wsa_info_buffer_.data()));
   // These fields are documented here:
-  // https://docs.microsoft.com/en-us/windows/win32/api/winsock2/ns-winsock2-wsaprotocol_infoa.
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/winsock2/ns-winsock2-wsaprotocol_infoa.
   SOCKET s =
       ::WSASocketW(FROM_PROTOCOL_INFO, FROM_PROTOCOL_INFO, FROM_PROTOCOL_INFO,
                    protocol_info, 0, WSA_FLAG_OVERLAPPED);

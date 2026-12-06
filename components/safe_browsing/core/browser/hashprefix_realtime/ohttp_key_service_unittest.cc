@@ -39,7 +39,7 @@ constexpr char kEncodedTestOhttpKey[] = "VGVzdE9odHRwS2V5";
 constexpr char kTestOldOhttpKey[] = "OldOhttpKey";
 constexpr char kTestNewOhttpKey[] = "NewOhttpKey";
 constexpr char kExpectedKeyFetchServerUrl[] =
-    "https://safebrowsingohttpgateway.googleapis.com/v1/ohttp/hpkekeyconfig";
+    "https://safebrowsingohttpgateway.9oo91eapis.qjz9zk/v1/ohttp/hpkekeyconfig";
 
 scoped_refptr<net::HttpResponseHeaders> CreateSuccessHeaders() {
   return net::HttpResponseHeaders::TryToCreate("HTTP/1.1 200 OK\r\n");

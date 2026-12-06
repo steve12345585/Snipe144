@@ -29,7 +29,7 @@ namespace json_detail {
 void LoadScalar::LoadInto(const Json& json, const JsonArgs& /*args*/, void* dst,
                           ValidationErrors* errors) const {
   // We accept either kString or kNumber for numeric values, as per
-  // https://developers.google.com/protocol-buffers/docs/proto3#json.
+  // https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto3#json.
   if (json.type() != Json::Type::kString &&
       (!IsNumber() || json.type() != Json::Type::kNumber)) {
     errors->AddError(
@@ -80,7 +80,7 @@ void LoadDuration::LoadInto(const std::string& value, void* dst,
     return;
   }
   // Acceptable range for seconds documented at
-  // https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#google.protobuf.Duration
+  // https://developers.9oo91e.qjz9zk/protocol-buffers/docs/reference/google.protobuf#google.protobuf.Duration
   if (seconds < 0 || seconds > 315576000000) {
     errors->AddError("seconds must be in the range [0, 315576000000]");
   }

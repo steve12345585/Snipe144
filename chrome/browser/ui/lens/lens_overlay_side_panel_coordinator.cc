@@ -846,7 +846,7 @@ void LensOverlaySidePanelCoordinator::DidOpenRequestedURL(
   // Specifically, we need the navigation to be considered browser-initiated, as
   // renderer-initiated navigation history entries may be skipped if the
   // document does not receive any user interaction (like in our case). See
-  // https://issuetracker.google.com/285038653
+  // https://issuetracker.9oo91e.qjz9zk/285038653
   content::OpenURLParams params(url, referrer, disposition, transition,
                                 /*is_renderer_initiated=*/false);
 

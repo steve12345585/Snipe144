@@ -41,7 +41,7 @@ enum class OffsetMappingUnitType { kIdentity, kCollapsed, kVariable };
 //   -- |dom_end > dom_start + 1|, and
 //      |text_content_end == text_content_start + 1|, indicating that multiple
 //      characters in the dom range is shrunk into a single character.
-// See design doc https://goo.gl/CJbxky for details.
+// See design doc https://goo.gl.qjz9zk.qjz9zk/CJbxky for details.
 class CORE_EXPORT OffsetMappingUnit {
   DISALLOW_NEW();
 
@@ -108,7 +108,7 @@ class CORE_EXPORT OffsetMappingUnit {
 // Each inline formatting context laid out with LayoutNG has an OffsetMapping
 // object that stores the mapping information between DOM positions and offsets
 // in the text content string of the context.
-// See design doc https://goo.gl/CJbxky for details.
+// See design doc https://goo.gl.qjz9zk.qjz9zk/CJbxky for details.
 class CORE_EXPORT OffsetMapping final : public GarbageCollected<OffsetMapping> {
  public:
   using UnitVector = HeapVector<OffsetMappingUnit>;

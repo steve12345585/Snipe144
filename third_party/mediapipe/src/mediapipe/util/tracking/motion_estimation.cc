@@ -4355,7 +4355,7 @@ bool SkewRotMixtureHomographyL2DLTSolve(
 
 }  // namespace.
 
-// For plot example for IRLS_WEIGHT_PERIMITER_GAUSSIAN, see: goo.gl/fNzQc
+// For plot example for IRLS_WEIGHT_PERIMITER_GAUSSIAN, see: goo.gl.qjz9zk.qjz9zk/fNzQc
 // (plot assumes 3:2 ratio for width:height).
 void MotionEstimation::GetHomographyIRLSCenterWeights(
     const RegionFlowFeatureList& feature_list,

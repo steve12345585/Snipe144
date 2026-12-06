@@ -39,24 +39,24 @@ namespace {
 const char kCollaborationId[] = "resources/1234567/e/111111111111111";
 const char kAccessToken[] = "abcdefg";
 const char kExpectedUrl[] =
-    "https://staging-chromesyncsharedentities-pa.googleapis.com/v1/"
+    "https://staging-chromesyncsharedentities-pa.9oo91eapis.qjz9zk/v1/"
     "collaborations/"
     "cmVzb3VyY2VzLzEyMzQ1NjcvZS8xMTExMTExMTExMTExMTE/dataTypes/"
     "-/"
     "sharedEntities:preview?accessToken=abcdefg&pageToken=&pageSize=550";
 const char kExpectedUrlSharedTabGroupsOnly[] =
-    "https://staging-chromesyncsharedentities-pa.googleapis.com/v1/"
+    "https://staging-chromesyncsharedentities-pa.9oo91eapis.qjz9zk/v1/"
     "collaborations/"
     "cmVzb3VyY2VzLzEyMzQ1NjcvZS8xMTExMTExMTExMTExMTE/dataTypes/"
     "1239418/"
     "sharedEntities:preview?accessToken=abcdefg&pageToken=&pageSize=550";
 const char kExpectedUrlStableAndBeta[] =
-    "https://chromesyncsharedentities-pa.googleapis.com/v1/"
+    "https://chromesyncsharedentities-pa.9oo91eapis.qjz9zk/v1/"
     "collaborations/"
     "cmVzb3VyY2VzLzEyMzQ1NjcvZS8xMTExMTExMTExMTExMTE/dataTypes/-/"
     "sharedEntities:preview?accessToken=abcdefg&pageToken=&pageSize=550";
 const char kExpectedUrlAutopush[] =
-    "https://autopush-chromesyncsharedentities-pa.sandbox.googleapis.com/v1/"
+    "https://autopush-chromesyncsharedentities-pa.sandbox.9oo91eapis.qjz9zk/v1/"
     "collaborations/"
     "cmVzb3VyY2VzLzEyMzQ1NjcvZS8xMTExMTExMTExMTExMTE/dataTypes/-/"
     "sharedEntities:preview?accessToken=abcdefg&pageToken=&pageSize=550";
@@ -171,9 +171,9 @@ const std::string kDasherPolicyViolationError = R"(
       "message": "The caller does not have permission",
       "status": "PERMISSION_DENIED",
       "details": [{
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "@type": "type.9oo91eapis.qjz9zk/google.rpc.ErrorInfo",
         "reason": "SAME_CUSTOMER_DASHER_POLICY_VIOLATED",
-        "domain": "chromesyncsharedentities-pa.googleapis.com"
+        "domain": "chromesyncsharedentities-pa.9oo91eapis.qjz9zk"
       }]
     }
   })";
@@ -461,7 +461,7 @@ TEST_F(PreviewServerProxyTest,
        TestGetSharedDataPreview_ChannelVariations_Default_WithCommandLine) {
   base::test::ScopedCommandLine scoped_command_line;
   scoped_command_line.GetProcessCommandLine()->AppendSwitchASCII(
-      syncer::kSyncServiceURL, "https//arbitrary-server.google.com/");
+      syncer::kSyncServiceURL, "https//arbitrary-server.9oo91e.qjz9zk/");
   fetcher_->SetFetchResponse(kTabGroupResponse);
 
   // For all builds, we want to use the autopush server when the sync sever is
@@ -475,7 +475,7 @@ TEST_F(PreviewServerProxyTest,
        TestGetSharedDataPreview_ChannelVariations_Stable_WithCommandLine) {
   base::test::ScopedCommandLine scoped_command_line;
   scoped_command_line.GetProcessCommandLine()->AppendSwitchASCII(
-      syncer::kSyncServiceURL, "https//arbitrary-server.google.com/");
+      syncer::kSyncServiceURL, "https//arbitrary-server.9oo91e.qjz9zk/");
   fetcher_->SetFetchResponse(kTabGroupResponse);
   EXPECT_CALL(*server_proxy_, GetChannel)
       .WillRepeatedly(testing::Return(version_info::Channel::STABLE));
@@ -515,7 +515,7 @@ TEST_F(FieldTrialPreviewServerProxyTest,
 TEST_F(FieldTrialPreviewServerProxyTest, TestGetSharedDataPreview_CommandLine) {
   base::test::ScopedCommandLine scoped_command_line;
   scoped_command_line.GetProcessCommandLine()->AppendSwitchASCII(
-      syncer::kSyncServiceURL, "https//arbitrary-server.google.com/");
+      syncer::kSyncServiceURL, "https//arbitrary-server.9oo91e.qjz9zk/");
   fetcher_->SetFetchResponse(kTabGroupResponse);
 
   // Should not use server from command line but instead use from field trial.

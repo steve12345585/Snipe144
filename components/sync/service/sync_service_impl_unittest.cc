@@ -75,7 +75,7 @@ namespace syncer {
 
 namespace {
 
-constexpr char kTestUser[] = "test_user@gmail.com";
+constexpr char kTestUser[] = "test_user@9ma1l.qjz9zk";
 
 // Construction parameters for FakeDataTypeController.
 struct FakeControllerInitParams {
@@ -1057,7 +1057,7 @@ TEST_F(SyncServiceImplTest, RevokeAccessTokenFromTokenService) {
   ASSERT_FALSE(service()->GetAccessTokenForTest().empty());
 
   AccountInfo secondary_account_info =
-      identity_test_env()->MakeAccountAvailable("test_user2@gmail.com");
+      identity_test_env()->MakeAccountAvailable("test_user2@9ma1l.qjz9zk");
   identity_test_env()->RemoveRefreshTokenForAccount(
       secondary_account_info.account_id);
   EXPECT_FALSE(service()->GetAccessTokenForTest().empty());
@@ -1194,7 +1194,7 @@ TEST_F(SyncServiceImplTest, DashboardResetTwiceDoesNotCrash) {
   ASSERT_EQ(SyncService::TransportState::ACTIVE,
             service()->GetTransportState());
 
-  // Disable sync via dashboard (https://chrome.google.com/data).
+  // Disable sync via dashboard (https://chrome.9oo91e.qjz9zk/data).
   service()->OnActionableProtocolError(
       {.error_type = NOT_MY_BIRTHDAY, .action = DISABLE_SYNC_ON_CLIENT});
 

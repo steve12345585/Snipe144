@@ -225,7 +225,7 @@ if we want to translate this file.
           Lorem Ipsum
         </message>
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_DESCRIPTION_ANDROID" desc="The description text on the creation dialog for plus addresses on Android." translateable="false">
-          Lorem placeholder <ph name="DOMAIN">$1<ex>example.com</ex></ph> and (<ph name="GAIA_EMAIL">$1<ex>foo@gmail.com</ex></ph>).
+          Lorem placeholder <ph name="DOMAIN">$1<ex>example.com</ex></ph> and (<ph name="GAIA_EMAIL">$1<ex>foo@9ma1l.qjz9zk</ex></ph>).
         </message>
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_PROPOSED_PLUS_ADDRESS_PLACEHOLDER_ANDROID" desc="A placeholder for the plus address on Android" translateable="false">
           Lorem Ipsum or whatever
@@ -249,7 +249,7 @@ if we want to translate this file.
           First time usage feature description placeholder for <ph name="domain">$1<ex>example.com</ex></ph>.
         </message>
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_NOTICE_ANDROID" desc="The notice text on the creation dialog for plus addresses on Android when the dialog is shown for the first time." translateable="false">
-          First time usage notice placeholder (<ph name="GAIA_EMAIL">$1<ex>foo@gmail.com</ex></ph>), which includes the redirection link <ph name="BEGIN_LINK">&lt;link&gt;</ph>link placeholder<ph name="END_LINK">&lt;/link&gt;</ph>.
+          First time usage notice placeholder (<ph name="GAIA_EMAIL">$1<ex>foo@9ma1l.qjz9zk</ex></ph>), which includes the redirection link <ph name="BEGIN_LINK">&lt;link&gt;</ph>link placeholder<ph name="END_LINK">&lt;/link&gt;</ph>.
         </message>
         <!-- Android reserve error strings -->
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_RESERVE_TIMEOUT_ERROR_TITLE_ANDROID" desc="Title shown in the plus address creation bottom sheet when the backend fails to reserve the plus address after the user click the confirm button due to the network request timeout." translateable="false">
@@ -286,7 +286,7 @@ if we want to translate this file.
           Use existing address?
         </message>
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_CREATE_AFFILIATION_ERROR_DESCRIPTION_ANDROID" desc="Description message shown in the plus address creation bottom sheet when the backend returns an already existing plus address after the user click the confirm button due to the quota error." translateable="false">
-          You already have a plus address for &lt;b1&gt;<ph name="DOMAIN">$1<ex>domain.com</ex></ph>&lt;/b1&gt;. Use existing address &lt;b2&gt;<ph name="GAIA_EMAIL">$2<ex>example@gmail.com</ex></ph>&lt;/b2&gt;?
+          You already have a plus address for &lt;b1&gt;<ph name="DOMAIN">$1<ex>domain.com</ex></ph>&lt;/b1&gt;. Use existing address &lt;b2&gt;<ph name="GAIA_EMAIL">$2<ex>example@9ma1l.qjz9zk</ex></ph>&lt;/b2&gt;?
         </message>
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_CREATE_GENERIC_ERROR_TITLE_ANDROID" desc="Title message shown in the plus address creation bottom sheet when the backend fails to create the plus address after the user click the confirm button due to an unknown error." translateable="false">
           Something went wrong
@@ -358,10 +358,10 @@ if we want to translate this file.
           First time usage title placeholder.
         </message>
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_DESCRIPTION_IOS" desc="The description text on the creation bottomsheet for plus addresses on iOS." translateable="false">
-          Lorem ipsum dolor sit amet, <ph name="DOMAIN">$1<ex>domain.com</ex></ph>. Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua (<ph name="GAIA_EMAIL">$2<ex>foo@gmail.com</ex></ph>).
+          Lorem ipsum dolor sit amet, <ph name="DOMAIN">$1<ex>domain.com</ex></ph>. Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua (<ph name="GAIA_EMAIL">$2<ex>foo@9ma1l.qjz9zk</ex></ph>).
         </message>
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_NOTICE_IOS" desc="The notice text on the creation bottomsheet for plus addresses on iOS." translateable="false">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua (<ph name="GAIA_EMAIL">$1<ex>foo@gmail.com</ex></ph>). <ph name="BEGIN_LINK">BEGIN_LINK</ph>Ut enim ad minim veniam<ph name="END_LINK">END_LINK</ph>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua (<ph name="GAIA_EMAIL">$1<ex>foo@9ma1l.qjz9zk</ex></ph>). <ph name="BEGIN_LINK">BEGIN_LINK</ph>Ut enim ad minim veniam<ph name="END_LINK">END_LINK</ph>
         </message>
         <message name="IDS_PLUS_ADDRESS_BOTTOMSHEET_DESCRIPTION_NOTICE_SCREEN" desc="The description text on the creation bottomsheet for plus addresses on iOS." translateable="false">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua <ph name="DOMAIN">$1<ex>domain.com</ex></ph>.
@@ -416,7 +416,7 @@ if we want to translate this file.
           Use existing address?
         </message>
         <message name="IDS_PLUS_ADDRESS_AFFILIATION_ERROR_ALERT_MESSAGE_IOS" desc="The message displayed in the alert view shown if there is a plus address found for an affiliated site during the creation of a plus address via the bottom sheet." translateable="false">
-          You already have a plus address for <ph name="DOMAIN">$1<ex>domain.com</ex></ph>. Use existing address <ph name="GAIA_EMAIL">$2<ex>example@gmail.com</ex></ph>?
+          You already have a plus address for <ph name="DOMAIN">$1<ex>domain.com</ex></ph>. Use existing address <ph name="GAIA_EMAIL">$2<ex>example@9ma1l.qjz9zk</ex></ph>?
         </message>
         <message name="IDS_PLUS_ADDRESS_AFFILIATION_ERROR_PRIMARY_BUTTON_IOS" desc="The confirmation button displayed in the alert view shown if there is a plus address found for an affiliated site during the creation of a plus address via the bottom sheet." translateable="false">
           Use existing
@@ -452,7 +452,7 @@ if we want to translate this file.
           Lorem Ipsum
         </message>
         <message name="IDS_PLUS_ADDRESS_MODAL_DESCRIPTION" desc="The description text on the creation dialog for plus addresses." translateable="false">
-          Lorem (<ph name="GAIA_EMAIL">$1<ex>foo@gmail.com</ex></ph>).
+          Lorem (<ph name="GAIA_EMAIL">$1<ex>foo@9ma1l.qjz9zk</ex></ph>).
         </message>
         <message name="IDS_PLUS_ADDRESS_MODAL_PLUS_ADDRESS_LINK_TEXT" desc="The text of the link shown on the Plus Address modal." translateable="false">
           Settings
@@ -473,7 +473,7 @@ if we want to translate this file.
           First time usage feature description placeholder for <ph name="DOMAIN">$1<ex>foo.com</ex></ph>.
         </message>
         <message name="IDS_PLUS_ADDRESS_MODAL_NOTICE" desc="The notice text on the creation modal on Desktop that is used on the first run and thus contains a notice." translateable="false">
-          First time usage notice placeholder (<ph name="GAIA_EMAIL">$1<ex>foo@gmail.com</ex></ph>), which includes the redirection link. <ph name="LEARN_MORE_LINK">$2</ph>
+          First time usage notice placeholder (<ph name="GAIA_EMAIL">$1<ex>foo@9ma1l.qjz9zk</ex></ph>), which includes the redirection link. <ph name="LEARN_MORE_LINK">$2</ph>
         </message>
         <message name="IDS_PLUS_ADDRESS_MODAL_NOTICE_LEARN_MORE_LINK_TEXT" desc="The text of the link to learn more about plus addresses." translateable="false">
           Learn more
@@ -525,7 +525,7 @@ if we want to translate this file.
           Chrome filled your plus address for this site
         </message>
         <message name="IDS_PLUS_ADDRESS_FULL_FORM_FILL_TOAST_UNDO" desc="The label of the menu option in the Chrome top toast to fill the profile's email address instead of the plus address." translateable="false">
-          Replace with <ph name="EMAIL">$1<ex>foo@gmail.com</ex></ph>
+          Replace with <ph name="EMAIL">$1<ex>foo@9ma1l.qjz9zk</ex></ph>
         </message>
         <message name="IDS_PLUS_ADDRESS_FULL_FORM_FILL_TOAST_MANAGE" desc="The label of the menu option in the Chrome top toast to go to the plus address management surface." translateable="false">
           Manage plus addresses...
@@ -564,7 +564,7 @@ if we want to translate this file.
         Lorem Ipsum
       </message>
       <message name="IDS_PLUS_ADDRESS_CREATE_SUGGESTION_SECONDARY_TEXT_WITH_FORWARDING_INFO" desc="The secondary text in the Autofill suggestion for creating a new plus address." translateable="false">
-        Lorem Ipsum <ph name="GAIA_EMAIL"><ex>foo@gmail.com</ex>$1</ph>
+        Lorem Ipsum <ph name="GAIA_EMAIL"><ex>foo@9ma1l.qjz9zk</ex>$1</ph>
       </message>
       <message name="IDS_PLUS_ADDRESS_CREATE_INLINE_SUGGESTION_A11Y_VOICE_OVER" desc="The voice over text read out for an inline suggestion for creating a plus address." translateable="false">
         Use a plus address (<ph name="EMAIL">$1<ex>example@foo.com</ex></ph>)

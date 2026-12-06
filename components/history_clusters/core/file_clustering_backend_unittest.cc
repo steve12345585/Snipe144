@@ -120,7 +120,7 @@ TEST_F(FileClusteringBackendTest, Success) {
   std::vector<history::AnnotatedVisit> annotated_visits;
 
   history::AnnotatedVisit visit =
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://www.google.com/"));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://www.9oo91e.qjz9zk/"));
   annotated_visits.push_back(visit);
   history::AnnotatedVisit visit2 =
       testing::CreateDefaultAnnotatedVisit(2, GURL("https://bar.com/"));
@@ -194,7 +194,7 @@ TEST_F(FileClusteringBackendTest, FilterVisitsSuccess) {
 
   std::vector<history::ClusterVisit> cluster_visits1;
   history::AnnotatedVisit visit1 =
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://www.google.com/"));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://www.9oo91e.qjz9zk/"));
   history::ClusterVisit cluster_visit1 = testing::CreateClusterVisit(visit1);
   cluster_visits1.push_back(cluster_visit1);
   history::AnnotatedVisit visit2 =
@@ -205,7 +205,7 @@ TEST_F(FileClusteringBackendTest, FilterVisitsSuccess) {
 
   std::vector<history::ClusterVisit> cluster_visits2;
   history::AnnotatedVisit visit3 =
-      testing::CreateDefaultAnnotatedVisit(3, GURL("https://www.youtube.com/"));
+      testing::CreateDefaultAnnotatedVisit(3, GURL("https://www.y0u1ub3.qjz9zk/"));
   history::ClusterVisit cluster_visit3 = testing::CreateClusterVisit(visit3);
   cluster_visits2.push_back(cluster_visit3);
   history::Cluster cluster2 = testing::CreateCluster(cluster_visits2);

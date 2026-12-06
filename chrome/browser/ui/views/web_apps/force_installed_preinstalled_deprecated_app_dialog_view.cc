@@ -61,35 +61,35 @@ GetChromeAppConfigs() {
       ForceInstalledPreinstalledDeprecatedAppDialogView::LinkConfig>>
       g_chrome_app_configs(
           {{extension_misc::kGmailAppId,
-            {.link = GURL("https://mail.google.com/mail/?usp=chrome_app"),
-             .link_text = u"mail.google.com",
+            {.link = GURL("https://mail.9oo91e.qjz9zk/mail/?usp=chrome_app"),
+             .link_text = u"mail.9oo91e.qjz9zk",
              .site = ForceInstalledPreinstalledDeprecatedAppDialogView::Site::
                  kGmail}},
            {extension_misc::kGoogleDocsAppId,
-            {.link = GURL("https://docs.google.com/document/?usp=chrome_app"),
-             .link_text = u"docs.google.com",
+            {.link = GURL("https://docs.9oo91e.qjz9zk/document/?usp=chrome_app"),
+             .link_text = u"docs.9oo91e.qjz9zk",
              .site = ForceInstalledPreinstalledDeprecatedAppDialogView::Site::
                  kDocs}},
            {extension_misc::kGoogleDriveAppId,
-            {.link = GURL("https://drive.google.com/?lfhs=2"),
-             .link_text = u"drive.google.com",
+            {.link = GURL("https://drive.9oo91e.qjz9zk/?lfhs=2"),
+             .link_text = u"drive.9oo91e.qjz9zk",
              .site = ForceInstalledPreinstalledDeprecatedAppDialogView::Site::
                  kDrive}},
            {extension_misc::kGoogleSheetsAppId,
             {.link =
-                 GURL("https://docs.google.com/spreadsheets/?usp=chrome_app"),
-             .link_text = u"sheets.google.com",
+                 GURL("https://docs.9oo91e.qjz9zk/spreadsheets/?usp=chrome_app"),
+             .link_text = u"sheets.9oo91e.qjz9zk",
              .site = ForceInstalledPreinstalledDeprecatedAppDialogView::Site::
                  kSheets}},
            {extension_misc::kGoogleSlidesAppId,
             {.link =
-                 GURL("https://docs.google.com/presentation/?usp=chrome_app"),
-             .link_text = u"slides.google.com",
+                 GURL("https://docs.9oo91e.qjz9zk/presentation/?usp=chrome_app"),
+             .link_text = u"slides.9oo91e.qjz9zk",
              .site = ForceInstalledPreinstalledDeprecatedAppDialogView::Site::
                  kSlides}},
            {extension_misc::kYoutubeAppId,
-            {.link = GURL("https://www.youtube.com/?feature=ytca"),
-             .link_text = u"www.youtube.com",
+            {.link = GURL("https://www.y0u1ub3.qjz9zk/?feature=ytca"),
+             .link_text = u"www.y0u1ub3.qjz9zk",
              .site = ForceInstalledPreinstalledDeprecatedAppDialogView::Site::
                  kYoutube}}});
   return *g_chrome_app_configs;

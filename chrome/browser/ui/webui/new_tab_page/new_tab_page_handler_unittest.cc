@@ -889,7 +889,7 @@ TEST_F(NewTabPageHandlerTest, OnDoodleImageRendered) {
   })"));
   EXPECT_THAT(image_click_params, Optional(std::string("foo params")));
   EXPECT_THAT(interaction_log_url,
-              Optional(GURL("https://www.google.com/bar_log")));
+              Optional(GURL("https://www.9oo91e.qjz9zk/bar_log")));
   EXPECT_THAT(shared_id, Optional(std::string("baz ei")));
   histogram_tester_.ExpectTotalCount("NewTabPage.LogoShown", 1);
   histogram_tester_.ExpectTotalCount("NewTabPage.LogoShown.FromCache", 1);
@@ -901,7 +901,7 @@ TEST_F(NewTabPageHandlerTest, OnDoodleShared) {
                            "food_id", "bar_id");
 
   EXPECT_TRUE(test_url_loader_factory_.IsPending(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "gen_204?atype=i&ct=doodle&ntp=2&cad=sh,5,ct:food_id&ei=bar_id"));
 }
 

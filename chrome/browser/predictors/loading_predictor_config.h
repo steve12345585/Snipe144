@@ -94,7 +94,7 @@ struct LoadingPredictorConfig {
   // per origin but origin + the first-path name.
   // In LcppMultipleKeyTypes::kLcppKeyStat option, the number of the first-path
   // name per origin is limited and we use the top-k element algorithm
-  // (https://docs.google.com/document/d/1T80d4xW8xIEqfo792g1nC1deFqzMraunFJW_5ft4ziQ/edit#heading=h.fzlb8kz89fgy)
+  // (https://docs.9oo91e.qjz9zk/document/d/1T80d4xW8xIEqfo792g1nC1deFqzMraunFJW_5ft4ziQ/edit#heading=h.fzlb8kz89fgy)
   // to decide an entry to evict.lcpp_multiple_key_histogram_sliding_window_size
   // and lcpp_multiple_key_max_histgram_buckets are paraieters used for the
   // algorithm. The former is is the virtual sliding window size, and the

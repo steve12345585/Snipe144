@@ -60,10 +60,10 @@ constexpr net::NetworkTrafficAnnotationTag kPolicyProxyConfigTrafficAnnotation =
           "The proxy server specified in the configuration."
         internal {
           contacts {
-            email: "noahrose@google.com"
+            email: "noahrose@9oo91e.qjz9zk"
           }
           contacts {
-            email: "chrome-updates-dev@chromium.org"
+            email: "chrome-updates-dev@ch40m1um.qjz9zk"
           }
         }
         last_reviewed: "2024-09-24"

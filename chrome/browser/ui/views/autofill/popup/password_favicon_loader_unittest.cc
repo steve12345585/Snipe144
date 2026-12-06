@@ -188,7 +188,7 @@ TEST_F(PasswordFaviconLoaderTest, LoadsImagesFromFaviconService) {
   EXPECT_CALL(on_fail, Run).Times(0);
 
   loader().Load(
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"),
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"),
                                  /*can_be_requested_from_google=*/true),
       /*task_tracker=*/nullptr, on_success.Get(), on_fail.Get());
 }
@@ -208,7 +208,7 @@ TEST_F(PasswordFaviconLoaderTest, FailsWithInvalidResponseFromFaviconService) {
   EXPECT_CALL(on_fail, Run);
 
   loader().Load(
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"),
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"),
                                  /*can_be_requested_from_google=*/true),
       /*task_tracker=*/nullptr, on_success.Get(), on_fail.Get());
 }
@@ -233,7 +233,7 @@ TEST_F(PasswordFaviconLoaderTest, LoadsImagesFromImageFetcher) {
   EXPECT_CALL(on_fail, Run).Times(0);
 
   loader().Load(
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"),
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"),
                                  /*can_be_requested_from_google=*/false),
       /*task_tracker=*/nullptr, on_success.Get(), on_fail.Get());
 }
@@ -253,7 +253,7 @@ TEST_F(PasswordFaviconLoaderTest, FailsWithInvalidResponseFromImageFetcher) {
   EXPECT_CALL(on_fail, Run);
 
   loader().Load(
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"),
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"),
                                  /*can_be_requested_from_google=*/false),
       /*task_tracker=*/nullptr, on_success.Get(), on_fail.Get());
 }
@@ -279,11 +279,11 @@ TEST_F(PasswordFaviconLoaderTest, ImagesFromFaviconServiceAreCached) {
   EXPECT_CALL(on_fail, Run).Times(0);
 
   loader().Load(
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"),
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"),
                                  /*can_be_requested_from_google=*/true),
       /*task_tracker=*/nullptr, on_success.Get(), on_fail.Get());
   loader().Load(
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"),
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"),
                                  /*can_be_requested_from_google=*/true),
       /*task_tracker=*/nullptr, on_success.Get(), on_fail.Get());
 }
@@ -310,11 +310,11 @@ TEST_F(PasswordFaviconLoaderTest, ImagesFromImageFetcherAreCached) {
   EXPECT_CALL(on_fail, Run).Times(0);
 
   loader().Load(
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"),
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"),
                                  /*can_be_requested_from_google=*/false),
       /*task_tracker=*/nullptr, on_success.Get(), on_fail.Get());
   loader().Load(
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"),
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"),
                                  /*can_be_requested_from_google=*/false),
       /*task_tracker=*/nullptr, on_success.Get(), on_fail.Get());
 }

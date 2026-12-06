@@ -318,7 +318,7 @@ class KAnonymityServiceClientBrowserTest
     signin::IdentityTestEnvironment* identity_env =
         adaptor_->identity_test_env();
     AccountInfo account_info = identity_env->MakePrimaryAccountAvailable(
-        "a@gmail.com", signin::ConsentLevel::kSignin);
+        "a@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
     AccountCapabilitiesTestMutator mutator(&account_info.capabilities);
     mutator.set_can_run_chrome_privacy_sandbox_trials(true);

@@ -55,7 +55,7 @@ namespace {
 
 using bluetooth_config::mojom::BluetoothSystemState;
 
-constexpr char kFakeEmail[] = "testemail@gmail.com";
+constexpr char kFakeEmail[] = "testemail@9ma1l.qjz9zk";
 constexpr char kWifiNetworkName[] = "wifi-test-network";
 constexpr char kWelcomeScreen[] = "welcomeScreen";
 constexpr char kQuickStartEntryPoint[] = "quickStartWelcomeEntryPoint";

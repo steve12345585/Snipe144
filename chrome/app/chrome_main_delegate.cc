@@ -929,7 +929,7 @@ void ChromeMainDelegate::CommonEarlyInitialization() {
       features::kDisableBoostPriorityMode.Get() ==
           features::DisableBoostPriorityMode::kAtStartup) {
     // The second argument to this function *disables* boosting if true. See
-    // https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocesspriorityboost
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocesspriorityboost
     SetProcessPriorityBoost(/*hProcess=*/base::GetCurrentProcessHandle(),
                             /*bDisablePriorityBoost=*/true);
   }

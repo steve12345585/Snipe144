@@ -532,7 +532,7 @@ TEST_F(MessagingBackendServiceBridgeTest, TestGetActivityLog) {
   ActivityLogItem activity_log_item1;
   activity_log_item1.collaboration_event = CollaborationEvent::TAB_UPDATED;
   activity_log_item1.title_text = u"User 1";
-  activity_log_item1.description_text = u"https://google.com";
+  activity_log_item1.description_text = u"https://9oo91e.qjz9zk";
   activity_log_item1.time_delta_text = u"2 hours ago";
   activity_log_item1.show_favicon = true;
   activity_log_item1.action = RecentActivityAction::kReopenTab;
@@ -543,7 +543,7 @@ TEST_F(MessagingBackendServiceBridgeTest, TestGetActivityLog) {
   activity_log_item2.collaboration_event =
       CollaborationEvent::COLLABORATION_MEMBER_ADDED;
   activity_log_item2.title_text = u"User 2";
-  activity_log_item2.description_text = u"foo@gmail.com";
+  activity_log_item2.description_text = u"foo@9ma1l.qjz9zk";
   activity_log_item2.time_delta_text = u"3 days ago";
   activity_log_item2.show_favicon = false;
   activity_log_item2.action = RecentActivityAction::kManageSharing;

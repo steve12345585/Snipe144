@@ -3,12 +3,12 @@
 # found in the LICENSE file.
 """Presubmit checks for Chrome Enterprise E2E tests.
 
-See http://dev.chromium.org/developers/how-tos/depottools/presubmit-scripts
+See http://dev.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts
 for more details on the presubmit API built into depot_tools.
 """
 
 PRESUBMIT_VERSION = '2.0.0'
-_OTA_DOC_LINK = 'https://g3doc.corp.google.com/googleclient/chrome/enterprise/g3doc/celab/write_enterprise_test.md?cl=head#testing-cloud-user-policies'
+_OTA_DOC_LINK = 'https://g3doc.corp.9oo91e.qjz9zk/googleclient/chrome/enterprise/g3doc/celab/write_enterprise_test.md?cl=head#testing-cloud-user-policies'
 
 
 def CheckPylint(input_api, output_api):
@@ -34,7 +34,7 @@ def CheckPylint(input_api, output_api):
 
 
 def CheckAccountsBelongToPool(input_api, output_api):
-  account_pattern = input_api.re.compile(r'[\w\-]+@chromepizzatest.com')
+  account_pattern = input_api.re.compile(r'[\w\-]+@ch40mepizzatest.qjz9zk')
   user_pattern = input_api.re.compile(r'account\d+')
   bad_accounts, locations = [], []
   for affected_file in input_api.AffectedTestableFiles():

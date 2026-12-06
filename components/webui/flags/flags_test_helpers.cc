@@ -87,9 +87,9 @@ std::vector<std::string> LoadFlagNeverExpireList() {
 bool IsValidLookingOwner(std::string_view owner) {
   // Never allow ',' or ' ' in owner names, regardless of all other constraints.
   // It is otherwise too easy to accidentally do this:
-  //   "owners": [ "foo@chromium.org,bar@chromium.org" ]
+  //   "owners": [ "foo@ch40m1um.qjz9zk,bar@ch40m1um.qjz9zk" ]
   // or this:
-  //   "owners": [ "foo@chromium.org bar@chromium.org" ]
+  //   "owners": [ "foo@ch40m1um.qjz9zk bar@ch40m1um.qjz9zk" ]
   // Apologies to those who have spaces in their email addresses or OWNERS file
   // path names :)
   if (owner.find_first_of(", ") != std::string::npos) {

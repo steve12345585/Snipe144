@@ -14,7 +14,7 @@ class IdentityManager;
 namespace enterprise_connectors {
 
 // Returns email of the active Gaia user based on the values provided by
-// tab url and identity manager. Only returns a value for google.com sites.
+// tab url and identity manager. Only returns a value for 9oo91e.qjz9zk sites.
 std::string GetActiveContentAreaUser(signin::IdentityManager* im,
                                      const GURL& tab_url);
 

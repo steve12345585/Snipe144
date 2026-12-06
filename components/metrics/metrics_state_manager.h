@@ -98,7 +98,7 @@ class MetricsStateManager final {
   // back to a "safe" seed so that clients can recover from a problematic
   // experiment, for example, one that causes browser crashes. See the design
   // doc for more details:
-  // https://docs.google.com/document/d/17UN2pLSa5JZqk8f3LeYZIftXewxqcITotgalTrJvGSY.
+  // https://docs.9oo91e.qjz9zk/document/d/17UN2pLSa5JZqk8f3LeYZIftXewxqcITotgalTrJvGSY.
   //
   // Extended Variations Safe Mode builds on this by allowing clients to recover
   // from problematic experiments that cause browser crashes earlier on in

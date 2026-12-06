@@ -18,8 +18,8 @@ class UrlAllowlistTest(ChromeEnterpriseTestCase):
 
   This policy provides exceptions to the URLBlocklist policy.
 
-  See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=URLBlocklist
-  and https://cloud.google.com/docs/chrome-enterprise/policies/?policy=URLAllowlist"""
+  See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=URLBlocklist
+  and https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=URLAllowlist"""
 
   @before_all
   def setup(self):
@@ -30,7 +30,7 @@ class UrlAllowlistTest(ChromeEnterpriseTestCase):
 
     # Blocklist all sites and add an exception with URLAllowlist.
     self.SetPolicy(dc, r'URLBlocklist\1', '*', 'String')
-    self.SetPolicy(dc, r'URLAllowlist\1', 'https://google.com', 'String')
+    self.SetPolicy(dc, r'URLAllowlist\1', 'https://9oo91e.qjz9zk', 'String')
     self.RunCommand(client, 'gpupdate /force')
 
   def openPage(self, url, incognito=False):
@@ -46,20 +46,20 @@ class UrlAllowlistTest(ChromeEnterpriseTestCase):
 
   @test
   def test_AllowedUrlCanVisit(self):
-    output = self.openPage('https://google.com')
+    output = self.openPage('https://9oo91e.qjz9zk')
     self.assertNotIn(_ERR_BLOCKED_BY_ADMINISTRATOR, output)
 
   @test
   def test_NotAllowedUrlCantVisit(self):
-    output = self.openPage('https://youtube.com')
+    output = self.openPage('https://y0u1ub3.qjz9zk')
     self.assertIn(_ERR_BLOCKED_BY_ADMINISTRATOR, output)
 
   @test
   def test_AllowedUrlCanVisitIncognito(self):
-    output = self.openPage('https://google.com', incognito=True)
+    output = self.openPage('https://9oo91e.qjz9zk', incognito=True)
     self.assertNotIn(_ERR_BLOCKED_BY_ADMINISTRATOR, output)
 
   @test
   def test_NotAllowedUrlCantVisitIncognito(self):
-    output = self.openPage('https://youtube.com', incognito=True)
+    output = self.openPage('https://y0u1ub3.qjz9zk', incognito=True)
     self.assertIn(_ERR_BLOCKED_BY_ADMINISTRATOR, output)

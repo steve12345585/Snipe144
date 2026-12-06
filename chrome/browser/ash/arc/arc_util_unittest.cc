@@ -55,7 +55,7 @@ namespace util {
 
 namespace {
 
-constexpr char kTestProfileName[] = "user@gmail.com";
+constexpr char kTestProfileName[] = "user@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kTestGaiaId("1234567890");
 
 void SetProfileIsManagedForTesting(Profile* profile) {
@@ -243,7 +243,7 @@ TEST_F(ChromeArcUtilTest, IsArcAllowedForProfile_NonPrimaryProfile) {
       {"", "--arc-availability=officially-supported"});
   ScopedLogIn login2(
       GetFakeUserManager(),
-      AccountId::FromUserEmailGaiaId("user2@gmail.com", GaiaId("0123456789")));
+      AccountId::FromUserEmailGaiaId("user2@9ma1l.qjz9zk", GaiaId("0123456789")));
   ScopedLogIn login(GetFakeUserManager(),
                     AccountId::FromUserEmailGaiaId(
                         profile()->GetProfileUserName(), kTestGaiaId));
@@ -255,7 +255,7 @@ TEST_F(ChromeArcUtilTest, IsArcAllowedForProfile_PublicAccount) {
   base::CommandLine::ForCurrentProcess()->InitFromArgv(
       {"", "--arc-availability=officially-supported"});
   ScopedLogIn login(GetFakeUserManager(),
-                    AccountId::FromUserEmail("public_user@gmail.com"),
+                    AccountId::FromUserEmail("public_user@9ma1l.qjz9zk"),
                     user_manager::UserType::kPublicAccount);
   EXPECT_TRUE(IsArcAllowedForProfile(profile()));
 }
@@ -598,7 +598,7 @@ TEST_F(ChromeArcUtilTest, IsArcStatsReportingEnabled_PublicAccount) {
   base::CommandLine::ForCurrentProcess()->InitFromArgv(
       {"", "--arc-availability=officially-supported"});
   ScopedLogIn login(GetFakeUserManager(),
-                    AccountId::FromUserEmail("public_user@gmail.com"),
+                    AccountId::FromUserEmail("public_user@9ma1l.qjz9zk"),
                     user_manager::UserType::kPublicAccount);
   EXPECT_FALSE(IsArcStatsReportingEnabled());
 }
@@ -613,7 +613,7 @@ TEST_F(ChromeArcUtilTest, ArcStartModeDefaultPublicSession) {
   auto* command_line = base::CommandLine::ForCurrentProcess();
   command_line->InitFromArgv({"", "--arc-availability=installed"});
   ScopedLogIn login(GetFakeUserManager(),
-                    AccountId::FromUserEmail("public_user@gmail.com"),
+                    AccountId::FromUserEmail("public_user@9ma1l.qjz9zk"),
                     user_manager::UserType::kPublicAccount);
   EXPECT_FALSE(IsPlayStoreAvailable());
 }
@@ -623,7 +623,7 @@ TEST_F(ChromeArcUtilTest, ArcStartModeDefaultDemoMode) {
   command_line->InitFromArgv({"", "--arc-availability=installed"});
   cros_settings_test_helper_.InstallAttributes()->SetDemoMode();
   ScopedLogIn login(GetFakeUserManager(),
-                    AccountId::FromUserEmail("public_user@gmail.com"),
+                    AccountId::FromUserEmail("public_user@9ma1l.qjz9zk"),
                     user_manager::UserType::kPublicAccount);
   EXPECT_TRUE(IsPlayStoreAvailable());
 }

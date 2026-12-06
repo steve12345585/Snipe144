@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Adapted from the patch of kenton@google.com (Kenton Varda)
+// Adapted from the patch of kenton@9oo91e.qjz9zk (Kenton Varda)
 // See https://github.com/protocolbuffers/protobuf/pull/710 for details.
 
 #include "google/protobuf/util/delimited_message_util.h"

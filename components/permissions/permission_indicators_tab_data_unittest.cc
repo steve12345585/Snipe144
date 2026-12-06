@@ -50,7 +50,7 @@ class PermissionIndicatorsTabDataTest : public testing::Test {
 };
 
 TEST_F(PermissionIndicatorsTabDataTest, GeolocationUsageRecord) {
-  GURL url1("https://www.google.com");
+  GURL url1("https://www.9oo91e.qjz9zk");
   GURL url2("https://www.example.com");
 
   content::NavigationSimulator::NavigateAndCommitFromBrowser(web_contents(),
@@ -129,7 +129,7 @@ TEST_F(PermissionIndicatorsTabDataTest, GeolocationUsageRecord) {
 // 5. 00:15:10 start location usage.
 // 6. 00:25:10 stop location usage.
 TEST_F(PermissionIndicatorsTabDataTest, GeolocationWatchUsageRecord) {
-  GURL url1("https://www.google.com");
+  GURL url1("https://www.9oo91e.qjz9zk");
   GURL url2("https://www.example.com");
 
   content::NavigationSimulator::NavigateAndCommitFromBrowser(web_contents(),
@@ -161,7 +161,7 @@ TEST_F(PermissionIndicatorsTabDataTest, GeolocationWatchUsageRecord) {
 }
 
 TEST_F(PermissionIndicatorsTabDataTest, GeolocationUsageRecordAfterNavigation) {
-  GURL url1("https://www.google.com");
+  GURL url1("https://www.9oo91e.qjz9zk");
   GURL url2("https://www.example.com");
 
   content::NavigationSimulator::NavigateAndCommitFromBrowser(web_contents(),
@@ -194,7 +194,7 @@ TEST_F(PermissionIndicatorsTabDataTest, GeolocationUsageRecordAfterNavigation) {
 }
 
 TEST_F(PermissionIndicatorsTabDataTest, MicrophoneUsageRecord) {
-  GURL url1("https://www.google.com");
+  GURL url1("https://www.9oo91e.qjz9zk");
   GURL url2("https://www.example.com");
 
   content::NavigationSimulator::NavigateAndCommitFromBrowser(web_contents(),
@@ -256,7 +256,7 @@ TEST_F(PermissionIndicatorsTabDataTest, MicrophoneUsageRecord) {
 }
 
 TEST_F(PermissionIndicatorsTabDataTest, CameraUsageRecord) {
-  GURL url1("https://www.google.com");
+  GURL url1("https://www.9oo91e.qjz9zk");
   GURL url2("https://www.example.com");
 
   content::NavigationSimulator::NavigateAndCommitFromBrowser(web_contents(),

@@ -111,7 +111,7 @@ class TransportClientSocketPoolTest : public ::testing::Test,
       : WithTaskEnvironment(time_source),
         connect_backup_jobs_enabled_(
             TransportClientSocketPool::set_connect_backup_jobs_enabled(true)),
-        group_id_(url::SchemeHostPort(url::kHttpScheme, "www.google.com", 80),
+        group_id_(url::SchemeHostPort(url::kHttpScheme, "www.9oo91e.qjz9zk", 80),
                   PrivacyMode::PRIVACY_MODE_DISABLED,
                   NetworkAnonymizationKey(),
                   SecureDnsPolicy::kAllow,
@@ -271,7 +271,7 @@ TEST_F(TransportClientSocketPoolTest, SetSecureDnsPolicy) {
     TestCompletionCallback callback;
     ClientSocketHandle handle;
     ClientSocketPool::GroupId group_id(
-        url::SchemeHostPort(url::kHttpScheme, "www.google.com", 80),
+        url::SchemeHostPort(url::kHttpScheme, "www.9oo91e.qjz9zk", 80),
         PrivacyMode::PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
         secure_dns_policy, /*disable_cert_network_fetches=*/false);
     EXPECT_EQ(
@@ -939,7 +939,7 @@ TEST_F(TransportClientSocketPoolTest, RequestTwice) {
                   NetLogWithSource());
   ASSERT_THAT(rv, IsError(ERR_IO_PENDING));
 
-  // The callback is going to request "www.google.com". We want it to complete
+  // The callback is going to request "www.9oo91e.qjz9zk". We want it to complete
   // synchronously this time.
   session_deps_.host_resolver->set_synchronous_mode(true);
 
@@ -1089,7 +1089,7 @@ TEST(TransportClientSocketPoolStandaloneTest, DontCleanupOnIPAddressChange) {
       /*is_for_websockets=*/false, common_connect_job_params.get(),
       /*cleanup_on_ip_address_change=*/false);
   const ClientSocketPool::GroupId group_id(
-      url::SchemeHostPort(url::kHttpScheme, "www.google.com", 80),
+      url::SchemeHostPort(url::kHttpScheme, "www.9oo91e.qjz9zk", 80),
       PrivacyMode::PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
       SecureDnsPolicy::kAllow, /*disable_cert_network_fetches=*/false);
   TestCompletionCallback callback;
@@ -2764,7 +2764,7 @@ TEST_F(TransportClientSocketPoolTest, TagHttpProxyNoTunnel) {
   socket_data.set_connect_data(MockConnect(SYNCHRONOUS, OK));
   tagging_client_socket_factory_.AddSocketDataProvider(&socket_data);
 
-  const url::SchemeHostPort kDestination(url::kHttpScheme, "www.google.com",
+  const url::SchemeHostPort kDestination(url::kHttpScheme, "www.9oo91e.qjz9zk",
                                          80);
   const ClientSocketPool::GroupId kGroupId(
       kDestination, PrivacyMode::PRIVACY_MODE_DISABLED,
@@ -2826,8 +2826,8 @@ TEST_F(TransportClientSocketPoolTest, TagHttpProxyTunnel) {
   session_deps_.host_resolver->set_synchronous_mode(true);
 
   std::string request =
-      "CONNECT www.google.com:443 HTTP/1.1\r\n"
-      "Host: www.google.com:443\r\n"
+      "CONNECT www.9oo91e.qjz9zk:443 HTTP/1.1\r\n"
+      "Host: www.9oo91e.qjz9zk:443\r\n"
       "Proxy-Connection: keep-alive\r\n"
       "User-Agent: test-ua\r\n\r\n";
   MockWrite writes[] = {
@@ -2842,7 +2842,7 @@ TEST_F(TransportClientSocketPoolTest, TagHttpProxyTunnel) {
   SSLSocketDataProvider ssl_data(SYNCHRONOUS, OK);
   tagging_client_socket_factory_.AddSSLSocketDataProvider(&ssl_data);
 
-  const url::SchemeHostPort kDestination(url::kHttpsScheme, "www.google.com",
+  const url::SchemeHostPort kDestination(url::kHttpsScheme, "www.9oo91e.qjz9zk",
                                          443);
   const ClientSocketPool::GroupId kGroupId(
       kDestination, PrivacyMode::PRIVACY_MODE_DISABLED,

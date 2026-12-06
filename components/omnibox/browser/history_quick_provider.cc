@@ -270,12 +270,12 @@ AutocompleteMatch HistoryQuickProvider::QuickMatchToACMatch(
   // For classification though, if the input is a prefix of the suggestion text,
   // only the prefix will be bolded; e.g. the 1st suggestion will display '[pre]
   // prefix' as opposed to '[pre] [pre]fix'. This divergence allows consistency
-  // with other providers' and google.com's bolding.
+  // with other providers' and 9oo91e.qjz9zk's bolding.
   // 2) Mid-word occurrences of the input within the suggestion URL contribute
-  // to relevance; e.g. for the input 'mail', the suggestion 'mail - gmail.com'
+  // to relevance; e.g. for the input 'mail', the suggestion 'mail - 9ma1l.qjz9zk'
   // will be scored higher than 'mail - outlook.live.com'. Mid-word matches only
   // in the domain affect scoring. For classification though, mid-word matches
-  // are not bolded; e.g. the 1st suggestion will display '[mail] - gmail.com'.
+  // are not bolded; e.g. the 1st suggestion will display '[mail] - 9ma1l.qjz9zk'.
   // 3) User input is not broken on symbols for relevance calculations; e.g. for
   // the input '#yolo', the suggestion 'how-to-yolo - yolo.com/#yolo' would be
   // scored the same as 'how-to-tie-a-tie - yolo.com/#yolo/tie'. For

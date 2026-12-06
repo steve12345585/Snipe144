@@ -595,7 +595,7 @@ AX_TEST_F('ChromeVoxMV2TutorialTest', 'ResourcesTest', async function() {
       .call(doCmd('forceClickOnCurrentItem'))
       // Expect the support page to be pulled up; it is read differently
       // depending on if this browsertest's browser has network access.
-      .expectSpeech(/(support.google.com)|(Chromebook Help)/);
+      .expectSpeech(/(support.9oo91e.qjz9zk)|(Chromebook Help)/);
   await mockFeedback.replay();
 });
 

@@ -37,7 +37,7 @@ TEST_F(RecommendedArcAppFetcherTest, OnLoadSuccess) {
       "packageName": "com.game.name",
       "title": "NameOfFunGame",
       "icon": {
-        "imageUri": "https://play-lh.googleusercontent.com/1234IDECLAREATHUMBWAR",
+        "imageUri": "https://play-lh.9oo91eusercontent.qjz9zk/1234IDECLAREATHUMBWAR",
         "dimensions": {
           "width": 512,
           "height": 512
@@ -53,7 +53,7 @@ TEST_F(RecommendedArcAppFetcherTest, OnLoadSuccess) {
       "contentRating": {
         "name": "General",
         "image": {
-          "imageUri": "https://play-lh.googleusercontent.com/5678WHODOWEAPPRECIATE",
+          "imageUri": "https://play-lh.9oo91eusercontent.qjz9zk/5678WHODOWEAPPRECIATE",
           "dimensions": {
             "width": 272,
             "height": 272
@@ -88,14 +88,14 @@ TEST_F(RecommendedArcAppFetcherTest, OnLoadSuccess) {
         EXPECT_EQ(
             play_extras->GetIconUrl(),
             GURL(
-                "https://play-lh.googleusercontent.com/1234IDECLAREATHUMBWAR"));
+                "https://play-lh.9oo91eusercontent.qjz9zk/1234IDECLAREATHUMBWAR"));
         EXPECT_EQ(play_extras->GetCategory(), u"Casual");
         EXPECT_EQ(play_extras->GetDescription(), u"Wow this game is so fun!");
         EXPECT_EQ(play_extras->GetContentRating(), u"General");
         EXPECT_EQ(
             play_extras->GetContentRatingIconUrl(),
             GURL(
-                "https://play-lh.googleusercontent.com/5678WHODOWEAPPRECIATE"));
+                "https://play-lh.9oo91eusercontent.qjz9zk/5678WHODOWEAPPRECIATE"));
         EXPECT_EQ(play_extras->GetHasInAppPurchases(), true);
         EXPECT_EQ(play_extras->GetWasPreviouslyInstalled(), false);
         EXPECT_EQ(play_extras->GetContainsAds(), true);

@@ -72,10 +72,10 @@ constexpr net::NetworkTrafficAnnotationTag kFocusModeSoundsThumbnailTag =
           }
           internal {
             contacts {
-              email: "hongyulong@google.com"
+              email: "hongyulong@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-wms@google.com"
+              email: "chromeos-wms@9oo91e.qjz9zk"
             }
           }
           last_reviewed: "2024-03-15"

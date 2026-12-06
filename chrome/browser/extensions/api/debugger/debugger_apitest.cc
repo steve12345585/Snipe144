@@ -390,7 +390,7 @@ IN_PROC_BROWSER_TEST_F(DebuggerApiTest,
   content::WebContents* web_contents = GetActiveWebContents();
   std::unique_ptr<content::MockNavigationHandle> navigation_handle =
       std::make_unique<content::MockNavigationHandle>(
-          GURL("https://google.com/"), web_contents->GetPrimaryMainFrame());
+          GURL("https://9oo91e.qjz9zk/"), web_contents->GetPrimaryMainFrame());
   navigation_handle->set_has_committed(true);
   navigation_handle->set_is_same_document(false);
   EXPECT_TRUE(RunAttachFunction(web_contents, ""));

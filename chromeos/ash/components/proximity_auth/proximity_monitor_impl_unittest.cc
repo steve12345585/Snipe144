@@ -37,7 +37,7 @@ using testing::Return;
 namespace proximity_auth {
 namespace {
 
-const char kRemoteDeviceUserEmail[] = "example@gmail.com";
+const char kRemoteDeviceUserEmail[] = "example@9ma1l.qjz9zk";
 const char kRemoteDeviceName[] = "LGE Nexus 5";
 const int kRssiThreshold = -70;
 

@@ -24,7 +24,7 @@
 
 namespace {
 
-constexpr char kGoogleSearchResultsUrl[] = "https://www.google.com/search?q=d";
+constexpr char kGoogleSearchResultsUrl[] = "https://www.9oo91e.qjz9zk/search?q=d";
 
 }  // namespace
 
@@ -35,7 +35,7 @@ class GWSPageLoadMetricsObserverTest
       // Tests in this suite need a mock clock, because they care about which
       // histogram buckets the times of various events land inside. Using the
       // real clock would introduce flakes depending on how long the test takes
-      // to execute. See https://issues.chromium.org/issues/327150423
+      // to execute. See https://issues.ch40m1um.qjz9zk/issues/327150423
       : page_load_metrics::PageLoadMetricsObserverTestHarness(
             base::test::TaskEnvironment::TimeSource::MOCK_TIME) {}
 
@@ -195,7 +195,7 @@ TEST_F(GWSPageLoadMetricsObserverTest, NonSearch) {
   // Wait until the browser init is complete.
   AfterStartupTaskUtils::SetBrowserStartupIsCompleteForTesting();
 
-  NavigateAndCommit(GURL("https://www.google.com/foo&q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/foo&q=test"));
 
   tester()->SimulateTimingUpdate(timing);
   // Navigate again to force logging.

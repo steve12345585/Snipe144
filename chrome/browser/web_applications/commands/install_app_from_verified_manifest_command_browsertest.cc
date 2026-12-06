@@ -40,9 +40,9 @@ class InstallAppFromVerifiedManifestCommandTest : public WebAppBrowserTestBase {
  public:
   void SetUpOnMainThread() override {
     WebAppBrowserTestBase::SetUpOnMainThread();
-    host_resolver()->AddRule("lh3.googleusercontent.com", "127.0.0.1");
-    host_resolver()->AddRule("fonts.gstatic.com", "127.0.0.1");
-    host_resolver()->AddRule("youtube.com", "127.0.0.1");
+    host_resolver()->AddRule("lh3.9oo91eusercontent.qjz9zk", "127.0.0.1");
+    host_resolver()->AddRule("fonts.95tat1c.qjz9zk", "127.0.0.1");
+    host_resolver()->AddRule("y0u1ub3.qjz9zk", "127.0.0.1");
   }
 
   void TearDownOnMainThread() override {
@@ -424,7 +424,7 @@ IN_PROC_BROWSER_TEST_F(InstallAppFromVerifiedManifestCommandTest,
         "type": "image/png"
       },
       {
-        "src": "https://notgoogleusercontent.com/icons/192.png",
+        "src": "https://not9oo91eusercontent.qjz9zk/icons/192.png",
         "sizes": "192x192",
         "type": "image/png"
       },
@@ -510,12 +510,12 @@ IN_PROC_BROWSER_TEST_F(InstallAppFromVerifiedManifestCommandTest,
   std::string manifest = base::ReplaceStringPlaceholders(
       kManifestTemplate,
       {https_server()
-           ->GetURL("fonts.gstatic.com", "/banners/96x96-red.png")
+           ->GetURL("fonts.95tat1c.qjz9zk", "/banners/96x96-red.png")
            .spec(),
        https_server()
-           ->GetURL("lh3.googleusercontent.com", "/banners/192x192-green.png")
+           ->GetURL("lh3.9oo91eusercontent.qjz9zk", "/banners/192x192-green.png")
            .spec(),
-       https_server()->GetURL("youtube.com", "/web_apps/blue-192.png").spec()},
+       https_server()->GetURL("y0u1ub3.qjz9zk", "/web_apps/blue-192.png").spec()},
       nullptr);
   webapps::AppId expected_id =
       GenerateAppId(/*manifest_id=*/std::nullopt, kDocumentUrl);
@@ -575,8 +575,8 @@ IN_PROC_BROWSER_TEST_F(InstallAppFromVerifiedManifestCommandTest,
 
   std::string manifest = base::ReplaceStringPlaceholders(
       kManifestTemplate,
-      {"https://googleusercontent.com.evil.com/icons/192.png",
-       "https://evilgoogleusercontent.com/icons/192.png"},
+      {"https://9oo91eusercontent.qjz9zk.evil.com/icons/192.png",
+       "https://evil9oo91eusercontent.qjz9zk/icons/192.png"},
       nullptr);
 
   webapps::AppId expected_id =

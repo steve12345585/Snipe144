@@ -217,7 +217,7 @@ base::FilePath GetAppSpecificLauncherFilename(const std::wstring& app_name) {
       .AddExtension(FILE_PATH_LITERAL("exe"));
 }
 
-// See https://docs.microsoft.com/en-us/windows/win32/com/-progid--key for
+// See https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/com/-progid--key for
 // the allowed characters in a prog_id. Since the prog_id is stored in the
 // Windows registry, the mapping between a given profile+app_id and a prog_id
 // can not be changed.

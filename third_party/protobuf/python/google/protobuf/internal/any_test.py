@@ -4,7 +4,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Tests proto Any APIs."""
 
@@ -23,7 +23,7 @@ class AnyTest(unittest.TestCase):
     any_msg = proto_any.pack(all_types)
     all_descriptor = all_types.DESCRIPTOR
     self.assertEqual(
-        any_msg.type_url, 'type.googleapis.com/%s' % all_descriptor.full_name
+        any_msg.type_url, 'type.9oo91eapis.qjz9zk/%s' % all_descriptor.full_name
     )
 
     # Any can be successfully unpacked to the correct message type.

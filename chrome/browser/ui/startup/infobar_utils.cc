@@ -192,9 +192,14 @@ void AddInfoBarsIfNecessary(BrowserWindowInterface* browser,
   infobars::ContentInfoBarManager* infobar_manager =
       infobars::ContentInfoBarManager::FromWebContents(web_contents);
 
+  // SnipeBrowser: suppress the missing-Google-API-keys infobar entirely.
+  // Snipe deliberately severs Google service integration, so the warning
+  // can only ever be noise.
+#if 0
   if (!google_apis::HasAPIKeyConfigured()) {
     GoogleApiKeysInfoBarDelegate::Create(infobar_manager);
   }
+#endif
 
   if (ObsoleteSystem::IsObsoleteNowOrSoon()) {
     PrefService* local_state = g_browser_process->local_state();

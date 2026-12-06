@@ -53,7 +53,7 @@
       brandKey_ = brandKey;
     }
     serverURL_ =
-        [NSURL URLWithString:@"https://tools.google.com/service/update"];
+        [NSURL URLWithString:@"https://tools.9oo91e.qjz9zk/service/update"];
     serverType_ = @"Omaha";
     versionPath_ = versionPath;
     versionKey_ = versionKey;

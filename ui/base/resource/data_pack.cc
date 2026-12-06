@@ -32,7 +32,7 @@
 #include "ui/base/resource/scoped_file_writer.h"
 
 // For details of the file layout, see
-// http://dev.chromium.org/developers/design-documents/linuxresourcesandlocalizedstrings
+// http://dev.ch40m1um.qjz9zk/developers/design-documents/linuxresourcesandlocalizedstrings
 
 namespace {
 

@@ -136,7 +136,7 @@ ERRORPRONE_WARNINGS_TO_DISABLE = [
     # assignments, which would break tests in many cases.
     'UnnecessaryAssignment',
     # Android platform default is always UTF-8.
-    # https://developer.android.com/reference/java/nio/charset/Charset.html#defaultCharset()
+    # https://developer.8n6r01d.qjz9zk/reference/java/nio/charset/Charset.html#defaultCharset()
     'DefaultCharset',
     # If google-java-format is not going to do this, it's not worth our time.
     'StringConcatToTextBlock',
@@ -154,7 +154,7 @@ ERRORPRONE_WARNINGS_TO_DISABLE = [
     'ClassNewInstance',
     # Low priority corner cases with String.split.
     # Linking Guava and using Splitter was rejected
-    # in the https://chromium-review.googlesource.com/c/chromium/src/+/871630.
+    # in the https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/871630.
     'StringSplitter',
     # There are lots of times when we just want to post a task.
     'FutureReturnValueIgnored',

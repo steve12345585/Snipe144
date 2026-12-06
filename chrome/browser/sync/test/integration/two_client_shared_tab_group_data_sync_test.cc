@@ -109,9 +109,9 @@ IN_PROC_BROWSER_TEST_F(TwoClientSharedTabGroupDataSyncTest,
   SavedTabGroup group(u"title", TabGroupColorId::kBlue,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
-  SavedTabGroupTab tab_1(GURL("http://google.com/1"), u"tab 1",
+  SavedTabGroupTab tab_1(GURL("http://9oo91e.qjz9zk/1"), u"tab 1",
                          group.saved_guid(), /*position=*/std::nullopt);
-  SavedTabGroupTab tab_2(GURL("http://google.com/2"), u"tab 2",
+  SavedTabGroupTab tab_2(GURL("http://9oo91e.qjz9zk/2"), u"tab 2",
                          group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_1);
   group.AddTabLocally(tab_2);
@@ -123,8 +123,8 @@ IN_PROC_BROWSER_TEST_F(TwoClientSharedTabGroupDataSyncTest,
               ElementsAre(HasSharedGroupMetadata(
                   "title", TabGroupColorId::kBlue, kCollaborationId)));
   EXPECT_THAT(GetAllTabGroups(1).front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 1", "http://google.com/1"),
-                          HasTabMetadata("tab 2", "http://google.com/2")));
+              ElementsAre(HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2")));
 }
 
 IN_PROC_BROWSER_TEST_F(TwoClientSharedTabGroupDataSyncTest,
@@ -144,13 +144,13 @@ IN_PROC_BROWSER_TEST_F(TwoClientSharedTabGroupDataSyncTest,
   FakeLocalOpeningOfGroup(group);
 
   group.SetCollaborationId(kCollaborationId);
-  SavedTabGroupTab tab_1(GURL("http://google.com/1"), u"tab 1",
+  SavedTabGroupTab tab_1(GURL("http://9oo91e.qjz9zk/1"), u"tab 1",
                          group.saved_guid(), /*position=*/std::nullopt);
   FakeLocalOpeningOfTab(tab_1);
-  SavedTabGroupTab tab_2(GURL("http://google.com/2"), u"tab 2",
+  SavedTabGroupTab tab_2(GURL("http://9oo91e.qjz9zk/2"), u"tab 2",
                          group.saved_guid(), /*position=*/std::nullopt);
   FakeLocalOpeningOfTab(tab_2);
-  SavedTabGroupTab tab_3(GURL("http://google.com/3"), u"tab 3",
+  SavedTabGroupTab tab_3(GURL("http://9oo91e.qjz9zk/3"), u"tab 3",
                          group.saved_guid(), /*position=*/std::nullopt);
   FakeLocalOpeningOfTab(tab_3);
   group.AddTabLocally(tab_1);
@@ -163,36 +163,36 @@ IN_PROC_BROWSER_TEST_F(TwoClientSharedTabGroupDataSyncTest,
               ElementsAre(HasSharedGroupMetadata(
                   "title", TabGroupColorId::kBlue, kCollaborationId)));
   ASSERT_THAT(GetAllTabGroups(1).front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 1", "http://google.com/1"),
-                          HasTabMetadata("tab 2", "http://google.com/2"),
-                          HasTabMetadata("tab 3", "http://google.com/3")));
+              ElementsAre(HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2"),
+                          HasTabMetadata("tab 3", "http://9oo91e.qjz9zk/3")));
 
   // Move tab to the end.
   MoveTab(0, group, tab_1, /*new_index=*/2);
   ASSERT_TRUE(WaitForMatchingModels());
   ASSERT_THAT(GetAllTabGroups(1), SizeIs(1));
   EXPECT_THAT(GetAllTabGroups(1).front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 2", "http://google.com/2"),
-                          HasTabMetadata("tab 3", "http://google.com/3"),
-                          HasTabMetadata("tab 1", "http://google.com/1")));
+              ElementsAre(HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2"),
+                          HasTabMetadata("tab 3", "http://9oo91e.qjz9zk/3"),
+                          HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1")));
 
   // Move tab in the middle.
   MoveTab(0, group, tab_1, /*new_index=*/1);
   ASSERT_TRUE(WaitForMatchingModels());
   ASSERT_THAT(GetAllTabGroups(1), SizeIs(1));
   EXPECT_THAT(GetAllTabGroups(1).front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 2", "http://google.com/2"),
-                          HasTabMetadata("tab 1", "http://google.com/1"),
-                          HasTabMetadata("tab 3", "http://google.com/3")));
+              ElementsAre(HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2"),
+                          HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 3", "http://9oo91e.qjz9zk/3")));
 
   // Move tab to the beginning.
   MoveTab(0, group, tab_1, /*new_index=*/0);
   WaitForMatchingModels();
   ASSERT_THAT(GetAllTabGroups(1), SizeIs(1));
   EXPECT_THAT(GetAllTabGroups(1).front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 1", "http://google.com/1"),
-                          HasTabMetadata("tab 2", "http://google.com/2"),
-                          HasTabMetadata("tab 3", "http://google.com/3")));
+              ElementsAre(HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2"),
+                          HasTabMetadata("tab 3", "http://9oo91e.qjz9zk/3")));
 }
 
 }  // namespace

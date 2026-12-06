@@ -1783,11 +1783,11 @@ class GoogleAnswerUrlFormatTest(unittest.TestCase):
         input_api.files = [
             MockFile('somewhere/file.cc', [
                 'char* host = '
-                '  "https://support.google.com/chrome/answer/123456";'
+                '  "https://support.9oo91e.qjz9zk/chrome/answer/123456";'
             ]),
             MockFile('somewhere_else/file.cc', [
                 'char* host = '
-                '  "https://support.google.com/chrome/a/answer/123456";'
+                '  "https://support.9oo91e.qjz9zk/chrome/a/answer/123456";'
             ]),
         ]
 
@@ -1801,7 +1801,7 @@ class GoogleAnswerUrlFormatTest(unittest.TestCase):
         input_api.files = [
             MockFile('somewhere/file.cc', [
                 'char* host = '
-                '  "https://support.google.com/chrome/?p=cpn_crash_reports";'
+                '  "https://support.9oo91e.qjz9zk/chrome/?p=cpn_crash_reports";'
             ]),
         ]
 
@@ -1816,11 +1816,11 @@ class HardcodedGoogleHostsTest(unittest.TestCase):
         input_api = MockInputApi()
         input_api.files = [
             MockFile('content/file.cc',
-                     ['char* host = "https://www.google.com";']),
+                     ['char* host = "https://www.9oo91e.qjz9zk";']),
             MockFile('content/file.cc',
-                     ['char* host = "https://www.googleapis.com";']),
+                     ['char* host = "https://www.9oo91eapis.qjz9zk";']),
             MockFile('content/file.cc',
-                     ['char* host = "https://clients1.google.com";']),
+                     ['char* host = "https://clients1.9oo91e.qjz9zk";']),
         ]
 
         warnings = PRESUBMIT.CheckHardcodedGoogleHostsInLowerLayers(
@@ -1832,7 +1832,7 @@ class HardcodedGoogleHostsTest(unittest.TestCase):
         input_api = MockInputApi()
         input_api.files = [
             MockFile('content/file.cc',
-                     ['char* host = "https://www.aol.com"; // google.com'])
+                     ['char* host = "https://www.aol.com"; // 9oo91e.qjz9zk'])
         ]
 
         warnings = PRESUBMIT.CheckHardcodedGoogleHostsInLowerLayers(
@@ -2445,7 +2445,7 @@ class _SecurityOwnersTestCase(unittest.TestCase):
 
         mock_input_api.change.RepositoryRoot = FakeRepositoryRoot
         self._injectFakeOwnersClient(
-            mock_input_api, ['apple@chromium.org', 'orange@chromium.org'])
+            mock_input_api, ['apple@ch40m1um.qjz9zk', 'orange@ch40m1um.qjz9zk'])
         return mock_input_api
 
     def _setupFakeChange(self, input_api):
@@ -2517,8 +2517,8 @@ class IpcSecurityOwnerTest(_SecurityOwnersTestCase):
         ]
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['orange@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['orange@ch40m1um.qjz9zk'])
         mock_input_api.is_committing = True
         mock_input_api.dry_run = False
         mock_output_api = MockOutputApi()
@@ -2551,8 +2551,8 @@ class IpcSecurityOwnerTest(_SecurityOwnersTestCase):
         ]
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_input_api.is_committing = False
         mock_input_api.dry_run = False
         mock_output_api = MockOutputApi()
@@ -2589,8 +2589,8 @@ class IpcSecurityOwnerTest(_SecurityOwnersTestCase):
         ]
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_input_api.is_committing = True
         mock_input_api.dry_run = True
         mock_output_api = MockOutputApi()
@@ -2627,8 +2627,8 @@ class IpcSecurityOwnerTest(_SecurityOwnersTestCase):
         ]
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_input_api.is_committing = True
         mock_input_api.dry_run = False
         mock_output_api = MockOutputApi()
@@ -2654,8 +2654,8 @@ class IpcSecurityOwnerTest(_SecurityOwnersTestCase):
                     ]
                     self._setupFakeChange(mock_input_api)
                     self._injectFakeChangeOwnerAndReviewers(
-                        mock_input_api, 'owner@chromium.org',
-                        ['banana@chromium.org'])
+                        mock_input_api, 'owner@ch40m1um.qjz9zk',
+                        ['banana@ch40m1um.qjz9zk'])
                     mock_input_api.is_committing = is_committing
                     mock_input_api.dry_run = False
                     mock_output_api = MockOutputApi()
@@ -2669,7 +2669,7 @@ class IpcSecurityOwnerTest(_SecurityOwnersTestCase):
                         'Found missing OWNERS lines for security-sensitive files. '
                         'Please add the following lines to services/goat/public/OWNERS:'
                     ))
-                    self.assertEqual(['ipc-security-reviews@chromium.org'],
+                    self.assertEqual(['ipc-security-reviews@ch40m1um.qjz9zk'],
                                      mock_output_api.more_cc)
 
     def testServiceManifestChangeNeedsSecurityOwner(self):
@@ -2685,8 +2685,8 @@ class IpcSecurityOwnerTest(_SecurityOwnersTestCase):
         ]
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_output_api = MockOutputApi()
         errors = PRESUBMIT.CheckSecurityOwners(mock_input_api, mock_output_api)
         self.assertEqual(1, len(errors))
@@ -2694,14 +2694,14 @@ class IpcSecurityOwnerTest(_SecurityOwnersTestCase):
             'Found missing OWNERS lines for security-sensitive files. '
             'Please add the following lines to services/goat/public/cpp/OWNERS:'
         ))
-        self.assertEqual(['ipc-security-reviews@chromium.org'],
+        self.assertEqual(['ipc-security-reviews@ch40m1um.qjz9zk'],
                          mock_output_api.more_cc)
 
     def testNonServiceManifestSourceChangesDoNotRequireSecurityOwner(self):
         mock_input_api = self._createMockInputApi()
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_input_api.files = [
             MockAffectedFile('some/non/service/thing/foo_manifest.cc', [
                 'const char kNoEnforcement[] = "not a manifest!";',
@@ -2723,8 +2723,8 @@ class FuchsiaSecurityOwnerTest(_SecurityOwnersTestCase):
         ]
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_output_api = MockOutputApi()
         errors = PRESUBMIT.CheckSecurityOwners(mock_input_api, mock_output_api)
         self.assertEqual(1, len(errors))
@@ -2740,8 +2740,8 @@ class FuchsiaSecurityOwnerTest(_SecurityOwnersTestCase):
         ]
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_output_api = MockOutputApi()
         errors = PRESUBMIT.CheckSecurityOwners(mock_input_api, mock_output_api)
         self.assertEqual(1, len(errors))
@@ -2757,8 +2757,8 @@ class FuchsiaSecurityOwnerTest(_SecurityOwnersTestCase):
         ]
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_output_api = MockOutputApi()
         errors = PRESUBMIT.CheckSecurityOwners(mock_input_api, mock_output_api)
         self.assertEqual(1, len(errors))
@@ -2769,8 +2769,8 @@ class FuchsiaSecurityOwnerTest(_SecurityOwnersTestCase):
     def testThirdPartyTestsDoNotRequireSecurityOwner(self):
         mock_input_api = MockInputApi()
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_input_api.files = [
             MockAffectedFile('third_party/crashpad/test/tests.cmx', [
                 'const char kNoEnforcement[] = "Security?!? Pah!";',
@@ -2783,8 +2783,8 @@ class FuchsiaSecurityOwnerTest(_SecurityOwnersTestCase):
     def testOtherFuchsiaChangesDoNotRequireSecurityOwner(self):
         mock_input_api = MockInputApi()
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_input_api.files = [
             MockAffectedFile(
                 'some/non/service/thing/fuchsia_fidl_cml_cmx_magic.cc', [
@@ -2842,8 +2842,8 @@ class SecurityChangeTest(_SecurityOwnersTestCase):
         mock_input_api = self._createMockInputApi()
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_input_api.is_committing = False
         mock_input_api.files = [
             MockAffectedFile('file.cc',
@@ -2865,8 +2865,8 @@ class SecurityChangeTest(_SecurityOwnersTestCase):
         mock_input_api = self._createMockInputApi()
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'owner@chromium.org',
-                                                ['banana@chromium.org'])
+                                                'owner@ch40m1um.qjz9zk',
+                                                ['banana@ch40m1um.qjz9zk'])
         mock_input_api.is_committing = True
         mock_input_api.dry_run = False
         mock_input_api.files = [
@@ -2888,8 +2888,8 @@ class SecurityChangeTest(_SecurityOwnersTestCase):
     def testChangeOwnersPresent(self):
         mock_input_api = self._createMockInputApi()
         self._injectFakeChangeOwnerAndReviewers(
-            mock_input_api, 'owner@chromium.org',
-            ['apple@chromium.org', 'banana@chromium.org'])
+            mock_input_api, 'owner@ch40m1um.qjz9zk',
+            ['apple@ch40m1um.qjz9zk', 'banana@ch40m1um.qjz9zk'])
         mock_input_api.files = [
             MockAffectedFile('file.cc', ['WithSandboxType(Sandbox)'])
         ]
@@ -2902,8 +2902,8 @@ class SecurityChangeTest(_SecurityOwnersTestCase):
         mock_input_api = self._createMockInputApi()
         self._setupFakeChange(mock_input_api)
         self._injectFakeChangeOwnerAndReviewers(mock_input_api,
-                                                'orange@chromium.org',
-                                                ['pear@chromium.org'])
+                                                'orange@ch40m1um.qjz9zk',
+                                                ['pear@ch40m1um.qjz9zk'])
         mock_input_api.files = [
             MockAffectedFile('file.cc', ['GetServiceSandboxType<T>(Sandbox)'])
         ]
@@ -3696,7 +3696,7 @@ class StringTest(unittest.TestCase):
     ICU_SYNTAX_ERROR_MESSAGE = (
         'ICU syntax errors were found in the following '
         'strings (problems or feedback? Contact '
-        'rainhard@chromium.org):')
+        'rainhard@ch40m1um.qjz9zk):')
     SHA1_FORMAT_MESSAGE = (
         'The following files do not seem to contain valid sha1 '
         'hashes. Make sure they contain hashes created by '
@@ -4522,7 +4522,7 @@ class SetNoParentTest(unittest.TestCase):
         mock_input_api.files = [
             MockAffectedFile('goat/OWNERS', [
                 'set noparent',
-                'jochen@chromium.org',
+                'jochen@ch40m1um.qjz9zk',
             ])
         ]
         mock_output_api = MockOutputApi()
@@ -4534,9 +4534,9 @@ class SetNoParentTest(unittest.TestCase):
         mock_input_api.files = [
             MockAffectedFile('services/goat/OWNERS', [
                 'set noparent',
-                'jochen@chromium.org',
+                'jochen@ch40m1um.qjz9zk',
                 'per-file *.json=set noparent',
-                'per-file *.json=jochen@chromium.org',
+                'per-file *.json=jochen@ch40m1um.qjz9zk',
             ])
         ]
         mock_output_api = MockOutputApi()

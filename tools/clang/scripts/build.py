@@ -47,7 +47,7 @@ from update import (CDS_URL, CHROMIUM_DIR, CLANG_REVISION, LLVM_BUILD_DIR,
 THIRD_PARTY_DIR = os.path.join(CHROMIUM_DIR, 'third_party')
 LLVM_DIR = os.path.join(THIRD_PARTY_DIR, 'llvm')
 COMPILER_RT_DIR = os.path.join(LLVM_DIR, 'compiler-rt')
-LLVM_GIT_URL = ('https://chromium.googlesource.com/external/' +
+LLVM_GIT_URL = ('https://chromium.9oo91esource.qjz9zk/external/' +
                 'github.com/llvm/llvm-project')
 LLVM_BOOTSTRAP_DIR = os.path.join(THIRD_PARTY_DIR, 'llvm-bootstrap')
 LLVM_BOOTSTRAP_INSTALL_DIR = os.path.join(THIRD_PARTY_DIR,
@@ -239,7 +239,7 @@ def GitRevert(git_repository, commit):
 def GetLatestLLVMCommit():
   """Get the latest commit hash in the LLVM monorepo."""
   main = json.loads(
-      urllib.request.urlopen('https://chromium.googlesource.com/external/' +
+      urllib.request.urlopen('https://chromium.9oo91esource.qjz9zk/external/' +
                              'github.com/llvm/llvm-project/' +
                              '+/refs/heads/main?format=JSON').read().decode(
                                  "utf-8").replace(")]}'", ""))
@@ -588,20 +588,20 @@ def DownloadDebianSysroot(platform_name, skip_download=False):
   #   work (clang can require 2.18; chromium currently doesn't)
   # - libcrypt.so.1 reversioned so that crypt() is picked up from glibc
   # The sysroot was built at
-  # https://chromium-review.googlesource.com/c/chromium/src/+/5506275/1
+  # https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5506275/1
   # and the hashes here are from sysroots.json in that CL.
-  toolchain_bucket = 'https://commondatastorage.googleapis.com/chrome-linux-sysroot/'
+  toolchain_bucket = 'https://commondatastorage.9oo91eapis.qjz9zk/chrome-linux-sysroot/'
 
   hashes = {
-      # hash from https://chromium-review.googlesource.com/c/chromium/src/+/5506275/1/build/linux/sysroot_scripts/sysroots.json#3
+      # hash from https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5506275/1/build/linux/sysroot_scripts/sysroots.json#3
       'amd64': 'dec7a3a0fc5b83b909cba1b6d119077e0429a138eadef6bf5a0f2e03b1904631',
-      # hash from https://chromium-review.googlesource.com/c/chromium/src/+/5506275/1/build/linux/sysroot_scripts/sysroots.json#21
+      # hash from https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5506275/1/build/linux/sysroot_scripts/sysroots.json#21
       'i386': 'b53933120bb08ffc38140a817e3f0f99782254a6bf9622271574fa004e8783a4',
-      # hash from https://chromium-review.googlesource.com/c/chromium/src/+/5506275/1/build/linux/sysroot_scripts/sysroots.json#15
+      # hash from https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5506275/1/build/linux/sysroot_scripts/sysroots.json#15
       'arm': 'fe81e7114b97440262bce004caf02c1514732e2fa7f99693b2836932ad1c4626',
-      # hash from https://chromium-review.googlesource.com/c/chromium/src/+/5506275/1/build/linux/sysroot_scripts/sysroots.json#21
+      # hash from https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5506275/1/build/linux/sysroot_scripts/sysroots.json#21
       'arm64': '308e23faba3174bd01accfe358467b8a40fad4db4c49ef629da30219f65a275f',
-      # hash from https://chromium-review.googlesource.com/c/chromium/src/+/6603953/1/build/linux/sysroot_scripts/sysroots.json#45
+      # hash from https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/6603953/1/build/linux/sysroot_scripts/sysroots.json#45
       'riscv64': '6c924a8f88bb4731f3c2334c6ae5b5da47d5ca196ff571a91071f104dbacecad',
   }
 
@@ -791,7 +791,7 @@ def main():
     print('Android NDK not found at ' + ANDROID_NDK_DIR)
     print('The Android NDK is needed to build a Clang whose -fsanitize=address')
     print('works on Android. See ')
-    print('https://www.chromium.org/developers/how-tos/android-build-instructions')
+    print('https://www.ch40m1um.qjz9zk/developers/how-tos/android-build-instructions')
     print('for how to install the NDK, or pass --without-android.')
     return 1
   if args.no_runtimes and args.pgo:
@@ -805,7 +805,7 @@ def main():
     print('target_os section in your .gclient and running hooks, ')
     print('or pass --without-fuchsia.')
     print(
-        'https://chromium.googlesource.com/chromium/src/+/main/docs/fuchsia/build_instructions.md'
+        'https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/fuchsia/build_instructions.md'
     )
     print('for general Fuchsia build instructions.')
     return 1
@@ -1326,7 +1326,7 @@ def main():
     # doesn't include "armv7a" in its `ARM32` list.
     # TODO(thakis): It seems to work for everything else though, see try
     # results on
-    # https://chromium-review.googlesource.com/c/chromium/src/+/3702739/4
+    # https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3702739/4
     # Maybe it should work for builtins too?
     runtimes_triples_args['armv7-unknown-linux-gnueabihf'] = {
         "args": [
@@ -1506,7 +1506,7 @@ def main():
   # the top of main()
   if args.with_ml_inliner_model:
     if args.with_ml_inliner_model == 'default':
-      model_path = ('https://commondatastorage.googleapis.com/'
+      model_path = ('https://commondatastorage.9oo91eapis.qjz9zk/'
                     'chromium-browser-clang/tools/mlgo_model3.tgz')
     else:
       model_path = args.with_ml_inliner_model

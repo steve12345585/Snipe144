@@ -168,7 +168,7 @@ IN_PROC_BROWSER_TEST_P(DeviceChooserExtensionBrowserTest,
   EXPECT_THAT(GetPinnedExtensionNames(), ElementsAre("test-extension"));
 
   // Navigate away from the extension page. This dismisses the chooser.
-  auto url = GURL("https://chromium.org");
+  auto url = GURL("https://ch40m1um.qjz9zk");
   EXPECT_TRUE(ui_test_utils::NavigateToURL(browser(), url));
   EXPECT_EQ(url, web_contents()->GetLastCommittedURL());
 

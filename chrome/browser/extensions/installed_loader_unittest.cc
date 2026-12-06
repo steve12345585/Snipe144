@@ -265,7 +265,7 @@ TEST_F(InstalledLoaderUnitTestWithRegularUser,
   ScriptingPermissionsModifier modifier(profile(), extension);
   modifier.SetWithholdHostPermissions(true);
   modifier.GrantHostPermission(GURL("https://example.com/"));
-  modifier.GrantHostPermission(GURL("https://chromium.org/"));
+  modifier.GrantHostPermission(GURL("https://ch40m1um.qjz9zk/"));
 
   base::HistogramTester histograms;
   InstalledLoader loader(profile());
@@ -413,7 +413,7 @@ TEST_F(InstalledLoaderUnitTestWithRegularUser,
   HostPermissionsMetricsTestParams params;
   params.manifest_location = kManifestInternal;
   params.requested_host_permissions = {"https://example.com/",
-                                       "https://google.com/"};
+                                       "https://9oo91e.qjz9zk/"};
   params.has_withholding_permissions = true;
   params.granted_host_permissions = {"https://example.com/"};
   params.expected_access_level = HostPermissionsAccess::kOnSpecificSites;

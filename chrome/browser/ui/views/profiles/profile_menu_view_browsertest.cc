@@ -616,7 +616,7 @@ class ProfileMenuViewSignoutTest : public ProfileMenuViewTestBase,
 IN_PROC_BROWSER_TEST_F(ProfileMenuViewSignoutTest, OpenLogoutTab) {
   // Start from a page that is not the NTP.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk")));
   TabStripModel* tab_strip = browser()->tab_strip_model();
   EXPECT_EQ(1, tab_strip->count());
   EXPECT_EQ(0, tab_strip->active_index());
@@ -809,7 +809,7 @@ class ProfileMenuViewSyncErrorButtonTest : public ProfileMenuViewTestBase,
 IN_PROC_BROWSER_TEST_F(ProfileMenuViewSyncErrorButtonTest, OpenReauthTab) {
   // Start from a page that is not the NTP.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk")));
   TabStripModel* tab_strip = browser()->tab_strip_model();
   EXPECT_EQ(1, tab_strip->count());
   EXPECT_EQ(0, tab_strip->active_index());
@@ -1022,7 +1022,7 @@ class ProfileMenuViewSigninPendingTest : public ProfileMenuViewTestBase,
 IN_PROC_BROWSER_TEST_F(ProfileMenuViewSigninPendingTest, OpenReauthTab) {
   // Start from a page that is not the NTP, so that the reauth opens a new tab.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk")));
 
   ui_test_utils::TabAddedWaiter tab_waiter(browser());
   ClickReauthButton();
@@ -2169,7 +2169,7 @@ PROFILE_MENU_CLICK_WITH_FEATURE_TEST(
          syncer::kReplaceSyncPromosWithSignInPromos}),
     /*disabled_features=*/{}) {
   AccountInfo account_info = signin::MakePrimaryAccountAvailable(
-      identity_manager(), "child@gmail.com", signin::ConsentLevel::kSignin);
+      identity_manager(), "child@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   supervised_user::UpdateSupervisionStatusForAccount(
       account_info, identity_manager(),
       /*is_subject_to_parental_controls=*/true);
@@ -2209,7 +2209,7 @@ PROFILE_MENU_CLICK_WITH_FEATURE_TEST(
         {features::kEnterpriseProfileBadgingForMenu}),
     /*disabled_features=*/{syncer::kReplaceSyncPromosWithSignInPromos}) {
   AccountInfo account_info = signin::MakePrimaryAccountAvailable(
-      identity_manager(), "child@gmail.com", signin::ConsentLevel::kSignin);
+      identity_manager(), "child@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   supervised_user::UpdateSupervisionStatusForAccount(
       account_info, identity_manager(),
       /*is_subject_to_parental_controls=*/true);

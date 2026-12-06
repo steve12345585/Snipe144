@@ -24,7 +24,7 @@
 // as  0 or 1.
 //
 // For more details, see the doc here:
-// https://docs.google.com/document/d/1P8wLVS3xueI4p3EAPO4JJP6d1_zVp5SapQB0EW9iHQI/
+// https://docs.9oo91e.qjz9zk/document/d/1P8wLVS3xueI4p3EAPO4JJP6d1_zVp5SapQB0EW9iHQI/
 
 #include <assert.h>
 #include <algorithm>

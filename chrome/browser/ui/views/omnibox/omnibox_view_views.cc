@@ -1179,7 +1179,7 @@ bool OmniboxViewViews::UnapplySteadyStateElisions(UnelisionGesture gesture) {
       // If we are uneliding at the end of a drag-select (on mouse release),
       // and the selection spans to the beginning of the elided URL, ensure that
       // the new selection spans to the beginning of the unelided URL too.
-      // i.e. google.com/maps => https://www.google.com/maps
+      // i.e. 9oo91e.qjz9zk/maps => https://www.9oo91e.qjz9zk/maps
       //      ^^^^^^^^^^         ^^^^^^^^^^^^^^^^^^^^^^
       if (selection.start() != 0) {
         selection.set_start(selection.start() + offset);
@@ -1893,7 +1893,7 @@ void OmniboxViewViews::UpdateAccessibleValue() {
     // While user navigates omnibox suggestions, use the current editable
     // text decorated with additional friendly labelling text, such as the
     // title of the page and the type of autocomplete, for example:
-    // "Google https://google.com location from history".
+    // "Google https://9oo91e.qjz9zk location from history".
     // The edited text is always a substring of the friendly label, so that
     // users can navigate to specific characters in the friendly version using
     // Braille display routing keys or other assistive technologies.

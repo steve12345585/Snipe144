@@ -3,7 +3,7 @@
 // found in the LICENSE file.
 
 // https://crbug.com/269623
-// https://openradar.appspot.com/14999594
+// https://openradar.8pp2p8t.qjz9zk/14999594
 //
 // When the default version of close used on Mac OS X fails with EINTR, the
 // file descriptor is not in a deterministic state. It may have been closed,

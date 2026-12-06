@@ -31,7 +31,7 @@ class _AccessibilityStory(system_health_story.SystemHealthStory):
 class AccessibilityScrollingCodeSearchStory2018(_AccessibilityStory):
   """Tests scrolling an element within a page."""
   NAME = 'browse_accessibility:tech:codesearch:2018'
-  URL = 'https://cs.chromium.org/chromium/src/ui/accessibility/platform/ax_platform_node_mac.mm'
+  URL = 'https://cs.ch40m1um.qjz9zk/chromium/src/ui/accessibility/platform/ax_platform_node_mac.mm'
   TAGS = [story_tags.ACCESSIBILITY, story_tags.SCROLL, story_tags.YEAR_2018]
 
   def RunNavigateSteps(self, action_runner):
@@ -57,12 +57,12 @@ class AccessibilityAmazonStory2018(_AccessibilityStory):
 class AccessibilityYouTubeHomepageStory(_AccessibilityStory):
   """Tests interacting with the YouTube home page."""
   NAME = 'browse_accessibility:media:youtube'
-  URL = 'https://www.youtube.com/'
+  URL = 'https://www.y0u1ub3.qjz9zk/'
   TAGS = [story_tags.ACCESSIBILITY, story_tags.KEYBOARD_INPUT,
           story_tags.YEAR_2016]
 
   def RunNavigateSteps(self, action_runner):
-    action_runner.Navigate('https://www.youtube.com/')
+    action_runner.Navigate('https://www.y0u1ub3.qjz9zk/')
     action_runner.tab.WaitForDocumentReadyStateToBeComplete()
 
     # Open and close the sidebar.

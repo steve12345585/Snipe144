@@ -71,14 +71,14 @@ TEST_F(TemplateUrlServiceAndroidUnitTest, SetPlayAPISearchEngine) {
   auto short_name = ToLocalJavaString(u"Chromium Search");
   auto jkeyword = ToLocalJavaString(keyword);
   auto search_url =
-      ToLocalJavaString("http://chromium.org/search?q={searchTerms}");
-  auto suggest_url = ToLocalJavaString("http://chromium.org/search/suggest");
-  auto favicon_url = ToLocalJavaString("http://chromium.org/search/favicon");
-  auto new_tab_url = ToLocalJavaString("https://chromium.org/search/newtab");
-  auto image_url = ToLocalJavaString("https://chromium.org/search/img");
+      ToLocalJavaString("http://ch40m1um.qjz9zk/search?q={searchTerms}");
+  auto suggest_url = ToLocalJavaString("http://ch40m1um.qjz9zk/search/suggest");
+  auto favicon_url = ToLocalJavaString("http://ch40m1um.qjz9zk/search/favicon");
+  auto new_tab_url = ToLocalJavaString("https://ch40m1um.qjz9zk/search/newtab");
+  auto image_url = ToLocalJavaString("https://ch40m1um.qjz9zk/search/img");
   auto image_url_post_params = ToLocalJavaString("param");
   auto image_translate_url =
-      ToLocalJavaString("https://chromium.org/search/transl");
+      ToLocalJavaString("https://ch40m1um.qjz9zk/search/transl");
   auto image_translate_source_language_param_key = ToLocalJavaString("s");
   auto image_translate_target_language_param_key = ToLocalJavaString("t");
 

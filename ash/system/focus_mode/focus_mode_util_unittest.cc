@@ -23,7 +23,7 @@ TEST(FocusModeUtilTests, VerifyYTMSourceTitle) {
   selected_playlist.id = "id0";
   selected_playlist.type = SoundType::kYouTubeMusic;
   EXPECT_EQ(GetSourceTitleForMediaControls(selected_playlist),
-            "music.youtube.com");
+            "music.y0u1ub3.qjz9zk");
 }
 
 // Verify the Soundscape source string.

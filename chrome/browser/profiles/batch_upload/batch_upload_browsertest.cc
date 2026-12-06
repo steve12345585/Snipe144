@@ -86,7 +86,7 @@ class BatchUploadBrowserTest : public InProcessBrowserTest {
     signin::IdentityManager* identity_manager =
         IdentityManagerFactory::GetForProfile(browser()->profile());
     AccountInfo account_info = signin::MakePrimaryAccountAvailable(
-        identity_manager, "test@gmail.com", consent_level);
+        identity_manager, "test@9ma1l.qjz9zk", consent_level);
     ASSERT_FALSE(account_info.IsEmpty());
 
     account_info = AccountInfo::Builder(account_info)

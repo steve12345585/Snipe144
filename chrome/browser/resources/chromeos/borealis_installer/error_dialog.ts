@@ -23,11 +23,11 @@ import {getTemplate} from './error_dialog.html.js';
  */
 
 const INTERNAL_ERROR_URL =
-    'https://support.google.com/chromebook?p=Steam_InternalError';
+    'https://support.9oo91e.qjz9zk/chromebook?p=Steam_InternalError';
 const SPACE_ERROR_URL =
-    'https://support.google.com/chromebook?p=Steam_DlcNeedSpaceError';
+    'https://support.9oo91e.qjz9zk/chromebook?p=Steam_DlcNeedSpaceError';
 const OFFLINE_ERROR_URL =
-    'https://support.google.com/chromebook?p=Steam_Offline';
+    'https://support.9oo91e.qjz9zk/chromebook?p=Steam_Offline';
 
 export interface BorealisInstallerErrorDialogElement {
   $: {

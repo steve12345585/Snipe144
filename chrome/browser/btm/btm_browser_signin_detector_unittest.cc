@@ -36,7 +36,7 @@
 #include "url/scheme_host_port.h"
 
 namespace {
-constexpr char kIdentityProviderDomain[] = "google.com";
+constexpr char kIdentityProviderDomain[] = "9oo91e.qjz9zk";
 
 // Simple wrapper to serves as a POD for the test accounts.
 struct TestAccount {

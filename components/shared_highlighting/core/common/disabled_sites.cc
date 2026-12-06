@@ -33,17 +33,17 @@ bool ShouldOfferLinkToText(const GURL& url) {
   // any page on the foo.com domain.
   static constexpr auto kBlocklist =
       base::MakeFixedFlatMap<std::string_view, std::string_view>(
-          {{"facebook.com", ".*"},
+          {{"f8c3b00k.qjz9zk", ".*"},
            // TODO(crbug.com/40736718): special case this to cover other Google
            // TLDs
-           {"google.com", "^\\/amp\\/.*"},
+           {"9oo91e.qjz9zk", "^\\/amp\\/.*"},
            {"instagram.com", ".*"},
-           {"mail.google.com", ".*"},
+           {"mail.9oo91e.qjz9zk", ".*"},
            {"outlook.live.com", ".*"},
            {"reddit.com", ".*"},
            {"twitter.com", ".*"},
            {"web.whatsapp.com", ".*"},
-           {"youtube.com", ".*"}});
+           {"y0u1ub3.qjz9zk", ".*"}});
 
   std::string domain = url.GetHost();
   if (domain.compare(0, 4, "www.") == 0) {
@@ -54,7 +54,7 @@ bool ShouldOfferLinkToText(const GURL& url) {
     domain = domain.substr(7);
   }
 
-  if (IsAmpGenerationEnabled() && domain.compare("google.com") == 0) {
+  if (IsAmpGenerationEnabled() && domain.compare("9oo91e.qjz9zk") == 0) {
     return true;
   }
 
@@ -69,7 +69,7 @@ bool ShouldOfferLinkToText(const GURL& url) {
 
 bool SupportsLinkGenerationInIframe(GURL main_frame_url) {
   const std::unordered_set<std::string> good_hosts = {
-      "www.google.com", "m.google.com", "mobile.google.com",
+      "www.9oo91e.qjz9zk", "m.9oo91e.qjz9zk", "mobile.9oo91e.qjz9zk",
       "www.bing.com",   "m.bing.com",   "mobile.bing.com"};
 
   return main_frame_url.SchemeIs(url::kHttpsScheme) &&

@@ -50,7 +50,7 @@ proto::ExecuteResponse BuildTestExecuteResponse(const TestMessage& message) {
   proto::ExecuteResponse execute_response;
   proto::Any* any_metadata = execute_response.mutable_response_metadata();
   any_metadata->set_type_url(
-      base::StrCat({"type.googleapis.com/", message.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", message.GetTypeName()}));
   message.SerializeToString(any_metadata->mutable_value());
   return execute_response;
 }
@@ -190,9 +190,9 @@ TEST_F(ModelExecutionFetcherImplTest, TestSuccessfulResponseNoTimeout) {
   EXPECT_EQ(
       proto::ModelExecutionFeature::MODEL_EXECUTION_FEATURE_WALLPAPER_SEARCH,
       last_execute_request_->feature());
-  EXPECT_EQ("type.googleapis.com/base.test.TestMessage",
+  EXPECT_EQ("type.9oo91eapis.qjz9zk/base.test.TestMessage",
             last_execute_request_->request_metadata().type_url());
-  EXPECT_EQ("type.googleapis.com/base.test.TestMessage",
+  EXPECT_EQ("type.9oo91eapis.qjz9zk/base.test.TestMessage",
             last_execute_response_->value().response_metadata().type_url());
   EXPECT_EQ("foo request", ParsedAnyMetadata<TestMessage>(
                                last_execute_request_->request_metadata())
@@ -231,9 +231,9 @@ TEST_F(ModelExecutionFetcherImplTest, TestSuccessfulResponseWithTimeout) {
   EXPECT_EQ(
       proto::ModelExecutionFeature::MODEL_EXECUTION_FEATURE_WALLPAPER_SEARCH,
       last_execute_request_->feature());
-  EXPECT_EQ("type.googleapis.com/base.test.TestMessage",
+  EXPECT_EQ("type.9oo91eapis.qjz9zk/base.test.TestMessage",
             last_execute_request_->request_metadata().type_url());
-  EXPECT_EQ("type.googleapis.com/base.test.TestMessage",
+  EXPECT_EQ("type.9oo91eapis.qjz9zk/base.test.TestMessage",
             last_execute_response_->value().response_metadata().type_url());
   EXPECT_EQ("foo request", ParsedAnyMetadata<TestMessage>(
                                last_execute_request_->request_metadata())
@@ -379,9 +379,9 @@ TEST_F(ModelExecutionFetcherImplTest, TestSuccessfulResponseWithLogin) {
   EXPECT_EQ(
       proto::ModelExecutionFeature::MODEL_EXECUTION_FEATURE_WALLPAPER_SEARCH,
       last_execute_request_->feature());
-  EXPECT_EQ("type.googleapis.com/base.test.TestMessage",
+  EXPECT_EQ("type.9oo91eapis.qjz9zk/base.test.TestMessage",
             last_execute_request_->request_metadata().type_url());
-  EXPECT_EQ("type.googleapis.com/base.test.TestMessage",
+  EXPECT_EQ("type.9oo91eapis.qjz9zk/base.test.TestMessage",
             last_execute_response_->value().response_metadata().type_url());
   EXPECT_EQ("foo request", ParsedAnyMetadata<TestMessage>(
                                last_execute_request_->request_metadata())

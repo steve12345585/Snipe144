@@ -805,7 +805,7 @@ gfx::Size BubbleDialogDelegate::GetMaxAvailableScreenSpaceToPlaceBubble(
     BubbleBorder::Arrow arrow,
     bool adjust_if_offscreen,
     BubbleFrameView::PreferredArrowAdjustment arrow_adjustment) {
-  // TODO(sanchit.abrol@microsoft.com): Implement for other arrows.
+  // TODO(sanchit.abrol@m1cr050ft.qjz9zk): Implement for other arrows.
   DCHECK(arrow == BubbleBorder::TOP_LEFT || arrow == BubbleBorder::TOP_RIGHT ||
          arrow == BubbleBorder::BOTTOM_RIGHT ||
          arrow == BubbleBorder::BOTTOM_LEFT);

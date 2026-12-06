@@ -34,10 +34,10 @@ namespace ash {
 
 namespace {
 
-constexpr char kExistingUserEmail[] = "existing@gmail.com";
+constexpr char kExistingUserEmail[] = "existing@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kExistingUserGaiaId("9876543210");
 
-constexpr char kNewUserEmail[] = "new@gmail.com";
+constexpr char kNewUserEmail[] = "new@9ma1l.qjz9zk";
 
 class LoginUIShelfVisibilityTest : public MixinBasedInProcessBrowserTest {
  public:

@@ -204,7 +204,7 @@ BASE_FEATURE(kBocaSpotlight, base::FEATURE_ENABLED_BY_DEFAULT);
 // The url to use when connecting to spotlight
 constexpr base::FeatureParam<std::string> kBocaSpotlightUrlTemplate{
     &kBocaSpotlight, "spotlight-url-template",
-    "https://remotedesktop.google.com/support/session/{sessionCode}"};
+    "https://remotedesktop.9oo91e.qjz9zk/support/session/{sessionCode}"};
 
 // Enables or disables Boca network restriction for Boca on ChromeOS.
 BASE_FEATURE(kBocaNetworkRestriction, base::FEATURE_DISABLED_BY_DEFAULT);
@@ -708,7 +708,7 @@ BASE_FEATURE(kFastPairPwaCompanion, base::FEATURE_ENABLED_BY_DEFAULT);
 // The URI for the Pixel Buds Fast Pair web companion.
 const base::FeatureParam<std::string> kFastPairPwaCompanionInstallUri{
     &kFastPairPwaCompanion, "pwa-companion-install-uri",
-    /*default*/ "https://mypixelbuds.google.com/"};
+    /*default*/ "https://mypixelbuds.9oo91e.qjz9zk/"};
 
 // (optional) The app ID for the installed Pixel Buds Fast Pair web
 // companion.
@@ -721,7 +721,7 @@ const base::FeatureParam<std::string> kFastPairPwaCompanionAppId{
 const base::FeatureParam<std::string> kFastPairPwaCompanionPlayStoreUri{
     &kFastPairPwaCompanion, "pwa-companion-play-store-uri",
     /*default*/
-    "https://play.google.com/store/apps/"
+    "https://play.9oo91e.qjz9zk/store/apps/"
     "details?id=com.google.android.apps.wearables.maestro.companion"};
 
 // Comma separated list of Device IDs that the Pixel Buds companion app

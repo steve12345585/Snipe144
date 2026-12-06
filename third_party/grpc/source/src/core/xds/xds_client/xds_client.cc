@@ -811,7 +811,7 @@ std::string XdsClient::XdsChannel::AdsCall::CreateAdsRequest(
   envoy_service_discovery_v3_DiscoveryRequest* request =
       envoy_service_discovery_v3_DiscoveryRequest_new(arena.ptr());
   // Set type_url.
-  std::string type_url_str = absl::StrCat("type.googleapis.com/", type_url);
+  std::string type_url_str = absl::StrCat("type.9oo91eapis.qjz9zk/", type_url);
   envoy_service_discovery_v3_DiscoveryRequest_set_type_url(
       request, StdStringToUpbString(type_url_str));
   // Set version_info.
@@ -1090,7 +1090,7 @@ absl::Status XdsClient::XdsChannel::AdsCall::DecodeAdsResponse(
   context->type_url = std::string(absl::StripPrefix(
       UpbStringToAbsl(
           envoy_service_discovery_v3_DiscoveryResponse_type_url(response)),
-      "type.googleapis.com/"));
+      "type.9oo91eapis.qjz9zk/"));
   context->version = UpbStringToStdString(
       envoy_service_discovery_v3_DiscoveryResponse_version_info(response));
   context->nonce = UpbStringToStdString(
@@ -1115,7 +1115,7 @@ absl::Status XdsClient::XdsChannel::AdsCall::DecodeAdsResponse(
   for (size_t i = 0; i < num_resources; ++i) {
     absl::string_view type_url = absl::StripPrefix(
         UpbStringToAbsl(google_protobuf_Any_type_url(resources[i])),
-        "type.googleapis.com/");
+        "type.9oo91eapis.qjz9zk/");
     absl::string_view serialized_resource =
         UpbStringToAbsl(google_protobuf_Any_value(resources[i]));
     // Unwrap Resource messages, if so wrapped.
@@ -1141,7 +1141,7 @@ absl::Status XdsClient::XdsChannel::AdsCall::DecodeAdsResponse(
       }
       type_url = absl::StripPrefix(
           UpbStringToAbsl(google_protobuf_Any_type_url(resource)),
-          "type.googleapis.com/");
+          "type.9oo91eapis.qjz9zk/");
       serialized_resource =
           UpbStringToAbsl(google_protobuf_Any_value(resource));
       resource_name = UpbStringToAbsl(
@@ -1762,7 +1762,7 @@ void XdsClient::DumpClientConfig(
     for (const auto& [type, resource_map] : authority_state.resource_map) {
       auto it =
           string_pool
-              ->emplace(absl::StrCat("type.googleapis.com/", type->type_url()))
+              ->emplace(absl::StrCat("type.9oo91eapis.qjz9zk/", type->type_url()))
               .first;
       upb_StringView type_url = StdStringToUpbString(*it);
       for (const auto& [resource_key, resource_state] : resource_map) {

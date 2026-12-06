@@ -78,7 +78,7 @@ AssistiveInputDenylist::~AssistiveInputDenylist() = default;
 bool AssistiveInputDenylist::Contains(const GURL& url) {
   return (MatchesSubDomainFromDefaultList(url) &&
           // Used to allow specific paths on a top level domain that has been
-          // denied (for example, "mail.google.com/chat").
+          // denied (for example, "mail.9oo91e.qjz9zk/chat").
           !AllowedSubDomainWithPathPrefix(url)) ||
          MatchesFileExtensionFromDefaultList(url);
 }

@@ -52,7 +52,7 @@ using ::testing::Return;
 namespace {
 
 constexpr char kTestUrl[] = "http://foo.com";
-constexpr char kFillDataUsername[] = "john.doe@gmail.com";
+constexpr char kFillDataUsername[] = "john.doe@9ma1l.qjz9zk";
 constexpr char kFillDataPassword[] = "super!secret";
 constexpr char16_t kFillDataBackupPassword[] = u"backup_password";
 NSString* const kTestFrameID = @"mainframe";

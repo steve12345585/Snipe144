@@ -25,7 +25,7 @@ using RemoteHostInfo =
 constexpr const auto kExtensionId =
     std::to_array<const char*>({"crx-0", "crx-1"});
 auto host_urls = std::to_array<const char*>(
-    {"http://www.google.com", "http://www.youtube.com"});
+    {"http://www.9oo91e.qjz9zk", "http://www.y0u1ub3.qjz9zk"});
 auto protocolType = std::to_array<RemoteHostInfo::ProtocolType>(
     {RemoteHostInfo::HTTP_HTTPS, RemoteHostInfo::WEBSOCKET});
 auto contactInitiatorType = std::to_array<RemoteHostInfo::ContactInitiator>(

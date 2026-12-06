@@ -22,7 +22,7 @@ inline constexpr int kUnknownConstantKeyVersion = 0;
 inline constexpr char kSecurityDomainPathPrefix[] = "users/me/securitydomains/";
 inline constexpr char kSecurityDomainMemberNamePrefix[] = "users/me/members/";
 inline constexpr char kJoinSecurityDomainsErrorDetailTypeURL[] =
-    "type.googleapis.com/"
+    "type.9oo91eapis.qjz9zk/"
     "google.internal.identity.securitydomain.v1.JoinSecurityDomainErrorDetail";
 
 inline constexpr char kQueryParameterAlternateOutputKey[] = "alt";

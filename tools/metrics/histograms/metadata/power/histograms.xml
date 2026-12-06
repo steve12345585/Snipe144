@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Power histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -271,9 +271,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PerformanceMonitor.AverageCPU9.Total{UsageScenario}"
     units="1/100 %" expires_after="2026-04-26">
-  <owner>fdoray@chromium.org</owner>
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     See definition of PerformanceClass.AverageCPU9.ProcessName. This is recorded
     every 2 minutes for {UsageScenario} (see go/chrome_power_use_per_scenario).
@@ -283,9 +283,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PerformanceMonitor.AverageCPU9.{ProcessName}" units="1/100 %"
     expires_after="2026-04-26">
-  <owner>fdoray@chromium.org</owner>
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Sum of the average CPU utilization of each process of the type
     {ProcessName}, read out at each two-minute interval. The utilization is in
@@ -305,8 +305,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PerformanceMonitor.HasPreciseCPUUsage" enum="Boolean"
     expires_after="2022-09-30">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether or not the CPU supports constant rate TSC, which allows a
     more precise calculation of the CPU usage of a process. Recorded during
@@ -318,8 +318,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PerformanceMonitor.IdleWakeups2.Total{UsageScenario}"
     units="WakeupsPerSecond" expires_after="2026-05-10">
-  <owner>olivierli@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     See definition of PerformanceMonitor.IdleWakeups2.ProcessName. This is
     recorded every 2 minutes for {UsageScenario} (see
@@ -330,8 +330,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PerformanceMonitor.IdleWakeups2.{ProcessName}"
     units="WakeupsPerSecond" expires_after="2025-04-13">
-  <owner>olivierli@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The sum of the average CPU idle wakeups per second of each process of the
     type {ProcessName}, sampled every two minutes.
@@ -349,8 +349,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="PerformanceMonitor.PackageExitIdleWakeups2.Total{UsageScenario}"
     units="WakeupsPerSecond" expires_after="2025-08-24">
-  <owner>olivierli@chromium.org</owner>
-  <owner>catan-team@chromium.orgg</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zkg</owner>
   <summary>
     See definition of PerformanceMonitor.PackageExitIdleWakeups2.ProcessName.
     This is recorded every 2 minutes for {UsageScenario} (see
@@ -361,8 +361,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PerformanceMonitor.PackageExitIdleWakeups2.{ProcessName}"
     units="WakeupsPerSecond" expires_after="2025-06-22">
-  <owner>olivierli@chromium.org</owner>
-  <owner>catan-team@chromium.orgg</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zkg</owner>
   <summary>
     (Mac only) The sum of the average package exit idle wakeups per second of
     each process of the type {ProcessName}, sampled every two minutes. This is a
@@ -382,8 +382,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="PerformanceMonitor.UsageScenario.LongInterval"
     enum="PerformanceMonitor.UsageScenario.LongInterval"
     expires_after="2026-05-24">
-  <owner>olivierli@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Record the usage scenario that applies to the last 2 mins of Chrome use.
     Recorded every two minutes on a timer. For more information on user
@@ -397,8 +397,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.AdaptiveChargingBatteryPercentageOnUnplug{AdaptiveChargingType}"
     units="%" expires_after="2023-07-30">
-  <owner>dbasehore@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>dbasehore@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The battery percentage of the system when the AC charger is unplugged. This
     metric is recorded upon unplug of an AC charger, unless the system is
@@ -423,8 +423,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.AdaptiveChargingDelayDelta.{AdaptiveChargingState}.{OnTimeStatus}"
     units="minutes" expires_after="2026-04-26">
-  <owner>dbasehore@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>dbasehore@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The difference between the correct delay time and the actual delay time for
     Adaptive Charging, as computed by (correct delay - actual delay) in minutes.
@@ -463,8 +463,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.AdaptiveChargingMinutes.{ReportType}" units="minutes"
     expires_after="2026-05-03">
-  <owner>dbasehore@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>dbasehore@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Total time, in minutes, for Adaptive Charging. This metric is recorded upon
     unplug unplug of an AC charger, if the hold percent (the battery charge %
@@ -482,8 +482,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.AdaptiveChargingMinutesDelta.{AdaptiveChargingState}.{OnTimeStatus}"
     units="minutes" expires_after="2023-06-13">
-  <owner>dbasehore@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>dbasehore@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The difference, in minutes, between when the AC charger is unplugged and
     when it was predicted to be unplugged by the Adaptive Charging feature.
@@ -519,8 +519,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.AdaptiveChargingMinutesFullOnAC.{AdaptiveChargingState}"
     units="minutes" expires_after="2023-10-26">
-  <owner>dbasehore@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>dbasehore@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     This shows the time spent fully charged while on AC in minutes.
 
@@ -543,8 +543,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.AdaptiveChargingMinutesToFull{AdaptiveChargingType}"
     units="minutes" expires_after="2023-07-30">
-  <owner>dbasehore@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>dbasehore@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes to fully charge from the Adaptive Charging hold percent
     (the battery charge % that we delay charging at). This is recorded to make
@@ -567,8 +567,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.AmbientLightOnResume" units="lux"
     expires_after="2026-04-26">
-  <owner>bkersten@chromium.org</owner>
-  <owner>slangley@chromium.org</owner>
+  <owner>bkersten@ch40m1um.qjz9zk</owner>
+  <owner>slangley@ch40m1um.qjz9zk</owner>
   <summary>
     The Ambient Light Sensor reading sampled on resume from suspend. Only
     applicable to Chrome OS.
@@ -577,9 +577,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.AvgCpuLoad.{ProcessType}" units="%"
     expires_after="2026-04-19">
-  <owner>eseckler@chromium.org</owner>
-  <owner>khokhlov@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>eseckler@ch40m1um.qjz9zk</owner>
+  <owner>khokhlov@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Records the average CPU load caused by the corresponding process over the
     last 30 (or more) seconds. Emitted at the end of each such period, so not
@@ -596,9 +596,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BacklightLevel{PrivacyScreenState}{PowerSource}"
     units="%" expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>mqg@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>mqg@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The level of the backlight as a percentage {PrivacyScreenState} when the
     device is {PowerSource}. Sampled every 30 seconds. Chrome OS only.
@@ -620,8 +620,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryCapacity.{BatteryCapacityType}" units="mWh"
     expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS {BatteryCapacityType} battery capacity in milliwatt-hours.
   </summary>
@@ -630,8 +630,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryChargeHealth" units="%"
     expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS battery charge health percentage. Sampled once when device starts
     charging.
@@ -640,8 +640,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeGranularityAvailable"
     enum="BooleanAvailable" expires_after="2024-02-11">
-  <owner>pmonette@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The availability of the battery discharge granularity. If true,
     Power.BatteryDischargeGranularity is reported for this client.
@@ -658,8 +658,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeGranularityIsOrdered"
     enum="BooleanOrdered" expires_after="2024-02-11">
-  <owner>pmonette@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     Reports if the battery discharge granularities are ordered according to the
     MSDN documentation.
@@ -673,8 +673,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeGranularityMilliwattHours2"
     units="milliwatt-hours" expires_after="2024-04-28">
-  <owner>pmonette@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The granularity of the battery discharge rate value as reported by the
     operating system, if available. Always the most coarse granularity among all
@@ -692,8 +692,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeGranularityRelative2"
     units="hundredth of a percent" expires_after="2024-02-11">
-  <owner>pmonette@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The granularity of the battery discharge rate value as reported by the
     operating system, if available. Always the most coarse granularity among all
@@ -711,8 +711,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeMode5.TenMinutes"
     enum="BatteryDischargeMode" expires_after="2024-03-31">
-  <owner>pmonette@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     Battery discharge mode describing whether
     Power.BatteryDischargeRateMilliwatts6.TenMinutes could be reported, and why.
@@ -725,8 +725,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeMode5{UsageScenario}{IntervalType}"
     enum="BatteryDischargeMode" expires_after="2026-05-03">
-  <owner>etiennep@chromium.org</owner>
-  <owner>olivierli@chromium.org</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
   <summary>
     Battery discharge mode describing whether
     Power.BatteryDischargeRateMilliwatts6 could be reported, and why.
@@ -745,8 +745,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeRate" units="mW"
     expires_after="2026-05-24">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS battery discharge rate in mW sampled every 30 seconds while the
     device runs on battery.
@@ -755,8 +755,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeRateMilliwatts6.TenMinutes"
     units="milliwatts" expires_after="2026-05-03">
-  <owner>pmonette@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     Battery discharge in milliwatts over a 10 minutes interval. Windows only.
 
@@ -772,9 +772,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.BatteryDischargeRateMilliwatts6{UsageScenario}{IntervalType}{BatterySaverMode}"
     units="milliwatts" expires_after="2026-04-26">
-  <owner>etiennep@chromium.org</owner>
-  <owner>olivierli@chromium.org</owner>
-  <owner>lgrey@chromium.org</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>lgrey@ch40m1um.qjz9zk</owner>
   <summary>
     Battery discharge in milliwatts over a 1 minute interval.
 
@@ -799,8 +799,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.BatteryDischargeRatePreciseMilliwatts{UsageScenario}{IntervalType}{BatterySaverMode}"
     units="milliwatts" expires_after="2026-04-26">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Battery discharge in milliwatts, example: - Used capacity at the beginning
     of the interval: 1000 mWh; - Used capacity at the end of the interval: 1010
@@ -828,9 +828,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.BatteryDischargeRateRelative5{UsageScenario}{IntervalType}{BatterySaverMode}"
     units="hundredth of percent" expires_after="2026-04-26">
-  <owner>etiennep@chromium.org</owner>
-  <owner>olivierli@chromium.org</owner>
-  <owner>lgrey@chromium.org</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>lgrey@ch40m1um.qjz9zk</owner>
   <summary>
     Battery discharge rate per minute, with 1/10000 of full charge resolution,
     example: - Battery capacity = 4000 mAh; - Battery charge at the beginning of
@@ -856,8 +856,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryDischargeRateWhileSuspended" units="mW"
     expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS battery discharge rate in mW while the system was suspended,
     sampled at resume. Only reported if the system was on battery power both
@@ -869,8 +869,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryLife.Detail.RollingAverage.{BatteryCapacityType}"
     units="minute" expires_after="2026-02-22">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     ChromeOS rolling average of the battery life while in active state, measured
     in minutes using the {BatteryCapacityType}.
@@ -886,8 +886,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryLife.Detail.{BatteryCapacityType}" units="minute"
     expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS battery life while in active state, measured in minutes using the
     {BatteryCapacityType}.
@@ -904,8 +904,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryLife.RollingAverage.{BatteryCapacityType}"
     units="minute" expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     ChromeOS rolling average of the battery life while in active state, measured
     in minutes using the {BatteryCapacityType}.
@@ -918,8 +918,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryLife.{BatteryCapacityType}" units="minute"
     expires_after="2026-04-26">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS battery life while in active state, measured in minutes using the
     {BatteryCapacityType}.
@@ -933,8 +933,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryLifeWhileSuspended.{BatteryCapacityType}"
     units="hour" expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS battery life while suspended, measured in hours using the
     {BatteryCapacityType}.
@@ -946,8 +946,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Power.BatteryPercentDrop" units="%" expires_after="2025-08-24">
-  <owner>ryansturm@chromium.org</owner>
-  <owner>tbansal@chromium.org</owner>
+  <owner>ryansturm@ch40m1um.qjz9zk</owner>
+  <owner>tbansal@ch40m1um.qjz9zk</owner>
   <summary>
     The drop in battery since the last operating system battery update as a
     percent of total device battery. If the drop is not a round percentage
@@ -962,8 +962,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatteryRemainingWhenChargeStarts" units="%"
     expires_after="2026-03-08">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS remaining battery charge as percent of the maximum battery charge,
     sampled when charging starts.
@@ -975,8 +975,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.BatterySaver.UserBrightenedSec" units="seconds"
     expires_after="2026-05-17">
-  <owner>zactu@google.com</owner>
-  <owner>chromeos-bsm@google.com</owner>
+  <owner>zactu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-bsm@9oo91e.qjz9zk</owner>
   <summary>
     ChromeOS time from Battery Saver activation that it took the user to
     increase the backlight brightness above what Battery Saver set.
@@ -985,9 +985,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.ConnectedChargingPorts"
     enum="PowerConnectedChargingPorts" expires_after="2026-04-10">
-  <owner>bleung@chromium.org</owner>
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>bleung@ch40m1um.qjz9zk</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Connected charging ports on Chrome OS. A sample is reported every time that
     the power manager polls sysfs (typically every 30 seconds). Ordinals are
@@ -1005,9 +1005,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.CpuTimeSecondsPerProcessType" enum="ProcessType2"
     expires_after="2026-05-24">
-  <owner>eseckler@chromium.org</owner>
-  <owner>skyostil@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>eseckler@ch40m1um.qjz9zk</owner>
+  <owner>skyostil@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Total seconds of CPU time consumed by Chrome, split by process type.
     Currently only implemented on Android. For every second of CPU time consumed
@@ -1023,9 +1023,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.CpuTimeSecondsPerProcessType.{Visibility}"
     enum="ProcessType2" expires_after="2026-05-03">
-  <owner>eseckler@chromium.org</owner>
-  <owner>skyostil@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>eseckler@ch40m1um.qjz9zk</owner>
+  <owner>skyostil@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Total seconds of CPU time consumed by Chrome/WebView in the {Visibility}
     state, split by process type. Currently only implemented on Android. For
@@ -1047,9 +1047,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.CpuTimeSecondsPerThreadType.{ProcessType}"
     enum="CpuTimeMetricsThreadType" expires_after="2026-04-19">
-  <owner>eseckler@chromium.org</owner>
-  <owner>skyostil@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>eseckler@ch40m1um.qjz9zk</owner>
+  <owner>skyostil@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Total seconds of CPU time consumed by Chrome's {ProcessType} process, split
     by thread type. Currently only implemented on Android. For every second of
@@ -1074,9 +1074,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.CpuTimeSecondsPerThreadType.{ProcessType}.{Visibility}"
     enum="CpuTimeMetricsThreadType" expires_after="2026-04-19">
-  <owner>eseckler@chromium.org</owner>
-  <owner>mthiesse@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>eseckler@ch40m1um.qjz9zk</owner>
+  <owner>mthiesse@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Total seconds of CPU time consumed by Chrome's {ProcessType} process, split
     by thread type and process visibility. Currently only implemented on
@@ -1107,9 +1107,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.DarkMode{prefers-color-scheme}.InferredDarkPageColorScheme"
     enum="BooleanIsDarkColorScheme" expires_after="2023-09-24">
-  <owner>michaelbai@chromium.org</owner>
-  <owner>pdr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>michaelbai@ch40m1um.qjz9zk</owner>
+  <owner>pdr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the primary main document has an inferred dark color scheme. Emitted
     each time WebContents infers a new non-empty color scheme.
@@ -1122,8 +1122,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.DarkResumeWakeDurationMs" units="ms"
     expires_after="2026-04-10">
-  <owner>mka@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>mka@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time a system spent awake every time it woke up in dark
     resume.
@@ -1135,8 +1135,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.DarkResumeWakeDurationMs.Other" units="ms"
     expires_after="2026-04-10">
-  <owner>mka@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>mka@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time a system spent awake every time it woke up in dark resume
     triggered by an unknown or unsupported wake trigger.
@@ -1148,8 +1148,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.DarkResumeWakeDurationMs.WiFi.Disconnect" units="ms"
     expires_after="2026-04-10">
-  <owner>mka@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>mka@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time a system spent awake every time it woke up in dark resume
     triggered by a WiFi disconnect.
@@ -1161,8 +1161,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.DarkResumeWakeDurationMs.WiFi.Pattern" units="ms"
     expires_after="2026-04-10">
-  <owner>mka@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>mka@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time a system spent awake every time it woke up in dark resume
     triggered by a WiFi packet pattern match.
@@ -1174,8 +1174,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.DarkResumeWakeDurationMs.WiFi.SSID" units="ms"
     expires_after="2026-04-10">
-  <owner>mka@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>mka@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time a system spent awake every time it woke up in dark resume
     triggered by a net detect SSID match.
@@ -1187,8 +1187,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.DarkResumeWakeupsPerHour" units="units"
     expires_after="2025-08-24">
-  <owner>mka@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>mka@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The number of times a system woke up in dark resume in an hour. Note that
     this value is scaled up or down to an hour based on the amount of time the
@@ -1202,8 +1202,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.DimEvent{PowerSource}" enum="PowerDimEvent"
     expires_after="2026-03-01">
-  <owner>mqg@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
+  <owner>mqg@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
   <summary>
     The dimming events inside power_manager.metrics.DimEvent, recorded when a
     quick-dim/standard-dim starts or ends. The device is on {PowerSource} when
@@ -1217,8 +1217,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.DisplayAfterResumeDurationMs{PowerSource}" units="ms"
     expires_after="2026-05-17">
-  <owner>mhiramat@google.com</owner>
-  <owner>cros-suspend-resume@google.com</owner>
+  <owner>mhiramat@9oo91e.qjz9zk</owner>
+  <owner>cros-suspend-resume@9oo91e.qjz9zk</owner>
   <summary>
     The time that the user process took to display UI on the Chrome OS device
     from suspend-to-RAM and suspend-to-Disk state, which starts when user
@@ -1234,8 +1234,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.FirmwareResumeTimeOnAC" units="ms"
     expires_after="2022-03-31">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The time that the firmware took to resume the Chrome OS device from
     suspend-to-RAM state when running on AC at pre-suspend time.
@@ -1244,8 +1244,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.FirmwareResumeTimeOnBattery" units="ms"
     expires_after="2022-03-31">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The time that the firmware took to resume the Chrome OS device from
     suspend-to-RAM state when running on battery at pre-suspend time.
@@ -1257,10 +1257,10 @@ chromium-metrics-reviews@google.com.
     units="uAh" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>eseckler@chromium.org</owner>
-  <owner>khokhlov@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>eseckler@ch40m1um.qjz9zk</owner>
+  <owner>khokhlov@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Periodically samples the battery capacity drained while Chrome is a
@@ -1314,9 +1314,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.ForegroundBatteryDrain.30Seconds{Exclusive}" units="uAh"
     expires_after="2026-05-24">
-  <owner>eseckler@chromium.org</owner>
-  <owner>skyostil@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>eseckler@ch40m1um.qjz9zk</owner>
+  <owner>skyostil@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Periodically samples the battery capacity drained while Chrome is a
     foreground app and the device is on battery power. Sampled every 30 seconds
@@ -1346,8 +1346,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.ForegroundBatteryDrainPerScenario.30Seconds{Exclusive}{LoadingScenario}{InputScenario}"
     units="uAh" expires_after="2026-03-26">
-  <owner>kraskevich@google.com</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>kraskevich@9oo91e.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Similar to Power.ForegroundBatteryDrain.30Seconds, with additional Chrome
     usage scenario classification: {LoadingScenario} and {InputScenario}.
@@ -1360,9 +1360,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.ForegroundBatteryDrain{Exclusive}" units="0.1 mAh"
     expires_after="2026-05-24">
-  <owner>eseckler@chromium.org</owner>
-  <owner>skyostil@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>eseckler@ch40m1um.qjz9zk</owner>
+  <owner>skyostil@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Records a sample for every 0.1 milliampere-hours of battery capacity that
     are drained while Chrome is a foreground app and the device is on battery
@@ -1390,15 +1390,15 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Power.ForegroundEnergyConsumedPerScenario.30Seconds{Exclusive}{LoadingScenario}{InputScenario}{Subsystem}"
     units="uWh" expires_after="2026-04-15">
-  <owner>kraskevich@google.com</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>kraskevich@9oo91e.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Similar to Power.ForegroundBatteryDrain.30Seconds, with additional Chrome
     usage scenario classification: {LoadingScenario} and {InputScenario}, and
     device's subsystem classification: {Subsystem} {Exclusive}
 
     This metric uses a more accurate (but less widely supported) underlying API
-    https://developer.android.com/reference/android/os/health/SystemHealthManager.
+    https://developer.8n6r01d.qjz9zk/reference/android/os/health/SystemHealthManager.
 
     The reported value is energy consumed during the 30s interval in
     microwatt-hours.
@@ -1411,8 +1411,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.HasPreciseBatteryDischargeGranularity" enum="Boolean"
     expires_after="2024-02-11">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether or not the reporting client has a battery discharge
     granularity less or equal to 17 mWh, which is the threshold to report the
@@ -1429,8 +1429,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.IdleTimeAfterDimOnAC" units="ms"
     expires_after="2022-04-24">
-  <owner>tbroch@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS user idle time since the screen dimmed sampled when the user
     becomes active again if the device runs on AC.
@@ -1439,8 +1439,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.IdleTimeAfterDimOnBattery" units="ms"
     expires_after="2022-04-17">
-  <owner>tbroch@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS user idle time since the screen dimmed sampled when the user
     becomes active again if the device runs on battery.
@@ -1449,8 +1449,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.IdleTimeAfterScreenOffOnAC" units="ms"
     expires_after="2022-05-01">
-  <owner>tbroch@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS user idle time since the screen turned off sampled when the user
     becomes active again if the device runs on AC.
@@ -1459,8 +1459,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.IdleTimeAfterScreenOffOnBattery" units="ms"
     expires_after="2022-04-17">
-  <owner>tbroch@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS user idle time since the screen turned off sampled when the user
     becomes active again if the device runs on battery.
@@ -1468,8 +1468,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Power.IdleTimeOnAC" units="ms" expires_after="2022-04-24">
-  <owner>tbroch@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS user idle time sampled when the user becomes active again if the
     device runs on AC.
@@ -1477,8 +1477,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Power.IdleTimeOnBattery" units="ms" expires_after="2021-10-17">
-  <owner>tbroch@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS user idle time sampled when the user becomes active again if the
     device runs on battery.
@@ -1487,8 +1487,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.IOPMPowerSource.SamplingEventDelta" units="ms"
     expires_after="2024-04-28">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time between each IOPMPowerSource event. The recorded value is
     clamped between 55 seconds and 65 seconds for maximum precision around the
@@ -1498,8 +1498,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.IOPMPowerSource.SamplingEventDelta.MediumTimes"
     units="ms" expires_after="2024-03-17">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time between each IOPMPowerSource event. The recorded value is
     not clamped and covers the range from zero seconds to 3 minutes. Only
@@ -1509,10 +1509,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.KernelResumeTimeOnAC" units="ms"
     expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>mhiramat@google.com</owner>
-  <owner>chromeos-platform-power@google.com</owner>
-  <owner>cros-suspend-resume@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>mhiramat@9oo91e.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
+  <owner>cros-suspend-resume@9oo91e.qjz9zk</owner>
   <summary>
     The time that the kernel took to resume the Chrome OS device from
     suspend-to-RAM state when running on AC at pre-suspend time.
@@ -1521,10 +1521,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.KernelResumeTimeOnBattery" units="ms"
     expires_after="2026-12-08">
-  <owner>puthik@chromium.org</owner>
-  <owner>mhiramat@google.com</owner>
-  <owner>chromeos-platform-power@google.com</owner>
-  <owner>cros-suspend-resume@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>mhiramat@9oo91e.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
+  <owner>cros-suspend-resume@9oo91e.qjz9zk</owner>
   <summary>
     The time that the kernel took to resume the Chrome OS device from
     suspend-to-RAM state when running on battery at pre-suspend time.
@@ -1536,10 +1536,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.KernelSuspendTimeOnAC" units="ms"
     expires_after="2026-05-03">
-  <owner>puthik@chromium.org</owner>
-  <owner>mhiramat@google.com</owner>
-  <owner>chromeos-platform-power@google.com</owner>
-  <owner>cros-suspend-resume@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>mhiramat@9oo91e.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
+  <owner>cros-suspend-resume@9oo91e.qjz9zk</owner>
   <summary>
     The time that the kernel took to suspend-to-RAM the Chrome OS device when
     running on AC.
@@ -1551,10 +1551,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.KernelSuspendTimeOnBattery" units="ms"
     expires_after="2026-04-19">
-  <owner>puthik@chromium.org</owner>
-  <owner>mhiramat@google.com</owner>
-  <owner>chromeos-platform-power@google.com</owner>
-  <owner>cros-suspend-resume@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>mhiramat@9oo91e.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
+  <owner>cros-suspend-resume@9oo91e.qjz9zk</owner>
   <summary>
     The time that the kernel took to suspend-to-RAM the Chrome OS device when
     running on battery.
@@ -1566,7 +1566,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.KeyboardBacklightLevel" units="%"
     expires_after="2026-05-03">
-  <owner>tbroch@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
   <summary>
     The level of the keyboard backlight as a percentage. Sampled every 30
     seconds.
@@ -1575,8 +1575,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.LockEvent{PowerSource}" enum="PowerLockEvent"
     expires_after="2026-03-01">
-  <owner>mqg@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
+  <owner>mqg@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
   <summary>
     The lock events inside power_manager.metrics.LockEvent, recorded when a
     quick-lock/standard-lock starts. The device is on {PowerSource} when the
@@ -1590,8 +1590,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.Mac.ThermalState" enum="MacThermalState"
     expires_after="2023-11-30">
-  <owner>lgrey@chromium.org</owner>
-  <owner>olivierli@chromium.org</owner>
+  <owner>lgrey@ch40m1um.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
   <summary>
     Thermal state of the user's machine as reported by macOS's [NSProcessInfo
     thermalState]. Sampled once per minute.
@@ -1600,8 +1600,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.Mac.{PowerConsumptionSources}.{PowerConsumptionTimes}"
     units="mW" expires_after="2025-09-14">
-  <owner>olivierli@chromium.org</owner>
-  <owner>markchang@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>markchang@ch40m1um.qjz9zk</owner>
   <summary>
     Instantaneous power consution in milliwatts, for the system as a whole and
     broken down by component. Only recorded on macOS. Only valid on Intel based
@@ -1632,9 +1632,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PC10inS0ixRuntimeResidencyRate" units="%"
     expires_after="2024-09-22">
-  <owner>skardach@google.com</owner>
-  <owner>svenva@google.com</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>skardach@9oo91e.qjz9zk</owner>
+  <owner>svenva@9oo91e.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Reports the time a Chrome OS device spends in the S0ix idle state while not
     suspended (that is between system resume and suspend events) as a percentage
@@ -1651,9 +1651,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PC10RuntimeResidencyRate" units="%"
     expires_after="2024-09-22">
-  <owner>skardach@google.com</owner>
-  <owner>svenva@google.com</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>skardach@9oo91e.qjz9zk</owner>
+  <owner>svenva@9oo91e.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     Reports the time a Chrome OS device spends in the Package C10 (PC10) idle
     state as a percentage of the time device is not suspended (that is between
@@ -1669,8 +1669,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PeripheralReadErrorLatencyMs" units="ms"
     expires_after="2024-07-07">
-  <owner>skyostil@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>skyostil@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of wall time in milliseconds taken to fail a read of the battery
     capacity of a peripheral.
@@ -1679,8 +1679,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PeripheralReadLatencyMs" units="ms"
     expires_after="2024-07-07">
-  <owner>skyostil@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>skyostil@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of wall time in milliseconds taken to complete a read of the
     battery capacity of a peripheral.
@@ -1689,8 +1689,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PowerButtonAcknowledgmentDelay" units="ms"
     expires_after="M100">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time between the user pressing the power button and Chrome
     acknowledging the button-down event on Chrome OS. Values for this metric are
@@ -1700,15 +1700,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PowerButtonMenuAction" enum="PowerButtonMenuActionType"
     expires_after="2025-04-30">
-  <owner>minch@chromium.org</owner>
-  <owner>xdai@chromium.org</owner>
+  <owner>minch@ch40m1um.qjz9zk</owner>
+  <owner>xdai@ch40m1um.qjz9zk</owner>
   <summary>Actions performed while the power button menu is open.</summary>
 </histogram>
 
 <histogram name="Power.PowerButtonPressed" units="units"
     expires_after="2024-06-30">
-  <owner>emaamari@google.com</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>emaamari@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>
     Indicates a press of the power button, recorded when PowerManagerClient
     receives a signal that the power button was pressed and notifies
@@ -1718,8 +1718,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PowerButtonPressInLaptopMode"
     enum="PowerButtonPressType" expires_after="2025-04-30">
-  <owner>minch@chromium.org</owner>
-  <owner>xdai@chromium.org</owner>
+  <owner>minch@ch40m1um.qjz9zk</owner>
+  <owner>xdai@ch40m1um.qjz9zk</owner>
   <summary>
     Press power button in laptop mode will result in different scenarios
     according to the power button up state. Counts the different power button
@@ -1729,8 +1729,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PowerButtonPressInTabletMode"
     enum="PowerButtonPressType" expires_after="2025-04-30">
-  <owner>minch@chromium.org</owner>
-  <owner>xdai@chromium.org</owner>
+  <owner>minch@ch40m1um.qjz9zk</owner>
+  <owner>xdai@ch40m1um.qjz9zk</owner>
   <summary>
     Press power button in tablet mode will result in different scenarios
     according to the power button up state. Counts the different power button
@@ -1740,9 +1740,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PowerSupplyMaxPower" units="W"
     expires_after="2026-04-10">
-  <owner>bleung@chromium.org</owner>
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>bleung@ch40m1um.qjz9zk</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The maximum power supported by the connected power supply on Chrome OS. A
     sample is reported every time that the power manager polls sysfs (typically
@@ -1755,9 +1755,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PowerSupplyMaxVoltage" units="V"
     expires_after="2026-04-10">
-  <owner>bleung@chromium.org</owner>
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>bleung@ch40m1um.qjz9zk</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The maximum voltage supported by the connected power supply on Chrome OS. A
     sample is reported every time that the power manager polls sysfs (typically
@@ -1770,8 +1770,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PowerSupplyMaxVoltageHPBCharger" units="V"
     expires_after="2026-04-10">
-  <owner>mqg@chromium.org</owner>
-  <owner>chromeos-power-team@google.com</owner>
+  <owner>mqg@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-power-team@9oo91e.qjz9zk</owner>
   <summary>
     The maximum voltage supported by the connected power supply on ChromeOS. A
     sample is reported every time the power manager polls sysfs. Polling occurs
@@ -1786,9 +1786,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.PowerSupplyType" enum="PowerSupplyType"
     expires_after="2026-05-17">
-  <owner>bleung@chromium.org</owner>
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>bleung@ch40m1um.qjz9zk</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The type of the connected power supply on Chrome OS. A sample is reported
     every time that the power manager polls sysfs (typically every 30 seconds)
@@ -1801,7 +1801,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.ShutdownReason" enum="ShutdownReason"
     expires_after="2025-06-08">
-  <owner>tbroch@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
   <summary>
     The reason for the Chrome OS power manager shutting down or rebooting the
     system.
@@ -1810,15 +1810,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.SmartCharging.Messages" enum="SmartChargingMessages"
     expires_after="2026-01-25">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
   <summary>Type of messages that are reported by smart charging.</summary>
 </histogram>
 
 <histogram name="Power.SuspendAttempt" enum="SuspendAttempt"
     expires_after="2026-04-05">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The number of suspend attempts on Chrome OS. Samples are reported before
     each attempt, so this histogram may include cases where the system crashed
@@ -1828,8 +1828,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.SuspendAttemptsBeforeCancel" units="units"
     expires_after="2025-07-13">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The number of suspend attempts performed for a single suspend request (e.g.
     triggered by the lid being closed) that was eventually canceled on Chrome
@@ -1842,8 +1842,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.SuspendAttemptsBeforeSuccess" units="units"
     expires_after="2025-07-13">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The number of suspend attempts performed for a single suspend request (e.g.
     triggered by the lid being closed) that eventually succeeded on Chrome OS.
@@ -1854,9 +1854,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Power.SuspendDelay" units="seconds" expires_after="2025-10-12">
-  <owner>niwa@chromium.org</owner>
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>niwa@ch40m1um.qjz9zk</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time powerd waited until all clients (e.g. Bluetooth Manager)
     to be ready to suspend after receiving a suspend request. The maximum
@@ -1866,8 +1866,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.SuspendJourneyResult" enum="SuspendJourneyResult"
     expires_after="2026-05-03">
-  <owner>eizan@chromium.org</owner>
-  <owner>chromeos-power-team@google.com</owner>
+  <owner>eizan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-power-team@9oo91e.qjz9zk</owner>
   <summary>
     The results of suspend journeys on Chrome OS which might comprise multiple
     suspend attempts. Samples are reported after each journey.
@@ -1876,8 +1876,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.SuspendResult" enum="SuspendResult"
     expires_after="2026-03-29">
-  <owner>puthik@chromium.org</owner>
-  <owner>chromeos-platform-power@google.com</owner>
+  <owner>puthik@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-platform-power@9oo91e.qjz9zk</owner>
   <summary>
     The results of suspend attempts on Chrome OS. Samples are reported after
     each attempt.
@@ -1886,8 +1886,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.SystemHealthManagerError"
     enum="SystemHealthManagerError" expires_after="2026-04-15">
-  <owner>kraskevich@google.com</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>kraskevich@9oo91e.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <summary>
     Records errors for SystemHealthManager API calls.
 
@@ -1898,7 +1898,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.TimeInSuspendAtBoot" units="minutes"
     expires_after="2026-05-03">
-  <owner>tbroch@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS time in minutes spent in suspend-to-RAM mode sampled at boot
     (i.e., the device most likely ran out of battery while in suspend).
@@ -1907,7 +1907,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.TimeInSuspendAtResume" units="minutes"
     expires_after="2026-05-03">
-  <owner>tbroch@chromium.org</owner>
+  <owner>tbroch@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS time in minutes spent in suspend-to-RAM mode sampled at resume.
   </summary>
@@ -1915,9 +1915,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.UserBrightnessAdjustmentsPerSessionOnAC" units="units"
     expires_after="2026-06-01">
-  <owner>amoylan@chromium.org</owner>
-  <owner>alanlxl@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times that the user adjusted the brightness during a session
     when on AC. Values for this metric are clamped to 10k count, so the last
@@ -1927,9 +1927,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.UserBrightnessAdjustmentsPerSessionOnBattery"
     units="units" expires_after="2026-03-29">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times that the user adjusted the brightness during a session
     when on battery. Values for this metric are clamped to 10k count, so the
@@ -1939,8 +1939,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Power.{HpsEvent}.DurationSeconds" units="seconds"
     expires_after="2026-03-01">
-  <owner>mqg@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
+  <owner>mqg@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
   <summary>
     The duration of a {HpsEvent}, recorded on undimming/deferring.
   </summary>
@@ -1958,9 +1958,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.DimImminent.Action" enum="PowerMLDimImminentAction"
     expires_after="2026-03-08">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     What happens when UserActivityManager receives a screen dim imminent
     notification. Only applicable to Chrome OS.
@@ -1969,10 +1969,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.ModelDim.Result" enum="PowerMLFinalResult"
     expires_after="2026-06-01">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     What happens after screen is dimmed following model instruction. Only
     applicable to Chrome OS.
@@ -1981,10 +1981,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.ModelNoDim.Result" enum="PowerMLFinalResult"
     expires_after="2026-06-01">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     What happens after screen dim is deferred following model instruction. Only
     applicable to Chrome OS.
@@ -1993,10 +1993,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.NonModelDim.Result" enum="PowerMLFinalResult"
     expires_after="2026-06-01">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     What happens after screen is dimmed by powerd by ignoring the model
     instruction. Only applicable to Chrome OS.
@@ -2005,8 +2005,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.PreviousEventLogging.Result"
     enum="PowerMLPreviousEventLoggingResult" expires_after="2020-12-13">
-  <owner>napper@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     Status of logging previous idle event after a screen dim imminent signal is
     received. Only applicable to Chrome OS.
@@ -2016,9 +2016,9 @@ chromium-metrics-reviews@google.com.
 <histogram name="PowerML.SmartDimComponent.LoadComponentEvent"
     enum="PowerMLSmartDimComponentLoadComponentEvent"
     expires_after="2026-06-01">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Records the event (various failures or success) of loading smart dim
     component. Only applicable to Chrome OS.
@@ -2027,9 +2027,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.SmartDimComponent.VersionType"
     enum="PowerMLSmartDimComponentVersionType" expires_after="2026-06-01">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Records the type of expected version (default, experimental or empty) used
     by smart dim component installer. Only applicable to Chrome OS.
@@ -2038,9 +2038,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.SmartDimComponent.WorkerType"
     enum="PowerMLSmartDimComponentWorkerType" expires_after="2026-06-01">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
   <summary>
     Records the worker type that is used by smart dim ml agent to make a
     decision. Only applicable to Chrome OS.
@@ -2049,10 +2049,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.SmartDimModel.RequestCanceledDuration" units="ms"
     expires_after="2026-04-05">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
-  <owner>pmalani@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>pmalani@ch40m1um.qjz9zk</owner>
   <summary>
     The time elapsed between a Smart Dim Inference Request being sent to the ML
     model, and the request being canceled before the result is returned.
@@ -2061,10 +2061,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.SmartDimModel.RequestCompleteDuration" units="ms"
     expires_after="2026-07-01">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
-  <owner>pmalani@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>pmalani@ch40m1um.qjz9zk</owner>
   <summary>
     The time elapsed between a Smart Dim Inference Request being sent to the ML
     model and a result being returned.
@@ -2073,10 +2073,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.SmartDimModel.Result"
     enum="PowerMLSmartDimModelResult" expires_after="2026-01-31">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     This is the status code returned by the model when calculating a user
     inactivity score. If it is any value other than 0 (success), then some issue
@@ -2088,10 +2088,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerML.SmartDimParameter.Result"
     enum="PowerMLSmartDimParameterResult" expires_after="2026-06-01">
-  <owner>alanlxl@chromium.org</owner>
-  <owner>amoylan@chromium.org</owner>
-  <owner>napper@chromium.org</owner>
-  <owner>thanhdng@chromium.org</owner>
+  <owner>alanlxl@ch40m1um.qjz9zk</owner>
+  <owner>amoylan@ch40m1um.qjz9zk</owner>
+  <owner>napper@ch40m1um.qjz9zk</owner>
+  <owner>thanhdng@ch40m1um.qjz9zk</owner>
   <summary>
     The result of parsing the dim threshold parameter value. Only applicable to
     Chrome OS.

@@ -64,7 +64,7 @@ class EnterpriseReportingTabHelperTest
   }
 
   base::test::ScopedFeatureList scoped_feature_list_;
-  const GURL kUrl_ = GURL("http://www.google.com");
+  const GURL kUrl_ = GURL("http://www.9oo91e.qjz9zk");
   net::CanonicalCookie cookie_;
 
  private:
@@ -113,9 +113,9 @@ TEST_F(
                             "enterprise-third-party-cookie-access-error",
                             GURL(""), base::test::IsJson(R"json({
                                 "frameUrl": "",
-                                "accessUrl": "http://www.google.com/",
+                                "accessUrl": "http://www.9oo91e.qjz9zk/",
                                 "name": "A",
-                                "domain": "www.google.com",
+                                "domain": "www.9oo91e.qjz9zk",
                                 "path": "/",
                                 "accessOperation": "write"
                             })json")));
@@ -147,9 +147,9 @@ TEST_F(EnterpriseReportingTabHelperTest,
                             "enterprise-third-party-cookie-access-error",
                             GURL(""), base::test::IsJson(R"json({
                                 "frameUrl": "",
-                                "accessUrl": "http://www.google.com/",
+                                "accessUrl": "http://www.9oo91e.qjz9zk/",
                                 "name": "A",
-                                "domain": "www.google.com",
+                                "domain": "www.9oo91e.qjz9zk",
                                 "path": "/",
                                 "accessOperation": "write"
                             })json")));
@@ -180,9 +180,9 @@ TEST_F(EnterpriseReportingTabHelperTest,
                             "enterprise-third-party-cookie-access-warning",
                             GURL(""), base::test::IsJson(R"json({
                                 "frameUrl": "",
-                                "accessUrl": "http://www.google.com/",
+                                "accessUrl": "http://www.9oo91e.qjz9zk/",
                                 "name": "A",
-                                "domain": "www.google.com",
+                                "domain": "www.9oo91e.qjz9zk",
                                 "path": "/",
                                 "accessOperation": "read"
                             })json")));
@@ -260,11 +260,11 @@ TEST_F(
               QueueEnterpriseReport(
                   "enterprise-third-party-cookie-access-error",
                   "enterprise-third-party-cookie-access-error",
-                  GURL("http://www.google.com/"), base::test::IsJson(R"json({
-                      "frameUrl": "http://www.google.com/",
-                      "accessUrl": "http://www.google.com/",
+                  GURL("http://www.9oo91e.qjz9zk/"), base::test::IsJson(R"json({
+                      "frameUrl": "http://www.9oo91e.qjz9zk/",
+                      "accessUrl": "http://www.9oo91e.qjz9zk/",
                       "name": "A",
-                      "domain": "www.google.com",
+                      "domain": "www.9oo91e.qjz9zk",
                       "path": "/",
                       "accessOperation": "write"
                   })json")));
@@ -293,11 +293,11 @@ TEST_F(EnterpriseReportingTabHelperTest,
               QueueEnterpriseReport(
                   "enterprise-third-party-cookie-access-error",
                   "enterprise-third-party-cookie-access-error",
-                  GURL("http://www.google.com/"), base::test::IsJson(R"json({
-                      "frameUrl": "http://www.google.com/",
-                      "accessUrl": "http://www.google.com/",
+                  GURL("http://www.9oo91e.qjz9zk/"), base::test::IsJson(R"json({
+                      "frameUrl": "http://www.9oo91e.qjz9zk/",
+                      "accessUrl": "http://www.9oo91e.qjz9zk/",
                       "name": "A",
-                      "domain": "www.google.com",
+                      "domain": "www.9oo91e.qjz9zk",
                       "path": "/",
                       "accessOperation": "write"
                   })json")));
@@ -325,11 +325,11 @@ TEST_F(EnterpriseReportingTabHelperTest,
               QueueEnterpriseReport(
                   "enterprise-third-party-cookie-access-warning",
                   "enterprise-third-party-cookie-access-warning",
-                  GURL("http://www.google.com/"), base::test::IsJson(R"json({
-                      "frameUrl": "http://www.google.com/",
-                      "accessUrl": "http://www.google.com/",
+                  GURL("http://www.9oo91e.qjz9zk/"), base::test::IsJson(R"json({
+                      "frameUrl": "http://www.9oo91e.qjz9zk/",
+                      "accessUrl": "http://www.9oo91e.qjz9zk/",
                       "name": "A",
-                      "domain": "www.google.com",
+                      "domain": "www.9oo91e.qjz9zk",
                       "path": "/",
                       "accessOperation": "write"
                   })json")));

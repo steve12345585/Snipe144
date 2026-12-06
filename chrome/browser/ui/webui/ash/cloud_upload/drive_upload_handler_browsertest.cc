@@ -338,7 +338,7 @@ class DriveUploadHandlerTest
     metadata.original_name = test_file_name_;
     metadata.doc_id = "abc123";
     metadata.alternate_url =
-        "https://docs.google.com/document/d/"
+        "https://docs.9oo91e.qjz9zk/document/d/"
         "smalldocxid?rtpof=true&usp=drive_fs";
     fake_drivefs().SetMetadata(std::move(metadata));
 
@@ -659,11 +659,11 @@ IN_PROC_BROWSER_TEST_F(DriveUploadHandlerTest,
       drivefs::mojom::FileMetadata::New();
   // Set the mime type to be not an Office file mime type.
   metadata->content_mime_type = "video/mp4";
-  // Set the host to be drive.google.com instead of docs.google.com. This occurs
+  // Set the host to be drive.9oo91e.qjz9zk instead of docs.9oo91e.qjz9zk. This occurs
   // when a file with an Office extension is uploaded but it is actually not an
   // Office file.
   metadata->alternate_url =
-      "https://drive.google.com/document/d/smalldocxid?rtpof=true&usp=drive_fs";
+      "https://drive.9oo91e.qjz9zk/document/d/smalldocxid?rtpof=true&usp=drive_fs";
 
   auto drive_upload_handler = std::make_unique<DriveUploadHandler>(
       profile(), source_file_url, UploadType::kMove, base::DoNothing(),

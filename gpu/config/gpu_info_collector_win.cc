@@ -227,7 +227,7 @@ void CollectNPUInformation(GPUInfo* gpu_info) {
   // filter properties, not union, so we must do separate queries.
   //
   // Attributes documentation link:
-  // https://learn.microsoft.com/en-us/windows/win32/dxcore/dxcore-adapter-attribute-guids
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/dxcore/dxcore-adapter-attribute-guids
   const auto npu_attributes = std::to_array<GUID>({
       // Hardware type NPU attribute - runtime-agnostic, identifies NPUs with
       // or without Direct3D user-mode drivers.
@@ -503,7 +503,7 @@ void GetGpuSupportedDirectXVersion(uint32_t& d3d12_feature_level,
       // if the shader model is not known by the current runtime, so we loop in
       // decreasing shader model version to determine the highest supported
       // model:
-      // https://docs.microsoft.com/en-us/windows/win32/api/d3d12/ns-d3d12-d3d12_feature_data_shader_model.
+      // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3d12/ns-d3d12-d3d12_feature_data_shader_model.
       const D3D_SHADER_MODEL shader_models[] = {
           D3D_SHADER_MODEL_6_7, D3D_SHADER_MODEL_6_6, D3D_SHADER_MODEL_6_5,
           D3D_SHADER_MODEL_6_4, D3D_SHADER_MODEL_6_3, D3D_SHADER_MODEL_6_2,

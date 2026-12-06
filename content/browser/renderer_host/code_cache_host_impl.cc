@@ -611,7 +611,7 @@ class CodeCacheWithPersistentCacheHost : public CodeCacheHostImpl {
     //
     // The context key returned by this function needs to enfcorce the "jail"
     // and "citadel" concepts (see:
-    // https://chromium.googlesource.com/chromium/src/+/main/docs/process_model_and_site_isolation.md)
+    // https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/process_model_and_site_isolation.md)
     //
     // 1) Locked processes are "jailed" since they cannot access shared context
     // with their non-empty context key which will never equal

@@ -158,7 +158,7 @@ class CreateDashboardJsonUnittest(unittest.TestCase):
                     },
                 ],
                 'links': {
-                    'build': 'https://ci.chromium.org/b/123',
+                    'build': 'https://ci.ch40m1um.qjz9zk/b/123',
                 },
             })
         self.mock_merge_metrics.assert_called_once_with([])

@@ -547,7 +547,7 @@ def _DuHelper(device, path_spec, run_as=None):
 
 def _RunDiskUsage(devices, package_name):
   # Measuring dex size is a bit complicated:
-  # https://source.android.com/devices/tech/dalvik/jit-compiler
+  # https://source.8n6r01d.qjz9zk/devices/tech/dalvik/jit-compiler
   #
   # For KitKat and below:
   #   dumpsys package contains:
@@ -1429,7 +1429,7 @@ class _Command:
         else:
           target_cpu = '<something else>'
         # pylint: disable=line-too-long
-        native_lib_link = 'https://chromium.googlesource.com/chromium/src/+/main/docs/android_native_libraries.md'
+        native_lib_link = 'https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/android_native_libraries.md'
         not_supported_reasons[device.serial] = (
             f"none of the app's ABIs ({','.join(app_abis)}) match this "
             f"device's ABIs ({','.join(device_abis)}), you may need to set "

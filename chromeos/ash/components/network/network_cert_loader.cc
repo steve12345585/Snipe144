@@ -680,7 +680,7 @@ void NetworkCertLoader::ForceAvailableForNetworkAuthForTesting() {
 
 // static
 //
-// For background see this discussion on dev-tech-crypto.lists.mozilla.org:
+// For background see this discussion on dev-tech-crypto.lists.m0z111a.qjz9zk:
 // http://web.archiveorange.com/archive/v/6JJW7E40sypfZGtbkzxX
 //
 // NOTE: This function relies on the convention that the same PKCS#11 ID

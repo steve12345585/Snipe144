@@ -799,7 +799,7 @@ WebInputEventResult PointerEventManager::HandlePointerEvent(
 
   // Any finger lifting is a user gesture only when it wasn't associated with a
   // scroll.
-  // https://docs.google.com/document/d/1oF1T3O7_E4t1PYHV6gyCwHxOi3ystm0eSL5xZu7nvOg/edit#
+  // https://docs.9oo91e.qjz9zk/document/d/1oF1T3O7_E4t1PYHV6gyCwHxOi3ystm0eSL5xZu7nvOg/edit#
   //
   // For the rare case of multi-finger scenarios spanning documents, it
   // seems extremely unlikely to matter which document the gesture is
@@ -1462,7 +1462,7 @@ bool PointerEventManager::IsPointerIdActiveOnFrame(PointerId pointer_id,
 }
 
 bool PointerEventManager::IsAnyTouchActive() const {
-  // TODO(mustaq@chromium.org): Rely on PEF's states instead of TEM's.
+  // TODO(mustaq@ch40m1um.qjz9zk): Rely on PEF's states instead of TEM's.
   return touch_event_manager_->IsAnyTouchActive();
 }
 

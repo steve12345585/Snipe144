@@ -1283,7 +1283,7 @@ TEST_F(AIPageContentAgentTest, FigureCaptionDisplayAsTableCaption) {
         <body>
           <figure style='display:table'>
             <figcaption style='display:table-caption'>
-              <a href='https://www.youtube.com/'>Youtube</a>
+              <a href='https://www.y0u1ub3.qjz9zk/'>Youtube</a>
             </figcaption>
           </figure>
         </body>
@@ -1307,7 +1307,7 @@ TEST_F(AIPageContentAgentTest, FigureCaptionDisplayAsTableCaption) {
 
   ASSERT_EQ(fig_caption.children_nodes.size(), 1u);
   const auto& anchor = *fig_caption.children_nodes.at(0);
-  CheckAnchorNode(anchor, blink::KURL("https://www.youtube.com/"), {});
+  CheckAnchorNode(anchor, blink::KURL("https://www.y0u1ub3.qjz9zk/"), {});
 }
 
 TEST_F(AIPageContentAgentTest, LandmarkSections) {
@@ -1600,8 +1600,8 @@ TEST_F(AIPageContentAgentTest, Anchors) {
   frame_test_helpers::LoadHTMLString(
       helper_.LocalMainFrame(),
       "<body>"
-      "  <a href='https://www.google.com'>Google</a>"
-      "  <a href='https://www.youtube.com' rel='noopener "
+      "  <a href='https://www.9oo91e.qjz9zk'>Google</a>"
+      "  <a href='https://www.y0u1ub3.qjz9zk' rel='noopener "
       "noreferrer'>YouTube</a>"
       "</body>",
       url_test_helpers::ToKURL("http://foobar.com"));
@@ -1612,12 +1612,12 @@ TEST_F(AIPageContentAgentTest, Anchors) {
   ASSERT_EQ(root.children_nodes.size(), 2u);
 
   const auto& link = *root.children_nodes[0];
-  CheckAnchorNode(link, blink::KURL("https://www.google.com/"), {});
+  CheckAnchorNode(link, blink::KURL("https://www.9oo91e.qjz9zk/"), {});
   const auto& link_text = *link.children_nodes[0];
   CheckTextNode(link_text, "Google");
 
   const auto& link_with_rel = *root.children_nodes[1];
-  CheckAnchorNode(link_with_rel, blink::KURL("https://www.youtube.com/"),
+  CheckAnchorNode(link_with_rel, blink::KURL("https://www.y0u1ub3.qjz9zk/"),
                   {mojom::blink::AIPageContentAnchorRel::kRelationNoOpener,
                    mojom::blink::AIPageContentAnchorRel::kRelationNoReferrer});
   const auto& link_with_rel_text = *link_with_rel.children_nodes[0];
@@ -3333,7 +3333,7 @@ TEST_F(AIPageContentAgentTest, AnchorInInlineWithFloatingSibling) {
       "<!DOCTYPE html>"
       "<body style='margin:0; font: 1px/1px Ahem'>"
       "  <span>"
-      "  <a href='https://www.google.com'>"
+      "  <a href='https://www.9oo91e.qjz9zk'>"
       "    <div style='position: relative; float: left;'>text in div</div>"
       "    <span>text</span>"
       "  </a>"
@@ -3346,7 +3346,7 @@ TEST_F(AIPageContentAgentTest, AnchorInInlineWithFloatingSibling) {
 
   const mojom::blink::AIPageContentNode* anchor = FindNodeBySelector("a");
   ASSERT_TRUE(anchor->content_attributes->geometry);
-  CheckAnchorNode(*anchor, blink::KURL("https://www.google.com/"), {});
+  CheckAnchorNode(*anchor, blink::KURL("https://www.9oo91e.qjz9zk/"), {});
   ASSERT_TRUE(anchor->content_attributes->node_interaction_info);
   EXPECT_TRUE(anchor->content_attributes->node_interaction_info
                   ->document_scoped_z_order);

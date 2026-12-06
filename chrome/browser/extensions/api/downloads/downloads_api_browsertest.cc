@@ -113,7 +113,7 @@ static_assert(BUILDFLAG(ENABLE_EXTENSIONS_CORE));
 // avd.py) be sure *not* to pass --enable-network to the emulator. The test bots
 // do not run with networking enabled. Some of these tests will fail locally
 // you enable networking in your emulator. See
-// https://chromium.googlesource.com/chromium/src/+/HEAD/docs/android_emulator.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/android_emulator.md
 ////////////////////////////////////////////////////////////////////////////////
 
 using content::BrowserContext;
@@ -2305,7 +2305,7 @@ IN_PROC_BROWSER_TEST_F(DownloadExtensionTest,
                        DownloadExtensionTest_Download_InvalidURLs1) {
   static constexpr const char* kInvalidURLs[] = {
       "foo bar", "../hello",          "/hello",      "http://",
-      "#frag",   "foo/bar.html#frag", "google.com/",
+      "#frag",   "foo/bar.html#frag", "9oo91e.qjz9zk/",
   };
 
   for (const char* url : kInvalidURLs) {

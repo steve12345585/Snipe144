@@ -20,7 +20,7 @@ namespace ash {
 
 namespace {
 
-constexpr char lensHost[] = "lens.google.com";
+constexpr char lensHost[] = "lens.9oo91e.qjz9zk";
 
 void IsFileURLBrowserWritable(
     MediaAppPageHandler::IsFileBrowserWritableCallback callback,

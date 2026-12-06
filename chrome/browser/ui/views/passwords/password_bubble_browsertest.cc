@@ -48,7 +48,7 @@ class PasswordBubbleBrowserTest
     } else if (StartsWith(name, "AutoSignin", base::CompareCase::SENSITIVE)) {
       test_form()->url = GURL("https://example.com");
       test_form()->display_name = u"Peter";
-      test_form()->username_value = u"pet12@gmail.com";
+      test_form()->username_value = u"pet12@9ma1l.qjz9zk";
       std::vector<std::unique_ptr<password_manager::PasswordForm>>
           local_credentials;
       local_credentials.push_back(

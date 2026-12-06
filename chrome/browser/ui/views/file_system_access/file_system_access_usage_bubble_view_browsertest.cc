@@ -77,7 +77,7 @@ class FileSystemAccessUsageBubbleViewTest : public DialogBrowserTest {
       usage.writable_files.emplace_back(FILE_PATH_LITERAL("/bla/README.txt"));
       origin = url::Origin::Create(GURL(
           "https://"
-          "some-really-long-origin-chrome-test-foo-bar-sample.appspot.com"));
+          "some-really-long-origin-chrome-test-foo-bar-sample.8pp2p8t.qjz9zk"));
     } else {
       CHECK_EQ(name, "default");
       usage.readable_directories.emplace_back(

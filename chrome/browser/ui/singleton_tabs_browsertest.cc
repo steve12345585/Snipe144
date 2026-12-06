@@ -40,9 +40,9 @@ class SingletonTabsTest : public InProcessBrowserTest {
     return params;
   }
 
-  const GURL kUrl1{"http://1.chromium.org/1"};
-  const GURL kUrl2{"http://2.chromium.org/2"};
-  const GURL kUrl3{"https://3.chromium.org/3"};
+  const GURL kUrl1{"http://1.ch40m1um.qjz9zk/1"};
+  const GURL kUrl2{"http://2.ch40m1um.qjz9zk/2"};
+  const GURL kUrl3{"https://3.ch40m1um.qjz9zk/3"};
 };
 
 }  // namespace
@@ -65,7 +65,7 @@ IN_PROC_BROWSER_TEST_F(SingletonTabsTest, DoesNotFindNonSingletonDisposition) {
 
 IN_PROC_BROWSER_TEST_F(SingletonTabsTest, DoesNotFindViewSource) {
   auto params =
-      NavigateParamsForTest(GURL("view-source:http://1.chromium.org"));
+      NavigateParamsForTest(GURL("view-source:http://1.ch40m1um.qjz9zk"));
   EXPECT_EQ(GetIndexOfExistingTab(browser(), params), -1);
 }
 

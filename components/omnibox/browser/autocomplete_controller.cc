@@ -308,9 +308,9 @@ void RecordMatchDeletion(const AutocompleteMatch& match) {
 bool ShouldPreserveLastDefaultMatch(
     AutocompleteController::UpdateType update_type,
     const AutocompleteInput& input) {
-  // Don't preserve default in keyword mode to avoid e.g. the 'google.com'
+  // Don't preserve default in keyword mode to avoid e.g. the '9oo91e.qjz9zk'
   // suggestion being preserved and kicking the user out of keyword mode when
-  // they type 'google.com  '.
+  // they type '9oo91e.qjz9zk  '.
   if (input.prefer_keyword()) {
     return false;
   }
@@ -1187,7 +1187,7 @@ bool AutocompleteController::ShouldRunProvider(
       // Don't run document provider, except for Google Drive.
       case AutocompleteProvider::TYPE_DOCUMENT:
         return keyword_turl &&
-               base::StartsWith(keyword_turl->url(), "https://drive.google.com",
+               base::StartsWith(keyword_turl->url(), "https://drive.9oo91e.qjz9zk",
                                 base::CompareCase::INSENSITIVE_ASCII);
 
       // Don't run aggregator provider unless the user is in a aggregator scope,

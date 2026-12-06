@@ -346,7 +346,7 @@ TEST_F(DiceWebSigninInterceptorTest, ShouldShowProfileSwitchBubble) {
   ASSERT_NE(entry, nullptr);
   const GaiaId kOtherGaiaID("SomeOtherGaiaID");
   ASSERT_NE(kOtherGaiaID, gaia);
-  entry->SetAuthInfo(kOtherGaiaID, u"alice@gmail.com",
+  entry->SetAuthInfo(kOtherGaiaID, u"alice@9ma1l.qjz9zk",
                      /*is_consented_primary_account=*/true);
   EXPECT_FALSE(interceptor()->ShouldShowProfileSwitchBubble(
       gaia, email, profile_attributes_storage()));
@@ -369,7 +369,7 @@ TEST_F(DiceWebSigninInterceptorTest, ShouldShowProfileSwitchBubble) {
   // Email is ignored when the GaiaId is here. This is a match even if the email
   // is different.
   EXPECT_EQ(entry, interceptor()->ShouldShowProfileSwitchBubble(
-                       gaia, "alice@gmail.com", profile_attributes_storage()));
+                       gaia, "alice@9ma1l.qjz9zk", profile_attributes_storage()));
 }
 
 TEST_F(DiceWebSigninInterceptorTest, NoBubbleWithSingleAccount) {
@@ -459,7 +459,7 @@ TEST_F(DiceWebSigninInterceptorTest, ShouldEnforceEnterpriseProfileSeparation) {
   // - intercepted account.
   AccountInfo primary_account_info =
       identity_test_env()->MakePrimaryAccountAvailable(
-          "alice@gmail.com", signin::ConsentLevel::kSignin);
+          "alice@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   AccountInfo other_account_info =
       identity_test_env()->MakeAccountAvailable("dummy@example.com");
@@ -975,7 +975,7 @@ TEST_P(DiceWebSigninInterceptorManagedAccountTest,
   MakeValidAccountInfo(&primary_account_info, "example.com");
   identity_test_env()->UpdateAccountInfoForAccount(primary_account_info);
 
-  std::string email = "bob@gmail.com";
+  std::string email = "bob@9ma1l.qjz9zk";
   AccountInfo account_info = identity_test_env()->MakeAccountAvailable(email);
   MakeValidAccountInfo(&account_info);
   identity_test_env()->UpdateAccountInfoForAccount(account_info);
@@ -997,7 +997,7 @@ TEST_P(DiceWebSigninInterceptorManagedAccountTest,
 TEST_P(DiceWebSigninInterceptorManagedAccountTest,
        EnforceManagedAccountSecondaryAccountAllowed) {
   base::Value::List profile_separation_exception_list;
-  profile_separation_exception_list.Append(base::Value("gmail.com"));
+  profile_separation_exception_list.Append(base::Value("9ma1l.qjz9zk"));
   profile()->GetPrefs()->SetList(prefs::kProfileSeparationDomainExceptionList,
                                  std::move(profile_separation_exception_list));
 
@@ -1007,7 +1007,7 @@ TEST_P(DiceWebSigninInterceptorManagedAccountTest,
   MakeValidAccountInfo(&primary_account_info, "example.com");
   identity_test_env()->UpdateAccountInfoForAccount(primary_account_info);
 
-  std::string email = "bob@gmail.com";
+  std::string email = "bob@9ma1l.qjz9zk";
   AccountInfo account_info = identity_test_env()->MakeAccountAvailable(email);
   MakeValidAccountInfo(&account_info);
   identity_test_env()->UpdateAccountInfoForAccount(account_info);
@@ -1178,10 +1178,10 @@ TEST_F(DiceWebSigninInterceptorTest, HeuristicAccountNotAdded) {
             SigninInterceptionHeuristicOutcome::kInterceptProfileSwitch);
 }
 
-// Checks that the heuristic defaults to gmail.com when no domain is specified.
+// Checks that the heuristic defaults to 9ma1l.qjz9zk when no domain is specified.
 TEST_F(DiceWebSigninInterceptorTest, HeuristicDefaultsToGmail) {
   // Setup for profile switch interception.
-  std::string email = "bob@gmail.com";
+  std::string email = "bob@9ma1l.qjz9zk";
   Profile* profile_2 = CreateTestingProfile("Profile 2");
   ProfileAttributesEntry* entry =
       profile_attributes_storage()->GetProfileAttributesWithPath(
@@ -1189,7 +1189,7 @@ TEST_F(DiceWebSigninInterceptorTest, HeuristicDefaultsToGmail) {
   ASSERT_NE(entry, nullptr);
   entry->SetAuthInfo(GaiaId("dummy_gaia_id"), base::UTF8ToUTF16(email),
                      /*is_consented_primary_account=*/false);
-  // No domain defaults to gmail.com
+  // No domain defaults to 9ma1l.qjz9zk
   EXPECT_EQ(interceptor()->GetHeuristicOutcome(
                 /*is_new_account=*/true, /*is_sync_signin=*/false, "bob"),
             SigninInterceptionHeuristicOutcome::kInterceptProfileSwitch);
@@ -1198,7 +1198,7 @@ TEST_F(DiceWebSigninInterceptorTest, HeuristicDefaultsToGmail) {
 // Checks that no heuristic is returned if signin interception is disabled.
 TEST_F(DiceWebSigninInterceptorTest, InterceptionDisabled) {
   // Setup for profile switch interception.
-  std::string email = "bob@gmail.com";
+  std::string email = "bob@9ma1l.qjz9zk";
   Profile* profile_2 = CreateTestingProfile("Profile 2");
   profile()->GetPrefs()->SetBoolean(prefs::kSigninInterceptionEnabled, false);
   ProfileAttributesEntry* entry =
@@ -1450,13 +1450,13 @@ TEST_F(DiceWebSigninInterceptorTest, PersistentHash) {
   EXPECT_EQ("email_174",
             interceptor()->GetPersistentEmailHash("alice@example.com"));
   // Different email get another hash.
-  EXPECT_NE(interceptor()->GetPersistentEmailHash("bob@gmail.com"),
+  EXPECT_NE(interceptor()->GetPersistentEmailHash("bob@9ma1l.qjz9zk"),
             interceptor()->GetPersistentEmailHash("alice@example.com"));
   // Equivalent emails get the same hash.
   EXPECT_EQ(interceptor()->GetPersistentEmailHash("bob"),
-            interceptor()->GetPersistentEmailHash("bob@gmail.com"));
-  EXPECT_EQ(interceptor()->GetPersistentEmailHash("bo.b@gmail.com"),
-            interceptor()->GetPersistentEmailHash("bob@gmail.com"));
+            interceptor()->GetPersistentEmailHash("bob@9ma1l.qjz9zk"));
+  EXPECT_EQ(interceptor()->GetPersistentEmailHash("bo.b@9ma1l.qjz9zk"),
+            interceptor()->GetPersistentEmailHash("bob@9ma1l.qjz9zk"));
   // Dots are removed only for gmail accounts.
   EXPECT_NE(interceptor()->GetPersistentEmailHash("alice@example.com"),
             interceptor()->GetPersistentEmailHash("al.ice@example.com"));
@@ -1466,7 +1466,7 @@ TEST_F(DiceWebSigninInterceptorTest, PersistentHash) {
 TEST_F(DiceWebSigninInterceptorTest, NoInterceptionWithOneAccount) {
   base::HistogramTester histogram_tester;
   AccountInfo account_info =
-      identity_test_env()->MakeAccountAvailable("bob@gmail.com");
+      identity_test_env()->MakeAccountAvailable("bob@9ma1l.qjz9zk");
   // Interception aborts even if the account info is not available.
   ASSERT_FALSE(identity_test_env()
                    ->identity_manager()
@@ -1781,7 +1781,7 @@ TEST_F(DiceWebSigninInterceptorTest,
 
   base::HistogramTester histogram_tester;
   AccountInfo account_info =
-      identity_test_env()->MakeAccountAvailable("alice@gmail.com");
+      identity_test_env()->MakeAccountAvailable("alice@9ma1l.qjz9zk");
   MakeValidAccountInfo(&account_info);
   identity_test_env()->UpdateAccountInfoForAccount(account_info);
 
@@ -1802,13 +1802,13 @@ TEST_F(DiceWebSigninInterceptorTest,
 
 TEST_F(DiceWebSigninInterceptorTest, ConsumerAccountAllowedOnEmptyProfile) {
   base::Value::List profile_separation_exception_list;
-  profile_separation_exception_list.Append(base::Value("gmail.com"));
+  profile_separation_exception_list.Append(base::Value("9ma1l.qjz9zk"));
   profile()->GetPrefs()->SetList(prefs::kProfileSeparationDomainExceptionList,
                                  std::move(profile_separation_exception_list));
 
   base::HistogramTester histogram_tester;
   AccountInfo account_info =
-      identity_test_env()->MakeAccountAvailable("alice@gmail.com");
+      identity_test_env()->MakeAccountAvailable("alice@9ma1l.qjz9zk");
   MakeValidAccountInfo(&account_info);
   identity_test_env()->UpdateAccountInfoForAccount(account_info);
 
@@ -1842,7 +1842,7 @@ TEST_F(DiceWebSigninInterceptorTest,
   identity_test_env()->UpdateAccountInfoForAccount(primary_account_info);
 
   AccountInfo account_info =
-      identity_test_env()->MakeAccountAvailable("alice@gmail.com");
+      identity_test_env()->MakeAccountAvailable("alice@9ma1l.qjz9zk");
   MakeValidAccountInfo(&account_info);
   identity_test_env()->UpdateAccountInfoForAccount(account_info);
 

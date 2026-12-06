@@ -100,7 +100,7 @@ constexpr char kDefaultTasksResponseContent[] = R"(
           "status": "needsAction",
           "due": "2023-04-19T00:00:00.000Z",
           "updated": "2023-01-30T22:19:22.812Z",
-          "webViewLink": "https://tasks.google.com/task/id1"
+          "webViewLink": "https://tasks.9oo91e.qjz9zk/task/id1"
         },
         {
           "id": "qwe",
@@ -108,7 +108,7 @@ constexpr char kDefaultTasksResponseContent[] = R"(
           "parent": "asd",
           "status": "needsAction",
           "updated": "2022-12-21T23:38:22.590Z",
-          "webViewLink": "https://tasks.google.com/task/id2"
+          "webViewLink": "https://tasks.9oo91e.qjz9zk/task/id2"
         },
         {
           "id": "zxc",
@@ -117,7 +117,7 @@ constexpr char kDefaultTasksResponseContent[] = R"(
           "links": [{"type": "email"}],
           "notes": "Lorem ipsum dolor sit amet",
           "updated": "2022-12-21T23:38:22.590Z",
-          "webViewLink": "https://tasks.google.com/task/id3"
+          "webViewLink": "https://tasks.9oo91e.qjz9zk/task/id3"
         }
       ]
     }
@@ -264,7 +264,7 @@ TEST_F(TasksClientImplIsDisabledByAdminTest, DisabledCalendarApp) {
 TEST_F(TasksClientImplIsDisabledByAdminTest, BlockedTasksUrl) {
   auto prefs = GetDefaultPrefs();
   base::Value::List blocklist;
-  blocklist.Append("tasks.google.com");
+  blocklist.Append("tasks.9oo91e.qjz9zk");
   prefs->SetManagedPref(policy::policy_prefs::kUrlBlocklist,
                         std::move(blocklist));
 
@@ -1096,7 +1096,7 @@ TEST_F(TasksClientImplTest, GetTasks) {
   EXPECT_EQ(FormatTimeAsString(root_tasks->GetItemAt(0)->updated),
             "2023-01-30T22:19:22.812Z");
   EXPECT_EQ(root_tasks->GetItemAt(0)->web_view_link,
-            "https://tasks.google.com/task/id1");
+            "https://tasks.9oo91e.qjz9zk/task/id1");
   EXPECT_EQ(root_tasks->GetItemAt(0)->origin_surface_type,
             api::Task::OriginSurfaceType::kRegular);
 
@@ -1110,7 +1110,7 @@ TEST_F(TasksClientImplTest, GetTasks) {
   EXPECT_EQ(FormatTimeAsString(root_tasks->GetItemAt(1)->updated),
             "2022-12-21T23:38:22.590Z");
   EXPECT_EQ(root_tasks->GetItemAt(1)->web_view_link,
-            "https://tasks.google.com/task/id3");
+            "https://tasks.9oo91e.qjz9zk/task/id3");
   EXPECT_EQ(root_tasks->GetItemAt(1)->origin_surface_type,
             api::Task::OriginSurfaceType::kRegular);
 

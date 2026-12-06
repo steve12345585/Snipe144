@@ -46,8 +46,8 @@ using TokenResponseBuilder = OAuth2AccessTokenConsumer::TokenResponse::Builder;
 
 constexpr GaiaId::Literal kTestGaiaId("dummyId");
 constexpr GaiaId::Literal kTestGaiaId2("dummyId2");
-constexpr char kTestEmail[] = "me@gmail.com";
-constexpr char kTestEmail2[] = "me2@gmail.com";
+constexpr char kTestEmail[] = "me@9ma1l.qjz9zk";
+constexpr char kTestEmail2[] = "me2@9ma1l.qjz9zk";
 
 // Used just to check that the id_token is passed along.
 constexpr char kIdTokenEmptyServices[] =

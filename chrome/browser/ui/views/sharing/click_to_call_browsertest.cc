@@ -46,7 +46,7 @@
 
 namespace {
 const char kTelUrl[] = "tel:+9876543210";
-const char kNonTelUrl[] = "https://google.com";
+const char kNonTelUrl[] = "https://9oo91e.qjz9zk";
 const char kLinkText[] = "Google";
 const char kTextWithPhoneNumber[] = "call 9876543210 now";
 const char kTextWithoutPhoneNumber[] = "abcde";
@@ -498,7 +498,7 @@ IN_PROC_BROWSER_TEST_P(ClickToCallBrowserTest, NavigateDifferentOrigin) {
             SharingDialogView::GetAsBubbleForClickToCall(controller->dialog()));
 
   // Navigate to a different origin.
-  sessions_helper::NavigateTab(/*browser_index=*/0, GURL("https://google.com"));
+  sessions_helper::NavigateTab(/*browser_index=*/0, GURL("https://9oo91e.qjz9zk"));
 
   // Ensure that the bubble is now closed.
   EXPECT_EQ(nullptr,

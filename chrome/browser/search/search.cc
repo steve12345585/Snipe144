@@ -15,6 +15,7 @@
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/search_engines/template_url_service_factory.h"
+#include "chrome/browser/ui/webui/snipe_newtab/snipe_newtab_ui.h"
 #include "chrome/browser/search_engines/ui_thread_search_terms_data.h"
 #include "chrome/browser/supervised_user/supervised_user_service_factory.h"
 #include "chrome/common/chrome_switches.h"
@@ -174,10 +175,9 @@ struct NewTabURLDetails {
 #if BUILDFLAG(IS_ANDROID)
     const GURL local_url;
 #else
+    const GURL local_url(chrome::kChromeUISnipeNewTabURL);
+    // Branding drop left this undeclared; restore stock check.
     const bool default_is_google = DefaultSearchProviderIsGoogle(profile);
-    const GURL local_url(default_is_google
-                             ? chrome::kChromeUINewTabPageURL
-                             : chrome::kChromeUINewTabPageThirdPartyURL);
     if (default_is_google) {
       return NewTabURLDetails(local_url, NEW_TAB_URL_VALID);
     }
@@ -260,7 +260,8 @@ bool IsNTPURL(const GURL& url) {
   return false;
 #else
   return NewTabPageUI::IsNewTabPageOrigin(url) ||
-         NewTabPageThirdPartyUI::IsNewTabPageOrigin(url);
+         NewTabPageThirdPartyUI::IsNewTabPageOrigin(url) ||
+         SnipeNewTabUI::IsNewTabPageOrigin(url);
 #endif
 }
 

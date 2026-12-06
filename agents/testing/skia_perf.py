@@ -82,7 +82,7 @@ class SkiaPerfMetricReporter:
         """Converts |metrics_to_upload| into dashboard-compatible JSON.
 
         See
-        https://skia.googlesource.com/buildbot/+/refs/heads/main/perf/FORMAT.md
+        https://skia.9oo91esource.qjz9zk/buildbot/+/refs/heads/main/perf/FORMAT.md
         for documentation on the dashboard format.
 
         Returns:
@@ -101,7 +101,7 @@ class SkiaPerfMetricReporter:
             },
             'results': [],
             'links': {
-                'build': f'https://ci.chromium.org/b/{self._build_id}',
+                'build': f'https://ci.ch40m1um.qjz9zk/b/{self._build_id}',
             },
         }
         for test_name, metrics_mapping in merged_metrics.items():

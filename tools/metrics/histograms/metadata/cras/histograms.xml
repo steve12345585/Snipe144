@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Cras histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -124,8 +124,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.A2dp100msFailureOverStream" units="units"
     expires_after="2026-04-12">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each of bluetooth A2DP stream period, track the sum of all period
     lengths of consecutive packet write failures observerd by CRAS that is
@@ -135,8 +135,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.A2dp20msFailureOverStream" units="units"
     expires_after="2026-04-12">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each of bluetooth A2DP stream period, track the sum of all period
     lengths of consecutive packet write failures observerd by CRAS that is
@@ -146,8 +146,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.A2dpExitCode" enum="CrasA2dpExitCode"
     expires_after="2026-06-10">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Track all different paths causing bluetooth A2DP drop from audio output
     settings. Collect this metrics to help investigate possible issues and
@@ -156,15 +156,15 @@ This collects each top-level device metric type. For example,
 </histogram>
 
 <histogram name="Cras.ApNcRuntime" units="seconds" expires_after="2026-01-18">
-  <owner>hunghsienchen@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hunghsienchen@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Tracks the runtime of the APM when AP NC is active.</summary>
 </histogram>
 
 <histogram name="Cras.ApNcStartStatus" enum="CrasApNcStartStatus"
     expires_after="2026-01-18">
-  <owner>hunghsienchen@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hunghsienchen@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Sent when AP NC is requested in APM. 0 for AP NC requested but failed; 1 for
     AP NC requested and success.
@@ -172,15 +172,15 @@ This collects each top-level device metric type. For example,
 </histogram>
 
 <histogram name="Cras.AstRuntime" units="seconds" expires_after="2026-02-22">
-  <owner>cranelw@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>cranelw@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Tracks the runtime of the APM when AST is active.</summary>
 </histogram>
 
 <histogram name="Cras.AstStartStatus" enum="CrasEffectStartStatus"
     expires_after="2025-12-14">
-  <owner>cranelw@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>cranelw@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Sent when AST is requested in APM. 0 for AST requested but failed; 1 for AST
     requested and success.
@@ -188,8 +188,8 @@ This collects each top-level device metric type. For example,
 </histogram>
 
 <histogram name="Cras.BusyloopLength" units="units" expires_after="2025-08-17">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     When each busyloop stops, records the length of it. The lengths exceeding
     1000 are recorded as 1000.
@@ -198,8 +198,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.Busyloop{Cras_TimePeriod}" units="units"
     expires_after="2026-06-10">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each audio thread running state, records the number of busyloops.
     Busyloop means the audio thread doesn't sleep during more than two loops,
@@ -220,8 +220,8 @@ This collects each top-level device metric type. For example,
 <histogram
     name="Cras.DeviceConfigureTime.Input{Device}{HostCapability}{PeripheralCapability}"
     units="ms" expires_after="2024-12-08">
-  <owner>hychao@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The configure time of input device {Device} in CRAS(ChromeOS audio server).
     The configure time is the time taken for the device's own configure function
@@ -248,8 +248,8 @@ This collects each top-level device metric type. For example,
 <histogram
     name="Cras.DeviceConfigureTime.Output{Device}{HostCapability}{PeripheralCapability}"
     units="ms" expires_after="2026-06-10">
-  <owner>hychao@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The configure time of output device {Device} in CRAS(ChromeOS audio server).
     The configure time is the time taken for the device's own configure function
@@ -275,8 +275,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceDspOffloadStatus{Device}"
     enum="CrasDeviceDspOffloadStatus" expires_after="2025-08-10">
-  <owner>johnylin@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>johnylin@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Record the staus of DSP offload for the supported device. It is recorded
     when the configuration of associated DSP modules is changed. That is, it can
@@ -287,8 +287,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceGain{Device}" units="level"
     expires_after="2026-01-04">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The gain of a device which is recorded when closing a device. The original
     value of UI gain scaler is between 0 to 10. The gain here has been
@@ -299,8 +299,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceNoiseCancellationStatus{Device}"
     enum="CrasNoiseCancellationStatus" expires_after="2025-02-10">
-  <owner>johnylin@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>johnylin@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Record the staus of Noise Cancellation (blocked/disabled/enabled) for the
     supported device. It is recorded when the device is opened.
@@ -310,8 +310,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceOpenStatus.Input{Device}"
     enum="CrasDeviceOpenStatus" expires_after="2026-04-12">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Log the result every time CRAS tries to open an input device.
   </summary>
@@ -320,8 +320,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceOpenStatus.Output{Device}"
     enum="CrasDeviceOpenStatus" expires_after="2026-04-12">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Log the result every time CRAS tries to open an output device.
   </summary>
@@ -331,8 +331,8 @@ This collects each top-level device metric type. For example,
 <histogram
     name="Cras.DeviceRuntime.Input{Device}{HostCapability}{PeripheralCapability}"
     units="seconds" expires_after="2025-10-26">
-  <owner>jrwu@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>jrwu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The runtime of input device {Device} in CRAS(ChromeOS audio server). The
     runtime is the duration between opening and closing a device. The value is
@@ -357,8 +357,8 @@ This collects each top-level device metric type. For example,
 <histogram
     name="Cras.DeviceRuntime.Output{Device}{HostCapability}{PeripheralCapability}"
     units="seconds" expires_after="2026-03-01">
-  <owner>jrwu@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>jrwu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The runtime of output device {Device} in CRAS(ChromeOS audio server). The
     runtime is the duration between opening and closing a device. The value is
@@ -382,8 +382,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceSampleRate.Input{Device}" units="bps"
     expires_after="2025-11-01">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The sampling rate of a device. It is recorded when the input device is
     opened.
@@ -393,8 +393,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceSampleRate.Output{Device}" units="bps"
     expires_after="2025-11-01">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The sampling rate of a device. It is recorded when the output device is
     opened.
@@ -404,8 +404,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceSamplesDropped{Device}" units="frames"
     expires_after="2026-03-25">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of samples dropped from a device. It is recorded when an input
     device is removed.
@@ -415,8 +415,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceTypeInput" enum="CrasDeviceType"
     expires_after="2026-05-03">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     It is used for logging input device usage of ChromeOS users. The count
     indicates the number of each input device has been used and is recorded when
@@ -426,8 +426,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceTypeOutput" enum="CrasDeviceType"
     expires_after="2026-05-03">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     It is used for logging output device usage of ChromeOS users. The count
     indicates the number of each input device has been used and is recorded when
@@ -437,8 +437,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DeviceVolume{Device}" units="level"
     expires_after="2025-05-11">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The volume of a device, which is recorded when closing a device.
   </summary>
@@ -447,8 +447,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DlcManagerStatus.DlcStatus.{DlcType}"
     enum="CrasDlcManagerDlcStatus" expires_after="2025-02-10">
-  <owner>hunghsienchen@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hunghsienchen@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Records if {DlcType} is successfully installed or not (failed all retries).
   </summary>
@@ -457,8 +457,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DlcManagerStatus.ElapsedTimeHistogramOnFailure.{DlcType}"
     units="seconds" expires_after="2026-04-26">
-  <owner>cranelw@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>cranelw@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Records the elapsed time of installing {DlcType} when failure occurs.
   </summary>
@@ -467,8 +467,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.DlcManagerStatus.ElapsedTimeHistogramOnSuccess.{DlcType}"
     units="seconds" expires_after="2026-01-25">
-  <owner>hunghsienchen@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hunghsienchen@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     If the installation of {DlcType} succeeded, records the elapsed time.
   </summary>
@@ -480,8 +480,8 @@ This collects each top-level device metric type. For example,
      name="Cras.ClientType" and
      name="Cras.StreamType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of times that CRAS(ChromeOS audio server) ever waits for a stream
     exceeding the timeout threshold. This value is recorded per stream when it
@@ -496,8 +496,8 @@ This collects each top-level device metric type. For example,
      name="Cras.ClientType" and
      name="Cras.StreamType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The longest additional time CRAS(ChromeOS audio server) ever waits for a
     stream exceeding the timeout threshold. This value is recorded per stream
@@ -508,8 +508,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.ForceRespectUiGains" enum="BooleanEnabled"
     expires_after="2025-10-12">
-  <owner>eddyhsu@chromium.org</owner>
-  <owner>chromeos-audio-sw@google.com</owner>
+  <owner>eddyhsu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio-sw@9oo91e.qjz9zk</owner>
   <summary>
     Records the user enables or not the force respect UI gains. This value is
     recorded for each change to the force respect ui gains setting.
@@ -518,8 +518,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HfpBatteryIndicatorSupported"
     enum="CrasHfpBatteryIndicator" expires_after="2024-06-30">
-  <owner>enshuo@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>enshuo@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each HFP audio device record whether it supports battery indicator.
   </summary>
@@ -527,8 +527,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HfpBatteryReport" enum="CrasHfpBatteryIndicator"
     expires_after="2024-06-30">
-  <owner>enshuo@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>enshuo@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each HFP battery level change event record if it comes from the command
     defined by Apple's Spec or BT HFP spec. The count indicates how frequent
@@ -539,8 +539,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HfpMicSuperResolutionStatus.{Device}"
     enum="CrasHfpMicSuperResolutionStatus" expires_after="2026-06-10">
-  <owner>cranelw@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>cranelw@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Record the status of Super Resolution for the bluetooth microphone audio. It
     is recorded when the device is opened. Expired Sept 2023 and revived Jan
@@ -554,8 +554,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HfpScoConnectionError" enum="CrasHfpScoError"
     expires_after="2024-07-21">
-  <owner>enshuo@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>enshuo@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each SCO connection record the returned event. The event indicates if
     the setup of the connection is successful or not.
@@ -564,8 +564,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HfpTelephonyEvent" enum="CrasHfpTelephonyEvent"
     expires_after="2025-08-03">
-  <owner>whalechang@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>whalechang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Record the Bluetooth hfp telephony event when CRAS receives the event from
     Floss. This is for tracking how users interact with the Bluetooth telephony
@@ -575,8 +575,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HfpWidebandSpeechPacketLoss" units="units"
     expires_after="2026-06-10">
-  <owner>enshuo@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>enshuo@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each HFP audio device supporting WBS record how many packets are lost
     per 1000 packets when the device is closed. This is for tracking how bad the
@@ -586,8 +586,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HfpWidebandSpeechSupported" enum="BooleanSupported"
     expires_after="2023-03-26">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each single connection of bluetooth HFP audio device record whether it
     supports wideband-speech feature or not.
@@ -596,8 +596,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HighestDeviceDelayInput" units="units"
     expires_after="2024-09-22">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The highest hardware delay of input device in CRAS(ChromeOS audio server).
     It is calculated by 1000 * highest_hw_level / largest_cb_level. The
@@ -609,8 +609,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HighestDeviceDelayOutput" units="units"
     expires_after="2024-09-22">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The highest hardware delay of output device in CRAS(ChromeOS audio server).
     It is calculated by 1000 * highest_hw_level / largest_cb_level. The
@@ -622,8 +622,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HighestInputHardwareLevel" units="frames"
     expires_after="2026-06-10">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The highest hardware level of input device in CRAS(Chrome OS audio server).
     The hardware level is the remaining frames in the device. For input device,
@@ -633,8 +633,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.HighestOutputHardwareLevel" units="frames"
     expires_after="2026-06-10">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The highest hardware level of output device in CRAS(Chrome OS audio server).
     The hardware level is the remaining frames in the device. For output device,
@@ -644,8 +644,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.InputGainChanged" enum="AudioSettingsChangeSource"
     expires_after="2026-02-22">
-  <owner>eddyhsu@chromium.org</owner>
-  <owner>chromeos-audio-sw@google.com</owner>
+  <owner>eddyhsu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio-sw@9oo91e.qjz9zk</owner>
   <summary>
     Records the source of a change to the input gain if users don't force to
     respect UI gains.
@@ -654,24 +654,24 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.InputGainChangedSource" enum="AudioSettingsChangeSource"
     expires_after="2026-08-20">
-  <owner>gavinwill@google.com</owner>
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Records the source of a change to the input gain.</summary>
 </histogram>
 
 <histogram name="Cras.InputGainMutedSource" enum="AudioSettingsChangeSource"
     expires_after="2026-08-20">
-  <owner>gavinwill@google.com</owner>
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Records the source of muting/unmuting the input gain.</summary>
 </histogram>
 
 <histogram name="Cras.InternalSoundcardStatus{Second}"
     enum="InternalSoundcardStatus" expires_after="2026-04-26">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Checks whether an internal soundcard has been detected after CRAS runs for
     {Second} seconds.
@@ -685,8 +685,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.kHfpWidebandSpeechSelectedCodec" enum="CrasHfpCodec"
     expires_after="2022-12-01">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     For each single connection of bluetooth HFP record the result of codec
     negotiation, if supported.
@@ -695,8 +695,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.MissedCallbackFirstTimeInput" units="seconds"
     expires_after="2026-03-25">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The first time missed callbacks happened on input streams in CRAS (Chrome OS
     audio server). In normal situation, audio thread should follow the callback
@@ -709,8 +709,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.MissedCallbackFirstTimeOutput" units="seconds"
     expires_after="2026-03-25">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The first time missed callbacks happened on output streams in CRAS (Chrome
     OS audio server). In normal situation, audio thread should follow the
@@ -723,8 +723,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.MissedCallbackFrequencyAfterReschedulingInput"
     units="count" expires_after="2026-03-25">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of missed callbacks of input streams in a day after rescheduling.
     It is calculated by number of the missed callbacks / runtime of the stream
@@ -734,8 +734,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.MissedCallbackFrequencyAfterReschedulingOutput"
     units="count" expires_after="2026-03-25">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of missed callbacks of output streams in a day after
     rescheduling. It is calculated by number of the missed callbacks / runtime
@@ -746,8 +746,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.MissedCallbackFrequencyInput" units="count"
     expires_after="2026-05-24">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of missed callbacks of input streams in a day. It is calculated
     by number of the missed callbacks / runtime of the stream. This value is
@@ -757,8 +757,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.MissedCallbackFrequencyOutput" units="count"
     expires_after="2026-03-25">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of missed callbacks of output streams in a day. It is calculated
     by number of the missed callbacks / runtime of the stream. This value is
@@ -768,8 +768,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.MissedCallbackSecondTimeInput" units="seconds"
     expires_after="2026-03-25">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The second time missed callbacks happened on input streams in CRAS (Chrome
     OS audio server). When the second time audio thread misses callback
@@ -779,8 +779,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.MissedCallbackSecondTimeOutput" units="seconds"
     expires_after="2026-03-25">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The second time missed callbacks happened on output streams in CRAS (Chrome
     OS audio server). When the second time audio thread misses callback
@@ -790,9 +790,9 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.NoiseCancellationEnabledSource"
     enum="AudioSettingsChangeSource" expires_after="2026-01-05">
-  <owner>gavinwill@google.com</owner>
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Records the source of enabling/disabling noise cancellation.
   </summary>
@@ -800,24 +800,24 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.OutputVolumeChangedSource"
     enum="AudioSettingsChangeSource" expires_after="2026-09-01">
-  <owner>gavinwill@google.com</owner>
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Records the source of a change to the output volume.</summary>
 </histogram>
 
 <histogram name="Cras.OutputVolumeMutedSource" enum="AudioSettingsChangeSource"
     expires_after="2026-06-10">
-  <owner>gavinwill@google.com</owner>
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Records the source of muting/unmuting the output volume.</summary>
 </histogram>
 
 <histogram name="Cras.PeerSupportedA2dpCodecs" units="units"
     expires_after="2025-11-15">
-  <owner>jrwu@google.com</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>jrwu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Records the supported A2DP codecs claimed by the connected BT headset.
 
@@ -831,8 +831,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.RtcDevicePair" enum="CrasDevicePair"
     expires_after="2026-03-29">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     After one webRTC stream is completed, the corresponding device pair will be
     logged. The runtime shorter than 1s will be ignored.
@@ -841,8 +841,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.RtcRuntime.{InDevice}.{OutDevice}" units="seconds"
     expires_after="2025-09-14">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The runtime of webRTC streams using input device {InDevice} and output
     device {OutDevice}. This log will be logged after a stream is completed or
@@ -904,8 +904,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.SetAecRefDeviceType" enum="CrasDeviceType"
     expires_after="2026-03-25">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     It is used to log the call to InputStream::SetOutputDeviceForAec() which
     results different types of audio device being set as AEC referefence in
@@ -918,22 +918,22 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.SoundCardInit.CalibrationResult" enum="CalibrationResult"
     expires_after="2025-08-01">
-  <owner>judyhsiao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>judyhsiao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Logs the smart amp calibration result at each boot time.</summary>
 </histogram>
 
 <histogram name="Cras.SoundCardInit.ExitCode" enum="SoundCardInitResult"
     expires_after="2025-08-01">
-  <owner>judyhsiao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>judyhsiao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Logs the sound_card_init exit code at each boot time.</summary>
 </histogram>
 
 <histogram name="Cras.SoundCardInit.WaitForSpeaker"
     enum="SoundCardInitWaitForSpeaker" expires_after="2025-08-01">
-  <owner>judyhsiao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>judyhsiao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Logs the whether the speakers are ready for SoundCardInit at boot time.
   </summary>
@@ -941,8 +941,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.SpatialAudio" enum="BooleanEnabled"
     expires_after="2025-10-07">
-  <owner>eddyhsu@chromium.org</owner>
-  <owner>chromeos-audio-sw@google.com</owner>
+  <owner>eddyhsu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio-sw@9oo91e.qjz9zk</owner>
   <summary>
     Records the user enables or not the spatial audio. This value is recorded
     for each change to the spatial audio settings.
@@ -951,8 +951,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.StreamAddError" enum="CrasStreamAddError"
     expires_after="2025-09-16">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Record the errors happen when CRAS server adss a stream to its audio thread.
   </summary>
@@ -964,8 +964,8 @@ This collects each top-level device metric type. For example,
      name="Cras.Direction" and
      name="Cras.ClientType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The callback threshold of stream in CRAS(Chrome OS audio server). It is the
     number of frames when to request more from the client. This value is
@@ -982,8 +982,8 @@ This collects each top-level device metric type. For example,
      name="Cras.Direction" and
      name="Cras.ClientType" -->
 
-  <owner>pteerapong@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>pteerapong@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The channel count of stream in CRAS(Chrome OS audio server). This value is
     recorded when the stream is created. {Cras_Direction}
@@ -995,8 +995,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.StreamClientTypeInput" enum="CrasClientType"
     expires_after="2026-06-10">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The client type of input stream in CRAS(Chrome OS audio server). This value
     is recorded when the stream is created.
@@ -1005,8 +1005,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.StreamClientTypeOutput" enum="CrasClientType"
     expires_after="2026-06-10">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The client type of output stream in CRAS(Chrome OS audio server). This value
     is recorded when the stream is created.
@@ -1015,9 +1015,9 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.StreamConnectStatus" enum="CrasStreamConnectStatus"
     expires_after="2026-06-10">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Record the status when CRAS server handles the client requests to connect
     new streams.
@@ -1026,8 +1026,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.StreamCreateError" enum="CrasStreamCreateError"
     expires_after="2026-05-24">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Record the errors happen when CRAS server creats a stream.</summary>
 </histogram>
 
@@ -1037,8 +1037,8 @@ This collects each top-level device metric type. For example,
      name="Cras.Direction" and
      name="Cras.ClientType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The bit map of effects to be enabled on this stream. This value is recorded
     when the stream is destroyed and has a duration of at least 10 seconds.
@@ -1051,8 +1051,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.StreamEffectState{Effect}" enum="StreamEffectState"
     expires_after="2026-06-10">
-  <owner>eddyhsu@google.com</owner>
-  <owner>chromeos-audio-sw@google.com</owner>
+  <owner>eddyhsu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-audio-sw@9oo91e.qjz9zk</owner>
   <summary>
     The state of system {Effect} set for a stream. This value is recorded when
     the stream is started.
@@ -1068,8 +1068,8 @@ This collects each top-level device metric type. For example,
      name="Cras.Direction" and
      name="Cras.ClientType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The flags of stream in CRAS(Chrome OS audio server). It is the special
     handling for stream. This value is recorded when the stream is created.
@@ -1086,8 +1086,8 @@ This collects each top-level device metric type. For example,
      name="Cras.ClientType" and
      name="Cras.StreamType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of overruns happened on a stream. This value is recorded per
     stream when it gets removed and used to investigate the audio glitch/skip
@@ -1101,8 +1101,8 @@ This collects each top-level device metric type. For example,
      name="Cras.ClientType" and
      name="Cras.StreamType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of overrun frames on a stream. This value is recorded per stream
     when it gets removed and used to investigate the audio glitch/skip problem
@@ -1113,8 +1113,8 @@ This collects each top-level device metric type. For example,
 <histogram
     name="Cras.StreamRuntimeWithMinimum{Duration}{Direction}{ClientType}{StreamType}"
     units="seconds" expires_after="2024-11-10">
-  <owner>pteerapong@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>pteerapong@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Similar to Cras.StreamRuntime, but only for streams with runtime at least
     {Duration}. The value is recorded when the stream is destroyed.
@@ -1157,8 +1157,8 @@ This collects each top-level device metric type. For example,
      name="Cras.ClientType" and
      name="Cras.StreamType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The runtime of stream in CRAS(ChromeOS audio server). The runtime is the
     duration between creating and destroying a stream. The value is recorded
@@ -1175,8 +1175,8 @@ This collects each top-level device metric type. For example,
      name="Cras.Direction" and
      name="Cras.ClientType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The sampling format of stream in CRAS(Chrome OS audio server). This value is
     recorded when the stream is created. {Cras_Direction}
@@ -1192,8 +1192,8 @@ This collects each top-level device metric type. For example,
      name="Cras.Direction" and
      name="Cras.ClientType" -->
 
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The sampling rate of stream in CRAS(Chrome OS audio server). This value is
     recorded when the stream is created. {Cras_Direction}
@@ -1205,8 +1205,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.UcmCreateStatus.{Type}" enum="UcmCreateStatus"
     expires_after="2025-12-03">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>Checks whether a UCM instance is created successfully.</summary>
   <token key="Type">
     <variant name="HDMI"/>
@@ -1216,8 +1216,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.UnderrunsPerDeviceDuringAPNC{Device}" units="count"
     expires_after="2026-05-24">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of underruns happening when AP NC is running. The metric will not
     be sent if there is no NC enabled during the device runtime.
@@ -1227,8 +1227,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.UnderrunsPerDevice{Device}" units="count"
     expires_after="2026-05-24">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     The number of underruns happened on one audio device. Underrun here means
     there are no samples in device buffer while device is playing. It is
@@ -1239,15 +1239,15 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.VoiceIsolationEnabledChangeSource"
     enum="AudioSettingsChangeSource" expires_after="2025-11-18">
-  <owner>hunghsienchen@chromium.org</owner>
-  <owner>chromeos-audio-sw@google.com</owner>
+  <owner>hunghsienchen@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio-sw@9oo91e.qjz9zk</owner>
   <summary>Records the source of enabling/disabling voice isolation.</summary>
 </histogram>
 
 <histogram name="Cras.VoiceIsolationPreferredEffectChange"
     enum="CrasAudioEffectType" expires_after="2025-11-18">
-  <owner>hunghsienchen@chromium.org</owner>
-  <owner>chromeos-audio-sw@google.com</owner>
+  <owner>hunghsienchen@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio-sw@9oo91e.qjz9zk</owner>
   <summary>
     Records the voice isolation preferred effect change from the audio setting
     page. Currently the options provided to the users are only Style Transfer
@@ -1256,8 +1256,8 @@ This collects each top-level device metric type. For example,
 </histogram>
 
 <histogram name="Cras.WakeDelay" units="ms" expires_after="2025-09-28">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Logs how long the audio thread delays to wake up. It's logged every time the
     audio thread delays to wake up. Delays less than 1ms are ignored.
@@ -1266,8 +1266,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.WakeDelayCountPer10kWakes" units="count"
     expires_after="2025-09-28">
-  <owner>yuhsuan@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>yuhsuan@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     Logs how many times the audio thread delayed waking up per 10k wakes. Delays
     less than 1ms are ignored.
@@ -1276,8 +1276,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.WebRTC.Audio.ApmCaptureInputLevelAverageRms"
     units="dBFS (negated)" expires_after="2024-01-14">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     This histogram reports the peak RMS of the signal in the output of WebRTC's
     Audio Processing Module run in CRAS, after all WebRTC audio processing. A
@@ -1290,8 +1290,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.WebRTC.Audio.ApmCaptureInputLevelPeakRms"
     units="dBFS (negated)" expires_after="2022-09-20">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     This histogram reports the peak RMS of the signal coming in to WebRTC's
     Audio Processing Module run in CRAS, prior to any WebRTC processing. A new
@@ -1304,8 +1304,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.WebRTC.Audio.ApmCaptureOutputLevelAverageRms"
     units="dBFS (negated)" expires_after="2022-05-01">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     This histogram reports the average RMS of the signal in the output of
     WebRTC's Audio Processing Module run in CRAS, after all audio WebRTC
@@ -1317,8 +1317,8 @@ This collects each top-level device metric type. For example,
 
 <histogram name="Cras.WebRTC.Audio.ApmCaptureOutputLevelPeakRms"
     units="dBFS (negated)" expires_after="2022-05-01">
-  <owner>hychao@chromium.org</owner>
-  <owner>chromeos-audio@google.com</owner>
+  <owner>hychao@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-audio@9oo91e.qjz9zk</owner>
   <summary>
     This histogram reports the peak RMS of the signal in the output of WebRTC's
     Audio Processing Module run in CRAS, after all WebRTC audio processing. A

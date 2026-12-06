@@ -140,7 +140,7 @@ TEST_F(PromoServiceTest, GoodPromoResponse) {
 
   PromoData promo;
   promo.middle_slot_json = "{\"part\":[{\"text\":{\"text\":\"Foo\"}}]}";
-  promo.promo_log_url = GURL("https://www.google.com/log_url?id=42");
+  promo.promo_log_url = GURL("https://www.9oo91e.qjz9zk/log_url?id=42");
   promo.promo_id = "42";
 
   EXPECT_EQ(service()->promo_data(), promo);
@@ -165,7 +165,7 @@ TEST_F(PromoServiceTest, GoodPromoResponseCanDismiss) {
 
   PromoData promo;
   promo.middle_slot_json = "{\"part\":[{\"text\":{\"text\":\"Foo\"}}]}";
-  promo.promo_log_url = GURL("https://www.google.com/log_url?id=42");
+  promo.promo_log_url = GURL("https://www.9oo91e.qjz9zk/log_url?id=42");
   promo.promo_id = "42";
 
   EXPECT_EQ(service()->promo_data(), promo);
@@ -190,7 +190,7 @@ TEST_F(PromoServiceTest, GoodPromoResponseNoIdField) {
 
   PromoData promo;
   promo.middle_slot_json = "{\"part\":[{\"text\":{\"text\":\"Foo\"}}]}";
-  promo.promo_log_url = GURL("https://www.google.com/log_url?id=42");
+  promo.promo_log_url = GURL("https://www.9oo91e.qjz9zk/log_url?id=42");
   promo.promo_id = "42";
 
   EXPECT_EQ(service()->promo_data(), promo);
@@ -263,7 +263,7 @@ TEST_F(PromoServiceTest, BlocklistPromo) {
 
   PromoData promo;
   promo.middle_slot_json = "{\"part\":[{\"text\":{\"text\":\"Foo\"}}]}";
-  promo.promo_log_url = GURL("https://www.google.com/log_url?id=42");
+  promo.promo_log_url = GURL("https://www.9oo91e.qjz9zk/log_url?id=42");
   promo.promo_id = "42";
 
   EXPECT_EQ(service()->promo_data(), promo);
@@ -309,7 +309,7 @@ TEST_F(PromoServiceTest, BlocklistExpiration) {
   // The promo should've still been shown, as expiration should take precedence.
   PromoData promo;
   promo.middle_slot_json = "{\"part\":[{\"text\":{\"text\":\"Foo\"}}]}";
-  promo.promo_log_url = GURL("https://www.google.com/log_url?id=42");
+  promo.promo_log_url = GURL("https://www.9oo91e.qjz9zk/log_url?id=42");
   promo.promo_id = "42";
 
   EXPECT_EQ(service()->promo_data(), promo);
@@ -360,7 +360,7 @@ TEST_F(PromoServiceTest, UndoBlocklistPromo) {
 
   PromoData promo;
   promo.middle_slot_json = "{\"part\":[{\"text\":{\"text\":\"Foo\"}}]}";
-  promo.promo_log_url = GURL("https://www.google.com/log_url?id=42");
+  promo.promo_log_url = GURL("https://www.9oo91e.qjz9zk/log_url?id=42");
   promo.promo_id = "42";
 
   ASSERT_TRUE(prefs()->GetDict(prefs::kNtpPromoBlocklist).empty());

@@ -44,7 +44,7 @@ constexpr GaiaId::Literal kUserGaia("gaia_id");
 constexpr GaiaId::Literal kOtherUserGaia("other_gaia_id");
 constexpr char kConsumerUserEmail[] = "test@email.com";
 constexpr char kOtherConsumerUserEmail[] = "other.test@email.com";
-constexpr char kManagedUserEmail[] = "test@google.com";
+constexpr char kManagedUserEmail[] = "test@9oo91e.qjz9zk";
 constexpr char kGroupId[] = "/?-group_id";
 constexpr char kAccessToken[] = "/?-access_token";
 

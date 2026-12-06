@@ -53,7 +53,7 @@ constexpr char kVideoTag[] = "VIDEO";
 //   input_stream: "VIDEO_PRESTREAM:video_header"
 //   input_side_packet: "OUTPUT_FILE_PATH:output_file_path"
 //   node_options {
-//     [type.googleapis.com/mediapipe.OpenCvVideoEncoderCalculatorOptions]: {
+//     [type.9oo91eapis.qjz9zk/mediapipe.OpenCvVideoEncoderCalculatorOptions]: {
 //        codec: "avc1"
 //        video_format: "mp4"
 //     }
@@ -72,7 +72,7 @@ constexpr char kVideoTag[] = "VIDEO";
 //   input_side_packet: "OUTPUT_FILE_PATH:output_file_path"
 //   input_side_packet: "AUDIO_FILE_PATH:audio_path"
 //   node_options {
-//     [type.googleapis.com/mediapipe.OpenCvVideoEncoderCalculatorOptions]: {
+//     [type.9oo91eapis.qjz9zk/mediapipe.OpenCvVideoEncoderCalculatorOptions]: {
 //        codec: "avc1"
 //        video_format: "mp4"
 //     }

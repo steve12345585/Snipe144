@@ -32,7 +32,7 @@ import {
 import {VideoResolutionSettings} from './video_resolution.js';
 
 const helpUrl =
-    'https://support.google.com/chromebook/?p=camera_usage_on_chromebook';
+    'https://support.9oo91e.qjz9zk/chromebook/?p=camera_usage_on_chromebook';
 
 function bindButton(openerId: string, callback: () => void): void {
   const opener = dom.get(`#${openerId}`, HTMLElement);

@@ -45,7 +45,7 @@ bool g_skip_completion_port_on_success_enabled = true;
 // System (IFS) handles. Returns false on error or if any available transport
 // protocol doesn't return IFS handles. An IFS handle is required to use
 // FILE_SKIP_COMPLETION_PORT_ON_SUCCESS. See
-// https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-setfilecompletionnotificationmodes#:~:text=FILE_SKIP_COMPLETION_PORT_ON_SUCCESS
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winbase/nf-winbase-setfilecompletionnotificationmodes#:~:text=FILE_SKIP_COMPLETION_PORT_ON_SUCCESS
 bool SkipCompletionPortOnSuccessIsSupported() {
   size_t info_count = 1;
 
@@ -114,7 +114,7 @@ class WSAEventHandleTraits {
 // "Windows Sockets 2 event objects are system objects in Windows environments"
 // so `base::win::VerifierTraits` verifier can be used.
 // Source:
-// https://learn.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-wsacreateevent
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winsock2/nf-winsock2-wsacreateevent
 #if DCHECK_IS_ON()
 using VerifierTraits = base::win::VerifierTraits;
 #else
@@ -302,7 +302,7 @@ int TcpSocketIoCompletionPortWin::Write(
                 /*lpCompletionRoutine=*/nullptr);
 
   // "Citations" below are from
-  // https://learn.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-wsasend
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winsock2/nf-winsock2-wsasend
 
   if (rv == 0) {
     // When "the send operation has completed immediately, WSASend returns zero"
@@ -512,7 +512,7 @@ int TcpSocketIoCompletionPortWin::HandleReadRequest(
       nullptr);
 
   // "Citations" below are from
-  // https://learn.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-wsarecv
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winsock2/nf-winsock2-wsarecv
 
   if (rv == 0) {
     // When "the receive operation has completed immediately, WSARecv returns

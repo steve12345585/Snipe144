@@ -413,7 +413,7 @@ class SyncConfirmationUITest
 IN_PROC_BROWSER_TEST_P(SyncConfirmationUITest,
                        RecordConsentWithEscapedHtmlCharacters) {
   AccountInfo account_info = identity_test_env()->MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   account_info = FillAccountInfoWithEscapedHtmlCharacters(account_info);
   identity_test_env()->UpdateAccountInfoForAccount(account_info);
 

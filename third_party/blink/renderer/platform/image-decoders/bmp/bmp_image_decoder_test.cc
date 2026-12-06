@@ -21,7 +21,7 @@
 #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || \
     (BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CASTOS))
 // GN deps checking doesn't understand #if guards, so we need to use nogncheck
-// here: https://gn.googlesource.com/gn/+/main/docs/reference.md#nogncheck
+// here: https://gn.9oo91esource.qjz9zk/gn/+/main/docs/reference.md#nogncheck
 #include "ui/base/test/skia_gold_matching_algorithm.h"  // nogncheck
 #include "ui/base/test/skia_gold_pixel_diff.h"          // nogncheck
 #endif

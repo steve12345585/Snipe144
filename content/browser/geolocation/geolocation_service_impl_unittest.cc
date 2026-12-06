@@ -89,7 +89,7 @@ class GeolocationServiceTest : public RenderViewHostImplTestHarness {
 
   void SetUp() override {
     RenderViewHostImplTestHarness::SetUp();
-    NavigateAndCommit(GURL("https://www.google.com/maps"));
+    NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/maps"));
     static_cast<TestBrowserContext*>(GetBrowserContext())
         ->SetPermissionControllerDelegate(
             std::make_unique<TestPermissionManager>());

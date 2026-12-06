@@ -125,7 +125,7 @@ std::string HashWallpaperFilesIdStr(std::string_view files_id_unhashed) {
   }
 
   std::vector<uint8_t> data = *salt;
-  // Note: The original code in https://codereview.chromium.org/1886653002/
+  // Note: The original code in https://codereview.ch40m1um.qjz9zk/1886653002/
   // presumably meant to lowercase the input string before hashing, but it did
   // not.
   base::Extend(data, base::as_byte_span(files_id_unhashed));

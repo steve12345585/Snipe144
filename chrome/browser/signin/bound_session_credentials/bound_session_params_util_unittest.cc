@@ -20,8 +20,8 @@ namespace {
 
 BoundSessionParams CreateBoundSessionParamsWithNoCookies(
     const std::string& session_id,
-    const std::string& site = "https://google.com/",
-    const std::string& refresh_url = "https://google.com/rotate") {
+    const std::string& site = "https://9oo91e.qjz9zk/",
+    const std::string& refresh_url = "https://9oo91e.qjz9zk/rotate") {
   BoundSessionParams params;
   params.set_session_id(session_id);
   params.set_site(site);
@@ -31,7 +31,7 @@ BoundSessionParams CreateBoundSessionParamsWithNoCookies(
 }
 
 Credential CreateCookieCredential(const std::string& name,
-                                  const std::string& domain = ".google.com",
+                                  const std::string& domain = ".9oo91e.qjz9zk",
                                   const std::string& path = "/") {
   Credential credential;
   CookieCredential* cookie = credential.mutable_cookie_credential();
@@ -91,26 +91,26 @@ TEST(BoundSessionParamsUtilTest, ParamsValid) {
 
 TEST(BoundSessionParamsUtilTest, ParamsValidYoutube) {
   BoundSessionParams params = CreateValidBoundSessionParams();
-  params.set_site("https://youtube.com/");
-  UpdateAllDomains(params, "youtube.com");
+  params.set_site("https://y0u1ub3.qjz9zk/");
+  UpdateAllDomains(params, "y0u1ub3.qjz9zk");
   EXPECT_TRUE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, ParamsValidWithRefreshUrlSameSite) {
   BoundSessionParams params = CreateValidBoundSessionParams();
-  params.set_refresh_url("https://accounts.google.com/rotate");
+  params.set_refresh_url("https://accounts.9oo91e.qjz9zk/rotate");
   EXPECT_TRUE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, ParamsValidWithCookieDomainWithLeadingDot) {
   BoundSessionParams params = CreateValidBoundSessionParams();
-  UpdateAllCookieCredentialsDomains(params, ".google.com");
+  UpdateAllCookieCredentialsDomains(params, ".9oo91e.qjz9zk");
   EXPECT_TRUE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, ParamsValidWithCookieDomainWithoutLeadingDot) {
   BoundSessionParams params = CreateValidBoundSessionParams();
-  UpdateAllCookieCredentialsDomains(params, "google.com");
+  UpdateAllCookieCredentialsDomains(params, "9oo91e.qjz9zk");
   EXPECT_TRUE(AreParamsValid(params));
 }
 
@@ -143,13 +143,13 @@ TEST(BoundSessionParamsUtilTest, ParamsInvalidMissingSite) {
 
 TEST(BoundSessionParamsUtilTest, ParamsInvalidSiteInvalid) {
   BoundSessionParams params = CreateValidBoundSessionParams();
-  params.set_site("http//google.com");
+  params.set_site("http//9oo91e.qjz9zk");
   EXPECT_FALSE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, ParamsInvalidSiteNotCanonical) {
   BoundSessionParams params = CreateValidBoundSessionParams();
-  params.set_site("https://google.com");
+  params.set_site("https://9oo91e.qjz9zk");
   EXPECT_FALSE(AreParamsValid(params));
 }
 
@@ -211,7 +211,7 @@ TEST(BoundSessionParamsUtilTest, ParamsInvalidCookieCredentialInvalidDomain) {
 }
 
 TEST(BoundSessionParamsUtilTest, GetBoundSessionKey) {
-  const GURL kUrl("https://google.com");
+  const GURL kUrl("https://9oo91e.qjz9zk");
   const std::string kSessionId = "123456";
   BoundSessionParams params = CreateValidBoundSessionParams();
   params.set_site(kUrl.spec());
@@ -223,50 +223,50 @@ TEST(BoundSessionParamsUtilTest, GetBoundSessionKey) {
 
 TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeValidMixedLeadingDot) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
-  *params.add_credentials() = CreateCookieCredential("cookie1", ".google.com");
-  *params.add_credentials() = CreateCookieCredential("cookie2", "google.com");
-  EXPECT_EQ(GetBoundSessionScope(params), GURL("https://google.com"));
+      "test_session", "https://9oo91e.qjz9zk/");
+  *params.add_credentials() = CreateCookieCredential("cookie1", ".9oo91e.qjz9zk");
+  *params.add_credentials() = CreateCookieCredential("cookie2", "9oo91e.qjz9zk");
+  EXPECT_EQ(GetBoundSessionScope(params), GURL("https://9oo91e.qjz9zk"));
   EXPECT_TRUE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeValidSubdomain) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
+      "test_session", "https://9oo91e.qjz9zk/");
   *params.add_credentials() =
-      CreateCookieCredential("cookie1", ".accounts.google.com");
+      CreateCookieCredential("cookie1", ".accounts.9oo91e.qjz9zk");
   *params.add_credentials() =
-      CreateCookieCredential("cookie2", ".accounts.google.com");
-  EXPECT_EQ(GetBoundSessionScope(params), GURL("https://accounts.google.com"));
+      CreateCookieCredential("cookie2", ".accounts.9oo91e.qjz9zk");
+  EXPECT_EQ(GetBoundSessionScope(params), GURL("https://accounts.9oo91e.qjz9zk"));
   EXPECT_TRUE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeValidWithPath) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
+      "test_session", "https://9oo91e.qjz9zk/");
   *params.add_credentials() =
-      CreateCookieCredential("cookie1", ".accounts.google.com", "/secure");
+      CreateCookieCredential("cookie1", ".accounts.9oo91e.qjz9zk", "/secure");
   *params.add_credentials() =
-      CreateCookieCredential("cookie2", ".accounts.google.com", "/secure");
+      CreateCookieCredential("cookie2", ".accounts.9oo91e.qjz9zk", "/secure");
   EXPECT_EQ(GetBoundSessionScope(params),
-            GURL("https://accounts.google.com/secure"));
+            GURL("https://accounts.9oo91e.qjz9zk/secure"));
   EXPECT_TRUE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeInvalidWrongSite) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
-  *params.add_credentials() = CreateCookieCredential("cookie", ".youtube.com");
+      "test_session", "https://9oo91e.qjz9zk/");
+  *params.add_credentials() = CreateCookieCredential("cookie", ".y0u1ub3.qjz9zk");
   EXPECT_EQ(GetBoundSessionScope(params), GURL());
   EXPECT_FALSE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeInvalidDifferentDomains) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
-  *params.add_credentials() = CreateCookieCredential("cookie1", ".google.com");
+      "test_session", "https://9oo91e.qjz9zk/");
+  *params.add_credentials() = CreateCookieCredential("cookie1", ".9oo91e.qjz9zk");
   *params.add_credentials() =
-      CreateCookieCredential("cookie2", ".accounts.google.com");
+      CreateCookieCredential("cookie2", ".accounts.9oo91e.qjz9zk");
   EXPECT_EQ(GetBoundSessionScope(params), GURL());
   EXPECT_FALSE(AreParamsValid(params));
 }
@@ -274,7 +274,7 @@ TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeInvalidDifferentDomains) {
 TEST(BoundSessionParamsUtilTest,
      GetBoundSessionScopeInvalidCookieDomainAllEmpty) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
+      "test_session", "https://9oo91e.qjz9zk/");
   *params.add_credentials() = CreateCookieCredential("cookie", "");
   EXPECT_EQ(GetBoundSessionScope(params), GURL());
   EXPECT_FALSE(AreParamsValid(params));
@@ -283,9 +283,9 @@ TEST(BoundSessionParamsUtilTest,
 TEST(BoundSessionParamsUtilTest,
      GetBoundSessionScopeValidCookieDomainsSomeEmpty) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
+      "test_session", "https://9oo91e.qjz9zk/");
   *params.add_credentials() =
-      CreateCookieCredential("cookie1", ".accounts.google.com");
+      CreateCookieCredential("cookie1", ".accounts.9oo91e.qjz9zk");
   *params.add_credentials() = CreateCookieCredential("cookie2", "");
   EXPECT_EQ(GetBoundSessionScope(params), GURL());
   EXPECT_FALSE(AreParamsValid(params));
@@ -293,11 +293,11 @@ TEST(BoundSessionParamsUtilTest,
 
 TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeInvalidDifferentPaths) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
+      "test_session", "https://9oo91e.qjz9zk/");
   *params.add_credentials() =
-      CreateCookieCredential("cookie1", ".accounts.google.com", "/p1");
+      CreateCookieCredential("cookie1", ".accounts.9oo91e.qjz9zk", "/p1");
   *params.add_credentials() =
-      CreateCookieCredential("cookie2", ".accounts.google.com", "/p2");
+      CreateCookieCredential("cookie2", ".accounts.9oo91e.qjz9zk", "/p2");
   EXPECT_EQ(GetBoundSessionScope(params), GURL());
   EXPECT_FALSE(AreParamsValid(params));
 }
@@ -305,20 +305,20 @@ TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeInvalidDifferentPaths) {
 TEST(BoundSessionParamsUtilTest,
      GetBoundSessionScopeInvalidDifferentPathsSomeEmpty) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
+      "test_session", "https://9oo91e.qjz9zk/");
   *params.add_credentials() =
-      CreateCookieCredential("cookie1", ".accounts.google.com", "/p1");
+      CreateCookieCredential("cookie1", ".accounts.9oo91e.qjz9zk", "/p1");
   *params.add_credentials() =
-      CreateCookieCredential("cookie2", ".accounts.google.com");
+      CreateCookieCredential("cookie2", ".accounts.9oo91e.qjz9zk");
   EXPECT_EQ(GetBoundSessionScope(params), GURL());
   EXPECT_FALSE(AreParamsValid(params));
 }
 
 TEST(BoundSessionParamsUtilTest, GetBoundSessionScopeInvalidDomainInvalid) {
   BoundSessionParams params = CreateBoundSessionParamsWithNoCookies(
-      "test_session", "https://google.com/");
+      "test_session", "https://9oo91e.qjz9zk/");
   *params.add_credentials() =
-      CreateCookieCredential("cookie", "google.com/path");
+      CreateCookieCredential("cookie", "9oo91e.qjz9zk/path");
   EXPECT_EQ(GetBoundSessionScope(params), GURL());
   EXPECT_FALSE(AreParamsValid(params));
 }
@@ -340,8 +340,8 @@ TEST(BoundSessionParamsUtilTest, AreSameSessionParamsSameSiteAndSessionId) {
 TEST(BoundSessionParamsUtilTest, AreSameSessionParamsDifferentSite) {
   BoundSessionParams params = CreateValidBoundSessionParams();
   BoundSessionParams params2 = CreateValidBoundSessionParams();
-  params2.set_site("https://youtube.com/");
-  UpdateAllDomains(params2, "youtube.com");
+  params2.set_site("https://y0u1ub3.qjz9zk/");
+  UpdateAllDomains(params2, "y0u1ub3.qjz9zk");
   EXPECT_FALSE(AreSameSessionParams(params, params2));
 }
 
@@ -354,55 +354,55 @@ TEST(BoundSessionParamsUtilTest, AreSameSessionParamsDifferentSessionId) {
 
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathRelative) {
   GURL resolved_url =
-      ResolveEndpointPath(GURL("https://google.com/path1"), "/path2");
-  EXPECT_EQ(resolved_url, GURL("https://google.com/path2"));
+      ResolveEndpointPath(GURL("https://9oo91e.qjz9zk/path1"), "/path2");
+  EXPECT_EQ(resolved_url, GURL("https://9oo91e.qjz9zk/path2"));
 }
 
 // This is an edge-case that is not banned by the standard (at least yet).
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathRelativeEmpty) {
-  GURL resolved_url = ResolveEndpointPath(GURL("https://google.com/path1"), "");
-  EXPECT_EQ(resolved_url, GURL("https://google.com/path1"));
+  GURL resolved_url = ResolveEndpointPath(GURL("https://9oo91e.qjz9zk/path1"), "");
+  EXPECT_EQ(resolved_url, GURL("https://9oo91e.qjz9zk/path1"));
 }
 
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathRelativeEmptyPath) {
   GURL resolved_url =
-      ResolveEndpointPath(GURL("https://google.com/path1"), "/");
-  EXPECT_EQ(resolved_url, GURL("https://google.com/"));
+      ResolveEndpointPath(GURL("https://9oo91e.qjz9zk/path1"), "/");
+  EXPECT_EQ(resolved_url, GURL("https://9oo91e.qjz9zk/"));
 }
 
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathRelativeEmptyRequestPath) {
-  GURL resolved_url = ResolveEndpointPath(GURL("https://google.com"), "/path1");
-  EXPECT_EQ(resolved_url, GURL("https://google.com/path1"));
+  GURL resolved_url = ResolveEndpointPath(GURL("https://9oo91e.qjz9zk"), "/path1");
+  EXPECT_EQ(resolved_url, GURL("https://9oo91e.qjz9zk/path1"));
 }
 
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathAbsoluteSameDomain) {
   GURL resolved_url =
-      ResolveEndpointPath(GURL("https://accounts.google.com/path1"),
-                          "https://accounts.google.com/path2");
-  EXPECT_EQ(resolved_url, GURL("https://accounts.google.com/path2"));
+      ResolveEndpointPath(GURL("https://accounts.9oo91e.qjz9zk/path1"),
+                          "https://accounts.9oo91e.qjz9zk/path2");
+  EXPECT_EQ(resolved_url, GURL("https://accounts.9oo91e.qjz9zk/path2"));
 }
 
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathAbsoluteSameSite) {
-  GURL resolved_url = ResolveEndpointPath(GURL("https://mail.google.com/path1"),
-                                          "https://accounts.google.com/path2");
-  EXPECT_EQ(resolved_url, GURL("https://accounts.google.com/path2"));
+  GURL resolved_url = ResolveEndpointPath(GURL("https://mail.9oo91e.qjz9zk/path1"),
+                                          "https://accounts.9oo91e.qjz9zk/path2");
+  EXPECT_EQ(resolved_url, GURL("https://accounts.9oo91e.qjz9zk/path2"));
 }
 
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathAbsoluteOtherSite) {
-  GURL resolved_url = ResolveEndpointPath(GURL("https://mail.google.com/path1"),
+  GURL resolved_url = ResolveEndpointPath(GURL("https://mail.9oo91e.qjz9zk/path1"),
                                           "https://accounts.other.com/path2");
   EXPECT_FALSE(resolved_url.is_valid());
 }
 
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathAbsoluteOtherScheme) {
   GURL resolved_url =
-      ResolveEndpointPath(GURL("https://accounts.google.com/path1"),
-                          "http://accounts.google.com/path2");
+      ResolveEndpointPath(GURL("https://accounts.9oo91e.qjz9zk/path1"),
+                          "http://accounts.9oo91e.qjz9zk/path2");
   EXPECT_FALSE(resolved_url.is_valid());
 }
 
 TEST(BoundSessionParamsUtilTest, ResolveEndpointPathInvalidRequestUrl) {
-  GURL resolved_url = ResolveEndpointPath(GURL(), "https://google.com/path1");
+  GURL resolved_url = ResolveEndpointPath(GURL(), "https://9oo91e.qjz9zk/path1");
   EXPECT_FALSE(resolved_url.is_valid());
 }
 
@@ -416,26 +416,26 @@ TEST_P(CreateBoundSessionsParamsFromRegistrationPayloadTest, Valid) {
   payload.refresh_url = "/rotate";
   payload.credentials = {CreateRegisterBoundSessionPayloadCredential(
                              /*name=*/"test_cookie_name_1",
-                             /*domain=*/".google.com", /*path=*/"/"),
+                             /*domain=*/".9oo91e.qjz9zk", /*path=*/"/"),
                          CreateRegisterBoundSessionPayloadCredential(
                              /*name=*/"test_cookie_name_2",
-                             /*domain=*/".google.com", /*path=*/"/")};
+                             /*domain=*/".9oo91e.qjz9zk", /*path=*/"/")};
   const BoundSessionParams params =
       CreateBoundSessionsParamsFromRegistrationPayload(
-          payload, /*request_url=*/GURL("https://example.google.com/request"),
-          /*site=*/GURL("https://google.com/"), /*wrapped_key=*/"secret",
+          payload, /*request_url=*/GURL("https://example.9oo91e.qjz9zk/request"),
+          /*site=*/GURL("https://9oo91e.qjz9zk/"), /*wrapped_key=*/"secret",
           session_origin);
 
   ASSERT_TRUE(AreParamsValid(params));
   EXPECT_EQ(params.session_id(), "test_session_id");
-  EXPECT_EQ(params.refresh_url(), "https://example.google.com/rotate");
+  EXPECT_EQ(params.refresh_url(), "https://example.9oo91e.qjz9zk/rotate");
   EXPECT_EQ(params.wrapped_key(), "secret");
-  EXPECT_EQ(params.site(), "https://google.com/");
+  EXPECT_EQ(params.site(), "https://9oo91e.qjz9zk/");
   EXPECT_EQ(params.session_origin(), session_origin);
   const std::vector<bound_session_credentials::Credential>
       expected_credentials = {
-          CreateCookieCredential("test_cookie_name_1", ".google.com", "/"),
-          CreateCookieCredential("test_cookie_name_2", ".google.com", "/")};
+          CreateCookieCredential("test_cookie_name_1", ".9oo91e.qjz9zk", "/"),
+          CreateCookieCredential("test_cookie_name_2", ".9oo91e.qjz9zk", "/")};
   EXPECT_THAT(
       params.credentials(),
       UnorderedPointwise(base::test::EqualsProto(), expected_credentials));
@@ -447,14 +447,14 @@ TEST_P(CreateBoundSessionsParamsFromRegistrationPayloadTest, InvalidSite) {
   payload.refresh_url = "/rotate";
   payload.credentials = {CreateRegisterBoundSessionPayloadCredential(
                              /*name=*/"test_cookie_name_1",
-                             /*domain=*/".google.com", /*path=*/"/"),
+                             /*domain=*/".9oo91e.qjz9zk", /*path=*/"/"),
                          CreateRegisterBoundSessionPayloadCredential(
                              /*name=*/"test_cookie_name_2",
-                             /*domain=*/".google.com", /*path=*/"/")};
+                             /*domain=*/".9oo91e.qjz9zk", /*path=*/"/")};
 
   const BoundSessionParams params =
       CreateBoundSessionsParamsFromRegistrationPayload(
-          payload, /*request_url=*/GURL("https://example.google.com/request"),
+          payload, /*request_url=*/GURL("https://example.9oo91e.qjz9zk/request"),
           /*site=*/GURL(), /*wrapped_key=*/"secret", GetParam());
 
   EXPECT_FALSE(AreParamsValid(params));
@@ -467,15 +467,15 @@ TEST_P(CreateBoundSessionsParamsFromRegistrationPayloadTest,
   payload.refresh_url = "/rotate";
   payload.credentials = {CreateRegisterBoundSessionPayloadCredential(
                              /*name=*/"test_cookie_name_1",
-                             /*domain=*/".google.com", /*path=*/"/"),
+                             /*domain=*/".9oo91e.qjz9zk", /*path=*/"/"),
                          CreateRegisterBoundSessionPayloadCredential(
                              /*name=*/"test_cookie_name_2",
-                             /*domain=*/".google.com", /*path=*/"/")};
+                             /*domain=*/".9oo91e.qjz9zk", /*path=*/"/")};
 
   const BoundSessionParams params =
       CreateBoundSessionsParamsFromRegistrationPayload(
           payload, /*request_url=*/GURL(),
-          /*site=*/GURL("https://google.com/"), /*wrapped_key=*/"secret",
+          /*site=*/GURL("https://9oo91e.qjz9zk/"), /*wrapped_key=*/"secret",
           GetParam());
 
   EXPECT_FALSE(AreParamsValid(params));

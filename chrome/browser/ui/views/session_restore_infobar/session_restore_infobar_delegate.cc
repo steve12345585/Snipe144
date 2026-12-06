@@ -17,6 +17,13 @@
 #include "chrome/common/pref_names.h"
 #include "chrome/grit/branded_strings.h"
 #include "chrome/grit/generated_resources.h"
+// Google-only session-restore infobar strings; unbranded fallbacks.
+#ifndef IDS_SESSION_RESTORE_LINK
+#define IDS_SESSION_RESTORE_LINK IDS_SETTINGS
+#endif
+#ifndef IDS_SESSION_RESTORE_LINK_ARIA_LABEL
+#define IDS_SESSION_RESTORE_LINK_ARIA_LABEL IDS_SETTINGS
+#endif
 #include "components/infobars/content/content_infobar_manager.h"
 #include "components/infobars/core/infobar.h"
 #include "components/infobars/core/infobar_manager.h"
@@ -154,10 +161,20 @@ bool SessionRestoreInfoBarDelegate::ShouldExpire(
 std::u16string SessionRestoreInfoBarDelegate::GetMessageText() const {
   switch (message_type_) {
     case InfobarMessageType::kTurnOffFromRestart:
+#ifdef IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_RESTART
       return l10n_util::GetStringUTF16(
           IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_RESTART);
+#else
+      return u"Continue where you left off: your browser restores your tabs "
+             u"every time you restart. To turn this off, go to";
+#endif
     case InfobarMessageType::kTurnOnSessionRestore:
+#ifdef IDS_SESSION_RESTORE_TURN_ON
       return l10n_util::GetStringUTF16(IDS_SESSION_RESTORE_TURN_ON);
+#else
+      return u"Continue where you left off: your browser can restore your tabs "
+             u"every time you restart. To turn this on, go to";
+#endif
     case InfobarMessageType::kNone:
       return std::u16string();
   }

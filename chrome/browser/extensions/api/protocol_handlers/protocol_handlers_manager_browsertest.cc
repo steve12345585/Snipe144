@@ -261,7 +261,7 @@ IN_PROC_BROWSER_TEST_F(ProtocolHandlersManagerBrowserTest,
   constexpr const char kScheme2[] = "web+ducksearch";
   auto* registry = GetProtocolHandlersRegistry();
   auto webAPI_handler =
-      CreateProtocolHandler(kScheme1, GURL("https://www.google.com/%s"));
+      CreateProtocolHandler(kScheme1, GURL("https://www.9oo91e.qjz9zk/%s"));
 
   // Simulate a protocol handler registration through the Web API.
   registry->OnAcceptRegisterProtocolHandler(webAPI_handler);
@@ -305,7 +305,7 @@ IN_PROC_BROWSER_TEST_F(ProtocolHandlersManagerBrowserTest,
 
   // Simulate a protocol handler registration through the Web API.
   auto webAPI_handler =
-      CreateProtocolHandler(kScheme1, GURL("https://www.google.com/%s"));
+      CreateProtocolHandler(kScheme1, GURL("https://www.9oo91e.qjz9zk/%s"));
   registry->OnAcceptRegisterProtocolHandler(webAPI_handler);
   ASSERT_EQ(2u, registry->GetHandlersFor(kScheme1).size());
   ASSERT_EQ(1u, registry->GetHandlersFor(kScheme2).size());

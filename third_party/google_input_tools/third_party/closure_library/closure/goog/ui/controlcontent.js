@@ -15,7 +15,7 @@
 /**
  * @fileoverview Type declaration for control content.
  *
- * @author nicksantos@google.com (Nick Santos)
+ * @author nicksantos@9oo91e.qjz9zk (Nick Santos)
  */
 goog.provide('goog.ui.ControlContent');
 

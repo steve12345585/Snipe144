@@ -23,7 +23,7 @@ constexpr char kPasswordElement[] = "password_element";
 constexpr char kPasswordDisplayName[] = "password_display_name";
 constexpr char kPasswordAvatarUrl[] = "http://avatar.url/";
 
-constexpr char kSenderEmail[] = "sender@gmail.com";
+constexpr char kSenderEmail[] = "sender@9ma1l.qjz9zk";
 constexpr char kSenderDisplayName[] = "Sender Name";
 constexpr char kSenderProfileImageUrl[] = "http://sender.url/image";
 

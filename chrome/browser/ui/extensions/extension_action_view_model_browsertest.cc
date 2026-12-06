@@ -240,13 +240,13 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
   Init();
   auto extension = CreateAndAddExtensionWithGrantedHostPermissions(
       "browser_action", extensions::ActionInfo::Type::kBrowser,
-      {"https://www.google.com/*"});
+      {"https://www.9oo91e.qjz9zk/*"});
 
   extensions::ScriptingPermissionsModifier permissions_modifier(
       browser()->profile(), extension);
   permissions_modifier.SetWithholdHostPermissions(true);
 
-  AddTab(browser(), GURL("https://www.google.com/"));
+  AddTab(browser(), GURL("https://www.9oo91e.qjz9zk/"));
 
   ExtensionActionViewModel* const model = GetViewModelForId(extension->id());
   ASSERT_TRUE(model);
@@ -285,12 +285,12 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
   Init();
   auto extension = CreateAndAddExtensionWithGrantedHostPermissions(
       "page_action", extensions::ActionInfo::Type::kPage,
-      {"https://www.google.com/*"});
+      {"https://www.9oo91e.qjz9zk/*"});
 
   extensions::ScriptingPermissionsModifier permissions_modifier(
       browser()->profile(), extension);
   permissions_modifier.SetWithholdHostPermissions(true);
-  AddTab(browser(), GURL("https://www.google.com/"));
+  AddTab(browser(), GURL("https://www.9oo91e.qjz9zk/"));
 
   ExtensionActionViewModel* const model = GetViewModelForId(extension->id());
   ASSERT_TRUE(model);
@@ -337,7 +337,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
   scoped_refptr<const extensions::Extension> extension =
       extensions::ExtensionBuilder("just hosts")
           .SetLocation(ManifestLocation::kInternal)
-          .AddHostPermission("https://www.google.com/*")
+          .AddHostPermission("https://www.9oo91e.qjz9zk/*")
           .Build();
 
   GrantActivePermissions(extension.get());
@@ -350,7 +350,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
   ASSERT_TRUE(model);
 
   // Initially load on a site that the extension doesn't have permissions to.
-  AddTab(browser(), GURL("https://www.chromium.org/"));
+  AddTab(browser(), GURL("https://www.ch40m1um.qjz9zk/"));
   content::WebContents* web_contents = GetActiveWebContents();
 
   std::unique_ptr<IconWithBadgeImageSource> image_source =
@@ -363,7 +363,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
   // Navigate to a url the extension does have permissions to. The extension is
   // set to run on click and has the current URL withheld, so it should not be
   // grayscaled and should be clickable.
-  NavigateAndCommitActiveTab(GURL("https://www.google.com/"));
+  NavigateAndCommitActiveTab(GURL("https://www.9oo91e.qjz9zk/"));
   image_source = model->GetIconImageSourceForTesting(web_contents, view_size());
   EXPECT_FALSE(image_source->grayscale());
   EXPECT_TRUE(model->IsEnabled(web_contents));
@@ -548,9 +548,9 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelGrayscaleTest, GrayscaleIcon) {
       PermissionType::kScriptableHost, PermissionType::kExplicitHost};
 
   for (auto permission_type : permission_types) {
-    // Create an extension with google.com as either an explicit or scriptable
+    // Create an extension with 9oo91e.qjz9zk as either an explicit or scriptable
     // host permission.
-    std::string host_permission = "https://www.google.com/*";
+    std::string host_permission = "https://www.9oo91e.qjz9zk/*";
     scoped_refptr<const extensions::Extension> extension =
         CreateExtension(permission_type, host_permission);
     GrantActivePermissions(extension.get());
@@ -559,8 +559,8 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelGrayscaleTest, GrayscaleIcon) {
     extensions::ScriptingPermissionsModifier permissions_modifier(
         browser()->profile(), extension);
     permissions_modifier.SetWithholdHostPermissions(true);
-    const GURL kHasPermissionUrl("https://www.google.com/");
-    const GURL kNoPermissionsUrl("https://www.chromium.org/");
+    const GURL kHasPermissionUrl("https://www.9oo91e.qjz9zk/");
+    const GURL kNoPermissionsUrl("https://www.ch40m1um.qjz9zk/");
 
     // Make sure UserScriptListener doesn't hold up the navigation.
     extensions::ExtensionsBrowserClient::Get()
@@ -685,12 +685,12 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
 
   auto extension = CreateAndAddExtensionWithGrantedHostPermissions(
       "extension name", extensions::ActionInfo::Type::kBrowser,
-      {"https://www.google.com/*"});
+      {"https://www.9oo91e.qjz9zk/*"});
 
   extensions::ScriptingPermissionsModifier permissions_modifier(
       browser()->profile(), extension);
   permissions_modifier.SetWithholdHostPermissions(true);
-  const GURL kUrl("https://www.google.com/");
+  const GURL kUrl("https://www.9oo91e.qjz9zk/");
   AddTab(browser(), kUrl);
 
   ExtensionActionViewModel* const model = GetViewModelForId(extension->id());
@@ -733,7 +733,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
   const std::u16string kNoAccessTooltip = u"active tab";
 
   const GURL kUnlistedHost("https://www.example.com");
-  const GURL kGrantedHost("https://www.google.com");
+  const GURL kGrantedHost("https://www.9oo91e.qjz9zk");
   const GURL kRestrictedHost("chrome://extensions");
   scoped_refptr<const extensions::Extension> extension =
       extensions::ExtensionBuilder("active tab")
@@ -808,10 +808,10 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
   GrantActivePermissions(extension.get());
   extension_registrar()->AddExtension(extension.get());
 
-  // Navigate the browser to google.com. Since clicking the extension would
+  // Navigate the browser to 9oo91e.qjz9zk. Since clicking the extension would
   // grant access to the page, the page interaction status should show as
   // "pending".
-  AddTab(browser(), GURL("https://www.google.com/"));
+  AddTab(browser(), GURL("https://www.9oo91e.qjz9zk/"));
   ExtensionActionViewModel* const model = GetViewModelForId(extension->id());
   ASSERT_TRUE(model);
   content::WebContents* web_contents = GetActiveWebContents();
@@ -1199,7 +1199,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionActionViewModelFeatureRolloutBrowserTest,
   ExtensionActionViewModel* const model = GetViewModelForId(extension->id());
   ASSERT_TRUE(model);
 
-  AddTab(browser(), GURL("https://www.chromium.org/"));
+  AddTab(browser(), GURL("https://www.ch40m1um.qjz9zk/"));
   content::WebContents* web_contents = GetActiveWebContents();
   int tab_id = sessions::SessionTabHelper::IdForTab(web_contents).id();
 

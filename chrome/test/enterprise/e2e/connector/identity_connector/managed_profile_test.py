@@ -55,7 +55,7 @@ class ManagedProfileTest(ChromeEnterpriseTestCase):
     self._test_dasherless_enrollment(AUTH_CODE_AUTH_URL)
 
   def _test_icebreaker_enrollment(self, auth_url):
-    icebreaker_account = "demotest@croskir.onmicrosoft.com"
+    icebreaker_account = "demotest@croskir.onm1cr050ft.qjz9zk"
     icebreaker_passwd = self.GetFileFromGCSBucket('secrets/icebreakerPassword')
     dir = os.path.dirname(os.path.abspath(__file__))
     args = [
@@ -80,7 +80,7 @@ class ManagedProfileTest(ChromeEnterpriseTestCase):
     self.assertIn(icebreaker_account, output)
 
   def _test_dasherless_enrollment(self, auth_url):
-    dasherless_account = "enterprisetest@croskir.onmicrosoft.com"
+    dasherless_account = "enterprisetest@croskir.onm1cr050ft.qjz9zk"
     dasherless_passwd = self.GetFileFromGCSBucket('secrets/dasherlessPassword')
     dir = os.path.dirname(os.path.abspath(__file__))
     args = [

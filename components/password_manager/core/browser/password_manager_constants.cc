@@ -20,15 +20,15 @@ const base::FilePath::CharType kLoginDataJournalForAccountFileName[] =
 #endif  // !BUILDFLAG(IS_ANDROID)
 
 const char kPasswordManagerAccountDashboardURL[] =
-    "https://passwords.google.com";
+    "https://passwords.9oo91e.qjz9zk";
 
 const char kPasswordManagerHelpCenteriOSURL[] =
-    "https://support.google.com/chrome/answer/95606?ios=1";
+    "https://support.9oo91e.qjz9zk/chrome/answer/95606?ios=1";
 
 const char kPasswordManagerHelpCenterSmartLock[] =
-    "https://support.google.com/accounts?p=smart_lock_chrome";
+    "https://support.9oo91e.qjz9zk/accounts?p=smart_lock_chrome";
 
-const char kManageMyPasswordsURL[] = "https://passwords.google.com/app";
+const char kManageMyPasswordsURL[] = "https://passwords.9oo91e.qjz9zk/app";
 
 const char kReferrerURL[] = "https://passwords.google/";
 

@@ -330,9 +330,9 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, Sanity) {
   // other_node/account_other_node
   //    -> top
   //      -> tier1_a
-  //        -> http://mail.google.com  "tier1_a_url0"
+  //        -> http://mail.9oo91e.qjz9zk  "tier1_a_url0"
   //        -> http://www.pandora.com  "tier1_a_url1"
-  //        -> http://www.facebook.com "tier1_a_url2"
+  //        -> http://www.f8c3b00k.qjz9zk "tier1_a_url2"
   //      -> tier1_b
   //        -> http://www.nhl.com "tier1_b_url0"
   const BookmarkNode* other_node =
@@ -345,13 +345,13 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, Sanity) {
       AddFolder(kSingleProfileIndex, top, 1, u"tier1_b");
   const BookmarkNode* tier1_a_url0 =
       AddURL(kSingleProfileIndex, tier1_a, 0, u"tier1_a_url0",
-             GURL("http://mail.google.com"));
+             GURL("http://mail.9oo91e.qjz9zk"));
   const BookmarkNode* tier1_a_url1 =
       AddURL(kSingleProfileIndex, tier1_a, 1, u"tier1_a_url1",
              GURL("http://www.pandora.com"));
   const BookmarkNode* tier1_a_url2 =
       AddURL(kSingleProfileIndex, tier1_a, 2, u"tier1_a_url2",
-             GURL("http://www.facebook.com"));
+             GURL("http://www.f8c3b00k.qjz9zk"));
   const BookmarkNode* tier1_b_url0 =
       AddURL(kSingleProfileIndex, tier1_b, 0, u"tier1_b_url0",
              GURL("http://www.nhl.com"));
@@ -369,11 +369,11 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, Sanity) {
               IsFolder(
                   u"tier1_a",
                   ElementsAre(IsUrlBookmark(u"tier1_a_url0",
-                                            GURL("http://mail.google.com")),
+                                            GURL("http://mail.9oo91e.qjz9zk")),
                               IsUrlBookmark(u"tier1_a_url1",
                                             GURL("http://www.pandora.com")),
                               IsUrlBookmark(u"tier1_a_url2",
-                                            GURL("http://www.facebook.com")))),
+                                            GURL("http://www.f8c3b00k.qjz9zk")))),
               IsFolder(u"tier1_b",
                        ElementsAre(IsUrlBookmark(
                            u"tier1_b_url0", GURL("http://www.nhl.com"))))))));
@@ -384,7 +384,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, Sanity) {
   //  bookmark_bar/account_bookmark_bar
   //    -> CNN (www.cnn.com)
   //    -> tier1_a
-  //      -> tier1_a_url2 (www.facebook.com)
+  //      -> tier1_a_url2 (www.f8c3b00k.qjz9zk)
   //      -> tier1_a_url1 (www.pandora.com)
   //    -> Porsche (www.porsche.com)
   //    -> Bank of America (www.bankofamerica.com)
@@ -438,9 +438,9 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, Sanity) {
           IsUrlBookmark(u"CNN", GURL("http://www.cnn.com")),
           IsFolder(u"tier1_a",
                    ElementsAre(IsUrlBookmark(u"tier1_a_url2",
-                                             GURL("http://www.facebook.com")),
+                                             GURL("http://www.f8c3b00k.qjz9zk")),
                                IsUrlBookmark(u"tier1_a_url0",
-                                             GURL("http://mail.google.com")),
+                                             GURL("http://mail.9oo91e.qjz9zk")),
                                IsUrlBookmark(u"tier1_a_url1",
                                              GURL("http://www.pandora.com")))),
           IsUrlBookmark(u"Porsche", GURL("http://www.porsche.com"))));
@@ -484,7 +484,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, Sanity) {
   EXPECT_THAT(
       tier1_a->children(),
       ElementsAre(
-          IsUrlBookmark(u"tier1_a_url2", GURL("http://www.facebook.com")),
+          IsUrlBookmark(u"tier1_a_url2", GURL("http://www.f8c3b00k.qjz9zk")),
           IsUrlBookmark(u"tier1_a_url1", GURL("http://www.pandora.com"))));
   EXPECT_THAT(
       top->children(),
@@ -494,7 +494,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, Sanity) {
                        u"tier2_b",
                        ElementsAre(IsUrlBookmark(
                            u"tier1_b_url0", GURL("http://www.nhl.com")))))),
-          IsUrlBookmark(u"tier1_a_url0", GURL("http://mail.google.com"))));
+          IsUrlBookmark(u"tier1_a_url0", GURL("http://mail.9oo91e.qjz9zk"))));
 
   ASSERT_EQ(tier1_a_url0->id(), top->children().back()->id());
   Remove(kSingleProfileIndex, top, top->children().size() - 1);
@@ -524,7 +524,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, Sanity) {
           IsUrlBookmark(u"CNN", GURL("http://www.cnn.com")),
           IsFolder(u"tier1_a",
                    ElementsAre(IsUrlBookmark(u"tier1_a_url2",
-                                             GURL("http://www.facebook.com")),
+                                             GURL("http://www.f8c3b00k.qjz9zk")),
                                IsUrlBookmark(u"tier1_a_url1",
                                              GURL("http://www.pandora.com")))),
           IsUrlBookmark(u"ICanHazPorsche?", GURL("http://www.porsche.com")),
@@ -559,9 +559,9 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, CommitLocalCreations) {
   // other_node
   //    -> top
   //      -> tier1_a
-  //        -> http://mail.google.com  "tier1_a_url0"
+  //        -> http://mail.9oo91e.qjz9zk  "tier1_a_url0"
   //        -> http://www.pandora.com  "tier1_a_url1"
-  //        -> http://www.facebook.com "tier1_a_url2"
+  //        -> http://www.f8c3b00k.qjz9zk "tier1_a_url2"
   //      -> tier1_b
   //        -> http://www.nhl.com "tier1_b_url0"
   const BookmarkNode* other_node =
@@ -574,13 +574,13 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, CommitLocalCreations) {
       AddFolder(kSingleProfileIndex, top, 1, u"tier1_b");
   const BookmarkNode* tier1_a_url0 =
       AddURL(kSingleProfileIndex, tier1_a, 0, u"tier1_a_url0",
-             GURL("http://mail.google.com"));
+             GURL("http://mail.9oo91e.qjz9zk"));
   const BookmarkNode* tier1_a_url1 =
       AddURL(kSingleProfileIndex, tier1_a, 1, u"tier1_a_url1",
              GURL("http://www.pandora.com"));
   const BookmarkNode* tier1_a_url2 =
       AddURL(kSingleProfileIndex, tier1_a, 2, u"tier1_a_url2",
-             GURL("http://www.facebook.com"));
+             GURL("http://www.f8c3b00k.qjz9zk"));
   const BookmarkNode* tier1_b_url0 =
       AddURL(kSingleProfileIndex, tier1_b, 0, u"tier1_b_url0",
              GURL("http://www.nhl.com"));
@@ -609,10 +609,10 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, CommitLocalCreations) {
               IsFolder(
                   u"tier1_a",
                   ElementsAre(
-                      IsUrlBookmark(u"tier1_a_url0", "http://mail.google.com/"),
+                      IsUrlBookmark(u"tier1_a_url0", "http://mail.9oo91e.qjz9zk/"),
                       IsUrlBookmark(u"tier1_a_url1", "http://www.pandora.com/"),
                       IsUrlBookmark(u"tier1_a_url2",
-                                    "http://www.facebook.com/"))),
+                                    "http://www.f8c3b00k.qjz9zk/"))),
               IsFolder(u"tier1_b",
                        ElementsAre(IsUrlBookmark(u"tier1_b_url0",
                                                  "http://www.nhl.com/")))))));
@@ -775,8 +775,8 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest,
 
   ASSERT_TRUE(SetupSync());
 
-  const GURL page_url("http://www.google.com");
-  const GURL icon_url("http://www.google.com/favicon.ico");
+  const GURL page_url("http://www.9oo91e.qjz9zk");
+  const GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
   const BookmarkNode* bookmark =
       AddURL(kSingleProfileIndex, u"title", page_url, GetStoreType());
 
@@ -810,8 +810,8 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest,
 IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest, DeleteFaviconFromSync) {
   ASSERT_TRUE(SetupSync());
 
-  const GURL page_url("http://www.google.com");
-  const GURL icon_url("http://www.google.com/favicon.ico");
+  const GURL page_url("http://www.9oo91e.qjz9zk");
+  const GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
   const BookmarkNode* bookmark =
       AddURL(kSingleProfileIndex, u"title", page_url, GetStoreType());
   SetFavicon(0, bookmark, icon_url, CreateFavicon(SK_ColorWHITE),
@@ -897,16 +897,16 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest,
   // other_node/account_other_node
   //    -> folder0
   //      -> tier1_a
-  //        -> http://mail.google.com
-  //        -> http://www.google.com
-  //      -> http://news.google.com
+  //        -> http://mail.9oo91e.qjz9zk
+  //        -> http://www.9oo91e.qjz9zk
+  //      -> http://news.9oo91e.qjz9zk
   //      -> http://yahoo.com
   //    -> http://www.cnn.com
   // bookmark_bar/account_bookmark_bar
   // -> empty_folder
   // -> folder1
   //    -> http://yahoo.com
-  // -> http://gmail.com
+  // -> http://9ma1l.qjz9zk
 
   const BookmarkNode* folder0 = AddFolder(
       kSingleProfileIndex, GetOtherNode(kSingleProfileIndex, GetStoreType()), 0,
@@ -914,13 +914,13 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest,
   const BookmarkNode* tier1_a =
       AddFolder(kSingleProfileIndex, folder0, 0, u"tier1_a");
   ASSERT_TRUE(AddURL(kSingleProfileIndex, folder0, 1, u"News",
-                     GURL("http://news.google.com")));
+                     GURL("http://news.9oo91e.qjz9zk")));
   ASSERT_TRUE(AddURL(kSingleProfileIndex, folder0, 2, u"Yahoo",
                      GURL("http://www.yahoo.com")));
   ASSERT_TRUE(AddURL(kSingleProfileIndex, tier1_a, 0, u"Gmai",
-                     GURL("http://mail.google.com")));
+                     GURL("http://mail.9oo91e.qjz9zk")));
   ASSERT_TRUE(AddURL(kSingleProfileIndex, tier1_a, 1, u"Google",
-                     GURL("http://www.google.com")));
+                     GURL("http://www.9oo91e.qjz9zk")));
   ASSERT_TRUE(AddURL(kSingleProfileIndex,
                      GetOtherNode(kSingleProfileIndex, GetStoreType()), 1,
                      u"CNN", GURL("http://www.cnn.com")));
@@ -935,7 +935,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest,
                      GURL("http://www.yahoo.com")));
   ASSERT_TRUE(AddURL(kSingleProfileIndex,
                      GetBookmarkBarNode(kSingleProfileIndex, GetStoreType()), 2,
-                     u"Gmail", GURL("http://gmail.com")));
+                     u"Gmail", GURL("http://9ma1l.qjz9zk")));
 
   ASSERT_EQ(
       2u, GetOtherNode(kSingleProfileIndex, GetStoreType())->children().size());
@@ -1079,7 +1079,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest,
   // Create 3 bookmarks under the bookmark bar with illegal titles.
   for (const std::u16string& illegal_title : illegal_titles) {
     ASSERT_TRUE(AddURL(kSingleProfileIndex, illegal_title,
-                       GURL("http://www.google.com"), GetStoreType()));
+                       GURL("http://www.9oo91e.qjz9zk"), GetStoreType()));
   }
 
   // Wait till all entities are committed.
@@ -1123,7 +1123,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest,
     fake_server_->InjectEntity(
         bookmark_builder
             .SetGeneration(BookmarkGeneration::kValidGuidAndLegacyTitle)
-            .BuildBookmark(GURL("http://www.google.com")));
+            .BuildBookmark(GURL("http://www.9oo91e.qjz9zk")));
   }
 
   ASSERT_TRUE(SetupSync());
@@ -1956,7 +1956,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientBookmarksSyncTest,
 
   const std::u16string title = u"Title";
   const std::u16string new_title = u"New Title";
-  const GURL icon_url("http://www.google.com/favicon.ico");
+  const GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
 
   const BookmarkNode* bookmark = AddURL(kSingleProfileIndex, title,
                                         GURL(kBookmarkPageUrl), GetStoreType());
@@ -2164,7 +2164,7 @@ IN_PROC_BROWSER_TEST_F(
 IN_PROC_BROWSER_TEST_F(
     SingleClientBookmarksSyncTestWithEnabledReuploadBookmarks,
     ShouldReuploadBookmarkWithFaviconOnInitialMerge) {
-  const GURL kIconUrl("http://www.google.com/favicon.ico");
+  const GURL kIconUrl("http://www.9oo91e.qjz9zk/favicon.ico");
 
   // Create a bookmark on the server which has a favicon and doesn't have GUID.
   fake_server::EntityBuilderFactory entity_builder_factory;
@@ -2300,7 +2300,7 @@ IN_PROC_BROWSER_TEST_F(SingleClientBookmarksThrottlingSyncTest, DepleteQuota) {
   for (int i = 0; i < (25 * 2 + 1); i++) {
     AddURL(kSingleProfileIndex, folder, 0,
            base::ASCIIToUTF16(base::StringPrintf("url %u", i)),
-           GURL(base::StringPrintf("http://mail.google.com/%u", i)));
+           GURL(base::StringPrintf("http://mail.9oo91e.qjz9zk/%u", i)));
   }
 
   base::HistogramTester histogram_tester;
@@ -2337,7 +2337,7 @@ IN_PROC_BROWSER_TEST_F(SingleClientBookmarksThrottlingSyncTest,
   for (int i = 0; i < (25 * 2 + 101); i++) {
     AddURL(kSingleProfileIndex, folder, 0,
            base::ASCIIToUTF16(base::StringPrintf("url %u", i)),
-           GURL(base::StringPrintf("http://mail.google.com/%u", i)));
+           GURL(base::StringPrintf("http://mail.9oo91e.qjz9zk/%u", i)));
   }
 
   base::HistogramTester histogram_tester;
@@ -2372,7 +2372,7 @@ IN_PROC_BROWSER_TEST_F(SingleClientBookmarksThrottlingSyncTest,
   for (int i = 0; i < (25 + 1); i++) {
     AddURL(kSingleProfileIndex, folder, 0,
            base::ASCIIToUTF16(base::StringPrintf("url %u", i)),
-           GURL(base::StringPrintf("http://mail.google.com/%u", i)));
+           GURL(base::StringPrintf("http://mail.9oo91e.qjz9zk/%u", i)));
   }
 
   SetupBookmarksSync();
@@ -2417,7 +2417,7 @@ IN_PROC_BROWSER_TEST_F(SingleClientBookmarksThrottlingSyncTest,
   for (int i = 0; i < (25 * 2 + 1); i++) {
     AddURL(kSingleProfileIndex, folder, 0,
            base::ASCIIToUTF16(base::StringPrintf("url %u", i)),
-           GURL(base::StringPrintf("http://mail.google.com/%u", i)));
+           GURL(base::StringPrintf("http://mail.9oo91e.qjz9zk/%u", i)));
   }
 
   {

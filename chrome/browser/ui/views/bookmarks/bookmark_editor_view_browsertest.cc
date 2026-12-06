@@ -99,9 +99,9 @@ IN_PROC_BROWSER_TEST_F(BookmarkEditorViewBrowserTestWithAccountBookmarks,
   bookmarks::BookmarkModel* const bookmark_model =
       BookmarkModelFactory::GetForBrowserContext(browser()->profile());
   bookmark_model->AddURL(bookmark_model->other_node(), 0, u"bookmark 2",
-                         GURL("http://www.google.com"));
+                         GURL("http://www.9oo91e.qjz9zk"));
   bookmark_model->AddURL(bookmark_model->bookmark_bar_node(), 0, u"bookmark",
-                         GURL("http://www.google.com"));
+                         GURL("http://www.9oo91e.qjz9zk"));
 
   ShowAndVerifyUi();
 }
@@ -138,10 +138,10 @@ IN_PROC_BROWSER_TEST_F(BookmarkEditorViewBrowserTestMoveDialog,
   const std::vector<raw_ptr<const bookmarks::BookmarkNode, VectorExperimental>>
       nodes({bookmark_model()->AddURL(bookmark_model()->other_node(), 0,
                                       u"bookmark 2",
-                                      GURL("http://www.google.com")),
+                                      GURL("http://www.9oo91e.qjz9zk")),
              bookmark_model()->AddURL(bookmark_model()->other_node(), 0,
                                       u"bookmark",
-                                      GURL("http://www.google.com"))});
+                                      GURL("http://www.9oo91e.qjz9zk"))});
 
   set_nodes(nodes);
   ShowAndVerifyUi();
@@ -153,9 +153,9 @@ IN_PROC_BROWSER_TEST_F(BookmarkEditorViewBrowserTestMoveDialog,
 
   std::vector<raw_ptr<const bookmarks::BookmarkNode, VectorExperimental>> nodes(
       {bookmark_model()->AddURL(bookmark_model()->other_node(), 0,
-                                u"bookmark 2", GURL("http://www.google.com")),
+                                u"bookmark 2", GURL("http://www.9oo91e.qjz9zk")),
        bookmark_model()->AddURL(bookmark_model()->other_node(), 0, u"bookmark",
-                                GURL("http://www.google.com"))});
+                                GURL("http://www.9oo91e.qjz9zk"))});
 
   auto editor = std::make_unique<BookmarkEditorView>(
       browser()->profile(),

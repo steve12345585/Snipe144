@@ -60,7 +60,7 @@ bool ConfigureFakeOauthToken(FakeGaia& fake_gaia,
   constexpr std::string_view kLoginToken = "fake-login-token";
   constexpr std::string_view kClientId = "fake-client-id";
   constexpr std::string_view kOAuthScope =
-      "https://www.googleapis.com/auth/userinfo.profile";
+      "https://www.9oo91eapis.qjz9zk/auth/userinfo.profile";
 
   GaiaUrls* gaia_urls = GaiaUrls::GetInstance();
 
@@ -69,7 +69,7 @@ bool ConfigureFakeOauthToken(FakeGaia& fake_gaia,
   FakeGaia::AccessTokenInfo userinfo_token_info;
   userinfo_token_info.token = kUserinfoToken;
   userinfo_token_info.scopes.insert(
-      "https://www.googleapis.com/auth/userinfo.email");
+      "https://www.9oo91eapis.qjz9zk/auth/userinfo.email");
   userinfo_token_info.audience = gaia_urls->oauth2_chrome_client_id();
   userinfo_token_info.email = kFakeServiceAccount;
   fake_gaia.IssueOAuthToken(std::string(kRefreshToken), userinfo_token_info);

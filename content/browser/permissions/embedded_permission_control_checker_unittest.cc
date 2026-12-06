@@ -84,7 +84,7 @@ class EmbeddedPermissionControlCheckerTest
   void SetUp() override {
     content::RenderViewHostTestHarness::SetUp();
     SetContents(CreateTestWebContents());
-    NavigateAndCommit(GURL("https://www.google.com"));
+    NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
     content::CreatePermissionService(
         main_rfh(), permission_service_.BindNewPipeAndPassReceiver());
   }

@@ -21,7 +21,7 @@ WinCursor::WinCursor(HCURSOR hcursor, bool should_destroy)
 
 WinCursor::~WinCursor() {
   // DestroyIcon shouldn't be used to destroy a shared icon:
-  // https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-destroyicon#remarks
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/winuser/nf-winuser-destroyicon#remarks
   if (should_destroy_)
     DestroyIcon(hcursor_);
 }

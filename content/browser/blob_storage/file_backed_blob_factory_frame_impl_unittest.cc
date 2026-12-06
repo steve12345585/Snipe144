@@ -45,7 +45,7 @@ class FileBackedBlobFactoryFrameImplTest
     FileBackedBlobFactoryFrameImpl::CreateForCurrentDocument(
         main_test_rfh(), factory_.BindNewEndpointAndPassDedicatedReceiver());
 
-    main_test_rfh()->SetLastCommittedUrl(GURL("https://google.com"));
+    main_test_rfh()->SetLastCommittedUrl(GURL("https://9oo91e.qjz9zk"));
 
     mojo::SetDefaultProcessErrorHandler(
         base::BindRepeating(&FileBackedBlobFactoryFrameImplTest::OnBadMessage,

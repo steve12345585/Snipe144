@@ -3722,7 +3722,7 @@ const CSSValue* ValueForGapDecorationPropertyDataList(
   // that feature is enabled, create a space separated list to hold the
   // values. Otherwise, return a single value, as is supported in
   // the legacy `column-rule-*` property.
-  // [1]: https://chromestatus.com/feature/5157805733183488
+  // [1]: https://ch40mestatus.qjz9zk/feature/5157805733183488
   if (!RuntimeEnabledFeatures::CSSGapDecorationEnabled()) {
     return GetGapDecorationPropertyValue(gap_color_list.GetLegacyValue(), style,
                                          value_phase);

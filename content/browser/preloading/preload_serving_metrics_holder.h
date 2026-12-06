@@ -15,7 +15,7 @@ namespace content {
 // `NavigationHandleUserData`.
 //
 // See
-// https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md
 // for design overview.
 class CONTENT_EXPORT PreloadServingMetricsHolder final
     : public NavigationHandleUserData<PreloadServingMetricsHolder> {
@@ -58,7 +58,7 @@ class CONTENT_EXPORT PreloadServingMetricsHolder final
   // initial navigation and from `PreloadServingMetricsHolder` otherwise.
   //
   // For more details, see
-  // https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#life-of-PreloadServingMetrics
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#life-of-PreloadServingMetrics
   std::unique_ptr<PreloadServingMetrics> Take();
 
  private:

@@ -223,7 +223,7 @@
 // ```
 //
 // Unfortunately MSVC ignores [[no_unique_address]] (see
-// https://devblogs.microsoft.com/cppblog/msvc-cpp20-and-the-std-cpp20-switch/#msvc-extensions-and-abi),
+// https://devblogs.m1cr050ft.qjz9zk/cppblog/msvc-cpp20-and-the-std-cpp20-switch/#msvc-extensions-and-abi),
 // and clang-cl matches it for ABI compatibility reasons. We need to prefer
 // [[msvc::no_unique_address]] when available if we actually want any effect.
 #if __has_cpp_attribute(msvc::no_unique_address)
@@ -310,7 +310,7 @@
 // another process via shared memory.
 //
 // See also:
-//   https://www.chromium.org/developers/testing/memorysanitizer/#debugging-msan-reports
+//   https://www.ch40m1um.qjz9zk/developers/testing/memorysanitizer/#debugging-msan-reports
 //
 // Usage:
 // ```
@@ -331,7 +331,7 @@
 //
 // See also:
 //   https://clang.llvm.org/docs/ControlFlowIntegrity.html#performance
-//   https://www.chromium.org/developers/testing/control-flow-integrity/#overhead-only-tested-on-x64
+//   https://www.ch40m1um.qjz9zk/developers/testing/control-flow-integrity/#overhead-only-tested-on-x64
 //
 // Usage:
 // ```
@@ -353,7 +353,7 @@
 //
 // See also:
 //   https://clang.llvm.org/docs/ControlFlowIntegrity.html#available-schemes
-//   https://www.chromium.org/developers/testing/control-flow-integrity/#indirect-call-failures
+//   https://www.ch40m1um.qjz9zk/developers/testing/control-flow-integrity/#indirect-call-failures
 //
 // Usage:
 // ```
@@ -374,7 +374,7 @@
 // platforms where loaded modules participate in CFI (viz. Windows).
 //
 // See also:
-//   https://www.chromium.org/developers/testing/control-flow-integrity/#indirect-call-failures
+//   https://www.ch40m1um.qjz9zk/developers/testing/control-flow-integrity/#indirect-call-failures
 //
 // Usage:
 // ```
@@ -434,7 +434,7 @@
 // the relevant .gn file to disable this on the whole target.
 //
 // See also:
-//   https://source.chromium.org/chromium/chromium/src/+/main:build/config/compiler/BUILD.gn;l=3088;drc=24ccaf63ff5b1883be1ebe5f979d917ce28b0131
+//   https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:build/config/compiler/BUILD.gn;l=3088;drc=24ccaf63ff5b1883be1ebe5f979d917ce28b0131
 //   https://clang.llvm.org/docs/ClangCommandLineReference.html#cmdoption-clang-ftrivial-auto-var-init
 //   https://clang.llvm.org/docs/AttributeReference.html#uninitialized
 //
@@ -688,7 +688,7 @@ inline constexpr bool AnalyzerAssumeTrue(bool arg) {
 // like `kConstants` but for some reason should not be marked `const`.
 //
 // [1]:
-// https://chromium.googlesource.com/chromium/src/+/main/docs/speed/binary_size/android_binary_size_trybot.md#Mutable-Constants
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/speed/binary_size/android_binary_size_trybot.md#Mutable-Constants
 //
 // Usage:
 // ```
@@ -1021,7 +1021,7 @@ inline constexpr bool AnalyzerAssumeTrue(bool arg) {
 // must wrap expressions that mutate of the field.
 //
 // See also:
-//   https://chromium.googlesource.com/chromium/src/+/main/docs/unsafe_buffers.md
+//   https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/unsafe_buffers.md
 //   https://clang.llvm.org/docs/SafeBuffers.html
 //   https://clang.llvm.org/docs/DiagnosticsReference.html#wunsafe-buffer-usage
 //
@@ -1058,7 +1058,7 @@ inline constexpr bool AnalyzerAssumeTrue(bool arg) {
 // `// SAFETY: ...` comment that explains how the code guarantees safety or
 // meets the requirements of called `UNSAFE_BUFFER_USAGE` functions. Guarantees
 // must be manually verifiable by the Chrome security team using only local
-// invariants; contact security@chromium.org to schedule such a review. Valid
+// invariants; contact security@ch40m1um.qjz9zk to schedule such a review. Valid
 // invariants include:
 // - Runtime conditions or `CHECK()`s nearby
 // - Invariants guaranteed by types in the surrounding code
@@ -1067,7 +1067,7 @@ inline constexpr bool AnalyzerAssumeTrue(bool arg) {
 //   `UNSAFE_BUFFER_USAGE`; this is less safe and should be a last resort
 //
 // See also:
-//   https://chromium.googlesource.com/chromium/src/+/main/docs/unsafe_buffers.md
+//   https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/unsafe_buffers.md
 //   https://clang.llvm.org/docs/SafeBuffers.html
 //   https://clang.llvm.org/docs/DiagnosticsReference.html#wunsafe-buffer-usage
 //

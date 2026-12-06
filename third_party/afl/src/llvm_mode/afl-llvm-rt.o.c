@@ -2,8 +2,8 @@
    american fuzzy lop - LLVM instrumentation bootstrap
    ---------------------------------------------------
 
-   Written by Laszlo Szekeres <lszekeres@google.com> and
-              Michal Zalewski <lcamtuf@google.com>
+   Written by Laszlo Szekeres <lszekeres@9oo91e.qjz9zk> and
+              Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    LLVM integration design comes from Laszlo Szekeres.
 

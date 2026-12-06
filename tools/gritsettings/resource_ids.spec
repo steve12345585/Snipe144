@@ -681,6 +681,10 @@
     "META": {"sizes": {"includes": [18],}},
     "includes": [4920],
   },
+  "<(SHARED_INTERMEDIATE_DIR)/chrome/browser/resources/snipe_newtab/resources.grd": {
+    "META": {"sizes": {"includes": [56]}},
+    "includes": [4930],
+  },
   "<(SHARED_INTERMEDIATE_DIR)/chrome/browser/resources/signin/batch_upload/resources.grd": {
     "META": {"sizes": {"includes": [10]}},
     "includes": [4940],

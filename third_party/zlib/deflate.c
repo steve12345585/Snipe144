@@ -158,7 +158,7 @@ local const config configuration_table[10] = {
  * Initialize the hash table (avoiding 64K overflow for 16 bit systems).
  * prev[] will be initialized on the fly.
  * TODO(cavalcantii): optimization opportunity, check comments on:
- * https://chromium-review.googlesource.com/c/chromium/src/+/3561506/
+ * https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3561506/
  */
 #define CLEAR_HASH(s) \
     do { \
@@ -548,7 +548,7 @@ int ZEXPORT deflateInit2_(z_streamp strm, int level, int method,
      * crbug.com/1144420 */
     zmemzero(s->window, (s->w_size + WINDOW_PADDING) * (2 * sizeof(Byte)));
     /* Avoid use of uninitialized value, see:
-     * https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=11360
+     * https://bugs.ch40m1um.qjz9zk/p/oss-fuzz/issues/detail?id=11360
      */
     zmemzero(s->prev, s->w_size * sizeof(Pos));
 #ifdef LIT_MEM

@@ -355,7 +355,7 @@ void PrefetchMatchResolver::StartWaitFor(const PrefetchKey& prefetch_key,
   CHECK(!candidate_data->timeout_timer);
 
   // TODO(crbug.com/356552413): Merge
-  // https://chromium-review.googlesource.com/c/chromium/src/+/5668924 and
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5668924 and
   // write tests.
   base::TimeDelta timeout = PrefetchBlockUntilHeadTimeout(
       prefetch_container.request().prefetch_type(),
@@ -403,7 +403,7 @@ void PrefetchMatchResolver::UnregisterCandidate(
     // `PrefetchPotentialCandidateServingResult`.
     //
     // For more details, see
-    // https://docs.google.com/document/d/1ITMr_qyysUPIMZpLkmpQABwtVseMBduRqxHGZxIJ1R0/edit?resourcekey=0-ccZ-G6JV4WO-1bP4TiNvjQ&tab=t.x99jls7s2xug
+    // https://docs.9oo91e.qjz9zk/document/d/1ITMr_qyysUPIMZpLkmpQABwtVseMBduRqxHGZxIJ1R0/edit?resourcekey=0-ccZ-G6JV4WO-1bP4TiNvjQ&tab=t.x99jls7s2xug
     prefetch_match_metrics_->prefetch_potential_candidate_serving_result_last =
         serving_result;
   }

@@ -15,7 +15,7 @@
 // other.
 //
 // To decide the proper place for a signal, follow the guidance in
-// https://chromium.googlesource.com/chromium/src/+/HEAD/chrome/browser/prefs/README.md:
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/chrome/browser/prefs/README.md:
 //
 // * Signals related to the device or application itself should be added as
 //   local signals via `kLocalSignalNames`.

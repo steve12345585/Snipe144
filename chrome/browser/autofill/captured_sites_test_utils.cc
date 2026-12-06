@@ -1033,8 +1033,8 @@ void TestRecipeReplayer::SetUpHostResolverRules(
           "MAP *:80 127.0.0.1:%d,"
           "MAP *:443 127.0.0.1:%d,"
           // Set to always exclude, allows cache_replayer overwrite
-          "EXCLUDE clients1.google.com,"
-          "EXCLUDE content-autofill.googleapis.com,"
+          "EXCLUDE clients1.9oo91e.qjz9zk,"
+          "EXCLUDE content-autofill.9oo91eapis.qjz9zk,"
           "EXCLUDE localhost",
           kHostHttpPort, kHostHttpsPort));
 }

@@ -92,7 +92,7 @@ def get_timeout_multiplier(test_type, run_info_data, **kwargs):
             return 3 * multiplier
     elif run_info_data["os"] == "android":
         return 4 * multiplier
-    # https://bugzilla.mozilla.org/show_bug.cgi?id=1538725
+    # https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=1538725
     elif run_info_data["os"] == "win" and run_info_data["processor"] == "aarch64":
         return 4 * multiplier
     elif run_info_data.get("ccov"):

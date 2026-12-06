@@ -983,13 +983,13 @@ TEST_P(CertVerifyProcInternalTest, GoogleDigiNotarTest) {
   CertVerifyResult verify_result;
   int flags = CertVerifyProc::VERIFY_REV_CHECKING_ENABLED;
   int error =
-      Verify(cert_chain.get(), "mail.google.com", flags, &verify_result);
+      Verify(cert_chain.get(), "mail.9oo91e.qjz9zk", flags, &verify_result);
   EXPECT_NE(OK, error);
 
   // Now turn off revocation checking.  Certificate verification should still
   // fail.
   flags = 0;
-  error = Verify(cert_chain.get(), "mail.google.com", flags, &verify_result);
+  error = Verify(cert_chain.get(), "mail.9oo91e.qjz9zk", flags, &verify_result);
   EXPECT_NE(OK, error);
 }
 

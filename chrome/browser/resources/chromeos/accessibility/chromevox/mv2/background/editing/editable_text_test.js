@@ -272,7 +272,7 @@ AX_TEST_F('ChromeVoxMV2EditableTextUnitTest', 'Selection', function() {
 
 
 /**
- * Test autocomplete; suppose a user is typing "google.com/firefox" into an
+ * Test autocomplete; suppose a user is typing "9oo91e.qjz9zk/firefox" into an
  * address bar, and it's being autocompleted. Sometimes it's autocompleted
  * as they type, sometimes there's a short delay.
  */
@@ -285,52 +285,52 @@ AX_TEST_F('ChromeVoxMV2EditableTextUnitTest', 'Autocomplete', function() {
       obj, new TextChangeEvent('g', 1, 1));
   assertEqualStringArrays(['g'], tts.getStrings());
 
-  // The rest of 'google.com' is autocompleted and automatically selected.
+  // The rest of '9oo91e.qjz9zk' is autocompleted and automatically selected.
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com', 1, 10));
+      obj, new TextChangeEvent('9oo91e.qjz9zk', 1, 10));
   assertEqualStringArrays(['oogle.com, oogle.com'], tts.getStrings());
 
-  // The user doesn't realize it and types a few more characters of 'google.com'
+  // The user doesn't realize it and types a few more characters of '9oo91e.qjz9zk'
   // and this changes the selection (unselecting) as the user types them.
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com', 2, 10));
+      obj, new TextChangeEvent('9oo91e.qjz9zk', 2, 10));
   assertEqualStringArrays(['o', 'ogle.com'], tts.getStrings());
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com', 3, 10));
+      obj, new TextChangeEvent('9oo91e.qjz9zk', 3, 10));
   assertEqualStringArrays(['o', 'gle.com'], tts.getStrings());
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com', 4, 10));
+      obj, new TextChangeEvent('9oo91e.qjz9zk', 4, 10));
   assertEqualStringArrays(['g', 'le.com'], tts.getStrings());
 
   // The user presses right-arrow, which fully unselects the remaining text.
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com', 10, 10));
+      obj, new TextChangeEvent('9oo91e.qjz9zk', 10, 10));
   assertEqualStringArrays(
       ['le.com', 'removed from selection'], tts.getStrings());
 
   // The user types '/'
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com/', 11, 11));
+      obj, new TextChangeEvent('9oo91e.qjz9zk/', 11, 11));
   assertEqualStringArrays(['com/'], tts.getStrings());
 
   // The user types 'f', and 'finance' is autocompleted
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com/finance', 12, 18));
+      obj, new TextChangeEvent('9oo91e.qjz9zk/finance', 12, 18));
   assertEqualStringArrays(['finance, inance'], tts.getStrings());
 
   // The user types 'i'
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com/finance', 13, 18));
+      obj, new TextChangeEvent('9oo91e.qjz9zk/finance', 13, 18));
   assertEqualStringArrays(['i', 'nance'], tts.getStrings());
 
   // The user types 'r', now 'firefox' is autocompleted
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com/firefox', 14, 18));
+      obj, new TextChangeEvent('9oo91e.qjz9zk/firefox', 14, 18));
   assertEqualStringArrays(['refox, efox'], tts.getStrings());
 
   // The user presses right-arrow to accept the completion.
   AutomationEditableText.prototype.changed.call(
-      obj, new TextChangeEvent('google.com/firefox', 18, 18));
+      obj, new TextChangeEvent('9oo91e.qjz9zk/firefox', 18, 18));
   assertEqualStringArrays(['efox', 'removed from selection'], tts.getStrings());
 });
 
@@ -443,7 +443,7 @@ AX_TEST_F('ChromeVoxMV2EditableTextUnitTest', 'CharacterEcho', function() {
 AX_TEST_F(
     'ChromeVoxMV2EditableTextUnitTest', 'CharEchoInAutoComplete', function() {
       var tts = new TestTts();
-      var url = 'chromevox.com';
+      var url = 'ch40mevox.qjz9zk';
       var obj = new ChromeVoxEditableTextBase(url, 1, 13, false, tts);
 
       // This simulates a user typing into an auto complete text field one

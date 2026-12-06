@@ -866,7 +866,7 @@ class FileTransferConnectorFilesAppBrowserTestBase {
   std::unique_ptr<policy::MockCloudPolicyClient> cloud_policy_client_;
   std::unique_ptr<signin::IdentityTestEnvironment> identity_test_environment_;
   std::unique_ptr<enterprise_connectors::test::EventReportValidator> validator_;
-  static constexpr char kUserName[] = "test@chromium.org";
+  static constexpr char kUserName[] = "test@ch40m1um.qjz9zk";
   static constexpr char kScanId[] = "scan id";
 
   // The saved scanning responses.

@@ -111,7 +111,7 @@ ProfileResetter::ProfileResetter(Profile* profile)
           ->GetURLLoaderFactory(),
       base::BindOnce(&ProfileResetter::OnDefaultSettingsFetched,
                      base::Unretained(this)),
-      GURL("https://tools.google.com/service/update2"), brandcode_);
+      GURL("https://tools.9oo91e.qjz9zk/service/update2"), brandcode_);
 }
 
 void ProfileResetter::OnDefaultSettingsFetched() {

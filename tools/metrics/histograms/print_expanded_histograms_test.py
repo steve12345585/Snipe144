@@ -17,7 +17,7 @@ TEST_HISTOGRAMS_XML = """
 <histogram-configuration>
 <histograms>
 <histogram name="Test.Histogram" units="things" expires_after="2099-01-01">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <summary>A test histogram.</summary>
 </histogram>
 </histograms>
@@ -41,7 +41,7 @@ TEST_PATTERNED_HISTOGRAMS_XML = """
 <histograms>
 <histogram name="Test.PatternedHist.{Variant}" units="things"
     expires_after="2099-01-01">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <summary>A test patterned histogram with a {Variant}.</summary>
   <token key="Variant" variants="TestVariants"/>
 </histogram>

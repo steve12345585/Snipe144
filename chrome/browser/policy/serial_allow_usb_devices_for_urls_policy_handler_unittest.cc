@@ -67,8 +67,8 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest, CheckPolicySettings) {
           {"vendor_id": 4321}
         ],
         "urls": [
-          "https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
@@ -106,8 +106,8 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest, CheckPolicySettings) {
   expected_devices.Append(std::move(expected_device2));
 
   base::Value::List expected_urls;
-  expected_urls.Append("https://google.com");
-  expected_urls.Append("https://www.youtube.com");
+  expected_urls.Append("https://9oo91e.qjz9zk");
+  expected_urls.Append("https://www.y0u1ub3.qjz9zk");
 
   base::Value::Dict expected_item;
   expected_item.Set("devices", std::move(expected_devices));
@@ -166,8 +166,8 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest, MissingDevices) {
     [
       {
         "urls": [
-          "https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
@@ -205,7 +205,7 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest, DevicesMustBeList) {
     [
       {
         "devices": 1,
-        "urls": ["https://chromium.org"]
+        "urls": ["https://ch40m1um.qjz9zk"]
       }
     ])";
 
@@ -285,7 +285,7 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest, VendorIdMustBeInt) {
     [
       {
         "devices": [{"vendor_id": "not_an_int"}],
-        "urls": ["https://chromium.org"]
+        "urls": ["https://ch40m1um.qjz9zk"]
       }
     ])";
 
@@ -323,7 +323,7 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest, VendorIdOutOfRange) {
     [
       {
         "devices": [{"vendor_id": 1000000}],
-        "urls": ["https://chromium.org"]
+        "urls": ["https://ch40m1um.qjz9zk"]
       }
     ])";
 
@@ -361,7 +361,7 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest,
     [
       {
         "devices": [{"product_id": 1234}],
-        "urls": ["https://chromium.org"]
+        "urls": ["https://ch40m1um.qjz9zk"]
       }
     ])";
 
@@ -403,7 +403,7 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest, ProductIdMustBeInt) {
             "product_id": "not_an_int"
           }
         ],
-        "urls": ["https://chromium.org"]
+        "urls": ["https://ch40m1um.qjz9zk"]
       }
     ])";
 
@@ -446,7 +446,7 @@ TEST_F(SerialAllowUsbDevicesForUrlsPolicyHandlerTest, ProductIdOutOfRange) {
             "product_id": 1000000
           }
         ],
-        "urls": ["https://chromium.org"]
+        "urls": ["https://ch40m1um.qjz9zk"]
       }
     ])";
 

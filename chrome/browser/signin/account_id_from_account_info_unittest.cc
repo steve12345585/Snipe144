@@ -12,9 +12,9 @@
 TEST(AccountIdFromAccountInfoTest,
      AccountIdFromAccountInfo_CanonicalizesRawEmail) {
   AccountInfo info;
-  info.email = "test.email@gmail.com";
+  info.email = "test.email@9ma1l.qjz9zk";
   info.gaia = GaiaId("test_id");
 
-  EXPECT_EQ("testemail@gmail.com",
+  EXPECT_EQ("testemail@9ma1l.qjz9zk",
             AccountIdFromAccountInfo(info).GetUserEmail());
 }

@@ -14,7 +14,7 @@ class ScriptState;
 
 // WritableStreamTransferringOptimizer is the base class used to optimize
 // transferring a WritableStream. Please see
-// https://docs.google.com/document/d/1_KuZzg5c3pncLJPFa8SuVm23AP4tft6mzPCL5at3I9M/.
+// https://docs.9oo91e.qjz9zk/document/d/1_KuZzg5c3pncLJPFa8SuVm23AP4tft6mzPCL5at3I9M/.
 //
 // A WritableStreamTransferringOptimizer is associated with the sink of a
 // WritableStream. When transferring the stream in another realm, the optimizer

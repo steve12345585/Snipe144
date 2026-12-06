@@ -16,7 +16,7 @@ namespace google_apis::classroom {
 
 // Represents a material attached to a course work item. This is
 // a shared type used by both CourseWork and CourseWorkMaterial.
-// https://developers.google.com/classroom/reference/rest/v1/Material
+// https://developers.9oo91e.qjz9zk/classroom/reference/rest/v1/Material
 class Material {
  public:
   // Material type.

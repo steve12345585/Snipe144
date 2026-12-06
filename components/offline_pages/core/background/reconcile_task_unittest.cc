@@ -108,7 +108,7 @@ void ReconcileTaskTest::MakeTask() {
 TEST_F(ReconcileTaskTest, Reconcile) {
   base::Time creation_time = OfflineTimeNow();
   // Request2 will be expired, request1 will be current.
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   request1.set_request_state(SavePageRequest::RequestState::PAUSED);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
@@ -143,7 +143,7 @@ TEST_F(ReconcileTaskTest, Reconcile) {
 TEST_F(ReconcileTaskTest, NothingToReconcile) {
   base::Time creation_time = OfflineTimeNow();
   // Request2 will be expired, request1 will be current.
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   request1.set_request_state(SavePageRequest::RequestState::PAUSED);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,

@@ -140,7 +140,7 @@ TEST_F(AddressEditorControllerTest, SetProfileInfo) {
            {NAME_FULL, u"John Doe"},
            {ADDRESS_HOME_STREET_ADDRESS, u"Lake St. 123"},
            {PHONE_HOME_WHOLE_NUMBER, u"+11111111111"},
-           {EMAIL_ADDRESS, u"example@gmail.com"}}) {
+           {EMAIL_ADDRESS, u"example@9ma1l.qjz9zk"}}) {
     controller_->SetProfileInfo(type_value_pair.first, type_value_pair.second);
     EXPECT_EQ(controller_->GetProfileInfo(type_value_pair.first),
               type_value_pair.second);

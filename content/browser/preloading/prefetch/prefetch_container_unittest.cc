@@ -224,7 +224,7 @@ class PrefetchContainerXClientDataHeaderTest
 
 TEST_P(PrefetchContainerXClientDataHeaderTest,
        AddHeaderForEligibleUrlOnlyWhenNotInIncognito) {
-  const GURL kTestEligibleUrl = GURL("https://google.com");
+  const GURL kTestEligibleUrl = GURL("https://9oo91e.qjz9zk");
 
   auto prefetch_container =
       CreateSpeculationRulesPrefetchContainer(kTestEligibleUrl);
@@ -258,7 +258,7 @@ TEST_P(PrefetchContainerXClientDataHeaderTest,
 TEST_P(PrefetchContainerXClientDataHeaderTest,
        AddHeaderForEligibleRedirectUrlOnlyWhenNotInIncognito) {
   const GURL kTestNonEligibleUrl = GURL("https://non-eligible.com");
-  const GURL kTestEligibleUrl = GURL("https://google.com");
+  const GURL kTestEligibleUrl = GURL("https://9oo91e.qjz9zk");
 
   auto prefetch_container =
       CreateSpeculationRulesPrefetchContainer(kTestNonEligibleUrl);
@@ -300,7 +300,7 @@ TEST_P(PrefetchContainerXClientDataHeaderTest,
 
 TEST_P(PrefetchContainerXClientDataHeaderTest,
        NeverAddHeaderIfBrowserContextSettingIsOff) {
-  const GURL kTestEligibleUrl = GURL("https://google.com");
+  const GURL kTestEligibleUrl = GURL("https://9oo91e.qjz9zk");
   net::HttpRequestHeaders additional_headers;
   additional_headers.SetHeader(variations::kClientDataHeader,
                                "test_client_data");

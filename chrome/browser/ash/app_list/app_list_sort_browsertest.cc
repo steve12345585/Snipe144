@@ -72,7 +72,7 @@ constexpr char kManifestData[] =
     /**/ R"("icons": %s,)"
     /**/ R"("app": { )"
     /**/ R"("launch": {)"
-    /****/ R"("web_url": "https://www.google.com/")"
+    /****/ R"("web_url": "https://www.9oo91e.qjz9zk/")"
     /****/ R"(})"
     /**/ R"(})"
     R"(})";

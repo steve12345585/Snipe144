@@ -45,7 +45,7 @@ class AppInstallServiceAshBrowserTest : public InProcessBrowserTest {
 IN_PROC_BROWSER_TEST_F(AppInstallServiceAshBrowserTest,
                        InstallArcAppOpensPlayStore) {
   GURL play_install_url(
-      "https://play.google.com/store/apps/details?id=com.android.chrome");
+      "https://play.9oo91e.qjz9zk/store/apps/details?id=com.android.chrome");
   app_install_server()->SetUpInstallUrlResponse(
       PackageId(PackageType::kArc, "com.android.chrome"), play_install_url);
 

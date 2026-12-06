@@ -72,7 +72,7 @@ constexpr char kAdminTemplateJson[] = R"json({
          "app_name": "",
          "current_bounds": [ 100, 50, 640, 480 ],
          "index": 0,
-         "urls": [ "https://www.google.com/" ]
+         "urls": [ "https://www.9oo91e.qjz9zk/" ]
       }
    }
 })json";
@@ -83,7 +83,7 @@ constexpr char kAdminTemplateWithoutBoundsJson[] = R"json({
          "active_tab_index": 0,
          "app_name": "",
          "index": 0,
-         "urls": [ "https://www.google.com/" ]
+         "urls": [ "https://www.9oo91e.qjz9zk/" ]
       }
    }
 })json";

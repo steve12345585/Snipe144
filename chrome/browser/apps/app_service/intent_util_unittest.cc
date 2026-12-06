@@ -431,7 +431,7 @@ TEST_F(IntentUtilsTest, CreateIntentFiltersForExtension_WebFileHandlers) {
 // condition covering every possible path.
 TEST_F(IntentUtilsTest, ConvertArcIntentFilter_AddsMissingPath) {
   const char* kPackageName = "com.foo.bar";
-  const char* kHost = "www.google.com";
+  const char* kHost = "www.9oo91e.qjz9zk";
   const char* kPath = "/";
   const char* kScheme = "https";
 
@@ -462,7 +462,7 @@ TEST_F(IntentUtilsTest, ConvertArcIntentFilter_AddsMissingPath) {
 // Converting an Arc Intent filter with invalid path.
 TEST_F(IntentUtilsTest, ConvertArcIntentFilter_InvalidPath) {
   const char* kPackageName = "com.foo.bar";
-  const char* kHost = "www.google.com";
+  const char* kHost = "www.9oo91e.qjz9zk";
   const char* kPath = "/";
   const char* kScheme = "https";
 
@@ -513,7 +513,7 @@ TEST_F(IntentUtilsTest, ConvertArcIntentFilter_InvalidPath) {
 
 TEST_F(IntentUtilsTest, ConvertArcIntentFilter_ConvertsSimpleGlobToPrefix) {
   const char* kPackageName = "com.foo.bar";
-  const char* kHost = "www.google.com";
+  const char* kHost = "www.9oo91e.qjz9zk";
   const char* kScheme = "https";
 
   std::vector<arc::IntentFilter::AuthorityEntry> authorities;
@@ -586,8 +586,8 @@ TEST_F(IntentUtilsTest, ConvertArcIntentFilter_WildcardHostPatternMatchType) {
   const char* kPackageName = "com.foo.bar";
   const char* kPath = "/";
   const char* kScheme = "https";
-  const char* kHostWildcard = "*.google.com";
-  const char* kHostNoWildcard = "google.com";
+  const char* kHostWildcard = "*.9oo91e.qjz9zk";
+  const char* kHostNoWildcard = "9oo91e.qjz9zk";
 
   std::vector<arc::IntentFilter::AuthorityEntry> authorities;
   authorities.emplace_back(kHostWildcard, 0);

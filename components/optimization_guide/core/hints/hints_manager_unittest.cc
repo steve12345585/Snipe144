@@ -1376,7 +1376,7 @@ TEST_F(HintsManagerTest, CanApplyOptimizationAndPopulatesAnyMetadata) {
   lp_metadata.add_subresources()->set_url("https://resource.com/");
   lp_metadata.SerializeToString(opt->mutable_any_metadata()->mutable_value());
   opt->mutable_any_metadata()->set_type_url(
-      "type.googleapis.com/com.foo.LoadingPredictorMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.LoadingPredictorMetadata");
 
   ProcessHints(config, "1.0.0.0");
 

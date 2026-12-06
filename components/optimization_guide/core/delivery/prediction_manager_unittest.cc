@@ -609,7 +609,7 @@ TEST_F(PredictionManagerTest, AddObserverForOptimizationTargetModel) {
           PredictionModelFetcherEndState::kFetchSuccessWithEmptyResponse));
   proto::Any model_metadata;
   model_metadata.set_type_url(
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1.PageTopicsModelMetadata");
   prediction_model_fetcher()->SetExpectedModelMetadataForOptimizationTarget(
       proto::OPTIMIZATION_TARGET_PAINFUL_PAGE_LOAD, model_metadata);
@@ -802,7 +802,7 @@ TEST_F(PredictionManagerTest,
 
   optimization_guide::proto::Any metadata;
   metadata.set_type_url(
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1.PageTopicsModelMetadata");
   std::string encoded_metadata;
   metadata.SerializeToString(&encoded_metadata);
@@ -819,7 +819,7 @@ TEST_F(PredictionManagerTest,
           PredictionModelFetcherEndState::kFetchSuccessWithEmptyResponse));
   proto::Any model_metadata;
   model_metadata.set_type_url(
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1.PageTopicsModelMetadata");
   prediction_model_fetcher()->SetExpectedModelMetadataForOptimizationTarget(
       proto::OPTIMIZATION_TARGET_PAINFUL_PAGE_LOAD, model_metadata);
@@ -846,7 +846,7 @@ TEST_F(PredictionManagerTest,
               proto::OPTIMIZATION_TARGET_PAINFUL_PAGE_LOAD)
           ->GetModelMetadata()
           ->type_url(),
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1.PageTopicsModelMetadata");
   EXPECT_EQ(observer
                 .last_received_model_for_target(

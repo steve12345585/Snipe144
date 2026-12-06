@@ -15,7 +15,7 @@ namespace ash {
 namespace quick_pair {
 
 // Fast Pair 'Not Discoverable' advertisement. See
-// https://developers.google.com/nearby/fast-pair/spec#AdvertisingWhenNotDiscoverable
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#AdvertisingWhenNotDiscoverable
 struct NotDiscoverableAdvertisement {
   NotDiscoverableAdvertisement();
   NotDiscoverableAdvertisement(

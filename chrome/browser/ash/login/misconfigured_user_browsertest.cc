@@ -48,7 +48,7 @@ namespace {
 constexpr char kMisconfiguredUserPref[] = "incomplete_login_user_account";
 constexpr char kMisconfiguredUserPrefV2[] = "incomplete_login_user_account_v2";
 
-constexpr char kNewUserEmail[] = "new-user@gmail.com";
+constexpr char kNewUserEmail[] = "new-user@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kNewUserGaiaId("1234");
 constexpr char kNewUserPassword[] = "password";
 

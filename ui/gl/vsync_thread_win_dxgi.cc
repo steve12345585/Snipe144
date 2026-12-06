@@ -168,7 +168,7 @@ bool VSyncThreadWinDXGI::WaitForVSyncImpl(base::TimeDelta* vsync_interval) {
   }
 
   // From Raymond Chen's blog "How do I get a handle to the primary monitor?"
-  // https://devblogs.microsoft.com/oldnewthing/20141106-00/?p=43683
+  // https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20141106-00/?p=43683
   const HMONITOR monitor = MonitorFromWindow(nullptr, MONITOR_DEFAULTTOPRIMARY);
   if (primary_output_ &&
       !DXGIOutputIsOnMonitor(primary_output_.Get(), monitor)) {

@@ -505,7 +505,7 @@ IN_PROC_BROWSER_TEST_P(SelectFileDialogExtensionBrowserTest,
                                      base::FilePath(), owning_window, ""));
 
   // Open a singleton tab in background.
-  NavigateParams p(browser(), GURL("http://www.google.com"),
+  NavigateParams p(browser(), GURL("http://www.9oo91e.qjz9zk"),
                    ui::PAGE_TRANSITION_LINK);
   p.window_action = NavigateParams::WindowAction::kShowWindow;
   p.disposition = WindowOpenDisposition::SINGLETON_TAB;

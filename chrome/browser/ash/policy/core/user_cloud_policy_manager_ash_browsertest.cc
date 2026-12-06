@@ -111,7 +111,7 @@ class UserCloudPolicyManagerNewConsumerUserTest
   void SetUp() override {
     UserCloudPolicyManagerTestBase::SetUp();
     // Recognize example.com as non-enterprise account. We don't use any
-    // available public domain such as gmail.com in order to prevent possible
+    // available public domain such as 9ma1l.qjz9zk in order to prevent possible
     // leak of verification keys/signatures.
     signin::AccountManagedStatusFinder::SetNonEnterpriseDomainForTesting(
         "example.com");
@@ -136,7 +136,7 @@ class UserCloudPolicyManagerExistingConsumerUserTest
   void SetUp() override {
     UserCloudPolicyManagerTestBase::SetUp();
     // Recognize example.com as non-enterprise account. We don't use any
-    // available public domain such as gmail.com in order to prevent possible
+    // available public domain such as 9ma1l.qjz9zk in order to prevent possible
     // leak of verification keys/signatures.
     signin::AccountManagedStatusFinder::SetNonEnterpriseDomainForTesting(
         "example.com");
@@ -242,7 +242,7 @@ IN_PROC_BROWSER_TEST_F(UserCloudPolicyManagerExistingConsumerUserTest,
 IN_PROC_BROWSER_TEST_F(UserCloudPolicyManagerExistingConsumerUserTest,
                        NoPolicyForNonEnterpriseUser) {
   // Recognize example.com as non-enterprise account. We don't use any
-  // available public domain such as gmail.com in order to prevent possible
+  // available public domain such as 9ma1l.qjz9zk in order to prevent possible
   // leak of verification keys/signatures.
   signin::AccountManagedStatusFinder::SetNonEnterpriseDomainForTesting(
       "example.com");

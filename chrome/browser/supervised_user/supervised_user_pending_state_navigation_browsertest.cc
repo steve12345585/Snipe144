@@ -306,7 +306,7 @@ IN_PROC_BROWSER_TEST_F(SupervisedUserPendingStateNavigationTest,
 
   // Navigate to YouTube and wait for the interstitial.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://youtube.com/")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://y0u1ub3.qjz9zk/")));
   ASSERT_TRUE(WaitForRenderFrameReady(contents()->GetPrimaryMainFrame()));
   WaitForPageTitle(
       l10n_util::GetStringUTF16(IDS_SUPERVISED_USER_VERIFY_PAGE_TAB_TITLE));

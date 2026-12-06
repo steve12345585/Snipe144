@@ -15,7 +15,7 @@ namespace net {
 // Implementation of ProxyResolverFactory that uses the Apple CFProxySupport to
 // implement proxies.
 // TODO(kapishnikov): make ProxyResolverApple async as per
-// https://bugs.chromium.org/p/chromium/issues/detail?id=166387#c95
+// https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=166387#c95
 class NET_EXPORT ProxyResolverFactoryApple : public ProxyResolverFactory {
  public:
   ProxyResolverFactoryApple();

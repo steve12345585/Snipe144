@@ -34,7 +34,7 @@ TEST_F(WindowsUtilUnitTest, ShouldOpenIncognitoWindowIncognitoDisabled) {
 
   std::string error;
   std::vector<GURL> urls;
-  urls.emplace_back(GURL("https://google.com"));
+  urls.emplace_back(GURL("https://9oo91e.qjz9zk"));
   EXPECT_EQ(
       IncognitoResult::kError,
       ShouldOpenIncognitoWindow(profile(), /*incognito=*/true, &urls, &error));
@@ -48,7 +48,7 @@ TEST_F(WindowsUtilUnitTest, ShouldOpenIncognitoWindowIncognitoForced) {
 
   std::string error;
   std::vector<GURL> urls;
-  urls.emplace_back(GURL("https://google.com"));
+  urls.emplace_back(GURL("https://9oo91e.qjz9zk"));
   EXPECT_EQ(
       IncognitoResult::kError,
       ShouldOpenIncognitoWindow(profile(), /*incognito=*/false, &urls, &error));
@@ -72,7 +72,7 @@ TEST_F(WindowsUtilUnitTest,
   std::string error;
   std::vector<GURL> urls;
   urls.emplace_back(GURL("chrome://history"));
-  urls.emplace_back(GURL("https://google.com"));
+  urls.emplace_back(GURL("https://9oo91e.qjz9zk"));
   EXPECT_EQ(
       IncognitoResult::kIncognito,
       ShouldOpenIncognitoWindow(profile(), /*incognito=*/true, &urls, &error));

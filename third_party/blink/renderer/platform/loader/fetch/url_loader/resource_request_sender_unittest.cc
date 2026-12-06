@@ -68,8 +68,8 @@ namespace {
 using RefCountedURLLoaderClientRemote =
     base::RefCountedData<mojo::Remote<network::mojom::URLLoaderClient>>;
 
-static constexpr char kTestPageUrl[] = "http://www.google.com/";
-static constexpr char kDifferentUrl[] = "http://www.google.com/different";
+static constexpr char kTestPageUrl[] = "http://www.9oo91e.qjz9zk/";
+static constexpr char kDifferentUrl[] = "http://www.9oo91e.qjz9zk/different";
 static constexpr char kRedirectedUrl[] = "http://redirected.example.com/";
 static constexpr char kTestUrlForCodeCacheWithHashing[] =
     "codecachewithhashing://www.example.com/";

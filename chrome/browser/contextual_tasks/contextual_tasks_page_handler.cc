@@ -34,7 +34,7 @@
 
 namespace {
 
-constexpr char kMyActivityUrl[] = "https://myactivity.google.com/myactivity";
+constexpr char kMyActivityUrl[] = "https://myactivity.9oo91e.qjz9zk/myactivity";
 
 void OpenUrlInNewTab(content::WebUI* web_ui, const GURL& url) {
   NavigateParams params(Profile::FromWebUI(web_ui), url,

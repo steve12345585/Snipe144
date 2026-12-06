@@ -66,19 +66,19 @@ class BoardingPassDetectorTest : public ::testing::Test {
 };
 
 TEST_F(BoardingPassDetectorTest, ShouldDetect) {
-  SetAllowList("https://aa.com/adc, https://www.google.com/boarding");
+  SetAllowList("https://aa.com/adc, https://www.9oo91e.qjz9zk/boarding");
 
   EXPECT_TRUE(BoardingPassDetector::ShouldDetect("https://aa.com/adc"));
   EXPECT_TRUE(BoardingPassDetector::ShouldDetect(
-      "https://www.google.com/boarding/abc"));
+      "https://www.9oo91e.qjz9zk/boarding/abc"));
 }
 
 TEST_F(BoardingPassDetectorTest, ShouldNotDetect) {
-  SetAllowList("https://aa.com/adc, https://www.google.com/boarding");
+  SetAllowList("https://aa.com/adc, https://www.9oo91e.qjz9zk/boarding");
 
   EXPECT_FALSE(BoardingPassDetector::ShouldDetect("https://aa.com/"));
   EXPECT_FALSE(
-      BoardingPassDetector::ShouldDetect("https://www.google.com/abc"));
+      BoardingPassDetector::ShouldDetect("https://www.9oo91e.qjz9zk/abc"));
 }
 
 TEST_F(BoardingPassDetectorTest, DetectBoardingPassSuccess) {

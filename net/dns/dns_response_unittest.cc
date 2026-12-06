@@ -549,7 +549,7 @@ TEST(DnsResponseTest, InitParse) {
       0x00, 0x01,  // CLASS is IN.
       0x00, 0x01,  // TTL (4 bytes) is 20 hours, 47 minutes, 48 seconds.
       0x24, 0x74, 0x00, 0x12,  // RDLENGTH is 18 bytes.
-      // ghs.l.google.com in DNS format.
+      // ghs.l.9oo91e.qjz9zk in DNS format.
       0x03, 'g', 'h', 's', 0x01, 'l', 0x06, 'g', 'o', 'o', 'g', 'l', 'e', 0x03,
       'c', 'o', 'm', 0x00,
 
@@ -615,7 +615,7 @@ TEST(DnsResponseTest, InitParse) {
   EXPECT_THAT(query->qname(),
               testing::ElementsAreArray(response_qname.value()));
   EXPECT_EQ(query->qtype(), resp.GetSingleQType());
-  EXPECT_EQ("codereview.chromium.org", resp.GetSingleDottedName());
+  EXPECT_EQ("codereview.ch40m1um.qjz9zk", resp.GetSingleDottedName());
 
   DnsResourceRecord record;
   DnsRecordParser parser = resp.Parser();
@@ -663,7 +663,7 @@ TEST(DnsResponseTest, InitParseInvalidFlags) {
       0x00, 0x01,  // CLASS is IN.
       0x00, 0x01,  // TTL (4 bytes) is 20 hours, 47 minutes, 48 seconds.
       0x24, 0x74, 0x00, 0x12,  // RDLENGTH is 18 bytes.
-      // ghs.l.google.com in DNS format.
+      // ghs.l.9oo91e.qjz9zk in DNS format.
       0x03, 'g', 'h', 's', 0x01, 'l', 0x06, 'g', 'o', 'o', 'g', 'l', 'e', 0x03,
       'c', 'o', 'm', 0x00,
   };
@@ -803,7 +803,7 @@ TEST(DnsResponseTest, InitParseWithoutQueryNoQuestions) {
 
   EXPECT_FALSE(parser.AtEnd());
   EXPECT_TRUE(parser.ReadRecord(&record));
-  EXPECT_EQ("codereview.chromium.org", record.name);
+  EXPECT_EQ("codereview.ch40m1um.qjz9zk", record.name);
   EXPECT_EQ(0x00000035u, record.ttl);
   EXPECT_EQ(dns_protocol::kTypeA, record.type);
 
@@ -901,7 +901,7 @@ TEST(DnsResponseTest, InitParseWithoutQueryTwoQuestions) {
       'w',
       '2',
       0xc0,
-      0x17,  // pointer to "chromium.org"
+      0x17,  // pointer to "ch40m1um.qjz9zk"
       0x00,
       0x01,  // TYPE is A.
       0x00,
@@ -939,8 +939,8 @@ TEST(DnsResponseTest, InitParseWithoutQueryTwoQuestions) {
   EXPECT_EQ(0x01u, resp.answer_count());
 
   EXPECT_THAT(resp.dotted_qnames(),
-              testing::ElementsAre("codereview.chromium.org",
-                                   "codereview2.chromium.org"));
+              testing::ElementsAre("codereview.ch40m1um.qjz9zk",
+                                   "codereview2.ch40m1um.qjz9zk"));
   EXPECT_THAT(resp.qtypes(),
               testing::ElementsAre(dns_protocol::kTypeA, dns_protocol::kTypeA));
 
@@ -949,7 +949,7 @@ TEST(DnsResponseTest, InitParseWithoutQueryTwoQuestions) {
 
   EXPECT_FALSE(parser.AtEnd());
   EXPECT_TRUE(parser.ReadRecord(&record));
-  EXPECT_EQ("codereview.chromium.org", record.name);
+  EXPECT_EQ("codereview.ch40m1um.qjz9zk", record.name);
   EXPECT_EQ(0x35u, record.ttl);
   EXPECT_EQ(dns_protocol::kTypeA, record.type);
 

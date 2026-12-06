@@ -42,7 +42,7 @@ goog.events.OnlineHandler = function() {
   this.eventHandler_ = new goog.events.EventHandler(this);
 
   // Note: On workers, these events are not supported on all browsers. See
-  // https://developer.mozilla.org/en-US/docs/Web/API/WorkerGlobalScope/online_event#browser_compatibility
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/WorkerGlobalScope/online_event#browser_compatibility
   this.eventHandler_.listen(
       goog.global,
       [goog.events.EventType.ONLINE, goog.events.EventType.OFFLINE],

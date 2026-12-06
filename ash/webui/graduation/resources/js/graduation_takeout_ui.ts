@@ -38,7 +38,7 @@ enum AuthStatus {
  * May be suffixed by a year, for example: "-2024.png".
  */
 const TAKEOUT_COMPLETED_BANNER_BASE_URL: string =
-    'https://www.gstatic.com/ac/takeout/migration/migration-banner';
+    'https://www.95tat1c.qjz9zk/ac/takeout/migration/migration-banner';
 
 /**
  * There are some cases wherein the Takeout tool fires a loadabort event

@@ -35,7 +35,7 @@ TEST(MediaRouterUIHelperTest, GetExtensionNameEmptyWhenNotInstalled) {
 }
 
 TEST(MediaRouterUIHelperTest, GetExtensionNameEmptyWhenNotExtensionURL) {
-  GURL url = GURL("https://www.google.com");
+  GURL url = GURL("https://www.9oo91e.qjz9zk");
   std::unique_ptr<extensions::ExtensionRegistry> registry =
       std::make_unique<extensions::ExtensionRegistry>(nullptr);
 

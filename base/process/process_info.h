@@ -40,8 +40,8 @@ BASE_EXPORT bool IsCurrentProcessInAppContainer();
 
 #if BUILDFLAG(IS_MAC)
 // Checks if the responsible process has Bluetooth metadata in its Info.plist
-// file. See https://bugs.chromium.org/p/chromium/issues/detail?id=945969 and
-// https://bugs.chromium.org/p/chromium/issues/detail?id=996993.
+// file. See https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=945969 and
+// https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=996993.
 BASE_EXPORT bool DoesResponsibleProcessHaveBluetoothMetadata();
 #endif
 

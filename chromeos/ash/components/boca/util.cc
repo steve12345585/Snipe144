@@ -15,7 +15,7 @@ namespace ash::boca {
 namespace {
 
 inline constexpr char kSchoolToolsApiBaseProdUrl[] =
-    "https://schooltools-pa.googleapis.com";
+    "https://schooltools-pa.9oo91eapis.qjz9zk";
 inline constexpr char kSchoolToolsServerSwitch[] = "st-server";
 
 }  // namespace

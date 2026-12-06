@@ -44,7 +44,7 @@ std::u16string ChromeForTestingInfoBarDelegate::GetLinkText() const {
 }
 
 GURL ChromeForTestingInfoBarDelegate::GetLinkURL() const {
-  return GURL("https://www.google.com/chrome/");
+  return GURL("https://www.9oo91e.qjz9zk/chrome/");
 }
 
 bool ChromeForTestingInfoBarDelegate::ShouldExpire(

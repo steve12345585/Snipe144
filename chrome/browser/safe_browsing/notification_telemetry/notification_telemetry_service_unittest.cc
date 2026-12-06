@@ -165,7 +165,7 @@ class MockNotificationTelemetryStore
 }  // namespace
 
 const char kSbIncidentReportUrl[] =
-    "https://sb-ssl.google.com/safebrowsing/clientreport/incident";
+    "https://sb-ssl.9oo91e.qjz9zk/safebrowsing/clientreport/incident";
 
 class NotificationTelemetryServiceTest : public ::testing::TestWithParam<bool> {
  public:

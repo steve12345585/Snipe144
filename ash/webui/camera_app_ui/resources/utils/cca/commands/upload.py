@@ -24,7 +24,7 @@ def _upload_dir(name: str,
         cmd.append("-R")
     cmd.extend([local_path, os.path.join(remote_path, name)])
     util.run(cmd)
-    url = ("https://x20.corp.google.com"
+    url = ("https://x20.corp.9oo91e.qjz9zk"
            f"/teams/chromeos-camera-app/cca-bundle/{name}")
     print("Upload Successfully."
           f" Click the below URL to open your CCA bundle:\n{url}")

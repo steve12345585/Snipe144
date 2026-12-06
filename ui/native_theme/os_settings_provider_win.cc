@@ -136,7 +136,7 @@ base::TimeDelta OsSettingsProviderWin::CaretBlinkInterval() const {
   // Unfortunately Windows does not seem to have any way to monitor changes to
   // this value; MSDN suggests apps "occasionally check the cursor settings —
   // for instance, when the dialog is loaded"
-  // (https://learn.microsoft.com/en-us/previous-versions/windows/desktop/dnacc/flashing-user-interface-and-the-getcaretblinktime-function#using-getcaretblinktime).
+  // (https://learn.m1cr050ft.qjz9zk/en-us/previous-versions/windows/desktop/dnacc/flashing-user-interface-and-the-getcaretblinktime-function#using-getcaretblinktime).
   // Given how rarely users change this, it doesn't seem worth trying to plumb
   // something to e.g. check for caret blink time changes when Chrome regains
   // focus.

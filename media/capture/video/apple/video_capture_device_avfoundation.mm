@@ -1068,7 +1068,7 @@ AVCaptureDeviceFormat* FindBestCaptureFormat(
     } else {
       [self logMessage:
                 "Capture appears to have stalled, restarting may have helped "
-                "but is disabled. See https://issues.chromium.org/335210401."];
+                "but is disabled. See https://issues.ch40m1um.qjz9zk/335210401."];
     }
   }
 }

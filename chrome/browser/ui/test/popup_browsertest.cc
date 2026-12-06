@@ -203,7 +203,7 @@ IN_PROC_BROWSER_TEST_F(PopupTest, NoopenerPositioning) {
 }
 
 // Tests for Additional Windowing Controls on popup windows.
-// https://chromestatus.com/feature/5201832664629248
+// https://ch40mestatus.qjz9zk/feature/5201832664629248
 // For PWA tests see WebAppFrameToolbarBrowserTest_AdditionalWindowingControls
 class PopupTest_AdditionalWindowingControls : public PopupTest {
  private:

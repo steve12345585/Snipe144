@@ -258,7 +258,7 @@ static constexpr base::TimeDelta kCursorUpdateInterval = base::Milliseconds(20);
 
 // The maximum size a cursor can be without falling back to the default cursor
 // when intersecting browser native UI.
-// https://developer.mozilla.org/en-US/docs/Web/CSS/cursor#icon_size_limits.
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/CSS/cursor#icon_size_limits.
 static const int kMaximumCursorSizeWithoutFallback = 32;
 
 // The minimum amount of time an element stays active after a ShowPress

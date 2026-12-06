@@ -75,7 +75,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           }
           internal {
              contacts {
-               email: "cec-growth-eng@google.com"
+               email: "cec-growth-eng@9oo91e.qjz9zk"
              }
           }
           last_reviewed: "2025-03-06"
@@ -199,7 +199,7 @@ GURL GetVersionReleasesUrl(base::Version version) {
 #endif  // BUILDFLAG(IS_WIN)
 
   return GURL(base::StringPrintf(
-      "https://versionhistory.googleapis.com/v1/chrome/"
+      "https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/"
       "platforms/" CURRENT_PLATFORM
       "/channels/%s/versions/%s/releases/?order_by=endtime%%20desc&page_size=1",
       GetChannelString(), version.GetString()));

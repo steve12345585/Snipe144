@@ -63,7 +63,7 @@ class ReadAnythingAppModelTest : public ChromeRenderViewTest {
   ~ReadAnythingAppModelTest() override = default;
 
   const std::string DOCS_URL =
-      "https://docs.google.com/document/d/"
+      "https://docs.9oo91e.qjz9zk/document/d/"
       "1t6x1PQaQWjE8wb9iyYmFaoK1XAEgsl8G1Hx3rzfpoKA/"
       "edit?ouid=103677288878638916900&usp=docs_home&ths=true";
 
@@ -221,7 +221,7 @@ TEST_F(ReadAnythingAppModelTest, SetTreeInfoUrlInformation_IsNotDocs) {
   ui::AXTreeUpdate update;
   ui::AXTreeID tree_id = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update, tree_id);
-  ui::AXNodeData root = test::LinkNode(/* id= */ 1, "https://www.google.com");
+  ui::AXNodeData root = test::LinkNode(/* id= */ 1, "https://www.9oo91e.qjz9zk");
   update.root_id = root.id;
   update.nodes = {std::move(root)};
 
@@ -238,7 +238,7 @@ TEST_F(ReadAnythingAppModelTest,
   ui::AXTreeUpdate update;
   ui::AXTreeID tree_id = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update, tree_id);
-  ui::AXNodeData root = test::LinkNode(/* id= */ 1, "https://www.google.com");
+  ui::AXNodeData root = test::LinkNode(/* id= */ 1, "https://www.9oo91e.qjz9zk");
   update.root_id = root.id;
   update.nodes = {std::move(root)};
 
@@ -254,14 +254,14 @@ TEST_F(ReadAnythingAppModelTest, SetTreeInfoUrlInformation_IsReload) {
   ui::AXTreeUpdate update1;
   ui::AXTreeID id_1 = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update1, id_1);
-  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.google.com");
+  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.9oo91e.qjz9zk");
   update1.root_id = root1.id;
   update1.nodes = {std::move(root1)};
 
   ui::AXTreeUpdate update2;
   ui::AXTreeID id_2 = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update2, id_2);
-  ui::AXNodeData root2 = test::LinkNode(/* id= */ 5, "https://www.google.com");
+  ui::AXNodeData root2 = test::LinkNode(/* id= */ 5, "https://www.9oo91e.qjz9zk");
   update2.root_id = root2.id;
   update2.nodes = {std::move(root2)};
 
@@ -282,14 +282,14 @@ TEST_F(ReadAnythingAppModelTest, SetTreeInfoUrlInformation_IsNotReload) {
   ui::AXTreeUpdate update1;
   ui::AXTreeID id_1 = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update1, id_1);
-  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.google.com");
+  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.9oo91e.qjz9zk");
   update1.root_id = root1.id;
   update1.nodes = {std::move(root1)};
 
   ui::AXTreeUpdate update2;
   ui::AXTreeID id_2 = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update2, id_2);
-  ui::AXNodeData root2 = test::LinkNode(/* id= */ 5, "https://www.youtube.com");
+  ui::AXNodeData root2 = test::LinkNode(/* id= */ 5, "https://www.y0u1ub3.qjz9zk");
   update2.root_id = root2.id;
   update2.nodes = {std::move(root2)};
 

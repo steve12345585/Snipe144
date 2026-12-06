@@ -354,7 +354,7 @@ std::vector<AvProduct> GetAntiVirusProducts(bool report_full_names) {
   base::win::OSInfo* os_info = base::win::OSInfo::GetInstance();
 
   // Windows Security Center APIs are not available on Server products.
-  // See https://msdn.microsoft.com/en-us/library/bb432506.aspx.
+  // See https://msdn.m1cr050ft.qjz9zk/en-us/library/bb432506.aspx.
   if (os_info->version_type() == base::win::SUITE_SERVER) {
     result = internal::ResultCode::kWSCNotAvailable;
   } else {

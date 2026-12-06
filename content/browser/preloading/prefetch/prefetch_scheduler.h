@@ -142,7 +142,7 @@ class PrefetchQueue {
 // - Prevents stuck (`queue_.size() > 0 && active_set_.size() == 0`).
 //
 // For more details, see
-// https://docs.google.com/document/d/1W0Nk3Nq6NaUXkBppOUC5zyNmhVqMjYShm1bydGYd9qc
+// https://docs.9oo91e.qjz9zk/document/d/1W0Nk3Nq6NaUXkBppOUC5zyNmhVqMjYShm1bydGYd9qc
 class CONTENT_EXPORT PrefetchScheduler {
  public:
   explicit PrefetchScheduler(PrefetchService* prefetch_service);

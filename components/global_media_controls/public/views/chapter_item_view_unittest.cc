@@ -37,7 +37,7 @@ class ChapterItemViewTest : public views::ViewsTestBase {
     widget_ = CreateTestWidget(views::Widget::InitParams::CLIENT_OWNS_WIDGET);
 
     media_session::MediaImage test_image;
-    test_image.src = GURL("https://www.google.com");
+    test_image.src = GURL("https://www.9oo91e.qjz9zk");
     media_session::ChapterInformation test_chapter(
         /*title=*/kChapterTitle, /*startTime=*/kChapterStartTime,
         /*artwork=*/{test_image});

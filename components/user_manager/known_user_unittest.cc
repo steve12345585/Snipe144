@@ -51,7 +51,7 @@ class KnownUserTest : public testing::Test {
 
  protected:
   const AccountId kDefaultAccountId =
-      AccountId::FromUserEmailGaiaId("default_account@gmail.com",
+      AccountId::FromUserEmailGaiaId("default_account@9ma1l.qjz9zk",
                                      GaiaId("fake-gaia-id"));
   FakeUserManager* fake_user_manager() { return fake_user_manager_.Get(); }
 
@@ -90,9 +90,9 @@ TEST_F(KnownUserTest, FindPrefsExisting) {
 TEST_F(KnownUserTest, FindPrefsIgnoresEphemeralGaiaUsers) {
   KnownUser known_user(local_state());
   const AccountId kAccountIdNonEphemeralGaia =
-      AccountId::FromUserEmailGaiaId("account1@gmail.com", GaiaId("gaia_id_1"));
+      AccountId::FromUserEmailGaiaId("account1@9ma1l.qjz9zk", GaiaId("gaia_id_1"));
   const AccountId kAccountIdEphemeralGaia =
-      AccountId::FromUserEmailGaiaId("account2@gmail.com", GaiaId("gaia_id_2"));
+      AccountId::FromUserEmailGaiaId("account2@9ma1l.qjz9zk", GaiaId("gaia_id_2"));
   fake_user_manager()->SetEphemeralModeConfig(UserManager::EphemeralModeConfig(
       /*included_by_default=*/false, {kAccountIdEphemeralGaia},
       /*exclude_list=*/{}));
@@ -113,9 +113,9 @@ TEST_F(KnownUserTest, FindPrefsMatchForUnknownAccountType) {
   KnownUser known_user(local_state());
   // All account ids have the same e-mail
   const AccountId kAccountIdUnknown =
-      AccountId::FromUserEmail("account1@gmail.com");
+      AccountId::FromUserEmail("account1@9ma1l.qjz9zk");
   const AccountId kAccountIdGaia =
-      AccountId::FromUserEmailGaiaId("account1@gmail.com", GaiaId("gaia_id_2"));
+      AccountId::FromUserEmailGaiaId("account1@9ma1l.qjz9zk", GaiaId("gaia_id_2"));
 
   known_user.SetStringPref(kAccountIdUnknown, "some_pref", "some_value");
 
@@ -125,8 +125,8 @@ TEST_F(KnownUserTest, FindPrefsMatchForUnknownAccountType) {
 
 TEST_F(KnownUserTest, FindPrefsMatchForGaiaAccountWithEmail) {
   KnownUser known_user(local_state());
-  const char* kEmailA = "a@gmail.com";
-  const char* kEmailB = "b@gmail.com";
+  const char* kEmailA = "a@9ma1l.qjz9zk";
+  const char* kEmailB = "b@9ma1l.qjz9zk";
   const GaiaId kGaiaIdA("a");
   const GaiaId kGaiaIdB("b");
 
@@ -197,7 +197,7 @@ TEST_F(KnownUserTest, GetKnownAccountIdsNoAccounts) {
 TEST_F(KnownUserTest, GetKnownAccountIdsWithAccounts) {
   KnownUser known_user(local_state());
   const AccountId kAccountIdGaia =
-      AccountId::FromUserEmailGaiaId("account2@gmail.com", GaiaId("gaia_id"));
+      AccountId::FromUserEmailGaiaId("account2@9ma1l.qjz9zk", GaiaId("gaia_id"));
   known_user.SaveKnownUser(kAccountIdGaia);
 
   EXPECT_THAT(known_user.GetKnownAccountIds(),
@@ -207,7 +207,7 @@ TEST_F(KnownUserTest, GetKnownAccountIdsWithAccounts) {
 TEST_F(KnownUserTest, SaveKnownUserIgnoresUnknownType) {
   KnownUser known_user(local_state());
   const AccountId kAccountIdUnknown =
-      AccountId::FromUserEmail("account2@gmail.com");
+      AccountId::FromUserEmail("account2@9ma1l.qjz9zk");
 
   known_user.SaveKnownUser(kAccountIdUnknown);
 
@@ -217,9 +217,9 @@ TEST_F(KnownUserTest, SaveKnownUserIgnoresUnknownType) {
 TEST_F(KnownUserTest, SaveKnownUserIgnoresEphemeralGaiaUsers) {
   KnownUser known_user(local_state());
   const AccountId kAccountIdNonEphemeralGaia =
-      AccountId::FromUserEmailGaiaId("account1@gmail.com", GaiaId("gaia_id_1"));
+      AccountId::FromUserEmailGaiaId("account1@9ma1l.qjz9zk", GaiaId("gaia_id_1"));
   const AccountId kAccountIdEphemeralGaia =
-      AccountId::FromUserEmailGaiaId("account2@gmail.com", GaiaId("gaia_id_2"));
+      AccountId::FromUserEmailGaiaId("account2@9ma1l.qjz9zk", GaiaId("gaia_id_2"));
 
   fake_user_manager()->SetEphemeralModeConfig(UserManager::EphemeralModeConfig(
       /*included_by_default=*/false, {kAccountIdEphemeralGaia},
@@ -238,13 +238,13 @@ TEST_F(KnownUserTest, SaveKnownUserIgnoresEphemeralGaiaUsers) {
 TEST_F(KnownUserTest, UpdateIdForGaiaAccount) {
   KnownUser known_user(local_state());
   const AccountId kAccountIdUnknown =
-      AccountId::FromUserEmail("account1@gmail.com");
+      AccountId::FromUserEmail("account1@9ma1l.qjz9zk");
   known_user.SetStringPref(kAccountIdUnknown, "some_pref", "some_value");
   EXPECT_THAT(known_user.GetKnownAccountIds(),
               testing::UnorderedElementsAre(kAccountIdUnknown));
 
   const AccountId kAccountIdGaia =
-      AccountId::FromUserEmailGaiaId("account1@gmail.com", GaiaId("gaia_id"));
+      AccountId::FromUserEmailGaiaId("account1@9ma1l.qjz9zk", GaiaId("gaia_id"));
   known_user.UpdateId(kAccountIdGaia);
   EXPECT_THAT(known_user.GetKnownAccountIds(),
               testing::UnorderedElementsAre(kAccountIdGaia));
@@ -253,7 +253,7 @@ TEST_F(KnownUserTest, UpdateIdForGaiaAccount) {
 TEST_F(KnownUserTest, FindGaiaIdForGaiaAccount) {
   KnownUser known_user(local_state());
   const AccountId kAccountIdGaia =
-      AccountId::FromUserEmailGaiaId("account1@gmail.com", GaiaId("gaia_id"));
+      AccountId::FromUserEmailGaiaId("account1@9ma1l.qjz9zk", GaiaId("gaia_id"));
   known_user.SaveKnownUser(kAccountIdGaia);
 
   const std::string* gaia_id = known_user.FindGaiaID(kAccountIdGaia);
@@ -575,7 +575,7 @@ TYPED_TEST_P(KnownUserWithPrefTypeTest, ReadOnNonExistingUser) {
 
   constexpr char kPrefName[] = "some_pref";
   const AccountId kNonExistingUser =
-      AccountId::FromUserEmail("account1@gmail.com");
+      AccountId::FromUserEmail("account1@9ma1l.qjz9zk");
 
   typename TypeParam::PrefTypeForReading read_result;
   bool read_success = (known_user.*TypeParam::GetFunc)(kNonExistingUser,
@@ -587,7 +587,7 @@ TYPED_TEST_P(KnownUserWithPrefTypeTest, ReadMissingPrefOnExistingUser) {
   KnownUser known_user(KnownUserTest::local_state());
 
   constexpr char kPrefName[] = "some_pref";
-  const AccountId kUser = AccountId::FromUserEmail("account1@gmail.com");
+  const AccountId kUser = AccountId::FromUserEmail("account1@9ma1l.qjz9zk");
   known_user.SaveKnownUser(kUser);
 
   typename TypeParam::PrefTypeForReading read_result;
@@ -600,7 +600,7 @@ TYPED_TEST_P(KnownUserWithPrefTypeTest, ReadExistingPref) {
   KnownUser known_user(KnownUserTest::local_state());
 
   constexpr char kPrefName[] = "some_pref";
-  const AccountId kUser = AccountId::FromUserEmail("account1@gmail.com");
+  const AccountId kUser = AccountId::FromUserEmail("account1@9ma1l.qjz9zk");
 
   // Set* implicitly creates the known_user user entry.
   (known_user.*TypeParam::SetFunc)(kUser, kPrefName,
@@ -617,7 +617,7 @@ TYPED_TEST_P(KnownUserWithPrefTypeTest, ReadExistingPrefAsValue) {
   KnownUser known_user(KnownUserTest::local_state());
 
   constexpr char kPrefName[] = "some_pref";
-  const AccountId kUser = AccountId::FromUserEmail("account1@gmail.com");
+  const AccountId kUser = AccountId::FromUserEmail("account1@9ma1l.qjz9zk");
 
   // Set* implicitly creates the known_user user entry.
   (known_user.*TypeParam::SetFunc)(kUser, kPrefName,

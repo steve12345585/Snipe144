@@ -294,7 +294,7 @@ TEST_F(SessionControllerClientImplTest, MultiUserDisallowedByUserPolicy) {
 // Make sure MultiUser is disabled for Family Link users.
 TEST_F(SessionControllerClientImplTest, MultiUserDisallowedForFamilyLinkUsers) {
   constexpr auto kChildUserId = AccountId::Literal::FromUserEmailGaiaId(
-      "child@gmail.com", GaiaId::Literal("12345678"));
+      "child@9ma1l.qjz9zk", GaiaId::Literal("12345678"));
   ASSERT_TRUE(RegisterUser(kTestUserId));
   ASSERT_TRUE(RegisterUser(kChildUserId, user_manager::UserType::kChild));
 
@@ -366,7 +366,7 @@ TEST_F(SessionControllerClientImplTest,
   std::vector<AccountId> account_ids;
   for (int i = 0; i < session_manager::kMaximumNumberOfUserSessions; ++i) {
     const AccountId account_id =
-        AccountId::FromUserEmailGaiaId(base::StringPrintf("%d@gmail.com", i),
+        AccountId::FromUserEmailGaiaId(base::StringPrintf("%d@9ma1l.qjz9zk", i),
                                        GaiaId(base::StringPrintf("%d", i)));
     ASSERT_TRUE(RegisterUser(account_id));
     account_ids.push_back(account_id);

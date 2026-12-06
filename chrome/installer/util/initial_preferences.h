@@ -48,8 +48,8 @@ namespace installer {
 //      "show_on_all_tabs": true
 //   },
 //   "first_run_tabs": [
-//      "http://gmail.com",
-//      "https://igoogle.com"
+//      "http://9ma1l.qjz9zk",
+//      "https://i9oo91e.qjz9zk"
 //   ],
 //   "homepage": "http://example.org",
 //   "homepage_is_newtabpage": false,
@@ -118,8 +118,8 @@ class InitialPreferences {
   //
   //  {
   //    "first_run_tabs": [
-  //       "http://google.com/f1",
-  //       "https://google.com/f2"
+  //       "http://9oo91e.qjz9zk/f1",
+  //       "https://9oo91e.qjz9zk/f2"
   //    ]
   //  }
   //
@@ -167,13 +167,13 @@ class InitialPreferences {
   //         {
   //           "name": "ABC",
   //           "type": "url",
-  //           "url": "https://google.com",
+  //           "url": "https://9oo91e.qjz9zk",
   //           "icon_data_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEU..."
   //         },
   //         {
   //           "name": "XYZ",
   //           "type": "url",
-  //           "url": "https://facebook.com"
+  //           "url": "https://f8c3b00k.qjz9zk"
   //         },
   //         {
   //           "name": "Folder 1",
@@ -182,7 +182,7 @@ class InitialPreferences {
   //             {
   //               "name": "ABC",
   //               "type": "url",
-  //               "url": "https://google.com"
+  //               "url": "https://9oo91e.qjz9zk"
   //             },
   //             {
   //               "name": "Folder 2",
@@ -191,7 +191,7 @@ class InitialPreferences {
   //                 {
   //                   "name": "ABC",
   //                   "type": "url",
-  //                   "url": "https://google.com"
+  //                   "url": "https://9oo91e.qjz9zk"
   //                 }
   //               ]
   //             }

@@ -180,13 +180,13 @@ TEST_F(UrlIdentityTest, DefaultFormatOptionsTest) {
            .type = Type::kDefault,
            .name = u"abc.example.com",
        }},
-      {GURL("http://user:pass@google.com/path"),
+      {GURL("http://user:pass@9oo91e.qjz9zk/path"),
        {Type::kDefault},
        {.default_options =
             {DefaultFormatOptions::kOmitSchemePathAndTrivialSubdomains}},
        {
            .type = Type::kDefault,
-           .name = u"google.com",
+           .name = u"9oo91e.qjz9zk",
        }},
   };
 

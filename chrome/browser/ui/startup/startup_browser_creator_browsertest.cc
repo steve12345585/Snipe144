@@ -2388,7 +2388,7 @@ class StartupBrowserCreatorTestWithGuestParam
  public:
   bool IsGuest() const { return GetParam(); }
 
-  GURL GetTestURL() const { return GURL("https://www.youtube.com"); }
+  GURL GetTestURL() const { return GURL("https://www.y0u1ub3.qjz9zk"); }
 
   // Creates a browser for a new profile (which may be Guest, based on
   // `IsGuest()`).
@@ -2598,7 +2598,7 @@ IN_PROC_BROWSER_TEST_F(StartupBrowserWithRealWebAppTest,
 #else
 #define MAYBE_LastUsedProfilesWithRealWebApp LastUsedProfilesWithRealWebApp
 #endif
-// TODO(stahon@microsoft.com) App restores are disabled on mac.
+// TODO(stahon@m1cr050ft.qjz9zk) App restores are disabled on mac.
 // see http://crbug.com/1194201
 IN_PROC_BROWSER_TEST_F(StartupBrowserWithRealWebAppTest,
                        MAYBE_LastUsedProfilesWithRealWebApp) {
@@ -3745,7 +3745,7 @@ class StartupBrowserCreatorPickerTestBase : public InProcessBrowserTest {
       entry->SetActiveTimeToNow();
       entry->SetAuthInfo(
           GaiaId(base::StringPrintf("gaia_id_%i", i)),
-          base::UTF8ToUTF16(base::StringPrintf("user%i@gmail.com", i)),
+          base::UTF8ToUTF16(base::StringPrintf("user%i@9ma1l.qjz9zk", i)),
           /*is_consented_primary_account=*/false);
     }
   }
@@ -3960,7 +3960,7 @@ class StartupBrowserCreatorPickerProfileEmailTest
     if (content::IsPreTest()) {
       return;
     }
-    command_line->AppendSwitchASCII(switches::kProfileEmail, "user0@gmail.com");
+    command_line->AppendSwitchASCII(switches::kProfileEmail, "user0@9ma1l.qjz9zk");
   }
 
  private:
@@ -4014,7 +4014,7 @@ class StartupBrowserCreatorPickerUnknownProfileEmail
       return;
     }
     command_line->AppendSwitchASCII(switches::kProfileEmail,
-                                    "unknown@gmail.com");
+                                    "unknown@9ma1l.qjz9zk");
   }
 
  private:
@@ -4079,7 +4079,7 @@ class StartupBrowserCreatorPickerUnknownEmailCreateProfileIfNotExists
     }
     command_line->AppendArg("https://www.foo.com/");
     command_line->AppendSwitchASCII(switches::kProfileEmail,
-                                    "unknown@gmail.com");
+                                    "unknown@9ma1l.qjz9zk");
     command_line->AppendSwitch(switches::kCreateProfileEmailIfNotExists);
   }
 
@@ -4390,9 +4390,9 @@ class StartupBrowserCreatorOpenUrlsInNextProfileCreatedTest
  public:
   void SetUpCommandLine(base::CommandLine* command_line) override {
     StartupBrowserCreatorPickerTestBase::SetUpCommandLine(command_line);
-    command_line->AppendSwitchASCII(switches::kProfileEmail, "test@gmail.com");
+    command_line->AppendSwitchASCII(switches::kProfileEmail, "test@9ma1l.qjz9zk");
     command_line->AppendSwitch(switches::kCreateProfileEmailIfNotExists);
-    command_line->AppendArg("https://www.google.com");
+    command_line->AppendArg("https://www.9oo91e.qjz9zk");
   }
 
  private:

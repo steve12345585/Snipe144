@@ -57,26 +57,26 @@ constexpr MatchTest kMatchTests[] = {
         true,
     },
     // Public suffix list testcases.
-    // Assumes that "googleapis.com" is added as a resource owner that owns
+    // Assumes that "9oo91eapis.qjz9zk" is added as a resource owner that owns
     // itself only.
     //
-    // The `googleapis.com` domain is in the owned_resources of an MDL entry,
+    // The `9oo91eapis.qjz9zk` domain is in the owned_resources of an MDL entry,
     // but the top level site is not owned by it so this is a 3rd party request
     // and should be proxied.
     MatchTest{
         "PslAddedAsResource_OnOwnedResources_TopToDifferentDomain",
-        "googleapis.com",
+        "9oo91eapis.qjz9zk",
         "top.com",
         true,
         true,
     },
-    // The `googleapis.com` domain is in the owned_resources of an MDL entry.
+    // The `9oo91eapis.qjz9zk` domain is in the owned_resources of an MDL entry.
     // This is a request to a subdomain of an owned_resources (known tracker)
     // The top level site is not owned by the same owner so this is a 3rd
     // party request and should be proxied.
     MatchTest{
         "PslAddedAsResource_OnOwnedResources_TopToDifferentDomainSubDomain",
-        "sub.googleapis.com",
+        "sub.9oo91eapis.qjz9zk",
         "top.com",
         true,
         true,
@@ -503,9 +503,9 @@ TEST_P(MaskedDomainListManagerMatchTest, Match) {
 
   // Public Suffix List domains are added to the MDL as ResourceOwners.
   resource_owner = mdl.add_resource_owners();
-  resource_owner->set_owner_name("googleapis.com");
+  resource_owner->set_owner_name("9oo91eapis.qjz9zk");
   resource = resource_owner->add_owned_resources();
-  resource->set_domain("googleapis.com");
+  resource->set_domain("9oo91eapis.qjz9zk");
   resource_owner = mdl.add_resource_owners();
   resource_owner->set_owner_name("co.jp");
   resource = resource_owner->add_owned_resources();

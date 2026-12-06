@@ -84,7 +84,7 @@ constexpr base::TimeDelta kLoginOnlineLongDelay = base::Seconds(20);
 class LoginUserTest : public InProcessBrowserTest {
  protected:
   void SetUpCommandLine(base::CommandLine* command_line) override {
-    command_line->AppendSwitchASCII(switches::kLoginUser, "TestUser@gmail.com");
+    command_line->AppendSwitchASCII(switches::kLoginUser, "TestUser@9ma1l.qjz9zk");
     command_line->AppendSwitchASCII(switches::kLoginProfile, "hash");
   }
 };

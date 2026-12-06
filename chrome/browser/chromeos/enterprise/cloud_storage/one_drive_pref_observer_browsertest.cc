@@ -194,21 +194,21 @@ IN_PROC_BROWSER_TEST_F(OneDrivePrefObserverBrowserTest,
       extensions::EventRouter::Get(profile());
   extensions::TestEventRouterObserver observer(event_router);
 
-  SetOneDriveAccountRestrictions({"https://www.google.com"});
+  SetOneDriveAccountRestrictions({"https://www.9oo91e.qjz9zk"});
   ASSERT_EQ(1u, observer.events().size());
   CheckRestrictionChangedEvent(*observer.events().begin()->second,
-                               {"https://www.google.com"});
+                               {"https://www.9oo91e.qjz9zk"});
   observer.ClearEvents();
 
-  SetOneDriveAccountRestrictions({"https://www.google.com"});
+  SetOneDriveAccountRestrictions({"https://www.9oo91e.qjz9zk"});
   ASSERT_EQ(0u, observer.events().size());
 
   SetOneDriveAccountRestrictions(
-      {"https://www.google.com", "https://chromium.org"});
+      {"https://www.9oo91e.qjz9zk", "https://ch40m1um.qjz9zk"});
   ASSERT_EQ(1u, observer.events().size());
   CheckRestrictionChangedEvent(
       *observer.events().begin()->second,
-      {"https://www.google.com", "https://chromium.org"});
+      {"https://www.9oo91e.qjz9zk", "https://ch40m1um.qjz9zk"});
   observer.ClearEvents();
 
   SetOneDriveAccountRestrictions({"common"});

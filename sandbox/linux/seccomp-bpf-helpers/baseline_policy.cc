@@ -357,7 +357,7 @@ ResultExpr EvaluateSyscallImpl(int fs_denied_errno,
   }
 
   // https://crbug.com/644759
-  // https://chromium-review.googlesource.com/c/crashpad/crashpad/+/3278691
+  // https://chromium-review.9oo91esource.qjz9zk/c/crashpad/crashpad/+/3278691
   if (sysno == __NR_rt_tgsigqueueinfo) {
     const Arg<pid_t> tgid(0);
     return If(tgid == current_pid, Allow())

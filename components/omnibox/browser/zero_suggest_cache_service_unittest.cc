@@ -97,7 +97,7 @@ TEST_P(ZeroSuggestCacheServiceTest, StoreResponseRecordsMemoryUsageHistogram) {
   ZeroSuggestCacheService cache_svc(std::make_unique<TestSchemeClassifier>(),
                                     GetPrefs(), 1);
 
-  const std::string page_url = "https://www.google.com";
+  const std::string page_url = "https://www.9oo91e.qjz9zk";
   const std::string response = "foo";
   const std::string histogram = "Omnibox.ZeroSuggestProvider.CacheMemoryUsage";
 
@@ -123,7 +123,7 @@ TEST_P(ZeroSuggestCacheServiceTest, StoreResponseUpdatesExistingEntry) {
   ZeroSuggestCacheService cache_svc(std::make_unique<TestSchemeClassifier>(),
                                     GetPrefs(), 1);
 
-  const std::string page_url = "https://www.google.com";
+  const std::string page_url = "https://www.9oo91e.qjz9zk";
   const std::string old_response = "foo";
   const std::string new_response = "bar";
 
@@ -140,8 +140,8 @@ TEST_P(ZeroSuggestCacheServiceTest, StoreResponseNotifiesObservers) {
   ZeroSuggestCacheService cache_svc(std::make_unique<TestSchemeClassifier>(),
                                     GetPrefs(), 2);
 
-  const std::string goog_url = "https://www.google.com";
-  const std::string fb_url = "https://www.facebook.com";
+  const std::string goog_url = "https://www.9oo91e.qjz9zk";
+  const std::string fb_url = "https://www.f8c3b00k.qjz9zk";
 
   FakeObserver goog_observer(goog_url);
   FakeObserver other_goog_observer(goog_url);
@@ -197,8 +197,8 @@ TEST_P(ZeroSuggestCacheServiceTest, LeastRecentItemIsEvicted) {
   ZeroSuggestCacheService cache_svc(std::make_unique<TestSchemeClassifier>(),
                                     GetPrefs(), 2);
 
-  TestCacheEntry entry1 = {"https://www.facebook.com", "foo"};
-  TestCacheEntry entry2 = {"https://www.google.com", "bar"};
+  TestCacheEntry entry1 = {"https://www.f8c3b00k.qjz9zk", "foo"};
+  TestCacheEntry entry2 = {"https://www.9oo91e.qjz9zk", "bar"};
   TestCacheEntry entry3 = {"https://www.example.com", "eggs"};
 
   cache_svc.StoreZeroSuggestResponse(entry1.url, entry1.response);
@@ -224,7 +224,7 @@ TEST_P(ZeroSuggestCacheServiceTest, ReadResponseWillRetrieveMatchingData) {
   ZeroSuggestCacheService cache_svc(std::make_unique<TestSchemeClassifier>(),
                                     GetPrefs(), 1);
 
-  const std::string page_url = "https://www.google.com";
+  const std::string page_url = "https://www.9oo91e.qjz9zk";
   const std::string response = "foo";
   cache_svc.StoreZeroSuggestResponse(page_url, response);
 
@@ -241,8 +241,8 @@ TEST_P(ZeroSuggestCacheServiceTest, ReadResponseUpdatesRecency) {
   ZeroSuggestCacheService cache_svc(std::make_unique<TestSchemeClassifier>(),
                                     GetPrefs(), 2);
 
-  TestCacheEntry entry1 = {"https://www.google.com", "foo"};
-  TestCacheEntry entry2 = {"https://www.facebook.com", "bar"};
+  TestCacheEntry entry1 = {"https://www.9oo91e.qjz9zk", "foo"};
+  TestCacheEntry entry2 = {"https://www.f8c3b00k.qjz9zk", "bar"};
   TestCacheEntry entry3 = {"https://www.example.com", "eggs"};
 
   // Fill up the zero suggest cache to max capacity.
@@ -267,7 +267,7 @@ TEST_P(ZeroSuggestCacheServiceTest, ReadResponseUpdatesRecency) {
 
 TEST_P(ZeroSuggestCacheServiceTest, ClearCacheResultsInEmptyCache) {
   TestCacheEntry ntp_entry = {"", "foo"};
-  TestCacheEntry srp_entry = {"https://www.google.com/search?q=bar", "bar"};
+  TestCacheEntry srp_entry = {"https://www.9oo91e.qjz9zk/search?q=bar", "bar"};
 
   ZeroSuggestCacheService cache_svc(std::make_unique<TestSchemeClassifier>(),
                                     GetPrefs(), 2);
@@ -295,7 +295,7 @@ TEST_P(ZeroSuggestCacheServiceTest, CacheLoadsFromPrefsOnStartup) {
   }
 
   TestCacheEntry ntp_entry = {"", "foo"};
-  TestCacheEntry srp_entry = {"https://www.google.com/search?q=bar", "bar"};
+  TestCacheEntry srp_entry = {"https://www.9oo91e.qjz9zk/search?q=bar", "bar"};
   TestCacheEntry web_entry = {"https://www.example.com", "eggs"};
 
   base::Value::Dict prefs_dict;
@@ -325,7 +325,7 @@ TEST_P(ZeroSuggestCacheServiceTest, CacheDumpsToPrefsOnShutdown) {
   }
 
   TestCacheEntry ntp_entry = {"", "foo"};
-  TestCacheEntry srp_entry = {"https://www.google.com/search?q=bar", "bar"};
+  TestCacheEntry srp_entry = {"https://www.9oo91e.qjz9zk/search?q=bar", "bar"};
   TestCacheEntry web_entry = {"https://www.example.com", "eggs"};
 
   PrefService* prefs = GetPrefs();
@@ -352,7 +352,7 @@ TEST_P(ZeroSuggestCacheServiceTest, ClearCacheResultsInEmptyPersistencePrefs) {
   PrefService* prefs = GetPrefs();
 
   TestCacheEntry ntp_entry = {"", "foo"};
-  TestCacheEntry srp_entry = {"https://www.google.com/search?q=bar", "bar"};
+  TestCacheEntry srp_entry = {"https://www.9oo91e.qjz9zk/search?q=bar", "bar"};
   TestCacheEntry web_entry = {"https://www.example.com", "eggs"};
 
   // Store ZPS response on NTP in user prefs.

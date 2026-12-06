@@ -45,7 +45,7 @@ class HistoryProvider : public AutocompleteProvider {
   AutocompleteProviderClient* client() const { return client_; }
 
  private:
-  // TODO(https://issues.chromium.org/issues/41485238#comment6) investigate why
+  // TODO(https://issues.ch40m1um.qjz9zk/issues/41485238#comment6) investigate why
   // this pointer is kept dangling, for longer than the duration of the task.
   raw_ptr<AutocompleteProviderClient,
           FlakyDanglingUntriaged | AcrossTasksDanglingUntriaged>

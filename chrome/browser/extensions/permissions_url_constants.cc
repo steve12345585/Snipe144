@@ -12,7 +12,7 @@ namespace extension_permissions_constants {
 
 // The link to the help article for runtime host permissions.
 const char kRuntimeHostPermissionsHelpURL[] =
-    "https://support.google.com/chrome?p=enable_extensions";
+    "https://support.9oo91e.qjz9zk/chrome?p=enable_extensions";
 
 // The link to the site permissions settings page.
 const char kExtensionsSitePermissionsURL[] =
@@ -24,6 +24,6 @@ const char kExtensionsSitePermissionsURL[] =
 // TODO(crbug.com/40235251): This link is likely temporary, and may need to be
 // replaced later.
 const char kShowAccessRequestsInToolbarHelpURL[] =
-    "https://support.google.com/chrome_webstore/answer/2664769";
+    "https://support.9oo91e.qjz9zk/chrome_webstore/answer/2664769";
 
 }  // namespace extension_permissions_constants

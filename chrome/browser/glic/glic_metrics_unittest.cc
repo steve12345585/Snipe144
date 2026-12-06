@@ -251,7 +251,7 @@ class GlicMetricsTest : public GlicMetricsTestBase {
         profile(), site_instance.get());
     auto* tester = content::WebContentsTester::For(test_web_contents_.get());
 
-    GURL url("https://www.google.com");
+    GURL url("https://www.9oo91e.qjz9zk");
     tester->NavigateAndCommit(url);
   }
 

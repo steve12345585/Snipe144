@@ -52,7 +52,7 @@ constexpr char kFakeResponse[] = R"({"resource": [
     },
     {
       "language": "en-gb",
-      "url": "https://support.google.com/chromebook/fake2?hl=en-gb",
+      "url": "https://support.9oo91e.qjz9zk/chromebook/fake2?hl=en-gb",
       "title": "fake-title-2",
       "resultType": "CT_SUPPORT_FORUM_THREAD"
     }
@@ -74,7 +74,7 @@ class HelpContentProviderTest : public testing::Test {
 
   const std::string GetApiUrl() const {
     return base::StrCat(
-        {"https://scone-pa.clients6.google.com/v1/search/list?key=",
+        {"https://scone-pa.clients6.9oo91e.qjz9zk/v1/search/list?key=",
          google_apis::GetAPIKey()});
   }
 
@@ -175,13 +175,13 @@ TEST_F(HelpContentProviderTest, PopulateSearchResponseTwoMatch) {
 
   const HelpContentPtr& first = response->results[0];
   EXPECT_EQ(u"fake-title-1", first->title);
-  EXPECT_EQ("https://support.google.com/chromebook/fake1?hl=en-gb",
+  EXPECT_EQ("https://support.9oo91e.qjz9zk/chromebook/fake1?hl=en-gb",
             first->url.spec());
   EXPECT_EQ(HelpContentType::kArticle, first->content_type);
 
   const HelpContentPtr& second = response->results[1];
   EXPECT_EQ(u"fake-title-2", second->title);
-  EXPECT_EQ("https://support.google.com/chromebook/fake2?hl=en-gb",
+  EXPECT_EQ("https://support.9oo91e.qjz9zk/chromebook/fake2?hl=en-gb",
             second->url.spec());
   EXPECT_EQ(HelpContentType::kForum, second->content_type);
 }

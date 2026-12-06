@@ -37,7 +37,7 @@ const std::array<uint8_t, kHmacSizeBytes> GenerateHmacSha256(
     const std::vector<uint8_t>& data);
 
 // Encrypts `data` according to the Fast Pair Spec implementation of AES-CTR:
-// https://developers.google.com/nearby/fast-pair/specifications/characteristics#AdditionalData.
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/characteristics#AdditionalData.
 // Notably used to encrypt data written to the GATT Additional Data
 // characteristic.
 const std::vector<uint8_t> EncryptAdditionalData(

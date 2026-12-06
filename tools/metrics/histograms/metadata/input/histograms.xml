@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Input histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,10 +24,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Input.Digitizer.MaxTouchPoints.{PointerDigitizerType}"
     units="maximum allowed touch points" expires_after="2027-01-01">
-  <owner>kouhei@chromium.org</owner>
-  <owner>gastonr@microsoft.com</owner>
-  <owner>gerchiko@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>kouhei@ch40m1um.qjz9zk</owner>
+  <owner>gastonr@m1cr050ft.qjz9zk</owner>
+  <owner>gerchiko@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Record the maximum number of active touch points allowed for each pointer
     digitizer found at startup or connected following startup, grouping results
@@ -50,10 +50,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Input.Digitizer.MaxTouchPointsSupportedBySystemAtStartup"
     units="maximum supported contacts" expires_after="2027-01-01">
-  <owner>kouhei@chromium.org</owner>
-  <owner>gastonr@microsoft.com</owner>
-  <owner>gerchiko@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>kouhei@ch40m1um.qjz9zk</owner>
+  <owner>gastonr@m1cr050ft.qjz9zk</owner>
+  <owner>gerchiko@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Record the maximum number of simultaneous contacts supported by the pointer
     digitizer that supports the most simultaneous contacts among all pointer
@@ -71,10 +71,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Input.Digitizer.{Interaction}" enum="PointerDigitizerType"
     expires_after="2027-01-01">
-  <owner>kouhei@chromium.org</owner>
-  <owner>gastonr@microsoft.com</owner>
-  <owner>gerchiko@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>kouhei@ch40m1um.qjz9zk</owner>
+  <owner>gastonr@m1cr050ft.qjz9zk</owner>
+  <owner>gerchiko@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Record each pointer digitizer found at startup, and each pointer digitizer
     connected or disconnected following startup, grouping by {Interaction}.
@@ -100,8 +100,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Input.PointerTypePrimary" enum="PrimaryPointerType"
     expires_after="2025-02-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records the primary pointer type reported to the webpage. Recorded once per
     tab creation and again for each tab anytime preferences are changed. This is
@@ -111,8 +111,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Input.PointerTypesAll" enum="AllPointerTypes"
     expires_after="2025-02-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records all available pointer types reported to the webpage. Recorded once
     per tab creation and again for each tab anytime preferences are changed.
@@ -123,9 +123,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Input.ToolType.Android" units="tool type"
     expires_after="2026-05-03">
-  <owner>alexmitra@chromium.org</owner>
-  <owner>flackr@chromium.org</owner>
-  <owner>peconn@chromium.org</owner>
+  <owner>alexmitra@ch40m1um.qjz9zk</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
   <summary>
     Records tool type values which are sent to Chrome or WebView from Android
     when a touch event happens. This includes both valid and invalid tool types
@@ -136,8 +136,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.ActiveCount" units="units"
     expires_after="2025-01-05">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of enabled input methods. Recorded when the user logs in to
     Chrome OS or each cold start of Chrome on Android. The enabled input methods
@@ -151,8 +151,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Autocorrect.Actions"
     enum="IMEAutocorrectActions" expires_after="2026-01-04">
-  <owner>jopalmer@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The actions taken by assistive autocorrect, such as underlining a word.
     Recorded after an action is performed.
@@ -161,8 +161,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Autocorrect.Actions.VK"
     enum="IMEAutocorrectActions" expires_after="2026-09-01">
-  <owner>jopalmer@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from 2022-12 to 2023-11; data may be
     missing. The actions taken by assistive autocorrect, such as underlining a
@@ -173,8 +173,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Autocorrect.Count"
     enum="IMETextInputClient" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks when assistive autocorrect is performed by a text input client.
     Recorded when autocorrect is triggered by users with the feature enabled
@@ -184,8 +184,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Autocorrect.Delay" units="ms"
     expires_after="2026-09-01">
-  <owner>jopalmer@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time between when autocorrect occurs and user clicks to undo the
     autocorrect.
@@ -194,8 +194,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Actions.PK"
     enum="IMEAutocorrectActions" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records assistive autocorrect actions such as showing,
     reverting, rejecting and accepting an autocorrect suggestion. The actions
@@ -206,8 +206,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Actions.PK.EnabledByDefault"
     enum="IMEAutocorrectActions" expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records assistive autocorrect actions such as showing,
     reverting, rejecting and accepting an autocorrect suggestion. The actions
@@ -218,8 +218,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Actions.VK"
     enum="IMEAutocorrectActions" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records assistive autocorrect actions such as showing,
     reverting, rejecting and accepting an autocorrect suggestion. The actions
@@ -230,8 +230,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Distance.OriginalLengthVsLevenshteinDistance.{Keyboard}{Interaction}"
     units="Distance" expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This records the length of the original word alligned with distance between
     the original and suggested new word in the form of a flattened 2d array. The
@@ -254,8 +254,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Distance.SuggestedLength.{Keyboard}{Interaction}"
     units="chars" expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This records the length of the word suggested by autocorrect. The metric is
     recorded once an autocorrect is accepted or rejected by user interactions.
@@ -272,8 +272,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Internal.PkState"
     enum="IMEAutocorrectInternalStates" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records different internal states that autocorrect encounters
     while physical keyboard is used. These states include errors such as bad
@@ -291,8 +291,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Internal.PkState.EnabledByDefault"
     enum="IMEAutocorrectInternalStates" expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records different internal states that autocorrect encounters
     while physical keyboard is used. These states include errors such as bad
@@ -309,8 +309,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Internal.VkState"
     enum="IMEAutocorrectInternalStates" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records different internal states that autocorrect encounters
     while virtual keyboard is used. These states include errors such as bad
@@ -327,8 +327,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Latency.Accept" units="ms"
     expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks duration between providing an autocorrect suggestion to its
     acceptance. It is recorded every time that an autocorrect suggestion is
@@ -339,8 +339,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Latency.Accept.EnabledByDefault"
     units="ms" expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks duration between providing an autocorrect suggestion to its
     acceptance. It is recorded every time that an autocorrect suggestion is
@@ -350,8 +350,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Latency.ExitField"
     units="ms" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time between providing an autocorrect suggestion to exiting the text
     field. It is recorded every time that a user leaves a text field while
@@ -362,8 +362,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Latency.ExitField.EnabledByDefault"
     units="ms" expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time between providing an autocorrect suggestion to exiting the text
     field. It is recorded every time that a user leaves a text field while
@@ -373,8 +373,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Latency.PkPending"
     units="ms" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks duration of pending autocorrect suggestions for physical keyboard
     inputs. The duration is measured from the time of showing an autocorrect
@@ -386,8 +386,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Latency.Reject" units="ms"
     expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time between providing an autocorrect suggestion to its implicit
     rejection or undone. It is recorded every time that an autocorrect
@@ -398,8 +398,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Latency.Reject.EnabledByDefault"
     units="ms" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time between providing an autocorrect suggestion to its implicit
     rejection or undone. It is recorded every time that an autocorrect
@@ -410,8 +410,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Latency.VkPending"
     units="ms" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks duration of pending autocorrect suggestions for virtual keyboard
     inputs. The duration is measured from the time of showing an autocorrect
@@ -424,8 +424,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.PkUserPreference.{Language}"
     enum="IMEAutocorrectPreference" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records the value of the user's physical keyboard autocorrect
     preference once when an input method is activated. The metric is broken down
@@ -442,8 +442,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Quality.PkAccepted"
     enum="IMEAutocorrectQualityBreakdown" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records charactersitics of original text and suggested text
     for an accepted autocorrect suggestion on Virtual Keyboard. These
@@ -457,8 +457,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Quality.PkAccepted.EnabledByDefault"
     enum="IMEAutocorrectQualityBreakdown" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records charactersitics of original text and suggested text
     for an accepted autocorrect suggestion on Virtual Keyboard. These
@@ -471,8 +471,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Quality.PkRejected"
     enum="IMEAutocorrectQualityBreakdown" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records charactersitics of original text and suggested text
     for a rejected autocorrect suggestion on Virtual Keyboard. These
@@ -486,8 +486,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.Quality.PkRejected.EnabledByDefault"
     enum="IMEAutocorrectQualityBreakdown" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records charactersitics of original text and suggested text
     for a rejected autocorrect suggestion on Virtual Keyboard. These
@@ -500,8 +500,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Quality.VkAccepted"
     enum="IMEAutocorrectQualityBreakdown" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records charactersitics of original text and suggested text
     for an accepted autocorrect suggestion on Virtual Keyboard. These
@@ -514,8 +514,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Quality.VkRejected"
     enum="IMEAutocorrectQualityBreakdown" expires_after="2026-09-01">
-  <owner>mehrab@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>mehrab@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records charactersitics of original text and suggested text
     for a rejected autocorrect suggestion on Virtual Keyboard. These
@@ -528,8 +528,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.Rejection.{Keyboard}"
     enum="IMEAutocorrectRejectionBreakdown" expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram records the different interactions used to reject or revert an
     autocorrect suggestion. These interactions include selecting undo with or
@@ -543,8 +543,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.AutocorrectV2.SuggestionProvider.Pk"
     enum="IMEAutocorrectSuggestionProvider" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric is recorded whenever a user focuses on a new text input and the
     IME service is connected and ready to provide autocorrect suggestions. This
@@ -555,8 +555,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.UndoWindow.LearnMoreButtonShown"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is recorded when the learn more button is shown in a unique
     undo window. The button will only be shown on the first 10 undo windows for
@@ -567,8 +567,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.UserPrefChange.{Language}.{Type}"
     enum="IMEAutocorrectPrefStateTransition" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is recorded whenever the user changes their preference for
     the autocorrect level enabled. Metrics are split between VK and PK, and
@@ -587,8 +587,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.AutocorrectV2.UserPrefChange.{Type}.{Language}"
     enum="IMEAutocorrectPrefStateTransition" expires_after="2024-11-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     DEPRECATED: This metric name is incorrect and deviates from the string used
     when recorded in code. To save the data emitted from clients we add a new
@@ -608,8 +608,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.CandidateGenerationTime.MultiWord"
     units="ms" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to generate multi word suggestions candidates. The
     metric is recorded after a request for candidates has been resolved by the
@@ -619,8 +619,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Coverage" enum="IMEAssistiveAction"
     expires_after="2026-09-01">
-  <owner>jiwan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jiwan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of times each assistive action is triggered. Recorded when
     assistive actions are triggered.
@@ -629,8 +629,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Disabled.MultiWord"
     enum="IMEAssistiveDisabledReason" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The reason for multi word suggestions not being shown to users. Recorded
     when the surrounding text could trigger multi word suggestions but the
@@ -641,8 +641,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.DismissedAccuracy.MultiWord" units="%"
     expires_after="2022-05-31">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the accuracy of a suggestion that was dismissed by the user.
     Accuracy is measured as the number of chars correctly predicted by the
@@ -653,8 +653,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Grammar.Actions"
     enum="IMEGrammarActions" expires_after="2026-09-01">
-  <owner>jiwan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jiwan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The actions taken by on-device grammar checker, such as underlining a word.
     Recorded after a grammar checker action is performed.
@@ -663,8 +663,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Grammar.Count" enum="IMETextInputClient"
     expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks when assistive grammar is performed by a text input client. Recorded
     when grammar is triggered by users with the feature enabled using a text
@@ -674,8 +674,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Match" enum="IMEAssistiveAction"
     expires_after="2026-09-01">
-  <owner>jiwan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jiwan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of times each assistive action could be triggered according to
     the surrounding text. This includes cases in InputMethod.Assistive.Coverage,
@@ -687,8 +687,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.CandidatesGenerated"
     enum="IMEAssistiveMultiWordSuggestionType" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This records when a candidate generation response is returned from the multi
     word suggestion engine and the response contains some candidates. This is
@@ -698,8 +698,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.CouldPossiblyShowSuggestion"
     enum="IMEAssistiveMultiWordSuggestionType" expires_after="2024-11-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     DEPRECATED, please see
     InputMethod.Assistive.MultiWord.SuggestionOpportunity. This histogram
@@ -713,8 +713,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.EmptyCandidate"
     enum="IMEAssistiveMultiWordSuggestionType" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records when an empty completion candidate is added to a
     suggestion generation request to the machine learning service. An empty
@@ -726,8 +726,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.ImplicitAcceptance"
     enum="IMEAssistiveMultiWordSuggestionType" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric is recorded when a user implicitly accepts a multi word
     suggestion that is shown to them. Implicit acceptance here means the user
@@ -738,8 +738,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.ImplicitRejection"
     enum="IMEAssistiveMultiWordSuggestionType" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric is recorded when a user implicitly rejects a multi word
     suggestion that is shown to them. Implicit rejection here means the user has
@@ -749,8 +749,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.InputState"
     enum="IMEAssistiveTextInputState" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This records the state of an assistive feature in relation to a particular
     input field. The feature could be enabled or disabled for a number of
@@ -761,8 +761,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.PrecedingTextLength"
     units="chars" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This records the preceding text given in a request to generate candidates
     from the multi word suggestion engine. It is recorded exactly once per
@@ -772,8 +772,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.RequestCandidates"
     enum="IMEAssistiveMultiWordSuggestionType" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This records when a request to generate suggestion candidates is made to the
     multi word suggestion engine. It records the type of suggestion requested.
@@ -783,8 +783,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.SuggestionLength"
     units="chars" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This records the length of a multi word suggestion shown to a user in chars.
     The metric is recorded once when a suggestion visually appears in front of a
@@ -794,8 +794,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.SuggestionOpportunity"
     enum="IMEAssistiveMultiWordSuggestionType" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records when the current text context could possibly show a
     suggestion. This does not necessarily mean a suggestion was shown, only that
@@ -807,8 +807,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.MultiWord.SuggestionState.{Type}"
     enum="IMEAssistiveMultiWordSuggestionType" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records when a new suggestion is found and the system
     attempts to reconcile it with the text found in the currently focused text
@@ -824,8 +824,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.Success" enum="IMEAssistiveAction"
     expires_after="2026-09-01">
-  <owner>jiwan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jiwan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of times each assistive action is accepted. Recorded when
     assistive actions are accepted by the users.
@@ -834,8 +834,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.TimeToAccept.MultiWord" units="ms"
     expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The duration from when a multi word suggestion is shown to a user, to the
     time the user accepts that suggestion. The metric is recorded when the user
@@ -845,8 +845,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.TimeToDismiss.MultiWord" units="ms"
     expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The duration from when a multi word suggestion is shown to a user, to the
     time the user dimisses that suggestion. The metric is recorded when the user
@@ -856,8 +856,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Assistive.UserPref.MultiWord"
     enum="BooleanEnabled" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The user's preference for predictive writing suggestions. Recorded when the
     user is logged in and the AssistiveSuggester is initialised.
@@ -869,8 +869,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Assistive.UserPref.PhysicalKeyboardDiacriticsOnLongpress"
     enum="BooleanEnabled" expires_after="2026-09-01">
-  <owner>jhtin@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The user's preference for diacritics. Recorded when the user is logged in
     and the AssistiveSuggester is initialised. &quot;Enabled&quot; is logged as
@@ -880,15 +880,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.AutoCorrectLevel" enum="IMECorrectionLevel"
     expires_after="2025-01-05">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>The auto-correction level for suggestion engine.</summary>
 </histogram>
 
 <histogram name="InputMethod.Category" enum="InputMethodCategory"
     expires_after="2025-01-05">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The breakdown of input method usage by input method category. Recorded when
     the system changes the current input method.
@@ -897,8 +897,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.CharactersPerSession{InputModality}"
     units="characters" expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Number of characters entered in a single user session on ChromeOS. A user
     session consists of a user typing 10+ characters for 1+ seconds where there
@@ -916,8 +916,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Commit.Index{IMEMajorNames}" units="units"
     expires_after="2026-09-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The suggestion index (1-based) of the suggestion list item which user
     chooses to commit. {IMEMajorNames}
@@ -944,9 +944,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Commit.Type2" enum="IMECommitType2"
     expires_after="2026-09-01">
-  <owner>dvallet@chromium.org</owner>
-  <owner>shuchen@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>dvallet@ch40m1um.qjz9zk</owner>
+  <owner>shuchen@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The suggestion accuracy type which the user chooses to commit.
   </summary>
@@ -954,9 +954,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.CommitLength" units="characters"
     expires_after="2026-09-01">
-  <owner>dvallet@chromium.org</owner>
-  <owner>shuchen@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>dvallet@ch40m1um.qjz9zk</owner>
+  <owner>shuchen@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from M95 to M121; data may be missing.
     The number of characters committed with composition text.
@@ -965,8 +965,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.Actions" enum="ImeHandwritingActions"
     expires_after="2022-04-10">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] Types of actions performed by the user during
     handwriting, recorded when the user performs a gesture action.
@@ -975,8 +975,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.AlternateMultiToSingle" units="index"
     expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] TWarning: this histogram was expired from 2022-03
     to 2023-11; data may be missing. The index of the selected suggestion from
@@ -988,8 +988,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.AlternateSelected" units="index"
     expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] Warning: this histogram was expired from 2022-03
     to 2023-11; data may be missing. The index of the selected suggestion from
@@ -1000,8 +1000,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.AlternateSingleToMulti" units="index"
     expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] Warning: this histogram was expired from 2022-03
     to 2023-11; data may be missing. The index of the selected suggestion from
@@ -1013,8 +1013,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.CharsEdited10s" units="chars"
     expires_after="2023-02-19">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] Number of characters written in a 10 second
     interval, recorded every 10s while the handwriting keyboard is active.
@@ -1023,8 +1023,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.CharsEdited5s" units="chars"
     expires_after="2023-02-19">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] Number of characters written in a 5 second
     interval, recorded every 5s while the handwriting keyboard is active.
@@ -1033,8 +1033,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.CharsEdited60s" units="chars"
     expires_after="2022-02-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] Number of characters written in a 60 second
     interval, recorded every 60s while the handwriting keyboard is active.
@@ -1043,8 +1043,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.LanguageModelLoadTime" units="ms"
     expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Non-Longform VK Handwriting] The number of milliseconds taken to load the
     language model required for the handwriting input method. Recorded every
@@ -1054,8 +1054,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Handwriting.LanguagePackState"
     enum="LanguagePackState" expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Non-Longform VK Handwriting] The state of the requested language pack on
     initialization of the required handwriting service connection. Recorded once
@@ -1065,9 +1065,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.ID2" enum="InputMethodID2"
     expires_after="2026-09-01">
-  <owner>tranbaoduy@chromium.org</owner>
-  <owner>shuchen@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>tranbaoduy@ch40m1um.qjz9zk</owner>
+  <owner>shuchen@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Breakdown of input method usage by input method IDs. Recorded for an input
     method ID when the system's 'active input method' is switched to the input
@@ -1079,10 +1079,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.ImeMenu.EmojiHandwritingVoiceButton"
     enum="ImeMenuButtonType" expires_after="2026-09-01">
-  <owner>dvallet@chromium.org</owner>
-  <owner>azurewei@chromium.org</owner>
-  <owner>shuchen@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>dvallet@ch40m1um.qjz9zk</owner>
+  <owner>azurewei@ch40m1um.qjz9zk</owner>
+  <owner>shuchen@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from 2022-05 to 2023-11; data may be
     missing. The number of times users click emoji, handwriting or voice button
@@ -1092,24 +1092,24 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.ImeSwitch" enum="IMESwitchType"
     expires_after="2026-09-01">
-  <owner>dvallet@chromium.org</owner>
-  <owner>timloh@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>dvallet@ch40m1um.qjz9zk</owner>
+  <owner>timloh@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>The trigger type of input method switches by user.</summary>
 </histogram>
 
 <histogram name="InputMethod.KeyEventLatency" units="ms"
     expires_after="2026-04-05">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>Time taken by the engine to handle a key event.</summary>
 </histogram>
 
 <histogram name="InputMethod.Manta.Orca.CharactersInserted.{Mode}"
     units="characters" expires_after="2026-09-01">
-  <owner>hdchuong@google.com</owner>
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>hdchuong@9oo91e.qjz9zk</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of characters inserted by the editor. This metric is
     recorded at the time an insertion is performed.
@@ -1149,9 +1149,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.CharactersSelectedForInsert.{Mode}"
     units="characters" expires_after="2026-09-01">
-  <owner>hdchuong@google.com</owner>
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>hdchuong@9oo91e.qjz9zk</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of characters selected for insertion. This metric is
     recorded at the time an insertion is performed.
@@ -1191,9 +1191,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.FreeFormCharactersForInsert.{Mode}"
     units="characters" expires_after="2026-09-01">
-  <owner>hdchuong@google.com</owner>
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>hdchuong@9oo91e.qjz9zk</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of characters in a freeform request (if any) for an
     insert. This metric is recorded at the time an insertion is performed.
@@ -1208,8 +1208,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.IndexOfInsertedResponse.{Mode}"
     units="units" expires_after="2026-09-01">
-  <owner>hdchuong@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>hdchuong@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the index of the response that is selected by the user to be
     inserted. This metric is recorded at the time an insertion is performed.
@@ -1243,8 +1243,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.LengthOfLongestResponse.{Mode}"
     units="characters" expires_after="2026-09-01">
-  <owner>hdchuong@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>hdchuong@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of characters found in the longest response returned from
     the server. This metric is recorded at the time a response with multiple
@@ -1285,8 +1285,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.NumResponses.{Mode}" units="units"
     expires_after="2026-09-01">
-  <owner>hdchuong@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>hdchuong@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of responses for each request to the server. This metric
     is recorded at the time a response is received from the server.
@@ -1326,8 +1326,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.States.{Mode}" enum="IMEEditorStates"
     expires_after="2026-09-01">
-  <owner>zacpartridge@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>zacpartridge@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram captures user interactions with the editor, focusing on key
     actions providing a high level funel of interaction. These actions include
@@ -1375,8 +1375,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.{Language}.CharactersInserted.{Mode}"
     units="characters" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric is segmented by &quot;input language&quot;, where input language
     is derived heuristically from the active input method. The metric counts the
@@ -1401,8 +1401,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Manta.Orca.{Language}.CharactersSelectedForInsert.{Mode}"
     units="characters" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric is segmented by &quot;input language&quot;, where input language
     is derived heuristically from the active input method. The metric counts the
@@ -1427,8 +1427,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.Manta.Orca.{Language}.LengthOfLongestResponse.{Mode}"
     units="characters" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric is segmented by &quot;input language&quot;, where input language
     is derived heuristically from the active input method. The metric records
@@ -1453,8 +1453,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.{Language}.NumResponses.{Mode}"
     units="units" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric is segmented by &quot;input language&quot;, where input language
     is derived heuristically from the active input method. The metric counts the
@@ -1478,8 +1478,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.Manta.Orca.{Language}.States.{Mode}"
     enum="IMEEditorStates" expires_after="2026-09-01">
-  <owner>curtismcmullan@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The histogram captures user interactions with the editor segmented by
     &quot;input language&quot;. To complete this segmentation we rely on the
@@ -1517,8 +1517,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.NextWordPrediction" enum="BooleanEnabled"
     expires_after="2021-12-19">
-  <owner>myy@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>myy@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether next word prediction is enabled for a user. Recorded when a specific
     language settings page is updated or when the input extension is activated.
@@ -1528,8 +1528,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.OnFocusMigratedToSystemPk"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether user is using SystemPK (if true) or legacy extension (if false)
     mozc when any input is focused on.
@@ -1539,8 +1539,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.AutoSwitchToHalfwidth"
     enum="Boolean" expires_after="2026-05-17">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the
     AutomaticallySwitchToHalfWidth setting is set to.
@@ -1550,8 +1550,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.DisablePersonalizedSuggestions"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the
     DisablePersonalizedSuggestions setting is set to.
@@ -1560,8 +1560,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.Japanese.Settings.InputMode"
     enum="JpSettingsInputMode" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the InputMode setting is
     set to.
@@ -1570,8 +1570,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.Japanese.Settings.KeymapStyle"
     enum="JpSettingsKeymapStyle" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the KeymapStyle setting is
     set to.
@@ -1581,8 +1581,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.NumberOfSuggestions"
     units="suggestions" expires_after="2026-09-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from 2023-05 to 2024-09; data may be
     missing. Logs (On IME activation or settings changed) what the
@@ -1593,8 +1593,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.PunctuationStyle"
     enum="JpSettingsPunctuationStyle" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the PunctuationStyle
     setting is set to.
@@ -1604,8 +1604,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.SelectionShortcut"
     enum="JpSettingsSelectionShortcut" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the SelectionShortcut
     setting is set to.
@@ -1615,8 +1615,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.ShiftKeyModeStyle"
     enum="JpSettingsShiftKeyModeStyle" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the ShiftKeyModeStyle
     setting is set to.
@@ -1626,8 +1626,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.SpaceInputStyle"
     enum="JpSettingsSpaceInputStyle" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the SpaceInputStyle
     setting is set to.
@@ -1636,8 +1636,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.Japanese.Settings.SymbolStyle"
     enum="JpSettingsSymbolStyle" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the SymbolStyle setting is
     set to.
@@ -1647,8 +1647,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.UseInputHistory"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the UseInputHistory
     setting is set to.
@@ -1658,8 +1658,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.PhysicalKeyboard.Japanese.Settings.UseSystemDictionary"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs (On IME activation or settings changed) what the UseSystemDictionary
     setting is set to.
@@ -1668,8 +1668,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.Japanese.StartupAction"
     enum="JapaneseStartupAction" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Action performed on IME startup with respect to Japanese data. This will
     primarily be used to indicate if a user has migrated their data for JP SYS
@@ -1679,8 +1679,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.KeyboardShortcut"
     enum="PhysicalKeyboardShortcut" expires_after="2026-09-01">
-  <owner>wbjacksonjr@chromium.org</owner>
-  <owner>embedded-experience@google.com</owner>
+  <owner>wbjacksonjr@ch40m1um.qjz9zk</owner>
+  <owner>embedded-experience@9oo91e.qjz9zk</owner>
   <summary>
     Keyboard shortcut performed by user on physical IME. This signal should only
     be sent on key down.
@@ -1689,8 +1689,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.Korean.Action"
     enum="KoreanAction" expires_after="2026-09-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Action performed on the Korean IME. Recorded whenever one of the actions is
     performed.
@@ -1699,8 +1699,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.Korean.MultipleSyllables"
     enum="Boolean" expires_after="2023-08-08">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether multiple syllables is enabled by the Korean IME. Recorded when the
     user focuses on a new input field.
@@ -1710,8 +1710,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="InputMethod.PhysicalKeyboard.LongpressDiacritics.AcceptedChar"
     enum="IMEPKLongpressDiacriticUnicodeCharacterCode"
     expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The unicode character code for the diacritic and character variant accepted
     by a user using longpress diacritics on physical keyboard.
@@ -1720,8 +1720,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.LongpressDiacritics.Action"
     enum="IMEPKLongpressDiacriticAction" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Action related to the longpress diacritics window on physical keyboard.
     These actions are recorded in LongpressDiacriticsSuggester functions:
@@ -1732,8 +1732,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseTelex.FlexibleTyping"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether flexible typing is enabled by the Vietnamese Telex IME. Recorded on
     IME activation (settings change or changing IME).
@@ -1742,8 +1742,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseTelex.ModernToneMark"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether modern tone mark is enabled by the Vietnamese Telex IME. Recorded on
     IME activation (settings change or changing IME).
@@ -1752,8 +1752,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseTelex.ShowUnderline"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether show underline setting is enabled by the Vietnamese Telex IME.
     Recorded on IME activation (settings change or changing IME).
@@ -1762,8 +1762,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseTelex.UODoubleHorn"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether UO double horn shortcut is enabled by the Vietnamese Telex IME.
     Recorded on IME activation (settings change or changing IME).
@@ -1772,8 +1772,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseTelex.WForUHorn"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether W for U Horn shortcut is enabled by the Vietnamese Telex IME.
     Recorded on IME activation (settings change or changing IME).
@@ -1782,8 +1782,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseVNI.FlexibleTyping"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether flexible typing is enabled by the Vietnamese VNI IME. Recorded on
     IME activation (settings change or changing IME).
@@ -1792,8 +1792,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseVNI.ModernToneMark"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether modern tone mark is enabled by the Vietnamese VNI IME. Recorded on
     IME activation (settings change or changing IME).
@@ -1802,8 +1802,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseVNI.ShowUnderline"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether show underline setting is enabled by the Vietnamese VNI IME.
     Recorded on IME activation (settings change or changing IME).
@@ -1812,8 +1812,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PhysicalKeyboard.VietnameseVNI.UODoubleHorn"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether UO double horn shortcut is enabled by the Vietnamese VNI IME.
     Recorded on IME activation (settings change or changing IME).
@@ -1822,8 +1822,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PkCommit.Index" units="units"
     expires_after="2023-05-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The suggestion index (1-based) of the suggestion list item which user
     chooses to commit for physical keyboard autocorrect.
@@ -1832,9 +1832,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.PkCommit.Type" enum="IMECommitType2"
     expires_after="2026-09-01">
-  <owner>dvallet@chromium.org</owner>
-  <owner>shuchen@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>dvallet@ch40m1um.qjz9zk</owner>
+  <owner>shuchen@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from 2023-05 to 2023-11; data may be
     missing. The suggestion accuracy type which the user chooses to commit for
@@ -1844,8 +1844,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.SessionDuration" units="ms"
     expires_after="2025-09-14">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The average length of user sessions on ChromeOS. This can be combined with
     characters per session to determine characters per minute. A user session
@@ -1859,8 +1859,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.StylusHandwriting.Gesture"
     enum="StylusHandwritingGesture" expires_after="2026-07-29">
-  <owner>peconn@chromium.org</owner>
-  <owner>embedded-experience@google.com</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>embedded-experience@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a user on Android is interacting with a text field using a
     stylus device and the IME recognises that interaction as a gesture (such as
@@ -1870,8 +1870,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.StylusHandwriting.GestureResult"
     enum="StylusHandwritingGestureResult" expires_after="2026-07-29">
-  <owner>alexmitra@chromium.org</owner>
-  <owner>embedded-experience@google.com</owner>
+  <owner>alexmitra@ch40m1um.qjz9zk</owner>
+  <owner>embedded-experience@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of a gesture which is sent back to Android.
   </summary>
@@ -1879,8 +1879,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.StylusHandwriting.GestureTime2" units="ms"
     expires_after="2026-07-29">
-  <owner>alexmitra@chromium.org</owner>
-  <owner>embedded-experience@google.com</owner>
+  <owner>alexmitra@ch40m1um.qjz9zk</owner>
+  <owner>embedded-experience@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to process and complete a gesture. More specifically, the
     time between being sent a gesture from Android and getting the gesture
@@ -1890,8 +1890,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.StylusHandwriting.Triggered"
     enum="StylusHandwritingApi" expires_after="2026-07-29">
-  <owner>peconn@chromium.org</owner>
-  <owner>embedded-experience@google.com</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>embedded-experience@9oo91e.qjz9zk</owner>
   <summary>
     When an Android user is interacting with a text field using a stylus and
     there is an available API on the device, we trigger stylus handwriting. This
@@ -1902,8 +1902,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.SystemEmojiPicker.Delay" units="ms"
     expires_after="2026-09-01">
-  <owner>jopalmer@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from 2023-09 to 2023-11; data may be
     missing. Time between when emoji picker shown and when the emoji is inserted
@@ -1912,8 +1912,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.SystemEmojiPicker.InsertionLatency" units="ms"
     expires_after="2026-09-01">
-  <owner>greywang@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>greywang@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Time between when emoji is clicked and when the emoji is successfully
     inserted (fallback coping to clipboard does not count here). The metric is
@@ -1924,8 +1924,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.SystemEmojiPicker.LoadTime" units="ms"
     expires_after="2026-09-01">
-  <owner>jopalmer@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Time between when emoji picker is opened and when UI is completely loaded.
     Used to monitor performance of emoji picker. Recorded once the ChromeOS
@@ -1935,8 +1935,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.SystemEmojiPicker.SearchLength" units="characters"
     expires_after="2026-09-01">
-  <owner>jopalmer@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from 2023-02 to 2023-11; data may be
     missing. Length of search string in emoji picker when emoji was inserted.
@@ -1945,15 +1945,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.SystemEmojiPicker.TriggerType"
     enum="VirtualKeyboardEmojiTriggerType" expires_after="2026-09-01">
-  <owner>jopalmer@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>How emojis were inserted.</summary>
 </histogram>
 
 <histogram name="InputMethod.TouchSelection.DragType"
     enum="TouchSelectionDragType" expires_after="2026-01-18">
-  <owner>michellegc@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>michellegc@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Type of dragging gesture used to adjust the selection or cursor position on
     ChromeOS. Recorded at the end of the drag.
@@ -1962,8 +1962,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.TouchSelection.MenuAction"
     enum="TouchSelectionMenuAction" expires_after="2026-01-18">
-  <owner>michellegc@google.com</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>michellegc@9oo91e.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Action requested by a ChromeOS user from the touch selection menu. Recorded
     when the menu button is pressed.
@@ -1972,8 +1972,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.BackspaceCount" units="units"
     expires_after="2026-09-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of times the backspace key was pressed on the virtual keyboard,
     while the virtual keyboard was alive. Recorded when the virtual keyboard is
@@ -1983,8 +1983,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.CharactersCommitted" units="units"
     expires_after="2026-01-04">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The total number of characters committed. Recorded when the virtual keyboard
     is closed.
@@ -1994,8 +1994,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.VirtualKeyboard.CharactersPerMinute{InputModality}"
     units="charactersPerMinute" expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Typing speed in each user session on ChromeOS when using the virtual
     keyboard. A user session consists of a user typing 10+ characters for 1+
@@ -2014,8 +2014,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.VirtualKeyboard.CharactersPerSession{InputModality}"
     units="characters" expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Number of characters entered in a single user session on ChromeOS when using
     the virtual keyboard. A user session consists of a user typing 10+
@@ -2033,8 +2033,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.ContainerBehavior"
     enum="VirtualKeyboardContainerType" expires_after="2026-09-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS histogram that counts the number of times each virtual keyboard
     display mode is used. Recorded when the virtual keyboard is opened or a user
@@ -2044,15 +2044,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.Duration" units="seconds"
     expires_after="2022-10-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>How long the virtual keyboard was visible.</summary>
 </histogram>
 
 <histogram name="InputMethod.VirtualKeyboard.Emoji.Delay" units="ms"
     expires_after="M110">
-  <owner>jopalmer@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Time between when emoji shown in VK and when the emoji is inserted.
   </summary>
@@ -2060,22 +2060,22 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.Emoji.TriggerType"
     enum="VirtualKeyboardEmojiTriggerType" expires_after="2026-09-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>How emojis were inserted.</summary>
 </histogram>
 
 <histogram name="InputMethod.VirtualKeyboard.ErrorType"
     enum="VirtualKeyboardErrorTypeHashes" expires_after="2022-02-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>Errors from the virtual keyboard extension</summary>
 </histogram>
 
 <histogram name="InputMethod.VirtualKeyboard.FocusedByStylus" enum="Boolean"
     expires_after="M100">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether an input field was focused by a stylus or not. Recorded when an
     input field is focused.
@@ -2085,8 +2085,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.VirtualKeyboard.Handwriting.DWServiceCallbackFailed"
     enum="Boolean" expires_after="2026-11-21">
-  <owner>alexmitra@chromium.org</owner>
-  <owner>peconn@chromium.org</owner>
+  <owner>alexmitra@ch40m1um.qjz9zk</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
   <summary>
     Logs true if an unsuccessful attempt was made to instantiate the
     DirectWritingServiceCallback. Logs false when DirectWriting is successfully
@@ -2098,8 +2098,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InputMethod.VirtualKeyboard.Handwriting.KeyboardContainerOnCommit"
     enum="VirtualKeyboardContainerType" expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] Warning: this histogram was expired from 2021-12
     to 2023-11; data may be missing. What type of container was the virtual
@@ -2109,8 +2109,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.Handwriting.KeyboardWidthOnCommit"
     units="px" expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     [Longform VK Handwriting] Warning: this histogram was expired from 2021-12
     to 2023-11; data may be missing. How wide was the keyboard container when
@@ -2120,8 +2120,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.InitLatency.KeyboardShownLongTail"
     units="ms" expires_after="2026-09-01">
-  <owner>jopalmer@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Time to show the on-screen keyboard in milliseconds. Similar to
     InputMethod.VirtualKeyboard.KeyboardShown but with a larger maximum to
@@ -2131,8 +2131,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.InitLatency{IMEVKLatency}"
     units="ms" expires_after="2026-09-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The on-screen keyboard initialization latency in milliseconds.
     {IMEVKLatency}. Warning: this histogram was expired from M95 to 2024-02;
@@ -2155,8 +2155,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.Layout" enum="IMEVKLayout"
     expires_after="2026-01-04">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The layout of the on-screen keyboard. Logged when the specific layout is
     shown.
@@ -2165,8 +2165,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.Multipaste.Actions"
     enum="IMEMultipasteAction" expires_after="2022-04-03">
-  <owner>jiwan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jiwan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The user actions taken in multipaste virtual keyboard, such as pasting a
     clipboard item. Recorded after a user action is performed in multipaste
@@ -2176,8 +2176,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.Paprika.Actions"
     enum="IMEPaprikaActions" expires_after="M110">
-  <owner>jopalmer@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Type of action performed by the user in Paprika. Recorded when the action is
     performed. Only for Chrome OS
@@ -2186,8 +2186,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.Paprika.StartedWritingAfterEdu"
     enum="Boolean" expires_after="M105">
-  <owner>jopalmer@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jopalmer@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Did the user start handwriting in Paprika after dismissing the Edu dialog?
     Recorded when Paprika is closed.
@@ -2196,8 +2196,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.PreferredLayoutForStylus"
     enum="IMEVKLayout" expires_after="2021-12-12">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The layout of the virtual keyboard that is shown when the user focuses on an
     input field with a stylus. Recorded when the layout is shown after a focus.
@@ -2206,8 +2206,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.ResizableWindowInitWidth"
     units="px" expires_after="2022-02-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The width of the virtual keyboard window, in pixels, when the floating
     keyboard is initialized. This is recorded only once on startup, when the
@@ -2217,8 +2217,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.ResizableWindowWidth" units="px"
     expires_after="2026-09-01">
-  <owner>curtismcmullan@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>curtismcmullan@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from 2021-09 to 2023-11; data may be
     missing. The width of the virtual keyboard window, in pixels, after a user
@@ -2229,8 +2229,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.SessionDuration" units="ms"
     expires_after="2026-09-01">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     The average length of user sessions on ChromeOS when using the virtual
     keyboard. This can be combined with characters per session to determine NSM.
@@ -2244,8 +2244,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InputMethod.VirtualKeyboard.SwitchMode" enum="IMEVKMode"
     expires_after="2026-01-04">
-  <owner>shend@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>shend@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Warning: this histogram was expired from 2023-08 to 2023-11; data may be
     missing. The count of user actions to switch keyboard mode (floating,
@@ -2256,8 +2256,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Stylus.Handwriting.RequestHandwritingForPointer"
     enum="Hresult" expires_after="2026-09-06">
-  <owner>flackr@chromium.org</owner>
-  <owner>arakeri@microsoft.com</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>arakeri@m1cr050ft.qjz9zk</owner>
   <summary>
     Records the HRESULT returned by RequestHandwritingForPointer. This is only
     applicable to users on Windows.
@@ -2266,8 +2266,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Stylus.Handwriting.TSFFocus" enum="Boolean"
     expires_after="2026-09-06">
-  <owner>flackr@chromium.org</owner>
-  <owner>arakeri@microsoft.com</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>arakeri@m1cr050ft.qjz9zk</owner>
   <summary>
     Records whether the TSF focus was successfully set. This is only applicable
     to users on Windows.
@@ -2276,8 +2276,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="TextInputClient.CharacterIndex" units="ms"
     expires_after="2024-08-18">
-  <owner>kouhei@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>kouhei@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded per call from a browser process thread to query
     GetCharacterIndexAtPoint on a renderer process. The call is effectively
@@ -2292,8 +2292,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="TextInputClient.FirstRect" units="ms"
     expires_after="2025-02-23">
-  <owner>kouhei@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>kouhei@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded per call from a browser process thread to query
     GetFirstRectForRange on a renderer process. The call is effectively
@@ -2308,8 +2308,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="TextInputClient.LockWait" units="ms"
     expires_after="2024-08-18">
-  <owner>kouhei@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>kouhei@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Time took to acquire TextInputClient mutex lock on the browser process
     thread, recorded per attempt. The histogram is useful to understand how much
@@ -2325,11 +2325,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Touch.DevicePosture.{Instance}" enum="PostureMode"
     expires_after="2026-06-20">
-  <owner>robliao@chromium.org</owner>
-  <owner>arakeri@microsoft.com</owner>
-  <owner>wangsongjin@microsoft.com</owner>
-  <owner>gerchiko@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>arakeri@m1cr050ft.qjz9zk</owner>
+  <owner>wangsongjin@m1cr050ft.qjz9zk</owner>
+  <owner>gerchiko@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records the device posture mode (tablet or desktop) usage patterns across
     different device. This metric is only logged once per browser session when
@@ -2349,8 +2349,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Untrusted.InputMethod.PhysicalKeyboard.VietnameseActions"
     enum="VietnameseActions" expires_after="2025-01-05">
-  <owner>jhtin@chromium.org</owner>
-  <owner>essential-inputs-team@google.com</owner>
+  <owner>jhtin@ch40m1um.qjz9zk</owner>
+  <owner>essential-inputs-team@9oo91e.qjz9zk</owner>
   <summary>
     Actions used by the Vietnamese engine to compose text. Since this is logged
     from a sandboxed service so it has to be in the untrusted namespace.
@@ -2364,8 +2364,8 @@ is owned by the Blink input team.
 
 <histogram name="Viewport.MetaTagType" enum="MetaTagTypeEnum"
     expires_after="2025-03-23">
-  <owner>bokan@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>bokan@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The viewport meta tag type seen on each page load. Only recorded on Android.
     Recorded when the page finishes loading.

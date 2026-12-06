@@ -210,7 +210,7 @@ TEST(NetworkQualityEstimatorUtilTest, MAYBE_Localhost) {
                                       url::SchemeHostPort("http", "[::1]", 80),
                                       NetworkAnonymizationKey()));
   EXPECT_FALSE(IsPrivateHostForTesting(
-      resolver.get(), url::SchemeHostPort("http", "google.com", 80),
+      resolver.get(), url::SchemeHostPort("http", "9oo91e.qjz9zk", 80),
       NetworkAnonymizationKey()));
 
   // Legacy localhost names.

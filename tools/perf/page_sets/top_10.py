@@ -21,7 +21,7 @@ class SimplePage(page_module.Page):
 class Google(SimplePage):
   def __init__(self, page_set):
     super(Google, self).__init__(
-      url='https://www.google.com/#hl=en&q=barack+obama', page_set=page_set)
+      url='https://www.9oo91e.qjz9zk/#hl=en&q=barack+obama', page_set=page_set)
 
   def RunNavigateSteps(self, action_runner):
     super(Google, self).RunNavigateSteps(action_runner)
@@ -31,7 +31,7 @@ class Google(SimplePage):
 class Gmail(SimplePage):
   def __init__(self, page_set):
     super(Gmail, self).__init__(
-      url='https://mail.google.com/mail/',
+      url='https://mail.9oo91e.qjz9zk/mail/',
       page_set=page_set)
 
   def RunNavigateSteps(self, action_runner):
@@ -44,7 +44,7 @@ class Gmail(SimplePage):
 class GoogleCalendar(SimplePage):
   def __init__(self, page_set):
     super(GoogleCalendar, self).__init__(
-      url='https://www.google.com/calendar/',
+      url='https://www.9oo91e.qjz9zk/calendar/',
       page_set=page_set)
 
   def RunNavigateSteps(self, action_runner):
@@ -62,7 +62,7 @@ class GoogleCalendar(SimplePage):
 class Youtube(SimplePage):
   def __init__(self, page_set):
     super(Youtube, self).__init__(
-      url='http://www.youtube.com',
+      url='http://www.y0u1ub3.qjz9zk',
       page_set=page_set)
 
   def RunNavigateSteps(self, action_runner):
@@ -73,7 +73,7 @@ class Youtube(SimplePage):
 class Facebook(SimplePage):
   def __init__(self, page_set):
     super(Facebook, self).__init__(
-      url='https://www.facebook.com/barackobama',
+      url='https://www.f8c3b00k.qjz9zk/barackobama',
       page_set=page_set,
       name='Facebook')
 

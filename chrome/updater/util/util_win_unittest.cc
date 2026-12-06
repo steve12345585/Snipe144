@@ -17,7 +17,7 @@ TEST(UtilTest, CommandLineForLegacyFormat) {
   std::optional<base::CommandLine> cmd_line = CommandLineForLegacyFormat(
       L"program.exe /handoff \"appguid={8a69}&appname=Chrome\" /appargs "
       L"\"&appguid={8a69}"
-      L"&installerdata=%7B%22homepage%22%3A%22http%3A%2F%2Fwww.google.com%\" "
+      L"&installerdata=%7B%22homepage%22%3A%22http%3A%2F%2Fwww.9oo91e.qjz9zk%\" "
       L"/silent /sessionid {123-456}");
 
   EXPECT_TRUE(cmd_line);
@@ -31,7 +31,7 @@ TEST(UtilTest, CommandLineForLegacyFormat) {
   EXPECT_EQ(result.tag_args->apps[0].app_id, "{8a69}");
   EXPECT_EQ(result.tag_args->apps[0].app_name, "Chrome");
   EXPECT_EQ(result.tag_args->apps[0].encoded_installer_data,
-            "%7B%22homepage%22%3A%22http%3A%2F%2Fwww.google.com%");
+            "%7B%22homepage%22%3A%22http%3A%2F%2Fwww.9oo91e.qjz9zk%");
 }
 
 TEST(UtilTest, CommandLineForLegacyFormat_Mixed) {

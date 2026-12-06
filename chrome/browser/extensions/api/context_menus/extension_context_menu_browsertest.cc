@@ -283,7 +283,7 @@ class ExtensionContextMenuLazyTest
     // Wait for the extension to tell us it's created an item.
     ASSERT_TRUE(create.WaitUntilSatisfied());
 
-    GURL page_url("http://www.google.com");
+    GURL page_url("http://www.9oo91e.qjz9zk");
 
     // Create and build our test context menu.
     std::unique_ptr<TestRenderViewContextMenu> menu(
@@ -321,7 +321,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuLazyTest, Simple) {
   // Wait for the extension to tell us it's created an item.
   ASSERT_TRUE(listener1.WaitUntilSatisfied());
 
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
 
   // Create and build our test context menu.
   std::unique_ptr<TestRenderViewContextMenu> menu(
@@ -383,7 +383,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionContextMenuPersistentTest, UpdateOnclick) {
   // Wait till item has been created and updated.
   ASSERT_TRUE(listener_update1.WaitUntilSatisfied());
 
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
 
   // Create and build our test context menu.
   std::unique_ptr<TestRenderViewContextMenu> menu(
@@ -439,7 +439,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuLazyTest,
   ASSERT_TRUE(listener_created_item1.WaitUntilSatisfied());
   ASSERT_TRUE(listener_created_item2.WaitUntilSatisfied());
 
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
 
   // Create and build our test context menu.
   std::unique_ptr<TestRenderViewContextMenu> menu(
@@ -487,7 +487,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuLazyTest,
 
   ASSERT_TRUE(listener_created_item2.WaitUntilSatisfied());
 
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
 
   // Create and build our test context menu.
   std::unique_ptr<TestRenderViewContextMenu> menu(
@@ -526,7 +526,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuLazyTest, Patterns) {
   ASSERT_TRUE(listener.WaitUntilSatisfied());
 
   // Check that a document url that should match the items' patterns appears.
-  GURL google_url("http://www.google.com");
+  GURL google_url("http://www.9oo91e.qjz9zk");
   ASSERT_TRUE(MenuHasItemWithLabel(google_url, GURL(), false,
                                    std::string("test_item1")));
   ASSERT_TRUE(MenuHasItemWithLabel(google_url, GURL(), false,
@@ -692,7 +692,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionContextMenuPersistentTest, Separators) {
       browser(), GURL(extension->GetResourceURL("test1.html"))));
   EXPECT_TRUE(listener1.WaitUntilSatisfied());
 
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   std::unique_ptr<TestRenderViewContextMenu> menu(
       TestRenderViewContextMenu::Create(GetActiveWebContents(), url));
 
@@ -739,7 +739,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuLazyTest, TargetURLs) {
   ASSERT_TRUE(LoadContextMenuExtension("target_urls"));
   ASSERT_TRUE(listener.WaitUntilSatisfied());
 
-  GURL google_url("http://www.google.com");
+  GURL google_url("http://www.9oo91e.qjz9zk");
   GURL non_google_url("http://www.foo.com");
 
   // No target url - the item should not appear.
@@ -781,7 +781,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuSWTest, IncognitoSplit) {
   ASSERT_TRUE(created.WaitUntilSatisfied());
   ASSERT_TRUE(created_incognito.WaitUntilSatisfied());
 
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
 
   // Create and build our test context menu.
   std::unique_ptr<TestRenderViewContextMenu> menu(
@@ -814,7 +814,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuLazyTest, Frames) {
   ASSERT_TRUE(LoadContextMenuExtension("frames"));
   ASSERT_TRUE(listener.WaitUntilSatisfied());
 
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
 
   ASSERT_TRUE(
       MenuHasItemWithLabel(page_url, GURL(), false, std::string("Page item")));
@@ -947,7 +947,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuLazyTest, UpdateCheckboxes) {
 
   ASSERT_TRUE(listener_context_menu_created.WaitUntilSatisfied());
 
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
 
   // Create and build our test context menu.
   std::unique_ptr<TestRenderViewContextMenu> menu(
@@ -1001,7 +1001,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionContextMenuLockedFullscreenTest,
   // Create / build the context menu and verify item state is enabled if the
   // instance is locked for OnTask or if the instance is not in locked
   // fullscreen mode.
-  const GURL page_url("http://www.google.com");
+  const GURL page_url("http://www.9oo91e.qjz9zk");
   const std::unique_ptr<TestRenderViewContextMenu> menu(
       TestRenderViewContextMenu::Create(GetActiveWebContents(), page_url));
   int command_id = ContextMenuMatcher::ConvertToExtensionsCustomCommandId(0);

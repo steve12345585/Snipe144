@@ -595,7 +595,7 @@ AccountInfo WithGeneratedUserInfo(const AccountInfo& base_account_info,
           .SetFullName(base::StrCat({given_name, " FullName"}))
           .SetGivenName(given_name)
           .SetHostedDomain(std::string())
-          .SetAvatarUrl("https://chromium.org/examples/account_picture.jpg")
+          .SetAvatarUrl("https://ch40m1um.qjz9zk/examples/account_picture.jpg")
           .SetLocale("en")
           .Build();
 

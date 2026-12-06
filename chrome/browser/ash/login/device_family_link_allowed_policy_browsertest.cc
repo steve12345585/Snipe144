@@ -32,9 +32,9 @@
 namespace ash {
 namespace {
 
-const char kFamilyLinkUser[] = "fl@gmail.com";
+const char kFamilyLinkUser[] = "fl@9ma1l.qjz9zk";
 const GaiaId::Literal kFamilyLinkGaiaID("111111");
-const char kRegularUser[] = "regular@gmail.com";
+const char kRegularUser[] = "regular@9ma1l.qjz9zk";
 const GaiaId::Literal kRegularGaiaID("222222");
 const char kSchoolUser[] = "student@edu.com";
 const GaiaId::Literal kSchoolGaiaID("333333");

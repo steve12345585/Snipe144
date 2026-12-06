@@ -78,17 +78,17 @@ IN_PROC_BROWSER_TEST_F(WindowAppleScriptTest, InsertTab) {
   // Emulate what AppleScript would do when creating a new tab.
   // Emulates a script like:
   //
-  //   set var to make new tab with properties {URL:"http://google.com"}
+  //   set var to make new tab with properties {URL:"http://9oo91e.qjz9zk"}
   TabAppleScript* aTab = [[TabAppleScript alloc] init];
   NSString* unique_id = [aTab.uniqueID copy];
-  aTab.URL = @"http://google.com";
+  aTab.URL = @"http://9oo91e.qjz9zk";
   WindowAppleScript* window =
       [[WindowAppleScript alloc] initWithBrowser:browser()];
   [window insertInTabs:aTab];
 
   // Represents the tab after it is inserted.
   TabAppleScript* tab = window.tabs[1];
-  EXPECT_EQ(GURL("http://google.com"), GURL(base::SysNSStringToUTF8(tab.URL)));
+  EXPECT_EQ(GURL("http://9oo91e.qjz9zk"), GURL(base::SysNSStringToUTF8(tab.URL)));
   EXPECT_EQ(tab.container, window);
   EXPECT_NSEQ(AppleScript::kTabsProperty, tab.containerProperty);
   EXPECT_NSEQ(unique_id, tab.uniqueID);
@@ -100,17 +100,17 @@ IN_PROC_BROWSER_TEST_F(WindowAppleScriptTest, InsertTabAtPosition) {
   // Emulates a script like:
   //
   //   set var to make new tab with properties
-  //       {URL:"http://google.com"} at before tab 1
+  //       {URL:"http://9oo91e.qjz9zk"} at before tab 1
   TabAppleScript* aTab = [[TabAppleScript alloc] init];
   NSString* unique_id = [aTab.uniqueID copy];
-  aTab.URL = @"http://google.com";
+  aTab.URL = @"http://9oo91e.qjz9zk";
   WindowAppleScript* window =
       [[WindowAppleScript alloc] initWithBrowser:browser()];
   [window insertInTabs:aTab atIndex:0];
 
   // Represents the tab after it is inserted.
   TabAppleScript* tab = window.tabs[0];
-  EXPECT_EQ(GURL("http://google.com"), GURL(base::SysNSStringToUTF8(tab.URL)));
+  EXPECT_EQ(GURL("http://9oo91e.qjz9zk"), GURL(base::SysNSStringToUTF8(tab.URL)));
   EXPECT_EQ(tab.container, window);
   EXPECT_NSEQ(AppleScript::kTabsProperty, tab.containerProperty);
   EXPECT_NSEQ(unique_id, tab.uniqueID);

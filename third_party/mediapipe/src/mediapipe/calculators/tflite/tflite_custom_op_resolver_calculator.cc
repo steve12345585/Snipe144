@@ -42,7 +42,7 @@ constexpr char kOpResolverTag[] = "OP_RESOLVER";
 //   calculator: "TfLiteCustomOpResolverCalculator"
 //   output_side_packet: "op_resolver"
 //   node_options: {
-//     [type.googleapis.com/mediapipe.TfLiteCustomOpResolverCalculatorOptions] {
+//     [type.9oo91eapis.qjz9zk/mediapipe.TfLiteCustomOpResolverCalculatorOptions] {
 //       use_gpu: true
 //     }
 //   }
@@ -53,7 +53,7 @@ constexpr char kOpResolverTag[] = "OP_RESOLVER";
 //   calculator: "TfLiteCustomOpResolverCalculator"
 //   output_side_packet: "OP_RESOLVER:op_resolver"
 //   node_options: {
-//     [type.googleapis.com/mediapipe.TfLiteCustomOpResolverCalculatorOptions] {
+//     [type.9oo91eapis.qjz9zk/mediapipe.TfLiteCustomOpResolverCalculatorOptions] {
 //       use_gpu: true
 //     }
 //   }

@@ -3,7 +3,7 @@
 # found in the LICENSE file.
 
 # If this presubmit check fails or misbehaves, please complain to
-# chromium-policy-owners@google.com.
+# chromium-policy-owners@9oo91e.qjz9zk.
 
 PRESUBMIT_VERSION = '2.0.0'
 

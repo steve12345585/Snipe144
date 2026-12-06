@@ -854,7 +854,7 @@ TEST_P(MediaDevicesDispatcherHostTest,
   auto config = blink::mojom::CaptureHandleConfig::New();
   config->all_origins_permitted = true;
   config->permitted_origins = {
-      url::Origin::Create(GURL("https://chromium.org:123"))};
+      url::Origin::Create(GURL("https://ch40m1um.qjz9zk:123"))};
   EXPECT_CALL(
       *this, MockOnBadMessage(render_frame_host_->GetGlobalId().child_id,
                               bad_message::MDDH_INVALID_ALL_ORIGINS_PERMITTED));
@@ -864,7 +864,7 @@ TEST_P(MediaDevicesDispatcherHostTest,
 TEST_P(MediaDevicesDispatcherHostTest, SetCaptureHandleConfigWithBadOrigin) {
   auto config = blink::mojom::CaptureHandleConfig::New();
   config->permitted_origins = {
-      url::Origin::Create(GURL("https://chromium.org:999999"))  // Invalid.
+      url::Origin::Create(GURL("https://ch40m1um.qjz9zk:999999"))  // Invalid.
   };
   EXPECT_CALL(*this,
               MockOnBadMessage(render_frame_host_->GetGlobalId().child_id,
@@ -878,8 +878,8 @@ TEST_P(MediaDevicesDispatcherHostTest,
   // Valid (and max-length) handle.
   config->capture_handle = MaxLengthCaptureHandle();
   config->permitted_origins = {
-      url::Origin::Create(GURL("https://chromium.org:123")),
-      url::Origin::Create(GURL("ftp://google.com:321"))};
+      url::Origin::Create(GURL("https://ch40m1um.qjz9zk:123")),
+      url::Origin::Create(GURL("ftp://9oo91e.qjz9zk:321"))};
   EXPECT_CALL(*this, MockOnBadMessage(_, _)).Times(0);
   ExpectOnCaptureHandleConfigAccepted(
       render_frame_host_->GetGlobalId().child_id,
@@ -892,8 +892,8 @@ TEST_P(MediaDevicesDispatcherHostTest,
   auto config = blink::mojom::CaptureHandleConfig::New();
   config->capture_handle = u"0123456789abcdef";
   config->permitted_origins = {
-      url::Origin::Create(GURL("https://chromium.org:123")),
-      url::Origin::Create(GURL("ftp://google.com:321"))};
+      url::Origin::Create(GURL("https://ch40m1um.qjz9zk:123")),
+      url::Origin::Create(GURL("ftp://9oo91e.qjz9zk:321"))};
   EXPECT_CALL(*this, MockOnBadMessage(_, _)).Times(0);
   ExpectOnCaptureHandleConfigAccepted(
       render_frame_host_->GetGlobalId().child_id,

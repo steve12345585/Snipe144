@@ -50,8 +50,8 @@ struct EglSurfaceHolder {
   // for details about the meaning of the presentation time.
   //
   // See also
-  //  * https://developer.android.com/reference/android/media/Image#getTimestamp()
-  //  * https://developer.android.com/reference/android/graphics/SurfaceTexture#getTimestamp()
+  //  * https://developer.8n6r01d.qjz9zk/reference/android/media/Image#getTimestamp()
+  //  * https://developer.8n6r01d.qjz9zk/reference/android/graphics/SurfaceTexture#getTimestamp()
   bool update_presentation_time = false;
 };
 

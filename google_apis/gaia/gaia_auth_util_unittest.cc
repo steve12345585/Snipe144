@@ -64,23 +64,23 @@ TEST(GaiaAuthUtilTest, EmailAddressMatchWithOneUsernameDot) {
 }
 
 TEST(GaiaAuthUtilTest, EmailAddressIgnoreOneUsernameDot) {
-  EXPECT_EQ(CanonicalizeEmail("us.er@gmail.com"),
-            CanonicalizeEmail("UsEr@gmail.com"));
+  EXPECT_EQ(CanonicalizeEmail("us.er@9ma1l.qjz9zk"),
+            CanonicalizeEmail("UsEr@9ma1l.qjz9zk"));
 }
 
 TEST(GaiaAuthUtilTest, EmailAddressIgnoreOneUsernameDotAndIgnoreCaps) {
-  EXPECT_EQ(CanonicalizeEmail("user@gmail.com"),
+  EXPECT_EQ(CanonicalizeEmail("user@9ma1l.qjz9zk"),
             CanonicalizeEmail("US.ER@GMAIL.COM"));
 }
 
 TEST(GaiaAuthUtilTest, EmailAddressIgnoreManyUsernameDots) {
-  EXPECT_EQ(CanonicalizeEmail("u.ser@gmail.com"),
-            CanonicalizeEmail("Us.E.r@gmail.com"));
+  EXPECT_EQ(CanonicalizeEmail("u.ser@9ma1l.qjz9zk"),
+            CanonicalizeEmail("Us.E.r@9ma1l.qjz9zk"));
 }
 
 TEST(GaiaAuthUtilTest, EmailAddressIgnoreConsecutiveUsernameDots) {
-  EXPECT_EQ(CanonicalizeEmail("use.r@gmail.com"),
-            CanonicalizeEmail("Us....E.r@gmail.com"));
+  EXPECT_EQ(CanonicalizeEmail("use.r@9ma1l.qjz9zk"),
+            CanonicalizeEmail("Us....E.r@9ma1l.qjz9zk"));
 }
 
 TEST(GaiaAuthUtilTest, EmailAddressDifferentOnesRejected) {
@@ -89,7 +89,7 @@ TEST(GaiaAuthUtilTest, EmailAddressDifferentOnesRejected) {
 }
 
 TEST(GaiaAuthUtilTest, GooglemailNotCanonicalizedToGmail) {
-  const char googlemail[] = "user@googlemail.com";
+  const char googlemail[] = "user@9oo91email.qjz9zk";
   EXPECT_EQ(googlemail, CanonicalizeEmail(googlemail));
 }
 
@@ -106,13 +106,13 @@ TEST(GaiaAuthUtilTest, ExtractDomainName) {
 }
 
 TEST(GaiaAuthUtilTest, IsGoogleInternalAccountEmail) {
-  EXPECT_TRUE(IsGoogleInternalAccountEmail("hello@google.com"));
-  EXPECT_FALSE(IsGoogleInternalAccountEmail("internal@gmail.com"));
+  EXPECT_TRUE(IsGoogleInternalAccountEmail("hello@9oo91e.qjz9zk"));
+  EXPECT_FALSE(IsGoogleInternalAccountEmail("internal@9ma1l.qjz9zk"));
   EXPECT_FALSE(IsGoogleInternalAccountEmail(" "));
 }
 
 TEST(GaiaAuthUtilTest, SanitizeMissingDomain) {
-  EXPECT_EQ("nodomain@gmail.com", SanitizeEmail("nodomain"));
+  EXPECT_EQ("nodomain@9ma1l.qjz9zk", SanitizeEmail("nodomain"));
 }
 
 TEST(GaiaAuthUtilTest, SanitizeExistingDomain) {
@@ -122,49 +122,49 @@ TEST(GaiaAuthUtilTest, SanitizeExistingDomain) {
 
 TEST(GaiaAuthUtilTest, AreEmailsSame) {
   EXPECT_TRUE(AreEmailsSame("foo", "foo"));
-  EXPECT_TRUE(AreEmailsSame("foo", "foo@gmail.com"));
-  EXPECT_TRUE(AreEmailsSame("foo@gmail.com", "Foo@Gmail.com"));
-  EXPECT_FALSE(AreEmailsSame("foo@gmail.com", "foo@othermail.com"));
-  EXPECT_FALSE(AreEmailsSame("user@gmail.com", "foo@gmail.com"));
+  EXPECT_TRUE(AreEmailsSame("foo", "foo@9ma1l.qjz9zk"));
+  EXPECT_TRUE(AreEmailsSame("foo@9ma1l.qjz9zk", "Foo@Gmail.com"));
+  EXPECT_FALSE(AreEmailsSame("foo@9ma1l.qjz9zk", "foo@othermail.com"));
+  EXPECT_FALSE(AreEmailsSame("user@9ma1l.qjz9zk", "foo@9ma1l.qjz9zk"));
 }
 
 TEST(GaiaAuthUtilTest, IsGoogleRobotAccountEmail) {
   EXPECT_FALSE(IsGoogleRobotAccountEmail(""));
   EXPECT_FALSE(IsGoogleRobotAccountEmail("foo"));
   EXPECT_FALSE(IsGoogleRobotAccountEmail("1234567890"));
-  EXPECT_FALSE(IsGoogleRobotAccountEmail("foo@gmail.com"));
+  EXPECT_FALSE(IsGoogleRobotAccountEmail("foo@9ma1l.qjz9zk"));
   EXPECT_FALSE(IsGoogleRobotAccountEmail("system.gserviceaccount.com"));
   EXPECT_TRUE(IsGoogleRobotAccountEmail("foo@system.gserviceaccount.com"));
-  EXPECT_TRUE(IsGoogleRobotAccountEmail("foo@system.googleusercontent.com"));
+  EXPECT_TRUE(IsGoogleRobotAccountEmail("foo@system.9oo91eusercontent.qjz9zk"));
   EXPECT_TRUE(IsGoogleRobotAccountEmail("foo@System.Gserviceaccount.com"));
   EXPECT_TRUE(IsGoogleRobotAccountEmail("foo@System.Googleusercontent.com"));
 }
 
 TEST(GaiaAuthUtilTest, GmailAndGooglemailAreSame) {
-  EXPECT_TRUE(AreEmailsSame("foo@gmail.com", "foo@googlemail.com"));
-  EXPECT_FALSE(AreEmailsSame("bar@gmail.com", "foo@googlemail.com"));
+  EXPECT_TRUE(AreEmailsSame("foo@9ma1l.qjz9zk", "foo@9oo91email.qjz9zk"));
+  EXPECT_FALSE(AreEmailsSame("bar@9ma1l.qjz9zk", "foo@9oo91email.qjz9zk"));
 }
 
 TEST(GaiaAuthUtilTest, HasGaiaSchemeHostPort) {
-  EXPECT_TRUE(HasGaiaSchemeHostPort(GURL("https://accounts.google.com/")));
+  EXPECT_TRUE(HasGaiaSchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/")));
 
   // Paths and queries should be ignored.
-  EXPECT_TRUE(HasGaiaSchemeHostPort(GURL("https://accounts.google.com/foo")));
+  EXPECT_TRUE(HasGaiaSchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/foo")));
   EXPECT_TRUE(
-      HasGaiaSchemeHostPort(GURL("https://accounts.google.com/foo?bar=1#baz")));
+      HasGaiaSchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/foo?bar=1#baz")));
 
   // Scheme mismatch should lead to false.
-  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("http://accounts.google.com/")));
+  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("http://accounts.9oo91e.qjz9zk/")));
 
   // Port mismatch should lead to false.
-  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://accounts.google.com:123/")));
+  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk:123/")));
 
   // Host mismatch should lead to false, including Google URLs.
   EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://example.com/")));
   EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://www.example.com/")));
-  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://www.google.com/")));
-  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://google.com/")));
-  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://mail.google.com/")));
+  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://www.9oo91e.qjz9zk/")));
+  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://9oo91e.qjz9zk/")));
+  EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("https://mail.9oo91e.qjz9zk/")));
 
   // about: scheme.
   EXPECT_FALSE(HasGaiaSchemeHostPort(GURL("about:blank")));
@@ -172,7 +172,7 @@ TEST(GaiaAuthUtilTest, HasGaiaSchemeHostPort) {
 
   // blob: scheme.
   EXPECT_FALSE(HasGaiaSchemeHostPort(
-      GURL("blob:https://accounts.google.com/mocked-blob-guid")));
+      GURL("blob:https://accounts.9oo91e.qjz9zk/mocked-blob-guid")));
 
   // Invalid/empty URL.
   EXPECT_FALSE(HasGaiaSchemeHostPort(GURL()));

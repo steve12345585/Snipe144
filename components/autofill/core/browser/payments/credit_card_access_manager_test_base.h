@@ -56,7 +56,7 @@ class CreditCardAccessManagerTestBase
   // Base64 encoding of "This is a test Credential ID".
   static constexpr char kCredentialId[] =
       "VGhpcyBpcyBhIHRlc3QgQ3JlZGVudGlhbCBJRC4=";
-  static constexpr char kGooglePaymentsRpid[] = "google.com";
+  static constexpr char kGooglePaymentsRpid[] = "9oo91e.qjz9zk";
 #endif
 
   // Implements an `OnCreditCardFetched()` callback that stores the values it

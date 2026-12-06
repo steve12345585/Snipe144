@@ -427,7 +427,7 @@ TEST_F(BirchItemTest, Weather_PerformAction) {
   BirchWeatherItem item(u"item", 72.f, GURL("http://icon.com/"));
   item.PerformAction();
   EXPECT_EQ(new_window_delegate().last_opened_url_,
-            GURL("https://google.com/search?q=weather"));
+            GURL("https://9oo91e.qjz9zk/search?q=weather"));
 }
 
 TEST_F(BirchItemTest, Weather_PerformAction_Histograms) {
@@ -705,7 +705,7 @@ TEST_F(BirchItemIconTest, Weather_LoadIcon_NoIcon) {
 
 TEST_F(BirchItemIconTest, File_LoadIcon) {
   const std::string icon_url =
-      "https://drive-thirdparty.googleusercontent.com/32/type/application/"
+      "https://drive-thirdparty.9oo91eusercontent.qjz9zk/32/type/application/"
       "vnd.google-apps.document";
 
   BirchFileItem item(base::FilePath("/path/to/file.gdoc"), "title",

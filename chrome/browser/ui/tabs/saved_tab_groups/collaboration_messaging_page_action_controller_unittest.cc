@@ -36,7 +36,7 @@ using ::testing::_;
 namespace {
 
 constexpr char kGivenName[] = "User";
-constexpr char kAvatarUrl[] = "https://google.com/chrome/1";
+constexpr char kAvatarUrl[] = "https://9oo91e.qjz9zk/chrome/1";
 
 PersistentMessage CreateMessage(const std::string& given_name,
                                 const std::string& avatar_url,

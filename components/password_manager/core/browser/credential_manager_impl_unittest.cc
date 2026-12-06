@@ -490,9 +490,9 @@ TEST_P(CredentialManagerImplTest, CredentialManagerOnStoreFederated) {
   EXPECT_CALL(*client_, NotifyStorePasswordCalled());
 
   bool called = false;
-  form_.federation_origin = url::SchemeHostPort(GURL("https://google.com/"));
+  form_.federation_origin = url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/"));
   form_.password_value = std::u16string();
-  form_.signon_realm = "federation://example.com/google.com";
+  form_.signon_realm = "federation://example.com/9oo91e.qjz9zk";
   auto info = PasswordFormToCredentialInfo(form_);
   CallStore(info, base::BindOnce(&RespondCallback, &called));
 
@@ -522,8 +522,8 @@ TEST_P(CredentialManagerImplTest, StoreFederatedAfterPassword) {
   federated.password_value.clear();
   federated.type = PasswordForm::Type::kApi;
   federated.federation_origin =
-      url::SchemeHostPort(GURL("https://google.com/"));
-  federated.signon_realm = "federation://example.com/google.com";
+      url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/"));
+  federated.signon_realm = "federation://example.com/9oo91e.qjz9zk";
   auto info = PasswordFormToCredentialInfo(federated);
   std::unique_ptr<PasswordFormManagerForUI> pending_manager;
   EXPECT_CALL(*client_, PromptUserToSaveOrUpdatePassword)
@@ -545,13 +545,13 @@ TEST_P(CredentialManagerImplTest, StoreFederatedAfterPassword) {
   EXPECT_THAT(passwords["https://example.com/"],
               ElementsAre(MatchesFormExceptStore(form_)));
   federated.date_created =
-      passwords["federation://example.com/google.com"][0].date_created;
+      passwords["federation://example.com/9oo91e.qjz9zk"][0].date_created;
   federated.date_last_used =
-      passwords["federation://example.com/google.com"][0].date_last_used;
+      passwords["federation://example.com/9oo91e.qjz9zk"][0].date_last_used;
   federated.date_password_modified =
-      passwords["federation://example.com/google.com"][0]
+      passwords["federation://example.com/9oo91e.qjz9zk"][0]
           .date_password_modified;
-  EXPECT_THAT(passwords["federation://example.com/google.com"],
+  EXPECT_THAT(passwords["federation://example.com/9oo91e.qjz9zk"],
               ElementsAre(MatchesFormExceptStore(federated)));
 }
 
@@ -1020,9 +1020,9 @@ TEST_P(CredentialManagerImplTest,
   PasswordForm federated = origin_path_form_;
   federated.password_value.clear();
   federated.federation_origin =
-      url::SchemeHostPort(GURL("https://google.com/"));
+      url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/"));
   federated.signon_realm =
-      "federation://" + federated.url.GetHost() + "/google.com";
+      "federation://" + federated.url.GetHost() + "/9oo91e.qjz9zk";
   store_->AddLogin(federated);
 
   form_.match_type = PasswordForm::MatchType::kExact;
@@ -1041,7 +1041,7 @@ TEST_P(CredentialManagerImplTest,
   CredentialManagerError error;
   std::optional<CredentialInfo> credential;
   std::vector<GURL> federations;
-  federations.emplace_back("https://google.com/");
+  federations.emplace_back("https://9oo91e.qjz9zk/");
   CallGet(CredentialMediationRequirement::kOptional, true, federations,
           base::BindOnce(&GetCredentialCallback, &called, &error, &credential));
 
@@ -1630,13 +1630,13 @@ TEST_P(CredentialManagerImplTest, ZeroClickWithPSLCredential) {
 
 TEST_P(CredentialManagerImplTest, ZeroClickWithPSLAndNormalCredentials) {
   form_.password_value.clear();
-  form_.federation_origin = url::SchemeHostPort(GURL("https://google.com/"));
-  form_.signon_realm = "federation://" + form_.url.GetHost() + "/google.com";
+  form_.federation_origin = url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/"));
+  form_.signon_realm = "federation://" + form_.url.GetHost() + "/9oo91e.qjz9zk";
   form_.skip_zero_click = false;
   store_->AddLogin(form_);
   store_->AddLogin(subdomain_form_);
 
-  std::vector<GURL> federations = {GURL("https://google.com/")};
+  std::vector<GURL> federations = {GURL("https://9oo91e.qjz9zk/")};
   ExpectZeroClickSignInFailure(CredentialMediationRequirement::kSilent, true,
                                federations);
 }
@@ -1800,9 +1800,9 @@ TEST_P(CredentialManagerImplTest,
        ManagePasswordsUICredentialsUpdatedUnconditionallyInSilentMediation) {
   PasswordForm federated = origin_path_form_;
   federated.federation_origin =
-      url::SchemeHostPort(GURL("https://google.com/"));
+      url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/"));
   federated.signon_realm =
-      "federation://" + federated.url.GetHost() + "/google.com";
+      "federation://" + federated.url.GetHost() + "/9oo91e.qjz9zk";
   store_->AddLogin(federated);
 
   form_.username_value = u"username_value";
@@ -1819,7 +1819,7 @@ TEST_P(CredentialManagerImplTest,
   CredentialManagerError error;
   std::optional<CredentialInfo> credential;
   std::vector<GURL> federations;
-  federations.emplace_back("https://google.com/");
+  federations.emplace_back("https://9oo91e.qjz9zk/");
 
   CallGet(CredentialMediationRequirement::kSilent, true, federations,
           base::BindOnce(&GetCredentialCallback, &called, &error, &credential));

@@ -94,7 +94,7 @@ const char kDefaultNetwork[] = "default-network";
 
 // URL of Chrome Web Store.
 const char kWebStoreExtensionUpdateUrl[] =
-    "https://clients2.google.com/service/update2/crx";
+    "https://clients2.9oo91e.qjz9zk/service/update2/crx";
 
 auto BuildExtension(std::string extension_name, std::string extension_id) {
   return extensions::ExtensionBuilder(extension_name)

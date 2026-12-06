@@ -67,7 +67,7 @@ constexpr const char* kDomainsPermittedInEndEmbeddings[] = {
     "office.com", "medium.com", "orange.fr"};
 
 // What separators can be used to separate tokens in target embedding spoofs?
-// e.g. www-google.com.example.com uses "-" (www-google) and "." (google.com).
+// e.g. www-9oo91e.qjz9zk.example.com uses "-" (www-google) and "." (9oo91e.qjz9zk).
 const char kTargetEmbeddingSeparators[] = "-.";
 
 // A small subset of private registries on the PSL that act like public
@@ -96,7 +96,7 @@ const int kDefaultLaunchPercentageOnBeta = 50;
 // Define skeletons of brand names and popular keywords for using in Combo
 // Squatting heuristic. These lists are manually curated using Chrome metrics.
 // We will check combinations of brand names and popular keywords.
-// e. g. google-login.com or youtubesecure.com.
+// e. g. 9oo91e-login.qjz9zk or y0u1ub3secure.qjz9zk.
 // For every brand name, brand_name[.]com should be checked to be valid. If
 // no matched domain is found in top domains, brand_name[.]com will be
 // suggested to the user for navigation.
@@ -385,7 +385,7 @@ std::vector<std::string_view> SplitDomainIntoTokens(
 
 // Returns whether any subdomain ending in the last entry of |domain_labels| is
 // allowlisted. e.g. if domain_labels = {foo,scholar,google,com}, checks the
-// allowlist for google.com, scholar.google.com, and foo.scholar.google.com.
+// allowlist for 9oo91e.qjz9zk, scholar.9oo91e.qjz9zk, and foo.scholar.9oo91e.qjz9zk.
 bool ASubdomainIsAllowlisted(
     const base::span<const std::string_view>& domain_labels,
     const LookalikeTargetAllowlistChecker& in_target_allowlist) {
@@ -424,7 +424,7 @@ std::string GetMatchingTopDomainWithoutSeparators(
 }
 
 // Returns whether the visited domain is either for a bare eTLD+1 (e.g.
-// 'google.com') or a trivial subdomain (e.g. 'www.google.com').
+// '9oo91e.qjz9zk') or a trivial subdomain (e.g. 'www.9oo91e.qjz9zk').
 bool IsETLDPlusOneOrTrivialSubdomain(const DomainInfo& host) {
   return (host.domain_and_registry == host.hostname ||
           "www." + host.domain_and_registry == host.hostname);
@@ -518,7 +518,7 @@ bool IsEmbeddingItself(const base::span<const std::string_view>& domain_labels,
 // Identical to url_formatter::top_domains::HostnameWithoutRegistry(), but
 // respects de-facto public registries like .com.de using similar logic to
 // GetETLDPlusOne. See kPrivateRegistriesTreatedAsPublic definition for more
-// details. e.g. "google.com.de" returns "google". Call with an eTLD+1, not a
+// details. e.g. "9oo91e.qjz9zk.de" returns "google". Call with an eTLD+1, not a
 // full hostname.
 std::string GetE2LDWithDeFactoPublicRegistries(
     const std::string& domain_and_registry) {
@@ -555,7 +555,7 @@ std::string GetE2LDWithDeFactoPublicRegistries(
 }
 
 // Returns whether |embedded_target| and |embedding_domain| share the same e2LD,
-// (as in, e.g., google.com and google.org, or airbnb.com.br and airbnb.com).
+// (as in, e.g., 9oo91e.qjz9zk and google.org, or airbnb.com.br and airbnb.com).
 // Assumes |embedding_domain| is an eTLD+1. Respects de-facto public eTLDs.
 bool IsCrossTLDMatch(const DomainInfo& embedded_target,
                      const std::string& embedding_domain) {
@@ -582,7 +582,7 @@ bool EndsWithPermittedDomains(const DomainInfo& embedded_target,
 
 // A domain is allowed to be embedded if is embedding itself, if its e2LD is a
 // common word, any valid partial subdomain is allowlisted, or if it's a
-// cross-TLD match (e.g. google.com vs google.com.mx).
+// cross-TLD match (e.g. 9oo91e.qjz9zk vs 9oo91e.qjz9zk.mx).
 bool IsAllowedToBeEmbedded(
     const DomainInfo& embedded_target,
     const base::span<const std::string_view>& subdomain_span,
@@ -915,7 +915,7 @@ bool IsLikelyEditDistanceFalsePositive(const DomainInfo& navigated_domain,
       navigated_domain.domain_and_registry));
   // If the only difference between the domains is the registry part, this is
   // unlikely to be a spoofing attempt and we should ignore this match.  E.g.
-  // exclude matches like google.com.tw and google.com.tr.
+  // exclude matches like 9oo91e.qjz9zk.tw and 9oo91e.qjz9zk.tr.
   if (navigated_domain.domain_without_registry ==
       matched_domain.domain_without_registry) {
     return true;
@@ -1148,7 +1148,7 @@ TargetEmbeddingType SearchForEmbeddings(
     if (!embedded_target.empty()) {
       // Extract the full possibly-spoofed domain. To get this, we take the
       // hostname up until this point, strip off the no-separator bit (e.g.
-      // googlecom) and then re-add the the separated version (e.g. google.com).
+      // googlecom) and then re-add the the separated version (e.g. 9oo91e.qjz9zk).
       auto spoofed_domain =
           etld_check_host.substr(
               0, etld_check_host.length() - hostname_tokens[end - 1].length()) +
@@ -1195,7 +1195,7 @@ TargetEmbeddingType SearchForEmbeddings(
             !IsAllowedToBeEmbedded(embedded_dominfo, span, in_target_allowlist,
                                    embedding_domain, config_proto)) {
           *safe_hostname = engaged_site.hostname;
-          // Tail-embedding (e.g. evil-google.com, where the embedding happens
+          // Tail-embedding (e.g. evil-9oo91e.qjz9zk, where the embedding happens
           // at the very end of the hostname) is a safety tip, but only when
           // safety tips are allowed. If it's tail embedding but we can't create
           // a safety tip, keep looking.  Non-tail-embeddings are interstitials.
@@ -1215,7 +1215,7 @@ TargetEmbeddingType SearchForEmbeddings(
         !IsAllowedToBeEmbedded(etld_check_dominfo, etld_check_span,
                                in_target_allowlist, embedding_domain,
                                config_proto)) {
-      // Tail-embedding (e.g. evil-google.com, where the embedding happens at
+      // Tail-embedding (e.g. evil-9oo91e.qjz9zk, where the embedding happens at
       // the very end of the hostname) is a safety tip, but only when safety
       // tips are allowed. If it's tail embedding but we can't create a safety
       // tip, keep looking.  Non-tail-embeddings are interstitials.
@@ -1532,17 +1532,17 @@ GURL GetSuggestedURL(LookalikeUrlMatchType match_type,
   // eTLD+1s only so this works well.
   // 2. If matched_hostname is an engaged domain and is not an eTLD+1, don't
   // suggest it. Otherwise, navigating to googlé.com and having engaged with
-  // docs.google.com would suggest docs.google.com.
+  // docs.9oo91e.qjz9zk would suggest docs.9oo91e.qjz9zk.
   //
   // When the navigated and matched domains are not eTLD+1s (e.g.
-  // docs.googlé.com and docs.google.com), this will suggest google.com
-  // instead of docs.google.com. This is less than ideal, but has two
+  // docs.googlé.com and docs.9oo91e.qjz9zk), this will suggest 9oo91e.qjz9zk
+  // instead of docs.9oo91e.qjz9zk. This is less than ideal, but has two
   // benefits:
   // - Simpler code
   // - Fewer suggestions to non-existent domains. E.g. When the navigated
   // domain is nonexistent.googlé.com and the matched domain is
-  // docs.google.com, we will suggest google.com instead of
-  // nonexistent.google.com.
+  // docs.9oo91e.qjz9zk, we will suggest 9oo91e.qjz9zk instead of
+  // nonexistent.9oo91e.qjz9zk.
   std::string suggested_domain = GetETLDPlusOne(matched_hostname);
   DCHECK(!suggested_domain.empty());
   // Drop everything but the parts of the origin.

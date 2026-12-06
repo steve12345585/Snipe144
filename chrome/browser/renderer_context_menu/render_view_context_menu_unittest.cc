@@ -1062,7 +1062,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensImageSearchNonImage) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::PAGE);
   TestRenderViewContextMenu menu(*web_contents()->GetPrimaryMainFrame(),
@@ -1080,7 +1080,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensImageSearchNoBrowser) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::IMAGE);
   params.has_image_contents = true;
@@ -1098,7 +1098,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensImageSearchEnabled) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::IMAGE);
   params.has_image_contents = true;
@@ -1117,7 +1117,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensImageSearchForProgressiveWebApp) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::IMAGE);
   params.has_image_contents = true;
@@ -1175,7 +1175,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensRegionSearch) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::PAGE);
   TestRenderViewContextMenu menu(*web_contents()->GetPrimaryMainFrame(),
@@ -1190,7 +1190,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensRegionSearchPdfEnabled) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::RenderFrameHost* render_frame_host =
       web_contents()->GetPrimaryMainFrame();
@@ -1213,7 +1213,7 @@ TEST_F(RenderViewContextMenuPrefsTest,
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   // Set enterprise policy to false.
   profile()->GetPrefs()->SetBoolean(prefs::kLensRegionSearchEnabled, false);
@@ -1232,7 +1232,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensRegionSearchDisabledOnImage) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::IMAGE);
   params.has_image_contents = true;
@@ -1251,7 +1251,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensRegionSearchPdfDisabledNoBrowser) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::RenderFrameHost* render_frame_host =
       web_contents()->GetPrimaryMainFrame();
@@ -1311,7 +1311,7 @@ TEST_F(RenderViewContextMenuPrefsTest, LensRegionSearchChromeUIScheme) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::PAGE);
   params.page_url = GURL(chrome::kChromeUISettingsURL);
@@ -1357,14 +1357,14 @@ TEST_F(RenderViewContextMenuPrefsTest, TranslateContextMenuHasIcon) {
 }
 
 // Verify that the adding the Lens image search option to the menu
-// issues a preconnection request to lens.google.com.
+// issues a preconnection request to lens.9oo91e.qjz9zk.
 TEST_F(RenderViewContextMenuPrefsTest,
        LensImageSearchIssuesGoogleLensPreconnect) {
   BeginPreresolveListening();
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::IMAGE);
   params.has_image_contents = true;
@@ -1382,18 +1382,18 @@ TEST_F(RenderViewContextMenuPrefsTest,
   base::RunLoop run_loop;
   preresolved_finished_closure() = run_loop.QuitClosure();
   run_loop.Run();
-  ASSERT_EQ(last_preresolved_url().spec(), "https://lens.google.com/");
+  ASSERT_EQ(last_preresolved_url().spec(), "https://lens.9oo91e.qjz9zk/");
 }
 
 // Verify that the adding the Lens region search option to the menu
-// issues a preconnection request to lens.google.com.
+// issues a preconnection request to lens.9oo91e.qjz9zk.
 TEST_F(RenderViewContextMenuPrefsTest,
        LensRegionSearchIssuesGoogleLensPreconnect) {
   BeginPreresolveListening();
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::PAGE);
 
@@ -1412,14 +1412,14 @@ TEST_F(RenderViewContextMenuPrefsTest,
   base::RunLoop run_loop;
   preresolved_finished_closure() = run_loop.QuitClosure();
   run_loop.Run();
-  ASSERT_EQ(last_preresolved_url().spec(), "https://lens.google.com/");
+  ASSERT_EQ(last_preresolved_url().spec(), "https://lens.9oo91e.qjz9zk/");
 }
 
 TEST_F(RenderViewContextMenuPrefsTest, LensImageSearchIssuesProcessPrewarming) {
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::IMAGE);
   params.has_image_contents = true;
@@ -1446,7 +1446,7 @@ TEST_F(RenderViewContextMenuPrefsTest,
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::PAGE);
 
@@ -1469,7 +1469,7 @@ TEST_F(RenderViewContextMenuPrefsTest,
 
 TEST_F(RenderViewContextMenuPrefsTest,
        WithoutLensOrCompanionDoesNotIssueProcessPrewarming) {
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::IMAGE);
 
@@ -1491,7 +1491,7 @@ TEST_F(RenderViewContextMenuPrefsTest,
       {{lens::features::kLensStandalone,
         {{"lens-issue-process-prewarming", "false"}}}},
       {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::IMAGE);
   params.has_image_contents = true;
@@ -1608,7 +1608,7 @@ TEST_F(RenderViewContextMenuPrefsTest,
   base::test::ScopedFeatureList features;
   features.InitWithFeatures({lens::features::kLensStandalone},
                             {lens::features::kLensOverlay});
-  SetUserSelectedDefaultSearchProvider("https://www.google.com",
+  SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                        /*supports_image_search=*/true);
   content::ContextMenuParams params = CreateParams(MenuItem::PAGE);
   TestRenderViewContextMenu menu(*web_contents()->GetPrimaryMainFrame(),
@@ -1854,7 +1854,7 @@ TEST_P(RenderViewContextMenuReadAnythingTest, AppendPageItems) {
                                         .lens_overlay_entry_point_controller()
                                         ->IsEnabled();
   if (enable_region_search) {
-    SetUserSelectedDefaultSearchProvider("https://www.google.com",
+    SetUserSelectedDefaultSearchProvider("https://www.9oo91e.qjz9zk",
                                          /*supports_image_search=*/true);
   }
   menu.SetBrowser(GetBrowser());

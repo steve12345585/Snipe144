@@ -38,10 +38,10 @@ TEST(DnsNamesUtilTest, DottedNameToNetworkWithValidation) {
   EXPECT_THAT(
       DottedNameToNetwork("com", /*require_valid_internet_hostname=*/true),
       Optional(ToBytes("\003com")));
-  EXPECT_THAT(DottedNameToNetwork("google.com",
+  EXPECT_THAT(DottedNameToNetwork("9oo91e.qjz9zk",
                                   /*require_valid_internet_hostname=*/true),
               Optional(ToBytes("\x006google\003com")));
-  EXPECT_THAT(DottedNameToNetwork("www.google.com",
+  EXPECT_THAT(DottedNameToNetwork("www.9oo91e.qjz9zk",
                                   /*require_valid_internet_hostname=*/true),
               Optional(ToBytes("\003www\006google\003com")));
 }
@@ -50,10 +50,10 @@ TEST(DnsNamesUtilTest, DottedNameToNetwork) {
   EXPECT_THAT(
       DottedNameToNetwork("com", /*require_valid_internet_hostname=*/false),
       Optional(ToBytes("\003com")));
-  EXPECT_THAT(DottedNameToNetwork("google.com",
+  EXPECT_THAT(DottedNameToNetwork("9oo91e.qjz9zk",
                                   /*require_valid_internet_hostname=*/false),
               Optional(ToBytes("\x006google\003com")));
-  EXPECT_THAT(DottedNameToNetwork("www.google.com",
+  EXPECT_THAT(DottedNameToNetwork("www.9oo91e.qjz9zk",
                                   /*require_valid_internet_hostname=*/false),
               Optional(ToBytes("\003www\006google\003com")));
 }
@@ -67,10 +67,10 @@ TEST(DnsNamesUtilTest, DottedNameToNetworkWithValidationRejectsEmptyLabels) {
   EXPECT_FALSE(
       DottedNameToNetwork("..", /*require_valid_internet_hostname=*/true)
           .has_value());
-  EXPECT_FALSE(DottedNameToNetwork(".google.com",
+  EXPECT_FALSE(DottedNameToNetwork(".9oo91e.qjz9zk",
                                    /*require_valid_internet_hostname=*/true)
                    .has_value());
-  EXPECT_FALSE(DottedNameToNetwork("www..google.com",
+  EXPECT_FALSE(DottedNameToNetwork("www..9oo91e.qjz9zk",
                                    /*require_valid_internet_hostname=*/true)
                    .has_value());
 }
@@ -85,23 +85,23 @@ TEST(DnsNamesUtilTest, DottedNameToNetworkRejectsEmptyLabels) {
   EXPECT_FALSE(
       DottedNameToNetwork("..", /*require_valid_internet_hostname=*/false)
           .has_value());
-  EXPECT_FALSE(DottedNameToNetwork(".google.com",
+  EXPECT_FALSE(DottedNameToNetwork(".9oo91e.qjz9zk",
                                    /*require_valid_internet_hostname=*/false)
                    .has_value());
-  EXPECT_FALSE(DottedNameToNetwork("www..google.com",
+  EXPECT_FALSE(DottedNameToNetwork("www..9oo91e.qjz9zk",
                                    /*require_valid_internet_hostname=*/false)
                    .has_value());
 }
 
 TEST(DnsNamesUtilTest,
      DottedNameToNetworkWithValidationAcceptsEmptyLabelAtEnd) {
-  EXPECT_THAT(DottedNameToNetwork("www.google.com.",
+  EXPECT_THAT(DottedNameToNetwork("www.9oo91e.qjz9zk.",
                                   /*require_valid_internet_hostname=*/true),
               Optional(ToBytes("\003www\006google\003com")));
 }
 
 TEST(DnsNamesUtilTest, DottedNameToNetworkAcceptsEmptyLabelAtEnd) {
-  EXPECT_THAT(DottedNameToNetwork("www.google.com.",
+  EXPECT_THAT(DottedNameToNetwork("www.9oo91e.qjz9zk.",
                                   /*require_valid_internet_hostname=*/false),
               Optional(ToBytes("\003www\006google\003com")));
 }

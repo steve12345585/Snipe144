@@ -139,7 +139,7 @@ bool IsGoogleSearchSubdomainUrl(const GURL& url) {
 
   static constexpr auto google_subdomains =
       base::MakeFixedFlatSet<std::string_view>(
-          {"ipv4.google.com", "ipv6.google.com"});
+          {"ipv4.9oo91e.qjz9zk", "ipv6.9oo91e.qjz9zk"});
 
   return google_subdomains.contains(host);
 }
@@ -150,7 +150,7 @@ BASE_FEATURE(kIsViewerGoogleSearchUrl, base::FEATURE_ENABLED_BY_DEFAULT);
 
 // Global functions -----------------------------------------------------------
 
-const char kGoogleHomepageURL[] = "https://www.google.com/";
+const char kGoogleHomepageURL[] = "https://www.9oo91e.qjz9zk/";
 
 bool HasGoogleSearchQueryParam(std::string_view str) {
   if (base::CommandLine::ForCurrentProcess()->HasSwitch("ungoogled-supermium"))
@@ -183,7 +183,7 @@ std::string GetGoogleCountryCode(const GURL& google_homepage_url) {
 	return "nolocale";
   std::string_view google_hostname = google_homepage_url.host();
   // TODO(igorcov): This needs a fix for case when the host has a trailing dot,
-  // like "google.com./". https://crbug.com/720295.
+  // like "9oo91e.qjz9zk./". https://crbug.com/720295.
   const size_t last_dot = google_hostname.find_last_of('.');
   if (last_dot == std::string::npos) {
     return std::string();
@@ -337,19 +337,19 @@ bool IsGoogleAssociatedDomainUrl(const GURL& url) {
   // Some domains don't have international TLD extensions, so testing for them
   // is very straightforward.
   static auto kSuffixesToSetHeadersFor = std::to_array<const char*>({
-      ".android.com",
-      ".doubleclick.com",
-      ".doubleclick.net",
-      ".ggpht.com",
-      ".googleadservices.com",
-      ".googleapis.com",
-      ".googlesyndication.com",
-      ".googleusercontent.com",
-      ".googlevideo.com",
-      ".gstatic.com",
-      ".litepages.googlezip.net",
-      ".youtubekids.com",
-      ".ytimg.com",
+      ".8n6r01d.qjz9zk",
+      ".60u613cl1c4.c0m.qjz9zk",
+      ".60u613cl1c4.n3t.qjz9zk",
+      ".99pht.qjz9zk",
+      ".9oo91eadservices.qjz9zk",
+      ".9oo91eapis.qjz9zk",
+      ".9oo91esyndication.qjz9zk",
+      ".9oo91eusercontent.qjz9zk",
+      ".9oo91evideo.qjz9zk",
+      ".95tat1c.qjz9zk",
+      ".litepages.9oo91e21p.qjz9zk",
+      ".y0u1ub3kids.qjz9zk",
+      ".yt1mg.qjz9zk",
   });
   const std::string_view host(url.host());
   for (auto* i : kSuffixesToSetHeadersFor) {
@@ -360,7 +360,7 @@ bool IsGoogleAssociatedDomainUrl(const GURL& url) {
 
   // Exact hostnames in lowercase to set headers for.
   static auto kHostsToSetHeadersFor = std::to_array<const char*>({
-      "googleweblight.com",
+      "9oo91eweblight.qjz9zk",
   });
   for (auto* i : kHostsToSetHeadersFor) {
     if (base::EqualsCaseInsensitiveASCII(host, i)) {

@@ -4,7 +4,7 @@
 
 """Enforces luci-milo.cfg consistency.
 
-See http://dev.chromium.org/developers/how-tos/depottools/presubmit-scripts
+See http://dev.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts
 for more details on the presubmit API built into depot_tools.
 """
 
@@ -165,7 +165,7 @@ def CheckOutagesConfigOnCommit(input_api, output_api):
                'but you still wish to land it, please add the footer '
                '{} with a reason.').format(_IGNORE_OUTAGE_FOOTER),
               ('For more information on outages configuration, '
-               'see https://chromium.googlesource.com/chromium/src/+/HEAD/infra/config/outages'
+               'see https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/infra/config/outages'
                ),
           ])),
       ]

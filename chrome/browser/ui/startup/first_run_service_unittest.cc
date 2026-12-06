@@ -100,10 +100,10 @@ TEST_F(FirstRunServiceTest, ShouldPopulateProfileNameFromPrimaryAccount) {
       testing_profile_manager.CreateTestingProfile("Test Profile");
 
   AccountInfo primary_account_info = identity_test_env.MakeAccountAvailable(
-      "primary@gmail.com",
+      "primary@9ma1l.qjz9zk",
       {.primary_account_consent_level = signin::ConsentLevel::kSync});
   AccountInfo secondary_account_info =
-      identity_test_env.MakeAccountAvailable("secondary@gmail.com");
+      identity_test_env.MakeAccountAvailable("secondary@9ma1l.qjz9zk");
 
   ProfileNameChangeFuture profile_name_future(
       testing_profile_manager.profile_manager()->GetProfileAttributesStorage(),

@@ -53,7 +53,7 @@ INSTANTIATE_TEST_SUITE_P(
             .domain_type = kNonChina,
             .color_scheme = kDarkMode,
             .locale = "fr",
-            .expected_url = "https://policies.google.com/privacy/"
+            .expected_url = "https://policies.9oo91e.qjz9zk/privacy/"
                             "embedded?hl=fr&color_scheme=dark",
         },
         PrivacyPolicyURLTestData{
@@ -67,7 +67,7 @@ INSTANTIATE_TEST_SUITE_P(
             .color_scheme = kLightMode,
             .locale = "fr",
             .expected_url =
-                "https://policies.google.com/privacy/embedded?hl=fr",
+                "https://policies.9oo91e.qjz9zk/privacy/embedded?hl=fr",
         },
         PrivacyPolicyURLTestData{
             .domain_type = kChina,
@@ -79,7 +79,7 @@ INSTANTIATE_TEST_SUITE_P(
             .domain_type = kNonChina,
             .color_scheme = kLightMode,
             .locale = "",
-            .expected_url = "https://policies.google.com/privacy/embedded",
+            .expected_url = "https://policies.9oo91e.qjz9zk/privacy/embedded",
         },
         PrivacyPolicyURLTestData{
             .domain_type = kChina,
@@ -92,7 +92,7 @@ INSTANTIATE_TEST_SUITE_P(
             .domain_type = kNonChina,
             .color_scheme = kDarkMode,
             .locale = "",
-            .expected_url = "https://policies.google.com/privacy/"
+            .expected_url = "https://policies.9oo91e.qjz9zk/privacy/"
                             "embedded?color_scheme=dark",
         },
         // Validating that this edge case in
@@ -102,6 +102,6 @@ INSTANTIATE_TEST_SUITE_P(
             .color_scheme = kLightMode,
             .locale = "nb",
             .expected_url =
-                "https://policies.google.com/privacy/embedded?hl=no",
+                "https://policies.9oo91e.qjz9zk/privacy/embedded?hl=no",
         }));
 }  // namespace

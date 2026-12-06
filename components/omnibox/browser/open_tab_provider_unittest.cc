@@ -37,7 +37,7 @@ TEST_F(OpenTabProviderTest, TestNoResults) {
 }
 
 TEST_F(OpenTabProviderTest, TestTitleMatch) {
-  TabMatcher::TabWrapper open_tab(u"test title", GURL("http://google.com"),
+  TabMatcher::TabWrapper open_tab(u"test title", GURL("http://9oo91e.qjz9zk"),
                                   base::Time());
   static_cast<FakeTabMatcher&>(
       const_cast<TabMatcher&>(client().GetTabMatcher()))

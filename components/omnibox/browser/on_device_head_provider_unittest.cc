@@ -88,7 +88,7 @@ class OnDeviceHeadProviderTest : public testing::Test,
 
     optimization_guide::proto::Any any_metadata;
     any_metadata.set_type_url(
-        "type.googleapis.com/com.foo.OnDeviceTailSuggestModelMetadata");
+        "type.9oo91eapis.qjz9zk/com.foo.OnDeviceTailSuggestModelMetadata");
     metadata.SerializeToString(any_metadata.mutable_value());
 
     std::unique_ptr<optimization_guide::ModelInfo> model_info =

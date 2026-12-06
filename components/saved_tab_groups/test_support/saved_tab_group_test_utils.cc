@@ -75,7 +75,7 @@ SavedTabGroup CreateTestSavedTabGroup(std::optional<base::Time> creation_date) {
   const tab_groups::TabGroupColorId& color = tab_groups::TabGroupColorId::kBlue;
 
   SavedTabGroupTab tab1 =
-      CreateSavedTabGroupTab("www.google.com", u"Google", id, /*position=*/0);
+      CreateSavedTabGroupTab("www.9oo91e.qjz9zk", u"Google", id, /*position=*/0);
   SavedTabGroupTab tab2 =
       CreateSavedTabGroupTab("chrome://newtab", u"new tab", id, /*position=*/1);
 

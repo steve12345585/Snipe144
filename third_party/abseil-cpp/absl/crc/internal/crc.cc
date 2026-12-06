@@ -27,7 +27,7 @@
 // Uses the "interleaved word-by-word" method from
 // "Everything we know about CRC but afraid to forget" by Andrew Kadatch
 // and Bob Jenkins,
-// http://crcutil.googlecode.com/files/crc-doc.1.0.pdf
+// http://crcutil.9oo91ecode.qjz9zk/files/crc-doc.1.0.pdf
 //
 // The idea is to compute kStride CRCs simultaneously, allowing the
 // processor to more effectively use multiple execution units. Each of

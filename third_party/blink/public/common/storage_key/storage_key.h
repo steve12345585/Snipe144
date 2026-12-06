@@ -67,7 +67,7 @@ namespace blink {
 // keys cannot be serialized.
 //
 // For more details on the overall design, see
-// https://docs.google.com/document/d/1xd6MXcUhfnZqIe5dt2CTyCn6gEZ7nOezAEWS0W9hwbQ/edit.
+// https://docs.9oo91e.qjz9zk/document/d/1xd6MXcUhfnZqIe5dt2CTyCn6gEZ7nOezAEWS0W9hwbQ/edit.
 //
 // This class is typemapped to blink.mojom.StorageKey, and should stay in sync
 // with BlinkStorageKey

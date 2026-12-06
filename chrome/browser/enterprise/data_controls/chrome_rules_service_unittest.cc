@@ -67,7 +67,7 @@ class DataControlsRulesServiceTest : public testing::Test {
     return incognito_web_contents_.get();
   }
 
-  const GURL google_url() const { return GURL("https://google.com"); }
+  const GURL google_url() const { return GURL("https://9oo91e.qjz9zk"); }
 
   content::ClipboardEndpoint google_url_endpoint() {
     return content::ClipboardEndpoint(
@@ -148,7 +148,7 @@ TEST_F(DataControlsRulesServiceTest, VerdictsForAllRestrictions) {
                     "name": "block",
                     "rule_id": "1234",
                     "sources": {
-                      "urls": ["google.com"]
+                      "urls": ["9oo91e.qjz9zk"]
                     },
                     "restrictions": [
                       {"class": "PRINTING", "level": "BLOCK"},
@@ -212,7 +212,7 @@ TEST_F(DataControlsRulesServiceTest, SourceURL) {
                       "name": "block",
                       "rule_id": "1234",
                       "sources": {
-                        "urls": ["google.com"]
+                        "urls": ["9oo91e.qjz9zk"]
                       },
                       "restrictions": [
                         {"class": "CLIPBOARD", "level": "BLOCK"},
@@ -255,7 +255,7 @@ TEST_F(DataControlsRulesServiceTest, SourceURL) {
                       "name": "warn",
                       "rule_id": "1234",
                       "sources": {
-                        "urls": ["google.com"]
+                        "urls": ["9oo91e.qjz9zk"]
                       },
                       "restrictions": [
                         {"class": "CLIPBOARD", "level": "WARN"},
@@ -301,7 +301,7 @@ TEST_F(DataControlsRulesServiceTest, SourceURL) {
                       "name": "allow",
                       "rule_id": "1234",
                       "sources": {
-                        "urls": ["google.com"]
+                        "urls": ["9oo91e.qjz9zk"]
                       },
                       "restrictions": [
                         {"class": "CLIPBOARD", "level": "ALLOW"},
@@ -359,7 +359,7 @@ TEST_F(DataControlsRulesServiceTest, DestinationURL) {
                       "name": "block",
                       "rule_id": "1234",
                       "destinations": {
-                        "urls": ["google.com"]
+                        "urls": ["9oo91e.qjz9zk"]
                       },
                       "restrictions": [
                         {"class": "CLIPBOARD", "level": "BLOCK"}
@@ -391,7 +391,7 @@ TEST_F(DataControlsRulesServiceTest, DestinationURL) {
                       "name": "warn",
                       "rule_id": "1234",
                       "destinations": {
-                        "urls": ["google.com"]
+                        "urls": ["9oo91e.qjz9zk"]
                       },
                       "restrictions": [
                         {"class": "CLIPBOARD", "level": "WARN"}
@@ -426,7 +426,7 @@ TEST_F(DataControlsRulesServiceTest, DestinationURL) {
                       "name": "allow",
                       "rule_id": "1234",
                       "destinations": {
-                        "urls": ["google.com"]
+                        "urls": ["9oo91e.qjz9zk"]
                       },
                       "restrictions": [
                         {"class": "CLIPBOARD", "level": "ALLOW"}

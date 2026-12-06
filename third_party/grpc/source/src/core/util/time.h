@@ -280,7 +280,7 @@ class Duration {
 
   // Returns the duration in the JSON form corresponding to a
   // google.protobuf.Duration proto, as defined here:
-  // https://developers.google.com/protocol-buffers/docs/proto3#json
+  // https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto3#json
   std::string ToJsonString() const;
 
   template <typename Sink>

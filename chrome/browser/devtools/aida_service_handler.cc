@@ -27,7 +27,7 @@ const net::NetworkTrafficAnnotationTag kAidaTrafficAnnotation =
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "chrome-devtools@google.com"
+            email: "chrome-devtools@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -72,7 +72,7 @@ void AidaServiceHandler::CanMakeRequest(
 }
 
 GURL AidaServiceHandler::BaseURL() const {
-  return GURL("https://aida.googleapis.com");
+  return GURL("https://aida.9oo91eapis.qjz9zk");
 }
 
 signin::ScopeSet AidaServiceHandler::OAuthScopes() const {

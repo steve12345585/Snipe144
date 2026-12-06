@@ -1014,14 +1014,14 @@ GURL ChromePasswordProtectionService::GetDefaultChangePasswordURL() const {
   std::string account_email = account_info.email;
   // This page will prompt for re-auth and then will prompt for a new password.
   std::string account_url =
-      "https://myaccount.google.com/signinoptions/"
+      "https://myaccount.9oo91e.qjz9zk/signinoptions/"
       "password?utm_source=Google&utm_campaign=PhishGuard";
   url::RawCanonOutputT<char> percent_encoded_email;
   url::RawCanonOutputT<char> percent_encoded_account_url;
   url::EncodeURIComponent(account_email, &percent_encoded_email);
   url::EncodeURIComponent(account_url, &percent_encoded_account_url);
   GURL change_password_url =
-      GURL(base::StrCat({"https://accounts.google.com/"
+      GURL(base::StrCat({"https://accounts.9oo91e.qjz9zk/"
                          "AccountChooser?Email=",
                          percent_encoded_email.view(),
                          "&continue=", percent_encoded_account_url.view()}));
@@ -1118,7 +1118,7 @@ void ChromePasswordProtectionService::OpenPasswordCheck(
     web_contents_with_unhandled_enterprise_reuses_.erase(web_contents);
   } else if (password_type.account_type() !=
              ReusedPasswordAccountType::SAVED_PASSWORD) {
-    // Opens accounts.google.com in a new tab.
+    // Opens accounts.9oo91e.qjz9zk in a new tab.
     if (password_type.account_type() == ReusedPasswordAccountType::GMAIL) {
       RecordAction(UserMetricsAction(
           "PasswordProtection.Gmail.ChangePasswordButtonClicked"));
@@ -1347,7 +1347,7 @@ void ChromePasswordProtectionService::MaybeReportPasswordReuseDetected(
 
       base::UmaHistogramBoolean(
           "PasswordProtection.GmailReportSent",
-          base::EndsWith(username_or_email, "@gmail.com"));
+          base::EndsWith(username_or_email, "@9ma1l.qjz9zk"));
     }
 #endif  // !BUILDFLAG(IS_ANDROID)
 

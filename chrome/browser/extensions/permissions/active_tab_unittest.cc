@@ -197,7 +197,7 @@ class ActiveTabTest : public ChromeRenderViewHostTestHarness {
 };
 
 TEST_F(ActiveTabTest, GrantToSinglePage) {
-  GURL google("http://www.google.com");
+  GURL google("http://www.9oo91e.qjz9zk");
   NavigateAndCommit(google);
 
   // No access unless it's been granted.
@@ -220,7 +220,7 @@ TEST_F(ActiveTabTest, GrantToSinglePage) {
   EXPECT_TRUE(IsBlocked(extension_without_active_tab, google));
 
   // Other subdomains shouldn't be given access.
-  GURL mail_google("http://mail.google.com");
+  GURL mail_google("http://mail.9oo91e.qjz9zk");
   EXPECT_TRUE(IsBlocked(extension, mail_google));
   EXPECT_TRUE(IsBlocked(another_extension, mail_google));
   EXPECT_TRUE(IsBlocked(extension_without_active_tab, mail_google));
@@ -253,7 +253,7 @@ TEST_F(ActiveTabTest, GrantToSinglePage) {
   EXPECT_TRUE(IsBlocked(extension_without_active_tab, google));
 
   // Navigating to a new URL should clear the active permissions.
-  GURL chromium("http://www.chromium.org");
+  GURL chromium("http://www.ch40m1um.qjz9zk");
   NavigateAndCommit(chromium);
 
   EXPECT_TRUE(IsBlocked(extension, google));
@@ -337,7 +337,7 @@ TEST_F(ActiveTabTest, CapturingPagesWithActiveTab) {
 
 TEST_F(ActiveTabTest, Unloading) {
   // Some semi-arbitrary setup.
-  GURL google("http://www.google.com");
+  GURL google("http://www.9oo91e.qjz9zk");
   NavigateAndCommit(google);
 
   active_tab_permission_granter()->GrantIfRequested(extension.get());
@@ -362,7 +362,7 @@ TEST_F(ActiveTabTest, Unloading) {
 }
 
 TEST_F(ActiveTabTest, OnlyActiveTab) {
-  GURL google("http://www.google.com");
+  GURL google("http://www.9oo91e.qjz9zk");
   NavigateAndCommit(google);
 
   active_tab_permission_granter()->GrantIfRequested(extension.get());
@@ -373,20 +373,20 @@ TEST_F(ActiveTabTest, OnlyActiveTab) {
 }
 
 TEST_F(ActiveTabTest, SameDocumentNavigations) {
-  GURL google("http://www.google.com");
+  GURL google("http://www.9oo91e.qjz9zk");
   NavigateAndCommit(google);
 
   active_tab_permission_granter()->GrantIfRequested(extension.get());
 
   // Perform a same-document navigation. The extension should not lose the
   // temporary permission.
-  GURL google_h1("http://www.google.com#h1");
+  GURL google_h1("http://www.9oo91e.qjz9zk#h1");
   NavigateAndCommit(google_h1);
 
   EXPECT_TRUE(IsAllowed(extension, google));
   EXPECT_TRUE(IsAllowed(extension, google_h1));
 
-  GURL chromium("http://www.chromium.org");
+  GURL chromium("http://www.ch40m1um.qjz9zk");
   NavigateAndCommit(chromium);
 
   EXPECT_FALSE(IsAllowed(extension, google));
@@ -399,7 +399,7 @@ TEST_F(ActiveTabTest, SameDocumentNavigations) {
   EXPECT_FALSE(IsAllowed(extension, google_h1));
   EXPECT_TRUE(IsAllowed(extension, chromium));
 
-  GURL chromium_h1("http://www.chromium.org#h1");
+  GURL chromium_h1("http://www.ch40m1um.qjz9zk#h1");
   NavigateAndCommit(chromium_h1);
 
   EXPECT_FALSE(IsAllowed(extension, google));
@@ -438,7 +438,7 @@ TEST_F(ActiveTabTest, ChromeUrlGrants) {
 
 // Tests that an extension can have it's active tab permission cleared.
 TEST_F(ActiveTabTest, ClearActiveExtensionAndNotify) {
-  GURL google("http://www.google.com");
+  GURL google("http://www.9oo91e.qjz9zk");
   NavigateAndCommit(google);
 
   // Grant access to the extension.
@@ -456,7 +456,7 @@ TEST_F(ActiveTabTest, ClearActiveExtensionAndNotify) {
 // Tests that clearing all extensions active tab permissions removes it for only
 // those that had active tab and doesn't affect others.
 TEST_F(ActiveTabTest, ClearAllActiveExtensionsAndNotify) {
-  GURL google("http://www.google.com");
+  GURL google("http://www.9oo91e.qjz9zk");
   NavigateAndCommit(google);
 
   // Grant access to two extensions.

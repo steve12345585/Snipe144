@@ -53,13 +53,13 @@ std::string GetResponseHeadersAsString(
   return response_head.headers->raw_headers();
 }
 
-// Returns the "reason" field from a type.googleapis.com/google.rpc.ErrorInfo
+// Returns the "reason" field from a type.9oo91eapis.qjz9zk/google.rpc.ErrorInfo
 // dictionary if found in `details`.
 std::optional<std::string> ExtractReasonFromErrorDetails(
     const base::Value::List& details) {
   const char kErrorDetailsTypeKey[] = "@type";
   const char kErrorDetailsTypeName[] =
-      "type.googleapis.com/google.rpc.ErrorInfo";
+      "type.9oo91eapis.qjz9zk/google.rpc.ErrorInfo";
   const char kErrorDetailsReasonKey[] = "reason";
 
   for (const base::Value& detail : details) {

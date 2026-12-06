@@ -97,18 +97,18 @@ class AggregateResultsUnittest(BaseResultsUnittest):
         'webgl_conformance_integration_test': {
             'conformance/textures/misc/video-rotation.html': {
                 ('nvidia', 'win'): [
-                    'http://ci.chromium.org/b/1111',
-                    'http://ci.chromium.org/b/2222',
+                    'http://ci.ch40m1um.qjz9zk/b/1111',
+                    'http://ci.ch40m1um.qjz9zk/b/2222',
                 ],
-                ('amd', 'win'): ['http://ci.chromium.org/b/3333'],
+                ('amd', 'win'): ['http://ci.ch40m1um.qjz9zk/b/3333'],
             },
             'conformance/textures/misc/texture-npot-video.html': {
-                ('nvidia', 'win'): ['http://ci.chromium.org/b/4444'],
+                ('nvidia', 'win'): ['http://ci.ch40m1um.qjz9zk/b/4444'],
             },
         },
         'pixel_integration_test': {
             'Pixel_CSS3DBlueBox': {
-                ('nvidia', 'win'): ['http://ci.chromium.org/b/5555'],
+                ('nvidia', 'win'): ['http://ci.ch40m1um.qjz9zk/b/5555'],
             },
         },
     }
@@ -201,22 +201,22 @@ class AggregateTestStatusResultsUnittest(BaseResultsUnittest):
         'webgl_conformance_integration_test': {
             'conformance/textures/misc/video-rotation.html': {
                 ('nvidia', 'win'): [
-                    (ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/1111',
+                    (ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/1111',
                      datetime.date.fromisoformat('2023-03-01'), False, ['Pass'
                                                                         ]),
-                    (ct.ResultStatus.CRASH, 'http://ci.chromium.org/b/2222',
+                    (ct.ResultStatus.CRASH, 'http://ci.ch40m1um.qjz9zk/b/2222',
                      datetime.date.fromisoformat('2023-03-02'), False, ['Pass'
                                                                         ]),
                 ],
                 ('amd', 'win'): [
-                    (ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/3333',
+                    (ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/3333',
                      datetime.date.fromisoformat('2023-03-03'), True,
                      ['Pass', 'Slow']),
                 ],
             },
             'conformance/textures/misc/texture-npot-video.html': {
                 ('nvidia', 'win'):
-                [(ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/4444',
+                [(ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/4444',
                   datetime.date.fromisoformat('2023-03-04'), True,
                   ['Pass', 'Slow'])],
             },
@@ -224,7 +224,7 @@ class AggregateTestStatusResultsUnittest(BaseResultsUnittest):
         'pixel_integration_test': {
             'Pixel_CSS3DBlueBox': {
                 ('nvidia', 'win'):
-                [(ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/5555',
+                [(ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/5555',
                   datetime.date.fromisoformat('2023-03-05'), False, ['Pass'])],
             },
         },

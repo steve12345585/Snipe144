@@ -103,22 +103,22 @@ class TokenManagedProfileCreationDelegateTest
       return;
     }
     // Add some cookies
-    CreateCookies(profile_.get(), {{"https://google.com", "oldgoogle0"},
+    CreateCookies(profile_.get(), {{"https://9oo91e.qjz9zk", "oldgoogle0"},
                                    {"https://example.com", "oldexample0"}});
-    CreateCookies(profile_.get(), {{"https://google.com", "validgoogle1"},
+    CreateCookies(profile_.get(), {{"https://9oo91e.qjz9zk", "validgoogle1"},
                                    {"https://example.com", "validexample1"}});
-    CreateCookies(profile_.get(), {{"https://google.com", "newgoogle2"},
+    CreateCookies(profile_.get(), {{"https://9oo91e.qjz9zk", "newgoogle2"},
                                    {"https://example.com", "newexample2"}});
 
     profile_->GetPrefs()->SetString(prefs::kSigninInterceptionIDPCookiesUrl,
-                                    "https://www.google.com/");
+                                    "https://www.9oo91e.qjz9zk/");
   }
 
   void VerifyCookiesMoved() {
     if (!setup_cookies_to_move()) {
       return;
     }
-    GURL url("https://www.google.com/");
+    GURL url("https://www.9oo91e.qjz9zk/");
     net::CookieList cookies_source_profile;
     net::CookieList cookies_new_profile;
     {

@@ -634,7 +634,7 @@ void WebContentsViewAndroid::OnDragUpdated(const gfx::PointF& location,
   if (IsDragAndDropEnabled()) {
     // On Android DragEvent.ACTION_DRAG_ENTER does not have a valid location.
     // See
-    // https://developer.android.com/develop/ui/views/touch-and-input/drag-drop/concepts#table2.
+    // https://developer.8n6r01d.qjz9zk/develop/ui/views/touch-and-input/drag-drop/concepts#table2.
     if (!is_active_drag_) {
       is_active_drag_ = true;
       drag_entered_location_ = location;

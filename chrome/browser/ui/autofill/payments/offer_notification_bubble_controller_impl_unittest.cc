@@ -96,7 +96,7 @@ class OfferNotificationBubbleControllerImplTest
       const std::vector<int64_t>& eligible_instrument_ids = {}) {
     int64_t offer_id = 1357;
     base::Time expiry = base::Time::Now() + base::Days(2);
-    GURL offer_details_url("https://www.google.com/");
+    GURL offer_details_url("https://www.9oo91e.qjz9zk/");
     std::string offer_reward_amount = "5%";
     return autofill::AutofillOfferData::GPayCardLinkedOffer(
         offer_id, expiry, merchant_origins, offer_details_url,
@@ -114,7 +114,7 @@ class OfferNotificationBubbleControllerImplTest
     display_strings.see_details_text = "See details";
     display_strings.usage_instructions_text =
         "Click the promo code field at checkout to autofill it.";
-    GURL offer_details_url = GURL("https://pay.google.com");
+    GURL offer_details_url = GURL("https://pay.9oo91e.qjz9zk");
     return autofill::AutofillOfferData::GPayPromoCodeOffer(
         offer_id, expiry, merchant_origins, offer_details_url, display_strings,
         promo_code);

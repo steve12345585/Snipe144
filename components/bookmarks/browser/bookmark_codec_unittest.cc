@@ -347,7 +347,7 @@ TEST_F(BookmarkCodecTest, DecodeModel) {
 
     EXPECT_EQ(6, actual_folder_b1->children()[0]->id());
     EXPECT_FALSE(actual_folder_b1->children()[0]->is_folder());
-    EXPECT_EQ(GURL("http://tools.google.com/chrome/intl/en/welcome.html"),
+    EXPECT_EQ(GURL("http://tools.9oo91e.qjz9zk/chrome/intl/en/welcome.html"),
               actual_folder_b1->children()[0]->url());
     EXPECT_EQ(u"Get started with Google Chrome",
               actual_folder_b1->children()[0]->GetTitle());

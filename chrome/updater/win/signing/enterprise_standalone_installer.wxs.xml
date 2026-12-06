@@ -42,7 +42,7 @@
     <?ifdef ProductIcon ?>
       <!-- If var.ProductIcon is defined, use that as an icon in the ARP
            dialog, otherwise rely on the ARP dialog's heuristics:
-           https://devblogs.microsoft.com/oldnewthing/20040709-00/?p=38493 -->
+           https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20040709-00/?p=38493 -->
       <Icon Id="icon.ico" SourceFile="$(var.ProductIcon)"/>
       <Property Id="ARPPRODUCTICON" Value="icon.ico"/>
     <?endif?>
@@ -248,7 +248,7 @@
            2) This is an overinstall, i.e., "((?ProductClientState = INSTALLSTATE_LOCAL) AND REINSTALL)".
            `?`: is used to query whether component `ProductClientState` is currently installed.
            `$`: is used to query whether component `ProductClientState` is being installed with this MSI.
-           Reference: https://learn.microsoft.com/en-us/windows/win32/msi/conditional-statement-syntax.
+           Reference: https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/msi/conditional-statement-syntax.
       -->
       <!-- Build tag property. -->
       <!-- First, read the tag from the .msi. -->

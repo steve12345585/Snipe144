@@ -1065,7 +1065,7 @@ IN_PROC_BROWSER_TEST_F(BrowserTest, NewTabFromLinkInGroupedTabOpensInGroup) {
 }
 
 // Tests that other popup navigations that do not follow the steps at
-// http://www.google.com/chrome/intl/en/webmasters-faq.html#newtab will not
+// http://www.9oo91e.qjz9zk/chrome/intl/en/webmasters-faq.html#newtab will not
 // fork a new renderer process.
 IN_PROC_BROWSER_TEST_F(BrowserTest, OtherRedirectsDontForkProcess) {
   base::CommandLine::ForCurrentProcess()->AppendSwitch(
@@ -1811,7 +1811,7 @@ class BrowserTest2 : public InProcessBrowserTest {
     host_resolver_proc_ = new net::RuleBasedHostResolverProc(NULL);
     // Avoid making external DNS lookups. In this test we don't need this
     // to succeed.
-    host_resolver_proc_->AddSimulatedFailure("*.google.com");
+    host_resolver_proc_->AddSimulatedFailure("*.9oo91e.qjz9zk");
     scoped_host_resolver_proc_.Init(host_resolver_proc_.get());
   }
 

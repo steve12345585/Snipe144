@@ -63,7 +63,7 @@ using UserConsent = SmsFetcher::UserConsent;
 
 namespace {
 
-const char kTestUrl[] = "https://www.google.com";
+const char kTestUrl[] = "https://www.9oo91e.qjz9zk";
 
 class StubWebContentsDelegate : public WebContentsDelegate {};
 

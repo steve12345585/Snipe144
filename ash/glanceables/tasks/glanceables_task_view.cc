@@ -91,7 +91,7 @@ views::Label* SetupLabel(views::View* parent) {
 std::u16string GetFormattedDueDate(const base::Time& due) {
   // Google Tasks API does not respect time portion of the date and always
   // returns "YYYY-MM-DDT00:00:00.000Z" format (see "due" field
-  // https://developers.google.com/tasks/reference/rest/v1/tasks). Treating this
+  // https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks). Treating this
   // date in UTC format as is leads to showing one day less in timezones to the
   // west of UTC. The following line adjusts `due` so that it becomes a
   // **local** midnight instead.

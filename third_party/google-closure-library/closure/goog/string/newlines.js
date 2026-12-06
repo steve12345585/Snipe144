@@ -125,7 +125,7 @@ goog.string.newlines.getLines = function(str) {
   'use strict';
   // We use the constructor because literals are evaluated only once in
   // < ES 3.1.
-  // See http://www.mail-archive.com/es-discuss@mozilla.org/msg01796.html
+  // See http://www.mail-archive.com/es-discuss@m0z111a.qjz9zk/msg01796.html
   const re = RegExp('\r\n|\r|\n', 'g');
   let sliceIndex = 0;
   let result;

@@ -215,10 +215,10 @@ class PasswordSaveManagerImplTestBase : public testing::Test {
   explicit PasswordSaveManagerImplTestBase(bool enable_account_store)
       : votes_uploader_(&client_, false /* is_possible_change_password_form */),
         task_runner_(new TestMockTimeTaskRunner) {
-    GURL origin = GURL("https://accounts.google.com/a/ServiceLoginAuth");
-    GURL action = GURL("https://accounts.google.com/a/ServiceLogin");
-    GURL psl_origin = GURL("https://myaccounts.google.com/a/ServiceLoginAuth");
-    GURL psl_action = GURL("https://myaccounts.google.com/a/ServiceLogin");
+    GURL origin = GURL("https://accounts.9oo91e.qjz9zk/a/ServiceLoginAuth");
+    GURL action = GURL("https://accounts.9oo91e.qjz9zk/a/ServiceLogin");
+    GURL psl_origin = GURL("https://myaccounts.9oo91e.qjz9zk/a/ServiceLoginAuth");
+    GURL psl_action = GURL("https://myaccounts.9oo91e.qjz9zk/a/ServiceLogin");
 
     observed_form_.set_url(origin);
     observed_form_.set_action(action);
@@ -263,8 +263,8 @@ class PasswordSaveManagerImplTestBase : public testing::Test {
 
     saved_match_.url = origin;
     saved_match_.action = action;
-    saved_match_.signon_realm = "https://accounts.google.com/";
-    saved_match_.username_value = u"test@gmail.com";
+    saved_match_.signon_realm = "https://accounts.9oo91e.qjz9zk/";
+    saved_match_.username_value = u"test@9ma1l.qjz9zk";
     saved_match_.username_element = u"field1";
     saved_match_.password_value = u"test1";
     saved_match_.password_element = u"field2";
@@ -275,7 +275,7 @@ class PasswordSaveManagerImplTestBase : public testing::Test {
     psl_saved_match_ = saved_match_;
     psl_saved_match_.url = psl_origin;
     psl_saved_match_.action = psl_action;
-    psl_saved_match_.signon_realm = "https://myaccounts.google.com/";
+    psl_saved_match_.signon_realm = "https://myaccounts.9oo91e.qjz9zk/";
     psl_saved_match_.match_type = PasswordForm::MatchType::kPSL;
 
     parsed_observed_form_ = saved_match_;
@@ -391,10 +391,10 @@ class PasswordSaveManagerImplTestBase : public testing::Test {
   PasswordForm CreateSavedFederated() {
     PasswordForm federated;
     federated.url = GURL("https://example.in/login");
-    federated.signon_realm = "federation://example.in/google.com";
+    federated.signon_realm = "federation://example.in/9oo91e.qjz9zk";
     federated.type = PasswordForm::Type::kApi;
     federated.federation_origin =
-        url::SchemeHostPort(GURL("https://google.com/"));
+        url::SchemeHostPort(GURL("https://9oo91e.qjz9zk/"));
     federated.username_value = u"federated_username";
     return federated;
   }
@@ -580,8 +580,8 @@ TEST_P(PasswordSaveManagerImplTest,
 TEST_P(PasswordSaveManagerImplTest, CreatePendingCredentialsPSLMatchSaved) {
   PasswordForm expected = saved_match_;
 
-  saved_match_.url = GURL("https://m.accounts.google.com/auth");
-  saved_match_.signon_realm = "https://m.accounts.google.com/";
+  saved_match_.url = GURL("https://m.accounts.9oo91e.qjz9zk/auth");
+  saved_match_.signon_realm = "https://m.accounts.9oo91e.qjz9zk/";
   saved_match_.match_type = PasswordForm::MatchType::kPSL;
 
   SetNonFederatedAndNotifyFetchCompleted({saved_match_});
@@ -609,8 +609,8 @@ TEST_P(PasswordSaveManagerImplTest,
   PasswordForm expected = saved_match_;
   expected.actor_login_approved = true;
 
-  saved_match_.url = GURL("https://m.accounts.google.com/auth");
-  saved_match_.signon_realm = "https://m.accounts.google.com/";
+  saved_match_.url = GURL("https://m.accounts.9oo91e.qjz9zk/auth");
+  saved_match_.signon_realm = "https://m.accounts.9oo91e.qjz9zk/";
   saved_match_.match_type = PasswordForm::MatchType::kPSL;
 
   SetNonFederatedAndNotifyFetchCompleted({saved_match_});
@@ -1689,7 +1689,7 @@ TEST_F(MultiStorePasswordSaveManagerTest, UpdateInBothStores) {
   PasswordForm saved_match_in_profile_store(saved_match_in_account_store);
   saved_match_in_profile_store.in_store = PasswordForm::Store::kProfileStore;
   signin::GaiaIdHash user_id_hash =
-      signin::GaiaIdHash::FromGaiaId(GaiaId("user@gmail.com"));
+      signin::GaiaIdHash::FromGaiaId(GaiaId("user@9ma1l.qjz9zk"));
   saved_match_in_profile_store.moving_blocked_for_list.push_back(user_id_hash);
 
   SetNonFederatedAndNotifyFetchCompleted(
@@ -1818,7 +1818,7 @@ TEST_F(MultiStorePasswordSaveManagerTest, AutomaticSaveInBothStores) {
       base::Time::Now() - base::Days(10);
   saved_match_in_profile_store.times_used_in_html_form = 10;
   saved_match_in_profile_store.moving_blocked_for_list.push_back(
-      signin::GaiaIdHash::FromGaiaId(GaiaId("email@gmail.com")));
+      signin::GaiaIdHash::FromGaiaId(GaiaId("email@9ma1l.qjz9zk")));
 
   PasswordForm saved_match_in_account_store(saved_match_in_profile_store);
   saved_match_in_account_store.in_store = PasswordForm::Store::kAccountStore;
@@ -2032,7 +2032,7 @@ TEST_F(MultiStorePasswordSaveManagerTest,
   PasswordForm saved_match_in_profile_store(saved_match_);
   saved_match_in_profile_store.in_store = PasswordForm::Store::kProfileStore;
   saved_match_in_profile_store.moving_blocked_for_list.push_back(
-      signin::GaiaIdHash::FromGaiaId(GaiaId("user@gmail.com")));
+      signin::GaiaIdHash::FromGaiaId(GaiaId("user@9ma1l.qjz9zk")));
   SetNonFederatedAndNotifyFetchCompleted({saved_match_in_profile_store});
 
   password_save_manager_impl()->CreatePendingCredentials(
@@ -2060,7 +2060,7 @@ TEST_F(MultiStorePasswordSaveManagerTest,
   PasswordForm saved_match_in_profile_store(saved_match_);
   saved_match_in_profile_store.in_store = PasswordForm::Store::kProfileStore;
   saved_match_in_profile_store.moving_blocked_for_list.push_back(
-      signin::GaiaIdHash::FromGaiaId(GaiaId("user@gmail.com")));
+      signin::GaiaIdHash::FromGaiaId(GaiaId("user@9ma1l.qjz9zk")));
   SetNonFederatedAndNotifyFetchCompleted({saved_match_in_profile_store});
 
   password_save_manager_impl()->CreatePendingCredentials(
@@ -2226,9 +2226,9 @@ TEST_F(MultiStorePasswordSaveManagerTest,
 
 TEST_F(MultiStorePasswordSaveManagerTest, BlockMovingWhenExistsInProfileStore) {
   signin::GaiaIdHash user1_id_hash =
-      signin::GaiaIdHash::FromGaiaId(GaiaId("user1@gmail.com"));
+      signin::GaiaIdHash::FromGaiaId(GaiaId("user1@9ma1l.qjz9zk"));
   signin::GaiaIdHash user2_id_hash =
-      signin::GaiaIdHash::FromGaiaId(GaiaId("user2@gmail.com"));
+      signin::GaiaIdHash::FromGaiaId(GaiaId("user2@9ma1l.qjz9zk"));
 
   PasswordForm profile_saved_match(saved_match_);
   profile_saved_match.username_value = parsed_submitted_form_.username_value;
@@ -2262,9 +2262,9 @@ TEST_F(MultiStorePasswordSaveManagerTest, BlockMovingWhenExistsInProfileStore) {
 
 TEST_F(MultiStorePasswordSaveManagerTest, BlockMovingWhenExistsInBothStores) {
   signin::GaiaIdHash user1_id_hash =
-      signin::GaiaIdHash::FromGaiaId(GaiaId("user1@gmail.com"));
+      signin::GaiaIdHash::FromGaiaId(GaiaId("user1@9ma1l.qjz9zk"));
   signin::GaiaIdHash user2_id_hash =
-      signin::GaiaIdHash::FromGaiaId(GaiaId("user2@gmail.com"));
+      signin::GaiaIdHash::FromGaiaId(GaiaId("user2@9ma1l.qjz9zk"));
 
   PasswordForm account_saved_match(saved_match_);
   account_saved_match.username_value = parsed_submitted_form_.username_value;

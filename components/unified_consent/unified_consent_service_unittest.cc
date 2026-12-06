@@ -100,7 +100,7 @@ class UnifiedConsentServiceTest : public testing::Test {
 
   void SignIn(signin::ConsentLevel consent_level) {
     CoreAccountInfo account_info = identity_test_environment_.SetPrimaryAccount(
-        "testaccount@gmail.com", consent_level);
+        "testaccount@9ma1l.qjz9zk", consent_level);
     sync_service_.SetSignedIn(consent_level, account_info);
   }
 

@@ -47,10 +47,10 @@ struct ShortcutsDatabaseTestInfo {
   int number_of_hits;
 };
 auto shortcut_test_db = std::to_array<ShortcutsDatabaseTestInfo>({
-    {"BD85DBA2-8C29-49F9-84AE-48E1E90880DF", "goog", "www.google.com",
-     "http://www.google.com/", AutocompleteMatch::DocumentType::NONE, "Google",
+    {"BD85DBA2-8C29-49F9-84AE-48E1E90880DF", "goog", "www.9oo91e.qjz9zk",
+     "http://www.9oo91e.qjz9zk/", AutocompleteMatch::DocumentType::NONE, "Google",
      "0,1,4,0", "Google", "0,1", ui::PAGE_TRANSITION_GENERATED,
-     AutocompleteMatchType::SEARCH_HISTORY, "google.com", 1, 100},
+     AutocompleteMatchType::SEARCH_HISTORY, "9oo91e.qjz9zk", 1, 100},
     {"BD85DBA2-8C29-49F9-84AE-48E1E90880E0", "slash", "slashdot.org",
      "http://slashdot.org/", AutocompleteMatch::DocumentType::NONE,
      "slashdot.org", "0,1", "Slashdot - News for nerds, stuff that matters",

@@ -209,15 +209,15 @@ TEST_F(CSPInfoUnitTest, ObjectSrcRequirements) {
       {ManifestVersion::kMV3, "script-src 'self'; object-src 'none'"},
       {ManifestVersion::kMV3,
        ("script-src 'self'; object-src 'self'; frame-src 'self'; default-src "
-        "https://google.com")},
+        "https://9oo91e.qjz9zk")},
       // Even though the object-src in the example below is effectively
-      // https://google.com (because it falls back to the default-src), we
+      // https://9oo91e.qjz9zk (because it falls back to the default-src), we
       // still allow it so that developers don't need to explicitly specify an
       // object-src just because they specified a default-src. The minimum CSP
       // (which includes `object-src 'self'`) still kicks in and prevents any
       // insecure use.
       {ManifestVersion::kMV3,
-       "script-src 'self'; default-src https://google.com"},
+       "script-src 'self'; default-src https://9oo91e.qjz9zk"},
 
       // In Manifest V2, object-src must be specified (if it's omitted, we add
       // it; see `kWarningTestcases` below).
@@ -228,12 +228,12 @@ TEST_F(CSPInfoUnitTest, ObjectSrcRequirements) {
       {ManifestVersion::kMV2, "script-src 'self'; object-src 'none';"},
       {ManifestVersion::kMV2,
        ("script-src 'self'; object-src 'self'; frame-src 'self'; default-src "
-        "https://google.com;")},
+        "https://9oo91e.qjz9zk;")},
       // Manifest V2 allows (secure) remote object-src specifications.
       {ManifestVersion::kMV2,
-       "script-src 'self'; object-src https://google.com;"},
+       "script-src 'self'; object-src https://9oo91e.qjz9zk;"},
       {ManifestVersion::kMV2,
-       "script-src 'self'; default-src https://google.com;"},
+       "script-src 'self'; default-src https://9oo91e.qjz9zk;"},
   };
 
   for (const auto& testcase : kPassingTestcases) {
@@ -253,8 +253,8 @@ TEST_F(CSPInfoUnitTest, ObjectSrcRequirements) {
       // If an object-src *is* specified, it must be secure and must not allow
       // remotely-hosted code (in MV3).
       {ManifestVersion::kMV3,
-       "script-src 'self'; object-src https://google.com",
-       "*Insecure CSP value \"https://google.com\" in directive 'object-src'."},
+       "script-src 'self'; object-src https://9oo91e.qjz9zk",
+       "*Insecure CSP value \"https://9oo91e.qjz9zk\" in directive 'object-src'."},
   };
 
   for (const auto& testcase : kFailingTestcases) {
@@ -278,9 +278,9 @@ TEST_F(CSPInfoUnitTest, ObjectSrcRequirements) {
        "script-src 'self'; object-src 'self';"},
       // Similarly, if an insecure (e.g. http) object-src is provided, we simply
       // ignore it.
-      {ManifestVersion::kMV2, "script-src 'self'; object-src http://google.com",
+      {ManifestVersion::kMV2, "script-src 'self'; object-src http://9oo91e.qjz9zk",
        ("'content_security_policy': Ignored insecure CSP value "
-        "\"http://google.com\" in directive 'object-src'."),
+        "\"http://9oo91e.qjz9zk\" in directive 'object-src'."),
        "script-src 'self'; object-src;"}};
 
   for (const auto& testcase : kWarningTestcases) {
@@ -320,7 +320,7 @@ TEST_F(CSPInfoUnitTest, CSPDictionary_Sandbox) {
   ScopedCurrentChannel channel(version_info::Channel::UNKNOWN);
 
   const char kCustomSandboxedCSP[] =
-      "sandbox; script-src https://www.google.com";
+      "sandbox; script-src https://www.9oo91e.qjz9zk";
   const char kCustomExtensionPagesCSP[] = "script-src; object-src;";
 
   struct {

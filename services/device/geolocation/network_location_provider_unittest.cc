@@ -319,7 +319,7 @@ TEST_F(GeolocationNetworkProviderTest, NonEmptyApiKey) {
       test_url_loader_factory_.pending_requests()->back().request.url;
 
   std::string expected_url =
-      "https://www.googleapis.com/geolocation/v1/geolocate?key=";
+      "https://www.9oo91eapis.qjz9zk/geolocation/v1/geolocate?key=";
   expected_url.append(kTestGeolocationApiKey);
 
   EXPECT_EQ(request_url.spec(), expected_url);
@@ -461,7 +461,7 @@ TEST_F(GeolocationNetworkProviderTest, MultipleWifiScansComplete) {
     EXPECT_EQ("Network error. Check DevTools console for more information.",
               error.error_message);
     EXPECT_EQ(
-        "Network location provider at 'https://www.googleapis.com/' : "
+        "Network location provider at 'https://www.9oo91eapis.qjz9zk/' : "
         "ERR_FAILED.",
         error.error_technical);
   }
@@ -569,7 +569,7 @@ TEST_F(GeolocationNetworkProviderTest, NetworkRequestServiceBadRequest) {
       "console for more information.",
       error.error_message);
   EXPECT_EQ(
-      "Network location provider at 'https://www.googleapis.com/' : Returned "
+      "Network location provider at 'https://www.9oo91eapis.qjz9zk/' : Returned "
       "error code 400.",
       error.error_technical);
 }

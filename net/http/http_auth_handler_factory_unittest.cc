@@ -66,7 +66,7 @@ TEST(HttpAuthHandlerFactoryTest, RegistryFactory) {
   SSLInfo null_ssl_info;
   HttpAuthHandlerRegistryFactory registry_factory(
       /*http_auth_preferences=*/nullptr);
-  url::SchemeHostPort scheme_host_port(GURL("https://www.google.com"));
+  url::SchemeHostPort scheme_host_port(GURL("https://www.9oo91e.qjz9zk"));
   const int kBasicReturnCode = -1;
   auto mock_factory_basic =
       std::make_unique<MockHttpAuthHandlerFactory>(kBasicReturnCode);

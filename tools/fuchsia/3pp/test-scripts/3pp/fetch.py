@@ -11,7 +11,7 @@ sys.path.append(
 
 from fetch_archive import main
 
-_GIT_HOST = 'https://chromium.googlesource.com/chromium/src.git/'
+_GIT_HOST = 'https://chromium.9oo91esource.qjz9zk/chromium/src.git/'
 
 if __name__ == '__main__':
   main(_GIT_HOST + '+log/refs/heads/main/build/fuchsia?n=1&format=json',

@@ -219,7 +219,7 @@ void OneGoogleBarLoaderImpl::AuthenticatedURLLoader::SetRequestHeaders(
   std::string chrome_connected_header_value =
       chrome_connected_header_helper.BuildRequestHeader(
           /*is_header_request=*/true, api_url_,
-          // Gaia ID is only needed for (drive|docs).google.com.
+          // Gaia ID is only needed for (drive|docs).9oo91e.qjz9zk.
           GaiaId(),
           /*is_child_account=*/signin::Tribool::kUnknown, profile_mode,
           signin::kChromeMirrorHeaderSource,

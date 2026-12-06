@@ -12,6 +12,11 @@
 #include "chrome/browser/ui/webui/favicon_source.h"
 #include "chrome/grit/branded_strings.h"
 #include "chrome/grit/generated_resources.h"
+
+// Unbranded builds omit Google-only "Chrome history" sidebar label.
+#ifndef IDS_HISTORY_HISTORY_MENU_ITEM
+#define IDS_HISTORY_HISTORY_MENU_ITEM IDS_HISTORY_MENU
+#endif
 #include "chrome/grit/history_resources.h"
 #include "chrome/grit/history_resources_map.h"
 #include "chrome/grit/locale_settings.h"

@@ -45,7 +45,7 @@ constexpr char kGooglePhotosPhotosFullResponse[] =
     "      \"filename\": \"photoName.png\","
     "      \"creationTimestamp\": \"2021-12-31T07:07:07.000Z\","
     "      \"photo\": {"
-    "         \"servingUrl\": \"https://www.google.com/\""
+    "         \"servingUrl\": \"https://www.9oo91e.qjz9zk/\""
     "      },"
     "      \"locationFeature\": {"
     "         \"name\": [ {"
@@ -66,7 +66,7 @@ constexpr char kGooglePhotosPhotosSingleItemResponse[] =
     "      \"filename\": \"photoName.png\","
     "      \"creationTimestamp\": \"2021-12-31T07:07:07.000Z\","
     "      \"photo\": {"
-    "         \"servingUrl\": \"https://www.google.com/\""
+    "         \"servingUrl\": \"https://www.9oo91e.qjz9zk/\""
     "      },"
     "      \"locationFeature\": {"
     "         \"name\": [ {"
@@ -82,7 +82,7 @@ constexpr char kGooglePhotosAlbumsFullResponse[] =
     "      \"collectionId\": {"
     "         \"mediaKey\": \"albumId\""
     "      },"
-    "      \"coverItemServingUrl\": \"https://www.google.com/\","
+    "      \"coverItemServingUrl\": \"https://www.9oo91e.qjz9zk/\","
     "      \"name\": \"title\","
     "      \"numPhotos\": \"1\","
     "      \"latestModificationTimestamp\": \"2021-12-31T07:07:07.000Z\""
@@ -300,7 +300,7 @@ TEST_F(GooglePhotosPhotosFetcherTest, ParsePhotosValidPhoto) {
   auto valid_photos_vector = std::vector<GooglePhotosPhotoPtr>();
   valid_photos_vector.push_back(GooglePhotosPhoto::New(
       "photoId", "dedupKey", "photoName", u"Friday, December 31, 2021",
-      GURL("https://www.google.com/"), "home"));
+      GURL("https://www.9oo91e.qjz9zk/"), "home"));
   auto response = JsonToDict(kGooglePhotosPhotosFullResponse);
   auto result = FetchGooglePhotosPhotosResponse::New(
       mojo::Clone(valid_photos_vector), kGooglePhotosResumeToken);
@@ -327,7 +327,7 @@ TEST_F(GooglePhotosPhotosFetcherTest, ParsePhotosValidPhoto) {
       std::vector<GooglePhotosPhotoPtr>();
   valid_photos_vector_without_dedup_key.push_back(GooglePhotosPhoto::New(
       "photoId", std::nullopt, "photoName", u"Friday, December 31, 2021",
-      GURL("https://www.google.com/"), "home"));
+      GURL("https://www.9oo91e.qjz9zk/"), "home"));
   response.RemoveByDottedPath("item.dedupKey");
   result = FetchGooglePhotosPhotosResponse::New(
       mojo::Clone(valid_photos_vector_without_dedup_key), std::nullopt);
@@ -341,7 +341,7 @@ TEST_F(GooglePhotosPhotosFetcherTest, ParsePhotosValidPhoto) {
       std::vector<GooglePhotosPhotoPtr>();
   valid_photos_vector_without_location.push_back(GooglePhotosPhoto::New(
       "photoId", std::nullopt, "photoName", u"Friday, December 31, 2021",
-      GURL("https://www.google.com/"), std::nullopt));
+      GURL("https://www.9oo91e.qjz9zk/"), std::nullopt));
   auto* name_list = response.FindListByDottedPath("item.locationFeature.name");
   EXPECT_FALSE(name_list->empty());
   name_list->clear();
@@ -432,7 +432,7 @@ TEST_F(GooglePhotosAlbumsFetcherTest, ParseAlbumsValidAlbum) {
   EXPECT_TRUE(
       base::Time::FromUTCString("2021-12-31T07:07:07.000Z", &timestamp));
   valid_albums_vector.push_back(GooglePhotosAlbum::New(
-      "albumId", "title", 1, GURL("https://www.google.com/"), timestamp,
+      "albumId", "title", 1, GURL("https://www.9oo91e.qjz9zk/"), timestamp,
       /*is_shared=*/false));
   auto result = FetchGooglePhotosAlbumsResponse::New(
       mojo::Clone(valid_albums_vector), kGooglePhotosResumeToken);

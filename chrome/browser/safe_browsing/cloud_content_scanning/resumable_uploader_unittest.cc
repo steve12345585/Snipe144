@@ -37,7 +37,7 @@
 namespace safe_browsing {
 
 constexpr char kUploadUrl[] =
-    "http://uploads.google.com?upload_id=ABC&upload_protocol=resumable";
+    "http://uploads.9oo91e.qjz9zk?upload_id=ABC&upload_protocol=resumable";
 
 using ::testing::_;
 
@@ -51,7 +51,7 @@ class MockResumableUploadRequest : public ResumableUploadRequest {
       ResumableUploadRequest::ContentUploadedCallback content_uploaded_callback,
       bool force_sync_upload)
       : ResumableUploadRequest(url_loader_factory,
-                               GURL("https://google.com"),
+                               GURL("https://9oo91e.qjz9zk"),
                                "metadata",
                                get_data_result,
                                path,
@@ -71,7 +71,7 @@ class MockResumableUploadRequest : public ResumableUploadRequest {
       ResumableUploadRequest::ContentUploadedCallback content_uploaded_callback,
       bool force_sync_upload)
       : ResumableUploadRequest(url_loader_factory,
-                               GURL("https://google.com"),
+                               GURL("https://9oo91e.qjz9zk"),
                                "metadata",
                                get_data_result,
                                std::move(page_region),
@@ -307,7 +307,7 @@ TEST_P(ResumableUploadSendMetadataRequestTest, SendsCorrectRequest) {
   EXPECT_EQ(metadata_content_type, "application/json");
   EXPECT_EQ(method, "POST");
   EXPECT_EQ(body, "metadata\r\n");
-  EXPECT_EQ(url, GURL("https://google.com"));
+  EXPECT_EQ(url, GURL("https://9oo91e.qjz9zk"));
   EXPECT_EQ(mock_request->GetUploadInfo(), "Resumable - Pending");
 }
 
@@ -417,7 +417,7 @@ class ResumableUploadSendContentRequestTest
         return ResumableUploadRequest::CreateStringRequest(
             base::MakeRefCounted<network::WeakWrapperSharedURLLoaderFactory>(
                 &test_url_loader_factory_),
-            GURL("https://google.com"), "metadata", GetContent(), "DummySuffix",
+            GURL("https://9oo91e.qjz9zk"), "metadata", GetContent(), "DummySuffix",
             TRAFFIC_ANNOTATION_FOR_TESTS, std::move(verdict_received_callback),
             std::move(content_uploaded_callback), force_sync_upload);
     }
@@ -468,7 +468,7 @@ TEST_P(ResumableUploadSendContentRequestTest, HandlesSuccessfulContentScan) {
 
   test_url_loader_factory_.SetInterceptor(
       base::BindLambdaForTesting([&](const network::ResourceRequest& request) {
-        if (request.url == GURL("https://google.com")) {
+        if (request.url == GURL("https://9oo91e.qjz9zk")) {
           auto metadata_response_head =
               network::CreateURLResponseHead(net::HTTP_OK);
           metadata_response_head->headers->AddHeader("X-Goog-Upload-Status",
@@ -476,7 +476,7 @@ TEST_P(ResumableUploadSendContentRequestTest, HandlesSuccessfulContentScan) {
           metadata_response_head->headers->AddHeader("X-Goog-Upload-URL",
                                                      kUploadUrl);
           test_url_loader_factory_.AddResponse(
-              GURL("https://google.com"), std::move(metadata_response_head),
+              GURL("https://9oo91e.qjz9zk"), std::move(metadata_response_head),
               "metadata_response", network::URLLoaderCompletionStatus(net::OK));
         } else if (request.url == GURL(kUploadUrl)) {
           if (GetRequestType() == UploadRequestType::kString) {
@@ -542,7 +542,7 @@ TEST_P(ResumableUploadSendContentRequestTest, HandlesFileTooLarge) {
   test_url_loader_factory_.SetInterceptor(
       base::BindLambdaForTesting([&](const network::ResourceRequest& request) {
         // Return a response that asks for more data.
-        if (request.url == GURL("https://google.com")) {
+        if (request.url == GURL("https://9oo91e.qjz9zk")) {
           auto metadata_response_head =
               network::CreateURLResponseHead(net::HTTP_OK);
           metadata_response_head->headers->AddHeader("X-Goog-Upload-Status",
@@ -550,7 +550,7 @@ TEST_P(ResumableUploadSendContentRequestTest, HandlesFileTooLarge) {
           metadata_response_head->headers->AddHeader("X-Goog-Upload-URL",
                                                      kUploadUrl);
           test_url_loader_factory_.AddResponse(
-              GURL("https://google.com"), std::move(metadata_response_head),
+              GURL("https://9oo91e.qjz9zk"), std::move(metadata_response_head),
               "metadata_response", network::URLLoaderCompletionStatus(net::OK));
         } else {
           NOTREACHED();
@@ -587,7 +587,7 @@ TEST_P(ResumableUploadSendContentRequestTest, HandlesEncryptedFile) {
   test_url_loader_factory_.SetInterceptor(
       base::BindLambdaForTesting([&](const network::ResourceRequest& request) {
         // Return a response that asks for more data.
-        if (request.url == GURL("https://google.com")) {
+        if (request.url == GURL("https://9oo91e.qjz9zk")) {
           auto metadata_response_head =
               network::CreateURLResponseHead(net::HTTP_OK);
           metadata_response_head->headers->AddHeader("X-Goog-Upload-Status",
@@ -595,7 +595,7 @@ TEST_P(ResumableUploadSendContentRequestTest, HandlesEncryptedFile) {
           metadata_response_head->headers->AddHeader("X-Goog-Upload-URL",
                                                      kUploadUrl);
           test_url_loader_factory_.AddResponse(
-              GURL("https://google.com"), std::move(metadata_response_head),
+              GURL("https://9oo91e.qjz9zk"), std::move(metadata_response_head),
               "metadata_response", network::URLLoaderCompletionStatus(net::OK));
         } else {
           NOTREACHED();
@@ -633,7 +633,7 @@ TEST_P(ResumableUploadSendContentRequestTest, HandlesFailedContentScan) {
 
   test_url_loader_factory_.SetInterceptor(
       base::BindLambdaForTesting([&](const network::ResourceRequest& request) {
-        if (request.url == GURL("https://google.com")) {
+        if (request.url == GURL("https://9oo91e.qjz9zk")) {
           auto metadata_response_head =
               network::CreateURLResponseHead(net::HTTP_OK);
           metadata_response_head->headers->AddHeader("X-Goog-Upload-Status",
@@ -641,7 +641,7 @@ TEST_P(ResumableUploadSendContentRequestTest, HandlesFailedContentScan) {
           metadata_response_head->headers->AddHeader("X-Goog-Upload-URL",
                                                      kUploadUrl);
           test_url_loader_factory_.AddResponse(
-              GURL("https://google.com"), std::move(metadata_response_head),
+              GURL("https://9oo91e.qjz9zk"), std::move(metadata_response_head),
               "metadata_response", network::URLLoaderCompletionStatus(net::OK));
         } else if (request.url == GURL(kUploadUrl)) {
           if (GetRequestType() == UploadRequestType::kString) {
@@ -712,7 +712,7 @@ TEST_P(ResumableUploadSendContentRequestTest,
 
   test_url_loader_factory_.SetInterceptor(
       base::BindLambdaForTesting([&](const network::ResourceRequest& request) {
-        if (request.url == GURL("https://google.com")) {
+        if (request.url == GURL("https://9oo91e.qjz9zk")) {
           auto metadata_response_head =
               network::CreateURLResponseHead(net::HTTP_OK);
           metadata_response_head->headers->AddHeader("X-Goog-Upload-Status",
@@ -720,7 +720,7 @@ TEST_P(ResumableUploadSendContentRequestTest,
           metadata_response_head->headers->AddHeader("X-Goog-Upload-URL",
                                                      kUploadUrl);
           test_url_loader_factory_.AddResponse(
-              GURL("https://google.com"), std::move(metadata_response_head),
+              GURL("https://9oo91e.qjz9zk"), std::move(metadata_response_head),
               "metadata_response", network::URLLoaderCompletionStatus(net::OK));
         } else if (request.url == GURL(kUploadUrl)) {
           ASSERT_EQ(request.method, "POST");
@@ -855,7 +855,7 @@ TEST_P(ResumableUploadSendContentAsyncTest,
 
   test_url_loader_factory_.SetInterceptor(
       base::BindLambdaForTesting([&](const network::ResourceRequest& request) {
-        if (request.url == GURL("https://google.com")) {
+        if (request.url == GURL("https://9oo91e.qjz9zk")) {
           auto metadata_response_head =
               network::CreateURLResponseHead(get_upload_result().response_code);
           metadata_response_head->headers->AddHeader("X-Goog-Upload-Status",
@@ -866,7 +866,7 @@ TEST_P(ResumableUploadSendContentAsyncTest,
               "X-Goog-Upload-Header-Cep-Response",
               get_upload_result().intermediate_value);
           test_url_loader_factory_.AddResponse(
-              GURL("https://google.com"), std::move(metadata_response_head),
+              GURL("https://9oo91e.qjz9zk"), std::move(metadata_response_head),
               "metadata_response", network::URLLoaderCompletionStatus(net::OK));
         } else {
           EXPECT_EQ(request.url, GURL(kUploadUrl));

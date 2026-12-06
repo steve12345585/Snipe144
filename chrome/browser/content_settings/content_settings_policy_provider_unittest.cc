@@ -35,7 +35,7 @@ using ::testing::_;
 
 namespace content_settings {
 
-constexpr char kTestSubdomainPattern[] = "[*.]google.com";
+constexpr char kTestSubdomainPattern[] = "[*.]9oo91e.qjz9zk";
 
 class PolicyProviderTest : public testing::Test {
   content::BrowserTaskEnvironment task_environment_;
@@ -232,15 +232,15 @@ TEST_F(PolicyProviderTest, GettingManagedContentSettings) {
       profile.GetTestingPrefService();
 
   base::Value::List list;
-  list.Append("[*.]google.com");
+  list.Append("[*.]9oo91e.qjz9zk");
   prefs->SetManagedPref(prefs::kManagedImagesBlockedForUrls, std::move(list));
 
   PolicyProvider provider(prefs);
 
   ContentSettingsPattern yt_url_pattern =
-      ContentSettingsPattern::FromString("www.youtube.com");
-  GURL youtube_url("http://www.youtube.com");
-  GURL google_url("http://mail.google.com");
+      ContentSettingsPattern::FromString("www.y0u1ub3.qjz9zk");
+  GURL youtube_url("http://www.y0u1ub3.qjz9zk");
+  GURL google_url("http://mail.9oo91e.qjz9zk");
 
   EXPECT_EQ(CONTENT_SETTING_DEFAULT,
             TestUtils::GetContentSetting(&provider, youtube_url, youtube_url,
@@ -278,7 +278,7 @@ TEST_F(PolicyProviderTest, AutoSelectCertificateList) {
       profile.GetTestingPrefService();
 
   PolicyProvider provider(prefs);
-  GURL google_url("https://mail.google.com");
+  GURL google_url("https://mail.9oo91e.qjz9zk");
   // Tests the default setting for auto selecting certificates
   EXPECT_EQ(base::Value(),
             TestUtils::GetContentSettingValue(
@@ -287,13 +287,13 @@ TEST_F(PolicyProviderTest, AutoSelectCertificateList) {
 
   // Set the content settings pattern list for origins to auto select
   // certificates.
-  std::string pattern_str("\"pattern\":\"[*.]google.com\"");
+  std::string pattern_str("\"pattern\":\"[*.]9oo91e.qjz9zk\"");
   std::string filter_str("\"filter\":{\"ISSUER\":{\"CN\":\"issuer name\"}}");
   base::Value::List list;
   list.Append("{" + pattern_str + "," + filter_str + "}");
   prefs->SetManagedPref(prefs::kManagedAutoSelectCertificateForUrls,
                         std::move(list));
-  GURL youtube_url("https://www.youtube.com");
+  GURL youtube_url("https://www.y0u1ub3.qjz9zk");
   EXPECT_EQ(base::Value(),
             TestUtils::GetContentSettingValue(
                 &provider, youtube_url, youtube_url,
@@ -322,9 +322,9 @@ TEST_F(PolicyProviderTest, InvalidAutoSelectCertificateList) {
       profile.GetTestingPrefService();
 
   PolicyProvider provider(prefs);
-  GURL google_url("https://mail.google.com");
+  GURL google_url("https://mail.9oo91e.qjz9zk");
 
-  std::string pattern_str("\"pattern\":\"[*.]google.com\"");
+  std::string pattern_str("\"pattern\":\"[*.]9oo91e.qjz9zk\"");
   std::string filter_str("\"filter\":{\"ISSUER\":{\"CN\":\"issuer name\"}}");
 
   // Missing pattern should be rejected.

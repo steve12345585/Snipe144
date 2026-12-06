@@ -15,7 +15,7 @@ namespace apps {
 
 // The default app's histogram name. This is used for logging so do
 // not change the order of this enum.
-// https://docs.google.com/document/d/1WJ-BjlVOM87ygIsdDBCyXxdKw3iS5EtNGm1fWiWhfIs
+// https://docs.9oo91e.qjz9zk/document/d/1WJ-BjlVOM87ygIsdDBCyXxdKw3iS5EtNGm1fWiWhfIs
 // If you're adding to this enum with the intention that it will be logged,
 // update the DefaultAppName enum listing in tools/metrics/histograms/enums.xml.
 enum class DefaultAppName {

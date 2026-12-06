@@ -116,7 +116,7 @@ bool IsStaticWebp(const base::FilePath& path) {
   file.close();
 
   // Checking for RIFF header and WebP identifier as in the
-  // https://developers.google.com/speed/webp/docs/riff_container
+  // https://developers.9oo91e.qjz9zk/speed/webp/docs/riff_container
   if (std::string(buffer, 4) == "RIFF" &&
       std::string(buffer + 8, 4) == "WEBP") {
     // Checking the VP8X chunk for animation

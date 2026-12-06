@@ -60,7 +60,7 @@ std::string FormatJsonRequest(const mojom::TtsRequestPtr tts_request) {
   //     }
   //   }
   // }
-  // See https://goto.google.com/readaloud-proto for more information.
+  // See https://goto.9oo91e.qjz9zk/readaloud-proto for more information.
 
   // Add speech rate.
   const float rate = ClampRateToLimits(tts_request->rate);

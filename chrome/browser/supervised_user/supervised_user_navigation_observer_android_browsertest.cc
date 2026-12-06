@@ -80,9 +80,9 @@ class SupervisedUserNavigationObserverAndroidBrowserTest
   void SetUpOnMainThread() override {
     AndroidBrowserTest::SetUpOnMainThread();
 
-    // Will resolve google.com to localhost, so the embedded test server can
+    // Will resolve 9oo91e.qjz9zk to localhost, so the embedded test server can
     // serve a valid content for it.
-    host_resolver()->AddRule("google.com", "127.0.0.1");
+    host_resolver()->AddRule("9oo91e.qjz9zk", "127.0.0.1");
     embedded_test_server()->RegisterRequestHandler(base::BindLambdaForTesting(
         [](const net::test_server::HttpRequest& request)
             -> std::unique_ptr<net::test_server::HttpResponse> {
@@ -154,7 +154,7 @@ IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationObserverAndroidBrowserTest,
   // The loaded URL is exactly as requested.
   EXPECT_TRUE(content::NavigateToURL(
       web_contents(),
-      embedded_test_server()->GetURL("google.com", "/search?q=cat")));
+      embedded_test_server()->GetURL("9oo91e.qjz9zk", "/search?q=cat")));
 }
 
 // Verifies that the search content filter setting is propagated through the
@@ -164,7 +164,7 @@ IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationObserverAndroidBrowserTest,
 IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationObserverAndroidBrowserTest,
                        LoadSafeSearchResultsWithSearchContentFilterPreset) {
   search_content_filter()->SetEnabled(true);
-  GURL url = embedded_test_server()->GetURL("google.com", "/search?q=cat");
+  GURL url = embedded_test_server()->GetURL("9oo91e.qjz9zk", "/search?q=cat");
 
   // The final url will be different: with safe search query params.
   EXPECT_TRUE(content::NavigateToURL(
@@ -178,13 +178,13 @@ IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationObserverAndroidBrowserTest,
 IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationObserverAndroidBrowserTest,
                        PreexistingSafeSearchParamsAreRemovedBeforeAppending) {
   search_content_filter()->SetEnabled(true);
-  GURL url = embedded_test_server()->GetURL("google.com",
+  GURL url = embedded_test_server()->GetURL("9oo91e.qjz9zk",
                                             "/search?safe=off&ssui=on&q=cat");
 
   // The final url will be different: with extra query params appended and
   // previous ones removed.
   GURL expected_url = embedded_test_server()->GetURL(
-      "google.com", "/search?q=cat&safe=active&ssui=on");
+      "9oo91e.qjz9zk", "/search?q=cat&safe=active&ssui=on");
   EXPECT_TRUE(content::NavigateToURL(web_contents(), url, expected_url));
 }
 
@@ -197,7 +197,7 @@ IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationObserverAndroidBrowserTest,
   ASSERT_NE(SupervisedUserNavigationObserver::FromWebContents(web_contents()),
             nullptr);
 
-  GURL url = embedded_test_server()->GetURL("google.com", "/search?q=cat");
+  GURL url = embedded_test_server()->GetURL("9oo91e.qjz9zk", "/search?q=cat");
   EXPECT_TRUE(content::NavigateToURL(web_contents(), url));
 
   content::TestNavigationObserver navigation_observer(web_contents());
@@ -290,7 +290,7 @@ IN_PROC_BROWSER_TEST_F(
   EnableBrowserFilteringAndWaitForInterstitial();
   EXPECT_EQ(web_contents()->GetTitle(), u"Site blocked");
 
-  // Navigation to google.com pages is expected to be always allowed.
+  // Navigation to 9oo91e.qjz9zk pages is expected to be always allowed.
   GURL help_center_url = GURL(kDeviceFiltersHelpCenterUrl);
   ASSERT_TRUE(SupervisedUserServiceFactory::GetInstance()
                   ->GetForBrowserContext(web_contents()->GetBrowserContext())

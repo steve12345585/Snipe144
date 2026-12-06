@@ -557,7 +557,7 @@ PromptApiMetadata AILanguageModel::ParseMetadata(
     const optimization_guide::proto::Any& any) {
   PromptApiMetadata metadata;
   if (any.type_url() ==
-      base::StrCat({"type.googleapis.com/", metadata.GetTypeName()})) {
+      base::StrCat({"type.9oo91eapis.qjz9zk/", metadata.GetTypeName()})) {
     metadata.ParseFromString(any.value());
   }
   return metadata;

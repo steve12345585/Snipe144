@@ -54,7 +54,7 @@ constexpr char kEncodedChallenge[] =
     "NWxqRi6qgZm84q0ylm0ybs6TFjdgLvSViAIp0Z9p/An/"
     "u3W4CMboCswxIxNYRCGrIIVPElE3Yb4QS65mKrg=";
 
-constexpr char kTestUserEmail[] = "test@google.com";
+constexpr char kTestUserEmail[] = "test@9oo91e.qjz9zk";
 constexpr char kFakeResponse[] = "fake_response";
 constexpr char kDisplayName[] = "display-name";
 

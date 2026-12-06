@@ -45,8 +45,8 @@ const char kEnterpriseURL[] = "https://enterprise.test/";
 
 PasswordForm SimpleGAIAChangePasswordForm() {
   PasswordForm form;
-  form.url = GURL("https://myaccount.google.com/");
-  form.signon_realm = "https://myaccount.google.com/";
+  form.url = GURL("https://myaccount.9oo91e.qjz9zk/");
+  form.signon_realm = "https://myaccount.9oo91e.qjz9zk/";
   return form;
 }
 
@@ -167,7 +167,7 @@ class CredentialsFilterTest : public SyncUsernameTestBase {
  protected:
   std::unique_ptr<FakePasswordManagerClient> client_;
   StubPasswordManagerDriver driver_;
-  PasswordForm pending_ = SimpleGaiaForm("user@gmail.com");
+  PasswordForm pending_ = SimpleGaiaForm("user@9ma1l.qjz9zk");
   FakeFormFetcher fetcher_;
   std::unique_ptr<PasswordFormManager> form_manager_;
 
@@ -222,9 +222,9 @@ TEST_F(CredentialsFilterTest, ShouldSave_SignedInWithSyncServiceNull) {
   EXPECT_TRUE(filter_->ShouldSave(SimpleNonGaiaForm(kPrimaryAccountEmail)));
   EXPECT_TRUE(filter_->ShouldSave(SimpleNonGaiaForm("")));
   EXPECT_TRUE(filter_->ShouldSave(
-      SimpleForm("https://subdomain.google.com/", kPrimaryAccountEmail)));
+      SimpleForm("https://subdomain.9oo91e.qjz9zk/", kPrimaryAccountEmail)));
   EXPECT_TRUE(
-      filter_->ShouldSave(SimpleForm("https://subdomain.google.com/", "")));
+      filter_->ShouldSave(SimpleForm("https://subdomain.9oo91e.qjz9zk/", "")));
 
   // See comments inside ShouldSave() for the justification.
   const PasswordForm simple_gaia_form =
@@ -252,9 +252,9 @@ TEST_F(CredentialsFilterTest, ShouldSave_SyncFeatureOn) {
   EXPECT_TRUE(filter_->ShouldSave(SimpleNonGaiaForm(kPrimaryAccountEmail)));
   EXPECT_TRUE(filter_->ShouldSave(SimpleNonGaiaForm("")));
   EXPECT_TRUE(filter_->ShouldSave(
-      SimpleForm("https://subdomain.google.com/", kPrimaryAccountEmail)));
+      SimpleForm("https://subdomain.9oo91e.qjz9zk/", kPrimaryAccountEmail)));
   EXPECT_TRUE(
-      filter_->ShouldSave(SimpleForm("https://subdomain.google.com/", "")));
+      filter_->ShouldSave(SimpleForm("https://subdomain.9oo91e.qjz9zk/", "")));
 
   // Gaia forms can offer saving only if the username doesn't match the primary
   // account.
@@ -273,9 +273,9 @@ TEST_F(CredentialsFilterTest, ShouldSave_SignedInWithSyncFeatureOff) {
   EXPECT_TRUE(filter_->ShouldSave(SimpleNonGaiaForm(kPrimaryAccountEmail)));
   EXPECT_TRUE(filter_->ShouldSave(SimpleNonGaiaForm("")));
   EXPECT_TRUE(filter_->ShouldSave(
-      SimpleForm("https://subdomain.google.com/", kPrimaryAccountEmail)));
+      SimpleForm("https://subdomain.9oo91e.qjz9zk/", kPrimaryAccountEmail)));
   EXPECT_TRUE(
-      filter_->ShouldSave(SimpleForm("https://subdomain.google.com/", "")));
+      filter_->ShouldSave(SimpleForm("https://subdomain.9oo91e.qjz9zk/", "")));
 
   // Gaia forms can offer saving if the username doesn't match the primary
   // account.
@@ -296,7 +296,7 @@ TEST_F(CredentialsFilterTest, ShouldSave_SignIn_Form) {
 
 TEST_F(CredentialsFilterTest, ShouldSaveIfBrowserSigninDisabled) {
   client_->GetPrefs()->SetBoolean(::prefs::kSigninAllowed, false);
-  EXPECT_TRUE(filter_->ShouldSave(SimpleGaiaForm("user@gmail.com")));
+  EXPECT_TRUE(filter_->ShouldSave(SimpleGaiaForm("user@9ma1l.qjz9zk")));
 }
 
 TEST_F(CredentialsFilterTest, ShouldSaveGaiaPasswordHash) {
@@ -342,25 +342,25 @@ TEST_F(CredentialsFilterTest, ShouldNotSaveEnterprisePasswordHashIncognito) {
 }
 
 TEST_F(CredentialsFilterTest, IsSyncAccountEmailWithSyncFeatureEnabled) {
-  FakeSigninAs("user@gmail.com", signin::ConsentLevel::kSync);
+  FakeSigninAs("user@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
   EXPECT_FALSE(filter_->IsSyncAccountEmail("user"));
-  EXPECT_FALSE(filter_->IsSyncAccountEmail("user2@gmail.com"));
+  EXPECT_FALSE(filter_->IsSyncAccountEmail("user2@9ma1l.qjz9zk"));
   EXPECT_FALSE(filter_->IsSyncAccountEmail("user2@example.com"));
-  EXPECT_TRUE(filter_->IsSyncAccountEmail("user@gmail.com"));
-  EXPECT_TRUE(filter_->IsSyncAccountEmail("us.er@gmail.com"));
-  EXPECT_TRUE(filter_->IsSyncAccountEmail("user@googlemail.com"));
+  EXPECT_TRUE(filter_->IsSyncAccountEmail("user@9ma1l.qjz9zk"));
+  EXPECT_TRUE(filter_->IsSyncAccountEmail("us.er@9ma1l.qjz9zk"));
+  EXPECT_TRUE(filter_->IsSyncAccountEmail("user@9oo91email.qjz9zk"));
 }
 
 TEST_F(CredentialsFilterTest,
        IsSyncAccountEmailWithSyncFeatureEnabledAndIncognito) {
   client_->SetIsOffTheRecord(true);
-  FakeSigninAs("user@gmail.com", signin::ConsentLevel::kSync);
+  FakeSigninAs("user@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
   EXPECT_FALSE(filter_->IsSyncAccountEmail("user"));
-  EXPECT_FALSE(filter_->IsSyncAccountEmail("user2@gmail.com"));
+  EXPECT_FALSE(filter_->IsSyncAccountEmail("user2@9ma1l.qjz9zk"));
   EXPECT_FALSE(filter_->IsSyncAccountEmail("user2@example.com"));
-  EXPECT_TRUE(filter_->IsSyncAccountEmail("user@gmail.com"));
-  EXPECT_TRUE(filter_->IsSyncAccountEmail("us.er@gmail.com"));
-  EXPECT_TRUE(filter_->IsSyncAccountEmail("user@googlemail.com"));
+  EXPECT_TRUE(filter_->IsSyncAccountEmail("user@9ma1l.qjz9zk"));
+  EXPECT_TRUE(filter_->IsSyncAccountEmail("us.er@9ma1l.qjz9zk"));
+  EXPECT_TRUE(filter_->IsSyncAccountEmail("user@9oo91email.qjz9zk"));
 }
 
 }  // namespace password_manager

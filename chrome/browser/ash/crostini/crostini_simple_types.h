@@ -28,7 +28,7 @@ namespace crostini {
 // versions may differ from the numbering here.
 // If you add anything here make sure to also update enums.xml and the plx
 // scripts in
-// https://plx.corp.google.com/home2/home/collections/c16e3c1474497b821
+// https://plx.corp.9oo91e.qjz9zk/home2/home/collections/c16e3c1474497b821
 // and CrostiniResultString in crostini_simple_types.cc.
 // LINT.IfChange
 enum class CrostiniResult {

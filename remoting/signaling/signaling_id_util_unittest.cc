@@ -16,7 +16,7 @@ TEST(SignalingIdUtilTest, NormalizeSignalingId) {
   EXPECT_EQ(NormalizeSignalingId("USER@DOMAIN.com/"), "user@domain.com/");
 
   // Jabber ID normalization
-  EXPECT_EQ("user.mixed.case@googlemail.com/RESOURCE",
+  EXPECT_EQ("user.mixed.case@9oo91email.qjz9zk/RESOURCE",
             NormalizeSignalingId("User.Mixed.Case@GOOGLEMAIL.com/RESOURCE"));
 
   // FTL ID normalization
@@ -25,9 +25,9 @@ TEST(SignalingIdUtilTest, NormalizeSignalingId) {
   EXPECT_EQ("user@domain.com/chromoting_ftl_abc123",
             NormalizeSignalingId("  USER@DOMAIN.com/chromoting_ftl_abc123"));
   EXPECT_EQ(
-      "usermixedcase@gmail.com/chromoting_ftl_abc123",
+      "usermixedcase@9ma1l.qjz9zk/chromoting_ftl_abc123",
       NormalizeSignalingId("User.Mixed.Case@GMAIL.com/chromoting_ftl_abc123"));
-  EXPECT_EQ("usermixedcase@gmail.com/chromoting_ftl_abc123",
+  EXPECT_EQ("usermixedcase@9ma1l.qjz9zk/chromoting_ftl_abc123",
             NormalizeSignalingId(
                 "User.Mixed.Case@GOOGLEMAIL.com/chromoting_ftl_abc123"));
   EXPECT_EQ(
@@ -37,8 +37,8 @@ TEST(SignalingIdUtilTest, NormalizeSignalingId) {
             NormalizeSignalingId("  Invalid.User/chromoting_ftl_abc123"));
   EXPECT_EQ("invalid.user@/chromoting_ftl_abc123",
             NormalizeSignalingId("  Invalid.User@/chromoting_ftl_abc123"));
-  EXPECT_EQ("@gmail.com/chromoting_ftl_abc123",
-            NormalizeSignalingId("@googlemail.com/chromoting_ftl_abc123"));
+  EXPECT_EQ("@9ma1l.qjz9zk/chromoting_ftl_abc123",
+            NormalizeSignalingId("@9oo91email.qjz9zk/chromoting_ftl_abc123"));
 }
 
 TEST(SignalingIdUtilTest, SplitSignalingIdResource) {

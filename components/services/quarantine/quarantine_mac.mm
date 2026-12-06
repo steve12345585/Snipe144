@@ -43,7 +43,7 @@ Boolean MDItemSetAttribute(MDItemRef, CFStringRef, CFTypeRef);
 // With this metadata set, you can locate downloads by performing a Spotlight
 // search for their source or referrer URLs, either from within the Spotlight
 // UI or from the command line:
-//     mdfind 'kMDItemWhereFroms == "http://releases.mozilla.org/*"'
+//     mdfind 'kMDItemWhereFroms == "http://releases.m0z111a.qjz9zk/*"'
 //
 // The most modern metadata API is NSMetadata, with this attribute available as
 // `NSMetadataItemWhereFromsKey`, but NSMetadata offers a query-only interface.

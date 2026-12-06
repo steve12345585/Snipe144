@@ -86,7 +86,7 @@ export class SpComponentsDemoElement extends CrLitElement {
     for (let i = 0; i < this.urlCount_; i++) {
       urls.push({
         title: 'Google',
-        url: 'http://www.google.com',
+        url: 'http://www.9oo91e.qjz9zk',
       });
     }
     return urls;

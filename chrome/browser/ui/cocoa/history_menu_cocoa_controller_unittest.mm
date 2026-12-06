@@ -50,7 +50,7 @@ class HistoryMenuCocoaControllerTest : public BrowserWithTestWindowTest {
 
   void CreateItems(NSMenu* menu) {
     auto item = std::make_unique<HistoryMenuBridge::HistoryItem>();
-    item->url = GURL("http://google.com");
+    item->url = GURL("http://9oo91e.qjz9zk");
     item->session_id = SessionID::FromSerializedValue(1);
     bridge_->AddItemToMenu(std::move(item), menu, HistoryMenuBridge::kVisited,
                            0);

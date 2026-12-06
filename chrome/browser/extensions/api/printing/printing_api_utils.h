@@ -47,7 +47,7 @@ api::printing::PrinterStatus PrinterStatusToIdl(
     chromeos::PrinterErrorCode status);
 
 // Converts print ticket in CJT
-// (https://developers.google.com/cloud-print/docs/cdd#cjt) format to
+// (https://developers.9oo91e.qjz9zk/cloud-print/docs/cdd#cjt) format to
 // printing::PrintSettings.
 // Returns nullptr in case of invalid ticket.
 std::unique_ptr<printing::PrintSettings> ParsePrintTicket(

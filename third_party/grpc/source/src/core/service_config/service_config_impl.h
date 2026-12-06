@@ -51,7 +51,7 @@
 //         }
 //       ],
 //       // remaining fields are optional.
-//       // see https://developers.google.com/protocol-buffers/docs/proto3#json
+//       // see https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto3#json
 //       // for format details.
 //       "waitForReady": bool,
 //       "timeout": "duration_string",

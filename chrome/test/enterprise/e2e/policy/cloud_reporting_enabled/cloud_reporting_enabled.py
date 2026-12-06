@@ -23,11 +23,11 @@ from chrome_ent_test.infra.core import test
 @environment(file="../policy_test.asset.textpb")
 class CloudReportingEnabledTest(ChromeEnterpriseTestCase):
   """Test the CloudReportingEnabled policy:
-  https://cloud.google.com/docs/chrome-enterprise/policies/?policy=CloudReportingEnabled."""
+  https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=CloudReportingEnabled."""
 
-  ADMIN_USER_EMAIL = 'admin@chromepizzatest.com'
+  ADMIN_USER_EMAIL = 'admin@ch40mepizzatest.qjz9zk'
   SCOPES = [
-      'https://www.googleapis.com/auth/admin.directory.device.chromebrowsers'
+      'https://www.9oo91eapis.qjz9zk/auth/admin.directory.device.chromebrowsers'
   ]
 
   @before_all
@@ -48,7 +48,7 @@ class CloudReportingEnabledTest(ChromeEnterpriseTestCase):
     return credentials.token
 
   def GetTakeoutUrl(self, device_id):
-    url = "https://www.googleapis.com/admin/directory/v1.1beta1/customer/my_customer/devices/chromebrowsers"
+    url = "https://www.9oo91eapis.qjz9zk/admin/directory/v1.1beta1/customer/my_customer/devices/chromebrowsers"
     # Add arguments to url
     args = f'?projection=FULL&query={device_id}&orgUnitPath=/CBCM-enrollment'
     url += args
@@ -56,7 +56,7 @@ class CloudReportingEnabledTest(ChromeEnterpriseTestCase):
 
   @test
   def test_report_and_fetch(self):
-    # Domain: chromepizzatest.com / OrgUnit: CBCM-enrollment
+    # Domain: ch40mepizzatest.qjz9zk / OrgUnit: CBCM-enrollment
     # CloudReporting is enabled
     cmd = f'gsutil cat gs://{self.gsbucket}/secrets/enrollToken'
     token = self.RunCommand(self.win_config['dc'], cmd).rstrip().decode()

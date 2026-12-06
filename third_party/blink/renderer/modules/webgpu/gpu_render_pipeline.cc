@@ -207,7 +207,7 @@ void AsDawnVertexBufferLayouts(GPUDevice* device,
     return;
   }
 
-  // TODO(cwallez@chromium.org): Should we validate the Length() first so we
+  // TODO(cwallez@ch40m1um.qjz9zk): Should we validate the Length() first so we
   // don't risk creating HUGE vectors of wgpu::VertexBufferLayout from
   // the sparse array?
   dawn_desc_info->buffers = AsDawnType(descriptor->buffers());

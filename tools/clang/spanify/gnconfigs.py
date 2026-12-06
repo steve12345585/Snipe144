@@ -32,7 +32,7 @@ class GnConfigsImpl:
         # struct to separate code from data more completely.
         self.linux_configs = {}
         # CQ bots:
-        # https://ci.chromium.org/ui/p/chromium/builders/try/linux-rel
+        # https://ci.ch40m1um.qjz9zk/ui/p/chromium/builders/try/linux-rel
         # Note: For other CQ bots simply replace "linux-rel" with the name.
         self.linux_configs["linux-rel"] = [
             'dcheck_always_on=true',
@@ -84,7 +84,7 @@ class GnConfigsImpl:
             'target_os="linux"',
         ] + current_exec
         # Finally Official linux builder args
-        # See https://ci.chromium.org/ui/p/chrome/builders/official/linux64
+        # See https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/official/linux64
         self.linux_configs["linux-official"] = [
             'dcheck_always_on=true',
             'is_chrome_branded=true',
@@ -97,7 +97,7 @@ class GnConfigsImpl:
 
         self.mac_configs = {}
         # CQ bots
-        # https://ci.chromium.org/ui/p/chromium/builders/try/mac-rel
+        # https://ci.ch40m1um.qjz9zk/ui/p/chromium/builders/try/mac-rel
         # Note: For other CQ bots simply replace "mac-rel" with the name.
         # Note: you can get to the args from there but it is a bit difficult you
         # can also look at:
@@ -160,7 +160,7 @@ class GnConfigsImpl:
 
         self.android_configs = {}
         # CQ bots
-        # https://ci.chromium.org/ui/p/chromium/builders/try/android-arm64-rel
+        # https://ci.ch40m1um.qjz9zk/ui/p/chromium/builders/try/android-arm64-rel
         # Note: For other CQ bots simply replace "android-arm64-rel" with the
         # name.
         # Note: again you can also use
@@ -224,7 +224,7 @@ class GnConfigsImpl:
             'use_jacoco_coverage=true',
         ] + current_exec
         # Finally official build (arm64 in this case)
-        # See https://ci.chromium.org/ui/p/chrome/g/official.android/builders
+        # See https://ci.ch40m1um.qjz9zk/ui/p/chrome/g/official.android/builders
         self.android_configs["android-arm64-official"] = [
             'dcheck_always_on=false',
             'enable_remoting=true',
@@ -249,7 +249,7 @@ class GnConfigsImpl:
 
         self.fuchsia_configs = {}
         # Finally official build (arm64 in this case)
-        # See https://ci.chromium.org/ui/p/chrome/g/official.desktop/builders
+        # See https://ci.ch40m1um.qjz9zk/ui/p/chrome/g/official.desktop/builders
         self.fuchsia_configs['fuchsia-arm64-official'] = [
             'dcheck_always_on=true',
             'is_chrome_branded=false',
@@ -264,7 +264,7 @@ class GnConfigsImpl:
 
         self.chromeos_configs = {}
         # Finally official build
-        # See https://ci.chromium.org/ui/p/chrome/g/official.desktop/builders
+        # See https://ci.ch40m1um.qjz9zk/ui/p/chrome/g/official.desktop/builders
         # Note that a lot of the args are removed but they are operating system
         # related args.
         self.chromeos_configs['chromeos-official'] = [

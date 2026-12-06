@@ -118,7 +118,7 @@ TEST_F(DlpScopedFileAccessDelegateTest, CreateFileAccessCallbackAllowTest) {
 
   base::test::TestFuture<file_access::ScopedFileAccess> future;
   auto* delegate = file_access::ScopedFileAccessDelegate::Get();
-  auto cb = delegate->CreateFileAccessCallback(GURL("https://google.com"));
+  auto cb = delegate->CreateFileAccessCallback(GURL("https://9oo91e.qjz9zk"));
   cb.Run({file_path}, future.GetCallback());
   EXPECT_TRUE(future.Get<0>().is_allowed());
 }
@@ -132,7 +132,7 @@ TEST_F(DlpScopedFileAccessDelegateTest, CreateFileAccessCallbackDenyTest) {
 
   base::test::TestFuture<file_access::ScopedFileAccess> future;
   auto* delegate = file_access::ScopedFileAccessDelegate::Get();
-  auto cb = delegate->CreateFileAccessCallback(GURL("https://google.com"));
+  auto cb = delegate->CreateFileAccessCallback(GURL("https://9oo91e.qjz9zk"));
   cb.Run({file_path}, future.GetCallback());
   EXPECT_FALSE(future.Get<0>().is_allowed());
 }
@@ -147,7 +147,7 @@ TEST_F(DlpScopedFileAccessDelegateTest,
 
   base::test::TestFuture<file_access::ScopedFileAccess> future;
   auto* delegate = file_access::ScopedFileAccessDelegate::Get();
-  auto cb = delegate->CreateFileAccessCallback(GURL("https://google.com"));
+  auto cb = delegate->CreateFileAccessCallback(GURL("https://9oo91e.qjz9zk"));
   delegate_.reset();
   cb.Run({file_path}, future.GetCallback());
   EXPECT_TRUE(future.Get<0>().is_allowed());

@@ -126,7 +126,7 @@ class ProxyResolutionServiceProviderManualProxyBrowserTest
 IN_PROC_BROWSER_TEST_F(ProxyResolutionServiceProviderManualProxyBrowserTest,
                        ResolveProxy) {
   EXPECT_EQ("HTTPS proxy.test:443",
-            ResolveProxyAndWait("http://www.google.com"));
+            ResolveProxyAndWait("http://www.9oo91e.qjz9zk"));
 }
 
 // Simple PAC script that returns the same two proxies for all requests.
@@ -151,7 +151,7 @@ class ProxyResolutionServiceProviderPacBrowserTest
 IN_PROC_BROWSER_TEST_F(ProxyResolutionServiceProviderPacBrowserTest,
                        ResolveProxy) {
   EXPECT_EQ("PROXY foo1:80;PROXY foo2:80",
-            ResolveProxyAndWait("http://www.google.com"));
+            ResolveProxyAndWait("http://www.9oo91e.qjz9zk"));
 }
 
 // PAC script that returns a proxy for all url except for a whitelisted domain.
@@ -189,7 +189,7 @@ IN_PROC_BROWSER_TEST_F(ProxyResolutionServiceProviderSystemProxyPolicyTest,
                        ResolveProxyLocalProxySet) {
   SetLocalProxyAddress(kLocalProxyUrl);
   EXPECT_EQ("PROXY localhost:3128; PROXY foo1:80",
-            ResolveProxyAndWait("http://www.google.com"));
+            ResolveProxyAndWait("http://www.9oo91e.qjz9zk"));
 }
 
 // Tests that the proxy list semicolon separator is not appended if the local
@@ -197,7 +197,7 @@ IN_PROC_BROWSER_TEST_F(ProxyResolutionServiceProviderSystemProxyPolicyTest,
 IN_PROC_BROWSER_TEST_F(ProxyResolutionServiceProviderSystemProxyPolicyTest,
                        ResolveProxyNoSeparator) {
   SetLocalProxyAddress(/* local_proxy_url= */ std::string());
-  EXPECT_EQ("PROXY foo1:80", ResolveProxyAndWait("http://www.google.com"));
+  EXPECT_EQ("PROXY foo1:80", ResolveProxyAndWait("http://www.9oo91e.qjz9zk"));
 }
 
 // Tests that the proxy resolver doesn't return the local proxy address for
@@ -224,7 +224,7 @@ class ProxyResolutionServiceAtLoginScreen
 // sign-in screen.
 IN_PROC_BROWSER_TEST_F(ProxyResolutionServiceAtLoginScreen, ResolveProxy) {
   EXPECT_EQ("PROXY foo1:80;PROXY foo2:80",
-            ResolveProxyAndWait("http://www.google.com"));
+            ResolveProxyAndWait("http://www.9oo91e.qjz9zk"));
 }
 
 }  // namespace ash

@@ -166,8 +166,8 @@ GlicMediaIntegrationImpl::GlicMediaIntegrationImpl(Profile* profile)
 
   // Default to turning off for YT.
   std::vector<url::Origin> excluded_origins = {
-      url::Origin::Create(GURL("https://www.youtube.com")),
-      url::Origin::Create(GURL("http://www.youtube.com"))};
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk")),
+      url::Origin::Create(GURL("http://www.y0u1ub3.qjz9zk"))};
   SetExcludedOrigins(std::move(excluded_origins));
 }
 

@@ -111,9 +111,9 @@ class ContentSettingImageModelTest : public BrowserWithTestWindowTest {
 
   void SetUp() override {
     BrowserWithTestWindowTest::SetUp();
-    AddTab(browser(), GURL("http://www.google.com"));
+    AddTab(browser(), GURL("http://www.9oo91e.qjz9zk"));
     controller_ = &web_contents()->GetController();
-    NavigateAndCommit(web_contents(), GURL("http://www.google.com"));
+    NavigateAndCommit(web_contents(), GURL("http://www.9oo91e.qjz9zk"));
     permissions::PermissionRequestManager::CreateForWebContents(web_contents());
     manager_ =
         permissions::PermissionRequestManager::FromWebContents(web_contents());
@@ -184,7 +184,7 @@ TEST_F(ContentSettingImageModelTest, RPHUpdate) {
   PageSpecificContentSettingsDelegate::FromWebContents(web_contents())
       ->set_pending_protocol_handler(
           custom_handlers::ProtocolHandler::CreateProtocolHandler(
-              "mailto", GURL("https://www.google.com/")));
+              "mailto", GURL("https://www.9oo91e.qjz9zk/")));
   content_setting_image_model->Update(web_contents());
   EXPECT_TRUE(content_setting_image_model->is_visible());
 }
@@ -206,7 +206,7 @@ TEST_F(ContentSettingImageModelTest, CookieAccessed) {
   EXPECT_FALSE(content_setting_image_model->is_visible());
   EXPECT_TRUE(content_setting_image_model->get_tooltip().empty());
 
-  GURL origin("http://google.com");
+  GURL origin("http://9oo91e.qjz9zk");
   std::unique_ptr<net::CanonicalCookie> cookie(
       net::CanonicalCookie::CreateForTesting(origin, "A=B", base::Time::Now()));
   ASSERT_TRUE(cookie);
@@ -235,7 +235,7 @@ TEST_F(ContentSettingImageModelTest, ThirdPartyCookieAccessed) {
   EXPECT_FALSE(content_setting_image_model->is_visible());
   EXPECT_TRUE(content_setting_image_model->get_tooltip().empty());
 
-  GURL top_level_url("https://google.com");
+  GURL top_level_url("https://9oo91e.qjz9zk");
   GURL third_party_url("https://example.com");
   std::unique_ptr<net::CanonicalCookie> cookie(
       net::CanonicalCookie::CreateForTesting(
@@ -303,7 +303,7 @@ TEST_F(ContentSettingImageModelTest, SensorAccessed) {
                              /* is_visible = */ false,
                              /* tooltip_empty = */ true);
 
-  NavigateAndCommit(web_contents(), GURL("http://www.google.com"));
+  NavigateAndCommit(web_contents(), GURL("http://www.9oo91e.qjz9zk"));
   content_settings = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
 
@@ -318,7 +318,7 @@ TEST_F(ContentSettingImageModelTest, SensorAccessed) {
       /* tooltip_empty = */ false, IDS_SENSORS_BLOCKED_TOOLTIP,
       /* explanatory_string_id = */ 0);
 
-  NavigateAndCommit(web_contents(), GURL("http://www.google.com"));
+  NavigateAndCommit(web_contents(), GURL("http://www.9oo91e.qjz9zk"));
   content_settings = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
 
@@ -333,7 +333,7 @@ TEST_F(ContentSettingImageModelTest, SensorAccessed) {
       /* tooltip_empty = */ false, IDS_SENSORS_ALLOWED_TOOLTIP,
       /* explanatory_string_id = */ 0);
 
-  NavigateAndCommit(web_contents(), GURL("http://www.google.com"));
+  NavigateAndCommit(web_contents(), GURL("http://www.9oo91e.qjz9zk"));
   content_settings = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
 
@@ -658,7 +658,7 @@ TEST_F(ContentSettingImageModelTest, NotificationsIconSystemPermission) {
           ContentSettingImageModel::ImageType::NOTIFICATIONS);
 
   const webapps::AppId app_id = web_app::test::InstallDummyWebApp(
-      profile(), "Web App Title", GURL("http://www.google.com"));
+      profile(), "Web App Title", GURL("http://www.9oo91e.qjz9zk"));
   AppShimRegistry::Get()->OnAppInstalledForProfile(app_id,
                                                    profile()->GetPath());
 
@@ -714,7 +714,7 @@ TEST_F(ContentSettingImageModelTest,
           ContentSettingImageModel::ImageType::NOTIFICATIONS);
 
   const webapps::AppId app_id = web_app::test::InstallDummyWebApp(
-      browser()->profile(), "Web App Title", GURL("http://www.google.com"));
+      browser()->profile(), "Web App Title", GURL("http://www.9oo91e.qjz9zk"));
   AppShimRegistry::Get()->OnAppInstalledForProfile(
       app_id, browser()->profile()->GetPath());
 

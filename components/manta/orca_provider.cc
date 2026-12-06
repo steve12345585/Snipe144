@@ -147,7 +147,7 @@ void OrcaProvider::Call(const std::map<std::string, std::string>& input,
                    "enters a free-form text query."
           internal {
             contacts {
-                email: "cros-manta-team@google.com"
+                email: "cros-manta-team@9oo91e.qjz9zk"
             }
           }
           user_data {

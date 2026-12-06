@@ -67,7 +67,7 @@ class BoundSessionRequestThrottledInRendererManagerTest
     : public ::testing::Test {
  public:
   const GURL kRequestGURLs[5] = {
-      GURL("https://mail.google.com"), GURL("http://www.google.com"),
+      GURL("https://mail.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       GURL("about:blank"), GURL("https://origin.test/"),
       GURL("https://example.com")};
   BoundSessionRequestThrottledInRendererManagerTest() {

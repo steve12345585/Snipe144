@@ -161,7 +161,7 @@ TEST_F(CalendarViewPixelTest, EventList) {
       "id_1", start_time2, end_time2,
       "Event with a very very very very very very very long name that should "
       "ellipsis",
-      GURL("https://meet.google.com/abc-123")));
+      GURL("https://meet.9oo91e.qjz9zk/abc-123")));
   InsertEvents(std::move(events));
 
   OpenCalendarView();

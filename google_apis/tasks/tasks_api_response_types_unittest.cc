@@ -96,7 +96,7 @@ TEST(TasksApiResponseTypesTest, CreatesTasksFromResponse) {
             "position": "00000000000000000000",
             "status": "completed",
             "updated": "2023-01-30T22:19:22.812Z",
-            "webViewLink": "https://tasks.google.com/task/id123"
+            "webViewLink": "https://tasks.9oo91e.qjz9zk/task/id123"
           },
           {
             "id": "asd",
@@ -128,7 +128,7 @@ TEST(TasksApiResponseTypesTest, CreatesTasksFromResponse) {
   EXPECT_EQ(util::FormatTimeAsString(tasks->items()[0]->updated()),
             "2023-01-30T22:19:22.812Z");
   EXPECT_EQ(tasks->items()[0]->web_view_link(),
-            "https://tasks.google.com/task/id123");
+            "https://tasks.9oo91e.qjz9zk/task/id123");
   EXPECT_FALSE(tasks->items()[0]->assignment_info());
 
   EXPECT_EQ(tasks->items()[1]->id(), "asd");

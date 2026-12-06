@@ -166,12 +166,12 @@ class SigninHeaderHelperTest : public testing::Test {
 TEST_F(SigninHeaderHelperTest, TestMirrorRequestNoAccountIdChromeOS) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
   CheckMirrorHeaderRequest(
-      GURL("https://docs.google.com"), GaiaId(),
+      GURL("https://docs.9oo91e.qjz9zk"), GaiaId(),
       /*is_child_account=*/Tribool::kUnknown,
       "source=TestSource,mode=0,enable_account_consistency=true,"
       "consistency_enabled_by_default=" +
           consistency_enabled_by_default_value());
-  CheckMirrorCookieRequest(GURL("https://docs.google.com"), GaiaId(),
+  CheckMirrorCookieRequest(GURL("https://docs.9oo91e.qjz9zk"), GaiaId(),
                            "mode=0:enable_account_consistency=true:"
                            "consistency_enabled_by_default=" +
                                consistency_enabled_by_default_value());
@@ -182,10 +182,10 @@ TEST_F(SigninHeaderHelperTest, TestMirrorRequestNoAccountIdChromeOS) {
 // when reaching to Gaia origin and there's no primary account.
 TEST_F(SigninHeaderHelperTest, TestEligibleForConsistencyRequestGaiaOrigin) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
-  CheckMirrorHeaderRequest(GURL("https://accounts.google.com"), GaiaId(),
+  CheckMirrorHeaderRequest(GURL("https://accounts.9oo91e.qjz9zk"), GaiaId(),
                            /*is_child_account=*/Tribool::kUnknown,
                            "source=TestSource,eligible_for_consistency=true");
-  CheckMirrorCookieRequest(GURL("https://accounts.google.com"), GaiaId(),
+  CheckMirrorCookieRequest(GURL("https://accounts.9oo91e.qjz9zk"), GaiaId(),
                            "eligible_for_consistency=true");
 }
 
@@ -194,9 +194,9 @@ TEST_F(SigninHeaderHelperTest, TestEligibleForConsistencyRequestGaiaOrigin) {
 TEST_F(SigninHeaderHelperTest,
        TestNoEligibleForConsistencyRequestNonGaiaOrigin) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
-  CheckMirrorHeaderRequest(GURL("https://docs.google.com"), GaiaId(),
+  CheckMirrorHeaderRequest(GURL("https://docs.9oo91e.qjz9zk"), GaiaId(),
                            /*is_child_account=*/Tribool::kUnknown, "");
-  CheckMirrorCookieRequest(GURL("https://docs.google.com"), GaiaId(), "");
+  CheckMirrorCookieRequest(GURL("https://docs.9oo91e.qjz9zk"), GaiaId(), "");
 }
 
 // Tests that the full Mirror request is returned when the
@@ -205,7 +205,7 @@ TEST_F(SigninHeaderHelperTest, TestForceAccountConsistencyMobile) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
   force_account_consistency_ = true;
   CheckMirrorHeaderRequest(
-      GURL("https://docs.google.com"), GaiaId(),
+      GURL("https://docs.9oo91e.qjz9zk"), GaiaId(),
       /*is_child_account=*/Tribool::kUnknown,
       "source=TestSource,mode=0,enable_account_consistency=true,"
       "consistency_enabled_by_default=false");
@@ -216,21 +216,21 @@ TEST_F(SigninHeaderHelperTest, TestForceAccountConsistencyMobile) {
 // account id), for non Chrome OS platforms.
 TEST_F(SigninHeaderHelperTest, TestNoMirrorRequestNoAccountId) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
-  CheckMirrorHeaderRequest(GURL("https://docs.google.com"), GaiaId(),
+  CheckMirrorHeaderRequest(GURL("https://docs.9oo91e.qjz9zk"), GaiaId(),
                            /*is_child_account=*/Tribool::kUnknown, "");
-  CheckMirrorCookieRequest(GURL("https://docs.google.com"), GaiaId(), "");
+  CheckMirrorCookieRequest(GURL("https://docs.9oo91e.qjz9zk"), GaiaId(), "");
 }
 #endif
 
-// Tests that no Mirror request is returned for youtubekids.com.
+// Tests that no Mirror request is returned for y0u1ub3kids.qjz9zk.
 //
 // Regression test for b/247647476
 TEST_F(SigninHeaderHelperTest, TestNoMirrorHeaderForYoutubekids) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
-  CheckMirrorHeaderRequest(GURL("https://youtubekids.com"),
+  CheckMirrorHeaderRequest(GURL("https://y0u1ub3kids.qjz9zk"),
                            GaiaId("0123456789"),
                            /*is_child_account=*/Tribool::kUnknown, "");
-  CheckMirrorCookieRequest(GURL("https://youtubekids.com"),
+  CheckMirrorCookieRequest(GURL("https://y0u1ub3kids.qjz9zk"),
                            GaiaId("0123456789"), "");
 }
 
@@ -241,10 +241,10 @@ TEST_F(SigninHeaderHelperTest, TestNoMirrorHeaderForYoutubekids) {
 TEST_F(SigninHeaderHelperTest, TestNoMirrorRequestCookieSettingBlocked) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
   cookie_settings_->SetDefaultCookieSetting(CONTENT_SETTING_BLOCK);
-  CheckMirrorHeaderRequest(GURL("https://docs.google.com"),
+  CheckMirrorHeaderRequest(GURL("https://docs.9oo91e.qjz9zk"),
                            GaiaId("0123456789"),
                            /*is_child_account=*/Tribool::kUnknown, "");
-  CheckMirrorCookieRequest(GURL("https://docs.google.com"),
+  CheckMirrorCookieRequest(GURL("https://docs.9oo91e.qjz9zk"),
                            GaiaId("0123456789"), "");
 }
 #endif
@@ -252,7 +252,7 @@ TEST_F(SigninHeaderHelperTest, TestNoMirrorRequestCookieSettingBlocked) {
 TEST_F(SigninHeaderHelperTest,
        BuildMirrorRequestCookieIfPossibleHandlesNullptrCookieSettings) {
   std::string cookie = BuildMirrorRequestCookieIfPossible(
-      GURL("https://docs.google.com"), GaiaId("0123456789"),
+      GURL("https://docs.9oo91e.qjz9zk"), GaiaId("0123456789"),
       AccountConsistencyMethod::kMirror,
       /*cookie_settings=*/nullptr, PROFILE_MODE_DEFAULT);
 #if BUILDFLAG(IS_IOS)
@@ -292,16 +292,16 @@ TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleTLD) {
 }
 
 // Tests that the Mirror request is returned when the target is the domain
-// google.com and GAIA Id is not attached.
+// 9oo91e.qjz9zk and GAIA Id is not attached.
 TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleCom) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
   CheckMirrorHeaderRequest(
-      GURL("https://www.google.com"), GaiaId("0123456789"),
+      GURL("https://www.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown,
       "source=TestSource,mode=0,enable_account_consistency=true,"
       "consistency_enabled_by_default=" +
           consistency_enabled_by_default_value());
-  CheckMirrorCookieRequest(GURL("https://www.google.com"), GaiaId("0123456789"),
+  CheckMirrorCookieRequest(GURL("https://www.9oo91e.qjz9zk"), GaiaId("0123456789"),
                            "mode=0:enable_account_consistency=true:"
                            "consistency_enabled_by_default=" +
                                consistency_enabled_by_default_value());
@@ -310,7 +310,7 @@ TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleCom) {
 // Tests that no header sent when mirror account consistency is nor requested.
 TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleComNoProfileConsistency) {
   net::HttpRequestHeaders original_headers;
-  RequestAdapterWrapper request_adapter(GURL("https://www.google.com"),
+  RequestAdapterWrapper request_adapter(GURL("https://www.9oo91e.qjz9zk"),
                                         original_headers);
   AppendOrRemoveMirrorRequestHeader(
       request_adapter.adapter(), GURL(), GaiaId("0123456789"),
@@ -325,7 +325,7 @@ TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleComNoProfileConsistency) {
 TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleComProfileConsistency) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
   net::HttpRequestHeaders original_headers;
-  RequestAdapterWrapper request_adapter(GURL("https://www.google.com"),
+  RequestAdapterWrapper request_adapter(GURL("https://www.9oo91e.qjz9zk"),
                                         original_headers);
   AppendOrRemoveMirrorRequestHeader(
       request_adapter.adapter(), GURL(), GaiaId("0123456789"),
@@ -342,19 +342,19 @@ TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleComProfileConsistency) {
 TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleComSupervised) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
   CheckMirrorHeaderRequest(
-      GURL("https://www.google.com"), GaiaId("0123456789"),
+      GURL("https://www.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown,
       "source=TestSource,mode=0,enable_account_consistency=true,"
       "consistency_enabled_by_default=" +
           consistency_enabled_by_default_value());
   CheckMirrorHeaderRequest(
-      GURL("https://www.google.com"), GaiaId("0123456789"),
+      GURL("https://www.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kTrue,
       "source=TestSource,mode=0,enable_account_consistency=true,"
       "supervised=true,consistency_enabled_by_default=" +
           consistency_enabled_by_default_value());
   CheckMirrorHeaderRequest(
-      GURL("https://www.google.com"), GaiaId("0123456789"),
+      GURL("https://www.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kFalse,
       "source=TestSource,mode=0,enable_account_consistency=true,"
       "supervised=false,consistency_enabled_by_default=" +
@@ -368,31 +368,31 @@ TEST_F(SigninHeaderHelperTest, TestMirrorRequestGoogleComSupervised) {
 TEST_F(SigninHeaderHelperTest, TestMirrorRequestGaiaURL) {
   // No request when account consistency is disabled.
   account_consistency_ = AccountConsistencyMethod::kDisabled;
-  CheckMirrorHeaderRequest(GURL("https://accounts.google.com"),
+  CheckMirrorHeaderRequest(GURL("https://accounts.9oo91e.qjz9zk"),
                            GaiaId("0123456789"),
                            /*is_child_account=*/Tribool::kUnknown,
                            /*expected_request=*/"");
-  CheckMirrorCookieRequest(GURL("https://accounts.google.com"),
+  CheckMirrorCookieRequest(GURL("https://accounts.9oo91e.qjz9zk"),
                            GaiaId("0123456789"),
                            /*expected_request=*/"");
 
   account_consistency_ = AccountConsistencyMethod::kMirror;
   // No request when Mirror account consistency enabled, but user not signed in
   // to Chrome.
-  CheckMirrorHeaderRequest(GURL("https://accounts.google.com"), GaiaId(),
+  CheckMirrorHeaderRequest(GURL("https://accounts.9oo91e.qjz9zk"), GaiaId(),
                            /*is_child_account=*/Tribool::kUnknown,
                            /*expected_request=*/"");
-  CheckMirrorCookieRequest(GURL("https://accounts.google.com"), GaiaId(),
+  CheckMirrorCookieRequest(GURL("https://accounts.9oo91e.qjz9zk"), GaiaId(),
                            /*expected_request=*/"");
 
   // Request with Gaia ID when Mirror account consistency enabled, and user is
   // signed in to Chrome.
   CheckMirrorHeaderRequest(
-      GURL("https://accounts.google.com"), GaiaId("0123456789"),
+      GURL("https://accounts.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown,
       "source=TestSource,mode=0,enable_account_consistency=true,"
       "consistency_enabled_by_default=false");
-  CheckMirrorCookieRequest(GURL("https://accounts.google.com"),
+  CheckMirrorCookieRequest(GURL("https://accounts.9oo91e.qjz9zk"),
                            GaiaId("0123456789"),
                            "mode=0:enable_account_consistency=true:"
                            "consistency_enabled_by_default=false");
@@ -403,7 +403,7 @@ TEST_F(SigninHeaderHelperTest, TestDiceRequest) {
   account_consistency_ = AccountConsistencyMethod::kDice;
   // ChromeConnected but no Dice for Docs URLs.
   CheckDiceHeaderRequest(
-      GURL("https://docs.google.com"), GaiaId("0123456789"),
+      GURL("https://docs.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown,
       "source=TestSource,id=0123456789,mode=0,enable_account_consistency=false,"
       "consistency_enabled_by_default=false",
@@ -414,7 +414,7 @@ TEST_F(SigninHeaderHelperTest, TestDiceRequest) {
   std::string client_id = GaiaUrls::GetInstance()->oauth2_chrome_client_id();
   ASSERT_FALSE(client_id.empty());
   CheckDiceHeaderRequest(
-      GURL("https://accounts.google.com"), GaiaId("0123456789"),
+      GURL("https://accounts.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown, /*expected_mirror_request=*/"",
       base::StringPrintf(
           "version=%s,client_id=%s,device_id=DeviceID,signin_mode=all_accounts,"
@@ -424,7 +424,7 @@ TEST_F(SigninHeaderHelperTest, TestDiceRequest) {
   // the mirror header is not modified.
   sync_enabled_ = true;
   CheckDiceHeaderRequest(
-      GURL("https://accounts.google.com"), GaiaId("0123456789"),
+      GURL("https://accounts.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown, /*expected_mirror_request=*/"",
       base::StringPrintf("version=%s,client_id=%s,device_id=DeviceID,"
                          "sync_account_id=0123456789,signin_mode=all_accounts,"
@@ -433,7 +433,7 @@ TEST_F(SigninHeaderHelperTest, TestDiceRequest) {
   sync_enabled_ = false;
 
   // No ChromeConnected and no Dice for other URLs.
-  CheckDiceHeaderRequest(GURL("https://www.google.com"), GaiaId("0123456789"),
+  CheckDiceHeaderRequest(GURL("https://www.9oo91e.qjz9zk"), GaiaId("0123456789"),
                          /*is_child_account=*/Tribool::kUnknown,
                          /*expected_mirror_request=*/"",
                          /*expected_dice_request=*/"");
@@ -447,7 +447,7 @@ TEST_F(SigninHeaderHelperTest, DiceCookiesBlocked) {
   std::string client_id = GaiaUrls::GetInstance()->oauth2_chrome_client_id();
   ASSERT_FALSE(client_id.empty());
   CheckDiceHeaderRequest(
-      GURL("https://accounts.google.com"), GaiaId("0123456789"),
+      GURL("https://accounts.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown, /*expected_mirror_request=*/"",
       base::StringPrintf(
           "version=%s,client_id=%s,device_id=DeviceID,signin_mode=all_accounts,"
@@ -459,7 +459,7 @@ TEST_F(SigninHeaderHelperTest, DiceCookiesBlocked) {
 TEST_F(SigninHeaderHelperTest, TestNoDiceRequestWhenDisabled) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
   CheckDiceHeaderRequest(
-      GURL("https://accounts.google.com"), GaiaId("0123456789"),
+      GURL("https://accounts.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown,
       "source=TestSource,mode=0,enable_account_consistency=true,"
       "consistency_enabled_by_default=false",
@@ -474,7 +474,7 @@ TEST_F(SigninHeaderHelperTest, TestDiceEmptyDeviceID) {
   device_id_.clear();
 
   CheckDiceHeaderRequest(
-      GURL("https://accounts.google.com"), GaiaId("0123456789"),
+      GURL("https://accounts.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown, /*expected_mirror_request=*/"",
       base::StringPrintf("version=%s,client_id=%s,signin_mode=all_accounts,"
                          "signout_mode=show_confirmation",
@@ -488,7 +488,7 @@ TEST_F(SigninHeaderHelperTest, TestSignoutConfirmation) {
   ASSERT_FALSE(client_id.empty());
 
   CheckDiceHeaderRequest(
-      GURL("https://accounts.google.com"), GaiaId("0123456789"),
+      GURL("https://accounts.9oo91e.qjz9zk"), GaiaId("0123456789"),
       /*is_child_account=*/Tribool::kUnknown, /*expected_mirror_request=*/"",
       base::StringPrintf(
           "version=%s,client_id=%s,device_id=DeviceID,signin_mode=all_accounts,"
@@ -501,7 +501,7 @@ TEST_F(SigninHeaderHelperTest, TestSignoutConfirmation) {
 // is special logic for the Mirror header for Drive URLs when DICE is enabled).
 TEST_F(SigninHeaderHelperTest, TestMirrorHeaderRequestDriveSignedOut) {
   for (const GURL& url :
-       {GURL("https://drive.google.com/"), GURL("https://docs.google.com/")}) {
+       {GURL("https://drive.9oo91e.qjz9zk/"), GURL("https://docs.9oo91e.qjz9zk/")}) {
     for (auto account_consistency :
          {AccountConsistencyMethod::kDisabled,
           AccountConsistencyMethod::kMirror, AccountConsistencyMethod::kDice}) {
@@ -518,7 +518,7 @@ TEST_F(SigninHeaderHelperTest, TestMirrorHeaderRequestDriveSignedOut) {
 // origin, both when Mirror or DICE account consistency is enabled.
 TEST_F(SigninHeaderHelperTest, TestMirrorHeaderRequestDriveSignedIn) {
   for (const GURL& url :
-       {GURL("https://drive.google.com/"), GURL("https://docs.google.com/")}) {
+       {GURL("https://drive.9oo91e.qjz9zk/"), GURL("https://docs.9oo91e.qjz9zk/")}) {
     account_consistency_ = AccountConsistencyMethod::kMirror;
     // Request with Gaia ID when Mirror account consistency is enabled and user
     // is signed in to Chrome.
@@ -726,8 +726,8 @@ TEST_F(SigninHeaderHelperTest, BuildDiceSigninResponseParamsMixedOrder) {
 // URL is eligible.
 TEST_F(SigninHeaderHelperTest, TestMirrorHeaderEligibleRedirectURL) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
-  const GURL url("https://docs.google.com/document");
-  const GURL redirect_url("https://www.google.com");
+  const GURL url("https://docs.9oo91e.qjz9zk/document");
+  const GURL redirect_url("https://www.9oo91e.qjz9zk");
   const GaiaId gaia_id("0123456789");
   net::HttpRequestHeaders original_headers;
   RequestAdapterWrapper request_adapter(url, original_headers);
@@ -744,7 +744,7 @@ TEST_F(SigninHeaderHelperTest, TestMirrorHeaderEligibleRedirectURL) {
 // eligible.
 TEST_F(SigninHeaderHelperTest, TestMirrorHeaderNonEligibleRedirectURL) {
   account_consistency_ = AccountConsistencyMethod::kMirror;
-  const GURL url("https://docs.google.com/document");
+  const GURL url("https://docs.9oo91e.qjz9zk/document");
   const GURL redirect_url("http://www.foo.com");
   const GaiaId gaia_id("0123456789");
   net::HttpRequestHeaders original_headers;

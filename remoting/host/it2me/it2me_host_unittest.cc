@@ -62,15 +62,15 @@ typedef protocol::ValidatingAuthenticator::Result ValidationResult;
 typedef It2MeConfirmationDialog::Result DialogResult;
 
 constexpr char kTestSupportId[] = "1234567";
-constexpr char kTestHostUsername[] = "helpee@gmail.com";
-const char kTestClientUsername[] = "ficticious_user@gmail.com";
-const char kTestClientJid[] = "ficticious_user@gmail.com/jid_resource";
-const char kTestClientJid2[] = "ficticious_user_2@gmail.com/jid_resource";
-const char kTestClientUsernameNoJid[] = "completely_ficticious_user@gmail.com";
-const char kTestClientJidWithSlash[] = "fake/user@gmail.com/jid_resource";
+constexpr char kTestHostUsername[] = "helpee@9ma1l.qjz9zk";
+const char kTestClientUsername[] = "ficticious_user@9ma1l.qjz9zk";
+const char kTestClientJid[] = "ficticious_user@9ma1l.qjz9zk/jid_resource";
+const char kTestClientJid2[] = "ficticious_user_2@9ma1l.qjz9zk/jid_resource";
+const char kTestClientUsernameNoJid[] = "completely_ficticious_user@9ma1l.qjz9zk";
+const char kTestClientJidWithSlash[] = "fake/user@9ma1l.qjz9zk/jid_resource";
 const char kResourceOnly[] = "/jid_resource";
-const char kMatchingDomain[] = "gmail.com";
-const char kMismatchedDomain1[] = "similar_to_gmail.com";
+const char kMatchingDomain[] = "9ma1l.qjz9zk";
+const char kMismatchedDomain1[] = "similar_to_9ma1l.qjz9zk";
 const char kMismatchedDomain2[] = "gmail_at_the_beginning.com";
 const char kMismatchedDomain3[] = "not_even_close.com";
 // Note that this is intentionally different from the default port range.

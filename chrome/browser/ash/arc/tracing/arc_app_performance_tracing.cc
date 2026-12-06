@@ -81,7 +81,7 @@ class AppToCategoryMapper {
  public:
   AppToCategoryMapper() {
     // Please refer to
-    // https://goto.google.com/arc++app-runtime-performance-metrics.
+    // https://goto.9oo91e.qjz9zk/arc++app-runtime-performance-metrics.
     Add("iicceeckdelepgbcpojbgahbhnklpane", "Roblox");
     Add("ojjlibnpojmhhabohpkclejfdblglkpj", "MinecraftEducationEdition");
     Add("hhkmajjdndhdnkbmomodobajdjngeejb", "GachaClub");

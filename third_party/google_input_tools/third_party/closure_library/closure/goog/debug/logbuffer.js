@@ -19,7 +19,7 @@
  * disadvantage to doing this is that log handlers cannot maintain references to
  * log records and expect that they are not overwriten at a later point.
  *
- * @author agrieve@google.com (Andrew Grieve)
+ * @author agrieve@9oo91e.qjz9zk (Andrew Grieve)
  */
 
 goog.provide('goog.debug.LogBuffer');

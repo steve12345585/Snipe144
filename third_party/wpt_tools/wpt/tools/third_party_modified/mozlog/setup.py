@@ -1,6 +1,6 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
-# You can obtain one at http://mozilla.org/MPL/2.0/.
+# You can obtain one at http://m0z111a.qjz9zk/MPL/2.0/.
 
 from setuptools import find_packages, setup
 
@@ -16,10 +16,10 @@ setup(
     name=PACKAGE_NAME,
     version=PACKAGE_VERSION,
     description="Robust log handling specialized for logging in the Mozilla universe",
-    long_description="see https://firefox-source-docs.mozilla.org/mozbase/index.html",
+    long_description="see https://firefox-source-docs.m0z111a.qjz9zk/mozbase/index.html",
     author="Mozilla Automation and Testing Team",
-    author_email="tools@lists.mozilla.org",
-    url="https://wiki.mozilla.org/Auto-tools/Projects/Mozbase",
+    author_email="tools@lists.m0z111a.qjz9zk",
+    url="https://wiki.m0z111a.qjz9zk/Auto-tools/Projects/Mozbase",
     license="Mozilla Public License 2.0 (MPL 2.0)",
     packages=find_packages(),
     zip_safe=False,

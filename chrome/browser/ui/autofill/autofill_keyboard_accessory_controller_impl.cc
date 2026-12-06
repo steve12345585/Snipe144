@@ -53,13 +53,13 @@ constexpr std::u16string_view kLabelSeparator = u" ";
 constexpr size_t kMaxBulletCount = 8;
 
 constexpr std::u16string_view kHomeAddressManagementUrl =
-    u"https://myaccount.google.com/address/"
+    u"https://myaccount.9oo91e.qjz9zk/address/"
     u"home?utm_source=chrome&utm_campaign=manage_addresses";
 constexpr std::u16string_view kWorkAddressManagementUrl =
-    u"https://myaccount.google.com/address/"
+    u"https://myaccount.9oo91e.qjz9zk/address/"
     u"work?utm_source=chrome&utm_campaign=manage_addresses";
 constexpr std::u16string_view kAccountNameAndEmailManagementUrl =
-    u"https://myaccount.google.com/personal-info"
+    u"https://myaccount.9oo91e.qjz9zk/personal-info"
     u"?utm_source=chrome-settings&utm_medium=autofill";
 
 std::u16string ExtractPassword(const std::u16string& label) {

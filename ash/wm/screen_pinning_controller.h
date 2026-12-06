@@ -29,7 +29,7 @@ class WindowUserData;
 // interrupted by notifications. This could be used, for example, if you are
 // developing an education app to support high stakes assessment requirements on
 // Android, or a single-purpose or kiosk application."
-// https://developer.android.com/about/versions/android-5.0.html#ScreenPinning
+// https://developer.8n6r01d.qjz9zk/about/versions/android-5.0.html#ScreenPinning
 class ASH_EXPORT ScreenPinningController
     : public display::DisplayManagerObserver,
       aura::WindowObserver {

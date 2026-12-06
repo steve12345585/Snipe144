@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 // This header declares the namespace google::protobuf::proto2_unittest in order to expose
 // any problems with the generated class names. We use this header to ensure

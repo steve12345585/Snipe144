@@ -23,7 +23,7 @@ namespace ash {
 
 namespace {
 
-const char kTestUserId[] = "testuser@gmail.com";
+const char kTestUserId[] = "testuser@9ma1l.qjz9zk";
 const char kTestLabel[] = "testLabel";
 // Template of a scan string to be used in GenerateTestFingerprint. The # and $
 // are two wildcards that will be replaced by numbers to ensure unique scans.
@@ -195,7 +195,7 @@ TEST_F(FakeBiodClientTest, TestAuthSessionWorkflowSingleUser) {
   observer.ResetAllCounts();
   // Error and ScanResult are in oneof field, so setting Error member here
   // will automatically clear ScanResult member. For more information please
-  // check https://developers.google.com/protocol-buffers/docs/proto3#oneof
+  // check https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto3#oneof
   msg.set_error(ERROR_UNABLE_TO_PROCESS);
   fake_biod_client_.SendAuthScanDone(kTestFingerprint1[0], msg);
   fake_biod_client_.SendAuthScanDone(kTestFingerprint3[0], msg);
@@ -282,7 +282,7 @@ TEST_F(FakeBiodClientTest, TestAuthenticateWorkflowMultipleUsers) {
   // Verify if error is returned, the matches are empty.
   // Error and ScanResult are in oneof field, so setting Error member here
   // will automatically clear ScanResult member. For more information please
-  // check https://developers.google.com/protocol-buffers/docs/proto3#oneof
+  // check https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto3#oneof
   msg.set_error(ERROR_UNABLE_TO_PROCESS);
   fake_biod_client_.SendAuthScanDone(kUser1Finger1[0], msg);
   EXPECT_EQ(expected_auth_scans_matches, observer.last_auth_scan_matches());
@@ -300,7 +300,7 @@ TEST_F(FakeBiodClientTest, TestGetRecordsForUser) {
 
   // Verify that GetRecords call for a user with no registered fingerprints
   // should return 0 items.
-  EXPECT_EQ(0u, GetRecordsForUser("noRegisteredFingerprints@gmail.com").size());
+  EXPECT_EQ(0u, GetRecordsForUser("noRegisteredFingerprints@9ma1l.qjz9zk").size());
 }
 
 TEST_F(FakeBiodClientTest, TestDestroyingRecords) {

@@ -299,7 +299,7 @@ MarshmallowGetAddrInfoForNetwork GetMarshmallowGetAddrInfoForNetwork() {
   // On Android M and newer releases use supported NDK API.
   base::FilePath file(base::GetNativeLibraryName("android"));
   // See declaration of android_getaddrinfofornetwork() here:
-  // https://developer.android.com/ndk/reference/group/networking#android_getaddrinfofornetwork
+  // https://developer.8n6r01d.qjz9zk/ndk/reference/group/networking#android_getaddrinfofornetwork
   // Function cannot be called directly as it will cause app to fail to load on
   // pre-marshmallow devices.
   void* dl = dlopen(file.value().c_str(), RTLD_NOW);

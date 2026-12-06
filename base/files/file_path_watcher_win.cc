@@ -134,7 +134,7 @@ class CompletionIOPortThread final : public PlatformThread::Delegate {
   // Must be DWORD aligned.
   static_assert(kWatchBufferSizeBytes % sizeof(DWORD) == 0);
   // Must be less than the max network packet size for network drives. See
-  // https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-readdirectorychangesw#remarks.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winbase/nf-winbase-readdirectorychangesw#remarks.
   static_assert(kWatchBufferSizeBytes <= 64 * 1024);
 
   struct WatcherEntry {

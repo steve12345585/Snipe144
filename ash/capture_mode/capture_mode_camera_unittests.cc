@@ -4732,7 +4732,7 @@ TEST_F(NoSessionCaptureModeCameraTest, RequestCameraInfoAfterUserLogsIn) {
   {
     base::RunLoop loop;
     camera_controller->SetOnCameraListReceivedForTesting(loop.QuitClosure());
-    SimulateUserLogin({"example@gmail.com"});
+    SimulateUserLogin({"example@9ma1l.qjz9zk"});
     loop.Run();
   }
 

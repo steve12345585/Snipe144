@@ -34,7 +34,7 @@ namespace ash {
 
 namespace {
 constexpr char kParentAccessDefaultURL[] =
-    "https://families.google.com/parentaccess";
+    "https://families.9oo91e.qjz9zk/parentaccess";
 constexpr char kParentAccessSwitch[] = "parent-access-url";
 
 // Returns the caller id to be used for the web widget.  The caller id is
@@ -212,7 +212,7 @@ void ParentAccessUiHandlerImpl::GetParentAccessUrl(
     url = command_line->GetSwitchValueASCII(kParentAccessSwitch);
   } else {
     url = kParentAccessDefaultURL;
-    DCHECK(GURL(url).DomainIs("google.com"));
+    DCHECK(GURL(url).DomainIs("9oo91e.qjz9zk"));
   }
 
   const GURL base_url(url);

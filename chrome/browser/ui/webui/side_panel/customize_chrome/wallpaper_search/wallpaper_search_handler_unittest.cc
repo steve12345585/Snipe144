@@ -189,7 +189,7 @@ class WallpaperSearchHandlerTest : public testing::Test {
   }
 
   const std::string kGstaticBaseURL =
-      "https://www.gstatic.com/chrome-wallpaper-search/";
+      "https://www.95tat1c.qjz9zk/chrome-wallpaper-search/";
   const std::string kDescriptorsLoadURL =
       base::StrCat({kGstaticBaseURL, "descriptors_en-US.json"});
   void SetUpDescriptorsResponseWithData(const std::string& response) {
@@ -742,7 +742,7 @@ TEST_F(WallpaperSearchHandlerTest, GetWallpaperSearchResults_Success) {
   optimization_guide::proto::Any result;
   result.set_value(serialized_metadata);
   result.set_type_url(
-      base::StrCat({"type.googleapis.com/", response.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", response.GetTypeName()}));
 
   std::vector<side_panel::customize_chrome::mojom::WallpaperSearchResultPtr>
       images;
@@ -853,7 +853,7 @@ TEST_F(WallpaperSearchHandlerTest, GetWallpaperSearchResults_MultipleRequests) {
   optimization_guide::proto::Any result1;
   result1.set_value(serialized_metadata1);
   result1.set_type_url(
-      base::StrCat({"type.googleapis.com/", response1.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", response1.GetTypeName()}));
 
   std::vector<side_panel::customize_chrome::mojom::WallpaperSearchResultPtr>
       images1;
@@ -918,7 +918,7 @@ TEST_F(WallpaperSearchHandlerTest, GetWallpaperSearchResults_MultipleRequests) {
   optimization_guide::proto::Any result2;
   result2.set_value(serialized_metadata2);
   result2.set_type_url(
-      base::StrCat({"type.googleapis.com/", response2.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", response2.GetTypeName()}));
 
   std::vector<side_panel::customize_chrome::mojom::WallpaperSearchResultPtr>
       images2;
@@ -1151,7 +1151,7 @@ TEST_F(WallpaperSearchHandlerTest, GetWallpaperSearchResults_NoImages) {
   optimization_guide::proto::Any result;
   result.set_value(serialized_metadata);
   result.set_type_url(
-      base::StrCat({"type.googleapis.com/", response.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", response.GetTypeName()}));
 
   std::vector<side_panel::customize_chrome::mojom::WallpaperSearchResultPtr>
       images;
@@ -1450,7 +1450,7 @@ TEST_F(WallpaperSearchHandlerTest, SetBackgroundToWallpaperSearchResult) {
   optimization_guide::proto::Any result;
   result.set_value(serialized_metadata);
   result.set_type_url(
-      base::StrCat({"type.googleapis.com/", response.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", response.GetTypeName()}));
 
   std::vector<side_panel::customize_chrome::mojom::WallpaperSearchResultPtr>
       images;
@@ -1586,7 +1586,7 @@ TEST_F(WallpaperSearchHandlerTest, SetUserFeedback) {
   optimization_guide::proto::Any result1;
   result1.set_value(serialized_metadata1);
   result1.set_type_url(
-      base::StrCat({"type.googleapis.com/", response1.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", response1.GetTypeName()}));
   std::move(done_callback1)
       .Run(optimization_guide::OptimizationGuideModelExecutionResult(
                base::ok(result1), nullptr),
@@ -1634,7 +1634,7 @@ TEST_F(WallpaperSearchHandlerTest, SetUserFeedback) {
   optimization_guide::proto::Any result2;
   result2.set_value(serialized_metadata2);
   result2.set_type_url(
-      base::StrCat({"type.googleapis.com/", response2.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", response2.GetTypeName()}));
 
   std::move(done_callback2)
       .Run(optimization_guide::OptimizationGuideModelExecutionResult(

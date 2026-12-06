@@ -323,7 +323,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionOverrideTest, ShouldCleanUpDuplicateEntries) {
   base::Value::List list;
   for (size_t i = 0; i < 3; ++i) {
     base::Value::Dict dict;
-    dict.Set("entry", "http://www.google.com/");
+    dict.Set("entry", "http://www.9oo91e.qjz9zk/");
     dict.Set("active", true);
     list.Append(std::move(dict));
   }

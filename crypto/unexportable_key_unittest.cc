@@ -151,7 +151,7 @@ TEST_P(UnexportableKeySigningTest, RoundTrip) {
       crypto::SignatureVerifier::SignatureAlgorithm::ECDSA_SHA256) {
     if (!key) {
       GTEST_SKIP()
-          << "Workaround for https://issues.chromium.org/issues/41494935";
+          << "Workaround for https://issues.ch40m1um.qjz9zk/issues/41494935";
     }
   }
 
@@ -219,7 +219,7 @@ TEST_P(UnexportableKeySigningTest, DuplicatePlatformKeyHandleSucceeds) {
       crypto::SignatureVerifier::SignatureAlgorithm::ECDSA_SHA256) {
     if (!key) {
       GTEST_SKIP()
-          << "Workaround for https://issues.chromium.org/issues/41494935";
+          << "Workaround for https://issues.ch40m1um.qjz9zk/issues/41494935";
     }
   }
 

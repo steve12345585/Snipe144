@@ -381,9 +381,9 @@ class _BlinkPerfBenchmark(perf_benchmark.PerfBenchmark):
 
 
 @benchmark.Info(emails=[
-                    'aleventhal@chromium.org',
-                    'gregoryd@google.com',
-                    'lucasradaelli@google.com'
+                    'aleventhal@ch40m1um.qjz9zk',
+                    'gregoryd@9oo91e.qjz9zk',
+                    'lucasradaelli@9oo91e.qjz9zk'
                 ],
                 component='Blink>Accessibility',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
@@ -401,8 +401,8 @@ class BlinkPerfAccessibility(_BlinkPerfBenchmark):
 
 @benchmark.Info(component='Blink>Bindings',
                 emails=[
-                    'jbroman@chromium.org', 'japhet@chromium.org',
-                    'haraken@chromium.org'
+                    'jbroman@ch40m1um.qjz9zk', 'japhet@ch40m1um.qjz9zk',
+                    'haraken@ch40m1um.qjz9zk'
                 ],
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfBindings(_BlinkPerfBenchmark):
@@ -486,8 +486,8 @@ class ServiceWorkerRequestHandler(
 
 @benchmark.Info(component='Blink>ServiceWorker',
                 emails=[
-                    'yyanagisawa@chromium.org',
-                    'chrome-worker@google.com',
+                    'yyanagisawa@ch40m1um.qjz9zk',
+                    'chrome-worker@9oo91e.qjz9zk',
                 ],
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfServiceWorker(_BlinkPerfBenchmark):
@@ -514,7 +514,7 @@ class BlinkPerfServiceWorker(_BlinkPerfBenchmark):
     return story_set
 
 
-@benchmark.Info(emails=['csharrison@chromium.org'],
+@benchmark.Info(emails=['csharrison@ch40m1um.qjz9zk'],
                 component='Blink>Internals>WTF',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfBase64(_BlinkPerfBenchmark):
@@ -526,7 +526,7 @@ class BlinkPerfBase64(_BlinkPerfBenchmark):
     return 'UNSCHEDULED_blink_perf.base64'
 
 
-@benchmark.Info(emails=['futhark@chromium.org', 'andruud@chromium.org'],
+@benchmark.Info(emails=['futhark@ch40m1um.qjz9zk', 'andruud@ch40m1um.qjz9zk'],
                 documentation_url='https://bit.ly/blink-perf-benchmarks',
                 component='Blink>CSS')
 class BlinkPerfCSS(_BlinkPerfBenchmark):
@@ -538,7 +538,7 @@ class BlinkPerfCSS(_BlinkPerfBenchmark):
     return 'blink_perf.css'
 
 
-@benchmark.Info(emails=['masonf@chromium.org'],
+@benchmark.Info(emails=['masonf@ch40m1um.qjz9zk'],
                 component='Blink>DOM',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfDOM(_BlinkPerfBenchmark):
@@ -550,7 +550,7 @@ class BlinkPerfDOM(_BlinkPerfBenchmark):
     return 'blink_perf.dom'
 
 
-@benchmark.Info(emails=['masonf@chromium.org'],
+@benchmark.Info(emails=['masonf@ch40m1um.qjz9zk'],
                 component='Blink>DOM',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfEvents(_BlinkPerfBenchmark):
@@ -562,7 +562,7 @@ class BlinkPerfEvents(_BlinkPerfBenchmark):
     return 'blink_perf.events'
 
 
-@benchmark.Info(emails=['dalecurtis@chromium.org', 'vmpstr@chromium.org'],
+@benchmark.Info(emails=['dalecurtis@ch40m1um.qjz9zk', 'vmpstr@ch40m1um.qjz9zk'],
                 component='Internals>Images>Codecs',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfImageDecoder(_BlinkPerfBenchmark):
@@ -580,7 +580,7 @@ class BlinkPerfImageDecoder(_BlinkPerfBenchmark):
 
 
 @benchmark.Info(
-    emails=['ikilpatrick@chromium.org', 'kojii@chromium.org'],
+    emails=['ikilpatrick@ch40m1um.qjz9zk', 'kojii@ch40m1um.qjz9zk'],
     component='Blink>Layout',
     documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfLayout(_BlinkPerfBenchmark):
@@ -592,7 +592,7 @@ class BlinkPerfLayout(_BlinkPerfBenchmark):
     return 'blink_perf.layout'
 
 
-@benchmark.Info(emails=['pmeenan@chromium.org', 'kouhei@chromium.org'],
+@benchmark.Info(emails=['pmeenan@ch40m1um.qjz9zk', 'kouhei@ch40m1um.qjz9zk'],
                 component='Blink>Loader',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfLoading(_BlinkPerfBenchmark):
@@ -604,7 +604,7 @@ class BlinkPerfLoading(_BlinkPerfBenchmark):
     return 'UNSCHEDULED_blink_perf.loading'
 
 
-@benchmark.Info(emails=['ayui@chromium.org'],
+@benchmark.Info(emails=['ayui@ch40m1um.qjz9zk'],
                 component='Blink>Storage',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfOWPStorage(_BlinkPerfBenchmark):
@@ -625,7 +625,7 @@ class BlinkPerfOWPStorage(_BlinkPerfBenchmark):
     ])
 
 
-@benchmark.Info(emails=['pdr@chromium.org', 'wangxianzhu@chromium.org'],
+@benchmark.Info(emails=['pdr@ch40m1um.qjz9zk', 'wangxianzhu@ch40m1um.qjz9zk'],
                 component='Blink>Paint',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfPaint(_BlinkPerfBenchmark):
@@ -637,7 +637,7 @@ class BlinkPerfPaint(_BlinkPerfBenchmark):
     return 'blink_perf.paint'
 
 
-@benchmark.Info(emails=['sullivan@chromium.org'],
+@benchmark.Info(emails=['sullivan@ch40m1um.qjz9zk'],
                 component='Blink>PerformanceAPIs',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfPerformanceAPIs(_BlinkPerfBenchmark):
@@ -649,7 +649,7 @@ class BlinkPerfPerformanceAPIs(_BlinkPerfBenchmark):
     return 'UNSCHEDULED_blink_perf.performance_apis'
 
 
-@benchmark.Info(emails=['masonf@chromium.org'],
+@benchmark.Info(emails=['masonf@ch40m1um.qjz9zk'],
                 component='Blink>HTML>Parser',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfParser(_BlinkPerfBenchmark):
@@ -661,7 +661,7 @@ class BlinkPerfParser(_BlinkPerfBenchmark):
     return 'blink_perf.parser'
 
 
-@benchmark.Info(emails=['fs@opera.com', 'pdr@chromium.org'],
+@benchmark.Info(emails=['fs@opera.com', 'pdr@ch40m1um.qjz9zk'],
                 component='Blink>SVG',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfSVG(_BlinkPerfBenchmark):
@@ -673,7 +673,7 @@ class BlinkPerfSVG(_BlinkPerfBenchmark):
     return 'blink_perf.svg'
 
 
-@benchmark.Info(emails=['masonf@chromium.org'],
+@benchmark.Info(emails=['masonf@ch40m1um.qjz9zk'],
                 component='Blink>DOM>ShadowDOM',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfShadowDOM(_BlinkPerfBenchmark):
@@ -685,7 +685,7 @@ class BlinkPerfShadowDOM(_BlinkPerfBenchmark):
     return 'blink_perf.shadow_dom'
 
 
-@benchmark.Info(emails=['vmpstr@chromium.org', 'pdr@chromium.org'],
+@benchmark.Info(emails=['vmpstr@ch40m1um.qjz9zk', 'pdr@ch40m1um.qjz9zk'],
                 component='Blink>Paint',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfDisplayLocking(_BlinkPerfBenchmark):
@@ -701,7 +701,7 @@ class BlinkPerfDisplayLocking(_BlinkPerfBenchmark):
       ['--enable-blink-features=DisplayLocking,CSSContentSize'])
 
 
-@benchmark.Info(emails=['hongchan@chromium.org', 'mjwilson@chromium.org'],
+@benchmark.Info(emails=['hongchan@ch40m1um.qjz9zk', 'mjwilson@ch40m1um.qjz9zk'],
                 component='Blink>WebAudio',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfWebAudio(_BlinkPerfBenchmark):
@@ -713,7 +713,7 @@ class BlinkPerfWebAudio(_BlinkPerfBenchmark):
     return 'blink_perf.webaudio'
 
 
-@benchmark.Info(emails=['media-dev@chromium.org', 'eugene@chromium.org'],
+@benchmark.Info(emails=['media-dev@ch40m1um.qjz9zk', 'eugene@ch40m1um.qjz9zk'],
                 component='Blink>WebCodecs',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
 class BlinkPerfWebCodecs(_BlinkPerfBenchmark):
@@ -726,9 +726,9 @@ class BlinkPerfWebCodecs(_BlinkPerfBenchmark):
 
 
 @benchmark.Info(emails=[
-    'kbr@chromium.org',
-    'kainino@chromium.org',
-    'webgl-team@google.com',
+    'kbr@ch40m1um.qjz9zk',
+    'kainino@ch40m1um.qjz9zk',
+    'webgl-team@9oo91e.qjz9zk',
 ],
                 component='Blink>WebGL',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
@@ -741,9 +741,9 @@ class BlinkPerfWebGL(_BlinkPerfBenchmark):
 
 
 @benchmark.Info(emails=[
-    'kainino@chromium.org',
-    'cwallez@chromium.org',
-    'webgpu-dev-team@google.com',
+    'kainino@ch40m1um.qjz9zk',
+    'cwallez@ch40m1um.qjz9zk',
+    'webgpu-dev-team@9oo91e.qjz9zk',
 ],
                 component='Blink>WebGPU',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
@@ -777,9 +777,9 @@ class BlinkPerfWebGPU(_BlinkPerfBenchmark):
 
 
 @benchmark.Info(emails=[
-    'kainino@chromium.org',
-    'cwallez@chromium.org',
-    'webgpu-dev-team@google.com',
+    'kainino@ch40m1um.qjz9zk',
+    'cwallez@ch40m1um.qjz9zk',
+    'webgpu-dev-team@9oo91e.qjz9zk',
 ],
                 component='Blink>WebGPU',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')
@@ -814,7 +814,7 @@ class BlinkPerfWebGPUCompat(_BlinkPerfBenchmark):
 
 
 @benchmark.Info(emails=[
-    'bokan@chromium.org', 'khushalsagar@chromium.org', 'vmpstr@chromium.org'
+    'bokan@ch40m1um.qjz9zk', 'khushalsagar@ch40m1um.qjz9zk', 'vmpstr@ch40m1um.qjz9zk'
 ],
                 component='Blink>ViewTransitions',
                 documentation_url='https://bit.ly/blink-perf-benchmarks')

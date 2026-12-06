@@ -101,7 +101,7 @@ constexpr Translation kNameTranslations[] = {
 
 ExternalInstallOptions GetConfigForGoogleCalendar() {
   ExternalInstallOptions options(
-      /*install_url=*/GURL("https://calendar.google.com/calendar/"
+      /*install_url=*/GURL("https://calendar.9oo91e.qjz9zk/calendar/"
                            "installwebapp?usp=chrome_default"),
 #if BUILDFLAG(IS_CHROMEOS)
       /*user_display_mode=*/mojom::UserDisplayMode::kStandalone,
@@ -118,14 +118,14 @@ ExternalInstallOptions GetConfigForGoogleCalendar() {
 
   options.only_use_app_info_factory = true;
   options.app_info_factory = base::BindRepeating([]() {
-    GURL start_url = GURL("https://calendar.google.com/calendar/r");
+    GURL start_url = GURL("https://calendar.9oo91e.qjz9zk/calendar/r");
     // `manifest_id` must remain fixed even if start_url changes.
     webapps::ManifestId manifest_id = GenerateManifestIdFromStartUrlOnly(
-        GURL("https://calendar.google.com/calendar/r"));
+        GURL("https://calendar.9oo91e.qjz9zk/calendar/r"));
     auto info = std::make_unique<WebAppInstallInfo>(manifest_id, start_url);
     info->title = base::UTF8ToUTF16(
         GetTranslatedName("Google Calendar", kNameTranslations));
-    info->scope = GURL("https://calendar.google.com/calendar/");
+    info->scope = GURL("https://calendar.9oo91e.qjz9zk/calendar/");
     info->display_mode = DisplayMode::kStandalone;
     info->icon_bitmaps.any = LoadBundledIcons(
         {IDR_PREINSTALLED_WEB_APPS_GOOGLE_CALENDAR_ICON_192_PNG});

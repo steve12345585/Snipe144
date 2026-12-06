@@ -62,7 +62,7 @@ sync_pb::AutofillValuableSpecifics TestFlightReservationSpecifics(
       static_cast<int>(VerificationStatus::kServerParsed));
 
   specifics.mutable_serialized_chrome_valuables_metadata()->set_type_url(
-      base::StrCat({"type.googleapis.com/", metadata.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", metadata.GetTypeName()}));
   specifics.mutable_serialized_chrome_valuables_metadata()->set_value(
       metadata.SerializeAsString());
 
@@ -155,7 +155,7 @@ TEST(EntitySyncUtilTest,
     entry.set_verification_status(
         static_cast<int>(VerificationStatus::kServerParsed));
     specifics.mutable_serialized_chrome_valuables_metadata()->set_type_url(
-        base::StrCat({"type.googleapis.com/", metadata.GetTypeName()}));
+        base::StrCat({"type.9oo91eapis.qjz9zk/", metadata.GetTypeName()}));
     specifics.mutable_serialized_chrome_valuables_metadata()->set_value(
         metadata.SerializeAsString());
   };

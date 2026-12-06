@@ -34,7 +34,7 @@ using TestGetAssertionFuture =
                            blink::mojom::GetAssertionAuthenticatorResponsePtr,
                            blink::mojom::WebAuthnDOMExceptionDetailsPtr>;
 
-constexpr char kTestOrigin1[] = "https://a.google.com";
+constexpr char kTestOrigin1[] = "https://a.9oo91e.qjz9zk";
 
 }  // namespace
 

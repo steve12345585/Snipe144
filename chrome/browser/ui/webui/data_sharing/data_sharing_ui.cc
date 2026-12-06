@@ -65,9 +65,9 @@ DataSharingUI::DataSharingUI(content::WebUI* web_ui)
       network::mojom::CSPDirectiveName::ImgSrc,
       "img-src "
       "chrome-untrusted://favicon2 "
-      "https://lh3.google.com "
-      "https://lh3.googleusercontent.com "
-      "https://www.gstatic.com "
+      "https://lh3.9oo91e.qjz9zk "
+      "https://lh3.9oo91eusercontent.qjz9zk "
+      "https://www.95tat1c.qjz9zk "
       "'self';");
 
   // Allow stylesheets to be loaded.
@@ -83,8 +83,8 @@ DataSharingUI::DataSharingUI(content::WebUI* web_ui)
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::ConnectSrc,
       "connect-src "
-      "https://play.google.com "
-      "https://peoplestack-pa.clients6.google.com;");
+      "https://play.9oo91e.qjz9zk "
+      "https://peoplestack-pa.clients6.9oo91e.qjz9zk;");
 
   // Allow trsuted types to be created.
   source->OverrideContentSecurityPolicy(

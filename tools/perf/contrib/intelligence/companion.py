@@ -11,10 +11,10 @@ import page_sets
 
 
 @benchmark.Info(
-    emails=['mgeorgaklis@google.com'],
+    emails=['mgeorgaklis@9oo91e.qjz9zk'],
     component='UI>Browser',
     documentation_url=
-    'https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/ui/views/side_panel/companion/'
+    'https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/ui/views/side_panel/companion/'
 )
 class Companion(perf_benchmark.PerfBenchmark):
   """Companion Benchmark."""

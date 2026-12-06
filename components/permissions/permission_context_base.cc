@@ -163,7 +163,7 @@ void PermissionContextBase::RequestPermission(
         "Page Info which can be accessed by clicking the tune icon next to "
         "the URL"
 #endif
-        ". See https://www.chromestatus.com/feature/6443143280984064 for "
+        ". See https://www.ch40mestatus.qjz9zk/feature/6443143280984064 for "
         "more information.";
     switch (result.source) {
       case content::PermissionStatusSource::KILL_SWITCH:

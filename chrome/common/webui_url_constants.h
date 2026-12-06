@@ -204,6 +204,8 @@ inline constexpr char kChromeUINewTabPageThirdPartyURL[] =
     "chrome://new-tab-page-third-party/";
 inline constexpr char kChromeUINewTabPageURL[] = "chrome://new-tab-page/";
 inline constexpr char kChromeUINewTabURL[] = "chrome://newtab/";
+inline constexpr char kChromeUISnipeNewTabHost[] = "snipe-newtab";
+inline constexpr char kChromeUISnipeNewTabURL[] = "chrome://snipe-newtab/";
 inline constexpr char kChromeUINewTabFooterURL[] = "chrome://newtab-footer/";
 inline constexpr char kChromeUIUntrustedNtpMicrosoftAuthHost[] =
     "ntp-microsoft-auth";
@@ -250,7 +252,7 @@ inline constexpr char kChromeUIPrivacySandboxInternalsHost[] =
 inline constexpr char kChromeUIPrivacySandboxInternalsURL[] =
     "chrome://privacy-sandbox-internals";
 inline constexpr char16_t kChromeUIPrivacySandboxManageTopicsLearnMoreURL[] =
-    u"https://support.google.com/chrome?p=ad_privacy";
+    u"https://support.9oo91e.qjz9zk/chrome?p=ad_privacy";
 inline constexpr char16_t kChromeUIPrivacySandboxTopicsURL[] =
     u"chrome://settings/adPrivacy/interests";
 inline constexpr char kChromeUIProfileInternalsHost[] = "profile-internals";

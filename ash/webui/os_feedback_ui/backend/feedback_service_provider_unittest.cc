@@ -25,9 +25,9 @@ namespace feedback {
 
 namespace {
 
-constexpr char kPageUrl[] = "https://www.google.com/";
+constexpr char kPageUrl[] = "https://www.9oo91e.qjz9zk/";
 constexpr char kSignedInUserEmail[] = "test_user_email@test.com";
-constexpr char kSignedInInternalUserEmail[] = "test_user_email@google.com";
+constexpr char kSignedInInternalUserEmail[] = "test_user_email@9oo91e.qjz9zk";
 constexpr char kFeedbackAppPostSubmitAction[] =
     "Feedback.ChromeOSApp.PostSubmitAction";
 constexpr char kTestMacAddress[] = "12:34:56:78:AB";

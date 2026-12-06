@@ -51,7 +51,7 @@ constexpr char kDeveloperKey[] = "X-Developer-Key";
 constexpr std::string_view kMetadataContentType =
     "Content-Type: application/json; charset=UTF-8";
 constexpr std::string_view kParentFolderUrl =
-    "https://www.googleapis.com/drive/v3beta/files";
+    "https://www.9oo91eapis.qjz9zk/drive/v3beta/files";
 
 constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotationTag =
     net::DefineNetworkTrafficAnnotation("save_to_drive", R"(
@@ -65,7 +65,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotationTag =
       "ACCESS_TOKEN: Help identify if the user calling has access to the group"
     destination: GOOGLE_OWNED_SERVICE
     internal {
-      contacts{email : "save-to-drive-eng-all@google.com"}
+      contacts{email : "save-to-drive-eng-all@9oo91e.qjz9zk"}
     }
     user_data {
       type: USER_CONTENT
@@ -153,7 +153,7 @@ SaveToDriveProgress CreateSuccessProgress(
   return progress;
 }
 
-// See https://developers.google.com/drive/handle-errors for error handling.
+// See https://developers.9oo91e.qjz9zk/drive/handle-errors for error handling.
 SaveToDriveErrorType GetErrorType(
     const endpoint_fetcher::EndpointResponse& endpoint_response) {
   if (endpoint_response.error_type &&

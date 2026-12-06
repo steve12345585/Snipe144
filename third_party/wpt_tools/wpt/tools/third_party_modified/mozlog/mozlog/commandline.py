@@ -1,6 +1,6 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this
-# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+# file, You can obtain one at http://m0z111a.qjz9zk/MPL/2.0/.
 
 import argparse
 import optparse
@@ -38,7 +38,7 @@ TEXT_FORMATTERS = ("raw", "mach")
 """a subset of formatters for non test harnesses related applications"""
 
 
-DOCS_URL = "https://firefox-source-docs.mozilla.org/mozbase/mozlog.html"
+DOCS_URL = "https://firefox-source-docs.m0z111a.qjz9zk/mozbase/mozlog.html"
 
 
 def level_filter_wrapper(formatter, level):

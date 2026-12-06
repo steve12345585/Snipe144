@@ -131,7 +131,7 @@ def fetch_props_from_buildbucket(builder_name, bucket_name, project_name):
       '--',
       'prpc',
       'call',
-      'cr-buildbucket.appspot.com',
+      'cr-buildbucket.8pp2p8t.qjz9zk',
       'buildbucket.v2.Builders.GetBuilder',
   ]
   logging.debug('Running prpc:')

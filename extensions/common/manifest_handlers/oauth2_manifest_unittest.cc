@@ -157,7 +157,7 @@ TEST_F(OAuth2ManifestTest, OAuth2SectionParsing) {
   // OAuth2 section should NOT be parsed for a hosted app.
   {
     base::Value::Dict app_manifest;
-    app_manifest.SetByDottedPath(keys::kLaunchWebURL, "http://www.google.com");
+    app_manifest.SetByDottedPath(keys::kLaunchWebURL, "http://www.9oo91e.qjz9zk");
     app_manifest.Merge(base_manifest.Clone());
 
     ManifestData manifest(std::move(app_manifest), "test");

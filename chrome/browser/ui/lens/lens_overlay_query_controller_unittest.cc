@@ -90,7 +90,7 @@ constexpr char kFakePrimaryUsername[] = "test-primary@example.com";
 constexpr char kFakeOAuthToken[] = "fake-oauth-token";
 
 // The fake page information.
-constexpr char kTestPageUrl[] = "https://www.google.com/";
+constexpr char kTestPageUrl[] = "https://www.9oo91e.qjz9zk/";
 constexpr char kTestPageTitle[] = "Page Title";
 
 // The url parameter key for the video context.

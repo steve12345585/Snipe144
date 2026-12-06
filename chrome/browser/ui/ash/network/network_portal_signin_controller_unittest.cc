@@ -154,7 +154,7 @@ class NetworkPortalSigninControllerTest : public testing::Test {
 
   void SimulateLogin() {
     const AccountId test_account_id(
-        AccountId::FromUserEmail("test_user@gmail.com"));
+        AccountId::FromUserEmail("test_user@9ma1l.qjz9zk"));
     test_profile_manager_.CreateTestingProfile(test_account_id.GetUserEmail());
 
     user_manager_->AddUser(test_account_id);
@@ -179,14 +179,14 @@ class NetworkPortalSigninControllerTest : public testing::Test {
 
   void SimulateLoginAsKioskApp() {
     const AccountId account_id(
-        AccountId::FromUserEmail("kiosk_app_user@gmail.com"));
+        AccountId::FromUserEmail("kiosk_app_user@9ma1l.qjz9zk"));
     user_manager::User* user = user_manager_->AddKioskChromeAppUser(account_id);
     SimulateLoginAsUser(user);
   }
 
   void SimulateLoginAsChild() {
     const AccountId account_id(
-        AccountId::FromUserEmail("child_user@gmail.com"));
+        AccountId::FromUserEmail("child_user@9ma1l.qjz9zk"));
     user_manager::User* user = user_manager_->AddChildUser(account_id);
     SimulateLoginAsUser(user);
     user_manager_->set_current_user_child(true);
@@ -387,9 +387,9 @@ TEST_F(NetworkPortalSigninControllerTest, GuestLogin) {
 TEST_F(NetworkPortalSigninControllerTest, FloatingWorkspaceDialog) {
   // We need |profile| for this test, so we cannot reuse SimulateLogin().
   const AccountId test_account_id(
-      AccountId::FromUserEmail("test_user@gmail.com"));
+      AccountId::FromUserEmail("test_user@9ma1l.qjz9zk"));
   Profile* profile =
-      test_profile_manager_.CreateTestingProfile("test_user@gmail.com");
+      test_profile_manager_.CreateTestingProfile("test_user@9ma1l.qjz9zk");
   user_manager_->AddUser(test_account_id);
   user_manager_->LoginUser(test_account_id);
   user_manager_->SwitchActiveUser(test_account_id);

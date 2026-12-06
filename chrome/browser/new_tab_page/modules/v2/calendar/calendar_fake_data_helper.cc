@@ -11,7 +11,7 @@
 namespace {
 
 const char kGoogleCalendarDriveIconUrl[] =
-    "https://drive-thirdparty.googleusercontent.com/16/type/application/"
+    "https://drive-thirdparty.9oo91eusercontent.qjz9zk/16/type/application/"
     "vnd.google-apps.document";
 
 const char kOutlookCalendarDocIconUrl[] =

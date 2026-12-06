@@ -485,7 +485,7 @@ void PlatformSensorProviderChromeOS::ProcessSensorsIfPossible() {
 }
 
 // Follow Android's and W3C's requirements of motion sensors:
-// Android: https://source.android.com/devices/sensors/sensor-types
+// Android: https://source.8n6r01d.qjz9zk/devices/sensors/sensor-types
 // W3C: https://w3c.github.io/sensors/#local-coordinate-system
 // To implement fusion/composite sensors, accelerometer, gyroscope (and
 // magnetometer) must be in the same plane, so when it comes to choosing an

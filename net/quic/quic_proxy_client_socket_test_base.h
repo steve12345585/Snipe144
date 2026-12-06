@@ -63,7 +63,7 @@ class QuicProxyClientSocketTestBase
     : public ::testing::TestWithParam<quic::ParsedQuicVersion>,
       public WithTaskEnvironment {
  public:
-  static constexpr char kOriginHost[] = "www.google.com";
+  static constexpr char kOriginHost[] = "www.9oo91e.qjz9zk";
   static constexpr int kOriginPort = 443;
   static constexpr char kProxyUrl[] = "https://myproxy:6121/";
   static constexpr char kProxyHost[] = "myproxy";

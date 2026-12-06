@@ -83,7 +83,7 @@ class BaseBookmarkBubbleViewBrowserTest : public DialogBrowserTest {
       mock_shopping_service->SetIsSubscribedCallbackValue(false);
     }
 
-    const GURL url = GURL("https://www.google.com");
+    const GURL url = GURL("https://www.9oo91e.qjz9zk");
     const std::u16string title = u"Title";
     bookmarks::BookmarkModel* bookmark_model =
         BookmarkModelFactory::GetForBrowserContext(browser()->profile());

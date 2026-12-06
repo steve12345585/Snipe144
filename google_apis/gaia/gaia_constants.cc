@@ -14,278 +14,278 @@ const char kChromeSource[] = "ChromiumBrowser";
 const char kUnexpectedServiceResponse[] = "UnexpectedServiceResponse";
 
 // OAuth scopes.
-const char kOAuth1LoginScope[] = "https://www.google.com/accounts/OAuthLogin";
+const char kOAuth1LoginScope[] = "https://www.9oo91e.qjz9zk/accounts/OAuthLogin";
 
 // Service/scope names for device management (cloud-based policy) server.
 const char kDeviceManagementServiceOAuth[] =
-    "https://www.googleapis.com/auth/chromeosdevicemanagement";
+    "https://www.9oo91eapis.qjz9zk/auth/chromeosdevicemanagement";
 
 // OAuth2 scope for access to all Google APIs.
-const char kAnyApiOAuth2Scope[] = "https://www.googleapis.com/auth/any-api";
+const char kAnyApiOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/any-api";
 
 // OAuth2 scope for access to Chrome sync APIs
 const char kChromeSyncOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chromesync";
+    "https://www.9oo91eapis.qjz9zk/auth/chromesync";
 // OAuth2 scope for access to the Chrome Sync APIs for managed profiles.
 const char kChromeSyncSupervisedOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chromesync_playpen";
+    "https://www.9oo91eapis.qjz9zk/auth/chromesync_playpen";
 
 // OAuth2 scope for parental consent logging for secondary account addition.
 const char kKidManagementPrivilegedOAuth2Scope[] =
-    "https://www.googleapis.com/auth/kid.management.privileged";
+    "https://www.9oo91eapis.qjz9zk/auth/kid.management.privileged";
 
 // OAuth2 scope for access to Google Family Link Supervision Setup.
 const char kKidsSupervisionSetupChildOAuth2Scope[] =
-    "https://www.googleapis.com/auth/kids.supervision.setup.child";
+    "https://www.9oo91eapis.qjz9zk/auth/kids.supervision.setup.child";
 
 // OAuth2 scope for access to Google Talk APIs (XMPP).
 const char kGoogleTalkOAuth2Scope[] =
-    "https://www.googleapis.com/auth/googletalk";
+    "https://www.9oo91eapis.qjz9zk/auth/googletalk";
 
 // OAuth2 scope for access to Google account information.
 const char kGoogleUserInfoEmail[] =
-    "https://www.googleapis.com/auth/userinfo.email";
+    "https://www.9oo91eapis.qjz9zk/auth/userinfo.email";
 const char kGoogleUserInfoProfile[] =
-    "https://www.googleapis.com/auth/userinfo.profile";
+    "https://www.9oo91eapis.qjz9zk/auth/userinfo.profile";
 
 // OAuth2 scope for IP protection proxy authentication
 const char kIpProtectionAuthScope[] =
-    "https://www.googleapis.com/auth/ip-protection";
+    "https://www.9oo91eapis.qjz9zk/auth/ip-protection";
 
 // OAuth2 scope for access to the parent approval widget.
 const char kParentApprovalOAuth2Scope[] =
-    "https://www.googleapis.com/auth/kids.parentapproval";
+    "https://www.9oo91eapis.qjz9zk/auth/kids.parentapproval";
 
 // OAuth2 scope for access to the people API (read-only).
 const char kPeopleApiReadOnlyOAuth2Scope[] =
-    "https://www.googleapis.com/auth/peopleapi.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/peopleapi.readonly";
 
 // OAuth2 scope for access to the people API (read-write).
 const char kPeopleApiReadWriteOAuth2Scope[] =
-    "https://www.googleapis.com/auth/peopleapi.readwrite";
+    "https://www.9oo91eapis.qjz9zk/auth/peopleapi.readwrite";
 
 // OAuth2 scope for read-write access to contacts.
-const char kContactsOAuth2Scope[] = "https://www.googleapis.com/auth/contacts";
+const char kContactsOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/contacts";
 
 // OAuth2 scope for access to the people API person's locale preferences
 // (read-only).
 const char kProfileLanguageReadOnlyOAuth2Scope[] =
-    "https://www.googleapis.com/auth/profile.language.read";
+    "https://www.9oo91eapis.qjz9zk/auth/profile.language.read";
 
 // OAuth2 scope for access to the programmatic challenge API (read-only).
 const char kProgrammaticChallengeOAuth2Scope[] =
-    "https://www.googleapis.com/auth/accounts.programmaticchallenge";
+    "https://www.9oo91eapis.qjz9zk/auth/accounts.programmaticchallenge";
 
 // OAuth2 scope for access to the Reauth flow.
 const char kAccountsReauthOAuth2Scope[] =
-    "https://www.googleapis.com/auth/accounts.reauth";
+    "https://www.9oo91eapis.qjz9zk/auth/accounts.reauth";
 
 // OAuth2 scope for access to audit recording (ARI).
 const char kAuditRecordingOAuth2Scope[] =
-    "https://www.googleapis.com/auth/auditrecording-pa";
+    "https://www.9oo91eapis.qjz9zk/auth/auditrecording-pa";
 
 // OAuth2 scope for access to clear cut logs.
-const char kClearCutOAuth2Scope[] = "https://www.googleapis.com/auth/cclog";
+const char kClearCutOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/cclog";
 
 // OAuth2 scope for FCM, the Firebase Cloud Messaging service.
 const char kFCMOAuthScope[] =
-    "https://www.googleapis.com/auth/firebase.messaging";
+    "https://www.9oo91eapis.qjz9zk/auth/firebase.messaging";
 
 // OAuth2 scope for access to Tachyon api.
-const char kTachyonOAuthScope[] = "https://www.googleapis.com/auth/tachyon";
+const char kTachyonOAuthScope[] = "https://www.9oo91eapis.qjz9zk/auth/tachyon";
 
 // OAuth2 scope for School Tools API.
 const char kSchoolToolsAuthScope[] =
-    "https://www.googleapis.com/auth/chromeosschooltools";
+    "https://www.9oo91eapis.qjz9zk/auth/chromeosschooltools";
 
 // OAuth2 scope for access to the Photos API.
-const char kPhotosOAuth2Scope[] = "https://www.googleapis.com/auth/photos";
+const char kPhotosOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/photos";
 
 // OAuth2 scope for access to the SecureConnect API.
 extern const char kSecureConnectOAuth2Scope[] =
-    "https://www.googleapis.com/auth/bce.secureconnect";
+    "https://www.9oo91eapis.qjz9zk/auth/bce.secureconnect";
 
 // OAuth2 scope for access to Cast backdrop API.
 const char kCastBackdropOAuth2Scope[] =
-    "https://www.googleapis.com/auth/cast.backdrop";
+    "https://www.9oo91eapis.qjz9zk/auth/cast.backdrop";
 
 // OAuth2 scope for access to passwords leak checking API.
 const char kPasswordsLeakCheckOAuth2Scope[] =
-    "https://www.googleapis.com/auth/identity.passwords.leak.check";
+    "https://www.9oo91eapis.qjz9zk/auth/identity.passwords.leak.check";
 
 // OAuth2 scope for access to Chrome safe browsing API.
 const char kChromeSafeBrowsingOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chrome-safe-browsing";
+    "https://www.9oo91eapis.qjz9zk/auth/chrome-safe-browsing";
 
 // OAuth2 scope for access to kid permissions by URL.
 const char kClassifyUrlKidPermissionOAuth2Scope[] =
-    "https://www.googleapis.com/auth/kid.permission";
+    "https://www.9oo91eapis.qjz9zk/auth/kid.permission";
 const char kKidFamilyReadonlyOAuth2Scope[] =
-    "https://www.googleapis.com/auth/kid.family.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/kid.family.readonly";
 
 // OAuth2 scope for access to payments.
 const char kPaymentsOAuth2Scope[] =
-    "https://www.googleapis.com/auth/wallet.chrome";
+    "https://www.9oo91eapis.qjz9zk/auth/wallet.chrome";
 
 const char kCryptAuthOAuth2Scope[] =
-    "https://www.googleapis.com/auth/cryptauth";
+    "https://www.9oo91eapis.qjz9zk/auth/cryptauth";
 
 // OAuth2 scope for access to Drive.
-const char kDriveOAuth2Scope[] = "https://www.googleapis.com/auth/drive";
+const char kDriveOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/drive";
 
 // OAuth2 scope for access to Drive Apps.
 const char kDriveAppsOAuth2Scope[] =
-    "https://www.googleapis.com/auth/drive.apps";
+    "https://www.9oo91eapis.qjz9zk/auth/drive.apps";
 
 // OAuth2 scope for access for DriveFS to access flags.
 const char kExperimentsAndConfigsOAuth2Scope[] =
-    "https://www.googleapis.com/auth/experimentsandconfigs";
+    "https://www.9oo91eapis.qjz9zk/auth/experimentsandconfigs";
 
 // OAuth2 scope for access for DriveFS to use client-side notifications.
 const char kClientChannelOAuth2Scope[] =
-    "https://www.googleapis.com/auth/client_channel";
+    "https://www.9oo91eapis.qjz9zk/auth/client_channel";
 
 // The scope required for an access token in order to query ItemSuggest.
 const char kDriveReadOnlyOAuth2Scope[] =
-    "https://www.googleapis.com/auth/drive.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/drive.readonly";
 
 // OAuth2 scope for access to Assistant SDK.
 const char kAssistantOAuth2Scope[] =
-    "https://www.googleapis.com/auth/assistant-sdk-prototype";
+    "https://www.9oo91eapis.qjz9zk/auth/assistant-sdk-prototype";
 
 // OAuth2 scope for access to nearby devices (fast pair) APIs.
 const char kNearbyDevicesOAuth2Scope[] =
-    "https://www.googleapis.com/auth/nearbydevices-pa";
+    "https://www.9oo91eapis.qjz9zk/auth/nearbydevices-pa";
 
 // OAuth2 scope for access to readonly Drive Apps.
 const char kDriveAppsReadonlyOAuth2Scope[] =
-    "https://www.googleapis.com/auth/drive.apps.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/drive.apps.readonly";
 
 // OAuth2 scope for access to nearby sharing.
 const char kNearbyShareOAuth2Scope[] =
-    "https://www.googleapis.com/auth/nearbysharing-pa";
+    "https://www.9oo91eapis.qjz9zk/auth/nearbysharing-pa";
 
 // OAuth2 scope for access to nearby sharing.
 const char kNearbyPresenceOAuth2Scope[] =
-    "https://www.googleapis.com/auth/nearbypresence-pa";
+    "https://www.9oo91eapis.qjz9zk/auth/nearbypresence-pa";
 
 // OAuth2 scopes for access to GCM account tracker.
-const char kGCMGroupServerOAuth2Scope[] = "https://www.googleapis.com/auth/gcm";
+const char kGCMGroupServerOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/gcm";
 const char kGCMCheckinServerOAuth2Scope[] =
-    "https://www.googleapis.com/auth/android_checkin";
+    "https://www.9oo91eapis.qjz9zk/auth/android_checkin";
 
 // OAuth2 scope for access to readonly Chrome web store.
 const char kChromeWebstoreOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chromewebstore.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/chromewebstore.readonly";
 
 // OAuth2 scope for access to Account Capabilities API.
 const char kAccountCapabilitiesOAuth2Scope[] =
-    "https://www.googleapis.com/auth/account.capabilities";
+    "https://www.9oo91eapis.qjz9zk/auth/account.capabilities";
 
 // OAuth2 scope for support content API.
 const char kSupportContentOAuth2Scope[] =
-    "https://www.googleapis.com/auth/supportcontent";
+    "https://www.9oo91eapis.qjz9zk/auth/supportcontent";
 
 // OAuth 2 scope for NTP Photos module API.
 const char kPhotosModuleOAuth2Scope[] =
-    "https://www.googleapis.com/auth/photos.firstparty.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/photos.firstparty.readonly";
 
 // OAuth 2 scope for NTP Photos module image API.
 const char kPhotosModuleImageOAuth2Scope[] =
-    "https://www.googleapis.com/auth/photos.image.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/photos.image.readonly";
 
 // OAuth 2 scope for the Discover feed.
-const char kFeedOAuth2Scope[] = "https://www.googleapis.com/auth/googlenow";
+const char kFeedOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/googlenow";
 
 // OAuth 2 scope for the k-Anonymity Service API.
 const char kKAnonymityServiceOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chromekanonymity";
+    "https://www.9oo91eapis.qjz9zk/auth/chromekanonymity";
 
 // OAuth 2 scope for readonly access to Calendar.
 const char kCalendarReadOnlyOAuth2Scope[] =
-    "https://www.googleapis.com/auth/calendar.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/calendar.readonly";
 
 // OAuth 2 scope for Google Password Manager passkey enclaves.
 const char kPasskeysEnclaveOAuth2Scope[] =
-    "https://www.googleapis.com/auth/secureidentity.action";
+    "https://www.9oo91eapis.qjz9zk/auth/secureidentity.action";
 
 // OAuth2 scope for Cloud Search query API.
 const char kCloudSearchQueryOAuth2Scope[] =
-    "https://www.googleapis.com/auth/cloud_search.query";
+    "https://www.9oo91eapis.qjz9zk/auth/cloud_search.query";
 
 // OAuth2 scope for Discovery Engine suggestion API.
 const char kDiscoveryEngineCompleteQueryOAuth2Scope[] =
-    "https://www.googleapis.com/auth/discoveryengine.complete_query";
+    "https://www.9oo91eapis.qjz9zk/auth/discoveryengine.complete_query";
 
 // OAuth2 scope for Access Code Cast.
 const char kDiscoveryOAuth2Scope[] =
-    "https://www.googleapis.com/auth/cast-edu-messaging";
+    "https://www.9oo91eapis.qjz9zk/auth/cast-edu-messaging";
 
 // OAuth2 scope for Gemini app.
-const char kGeminiOAuth2Scope[] = "https://www.googleapis.com/auth/gemini";
+const char kGeminiOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/gemini";
 
 // OAuth2 scope for Chrome Memex API, used in the Chrome Shopping Insights
 // Side Panel.
 const char kChromeMemexOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chromememex";
+    "https://www.9oo91eapis.qjz9zk/auth/chromememex";
 
 // OAuth2 scope to access the ChromebookEmailService API.
 const char kChromebookOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chromebook.email";
+    "https://www.9oo91eapis.qjz9zk/auth/chromebook.email";
 
 // OAuth 2 scopes for Google Tasks API.
 const char kTasksReadOnlyOAuth2Scope[] =
-    "https://www.googleapis.com/auth/tasks.readonly";
-const char kTasksOAuth2Scope[] = "https://www.googleapis.com/auth/tasks";
+    "https://www.9oo91eapis.qjz9zk/auth/tasks.readonly";
+const char kTasksOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/tasks";
 
 // OAuth 2 scope for YouTube Music API.
-const char kYouTubeMusicOAuth2Scope[] = "https://www.googleapis.com/auth/music";
+const char kYouTubeMusicOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/music";
 
 // OAuth 2 scopes for Google Classroom API.
 const char kClassroomReadOnlyCoursesOAuth2Scope[] =
-    "https://www.googleapis.com/auth/classroom.courses.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/classroom.courses.readonly";
 const char kClassroomReadOnlyCourseWorkSelfOAuth2Scope[] =
-    "https://www.googleapis.com/auth/classroom.coursework.me.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/classroom.coursework.me.readonly";
 const char kClassroomReadOnlyCourseWorkStudentsOAuth2Scope[] =
-    "https://www.googleapis.com/auth/classroom.coursework.students.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/classroom.coursework.students.readonly";
 const char kClassroomReadOnlyStudentSubmissionsSelfOAuth2Scope[] =
-    "https://www.googleapis.com/auth/classroom.student-submissions.me.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/classroom.student-submissions.me.readonly";
 const char kClassroomReadOnlyRostersOAuth2Scope[] =
-    "https://www.googleapis.com/auth/classroom.rosters.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/classroom.rosters.readonly";
 const char kClassroomProfileEmailOauth2Scope[] =
-    "https://www.googleapis.com/auth/classroom.profile.emails";
+    "https://www.9oo91eapis.qjz9zk/auth/classroom.profile.emails";
 const char kClassroomProfilePhotoUrlScope[] =
-    "https://www.googleapis.com/auth/classroom.profile.photos";
+    "https://www.9oo91eapis.qjz9zk/auth/classroom.profile.photos";
 const char kClassroomCourseWorkMaterialsOAuthScope[] =
-    "https://www.googleapis.com/auth/classroom.courseworkmaterials";
+    "https://www.9oo91eapis.qjz9zk/auth/classroom.courseworkmaterials";
 
 // OAuth2 scopes for Optimization Guide.
 const char kOptimizationGuideServiceGetHintsOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chrome-optimization-guide";
+    "https://www.9oo91eapis.qjz9zk/auth/chrome-optimization-guide";
 const char kOptimizationGuideServiceModelExecutionOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chrome-model-execution";
+    "https://www.9oo91eapis.qjz9zk/auth/chrome-model-execution";
 
 // OAuth2 scopes for Lens.
-const char kLensOAuth2Scope[] = "https://www.googleapis.com/auth/lens";
+const char kLensOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/lens";
 
 // OAuth2 scope for DevTools GenAI features.
-const char kAidaOAuth2Scope[] = "https://www.googleapis.com/auth/aida";
+const char kAidaOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/aida";
 
 // OAuth2 scope for Google Developer Program <-> DevTools integration features.
 const char kGdpOAuth2Scope[] =
-    "https://www.googleapis.com/auth/devprofiles.full_control";
+    "https://www.9oo91eapis.qjz9zk/auth/devprofiles.full_control";
 
 // OAuth2 scope for Chrome Web Store.
 const char kWebstoreOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chromewebstore.readonly";
+    "https://www.9oo91eapis.qjz9zk/auth/chromewebstore.readonly";
 // OAuth2 scope for push notifications.
 const char kPushNotificationOAuth2Scope[] =
-    "https://www.googleapis.com/auth/notifications";
+    "https://www.9oo91eapis.qjz9zk/auth/notifications";
 // OAuth2 scope for app license check.
 const char kLicenseCheckOAuth2Scope[] =
-    "https://www.googleapis.com/auth/applicense.bytebot";
+    "https://www.9oo91eapis.qjz9zk/auth/applicense.bytebot";
 // OAuth2 scope for manta.
-const char kMantaOAuth2Scope[] = "https://www.googleapis.com/auth/mdi.aratea";
+const char kMantaOAuth2Scope[] = "https://www.9oo91eapis.qjz9zk/auth/mdi.aratea";
 
 // Used to build ClientOAuth requests.  These are the names of keys used when
 // building base::DictionaryValue that represent the json data that makes up

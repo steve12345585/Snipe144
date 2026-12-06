@@ -266,7 +266,7 @@ class EnclaveManagerTest : public testing::Test, EnclaveManager::Observer {
     OSCryptMocker::SetUp();
 
     identity_test_env_.MakePrimaryAccountAvailable(
-        "test@gmail.com", signin::ConsentLevel::kSignin);
+        "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     gaia_id_ = identity_test_env_.identity_manager()
                    ->GetPrimaryAccountInfo(signin::ConsentLevel::kSignin)
                    .gaia;
@@ -717,7 +717,7 @@ TEST_F(EnclaveManagerTest, PrimaryUserChange) {
   ASSERT_TRUE(manager_.is_registered());
   EXPECT_THAT(GaiaAccountsInState(), testing::UnorderedElementsAre(gaia1));
 
-  identity_test_env_.MakePrimaryAccountAvailable("test2@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("test2@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
   const std::string gaia2 =
       identity_test_env_.identity_manager()
@@ -740,7 +740,7 @@ TEST_F(EnclaveManagerTest, PrimaryUserChange) {
 
   // When the primary account changes, the second account should be dropped
   // because it was removed from the cookie jar.
-  identity_test_env_.MakePrimaryAccountAvailable("test3@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("test3@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
   const std::string gaia3 =
       identity_test_env_.identity_manager()
@@ -765,7 +765,7 @@ TEST_F(EnclaveManagerTest, PrimaryUserChangeDiscardsActions) {
   BoolFuture register_future2;
   manager_.RegisterIfNeeded(register_future2.GetCallback());
 
-  identity_test_env_.MakePrimaryAccountAvailable("test2@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("test2@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
   // `MakePrimaryAccountAvailable` should have canceled any actions.
   ASSERT_TRUE(manager_.is_idle());

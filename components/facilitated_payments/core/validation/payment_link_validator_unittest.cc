@@ -31,7 +31,7 @@ TEST(PaymentLinkValidatorTest, InvalidUrls) {
   PaymentLinkValidator validator;
   const std::vector<GURL> kInvalidUrls = {
       GURL("duitnow://invalid.com"),
-      GURL("https://www.google.com"),
+      GURL("https://www.9oo91e.qjz9zk"),
       GURL("shopeepay://wrongdomain.com/order"),
       GURL("duitnow://"),  // Empty after scheme
       GURL("https://www.itmx.co.th/facilitated-payment/"

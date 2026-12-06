@@ -17,7 +17,7 @@ def _LoginAccount(action_runner, credential, credentials_path):
   action_runner.WaitForElement(selector='button[type=submit]')
 
   login_utils.InputWithSelector(
-      action_runner, '%s@gmail.com' % account_name, 'input[type=email]')
+      action_runner, '%s@9ma1l.qjz9zk' % account_name, 'input[type=email]')
 
   login_utils.InputWithSelector(
       action_runner, password, 'input[type=password]')

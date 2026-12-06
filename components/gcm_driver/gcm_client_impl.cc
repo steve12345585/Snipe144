@@ -80,7 +80,7 @@ const char kMessageTypeDeletedMessagesKey[] = "deleted_messages";
 const char kMessageTypeKey[] = "message_type";
 const char kMessageTypeSendErrorKey[] = "send_error";
 const char kSubtypeKey[] = "subtype";
-const char kSendMessageFromValue[] = "gcm@chrome.com";
+const char kSendMessageFromValue[] = "gcm@ch40me.qjz9zk";
 const int64_t kDefaultUserSerialNumber = 0LL;
 const int kDestroyGCMStoreDelayMS = 5 * 60 * 1000;  // 5 minutes.
 
@@ -297,38 +297,8 @@ void GCMClientImpl::Initialize(
 }
 
 void GCMClientImpl::Start(StartMode start_mode) {
-  DCHECK_NE(UNINITIALIZED, state_);
-  DCHECK(io_task_runner_->RunsTasksInCurrentSequence());
-
-  if (state_ == LOADED) {
-    // Start the GCM if not yet.
-    if (start_mode == IMMEDIATE_START) {
-      // Give up the scheduling to wipe out the store since now some one starts
-      // to use GCM.
-      destroying_gcm_store_ptr_factory_.InvalidateWeakPtrs();
-
-      StartGCM();
-    }
-    return;
-  }
-
-  // The delay start behavior will be abandoned when Start has been called
-  // once with IMMEDIATE_START behavior.
-  if (start_mode == IMMEDIATE_START)
-    start_mode_ = IMMEDIATE_START;
-
-  // Bail out if the loading is not started or completed.
-  if (state_ != INITIALIZED)
-    return;
-
-  // Once the loading is completed, the check-in will be initiated.
-  // If we're in lazy start mode, don't create a new store since none is really
-  // using GCM functionality yet.
-  gcm_store_->Load((start_mode == IMMEDIATE_START) ? GCMStore::CREATE_IF_MISSING
-                                                   : GCMStore::DO_NOT_CREATE,
-                   base::BindOnce(&GCMClientImpl::OnLoadCompleted,
-                                  weak_ptr_factory_.GetWeakPtr()));
-  state_ = LOADING;
+  // SnipeBrowser Wave 1: never start GCM/FCM (blocks android.clients.9oo91e.qjz9zk).
+  (void)start_mode;
 }
 
 void GCMClientImpl::OnLoadCompleted(

@@ -79,7 +79,7 @@ class COMPONENT_EXPORT(UI_BASE) Command {
   // certain languages. However, this restriction may be loosened if the user
   // is aware and explicitly binds this key combination. See article for more
   // information:
-  // https://devblogs.microsoft.com/oldnewthing/20040329-00/?p=40003
+  // https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20040329-00/?p=40003
   // Note: If the parsing rules here are changed, make sure to
   // update the corresponding shortcut_input.ts validation, which validates the
   // user input for the CrShortcutInput WebUI component.

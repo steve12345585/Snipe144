@@ -293,10 +293,10 @@ class HttpServerPropertiesManagerTest : public testing::Test,
 TEST_F(HttpServerPropertiesManagerTest, BadCachedHostPortPair) {
   base::Value::Dict server_pref_dict;
 
-  // Set supports_spdy for www.google.com:65536.
+  // Set supports_spdy for www.9oo91e.qjz9zk:65536.
   server_pref_dict.Set("supports_spdy", true);
 
-  // Set up alternative_service for www.google.com:65536.
+  // Set up alternative_service for www.9oo91e.qjz9zk:65536.
   base::Value::Dict alternative_service_dict;
   alternative_service_dict.Set("protocol_str", "h2");
   alternative_service_dict.Set("port", 80);
@@ -305,24 +305,24 @@ TEST_F(HttpServerPropertiesManagerTest, BadCachedHostPortPair) {
   server_pref_dict.Set("alternative_service",
                        std::move(alternative_service_list));
 
-  // Set up ServerNetworkStats for www.google.com:65536.
+  // Set up ServerNetworkStats for www.9oo91e.qjz9zk:65536.
   base::Value::Dict stats;
   stats.Set("srtt", 10);
   server_pref_dict.Set("network_stats", std::move(stats));
 
-  // Set the server preference for www.google.com:65536.
+  // Set the server preference for www.9oo91e.qjz9zk:65536.
   base::Value::Dict servers_dict;
-  servers_dict.Set("www.google.com:65536", std::move(server_pref_dict));
+  servers_dict.Set("www.9oo91e.qjz9zk:65536", std::move(server_pref_dict));
   base::Value::List servers_list;
   servers_list.Append(std::move(servers_dict));
   base::Value::Dict http_server_properties_dict = DictWithVersion();
   http_server_properties_dict.Set("servers", std::move(servers_list));
 
-  // Set quic_server_info for www.google.com:65536.
+  // Set quic_server_info for www.9oo91e.qjz9zk:65536.
   base::Value::Dict quic_servers_dict;
   base::Value::Dict quic_server_pref_dict1;
   quic_server_pref_dict1.Set("server_info", "quic_server_info1");
-  quic_servers_dict.Set("http://mail.google.com:65536",
+  quic_servers_dict.Set("http://mail.9oo91e.qjz9zk:65536",
                         std::move(quic_server_pref_dict1));
 
   http_server_properties_dict.Set("quic_servers", std::move(quic_servers_dict));
@@ -332,7 +332,7 @@ TEST_F(HttpServerPropertiesManagerTest, BadCachedHostPortPair) {
 
   // Verify that nothing is set.
   HostPortPair google_host_port_pair =
-      HostPortPair::FromString("www.google.com:65536");
+      HostPortPair::FromString("www.9oo91e.qjz9zk:65536");
   url::SchemeHostPort gooler_server("http", google_host_port_pair.host(),
                                     google_host_port_pair.port());
 
@@ -348,10 +348,10 @@ TEST_F(HttpServerPropertiesManagerTest, BadCachedHostPortPair) {
 TEST_F(HttpServerPropertiesManagerTest, BadCachedAltProtocolPort) {
   base::Value::Dict server_pref_dict;
 
-  // Set supports_spdy for www.google.com:80.
+  // Set supports_spdy for www.9oo91e.qjz9zk:80.
   server_pref_dict.Set("supports_spdy", true);
 
-  // Set up alternative_service for www.google.com:80.
+  // Set up alternative_service for www.9oo91e.qjz9zk:80.
   base::Value::Dict alternative_service_dict;
   alternative_service_dict.Set("protocol_str", "h2");
   alternative_service_dict.Set("port", 65536);
@@ -360,9 +360,9 @@ TEST_F(HttpServerPropertiesManagerTest, BadCachedAltProtocolPort) {
   server_pref_dict.Set("alternative_service",
                        std::move(alternative_service_list));
 
-  // Set the server preference for www.google.com:80.
+  // Set the server preference for www.9oo91e.qjz9zk:80.
   base::Value::Dict servers_dict;
-  servers_dict.Set("www.google.com:80", std::move(server_pref_dict));
+  servers_dict.Set("www.9oo91e.qjz9zk:80", std::move(server_pref_dict));
   base::Value::List servers_list;
   servers_list.Append(std::move(servers_dict));
   base::Value::Dict http_server_properties_dict = DictWithVersion();
@@ -373,15 +373,15 @@ TEST_F(HttpServerPropertiesManagerTest, BadCachedAltProtocolPort) {
 
   // Verify alternative service is not set.
   EXPECT_FALSE(
-      HasAlternativeService(url::SchemeHostPort("http", "www.google.com", 80),
+      HasAlternativeService(url::SchemeHostPort("http", "www.9oo91e.qjz9zk", 80),
                             NetworkAnonymizationKey()));
 }
 
 TEST_F(HttpServerPropertiesManagerTest, SupportsSpdy) {
   InitializePrefs();
 
-  // Add mail.google.com:443 as a supporting spdy server.
-  url::SchemeHostPort spdy_server("https", "mail.google.com", 443);
+  // Add mail.9oo91e.qjz9zk:443 as a supporting spdy server.
+  url::SchemeHostPort spdy_server("https", "mail.9oo91e.qjz9zk", 443);
   EXPECT_FALSE(http_server_props_->SupportsRequestPriority(
       spdy_server, NetworkAnonymizationKey()));
   http_server_props_->SetSupportsSpdy(spdy_server, NetworkAnonymizationKey(),
@@ -418,7 +418,7 @@ TEST_F(HttpServerPropertiesManagerTest,
 
   // Post an update task. SetSupportsSpdy calls ScheduleUpdatePrefs with a delay
   // of 60ms.
-  url::SchemeHostPort spdy_server("https", "mail.google.com", 443);
+  url::SchemeHostPort spdy_server("https", "mail.9oo91e.qjz9zk", 443);
   EXPECT_FALSE(http_server_props_->SupportsRequestPriority(
       spdy_server, NetworkAnonymizationKey()));
   http_server_props_->SetSupportsSpdy(spdy_server, NetworkAnonymizationKey(),
@@ -432,7 +432,7 @@ TEST_F(HttpServerPropertiesManagerTest,
 
   // Set another spdy server to trigger another call to
   // ScheduleUpdatePrefs. There should be no new update posted.
-  url::SchemeHostPort spdy_server2("https", "drive.google.com", 443);
+  url::SchemeHostPort spdy_server2("https", "drive.9oo91e.qjz9zk", 443);
   http_server_props_->SetSupportsSpdy(spdy_server2, NetworkAnonymizationKey(),
                                       true);
   EXPECT_EQ(1u, GetPendingMainThreadTaskCount());
@@ -450,7 +450,7 @@ TEST_F(HttpServerPropertiesManagerTest,
   // Set the third spdy server to trigger one more call to
   // ScheduleUpdatePrefs. A new update task should be posted now since the
   // previous one is completed.
-  url::SchemeHostPort spdy_server3("https", "maps.google.com", 443);
+  url::SchemeHostPort spdy_server3("https", "maps.9oo91e.qjz9zk", 443);
   http_server_props_->SetSupportsSpdy(spdy_server3, NetworkAnonymizationKey(),
                                       true);
   EXPECT_EQ(1u, GetPendingMainThreadTaskCount());
@@ -464,11 +464,11 @@ TEST_F(HttpServerPropertiesManagerTest,
 TEST_F(HttpServerPropertiesManagerTest, GetAlternativeServiceInfos) {
   InitializePrefs();
 
-  url::SchemeHostPort spdy_server_mail("http", "mail.google.com", 80);
+  url::SchemeHostPort spdy_server_mail("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   const AlternativeService alternative_service(NextProto::kProtoHTTP2,
-                                               "mail.google.com", 443);
+                                               "mail.9oo91e.qjz9zk", 443);
   http_server_props_->SetHttp2AlternativeService(
       spdy_server_mail, NetworkAnonymizationKey(), alternative_service,
       one_day_from_now_);
@@ -494,17 +494,17 @@ TEST_F(HttpServerPropertiesManagerTest, GetAlternativeServiceInfos) {
 TEST_F(HttpServerPropertiesManagerTest, SetAlternativeServices) {
   InitializePrefs();
 
-  url::SchemeHostPort spdy_server_mail("http", "mail.google.com", 80);
+  url::SchemeHostPort spdy_server_mail("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   AlternativeServiceInfoVector alternative_service_info_vector;
   const AlternativeService alternative_service1(NextProto::kProtoHTTP2,
-                                                "mail.google.com", 443);
+                                                "mail.9oo91e.qjz9zk", 443);
   alternative_service_info_vector.push_back(
       AlternativeServiceInfo::CreateHttp2AlternativeServiceInfo(
           alternative_service1, one_day_from_now_));
   const AlternativeService alternative_service2(NextProto::kProtoQUIC,
-                                                "mail.google.com", 1234);
+                                                "mail.9oo91e.qjz9zk", 1234);
   alternative_service_info_vector.push_back(
       AlternativeServiceInfo::CreateQuicAlternativeServiceInfo(
           alternative_service2, one_day_from_now_, advertised_versions_));
@@ -534,11 +534,11 @@ TEST_F(HttpServerPropertiesManagerTest, SetAlternativeServices) {
 TEST_F(HttpServerPropertiesManagerTest, SetAlternativeServicesEmpty) {
   InitializePrefs();
 
-  url::SchemeHostPort spdy_server_mail("http", "mail.google.com", 80);
+  url::SchemeHostPort spdy_server_mail("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   const AlternativeService alternative_service(NextProto::kProtoHTTP2,
-                                               "mail.google.com", 443);
+                                               "mail.9oo91e.qjz9zk", 443);
   http_server_props_->SetAlternativeServices(spdy_server_mail,
                                              NetworkAnonymizationKey(),
                                              AlternativeServiceInfoVector());
@@ -556,11 +556,11 @@ TEST_F(HttpServerPropertiesManagerTest, ConfirmAlternativeService) {
   url::SchemeHostPort spdy_server_mail;
   AlternativeService alternative_service;
 
-  spdy_server_mail = url::SchemeHostPort("http", "mail.google.com", 80);
+  spdy_server_mail = url::SchemeHostPort("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   alternative_service =
-      AlternativeService(NextProto::kProtoHTTP2, "mail.google.com", 443);
+      AlternativeService(NextProto::kProtoHTTP2, "mail.9oo91e.qjz9zk", 443);
 
   http_server_props_->SetHttp2AlternativeService(
       spdy_server_mail, NetworkAnonymizationKey(), alternative_service,
@@ -606,11 +606,11 @@ TEST_F(HttpServerPropertiesManagerTest, ConfirmAlternativeService) {
 // Check the case that prefs are loaded only after setting alternative service
 // info. Prefs should not be written until after the load happens.
 TEST_F(HttpServerPropertiesManagerTest, LateLoadAlternativeServiceInfo) {
-  url::SchemeHostPort spdy_server_mail("http", "mail.google.com", 80);
+  url::SchemeHostPort spdy_server_mail("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   const AlternativeService alternative_service(NextProto::kProtoHTTP2,
-                                               "mail.google.com", 443);
+                                               "mail.9oo91e.qjz9zk", 443);
   http_server_props_->SetHttp2AlternativeService(
       spdy_server_mail, NetworkAnonymizationKey(), alternative_service,
       one_day_from_now_);
@@ -653,11 +653,11 @@ TEST_F(HttpServerPropertiesManagerTest, LateLoadAlternativeServiceInfo) {
 // Check the case that prefs are cleared before they're loaded.
 TEST_F(HttpServerPropertiesManagerTest,
        ClearPrefsBeforeLoadAlternativeServiceInfo) {
-  url::SchemeHostPort spdy_server_mail("http", "mail.google.com", 80);
+  url::SchemeHostPort spdy_server_mail("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   const AlternativeService alternative_service(NextProto::kProtoHTTP2,
-                                               "mail.google.com", 443);
+                                               "mail.9oo91e.qjz9zk", 443);
   http_server_props_->SetHttp2AlternativeService(
       spdy_server_mail, NetworkAnonymizationKey(), alternative_service,
       one_day_from_now_);
@@ -712,11 +712,11 @@ TEST_F(HttpServerPropertiesManagerTest,
   url::SchemeHostPort spdy_server_mail;
   AlternativeService alternative_service;
 
-  spdy_server_mail = url::SchemeHostPort("http", "mail.google.com", 80);
+  spdy_server_mail = url::SchemeHostPort("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   alternative_service =
-      AlternativeService(NextProto::kProtoHTTP2, "mail.google.com", 443);
+      AlternativeService(NextProto::kProtoHTTP2, "mail.9oo91e.qjz9zk", 443);
 
   http_server_props_->SetHttp2AlternativeService(
       spdy_server_mail, NetworkAnonymizationKey(), alternative_service,
@@ -766,11 +766,11 @@ TEST_F(HttpServerPropertiesManagerTest,
   url::SchemeHostPort spdy_server_mail;
   AlternativeService alternative_service;
 
-  spdy_server_mail = url::SchemeHostPort("http", "mail.google.com", 80);
+  spdy_server_mail = url::SchemeHostPort("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   alternative_service =
-      AlternativeService(NextProto::kProtoHTTP2, "mail.google.com", 443);
+      AlternativeService(NextProto::kProtoHTTP2, "mail.9oo91e.qjz9zk", 443);
 
   http_server_props_->SetHttp2AlternativeService(
       spdy_server_mail, NetworkAnonymizationKey(), alternative_service,
@@ -818,11 +818,11 @@ TEST_F(HttpServerPropertiesManagerTest, OnDefaultNetworkChangedWithBrokenOnly) {
   url::SchemeHostPort spdy_server_mail;
   AlternativeService alternative_service;
 
-  spdy_server_mail = url::SchemeHostPort("http", "mail.google.com", 80);
+  spdy_server_mail = url::SchemeHostPort("http", "mail.9oo91e.qjz9zk", 80);
   EXPECT_FALSE(
       HasAlternativeService(spdy_server_mail, NetworkAnonymizationKey()));
   alternative_service =
-      AlternativeService(NextProto::kProtoHTTP2, "mail.google.com", 443);
+      AlternativeService(NextProto::kProtoHTTP2, "mail.9oo91e.qjz9zk", 443);
 
   http_server_props_->SetHttp2AlternativeService(
       spdy_server_mail, NetworkAnonymizationKey(), alternative_service,
@@ -893,7 +893,7 @@ TEST_F(HttpServerPropertiesManagerTest, LastLocalAddressWhenQuicWorked) {
 TEST_F(HttpServerPropertiesManagerTest, ServerNetworkStats) {
   InitializePrefs();
 
-  url::SchemeHostPort mail_server("http", "mail.google.com", 80);
+  url::SchemeHostPort mail_server("http", "mail.9oo91e.qjz9zk", 80);
   const ServerNetworkStats* stats = http_server_props_->GetServerNetworkStats(
       mail_server, NetworkAnonymizationKey());
   EXPECT_EQ(nullptr, stats);
@@ -937,7 +937,7 @@ TEST_F(HttpServerPropertiesManagerTest, ServerNetworkStats) {
 TEST_F(HttpServerPropertiesManagerTest, QuicServerInfo) {
   InitializePrefs();
 
-  quic::QuicServerId mail_quic_server_id("mail.google.com", 80);
+  quic::QuicServerId mail_quic_server_id("mail.9oo91e.qjz9zk", 80);
   EXPECT_EQ(nullptr, http_server_props_->GetQuicServerInfo(
                          mail_quic_server_id, PRIVACY_MODE_DISABLED,
                          NetworkAnonymizationKey()));
@@ -971,14 +971,14 @@ TEST_F(HttpServerPropertiesManagerTest, QuicServerInfo) {
 TEST_F(HttpServerPropertiesManagerTest, Clear) {
   InitializePrefs();
 
-  const url::SchemeHostPort spdy_server("https", "mail.google.com", 443);
+  const url::SchemeHostPort spdy_server("https", "mail.9oo91e.qjz9zk", 443);
   const IPAddress actual_address(127, 0, 0, 1);
-  const quic::QuicServerId mail_quic_server_id("mail.google.com", 80);
+  const quic::QuicServerId mail_quic_server_id("mail.9oo91e.qjz9zk", 80);
   const std::string quic_server_info1("quic_server_info1");
   const AlternativeService alternative_service(NextProto::kProtoHTTP2,
-                                               "mail.google.com", 1234);
+                                               "mail.9oo91e.qjz9zk", 1234);
   const AlternativeService broken_alternative_service(
-      NextProto::kProtoHTTP2, "broken.google.com", 1234);
+      NextProto::kProtoHTTP2, "broken.9oo91e.qjz9zk", 1234);
 
   AlternativeServiceInfoVector alt_svc_info_vector;
   alt_svc_info_vector.push_back(
@@ -1058,7 +1058,7 @@ TEST_F(HttpServerPropertiesManagerTest, BadLastLocalAddressWhenQuicWorked) {
   base::Value::List servers_list;
 
   for (int i = 1; i <= 200; ++i) {
-    // Set up alternative_service for www.google.com:i.
+    // Set up alternative_service for www.9oo91e.qjz9zk:i.
     base::Value::Dict server_dict;
     base::Value::Dict alternative_service_dict;
     alternative_service_dict.Set("protocol_str", "quic");
@@ -1066,14 +1066,14 @@ TEST_F(HttpServerPropertiesManagerTest, BadLastLocalAddressWhenQuicWorked) {
     base::Value::List alternative_service_list;
     alternative_service_list.Append(std::move(alternative_service_dict));
     server_dict.Set("alternative_service", std::move(alternative_service_list));
-    server_dict.Set("server", StringPrintf("https://www.google.com:%d", i));
+    server_dict.Set("server", StringPrintf("https://www.9oo91e.qjz9zk:%d", i));
     server_dict.Set("anonymization", base::Value(base::Value::Type::LIST));
     servers_list.Append(std::move(server_dict));
   }
 
-  // Set the server preference for http://mail.google.com server.
+  // Set the server preference for http://mail.9oo91e.qjz9zk server.
   base::Value::Dict server_dict2;
-  server_dict2.Set("server", "https://mail.google.com");
+  server_dict2.Set("server", "https://mail.9oo91e.qjz9zk");
   server_dict2.Set("anonymization", base::Value(base::Value::Type::LIST));
   servers_list.Append(std::move(server_dict2));
 
@@ -1092,7 +1092,7 @@ TEST_F(HttpServerPropertiesManagerTest, BadLastLocalAddressWhenQuicWorked) {
   // Verify alternative service.
   for (int i = 1; i <= 200; ++i) {
     GURL server_gurl;
-      server_gurl = GURL(StringPrintf("https://www.google.com:%d", i));
+      server_gurl = GURL(StringPrintf("https://www.9oo91e.qjz9zk:%d", i));
     url::SchemeHostPort server(server_gurl);
     AlternativeServiceInfoVector alternative_service_info_vector =
         http_server_props_->GetAlternativeServiceInfos(
@@ -1112,8 +1112,8 @@ TEST_F(HttpServerPropertiesManagerTest, BadLastLocalAddressWhenQuicWorked) {
 TEST_F(HttpServerPropertiesManagerTest, UpdatePrefsWithCache) {
   InitializePrefs();
 
-  const url::SchemeHostPort server_www("https", "www.google.com", 80);
-  const url::SchemeHostPort server_mail("https", "mail.google.com", 80);
+  const url::SchemeHostPort server_www("https", "www.9oo91e.qjz9zk", 80);
+  const url::SchemeHostPort server_mail("https", "mail.9oo91e.qjz9zk", 80);
 
   // #1 & #2: Set alternate protocol.
   AlternativeServiceInfoVector alternative_service_info_vector;
@@ -1125,7 +1125,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdatePrefsWithCache) {
           www_alternative_service1, expiration1));
 
   AlternativeService www_alternative_service2(NextProto::kProtoHTTP2,
-                                              "www.google.com", 1234);
+                                              "www.9oo91e.qjz9zk", 1234);
   base::Time expiration2;
   ASSERT_TRUE(base::Time::FromUTCString("2036-12-31 10:00:00", &expiration2));
   alternative_service_info_vector.push_back(
@@ -1135,7 +1135,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdatePrefsWithCache) {
       server_www, NetworkAnonymizationKey(), alternative_service_info_vector);
 
   AlternativeService mail_alternative_service(NextProto::kProtoHTTP2,
-                                              "foo.google.com", 444);
+                                              "foo.9oo91e.qjz9zk", 444);
   base::Time expiration3 = base::Time::Max();
   http_server_props_->SetHttp2AlternativeService(
       server_mail, NetworkAnonymizationKey(), mail_alternative_service,
@@ -1162,7 +1162,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdatePrefsWithCache) {
                                             NetworkAnonymizationKey(), stats);
 
   // #5: Set quic_server_info string.
-  quic::QuicServerId mail_quic_server_id("mail.google.com", 80);
+  quic::QuicServerId mail_quic_server_id("mail.9oo91e.qjz9zk", 80);
   std::string quic_server_info1("quic_server_info1");
   http_server_props_->SetQuicServerInfo(
       mail_quic_server_id, PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
@@ -1200,7 +1200,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdatePrefsWithCache) {
   // separately. The rest of the server dict copy is verified afterwards.
   base::Value::Dict server_dict = pref_delegate_->GetServerProperties().Clone();
 
-  // Extract and remove the "broken_until" string for "www.google.com:1234".
+  // Extract and remove the "broken_until" string for "www.9oo91e.qjz9zk:1234".
   base::Value::List* broken_alt_svc_list =
       server_dict.FindList("broken_alternative_services");
   ASSERT_TRUE(broken_alt_svc_list);
@@ -1212,7 +1212,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdatePrefsWithCache) {
   const std::string expiration_string = *broken_until_str;
   broken_alt_svcs_list_entry.GetDict().Remove("broken_until");
 
-  // Expiration time of "www.google.com:1234" should be 5 minutes minus the
+  // Expiration time of "www.9oo91e.qjz9zk:1234" should be 5 minutes minus the
   // update-prefs-delay from when the prefs were written.
   int64_t expiration_int64;
   ASSERT_TRUE(base::StringToInt64(expiration_string, &expiration_int64));
@@ -1228,28 +1228,28 @@ TEST_F(HttpServerPropertiesManagerTest, UpdatePrefsWithCache) {
   const char expected_json[] =
       "{"
       "\"broken_alternative_services\":"
-      "[{\"anonymization\":[],\"broken_count\":1,\"host\":\"www.google.com\","
+      "[{\"anonymization\":[],\"broken_count\":1,\"host\":\"www.9oo91e.qjz9zk\","
       "\"port\":1234,\"protocol_str\":\"h2\"},"
-      "{\"anonymization\":[],\"broken_count\":1,\"host\":\"foo.google.com\","
+      "{\"anonymization\":[],\"broken_count\":1,\"host\":\"foo.9oo91e.qjz9zk\","
       "\"port\":444,\"protocol_str\":\"h2\"}],"
       "\"quic_servers\":"
       "[{\"anonymization\":[],"
-      "\"server_id\":\"https://mail.google.com:80\","
+      "\"server_id\":\"https://mail.9oo91e.qjz9zk:80\","
       "\"server_info\":\"quic_server_info1\"}],"
       "\"servers\":["
       "{\"alternative_service\":[{\"advertised_alpns\":[],"
       "\"expiration\":\"13756212000000000\",\"port\":443,"
       "\"protocol_str\":\"h2\"},"
       "{\"advertised_alpns\":[],\"expiration\":\"13758804000000000\","
-      "\"host\":\"www.google.com\",\"port\":1234,\"protocol_str\":\"h2\"}],"
+      "\"host\":\"www.9oo91e.qjz9zk\",\"port\":1234,\"protocol_str\":\"h2\"}],"
       "\"anonymization\":[],"
-      "\"server\":\"https://www.google.com:80\"},"
+      "\"server\":\"https://www.9oo91e.qjz9zk:80\"},"
       "{\"alternative_service\":[{\"advertised_alpns\":[],"
-      "\"expiration\":\"9223372036854775807\",\"host\":\"foo.google.com\","
+      "\"expiration\":\"9223372036854775807\",\"host\":\"foo.9oo91e.qjz9zk\","
       "\"port\":444,\"protocol_str\":\"h2\"}],"
       "\"anonymization\":[],"
       "\"network_stats\":{\"srtt\":42},"
-      "\"server\":\"https://mail.google.com:80\","
+      "\"server\":\"https://mail.9oo91e.qjz9zk:80\","
       "\"supports_spdy\":true}],"
       "\"supports_quic\":{\"address\":\"127.0.0.1\",\"used_quic\":true},"
       "\"version\":5}";
@@ -1473,8 +1473,8 @@ TEST_F(HttpServerPropertiesManagerTest, UpdatePrefsOnShutdown) {
 TEST_F(HttpServerPropertiesManagerTest, PersistAdvertisedVersionsToPref) {
   InitializePrefs();
 
-  const url::SchemeHostPort server_www("https", "www.google.com", 80);
-  const url::SchemeHostPort server_mail("https", "mail.google.com", 80);
+  const url::SchemeHostPort server_www("https", "www.9oo91e.qjz9zk", 80);
+  const url::SchemeHostPort server_mail("https", "mail.9oo91e.qjz9zk", 80);
 
   // #1 & #2: Set alternate protocol.
   AlternativeServiceInfoVector alternative_service_info_vector;
@@ -1489,7 +1489,7 @@ TEST_F(HttpServerPropertiesManagerTest, PersistAdvertisedVersionsToPref) {
           quic_alternative_service1, expiration1, advertised_versions));
   // HTTP/2 alternative service should not set any advertised version.
   AlternativeService h2_alternative_service(NextProto::kProtoHTTP2,
-                                            "www.google.com", 1234);
+                                            "www.9oo91e.qjz9zk", 1234);
   base::Time expiration2;
   ASSERT_TRUE(base::Time::FromUTCString("2036-12-31 10:00:00", &expiration2));
   alternative_service_info_vector.push_back(
@@ -1500,7 +1500,7 @@ TEST_F(HttpServerPropertiesManagerTest, PersistAdvertisedVersionsToPref) {
 
   // Set another QUIC alternative service with a single advertised QUIC version.
   AlternativeService mail_alternative_service(NextProto::kProtoQUIC,
-                                              "foo.google.com", 444);
+                                              "foo.9oo91e.qjz9zk", 444);
   base::Time expiration3 = base::Time::Max();
   http_server_props_->SetQuicAlternativeService(
       server_mail, NetworkAnonymizationKey(), mail_alternative_service,
@@ -1512,7 +1512,7 @@ TEST_F(HttpServerPropertiesManagerTest, PersistAdvertisedVersionsToPref) {
                                             NetworkAnonymizationKey(), stats);
 
   // #4: Set quic_server_info string.
-  quic::QuicServerId mail_quic_server_id("mail.google.com", 80);
+  quic::QuicServerId mail_quic_server_id("mail.9oo91e.qjz9zk", 80);
   std::string quic_server_info1("quic_server_info1");
   http_server_props_->SetQuicServerInfo(
       mail_quic_server_id, PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
@@ -1532,24 +1532,24 @@ TEST_F(HttpServerPropertiesManagerTest, PersistAdvertisedVersionsToPref) {
   const char expected_json[] =
       "{\"quic_servers\":["
       "{\"anonymization\":[],"
-      "\"server_id\":\"https://mail.google.com:80\","
+      "\"server_id\":\"https://mail.9oo91e.qjz9zk:80\","
       "\"server_info\":\"quic_server_info1\"}],"
       "\"servers\":["
       "{\"alternative_service\":[{"
       "\"advertised_alpns\":[\"h3-Q046\"],\"expiration\":"
       "\"13756212000000000\","
       "\"port\":443,\"protocol_str\":\"quic\"},{\"advertised_alpns\":[],"
-      "\"expiration\":\"13758804000000000\",\"host\":\"www.google.com\","
+      "\"expiration\":\"13758804000000000\",\"host\":\"www.9oo91e.qjz9zk\","
       "\"port\":1234,\"protocol_str\":\"h2\"}],"
       "\"anonymization\":[],"
-      "\"server\":\"https://www.google.com:80\"},"
+      "\"server\":\"https://www.9oo91e.qjz9zk:80\"},"
       "{\"alternative_service\":[{"
       "\"advertised_alpns\":[\"h3\"],"
       "\"expiration\":\"9223372036854775807\","
-      "\"host\":\"foo.google.com\",\"port\":444,\"protocol_str\":\"quic\"}],"
+      "\"host\":\"foo.9oo91e.qjz9zk\",\"port\":444,\"protocol_str\":\"quic\"}],"
       "\"anonymization\":[],"
       "\"network_stats\":{\"srtt\":42},"
-      "\"server\":\"https://mail.google.com:80\"}],"
+      "\"server\":\"https://mail.9oo91e.qjz9zk:80\"}],"
       "\"supports_quic\":{"
       "\"address\":\"127.0.0.1\",\"used_quic\":true},\"version\":5}";
 
@@ -1616,7 +1616,7 @@ TEST_F(HttpServerPropertiesManagerTest,
        UpdatePrefWhenAdvertisedVersionsChange) {
   InitializePrefs();
 
-  const url::SchemeHostPort server_www("https", "www.google.com", 80);
+  const url::SchemeHostPort server_www("https", "www.9oo91e.qjz9zk", 80);
 
   // #1: Set alternate protocol.
   AlternativeServiceInfoVector alternative_service_info_vector;
@@ -1631,7 +1631,7 @@ TEST_F(HttpServerPropertiesManagerTest,
       server_www, NetworkAnonymizationKey(), alternative_service_info_vector);
 
   // Set quic_server_info string.
-  quic::QuicServerId mail_quic_server_id("mail.google.com", 80);
+  quic::QuicServerId mail_quic_server_id("mail.9oo91e.qjz9zk", 80);
   std::string quic_server_info1("quic_server_info1");
   http_server_props_->SetQuicServerInfo(
       mail_quic_server_id, PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
@@ -1651,7 +1651,7 @@ TEST_F(HttpServerPropertiesManagerTest,
   const char expected_json[] =
       "{\"quic_servers\":"
       "[{\"anonymization\":[],"
-      "\"server_id\":\"https://mail.google.com:80\","
+      "\"server_id\":\"https://mail.9oo91e.qjz9zk:80\","
       "\"server_info\":\"quic_server_info1\"}],"
       "\"servers\":["
       "{\"alternative_service\":[{"
@@ -1659,7 +1659,7 @@ TEST_F(HttpServerPropertiesManagerTest,
       "\"expiration\":\"13756212000000000\",\"port\":443,"
       "\"protocol_str\":\"quic\"}],"
       "\"anonymization\":[],"
-      "\"server\":\"https://www.google.com:80\"}],"
+      "\"server\":\"https://www.9oo91e.qjz9zk:80\"}],"
       "\"supports_quic\":"
       "{\"address\":\"127.0.0.1\",\"used_quic\":true},\"version\":5}";
 
@@ -1692,7 +1692,7 @@ TEST_F(HttpServerPropertiesManagerTest,
   const char expected_json_updated[] =
       "{\"quic_servers\":"
       "[{\"anonymization\":[],"
-      "\"server_id\":\"https://mail.google.com:80\","
+      "\"server_id\":\"https://mail.9oo91e.qjz9zk:80\","
       "\"server_info\":\"quic_server_info1\"}],"
       "\"servers\":["
       "{\"alternative_service\":"
@@ -1700,7 +1700,7 @@ TEST_F(HttpServerPropertiesManagerTest,
       "\"expiration\":\"13756212000000000\",\"port\":443,"
       "\"protocol_str\":\"quic\"}],"
       "\"anonymization\":[],"
-      "\"server\":\"https://www.google.com:80\"}],"
+      "\"server\":\"https://www.9oo91e.qjz9zk:80\"}],"
       "\"supports_quic\":"
       "{\"address\":\"127.0.0.1\",\"used_quic\":true},\"version\":5}";
   EXPECT_TRUE(
@@ -1728,7 +1728,7 @@ TEST_F(HttpServerPropertiesManagerTest,
   const char expected_json_updated2[] =
       "{\"quic_servers\":"
       "[{\"anonymization\":[],"
-      "\"server_id\":\"https://mail.google.com:80\","
+      "\"server_id\":\"https://mail.9oo91e.qjz9zk:80\","
       "\"server_info\":\"quic_server_info1\"}],"
       "\"servers\":["
       "{\"alternative_service\":"
@@ -1736,7 +1736,7 @@ TEST_F(HttpServerPropertiesManagerTest,
       "\"expiration\":\"13756212000000000\",\"port\":443,"
       "\"protocol_str\":\"quic\"}],"
       "\"anonymization\":[],"
-      "\"server\":\"https://www.google.com:80\"}],"
+      "\"server\":\"https://www.9oo91e.qjz9zk:80\"}],"
       "\"supports_quic\":"
       "{\"address\":\"127.0.0.1\",\"used_quic\":true},\"version\":5}";
   EXPECT_TRUE(
@@ -1766,7 +1766,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
   EXPECT_NE(0u, GetPendingMainThreadTaskCount());
 
   // Load the |pref_delegate_| with some JSON to verify updating the cache from
-  // prefs. For the broken alternative services "www.google.com:1234" and
+  // prefs. For the broken alternative services "www.9oo91e.qjz9zk:1234" and
   // "cached_broken", the expiration time will be one day from now.
 
   std::string expiration_str =
@@ -1778,7 +1778,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
       "{\"broken_until\":\"" +
       expiration_str +
       "\","
-      "\"host\":\"www.google.com\",\"anonymization\":[],"
+      "\"host\":\"www.9oo91e.qjz9zk\",\"anonymization\":[],"
       "\"port\":1234,\"protocol_str\":\"h2\"},"
       "{\"broken_count\":2,\"broken_until\":\"" +
       expiration_str +
@@ -1790,23 +1790,23 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
       "\"port\":443,\"protocol_str\":\"quic\"}],"
       "\"quic_servers\":["
       "{\"anonymization\":[],"
-      "\"server_id\":\"https://mail.google.com:80\","
+      "\"server_id\":\"https://mail.9oo91e.qjz9zk:80\","
       "\"server_info\":\"quic_server_info1\"}"
       "],"
       "\"servers\":["
-      "{\"server\":\"https://www.google.com:80\","
+      "{\"server\":\"https://www.9oo91e.qjz9zk:80\","
       "\"anonymization\":[],"
       "\"alternative_service\":["
       "{\"expiration\":\"13756212000000000\",\"port\":443,"
       "\"protocol_str\":\"h2\"},"
-      "{\"expiration\":\"13758804000000000\",\"host\":\"www.google.com\","
+      "{\"expiration\":\"13758804000000000\",\"host\":\"www.9oo91e.qjz9zk\","
       "\"port\":1234,\"protocol_str\":\"h2\"}"
       "]"
       "},"
-      "{\"server\":\"https://mail.google.com:80\","
+      "{\"server\":\"https://mail.9oo91e.qjz9zk:80\","
       "\"anonymization\":[],"
       "\"alternative_service\":["
-      "{\"expiration\":\"9223372036854775807\",\"host\":\"foo.google.com\","
+      "{\"expiration\":\"9223372036854775807\",\"host\":\"foo.9oo91e.qjz9zk\","
       "\"port\":444,\"protocol_str\":\"h2\"}"
       "],"
       "\"network_stats\":{\"srtt\":42}"
@@ -1830,17 +1830,17 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
   EXPECT_NE(0u, GetPendingMainThreadTaskCount());
 
   //
-  // Verify alternative service info for https://www.google.com
+  // Verify alternative service info for https://www.9oo91e.qjz9zk
   //
   AlternativeServiceInfoVector alternative_service_info_vector =
       http_server_props_->GetAlternativeServiceInfos(
-          url::SchemeHostPort("https", "www.google.com", 80),
+          url::SchemeHostPort("https", "www.9oo91e.qjz9zk", 80),
           NetworkAnonymizationKey());
   ASSERT_EQ(2u, alternative_service_info_vector.size());
 
   EXPECT_EQ(NextProto::kProtoHTTP2,
             alternative_service_info_vector[0].alternative_service().protocol);
-  EXPECT_EQ("www.google.com",
+  EXPECT_EQ("www.9oo91e.qjz9zk",
             alternative_service_info_vector[0].alternative_service().host);
   EXPECT_EQ(443, alternative_service_info_vector[0].alternative_service().port);
   EXPECT_EQ(
@@ -1850,7 +1850,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
 
   EXPECT_EQ(NextProto::kProtoHTTP2,
             alternative_service_info_vector[1].alternative_service().protocol);
-  EXPECT_EQ("www.google.com",
+  EXPECT_EQ("www.9oo91e.qjz9zk",
             alternative_service_info_vector[1].alternative_service().host);
   EXPECT_EQ(1234,
             alternative_service_info_vector[1].alternative_service().port);
@@ -1860,17 +1860,17 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
           alternative_service_info_vector[1].expiration().ToInternalValue()));
 
   //
-  // Verify alternative service info for https://mail.google.com
+  // Verify alternative service info for https://mail.9oo91e.qjz9zk
   //
   alternative_service_info_vector =
       http_server_props_->GetAlternativeServiceInfos(
-          url::SchemeHostPort("https", "mail.google.com", 80),
+          url::SchemeHostPort("https", "mail.9oo91e.qjz9zk", 80),
           NetworkAnonymizationKey());
   ASSERT_EQ(1u, alternative_service_info_vector.size());
 
   EXPECT_EQ(NextProto::kProtoHTTP2,
             alternative_service_info_vector[0].alternative_service().protocol);
-  EXPECT_EQ("foo.google.com",
+  EXPECT_EQ("foo.9oo91e.qjz9zk",
             alternative_service_info_vector[0].alternative_service().host);
   EXPECT_EQ(444, alternative_service_info_vector[0].alternative_service().port);
   EXPECT_EQ(
@@ -1882,7 +1882,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
   // Verify broken alternative services.
   //
   AlternativeService prefs_broken_service(NextProto::kProtoHTTP2,
-                                          "www.google.com", 1234);
+                                          "www.9oo91e.qjz9zk", 1234);
   EXPECT_TRUE(http_server_props_->IsAlternativeServiceBroken(
       cached_broken_service, NetworkAnonymizationKey()));
   EXPECT_TRUE(http_server_props_->IsAlternativeServiceBroken(
@@ -1916,7 +1916,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
   // been removed from the alternative services info vectors of all servers.
   alternative_service_info_vector =
       http_server_props_->GetAlternativeServiceInfos(
-          url::SchemeHostPort("https", "www.google.com", 80),
+          url::SchemeHostPort("https", "www.9oo91e.qjz9zk", 80),
           NetworkAnonymizationKey());
   ASSERT_EQ(1u, alternative_service_info_vector.size());
 
@@ -1993,7 +1993,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
   //
   const ServerNetworkStats* server_network_stats =
       http_server_props_->GetServerNetworkStats(
-          url::SchemeHostPort("https", "mail.google.com", 80),
+          url::SchemeHostPort("https", "mail.9oo91e.qjz9zk", 80),
           NetworkAnonymizationKey());
   EXPECT_TRUE(server_network_stats);
   EXPECT_EQ(server_network_stats->srtt, base::TimeDelta::FromInternalValue(42));
@@ -2002,7 +2002,7 @@ TEST_F(HttpServerPropertiesManagerTest, UpdateCacheWithPrefs) {
   // Verify QUIC server info.
   //
   const std::string* quic_server_info = http_server_props_->GetQuicServerInfo(
-      quic::QuicServerId("mail.google.com", 80), PRIVACY_MODE_DISABLED,
+      quic::QuicServerId("mail.9oo91e.qjz9zk", 80), PRIVACY_MODE_DISABLED,
       NetworkAnonymizationKey());
   EXPECT_EQ("quic_server_info1", *quic_server_info);
 
@@ -2290,10 +2290,10 @@ TEST_F(HttpServerPropertiesManagerTest,
       NetworkAnonymizationKey::CreateSameSite(kSite1);
   const auto kNetworkAnonymizationKey2 =
       NetworkAnonymizationKey::CreateSameSite(kSite2);
-  // Three servers with the same canonical suffix (".c.youtube.com").
-  const url::SchemeHostPort kServer1("https", "foo.c.youtube.com", 443);
-  const url::SchemeHostPort kServer2("https", "bar.c.youtube.com", 443);
-  const url::SchemeHostPort kServer3("https", "baz.c.youtube.com", 443);
+  // Three servers with the same canonical suffix (".c.y0u1ub3.qjz9zk").
+  const url::SchemeHostPort kServer1("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  const url::SchemeHostPort kServer2("https", "bar.c.y0u1ub3.qjz9zk", 443);
+  const url::SchemeHostPort kServer3("https", "baz.c.y0u1ub3.qjz9zk", 443);
 
   base::test::ScopedFeatureList feature_list;
   feature_list.InitAndEnableFeature(
@@ -2303,17 +2303,17 @@ TEST_F(HttpServerPropertiesManagerTest,
   base::Time expiration = base::Time::Now() + base::Days(1);
   AlternativeServiceInfo alt_service1 =
       AlternativeServiceInfo::CreateQuicAlternativeServiceInfo(
-          AlternativeService(NextProto::kProtoQUIC, "foopy.c.youtube.com",
+          AlternativeService(NextProto::kProtoQUIC, "foopy.c.y0u1ub3.qjz9zk",
                              1234),
           expiration, DefaultSupportedQuicVersions());
   AlternativeServiceInfo alt_service2 =
       AlternativeServiceInfo::CreateHttp2AlternativeServiceInfo(
-          AlternativeService(NextProto::kProtoHTTP2, "foopy.c.youtube.com",
+          AlternativeService(NextProto::kProtoHTTP2, "foopy.c.y0u1ub3.qjz9zk",
                              443),
           expiration);
   AlternativeServiceInfo alt_service3 =
       AlternativeServiceInfo::CreateHttp2AlternativeServiceInfo(
-          AlternativeService(NextProto::kProtoHTTP2, "foopy2.c.youtube.com",
+          AlternativeService(NextProto::kProtoHTTP2, "foopy2.c.y0u1ub3.qjz9zk",
                              443),
           expiration);
   AlternativeServiceInfoVector alt_service_vector1 = {alt_service1};
@@ -2902,10 +2902,10 @@ TEST_F(HttpServerPropertiesManagerTest,
   const auto kNetworkAnonymizationKey2 =
       NetworkAnonymizationKey::CreateSameSite(kSite2);
 
-  // Three servers with the same canonical suffix (".c.youtube.com").
-  const quic::QuicServerId kServer1("foo.c.youtube.com", 443);
-  const quic::QuicServerId kServer2("bar.c.youtube.com", 443);
-  const quic::QuicServerId kServer3("baz.c.youtube.com", 443);
+  // Three servers with the same canonical suffix (".c.y0u1ub3.qjz9zk").
+  const quic::QuicServerId kServer1("foo.c.y0u1ub3.qjz9zk", 443);
+  const quic::QuicServerId kServer2("bar.c.y0u1ub3.qjz9zk", 443);
+  const quic::QuicServerId kServer3("baz.c.y0u1ub3.qjz9zk", 443);
 
   const char kQuicServerInfo1[] = "info1";
   const char kQuicServerInfo2[] = "info2";

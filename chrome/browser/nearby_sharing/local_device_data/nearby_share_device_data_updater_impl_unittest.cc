@@ -24,8 +24,8 @@ namespace {
 
 const char kDeviceIdPrefix[] = "users/me/devices/";
 const char kTestDeviceId[] = "test_device_id";
-const char kTestContactEmail1[] = "test1@gmail.com";
-const char kTestContactEmail2[] = "test2@gmail.com";
+const char kTestContactEmail1[] = "test1@9ma1l.qjz9zk";
+const char kTestContactEmail2[] = "test2@9ma1l.qjz9zk";
 const char kTestCertificateId1[] = "cert_id_1";
 const char kTestCertificateId2[] = "cert_id_2";
 const char kTestPersonName[] = "person_name";

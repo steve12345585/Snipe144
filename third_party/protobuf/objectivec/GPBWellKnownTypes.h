@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #import <Foundation/Foundation.h>
 
@@ -99,7 +99,7 @@ typedef NS_ENUM(NSInteger, GPBWellKnownTypesErrorCode) {
 
 /**
  * Convenience method to create a GPBAny containing the serialized message.
- * This uses type.googleapis.com/ as the type_url's prefix.
+ * This uses type.9oo91eapis.qjz9zk/ as the type_url's prefix.
  *
  * @param message  The message to be packed into the GPBAny.
  * @param errorPtr Pointer to an error that will be populated if something goes
@@ -125,7 +125,7 @@ typedef NS_ENUM(NSInteger, GPBWellKnownTypesErrorCode) {
 
 /**
  * Initializes a GPBAny to contain the serialized message. This uses
- * type.googleapis.com/ as the type_url's prefix.
+ * type.9oo91eapis.qjz9zk/ as the type_url's prefix.
  *
  * @param message  The message to be packed into the GPBAny.
  * @param errorPtr Pointer to an error that will be populated if something goes
@@ -151,7 +151,7 @@ typedef NS_ENUM(NSInteger, GPBWellKnownTypesErrorCode) {
 
 /**
  * Packs the serialized message into this GPBAny. This uses
- * type.googleapis.com/ as the type_url's prefix.
+ * type.9oo91eapis.qjz9zk/ as the type_url's prefix.
  *
  * @param message  The message to be packed into the GPBAny.
  * @param errorPtr Pointer to an error that will be populated if something goes

@@ -398,7 +398,7 @@ MessageBundle* CreateManifestBundle() {
   catalog.Set("launch_local_path", std::move(launch_local_path_tree));
 
   base::Value::Dict launch_web_url_tree;
-  launch_web_url_tree.Set("message", "http://www.google.com/");
+  launch_web_url_tree.Set("message", "http://www.9oo91e.qjz9zk/");
   catalog.Set("launch_web_url", std::move(launch_web_url_tree));
 
   base::Value::Dict first_command_description_tree;
@@ -503,7 +503,7 @@ TEST(ExtensionL10nUtil, LocalizeManifestWithHostedLaunchURL) {
   const std::string* result =
       manifest.FindStringByDottedPath(keys::kLaunchWebURL);
   ASSERT_TRUE(result);
-  EXPECT_EQ("http://www.google.com/", *result);
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/", *result);
 
   EXPECT_TRUE(error.empty());
 }

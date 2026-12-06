@@ -26,11 +26,11 @@ _ROLL_TO_TIP_OF_TREE = False
 
 # I have arbitrarily chosen 100 as a number much more than the number of commits
 # I expect to see in a day in R8.
-_COMMITS_URL = 'https://r8.googlesource.com/r8/+log/HEAD~100..HEAD?format=JSON'
-_ARCHIVE_URL = 'https://r8.googlesource.com/r8/+archive/{}.tar.gz'
-_DEPOT_TOOLS_URL = ('https://chromium.googlesource.com/chromium/tools/'
+_COMMITS_URL = 'https://r8.9oo91esource.qjz9zk/r8/+log/HEAD~100..HEAD?format=JSON'
+_ARCHIVE_URL = 'https://r8.9oo91esource.qjz9zk/r8/+archive/{}.tar.gz'
+_DEPOT_TOOLS_URL = ('https://chromium.9oo91esource.qjz9zk/chromium/tools/'
                     'depot_tools/+archive/main.tar.gz')
-_BRANCHES_URL = 'https://r8-review.googlesource.com/projects/r8/branches?r=%5B1-9%5D.*'
+_BRANCHES_URL = 'https://r8-review.9oo91esource.qjz9zk/projects/r8/branches?r=%5B1-9%5D.*'
 _BRANCH_NAME_PREFIX = 'refs/heads/'
 
 # Examples of version strings:

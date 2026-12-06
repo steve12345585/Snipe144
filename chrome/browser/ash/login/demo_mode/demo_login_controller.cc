@@ -60,7 +60,7 @@ constexpr char kDemoAccountEmail[] = "username";
 constexpr char kDemoAccountGaiaId[] = "obfuscatedGaiaId";
 constexpr char kDemoAccountAuthCode[] = "authorizationCode";
 
-constexpr char kDemoModeServerUrl[] = "https://demomode-pa.googleapis.com";
+constexpr char kDemoModeServerUrl[] = "https://demomode-pa.9oo91eapis.qjz9zk";
 constexpr char kSetupDemoAccountEndpoint[] = "v1/accounts";
 constexpr char kCleanUpDemoAccountEndpoint[] = "v1/accounts:remove";
 constexpr char kApiKeyParam[] = "key";
@@ -123,7 +123,7 @@ constexpr net::NetworkTrafficAnnotationTag kSetupAccountTrafficAnnotation =
             destination: GOOGLE_OWNED_SERVICE
             internal {
               contacts {
-                email: "cros-demo-mode-eng@google.com"
+                email: "cros-demo-mode-eng@9oo91e.qjz9zk"
               }
             }
             user_data {
@@ -155,7 +155,7 @@ constexpr net::NetworkTrafficAnnotationTag kCleanUpTrafficAnnotation =
             destination: GOOGLE_OWNED_SERVICE
             internal {
               contacts {
-                email: "cros-demo-mode-eng@google.com"
+                email: "cros-demo-mode-eng@9oo91e.qjz9zk"
               }
             }
             user_data {

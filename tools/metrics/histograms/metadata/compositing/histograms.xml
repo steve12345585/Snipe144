@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Compositing histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -89,8 +89,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Animation.MissingPropertyNodeForElementId"
     enum="PropertyMutation" expires_after="2026-01-31">
-  <owner>kevers@chromium.org</owner>
-  <owner>animations-dev@chromium.org</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>animations-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Tally failures resulting from missing a map entry from element id to
     property node.
@@ -99,8 +99,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Browser.BeginFrame.Produced.Duration.Subsampled"
     units="microseconds" expires_after="2026-05-10">
-  <owner>acondor@chromium.org</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>acondor@ch40m1um.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Records the duration of LayerTreeImpl::BeginFrame on cc/slim, when the frame
@@ -112,8 +112,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Browser.LayersUpdateTime" units="microseconds"
     expires_after="2026-05-24">
-  <owner>pdr@chromium.org</owner>
-  <owner>animations-dev@chromium.org</owner>
+  <owner>pdr@ch40m1um.qjz9zk</owner>
+  <owner>animations-dev@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time spent updating layers, in microseconds. Recorded when layers are
@@ -129,9 +129,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.BufferQueue.TimeUntilBuffersRecreatedMs"
     units="ms" expires_after="2026-05-10">
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>kylechar@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>kylechar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The time since a BufferQueue's buffers were destroyed until they were
     recreated. If this time is commonly very small, that is a problem. Recorded
@@ -142,8 +142,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.ColorGamut" enum="ColorGamut"
     expires_after="2024-04-16">
-  <owner>vasilyt@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Every time a frame is presented, record the generalized color gamut of that
     frame. Note: this metric was expired from 2022-02-06 to 2023-11-17.
@@ -152,8 +152,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DecodeLCPCandidateImage.{DecodeMethod}"
     enum="Boolean" expires_after="2026-04-26">
-  <owner>mmocny@chromium.org</owner>
-  <owner>paint-dev@chromium.org</owner>
+  <owner>mmocny@ch40m1um.qjz9zk</owner>
+  <owner>paint-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Reports whether an image decode was for an image that might be used as the
     Largest Contentful Image, and then whether a missing tile at raster time
@@ -177,8 +177,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DirectRenderer.DrawnRectAssignmentType"
     enum="RenderPassDrawRectAssign" expires_after="2025-09-07">
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Records update type to the drawn rect for every draw to each non root
     renderpass.
@@ -187,8 +187,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DirectRenderer.OverlayProcessingUs"
     units="microseconds" expires_after="2026-05-17">
-  <owner>khaslett@chromium.org</owner>
-  <owner>kylechar@chromium.org</owner>
+  <owner>khaslett@ch40m1um.qjz9zk</owner>
+  <owner>kylechar@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time spent processing quads to see which can be replaced with overlays. This
@@ -199,9 +199,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DirectRenderer.PartialSwap.ExtraDamage" units="%"
     expires_after="2026-04-26">
-  <owner>vasilyt@chromium.org</owner>
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The area of the display damage that was added to current frame damage after
     all adjustments, including FrameBufferDamage from buffer queue and render
@@ -218,9 +218,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DirectRenderer.PartialSwap.FrameBufferDamage"
     units="%" expires_after="2024-03-16">
-  <owner>vasilyt@chromium.org</owner>
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The area of the display that was damaged since previous draw to this frame
     buffer.
@@ -235,9 +235,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DirectRenderer.PartialSwap.RootDamage" units="%"
     expires_after="2026-05-03">
-  <owner>vasilyt@chromium.org</owner>
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The area of the display that was damaged in current frame.
 
@@ -248,9 +248,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DirectRenderer.PartialSwap.TotalDamage" units="%"
     expires_after="2026-04-26">
-  <owner>vasilyt@chromium.org</owner>
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The total area of the display that will be redrawn this frame.
 
@@ -263,8 +263,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DirectRenderer.RenderPassDrawnRectMatch"
     enum="Boolean" expires_after="2026-04-26">
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Whether a render pass drawn rect matches the expected output rect. Record
     for each non-root render pass every time it is drawn.
@@ -273,8 +273,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.DirectRenderer.{FocusType}" units="pixels"
     expires_after="2026-04-26">
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Record every frame the sum of all rendered pixels from all render passes.
     The buckets are {FocusType}
@@ -289,9 +289,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.AdpfHintUs" units="microseconds"
     expires_after="2025-09-01">
-  <owner>boliu@chromium.org</owner>
-  <owner>kraskevich@google.com</owner>
-  <owner>vasilyt@chromium.org</owner>
+  <owner>boliu@ch40m1um.qjz9zk</owner>
+  <owner>kraskevich@9oo91e.qjz9zk</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This is logged once for every ADPF performance hint report, which is
@@ -304,8 +304,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.Draw.AverageOverdraw2" units="units"
     expires_after="2026-04-19">
-  <owner>zoraiznaeem@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>zoraiznaeem@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The average overdraw of the aggregated compositor frame. It is logged once
     per frame. Overdraw is expected to range is [1.0, 12.0]. An overdraw of 2.0
@@ -316,8 +316,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.Draw.LastPass.Quads" units="quads"
     expires_after="2025-07-13">
-  <owner>berlu@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@google.com</owner>
+  <owner>berlu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@9oo91e.qjz9zk</owner>
   <summary>
     This is logged once per n frames, when the frame is drawn and feature is
     enabled. The total number of quads in the last render passes in the
@@ -327,8 +327,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.Draw.LastPass.Quads.ColorSpacePrimaryID"
     enum="ColorSpacePrimaryID" expires_after="2025-05-13">
-  <owner>berlu@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@google.com</owner>
+  <owner>berlu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@9oo91e.qjz9zk</owner>
   <summary>
     This is logged once per n frames, when the frame is drawn and feature is
     enabled. The primary id for the color space of each quad in the last render
@@ -338,8 +338,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.Draw.LastPass.Quads.ColorSpaceTransferID"
     enum="ColorSpaceTransferID" expires_after="2025-05-13">
-  <owner>berlu@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@google.com</owner>
+  <owner>berlu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@9oo91e.qjz9zk</owner>
   <summary>
     This is logged once per n frames, when the frame is drawn and feature is
     enabled. The transfer id for the color space of each quad in the last render
@@ -349,8 +349,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.Draw.LastPass.Quads.LoggingTimeUs"
     units="microseconds" expires_after="2025-05-13">
-  <owner>berlu@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@google.com</owner>
+  <owner>berlu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This is logged once per n frames, when the frame is drawn and feature is
@@ -362,8 +362,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.Draw.LastPass.Quads.{IdType}"
     units="quads" expires_after="2025-05-13">
-  <owner>berlu@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@google.com</owner>
+  <owner>berlu@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@9oo91e.qjz9zk</owner>
   <summary>
     This is logged once per n frames, when the frame is drawn and feature is
     enabled. The total number of quads that resulted in {IdType} during overlay
@@ -384,8 +384,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.Draw.Occlusion.Calculation.Time"
     units="microseconds" expires_after="2026-05-24">
-  <owner>yiyix@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
+  <owner>yiyix@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time spent to remove invisible quads from the quad_list in CompositorFrame.
@@ -400,9 +400,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.Draw.Quads" units="quads"
     expires_after="2026-05-03">
-  <owner>vmiura@chromium.org</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vmiura@ch40m1um.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     This is logged once per frame, when the frame is drawn. The total number of
     quads in all render passes in the CompositorFrame that is produced by
@@ -413,8 +413,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.DrawToSwapUs" units="microseconds"
     expires_after="2026-05-24">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This is logged once per frame, if the output surface provides timing
@@ -427,9 +427,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.DrmOverlayManager.FullscreenOverlayFailed"
     enum="Boolean" expires_after="2024-12-31">
-  <owner>petermcneeley@chromium.org</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
   <owner>msisov@igalia.com</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     If kHandleOverlaysSwapFailure is enabled, this is logged once per frame that
     has a fullscreen overlay. Helps to measure how many times fullscreen
@@ -440,10 +440,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.DrmThreadProxy.CheckOverlayCapabilitiesSyncOnDrmThreadUs"
     units="microseconds" expires_after="2025-07-10">
-  <owner>harthuang@google.com</owner>
-  <owner>fangzhoug@chromium.org</owner>
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@chromium.org</owner>
+  <owner>harthuang@9oo91e.qjz9zk</owner>
+  <owner>fangzhoug@ch40m1um.qjz9zk</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Logged zero or more times per frame, the time spent checking if a page flip
@@ -454,8 +454,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.FlattenedRenderPassCount" units="units"
     expires_after="2026-05-17">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     This is logged once per frame. It is the number of renderer passes after
     flattening all possible render passes. If the value is more than one, then
@@ -467,8 +467,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.HardwareDisplayController.SchedulePageFlipResult"
     enum="PageFlipResult" expires_after="2024-03-02">
-  <owner>seanpaul@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@chromium.org</owner>
+  <owner>seanpaul@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@ch40m1um.qjz9zk</owner>
   <summary>
     Logged once per frame, represents whether we could successfully schedule a
     page flip, or what error we encountered along the way. Note: this metric was
@@ -478,10 +478,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.OverlayProcessorOzone.MaxPlanesSupported"
     units="units" expires_after="2026-05-17">
-  <owner>harthuang@google.com</owner>
-  <owner>fangzhoug@chromium.org</owner>
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@chromium.org</owner>
+  <owner>harthuang@9oo91e.qjz9zk</owner>
+  <owner>fangzhoug@ch40m1um.qjz9zk</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@ch40m1um.qjz9zk</owner>
   <summary>
     This is logged every time a valid HardwareCapabilites is received DRM thread
     when display configuration may have changed. It records the number of
@@ -494,8 +494,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.OverlayProcessorUsingStrategy.FramesAttemptingRequiredOverlays"
     enum="Boolean" expires_after="2025-10-26">
-  <owner>zoraiznaeem@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>zoraiznaeem@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Records once per frame, whether we will attempt to promote any required
     overlay or not in that frame.
@@ -505,8 +505,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.OverlayProcessorUsingStrategy.FramesScalingRequiredOverlays"
     enum="Boolean" expires_after="2026-01-18">
-  <owner>zoraiznaeem@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>zoraiznaeem@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Records zero or once per frame, whether we attempted scaling any required
     overlay.
@@ -516,8 +516,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.OverlayProcessorUsingStrategy.FramesWith{Catcher}"
     enum="Boolean" expires_after="2025-10-26">
-  <owner>zoraiznaeem@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>zoraiznaeem@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Records zero or once per frame, wether a frame has a {Catcher}.
   </summary>
@@ -531,8 +531,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.OverlayProcessorUsingStrategy.NumQuadsConsidered"
     units="units" expires_after="2025-05-11">
-  <owner>khaslett@chromium.org</owner>
-  <owner>kylechar@chromium.org</owner>
+  <owner>khaslett@ch40m1um.qjz9zk</owner>
+  <owner>kylechar@ch40m1um.qjz9zk</owner>
   <summary>
     Logged once per frame, the number of quads considered for promotion to
     overlay. Note: this metric was expired from 2023-06-18 to 2024-02-05.
@@ -542,10 +542,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.OverlayProcessorUsingStrategy.ShouldAttemptMultipleOverlays"
     enum="AttemptingMultipleOverlays" expires_after="2026-05-17">
-  <owner>harthuang@google.com</owner>
-  <owner>fangzhoug@chromium.org</owner>
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chromeos-gfx-compositor@chromium.org</owner>
+  <owner>harthuang@9oo91e.qjz9zk</owner>
+  <owner>fangzhoug@ch40m1um.qjz9zk</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx-compositor@ch40m1um.qjz9zk</owner>
   <summary>
     Logged zero or one times per frame, whether we are using the
     AttemptingMultipleOverlays code path this frame or we are not, and log the
@@ -557,8 +557,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.OverlayProcessorUsingStrategy.ShouldPromoteCandidatesWithMasks"
     enum="PromotingMaskCandidates" expires_after="2025-11-02">
-  <owner>zoraiznaeem@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>zoraiznaeem@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Logged for each mask candidate whether it was promoted or why it was not
     promoted.
@@ -568,8 +568,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compositing.Display.OverlayProcessorUsingStrategy.WorkingScaleFactorForRequiredOverlays"
     units="scale_factor" expires_after="2026-01-18">
-  <owner>zoraiznaeem@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>zoraiznaeem@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Records the scale factor that is used to downscale successfully promoted
     required candidates. It is only logged once per frame if a required overlay
@@ -579,8 +579,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.PendingSwaps" units="swaps"
     expires_after="2024-08-18">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
   <summary>
     Records the count of pending swaps in the display scheduler. Length of the
     swap chain can be used as a rough approximation for input latency. Recorded
@@ -590,9 +590,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.VizCodePath.{VizCodePathName}"
     enum="Boolean" expires_after="2026-06-09">
-  <owner>fangzhoug@chromium.org</owner>
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>fangzhoug@ch40m1um.qjz9zk</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Track usage of different code paths in Viz display compositor. We want to
     monitor code paths and see if some code paths will not be executed each
@@ -603,8 +603,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.VizDependencyResolvedToGpuStartedDrawUs"
     units="microseconds" expires_after="2024-10-20">
-  <owner>vasilyt@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This is logged once per frame, if the output surface provides timing
@@ -618,8 +618,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.VizScheduledDrawToDependencyResolvedUs"
     units="microseconds" expires_after="2026-05-10">
-  <owner>vasilyt@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This is logged once per frame if the output surface provides timing
@@ -634,8 +634,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Display.VizScheduledDrawToGpuStartedDrawUs"
     units="microseconds" expires_after="2026-05-10">
-  <owner>vasilyt@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vasilyt@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This is logged once per frame if the output surface provides timing
@@ -649,8 +649,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Renderer.CALayerResult" enum="CALayerResult"
     expires_after="2026-03-22">
-  <owner>ccameron@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>ccameron@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The outcome of attempting to replace all renderer tiles with CALayers.
     Either success, or the first reason why a DrawQuad couldn't be replaced by a
@@ -660,8 +660,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Renderer.LayersUpdateTime" units="microseconds"
     expires_after="2026-03-08">
-  <owner>pdr@chromium.org</owner>
-  <owner>paint-dev@chromium.org</owner>
+  <owner>pdr@ch40m1um.qjz9zk</owner>
+  <owner>paint-dev@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time spent updating layers, in microseconds. Recorded when layers are
@@ -677,8 +677,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Renderer.LCDTextDisallowedReasonKPixels2.{DPI}"
     enum="LCDTextDisallowedReason" expires_after="2026-02-22">
-  <owner>wangxianzhu@chromium.org</owner>
-  <owner>paint-dev@chromium.org</owner>
+  <owner>wangxianzhu@ch40m1um.qjz9zk</owner>
+  <owner>paint-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records the approximate kilo-pixels covered by text drawing operations by
     LCD-text disallowed reasons. Hence the histogram value for each reason is
@@ -691,8 +691,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Renderer.NumActiveLayers" units="layers"
     expires_after="2025-04-13">
-  <owner>pdr@chromium.org</owner>
-  <owner>paint-dev@chromium.org</owner>
+  <owner>pdr@ch40m1um.qjz9zk</owner>
+  <owner>paint-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The number of layers in the active tree for each compositor frame. This is
     logged once per frame, before the frame is drawn (in a renderer process).
@@ -701,8 +701,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Renderer.NumActivePictureLayers" units="layers"
     expires_after="2025-04-13">
-  <owner>pdr@chromium.org</owner>
-  <owner>paint-dev@chromium.org</owner>
+  <owner>pdr@ch40m1um.qjz9zk</owner>
+  <owner>paint-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The number of PictureLayers in the active tree for each compositor frame.
     This is logged once per frame, before the frame is drawn (in a renderer
@@ -712,8 +712,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Renderer.NumRenderSurfaces" units="surfaces"
     expires_after="2024-09-22">
-  <owner>pdr@chromium.org</owner>
-  <owner>paint-dev@chromium.org</owner>
+  <owner>pdr@ch40m1um.qjz9zk</owner>
+  <owner>paint-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The number of render surfaces in the render surface layer list. Recorded
     each time the render surface layer list is constructed (in a renderer
@@ -723,8 +723,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Scheduler.DeadlineMode"
     enum="BeginImplFrameDeadlineMode" expires_after="2026-03-29">
-  <owner>lizeb@chromium.org</owner>
-  <owner>jonross@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
   <summary>
     Report the scheduler deadline mode when it changes, which may be multiple
     times (but at least once per frame). This histogram is subsampled.
@@ -733,8 +733,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.Slim.BeginFrameResult" enum="SlimBeginFrameResult"
     expires_after="2026-05-10">
-  <owner>acondor@chromium.org</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>acondor@ch40m1um.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of a LayerTreeImpl::BeginFrame call in cc/slim. This is
     used to compare the number of times a frame is produced versus the number of
@@ -745,8 +745,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.SurfaceAggregator.AggregateUs"
     units="microseconds" expires_after="2026-10-05">
-  <owner>kylechar@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>kylechar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time spent aggregating compositor frames from different surfaces in
@@ -762,8 +762,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.SurfaceAggregator.ExcessPixelsClipped"
     units="pixels" expires_after="2025-06-08">
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Record the number of excess pixels for the output rect that would not be
     visible due to the parent root clip. This is logged once per frame.
@@ -772,8 +772,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.SurfaceAggregator.Has{Type}PerFrame"
     enum="Boolean" expires_after="2025-10-26">
-  <owner>magchen@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>magchen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Record whether a frame has a specific type of render pass. This is logged
     once per frame.
@@ -788,8 +788,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.SurfaceAggregator.RenderPassDamageType"
     enum="RenderPassDamage" expires_after="2025-09-07">
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Record the damage type for an aggregate render pass based on clipping by the
     root. This is logged once per frame.
@@ -798,8 +798,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.TileManager.EnoughMemory.Browser" enum="Boolean"
     expires_after="2026-06-30">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-gpu-memory@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-memory@9oo91e.qjz9zk</owner>
   <summary>
     When memory is assigned to tiles, whether there was enough memory for all
     required tiles. This is collected when assigning memory for browser process
@@ -809,8 +809,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.TileManager.LimitWhenNotEnoughMemory.Browser"
     units="MB" expires_after="2026-06-30">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-gpu-memory@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-memory@9oo91e.qjz9zk</owner>
   <summary>
     When memory is assigned to tiles and there is not enough memory, the memory
     limit that the tile assignment was breaching. This is collected when
@@ -820,8 +820,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.TileManager.MemoryUsageWhenEnoughMemory"
     units="MB" expires_after="2026-04-30">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-gpu-memory@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-memory@9oo91e.qjz9zk</owner>
   <summary>
     When memory is assigned to tiles, whether it succeeded or not, the current
     total memory usage in MB. This is collected when assigning memory for
@@ -831,8 +831,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.TileManager.RasterTasksDuration"
     units="microseconds" expires_after="2026-04-19">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Total duration (in us) for all raster tasks to execute. Recorded when raster
     tasks are scheduled, at a downsampled rate.
@@ -841,8 +841,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.TileManager.TileInvalidationArea" units="%"
     expires_after="2026-05-24">
-  <owner>petermcneeley@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>petermcneeley@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     When resource is assigned to tile for rasterization, records the percentage
     area of invalidation of said resource. This will only be recorded for
@@ -852,9 +852,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compositing.{Process}.CompositorFrame.Quads" units="quads"
     expires_after="2026-05-03">
-  <owner>vmiura@chromium.org</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>vmiura@ch40m1um.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The total number of quads in all render passes in a CompositorFrame. This is
     logged as the CompositorFrame is submitted to its surface. Histogram was
@@ -868,8 +868,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="CompositorLatency.IpcThread.{LatencyType}"
     units="microseconds" expires_after="2026-05-03">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Reports the overhead of IPC's and thread hops during the production of a
@@ -902,8 +902,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="CompositorLatency2{InteractionType}.{StageType}"
     units="microseconds" expires_after="2026-04-26">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the duration of various stages in the pipeline as a single frame goes
@@ -1003,9 +1003,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Paint.UI.NormalizedInvalidatedArea" units="%"
     expires_after="2026-04-26">
-  <owner>zoraiznaeem@chromium.org</owner>
-  <owner>cros-sw-perf@google.com</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>zoraiznaeem@ch40m1um.qjz9zk</owner>
+  <owner>cros-sw-perf@9oo91e.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the total invalidated area (i.e repainted area) per frame. It is
     normalized by a frame's output size.
@@ -1021,8 +1021,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.95pctPercentDroppedFrames_1sWindow"
     units="%" expires_after="2025-10-26">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The percent dropped frame is calculated for each sliding window of 1 second
     length and added to a histogram, and then the 95 percentile of that
@@ -1043,8 +1043,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.CheckerboardingNeedRaster4.AllSequences"
     units="%" expires_after="2026-04-26">
-  <owner>wangxianzhu@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>wangxianzhu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the percent of checkerboarded frames that contain any not fully
     rastered visible tiles, for a sequence by aggregating all its animations and
@@ -1067,8 +1067,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.CheckerboardingNeedRecord4.AllSequences"
     units="%" expires_after="2026-04-12">
-  <owner>wangxianzhu@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>wangxianzhu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the percent of checkerboarded frames that contain any not fully
     recorded visible tiles, for a sequence by aggregating all its animations and
@@ -1091,8 +1091,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.Checkerboarding{Version}.AllSequences"
     units="%" expires_after="2026-04-26">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the percent of checkerboarded frames for a sequence by aggregating
     all its animations and interactions, where a sequence is a series of frames
@@ -1115,8 +1115,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.Checkerboarding{Version}.{Sequence}"
     units="%" expires_after="2026-04-12">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the percent of checkerboarded frames for a sequence by aggregating
     all {Sequence}, where a sequence is a series of frames produced which
@@ -1139,8 +1139,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Graphics.Smoothness.Checkerboarding{Version}.{Thread}{Sequence}"
     units="%" expires_after="2026-04-19">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the percent of checkerboarded frames for a sequence by aggregating
     all {Sequence}, where a sequence is a series of frames produced which
@@ -1163,9 +1163,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.Jank3.AllSequences" units="%"
     expires_after="2026-05-03">
-  <owner>jonross@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of janks for a sequence by aggregating all its animations
@@ -1187,9 +1187,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.Jank3.{Sequence}" units="%"
     expires_after="2026-05-03">
-  <owner>jonross@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of janks for a sequence by aggregating all {Sequence},
@@ -1210,9 +1210,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.Jank3.{Thread}{Sequence}" units="%"
     expires_after="2026-05-03">
-  <owner>jonross@chromium.org</owner>
-  <owner>mjzhang@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>mjzhang@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of janks for a sequence by aggregating all {Sequence},
@@ -1236,9 +1236,9 @@ chromium-metrics-reviews@google.com.
     units="%" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of dropped frames for a sequence by aggregating all its
@@ -1269,8 +1269,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.PercentDroppedFrames3.{Sequence}"
     units="%" expires_after="2026-04-12">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of dropped frames for a sequence by aggregating all
@@ -1296,8 +1296,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Graphics.Smoothness.PercentDroppedFrames3.{Sequence}.1MinAfterResume"
     units="%" expires_after="2026-04-26">
-  <owner>kawasin@google.com</owner>
-  <owner>baseos-perf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>baseos-perf@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of dropped frames for a sequence by aggregating all
@@ -1323,8 +1323,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.PercentDroppedFrames3.{Thread}{Sequence}"
     units="%" expires_after="2026-04-12">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of dropped frames for a sequence by aggregating all
@@ -1350,9 +1350,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.PercentDroppedFrames4.AllSequences"
     units="%" expires_after="2026-04-26">
-  <owner>jonross@chromium.org</owner>
-  <owner>gaiko@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>gaiko@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of dropped frames for a sequence by aggregating all its
@@ -1386,9 +1386,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.PercentDroppedFrames4.{Sequence}"
     units="%" expires_after="2026-04-26">
-  <owner>jonross@chromium.org</owner>
-  <owner>gaiko@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>gaiko@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of dropped frames for a sequence by aggregating all
@@ -1416,9 +1416,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Graphics.Smoothness.PercentDroppedFrames4.{Thread}{Sequence}"
     units="%" expires_after="2026-04-26">
-  <owner>jonross@chromium.org</owner>
-  <owner>gaiko@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>gaiko@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks the percent of dropped frames for a sequence by aggregating all

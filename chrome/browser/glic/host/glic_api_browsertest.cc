@@ -3470,7 +3470,7 @@ IN_PROC_BROWSER_TEST_P(GlicApiTestWithOneTab, testAdditionalContext) {
     auto tab_data = mojom::TabData::New();
     tab_data->tab_id = 1;
     tab_data->window_id = 2;
-    tab_data->url = GURL("https://google.com");
+    tab_data->url = GURL("https://9oo91e.qjz9zk");
     auto tab_context = mojom::TabContext::New();
     tab_context->tab_data = std::move(tab_data);
     parts.push_back(

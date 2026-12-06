@@ -73,11 +73,11 @@ class AlmanacApiUtilTest : public testing::Test {
 
 TEST_F(AlmanacApiUtilTest, GetEndpointUrl) {
   EXPECT_EQ(GetAlmanacEndpointUrl("").spec(),
-            "https://chromeosalmanac-pa.googleapis.com/");
+            "https://chromeosalmanac-pa.9oo91eapis.qjz9zk/");
   EXPECT_EQ(GetAlmanacEndpointUrl("endpoint").spec(),
-            "https://chromeosalmanac-pa.googleapis.com/endpoint");
+            "https://chromeosalmanac-pa.9oo91eapis.qjz9zk/endpoint");
   EXPECT_EQ(GetAlmanacEndpointUrl("v1/app-preload").spec(),
-            "https://chromeosalmanac-pa.googleapis.com/v1/app-preload");
+            "https://chromeosalmanac-pa.9oo91eapis.qjz9zk/v1/app-preload");
 }
 
 TEST_F(AlmanacApiUtilTest, QueryAlmanacApi_RequestSettings) {

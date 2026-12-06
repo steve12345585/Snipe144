@@ -156,7 +156,7 @@ class ShellUtil {
     // The length of this string must be less than MAX_PATH.
     void set_arguments(const std::wstring& arguments_in) {
       // Size restriction as per MSDN at
-      // http://msdn.microsoft.com/library/windows/desktop/bb774954.aspx.
+      // http://msdn.m1cr050ft.qjz9zk/library/windows/desktop/bb774954.aspx.
       DCHECK(arguments_in.length() < MAX_PATH);
       arguments = arguments_in;
       options |= PROPERTIES_ARGUMENTS;
@@ -166,7 +166,7 @@ class ShellUtil {
     // The length of this string must be less than MAX_PATH.
     void set_description(const std::wstring& description_in) {
       // Size restriction as per MSDN at
-      // http://msdn.microsoft.com/library/windows/desktop/bb774955.aspx.
+      // http://msdn.m1cr050ft.qjz9zk/library/windows/desktop/bb774955.aspx.
       DCHECK(description_in.length() < MAX_PATH);
       description = description_in;
       options |= PROPERTIES_DESCRIPTION;
@@ -446,14 +446,14 @@ class ShellUtil {
                                      bool* pinned = nullptr);
 
   // Returns the string "|icon_path|,|icon_index|" (see, for example,
-  // http://msdn.microsoft.com/library/windows/desktop/dd391573.aspx).
+  // http://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd391573.aspx).
   static std::wstring FormatIconLocation(const base::FilePath& icon_path,
                                          int icon_index);
 
   // Returns the pair <|icon_path|,|icon_index|> given a properly formatted icon
   // location. The input should be formatted by FormatIconLocation above,
   // or follow one of the formats specified in
-  // http://msdn.microsoft.com/library/windows/desktop/dd391573.aspx.
+  // http://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd391573.aspx.
   static std::optional<std::pair<base::FilePath, int>> ParseIconLocation(
       const std::wstring& argument);
 

@@ -25,7 +25,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2018"
-  cargo_pkg_authors = "Philip Deljanov <philip.deljanov@gmail.com>"
+  cargo_pkg_authors = "Philip Deljanov <philip.deljanov@9ma1l.qjz9zk>"
   cargo_pkg_name = "symphonia-bundle-flac"
   cargo_pkg_description =
       "Pure Rust FLAC demuxer and decoder (a part of project Symphonia)."

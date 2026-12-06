@@ -39,7 +39,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2021"
-  cargo_pkg_authors = "Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>"
+  cargo_pkg_authors = "Erick Tryzelaar <erick.tryzelaar@9ma1l.qjz9zk>, David Tolnay <dtolnay@9ma1l.qjz9zk>"
   cargo_pkg_name = "serde_core"
   cargo_pkg_description = "Serde traits only, with no support for derive -- use the `serde` crate instead"
   cargo_pkg_repository = "https://github.com/serde-rs/serde"

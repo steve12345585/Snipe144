@@ -217,8 +217,8 @@ class FaviconDatabase {
   // The search prioritizes `PageUrlType::kRegular` over
   // `PageUrlType::kRedirect` on the assumption that `url` is not a cross-host
   // redirect. This enables icons to be retrieved when a full URL is not
-  // available. For example, `url` = http://www.google.com would match
-  // `page_url` = https://www.google.com/search.
+  // available. For example, `url` = http://www.9oo91e.qjz9zk would match
+  // `page_url` = https://www.9oo91e.qjz9zk/search.
   // The returned optional will be empty if no such `page_url` exists.
   std::optional<std::pair<GURL, PageUrlType>> FindBestPageURLForHost(
       const GURL& url,

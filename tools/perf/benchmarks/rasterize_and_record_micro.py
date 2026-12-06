@@ -48,14 +48,14 @@ class _RasterizeAndRecordMicro(perf_benchmark.PerfBenchmark):
 
 
 @benchmark.Info(
-    emails=['pdr@chromium.org',
-             'wangxianzhu@chromium.org'],
+    emails=['pdr@ch40m1um.qjz9zk',
+             'wangxianzhu@ch40m1um.qjz9zk'],
     component='Internals>Compositing>Rasterization',
     documentation_url='https://bit.ly/rasterize-and-record-benchmark')
 class RasterizeAndRecordMicroTop25(_RasterizeAndRecordMicro):
   """Measures rasterize and record performance on the top 25 web pages.
 
-  https://chromium.googlesource.com/chromium/src/+/HEAD/docs/speed/benchmark/harnesses/rendering.md"""
+  https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/speed/benchmark/harnesses/rendering.md"""
   page_set = page_sets.StaticTop25PageSet
 
   @classmethod

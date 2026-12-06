@@ -12,7 +12,7 @@
 #include "google_apis/gaia/core_account_id.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-constexpr char kAccountEmail[] = "user @gmail.com ";
+constexpr char kAccountEmail[] = "user @9ma1l.qjz9zk ";
 
 namespace {
 

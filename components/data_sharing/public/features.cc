@@ -9,13 +9,13 @@
 
 namespace data_sharing::features {
 namespace {
-const char kDataSharingDefaultUrl[] = "https://www.google.com/chrome/tabshare/";
+const char kDataSharingDefaultUrl[] = "https://www.9oo91e.qjz9zk/chrome/tabshare/";
 const char kLearnMoreSharedTabGroupPageDefaultUrl[] =
-    "https://support.google.com/chrome/?p=chrome_collaboration";
+    "https://support.9oo91e.qjz9zk/chrome/?p=chrome_collaboration";
 const char kLearnAboutBlockedAccountsDefaultUrl[] =
-    "https://support.google.com/accounts/answer/6388749";
+    "https://support.9oo91e.qjz9zk/accounts/answer/6388749";
 const char kActivityLogsDefaultUrl[] =
-    "https://myactivity.google.com/product/"
+    "https://myactivity.9oo91e.qjz9zk/product/"
     "chrome_shared_tab_group_activity?utm_source=chrome_collab";
 
 }  // namespace

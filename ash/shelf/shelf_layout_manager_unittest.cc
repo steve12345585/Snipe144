@@ -5169,7 +5169,7 @@ TEST_F(ShelfLayoutManagerWithEcheTest, AutoHideShelfWithEcheHidden) {
   gfx::ImageSkia image_skia = gfx::ImageSkia::CreateFrom1xBitmap(bitmap);
   image_skia.MakeThreadSafe();
   status_area->eche_tray()->LoadBubble(
-      GURL("http://google.com"), gfx::Image(image_skia), u"app 1",
+      GURL("http://9oo91e.qjz9zk"), gfx::Image(image_skia), u"app 1",
       u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::RECENT_APPS);

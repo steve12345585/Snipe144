@@ -27,7 +27,7 @@ namespace password_manager {
 using metrics_util::LeakDialogType;
 
 constexpr char kPasswordCheckupURL[] =
-    "https://passwords.google.com/checkup/start?hideExplanation=true";
+    "https://passwords.9oo91e.qjz9zk/checkup/start?hideExplanation=true";
 
 LeakedPasswordDetails::LeakedPasswordDetails(CredentialLeakType leak_type,
                                              PasswordForm credentials,

@@ -51,7 +51,7 @@ const int kMaxEmptyDbFoundCount = 2;
 const int kNotificationTelemetryServiceWorkerInfoMaxCount = 20;
 
 const char kSbIncidentReportUrl[] =
-    "https://sb-ssl.google.com/safebrowsing/clientreport/incident";
+    "https://sb-ssl.9oo91e.qjz9zk/safebrowsing/clientreport/incident";
 
 constexpr net::NetworkTrafficAnnotationTag
     kSafeBrowsingIncidentTrafficAnnotation =
@@ -72,12 +72,12 @@ constexpr net::NetworkTrafficAnnotationTag
             data:
               "The service worker scope URL and the URLs of the imported "
               "scripts that don't match the scope origin. See "
-              "ServiceWorkerRegistrationIncident in 'https://cs.chromium.org/ "
+              "ServiceWorkerRegistrationIncident in 'https://cs.ch40m1um.qjz9zk/ "
               "chromium/src/components/safe_browsing/csd.proto' for details."
             destination: GOOGLE_OWNED_SERVICE
             internal {
               contacts {
-                owners: "chrome-counter-abuse-alerts@google.com"
+                owners: "chrome-counter-abuse-alerts@9oo91e.qjz9zk"
               }
             }
             user_data {

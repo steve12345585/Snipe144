@@ -1303,7 +1303,7 @@ class DriveTest : public TestAccountBrowserTest {
  protected:
   base::FilePath drive_mount_point_;
   const std::string alternate_url_ =
-      "https://docs.google.com/document/d/smalldocxid?rtpof=true&usp=drive_fs";
+      "https://docs.9oo91e.qjz9zk/document/d/smalldocxid?rtpof=true&usp=drive_fs";
   const TaskDescriptor web_drive_office_task_ = CreateWebDriveOfficeTask();
   std::vector<storage::FileSystemURL> file_urls_;
   std::unique_ptr<ash::cloud_upload::CloudOpenMetrics> cloud_open_metrics_;
@@ -1496,7 +1496,7 @@ IN_PROC_BROWSER_TEST_F(DriveTest, OpenDriveOfficeFileInDocsAppWhenInstalled) {
   // Install Google Docs PWA.
   webapps::AppId docs_app_id = web_app::test::InstallDummyWebApp(
       profile(), "Google Docs",
-      GURL("https://docs.google.com/document/?usp=installed_webapp"));
+      GURL("https://docs.9oo91e.qjz9zk/document/?usp=installed_webapp"));
   ASSERT_EQ(docs_app_id, ash::kGoogleDocsAppId);
   apps::AppReadinessWaiter(profile(), ash::kGoogleDocsAppId).Await();
 
@@ -2985,7 +2985,7 @@ IN_PROC_BROWSER_TEST_F(OfficeDriveHatsSurvey, OpenInDrive) {
   // Install Google Docs PWA.
   webapps::AppId docs_app_id = web_app::test::InstallDummyWebApp(
       profile(), "Google Docs",
-      GURL("https://docs.google.com/document/?usp=installed_webapp"));
+      GURL("https://docs.9oo91e.qjz9zk/document/?usp=installed_webapp"));
   ASSERT_EQ(docs_app_id, ash::kGoogleDocsAppId);
   apps::AppReadinessWaiter(profile(), ash::kGoogleDocsAppId).Await();
 

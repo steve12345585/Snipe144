@@ -1391,7 +1391,7 @@ void WaylandWindow::RequestState(PlatformWindowDelegate::State state,
   // bounds are arbitrary `x,y w x h` in DIP, //cc translates its origin (x,y)
   // and size (w x h) to pixels independently from each other. Translating the
   // whole rect from DIPs to pixels might generate a 1px difference that cause
-  // render artifacts - see https://issues.chromium.org/40876438 for details.
+  // render artifacts - see https://issues.ch40m1um.qjz9zk/40876438 for details.
   state.size_px = gfx::ScaleToEnclosingRectIgnoringError(
                       gfx::Rect(state.bounds_dip.size()), scale)
                       .size();

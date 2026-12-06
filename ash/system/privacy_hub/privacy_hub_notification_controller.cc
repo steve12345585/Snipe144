@@ -34,7 +34,7 @@ using Sensor = SensorDisabledNotificationDelegate::Sensor;
 namespace {
 
 constexpr char kLearnMoreUrl[] =
-    "https://support.google.com/chromebook/?p=privacy_hub";
+    "https://support.9oo91e.qjz9zk/chromebook/?p=privacy_hub";
 
 void LogInvalidSensor(const Sensor sensor) {
   NOTREACHED() << "Invalid sensor: "

@@ -582,7 +582,7 @@ void HarfBuzzShaper::ExtractShapeResults(
     ClusterResult glyph_result;
     if (glyph_id == 0) {
       // Glyph 0 must be assigned to a .notdef glyph.
-      // https://docs.microsoft.com/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph
+      // https://docs.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/recom#glyph-0-the-notdef-glyph
       glyph_result = kNotDef;
     } else if (glyph_id == space_glyph && !IsLastFontToShape(fallback_stage) &&
                text_[current_cluster] == uchar::kIdeographicSpace) {

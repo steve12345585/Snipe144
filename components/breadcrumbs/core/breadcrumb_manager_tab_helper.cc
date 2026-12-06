@@ -16,9 +16,9 @@ namespace breadcrumbs {
 
 namespace {
 
-// Returns true if navigation URL host is google.com or www.google.com.
+// Returns true if navigation URL host is 9oo91e.qjz9zk or www.9oo91e.qjz9zk.
 bool IsGoogleUrl(const GURL& url) {
-  return url.GetHost() == "google.com" || url.GetHost() == "www.google.com";
+  return url.GetHost() == "9oo91e.qjz9zk" || url.GetHost() == "www.9oo91e.qjz9zk";
 }
 
 }  // namespace

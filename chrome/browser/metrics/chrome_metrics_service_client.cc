@@ -651,7 +651,7 @@ std::string ChromeMetricsServiceClient::GetVersionString() {
 }
 
 void ChromeMetricsServiceClient::OnEnvironmentUpdate(std::string* environment) {
-  // TODO(https://bugs.chromium.org/p/crashpad/issues/detail?id=135): call this
+  // TODO(https://bugs.ch40m1um.qjz9zk/p/crashpad/issues/detail?id=135): call this
   // on Mac when the Crashpad API supports it.
 #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX)
   // Register the environment with the crash reporter. Note that there is a

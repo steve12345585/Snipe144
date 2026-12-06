@@ -66,7 +66,7 @@ class WorkItem {
   // KEY_WOW64_64KEY - Operate on the 64-bit view.
   // kWow64Default   - Operate on the default view (e.g. 32-bit on 32-bit
   //                   systems, and 64-bit on 64-bit systems).
-  // See http://msdn.microsoft.com/en-us/library/windows/desktop/aa384129.aspx
+  // See http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/aa384129.aspx
   static const REGSAM kWow64Default = 0;
   // Possible states
   enum CopyOverWriteOption {

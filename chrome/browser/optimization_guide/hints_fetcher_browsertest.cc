@@ -74,7 +74,7 @@
 
 namespace {
 
-constexpr char kGoogleHost[] = "www.google.com";
+constexpr char kGoogleHost[] = "www.9oo91e.qjz9zk";
 
 constexpr char kGoogleSearchUrlPath[] = "/search?q=search_results_page.html";
 
@@ -1768,7 +1768,7 @@ class PersonalizedHintsFetcherBrowserTest : public HintsFetcherBrowserTest {
 
   void EnableSignin() {
     identity_test_env_adaptor_->identity_test_env()
-        ->MakePrimaryAccountAvailable("user@gmail.com",
+        ->MakePrimaryAccountAvailable("user@9ma1l.qjz9zk",
                                       signin::ConsentLevel::kSignin);
     identity_test_env_adaptor_->identity_test_env()
         ->SetAutomaticIssueOfAccessTokens(true);
@@ -1894,7 +1894,7 @@ class ProactivePersonalizationHintsFetcherBrowserTest
 
   void EnableSignin() {
     identity_test_env_adaptor_->identity_test_env()
-        ->MakePrimaryAccountAvailable("user@gmail.com",
+        ->MakePrimaryAccountAvailable("user@9ma1l.qjz9zk",
                                       signin::ConsentLevel::kSignin);
     identity_test_env_adaptor_->identity_test_env()
         ->SetAutomaticIssueOfAccessTokens(true);

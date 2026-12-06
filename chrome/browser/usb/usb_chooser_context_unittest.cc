@@ -142,7 +142,7 @@ class UsbChooserContextTest : public testing::Test {
 }  // namespace
 
 TEST_F(UsbChooserContextTest, CheckGrantAndRevokePermission) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   const auto origin = url::Origin::Create(url);
   UsbDeviceInfoPtr device_info =
       device_manager_.CreateAndAddDevice(0, 0, "Google", "Gizmo", "123ABC");
@@ -192,7 +192,7 @@ TEST_F(UsbChooserContextTest, CheckGrantAndRevokePermission) {
 }
 
 TEST_F(UsbChooserContextTest, CheckGrantAndRevokeEphemeralPermission) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   const auto origin = url::Origin::Create(url);
   UsbDeviceInfoPtr device_info =
       device_manager_.CreateAndAddDevice(0, 0, "Google", "Gizmo", "");
@@ -247,7 +247,7 @@ TEST_F(UsbChooserContextTest, CheckGrantAndRevokeEphemeralPermission) {
 }
 
 TEST_F(UsbChooserContextTest, DisconnectDeviceWithPermission) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   const auto origin = url::Origin::Create(url);
   UsbDeviceInfoPtr device_info =
       device_manager_.CreateAndAddDevice(0, 0, "Google", "Gizmo", "123ABC");
@@ -292,7 +292,7 @@ TEST_F(UsbChooserContextTest, DisconnectDeviceWithPermission) {
 }
 
 TEST_F(UsbChooserContextTest, DisconnectDeviceWithEphemeralPermission) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   const auto origin = url::Origin::Create(url);
   UsbDeviceInfoPtr device_info =
       device_manager_.CreateAndAddDevice(0, 0, "Google", "Gizmo", "");
@@ -341,7 +341,7 @@ TEST_F(UsbChooserContextTest, DisconnectDeviceWithEphemeralPermission) {
 }
 
 TEST_F(UsbChooserContextTest, GrantPermissionInIncognito) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   const auto origin = url::Origin::Create(url);
   UsbDeviceInfoPtr device_info_1 =
       device_manager_.CreateAndAddDevice(0, 0, "Google", "Gizmo", "");
@@ -438,7 +438,7 @@ TEST_F(UsbChooserContextTest, UsbGuardPermission) {
 }
 
 TEST_F(UsbChooserContextTest, GetObjectDisplayNameForNamelessDevice) {
-  const GURL kGoogleUrl("https://www.google.com");
+  const GURL kGoogleUrl("https://www.9oo91e.qjz9zk");
   const auto kGoogleOrigin = url::Origin::Create(kGoogleUrl);
   UsbDeviceInfoPtr device_info =
       device_manager_.CreateAndAddDevice(6353, 5678, "", "", "");
@@ -453,7 +453,7 @@ TEST_F(UsbChooserContextTest, GetObjectDisplayNameForNamelessDevice) {
 }
 
 TEST_F(UsbChooserContextTest, PolicyGuardPermission) {
-  const auto origin = url::Origin::Create(GURL("https://google.com"));
+  const auto origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   UsbDeviceInfoPtr device =
       device_manager_.CreateAndAddDevice(0, 0, "", "", "");
@@ -1015,7 +1015,7 @@ TEST_F(UsbChooserContextTest,
   profile()->GetPrefs()->SetList(prefs::kManagedWebUsbAllowDevicesForUrls,
                                  base::test::ParseJsonList(kPolicySetting));
 
-  const GURL kGoogleUrl("https://www.google.com");
+  const GURL kGoogleUrl("https://www.9oo91e.qjz9zk");
   const auto kGoogleOrigin = url::Origin::Create(kGoogleUrl);
   UsbDeviceInfoPtr persistent_device_info =
       device_manager_.CreateAndAddDevice(1000, 1, "Google", "Gizmo", "123ABC");
@@ -1250,7 +1250,7 @@ TEST_F(UsbChooserContextTest,
 }
 
 TEST_F(UsbChooserContextTest, MassStorageHidden) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   const auto origin = url::Origin::Create(url);
 
   // Mass storage devices should be hidden.
@@ -1293,7 +1293,7 @@ TEST_F(UsbChooserContextTest, MassStorageShownWhenDetachable) {
   profile()->ScopedCrosSettingsTestHelper()->GetStubbedProvider()->Set(
       ash::kUsbDetachableAllowlist, base::Value(std::move(allowlist)));
 
-  GURL kUrl("https://www.google.com");
+  GURL kUrl("https://www.9oo91e.qjz9zk");
   const auto origin = url::Origin::Create(kUrl);
 
   // Mass storage devices should be hidden unless they are listed in the
@@ -1327,7 +1327,7 @@ TEST_F(UsbChooserContextTest, MassStorageShownWhenDetachable) {
 #endif  // BUILDFLAG(IS_CHROMEOS)
 
 TEST_F(UsbChooserContextTest, DeviceWithNoInterfaceVisible) {
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   const auto origin = url::Origin::Create(url);
 
   std::vector<device::mojom::UsbConfigurationInfoPtr> configs;

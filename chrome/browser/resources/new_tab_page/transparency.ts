@@ -78,7 +78,7 @@ function isTransparentPNG(view: DataView): boolean {
 export function isWebP(view: DataView): boolean {
   // 52 49 46 46 || <ignore 4 bytes> || 57 45 42 50 is the WebP magic number.
   // R  I  F  F  || <ignore 4 bytes> || W  E  B  P in ASCII.
-  // https://developers.google.com/speed/webp/docs/riff_container#webp_file_header
+  // https://developers.9oo91e.qjz9zk/speed/webp/docs/riff_container#webp_file_header
   return getUint32FromView(view, 0) === 0x52494646 &&
       getUint32FromView(view, 8) === 0x57454250;
 }

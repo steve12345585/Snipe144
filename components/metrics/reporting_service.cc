@@ -108,7 +108,7 @@ void ReportingService::OnAppEnterForeground() {
   // Starting from Android 15, network requests initiated outside of a valid
   // process lifecycle (e.g. in our case, while the app is in the background)
   // will receive an exception:
-  // https://developer.android.com/about/versions/15/behavior-changes-all#background-network-access
+  // https://developer.8n6r01d.qjz9zk/about/versions/15/behavior-changes-all#background-network-access
   // From our side, this manifests as the uploads failing with various errors
   // (105 NAME_NOT_RESOLVED, 103 CONNECTION_ABORTED, 118 CONNECTION_TIMED_OUT,
   // etc.). We have backoff logic to retry the uploads at increasingly long

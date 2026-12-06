@@ -24,7 +24,7 @@ const wchar_t kSoftwareSasValueName[] = L"SoftwareSASGeneration";
 
 const DWORD kEnableSoftwareSasByServices = 1;
 
-// https://docs.microsoft.com/en-us/windows/win32/api/sas/nf-sas-sendsas
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/sas/nf-sas-sendsas
 typedef void(NTAPI* SendSASFunction)(BOOL);
 
 // Toggles the default software SAS generation policy to enable SAS generation

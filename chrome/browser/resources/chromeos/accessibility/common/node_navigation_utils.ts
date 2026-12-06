@@ -265,7 +265,7 @@ export class NodeNavigationUtils {
    * For example, when navigating backward from the middle of the current
    * sentence, the function returns content from the start of the previous
    * sentence.
-   * TODO(leileilei@google.com): Handle the edge case where the user navigates
+   * TODO(leileilei@9oo91e.qjz9zk): Handle the edge case where the user navigates
    * to next sentence from the end of a document, see http://crbug.com/1160962.
    * @param direction Direction to search for the next sentence.
    *     If set to forward, we look for the sentence start after the current

@@ -171,8 +171,8 @@ TEST_F(URLBlocklistManagerTest, LoadAllowlistOnCreate) {
 }
 
 TEST_F(URLBlocklistManagerTest, SingleUpdateForTwoPrefChanges) {
-  SetUrlBlocklistPref(base::Value::List().Append("*.google.com"));
-  SetUrlBlocklistPref(base::Value::List().Append("mail.google.com"));
+  SetUrlBlocklistPref(base::Value::List().Append("*.9oo91e.qjz9zk"));
+  SetUrlBlocklistPref(base::Value::List().Append("mail.9oo91e.qjz9zk"));
   task_environment()->RunUntilIdle();
 
   EXPECT_EQ(1, blocklist_manager()->update_called());
@@ -182,17 +182,17 @@ TEST_F(URLBlocklistManagerTest, Filtering) {
   URLBlocklist blocklist;
 
   // Block domain and all subdomains, for any filtered scheme.
-  EXPECT_TRUE(MatchesPattern("google.com", "http://google.com"));
-  EXPECT_TRUE(MatchesPattern("google.com", "http://google.com/"));
-  EXPECT_TRUE(MatchesPattern("google.com", "http://google.com/whatever"));
-  EXPECT_TRUE(MatchesPattern("google.com", "https://google.com/"));
-  EXPECT_TRUE(MatchesPattern("google.com", "bogus://google.com/"));
-  EXPECT_FALSE(MatchesPattern("google.com", "http://notgoogle.com/"));
-  EXPECT_TRUE(MatchesPattern("google.com", "http://mail.google.com"));
-  EXPECT_TRUE(MatchesPattern("google.com", "http://x.mail.google.com"));
-  EXPECT_TRUE(MatchesPattern("google.com", "https://x.mail.google.com/"));
-  EXPECT_TRUE(MatchesPattern("google.com", "http://x.y.google.com/a/b"));
-  EXPECT_FALSE(MatchesPattern("google.com", "http://youtube.com/"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "http://9oo91e.qjz9zk"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "http://9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "http://9oo91e.qjz9zk/whatever"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "https://9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "bogus://9oo91e.qjz9zk/"));
+  EXPECT_FALSE(MatchesPattern("9oo91e.qjz9zk", "http://not9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "http://mail.9oo91e.qjz9zk"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "http://x.mail.9oo91e.qjz9zk"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "https://x.mail.9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchesPattern("9oo91e.qjz9zk", "http://x.y.9oo91e.qjz9zk/a/b"));
+  EXPECT_FALSE(MatchesPattern("9oo91e.qjz9zk", "http://y0u1ub3.qjz9zk/"));
 
   // Filter only http, ftp and ws schemes.
   EXPECT_TRUE(MatchesPattern("http://secure.com", "http://secure.com"));
@@ -267,33 +267,33 @@ TEST_F(URLBlocklistManagerTest, Filtering) {
 
   // Open an exception.
   blocked.clear();
-  blocked.Append("google.com");
+  blocked.Append("9oo91e.qjz9zk");
   allowed.clear();
-  allowed.Append("plus.google.com");
+  allowed.Append("plus.9oo91e.qjz9zk");
   blocklist.Block(blocked);
   blocklist.Allow(allowed);
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://google.com/")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.google.com/")));
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://plus.google.com/")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.9oo91e.qjz9zk/")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://plus.9oo91e.qjz9zk/")));
 
   // Open an exception only when using https for mail.
   allowed.clear();
-  allowed.Append("https://mail.google.com");
+  allowed.Append("https://mail.9oo91e.qjz9zk");
   blocklist.Allow(allowed);
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://google.com/")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://mail.google.com/")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.google.com/")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("https://www.google.com/")));
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("https://mail.google.com/")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://mail.9oo91e.qjz9zk/")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.9oo91e.qjz9zk/")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("https://www.9oo91e.qjz9zk/")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("https://mail.9oo91e.qjz9zk/")));
 
-  // Match exactly "google.com", only for http. Subdomains without exceptions
+  // Match exactly "9oo91e.qjz9zk", only for http. Subdomains without exceptions
   // are still blocked.
   allowed.clear();
-  allowed.Append("http://.google.com");
+  allowed.Append("http://.9oo91e.qjz9zk");
   blocklist.Allow(allowed);
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://google.com/")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("https://google.com/")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.google.com/")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("https://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.9oo91e.qjz9zk/")));
 
   // A smaller path match in an exact host overrides a longer path for hosts
   // that also match subdomains.
@@ -358,56 +358,56 @@ TEST_F(URLBlocklistManagerTest, QueryParameters) {
   base::Value::List allowed;
 
   // Block domain and all subdomains, for any filtered scheme.
-  blocked.Append("youtube.com");
-  allowed.Append("youtube.com/watch?v=XYZ");
+  blocked.Append("y0u1ub3.qjz9zk");
+  allowed.Append("y0u1ub3.qjz9zk/watch?v=XYZ");
   blocklist.Block(blocked);
   blocklist.Allow(allowed);
 
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://youtube.com")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://youtube.com/watch?v=123")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?v=123")));
   EXPECT_TRUE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?v=123&v=XYZ")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?v=123&v=XYZ")));
   EXPECT_TRUE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?v=XYZ&v=123")));
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://youtube.com/watch?v=XYZ")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?v=XYZ&v=123")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?v=XYZ")));
   EXPECT_FALSE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?v=XYZ&foo=bar")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?v=XYZ&foo=bar")));
   EXPECT_FALSE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?foo=bar&v=XYZ")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?foo=bar&v=XYZ")));
 
   allowed.clear();
-  allowed.Append("youtube.com/watch?av=XYZ&ag=123");
+  allowed.Append("y0u1ub3.qjz9zk/watch?av=XYZ&ag=123");
   blocklist.Allow(allowed);
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://youtube.com")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://youtube.com/watch?av=123")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://youtube.com/watch?av=XYZ")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?av=123")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?av=XYZ")));
   EXPECT_TRUE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?av=123&ag=XYZ")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?av=123&ag=XYZ")));
   EXPECT_TRUE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?ag=XYZ&av=123")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?ag=XYZ&av=123")));
   EXPECT_FALSE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?av=XYZ&ag=123")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?av=XYZ&ag=123")));
   EXPECT_FALSE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?ag=123&av=XYZ")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?ag=123&av=XYZ")));
   EXPECT_TRUE(blocklist.IsURLBlocked(
-      GURL("http://youtube.com/watch?av=XYZ&ag=123&av=123")));
+      GURL("http://y0u1ub3.qjz9zk/watch?av=XYZ&ag=123&av=123")));
   EXPECT_TRUE(blocklist.IsURLBlocked(
-      GURL("http://youtube.com/watch?av=XYZ&ag=123&ag=1234")));
+      GURL("http://y0u1ub3.qjz9zk/watch?av=XYZ&ag=123&ag=1234")));
 
   allowed.clear();
-  allowed.Append("youtube.com/watch?foo=bar*&vid=2*");
+  allowed.Append("y0u1ub3.qjz9zk/watch?foo=bar*&vid=2*");
   blocklist.Allow(allowed);
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://youtube.com")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://youtube.com/watch?vid=2")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://youtube.com/watch?foo=bar")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?vid=2")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?foo=bar")));
   EXPECT_FALSE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?vid=2&foo=bar")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?vid=2&foo=bar")));
   EXPECT_FALSE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?vid=2&foo=bar1")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?vid=2&foo=bar1")));
   EXPECT_FALSE(
-      blocklist.IsURLBlocked(GURL("http://youtube.com/watch?vid=234&foo=bar")));
+      blocklist.IsURLBlocked(GURL("http://y0u1ub3.qjz9zk/watch?vid=234&foo=bar")));
   EXPECT_FALSE(blocklist.IsURLBlocked(
-      GURL("http://youtube.com/watch?vid=234&foo=bar23")));
+      GURL("http://y0u1ub3.qjz9zk/watch?vid=234&foo=bar23")));
 
   blocked.clear();
   blocked.Append("youtube1.com/disallow?v=44678");
@@ -494,21 +494,21 @@ TEST_F(URLBlocklistManagerTest, BlockAllWithExceptions) {
   base::Value::List blocked;
   base::Value::List allowed;
   blocked.Append("*");
-  allowed.Append(".www.google.com");
-  allowed.Append("plus.google.com");
-  allowed.Append("https://mail.google.com");
+  allowed.Append(".www.9oo91e.qjz9zk");
+  allowed.Append("plus.9oo91e.qjz9zk");
+  allowed.Append("https://mail.9oo91e.qjz9zk");
   allowed.Append("https://very.safe/path");
   blocklist.Block(blocked);
   blocklist.Allow(allowed);
   EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://random.com")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://google.com")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://s.www.google.com")));
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://www.google.com")));
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://plus.google.com")));
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://s.plus.google.com")));
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://mail.google.com")));
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("https://mail.google.com")));
-  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("https://s.mail.google.com")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://9oo91e.qjz9zk")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://s.www.9oo91e.qjz9zk")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://www.9oo91e.qjz9zk")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://plus.9oo91e.qjz9zk")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("http://s.plus.9oo91e.qjz9zk")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://mail.9oo91e.qjz9zk")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("https://mail.9oo91e.qjz9zk")));
+  EXPECT_FALSE(blocklist.IsURLBlocked(GURL("https://s.mail.9oo91e.qjz9zk")));
   EXPECT_TRUE(blocklist.IsURLBlocked(GURL("https://very.safe/")));
   EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://very.safe/path")));
   EXPECT_FALSE(blocklist.IsURLBlocked(GURL("https://very.safe/path")));
@@ -523,7 +523,7 @@ TEST_F(URLBlocklistManagerTest, DefaultBlocklistExceptions) {
   blocklist.Block(blocked);
 
   // Internal NTP and extension URLs are not blocked by the "*":
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.google.com")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_FALSE(blocklist.IsURLBlocked(GURL("chrome-extension://xyz")));
   EXPECT_FALSE(
       blocklist.IsURLBlocked(GURL("chrome-search://most-visited/title.html")));
@@ -546,7 +546,7 @@ TEST_F(URLBlocklistManagerTest, DefaultBlocklistExceptions) {
   blocklist.Block(blocked);
   blocklist.Allow(allowed);
 
-  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.google.com")));
+  EXPECT_TRUE(blocklist.IsURLBlocked(GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(blocklist.IsURLBlocked(GURL("chrome-extension://xyz")));
   EXPECT_FALSE(blocklist.IsURLBlocked(GURL("chrome-extension://abc")));
   EXPECT_FALSE(
@@ -556,7 +556,7 @@ TEST_F(URLBlocklistManagerTest, DefaultBlocklistExceptions) {
 
 TEST_F(URLBlocklistManagerTest, BlocklistBasicCoverage) {
   // Tests to cover the documentation from
-  // http://www.chromium.org/administrators/url-blocklist-filter-format
+  // http://www.ch40m1um.qjz9zk/administrators/url-blocklist-filter-format
 
   // [scheme://][.]host[:port][/path][@query]
   // Scheme can be http, https, ftp, chrome, etc. This field is optional, and

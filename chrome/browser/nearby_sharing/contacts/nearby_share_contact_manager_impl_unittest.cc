@@ -40,7 +40,7 @@ const char kTestContactIdPrefix[] = "id_";
 const char kTestContactEmailPrefix[] = "email_";
 const char kTestContactPhonePrefix[] = "phone_";
 const char kTestDefaultDeviceName[] = "Josh's Chromebook";
-const char kTestProfileUserName[] = "test@google.com";
+const char kTestProfileUserName[] = "test@9oo91e.qjz9zk";
 constexpr const char* kTestPersonNames[] = {"BBB BBB", "CCC CCC", "AAA AAA"};
 
 // From nearby_share_contact_manager_impl.cc.
@@ -72,7 +72,7 @@ std::vector<nearby::sharing::proto::ContactRecord> TestContactRecordList(
   for (size_t i = 0; i < num_contacts; ++i) {
     nearby::sharing::proto::ContactRecord contact;
     contact.set_id(GetTestContactId(i));
-    contact.set_image_url("https://www.google.com/");
+    contact.set_image_url("https://www.9oo91e.qjz9zk/");
     contact.set_person_name(kTestPersonNames[i % 3]);
     contact.set_is_reachable(true);
     // only one of these fields should be set...

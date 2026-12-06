@@ -76,7 +76,7 @@ bool HashesIntersect(const absl::flat_hash_set<SHA256HashValue>& a,
   return false;
 }
 
-// Converts |hostname| from dotted form ("www.google.com") to the form
+// Converts |hostname| from dotted form ("www.9oo91e.qjz9zk") to the form
 // used in DNS: "\x03www\x06google\x03com", lowercases that, and returns
 // the result.
 std::vector<uint8_t> CanonicalizeHost(std::string_view host) {

@@ -43,7 +43,7 @@ using testing::Field;
 using testing::Return;
 
 constexpr std::string_view kMultipartUploadUrl =
-    "https://www.googleapis.com/upload/drive/v3beta/files?uploadType=multipart";
+    "https://www.9oo91eapis.qjz9zk/upload/drive/v3beta/files?uploadType=multipart";
 constexpr std::string_view kTestContent = "test_content";
 constexpr std::string_view kTestFileId = "test_file_id";
 constexpr std::string_view kSuccessFulResponseHeader =

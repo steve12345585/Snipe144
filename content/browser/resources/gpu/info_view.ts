@@ -111,7 +111,7 @@ interface Attributes {
  * ```js
  *   br = createElem('br');
  *   p = createElem('p', 'hello world');
- *   a = createElem('a', {href: 'https://google.com', textContent: 'Google'});
+ *   a = createElem('a', {href: 'https://9oo91e.qjz9zk', textContent: 'Google'});
  *   ul = createElement('ul', {}, [
  *     createElem('li', 'apple'),
  *     createElem('li', 'banana'),
@@ -497,7 +497,7 @@ export class InfoViewElement extends CustomElement {
         // from the Chrome version string "Chrome/0.0.0.0".
         revisionIdentifier = clientInfo.version.split('/')[1]!;
       }
-      return `https://chromium.googlesource.com/chromium/src/+/${
+      return `https://chromium.9oo91esource.qjz9zk/chromium/src/+/${
           revisionIdentifier}/${filepath}`;
     }
 

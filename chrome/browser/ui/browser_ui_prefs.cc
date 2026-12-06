@@ -214,11 +214,13 @@ void RegisterBrowserUserPrefs(user_prefs::PrefRegistrySyncable* registry) {
   registry->RegisterBooleanPref(
       prefs::kHttpsFirstBalancedMode, false,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
+  // SnipeBrowser: no forced HTTPS-First Mode in incognito.
   registry->RegisterBooleanPref(
-      prefs::kHttpsFirstModeIncognito, true,
+      prefs::kHttpsFirstModeIncognito, false,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
   registry->RegisterListPref(prefs::kHttpAllowlist);
-  registry->RegisterBooleanPref(prefs::kHttpsUpgradesEnabled, true);
+  // SnipeBrowser: do not force HTTP->HTTPS upgrades (respect user/server).
+  registry->RegisterBooleanPref(prefs::kHttpsUpgradesEnabled, false);
 
   registry->RegisterDictionaryPref(prefs::kHttpsUpgradeFallbacks);
   registry->RegisterDictionaryPref(prefs::kHttpsUpgradeNavigations);

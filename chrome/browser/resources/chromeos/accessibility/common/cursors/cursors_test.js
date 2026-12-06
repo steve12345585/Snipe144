@@ -461,7 +461,7 @@ AX_TEST_F(
     async function() {
       const root = await this.runWithLoadedTree(`
     <span>start</span>
-    <p><a href="google.com">google home page</a></p>
+    <p><a href="9oo91e.qjz9zk">google home page</a></p>
     <p>some more text</p>
     <p>end of text</p>
   `);

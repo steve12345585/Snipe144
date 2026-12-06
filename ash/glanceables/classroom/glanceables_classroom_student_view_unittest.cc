@@ -78,7 +78,7 @@ std::vector<std::unique_ptr<GlanceablesClassroomAssignment>> CreateAssignments(
   for (int i = 0; i < count; ++i) {
     assignments.push_back(std::make_unique<GlanceablesClassroomAssignment>(
         "Course title", base::StringPrintf("Course work title %d", i + 1),
-        GURL(base::StringPrintf("https://classroom.google.com/test-link-%d",
+        GURL(base::StringPrintf("https://classroom.9oo91e.qjz9zk/test-link-%d",
                                 i + 1)),
         std::nullopt, base::Time(), std::nullopt));
   }
@@ -192,7 +192,7 @@ class GlanceablesClassroomStudentViewTest : public AshTestBase {
   const GlanceablesTestNewWindowDelegate new_window_delegate_;
 
  private:
-  AccountId account_id_ = AccountId::FromUserEmail("test_user@gmail.com");
+  AccountId account_id_ = AccountId::FromUserEmail("test_user@9ma1l.qjz9zk");
 };
 
 TEST_F(GlanceablesClassroomStudentViewTest, Basics) {
@@ -341,7 +341,7 @@ TEST_F(GlanceablesClassroomStudentViewTest,
   GetListFooter()->ScrollViewToVisible();
   LeftClickOn(GetListFooterSeeAllButton());
   EXPECT_EQ(new_window_delegate_.GetLastOpenedUrl(),
-            "https://classroom.google.com/u/0/a/not-turned-in/all");
+            "https://classroom.9oo91e.qjz9zk/u/0/a/not-turned-in/all");
 
   EXPECT_CALL(classroom_client_, GetStudentAssignmentsWithMissedDueDate(_))
       .WillOnce([](GlanceablesClassroomClient::GetAssignmentsCallback cb) {
@@ -356,7 +356,7 @@ TEST_F(GlanceablesClassroomStudentViewTest,
   GetListFooter()->ScrollViewToVisible();
   LeftClickOn(GetListFooterSeeAllButton());
   EXPECT_EQ(new_window_delegate_.GetLastOpenedUrl(),
-            "https://classroom.google.com/u/0/a/missing/all");
+            "https://classroom.9oo91e.qjz9zk/u/0/a/missing/all");
 
   EXPECT_CALL(classroom_client_, GetCompletedStudentAssignments(_))
       .WillOnce([](GlanceablesClassroomClient::GetAssignmentsCallback cb) {
@@ -371,7 +371,7 @@ TEST_F(GlanceablesClassroomStudentViewTest,
   GetListFooter()->ScrollViewToVisible();
   LeftClickOn(GetListFooterSeeAllButton());
   EXPECT_EQ(new_window_delegate_.GetLastOpenedUrl(),
-            "https://classroom.google.com/u/0/a/turned-in/all");
+            "https://classroom.9oo91e.qjz9zk/u/0/a/turned-in/all");
 
   // Switch from the final assignment list back to no due date list.
   EXPECT_CALL(classroom_client_, GetStudentAssignmentsWithoutDueDate(_))
@@ -473,7 +473,7 @@ TEST_F(GlanceablesClassroomStudentViewTest, OpensClassroomUrlForListItem) {
 
   LeftClickOn(GetListContainerView()->children().at(0));
   EXPECT_EQ(new_window_delegate_.GetLastOpenedUrl(),
-            "https://classroom.google.com/test-link-1");
+            "https://classroom.9oo91e.qjz9zk/test-link-1");
 
   EXPECT_EQ(1, user_actions.GetActionCount(
                    "Glanceables_Classroom_AssignmentPressed"));
@@ -510,7 +510,7 @@ TEST_F(GlanceablesClassroomStudentViewTest, ClickHeaderIconButton) {
 
   LeftClickOn(GetHeaderIcon());
   EXPECT_EQ(new_window_delegate_.GetLastOpenedUrl(),
-            "https://classroom.google.com/u/0/h");
+            "https://classroom.9oo91e.qjz9zk/u/0/h");
 
   EXPECT_EQ(1, user_actions.GetActionCount(
                    "Glanceables_Classroom_HeaderIconPressed"));
@@ -525,7 +525,7 @@ TEST_F(GlanceablesClassroomStudentViewTest, ClickItemViewUserAction) {
 
   LeftClickOn(GetListContainerView()->children().at(0));
   EXPECT_EQ(new_window_delegate_.GetLastOpenedUrl(),
-            "https://classroom.google.com/test-link-1");
+            "https://classroom.9oo91e.qjz9zk/test-link-1");
 
   EXPECT_EQ(1, user_actions.GetActionCount(
                    "Glanceables_Classroom_AssignmentPressed_DefaultList"));
@@ -539,7 +539,7 @@ TEST_F(GlanceablesClassroomStudentViewTest, ClickItemViewUserAction) {
 
   LeftClickOn(GetListContainerView()->children().at(1));
   EXPECT_EQ(new_window_delegate_.GetLastOpenedUrl(),
-            "https://classroom.google.com/test-link-2");
+            "https://classroom.9oo91e.qjz9zk/test-link-2");
 
   EXPECT_EQ(2, user_actions.GetActionCount(
                    "Glanceables_Classroom_AssignmentPressed"));

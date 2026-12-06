@@ -19,7 +19,7 @@ namespace {
 
 // Elements and namespaces in XML data. The order of these elements follows
 // the Print Schema Framework elements order. Details can be found here:
-// https://docs.microsoft.com/en-us/windows/win32/printdocs/details-of-the-printcapabilities-schema
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/printdocs/details-of-the-printcapabilities-schema
 constexpr char kPrintCapabilities[] = "psf:PrintCapabilities";
 constexpr char kFeature[] = "psf:Feature";
 constexpr char kPageOutputQuality[] = "psk:PageOutputQuality";
@@ -48,7 +48,7 @@ base::expected<PageOutputQuality, mojom::ResultCode> LoadPageOutputQuality(
     // or one property. Each property inside an option is expected to
     // have one value.
     // Source:
-    // https://docs.microsoft.com/en-us/windows/win32/printdocs/pageoutputquality
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/printdocs/pageoutputquality
     // If an option has more than one property or a property has more than one
     // value, more work is expected here.
 

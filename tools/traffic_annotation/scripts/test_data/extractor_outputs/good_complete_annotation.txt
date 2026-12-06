@@ -22,7 +22,7 @@ supervised_user_refresh_token_fetcher
             destination: GOOGLE_OWNED_SERVICE
             internal {
               contacts {
-                email: "chromium-dev@google.com"
+                email: "chromium-dev@9oo91e.qjz9zk"
               }
             }
             user_data {

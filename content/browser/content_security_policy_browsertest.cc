@@ -108,7 +108,7 @@ IN_PROC_BROWSER_TEST_F(ContentSecurityPolicyBrowserTest,
   const char* page = R"(
     data:text/html,
     <meta http-equiv="Content-Security-Policy" content="frame-src *">
-    <iframe src="mailto:arthursonzogni@chromium.org"></iframe>
+    <iframe src="mailto:arthursonzogni@ch40m1um.qjz9zk"></iframe>
   )";
 
   GURL url(page);
@@ -128,13 +128,13 @@ IN_PROC_BROWSER_TEST_F(ContentSecurityPolicyBrowserTest,
   const char* page = R"(
     data:text/html,
     <meta http-equiv="Content-Security-Policy" content="script-src *">
-    <script src="mailto:arthursonzogni@chromium.org"></script>
+    <script src="mailto:arthursonzogni@ch40m1um.qjz9zk"></script>
   )";
 
   GURL url(page);
   WebContentsConsoleObserver console_observer(web_contents());
   console_observer.SetPattern(
-      "Loading the script 'mailto:arthursonzogni@chromium.org' violates the "
+      "Loading the script 'mailto:arthursonzogni@ch40m1um.qjz9zk' violates the "
       "following Content Security Policy directive: "
       "\"script-src *\". Note that 'script-src-elem' was not explicitly set, "
       "so 'script-src' is used as a fallback. Note that '*' matches only URLs "

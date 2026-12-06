@@ -858,7 +858,7 @@ goog.ui.PopupBase.prototype.onDocumentBlur_ = function(e) {
     // In this case, check if the focused element is one of this popup element's
     // auto-hide partners. If so, do not hide the popup.
     // Reference:
-    // https://developer.mozilla.org/en-US/docs/Web/API/Element/blur_event
+    // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/Element/blur_event
     if (this.isOrWithinAutoHidePartner_(activeElement)) {
       return;
     }

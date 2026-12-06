@@ -33,35 +33,35 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionGlowscapesLandscapeValley'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/valley.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/valley.jpg',
             },
             {
               value: SeaPenTemplateOption.kGlowscapesLandscapeHotSpring,
               translation: loadTimeData.getString(
                   'seaPenOptionGlowscapesLandscapeHotSpring'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/hot_spring.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/hot_spring.jpg',
             },
             {
               value: SeaPenTemplateOption.kGlowscapesLandscapeMeadow,
               translation: loadTimeData.getString(
                   'seaPenOptionGlowscapesLandscapeMeadow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/meadow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/meadow.jpg',
             },
             {
               value: SeaPenTemplateOption.kGlowscapesLandscapeCoralReef,
               translation: loadTimeData.getString(
                   'seaPenOptionGlowscapesLandscapeCoralReef'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_reef.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_reef.jpg',
             },
             {
               value: SeaPenTemplateOption.kGlowscapesLandscapePond,
               translation:
                   loadTimeData.getString('seaPenOptionGlowscapesLandscapePond'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pond.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pond.jpg',
             },
           ],
         ],
@@ -73,35 +73,35 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionGlowscapesFeatureRiver'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/river.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/river.jpg',
             },
             {
               value: SeaPenTemplateOption.kGlowscapesFeatureSaltRock,
               translation: loadTimeData.getString(
                   'seaPenOptionGlowscapesFeatureSaltRock'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/salt_rock.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/salt_rock.jpg',
             },
             {
               value: SeaPenTemplateOption.kGlowscapesFeatureFlower,
               translation:
                   loadTimeData.getString('seaPenOptionGlowscapesFeatureFlower'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/flower.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/flower.jpg',
             },
             {
               value: SeaPenTemplateOption.kGlowscapesFeatureWalkway,
               translation: loadTimeData.getString(
                   'seaPenOptionGlowscapesFeatureWalkway'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/walkway.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/walkway.jpg',
             },
             {
               value: SeaPenTemplateOption.kGlowscapesFeaturePool,
               translation:
                   loadTimeData.getString('seaPenOptionGlowscapesFeaturePool'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pool.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pool.jpg',
             },
           ],
         ],
@@ -128,63 +128,63 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesObjectBicycle'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bicycle.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bicycle.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesObjectCastle,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesObjectCastle'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/castle.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/castle.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesObjectBuilding,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesObjectBuilding'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/building.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/building.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesObjectBoat,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesObjectBoat'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/boat.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/boat.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesObjectLamp,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesObjectLamp'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lamp.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lamp.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesObjectTable,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesObjectTable'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/table.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/table.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesObjectBridge,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesObjectBridge'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bridge.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bridge.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesObjectPagoda,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesObjectPagoda'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pagoda.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pagoda.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesObjectPalace,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesObjectPalace'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/palace.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/palace.jpg',
             },
           ],
         ],
@@ -196,154 +196,154 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialFlowers'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/flowers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/flowers.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialSilk,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialSilk'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/silk.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/silk.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialFelt,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialFelt'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/felt.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/felt.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialBurlap,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialBurlap'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/burlap.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/burlap.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialChiffon,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialChiffon'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/chiffon.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/chiffon.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialCotton,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialCotton'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cotton.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cotton.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialFur,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialFur'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/fur.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/fur.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialLace,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialLace'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lace.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lace.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialLinen,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialLinen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/linen.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/linen.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialOrganza,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialOrganza'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/organza.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/organza.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialTulle,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialTulle'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tulle.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tulle.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialWool,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialWool'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/wool.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/wool.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialYarn,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialYarn'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yarn.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yarn.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialFleece,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialFleece'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/fleece.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/fleece.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialClay,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialClay'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/clay.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/clay.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialStone,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialStone'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/stone.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/stone.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialWood,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialWood'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/wood.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/wood.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialAmethyst,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialAmethyst'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/amethyst.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/amethyst.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialLapisLuzuli,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialLapisLuzuli'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lapis_luzuli.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lapis_luzuli.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialObsidian,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialObsidian'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/obsidian.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/obsidian.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialOpal,
               translation:
                   loadTimeData.getString('seaPenOptionDreamscapesMaterialOpal'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/opal.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/opal.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesMaterialSapphire,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesMaterialSapphire'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sapphire.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sapphire.jpg',
             },
           ],
         ],
@@ -355,49 +355,49 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesColorsPinkPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink_purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink_purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesColorsCoralTan,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesColorsCoralTan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_tan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_tan.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesColorsCreamOrange,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesColorsCreamOrange'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cream_orange.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cream_orange.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesColorsBlueIndigo,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesColorsBlueIndigo'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue_indigo.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue_indigo.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesColorsGreenTeal,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesColorsGreenTeal'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/green_teal.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/green_teal.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesColorsBurgundyMaroon,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesColorsBurgundyMaroon'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/burgundy_maroon.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/burgundy_maroon.jpg',
             },
             {
               value: SeaPenTemplateOption.kDreamscapesColorsYellowTeal,
               translation: loadTimeData.getString(
                   'seaPenOptionDreamscapesColorsYellowTeal'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow_teal.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow_teal.jpg',
             },
           ],
         ],
@@ -422,91 +422,91 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionTerrainFeatureSaltLake'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/salt_lake.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/salt_lake.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureRiver,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainFeatureRiver'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/glacial_river.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/glacial_river.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureNorthernLights,
               translation: loadTimeData.getString(
                   'seaPenOptionTerrainFeatureNorthernLights'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/northern_lights.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/northern_lights.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureSandDunes,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainFeatureSandDunes'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sand_dune.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sand_dune.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureClayHills,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainFeatureClayHills'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/clay_hills.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/clay_hills.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureSandyLagoon,
               translation: loadTimeData.getString(
                   'seaPenOptionTerrainFeatureSandyLagoon'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sandy_lagoon.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sandy_lagoon.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureMountains,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainFeatureMountains'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/mountain.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/mountain.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureBioluminescentBeach,
               translation: loadTimeData.getString(
                   'seaPenOptionTerrainFeatureBioluminescentBeach'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bioluminescent_beach.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bioluminescent_beach.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureDifferentPlanet,
               translation: loadTimeData.getString(
                   'seaPenOptionTerrainFeatureDifferentPlanet'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/different_planet.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/different_planet.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureTreeTunnel,
               translation: loadTimeData.getString(
                   'seaPenOptionTerrainFeatureTreeTunnel'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tree_tunnel.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tree_tunnel.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureBaobabTrees,
               translation: loadTimeData.getString(
                   'seaPenOptionTerrainFeatureBaobabTrees'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/baobab_trees.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/baobab_trees.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureMistyForest,
               translation: loadTimeData.getString(
                   'seaPenOptionTerrainFeatureMistyForest'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/misty_forest.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/misty_forest.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainFeatureCactusForest,
               translation: loadTimeData.getString(
                   'seaPenOptionTerrainFeatureCactusForest'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cactus_forest.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cactus_forest.jpg',
             },
           ],
         ],
@@ -518,70 +518,70 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorCyan,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorCyan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cyan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cyan.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorWhite,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorWhite'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/white.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/white.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorPurple,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorBlue,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorYellow,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorMaroonPink,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorMaroonPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/maroon_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/maroon_pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorBluePurple,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorBluePurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue_purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue_purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorPinkYellow,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorPinkYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink_yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink_yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kTerrainColorBluePink,
               translation:
                   loadTimeData.getString('seaPenOptionTerrainColorBluePink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue_pink.jpg',
             },
           ],
         ],
@@ -606,42 +606,42 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionSurrealLandscapeMeadow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/meadow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/meadow.jpg',
             },
             {
               value: SeaPenTemplateOption.kSurrealLandscapeSaltRock,
               translation: loadTimeData.getString(
                   'seaPenOptionSurrealLandscapeSaltRock'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/salt_rock.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/salt_rock.jpg',
             },
             {
               value: SeaPenTemplateOption.kSurrealLandscapeIsland,
               translation:
                   loadTimeData.getString('seaPenOptionSurrealLandscapeIsland'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/island.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/island.jpg',
             },
             {
               value: SeaPenTemplateOption.kSurrealLandscapeLake,
               translation:
                   loadTimeData.getString('seaPenOptionSurrealLandscapeLake'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lake.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lake.jpg',
             },
             {
               value: SeaPenTemplateOption.kSurrealLandscapeBeach,
               translation:
                   loadTimeData.getString('seaPenOptionSurrealLandscapeBeach'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/beach.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/beach.jpg',
             },
             {
               value: SeaPenTemplateOption.kSurrealLandscapeCliff,
               translation:
                   loadTimeData.getString('seaPenOptionSurrealLandscapeCliff'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cliff.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cliff.jpg',
             },
           ],
         ],
@@ -653,28 +653,28 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionSurrealSubjectFlowers'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/flowers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/flowers.jpg',
             },
             {
               value: SeaPenTemplateOption.kSurrealSubjectPools,
               translation:
                   loadTimeData.getString('seaPenOptionSurrealSubjectPools'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pool.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pool.jpg',
             },
             {
               value: SeaPenTemplateOption.kSurrealSubjectSnow,
               translation:
                   loadTimeData.getString('seaPenOptionSurrealSubjectSnow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/snow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/snow.jpg',
             },
             {
               value: SeaPenTemplateOption.kSurrealSubjectGlowingBubbles,
               translation: loadTimeData.getString(
                   'seaPenOptionSurrealSubjectGlowingBubbles'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/glowing_bubbles.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/glowing_bubbles.jpg',
             },
           ],
         ],
@@ -699,131 +699,131 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureField'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/field_of_flowers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/field_of_flowers.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureSwamp,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureSwamp'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/swamp.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/swamp.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureBeach,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureBeach'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/beach.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/beach.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureMeadow,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureMeadow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/meadow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/meadow.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureForest,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureForest'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/forest.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/forest.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureGlacier,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureGlacier'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/glacier.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/glacier.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureIsland,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureIsland'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/island.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/island.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureJungle,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureJungle'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/jungle.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/jungle.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureLake,
               translation: loadTimeData.getString('seaPenOptionArtFeatureLake'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lake.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lake.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureCliff,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureCliff'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cliff.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cliff.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureOcean,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureOcean'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/ocean.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/ocean.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureRiver,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureRiver'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/river.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/river.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureDune,
               translation: loadTimeData.getString('seaPenOptionArtFeatureDune'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sand_dune.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sand_dune.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureMountain,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureMountain'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/mountain.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/mountain.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureValley,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureValley'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/valley.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/valley.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureWaterfall,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureWaterfall'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/waterfall.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/waterfall.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureCanyon,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureCanyon'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/canyon.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/canyon.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureCityscape,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureCityscape'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cityscape.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cityscape.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtFeatureVillage,
               translation:
                   loadTimeData.getString('seaPenOptionArtFeatureVillage'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/mediterranean_village.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/mediterranean_village.jpg',
             },
           ],
         ],
@@ -835,70 +835,70 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionArtMovementAvantGarde'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/avant-garde.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/avant-garde.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementRealist,
               translation:
                   loadTimeData.getString('seaPenOptionArtMovementRealist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/realist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/realist.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementExpressionist,
               translation: loadTimeData.getString(
                   'seaPenOptionArtMovementExpressionist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/expressionist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/expressionist.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementImpressionist,
               translation: loadTimeData.getString(
                   'seaPenOptionArtMovementImpressionist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/impressionist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/impressionist.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementPostImpressionist,
               translation: loadTimeData.getString(
                   'seaPenOptionArtMovementPostImpressionist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/post-impressionist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/post-impressionist.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementArtNouveau,
               translation:
                   loadTimeData.getString('seaPenOptionArtMovementArtNouveau'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/art_nouveau.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/art_nouveau.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementBauhaus,
               translation:
                   loadTimeData.getString('seaPenOptionArtMovementBauhaus'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bauhaus.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bauhaus.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementWatercolor,
               translation:
                   loadTimeData.getString('seaPenOptionArtMovementWatercolor'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/watercolor.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/watercolor.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementAbstract,
               translation:
                   loadTimeData.getString('seaPenOptionArtMovementAbstract'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/abstract.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/abstract.jpg',
             },
             {
               value: SeaPenTemplateOption.kArtMovementModernArt,
               translation:
                   loadTimeData.getString('seaPenOptionArtMovementModernArt'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/modern_art.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/modern_art.jpg',
             },
           ],
         ],
@@ -923,112 +923,112 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorPastel'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pastel.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pastel.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorBlack,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorBlack'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/black.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/black.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorYellow,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorRed,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorRed'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/red.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/red.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorBlue,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorIndigo,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorIndigo'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/indigo.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/indigo.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorGreen,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/green.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorCyan,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorCyan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cyan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cyan.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorPurple,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorOlive,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorOlive'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/olive.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/olive.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorGray,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorGray'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gray.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gray.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorMagenta,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorMagenta'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/magenta.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/magenta.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorNeonGreen,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorNeonGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_green.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorLightBlue,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorLightBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/light_blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/light_blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorNeonPink,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorNeonPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kLettersColorCoralPink,
               translation:
                   loadTimeData.getString('seaPenOptionLettersColorCoralPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
             },
           ],
         ],
@@ -1164,140 +1164,140 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorYellow,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorRed,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorRed'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/red.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/red.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorBlue,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorIndigo,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorIndigo'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/indigo.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/indigo.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorGreen,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/green.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorCyan,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorCyan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cyan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cyan.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorPurple,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorBrown,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorBrown'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/brown.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/brown.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorGold,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorGold'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gold.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gold.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorRust,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorRust'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/rust.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/rust.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorOlive,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorOlive'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/olive.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/olive.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorGray,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorGray'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gray.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gray.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorWhite,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorWhite'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/white.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/white.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorBeige,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorBeige'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/beige.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/beige.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorMagenta,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorMagenta'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/magenta.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/magenta.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorNeonGreen,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersColorNeonGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_green.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorLightBlue,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersColorLightBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/light_blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/light_blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorNeonPink,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersColorNeonPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersColorCoralPink,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersColorCoralPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
             },
           ],
         ],
@@ -1309,259 +1309,259 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsLemons'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lemons.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lemons.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsFlowers,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsFlowers'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/flowers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/flowers.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsApples,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsApples'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/apples.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/apples.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsCherries,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsCherries'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cherries.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cherries.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsOranges,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsOranges'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/oranges.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/oranges.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsPineapples,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsPineapples'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pineapples.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pineapples.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsStrawberries,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsStrawberries'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/strawberries.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/strawberries.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsWatermelons,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsWatermelons'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/watermelons.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/watermelons.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsPotatoes,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsPotatoes'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/potatoes.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/potatoes.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsSushi,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsSushi'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sushi.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sushi.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsBaconAndEggs,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsBaconAndEggs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bacon_and_eggs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bacon_and_eggs.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsPizza,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsPizza'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pizza.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pizza.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsHotDogs,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsHotDogs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/hot_dogs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/hot_dogs.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsHamburgers,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsHamburgers'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/hamburgers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/hamburgers.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsRamen,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsRamen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/ramen.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/ramen.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsTacos,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsTacos'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tacos.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tacos.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsBunnies,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsBunnies'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bunnies.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bunnies.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsCats,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsCats'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/rectangle_3471020.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/rectangle_3471020.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsDogs,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsDogs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/dogs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/dogs.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsKoalas,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsKoalas'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/koalas.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/koalas.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsPandas,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsPandas'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pandas.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pandas.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsPenguins,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsPenguins'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/penguins.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/penguins.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsPigs,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsPigs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pigs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pigs.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsSloths,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsSloths'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sloths.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sloths.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsPonies,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsPonies'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/ponies.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/ponies.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsElephants,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsElephants'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/elephants.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/elephants.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsFoxes,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsFoxes'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/foxes.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/foxes.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsOwls,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsOwls'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/owls.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/owls.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsCrabs,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsCrabs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/crabs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/crabs.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsBees,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsBees'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bees.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bees.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsButterflies,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsButterflies'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/butterflies.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/butterflies.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsBicycles,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsBicycles'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bicycles.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bicycles.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsBoats,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsBoats'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/boats.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/boats.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsBooks,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersSubjectsBooks'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/books.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/books.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsCutlery,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsCutlery'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cutlery.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cutlery.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsUmbrellas,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsUmbrellas'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/umbrellas.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/umbrellas.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersSubjectsInstruments,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersSubjectsInstruments'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/musical_instruments.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/musical_instruments.jpg',
             },
           ],
         ],
@@ -1573,140 +1573,140 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundBlue,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundIndigo,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundIndigo'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/indigo.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/indigo.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundGreen,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/green.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundCyan,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundCyan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cyan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cyan.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundBrown,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundBrown'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/brown.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/brown.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundGold,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundGold'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gold.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gold.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundRed,
               translation:
                   loadTimeData.getString('seaPenOptionCharactersBackgroundRed'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/red.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/red.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundRust,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundRust'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/rust.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/rust.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundOlive,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundOlive'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/olive.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/olive.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundPink,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundGray,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundGray'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gray.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gray.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundYellow,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundWhite,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundWhite'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/white.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/white.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundBeige,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundBeige'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/beige.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/beige.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundMagenta,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundMagenta'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/magenta.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/magenta.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundNeonGreen,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundNeonGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_green.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundLightBlue,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundLightBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/light_blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/light_blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundNeonPink,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundNeonPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kCharactersBackgroundCoralPink,
               translation: loadTimeData.getString(
                   'seaPenOptionCharactersBackgroundCoralPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
             },
           ],
         ],
@@ -1731,55 +1731,55 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionFlowerColorPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerColorPurple,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerColorPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerColorBlue,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerColorBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerColorWhite,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerColorWhite'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/white.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/white.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerColorCoral,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerColorCoral'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerColorYellow,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerColorYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerColorGreen,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerColorGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/green.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerColorRed,
               translation: loadTimeData.getString('seaPenOptionFlowerColorRed'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/red.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/red.jpg',
             },
           ],
         ],
@@ -1791,62 +1791,62 @@ export function getWallpaperTemplates(): SeaPenTemplate[] {
               translation:
                   loadTimeData.getString('seaPenOptionFlowerTypeOrchid'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/orchid.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/orchid.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerTypeTulip,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerTypeTulip'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tulip.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tulip.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerTypeBirdOfParadise,
               translation: loadTimeData.getString(
                   'seaPenOptionFlowerTypeBirdOfParadise'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bird_of_paradise.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bird_of_paradise.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerTypeRose,
               translation: loadTimeData.getString('seaPenOptionFlowerTypeRose'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/garden_rose.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/garden_rose.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerTypeDaisy,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerTypeDaisy'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/daisy.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/daisy.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerTypeHydrangea,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerTypeHydrangea'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/hydrangea.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/hydrangea.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerTypeSucculent,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerTypeSucculent'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/succulent.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/succulent.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerTypeGrass,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerTypeGrass'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/grass.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/grass.jpg',
             },
             {
               value: SeaPenTemplateOption.kFlowerTypeCactusFlower,
               translation:
                   loadTimeData.getString('seaPenOptionFlowerTypeCactusFlower'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cactus_flower.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cactus_flower.jpg',
             },
           ],
         ],
@@ -1877,28 +1877,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundSimpleStyleMinimal'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/minimal.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/minimal.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundSimpleStyleZen,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundSimpleStyleZen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/zen.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/zen.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundSimpleStyleModern,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundSimpleStyleModern'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/modern.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/modern.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundSimpleStyleMagical,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundSimpleStyleMagical'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/magical.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/magical.jpg',
             },
           ],
         ],
@@ -1910,21 +1910,21 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundSimpleToneNeutral'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neutral.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neutral.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundSimpleToneDark,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundSimpleToneDark'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/dark.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/dark.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundSimpleToneLight,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundSimpleToneLight'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/light.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/light.jpg',
             },
           ],
         ],
@@ -1950,28 +1950,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundOfficeStyleModern'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/modern.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/modern.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundOfficeStyleCreative,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundOfficeStyleCreative'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/creative.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/creative.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundOfficeStyleTraditional,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundOfficeStyleTraditional'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/traditional.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/traditional.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundOfficeStyleFuturistic,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundOfficeStyleFuturistic'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/futuristic.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/futuristic.jpg',
             },
           ],
         ],
@@ -1983,28 +1983,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundOfficeColorNeutral'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neutral.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neutral.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundOfficeColorDark,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundOfficeColorDark'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/dark.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/dark.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundOfficeColorColorful,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundOfficeColorColorful'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/colorful.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/colorful.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundOfficeColorEarthy,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundOfficeColorEarthy'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/earthy.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/earthy.jpg',
             },
           ],
         ],
@@ -2030,14 +2030,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureSaltLake'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/salt_lake.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/salt_lake.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainFeatureRiver,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureRiver'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/glacial_river.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/glacial_river.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -2045,21 +2045,21 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureNorthernLights'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/northern_lights.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/northern_lights.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainFeatureSandDunes,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureSandDunes'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sand_dune.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sand_dune.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainFeatureClayHills,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureClayHills'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/clay_hills.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/clay_hills.jpg',
             },
             {
               value:
@@ -2067,14 +2067,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureSandyLagoon'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sandy_lagoon.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sandy_lagoon.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainFeatureMountains,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureMountains'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/mountain.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/mountain.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -2082,7 +2082,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureBioluminescentBeach'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bioluminescent_beach.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bioluminescent_beach.jpg',
             },
             {
               value:
@@ -2090,7 +2090,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureFireflyForest'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/firefly_forest.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/firefly_forest.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -2098,14 +2098,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureDifferentPlanet'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/different_planet.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/different_planet.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainFeatureTreeTunnel,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureTreeTunnel'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tree_tunnel.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tree_tunnel.jpg',
             },
             {
               value:
@@ -2113,7 +2113,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureBaobabTrees'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/baobab_trees.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/baobab_trees.jpg',
             },
             {
               value:
@@ -2121,7 +2121,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureMistyForest'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/misty_forest.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/misty_forest.jpg',
             },
             {
               value:
@@ -2129,7 +2129,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainFeatureCactusForest'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cactus_forest.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cactus_forest.jpg',
             },
           ],
         ],
@@ -2141,70 +2141,70 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorCyan,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorCyan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cyan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cyan.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorWhite,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorWhite'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/white.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/white.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorPurple,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorBlue,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorYellow,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorMaroonPink,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorMaroonPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/maroon_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/maroon_pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorBluePurple,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorBluePurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue_purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue_purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorPinkYellow,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorPinkYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink_yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink_yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundTerrainColorBluePink,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundTerrainColorBluePink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue_pink.jpg',
             },
           ],
         ],
@@ -2230,35 +2230,35 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeStyleCozy'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cozy.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cozy.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCafeStyleNeutral,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeStyleNeutral'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neutral.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neutral.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCafeStyleDistressed,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeStyleDistressed'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/distressed.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/distressed.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCafeStyleClassic,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeStyleClassic'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/classic.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/classic.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCafeStyleRomantic,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeStyleRomantic'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/romantic.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/romantic.jpg',
             },
           ],
         ],
@@ -2270,35 +2270,35 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeTypeCottage'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cottage.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cottage.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCafeTypeModern,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeTypeModern'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/modern.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/modern.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCafeTypeTeaHouse,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeTypeTeaHouse'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tea_house.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tea_house.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCafeTypeHighTea,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeTypeHighTea'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/high_tea.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/high_tea.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCafeTypeOutdoor,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCafeTypeOutdoor'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/outdoor.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/outdoor.jpg',
             },
           ],
         ],
@@ -2324,133 +2324,133 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureField'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/field_of_flowers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/field_of_flowers.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureSwamp,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureSwamp'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/swamp.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/swamp.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureBeach,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureBeach'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/beach.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/beach.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureMeadow,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureMeadow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/meadow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/meadow.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureForest,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureForest'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/forest.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/forest.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureGlacier,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureGlacier'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/glacier.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/glacier.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureIsland,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureIsland'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/island.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/island.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureJungle,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureJungle'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/jungle.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/jungle.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureLake,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureLake'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lake.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lake.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureCliff,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureCliff'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cliff.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cliff.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureOcean,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureOcean'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/ocean.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/ocean.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureRiver,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureRiver'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/river.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/river.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureDune,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureDune'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sand_dune.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sand_dune.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureMountain,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureMountain'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/mountain.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/mountain.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureValley,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureValley'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/valley.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/valley.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureWaterfall,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureWaterfall'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/waterfall.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/waterfall.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureCanyon,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureCanyon'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/canyon.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/canyon.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureCityscape,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureCityscape'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cityscape.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cityscape.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtFeatureVillage,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtFeatureVillage'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/mediterranean_village.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/mediterranean_village.jpg',
             },
           ],
         ],
@@ -2462,28 +2462,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementAvantGarde'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/avant-garde.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/avant-garde.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementRealist,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementRealist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/realist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/realist.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementExpressionist,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementExpressionist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/expressionist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/expressionist.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementImpressionist,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementImpressionist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/impressionist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/impressionist.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -2491,77 +2491,77 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementPostImpressionist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/post-impressionist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/post-impressionist.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementArtNouveau,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementArtNouveau'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/art_nouveau.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/art_nouveau.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementBauhaus,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementBauhaus'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bauhaus.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bauhaus.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementClassicist,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementClassicist'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/classicist.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/classicist.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementWatercolor,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementWatercolor'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/watercolor.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/watercolor.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementAbstract,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementAbstract'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/abstract.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/abstract.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementGraphicDesign,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementGraphicDesign'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/graphic.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/graphic.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementModernArt,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementModernArt'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/modern_art.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/modern_art.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementAnime,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementAnime'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/anime.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/anime.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementPixelArt,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementPixelArt'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pixel_art.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pixel_art.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundArtMovementCyberpunk,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundArtMovementCyberpunk'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cyberpunk.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cyberpunk.jpg',
             },
           ],
         ],
@@ -2589,14 +2589,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectBicycle'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bicycle.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bicycle.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectCastle,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectCastle'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/castle.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/castle.jpg',
             },
             {
               value:
@@ -2604,35 +2604,35 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectBuilding'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/building.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/building.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectBoat,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectBoat'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/boat.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/boat.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectLamp,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectLamp'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lamp.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lamp.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectTable,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectTable'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/table.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/table.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectBridge,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectBridge'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bridge.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bridge.jpg',
             },
             {
               value:
@@ -2640,35 +2640,35 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectLighthouse'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lighthouse.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lighthouse.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectPagoda,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectPagoda'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pagoda.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pagoda.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectPalace,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectPalace'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/palace.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/palace.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectTower,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectTower'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tower.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tower.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesObjectChair,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesObjectChair'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/chair.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/chair.jpg',
             },
           ],
         ],
@@ -2681,21 +2681,21 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialFlowers'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/flowers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/flowers.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialSilk,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialSilk'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/silk.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/silk.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialFelt,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialFelt'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/felt.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/felt.jpg',
             },
             {
               value:
@@ -2703,7 +2703,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialBurlap'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/burlap.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/burlap.jpg',
             },
             {
               value:
@@ -2711,7 +2711,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialChiffon'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/chiffon.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/chiffon.jpg',
             },
             {
               value:
@@ -2719,28 +2719,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialCotton'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cotton.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cotton.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialFur,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialFur'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/fur.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/fur.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialLace,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialLace'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lace.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lace.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialLinen,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialLinen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/linen.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/linen.jpg',
             },
             {
               value:
@@ -2748,28 +2748,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialOrganza'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/organza.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/organza.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialTulle,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialTulle'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tulle.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tulle.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialWool,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialWool'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/wool.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/wool.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialYarn,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialYarn'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yarn.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yarn.jpg',
             },
             {
               value:
@@ -2777,28 +2777,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialFleece'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/fleece.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/fleece.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialClay,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialClay'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/clay.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/clay.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialStone,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialStone'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/stone.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/stone.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialWood,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialWood'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/wood.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/wood.jpg',
             },
             {
               value:
@@ -2806,7 +2806,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialAmethyst'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/amethyst.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/amethyst.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -2814,7 +2814,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialLapisLuzuli'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lapis_luzuli.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lapis_luzuli.jpg',
             },
             {
               value:
@@ -2822,14 +2822,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialObsidian'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/obsidian.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/obsidian.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundDreamscapesMaterialOpal,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialOpal'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/opal.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/opal.jpg',
             },
             {
               value:
@@ -2837,7 +2837,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesMaterialSapphire'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sapphire.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sapphire.jpg',
             },
           ],
         ],
@@ -2850,7 +2850,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesColorsPinkPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink_purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink_purple.jpg',
             },
             {
               value:
@@ -2858,7 +2858,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesColorsCoralTan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_tan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_tan.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -2866,7 +2866,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesColorsCreamOrange'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cream_orange.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cream_orange.jpg',
             },
             {
               value:
@@ -2874,7 +2874,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesColorsBlueIndigo'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue_indigo.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue_indigo.jpg',
             },
             {
               value:
@@ -2882,7 +2882,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesColorsGreenTeal'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/green_teal.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/green_teal.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -2890,7 +2890,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesColorsBurgundyMaroon'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/burgundy_maroon.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/burgundy_maroon.jpg',
             },
             {
               value:
@@ -2898,7 +2898,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundDreamscapesColorsYellowTeal'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow_teal.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow_teal.jpg',
             },
           ],
         ],
@@ -2926,140 +2926,140 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorYellow,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorRed,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorRed'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/red.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/red.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorBlue,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorIndigo,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorIndigo'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/indigo.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/indigo.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorGreen,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/green.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorCyan,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorCyan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cyan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cyan.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorPurple,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorBrown,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorBrown'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/brown.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/brown.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorGold,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorGold'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gold.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gold.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorRust,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorRust'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/rust.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/rust.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorOlive,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorOlive'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/olive.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/olive.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorGray,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorGray'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gray.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gray.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorWhite,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorWhite'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/white.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/white.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorBeige,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorBeige'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/beige.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/beige.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorMagenta,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorMagenta'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/magenta.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/magenta.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorNeonGreen,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorNeonGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_green.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorLightBlue,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorLightBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/light_blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/light_blue.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorNeonPink,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorNeonPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersColorCoralPink,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersColorCoralPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
             },
           ],
         ],
@@ -3071,7 +3071,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsLemons'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/lemons.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/lemons.jpg',
             },
             {
               value:
@@ -3079,14 +3079,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsFlowers'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/flowers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/flowers.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsApples,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsApples'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/apples.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/apples.jpg',
             },
             {
               value:
@@ -3094,7 +3094,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsCherries'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cherries.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cherries.jpg',
             },
             {
               value:
@@ -3102,7 +3102,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsOranges'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/oranges.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/oranges.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3110,7 +3110,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsPineapples'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pineapples.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pineapples.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3118,7 +3118,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsStrawberries'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/strawberries.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/strawberries.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3126,7 +3126,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsWatermelons'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/watermelons.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/watermelons.jpg',
             },
             {
               value:
@@ -3134,14 +3134,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsPotatoes'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/potatoes.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/potatoes.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsSushi,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsSushi'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sushi.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sushi.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3149,14 +3149,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsBaconAndEggs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bacon_and_eggs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bacon_and_eggs.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsPizza,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsPizza'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pizza.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pizza.jpg',
             },
             {
               value:
@@ -3164,7 +3164,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsHotDogs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/hot_dogs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/hot_dogs.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3172,21 +3172,21 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsHamburgers'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/hamburgers.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/hamburgers.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsRamen,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsRamen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/ramen.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/ramen.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsTacos,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsTacos'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/tacos.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/tacos.jpg',
             },
             {
               value:
@@ -3194,35 +3194,35 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsBunnies'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bunnies.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bunnies.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsCats,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsCats'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/rectangle_3471020.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/rectangle_3471020.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsDogs,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsDogs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/dogs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/dogs.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsKoalas,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsKoalas'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/koalas.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/koalas.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsPandas,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsPandas'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pandas.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pandas.jpg',
             },
             {
               value:
@@ -3230,28 +3230,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsPenguins'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/penguins.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/penguins.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsPigs,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsPigs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pigs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pigs.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsSloths,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsSloths'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/sloths.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/sloths.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsPonies,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsPonies'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/ponies.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/ponies.jpg',
             },
             {
               value:
@@ -3259,35 +3259,35 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsElephants'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/elephants.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/elephants.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsFoxes,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsFoxes'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/foxes.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/foxes.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsOwls,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsOwls'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/owls.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/owls.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsCrabs,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsCrabs'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/crabs.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/crabs.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsBees,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsBees'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bees.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bees.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3295,7 +3295,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsButterflies'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/butterflies.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/butterflies.jpg',
             },
             {
               value:
@@ -3303,21 +3303,21 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsBicycles'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/bicycles.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/bicycles.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsBoats,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsBoats'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/boats.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/boats.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersSubjectsBooks,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsBooks'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/books.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/books.jpg',
             },
             {
               value:
@@ -3325,7 +3325,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsCutlery'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cutlery.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cutlery.jpg',
             },
             {
               value:
@@ -3333,7 +3333,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsUmbrellas'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/umbrellas.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/umbrellas.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3341,7 +3341,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersSubjectsInstruments'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/musical_instruments.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/musical_instruments.jpg',
             },
           ],
         ],
@@ -3354,14 +3354,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundPurple'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/purple.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/purple.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersBackgroundBlue,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/blue.jpg',
             },
             {
               value:
@@ -3369,7 +3369,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundIndigo'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/indigo.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/indigo.jpg',
             },
             {
               value:
@@ -3377,14 +3377,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/green.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersBackgroundCyan,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundCyan'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/cyan.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/cyan.jpg',
             },
             {
               value:
@@ -3392,28 +3392,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundBrown'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/brown.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/brown.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersBackgroundGold,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundGold'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gold.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gold.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersBackgroundRed,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundRed'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/red.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/red.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersBackgroundRust,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundRust'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/rust.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/rust.jpg',
             },
             {
               value:
@@ -3421,21 +3421,21 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundOlive'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/olive.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/olive.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersBackgroundPink,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pink.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundCharactersBackgroundGray,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundGray'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/gray.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/gray.jpg',
             },
             {
               value:
@@ -3443,7 +3443,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundYellow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/yellow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/yellow.jpg',
             },
             {
               value:
@@ -3451,7 +3451,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundWhite'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/white.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/white.jpg',
             },
             {
               value:
@@ -3459,7 +3459,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundBeige'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/beige.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/beige.jpg',
             },
             {
               value:
@@ -3467,7 +3467,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundMagenta'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/magenta.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/magenta.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3475,7 +3475,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundNeonGreen'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_green.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_green.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3483,7 +3483,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundLightBlue'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/light_blue.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/light_blue.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3491,7 +3491,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundNeonPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/neon_pink.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3499,7 +3499,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundCharactersBackgroundCoralPink'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_pink.jpg',
             },
           ],
         ],
@@ -3527,7 +3527,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesLandscapeValley'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/valley.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/valley.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3535,7 +3535,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesLandscapeHotSpring'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/hot_spring.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/hot_spring.jpg',
             },
             {
               value:
@@ -3543,7 +3543,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesLandscapeMeadow'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/meadow.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/meadow.jpg',
             },
             {
               value: SeaPenTemplateOption
@@ -3551,14 +3551,14 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesLandscapeCoralReef'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/coral_reef.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/coral_reef.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundGlowscapesLandscapePond,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesLandscapePond'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pond.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pond.jpg',
             },
           ],
         ],
@@ -3570,7 +3570,7 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesFeatureRiver'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/river.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/river.jpg',
             },
             {
               value:
@@ -3578,28 +3578,28 @@ export function getVcBackgroundTemplates(): SeaPenTemplate[] {
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesFeatureSaltRock'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/salt_rock.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/salt_rock.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundGlowscapesFeatureFlower,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesFeatureFlower'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/flower.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/flower.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundGlowscapesFeatureWalkway,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesFeatureWalkway'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/walkway.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/walkway.jpg',
             },
             {
               value: SeaPenTemplateOption.kVcBackgroundGlowscapesFeaturePool,
               translation: loadTimeData.getString(
                   'seaPenOptionVcBackgroundGlowscapesFeaturePool'),
               previewUrl:
-                  'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/pool.jpg',
+                  'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/pool.jpg',
             },
           ],
         ],

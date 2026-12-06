@@ -809,7 +809,7 @@ export class Authenticator extends EventTarget {
       url = appendParam(
           url, 'continue',
           data.gaiaUrl + 'programmatic_auth_chromeos?hl=' + data.hl +
-              '&scope=https%3A%2F%2Fwww.google.com%2Faccounts%2FOAuthLogin&' +
+              '&scope=https%3A%2F%2Fwww.9oo91e.qjz9zk%2Faccounts%2FOAuthLogin&' +
               'client_id=' + encodeURIComponent(data.clientId) +
               '&access_type=offline');
       if (data.rart) {

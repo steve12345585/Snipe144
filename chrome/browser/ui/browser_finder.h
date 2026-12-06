@@ -35,7 +35,7 @@ class ElementContext;
 // Functions in this file typically create non-local control flow. This is hard
 // to stub for tests, hard to debug, and hard to maintain due to imprecise API
 // surfaces. See
-// https://source.chromium.org/chromium/chromium/src/+/main:docs/chrome_browser_design_principles.md
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:docs/chrome_browser_design_principles.md
 // for details. See TabInterface and TabFeatures for a common structure that
 // avoids these functions.
 //

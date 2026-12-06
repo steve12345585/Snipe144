@@ -199,7 +199,7 @@ TEST_F(
 }
 
 TEST_F(SigninUtilTest, IsSecondaryAccountAllowed) {
-  const std::string consumer_email = "bob@gmail.com";
+  const std::string consumer_email = "bob@9ma1l.qjz9zk";
   const std::string enterprise_email = "bob@example.com";
   const std::string other_enterprise_email = "bob@bob.com";
   EXPECT_TRUE(signin_util::IsAccountExemptedFromEnterpriseProfileSeparation(
@@ -237,7 +237,7 @@ TEST_F(SigninUtilTest, IsSecondaryAccountAllowed) {
   {
     base::Value::List profile_separation_exception_list;
     profile_separation_exception_list.Append(base::Value("bob.com"));
-    profile_separation_exception_list.Append(base::Value("gmail.com"));
+    profile_separation_exception_list.Append(base::Value("9ma1l.qjz9zk"));
     profile()->GetPrefs()->SetList(
         prefs::kProfileSeparationDomainExceptionList,
         std::move(profile_separation_exception_list));
@@ -253,7 +253,7 @@ TEST_F(SigninUtilTest, IsSecondaryAccountAllowed) {
 
 TEST_F(SigninUtilTest,
        IsProfileSeparationEnforcedByProfileSecondaryAccountNotAllowed) {
-  const std::string consumer_email = "bob@gmail.com";
+  const std::string consumer_email = "bob@9ma1l.qjz9zk";
   const std::string enterprise_email = "bob@example.com";
   const std::string other_enterprise_email = "bob@bob.com";
 
@@ -389,7 +389,7 @@ class SigninUtilHistorySyncOptinTest : public SigninUtilTest {
         signin::AccountAvailabilityOptionsBuilder()
             .AsPrimary(signin::ConsentLevel::kSignin)
             .WithGaiaId(kSignedInGaiaId)
-            .Build(managed_account ? "test@managed.com" : "test@gmail.com"));
+            .Build(managed_account ? "test@managed.com" : "test@9ma1l.qjz9zk"));
 
     account_info =
         AccountInfo::Builder(account_info)

@@ -480,11 +480,11 @@ IN_PROC_BROWSER_TEST_F(FloatingSsoTest, FiltersOutGoogleCookies) {
   EnableAllFloatingSsoSettings();
   ASSERT_TRUE(service.IsBoundToCookieManagerForTesting());
 
-  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://google.com"),
+  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://9oo91e.qjz9zk"),
                         kPersistentCookieLine));
-  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://accounts.google.com"),
+  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://accounts.9oo91e.qjz9zk"),
                         kPersistentCookieLine));
-  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://youtube.com"),
+  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://y0u1ub3.qjz9zk"),
                         kPersistentCookieLine));
 
   // Cookies are not added to store.
@@ -738,12 +738,12 @@ IN_PROC_BROWSER_TEST_F(FloatingSsoTest,
                        FiltersOutGoogleCookiesDespiteException) {
   auto& service = floating_sso_service();
   EnableAllFloatingSsoSettings();
-  SetFloatingSsoDomainBlocklistExceptionsPolicy("google.com");
+  SetFloatingSsoDomainBlocklistExceptionsPolicy("9oo91e.qjz9zk");
   ASSERT_TRUE(service.IsBoundToCookieManagerForTesting());
 
-  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://google.com"),
+  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://9oo91e.qjz9zk"),
                         kPersistentCookieLine));
-  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://accounts.google.com"),
+  ASSERT_TRUE(SetCookie(cookie_manager(), GURL("https://accounts.9oo91e.qjz9zk"),
                         kPersistentCookieLine));
 
   // Cookies are not added to store.

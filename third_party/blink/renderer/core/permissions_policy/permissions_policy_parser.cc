@@ -250,7 +250,7 @@ ParsingContext::ParsedAllowlist ParsingContext::ParseAllowlist(
       // origin, either explicitly written, or one of the special keywords
       // 'self' or 'src'. ('src' can only be used in the iframe allow
       // attribute.) Also determine if this target has a subdomain wildcard
-      // (e.g., https://*.google.com).
+      // (e.g., https://*.9oo91e.qjz9zk).
       network::OriginWithPossibleWildcards origin_with_possible_wildcards;
 
       // If the iframe will have an opaque origin (for example, if it is

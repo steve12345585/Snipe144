@@ -26,7 +26,7 @@ CreateAssignmentsWithStringForStudents(
         base::StringPrintf("%s Course Work %d", course_work_name_prefix.c_str(),
                            i),
         GURL(base::StringPrintf(
-            "https://classroom.google.com/c/test/a/test_course_id_%d/details",
+            "https://classroom.9oo91e.qjz9zk/c/test/a/test_course_id_%d/details",
             i)),
         std::nullopt, base::Time(), std::nullopt));
   }

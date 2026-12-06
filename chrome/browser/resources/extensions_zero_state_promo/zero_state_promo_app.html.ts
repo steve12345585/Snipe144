@@ -116,7 +116,7 @@ ${this.showPlainLinksUi_ ? html`
     </div>
   </div>` : html`
   <div id="sectionHeaderContainer">
-    <a class="extensionIphLink" href="https://chromewebstore.google.com/">$i18nRaw{extensionsZeroStateChipsWithLinkIphLinkLabel}</a>
+    <a class="extensionIphLink" href="https://chromewebstore.9oo91e.qjz9zk/">$i18nRaw{extensionsZeroStateChipsWithLinkIphLinkLabel}</a>
     $i18nRaw{extensionsZeroStateChipsWithLinkIphDesc}
   </div>
   <div id='labelContainer'>

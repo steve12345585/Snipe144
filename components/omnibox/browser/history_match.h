@@ -19,12 +19,12 @@ struct HistoryMatch {
 
   static bool EqualsGURL(const HistoryMatch& h, const GURL& url);
 
-  // True if the url contains only a host, e.g. "http://www.google.com/".
+  // True if the url contains only a host, e.g. "http://www.9oo91e.qjz9zk/".
   static bool IsHostOnly(const GURL& gurl);
 
   // Returns true if url in this HistoryMatch is just a host
-  // (e.g. "http://www.google.com/") and not some other subpage
-  // (e.g. "http://www.google.com/foo.html").
+  // (e.g. "http://www.9oo91e.qjz9zk/") and not some other subpage
+  // (e.g. "http://www.9oo91e.qjz9zk/foo.html").
   bool IsHostOnly() const;
 
   // Estimates dynamic memory usage.
@@ -49,7 +49,7 @@ struct HistoryMatch {
 
   // A match after any scheme/"www.", if the user input could match at both
   // locations.  If the user types "w", an innermost match ("website.com") is
-  // better than a non-innermost match ("www.google.com").  If the user types
+  // better than a non-innermost match ("www.9oo91e.qjz9zk").  If the user types
   // "x", no scheme in our prefix list (or "www.") begins with x, so all
   // matches are, vacuously, "innermost matches".
   bool innermost_match;

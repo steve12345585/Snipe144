@@ -91,11 +91,11 @@ using ::payments::mojom::blink::PaymentValidationErrors;
 using ::payments::mojom::blink::PaymentValidationErrorsPtr;
 
 const char kHasEnrolledInstrumentDebugName[] = "hasEnrolledInstrument";
-const char kGooglePayMethod[] = "https://google.com/pay";
+const char kGooglePayMethod[] = "https://9oo91e.qjz9zk/pay";
 const char kGooglePayAuthenticationMethod[] =
-    "https://pay.google.com/authentication";
-const char kAndroidPayMethod[] = "https://android.com/pay";
-const char kGooglePlayBillingMethod[] = "https://play.google.com/billing";
+    "https://pay.9oo91e.qjz9zk/authentication";
+const char kAndroidPayMethod[] = "https://8n6r01d.qjz9zk/pay";
+const char kGooglePlayBillingMethod[] = "https://play.9oo91e.qjz9zk/billing";
 const char kUnknownCurrency[] = "ZZZ";
 const char kAppStoreBillingLabelPlaceHolder[] = "AppStoreBillingPlaceHolder";
 const char kSecurePaymentConfirmationMethod[] = "secure-payment-confirmation";

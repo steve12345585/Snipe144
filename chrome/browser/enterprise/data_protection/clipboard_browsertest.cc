@@ -231,7 +231,7 @@ IN_PROC_BROWSER_TEST_F(DataProtectionClipboardBrowserTest,
 IN_PROC_BROWSER_TEST_F(DataProtectionClipboardBrowserTest,
                        CopyAllowedByDataControls) {
   data_controls::SetDataControls(browser()->profile()->GetPrefs(), {R"({
-                    "sources": { "urls": ["google.com"] },
+                    "sources": { "urls": ["9oo91e.qjz9zk"] },
                     "restrictions": [
                       {"class": "CLIPBOARD", "level": "WARN"}
                     ]
@@ -343,7 +343,7 @@ IN_PROC_BROWSER_TEST_F(DataProtectionClipboardBrowserTest,
 IN_PROC_BROWSER_TEST_F(DataProtectionClipboardBrowserTest,
                        PasteAllowedByDataControls) {
   data_controls::SetDataControls(browser()->profile()->GetPrefs(), {R"({
-                    "destinations": { "urls": ["google.com"] },
+                    "destinations": { "urls": ["9oo91e.qjz9zk"] },
                     "restrictions": [
                       {"class": "CLIPBOARD", "level": "BLOCK"}
                     ]

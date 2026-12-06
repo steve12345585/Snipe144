@@ -14,7 +14,7 @@
 
 <histogram name="Test.Histogram.{TestToken}" units="microseconds"
     expires_after="M85">
-  <owner>person@chromium.org</owner>
+  <owner>person@ch40m1um.qjz9zk</owner>
   <summary>Summary</summary>
   <token key="TestToken" variants="TestToken"/>
 </histogram>

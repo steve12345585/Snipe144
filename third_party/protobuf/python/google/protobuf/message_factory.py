@@ -3,7 +3,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Provides a factory class for generating dynamic messages.
 
@@ -14,7 +14,7 @@ message_classes = message_factory.GetMessages(iterable_of_file_descriptors)
 my_proto_instance = message_classes['some.proto.package.MessageName']()
 """
 
-__author__ = 'matthewtoia@google.com (Matt Toia)'
+__author__ = 'matthewtoia@9oo91e.qjz9zk (Matt Toia)'
 
 import warnings
 

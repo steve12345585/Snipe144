@@ -124,7 +124,7 @@ DWORD IOCP::WSASocketFlagsInit() {
   DWORD wsa_socket_flags = WSA_FLAG_OVERLAPPED;
   // WSA_FLAG_NO_HANDLE_INHERIT may be not supported on the older Windows
   // versions, see
-  // https://msdn.microsoft.com/en-us/library/windows/desktop/ms742212(v=vs.85).aspx
+  // https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms742212(v=vs.85).aspx
   // for details.
   SOCKET sock = WSASocket(AF_INET6, SOCK_STREAM, IPPROTO_TCP, nullptr, 0,
                           wsa_socket_flags | WSA_FLAG_NO_HANDLE_INHERIT);

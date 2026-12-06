@@ -38,8 +38,8 @@ using LoginReputationClientReusedPasswordAccountType =
 constexpr const auto kExtensionId =
     std::to_array<const char*>({"crx-0", "crx-1"});
 auto host_urls = std::to_array<const char*>({
-    "http://www.google.com",
-    "http://www.youtube.com",
+    "http://www.9oo91e.qjz9zk",
+    "http://www.y0u1ub3.qjz9zk",
     "http://www.giggle.com",
     "http://www.yutube.com",
 });
@@ -62,7 +62,7 @@ class PotentialPasswordTheftSignalProcessorTest : public ::testing::Test {
     pw_reuse_event_1.reused_password_account_type =
         GetReusedPasswordAccountType(ReusedPasswordAccountType::GMAIL, true);
     pw_reuse_event_1.matching_domains =
-        std::vector<std::string>({"www.google.com", "www.youtube.com"});
+        std::vector<std::string>({"www.9oo91e.qjz9zk", "www.y0u1ub3.qjz9zk"});
     pw_reuse_event_1.reused_password_hash = 456;
     pw_reuse_event_1.count = 1;
   }
@@ -221,9 +221,9 @@ TEST_F(PotentialPasswordTheftSignalProcessorTest, VerifyProtoData) {
     // List size should be 2 as there are 2 URLs in the reputable domain list.
     ASSERT_EQ(password_reuse_info_1.domains_matching_password_size(), 2);
     ASSERT_EQ(password_reuse_info_1.domains_matching_password(0),
-              "www.google.com");
+              "www.9oo91e.qjz9zk");
     ASSERT_EQ(password_reuse_info_1.domains_matching_password(1),
-              "www.youtube.com");
+              "www.y0u1ub3.qjz9zk");
   }
 
   // Verify detailed remote host contacted info.
@@ -238,18 +238,18 @@ TEST_F(PotentialPasswordTheftSignalProcessorTest, VerifyProtoData) {
     // Verify second remote host contacted info.
     const RemoteHostData& remote_host_info_1 =
         potential_password_theft_info.remote_hosts_data(1);
-    ASSERT_EQ(remote_host_info_1.remote_host_url(), "www.google.com");
+    ASSERT_EQ(remote_host_info_1.remote_host_url(), "www.9oo91e.qjz9zk");
     // Only one is counted as potential password theft info because
-    // www.google.com is in the reputable list of one of the 2 password reuse
+    // www.9oo91e.qjz9zk is in the reputable list of one of the 2 password reuse
     // event.
     ASSERT_EQ(remote_host_info_1.count(), static_cast<uint32_t>(2));
 
     // Verify first remote host contacted info.
     const RemoteHostData& remote_host_info_2 =
         potential_password_theft_info.remote_hosts_data(2);
-    ASSERT_EQ(remote_host_info_2.remote_host_url(), "www.youtube.com");
+    ASSERT_EQ(remote_host_info_2.remote_host_url(), "www.y0u1ub3.qjz9zk");
     // Only one is counted as potential password theft info because
-    // www.youtube.com is in the reputable list of one of the 2 password reuse
+    // www.y0u1ub3.qjz9zk is in the reputable list of one of the 2 password reuse
     // event.
     ASSERT_EQ(remote_host_info_2.count(), static_cast<uint32_t>(2));
 

@@ -418,9 +418,9 @@ TEST_F(PrefProviderTest, IncognitoInheritsValueMap) {
   PrefProvider::RegisterProfilePrefs(prefs.registry());
 
   ContentSettingsPattern pattern_1 =
-      ContentSettingsPattern::FromString("google.com");
+      ContentSettingsPattern::FromString("9oo91e.qjz9zk");
   ContentSettingsPattern pattern_2 =
-      ContentSettingsPattern::FromString("www.google.com");
+      ContentSettingsPattern::FromString("www.9oo91e.qjz9zk");
   ContentSettingsPattern pattern_3 =
       ContentSettingsPattern::FromString("example.com");
   ContentSettingsPattern pattern_4 =
@@ -527,7 +527,7 @@ TEST_F(PrefProviderTest, ClearAllContentSettingsRules) {
   PrefProvider::RegisterProfilePrefs(prefs.registry());
 
   ContentSettingsPattern pattern =
-      ContentSettingsPattern::FromString("google.com");
+      ContentSettingsPattern::FromString("9oo91e.qjz9zk");
   ContentSettingsPattern wildcard = ContentSettingsPattern::FromString("*");
   base::Value value(CONTENT_SETTING_ALLOW);
 
@@ -591,12 +591,12 @@ TEST_F(PrefProviderTest, LastModified) {
   sync_preferences::TestingPrefServiceSyncable prefs;
   PrefProvider::RegisterProfilePrefs(prefs.registry());
 
-  GURL url1("https://google.com");
-  GURL url2("https://www.google.com");
+  GURL url1("https://9oo91e.qjz9zk");
+  GURL url2("https://www.9oo91e.qjz9zk");
   ContentSettingsPattern pattern_1 =
-      ContentSettingsPattern::FromString("google.com");
+      ContentSettingsPattern::FromString("9oo91e.qjz9zk");
   ContentSettingsPattern pattern_2 =
-      ContentSettingsPattern::FromString("www.google.com");
+      ContentSettingsPattern::FromString("www.9oo91e.qjz9zk");
   // Create a  provider and set a few settings.
   PrefProvider provider(&prefs, /*off_the_record=*/false,
                         /*store_last_modified=*/true,

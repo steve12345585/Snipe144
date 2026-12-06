@@ -23,7 +23,7 @@ class PreferredAppsConverterTest : public testing::Test {};
 
 // Test one simple entry with simple filter.
 TEST_F(PreferredAppsConverterTest, ConvertSimpleEntry) {
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
 
   apps::PreferredAppsList preferred_apps;
@@ -74,7 +74,7 @@ TEST_F(PreferredAppsConverterTest, ConvertSimpleEntry) {
 
 // Test one upgraded simple entry with json string.
 TEST_F(PreferredAppsConverterTest, ConvertUpgradedSimpleEntryJson) {
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
 
   apps::PreferredAppsList preferred_apps;
@@ -101,7 +101,7 @@ TEST_F(PreferredAppsConverterTest, ConvertUpgradedSimpleEntryJson) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 1,"
-      "         \"value\": \"www.google.com:443\""
+      "         \"value\": \"www.9oo91e.qjz9zk:443\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -136,7 +136,7 @@ TEST_F(PreferredAppsConverterTest, ParseSimpleEntryJson) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -152,7 +152,7 @@ TEST_F(PreferredAppsConverterTest, ParseSimpleEntryJson) {
   auto parsed_entry = apps::ParseValueToPreferredApps(test_value.value());
   EXPECT_FALSE(apps::IsUpgradedForSharing(test_value.value()));
 
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(
       filter_url, /*omit_port_for_testing=*/true);
   intent_filter->conditions.erase(intent_filter->conditions.begin());
@@ -184,7 +184,7 @@ TEST_F(PreferredAppsConverterTest, ParseUpgradedSimpleEntryJson) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com:443\""
+      "         \"value\": \"www.9oo91e.qjz9zk:443\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -201,7 +201,7 @@ TEST_F(PreferredAppsConverterTest, ParseUpgradedSimpleEntryJson) {
   auto parsed_entry = apps::ParseValueToPreferredApps(test_value.value());
   EXPECT_TRUE(apps::IsUpgradedForSharing(test_value.value()));
 
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
 
   apps::PreferredAppsList preferred_apps;
@@ -232,7 +232,7 @@ TEST_F(PreferredAppsConverterTest, ParseEmptyPortEntryJson) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -252,7 +252,7 @@ TEST_F(PreferredAppsConverterTest, ParseEmptyPortEntryJson) {
   preferred_apps_list.Init();
   preferred_apps_list.AddPreferredApp(
       kAppId1,
-      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.google.com/abc"),
+      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.9oo91e.qjz9zk/abc"),
                                              /*omit_port_for_testing=*/true));
 
   EXPECT_TRUE(IsEqual(parsed_entry, preferred_apps_list.GetReference()));
@@ -272,7 +272,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidAppId) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -301,7 +301,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidAppId) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -332,7 +332,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidIntentFilter) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -374,7 +374,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidConditionType) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -403,7 +403,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidConditionType) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -434,7 +434,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidValues) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -460,7 +460,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidValues) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -491,7 +491,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidMatchType) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -520,7 +520,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidMatchType) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -551,7 +551,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidValue) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -580,7 +580,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidValue) {
       "      \"condition_type\": 1,"
       "      \"condition_values\": [ {"
       "         \"match_type\": 0,"
-      "         \"value\": \"www.google.com\""
+      "         \"value\": \"www.9oo91e.qjz9zk\""
       "      } ]"
       "   }, {"
       "      \"condition_type\": 2,"
@@ -599,7 +599,7 @@ TEST_F(PreferredAppsConverterTest, ParseJsonWithInvalidValue) {
 
 TEST_F(PreferredAppsConverterTest, UpgradePreferredApp) {
   // Create preferred app with old filter.
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto old_intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
 
   apps::PreferredAppsList old_preferred_apps;

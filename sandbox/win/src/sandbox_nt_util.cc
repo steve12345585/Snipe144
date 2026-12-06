@@ -35,7 +35,7 @@ SANDBOX_INTERCEPT NtExports g_nt;
 namespace {
 
 // Uses value of FILE_INFORMATION_CLASS defined in Wdm.h but not in user-mode.
-// https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/ne-wdm-_file_information_class
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/ddi/wdm/ne-wdm-_file_information_class
 constexpr uint32_t FileRenameInformation = 10;
 
 #if defined(_WIN64)
@@ -342,7 +342,7 @@ NTSTATUS GetProcessId(HANDLE process, DWORD* process_id) {
   if (!NT_SUCCESS(ret) || sizeof(proc_info) != bytes_returned)
     return ret;
 
-  // https://learn.microsoft.com/en-us/windows/win32/api/winternl/nf-winternl-ntqueryinformationprocess
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winternl/nf-winternl-ntqueryinformationprocess
   // "UniqueProcessId Can be cast to a DWORD and contains a unique identifier
   // for this process."
   *process_id = static_cast<DWORD>(proc_info.UniqueProcessId);

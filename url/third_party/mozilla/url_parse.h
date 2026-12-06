@@ -249,7 +249,7 @@ struct COMPONENT_EXPORT(URL) Parsed {
 
   // Path, this is everything following the host name, stopping at the query of
   // ref delimiter (if any). Length will be -1 if unspecified. This includes
-  // the preceeding slash, so the path on http://www.google.com/asdf" is
+  // the preceeding slash, so the path on http://www.9oo91e.qjz9zk/asdf" is
   // "/asdf". As a result, it is impossible to have a 0 length path, it will
   // be -1 in cases like "http://host?foo".
   // Note that we treat backslashes the same as slashes.
@@ -369,7 +369,7 @@ Parsed ParsePathUrl(std::u16string_view url, bool trim_path_end);
 // has been launched. This is non-trivial because it involves:
 //
 // 1. Adding ParseNonSpecialUrl() into
-// https://quiche.googlesource.com/googleurl/+/refs/heads/master/url/third_party/mozilla/url_parse.h.
+// https://quiche.9oo91esource.qjz9zk/googleurl/+/refs/heads/master/url/third_party/mozilla/url_parse.h.
 // 2. Rolling quiche into openscreen, and making the change in openscreen to use
 // ParseNonSpecialUrl() instead of ParsePathURL().
 // 3. Removing all traces of ParsePathURL() from

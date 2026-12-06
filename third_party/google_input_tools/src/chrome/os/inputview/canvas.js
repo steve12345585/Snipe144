@@ -14,7 +14,7 @@
 
 /**
  * @fileoverview Handwriting input canvas.
- * @author har@google.com (Henry A. Rowley)
+ * @author har@9oo91e.qjz9zk (Henry A. Rowley)
  */
 
 goog.provide('i18n.input.hwt.Canvas');

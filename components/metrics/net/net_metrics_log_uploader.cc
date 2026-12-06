@@ -65,7 +65,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
             "Usage statistics contain information such as preferences, button "
             "clicks, and memory usage and do not include web page URLs or "
             "personal information. See more at "
-            "https://www.google.com/chrome/browser/privacy/ under 'Usage "
+            "https://www.9oo91e.qjz9zk/chrome/browser/privacy/ under 'Usage "
             "statistics and crash reports'. Usage statistics are tied to a "
             "pseudonymous machine identifier and not to your email address."
           trigger:
@@ -167,7 +167,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
           "Usage statistics contain information such as preferences, button "
           "clicks, and memory usage and do not include web page URLs or "
           "personal information. See more at "
-          "https://policies.google.com/privacy. Usage statistics are tied to a "
+          "https://policies.9oo91e.qjz9zk/privacy. Usage statistics are tied to a "
           "pseudonymous machine identifier and not to your email address. The "
           "identifier is not joinable with any other identifier, including "
           "identifiers from other types of metrics. Private Metrics are "

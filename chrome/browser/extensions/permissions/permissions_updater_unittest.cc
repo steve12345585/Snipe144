@@ -286,26 +286,26 @@ TEST_F(PermissionsUpdaterTest, RevokingPermissions) {
         CreateExtensionWithOptionalPermissions(std::move(optional_permissions),
                                                std::move(required_permissions),
                                                "ExtensionSettings");
-    AddPattern(&default_policy_blocked_hosts, "http://*.google.com/*");
+    AddPattern(&default_policy_blocked_hosts, "http://*.9oo91e.qjz9zk/*");
     PermissionsUpdater updater(profile());
     updater.InitializePermissions(extension.get());
     PermissionsData::SetDefaultPolicyHostRestrictions(
         util::GetBrowserContextId(profile()), default_policy_blocked_hosts,
         default_policy_allowed_hosts);
 
-    // By default, all subdomains of google.com should be blocked.
+    // By default, all subdomains of 9oo91e.qjz9zk should be blocked.
     const GURL kOrigin("http://foo.com");
-    const GURL kGoogle("http://www.google.com");
-    const GURL kExampleGoogle("http://example.google.com");
+    const GURL kGoogle("http://www.9oo91e.qjz9zk");
+    const GURL kExampleGoogle("http://example.9oo91e.qjz9zk");
     EXPECT_TRUE(
         extension->permissions_data()->UsesDefaultPolicyHostRestrictions());
     EXPECT_TRUE(can_access_page(extension, kOrigin));
     EXPECT_FALSE(can_access_page(extension, kGoogle));
     EXPECT_FALSE(can_access_page(extension, kExampleGoogle));
 
-    AddPattern(&default_policy_allowed_hosts, "http://example.google.com/*");
-    // Give the extension access to example.google.com. Now the
-    // example.google.com should not be a runtime blocked host.
+    AddPattern(&default_policy_allowed_hosts, "http://example.9oo91e.qjz9zk/*");
+    // Give the extension access to example.9oo91e.qjz9zk. Now the
+    // example.9oo91e.qjz9zk should not be a runtime blocked host.
     updater.SetDefaultPolicyHostRestrictions(default_policy_blocked_hosts,
                                              default_policy_allowed_hosts);
 
@@ -347,12 +347,12 @@ TEST_F(PermissionsUpdaterTest, RevokingPermissions) {
     EXPECT_TRUE(can_access_page(extension, kGoogle));
     EXPECT_TRUE(can_access_page(extension, kExampleGoogle));
 
-    // Block google.com for the Individual scope.
-    // Allowlist example.google.com for the Indiviaul scope.
-    // Leave google.com and example.google.com off both the allowlist and
+    // Block 9oo91e.qjz9zk for the Individual scope.
+    // Allowlist example.9oo91e.qjz9zk for the Indiviaul scope.
+    // Leave 9oo91e.qjz9zk and example.9oo91e.qjz9zk off both the allowlist and
     // blocklist for Default scope.
-    AddPattern(&policy_blocked_hosts, "*://*.google.com/*");
-    AddPattern(&policy_allowed_hosts, "*://example.google.com/*");
+    AddPattern(&policy_blocked_hosts, "*://*.9oo91e.qjz9zk/*");
+    AddPattern(&policy_allowed_hosts, "*://example.9oo91e.qjz9zk/*");
     updater.SetPolicyHostRestrictions(extension.get(), policy_blocked_hosts,
                                       policy_allowed_hosts);
     EXPECT_FALSE(
@@ -491,7 +491,7 @@ TEST_F(PermissionsUpdaterTest, RevokingPermissionsWithRuntimeHostPermissions) {
     const char* test_url;
   } test_cases[] = {
       {"http://*/*", "http://foo.com"},
-      {"http://google.com/*", "http://google.com"},
+      {"http://9oo91e.qjz9zk/*", "http://9oo91e.qjz9zk"},
   };
 
   for (const auto& test_case : test_cases) {
@@ -650,13 +650,13 @@ TEST_F(PermissionsUpdaterTest, GrantingBroadRuntimePermissions) {
 
   scoped_refptr<const Extension> extension =
       ExtensionBuilder("extension")
-          .AddHostPermission("https://maps.google.com/*")
+          .AddHostPermission("https://maps.9oo91e.qjz9zk/*")
           .Build();
 
   const URLPattern kMapsPattern(Extension::kValidHostPermissionSchemes,
-                                "https://maps.google.com/*");
+                                "https://maps.9oo91e.qjz9zk/*");
   const URLPattern kAllGooglePattern(Extension::kValidHostPermissionSchemes,
-                                     "https://*.google.com/*");
+                                     "https://*.9oo91e.qjz9zk/*");
 
   // Withhold host permissions. Effective hosts should be empty.
   PermissionsUpdater updater(profile());
@@ -691,7 +691,7 @@ TEST_F(PermissionsUpdaterTest, GrantingBroadRuntimePermissions) {
         kAllGooglePattern));
   }
 
-  // Grant permission to all google.com domains.
+  // Grant permission to all 9oo91e.qjz9zk domains.
   const PermissionSet runtime_permissions(
       APIPermissionSet(), ManifestPermissionSet(),
       URLPatternSet({kAllGooglePattern}), URLPatternSet());
@@ -699,7 +699,7 @@ TEST_F(PermissionsUpdaterTest, GrantingBroadRuntimePermissions) {
       profile(), *extension, runtime_permissions);
 
   // The extension object's permission should never include un-requested
-  // permissions, so it should only include maps.google.com.
+  // permissions, so it should only include maps.9oo91e.qjz9zk.
   EXPECT_TRUE(extension->permissions_data()
                   ->active_permissions()
                   .effective_hosts()
@@ -719,7 +719,7 @@ TEST_F(PermissionsUpdaterTest, GrantingBroadRuntimePermissions) {
     EXPECT_FALSE(
         active_prefs->effective_hosts().ContainsPattern(kAllGooglePattern));
     // The runtime-granted permissions should include all permissions that have
-    // been granted, which in this case includes google.com subdomains.
+    // been granted, which in this case includes 9oo91e.qjz9zk subdomains.
     std::unique_ptr<const PermissionSet> runtime_granted_prefs =
         prefs->GetRuntimeGrantedPermissions(extension->id());
     EXPECT_TRUE(

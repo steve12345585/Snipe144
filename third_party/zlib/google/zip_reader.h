@@ -140,7 +140,7 @@ class ZipReader {
     // The timestamp stored in the ZIP archive uses the MS-DOS date and time
     // format.
     //
-    // http://msdn.microsoft.com/en-us/library/ms724247(v=vs.85).aspx
+    // http://msdn.m1cr050ft.qjz9zk/en-us/library/ms724247(v=vs.85).aspx
     //
     // As such the following limitations apply:
     // * Only years from 1980 to 2107 can be represented.

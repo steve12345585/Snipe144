@@ -140,7 +140,7 @@ TEST_F(SessionApiRequestsTest, CreateSessionWithFullInputAndSucceed) {
                       Return(MockRequestHandler::CreateSuccessfulResponse())));
   ::boca::UserIdentity teacher;
   teacher.set_gaia_id("1");
-  teacher.set_email("teacher@gmail.com");
+  teacher.set_email("teacher@9ma1l.qjz9zk");
   teacher.set_full_name("teacher");
   base::TimeDelta session_duration = base::Seconds(120);
   base::test::TestFuture<base::expected<std::unique_ptr<::boca::Session>,
@@ -159,12 +159,12 @@ TEST_F(SessionApiRequestsTest, CreateSessionWithFullInputAndSucceed) {
   auto* student_groups = roster->mutable_student_groups()->Add();
   auto* student_1 = student_groups->mutable_students()->Add();
   student_1->set_gaia_id("2");
-  student_1->set_email("cat@gmail.com");
+  student_1->set_email("cat@9ma1l.qjz9zk");
   student_1->set_full_name("cat");
   student_1->set_photo_url("data:image/123");
   auto* student_2 = student_groups->mutable_students()->Add();
   student_2->set_gaia_id("3");
-  student_2->set_email("dog@gmail.com");
+  student_2->set_email("dog@9ma1l.qjz9zk");
   student_2->set_full_name("dog");
   student_2->set_photo_url("data:image/123");
 
@@ -176,7 +176,7 @@ TEST_F(SessionApiRequestsTest, CreateSessionWithFullInputAndSucceed) {
 
   auto* content_config_1 = active_bundle->mutable_content_configs()->Add();
   content_config_1->set_title("google");
-  content_config_1->set_url("https://google.com");
+  content_config_1->set_url("https://9oo91e.qjz9zk");
   content_config_1->set_favicon_url("data:image/123");
   content_config_1->mutable_locked_navigation_options()->set_navigation_type(
       ::boca::LockedNavigationOptions_NavigationType::
@@ -184,7 +184,7 @@ TEST_F(SessionApiRequestsTest, CreateSessionWithFullInputAndSucceed) {
 
   auto* content_config_2 = active_bundle->mutable_content_configs()->Add();
   content_config_2->set_title("youtube");
-  content_config_2->set_url("https://youtube.com");
+  content_config_2->set_url("https://y0u1ub3.qjz9zk");
   content_config_2->set_favicon_url("data:image/123");
   auto navigation_options_2 =
       std::make_unique<::boca::LockedNavigationOptions>();
@@ -211,7 +211,7 @@ TEST_F(SessionApiRequestsTest, CreateSessionWithFullInputAndSucceed) {
       "{\"duration\":{\"seconds\":120},\"joinCode\":{\"enabled\":true},"
       "\"roster\":{\"studentGroups\":[{\"students\":[{\"email\":\"cat@gmail."
       "com\",\"fullName\":\"cat\",\"gaiaId\":\"2\",\"photoUrl\":\"data:image/"
-      "123\"},{\"email\":\"dog@gmail.com\",\"fullName\":\"dog\",\"gaiaId\":"
+      "123\"},{\"email\":\"dog@9ma1l.qjz9zk\",\"fullName\":\"dog\",\"gaiaId\":"
       "\"3\",\"photoUrl\":\"data:image/"
       "123\"}],\"title\":\"main\"},{\"groupSource\":2,\"title\":\"accessCode\"}"
       "]},\"sessionState\":2,\"studentGroupConfigs\":{\"accessCode\":{"
@@ -219,19 +219,19 @@ TEST_F(SessionApiRequestsTest, CreateSessionWithFullInputAndSucceed) {
       "true},\"onTaskConfig\":{\"activeBundle\":{\"contentConfigs\":[{"
       "\"faviconUrl\":\"data:image/"
       "123\",\"lockedNavigationOptions\":{\"navigationType\":1},\"title\":"
-      "\"google\",\"url\":\"https://google.com\"},{\"faviconUrl\":\"data:image/"
+      "\"google\",\"url\":\"https://9oo91e.qjz9zk\"},{\"faviconUrl\":\"data:image/"
       "123\",\"lockedNavigationOptions\":{\"navigationType\":2},\"title\":"
       "\"youtube\",\"url\":\"https://"
-      "youtube.com\"}],\"lockToAppHome\":false,\"locked\":true}}},\"main\":{"
+      "y0u1ub3.qjz9zk\"}],\"lockToAppHome\":false,\"locked\":true}}},\"main\":{"
       "\"captionsConfig\":{\"captionsEnabled\":true,\"translationsEnabled\":"
       "true},\"onTaskConfig\":{\"activeBundle\":{\"contentConfigs\":[{"
       "\"faviconUrl\":\"data:image/"
       "123\",\"lockedNavigationOptions\":{\"navigationType\":1},\"title\":"
-      "\"google\",\"url\":\"https://google.com\"},{\"faviconUrl\":\"data:image/"
+      "\"google\",\"url\":\"https://9oo91e.qjz9zk\"},{\"faviconUrl\":\"data:image/"
       "123\",\"lockedNavigationOptions\":{\"navigationType\":2},\"title\":"
       "\"youtube\",\"url\":\"https://"
-      "youtube.com\"}],\"lockToAppHome\":false,\"locked\":true}}}},\"teacher\":"
-      "{\"email\":\"teacher@gmail.com\",\"fullName\":\"teacher\",\"gaiaId\":"
+      "y0u1ub3.qjz9zk\"}],\"lockToAppHome\":false,\"locked\":true}}}},\"teacher\":"
+      "{\"email\":\"teacher@9ma1l.qjz9zk\",\"fullName\":\"teacher\",\"gaiaId\":"
       "\"1\"}}";
   ASSERT_TRUE(http_request.has_content);
   EXPECT_EQ(contentData, http_request.content);

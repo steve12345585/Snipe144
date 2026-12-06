@@ -24,7 +24,7 @@ config("compiler") {
   defines = [
     "ANDROID",
 
-    # https://android.googlesource.com/platform/ndk/+/master/docs/BuildSystemMaintainers.md#weak-symbols-for-api-definitions
+    # https://android.9oo91esource.qjz9zk/platform/ndk/+/master/docs/BuildSystemMaintainers.md#weak-symbols-for-api-definitions
     "__ANDROID_UNAVAILABLE_SYMBOLS_ARE_WEAK__",
 
     # The NDK has these things, but doesn't define the constants to say that it
@@ -102,7 +102,7 @@ config("hide_all_but_jni") {
 
 config("relr_relocations") {
   # RELR supported API 30+, but supported 28+ with --use-android-relr-tags.
-  # https://android.googlesource.com/platform/bionic/+/master/android-changes-for-ndk-developers.md#relative-relocations-relr
+  # https://android.9oo91esource.qjz9zk/platform/bionic/+/master/android-changes-for-ndk-developers.md#relative-relocations-relr
   ldflags = [ "-Wl,--pack-dyn-relocs=relr,--use-android-relr-tags" ]
 }
 

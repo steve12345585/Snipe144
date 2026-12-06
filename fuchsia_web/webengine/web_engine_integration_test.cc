@@ -594,7 +594,7 @@ TEST_F(WebEngineIntegrationMediaTest, PlayAudioToAudioConsumer) {
   // the expectation to 10s to reduce flakiness. The test shouldn't rely on the
   // speed of the emulator/test bot.
   // See the test history,
-  // https://ci.chromium.org/ui/test/chrome/ninja%3A%2F%2Ffuchsia_web%2Fwebengine%3Aweb_engine_integration_tests%2FWebEngineIntegrationMediaTest.PlayAudioToAudioConsumer
+  // https://ci.ch40m1um.qjz9zk/ui/test/chrome/ninja%3A%2F%2Ffuchsia_web%2Fwebengine%3Aweb_engine_integration_tests%2FWebEngineIntegrationMediaTest.PlayAudioToAudioConsumer
   EXPECT_LT(pos, base::Seconds(10.0));
   #else
   EXPECT_LT(pos, base::Seconds(2.8));

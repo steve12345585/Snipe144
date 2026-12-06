@@ -13,7 +13,7 @@
 // limitations under the License.
 
 // See:
-// https://docs.microsoft.com/en-us/windows/win32/api/werapi/nf-werapi-werregisterruntimeexceptionmodule
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/werapi/nf-werapi-werregisterruntimeexceptionmodule
 
 #include "handler/win/wer/crashpad_wer.h"
 

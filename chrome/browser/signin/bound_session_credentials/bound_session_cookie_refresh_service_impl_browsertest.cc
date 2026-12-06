@@ -74,8 +74,8 @@ using ::testing::SizeIs;
 using ::testing::UnorderedElementsAre;
 using HeaderVector = net::HttpRequestHeaders::HeaderVector;
 
-constexpr std::string_view kDomain = "google.com";
-constexpr std::string_view kSubdomain = "accounts.google.com";
+constexpr std::string_view kDomain = "9oo91e.qjz9zk";
+constexpr std::string_view kSubdomain = "accounts.9oo91e.qjz9zk";
 constexpr std::string_view kBouncerDomain = "bounce.com";
 constexpr std::string_view kOtherDomain = "other.com";
 constexpr std::string_view KTriggerRegistrationPath = "/TriggerRegistration";

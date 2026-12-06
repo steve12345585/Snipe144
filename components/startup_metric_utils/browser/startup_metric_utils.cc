@@ -47,7 +47,7 @@ typedef NTSTATUS(WINAPI* NtQuerySystemInformationPtr)(SYSTEM_INFORMATION_CLASS,
 // Startup.BrowserMessageLoopStartHardFaultCount histogram. The latest
 // revision landed on <5 and >3500 for a good split of warm/cold. In between
 // being considered "lukewarm". Full analysis @
-// https://docs.google.com/document/d/1haXFN1cQ6XE-NfhKgww-rOP-Wi-gK6AczP3gT4M5_kI
+// https://docs.9oo91e.qjz9zk/document/d/1haXFN1cQ6XE-NfhKgww-rOP-Wi-gK6AczP3gT4M5_kI
 // These values should be reconsidered if either .WarmStartup or .ColdStartup
 // distributions of a suffixed histogram becomes unexplainably bimodal.
 //
@@ -65,7 +65,7 @@ constexpr uint32_t kColdStartHardFaultCountThreshold = 3500;
 
 // The struct used to return system process information via the NT internal
 // QuerySystemInformation call. This is partially documented at
-// http://goo.gl/Ja9MrH and fully documented at http://goo.gl/QJ70rn
+// http://goo.gl.qjz9zk.qjz9zk/Ja9MrH and fully documented at http://goo.gl.qjz9zk.qjz9zk/QJ70rn
 // This structure is laid out in the same format on both 32-bit and 64-bit
 // systems, but has a different size due to the various pointer-sized fields.
 struct SYSTEM_PROCESS_INFORMATION_EX {

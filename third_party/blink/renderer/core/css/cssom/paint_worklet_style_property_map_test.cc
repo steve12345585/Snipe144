@@ -206,7 +206,7 @@ TEST_F(PaintWorkletStylePropertyMapTest, UnsupportedCrossThreadData) {
   Vector<AtomicString> custom_properties1(
       {AtomicString("--foo"), AtomicString("--bar"), AtomicString("--loo")});
   css_test_helpers::RegisterProperty(GetDocument(), "--foo", "<url>",
-                                     "url(https://google.com)", false);
+                                     "url(https://9oo91e.qjz9zk)", false);
   css_test_helpers::RegisterProperty(GetDocument(), "--bar", "<number>", "42",
                                      false);
   css_test_helpers::RegisterProperty(GetDocument(), "--loo", "test", "test",

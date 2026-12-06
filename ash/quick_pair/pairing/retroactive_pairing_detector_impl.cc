@@ -48,7 +48,7 @@ bool ShouldBeEnabledForLoginStatus(ash::LoginStatus status) {
 // scenario to align with Android implementation and adhere to the Fast Pair
 // spec where providers can only allow account keys to be written within the
 // 60 seconds following classic Bluetooth pairing:
-// https://developers.google.com/nearby/fast-pair/specifications/extensions/retroactiveacctkey#RetroactivelyWritingAccountKey
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/extensions/retroactiveacctkey#RetroactivelyWritingAccountKey
 // The device is expected to enforce this requirement, however as mentioned
 // above, to align with Android, ChromeOS will include consideration for the
 // 60 seconds expected to retroactively write the account key.

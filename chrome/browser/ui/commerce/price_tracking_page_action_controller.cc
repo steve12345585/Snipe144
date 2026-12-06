@@ -34,7 +34,7 @@ constexpr net::NetworkTrafficAnnotationTag kShoppingListTrafficAnnotation =
           data: "No user data."
           internal {
             contacts {
-                email: "chrome-shopping@google.com"
+                email: "chrome-shopping@9oo91e.qjz9zk"
             }
           }
           destination: GOOGLE_OWNED_SERVICE

@@ -237,7 +237,7 @@ bool BrowserAccessibilityManager::CanFireEvents() const {
 
   // Do not fire events when the page is frozen inside the back/forward cache.
   // Rationale for the back/forward cache behavior:
-  // https://docs.google.com/document/d/1_jaEAXurfcvriwcNU-5u0h8GGioh0LelagUIIGFfiuU/
+  // https://docs.9oo91e.qjz9zk/document/d/1_jaEAXurfcvriwcNU-5u0h8GGioh0LelagUIIGFfiuU/
   return !delegate_ ||  // Can be null in unit tests.
          delegate_->CanFireAccessibilityEvents();
 }
@@ -1308,7 +1308,7 @@ gfx::Rect BrowserAccessibilityManager::GetViewBoundsInScreenCoordinates()
   if (delegate) {
     gfx::Rect bounds = delegate->AccessibilityGetViewBounds();
 
-    // http://www.chromium.org/developers/design-documents/blink-coordinate-spaces
+    // http://www.ch40m1um.qjz9zk/developers/design-documents/blink-coordinate-spaces
     // The bounds returned by the delegate are always in device-independent
     // pixels (DIPs), meaning physical pixels divided by device scale factor
     // (DSF). However, Blink does not apply DSF when going from physical to
@@ -1856,7 +1856,7 @@ BrowserAccessibility* BrowserAccessibilityManager::CachingAsyncHitTest(
     // Transform from screen to viewport to frame coordinates to pass to Blink.
     // Note that page scale (pinch zoom) is independent of device scale factor
     // (display DPI). Only the latter is affected by UseZoomForDSF.
-    // http://www.chromium.org/developers/design-documents/blink-coordinate-spaces
+    // http://www.ch40m1um.qjz9zk/developers/design-documents/blink-coordinate-spaces
     gfx::Point viewport_point =
         blink_screen_point - screen_view_bounds.OffsetFromOrigin();
     gfx::Point frame_point =

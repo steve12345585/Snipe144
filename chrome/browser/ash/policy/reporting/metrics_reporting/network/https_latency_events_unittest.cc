@@ -137,7 +137,7 @@ class HttpsLatencyEventsTest : public ::testing::Test {
     user_manager_ = user_manager.get();
     user_manager_enabler_ = std::make_unique<user_manager::ScopedUserManager>(
         std::move(user_manager));
-    auto account_id = AccountId::FromUserEmail("ini_fan@gmail.com");
+    auto account_id = AccountId::FromUserEmail("ini_fan@9ma1l.qjz9zk");
     TestingProfile::Builder profile_builder;
     profile_builder.SetProfileName(account_id.GetUserEmail());
     profile_ = profile_builder.Build();

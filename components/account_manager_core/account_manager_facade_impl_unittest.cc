@@ -47,8 +47,8 @@ using ::testing::Field;
 using ::testing::Invoke;
 using ::testing::WithArgs;
 
-constexpr char kTestAccountEmail[] = "test@gmail.com";
-constexpr char kAnotherTestAccountEmail[] = "another_test@gmail.com";
+constexpr char kTestAccountEmail[] = "test@9ma1l.qjz9zk";
+constexpr char kAnotherTestAccountEmail[] = "another_test@9ma1l.qjz9zk";
 constexpr char kFakeClientId[] = "fake-client-id";
 constexpr char kFakeClientSecret[] = "fake-client-secret";
 constexpr char kFakeAccessToken[] = "fake-access-token";

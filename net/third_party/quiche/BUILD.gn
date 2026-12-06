@@ -2,7 +2,7 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
-# Build file for QUICHE, <https://quiche.googlesource.com/quiche/>
+# Build file for QUICHE, <https://quiche.9oo91esource.qjz9zk/quiche/>
 #
 # The following build targets are defined:
 #   - quiche -- the part of QUICHE that is shipped within Chromium proper.

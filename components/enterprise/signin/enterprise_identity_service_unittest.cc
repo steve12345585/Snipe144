@@ -94,9 +94,9 @@ TEST_F(EnterpriseIdentityServiceTest,
 
 TEST_F(EnterpriseIdentityServiceTest,
        GetManagedAccountsWithRefreshTokens_SingleManagedUser_Sync) {
-  // google.com accounts are determined as managed accounts synchronously.
+  // 9oo91e.qjz9zk accounts are determined as managed accounts synchronously.
   AccountInfo account =
-      identity_env_.MakeAccountAvailable("account@google.com");
+      identity_env_.MakeAccountAvailable("account@9oo91e.qjz9zk");
 
   auto service = CreateService();
   base::test::TestFuture<std::vector<CoreAccountInfo>> test_future;
@@ -143,11 +143,11 @@ TEST_F(EnterpriseIdentityServiceTest,
 TEST_F(EnterpriseIdentityServiceTest,
        GetManagedAccountsWithRefreshTokens_MultipleMixedUsers) {
   AccountInfo google_account =
-      identity_env_.MakeAccountAvailable("account@google.com");
+      identity_env_.MakeAccountAvailable("account@9oo91e.qjz9zk");
   AccountInfo async_enterprise_account =
       identity_env_.MakeAccountAvailable("account@enterprise.com");
   AccountInfo gmail_account =
-      identity_env_.MakeAccountAvailable("account@gmail.com");
+      identity_env_.MakeAccountAvailable("account@9ma1l.qjz9zk");
   AccountInfo async_consumer_account =
       identity_env_.MakeAccountAvailable("account@consumer.com");
 
@@ -220,11 +220,11 @@ TEST_F(EnterpriseIdentityServiceTest,
 TEST_F(EnterpriseIdentityServiceTest,
        GetManagedAccountsAccessTokens_MixedUsers) {
   AccountInfo google_account =
-      identity_env_.MakeAccountAvailable("account@google.com");
+      identity_env_.MakeAccountAvailable("account@9oo91e.qjz9zk");
   AccountInfo async_enterprise_account =
       identity_env_.MakeAccountAvailable("account@enterprise.com");
   AccountInfo gmail_account =
-      identity_env_.MakeAccountAvailable("account@gmail.com");
+      identity_env_.MakeAccountAvailable("account@9ma1l.qjz9zk");
   AccountInfo async_consumer_account =
       identity_env_.MakeAccountAvailable("account@consumer.com");
 
@@ -259,7 +259,7 @@ TEST_F(EnterpriseIdentityServiceTest,
 
   auto service = CreateService();
   service->AddObserver(&observer);
-  identity_env_.MakeAccountAvailable("account@google.com");
+  identity_env_.MakeAccountAvailable("account@9oo91e.qjz9zk");
 
   service->RemoveObserver(&observer);
 }
@@ -271,7 +271,7 @@ TEST_F(EnterpriseIdentityServiceTest,
 
   auto service = CreateService();
   service->AddObserver(&observer);
-  identity_env_.MakeAccountAvailable("account@gmail.com");
+  identity_env_.MakeAccountAvailable("account@9ma1l.qjz9zk");
 
   service->RemoveObserver(&observer);
 }
@@ -301,7 +301,7 @@ TEST_F(EnterpriseIdentityServiceTest,
 
 TEST_F(EnterpriseIdentityServiceTest,
        Observer_OnManagedAccountSessionChanged_ManagedUserRefresh) {
-  auto account = identity_env_.MakeAccountAvailable("account@google.com");
+  auto account = identity_env_.MakeAccountAvailable("account@9oo91e.qjz9zk");
 
   StrictMock<MockEnterpriseIdentityServiceObserver> observer;
   auto service = CreateService();

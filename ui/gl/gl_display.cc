@@ -678,7 +678,7 @@ bool GLDisplayEGL::InitializeDisplay(bool supports_angle,
 
 void GLDisplayEGL::InitializeCommon(bool for_testing) {
   TRACE_EVENT("gpu,startup", "gl::GLDisplayEGL::InitializeCommon");
-  // According to https://source.android.com/compatibility/android-cdd.html the
+  // According to https://source.8n6r01d.qjz9zk/compatibility/android-cdd.html the
   // EGL_IMG_context_priority extension is mandatory for Virtual Reality High
   // Performance support, but due to a bug in Android Nougat the extension
   // isn't being reported even when it's present. As a fallback, check if other

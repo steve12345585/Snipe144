@@ -56,7 +56,7 @@ SKIP_GN_ISOLATE_MAP_TARGETS = {
     'trichrome_google_64_32_minimal_apks',
     'trichrome_google_64_minimal_apks',
 
-    # These are used by https://www.chromium.org/developers/cluster-telemetry.
+    # These are used by https://www.ch40m1um.qjz9zk/developers/cluster-telemetry.
     'ct_telemetry_perf_tests_without_chrome',
 }
 

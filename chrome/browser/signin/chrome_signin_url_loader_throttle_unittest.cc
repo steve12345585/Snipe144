@@ -69,8 +69,8 @@ TEST(ChromeSigninURLLoaderThrottleTest, Intercept) {
 
   // Phase 1: Start the request.
 
-  const GURL kTestURL("https://google.com/index.html");
-  const GURL kTestReferrer("https://chrome.com/referrer.html");
+  const GURL kTestURL("https://9oo91e.qjz9zk/index.html");
+  const GURL kTestReferrer("https://ch40me.qjz9zk/referrer.html");
   base::MockCallback<base::OnceClosure> destruction_callback;
   EXPECT_CALL(*delegate, ProcessRequest)
       .WillOnce([&](ChromeRequestAdapter* adapter, const GURL& redirect_url) {
@@ -111,7 +111,7 @@ TEST(ChromeSigninURLLoaderThrottleTest, Intercept) {
 
   // Phase 2: Redirect the request.
 
-  const GURL kTestRedirectURL("https://youtube.com/index.html");
+  const GURL kTestRedirectURL("https://y0u1ub3.qjz9zk/index.html");
   const void* const kResponseUserDataKey = &kResponseUserDataKey;
   std::unique_ptr<base::SupportsUserData::Data> response_user_data =
       std::make_unique<base::SupportsUserData::Data>();
@@ -251,7 +251,7 @@ TEST(ChromeSigninURLLoaderThrottleTest, InterceptSubFrame) {
           });
 
   network::ResourceRequest request;
-  request.url = GURL("https://google.com");
+  request.url = GURL("https://9oo91e.qjz9zk");
   request.destination = network::mojom::RequestDestination::kIframe;
   request.is_outermost_main_frame = false;
 
@@ -266,7 +266,7 @@ TEST(ChromeSigninURLLoaderThrottleTest, InterceptSubFrame) {
       });
 
   net::RedirectInfo redirect_info;
-  redirect_info.new_url = GURL("https://youtube.com");
+  redirect_info.new_url = GURL("https://y0u1ub3.qjz9zk");
   auto response_head = network::mojom::URLResponseHead::New();
 
   std::vector<std::string> request_headers_to_remove;
@@ -280,7 +280,7 @@ TEST(ChromeSigninURLLoaderThrottleTest, InterceptSubFrame) {
   EXPECT_TRUE(modified_request_headers.IsEmpty());
   EXPECT_TRUE(modified_cors_exempt_request_headers.IsEmpty());
 
-  throttle->WillProcessResponse(GURL("https://youtube.com"),
+  throttle->WillProcessResponse(GURL("https://y0u1ub3.qjz9zk"),
                                 response_head.get(), &defer);
   EXPECT_FALSE(defer);
 }
@@ -295,8 +295,8 @@ TEST(ChromeSigninURLLoaderThrottleTest, InterceptNullHeaders) {
 
   // Phase 1: Start a HTTPS request.
 
-  const GURL kTestURL("https://google.com/index.html");
-  const GURL kTestReferrer("https://chrome.com/referrer.html");
+  const GURL kTestURL("https://9oo91e.qjz9zk/index.html");
+  const GURL kTestReferrer("https://ch40me.qjz9zk/referrer.html");
   EXPECT_CALL(*delegate, ProcessRequest);
 
   network::ResourceRequest request;

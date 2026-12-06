@@ -142,8 +142,8 @@ void ResourcePrefetchPredictorTablesTest::TestGetAllData() {
 
 void ResourcePrefetchPredictorTablesTest::TestDeleteData() {
   std::vector<std::string> urls_to_delete = {"http://fb.com/google",
-                                             "http://google.com"};
-  std::vector<std::string> hosts_to_delete = {"microsoft.com"};
+                                             "http://9oo91e.qjz9zk"};
+  std::vector<std::string> hosts_to_delete = {"m1cr050ft.qjz9zk"};
   tables_->ExecuteDBTaskOnDBSequence(base::BindOnce(
       &KeyValueTable<RedirectData>::DeleteData,
       base::Unretained(tables_->host_redirect_table()), hosts_to_delete));
@@ -169,9 +169,9 @@ void ResourcePrefetchPredictorTablesTest::TestDeleteData() {
 }
 
 void ResourcePrefetchPredictorTablesTest::TestUpdateData() {
-  RedirectData microsoft = CreateRedirectData("microsoft.com", 21);
+  RedirectData microsoft = CreateRedirectData("m1cr050ft.qjz9zk", 21);
   InitializeRedirectStat(microsoft.add_redirect_endpoints(),
-                         GURL("https://m.microsoft.com"), 5, 7, 1);
+                         GURL("https://m.m1cr050ft.qjz9zk"), 5, 7, 1);
   InitializeRedirectStat(microsoft.add_redirect_endpoints(),
                          GURL("https://microsoft.org"), 7, 2, 0);
 
@@ -196,7 +196,7 @@ void ResourcePrefetchPredictorTablesTest::TestUpdateData() {
 
   AddKey(&expected_host_redirect_data, GURL("https://bbc.com"));
   expected_host_redirect_data.insert(
-      std::make_pair("microsoft.com", microsoft));
+      std::make_pair("m1cr050ft.qjz9zk", microsoft));
 
   AddKey(&expected_origin_data, "abc.xyz");
   expected_origin_data.insert({"twitter.com", twitter});
@@ -360,9 +360,9 @@ void ResourcePrefetchPredictorTablesTest::InitializeSampleData() {
     InitializeRedirectStat(bbc.add_redirect_endpoints(),
                            GURL("http://bbc.co.uk"), 1, 3, 0);
 
-    RedirectData microsoft = CreateRedirectData("microsoft.com", 10);
+    RedirectData microsoft = CreateRedirectData("m1cr050ft.qjz9zk", 10);
     InitializeRedirectStat(microsoft.add_redirect_endpoints(),
-                           GURL("https://www.microsoft.com"), 10, 0, 0);
+                           GURL("https://www.m1cr050ft.qjz9zk"), 10, 0, 0);
 
     test_host_redirect_data_.clear();
     test_host_redirect_data_.insert(std::make_pair(bbc.primary_key(), bbc));

@@ -29,7 +29,7 @@ void MockDirectManipulationContent::SetContentTransform(float scale,
 UNSAFE_BUFFER_USAGE
 // Safety: This is a mock for a Win32 API[1] and the method signature cannot be
 // changed to take a span.
-// [1]https://learn.microsoft.com/en-us/windows/win32/api/directmanipulation/nf-directmanipulation-idirectmanipulationcontent-getcontenttransform
+// [1]https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directmanipulation/nf-directmanipulation-idirectmanipulationcontent-getcontenttransform
 HRESULT MockDirectManipulationContent::GetContentTransform(float* transforms,
                                                            DWORD point_count) {
   DCHECK_EQ(point_count, transforms_.size());

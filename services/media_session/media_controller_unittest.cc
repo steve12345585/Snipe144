@@ -637,7 +637,7 @@ TEST_F(MediaControllerTest, ActiveController_Metadata_Observer_WithInfo) {
   std::vector<media_session::ChapterInformation> expected_chapters;
 
   media_session::MediaImage test_image_1;
-  test_image_1.src = GURL("https://www.google.com");
+  test_image_1.src = GURL("https://www.9oo91e.qjz9zk");
   media_session::MediaImage test_image_2;
   test_image_2.src = GURL("https://www.example.org");
 
@@ -700,7 +700,7 @@ TEST_F(MediaControllerTest, ActiveController_Metadata_AddObserver_WithInfo) {
   std::vector<media_session::ChapterInformation> expected_chapters;
 
   media_session::MediaImage test_image_1;
-  test_image_1.src = GURL("https://www.google.com");
+  test_image_1.src = GURL("https://www.9oo91e.qjz9zk");
   media_session::MediaImage test_image_2;
   test_image_2.src = GURL("https://www.example.org");
 
@@ -1143,7 +1143,7 @@ TEST_F(MediaControllerTest, ActiveController_SimulateImagesChanged) {
 
   std::vector<MediaImage> images;
   MediaImage image;
-  image.src = GURL("https://www.google.com");
+  image.src = GURL("https://www.9oo91e.qjz9zk");
   images.push_back(image);
 
   {
@@ -1184,7 +1184,7 @@ TEST_F(MediaControllerTest,
 
   std::vector<MediaImage> images;
   MediaImage image;
-  image.src = GURL("https://www.google.com");
+  image.src = GURL("https://www.9oo91e.qjz9zk");
   images.push_back(image);
   media_session.SetImagesOfType(mojom::MediaSessionImageType::kArtwork, images);
 
@@ -1223,7 +1223,7 @@ TEST_F(MediaControllerTest,
 
   std::vector<MediaImage> images;
   MediaImage image;
-  image.src = GURL("https://www.google.com");
+  image.src = GURL("https://www.9oo91e.qjz9zk");
   images.push_back(image);
   media_session.SetImagesOfType(mojom::MediaSessionImageType::kArtwork, images);
 
@@ -1255,7 +1255,7 @@ TEST_F(MediaControllerTest,
 
   std::vector<MediaImage> images;
   MediaImage image1;
-  image1.src = GURL("https://www.google.com");
+  image1.src = GURL("https://www.9oo91e.qjz9zk");
   image1.sizes.push_back(gfx::Size(1, 1));
 
   media_session.SetImagesOfType(mojom::MediaSessionImageType::kArtwork,
@@ -1304,7 +1304,7 @@ TEST_F(MediaControllerTest,
 
   std::vector<MediaImage> images;
   MediaImage image1;
-  image1.src = GURL("https://www.google.com");
+  image1.src = GURL("https://www.9oo91e.qjz9zk");
   image1.sizes.push_back(gfx::Size(10, 10));
   images.push_back(image1);
 
@@ -1430,7 +1430,7 @@ TEST_F(MediaControllerTest, ActiveController_SimulateChapterChanged) {
   std::vector<media_session::ChapterInformation> expected_chapters;
 
   media_session::MediaImage test_image_1;
-  test_image_1.src = GURL("https://www.google.com");
+  test_image_1.src = GURL("https://www.9oo91e.qjz9zk");
   media_session::MediaImage test_image_2;
   test_image_2.src = GURL("https://www.example.org");
 
@@ -1489,7 +1489,7 @@ TEST_F(MediaControllerTest, ActiveController_SimulateChapterChanged) {
     EXPECT_EQ(test_image_2.src, media_session.last_image_src());
 
     media_session::MediaImage test_image_3;
-    test_image_3.src = GURL("https://www.chrome.com");
+    test_image_3.src = GURL("https://www.ch40me.qjz9zk");
     media_session::ChapterInformation test_chapter_3(
         /*title=*/u"chapter3", /*start_time=*/base::Seconds(30),
         /*artwork=*/{test_image_3});

@@ -248,7 +248,7 @@ void FakeTasksClient::AddTaskImpl(const std::string& task_list_id,
       /*has_notes=*/false,
       /*updated=*/base::Time::Now(),
       /*web_view_link=*/
-      GURL(base::StrCat({"https://tasks.google.com/task/", new_task_id})),
+      GURL(base::StrCat({"https://tasks.9oo91e.qjz9zk/task/", new_task_id})),
       Task::OriginSurfaceType::kRegular);
 
   const auto* const task = task_list_iter->second->AddAt(

@@ -126,7 +126,7 @@ TEST_F(PreloadAppDefinitionTest, GetInstallSurface) {
 TEST_F(PreloadAppDefinitionTest, GetWebAppManifestUrlWebsite) {
   proto::AppPreloadListResponse_App app = CreateTestWebApp();
   app.mutable_web_extras()->set_manifest_url(
-      "https://meltingpot.googleusercontent.com/manifest.json");
+      "https://meltingpot.9oo91eusercontent.qjz9zk/manifest.json");
 
   PreloadAppDefinition app_def(app);
 
@@ -134,7 +134,7 @@ TEST_F(PreloadAppDefinitionTest, GetWebAppManifestUrlWebsite) {
 
   ASSERT_TRUE(manifest_url.is_valid());
   ASSERT_EQ(manifest_url.spec(),
-            "https://meltingpot.googleusercontent.com/manifest.json");
+            "https://meltingpot.9oo91eusercontent.qjz9zk/manifest.json");
 }
 
 TEST_F(PreloadAppDefinitionTest, GetWebAppManifestUrlLocalFile) {

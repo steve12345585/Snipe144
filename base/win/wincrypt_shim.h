@@ -13,7 +13,7 @@
 #include <wincrypt.h>
 
 // wincrypt.h defines macros which conflict with OpenSSL's types. See
-// http://msdn.microsoft.com/en-us/library/windows/desktop/aa378145(v=vs.85).aspx
+// http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/aa378145(v=vs.85).aspx
 #undef PKCS7_SIGNER_INFO
 #undef X509_CERT_PAIR
 #undef X509_EXTENSIONS

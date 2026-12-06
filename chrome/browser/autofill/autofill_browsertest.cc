@@ -564,7 +564,7 @@ IN_PROC_BROWSER_TEST_F(AutofillTest, ProfileWithEmailInOtherFieldNotSaved) {
   FormMap data;
   data["NAME_FIRST"] = "Bob";
   data["NAME_LAST"] = "Smith";
-  data["ADDRESS_HOME_LINE1"] = "bsmith@gmail.com";
+  data["ADDRESS_HOME_LINE1"] = "bsmith@9ma1l.qjz9zk";
   data["ADDRESS_HOME_CITY"] = "San Jose";
   data["ADDRESS_HOME_STATE"] = "CA";
   data["ADDRESS_HOME_ZIP"] = "95110";

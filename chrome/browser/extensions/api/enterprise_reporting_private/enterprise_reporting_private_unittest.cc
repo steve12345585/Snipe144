@@ -815,10 +815,10 @@ TEST_P(
 INSTANTIATE_TEST_SUITE_P(
     ,
     EnterpriseReportingPrivateGetContextInfoChromeRemoteDesktopAppBlockedTest,
-    testing::Values("https://remotedesktop.google.com",
-                    "https://remotedesktop.corp.google.com",
-                    "corp.google.com",
-                    "google.com",
+    testing::Values("https://remotedesktop.9oo91e.qjz9zk",
+                    "https://remotedesktop.corp.9oo91e.qjz9zk",
+                    "corp.9oo91e.qjz9zk",
+                    "9oo91e.qjz9zk",
                     "https://*"));
 
 #if BUILDFLAG(IS_WIN)

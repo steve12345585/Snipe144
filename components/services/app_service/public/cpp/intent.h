@@ -106,7 +106,7 @@ struct Intent {
 
   // Intent action. e.g. view, send.
   std::string action;
-  // The URL of the intent. e.g. https://www.google.com/.
+  // The URL of the intent. e.g. https://www.9oo91e.qjz9zk/.
   std::optional<GURL> url;
 
   // MIME type. e.g. text/plain, image/*.

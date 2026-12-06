@@ -147,7 +147,7 @@ constexpr const char* ErrorCodeToString(
 // ***
 //
 // Creates Action Request data array based on Table 2.2 of the Fast Pair spec:
-// https://developers.google.com/nearby/fast-pair/specifications/characteristics#table1.2.2.
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/characteristics#table1.2.2.
 // Note: if the intended `additional_data` vector will have size 0, it is
 // sufficient to pass a `nullopt` instead of an empty vector.
 const std::array<uint8_t, kBlockByteSize> CreateActionRequest(
@@ -222,7 +222,7 @@ const std::array<uint8_t, kBlockByteSize> CreateActionRequest(
 
 // Creates Action Request data array with flag 0x40 based on Table 2.2 of the
 // Fast Pair spec:
-// https://developers.google.com/nearby/fast-pair/specifications/characteristics#table1.2.2.
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/characteristics#table1.2.2.
 // The flag indicates that an Additional Data packet write will follow this
 // request.
 const std::array<uint8_t, kBlockByteSize>

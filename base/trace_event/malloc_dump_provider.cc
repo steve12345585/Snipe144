@@ -173,7 +173,7 @@ void ReportAppleAllocStats(size_t* total_virtual_size,
   // peak size. This is not very useful, so we just use stats.size_in_use for
   // resident_size, even though it's an underestimate and fails to account for
   // fragmentation. See
-  // https://bugs.chromium.org/p/chromium/issues/detail?id=695263#c1.
+  // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=695263#c1.
   *resident_size += stats.size_in_use;
 }
 #endif
@@ -198,7 +198,7 @@ void ReportMallinfoStats(ProcessMemoryDump* pmd,
 #undef MALLINFO2_FOUND_IN_LIBC
   // In case of Android's jemalloc |arena| is 0 and the outer pages size is
   // reported by |hblkhd|. In case of dlmalloc the total is given by
-  // |arena| + |hblkhd|. For more details see link: http://goo.gl/fMR8lF.
+  // |arena| + |hblkhd|. For more details see link: http://goo.gl.qjz9zk.qjz9zk/fMR8lF.
   *total_virtual_size += checked_cast<size_t>(info.arena + info.hblkhd);
   size_t total_allocated_size = checked_cast<size_t>(info.uordblks);
   *resident_size += total_allocated_size;

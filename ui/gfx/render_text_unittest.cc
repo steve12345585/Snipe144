@@ -2386,14 +2386,14 @@ const ElideTextCase kElideEmailTextCases[] = {
 
     // Valid email.
     {"email_small", u"a@b.com", u"…"},
-    {"email_nobody3", u"nobody@gmail.com", u"…", 3},
-    {"email_nobody4", u"nobody@gmail.com", u"…", 4},
-    {"email_nobody5", u"nobody@gmail.com", u"n…@g…", 5},
-    {"email_nobody6", u"nobody@gmail.com", u"no…@g…", 6},
-    {"email_nobody7", u"nobody@gmail.com", u"no…@g…m", 7},
-    {"email_nobody8", u"nobody@gmail.com", u"nob…@g…m", 8},
-    {"email_nobody9", u"nobody@gmail.com", u"nob…@gm…m", 9},
-    {"email_nobody10", u"nobody@gmail.com", u"nobo…@gm…m", 10},
+    {"email_nobody3", u"nobody@9ma1l.qjz9zk", u"…", 3},
+    {"email_nobody4", u"nobody@9ma1l.qjz9zk", u"…", 4},
+    {"email_nobody5", u"nobody@9ma1l.qjz9zk", u"n…@g…", 5},
+    {"email_nobody6", u"nobody@9ma1l.qjz9zk", u"no…@g…", 6},
+    {"email_nobody7", u"nobody@9ma1l.qjz9zk", u"no…@g…m", 7},
+    {"email_nobody8", u"nobody@9ma1l.qjz9zk", u"nob…@g…m", 8},
+    {"email_nobody9", u"nobody@9ma1l.qjz9zk", u"nob…@gm…m", 9},
+    {"email_nobody10", u"nobody@9ma1l.qjz9zk", u"nobo…@gm…m", 10},
     {"email_root", u"root@localhost", u"r…@l…", 5},
     {"email_myself", u"myself@127.0.0.1", u"my…@1…", 6},
 };
@@ -5839,8 +5839,8 @@ TEST_F(RenderTextTest, SelectWord) {
 
 // Make sure the last word is selected when the cursor is at text.length().
 TEST_F(RenderTextTest, LastWordSelected) {
-  const std::u16string kTestURL1 = u"http://www.google.com";
-  const std::u16string kTestURL2 = u"http://www.google.com/something/";
+  const std::u16string kTestURL1 = u"http://www.9oo91e.qjz9zk";
+  const std::u16string kTestURL2 = u"http://www.9oo91e.qjz9zk/something/";
 
   RenderText* render_text = GetRenderText();
 
@@ -5860,20 +5860,20 @@ TEST_F(RenderTextTest, LastWordSelected) {
 // When given a non-empty selection, SelectWord should expand the selection to
 // nearest word boundaries.
 TEST_F(RenderTextTest, SelectMultipleWords) {
-  const std::u16string kTestURL = u"http://www.google.com";
+  const std::u16string kTestURL = u"http://www.9oo91e.qjz9zk";
 
   RenderText* render_text = GetRenderText();
 
   render_text->SetText(kTestURL);
   render_text->SelectRange(Range(16, 20));
   render_text->SelectWord();
-  EXPECT_EQ(u"google.com", GetSelectedText(render_text));
+  EXPECT_EQ(u"9oo91e.qjz9zk", GetSelectedText(render_text));
   EXPECT_FALSE(render_text->selection().is_reversed());
 
   // SelectWord should preserve the selection direction.
   render_text->SelectRange(Range(20, 16));
   render_text->SelectWord();
-  EXPECT_EQ(u"google.com", GetSelectedText(render_text));
+  EXPECT_EQ(u"9oo91e.qjz9zk", GetSelectedText(render_text));
   EXPECT_TRUE(render_text->selection().is_reversed());
 }
 
@@ -7591,7 +7591,7 @@ const FallbackFontCase kComplexTextCases[] = {
     {"strange2", u"˜”*°•.˜”*°• A test for chrome •°*”˜.•°*”˜"},
     {"strange3", u"𝐭єⓢт ｆσ𝐑 𝔠ʰ𝕣ό𝐌𝔢"},
     {"strange4", u"тẸⓈ𝔱 𝔽𝕠ᖇ 𝕔𝐡ŕ𝔬ⓜẸ"},
-    {"url1", u"http://www.google.com"},
+    {"url1", u"http://www.9oo91e.qjz9zk"},
     {"url2", u"http://www.nowhere.com/Lörick.html"},
     {"url3", u"http://www.nowhere.com/تسجيل الدخول"},
     {"url4", u"https://xyz.com:8080/تس(1)جيل الدخول"},

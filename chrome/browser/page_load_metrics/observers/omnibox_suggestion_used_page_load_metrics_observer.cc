@@ -55,7 +55,7 @@ OmniboxSuggestionUsedMetricsObserver::OnPrerenderStart(
   // Omnibox.SuggestionUsed.URL.NavigationToFirstContentfulPaint.
   //
   // For more details, see
-  // https://docs.google.com/document/d/10FNXtDdWdEA79VTI45VbmHjkFm0OYujZ8wT-etbah4I/edit?resourcekey=0-_w_JjHBzSLWWaniuNxXqFQ
+  // https://docs.9oo91e.qjz9zk/document/d/10FNXtDdWdEA79VTI45VbmHjkFm0OYujZ8wT-etbah4I/edit?resourcekey=0-_w_JjHBzSLWWaniuNxXqFQ
   return STOP_OBSERVING;
 }
 

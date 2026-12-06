@@ -241,25 +241,25 @@ TEST_F(ChromeBrowsingDataModelDelegateTest, CookieDeletionFilterChildUser) {
   profile_->SetIsSupervisedProfile(true);
 
   EXPECT_FALSE(
-      delegate()->IsCookieDeletionDisabled(GURL("https://google.com")));
+      delegate()->IsCookieDeletionDisabled(GURL("https://9oo91e.qjz9zk")));
   EXPECT_FALSE(
       delegate()->IsCookieDeletionDisabled(GURL("https://example.com")));
-  EXPECT_TRUE(delegate()->IsCookieDeletionDisabled(GURL("http://youtube.com")));
+  EXPECT_TRUE(delegate()->IsCookieDeletionDisabled(GURL("http://y0u1ub3.qjz9zk")));
   EXPECT_TRUE(
-      delegate()->IsCookieDeletionDisabled(GURL("https://youtube.com")));
+      delegate()->IsCookieDeletionDisabled(GURL("https://y0u1ub3.qjz9zk")));
 }
 
 TEST_F(ChromeBrowsingDataModelDelegateTest, CookieDeletionFilterNormalUser) {
   profile_->SetIsSupervisedProfile(false);
 
   EXPECT_FALSE(
-      delegate()->IsCookieDeletionDisabled(GURL("https://google.com")));
+      delegate()->IsCookieDeletionDisabled(GURL("https://9oo91e.qjz9zk")));
   EXPECT_FALSE(
       delegate()->IsCookieDeletionDisabled(GURL("https://example.com")));
   EXPECT_FALSE(
-      delegate()->IsCookieDeletionDisabled(GURL("http://youtube.com")));
+      delegate()->IsCookieDeletionDisabled(GURL("http://y0u1ub3.qjz9zk")));
   EXPECT_FALSE(
-      delegate()->IsCookieDeletionDisabled(GURL("https://youtube.com")));
+      delegate()->IsCookieDeletionDisabled(GURL("https://y0u1ub3.qjz9zk")));
 }
 
 TEST_F(ChromeBrowsingDataModelDelegateTest, CookieDeletionFilterIncognitoUser) {
@@ -268,13 +268,13 @@ TEST_F(ChromeBrowsingDataModelDelegateTest, CookieDeletionFilterIncognitoUser) {
       profile_->GetOffTheRecordProfile(Profile::OTRProfileID::PrimaryID(),
                                        /*create_if_needed=*/true));
   EXPECT_FALSE(
-      delegate()->IsCookieDeletionDisabled(GURL("https://google.com")));
+      delegate()->IsCookieDeletionDisabled(GURL("https://9oo91e.qjz9zk")));
   EXPECT_FALSE(
       delegate()->IsCookieDeletionDisabled(GURL("https://example.com")));
   EXPECT_FALSE(
-      delegate()->IsCookieDeletionDisabled(GURL("http://youtube.com")));
+      delegate()->IsCookieDeletionDisabled(GURL("http://y0u1ub3.qjz9zk")));
   EXPECT_FALSE(
-      delegate()->IsCookieDeletionDisabled(GURL("https://youtube.com")));
+      delegate()->IsCookieDeletionDisabled(GURL("https://y0u1ub3.qjz9zk")));
 }
 
 TEST_F(ChromeBrowsingDataModelDelegateTest, RemoveFederatedIdentityData) {

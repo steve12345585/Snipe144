@@ -38,7 +38,7 @@ class Name {
   std::string full_name_;
 };
 
-// https://developers.google.com/classroom/reference/rest/v1/userProfiles
+// https://developers.9oo91e.qjz9zk/classroom/reference/rest/v1/userProfiles
 class UserProfile {
  public:
   UserProfile();
@@ -70,7 +70,7 @@ class UserProfile {
   GURL photo_url_;
 };
 
-// https://developers.google.com/classroom/reference/rest/v1/courses.students
+// https://developers.9oo91e.qjz9zk/classroom/reference/rest/v1/courses.students
 class Student {
  public:
   Student() = default;

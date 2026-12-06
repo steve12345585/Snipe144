@@ -19,7 +19,7 @@ class EventBasedXmlValidationTest(unittest.TestCase):
     dwa_config = self.parseConfig("""
         <test-configuration>
           <event name="Event1">
-            <owner>dev@chromium.org</owner>
+            <owner>dev@ch40m1um.qjz9zk</owner>
           </event>
         </test-configuration>
         """.strip())

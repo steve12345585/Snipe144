@@ -1186,7 +1186,7 @@ TEST_F(CustomizeChromePageHandlerTest, OpenChromeWebStore) {
   GURL url;
   EXPECT_CALL(mock_open_url_callback_, Run).Times(1).WillOnce(SaveArg<0>(&url));
   handler().OpenChromeWebStore();
-  ASSERT_EQ(GURL("https://chromewebstore.google.com/category/themes"), url);
+  ASSERT_EQ(GURL("https://chromewebstore.9oo91e.qjz9zk/category/themes"), url);
   histogram_tester().ExpectTotalCount("NewTabPage.ChromeWebStoreOpen", 1);
 
   ASSERT_EQ(
@@ -1200,7 +1200,7 @@ TEST_F(CustomizeChromePageHandlerTest, OpenThirdPartyThemePage) {
   GURL url;
   EXPECT_CALL(mock_open_url_callback_, Run).Times(1).WillOnce(SaveArg<0>(&url));
   handler().OpenThirdPartyThemePage("foo");
-  ASSERT_EQ(GURL("https://chromewebstore.google.com/detail/foo"), url);
+  ASSERT_EQ(GURL("https://chromewebstore.9oo91e.qjz9zk/detail/foo"), url);
   histogram_tester().ExpectTotalCount("NewTabPage.ChromeWebStoreOpen", 1);
   ASSERT_EQ(
       histogram_tester().GetBucketCount("NewTabPage.ChromeWebStoreOpen",
@@ -1216,7 +1216,7 @@ TEST_F(CustomizeChromePageHandlerTest, OpenChromeWebStoreCategoryPage) {
       side_panel::mojom::ChromeWebStoreCategory::kWorkflowPlanning);
 
   ASSERT_EQ(
-      GURL("https://chromewebstore.google.com/category/extensions/"
+      GURL("https://chromewebstore.9oo91e.qjz9zk/category/extensions/"
            "productivity/workflow?utm_source=chromeSidebarExtensionCards"),
       url);
   histogram_tester().ExpectTotalCount("NewTabPage.ChromeWebStoreOpen", 1);
@@ -1233,7 +1233,7 @@ TEST_F(CustomizeChromePageHandlerTest, OpenChromeWebStoreCollectionPage) {
   EXPECT_CALL(mock_open_url_callback_, Run).Times(1).WillOnce(SaveArg<0>(&url));
   handler().OpenChromeWebStoreCollectionPage(
       side_panel::mojom::ChromeWebStoreCollection::kWritingEssentials);
-  ASSERT_EQ(GURL("https://chromewebstore.google.com/collection/"
+  ASSERT_EQ(GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                  "writing_essentials?utm_source=chromeSidebarExtensionCards"),
             url);
   histogram_tester().ExpectTotalCount("NewTabPage.ChromeWebStoreOpen", 1);
@@ -1259,7 +1259,7 @@ TEST_F(CustomizeChromePageHandlerTest, OpenChromeWebStoreHomePage) {
   handler().OpenChromeWebStoreHomePage();
   ASSERT_EQ(
       GURL("https://"
-           "chromewebstore.google.com/?utm_source=chromeSidebarExtensionCards"),
+           "chromewebstore.9oo91e.qjz9zk/?utm_source=chromeSidebarExtensionCards"),
       url);
   histogram_tester().ExpectTotalCount("NewTabPage.ChromeWebStoreOpen", 1);
 

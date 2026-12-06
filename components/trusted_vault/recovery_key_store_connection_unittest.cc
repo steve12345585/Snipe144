@@ -71,13 +71,13 @@ constexpr std::string_view kVaultHandle2 = "vault-handle-2";
 class RecoveryKeyStoreConnectionImplTest : public testing::Test {
  protected:
   static constexpr char kUpdateVaultUrl[] =
-      "https://cryptauthvault.googleapis.com/v1/vaults/0?alt=proto";
+      "https://cryptauthvault.9oo91eapis.qjz9zk/v1/vaults/0?alt=proto";
   static constexpr char kListVaultsUrl[] =
-      "https://cryptauthvault.googleapis.com/v1/vaults";
+      "https://cryptauthvault.9oo91eapis.qjz9zk/v1/vaults";
   static constexpr char kRecoveryKeyStoreCertFileUrl[] =
-      "https://www.gstatic.com/cryptauthvault/v0/cert.xml";
+      "https://www.95tat1c.qjz9zk/cryptauthvault/v0/cert.xml";
   static constexpr char kRecoveryKeyStoreSigFileUrl[] =
-      "https://www.gstatic.com/cryptauthvault/v0/cert.sig.xml";
+      "https://www.95tat1c.qjz9zk/cryptauthvault/v0/cert.sig.xml";
 
   RecoveryKeyStoreConnectionImplTest() {
     clock_.SetNow(test_certs::kValidCertificateDate);

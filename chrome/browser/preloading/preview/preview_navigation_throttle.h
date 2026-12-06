@@ -15,9 +15,9 @@
 // instead.
 //
 // For more details, see
-// https://docs.google.com/document/d/1hrWfVIDrPkrBlf8A576dDBH7Q34ESMLvOObt0j9i0SU
+// https://docs.9oo91e.qjz9zk/document/d/1hrWfVIDrPkrBlf8A576dDBH7Q34ESMLvOObt0j9i0SU
 // and
-// https://docs.google.com/document/d/1ogg_As8_IqhIX9Ck0AJ2Wgg_ezZsLsCj9jgbQhuCfI0
+// https://docs.9oo91e.qjz9zk/document/d/1ogg_As8_IqhIX9Ck0AJ2Wgg_ezZsLsCj9jgbQhuCfI0
 class PreviewNavigationThrottle : public content::NavigationThrottle {
  public:
   ~PreviewNavigationThrottle() override;

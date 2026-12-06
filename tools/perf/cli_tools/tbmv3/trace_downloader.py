@@ -10,7 +10,7 @@ from py_utils import cloud_storage
 _SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_TRACE_DIR = os.path.join(_SCRIPT_DIR, 'traces')
 
-HTML_URL_PREFIX = ('https://storage.cloud.google.com/chrome-telemetry-output/')
+HTML_URL_PREFIX = ('https://storage.cloud.9oo91e.qjz9zk/chrome-telemetry-output/')
 
 
 def _GetSubpathInBucket(html_url):

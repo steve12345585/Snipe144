@@ -30,7 +30,7 @@ enum class SystemWebAppType {
   // platform introduction (Google internal) at: http://go/system-web-apps.
   //
   // Source: //ash/webui/sample_system_web_app_ui/
-  // Contact: dominicshulz@google.com, ortuno@chromium.org
+  // Contact: dominicshulz@9oo91e.qjz9zk, ortuno@ch40m1um.qjz9zk
   SAMPLE = 3,
 
   SETTINGS = 4,
@@ -53,7 +53,7 @@ enum class SystemWebAppType {
   // You can find information about this SWA at: http://go/shimless-ux.
   //
   // Source: //ash/webui/shimless_rma/
-  // Contact: cros-device-enablement@google.com
+  // Contact: cros-device-enablement@9oo91e.qjz9zk
   SHIMLESS_RMA = 17,
 
   // A System Web App that launches on Demo Mode startup, to display animated
@@ -63,14 +63,14 @@ enum class SystemWebAppType {
   // b/components/812312
   //
   // Source: //ash/webui/demo_mode_app_ui/
-  // Contact: cros-demo-mode-eng@google.com
+  // Contact: cros-demo-mode-eng@9oo91e.qjz9zk
   DEMO_MODE = 18,
 
   // OS FEEDBACK is a SWA that provides step by step guides to submit a
   // feedback report on Chrome OS.
   //
   // Source: //ash/webui/os_feedback_ui
-  // contact: cros-device-enablement@google.com
+  // contact: cros-device-enablement@9oo91e.qjz9zk
   OS_FEEDBACK = 19,
 
   // Projector aka Screencast (go/projector-player-dd) aims to make it simple
@@ -80,7 +80,7 @@ enum class SystemWebAppType {
   // home.
   //
   // Source: //ash/webui/projector_app/
-  // Contact: cros-projector@google.com
+  // Contact: cros-projector@9oo91e.qjz9zk
   // Buganizer component: b/components/1080013
   // This app is only included in Chrome-branded builds. Non-official builds
   // will have a mock page.
@@ -93,13 +93,13 @@ enum class SystemWebAppType {
   // firmwares in one place.
   // You can find information about this SWA at: http://go/fwupd-app.
   // Source: //ash/webui/firmware_update/
-  // Contact: cros-device-enablement@google.com
+  // Contact: cros-device-enablement@9oo91e.qjz9zk
   FIRMWARE_UPDATE = 22,
 
   // OsFlags is called by Lacros to show the chrome://flags page as
   // applications to the user. Note that this page is accessible to the user
   // as os://flags through search.
-  // contact: skuhne@google.com
+  // contact: skuhne@9oo91e.qjz9zk
   OS_FLAGS = 23,
 
   // FaceML was deprecated.
@@ -108,40 +108,40 @@ enum class SystemWebAppType {
   // VC Background allows users to control webcam settings, including blur and
   // background image.
   // Source: //ash/webui/vc_background_ui/
-  // Contact: assistive-eng@google.com
+  // Contact: assistive-eng@9oo91e.qjz9zk
   VC_BACKGROUND = 25,
 
   // CrOS implementation of the print preview surface.
   // Source: //ash/webui/print_preview_cros/
-  // Contact: cros-device-enablement@google.com
+  // Contact: cros-device-enablement@9oo91e.qjz9zk
   PRINT_PREVIEW_CROS = 26,
 
   // Boca implementation.
   // Source: //ash/webui/boca_ui/
-  // Contact: cros-edu-eng@google.com
+  // Contact: cros-edu-eng@9oo91e.qjz9zk
   BOCA = 27,
 
   // Mall is an app for finding and installing other apps.
   // Source: //ash/webui/mall/
-  // Contact: crosdev-commerce-eng@google.com
+  // Contact: crosdev-commerce-eng@9oo91e.qjz9zk
   MALL = 28,
 
   // CrOS SWA that performs a soft reset for the users.
   // Source: //ash/webui/sanitize_ui/
-  // Contact: behnoodm@google.com
-  // Contact: cryptohome-core@google.com
+  // Contact: behnoodm@9oo91e.qjz9zk
+  // Contact: cryptohome-core@9oo91e.qjz9zk
   OS_SANITIZE = 29,
 
   // Recorder app for ChromeOS.
   //
   // Source: //ash/webui/recorder_app_ui/
-  // Contact: chromeos-recorder-app@google.com
+  // Contact: chromeos-recorder-app@9oo91e.qjz9zk
   RECORDER = 30,
 
   // Graduation app for ChromeOS EDU users.
   //
   // Source: //ash/webui/graduation_ui/
-  // Contact: cros-families-eng@google.com
+  // Contact: cros-families-eng@9oo91e.qjz9zk
   GRADUATION = 31,
 
   // When adding a new System App, remember to:

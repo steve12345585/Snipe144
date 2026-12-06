@@ -51,7 +51,7 @@ namespace {
 // Verify kPACScript is installed as the PAC script.
 void VerifyProxyScript(Browser* browser) {
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser, GURL("https://google.com")));
+      ui_test_utils::NavigateToURL(browser, GURL("https://9oo91e.qjz9zk")));
 
   // Verify we get the ERR_PROXY_CONNECTION_FAILED screen.
   EXPECT_EQ(true, content::EvalJs(
@@ -130,7 +130,7 @@ IN_PROC_BROWSER_TEST_F(ProxyBrowserTest, BasicAuthWSConnect) {
 }
 
 // Fetches a PAC script via an http:// URL, and ensures that requests to
-// https://www.google.com fail with ERR_PROXY_CONNECTION_FAILED (by virtue of
+// https://www.9oo91e.qjz9zk fail with ERR_PROXY_CONNECTION_FAILED (by virtue of
 // PAC file having selected a non-existent PROXY server).
 class BaseHttpProxyScriptBrowserTest : public InProcessBrowserTest {
  public:
@@ -162,7 +162,7 @@ class BaseHttpProxyScriptBrowserTest : public InProcessBrowserTest {
 };
 
 // Tests the use of a PAC script that rejects requests to
-// https://www.google.com/
+// https://www.9oo91e.qjz9zk/
 class HttpProxyScriptBrowserTest : public BaseHttpProxyScriptBrowserTest {
  public:
   HttpProxyScriptBrowserTest() = default;
@@ -224,7 +224,7 @@ IN_PROC_BROWSER_TEST_F(WPADHttpProxyScriptBrowserTest, Verify) {
 #endif  // BUILDFLAG(IS_CHROMEOS)
 
 // Tests the use of a PAC script that rejects requests to
-// https://www.google.com/ when myIpAddress() and myIpAddressEx() appear to be
+// https://www.9oo91e.qjz9zk/ when myIpAddress() and myIpAddressEx() appear to be
 // working.
 class MyIpAddressProxyScriptBrowserTest
     : public BaseHttpProxyScriptBrowserTest {

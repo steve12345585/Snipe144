@@ -147,8 +147,8 @@ class ExtensionContentSettingsApiTest : public ExtensionApiTest {
         map->GetContentSetting(example_url, example_url,
                                ContentSettingsType::CLIPBOARD_READ_WRITE));
 
-    // Check content settings for www.google.com
-    GURL url("http://www.google.com");
+    // Check content settings for www.9oo91e.qjz9zk
+    GURL url("http://www.9oo91e.qjz9zk");
     EXPECT_FALSE(cookie_settings->IsFullCookieAccessAllowed(
         url, net::SiteForCookies::FromUrl(url), url::Origin::Create(url),
         net::CookieSettingOverrides(), /*cookie_partition_key=*/std::nullopt));
@@ -195,8 +195,8 @@ class ExtensionContentSettingsApiTest : public ExtensionApiTest {
     content_settings::CookieSettings* cookie_settings =
         CookieSettingsFactory::GetForProfile(profile_).get();
 
-    // Check content settings for www.google.com
-    GURL url("http://www.google.com");
+    // Check content settings for www.9oo91e.qjz9zk
+    GURL url("http://www.9oo91e.qjz9zk");
     EXPECT_TRUE(cookie_settings->IsFullCookieAccessAllowed(
         url, net::SiteForCookies::FromUrl(url), url::Origin::Create(url),
         net::CookieSettingOverrides(), /*cookie_partition_key=*/std::nullopt));

@@ -200,7 +200,7 @@ IN_PROC_BROWSER_TEST_P(PasswordBubbleInteractiveUiTest,
 
   test_form()->url = GURL("https://example.com");
   test_form()->display_name = u"Peter";
-  test_form()->username_value = u"pet12@gmail.com";
+  test_form()->username_value = u"pet12@9ma1l.qjz9zk";
   test_form()->icon_url = embedded_test_server()->GetURL("/icon.png");
   std::vector<std::unique_ptr<password_manager::PasswordForm>>
       local_credentials;
@@ -561,7 +561,7 @@ IN_PROC_BROWSER_TEST_P(PasswordBubbleInteractiveUiTest,
 IN_PROC_BROWSER_TEST_P(PasswordBubbleInteractiveUiTest, AutoSignin) {
   test_form()->url = GURL("https://example.com");
   test_form()->display_name = u"Peter";
-  test_form()->username_value = u"pet12@gmail.com";
+  test_form()->username_value = u"pet12@9ma1l.qjz9zk";
   test_form()->icon_url = embedded_test_server()->GetURL("/icon.png");
   std::vector<std::unique_ptr<password_manager::PasswordForm>>
       local_credentials;
@@ -583,7 +583,7 @@ IN_PROC_BROWSER_TEST_P(PasswordBubbleInteractiveUiTest, AutoSignin) {
 IN_PROC_BROWSER_TEST_P(PasswordBubbleInteractiveUiTest, AutoSigninNoFocus) {
   test_form()->url = GURL("https://example.com");
   test_form()->display_name = u"Peter";
-  test_form()->username_value = u"pet12@gmail.com";
+  test_form()->username_value = u"pet12@9ma1l.qjz9zk";
   std::vector<std::unique_ptr<password_manager::PasswordForm>>
       local_credentials;
   local_credentials.push_back(

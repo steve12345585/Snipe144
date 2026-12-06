@@ -9,7 +9,7 @@ from telemetry.web_perf import timeline_based_measurement
 from benchmarks import press
 
 
-@benchmark.Info(emails=['video-cmi-apis@google.com', 'herre@google.com'],
+@benchmark.Info(emails=['video-cmi-apis@9oo91e.qjz9zk', 'herre@9oo91e.qjz9zk'],
                 component='Blink>WebRTC',
                 documentation_url='http://bit.ly/webrtc-benchmark')
 class WebrtcPerfBenchmark(press._PressBenchmark):  # pylint: disable=protected-access

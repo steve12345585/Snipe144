@@ -173,7 +173,7 @@ ChromeEnterpriseRealTimeUrlLookupService::GetDMTokenString() const {
 
 GURL ChromeEnterpriseRealTimeUrlLookupService::GetRealTimeLookupUrl() const {
   return GetUrlOverride(is_command_line_switch_supported_)
-      .value_or(GURL("https://enterprise-safebrowsing.googleapis.com/"
+      .value_or(GURL("https://enterprise-safebrowsing.9oo91eapis.qjz9zk/"
                      "safebrowsing/clientreport/realtime"));
 }
 

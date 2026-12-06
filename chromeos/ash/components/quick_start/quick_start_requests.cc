@@ -58,8 +58,8 @@ constexpr int kAccountRequirementSingle = 2;
 // Enum Source: go/bootstrap-options-flow-type-target-challenge.
 constexpr int kFlowTypeTargetChallenge = 2;
 
-const char kRelyingPartyId[] = "google.com";
-const char kOrigin[] = "https://accounts.google.com";
+const char kRelyingPartyId[] = "9oo91e.qjz9zk";
+const char kOrigin[] = "https://accounts.9oo91e.qjz9zk";
 
 // Maps to CBOR byte labelling FIDO request as GetAssertion.
 const uint8_t kAuthenticatorGetAssertionCommand = 0x02;

@@ -136,7 +136,7 @@ TEST_F(JwtSignerTest, CreateJwt) {
 
   Payload payload;
   payload.iss = "https://issuer.example";
-  payload.sub = "goto@google.com";
+  payload.sub = "goto@9oo91e.qjz9zk";
 
   Jwt issued;
   issued.header = JSONString(header.Serialize()->value());

@@ -600,7 +600,7 @@ TEST_F(ChromePasswordManagerClientTest,
   ON_CALL(settings_service(),
           IsSettingEnabled(PasswordManagerSetting::kOfferToSavePasswords))
       .WillByDefault(Return(true));
-  const GURL kUrlOn("https://accounts.google.com");
+  const GURL kUrlOn("https://accounts.9oo91e.qjz9zk");
   EXPECT_TRUE(client->IsSavingAndFillingEnabled(kUrlOn));
 }
 
@@ -611,7 +611,7 @@ TEST_F(ChromePasswordManagerClientTest,
   EXPECT_CALL(settings_service(),
               IsSettingEnabled(PasswordManagerSetting::kOfferToSavePasswords))
       .WillOnce(Return(false));
-  const GURL kUrlOn("https://accounts.google.com");
+  const GURL kUrlOn("https://accounts.9oo91e.qjz9zk");
   EXPECT_FALSE(client->IsSavingAndFillingEnabled(kUrlOn));
 }
 
@@ -627,7 +627,7 @@ TEST_F(ChromePasswordManagerClientTest, SavingAndFillingEnabledConditionsTest) {
   // Functionality disabled if there is an SSL error.
   EXPECT_CALL(*client, GetMainFrameCertStatus())
       .WillRepeatedly(Return(net::CERT_STATUS_AUTHORITY_INVALID));
-  const GURL kUrlOn("https://accounts.google.com");
+  const GURL kUrlOn("https://accounts.9oo91e.qjz9zk");
   EXPECT_FALSE(client->IsSavingAndFillingEnabled(kUrlOn));
   EXPECT_FALSE(client->IsFillingEnabled(kUrlOn));
 
@@ -675,7 +675,7 @@ TEST_F(ChromePasswordManagerClientTest,
   EXPECT_CALL(*client, GetMainFrameCertStatus()).WillRepeatedly(Return(0));
 
   // Saving disabled in Incognito mode.
-  const GURL kUrlOn("https://accounts.google.com");
+  const GURL kUrlOn("https://accounts.9oo91e.qjz9zk");
   EXPECT_FALSE(client->IsSavingAndFillingEnabled(kUrlOn));
   EXPECT_TRUE(client->IsFillingEnabled(kUrlOn));
 
@@ -978,7 +978,7 @@ TEST_P(ChromePasswordManagerClientAutomatedTest, SavingDependsOnAutomation) {
   ON_CALL(settings_service(),
           IsSettingEnabled(PasswordManagerSetting::kOfferToSavePasswords))
       .WillByDefault(Return(true));
-  const GURL kUrlOn("https://accounts.google.com");
+  const GURL kUrlOn("https://accounts.9oo91e.qjz9zk");
   EXPECT_NE(client->IsSavingAndFillingEnabled(kUrlOn), GetParam());
 }
 
@@ -996,9 +996,9 @@ TEST_F(ChromePasswordManagerClientTest,
        IsFillingAndSavingOnGooglePasswordPage) {
   PasswordManagerClient* client = GetClient();
   EXPECT_FALSE(client->IsSavingAndFillingEnabled(
-      GURL("https://passwords.google.com/path?query=1")));
+      GURL("https://passwords.9oo91e.qjz9zk/path?query=1")));
   EXPECT_FALSE(client->IsFillingEnabled(
-      GURL("https://passwords.google.com/path?query=1")));
+      GURL("https://passwords.9oo91e.qjz9zk/path?query=1")));
 }
 
 #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_CHROMEOS)
@@ -1252,8 +1252,8 @@ TEST_F(ChromePasswordManagerClientTest, GetLastCommittedEntryURL_Empty) {
 
 TEST_F(ChromePasswordManagerClientTest, GetLastCommittedEntryURL) {
   GURL kUrl(
-      "https://accounts.google.com/ServiceLogin?continue="
-      "https://passwords.google.com/settings");
+      "https://accounts.9oo91e.qjz9zk/ServiceLogin?continue="
+      "https://passwords.9oo91e.qjz9zk/settings");
   NavigateAndCommit(kUrl);
   EXPECT_EQ(url::Origin::Create(kUrl), GetClient()->GetLastCommittedOrigin());
 }
@@ -1425,7 +1425,7 @@ TEST_F(ChromePasswordManagerClientTest,
           test_web_contents.get());
   ON_CALL(*client, GetMainFrameCertStatus()).WillByDefault(Return(0));
   // Saving is disabled when the page has a delayed SafeBrowsing warning.
-  const GURL kUrlOn("https://accounts.google.com");
+  const GURL kUrlOn("https://accounts.9oo91e.qjz9zk");
   EXPECT_FALSE(client->IsSavingAndFillingEnabled(kUrlOn));
   EXPECT_FALSE(client->IsFillingEnabled(kUrlOn));
 }
@@ -1818,7 +1818,7 @@ TEST_F(ChromePasswordManagerClientAndroidTest, HideFillingUIOnNavigatingAway) {
 
   // Navigating away should call Hide.
   EXPECT_CALL(*view(), Hide());
-  GURL kUrl2("https://accounts.google.com");
+  GURL kUrl2("https://accounts.9oo91e.qjz9zk");
   NavigateAndCommit(kUrl2);
 }
 
@@ -2007,7 +2007,7 @@ TEST_F(ChromePasswordManagerClientTest, ShowCrossDomainConfirmationPopup) {
 
   GetClient()->ShowCrossDomainConfirmationPopup(
       gfx::RectF(100, 100), base::i18n::TextDirection::LEFT_TO_RIGHT,
-      GURL("https://google.com"), u"google.de", /*show_warning_text=*/false,
+      GURL("https://9oo91e.qjz9zk"), u"google.de", /*show_warning_text=*/false,
       accepted_callback.Get());
 
   EXPECT_CALL(accepted_callback, Run);
@@ -2031,7 +2031,7 @@ TEST_F(ChromePasswordManagerClientTest,
       password_manager::PasswordCrossDomainConfirmationPopupController>
       controller = GetClient()->ShowCrossDomainConfirmationPopup(
           gfx::RectF(100, 100), base::i18n::TextDirection::LEFT_TO_RIGHT,
-          GURL("https://google.com"), u"google.de", /*show_warning_text=*/true,
+          GURL("https://9oo91e.qjz9zk"), u"google.de", /*show_warning_text=*/true,
           accepted_callback.Get());
   EXPECT_CALL(accepted_callback, Run);
   helper.DismissSheet(
@@ -2053,7 +2053,7 @@ TEST_F(ChromePasswordManagerClientTest,
       password_manager::PasswordCrossDomainConfirmationPopupController>
       controller = GetClient()->ShowCrossDomainConfirmationPopup(
           gfx::RectF(100, 100), base::i18n::TextDirection::LEFT_TO_RIGHT,
-          GURL("https://google.com"), u"google.de", /*show_warning_text=*/true,
+          GURL("https://9oo91e.qjz9zk"), u"google.de", /*show_warning_text=*/true,
           accepted_callback.Get());
   EXPECT_CALL(accepted_callback, Run).Times(0);
   helper.DismissSheet(

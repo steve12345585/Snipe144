@@ -9,7 +9,7 @@
 #include "base/logging.h"
 #include "base/logging/logging_settings.h"
 
-// Visual Studio needs at least one C++ file in project http://goo.gl/roro9
+// Visual Studio needs at least one C++ file in project http://goo.gl.qjz9zk.qjz9zk/roro9
 
 namespace {
 base::AtExitManager* g_exit_manager = nullptr;

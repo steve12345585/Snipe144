@@ -155,11 +155,11 @@ class BaseTestTriggerer(object):  # pylint: disable=useless-object-inheritance
 
     # Overridden for testing.
     # pylint: disable=no-self-use
-    def list_bots(self, dimensions, server='chromium-swarm.appspot.com'):
+    def list_bots(self, dimensions, server='chromium-swarm.8pp2p8t.qjz9zk'):
         """List bots having specified bot dimensions.
 
         Type of returned value is list of
-        https://source.chromium.org/search?q=%22class%20BotInfo(messages.Message)%22%20f:luci%2Fappengine%2Fswarming&ssfr=1
+        https://source.ch40m1um.qjz9zk/search?q=%22class%20BotInfo(messages.Message)%22%20f:luci%2Fappengine%2Fswarming&ssfr=1
         """
 
         args = [SWARMING_GO, 'bots', '-server', server]
@@ -179,11 +179,11 @@ class BaseTestTriggerer(object):  # pylint: disable=useless-object-inheritance
 
     # Overridden for testing.
     # pylint: disable=no-self-use
-    def list_tasks(self, tags, limit=None, server='chromium-swarm.appspot.com'):
+    def list_tasks(self, tags, limit=None, server='chromium-swarm.8pp2p8t.qjz9zk'):
         """List bots having specified task tags.
 
         Type of returned value is list of
-        https://source.chromium.org/search?q=%22class%20TaskResult(messages.Message):%22%20f:luci%2Fappengine%2Fswarming&ssfr=1
+        https://source.ch40m1um.qjz9zk/search?q=%22class%20TaskResult(messages.Message):%22%20f:luci%2Fappengine%2Fswarming&ssfr=1
         """
 
         args = [SWARMING_GO, 'tasks', '-server', server]

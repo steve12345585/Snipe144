@@ -21,7 +21,7 @@
 //   Objective-C types as normal.
 // - Do not use as a member variable in an Objective-C++ class where the header
 //   is included from C++ files. Use the pimpl idiom instead:
-//   https://chromium.googlesource.com/chromium/src/+/main/docs/mac/mixing_cpp_and_objc.md
+//   https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/mac/mixing_cpp_and_objc.md
 //
 // Use these wrappers only in the situation where C++ code is passing
 // Objective-C framework objects around, instead of using double-declaration.

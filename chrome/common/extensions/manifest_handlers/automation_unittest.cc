@@ -61,7 +61,7 @@ TEST_F(AutomationManifestTest, AsBooleanTrue) {
 
   EXPECT_TRUE(VerifyOnePermissionMessage(
       extension->permissions_data(),
-      "Read and change your data on www.google.com"));
+      "Read and change your data on www.9oo91e.qjz9zk"));
 
   const AutomationInfo* info = AutomationInfo::Get(extension.get());
   ASSERT_TRUE(info);
@@ -76,7 +76,7 @@ TEST_F(AutomationManifestTest, DesktopFalse) {
 
   EXPECT_TRUE(VerifyOnePermissionMessage(
       extension->permissions_data(),
-      "Read and change your data on www.google.com"));
+      "Read and change your data on www.9oo91e.qjz9zk"));
 
   const AutomationInfo* info = AutomationInfo::Get(extension.get());
   ASSERT_TRUE(info);

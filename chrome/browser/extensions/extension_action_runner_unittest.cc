@@ -210,7 +210,7 @@ TEST_F(ExtensionActionRunnerUnitTest, GrantTabPermissions) {
 
   const Extension* extension = AddExtension();
   EXPECT_EQ(0u, GetExecutionCountForExtension(extension->id()));
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
   RequestInjection(extension);
   EXPECT_TRUE(RequiresUserConsent(extension));
   EXPECT_TRUE(runner()->WantsToRun(extension));
@@ -230,7 +230,7 @@ TEST_F(ExtensionActionRunnerUnitTest, RequestPermissionAndExecute) {
   const Extension* extension = AddExtension();
   ASSERT_TRUE(extension);
 
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
 
   // Ensure that there aren't any executions pending.
   ASSERT_EQ(0u, GetExecutionCountForExtension(extension->id()));
@@ -260,13 +260,13 @@ TEST_F(ExtensionActionRunnerUnitTest, RequestPermissionAndExecute) {
   // and we shouldn't require user consent again.
   content::NavigationSimulator::Reload(web_contents());
   EXPECT_FALSE(RequiresUserConsent(extension));
-  NavigateAndCommit(GURL("https://www.google.com/foo"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/foo"));
   EXPECT_FALSE(RequiresUserConsent(extension));
-  NavigateAndCommit(GURL("https://www.google.com/bar"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/bar"));
   EXPECT_FALSE(RequiresUserConsent(extension));
 
   // Cross-origin navigations should clear permissions.
-  NavigateAndCommit(GURL("https://otherdomain.google.com"));
+  NavigateAndCommit(GURL("https://otherdomain.9oo91e.qjz9zk"));
   EXPECT_TRUE(RequiresUserConsent(extension));
 
   // Grant access.
@@ -286,7 +286,7 @@ TEST_F(ExtensionActionRunnerUnitTest, PendingInjectionsRemovedAtNavigation) {
   const Extension* extension = AddExtension();
   ASSERT_TRUE(extension);
 
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
 
   ASSERT_EQ(0u, GetExecutionCountForExtension(extension->id()));
 
@@ -316,7 +316,7 @@ TEST_F(ExtensionActionRunnerUnitTest, PendingInjectionsRemovedAtNavigation) {
 TEST_F(ExtensionActionRunnerUnitTest, MultiplePendingInjection) {
   const Extension* extension = AddExtension();
   ASSERT_TRUE(extension);
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
 
   ASSERT_EQ(0u, GetExecutionCountForExtension(extension->id()));
 
@@ -337,7 +337,7 @@ TEST_F(ExtensionActionRunnerUnitTest, MultiplePendingInjection) {
 
 TEST_F(ExtensionActionRunnerUnitTest, ActiveScriptsUseActiveTabPermissions) {
   const Extension* extension = AddExtension();
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
 
   ActiveTabPermissionGranter* active_tab_permission_granter =
       ActiveTabPermissionGranter::FromWebContents(web_contents());
@@ -354,9 +354,9 @@ TEST_F(ExtensionActionRunnerUnitTest, ActiveScriptsUseActiveTabPermissions) {
   // execute.
   content::NavigationSimulator::Reload(web_contents());
   EXPECT_FALSE(RequiresUserConsent(extension));
-  NavigateAndCommit(GURL("https://www.google.com/foo"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/foo"));
   EXPECT_FALSE(RequiresUserConsent(extension));
-  NavigateAndCommit(GURL("https://www.google.com/bar"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/bar"));
   EXPECT_FALSE(RequiresUserConsent(extension));
 
   // Navigating to a different origin will require user consent again.
@@ -364,7 +364,7 @@ TEST_F(ExtensionActionRunnerUnitTest, ActiveScriptsUseActiveTabPermissions) {
   EXPECT_TRUE(RequiresUserConsent(extension));
 
   // Back to the original origin should also re-require consent.
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
   EXPECT_TRUE(RequiresUserConsent(extension));
 
   RequestInjection(extension);
@@ -384,7 +384,7 @@ TEST_F(ExtensionActionRunnerUnitTest, ActiveScriptsCanHaveAllUrlsPref) {
   const Extension* extension = AddExtension();
   ASSERT_TRUE(extension);
 
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
   EXPECT_TRUE(RequiresUserConsent(extension));
 
   // Enable the extension on all urls.
@@ -409,7 +409,7 @@ TEST_F(ExtensionActionRunnerUnitTest, TestAlwaysRun) {
   const Extension* extension = AddExtension();
   ASSERT_TRUE(extension);
 
-  NavigateAndCommit(GURL("https://www.google.com/?gws_rd=ssl"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/?gws_rd=ssl"));
 
   // Ensure that there aren't any executions pending.
   ASSERT_EQ(0u, GetExecutionCountForExtension(extension->id()));
@@ -442,7 +442,7 @@ TEST_F(ExtensionActionRunnerUnitTest, TestAlwaysRun) {
   EXPECT_TRUE(RequiresUserConsent(extension));
 
   // We shouldn't need user permission upon returning to the original origin.
-  NavigateAndCommit(GURL("https://www.google.com/foo/bar"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/foo/bar"));
   EXPECT_FALSE(RequiresUserConsent(extension));
 
   // Reloading the extension should not clear any granted host permissions.
@@ -454,13 +454,13 @@ TEST_F(ExtensionActionRunnerUnitTest, TestAlwaysRun) {
   NavigateAndCommit(GURL("https://www.foo.com/bar"));
   EXPECT_TRUE(RequiresUserConsent(extension));
   // Different scheme...
-  NavigateAndCommit(GURL("http://www.google.com/foo/bar"));
+  NavigateAndCommit(GURL("http://www.9oo91e.qjz9zk/foo/bar"));
   EXPECT_TRUE(RequiresUserConsent(extension));
   // Different subdomain...
-  NavigateAndCommit(GURL("https://en.google.com/foo/bar"));
+  NavigateAndCommit(GURL("https://en.9oo91e.qjz9zk/foo/bar"));
   EXPECT_TRUE(RequiresUserConsent(extension));
   // Only the "always run" origin should be allowed to run without user consent.
-  NavigateAndCommit(GURL("https://www.google.com/foo/bar"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/foo/bar"));
   EXPECT_FALSE(RequiresUserConsent(extension));
 }
 

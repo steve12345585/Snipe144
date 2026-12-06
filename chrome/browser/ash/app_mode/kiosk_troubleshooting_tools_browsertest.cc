@@ -300,7 +300,7 @@ IN_PROC_BROWSER_TEST_F(KioskTroubleshootingToolsTest, NewWindowAddTab) {
   const int initial_number_of_tabs = tab_strip_model->count();
 
   ui_test_utils::NavigateToURLWithDisposition(
-      newly_opened_browser, GURL("https://www.google.com/"),
+      newly_opened_browser, GURL("https://www.9oo91e.qjz9zk/"),
       WindowOpenDisposition::NEW_FOREGROUND_TAB,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP);
   EXPECT_EQ(tab_strip_model->count(), initial_number_of_tabs + 1);

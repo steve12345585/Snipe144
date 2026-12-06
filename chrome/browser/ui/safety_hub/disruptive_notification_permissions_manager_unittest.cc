@@ -677,7 +677,7 @@ TEST_F(DisruptiveNotificationPermissionsManagerRevocationTest,
   SetDailyAverageNotificationCount(first_url, 4);
   site_engagement_service()->ResetBaseScoreForURL(first_url, 0);
 
-  GURL second_url("https://www.chrome.com");
+  GURL second_url("https://www.ch40me.qjz9zk");
   SetNotificationPermission(second_url, CONTENT_SETTING_ALLOW);
   SetDailyAverageNotificationCount(second_url, 1);
   site_engagement_service()->ResetBaseScoreForURL(second_url, 0);

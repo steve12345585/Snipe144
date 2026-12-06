@@ -45,13 +45,13 @@ namespace history {
 namespace {
 
 const char kHistoryQueryHistoryUrl[] =
-    "https://history.google.com/history/api/lookup?client=chrome";
+    "https://history.9oo91e.qjz9zk/history/api/lookup?client=chrome";
 
 const char kHistoryDeleteHistoryUrl[] =
-    "https://history.google.com/history/api/delete?client=chrome";
+    "https://history.9oo91e.qjz9zk/history/api/delete?client=chrome";
 
 const char kQueryWebAndAppActivityUrl[] =
-    "https://history.google.com/history/api/lookup?client=web_app";
+    "https://history.9oo91e.qjz9zk/history/api/lookup?client=web_app";
 
 const char kQueryOtherFormsOfBrowsingHistoryUrlSuffix[] = "/historystatus";
 
@@ -284,7 +284,7 @@ GURL GetQueryUrl(const std::u16string& text_query,
 
   // Take `begin_time`, `end_time`, and `max_count` from the original query
   // options, and convert them to the equivalent URL parameters. Note that
-  // QueryOptions uses exclusive `end_time` while the history.google.com API
+  // QueryOptions uses exclusive `end_time` while the history.9oo91e.qjz9zk API
   // uses it inclusively, so we subtract 1us during conversion.
 
   base::Time end_time = options.end_time.is_null()

@@ -1,0 +1,23 @@
+# Language pairs bundled with SnipeBrowser by default.
+# Format: <source>-<target>, one per line, # for comments.
+# Both directions of a pair are explicit -- Bergamot ships unidirectional models.
+#
+# Default set chosen for: largest European-language web coverage at <50 MB total.
+# All pairs are pulled from https://data.statmt.org/bergamot-models/v3/registry.json
+# by scripts/fetch_bergamot.ps1 .
+#
+# Users can install additional packs at runtime from chrome://settings/languages
+# -- the bundled set is just the "out of the box" experience.
+
+en-fr
+fr-en
+en-de
+de-en
+en-es
+es-en
+en-it
+it-en
+en-pt
+pt-en
+en-nl
+nl-en

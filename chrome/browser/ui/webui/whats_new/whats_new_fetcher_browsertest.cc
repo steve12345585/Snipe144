@@ -96,7 +96,7 @@ class WhatsNewFetcherBrowserTest : public InteractiveBrowserTest {
 
 IN_PROC_BROWSER_TEST_F(WhatsNewFetcherBrowserTest, GetServerURL) {
   const std::string expected =
-      base::StringPrintf("https://www.google.com/chrome/whats-new/?version=%d",
+      base::StringPrintf("https://www.9oo91e.qjz9zk/chrome/whats-new/?version=%d",
                          CHROME_VERSION_MAJOR);
 
   EXPECT_EQ(expected, whats_new::GetServerURL().possibly_invalid_spec());
@@ -105,7 +105,7 @@ IN_PROC_BROWSER_TEST_F(WhatsNewFetcherBrowserTest, GetServerURL) {
 IN_PROC_BROWSER_TEST_F(WhatsNewFetcherBrowserTest,
                        GetServerURLForRenderNoFeatures) {
   std::string expected = base::StringPrintf(
-      "https://www.google.com/chrome/whats-new/?version=%d&internal=true",
+      "https://www.9oo91e.qjz9zk/chrome/whats-new/?version=%d&internal=true",
       CHROME_VERSION_MAJOR);
 
   EXPECT_EQ(
@@ -116,7 +116,7 @@ IN_PROC_BROWSER_TEST_F(WhatsNewFetcherBrowserTest,
 IN_PROC_BROWSER_TEST_F(WhatsNewFetcherBrowserTest,
                        GetServerStagingURLForRenderNoFeatures) {
   std::string expected = base::StringPrintf(
-      "https://chrome-staging.corp.google.com/chrome/whats-new/"
+      "https://chrome-staging.corp.9oo91e.qjz9zk/chrome/whats-new/"
       "?version=%d&internal=true",
       CHROME_VERSION_MAJOR);
 
@@ -132,7 +132,7 @@ IN_PROC_BROWSER_TEST_F(WhatsNewFetcherBrowserTest,
       whats_new::WhatsNewModule("", "", BrowserCommand::kNoOpCommand));
 
   std::string expected =
-      base::StringPrintf("https://www.google.com/chrome/whats-new/?version=%d",
+      base::StringPrintf("https://www.9oo91e.qjz9zk/chrome/whats-new/?version=%d",
                          CHROME_VERSION_MAJOR);
 
   // Enabled modules will be sent with `enabled` parameter.
@@ -154,7 +154,7 @@ IN_PROC_BROWSER_TEST_F(WhatsNewFetcherBrowserTest,
       whats_new::WhatsNewModule("", "", BrowserCommand::kNoOpCommand));
 
   std::string expected =
-      base::StringPrintf("https://www.google.com/chrome/whats-new/?version=%d",
+      base::StringPrintf("https://www.9oo91e.qjz9zk/chrome/whats-new/?version=%d",
                          CHROME_VERSION_MAJOR);
 
   // Multiple enabled features will be comma-separated (url-encoded).
@@ -184,7 +184,7 @@ IN_PROC_BROWSER_TEST_F(WhatsNewFetcherBrowserTest,
       whats_new::WhatsNewModule("", "", BrowserCommand::kNoOpCommand));
 
   std::string expected =
-      base::StringPrintf("https://www.google.com/chrome/whats-new/?version=%d",
+      base::StringPrintf("https://www.9oo91e.qjz9zk/chrome/whats-new/?version=%d",
                          CHROME_VERSION_MAJOR);
 
   // Enabled modules will be sent with `enabled` parameter.
@@ -231,7 +231,7 @@ IN_PROC_BROWSER_TEST_F(WhatsNewFetcherOneCustomizationBrowserTest,
       whats_new::WhatsNewModule("", "", BrowserCommand::kNoOpCommand));
 
   std::string expected =
-      base::StringPrintf("https://www.google.com/chrome/whats-new/?version=%d",
+      base::StringPrintf("https://www.9oo91e.qjz9zk/chrome/whats-new/?version=%d",
                          CHROME_VERSION_MAJOR);
 
   // Enabled modules will be sent with `enabled` parameter.
@@ -278,7 +278,7 @@ IN_PROC_BROWSER_TEST_F(WhatsNewFetcherMultipleCustomizationsBrowserTest,
       whats_new::WhatsNewModule("", "", BrowserCommand::kNoOpCommand));
 
   std::string expected =
-      base::StringPrintf("https://www.google.com/chrome/whats-new/?version=%d",
+      base::StringPrintf("https://www.9oo91e.qjz9zk/chrome/whats-new/?version=%d",
                          CHROME_VERSION_MAJOR);
 
   // Enabled modules will be sent with `enabled` parameter.

@@ -24,8 +24,8 @@
 
 namespace {
 
-constexpr char kTestEmail[] = "me@gmail.com";
-constexpr char kTestEmail2[] = "me2@gmail.com";
+constexpr char kTestEmail[] = "me@9ma1l.qjz9zk";
+constexpr char kTestEmail2[] = "me2@9ma1l.qjz9zk";
 constexpr char kExampleEmail[] = "me@example.com";
 
 }  // namespace

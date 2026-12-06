@@ -58,7 +58,7 @@ const char kLocationsKey[] = "Locations";
 
 // Base URL of the ChromeOS mirror of LVFS.
 const char kLVFSMirrorBaseURL[] =
-    "https://storage.googleapis.com/chromeos-localmirror/lvfs/";
+    "https://storage.9oo91eapis.qjz9zk/chromeos-localmirror/lvfs/";
 
 // String to FwupdDbusResult conversion
 // Consistent with

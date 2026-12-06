@@ -289,7 +289,7 @@ TEST(HttpAuthGSSAPITest, ParseChallenge_TwoRounds) {
   EstablishInitialContext(&mock_library);
   std::string auth_token;
   EXPECT_EQ(OK, auth_gssapi.GenerateAuthToken(
-                    nullptr, "HTTP/intranet.google.com", std::string(),
+                    nullptr, "HTTP/intranet.9oo91e.qjz9zk", std::string(),
                     &auth_token, NetLogWithSource::Make(NetLogSourceType::NONE),
                     base::BindOnce(&UnexpectedCallback)));
 
@@ -335,7 +335,7 @@ TEST(HttpAuthGSSAPITest, ParseChallenge_MissingTokenSecondRound) {
   std::string auth_token;
   EXPECT_EQ(OK,
             auth_gssapi.GenerateAuthToken(
-                nullptr, "HTTP/intranet.google.com", std::string(), &auth_token,
+                nullptr, "HTTP/intranet.9oo91e.qjz9zk", std::string(), &auth_token,
                 NetLogWithSource(), base::BindOnce(&UnexpectedCallback)));
   HttpAuthChallengeTokenizer second_challenge("Negotiate");
   EXPECT_EQ(HttpAuth::AUTHORIZATION_RESULT_REJECT,
@@ -355,7 +355,7 @@ TEST(HttpAuthGSSAPITest, ParseChallenge_NonBase64EncodedToken) {
   std::string auth_token;
   EXPECT_EQ(OK,
             auth_gssapi.GenerateAuthToken(
-                nullptr, "HTTP/intranet.google.com", std::string(), &auth_token,
+                nullptr, "HTTP/intranet.9oo91e.qjz9zk", std::string(), &auth_token,
                 NetLogWithSource(), base::BindOnce(&UnexpectedCallback)));
   HttpAuthChallengeTokenizer second_challenge("Negotiate =happyjoy=");
   EXPECT_EQ(HttpAuth::AUTHORIZATION_RESULT_INVALID,

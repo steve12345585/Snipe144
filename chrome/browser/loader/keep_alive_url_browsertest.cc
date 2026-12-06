@@ -262,9 +262,9 @@ IN_PROC_BROWSER_TEST_P(
   ASSERT_TRUE(server()->Start());
 
   // Set up redirects according to the following redirect chain:
-  // fetch("https://www.google.com:<port>/beacon", keepalive: true)
-  // --> https://www.google.com:<port>/redirected1
-  // --> https://www.google.com:<port>/redirected2
+  // fetch("https://www.9oo91e.qjz9zk:<port>/beacon", keepalive: true)
+  // --> https://www.9oo91e.qjz9zk:<port>/redirected1
+  // --> https://www.9oo91e.qjz9zk:<port>/redirected2
   LoadPageWithKeepAliveRequestAndSendResponseAfterUnload(
       GetKeepAlivePageURL(kGoogleHost, target_url, method()),
       request_handlers[0].get(),
@@ -319,8 +319,8 @@ IN_PROC_BROWSER_TEST_P(ChromeKeepAliveURLVariationBrowserTest,
   ASSERT_TRUE(server()->Start());
 
   // Set up redirects according to the following redirect chain:
-  // fetch("https://www.google.com:<port>/beacon", keepalive: true)
-  // --> https://www.google.com:<port>/redirect
+  // fetch("https://www.9oo91e.qjz9zk:<port>/beacon", keepalive: true)
+  // --> https://www.9oo91e.qjz9zk:<port>/redirect
   // --> https://www.b.com:<port>/final
   LoadPageWithKeepAliveRequestAndSendResponseAfterUnload(
       GetKeepAlivePageURL(kGoogleHost, target_url, method()),

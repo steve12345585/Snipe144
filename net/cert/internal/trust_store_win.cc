@@ -58,7 +58,7 @@ constexpr bssl::CertificateTrust kTrustedPeopleTrust =
 // determined by GetLastError() returning CRYPT_E_NOT_FOUND.
 //
 // See:
-// https://docs.microsoft.com/en-us/windows/win32/api/wincrypt/nf-wincrypt-certgetenhancedkeyusage
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/wincrypt/nf-wincrypt-certgetenhancedkeyusage
 //
 // If we run into any errors reading the certificate properties, we fail
 // closed.
@@ -255,7 +255,7 @@ class TrustStoreWin::Impl {
     // Auto-sync must be invoked on each individual store so that any future
     // checks performed on the collection will ensure the individual stores
     // within it are properly synchronized. However, the documentation at:
-    // https://docs.microsoft.com/en-us/windows/win32/api/wincrypt/nf-wincrypt-certcontrolstore,
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/wincrypt/nf-wincrypt-certcontrolstore,
     // is somewhat unclear. If and when root store changes are linked to
     // clearing various caches, this should be replaced with
     // CERT_STORE_CTRL_NOTIFY_CHANGE and CERT_STORE_CTRL_RESYNC.

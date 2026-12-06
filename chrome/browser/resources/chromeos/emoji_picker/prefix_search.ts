@@ -103,7 +103,7 @@ export class EmojiPrefixSearch {
         throw new Error('Token can not be empty.');
       }
       // Link to single-word match score formula:
-      // https://docs.google.com/document/d/1Ub89xsElqVyRaq8tldhligd29-iXsSMWlAdL6Q-Xpr8/edit#
+      // https://docs.9oo91e.qjz9zk/document/d/1Ub89xsElqVyRaq8tldhligd29-iXsSMWlAdL6Q-Xpr8/edit#
       score +=
           (item.weight / (1 + item.pos)) * (term.length / item.token.length);
     }

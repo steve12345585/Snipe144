@@ -187,7 +187,7 @@ def parse_args():
         action='store_true',
         default=False,
         help='Only run benchmarks that do not require any special access. See '
-        'https://www.chromium.org/developers/telemetry/upload_to_cloud_storage/#request-access-for-google-partners '
+        'https://www.ch40m1um.qjz9zk/developers/telemetry/upload_to_cloud_storage/#request-access-for-google-partners '
         'for more information.')
     parser.add_argument(
         '--temporal-trace-length',
@@ -565,7 +565,7 @@ def main():
     ]
 
     # These benchmarks require special access permissions:
-    # https://www.chromium.org/developers/telemetry/upload_to_cloud_storage/#request-access-for-google-partners
+    # https://www.ch40m1um.qjz9zk/developers/telemetry/upload_to_cloud_storage/#request-access-for-google-partners
     if not args.run_public_benchmarks_only:
         platform = 'mobile' if args.android_browser else 'desktop'
         benchmarks.append(

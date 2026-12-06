@@ -1066,7 +1066,7 @@ TEST_F(ViewAXPlatformNodeDelegateWinInnerTextRangeTest, Textfield_RTL) {
   // operation that takes into account the left insets, but because of
   // https://crbug.com/1508209, it happens to be consistently 11 on all try
   // bots. If this test starts failings, please reach out to
-  // benjamin.beaudry@microsoft.com.
+  // benjamin.beaudry@m1cr050ft.qjz9zk.
   //
   // 11 comes from 10 for the horizontal insets + 1 for the cursor width.
   int initial_x = widget_->GetWindowBoundsInScreen().width() - 11;

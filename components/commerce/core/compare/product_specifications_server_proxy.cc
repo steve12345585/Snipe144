@@ -31,7 +31,7 @@ namespace commerce {
 namespace {
 
 const char kEndpointUrl[] =
-    "https://memex-pa.googleapis.com/v1/shopping/products:specifications";
+    "https://memex-pa.9oo91eapis.qjz9zk/v1/shopping/products:specifications";
 
 const char kAltTextKey[] = "alternativeText";
 const char kBuyingOptionsURLKey[] = "buyingOptionsUrl";
@@ -77,7 +77,7 @@ constexpr net::NetworkTrafficAnnotationTag kShoppingListTrafficAnnotation =
             "on the signed in account."
           internal {
             contacts {
-                email: "chrome-shopping@google.com"
+                email: "chrome-shopping@9oo91e.qjz9zk"
             }
           }
           destination: GOOGLE_OWNED_SERVICE

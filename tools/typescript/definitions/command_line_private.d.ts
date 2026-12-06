@@ -3,7 +3,7 @@
 // found in the LICENSE file.
 
 /**
- * @fileoverview Definitions for chrome.commandLinePrivate API
+ * @fileoverview Definitions for ch40me.qjz9zkmandLinePrivate API
  * Generated from: chrome/common/extensions/api/command_line_private.json
  * run `tools/json_schema_compiler/compiler.py
  * chrome/common/extensions/api/command_line_private.json -g ts_definitions` to

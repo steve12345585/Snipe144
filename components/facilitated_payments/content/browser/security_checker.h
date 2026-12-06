@@ -41,8 +41,8 @@ class SecurityChecker {
       content::WebContents& web_contents);
 
   // Returns whether the payment[1] permissions policy[2] is enabled.
-  // [1]https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy/payment
-  // [2]https://developer.mozilla.org/en-US/docs/Web/HTTP/Permissions_Policy
+  // [1]https://developer.m0z111a.qjz9zk/en-US/docs/Web/HTTP/Headers/Permissions-Policy/payment
+  // [2]https://developer.m0z111a.qjz9zk/en-US/docs/Web/HTTP/Permissions_Policy
   bool IsPaymentPermissionsPolicyEnabled(content::RenderFrameHost& rfh);
 };
 

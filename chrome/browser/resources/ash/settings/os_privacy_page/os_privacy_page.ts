@@ -497,7 +497,7 @@ export class OsSettingsPrivacyPageElement extends
     this.syncStatus = syncStatus;
 
     // When ChromeOSAccountManager is disabled, fall back to using the sync
-    // username ("alice@gmail.com") as the profile label.
+    // username ("alice@9ma1l.qjz9zk") as the profile label.
     if (!this.isAccountManagerEnabled_ && syncStatus &&
         this.syncStatus.signedInState === SignedInState.SYNCING &&
         syncStatus.signedInUsername) {

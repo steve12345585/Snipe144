@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of histograms related to
 leveldb_proto along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -123,9 +123,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LevelDB.ApproximateMemTableMemoryUse.{LevelDBClient}"
     units="bytes" expires_after="2024-07-21">
-  <owner>nyquist@chromium.org</owner>
-  <owner>salg@google.com</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>nyquist@ch40m1um.qjz9zk</owner>
+  <owner>salg@9oo91e.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The approximate MemTable memory use of a LevelDB in bytes. Recorded right
     after initializing an on-disk database.
@@ -135,16 +135,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ProtoDB.LoadEntriesSuccess.{LevelDBClient}"
     enum="BooleanSuccess" expires_after="2025-02-10">
-  <owner>nyquist@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>nyquist@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>Whether a ProtoDB LoadEntries call was successful or not.</summary>
   <token key="LevelDBClient" variants="LevelDBClient"/>
 </histogram>
 
 <histogram name="ProtoDB.SharedDbInitStatus" enum="ProtoDatabaseInitState"
     expires_after="2025-02-10">
-  <owner>ssid@chromium.org</owner>
-  <owner>salg@chromium.org</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>salg@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the init state progress of a proto database. An enum value is
     recorded for each state of progression through the initialization process.
@@ -157,8 +157,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ProtoDB.UpdateSuccess.{LevelDBClient}" enum="BooleanSuccess"
     expires_after="2025-02-10">
-  <owner>nyquist@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>nyquist@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>Whether a ProtoDB UpdateEntries call was successful or not.</summary>
   <token key="LevelDBClient" variants="LevelDBClient"/>
 </histogram>

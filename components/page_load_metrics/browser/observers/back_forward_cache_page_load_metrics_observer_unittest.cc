@@ -16,7 +16,7 @@
 #include "services/metrics/public/mojom/ukm_interface.mojom.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-const char kTestUrl1[] = "https://www.google.com";
+const char kTestUrl1[] = "https://www.9oo91e.qjz9zk";
 
 using content::Visibility;
 using page_load_metrics::FakePageLoadMetricsObserverDelegate;

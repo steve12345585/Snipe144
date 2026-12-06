@@ -86,10 +86,10 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "noahrose@google.com"
+              email: "noahrose@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chrome-updates-dev@chromium.org"
+              email: "chrome-updates-dev@ch40m1um.qjz9zk"
             }
           }
           last_reviewed: "2024-07-08"

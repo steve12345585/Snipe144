@@ -44,8 +44,8 @@ class ModelTest(unittest.TestCase):
     xml = """\
           <structured-metrics>
           <project name="ProjectOne">
-            <owner>test1@chromium.org</owner>
-            <owner>test2@chromium.org</owner>
+            <owner>test1@ch40m1um.qjz9zk</owner>
+            <owner>test2@ch40m1um.qjz9zk</owner>
             <id>none</id>
             <scope>profile</scope>
             <summary> Test project. </summary>
@@ -70,7 +70,7 @@ class ModelTest(unittest.TestCase):
           </project>
 
           <project name="ProjectTwo">
-            <owner>test@chromium.org</owner>
+            <owner>test@ch40m1um.qjz9zk</owner>
             <id>uma</id>
             <scope>device</scope>
             <summary> Test project. </summary>
@@ -89,9 +89,9 @@ class ModelTest(unittest.TestCase):
     self.assertEqual(len(data.projects), 2)
     project_one, project_two = data.projects
     self.assert_project(project_one, 'ProjectOne', 'none', 'Test project.',
-                        ('test1@chromium.org', 'test2@chromium.org'), 65)
+                        ('test1@ch40m1um.qjz9zk', 'test2@ch40m1um.qjz9zk'), 65)
     self.assert_project(project_two, 'ProjectTwo', 'uma', 'Test project.',
-                        ('test@chromium.org', ),
+                        ('test@ch40m1um.qjz9zk', ),
                         model.DEFAULT_KEY_ROTATION_PERIOD)
 
     self.assertEqual(len(project_one.events), 2)
@@ -150,7 +150,7 @@ class ModelTest(unittest.TestCase):
     self.assert_model_raises("""\
         <structured-metrics>
         <project name="MyProject">
-          <owner>test@chromium.org</owner>
+          <owner>test@ch40m1um.qjz9zk</owner>
           <summary> Test project. </summary>
           <event name="MyEvent">
             <summary> Test event. </summary>
@@ -165,7 +165,7 @@ class ModelTest(unittest.TestCase):
     self.assert_model_raises("""\
         <structured-metrics>
         <project name="MyProject">
-          <owner>test@chromium.org</owner>
+          <owner>test@ch40m1um.qjz9zk</owner>
           <id>invalid value</id>
           <summary> Test project. </summary>
           <event name="MyEvent">
@@ -182,7 +182,7 @@ class ModelTest(unittest.TestCase):
     self.assert_model_raises("""\
         <structured-metrics>
         <project name="MyProject">
-          <owner>test@chromium.org</owner>
+          <owner>test@ch40m1um.qjz9zk</owner>
           <id>none</id>
           <summary> Test project. </summary>
           <event name="MyEvent">
@@ -198,7 +198,7 @@ class ModelTest(unittest.TestCase):
     self.assert_model_raises("""\
         <structured-metrics>
         <project name="MyProject">
-          <owner>test@chromium.org</owner>
+          <owner>test@ch40m1um.qjz9zk</owner>
           <id>none</id>
           <summary> Test project. </summary>
           <event name="MyEvent">
@@ -214,7 +214,7 @@ class ModelTest(unittest.TestCase):
     self.assert_model_raises("""\
         <structured-metrics>
         <project name="MyProject">
-          <owner>test@chromium.org</owner>
+          <owner>test@ch40m1um.qjz9zk</owner>
           <id>none</id>
           <summary> Test project. </summary>
           <summary> Test project. </summary>
@@ -305,7 +305,7 @@ class ModelTest(unittest.TestCase):
         <project name="project">
         <id>uma</id>
         <summary> Test project. </summary>
-        <owner>test@chromium.org</owner>
+        <owner>test@ch40m1um.qjz9zk</owner>
         <key-rotation>NaN123</key-rotation>
         <event name="EventThree">
           <summary> Test event. </summary>

@@ -30,7 +30,7 @@
 
 namespace {
 
-constexpr char kGoogleHomepageUrl[] = "www.google.com";
+constexpr char kGoogleHomepageUrl[] = "www.9oo91e.qjz9zk";
 constexpr char kNonGoogleHomepageUrl[] = "www.example.com";
 
 std::unique_ptr<net::test_server::HttpResponse> RequestHandler(

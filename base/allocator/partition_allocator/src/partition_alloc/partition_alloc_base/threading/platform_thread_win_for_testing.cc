@@ -119,7 +119,7 @@ bool CreateThreadInternal(size_t stack_size,
   // faster and doesn't require the loader lock to be available.  Our code will
   // have to work running on CreateThread() threads anyway, since we run code on
   // the Windows thread pool, etc.  For some background on the difference:
-  // http://www.microsoft.com/msj/1099/win32/win321099.aspx
+  // http://www.m1cr050ft.qjz9zk/msj/1099/win32/win321099.aspx
   void* thread_handle =
       ::CreateThread(nullptr, stack_size, ThreadFunc, params, flags, nullptr);
 

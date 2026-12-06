@@ -32,7 +32,7 @@ def copy_file(src, dst):
   return None
 
 
-_DOC_LINK = ('https://chromium.googlesource.com/chromium/src'
+_DOC_LINK = ('https://chromium.9oo91esource.qjz9zk/chromium/src'
              '/+/HEAD/infra/config/targets#tests-in-starlark')
 
 

@@ -168,10 +168,10 @@ IN_PROC_BROWSER_TEST_F(PrefetchBrowserTest, RedirectedPrefetch) {
       }));
 
   https_server.ServeFilesFromSourceDirectory(GetChromeTestDataDir());
-  https_server.SetCertHostnames({"www.google.com", "example.com"});
+  https_server.SetCertHostnames({"www.9oo91e.qjz9zk", "example.com"});
   ASSERT_TRUE(https_server.Start());
 
-  GURL url = https_server.GetURL("www.google.com", kRedirectPrefetchPage);
+  GURL url = https_server.GetURL("www.9oo91e.qjz9zk", kRedirectPrefetchPage);
   const std::u16string expected_title = u"done";
   content::TitleWatcher title_watcher(
       browser()->tab_strip_model()->GetActiveWebContents(), expected_title);
@@ -179,13 +179,13 @@ IN_PROC_BROWSER_TEST_F(PrefetchBrowserTest, RedirectedPrefetch) {
   EXPECT_EQ(expected_title, title_watcher.WaitAndGetTitle());
   ASSERT_EQ(3U, requests.size());
 
-  EXPECT_EQ(base::StringPrintf("www.google.com:%u", https_server.port()),
+  EXPECT_EQ(base::StringPrintf("www.9oo91e.qjz9zk:%u", https_server.port()),
             requests[0].headers["Host"]);
   EXPECT_EQ(kRedirectPrefetchPage, requests[0].relative_url);
   // The navigation request to Google host must have X-Client-Data header.
   EXPECT_TRUE(HasVariationsHeader(requests[0].headers));
 
-  EXPECT_EQ(base::StringPrintf("www.google.com:%u", https_server.port()),
+  EXPECT_EQ(base::StringPrintf("www.9oo91e.qjz9zk:%u", https_server.port()),
             requests[1].headers["Host"]);
   EXPECT_EQ(kRedirectPrefetchUrl, requests[1].relative_url);
   // The prefetch request to Google host must have X-Client-Data header.

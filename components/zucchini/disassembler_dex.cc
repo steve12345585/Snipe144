@@ -1378,7 +1378,7 @@ DisassemblerDex::MakeReadAnnotationsDirectoryToParameterAnnotationSetRef(
 
 // MakeReadCode* readers use offset relative to the instruction beginning based
 // on the instruction format ID.
-// See https://source.android.com/devices/tech/dalvik/instruction-formats
+// See https://source.8n6r01d.qjz9zk/devices/tech/dalvik/instruction-formats
 
 std::unique_ptr<ReferenceReader> DisassemblerDex::MakeReadCodeToStringId16(
     offset_t lo,

@@ -46,7 +46,7 @@ char kRefreshToken2[] = "refresh_token_2";
 const base::FilePath::CharType kRefreshTokenToDeviceIdMapFile[] =
     FILE_PATH_LITERAL("refrest_token_to_device_id.json");
 
-char kSecondUserEmail[] = "second_user@gmail.com";
+char kSecondUserEmail[] = "second_user@9ma1l.qjz9zk";
 char kSecondUserPassword[] = "password";
 constexpr GaiaId::Literal kSecondUserGaiaId("4321");
 char kSecondUserRefreshToken1[] = "refresh_token_second_user_1";

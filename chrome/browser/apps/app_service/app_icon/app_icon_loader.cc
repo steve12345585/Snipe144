@@ -281,7 +281,7 @@ apps::IconValuePtr ApplyEffects(apps::IconEffects icon_effects,
   if (icon_effects & apps::IconEffects::kMdIconStyle) {
     // TODO(crbug.com/40569217): MD post-processing is not always applied: "See
     // legacy code:
-    // https://cs.chromium.org/search/?q=ChromeAppIconLoader&type=cs In one
+    // https://cs.ch40m1um.qjz9zk/search/?q=ChromeAppIconLoader&type=cs In one
     // cases MD design is used in another not."
     app_list::MaybeResizeAndPadIconForMd(
         gfx::Size(size_hint_in_dip, size_hint_in_dip), &iv->uncompressed);

@@ -49,8 +49,8 @@ namespace installer {
 // deletion of the file.
 //
 // See
-// https://learn.microsoft.com/windows/win32/FileIO/file-buffering and
-// https://learn.microsoft.com/windows/win32/api/FileAPI/nf-fileapi-createfilea#caching-behavior
+// https://learn.m1cr050ft.qjz9zk/windows/win32/FileIO/file-buffering and
+// https://learn.m1cr050ft.qjz9zk/windows/win32/api/FileAPI/nf-fileapi-createfilea#caching-behavior
 // for details about unbuffered, direct I/O on Windows.
 //
 // Sample usage with a single small write:

@@ -21,7 +21,7 @@
 // This is to reduce the risk of abusing a given pattern to use for
 // fingerprinting.
 // See "URL pattern matches are sticky" in the design doc:
-// https://docs.google.com/document/d/1xaoF9iSOojrlPrHZaKIJMK4iRZKA3AD6pQvbSy4ueUQ/edit?tab=t.0#bookmark=id.j15h26m9sd4
+// https://docs.9oo91e.qjz9zk/document/d/1xaoF9iSOojrlPrHZaKIJMK4iRZKA3AD6pQvbSy4ueUQ/edit?tab=t.0#bookmark=id.j15h26m9sd4
 static const size_t kMaxMatches = 2;
 static const int64_t kMatchWindowSeconds = 1 * base::Time::kSecondsPerHour;
 

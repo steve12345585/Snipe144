@@ -261,7 +261,7 @@ IN_PROC_BROWSER_TEST_F(SafeBrowsingPolicyTest,
           ->IsManaged());
   EXPECT_FALSE(prefs->HasPrefPath(prefs::kPasswordProtectionChangePasswordURL));
   EXPECT_TRUE(service->GetEnterpriseChangePasswordURL().DomainIs(
-      "accounts.google.com"));
+      "accounts.9oo91e.qjz9zk"));
 
   // Add change password URL to this enterprise policy .
   PolicyMap policies;
@@ -282,7 +282,7 @@ IN_PROC_BROWSER_TEST_F(SafeBrowsingPolicyTest,
   EXPECT_TRUE(prefs->FindPreference(prefs::kPasswordProtectionChangePasswordURL)
                   ->IsManaged());
   EXPECT_TRUE(service->GetEnterpriseChangePasswordURL().DomainIs(
-      "accounts.google.com"));
+      "accounts.9oo91e.qjz9zk"));
 }
 
 class MockPasswordProtectionService

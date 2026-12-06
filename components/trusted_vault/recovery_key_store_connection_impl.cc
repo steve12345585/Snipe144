@@ -34,17 +34,17 @@ namespace {
 
 // The "/0" suffix is required but ignored.
 constexpr char kUpdateVaultUrl[] =
-    "https://cryptauthvault.googleapis.com/v1/vaults/0";
+    "https://cryptauthvault.9oo91eapis.qjz9zk/v1/vaults/0";
 
 constexpr char kListVaultsUrl[] =
-    "https://cryptauthvault.googleapis.com/v1/"
+    "https://cryptauthvault.9oo91eapis.qjz9zk/v1/"
     "vaults?use_case=13&challenge_not_required=1";
 
 constexpr char kRecoveryKeyStoreCertFileUrl[] =
-    "https://www.gstatic.com/cryptauthvault/v0/cert.xml";
+    "https://www.95tat1c.qjz9zk/cryptauthvault/v0/cert.xml";
 
 constexpr char kRecoveryKeyStoreSigFileUrl[] =
-    "https://www.gstatic.com/cryptauthvault/v0/cert.sig.xml";
+    "https://www.95tat1c.qjz9zk/cryptauthvault/v0/cert.sig.xml";
 
 // The maximum number of bytes that will be downloaded from the above two URLs.
 constexpr size_t kMaxRecoveryKeyStoreCertFetchBodyBytes = 128 * 1024;
@@ -69,10 +69,10 @@ static constexpr net::NetworkTrafficAnnotationTag kCertXmlTrafficAnnotation =
         }
         internal {
           contacts {
-            email: "nsatragno@chromium.org"
+            email: "nsatragno@ch40m1um.qjz9zk"
           }
           contacts {
-            email: "chrome-webauthn@google.com"
+            email: "chrome-webauthn@9oo91e.qjz9zk"
           }
         }
       }

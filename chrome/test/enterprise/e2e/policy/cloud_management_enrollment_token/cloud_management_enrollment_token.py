@@ -16,7 +16,7 @@ from chrome_ent_test.infra.core import test
 @environment(file="../policy_test.asset.textpb")
 class CloudManagementEnrollmentTokenTest(ChromeEnterpriseTestCase):
   """Test the CloudManagementEnrollmentToken policy:
-  https://cloud.google.com/docs/chrome-enterprise/policies/?policy=CloudManagementEnrollmentToken."""
+  https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=CloudManagementEnrollmentToken."""
 
   @before_all
   def setup(self):
@@ -25,7 +25,7 @@ class CloudManagementEnrollmentTokenTest(ChromeEnterpriseTestCase):
 
   @test
   def test_browser_enrolled_prod(self):
-    # Domain: chromepizzatest.com / OrgUnit: CBCM-enrollment
+    # Domain: ch40mepizzatest.qjz9zk / OrgUnit: CBCM-enrollment
     path = "gs://%s/secrets/enrollToken" % self.gsbucket
     cmd = r'gsutil cat ' + path
     token = self.RunCommand(self.win_config['dc'], cmd).rstrip().decode()

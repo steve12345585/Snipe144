@@ -122,7 +122,7 @@ export class AccountManagerSettingsCardElement extends
       return '';
     }
     // Format: 'This account is managed by
-    //          <a target="_blank" href="chrome://management">google.com</a>'.
+    //          <a target="_blank" href="chrome://management">9oo91e.qjz9zk</a>'.
     // Where href will be set by <localized-link>.
     return this.i18nAdvanced('accountManagerManagementDescription', {
       substitutions: [

@@ -89,7 +89,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -122,7 +122,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -143,7 +143,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
                     "type": "cookie",
                     "name": "__Secure-1PSIDTS",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -181,7 +181,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -192,7 +192,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-Google-Cookie",
               "value": "secure-google-cookie-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -213,7 +213,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
                     "type": "cookie",
                     "name": "__Secure-1PSIDTS",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -231,7 +231,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
                     "type": "cookie",
                     "name": "__Secure-Google-Cookie",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -244,12 +244,12 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
       )";
   const OAuthMultiloginResult result = CreateOAuthMultiloginResult(raw_data);
 
-  const BoundSessionKey expected_key_1 = {.site = GURL("https://google.com"),
+  const BoundSessionKey expected_key_1 = {.site = GURL("https://9oo91e.qjz9zk"),
                                           .session_id = "id_1"};
   EXPECT_CALL(mock_bound_session_cookie_refresh_service(),
               StopCookieRotation(expected_key_1));
 
-  const BoundSessionKey expected_key_2 = {.site = GURL("https://google.com"),
+  const BoundSessionKey expected_key_2 = {.site = GURL("https://9oo91e.qjz9zk"),
                                           .session_id = "id_2"};
   EXPECT_CALL(mock_bound_session_cookie_refresh_service(),
               StopCookieRotation(expected_key_2));
@@ -280,7 +280,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -301,7 +301,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
                     "type": "cookie",
                     "name": "__Secure-1PSIDTS",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -318,7 +318,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
       )";
   const OAuthMultiloginResult result = CreateOAuthMultiloginResult(raw_data);
 
-  const BoundSessionKey expected_key = {.site = GURL("https://google.com"),
+  const BoundSessionKey expected_key = {.site = GURL("https://9oo91e.qjz9zk"),
                                         .session_id = "id"};
   EXPECT_CALL(mock_bound_session_cookie_refresh_service(),
               StopCookieRotation(expected_key));
@@ -342,7 +342,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -353,7 +353,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-Google-Cookie",
               "value": "secure-google-cookie-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -374,7 +374,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
                     "type": "cookie",
                     "name": "__Secure-1PSIDTS",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -405,7 +405,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
       )";
   const OAuthMultiloginResult result = CreateOAuthMultiloginResult(raw_data);
 
-  const BoundSessionKey expected_key = {.site = GURL("https://google.com"),
+  const BoundSessionKey expected_key = {.site = GURL("https://9oo91e.qjz9zk"),
                                         .session_id = "id_1"};
   EXPECT_CALL(mock_bound_session_cookie_refresh_service(),
               StopCookieRotation(expected_key));
@@ -432,7 +432,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -495,7 +495,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": true,
@@ -513,7 +513,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
                     "type": "cookie",
                     "name": "__Secure-Google-Cookie",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -534,7 +534,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
                     "type": "cookie",
                     "name": "__Secure-1PSIDTS",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -552,7 +552,7 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
                     "type": "cookie",
                     "name": "__Secure-Different-Cookie",
                     "scope": {
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   }
@@ -571,14 +571,14 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
   delegate().BeforeSetCookies(result);
 
   BoundSessionParams expected_params_1;
-  expected_params_1.set_site("https://google.com/");
+  expected_params_1.set_site("https://9oo91e.qjz9zk/");
   expected_params_1.set_session_id("id_1");
   expected_params_1.set_wrapped_key("\x01\x02\x03");
   *expected_params_1.add_credentials() = CreateCookieCredential(
       /*name=*/"__Secure-1PSIDTS",
-      /*domain=*/".google.com", /*path=*/"/");
+      /*domain=*/".9oo91e.qjz9zk", /*path=*/"/");
   expected_params_1.set_refresh_url(
-      "https://accounts.google.com/RotateBoundCookies");
+      "https://accounts.9oo91e.qjz9zk/RotateBoundCookies");
   expected_params_1.set_session_origin(
       bound_session_credentials::SessionOrigin::SESSION_ORIGIN_OAML);
   EXPECT_CALL(
@@ -586,14 +586,14 @@ TEST_F(BoundSessionOAuthMultiLoginDelegateImplTest,
       RegisterNewBoundSession(BoundSessionParamsEquals(expected_params_1)));
 
   BoundSessionParams expected_params_2;
-  expected_params_2.set_site("https://google.com/");
+  expected_params_2.set_site("https://9oo91e.qjz9zk/");
   expected_params_2.set_session_id("id_2");
   expected_params_2.set_wrapped_key("\x01\x02\x03");
   *expected_params_2.add_credentials() = CreateCookieCredential(
       /*name=*/"__Secure-Different-Cookie",
-      /*domain=*/".google.com", /*path=*/"/");
+      /*domain=*/".9oo91e.qjz9zk", /*path=*/"/");
   expected_params_2.set_refresh_url(
-      "https://accounts.google.com/RotateBoundDifferentCookies");
+      "https://accounts.9oo91e.qjz9zk/RotateBoundDifferentCookies");
   expected_params_2.set_session_origin(
       bound_session_credentials::SessionOrigin::SESSION_ORIGIN_OAML);
   EXPECT_CALL(

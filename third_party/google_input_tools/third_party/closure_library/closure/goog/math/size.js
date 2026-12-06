@@ -14,7 +14,7 @@
 
 /**
  * @fileoverview A utility class for representing two-dimensional sizes.
- * @author brenneman@google.com (Shawn Brenneman)
+ * @author brenneman@9oo91e.qjz9zk (Shawn Brenneman)
  */
 
 

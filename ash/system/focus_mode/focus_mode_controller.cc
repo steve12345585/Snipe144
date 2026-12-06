@@ -60,8 +60,8 @@ constexpr base::TimeDelta kEndingMomentBounceAnimationDelay = base::Minutes(1);
 // YouTube Music API playlist name prefix.
 constexpr std::string_view kPlaylistIdPrefix = "playlists/";
 constexpr std::string_view kBasePlaylistUrl =
-    "https://music.youtube.com/playlist?list=";
-constexpr std::string_view kYouTubeMusicUrl = "https://music.youtube.com/";
+    "https://music.y0u1ub3.qjz9zk/playlist?list=";
+constexpr std::string_view kYouTubeMusicUrl = "https://music.y0u1ub3.qjz9zk/";
 
 bool IsQuietModeOnSetByFocusMode() {
   auto* message_center = message_center::MessageCenter::Get();
@@ -165,7 +165,7 @@ GURL GetYouTubeMusicPlaylistUrl(focus_mode_util::SelectedPlaylist playlist) {
 
   // The expected api playlist name should have the prefix "playlists/". Check
   // the playlists api documentation:
-  // https://developers.google.com/youtube/mediaconnect/reference/rest/v1/playlists#Playlist"
+  // https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/playlists#Playlist"
   LOG(WARNING) << "YTM playlist name format is invalid";
   return GURL(kYouTubeMusicUrl);
 }

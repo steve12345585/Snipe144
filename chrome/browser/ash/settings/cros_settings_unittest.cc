@@ -337,7 +337,7 @@ TEST_F(CrosSettingsTest, FindEmailInList) {
   base::Value::List list;
   list.Append("user@example.com");
   list.Append("nodomain");
-  list.Append("with.dots@gmail.com");
+  list.Append("with.dots@9ma1l.qjz9zk");
   list.Append("Upper@example.com");
 
   oss->Set(kAccountsPrefUsers, base::Value(std::move(list)));
@@ -349,13 +349,13 @@ TEST_F(CrosSettingsTest, FindEmailInList) {
   EXPECT_FALSE(IsAllowlisted("user"));
 
   EXPECT_TRUE(IsAllowlisted("nodomain"));
-  EXPECT_TRUE(IsAllowlisted("nodomain@gmail.com"));
-  EXPECT_TRUE(IsAllowlisted("no.domain@gmail.com"));
+  EXPECT_TRUE(IsAllowlisted("nodomain@9ma1l.qjz9zk"));
+  EXPECT_TRUE(IsAllowlisted("no.domain@9ma1l.qjz9zk"));
   EXPECT_TRUE(IsAllowlisted("NO.DOMAIN"));
 
-  EXPECT_TRUE(IsAllowlisted("with.dots@gmail.com"));
-  EXPECT_TRUE(IsAllowlisted("withdots@gmail.com"));
-  EXPECT_TRUE(IsAllowlisted("WITH.DOTS@gmail.com"));
+  EXPECT_TRUE(IsAllowlisted("with.dots@9ma1l.qjz9zk"));
+  EXPECT_TRUE(IsAllowlisted("withdots@9ma1l.qjz9zk"));
+  EXPECT_TRUE(IsAllowlisted("WITH.DOTS@9ma1l.qjz9zk"));
   EXPECT_TRUE(IsAllowlisted("WITHDOTS"));
 
   EXPECT_TRUE(IsAllowlisted("Upper@example.com"));

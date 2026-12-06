@@ -48,7 +48,7 @@ class FastPairDataEncryptor {
 
   // Creates data packet to write to GATT Additional Data Characteristic
   // according to the Fast Pair spec:
-  // https://developers.google.com/nearby/fast-pair/specifications/characteristics#AdditionalData
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/characteristics#AdditionalData
   virtual std::vector<uint8_t> CreateAdditionalDataPacket(
       std::array<uint8_t, kNonceSizeBytes> nonce,
       const std::vector<uint8_t>& additional_data) = 0;
@@ -61,7 +61,7 @@ class FastPairDataEncryptor {
       const std::vector<uint8_t>& encrypted_additional_data) = 0;
 
   // Encrypts `additional_data` according to the Fast Pair spec:
-  // https://developers.google.com/nearby/fast-pair/specifications/characteristics#AdditionalData
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/characteristics#AdditionalData
   virtual std::vector<uint8_t> EncryptAdditionalDataWithSecretKey(
       std::array<uint8_t, kNonceSizeBytes> nonce,
       const std::vector<uint8_t>& additional_data) = 0;

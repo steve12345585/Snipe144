@@ -526,7 +526,7 @@ class _GetProtoFromAny:
     @classmethod
     def _IfMsg(cls, out: IO[str], msg: Message):
         out.write(f"""if (msg.type_url() ==
-                    "type.googleapis.com/{msg.type_name}") {{
+                    "type.9oo91eapis.qjz9zk/{msg.type_name}") {{
             """)
         out.write(
             f'auto casted_msg = ParsedAnyMetadata<{msg.cpp_name}>(msg);\n')
@@ -887,7 +887,7 @@ class _ConvertValue:
           std::optional<proto::Any> ConvertToAnyWrappedProto(
               const base::Value& object, const std::string& type_name) {{
             proto::Any any;
-            any.set_type_url("type.googleapis.com/" + type_name);
+            any.set_type_url("type.9oo91eapis.qjz9zk/" + type_name);
         """)
         for msg in messages:
             out.write(f"""

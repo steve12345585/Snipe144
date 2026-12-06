@@ -20,7 +20,7 @@ import page_sets
 from benchmarks import press
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://browserbench.org/Speedometer')
 class Speedometer10(press._PressBenchmark):  # pylint: disable=protected-access
@@ -34,7 +34,7 @@ class Speedometer10(press._PressBenchmark):  # pylint: disable=protected-access
     return page_sets.Speedometer1StorySet()
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://browserbench.org/Speedometer')
 class Speedometer(Speedometer10):
@@ -44,7 +44,7 @@ class Speedometer(Speedometer10):
     return 'speedometer'
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://browserbench.org/Speedometer')
 class V8SpeedometerFuture(Speedometer):

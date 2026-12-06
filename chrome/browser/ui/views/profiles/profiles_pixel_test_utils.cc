@@ -65,7 +65,7 @@ AccountInfo SignInWithAccount(
   const std::string email =
       management_status == AccountManagementStatus::kManaged
           ? "joe.consumer@example.com"
-          : "joe.consumer@gmail.com";
+          : "joe.consumer@9ma1l.qjz9zk";
 
   AccountInfo base_account_info = identity_test_env.MakeAccountAvailable(
       email,

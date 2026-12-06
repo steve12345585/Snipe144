@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of others histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -35,8 +35,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MessagePumpEpoll.WatchedFileDescriptors"
     units="FileDescriptors" expires_after="2026-04-12">
-  <owner>mthiesse@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>mthiesse@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The number of file descriptors in the watch list for the epoll message pump.
     Sampled periodically every minute for each thread with an epoll message
@@ -47,8 +47,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ContendedLockAcquisitionTime.{LockType}.{ThreadName}"
     units="microseconds" expires_after="2026-07-01">
-  <owner>anandrv@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>anandrv@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes to acquire a contended {LockType} on {ThreadName}. This is
     recorded with probability 1/1000 when acquisitiion of the lock is likely to
@@ -71,8 +71,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.DBusSchedQoS.PidReusedOnSetProcessState"
     enum="PidReuseResult" expires_after="2025-10-26">
-  <owner>kawasin@google.com</owner>
-  <owner>joelaf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>joelaf@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not a pid is reused between the time a SetProcessState
     DBus request is dispatched and when the request's result is processed. Pid
@@ -85,8 +85,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.DBusSchedQoS.PidReusedOnSetThreadState"
     enum="PidReuseResult" expires_after="2025-10-26">
-  <owner>kawasin@google.com</owner>
-  <owner>joelaf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>joelaf@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not a pid is reused between the time a SetThreadState
     DBus request is dispatched and when the request's result is processed. Pid
@@ -99,8 +99,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.DBusSchedQoS.ServiceConnectionSuccess"
     enum="Boolean" expires_after="2025-11-02">
-  <owner>kawasin@google.com</owner>
-  <owner>joelaf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>joelaf@9oo91e.qjz9zk</owner>
   <summary>
     Records whether ResourcedClient::WaitForServiceToBeAvailable() succeeds or
     not. It fails only when ObjectProxy::ConnectToNameOwnerChangedSignal() fails
@@ -111,8 +111,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.DBusSchedQoS.SetProcessStateLatency"
     units="microseconds" expires_after="2025-10-26">
-  <owner>kawasin@google.com</owner>
-  <owner>joelaf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>joelaf@9oo91e.qjz9zk</owner>
   <summary>
     Records amount of time it takes to execute SetProcessState DBus request on
     ChromeOS. This is emitted every time a new Chrome process is created or
@@ -122,8 +122,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.DBusSchedQoS.SetThreadStateLatency"
     units="microseconds" expires_after="2025-10-26">
-  <owner>kawasin@google.com</owner>
-  <owner>joelaf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>joelaf@9oo91e.qjz9zk</owner>
   <summary>
     Records amount of time it takes to execute SetThreadState DBus request on
     ChromeOS. This is emitted every time Chrome creates a thread or changes a
@@ -133,9 +133,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.MessagePumpTimeKeeper.{NamedThread}"
     enum="MessagePumpPhases" expires_after="2025-10-19">
-  <owner>gab@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
-  <owner>spvm@chromium.org</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of milliseconds spent in each phase of pumping tasks on
     {NamedThread}. Each enum value can be analyzed for its total time or as a
@@ -148,9 +148,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>vmiura@chromium.org</owner>
-  <owner>speed-metrics-dev@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>vmiura@ch40m1um.qjz9zk</owner>
+  <owner>speed-metrics-dev@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     The time delta between the draw times of back-to-back BeginImplFrames,
     regardless of whether or not they result in a swap.
@@ -158,7 +158,7 @@ chromium-metrics-reviews@google.com.
     The interval is only recorded when every BeginImplFrame wants to draw.
 
     Do not modify this metric in any way without contacting
-    speed-metrics-dev@chromium.org AND chrome-analysis-team@google.com.
+    speed-metrics-dev@ch40m1um.qjz9zk AND chrome-analysis-team@9oo91e.qjz9zk.
 
     Warning: This metric may include reports from clients with low-resolution
     clocks (i.e. on Windows, ref. |TimeTicks::IsHighResolution()|). Such reports
@@ -170,8 +170,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.SchedQoS.SetProcessStateError" enum="QoSErrorType"
     expires_after="2026-01-11">
-  <owner>kawasin@google.com</owner>
-  <owner>joelaf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>joelaf@9oo91e.qjz9zk</owner>
   <summary>
     The error types from schedqos feature in resourced. This is recorded each
     time the SetProcessState DBus request fails. The request rarely fails.
@@ -180,8 +180,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.SchedQoS.SetThreadStateError" enum="QoSErrorType"
     expires_after="2026-01-11">
-  <owner>kawasin@google.com</owner>
-  <owner>joelaf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>joelaf@9oo91e.qjz9zk</owner>
   <summary>
     The error types from schedqos feature in resourced. This is recorded each
     time the SetThreadState DBus request fails. The request rarely fails.
@@ -191,8 +191,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveIntervalDuration.Short.{NamedThread}"
     units="microseconds" expires_after="2025-01-26">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of an active period of less than 1 millisecond using
     ThreadController on {NamedThread}. Recorded when an active period ends.
@@ -208,8 +208,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveIntervalDuration.{Length}.{NamedThread}"
     units="ms" expires_after="2026-04-26">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of an active period {Length} using ThreadController
     {NamedThread}. Recorded when an active period ends. Sub-sampled to 0.1% of
@@ -222,8 +222,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveIntervalOffCpuDuration.Short.{NamedThread}"
     units="microseconds" expires_after="2025-01-26">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration spent off-cpu during an active period of less than 1
     millisecond using ThreadController on {NamedThread}. Recorded when an active
@@ -239,8 +239,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveIntervalOffCpuDuration.{Length}.{NamedThread}"
     units="ms" expires_after="2026-04-26">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration spent off-cpu during an active period {Length} operiod
     using ThreadController on {NamedThread}. Recorded when an active period
@@ -253,8 +253,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveIntervalOnCpuDuration.Short.{NamedThread}"
     units="microseconds" expires_after="2025-03-30">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration spent on-cpu during an active period of less than 1
     millisecond using ThreadController on {NamedThread}. Recorded when an active
@@ -270,8 +270,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveIntervalOnCpuDuration.{Length}.{NamedThread}"
     units="ms" expires_after="2026-04-26">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration spent on-cpu during an active period {Length} using
     ThreadController on {NamedThread}. Recorded when an active period ends.
@@ -284,8 +284,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveIntervalOnCpuPercentage.Short.{NamedThread}"
     units="%" expires_after="2026-05-10">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the percentage of time a thread stayed on-cpu during an active
     ThreadController period of less than 1 millisecond on {NamedThread}.
@@ -297,8 +297,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveIntervalOnCpuPercentage.{Length}.{NamedThread}"
     units="%" expires_after="2026-04-26">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the percentage of time a thread stayed on-cpu during an active
     ThreadController period {Length} on {NamedThread}. Recorded when an active
@@ -311,8 +311,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveOffCpuVsWallTimePercentage.CrGpuMain"
     units="%" expires_after="2026-05-07">
-  <owner>henrika@google.com</owner>
-  <owner>handellm@google.com</owner>
+  <owner>henrika@9oo91e.qjz9zk</owner>
+  <owner>handellm@9oo91e.qjz9zk</owner>
   <summary>
     Records the percentage of time the main GPU thread stayed off-cpu during
     active periods relative to the total time since the last metric was stored.
@@ -332,8 +332,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveOnCpuVsWallTimePercentage.CrGpuMain"
     units="%" expires_after="2026-05-07">
-  <owner>henrika@google.com</owner>
-  <owner>handellm@google.com</owner>
+  <owner>henrika@9oo91e.qjz9zk</owner>
+  <owner>handellm@9oo91e.qjz9zk</owner>
   <summary>
     Records the percentage of time the main GPU thread stayed on-cpu during
     active periods relative to the total time since the last metric was stored.
@@ -353,8 +353,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.ActiveVsWallTimePercentage.CrGpuMain"
     units="%" expires_after="2026-05-07">
-  <owner>henrika@google.com</owner>
-  <owner>handellm@google.com</owner>
+  <owner>henrika@9oo91e.qjz9zk</owner>
+  <owner>handellm@9oo91e.qjz9zk</owner>
   <summary>
     Records the percentage of time the main GPU thread is active relative to the
     total time since the last metric was stored. Recorded over a window of
@@ -371,8 +371,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.ThreadController.IdleDuration.Short.{NamedThread}"
     units="microseconds" expires_after="2025-01-26">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of an idle period of less than 1 millisecond using
     ThreadController on {NamedThread}. Recorded when an active period begins.
@@ -388,8 +388,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.ThreadController.IdleDuration.{Length}.{NamedThread}"
     units="ms" expires_after="2026-04-26">
-  <owner>olivierli@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>olivierli@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of an idle period {Length} using ThreadController on
     {NamedThread}. Recorded when an active period begins. Sub-sampled to 0.1% of
@@ -401,8 +401,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.ThreadPriority.Browser.{ThreadName}" units="int"
     expires_after="2026-08-14">
-  <owner>anandrv@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>anandrv@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     The nice value of {ThreadName} in the browser process.
 
@@ -421,8 +421,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.ThreadPriority.GPUProcess.{ThreadName}" units="int"
     expires_after="2026-08-14">
-  <owner>anandrv@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>anandrv@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     The nice value of {ThreadName} in the GPU process.
 
@@ -441,8 +441,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Scheduling.ThreadPriority.Renderer.{ThreadName}" units="int"
     expires_after="2026-08-14">
-  <owner>anandrv@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>anandrv@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     The nice value of {ThreadName} in a renderer process.
 
@@ -462,7 +462,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Scheduling.{CompositorTimingHistoryProcess}BeginImplFrameLatency2"
     units="microseconds" expires_after="M85">
-  <owner>stanisc@chromium.org</owner>
+  <owner>stanisc@ch40m1um.qjz9zk</owner>
   <summary>
     The time from v-sync to when the main side actually starts the
     BeginImplFrame.
@@ -482,8 +482,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ThreadPool.UnnecessaryWakeup.{ThreadPoolName}.{WorkerGroup}"
     enum="BooleanHit" expires_after="2026-04-26">
-  <owner>spvm@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <summary>
     Records a hit when a thread pool worker thread woke up unnecessarily (when
     the first GetWork called by a WorkerThread post-wakeup doesn't return a

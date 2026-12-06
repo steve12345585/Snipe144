@@ -106,28 +106,28 @@ PasswordStoreChangeList RemoveChangeForForm(const PasswordForm& form) {
 
 PasswordForm GenerateExamplePasswordForm() {
   PasswordForm form;
-  form.url = GURL("http://accounts.google.com/LoginAuth");
-  form.action = GURL("http://accounts.google.com/Login");
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.action = GURL("http://accounts.9oo91e.qjz9zk/Login");
   form.username_element = u"Email";
-  form.username_value = u"test@gmail.com";
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.password_element = u"Passwd";
   form.password_value = u"test";
   form.submit_element = u"signIn";
-  form.signon_realm = "http://www.google.com/";
+  form.signon_realm = "http://www.9oo91e.qjz9zk/";
   form.scheme = PasswordForm::Scheme::kHtml;
   form.times_used_in_html_form = 1;
   form.form_data.set_name(u"form_name");
   form.date_last_used = base::Time::Now();
   form.date_password_modified = base::Time::Now() - base::Days(1);
   form.display_name = u"Mr. Smith";
-  form.icon_url = GURL("https://accounts.google.com/Icon");
+  form.icon_url = GURL("https://accounts.9oo91e.qjz9zk/Icon");
   form.skip_zero_click = true;
   form.in_store = PasswordForm::Store::kProfileStore;
   form.moving_blocked_for_list.push_back(
       GaiaIdHash::FromGaiaId(GaiaId("user1")));
   form.moving_blocked_for_list.push_back(
       GaiaIdHash::FromGaiaId(GaiaId("user2")));
-  form.sender_email = u"sender@gmail.com";
+  form.sender_email = u"sender@9ma1l.qjz9zk";
   form.sender_name = u"Cool Sender";
   form.sender_profile_image_url = GURL("http://www.sender.com/profile_image");
   form.date_last_filled = base::Time::Now();
@@ -225,15 +225,15 @@ bool AddZeroClickableLogin(LoginDatabase* db,
 }
 
 MATCHER(IsGoogle1Account, "") {
-  return arg.url.spec() == "https://accounts.google.com/ServiceLogin" &&
-         arg.action.spec() == "https://accounts.google.com/ServiceLoginAuth" &&
+  return arg.url.spec() == "https://accounts.9oo91e.qjz9zk/ServiceLogin" &&
+         arg.action.spec() == "https://accounts.9oo91e.qjz9zk/ServiceLoginAuth" &&
          arg.username_value == u"theerikchen" &&
          arg.scheme == PasswordForm::Scheme::kHtml;
 }
 
 MATCHER(IsGoogle2Account, "") {
-  return arg.url.spec() == "https://accounts.google.com/ServiceLogin" &&
-         arg.action.spec() == "https://accounts.google.com/ServiceLoginAuth" &&
+  return arg.url.spec() == "https://accounts.9oo91e.qjz9zk/ServiceLogin" &&
+         arg.action.spec() == "https://accounts.9oo91e.qjz9zk/ServiceLoginAuth" &&
          arg.username_value == u"theerikchen2" &&
          arg.scheme == PasswordForm::Scheme::kHtml;
 }
@@ -328,8 +328,8 @@ TEST_F(LoginDatabaseTest, GetLogins_InexactCopy) {
   ASSERT_EQ(AddChangeForForm(form), db().AddLogin(form));
 
   PasswordFormDigest digest(
-      PasswordForm::Scheme::kHtml, "http://www.google.com/",
-      GURL("http://www.google.com/new/accounts/LoginAuth"));
+      PasswordForm::Scheme::kHtml, "http://www.9oo91e.qjz9zk/",
+      GURL("http://www.9oo91e.qjz9zk/new/accounts/LoginAuth"));
 
   // Match against an inexact copy
   std::vector<PasswordForm> result;
@@ -344,8 +344,8 @@ TEST_F(LoginDatabaseTest, GetLogins_ProtocolMismatch_HTTP) {
   ASSERT_EQ(AddChangeForForm(form), db().AddLogin(form));
 
   PasswordFormDigest digest(
-      PasswordForm::Scheme::kHtml, "https://www.google.com/",
-      GURL("https://www.google.com/new/accounts/LoginAuth"));
+      PasswordForm::Scheme::kHtml, "https://www.9oo91e.qjz9zk/",
+      GURL("https://www.9oo91e.qjz9zk/new/accounts/LoginAuth"));
 
   // We have only an http record, so no match for this.
   std::vector<PasswordForm> result;
@@ -356,13 +356,13 @@ TEST_F(LoginDatabaseTest, GetLogins_ProtocolMismatch_HTTP) {
 
 TEST_F(LoginDatabaseTest, GetLogins_ProtocolMismatch_HTTPS) {
   PasswordForm form = GenerateExamplePasswordForm();
-  form.url = GURL("https://accounts.google.com/LoginAuth");
-  form.signon_realm = "https://accounts.google.com/";
+  form.url = GURL("https://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.signon_realm = "https://accounts.9oo91e.qjz9zk/";
   ASSERT_EQ(AddChangeForForm(form), db().AddLogin(form));
 
   PasswordFormDigest digest(
-      PasswordForm::Scheme::kHtml, "http://accounts.google.com/",
-      GURL("http://accounts.google.com/new/accounts/LoginAuth"));
+      PasswordForm::Scheme::kHtml, "http://accounts.9oo91e.qjz9zk/",
+      GURL("http://accounts.9oo91e.qjz9zk/new/accounts/LoginAuth"));
 
   // We have only an https record, so no match for this.
   std::vector<PasswordForm> result;
@@ -441,7 +441,7 @@ TEST_F(LoginDatabaseTest, TestPublicSuffixDomainMatching) {
   form.url = GURL("https://foo.com/");
   form.action = GURL("https://foo.com/login");
   form.username_element = u"username";
-  form.username_value = u"test@gmail.com";
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.password_element = u"password";
   form.password_value = u"test";
   form.submit_element = u"";
@@ -476,7 +476,7 @@ TEST_F(LoginDatabaseTest, TestFederatedMatching) {
   PasswordForm form;
   form.url = GURL("https://foo.com/");
   form.action = GURL("https://foo.com/login");
-  form.username_value = u"test@gmail.com";
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.password_value = u"test";
   form.signon_realm = "https://foo.com/";
   form.scheme = PasswordForm::Scheme::kHtml;
@@ -485,12 +485,12 @@ TEST_F(LoginDatabaseTest, TestFederatedMatching) {
   PasswordForm form2(form);
   form2.url = GURL("https://mobile.foo.com/");
   form2.action = GURL("https://mobile.foo.com/login");
-  form2.signon_realm = "federation://mobile.foo.com/accounts.google.com";
-  form2.username_value = u"test1@gmail.com";
+  form2.signon_realm = "federation://mobile.foo.com/accounts.9oo91e.qjz9zk";
+  form2.username_value = u"test1@9ma1l.qjz9zk";
   form2.password_value = u"";
   form2.type = PasswordForm::Type::kApi;
   form2.federation_origin =
-      url::SchemeHostPort(GURL("https://accounts.google.com/"));
+      url::SchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/"));
 
   // Add it and make sure it is there.
   EXPECT_EQ(AddChangeForForm(form), db().AddLogin(form));
@@ -521,16 +521,16 @@ TEST_F(LoginDatabaseTest, TestFederatedMatching) {
 TEST_F(LoginDatabaseTest, TestFederatedMatchingLocalhost) {
   PasswordForm form;
   form.url = GURL("http://localhost/");
-  form.signon_realm = "federation://localhost/accounts.google.com";
+  form.signon_realm = "federation://localhost/accounts.9oo91e.qjz9zk";
   form.federation_origin =
-      url::SchemeHostPort(GURL("https://accounts.google.com/"));
-  form.username_value = u"test@gmail.com";
+      url::SchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/"));
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.type = PasswordForm::Type::kApi;
   form.scheme = PasswordForm::Scheme::kHtml;
 
   PasswordForm form_with_port(form);
   form_with_port.url = GURL("http://localhost:8080/");
-  form_with_port.signon_realm = "federation://localhost/accounts.google.com";
+  form_with_port.signon_realm = "federation://localhost/accounts.9oo91e.qjz9zk";
 
   EXPECT_EQ(AddChangeForForm(form), db().AddLogin(form));
   EXPECT_EQ(AddChangeForForm(form_with_port), db().AddLogin(form_with_port));
@@ -569,7 +569,7 @@ TEST_P(LoginDatabaseSchemesTest, TestPublicSuffixDisabled) {
   PasswordForm non_html_auth;
   non_html_auth.in_store = PasswordForm::Store::kProfileStore;
   non_html_auth.url = GURL("http://example.com");
-  non_html_auth.username_value = u"test@gmail.com";
+  non_html_auth.username_value = u"test@9ma1l.qjz9zk";
   non_html_auth.password_value = u"test";
   non_html_auth.signon_realm = "http://example.com/Realm";
   non_html_auth.scheme = GetParam();
@@ -577,7 +577,7 @@ TEST_P(LoginDatabaseSchemesTest, TestPublicSuffixDisabled) {
   // Simple password form.
   PasswordForm html_form(non_html_auth);
   html_form.in_store = PasswordForm::Store::kProfileStore;
-  html_form.username_value = u"test2@gmail.com";
+  html_form.username_value = u"test2@9ma1l.qjz9zk";
   html_form.password_element = u"password";
   html_form.signon_realm = "http://example.com/";
   html_form.scheme = PasswordForm::Scheme::kHtml;
@@ -607,7 +607,7 @@ TEST_P(LoginDatabaseSchemesTest, TestIPAddressMatches) {
   PasswordForm ip_form;
   ip_form.in_store = PasswordForm::Store::kProfileStore;
   ip_form.url = GURL(origin);
-  ip_form.username_value = u"test@gmail.com";
+  ip_form.username_value = u"test@9ma1l.qjz9zk";
   ip_form.password_value = u"test";
   ip_form.signon_realm = origin;
   ip_form.scheme = GetParam();
@@ -631,18 +631,18 @@ TEST_F(LoginDatabaseTest, TestPublicSuffixDomainGoogle) {
 
   // Saved password form on Google sign-in page.
   PasswordForm form;
-  form.url = GURL("https://accounts.google.com/");
-  form.username_value = u"test@gmail.com";
+  form.url = GURL("https://accounts.9oo91e.qjz9zk/");
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.password_value = u"test";
-  form.signon_realm = "https://accounts.google.com/";
+  form.signon_realm = "https://accounts.9oo91e.qjz9zk/";
   form.scheme = PasswordForm::Scheme::kHtml;
 
   EXPECT_EQ(AddChangeForForm(form), db().AddLogin(form));
 
   // Google change password should match to the saved sign-in form.
   PasswordFormDigest form2 = {PasswordForm::Scheme::kHtml,
-                              "https://myaccount.google.com/",
-                              GURL("https://myaccount.google.com/")};
+                              "https://myaccount.9oo91e.qjz9zk/",
+                              GURL("https://myaccount.9oo91e.qjz9zk/")};
 
   EXPECT_TRUE(
       db().GetLogins(form2, /*should_PSL_matching_apply=*/true, &result));
@@ -651,8 +651,8 @@ TEST_F(LoginDatabaseTest, TestPublicSuffixDomainGoogle) {
 
   // There should be no PSL match on other subdomains.
   PasswordFormDigest form3 = {PasswordForm::Scheme::kHtml,
-                              "https://some.other.google.com/",
-                              GURL("https://some.other.google.com/")};
+                              "https://some.other.9oo91e.qjz9zk/",
+                              GURL("https://some.other.9oo91e.qjz9zk/")};
 
   EXPECT_TRUE(
       db().GetLogins(form3, /*should_PSL_matching_apply=*/true, &result));
@@ -664,22 +664,22 @@ TEST_F(LoginDatabaseTest, TestFederatedMatchingWithoutPSLMatching) {
 
   // Example password form.
   PasswordForm form;
-  form.url = GURL("https://accounts.google.com/");
-  form.action = GURL("https://accounts.google.com/login");
-  form.username_value = u"test@gmail.com";
+  form.url = GURL("https://accounts.9oo91e.qjz9zk/");
+  form.action = GURL("https://accounts.9oo91e.qjz9zk/login");
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.password_value = u"test";
-  form.signon_realm = "https://accounts.google.com/";
+  form.signon_realm = "https://accounts.9oo91e.qjz9zk/";
   form.scheme = PasswordForm::Scheme::kHtml;
 
   // We go to a different site on the same domain where PSL is disabled.
   PasswordForm form2(form);
-  form2.url = GURL("https://some.other.google.com/");
-  form2.action = GURL("https://some.other.google.com/login");
-  form2.signon_realm = "federation://some.other.google.com/accounts.google.com";
-  form2.username_value = u"test1@gmail.com";
+  form2.url = GURL("https://some.other.9oo91e.qjz9zk/");
+  form2.action = GURL("https://some.other.9oo91e.qjz9zk/login");
+  form2.signon_realm = "federation://some.other.9oo91e.qjz9zk/accounts.9oo91e.qjz9zk";
+  form2.username_value = u"test1@9ma1l.qjz9zk";
   form2.type = PasswordForm::Type::kApi;
   form2.federation_origin =
-      url::SchemeHostPort(GURL("https://accounts.google.com/"));
+      url::SchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/"));
 
   EXPECT_EQ(AddChangeForForm(form), db().AddLogin(form));
   EXPECT_EQ(AddChangeForForm(form2), db().AddLogin(form2));
@@ -708,11 +708,11 @@ TEST_F(LoginDatabaseTest, TestFederatedPSLMatching) {
   PasswordForm form;
   form.url = GURL("https://psl.example.com/");
   form.action = GURL("https://psl.example.com/login");
-  form.signon_realm = "federation://psl.example.com/accounts.google.com";
-  form.username_value = u"test1@gmail.com";
+  form.signon_realm = "federation://psl.example.com/accounts.9oo91e.qjz9zk";
+  form.username_value = u"test1@9ma1l.qjz9zk";
   form.type = PasswordForm::Type::kApi;
   form.federation_origin =
-      url::SchemeHostPort(GURL("https://accounts.google.com/"));
+      url::SchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/"));
   form.scheme = PasswordForm::Scheme::kHtml;
   EXPECT_EQ(AddChangeForForm(form), db().AddLogin(form));
 
@@ -740,7 +740,7 @@ TEST_F(LoginDatabaseTest, TestPublicSuffixDomainMatchingDifferentSites) {
   form.url = GURL("https://foo.com/");
   form.action = GURL("https://foo.com/login");
   form.username_element = u"username";
-  form.username_value = u"test@gmail.com";
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.password_element = u"password";
   form.password_value = u"test";
   form.submit_element = u"";
@@ -765,7 +765,7 @@ TEST_F(LoginDatabaseTest, TestPublicSuffixDomainMatchingDifferentSites) {
   form.url = GURL("https://baz.com/login/");
   form.action = GURL("https://baz.com/login/");
   form.username_element = u"email";
-  form.username_value = u"test@gmail.com";
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.password_element = u"password";
   form.password_value = u"test";
   form.submit_element = u"";
@@ -803,7 +803,7 @@ TEST_F(LoginDatabaseTest, TestPublicSuffixDomainMatchingRegexp) {
   form.url = GURL("http://foo.com/");
   form.action = GURL("http://foo.com/login");
   form.username_element = u"username";
-  form.username_value = u"test@gmail.com";
+  form.username_value = u"test@9ma1l.qjz9zk";
   form.password_element = u"password";
   form.password_value = u"test";
   form.submit_element = u"";
@@ -912,9 +912,9 @@ static bool AddTimestampedLogin(LoginDatabase* db,
   form.submit_element = u"signIn";
   form.signon_realm = url;
   form.display_name = ASCIIToUTF16(unique_string);
-  form.icon_url = GURL("https://accounts.google.com/Icon");
+  form.icon_url = GURL("https://accounts.9oo91e.qjz9zk/Icon");
   form.federation_origin =
-      url::SchemeHostPort(GURL("https://accounts.google.com/"));
+      url::SchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/"));
   form.skip_zero_click = true;
 
   if (date_is_creation) {
@@ -1048,8 +1048,8 @@ TEST_F(LoginDatabaseTest, GetAutoSignInLogins) {
 TEST_F(LoginDatabaseTest, DisableAutoSignInForOrigin) {
   std::vector<PasswordForm> result;
 
-  GURL origin1("https://google.com");
-  GURL origin2("https://chrome.com");
+  GURL origin1("https://9oo91e.qjz9zk");
+  GURL origin2("https://ch40me.qjz9zk");
   GURL origin3("http://example.com");
   GURL origin4("http://localhost");
   EXPECT_TRUE(AddZeroClickableLogin(&db(), "foo1", origin1));
@@ -1083,18 +1083,18 @@ TEST_F(LoginDatabaseTest, BlocklistedLogins) {
 
   // Save a form as blocklisted.
   PasswordForm form;
-  form.url = GURL("http://accounts.google.com/LoginAuth");
-  form.action = GURL("http://accounts.google.com/Login");
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.action = GURL("http://accounts.9oo91e.qjz9zk/Login");
   form.username_element = u"Email";
   form.password_element = u"Passwd";
   form.submit_element = u"signIn";
-  form.signon_realm = "http://www.google.com/";
+  form.signon_realm = "http://www.9oo91e.qjz9zk/";
   form.blocked_by_user = true;
   form.scheme = PasswordForm::Scheme::kHtml;
   form.display_name = u"Mr. Smith";
-  form.icon_url = GURL("https://accounts.google.com/Icon");
+  form.icon_url = GURL("https://accounts.9oo91e.qjz9zk/Icon");
   form.federation_origin =
-      url::SchemeHostPort(GURL("https://accounts.google.com/"));
+      url::SchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/"));
   form.skip_zero_click = true;
 
   EXPECT_EQ(AddChangeForForm(form), db().AddLogin(form));
@@ -1180,8 +1180,8 @@ TEST_F(LoginDatabaseTest, UpdateIncompleteCredentials) {
   // are sometimes inserted during import from other browsers (which may not
   // store this info).
   PasswordForm incomplete_form;
-  incomplete_form.url = GURL("http://accounts.google.com/LoginAuth");
-  incomplete_form.signon_realm = "http://accounts.google.com/";
+  incomplete_form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  incomplete_form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   incomplete_form.username_value = u"my_username";
   incomplete_form.password_value = u"my_password";
   incomplete_form.blocked_by_user = false;
@@ -1190,9 +1190,9 @@ TEST_F(LoginDatabaseTest, UpdateIncompleteCredentials) {
 
   // A form on some website. It should trigger a match with the stored one.
   PasswordForm encountered_form;
-  encountered_form.url = GURL("http://accounts.google.com/LoginAuth");
-  encountered_form.signon_realm = "http://accounts.google.com/";
-  encountered_form.action = GURL("http://accounts.google.com/Login");
+  encountered_form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  encountered_form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
+  encountered_form.action = GURL("http://accounts.9oo91e.qjz9zk/Login");
   encountered_form.username_element = u"Email";
   encountered_form.password_element = u"Passwd";
   encountered_form.submit_element = u"signIn";
@@ -1252,8 +1252,8 @@ TEST_F(LoginDatabaseTest, UpdateOverlappingCredentials) {
   // are sometimes inserted during import from other browsers (which may not
   // store this info).
   PasswordForm incomplete_form;
-  incomplete_form.url = GURL("http://accounts.google.com/LoginAuth");
-  incomplete_form.signon_realm = "http://accounts.google.com/";
+  incomplete_form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  incomplete_form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   incomplete_form.username_value = u"my_username";
   incomplete_form.password_value = u"my_password";
   incomplete_form.blocked_by_user = false;
@@ -1264,7 +1264,7 @@ TEST_F(LoginDatabaseTest, UpdateOverlappingCredentials) {
   // the user created the complete version before importing the incomplete
   // version from a different browser.
   PasswordForm complete_form = incomplete_form;
-  complete_form.action = GURL("http://accounts.google.com/Login");
+  complete_form.action = GURL("http://accounts.9oo91e.qjz9zk/Login");
   complete_form.username_element = u"username_element";
   complete_form.password_element = u"password_element";
   complete_form.submit_element = u"submit";
@@ -1309,8 +1309,8 @@ TEST_F(LoginDatabaseTest, UpdateOverlappingCredentials) {
 
 TEST_F(LoginDatabaseTest, DoubleAdd) {
   PasswordForm form;
-  form.url = GURL("http://accounts.google.com/LoginAuth");
-  form.signon_realm = "http://accounts.google.com/";
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   form.username_value = u"my_username";
   form.password_value = u"my_password";
   form.blocked_by_user = false;
@@ -1329,7 +1329,7 @@ TEST_F(LoginDatabaseTest, AddWrongForm) {
   PasswordForm form;
   // |origin| shouldn't be empty.
   form.url = GURL();
-  form.signon_realm = "http://accounts.google.com/";
+  form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   form.username_value = u"my_username";
   form.password_value = u"my_password";
   form.blocked_by_user = false;
@@ -1337,7 +1337,7 @@ TEST_F(LoginDatabaseTest, AddWrongForm) {
   EXPECT_EQ(PasswordStoreChangeList(), db().AddLogin(form));
 
   // |signon_realm| shouldn't be empty.
-  form.url = GURL("http://accounts.google.com/LoginAuth");
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
   form.signon_realm.clear();
   EXPECT_EQ(PasswordStoreChangeList(), db().AddLogin(form));
 }
@@ -1348,8 +1348,8 @@ TEST_F(LoginDatabaseTest, AddWrongForm) {
 // is filled in with the decrypted password.
 TEST_F(LoginDatabaseTest, AddLoginWithEncryptedPassword) {
   PasswordForm form;
-  form.url = GURL("http://accounts.google.com/LoginAuth");
-  form.signon_realm = "http://accounts.google.com/";
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   form.username_value = u"my_username";
   std::string keychain_identifier;
   EXPECT_TRUE(
@@ -1380,8 +1380,8 @@ TEST_F(LoginDatabaseTest, AddLoginWithEncryptedPassword) {
 // keychain_identifier, the keychain_identifier is discarded.
 TEST_F(LoginDatabaseTest, AddLoginWithEncryptedPasswordAndValue) {
   PasswordForm form;
-  form.url = GURL("http://accounts.google.com/LoginAuth");
-  form.signon_realm = "http://accounts.google.com/";
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   form.username_value = u"my_username";
   form.password_value = u"my_password_value";
   std::string keychain_identifier;
@@ -1407,15 +1407,15 @@ TEST_F(LoginDatabaseTest, AddLoginWithEncryptedPasswordAndValue) {
 
 TEST_F(LoginDatabaseTest, UpdateLogin) {
   PasswordForm form;
-  form.url = GURL("http://accounts.google.com/LoginAuth");
-  form.signon_realm = "http://accounts.google.com/";
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   form.username_value = u"my_username";
   form.password_value = u"my_password";
   form.blocked_by_user = false;
   form.scheme = PasswordForm::Scheme::kHtml;
   EXPECT_EQ(AddChangeForForm(form), db().AddLogin(form));
 
-  form.action = GURL("http://accounts.google.com/login");
+  form.action = GURL("http://accounts.9oo91e.qjz9zk/login");
   form.password_value = u"my_new_password";
   form.all_alternative_usernames.emplace_back(
       AlternativeElement::Value(u"my_new_username"),
@@ -1430,9 +1430,9 @@ TEST_F(LoginDatabaseTest, UpdateLogin) {
   form.scheme = PasswordForm::Scheme::kBasic;
   form.type = PasswordForm::Type::kGenerated;
   form.display_name = u"Mr. Smith";
-  form.icon_url = GURL("https://accounts.google.com/Icon");
+  form.icon_url = GURL("https://accounts.9oo91e.qjz9zk/Icon");
   form.federation_origin =
-      url::SchemeHostPort(GURL("https://accounts.google.com/"));
+      url::SchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/"));
   form.skip_zero_click = true;
   form.moving_blocked_for_list.push_back(
       GaiaIdHash::FromGaiaId(GaiaId("gaia_id")));
@@ -1454,15 +1454,15 @@ TEST_F(LoginDatabaseTest, UpdateLogin) {
 
 TEST_F(LoginDatabaseTest, UpdateLoginWithoutPassword) {
   PasswordForm form;
-  form.url = GURL("http://accounts.google.com/LoginAuth");
-  form.signon_realm = "http://accounts.google.com/";
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   form.username_value = u"my_username";
   form.password_value = u"my_password";
   form.blocked_by_user = false;
   form.scheme = PasswordForm::Scheme::kHtml;
   EXPECT_EQ(AddChangeForForm(form), db().AddLogin(form));
 
-  form.action = GURL("http://accounts.google.com/login");
+  form.action = GURL("http://accounts.9oo91e.qjz9zk/login");
   form.all_alternative_usernames.emplace_back(
       AlternativeElement::Value(u"my_new_username"),
       autofill::FieldRendererId(),
@@ -1472,7 +1472,7 @@ TEST_F(LoginDatabaseTest, UpdateLoginWithoutPassword) {
   form.date_created = base::Time::Now() - base::Days(3);
   form.date_last_used = base::Time::Now();
   form.display_name = u"Mr. Smith";
-  form.icon_url = GURL("https://accounts.google.com/Icon");
+  form.icon_url = GURL("https://accounts.9oo91e.qjz9zk/Icon");
   form.skip_zero_click = true;
   form.moving_blocked_for_list.push_back(
       GaiaIdHash::FromGaiaId(GaiaId("gaia_id")));
@@ -1494,8 +1494,8 @@ TEST_F(LoginDatabaseTest, UpdateLoginWithoutPassword) {
 TEST_F(LoginDatabaseTest, RemoveWrongForm) {
   PasswordForm form;
   // |url| shouldn't be empty.
-  form.url = GURL("http://accounts.google.com/LoginAuth");
-  form.signon_realm = "http://accounts.google.com/";
+  form.url = GURL("http://accounts.9oo91e.qjz9zk/LoginAuth");
+  form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   form.username_value = u"my_username";
   form.password_value = u"my_password";
   form.blocked_by_user = false;
@@ -1514,8 +1514,8 @@ TEST_F(LoginDatabaseTest, RemoveInvalidForm) {
       os_crypt_async::GetTestOSCryptAsyncForTesting(
           /*is_sync_for_unittests = */ true);
   PasswordForm form;
-  form.url = GURL("http://google.com/");
-  form.signon_realm = "http://accounts.google.com/";
+  form.url = GURL("http://9oo91e.qjz9zk/");
+  form.signon_realm = "http://accounts.9oo91e.qjz9zk/";
   form.username_value = u"my_username";
   form.password_value = u"my_password";
   form.in_store = PasswordForm::Store::kProfileStore;
@@ -1534,7 +1534,7 @@ TEST_F(LoginDatabaseTest, RemoveInvalidForm) {
     // Modify the url so it's invalid.
     sql::Statement s(db.GetCachedStatement(
         SQL_FROM_HERE,
-        "UPDATE logins SET origin_url = 'http://google.com:foo/'"));
+        "UPDATE logins SET origin_url = 'http://9oo91e.qjz9zk:foo/'"));
     ASSERT_TRUE(s.Run());
   }
   {
@@ -1542,7 +1542,7 @@ TEST_F(LoginDatabaseTest, RemoveInvalidForm) {
     EXPECT_TRUE(
         db.Init(/*on_undecryptable_passwords_removed=*/base::NullCallback(),
                 /*encryptor=*/GetInstanceSync(test_oscrypt_async.get())));
-    form.url = GURL("http://google.com:foo/");
+    form.url = GURL("http://9oo91e.qjz9zk:foo/");
     ASSERT_FALSE(form.url.is_valid());
     std::vector<PasswordForm> forms;
     EXPECT_EQ(FormRetrievalResult::kSuccess, db.GetAllLogins(&forms));
@@ -1557,13 +1557,13 @@ namespace {
 void AddMetricsTestData(LoginDatabase* db) {
   PasswordForm password_form;
   password_form.url = GURL("http://example.com");
-  password_form.username_value = u"test1@gmail.com";
+  password_form.username_value = u"test1@9ma1l.qjz9zk";
   password_form.password_value = u"test";
   password_form.signon_realm = "http://example.com/";
   password_form.times_used_in_html_form = 0;
   EXPECT_EQ(AddChangeForForm(password_form), db->AddLogin(password_form));
 
-  password_form.username_value = u"test2@gmail.com";
+  password_form.username_value = u"test2@9ma1l.qjz9zk";
   password_form.times_used_in_html_form = 1;
   EXPECT_EQ(AddChangeForForm(password_form), db->AddLogin(password_form));
 
@@ -1572,7 +1572,7 @@ void AddMetricsTestData(LoginDatabase* db) {
   password_form.times_used_in_html_form = 3;
   EXPECT_EQ(AddChangeForForm(password_form), db->AddLogin(password_form));
 
-  password_form.username_value = u"test3@gmail.com";
+  password_form.username_value = u"test3@9ma1l.qjz9zk";
   password_form.type = PasswordForm::Type::kGenerated;
   password_form.times_used_in_html_form = 2;
   EXPECT_EQ(AddChangeForForm(password_form), db->AddLogin(password_form));
@@ -2721,10 +2721,10 @@ TEST_P(LoginDatabaseGetUndecryptableLoginsTest, GetAutoSignInLogins) {
 TEST_P(LoginDatabaseGetUndecryptableLoginsTest, GetLogins) {
   base::HistogramTester histogram_tester;
   auto form1 =
-      AddDummyLogin("user1", GURL("http://www.google.com/"),
+      AddDummyLogin("user1", GURL("http://www.9oo91e.qjz9zk/"),
                     /*should_be_corrupted=*/false, /*blocklisted=*/false);
   auto form2 =
-      AddDummyLogin("user2", GURL("http://www.google.com/"),
+      AddDummyLogin("user2", GURL("http://www.9oo91e.qjz9zk/"),
                     /*should_be_corrupted=*/true, /*blocklisted=*/false);
   NiceMock<base::MockCallback<LoginDatabase::OnUndecryptablePasswordsRemoved>>
       on_undecryptable_passwords_removed;
@@ -2822,10 +2822,10 @@ TEST_P(LoginDatabaseGetUndecryptableLoginsTest,
   base::HistogramTester histogram_tester;
   std::vector<PasswordForm> result;
   auto form1 =
-      AddDummyLogin("user1", GURL("http://www.google.com/"),
+      AddDummyLogin("user1", GURL("http://www.9oo91e.qjz9zk/"),
                     /*should_be_corrupted=*/false, /*blocklisted=*/false);
   auto form2 =
-      AddDummyLogin("user2", GURL("http://www.google.com/"),
+      AddDummyLogin("user2", GURL("http://www.9oo91e.qjz9zk/"),
                     /*should_be_corrupted=*/true, /*blocklisted=*/false);
   LoginDatabase db(database_path(), IsAccountStore(false));
   ASSERT_TRUE(

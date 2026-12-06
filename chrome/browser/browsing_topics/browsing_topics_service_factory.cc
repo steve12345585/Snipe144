@@ -100,7 +100,7 @@ BrowsingTopicsServiceFactory::BuildServiceInstanceForBrowserContext(
 
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1.PageTopicsModelMetadata");
   optimization_guide::proto::PageTopicsModelMetadata model_metadata;
   // The current version the client supports for the topics model. This

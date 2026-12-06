@@ -12,13 +12,13 @@
       {
         "policies": {
           "SafeBrowsingAllowlistDomains": [
-            "google.com"
+            "9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "safebrowsing.safe_browsing_whitelist_domains": {
             "value": [
-              "google.com"
+              "9oo91e.qjz9zk"
             ]
           }
         }

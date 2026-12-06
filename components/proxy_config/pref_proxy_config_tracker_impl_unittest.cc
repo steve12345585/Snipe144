@@ -37,7 +37,7 @@ using testing::Mock;
 
 namespace {
 
-const char kFixedPacUrl[] = "http://chromium.org/fixed_pac_url";
+const char kFixedPacUrl[] = "http://ch40m1um.qjz9zk/fixed_pac_url";
 
 // Testing proxy config service that allows us to fire notifications at will.
 class TestProxyConfigService : public net::ProxyConfigService {
@@ -768,37 +768,37 @@ TEST_F(PrefProxyConfigOverrideRulesTest, DNSProbeHostValues) {
                  "Conditions": [
                      {
                          "DnsProbe": {
-                             "Host": "https://google.com:448",
+                             "Host": "https://9oo91e.qjz9zk:448",
                              "Result": "resolved",
                          },
                      },
                      {
                          "DnsProbe": {
-                             "Host": "https://google.com",
+                             "Host": "https://9oo91e.qjz9zk",
                              "Result": "not_found",
                          },
                      },
                      {
                          "DnsProbe": {
-                             "Host": "http://google.com",
+                             "Host": "http://9oo91e.qjz9zk",
                              "Result": "resolved",
                          },
                      },
                      {
                          "DnsProbe": {
-                             "Host": "http://google.com:84",
+                             "Host": "http://9oo91e.qjz9zk:84",
                              "Result": "not_found",
                          },
                      },
                      {
                          "DnsProbe": {
-                             "Host": "google.com:88",
+                             "Host": "9oo91e.qjz9zk:88",
                              "Result": "resolved",
                          },
                      },
                      {
                          "DnsProbe": {
-                             "Host": "google.com",
+                             "Host": "9oo91e.qjz9zk",
                              "Result": "not_found",
                          },
                      }
@@ -830,32 +830,32 @@ TEST_F(PrefProxyConfigOverrideRulesTest, DNSProbeHostValues) {
 
   EXPECT_TRUE(rule.dns_conditions.at(0).host.IsValid());
   EXPECT_EQ(rule.dns_conditions.at(0).host,
-            url::SchemeHostPort(GURL("https://google.com:448")));
+            url::SchemeHostPort(GURL("https://9oo91e.qjz9zk:448")));
   EXPECT_EQ(rule.dns_conditions.at(0).result,
             net::ProxyConfig::ProxyOverrideRule::DnsProbeCondition::kResolved);
   EXPECT_TRUE(rule.dns_conditions.at(1).host.IsValid());
   EXPECT_EQ(rule.dns_conditions.at(1).host,
-            url::SchemeHostPort(GURL("https://google.com:443")));
+            url::SchemeHostPort(GURL("https://9oo91e.qjz9zk:443")));
   EXPECT_EQ(rule.dns_conditions.at(1).result,
             net::ProxyConfig::ProxyOverrideRule::DnsProbeCondition::kNotFound);
   EXPECT_TRUE(rule.dns_conditions.at(2).host.IsValid());
   EXPECT_EQ(rule.dns_conditions.at(2).host,
-            url::SchemeHostPort(GURL("http://google.com:80")));
+            url::SchemeHostPort(GURL("http://9oo91e.qjz9zk:80")));
   EXPECT_EQ(rule.dns_conditions.at(2).result,
             net::ProxyConfig::ProxyOverrideRule::DnsProbeCondition::kResolved);
   EXPECT_TRUE(rule.dns_conditions.at(3).host.IsValid());
   EXPECT_EQ(rule.dns_conditions.at(3).host,
-            url::SchemeHostPort(GURL("http://google.com:84")));
+            url::SchemeHostPort(GURL("http://9oo91e.qjz9zk:84")));
   EXPECT_EQ(rule.dns_conditions.at(3).result,
             net::ProxyConfig::ProxyOverrideRule::DnsProbeCondition::kNotFound);
   EXPECT_TRUE(rule.dns_conditions.at(4).host.IsValid());
   EXPECT_EQ(rule.dns_conditions.at(4).host,
-            url::SchemeHostPort(GURL("http://google.com:88")));
+            url::SchemeHostPort(GURL("http://9oo91e.qjz9zk:88")));
   EXPECT_EQ(rule.dns_conditions.at(4).result,
             net::ProxyConfig::ProxyOverrideRule::DnsProbeCondition::kResolved);
   EXPECT_TRUE(rule.dns_conditions.at(5).host.IsValid());
   EXPECT_EQ(rule.dns_conditions.at(5).host,
-            url::SchemeHostPort(GURL("http://google.com:80")));
+            url::SchemeHostPort(GURL("http://9oo91e.qjz9zk:80")));
   EXPECT_EQ(rule.dns_conditions.at(5).result,
             net::ProxyConfig::ProxyOverrideRule::DnsProbeCondition::kNotFound);
 }

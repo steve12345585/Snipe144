@@ -98,12 +98,12 @@ IN_PROC_BROWSER_TEST_F(SerialTest, NavigateWithChooserCrossOrigin) {
   EXPECT_TRUE(waiter->has_shown());
 
   EXPECT_TRUE(content::ExecJs(web_contents,
-                              "document.location.href = 'https://google.com'"));
+                              "document.location.href = 'https://9oo91e.qjz9zk'"));
 
   observer.Wait();
   waiter->WaitForChange();
   EXPECT_TRUE(waiter->has_closed());
-  EXPECT_EQ(GURL("https://google.com"), web_contents->GetLastCommittedURL());
+  EXPECT_EQ(GURL("https://9oo91e.qjz9zk"), web_contents->GetLastCommittedURL());
 }
 
 IN_PROC_BROWSER_TEST_F(SerialTest, RemovePort) {

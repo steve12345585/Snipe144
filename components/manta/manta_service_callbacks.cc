@@ -23,10 +23,10 @@ namespace manta {
 
 namespace {
 constexpr char kTypeUrlRpcErrorInfo[] =
-    "type.googleapis.com/google.rpc.ErrorInfo";
+    "type.9oo91eapis.qjz9zk/google.rpc.ErrorInfo";
 constexpr char kTypeUrlRpcLocalizedMessage[] =
-    "type.googleapis.com/google.rpc.LocalizedMessage";
-constexpr char kExpectedEndPointDomain[] = "aratea-pa.googleapis.com";
+    "type.9oo91eapis.qjz9zk/google.rpc.LocalizedMessage";
+constexpr char kExpectedEndPointDomain[] = "aratea-pa.9oo91eapis.qjz9zk";
 
 // Maps the RpcErrorInfo.reason to MantaStatusCode.
 std::optional<MantaStatusCode> MapServerFailureReasonToMantaStatusCode(

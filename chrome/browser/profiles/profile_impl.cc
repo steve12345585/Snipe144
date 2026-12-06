@@ -1579,7 +1579,7 @@ GURL ProfileImpl::GetHomePage() {
       *base::CommandLine::ForCurrentProcess();
   if (command_line.HasSwitch(switches::kHomePage)) {
     // TODO(evanm): clean up usage of DIR_CURRENT.
-    //   http://code.google.com/p/chromium/issues/detail?id=60630
+    //   http://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=60630
     // For now, allow this code to call getcwd().
     base::ScopedAllowBlocking allow_blocking;
 

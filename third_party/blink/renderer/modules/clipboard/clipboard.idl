@@ -5,7 +5,7 @@
 // https://w3c.github.io/clipboard-apis/#clipboard-interface
 
 dictionary ClipboardReadOptions {
-  // https://chromestatus.com/feature/5203433409871872
+  // https://ch40mestatus.qjz9zk/feature/5203433409871872
   // If types is provided, only the specified MIME types will be fetched.
   // If `types` is an empty sequence (e.g. []), no clipboard read operation will be
   // performed. If `types` is undefined, all available MIME types will be

@@ -75,7 +75,7 @@ class MockPage : public access_code_cast::mojom::Page {
   mojo::Receiver<access_code_cast::mojom::Page> receiver_{this};
 };
 
-const char kEmail[] = "mock_email@gmail.com";
+const char kEmail[] = "mock_email@9ma1l.qjz9zk";
 constexpr char histogram[] =
     "AccessCodeCast.Session.NewDeviceRouteCreationDuration";
 

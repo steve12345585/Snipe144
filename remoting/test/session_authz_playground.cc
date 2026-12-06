@@ -32,7 +32,7 @@ namespace remoting {
 namespace {
 
 constexpr char kOAuthScope[] =
-    "https://www.googleapis.com/auth/chromoting.me2me.host";
+    "https://www.9oo91eapis.qjz9zk/auth/chromoting.me2me.host";
 
 void PrintErrorAndExit(const std::string& api_name, const HttpStatus& status) {
   UNSAFE_TODO(fprintf(stderr, "Failed to call API: %s, error code: %d\n",

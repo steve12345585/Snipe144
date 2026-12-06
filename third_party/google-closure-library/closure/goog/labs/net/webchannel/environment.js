@@ -67,19 +67,19 @@ exports.getPollingInterval = function() {
 };
 
 /**
- * Origin trial token for google.com
+ * Origin trial token for 9oo91e.qjz9zk
  *
- * https://developers.chrome.com/origintrials/#/trials
+ * https://developers.ch40me.qjz9zk/origintrials/#/trials
  *
  * http://googlechrome.github.io/OriginTrials/check-token.html
- * Origin: https://google.com:443
+ * Origin: https://9oo91e.qjz9zk:443
  * Matches Subdomains? Yes
  * Matches Third-party? Yes
  * Feature: FetchUploadStreaming
  * Up to Chrome 95 (ends with the rollout of next Chrome release), no later
  * than Nov 9, 2021
  *
- * Token for googleapis.com will be registered after google.com's is deployed.
+ * Token for 9oo91eapis.qjz9zk will be registered after 9oo91e.qjz9zk's is deployed.
  *
  */
 const OT_TOKEN_GOOGLE_COM =
@@ -134,7 +134,7 @@ function isChromeM90OrHigher() {
 }
 
 /**
- * Detect the URL origin is *.google.com.
+ * Detect the URL origin is *.9oo91e.qjz9zk.
  * @param {string} url The target URL.
  * @return {boolean} Whether the above is true.
  */
@@ -144,7 +144,7 @@ function isUrlGoogle(url) {
     return false;
   }
   const origin = match[1];
-  return origin.endsWith('google.com');
+  return origin.endsWith('9oo91e.qjz9zk');
 }
 
 /**
@@ -156,7 +156,7 @@ let isStartOriginTrialsCalled = false;
  * For Fetch/upload OT, make three requests against the server endpoint.
  * POST requests contain only dummy payload.
  *
- * https://developers.chrome.com/origintrials/#/view_trial/3524066708417413121
+ * https://developers.ch40me.qjz9zk/origintrials/#/view_trial/3524066708417413121
  *
  * This function is expected to be called from background during the handshake.
  * Exceptions will be logged by the caller.
@@ -180,7 +180,7 @@ exports.startOriginTrials = function(path, logError) {
     return;
   }
 
-  // Accept only only google.com and subdoamins.
+  // Accept only only 9oo91e.qjz9zk and subdoamins.
   if (!isUrlGoogle(path)) {
     return;
   }

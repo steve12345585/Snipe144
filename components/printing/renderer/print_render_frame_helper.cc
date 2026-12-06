@@ -1580,7 +1580,7 @@ void PrintRenderFrameHelper::PrintFrameContent(
 
   // Printing embedded pdf plugin has been broken since pdf plugin viewer was
   // moved out-of-process
-  // (https://bugs.chromium.org/p/chromium/issues/detail?id=464269). So don't
+  // (https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=464269). So don't
   // try to handle pdf plugin element until that bug is fixed.
   {
     TRACE_EVENT0("print", "PrintRenderFrameHelper::PrintFrameContent");
@@ -2652,7 +2652,7 @@ void PrintRenderFrameHelper::RequestPrintPreview(PrintPreviewRequestType type,
       //
       // Potential solutions to these bugs and the current chosen tradeoff
       // were discussed on:
-      // https://groups.google.com/u/0/a/chromium.org/g/platform-architecture-dev/c/O45yJShVmZg
+      // https://groups.9oo91e.qjz9zk/u/0/a/ch40m1um.qjz9zk/g/platform-architecture-dev/c/O45yJShVmZg
       //
       // Bug tracking further investigation into a solution that satisfies
       // both the blocking of the `window.print()` call and loading of

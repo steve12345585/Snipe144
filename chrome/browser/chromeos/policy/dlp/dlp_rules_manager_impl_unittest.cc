@@ -37,22 +37,22 @@ namespace policy {
 namespace {
 
 constexpr char kExampleUrl[] = "https://www.example.com";
-constexpr char kGoogleUrl[] = "https://www.google.com";
+constexpr char kGoogleUrl[] = "https://www.9oo91e.qjz9zk";
 constexpr char kWildCardMatching[] = "*";
-constexpr char kGmailUrl[] = "https://www.gmail.com";
+constexpr char kGmailUrl[] = "https://www.9ma1l.qjz9zk";
 constexpr char kCompanyUrl[] = "https://company.com";
-constexpr char kDriveUrl[] = "https://drive.google.com";
+constexpr char kDriveUrl[] = "https://drive.9oo91e.qjz9zk";
 constexpr char kOneDriveUrl[] = "https://onedrive.live.com";
 
 constexpr char kHttpsPrefix[] = "https://www.";
 
-constexpr char kChatPattern[] = "chat.google.com";
+constexpr char kChatPattern[] = "chat.9oo91e.qjz9zk";
 constexpr char kSalesforcePattern[] = "salesforce.com";
-constexpr char kDocsPattern[] = "docs.google.com";
-constexpr char kDrivePattern[] = "drive.google.com";
+constexpr char kDocsPattern[] = "docs.9oo91e.qjz9zk";
+constexpr char kDrivePattern[] = "drive.9oo91e.qjz9zk";
 constexpr char kCompanyPattern[] = ".company.com";
-constexpr char kGooglePattern[] = "google.com";
-constexpr char kMailPattern[] = "mail.google.com";
+constexpr char kGooglePattern[] = "9oo91e.qjz9zk";
+constexpr char kMailPattern[] = "mail.9oo91e.qjz9zk";
 constexpr char kOneDrivePattern[] = "onedrive.live.com";
 
 constexpr char kWrongRestriction[] = "WrongRestriction";
@@ -528,7 +528,7 @@ TEST_F(DlpRulesManagerImplTest, IsRestricted_MultipleURLs) {
 }
 
 TEST_F(DlpRulesManagerImplTest, WarnPriority) {
-  dlp_test_util::DlpRule rule1(kRuleName1, "Warn on every copy from google.com",
+  dlp_test_util::DlpRule rule1(kRuleName1, "Warn on every copy from 9oo91e.qjz9zk",
                                kRuleId1);
   rule1.AddSrcUrl(kGooglePattern)
       .AddDstUrl(kWildCardMatching)

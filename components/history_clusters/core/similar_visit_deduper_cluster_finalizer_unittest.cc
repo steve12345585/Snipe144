@@ -37,14 +37,14 @@ TEST_F(SimilarVisitDeduperClusterFinalizerTest,
        DedupeExactSimilarVisitUrlForDedupingAndTitle) {
   // canonical_visit has the same URL for deduping as Visit1.
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
   visit.annotated_visit.url_row.set_title(u"sametitle");
   visit.annotated_visit.context_annotations.total_foreground_duration =
       base::Seconds(20);
   visit.url_for_display = u"someurl";
 
   history::ClusterVisit canonical_visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(2, GURL("https://google.com/#abc")));
+      testing::CreateDefaultAnnotatedVisit(2, GURL("https://9oo91e.qjz9zk/#abc")));
   canonical_visit.annotated_visit.url_row.set_title(u"sametitle");
   canonical_visit.url_for_display = u"someurl";
 
@@ -67,7 +67,7 @@ TEST_F(SimilarVisitDeduperClusterFinalizerTest,
   // canonical_visit has the same normalized URL as Visit1.
   history::ClusterVisit visit =
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          1, GURL("https://google.com/exacturl?blargh")));
+          1, GURL("https://9oo91e.qjz9zk/exacturl?blargh")));
   visit.annotated_visit.url_row.set_title(u"title1");
   visit.annotated_visit.context_annotations.total_foreground_duration =
       base::Seconds(20);
@@ -75,7 +75,7 @@ TEST_F(SimilarVisitDeduperClusterFinalizerTest,
 
   history::ClusterVisit canonical_visit =
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          2, GURL("https://google.com/exacturl?blargh")));
+          2, GURL("https://9oo91e.qjz9zk/exacturl?blargh")));
   canonical_visit.annotated_visit.url_row.set_title(u"title2");
   canonical_visit.url_for_display = u"someurl";
 
@@ -97,10 +97,10 @@ TEST_F(SimilarVisitDeduperClusterFinalizerTest,
        DedupeRespectsDifferentSimilarVisits) {
   history::ClusterVisit visit =
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          1, GURL("https://google.com/differenturl")));
+          1, GURL("https://9oo91e.qjz9zk/differenturl")));
 
   history::ClusterVisit canonical_visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(2, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(2, GURL("https://9oo91e.qjz9zk/")));
   canonical_visit.annotated_visit.url_row.set_title(u"someothertitle");
 
   history::Cluster cluster;

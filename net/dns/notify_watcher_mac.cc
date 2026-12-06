@@ -50,7 +50,7 @@ void NotifyWatcherMac::OnFileCanReadWithoutBlocking() {
     return;
   }
   // Ignoring |token| value to avoid possible endianness mismatch:
-  // https://openradar.appspot.com/8821081
+  // https://openradar.8pp2p8t.qjz9zk/8821081
   callback_.Run(true);
 }
 

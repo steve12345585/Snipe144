@@ -592,7 +592,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientWalletCredentialSyncTest,
   EXPECT_EQ(0uL, paydm->GetCreditCards().size());
 }
 
-// Verify when the corresponding card of a CVC is deleted from pay.google.com
+// Verify when the corresponding card of a CVC is deleted from pay.9oo91e.qjz9zk
 // and wallet data sync is triggered, it will delete the orphaned CVC from local
 // DB and Chrome sync server.
 IN_PROC_BROWSER_TEST_P(SingleClientWalletCredentialSyncTest,

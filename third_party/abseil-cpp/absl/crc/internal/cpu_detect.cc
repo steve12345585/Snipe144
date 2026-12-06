@@ -44,7 +44,7 @@
 extern void __cpuid(int[4], int);
 #elif !defined(_WIN32) && !defined(_WIN64)
 // MSVC defines this function for us.
-// https://learn.microsoft.com/en-us/cpp/intrinsics/cpuid-cpuidex
+// https://learn.m1cr050ft.qjz9zk/en-us/cpp/intrinsics/cpuid-cpuidex
 static void __cpuid(int cpu_info[4], int info_type) {
   __asm__ volatile("cpuid \n\t"
                    : "=a"(cpu_info[0]), "=b"(cpu_info[1]), "=c"(cpu_info[2]),
@@ -92,7 +92,7 @@ CpuType GetIntelCpuType() {
   // (See Intel 64 and IA-32 Architectures Software Developer's Manual
   // Volume 2A: Instruction Set Reference, A-M CPUID).
   // https://www.intel.com/content/www/us/en/architecture-and-technology/64-ia-32-architectures-software-developer-vol-2a-manual.html
-  // https://learn.microsoft.com/en-us/cpp/intrinsics/cpuid-cpuidex
+  // https://learn.m1cr050ft.qjz9zk/en-us/cpp/intrinsics/cpuid-cpuidex
   int cpu_info[4];
   __cpuid(cpu_info, 1);
 
@@ -169,7 +169,7 @@ CpuType GetAmdCpuType() {
   // ecx = 0 to cpuid.  The response is returned in eax, ebx, ecx and edx.
   // (See Intel 64 and IA-32 Architectures Software Developer's Manual
   // Volume 2A: Instruction Set Reference, A-M CPUID).
-  // https://learn.microsoft.com/en-us/cpp/intrinsics/cpuid-cpuidex
+  // https://learn.m1cr050ft.qjz9zk/en-us/cpp/intrinsics/cpuid-cpuidex
   int cpu_info[4];
   __cpuid(cpu_info, 1);
 

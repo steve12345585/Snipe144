@@ -665,9 +665,9 @@ TEST_F(TabGroupsPageHandlerTest, GetFakeTabGroups) {
   EXPECT_EQ(3u, group1->favicon_urls.size());
   EXPECT_EQ(group1->total_tab_count,
             static_cast<int>(group1->favicon_urls.size()));
-  EXPECT_EQ(GURL("https://www.google.com"), group1->favicon_urls[0]);
-  EXPECT_EQ(GURL("https://www.google.com"), group1->favicon_urls[1]);
-  EXPECT_EQ(GURL("https://www.google.com"), group1->favicon_urls[2]);
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk"), group1->favicon_urls[0]);
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk"), group1->favicon_urls[1]);
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk"), group1->favicon_urls[2]);
   EXPECT_EQ("Recently used", group1->update_time);
   EXPECT_EQ("Test Device", group1->device_name);
   EXPECT_EQ(false, group1->is_shared_tab_group);

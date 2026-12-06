@@ -3,7 +3,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Contains routines for printing protocol messages in text format.
 
@@ -17,7 +17,7 @@ Simple usage example::
   message = text_format.Parse(text_proto, my_proto_pb2.MyMessage())
 """
 
-__author__ = 'kenton@google.com (Kenton Varda)'
+__author__ = 'kenton@9oo91e.qjz9zk (Kenton Varda)'
 
 # TODO Import thread contention leads to test failures.
 import encodings.raw_unicode_escape  # pylint: disable=unused-import
@@ -1040,7 +1040,7 @@ class _Parser(object):
 
   def _ConsumeAnyTypeUrl(self, tokenizer):
     """Consumes a google.protobuf.Any type URL and returns the type name."""
-    # Consume "type.googleapis.com/".
+    # Consume "type.9oo91eapis.qjz9zk/".
     prefix = [tokenizer.ConsumeIdentifier()]
     tokenizer.Consume('.')
     prefix.append(tokenizer.ConsumeIdentifier())

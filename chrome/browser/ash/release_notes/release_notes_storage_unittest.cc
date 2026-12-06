@@ -86,7 +86,7 @@ class ReleaseNotesStorageTest : public testing::Test,
   std::unique_ptr<ReleaseNotesStorage> release_notes_storage_;
 
   // Data members for SetUpProfile().
-  std::string email_ = "test@gmail.com";
+  std::string email_ = "test@9ma1l.qjz9zk";
   bool is_guest_ = false;
   bool is_managed_ = false;
   bool is_ephemeral_ = false;
@@ -172,7 +172,7 @@ TEST_F(ReleaseNotesStorageTest, ShouldNotShowReleaseNotesForManagedProfile) {
 
 TEST_F(ReleaseNotesStorageTest, ShouldShowReleaseNotesForGoogler) {
   is_managed_ = true;
-  email_ = "test@google.com";
+  email_ = "test@9oo91e.qjz9zk";
   SetUpProfile();
 
   EXPECT_EQ(true, release_notes_storage_->ShouldNotify());

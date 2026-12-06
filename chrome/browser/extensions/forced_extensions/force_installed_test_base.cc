@@ -32,7 +32,7 @@ const char ForceInstalledTestBase::kExtensionId2[] =
 const char ForceInstalledTestBase::kExtensionName1[] = "name1";
 const char ForceInstalledTestBase::kExtensionName2[] = "name2";
 const char ForceInstalledTestBase::kExtensionUpdateUrl[] =
-    "https://clients2.google.com/service/update2/crx";  // URL of Chrome Web
+    "https://clients2.9oo91e.qjz9zk/service/update2/crx";  // URL of Chrome Web
                                                         // Store backend.
 const char ForceInstalledTestBase::kOffStoreUpdateUrl[] =
     "https://www.example.com/update2/crx";

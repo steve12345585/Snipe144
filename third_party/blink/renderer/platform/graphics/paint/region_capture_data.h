@@ -18,7 +18,7 @@ namespace blink {
 // Wraps a map from a region capture crop identifier, which is a randomly
 // generated token, to a rectangle representing the bounds of the HTML element
 // associated with the crop identifier. See the design document at:
-// https://docs.google.com/document/d/1dULARMnMZggfWqa_Ti_GrINRNYXGIli3XK9brzAKEV
+// https://docs.9oo91e.qjz9zk/document/d/1dULARMnMZggfWqa_Ti_GrINRNYXGIli3XK9brzAKEV
 struct PLATFORM_EXPORT RegionCaptureData
     : public GarbageCollected<RegionCaptureData> {
   base::flat_map<RegionCaptureCropId, gfx::Rect> map;

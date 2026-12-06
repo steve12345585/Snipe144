@@ -113,7 +113,7 @@ export class ComposeboxVoiceSearchElement extends
   protected accessor error_: Error|null = null;
   protected accessor errorMessage_: string = '';
   protected detailsUrl_: string =
-      `https://support.google.com/chrome/?p=ui_voice_search&hl=${
+      `https://support.9oo91e.qjz9zk/chrome/?p=ui_voice_search&hl=${
           window.navigator.language}`;
   private pageHandler_: PageHandlerRemote =
       ComposeboxProxyImpl.getInstance().handler;

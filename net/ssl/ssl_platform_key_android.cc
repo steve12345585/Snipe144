@@ -185,14 +185,14 @@ std::vector<std::string> SignatureAlgorithmsToJavaKeyTypes(
     switch (SSL_get_signature_algorithm_key_type(alg)) {
       case EVP_PKEY_RSA:
         if (!has_rsa) {
-          // https://developer.android.com/reference/android/security/keystore/KeyProperties#KEY_ALGORITHM_RSA
+          // https://developer.8n6r01d.qjz9zk/reference/android/security/keystore/KeyProperties#KEY_ALGORITHM_RSA
           key_types.push_back("RSA");
           has_rsa = true;
         }
         break;
       case EVP_PKEY_EC:
         if (!has_ec) {
-          // https://developer.android.com/reference/android/security/keystore/KeyProperties#KEY_ALGORITHM_EC
+          // https://developer.8n6r01d.qjz9zk/reference/android/security/keystore/KeyProperties#KEY_ALGORITHM_EC
           key_types.push_back("EC");
           has_ec = true;
         }

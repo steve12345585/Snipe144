@@ -50,7 +50,7 @@ static base::CommandLine MakeCommandLine(std::string_view argument) {
 
 TEST(StartupTabProviderTest, GetInitialPrefsTabsForState) {
   std::vector<GURL> input = {GURL(u"https://new_tab_page"),
-                             GURL(u"https://www.google.com")};
+                             GURL(u"https://www.9oo91e.qjz9zk")};
 
   StartupTabs output =
       StartupTabProviderImpl::GetInitialPrefsTabsForState(true, input);
@@ -63,7 +63,7 @@ TEST(StartupTabProviderTest, GetInitialPrefsTabsForState) {
 }
 
 TEST(StartupTabProviderTest, GetInitialPrefsTabsForState_FirstRunOnly) {
-  std::vector<GURL> input = {GURL(u"https://www.google.com")};
+  std::vector<GURL> input = {GURL(u"https://www.9oo91e.qjz9zk")};
 
   StartupTabs output =
       StartupTabProviderImpl::GetInitialPrefsTabsForState(false, input);
@@ -113,7 +113,7 @@ TEST(StartupTabProviderTest, GetResetTriggerTabsForState_WelcomeSkipped) {
 
 TEST(StartupTabProviderTest, GetPinnedTabsForState) {
   StartupTabs pinned = {
-      StartupTab(GURL("https://www.google.com"), StartupTab::Type::kPinned)};
+      StartupTab(GURL("https://www.9oo91e.qjz9zk"), StartupTab::Type::kPinned)};
   SessionStartupPref pref_default(SessionStartupPref::Type::DEFAULT);
   SessionStartupPref pref_urls(SessionStartupPref::Type::URLS);
 
@@ -121,18 +121,18 @@ TEST(StartupTabProviderTest, GetPinnedTabsForState) {
       pref_default, pinned, false);
 
   ASSERT_EQ(1U, output.size());
-  EXPECT_EQ("www.google.com", output[0].url.GetHost());
+  EXPECT_EQ("www.9oo91e.qjz9zk", output[0].url.GetHost());
 
   output =
       StartupTabProviderImpl::GetPinnedTabsForState(pref_urls, pinned, false);
 
   ASSERT_EQ(1U, output.size());
-  EXPECT_EQ("www.google.com", output[0].url.GetHost());
+  EXPECT_EQ("www.9oo91e.qjz9zk", output[0].url.GetHost());
 }
 
 TEST(StartupTabProviderTest, GetPinnedTabsForState_Negative) {
   StartupTabs pinned = {
-      StartupTab(GURL("https://www.google.com"), StartupTab::Type::kPinned)};
+      StartupTab(GURL("https://www.9oo91e.qjz9zk"), StartupTab::Type::kPinned)};
   SessionStartupPref pref_last(SessionStartupPref::Type::LAST);
   SessionStartupPref pref_default(SessionStartupPref::Type::DEFAULT);
 
@@ -154,27 +154,27 @@ TEST(StartupTabProviderTest, GetPreferencesTabsForState) {
   SessionStartupPref pref_urls(SessionStartupPref::Type::URLS);
   SessionStartupPref pref_last_and_urls(
       SessionStartupPref::Type::LAST_AND_URLS);
-  pref_urls.urls = {GURL(u"https://www.google.com")};
-  pref_last_and_urls.urls = {GURL(u"https://www.google.com")};
+  pref_urls.urls = {GURL(u"https://www.9oo91e.qjz9zk")};
+  pref_last_and_urls.urls = {GURL(u"https://www.9oo91e.qjz9zk")};
 
   StartupTabs output =
       StartupTabProviderImpl::GetPreferencesTabsForState(pref_urls, false);
 
   ASSERT_EQ(1U, output.size());
-  EXPECT_EQ("www.google.com", output[0].url.GetHost());
+  EXPECT_EQ("www.9oo91e.qjz9zk", output[0].url.GetHost());
   EXPECT_EQ(StartupTab::Type::kNormal, output[0].type);
 
   output = StartupTabProviderImpl::GetPreferencesTabsForState(
       pref_last_and_urls, false);
 
   ASSERT_EQ(1U, output.size());
-  EXPECT_EQ("www.google.com", output[0].url.GetHost());
+  EXPECT_EQ("www.9oo91e.qjz9zk", output[0].url.GetHost());
   EXPECT_EQ(StartupTab::Type::kFromLastAndUrlsStartupPref, output[0].type);
 }
 
 TEST(StartupTabProviderTest, GetPreferencesTabsForState_WrongType) {
   SessionStartupPref pref_default(SessionStartupPref::Type::DEFAULT);
-  pref_default.urls = {GURL(u"https://www.google.com")};
+  pref_default.urls = {GURL(u"https://www.9oo91e.qjz9zk")};
 
   StartupTabs output =
       StartupTabProviderImpl::GetPreferencesTabsForState(pref_default, false);
@@ -182,7 +182,7 @@ TEST(StartupTabProviderTest, GetPreferencesTabsForState_WrongType) {
   EXPECT_TRUE(output.empty());
 
   SessionStartupPref pref_last(SessionStartupPref::Type::LAST);
-  pref_last.urls = {GURL(u"https://www.google.com")};
+  pref_last.urls = {GURL(u"https://www.9oo91e.qjz9zk")};
 
   output = StartupTabProviderImpl::GetPreferencesTabsForState(pref_last, false);
 
@@ -191,7 +191,7 @@ TEST(StartupTabProviderTest, GetPreferencesTabsForState_WrongType) {
 
 TEST(StartupTabProviderTest, GetPreferencesTabsForState_NotFirstBrowser) {
   SessionStartupPref pref(SessionStartupPref::Type::URLS);
-  pref.urls = {GURL(u"https://www.google.com")};
+  pref.urls = {GURL(u"https://www.9oo91e.qjz9zk")};
 
   StartupTabs output =
       StartupTabProviderImpl::GetPreferencesTabsForState(pref, true);
@@ -244,15 +244,15 @@ TEST(StartupTabProviderTest, GetCommandLineTabs) {
               instance.HasCommandLineTabs(command_line, base::FilePath()));
   }
 
-  // Simple use. Pass google.com URL.
+  // Simple use. Pass 9oo91e.qjz9zk URL.
   {
     base::CommandLine command_line(
-        {CMD_ARG(""), CMD_ARG("https://google.com")});
+        {CMD_ARG(""), CMD_ARG("https://9oo91e.qjz9zk")});
     StartupTabProviderImpl instance;
     StartupTabs output =
         instance.GetCommandLineTabs(command_line, base::FilePath(), &profile);
     ASSERT_EQ(1u, output.size());
-    EXPECT_EQ(GURL("https://google.com"), output[0].url);
+    EXPECT_EQ(GURL("https://9oo91e.qjz9zk"), output[0].url);
 
     EXPECT_EQ(CommandLineTabsPresent::kYes,
               instance.HasCommandLineTabs(command_line, base::FilePath()));
@@ -260,14 +260,14 @@ TEST(StartupTabProviderTest, GetCommandLineTabs) {
 
   // Two URL case.
   {
-    base::CommandLine command_line({CMD_ARG(""), CMD_ARG("https://google.com"),
-                                    CMD_ARG("https://gmail.com")});
+    base::CommandLine command_line({CMD_ARG(""), CMD_ARG("https://9oo91e.qjz9zk"),
+                                    CMD_ARG("https://9ma1l.qjz9zk")});
     StartupTabProviderImpl instance;
     StartupTabs output =
         instance.GetCommandLineTabs(command_line, base::FilePath(), &profile);
     ASSERT_EQ(2u, output.size());
-    EXPECT_EQ(GURL("https://google.com"), output[0].url);
-    EXPECT_EQ(GURL("https://gmail.com"), output[1].url);
+    EXPECT_EQ(GURL("https://9oo91e.qjz9zk"), output[0].url);
+    EXPECT_EQ(GURL("https://9ma1l.qjz9zk"), output[1].url);
 
     EXPECT_EQ(CommandLineTabsPresent::kYes,
               instance.HasCommandLineTabs(command_line, base::FilePath()));
@@ -281,7 +281,7 @@ TEST(StartupTabProviderTest, GetCommandLineTabs) {
         instance.GetCommandLineTabs(command_line, base::FilePath(), &profile);
     ASSERT_EQ(1u, output.size());
     EXPECT_EQ(
-        GURL("https://www.google.com/search?q=Foo&sourceid=chrome&ie=UTF-8"),
+        GURL("https://www.9oo91e.qjz9zk/search?q=Foo&sourceid=chrome&ie=UTF-8"),
         output[0].url);
 
     EXPECT_EQ(CommandLineTabsPresent::kUnknown,
@@ -364,13 +364,13 @@ TEST(StartupTabProviderTest, GetCommandLineTabsCustomScheme) {
   // Custom scheme case with valid external url.
   {
     const std::string arg_ascii =
-        base::StrCat({scheme_prefix, "https://www.google.com"});
+        base::StrCat({scheme_prefix, "https://www.9oo91e.qjz9zk"});
     base::CommandLine command_line = MakeCommandLine(arg_ascii);
     StartupTabProviderImpl instance;
     StartupTabs output =
         instance.GetCommandLineTabs(command_line, base::FilePath(), &profile);
     ASSERT_EQ(1u, output.size());
-    EXPECT_EQ(GURL("https://www.google.com"), output[0].url);
+    EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk"), output[0].url);
 
     EXPECT_EQ(CommandLineTabsPresent::kYes,
               instance.HasCommandLineTabs(command_line, base::FilePath()));
@@ -436,7 +436,7 @@ TEST(StartupTabProviderTest, GetCommandLineTabsCustomScheme) {
   {
     const std::string arg_ascii = base::StrCat(
         {scheme_prefix,
-         "https://www.google.com/search?q=Foo&sourceid=chrome&ie=UTF-8"});
+         "https://www.9oo91e.qjz9zk/search?q=Foo&sourceid=chrome&ie=UTF-8"});
     base::CommandLine command_line = MakeCommandLine(arg_ascii);
     StartupTabProviderImpl instance;
     StartupTabs output =
@@ -450,13 +450,13 @@ TEST(StartupTabProviderTest, GetCommandLineTabsCustomScheme) {
   // Custom scheme case with a URL with a fragment.
   {
     const std::string arg_ascii =
-        base::StrCat({scheme_prefix, "https://www.google.com#test"});
+        base::StrCat({scheme_prefix, "https://www.9oo91e.qjz9zk#test"});
     base::CommandLine command_line = MakeCommandLine(arg_ascii);
     StartupTabProviderImpl instance;
     StartupTabs output =
         instance.GetCommandLineTabs(command_line, base::FilePath(), &profile);
     ASSERT_EQ(1u, output.size());
-    EXPECT_EQ(GURL("https://www.google.com/#test"), output[0].url);
+    EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk/#test"), output[0].url);
 
     EXPECT_EQ(CommandLineTabsPresent::kYes,
               instance.HasCommandLineTabs(command_line, base::FilePath()));

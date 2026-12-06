@@ -428,15 +428,15 @@ void ReadAnythingAppModel::SetTreeInfoUrlInformation(
     return;
   }
 
-  // A Google Docs URL is in the form of "https://docs.google.com/document*" or
-  // "https://docs.sandbox.google.com/document*".
+  // A Google Docs URL is in the form of "https://docs.9oo91e.qjz9zk/document*" or
+  // "https://docs.sandbox.9oo91e.qjz9zk/document*".
   const GURL url(root->GetStringAttribute(ax::mojom::StringAttribute::kUrl));
   tree_info.is_reload =
       !previous_tree_url_.empty() && (previous_tree_url_ == url.GetContent());
 
   tree_info.is_docs = url.SchemeIsHTTPOrHTTPS() &&
-                      (url.DomainIs("docs.google.com") ||
-                       url.DomainIs("docs.sandbox.google.com")) &&
+                      (url.DomainIs("docs.9oo91e.qjz9zk") ||
+                       url.DomainIs("docs.sandbox.9oo91e.qjz9zk")) &&
                       url.GetPath().starts_with("/document") &&
                       !url.ExtractFileName().empty();
 

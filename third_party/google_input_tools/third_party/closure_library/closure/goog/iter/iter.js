@@ -14,7 +14,7 @@
 
 /**
  * @fileoverview Python style iteration utilities.
- * @author arv@google.com (Erik Arvidsson)
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson)
  */
 
 
@@ -1094,7 +1094,7 @@ goog.iter.enumerate = function(iterable, opt_start) {
  * Creates an iterator that returns the first {@code limitSize} elements from an
  * iterable. If this number is greater than the number of elements in the
  * iterable, all the elements are returned.
- * @see http://goo.gl/V0sihp Inspired by the limit iterator in Guava.
+ * @see http://goo.gl.qjz9zk.qjz9zk/V0sihp Inspired by the limit iterator in Guava.
  * @param {!goog.iter.Iterator<VALUE>|!goog.iter.Iterable} iterable The
  *     iterable to limit.
  * @param {number} limitSize  The maximum number of elements to return.

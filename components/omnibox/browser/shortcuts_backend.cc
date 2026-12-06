@@ -394,7 +394,7 @@ void ShortcutsBackend::AddOrUpdateShortcut(const std::u16string& text,
   // Try to expand the input to a full word so that inputs like 'Aram Kha' later
   // autocomplete 'Aram Khachaturian' instead of the incomplete input. Prefer
   // `contents` as the `description` & URL are usually less meaningful (e.g.
-  // 'docs.google.com/d/3SyB0Y83dG_WuxX' or 'Google Search'). Except when
+  // 'docs.9oo91e.qjz9zk/d/3SyB0Y83dG_WuxX' or 'Google Search'). Except when
   // `swap_contents_and_description` is true, which means the description
   // contains the title or meaningful text. Also consider the URL host, which
   // is usually also recognizable and helpful when there are whitespace or other

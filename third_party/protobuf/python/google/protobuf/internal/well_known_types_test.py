@@ -3,11 +3,11 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Test for google.protobuf.internal.well_known_types."""
 
-__author__ = 'jieluo@google.com (Jie Luo)'
+__author__ = 'jieluo@9oo91e.qjz9zk (Jie Luo)'
 
 import collections.abc as collections_abc
 import datetime
@@ -1027,7 +1027,7 @@ class AnyTest(unittest.TestCase):
     # Packs to Any.
     msg.value.Pack(all_types)
     self.assertEqual(
-        msg.value.type_url, 'type.googleapis.com/%s' % all_descriptor.full_name
+        msg.value.type_url, 'type.9oo91eapis.qjz9zk/%s' % all_descriptor.full_name
     )
     self.assertEqual(msg.value.value, all_types.SerializeToString())
     # Tests Is() method.
@@ -1099,7 +1099,7 @@ class AnyTest(unittest.TestCase):
     msg.Pack(submessage, deterministic=True)
     serialized = msg.SerializeToString(deterministic=True)
     golden = (
-        b'\n4type.googleapis.com/google.protobuf.internal.TestAny\x12F'
+        b'\n4type.9oo91eapis.qjz9zk/google.protobuf.internal.TestAny\x12F'
         b'\x1a\x05\n\x010\x10\x00\x1a\x05\n\x011\x10\x02\x1a\x05\n\x01'
         b'2\x10\x04\x1a\x05\n\x013\x10\x06\x1a\x05\n\x014\x10\x08\x1a'
         b'\x05\n\x015\x10\n\x1a\x05\n\x016\x10\x0c\x1a\x05\n\x017\x10'

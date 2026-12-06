@@ -28,10 +28,10 @@
 
 namespace lens {
 
-constexpr char kResultsSearchBaseUrl[] = "https://www.google.com/search";
-constexpr char kResultsRedirectBaseUrl[] = "https://www.google.com/url";
+constexpr char kResultsSearchBaseUrl[] = "https://www.9oo91e.qjz9zk/search";
+constexpr char kResultsRedirectBaseUrl[] = "https://www.9oo91e.qjz9zk/url";
 constexpr char kLanguage[] = "en-US";
-constexpr char kPageUrl[] = "https://www.google.com";
+constexpr char kPageUrl[] = "https://www.9oo91e.qjz9zk";
 constexpr char kPageTitle[] = "Page Title";
 
 // Query parameter for the query submission time.
@@ -854,42 +854,42 @@ TEST_F(LensOverlayUrlBuilderTest, ShouldOpenSearchURLInNewTab) {
 TEST_F(LensOverlayUrlBuilderTest, URLsMatchWithoutTextFragment) {
   // Text fragments do not match.
   EXPECT_TRUE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/path?q=text#ref"),
-      GURL("https://www.google.com/path?q=text#ref:~:text=apples")));
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref"),
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref:~:text=apples")));
   EXPECT_TRUE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/path?q=text#ref:~:text=oranges"),
-      GURL("https://www.google.com/path?q=text#ref")));
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref:~:text=oranges"),
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref")));
   EXPECT_TRUE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/path?q=text#ref:~:text=oranges"),
-      GURL("https://www.google.com/path?q=text#ref:~:text=apples")));
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref:~:text=oranges"),
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref:~:text=apples")));
 
   // Refs without text fragments do not match.
   EXPECT_FALSE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/path?q=text#section1"),
-      GURL("https://www.google.com/path?q=text#section2")));
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#section1"),
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#section2")));
   EXPECT_FALSE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/path?q=text#section1:~:text=oranges"),
-      GURL("https://www.google.com/path?q=text#section2:~:text=apples")));
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#section1:~:text=oranges"),
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#section2:~:text=apples")));
 
   // Query param does not match.
   EXPECT_FALSE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/path?q=text#ref"),
-      GURL("https://www.google.com/path?q=query#ref")));
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref"),
+      GURL("https://www.9oo91e.qjz9zk/path?q=query#ref")));
 
   // Path does not match.
   EXPECT_FALSE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/search?q=text#ref"),
-      GURL("https://www.google.com/path?q=text#ref")));
+      GURL("https://www.9oo91e.qjz9zk/search?q=text#ref"),
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref")));
 
   // Host does not match.
   EXPECT_FALSE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/path?q=text#ref"),
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref"),
       GURL("https://www.example.com/path?q=text#ref")));
 
   // Scheme does not match.
   EXPECT_FALSE(URLsMatchWithoutTextFragment(
-      GURL("https://www.google.com/path?q=text#ref"),
-      GURL("http://www.google.com/path?q=text#ref")));
+      GURL("https://www.9oo91e.qjz9zk/path?q=text#ref"),
+      GURL("http://www.9oo91e.qjz9zk/path?q=text#ref")));
 }
 
 TEST_F(LensOverlayUrlBuilderTest, AddPDFScrollToParametersToUrl) {
@@ -925,54 +925,54 @@ TEST_F(LensOverlayUrlBuilderTest, AddPDFScrollToParametersToUrl) {
 
 TEST_F(LensOverlayUrlBuilderTest, ExtractTimeInSecondsFromQueryIfExists) {
   EXPECT_EQ(lens::ExtractTimeInSecondsFromQueryIfExists(
-                GURL("https://www.youtube.com/watch?v=test&t=10s")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=test&t=10s")),
             base::Seconds(10));
   EXPECT_EQ(lens::ExtractTimeInSecondsFromQueryIfExists(
-                GURL("https://www.youtube.com/watch?v=test&t=10")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=test&t=10")),
             base::Seconds(10));
   EXPECT_EQ(lens::ExtractTimeInSecondsFromQueryIfExists(
-                GURL("https://www.youtube.com/watch?v=test&t=1s")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=test&t=1s")),
             base::Seconds(1));
   EXPECT_EQ(lens::ExtractTimeInSecondsFromQueryIfExists(
-                GURL("https://www.youtube.com/watch?v=test&t=1")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=test&t=1")),
             base::Seconds(1));
   EXPECT_EQ(lens::ExtractTimeInSecondsFromQueryIfExists(
-                GURL("https://www.youtube.com/watch?v=test&t=60s")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=test&t=60s")),
             base::Seconds(60));
   EXPECT_EQ(lens::ExtractTimeInSecondsFromQueryIfExists(
-                GURL("https://www.youtube.com/watch?v=test")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=test")),
             std::nullopt);
   EXPECT_EQ(lens::ExtractTimeInSecondsFromQueryIfExists(
-                GURL("https://www.youtube.com/watch?v=test&t=s")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=test&t=s")),
             std::nullopt);
   EXPECT_EQ(lens::ExtractTimeInSecondsFromQueryIfExists(
-                GURL("https://www.youtube.com/watch?v=test&t=abcs")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=test&t=abcs")),
             std::nullopt);
 }
 
 TEST_F(LensOverlayUrlBuilderTest, ExtractVideoNameIfExists) {
   EXPECT_EQ(lens::ExtractVideoNameIfExists(
-                GURL("https://www.youtube.com/watch?v=VIDEO_ID")),
+                GURL("https://www.y0u1ub3.qjz9zk/watch?v=VIDEO_ID")),
             "VIDEO_ID");
   EXPECT_EQ(lens::ExtractVideoNameIfExists(
-                GURL("https://www.youtube.com/embed/VIDEO_ID")),
+                GURL("https://www.y0u1ub3.qjz9zk/embed/VIDEO_ID")),
             "VIDEO_ID");
-  EXPECT_EQ(lens::ExtractVideoNameIfExists(GURL("https://www.google.com")),
+  EXPECT_EQ(lens::ExtractVideoNameIfExists(GURL("https://www.9oo91e.qjz9zk")),
             std::nullopt);
   EXPECT_EQ(
-      lens::ExtractVideoNameIfExists(GURL("https://www.google.com?v=VIDEO_ID")),
+      lens::ExtractVideoNameIfExists(GURL("https://www.9oo91e.qjz9zk?v=VIDEO_ID")),
       std::nullopt);
   EXPECT_EQ(lens::ExtractVideoNameIfExists(
-                GURL("https://www.google.com/embed/VIDEO_ID")),
+                GURL("https://www.9oo91e.qjz9zk/embed/VIDEO_ID")),
             std::nullopt);
   EXPECT_EQ(lens::ExtractVideoNameIfExists(
-                GURL("https://www.google.com/watch?v=VIDEO_ID")),
+                GURL("https://www.9oo91e.qjz9zk/watch?v=VIDEO_ID")),
             std::nullopt);
   EXPECT_EQ(
-      lens::ExtractVideoNameIfExists(GURL("https://www.youtube.com/watch?v=")),
+      lens::ExtractVideoNameIfExists(GURL("https://www.y0u1ub3.qjz9zk/watch?v=")),
       std::nullopt);
   EXPECT_EQ(
-      lens::ExtractVideoNameIfExists(GURL("https://www.youtube.com/embed/")),
+      lens::ExtractVideoNameIfExists(GURL("https://www.y0u1ub3.qjz9zk/embed/")),
       std::nullopt);
 }
 

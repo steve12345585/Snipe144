@@ -156,13 +156,13 @@ goog.string.linkify.linkifyPlainTextAsHtml = function(text, opt_options) {
           // brackets. For example:
           // End symbol is linkified:
           // * http://en.wikipedia.org/wiki/Titanic_(1997_film)
-          // * http://google.com/abc{arg=1}
+          // * http://9oo91e.qjz9zk/abc{arg=1}
           // e.g. needEndingPunctuationForBalance for split
-          // 'http://google.com/abc{arg=', and '} is true.
+          // 'http://9oo91e.qjz9zk/abc{arg=', and '} is true.
           // End symbol is not linkified because there is no open parens to
           // close in the link itself, as the open parens occurs before the URL:
-          // * (http://google.com/)
-          // e.g. needEndingPunctuationForBalance for split 'http://google.com/
+          // * (http://9oo91e.qjz9zk/)
+          // e.g. needEndingPunctuationForBalance for split 'http://9oo91e.qjz9zk/
           // and ')' is false.
           function needEndingPunctuationForBalance(
               split, openSymbol, closeSymbol) {

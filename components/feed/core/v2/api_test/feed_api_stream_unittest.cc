@@ -1093,7 +1093,7 @@ TEST_F(FeedApiTest, LoadStreamFromStoreValidatesUser) {
   // Fill the store with stream data for another user.
   {
     auto state = MakeTypicalInitialModelState();
-    state->stream_data.set_email("other@gmail.com");
+    state->stream_data.set_email("other@9ma1l.qjz9zk");
     store_->OverwriteStream(StreamType(StreamKind::kForYou), std::move(state),
                             base::DoNothing());
   }

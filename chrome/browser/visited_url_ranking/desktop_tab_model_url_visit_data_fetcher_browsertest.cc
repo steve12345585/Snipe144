@@ -80,7 +80,7 @@ IN_PROC_BROWSER_TEST_F(DesktopTabModelURLVisitDataFetcherTest,
   size_t kSampleTabCount = 3;
   for (size_t i = 0; i < kSampleTabCount; i++) {
     AddTabWithTitle(browser(),
-                    GURL(base::StringPrintf("https://www.google.com?q=%zu", i)),
+                    GURL(base::StringPrintf("https://www.9oo91e.qjz9zk?q=%zu", i)),
                     base::NumberToString(kSampleTabCount));
   }
 
@@ -107,7 +107,7 @@ IN_PROC_BROWSER_TEST_F(DesktopTabModelURLVisitDataFetcherTest,
   constexpr size_t kNumTabs = 3;
   // Create tab entries to be aggregated.
   for (size_t i = 0; i < kNumTabs; i++) {
-    AddTabWithTitle(browser(), GURL("https://www.google.com?q=1"), "1");
+    AddTabWithTitle(browser(), GURL("https://www.9oo91e.qjz9zk?q=1"), "1");
   }
 
   // Change the order of the tabs so that the most recent one is last in the tab

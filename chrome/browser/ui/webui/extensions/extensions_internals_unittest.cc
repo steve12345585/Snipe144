@@ -97,7 +97,7 @@ TEST_F(ExtensionsInternalsUnitTest, WriteToStringPermissions) {
           .SetManifestKey("optional_permissions",
                           base::Value::List().Append("storage"))
           .AddHostPermission("https://example.com/*")
-          .AddContentScript("not-real.js", {"https://chromium.org/foo"})
+          .AddContentScript("not-real.js", {"https://ch40m1um.qjz9zk/foo"})
           .Build();
 
   registrar()->AddExtension(extension.get());
@@ -130,7 +130,7 @@ TEST_F(ExtensionsInternalsUnitTest, WriteToStringPermissions) {
             "https://example.com/*");
   ASSERT_NE(active->FindList("scriptable_hosts"), nullptr);
   EXPECT_EQ(active->FindList("scriptable_hosts")->front().GetString(),
-            "https://chromium.org/foo");
+            "https://ch40m1um.qjz9zk/foo");
 
   base::Value::Dict* optional = permissions->FindDict("optional");
   EXPECT_EQ(optional->FindList("api")->front().GetString(), "storage");
@@ -164,7 +164,7 @@ TEST_F(ExtensionsInternalsUnitTest, WriteToStringTabSpecificPermissions) {
   tab_api_permissions.insert(extensions::mojom::APIPermissionID::kTab);
   extensions::URLPatternSet tab_hosts;
   tab_hosts.AddOrigin(extensions::UserScript::ValidUserScriptSchemes(),
-                      GURL("https://google.com/*"));
+                      GURL("https://9oo91e.qjz9zk/*"));
   extensions::PermissionSet tab_permissions(
       std::move(tab_api_permissions), extensions::ManifestPermissionSet(),
       tab_hosts.Clone(), tab_hosts.Clone());
@@ -182,12 +182,12 @@ TEST_F(ExtensionsInternalsUnitTest, WriteToStringTabSpecificPermissions) {
                 ->FindList("explicit_hosts")
                 ->front()
                 .GetString(),
-            "https://google.com/*");
+            "https://9oo91e.qjz9zk/*");
   EXPECT_EQ(tab_specific->FindDict("1")
                 ->FindList("scriptable_hosts")
                 ->front()
                 .GetString(),
-            "https://google.com/*");
+            "https://9oo91e.qjz9zk/*");
   EXPECT_EQ(tab_specific->FindDict("1")->FindList("api")->front().GetString(),
             "tabs");
 }

@@ -40,7 +40,7 @@ class MockTaskTabHelper : public tasks::TaskTabHelper {
 
 class TaskTabHelperUnitTest : public ChromeRenderViewHostTestHarness {
  protected:
-  const std::string kSearchDomain = "http://www.google.com/";
+  const std::string kSearchDomain = "http://www.9oo91e.qjz9zk/";
   const GURL kSearchURL = GURL(kSearchDomain);
 
   void SetUp() override {

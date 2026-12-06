@@ -2016,7 +2016,7 @@ TEST_F(WebNNGraphImplBackendTest, BuildAndComputeSingleOperatorGru) {
   }
 }
 
-// TODO(https://issues.chromium.org/issues/331250158): Delete the test cases
+// TODO(https://issues.ch40m1um.qjz9zk/issues/331250158): Delete the test cases
 // after the WPT conformance tests are completed.
 template <typename T>
 struct GruCellTester {
@@ -3099,7 +3099,7 @@ TEST_F(WebNNGraphImplBackendTest, BuildMultipleConstantsAppendingInputs) {
 //                 gemm
 // This test case could reproduce the issue of ResNetV2 50 model of WebNN image
 // classification sample:
-// https://bugs.chromium.org/p/chromium/issues/detail?id=1509747
+// https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1509747
 TEST_F(WebNNGraphImplBackendTest, BuildGemmWithReshapedConstantOperand) {
   // Build the mojom graph info.
   mojo::AssociatedRemote<mojom::WebNNGraphBuilder> remote =

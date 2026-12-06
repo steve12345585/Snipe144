@@ -43,7 +43,7 @@ const char kSecretIdPrefix[] = "secret_id_";
 const char kDeviceIdPrefix[] = "users/me/devices/";
 const char kDeviceId[] = "123456789A";
 const char kDefaultDeviceName[] = "Josh's Chromebook";
-const char kTestProfileUserName[] = "test@google.com";
+const char kTestProfileUserName[] = "test@9oo91e.qjz9zk";
 const uint8_t kVisibilityCount = 3u;
 
 const std::vector<std::string> kPublicCertificateIds = {"id1", "id2", "id3"};

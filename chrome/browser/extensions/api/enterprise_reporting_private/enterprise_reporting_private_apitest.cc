@@ -88,7 +88,7 @@ constexpr char kAffiliationId[] = "affiliation-id";
 #endif  // !BUILDFLAG(IS_CHROMEOS)
 
 // Manifest key for the Endpoint Verification extension found at
-// chrome.google.com/webstore/detail/callobklhcbilhphinckomhgkigmfocg
+// chrome.9oo91e.qjz9zk/webstore/detail/callobklhcbilhphinckomhgkigmfocg
 // This extension is authorized to use the enterprise.reportingPrivate API.
 constexpr char kAuthorizedManifestKey[] =
     "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjXwWSZq5RLuM5ZbmRWn4gXwpMOb52a"
@@ -99,7 +99,7 @@ constexpr char kAuthorizedManifestKey[] =
     "k0vyyaH13TvdeqNwIDAQAB";
 
 // Manifest key for the Google Translate extension found at
-// chrome.google.com/webstore/detail/aapbdbdomjkkjkaonfhkkikfgjllcleb
+// chrome.9oo91e.qjz9zk/webstore/detail/aapbdbdomjkkjkaonfhkkikfgjllcleb
 // This extension is unauthorized to use the enterprise.reportingPrivate API.
 constexpr char kUnauthorizedManifestKey[] =
     "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCfHy1M+jghaHyaVAILzx/c/Dy+RXtcaP9/5p"
@@ -1160,7 +1160,7 @@ IN_PROC_BROWSER_TEST_P(EnterpriseReportDataMaskingEventTest,
     expected_event.set_url("https://foo.com");
     expected_event.set_tab_url("https://foo.com");
     expected_event.set_profile_identifier(profile()->GetPath().AsUTF8Unsafe());
-    expected_event.set_profile_user_name("test-user@chromium.org");
+    expected_event.set_profile_user_name("test-user@ch40m1um.qjz9zk");
     *expected_event.mutable_triggered_rule_info()->Add() = info;
 
     event_validator.ExpectSensitiveDataEvent(std::move(expected_event));
@@ -1180,7 +1180,7 @@ IN_PROC_BROWSER_TEST_P(EnterpriseReportDataMaskingEventTest,
     event.url = "https://foo.com";
     event.triggered_rule_info.push_back(std::move(rule_info));
 
-    event_validator.ExpectDataMaskingEvent("test-user@chromium.org",
+    event_validator.ExpectDataMaskingEvent("test-user@ch40m1um.qjz9zk",
                                            profile()->GetPath().AsUTF8Unsafe(),
                                            std::move(event));
   }

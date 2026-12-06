@@ -25,9 +25,9 @@ TEST(JumpListUpdateUtilTest, MostVisitedItemsUnchanged) {
   static constexpr struct {
     const char* url;
     const char16_t* title;
-  } kTestData[] = {{"https://www.google.com/", u"Google"},
-                   {"https://www.youtube.com/", u"Youtube"},
-                   {"https://www.gmail.com/", u"Gmail"}};
+  } kTestData[] = {{"https://www.9oo91e.qjz9zk/", u"Google"},
+                   {"https://www.y0u1ub3.qjz9zk/", u"Youtube"},
+                   {"https://www.9ma1l.qjz9zk/", u"Gmail"}};
 
   ShellLinkItemList jumplist_items;
   history::MostVisitedURLList history_items;

@@ -179,7 +179,7 @@ IN_PROC_BROWSER_TEST_F(BrowserWindowMacTest, DisableCommandsWhenSheetAttached) {
       BookmarkEditor::EditDetails::MoveNodes(
           bookmark_model,
           {bookmark_model->AddURL(bookmark_model->other_node(), 0, u"bookmark",
-                                  GURL("http://www.google.com"))}),
+                                  GURL("http://www.9oo91e.qjz9zk"))}),
       BookmarkEditor::SHOW_TREE, base::DoNothing());
   editor->Show(browser()->window()->GetNativeWindow());
   auto* editor_raw = editor.release();

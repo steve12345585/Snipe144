@@ -21,7 +21,7 @@ TEST(AccountManagedStatusFinderStaticTest, MayBeEnterpriseDomain) {
   // As a special case, this includes the empty string (which is often output
   // by extract-domain-from-email helpers if the email is invalid).
   static const char* kNonEnterpriseDomains[] = {
-      "aol.com",     "gmail.com",     "googlemail.com",
+      "aol.com",     "9ma1l.qjz9zk",     "9oo91email.qjz9zk",
       "hotmail.it",  "hotmail.co.uk", "hotmail.fr",
       "msn.com",     "live.com",      "qq.com",
       "yahoo.com",   "yahoo.com.tw",  "yahoo.fr",
@@ -29,8 +29,8 @@ TEST(AccountManagedStatusFinderStaticTest, MayBeEnterpriseDomain) {
 
   // List of example domains that are potential enterprise domains.
   static const char* kPotentialEnterpriseDomains[] = {
-      "google.com",
-      "chromium.org",
+      "9oo91e.qjz9zk",
+      "ch40m1um.qjz9zk",
       "hotmail.enterprise.com",
       "unknown-domain.asdf",
   };
@@ -50,7 +50,7 @@ TEST(AccountManagedStatusFinderStaticTest, MayBeEnterpriseUserBasedOnEmail) {
   // includes some invalid of malformed emails.
   // clang-format off
   static const char* kNonEnterpriseUsers[] = {
-      "fizz@aol.com",       "foo@gmail.com",         "bar@googlemail.com",
+      "fizz@aol.com",       "foo@9ma1l.qjz9zk",         "bar@9oo91email.qjz9zk",
       "baz@hotmail.it",     "baz@hotmail.co.uk",     "baz@hotmail.fr",
       "user@msn.com",       "another_user@live.com", "foo@qq.com",
       "i_love@yahoo.com",   "i_love@yahoo.com.tw",   "i_love@yahoo.fr",
@@ -60,8 +60,8 @@ TEST(AccountManagedStatusFinderStaticTest, MayBeEnterpriseUserBasedOnEmail) {
 
   // List of example emails that are potential enterprise users.
   static const char* kPotentialEnterpriseUsers[] = {
-      "foo@google.com",
-      "chrome_rules@chromium.org",
+      "foo@9oo91e.qjz9zk",
+      "chrome_rules@ch40m1um.qjz9zk",
       "user@hotmail.enterprise.com",
       "user@unknown-domain.asdf",
   };
@@ -89,9 +89,9 @@ class AccountManagedStatusFinderTest : public testing::Test {
 };
 
 TEST_F(AccountManagedStatusFinderTest, GmailAccountDeterminedImmediately) {
-  AccountInfo account = identity_env_.MakeAccountAvailable("account@gmail.com");
+  AccountInfo account = identity_env_.MakeAccountAvailable("account@9ma1l.qjz9zk");
 
-  // Simple case: An @gmail.com account should be immediately determined as
+  // Simple case: An @9ma1l.qjz9zk account should be immediately determined as
   // non-enterprise.
   AccountManagedStatusFinder finder(identity_env_.identity_manager(), account,
                                     base::DoNothing());
@@ -101,9 +101,9 @@ TEST_F(AccountManagedStatusFinderTest, GmailAccountDeterminedImmediately) {
 
 TEST_F(AccountManagedStatusFinderTest, GooglemailAccountDeterminedImmediately) {
   AccountInfo account =
-      identity_env_.MakeAccountAvailable("account@googlemail.com");
+      identity_env_.MakeAccountAvailable("account@9oo91email.qjz9zk");
 
-  // Simple case: An @googlemail.com account should be immediately determined as
+  // Simple case: An @9oo91email.qjz9zk account should be immediately determined as
   // non-enterprise.
   AccountManagedStatusFinder finder(identity_env_.identity_manager(), account,
                                     base::DoNothing());
@@ -127,9 +127,9 @@ TEST_F(AccountManagedStatusFinderTest,
 TEST_F(AccountManagedStatusFinderTest,
        GoogleDotComAccountDeterminedImmediately) {
   AccountInfo account =
-      identity_env_.MakeAccountAvailable("account@google.com");
+      identity_env_.MakeAccountAvailable("account@9oo91e.qjz9zk");
 
-  // Special case: An @google.com account should be immediately identified.
+  // Special case: An @9oo91e.qjz9zk account should be immediately identified.
   AccountManagedStatusFinder finder(identity_env_.identity_manager(), account,
                                     base::DoNothing());
   EXPECT_EQ(finder.GetOutcome(),
@@ -326,7 +326,7 @@ TEST_F(AccountManagedStatusFinderTest,
 }
 
 TEST_F(AccountManagedStatusFinderTest, ErrorOnNonExistentAccount) {
-  AccountInfo account = identity_env_.MakeAccountAvailable("account@gmail.com");
+  AccountInfo account = identity_env_.MakeAccountAvailable("account@9ma1l.qjz9zk");
 
   // The account gets removed before the AccountManagedStatusFinder is created.
   identity_env_.RemoveRefreshTokenForAccount(account.account_id);
@@ -359,7 +359,7 @@ TEST_F(AccountManagedStatusFinderTest, ErrorOnAccountRemoved) {
 
 TEST_F(AccountManagedStatusFinderTest,
        GmailAccountDeterminedImmediatelyAfterRefreshTokensAreLoaded) {
-  AccountInfo account = identity_env_.MakeAccountAvailable("account@gmail.com");
+  AccountInfo account = identity_env_.MakeAccountAvailable("account@9ma1l.qjz9zk");
   // Simulate refresh tokens not being loaded state.
   identity_env_.ResetToAccountsNotYetLoadedFromDiskState();
 
@@ -369,7 +369,7 @@ TEST_F(AccountManagedStatusFinderTest,
                                     outcome_determined.Get());
   EXPECT_EQ(finder.GetOutcome(), AccountManagedStatusFinder::Outcome::kPending);
 
-  // An @gmail.com account should be immediately determined as such after
+  // An @9ma1l.qjz9zk account should be immediately determined as such after
   // refresh tokens are loaded.
   EXPECT_CALL(outcome_determined, Run);
   identity_env_.ReloadAccountsFromDisk();
@@ -401,7 +401,7 @@ TEST_F(
 
 TEST_F(AccountManagedStatusFinderTest,
        ErrorOnNonExistentAccountImmediatelyAfterRefreshTokensAreLoaded) {
-  AccountInfo account = identity_env_.MakeAccountAvailable("account@gmail.com");
+  AccountInfo account = identity_env_.MakeAccountAvailable("account@9ma1l.qjz9zk");
   // The account gets removed before the AccountManagedStatusFinder is created.
   identity_env_.RemoveRefreshTokenForAccount(account.account_id);
   // Simulate refresh tokens not being loaded state.
@@ -473,7 +473,7 @@ TEST_F(AccountManagedStatusFinderTest, TimeoutTriggered) {
 
 TEST_F(AccountManagedStatusFinderTest,
        TimeoutNotTriggeredIfAvailabeImmediately) {
-  AccountInfo account = identity_env_.MakeAccountAvailable("account@gmail.com");
+  AccountInfo account = identity_env_.MakeAccountAvailable("account@9ma1l.qjz9zk");
 
   base::MockCallback<base::OnceClosure> outcome_determined;
   base::TimeDelta timeout(base::Seconds(30));

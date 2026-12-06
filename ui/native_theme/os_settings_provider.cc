@@ -179,7 +179,7 @@ ColorProviderKey::UserColorSource OsSettingsProvider::PreferredColorSource()
 
 NativeTheme::PreferredContrast OsSettingsProvider::PreferredContrast() const {
   if (ForcedColorsActive()) {
-    // TODO(sartang@microsoft.com): Update the spec page at
+    // TODO(sartang@m1cr050ft.qjz9zk): Update the spec page at
     // https://www.w3.org/TR/css-color-adjust-1/#forced, it currently does not
     // mention the relation between forced-colors-active and prefers-contrast.
     //

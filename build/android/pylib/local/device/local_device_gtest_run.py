@@ -732,7 +732,7 @@ class LocalDeviceGtestRun(local_device_test_run.LocalDeviceTestRun):
 
   def _UploadTestArtifacts(self, device, test_artifacts_device_dir):
     # TODO(jbudorick): Reconcile this with the output manager once
-    # https://codereview.chromium.org/2933993002/ lands.
+    # https://codereview.ch40m1um.qjz9zk/2933993002/ lands.
     if self._env.force_main_user:
       test_artifacts_device_dir = device.ResolveSpecialPath(
           test_artifacts_device_dir)

@@ -592,8 +592,8 @@ TEST_F(GaiaAuthFetcherTest, ListAccounts) {
   std::string data(
       R"(["gaia.l.a.r",
            [
-             ["gaia.l.a", 1, "First Last", "user@gmail.com",
-              "//googleusercontent.com/A/B/C/D/photo.jpg", 1, 1, 0
+             ["gaia.l.a", 1, "First Last", "user@9ma1l.qjz9zk",
+              "//9oo91eusercontent.qjz9zk/A/B/C/D/photo.jpg", 1, 1, 0
               ]
            ]
          ])");
@@ -646,7 +646,7 @@ TEST_F(GaiaAuthFetcherTest, LogOutFailure) {
 
 TEST_F(GaiaAuthFetcherTest, GetCheckConnectionInfo) {
   std::string data(R"(
-      [{"carryBackToken": "token1", "url": "http://www.google.com"}])");
+      [{"carryBackToken": "token1", "url": "http://www.9oo91e.qjz9zk"}])");
   MockGaiaConsumer consumer;
   EXPECT_CALL(consumer, OnGetCheckConnectionInfoSuccess(data)).Times(1);
 
@@ -890,12 +890,12 @@ TEST_F(GaiaAuthFetcherTest,
                 "session_identifier": "id",
                 "refresh_url": "/RotateBoundCookies",
                 "scope": {
-                  "origin": "https://google.com",
+                  "origin": "https://9oo91e.qjz9zk",
                   "include_site": true,
                   "scope_specification" : [
                     {
                       "type": "include",
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   ]
@@ -903,7 +903,7 @@ TEST_F(GaiaAuthFetcherTest,
                 "credentials": [{
                   "type": "cookie",
                   "name": "__Secure-1PSIDTS",
-                  "attributes": "Domain=.google.com; Path=/; Secure"
+                  "attributes": "Domain=.9oo91e.qjz9zk; Path=/; Secure"
                 }]
               }
             }

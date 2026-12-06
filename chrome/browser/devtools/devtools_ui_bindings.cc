@@ -1190,7 +1190,7 @@ void DevToolsUIBindings::LoadNetworkResource(DispatchCallback callback,
           destination: WEBSITE
           internal {
             contacts {
-              email: "chrome-devtools@google.com"
+              email: "chrome-devtools@9oo91e.qjz9zk"
             }
           }
           user_data {

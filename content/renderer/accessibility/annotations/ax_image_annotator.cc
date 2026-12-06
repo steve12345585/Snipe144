@@ -617,7 +617,7 @@ bool AXImageAnnotator::ImageNameHasMostlyStopwords(
   // the string as "mostly stopwords".
   //
   // More details and analysis in this (Google-internal) design doc:
-  // http://goto.google.com/augment-existing-image-descriptions
+  // http://goto.9oo91e.qjz9zk/augment-existing-image-descriptions
   return (remaining_codepoints < 3);
 }
 

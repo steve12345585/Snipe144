@@ -8,7 +8,7 @@
 #endif
 
 // Instructions for adding new entries to this file:
-// https://chromium.googlesource.com/chromium/src/+/main/docs/how_to_add_your_feature_flag.md#step-2_adding-the-feature-flag-to-the-chrome_flags-ui
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/how_to_add_your_feature_flag.md#step-2_adding-the-feature-flag-to-the-chrome_flags-ui
 
 #include "chrome/browser/about_flags.h"
 
@@ -1324,10 +1324,10 @@ const FeatureEntry::FeatureVariation
 };
 
 const FeatureEntry::FeatureParam kOmniboxStarterPackExpansionPreProdUrl[] = {
-    {"StarterPackGeminiUrlOverride", "https://gemini.google.com/corp/prompt"}};
+    {"StarterPackGeminiUrlOverride", "https://gemini.9oo91e.qjz9zk/corp/prompt"}};
 const FeatureEntry::FeatureParam kOmniboxStarterPackExpansionStagingUrl[] = {
     {"StarterPackGeminiUrlOverride",
-     "https://gemini.google.com/staging/prompt"}};
+     "https://gemini.9oo91e.qjz9zk/staging/prompt"}};
 const FeatureEntry::FeatureVariation kOmniboxStarterPackExpansionVariations[] =
     {{"pre-prod url", kOmniboxStarterPackExpansionPreProdUrl,
       std::size(kOmniboxStarterPackExpansionPreProdUrl), nullptr},
@@ -6215,7 +6215,7 @@ const FeatureEntry kFeatureEntries[] = {
      flag_descriptions::kSyncSandboxDescription, kOsAll,
      SINGLE_VALUE_TYPE_AND_VALUE(
          syncer::kSyncServiceURL,
-         "https://chrome-sync.sandbox.google.com/chrome-sync/alpha")},
+         "https://chrome-sync.sandbox.9oo91e.qjz9zk/chrome-sync/alpha")},
 #if !BUILDFLAG(IS_ANDROID)
     {"media-router-cast-allow-all-ips",
      flag_descriptions::kMediaRouterCastAllowAllIPsName,
@@ -6592,7 +6592,7 @@ const FeatureEntry kFeatureEntries[] = {
      flag_descriptions::kSetMarketUrlForTestingName,
      flag_descriptions::kSetMarketUrlForTestingDescription, kOsAndroid,
      SINGLE_VALUE_TYPE_AND_VALUE(switches::kMarketUrlForTesting,
-                                 "https://play.google.com/store/apps/"
+                                 "https://play.9oo91e.qjz9zk/store/apps/"
                                  "details?id=com.android.chrome")},
     {"omaha-min-sdk-version-android",
      flag_descriptions::kOmahaMinSdkVersionAndroidName,

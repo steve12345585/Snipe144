@@ -2601,7 +2601,7 @@ IFACEMETHODIMP AXPlatformNodeWin::get_AnnotationTypeName(BSTR* type_name) {
   // we do not set |type_name|.
   // But for unknown type, we should provide a name, so we set |type_name| to
   // the localized role description.
-  // https://docs.microsoft.com/en-us/windows/win32/winauto/uiauto-implementingannotation
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-implementingannotation
   if (AnnotationType_Unknown == GetAnnotationTypeImpl())
     *type_name = SysAllocString(base::as_wcstr(GetRoleDescription()));
 
@@ -7485,7 +7485,7 @@ AXPlatformNodeWin* AXPlatformNodeWin::ComputeUIALabeledBy() {
 
 bool AXPlatformNodeWin::CanHaveUIALabeledBy() {
   // Not all control types expect a value for this property. See
-  // https://docs.microsoft.com/en-us/windows/win32/winauto/uiauto-supportinguiautocontroltypes
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-supportinguiautocontroltypes
   // for a complete list of control types. Each one of them has specific
   // expectations regarding the UIA_LabeledByPropertyId.
   switch (GetUIARoleProperties().control_type) {
@@ -7587,7 +7587,7 @@ bool AXPlatformNodeWin::IsUIAControl() const {
       }
     }  // end of text only case.
 
-    // https://docs.microsoft.com/en-us/windows/win32/winauto/uiauto-treeoverview#control-view
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-treeoverview#control-view
     // The control view also includes noninteractive UI items that contribute
     // to the logical structure of the UI.
     if (IsControl(GetRole()) || ComputeUIALandmarkType() ||
@@ -7651,7 +7651,7 @@ bool AXPlatformNodeWin::IsUIAControl() const {
   // elements, except the ones that are explicitly invisible/ignored and not
   // focusable, and the ones that are expected to fire live region events. We
   // might want to revisit this implementation to match the specs:
-  // https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-treeoverview#control-view.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-treeoverview#control-view.
   //
   // Also, should we really have a different implementation for Views than for
   // web content?
@@ -8463,7 +8463,7 @@ AXPlatformNodeWin::GetPatternProviderFactoryMethod(PATTERNID pattern_id) {
 
     case UIA_TablePatternId:
       // Despite the following documentation (as of April 2022)
-      //     https://docs.microsoft.com/en-us/windows/win32/api/uiautomationcore/nn-uiautomationcore-itableprovider
+      //     https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/uiautomationcore/nn-uiautomationcore-itableprovider
       // which mentions that ITableProvider must expose column and/or row
       // headers, we should expose the Table pattern on all table-like roles.
       // This will allow clients to detect such constructs as tables and expose
@@ -8479,7 +8479,7 @@ AXPlatformNodeWin::GetPatternProviderFactoryMethod(PATTERNID pattern_id) {
 
     case UIA_TableItemPatternId:
       // Despite the following documentation (as of April 2022)
-      //     https://docs.microsoft.com/en-us/windows/win32/api/uiautomationcore/nn-uiautomationcore-itableprovider
+      //     https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/uiautomationcore/nn-uiautomationcore-itableprovider
       // which mentions that ITableProvider must expose column and/or row
       // headers, we should expose the Table pattern on all table-like roles.
       // This will allow clients to detect such constructs as tables and expose
@@ -8772,7 +8772,7 @@ bool AXPlatformNodeWin::IsSelectionItemSupported() const {
     case ax::mojom::Role::kTab:
       // According to the UIA documentation, this role should always support the
       // SelectionItem control pattern:
-      // https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-supporttabitemcontroltype#required-control-patterns.
+      // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-supporttabitemcontroltype#required-control-patterns.
       return true;
     default:
       return false;
@@ -8785,7 +8785,7 @@ bool AXPlatformNodeWin::IsToggleSupported() const {
   // As per the spec [1], RadioButton control does not implement
   // IToggleProvider, as it is not capable of cycling through its valid states.
   //
-  // [1]:https://docs.microsoft.com/en-us/dotnet/framework/ui-automation/implementing-the-ui-automation-toggle-control-pattern
+  // [1]:https://docs.m1cr050ft.qjz9zk/en-us/dotnet/framework/ui-automation/implementing-the-ui-automation-toggle-control-pattern
   if (IsRadio(role)) {
     return false;
   }
@@ -8797,7 +8797,7 @@ bool AXPlatformNodeWin::IsToggleSupported() const {
   // other role (e.g., treeitem) to support both the Toggle and the
   // ExpandCollapse control patterns.
   //
-  // [2]:https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-supportbuttoncontroltype#required-control-patterns
+  // [2]:https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-supportbuttoncontroltype#required-control-patterns
   // [3]:https://github.com/microsoft/axe-windows/blob/main/src/Rules/Library/ButtonInvokeAndExpandeCollapsePatterns.cs
   if (GetData().SupportsExpandCollapse() && IsButton(role)) {
     return false;
@@ -8816,7 +8816,7 @@ bool AXPlatformNodeWin::IsInvokeSupported() const {
   // As per the documentation [1], tab item should never support
   // IInvokeProvider.
   //
-  // [1]:https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-supporttabitemcontroltype#required-control-patterns
+  // [1]:https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-supporttabitemcontroltype#required-control-patterns
   if (role == ax::mojom::Role::kTab) {
     return false;
   }
@@ -8841,7 +8841,7 @@ bool AXPlatformNodeWin::IsInvokeSupported() const {
   //   - UIA_TabItemControlTypeId
   //
   // [3]:https://github.com/microsoft/axe-windows/blob/main/src/Rules/Library/ControlShouldNotSupportInvokePattern.cs
-  // [4]:https://learn.microsoft.com/en-us/dotnet/framework/ui-automation/implementing-the-ui-automation-invoke-control-pattern
+  // [4]:https://learn.m1cr050ft.qjz9zk/en-us/dotnet/framework/ui-automation/implementing-the-ui-automation-invoke-control-pattern
   //
   // TODO(accessibility): Add the condition for the UIA_AppBarControlTypeId if
   // we ever start exposing this control type in Chromium.

@@ -113,10 +113,10 @@ enum class ActiveGpuDisplayInfo {
 
 // The |g_video_window_class| atom obtained is used as the |lpClassName|
 // parameter in CreateWindowEx().
-// https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-createwindowexa
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/winuser/nf-winuser-createwindowexa
 //
 // To enable OPM
-// (https://docs.microsoft.com/en-us/windows/win32/medfound/output-protection-manager)
+// (https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/output-protection-manager)
 // protection for video playback, We call CreateWindowEx() to get a window
 // and pass it to MFMediaEngine as an attribute.
 bool InitializeVideoWindowClass() {
@@ -798,7 +798,7 @@ HRESULT MediaFoundationRenderer::InitializeDXGIDeviceManager() {
   // all open device handles become invalid, even when it is the same device as
   // before. This will cause an existing instance attempting to use the invalid
   // handle to error out.
-  // https://learn.microsoft.com/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfdxgidevicemanager-resetdevice
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfdxgidevicemanager-resetdevice
   DXGIDeviceScopedHandle dxgi_device_handle(dxgi_device_manager_.Get());
   if (dxgi_device_handle.GetDevice()) {
     return S_OK;
@@ -1127,7 +1127,7 @@ HRESULT MediaFoundationRenderer::UpdateVideoStream(const gfx::Size rect_size) {
 
   RECT dest_rect = {0, 0, rect_size.width(), rect_size.height()};
 
-  // https://learn.microsoft.com/en-us/windows/win32/api/mfmediaengine/nf-mfmediaengine-imfmediaengineex-updatevideostream
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfmediaengine/nf-mfmediaengine-imfmediaengineex-updatevideostream
   // Updates the source rectangle, destination rectangle, and border color for
   // the video. Source is set to Null so the entire frame is displayed.
   // Position is not set because SetWindowPos sets the position already.

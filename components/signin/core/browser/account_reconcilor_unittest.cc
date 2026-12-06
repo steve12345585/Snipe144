@@ -79,8 +79,8 @@ namespace {
 constexpr int kForcedReconciliationWaitTimeInSeconds = 15;
 #endif  // BUILDFLAG(ENABLE_MIRROR)
 
-constexpr char kFakeEmail[] = "user@gmail.com";
-constexpr char kFakeEmail2[] = "other@gmail.com";
+constexpr char kFakeEmail[] = "user@9ma1l.qjz9zk";
+constexpr char kFakeEmail2[] = "other@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kFakeGaiaId("12345");
 
 // An AccountReconcilorDelegate that records all calls (Spy pattern).
@@ -511,12 +511,12 @@ void PrintTo(const AccountReconcilorTestTableParam& param, ::std::ostream* os) {
 class BaseAccountReconcilorTestTable : public AccountReconcilorTest {
  protected:
   BaseAccountReconcilorTestTable() {
-    accounts_['A'] = {"a@gmail.com",
-                      signin::GetTestGaiaIdForEmail("a@gmail.com")};
-    accounts_['B'] = {"b@gmail.com",
-                      signin::GetTestGaiaIdForEmail("b@gmail.com")};
-    accounts_['C'] = {"c@gmail.com",
-                      signin::GetTestGaiaIdForEmail("c@gmail.com")};
+    accounts_['A'] = {"a@9ma1l.qjz9zk",
+                      signin::GetTestGaiaIdForEmail("a@9ma1l.qjz9zk")};
+    accounts_['B'] = {"b@9ma1l.qjz9zk",
+                      signin::GetTestGaiaIdForEmail("b@9ma1l.qjz9zk")};
+    accounts_['C'] = {"c@9ma1l.qjz9zk",
+                      signin::GetTestGaiaIdForEmail("c@9ma1l.qjz9zk")};
   }
 
   struct Account {
@@ -1158,12 +1158,12 @@ TEST_F(AccountReconcilorDiceTest, DiceReconcileReuseGaiaFirstAccount) {
     // it rebuilds cookies.
     AccountInfo primary_account_info =
         identity_test_env()->MakePrimaryAccountAvailable(
-            "primary@gmail.com", signin::ConsentLevel::kSignin);
+            "primary@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     identity_test_env()->SetInvalidRefreshTokenForPrimaryAccount();
 
   // Add account "other" to the Gaia cookie.
   signin::SetListAccountsResponseTwoAccounts(
-      kFakeEmail2, signin::GetTestGaiaIdForEmail(kFakeEmail2), "foo@gmail.com",
+      kFakeEmail2, signin::GetTestGaiaIdForEmail(kFakeEmail2), "foo@9ma1l.qjz9zk",
       GaiaId("9999"), &test_url_loader_factory_);
 
   // Add accounts "user" and "other" to the token service.
@@ -1209,7 +1209,7 @@ TEST_F(AccountReconcilorDiceTest, DiceLastKnownFirstAccount) {
   // it rebuilds cookies.
   AccountInfo primary_account_info =
       identity_test_env()->MakePrimaryAccountAvailable(
-          "primary@gmail.com", signin::ConsentLevel::kSignin);
+          "primary@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   identity_test_env()->SetInvalidRefreshTokenForPrimaryAccount();
 
   // Add accounts to the token service and the Gaia cookie in a different order.
@@ -1591,7 +1591,7 @@ TEST_F(AccountReconcilorDiceTest, PendingStateThenClearPrimaryAccount) {
   signin::SetListAccountsResponseNoAccounts(&test_url_loader_factory_);
   AccountInfo primary_account_info =
       identity_test_env()->MakePrimaryAccountAvailable(
-          "primary@gmail.com", signin::ConsentLevel::kSignin);
+          "primary@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   identity_test_env()->SetInvalidRefreshTokenForPrimaryAccount();
   signin::IdentityManager* identity_manager =
       identity_test_env()->identity_manager();
@@ -2185,10 +2185,10 @@ TEST_F(AccountReconcilorMirrorTest,
 // does not preserve case, and then passes the string through
 // gaia::CanonicalizeEmail() which removes dots.  This tests makes sure that an
 // email like "Dot.S@hmail.com", as seen by the token service, will be
-// considered the same as "dots@gmail.com" as returned by
+// considered the same as "dots@9ma1l.qjz9zk" as returned by
 // gaia::ParseBinaryListAccountsData().
 TEST_F(AccountReconcilorMirrorTest, StartReconcileNoopWithDots) {
-  AccountInfo account_info = ConnectProfileToAccount("Dot.S@gmail.com");
+  AccountInfo account_info = ConnectProfileToAccount("Dot.S@9ma1l.qjz9zk");
   signin::SetListAccountsResponseOneAccount(
       account_info.email, account_info.gaia, &test_url_loader_factory_);
   AccountReconcilor* reconcilor = GetMockReconcilor();
@@ -2412,7 +2412,7 @@ TEST_F(AccountReconcilorMirrorTest, StartReconcileAddToCookieTwice) {
       identity_test_env()->MakeAccountAvailable(kFakeEmail2);
   const CoreAccountId account_id2 = account_info2.account_id;
 
-  const std::string email3 = "third@gmail.com";
+  const std::string email3 = "third@9ma1l.qjz9zk";
   const GaiaId gaia_id3 = signin::GetTestGaiaIdForEmail(email3);
   const CoreAccountId account_id3 = PickAccountIdForAccount(gaia_id3, email3);
 

@@ -33,7 +33,7 @@ constexpr auto kTrafficAnnotation =
           "User editing an image in the Gallery app with 'Edit with AI'"
         internal {
           contacts {
-            email: "cros-mantis@google.com"
+            email: "cros-mantis@9oo91e.qjz9zk"
           }
         }
         user_data {

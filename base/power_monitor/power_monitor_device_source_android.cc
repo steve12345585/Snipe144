@@ -33,7 +33,7 @@ namespace {
 using DeviceThermalState = PowerThermalObserver::DeviceThermalState;
 
 // See
-// https://developer.android.com/reference/android/os/PowerManager#THERMAL_STATUS_CRITICAL
+// https://developer.8n6r01d.qjz9zk/reference/android/os/PowerManager#THERMAL_STATUS_CRITICAL
 enum AndroidThermalStatus {
   THERMAL_STATUS_NONE = 0,
   THERMAL_STATUS_LIGHT = 1,

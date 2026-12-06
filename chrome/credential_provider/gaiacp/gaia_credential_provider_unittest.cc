@@ -326,7 +326,7 @@ TEST_F(GcpCredentialProviderTest, AddPersonAfterUserRemove) {
   CComBSTR sid;
   ASSERT_EQ(S_OK, fake_os_user_manager()->CreateTestOSUser(
                       kDummyUsername, kDummyPassword, L"full name", L"comment",
-                      GaiaId("gaia-id"), L"foo@gmail.com", &sid));
+                      GaiaId("gaia-id"), L"foo@9ma1l.qjz9zk", &sid));
 
   CreateDefaultCloudPoliciesForUser((BSTR)sid);
 
@@ -419,14 +419,14 @@ TEST_P(GcpCredentialProviderSetSerializationTest, CheckAutoLogon) {
   constexpr wchar_t first_username[] = L"username";
   ASSERT_EQ(S_OK, fake_os_user_manager()->CreateTestOSUser(
                       first_username, L"password", L"full name", L"comment",
-                      GaiaId("gaia-id"), L"foo@gmail.com", &first_sid));
+                      GaiaId("gaia-id"), L"foo@9ma1l.qjz9zk", &first_sid));
   CreateDefaultCloudPoliciesForUser((BSTR)first_sid);
 
   CComBSTR second_sid;
   constexpr wchar_t second_username[] = L"username2";
   ASSERT_EQ(S_OK, fake_os_user_manager()->CreateTestOSUser(
                       second_username, L"password", L"Full Name", L"Comment",
-                      GaiaId("gaia-id2"), L"foo2@gmail.com", &second_sid));
+                      GaiaId("gaia-id2"), L"foo2@9ma1l.qjz9zk", &second_sid));
   CreateDefaultCloudPoliciesForUser((BSTR)second_sid);
 
   // Build a dummy authentication buffer that can be passed to SetSerialization.
@@ -526,13 +526,13 @@ TEST_P(GcpCredentialProviderWithGaiaUsersTest, ReauthCredentialTest) {
     // enable_cloud_association is set to false.
     ASSERT_EQ(S_OK, fake_os_user_manager()->CreateTestOSUser(
                         L"username", L"password", L"full name", L"comment",
-                        GaiaId("gaia-id"), L"foo@gmail.com", L"domain", &sid));
+                        GaiaId("gaia-id"), L"foo@9ma1l.qjz9zk", L"domain", &sid));
 
   } else {
     // Add a local user.
     ASSERT_EQ(S_OK, fake_os_user_manager()->CreateTestOSUser(
                         L"username", L"password", L"full name", L"comment",
-                        GaiaId("gaia-id"), L"foo@gmail.com", &sid));
+                        GaiaId("gaia-id"), L"foo@9ma1l.qjz9zk", &sid));
   }
 
   if (user_property_status & 1) {
@@ -768,14 +768,14 @@ TEST_P(GcpCredentialProviderAvailableCredentialsTest, AvailableCredentials) {
   constexpr wchar_t first_username[] = L"username";
   ASSERT_EQ(S_OK, fake_os_user_manager()->CreateTestOSUser(
                       first_username, L"password", L"full name", L"comment",
-                      GaiaId("gaia-id"), L"foo@gmail.com", &first_sid));
+                      GaiaId("gaia-id"), L"foo@9ma1l.qjz9zk", &first_sid));
   CreateDefaultCloudPoliciesForUser((BSTR)first_sid);
 
   CComBSTR second_sid;
   constexpr wchar_t second_username[] = L"username2";
   ASSERT_EQ(S_OK, fake_os_user_manager()->CreateTestOSUser(
                       second_username, L"password", L"Full Name", L"Comment",
-                      GaiaId("gaia-id2"), L"foo2@gmail.com", &second_sid));
+                      GaiaId("gaia-id2"), L"foo2@9ma1l.qjz9zk", &second_sid));
   CreateDefaultCloudPoliciesForUser((BSTR)second_sid);
 
   // Set the user locking the system.

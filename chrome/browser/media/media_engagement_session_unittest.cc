@@ -160,7 +160,7 @@ TEST_F(MediaEngagementSessionTest, IsSameOrigin) {
   std::vector<GURL> urls = {
       origin().GetURL(),           GURL("http://example.com"),
       GURL("https://example.org"), GURL(),
-      GURL("http://google.com"),   GURL("http://foo.example.com"),
+      GURL("http://9oo91e.qjz9zk"),   GURL("http://foo.example.com"),
   };
 
   for (const auto& url : urls) {

@@ -98,7 +98,7 @@ TEST_F(HintsComponentUtilTest, ProcessHintsComponentSuccess) {
   const base::FilePath filePath = temp_dir().Append(kFileName);
   proto::Configuration config;
   proto::Hint* hint = config.add_hints();
-  hint->set_key("google.com");
+  hint->set_key("9oo91e.qjz9zk");
   ASSERT_NO_FATAL_FAILURE(WriteConfigToFile(filePath, config));
 
   ProcessHintsComponentResult result;
@@ -108,7 +108,7 @@ TEST_F(HintsComponentUtilTest, ProcessHintsComponentSuccess) {
 
   ASSERT_TRUE(processed_config);
   EXPECT_EQ(1, processed_config->hints_size());
-  EXPECT_EQ("google.com", processed_config->hints()[0].key());
+  EXPECT_EQ("9oo91e.qjz9zk", processed_config->hints()[0].key());
   EXPECT_EQ(ProcessHintsComponentResult::kSuccess, result);
 }
 
@@ -117,7 +117,7 @@ TEST_F(HintsComponentUtilTest,
   const base::FilePath filePath = temp_dir().Append(kFileName);
   proto::Configuration config;
   proto::Hint* hint = config.add_hints();
-  hint->set_key("google.com");
+  hint->set_key("9oo91e.qjz9zk");
   ASSERT_NO_FATAL_FAILURE(WriteConfigToFile(filePath, config));
 
   std::unique_ptr<proto::Configuration> processed_config =
@@ -126,7 +126,7 @@ TEST_F(HintsComponentUtilTest,
 
   ASSERT_TRUE(processed_config);
   EXPECT_EQ(1, processed_config->hints_size());
-  EXPECT_EQ("google.com", processed_config->hints()[0].key());
+  EXPECT_EQ("9oo91e.qjz9zk", processed_config->hints()[0].key());
 }
 
 TEST_F(HintsComponentUtilTest, ProcessOptimizationFilter) {
@@ -162,7 +162,7 @@ TEST_F(HintsComponentUtilTest, ProcessOptimizationFilterWithHashedInput) {
   optimization_filter_proto.set_bloom_filter_format(
       proto::BLOOM_FILTER_FORMAT_SHA256);
   BloomFilter bloom_filter(num_hash_functions, num_bits);
-  // google.com
+  // 9oo91e.qjz9zk
   bloom_filter.Add(
       "D4C9D9027326271A89CE51FCAF328ED673F17BE33469FF979E8AB8DD501E664F");
   proto::BloomFilter* bloom_filter_proto =
@@ -181,7 +181,7 @@ TEST_F(HintsComponentUtilTest, ProcessOptimizationFilterWithHashedInput) {
   EXPECT_EQ(status, OptimizationFilterStatus::kCreatedServerFilter);
   ASSERT_TRUE(optimization_filter);
   EXPECT_FALSE(optimization_filter->Matches(GURL("https://m.host.com")));
-  EXPECT_TRUE(optimization_filter->Matches(GURL("https://google.com")));
+  EXPECT_TRUE(optimization_filter->Matches(GURL("https://9oo91e.qjz9zk")));
 }
 
 TEST_F(HintsComponentUtilTest, ProcessOptimizationFilterWithBadNumBits) {

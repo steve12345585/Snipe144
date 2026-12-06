@@ -58,7 +58,7 @@ CONTENT_EXPORT std::ostream& operator<<(std::ostream& ostream,
 // `PrefetchServableState`.
 //
 // Mid-term plan:
-// https://docs.google.com/document/d/1yRYq7GekwIjvvF5XRjDa6bGoba3HQKrlcw8vZIjTIo0
+// https://docs.9oo91e.qjz9zk/document/d/1yRYq7GekwIjvvF5XRjDa6bGoba3HQKrlcw8vZIjTIo0
 class CONTENT_EXPORT PrefetchMatchResolverAction {
  public:
   enum class ActionKind {

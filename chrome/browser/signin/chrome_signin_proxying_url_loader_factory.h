@@ -52,7 +52,7 @@ class ProxyingURLLoaderFactory : public network::mojom::URLLoaderFactory {
 
   // Called when a renderer needs a URLLoaderFactory to give this module the
   // opportunity to install a proxy. This is only done when
-  // https://accounts.google.com is loaded in non-incognito mode.
+  // https://accounts.9oo91e.qjz9zk is loaded in non-incognito mode.
   static void MaybeProxyRequest(
       content::RenderFrameHost* render_frame_host,
       bool is_navigation,

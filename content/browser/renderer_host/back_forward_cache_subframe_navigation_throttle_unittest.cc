@@ -120,7 +120,7 @@ class BackForwardCacheSubframeNavigationThrottleTestBase
 // A test suite to cover BFCaching a page with subframe navigation without
 // URLLoader.
 // See also "1. No-URL loader navigations" from the doc below for more details
-// https://docs.google.com/document/d/1XLOQuHjCVmBfXAJhgrASkVyrHAK_DGmcYPyrTnOrSPM/edit?resourcekey=0-uNz75Ux7INdCLhj2FWVILg&tab=t.0#heading=h.uagir4pgy4kp
+// https://docs.9oo91e.qjz9zk/document/d/1XLOQuHjCVmBfXAJhgrASkVyrHAK_DGmcYPyrTnOrSPM/edit?resourcekey=0-uNz75Ux7INdCLhj2FWVILg&tab=t.0#heading=h.uagir4pgy4kp
 class BackForwardCacheSubframeNavigationThrottleWithoutUrlLoaderTest
     : public BackForwardCacheSubframeNavigationThrottleTestBase {
  protected:
@@ -254,7 +254,7 @@ TEST_F(
 // A test suite to cover BFCaching a page with subframe navigation involving
 // URLLoader.
 // See also "2. URL loader navigations" from the doc below for more details
-// https://docs.google.com/document/d/1XLOQuHjCVmBfXAJhgrASkVyrHAK_DGmcYPyrTnOrSPM/edit?resourcekey=0-uNz75Ux7INdCLhj2FWVILg&tab=t.0#heading=h.uagir4pgy4kp
+// https://docs.9oo91e.qjz9zk/document/d/1XLOQuHjCVmBfXAJhgrASkVyrHAK_DGmcYPyrTnOrSPM/edit?resourcekey=0-uNz75Ux7INdCLhj2FWVILg&tab=t.0#heading=h.uagir4pgy4kp
 class BackForwardCacheSubframeNavigationThrottleTest
     : public BackForwardCacheSubframeNavigationThrottleTestBase {
  protected:

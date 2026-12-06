@@ -60,7 +60,7 @@ bool ObjectWatcher::StopWatching() {
     WaitableEvent event;
     if (!UnregisterWaitEx(wait_object_, event.handle())) {
       // ERROR_IO_PENDING is not a fatal error; see
-      // https://learn.microsoft.com/en-us/windows/win32/sync/unregisterwaitex.
+      // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/sync/unregisterwaitex.
       if (const auto error = ::GetLastError(); error != ERROR_IO_PENDING) {
         DPLOG(FATAL) << "UnregisterWaitEx failed";
         return false;

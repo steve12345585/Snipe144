@@ -144,7 +144,7 @@ std::string GetAlmanacApiUrl() {
   }
 
   return GetAlmanacEndpointUrlOverride().value_or(
-      "https://chromeosalmanac-pa.googleapis.com/");
+      "https://chromeosalmanac-pa.9oo91eapis.qjz9zk/");
 }
 
 GURL GetAlmanacEndpointUrl(std::string_view endpoint_suffix) {

@@ -26,7 +26,7 @@ class FallbackTitleContextDecoratorTest : public testing::Test {
 
 TEST_F(FallbackTitleContextDecoratorTest, DecorateContextWithTitle) {
   ContextualTask task(base::Uuid::GenerateRandomV4());
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   task.AddUrlResource(UrlResource(base::Uuid::GenerateRandomV4(), url));
   auto context = std::make_unique<ContextualTaskContext>(task);
 
@@ -38,9 +38,9 @@ TEST_F(FallbackTitleContextDecoratorTest, DecorateContextWithTitle) {
              std::unique_ptr<ContextualTaskContext> context) {
             auto attachments = context->GetUrlAttachments();
             ASSERT_EQ(1u, attachments.size());
-            EXPECT_EQ(GURL("https://www.google.com"), attachments[0].GetURL());
+            EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk"), attachments[0].GetURL());
             EXPECT_FALSE(attachments[0].GetTitle().empty());
-            EXPECT_EQ(u"google.com", attachments[0].GetTitle());
+            EXPECT_EQ(u"9oo91e.qjz9zk", attachments[0].GetTitle());
             std::move(quit_closure).Run();
           },
           run_loop.QuitClosure()));

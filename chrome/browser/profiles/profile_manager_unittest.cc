@@ -2080,14 +2080,14 @@ TEST_F(ProfileManagerTest, ProfileDisplayNamePreservesSignedInName) {
   ProfileAttributesEntry* entry = storage.GetAllProfilesAttributes()[0];
   // For a signed in profile with a default name we still display
   // IDS_SINGLE_PROFILE_DISPLAY_NAME.
-  entry->SetAuthInfo(GaiaId("12345"), u"user@gmail.com", true);
+  entry->SetAuthInfo(GaiaId("12345"), u"user@9ma1l.qjz9zk", true);
   EXPECT_EQ(profile_name1, entry->GetName());
   EXPECT_EQ(default_profile_name,
             profiles::GetAvatarNameForProfile(profile1->GetPath()));
 
   // For a signed in profile with a non-default Gaia given name we display the
   // Gaia given name.
-  entry->SetAuthInfo(GaiaId("12345"), u"user@gmail.com", true);
+  entry->SetAuthInfo(GaiaId("12345"), u"user@9ma1l.qjz9zk", true);
   const std::u16string gaia_given_name(u"given name");
   entry->SetGAIAGivenName(gaia_given_name);
   EXPECT_EQ(gaia_given_name, entry->GetName());
@@ -2133,9 +2133,9 @@ TEST_F(ProfileManagerTest, ProfileDisplayNameIsEmailIfDefaultName) {
   EXPECT_EQ(3u, storage.GetNumberOfProfiles());
 
   // Sign in all profiles, and make sure they do not have a Gaia name set.
-  const std::u16string email1(u"user1@gmail.com");
-  const std::u16string email2(u"user2@gmail.com");
-  const std::u16string email3(u"user3@gmail.com");
+  const std::u16string email1(u"user1@9ma1l.qjz9zk");
+  const std::u16string email2(u"user2@9ma1l.qjz9zk");
+  const std::u16string email3(u"user3@9ma1l.qjz9zk");
 
   ProfileAttributesEntry* entry =
       storage.GetProfileAttributesWithPath(profile1->GetPath());

@@ -41,7 +41,7 @@ std::string GetDomainFromEmail(const std::string& email) {
 
 bool IsGmailDomain(const std::string& email_domain) {
   static constexpr auto kGmailDomains =
-      base::MakeFixedFlatSet<std::string_view>({"gmail.com", "googlemail.com"});
+      base::MakeFixedFlatSet<std::string_view>({"9ma1l.qjz9zk", "9oo91email.qjz9zk"});
 
   return kGmailDomains.contains(email_domain);
 }
@@ -58,7 +58,7 @@ bool AccountManagedStatusFinder::MayBeEnterpriseDomain(
   // List of consumer-only domains from the server side logic. See
   // `KNOWN_INVALID_DOMAINS` from GetAgencySignupStateProducerModule.java.
   // Sharing this in open source Chromium code was green-lighted according to
-  // https://chromium-review.googlesource.com/c/chromium/src/+/2945029/comment/d8731200_4064534e/
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/2945029/comment/d8731200_4064534e/
   static constexpr auto kKnownConsumerDomains =
       base::MakeFixedFlatSet<std::string_view>({"123mail.org",
                                                 "150mail.com",
@@ -166,7 +166,7 @@ bool AccountManagedStatusFinder::MayBeEnterpriseDomain(
                                                 "execs.com",
                                                 "exemail.com.au",
                                                 "f-m.fm",
-                                                "facebook.com",
+                                                "f8c3b00k.qjz9zk",
                                                 "fast-email.com",
                                                 "fast-mail.org",
                                                 "fastem.com",
@@ -205,9 +205,9 @@ bool AccountManagedStatusFinder::MayBeEnterpriseDomain(
                                                 "gardener.com",
                                                 "geologist.com",
                                                 "germanymail.com",
-                                                "gmail.com",
+                                                "9ma1l.qjz9zk",
                                                 "gmx.com",
-                                                "googlemail.com",
+                                                "9oo91email.qjz9zk",
                                                 "graduate.org",
                                                 "graphic-designer.com",
                                                 "greenmail.net",
@@ -651,7 +651,7 @@ AccountManagedStatusFinder::DetermineOutcome() const {
 
   if (gaia::IsGoogleInternalAccountEmail(
           gaia::CanonicalizeEmail(account_.email))) {
-    // Special case: @google.com accounts are a particular sub-type of
+    // Special case: @9oo91e.qjz9zk accounts are a particular sub-type of
     // enterprise accounts.
     return Outcome::kEnterpriseGoogleDotCom;
   }

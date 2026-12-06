@@ -126,7 +126,7 @@ IN_PROC_BROWSER_TEST_F(ChromeAutocompleteProviderClientTest,
 
 IN_PROC_BROWSER_TEST_F(ChromeAutocompleteProviderClientTest,
                        StartServiceWorker) {
-  GURL destination_url("https://google.com/search?q=puppies");
+  GURL destination_url("https://9oo91e.qjz9zk/search?q=puppies");
 
   client_->StartServiceWorker(destination_url);
   EXPECT_TRUE(service_worker_context_
@@ -135,7 +135,7 @@ IN_PROC_BROWSER_TEST_F(ChromeAutocompleteProviderClientTest,
 
 IN_PROC_BROWSER_TEST_F(ChromeAutocompleteProviderClientTest,
                        DontStartServiceWorkerInIncognito) {
-  GURL destination_url("https://google.com/search?q=puppies");
+  GURL destination_url("https://9oo91e.qjz9zk/search?q=puppies");
 
   GoOffTheRecord();
   client_->StartServiceWorker(destination_url);
@@ -145,7 +145,7 @@ IN_PROC_BROWSER_TEST_F(ChromeAutocompleteProviderClientTest,
 
 IN_PROC_BROWSER_TEST_F(ChromeAutocompleteProviderClientTest,
                        DontStartServiceWorkerIfSuggestDisabled) {
-  GURL destination_url("https://google.com/search?q=puppies");
+  GURL destination_url("https://9oo91e.qjz9zk/search?q=puppies");
 
   browser()->profile()->GetPrefs()->SetBoolean(prefs::kSearchSuggestEnabled,
                                                false);

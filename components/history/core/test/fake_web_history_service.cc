@@ -30,15 +30,15 @@ namespace {
 // TODO(msramek): Find a way to keep these URLs in sync with what is used
 // in WebHistoryService.
 
-const char kLookupUrl[] = "https://history.google.com/history/api/lookup";
+const char kLookupUrl[] = "https://history.9oo91e.qjz9zk/history/api/lookup";
 
-const char kDeleteUrl[] = "https://history.google.com/history/api/delete";
+const char kDeleteUrl[] = "https://history.9oo91e.qjz9zk/history/api/delete";
 
 const char kChromeClient[] = "chrome";
 
 const char kWebAndAppClient[] = "web_app";
 
-const char kSyncServerHost[] = "clients4.google.com";
+const char kSyncServerHost[] = "clients4.9oo91e.qjz9zk";
 
 }  // namespace
 

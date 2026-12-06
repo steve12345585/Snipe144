@@ -35,7 +35,7 @@ TEST(GetIdForSaveStrikeDatabaseByHostTest, DifferentHosts) {
 
   EXPECT_NE(
       AutofillAiSaveStrikeDatabaseByHost::GetId(kSomeEntity, "www.abc.com"),
-      AutofillAiSaveStrikeDatabaseByHost::GetId(kSomeEntity, "www.google.com"));
+      AutofillAiSaveStrikeDatabaseByHost::GetId(kSomeEntity, "www.9oo91e.qjz9zk"));
 }
 
 // Tests that different entities lead to different keys.

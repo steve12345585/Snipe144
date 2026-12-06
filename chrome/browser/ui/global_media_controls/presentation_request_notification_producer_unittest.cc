@@ -73,7 +73,7 @@ class PresentationRequestNotificationProducerTest
     return content::PresentationRequest(
         main_rfh()->GetGlobalId(),
         {GURL("http://example.com"), GURL("http://example2.com")},
-        url::Origin::Create(GURL("http://google.com")));
+        url::Origin::Create(GURL("http://9oo91e.qjz9zk")));
   }
 
   void SimulateStartPresentationContextCreated() {
@@ -183,7 +183,7 @@ TEST_F(PresentationRequestNotificationProducerTest,
   SimulateStartPresentationContextCreated();
   device_picker_host_->OnMediaUIOpened();
   EXPECT_CALL(item_provider_, DeleteItem());
-  NavigateAndCommit(GURL("https://www.google.com/"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/"));
   EXPECT_FALSE(device_picker_host_->GetNotificationItem());
   device_picker_host_->OnMediaUIClosed();
 }

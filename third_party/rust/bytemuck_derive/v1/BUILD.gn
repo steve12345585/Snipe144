@@ -21,7 +21,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2018"
-  cargo_pkg_authors = "Lokathor <zefria@gmail.com>"
+  cargo_pkg_authors = "Lokathor <zefria@9ma1l.qjz9zk>"
   cargo_pkg_name = "bytemuck_derive"
   cargo_pkg_description = "derive proc-macros for `bytemuck`"
   cargo_pkg_repository = "https://github.com/Lokathor/bytemuck"

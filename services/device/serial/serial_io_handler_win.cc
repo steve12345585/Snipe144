@@ -172,7 +172,7 @@ bool SerialIoHandlerWin::PostOpen() {
   // wakeups as it is not possible to have ReadFile() return immediately when a
   // byte is received without specifying a timeout.
   //
-  // https://docs.microsoft.com/en-us/windows/win32/api/winbase/ns-winbase-commtimeouts#remarks
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/winbase/ns-winbase-commtimeouts#remarks
   COMMTIMEOUTS timeouts = {0};
   timeouts.ReadIntervalTimeout = MAXDWORD;
   timeouts.ReadTotalTimeoutMultiplier = MAXDWORD;

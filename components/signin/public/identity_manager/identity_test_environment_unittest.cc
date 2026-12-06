@@ -138,7 +138,7 @@ TEST_F(IdentityTestEnvironmentTest, TriggerListAccount) {
   std::unique_ptr<IdentityTestEnvironment> identity_test_environment =
       std::make_unique<IdentityTestEnvironment>();
 
-  const std::string kPrimaryEmail = "primary@gmail.com";
+  const std::string kPrimaryEmail = "primary@9ma1l.qjz9zk";
   identity_test_environment->MakeAccountAvailable(
       kPrimaryEmail, {.primary_account_consent_level = ConsentLevel::kSignin,
                       .set_cookie = true});
@@ -164,7 +164,7 @@ TEST_F(IdentityTestEnvironmentTest, TriggerListAccount) {
   }
 
   // Add a secondary account
-  const std::string secondary_email = "secondary@gmail.com";
+  const std::string secondary_email = "secondary@9ma1l.qjz9zk";
   identity_test_environment->MakeAccountAvailable(secondary_email,
                                                   {.set_cookie = true});
 

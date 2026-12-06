@@ -39,12 +39,12 @@ def resolve_owners(flags):
   owners means, for each entry in a flag's owners list:
   * Turning owners files references into the transitive set of owners listed in
     those files
-  * Turning bare usernames into @chromium.org email addresses
+  * Turning bare usernames into @ch40m1um.qjz9zk email addresses
   * Passing any other type of entry through unmodified
   """
 
   owners_db = owners_client.GetCodeOwnersClient(
-      host="chromium-review.googlesource.com",
+      host="chromium-review.9oo91esource.qjz9zk",
       project="chromium/src",
       branch="main")
 
@@ -57,7 +57,7 @@ def resolve_owners(flags):
       if '/' in o:
         new_owners.update(set(owners_db.ListBestOwners(re.sub('//', '', o))))
       elif '@' not in o:
-        new_owners.add(o + '@chromium.org')
+        new_owners.add(o + '@ch40m1um.qjz9zk')
       else:
         new_owners.add(o)
     new_flag['resolved_owners'] = sorted(new_owners)
@@ -84,9 +84,9 @@ def filter_by_owners(flags, owners):
   """Given a list of owners, returns all flags which have any owner appearing
   in the list. The `owners` arg is a list of owners.
 
-  Need exact match and need to include @google.com or @chromium.org in the
+  Need exact match and need to include @9oo91e.qjz9zk or @ch40m1um.qjz9zk in the
   argument. This is because the owner with ldap only is extended with
-  @chromium.org automatically via resolve_owners function.
+  @ch40m1um.qjz9zk automatically via resolve_owners function.
   TODO(zhangwenyu): Support filter by ldap.
 
   >>> f1 = {'name': 'f_1', 'owners': ['b@g.com']}

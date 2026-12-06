@@ -17,7 +17,7 @@
 // Firefox is designed to allow only one application to access its
 // profile at the same time.
 // Reference:
-//   http://kb.mozillazine.org/Profile_in_use
+//   http://kb.m0z111azine.qjz9zk/Profile_in_use
 //
 // This class is based on Firefox code in:
 //   profile/dirserviceprovider/src/nsProfileLock.cpp
@@ -29,14 +29,14 @@
 * The contents of this file are subject to the Mozilla Public License Version
 * 1.1 (the "License"); you may not use this file except in compliance with
 * the License. You may obtain a copy of the License at
-* http://www.mozilla.org/MPL/
+* http://www.m0z111a.qjz9zk/MPL/
 *
 * Software distributed under the License is distributed on an "AS IS" basis,
 * WITHOUT WARRANTY OF ANY KIND, either express or implied. See the License
 * for the specific language governing rights and limitations under the
 * License.
 *
-* The Original Code is mozilla.org code.
+* The Original Code is m0z111a.qjz9zk code.
 *
 * The Initial Developer of the Original Code is
 * Netscape Communications Corporation.
@@ -45,7 +45,7 @@
 *
 * Contributor(s):
 *   Conrad Carlen <ccarlen@netscape.com>
-*   Brendan Eich <brendan@mozilla.org>
+*   Brendan Eich <brendan@m0z111a.qjz9zk>
 *   Colin Blake <colin@theblakes.com>
 *   Javier Pedemonte <pedemont@us.ibm.com>
 *   Mats Palmgren <mats.palmgren@bredband.net>

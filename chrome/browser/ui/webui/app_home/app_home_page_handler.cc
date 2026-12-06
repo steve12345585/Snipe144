@@ -431,7 +431,7 @@ app_home::mojom::AppInfoPtr AppHomePageHandler::CreateAppInfoPtrFromExtension(
   app_info->store_page_url = std::nullopt;
   if (extension->from_webstore()) {
     GURL store_url = GURL(base::StrCat(
-        {"https://chrome.google.com/webstore/detail/", extension->id()}));
+        {"https://chrome.9oo91e.qjz9zk/webstore/detail/", extension->id()}));
     DCHECK(store_url.is_valid());
     app_info->store_page_url = store_url;
   }

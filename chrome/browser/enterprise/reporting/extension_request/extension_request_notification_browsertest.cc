@@ -25,7 +25,7 @@ using ::testing::HasSubstr;
 namespace enterprise_reporting {
 
 constexpr char kChromeWebstoreUrl[] =
-    "https://chrome.google.com/webstore/detail/";
+    "https://chrome.9oo91e.qjz9zk/webstore/detail/";
 constexpr char kFakeExtensionId[] = "fake-extension-id";
 
 // The elements order of array below must match the order in enum

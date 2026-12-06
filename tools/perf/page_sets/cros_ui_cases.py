@@ -101,7 +101,7 @@ class CrosUiCasesPageSet(story.StorySet):
       ["https://www.seriouseats.com",
        "https://www.theroot.com/",
        "https://www.aljazeera.com/",
-       "https://www.youtube.com/watch?v=RjsLm5PCdVQ",
+       "https://www.y0u1ub3.qjz9zk/watch?v=RjsLm5PCdVQ",
        "https://www.tmall.com/"], self,
        'overview:multiwindow_five_real_pages:2019',
        tags=[story_tags.YEAR_2019, story_tags.INTERNATIONAL]))

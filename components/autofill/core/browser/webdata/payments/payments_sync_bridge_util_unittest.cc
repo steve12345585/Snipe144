@@ -1189,7 +1189,7 @@ TEST_F(PaymentsSyncBridgeUtilTest, PopulateBankAccountFromSyncData) {
   sync_pb::AutofillWalletSpecifics payment_instrument_bank_account_specifics =
       CreateAutofillWalletSpecificsForBankAccount(
           /*client_tag=*/bank_account_id, /*nickname=*/"Pix bank account",
-          /*display_icon_url=*/GURL("http://www.google.com"),
+          /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
           /*bank_name=*/"ABC Bank",
           /*account_number_suffix=*/"1234",
           sync_pb::BankAccountDetails_AccountType_CHECKING);
@@ -1199,7 +1199,7 @@ TEST_F(PaymentsSyncBridgeUtilTest, PopulateBankAccountFromSyncData) {
                         /*client_tag=*/"bank_account")));
   BankAccount expected_bank_account(
       /*instrument_id=*/123545, /*nickname=*/u"Pix bank account",
-      /*display_icon_url=*/GURL("http://www.google.com"),
+      /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
       /*bank_name=*/u"ABC Bank",
       /*account_number_suffix=*/u"1234", BankAccount::AccountType::kChecking);
 
@@ -1226,13 +1226,13 @@ TEST_F(PaymentsSyncBridgeUtilTest, BankAccountFromWalletSpecifics) {
       CreateAutofillWalletSpecificsForBankAccount(
           /*client_tag=*/"payment_instrument:123545",
           /*nickname=*/"Pix bank account",
-          /*display_icon_url=*/GURL("http://www.google.com"),
+          /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
           /*bank_name=*/"ABC Bank",
           /*account_number_suffix=*/"1234",
           sync_pb::BankAccountDetails_AccountType_CHECKING);
   BankAccount expected_bank_account(
       /*instrument_id=*/123545, /*nickname=*/u"Pix bank account",
-      /*display_icon_url=*/GURL("http://www.google.com"),
+      /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
       /*bank_name=*/u"ABC Bank",
       /*account_number_suffix=*/u"1234", BankAccount::AccountType::kChecking);
 
@@ -1254,7 +1254,7 @@ TEST_F(PaymentsSyncBridgeUtilTest,
       payment_instrument_ewallet_account_specifics =
           CreateAutofillWalletSpecificsForEwalletAccount(
               /*client_tag=*/ewallet_account_id, /*nickname=*/"eWallet account",
-              /*display_icon_url=*/GURL("http://www.google.com"),
+              /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
               /*ewallet_name=*/"ABC Pay",
               /*account_display_name=*/"1234",
               /*is_fido_enrolled=*/false);
@@ -1326,7 +1326,7 @@ TEST_F(PaymentsSyncBridgeUtilTest,
       payment_instrument_ewallet_account_specifics =
           CreateAutofillWalletSpecificsForEwalletAccount(
               /*client_tag=*/ewallet_account_id, /*nickname=*/"eWallet account",
-              /*display_icon_url=*/GURL("http://www.google.com"),
+              /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
               /*ewallet_name=*/"ABC Pay",
               /*account_display_name=*/"1234",
               /*is_fido_enrolled=*/false);

@@ -181,7 +181,7 @@ class BrowsingTopicsURLLoaderTest : public RenderViewHostTestHarness {
         network::mojom::PermissionsPolicyFeature::kBrowsingTopics,
         /*allowed_origins=*/
         std::vector{*network::OriginWithPossibleWildcards::FromOrigin(
-                        url::Origin::Create(GURL("https://google.com"))),
+                        url::Origin::Create(GURL("https://9oo91e.qjz9zk"))),
                     *network::OriginWithPossibleWildcards::FromOrigin(
                         url::Origin::Create(GURL("https://foo1.com"))),
                     *network::OriginWithPossibleWildcards::FromOrigin(
@@ -210,7 +210,7 @@ class BrowsingTopicsURLLoaderTest : public RenderViewHostTestHarness {
 TEST_F(BrowsingTopicsURLLoaderTest, RequestArrivedBeforeCommit) {
   base::HistogramTester histograms;
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -248,7 +248,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, RequestArrivedBeforeCommit) {
 TEST_F(BrowsingTopicsURLLoaderTest, RequestArrivedAfterCommit) {
   base::HistogramTester histograms;
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -301,7 +301,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, RequestArrivedAfterDocumentDestroyed) {
 
   base::HistogramTester histograms;
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -345,14 +345,14 @@ TEST_F(BrowsingTopicsURLLoaderTest, RequestArrivedAfterDocumentDestroyed) {
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, RequestFromSubframe) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   TestRenderFrameHost* initial_subframe = static_cast<TestRenderFrameHost*>(
       content::RenderFrameHostTester::For(web_contents()->GetPrimaryMainFrame())
           ->AppendChild("child0"));
 
   auto subframe_navigation = NavigationSimulator::CreateRendererInitiated(
-      GURL("https://google.com"), initial_subframe);
+      GURL("https://9oo91e.qjz9zk"), initial_subframe);
 
   subframe_navigation->Commit();
 
@@ -399,7 +399,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, RequestFromSubframe) {
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, HasFalseValueObserveResponseHeader) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -438,7 +438,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, HasFalseValueObserveResponseHeader) {
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, EmptyTopics) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -483,14 +483,14 @@ TEST_F(BrowsingTopicsURLLoaderTest, EmptyTopics) {
 TEST_F(BrowsingTopicsURLLoaderTest, TopicsNotEligibleDueToFromFencedFrame) {
   base::HistogramTester histograms;
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   RenderFrameHost* initial_fenced_frame =
       RenderFrameHostTester::For(web_contents()->GetPrimaryMainFrame())
           ->AppendFencedFrame();
 
   auto fenced_frame_navigation = NavigationSimulator::CreateRendererInitiated(
-      GURL("https://google.com"), initial_fenced_frame);
+      GURL("https://9oo91e.qjz9zk"), initial_fenced_frame);
 
   fenced_frame_navigation->Commit();
 
@@ -535,7 +535,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, TopicsNotEligibleDueToFromFencedFrame) {
 TEST_F(BrowsingTopicsURLLoaderTest, TopicsNotEligibleDueToInactiveFrame) {
   base::HistogramTester histograms;
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -582,7 +582,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, TopicsNotEligibleDueToInactiveFrame) {
 TEST_F(BrowsingTopicsURLLoaderTest, OpaqueRequestURL) {
   base::HistogramTester histograms;
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -623,7 +623,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, OpaqueRequestURL) {
 TEST_F(BrowsingTopicsURLLoaderTest, TopicsNotEligibleDueToPermissionsPolicy) {
   base::HistogramTester histograms;
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -666,7 +666,7 @@ TEST_F(BrowsingTopicsURLLoaderTest,
        TopicsNotEligibleDueToContentClientSettings) {
   base::HistogramTester histograms;
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -713,7 +713,7 @@ TEST_F(BrowsingTopicsURLLoaderTest,
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, RedirectTopicsUpdated) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory(
@@ -791,7 +791,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, RedirectTopicsUpdated) {
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, RedirectNotEligibleForTopics) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory(
@@ -863,7 +863,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, RedirectNotEligibleForTopics) {
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, TwoRequests) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -933,7 +933,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, TwoRequests) {
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, TwoFactories) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory1;
   network::TestURLLoaderFactory proxied_url_loader_factory1;
@@ -1011,7 +1011,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, TwoFactories) {
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, BindContextClearedDueToDisconnect) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   base::WeakPtr<SubresourceProxyingURLLoaderService::BindContext> bind_context;
 
@@ -1031,7 +1031,7 @@ TEST_F(BrowsingTopicsURLLoaderTest, BindContextClearedDueToDisconnect) {
 }
 
 TEST_F(BrowsingTopicsURLLoaderTest, ReportBadMessageOnInvalidRequest) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;

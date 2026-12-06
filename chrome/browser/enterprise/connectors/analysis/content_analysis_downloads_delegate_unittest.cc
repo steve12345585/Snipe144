@@ -19,7 +19,7 @@ namespace enterprise_connectors {
 namespace {
 
 constexpr char kTestUrl[] = "http://example.com/";
-constexpr char kTestUrl2[] = "http://google.com/";
+constexpr char kTestUrl2[] = "http://9oo91e.qjz9zk/";
 constexpr char kTestInvalidUrl[] = "example.com";
 constexpr char16_t kTestMessage[] = u"Message";
 constexpr char16_t kTestMessage2[] = u"Rule message";

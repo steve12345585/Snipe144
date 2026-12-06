@@ -37,7 +37,7 @@ constexpr char kDeviceDescriptionWithService[] =
     "<controlURL>/ssdp/notfound</controlURL>\n"
     "<eventSubURL>/ssdp/notfound</eventSubURL>\n"
     "<SCPDURL>/ssdp/notfound</SCPDURL>\n"
-    "<servicedata xmlns=\"uri://cloudview.google.com/...\">\n"
+    "<servicedata xmlns=\"uri://cloudview.9oo91e.qjz9zk/...\">\n"
     "</servicedata>\n"
     "</service>\n"
     "</serviceList>\n"

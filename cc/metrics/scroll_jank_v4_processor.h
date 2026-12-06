@@ -19,7 +19,7 @@ namespace cc {
 // `ScrollUpdateEventMetrics::scroll_jank_v4()`.
 //
 // See
-// https://docs.google.com/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
+// https://docs.9oo91e.qjz9zk/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
 // for more details about the scroll jank v4 metric.
 class CC_EXPORT ScrollJankV4Processor {
  public:

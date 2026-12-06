@@ -45,11 +45,11 @@ struct TestData {
 
 std::vector<TestData> GetTestDomainsPasswordsForProfileStore() {
   return {
-      {"https://accounts.google.com", "gUsername", "saved_password",
+      {"https://accounts.9oo91e.qjz9zk", "gUsername", "saved_password",
        PasswordForm::Store::kProfileStore},
-      {"https://facebook.com", "fbUsername", "123456789",
+      {"https://f8c3b00k.qjz9zk", "fbUsername", "123456789",
        PasswordForm::Store::kProfileStore},
-      {"https://a.appspot.com", "appspotUsername", "abcdefghi",
+      {"https://a.8pp2p8t.qjz9zk", "appspotUsername", "abcdefghi",
        PasswordForm::Store::kProfileStore},
       {"https://twitter.com", "twitterUsername", "short",
        PasswordForm::Store::kProfileStore},
@@ -163,7 +163,7 @@ TEST_F(PasswordReuseDetectorTest, TypingPasswordOnDifferentSite) {
   testing::Mock::VerifyAndClearExpectations(&mockConsumer);
 
   std::vector<MatchingReusedCredential> credentials = {
-      {"https://accounts.google.com", GURL("https://accounts.google.com"),
+      {"https://accounts.9oo91e.qjz9zk", GURL("https://accounts.9oo91e.qjz9zk"),
        u"gUsername", PasswordForm::Store::kProfileStore}};
   EXPECT_CALL(
       mockConsumer,
@@ -207,7 +207,7 @@ TEST_F(PasswordReuseDetectorTest, PSLMatchNoReuseEvent) {
   MockPasswordReuseDetectorConsumer mockConsumer;
 
   EXPECT_CALL(mockConsumer, OnReuseCheckDone(false, _, _, _, _, _, _));
-  reuse_detector.CheckReuse(u"123456789", "https://m.facebook.com",
+  reuse_detector.CheckReuse(u"123456789", "https://m.f8c3b00k.qjz9zk",
                             &mockConsumer);
 }
 
@@ -218,16 +218,16 @@ TEST_F(PasswordReuseDetectorTest, NoPSLMatchReuseEvent) {
   MockPasswordReuseDetectorConsumer mockConsumer;
 
   const std::vector<MatchingReusedCredential> credentials = {
-      {"https://a.appspot.com", GURL("https://a.appspot.com"),
+      {"https://a.8pp2p8t.qjz9zk", GURL("https://a.8pp2p8t.qjz9zk"),
        u"appspotUsername", PasswordForm::Store::kProfileStore}};
-  // a.appspot.com and b.appspot.com are not PSL matches. So reuse event should
+  // a.8pp2p8t.qjz9zk and b.8pp2p8t.qjz9zk are not PSL matches. So reuse event should
   // be raised.
   EXPECT_CALL(
       mockConsumer,
       OnReuseCheckDone(true, strlen("abcdefghi"),
                        Matches(NO_GAIA_OR_ENTERPRISE_REUSE),
                        UnorderedElementsAreArray(credentials), 6, _, _));
-  reuse_detector.CheckReuse(u"abcdefghi", "https://b.appspot.com",
+  reuse_detector.CheckReuse(u"abcdefghi", "https://b.8pp2p8t.qjz9zk",
                             &mockConsumer);
 }
 
@@ -268,7 +268,7 @@ TEST_F(PasswordReuseDetectorTest, OnLoginsChanged) {
       EXPECT_CALL(mockConsumer, OnReuseCheckDone(false, _, _, _, _, _, _));
     } else {
       const std::vector<MatchingReusedCredential> credentials = {
-          {"https://accounts.google.com", GURL("https://accounts.google.com"),
+          {"https://accounts.9oo91e.qjz9zk", GURL("https://accounts.9oo91e.qjz9zk"),
            u"gUsername", PasswordForm::Store::kProfileStore}};
       EXPECT_CALL(
           mockConsumer,
@@ -292,7 +292,7 @@ TEST_F(PasswordReuseDetectorTest, AddAndRemoveSameLogin) {
 
   const std::vector<MatchingReusedCredential>
       expected_matching_reused_credentials = {
-          {"https://accounts.google.com", GURL("https://accounts.google.com"),
+          {"https://accounts.9oo91e.qjz9zk", GURL("https://accounts.9oo91e.qjz9zk"),
            u"gUsername", PasswordForm::Store::kProfileStore}};
   MockPasswordReuseDetectorConsumer mockConsumer;
   // One of the passwords in |login_credentials| has less than the minimum
@@ -461,11 +461,11 @@ TEST_F(PasswordReuseDetectorTest, GaiaPasswordNoReuse) {
       PrepareGaiaPasswordData({"gaia_pw1", "gaia_pw2"}));
 
   EXPECT_CALL(mockConsumer, OnReuseCheckDone(false, _, _, _, _, _, _));
-  // Typing gaia password on https://accounts.google.com is OK.
-  reuse_detector.CheckReuse(u"gaia_pw1", "https://accounts.google.com",
+  // Typing gaia password on https://accounts.9oo91e.qjz9zk is OK.
+  reuse_detector.CheckReuse(u"gaia_pw1", "https://accounts.9oo91e.qjz9zk",
                             &mockConsumer);
   EXPECT_CALL(mockConsumer, OnReuseCheckDone(false, _, _, _, _, _, _));
-  reuse_detector.CheckReuse(u"gaia_pw2", "https://accounts.google.com",
+  reuse_detector.CheckReuse(u"gaia_pw2", "https://accounts.9oo91e.qjz9zk",
                             &mockConsumer);
   // Only suffixes are verifed.
   EXPECT_CALL(mockConsumer, OnReuseCheckDone(false, _, _, _, _, _, _));
@@ -605,7 +605,7 @@ TEST_F(PasswordReuseDetectorTest, MatchSavedPasswordButNotGaiaPassword) {
   reuse_detector.UseGaiaPasswordHash(PrepareGaiaPasswordData({gaia_password}));
 
   const std::vector<MatchingReusedCredential> credentials = {
-      {"https://accounts.google.com", GURL("https://accounts.google.com"),
+      {"https://accounts.9oo91e.qjz9zk", GURL("https://accounts.9oo91e.qjz9zk"),
        u"gUsername", PasswordForm::Store::kProfileStore}};
   EXPECT_CALL(
       mockConsumer,
@@ -709,7 +709,7 @@ TEST_F(PasswordReuseDetectorTest, MatchSavedPasswordButNotEnterprisePassword) {
       PrepareEnterprisePasswordData({enterprise_password}));
 
   const std::vector<MatchingReusedCredential> credentials = {
-      {"https://accounts.google.com", GURL("https://accounts.google.com"),
+      {"https://accounts.9oo91e.qjz9zk", GURL("https://accounts.9oo91e.qjz9zk"),
        u"gUsername", PasswordForm::Store::kProfileStore}};
   EXPECT_CALL(
       mockConsumer,

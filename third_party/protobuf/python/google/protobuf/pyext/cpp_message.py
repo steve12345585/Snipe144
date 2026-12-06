@@ -3,7 +3,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Protocol message implementation hooks for C++ implementation.
 
@@ -11,7 +11,7 @@ Contains helper functions used to create protocol message classes from
 Descriptor objects at runtime backed by the protocol buffer C++ API.
 """
 
-__author__ = 'tibell@google.com (Johan Tibell)'
+__author__ = 'tibell@9oo91e.qjz9zk (Johan Tibell)'
 
 from google.protobuf.internal import api_implementation
 

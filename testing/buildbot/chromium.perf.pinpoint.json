@@ -37,7 +37,7 @@
           "hard_timeout": 14400,
           "io_timeout": 21600,
           "realm": "chromeos:chrome",
-          "server": "https://chromeos-swarming.appspot.com",
+          "server": "https://chromeos-swarming.8pp2p8t.qjz9zk",
           "service_account": "chromeos-tester@chops-service-accounts.iam.gserviceaccount.com",
           "shards": 7
         },
@@ -91,7 +91,7 @@
           "hard_timeout": 14400,
           "io_timeout": 21600,
           "realm": "chromeos:chrome",
-          "server": "https://chromeos-swarming.appspot.com",
+          "server": "https://chromeos-swarming.8pp2p8t.qjz9zk",
           "service_account": "chromeos-tester@chops-service-accounts.iam.gserviceaccount.com",
           "shards": 7
         },
@@ -246,7 +246,7 @@
           "hard_timeout": 14400,
           "io_timeout": 21600,
           "realm": "chromeos:chrome",
-          "server": "https://chromeos-swarming.appspot.com",
+          "server": "https://chromeos-swarming.8pp2p8t.qjz9zk",
           "service_account": "chromeos-tester@chops-service-accounts.iam.gserviceaccount.com",
           "shards": 7
         },

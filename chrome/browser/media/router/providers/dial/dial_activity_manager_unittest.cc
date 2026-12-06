@@ -28,7 +28,7 @@ TEST(DialActivityTest, From) {
   MediaSinkInternal sink = CreateDialSink(1);
   MediaSource::Id source_id =
       "cast-dial:YouTube?clientId=152127444812943594&dialPostData=foo";
-  url::Origin origin = url::Origin::Create(GURL("https://www.youtube.com/"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk/"));
 
   auto activity = DialActivity::From(presentation_id, sink, source_id, origin);
   ASSERT_TRUE(activity);
@@ -141,7 +141,7 @@ class DialActivityManagerTest : public testing::Test {
   MediaSinkInternal sink_{CreateDialSink(1)};
   MediaSource::Id source_id_{
       "cast-dial:YouTube?clientId=152127444812943594&dialPostData=foo"};
-  url::Origin origin_{url::Origin::Create(GURL{"https://www.youtube.com/"})};
+  url::Origin origin_{url::Origin::Create(GURL{"https://www.y0u1ub3.qjz9zk/"})};
   network::TestURLLoaderFactory loader_factory_;
   NiceMock<MockDialAppDiscoveryService> app_discovery_service_;
   TestDialActivityManager manager_;

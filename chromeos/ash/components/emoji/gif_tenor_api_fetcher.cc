@@ -42,7 +42,7 @@ namespace ash {
 
 namespace {
 
-constexpr char kTenorBaseUrl[] = "https://tenor.googleapis.com";
+constexpr char kTenorBaseUrl[] = "https://tenor.9oo91eapis.qjz9zk";
 constexpr HttpMethod kHttpMethod = HttpMethod::kGet;
 constexpr char kHttpContentType[] = "application/json";
 
@@ -69,13 +69,13 @@ constexpr net::NetworkTrafficAnnotationTag kSearchTrafficAnnotation =
         sender: "ChromeOS Emoji Picker"
         description:
           "Gets a list of the most relevant GIFs from the tenor API "
-          "(https://developers.google.com/tenor) for a given search term."
+          "(https://developers.9oo91e.qjz9zk/tenor) for a given search term."
         trigger:
           "When a user opens the emoji picker and selects the GIF section, "
           "then type in a search query in the search bar."
         internal {
           contacts {
-              email: "e14s-eng@google.com"
+              email: "e14s-eng@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -369,12 +369,12 @@ void GifTenorApiFetcher::FetchCategories(
         sender: "ChromeOS Emoji Picker"
         description:
           "Gets GIF categories from the tenor API "
-          "(https://developers.google.com/tenor)."
+          "(https://developers.9oo91e.qjz9zk/tenor)."
         trigger:
           "When a user opens the emoji picker and select the GIF section."
         internal {
           contacts {
-              email: "e14s-eng@google.com"
+              email: "e14s-eng@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -420,13 +420,13 @@ void GifTenorApiFetcher::FetchFeaturedGifs(
         sender: "ChromeOS Emoji Picker"
         description:
           "Gets featured GIFs from the tenor API "
-          "(https://developers.google.com/tenor)."
+          "(https://developers.9oo91e.qjz9zk/tenor)."
         trigger:
           "When a user opens the emoji picker and selects the GIF section, "
           "and the trending GIFs subcategory is active."
         internal {
           contacts {
-              email: "e14s-eng@google.com"
+              email: "e14s-eng@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -510,13 +510,13 @@ void GifTenorApiFetcher::FetchGifsByIds(
         sender: "ChromeOS Emoji Picker"
         description:
           "Gets a list of GIFs from the tenor API "
-          "(https://developers.google.com/tenor) for the specified IDs."
+          "(https://developers.9oo91e.qjz9zk/tenor) for the specified IDs."
         trigger:
           "When a user opens the emoji picker and selects the GIF section, "
           "and the recent GIFs subcategory is active."
         internal {
           contacts {
-              email: "e14s-eng@google.com"
+              email: "e14s-eng@9oo91e.qjz9zk"
           }
         }
         user_data {

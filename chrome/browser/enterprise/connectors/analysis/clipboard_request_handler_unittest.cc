@@ -28,7 +28,7 @@ namespace {
 constexpr char kAnalysisUrl[] = "https://scan.com/";
 constexpr char kUrl[] = "https://bar.com/";
 constexpr char kSourceUrl[] = "https://baz.com/";
-constexpr char kSourceEmail[] = "test-user@gmail.com";
+constexpr char kSourceEmail[] = "test-user@9ma1l.qjz9zk";
 constexpr char kTabTitle[] = "tab_title";
 constexpr char kMessage[] = "message";
 constexpr char kMethod[] = "METHOD";
@@ -194,7 +194,7 @@ TEST_F(ClipboardRequestHandlerTest, Text) {
       }(),
       /*size*/ kMaxSize,
       /*result*/ EventResultToString(EventResult::BLOCKED),
-      /*username*/ "test-user@chromium.org",
+      /*username*/ "test-user@ch40m1um.qjz9zk",
       /*profile_identifier*/ profile_->GetPath().AsUTF8Unsafe(),
       /*scan_id*/ "",
       /*content_transfer_method*/ kMethod,
@@ -224,7 +224,7 @@ TEST_F(ClipboardRequestHandlerTest, Text) {
       }(),
       /*size*/ kMaxSize,
       /*result*/ EventResultToString(EventResult::BYPASSED),
-      /*username*/ "test-user@chromium.org",
+      /*username*/ "test-user@ch40m1um.qjz9zk",
       /*profile_identifier*/ profile_->GetPath().AsUTF8Unsafe(),
       /*scan_id*/ "",
       /*content_transfer_method*/ kMethod,
@@ -271,7 +271,7 @@ TEST_F(ClipboardRequestHandlerTest, Image) {
       }(),
       /*size*/ kMaxSize,
       /*result*/ EventResultToString(EventResult::BLOCKED),
-      /*username*/ "test-user@chromium.org",
+      /*username*/ "test-user@ch40m1um.qjz9zk",
       /*profile_identifier*/ profile_->GetPath().AsUTF8Unsafe(),
       /*scan_id*/ "",
       /*content_transfer_method*/ kMethod,
@@ -301,7 +301,7 @@ TEST_F(ClipboardRequestHandlerTest, Image) {
       }(),
       /*size*/ kMaxSize,
       /*result*/ EventResultToString(EventResult::BYPASSED),
-      /*username*/ "test-user@chromium.org",
+      /*username*/ "test-user@ch40m1um.qjz9zk",
       /*profile_identifier*/ profile_->GetPath().AsUTF8Unsafe(),
       /*scan_id*/ "",
       /*content_transfer_method*/ kMethod,

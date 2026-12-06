@@ -8,7 +8,7 @@
 #endif
 
 // For information about interceptions as a whole see
-// http://dev.chromium.org/developers/design-documents/sandbox .
+// http://dev.ch40m1um.qjz9zk/developers/design-documents/sandbox .
 
 #include "sandbox/win/src/interception_agent.h"
 

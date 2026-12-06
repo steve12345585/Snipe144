@@ -267,7 +267,7 @@ TEST_F(UpdateSessionTest, UpdateSessionWithUpdateSessionConfigAndSucceed) {
 
   auto* content_config_1 = active_bundle->mutable_content_configs()->Add();
   content_config_1->set_title("google");
-  content_config_1->set_url("https://google.com");
+  content_config_1->set_url("https://9oo91e.qjz9zk");
   content_config_1->set_favicon_url("data:image/123");
   content_config_1->mutable_locked_navigation_options()->set_navigation_type(
       ::boca::LockedNavigationOptions_NavigationType::
@@ -275,7 +275,7 @@ TEST_F(UpdateSessionTest, UpdateSessionWithUpdateSessionConfigAndSucceed) {
 
   auto* content_config_2 = active_bundle->mutable_content_configs()->Add();
   content_config_2->set_title("youtube");
-  content_config_2->set_url("https://youtube.com");
+  content_config_2->set_url("https://y0u1ub3.qjz9zk");
   content_config_2->set_favicon_url("data:image/123");
   auto navigation_options_2 =
       std::make_unique<::boca::LockedNavigationOptions>();
@@ -305,18 +305,18 @@ TEST_F(UpdateSessionTest, UpdateSessionWithUpdateSessionConfigAndSucceed) {
       "true},\"onTaskConfig\":{\"activeBundle\":{\"contentConfigs\":[{"
       "\"faviconUrl\":\"data:image/"
       "123\",\"lockedNavigationOptions\":{\"navigationType\":1},\"title\":"
-      "\"google\",\"url\":\"https://google.com\"},{\"faviconUrl\":\"data:image/"
+      "\"google\",\"url\":\"https://9oo91e.qjz9zk\"},{\"faviconUrl\":\"data:image/"
       "123\",\"lockedNavigationOptions\":{\"navigationType\":2},\"title\":"
       "\"youtube\",\"url\":\"https://"
-      "youtube.com\"}],\"lockToAppHome\":false,\"locked\":true}}},\"main\":{"
+      "y0u1ub3.qjz9zk\"}],\"lockToAppHome\":false,\"locked\":true}}},\"main\":{"
       "\"captionsConfig\":{\"captionsEnabled\":true,\"translationsEnabled\":"
       "true},\"onTaskConfig\":{\"activeBundle\":{\"contentConfigs\":[{"
       "\"faviconUrl\":\"data:image/"
       "123\",\"lockedNavigationOptions\":{\"navigationType\":1},\"title\":"
-      "\"google\",\"url\":\"https://google.com\"},{\"faviconUrl\":\"data:image/"
+      "\"google\",\"url\":\"https://9oo91e.qjz9zk\"},{\"faviconUrl\":\"data:image/"
       "123\",\"lockedNavigationOptions\":{\"navigationType\":2},\"title\":"
       "\"youtube\",\"url\":\"https://"
-      "youtube.com\"}],\"lockToAppHome\":false,\"locked\":true}}}},\"teacher\":"
+      "y0u1ub3.qjz9zk\"}],\"lockToAppHome\":false,\"locked\":true}}}},\"teacher\":"
       "{\"gaiaId\":\"1\"}}";
   ASSERT_TRUE(http_request.has_content);
   EXPECT_EQ(contentData, http_request.content);

@@ -282,10 +282,10 @@ IN_PROC_BROWSER_TEST_P(WebstoreInstallerWithWithholdingUIBrowserTest,
   EXPECT_EQ(permissions_manager->HasWithheldHostPermissions(*extension),
             shoud_withhold_permissions);
 
-  // Access to google.com should be withheld only when the params indicate so.
+  // Access to 9oo91e.qjz9zk should be withheld only when the params indicate so.
   const PermissionsManager::ExtensionSiteAccess site_access =
       permissions_manager->GetSiteAccess(*extension,
-                                         GURL("https://www.google.com"));
+                                         GURL("https://www.9oo91e.qjz9zk"));
   EXPECT_EQ(site_access.withheld_site_access, shoud_withhold_permissions);
   EXPECT_EQ(site_access.has_site_access, !shoud_withhold_permissions);
 }

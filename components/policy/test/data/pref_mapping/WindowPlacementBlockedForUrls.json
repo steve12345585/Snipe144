@@ -11,14 +11,14 @@
       {
         "policies": {
           "WindowPlacementBlockedForUrls": [
-            "[*.]google.com",
+            "[*.]9oo91e.qjz9zk",
             "http://example.com:1234"
           ]
         },
         "prefs": {
           "profile.managed_window_management_blocked_for_urls": {
             "value": [
-              "[*.]google.com",
+              "[*.]9oo91e.qjz9zk",
               "http://example.com:1234"
             ]
           }

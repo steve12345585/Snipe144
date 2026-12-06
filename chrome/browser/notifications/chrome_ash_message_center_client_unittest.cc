@@ -123,7 +123,7 @@ class ChromeAshMessageCenterClientTest : public testing::Test,
 // in ChromeOS.
 
 TEST_F(ChromeAshMessageCenterClientTest, NotifierSortOrder) {
-  TestingProfile* profile = CreateProfile("profile1@gmail.com");
+  TestingProfile* profile = CreateProfile("profile1@9ma1l.qjz9zk");
   extensions::TestExtensionSystem* test_extension_system =
       static_cast<extensions::TestExtensionSystem*>(
           extensions::ExtensionSystem::Get(profile));
@@ -215,7 +215,7 @@ TEST_F(ChromeAshMessageCenterClientTest, NotifierSortOrder) {
 }
 
 TEST_F(ChromeAshMessageCenterClientTest, SetWebPageNotifierEnabled) {
-  TestingProfile* profile = CreateProfile("myprofile@gmail.com");
+  TestingProfile* profile = CreateProfile("myprofile@9ma1l.qjz9zk");
   const auto notification_permission_descriptor = content::
       PermissionDescriptorUtil::CreatePermissionDescriptorForPermissionType(
           blink::PermissionType::NOTIFICATIONS);

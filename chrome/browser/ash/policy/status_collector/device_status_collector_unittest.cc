@@ -316,7 +316,7 @@ const char kArcStatus[] = R"(
          "permissions":[ "android.permission.INTERNET" ]
       }
    ],
-   "userEmail":"xxx@google.com"
+   "userEmail":"xxx@9oo91e.qjz9zk"
 })";
 const char kDroidGuardInfo[] = "{\"droid_guard_info\":42}";
 const char kShillFakeProfilePath[] = "/profile/user1/shill";

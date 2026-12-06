@@ -25,7 +25,7 @@ class WebContents;
 // plaintext username/password ACL. This is typically implemented by
 // web-browsers by showing a dialog to users part-way through a navigation with
 // username/password textfields.
-// https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/HTTP/Authentication
 //
 // content::LoginDelegate is the API from //content that embedders use to
 // implement Http authentication. This class is responsible for coordinating the

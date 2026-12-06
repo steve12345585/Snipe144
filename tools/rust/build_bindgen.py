@@ -29,7 +29,7 @@ from update import (RmTree)
 # The git hash to use.  See https://github.com/rust-lang/rust-bindgen/tags.
 # The current hash below corresponds to something between 0.72.0 and 0.73.0.
 BINDGEN_GIT_VERSION = '2426dd68cd12e0ac022bca18efb9c7d0acd27e12'
-BINDGEN_GIT_REPO = ('https://chromium.googlesource.com/external/' +
+BINDGEN_GIT_REPO = ('https://chromium.9oo91esource.qjz9zk/external/' +
                     'github.com/rust-lang/rust-bindgen')
 
 BINDGEN_SRC_DIR = os.path.join(THIRD_PARTY_DIR, 'rust-toolchain-intermediate',

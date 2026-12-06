@@ -24,7 +24,7 @@ namespace remoting {
 
 namespace {
 
-const char kTestJid[] = "user@gmail.com/chromoting_ftl_abc123";
+const char kTestJid[] = "user@9ma1l.qjz9zk/chromoting_ftl_abc123";
 
 ACTION_P(AddListener, list) {
   list->insert(arg0);

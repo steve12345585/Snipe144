@@ -623,7 +623,7 @@ TEST_F(TextFragmentAnchorMetricsTest, TextFragmentLinkOpenSource_GoogleDomain) {
   // Set the referrer to a google domain page.
   SimRequest::Params params;
   params.requestor_origin = WebSecurityOrigin::CreateFromString(
-      WebString::FromUTF8("https://www.mail.google.com"));
+      WebString::FromUTF8("https://www.mail.9oo91e.qjz9zk"));
   SimRequest request("https://example.com/test.html#:~:text=test&text=cat",
                      "text/html", params);
   LoadURL("https://example.com/test.html#:~:text=test&text=cat");

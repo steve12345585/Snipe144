@@ -24,7 +24,7 @@
 
 // `BucketIndexLookup` class provides 2-way mapping between "allocation size"
 // and "bucket index".
-// https://chromium.googlesource.com/chromium/src/+/HEAD/base/allocator/partition_allocator/buckets.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/base/allocator/partition_allocator/buckets.md
 //
 // We have two different mappings; Neutral Bucket
 // Distribution and Denser Bucket Distribution. As the name implies, Denser one

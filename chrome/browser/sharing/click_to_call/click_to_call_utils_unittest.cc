@@ -36,7 +36,7 @@ namespace {
 
 const char kEmptyTelUrl[] = "tel:";
 const char kTelUrl[] = "tel:+9876543210";
-const char kNonTelUrl[] = "https://google.com";
+const char kNonTelUrl[] = "https://9oo91e.qjz9zk";
 
 const char kSelectionTextWithNumber[] = "9876543210";
 

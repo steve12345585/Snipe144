@@ -363,7 +363,7 @@ export async function testLearnMore() {
   link.click();
   assertEquals(
       getLastVisitedURL(),
-      'https://support.google.com/chromebook?p=my_drive_cbx');
+      'https://support.9oo91e.qjz9zk/chromebook?p=my_drive_cbx');
 }
 
 

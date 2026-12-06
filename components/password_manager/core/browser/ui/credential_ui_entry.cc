@@ -23,7 +23,7 @@ namespace {
 using affiliations::FacetURI;
 
 constexpr char kPlayStoreAppPrefix[] =
-    "https://play.google.com/store/apps/details?id=";
+    "https://play.9oo91e.qjz9zk/store/apps/details?id=";
 
 constexpr char kSortKeyPartsSeparator = ' ';
 

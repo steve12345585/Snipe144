@@ -29,7 +29,7 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonSuccess) {
           "type": "cookie",
           "name": "__Secure-1PSIDTS",
           "scope": {
-            "domain": ".youtube.com",
+            "domain": ".y0u1ub3.qjz9zk",
             "path": "/"
           }
         },
@@ -37,7 +37,7 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonSuccess) {
           "type": "cookie",
           "name": "__Secure-3PSIDTS",
           "scope": {
-            "domain": ".youtube.com",
+            "domain": ".y0u1ub3.qjz9zk",
             "path": "/"
           }
         }
@@ -60,11 +60,11 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonSuccess) {
                 UnorderedElementsAre(
                     AllOf(Field(&Credential::name, "__Secure-1PSIDTS"),
                           Field(&Credential::scope,
-                                AllOf(Field(&Scope::domain, ".youtube.com"),
+                                AllOf(Field(&Scope::domain, ".y0u1ub3.qjz9zk"),
                                       Field(&Scope::path, "/")))),
                     AllOf(Field(&Credential::name, "__Secure-3PSIDTS"),
                           Field(&Credential::scope,
-                                AllOf(Field(&Scope::domain, ".youtube.com"),
+                                AllOf(Field(&Scope::domain, ".y0u1ub3.qjz9zk"),
                                       Field(&Scope::path, "/"))))))));
 }
 
@@ -76,7 +76,7 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonMissingSessionId) {
           "type": "cookie",
           "name": "__Secure-1PSIDTS",
           "scope": {
-            "domain": ".youtube.com",
+            "domain": ".y0u1ub3.qjz9zk",
             "path": "/"
           }
         }
@@ -99,7 +99,7 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonMissingRefreshUrl) {
           "type": "cookie",
           "name": "__Secure-1PSIDTS",
           "scope": {
-            "domain": ".youtube.com",
+            "domain": ".y0u1ub3.qjz9zk",
             "path": "/"
           }
         }
@@ -133,7 +133,7 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonMissingCredentialName) {
         {
           "type": "cookie",
           "scope": {
-            "domain": ".youtube.com",
+            "domain": ".y0u1ub3.qjz9zk",
             "path": "/"
           }
         }
@@ -155,7 +155,7 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonMissingCredentialType) {
         {
           "name": "__Secure-1PSIDTS",
           "scope": {
-            "domain": ".youtube.com",
+            "domain": ".y0u1ub3.qjz9zk",
             "path": "/"
           }
         }
@@ -175,7 +175,7 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonMissingCredentialType) {
                           UnorderedElementsAre(AllOf(
                               Field(&Credential::name, "__Secure-1PSIDTS"),
                               Field(&Credential::scope,
-                                    AllOf(Field(&Scope::domain, ".youtube.com"),
+                                    AllOf(Field(&Scope::domain, ".y0u1ub3.qjz9zk"),
                                           Field(&Scope::path, "/"))))))));
 }
 
@@ -230,7 +230,7 @@ TEST(RegisterBoundSessionPayloadTest, ParseFromJsonMissingCredentialScopePath) {
           "type": "cookie",
           "name": "__Secure-1PSIDTS",
           "scope": {
-            "domain": ".youtube.com",
+            "domain": ".y0u1ub3.qjz9zk",
           }
         }
       ],

@@ -46,7 +46,7 @@ namespace internal {
   // [2] "maximum amount of memory the current process can commit, in bytes"
   //
   // Citations from
-  // https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/ns-sysinfoapi-memorystatusex
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/sysinfoapi/ns-sysinfoapi-memorystatusex
   //
   // System commit constraints (which may be different from the process commit
   // constraints) are in the stability_report.SystemMemoryState.WindowsMemory
@@ -69,7 +69,7 @@ namespace internal {
 
   // Kill the process. This is important for security since most of code
   // does not check the result of memory allocation.
-  // Documentation: https://msdn.microsoft.com/en-us/library/het71c37.aspx
+  // Documentation: https://msdn.m1cr050ft.qjz9zk/en-us/library/het71c37.aspx
   ::RaiseException(win::kOomExceptionCode, EXCEPTION_NONCONTINUABLE,
                    std::size(exception_args), exception_args);
 

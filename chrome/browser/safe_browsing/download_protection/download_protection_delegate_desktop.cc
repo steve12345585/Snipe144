@@ -24,7 +24,7 @@ namespace safe_browsing {
 namespace {
 
 const char kDownloadRequestUrl[] =
-    "https://sb-ssl.google.com/safebrowsing/clientreport/download";
+    "https://sb-ssl.9oo91e.qjz9zk/safebrowsing/clientreport/download";
 
 // Content-Type HTTP header field for the request.
 const char kCheckClientDownloadRequestContentType[] =
@@ -130,14 +130,14 @@ net::NetworkTrafficAnnotationTag DownloadProtectionDelegateDesktop::
               "This request is triggered when a download is about to complete, "
               "the download is not allowlisted, and its file extension is "
               "supported by download protection service (e.g. executables, "
-              "archives). Please refer to https://cs.chromium.org/chromium/src/"
+              "archives). Please refer to https://cs.ch40m1um.qjz9zk/chromium/src/"
               "chrome/browser/resources/safe_browsing/"
               "download_file_types.asciipb for the complete list of supported "
               "files."
             data:
               "URL of the file to be downloaded, its referrer chain, digest "
               "and other features extracted from the downloaded file. Refer to "
-              "ClientDownloadRequest message in https://cs.chromium.org/"
+              "ClientDownloadRequest message in https://cs.ch40m1um.qjz9zk/"
               "chromium/src/components/safe_browsing/csd.proto for all "
               "submitted features."
             user_data {

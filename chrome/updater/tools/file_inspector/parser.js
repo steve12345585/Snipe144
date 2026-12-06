@@ -91,7 +91,7 @@ export class ByteSpan {
   }
 }
 
-// https://chromium.googlesource.com/chromium/src/+/main/components/zucchini/README.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/components/zucchini/README.md
 function parseZucchini(data) {
   let offset = 0;
 

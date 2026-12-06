@@ -52,7 +52,7 @@ bool HasValidModifierCombination(ui::Accelerator accelerator,
   }
 
   // Usually Ctrl+Alt/Cmd+Option key combinations are not supported. See this
-  // article: https://devblogs.microsoft.com/oldnewthing/20040329-00/?p=40003
+  // article: https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20040329-00/?p=40003
   if (!allow_ctrl_alt && accelerator.IsAltDown() &&
       (accelerator.IsCtrlDown() || accelerator.IsCmdDown())) {
     return false;

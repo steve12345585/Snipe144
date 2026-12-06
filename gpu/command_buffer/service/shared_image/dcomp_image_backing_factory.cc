@@ -17,7 +17,7 @@ namespace gpu {
 namespace {
 
 // Check if a format is supported by DXGI for DComp surfaces or swap chains.
-// https://learn.microsoft.com/en-us/windows/win32/direct3ddxgi/converting-data-color-space
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/direct3ddxgi/converting-data-color-space
 bool IsFormatSupportedForScanout(viz::SharedImageFormat format) {
   return ((format == viz::SinglePlaneFormat::kRGBA_8888) ||
           (format == viz::SinglePlaneFormat::kBGRA_8888) ||

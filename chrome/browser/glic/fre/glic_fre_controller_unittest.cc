@@ -177,19 +177,19 @@ TEST_F(GlicFreControllerTest, UpdateLauncherOnFreCompletion) {
 TEST_F(GlicFreControllerTest, OpenLink) {
   base::UserActionTester tester;
   glic_fre_controller().OnLinkClicked(
-      GURL("https://support.google.com/clic/answer/13594961"));
+      GURL("https://support.9oo91e.qjz9zk/clic/answer/13594961"));
   EXPECT_EQ(tester.GetActionCount("Glic.Fre.PrivacyNoticeLinkOpened"), 1);
 
   glic_fre_controller().OnLinkClicked(
-      GURL("https://support.google.com/glic/answer/123456"));
+      GURL("https://support.9oo91e.qjz9zk/glic/answer/123456"));
   EXPECT_EQ(tester.GetActionCount("Glic.Fre.HelpCenterLinkOpened"), 1);
 
   glic_fre_controller().OnLinkClicked(
-      GURL("https://policies.google.com/terms"));
+      GURL("https://policies.9oo91e.qjz9zk/terms"));
   EXPECT_EQ(tester.GetActionCount("Glic.Fre.PolicyLinkOpened"), 1);
 
   glic_fre_controller().OnLinkClicked(
-      GURL("https://myactivity.google.com/product/glic"));
+      GURL("https://myactivity.9oo91e.qjz9zk/product/glic"));
   EXPECT_EQ(tester.GetActionCount("Glic.Fre.MyActivityLinkOpened"), 1);
 }
 

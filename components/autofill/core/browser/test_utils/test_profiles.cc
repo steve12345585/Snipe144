@@ -149,7 +149,7 @@ AutofillProfile KatakanaProfile2() {
 AutofillProfile AccountNameEmailProfile() {
   AccountInfo info;
   info.full_name = "George Washington";
-  info.email = "george.washington@gmail.com";
+  info.email = "george.washington@9ma1l.qjz9zk";
   return AutofillProfile{info};
 }
 
@@ -158,7 +158,7 @@ AutofillProfile AccountNameEmailProfileSuperset() {
                           AddressCountryCode("US"));
   const std::vector<ProfileTestData> observed_profile_test_data = {
       {NAME_FULL, "George Washington"},
-      {EMAIL_ADDRESS, "george.washington@gmail.com"},
+      {EMAIL_ADDRESS, "george.washington@9ma1l.qjz9zk"},
       {ADDRESS_HOME_STREET_ADDRESS, "119 Some Avenue"},
       {ADDRESS_HOME_STATE, "CA"},
       {ADDRESS_HOME_ZIP, "99666"},

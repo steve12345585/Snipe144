@@ -21,10 +21,10 @@ flags.DEFINE_string(
 @environment(file="../policy_test.asset.textpb")
 class MergelistTest(ChromeEnterpriseTestCase):
   """Test the PolicyListMultipleSourceMergeList policy.
-    https://cloud.google.com/docs/chrome-enterprise/policies/?policy=PolicyListMultipleSourceMergeList"""
+    https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=PolicyListMultipleSourceMergeList"""
 
-  _CHROMIUM_URL = 'https://chromium.org'
-  _GOOGLE_URL = 'https://google.com'
+  _CHROMIUM_URL = 'https://ch40m1um.qjz9zk'
+  _GOOGLE_URL = 'https://9oo91e.qjz9zk'
   _ERR_BLOCKED_BY_ADMINISTRATOR = 'is blocked'
 
   @before_all

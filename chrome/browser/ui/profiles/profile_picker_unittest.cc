@@ -97,7 +97,7 @@ TEST_F(ProfilePickerTest,
     TestingProfile* profile1 =
         testing_profile_manager()->CreateTestingProfile("profile1");
     GetProfileAttributes(profile1)->SetAuthInfo(GaiaId("foo"),
-                                                u"personal@gmail.com", true);
+                                                u"personal@9ma1l.qjz9zk", true);
 
     EXPECT_EQ(ProfilePicker::GetStartupMode(),
               StartupProfileMode::kBrowserWindow);
@@ -186,7 +186,7 @@ TEST_F(ProfilePickerParamsTest, FromEntryPoint_ProfilePath) {
 }
 
 TEST_F(ProfilePickerParamsTest, FromStartupWithEmail) {
-  const std::string kEmail = "test@gmail.com";
+  const std::string kEmail = "test@9ma1l.qjz9zk";
   ProfilePicker::Params params =
       ProfilePicker::Params::FromStartupWithEmail(kEmail);
   EXPECT_EQ(base::FilePath(chrome::kSystemProfileDir),
@@ -205,7 +205,7 @@ TEST_F(ProfilePickerParamsTest, CanReuse) {
       ProfilePicker::EntryPoint::kOnStartupCreateProfileWithEmail)));
   EXPECT_TRUE(
       params.CanReusePickerWindow(ProfilePicker::Params::ForBackgroundManager(
-          GURL("https://google.com/"))));
+          GURL("https://9oo91e.qjz9zk/"))));
 
   ProfilePicker::Params first_run_params = ProfilePicker::Params::ForFirstRun(
       base::FilePath(FILE_PATH_LITERAL("Profile1")),

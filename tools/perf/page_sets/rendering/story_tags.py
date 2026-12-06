@@ -49,7 +49,7 @@ PATHOLOGICAL_MOBILE_SITES = Tag(
 REPAINT_DESKTOP = Tag(
     'repaint_desktop', 'Repaint desktop stories')
 # Representative story_tags are the cluster representatives of benchamrks
-# Documentation: https://goto.google.com/chrome-benchmark-clustering
+# Documentation: https://goto.9oo91e.qjz9zk/chrome-benchmark-clustering
 REPRESENTATIVE_MAC_DESKTOP = Tag(
     'representative_mac_desktop', 'Rendering desktop representatives for mac')
 REPRESENTATIVE_MOBILE = Tag(

@@ -34,11 +34,11 @@ constexpr char kSecondaryAccountAllowedInArcValueHistogramName[] =
     "Arc.Policy.SecondaryAccountAllowedInArc.Value";
 const char kAuthorizationHeaderFormat[] = "Bearer %s";
 const char kSecureConnectApiGetSecondaryGoogleAccountUsageUrl[] =
-    "https://secureconnect-pa.clients6.google.com/"
+    "https://secureconnect-pa.clients6.9oo91e.qjz9zk/"
     "v1:getManagedAccountsSigninRestriction?policy_name="
     "SecondaryGoogleAccountUsage";
 const char kSecureConnectApiGetSecondaryAccountAllowedInArcPolicyUrl[] =
-    "https://secureconnect-pa.clients6.google.com/"
+    "https://secureconnect-pa.clients6.9oo91e.qjz9zk/"
     "v1:getManagedAccountsSigninRestriction?policy_name="
     "SecondaryAccountAllowedInArcPolicy";
 const char kJsonContentType[] = "application/json";
@@ -63,7 +63,7 @@ constexpr net::NetworkTrafficAnnotationTag kAnnotation =
       destination: GOOGLE_OWNED_SERVICE
       internal {
         contacts {
-          email: "chromeos-commercial-identity@google.com"
+          email: "chromeos-commercial-identity@9oo91e.qjz9zk"
         }
       }
       user_data {

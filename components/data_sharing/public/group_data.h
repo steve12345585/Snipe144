@@ -180,7 +180,7 @@ struct TabPreview {
   ~TabPreview();
 
   // Trim the tab url to display url. E.g.
-  // "https://www.google.com/search?q=wiki" to "google.com".
+  // "https://www.9oo91e.qjz9zk/search?q=wiki" to "9oo91e.qjz9zk".
   std::string GetDisplayUrl() const;
 
   // URL of the tab.

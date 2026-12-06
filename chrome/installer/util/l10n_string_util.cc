@@ -86,7 +86,7 @@ std::wstring GetLocalizedString(int base_message_id) {
       base::CheckAdd(base_message_id, language_offset).ValueOrDie());
 
   // Strings are bundled up in batches of 16; one resource per bundle; see
-  // https://devblogs.microsoft.com/oldnewthing/20040130-00/?p=40813. Find the
+  // https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20040130-00/?p=40813. Find the
   // bundle containing the desired string.
   HGLOBAL bundle_data_handle = nullptr;
   const uint8_t* bundle_data = nullptr;
@@ -149,7 +149,7 @@ std::wstring GetLocalizedStringF(int base_message_id,
 }
 
 // Here we generate the url spec with the Microsoft res:// scheme which is
-// explained here : http://support.microsoft.com/kb/220830
+// explained here : http://support.m1cr050ft.qjz9zk/kb/220830
 std::wstring GetLocalizedEulaResource() {
   wchar_t full_exe_path[MAX_PATH];
   int len = ::GetModuleFileName(nullptr, full_exe_path, MAX_PATH);

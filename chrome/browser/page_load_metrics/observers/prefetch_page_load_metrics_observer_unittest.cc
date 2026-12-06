@@ -96,7 +96,7 @@ class PrefetchPageLoadMetricsObserverTest
       plm_observer_ = nullptr;
   page_load_metrics::mojom::PageLoadTiming timing_;
 
-  GURL navigation_url_{"https://chromium.org"};
+  GURL navigation_url_{"https://ch40m1um.qjz9zk"};
   bool in_main_frame_ = true;
 };
 

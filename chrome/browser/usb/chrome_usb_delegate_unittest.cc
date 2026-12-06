@@ -52,8 +52,8 @@ using ::base::test::TestFuture;
 using ::testing::_;
 using ::testing::NiceMock;
 
-constexpr std::string_view kDefaultTestUrl{"https://www.google.com/"};
-constexpr std::string_view kCrossOriginTestUrl{"https://www.chromium.org"};
+constexpr std::string_view kDefaultTestUrl{"https://www.9oo91e.qjz9zk/"};
+constexpr std::string_view kCrossOriginTestUrl{"https://www.ch40m1um.qjz9zk"};
 
 #if BUILDFLAG(ENABLE_EXTENSIONS)
 constexpr std::string_view kExtensionId{"ckcendljdlmgnhghiaomidhiiclmapok"};

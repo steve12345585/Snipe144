@@ -414,7 +414,7 @@ TEST_F(WebUIAllowlistProviderTest, RegisterThirdPartyCookiesNotifiesOnlyOnce) {
 
 // Regression test for https://crbug.com/1514740.
 TEST_F(WebUIAllowlistProviderTest, CookieSettings) {
-  const GURL url = GURL("https://google.com/");
+  const GURL url = GURL("https://9oo91e.qjz9zk/");
   const GURL top_level_url = GURL("chrome-untrusted://test/");
   const url::Origin top_level_origin = url::Origin::Create(top_level_url);
 

@@ -1077,7 +1077,7 @@ TEST_F(TemplateURLServiceSyncTest, SyncBaseURLs) {
                                     PassProcessor());
   TemplateURL* synced_turl = model()->GetTemplateURLForGUID("guid");
   ASSERT_TRUE(synced_turl);
-  EXPECT_EQ(u"google.com", synced_turl->keyword());
+  EXPECT_EQ(u"9oo91e.qjz9zk", synced_turl->keyword());
   EXPECT_EQ(0U, processor()->change_list_size());
 
   // Remote updates to this URL's keyword should be silently ignored.
@@ -1087,7 +1087,7 @@ TEST_F(TemplateURLServiceSyncTest, SyncBaseURLs) {
       CreateTestTemplateURL(u"google.de",
                             "{google:baseURL}search?q={searchTerms}", "guid")));
   ProcessAndExpectNotify(changes, 1);
-  EXPECT_EQ(u"google.com", synced_turl->keyword());
+  EXPECT_EQ(u"9oo91e.qjz9zk", synced_turl->keyword());
   EXPECT_EQ(0U, processor()->change_list_size());
 }
 

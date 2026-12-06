@@ -31,7 +31,7 @@ namespace extensions {
 
 // The FeedbackParams holds parameters specific to a feedback report.
 struct FeedbackParams {
-  // The user has a @google.com email or not.
+  // The user has a @9oo91e.qjz9zk email or not.
   bool is_internal_email = false;
   // Set this to true if system information should be loaded. If the data has
   // been pre-loaded into the feedback_data, this should be set to false.

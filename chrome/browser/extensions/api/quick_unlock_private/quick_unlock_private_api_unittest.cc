@@ -78,7 +78,7 @@ const std::string TestTypeStr(TestType type) {
   }
 }
 
-constexpr char kTestUserEmail[] = "testuser@gmail.com";
+constexpr char kTestUserEmail[] = "testuser@9ma1l.qjz9zk";
 constexpr char kInvalidToken[] = "invalid";
 constexpr char kValidPassword[] = "valid";
 constexpr char kInvalidPassword[] = "invalid";

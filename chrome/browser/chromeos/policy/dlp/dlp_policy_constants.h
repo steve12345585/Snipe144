@@ -13,7 +13,7 @@ namespace dlp {
 
 // Link to the Help Center article about Data Leak Prevention.
 inline constexpr char kDlpLearnMoreUrl[] =
-    "https://support.google.com/chrome/a/?p=chromeos_datacontrols";
+    "https://support.9oo91e.qjz9zk/chrome/a/?p=chromeos_datacontrols";
 
 }  // namespace dlp
 

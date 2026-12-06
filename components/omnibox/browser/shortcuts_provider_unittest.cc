@@ -58,7 +58,7 @@ std::string GetGuid() {
 // different tests, so each test ends up adding new shortcuts, and this list
 // keeps growing with no reuse benefit. Add shortcuts locally in each test.
 struct TestShortcutData shortcut_test_db[] = {
-    {GetGuid(), "goog", "www.google.com", "http://www.google.com/",
+    {GetGuid(), "goog", "www.9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk/",
      AutocompleteMatch::DocumentType::NONE, "Google", "0,1,4,0", "Google",
      "0,3,4,1", ui::PAGE_TRANSITION_TYPED, AutocompleteMatchType::HISTORY_URL,
      "", 1, 100},
@@ -142,14 +142,14 @@ struct TestShortcutData shortcut_test_db[] = {
      AutocompleteMatch::DocumentType::NONE, "Abcdef", "0,1,4,0", "Abcdef",
      "0,3,4,1", ui::PAGE_TRANSITION_TYPED, AutocompleteMatchType::HISTORY_URL,
      "", 1, 100},
-    {GetGuid(), "query", "query", "https://www.google.com/search?q=query",
+    {GetGuid(), "query", "query", "https://www.9oo91e.qjz9zk/search?q=query",
      AutocompleteMatch::DocumentType::NONE, "query", "0,0", "Google Search",
      "0,4", ui::PAGE_TRANSITION_GENERATED,
-     AutocompleteMatchType::SEARCH_HISTORY, "google.com", 1, 100},
-    {GetGuid(), "word", "www.word", "https://www.google.com/search?q=www.word",
+     AutocompleteMatchType::SEARCH_HISTORY, "9oo91e.qjz9zk", 1, 100},
+    {GetGuid(), "word", "www.word", "https://www.9oo91e.qjz9zk/search?q=www.word",
      AutocompleteMatch::DocumentType::NONE, "www.word", "0,0", "Google Search",
      "0,4", ui::PAGE_TRANSITION_GENERATED,
-     AutocompleteMatchType::SEARCH_HISTORY, "google.com", 1, 100},
+     AutocompleteMatchType::SEARCH_HISTORY, "9oo91e.qjz9zk", 1, 100},
     {GetGuid(), "about:o", "chrome://omnibox", "chrome://omnibox/",
      AutocompleteMatch::DocumentType::NONE, "about:omnibox", "0,3,10,1", "", "",
      ui::PAGE_TRANSITION_TYPED, AutocompleteMatchType::NAVSUGGEST, "", 1, 100},
@@ -329,7 +329,7 @@ void ShortcutsProviderTest::DoAutocompleteWithScoringSignals(
 
 TEST_F(ShortcutsProviderTest, SimpleSingleMatch) {
   std::u16string text(u"go");
-  std::string expected_url("http://www.google.com/");
+  std::string expected_url("http://www.9oo91e.qjz9zk/");
   ExpectedURLs expected_urls;
   expected_urls.push_back(ExpectedURLAndAllowedToBeDefault(expected_url, true));
   RunShortcutsProviderTest(provider_, text, false, expected_urls, expected_url,
@@ -361,7 +361,7 @@ TEST_F(ShortcutsProviderTest, SimpleSingleMatch) {
   // Another test, simply for a query match type, not a navigation URL match
   // type.
   text = u"que";
-  expected_url = "https://www.google.com/search?q=query";
+  expected_url = "https://www.9oo91e.qjz9zk/search?q=query";
   expected_urls.clear();
   expected_urls.push_back(ExpectedURLAndAllowedToBeDefault(expected_url, true));
   RunShortcutsProviderTest(provider_, text, false, expected_urls, expected_url,
@@ -393,7 +393,7 @@ TEST_F(ShortcutsProviderTest, SimpleSingleMatch) {
   // non-droppable prefix.  ("www.", for instance, is not droppable for
   // queries.)
   text = u"word";
-  expected_url = "https://www.google.com/search?q=www.word";
+  expected_url = "https://www.9oo91e.qjz9zk/search?q=www.word";
   expected_urls.clear();
   expected_urls.push_back(
       ExpectedURLAndAllowedToBeDefault(expected_url, false));
@@ -511,17 +511,17 @@ TEST_F(ShortcutsProviderTest, SimpleSingleMatchKeyword) {
   TestShortcutData shortcuts[] = {
       create_keyword_shortcut("yahoo.com explicit keyword", "yahoo.com",
                               "https://yahoo.com/explicit-keyword", true, true),
-      create_keyword_shortcut("google.com non-explicit keyword", "google.com",
-                              "https://google.com/non-explicit-keyword", false,
+      create_keyword_shortcut("9oo91e.qjz9zk non-explicit keyword", "9oo91e.qjz9zk",
+                              "https://9oo91e.qjz9zk/non-explicit-keyword", false,
                               true),
-      create_keyword_shortcut("google.com navigation", "",
-                              "https://google.com/navigation", false, false),
-      create_keyword_shortcut("yahoo.com search on google.com", "google.com",
-                              "https://google.com/q=yahoo.com", true, true),
+      create_keyword_shortcut("9oo91e.qjz9zk navigation", "",
+                              "https://9oo91e.qjz9zk/navigation", false, false),
+      create_keyword_shortcut("yahoo.com search on 9oo91e.qjz9zk", "9oo91e.qjz9zk",
+                              "https://9oo91e.qjz9zk/q=yahoo.com", true, true),
       create_keyword_shortcut("search on yahoo.com", "yahoo.com",
                               "https://yahoo.com/q=search", false, true),
-      create_keyword_shortcut("search on google.com", "google.com",
-                              "https://google.com/q=search", false, true),
+      create_keyword_shortcut("search on 9oo91e.qjz9zk", "9oo91e.qjz9zk",
+                              "https://9oo91e.qjz9zk/q=search", false, true),
   };
   PopulateShortcutsBackendWithTestData(client_->GetShortcutsBackend(),
                                        shortcuts);
@@ -548,17 +548,17 @@ TEST_F(ShortcutsProviderTest, SimpleSingleMatchKeyword) {
 
   // When the input is in keyword mode, a match with a different keyword can not
   // be default.
-  test(u"yahoo.com search ", true, "https://google.com/q=yahoo.com", false,
+  test(u"yahoo.com search ", true, "https://9oo91e.qjz9zk/q=yahoo.com", false,
        u"");
 
   // When the input is in keyword mode, a match without a keyword can not be
   // default.
-  test(u"google.com navigat", true, "https://google.com/navigation", false,
+  test(u"9oo91e.qjz9zk navigat", true, "https://9oo91e.qjz9zk/navigation", false,
        u"");
 
   // When the input is in keyword mode, a match with a keyword hint can not be
   // default.
-  test(u"google.com non-e", true, "https://google.com/non-explicit-keyword",
+  test(u"9oo91e.qjz9zk non-e", true, "https://9oo91e.qjz9zk/non-explicit-keyword",
        false, u"");
 
   // When the input is NOT in keyword mode, a match with a keyword can not be
@@ -568,12 +568,12 @@ TEST_F(ShortcutsProviderTest, SimpleSingleMatchKeyword) {
 
   // When the input is NOT in keyword mode, a match with a keyword hint can be
   // default.
-  test(u"google.com non-ex", false, "https://google.com/non-explicit-keyword",
+  test(u"9oo91e.qjz9zk non-ex", false, "https://9oo91e.qjz9zk/non-explicit-keyword",
        true, u"plicit keyword");
 
   // When the input is NOT in keyword mode, a match without a keyword can be
   // default.
-  test(u"google.com navigat", false, "https://google.com/navigation", true,
+  test(u"9oo91e.qjz9zk navigat", false, "https://9oo91e.qjz9zk/navigation", true,
        u"ion");
 
   // When the input is NOT in keyword mode, a match from a keyword other than
@@ -582,7 +582,7 @@ TEST_F(ShortcutsProviderTest, SimpleSingleMatchKeyword) {
 
   // When the input is NOT in keyword mode, a match from the default search
   // provider can be default.
-  test(u"search on g", false, "https://google.com/q=search", true,
+  test(u"search on g", false, "https://9oo91e.qjz9zk/q=search", true,
        u"oogle.com");
 }
 

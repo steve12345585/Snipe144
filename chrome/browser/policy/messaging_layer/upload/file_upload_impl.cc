@@ -975,10 +975,10 @@ void FileUploadDelegate::InitializeOnce() {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "lbaraz@chromium.org"
+              email: "lbaraz@ch40m1um.qjz9zk"
             }
             contacts {
-              email: "cros-reporting-team@google.com"
+              email: "cros-reporting-team@9oo91e.qjz9zk"
             }
           }
           user_data {

@@ -55,8 +55,8 @@ namespace {
 
 const char kPackageName[] = "com.google.maps";
 const char kAppTitle[] = "Google Maps";
-const char kAppUrl[] = "https://www.google.com/maps/";
-const char kAppScope[] = "https://www.google.com/";
+const char kAppUrl[] = "https://www.9oo91e.qjz9zk/maps/";
+const char kAppScope[] = "https://www.9oo91e.qjz9zk/";
 constexpr char kLastAppId[] = "last_app_id";
 const char kAppActivity[] = "test.app.activity";
 const char kAppActivity1[] = "test.app1.activity";

@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Nearby histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -32,8 +32,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.BluetoothAdapter.AdvertisingSupport"
     enum="NearbyBluetoothAdapterAdvertisingSupport" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the advertising support for the local Bluetooth Adapter. Emitted
     when the Nearby utility process is started and the Bluetooth Adapter is
@@ -44,8 +44,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.BleV2.ConnectToGattServer.Duration"
     units="ms" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of successfully connecting to a remote GATT server.
     Emitted when the local ChromeOS device is in the GATT client role, and has
@@ -56,8 +56,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.BleV2.ConnectToGattServer.FailureReason"
     enum="NearbyConnectionsConnectResult" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the error code of a failure connecting to a remote GATT server.
     Emitted when the local ChromeOS device is in the GATT client role, and has
@@ -69,8 +69,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.BleV2.ConnectToGattServer.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of connecting to a remote GATT server.
     Emitted when the local ChromeOS device is in the GATT client role, and has
@@ -82,8 +82,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.GattClient.ReadCharacteristic.Duration"
     units="ms" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of reading a GATT characteristic from a
     remote GATT server once a GATT connection has been established. Emitted when
@@ -98,8 +98,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.GattClient.ReadCharacteristic.FailureReason"
     enum="NearbyConnectionsGattResult" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the error code of a failure of reading a GATT characteristic from a
     remote GATT server once a GATT connection has been established. Emitted when
@@ -115,8 +115,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.BleV2.GattClient.ReadCharacteristic.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of reading a GATT characteristic from a
     remote GATT server once a GATT connection has been established. Emitted when
@@ -129,8 +129,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.GattServer.CreateCharacteristic.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of creating a local GATT characteristic once
     a GATT service hosting the characteristic is already successfully created.
@@ -147,8 +147,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.GattServer.CreateLocalGattService.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of creating a local GATT service. Emitted on
     calls by Nearby Connections to create a GATT characteristic before
@@ -161,8 +161,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.GattServer.OnLocalCharacteristicRead.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of a read requested by a remote GATT client
     on the GATT server. Emitted during the advertising flow of BLE V2 after the
@@ -176,8 +176,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.GattServer.RegisterGattService.FailureReason"
     enum="BluetoothGattServiceGattErrorCode" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the failure reason for registering a single GATT service. Emitted
     when registration of the GATT services is triggered by BLE V2 Medium when
@@ -189,8 +189,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.GattServer.RegisterGattServices.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of registering all of the GATT Services that
     are part of the BLE V2 GATT Server. Success is indicating by the success of
@@ -208,8 +208,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.GattServer.UpdateCharacteristic.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of updating the value of a local GATT
     characteristic, which entails storing the value of the characteristic for
@@ -223,8 +223,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.BleV2.ScatternetDualRoleSupported"
     enum="Boolean" expires_after="2026-04-30">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not the local ChromeOS device supports the Scatternet
     Dual Role which is used to decide to start a GATT server. Emitted after a
@@ -238,8 +238,8 @@ chromium-metrics-reviews@google.com.
     name="Nearby.Connections.BleV2.StartAdvertising.FailureReason{AdvertisementType}"
     enum="NearbyConnectionsStartAdvertisingFailureReason"
     expires_after="2026-04-30">
-  <owner>dclasson@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the failure reason of the StartAdvertising operation, which is
     called several times by Nearby Connections when the device becomes available
@@ -258,8 +258,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.BleV2.StartAdvertising.Result{AdvertisementType}"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>dclasson@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of the StartAdvertising operation, which is
     called several times by Nearby Connections when the device becomes available
@@ -278,8 +278,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Nearby.Connections.BleV2.StartScanning.FailureReason"
     enum="NearbyConnectionsStartScanningFailureReason"
     expires_after="2026-04-30">
-  <owner>dclasson@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the failure reason of the StartScanning operation, which is called
     by Nearby Connections when the device becomes available for scanning.
@@ -289,8 +289,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.BleV2.StartScanning.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>dclasson@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success or failure of the StartScanning operation, which is
     called by Nearby Connections when the device becomes available for scanning.
@@ -299,8 +299,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.Bluetooth.Adapter.SetName.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the request to set the adapter's name has succeeded. Emitted
     when the request succeeds or fails.
@@ -309,8 +309,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.Bluetooth.Adapter.SetScanMode.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the request to set the adapter's scan mode has succeeded.
     Emitted when the request succeeds or fails.
@@ -320,8 +320,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.Bluetooth.ClassicMedium.ConnectToService.Duration"
     units="ms" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records time spent in milliseconds to establish a Bluetooth service
     connection successfully.
@@ -330,8 +330,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.Bluetooth.ClassicMedium.{Operation}.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>Records the result of {Operation}.</summary>
   <token key="Operation">
     <variant name="ConnectToService" summary="connecting to Bluetooth service"/>
@@ -343,8 +343,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.Bluetooth.LEMedium.StartAdvertising.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the request to start advertising has succeeded.
   </summary>
@@ -352,8 +352,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.Bluetooth.LEMedium.StartScanning.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether BLE scanning has been initiated successfully.
   </summary>
@@ -361,8 +361,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.Bluetooth.LEMedium.StopAdvertising.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the request to stop advertising has succeeded.
   </summary>
@@ -370,16 +370,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.Bluetooth.LEMedium.StopScanning.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>Records whether BLE scanning has been stopped successfully.</summary>
 </histogram>
 
 <histogram
     name="Nearby.Connections.InstantMessaging.ReceiveExpress.NumParsingAttempts"
     units="attempts" expires_after="2026-04-30">
-  <owner>julietlevesque@chromium.org</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>julietlevesque@ch40m1um.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of parsing attempts it takes the stream parser to check
     byte by byte if the data it received forms a valid StreamBody proto. Emitted
@@ -391,8 +391,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.InstantMessaging.TachyonIceConfigFetcher.CacheHit"
     enum="BooleanCacheHit" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the cache was used to satisfy the GetIceServers request.
     Emitted when GetIceServers is called.
@@ -402,8 +402,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.InstantMessaging.TachyonIceConfigFetcher.FailureReason"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the HTTP response code or net error code of the GetIceServers API
     call to the Tachyon server. Emitted only on failure or timeout.
@@ -413,8 +413,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.InstantMessaging.TachyonIceConfigFetcher.OAuthTokenFetchResult"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Tachyon OAuth token was successfully fetched. Emitted
     when the token fetcher request returns.
@@ -424,8 +424,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.InstantMessaging.TachyonIceConfigFetcher.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the GetIceServers API call to the Tachyon server.
     Emitted when the http response is received or when the call times out.
@@ -435,8 +435,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.InstantMessaging.{Direction}Express.OAuthTokenFetchResult"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not the user was able to fetch the OAuth token necessary
     to {Direction} the Instant Messaging API. Emitted at the conclusion of the
@@ -451,8 +451,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.InstantMessaging.{Direction}Express.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an HTTPS call to {Direction} the Instant Messaging API
     succeeds or fails. Emitted when the HTTPS call succeeds or fails.
@@ -466,8 +466,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Connections.InstantMessaging.{Direction}Express.Result.FailureReason"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the network error code or HTTPS response code from a failed HTTPS
     call to {Direction} the Instant Messaging API. Emitted when the HTTPS call
@@ -482,8 +482,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Nearby.Connections.UtilityProcessShutdownReason"
     enum="NearbyConnectionsUtilityProcessShutdownReason"
     expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records why the Sharing utility process, which hosts Nearby Connections, was
     shut down: for an expected reason (i.e., shut down request from a client),
@@ -495,8 +495,8 @@ chromium-metrics-reviews@google.com.
     name="Nearby.Connections.UtilityProcessShutdownReason.DisconnectedMojoDependency"
     enum="NearbyConnectionsUtilityProcessMojoDependencyName"
     expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records which Mojo dependency of the Sharing utility process disconnected
     from the browser process. This will not necessarily line up with the counts
@@ -508,8 +508,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.V3.Connection.Result"
     enum="NearbyConnectionsStatus" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result upon completing an attempt to connect to a remote device
     with the V3 connection flow. Emitted when receiving the result from the
@@ -519,8 +519,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.V3.ConnectionResult.Success.Latency"
     units="ms" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time spent in milliseconds to receive a NearbyConnection socket
     after starting a Connect V3 to a remote device. Emitted when the connection
@@ -530,8 +530,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.V3.Medium.ChangedToMedium"
     enum="NearbyConnectionsMedium" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the data-transfer medium that the Nearby Connections library
     successfully switches to for V3 connections. Emitted when the Nearby
@@ -541,8 +541,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.AssociateSocket.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the socket was able to be associated with the WiFi Direct
     interface. Emitted when both connecting and listening for Nearby
@@ -552,8 +552,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.ConnectToService.Error"
     enum="NearbyConnectionsWifiDirectServiceError" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the error that occured attempting to connect to the Nearby
     Connections endpoint via the connected WiFi Direct interface. Emitted when
@@ -563,8 +563,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.ConnectToService.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of attempting to connect to the Nearby onnections
     endpoint via the connected WiFi Direct interface. Emitted when Nearby
@@ -574,8 +574,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.ConnectToWifiDirectGroup.Error"
     enum="NearbyConnectionsWifiDirectResult" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the error that occured when a connection to an external WiFi Direct
     group was attempted. Emitted when Nearby Connections returns the result from
@@ -585,8 +585,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.ConnectToWifiDirectGroup.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the WiFi Direct group was able to be connected to. Emitted when
     Nearby Connections returns the result from the mojo call to connect the GC.
@@ -595,8 +595,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.CreateWifiDirectGroup.Error"
     enum="NearbyConnectionsWifiDirectResult" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the error that occured when the WiFi Direct group creation was
     attempted. Emitted when Nearby Connections returns the result from the mojo
@@ -606,8 +606,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.CreateWifiDirectGroup.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the WiFi Direct group was able to be created. Emitted when Nearby
     Connections returns the result from the mojo call to create the GO.
@@ -616,8 +616,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.IsP2pSupported" enum="Boolean"
     expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the WiFi Direct interface currently supports P2P. If P2P support
     is true, it indicates that the interface is valid and ready to use. Emitted
@@ -628,8 +628,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.ListenForService.Error"
     enum="NearbyConnectionsWifiDirectServiceError" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the error that occured attempting to listen for new Nearby
     Connections via the connected WiFi Direct interface. Emitted when Nearby
@@ -639,8 +639,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.ListenForService.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of attempting to listen for new Nearby Connections via
     the connected WiFi Direct interface. Emitted when Nearby Connections returns
@@ -650,8 +650,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.ServerSocket.Accept.Error"
     enum="NearbyConnectionsWifiDirectSocketError" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the error that occured attempting to accept a new Nearby Connection
     via TCP socket on the connected WiFi Direct interface. Emitted when Nearby
@@ -663,8 +663,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.ServerSocket.Accept.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of attempting to accept a new Nearby Connection via TCP
     socket on the connected WiFi Direct interface. Accept is called once during
@@ -678,8 +678,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.Socket.Read.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of attempting to read bytes from a connected TCP socket
     on a connected WiFi Direct medium. Read is called repeatedly during the
@@ -689,8 +689,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiDirect.Socket.Write.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of attempting to write bytes to a connected TCP socket on
     a connected WiFi Direct medium. Write is called repeatedly during the
@@ -700,8 +700,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiLan.ConnectResult"
     enum="NearbyConnectionsWifiLanConnectResult" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of trying to connect to another device's TCP server
     socket. Emitted after a cross-device connection attempts to be established
@@ -713,8 +713,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiLan.ListenResult"
     enum="NearbyConnectionsWifiLanListenResult" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of listening for and accepting incoming TCP socket
     connections. Emitted after a cross-device connection attempts to be
@@ -726,8 +726,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiLan.Socket.AcceptResult"
     enum="NetErrorCodes" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of a TCP server socket accepting incoming connections.
     This is a lower-level metric that tracks the result code from the TCP server
@@ -740,8 +740,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.WifiLan.TimeToConnect" units="ms"
     expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it takes to successfully connect to another device's TCP
     server socket. Emitted after a cross-device connection is established over
@@ -751,8 +751,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Connections.{Medium}.Socket.{Operation}.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records success or failure when {Operation} of a {Medium} socket. Emitted
     during cross-device data transfers.
@@ -769,8 +769,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Download.AttemptsNeededCount"
     units="attempts" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -784,8 +784,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Download.FailureReason"
     enum="NearbyHttpResult" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -798,8 +798,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Download.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -812,8 +812,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Download.ServerRequestDuration"
     units="ms" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -826,8 +826,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.FirstTimeRegistration.Result"
     enum="NearbyPresenceFirstTimeRegistrationResult" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -841,8 +841,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.FirstTimeServerRegistration.AttemptsNeededCount"
     units="attempts" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -857,8 +857,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.FirstTimeServerRegistration.FailureReason"
     enum="NearbyHttpResult" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -872,8 +872,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.FirstTimeServerRegistration.ServerRequestDuration"
     units="ms" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -886,8 +886,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Storage.Initialization.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -900,8 +900,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.LocalPublicDatabaseInitializationDuration"
     units="microseconds" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -916,8 +916,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.LocalPublicDatabaseInitializationResult"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -930,8 +930,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.LocalSharedCredentials.Count"
     units="count" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -945,8 +945,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.LocalSharedCredentials.Size"
     units="KB" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -960,8 +960,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.PrivateDatabaseInitializationDuration"
     units="microseconds" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -976,8 +976,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.PrivateDatabaseInitializationResult"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -990,8 +990,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RemotePublicDatabaseInitializationDuration"
     units="microseconds" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1006,8 +1006,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RemotePublicDatabaseInitializationResult"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1020,8 +1020,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RemoteSharedCredentials.Count"
     units="count" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1035,8 +1035,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RemoteSharedCredentials.Size"
     units="KB" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1050,8 +1050,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RetrieveLocalPublicCredentials.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1065,8 +1065,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RetrieveLocalPublicCredentialsDuration"
     units="microseconds" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1081,8 +1081,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RetrievePrivateCredentials.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1096,8 +1096,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RetrievePrivateCredentialsDuration"
     units="microseconds" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1112,8 +1112,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RetrieveRemotePublicCredentials.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1127,8 +1127,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.RetrieveRemotePublicCredentialsDuration"
     units="microseconds" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1143,8 +1143,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.SaveLocalPublicCredentials.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1158,8 +1158,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.SavePrivateCredentials.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1173,8 +1173,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Presence.Credentials.Storage.SaveRemotePublicCredentials.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>hansberry@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>hansberry@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1187,8 +1187,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Upload.AttemptsNeededCount"
     units="attempts" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1201,8 +1201,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Upload.FailureReason"
     enum="NearbyHttpResult" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1215,8 +1215,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Upload.Result"
     enum="BooleanSuccess" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1229,8 +1229,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Credentials.Upload.ServerRequestDuration"
     units="ms" expires_after="M136">
-  <owner>julietlevesque@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>julietlevesque@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1243,8 +1243,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.DeviceFound.Latency" units="ms"
     expires_after="M136">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1255,8 +1255,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.Process.Shutdown.Reason"
     enum="NearbyConnectionsUtilityProcessShutdownReason" expires_after="M136">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1267,8 +1267,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Presence.ScanRequest.Result"
     enum="NearbyPresenceScanRequestResult" expires_after="M136">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Obsolete metric, the effort associated with this metric is de-prioritized.
 
@@ -1283,8 +1283,8 @@ chromium-metrics-reviews@google.com.
     name="Nearby.Share.BackgroundScanning.DeviceNearbySharing.Notification.Flow"
     enum="NearbyShareBackgroundScanningDeviceNearbySharingNotificationFlowEvent"
     expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records each step in the background scanning notification flow if Nearby
     Share onboarding is complete. Emitted after the notification that a nearby
@@ -1297,8 +1297,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.BackgroundScanning.DeviceNearbySharing.Notification.TimeToAction"
     units="ms" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it takes for a user to act on a background scanning
     notification if Nearby Share onboarding is complete. Emitted after the user
@@ -1309,8 +1309,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Nearby.Share.BackgroundScanning.DevicesDetected"
     enum="NearbyShareBackgroundScanningDevicesDetectedEvent"
     expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Logs an event when there were previously no devices nearby trying to share
     and now there are nearby devices trying to share. Emitted when the nearby
@@ -1323,8 +1323,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.BackgroundScanning.DevicesDetected.Duration"
     units="ms" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records for how long nearby devices were trying to share. Emitted after the
     number of devices trying to share goes from greater than zero to zero. This
@@ -1334,8 +1334,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.BackgroundScanning.SessionStarted"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an attempt to start a background scanning session succeeded
     or failed. Emitted after the bluetooth adapter notifies whether starting the
@@ -1347,8 +1347,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Nearby.Share.BackgroundScanning.Setup.Notification.Flow"
     enum="NearbyShareBackgroundScanningSetupNotificationFlowEvent"
     expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records each step in the background scanning notification flow if Nearby
     Share onboarding is not complete. Emitted after the notification that a
@@ -1361,8 +1361,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.BackgroundScanning.Setup.Notification.TimeToAction"
     units="ms" expires_after="2026-04-30">
-  <owner>hansenmichael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>hansenmichael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it takes for a user to act on a background scanning
     notification if Nearby Share onboarding is not complete. Emitted after the
@@ -1373,8 +1373,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Certificates.Manager.BluetoothMacAddressPresentForPrivateCertificateCreation"
     enum="BooleanPresent" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not a Bluetooth MAC address was able to be fetched during
     the local device's private certificate creation. Emitted after private
@@ -1388,8 +1388,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Certificates.Manager.DownloadPublicCertificatesCount"
     units="certificates" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     If the Nearby Share certificate manager successfully downloads public
     certificates, then record the total number of certificates downloaded across
@@ -1400,8 +1400,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Certificates.Manager.DownloadPublicCertificatesFailuePageCount"
     units="pages" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     If the Nearby Share certificate manager fails to download public
     certificates, then record the page number of the page on which the failure
@@ -1412,8 +1412,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Certificates.Manager.DownloadPublicCertificatesHttpResult"
     enum="NearbyHttpResult" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the async ListPublicCertificates API call to the
     Nearby Sharing server when the certificate manager periodically downloads
@@ -1425,8 +1425,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Certificates.Manager.DownloadPublicCertificatesSuccessPageCount"
     units="pages" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     If the Nearby Share certificate manager successfully downloads public
     certificates, then record the number of pages downloaded by the RPC.
@@ -1436,8 +1436,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Certificates.Manager.DownloadPublicCertificatesSuccessRate"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Nearby Share certificate manager successfully downloaded
     public certificates from the server and stored them in leveldb.
@@ -1448,8 +1448,8 @@ chromium-metrics-reviews@google.com.
     name="Nearby.Share.Certificates.Manager.GetDecryptedPublicCertificateResult"
     enum="NearbyShareCertificateManagerGetDecryptedPublicCertificateResult"
     expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the async GetDecryptedPublicCertificate call in
     certificate manager.
@@ -1458,8 +1458,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Certificates.Storage.InitializeAttemptCount"
     units="attempts" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     If the Nearby Share certificate storage successfully initializes the public
     certificate database, then record the number of attempts it took.
@@ -1469,8 +1469,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Nearby.Share.Certificates.Storage.InitializeAttemptResult"
     enum="NearbyShareCertificateStorageInitializationResult"
     expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     For individual initialization attempts of the Nearby Share certificate
     storage public certificate database, record the init status returned by
@@ -1480,8 +1480,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Certificates.Storage.InitializeSuccessDuration"
     units="ms" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time necessary to successfully initialize the Nearby Share
     public certificates database. Emitted once after sign-in when the Nearby
@@ -1491,8 +1491,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Certificates.Storage.{Operation}SuccessRate"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record success rate of Nearby Share storage operation {Operation}.
   </summary>
@@ -1506,8 +1506,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Connection.EstablishOutgoingConnection.Success"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an attempt to establish a connection to a receiving device
     succeeded or failed; cancellations are ignored. Emitted after the user
@@ -1520,8 +1520,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Connection.EstablishOutgoingConnectionStatus"
     enum="NearbyShareFinalStatus" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an attempt to establish a connection to a receiving device
     succeeded, failed, or was cancelled. Emitted after the user selects a device
@@ -1533,8 +1533,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Connection.InitialMedium"
     enum="NearbyShareUpgradedMedium" expires_after="2026-04-30">
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records what the initial medium is when connection is established, which
     will either be Bluetooth (true in most cases) or Wifi LAN (true only when
@@ -1547,8 +1547,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Connection.TimeToEstablishOutgoingConnection"
     units="ms" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time necessary to successfully establish a connection to a
     receiving device. Emitted after the user selects a device to send a payload
@@ -1561,8 +1561,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Contacts.CanGetProfileUserName"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not we able to retrieve the profile user name--think
     email address--from the Chromebook's profile data. This value is sent to the
@@ -1576,8 +1576,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Contacts.DownloadPageCount.{Result}"
     units="pages" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Contacts are downloaded in pages, i.e., multiple ListContactPeople RPC
     request/responses. Records the {Result}. Emitted every time contacts are
@@ -1596,8 +1596,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Contacts.DownloadResult" enum="BooleanSuccess"
     expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not the full, possibly paginated contact download from
     the Nearby server was successful. Emitted every time contacts are downloaded
@@ -1610,8 +1610,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Contacts.HttpResult" enum="NearbyHttpResult"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of each ListContactPeople RPC call to the Nearby Share
     server. Emitted every time contacts are downloaded for use in Nearby Share.
@@ -1624,8 +1624,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Contacts.NumContacts.{Type}" units="contacts"
     expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of {Type} contacts downloaded from the Nearby server.
     Emitted every time contacts are downloaded for use in Nearby Share. Because
@@ -1647,8 +1647,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Contacts.Percent{Type}" units="%"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the percentage of {Type} Emitted every time contacts are downloaded
     for use in Nearby Share. Because contacts are not stored locally, contacts
@@ -1670,8 +1670,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Contacts.TimeToDownload.{Result}" units="ms"
     expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time spent {Result}. Emitted every time contacts are downloaded
     for use in Nearby Share. Because contacts are not stored locally, contacts
@@ -1688,8 +1688,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.DeviceType{Direction}"
     enum="NearbyShareDeviceType" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the device type that the user {Direction}. Emitted when a transfer
     completes successfully, fails, or was aborted by the user, for example, by
@@ -1704,8 +1704,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Discovery.Delay.FromStartDiscoveryTo{EndState}"
     units="ms" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the delay between the start of the discovery session and {EndState}.
   </summary>
@@ -1719,8 +1719,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Discovery.FurthestDiscoveryProgress"
     enum="NearbyShareDiscoveryProgress" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the furthest state reached in a single Nearby Share discovery
     session. Emitted when the per-session discovery manager is destroyed.
@@ -1729,8 +1729,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Discovery.LookUpSelectedShareTarget"
     enum="BooleanFound" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not the selected share target on the Nearby Share
     discovery page can be found in the per-session discovery manager's map of
@@ -1741,8 +1741,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Discovery.NumShareTargets.{Variation}"
     units="share targets" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of share targets {Variation} in a single discovery
     session. Emitted once during the discovery session.
@@ -1756,8 +1756,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Discovery.{Operation}"
     enum="NearbyShareServiceStatusCode" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of {Operation}. Emitted immediately after the operation
     is attempted for each discovery session.
@@ -1775,8 +1775,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Enabled" enum="NearbyShareEnabledState"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the user has the Nearby Share feature enabled, and if not,
     records why the feature is not enabled. For example, the feature is not
@@ -1788,8 +1788,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.EnabledStateChanged" enum="BooleanEnabled"
     expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the enabled/disabled state of Nearby Share. Emitted when the feature
     state changes from disabled to enabled or vice versa. This can happen after
@@ -1800,8 +1800,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Error" enum="NearbyShareError"
     expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records a unique error code for every site in the code where an error
     condition is recognized.
@@ -1810,8 +1810,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.IsKnownContact" enum="BooleanKnown"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not the device shared with is a known contact, i.e.,
     contact-based sharing. Emitted when a transfer completes successfully,
@@ -1821,8 +1821,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.IsSelfShare" enum="BooleanSuccess"
     expires_after="2026-04-30">
-  <owner>brandosocarras@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>brandosocarras@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the share was a Self Share. Emitted when Self Share is
     enabled and a transfer completes successfully, fails, or was aborted by the
@@ -1832,8 +1832,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.LocalDeviceData.DeviceDataUpdater.HttpResult"
     enum="NearbyHttpResult" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the async UpdateDevice API call to the Nearby Sharing
     server when the device data updater makes a request. Recorded when the async
@@ -1843,8 +1843,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Medium.ChangedToMedium"
     enum="NearbyConnectionsMedium" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the data-transfer medium that the Nearby Connections library
     successfully switches to during a Nearby Share transfer. Emitted when the
@@ -1854,8 +1854,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Medium.InitiateBandwidthUpgradeResult"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of Nearby Share starting a bandwidth upgrade via the
     Nearby Connections library. This metric only records the result of
@@ -1868,8 +1868,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Medium.RequestedBandwidthUpgradeResult"
     enum="BooleanUpgraded" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the transfer medium was successfully upgraded after an explicit
     bandwidth upgrade request from the client. Emitted when the transfer channel
@@ -1879,8 +1879,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Onboarding.Duration" units="ms"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time that it took the user to successfully complete the
     onboarding flow. Only emitted on successful completion of onboarding.
@@ -1889,8 +1889,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Onboarding.EntryPoint"
     enum="NearbyShareOnboardingEntryPoint" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records how the user entered the onboarding flow. The options are from OS
     Settings, the tray icon and the share sheet. Emitted as soon as the user
@@ -1901,8 +1901,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Onboarding.FlowEvent"
     enum="NearbyShareOnboardingFlowEvent" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records how users interacte with the onboarding flow. Emitted when users
     embark the Nearby Share onboarding flow, click buttons during the process.
@@ -1911,8 +1911,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Onboarding.Result"
     enum="NearbyShareOnboardingFinalState" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records how far the user made it through the onboarding flow. The user has
     an option to cancel onboarding on the device name page or visibility page.
@@ -1924,8 +1924,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Onboarding.{EntryPoint}.Result"
     enum="NearbyShareOnboardingFinalState" expires_after="2026-04-30">
-  <owner>brandosocarras@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>brandosocarras@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records how far the user, whom entered the onboarding flow via EntryPoint,
     made it through the onboarding flow. Emitted when onboarding is complete or
@@ -1942,8 +1942,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.PairedKeyVerificationError"
     enum="NearbySharePairedKeyVerificationError" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason why paired key verification failed. Emitted whenever the
     PairedKeyVerificationRunner returns kFail.
@@ -1952,8 +1952,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Payload.AttachmentType{Variation}"
     enum="NearbyShareAttachmentType" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the attachment types from {Variation}. Emitted after all attachment
     transfers conclude, successfully or not, for a given share target.
@@ -1972,8 +1972,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Payload.FinalStatus{UpgradedMedium}"
     enum="NearbyShareFinalStatus" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a payload transfer succeeded, failed, or was cancelled when
     transmitted over {UpgradedMedium}. Emitted when the payload transfer
@@ -1991,8 +1991,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Payload.Medium" enum="NearbyShareUpgradedMedium"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if a payload transfer used an upgraded bandwidth medium, and if so,
     which medium. Emitted when the payload transfer finishes, independent of
@@ -2003,8 +2003,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Payload.Medium.Over5MbTransferred{ShareTargetType}"
     enum="NearbyShareUpgradedMedium" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if a payload transfer with {ShareTargetType} used an upgraded
     bandwidth medium, and if so, which medium. Emitted when the payload transfer
@@ -2022,8 +2022,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Payload.NumAttachments{Type}" units="attachments"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of {Type} attachments intended to be sent in a Nearby
     Share transfer. Emitted when the transfer concludes, successfully or not.
@@ -2038,8 +2038,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Payload.TotalSize{Variation}" units="KB"
     expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the total payload size of a Nearby Share transfer {Variation}.
     Emitted when the transfer concludes.
@@ -2071,8 +2071,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Payload.TransferRate{Variation}" units="KB/s"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the payload transfer rate of a Nearby Share transfer {Variation}.
     Emitted when the transfer concludes.
@@ -2105,8 +2105,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Payload.{ContactStatus}.AttachmentType{Variation}"
     enum="NearbyShareAttachmentType" expires_after="2026-04-30">
-  <owner>brandosocarras@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>brandosocarras@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the attachment types of transfers of trait {Variation} between this
     device and share targets with contact status {ContactStatus}.
@@ -2131,9 +2131,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Payload{Operation}.Success{FilePath}"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>alanding@google.com</owner>
-  <owner>cros-sharesheet@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>alanding@9oo91e.qjz9zk</owner>
+  <owner>cros-sharesheet@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success/failure of a Nearby Share file {Operation} where the
     file path is created within a mount point owned by file manager. Emitted
@@ -2154,8 +2154,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.StartAdvertising.Result.FailureReason{Mode}"
     enum="NearbyShareStartAdvertisingFailureReason" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason Nearby Share advertising failed to start in {Mode} mode.
   </summary>
@@ -2168,8 +2168,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.StartAdvertising.Result{Mode}"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of starting Nearby Share advertising in {Mode} mode.
   </summary>
@@ -2182,8 +2182,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.TimeFromInitiateSendToRemoteDeviceNotification"
     units="ms" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from initiating a send on a share target to sending the
     introduction frame. This roughly measures the delay between choosing a share
@@ -2197,8 +2197,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.TimeFromLocalAcceptToTransferStart" units="ms"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from accepting a share on the receiving device until the
     first payload byte is processed. Emitted after accepting a share when the
@@ -2209,8 +2209,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Transfer.FinalStatus{Variation}"
     enum="NearbyShareTransferFinalStatus" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the final status of a Nearby Share transfer {Variation}. Emitted
     when a transfer completes successfully, fails, or was aborted by the user,
@@ -2236,8 +2236,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.Transfer.Success" enum="BooleanSuccess"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success/failure of a Nearby Share transfer. Emitted when a
     transfer completes successfully or definitively fails, but not for
@@ -2248,8 +2248,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Transfer.Success.Receive.{ShareTargetType}.SelfShare.{DeviceState}"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>brandosocarras@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>brandosocarras@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success/failure of a received attachment from a device, logged
     into the same GAIA account as the receiver, of type {ShareTargetType} while
@@ -2272,8 +2272,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.Transfer.Success.{Direction}.{ShareTargetType}.{ContactStatus}"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success/failure of a Nearby Share {Direction} transfer with
     {ShareTargetType} using {ContactStatus}. Emitted when a transfer completes
@@ -2300,9 +2300,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Receiver.AcceptedTransferToAllFilesReceived"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when receiver accepts the transfer to when all
     files are successfully transferred.
@@ -2312,9 +2312,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Receiver.BandwidthUpgradeToAllFilesReceived2{TransferMedium}"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when the first bandwidth upgrade occurs to when all
     files are successfully transferred for {TransferMedium}.
@@ -2325,9 +2325,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Receiver.EndpointDecodedToReceivedIntroductionFrame"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when the receiver decodes the incoming endpoint to
     when the introduction frame is received.
@@ -2337,9 +2337,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Receiver.HighVisibilityEndpointDecodedToBandwidthUpgrade2{TransferMedium}"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when a high-visibility receiver decodes an endpoint
     to when the first bandwidth upgrade occurs for {TransferMedium}. In
@@ -2352,9 +2352,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Receiver.NonHighVisibilityPairedKeyCompleteToBandwidthUpgrade2{TransferMedium}"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when a non-high-visibility receiver completes the
     paired key handshake to when the first bandwidth upgrade occurs for
@@ -2368,9 +2368,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Receiver.ReceivedIntroductionFrameToAllFilesReceived"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when receiver receives the introduction frame to
     when all files are successfully transferred. Note: This contains user
@@ -2381,9 +2381,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Sender.BandwidthUpgradeToAllFilesSent2{TransferMedium}"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when the first bandwidth upgrade occurs to when all
     files are successfully transferred for {TransferMedium}.
@@ -2394,9 +2394,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Sender.ConnectionEstablishedToBandwidthUpgrade2{TransferMedium}"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when the sender establishes a connection to when
     the first bandwidth upgrade occurs for {TransferMedium}.
@@ -2407,9 +2407,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Sender.DiscoveredToConnectionEstablished"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when a sender discovers an endpoint to when the
     connection was successfully established. Note: This contains user
@@ -2419,9 +2419,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.TransferDuration.Sender.InitiatedToAllFilesSent"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when user selects the receiver to when all files
     are successfully transferred. Note: This contains user interaction so it may
@@ -2432,9 +2432,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Sender.InitiatedToSentIntroductionFrame"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when user selected the outgoing endpoint to when
     the introduction frame was sent to the receiving endpoint.
@@ -2444,9 +2444,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Nearby.Share.TransferDuration.Sender.StartSendFilesToAllFilesSent"
     units="ms" expires_after="2026-04-30">
-  <owner>jackshira@google.com</owner>
-  <owner>dclasson@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>jackshira@9oo91e.qjz9zk</owner>
+  <owner>dclasson@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between when sender starts to transfer files to when all
     files are successfully transferred.
@@ -2455,8 +2455,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.VisibilityChoice" enum="NearbyShareVisibility"
     expires_after="2026-04-30">
-  <owner>pushi@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the user's chosen degree of visibility to their contacts, selected
     during onboarding or updated in settings. Emitted at login for users that
@@ -2466,8 +2466,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Nearby.Share.WifiNetworkConfiguration.Result"
     enum="BooleanSuccess" expires_after="2026-04-30">
-  <owner>crisrael@google.com</owner>
-  <owner>nearby-share-chromeos-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>nearby-share-chromeos-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the success/failure of the Wi-Fi Network Configuration Handler. When
     Wi-Fi credentials are successfully received, the Configuration Handler will

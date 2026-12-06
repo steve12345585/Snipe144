@@ -1305,7 +1305,7 @@ TEST_F(BookmarkMergedSurfaceServiceTest, BookmarkNodeFaviconChanged) {
   CreateBookmarkMergedSurfaceService();
   const BookmarkNode* bookmark_bar_node = model().bookmark_bar_node();
   const std::u16string kTitle(u"foo");
-  const GURL kPageURL("http://www.google.com");
+  const GURL kPageURL("http://www.9oo91e.qjz9zk");
 
   const BookmarkNode* node =
       model().AddURL(bookmark_bar_node, 0, kTitle, kPageURL);

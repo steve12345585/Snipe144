@@ -261,7 +261,7 @@ bool ConvertKbpsToBps(uint32_t bitrate_kbps, uint32_t* bitrate_bps) {
 
 uint8_t GetDropFrameThreshold(const webrtc::VideoCodec& codec_settings) {
   // This drop frame threshold is same as WebRTC.
-  // https://source.chromium.org/chromium/chromium/src/+/main:third_party/webrtc/modules/video_coding/codecs/vp9/libvpx_vp9_encoder.cc
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/webrtc/modules/video_coding/codecs/vp9/libvpx_vp9_encoder.cc
   if (codec_settings.GetFrameDropEnabled() &&
       base::FeatureList::IsEnabled(
           media::kWebRTCHardwareVideoEncoderFrameDrop)) {
@@ -273,7 +273,7 @@ uint8_t GetDropFrameThreshold(const webrtc::VideoCodec& codec_settings) {
 webrtc::VideoBitrateAllocation AllocateBitrateForVEAConfig(
     const media::VideoEncodeAccelerator::Config& config) {
   // The same bitrate factors as the software encoder.
-  // https://source.chromium.org/chromium/chromium/src/+/main:media/video/vpx_video_encoder.cc;l=131;drc=d383d0b3e4f76789a6de2a221c61d3531f4c59da
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:media/video/vpx_video_encoder.cc;l=131;drc=d383d0b3e4f76789a6de2a221c61d3531f4c59da
   constexpr auto kTemporalLayersBitrateScaleFactors =
       std::to_array<std::array<double, 3>>({
           {1.00, 0.00, 0.00},  // For one temporal layer.
@@ -795,7 +795,7 @@ class RTCVideoEncoder::Impl : public media::VideoEncodeAccelerator::Client {
 
     // Max number of frames the encoder is allowed to hold before dropping
     // input frames. Avoids large delay buildups. See
-    // https://issuetracker.google.com/issues/298660336 for details.
+    // https://issuetracker.9oo91e.qjz9zk/issues/298660336 for details.
     kMaxFramesInEncoder = 15,
   };
 
@@ -1220,7 +1220,7 @@ void RTCVideoEncoder::Impl::Enqueue(FrameChunk frame_chunk) {
                  frame->HasSharedImage()) {
         if (!use_native_input_) {
           use_native_input_ = true;
-          // TODO(https://issuetracker.google.com/issues/337130619): Ideally
+          // TODO(https://issuetracker.9oo91e.qjz9zk/issues/337130619): Ideally
           // |input_buffers_| should be cleaned up here.
         }
       }

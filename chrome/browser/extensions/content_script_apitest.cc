@@ -169,7 +169,7 @@ class ContentScriptApiTest : public ExtensionApiTest {
     // allowlist entries.
     AllowHttpForHostnamesForTesting(
         {"a.com", "b.com", "default.test", "bar.com", "path-test.example",
-         "example.com", "chromium.org", "example1.com"},
+         "example.com", "ch40m1um.qjz9zk", "example1.com"},
         profile()->GetPrefs());
   }
 
@@ -372,7 +372,7 @@ IN_PROC_BROWSER_TEST_F(ContentScriptApiTest,
   ASSERT_TRUE(StartEmbeddedTestServer());
 
   GURL url(
-      base::StringPrintf("http://maps.google.com:%i/extensions/test_file.html",
+      base::StringPrintf("http://maps.9oo91e.qjz9zk:%i/extensions/test_file.html",
                          embedded_test_server()->port()));
 
   ASSERT_TRUE(LoadExtension(test_data_dir_.AppendASCII(
@@ -545,7 +545,7 @@ class ContentScriptCssInjectionTest : public ExtensionApiTest {
     // We change the Webstore URL to be http://cws.com. We need to do this so
     // we can check that css injection is not allowed on the webstore (which
     // could lead to spoofing). Unfortunately, host_resolver seems to have
-    // problems with redirecting "chrome.google.com" to the test server, so we
+    // problems with redirecting "chrome.9oo91e.qjz9zk" to the test server, so we
     // can't use the real Webstore's URL. If this changes, we could clean this
     // up.
     command_line->AppendSwitchASCII(
@@ -1713,13 +1713,13 @@ void ContentScriptRelatedFrameTest::SetUpOnMainThread() {
   about_blank_ = GURL(url::kAboutBlankURL);
   allowed_url_ = embedded_test_server()->GetURL("example.com", "/simple.html");
   disallowed_url_ =
-      embedded_test_server()->GetURL("chromium.org", "/simple.html");
+      embedded_test_server()->GetURL("ch40m1um.qjz9zk", "/simple.html");
   allowed_url_with_iframe_ =
       embedded_test_server()->GetURL("example.com", "/iframe.html");
   disallowed_url_with_iframe_ =
-      embedded_test_server()->GetURL("chromium.org", "/iframe.html");
+      embedded_test_server()->GetURL("ch40m1um.qjz9zk", "/iframe.html");
   null_document_url_ = embedded_test_server()->GetURL(
-      "chromium.org", "/extensions/null_document.html");
+      "ch40m1um.qjz9zk", "/extensions/null_document.html");
   path_specific_allowed_url_ =
       embedded_test_server()->GetURL("path-test.example", "/simple.html");
   matching_path_specific_iframe_url_ =

@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-// https://developer.mozilla.org/en-US/docs/Web/API/URLPattern
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/URLPattern
 /* eslint-disable @typescript-eslint/naming-convention */
 declare interface URLPatternOptions {
   ignoreCase?: boolean;

@@ -49,7 +49,7 @@ class SubresourceFilterProfileContext;
 // observe events and track state on a per-Page basis. The WebContentsHelper
 // pattern or something like it should be wrapped up into a common and reusable
 // //content API. See:
-// https://docs.google.com/document/d/1p-IXk8hI5ucWRf5vJEi9K_YvJXsTr8kbvzGrjMcALDE/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1p-IXk8hI5ucWRf5vJEi9K_YvJXsTr8kbvzGrjMcALDE/edit?usp=sharing
 class ContentSubresourceFilterWebContentsHelper
     : public content::WebContentsUserData<
           ContentSubresourceFilterWebContentsHelper>,

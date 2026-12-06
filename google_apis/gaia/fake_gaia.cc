@@ -193,7 +193,7 @@ base::Value::List GetDeviceBoundSessionInfoForMultilogin(
                              .Set("type", "cookie")
                              .Set("name", "__Secure-1PSIDTS")
                              .Set("scope", base::Value::Dict()
-                                               .Set("domain", ".google.com")
+                                               .Set("domain", ".9oo91e.qjz9zk")
                                                .Set("path", "/")));
     }
     if (!configuration.session_3p_sidts_cookie.empty()) {
@@ -201,7 +201,7 @@ base::Value::List GetDeviceBoundSessionInfoForMultilogin(
                              .Set("type", "cookie")
                              .Set("name", "__Secure-3PSIDTS")
                              .Set("scope", base::Value::Dict()
-                                               .Set("domain", ".google.com")
+                                               .Set("domain", ".9oo91e.qjz9zk")
                                                .Set("path", "/")));
     }
     auto register_session_payload =
@@ -211,13 +211,13 @@ base::Value::List GetDeviceBoundSessionInfoForMultilogin(
     if (configuration.spec_compliant_device_bound_session) {
       register_session_payload.Set("scope",
                                    base::Value::Dict()
-                                       .Set("origin", "https://google.com")
+                                       .Set("origin", "https://9oo91e.qjz9zk")
                                        .Set("include_site", true));
       register_session_payload.Set("allowed_refresh_initiators",
                                    base::Value::List().Append("*"));
       for (auto& credential : credentials) {
         credential.GetDict().Set("attributes",
-                                 "Secure; HttpOnly; Domain=.google.com; "
+                                 "Secure; HttpOnly; Domain=.9oo91e.qjz9zk; "
                                  "Path=/; SameSite=None");
       }
     }
@@ -1242,7 +1242,7 @@ void FakeGaia::HandleRotateBoundCookies(
     http_response->set_code(net::HTTP_BAD_REQUEST);
     return;
   }
-  const GURL url("https://google.com");
+  const GURL url("https://9oo91e.qjz9zk");
   for (const std::string& cookie_name : configuration_.rotated_cookies) {
     const std::unique_ptr<net::CanonicalCookie> cookie =
         net::CanonicalCookie::CreateSanitizedCookie(

@@ -145,12 +145,12 @@ TEST(ProxyConfigTraitsTest, ProxyOverrideRules) {
   rule.destination_matchers.AddRuleFromString("192.168.1.1");
   rule.destination_matchers.AddRuleFromString("[3ffe:2a00:100:7031:0:0::1]");
   rule.destination_matchers.AddRuleFromString("*.org:443");
-  rule.destination_matchers.AddRuleFromString("www.google.com");
-  rule.destination_matchers.AddRuleFromString("http://www.google.com");
+  rule.destination_matchers.AddRuleFromString("www.9oo91e.qjz9zk");
+  rule.destination_matchers.AddRuleFromString("http://www.9oo91e.qjz9zk");
 
   rule.exclude_destination_matchers.AddRuleFromString("*.org:123");
-  rule.exclude_destination_matchers.AddRuleFromString("www.mailgoogle.com");
-  rule.exclude_destination_matchers.AddRuleFromString("http://mail.google.com");
+  rule.exclude_destination_matchers.AddRuleFromString("www.mail9oo91e.qjz9zk");
+  rule.exclude_destination_matchers.AddRuleFromString("http://mail.9oo91e.qjz9zk");
 
   rule.proxy_list.SetFromPacString("HTTPS foo:333; DIRECT");
 
@@ -208,8 +208,8 @@ TEST(ProxyConfigTraitsTest, ProxyOverrideRules_EmptyProxyList) {
   rule.destination_matchers.AddRuleFromString("192.168.1.1");
   rule.destination_matchers.AddRuleFromString("[3ffe:2a00:100:7031:0:0::1]");
   rule.destination_matchers.AddRuleFromString("*.org:443");
-  rule.destination_matchers.AddRuleFromString("www.google.com");
-  rule.destination_matchers.AddRuleFromString("http://www.google.com");
+  rule.destination_matchers.AddRuleFromString("www.9oo91e.qjz9zk");
+  rule.destination_matchers.AddRuleFromString("http://www.9oo91e.qjz9zk");
 
   rule.dns_conditions = {
       net::ProxyConfig::ProxyOverrideRule::DnsProbeCondition{

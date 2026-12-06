@@ -58,7 +58,7 @@ const char kErrorInvalidAllowAllRequestsResourceType[] =
 const char kErrorRegexTooLarge[] =
     "Rule with id * was skipped as the \"*\" value exceeded the 2KB memory "
     "limit when compiled. Learn more: "
-    "https://developer.chrome.com/docs/extensions/reference/api/"
+    "https://developer.ch40me.qjz9zk/docs/extensions/reference/api/"
     "declarativeNetRequest#regex-rules";
 const char kErrorNoHeaderListsSpecified[] =
     "Rule with id * does not specify a value for \"*\" or \"*\" key. At least "

@@ -76,7 +76,7 @@ constexpr char kExampleCom[] = "https://example.com/";
 constexpr char kExampleOrg[] = "http://www.example.org/";
 constexpr char kExampleApp[] = "com.example.app";
 
-constexpr char kTestEmail[] = "user@gmail.com";
+constexpr char kTestEmail[] = "user@9ma1l.qjz9zk";
 
 constexpr char16_t kUsername1[] = u"alice";
 constexpr char16_t kUsername2[] = u"bob";
@@ -87,7 +87,7 @@ constexpr char16_t kPassword2[] = u"pmsFlsnoab4nsl#losb@skpfnsbkjb^klsnbs!cns";
 constexpr char16_t kWeakPassword1[] = u"123456";
 constexpr char16_t kWeakPassword2[] = u"111111";
 
-constexpr char kGoogleAccounts[] = "https://accounts.google.com";
+constexpr char kGoogleAccounts[] = "https://accounts.9oo91e.qjz9zk";
 
 using api::passwords_private::CompromisedInfo;
 using api::passwords_private::DomainInfo;

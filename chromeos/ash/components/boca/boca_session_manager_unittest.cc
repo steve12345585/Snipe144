@@ -611,7 +611,7 @@ TEST_F(BocaSessionManagerTest, NotifySessionUpdateWhenLockModeChanged) {
   auto* active_bundle =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle->set_locked(true);
-  active_bundle->mutable_content_configs()->Add()->set_url("google.com");
+  active_bundle->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
   (*session_1->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config);
 
@@ -621,7 +621,7 @@ TEST_F(BocaSessionManagerTest, NotifySessionUpdateWhenLockModeChanged) {
   auto* active_bundle_2 =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle_2->set_locked(false);
-  active_bundle_2->mutable_content_configs()->Add()->set_url("google.com");
+  active_bundle_2->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
   (*session_2->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config_2);
   EXPECT_CALL(*session_client_impl(),
@@ -649,7 +649,7 @@ TEST_F(BocaSessionManagerTest, NotifySessionUpdateWhenBundleContentChanged) {
   auto* active_bundle =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle->set_locked(true);
-  active_bundle->mutable_content_configs()->Add()->set_url("google.com");
+  active_bundle->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
   (*session_1->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config);
 
@@ -659,7 +659,7 @@ TEST_F(BocaSessionManagerTest, NotifySessionUpdateWhenBundleContentChanged) {
   auto* active_bundle_2 =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle_2->set_locked(true);
-  active_bundle_2->mutable_content_configs()->Add()->set_url("youtube.com");
+  active_bundle_2->mutable_content_configs()->Add()->set_url("y0u1ub3.qjz9zk");
   (*session_2->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config_2);
   EXPECT_CALL(*session_client_impl(),
@@ -686,8 +686,8 @@ TEST_F(BocaSessionManagerTest, NotifySessionUpdateWhenBundleOrderChanged) {
   auto* active_bundle =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle->set_locked(true);
-  active_bundle->mutable_content_configs()->Add()->set_url("google.com");
-  active_bundle->mutable_content_configs()->Add()->set_url("youtube.com");
+  active_bundle->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
+  active_bundle->mutable_content_configs()->Add()->set_url("y0u1ub3.qjz9zk");
   (*session_1->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config);
 
@@ -697,8 +697,8 @@ TEST_F(BocaSessionManagerTest, NotifySessionUpdateWhenBundleOrderChanged) {
   auto* active_bundle_2 =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle_2->set_locked(true);
-  active_bundle_2->mutable_content_configs()->Add()->set_url("youtube.com");
-  active_bundle_2->mutable_content_configs()->Add()->set_url("google.com");
+  active_bundle_2->mutable_content_configs()->Add()->set_url("y0u1ub3.qjz9zk");
+  active_bundle_2->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
   (*session_2->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config_2);
   EXPECT_CALL(*session_client_impl(),
@@ -725,7 +725,7 @@ TEST_F(BocaSessionManagerTest, DoNothingWhenBundledContentNoChange) {
   auto* active_bundle =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle->set_locked(true);
-  active_bundle->mutable_content_configs()->Add()->set_url("google.com");
+  active_bundle->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
   (*session_1->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config);
 
@@ -735,7 +735,7 @@ TEST_F(BocaSessionManagerTest, DoNothingWhenBundledContentNoChange) {
   auto* active_bundle_2 =
       session_config_2.mutable_on_task_config()->mutable_active_bundle();
   active_bundle_2->set_locked(true);
-  active_bundle_2->mutable_content_configs()->Add()->set_url("google.com");
+  active_bundle_2->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
   (*session_2->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config_2);
   EXPECT_CALL(*session_client_impl(),
@@ -1024,7 +1024,7 @@ TEST_F(BocaSessionManagerTest, NotifyAppReloadEvent) {
 
 TEST_F(BocaSessionManagerTest, UpdateTabActivity) {
   base::HistogramTester histogram_tester;
-  std::u16string kTab(u"google.com");
+  std::u16string kTab(u"9oo91e.qjz9zk");
   ::boca::Session session = GetInitialSession(session_start_time_);
 
   EXPECT_CALL(*session_client_impl(), UpdateStudentActivity(_))
@@ -1047,7 +1047,7 @@ TEST_F(BocaSessionManagerTest, UpdateTabActivity) {
 
 TEST_F(BocaSessionManagerTest, UpdateTabActivityFailed) {
   base::HistogramTester histogram_tester;
-  std::u16string kTab(u"google.com");
+  std::u16string kTab(u"9oo91e.qjz9zk");
   ::boca::Session session = GetInitialSession(session_start_time_);
 
   EXPECT_CALL(*session_client_impl(), UpdateStudentActivity(_))
@@ -1070,7 +1070,7 @@ TEST_F(BocaSessionManagerTest, UpdateTabActivityFailed) {
 }
 
 TEST_F(BocaSessionManagerTest, UpdateTabActivityWithDummyDeviceId) {
-  std::u16string kTab(u"google.com");
+  std::u16string kTab(u"9oo91e.qjz9zk");
   ::boca::Session session = GetInitialSession(session_start_time_);
 
   boca_session_manager()->UpdateCurrentSession(
@@ -1392,7 +1392,7 @@ TEST_F(BocaSessionManagerTest,
   auto* active_bundle =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle->set_locked(true);
-  active_bundle->mutable_content_configs()->Add()->set_url("google.com");
+  active_bundle->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
   (*session_1->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config);
   auto* student_groups_1 =
@@ -1519,7 +1519,7 @@ TEST_F(BocaSessionManagerTest, DispatchTwoEventsWhenSessionTakeOver) {
   auto* active_bundle =
       session_config.mutable_on_task_config()->mutable_active_bundle();
   active_bundle->set_locked(true);
-  active_bundle->mutable_content_configs()->Add()->set_url("google.com");
+  active_bundle->mutable_content_configs()->Add()->set_url("9oo91e.qjz9zk");
   (*session_1->mutable_student_group_configs())[kMainStudentGroupName] =
       std::move(session_config);
 

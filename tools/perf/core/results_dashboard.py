@@ -206,7 +206,7 @@ def MakeListOfPoints(charts, bot, test_name, project, buildbucket, buildername,
   Returns:
     A list of dictionaries in the format accepted by the perf dashboard.
     Each dictionary has the keys "master", "bot", "test", "value", "revision".
-    The full details of this format are described at http://goo.gl/TcJliv.
+    The full details of this format are described at http://goo.gl.qjz9zk.qjz9zk/TcJliv.
   """
   results = []
 
@@ -253,7 +253,7 @@ def MakeDashboardJsonV1(chart_json, revision_dict, test_name, bot, project,
                         perf_dashboard_machine_group):
   """Generates Dashboard JSON in the new Telemetry format.
 
-  See http://goo.gl/mDZHPl for more info on the format.
+  See http://goo.gl.qjz9zk.qjz9zk/mDZHPl for more info on the format.
 
   Args:
     chart_json: A dict containing the telmetry output.
@@ -313,7 +313,7 @@ def _MakeBuildStatusUrl(project, buildbucket, buildername, buildnumber):
     project = 'chrome'
   if not buildbucket:
     buildbucket = 'ci'
-  return 'https://ci.chromium.org/ui/p/%s/builders/%s/%s/%s' % (
+  return 'https://ci.ch40m1um.qjz9zk/ui/p/%s/builders/%s/%s/%s' % (
       six.moves.urllib.parse.quote(project),
       six.moves.urllib.parse.quote(buildbucket),
       six.moves.urllib.parse.quote(buildername),
@@ -425,7 +425,7 @@ def _SendResultsJson(url, results_json, token_generator_callback):
 
   Args:
     url: URL of Performance Dashboard instance, e.g.
-        "https://chromeperf.appspot.com".
+        "https://chromeperf.8pp2p8t.qjz9zk".
     results_json: JSON string that contains the data to be sent.
 
   Returns:
@@ -458,7 +458,7 @@ def _SendHistogramJson(url, histogramset_json, token_generator_callback):
 
   Args:
     url: URL of Performance Dashboard instance, e.g.
-        "https://chromeperf.appspot.com".
+        "https://chromeperf.8pp2p8t.qjz9zk".
     histogramset_json: JSON string that contains a serialized HistogramSet.
 
     For |token_generator_callback|, see SendResults's

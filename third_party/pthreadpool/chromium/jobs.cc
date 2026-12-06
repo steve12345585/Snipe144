@@ -154,7 +154,7 @@ class PthreadPoolJob {
     // computation is complete.
     //
     // See pthreadpool document for more details:
-    // https://source.chromium.org/chromium/chromium/src/+/main:third_party/pthreadpool/src/include/pthreadpool.h;l=51
+    // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/pthreadpool/src/include/pthreadpool.h;l=51
     struct fpu_state saved_fpu_state = {0};
     if (flags & PTHREADPOOL_FLAG_DISABLE_DENORMALS) {
       saved_fpu_state = get_fpu_state();

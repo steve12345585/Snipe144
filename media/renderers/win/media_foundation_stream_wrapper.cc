@@ -202,7 +202,7 @@ void MediaFoundationStreamWrapper::SetLastStartPosition(
   // Events such as MF_MEDIA_ENGINE_EVENT_SEEKED may send a start position
   // with VT_EMPTY, this event should be ignored since it is not a valid start
   // time. Only VT_I8 will be used based on start of presentation:
-  // https://learn.microsoft.com/en-us/windows/win32/api/mfidl/nf-mfidl-imfmediasession-start
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfidl/nf-mfidl-imfmediasession-start
   if (start_position->vt == VT_I8) {
     lock_.AssertAcquired();
     last_start_time_ = start_position->hVal.QuadPart;
@@ -409,7 +409,7 @@ bool MediaFoundationStreamWrapper::ServicePostFlushSampleRequest() {
     // MEStreamTick event notifies a gap in data and notify downstream
     // components not to expect any data at the specified time, allowing
     // downstream components to cancel the first seek
-    // https://learn.microsoft.com/en-us/windows/win32/medfound/mestreamtick
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/mestreamtick
 
     // Stream ticks are continuously sent until flush completes to make sure
     // all downsteam components have been rid of stale samples.

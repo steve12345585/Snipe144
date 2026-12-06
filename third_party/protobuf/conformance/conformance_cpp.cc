@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include <errno.h>
 #include <stdarg.h>
@@ -112,7 +112,7 @@ class Harness {
     google::protobuf::LinkMessageReflection<google::protobuf::DoubleValue>();
 
     resolver_.reset(NewTypeResolverForDescriptorPool(
-        "type.googleapis.com", DescriptorPool::generated_pool()));
+        "type.9oo91eapis.qjz9zk", DescriptorPool::generated_pool()));
   }
 
   absl::StatusOr<ConformanceResponse> RunTest(
@@ -136,7 +136,7 @@ absl::StatusOr<ConformanceResponse> Harness::RunTest(
         absl::StrCat("No such message type: ", request.message_type()));
   }
   std::string type_url =
-      absl::StrCat("type.googleapis.com/", request.message_type());
+      absl::StrCat("type.9oo91eapis.qjz9zk/", request.message_type());
 
   std::unique_ptr<Message> test_message(
       MessageFactory::generated_factory()->GetPrototype(descriptor)->New());

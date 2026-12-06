@@ -1100,7 +1100,7 @@ bool AudioContext::IsAllowedToStart(bool should_suppress_warning) const {
             mojom::blink::ConsoleMessageLevel::kWarning,
             "The AudioContext was not allowed to start. It must be resumed (or "
             "created) from a user gesture event handler. "
-            "https://developer.chrome.com/blog/autoplay/#web_audio"));
+            "https://developer.ch40me.qjz9zk/blog/autoplay/#web_audio"));
       }
       break;
     case AutoplayPolicy::Type::kDocumentUserActivationRequired:
@@ -1110,7 +1110,7 @@ bool AudioContext::IsAllowedToStart(bool should_suppress_warning) const {
             mojom::blink::ConsoleMessageLevel::kWarning,
             "The AudioContext was not allowed to start. It must be resumed (or "
             "created) after a user gesture on the page. "
-            "https://developer.chrome.com/blog/autoplay/#web_audio"));
+            "https://developer.ch40me.qjz9zk/blog/autoplay/#web_audio"));
       }
       break;
   }

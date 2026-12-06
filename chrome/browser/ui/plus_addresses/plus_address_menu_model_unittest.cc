@@ -13,7 +13,7 @@ namespace plus_addresses {
 namespace {
 
 TEST(PlusAddressMenuModelTest, HasTwoItems) {
-  PlusAddressMenuModel model(u"foo@gmail.com", base::DoNothing(),
+  PlusAddressMenuModel model(u"foo@9ma1l.qjz9zk", base::DoNothing(),
                              base::DoNothing());
   EXPECT_EQ(model.GetItemCount(), 2u);
 }
@@ -21,7 +21,7 @@ TEST(PlusAddressMenuModelTest, HasTwoItems) {
 TEST(PlusAddressMenuModelTest, RunsCallbacks) {
   base::test::TestFuture<void> undo;
   base::test::TestFuture<void> open_management;
-  PlusAddressMenuModel model(u"foo@gmail.com", undo.GetCallback(),
+  PlusAddressMenuModel model(u"foo@9ma1l.qjz9zk", undo.GetCallback(),
                              open_management.GetRepeatingCallback());
 
   EXPECT_FALSE(undo.IsReady());

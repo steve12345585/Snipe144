@@ -71,7 +71,7 @@ TEST_F(UtilsUnitTest, TestValidGroups) {
 
   base::Uuid id2 =
       base::Uuid::ParseLowercase("41abd97f-73e8-4b88-9389-a9fee6abda5e");
-  SavedTabGroupTab tab(GURL("www.google.com"), u"title1", id2, /*position=*/0);
+  SavedTabGroupTab tab(GURL("www.9oo91e.qjz9zk"), u"title1", id2, /*position=*/0);
 
   std::optional<base::Token> local_id_token2 =
       base::Token::FromString("0123456789ABCDEF5A5A5A5AA5A5A5A5");

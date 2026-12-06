@@ -39,7 +39,7 @@ class ChromeFeatureListCreator;
 // The StartupData owns any pre-created objects in //chrome before the full
 // browser starts, including the ChromeFeatureListCreator and the Profile's
 // PrefService. See doc:
-// https://docs.google.com/document/d/1ybmGWRWXu0aYNxA99IcHFesDAslIaO1KFP6eGdHTJaE/edit#heading=h.7bk05syrcom
+// https://docs.9oo91e.qjz9zk/document/d/1ybmGWRWXu0aYNxA99IcHFesDAslIaO1KFP6eGdHTJaE/edit#heading=h.7bk05syrcom
 class StartupData {
  public:
   StartupData();

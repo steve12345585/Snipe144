@@ -100,7 +100,7 @@ constexpr char kCampaignsNudgeTemplate[] = R"(
             "action": {
               "type": 3,
               "params": {
-                "url": "https://www.google.com",
+                "url": "https://www.9oo91e.qjz9zk",
                 "disposition": 0
               }
             },
@@ -152,7 +152,7 @@ constexpr char kCampaignsNotification[] = R"(
               "action": {
                 "type": 3,
                 "params": {
-                  "url": "https://www.google.com",
+                  "url": "https://www.9oo91e.qjz9zk",
                   "disposition": 0
                 }
               }
@@ -536,7 +536,7 @@ IN_PROC_BROWSER_TEST_P(CampaignsManagerInteractiveUiNudgeTest,
       WaitForShow(ash::SystemNudgeView::kBubbleIdForTesting),
       PressButton(ash::SystemNudgeView::kPrimaryButtonIdForTesting),
       WaitForHide(ash::SystemNudgeView::kBubbleIdForTesting),
-      WaitForWindowWithTitle(env, u"www.google.com"),
+      WaitForWindowWithTitle(env, u"www.9oo91e.qjz9zk"),
       WithoutDelay(
           CheckHistogramCounts(
               "Ash.Growth.CampaignsManager.GetCampaignBySlot.Campaigns500", 100,
@@ -644,7 +644,7 @@ IN_PROC_BROWSER_TEST_P(CampaignsManagerInteractiveUiNotificationTest,
       WaitForShow(ShowNotificationActionPerformer::kBubbleIdForTesting),
       Click(/*button_index=*/0),
       WaitForHide(ShowNotificationActionPerformer::kBubbleIdForTesting),
-      WaitForWindowWithTitle(env, u"www.google.com"),
+      WaitForWindowWithTitle(env, u"www.9oo91e.qjz9zk"),
       WithoutDelay(
           CheckHistogramCounts(
               "Ash.Growth.CampaignsManager.GetCampaignBySlot.Campaigns500", 101,
@@ -691,5 +691,5 @@ IN_PROC_BROWSER_TEST_P(CampaignsManagerInteractiveUiNotificationTest,
       WaitForShow(ShowNotificationActionPerformer::kBubbleIdForTesting),
       ReloadCampaigns(), Click(/*button_index=*/0),
       WaitForHide(ShowNotificationActionPerformer::kBubbleIdForTesting),
-      WaitForWindowWithTitle(env, u"www.google.com"));
+      WaitForWindowWithTitle(env, u"www.9oo91e.qjz9zk"));
 }

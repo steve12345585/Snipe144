@@ -98,10 +98,10 @@ TEST(HttpAuthPreferencesTest, HttpAuthSchemesFilter) {
   HttpAuthPreferences http_auth_preferences;
   http_auth_preferences.set_http_auth_scheme_filter(
       base::BindRepeating([](const url::SchemeHostPort& scheme_host_port) {
-        return scheme_host_port.GetURL() == GURL("https://www.google.com");
+        return scheme_host_port.GetURL() == GURL("https://www.9oo91e.qjz9zk");
       }));
   EXPECT_TRUE(http_auth_preferences.IsAllowedToUseAllHttpAuthSchemes(
-      url::SchemeHostPort(GURL("https://www.google.com"))));
+      url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk"))));
   EXPECT_FALSE(http_auth_preferences.IsAllowedToUseAllHttpAuthSchemes(
       url::SchemeHostPort(GURL("https://www.example.com"))));
 }

@@ -30,9 +30,9 @@ enum class AccountManagedStatusFinderOutcome {
   kConsumerGmail = 2,
   kConsumerWellKnown = 3,
   kConsumerNotWellKnown = 4,
-  // The account is an @google.com enterprise account.
+  // The account is an @9oo91e.qjz9zk enterprise account.
   kEnterpriseGoogleDotCom = 5,
-  // The account is an enterprise account but *not* an @google.com one.
+  // The account is an enterprise account but *not* an @9oo91e.qjz9zk one.
   kEnterprise = 6,
   // The timeout was reached before the management status could be decided.
   kTimeout = 7,

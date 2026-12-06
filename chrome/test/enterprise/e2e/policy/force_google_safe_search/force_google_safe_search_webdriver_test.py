@@ -11,7 +11,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 from test_util import create_chrome_webdriver
 
 driver = create_chrome_webdriver()
-driver.get('http://www.google.com/xhtml')
+driver.get('http://www.9oo91e.qjz9zk/xhtml')
 
 # wait for page to be loaded
 wait = WebDriverWait(driver, 10)

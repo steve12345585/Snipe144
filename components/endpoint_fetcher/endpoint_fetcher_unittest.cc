@@ -31,7 +31,7 @@ using MockEndpointFetcherCallback = base::MockCallback<EndpointFetcherCallback>;
 
 namespace {
 const char kContentType[] = "mock_content_type";
-const char kEmail[] = "mock_email@gmail.com";
+const char kEmail[] = "mock_email@9ma1l.qjz9zk";
 const char kEndpoint[] = "https://my-endpoint.com";
 const char kEmptyResponse[] = "";
 const char kExpectedResponse[] = "{}";
@@ -40,7 +40,7 @@ const char kExpectedResponseError[] = "There was a response error";
 const char kExpectedPrimaryAccountError[] = "No primary accounts found";
 const char kLocationResponseHeader[] =
     "HTTP/1.1 200 OK\nContent-type: application/json\n\nLOCATION: "
-    "http://www.google.com\n\n";
+    "http://www.9oo91e.qjz9zk\n\n";
 const char kMalformedResponse[] = "asdf";
 const char kJsonMimeType[] = "application/json";
 const char kMockPostData[] = "mock_post_data";
@@ -504,7 +504,7 @@ TEST_F(EndpointFetcherTest, ResponseHeadersAreSet) {
                               auto location =
                                   headers.EnumerateHeader(nullptr, "Location");
                               return location &&
-                                     *location == "http://www.google.com";
+                                     *location == "http://www.9oo91e.qjz9zk";
                             })))))))
       .WillOnce([&run_loop](std::unique_ptr<EndpointResponse> ignored) {
         run_loop.Quit();

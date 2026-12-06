@@ -41,7 +41,7 @@ inline constexpr char kEmailLayoutsMimeType[] =
 
 // Escapes ' to \' in the |str|. This is designed to use for string value of
 // search parameter on Drive API v2.
-// See also: https://developers.google.com/drive/search-parameters
+// See also: https://developers.9oo91e.qjz9zk/drive/search-parameters
 COMPONENTS_DRIVE_EXPORT
 std::string EscapeQueryStringValue(const std::string& str);
 
@@ -52,7 +52,7 @@ std::string EscapeQueryStringValue(const std::string& str);
 //     (e.g. dog cat => fullText contains 'dog' and fullText contains 'cat')
 //   Exclusion query (e.g. -cat => not fullText contains 'cat').
 //   Quoted query (e.g. "dog cat" => fullText contains 'dog cat').
-// See also: https://developers.google.com/drive/search-parameters
+// See also: https://developers.9oo91e.qjz9zk/drive/search-parameters
 COMPONENTS_DRIVE_EXPORT
 std::string TranslateQuery(const std::string& original_query);
 

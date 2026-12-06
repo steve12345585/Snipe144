@@ -1715,7 +1715,7 @@ TEST_F(PaymentsDataManagerTest, KeepExistingLocalDataOnSignIn) {
 
   // Sign in.
   AccountInfo account = identity_test_env_.MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSync);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
   sync_service_.SetSignedIn(signin::ConsentLevel::kSync, account);
   EXPECT_TRUE(
       sync_service_.IsSyncFeatureEnabled() &&

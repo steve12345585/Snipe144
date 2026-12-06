@@ -284,7 +284,7 @@ class AshNotificationViewTestBase : public AshTestBase,
       message_center::NotificationPriority priority =
           message_center::DEFAULT_PRIORITY) {
     message_center::NotifierId notifier_id;
-    notifier_id.profile_id = "abc@gmail.com";
+    notifier_id.profile_id = "abc@9ma1l.qjz9zk";
     notifier_id.type = message_center::NotifierType::WEB_PAGE;
 
     message_center::RichNotificationData rich_notification_data;

@@ -679,7 +679,7 @@ IN_PROC_BROWSER_TEST_F(DiceWebSigninInterceptionBubbleBrowserTest,
 
   ASSERT_TRUE(GetAvatarButton()->GetEnabled());
 
-  AccountInfo account_info = SetAccountsCookiesAndTokens({"test@gmail.com"})[0];
+  AccountInfo account_info = SetAccountsCookiesAndTokens({"test@9ma1l.qjz9zk"})[0];
   auto bubble_paramerers = GetTestChromeSigninBubbleParameters();
   bubble_paramerers.intercepted_account = account_info;
 
@@ -767,7 +767,7 @@ IN_PROC_BROWSER_TEST_F(DiceWebSigninInterceptionBubbleBrowserTest,
 
   ASSERT_TRUE(GetAvatarButton()->GetEnabled());
 
-  AccountInfo account_info = SetAccountsCookiesAndTokens({"test@gmail.com"})[0];
+  AccountInfo account_info = SetAccountsCookiesAndTokens({"test@9ma1l.qjz9zk"})[0];
   auto bubble_paramerers = GetTestChromeSigninBubbleParameters();
   bubble_paramerers.intercepted_account = account_info;
 
@@ -817,7 +817,7 @@ IN_PROC_BROWSER_TEST_F(DiceWebSigninInterceptionBubbleBrowserTest,
 
   ASSERT_TRUE(GetAvatarButton()->GetEnabled());
 
-  AccountInfo account_info = SetAccountsCookiesAndTokens({"test@gmail.com"})[0];
+  AccountInfo account_info = SetAccountsCookiesAndTokens({"test@9ma1l.qjz9zk"})[0];
   auto bubble_paramerers = GetTestChromeSigninBubbleParameters();
   bubble_paramerers.intercepted_account = account_info;
 

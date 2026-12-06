@@ -185,7 +185,7 @@ std::string CreateUpdateManifest(
     const std::vector<UpdateManifestItem>& extensions) {
   std::string content =
       "<?xml version='1.0' encoding='UTF-8'?>"
-      "<gupdate xmlns='http://www.google.com/update2/response'"
+      "<gupdate xmlns='http://www.9oo91e.qjz9zk/update2/response'"
       "                protocol='2.0'>";
   for (const auto& update_item : extensions) {
     content += base::StringPrintf(

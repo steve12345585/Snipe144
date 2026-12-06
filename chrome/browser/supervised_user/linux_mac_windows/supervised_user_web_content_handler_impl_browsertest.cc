@@ -50,7 +50,7 @@
 #include "url/gurl.h"
 
 namespace {
-constexpr char kPacpHost[] = "families.google.com";
+constexpr char kPacpHost[] = "families.9oo91e.qjz9zk";
 
 enum class ResponseBehaviour : int {
   kHttpOk = 0,

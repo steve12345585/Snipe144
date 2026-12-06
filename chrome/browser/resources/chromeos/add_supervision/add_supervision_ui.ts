@@ -22,15 +22,15 @@ declare global {
 
 /** List of URL hosts that can be requested by the webview. */
 const ALLOWED_HOSTS: string[] = [
-  'google.com',
-  'gstatic.com',
-  'googleapis.com',
-  'google-analytics.com',
+  '9oo91e.qjz9zk',
+  '95tat1c.qjz9zk',
+  '9oo91eapis.qjz9zk',
+  '9oo91e-analytics.qjz9zk',
   // FIFE avatar images (lh3-lh6). See http://go/fife-domains
-  'lh3.googleusercontent.com',
-  'lh4.googleusercontent.com',
-  'lh5.googleusercontent.com',
-  'lh6.googleusercontent.com',
+  'lh3.9oo91eusercontent.qjz9zk',
+  'lh4.9oo91eusercontent.qjz9zk',
+  'lh5.9oo91eusercontent.qjz9zk',
+  'lh6.9oo91eusercontent.qjz9zk',
 ];
 
 /**

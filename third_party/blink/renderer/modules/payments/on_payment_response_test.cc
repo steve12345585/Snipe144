@@ -528,7 +528,7 @@ TEST(OnPaymentResponseTest, CanRequestEmail) {
       BuildPaymentDetailsInitForTest(), options, ASSERT_NO_EXCEPTION);
   payments::mojom::blink::PaymentResponsePtr response =
       BuildPaymentResponseForTest();
-  response->payer->email = "abc@gmail.com";
+  response->payer->email = "abc@9ma1l.qjz9zk";
 
   LocalFrame::NotifyUserActivation(
       &scope.GetFrame(), mojom::UserActivationNotificationType::kTest);
@@ -540,7 +540,7 @@ TEST(OnPaymentResponseTest, CanRequestEmail) {
       ->OnPaymentResponse(std::move(response));
 
   scope.PerformMicrotaskCheckpoint();
-  EXPECT_EQ("abc@gmail.com", response_function->Response()->payerEmail());
+  EXPECT_EQ("abc@9ma1l.qjz9zk", response_function->Response()->payerEmail());
 }
 
 // If the merchant requests a phone number, the resolved show() promise should

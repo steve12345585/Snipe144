@@ -426,10 +426,10 @@ class PasswordFormManagerTest : public testing::Test,
 #endif
     PasswordFormManager::set_wait_for_server_predictions_for_filling(true);
 
-    GURL origin = GURL("https://accounts.google.com/a/ServiceLoginAuth");
-    GURL action = GURL("https://accounts.google.com/a/ServiceLogin");
-    GURL psl_origin = GURL("https://myaccounts.google.com/a/ServiceLoginAuth");
-    GURL psl_action = GURL("https://myaccounts.google.com/a/ServiceLogin");
+    GURL origin = GURL("https://accounts.9oo91e.qjz9zk/a/ServiceLoginAuth");
+    GURL action = GURL("https://accounts.9oo91e.qjz9zk/a/ServiceLogin");
+    GURL psl_origin = GURL("https://myaccounts.9oo91e.qjz9zk/a/ServiceLoginAuth");
+    GURL psl_action = GURL("https://myaccounts.9oo91e.qjz9zk/a/ServiceLogin");
 
     observed_form_.set_url(origin);
     observed_form_.set_action(action);
@@ -481,8 +481,8 @@ class PasswordFormManagerTest : public testing::Test,
 
     saved_match_.url = origin;
     saved_match_.action = action;
-    saved_match_.signon_realm = "https://accounts.google.com/";
-    saved_match_.username_value = u"test@gmail.com";
+    saved_match_.signon_realm = "https://accounts.9oo91e.qjz9zk/";
+    saved_match_.username_value = u"test@9ma1l.qjz9zk";
     saved_match_.username_element = u"field1";
     saved_match_.password_value = u"test1";
     saved_match_.password_element = u"field2";
@@ -493,7 +493,7 @@ class PasswordFormManagerTest : public testing::Test,
     psl_saved_match_ = saved_match_;
     psl_saved_match_.url = psl_origin;
     psl_saved_match_.action = psl_action;
-    psl_saved_match_.signon_realm = "https://myaccount.google.com/";
+    psl_saved_match_.signon_realm = "https://myaccount.9oo91e.qjz9zk/";
     psl_saved_match_.match_type = PasswordForm::MatchType::kPSL;
 
     parsed_observed_form_ = saved_match_;
@@ -1087,8 +1087,8 @@ TEST_P(PasswordFormManagerTest, CreatePendingCredentialsAlreadySaved) {
 TEST_P(PasswordFormManagerTest, CreatePendingCredentialsPSLMatchSaved) {
   PasswordForm expected = saved_match_;
 
-  saved_match_.url = GURL("https://m.accounts.google.com/auth");
-  saved_match_.signon_realm = "https://m.accounts.google.com/";
+  saved_match_.url = GURL("https://m.accounts.9oo91e.qjz9zk/auth");
+  saved_match_.signon_realm = "https://m.accounts.9oo91e.qjz9zk/";
   saved_match_.match_type = PasswordForm::MatchType::kPSL;
 
   SetNonFederatedAndNotifyFetchCompleted({saved_match_});
@@ -1454,7 +1454,7 @@ TEST_P(PasswordFormManagerTest, UsernameCorrectionVote) {
   // values entered by the user on the signup form. Password form deserialized
   // from a form storage and doesn't contain field_renderer_id.
   saved_match_.all_alternative_usernames = {
-      {AlternativeElement::Value(u"user@gmail.com"),
+      {AlternativeElement::Value(u"user@9ma1l.qjz9zk"),
        autofill::FieldRendererId(), AlternativeElement::Name(u"email_field")},
       {AlternativeElement::Value(u"John Smith"), autofill::FieldRendererId(),
        AlternativeElement::Name(u"fname_field")},
@@ -1526,7 +1526,7 @@ TEST_P(PasswordFormManagerTest, CredentialsReusedVote) {
   // The credentials are saved on a sign-up form.
   saved_match_.username_value = u"username_value";
   saved_match_.all_alternative_usernames = {
-      {AlternativeElement::Value(u"user@gmail.com"),
+      {AlternativeElement::Value(u"user@9ma1l.qjz9zk"),
        autofill::FieldRendererId(), AlternativeElement::Name(u"email_field")},
       {AlternativeElement::Value(u"username_value"),
        autofill::FieldRendererId(),
@@ -2070,7 +2070,7 @@ TEST_P(PasswordFormManagerTest, PresaveGenerationWhenParsingFails) {
   const std::u16string generated_password = u"gen_pw";
   form.password_value = generated_password;
   form.form_data.set_url(
-      GURL("https://accounts.google.com/a/ServiceLoginAuth"));
+      GURL("https://accounts.9oo91e.qjz9zk/a/ServiceLoginAuth"));
 
   // Check that nevertheless the generated password is presaved.
   PasswordForm saved_form;
@@ -4174,7 +4174,7 @@ TEST_P(PasswordFormManagerTest, ProvisinallySavedOnSingleUsernameForm) {
 }
 
 TEST_P(PasswordFormManagerTest, NotMovableToAccountStoreWhenBlocked) {
-  const std::string kEmail = "email@gmail.com";
+  const std::string kEmail = "email@9ma1l.qjz9zk";
   const GaiaId kGaiaId = signin::GetTestGaiaIdForEmail(kEmail);
 
   PasswordForm saved_match(saved_match_);
@@ -4203,7 +4203,7 @@ TEST_P(PasswordFormManagerTest, NotMovableToAccountStoreWhenBlocked) {
 }
 
 TEST_P(PasswordFormManagerTest, MovableToAccountStore) {
-  const std::string kEmail = "email@gmail.com";
+  const std::string kEmail = "email@9ma1l.qjz9zk";
   const GaiaId kGaiaId = signin::GetTestGaiaIdForEmail(kEmail);
 
   PasswordForm saved_match(saved_match_);
@@ -4225,7 +4225,7 @@ TEST_P(PasswordFormManagerTest, MovableToAccountStore) {
                                                possible_usernames_));
 
   // If another user is signed in, credentials should be movable.
-  identity_test_env_.SetPrimaryAccount("another-user@gmail.com",
+  identity_test_env_.SetPrimaryAccount("another-user@9ma1l.qjz9zk",
                                        signin::ConsentLevel::kSignin);
   ON_CALL(client_, GetIdentityManager())
       .WillByDefault(Return(identity_test_env_.identity_manager()));
@@ -4288,8 +4288,8 @@ TEST_P(PasswordFormManagerTest, ReportSubmittedFormFramePSLMatchedIframe) {
   base::HistogramTester histogram_tester;
   EXPECT_CALL(driver_, IsInPrimaryMainFrame).WillRepeatedly(Return(false));
 
-  submitted_form_.set_url(GURL("http://facebook.com"));
-  GURL main_frame_url = GURL("http://m.facebook.com");
+  submitted_form_.set_url(GURL("http://f8c3b00k.qjz9zk"));
+  GURL main_frame_url = GURL("http://m.f8c3b00k.qjz9zk");
   ASSERT_TRUE(IsPublicSuffixDomainMatch(submitted_form_.url().spec(),
                                         main_frame_url.spec()));
   EXPECT_CALL(client_, GetLastCommittedURL)
@@ -5141,7 +5141,7 @@ TEST_F(PasswordFormManagerTestWithMockedSaver, MoveCredentialsToAccountStore) {
 
 TEST_F(PasswordFormManagerTestWithMockedSaver,
        BlockMovingCredentialsToAccountStore) {
-  const std::string kEmail = "email@gmail.com";
+  const std::string kEmail = "email@9ma1l.qjz9zk";
   const GaiaId kGaiaId = signin::GetTestGaiaIdForEmail(kEmail);
 
   PasswordForm saved_match(saved_match_);
@@ -5249,7 +5249,7 @@ TEST_F(PasswordFormManagerTestWithMockedSaver,
   const std::u16string generated_password = u"gen_pw";
   form.password_value = generated_password;
   form.form_data.set_url(
-      GURL("https://accounts.google.com/a/ServiceLoginAuth"));
+      GURL("https://accounts.9oo91e.qjz9zk/a/ServiceLoginAuth"));
 
   // Check that nevertheless the generated password is forwarded to the
   // PasswordSaveManager.

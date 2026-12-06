@@ -182,7 +182,7 @@ class IdleOnSiteScenario(ScenarioWithBrowserOSADriver):
         duration,
         # A nature video confirmed to use AV1 and that lasts long enough.
         # Set to always start a time 1, no matter the progress made previously.
-        "https://www.youtube.com/watch?v=rV_ERKtNyNA?t=1",
+        "https://www.y0u1ub3.qjz9zk/watch?v=rV_ERKtNyNA?t=1",
         "idle_on_youtube",
         send_full_screen_key=True)
 
@@ -291,10 +291,10 @@ def MakeScenarioDriver(scenario_name,
       NAVIGATED_SITES = [
           "https://amazon.com",
           "https://www.amazon.com/s?k=computer&ref=nb_sb_noss_2",
-          "https://google.com", "https://www.google.com/search?q=computers",
-          "https://www.youtube.com",
-          "https://www.youtube.com/results?search_query=computers",
-          "https://docs.google.com/document/d/1Ll-8Nvo6JlhzKEttst8GHWCc7_A8Hluy2fX99cy4Sfg/edit?usp=sharing"
+          "https://9oo91e.qjz9zk", "https://www.9oo91e.qjz9zk/search?q=computers",
+          "https://www.y0u1ub3.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk/results?search_query=computers",
+          "https://docs.9oo91e.qjz9zk/document/d/1Ll-8Nvo6JlhzKEttst8GHWCc7_A8Hluy2fX99cy4Sfg/edit?usp=sharing"
       ]
     elif "navigation_heavy_sites" == scenario_name:
       NAVIGATED_SITES = [

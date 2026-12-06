@@ -46,8 +46,8 @@ namespace {
 
 const char kOkCertFile[] = "ok_cert.pem";
 
-const char kWWWGoogleHost[] = "www.google.com";
-const char kGoogleHost[] = "google.com";
+const char kWWWGoogleHost[] = "www.9oo91e.qjz9zk";
+const char kGoogleHost[] = "9oo91e.qjz9zk";
 const char kExampleHost[] = "example.com";
 
 const uint64_t kDeltaOneDayInSeconds = UINT64_C(86400);
@@ -326,24 +326,24 @@ IN_PROC_BROWSER_TEST_F(StatefulSSLHostStateDelegateTest,
   content::SSLHostStateDelegate* state = profile->GetSSLHostStateDelegate();
 
   EXPECT_FALSE(state->DidHostRunInsecureContent(
-      "www.google.com", content::SSLHostStateDelegate::MIXED_CONTENT));
+      "www.9oo91e.qjz9zk", content::SSLHostStateDelegate::MIXED_CONTENT));
   EXPECT_FALSE(state->DidHostRunInsecureContent(
       "example.com", content::SSLHostStateDelegate::MIXED_CONTENT));
   EXPECT_FALSE(state->DidHostRunInsecureContent(
-      "www.google.com", content::SSLHostStateDelegate::CERT_ERRORS_CONTENT));
+      "www.9oo91e.qjz9zk", content::SSLHostStateDelegate::CERT_ERRORS_CONTENT));
   EXPECT_FALSE(state->DidHostRunInsecureContent(
       "example.com", content::SSLHostStateDelegate::CERT_ERRORS_CONTENT));
 
   // Mark a site as MIXED_CONTENT and check that only that host/child id
   // is affected, and only for MIXED_CONTENT (not for
   // CERT_ERRORS_CONTENT);
-  state->HostRanInsecureContent("www.google.com",
+  state->HostRanInsecureContent("www.9oo91e.qjz9zk",
                                 content::SSLHostStateDelegate::MIXED_CONTENT);
 
   EXPECT_TRUE(state->DidHostRunInsecureContent(
-      "www.google.com", content::SSLHostStateDelegate::MIXED_CONTENT));
+      "www.9oo91e.qjz9zk", content::SSLHostStateDelegate::MIXED_CONTENT));
   EXPECT_FALSE(state->DidHostRunInsecureContent(
-      "www.google.com", content::SSLHostStateDelegate::CERT_ERRORS_CONTENT));
+      "www.9oo91e.qjz9zk", content::SSLHostStateDelegate::CERT_ERRORS_CONTENT));
   EXPECT_FALSE(state->DidHostRunInsecureContent(
       "example.com", content::SSLHostStateDelegate::MIXED_CONTENT));
 
@@ -354,7 +354,7 @@ IN_PROC_BROWSER_TEST_F(StatefulSSLHostStateDelegateTest,
                                 content::SSLHostStateDelegate::MIXED_CONTENT);
 
   EXPECT_TRUE(state->DidHostRunInsecureContent(
-      "www.google.com", content::SSLHostStateDelegate::MIXED_CONTENT));
+      "www.9oo91e.qjz9zk", content::SSLHostStateDelegate::MIXED_CONTENT));
   EXPECT_TRUE(state->DidHostRunInsecureContent(
       "example.com", content::SSLHostStateDelegate::MIXED_CONTENT));
   EXPECT_FALSE(state->DidHostRunInsecureContent(
@@ -365,9 +365,9 @@ IN_PROC_BROWSER_TEST_F(StatefulSSLHostStateDelegateTest,
       "example.com", content::SSLHostStateDelegate::CERT_ERRORS_CONTENT);
 
   EXPECT_TRUE(state->DidHostRunInsecureContent(
-      "www.google.com", content::SSLHostStateDelegate::MIXED_CONTENT));
+      "www.9oo91e.qjz9zk", content::SSLHostStateDelegate::MIXED_CONTENT));
   EXPECT_FALSE(state->DidHostRunInsecureContent(
-      "www.google.com", content::SSLHostStateDelegate::CERT_ERRORS_CONTENT));
+      "www.9oo91e.qjz9zk", content::SSLHostStateDelegate::CERT_ERRORS_CONTENT));
   EXPECT_TRUE(state->DidHostRunInsecureContent(
       "example.com", content::SSLHostStateDelegate::MIXED_CONTENT));
   EXPECT_TRUE(state->DidHostRunInsecureContent(

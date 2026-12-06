@@ -52,7 +52,7 @@ void NotificationsEngagementServiceTest::SetUp() {
 TEST_F(NotificationsEngagementServiceTest,
        NotificationsEngagementContentSetting) {
   auto hosts = std::to_array<GURL>(
-      {GURL("https://google.com/"), GURL("https://www.youtube.com/")});
+      {GURL("https://9oo91e.qjz9zk/"), GURL("https://www.y0u1ub3.qjz9zk/")});
 
   // Otherwise the test time and the service time will be out of sync and cause
   // the tests to fail.
@@ -135,8 +135,8 @@ TEST_F(NotificationsEngagementServiceTest,
 
 TEST_F(NotificationsEngagementServiceTest,
        RecordNotificationDisplayedAndInteraction) {
-  GURL url1("https://www.google.com/");
-  GURL url2("https://www.youtube.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("https://www.y0u1ub3.qjz9zk/");
   GURL url3("https://www.permissions.site.com/");
 
   HostContentSettingsMap* host_content_settings_map =
@@ -338,7 +338,7 @@ TEST_F(NotificationsEngagementServiceTest,
 }
 
 TEST_F(NotificationsEngagementServiceTest, EraseStaleEntries) {
-  GURL url("https://www.google.com/");
+  GURL url("https://www.9oo91e.qjz9zk/");
 
   // Test that only entries older than 30 days are deleted.
   task_environment_.FastForwardBy(base::Days(10950));

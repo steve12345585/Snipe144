@@ -279,7 +279,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_AUTOFILL_CREDIT_CARD_BENEFIT_IPH_BUBBLE_LABEL_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-          .SetMetadata(125, "alexandertekle@google.com",
+          .SetMetadata(125, "alexandertekle@9oo91e.qjz9zk",
                        "Triggered after a credit card benefit is displayed for "
                        "the first time.")));
 
@@ -292,7 +292,7 @@ void MaybeRegisterChromeFeaturePromos(
                     autofill::PopupViewViews::kAutofillSuggestionElementId,
                     IDS_AUTOFILL_IPH_EXTERNAL_ACCOUNT_PROFILE_SUGGESTION)
                     .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-                    .SetMetadata(115, "vykochko@chromium.org",
+                    .SetMetadata(115, "vykochko@ch40m1um.qjz9zk",
                                  "Triggered after autofill popup appears.")));
 
   // TODO(crbug.com/397940269): Check if
@@ -310,7 +310,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
           .SetBubbleTitleText(
               IDS_AUTOFILL_IPH_HOME_AND_WORK_ACCOUNT_PROFILE_SUGGESTION_TITLE)
-          .SetMetadata(136, "vidhanj@google.com",
+          .SetMetadata(136, "vidhanj@9oo91e.qjz9zk",
                        "Triggered after a home/work suggestion is available to "
                        "user for filling")));
 
@@ -326,7 +326,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleTitleText(
               IDS_AUTOFILL_IPH_ACCOUNT_NAME_EMAIL_SUGGESTION_TITLE)
           .SetMetadata(
-              143, "sygiet@google.com",
+              143, "sygiet@9oo91e.qjz9zk",
               "Triggered after a name and email suggestion is available to "
               "user for filling")));
 
@@ -354,7 +354,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleTitleText(IDS_AUTOFILL_AI_OPT_IN_IPH_TITLE)
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .AddPreconditionExemption(kUserNotActivePrecondition)
-          .SetMetadata(136, "brunobraga@google.com",
+          .SetMetadata(136, "brunobraga@9oo91e.qjz9zk",
                        "Displayed on input fields that are eligible for "
                        "AutofillAI. These can be input fields on any website "
                        "as long as the field has AutofillAI predictions. "
@@ -371,7 +371,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleTitleText(IDS_AUTOFILL_AI_VALUABLES_IPH_TITLE)
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
           .SetMetadata(
-              143, "vizcay@google.com",
+              143, "vizcay@9oo91e.qjz9zk",
               "Triggered after Wallet autofill suggestions are shown.")));
 
   // kIPHAutofillVirtualCardCVCSuggestionFeature:
@@ -383,7 +383,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_AUTOFILL_VIRTUAL_CARD_STANDALONE_CVC_SUGGESTION_IPH_BUBBLE_LABEL_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-          .SetMetadata(118, "alexandertekle@google.com",
+          .SetMetadata(118, "alexandertekle@9oo91e.qjz9zk",
                        "Triggered after autofill popup appears.")));
 
   // kIPHAutofillVirtualCardSuggestionFeature:
@@ -393,7 +393,7 @@ void MaybeRegisterChromeFeaturePromos(
           autofill::PopupViewViews::kAutofillCreditCardSuggestionEntryElementId,
           IDS_AUTOFILL_VIRTUAL_CARD_SUGGESTION_IPH_BUBBLE_LABEL)
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-          .SetMetadata(100, "siyua@chromium.org",
+          .SetMetadata(100, "siyua@ch40m1um.qjz9zk",
                        "Triggered after autofill popup appears.")));
 
   bool bnpl_second_line_string_experiment_enabled =
@@ -414,7 +414,7 @@ void MaybeRegisterChromeFeaturePromos(
               : IDS_AUTOFILL_CARD_BNPL_AFFIRM_OR_ZIP_SUGGESTION_IPH_BUBBLE_LABEL_DESKTOP_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-          .SetMetadata(137, "yiwenqian@google.com",
+          .SetMetadata(137, "yiwenqian@9oo91e.qjz9zk",
                        "Triggered when users see the BNPL chip. Used when the "
                        "possible available BNPL issuers are Affirm and Zip.")));
 
@@ -434,7 +434,7 @@ void MaybeRegisterChromeFeaturePromos(
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
           .SetMetadata(
-              139, "wilsonlow@google.com",
+              139, "wilsonlow@9oo91e.qjz9zk",
               "Triggered when users see the BNPL chip. Used when the possible "
               "available BNPL issuers are Affirm, Zip, and Klarna.")));
 
@@ -447,7 +447,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_AUTOFILL_CARD_INFO_RETRIEVAL_SUGGESTION_IPH_BUBBLE_LABEL_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-          .SetMetadata(135, "jialihuang@google.com",
+          .SetMetadata(135, "jialihuang@9oo91e.qjz9zk",
                        "Triggered after autofill popup appears for a card "
                        "enrolled in card info retrieval.")));
 
@@ -460,7 +460,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_AUTOFILL_DISABLED_VIRTUAL_CARD_SUGGESTION_IPH_BUBBLE_LABEL_DESKTOP_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-          .SetMetadata(130, "hvs@google.com",
+          .SetMetadata(130, "hvs@9oo91e.qjz9zk",
                        "Triggered after autofill popup appears for disabled "
                        "virtual card.")));
 
@@ -473,7 +473,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_PLUS_ADDRESS_CREATE_SUGGESTION_IPH_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-          .SetMetadata(128, "vidhanj@google.com",
+          .SetMetadata(128, "vidhanj@9oo91e.qjz9zk",
                        "Triggered after create plus address popup appears.")));
 
   // kIPHPlusAddressFirstSaveFeature:
@@ -496,7 +496,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetBubbleTitleText(IDS_PLUS_ADDRESS_FIRST_SAVE_IPH_TITLE)
           .SetMetadata(
-              131, "jkeitel@google.com",
+              131, "jkeitel@9oo91e.qjz9zk",
               "Triggered after first creation of a plus address on Desktop.")));
 
   // TODO(crbug.com/404437008): Update with final IPH strings.
@@ -511,7 +511,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleTitleText(IDS_AUTOFILL_IPH_LOYALTY_CARD_SUGGESTION_TITLE)
           .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
           .SetMetadata(
-              137, "vizcay@google.com",
+              137, "vizcay@9oo91e.qjz9zk",
               "Triggered after loyalty card autofill suggestions are shown.")));
 
   // kIPHDesktopPwaInstallFeature:
@@ -519,7 +519,7 @@ void MaybeRegisterChromeFeaturePromos(
       std::move(FeaturePromoSpecification::CreateForLegacyPromo(
                     &feature_engagement::kIPHDesktopPwaInstallFeature,
                     kInstallPwaElementId, IDS_DESKTOP_PWA_INSTALL_PROMO)
-                    .SetMetadata(89, "phillis@chromium.org",
+                    .SetMetadata(89, "phillis@ch40m1um.qjz9zk",
                                  "Triggered after user navigates to a "
                                  "page with a promotable PWA.")));
 
@@ -573,7 +573,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetCustomActionDismissText(IDS_PROMO_SNOOZE_BUTTON)
           // See: crbug.com/1494923
           .OverrideFocusOnShow(false)
-          .SetMetadata(143, "rsult@google.com",
+          .SetMetadata(143, "rsult@9oo91e.qjz9zk",
                        "Intro for the Customize Chrome Tutorial. Triggered "
                        "upon Chrome Startup for users who have not customized "
                        "Chrome yet or have not interacted with the 'Customize "
@@ -589,7 +589,7 @@ void MaybeRegisterChromeFeaturePromos(
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kBottomRight)
           .SetInAnyContext(true)
-          .SetMetadata(143, "kbajkiewicz@google.com",
+          .SetMetadata(143, "kbajkiewicz@9oo91e.qjz9zk",
                        "Attempts to trigger when user is on NTP to promote "
                        "customization.")));
 
@@ -602,7 +602,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_EXTENSIONS_MENU_IPH_ENTRY_POINT_BODY)
           .SetBubbleTitleText(IDS_EXTENSIONS_MENU_IPH_ENTRY_POINT_TITLE)
           .SetMetadata(
-              117, "emiliapaz@chromium.org",
+              117, "emiliapaz@ch40m1um.qjz9zk",
               "Triggered when an extension already has access permission.")));
 
   // kIPHExtensionsRequestAccessButtonFeature
@@ -613,13 +613,13 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_EXTENSIONS_REQUEST_ACCESS_BUTTON_IPH_ENTRY_POINT_BODY)
           .SetBubbleTitleText(
               IDS_EXTENSIONS_REQUEST_ACCESS_BUTTON_IPH_ENTRY_POINT_TITLE)
-          .SetMetadata(117, "emiliapaz@chromium.org",
+          .SetMetadata(117, "emiliapaz@ch40m1um.qjz9zk",
                        "Triggered when an extension "
                        "requests access permission.")));
 
   // kIPHExtensionsZeroStatePromoFeature
   Metadata iph_extensions_zero_state_promo_feature_metaData(
-      140, "uwyiming@google.com",
+      140, "uwyiming@9oo91e.qjz9zk",
       "Triggered when a user has no "
       "extensions installed.");
   switch (feature_engagement::kIPHExtensionsZeroStatePromoVariantParam.Get()) {
@@ -690,7 +690,7 @@ void MaybeRegisterChromeFeaturePromos(
           // the user; see https://crbug.com/418579754
           .OverrideFocusOnShow(false)
           .SetMetadata(
-              133, "dfried@chromium.org",
+              133, "dfried@ch40m1um.qjz9zk",
               "Attempts to trigger when the user is on a supported page.")));
 
   // kIPHGlicTryItFeature:
@@ -719,7 +719,7 @@ void MaybeRegisterChromeFeaturePromos(
           // the user; see https://crbug.com/418579754
           .OverrideFocusOnShow(false)
           .SetMetadata(
-              142, "dewittj@chromium.org",
+              142, "dewittj@ch40m1um.qjz9zk",
               "Attempts to trigger when the user is on a supported page.")));
 
   // kGlicTrustFirstOnboarding shortcut toast IPH:
@@ -737,7 +737,7 @@ void MaybeRegisterChromeFeaturePromos(
                   feature_engagement::events::kGlicOnboardingCompleted,
                   AdditionalConditions::Constraint::kAtLeast, 1})))
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
-          .SetMetadata(144, "zalmashni@google.com",
+          .SetMetadata(144, "zalmashni@9oo91e.qjz9zk",
                        "Triggered after the Glic side panel is closed or the "
                        "user navigates to a new tab.")));
 
@@ -752,7 +752,7 @@ void MaybeRegisterChromeFeaturePromos(
                   feature_engagement::events::kGlicOnboardingCompleted,
                   AdditionalConditions::Constraint::kAtLeast, 1})))
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
-          .SetMetadata(144, "zalmashni@google.com",
+          .SetMetadata(144, "zalmashni@9oo91e.qjz9zk",
                        "Triggered after the Glic side panel is closed or the "
                        "user navigates to a new tab.")));
 #endif  // BUILDFLAG(ENABLE_GLIC)
@@ -784,7 +784,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_PASSWORDS_SAVE_PRIMING_PROMO_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetMetadata(
-              137, "dfried@chromium.org",
+              137, "dfried@ch40m1um.qjz9zk",
               "Triggered when the user navigates a page with an eligible login "
               "form, and they have no saved passwords.")));
 
@@ -796,7 +796,7 @@ void MaybeRegisterChromeFeaturePromos(
                     IDS_PASSWORDS_SAVE_RECOVERY_PROMO_BODY,
                     IDS_PASSWORDS_SAVE_RECOVERY_PROMO_SCREENREADER,
                     FeaturePromoSpecification::AcceleratorInfo())
-                    .SetMetadata(137, "dfried@chromium.org",
+                    .SetMetadata(137, "dfried@ch40m1um.qjz9zk",
                                  "Triggered when the user logs into a page "
                                  "they have blocklisted")));
 
@@ -808,7 +808,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_PASSWORD_MANAGER_IPH_MANAGEMENT_BUBBLE_AFTER_SAVE,
           IDS_PASSWORD_MANAGER_IPH_MANAGEMENT_BUBBLE_AFTER_SAVE_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
-          .SetMetadata(113, "mamir@chromium.org",
+          .SetMetadata(113, "mamir@ch40m1um.qjz9zk",
                        "Triggered once when user has saved a password.")));
 
   // kIPHPasswordsManagementBubbleDuringSigninFeature:
@@ -839,7 +839,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_PDF_INK_SIGNATURES_IPH_BODY)
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetInAnyContext(true)
-          .SetMetadata(138, "thestig@chromium.org",
+          .SetMetadata(138, "thestig@ch40m1um.qjz9zk",
                        "Triggered when the PDF Viewer opens.")));
 #endif
 
@@ -851,7 +851,7 @@ void MaybeRegisterChromeFeaturePromos(
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kNone)
           .SetBubbleTitleText(IDS_PDF_SEARCHIFY_IPH_TITLE)
-          .SetMetadata(132, "rhalavati@chromium.org",
+          .SetMetadata(132, "rhalavati@ch40m1um.qjz9zk",
                        "Triggered once when user opens a PDF which gets OCRed.")
           .SetAnchorElementFilter(base::BindRepeating(
               [](const ui::ElementTracker::ElementList& elements)
@@ -885,7 +885,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_TUTORIAL_LENS_OVERLAY_HOMEWORK_INTRO_BODY, kLensOverlayTutorialId)
           .SetBubbleIcon(kLightbulbOutlineIcon)
           .SetBubbleTitleText(IDS_TUTORIAL_LENS_OVERLAY_HOMEWORK_INTRO_HEADER)
-          .SetMetadata(131, "nguyenbryan@google.com",
+          .SetMetadata(131, "nguyenbryan@9oo91e.qjz9zk",
                        "Triggered by certain URLs to start the Lens Overlay "
                        "tutorial.")));
 
@@ -909,7 +909,7 @@ void MaybeRegisterChromeFeaturePromos(
                     IDS_POWER_BOOKMARKS_SIDE_PANEL_PROMO_PINNING)
                     .SetHighlightedMenuItem(
                         BookmarkSubMenuModel::kShowBookmarkSidePanelItem)
-                    .SetMetadata(121, "emshack@chromium.org",
+                    .SetMetadata(121, "emshack@ch40m1um.qjz9zk",
                                  "Triggered when a bookmark is added from the "
                                  "bookmark page action in omnibox.")));
 
@@ -958,7 +958,7 @@ void MaybeRegisterChromeFeaturePromos(
               FeaturePromoSpecification::PromoSubtype::kKeyedNotice)
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetReshowPolicy(base::Days(100), /*max_show_count=*/5)
-          .SetMetadata(80, "lyf@chromium.org",
+          .SetMetadata(80, "lyf@ch40m1um.qjz9zk",
                        "Triggered once per-app when is in quiet notification "
                        "mode and a notification is triggered in a PWA.")));
 
@@ -1024,7 +1024,7 @@ void MaybeRegisterChromeFeaturePromos(
           kToolbarAppMenuButtonElementId,
           IDS_READING_MODE_SIDE_PANEL_PROMO_PINNING)
           .SetHighlightedMenuItem(ToolsMenuModel::kReadingModeMenuItem)
-          .SetMetadata(115, "jocelyntran@chromium.org",
+          .SetMetadata(115, "jocelyntran@ch40m1um.qjz9zk",
                        "Triggered to encourage users to try out the reading "
                        "mode feature.")));
 
@@ -1049,7 +1049,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetCustomActionDismissText(IDS_NO_THANKS)
           .SetCustomActionIsDefault(true)
           .SetMetadata(
-              141, "lugli@google.com",
+              141, "lugli@9oo91e.qjz9zk",
               "Triggered when user tried to create split view twice.")));
 
   // kIPHSideBySideTabSwitchFeature:
@@ -1061,7 +1061,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleArrow(HelpBubbleArrow::kNone)
           .SetBubbleIcon(kLightbulbOutlineIcon)
           .SetBubbleTitleText(IDS_SPLIT_VIEW_TAB_SWITCH_ENTRY_IPH_TITLE)
-          .SetMetadata(141, "lugli@google.com",
+          .SetMetadata(141, "lugli@9oo91e.qjz9zk",
                        "Triggered when user swaps between two tabs three times "
                        "quickly.")));
 
@@ -1073,7 +1073,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_SIDE_PANEL_GENERIC_PINNABLE_IPH_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
-          .SetMetadata(121, "corising@chromium.org",
+          .SetMetadata(121, "corising@ch40m1um.qjz9zk",
                        "Triggered when a pinnable side panel is opened.")));
 
   // kIPHSidePanelLensOverlayPinnableFeature:
@@ -1085,7 +1085,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_SIDE_PANEL_LENS_OVERLAY_PINNABLE_IPH_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kRightCenter)
-          .SetMetadata(126, "dfried@chromium.org, jdonnelly@google.com",
+          .SetMetadata(126, "dfried@ch40m1um.qjz9zk, jdonnelly@9oo91e.qjz9zk",
                        "Triggered when a pinnable lens overlay side panel is "
                        "opened.")));
 
@@ -1099,7 +1099,7 @@ void MaybeRegisterChromeFeaturePromos(
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetBubbleIcon(&vector_icons::kCelebrationIcon)
-          .SetMetadata(126, "dfried@chromium.org, jdonnelly@google.com",
+          .SetMetadata(126, "dfried@ch40m1um.qjz9zk, jdonnelly@9oo91e.qjz9zk",
                        "Triggered when the lens overlay side panel is pinned.")
           .SetAnchorElementFilter(base::BindRepeating(
               [](const ui::ElementTracker::ElementList& elements)
@@ -1128,7 +1128,7 @@ void MaybeRegisterChromeFeaturePromos(
             IDS_READING_MODE_OMNIBOX_ENTRY_POINT_PROMO_SCREEN_READER,
             FeaturePromoSpecification::AcceleratorInfo())
             .SetBubbleArrow(HelpBubbleArrow::kTopLeft)
-            .SetMetadata(144, "kristislee@google.com, komo-eng@google.com",
+            .SetMetadata(144, "kristislee@9oo91e.qjz9zk, komo-eng@9oo91e.qjz9zk",
                          "Triggered when the Reading mode page action appears.")
             .SetAnchorElementFilter(base::BindRepeating(
                 [](const ui::ElementTracker::ElementList& elements)
@@ -1165,7 +1165,7 @@ void MaybeRegisterChromeFeaturePromos(
                                       GetAnchorElementForTabGroupsV2IPH))
           .SetBubbleArrowCallback(base::BindRepeating(
               &tab_groups::SavedTabGroupUtils::GetArrowForTabGroupsV2IPH))
-          .SetMetadata(127, "dpenning@chromium.org",
+          .SetMetadata(127, "dpenning@ch40m1um.qjz9zk",
                        "triggered on startup when the saved tab groups are "
                        "defaulted to saved for the first time.")));
 
@@ -1182,7 +1182,7 @@ void MaybeRegisterChromeFeaturePromos(
                                       GetAnchorElementForTabGroupsV2IPH))
           .SetBubbleArrowCallback(base::BindRepeating(
               &tab_groups::SavedTabGroupUtils::GetArrowForTabGroupsV2IPH))
-          .SetMetadata(127, "dpenning@chromium.org",
+          .SetMetadata(127, "dpenning@ch40m1um.qjz9zk",
                        "triggered on startup when the saved tab groups are "
                        "defaulted to saved for the first time.")));
 
@@ -1232,7 +1232,7 @@ void MaybeRegisterChromeFeaturePromos(
             IDS_DATA_SHARING_SHARED_GROUPS_FEEDBACK_IPH_SCREENREADER,
             FeaturePromoSpecification::AcceleratorInfo())
             .SetMetadata(
-                135, "dljames@chromium.org",
+                135, "dljames@ch40m1um.qjz9zk",
                 "Triggered when a shared tab becomes the active tab.")));
   }
 
@@ -1261,7 +1261,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleTitleText(IDS_SUPERVISED_USER_PROFILE_SIGNIN_IPH_TITLE)
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetCustomActionIsDefault(false)
-          .SetMetadata(128, "anthie@google.com",
+          .SetMetadata(128, "anthie@9oo91e.qjz9zk",
                        "Triggered on signin-in a supervised user to "
                        "a new profile or an existing local profile")));
 
@@ -1282,7 +1282,7 @@ void MaybeRegisterChromeFeaturePromos(
               FeaturePromoSpecification::PromoSubtype::kActionableAlert)
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetCustomActionIsDefault(false)
-          .SetMetadata(142, "ddac@google.com",
+          .SetMetadata(142, "ddac@9oo91e.qjz9zk",
                        "Triggered for a signed-in user who hasn't turned on "
                        "sync yet, after the sync-to-signin migration.")));
 #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
@@ -1295,7 +1295,7 @@ void MaybeRegisterChromeFeaturePromos(
           IDS_TAB_ORGANIZATION_SUCCESS_IPH_SCREENREADER,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kTopLeft)
-          .SetMetadata(121, "dpenning@chromium.org",
+          .SetMetadata(121, "dpenning@ch40m1um.qjz9zk",
                        "Triggered when tab organization is accepted.")));
 
   // kIPHTabSearchFeature:
@@ -1304,7 +1304,7 @@ void MaybeRegisterChromeFeaturePromos(
                     &feature_engagement::kIPHTabSearchFeature,
                     kTabSearchButtonElementId, IDS_TAB_SEARCH_PROMO)
                     .SetBubbleArrow(HelpBubbleArrow::kTopLeft)
-                    .SetMetadata(92, "tluk@chromium.org",
+                    .SetMetadata(92, "tluk@ch40m1um.qjz9zk",
                                  "Triggered once when there are more than 8 "
                                  "tabs in the tab strip.")));
 
@@ -1318,7 +1318,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetBubbleIcon(kLightbulbOutlineIcon)
           .SetBubbleTitleText(IDS_TAB_SEARCH_TOOLBAR_BUTTON_PROMO_TITLE)
-          .SetMetadata(136, "emshack@chromium.org",
+          .SetMetadata(136, "emshack@ch40m1um.qjz9zk",
                        "Triggered when the tab search button has been moved "
                        "into the toolbar.")));
 
@@ -1340,7 +1340,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleArrow(HelpBubbleArrow::kBottomRight)
           .SetBubbleIcon(&vector_icons::kCelebrationIcon)
           .SetMetadata(
-              90, "dfried@chromium.org",
+              90, "dfried@ch40m1um.qjz9zk",
               "This is a test IPH, designed to verify that IPH can attach to "
               "elements in WebUI in the main browser tab.",
               // These are not required features; they are just an example to
@@ -1367,7 +1367,7 @@ void MaybeRegisterChromeFeaturePromos(
               }))
           .SetBubbleTitleText(IDS_BATTERY_SAVER_MODE_PROMO_TITLE)
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
-          .SetMetadata(108, "agale@chromium.org",
+          .SetMetadata(108, "agale@ch40m1um.qjz9zk",
                        "Triggered when Battery Saver Mode is active.")));
 
   // kIPHMemorySaverModeFeature:
@@ -1390,7 +1390,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetHighlightedMenuItem(ToolsMenuModel::kPerformanceMenuItem)
           .SetPromoSubtype(
               FeaturePromoSpecification::PromoSubtype::kActionableAlert)
-          .SetMetadata(108, "agale@chromium.org",
+          .SetMetadata(108, "agale@ch40m1um.qjz9zk",
                        "Triggered when device is low on memory.")));
 
   // kIPHDiscardRingFeature:
@@ -1429,7 +1429,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleArrow(HelpBubbleArrow::kTopLeft)
           // See: crbug.com/358451018
           .OverrideFocusOnShow(false)
-          .SetMetadata(126, "agale@chromium.org",
+          .SetMetadata(126, "agale@ch40m1um.qjz9zk",
                        "Triggered when a tab is discarded.")));
 
   // kIPHPriceTrackingInSidePanelFeature;
@@ -1437,7 +1437,7 @@ void MaybeRegisterChromeFeaturePromos(
       FeaturePromoSpecification::CreateForLegacyPromo(
           &feature_engagement::kIPHPriceTrackingInSidePanelFeature,
           kToolbarSidePanelButtonElementId, IDS_PRICE_TRACKING_SIDE_PANEL_IPH)
-          .SetMetadata(120, "yuezhanggg@chromium.org",
+          .SetMetadata(120, "yuezhanggg@ch40m1um.qjz9zk",
                        "Triggered when a price tracking is enabled.")));
 
   // kIPHMerchantTrustFeature
@@ -1449,7 +1449,7 @@ void MaybeRegisterChromeFeaturePromos(
                     FeaturePromoSpecification::AcceleratorInfo())
                     .SetBubbleTitleText(IDS_MERCHANT_TRUST_IPH_TITLE)
                     .SetBubbleIcon(&vector_icons::kStorefrontIcon)
-                    .SetMetadata(134, "tommasin@chromium.org",
+                    .SetMetadata(134, "tommasin@ch40m1um.qjz9zk",
                                  "Triggered when the merchant trust entry "
                                  "point is shown and expanded.")));
 
@@ -1476,7 +1476,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetPromoSubtype(
               FeaturePromoSpecification::PromoSubtype::kActionableAlert)
           .SetMetadata(
-              122, "awado@chromium.org",
+              122, "awado@ch40m1um.qjz9zk",
               "Triggered when user is using standard protection mode.")));
 #endif  // BUILDFLAG(GOOGLE_CHROME_BRANDING)
 
@@ -1499,7 +1499,7 @@ void MaybeRegisterChromeFeaturePromos(
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetInAnyContext(true)
-          .SetMetadata(131, "juanmojica@google.com",
+          .SetMetadata(131, "juanmojica@9oo91e.qjz9zk",
                        "Triggered to inform users of the availability of the "
                        "new translate screen feature on the Lens Overlay.")));
 
@@ -1539,7 +1539,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleArrow(HelpBubbleArrow::kTopRight)
           .SetPromoSubtype(
               FeaturePromoSpecification::PromoSubtype::kKeyedNotice)
-          .SetMetadata(122, "dibyapal@chromium.org",
+          .SetMetadata(122, "dibyapal@ch40m1um.qjz9zk",
                        "Triggered once per-app when a link is captured and "
                        "opened in a PWA.")));
 
@@ -1578,7 +1578,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetBubbleArrow(HelpBubbleArrow::kTopLeft)
           .SetPromoSubtype(
               FeaturePromoSpecification::PromoSubtype::kKeyedNotice)
-          .SetMetadata(122, "finnur@chromium.org",
+          .SetMetadata(122, "finnur@ch40m1um.qjz9zk",
                        "Triggered once per-app when a link is captured and "
                        "opened in a browser tab.")));
 
@@ -1597,7 +1597,7 @@ void MaybeRegisterChromeFeaturePromos(
           .SetCustomActionDismissText(IDS_NO_THANKS)
           .SetBubbleArrow(HelpBubbleArrow::kTopLeft)
           .SetInAnyContext(true)
-          .SetMetadata(130, "johntlee@chromium.org",
+          .SetMetadata(130, "johntlee@ch40m1um.qjz9zk",
                        "Triggered after user lands on chrome://history.")));
 
   // kIPHiOSLensPromoDesktopFeature
@@ -1612,7 +1612,7 @@ void MaybeRegisterChromeFeaturePromos(
                               &IOSPromoBubbleView::Create,
                               desktop_to_mobile_promos::PromoType::kLens)))
                       .SetBubbleArrow(HelpBubbleArrow::kLeftCenter)
-                      .SetMetadata(144, "scottyoder@google.com",
+                      .SetMetadata(144, "scottyoder@9oo91e.qjz9zk",
                                    "Triggered when Lens Overlay is used.")));
   }
 
@@ -1629,7 +1629,7 @@ void MaybeRegisterChromeFeaturePromos(
                     desktop_to_mobile_promos::PromoType::kEnhancedBrowsing)))
             .SetPromoSubtype(
                 FeaturePromoSpecification::PromoSubtype::kActionableAlert)
-            .SetMetadata(144, "scottyoder@google.com",
+            .SetMetadata(144, "scottyoder@9oo91e.qjz9zk",
                          "Triggered when ESB is first enabled.")));
   }
 
@@ -1644,7 +1644,7 @@ void MaybeRegisterChromeFeaturePromos(
                           base::BindRepeating(
                               &IOSPromoBubbleView::Create,
                               desktop_to_mobile_promos::PromoType::kPassword)))
-                      .SetMetadata(144, "scottyoder@google.com",
+                      .SetMetadata(144, "scottyoder@9oo91e.qjz9zk",
                                    "Triggered when a password is saved.")));
   }
 
@@ -1729,7 +1729,7 @@ void MaybeRegisterChromeTutorials(
     tab_group_tutorial.metadata.additional_description =
         "Tutorial for creating new tab groups.";
     tab_group_tutorial.metadata.launch_milestone = 106;
-    tab_group_tutorial.metadata.owners = "dpenning@chromium.org";
+    tab_group_tutorial.metadata.owners = "dpenning@ch40m1um.qjz9zk";
 
     tutorial_registry.AddTutorial(kTabGroupTutorialId,
                                   std::move(tab_group_tutorial));
@@ -1789,7 +1789,7 @@ void MaybeRegisterChromeTutorials(
     customize_chrome_tutorial.metadata.additional_description =
         "Tutorial for customizing themes using side panel.";
     customize_chrome_tutorial.metadata.launch_milestone = 143;
-    customize_chrome_tutorial.metadata.owners = "rsult@google.com";
+    customize_chrome_tutorial.metadata.owners = "rsult@9oo91e.qjz9zk";
 
     tutorial_registry.AddTutorial(kSidePanelCustomizeChromeTutorialId,
                                   std::move(customize_chrome_tutorial));
@@ -1854,7 +1854,7 @@ void MaybeRegisterChromeTutorials(
     password_manager_tutorial.metadata.additional_description =
         "Tutorial for installing password manager.";
     password_manager_tutorial.metadata.launch_milestone = 116;
-    password_manager_tutorial.metadata.owners = "mickeyburks@chromium.org";
+    password_manager_tutorial.metadata.owners = "mickeyburks@ch40m1um.qjz9zk";
 
     tutorial_registry.AddTutorial(kPasswordManagerTutorialId,
                                   std::move(password_manager_tutorial));
@@ -1888,7 +1888,7 @@ void MaybeRegisterChromeTutorials(
     lens_overlay_tutorial.metadata.additional_description =
         "Tutorial for the Lens Overlay.";
     lens_overlay_tutorial.metadata.launch_milestone = 131;
-    lens_overlay_tutorial.metadata.owners = "nguyenbryan@google.com";
+    lens_overlay_tutorial.metadata.owners = "nguyenbryan@9oo91e.qjz9zk";
 
     tutorial_registry.AddTutorial(kLensOverlayTutorialId,
                                   std::move(lens_overlay_tutorial));
@@ -1946,7 +1946,7 @@ void MaybeRegisterChromeTutorials(
     split_view_tutorial.metadata.additional_description =
         "Tutorial for the Split View.";
     split_view_tutorial.metadata.launch_milestone = 141;
-    split_view_tutorial.metadata.owners = "lugli@google.com";
+    split_view_tutorial.metadata.owners = "lugli@9oo91e.qjz9zk";
 
     tutorial_registry.AddTutorial(kSplitViewTutorialId,
                                   std::move(split_view_tutorial));
@@ -1977,84 +1977,84 @@ void MaybeRegisterChromeNewBadges(user_education::NewBadgeRegistry& registry) {
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kDevToolsAiAssistanceFileAgent,
-      user_education::Metadata(132, "wolfi@chromium.org, kimanh@chromium.org",
+      user_education::Metadata(132, "wolfi@ch40m1um.qjz9zk, kimanh@ch40m1um.qjz9zk",
                                "Shown in the Sources panel in the AI menu item "
                                "when opening the context menu of a file.")));
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kDevToolsAiAssistanceNetworkAgent,
       user_education::Metadata(
-          132, "wolfi@chromium.org, kimanh@chromium.org",
+          132, "wolfi@ch40m1um.qjz9zk, kimanh@ch40m1um.qjz9zk",
           "Shown in the Network panel in the AI menu item "
           "when opening the context menu of a network request.")));
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kDevToolsAiAssistancePerformanceAgent,
       user_education::Metadata(
-          132, "jacktfranklin@chromium.org, kimanh@chromium.org",
+          132, "jacktfranklin@ch40m1um.qjz9zk, kimanh@ch40m1um.qjz9zk",
           "Shown in the Performance panel in the AI menu item "
           "when opening the context menu of a main thread task.")));
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kDevToolsFreestyler,
       user_education::Metadata(
-          131, "wolfi@chromium.org, kimanh@chromium.org",
+          131, "wolfi@ch40m1um.qjz9zk, kimanh@ch40m1um.qjz9zk",
           "Shown in the Elements panel in the AI menu item "
           "when opening the context menu of a DOM element.")));
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kDevToolsAiSubmenuPrompts,
       user_education::Metadata(
-          142, "kprokopenko@chromium.org, kimanh@chromium.org",
+          142, "kprokopenko@ch40m1um.qjz9zk, kimanh@ch40m1um.qjz9zk",
           "Shows AI submenu prompts in the AI menu item.")));
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kDevToolsAiDebugWithAi,
       user_education::Metadata(
-          142, "kprokopenko@chromium.org, kimanh@chromium.org",
+          142, "kprokopenko@ch40m1um.qjz9zk, kimanh@ch40m1um.qjz9zk",
           "Shows Debug with AI menu item for AI assistance.")));
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       compose::features::kEnableCompose,
-      user_education::Metadata(124, "dewittj@chromium.org",
+      user_education::Metadata(124, "dewittj@ch40m1um.qjz9zk",
                                "Shown in Help Me Write context menu item.", {},
                                kComposePlatforms)));
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       compose::features::kEnableComposeSavedStateNudge,
-      user_education::Metadata(124, "dewittj@chromium.org",
+      user_education::Metadata(124, "dewittj@ch40m1um.qjz9zk",
                                "Shown in autofill-style suggestion UI to "
                                "resume an ongoing Compose session.",
                                {}, kComposePlatforms)));
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       compose::features::kEnableComposeProactiveNudge,
-      user_education::Metadata(126, "dewittj@chromium.org",
+      user_education::Metadata(126, "dewittj@ch40m1um.qjz9zk",
                                "Shown in autofill-style suggestion UI when "
                                "Compose proactive nudge is shown.",
                                {}, kComposePlatforms)));
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       lens::features::kLensOverlay,
-      user_education::Metadata(126, "jdonnelly@google.com, dfried@google.com",
+      user_education::Metadata(126, "jdonnelly@9oo91e.qjz9zk, dfried@9oo91e.qjz9zk",
                                "Shown in app and web context menus.")));
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       plus_addresses::features::kPlusAddressFallbackFromContextMenu,
       user_education::Metadata(
-          128, "jkeitel@google.com",
+          128, "jkeitel@9oo91e.qjz9zk",
           "Shown in the autofill section of the context menu where manual "
           "fallback for plus addresses is offered.")));
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       plus_addresses::features::kPlusAddressesEnabled,
-      user_education::Metadata(128, "jkeitel@google.com",
+      user_education::Metadata(128, "jkeitel@9oo91e.qjz9zk",
                                "Shown in the autofill popup for suggestions to "
                                "create a new plus address.")));
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       password_manager::features::kPasswordManualFallbackAvailable,
       user_education::Metadata(
-          128, "brunobraga@google.com",
+          128, "brunobraga@9oo91e.qjz9zk",
           "For passwords manual fallback; shown in the context menu.")));
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kTabstripDeclutter,
       user_education::Metadata(
-          132, "emshack@chromium.org",
+          132, "emshack@ch40m1um.qjz9zk",
           "Shown in app menu when Tab Declutter menu item is enabled.")));
 
 #if BUILDFLAG(ENABLE_GLIC)
@@ -2063,7 +2063,7 @@ void MaybeRegisterChromeNewBadges(user_education::NewBadgeRegistry& registry) {
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kGlic,
       // TODO(crbug.com/391699323): fill in launch milestone
-      user_education::Metadata(136, "agale@chromium.org",
+      user_education::Metadata(136, "agale@ch40m1um.qjz9zk",
                                "Shown in the glic settings page when the user "
                                "wants to change the toggle value.")));
 
@@ -2072,26 +2072,26 @@ void MaybeRegisterChromeNewBadges(user_education::NewBadgeRegistry& registry) {
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kGlicKeyboardShortcutNewBadge,
       // TODO(crbug.com/391699323): fill in launch milestone
-      user_education::Metadata(136, "agale@chromium.org",
+      user_education::Metadata(136, "agale@ch40m1um.qjz9zk",
                                "Shown in the glic settings page when the user "
                                "wants to change the keyboard shortcut.")));
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kGlicAppMenuNewBadge,
-      user_education::Metadata(136, "sophey@chromium.org",
+      user_education::Metadata(136, "sophey@ch40m1um.qjz9zk",
                                "Shown in the three dot menu.")));
 #endif  // BUILDFLAG(ENABLE_GLIC)
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kSideBySide,
       user_education::Metadata(
-          141, "emshack@chromium.org",
+          141, "emshack@ch40m1um.qjz9zk",
           "Shown in the tab context menu when the user enters or exits split "
           "view.")));
 
   registry.RegisterFeature(user_education::NewBadgeSpecification(
       features::kSideBySideLinkMenuNewBadge,
-      user_education::Metadata(141, "emshack@chromium.org",
+      user_education::Metadata(141, "emshack@ch40m1um.qjz9zk",
                                "Shown in the link context menu to open the "
                                "link in a new split tab.")));
 }

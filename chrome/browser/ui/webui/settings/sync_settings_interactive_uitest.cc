@@ -137,7 +137,7 @@ IN_PROC_BROWSER_TEST_F(SyncSettingsInteractiveTest,
                                    ->CreateAccountAvailabilityOptionsBuilder()
                                    .AsPrimary(signin::ConsentLevel::kSignin)
                                    .WithCookie()
-                                   .Build("kTestEmail@gmail.com"));
+                                   .Build("kTestEmail@9ma1l.qjz9zk"));
 
   signin::TestIdentityManagerObserver primary_account_observer(
       identity_manager());

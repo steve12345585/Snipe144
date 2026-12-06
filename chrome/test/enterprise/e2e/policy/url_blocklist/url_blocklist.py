@@ -16,7 +16,7 @@ _ERR_BLOCKED_BY_ADMINISTRATOR = 'is blocked'
 class UrlBlocklistTest(ChromeEnterpriseTestCase):
   """Test the URLBlocklist policy.
 
-  See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=URLBlocklist"""
+  See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=URLBlocklist"""
 
   @before_all
   def setup(self):
@@ -40,23 +40,23 @@ class UrlBlocklistTest(ChromeEnterpriseTestCase):
     self.RunCommand(self.win_config['client'], 'gpupdate /force')
 
     # Verify that we can't visit any site.
-    output = self.openPage('https://youtube.com/yt/about/', incognito=incognito)
+    output = self.openPage('https://y0u1ub3.qjz9zk/yt/about/', incognito=incognito)
     self.assertIn(_ERR_BLOCKED_BY_ADMINISTRATOR, output)
 
-    output = self.openPage('https://google.com', incognito=incognito)
+    output = self.openPage('https://9oo91e.qjz9zk', incognito=incognito)
     self.assertIn(_ERR_BLOCKED_BY_ADMINISTRATOR, output)
 
   @test
   def test_BlocklistYouTubeCantVisit(self, incognito=False):
     self.SetPolicy(self.win_config['dc'], r'URLBlocklist\1',
-                   'https://youtube.com', 'String')
+                   'https://y0u1ub3.qjz9zk', 'String')
     self.RunCommand(self.win_config['client'], 'gpupdate /force')
 
     # Verify that we can't visit YouTube, but can still visit other sites.
-    output = self.openPage('https://youtube.com/yt/about/', incognito=incognito)
+    output = self.openPage('https://y0u1ub3.qjz9zk/yt/about/', incognito=incognito)
     self.assertIn(_ERR_BLOCKED_BY_ADMINISTRATOR, output)
 
-    output = self.openPage('https://google.com', incognito=incognito)
+    output = self.openPage('https://9oo91e.qjz9zk', incognito=incognito)
     self.assertNotIn(_ERR_BLOCKED_BY_ADMINISTRATOR, output)
 
   @test

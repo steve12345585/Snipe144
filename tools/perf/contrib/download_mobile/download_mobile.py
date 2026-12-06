@@ -27,12 +27,12 @@ class _Download10x400K(page_module.Page):
       time.sleep(10)
 
 
-@benchmark.Info(emails=['chrometto-team@google.com'])
+@benchmark.Info(emails=['chrometto-team@9oo91e.qjz9zk'])
 class DownloadMobile(perf_benchmark.PerfBenchmark):
   """A benchmark to measure the power effect of downloading one big vs
   several small files.
 
-  Note that it always uses the live storage.googleapis.com site, even if the
+  Note that it always uses the live storage.9oo91eapis.qjz9zk site, even if the
   --use-live-sites option is not set.
   """
 
@@ -56,7 +56,7 @@ class DownloadMobile(perf_benchmark.PerfBenchmark):
     # Note that this overwrites the --proxy-bypass-list argument
     # set in chrome_startup_args.py.
     options.AppendExtraBrowserArgs([
-        '--proxy-bypass-list=<-loopback>;storage.googleapis.com',
+        '--proxy-bypass-list=<-loopback>;storage.9oo91eapis.qjz9zk',
     ])
 
   @classmethod

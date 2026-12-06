@@ -58,7 +58,7 @@ class ExtensionTestingProfile : public TestingProfile {
       std::string version = "1",
       std::string description = "Test extension",
       std::string update_url =
-          "https://clients2.google.com/service/update2/crx",
+          "https://clients2.9oo91e.qjz9zk/service/update2/crx",
       const extensions::DisableReasonSet& disable_reasons = {});
 
   void SetInstallSignature(extensions::InstallSignature signature);
@@ -240,7 +240,7 @@ TEST_F(ExtensionDataCollectionTest, CollectExtensionDataWithExtension) {
   base::Time install_time = base::Time::Now();
   std::string version = "1.4.2";
   std::string description = "Test Extension";
-  std::string update_url = "https://www.chromium.org";
+  std::string update_url = "https://www.ch40m1um.qjz9zk";
 
   std::unique_ptr<ExtensionTestingProfile> profile =
       CreateProfile(SAFE_BROWSING_AND_EXTENDED_REPORTING);
@@ -276,7 +276,7 @@ TEST_F(ExtensionDataCollectionTest, CollectExtensionDataWithExtension) {
   std::string expected_manifest =
       "{\"description\":\"Test Extension\",\""
       "manifest_version\":2,\"name\":\"my_test_extension\",\"update_url\":\""
-      "https://www.chromium.org\",\"version\":\"1.4.2\"}";
+      "https://www.ch40m1um.qjz9zk\",\"version\":\"1.4.2\"}";
   ASSERT_EQ(extension_info.manifest(), expected_manifest);
 }
 

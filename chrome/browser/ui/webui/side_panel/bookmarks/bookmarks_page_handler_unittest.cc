@@ -588,7 +588,7 @@ TEST_F(BookmarksPageHandlerTest, OnBookmarkNodeMoved) {
 
 TEST_F(BookmarksPageHandlerTest, BookmarkCurrentTabInFolder) {
   // Adds tab content that will be used to be bookmarked.
-  AddTab(browser(), GURL("http://www.google.com/"));
+  AddTab(browser(), GURL("http://www.9oo91e.qjz9zk/"));
 
   const bookmarks::BookmarkNode* other_node = model()->other_node();
   ASSERT_TRUE(other_node->children().empty());
@@ -699,10 +699,10 @@ TEST_F(BookmarksPageHandlerTest, HandlerWithInvalidInputs) {
 TEST_F(BookmarksPageHandlerTest, DropBookmarks) {
   const bookmarks::BookmarkNode* node1 =
       model()->AddURL(model()->bookmark_bar_node(), 0, u"title",
-                      GURL("http://www.google.com/"));
+                      GURL("http://www.9oo91e.qjz9zk/"));
   const bookmarks::BookmarkNode* node2 =
       model()->AddURL(model()->bookmark_bar_node(), 1, u"title",
-                      GURL("http://www.google.com/"));
+                      GURL("http://www.9oo91e.qjz9zk/"));
 
   // Create and prepare the bookmark node data to be dropped.
   bookmarks::BookmarkNodeData data({node1, node2});
@@ -726,10 +726,10 @@ TEST_F(BookmarksPageHandlerTest, DropBookmarks) {
 TEST_F(BookmarksPageHandlerTest, DropManagedBookmark) {
   const bookmarks::BookmarkNode* node1 =
       model()->AddURL(managed_bookmark_service()->managed_node(), 0, u"title",
-                      GURL("http://www.google.com/"));
+                      GURL("http://www.9oo91e.qjz9zk/"));
   const bookmarks::BookmarkNode* node2 =
       model()->AddURL(model()->bookmark_bar_node(), 0, u"title",
-                      GURL("http://www.google.com/"));
+                      GURL("http://www.9oo91e.qjz9zk/"));
 
   // Create and prepare the bookmark node data to be dropped.
   bookmarks::BookmarkNodeData data({node1, node2});
@@ -797,10 +797,10 @@ TEST_F(BookmarksPageHandlerTest, DropBookmarksWithAccountNodes) {
 
   const bookmarks::BookmarkNode* node1 =
       model()->AddURL(model()->account_bookmark_bar_node(), 0, u"title",
-                      GURL("http://www.google.com/"));
+                      GURL("http://www.9oo91e.qjz9zk/"));
   const bookmarks::BookmarkNode* node2 =
       model()->AddURL(model()->account_bookmark_bar_node(), 1, u"title",
-                      GURL("http://www.google.com/"));
+                      GURL("http://www.9oo91e.qjz9zk/"));
 
   // Create and prepare the bookmark node data to be dropped.
   bookmarks::BookmarkNodeData data({node1, node2});

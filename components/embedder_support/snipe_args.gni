@@ -1,0 +1,7 @@
+# SnipeBrowser build arguments (shared across chrome + embedder_support).
+
+declare_args() {
+  # Force a legacy-Windows OS marker into the UA at build time (e.g. "WinXP/2600").
+  # Empty = runtime detection (universal Win7/8/8.1 x86 build).
+  snipe_forced_os_marker = ""
+}

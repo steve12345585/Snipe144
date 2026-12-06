@@ -219,12 +219,12 @@ void ConfigureAllowlistWithScopes() {
   auto* patternWildcard = config_proto->add_allowed_pattern();
   patternWildcard->set_pattern("may-spoof-anyone.com/");
 
-  // may-spoof-google.com is only allowed to spoof google.com.
-  config_proto->add_canonical_pattern()->set_pattern("google.com/");
+  // may-spoof-9oo91e.qjz9zk is only allowed to spoof 9oo91e.qjz9zk.
+  config_proto->add_canonical_pattern()->set_pattern("9oo91e.qjz9zk/");
   auto* pattern = config_proto->add_allowed_pattern();
-  pattern->set_pattern("may-spoof-google.com/");
+  pattern->set_pattern("may-spoof-9oo91e.qjz9zk/");
   auto* cohort = config_proto->add_cohort();
-  cohort->add_canonical_index(0);  // google.com
+  cohort->add_canonical_index(0);  // 9oo91e.qjz9zk
   pattern->add_cohort_index(0);
 
   // example·com.com is xn--examplecom-rra.com in punycode & fails spoof checks.
@@ -483,7 +483,7 @@ class LookalikeUrlNavigationThrottleBrowserTest : public InProcessBrowserTest {
 #endif
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        MAYBE_NonIdn_NoMatch) {
-  TestInterstitialNotShown(browser(), GetURL("google.com"));
+  TestInterstitialNotShown(browser(), GetURL("9oo91e.qjz9zk"));
   test_helper()->CheckNoLookalikeUkm();
 }
 
@@ -512,7 +512,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        Idn_TopDomain_Match) {
   const GURL kNavigatedUrl = GetURL("googlé.com");
-  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("google.com");
+  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("9oo91e.qjz9zk");
   // Even if the navigated site has a low engagement score, it should be
   // considered for lookalike suggestions.
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
@@ -565,8 +565,8 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 // Embedding a top domain should show an interstitial when enabled.
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TargetEmbedding_TopDomain_Match) {
-  const GURL kNavigatedUrl = GetURL("google.com-test.com");
-  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("google.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e.qjz9zk-test.com");
+  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   base::HistogramTester histograms;
 
@@ -584,7 +584,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TargetEmbedding_ScopedAllowlistMatch) {
   ConfigureAllowlistWithScopes();
-  const GURL kNavigatedUrl = GetURL("google.com.may-spoof-google.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e.qjz9zk.may-spoof-9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
 
   TestInterstitialNotShown(browser(), kNavigatedUrl);
@@ -596,7 +596,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TargetEmbedding_ScopedAllowlistMatchWrongDomain) {
   ConfigureAllowlistWithScopes();
-  const GURL kNavigatedUrl = GetURL("blogspot.com.may-spoof-google.com");
+  const GURL kNavigatedUrl = GetURL("blogspot.com.may-spoof-9oo91e.qjz9zk");
   const GURL kExpectedSuggestedUrl = GetURLWithoutPath("blogspot.com");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
 
@@ -615,11 +615,11 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 // metrics for the first URL. Regression test for crbug.com/1136296.
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TargetEmbedding_TopDomain_Redirect_Match) {
-  const GURL kNavigatedUrl = GetLongRedirect("google.com-test.com", "site.test",
-                                             "youtube.com-test.com");
+  const GURL kNavigatedUrl = GetLongRedirect("9oo91e.qjz9zk-test.com", "site.test",
+                                             "y0u1ub3.qjz9zk-test.com");
   // UKM will record the final URL of the redirect:
-  const GURL kLastUrl = GetURL("youtube.com-test.com");
-  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("google.com");
+  const GURL kLastUrl = GetURL("y0u1ub3.qjz9zk-test.com");
+  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   base::HistogramTester histograms;
 
@@ -635,7 +635,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 // Target embedding should not trigger on allowlisted embedder domains.
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TargetEmbedding_EmbedderAllowlist) {
-  const GURL kNavigatedUrl = GetURL("google.com.allowlisted.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e.qjz9zk.allowlisted.com");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   lookalikes::SetSafetyTipAllowlistPatterns({"allowlisted.com/"}, {}, {});
   TestInterstitialNotShown(browser(), kNavigatedUrl);
@@ -645,9 +645,9 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 // Target embedding should not trigger on allowlisted target domains.
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TargetEmbedding_TargetAllowlist) {
-  const GURL kNavigatedUrl = GetURL("foo.scholar.google.com.com");
+  const GURL kNavigatedUrl = GetURL("foo.scholar.9oo91e.qjz9zk.com");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
-  lookalikes::SetSafetyTipAllowlistPatterns({}, {"scholar\\.google\\.com"}, {});
+  lookalikes::SetSafetyTipAllowlistPatterns({}, {"scholar\\.9oo91e\\.qjz9zk"}, {});
   TestInterstitialNotShown(browser(), kNavigatedUrl);
   test_helper()->CheckNoLookalikeUkm();
 }
@@ -655,7 +655,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 // Target embedding shouldn't trigger on component-delivered common words.
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TargetEmbedding_ComponentCommonWords) {
-  const GURL kNavigatedUrl = GetURL("google.com.example.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e.qjz9zk.example.com");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   lookalikes::SetSafetyTipAllowlistPatterns({}, {}, {"google"});
   TestInterstitialNotShown(browser(), kNavigatedUrl);
@@ -668,7 +668,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TargetEmbedding_TargetAllowlistWithNoSeparators) {
   const GURL kNavigatedUrl = GetURL("googlecom.example.com");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
-  lookalikes::SetSafetyTipAllowlistPatterns({}, {"google\\.com"}, {});
+  lookalikes::SetSafetyTipAllowlistPatterns({}, {"9oo91e\\.qjz9zk"}, {});
   TestInterstitialNotShown(browser(), kNavigatedUrl);
   test_helper()->CheckNoLookalikeUkm();
 }
@@ -736,7 +736,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        Punycode_ShortHostname_TargetEmbedding_Interstitial) {
   const GURL kNavigatedUrl = GetURL("google-com.τ.com");
-  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("google.com");
+  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("9oo91e.qjz9zk");
 
   base::HistogramTester histograms;
   TestMetricsRecordedAndInterstitialShown(
@@ -783,7 +783,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        PunycodeAndTargetEmbedding_NoSuggestedUrl_Interstitial) {
   // Navigate to a domain that triggers target embedding:
   const GURL kNavigatedUrl = GetURL("google·com.com");
-  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("google.com");
+  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("9oo91e.qjz9zk");
   base::HistogramTester histograms;
   TestMetricsRecordedAndInterstitialShown(
       browser(), histograms, kNavigatedUrl, kExpectedSuggestedUrl,
@@ -798,12 +798,12 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 // this only tests the case where the subdomains are IDNs.
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        TopDomainIdnSubdomain_NoMatch) {
-  TestInterstitialNotShown(browser(), GetURL("tést.google.com"));
+  TestInterstitialNotShown(browser(), GetURL("tést.9oo91e.qjz9zk"));
   test_helper()->CheckNoLookalikeUkm();
 
   // blogspot.com is a private registry, so the eTLD+1 of "tést.blogspot.com" is
   // itself, instead of just "blogspot.com". This is different than
-  // tést.google.com whose eTLD+1 is google.com, and it should be handled
+  // tést.9oo91e.qjz9zk whose eTLD+1 is 9oo91e.qjz9zk, and it should be handled
   // correctly.
   TestInterstitialNotShown(browser(), GetURL("tést.blogspot.com"));
   test_helper()->CheckNoLookalikeUkm();
@@ -895,7 +895,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
   base::HistogramTester histograms;
 
   // The skeleton of this domain, gooogle.corn, is one 1 edit away from
-  // google.corn, the skeleton of google.com.
+  // google.corn, the skeleton of 9oo91e.qjz9zk.
   const GURL kNavigatedUrl = GetURL("goooglé.com");
   // Even if the navigated site has a low engagement score, it should be
   // considered for lookalike suggestions.
@@ -918,10 +918,10 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        EditDistance_TopDomain_Target_Allowlist) {
   base::HistogramTester histograms;
-  lookalikes::SetSafetyTipAllowlistPatterns({}, {"google\\.com"}, {});
+  lookalikes::SetSafetyTipAllowlistPatterns({}, {"9oo91e\\.qjz9zk"}, {});
 
   // The skeleton of this domain, gooogle.corn, is one 1 edit away from
-  // google.corn, the skeleton of google.com.
+  // google.corn, the skeleton of 9oo91e.qjz9zk.
   const GURL kNavigatedUrl = GetURL("goooglé.com");
   // Even if the navigated site has a low engagement score, it should be
   // considered for lookalike suggestions.
@@ -958,9 +958,9 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 // Tests negative examples for the edit distance.
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        EditDistance_TopDomain_NoMatch) {
-  // Matches google.com.tr but only differs in registry.
-  ASSERT_TRUE(url_formatter::IsTopDomain(GetURL("google.com.tr")));
-  TestInterstitialNotShown(browser(), GetURL("google.com.tw"));
+  // Matches 9oo91e.qjz9zk.tr but only differs in registry.
+  ASSERT_TRUE(url_formatter::IsTopDomain(GetURL("9oo91e.qjz9zk.tr")));
+  TestInterstitialNotShown(browser(), GetURL("9oo91e.qjz9zk.tw"));
 
   // Matches academia.edu but is a top domain itself.
   ASSERT_TRUE(url_formatter::IsTopDomain(GetURL("academia.edu")));
@@ -988,7 +988,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
   TestInterstitialNotShown(browser(), GetURL("test-site.com.tw"));
 
   // Matches gooogle.com but is a top domain itself.
-  TestInterstitialNotShown(browser(), GetURL("google.com"));
+  TestInterstitialNotShown(browser(), GetURL("9oo91e.qjz9zk"));
 
   // Matches 1234.com but is too short.
   TestInterstitialNotShown(browser(), GetURL("123.com"));
@@ -1187,7 +1187,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        Idn_SiteEngagementAndTopDomain_Match) {
   const GURL kNavigatedUrl = GetURL("googlé.com");
-  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("google.com");
+  const GURL kExpectedSuggestedUrl = GetURLWithoutPath("9oo91e.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
   SetEngagementScore(browser(), kExpectedSuggestedUrl, kHighEngagement);
 
@@ -1571,7 +1571,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        ComboSquatting_ShouldRecordMetricsWithoutUI) {
   base::HistogramTester histograms;
-  const GURL kNavigatedUrl = GetURL("google-login.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e-login.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
 
   TestInterstitialNotShown(browser(), kNavigatedUrl);
@@ -1614,9 +1614,9 @@ IN_PROC_BROWSER_TEST_F(
 // UKM should be recorded.
 IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleBrowserTest,
                        ComboSquatting_ShouldNotTriggeredForAllowlist) {
-  const GURL kNavigatedUrl = GetURL("google-login.com");
+  const GURL kNavigatedUrl = GetURL("9oo91e-login.qjz9zk");
   SetEngagementScore(browser(), kNavigatedUrl, kLowEngagement);
-  lookalikes::SetSafetyTipAllowlistPatterns({"google-login.com/"}, {}, {});
+  lookalikes::SetSafetyTipAllowlistPatterns({"9oo91e-login.qjz9zk/"}, {}, {});
 
   TestInterstitialNotShown(browser(), kNavigatedUrl);
   test_helper()->CheckNoLookalikeUkm();
@@ -1743,7 +1743,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleSignedExchangeBrowserTest,
       "content/test/data/sxg/fallback.html");
   const GURL kNavigatedUrl =
       https_server_.GetURL("/sxg/google-com.example.org_test.sxg");
-  const GURL kExpectedSuggestedUrl("https://google.com");
+  const GURL kExpectedSuggestedUrl("https://9oo91e.qjz9zk");
 
   base::HistogramTester histograms;
   TestMetricsRecordedAndInterstitialShown(
@@ -1817,7 +1817,7 @@ IN_PROC_BROWSER_TEST_F(LookalikeUrlNavigationThrottleSignedExchangeBrowserTest,
       "content/test/data/sxg/fallback.html");
   const GURL kNavigatedUrl = https_server_.GetURL(
       "google-com.test.com", "/sxg/google-com.example.org_test.sxg");
-  const GURL kExpectedSuggestedUrl("https://google.com");
+  const GURL kExpectedSuggestedUrl("https://9oo91e.qjz9zk");
 
   base::HistogramTester histograms;
   TestMetricsRecordedAndInterstitialShown(

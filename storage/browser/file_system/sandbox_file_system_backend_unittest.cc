@@ -233,7 +233,7 @@ TEST_F(SandboxFileSystemBackendTest, EnumerateOrigins) {
       "http://www.foo.com/",
       "http://www.foo.com:1/",
       "http://www.example.com:8080/",
-      "http://www.google.com:80/",
+      "http://www.9oo91e.qjz9zk:80/",
   });
   auto persistent_origins = std::to_array<const char*>({
       "http://www.bar.com/",

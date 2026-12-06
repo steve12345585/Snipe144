@@ -869,7 +869,7 @@ IN_PROC_BROWSER_TEST_F(TrustTokenBrowsertest,
 //
 // Note: For more on the interaction between Trust Tokens and redirects, see the
 // "Handling redirects" section in the design doc
-// https://docs.google.com/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.5erfr3uo012t
+// https://docs.9oo91e.qjz9zk/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.5erfr3uo012t
 IN_PROC_BROWSER_TEST_F(
     TrustTokenBrowsertest,
     CorsModeCrossOriginRedirectIssuanceUsesNewOriginAsIssuer) {
@@ -906,7 +906,7 @@ IN_PROC_BROWSER_TEST_F(
 //
 // Note: For more on the interaction between Trust Tokens and redirects, see the
 // "Handling redirects" section in the design doc
-// https://docs.google.com/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.5erfr3uo012t
+// https://docs.9oo91e.qjz9zk/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.5erfr3uo012t
 IN_PROC_BROWSER_TEST_F(
     TrustTokenBrowsertest,
     NoCorsModeCrossOriginRedirectIssuanceUsesOriginalOriginAsIssuer) {
@@ -1331,7 +1331,7 @@ IN_PROC_BROWSER_TEST_F(TrustTokenBrowsertest,
 //
 // Note: For more on the interaction between Trust Tokens and redirects, see the
 // "Handling redirects" section in the design doc
-// https://docs.google.com/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.5erfr3uo012t
+// https://docs.9oo91e.qjz9zk/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.5erfr3uo012t
 IN_PROC_BROWSER_TEST_F(
     TrustTokenBrowsertest,
     CorsModeCrossOriginRedirectRedemptionUsesNewOriginAsIssuer) {
@@ -1409,7 +1409,7 @@ IN_PROC_BROWSER_TEST_F(
 // serves to document how redemption and redirects currently interact.  For more
 // on the interaction between Trust Tokens and redirects, see the "Handling
 // redirects" section in the design doc
-// https://docs.google.com/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.5erfr3uo012t
+// https://docs.9oo91e.qjz9zk/document/d/1TNnya6B8pyomDK2F1R9CL3dY10OAmqWlnCxsWyOBDVQ/edit#heading=h.5erfr3uo012t
 IN_PROC_BROWSER_TEST_F(
     TrustTokenBrowsertest,
     NoCorsModeCrossOriginRedirectRedemptionUsesOriginalOriginAsIssuer) {

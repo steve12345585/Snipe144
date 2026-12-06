@@ -136,7 +136,7 @@ class _Speedometer3(press._PressBenchmark):  # pylint: disable=protected-access
       cls.iteration_count = args.iteration_count
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://github.com/WebKit/Speedometer')
 class Speedometer30(_Speedometer3):
@@ -155,7 +155,7 @@ class Speedometer30(_Speedometer3):
     return 'speedometer3.0'
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://github.com/WebKit/Speedometer')
 class Speedometer31(_Speedometer3):
@@ -174,7 +174,7 @@ class Speedometer31(_Speedometer3):
     return 'speedometer3.1'
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://github.com/WebKit/Speedometer')
 class Speedometer3(Speedometer31):
@@ -190,7 +190,7 @@ class Speedometer3(Speedometer31):
     return 'speedometer3'
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://github.com/WebKit/Speedometer')
 class Speedometer3Future(Speedometer3):
@@ -206,7 +206,7 @@ class Speedometer3Future(Speedometer3):
     options.AppendExtraBrowserArgs('--enable-features=V8VmFuture')
 
 
-@benchmark.Info(emails=['omerkatz@chromium.org'],
+@benchmark.Info(emails=['omerkatz@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript>GarbageCollection',
                 documentation_url='https://github.com/WebKit/Speedometer')
 class Speedometer3MinorMS(Speedometer3):
@@ -222,7 +222,7 @@ class Speedometer3MinorMS(Speedometer3):
     options.AppendExtraBrowserArgs('--js-flags=--minor-ms')
 
 
-@benchmark.Info(emails=['rasikan@google.com', 'wnwen@google.com'],
+@benchmark.Info(emails=['rasikan@9oo91e.qjz9zk', 'wnwen@9oo91e.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://github.com/WebKit/Speedometer')
 class Speedometer3Predictable(Speedometer3):
@@ -239,7 +239,7 @@ class Speedometer3Predictable(Speedometer3):
     options.AppendExtraBrowserArgs('--js-flags=--predictable')
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://github.com/WebKit/Speedometer')
 class Speedometer3NoFieldTrials(Speedometer3):

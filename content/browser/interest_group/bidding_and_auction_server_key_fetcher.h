@@ -30,16 +30,16 @@ namespace content {
 class InterestGroupManagerImpl;
 
 inline constexpr char kDefaultBiddingAndAuctionGCPCoordinatorOrigin[] =
-    "https://publickeyservice.gcp.privacysandboxservices.com";
+    "https://publickeyservice.gcp.pr1v4cy54ndb0xservices.qjz9zk";
 inline constexpr char kBiddingAndAuctionGCPCoordinatorOrigin[] =
-    "https://publickeyservice.pa.gcp.privacysandboxservices.com";
+    "https://publickeyservice.pa.gcp.pr1v4cy54ndb0xservices.qjz9zk";
 inline constexpr char kBiddingAndAuctionGCPCoordinatorKeyURL[] =
-    "https://publickeyservice.pa.gcp.privacysandboxservices.com/.well-known/"
+    "https://publickeyservice.pa.gcp.pr1v4cy54ndb0xservices.qjz9zk/.well-known/"
     "protected-auction/v1/public-keys";
 inline constexpr char kBiddingAndAuctionAWSCoordinatorOrigin[] =
-    "https://publickeyservice.pa.aws.privacysandboxservices.com";
+    "https://publickeyservice.pa.aws.pr1v4cy54ndb0xservices.qjz9zk";
 inline constexpr char kBiddingAndAuctionAWSCoordinatorKeyURL[] =
-    "https://publickeyservice.pa.aws.privacysandboxservices.com/.well-known/"
+    "https://publickeyservice.pa.aws.pr1v4cy54ndb0xservices.qjz9zk/.well-known/"
     "protected-auction/v1/public-keys";
 
 struct BiddingAndAuctionServerKey {

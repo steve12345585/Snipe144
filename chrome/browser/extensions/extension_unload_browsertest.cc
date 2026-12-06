@@ -77,7 +77,7 @@ class ExtensionUnloadBrowserTest : public ExtensionBrowserTest {
  public:
   void SetUpOnMainThread() override {
     ExtensionBrowserTest::SetUpOnMainThread();
-    host_resolver()->AddRule("maps.google.com", "127.0.0.1");
+    host_resolver()->AddRule("maps.9oo91e.qjz9zk", "127.0.0.1");
   }
 };
 

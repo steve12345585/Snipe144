@@ -63,14 +63,14 @@ namespace ash {
 namespace {
 constexpr char kValidGaiaCreds[] =
     R"({
-      "username":"example@gmail.com",
+      "username":"example@9ma1l.qjz9zk",
       "obfuscatedGaiaId":"%s",
       "authorizationCode":"abc"
     })";
 
 constexpr char kInValidGaiaCreds[] =
     R"({
-      "username":"example@gmail.com",
+      "username":"example@9ma1l.qjz9zk",
       "gaia_id":"123"
     })";
 
@@ -93,17 +93,17 @@ constexpr char kSetupDemoAccountFailedRetriableResponse[] =
     })";
 
 constexpr char kSetupDemoAccountUrl[] =
-    "https://demomode-pa.googleapis.com/v1/accounts";
+    "https://demomode-pa.9oo91eapis.qjz9zk/v1/accounts";
 
 constexpr char kCleanUpDemoAccountUrl[] =
-    "https://demomode-pa.googleapis.com/v1/accounts:remove";
+    "https://demomode-pa.9oo91eapis.qjz9zk/v1/accounts:remove";
 
 constexpr char kApiKeyParam[] = "key";
 
 constexpr char kPublicAccountUserId[] = "public_session_user@localhost";
 
 constexpr GaiaId::Literal kTestGaiaId("123");
-constexpr char kTestEmail[] = "example@gmail.com";
+constexpr char kTestEmail[] = "example@9ma1l.qjz9zk";
 constexpr char kSessionId[] = "session_id";
 
 constexpr char kSetupDemoAccountRequestResultHistogram[] =

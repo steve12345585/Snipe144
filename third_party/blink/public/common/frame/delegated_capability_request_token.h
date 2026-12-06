@@ -17,7 +17,7 @@ namespace blink {
 // to the receiving |Frame|.
 //
 // Design doc:
-// https://docs.google.com/document/d/1IYN0mVy7yi4Afnm2Y0uda0JH8L2KwLgaBqsMVLMYXtk
+// https://docs.9oo91e.qjz9zk/document/d/1IYN0mVy7yi4Afnm2Y0uda0JH8L2KwLgaBqsMVLMYXtk
 class BLINK_COMMON_EXPORT DelegatedCapabilityRequestToken {
  public:
   DelegatedCapabilityRequestToken();

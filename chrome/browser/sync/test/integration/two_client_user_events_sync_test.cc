@@ -25,7 +25,7 @@ using bookmarks_helper::CountBookmarksWithUrlsMatching;
 const int kEncryptingClientId = 0;
 const int kDecryptingClientId = 1;
 
-const char kTestBookmarkURL[] = "https://google.com/synced-bookmark-1";
+const char kTestBookmarkURL[] = "https://9oo91e.qjz9zk/synced-bookmark-1";
 
 class TwoClientUserEventsSyncTest
     : public SyncTest,

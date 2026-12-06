@@ -71,7 +71,7 @@ kidsmanagement::ListMembersResponse GetFakeFamilyMembers() {
   lisa->set_role(kidsmanagement::CHILD);
   lisa->set_user_id("obfuscatedGaiaId3");
   lisa->mutable_profile()->set_display_name("Lisa Simpson");
-  lisa->mutable_profile()->set_email("lisa@gmail.com");
+  lisa->mutable_profile()->set_email("lisa@9ma1l.qjz9zk");
   lisa->mutable_profile()->set_profile_image_url(
       "http://profile.url/lisa/image");
 

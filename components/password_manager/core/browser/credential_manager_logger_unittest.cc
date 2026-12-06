@@ -21,7 +21,7 @@ using ::testing::Property;
 using ::testing::Return;
 
 constexpr char kSiteOrigin[] = "https://example.com";
-constexpr char kFederationOrigin[] = "https://google.com";
+constexpr char kFederationOrigin[] = "https://9oo91e.qjz9zk";
 
 auto JsonHasSubstr(std::string_view text) {
   return testing::ResultOf(

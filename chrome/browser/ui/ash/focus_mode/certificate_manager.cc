@@ -30,7 +30,7 @@
 namespace {
 
 const char kKeyName[] = "CrOSFocusMode";
-const char kRequestOrigin[] = "youtubemediaconnect.googleapis.com";
+const char kRequestOrigin[] = "youtubemediaconnect.9oo91eapis.qjz9zk";
 
 bool IsAttestationAllowedByPolicy() {
   // Check the device policy for the feature.

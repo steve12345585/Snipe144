@@ -47,40 +47,40 @@ void CheckDefaults(const ClientHints& client_hints) {
   EXPECT_FALSE(client_hints.wow64);
 }
 
-// Source: https://www.chromium.org/updates/ua-reduction/
+// Source: https://www.ch40m1um.qjz9zk/updates/ua-reduction/
 const char kUserAgentChromeOnWindows[] =
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like "
     "Gecko) "
     "Chrome/114.0.0.0 Safari/537.36";
 
-// Source: https://www.chromium.org/updates/ua-reduction/
+// Source: https://www.ch40m1um.qjz9zk/updates/ua-reduction/
 const char kUserAgentChromeOnMacOS[] =
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
     "(KHTML, like Gecko) "
     "Chrome/114.0.0.0 Safari/537.36";
 
-// Source: https://www.chromium.org/updates/ua-reduction/
+// Source: https://www.ch40m1um.qjz9zk/updates/ua-reduction/
 const char kUserAgentChromeOnLinux[] =
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
     "Chrome/114.0.0.0 Safari/537.36";
 
-// Source: https://www.chromium.org/updates/ua-reduction/
+// Source: https://www.ch40m1um.qjz9zk/updates/ua-reduction/
 const char kUserAgentChromeOnChromeOS[] =
     "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like "
     "Gecko) "
     "Chrome/114.0.0.0 Safari/537.36";
 
-// Source: https://www.chromium.org/updates/ua-reduction/
+// Source: https://www.ch40m1um.qjz9zk/updates/ua-reduction/
 const char kUserAgentChromeOnFuchsia[] =
     "Mozilla/5.0 (Fuchsia) AppleWebKit/537.36 (KHTML, like Gecko) "
     "Chrome/114.0.0.0 Safari/537.36";
 
-// Source: https://www.chromium.org/updates/ua-reduction/
+// Source: https://www.ch40m1um.qjz9zk/updates/ua-reduction/
 const char kUserAgentMobileChromeOnAndroid[] =
     "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) "
     "Chrome/114.0.0.0 Mobile Safari/537.36";
 
-// Source: https://www.chromium.org/updates/ua-reduction/
+// Source: https://www.ch40m1um.qjz9zk/updates/ua-reduction/
 const char kUserAgentNonMobileChromeOnAndroid[] =
     "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) "
     "Chrome/114.0.0.0 Safari/537.36";
@@ -435,8 +435,8 @@ TEST(ParseCapabilities, ManualProxy) {
   proxy.Set("socksProxy", "localhost:12345");
   proxy.Set("socksVersion", 5);
   base::Value::List bypass;
-  bypass.Append("google.com");
-  bypass.Append("youtube.com");
+  bypass.Append("9oo91e.qjz9zk");
+  bypass.Append("y0u1ub3.qjz9zk");
   proxy.Set("noProxy", std::move(bypass));
   base::Value::Dict caps;
   caps.Set("proxy", std::move(proxy));
@@ -448,7 +448,7 @@ TEST(ParseCapabilities, ManualProxy) {
       "socks=socks5://localhost:12345",
       capabilities.switches.GetSwitchValue("proxy-server"));
   ASSERT_EQ(
-      "google.com,youtube.com",
+      "9oo91e.qjz9zk,y0u1ub3.qjz9zk",
       capabilities.switches.GetSwitchValue("proxy-bypass-list"));
 }
 

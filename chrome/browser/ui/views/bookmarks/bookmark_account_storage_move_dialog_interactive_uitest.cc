@@ -59,7 +59,7 @@ class BookmarkAccountStorageMoveDialogInteractiveTest
     signin::IdentityManager* identity_manager =
         IdentityManagerFactory::GetForProfile(browser()->profile());
     AccountInfo account_info = signin::MakePrimaryAccountAvailable(
-        identity_manager, "foo@gmail.com", signin::ConsentLevel::kSignin);
+        identity_manager, "foo@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     signin::SimulateAccountImageFetch(identity_manager, account_info.account_id,
                                       "https://avatar.com/avatar.png",
                                       gfx::test::CreateImage(/*size=*/32));

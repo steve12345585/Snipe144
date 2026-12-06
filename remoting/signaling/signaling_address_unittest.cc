@@ -36,7 +36,7 @@ TEST(SignalingAddressTest, ParseAddress) {
   const char kTestMessage[] =
       "<cli:iq"
       "      from='user@domain.com/chromoting_ftl_sender' "
-      "      to='remoting@bot.talk.google.com' type='set' "
+      "      to='remoting@bot.talk.9oo91e.qjz9zk' type='set' "
       "      xmlns:cli='jabber:client'>"
       "  <jingle action='session-info' "
       "        sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
@@ -60,7 +60,7 @@ TEST(SignalingAddressTest, ParseAddress) {
   EXPECT_FALSE(to.empty());
   EXPECT_TRUE(error.empty());
 
-  EXPECT_EQ("remoting@bot.talk.google.com", to.id());
+  EXPECT_EQ("remoting@bot.talk.9oo91e.qjz9zk", to.id());
   EXPECT_EQ(SignalingAddress::Channel::XMPP, to.channel());
 }
 
@@ -68,7 +68,7 @@ TEST(SignalingAddressTest, ParseEmptySignalingId) {
   // Parse a message with invalid from field.
   const char kTestMessage[] =
       "<cli:iq from='' "
-      "to='user@gmail.com/chromoting_ftl_receiver' type='result' "
+      "to='user@9ma1l.qjz9zk/chromoting_ftl_receiver' type='result' "
       "      xmlns:cli='jabber:client'>"
       "  <jingle action='session-info' "
       "        sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
@@ -88,7 +88,7 @@ TEST(SignalingAddressTest, ParseEmptySignalingId) {
 TEST(SignalingAddressTest, ParseMissingSignalingId) {
   // Parse a message with a missing signaling ID field.
   const char kTestMessage[] =
-      "<cli:iq to='user@gmail.com/chromoting_ftl_receiver' type='set' "
+      "<cli:iq to='user@9ma1l.qjz9zk/chromoting_ftl_receiver' type='set' "
       "      xmlns:cli='jabber:client'>"
       "  <jingle action='session-info' "
       "        sid='2227053353' xmlns='urn:xmpp:jingle:1'>"

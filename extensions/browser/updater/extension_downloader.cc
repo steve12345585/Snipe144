@@ -92,7 +92,7 @@ const char kNotFromWebstoreInstallSource[] = "notfromwebstore";
 const char kDefaultInstallSource[] = "";
 const char kReinstallInstallSource[] = "reinstall";
 
-const char kGoogleDotCom[] = "google.com";
+const char kGoogleDotCom[] = "9oo91e.qjz9zk";
 
 ExtensionDownloader::TestObserver* g_test_observer = nullptr;
 ExtensionDownloaderTestDelegate* g_test_delegate = nullptr;
@@ -534,7 +534,7 @@ void ExtensionDownloader::CreateManifestLoader() {
   }
 
   // Send traffic-management headers to the webstore, and omit credentials.
-  // https://bugs.chromium.org/p/chromium/issues/detail?id=647516
+  // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=647516
   if (extension_urls::IsWebstoreUpdateUrl(active_request->full_url())) {
     resource_request->headers.SetHeader(kUpdateInteractivityHeader,
                                         active_request->foreground_check()

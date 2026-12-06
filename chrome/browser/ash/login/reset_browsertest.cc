@@ -39,8 +39,8 @@
 namespace ash {
 namespace {
 
-constexpr char kTestUser1[] = "test-user1@gmail.com";
-constexpr GaiaId::Literal kTestUser1GaiaId("test-user1@gmail.com");
+constexpr char kTestUser1[] = "test-user1@9ma1l.qjz9zk";
+constexpr GaiaId::Literal kTestUser1GaiaId("test-user1@9ma1l.qjz9zk");
 
 // HTML Elements
 constexpr char kResetScreen[] = "reset";

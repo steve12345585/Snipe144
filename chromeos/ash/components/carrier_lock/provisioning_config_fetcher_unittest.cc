@@ -20,7 +20,7 @@ namespace ash::carrier_lock {
 
 namespace {
 const char kProvisioningUrl[] =
-    "https://afwprovisioning-pa.googleapis.com"
+    "https://afwprovisioning-pa.9oo91eapis.qjz9zk"
     "/v1/get_device_provisioning_record";
 
 const char kManufacturer[] = "Google";

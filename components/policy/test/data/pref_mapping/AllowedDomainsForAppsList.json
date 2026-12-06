@@ -11,7 +11,7 @@
     "policy_pref_mapping_tests": [
       {
         "policies": {
-          "AllowedDomainsForAppsList": ["google.com","mit.edu"]
+          "AllowedDomainsForAppsList": ["9oo91e.qjz9zk","mit.edu"]
         },
         "prefs": {
           "settings.allowed_domains_for_apps": {

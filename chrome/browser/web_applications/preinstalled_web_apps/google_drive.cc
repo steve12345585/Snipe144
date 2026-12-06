@@ -113,7 +113,7 @@ constexpr Translation kNameTranslations[] = {
 ExternalInstallOptions GetConfigForGoogleDrive(bool is_standalone) {
   ExternalInstallOptions options(
       /*install_url=*/GURL(
-          "https://drive.google.com/drive/installwebapp?usp=chrome_default"),
+          "https://drive.9oo91e.qjz9zk/drive/installwebapp?usp=chrome_default"),
       /*user_display_mode=*/
       is_standalone ? mojom::UserDisplayMode::kStandalone
                     : mojom::UserDisplayMode::kBrowser,
@@ -126,14 +126,14 @@ ExternalInstallOptions GetConfigForGoogleDrive(bool is_standalone) {
 
   options.only_use_app_info_factory = true;
   options.app_info_factory = base::BindRepeating([]() {
-    GURL start_url = GURL("https://drive.google.com/?lfhs=2");
+    GURL start_url = GURL("https://drive.9oo91e.qjz9zk/?lfhs=2");
     // `manifest_id` must remain fixed even if start_url changes.
     webapps::ManifestId manifest_id = GenerateManifestIdFromStartUrlOnly(
-        GURL("https://drive.google.com/?lfhs=2"));
+        GURL("https://drive.9oo91e.qjz9zk/?lfhs=2"));
     auto info = std::make_unique<WebAppInstallInfo>(manifest_id, start_url);
     info->title =
         base::UTF8ToUTF16(GetTranslatedName("Google Drive", kNameTranslations));
-    info->scope = GURL("https://drive.google.com/");
+    info->scope = GURL("https://drive.9oo91e.qjz9zk/");
     info->display_mode = DisplayMode::kStandalone;
     info->icon_bitmaps.any =
         LoadBundledIcons({IDR_PREINSTALLED_WEB_APPS_GOOGLE_DRIVE_ICON_192_PNG});

@@ -120,7 +120,7 @@ using OnPrefetchRedirectCallback = base::RepeatingCallback<void(
     network::mojom::URLResponseHeadPtr response_head)>;
 
 // Design doc for ServiceWorker+Prefetch support:
-// https://docs.google.com/document/d/1kbs8YJuh93F_K6JqW84YSsjVWcAeU41Mj9nwPr6IXRs/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1kbs8YJuh93F_K6JqW84YSsjVWcAeU41Mj9nwPr6IXRs/edit?usp=sharing
 enum class PrefetchServiceWorkerState {
   // [Final state] All prefetch requests are ineligible for allowing
   // ServiceWorker interception. This is the existing behavior with the

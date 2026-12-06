@@ -15,7 +15,7 @@
 /**
  * @fileoverview Utilities for manipulating arrays.
  *
- * @author arv@google.com (Erik Arvidsson)
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson)
  */
 
 

@@ -13,7 +13,7 @@ from infra import ChromeEnterpriseTestCase
 class AppsShortcutEnabledTest(ChromeEnterpriseTestCase):
   """Test the ShowAppsShortcutInBookmarkBar policy.
 
-  See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=ShowAppsShortcutInBookmarkBar"""
+  See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=ShowAppsShortcutInBookmarkBar"""
 
   Policy = 'ShowAppsShortcutInBookmarkBar'
 

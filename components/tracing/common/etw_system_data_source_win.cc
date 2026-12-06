@@ -110,11 +110,11 @@ void EtwSystemDataSource::OnStart(const StartArgs&) {
   EVENT_TRACE_PROPERTIES& p = *prop.get();
 
   // QPC timer accuracy.
-  // https://learn.microsoft.com/en-us/windows/win32/etw/wnode-header
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/etw/wnode-header
   p.Wnode.ClientContext = 1;
   // Windows 8 and later supports SystemTraceProvider in multiple
   // private session that's not NT Kernel Logger.
-  // https://learn.microsoft.com/en-us/windows/win32/etw/configuring-and-starting-a-systemtraceprovider-session#enable-a-systemtraceprovider-session
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/etw/configuring-and-starting-a-systemtraceprovider-session#enable-a-systemtraceprovider-session
   prop.SetLoggerName(kEtwSystemSessionName);
   p.Wnode.Guid = kChromeEtwSystemGuid;
   p.LogFileMode = EVENT_TRACE_REAL_TIME_MODE | EVENT_TRACE_SYSTEM_LOGGER_MODE;

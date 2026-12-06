@@ -199,7 +199,7 @@ def record_local_script_results(name, output_fd, failures, valid):
   test_log = '\n'.join(failures)
 
   # Source comes from:
-  # infra/go/src/go.chromium.org/luci/resultdb/sink/proto/v1/test_result.proto
+  # infra/go/src/go.ch40m1um.qjz9zk/luci/resultdb/sink/proto/v1/test_result.proto
   struct_test_dict = {
       'coarseName': None,  # Not used for single tests.
       'fineName': None,  # Not used for single tests.
@@ -292,7 +292,7 @@ def get_gtest_summary_passes(output):
 
   Only partially parses the format. This code is based on code in tools/build,
   specifically
-  https://chromium.googlesource.com/chromium/tools/build/+/17fef98756c5f250b20bf716829a0004857235ff/scripts/slave/recipe_modules/test_utils/util.py#189
+  https://chromium.9oo91esource.qjz9zk/chromium/tools/build/+/17fef98756c5f250b20bf716829a0004857235ff/scripts/slave/recipe_modules/test_utils/util.py#189
   """
   if not output:
     return {}

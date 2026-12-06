@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of NewTabPage histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -97,8 +97,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ActionAndroid2" enum="NewTabPageActionAndroid2"
     expires_after="2026-05-24">
-  <owner>twellington@chromium.org</owner>
-  <owner>finkm@chromium.org</owner>
+  <owner>twellington@ch40m1um.qjz9zk</owner>
+  <owner>finkm@ch40m1um.qjz9zk</owner>
   <summary>
     Actions taken from the new tab page on Android. These actions may navigate
     away from the NTP (e.g. searching in the omnibox or opening a bookmark), but
@@ -109,15 +109,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ActionChips.Click" enum="ChipType"
     expires_after="2026-05-01">
-  <owner>giannich@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>giannich@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>Logged when any Action Chips was clicked by the user.</summary>
 </histogram>
 
 <histogram name="NewTabPage.ActionChips.Handler.ActionChipsRetrievalLatency"
     units="ms" expires_after="2026-05-01">
-  <owner>giannich@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>giannich@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The time it took for the handler to generate the Action Chips in
     milliseconds. This measurement is taken whenever there is a call to build
@@ -128,16 +128,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ActionChips.Shown" enum="ChipType"
     expires_after="2026-05-01">
-  <owner>giannich@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>giannich@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>Logged when any Action Chips was shown to the user.</summary>
 </histogram>
 
 <histogram name="NewTabPage.ActionChips.ToggledVisibility"
     enum="BooleanVisible" expires_after="2026-05-01">
-  <owner>rtatum@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when New Tab Page Action Chips visibility is toggled via Customize
     Chrome. This toggle is only available in the Customize Chrome Side Panel
@@ -148,8 +148,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ActionChips.WebUI.InitialLoadLatency" units="ms"
     expires_after="2026-05-01">
-  <owner>giannich@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>giannich@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The time it took for the Action Chips to initially load on the WebUI in
     milliseconds, from the start of the NTP load until they are fully rendered.
@@ -161,8 +161,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ActioniOS" enum="NewTabPageActioniOS"
     expires_after="2026-02-01">
-  <owner>justincohen@chromium.org</owner>
-  <owner>gambard@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>gambard@ch40m1um.qjz9zk</owner>
   <summary>
     Actions taken by users from the new tab page on iOS. These actions may
     navigate away from the NTP (e.g. searching in the omnibox or opening a
@@ -173,8 +173,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.AsHomeSurface" enum="Boolean"
     expires_after="2026-11-23">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records total impressions of a NTP showing as the home surface, including at
     startup when users haven't used Chrome for 8 hours and via back operations.
@@ -184,8 +184,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.AsHomeSurface.ShownAtStartup" enum="Boolean"
     expires_after="2026-11-23">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records impressions of a NTP is showing as the home surface at a cold or
     warm startup when users haven't used Chrome for 8 hours, and only records
@@ -195,9 +195,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.BackgroundImageSource"
     enum="NTPBackgroundImageSource" expires_after="2026-05-24">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of background image that is set. Only recorded once per
     NTP.
@@ -207,9 +207,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.BackgroundService.Collections.RequestLatency{NewTabPage_BackgroundService_RequestLatency}"
     units="ms" expires_after="2026-01-18">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The time it took until a request from the New Tab Page for Backdrop
     Collections was served. {NewTabPage_BackgroundService_RequestLatency}
@@ -222,9 +222,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.BackgroundService.Images.Headers.ErrorDetected"
     enum="NTPImageType" expires_after="2026-02-01">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records image's type when an error is detected via its URL headers.
 
@@ -235,9 +235,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.BackgroundService.Images.Headers.RequestLatency"
     units="ms" expires_after="2025-10-26">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes to download an image's URL headers.
 
@@ -248,9 +248,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.BackgroundService.Images.Headers.StatusCode"
     units="HttpResponseCode" expires_after="2025-12-14">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the HTTP response status code of New Tab Page image URL header
     requests.
@@ -263,9 +263,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.BackgroundService.Images.RequestLatency{NewTabPage_BackgroundService_RequestLatency}"
     units="ms" expires_after="2025-11-03">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The time it took until a request from the New Tab Page for Backdrop Images
     was served. {NewTabPage_BackgroundService_RequestLatency}
@@ -278,9 +278,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ChromeWebStoreOpen" enum="NTPChromeWebStoreOpen"
     expires_after="2023-11-18">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs where a user opened the Chrome Web Store link from in Customize Chrome.
     Only logged on the 1P NTP. Note that even if the user has Google as their
@@ -290,9 +290,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="NewTabPage.Click" enum="NTPElement" expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when the NTP was clicked. Only logged on the 1P NTP. Be aware that
     this may undercount clicks on nested OGB iframes. Note that even if the user
@@ -303,9 +303,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Collections.IdOnLoad" enum="NTPCollectionId"
     expires_after="2026-05-24">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The collection id of user's background image on the NTP. Only recorded once
     per NTP. Note that even if the user has Google as their default search
@@ -316,9 +316,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Composebox.FromNTPLoadToSessionStart" units="ms"
     expires_after="2026-06-17">
-  <owner>niharm@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>niharm@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds since navigation start, it took a
     Compose Plate session to start. Recorded when the user clicks on the compose
@@ -329,9 +329,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ComposeEntrypoint.Click.UserTextPresent"
     enum="Boolean" expires_after="2026-06-10">
-  <owner>niharm@google.com</owner>
-  <owner>ananyaseelam@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>niharm@9oo91e.qjz9zk</owner>
+  <owner>ananyaseelam@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the user clicks on the compose entrypoint in the desktop NTP
     realbox. Records whether the user had text in the realbox at the time they
@@ -342,9 +342,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ComposeEntrypoint.Shown" enum="BooleanShown"
     expires_after="2026-06-10">
-  <owner>niharm@google.com</owner>
-  <owner>ananyaseelam@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>niharm@9oo91e.qjz9zk</owner>
+  <owner>ananyaseelam@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the compose entrypoint is shown in the desktop NTP realbox.
     This is recorded once when the NTP is attached to DOM. It is not shown for
@@ -354,8 +354,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Composeplate.Impression" enum="BooleanVisible"
     expires_after="2026-04-05">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record whether the composeplate row is displayed on the New Tab Page. The
     histogram is logged on New tab page and is Android-only.
@@ -364,9 +364,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ConcretePage" enum="NewTabPageConcretePage"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the concrete page loaded when navigating to chrome://newtab.
     Recorded on every NTP load.
@@ -375,8 +375,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.ContentSuggestions.ArticlesListVisible"
     enum="BooleanVisible" expires_after="2026-05-24">
-  <owner>freedjm@chromium.org</owner>
-  <owner>feed@chromium.org</owner>
+  <owner>freedjm@ch40m1um.qjz9zk</owner>
+  <owner>feed@ch40m1um.qjz9zk</owner>
   <summary>
     Android: Whether article suggestions on New Tab Page are set visible by user
     on startup and when the visibility is changed.
@@ -390,8 +390,8 @@ chromium-metrics-reviews@google.com.
      metric as long as we have a feed, and it will be removed with the
      feed code if the feed is ever removed. -->
 
-  <owner>freedjm@chromium.org</owner>
-  <owner>feed@chromium.org</owner>
+  <owner>freedjm@ch40m1um.qjz9zk</owner>
+  <owner>feed@ch40m1um.qjz9zk</owner>
   <summary>
     Android / iOS (M128+): The position of the For-You card on the NTP, that is
     clicked through to the host website of the content. We track the position
@@ -416,8 +416,8 @@ chromium-metrics-reviews@google.com.
        metric as long as we have a feed, and it will be removed with
        the feed code if the feed is ever removed. -->
 
-  <owner>freedjm@chromium.org</owner>
-  <owner>feed@chromium.org</owner>
+  <owner>freedjm@ch40m1um.qjz9zk</owner>
+  <owner>feed@ch40m1um.qjz9zk</owner>
   <summary>
     Android: The position of a For-You card that was shown on the NTP. A card is
     considered shown when at least 2/3 of its height is visible on the screen.
@@ -434,8 +434,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="NewTabPage.Count" units="count" expires_after="2026-04-26">
-  <owner>kawasin@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Count the simultaneous New Tab Page. This is recorded when a new tab page is
     created. The count contains the created page.
@@ -444,9 +444,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.AllCardsEnabled"
     enum="BooleanEnabled" expires_after="2026-12-01">
-  <owner>jhimawan@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>jhimawan@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Android: Records when the all cards switch is toggled on or off. The
     histogram is logged each time a user clicks the toggle switch in the NTP
@@ -457,9 +457,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.BottomSheet.Shown"
     enum="NtpCustomizationBottomSheetType" expires_after="2026-04-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yanlinghu@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yanlinghu@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Android: Records the type of bottom sheet each time the customization bottom
     sheet is shown. The histogram is logged when the user opens a NTP
@@ -470,9 +470,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.MvtEnabled" enum="BooleanEnabled"
     expires_after="2026-08-31">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yanlinghu@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yanlinghu@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Android: Records when the Most Visited Tiles section on the New Tab Page is
     toggled to be visible or invisible. The histogram is logged each time a user
@@ -483,10 +483,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.OpenBottomSheetEntry"
     enum="NtpCustomizationEntryPoint" expires_after="2026-04-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
-  <owner>yanlinghu@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
+  <owner>yanlinghu@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Android: Records the number of times the initial NTP customization bottom
     sheet is opened by the user, categorized by the specific source of the
@@ -499,9 +499,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.Theme.ChromeColor.Click"
     enum="NtpThemeColorId" expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yyanting@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yyanting@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the last color ID of the Chrome theme colors that was selected by
     the user from the Chrome Colors bottom sheet. This metric is logged when the
@@ -511,9 +511,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.Theme.ChromeColor.TurnOnDailyRefresh"
     enum="BooleanEnabled" expires_after="2026-05-28">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yyanting@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yyanting@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user toggles on or off daily refresh for Chrome Colors.
     This metric is logged when the Chrome Colors bottom sheet is closed. This
@@ -524,9 +524,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Customization.Theme.ThemeCollection.CollectionSelected"
     enum="NTPCollectionId" expires_after="2026-05-17">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yyanting@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yyanting@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the total number of selections of the theme inside collection sub
     category. This is logged only for the first selection within a specific
@@ -538,9 +538,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.Theme.ThemeCollection.CollectionShow"
     enum="NTPCollectionId" expires_after="2026-05-17">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yyanting@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yyanting@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the total number of impressions of the theme collection sub
     categories shown in the New Tab Page customization. This histogram is logged
@@ -551,9 +551,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.Theme.Type"
     enum="NtpBackgroundImageType" expires_after="2026-05-10">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yyanting@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yyanting@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of theme selected for the New Tab Page background. This is
     logged once per cold startup. This metric is logged on Android only.
@@ -564,9 +564,9 @@ chromium-metrics-reviews@google.com.
     name="NewTabPage.Customization.Theme.UploadImage.PreviewInteractions"
     enum="NtpCustomizationThemeUploadImagePreviewInteractions"
     expires_after="2026-11-03">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yyanting@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yyanting@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of user interactions with the theme upload image preview
     dialog. The histogram is logged every time when the user interacts with the
@@ -576,9 +576,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.Theme.UploadImage.PreviewShow"
     enum="BooleanVisible" expires_after="2026-11-03">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yyanting@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yyanting@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the total number of impressions of the theme upload image preview
     dialog. The histogram is logged every time when the theme upload image
@@ -590,9 +590,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Customization.UserEngagement.MostVisitedSitesEnabled"
     enum="BooleanVisible" expires_after="2026-06-30">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yanlinghu@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yanlinghu@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Records the visibility state of the Most Visited Tiles section on the New
     Tab Page. The histogram is logged when Chrome is launched in cold startup.
@@ -602,9 +602,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customization.{ModuleToggleState}"
     enum="ModuleType" expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>yanlinghu@google.com</owner>
-  <owner>clank-start@google.com</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>yanlinghu@9oo91e.qjz9zk</owner>
+  <owner>clank-start@9oo91e.qjz9zk</owner>
   <summary>
     Android: Records when a module is activated or deactivated in the NTP Cards
     bottom sheet. The histogram is logged in response to a user clicking on the
@@ -615,9 +615,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.CustomizeChromeBackgroundAction"
     enum="NTPCustomizeChromeBackgroundAction" expires_after="2026-01-31">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actions performed when configuring a 'Chrome background' image
     on the New Tab Page. Since most actions are sequential, this may indicate
@@ -627,9 +627,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.CustomizeChromeOpened"
     enum="NTPCustomizeChromeEntryPoint" expires_after="2026-05-24">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Captures calls to open Customize Chrome on the NTP. Calls can be made to
     open Customize Chrome while it is already open. Opening Customize Chrome
@@ -640,9 +640,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.CustomizeChromePromoEligibility"
     enum="NTPCustomizeChromePromoEligibility" expires_after="2026-05-10">
-  <owner>kbajkiewicz@google.com</owner>
-  <owner>rsult@google.com</owner>
-  <owner>chrome-signin-desktop-team@google.com</owner>
+  <owner>kbajkiewicz@9oo91e.qjz9zk</owner>
+  <owner>rsult@9oo91e.qjz9zk</owner>
+  <owner>chrome-signin-desktop-team@9oo91e.qjz9zk</owner>
   <summary>
     Captures the eligibility for Customize Chrome Promo. Recorded every time the
     1P NTP opens.
@@ -651,10 +651,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.CustomizeChromeSidePanelAction"
     enum="NTPCustomizeChromeSidePanelAction" expires_after="2026-04-26">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actions performed for customizing Chrome within the Customize
     Chrome Side Panel on the New Tab Page. Since most actions are sequential,
@@ -664,9 +664,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Customized" enum="NTPCustomizedFeatures"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The New Tab Page features that have been customized by the user; logged per
     NTP load.
@@ -675,9 +675,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.CustomizedShortcuts"
     enum="NTPCustomizedShortcutSettings" expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The New Tab Page shortcut settings that can be customized by the user,
     including shortcut type (i.e. most visited vs custom links) and visibility;
@@ -687,9 +687,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.CustomizeLocalImageBackgroundAction"
     enum="NTPCustomizeLocalImageBackgroundAction" expires_after="2026-01-31">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actions performed when uploading a local image as the
     background on the New Tab Page. Since most actions are sequential, this may
@@ -699,9 +699,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.CustomizeShortcutAction"
     enum="NTPCustomizeShortcutAction" expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actions performed when configuring shortcuts on the New Tab
     Page.
@@ -710,9 +710,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Drive.FileClick" units="index"
     expires_after="2026-03-29">
-  <owner>rtatum@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when a user clicks on a file within the Drive Module. The index is
     equal to the index of the file.
@@ -723,9 +723,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Used for Chirp monitoring. -->
 
-  <owner>rtatum@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the number of files returned by ItemSuggest. Logged every time the
     Drive module successfully processed an ItemSuggest response.
@@ -736,9 +736,9 @@ chromium-metrics-reviews@google.com.
     enum="ItemSuggestRequestResult" expires_after="never">
 <!-- expires-never: Used for Chirp monitoring. -->
 
-  <owner>rtatum@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the result of a request to the ItemSuggest API. Logged every time the
     Drive module makes an ItemSuggest request.
@@ -747,8 +747,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.FailToShowHomeSurfaceUI"
     enum="FailToShowHomeSurfaceReason" expires_after="2026-11-23">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the reason of why failed to show a home surface UI on the chosen
     NTP. Logged in cold or warm startup when failed to show the home surface UI.
@@ -758,8 +758,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.FakeSearchBox.ComposeplateButton.Impression2"
     enum="BooleanVisible" expires_after="2026-04-05">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total number of impressions of the fake search box composeplate
     view on the New Tab Page. The histogram is logged on New tab page and is
@@ -769,8 +769,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.FakeSearchBox.Impression2" enum="BooleanVisible"
     expires_after="2026-04-05">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total number of impressions of the fake search box on the New Tab
     Page. This logs a baseline impression count for the button in the fake
@@ -781,25 +781,25 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Footer.Click" enum="FooterElement"
     expires_after="2026-03-29">
-  <owner>temao@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>Logged when the Footer was clicked.</summary>
 </histogram>
 
 <histogram name="NewTabPage.Footer.ContextMenuClicked"
     enum="FooterContextMenuItem" expires_after="2026-01-23">
-  <owner>temao@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>Logged when item in footer's context menu is clicked.</summary>
 </histogram>
 
 <histogram name="NewTabPage.Footer.CustomizeChromeOpened"
     enum="FooterCustomizeChromeEntryPoint" expires_after="2026-03-29">
-  <owner>temao@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Captures calls to open Customize Chrome on the Footer. Calls can be made to
     open Customize Chrome while it is already open. Opening Customize Chrome
@@ -810,10 +810,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Footer.NoticeItem" enum="FooterNoticeItem"
     expires_after="2026-05-10">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>esalma@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>esalma@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs type of footer notice shown in New Tab Footer when a new tab page is
     opened.
@@ -822,9 +822,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Footer.ShownTime" units="ms"
     expires_after="2026-04-05">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds, between when the New Tab Footer was
     triggered to be shown and when it was shown.
@@ -833,9 +833,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Footer.ToggledVisibility{FooterToggleSource}"
     enum="BooleanVisible" expires_after="2026-04-05">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when New Tab Footer visibility is toggled via Customize Chrome.
   </summary>
@@ -850,9 +850,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Footer.VisibleOnLoad" enum="BooleanVisible"
     expires_after="2026-04-05">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Whether New Tab Footer is visible when a new tab page is opened.
   </summary>
@@ -860,9 +860,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Footer.WebUI.LoadCompletedTime" units="ms"
     expires_after="2026-04-05">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time between the RenderFrameHost StartProvisionalLoad event
     and the RenderFrameHost DocumentOnLoadCompleted event for the New Tab
@@ -872,9 +872,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Footer.WebUI.LoadDocumentTime" units="ms"
     expires_after="2026-04-05">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time between the RenderFrameHost StartProvisionalLoad and
     DidFinishDocumentLoad events for the New Tab Footer's WebUI.
@@ -883,9 +883,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.GoogleCalendar.EventClickIndex" units="count"
     expires_after="2025-10-05">
-  <owner>rtatum@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the index of a clicked calendar event, with the first event at 0.
     Recorded when the header of an event is clicked, but not when other aspects
@@ -895,9 +895,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.GoogleCalendar.RequestResult" units="count"
     expires_after="2025-08-06">
-  <owner>rtatum@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the total number of events returned by the Google Calendar API. This
     will include events that are filtered out in the client, but not events that
@@ -908,9 +908,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.GoogleCalendar.ShownEvents" units="count"
     expires_after="2025-12-07">
-  <owner>rtatum@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the number of events shown on the Google Calendar Card after filtering
     the response from the API. This will never be more than the number of events
@@ -921,9 +921,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.GoogleCalendar.UserAction" enum="NTPCalendarAction"
     expires_after="2025-10-05">
-  <owner>rtatum@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs count of each type of user action within the NTP Google Calendar module
     depending on which part of the card was interacted with (event title,
@@ -933,9 +933,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.HasCredentials" enum="BooleanYesNo"
     expires_after="2025-01-31">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether Chrome has valid user credentials for the profile the NTP is
     loading in. Logged when the NTP starts loading. Only logged on the 1P NTP.
@@ -946,9 +946,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="NewTabPage.Height" units="pixels" expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Height of the NTP viewport in CSS pixels. Logged when the NTP loads. Only
     logged on the 1P NTP. Note that even if the user has Google as their default
@@ -959,9 +959,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Images.ShownTime{ImageType}" units="ms"
     expires_after="2026-05-24">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The elapsed time between when {ImageType} is requested by the NTP frontend
     and when it is loaded.
@@ -984,8 +984,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Incognito.OmniboxAutofocus.OnFocus.KeyboardHeightPercentage"
     units="Percents" expires_after="2026-05-01">
-  <owner>kalinino@google.com</owner>
-  <owner>polonium@google.com</owner>
+  <owner>kalinino@9oo91e.qjz9zk</owner>
+  <owner>polonium@9oo91e.qjz9zk</owner>
   <summary>
     The software keyboard height as a percentage of the tab height. Emitted when
     the omnibox was focused for any reason, including autofocus. This metric is
@@ -999,8 +999,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Incognito.OmniboxAutofocus.OnFocus.NtpTextContentNoPaddingsHeightPercentage"
     units="Percents" expires_after="2026-05-01">
-  <owner>kalinino@google.com</owner>
-  <owner>polonium@google.com</owner>
+  <owner>kalinino@9oo91e.qjz9zk</owner>
+  <owner>polonium@9oo91e.qjz9zk</owner>
   <summary>
     The height of the Incognito New Tab Page's text content, expressed as a
     percentage of the tab height. This value can exceed 100%. This measurement
@@ -1016,8 +1016,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Incognito.OmniboxAutofocus.OnFocus.NtpTextContentWithTopPaddingHeightPercentage"
     units="Percents" expires_after="2026-05-01">
-  <owner>kalinino@google.com</owner>
-  <owner>polonium@google.com</owner>
+  <owner>kalinino@9oo91e.qjz9zk</owner>
+  <owner>polonium@9oo91e.qjz9zk</owner>
   <summary>
     The height of the Incognito New Tab Page's text content, expressed as a
     percentage of the tab height. This value can exceed 100%. This measurement
@@ -1033,8 +1033,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Incognito.OmniboxAutofocus.OnFocus.ZeroSuggestSuppressed"
     enum="Boolean" expires_after="2026-05-01">
-  <owner>kalinino@google.com</owner>
-  <owner>polonium@google.com</owner>
+  <owner>kalinino@9oo91e.qjz9zk</owner>
+  <owner>polonium@9oo91e.qjz9zk</owner>
   <summary>
     Records when a Zero-Prefix Suggestions (ZPS) request is suppressed on the
     Incognito New Tab Page due to the Omnibox autofocus being activated.
@@ -1055,8 +1055,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Incognito.OmniboxAutofocus.Outcome"
     enum="OmniboxAutofocusOutcome" expires_after="2026-05-01">
-  <owner>kalinino@google.com</owner>
-  <owner>polonium@google.com</owner>
+  <owner>kalinino@9oo91e.qjz9zk</owner>
+  <owner>polonium@9oo91e.qjz9zk</owner>
   <summary>
     Records the outcome of the omnibox autofocus logic on the Incognito New Tab
     Page. Emitted each time a new Incognito tab is opened. The value indicates
@@ -1072,8 +1072,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Incognito.OmniboxAutofocus.{FocusEvent}.NtpTextContentNoPaddingsBehindKeyboardHeightPercentage"
     units="Percents" expires_after="2026-05-01">
-  <owner>kalinino@google.com</owner>
-  <owner>polonium@google.com</owner>
+  <owner>kalinino@9oo91e.qjz9zk</owner>
+  <owner>polonium@9oo91e.qjz9zk</owner>
   <summary>
     The percentage of the Incognito New Tab Page's text content that is hidden
     by the software keyboard. This calculation is based on the text content's
@@ -1096,8 +1096,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Incognito.OmniboxAutofocus.{FocusEvent}.NtpTextContentWithTopPaddingBehindKeyboardHeightPercentage"
     units="Percents" expires_after="2026-05-01">
-  <owner>kalinino@google.com</owner>
-  <owner>polonium@google.com</owner>
+  <owner>kalinino@9oo91e.qjz9zk</owner>
+  <owner>polonium@9oo91e.qjz9zk</owner>
   <summary>
     The percentage of the Incognito New Tab Page's text content that is hidden
     by the software keyboard. This calculation is based on the text content's
@@ -1119,8 +1119,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Incognito.TimeToFirstNavigation" units="ms"
     expires_after="2026-05-01">
-  <owner>kalinino@google.com</owner>
-  <owner>polonium@google.com</owner>
+  <owner>kalinino@9oo91e.qjz9zk</owner>
+  <owner>polonium@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration from when the Incognito New Tab Page completes loading
     to the initiation of the first user navigation away from it. Emitted when
@@ -1133,10 +1133,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Lens.UploadDialog.DialogAction"
     enum="NewTabPageLensUploadDialogActions" expires_after="2025-02-10">
-  <owner>nguyenbryan@google.com</owner>
-  <owner>yowakita@google.com</owner>
-  <owner>bbonnet@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>nguyenbryan@9oo91e.qjz9zk</owner>
+  <owner>yowakita@9oo91e.qjz9zk</owner>
+  <owner>bbonnet@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Actions that take place on the Lens upload dialog on the new tab page. These
     may indicate user actions (interactions with the form) or the results of
@@ -1149,10 +1149,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Lens.UploadDialog.DialogError"
     enum="NewTabPageLensUploadDialogErrors" expires_after="2023-11-19">
-  <owner>nguyenbryan@google.com</owner>
-  <owner>yowakita@google.com</owner>
-  <owner>bbonnet@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>nguyenbryan@9oo91e.qjz9zk</owner>
+  <owner>yowakita@9oo91e.qjz9zk</owner>
+  <owner>bbonnet@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Errors that occur during use of the Lens upload dialog on the new tab
     page.These may indicate user error (e.g. an unusable file or URL) or
@@ -1164,9 +1164,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.LoadTime{NewTabPageTimings}" units="ms"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Histogram of the time, in milliseconds, it took for the NTP to load all of
@@ -1189,10 +1189,10 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The number of clicks on the static/call-to-action/animated logo on the NTP.
 
@@ -1203,9 +1203,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.LogoDownloadOutcome"
     enum="NewTabPageLogoDownloadOutcome" expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Outcome of downloading search provider's logos. It measures whether
     download/parsing is successful, revalidation and parsing work properly, etc.
@@ -1214,9 +1214,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.LogoDownloadTime" units="ms"
     expires_after="2025-01-31">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time it took to download the static logo. This includes
     requests where there was no logo, or where an existing logo was revalidated
@@ -1227,9 +1227,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.LogoImageDownloaded" enum="BooleanFromHTTPCache"
     expires_after="2025-12-28">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     A logo image (static or CTA) was downloaded. Recorded only when the image
     was downloaded and decoded without errors.
@@ -1238,8 +1238,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.LogoShowniOS.GoogleDSE"
     enum="NewTabPageLogoShowniOSGoogleDSEEnum" expires_after="2026-04-01">
-  <owner>jlebel@chromium.org</owner>
-  <owner>chrome-mobile-search@google.com</owner>
+  <owner>jlebel@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mobile-search@9oo91e.qjz9zk</owner>
   <summary>
     Records whenever the Google default search engine logo is displayed in the
     NTP. This metric is recorded only when a NTP is created and it is the only
@@ -1250,8 +1250,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.LogoShowniOS.ThirdPartyDSE"
     enum="NewTabPageLogoShowniOSThirdPartyDSEEnum" expires_after="2026-04-01">
-  <owner>jlebel@chromium.org</owner>
-  <owner>chrome-mobile-search@google.com</owner>
+  <owner>jlebel@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mobile-search@9oo91e.qjz9zk</owner>
   <summary>
     Records whenever the 3rd party default search engine logo is displayed in
     the NTP. This metric is recorded only when a NTP is created and it is the
@@ -1262,9 +1262,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.LogoShownTime2" units="ms"
     expires_after="2025-12-28">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time between opening an NTP and the logo appearing. Only
     recorded when there is a logo, and only recorded once per NTP.
@@ -1273,9 +1273,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.LogoShown{NewTabPageLogoShownFromCache}"
     enum="NewTabPageLogoShown" expires_after="2026-04-05">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The number of static logos and animated logos shown to users. Note that the
     base version of this histogram is recorded both for logos from the cache and
@@ -1291,9 +1291,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MainUi.ShownTime" units="ms"
     expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the time until the top-level ntp-app Custom Element's |ready|
     callback is called. The intention is to measure how quickly the contents of
@@ -1303,9 +1303,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftAuth.AuthError"
     enum="NTPMicrosoftAuthError" expires_after="2026-04-12">
-  <owner>rtatum@google.com</owner>
-  <owner>pauladedeji@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records whenever an error occurs during Microsoft Auth on the 1P NTP. This
     can only occur when Microsoft Authentication module and another Microsoft
@@ -1316,9 +1316,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftAuth.AuthStarted"
     enum="NTPMicrosoftAuthType" expires_after="2026-04-12">
-  <owner>rtatum@google.com</owner>
-  <owner>pauladedeji@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of Microsoft Auth (Silent or Popup) whenever Microsoft
     authentication is initiated by the NTP. This is only logged on the 1P NTP
@@ -1330,9 +1330,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftFiles.FileClick" units="index"
     expires_after="2026-03-22">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the index of a file within the Microsoft files module, with the first
     file index at 0. Recorded when a file is clicked. Only logged on the 1P NTP.
@@ -1344,9 +1344,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftFiles.RecommendationTypeClick"
     enum="MicrosoftFilesRecommendationType" expires_after="2026-03-22">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the type of recommendation for Microsoft Sharepoint/OneDrive files that
     was clicked. Only logged on the 1P NTP. Note that even if the user has
@@ -1357,9 +1357,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftFiles.RequestResult"
     enum="MicrosoftFilesRequestResult" expires_after="2026-05-24">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The result from requesting user files from the Microsoft Graph API. Recorded
     after every request. Only logged on the 1P NTP. Note that even if the user
@@ -1370,9 +1370,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftFiles.ResponseResult" units="count"
     expires_after="2026-05-24">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The response size retrieved from the Microsoft Graph API. Recorded when a
     successful response is retrieved. A response is successful only if the
@@ -1386,9 +1386,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftFiles.ShownFiles.{RecommendationType}"
     units="count" expires_after="2026-05-24">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Count of {RecommendationType} file recommendations shown in the
     SharePoint/OneDrive card. Recorded after all file suggestions have been
@@ -1405,9 +1405,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftFiles.SubstitutionType"
     enum="MicrosoftFilesSubstitutionType" expires_after="2026-01-20">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of substitution that occurred (whether non-insight files
     are subsituted by trending files and vice versa). Recorded after all file
@@ -1421,9 +1421,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MicrosoftFiles.ThrottlingWaitTime" units="seconds"
     expires_after="2026-01-20">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Time in seconds that should be waited out before attempting another request
     to the Microosft Graph API because of throttling. Recorded when the response
@@ -1435,8 +1435,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Module.Click" enum="ModuleTypeOnStartAndNTP"
     expires_after="2026-04-05">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total count of clicks on different modules of the New tab page.
     For most visited tiles: is recorded when 1) user clicks on most visited
@@ -1465,8 +1465,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Module.LongClick" enum="ModuleTypeOnStartAndNTP"
     expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total count of long clicks on different modules of the New tab
     page. For home button: is recorded when user long presses on home button to
@@ -1476,9 +1476,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.AutoRemoval" units="count"
     expires_after="2026-06-30">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged total number of times a module auto-removal event occurred,
     regardless of the number of modules that were auto-removed in that event.
@@ -1490,9 +1490,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.AutoRemovalModuleId" enum="NtpModules"
     expires_after="2026-06-30">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when a module is automatically removed due to inactivity. Records the
     persistent hash of the module ID. Only logged on the 1P NTP. Note that even
@@ -1503,9 +1503,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.AutoRemovalUndone" units="count"
     expires_after="2026-06-30">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged total number of times a module auto-removal was undone by the user,
     regardless of the number of modules that were auto-removed in that event.
@@ -1517,9 +1517,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.AutoRemovalUndoneModuleId"
     enum="NtpModules" expires_after="2026-06-30">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when module auto-removal was undone. Records the persistent hash of
     the module ID. Only logged on the 1P NTP. Note that even if the user has
@@ -1530,9 +1530,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.DataRequest" enum="NtpModules"
     expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records hashes associated with NTP modules. Logged when an NTP module makes
     a data request to a Chrome-external backend. Only logged on the 1P NTP. Note
@@ -1543,9 +1543,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.Disabled{Interaction}" enum="NtpModules"
     expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when a module was disabled by {Interaction}. Only logged on the 1P
     NTP.
@@ -1566,9 +1566,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.Dismissed{NewTabPageModules}" units="count"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the dismissed modules. This is recorded when the user explicitly
     dismisses a module via the module remove button on the New Tab Page. Every
@@ -1582,9 +1582,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.EnabledOnNTPLoad{NewTabPageModules}"
     enum="BooleanEnabled" expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs for each NTP module whether it was enabled after the NTP has
     instantiated the modules. Only logged on the 1P NTP. Note that even if the
@@ -1599,9 +1599,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.Enabled{Interaction}" enum="NtpModules"
     expires_after="2026-01-18">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when a module was enabled by {Interaction}. Only logged on the 1P
     NTP.
@@ -1621,9 +1621,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.Hover" enum="NtpModules"
     expires_after="2026-07-13">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when the user hovers on a module. Only logged once per NTP and
     module. Only logged on the 1P NTP. Note that even if the user has Google as
@@ -1634,9 +1634,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.ImpressionRatio{NewTabPageModules}"
     units="perdecage" expires_after="2026-04-12">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the maximum amount that any (base histogram) or a particular (sub
     histograms) module was visible in the NTP content's area between load and
@@ -1657,9 +1657,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.Impression{NewTabPageModules}" units="ms"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds since navigation start, it took until
     an NTP module header is mostly visible in the window's content area
@@ -1674,9 +1674,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.InfoButtonClicked" enum="NtpModules"
     expires_after="2026-07-13">
-  <owner>pauladedeji@google.com</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the module's id when a user clicks the info button in the module's
     header. Only logged on the 1P NTP. Note that even if the user has Google as
@@ -1687,9 +1687,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.InstanceCount" units="count"
     expires_after="2025-12-28">
-  <owner>romanarora@chromium.org</owner>
-  <owner>danpeng@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>danpeng@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The number of rendered module instances on the NTP. Only logged on the 1P
     NTP. Note that even if the user has Google as their default search engine,
@@ -1700,9 +1700,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.LoadDuration{NewTabPageModules}" units="ms"
     expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time in milliseconds it took for an NTP module to load.
     {NewTabPageModules}
@@ -1714,10 +1714,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.LoadedAfterNTPLoad" units="ms"
     expires_after="2026-07-13">
-  <owner>pauladedeji@google.com</owner>
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds since navigation start, it took until
     an NTP module loaded.
@@ -1728,9 +1728,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.LoadedModulesCount" units="count"
     expires_after="2026-05-17">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The number of rendered modules in the NTP. Only logged on the 1P NTP. Note
     that even if the user has Google as their default search engine, Incognito
@@ -1740,10 +1740,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.LoadedOnNTPLoad" units="ms"
     expires_after="2026-07-13">
-  <owner>pauladedeji@google.com</owner>
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds since navigation start, it took until
     an NTP module loaded.
@@ -1754,9 +1754,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.LoadedWith.{NtpModule}" enum="NtpModules"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     This records what other modules are loaded with {NtpModule} together. Logged
     when the module is loaded. Only logged on the 1P NTP. Note that even if the
@@ -1777,10 +1777,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.Loaded{NewTabPageModules}" units="ms"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>yyushkina@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>yyushkina@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds since navigation start, it took until
     an NTP module loaded.
@@ -1795,10 +1795,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.ReloadedModulesCount" units="count"
     expires_after="2026-07-27">
-  <owner>pauladedeji@google.com</owner>
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The number of rendered modules in the NTP after the modules container has
     reloaded, which usually occurs when a module is enabled after the user has
@@ -1810,10 +1810,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.ReloadedWith.{NtpModule}" enum="NtpModules"
     expires_after="2026-07-13">
-  <owner>pauladedeji@google.com</owner>
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     This records what other modules are loaded with {NtpModule} together. Logged
     when the module container reloads, which usually occurs when a module is
@@ -1836,9 +1836,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.Restored{NewTabPageModules}" units="count"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the restord modules. This is recorded when the user explicitly
     restores a previously dismissed module via the toast on the New Tab Page.
@@ -1852,9 +1852,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.ShownTime" units="ms"
     expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds since navigation start, it took until
     the modules showed up on the NTP.
@@ -1863,9 +1863,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.Usage{NewTabPageModules}" units="count"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Emitted each time a user action within an NTP module launches a module's
     feature. Every usage emits a 1 which has no inherent meaning aside from a
@@ -1883,16 +1883,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Modules.VisibleOnNTPLoad" enum="BooleanVisible"
     expires_after="2026-05-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>Logs whether the NTP modules are visible at NTP load.</summary>
 </histogram>
 
 <histogram name="NewTabPage.MostVisited.DeciScore.{TileIndex}.Local"
     units="deciscore" expires_after="2025-08-10">
-  <owner>fredmello@chromium.org</owner>
-  <owner>huangs@chromium.org</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>huangs@ch40m1um.qjz9zk</owner>
   <summary>
     Histogram for most visited raw scores multiplied by 10 (to capture one
     decimal digit), grouped by tile index. This is logged whenever the NTP
@@ -1915,8 +1915,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MostVisited.NumberOfCustomTilesOnFirstNtp"
     units="units" expires_after="2026-03-29">
-  <owner>fredmello@chromium.org</owner>
-  <owner>huangs@chromium.org</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>huangs@ch40m1um.qjz9zk</owner>
   <summary>
     The number of Custom Tiles on the NTP the first time the NTP opens for a
     profile, assuming Custom Tiles are enabled.
@@ -1925,8 +1925,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MostVisited.ReselectMatch.{StrictnessSuffix}"
     enum="MvtReselectUrlMatchResult" expires_after="2025-08-24">
-  <owner>fredmello@chromium.org</owner>
-  <owner>huangs@chromium.org</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>huangs@ch40m1um.qjz9zk</owner>
   <summary>
     For each strict / lax match arm, histogram of the best matching result from
     &quot;key&quot; URL (recommended by a Most Visited Tile) to
@@ -1943,8 +1943,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.MostVisitedMigratedDefaultAppType"
     enum="TypeOfDeletedMostVisitedApp" expires_after="2026-06-02">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     This records the type of most visited app on the ntp-tile, whether it is
     from a default app or a custom link. Triggered as soon as a migrated default
@@ -1957,12 +1957,12 @@ chromium-metrics-reviews@google.com.
     enum="MostVisitedTileIndex" expires_after="never">
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>justincohen@chromium.org</owner>
-  <owner>mastiz@chromium.org</owner>
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>mastiz@ch40m1um.qjz9zk</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for user clicks of the most visited tile. The value is equal to
     the index of the tile.
@@ -1987,8 +1987,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.NavigationOrActivationToFirstContentfulPaint"
     units="ms" expires_after="2026-05-03">
-  <owner>robertlin@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>robertlin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time from navigation start or prerender activation to first
     contentful paint for NTP-initiated navigations. The metrics is recorded when
@@ -2001,8 +2001,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.NavigationOrActivationToFirstMeaningfulPaint"
     units="ms" expires_after="2026-04-24">
-  <owner>robertlin@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>robertlin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time from navigation start or prerender activation to first
     meaningful paint for NTP-initiated navigations. The metrics is recorded when
@@ -2015,8 +2015,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.NavigationOrActivationToLargestContentfulPaint"
     units="ms" expires_after="2026-05-03">
-  <owner>robertlin@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>robertlin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time from navigation start or prerender activation to largest
     contentful paint for NTP-initiated navigations. The metrics is recorded when
@@ -2028,9 +2028,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.NumberOfTiles" units="units"
     expires_after="2026-04-05">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The number of tiles that are on the NTP, no matter if they are thumbnails,
     gray tiles, or external tiles. Recorded before reloading the suggestions,
@@ -2046,9 +2046,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.OneGoogleBar.RequestLatency{NewTabPage_OneGoogleBar_RequestLatency}"
     units="ms" expires_after="2026-04-12">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The time it took until a request from the New Tab page for the OneGoogleBar
     script was served. Recorded only on the local NTP.
@@ -2063,9 +2063,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.OneGoogleBar.ShownTime" units="ms"
     expires_after="2026-04-12">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds since navigation start, it took until
     the OneGoogleBar showed up on the NTP. Recorded only on the local NTP.
@@ -2074,8 +2074,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.OpenedInNewTab" enum="TabLaunchType"
     expires_after="2026-05-03">
-  <owner>eirage@chromium.org</owner>
-  <owner>hanxi@chromium.org</owner>
+  <owner>eirage@ch40m1um.qjz9zk</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
   <summary>
     Records the TabLaunchType enum when a New Tab Page (NTP) is created in a new
     tab. This histogram is logged when a new tab is created, including manually
@@ -2086,9 +2086,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.OutlookCalendar.EventClickIndex" units="count"
     expires_after="2026-01-20">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the index of a clicked calendar event on the Outlook Calendar module,
     with the first event at 0. Recorded when the header of an event is clicked,
@@ -2101,9 +2101,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.OutlookCalendar.RequestResult"
     enum="OutlookCalendarRequestResult" expires_after="2026-04-05">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The result from requesting calendar events from the Microsoft Graph API.
     Recorded after every request. Only logged on the 1P NTP. Note that even if
@@ -2114,9 +2114,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.OutlookCalendar.ResponseResult" units="count"
     expires_after="2026-04-05">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The number of calendar events retrieved from the Microsoft Graph API.
     Recorded when a successful response is retrieved. A response is successful
@@ -2129,9 +2129,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.OutlookCalendar.ShownEvents" units="count"
     expires_after="2026-05-24">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs the number of events shown on the Outlook Calendar module after
     filtering the response from the Microsoft Graph API. This will never be more
@@ -2145,9 +2145,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.OutlookCalendar.ThrottlingWaitTime" units="seconds"
     expires_after="2026-01-20">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Time in seconds that should be waited out before attempting another request
     to the Microosft Graph API because of throttling. Recorded when the response
@@ -2159,9 +2159,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.OutlookCalendar.UserAction"
     enum="NTPCalendarAction" expires_after="2026-01-20">
-  <owner>jennserrano@google.com</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>jennserrano@9oo91e.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs count of each type of user action within the Outlook Calendar module,
     depending on which part of the card was interacted with (event title,
@@ -2173,8 +2173,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.PrerenderNavigationToActivation" units="ms"
     expires_after="2026-04-24">
-  <owner>robertlin@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>robertlin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time from the prerendering navigation starts to prerender
     activation. This metrics is recorded upon prerneder activation. Refer to
@@ -2185,9 +2185,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Promos.DismissAction" enum="NtpPromoDismissAction"
     expires_after="2026-07-07">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs when action is taken on promo e.g. dismissal or restoration. Only
     logged on the 1P NTP. Note that even if the user has Google as their default
@@ -2200,9 +2200,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>dbeam@chromium.org</owner>
-  <owner>yyushkina@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>dbeam@ch40m1um.qjz9zk</owner>
+  <owner>yyushkina@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     Emitted each time a promo linked is clicked on the local NTP.
 
@@ -2213,9 +2213,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Promos.MobilePromo.Dismiss" units="count"
     expires_after="2025-08-10">
-  <owner>rkgibson@google.com</owner>
-  <owner>bling-mony-pod@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>rkgibson@9oo91e.qjz9zk</owner>
+  <owner>bling-mony-pod@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs how many times the user saw the mobile promo before manually dismissing
     it. Only logged on the 1P NTP and when #ntp-mobile-promo is enabled.
@@ -2224,9 +2224,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Promos.PromoBrowserCommand"
     enum="PromoBrowserCommandEnum" expires_after="2026-05-03">
-  <owner>mahmadi@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logs how many times various promo browser commands are executed. Triggered
     when a supported and enabled promo browser commandis executed by the
@@ -2237,9 +2237,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.Promos.RequestLatency2{NewTabPage_Promos_RequestLatency2}"
     units="ms" expires_after="2025-01-05">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The time it took until a request from the New Tab page for the middle slot
     promo script was served. Recorded on the local and WebUI NTP.
@@ -2259,9 +2259,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.Promos.ShownTime" units="ms"
     expires_after="2026-07-07">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds since navigation start, it took until
     a middle slot promo showed up on the NTP. Recorded on the local and WebUI
@@ -2272,8 +2272,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="NewTabPage.SearchResumptionModule.NotShown"
     enum="SearchResumptionModule.ModuleNotShownReason"
     expires_after="2025-06-08">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Logs the reason why the search resumption module is enabled but not shown on
     the NTP. Recorded when NewTabPage is created and the search resumption
@@ -2283,8 +2283,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.SearchResumptionModule.Show"
     enum="SearchResumptionModule.ModuleShowStatus" expires_after="2025-06-08">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Logs whether the search resumption module is expanded or collapsed when the
     module is shown on the NTP. Recorded when the NewTabPage is created and the
@@ -2294,8 +2294,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.SearchResumptionModule.Show.Cached"
     enum="SearchResumptionModule.ModuleShowStatus" expires_after="2025-06-08">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Logs whether the search resumption module is expanded or collapsed when the
     module is shown on the NTP using cached results. Recorded when the
@@ -2305,9 +2305,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.SuggestionsImpression{NewTabPageIconTypes}"
     enum="MostVisitedTileIndex" expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for impressions on the various most visited tiles. The value is
     equal to the index of the thumbnail. {NewTabPageIconTypes}
@@ -2319,9 +2319,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.SuggestionsImpression{NewTabPageProviders}"
     enum="MostVisitedTileIndex" expires_after="2026-05-03">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for impressions on the various most visited tiles. The value is
     equal to the index of the thumbnail. {NewTabPageProviders}
@@ -2330,9 +2330,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.SuggestTiles.DeletedTileType"
     enum="SuggestTileType" expires_after="2026-07-01">
-  <owner>ender@google.com</owner>
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-omnibox-team@google.com</owner>
+  <owner>ender@9oo91e.qjz9zk</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-omnibox-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of the SuggestTile that the user deleted. Most Visited URLs
     record a URL, and Organic Repeatable Queries record a Search type.
@@ -2345,9 +2345,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.SuggestTiles.SelectedTileType"
     enum="SuggestTileType" expires_after="2026-07-01">
-  <owner>ender@google.com</owner>
-  <owner>mahmadi@chromium.org</owner>
-  <owner>chrome-omnibox-team@google.com</owner>
+  <owner>ender@9oo91e.qjz9zk</owner>
+  <owner>mahmadi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-omnibox-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of the SuggestTile that the user interacted with. Most
     Visited URLs record a URL, and Organic Repeatable Queries record a Search
@@ -2360,9 +2360,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabGroups.ClickTabGroupIndex" units="index"
     expires_after="2026-12-31">
-  <owner>temao@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the position of the tab group that was clicked on the NTP Tab Groups
     module.
@@ -2371,9 +2371,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabGroups.CreateNewTabGroup{ExperimentalState}"
     units="count" expires_after="2026-12-31">
-  <owner>temao@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records clicks on the Create New Tab Group button from {ExperimentalState}
     in the Tab Groups module.
@@ -2387,9 +2387,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.ClickIndex" units="index"
     expires_after="2026-05-24">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the position of the tab that was clicked on the NTP Tab Resumption
     module. Only logged on the 1P NTP and when the Tab Resumption module is
@@ -2399,9 +2399,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.ResultStatus"
     enum="NtpTabResumeResultStatus" expires_after="2026-04-05">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records result status of the fetcher. Only logged on the 1P NTP and when the
     Tab Resumption module is enabled.
@@ -2410,9 +2410,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.SeeMoreClick" units="count"
     expires_after="2025-03-09">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the clicks on the See More button in the Tab Resumption module. Only
     logged on the 1P NTP and when the Tab Resumption module is enabled.
@@ -2421,9 +2421,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.TabCount" units="count"
     expires_after="2025-01-12">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of tabs shown in the Tab Resumption module. Only logged
     on the 1P NTP and when the Tab Resumption module is enabled.
@@ -2432,9 +2432,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.TimeElapsedSinceLastVisit" units="ms"
     expires_after="2026-05-24">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the time elapsed since the url visit that was clicked was last
     visited. Only logged on the 1P NTP and when the Tab Resumption module is
@@ -2444,9 +2444,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.URLVisitAggregateDataTypeDisplayed"
     enum="NtpURLVisitAggregateTypes" expires_after="2026-04-05">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the data type of each entry shown in the tab resumption module.
     Logged when the module is shown on the NTP. Only logged on the 1P NTP and
@@ -2456,9 +2456,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.Visit.ClickSource"
     enum="NtpURLVisitAggregateTypes" expires_after="2026-04-26">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the source (history vs. tab) of the URL visit continuation
     suggestion that was clicked on the NTP Tab Resumption module. Only logged on
@@ -2468,9 +2468,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.VisitDismissIndex" units="index"
     expires_after="2026-02-22">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the position of the visit that was dismissed on the NTP Tab
     Resumption module. Only logged on the 1P NTP and when the Tab Resumption
@@ -2480,9 +2480,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TabResumption.VisitRestoreIndex" units="index"
     expires_after="2025-06-08">
-  <owner>mfacey@google.com</owner>
-  <owner>romanarora@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>mfacey@9oo91e.qjz9zk</owner>
+  <owner>romanarora@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the position of the visit that was dismissed and then restored on
     the NTP Tab Resumption module. Only logged on the 1P NTP and when the Tab
@@ -2492,9 +2492,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TileTitleClicked{NewTabPageProviders}"
     enum="NTPTileTitleSource" expires_after="2024-02-04">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the source for the name a most visited tile showed when the user
     clicked it, e.g. a URL, or the page title. {NewTabPageProviders}
@@ -2506,9 +2506,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TileTitle{NewTabPageProviders}"
     enum="NTPTileTitleSource" expires_after="2024-07-21">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the source of the title for each most visited tiled displayed when
     an NTP is opened, e.g. a short_name from a manifest, or the page title.
@@ -2521,9 +2521,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TileTypeClicked{NewTabPageProviders}"
     enum="NTPTileVisualType" expires_after="2024-03-17">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The visual type of the most visited item that the user clicked on, e.g.
     actual thumbnail or placeholder thumbnail. {NewTabPageProviders}
@@ -2535,9 +2535,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TileType{NewTabPageProviders}"
     enum="NTPTileVisualType" expires_after="2025-05-04">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     The visual type of each most visited tile displayed on the new tab page,
     e.g. actual thumbnail or placeholder thumbnail. This is recorded for each
@@ -2550,9 +2550,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.TimeSinceLastNTP" units="ms"
     expires_after="2026-07-27">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Logged when a 1P NTP starts loading. Logs the time since the last time a 1P
     NTP in the same profile started loading. Note the following: (a) The first
@@ -2565,9 +2565,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="NewTabPage.TimeSpent" units="ms" expires_after="2026-05-24">
-  <owner>freedjm@chromium.org</owner>
-  <owner>feed@chromium.org</owner>
-  <owner>olivierrobin@chromium.org</owner>
+  <owner>freedjm@ch40m1um.qjz9zk</owner>
+  <owner>feed@ch40m1um.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
   <summary>
     The time spent on the new tab page as measured from when it was loaded or
     last brought to the foreground until it was navigated away from or hidden.
@@ -2577,9 +2577,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.URLState" enum="NewTabURLState"
     expires_after="2025-01-31">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of the New Tab page URL when an NTP is opened.
   </summary>
@@ -2587,8 +2587,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.UserClassifier.AverageHoursToUseSuggestions"
     units="hours" expires_after="2022-01-09">
-  <owner>freedjm@chromium.org</owner>
-  <owner>feed@chromium.org</owner>
+  <owner>freedjm@ch40m1um.qjz9zk</owner>
+  <owner>feed@ch40m1um.qjz9zk</owner>
   <summary>
     Android: The estimated average number of hours between two successive times
     when the user opens a content suggestion or clicks on the &quot;More&quot;
@@ -2599,9 +2599,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.VoiceActions" enum="NewTabPageVoiceAction"
     expires_after="2025-08-24">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Actions taken by users of Voice Search on the local New Tab Page on Desktop.
     These actions may navigate away from the NTP (e.g. submitting a speech
@@ -2612,9 +2612,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.VoiceErrors" enum="NewTabPageVoiceError"
     expires_after="2025-01-31">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Errors that occur during Voice Search use on the local New Tab Page on
     Desktop. These may be user-induced (e.g. the user's utterance could not be
@@ -2625,10 +2625,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.WallpaperSearch.GetResultProcessingLatency"
     units="ms" expires_after="2025-12-28">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds, it takes to process the Wallpaper
     Search results after we get the images back from the server. This tracks the
@@ -2638,10 +2638,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.WallpaperSearch.SessionSetTheme"
     enum="NtpWallpaperSearchThemeType" expires_after="2026-08-22">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram that records the type of wallpaper search theme that was kept at
     the end of a wallpaper search session, if any at all. This records the type
@@ -2653,10 +2653,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NewTabPage.WallpaperSearch.SetInspirationThemeProcessingLatency"
     units="ms" expires_after="2026-01-18">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds, it took to set an inspiration
     Wallpaper Search theme as the current theme. This tracks how long the image
@@ -2668,10 +2668,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.WallpaperSearch.SetRecentThemeProcessingLatency"
     units="ms" expires_after="2025-12-28">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds, it took to set a recent Wallpaper
     Search theme as the current theme. This tracks how long the image processing
@@ -2683,10 +2683,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.WallpaperSearch.SetResultThemeProcessingLatency"
     units="ms" expires_after="2025-12-28">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the time, in milliseconds, it took to set a Wallpaper Search
     result as the current theme. This tracks how long the image processing takes
@@ -2697,10 +2697,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NewTabPage.WallpaperSearch.Status"
     enum="NtpWallpaperSearchStatus" expires_after="2026-04-26">
-  <owner>pauladedeji@google.com</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>rtatum@google.com</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>pauladedeji@9oo91e.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>rtatum@9oo91e.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Histogram of the statuses shown for Wallpaper Search within the Customize
     Chrome Side Panel. This records the status is of Wallpaper Search's UI
@@ -2709,9 +2709,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="NewTabPage.Width" units="pixels" expires_after="2026-05-10">
-  <owner>romanarora@chromium.org</owner>
-  <owner>tiborg@chromium.org</owner>
-  <owner>chrome-desktop-ntp@google.com</owner>
+  <owner>romanarora@ch40m1um.qjz9zk</owner>
+  <owner>tiborg@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ntp@9oo91e.qjz9zk</owner>
   <summary>
     Width of the NTP viewport in CSS pixels. Logged when the NTP loads. Only
     logged on the 1P NTP. Note that even if the user has Google as their default

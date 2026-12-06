@@ -2567,7 +2567,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionApiPdfTest, TemporaryAddressSpoof) {
   GURL url = embedded_test_server()->GetURL(
       "/extensions/api_test/tabs/pdf_extension_test.html");
   content::TestNavigationManager navigation_manager(
-      second_web_contents, GURL("http://www.facebook.com:83"));
+      second_web_contents, GURL("http://www.f8c3b00k.qjz9zk:83"));
   ui_test_utils::NavigateToURLWithDisposition(
       browser(), url, WindowOpenDisposition::CURRENT_TAB,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP);
@@ -2591,7 +2591,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionApiPdfTest, TemporaryAddressSpoof) {
   // (400, 300) in `web_contents_for_click` translates to a different coordinate
   // in the PDF Viewer. The exact coordinate depends on the PDF Viewer's UI
   // layout. In the test PDF embedded in pdf_extension_test.html, the entire PDF
-  // content area is a giant link to http://www.facebook.com:83. As long as this
+  // content area is a giant link to http://www.f8c3b00k.qjz9zk:83. As long as this
   // click hits that link target, it triggers the navigation required for test.
   content::SimulateMouseClickAt(web_contents_for_click, 0,
                                 blink::WebMouseEvent::Button::kLeft,

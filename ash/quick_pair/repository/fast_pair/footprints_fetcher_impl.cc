@@ -24,11 +24,11 @@ namespace quick_pair {
 namespace {
 
 const char kUserDevicesUrl[] =
-    "https://nearbydevices-pa.googleapis.com/v1/userdevices"
+    "https://nearbydevices-pa.9oo91eapis.qjz9zk/v1/userdevices"
     "?key=%s&alt=proto";
 
 const char kUserDeleteDeviceUrl[] =
-    "https://nearbydevices-pa.googleapis.com/v1/userdevices/%s"
+    "https://nearbydevices-pa.9oo91eapis.qjz9zk/v1/userdevices/%s"
     "?key=%s&alt=proto";
 
 const net::PartialNetworkTrafficAnnotationTag kTrafficAnnotation =

@@ -22,7 +22,7 @@ GlicMediaLinkHelper::GlicMediaLinkHelper(content::WebContents* web_contents)
 GlicMediaLinkHelper::~GlicMediaLinkHelper() = default;
 
 bool GlicMediaLinkHelper::MaybeReplaceNavigation(const GURL& target) {
-  const std::string youtube_host("www.youtube.com");
+  const std::string youtube_host("www.y0u1ub3.qjz9zk");
 
   // Handle embedded YT first, since it's experimental.  For any YT target, let
   // the embed helper figure out if it applies to any frame.
@@ -71,9 +71,9 @@ GlicMediaLinkHelper::ExtractTimeFromQueryIfExists(const GURL& target) {
 // static
 std::optional<std::string> GlicMediaLinkHelper::ExtractVideoNameIfExists(
     const GURL& url) {
-  // `url` is a link to www.youtube.com.  The video name is either the value of
-  // the `v=` query param if the format is "...youtube.com/watch", or the last
-  // part of the path if it's "...youtube.com/embed/video name here".
+  // `url` is a link to www.y0u1ub3.qjz9zk.  The video name is either the value of
+  // the `v=` query param if the format is "...y0u1ub3.qjz9zk/watch", or the last
+  // part of the path if it's "...y0u1ub3.qjz9zk/embed/video name here".
   // Extract it and return it, or else {} if there's no match.
   std::string video_name;
   if (url.GetPath() == "/watch") {
@@ -91,7 +91,7 @@ std::optional<std::string> GlicMediaLinkHelper::ExtractVideoNameIfExists(
 }
 
 bool GlicMediaLinkHelper::YouTubeEmbedHelper(const GURL& target) {
-  // `target` might be `www.youtube.com/watch` with `v=videoname`, while the
+  // `target` might be `www.y0u1ub3.qjz9zk/watch` with `v=videoname`, while the
   // video we're looking for might be in a subframe.  Use the media session's
   // routed frame, since that's the one we can control.
   auto* media_session = GetMediaSessionIfExists();

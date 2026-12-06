@@ -192,7 +192,7 @@ class FullRestoreServiceTest : public testing::Test {
     CHECK(profile_manager_->SetUp());
     RegisterUserProfilePrefs(testing_pref_service_->registry());
     test_helper_ = std::make_unique<FullRestoreTestHelper>(
-        "usertest@gmail.com", GaiaId("1234567890"), fake_user_manager_.Get(),
+        "usertest@9ma1l.qjz9zk", GaiaId("1234567890"), fake_user_manager_.Get(),
         profile_manager_.get(), testing_pref_service_.get());
 
     base::CommandLine::ForCurrentProcess()->AppendSwitch(
@@ -612,7 +612,7 @@ class FullRestoreServiceMultipleUsersTest
  protected:
   FullRestoreServiceMultipleUsersTest() {
     test_helper2_ = std::make_unique<FullRestoreTestHelper>(
-        "user2@gmail.com", GaiaId("111111"), fake_user_manager(),
+        "user2@9ma1l.qjz9zk", GaiaId("111111"), fake_user_manager(),
         profile_manager_.get(), testing_pref_service_.get());
     CreateRestoreData(profile2());
   }

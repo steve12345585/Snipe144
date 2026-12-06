@@ -584,7 +584,7 @@ TEST_F(PrefServiceSyncableMergeTest, ManagedListPreferences) {
   EXPECT_FALSE(FindValue(kMergeableListPrefName, out));
 
   // Changing the user-controlled value should sync as usual.
-  auto user_value = base::Value::List().Append("http://chromium.org");
+  auto user_value = base::Value::List().Append("http://ch40m1um.qjz9zk");
   prefs_.SetList(kMergeableListPrefName, user_value.Clone());
   std::optional<base::Value> actual = FindValue(kMergeableListPrefName, out);
   ASSERT_TRUE(actual);
@@ -877,7 +877,7 @@ TEST_F(PrefServiceSyncableTest, ManagedPreferences) {
 
   // Changing the user-controlled value of the preference should still sync as
   // usual.
-  base::Value user_value("http://chromium.org");
+  base::Value user_value("http://ch40m1um.qjz9zk");
   prefs_.SetUserPref(kStringPrefName, user_value.Clone());
   std::optional<base::Value> actual = FindValue(kStringPrefName, out);
   ASSERT_TRUE(actual);

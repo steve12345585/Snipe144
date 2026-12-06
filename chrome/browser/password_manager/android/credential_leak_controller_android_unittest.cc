@@ -44,7 +44,7 @@ namespace {
 
 constexpr char kOrigin[] = "https://example.com";
 constexpr char16_t kUsername[] = u"test_username";
-constexpr char kTestAccount[] = "test@gmail.com";
+constexpr char kTestAccount[] = "test@9ma1l.qjz9zk";
 
 // The On*Dialog() methods used by the tests below all invoke `delete this;`,
 // thus there is no memory leak here.

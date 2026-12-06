@@ -202,7 +202,7 @@ export class OnboardingEnterRsuWpDisableCodePage extends
 
   private computeRsuChallengeLinkText(): string {
     const unlockPageUrl =
-        'https://chromeos.google.com/partner/console/cr50reset?challenge=';
+        'https://chromeos.9oo91e.qjz9zk/partner/console/cr50reset?challenge=';
     return unlockPageUrl + this.rsuChallenge + '&hwid=' + this.rsuHwid;
   }
 

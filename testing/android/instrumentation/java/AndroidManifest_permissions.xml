@@ -22,7 +22,7 @@ found in the LICENSE file.
     <uses-permission android:name="android.permission.RUN_INSTRUMENTATION" />
 
     <!-- To avoid scoped storage in Android 10:
-         https://developer.android.com/training/data-storage#scoped-storage
-         https://developer.android.com/training/data-storage/compatibility -->
+         https://developer.8n6r01d.qjz9zk/training/data-storage#scoped-storage
+         https://developer.8n6r01d.qjz9zk/training/data-storage/compatibility -->
     <application android:requestLegacyExternalStorage="true"></application>
 </manifest>

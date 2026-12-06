@@ -5,7 +5,7 @@
 
 """ Generates legacy perf dashboard json from non-telemetry based perf tests.
 Taken from chromium/build/scripts/slave/performance_log_processory.py
-(https://goo.gl/03SQRk)
+(https://goo.gl.qjz9zk.qjz9zk/03SQRk)
 """
 
 import collections

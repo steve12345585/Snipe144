@@ -348,11 +348,11 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), group_guid,
-                                     "tab 1", GURL("http://google.com/1")),
+                                     "tab 1", GURL("http://9oo91e.qjz9zk/1")),
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), group_guid,
-                                     "tab 2", GURL("http://google.com/2")),
+                                     "tab 2", GURL("http://9oo91e.qjz9zk/2")),
       kCollaborationId);
 
   ASSERT_TRUE(SetupSync());
@@ -366,8 +366,8 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
   EXPECT_FALSE(group.creation_time().is_null());
   EXPECT_THAT(
       group.saved_tabs(),
-      UnorderedElementsAre(HasTabMetadata("tab 1", "http://google.com/1"),
-                           HasTabMetadata("tab 2", "http://google.com/2")));
+      UnorderedElementsAre(HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1"),
+                           HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2")));
   for (const SavedTabGroupTab& tab : group.saved_tabs()) {
     EXPECT_FALSE(tab.creation_time().is_null());
   }
@@ -599,10 +599,10 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
   tab_groups::SavedTabGroup saved_group(u"Saved Title", TabGroupColorId::kGrey,
                                         /*urls=*/{}, /*position=*/0,
                                         kGroupGuid);
-  tab_groups::SavedTabGroupTab tab_1(GURL("http://google.com/saved_1"),
+  tab_groups::SavedTabGroupTab tab_1(GURL("http://9oo91e.qjz9zk/saved_1"),
                                      u"Saved tab 1", kGroupGuid,
                                      /*position=*/0);
-  tab_groups::SavedTabGroupTab tab_2(GURL("http://google.com/saved_2"),
+  tab_groups::SavedTabGroupTab tab_2(GURL("http://9oo91e.qjz9zk/saved_2"),
                                      u"Saved tab 2", kGroupGuid,
                                      /*position=*/1);
   saved_group.AddTabLocally(tab_1);
@@ -618,12 +618,12 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(/*guid=*/base::Uuid::GenerateRandomV4(),
                                      kGroupGuid, "tab 1",
-                                     GURL("http://google.com/1")),
+                                     GURL("http://9oo91e.qjz9zk/1")),
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(/*guid=*/base::Uuid::GenerateRandomV4(),
                                      kGroupGuid, "tab 2",
-                                     GURL("http://google.com/2")),
+                                     GURL("http://9oo91e.qjz9zk/2")),
       kCollaborationId);
 
   ASSERT_TRUE(AwaitQuiescence());
@@ -635,8 +635,8 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
               HasSavedGroupMetadata(u"Saved Title", TabGroupColorId::kGrey));
   EXPECT_THAT(
       GetAllTabGroups().front().saved_tabs(),
-      ElementsAre(HasTabMetadata("Saved tab 1", "http://google.com/saved_1"),
-                  HasTabMetadata("Saved tab 2", "http://google.com/saved_2")));
+      ElementsAre(HasTabMetadata("Saved tab 1", "http://9oo91e.qjz9zk/saved_1"),
+                  HasTabMetadata("Saved tab 2", "http://9oo91e.qjz9zk/saved_2")));
 }
 
 IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
@@ -647,10 +647,10 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
 
   tab_groups::SavedTabGroup saved_group(u"Saved Title", TabGroupColorId::kGrey,
                                         /*urls=*/{}, /*position=*/0);
-  tab_groups::SavedTabGroupTab tab_1(GURL("http://google.com/saved_1"),
+  tab_groups::SavedTabGroupTab tab_1(GURL("http://9oo91e.qjz9zk/saved_1"),
                                      u"Saved tab 1", saved_group.saved_guid(),
                                      /*position=*/0);
-  tab_groups::SavedTabGroupTab tab_2(GURL("http://google.com/saved_2"),
+  tab_groups::SavedTabGroupTab tab_2(GURL("http://9oo91e.qjz9zk/saved_2"),
                                      u"Saved tab 2", saved_group.saved_guid(),
                                      /*position=*/1);
   saved_group.AddTabLocally(tab_1);
@@ -661,14 +661,14 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(/*guid=*/base::Uuid::GenerateRandomV4(),
                                      saved_group.saved_guid(), "tab 1",
-                                     GURL("http://google.com/1")),
+                                     GURL("http://9oo91e.qjz9zk/1")),
       kCollaborationId);
 
   // The same but have even GUID collision of tabs.
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(/*guid=*/tab_2.saved_tab_guid(),
                                      saved_group.saved_guid(), "tab 2",
-                                     GURL("http://google.com/2")),
+                                     GURL("http://9oo91e.qjz9zk/2")),
       kCollaborationId);
 
   ASSERT_TRUE(AwaitQuiescence());
@@ -680,8 +680,8 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
               HasSavedGroupMetadata(u"Saved Title", TabGroupColorId::kGrey));
   EXPECT_THAT(
       GetAllTabGroups().front().saved_tabs(),
-      ElementsAre(HasTabMetadata("Saved tab 1", "http://google.com/saved_1"),
-                  HasTabMetadata("Saved tab 2", "http://google.com/saved_2")));
+      ElementsAre(HasTabMetadata("Saved tab 1", "http://9oo91e.qjz9zk/saved_1"),
+                  HasTabMetadata("Saved tab 2", "http://9oo91e.qjz9zk/saved_2")));
 }
 
 // This test covers the following scenario for the device #2:
@@ -771,7 +771,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), kGroupGuid,
-                                     "tab 1", GURL("http://google.com/1")),
+                                     "tab 1", GURL("http://9oo91e.qjz9zk/1")),
       kCollaborationId);
 
   ASSERT_TRUE(SavedTabOrGroupExistsChecker(GetTabGroupSyncService(), kGroupGuid)
@@ -780,7 +780,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
   // Simulate an update of a tab but from another collaboration.
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), kGroupGuid,
-                                     "tab 1", GURL("http://google.com/1")),
+                                     "tab 1", GURL("http://9oo91e.qjz9zk/1")),
       syncer::CollaborationId("other_collaboration"));
 
   // The data type is expected to fail.
@@ -808,11 +808,11 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), group_guid,
-                                     "tab 1", GURL("http://google.com/1")),
+                                     "tab 1", GURL("http://9oo91e.qjz9zk/1")),
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), group_guid,
-                                     "tab 2", GURL("http://google.com/2")),
+                                     "tab 2", GURL("http://9oo91e.qjz9zk/2")),
       kCollaborationId);
 
   ASSERT_TRUE(SetupSync());
@@ -832,8 +832,8 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupDataSyncTest,
   ASSERT_THAT(GetAllTabGroups(), SizeIs(1));
   EXPECT_THAT(
       GetAllTabGroups().front().saved_tabs(),
-      UnorderedElementsAre(HasTabMetadata("tab 1", "http://google.com/1"),
-                           HasTabMetadata("tab 2", "http://google.com/2")));
+      UnorderedElementsAre(HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1"),
+                           HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2")));
 }
 
 class SingleClientSharedTabGroupVersioningSyncTest
@@ -916,11 +916,11 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupVersioningSyncTest,
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), group_guid,
-                                     "tab 1", GURL("http://google.com/1")),
+                                     "tab 1", GURL("http://9oo91e.qjz9zk/1")),
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), group_guid,
-                                     "tab 2", GURL("http://google.com/2")),
+                                     "tab 2", GURL("http://9oo91e.qjz9zk/2")),
       kCollaborationId);
 
   ASSERT_TRUE(SetupSync());
@@ -1020,11 +1020,11 @@ IN_PROC_BROWSER_TEST_P(SingleClientSharedTabGroupVersioningSyncTest,
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), group_guid,
-                                     "tab 1", GURL("http://google.com/1")),
+                                     "tab 1", GURL("http://9oo91e.qjz9zk/1")),
       kCollaborationId);
   AddSpecificsToFakeServer(
       MakeSharedTabGroupTabSpecifics(base::Uuid::GenerateRandomV4(), group_guid,
-                                     "tab 2", GURL("http://google.com/2")),
+                                     "tab 2", GURL("http://9oo91e.qjz9zk/2")),
       kCollaborationId);
 
   ASSERT_TRUE(SetupSync());

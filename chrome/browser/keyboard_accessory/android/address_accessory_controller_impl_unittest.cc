@@ -488,7 +488,7 @@ TEST_F(AddressAccessoryControllerTest, SelectPlusAddressItemFromMenu) {
 
 TEST_F(AddressAccessoryControllerTest, FillsPlusAddressSuggestion) {
   FieldGlobalId field_id = test::MakeFieldGlobalId();
-  const std::u16string plus_address = u"example@gmail.com";
+  const std::u16string plus_address = u"example@9ma1l.qjz9zk";
 
   EXPECT_CALL(main_frame_autofill_driver(),
               ApplyFieldAction(mojom::FieldActionType::kReplaceAll,

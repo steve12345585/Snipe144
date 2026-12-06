@@ -237,7 +237,7 @@ class ApiGuardDelegateTest
 
 TEST_P(ApiGuardDelegateTest, CurrentUserNotOwner) {
   // Make sure the current user is not the device owner.
-  const AccountId regular_user = AccountId::FromUserEmail("regular@gmail.com");
+  const AccountId regular_user = AccountId::FromUserEmail("regular@9ma1l.qjz9zk");
   user_manager()->SetOwnerId(regular_user);
 
   auto api_guard_delegate = ApiGuardDelegate::Factory::Create();

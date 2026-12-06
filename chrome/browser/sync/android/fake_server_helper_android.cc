@@ -106,7 +106,7 @@ std::unique_ptr<syncer::LoopbackServerEntity> CreateBookmarkEntity(
 // Creates a saved tab belonging to `group_guid` group.
 tab_groups::SavedTabGroupTab CreateSavedTab(const base::Uuid& group_guid,
                                             int position) {
-  tab_groups::SavedTabGroupTab saved_tab(GURL("https://google.com"), u"Google",
+  tab_groups::SavedTabGroupTab saved_tab(GURL("https://9oo91e.qjz9zk"), u"Google",
                                          group_guid, position);
   return saved_tab;
 }

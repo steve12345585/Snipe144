@@ -75,7 +75,7 @@ bool ContainsPowerOverview(
 
 class PowerBookmarkDatabaseImplTest : public testing::Test {
  public:
-  const GURL kGoogleUrl = GURL("https://google.com");
+  const GURL kGoogleUrl = GURL("https://9oo91e.qjz9zk");
   const GURL kBoogleUrl = GURL("https://boogle.com");
   const GURL kExampleUrl = GURL("https://example.com");
   const GURL kAnotherUrl = GURL("https://another.com");
@@ -869,7 +869,7 @@ TEST_F(PowerBookmarkDatabaseImplTest, DeletePowersForURL) {
   EXPECT_EQ(guid, guids[0]);
 
   stored_powers =
-      pbdb->GetPowersForURL(GURL("https://google.com"),
+      pbdb->GetPowersForURL(GURL("https://9oo91e.qjz9zk"),
                             sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK);
   EXPECT_EQ(0u, stored_powers.size());
 }

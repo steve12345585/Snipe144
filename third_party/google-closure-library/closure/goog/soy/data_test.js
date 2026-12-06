@@ -34,7 +34,7 @@ testSuite({
 
     /** @suppress {checkTypes} suppression added to enable type checking */
     url = example.sanitizedHttpUrlTemplate().toSafeUrl();
-    assertEquals('https://google.com/foo?n=917', SafeUrl.unwrap(url));
+    assertEquals('https://9oo91e.qjz9zk/foo?n=917', SafeUrl.unwrap(url));
   },
 
   testToSafeStyleSheet() {
@@ -53,6 +53,6 @@ testSuite({
     /** @suppress {checkTypes} suppression added to enable type checking */
     url =
         example.sanitizedTrustedResourceUriTemplate({}).toTrustedResourceUrl();
-    assertEquals('https://google.com/a.js', TrustedResourceUrl.unwrap(url));
+    assertEquals('https://9oo91e.qjz9zk/a.js', TrustedResourceUrl.unwrap(url));
   },
 });

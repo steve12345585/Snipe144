@@ -191,15 +191,15 @@ class ExternallyConnectableMessagingTest : public ExtensionApiTest {
   }
 
   GURL chromium_org_url() {
-    return GetURLForPath("www.chromium.org", "/chromium.org.html");
+    return GetURLForPath("www.ch40m1um.qjz9zk", "/ch40m1um.qjz9zk.html");
   }
 
   GURL popup_opener_url() {
-    return GetURLForPath("www.chromium.org", "/popup_opener.html");
+    return GetURLForPath("www.ch40m1um.qjz9zk", "/popup_opener.html");
   }
 
   GURL google_com_url() {
-    return GetURLForPath("www.google.com", "/google.com.html");
+    return GetURLForPath("www.9oo91e.qjz9zk", "/9oo91e.qjz9zk.html");
   }
 
   scoped_refptr<const Extension> LoadChromiumConnectableExtension() {
@@ -209,7 +209,7 @@ class ExternallyConnectableMessagingTest : public ExtensionApiTest {
                            "  \"name\": \"chromium_connectable\","
                            "  %s,"
                            "  \"externally_connectable\": {"
-                           "    \"matches\": [\"*://*.chromium.org:*/*\"]"
+                           "    \"matches\": [\"*://*.ch40m1um.qjz9zk:*/*\"]"
                            "  }"
                            "}",
                            common_manifest()));
@@ -229,7 +229,7 @@ class ExternallyConnectableMessagingTest : public ExtensionApiTest {
                              "    }"
                              "  },"
                              "  \"externally_connectable\": {"
-                             "    \"matches\": [\"*://*.chromium.org:*/*\"]"
+                             "    \"matches\": [\"*://*.ch40m1um.qjz9zk:*/*\"]"
                              "  },"
                              "  \"manifest_version\": 2,"
                              "  \"name\": \"app_connectable\","
@@ -343,7 +343,7 @@ class ExternallyConnectableMessagingTest : public ExtensionApiTest {
         "  \"name\": \"chromium_connectable_with_tls_channel_id\","
         "  %s,"
         "  \"externally_connectable\": {"
-        "    \"matches\": [\"*://*.chromium.org:*/*\"],"
+        "    \"matches\": [\"*://*.ch40m1um.qjz9zk:*/*\"],"
         "    \"accepts_tls_channel_id\": true"
         "  }"
         "}",
@@ -403,8 +403,8 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest, NotInstalled) {
 // Tests two extensions on the same sites: one web connectable, one not.
 IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
                        WebConnectableAndNotConnectable) {
-  // Install the web connectable extension. chromium.org can connect to it,
-  // google.com can't.
+  // Install the web connectable extension. ch40m1um.qjz9zk can connect to it,
+  // 9oo91e.qjz9zk can't.
   scoped_refptr<const Extension> chromium_connectable =
       LoadChromiumConnectableExtension();
 
@@ -468,8 +468,8 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
 // Tests a web connectable extension that doesn't receive TLS channel id.
 IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
                        WebConnectableWithoutTlsChannelId) {
-  // Install the web connectable extension. chromium.org can connect to it,
-  // google.com can't.
+  // Install the web connectable extension. ch40m1um.qjz9zk can connect to it,
+  // 9oo91e.qjz9zk can't.
   scoped_refptr<const Extension> chromium_connectable =
       LoadChromiumConnectableExtension();
   ASSERT_TRUE(chromium_connectable.get());
@@ -598,7 +598,7 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
 IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
                        FromIncognitoDenyApp) {
   // TODO(crbug.com/40937027): Convert test to use HTTPS and then remove.
-  ScopedAllowHttpForHostnamesForTesting allow_http({"www.chromium.org"},
+  ScopedAllowHttpForHostnamesForTesting allow_http({"www.ch40m1um.qjz9zk"},
                                                    profile()->GetPrefs());
 
   scoped_refptr<const Extension> app = LoadChromiumConnectableApp();
@@ -641,7 +641,7 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
 IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
                        FromIncognitoDenyExtensionAndApp) {
   // TODO(crbug.com/40937027): Convert test to use HTTPS and then remove.
-  ScopedAllowHttpForHostnamesForTesting allow_http({"www.chromium.org"},
+  ScopedAllowHttpForHostnamesForTesting allow_http({"www.ch40m1um.qjz9zk"},
                                                    profile()->GetPrefs());
 
   scoped_refptr<const Extension> extension = LoadChromiumConnectableExtension();
@@ -698,7 +698,7 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
 IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
                        FromIncognitoNoEventHandlerInApp) {
   // TODO(crbug.com/40937027): Convert test to use HTTPS and then remove.
-  ScopedAllowHttpForHostnamesForTesting allow_http({"www.chromium.org"},
+  ScopedAllowHttpForHostnamesForTesting allow_http({"www.ch40m1um.qjz9zk"},
                                                    profile()->GetPrefs());
 
   scoped_refptr<const Extension> app = LoadChromiumConnectableApp(false);
@@ -733,7 +733,7 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
 IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
                        FromIncognitoAllowApp) {
   // TODO(crbug.com/40937027): Convert test to use HTTPS and then remove.
-  ScopedAllowHttpForHostnamesForTesting allow_http({"www.chromium.org"},
+  ScopedAllowHttpForHostnamesForTesting allow_http({"www.ch40m1um.qjz9zk"},
                                                    profile()->GetPrefs());
 
   scoped_refptr<const Extension> app = LoadChromiumConnectableApp();
@@ -778,7 +778,7 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
   scoped_refptr<const Extension> app = LoadChromiumConnectableApp();
   ASSERT_TRUE(app->is_platform_app());
 
-  // Open an incognito browser with two tabs displaying "chromium.org".
+  // Open an incognito browser with two tabs displaying "ch40m1um.qjz9zk".
   Browser* incognito_browser = OpenURLOffTheRecord(
       profile()->GetPrimaryOTRProfile(/*create_if_needed=*/true),
       chromium_org_url());
@@ -851,7 +851,7 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest, IllegalArguments) {
 IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest,
                        FromIncognitoAllowExtension) {
   // TODO(crbug.com/40937027): Convert test to use HTTPS and then remove.
-  ScopedAllowHttpForHostnamesForTesting allow_http({"www.chromium.org"},
+  ScopedAllowHttpForHostnamesForTesting allow_http({"www.ch40m1um.qjz9zk"},
                                                    profile()->GetPrefs());
 
   scoped_refptr<const Extension> extension = LoadChromiumConnectableExtension();
@@ -936,7 +936,7 @@ IN_PROC_BROWSER_TEST_F(ExternallyConnectableMessagingTest, FromPopup) {
 
   scoped_refptr<const Extension> extension = LoadChromiumConnectableExtension();
 
-  // This will let us wait for the chromium.org.html page to load in a popup.
+  // This will let us wait for the ch40m1um.qjz9zk.html page to load in a popup.
   ui_test_utils::UrlLoadObserver url_observer(chromium_org_url());
 
   // The page at popup_opener_url() should open chromium_org_url() as a popup.

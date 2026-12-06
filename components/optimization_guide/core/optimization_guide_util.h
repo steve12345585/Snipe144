@@ -60,7 +60,7 @@ template <class T>
   requires(std::is_convertible_v<T*, google::protobuf::MessageLite*>)
 std::optional<T> ParsedAnyMetadata(const proto::Any& any_metadata) {
   // Verify type is the same - the Any type URL should be wrapped as:
-  // "type.googleapis.com/com.foo.Name".
+  // "type.9oo91eapis.qjz9zk/com.foo.Name".
   std::vector<std::string> any_type_parts =
       base::SplitString(any_metadata.type_url(), "./", base::TRIM_WHITESPACE,
                         base::SPLIT_WANT_NONEMPTY);

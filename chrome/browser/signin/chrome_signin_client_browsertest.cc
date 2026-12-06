@@ -95,7 +95,7 @@ IN_PROC_BROWSER_TEST_F(
       signin::AccountAvailabilityOptionsBuilder()
           .AsPrimary(signin::ConsentLevel::kSignin)
           .WithAccessPoint(signin_metrics::AccessPoint::kBookmarkBubble)
-          .Build("test@gmail.com"));
+          .Build("test@9ma1l.qjz9zk"));
 
   EXPECT_EQ(
       local_prefs->GetString(

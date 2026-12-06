@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Simple histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -68,9 +68,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppBanners.BeforeInstallEvent"
     enum="AppBannersBeforeInstallEvent" expires_after="2026-01-18">
-  <owner>dominickn@chromium.org</owner>
-  <owner>pjmclachlan@google.com</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>pjmclachlan@9oo91e.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     App banners promote an application related to the current website, and are
     requested specifically through the current page's HTML. This stat tracks
@@ -83,8 +83,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppBanners.DismissEvent" enum="AppBannersDismissEvent"
     expires_after="2026-01-05">
-  <owner>pjmclachlan@google.com</owner>
-  <owner>pcovell@google.com</owner>
+  <owner>pjmclachlan@9oo91e.qjz9zk</owner>
+  <owner>pcovell@9oo91e.qjz9zk</owner>
   <summary>
     App banners promote an application related to the current website, and are
     requested specifically through the current page's HTML. This stat tracks the
@@ -95,8 +95,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppBanners.DisplayEvent" enum="AppBannersDisplayEvent"
     expires_after="2026-05-24">
-  <owner>pjmclachlan@google.com</owner>
-  <owner>pcovell@google.com</owner>
+  <owner>pjmclachlan@9oo91e.qjz9zk</owner>
+  <owner>pcovell@9oo91e.qjz9zk</owner>
   <summary>
     App banners promote an application related to the current website, and are
     requested specifically through the current page's HTML. This stat tracks
@@ -107,8 +107,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppBanners.InstallableStatusCode" enum="InstallableStatusCode"
     expires_after="2026-01-18">
-  <owner>dominickn@chromium.org</owner>
-  <owner>pjmclachlan@google.com</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>pjmclachlan@9oo91e.qjz9zk</owner>
   <summary>
     App banners promote an application related to the current website, and are
     requested specifically through the current page's HTML. This stat tracks the
@@ -120,9 +120,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppBanners.InstallEvent" enum="AppBannersInstallEvent"
     expires_after="2026-07-13">
-  <owner>dominickn@chromium.org</owner>
-  <owner>pjmclachlan@google.com</owner>
-  <owner>pcovell@google.com</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>pjmclachlan@9oo91e.qjz9zk</owner>
+  <owner>pcovell@9oo91e.qjz9zk</owner>
   <summary>
     App banners promote an application related to the current website, and are
     requested specifically through the current page's HTML. This stat tracks
@@ -133,8 +133,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AppBanners.UserResponse" enum="AppBannersUserResponse"
     expires_after="2026-01-18">
-  <owner>dominickn@chromium.org</owner>
-  <owner>pjmclachlan@google.com</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>pjmclachlan@9oo91e.qjz9zk</owner>
   <summary>
     This stat tracks the user reponse when the add-to-homescreen dialog is shown
     either: (A) Via the website's JavaScript (B) Via the user tapping the app
@@ -144,8 +144,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.BrowserTab.DiyApp.WebAppDisplayMode"
     enum="WebAppDisplayMode" expires_after="2026-12-10">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the display mode (as defined in the Web App Manifest spec) at the
     launch of a web app that was created using &quot;Install Page as App&quot;
@@ -157,8 +157,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.BrowserTab.WebAppDisplayMode" enum="WebAppDisplayMode"
     expires_after="2026-05-10">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the display mode specified in the manifest at the launch of a
     desktop web app installed NOT using &quot;Create Shortcut...&quot;. This is
@@ -169,8 +169,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.BrowserTab.WebAppLaunchHandlerClientMode"
     enum="WebAppLaunchHandlerClientMode" expires_after="2026-04-05">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the launch_handler.client_mode used when a web app is launched in a
     browser tab.
@@ -179,9 +179,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.HomeScreen" enum="LaunchFromHomeScreen"
     expires_after="2026-04-26">
-  <owner>dominickn@chromium.org</owner>
-  <owner>hartmanng@chromium.org</owner>
-  <owner>peconn@chromium.org</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>hartmanng@ch40m1um.qjz9zk</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
   <summary>
     Records how Chrome handled a launch from an Android Home screen shortcut.
   </summary>
@@ -189,9 +189,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.HomeScreenSource" enum="LaunchFromHomeScreenSource"
     expires_after="2026-04-12">
-  <owner>dominickn@chromium.org</owner>
-  <owner>hartmanng@chromium.org</owner>
-  <owner>peconn@chromium.org</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>hartmanng@ch40m1um.qjz9zk</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
   <summary>
     Records the source of an Android homescreen launch intent used to launch
     Chrome.
@@ -215,8 +215,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.WebApp.DiyOrCrafted" enum="LaunchedAppType"
     expires_after="2026-05-24">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the type of app that was launched in a windowed context was
     a DIY app or a crafted app.
@@ -225,8 +225,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.WebAppDisplayMode" enum="WebAppDisplayMode"
     expires_after="2026-05-24">
-  <owner>peter@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     Records the display mode at the launch of the Added to Home screen or
     installed Web App (including WebAPKs). This is only recorded if the launch
@@ -236,8 +236,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.WebAppLaunchHandlerClientMode"
     enum="WebAppLaunchHandlerClientMode" expires_after="2026-04-12">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the launch_handler.client_mode used when a web app is launched in a
     window.
@@ -246,8 +246,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Launch.Window.DiyApp.WebAppDisplayMode"
     enum="WebAppDisplayMode" expires_after="2026-04-28">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the display mode (as defined in the Web App Manifest spec) at the
     launch of a PWA created using the &quot;Install Page as App&quot; option
@@ -259,9 +259,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.AddToHomescreenDialog.Timeout" units="ms"
     expires_after="2026-05-01">
-  <owner>dominickn@chromium.org</owner>
-  <owner>peconn@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of milliseconds that the add to homescreen dialog
     required to check installability eligibility. Warning: this histogram was
@@ -271,7 +271,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.AmbientBadge.Terminate"
     enum="InstallableAmbientBadgeState" expires_after="2026-10-13">
-  <owner>hartmanng@chromium.org</owner>
+  <owner>hartmanng@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/android/webapk/OWNERS</owner>
   <summary>
     On mobile, an install ambient badge may automatically shows to promote an
@@ -283,9 +283,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.AppIdentityDialog.AlreadyApproved"
     enum="AppIdentityDisplayMetric" expires_after="2026-05-01">
-  <owner>peter@chromium.org</owner>
-  <owner>dmurph@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Whenever PWAs change their manifest, this may result in a change to their
     identity (icon and/or name). This metric is intended to keep track of the
@@ -306,9 +306,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.AppIdentityDialog.NotShowing"
     enum="AppIdentityDisplayMetric" expires_after="2026-05-01">
-  <owner>peter@chromium.org</owner>
-  <owner>dmurph@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Whenever PWAs change their manifest, this may result in a change to their
     identity (icon and/or name). This metric is intended to keep track of the
@@ -327,9 +327,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.AppIdentityDialog.Showing"
     enum="AppIdentityDisplayMetric" expires_after="2026-05-01">
-  <owner>dmurph@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Whenever PWAs change their manifest, this may result in a change to their
     identity (icon and/or name). This metric is intended to keep track of the
@@ -346,8 +346,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.ApplySyncDataToApp.ManifestIdMatch"
     enum="BooleanSuccess" expires_after="2026-04-29">
-  <owner>dmurph@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when incoming sync data is applied to an app, whether the resolved
     manifest ID's path matches the manifest ID path stored in the sync proto.
@@ -356,8 +356,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.AppSettingsPage.EntryPoints"
     enum="AppSettingsPageEntryPoints" expires_after="2023-08-08">
-  <owner>phillis@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>phillis@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the source of certain navigations to chrome://app-settings.
     Recording happens at the given entry point, and not during the loading of
@@ -367,8 +367,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.CreateWebApp.ManifestIdMatch" enum="BooleanSuccess"
     expires_after="2026-04-29">
-  <owner>dmurph@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded at web app database read time for each app, whether the resolved
     manifest ID's path matches the manifest ID path stored in the sync proto.
@@ -377,8 +377,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Database.AppIdMatch" enum="Boolean"
     expires_after="2026-04-18">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the app_id derived from a parsed WebApp proto matches the
     key used to store it in the database. Recorded for each app proto read from
@@ -389,8 +389,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Database.ValidProto" enum="Boolean"
     expires_after="2026-04-18">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether parsing a proto::WebApp read from the database was
     successful. Recorded for each app proto read from the database during
@@ -401,8 +401,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Database.VersionUpgradedTo" units="version"
     expires_after="2026-12-19">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the target version number each time the Web App database schema is
     upgraded. If a database starts at version 0 and the current version is 2,
@@ -415,8 +415,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: The dPWA team uses this from time to time to look into success rates for database writes for web apps. pwa-team@ -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records if modifying data in the web app database was successful. Recorded
     whenever the database is written to, which can happen on large events like
@@ -427,8 +427,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.DedupeInstallUrls.AppsDeduped" units="apps"
     expires_after="2026-05-19">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of web apps deduped *for each install URL* that had more than one
     web app associated with it. Recorded at the end of each
@@ -439,8 +439,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.DedupeInstallUrls.InstallUrlsDeduped"
     units="install URLs" expires_after="2026-05-19">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of install URLs that had multiple web apps associated with it
     during a run of DedupeInstallUrlsCommand. Recorded at the end of each
@@ -451,8 +451,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.DedupeInstallUrls.SessionRunCount" units="runs"
     expires_after="2026-05-19">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of times the DedupeInstallUrlsCommand ran in a single browser
     profile session. Note that because this is recorded for each run, if it is
@@ -465,9 +465,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.DefaultOffline.ClosingReason"
     enum="DefaultOfflineClosingReason" expires_after="2026-05-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Keeps track of why the default offline (error) page is no longer visible.
     Logged once each time the default error page shown, after determining that
@@ -480,9 +480,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.DefaultOffline.DurationShown" units="seconds"
     expires_after="2026-05-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Keeps track of how long the default offline (error) page was shown for PWAs.
     Logged once each time the default error page shown, after determining that
@@ -495,9 +495,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.DIY.IconMigrationResult" enum="RewriteIconResult"
     expires_after="2026-04-17">
-  <owner>dmurph@chromium.org</owner>
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of rewriting DIY app icon for apps that need icon
     migration due to https://crbug.com/372688523. This is logged after the
@@ -508,8 +508,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.DiyAppsInstalledCount.ByUser" units="count"
     expires_after="2026-03-21">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of fully installed DIY web apps, installed by the user.
     This is recorded on the initialization of the Profile object, which can
@@ -519,10 +519,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement.{EngagementType}"
     enum="SiteEngagementServiceEngagementType" expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The type of engagement (navigation, user input, etc.) which led to an
     accumulation in site engagement that {EngagementType}. This is collected for
@@ -543,11 +543,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement2.Active" enum="BooleanValid"
     expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether the foreground window is a PWA, or if a foreground tab is in scope
     of an installed PWA. Installed PWAs can be from the user, from sources like
@@ -559,11 +559,11 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="WebApp.Engagement2.Count" units="count" expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of PWA windows that are running, including any browser tabs whose
     urls are in scope of an installed PWA. Installed PWAs can be from the user,
@@ -576,11 +576,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement2.Standalone.Active" enum="BooleanValid"
     expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether the foreground window is a standalone PWA. This metric is recorded
     every 5 minutes.
@@ -589,11 +589,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement2.Standalone.Count" units="count"
     expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of standalone PWAs that are running. This metric is recorded
     every 5 minutes.
@@ -602,11 +602,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement2.Tabbed.Active" enum="BooleanValid"
     expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether the foreground window is a normal browser window whose foreground
     tab is a url in scope of a PWA. This includes PWAs installed to open as a
@@ -621,11 +621,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement2.Tabbed.Count" units="count"
     expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of browser tabs that have urls in scope of an installed PWA. This
     includes PWAs installed to open as a standalone window, as well as PWAs
@@ -639,11 +639,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement2.Tabbed.UserDisplayModeBrowser.Count"
     units="count" expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of browser tabs that have urls in scope of an installed PWA which
     is configured to open in a browser tab. Installed PWAs can be from the user,
@@ -657,11 +657,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Engagement2.Tabbed.UserDisplayModeBrowserInstalledByUser.Count"
     units="count" expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of browser tabs that have urls in scope of an installed PWA which
     is configured to open in a browser tab and also installed by the user. While
@@ -675,11 +675,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement2.Tabbed.UserDisplayModeStandalone.Count"
     units="count" expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of browser tabs that have urls in scope of an installed PWA which
     is configured to open in a standalone window. Installed PWAs can be from the
@@ -693,11 +693,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Engagement2.Tabbed.UserDisplayModeStandaloneInstalledByUser.Count"
     units="count" expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of browser tabs that have urls in scope of an installed PWA which
     is configured to open in a standalone window and also installed by the user.
@@ -709,8 +709,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Engagement{Context}.{Container}"
     enum="SiteEngagementServiceEngagementType" expires_after="2026-05-03">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The type of engagement (navigation, user input, etc.) which led to an
     accumulation in site engagement that {Container} for {Context}. This is
@@ -738,8 +738,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.FetchInstallInfoFromInstallUrl.Result"
     enum="FetchInstallInfoResult" expires_after="2026-10-01">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of calling FetchInstallInfoFromInstallUrl on the
     WebAppCommandScheduler. This is used from a variety of callers / operations,
@@ -750,8 +750,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.FileHandlersRegistration.Result" enum="BooleanSuccess"
     expires_after="2026-05-17">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of file handler registration for PWAs. This is triggered
     during installations or updates, when set by policy changes in the web app
@@ -762,8 +762,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.FileHandlersUnregistration.Result"
     enum="BooleanSuccess" expires_after="2026-05-10">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of file handler unregistration for PWAs. This is
     triggered during uninstalls or updates, when set by policy changes in the
@@ -774,8 +774,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.GeneratedIconFix.AttemptCount" units="attempts"
     expires_after="2024-06-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of generated icon fixes already attempted for each web
     app that had an icon fix scheduled at start up. Recorded at start up.
@@ -784,8 +784,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.GeneratedIconFix.Result" enum="GeneratedIconFixResult"
     expires_after="2024-06-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of attempting to fix a web app's generated icon. Recorded
     during start up and for all follow up daily retry events.
@@ -794,8 +794,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.GeneratedIconFix.ScheduleDecision"
     enum="GeneratedIconFixScheduleDecision" expires_after="2024-06-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the decision made for whether to fix a web app's generated icon.
     Recorded during start up and for all follow up daily retry events.
@@ -804,8 +804,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.GeneratedIconFix.StartUpAttemptCount"
     units="start up attempts" expires_after="2024-06-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of background generated icon fix attempts initiated
     during start up. Recorded at start up.
@@ -814,8 +814,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.AppsWithEmptyDownloadedIconSizes" units="web apps"
     expires_after="2026-05-24">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that have an empty
     WebApp::downloaded_icon_sizes field. This indicates an icon failure state
@@ -826,8 +826,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.AppsWithEmptyIconBitmap" units="web apps"
     expires_after="2023-08-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that have missing icon bitmap data. This gets
     recorded at browser profile start up in both the Lacros and Ash processes.
@@ -836,8 +836,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.AppsWithEmptyIconFile" units="web apps"
     expires_after="2026-11-03">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that have empty icon files. This gets
     recorded at browser profile start up in both the Lacros and Ash processes.
@@ -846,8 +846,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.AppsWithGeneratedIconBitmap" units="web apps"
     expires_after="2023-08-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that have a generated letter icon bitmap
     (distinct from the is_generated_icon flag). This gets recorded at browser
@@ -857,8 +857,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.AppsWithGeneratedIconFlag" units="web apps"
     expires_after="2026-11-03">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that have their WebApp::is_generated_icon
     field set. This indicates a letter icon was generated during installation
@@ -869,8 +869,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.AppsWithGeneratedIconFlagFalseNegative"
     units="web apps" expires_after="2023-08-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that have their WebApp::is_generated_icon
     field unset but actually have a generated icon bitmap. This indicates a
@@ -883,8 +883,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.AppsWithMissingIconFile" units="web apps"
     expires_after="2026-11-03">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that have missing icon files. This gets
     recorded at browser profile start up in both the Lacros and Ash processes.
@@ -893,9 +893,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.DownloadedHttpStatusCodeOnCreate"
     enum="HttpResponseCode" expires_after="2024-01-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>mgiuca@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>mgiuca@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The HTTP status code returned for a list of icons when installing single
     WebApp. Recorded when WebAppInstallTask finishes downloading icons for
@@ -906,9 +906,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.DownloadedHttpStatusCodeOnSync"
     enum="HttpResponseCode" expires_after="2024-01-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>mgiuca@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>mgiuca@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The HTTP status code returned for a list of icons when installing single
     WebApp. Recorded when WebAppInstallTask finishes downloading icons for web
@@ -919,9 +919,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.DownloadedHttpStatusCodeOnUpdate"
     enum="HttpResponseCode" expires_after="2026-07-04">
-  <owner>alancutter@chromium.org</owner>
-  <owner>mgiuca@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>mgiuca@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The HTTP status code returned for a list of icons when updating single
     WebApp. Recorded when ManifestUpdateDataFetchCommand finishes downloading
@@ -933,9 +933,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.DownloadedResultOnCreate"
     enum="WebAppIconsDownloadedResult" expires_after="2024-01-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>mgiuca@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>mgiuca@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The overall result returned by WebAppIconDownloader. Recorded when
     WebAppInstallTask finishes downloading icons for non-sync installs.
@@ -944,9 +944,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.DownloadedResultOnSync"
     enum="WebAppIconsDownloadedResult" expires_after="2024-01-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>mgiuca@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>mgiuca@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The overall result returned by WebAppIconDownloader. Recorded when
     WebAppInstallTask finishes downloading icons for web aps from sync.
@@ -955,9 +955,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.DownloadedResultOnUpdate"
     enum="WebAppIconsDownloadedResult" expires_after="2026-07-04">
-  <owner>alancutter@chromium.org</owner>
-  <owner>mgiuca@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>mgiuca@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The overall result returned by WebAppIconDownloader. Recorded when
     ManifestUpdateDataFetchCommand finishes downloading icons. Warning: this
@@ -967,9 +967,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.HttpStatusCodeClassOnCreate"
     enum="HttpStatusCodeClass" expires_after="2024-01-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>mgiuca@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>mgiuca@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The HTTP status code class returned for each icon loaded during a WebApp's
     creation. Recorded when WebAppInstallTask finishes downloading icons.
@@ -978,9 +978,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.HttpStatusCodeClassOnSync"
     enum="HttpStatusCodeClass" expires_after="2024-01-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>mgiuca@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>mgiuca@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The HTTP status code class returned for each icon loaded when syncing a
     WebApp. Recorded when WebAppInstallTask finishes downloading icons on sync.
@@ -989,8 +989,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Icon.HttpStatusCodeClassOnUpdate"
     enum="HttpStatusCodeClass" expires_after="2026-07-04">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The HTTP status code class returned for each icon loaded when updating a
     WebApp. Recorded when ManifestUpdateDataFetchCommand finishes downloading
@@ -1001,8 +1001,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.IconDownloader.HttpResult"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2024-01-14">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the http error code returned from downloading icons from the
     WebAppIconDownloader. This is recorded during any type of web app install
@@ -1014,8 +1014,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.IconDownloader.Result"
     enum="WebAppIconDownloaderResult" expires_after="2026-08-04">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of downloading a number of icons. This is recorded during
     any type of web app install (user/sync/preinstall/policy/etc), manifest
@@ -1026,8 +1026,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Install.CompletedOsIntegrationOnStartup"
     enum="BooleanSuccess" expires_after="2026-04-17">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the OS integration synchronization command, triggered during
     startup for apps that were installed with OS integration but lacked OS state
@@ -1038,8 +1038,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.Install.DisplayMode2" enum="WebAppDisplayMode"
     expires_after="2026-05-24">
-  <owner>peter@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     Records the display mode (as defined in the Web App Manifest spec) at the
     install time of a WebApp. Fixes a bug in the data collection for desktop web
@@ -1049,8 +1049,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.Install.InstallBounce" enum="WebappInstallSource"
     expires_after="2026-12-08">
-  <owner>alancutter@chromium.org</owner>
-  <owner>dominickn@chromium.org</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
   <summary>
     Records when a web app install bounced for different install sources. A
     bounce is when the user uninstalls the web app within 1 hour of installing
@@ -1060,10 +1060,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.Install.InstallEvent" enum="WebappInstallSource"
     expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the mechanism and source from which a web app installation was
     triggered, regardless of whether the installation was successful.
@@ -1072,8 +1072,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Install.Result" enum="BooleanSuccess"
     expires_after="2026-04-05">
-  <owner>phillis@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>phillis@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     This is recorded when a web app installation is completed. If the
     installation occurred or the app was already installed, then this records
@@ -1085,10 +1085,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Install.Source.Failure" enum="WebappInstallSource"
     expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the mechanism and source from which a web app installation was
     triggered, when installation failed.
@@ -1097,10 +1097,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Install.Source.Success" enum="WebappInstallSource"
     expires_after="never">
-<!-- expires-never: This is used for dashboard metrics. pwa-team@google.com -->
+<!-- expires-never: This is used for dashboard metrics. pwa-team@9oo91e.qjz9zk -->
 
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the mechanism and source from which a web app installation was
     triggered, when installation succeeded (this includes cases where the app
@@ -1110,8 +1110,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Install.SyncFallbackInstallInitiated"
     enum="WebAppInstallResultCode" expires_after="2024-01-15">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     This is recorded when a web app install from the sync system fails and the
     fallback install is initiated. Sync installations happen when the sync
@@ -1125,9 +1125,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: The dPWA team uses this from time to time to look into uninstallations of web apps per uninstall source. pwa-team@ -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
-  <owner>sunggch@microsoft.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
+  <owner>sunggch@m1cr050ft.qjz9zk</owner>
   <summary>
     Records the mechanism and source from which a web app uninstallation was
     triggered, regardless of whether the uninstallation was successful.
@@ -1138,8 +1138,8 @@ chromium-metrics-reviews@google.com.
     enum="WebAppInstallResultCode" expires_after="never">
 <!-- expires-never: The PWA team looks at this metric to determine what exactly happens for user installs. -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@chromium.org</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records the WebAppInstallResult code for {InstallCommand}. This is
     specifically for {WebAppType}.
@@ -1150,8 +1150,8 @@ chromium-metrics-reviews@google.com.
     enum="WebappInstallSource" expires_after="never">
 <!-- expires-never: The PWA team looks at this metric to determine where user installs come from. -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@chromium.org</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records the source/surface that initiated {InstallCommand}. This is
     specifically for {WebAppType}.
@@ -1160,8 +1160,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.InstallConfirmation.CloseReason"
     enum="WidgetClosedReason" expires_after="2026-07-13">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason that the WebApp install confirmation dialog is closed.
     This dialog is shown when the user clicks on the 'install' icon in the
@@ -1172,8 +1172,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.InstalledCount.ByUser" units="count"
     expires_after="2026-04-05">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of fully installed web apps, installed by the user. This
     is recorded on the initialization of the Profile object, which can happen
@@ -1184,8 +1184,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.InstalledCount.ByUserInMultipleProfiles" units="count"
     expires_after="2026-09-10">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of fully installed web apps, installed by the user in
     multiple profiles. This is only recorded on macOS. This is recorded on the
@@ -1196,8 +1196,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.InstalledCount.ByUserNotLocallyInstalled" units="count"
     expires_after="2026-05-24">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that were installed by sync but not yet
     locally installed by the user. This is recorded on the initialization of the
@@ -1208,8 +1208,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.InstalledCount.ByUserNotLocallyInstalled.SyncDisabled"
     units="count" expires_after="2026-01-18">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that were installed by sync but not yet
     locally installed by the user, in profiles where syncing of apps is
@@ -1221,8 +1221,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.InstalledCount.HasNoTrustedIcons" units="count"
     expires_after="2026-08-07">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that are installed that have no trusted icon
     metadata populated, but contains manifest icons that are untrusted. This is
@@ -1235,8 +1235,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.InstalledCount.HasTrustedIcons" units="count"
     expires_after="2026-08-07">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps that are installed that have trusted icon
     metadata populated for it. This is recorded on the initialization of the
@@ -1247,8 +1247,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.InstalledCount.NotSyncing.SyncEnabled" units="count"
     expires_after="2026-01-18">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of fully installed web apps, installed by the user but
     not included in the users sync data, for profiles that do have app syncing
@@ -1260,8 +1260,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.InstallResult.{Type}" enum="WebAppInstallResultCode"
     expires_after="2026-04-05">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>Records the result code of Web App installs. {Type}</summary>
   <token key="Type">
     <variant name="Default" summary="Default-installed app"/>
@@ -1331,8 +1331,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.CleanupBundleCacheError"
     enum="IsolatedWebAppCleanupBundleCacheError" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during the cleanup of the Isolated Web
@@ -1343,8 +1343,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.CleanupBundleCacheSuccess"
     enum="BooleanSuccess" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the cleanup of the Isolated Web App bundle from cache was
@@ -1354,8 +1354,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.CopyBundleToCacheAfterInstallationError"
     enum="IsolatedWebAppCopyBundleToCacheError" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during the copying the bundle to cache
@@ -1367,8 +1367,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.CopyBundleToCacheAfterInstallationSuccess"
     enum="BooleanSuccess" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the the copying bundle to cache after the installation of an
@@ -1378,8 +1378,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.CopyBundleToCacheAfterUpdateError"
     enum="IsolatedWebAppCopyBundleToCacheError" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during the copying the bundle to cache
@@ -1390,8 +1390,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.CopyBundleToCacheAfterUpdateSuccess"
     enum="BooleanSuccess" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the the copying bundle to cache after the update of an
@@ -1401,8 +1401,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.FirstPolicyProcessingDelay" units="ms"
     expires_after="2026-05-10">
-  <owner>greengrape@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the elapsed time between the first user sign-in and the beginning of
     the initial processing of the IsolatedWebAppInstallForceList policy with a
@@ -1412,8 +1412,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.GetBundleCachePathError"
     enum="IsolatedWebAppGetBundleCachePathError" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during the extraction of the Isolated
@@ -1424,8 +1424,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.GetBundleCachePathSuccess"
     enum="BooleanSuccess" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the extraction of the Isolated Web App bundle from cache was
@@ -1435,8 +1435,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.InstallError"
     enum="IsolatedWebAppInstallError" expires_after="2026-04-26">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during the installation of an Isolated
@@ -1447,8 +1447,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.InstallFromCache" enum="BooleanSuccess"
     expires_after="2026-07-30">
-  <owner>irfedorova@google.com</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@9oo91e.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the installation of an Isolated Web App from cache was
@@ -1458,8 +1458,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.InstallSuccess" enum="BooleanSuccess"
     expires_after="2026-04-12">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the the installation of an Isolated Web App was successful
@@ -1470,8 +1470,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Isolated.KeyDistributionComponent.KeyRotationInfoSource"
     enum="KeyDistributionComponentSource" expires_after="2026-05-10">
-  <owner>greengrape@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Key rotation data for Isolated Web Apps (i.e. which custom key a particular
     app bundle must be signed with to be accepted) comes from the Iwa Key
@@ -1490,8 +1490,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Isolated.KeyDistributionComponent.ManagedInstallAllowed"
     enum="BooleanAllowed" expires_after="2026-07-01">
-  <owner>rferens@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>rferens@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric records if the checked app is present in the managed allowlist.
     The metric is recorded on
@@ -1506,8 +1506,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Isolated.KeyDistributionComponent.ManagedInstallCheckInfoSource"
     enum="KeyDistributionComponentSource" expires_after="2026-07-01">
-  <owner>rferens@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>rferens@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Allowlist data for Isolated Web Apps (i.e. which app can be
     installed/updated) comes from the Iwa Key Distribution component which is
@@ -1524,8 +1524,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.KeyDistributionComponent.ManagedUpdateAllowed"
     enum="BooleanAllowed" expires_after="2026-07-01">
-  <owner>rferens@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>rferens@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric records if the checked app is present in the managed allowlist.
     The metric is recorded on
@@ -1540,8 +1540,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Isolated.KeyDistributionComponent.ManagedUpdateCheckInfoSource"
     enum="KeyDistributionComponentSource" expires_after="2026-07-01">
-  <owner>rferens@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>rferens@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Allowlist data for Isolated Web Apps (i.e. which app can be
     installed/updated) comes from the Iwa Key Distribution component which is
@@ -1558,8 +1558,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.KeyDistributionComponent.UpdateError"
     enum="IwaComponentUpdateError" expires_after="2026-01-01">
-  <owner>greengrape@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Key rotation data for Isolated Web Apps (i.e. which custom key a particular
     app bundle must be signed with to be accepted) comes from the Iwa Key
@@ -1575,8 +1575,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.KeyDistributionComponent.UpdateSource"
     enum="IwaComponentUpdateSource" expires_after="2026-05-10">
-  <owner>greengrape@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Key rotation data for Isolated Web Apps (i.e. which custom key a particular
     app bundle must be signed with to be accepted) comes from the Iwa Key
@@ -1592,8 +1592,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.NonAllowlistedAppInstallationRejected"
     enum="ManagedSessionType" expires_after="2026-07-01">
-  <owner>rferens@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>rferens@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the session type (i.e., Managed User Session, MGS, or Kiosk) for
     each rejected Isolated Web App (IWA) installation attempt. An installation
@@ -1605,8 +1605,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.OrphanedBundlesCleanupJobError"
     enum="IsolatedWebAppCleanupOrphanedIWAsError" expires_after="2026-02-09">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during the execution of the
@@ -1619,8 +1619,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.OrphanedBundlesCleanupJobSuccess"
     enum="BooleanValid" expires_after="2026-04-12">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the OrphanedBundlesCleanupCommand was successful or resulted
@@ -1631,9 +1631,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.PolicyManager.PendingInitializations"
     units="count" expires_after="2026-06-01">
-  <owner>greengrape@google.com</owner>
-  <owner>rferens@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>rferens@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The metrics show how many policy manager initializations are pending. Policy
     manager initialization should only be called once on profile initialization.
@@ -1651,8 +1651,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.ReadResponseHeadError"
     enum="IsolatedWebAppReadResponseHeadError" expires_after="2026-03-08">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during reading of a response head for
@@ -1665,8 +1665,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.ReadResponseHeadSuccess" enum="BooleanSuccess"
     expires_after="2026-02-09">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether reading the response head for a request to an Isolated Web
@@ -1683,8 +1683,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="WebApp.Isolated.RemoveObsoleteBundleVersionsError"
     enum="IsolatedWebAppRemoveObsoleteBundleVersionsError"
     expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during the removing of the Isolated
@@ -1696,8 +1696,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.RemoveObsoleteBundleVersionsSuccess"
     enum="BooleanSuccess" expires_after="2026-07-30">
-  <owner>irfedorova@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>irfedorova@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the removing of the Isolated Web App obsolete bundle
@@ -1707,8 +1707,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.ResponseReaderCacheState"
     enum="IsolatedWebAppResponseReaderCacheState" expires_after="2026-04-12">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     This histogram is logged whenever an HTTP request to read a response from a
@@ -1725,8 +1725,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.SignatureVerificationDuration" units="ms"
     expires_after="2026-02-09">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records how long it takes to verify signatures of Signed Web Bundles used
@@ -1738,8 +1738,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.SignatureVerificationFileLength" units="MiB"
     expires_after="2026-04-26">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the file length of Signed Web Bundles used for Isolated Web Apps
@@ -1751,8 +1751,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.SwbnFileUsabilityError"
     enum="IsolatedWebAppSwbnFileUsabilityError" expires_after="2026-02-09">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error why a Signed Web Bundle is unusable. In particular
@@ -1765,8 +1765,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.SwbnFileUsabilitySuccess" enum="BooleanValid"
     expires_after="2026-02-09">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether a Signed Web Bundle file is usable. To be usable the file's
@@ -1784,8 +1784,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.UpdateError" enum="IsolatedWebAppUpdateError"
     expires_after="2026-01-25">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records the exact error that occurred during the update of an Isolated Web
@@ -1799,8 +1799,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Isolated.UpdateSuccess" enum="BooleanSuccess"
     expires_after="2026-01-25">
-  <owner>giovax@chromium.org</owner>
-  <owner>pwa-commercial@google.com</owner>
+  <owner>giovax@ch40m1um.qjz9zk</owner>
+  <owner>pwa-commercial@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/web_applications/isolated_web_apps/OWNERS</owner>
   <summary>
     Records whether the the update of an Isolated Web App was successful or
@@ -1813,8 +1813,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.LaunchContainer" enum="AppLaunchContainer"
     expires_after="2026-05-10">
-  <owner>phillis@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>phillis@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the container used for a web app launch, when the app is launched
     (eg. via UI surfaces or intents). Not recorded when the web app is navigated
@@ -1824,8 +1824,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Launcher.LaunchResult"
     enum="WebAppLauncherLaunchResult" expires_after="2026-03-22">
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>jessemckenna@google.com</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
   <summary>
     The result of a Progressive Web App (PWA) launcher's attempt to launch
     Chrome. Windows-only.
@@ -1834,8 +1834,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.LaunchSource" enum="LaunchSource"
     expires_after="2026-04-12">
-  <owner>phillis@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>phillis@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of times web apps are launched, grouped by apps::LaunchSource.
     The equivalent histogram on Android is called Launch.HomeScreenSource.
@@ -1844,8 +1844,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ManifestIconDownloader.ChromeUrl.Result"
     enum="ManifestIconDownloaderResult" expires_after="2026-04-05">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of icons being downloaded from the manifest for various
     reasons but only for urls that begin with the &quot;chrome&quot; scheme.
@@ -1860,8 +1860,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ManifestIconDownloader.Result"
     enum="ManifestIconDownloaderResult" expires_after="2026-04-05">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of icons being downloaded from the manifest for various
     reasons, like when an user triggers an install from the omnibox or from the
@@ -1875,9 +1875,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Media.SystemMediaControls"
     enum="WebAppSystemMediaControlsEvent" expires_after="2026-09-10">
-  <owner>dmurph@chromium.org</owner>
-  <owner>stahon@microsoft.com</owner>
-  <owner>steimel@chromium.org</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>stahon@m1cr050ft.qjz9zk</owner>
+  <owner>steimel@ch40m1um.qjz9zk</owner>
   <summary>
     Records events when Progressive Web Apps (PWAs) play audio as well as when
     PWA specific SystemMediaControls are interacted with in the operating
@@ -1891,8 +1891,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.DefaultDisplayModeToPlatform" units="apps"
     expires_after="2026-12-19">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose user display mode for the current
     platform was missing and was populated during the version 1 to 2 database
@@ -1904,8 +1904,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.DeprecatedLaunchHandlerToClientMode"
     units="count" expires_after="2026-04-18">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose launch handler data was migrated from
     the deprecated route_to/navigate_existing_client fields to the client_mode
@@ -1917,8 +1917,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.InstallSourceAddUserInstalled" units="apps"
     expires_after="2026-12-19">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose install source was migrated during the
     version 0 to 1 database migration. This migration ensures apps previously
@@ -1930,8 +1930,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.PartiallyInstalledAppsToCorrectState"
     units="apps" expires_after="2026-12-19">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose install_state was corrected during the
     version 1 to 2 database migration. This migration changes the state from
@@ -1943,8 +1943,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.PendingInfoWasIgnoredMigrated" units="count"
     expires_after="2026-10-10">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose ignore state in pending manifest update
     information was not set during database migration v3 to v4. Migration occurs
@@ -1955,8 +1955,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.PendingUpdateInfoIconDataCorrupted"
     units="count" expires_after="2026-11-11">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose icon states for stored pending updates
     were found to be corrupted during database migration v4 to v5. Migration
@@ -1967,8 +1967,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.RelativeManifestIdFragmentRemoved"
     units="count" expires_after="2026-04-18">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose relative_manifest_id field in the sync
     proto contained a fragment ('#...') which was removed during database
@@ -1980,8 +1980,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.RelativeManifestIdPopulatedOrFixed"
     units="count" expires_after="2026-04-18">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose relative_manifest_id field in the sync
     proto was either missing and populated, or present but incorrect (e.g., had
@@ -1993,8 +1993,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.ScopeRefQueryRemoved" units="count"
     expires_after="2026-04-18">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of web apps whose scope field contained a query ('?') or
     fragment ('#') component which was removed during database migration v2 to
@@ -2006,8 +2006,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Migrations.ShortcutAppsToDiy2" units="count"
     expires_after="2026-12-19">
-  <owner>msiem@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>msiem@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of installed shortcuts that have been migrated to DIY
     apps. This is recorded on when the migration occurs, which happens when
@@ -2020,8 +2020,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.MlInstall.DialogResponse"
     enum="WebAppMlInstallResponse" expires_after="2026-03-23">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the user's response to an install dialog, but only if the dialog was
     triggered by the ML promotion prediction system, or if the dialog was
@@ -2038,8 +2038,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.MlInstall.InstallSource" enum="WebappInstallSource"
     expires_after="2026-09-10">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a result occurs on an installation dialog that was either
     triggered via ML or was showing through another means when ML returned a
@@ -2049,8 +2049,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.MLInstallPromo.UserResponse"
     enum="WebAppMlInstallResponse" expires_after="2026-04-25">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Similar to WebApp.MlInstall.DialogResponse, but measures the user response
     only if ML triggered the install dialog for PWAs. This is a subset of the
@@ -2061,8 +2061,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.NavigationCapturing.FinalDisplay.Result"
     enum="NavigationCapturingDisplayMode" expires_after="2026-05-02">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the final container of navigation capturing compared to the PWA's
     display mode once capturing has happened. Recorded once per navigation (post
@@ -2072,8 +2072,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.NavigationCapturing.LaunchParamsConsumedTime"
     units="ms" expires_after="2026-10-01">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it takes the browser process to start using the navigation
     capturing logic all the way to finally having the launch params for that
@@ -2086,8 +2086,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Webapp.NavigationCapturing.LaunchParamsConsumedTime.{DidNavigate}"
     units="ms" expires_after="2026-10-01">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it takes the browser process to start using the navigation
     capturing logic all the way to finally having the launch params for that
@@ -2112,8 +2112,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.NavigationCapturing.Redirection.FinalResult"
     enum="NavigationCapturingRedirectionResult" expires_after="2026-04-29">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the outcome of navigation capturing by the web app system whenever
     a navigation redirects.
@@ -2122,8 +2122,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.NavigationCapturing.Result"
     enum="NavigationCapturingResult" expires_after="2026-04-29">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>desktop-pwas-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>desktop-pwas-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded whenever a new navigation is triggered via a link click which is
     user modified (middle/shift) or a left click to determine if the web app
@@ -2135,8 +2135,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.NewCraftedAppInstalled.ByUser" enum="BooleanSuccess"
     expires_after="2026-03-21">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of an app installation flow for a site that is promotable
     and installable, that is triggered manually by the user. This is measured
@@ -2148,8 +2148,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.NewDiyAppInstalled.ByUser" enum="BooleanSuccess"
     expires_after="2026-05-25">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of a DIY app installation flow that is triggered manually
     by the user. This is measured when the user visits the three dot menu and
@@ -2161,9 +2161,9 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: The dPWA team uses this from time to time to see how web
       apps are opened. davidbienvenu@ -->
 
-  <owner>davidbienvenu@chromium.org</owner>
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when Chrome is launched to open a Web App; e.g., with --app-id.
     Metric describes how the web app opened; e.g., in a standalone window or in
@@ -2173,8 +2173,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.OsSettingsUninstallRegistration.Result"
     enum="BooleanSuccess" expires_after="2026-07-13">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of registering a PWA with the OS's app management
     surface, which is used to offer uninstallation. This currently is only
@@ -2191,8 +2191,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.OsSettingsUninstallUnregistration.Result"
     enum="BooleanSuccess" expires_after="2026-06-30">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of unregistering a PWA with the OS's app management
     surface, which is used to offer uninstallation. This currently is only
@@ -2208,8 +2208,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.OsSettingsUninstallUnregistration.WinOSResult"
     enum="WinRegistryErrorCode" expires_after="2026-08-02">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the windows result code for OS settings uninstallation
     unregistration when an app is being uninstalled, so that the app no longer
@@ -2225,8 +2225,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.PendingUpdateData.ReadResult"
     units="WebAppUpdateDataReadResult" expires_after="2026-11-12">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of reading pending update information to be shown on the
     app update dialog if there is a pending update for the app. This is recorded
@@ -2237,8 +2237,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.PredictableUpdateDialog.Result"
     enum="WebAppIdentityUpdateResult" expires_after="2026-09-25">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the predictable app update dialog closing, either as
     an explicit user action on the dialog itself, or through other behavior of
@@ -2248,8 +2248,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.AppToReplaceStillDefaultInstalledCount"
     units="apps" expires_after="2023-12-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Preinstalled web app configs can specify a set of apps to uninstall after
     the preinstalled web app is installed.
@@ -2264,8 +2264,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.AppToReplaceStillInstalledCount"
     units="apps" expires_after="2024-02-04">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Preinstalled web app configs can specify a set of apps to uninstall after
     the preinstalled web app is installed.
@@ -2281,8 +2281,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.AppToReplaceStillInstalledInShelfCount"
     units="apps" expires_after="2023-12-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Preinstalled web app configs can specify a set of apps to uninstall after
     the preinstalled web app is installed.
@@ -2298,8 +2298,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Preinstalled.CalculatorForceMigration.ChromeAppAndWebAppInstalled"
     enum="BooleanSuccess" expires_after="2026-05-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Calculator Chrome app is installed and the Calculator
     web app is preinstalled on the user's system. This is recorded at start up
@@ -2310,8 +2310,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Preinstalled.CalculatorForceMigration.ChromeAppNoWebAppInstalled"
     enum="BooleanSuccess" expires_after="2026-05-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Calculator Chrome app is installed but the Calculator
     web app is not preinstalled on the user's system. This is recorded at start
@@ -2322,8 +2322,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebApp.Preinstalled.CalculatorForceMigration.MigrationTriggered"
     enum="BooleanSuccess" expires_after="2026-05-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Calculator Chrome app is present and needs migrating to
     the Calculator web app. This is recorded at start up for ChromeOS only.
@@ -2332,8 +2332,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.CalculatorForceMigration.WebAppInstalled"
     enum="BooleanSuccess" expires_after="2026-05-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Calculator web app is preinstalled on the user's system.
     This is recorded at start up for ChromeOS only.
@@ -2342,8 +2342,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.ChromeAppMigrationNeeded"
     enum="BooleanSuccess" expires_after="2026-05-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an installed Chrome app is present and needs migrating to a
     corresponding preinstalled web app. This is recorded at start up for
@@ -2353,8 +2353,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.ConfigErrorCount" units="apps"
     expires_after="2023-12-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how many preinstalled web app config files failed to parse as valid
     JSON with valid fields. See preinstalled_web_app_utils.cc ParseConfig().
@@ -2364,9 +2364,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.CorruptUserUninstallPrefsCount"
     units="apps" expires_after="2026-12-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how many preinstalled web app configs have an entry in
     UserUninstalledPreinstalledWebAppPrefs while the associated web app is still
@@ -2377,8 +2377,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.DisabledCount" units="apps"
     expires_after="2023-12-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how many preinstalled web apps configs were disabled for the device.
     This is recorded at start up.
@@ -2387,8 +2387,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.DisabledReason"
     enum="PreinstalledAppDisabledReason" expires_after="2023-12-01">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason a preinstalled installation was disabled. This is
     recorded at startup for every app in the preinstalled apps list, before it
@@ -2398,8 +2398,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.EnabledCount" units="apps"
     expires_after="2023-12-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how many preinstalled web apps configs were enabled for the device.
     This is recorded at start up.
@@ -2408,8 +2408,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.InstallCount" units="apps"
     expires_after="2026-06-07">
-  <owner>joelhockey@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>joelhockey@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how many preinstalled web app installations were attempted during
     synchronization at startup. This is the size of install_results in the
@@ -2419,8 +2419,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.UninstallAndReplaceCount" units="apps"
     expires_after="2023-12-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how many preinstalled web app installations uninstalled and replaced
     an old default app (web app or Chrome app). This corresponds to the
@@ -2430,8 +2430,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.UninstallAppRemovedCount" units="apps"
     expires_after="2026-06-07">
-  <owner>joelhockey@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>joelhockey@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how many of the preinstalled web app uninstalls attempted during
     synchronization at startup removed the app since it had no other install
@@ -2442,8 +2442,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.UninstallSourceRemovedCount" units="apps"
     expires_after="2026-06-07">
-  <owner>joelhockey@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>joelhockey@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records how many of the preinstalled web app uninstalls attempted during
     synchronization at startup removed a single install source but left the app
@@ -2455,8 +2455,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.UninstallTotalCount" units="apps"
     expires_after="2026-06-07">
-  <owner>joelhockey@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>joelhockey@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the total of how many preinstalled web app uninstalls were attempted
     during synchronization at startup. This is the total size of
@@ -2466,8 +2466,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Preinstalled.UpdateOnStartup"
     enum="FetchManifestAndUpdateResult" expires_after="2026-10-24">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the periodic update check for pre-installed web apps
     on browser startup. This is triggered at most once a week per app to ensure
@@ -2478,8 +2478,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ProtocolHandlerPicker.Action"
     enum="ProtocolHandlerPickerAction" expires_after="2026-05-01">
-  <owner>greengrape@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the action taken by the protocol handler picker routine -- either
     show a dialog listing web apps capable of handling a particular protocol
@@ -2490,8 +2490,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ProtocolHandlerPicker.DialogClosedReason"
     enum="ProtocolHandlerPickerDialogClosedReason" expires_after="2026-05-01">
-  <owner>greengrape@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason why the protocol handler picker dialog (shown to display
     web apps capable of handling a particular protocol link, say, spotify://)
@@ -2501,8 +2501,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ProtocolHandlerPicker.RememberSelection" enum="Boolean"
     expires_after="2026-05-01">
-  <owner>greengrape@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the &quot;always open link in this app&quot; checkbox was
     ticked by the user in the protocol handler picker dialog. Only relevant on
@@ -2512,8 +2512,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ProtocolHandlerPicker.TabClosed" enum="Boolean"
     expires_after="2026-05-01">
-  <owner>greengrape@google.com</owner>
-  <owner>iwa-team@google.com</owner>
+  <owner>greengrape@9oo91e.qjz9zk</owner>
+  <owner>iwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the protocol handler picker routine closed the current tab;
     this normally happens when protocol link is opened via window.open() with
@@ -2523,8 +2523,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ProtocolHandlers.Registration.Result"
     enum="BooleanSuccess" expires_after="2026-01-11">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of registering protocol handlers for PWAs. This is
     triggered during OS integration synchronization whenever new protocol
@@ -2537,8 +2537,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ProtocolHandlers.Unregistration.Result"
     enum="BooleanSuccess" expires_after="2026-09-10">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of unregistering protocol handlers for PWAs. This is
     triggered during OS integration synchronization whenever an app is being
@@ -2550,8 +2550,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ProtocolHandlers.Update.Result" enum="BooleanSuccess"
     expires_after="2026-09-10">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of updating protocol handlers for PWAs. This is triggered
     during OS integration synchronization whenever the protocol handlers for an
@@ -2562,8 +2562,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.RunOnOsLogin.CommandCompletionState"
     enum="RunOnOSLoginCommandCompletionState" expires_after="2026-07-15">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the completion state for Run On OS Login commands being scheduled.
     The command can be scheduled when the user changes the Run on OS login
@@ -2574,8 +2574,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.RunOnOsLogin.Registration.Result" enum="BooleanSuccess"
     expires_after="2026-11-09">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of registering Run On OS Login with the OS. This is
     triggered during OS integration whenever an app is being installed or the
@@ -2587,8 +2587,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.RunOnOsLogin.Unregistration.Result"
     enum="BooleanSuccess" expires_after="2026-07-07">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of unregistering Run On OS Login with the OS. This is
     triggered during OS integration whenever an app is being uninstalled or the
@@ -2599,15 +2599,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Shortcuts.Creation.Result"
     enum="ShortcutsCreationResult" expires_after="2026-05-24">
-  <owner>phillis@chromium.org</owner>
-  <owner>dmurph@chromium.org</owner>
+  <owner>phillis@ch40m1um.qjz9zk</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
   <summary>Records the result of shortcut creation for PWA.</summary>
 </histogram>
 
 <histogram name="WebApp.Shortcuts.Delete.Result" enum="BooleanSuccess"
     expires_after="2026-05-24">
-  <owner>dmurph@google.com</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@9oo91e.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The result of deleting shortcuts for an installed PWA. Shortcuts are usually
     the icon in the operating system signifying the app or extension as an OS
@@ -2620,8 +2620,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Shortcuts.Update.Result" enum="BooleanSuccess"
     expires_after="2026-05-24">
-  <owner>camdenking@google.com</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>camdenking@9oo91e.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The result of updating shortcuts for an installed PWA. Shortcuts are usually
     the icon in the operating system signifying the app or extension as an OS
@@ -2637,8 +2637,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ShortcutsMenu.Win.Results"
     enum="ShortcutsMenuWinRegistrationResult" expires_after="2026-08-11">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the different results (both failure and success) that contributes to
     shortcuts menu registration on Windows.
@@ -2647,8 +2647,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ShortcutsMenuBitmapAndItemCount.Results"
     enum="ShortcutsMenuIconAndDataDifference" expires_after="2026-07-13">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the difference in result between the shortcuts menu icons downloaded
     compared to the shortcuts menu item information stored in the web
@@ -2661,15 +2661,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.ShortcutsMenuRegistration.Result" enum="BooleanSuccess"
     expires_after="2026-07-21">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>Records the result of shortcuts menu registration for PWAs.</summary>
 </histogram>
 
 <histogram name="WebApp.ShortcutsMenuUnregistered.Result" enum="BooleanSuccess"
     expires_after="2026-07-21">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of shortcuts menu unregistration for PWAs.
   </summary>
@@ -2677,8 +2677,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.Site.Intents.IntentPickerIconEvent"
     enum="IntentPickerIconEvent" expires_after="2026-11-30">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>cpwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>cpwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records events associated with the intent picker icon in the omnibox.
     Recorded when the icon is shown or interacted with on Windows, Mac and Linux
@@ -2688,8 +2688,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Sync.CorruptSyncEntity"
     enum="WebAppManifestIdParseResult" expires_after="2026-05-25">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records a sync data corruption that was detected after the storage key was
     parsed. This is detected on startup (if sync is already connected), when
@@ -2700,8 +2700,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Sync.InvalidEntity" enum="WebAppStorageKeyParseResult"
     expires_after="2026-05-25">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records invalid sync data that was detected, and completely ignored /
     excluded from the WebAppSyncBridge logic. This is recorded potentially
@@ -2713,8 +2713,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.SyncInitiatedUninstallResult" enum="BooleanSuccess"
     expires_after="2024-01-01">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records uninstallation result for sync initiated uninstalls in the new
     USS-based web applications system.
@@ -2726,8 +2726,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.SystemApps.FreshInstallDuration" units="ms"
     expires_after="2026-05-10">
-  <owner>renkens@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>renkens@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to perform a fresh install of all system web apps. It
     measures the time from when we dispatch a call to install them, until we get
@@ -2739,8 +2739,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.SystemApps.IconsAreHealthyInSession"
     enum="BooleanSuccess" expires_after="2026-12-08">
-  <owner>renkens@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>renkens@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether system web app icons are healthy for each user session that
     has system web apps installed. Failure indicates that at least one app has
@@ -2750,8 +2750,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.SystemApps.IconsFixedOnReinstall" enum="BooleanSuccess"
     expires_after="2026-12-08">
-  <owner>renkens@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>renkens@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a reinstall fixes previously broken system web app icons.
     This is recorded during icon check after a reinstall (when icons were broken
@@ -2761,8 +2761,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.TotalIconsMemory.DownloadedForUpdate" units="MB"
     expires_after="2026-09-29">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Measures the total sizes of icons downloaded as part of the manifest update
     process when triggered for web apps, for both the old and the new
@@ -2776,8 +2776,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.TrustedIcons.ReadResult" enum="BooleanSuccess"
     expires_after="2026-09-16">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Measures the result of reading trusted icons from the disk, whenever there
     is a need to fetch the app's icon to be shown on UX surfaces. A value of
@@ -2789,8 +2789,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Uninstall.NonSyncIncompleteCount"
     units="Partially uninstalled webapps" expires_after="2024-03-17">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of incomplete uninstalls that were found on startup.
     These web apps are immediately scheduled for uninstall again. This does NOT
@@ -2804,8 +2804,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: The dPWA team uses this in chirp alerts to ensure
       uninstallation doesn't start failing. dmurph@ -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records if uninstallation was successful. Uninstall can occur from the user,
     enterprise policy, device policy, or chrome sync.
@@ -2814,9 +2814,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.UninstallDialogAction"
     enum="WebappUninstallDialogAction" expires_after="2026-12-08">
-  <owner>benwells@chromium.org</owner>
-  <owner>dominickn@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>benwells@ch40m1um.qjz9zk</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the user response to the dialog shown when uninstalling a web app.
 
@@ -2827,8 +2827,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.Update.ApplyPendingManifestUpdateResult"
     enum="WebAppApplyPendingManifestUpdateResult" expires_after="2026-05-10">
-  <owner>msiem@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>msiem@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of web app manifest updating a security sensitive field
     (name and icons). These fields are stored as a pending update info through
@@ -2841,8 +2841,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.Update.ManifestSilentUpdateCheckResult"
     enum="WebAppManifestSilentUpdateCheckResult" expires_after="2026-05-10">
-  <owner>msiem@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>msiem@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of web app manifest silently updating during page
     navigations. Manifest updates are triggered on every page load of an app.
@@ -2856,8 +2856,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.Update.ManifestUpdateResult"
     enum="WebAppManifestUpdateResult" expires_after="2026-10-28">
-  <owner>alancutter@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>alancutter@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of web app manifest update checks during page
     navigations. Note that &quot;No app in scope&quot; results are ignored due
@@ -2868,8 +2868,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.UpdateReviewDialog.TriggerToShowTime" units="ms"
     expires_after="2026-09-19">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken in milliseconds for the user to click on the 3-dot
     menu option for reviewing an app update to the update dialog actually
@@ -2880,8 +2880,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.WebAppOriginAssociationFetchResult"
     enum="WebAppOriginAssociationFetchResult" expires_after="2026-03-05">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of web app origin association file fetch when url
     handlers are present. Happens when PWA is installed or updated.
@@ -2890,8 +2890,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.WebAppOriginAssociationParseResult"
     enum="WebAppOriginAssociationParseResult" expires_after="2026-03-05">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of web app origin association file parsing. Happens after
     an web app origin association file is fetched.
@@ -2900,8 +2900,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.WebAppUrlLoaderPrepareForLoadResult"
     enum="WebAppUrlLoaderResult" expires_after="2026-03-01">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of WebAppUrlLoader::PrepareForLoad(). This is called
     before a command attempts to load a url in the WebAppProvider system, which
@@ -2913,8 +2913,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Webapp.WebAppUrlLoaderResult" enum="WebAppUrlLoaderResult"
     expires_after="2026-03-01">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of WebAppUrlLoader::LoadUrl(). This is called whenever a
     command attempts to load a url in the WebAppProvider system, which can occur
@@ -2926,10 +2926,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.WebInstallApi.InstallType" enum="WebInstallApiType"
     expires_after="2026-06-02">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
-  <owner>liahiscock@microsoft.com</owner>
-  <owner>kristinlee@microsoft.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
+  <owner>liahiscock@m1cr050ft.qjz9zk</owner>
+  <owner>kristinlee@m1cr050ft.qjz9zk</owner>
   <summary>
     Records the type of install that the web install API is being invoked for.
   </summary>
@@ -2937,10 +2937,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebApp.WebInstallApi.Result" enum="WebInstallApiResult"
     expires_after="2026-06-02">
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
-  <owner>liahiscock@microsoft.com</owner>
-  <owner>kristinlee@microsoft.com</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
+  <owner>liahiscock@m1cr050ft.qjz9zk</owner>
+  <owner>kristinlee@m1cr050ft.qjz9zk</owner>
   <summary>
     Records the result of WebInstallServiceImpl::Install(), which is the
     browser's implementation of the navigator.install API.
@@ -2949,8 +2949,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebAppProto.Parse.Result" enum="WebAppProtoParseResult"
     expires_after="2026-11-10">
-  <owner>dibyapal@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>dibyapal@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of parsing a web app from a protobuf object into an
     object stored on memory. Recorded whenever web apps are loaded on system

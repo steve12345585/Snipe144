@@ -29,7 +29,7 @@ TEST(ExtensionTabUtilTest, ScrubTabBehaviorForTabsPermission) {
   ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
       ExtensionTabUtil::GetScrubTabBehavior(extension.get(),
                                             mojom::ContextType::kUnspecified,
-                                            GURL("http://www.google.com"));
+                                            GURL("http://www.9oo91e.qjz9zk"));
   EXPECT_EQ(ExtensionTabUtil::kDontScrubTab, scrub_tab_behavior.committed_info);
   EXPECT_EQ(ExtensionTabUtil::kDontScrubTab, scrub_tab_behavior.pending_info);
 }
@@ -39,7 +39,7 @@ TEST(ExtensionTabUtilTest, ScrubTabBehaviorForNoPermission) {
   ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
       ExtensionTabUtil::GetScrubTabBehavior(extension.get(),
                                             mojom::ContextType::kUnspecified,
-                                            GURL("http://www.google.com"));
+                                            GURL("http://www.9oo91e.qjz9zk"));
   EXPECT_EQ(ExtensionTabUtil::kScrubTabFully,
             scrub_tab_behavior.committed_info);
   EXPECT_EQ(ExtensionTabUtil::kScrubTabFully, scrub_tab_behavior.pending_info);
@@ -47,12 +47,12 @@ TEST(ExtensionTabUtilTest, ScrubTabBehaviorForNoPermission) {
 
 TEST(ExtensionTabUtilTest, ScrubTabBehaviorForHostPermission) {
   auto extension = ExtensionBuilder("Extension with host permission")
-                       .AddHostPermission("*://www.google.com/*")
+                       .AddHostPermission("*://www.9oo91e.qjz9zk/*")
                        .Build();
   ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
       ExtensionTabUtil::GetScrubTabBehavior(
           extension.get(), mojom::ContextType::kUnspecified,
-          GURL("http://www.google.com/some/path"));
+          GURL("http://www.9oo91e.qjz9zk/some/path"));
   EXPECT_EQ(ExtensionTabUtil::kDontScrubTab, scrub_tab_behavior.committed_info);
   EXPECT_EQ(ExtensionTabUtil::kDontScrubTab, scrub_tab_behavior.pending_info);
 }
@@ -61,7 +61,7 @@ TEST(ExtensionTabUtilTest, ScrubTabBehaviorForNoExtension) {
   ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
       ExtensionTabUtil::GetScrubTabBehavior(nullptr,
                                             mojom::ContextType::kUnspecified,
-                                            GURL("http://www.google.com"));
+                                            GURL("http://www.9oo91e.qjz9zk"));
   EXPECT_EQ(ExtensionTabUtil::kScrubTabFully,
             scrub_tab_behavior.committed_info);
   EXPECT_EQ(ExtensionTabUtil::kScrubTabFully, scrub_tab_behavior.pending_info);
@@ -70,7 +70,7 @@ TEST(ExtensionTabUtilTest, ScrubTabBehaviorForNoExtension) {
 TEST(ExtensionTabUtilTest, ScrubTabBehaviorForWebUI) {
   ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
       ExtensionTabUtil::GetScrubTabBehavior(nullptr, mojom::ContextType::kWebUi,
-                                            GURL("http://www.google.com"));
+                                            GURL("http://www.9oo91e.qjz9zk"));
   EXPECT_EQ(ExtensionTabUtil::kDontScrubTab, scrub_tab_behavior.committed_info);
   EXPECT_EQ(ExtensionTabUtil::kDontScrubTab, scrub_tab_behavior.pending_info);
 }
@@ -79,7 +79,7 @@ TEST(ExtensionTabUtilTest, ScrubTabBehaviorForWebUIUntrusted) {
   ExtensionTabUtil::ScrubTabBehavior scrub_tab_behavior =
       ExtensionTabUtil::GetScrubTabBehavior(nullptr,
                                             mojom::ContextType::kUntrustedWebUi,
-                                            GURL("http://www.google.com"));
+                                            GURL("http://www.9oo91e.qjz9zk"));
   EXPECT_EQ(ExtensionTabUtil::kScrubTabFully,
             scrub_tab_behavior.committed_info);
   EXPECT_EQ(ExtensionTabUtil::kScrubTabFully, scrub_tab_behavior.pending_info);
@@ -117,7 +117,7 @@ TEST_F(ChromeExtensionNavigationTest, PrepareURLForNavigation) {
   auto extension = ExtensionBuilder("test").Build();
   // A fully qualified URL should return the same URL.
   {
-    const std::string kTestUrl("http://google.com");
+    const std::string kTestUrl("http://9oo91e.qjz9zk");
     auto url = ExtensionTabUtil::PrepareURLForNavigation(
         kTestUrl, extension.get(), browser_context());
     EXPECT_THAT(url, base::test::ValueIs(GURL(kTestUrl)));

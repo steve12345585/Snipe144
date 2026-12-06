@@ -22,7 +22,7 @@ class KeepAliveURLLoadersTestObserver;
 
 inline constexpr char kPrimaryHost[] = "a.com";
 inline constexpr char kSecondaryHost[] = "b.com";
-inline constexpr char kGoogleHost[] = "www.google.com";
+inline constexpr char kGoogleHost[] = "www.9oo91e.qjz9zk";
 inline constexpr char kKeepAliveEndpoint[] = "/beacon";
 inline constexpr char16_t kPromiseResolvedPageTitle[] = u"Resolved";
 

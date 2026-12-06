@@ -883,7 +883,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest, ShowChoice) {
 
 IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
                        ShowChoiceWithInitialEmail) {
-  constexpr char kEmail[] = "test@gmail.com";
+  constexpr char kEmail[] = "test@9ma1l.qjz9zk";
   ProfilePicker::Show(ProfilePicker::Params::FromStartupWithEmail(kEmail));
   EXPECT_TRUE(ProfilePicker::IsOpen());
   WaitForPickerWidgetCreated();
@@ -902,7 +902,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
   Profile* profile_being_created =
-      SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+      SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   signin_metrics::AccessPoint expected_access_point =
       signin_metrics::AccessPoint::kUserManager;
@@ -963,7 +963,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
   Profile* profile_being_created =
-      SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+      SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   signin_metrics::AccessPoint expected_access_point =
       signin_metrics::AccessPoint::kUserManager;
@@ -1051,7 +1051,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
   Profile* profile_being_created =
-      SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+      SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   // Simulate closing the UI with "No, thanks".
   BrowserAddedWaiter browser_waiter = BrowserAddedWaiter(2u);
@@ -1070,9 +1070,9 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
 IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
                        CreateSignedInProfileOpensUrls) {
   ProfilePicker::SetOpenCommandLineUrlsInNextProfileOpened(true);
-  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.google.com");
-  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.youtube.com");
-  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.gmail.com");
+  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.9oo91e.qjz9zk");
+  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.y0u1ub3.qjz9zk");
+  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.9ma1l.qjz9zk");
 
   ASSERT_EQ(1u, chrome::GetTotalBrowserCount());
   // Simulate a successful sign-in and wait for the sign-in to propagate to the
@@ -1082,7 +1082,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
   Profile* profile_being_created =
-      SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+      SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   // Simulate closing the UI with "No, thanks".
   // Simulate closing the UI with "No, thanks".
@@ -1105,9 +1105,9 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
 IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
                        CreateSignedInProfileOpensUrlsOnPickProfile) {
   ProfilePicker::SetOpenCommandLineUrlsInNextProfileOpened(true);
-  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.google.com");
-  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.youtube.com");
-  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.gmail.com");
+  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.9oo91e.qjz9zk");
+  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.y0u1ub3.qjz9zk");
+  base::CommandLine::ForCurrentProcess()->AppendArg("https://www.9ma1l.qjz9zk");
 
   ASSERT_EQ(1u, chrome::GetTotalBrowserCount());
   // Create a second profile.
@@ -1165,7 +1165,7 @@ class ForceSigninProfilePickerCreationFlowBrowserTest
     : public ProfilePickerCreationFlowBrowserTest,
       public base::test::WithFeatureOverride {
  public:
-  static constexpr char kConsumerEmail[] = "joe@consumer@gmail.com";
+  static constexpr char kConsumerEmail[] = "joe@consumer@9ma1l.qjz9zk";
 
   explicit ForceSigninProfilePickerCreationFlowBrowserTest(
       bool force_signin_enabled = true)
@@ -1254,7 +1254,7 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
   GURL target_url = IsParamFeatureEnabled() ? GetHistorySyncOptinURL()
                                             : GetSyncConfirmationURL();
   Profile* force_sign_in_profile = SignInForNewProfile(
-      target_url, "joe.consumer@gmail.com", "Joe", kNoHostedDomainFound, true);
+      target_url, "joe.consumer@9ma1l.qjz9zk", "Joe", kNoHostedDomainFound, true);
   // No browser for the created profile exist yet.
   ASSERT_EQ(chrome::GetBrowserCount(force_sign_in_profile), 0u);
   ASSERT_TRUE(ProfilePicker::IsOpen());
@@ -1303,7 +1303,7 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
   GURL target_url = IsParamFeatureEnabled() ? GetHistorySyncOptinURL()
                                             : GetSyncConfirmationURL();
   Profile* force_sign_in_profile = SignInForNewProfile(
-      target_url, "joe.consumer@gmail.com", "Joe", kNoHostedDomainFound, true);
+      target_url, "joe.consumer@9ma1l.qjz9zk", "Joe", kNoHostedDomainFound, true);
   base::FilePath force_sign_in_profile_path = force_sign_in_profile->GetPath();
   // No browser for the created profile exist yet.
   ASSERT_EQ(chrome::GetBrowserCount(force_sign_in_profile), 0u);
@@ -1365,7 +1365,7 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
 
   // Create a second signin flow as part of the same session.
   Profile* force_sign_in_profile_2 =
-      SignInForNewProfile(GetSyncConfirmationURL(), "joe.consumer1@gmail.com",
+      SignInForNewProfile(GetSyncConfirmationURL(), "joe.consumer1@9ma1l.qjz9zk",
                           "Joe", kNoHostedDomainFound, true);
 
   LoginUIServiceFactory::GetForProfile(force_sign_in_profile_2)
@@ -1542,7 +1542,7 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
   signin::IdentityManager* identity_manager =
       IdentityManagerFactory::GetForProfile(profile);
 
-  const std::string email("test@managedchrome.com");
+  const std::string email("test@managedch40me.qjz9zk");
   signin::MakePrimaryAccountAvailable(identity_manager, email,
                                       signin::ConsentLevel::kSignin);
   if (!IsParamFeatureEnabled()) {
@@ -1612,8 +1612,8 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
   signin::IdentityManager* identity_manager =
       IdentityManagerFactory::GetForProfile(profile);
 
-  const std::string email(IsParamFeatureEnabled() ? "test@gmail.com"
-                                                  : "test@managedchrome.com");
+  const std::string email(IsParamFeatureEnabled() ? "test@9ma1l.qjz9zk"
+                                                  : "test@managedch40me.qjz9zk");
   signin::MakePrimaryAccountAvailable(identity_manager, email,
                                       signin::ConsentLevel::kSignin);
   if (!IsParamFeatureEnabled()) {
@@ -1636,7 +1636,7 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
 
   // Simulate a successful sign in with another email address.
   const std::string different_email(
-      IsParamFeatureEnabled() ? "test2@gmail.com" : "test2@managedchrome.com");
+      IsParamFeatureEnabled() ? "test2@9ma1l.qjz9zk" : "test2@managedch40me.qjz9zk");
   ASSERT_NE(email, different_email);
   SimulateSuccesfulSignin(identity_manager, different_email);
 
@@ -1677,8 +1677,8 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
   signin::IdentityManager* identity_manager =
       IdentityManagerFactory::GetForProfile(profile);
 
-  const std::string email(IsParamFeatureEnabled() ? "test@gmail.com"
-                                                  : "test@managedchrome.com");
+  const std::string email(IsParamFeatureEnabled() ? "test@9ma1l.qjz9zk"
+                                                  : "test@managedch40me.qjz9zk");
   signin::MakePrimaryAccountAvailable(identity_manager, email,
                                       signin::ConsentLevel::kSignin);
   if (!IsParamFeatureEnabled()) {
@@ -1701,8 +1701,8 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
   // Profile is locked and can be reauthed.
   size_t initial_browser_count = chrome::GetTotalBrowserCount();
   ASSERT_EQ(initial_browser_count, 0u);
-  const std::string email(IsParamFeatureEnabled() ? "test@gmail.com"
-                                                  : "test@managedchrome.com");
+  const std::string email(IsParamFeatureEnabled() ? "test@9ma1l.qjz9zk"
+                                                  : "test@managedch40me.qjz9zk");
   ASSERT_TRUE(ProfilePicker::IsOpen());
   ASSERT_EQ(chrome::GetTotalBrowserCount(), 0u);
   std::vector<ProfileAttributesEntry*> entries =
@@ -1723,7 +1723,7 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
 
   // Simulate a redirect within the reauth page (requesting a password for
   // example), the actual URL is not important for the testing purposes.
-  GURL redirect_url("https://www.google.com/");
+  GURL redirect_url("https://www.9oo91e.qjz9zk/");
   web_contents()->GetController().LoadURL(redirect_url, content::Referrer(),
                                           ui::PAGE_TRANSITION_AUTO_TOPLEVEL,
                                           std::string());
@@ -1774,7 +1774,7 @@ IN_PROC_BROWSER_TEST_P(ForceSigninProfilePickerCreationFlowBrowserTest,
   WaitForLoadStop(GetSigninChromeSyncDiceUrl());
 
   // Finish the signin that was started from opening the default profile.
-  FinishDiceSignIn(default_profile, "joe.consumer@gmail.com", "Joe");
+  FinishDiceSignIn(default_profile, "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   GURL target_url =
       base::FeatureList::IsEnabled(syncer::kReplaceSyncPromosWithSignInPromos)
@@ -1809,7 +1809,7 @@ IN_PROC_BROWSER_TEST_P(
     ForceSigninWithPatternMatchingShouldFailSigninWithWrongPatternEmail) {
   // Set the username pattern restriction.
   PrefService* local_state = g_browser_process->local_state();
-  local_state->SetString(prefs::kGoogleServicesUsernamePattern, "*.google.com");
+  local_state->SetString(prefs::kGoogleServicesUsernamePattern, "*.9oo91e.qjz9zk");
 
   ProfileManager* profile_manager = g_browser_process->profile_manager();
   size_t initial_number_of_profiles = profile_manager->GetNumberOfProfiles();
@@ -1831,7 +1831,7 @@ IN_PROC_BROWSER_TEST_P(
   EXPECT_NE(initial_picker_url,
             ProfilePicker::GetWebViewForTesting()->GetWebContents()->GetURL());
 
-  const std::string email = "joe.consumer@gmail.com";
+  const std::string email = "joe.consumer@9ma1l.qjz9zk";
   // Verify that patternt does not match.
   ASSERT_FALSE(signin::IsUsernameAllowedByPatternFromPrefs(local_state, email));
 
@@ -1952,7 +1952,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
   Profile* profile_to_cancel =
-      SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+      SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   // Close the flow with the [X] button.
   ProfileDeletionObserver observer;
@@ -1970,7 +1970,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
   // it's disregarded. Instead of the profile switch screen, the normal sync
   // confirmation should appear.
   Profile* profile_being_created =
-      SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+      SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
   EXPECT_NE(canceled_path, profile_being_created->GetPath());
 
   // Simulate theme sync starting but receiving a default theme from the server.
@@ -2113,7 +2113,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
                                 switch_finished_callback.Get());
 
   // Simulate a successful Gaia sign-in.
-  FinishDiceSignIn(profile_being_created, "joe.consumer@gmail.com", "Joe");
+  FinishDiceSignIn(profile_being_created, "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   // Wait for the sign-in to propagate to the flow, resulting in sync
   // confirmation screen getting displayed.
@@ -2184,7 +2184,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
   // Simulate a successful sign-in and wait for the sign-in to propagate to the
   // flow, resulting in sync confirmation screen getting displayed.
   Profile* profile_being_created = SignInForNewProfile(
-      GetSyncConfirmationURL(), "joe.consumer@gmail.com", "Joe");
+      GetSyncConfirmationURL(), "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   // Simulate closing the UI with "Settings".
   LoginUIServiceFactory::GetForProfile(profile_being_created)
@@ -2225,7 +2225,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
   StartDiceSignIn();
 
   // Simulate clicking on a link that opens in a new window.
-  const GURL kURL("https://foo.google.com");
+  const GURL kURL("https://foo.9oo91e.qjz9zk");
   EXPECT_TRUE(ExecJs(web_contents(),
                      "var link = document.createElement('a');"
                      "link.href = '" +
@@ -2275,7 +2275,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
       identity_manager,
       signin::AccountAvailabilityOptionsBuilder(test_url_loader_factory())
           .WithCookie()
-          .Build("joe.consumer@gmail.com"));
+          .Build("joe.consumer@9ma1l.qjz9zk"));
   MakeHistorySyncOptinUiAvailable(*identity_manager, account_info);
   ASSERT_TRUE(
       identity_manager->HasAccountWithRefreshToken(account_info.account_id));
@@ -2319,7 +2319,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
   EXPECT_FALSE(entry->IsEphemeral());
   // Since the given name is not provided, the email address is used instead as
   // a profile name.
-  EXPECT_EQ(entry->GetLocalProfileName(), u"joe.consumer@gmail.com");
+  EXPECT_EQ(entry->GetLocalProfileName(), u"joe.consumer@9ma1l.qjz9zk");
 
   syncer::SyncService* sync_service =
       SyncServiceFactory::GetForProfile(profile_being_created);
@@ -2351,7 +2351,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
       identity_manager,
       signin::AccountAvailabilityOptionsBuilder(test_url_loader_factory())
           .WithCookie()
-          .Build("joe.consumer@gmail.com"));
+          .Build("joe.consumer@9ma1l.qjz9zk"));
   MakeHistorySyncOptinUiAvailable(*identity_manager, account_info);
 
   ASSERT_TRUE(
@@ -2458,7 +2458,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
                        PRE_ProfileNameChangesOnProfileAdded) {
   Profile* default_profile = browser()->profile();
   AccountInfo default_account_info =
-      FinishDiceSignIn(default_profile, "joe@gmail.com", "Joe");
+      FinishDiceSignIn(default_profile, "joe@9ma1l.qjz9zk", "Joe");
   IdentityManagerFactory::GetForProfile(default_profile)
       ->GetPrimaryAccountMutator()
       ->SetPrimaryAccount(default_account_info.account_id,
@@ -2476,7 +2476,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
       }));
   run_loop.Run();
   AccountInfo second_profile_info =
-      FinishDiceSignIn(second_profile, "joe.secondary@gmail.com", "Joe");
+      FinishDiceSignIn(second_profile, "joe.secondary@9ma1l.qjz9zk", "Joe");
   IdentityManagerFactory::GetForProfile(second_profile)
       ->GetPrimaryAccountMutator()
       ->SetPrimaryAccount(second_profile_info.account_id,
@@ -2519,7 +2519,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
   auto process_dice_header_delegate_impl =
       ProcessDiceHeaderDelegateImpl::Create(web_contents());
   process_dice_header_delegate_impl->HandleTokenExchangeFailure(
-      "example@gmail.com",
+      "example@9ma1l.qjz9zk",
       GoogleServiceAuthError::FromServiceError("SomeError"));
 }
 
@@ -2961,7 +2961,7 @@ IN_PROC_BROWSER_TEST_F(SupervisedProfilePickerHideGuestModeTest,
                        DeleteSupervisedProfile) {
   Profile* default_profile = browser()->profile();
   AccountInfo default_account_info =
-      FinishDiceSignIn(default_profile, "adult@gmail.com", "Adult");
+      FinishDiceSignIn(default_profile, "adult@9ma1l.qjz9zk", "Adult");
 
   // Create a second supervised profile and signin.
   base::FilePath child_path = CreateNewProfileWithoutBrowser();
@@ -2969,7 +2969,7 @@ IN_PROC_BROWSER_TEST_F(SupervisedProfilePickerHideGuestModeTest,
       g_browser_process->profile_manager()->GetProfileByPath(child_path);
 
   AccountInfo child_account_info =
-      FinishDiceSignIn(child_profile, "child@gmail.com", "child",
+      FinishDiceSignIn(child_profile, "child@9ma1l.qjz9zk", "child",
                        kNoHostedDomainFound, /*is_supervised_profile=*/true);
   ASSERT_TRUE(child_profile);
 
@@ -3008,7 +3008,7 @@ IN_PROC_BROWSER_TEST_F(SupervisedProfilePickerHideGuestModeTest,
                        RegularProfile_GuestModeAvailable) {
   Profile* default_profile = browser()->profile();
   AccountInfo default_account_info =
-      FinishDiceSignIn(default_profile, "adult@gmail.com", "Adult");
+      FinishDiceSignIn(default_profile, "adult@9ma1l.qjz9zk", "Adult");
 
   // Open the picker.
   OpenProfilePicker();
@@ -3082,7 +3082,7 @@ IN_PROC_BROWSER_TEST_P(SupervisedUserProfileIPHTest,
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
   Profile* profile_being_created = SignInForNewProfile(
-      target_url, "joe@gmail.com", "Joe", kNoHostedDomainFound,
+      target_url, "joe@9ma1l.qjz9zk", "Joe", kNoHostedDomainFound,
       /*start_on_management_page=*/false,
       /*is_supervised_profile=*/true);
 
@@ -3150,7 +3150,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
   // Enterprise domain needed for this profile being detected as Work.
   Profile* profile_being_created =
       SignInForNewProfile(GURL(chrome::kChromeUIManagedUserProfileNoticeUrl),
-                          "joe.enterprise@gmail.com", "Joe", "enterprise.com");
+                          "joe.enterprise@9ma1l.qjz9zk", "Joe", "enterprise.com");
 
   profiles::testing::ExpectPickerManagedUserNoticeScreenTypeAndProceed(
       /*expected_type=*/
@@ -3221,7 +3221,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
 
   bool should_have_primary_account =
       !base::FeatureList::IsEnabled(syncer::kReplaceSyncPromosWithSignInPromos);
-  FinishDiceSignIn(profile_being_created, "joe.consumer@gmail.com", "Joe",
+  FinishDiceSignIn(profile_being_created, "joe.consumer@9ma1l.qjz9zk", "Joe",
                    kNoHostedDomainFound, false, should_have_primary_account);
 
   BrowserWindowInterface* const new_browser = browser_waiter.Wait();
@@ -3232,14 +3232,14 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
       LoginUIServiceFactory::GetForProfile(profile_being_created)
           ->GetLastLoginError();
   EXPECT_EQ(error.type(), SigninUIError::Type::kOther);
-  EXPECT_EQ(base::UTF16ToUTF8(error.email()), "joe.consumer@gmail.com");
+  EXPECT_EQ(base::UTF16ToUTF8(error.email()), "joe.consumer@9ma1l.qjz9zk");
 }
 
 IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
                        CreateSignedInProfileSigninAlreadyExists_ConfirmSwitch) {
   ASSERT_EQ(1u, chrome::GetTotalBrowserCount());
   const GaiaId test_gaia_id =
-      signin::GetTestGaiaIdForEmail("joe.consumer@gmail.com");
+      signin::GetTestGaiaIdForEmail("joe.consumer@9ma1l.qjz9zk");
 
   // Create a pre-existing profile syncing with the same account as the profile
   // being created.
@@ -3250,7 +3250,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
       storage.GetProfileAttributesWithPath(other_path);
   ASSERT_NE(other_entry, nullptr);
   // Fake sync is enabled in this profile with Joe's account.
-  other_entry->SetAuthInfo(test_gaia_id, u"joe.consumer@gmail.com",
+  other_entry->SetAuthInfo(test_gaia_id, u"joe.consumer@9ma1l.qjz9zk",
                            /*is_consented_primary_account=*/true);
   other_entry->SetGaiaIds({test_gaia_id});
 
@@ -3272,7 +3272,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
   bool should_have_primary_account =
       !base::FeatureList::IsEnabled(syncer::kReplaceSyncPromosWithSignInPromos);
   Profile* contents_profile = SignInForNewProfile(
-      expected_switch_url, "joe.consumer@gmail.com", "Joe",
+      expected_switch_url, "joe.consumer@9ma1l.qjz9zk", "Joe",
       kNoHostedDomainFound, false, false, should_have_primary_account);
 
   base::FilePath contents_profile_path = contents_profile->GetPath();
@@ -3307,7 +3307,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
                        CreateSignedInProfileSigninAlreadyExists_CancelSwitch) {
   ASSERT_EQ(1u, chrome::GetTotalBrowserCount());
   const GaiaId test_gaia_id =
-      signin::GetTestGaiaIdForEmail("joe.consumer@gmail.com");
+      signin::GetTestGaiaIdForEmail("joe.consumer@9ma1l.qjz9zk");
 
   // Create a pre-existing profile syncing with the same account as the profile
   // being created.
@@ -3318,7 +3318,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
       storage.GetProfileAttributesWithPath(other_path);
   ASSERT_NE(other_entry, nullptr);
   // Fake sync is enabled in this profile with Joe's account.
-  other_entry->SetAuthInfo(test_gaia_id, u"joe.consumer@gmail.com",
+  other_entry->SetAuthInfo(test_gaia_id, u"joe.consumer@9ma1l.qjz9zk",
                            /*is_consented_primary_account=*/true);
   other_entry->SetGaiaIds({test_gaia_id});
 
@@ -3340,7 +3340,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
   bool should_have_primary_account =
       !base::FeatureList::IsEnabled(syncer::kReplaceSyncPromosWithSignInPromos);
   Profile* contents_profile = SignInForNewProfile(
-      expected_switch_url, "joe.consumer@gmail.com", "Joe",
+      expected_switch_url, "joe.consumer@9ma1l.qjz9zk", "Joe",
       kNoHostedDomainFound, false, false, should_have_primary_account);
   base::FilePath contents_profile_path = contents_profile->GetPath();
 
@@ -3369,7 +3369,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
 IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
                        CreateSignedInProfileWithSuggestedTwoFactorAuthSetup) {
   const GURL kTwoFactorIntersitialUrl(
-      "https://myaccount.google.com/interstitials/twosvrequired?query=value");
+      "https://myaccount.9oo91e.qjz9zk/interstitials/twosvrequired?query=value");
 
   ASSERT_EQ(1u, chrome::GetTotalBrowserCount());
 
@@ -3382,7 +3382,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
       identity_manager,
       signin::AccountAvailabilityOptionsBuilder(test_url_loader_factory())
           .WithAccessPoint(signin_metrics::AccessPoint::kUserManager)
-          .Build("joe.acme@gmail.com"));
+          .Build("joe.acme@9ma1l.qjz9zk"));
   MakeHistorySyncOptinUiAvailable(*identity_manager, account_info);
   ASSERT_TRUE(
       identity_manager->HasAccountWithRefreshToken(account_info.account_id));
@@ -3463,7 +3463,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
   // Consumer-looking gmail address avoids code that forces the sync service to
   // actually start which would add overhead in mocking further stuff.
   // Enterprise domain needed for this profile being detected as Work.
-  FinishDiceSignIn(profile_being_created, "joe.enterprise@gmail.com", "Joe",
+  FinishDiceSignIn(profile_being_created, "joe.enterprise@9ma1l.qjz9zk", "Joe",
                    "enterprise.com");
 
   // Wait for the sign-in to propagate to the flow, resulting in managed user
@@ -3525,7 +3525,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
   // Enterprise domain needed for this profile being detected as Work.
   Profile* profile_being_created =
       SignInForNewProfile(GURL(chrome::kChromeUIManagedUserProfileNoticeUrl),
-                          "joe.enterprise@gmail.com", "Joe", "enterprise.com");
+                          "joe.enterprise@9ma1l.qjz9zk", "Joe", "enterprise.com");
 
   // Wait for the sign-in to propagate to the flow, resulting in managed user
   // notice screen getting displayed.
@@ -3579,7 +3579,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest, Cancel) {
   // Enterprise domain needed for this profile being detected as Work.
   Profile* profile_being_created =
       SignInForNewProfile(GURL(chrome::kChromeUIManagedUserProfileNoticeUrl),
-                          "joe.enterprise@gmail.com", "Joe", "enterprise.com");
+                          "joe.enterprise@9ma1l.qjz9zk", "Joe", "enterprise.com");
   base::FilePath profile_being_created_path = profile_being_created->GetPath();
 
   // Wait for the sign-in to propagate to the flow, resulting in managed user
@@ -3618,7 +3618,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerEnterpriseCreationFlowBrowserTest,
   // Enterprise domain needed for this profile being detected as Work.
   Profile* profile_being_created =
       SignInForNewProfile(GURL(chrome::kChromeUIManagedUserProfileNoticeUrl),
-                          "joe.enterprise@gmail.com", "Joe", "enterprise.com",
+                          "joe.enterprise@9ma1l.qjz9zk", "Joe", "enterprise.com",
                           /*start_on_management_page=*/true);
   base::FilePath profile_being_created_path = profile_being_created->GetPath();
 
@@ -3754,7 +3754,7 @@ IN_PROC_BROWSER_TEST_P(ProfilePickerCreationFlowEphemeralProfileBrowserTest,
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
   Profile* profile_being_created =
-      SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+      SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
 
   // Check that the profile is ephemeral, regardless of the policy.
   ProfileAttributesEntry* entry =
@@ -3858,7 +3858,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
       base::FeatureList::IsEnabled(syncer::kReplaceSyncPromosWithSignInPromos)
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
-  SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+  SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
   EXPECT_TRUE(ProfilePicker::IsOpen());
 
   // Exit the sync confirmation view (Cmd-Q).
@@ -3876,7 +3876,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowBrowserTest,
       base::FeatureList::IsEnabled(syncer::kReplaceSyncPromosWithSignInPromos)
           ? GetHistorySyncOptinURL()
           : GetSyncConfirmationURL();
-  SignInForNewProfile(target_url, "joe.consumer@gmail.com", "Joe");
+  SignInForNewProfile(target_url, "joe.consumer@9ma1l.qjz9zk", "Joe");
   EXPECT_TRUE(ProfilePicker::IsOpen());
 
   // Navigate back does nothing.
@@ -4031,7 +4031,7 @@ IN_PROC_BROWSER_TEST_F(ProfilePickerCreationFlowRoamingProfileBrowserTest,
 
   Profile* profile_being_created =
       StartDiceSignIn(/*start_on_management_page=*/false);
-  FinishDiceSignIn(profile_being_created, "joe.consumer@gmail.com", "Joe",
+  FinishDiceSignIn(profile_being_created, "joe.consumer@9ma1l.qjz9zk", "Joe",
                    kNoHostedDomainFound,
                    /*is_supervised_profile=*/false,
                    /*should_have_primary_account=*/true);

@@ -32,7 +32,7 @@ const net::NetworkTrafficAnnotationTag kBruschettaTrafficAnnotation =
         trigger: "User installing a Bruschetta VM"
         internal {
           contacts {
-            email: "clumptini+oncall@google.com"
+            email: "clumptini+oncall@9oo91e.qjz9zk"
           }
         }
         user_data: {

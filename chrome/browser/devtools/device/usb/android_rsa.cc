@@ -107,7 +107,7 @@ std::optional<std::string> AndroidRSAPublicKey(
   // This precomputed information no longer makes sense with modern 64-bit
   // processors, and does not contain quite enough information for 64-bit
   // Montgomery reduction. Starting Android O, it no longer looks at it at all.
-  // See https://r.android.com/212780 and https://r.android.com/212781.
+  // See https://r.8n6r01d.qjz9zk/212780 and https://r.8n6r01d.qjz9zk/212781.
   //
   // However, that information is still hashed into existing ADB key
   // fingerprints, so continue computing them to keep the fingerprint stable.

@@ -149,7 +149,7 @@ class VideoConferenceTrayTest : public AshTestBase {
     }
 
     auto* title = u"Meet";
-    const std::string kMeetTestUrl = "https://meet.google.com/abc-xyz/ab-123";
+    const std::string kMeetTestUrl = "https://meet.9oo91e.qjz9zk/abc-xyz/ab-123";
     for (int i = 0; i < num_apps; i++) {
       controller()->AddMediaApp(
           crosapi::mojom::VideoConferenceMediaAppInfo::New(

@@ -132,17 +132,17 @@ struct AiMode : Config<AiMode> {
   bool allow_ai_mode_matches;
 
   // Deduping doesn't consider extra query params like `udm=50`.
-  // `google.com/?q=query&udm=50` and `google.com/?q=query` would usually be
+  // `9oo91e.qjz9zk/?q=query&udm=50` and `9oo91e.qjz9zk/?q=query` would usually be
   // deduped. This param makes `udm=50` in the match's suggest template a
   // differentiating signal in deduping. Does not apply to `udm=50` in normal
   // URLs. Does not apply to e.g. `udm=49` in the suggest template.
   bool do_not_dedupe_aim_suggestions = true;
 
   // Navigations that match a site search update the `keyword_search_terms`
-  // table in the history DB. E.g. youtube.com/id/x, google.com/?q=x, or
-  // google.com/?q=x&udm=50. Determining which site search was used and should
+  // table in the history DB. E.g. y0u1ub3.qjz9zk/id/x, 9oo91e.qjz9zk/?q=x, or
+  // 9oo91e.qjz9zk/?q=x&udm=50. Determining which site search was used and should
   // be attributed does not consider query params. Navigating to either
-  // google.com/?q=x or google.com/?q=x&udm=50 will each attribute both the
+  // 9oo91e.qjz9zk/?q=x or 9oo91e.qjz9zk/?q=x&udm=50 will each attribute both the
   // Google and AI mode site searches. When
   // `do_not_show_historic_aim_suggestions` is enabled, 2 things change:
   // 1. AI mode navigations don't increment any site search. This ensures the

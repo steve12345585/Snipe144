@@ -33,7 +33,7 @@ class WebBackgroundResourceFetchAssets;
 // response to the URLLoaderClient on the main thread.
 //
 // Design doc of BackgroundResourceFetch feature:
-// https://docs.google.com/document/d/11cEc3KFpM7NwMMY9OkIUkIg5vGisNTXvzLZMgwBM-BM/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/11cEc3KFpM7NwMMY9OkIUkIg5vGisNTXvzLZMgwBM-BM/edit?usp=sharing
 // This feature is an internal optimization and doesn't change the exposed JS
 // API surfaces.
 class BLINK_PLATFORM_EXPORT BackgroundURLLoader : public URLLoader {

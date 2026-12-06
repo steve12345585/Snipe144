@@ -305,7 +305,7 @@ DiscardableSharedMemory::LockResult DiscardableSharedMemory::Lock(
   // is a no-op on macOS.
   //
   // For more information, see
-  // https://bugs.chromium.org/p/chromium/issues/detail?id=823915.
+  // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=823915.
   base::span<uint8_t> mapped = mapped_memory();
   madvise(mapped.data(), AlignToPageSize(mapped.size()), MADV_FREE_REUSE);
   return DiscardableSharedMemory::SUCCESS;

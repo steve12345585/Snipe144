@@ -875,12 +875,12 @@ TEST_F(SearchProviderTest, SendDataToSuggestAtAppropriateTimes) {
 }
 
 TEST_F(SearchProviderTest, DontAutocompleteURLLikeTerms) {
-  GURL url = AddSearchToHistory(default_t_url_, u"docs.google.com", 1);
+  GURL url = AddSearchToHistory(default_t_url_, u"docs.9oo91e.qjz9zk", 1);
 
   // Add the term as a url.
   HistoryServiceFactory::GetForProfile(profile_.get(),
                                        ServiceAccessType::EXPLICIT_ACCESS)
-      ->AddPageWithDetails(GURL("http://docs.google.com"), std::u16string(), 1,
+      ->AddPageWithDetails(GURL("http://docs.9oo91e.qjz9zk"), std::u16string(), 1,
                            1, base::Time::Now(), false,
                            history::SOURCE_BROWSED);
   profile_->BlockUntilHistoryProcessesPendingRequests();
@@ -889,7 +889,7 @@ TEST_F(SearchProviderTest, DontAutocompleteURLLikeTerms) {
   ASSERT_NO_FATAL_FAILURE(QueryForInputAndSetWYTMatch(u"docs", &wyt_match));
 
   // There should be two matches, one for what you typed, the other for
-  // 'docs.google.com'. The search term should have a lower priority than the
+  // 'docs.9oo91e.qjz9zk'. The search term should have a lower priority than the
   // what you typed match.
   ASSERT_EQ(2u, provider_->matches().size());
   AutocompleteMatch term_match;
@@ -3105,13 +3105,13 @@ TEST_F(SearchProviderTest, NavigationMidWordClassify) {
   QueryForInput(u"acebook", false, false, false);
   SearchSuggestionParser::NavigationResult result(
       ChromeAutocompleteSchemeClassifier(profile_.get()),
-      GURL("http://www.facebook.com"), AutocompleteMatchType::NAVSUGGEST,
+      GURL("http://www.f8c3b00k.qjz9zk"), AutocompleteMatchType::NAVSUGGEST,
       /*suggest_type=*/omnibox::TYPE_NATIVE_CHROME, /*subtypes=*/{},
       std::u16string(), std::string(), false,
       /*navigational_intent=*/omnibox::NAV_INTENT_NONE, 0, false, u"acebook");
   result.set_received_after_last_keystroke(false);
   AutocompleteMatch match(provider_->NavigationToMatch(result));
-  EXPECT_EQ(u"facebook.com", match.contents);
+  EXPECT_EQ(u"f8c3b00k.qjz9zk", match.contents);
   ASSERT_EQ(1U, match.contents_class.size());
   EXPECT_EQ(0U, match.contents_class[0].offset);
   EXPECT_EQ(AutocompleteMatch::ACMatchClassification::URL,
@@ -3145,7 +3145,7 @@ TEST_F(SearchProviderTest, NavigationWordBreakClassify) {
 // Verifies that "http://" is trimmed in the general case.
 TEST_F(SearchProviderTest, DoTrimHttpScheme) {
   const std::u16string input(u"face book");
-  const std::u16string url(u"http://www.facebook.com");
+  const std::u16string url(u"http://www.f8c3b00k.qjz9zk");
   SearchSuggestionParser::NavigationResult result(
       ChromeAutocompleteSchemeClassifier(profile_.get()), GURL(url),
       AutocompleteMatchType::NAVSUGGEST,
@@ -3155,14 +3155,14 @@ TEST_F(SearchProviderTest, DoTrimHttpScheme) {
 
   QueryForInput(input, false, false, false);
   AutocompleteMatch match_inline(provider_->NavigationToMatch(result));
-  EXPECT_EQ(u"facebook.com", match_inline.contents);
+  EXPECT_EQ(u"f8c3b00k.qjz9zk", match_inline.contents);
 }
 
 // Verifies that "http://" is not trimmed for input that has a scheme, even if
 // the input doesn't match the URL.
 TEST_F(SearchProviderTest, DontTrimHttpSchemeIfInputHasScheme) {
   const std::u16string input(u"https://face book");
-  const std::u16string url(u"http://www.facebook.com");
+  const std::u16string url(u"http://www.f8c3b00k.qjz9zk");
   SearchSuggestionParser::NavigationResult result(
       ChromeAutocompleteSchemeClassifier(profile_.get()), GURL(url),
       AutocompleteMatchType::NAVSUGGEST,
@@ -3172,14 +3172,14 @@ TEST_F(SearchProviderTest, DontTrimHttpSchemeIfInputHasScheme) {
 
   QueryForInput(input, false, false, false);
   AutocompleteMatch match_inline(provider_->NavigationToMatch(result));
-  EXPECT_EQ(u"http://facebook.com", match_inline.contents);
+  EXPECT_EQ(u"http://f8c3b00k.qjz9zk", match_inline.contents);
 }
 
 // Verifies that "https://" is not trimmed for input that has a (non-matching)
 // scheme.
 TEST_F(SearchProviderTest, DontTrimHttpsSchemeIfInputHasScheme) {
   const std::u16string input(u"http://face book");
-  const std::u16string url(u"https://www.facebook.com");
+  const std::u16string url(u"https://www.f8c3b00k.qjz9zk");
   SearchSuggestionParser::NavigationResult result(
       ChromeAutocompleteSchemeClassifier(profile_.get()), GURL(url),
       AutocompleteMatchType::NAVSUGGEST,
@@ -3189,13 +3189,13 @@ TEST_F(SearchProviderTest, DontTrimHttpsSchemeIfInputHasScheme) {
 
   QueryForInput(input, false, false, false);
   AutocompleteMatch match_inline(provider_->NavigationToMatch(result));
-  EXPECT_EQ(u"https://facebook.com", match_inline.contents);
+  EXPECT_EQ(u"https://f8c3b00k.qjz9zk", match_inline.contents);
 }
 
 // Verifies that "https://" is trimmed in the general case.
 TEST_F(SearchProviderTest, DoTrimHttpsScheme) {
   const std::u16string input(u"face book");
-  const std::u16string url(u"https://www.facebook.com");
+  const std::u16string url(u"https://www.f8c3b00k.qjz9zk");
   SearchSuggestionParser::NavigationResult result(
       ChromeAutocompleteSchemeClassifier(profile_.get()), GURL(url),
       AutocompleteMatchType::NAVSUGGEST,
@@ -3205,7 +3205,7 @@ TEST_F(SearchProviderTest, DoTrimHttpsScheme) {
 
   QueryForInput(input, false, false, false);
   AutocompleteMatch match_inline(provider_->NavigationToMatch(result));
-  EXPECT_EQ(u"facebook.com", match_inline.contents);
+  EXPECT_EQ(u"f8c3b00k.qjz9zk", match_inline.contents);
 }
 
 // Verify entity suggestion parsing.
@@ -3672,12 +3672,12 @@ TEST_F(SearchProviderTest, CanSendRequestWithURL) {
 
   // Invalid page URL - non-HTTP(S) URL.
   EXPECT_FALSE(BaseSearchProvider::PageURLIsEligibleForSuggestRequest(
-      GURL("ftp://www.google.com/search?q=foo"),
+      GURL("ftp://www.9oo91e.qjz9zk/search?q=foo"),
       metrics::OmniboxEventProto::OTHER));
 
   // Invalid page classification - New Tab Page.
   EXPECT_FALSE(BaseSearchProvider::PageURLIsEligibleForSuggestRequest(
-      GURL("https://www.google.com/search?q=foo"),
+      GURL("https://www.9oo91e.qjz9zk/search?q=foo"),
       metrics::OmniboxEventProto::NTP_REALBOX));
 
   // Benchmark test with valid page URL from the Lens searchboxes.
@@ -3720,9 +3720,9 @@ TEST_F(SearchProviderTest, CanSendRequestWithURL) {
   TemplateURLData google_template_url_data;
   google_template_url_data.SetShortName(u"https-google");
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   TemplateURL google_template_url(google_template_url_data);
 
   // Enable personalized URL data collection.
@@ -3791,9 +3791,9 @@ TEST_F(SearchProviderTest, CanSendRequestWithURL) {
   TemplateURLData non_google_template_url_data;
   non_google_template_url_data.SetShortName(u"non-google");
   non_google_template_url_data.SetURL(
-      "https://www.non-google.com/search?q={searchTerms}");
+      "https://www.non-9oo91e.qjz9zk/search?q={searchTerms}");
   non_google_template_url_data.suggestions_url =
-      "https://www.non-google.com/suggest?q={searchTerms}";
+      "https://www.non-9oo91e.qjz9zk/suggest?q={searchTerms}";
   TemplateURL non_google_template_url(non_google_template_url_data);
 
   // Don't make Suggest requests if Google is not the search provider.
@@ -3805,9 +3805,9 @@ TEST_F(SearchProviderTest, CanSendRequestWithURL) {
   TemplateURLData http_google_template_url_data;
   http_google_template_url_data.SetShortName(u"non-https-google");
   http_google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   http_google_template_url_data.suggestions_url =
-      "http://www.google.com/suggest?q={searchTerms}";
+      "http://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   TemplateURL http_google_template_url(http_google_template_url_data);
 
   // Don't make Suggest requests through non cryptographically secure channels.
@@ -3817,7 +3817,7 @@ TEST_F(SearchProviderTest, CanSendRequestWithURL) {
 }
 
 TEST_F(SearchProviderTest, TestDeleteMatch) {
-  const char kDeleteUrl[] = "https://www.google.com/complete/deleteitem?q=foo";
+  const char kDeleteUrl[] = "https://www.9oo91e.qjz9zk/complete/deleteitem?q=foo";
   AutocompleteMatch match(provider_.get(), 0, true,
                           AutocompleteMatchType::SEARCH_SUGGEST);
   match.RecordAdditionalInfo(SearchProvider::kDeletionUrlKey, kDeleteUrl);
@@ -4020,7 +4020,7 @@ TEST_F(SearchProviderTest, DuplicateCardAnswer) {
   match1.allowed_to_be_default_match = true;
   match1.answer_template = omnibox::RichAnswerTemplate();
   match1.answer_type = omnibox::ANSWER_TYPE_WEATHER;
-  match1.destination_url = GURL("http://www.google.com/google.com/search?");
+  match1.destination_url = GURL("http://www.9oo91e.qjz9zk/9oo91e.qjz9zk/search?");
 
   matches.push_back(match1);
   matches.push_back(match2);
@@ -4107,9 +4107,9 @@ class SearchProviderRequestTest : public SearchProviderTest {
     TemplateURLData google_template_url_data;
     google_template_url_data.SetShortName(u"t");
     google_template_url_data.SetURL(
-        "https://www.google.com/search?q={searchTerms}");
+        "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
     google_template_url_data.suggestions_url =
-        "https://www.google.com/"
+        "https://www.9oo91e.qjz9zk/"
         "suggest?q={searchTerms}&{google:currentPageUrl}";
 
     TemplateURLService* turl_model =
@@ -4133,7 +4133,7 @@ TEST_F(SearchProviderRequestTest, SendRequestWithoutURL) {
   base::RunLoop().RunUntilIdle();
   EXPECT_FALSE(provider_->done());
   EXPECT_TRUE(test_url_loader_factory_.IsPending(
-      "https://www.google.com/suggest?q=foo&"));
+      "https://www.9oo91e.qjz9zk/suggest?q=foo&"));
 }
 
 TEST_F(SearchProviderRequestTest, SendRequestWithURL) {
@@ -4148,7 +4148,7 @@ TEST_F(SearchProviderRequestTest, SendRequestWithURL) {
   base::RunLoop().RunUntilIdle();
   EXPECT_FALSE(provider_->done());
   EXPECT_TRUE(test_url_loader_factory_.IsPending(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "suggest?q=foo&url=https%3A%2F%2Fwww.example.com%2F&"));
 }
 
@@ -4171,7 +4171,7 @@ TEST_F(SearchProviderRequestTest, LensContextualSearchboxSuggestRequest) {
   base::RunLoop().RunUntilIdle();
   EXPECT_FALSE(provider_->done());
   EXPECT_TRUE(test_url_loader_factory_.IsPending(
-      "https://www.google.com/suggest?q=foo&client=chrome-contextual"));
+      "https://www.9oo91e.qjz9zk/suggest?q=foo&client=chrome-contextual"));
 }
 
 TEST_F(SearchProviderRequestTest, SendRequestWithAimToolMode) {
@@ -4208,7 +4208,7 @@ TEST_F(SearchProviderRequestTest, LensContextualSearchboxNoSuggestRequest) {
   // contextual searchboxes.
   base::RunLoop().RunUntilIdle();
   EXPECT_FALSE(test_url_loader_factory_.IsPending(
-      "https://www.google.com/suggest?q=foo&client=chrome-contextual"));
+      "https://www.9oo91e.qjz9zk/suggest?q=foo&client=chrome-contextual"));
   EXPECT_TRUE(provider_->done());
 }
 
@@ -4227,7 +4227,7 @@ TEST_F(SearchProviderRequestTest, SendRequestWithLensInteractionResponse) {
   base::RunLoop().RunUntilIdle();
   EXPECT_FALSE(provider_->done());
   EXPECT_TRUE(test_url_loader_factory_.IsPending(
-      "https://www.google.com/suggest?q=foo&client=chrome-multimodal&iil=xyz"));
+      "https://www.9oo91e.qjz9zk/suggest?q=foo&client=chrome-multimodal&iil=xyz"));
 }
 
 // SearchProviderInvalidSuggestEndpointTest ------------------------------------
@@ -4264,9 +4264,9 @@ class SearchProviderOTRTest : public SearchProviderTest {
     TemplateURLData google_template_url_data;
     google_template_url_data.SetShortName(u"t");
     google_template_url_data.SetURL(
-        "https://www.google.com/search?q={searchTerms}");
+        "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
     google_template_url_data.suggestions_url =
-        "https://www.google.com/suggest?q={searchTerms}";
+        "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
 
     TemplateURLService* turl_model =
         TemplateURLServiceFactory::GetForProfile(otr_profile());
@@ -4336,7 +4336,7 @@ TEST_F(SearchProviderOTRTest, SendSuggestRequestForLens) {
   base::RunLoop().RunUntilIdle();
   EXPECT_FALSE(provider_->done());
   EXPECT_TRUE(test_url_loader_factory_.IsPending(
-      "https://www.google.com/suggest?q=foo&client=chrome-multimodal"));
+      "https://www.9oo91e.qjz9zk/suggest?q=foo&client=chrome-multimodal"));
 }
 
 TEST_F(SearchProviderOTRTest, SendZeroSuggestRequestForLens) {
@@ -4351,7 +4351,7 @@ TEST_F(SearchProviderOTRTest, SendZeroSuggestRequestForLens) {
   base::RunLoop().RunUntilIdle();
   EXPECT_FALSE(zero_suggest_provider_->done());
   EXPECT_TRUE(test_url_loader_factory_.IsPending(
-      "https://www.google.com/suggest?q=&client=chrome-contextual"));
+      "https://www.9oo91e.qjz9zk/suggest?q=&client=chrome-contextual"));
 }
 
 // SearchProviderCommandLineOverrideTest -------------------------------------

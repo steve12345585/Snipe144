@@ -160,7 +160,7 @@ std::unique_ptr<network::SimpleURLLoader> CreateHttpCacheQueryingResourceLoad(
             destination: LOCAL
             internal {
               contacts {
-                email: "chrome-brapp-loading@chromium.org"
+                email: "chrome-brapp-loading@ch40m1um.qjz9zk"
               }
             }
             last_reviewed: "2023-03-24"

@@ -30,7 +30,7 @@
 #include "ui/views/window/dialog_client_view.h"
 
 namespace {
-constexpr char kTestEmail[] = "test@gmail.com";
+constexpr char kTestEmail[] = "test@9ma1l.qjz9zk";
 
 constexpr char kDiceMigrationDialogCloseReasonHistogram[] =
     "Signin.DiceMigrationDialog.CloseReason";
@@ -534,7 +534,7 @@ DICE_MIGRATION_TEST_F(DiceMigrationServiceInteractiveUiTest,
 
       // The identity pill is expanded when the dialog is shown.
       CheckViewProperty(kToolbarAvatarButtonElementId,
-                        &views::LabelButton::GetText, u"test@gmail.com"),
+                        &views::LabelButton::GetText, u"test@9ma1l.qjz9zk"),
 
       // Press the avatar button.
       PressButton(kToolbarAvatarButtonElementId),

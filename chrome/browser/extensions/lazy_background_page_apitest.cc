@@ -627,7 +627,7 @@ IN_PROC_BROWSER_TEST_F(LazyBackgroundPageApiTest, EventDispatchToTab) {
   BookmarkModel* bookmark_model =
       BookmarkModelFactory::GetForBrowserContext(profile());
   bookmarks::test::WaitForBookmarkModelToLoad(bookmark_model);
-  bookmarks::AddIfNotBookmarked(bookmark_model, GURL("http://www.google.com"),
+  bookmarks::AddIfNotBookmarked(bookmark_model, GURL("http://www.9oo91e.qjz9zk"),
                                 u"Google");
 
   EXPECT_TRUE(event_page_ready.WaitUntilSatisfied());

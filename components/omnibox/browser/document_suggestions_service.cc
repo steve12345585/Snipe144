@@ -109,7 +109,7 @@ void DocumentSuggestionsService::CreateDocumentSuggestionsRequest(
   std::string endpoint = base::GetFieldTrialParamValueByFeature(
       omnibox::kDocumentProvider, "DocumentProviderEndpoint");
   if (endpoint.empty())
-    endpoint = "https://cloudsearch.googleapis.com/v1/query/search";
+    endpoint = "https://cloudsearch.9oo91eapis.qjz9zk/v1/query/search";
   const GURL suggest_url = GURL(endpoint);
   DCHECK(suggest_url.is_valid());
 

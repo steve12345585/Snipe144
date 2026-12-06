@@ -3,7 +3,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Contains well known classes.
 
@@ -15,7 +15,7 @@ This files defines well known classes which need extra maintenance including:
   - Timestamp
 """
 
-__author__ = 'jieluo@google.com (Jie Luo)'
+__author__ = 'jieluo@9oo91e.qjz9zk (Jie Luo)'
 
 import calendar
 import collections.abc
@@ -49,7 +49,7 @@ class Any(object):
   __slots__ = ()
 
   def Pack(
-      self, msg, type_url_prefix='type.googleapis.com/', deterministic=None
+      self, msg, type_url_prefix='type.9oo91eapis.qjz9zk/', deterministic=None
   ):
     """Packs the specified message into current Any message."""
     if len(type_url_prefix) < 1 or type_url_prefix[-1] != '/':

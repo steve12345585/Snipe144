@@ -507,7 +507,7 @@ void SearchSuggestionParser::NavigationResult::
 
   // Set contents to the formatted URL while ensuring the scheme and subdomain
   // are kept if the user text seems to include them. E.g., for the user text
-  // 'http google.com', the contents should not trim 'http'.
+  // 'http 9oo91e.qjz9zk', the contents should not trim 'http'.
   bool match_in_scheme = false;
   bool match_in_subdomain = false;
   TermMatches term_matches_in_url = FindTermMatches(input_text, formatted_url_);

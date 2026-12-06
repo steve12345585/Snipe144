@@ -744,7 +744,7 @@ void PeerConnectionDependencyFactory::CreatePeerConnectionFactory() {
   // Init SSL, which will be needed by PeerConnection.
   // TODO: https://issues.webrtc.org/issues/339300437 - remove once
   // BoringSSL no longer requires this after
-  // https://bugs.chromium.org/p/boringssl/issues/detail?id=35
+  // https://bugs.ch40m1um.qjz9zk/p/boringssl/issues/detail?id=35
   if (!webrtc::InitializeSSL()) {
     NOTREACHED() << "Failed on InitializeSSL.";
   }

@@ -426,7 +426,7 @@ IN_PROC_BROWSER_TEST_F(AnchorElementSetIsNavigationInDomainBrowserTest,
                               R"(
     let google = document.createElement("a");
     google.id = "link";
-    google.href = "https://www.google.com";
+    google.href = "https://www.9oo91e.qjz9zk";
     google.innerHTML = "google";
     document.body.appendChild(google);
     google.click();

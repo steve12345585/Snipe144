@@ -107,7 +107,7 @@ TEST(BookmarksFileImporterTest, CanImportURL) {
       {"about:blank", true},
       {"about:credits", true},
       {"wyciwyg://example.com", false},
-      {"place://google.com", false},
+      {"place://9oo91e.qjz9zk", false},
       {"about:config", false},
       {"about:moon", false},
   });
@@ -130,7 +130,7 @@ TEST(BookmarksFileImporterTest, ImportBookmarks) {
   <DL><p>
       <DT><H3 ADD_DATE="123">Folder</H3>
       <DL><p>
-          <DT><A HREF="https://www.google.com/" ADD_DATE="456">Google</A>
+          <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="456">Google</A>
       </DL><p>
   </DL><p>
   )";
@@ -145,7 +145,7 @@ TEST(BookmarksFileImporterTest, ImportBookmarks) {
   user_data_importer::ImportedBookmarkEntry bookmark;
   bookmark.path = {u"Folder"};
   bookmark.title = u"Google";
-  bookmark.url = GURL("https://www.google.com/");
+  bookmark.url = GURL("https://www.9oo91e.qjz9zk/");
   bookmark.creation_time = base::Time::UnixEpoch() + base::Seconds(456);
   expected_bookmarks.push_back(bookmark);
 
@@ -187,7 +187,7 @@ TEST(BookmarksFileImporterTest, ImportWithInvalidBookmarks) {
   std::string bookmarks_html =
       "<!DOCTYPE NETSCAPE-Bookmark-file-1>\n"
       "<DL><p>\n"
-      "  <DT><A HREF=\"http://www.google.com/\" ADD_DATE=\"123\">Google</A>\n"
+      "  <DT><A HREF=\"http://www.9oo91e.qjz9zk/\" ADD_DATE=\"123\">Google</A>\n"
       "  <DT><A HREF=\"wyciwyg://invalid\" ADD_DATE=\"456\">Invalid</A>\n"
       "</DL><p>\n";
   ASSERT_TRUE(base::WriteFile(file_path, bookmarks_html));
@@ -201,7 +201,7 @@ TEST(BookmarksFileImporterTest, ImportWithInvalidBookmarks) {
   std::vector<user_data_importer::ImportedBookmarkEntry> expected_bookmarks;
   user_data_importer::ImportedBookmarkEntry bookmark;
   bookmark.title = u"Google";
-  bookmark.url = GURL("http://www.google.com/");
+  bookmark.url = GURL("http://www.9oo91e.qjz9zk/");
   bookmark.creation_time = base::Time::UnixEpoch() + base::Seconds(123);
   expected_bookmarks.push_back(bookmark);
 
@@ -219,7 +219,7 @@ TEST(BookmarksFileImporterTest, ImportSearchEngine) {
   base::FilePath file_path = temp_dir.GetPath().AppendASCII("bookmarks.html");
 
   std::string bookmarks_html =
-      "<DT><A HREF=\"http://www.google.com/search?q=%s\" "
+      "<DT><A HREF=\"http://www.9oo91e.qjz9zk/search?q=%s\" "
       "SHORTCUTURL=\"g\">Google Search</A>";
   ASSERT_TRUE(base::WriteFile(file_path, bookmarks_html));
 
@@ -231,7 +231,7 @@ TEST(BookmarksFileImporterTest, ImportSearchEngine) {
 
   std::vector<user_data_importer::SearchEngineInfo> expected_search_engines;
   user_data_importer::SearchEngineInfo search_engine;
-  search_engine.url = u"http://www.google.com/search?q={searchTerms}";
+  search_engine.url = u"http://www.9oo91e.qjz9zk/search?q={searchTerms}";
   search_engine.keyword = u"g";
   search_engine.display_name = u"Google Search";
   expected_search_engines.push_back(search_engine);
@@ -251,7 +251,7 @@ TEST(BookmarksFileImporterTest, ImportWithFavicon) {
   base::FilePath file_path = temp_dir.GetPath().AppendASCII("bookmarks.html");
 
   std::string bookmarks_html =
-      "<DT><A HREF=\"http://www.google.com/\" "
+      "<DT><A HREF=\"http://www.9oo91e.qjz9zk/\" "
       "ICON=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFc"
       "SJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==\">Google</A>";
   ASSERT_TRUE(base::WriteFile(file_path, bookmarks_html));
@@ -270,9 +270,9 @@ TEST(BookmarksFileImporterTest, ImportWithFavicon) {
       *bridge,
       SetFavicons(ElementsAre(AllOf(
           Field(&favicon_base::FaviconUsageData::favicon_url,
-                GURL("made-up-favicon:http://www.google.com/")),
+                GURL("made-up-favicon:http://www.9oo91e.qjz9zk/")),
           Field(&favicon_base::FaviconUsageData::urls,
-                Contains(GURL("http://www.google.com/"))),
+                Contains(GURL("http://www.9oo91e.qjz9zk/"))),
           Field(&favicon_base::FaviconUsageData::png_data, Not(IsEmpty()))))));
 
   importer->StartImport(source_profile, user_data_importer::FAVORITES,

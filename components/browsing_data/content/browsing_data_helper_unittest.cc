@@ -79,7 +79,7 @@ TEST_F(BrowsingDataHelperTest, CreateWebsiteSettingsFilter) {
   // Test "preserve" mode.
   filter_builder = content::BrowsingDataFilterBuilder::Create(
       content::BrowsingDataFilterBuilder::Mode::kPreserve);
-  filter_builder->AddOrigin(url::Origin::Create(GURL("https://google.com")));
+  filter_builder->AddOrigin(url::Origin::Create(GURL("https://9oo91e.qjz9zk")));
   auto preserve_predicate = CreateWebsiteSettingsFilter(filter_builder.get());
   EXPECT_FALSE(preserve_predicate.is_null());
 
@@ -90,7 +90,7 @@ TEST_F(BrowsingDataHelperTest, CreateWebsiteSettingsFilter) {
   // A non-wildcard pattern for an origin added to the filter should not match,
   // as it is preserved.
   EXPECT_FALSE(preserve_predicate.Run(
-      ContentSettingsPattern::FromString("[*.]google.com"),
+      ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
       ContentSettingsPattern::Wildcard()));
 
   // A non-wildcard pattern for an origin not in the filter should match, as it
@@ -102,7 +102,7 @@ TEST_F(BrowsingDataHelperTest, CreateWebsiteSettingsFilter) {
   // Test "delete" mode.
   filter_builder = content::BrowsingDataFilterBuilder::Create(
       content::BrowsingDataFilterBuilder::Mode::kDelete);
-  filter_builder->AddOrigin(url::Origin::Create(GURL("https://google.com")));
+  filter_builder->AddOrigin(url::Origin::Create(GURL("https://9oo91e.qjz9zk")));
   auto delete_predicate = CreateWebsiteSettingsFilter(filter_builder.get());
   EXPECT_FALSE(delete_predicate.is_null());
 
@@ -112,7 +112,7 @@ TEST_F(BrowsingDataHelperTest, CreateWebsiteSettingsFilter) {
 
   // A non-wildcard pattern for an origin added to the filter should match.
   EXPECT_TRUE(
-      delete_predicate.Run(ContentSettingsPattern::FromString("[*.]google.com"),
+      delete_predicate.Run(ContentSettingsPattern::FromString("[*.]9oo91e.qjz9zk"),
                            ContentSettingsPattern::Wildcard()));
 
   // A non-wildcard pattern for an origin not in the filter should not match.
@@ -127,7 +127,7 @@ TEST_F(BrowsingDataHelperTest, GetUniqueThirdPartyCookiesHostCount) {
           browser_context_.GetDefaultStoragePartition(), /*delegate=*/nullptr);
 
   // 1.
-  auto google_url = GURL("http://google.com");
+  auto google_url = GURL("http://9oo91e.qjz9zk");
   browsing_data_model->AddBrowsingData(
       blink::StorageKey::CreateFirstParty(url::Origin::Create(google_url)),
       BrowsingDataModel::StorageType::kLocalStorage,
@@ -142,7 +142,7 @@ TEST_F(BrowsingDataHelperTest, GetUniqueThirdPartyCookiesHostCount) {
       /*cookie_count=*/0);
 
   // 2. Subdomains should be treated separately.
-  auto google_subdomain_url = GURL("http://maps.google.com");
+  auto google_subdomain_url = GURL("http://maps.9oo91e.qjz9zk");
   browsing_data_model->AddBrowsingData(
       blink::StorageKey::CreateFirstParty(
           url::Origin::Create(google_subdomain_url)),

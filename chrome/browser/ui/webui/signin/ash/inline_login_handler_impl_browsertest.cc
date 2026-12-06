@@ -67,7 +67,7 @@ constexpr char kEmailKey[] = "email";
 constexpr char kPasswordKey[] = "password";
 constexpr char kGaiaIdKey[] = "gaiaId";
 constexpr char kIsAvailableInArcKey[] = "isAvailableInArc";
-constexpr char kSecondaryAccount1Email[] = "secondary1@gmail.com";
+constexpr char kSecondaryAccount1Email[] = "secondary1@9ma1l.qjz9zk";
 constexpr char kSecondaryAccountOAuthCode[] = "fake_oauth_code";
 constexpr char kSecondaryAccountRefreshToken[] = "fake_refresh_token";
 constexpr char kCompleteLoginMessage[] = "completeLogin";
@@ -98,8 +98,8 @@ std::ostream& operator<<(std::ostream& stream,
 }
 
 DeviceAccountInfo GetGaiaDeviceAccountInfo() {
-  return {signin::GetTestGaiaIdForEmail("primary@gmail.com").ToString() /*id*/,
-          "primary@gmail.com" /*email*/,
+  return {signin::GetTestGaiaIdForEmail("primary@9ma1l.qjz9zk").ToString() /*id*/,
+          "primary@9ma1l.qjz9zk" /*email*/,
           user_manager::UserType::kRegular /*user_type*/,
           account_manager::AccountType::kGaia /*account_type*/,
           "device-account-token" /*token*/};
@@ -107,7 +107,7 @@ DeviceAccountInfo GetGaiaDeviceAccountInfo() {
 
 DeviceAccountInfo GetChildDeviceAccountInfo() {
   return {supervised_user::kChildAccountSUID /*id*/,
-          "child@gmail.com" /*email*/,
+          "child@9ma1l.qjz9zk" /*email*/,
           user_manager::UserType::kChild /*user_type*/,
           account_manager::AccountType::kGaia /*account_type*/,
           "device-account-token" /*token*/};

@@ -243,7 +243,7 @@ testSuite({
   testParsingLongStackTrace() {
     const longArg = '(' + googString.repeat('x', 1000000) + ')';
     const stackTrace = 'shortFrame()@:0\n' +
-        'longFrame' + longArg + '@http://google.com/somescript:0\n';
+        'longFrame' + longArg + '@http://9oo91e.qjz9zk/somescript:0\n';
     /** @suppress {visibility} suppression added to enable type checking */
     const frames = stacktrace.parse_(stackTrace);
     assertEquals('number of returned frames', 2, frames.length);

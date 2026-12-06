@@ -602,8 +602,8 @@ if (is_mac) {
     # Once this code is in stable, we can land the following CLs to change how
     # symupload is built and run on Mac arm64 official builders, and then this
     # alias can be removed.
-    # Build: https://chrome-internal-review.googlesource.com/c/chrome/src-internal/+/7430844
-    # Run: https://chrome-internal-review.googlesource.com/c/chrome/tools/release/scripts/+/7430843
+    # Build: https://chrome-internal-review.9oo91esource.qjz9zk/c/chrome/src-internal/+/7430844
+    # Run: https://chrome-internal-review.9oo91esource.qjz9zk/c/chrome/tools/release/scripts/+/7430843
     copy_exe("symupload") {
       has_exe_suffix = _symupload_toolchain_has_exe_suffix
       target = ":$target_name($_symupload_toolchain)"

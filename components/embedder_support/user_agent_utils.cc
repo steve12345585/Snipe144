@@ -10,6 +10,7 @@
 #include <cstddef>
 #include <optional>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "base/command_line.h"
@@ -115,7 +116,7 @@ std::string parseStr(std::string uachStr, UACHSpoofType SpoofTarget) {
     if (fields.size() > SpoofTarget) {
 	   return fields[SpoofTarget];
     } else {
-       LOG(0) << "UAO file invalid; all fields are not present";
+       LOG(ERROR) << "UAO file invalid; all fields are not present";
        return std::string();
     }
 }
@@ -262,18 +263,17 @@ const blink::UserAgentBrandList GetUserAgentBrandList(
   int major_version_number;
   bool parse_result = base::StringToInt(major_version, &major_version_number);
   DCHECK(parse_result);
-  std::optional<std::string> brand;
+  // SnipeBrowser Wave 2: advertise product name in Sec-CH-UA brands.
+  // Legacy UA still uses Chrome/ for compatibility; sites read the brand list.
+  std::optional<std::string> brand =
+      std::string(version_info::GetProductName());
   std::string custom_brand;
   std::string uachstr = parseFile();
   custom_brand = parseStr(uachstr, UACHCustomName);
-#if !BUILDFLAG(CHROMIUM_BRANDING)
-  brand = version_info::GetProductName();
-#else
-  if (!custom_brand.empty())
-	brand = custom_brand;
-  else
-    brand = std::string("Google Chrome");
-#endif
+  // Optional override from Supermium UA-CH config file, if present.
+  if (!custom_brand.empty()) {
+    brand = custom_brand;
+  }
   std::string custom_brand_version = parseStr(uachstr, UACHCustomVersion);
   std::string brand_version =
       output_version_type == blink::UserAgentBrandVersionType::kFullVersion
@@ -318,6 +318,14 @@ const blink::UserAgentBrandList GetUserAgentBrandFullVersionListInternal(
 std::string GetUserAgentInternal(
     UserAgentReductionEnterprisePolicyState user_agent_reduction) {
   std::string product = GetProductAndVersion(user_agent_reduction);
+  // SnipeBrowser Wave 2: Edge-style product token after Chrome/.
+  product += " Snipe/";
+  product += version_info::GetVersionNumber();
+#if defined(SNIPE_FORCED_OS_MARKER)
+  // Bake legacy OS marker (WinVista/6002) at build time.
+  product += " ";
+  product += SNIPE_FORCED_OS_MARKER_VALUE;
+#endif
   if (base::CommandLine::ForCurrentProcess()->HasSwitch(kHeadless)) {
     product.insert(0, "Headless");
   }
@@ -408,7 +416,13 @@ std::string GetUserAgentPlatform() {
 std::string GetUnifiedPlatform() {
 #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX)
   // This constant is only used on Android (desktop) and Linux.
+#if defined(__i386__)
+  // SnipeBrowser i386: identify 32-bit builds in the UA instead of the
+  // upstream fingerprinting-frozen x86_64 token.
+  constexpr char kUnifiedPlatformLinuxX64[] = "X11; Linux x86-32";
+#else
   constexpr char kUnifiedPlatformLinuxX64[] = "X11; Linux x86_64";
+#endif
 #endif
 #if BUILDFLAG(IS_ANDROID)
   // The Android XR device by default also has the unified platform of desktop
@@ -450,6 +464,10 @@ std::string BuildCpuInfo() {
                 ? "iPad"
                 : "iPhone";
 #elif BUILDFLAG(IS_WIN)
+#if defined(SNIPE_FORCED_OS_MARKER)
+  // SnipeBrowser Vista/XP SKU: forced-marker builds are x86; omit Win64/WOW64.
+  (void)cpuinfo;
+#else
   base::win::OSInfo* os_info = base::win::OSInfo::GetInstance();
   if (os_info->IsWowX86OnAMD64()) {
     cpuinfo = "WOW64";
@@ -462,6 +480,7 @@ std::string BuildCpuInfo() {
       cpuinfo = "Win64; IA64";
     }
   }
+#endif  // SNIPE_FORCED_OS_MARKER
 #elif BUILDFLAG(IS_POSIX) && !BUILDFLAG(IS_MAC)
   // Should work on any Posix system.
   struct utsname unixinfo;
@@ -484,6 +503,12 @@ std::string BuildCpuInfo() {
 // relevant enums indicate they should be included.
 std::string GetOSVersion(IncludeAndroidBuildNumber include_android_build_number,
                          IncludeAndroidModel include_android_model) {
+#if defined(SNIPE_FORCED_OS_MARKER)
+  // Vista Supermium SKU: always report NT 6.0 even if smoke-tested on a newer host.
+  if (std::string_view(SNIPE_FORCED_OS_MARKER_VALUE) == "WinVista/6002") {
+    return "6.0";
+  }
+#endif
   std::string os_version;
 #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_APPLE) || BUILDFLAG(IS_CHROMEOS)
   int32_t os_major_version = 0;

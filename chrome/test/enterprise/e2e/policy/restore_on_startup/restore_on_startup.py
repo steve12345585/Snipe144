@@ -20,7 +20,7 @@ FLAGS = flags.FLAGS
 class RestoreOnStartupTest(ChromeEnterpriseTestCase):
   """Test the RestoreOnStartup policy.
 
-  See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=RestoreOnStartup."""
+  See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=RestoreOnStartup."""
 
   @before_all
   def setup(self):
@@ -41,7 +41,7 @@ class RestoreOnStartupTest(ChromeEnterpriseTestCase):
         'cmd /C if exist %s rmdir /s /q %s' % (user_data_dir, user_data_dir))
     dir = os.path.dirname(os.path.abspath(__file__))
     user_data_dir_arg = '--user_data_dir=%s' % user_data_dir
-    urls = ['https://www.cnn.com/', 'https://www.youtube.com/']
+    urls = ['https://www.cnn.com/', 'https://www.y0u1ub3.qjz9zk/']
     list.sort(urls)
 
     # create a session: start Chrome and open several URLs.
@@ -72,7 +72,7 @@ class RestoreOnStartupTest(ChromeEnterpriseTestCase):
     self.RunCommand(self.win_config['client'], 'gpupdate /force')
     dir = os.path.dirname(os.path.abspath(__file__))
     user_data_dir_arg = r'--user_data_dir=c:\temp\user2'
-    urls = ['https://www.cnn.com/', 'https://www.youtube.com/']
+    urls = ['https://www.cnn.com/', 'https://www.y0u1ub3.qjz9zk/']
     list.sort(urls)
 
     # create a session: start Chrome and open several URLs.
@@ -114,7 +114,7 @@ class RestoreOnStartupTest(ChromeEnterpriseTestCase):
     self.RunCommand(self.win_config['client'], 'gpupdate /force')
     dir = os.path.dirname(os.path.abspath(__file__))
     user_data_dir_arg = r'--user_data_dir=c:\temp\user3'
-    urls = ['https://www.cnn.com/', 'https://www.youtube.com/']
+    urls = ['https://www.cnn.com/', 'https://www.y0u1ub3.qjz9zk/']
     list.sort(urls)
 
     # start Chrome and open several URLs.

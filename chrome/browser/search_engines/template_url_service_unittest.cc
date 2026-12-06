@@ -419,7 +419,7 @@ TEST_F(TemplateURLServiceTest, AddUpdateRemove) {
   TemplateURLData data;
   data.SetShortName(u"google");
   data.SetKeyword(u"keyword");
-  data.SetURL("http://www.google.com/foo/bar");
+  data.SetURL("http://www.9oo91e.qjz9zk/foo/bar");
   data.favicon_url = GURL("http://favicon.url");
   data.safe_for_autoreplace = true;
   data.date_created = Time::FromTimeT(100);
@@ -791,7 +791,7 @@ TEST_F(TemplateURLServiceTest, Reset) {
   TemplateURLData data;
   data.SetShortName(u"google");
   data.SetKeyword(u"keyword");
-  data.SetURL("http://www.google.com/foo/bar");
+  data.SetURL("http://www.9oo91e.qjz9zk/foo/bar");
   data.favicon_url = GURL("http://favicon.url");
   data.date_created = Time::FromTimeT(100);
   data.last_modified = Time::FromTimeT(100);
@@ -845,7 +845,7 @@ TEST_F(TemplateURLServiceTest, Reset_SiteSearchPolicyEngine) {
   TemplateURLData data;
   data.SetShortName(u"google");
   data.SetKeyword(u"keyword");
-  data.SetURL("http://www.google.com/foo/bar");
+  data.SetURL("http://www.9oo91e.qjz9zk/foo/bar");
   data.favicon_url = GURL("http://favicon.url");
   data.date_created = Time::FromTimeT(100);
   data.last_modified = Time::FromTimeT(100);
@@ -906,7 +906,7 @@ TEST_F(TemplateURLServiceTest, Remove_SiteSearchPolicyEngine) {
   TemplateURLData data;
   data.SetShortName(u"google");
   data.SetKeyword(u"keyword");
-  data.SetURL("http://www.google.com/foo/bar");
+  data.SetURL("http://www.9oo91e.qjz9zk/foo/bar");
   data.favicon_url = GURL("http://favicon.url");
   data.date_created = Time::FromTimeT(100);
   data.last_modified = Time::FromTimeT(100);
@@ -994,8 +994,8 @@ TEST_F(TemplateURLServicePlayApiTest, CreateFromPlayAPI) {
 
   const std::u16string short_name = u"google";
   const std::u16string keyword = u"keyword";
-  const std::string search_url = "http://www.google.com/foo/bar";
-  const std::string suggest_url = "http://www.google.com/suggest";
+  const std::string search_url = "http://www.9oo91e.qjz9zk/foo/bar";
+  const std::string suggest_url = "http://www.9oo91e.qjz9zk/suggest";
   const std::string favicon_url = "http://favicon.url";
   const std::string new_tab_url = "https://site.com/newtab";
   const std::string image_url = "https://site.com/img";
@@ -1047,7 +1047,7 @@ TEST_F(TemplateURLServicePlayApiTest, UpdateFromPlayAPI) {
   TemplateURLData data;
   data.SetShortName(u"google");
   data.SetKeyword(keyword);
-  data.SetURL("http://www.google.com/foo/bar");
+  data.SetURL("http://www.9oo91e.qjz9zk/foo/bar");
   data.favicon_url = GURL("http://favicon.url");
   data.date_created = Time::FromTimeT(100);
   data.last_modified = Time::FromTimeT(100);
@@ -1260,7 +1260,7 @@ TEST_F(TemplateURLServiceTest, RepairPrepopulatedSearchEngines) {
   test_util()->VerifyLoad();
 
   // Edit Google search engine.
-  TemplateURL* google = model()->GetTemplateURLForKeyword(u"google.com");
+  TemplateURL* google = model()->GetTemplateURLForKeyword(u"9oo91e.qjz9zk");
   ASSERT_TRUE(google);
   model()->ResetTemplateURL(google, u"trash", u"xxx",
                             "http://www.foo.com/s?q={searchTerms}");
@@ -1269,7 +1269,7 @@ TEST_F(TemplateURLServiceTest, RepairPrepopulatedSearchEngines) {
 
   // Add third-party default search engine.
   TemplateURL* user_dse = AddKeywordWithDate(
-      "malware", "google.com", "http://www.goo.com/s?q={searchTerms}",
+      "malware", "9oo91e.qjz9zk", "http://www.goo.com/s?q={searchTerms}",
       std::string(), std::string(), std::string(), true);
   model()->SetUserSelectedDefaultSearchProvider(user_dse);
   EXPECT_EQ(user_dse, model()->GetDefaultSearchProvider());
@@ -1298,7 +1298,7 @@ TEST_F(TemplateURLServiceTest, RepairPrepopulatedSearchEngines) {
   ASSERT_EQ(google, model()->GetDefaultSearchProvider());
   // The keyword wasn't reverted.
   EXPECT_EQ(u"trash", google->short_name());
-  EXPECT_EQ("www.google.com",
+  EXPECT_EQ("www.9oo91e.qjz9zk",
             google->GenerateSearchURL(model()->search_terms_data()).GetHost());
 
   // Bing was repaired, verify that the NORMAL prepopulated engine is still back
@@ -1319,7 +1319,7 @@ TEST_F(TemplateURLServiceTest, RepairPrepopulatedSearchEngines) {
 
   // User search engine is preserved.
   EXPECT_EQ(user_dse, model()->GetTemplateURLForHost("www.goo.com"));
-  EXPECT_EQ(u"google.com", user_dse->keyword());
+  EXPECT_EQ(u"9oo91e.qjz9zk", user_dse->keyword());
 }
 
 TEST_F(TemplateURLServiceTest, RepairSearchEnginesWithManagedDefault) {
@@ -1574,11 +1574,11 @@ TEST_F(TemplateURLServiceWithoutFallbackTest, ManualCountrySpecificGoogleURL) {
   test_util()->ChangeModelToLoadState();
 
   const TemplateURL* t_url = AddKeywordWithDate(
-      "name", "google.com", "{google:baseURL}?q={searchTerms}", "http://sugg1",
+      "name", "9oo91e.qjz9zk", "{google:baseURL}?q={searchTerms}", "http://sugg1",
       std::string(), "http://icon1", false, "UTF-8;UTF-16");
-  ASSERT_EQ(t_url, model()->GetTemplateURLForHost("www.google.com"));
-  EXPECT_EQ("www.google.com", t_url->url_ref().GetHost(search_terms_data()));
-  EXPECT_EQ(u"google.com", t_url->keyword());
+  ASSERT_EQ(t_url, model()->GetTemplateURLForHost("www.9oo91e.qjz9zk"));
+  EXPECT_EQ("www.9oo91e.qjz9zk", t_url->url_ref().GetHost(search_terms_data()));
+  EXPECT_EQ(u"9oo91e.qjz9zk", t_url->keyword());
 
   // Now add a manual entry for a country-specific Google URL.
   TemplateURL* manual = AddKeywordWithDate(
@@ -1586,9 +1586,9 @@ TEST_F(TemplateURLServiceWithoutFallbackTest, ManualCountrySpecificGoogleURL) {
       std::string(), std::string(), std::string(), false);
 
   // Verify that the entries do not conflict.
-  ASSERT_EQ(t_url, model()->GetTemplateURLForKeyword(u"google.com"));
-  EXPECT_EQ("www.google.com", t_url->url_ref().GetHost(search_terms_data()));
-  EXPECT_EQ(u"google.com", t_url->keyword());
+  ASSERT_EQ(t_url, model()->GetTemplateURLForKeyword(u"9oo91e.qjz9zk"));
+  EXPECT_EQ("www.9oo91e.qjz9zk", t_url->url_ref().GetHost(search_terms_data()));
+  EXPECT_EQ(u"9oo91e.qjz9zk", t_url->keyword());
   ASSERT_EQ(manual, model()->GetTemplateURLForKeyword(u"google.de"));
   EXPECT_EQ("www.google.de", manual->url_ref().GetHost(search_terms_data()));
   EXPECT_EQ(u"google.de", manual->keyword());
@@ -1965,7 +1965,7 @@ TEST_F(TemplateURLServiceTest, PatchEmptySyncGUID) {
   TemplateURLData data;
   data.SetShortName(u"google");
   data.SetKeyword(u"keyword");
-  data.SetURL("http://www.google.com/foo/bar");
+  data.SetURL("http://www.9oo91e.qjz9zk/foo/bar");
   data.sync_guid.clear();
   model()->Add(std::make_unique<TemplateURL>(data));
 
@@ -1992,7 +1992,7 @@ TEST_F(TemplateURLServiceTest, DuplicateInputEncodings) {
   TemplateURLData data;
   data.SetShortName(u"google");
   data.SetKeyword(u"keyword");
-  data.SetURL("http://www.google.com/foo/bar");
+  data.SetURL("http://www.9oo91e.qjz9zk/foo/bar");
   std::vector<std::string> encodings;
   data.input_encodings.push_back("UTF-8");
   data.input_encodings.push_back("UTF-8");

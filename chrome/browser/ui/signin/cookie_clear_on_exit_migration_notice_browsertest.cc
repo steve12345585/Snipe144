@@ -41,7 +41,7 @@
 
 namespace {
 
-constexpr char kTestEmail[] = "email@gmail.com";
+constexpr char kTestEmail[] = "email@9ma1l.qjz9zk";
 
 class BrowsersClosedObserver : public BrowserListObserver {
  public:

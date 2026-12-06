@@ -7,10 +7,10 @@
 namespace chrome {
 
 const char kAndroidMessagesLearnMoreURL[] =
-    "https://support.google.com/chromebook/?p=multi_device_messages";
+    "https://support.9oo91e.qjz9zk/chromebook/?p=multi_device_messages";
 
 const char16_t kApnSettingsLearnMoreUrl[] =
-    u"https://support.google.com/chromebook?p=apn";
+    u"https://support.9oo91e.qjz9zk/chromebook?p=apn";
 
 const char kChromeUIFocusModeMediaHost[] = "focus-mode-media";
 const char kChromeUIFocusModeMediaURL[] = "chrome://focus-mode-media";
@@ -20,15 +20,15 @@ const char kChromeUIFocusModePlayerURL[] =
     "chrome-untrusted://focus-mode-player/";
 
 const char kHelpMeReadWriteLearnMoreURL[] =
-    "https://support.google.com/chromebook/?p=settings_help_me_read_write";
+    "https://support.9oo91e.qjz9zk/chromebook/?p=settings_help_me_read_write";
 
 const char kLobsterLearnMoreURL[] =
-    "https://support.google.com/chromebook?p=dugong2";
+    "https://support.9oo91e.qjz9zk/chromebook?p=dugong2";
 
 const char kLinuxExportImportHelpURL[] =
-    "https://support.google.com/chromebook?p=linux_backup_restore";
+    "https://support.9oo91e.qjz9zk/chromebook?p=linux_backup_restore";
 
 const char kMultiDeviceLearnMoreURL[] =
-    "https://support.google.com/chromebook/?p=multi_device";
+    "https://support.9oo91e.qjz9zk/chromebook/?p=multi_device";
 
 }  // namespace chrome

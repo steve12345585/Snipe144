@@ -61,7 +61,7 @@
 namespace {
 
 // The default maximum number of items to display in JumpList is 10.
-// https://msdn.microsoft.com/library/windows/desktop/dd378398.aspx
+// https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd378398.aspx
 // The "Most visited" and "Recently closed" category titles always take 2 slots.
 // For the remaining 8 slots, we allocate 5 slots to "most-visited" items and 3
 // slots to "recently-closed" items, respectively.

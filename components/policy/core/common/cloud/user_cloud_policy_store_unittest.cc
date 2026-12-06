@@ -107,7 +107,7 @@ class UserCloudPolicyStoreTest : public testing::Test {
   void InitPolicyPayload(enterprise_management::CloudPolicySettings* payload) {
     payload->mutable_searchsuggestenabled()->set_value(true);
     payload->mutable_urlblocklist()->mutable_value()->add_entries(
-        "chromium.org");
+        "ch40m1um.qjz9zk");
   }
 
   base::FilePath policy_file() {

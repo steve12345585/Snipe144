@@ -74,7 +74,7 @@ base::win::ScopedHandle GetBatteryHandle(
 // Returns the current tag for `battery` handle, BATTERY_TAG_INVALID if there is
 // no battery present in this interface or nullopt on retrieval error.
 // See
-// https://docs.microsoft.com/en-us/windows/win32/power/ioctl-battery-query-tag
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/power/ioctl-battery-query-tag
 std::optional<ULONG> GetBatteryTag(HANDLE battery) {
   ULONG battery_tag = 0;
   ULONG wait = 0;
@@ -132,7 +132,7 @@ std::optional<uint32_t> GetBatteryBatteryDischargeGranularity(
   // says that a maximum of 4 scales is possible. Each scale contains the
   // granularity (in mWh) and the capacity (in mWh) at which the scale takes
   // effect.
-  // https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/ns-wdm-battery_reporting_scale
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/ddi/wdm/ns-wdm-battery_reporting_scale
   std::array<BATTERY_REPORTING_SCALE, 4> battery_reporting_scales;
 
   DWORD bytes_returned = 0;
@@ -252,7 +252,7 @@ BatteryLevelProviderWin::GetBatteryStateImpl() {
   std::vector<BatteryDetails> battery_details_list;
 
   // The algorithm to enumerate battery devices is taken from
-  // https://docs.microsoft.com/en-us/windows/win32/power/enumerating-battery-devices
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/power/enumerating-battery-devices
   // Limit search to 8 batteries max. A system may have several battery slots
   // and each slot may hold an actual battery.
   for (DWORD device_index = 0; device_index < 8; ++device_index) {

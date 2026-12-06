@@ -84,7 +84,7 @@ std::string GetLaunchQueryParams(const std::optional<DeviceInfo>& device_info) {
 
 ExternalInstallOptions GetConfigForGemini(
     const std::optional<DeviceInfo>& device_info) {
-  static constexpr char kUrl[] = "https://gemini.google.com/";
+  static constexpr char kUrl[] = "https://gemini.9oo91e.qjz9zk/";
   ExternalInstallOptions options(
       /*install_url=*/GURL(kUrl),
       /*user_display_mode=*/mojom::UserDisplayMode::kStandalone,

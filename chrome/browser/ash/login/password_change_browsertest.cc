@@ -60,7 +60,7 @@ namespace ash {
 
 namespace {
 
-constexpr char kUserEmail[] = "test-user@gmail.com";
+constexpr char kUserEmail[] = "test-user@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kGaiaID("111111");
 constexpr char kTokenHandle[] = "test_token_handle";
 constexpr char kTestingFileName[] = "testing-file.txt";

@@ -345,7 +345,7 @@ TEST_F(UkmServiceTest, PersistAndPurge) {
   service.EnableReporting();
 
   SourceId id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   // Should init, generate a log, and start an upload for source.
   task_runner_->RunPendingTasks();
   EXPECT_TRUE(client_.uploader()->is_uploading());
@@ -369,7 +369,7 @@ TEST_F(UkmServiceTest, Purge) {
 
   // Record some data
   auto id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar1"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar1"));
   TestEvent1(id).Record(&service);
 
   // Purge should delete data, so there shouldn't be anything left to upload.
@@ -641,7 +641,7 @@ TEST_F(UkmServiceTest, PurgeMsbbDataFromUnsentLogStore) {
 
   // A URL from browser navigation.
   std::string non_app_url = "https://www.google.ca";
-  std::string non_app_url2 = "https://www.google.com";
+  std::string non_app_url2 = "https://www.9oo91e.qjz9zk";
   // A URL with app:// scheme.
   std::string app_url = "app://mgndgikekgjfcpckkfioiadnlibdjbkf";
   // OS Settings is an app on ChromeOS without the app:// scheme.
@@ -784,8 +784,8 @@ TEST_F(UkmServiceTest, SourceSerialization) {
   service.EnableReporting();
 
   UkmSource::NavigationData navigation_data;
-  navigation_data.urls = {GURL("https://google.com/initial"),
-                          GURL("https://google.com/final")};
+  navigation_data.urls = {GURL("https://9oo91e.qjz9zk/initial"),
+                          GURL("https://9oo91e.qjz9zk/final")};
 
   SourceId id = GetAllowlistedSourceId(0);
   recorder.RecordNavigation(id, navigation_data);
@@ -799,7 +799,7 @@ TEST_F(UkmServiceTest, SourceSerialization) {
   const Source& proto_source = proto_report.sources(0);
 
   EXPECT_EQ(id, proto_source.id());
-  EXPECT_EQ(GURL("https://google.com/final").spec(),
+  EXPECT_EQ(GURL("https://9oo91e.qjz9zk/final").spec(),
             proto_source.urls(1).url());
 }
 
@@ -841,7 +841,7 @@ TEST_F(UkmServiceTest, LogMetadataOnlyAppKMSourceType) {
   task_runner_->RunUntilIdle();
   service.UpdateRecording({UkmConsentType::APPS});
   service.EnableReporting();
-  const GURL kAppURL("app://google.com/foobar");
+  const GURL kAppURL("app://9oo91e.qjz9zk/foobar");
 
   SourceId id = GetAppIDSourceId(0);
   recorder.UpdateSourceURL(id, kAppURL);
@@ -864,7 +864,7 @@ TEST_F(UkmServiceTest, LogMetadataOnlyUKMSourceType) {
   task_runner_->RunUntilIdle();
   service.UpdateRecording({UkmConsentType::MSBB, UkmConsentType::APPS});
   service.EnableReporting();
-  const GURL kURL("https://google.com/foobar");
+  const GURL kURL("https://9oo91e.qjz9zk/foobar");
 
   SourceId id = GetAllowlistedSourceId(0);
   recorder.UpdateSourceURL(id, kURL);
@@ -888,12 +888,12 @@ TEST_F(UkmServiceTest, LogMetadataBothSourceType) {
   service.UpdateRecording({UkmConsentType::MSBB, UkmConsentType::APPS});
   service.EnableReporting();
 
-  const GURL kAppURL("app://google.com/foobar");
+  const GURL kAppURL("app://9oo91e.qjz9zk/foobar");
 
   SourceId app_id = GetAppIDSourceId(0);
   recorder.UpdateSourceURL(app_id, kAppURL);
 
-  const GURL kURL("https://google.com/foobar");
+  const GURL kURL("https://9oo91e.qjz9zk/foobar");
 
   SourceId id = GetAllowlistedSourceId(0);
   recorder.UpdateSourceURL(id, kURL);
@@ -918,7 +918,7 @@ TEST_F(UkmServiceTest, AddEntryWithEmptyMetrics) {
   service.EnableReporting();
 
   SourceId id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
 
   TestEvent1(id).Record(&service);
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
@@ -975,7 +975,7 @@ TEST_F(UkmServiceTest, SystemProfileTest) {
   service.EnableReporting();
 
   SourceId id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   TestEvent1(id).Record(&service);
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
   EXPECT_EQ(GetPersistedLogCount(), 1);
@@ -1019,7 +1019,7 @@ TEST_F(UkmServiceTest, AddUserDemograhicsWhenAvailableAndFeatureEnabled) {
   service.EnableReporting();
 
   SourceId id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   TestEvent1(id).Record(&service);
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
   EXPECT_EQ(1, GetPersistedLogCount());
@@ -1052,7 +1052,7 @@ TEST_F(UkmServiceTest,
   service.EnableReporting();
 
   SourceId id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   TestEvent1(id).Record(&service);
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
   EXPECT_EQ(1, GetPersistedLogCount());
@@ -1083,7 +1083,7 @@ TEST_F(UkmServiceTest, DontAddUserDemograhicsWhenFeatureDisabled) {
   service.EnableReporting();
 
   SourceId id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   TestEvent1(id).Record(&service);
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
   EXPECT_EQ(1, GetPersistedLogCount());
@@ -1108,13 +1108,13 @@ TEST_F(UkmServiceTest, LogsRotation) {
 
   // Log rotation should generate a log.
   const SourceId id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   task_runner_->RunPendingTasks();
   EXPECT_EQ(1, service.report_count());
   EXPECT_TRUE(client_.uploader()->is_uploading());
 
   // Rotation shouldn't generate a log due to one being pending.
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   task_runner_->RunPendingTasks();
   EXPECT_EQ(1, service.report_count());
   EXPECT_TRUE(client_.uploader()->is_uploading());
@@ -1129,7 +1129,7 @@ TEST_F(UkmServiceTest, LogsRotation) {
   for (int i = 3; i < 6; i++) {
     task_runner_->RunPendingTasks();
     client_.uploader()->CompleteUpload(200);
-    recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+    recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
     task_runner_->RunPendingTasks();
     EXPECT_EQ(i, service.report_count());
   }
@@ -1152,7 +1152,7 @@ TEST_F(UkmServiceTest, LogsUploadedOnlyWhenHavingData) {
   EXPECT_EQ(GetPersistedLogCount(), 0);
 
   SourceId id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   // Includes a Source, so will persist.
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
   EXPECT_EQ(GetPersistedLogCount(), 1);
@@ -1162,7 +1162,7 @@ TEST_F(UkmServiceTest, LogsUploadedOnlyWhenHavingData) {
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
   EXPECT_EQ(GetPersistedLogCount(), 2);
 
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   TestEvent1(id).Record(&service);
   // Do not keep the source in the recorder after the current log.
   recorder.MarkSourceForDeletion(id);
@@ -1209,8 +1209,8 @@ TEST_F(UkmServiceTest, RecordRedirectedUrl) {
 
   SourceId id = GetAllowlistedSourceId(0);
   UkmSource::NavigationData navigation_data;
-  navigation_data.urls = {GURL("https://google.com/initial"),
-                          GURL("https://google.com/final")};
+  navigation_data.urls = {GURL("https://9oo91e.qjz9zk/initial"),
+                          GURL("https://9oo91e.qjz9zk/final")};
   recorder.RecordNavigation(id, navigation_data);
 
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
@@ -1221,9 +1221,9 @@ TEST_F(UkmServiceTest, RecordRedirectedUrl) {
   const Source& proto_source = proto_report.sources(0);
 
   EXPECT_EQ(id, proto_source.id());
-  EXPECT_EQ(GURL("https://google.com/initial").spec(),
+  EXPECT_EQ(GURL("https://9oo91e.qjz9zk/initial").spec(),
             proto_source.urls(0).url());
-  EXPECT_EQ(GURL("https://google.com/final").spec(),
+  EXPECT_EQ(GURL("https://9oo91e.qjz9zk/final").spec(),
             proto_source.urls(1).url());
 }
 
@@ -1239,7 +1239,7 @@ TEST_F(UkmServiceTest, RecordSessionId) {
   service.EnableReporting();
 
   auto id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
 
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
   EXPECT_EQ(1, GetPersistedLogCount());
@@ -1263,7 +1263,7 @@ TEST_F(UkmServiceTest, SourceSize) {
   // Add a large number of sources, more than the hardcoded max.
   for (int i = 0; i < 1000; ++i) {
     auto id = GetAllowlistedSourceId(i);
-    recorder.UpdateSourceURL(id, GURL("https://google.com/foobar"));
+    recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar"));
   }
 
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
@@ -1285,7 +1285,7 @@ TEST_F(UkmServiceTest, PurgeMidUpload) {
   service.EnableReporting();
 
   auto id = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id, GURL("https://google.com/foobar1"));
+  recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar1"));
   // Should init, generate a log, and start an upload.
   task_runner_->RunPendingTasks();
   EXPECT_TRUE(client_.uploader()->is_uploading());
@@ -1324,7 +1324,7 @@ TEST_F(UkmServiceTest, SourceURLLength) {
 }
 
 TEST_F(UkmServiceTest, UnreferencedNonAllowlistedSources) {
-  const GURL kURL("https://google.com/foobar");
+  const GURL kURL("https://9oo91e.qjz9zk/foobar");
 
   ClearPrefs();
   UkmService service(&prefs_, &client_,
@@ -1406,15 +1406,15 @@ TEST_F(UkmServiceTest, UnreferencedNonAllowlistedSources) {
 
 TEST_F(UkmServiceTest, NonAllowlistedUrls) {
   // URL to be manually allowlisted using allowlisted source type.
-  const GURL kURL("https://google.com/foobar");
+  const GURL kURL("https://9oo91e.qjz9zk/foobar");
   struct {
     GURL url;
     bool expect_in_report;
   } test_cases[] = {
-      {GURL("https://google.com/foobar"), true},
+      {GURL("https://9oo91e.qjz9zk/foobar"), true},
       // For origin-only URLs, only the origin needs to be matched.
-      {GURL("https://google.com"), true},
-      {GURL("https://google.com/foobar2"), false},
+      {GURL("https://9oo91e.qjz9zk"), true},
+      {GURL("https://9oo91e.qjz9zk/foobar2"), false},
       {GURL("https://other.com"), false},
   };
 
@@ -1513,7 +1513,7 @@ TEST_F(UkmServiceTest, AllowlistIdType) {
         1, static_cast<SourceIdType>(type.first));
     ASSERT_EQ(GetSourceIdType(id), type.first);
 
-    recorder.UpdateSourceURL(id, GURL("https://google.com/foobar1"));
+    recorder.UpdateSourceURL(id, GURL("https://9oo91e.qjz9zk/foobar1"));
 
     TestEvent1(id).Record(&service);
 
@@ -1524,7 +1524,7 @@ TEST_F(UkmServiceTest, AllowlistIdType) {
     if (type.second) {
       // Verify we've added one source.
       EXPECT_EQ(1, proto_report.sources_size());
-      EXPECT_EQ(GURL("https://google.com/foobar1").spec(),
+      EXPECT_EQ(GURL("https://9oo91e.qjz9zk/foobar1").spec(),
                 proto_report.sources(0).urls(0).url());
     } else {
       // No source added when id is not allowlisted type.
@@ -1838,7 +1838,7 @@ TEST_F(UkmServiceTest, PurgeNonCarriedOverSources) {
 }
 
 TEST_F(UkmServiceTest, PruneOldSources) {
-  const GURL kURL("https://google.com/foobar");
+  const GURL kURL("https://9oo91e.qjz9zk/foobar");
 
   // Set the 'MaxKeptSources' value to 3 so it is easier to test.
   ScopedUkmFeatureParams params({{"MaxKeptSources", "3"}});
@@ -1982,7 +1982,7 @@ TEST_F(UkmServiceTest, WebDXFeatures) {
   // Record some web features data, create a report, and verify that the data in
   // it matches what was recorded.
   auto id0 = GetAllowlistedSourceId(0);
-  recorder.UpdateSourceURL(id0, GURL("https://google.com/foobar0"));
+  recorder.UpdateSourceURL(id0, GURL("https://9oo91e.qjz9zk/foobar0"));
   recorder.RecordWebDXFeatures(id0, {kWebDXFeature1},
                                kWebDXFeatureNumberOfFeaturesForTesting);
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
@@ -1997,7 +1997,7 @@ TEST_F(UkmServiceTest, WebDXFeatures) {
   // data in it matches what was recorded. The web features data from the
   // previous report should not appear.
   auto id1 = GetAllowlistedSourceId(1);
-  recorder.UpdateSourceURL(id1, GURL("https://google.com/foobar1"));
+  recorder.UpdateSourceURL(id1, GURL("https://9oo91e.qjz9zk/foobar1"));
   recorder.RecordWebDXFeatures(id1, {kWebDXFeature1, kWebDXFeature3},
                                kWebDXFeatureNumberOfFeaturesForTesting);
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
@@ -2012,7 +2012,7 @@ TEST_F(UkmServiceTest, WebDXFeatures) {
   // contains no web features data, as the data from the previous reports should
   // not appear.
   auto id2 = GetAllowlistedSourceId(2);
-  recorder.UpdateSourceURL(id2, GURL("https://google.com/foobar2"));
+  recorder.UpdateSourceURL(id2, GURL("https://9oo91e.qjz9zk/foobar2"));
   service.Flush(metrics::MetricsLogsEventManager::CreateReason::kUnknown);
   ASSERT_EQ(GetPersistedLogCount(), 3);
   proto_report = GetPersistedReport();
@@ -2022,7 +2022,7 @@ TEST_F(UkmServiceTest, WebDXFeatures) {
   // a report. Nothing should be created, and all the previous logs should also
   // be gone.
   auto id3 = GetAllowlistedSourceId(3);
-  recorder.UpdateSourceURL(id3, GURL("https://google.com/foobar3"));
+  recorder.UpdateSourceURL(id3, GURL("https://9oo91e.qjz9zk/foobar3"));
   recorder.RecordWebDXFeatures(id3, {kWebDXFeature3},
                                kWebDXFeatureNumberOfFeaturesForTesting);
   service.Purge();
@@ -2069,8 +2069,8 @@ class UkmServiceTestWithIndependentAppKM
 }  // namespace
 
 TEST_P(UkmServiceTestWithIndependentAppKM, RejectWhenNotConsented) {
-  const GURL kURL("https://google.com/foobar");
-  const GURL kAppURL("app://google.com/foobar");
+  const GURL kURL("https://9oo91e.qjz9zk/foobar");
+  const GURL kAppURL("app://9oo91e.qjz9zk/foobar");
 
   // Setup test constants from param.
   const auto consent = GetParam();
@@ -2161,8 +2161,8 @@ class UkmServiceTestWithIndependentAppKMFullConsent
 }  // namespace
 
 TEST_P(UkmServiceTestWithIndependentAppKMFullConsent, VerifyAllAndNoneConsent) {
-  const GURL kURL("https://google.com/foobar");
-  const GURL kAppURL("app://google.com/foobar");
+  const GURL kURL("https://9oo91e.qjz9zk/foobar");
+  const GURL kAppURL("app://9oo91e.qjz9zk/foobar");
   const int kExpectedResultWithConsent = 5;
 
   // Setup test constants from param.

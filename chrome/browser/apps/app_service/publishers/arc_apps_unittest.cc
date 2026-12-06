@@ -384,7 +384,7 @@ TEST_F(ArcAppsPublisherTest, SetSupportedLinksAllowsUserChanges) {
 
 // Verifies that the Play Store app can be set as preferred by the system.
 TEST_F(ArcAppsPublisherTest, SetSupportedLinksAllowsPlayStoreDefault) {
-  constexpr char kTestAuthority[] = "play.google.com";
+  constexpr char kTestAuthority[] = "play.9oo91e.qjz9zk";
 
   std::vector<arc::mojom::AppInfoPtr> apps;
   apps.push_back(arc::mojom::AppInfo::New("Play Store", arc::kPlayStorePackage,
@@ -401,7 +401,7 @@ TEST_F(ArcAppsPublisherTest, SetSupportedLinksAllowsPlayStoreDefault) {
       arc::mojom::SupportedLinkChangeSource::kArcSystem);
 
   ASSERT_EQ(arc::kPlayStoreAppId, preferred_apps().FindPreferredAppForUrl(
-                                      GURL("https://play.google.com/foo")));
+                                      GURL("https://play.9oo91e.qjz9zk/foo")));
 }
 
 // Verifies that disabling OS settings by SystemFeaturesDisableList policy will
@@ -557,7 +557,7 @@ TEST_F(ArcAppsPublisherManagedProfileTest, SetSupportedLinksDisabledByPolicy) {
 
 TEST_F(ArcAppsPublisherManagedProfileTest,
        SetSupportedLinksIgnoresWorkspaceInstall) {
-  constexpr char kTestAuthority[] = "drive.google.com";
+  constexpr char kTestAuthority[] = "drive.9oo91e.qjz9zk";
   std::string package_name = "com.google.android.apps.docs";
   std::string activity_name = base::StrCat({package_name, ".MainActivity"});
   std::string app_id = ArcAppListPrefs::GetAppId(package_name, activity_name);
@@ -579,12 +579,12 @@ TEST_F(ArcAppsPublisherManagedProfileTest,
       arc::mojom::SupportedLinkChangeSource::kArcSystem);
 
   ASSERT_EQ(std::nullopt, preferred_apps().FindPreferredAppForUrl(
-                              GURL("https://drive.google.com/foo")));
+                              GURL("https://drive.9oo91e.qjz9zk/foo")));
 }
 
 TEST_F(ArcAppsPublisherManagedProfileTest,
        SetSupportedLinksAllowsWorkspaceUserChange) {
-  constexpr char kTestAuthority[] = "docs.google.com";
+  constexpr char kTestAuthority[] = "docs.9oo91e.qjz9zk";
   std::string package_name = "com.google.android.apps.docs.editor.docs";
   std::string activity_name = base::StrCat({package_name, ".MainActivity"});
   std::string app_id = ArcAppListPrefs::GetAppId(package_name, activity_name);
@@ -603,13 +603,13 @@ TEST_F(ArcAppsPublisherManagedProfileTest,
       arc::mojom::SupportedLinkChangeSource::kUserPreference);
 
   ASSERT_EQ(app_id, preferred_apps().FindPreferredAppForUrl(
-                        GURL("https://docs.google.com/document/")));
+                        GURL("https://docs.9oo91e.qjz9zk/document/")));
 }
 
 TEST_F(ArcAppsPublisherManagedProfileTest,
        SetSupportedLinksAllowsWorkspaceUpdate) {
-  constexpr char kDriveAuthority[] = "drive.google.com";
-  constexpr char kDocsAuthority[] = "docs.google.com";
+  constexpr char kDriveAuthority[] = "drive.9oo91e.qjz9zk";
+  constexpr char kDocsAuthority[] = "docs.9oo91e.qjz9zk";
   std::string package_name = "com.google.android.apps.docs";
   std::string activity_name = base::StrCat({package_name, ".MainActivity"});
   std::string app_id = ArcAppListPrefs::GetAppId(package_name, activity_name);
@@ -625,7 +625,7 @@ TEST_F(ArcAppsPublisherManagedProfileTest,
   apps::AppServiceProxyFactory::GetForProfile(profile())
       ->SetSupportedLinksPreference(app_id);
   ASSERT_EQ(app_id, preferred_apps().FindPreferredAppForUrl(
-                        GURL("https://drive.google.com/foo")));
+                        GURL("https://drive.9oo91e.qjz9zk/foo")));
 
   // Simulate the app being updated to add a new intent filter.
   intent_helper()->OnIntentFiltersUpdatedForPackage(
@@ -637,7 +637,7 @@ TEST_F(ArcAppsPublisherManagedProfileTest,
 
   // Verify that the new intent filter is also marked as preferred.
   ASSERT_EQ(app_id, preferred_apps().FindPreferredAppForUrl(
-                        GURL("https://docs.google.com/document")));
+                        GURL("https://docs.9oo91e.qjz9zk/document")));
 }
 
 // Verifies that ARC permissions are published to App Service correctly.

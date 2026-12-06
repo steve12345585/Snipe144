@@ -31,7 +31,7 @@ namespace {
 using ::testing::_;
 
 AccountId GetChildAccountId() {
-  return AccountId::FromUserEmail("child@gmail.com");
+  return AccountId::FromUserEmail("child@9ma1l.qjz9zk");
 }
 
 class ParentAccessControllerImplTest : public LoginTestBase {

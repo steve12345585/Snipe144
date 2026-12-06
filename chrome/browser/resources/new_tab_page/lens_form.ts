@@ -11,14 +11,14 @@ import {getCss} from './lens_form.css.js';
 import {getHtml} from './lens_form.html.js';
 
 /** Lens service endpoint for the Upload by File action. */
-const SCOTTY_UPLOAD_FILE_ACTION: string = 'https://lens.google.com/upload';
-const DIRECT_UPLOAD_FILE_ACTION: string = 'https://lens.google.com/v3/upload';
+const SCOTTY_UPLOAD_FILE_ACTION: string = 'https://lens.9oo91e.qjz9zk/upload';
+const DIRECT_UPLOAD_FILE_ACTION: string = 'https://lens.9oo91e.qjz9zk/v3/upload';
 
 /** Entrypoint for the upload by file action. */
 const UPLOAD_FILE_ENTRYPOINT: string = 'cntpubb';
 
 /** Lens service endpoint for the Upload by URL action. */
-const UPLOAD_BY_URL_ACTION: string = 'https://lens.google.com/uploadbyurl';
+const UPLOAD_BY_URL_ACTION: string = 'https://lens.9oo91e.qjz9zk/uploadbyurl';
 
 /** Entrypoint for the upload by url action. */
 const UPLOAD_URL_ENTRYPOINT: string = 'cntpubu';

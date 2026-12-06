@@ -56,7 +56,7 @@ class CONTENT_EXPORT BluetoothDelegate {
 
   // Based on the pairing kinds defined by Windows but it also applies to any
   // platform on which we support manual pairing through |PairingDelegate| Ref:
-  // https://docs.microsoft.com/en-us/uwp/api/windows.devices.enumeration.devicepairingkinds?view=winrt-22621
+  // https://docs.m1cr050ft.qjz9zk/en-us/uwp/api/windows.devices.enumeration.devicepairingkinds?view=winrt-22621
   enum class PairingKind {
     kConfirmOnly,
     kConfirmPinMatch,

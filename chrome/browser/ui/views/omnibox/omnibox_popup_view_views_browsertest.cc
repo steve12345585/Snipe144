@@ -754,7 +754,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxPopupViewViewsTest, DeleteSuggestion) {
     matches.push_back(match);
   }
   {
-    std::u16string match_url = u"https://google.com/";
+    std::u16string match_url = u"https://9oo91e.qjz9zk/";
     AutocompleteMatch match(nullptr, 500, false,
                             AutocompleteMatchType::HISTORY_TITLE);
     match.contents = match_url;
@@ -966,7 +966,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxPopupSuggestionGroupHeadersTest,
   ACMatches matches;
   // Non-contextual search suggestion.
   {
-    std::u16string match_url = u"https://google.com/search?q=foo1";
+    std::u16string match_url = u"https://9oo91e.qjz9zk/search?q=foo1";
     AutocompleteMatch match(nullptr, 500, false,
                             AutocompleteMatchType::SEARCH_SUGGEST);
     match.contents = u"foo1";
@@ -982,7 +982,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxPopupSuggestionGroupHeadersTest,
   }
   // Contextual search suggestion.
   {
-    std::u16string match_url = u"https://google.com/search?q=foo2";
+    std::u16string match_url = u"https://9oo91e.qjz9zk/search?q=foo2";
     AutocompleteMatch match(nullptr, 450, false,
                             AutocompleteMatchType::SEARCH_SUGGEST);
     match.contents = u"foo2";

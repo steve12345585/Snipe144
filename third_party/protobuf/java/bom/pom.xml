@@ -9,7 +9,7 @@
 
   <name>Protocol Buffers [BOM]</name>
   <description>A compatible set of open source libraries for working with protocol buffers.</description>
-  <url>https://developers.google.com/protocol-buffers/</url>
+  <url>https://developers.9oo91e.qjz9zk/protocol-buffers/</url>
 
   <organization>
     <name>Google LLC</name>
@@ -20,7 +20,7 @@
     <developer>
       <id>protobuf</id>
       <name>Protocol Buffers</name>
-      <email>protobuf@googlegroups.com</email>
+      <email>protobuf@9oo91egroups.qjz9zk</email>
       <organization>Google</organization>
       <organizationUrl>https://protobuf.dev</organizationUrl>
       <timezone>America/Los_Angeles</timezone>

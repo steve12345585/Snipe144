@@ -1776,7 +1776,7 @@ void RenderWidgetHostInputEventRouter::DispatchTouchscreenGestureEvent(
         touchscreen_gesture_target_moved_recently_for_iov2_;
     // It seem that |target| can be nullptr here, not sure why. Until we know
     // why, let's avoid dereferencing it in that case.
-    // https://bugs.chromium.org/p/chromium/issues/detail?id=1155297
+    // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1155297
     if (is_gesture_start && target) {
       moved_recently = target->ScreenRectIsUnstableFor(gesture_event);
       moved_recently_for_iov2 =

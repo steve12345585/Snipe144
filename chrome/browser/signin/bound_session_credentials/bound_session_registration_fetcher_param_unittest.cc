@@ -36,7 +36,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AllInvalid) {
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, AllValid) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader(
@@ -51,19 +51,19 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AllValid) {
   ASSERT_EQ(maybe_params.size(), 1U);
   const BoundSessionRegistrationFetcherParam& params = maybe_params[0];
   EXPECT_EQ(params.registration_endpoint(),
-            GURL("https://www.google.com/startsession"));
+            GURL("https://www.9oo91e.qjz9zk/startsession"));
   EXPECT_THAT(params.supported_algos(),
               ElementsAre(ECDSA_SHA256, RSA_PKCS1_SHA256));
   EXPECT_EQ(params.challenge(), kChallenge);
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidFullUrl) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader(
               "Sec-Session-Google-Registration-List",
-              "(ES256 RS256);path=\"https://accounts.google.com/startsession\";"
+              "(ES256 RS256);path=\"https://accounts.9oo91e.qjz9zk/startsession\";"
               "challenge=\"Y2hhbGxlbmdl\"")
           .Build();
 
@@ -74,14 +74,14 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidFullUrl) {
   ASSERT_EQ(maybe_params.size(), 1U);
   const BoundSessionRegistrationFetcherParam& params = maybe_params[0];
   EXPECT_EQ(params.registration_endpoint(),
-            GURL("https://accounts.google.com/startsession"));
+            GURL("https://accounts.9oo91e.qjz9zk/startsession"));
   EXPECT_THAT(params.supported_algos(),
               ElementsAre(ECDSA_SHA256, RSA_PKCS1_SHA256));
   EXPECT_EQ(params.challenge(), kChallenge);
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidFullDifferentUrl) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader("Sec-Session-Google-Registration-List",
@@ -97,7 +97,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidFullDifferentUrl) {
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidEmptyRegistration) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader("Sec-Session-Google-Registration-List",
@@ -111,14 +111,14 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidEmptyRegistration) {
   ASSERT_EQ(maybe_params.size(), 1U);
   const BoundSessionRegistrationFetcherParam& params = maybe_params[0];
   EXPECT_EQ(params.registration_endpoint(),
-            GURL("https://www.google.com/registration"));
+            GURL("https://www.9oo91e.qjz9zk/registration"));
   EXPECT_THAT(params.supported_algos(),
               ElementsAre(ECDSA_SHA256, RSA_PKCS1_SHA256));
   EXPECT_EQ(params.challenge(), kChallenge);
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidSwapAlgo) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader(
@@ -133,14 +133,14 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidSwapAlgo) {
   ASSERT_EQ(maybe_params.size(), 1U);
   const BoundSessionRegistrationFetcherParam& params = maybe_params[0];
   EXPECT_EQ(params.registration_endpoint(),
-            GURL("https://www.google.com/startsession"));
+            GURL("https://www.9oo91e.qjz9zk/startsession"));
   EXPECT_THAT(params.supported_algos(),
               ElementsAre(RSA_PKCS1_SHA256, ECDSA_SHA256));
   EXPECT_EQ(params.challenge(), kChallenge);
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidOneAlgo) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader("Sec-Session-Google-Registration-List",
@@ -154,13 +154,13 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidOneAlgo) {
   ASSERT_EQ(maybe_params.size(), 1U);
   const BoundSessionRegistrationFetcherParam& params = maybe_params[0];
   EXPECT_EQ(params.registration_endpoint(),
-            GURL("https://www.google.com/startsession"));
+            GURL("https://www.9oo91e.qjz9zk/startsession"));
   EXPECT_THAT(params.supported_algos(), ElementsAre(RSA_PKCS1_SHA256));
   EXPECT_EQ(params.challenge(), kChallenge);
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidUnrecognizedAlgo) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader(
@@ -175,13 +175,13 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AllValidUnrecognizedAlgo) {
   ASSERT_EQ(maybe_params.size(), 1U);
   const BoundSessionRegistrationFetcherParam& params = maybe_params[0];
   EXPECT_EQ(params.registration_endpoint(),
-            GURL("https://www.google.com/startsession"));
+            GURL("https://www.9oo91e.qjz9zk/startsession"));
   EXPECT_THAT(params.supported_algos(), ElementsAre(RSA_PKCS1_SHA256));
   EXPECT_EQ(params.challenge(), kChallenge);
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, WsbetaIsIgnored) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   std::vector<scoped_refptr<net::HttpResponseHeaders>> test_cases = {
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader("Sec-Session-Google-Registration-List",
@@ -214,7 +214,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, WsbetaIsIgnored) {
     ASSERT_EQ(maybe_params.size(), 1U);
     const BoundSessionRegistrationFetcherParam& param = maybe_params[0];
     EXPECT_EQ(param.registration_endpoint(),
-              GURL("https://www.google.com/startsession"));
+              GURL("https://www.9oo91e.qjz9zk/startsession"));
     EXPECT_THAT(param.supported_algos(),
                 ElementsAre(ECDSA_SHA256, RSA_PKCS1_SHA256));
     EXPECT_EQ(param.challenge(), kChallenge);
@@ -222,7 +222,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, WsbetaIsIgnored) {
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, MultipleValidRegistrations) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   std::vector<scoped_refptr<net::HttpResponseHeaders>> test_cases = {
       // Two sessions in one header.
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
@@ -251,20 +251,20 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, MultipleValidRegistrations) {
     ASSERT_EQ(maybe_params.size(), 2U);
     const BoundSessionRegistrationFetcherParam& params = maybe_params[0];
     EXPECT_EQ(params.registration_endpoint(),
-              GURL("https://www.google.com/startsession"));
+              GURL("https://www.9oo91e.qjz9zk/startsession"));
     EXPECT_THAT(params.supported_algos(),
                 ElementsAre(ECDSA_SHA256, RSA_PKCS1_SHA256));
     EXPECT_EQ(params.challenge(), kChallenge);
     const BoundSessionRegistrationFetcherParam& params2 = maybe_params[1];
     EXPECT_EQ(params2.registration_endpoint(),
-              GURL("https://www.google.com/startsession2"));
+              GURL("https://www.9oo91e.qjz9zk/startsession2"));
     EXPECT_THAT(params2.supported_algos(), ElementsAre(ECDSA_SHA256));
     EXPECT_EQ(params2.challenge(), kChallenge2);
   }
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, ValidAndInvalid) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   std::vector<scoped_refptr<net::HttpResponseHeaders>> test_cases = {
       // Two sessions in one header.
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
@@ -292,7 +292,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, ValidAndInvalid) {
     ASSERT_EQ(maybe_params.size(), 1U);
     const BoundSessionRegistrationFetcherParam& params = maybe_params[0];
     EXPECT_EQ(params.registration_endpoint(),
-              GURL("https://www.google.com/startsession2"));
+              GURL("https://www.9oo91e.qjz9zk/startsession2"));
     EXPECT_THAT(params.supported_algos(), ElementsAre(ECDSA_SHA256));
     EXPECT_EQ(params.challenge(), kChallenge2);
   }
@@ -301,7 +301,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, ValidAndInvalid) {
 
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, MissingHeader) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto response_headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200").Build();
   // Note: not adding the right header, causing an empty vector to be returned.
@@ -327,7 +327,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, MissingUrl) {
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, MissingAlgo) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader("Sec-Session-Google-Registration-List",
@@ -341,7 +341,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, MissingAlgo) {
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, AbsentRegistration) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader("Sec-Session-Google-Registration-List",
@@ -354,7 +354,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, AbsentRegistration) {
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, MissingChallenge) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   auto headers =
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")
           .AddHeader("Sec-Session-Google-Registration-List",
@@ -367,7 +367,7 @@ TEST_F(BoundSessionRegistrationFetcherParamTest, MissingChallenge) {
 }
 
 TEST_F(BoundSessionRegistrationFetcherParamTest, InvalidChallenge) {
-  GURL registration_request = GURL("https://www.google.com/registration");
+  GURL registration_request = GURL("https://www.9oo91e.qjz9zk/registration");
   std::vector<scoped_refptr<net::HttpResponseHeaders>> test_cases = {
       // Non UTF-8 characters.
       net::HttpResponseHeaders::Builder(net::HttpVersion(1, 1), "200")

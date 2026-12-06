@@ -229,7 +229,7 @@ def perf_builder_details_from_build_properties(
     revision = ""
   # TODO(crbug.com/318738818): Replace the url template with a more generic one
   # that works for chromium and chrome builders.
-  result_url = "https://ci.chromium.org/ui/p/chrome/builders/ci/{}/{}".format(
+  result_url = "https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/{}/{}".format(
       properties["buildername"], properties["buildnumber"])
   return PerfBuilderDetails(
       bot=configuration_name,

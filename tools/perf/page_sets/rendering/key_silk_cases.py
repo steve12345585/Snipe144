@@ -376,7 +376,7 @@ class GwsGoogleExpansion(GwsExpansionPage):
   """ Why: Animating height of a complex content card is common. """
 
   BASE_NAME = 'gws_google_expansion'
-  URL = 'http://www.google.com/#q=google'
+  URL = 'http://www.9oo91e.qjz9zk/#q=google'
 
   def RunNavigateSteps(self, action_runner):
     self.NavigateWait(action_runner)
@@ -388,7 +388,7 @@ class GwsBoogieExpansion(GwsExpansionPage):
   """ Why: Same case as Google expansion but text-heavy rather than image. """
 
   BASE_NAME = 'gws_boogie_expansion'
-  URL = 'https://www.google.com/search?hl=en&q=define%3Aboogie'
+  URL = 'https://www.9oo91e.qjz9zk/search?hl=en&q=define%3Aboogie'
 
   def RunNavigateSteps(self, action_runner):
     self.NavigateWait(action_runner)
@@ -398,7 +398,7 @@ class GwsBoogieExpansion(GwsExpansionPage):
 class Page22(KeySilkPage):
 
   BASE_NAME = 'basic_stream'
-  URL = 'http://plus.google.com/app/basic/stream'
+  URL = 'http://plus.9oo91e.qjz9zk/app/basic/stream'
 
   def RunNavigateSteps(self, action_runner):
     super(Page22, self).RunNavigateSteps(action_runner)
@@ -440,7 +440,7 @@ class Page24(KeySilkPage):
   """
 
   BASE_NAME = 'google_news_ios'
-  URL = 'http://mobile-news.sandbox.google.com/news/pt0?scroll'
+  URL = 'http://mobile-news.sandbox.9oo91e.qjz9zk/news/pt0?scroll'
 
   def RunNavigateSteps(self, action_runner):
     super(Page24, self).RunNavigateSteps(action_runner)
@@ -459,7 +459,7 @@ class Page24(KeySilkPage):
 class Page25(KeySilkPage):
 
   BASE_NAME = 'mobile_news_sandbox'
-  URL = 'http://mobile-news.sandbox.google.com/news/pt0?swipe'
+  URL = 'http://mobile-news.sandbox.9oo91e.qjz9zk/news/pt0?swipe'
 
   def RunNavigateSteps(self, action_runner):
     super(Page25, self).RunNavigateSteps(action_runner)

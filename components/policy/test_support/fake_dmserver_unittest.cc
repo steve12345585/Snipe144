@@ -74,7 +74,7 @@ constexpr std::string_view kPolicyBlobForExternalPolicy =
     R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com",
+      "policy_user" : "tast-user@managedch40me.qjz9zk",
       "external_policies": [
         {
           "entity_id": "ibdnofdagboejmpijdiknapcihkomkki",
@@ -185,7 +185,7 @@ TEST_F(FakeDMServerTest, HandleRegisterRequestSucceeds) {
   ASSERT_TRUE(base::WriteFile(policy_blob_path_, R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com"
+      "policy_user" : "tast-user@managedch40me.qjz9zk"
     }
   )"));
 
@@ -202,7 +202,7 @@ TEST_F(FakeDMServerTest, HandleRegisterRequestSucceeds) {
   EXPECT_EQ(clients[0].device_id, "fake_device_id");
   EXPECT_FALSE(clients[0].device_token.empty());
   EXPECT_FALSE(clients[0].machine_name.empty());
-  EXPECT_EQ(clients[0].username.value(), "tast-user@managedchrome.com");
+  EXPECT_EQ(clients[0].username.value(), "tast-user@managedch40me.qjz9zk");
   ASSERT_EQ(clients[0].allowed_policy_types.size(), 1u);
   EXPECT_EQ(*clients[0].allowed_policy_types.begin(),
             policy::dm_protocol::GetChromeUserPolicyType());
@@ -230,7 +230,7 @@ TEST_F(FakeDMServerTest, HandleRegisterRequestSucceeds) {
   EXPECT_FALSE(machine_name->empty());
   const std::string* username = client_dict->FindString("username");
   ASSERT_TRUE(username);
-  EXPECT_EQ(*username, "tast-user@managedchrome.com");
+  EXPECT_EQ(*username, "tast-user@managedch40me.qjz9zk");
 
   const base::Value::List* allowed_policy_types =
       client_dict->FindList("allowed_policy_types");
@@ -325,7 +325,7 @@ TEST_F(FakeDMServerTest, GetClientFromValueWithoutStateKeyListFails) {
         "device_id" : "fake_device_id",
         "device_token" : "fake_device_token",
         "machine_name" : "fake_machine_name",
-        "username" : "tast-user@managedchrome.com",
+        "username" : "tast-user@managedch40me.qjz9zk",
         "allowed_policy_types" : [ "google/chromeos/user" ]
       }
     }
@@ -348,7 +348,7 @@ TEST_F(FakeDMServerTest, GetClientFromValueWithNonStringStateKeysFails) {
         "device_id" : "fake_device_id",
         "device_token" : "fake_device_token",
         "machine_name" : "fake_machine_name",
-        "username" : "tast-user@managedchrome.com",
+        "username" : "tast-user@managedch40me.qjz9zk",
         "state_keys" : [ 7 ],
         "allowed_policy_types" : [ "google/chromeos/user" ]
       }
@@ -372,7 +372,7 @@ TEST_F(FakeDMServerTest, GetClientFromValueWithNonStringPolicyTypesFails) {
         "device_id" : "fake_device_id",
         "device_token" : "fake_device_token",
         "machine_name" : "fake_machine_name",
-        "username" : "tast-user@managedchrome.com",
+        "username" : "tast-user@managedch40me.qjz9zk",
         "state_keys" : [ "fake_state_key" ],
         "allowed_policy_types" : [ 7 ]
       }
@@ -395,7 +395,7 @@ TEST_F(FakeDMServerTest, HandlePolicyRequestSucceeds) {
       R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com",
+      "policy_user" : "tast-user@managedch40me.qjz9zk",
       "policies" : [
         {
           "policy_type" : "google/chromeos/user", "value" : "uhMCEAE="
@@ -404,7 +404,7 @@ TEST_F(FakeDMServerTest, HandlePolicyRequestSucceeds) {
           "value" : "qgFSCikSJWRlZmF1bHRNZ3NTZXRCeVRhc3RAbWFuYWdlZGNocm9tZS5jb)"
       R"(20YABIlZGVmYXVsdE1nc1NldEJ5VGFzdEBtYW5hZ2VkY2hyb21lLmNvbQ=="
         }, {
-          "entity_id" : "accountid@managedchrome.com",
+          "entity_id" : "accountid@managedch40me.qjz9zk",
           "policy_type" : "google/chromeos/publicaccount",
           "value" : "ojCsARKpAXsiaGFzaCI6IjdhMDUyYzVlNGYyM2MxNTk2NjgxNDhkZjJhM)"
       R"(2MyMDJiZWQ0ZDY1NzQ5Y2FiNWVjZDBmYTdkYjIxMWMxMmEzYjgiLCJ1cmwiOiJodHRwcz)"
@@ -436,7 +436,7 @@ TEST_F(FakeDMServerTest, HandlePolicyRequestSucceeds) {
         "device_id" : "fake_device_id",
         "device_token" : "fake_device_token",
         "machine_name" : "fake_machine_name",
-        "username" : "tast-user@managedchrome.com",
+        "username" : "tast-user@managedch40me.qjz9zk",
         "state_keys" : [ "fake_state_key" ],
         "allowed_policy_types" : [ "google/chrome/extension",
         "google/chromeos/user" ]
@@ -464,7 +464,7 @@ TEST_F(FakeDMServerTest, HandlePolicyRequestSucceeds) {
 
   std::string publicaccount_policy_payload =
       fake_dmserver.policy_storage()->GetPolicyPayload(
-          "google/chromeos/publicaccount", "accountid@managedchrome.com");
+          "google/chromeos/publicaccount", "accountid@managedch40me.qjz9zk");
   std::string public_policy_output =
       base::Base64Encode(publicaccount_policy_payload);
   EXPECT_EQ(public_policy_output,
@@ -522,7 +522,7 @@ TEST_F(FakeDMServerTest, HandlePolicyRequestWithCustomErrorSucceeds) {
                               R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com",
+      "policy_user" : "tast-user@managedch40me.qjz9zk",
       "request_errors": { "policy": 500 },
       "policies" : [
         {
@@ -537,7 +537,7 @@ TEST_F(FakeDMServerTest, HandlePolicyRequestWithCustomErrorSucceeds) {
         "device_id" : "fake_device_id",
         "device_token" : "fake_device_token",
         "machine_name" : "fake_machine_name",
-        "username" : "tast-user@managedchrome.com",
+        "username" : "tast-user@managedch40me.qjz9zk",
         "state_keys" : [ "fake_state_key" ],
         "allowed_policy_types" : [ "google/chrome/extension",
         "google/chromeos/user" ]
@@ -563,7 +563,7 @@ TEST_F(FakeDMServerTest, HandleExternalPolicyRequestSucceeds) {
         "device_id" : "fake_device_id",
         "device_token" : "fake_device_token",
         "machine_name" : "fake_machine_name",
-        "username" : "tast-user@managedchrome.com",
+        "username" : "tast-user@managedch40me.qjz9zk",
         "state_keys" : [ "fake_state_key" ],
         "allowed_policy_types" : [ "google/chrome/extension",
         "google/chromeos/user" ]
@@ -662,7 +662,7 @@ TEST_F(FakeDMServerTest, ReadPolicyBlobFileWithNonIntRequestErrorFails) {
   ASSERT_TRUE(base::WriteFile(policy_blob_path_, R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com",
+      "policy_user" : "tast-user@managedch40me.qjz9zk",
       "request_errors": { "policy": "non int value" },
       "policies" : [
         {
@@ -687,7 +687,7 @@ TEST_F(FakeDMServerTest,
   ASSERT_TRUE(base::WriteFile(policy_blob_path_, R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com",
+      "policy_user" : "tast-user@managedch40me.qjz9zk",
       "allow_set_device_attributes": { "key": "non int value" },
       "policies" : [
         {
@@ -711,7 +711,7 @@ TEST_F(FakeDMServerTest, ReadPolicyBlobFileWithNonStringManagementDomainFails) {
   ASSERT_TRUE(base::WriteFile(policy_blob_path_, R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com",
+      "policy_user" : "tast-user@managedch40me.qjz9zk",
       "initial_enrollment_state":
       {
         "management_domain": 3,
@@ -740,7 +740,7 @@ TEST_F(FakeDMServerTest,
   ASSERT_TRUE(base::WriteFile(policy_blob_path_, R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com",
+      "policy_user" : "tast-user@managedch40me.qjz9zk",
       "initial_enrollment_state":
       {
         "management_domain": "domain",
@@ -768,7 +768,7 @@ TEST_F(FakeDMServerTest, ReadPolicyBlobFileWithNonIntCurrentKeyIndexFails) {
   ASSERT_TRUE(base::WriteFile(policy_blob_path_, R"(
     {
       "managed_users" : [ "*" ],
-      "policy_user" : "tast-user@managedchrome.com",
+      "policy_user" : "tast-user@managedch40me.qjz9zk",
       "current_key_index": "non int value",
       "policies" : [
         {

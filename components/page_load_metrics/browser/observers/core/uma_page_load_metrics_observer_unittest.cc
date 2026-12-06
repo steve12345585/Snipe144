@@ -37,8 +37,8 @@ using UserInteractionLatency = page_load_metrics::mojom::UserInteractionLatency;
 
 namespace {
 
-const char kDefaultTestUrl[] = "https://google.com";
-const char kDefaultTestUrlAnchor[] = "https://google.com#samepage";
+const char kDefaultTestUrl[] = "https://9oo91e.qjz9zk";
+const char kDefaultTestUrlAnchor[] = "https://9oo91e.qjz9zk#samepage";
 const char kDefaultTestUrl2[] = "https://whatever.com";
 
 const char kHistogramFirstContentfulPaintDataScheme[] =
@@ -749,7 +749,7 @@ TEST_P(UmaPageLoadMetricsObserverTest, LargestImageLoadingSmallerThanText) {
 
 TEST_P(UmaPageLoadMetricsObserverTest,
        LargestContentfulPaintAllFrames_OnlySubframeProvided) {
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
 
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -786,7 +786,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
 
 TEST_P(UmaPageLoadMetricsObserverTest,
        LargestContentfulPaintAllFrames_SubframeImageLoading) {
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
 
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -826,7 +826,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
 
 TEST_P(UmaPageLoadMetricsObserverTest,
        LargestContentfulPaintAllFrames_OnlyMainFrameProvided) {
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
 
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -865,7 +865,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
 // existing candidate if a larger candidate from subframe is provided.
 TEST_P(UmaPageLoadMetricsObserverTest,
        LargestContentfulPaintAllFrames_MergeFromFramesBySize_SubframeLarger) {
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
 
   // Create a main frame timing with a largest_image_paint that happens late.
   page_load_metrics::mojom::PageLoadTiming timing;
@@ -909,7 +909,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
 // existing candidate if a larger candidate from main frame is provided.
 TEST_P(UmaPageLoadMetricsObserverTest,
        LargestContentfulPaintAllFrames_MergeFromFramesBySize_MainFrameLarger) {
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
 
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -953,7 +953,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
 // the first one.
 TEST_P(UmaPageLoadMetricsObserverTest,
        LargestContentfulPaintAllFrames_SubframesCandidateOnlyGetLarger_Larger) {
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
 
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -999,7 +999,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
 TEST_P(
     UmaPageLoadMetricsObserverTest,
     LargestContentfulPaintAllFrames_SubframesCandidateOnlyGetLarger_Smaller) {
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
 
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -1220,7 +1220,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
        CrossSiteSubframeLargestContentfulPaint_SubframeLarger) {
   // Use the page having no subframes to record the passed LCP candidate.
   const char kNoSubFramesTestUrl[] = "https://example.com";
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
   // Create a main frame.
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -1260,7 +1260,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
        CrossSiteSubframeLargestContentfulPaint_SubframeSmaller) {
   // Use the page having no subframes to record the passed LCP candidate.
   const char kNoSubFramesTestUrl[] = "https://example.com";
-  const char kSubframeTestUrl[] = "https://google.com/subframe.html";
+  const char kSubframeTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
   // Create a main frame.
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -1303,7 +1303,7 @@ TEST_P(UmaPageLoadMetricsObserverTest,
   const char kNoSubFramesTestUrl[] = "https://example.com";
   const char kSameSiteSubFrameTestUrl[] =
       "https://same-site.example.com/subframe.html";
-  const char kCrossSiteSubFrameTestUrl[] = "https://google.com/subframe.html";
+  const char kCrossSiteSubFrameTestUrl[] = "https://9oo91e.qjz9zk/subframe.html";
   // Create a main frame.
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);

@@ -198,7 +198,7 @@ using LocaleMap = HashMap<AtomicString,
 
 static LocaleMap CreateLocaleFallbackMap() {
   // This data is from CLDR, compiled by AOSP.
-  // https://android.googlesource.com/platform/frameworks/base/+/master/core/jni/android_text_Hyphenator.cpp
+  // https://android.9oo91esource.qjz9zk/platform/frameworks/base/+/master/core/jni/android_text_Hyphenator.cpp
   struct LocaleFallback {
     const char* locale;
     HyphenatorLocaleData data;

@@ -274,7 +274,7 @@ TEST_F(ProcessSingletonPosixTest, CheckSocketFile) {
   VerifyFiles();
 }
 
-// TODO(james.su@gmail.com): port following tests to Windows.
+// TODO(james.su@9ma1l.qjz9zk): port following tests to Windows.
 // Test success case of NotifyOtherProcess().
 TEST_F(ProcessSingletonPosixTest, NotifyOtherProcessSuccess) {
   CreateProcessSingletonOnThread();

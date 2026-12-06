@@ -32,7 +32,7 @@ namespace {
 const int kTaxonomyVersionV2 = 2;
 
 const char kPageTopicsModelMetadataTypeUrl[] =
-    "type.googleapis.com/"
+    "type.9oo91eapis.qjz9zk/"
     "google.internal.chrome.optimizationguide.v1.PageTopicsModelMetadata";
 
 extern const int32_t kTopicsModelVersion = 2;
@@ -169,7 +169,7 @@ TEST_F(
 
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
   model_metadata.SerializeToString(any_metadata.mutable_value());
   SendModelToAnnotator(any_metadata);
 
@@ -197,7 +197,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest,
 
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
   model_metadata.SerializeToString(any_metadata.mutable_value());
   SendModelToAnnotator(any_metadata);
 
@@ -226,7 +226,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest,
 
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
   model_metadata.SerializeToString(any_metadata.mutable_value());
   SendModelToAnnotator(any_metadata);
 
@@ -254,7 +254,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest,
 
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
   model_metadata.SerializeToString(any_metadata.mutable_value());
   SendModelToAnnotator(any_metadata);
 
@@ -285,7 +285,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest, NoneCategoryBelowMinWeight) {
 
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
   model_metadata.SerializeToString(any_metadata.mutable_value());
   SendModelToAnnotator(any_metadata);
 
@@ -301,7 +301,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest, NoneCategoryBelowMinWeight) {
 
 TEST_F(BrowsingTopicsAnnotatorImplTest, HostPreprocessingV1) {
   std::vector<std::pair<std::string, std::string>> tests = {
-      {"www.chromium.org", "chromium org"},
+      {"www.ch40m1um.qjz9zk", "chromium org"},
       {"foo-bar.com", "foo bar com"},
       {"foo_bar.com", "foo bar com"},
       {"cats.co.uk", "cats co uk"},
@@ -335,7 +335,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest, HostPreprocessingV1) {
 
 TEST_F(BrowsingTopicsAnnotatorImplTest, HostPreprocessingV2) {
   std::vector<std::pair<std::string, std::string>> tests = {
-      {"www.chromium.org", "chromium org"},
+      {"www.ch40m1um.qjz9zk", "chromium org"},
       {"foo-bar.com", "foo bar com"},
       {"foo_bar.com", "foo bar com"},
       {"cats.co.uk", "cats co uk"},
@@ -390,7 +390,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest, HostPreprocessingV2) {
 
 TEST_F(BrowsingTopicsAnnotatorImplTest, PreprocessingNewVersion) {
   std::vector<std::pair<std::string, std::string>> tests = {
-      {"www.chromium.org", "chromium org"},
+      {"www.ch40m1um.qjz9zk", "chromium org"},
       {"foo-bar.com", "foo bar com"},
       {"foo_bar.com", "foo bar com"},
       {"cats.co.uk", "cats co uk"},
@@ -458,7 +458,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest,
 
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
   model_metadata.SerializeToString(any_metadata.mutable_value());
 
   SendModelToAnnotatorSkipWaiting(any_metadata);
@@ -482,7 +482,7 @@ TEST_F(BrowsingTopicsAnnotatorImplTest,
 
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
   model_metadata.SerializeToString(any_metadata.mutable_value());
 
   SendModelToAnnotatorSkipWaiting(any_metadata);
@@ -524,7 +524,7 @@ class BrowsingTopicsAnnotatorOverrideListTest
 
     optimization_guide::proto::Any any_metadata;
     any_metadata.set_type_url(
-        "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+        "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
     model_metadata.SerializeToString(any_metadata.mutable_value());
 
     base::FilePath source_root_dir;

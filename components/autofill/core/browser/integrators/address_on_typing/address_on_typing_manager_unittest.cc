@@ -121,7 +121,7 @@ TEST_F(AddressOnTypingManagerTest,
   // Now accept an `EMAIL_ADDRESS` suggestion, which should clear the strike
   // database for it.
   manager().OnDidShowAddressOnTyping(field_id, &autofill_field);
-  manager().OnDidAcceptAddressOnTyping(field_id, u"dory@gmail.com",
+  manager().OnDidAcceptAddressOnTyping(field_id, u"dory@9ma1l.qjz9zk",
                                        EMAIL_ADDRESS, kDefaultProfileGuid);
   EXPECT_EQ(
       test_api(manager()).GetAddressOnTypingFieldTypeStrikes(EMAIL_ADDRESS), 0);

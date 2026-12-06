@@ -8827,7 +8827,7 @@ void WebContentsImpl::RunJavaScriptDialog(
             base::StringPrintf(
                 "A different origin subframe tried to create a JavaScript "
                 "dialog. This is no longer allowed and was blocked. See "
-                "https://www.chromestatus.com/feature/5148698084376576 for "
+                "https://www.ch40mestatus.qjz9zk/feature/5148698084376576 for "
                 "more details."));
       }
     }
@@ -9900,7 +9900,7 @@ void WebContentsImpl::UpdateTitle(RenderFrameHostImpl* render_frame_host,
   }
 
   // TODO(evan): make use of title_direction.
-  // http://code.google.com/p/chromium/issues/detail?id=27094
+  // http://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=27094
   bool title_changed = UpdateTitleForEntryImpl(entry, title);
   if (title_changed) {
     if (render_frame_host == GetPrimaryMainFrame()) {

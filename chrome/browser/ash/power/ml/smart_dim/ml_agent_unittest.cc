@@ -103,7 +103,7 @@ UserActivityEvent::Features DefaultFeatures() {
   features.set_has_form_entry(false);
   features.set_source_id(123);  // not used.
   features.set_engagement_score(40);
-  features.set_tab_domain("//mail.google.com");
+  features.set_tab_domain("//mail.9oo91e.qjz9zk");
   return features;
 }
 

@@ -103,7 +103,7 @@ def ConvertCrateIdToGnLabel(crate_id: str) -> str:
     """ Converts a `crate_id` (e.g. "foo@1.2.3") into a GN label.
 
     See also
-    https://gn.googlesource.com/gn/+/main/docs/reference.md#labels
+    https://gn.9oo91esource.qjz9zk/gn/+/main/docs/reference.md#labels
 
     Example return value: `"//third_party/rust/foo/v1:lib"`
     """

@@ -295,8 +295,8 @@ TEST_F(CoralControllerTest, NoCrashOnRemovingChipByUser) {
 TEST_F(CoralControllerTest, RestoreSuppressionContext) {
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"Google", GURL("https://google.com/")},
-                       {"Youtube", GURL("https://youtube.com/")}},
+      CreateTestGroup({{"Google", GURL("https://9oo91e.qjz9zk/")},
+                       {"Youtube", GURL("https://y0u1ub3.qjz9zk/")}},
                       "Coral desk"));
   OverrideTestResponse(std::move(test_groups), CoralSource::kPostLogin);
 
@@ -316,9 +316,9 @@ TEST_F(CoralControllerTest, RestoreSuppressionContext) {
   const auto& request = BirchCoralProvider::Get()->GetCoralRequestForTest();
   EXPECT_EQ(request.suppression_context().size(), 2u);
   EXPECT_EQ(request.suppression_context()[0]->get_tab()->url,
-            GURL("https://google.com/"));
+            GURL("https://9oo91e.qjz9zk/"));
   EXPECT_EQ(request.suppression_context()[1]->get_tab()->url,
-            GURL("https://youtube.com/"));
+            GURL("https://y0u1ub3.qjz9zk/"));
 }
 
 // Tests that the grouping request contains the initial tab and app entities
@@ -326,8 +326,8 @@ TEST_F(CoralControllerTest, RestoreSuppressionContext) {
 TEST_F(CoralControllerTest, InSessionSuppressionContext) {
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"Google", GURL("https://google.com/")},
-                       {"Youtube", GURL("https://youtube.com/")}},
+      CreateTestGroup({{"Google", GURL("https://9oo91e.qjz9zk/")},
+                       {"Youtube", GURL("https://y0u1ub3.qjz9zk/")}},
                       "Coral desk"));
   OverrideTestResponse(std::move(test_groups), CoralSource::kInSession);
 
@@ -348,9 +348,9 @@ TEST_F(CoralControllerTest, InSessionSuppressionContext) {
   const auto& request = BirchCoralProvider::Get()->GetCoralRequestForTest();
   EXPECT_EQ(request.suppression_context().size(), 2u);
   EXPECT_EQ(request.suppression_context()[0]->get_tab()->url,
-            GURL("https://google.com/"));
+            GURL("https://9oo91e.qjz9zk/"));
   EXPECT_EQ(request.suppression_context()[1]->get_tab()->url,
-            GURL("https://youtube.com/"));
+            GURL("https://y0u1ub3.qjz9zk/"));
 }
 
 class CoralSavedGroupTest : public CoralControllerTest {
@@ -416,8 +416,8 @@ TEST_F(CoralSavedGroupTest, SaveBrowserInGroup) {
   // Prepare a coral response with two tabs.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"Google", GURL("https://google.com/")},
-                       {"Youtube", GURL("https://youtube.com/")}},
+      CreateTestGroup({{"Google", GURL("https://9oo91e.qjz9zk/")},
+                       {"Youtube", GURL("https://y0u1ub3.qjz9zk/")}},
                       "Coral desk"));
   OverrideTestResponse(std::move(test_groups));
 
@@ -443,8 +443,8 @@ TEST_F(CoralSavedGroupTest, SaveBrowserInGroup) {
   app_restore::BrowserExtraInfo browser_extra_info =
       app_restore_data->browser_extra_info;
   EXPECT_THAT(browser_extra_info.urls,
-              testing::ElementsAre(GURL("https://google.com/"),
-                                   GURL("https://youtube.com/")));
+              testing::ElementsAre(GURL("https://9oo91e.qjz9zk/"),
+                                   GURL("https://y0u1ub3.qjz9zk/")));
 }
 
 // Tests saving a group with an empty (invalid) title.
@@ -452,8 +452,8 @@ TEST_F(CoralSavedGroupTest, SaveEmptyTitleGroup) {
   // Prepare a coral group with an empty title.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"Google", GURL("https://google.com/")},
-                       {"Youtube", GURL("https://youtube.com/")}},
+      CreateTestGroup({{"Google", GURL("https://9oo91e.qjz9zk/")},
+                       {"Youtube", GURL("https://y0u1ub3.qjz9zk/")}},
                       ""));
   OverrideTestResponse(std::move(test_groups));
 
@@ -474,8 +474,8 @@ TEST_F(CoralSavedGroupTest, SaveNullTitleGroup) {
   // Prepare a null titled group.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"Google", GURL("https://google.com/")},
-                       {"Youtube", GURL("https://youtube.com/")}},
+      CreateTestGroup({{"Google", GURL("https://9oo91e.qjz9zk/")},
+                       {"Youtube", GURL("https://y0u1ub3.qjz9zk/")}},
                       std::nullopt));
   OverrideTestResponse(std::move(test_groups));
 
@@ -540,7 +540,7 @@ TEST_F(CoralSavedGroupTest, ShowSavedDeskLibrary) {
   // Prepare a coral response.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"Google", GURL("https://google.com/")}}, "Coral desk"));
+      CreateTestGroup({{"Google", GURL("https://9oo91e.qjz9zk/")}}, "Coral desk"));
   OverrideTestResponse(std::move(test_groups));
 
   EnterOverviewAndSaveGroupAsTemplate();
@@ -634,8 +634,8 @@ TEST_F(CoralSavedGroupTest, SaveSuppressionContext) {
   // Prepare a coral response.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"Google", GURL("https://google.com/")},
-                       {"Youtube", GURL("https://youtube.com/")},
+      CreateTestGroup({{"Google", GURL("https://9oo91e.qjz9zk/")},
+                       {"Youtube", GURL("https://y0u1ub3.qjz9zk/")},
                        {"Window1", "window1_app_id"},
                        {"Window2", "window2_app_id"}},
                       "Coral desk"));
@@ -673,9 +673,9 @@ TEST_F(CoralSavedGroupTest, SaveSuppressionContext) {
   const auto& request = BirchCoralProvider::Get()->GetCoralRequestForTest();
   ASSERT_EQ(request.suppression_context().size(), 4u);
   EXPECT_EQ(request.suppression_context()[0]->get_tab()->url,
-            GURL("https://google.com/"));
+            GURL("https://9oo91e.qjz9zk/"));
   EXPECT_EQ(request.suppression_context()[1]->get_tab()->url,
-            GURL("https://youtube.com/"));
+            GURL("https://y0u1ub3.qjz9zk/"));
   EXPECT_EQ(request.suppression_context()[2]->get_app()->id, "window1_app_id");
   EXPECT_EQ(request.suppression_context()[3]->get_app()->id, "window2_app_id");
 }

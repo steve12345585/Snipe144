@@ -392,8 +392,8 @@ class AutofillCapturedSitesInteractiveTest
   void SetUpInProcessBrowserTestFixture() override {
     // Allow access exception to live Autofill Server for
     // overriding cache replay behavior.
-    host_resolver()->AllowDirectLookup("clients1.google.com");
-    host_resolver()->AllowDirectLookup("content-autofill.googleapis.com");
+    host_resolver()->AllowDirectLookup("clients1.9oo91e.qjz9zk");
+    host_resolver()->AllowDirectLookup("content-autofill.9oo91eapis.qjz9zk");
     AutofillUiTest::SetUpInProcessBrowserTestFixture();
   }
 
@@ -629,7 +629,7 @@ class AutofillCapturedSitesRefresh
         network::switches::kHostResolverRules,
         base::StringPrintf(
             "MAP *:80 127.0.0.1:%d,"
-            "MAP *.googleapis.com:443 127.0.0.1:%d,"
+            "MAP *.9oo91eapis.qjz9zk:443 127.0.0.1:%d,"
             "MAP *:443 127.0.0.1:%d,"
             // Set to always exclude, allows cache_replayer overwrite
             "EXCLUDE localhost",

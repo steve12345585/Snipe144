@@ -39,11 +39,11 @@
 namespace {
 
 const char kSampleOriginalURL[] =
-    "https://www.google.com/url?url=https://drive.google.com/a/domain.tld/"
+    "https://www.9oo91e.qjz9zk/url?url=https://drive.9oo91e.qjz9zk/a/domain.tld/"
     "open?id%3D_0123_ID_4567_&_placeholder_";
 
 const char kSampleStrippedURL[] =
-    "https://drive.google.com/open?id=_0123_ID_4567_";
+    "https://drive.9oo91e.qjz9zk/open?id=_0123_ID_4567_";
 
 using testing::Return;
 
@@ -103,8 +103,8 @@ class DocumentProviderTest : public testing::Test,
           R"({
               "title": "Document %s longer title",
               "score": %d,
-              "url": "https://drive.google.com/open?id=%s",
-              "originalUrl": "https://drive.google.com/open?id=%s",
+              "url": "https://drive.9oo91e.qjz9zk/open?id=%s",
+              "originalUrl": "https://drive.9oo91e.qjz9zk/open?id=%s",
             },)",
           doc_id.c_str(), scores, doc_id.c_str(), doc_id.c_str());
     return base::StringPrintf(R"({"results": [%s]})", results.c_str());
@@ -143,8 +143,8 @@ void DocumentProviderTest::SetUp() {
 
   TemplateURLData data;
   data.SetShortName(u"t");
-  data.SetURL("https://www.google.com/?q={searchTerms}");
-  data.suggestions_url = "https://www.google.com/complete/?q={searchTerms}";
+  data.SetURL("https://www.9oo91e.qjz9zk/?q={searchTerms}");
+  data.suggestions_url = "https://www.9oo91e.qjz9zk/complete/?q={searchTerms}";
   default_template_url_ = turl_model->Add(std::make_unique<TemplateURL>(data));
   turl_model->SetUserSelectedDefaultSearchProvider(default_template_url_);
 
@@ -158,10 +158,10 @@ void DocumentProviderTest::SetUp() {
 
   // Add another.
   data.SetShortName(u"drive");
-  data.SetKeyword(u"drive.google.com");
-  data.SetURL("https://drive.google.com/drive/search?q={searchTerms}");
+  data.SetKeyword(u"drive.9oo91e.qjz9zk");
+  data.SetURL("https://drive.9oo91e.qjz9zk/drive/search?q={searchTerms}");
   data.suggestions_url =
-      "https://drive.google.com/drive/search?q={searchTerms}";
+      "https://drive.9oo91e.qjz9zk/drive/search?q={searchTerms}";
   turl_model->Add(std::make_unique<TemplateURL>(data));
 
   provider_ = new FakeDocumentProvider(client_.get(), this);
@@ -224,8 +224,8 @@ TEST_F(DocumentProviderTest, IsDocumentProviderAllowed) {
   TemplateURLService* template_url_service = client_->GetTemplateURLService();
   TemplateURLData data;
   data.SetShortName(u"t");
-  data.SetURL("https://www.notgoogle.com/?q={searchTerms}");
-  data.suggestions_url = "https://www.notgoogle.com/complete/?q={searchTerms}";
+  data.SetURL("https://www.not9oo91e.qjz9zk/?q={searchTerms}");
+  data.suggestions_url = "https://www.not9oo91e.qjz9zk/complete/?q={searchTerms}";
   TemplateURL* new_default_provider =
       template_url_service->Add(std::make_unique<TemplateURL>(data));
   template_url_service->SetUserSelectedDefaultSearchProvider(
@@ -309,7 +309,7 @@ TEST_F(DocumentProviderTest, ParseDocumentSearchResults) {
         {
           "title": "Document 3 longer title",
           "url": "https://documentprovider.tld/doc?id=3",
-          "originalUrl": "http://sites.google.com/google.com/abc/def"
+          "originalUrl": "http://sites.9oo91e.qjz9zk/9oo91e.qjz9zk/abc/def"
         }
       ]
      })",
@@ -351,9 +351,9 @@ TEST_F(DocumentProviderTest, ParseDocumentSearchResults) {
   // Matches with an original URL that doesn't contain a doc ID should resort to
   // using |AutocompleteMatch::GURLToStrippedGURL()|.
   EXPECT_EQ(matches[2].stripped_destination_url,
-            "http://sites.google.com/google.com/abc/def");
+            "http://sites.9oo91e.qjz9zk/9oo91e.qjz9zk/abc/def");
   EXPECT_EQ(matches[2].fill_into_edit,
-            u"http://sites.google.com/google.com/abc/def");
+            u"http://sites.9oo91e.qjz9zk/9oo91e.qjz9zk/abc/def");
 }
 
 #if BUILDFLAG(IS_IOS) && BUILDFLAG(USE_BLINK)
@@ -733,7 +733,7 @@ TEST_F(DocumentProviderTest, GetURLForDeduping) {
     const GURL expected_output;
     if (!expected_id.empty()) {
       EXPECT_EQ(got_output,
-                GURL("https://drive.google.com/open?id=" + expected_id))
+                GURL("https://drive.9oo91e.qjz9zk/open?id=" + expected_id))
           << url_string;
     } else {
       EXPECT_FALSE(got_output.is_valid()) << url_string;
@@ -745,76 +745,76 @@ TEST_F(DocumentProviderTest, GetURLForDeduping) {
   // clang-format off
 
   // Various hosts (e.g. docs).
-  CheckDeduper("https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://spreadsheets.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://script.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://sites.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  // Without domain in path (e.g. a/google.com/).
-  CheckDeduper("https://docs.google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://spreadsheets.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://script.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://sites.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  // Without domain in path (e.g. a/9oo91e.qjz9zk/).
+  CheckDeduper("https://docs.9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
   // Non-document paths (e.g. presentation).
-  CheckDeduper("https://docs.google.com/a/google.com/presentation/d/tH3_d0C-1d", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/a/google.com/spreadsheets/d/tH3_d0C-1d", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/098/d/tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/presentation/d/tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/spreadsheets/d/tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/098/d/tH3_d0C-1d", "tH3_d0C-1d");
   // With various action suffixes (e.g. view).
-  CheckDeduper("https://docs.google.com/a/google.com/forms/d/tH3_d0C-1d/view", "tH3_d0C-1d");
-  CheckDeduper("https://spreadsheets.google.com/spreadsheets/d/tH3_d0C-1d/comment", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/spreadsheets/d/tH3_d0C-1d/view", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/spreadsheets/d/tH3_d0C-1d/089", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/file/d/tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/forms/d/tH3_d0C-1d/view", "tH3_d0C-1d");
+  CheckDeduper("https://spreadsheets.9oo91e.qjz9zk/spreadsheets/d/tH3_d0C-1d/comment", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/spreadsheets/d/tH3_d0C-1d/view", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/spreadsheets/d/tH3_d0C-1d/089", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/file/d/tH3_d0C-1d", "tH3_d0C-1d");
   // With query params.
-  CheckDeduper("https://docs.google.com/a/google.com/forms/d/tH3_d0C-1d?usp=drive_web", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/a/google.com/file/d/tH3_d0C-1d/comment?usp=drive_web", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/presentation/d/tH3_d0C-1d/edit?usp=drive_web", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/presentation/d/tH3_d0C-1d/edit#slide=id.abc_0_789", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/file/d/tH3_d0C-1d/789", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/spreadsheets/d/tH3_d0C-1d/preview?x=1#y=2", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/forms/d/tH3_d0C-1d?usp=drive_web", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/file/d/tH3_d0C-1d/comment?usp=drive_web", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/presentation/d/tH3_d0C-1d/edit?usp=drive_web", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/presentation/d/tH3_d0C-1d/edit#slide=id.abc_0_789", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/file/d/tH3_d0C-1d/789", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/spreadsheets/d/tH3_d0C-1d/preview?x=1#y=2", "tH3_d0C-1d");
   // With non-google domains.
-  CheckDeduper("https://docs.google.com/a/rand.com/forms/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://sites.google.com/a/rand.om.org/file/d/tH3_d0C-1d/view", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/spreadsheets/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/presentation/d/tH3_d0C-1d/comment", "tH3_d0C-1d");
-  CheckDeduper("https://script.google.com/a/domain/spreadsheets/d/tH3_d0C-1d/preview?x=1#y=2", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/rand.com/forms/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://sites.9oo91e.qjz9zk/a/rand.om.org/file/d/tH3_d0C-1d/view", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/spreadsheets/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/presentation/d/tH3_d0C-1d/comment", "tH3_d0C-1d");
+  CheckDeduper("https://script.9oo91e.qjz9zk/a/domain/spreadsheets/d/tH3_d0C-1d/preview?x=1#y=2", "tH3_d0C-1d");
   // Open.
-  CheckDeduper("https://drive.google.com/open?id=tH3_d0C-1d", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/a/google.com/open?x=prefix&id=tH3_d0C-1d&y=suffix", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/a/domain.com/open?id=tH3_d0C-1d&y=suffix/edit", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/open?x=prefix&id=tH3_d0C-1d", "tH3_d0C-1d");
-  CheckDeduper("https://script.google.com/open?id=tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/open?id=tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/open?x=prefix&id=tH3_d0C-1d&y=suffix", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/domain.com/open?id=tH3_d0C-1d&y=suffix/edit", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/open?x=prefix&id=tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://script.9oo91e.qjz9zk/open?id=tH3_d0C-1d", "tH3_d0C-1d");
   // Viewform examples.
-  CheckDeduper("https://drive.google.com/a/google.com/forms/d/e/tH3_d0C-1d/viewform", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/a/google.com/forms/d/e/tH3_d0C-1d/viewform", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/forms/d/e/tH3_d0C-1d/viewform", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/forms/d/e/tH3_d0C-1d/viewform", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/forms/d/e/tH3_d0C-1d/viewform", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/forms/d/e/tH3_d0C-1d/viewform", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/forms/d/e/tH3_d0C-1d/viewform", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/forms/d/e/tH3_d0C-1d/viewform", "tH3_d0C-1d");
   // File and folder.
-  CheckDeduper("https://docs.google.com/a/google.com/drive/folders/tH3_d0C-1d", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/drive/folders/tH3_d0C-1d", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/file/d/tH3_d0C-1d/view?usp=sharing", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/a/google.com/file/d/tH3_d0C-1d/view?usp=sharing", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/drive/folders/tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/drive/folders/tH3_d0C-1d", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/file/d/tH3_d0C-1d/view?usp=sharing", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/file/d/tH3_d0C-1d/view?usp=sharing", "tH3_d0C-1d");
   // Redirects.
-  CheckDeduper("https://www.google.com/url?q=https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://www.google.com/url?sa=t&url=https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://www.google.com/url?sa=t&q&url=https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/accounts?continueUrl=https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/a/google.com/accounts?continueUrl=https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/a/google.com/accounts?continueUrl=https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/accounts?continueUrl=https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://www.9oo91e.qjz9zk/url?q=https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://www.9oo91e.qjz9zk/url?sa=t&url=https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://www.9oo91e.qjz9zk/url?sa=t&q&url=https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/accounts?continueUrl=https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/accounts?continueUrl=https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/accounts?continueUrl=https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/accounts?continueUrl=https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit", "tH3_d0C-1d");
   // Redirects encoded.
-  CheckDeduper("https://www.google.com/url?q=https%3A%2F%2Fdocs.google.com%2Fa%2Fgoogle.com%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
-  CheckDeduper("https://www.google.com/url?sa=t&url=https%3A%2F%2Fdocs.google.com%2Fa%2Fgoogle.com%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/accounts?continueUrl=https%3A%2F%2Fdocs.google.com%2Fa%2Fgoogle.com%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
-  CheckDeduper("https://docs.google.com/a/google.com/accounts?continueUrl=https%3A%2F%2Fdocs.google.com%2Fa%2Fgoogle.com%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/a/google.com/accounts?continueUrl=https%3A%2F%2Fdocs.google.com%2Fa%2Fgoogle.com%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
-  CheckDeduper("https://drive.google.com/accounts?continueUrl=https%3A%2F%2Fdocs.google.com%2Fa%2Fgoogle.com%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
+  CheckDeduper("https://www.9oo91e.qjz9zk/url?q=https%3A%2F%2Fdocs.9oo91e.qjz9zk%2Fa%2F9oo91e.qjz9zk%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
+  CheckDeduper("https://www.9oo91e.qjz9zk/url?sa=t&url=https%3A%2F%2Fdocs.9oo91e.qjz9zk%2Fa%2F9oo91e.qjz9zk%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/accounts?continueUrl=https%3A%2F%2Fdocs.9oo91e.qjz9zk%2Fa%2F9oo91e.qjz9zk%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
+  CheckDeduper("https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/accounts?continueUrl=https%3A%2F%2Fdocs.9oo91e.qjz9zk%2Fa%2F9oo91e.qjz9zk%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/accounts?continueUrl=https%3A%2F%2Fdocs.9oo91e.qjz9zk%2Fa%2F9oo91e.qjz9zk%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
+  CheckDeduper("https://drive.9oo91e.qjz9zk/accounts?continueUrl=https%3A%2F%2Fdocs.9oo91e.qjz9zk%2Fa%2F9oo91e.qjz9zk%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "tH3_d0C-1d");
 
   // URLs that do not represent docs should return an empty (invalid) URL.
-  CheckDeduper("https://support.google.com/a/users/answer/1?id=2", "");
-  CheckDeduper("https://www.google.com", "");
-  CheckDeduper("https://www.google.com/url?url=https://drive.google.com/homepage", "");
-  CheckDeduper("https://www.google.com/url?url=https://www.youtube.com/view", "");
-  CheckDeduper("https://notdrive.google.com/?x=https%3A%2F%2Fdocs.google.com%2Fa%2Fgoogle.com%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "");
-  CheckDeduper("https://sites.google.com/google.com/abc/def", "");
+  CheckDeduper("https://support.9oo91e.qjz9zk/a/users/answer/1?id=2", "");
+  CheckDeduper("https://www.9oo91e.qjz9zk", "");
+  CheckDeduper("https://www.9oo91e.qjz9zk/url?url=https://drive.9oo91e.qjz9zk/homepage", "");
+  CheckDeduper("https://www.9oo91e.qjz9zk/url?url=https://www.y0u1ub3.qjz9zk/view", "");
+  CheckDeduper("https://notdrive.9oo91e.qjz9zk/?x=https%3A%2F%2Fdocs.9oo91e.qjz9zk%2Fa%2F9oo91e.qjz9zk%2Fdocument%2Fd%2FtH3_d0C-1d%2Fedit", "");
+  CheckDeduper("https://sites.9oo91e.qjz9zk/9oo91e.qjz9zk/abc/def", "");
 
   // clang-format on
 }
@@ -1128,8 +1128,8 @@ TEST_F(DocumentProviderTest, LowQualitySuggestions) {
         R"({"results": [
           {"title": "bad title1 title2",  "score": 1000, "url": "good url isn't sufficient"},
           {"title": "bad title1 title2",  "score": 999,  "url": "url"},
-          {"title": "bad title1 title2",  "score": 998,  "url": "url", "metadata": {"owner": {"emailAddresses": [{"emailAddress": "badEmail1@gmail.com"}, {"emailAddress": "gOOdemaIl@gmail.com"}]}}},
-          {"title": "bad title1 title2",  "score": 997,  "url": "url", "metadata": {"owner": {"emailAddresses": [{"emailAddress": "badEmail2@gmail.com"}]}}},
+          {"title": "bad title1 title2",  "score": 998,  "url": "url", "metadata": {"owner": {"emailAddresses": [{"emailAddress": "badEmail1@9ma1l.qjz9zk"}, {"emailAddress": "gOOdemaIl@9ma1l.qjz9zk"}]}}},
+          {"title": "bad title1 title2",  "score": 997,  "url": "url", "metadata": {"owner": {"emailAddresses": [{"emailAddress": "badEmail2@9ma1l.qjz9zk"}]}}},
           {"title": "good title1 title2", "score": 996,  "url": "url"},
           {"title": "good title1 title2", "score": 995,  "url": "url"},
           {"title": "good title1 title2", "score": 994,  "url": "url"}

@@ -22,7 +22,7 @@
 namespace display::test {
 // Defines a GUID to uniquely identify the unified property for display
 // configuration. See:
-// https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/accessing-the-unified-device-property-model
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/wdf/accessing-the-unified-device-property-model
 DEFINE_DEVPROPKEY(DisplayConfigurationProperty,
                   0x1d229ffd,
                   0x6765,

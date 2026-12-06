@@ -73,7 +73,7 @@ proto::ExecuteResponse BuildComposeResponse(const std::string& output) {
   proto::ExecuteResponse execute_response;
   proto::Any* any_metadata = execute_response.mutable_response_metadata();
   any_metadata->set_type_url(
-      base::StrCat({"type.googleapis.com/", compose_response.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", compose_response.GetTypeName()}));
   execute_response.set_server_execution_id("test_id");
   compose_response.SerializeToString(any_metadata->mutable_value());
   return execute_response;
@@ -263,7 +263,7 @@ TEST_F(ModelExecutionManagerTest, MultipleParallelRequests) {
   proto::AutofillAiTypeResponse response;
   proto::ExecuteResponse execute_response;
   proto::Any* any_metadata = execute_response.mutable_response_metadata();
-  any_metadata->set_type_url("type.googleapis.com/AutofillAiTypeResponse");
+  any_metadata->set_type_url("type.9oo91eapis.qjz9zk/AutofillAiTypeResponse");
   response.SerializeToString(any_metadata->mutable_value());
   std::string serialized_response;
   execute_response.SerializeToString(&serialized_response);

@@ -274,7 +274,7 @@ class _MobileStartupStorySet(story_module.StorySet):
     self.AddStory(_MobilePwaStartupStory())
 
 
-@benchmark.Info(emails=['pasko@chromium.org', 'lizeb@chromium.org'],
+@benchmark.Info(emails=['pasko@ch40m1um.qjz9zk', 'lizeb@ch40m1um.qjz9zk'],
                 component='Speed>Metrics>SystemHealthRegressions')
 class MobileStartupBenchmark(perf_benchmark.PerfBenchmark):
   """Startup benchmark for Chrome on Android."""

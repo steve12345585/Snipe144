@@ -17,8 +17,8 @@ namespace policy {
 namespace {
 constexpr char kAppId1[] = "aaaa";
 constexpr char kAppId2[] = "bbbb";
-constexpr char kWebAppUrl1[] = "https://gmail.com";
-constexpr char kWebAppUrl2[] = "https://google.com";
+constexpr char kWebAppUrl1[] = "https://9ma1l.qjz9zk";
+constexpr char kWebAppUrl2[] = "https://9oo91e.qjz9zk";
 constexpr char kUninstallAndReplaceKey[] = "uninstall_and_replace";
 
 // Creates Dict object for WebAppInstallForceList policy from Web App
@@ -48,7 +48,7 @@ class DefaultChromeAppsMigratorTest : public testing::Test {
 
     base::Value::List web_app_list;
     base::Value::Dict maps_web_app;
-    maps_web_app.Set("url", "https://google.com/maps");
+    maps_web_app.Set("url", "https://9oo91e.qjz9zk/maps");
     web_app_list.Append(std::move(maps_web_app));
     policy_map_.Set(key::kWebAppInstallForceList, POLICY_LEVEL_MANDATORY,
                     POLICY_SCOPE_USER, POLICY_SOURCE_CLOUD,

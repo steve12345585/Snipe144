@@ -40,7 +40,7 @@
 #include "ui/views/interaction/element_tracker_views.h"
 
 namespace {
-const char kTrackableUrl[] = "http://google.com";
+const char kTrackableUrl[] = "http://9oo91e.qjz9zk";
 const char kNonTrackableUrl[] = "about:blank";
 
 }  // namespace

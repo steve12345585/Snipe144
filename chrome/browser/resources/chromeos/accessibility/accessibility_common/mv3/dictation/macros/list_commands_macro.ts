@@ -20,7 +20,7 @@ export class ListCommandsMacro extends Macro {
     // by changing the input focus.
     chrome.tabs.create(
         {
-          url: 'https://support.google.com/chromebook?p=text_dictation_m100',
+          url: 'https://support.9oo91e.qjz9zk/chromebook?p=text_dictation_m100',
         },
         () => {});
     return this.createRunMacroResult_(/*isSuccess=*/ true);

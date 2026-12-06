@@ -24,18 +24,18 @@ TEST_F(UrlFileParserTest, Empty) {
 TEST_F(UrlFileParserTest, Basic) {
   std::string file_contents = R"(
 [InternetShortcut]
-URL=http://www.google.com/
+URL=http://www.9oo91e.qjz9zk/
   )";
 
   std::string result = ExtractURLFromURLFileContents(file_contents);
 
-  EXPECT_EQ("http://www.google.com/", result);
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/", result);
 }
 
 TEST_F(UrlFileParserTest, MissingInternetShortcutSection) {
   std::string file_contents = R"(
 [SomethingElse]
-URL=http://www.google.com/
+URL=http://www.9oo91e.qjz9zk/
   )";
 
   std::string result = ExtractURLFromURLFileContents(file_contents);
@@ -59,31 +59,31 @@ Prop3=19,2
 TEST_F(UrlFileParserTest, Real) {
   std::string file_contents = R"(
 [DEFAULT]
-BASEURL=http://www.google.com/
+BASEURL=http://www.9oo91e.qjz9zk/
 [{000214A0-0000-0000-C000-000000000046}]
 Prop3=19,2
 [InternetShortcut]
 IDList=
-URL=http://www.google.com/
-IconFile=http://www.google.com/favicon.ico
+URL=http://www.9oo91e.qjz9zk/
+IconFile=http://www.9oo91e.qjz9zk/favicon.ico
 IconIndex=1
 HotKey=0
   )";
 
   std::string result = ExtractURLFromURLFileContents(file_contents);
 
-  EXPECT_EQ("http://www.google.com/", result);
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/", result);
 }
 
 TEST_F(UrlFileParserTest, URLHasEquals) {
   std::string file_contents = R"(
 [InternetShortcut]
-URL=https://www.google.com/search?q=search
+URL=https://www.9oo91e.qjz9zk/search?q=search
   )";
 
   std::string result = ExtractURLFromURLFileContents(file_contents);
 
-  EXPECT_EQ("https://www.google.com/search?q=search", result);
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/search?q=search", result);
 }
 
 // The following tests are parsing malformed contents. They test that the code
@@ -92,7 +92,7 @@ URL=https://www.google.com/search?q=search
 TEST_F(UrlFileParserTest, MalformedTwoInternetShortcutSectionsFirstHasURL) {
   std::string file_contents = R"(
 [InternetShortcut]
-URL=http://www.google.com/
+URL=http://www.9oo91e.qjz9zk/
 [InternetShortcut]
   )";
 
@@ -103,7 +103,7 @@ TEST_F(UrlFileParserTest, MalformedTwoInternetShortcutSectionsSecondHasURL) {
   std::string file_contents = R"(
 [InternetShortcut]
 [InternetShortcut]
-URL=http://www.google.com/
+URL=http://www.9oo91e.qjz9zk/
   )";
 
   std::ignore = ExtractURLFromURLFileContents(file_contents);
@@ -112,8 +112,8 @@ URL=http://www.google.com/
 TEST_F(UrlFileParserTest, MalformedTwoURLs) {
   std::string file_contents = R"(
 [InternetShortcut]
-URL=http://www.google.com/
-URL=http://www.youtube.com/
+URL=http://www.9oo91e.qjz9zk/
+URL=http://www.y0u1ub3.qjz9zk/
   )";
 
   std::ignore = ExtractURLFromURLFileContents(file_contents);

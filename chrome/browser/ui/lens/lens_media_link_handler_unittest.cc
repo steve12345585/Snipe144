@@ -86,16 +86,16 @@ class LensMediaLinkHandlerTest : public ChromeRenderViewHostTestHarness {
 TEST_F(LensMediaLinkHandlerTest, DifferentHostsReturnsFalse) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
 
-  // Case 1: Committed is example.com, target is youtube.com
+  // Case 1: Committed is example.com, target is y0u1ub3.qjz9zk
   web_contents_tester->NavigateAndCommit(GURL("https://www.example.com/page"));
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123")));
 
   // Case 2: Different subdomains of YouTube are considered different hosts.
   web_contents_tester->NavigateAndCommit(
-      GURL("https://m.youtube.com/watch?v=video123"));
+      GURL("https://m.y0u1ub3.qjz9zk/watch?v=video123"));
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, SameOriginNoHelperReturnsFalse) {
@@ -111,48 +111,48 @@ TEST_F(LensMediaLinkHandlerTest, EmbeddedVideo_SuccessWithWatchTarget) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(30)))).Times(1);
 
   EXPECT_TRUE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, EmbeddedVideo_SuccessWithEmbedTarget) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(45)))).Times(1);
 
   EXPECT_TRUE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/embed/video123?t=45s")));
+      GURL("https://www.y0u1ub3.qjz9zk/embed/video123?t=45s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, EmbeddedVideo_MismatchedVideoId) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=DIFFERENT&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=DIFFERENT&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, EmbeddedVideo_NoTimeParam) {
   content::WebContentsTester::For(web_contents())
       ->NavigateAndCommit(GURL("https://www.example.com/"));
 
-  CreateAndAttachRoutedSubframe(GURL("https://www.youtube.com/embed/video123"));
+  CreateAndAttachRoutedSubframe(GURL("https://www.y0u1ub3.qjz9zk/embed/video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, EmbeddedVideo_NoRoutedFrame) {
@@ -164,56 +164,56 @@ TEST_F(LensMediaLinkHandlerTest, EmbeddedVideo_NoRoutedFrame) {
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_DifferentSchemeSucceeds) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("http://www.youtube.com/watch?v=video123"));
+      GURL("http://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(30)))).Times(1);
 
   EXPECT_TRUE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_MobileYouTubeIsNotHandled) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://m.youtube.com/watch?v=video123"));
+      GURL("https://m.y0u1ub3.qjz9zk/watch?v=video123"));
 
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://m.youtube.com/watch?v=video123&t=30s")));
+      GURL("https://m.y0u1ub3.qjz9zk/watch?v=video123&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_NoVideoIdInCommittedUrl) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   // Committed URL without 'v=' parameter
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/feed/subscriptions"));
+      GURL("https://www.y0u1ub3.qjz9zk/feed/subscriptions"));
 
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_NoVideoIdInTargetUrl) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Target URL without 'v=' parameter
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/feed/subscriptions?t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/feed/subscriptions?t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_DifferentVideoIds) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=different&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=different&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_EmptyVideoId) {
@@ -221,107 +221,107 @@ TEST_F(LensMediaLinkHandlerTest, MainTabVideo_EmptyVideoId) {
 
   // Committed URL with empty 'v='
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v="));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v="));
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30s")));
 
   // Target URL with empty 'v='
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_NoTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Target URL without 't=' parameter
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&q=test")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&q=test")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_EmptyTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Target URL with empty 't=' parameter
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_NonIntegerTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Target URL with non-integer 't=' parameter
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=abc")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=abc")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_NoMediaSession) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // No MediaSession attached, so MediaSession::GetIfExists will return nullptr.
   lens_media_link_handler()->clear_media_session();
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=60s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=60s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_WithMediaSession) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Attach a mock media session and expect SeekTo to be called.
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(30)))).Times(1);
 
   EXPECT_TRUE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=30s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=30s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest, MainTabVideo_WithMediaSession_ZeroTime) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   EXPECT_CALL(mock_media_session(), SeekTo(Eq(base::Seconds(0)))).Times(1);
 
   EXPECT_TRUE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=0s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=0s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest,
        MainTabVideo_WithMediaSession_NegativeTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Expect SeekTo to NOT be called because base::StringToUint fails for
   // negative numbers.
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=-10s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=-10s")));
 }
 
 TEST_F(LensMediaLinkHandlerTest,
        MainTabVideo_WithMediaSession_FractionalTimeParam) {
   auto* web_contents_tester = content::WebContentsTester::For(web_contents());
   web_contents_tester->NavigateAndCommit(
-      GURL("https://www.youtube.com/watch?v=video123"));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123"));
 
   // Expect SeekTo to NOT be called because base::StringToUint fails for
   // non-integers, which also don't work for `t=` parameters.
   EXPECT_CALL(mock_media_session(), SeekTo(_)).Times(0);
 
   EXPECT_FALSE(lens_media_link_handler()->MaybeReplaceNavigation(
-      GURL("https://www.youtube.com/watch?v=video123&t=10.5s")));
+      GURL("https://www.y0u1ub3.qjz9zk/watch?v=video123&t=10.5s")));
 }
 
 }  // namespace

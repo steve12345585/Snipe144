@@ -63,7 +63,7 @@ export class SettingsLanguagesPageIndexElement extends
 
   private showDefaultViews_() {
     this.$.viewManager.switchViews(
-        ['languages', 'spellCheck', 'translate'], 'no-animation',
+        ['languages', 'spellCheck'], 'no-animation',
         'no-animation');
   }
 

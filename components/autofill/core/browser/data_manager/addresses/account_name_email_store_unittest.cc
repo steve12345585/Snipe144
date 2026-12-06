@@ -40,9 +40,9 @@ using testing::Not;
 using testing::Property;
 
 constexpr std::string_view kTestName1 = "George Washington";
-constexpr std::string_view kTestEmailAddress1 = "george.washington@gmail.com";
+constexpr std::string_view kTestEmailAddress1 = "george.washington@9ma1l.qjz9zk";
 constexpr std::string_view kTestName2 = "Thomas Jefferson";
-constexpr std::string_view kTestEmailAddress2 = "thomas.jefferson@gmail.com";
+constexpr std::string_view kTestEmailAddress2 = "thomas.jefferson@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kFakeGaiaId("1234567890");
 
 class AccountNameEmailStoreCoreTest : public testing::Test {
@@ -646,7 +646,7 @@ TEST_F(AccountNameEmailStoreTest,
        MaybeUpdateOrCreateAccountNameEmail_ExplicitlyPassedNameEmail) {
   // Needed since MaybeUpdateOrCreateAccountNameEmail() takes references.
   std::string test_name = "George Washington";
-  std::string test_email = "testing@gmail.com";
+  std::string test_email = "testing@9ma1l.qjz9zk";
 
   CreatePrimaryAccount(std::string(), kTestEmailAddress1);
   ASSERT_THAT(address_data_manager().GetProfiles(), IsEmpty());

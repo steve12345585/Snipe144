@@ -76,7 +76,7 @@ TEST_F(FastPairEncryptionTest, GenerateKeysWithEcdhKeyAgreement_ValidKey) {
 }
 
 // `input`, `secret_key`, and `expected` values taken from the Fast Pair spec:
-// https://developers.google.com/nearby/fast-pair/specifications/appendix/testcases#hmac-sha256
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/appendix/testcases#hmac-sha256
 // The spec concatenates `nonce` || `input` into a single input vector which are
 // distinct here.
 TEST_F(FastPairEncryptionTest, GenerateHmacSha256_Success) {
@@ -166,7 +166,7 @@ TEST_F(FastPairEncryptionTest, GenerateHmacSha256_OneByteData) {
 
 // `input`, `secret_key`, `nonce`, and `expected` values taken from the Fast
 // Pair spec:
-// https://developers.google.com/nearby/fast-pair/specifications/appendix/testcases#aes_encryption
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/appendix/testcases#aes_encryption
 TEST_F(FastPairEncryptionTest, EncryptAdditionalData_Success) {
   const std::vector<uint8_t> input = {0x53, 0x6F, 0x6D, 0x65, 0x6F, 0x6E, 0x65,
                                       0x27, 0x73, 0x20, 0x47, 0x6F, 0x6F, 0x67,

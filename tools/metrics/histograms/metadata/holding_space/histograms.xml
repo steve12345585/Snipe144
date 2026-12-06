@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Holding Space histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -65,8 +65,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Animation.BubbleResize.Smoothness" units="%"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the smoothness of the holding space bubble resize animation. Note
     that smoothness is expected to be between 0 and 100 (inclusively) with 100
@@ -77,8 +77,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Animation.PodResize.Smoothness" units="%"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the smoothness of the holding space pod resize animation. Note that
     smoothness is expected to be between 0 and 100 (inclusively) with 100
@@ -89,8 +89,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Downloads.Action.All"
     enum="HoldingSpaceDownloadsAction" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records an action taken on the downloads header in holding space UI at the
     moment the action is performed.
@@ -99,8 +99,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.FileCreatedFromShowSaveFilePicker.Extension"
     enum="HoldingSpaceExtension" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the extension for a file that was created in fulfillment of a
     `window.showSaveFilePicker()` request at the moment of file creation.
@@ -110,8 +110,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="HoldingSpace.FileCreatedFromShowSaveFilePicker.FilePickerBindingContext"
     enum="HoldingSpaceFilePickerBindingContext" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the binding context for the file picker used to create a file in
     fulfillment of a `window.showSaveFilePicker()` request at the moment of file
@@ -121,8 +121,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.FilesAppChip.Action.All"
     enum="HoldingSpaceFilesAppChipAction" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records an action taken on the Files app chip in holding space UI at the
     moment the action is performed.
@@ -131,8 +131,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.All" enum="HoldingSpaceItemAction"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records an action taken on an item in holding space UI at the moment the
     action is performed.
@@ -141,8 +141,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.Launch.Empty"
     enum="HoldingSpaceItemType" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records an attempt to launch a holding space item of a specific type, backed
     by an empty file, at the moment of attempt.
@@ -151,8 +151,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.Launch.Empty.Extension"
     enum="HoldingSpaceExtension" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records an attempt to launch a holding space item backed by an empty file of
     a specific extension at the moment of attempt.
@@ -161,8 +161,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.Launch.Failure"
     enum="HoldingSpaceItemType" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records a failure to launch a holding space item of a specific type at the
     moment of failure.
@@ -171,8 +171,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.Launch.Failure.Extension"
     enum="HoldingSpaceExtension" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records a failure to launch a holding space item backed by file of a
     specific extension at the moment of failure.
@@ -181,8 +181,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.Launch.Failure.Reason"
     enum="HoldingSpaceItemLaunchFailureReason" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason for failing to launch a holding space item at the moment
     of failure.
@@ -191,8 +191,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.{action}" enum="HoldingSpaceItemType"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of item in holding space UI for which the {action} action
     was taken at the moment the action is performed.
@@ -202,8 +202,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.{action}.Extension"
     enum="HoldingSpaceExtension" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the extension of an item in holding space UI for which the {action}
     action was taken at the moment the action is performed.
@@ -213,8 +213,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.Action.{action}.FileSystemType"
     enum="HoldingSpaceFileSystemType" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the file system type of an item in holding space UI for which the
     {action} action was taken at the moment the action is performed.
@@ -224,8 +224,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.TotalCountV2.{type}" units="items"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the total count of {type} items in holding space on startup and as
     additions/removals take place. Note that this histogram is emitted no more
@@ -237,8 +237,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="HoldingSpace.Item.TotalCountV2.{type}.FileSystemType.{fs_type}"
     units="items" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the total count of {type} items in holding space which are backed by
     a file in the {fs_type} file system, on startup and as additions/removals
@@ -251,8 +251,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Item.VisibleCount.{type}" units="items"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the visible count of {type} items in holding space at the moment
     holding space UI is shown.
@@ -263,8 +263,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="HoldingSpace.Item.VisibleCount.{type}.FileSystemType.{fs_type}"
     units="items" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the visible count of {type} items in holding space which are backed
     by a file in the {fs_type} file system at the moment holding space UI is
@@ -276,8 +276,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Pod.Action.All" enum="HoldingSpacePodAction"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records an action taken on the holding space pod in the shelf at the moment
     the action is performed.
@@ -286,8 +286,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.Suggestions.Action.All"
     enum="HoldingSpaceSuggestionsAction" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records an action taken on the suggestions header in holding space UI at the
     moment the action is performed.
@@ -296,8 +296,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.TimeFromFirstAvailabilityToFirstAdd" units="ms"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from when the holding space feature first became available
     to when the user first added an item to holding space.
@@ -306,8 +306,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.TimeFromFirstAvailabilityToFirstEntry" units="ms"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from when the holding space feature first became available
     to when the user first entered holding space.
@@ -316,8 +316,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.TimeFromFirstEntryToFirstPin" units="ms"
     expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from when the user first entered holding space to when the
     user first pinned a file. Note that this may be zero if the user pinned
@@ -327,8 +327,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.UserPreferences.PreviewsEnabled"
     enum="BooleanEnabled" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user has previews enabled. Note that this histogram is
     emitted once per user session at start up.
@@ -337,8 +337,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HoldingSpace.UserPreferences.SuggestionsExpanded"
     enum="BooleanExpanded" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>alexandrahill@google.com</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>alexandrahill@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user has suggestions expanded. Note that this histogram
     is emitted once per user session at start up.

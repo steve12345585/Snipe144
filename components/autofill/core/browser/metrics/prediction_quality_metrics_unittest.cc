@@ -68,7 +68,7 @@ TEST_F(PredictionQualityMetricsTest, SaneMetricsWithCacheMismatch) {
   FormData form = CreateForm(
       {CreateTestFormField("Both match", "match", "Elvis Aaron Presley",
                            FormControlType::kInputText),
-       CreateTestFormField("Both mismatch", "mismatch", "buddy@gmail.com",
+       CreateTestFormField("Both mismatch", "mismatch", "buddy@9ma1l.qjz9zk",
                            FormControlType::kInputText),
        CreateTestFormField("Only heuristics match", "mixed", "Memphis",
                            FormControlType::kInputText),
@@ -107,7 +107,7 @@ TEST_F(PredictionQualityMetricsTest, SaneMetricsWithCacheMismatch) {
   //     not-typed and therefore empty. Also no ML heuristics are executed on
   //     the field because it just appears at form submission time.
   // - ADDRESS_HOME_CITY (Memphis)
-  // - EMAIL_ADDRESS (buddy@gmail.com)
+  // - EMAIL_ADDRESS (buddy@9ma1l.qjz9zk)
   // - garbage
   // - NAME_FULL (Elvis Aaron Presley)
   std::vector<FormFieldData> cached_fields = form.fields();

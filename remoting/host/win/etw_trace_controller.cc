@@ -45,7 +45,7 @@ bool EtwTraceController::Start() {
   // The shared Chromium event tracing class registers itself as a 'classic'
   // provider which only supports one session so stop any existing sessions now.
   // More info on ETW provider registration:
-  // https://docs.microsoft.com/en-us/windows/win32/etw/about-event-tracing#mof-classic-providers
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/etw/about-event-tracing#mof-classic-providers
   base::win::EtwTraceProperties ignore;
   HRESULT hr = base::win::EtwTraceController::Stop(kSessionName, &ignore);
   LOG_IF(ERROR,

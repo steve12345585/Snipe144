@@ -36,7 +36,7 @@ struct RegularScanResult {
 // activated when FileSystemWatcher throws an error, e.g., the file system is
 // too large.
 // TODO(risan): Address all remaining feedbacks from next iterations of
-// https://chromium-review.googlesource.com/c/chromium/src/+/1946177 before
+// https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/1946177 before
 // enabling this.
 class FileSystemScanner {
  public:

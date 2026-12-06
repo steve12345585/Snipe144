@@ -96,7 +96,7 @@ TEST_F(OfdsConfigPrivateApiUnittest, GetAccountRestrictionsSuccessful) {
   } test_cases[] = {
       {{"common"}},
       {{"organizations"}},
-      {{"https://www.google.com", "abcd1234-1234-1234-1234-1234abcd1234"}},
+      {{"https://www.9oo91e.qjz9zk", "abcd1234-1234-1234-1234-1234abcd1234"}},
   };
 
   for (const auto& test_case : test_cases) {

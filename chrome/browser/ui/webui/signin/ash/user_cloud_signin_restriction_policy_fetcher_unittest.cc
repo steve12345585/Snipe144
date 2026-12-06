@@ -29,18 +29,18 @@ namespace ash {
 namespace {
 
 const char kSecureConnectApiGetSecondaryGoogleAccountUsageUrl[] =
-    "https://secureconnect-pa.clients6.google.com/"
+    "https://secureconnect-pa.clients6.9oo91e.qjz9zk/"
     "v1:getManagedAccountsSigninRestriction?policy_name="
     "SecondaryGoogleAccountUsage";
 const char kSecureConnectApiGetSecondaryAccountAllowedInArcPolicyUrl[] =
-    "https://secureconnect-pa.clients6.google.com/"
+    "https://secureconnect-pa.clients6.9oo91e.qjz9zk/"
     "v1:getManagedAccountsSigninRestriction?policy_name="
     "SecondaryAccountAllowedInArcPolicy";
 const char kFakeAccessToken[] = "fake-access-token";
 const char kFakeRefreshToken[] = "fake-refresh-token";
 const char kFakeEnterpriseAccount[] = "alice@acme.com";
 const char kFakeEnterpriseDomain[] = "acme.com";
-const char kFakeGmailAccount[] = "example@gmail.com";
+const char kFakeGmailAccount[] = "example@9ma1l.qjz9zk";
 const char kFakeNonEnterpriseAccount[] = "alice@consumeremail.com";
 const char kBadResponseBody[] = "bad-response-body";
 static const char kUserInfoResponse[] =

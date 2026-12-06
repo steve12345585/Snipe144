@@ -133,7 +133,7 @@ class AppUpdateTest : public testing::Test {
   std::optional<bool> expect_allow_close_;
   bool expect_allow_close_changed_;
 
-  AccountId account_id_ = AccountId::FromUserEmail("test@gmail.com");
+  AccountId account_id_ = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
 
   std::optional<uint64_t> expect_app_size_in_bytes_;
   bool expect_app_size_in_bytes_changed_;
@@ -1005,7 +1005,7 @@ class AppUpdateTest : public testing::Test {
 
       ConditionValues host_condition_values;
       host_condition_values.push_back(std::make_unique<ConditionValue>(
-          "www.google.com", PatternMatchType::kLiteral));
+          "www.9oo91e.qjz9zk", PatternMatchType::kLiteral));
       auto host_condition = std::make_unique<Condition>(
           ConditionType::kAuthority, std::move(host_condition_values));
 

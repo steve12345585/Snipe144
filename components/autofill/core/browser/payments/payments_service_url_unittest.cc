@@ -22,7 +22,7 @@ TEST(PaymentsServiceSandboxUrl, CheckSandboxUrls) {
       switches::kWalletServiceUseSandbox, "1");
 
   const char kExpectedURL[] =
-      "https://wallet-web.sandbox.google.com/wallet?"
+      "https://wallet-web.sandbox.9oo91e.qjz9zk/wallet?"
       "p=paymentmethods&utm_source=chrome&utm_medium=settings&utm_campaign="
       "paymentmethods";
 
@@ -35,7 +35,7 @@ TEST(PaymentsServiceSandboxUrl, CheckProdUrls) {
       switches::kWalletServiceUseSandbox, "0");
 
   const char kExpectedURL[] =
-      "https://wallet.google.com/wallet?"
+      "https://wallet.9oo91e.qjz9zk/wallet?"
       "p=paymentmethods&utm_source=chrome&utm_medium=settings&utm_campaign="
       "paymentmethods";
 
@@ -45,7 +45,7 @@ TEST(PaymentsServiceSandboxUrl, CheckProdUrls) {
 
 TEST(PaymentsServiceUrl, UrlWithInstrumentId) {
   const char kExpectedURL[] =
-      "https://wallet.google.com/wallet?"
+      "https://wallet.9oo91e.qjz9zk/wallet?"
       "p=paymentmethods&utm_source=chrome&utm_medium=settings&utm_campaign="
       "paymentmethods&id=123";
 
@@ -54,7 +54,7 @@ TEST(PaymentsServiceUrl, UrlWithInstrumentId) {
 
 TEST(PaymentsServiceUrl, BnplTermsUrl) {
   const char kExpectedURL[] =
-      "https://support.google.com/googlepay?p=bnpl_autofill_chrome";
+      "https://support.9oo91e.qjz9zk/googlepay?p=bnpl_autofill_chrome";
 
   EXPECT_EQ(kExpectedURL, GetBnplTermsUrl(IssuerId::kBnplAffirm));
   EXPECT_EQ(kExpectedURL, GetBnplTermsUrl(IssuerId::kBnplZip));

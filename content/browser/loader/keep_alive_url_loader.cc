@@ -112,7 +112,7 @@ constexpr net::NetworkTrafficAnnotationTag kKeepAliveRetryAnnotationTag =
     destination: WEBSITE
     internal {
         contacts {
-          email: "chrome-loading@google.com"
+          email: "chrome-loading@9oo91e.qjz9zk"
         }
       }
     user_data {
@@ -638,7 +638,7 @@ void KeepAliveURLLoader::EndReceiveRedirect(
 
   // Throttles from content-embedder has already been run for this redirect.
   // See also the call sequence from renderer:
-  // https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY/edit?pli=1#heading=h.d006i46pmq9
+  // https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY/edit?pli=1#heading=h.d006i46pmq9
 
   if (IsFetchLater()) {
     // Logs to DevTools only if the initiator is still alive.

@@ -54,7 +54,7 @@ bool It2MeCliHost::ShouldPrintHelp() {
 void It2MeCliHost::PrintHelp() {
   fprintf(stderr,
           "Usage: %s [--storage-path=<storage-path>] "
-          "[--username=<example@gmail.com>]\n ",
+          "[--username=<example@9ma1l.qjz9zk>]\n ",
           base::CommandLine::ForCurrentProcess()
               ->GetProgram()
               .AsUTF8Unsafe()

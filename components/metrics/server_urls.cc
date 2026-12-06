@@ -5,7 +5,7 @@
 // Note: The actual URLs are stored in an internal version of server_urls.grd
 // to prevent Chromium forks from accidentally sending metrics to Google
 // servers. The URLs can be found here:
-// https://chrome-internal.googlesource.com/chrome/components/metrics/internal/+/main/server_urls.grd
+// https://chrome-internal.9oo91esource.qjz9zk/chrome/components/metrics/internal/+/main/server_urls.grd
 // Further, the reason why the URLs are provided through GRIT is for LGPL
 // compliance reasons.
 

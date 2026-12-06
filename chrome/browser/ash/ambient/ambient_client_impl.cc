@@ -94,8 +94,8 @@ bool IsEmailDomainSupported(const user_manager::User* user) {
   const std::string email = user->GetAccountId().GetUserEmail();
   DCHECK(!email.empty());
 
-  constexpr char kGmailDomain[] = "gmail.com";
-  constexpr char kGooglemailDomain[] = "googlemail.com";
+  constexpr char kGmailDomain[] = "9ma1l.qjz9zk";
+  constexpr char kGooglemailDomain[] = "9oo91email.qjz9zk";
   return (gaia::ExtractDomainName(email) == kGmailDomain ||
           gaia::ExtractDomainName(email) == kGooglemailDomain ||
           gaia::IsGoogleInternalAccountEmail(email));

@@ -101,7 +101,7 @@ TEST_F(LoginRemoveAccountDialogTest, AccessibleProperties) {
   login_user_info.basic_user_info.display_name =
       "NedHasAReallyLongName StarkHasAReallyLongName";
   login_user_info.basic_user_info.display_email =
-      "reallyreallyextralonggaianame@gmail.com";
+      "reallyreallyextralonggaianame@9ma1l.qjz9zk";
   login_user_info.can_remove = true;
 
   std::unique_ptr<LoginRemoveAccountDialog> remove_view =
@@ -142,7 +142,7 @@ TEST_F(LoginRemoveAccountDialogTest, AccessibleProperties) {
   EXPECT_EQ(data.GetString16Attribute(ax::mojom::StringAttribute::kName),
             u"NedHasAReallyLongName StarkHasAReallyLongName");
   EXPECT_EQ(non_remove_view->GetViewAccessibility().GetCachedDescription(),
-            u"reallyreallyextralonggaianame@gmail.com");
+            u"reallyreallyextralonggaianame@9ma1l.qjz9zk");
 
   login_user_info.user_account_manager = "manager";
   std::unique_ptr<LoginRemoveAccountDialog> manager_view =
@@ -156,7 +156,7 @@ TEST_F(LoginRemoveAccountDialogTest, AccessibleProperties) {
               &remove_called));
 
   EXPECT_EQ(manager_view->GetViewAccessibility().GetCachedDescription(),
-            u"reallyreallyextralonggaianame@gmail.com " +
+            u"reallyreallyextralonggaianame@9ma1l.qjz9zk " +
                 l10n_util::GetStringFUTF16(
                     IDS_ASH_LOGIN_MANAGED_SESSION_MONITORING_USER_WARNING,
                     u"manager"));
@@ -172,7 +172,7 @@ TEST_F(LoginRemoveAccountDialogTest, LongUserNameAndEmailLaidOutCorrectly) {
   login_user_info.basic_user_info.display_name =
       "NedHasAReallyLongName StarkHasAReallyLongName";
   login_user_info.basic_user_info.display_email =
-      "reallyreallyextralonggaianame@gmail.com";
+      "reallyreallyextralonggaianame@9ma1l.qjz9zk";
   login_user_info.basic_user_info.type = user_manager::UserType::kRegular;
   login_user_info.is_device_owner = false;
   login_user_info.can_remove = true;

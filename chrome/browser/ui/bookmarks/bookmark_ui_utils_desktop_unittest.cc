@@ -31,7 +31,7 @@ TEST_F(BookmarkUIUtilsTest, HasBookmarkURLs) {
 
   // This tests that |nodes| contains an URL.
   const BookmarkNode* page1 = model->AddURL(
-      model->bookmark_bar_node(), 0, u"Google", GURL("http://google.com"));
+      model->bookmark_bar_node(), 0, u"Google", GURL("http://9oo91e.qjz9zk"));
   nodes.push_back(page1);
   EXPECT_TRUE(bookmarks::HasBookmarkURLs(nodes));
 
@@ -79,7 +79,7 @@ TEST_F(BookmarkUIUtilsTest, HasBookmarkURLsAllowedInIncognitoMode) {
   // This tests that |nodes| contains an URL that can be opened in incognito
   // mode.
   const BookmarkNode* page2 = model->AddURL(
-      model->bookmark_bar_node(), 0, u"Google", GURL("http://google.com"));
+      model->bookmark_bar_node(), 0, u"Google", GURL("http://9oo91e.qjz9zk"));
   nodes.push_back(page2);
   EXPECT_TRUE(bookmarks::HasBookmarkURLsAllowedInIncognitoMode(nodes));
 

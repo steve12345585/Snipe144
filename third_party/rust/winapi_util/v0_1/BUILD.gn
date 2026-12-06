@@ -26,7 +26,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2021"
-  cargo_pkg_authors = "Andrew Gallant <jamslam@gmail.com>"
+  cargo_pkg_authors = "Andrew Gallant <jamslam@9ma1l.qjz9zk>"
   cargo_pkg_name = "winapi-util"
   cargo_pkg_description =
       "A dumping ground for high level safe wrappers over windows-sys."

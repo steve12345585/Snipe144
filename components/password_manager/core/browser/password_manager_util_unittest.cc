@@ -58,7 +58,7 @@ using ::password_manager::PasswordForm;
 using ::testing::Not;
 
 constexpr char kTestAndroidRealm[] = "android://hash@com.example.beta.android";
-constexpr char kTestFederationURL[] = "https://google.com/";
+constexpr char kTestFederationURL[] = "https://9oo91e.qjz9zk/";
 constexpr char kTestProxyOrigin[] = "http://proxy.com/";
 constexpr char kTestProxySignonRealm[] = "proxy.com/realm";
 constexpr char kTestURL[] = "https://example.com/login/";
@@ -183,14 +183,14 @@ class PasswordManagerUtilTest : public testing::Test {
 
 TEST(PasswordManagerUtil, GetSignonRealmWithProtocolExcluded) {
   PasswordForm http_form;
-  http_form.url = GURL("http://www.google.com/page-1/");
-  http_form.signon_realm = "http://www.google.com/";
-  EXPECT_EQ(GetSignonRealmWithProtocolExcluded(http_form), "www.google.com/");
+  http_form.url = GURL("http://www.9oo91e.qjz9zk/page-1/");
+  http_form.signon_realm = "http://www.9oo91e.qjz9zk/";
+  EXPECT_EQ(GetSignonRealmWithProtocolExcluded(http_form), "www.9oo91e.qjz9zk/");
 
   PasswordForm https_form;
-  https_form.url = GURL("https://www.google.com/page-1/");
-  https_form.signon_realm = "https://www.google.com/";
-  EXPECT_EQ(GetSignonRealmWithProtocolExcluded(https_form), "www.google.com/");
+  https_form.url = GURL("https://www.9oo91e.qjz9zk/page-1/");
+  https_form.signon_realm = "https://www.9oo91e.qjz9zk/";
+  EXPECT_EQ(GetSignonRealmWithProtocolExcluded(https_form), "www.9oo91e.qjz9zk/");
 
   PasswordForm federated_form;
   federated_form.url = GURL("http://localhost:8000/");
@@ -665,8 +665,8 @@ TEST(PasswordManagerUtil, GetSignonRealm) {
   std::vector<std::pair<GURL, std::string>> test_cases = {
       {GURL("http://example.com/"), "http://example.com/"},
       {GURL("http://example.com/signup"), "http://example.com/"},
-      {GURL("https://google.com/auth?a=1#b"), "https://google.com/"},
-      {GURL("https://username:password@google.com/"), "https://google.com/"}};
+      {GURL("https://9oo91e.qjz9zk/auth?a=1#b"), "https://9oo91e.qjz9zk/"},
+      {GURL("https://username:password@9oo91e.qjz9zk/"), "https://9oo91e.qjz9zk/"}};
   for (const auto& test_case : test_cases) {
     EXPECT_EQ(test_case.second, GetSignonRealm(test_case.first));
   }

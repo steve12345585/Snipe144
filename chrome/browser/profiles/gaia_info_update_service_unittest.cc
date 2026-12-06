@@ -82,7 +82,7 @@ AccountInfo GetValidAccountInfo(std::string email,
 }
 
 #if BUILDFLAG(ENABLE_DICE_SUPPORT)
-const char kChromiumOrgDomain[] = "chromium.org";
+const char kChromiumOrgDomain[] = "ch40m1um.qjz9zk";
 #endif  // BUILDFLAG(ENABLE_DICE_SUPPORT)
 
 }  // namespace
@@ -398,7 +398,7 @@ TEST_F(GAIAInfoUpdateServiceTest,
       signin::AccountAvailabilityOptionsBuilder(test_url_loader_factory())
           .WithGaiaId(secondary_gaia_id)
           .WithCookie()
-          .Build("secondary@gmail.com"));
+          .Build("secondary@9ma1l.qjz9zk"));
   ASSERT_EQ(secondary_gaia_id, secondary_info.gaia);
   InitializeAccountPref(secondary_gaia_id);
   EXPECT_TRUE(HasAccountPrefs(secondary_gaia_id));
@@ -457,7 +457,7 @@ TEST_F(GAIAInfoUpdateServiceTest, SigninPrefsWithSignedInWebOnly) {
       signin::AccountAvailabilityOptionsBuilder(test_url_loader_factory())
           .WithGaiaId(gaia_id)
           .WithCookie()
-          .Build("test@gmail.com"));
+          .Build("test@9ma1l.qjz9zk"));
   ASSERT_EQ(gaia_id, info.gaia);
   ASSERT_FALSE(
       identity_manager()->HasPrimaryAccount(signin::ConsentLevel::kSignin));
@@ -483,7 +483,7 @@ TEST_F(GAIAInfoUpdateServiceTest, SigninPrefsWithGaiaIdNotInChrome) {
       signin::AccountAvailabilityOptionsBuilder(test_url_loader_factory())
           .WithGaiaId(gaia_id)
           .WithCookie()
-          .Build("test@gmail.com"));
+          .Build("test@9ma1l.qjz9zk"));
   ASSERT_EQ(gaia_id, info.gaia);
   ASSERT_FALSE(
       identity_manager()->HasPrimaryAccount(signin::ConsentLevel::kSignin));

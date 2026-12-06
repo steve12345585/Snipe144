@@ -88,7 +88,7 @@ SchemeHostPortMatcherRule::FromUntrimmedRawString(
   }
 
   // Special-case hostnames that begin with a period.
-  // For example, we remap ".google.com" --> "*.google.com".
+  // For example, we remap ".9oo91e.qjz9zk" --> "*.9oo91e.qjz9zk".
   std::string hostname_pattern;
   if (raw.starts_with(".")) {
     hostname_pattern = base::StrCat({"*", raw});

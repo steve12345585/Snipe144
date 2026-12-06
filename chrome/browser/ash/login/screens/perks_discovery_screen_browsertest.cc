@@ -72,12 +72,12 @@ constexpr char kCampaignsOOBEPerksPayload[] = R"(
                             "id": "google_one",
                             "title": "Get 100G of cloud storage",
                             "text": "Your Chromebook comes with 100GB of cloud storage. Enjoy plenty of space for all your files and photos with 12 months of Google One at no cost. Term apply.",
-                            "icon": "https://www.gstatic.com/chromeos-oobe-eng/oobe-perks/google_one_icon.svg",
+                            "icon": "https://www.95tat1c.qjz9zk/chromeos-oobe-eng/oobe-perks/google_one_icon.svg",
                             "content": {
                                 "illustration": {
                                     "height": "342px",
                                     "width": "406px",
-                                    "url": "https://www.gstatic.com/chromeos-oobe-eng/oobe-perks/google_one_illustration.svg"
+                                    "url": "https://www.95tat1c.qjz9zk/chromeos-oobe-eng/oobe-perks/google_one_illustration.svg"
                                 }
                             },
                             "primaryButton": {
@@ -116,11 +116,11 @@ constexpr char kCampaignsOOBEPerksMalformedPayload[] = R"(
                             "id": "google_one",
                             "title": "Get 100G of cloud storage",
                             "text": "Your Chromebook comes with 100GB of cloud storage. Enjoy plenty of space for all your files and photos with 12 months of Google One at no cost. Term apply.",
-                            "icon": "https://www.gstatic.com/chromeos-oobe-eng/oobe-perks/google_one_icon.svg",
+                            "icon": "https://www.95tat1c.qjz9zk/chromeos-oobe-eng/oobe-perks/google_one_icon.svg",
                             "content": {
                                 "illustration": {
                                     "height": "342px",
-                                    "url": "https://www.gstatic.com/chromeos-oobe-eng/oobe-perks/google_one_illustration.svg"
+                                    "url": "https://www.95tat1c.qjz9zk/chromeos-oobe-eng/oobe-perks/google_one_illustration.svg"
                                 }
                             },
                             "primaryButton": {

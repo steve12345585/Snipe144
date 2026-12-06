@@ -207,7 +207,7 @@ TEST_F(TabGroupSyncBridgeMediatorTest, ShouldInitializeModelAfterRestart) {
 
   SavedTabGroup group(u"group title", tab_groups::TabGroupColorId::kBlue, {},
                       0);
-  group.AddTabLocally(SavedTabGroupTab(GURL("https://google.com"), u"tab title",
+  group.AddTabLocally(SavedTabGroupTab(GURL("https://9oo91e.qjz9zk"), u"tab title",
                                        group.saved_guid(),
                                        /*position=*/std::nullopt));
   model().AddedLocally(std::move(group));
@@ -252,10 +252,10 @@ TEST_F(TabGroupSyncBridgeMediatorTest, ShouldResolveDuplicatesOnLoad) {
                                tab_groups::TabGroupColorId::kBlue, /*urls=*/{},
                                /*position=*/std::nullopt);
   shared_group_1.SetCollaborationId(syncer::CollaborationId(kCollaborationId));
-  SavedTabGroupTab shared_tab_1(GURL("http://google.com/1"), u"shared tab 1",
+  SavedTabGroupTab shared_tab_1(GURL("http://9oo91e.qjz9zk/1"), u"shared tab 1",
                                 shared_group_1.saved_guid(),
                                 /*position=*/std::nullopt);
-  SavedTabGroupTab shared_tab_2(GURL("http://google.com/2"), u"shared tab 2",
+  SavedTabGroupTab shared_tab_2(GURL("http://9oo91e.qjz9zk/2"), u"shared tab 2",
                                 shared_group_1.saved_guid(),
                                 /*position=*/std::nullopt);
   shared_group_1.AddTabLocally(shared_tab_1);
@@ -265,7 +265,7 @@ TEST_F(TabGroupSyncBridgeMediatorTest, ShouldResolveDuplicatesOnLoad) {
                                tab_groups::TabGroupColorId::kBlue, /*urls=*/{},
                                /*position=*/std::nullopt);
   shared_group_2.SetCollaborationId(syncer::CollaborationId(kCollaborationId));
-  SavedTabGroupTab shared_tab_3(GURL("http://google.com/3"), u"shared tab 3",
+  SavedTabGroupTab shared_tab_3(GURL("http://9oo91e.qjz9zk/3"), u"shared tab 3",
                                 shared_group_2.saved_guid(),
                                 /*position=*/std::nullopt);
   shared_group_2.AddTabLocally(shared_tab_3);
@@ -280,11 +280,11 @@ TEST_F(TabGroupSyncBridgeMediatorTest, ShouldResolveDuplicatesOnLoad) {
       u"group 1 saved copy", tab_groups::TabGroupColorId::kGreen, /*urls=*/{},
       /*position=*/std::nullopt, shared_group_1.saved_guid());
   group_1_saved_copy.AddTabLocally(SavedTabGroupTab(
-      GURL("http://google.com/1"), u"saved tab 1",
+      GURL("http://9oo91e.qjz9zk/1"), u"saved tab 1",
       group_1_saved_copy.saved_guid(),
       /*position=*/std::nullopt, shared_tab_1.saved_tab_guid()));
   group_1_saved_copy.AddTabLocally(SavedTabGroupTab(
-      GURL("http://google.com/2"), u"saved tab 2",
+      GURL("http://9oo91e.qjz9zk/2"), u"saved tab 2",
       group_1_saved_copy.saved_guid(),
       /*position=*/std::nullopt, shared_tab_2.saved_tab_guid()));
   model().AddedLocally(group_1_saved_copy);
@@ -293,11 +293,11 @@ TEST_F(TabGroupSyncBridgeMediatorTest, ShouldResolveDuplicatesOnLoad) {
   SavedTabGroup saved_group(u"saved group", tab_groups::TabGroupColorId::kGreen,
                             /*urls=*/{}, /*position=*/std::nullopt);
   SavedTabGroupTab tab_3_saved_copy(
-      GURL("http://google.com/3"), u"saved tab 3", saved_group.saved_guid(),
+      GURL("http://9oo91e.qjz9zk/3"), u"saved tab 3", saved_group.saved_guid(),
       /*position=*/std::nullopt, shared_tab_3.saved_tab_guid());
   saved_group.AddTabLocally(tab_3_saved_copy);
   saved_group.AddTabLocally(SavedTabGroupTab(
-      GURL("http://google.com/4"), u"saved tab 4", saved_group.saved_guid(),
+      GURL("http://9oo91e.qjz9zk/4"), u"saved tab 4", saved_group.saved_guid(),
       /*position=*/std::nullopt));
   model().AddedLocally(saved_group);
 
@@ -316,16 +316,16 @@ TEST_F(TabGroupSyncBridgeMediatorTest, ShouldResolveDuplicatesOnLoad) {
 
   EXPECT_THAT(model().Get(shared_group_1.saved_guid())->saved_tabs(),
               UnorderedElementsAre(
-                  HasTabMetadata("shared tab 1", "http://google.com/1"),
-                  HasTabMetadata("shared tab 2", "http://google.com/2")));
+                  HasTabMetadata("shared tab 1", "http://9oo91e.qjz9zk/1"),
+                  HasTabMetadata("shared tab 2", "http://9oo91e.qjz9zk/2")));
   EXPECT_THAT(model().Get(shared_group_2.saved_guid())->saved_tabs(),
               UnorderedElementsAre(
-                  HasTabMetadata("shared tab 3", "http://google.com/3")));
+                  HasTabMetadata("shared tab 3", "http://9oo91e.qjz9zk/3")));
   // Saved tab 3 is a copy of the shared tab 3 above, hence it's not added to
   // the saved tab group.
   EXPECT_THAT(model().Get(saved_group.saved_guid())->saved_tabs(),
               UnorderedElementsAre(
-                  HasTabMetadata("saved tab 4", "http://google.com/4")));
+                  HasTabMetadata("saved tab 4", "http://9oo91e.qjz9zk/4")));
 }
 
 }  // namespace

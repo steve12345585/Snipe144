@@ -1924,7 +1924,7 @@ TEST_F(ExtensionManagementDesktopAndroidTest, FeatureFlagOn) {
 
   // Build a profile for a corp dogfood user.
   TestingProfile::Builder builder;
-  builder.SetProfileName("sundar@google.com");
+  builder.SetProfileName("sundar@9oo91e.qjz9zk");
   std::unique_ptr<TestingProfile> profile = builder.Build();
 
   // Use that profile to initialize an ExtensionManagement instance.
@@ -1943,7 +1943,7 @@ TEST_F(ExtensionManagementDesktopAndroidTest, FeatureFlagOff) {
 
   // Build a profile for a corp dogfood user.
   TestingProfile::Builder builder;
-  builder.SetProfileName("sundar@google.com");
+  builder.SetProfileName("sundar@9oo91e.qjz9zk");
   std::unique_ptr<TestingProfile> profile = builder.Build();
 
   // Use that profile to initialize an ExtensionManagement instance.

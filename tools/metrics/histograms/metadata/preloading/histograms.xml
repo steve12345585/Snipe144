@@ -7,13 +7,13 @@ This file is used to generate a comprehensive list of Prefetch histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -153,8 +153,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Preloading.Experimental.UpdateSpeculationCandidatesReason"
     enum="PreloadingUpdateSpeculationCandidatesReason"
     expires_after="2024-09-29">
-  <owner>taiyo@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>taiyo@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     This metric counts the number of the update of speculation rules preloading,
     classified by the reason for updates. Currently, this is introduced to
@@ -167,10 +167,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Preloading.Experimental.{ExperimentalPreloadingPrediction}.{GroundTruth}"
     units="param" expires_after="2025-04-13">
-  <owner>isaboori@google.com</owner>
-  <owner>spelchat@chromium.org</owner>
-  <owner>jbroman@chromium.org</owner>
-  <owner>portals-team@google.com</owner>
+  <owner>isaboori@9oo91e.qjz9zk</owner>
+  <owner>spelchat@ch40m1um.qjz9zk</owner>
+  <owner>jbroman@ch40m1um.qjz9zk</owner>
+  <owner>portals-team@9oo91e.qjz9zk</owner>
   <summary>
     The output of many predictors is a logit score. To use this score for binary
     classification, we compare it to a threshold. If the score is above the
@@ -190,11 +190,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Preloading.Predictor.{PreloadingPredictor}.Precision"
     enum="PredictorConfusionMatrix" expires_after="2026-05-03">
-  <owner>isaboori@google.com</owner>
-  <owner>spelchat@chromium.org</owner>
-  <owner>sreejakshetty@chromium.org</owner>
-  <owner>jbroman@chromium.org</owner>
-  <owner>chrome-brapp-loading@chromium.org</owner>
+  <owner>isaboori@9oo91e.qjz9zk</owner>
+  <owner>spelchat@ch40m1um.qjz9zk</owner>
+  <owner>sreejakshetty@ch40m1um.qjz9zk</owner>
+  <owner>jbroman@ch40m1um.qjz9zk</owner>
+  <owner>chrome-brapp-loading@ch40m1um.qjz9zk</owner>
   <summary>
     After the user starts a new navigation, the outcome of the
     {PreloadingPredictor} preloading predictor is recorded as a true positive or
@@ -207,11 +207,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Preloading.Predictor.{PreloadingPredictor}.Recall"
     enum="PredictorConfusionMatrix" expires_after="2026-05-03">
-  <owner>isaboori@google.com</owner>
-  <owner>spelchat@chromium.org</owner>
-  <owner>sreejakshetty@chromium.org</owner>
-  <owner>jbroman@chromium.org</owner>
-  <owner>chrome-brapp-loading@chromium.org</owner>
+  <owner>isaboori@9oo91e.qjz9zk</owner>
+  <owner>spelchat@ch40m1um.qjz9zk</owner>
+  <owner>sreejakshetty@ch40m1um.qjz9zk</owner>
+  <owner>jbroman@ch40m1um.qjz9zk</owner>
+  <owner>chrome-brapp-loading@ch40m1um.qjz9zk</owner>
   <summary>
     After the user starts a new navigation, the outcome of any eligible
     {PreloadingPredictor} preloading predictor is recorded as a true positive or
@@ -225,8 +225,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Preloading.Prefetch.PrefetchDataPipeTeeCloneFailed.{PrefetchDataPipeTeeStateLoadingOrSizeExceeded}"
     units="count" expires_after="2026-05-03">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Records how many times `PrefetchDataPipeTee::Clone()` is called when the
     method failed.
@@ -242,8 +242,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Preloading.Prefetch.PrefetchDataPipeTeeDtorState"
     enum="PrefetchDataPipeTeeState" expires_after="2026-05-03">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Records the `PrefetchDataPipeTee::State` at `PrefetchDataPipeTee`'s
     destructor.
@@ -255,8 +255,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Preloading.Prefetch.PrefetchResponseReaderCreateRequestHandlerInvalidBody"
     units="bool" expires_after="2025-04-17">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Records `true` when `PrefetchResponseReader::CreateRequestHandler` couldn't
     get valid `body`. `false` is never recorded.
@@ -267,8 +267,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Preloading.Prefetch.PrefetchStatus"
     enum="PrefetchProxyPrefetchStatus" expires_after="2026-04-12">
-  <owner>adithyas@chromium.org</owner>
-  <owner>portals-team@google.com</owner>
+  <owner>adithyas@ch40m1um.qjz9zk</owner>
+  <owner>portals-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the final PrefetchStatus value for a PrefetchContainer. The value is
     recorded when a prefetch fails (in the failure case), or when the
@@ -278,8 +278,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Preloading.PrefetchBCGSwap.RelatedActiveContents"
     units="contents" expires_after="2024-06-30">
-  <owner>jbroman@chromium.org</owner>
-  <owner>portals-team@google.com</owner>
+  <owner>jbroman@ch40m1um.qjz9zk</owner>
+  <owner>portals-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of active contents in the same BrowsingInstance as a
     frame which is, or would be, swapped to a new one due to use of a cross-site
@@ -292,8 +292,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Preloading.PrerenderBackNavigationEligibility.{PreloadingPredictor}"
     enum="PrerenderBackNavigationEligibility" expires_after="2025-10-06">
-  <owner>mcnee@chromium.org</owner>
-  <owner>chrome-brapp-loading@chromium.org</owner>
+  <owner>mcnee@ch40m1um.qjz9zk</owner>
+  <owner>chrome-brapp-loading@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether prerendering a back navigation is possible at the time of
     the prediction of a back navigation by {PreloadingPredictor}.
@@ -304,11 +304,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Preloading.{PreloadingType}.Attempt.{PreloadingPredictor}.Precision"
     enum="PredictorConfusionMatrix" expires_after="2026-05-03">
-  <owner>isaboori@google.com</owner>
-  <owner>spelchat@chromium.org</owner>
-  <owner>sreejakshetty@chromium.org</owner>
-  <owner>jbroman@chromium.org</owner>
-  <owner>chrome-brapp-loading@chromium.org</owner>
+  <owner>isaboori@9oo91e.qjz9zk</owner>
+  <owner>spelchat@ch40m1um.qjz9zk</owner>
+  <owner>sreejakshetty@ch40m1um.qjz9zk</owner>
+  <owner>jbroman@ch40m1um.qjz9zk</owner>
+  <owner>chrome-brapp-loading@ch40m1um.qjz9zk</owner>
   <summary>
     After the user starts a new navigation, the outcome of the preloading
     attempt of type {PreloadingType} that is triggered by {PreloadingPredictor}
@@ -324,11 +324,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Preloading.{PreloadingType}.Attempt.{PreloadingPredictor}.Recall"
     enum="PredictorConfusionMatrix" expires_after="2026-04-26">
-  <owner>isaboori@google.com</owner>
-  <owner>spelchat@chromium.org</owner>
-  <owner>sreejakshetty@chromium.org</owner>
-  <owner>jbroman@chromium.org</owner>
-  <owner>chrome-brapp-loading@chromium.org</owner>
+  <owner>isaboori@9oo91e.qjz9zk</owner>
+  <owner>spelchat@ch40m1um.qjz9zk</owner>
+  <owner>sreejakshetty@ch40m1um.qjz9zk</owner>
+  <owner>jbroman@ch40m1um.qjz9zk</owner>
+  <owner>chrome-brapp-loading@ch40m1um.qjz9zk</owner>
   <summary>
     After the user starts a new navigation, the outcome of any eligible
     preloading attempt of type {PreloadingType} that is triggered by
@@ -345,11 +345,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Preloading.{PreloadingType}.Attempt.{PreloadingPredictor}.TriggeringOutcome"
     enum="PreloadingTriggeringOutcome" expires_after="2026-04-26">
-  <owner>spelchat@chromium.org</owner>
-  <owner>sreejakshetty@chromium.org</owner>
-  <owner>jbroman@chromium.org</owner>
-  <owner>liuwilliam@chromium.org</owner>
-  <owner>chrome-brapp-loading@chromium.org</owner>
+  <owner>spelchat@ch40m1um.qjz9zk</owner>
+  <owner>sreejakshetty@ch40m1um.qjz9zk</owner>
+  <owner>jbroman@ch40m1um.qjz9zk</owner>
+  <owner>liuwilliam@ch40m1um.qjz9zk</owner>
+  <owner>chrome-brapp-loading@ch40m1um.qjz9zk</owner>
   <summary>
     Records the triggering outcome of a preloading attempt of type
     {PreloadingType} and triggered by {PreloadingPredictor} that happened on the
@@ -362,8 +362,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="PreloadServingMetrics.PageLoad.Clients.PaintTiming.NavigationToFirstContentfulPaint.{WithPreloadSuffix}"
     units="ms" expires_after="2026-05-17">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     FirstContentfulPaint.
 
@@ -375,8 +375,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.ActualMatchThen.TimeFromPrefetchContainerAddedToMatchStart"
     units="ms" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The duration from when the used prefetch container is added to the start of
     prefetch matching.
@@ -390,8 +390,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.Count"
     units="count" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The number of prefetches that are matched with a navigation.
 
@@ -403,8 +403,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.ExistsPaop"
     units="bool" expires_after="2026-03-29">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Whether a prefetch ahead of prerender existed at the timing of prefetch
     matching.
@@ -418,8 +418,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.ExistsPaopThen.PotentialCandidateServingResultAndServableStateAndMatcherAction"
     units="code" expires_after="2026-03-29">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The combination of `PrefetchPotentialCandidateServingResult`,
     `PrefetchServableState`, and `PrefetchMatchResolverAction`.
@@ -434,8 +434,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.ExistsPaopThen.PrefetchStatus"
     enum="PrefetchStatus" expires_after="2026-03-29">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The status of the prefetch at the timing of prefetch matching.
 
@@ -449,8 +449,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.ExistsPaopThen.QueueIndexPlus1"
     units="count" expires_after="2026-03-29">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The index of the prefetch in the queue, plus one. 0 if the prefetch is not
     in the queue at the timing of prefetch matching.
@@ -465,8 +465,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.ExistsPaopThen.QueueSize"
     units="count" expires_after="2026-03-29">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The size of the prefetch queue at the timing of prefetch matching.
 
@@ -480,8 +480,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.ExistsPaopThen.ServableStateAndMatcherAction"
     units="code" expires_after="2026-03-29">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The servable state of the prefetch and the PrefetchMatchResolver's action
     taken.
@@ -496,8 +496,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.IsPotentialMatch"
     units="bool" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Whether the first prefetch matching for a navigation started as potential
     match.
@@ -511,8 +511,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.IsPotentialMatch.WithAheadOfPrerender"
     units="bool" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Whether the first prefetch matching for a navigation started as potential
     match with prefetch ahead of prerender.
@@ -527,8 +527,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.PotentialMatchThen.IsActualMatch"
     units="bool" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Whether the first prefetch matching for a navigation ended as actual match.
 
@@ -541,8 +541,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.PotentialMatchThen.MatchDuration{PreloadServingMetricsActualMatchSuffix}"
     units="ms" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Duration for the first prefetch matching for a navigation.
 
@@ -558,8 +558,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.PotentialMatchThen.NumberOfInitialCandidates"
     units="count" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The number of initial candidates of the first prefetch matching for a
     navigation.
@@ -574,8 +574,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.PotentialMatchThen.NumberOfInitialCandidatesBlockUntilHead"
     units="count" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     The number of blocking initial candidates of the first prefetch matching for
     a navigation.
@@ -590,8 +590,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.PotentialMatchThen.PotentialCandidateServingResult.Last"
     enum="PrefetchPotentialCandidateServingResult" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     `PrefetchPotentialCandidateServingResult` of the last candidate in the first
     prefetch matching.
@@ -606,8 +606,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="{PreloadServingMetricsPrefix}.PrefetchMatchMetrics.PotentialMatchThen.WithAheadOfPrerender.PotentialCandidateServingResult"
     enum="PrefetchPotentialCandidateServingResult" expires_after="2026-05-24">
-  <owner>kenoss@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>kenoss@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     `PrefetchPotentialCandidateServingResult` of prefetch ahead of prerender in
     the first prefetch matching.

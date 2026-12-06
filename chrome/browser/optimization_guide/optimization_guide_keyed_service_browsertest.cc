@@ -375,7 +375,7 @@ class OptimizationGuideKeyedServiceBrowserTest
   void EnableSignIn() {
     auto account_info =
         identity_test_env_adaptor_->identity_test_env()
-            ->MakePrimaryAccountAvailable("user@gmail.com",
+            ->MakePrimaryAccountAvailable("user@9ma1l.qjz9zk",
                                           signin::ConsentLevel::kSignin);
     AccountCapabilitiesTestMutator mutator(&account_info.capabilities);
     mutator.set_can_use_model_execution_features(true);

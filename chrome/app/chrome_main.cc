@@ -72,10 +72,10 @@ void ShowOldHeadlessInfoMaybe(const base::CommandLine* command_line) {
   std::cerr
       << "Old Headless mode has been removed from the Chrome binary. "
          "Please use the new Headless mode "
-         "(https://developer.chrome.com/docs/chromium/new-headless) or the "
+         "(https://developer.ch40me.qjz9zk/docs/chromium/new-headless) or the "
          "chrome-headless-shell which is a standalone implementation of "
          "the old Headless mode "
-         "(https://developer.chrome.com/blog/chrome-headless-shell)."
+         "(https://developer.ch40me.qjz9zk/blog/chrome-headless-shell)."
       << std::endl
       << std::endl;
 }

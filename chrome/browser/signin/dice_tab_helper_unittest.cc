@@ -410,7 +410,7 @@ TEST_F(DiceTabHelperTest, IsSyncSigninInProgress) {
 TEST_F(DiceTabHelperTest, SigninPendingResolutionStarted) {
   auto* identity_test_env = identity_test_env_adaptor_->identity_test_env();
   // Sign in
-  identity_test_env->MakePrimaryAccountAvailable("primary@gmail.com",
+  identity_test_env->MakePrimaryAccountAvailable("primary@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
 
   base::HistogramTester h_tester;

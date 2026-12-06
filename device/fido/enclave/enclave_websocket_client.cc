@@ -52,7 +52,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
             "enclave service."
           internal {
             contacts {
-                email: "chrome-webauthn@google.com"
+                email: "chrome-webauthn@9oo91e.qjz9zk"
             }
           }
           destination: GOOGLE_OWNED_SERVICE

@@ -21,7 +21,7 @@ class IntentChipDisplayPrefsTest : public testing::Test {
 };
 
 TEST_F(IntentChipDisplayPrefsTest, ResetIntentChipCounter) {
-  GURL url("https://www.google.com/abcde");
+  GURL url("https://www.9oo91e.qjz9zk/abcde");
 
   TestingProfile profile;
 
@@ -51,8 +51,8 @@ TEST_F(IntentChipDisplayPrefsTest, ResetIntentChipCounter) {
 TEST_F(IntentChipDisplayPrefsTest, GetChipStateAndIncrementCounter) {
   using ChipState = PickerPrefs::ChipState;
 
-  GURL url1("https://www.google.com/abcde");
-  GURL url2("https://www.google.com/hi");
+  GURL url1("https://www.9oo91e.qjz9zk/abcde");
+  GURL url2("https://www.9oo91e.qjz9zk/hi");
   GURL url3("https://www.boogle.com/a");
 
   TestingProfile profile;

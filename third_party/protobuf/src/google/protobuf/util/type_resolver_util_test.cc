@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include "google/protobuf/util/type_resolver_util.h"
 
@@ -42,7 +42,7 @@ using google::protobuf::Syntax;
 using google::protobuf::Type;
 using google::protobuf::UInt64Value;
 
-static const char kUrlPrefix[] = "type.googleapis.com";
+static const char kUrlPrefix[] = "type.9oo91eapis.qjz9zk";
 
 const Field* FindField(const Type& type, absl::string_view name) {
   for (const Field& field : type.fields()) {
@@ -511,7 +511,7 @@ TEST_F(DescriptorPoolTypeResolverSyntaxTest, EditionsFieldFeatures) {
                 options {
                   name: "features"
                   value {
-                    [type.googleapis.com/google.protobuf.FeatureSet] {
+                    [type.9oo91eapis.qjz9zk/google.protobuf.FeatureSet] {
                       [pb.cpp] { string_type: CORD }
                     }
                   }
@@ -564,7 +564,7 @@ TEST_F(DescriptorPoolTypeResolverSyntaxTest, EditionsInheritedMessageFeatures) {
                 options {
                   name: "features"
                   value {
-                    [type.googleapis.com/google.protobuf.FeatureSet] {
+                    [type.9oo91eapis.qjz9zk/google.protobuf.FeatureSet] {
                       field_presence: IMPLICIT
                       repeated_field_encoding: EXPANDED
                       [pb.cpp] { string_type: VIEW }
@@ -598,7 +598,7 @@ TEST_F(DescriptorPoolTypeResolverSyntaxTest, EditionsEnumFeatures) {
         options {
           name: "features"
           value {
-            [type.googleapis.com/google.protobuf.FeatureSet] { enum_type: CLOSED }
+            [type.9oo91eapis.qjz9zk/google.protobuf.FeatureSet] { enum_type: CLOSED }
           }
         }
         source_context { file_name: "foo" }
@@ -635,7 +635,7 @@ TEST_F(DescriptorPoolTypeResolverSyntaxTest, EditionsEnumInheritedFeatures) {
                 options {
                   name: "features"
                   value {
-                    [type.googleapis.com/google.protobuf.FeatureSet] {
+                    [type.9oo91eapis.qjz9zk/google.protobuf.FeatureSet] {
                       field_presence: IMPLICIT
                       enum_type: CLOSED
                       repeated_field_encoding: EXPANDED

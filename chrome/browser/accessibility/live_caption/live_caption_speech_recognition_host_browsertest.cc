@@ -191,7 +191,7 @@ IN_PROC_BROWSER_TEST_F(LiveCaptionSpeechRecognitionHostTest,
   ExpectIsWidgetVisible(true);
 
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("http://www.google.com")));
+      ui_test_utils::NavigateToURL(browser(), GURL("http://www.9oo91e.qjz9zk")));
   content::WaitForLoadStop(
       browser()->tab_strip_model()->GetActiveWebContents());
   content::RenderFrameHost* new_frame_host = browser()

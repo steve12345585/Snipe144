@@ -732,12 +732,12 @@ TEST_F(PasswordStoreTest, GetLoginsWithPSL) {
 TEST_F(PasswordStoreTest, GetLoginsPSLDisabled) {
   static constexpr PasswordFormData kTestCredentials[] = {
       // Credential that is an exact match of the observed form.
-      {PasswordForm::Scheme::kHtml, "https://accounts.google.com/",
-       "https://accounts.google.com/login", "", u"", u"", u"", u"username_1",
+      {PasswordForm::Scheme::kHtml, "https://accounts.9oo91e.qjz9zk/",
+       "https://accounts.9oo91e.qjz9zk/login", "", u"", u"", u"", u"username_1",
        u"12345"},
       // Credential that looks like a PSL match.
-      {PasswordForm::Scheme::kHtml, "https://some.other.google.com/",
-       "https://some.other.google.com/path", "", u"", u"", u"", u"username_2",
+      {PasswordForm::Scheme::kHtml, "https://some.other.9oo91e.qjz9zk/",
+       "https://some.other.9oo91e.qjz9zk/path", "", u"", u"", u"", u"username_2",
        u"123456"}};
 
   scoped_refptr<PasswordStore> store = CreatePasswordStore();
@@ -751,8 +751,8 @@ TEST_F(PasswordStoreTest, GetLoginsPSLDisabled) {
   }
 
   PasswordFormDigest observed_form = {PasswordForm::Scheme::kHtml,
-                                      "https://accounts.google.com/",
-                                      GURL("https://accounts.google.com/")};
+                                      "https://accounts.9oo91e.qjz9zk/",
+                                      GURL("https://accounts.9oo91e.qjz9zk/")};
 
   MockPasswordStoreConsumer mock_consumer;
   PasswordForm expected_form(*all_credentials[0]);

@@ -29,7 +29,7 @@ namespace calendar {
 namespace {
 const char kTestCalendarColorId[] = "5";
 const char kTestPrimaryCalendarColorId[] = "14";
-const char kTestPrimaryCalendarSummary[] = "test1@google.com";
+const char kTestPrimaryCalendarSummary[] = "test1@9oo91e.qjz9zk";
 const char kTestUserAgent[] = "test-user-agent";
 }
 
@@ -142,7 +142,7 @@ TEST_F(CalendarApiRequestsTest, GetEventListRequest) {
         request_sender_.get(), *url_generator_,
         test_util::CreateQuitCallback(
             &run_loop, test_util::CreateCopyResultCallback(&error, &events)),
-        start, end, /*calendar_id=*/"test1@google.com",
+        start, end, /*calendar_id=*/"test1@9oo91e.qjz9zk",
         /*calendar_color_id=*/kTestCalendarColorId);
 
     request_sender_->StartRequestWithAuthRetry(std::move(request));
@@ -152,7 +152,7 @@ TEST_F(CalendarApiRequestsTest, GetEventListRequest) {
   EXPECT_EQ(HTTP_SUCCESS, error);
   EXPECT_EQ(net::test_server::METHOD_GET, http_request_.method);
   EXPECT_EQ(
-      "/calendar/v3/calendars/test1@google.com/events"
+      "/calendar/v3/calendars/test1@9oo91e.qjz9zk/events"
       "?timeMin=2021-06-13T10%3A00%3A00.000Z"
       "&timeMax=2021-06-16T10%3A00%3A00.000Z"
       "&singleEvents=true"

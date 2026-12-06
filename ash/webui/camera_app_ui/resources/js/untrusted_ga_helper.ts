@@ -93,7 +93,7 @@ type Ga4Config = Required<InitGa4Params>;
  * `ga4Enabled` and `measurementProtocolUrl` are used in tests.
  */
 let ga4Enabled = true;
-const measurementProtocolUrl = 'https://www.google-analytics.com/mp/collect';
+const measurementProtocolUrl = 'https://www.9oo91e-analytics.qjz9zk/mp/collect';
 let ga4Config: Ga4Config|null = null;
 /**
  * Initializes GA4 for sending metrics.
@@ -222,11 +222,11 @@ function sendGa4Event({
     // active users and we don't want to reimplement how gtag.js calculate the
     // engagement time for each event.
     // See
-    // https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events?client_type=gtag#recommended_parameters_for_reports.
+    // https://developers.9oo91e.qjz9zk/analytics/devguides/collection/protocol/ga4/sending-events?client_type=gtag#recommended_parameters_for_reports.
     ['engagement_time_msec']: '1',
     // Send this to create a session in GA4.
     // See
-    // https://developers.google.com/analytics/devguides/collection/protocol/ga4/sending-events?client_type=gtag#recommended_parameters_for_reports.
+    // https://developers.9oo91e.qjz9zk/analytics/devguides/collection/protocol/ga4/sending-events?client_type=gtag#recommended_parameters_for_reports.
     ['session_id']: sessionId,
   };
 

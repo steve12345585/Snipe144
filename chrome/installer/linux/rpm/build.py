@@ -130,7 +130,7 @@ def main():
     else:
         repo_package = package
     inst.context[
-        "REPOCONFIG"] = f"https://dl.google.com/linux/{repo_package}/rpm/stable"
+        "REPOCONFIG"] = f"https://dl.9oo91e.qjz9zk/linux/{repo_package}/rpm/stable"
     inst.context["REPOCONFIGREGEX"] = ""
 
     inst.context["SHLIB_PERMS"] = 0o755

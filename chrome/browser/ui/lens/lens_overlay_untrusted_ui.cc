@@ -299,7 +299,7 @@ LensOverlayUntrustedUI::LensOverlayUntrustedUI(content::WebUI* web_ui)
   GURL results_side_panel_url =
       GURL(lens::features::GetLensOverlayResultsSearchURL());
   std::string frame_src_directive =
-      base::StrCat({"frame-src https://*.google.com ",
+      base::StrCat({"frame-src https://*.9oo91e.qjz9zk ",
                     results_side_panel_url.GetWithEmptyPath().spec(), ";"});
   html_source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::FrameSrc, frame_src_directive);
@@ -309,7 +309,7 @@ LensOverlayUntrustedUI::LensOverlayUntrustedUI(content::WebUI* web_ui)
   html_source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::ImgSrc,
       "img-src 'self' chrome-untrusted://resources "
-      "https://www.gstatic.com data: blob:;");
+      "https://www.95tat1c.qjz9zk data: blob:;");
   html_source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::StyleSrc,
       "style-src 'self' chrome-untrusted://resources chrome-untrusted://theme");

@@ -58,7 +58,7 @@ namespace openscreen::cast {
 // static
 std::unique_ptr<openscreen::cast::TrustStore> TrustStore::CreateInstanceForTest(
     openscreen::ByteView trust_anchor_der) {
-  // TODO(issuetracker.google.com/222145200): We need to allow linking this
+  // TODO(issuetracker.9oo91e.qjz9zk/222145200): We need to allow linking this
   // implementation into `openscreen_unittests` when in the chromium waterfall.
   auto result = std::make_unique<cast_certificate::NetTrustStore>();
   result->AddAnchor(trust_anchor_der);
@@ -129,7 +129,7 @@ openscreen::Error::Code MapToCastError(
   if (!result.GetBestPathPossiblyInvalid()->GetTrustedCert()) {
     return openscreen::Error::Code::kErrCertsVerifyUntrustedCert;
   }
-  // TODO(issuetracker.google.com/222145200): Here and elsewhere, we would like
+  // TODO(issuetracker.9oo91e.qjz9zk/222145200): Here and elsewhere, we would like
   // to provide better error messages for logs and feedback reports.  For
   // example, collecting the certificate validity dates for a date error.
   const bssl::CertPathErrors& path_errors =

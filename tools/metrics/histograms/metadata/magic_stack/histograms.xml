@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of magic stack histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -53,8 +53,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.ContextMenu.OpenCustomizeSettings"
     enum="ModuleType" expires_after="2026-03-29">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total count that the context menu item to open customize settings
     is clicked. The histogram is logged on a NewTabPage and is logged
@@ -64,8 +64,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.ContextMenu.RemoveModuleV2"
     enum="ModuleType" expires_after="2026-03-29">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total count that the context menu item to remove a module is
     clicked. The histogram is logged on a NewTabPage and is logged Android-only.
@@ -74,8 +74,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.ContextMenu.ShownV2"
     enum="ModuleType" expires_after="2026-03-29">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total count of times that the context menu of a module is shown
     on the magic stack of a NewTabPage. The histogram is logged on Android-only.
@@ -84,8 +84,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.Module.Click" enum="ModuleType"
     expires_after="2026-03-29">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total count of clicks on different modules of the magic stack on
     the NewTabPage. The histogram is logged every time when a module is clicked,
@@ -96,8 +96,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="MagicStack.Clank.NewTabPage.Module.FetchDataDurationMs.{ModuleType}"
     units="ms" expires_after="2026-03-29">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the duration from building a module to the time when the module
     returns a successful fetching data response. The histogram is logged when
@@ -109,8 +109,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="MagicStack.Clank.NewTabPage.Module.FetchDataFailedDurationMs.{ModuleType}"
     units="ms" expires_after="2026-05-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the duration from building a module to the time when the module
     returns a response of no data to show. The histogram is logged when showing
@@ -122,8 +122,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="MagicStack.Clank.NewTabPage.Module.FetchDataTimeoutDurationMs.{ModuleType}"
     units="ms" expires_after="2026-05-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the duration from building a module to the time when it returns a
     response after timeout. The histogram is logged when showing the magic stack
@@ -134,8 +134,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.Module.FetchDataTimeoutTypeV2"
     enum="ModuleType" expires_after="2026-05-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the types of modules which didn't respond before the timer timeout.
     The histogram is logged when showing the magic stack on NewTabPage,
@@ -145,8 +145,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.Module.FirstModuleShownDurationMs"
     units="ms" expires_after="2026-04-12">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the duration from building the first module to the time when the
     recyclerview becomes visible, i.e., the first highest ranking module returns
@@ -157,8 +157,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.Module.ProfileReadyDelayMs"
     units="ms" expires_after="2026-05-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time spent between triggering to show modules and fetch the
     module list when the profile is ready. The histogram is logged when showing
@@ -168,8 +168,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.Module.TopImpressionV2"
     enum="ModuleType" expires_after="2026-05-03">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Record the total count of times that a module is shown on the magic stack of
     a NewTabPage. The histogram is logged on Android-only.
@@ -178,8 +178,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.NotScrollable" units="count"
     expires_after="2026-05-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the total count of times that magic stack is not scrollable. The
     histogram is logged when showing the magic stack on NewTabPage,
@@ -189,8 +189,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.NewTabPage.Scrollable.{ScrollState}"
     units="count" expires_after="2026-05-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the total count of times that magic stack is scrollable and the
     number of times it has been scrolled or not. The histogram is logged when
@@ -202,8 +202,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="MagicStack.Clank.NewTabPage.Segmentation.FetchRankingResultsDurationMs"
     units="ms" expires_after="2026-04-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the duration from calling the segmentation API to fetch a ranking to
     the time when a response returns. The histogram is logged when showing the
@@ -214,8 +214,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="MagicStack.Clank.NewTabPage.{HostSurfaceState}.Module.{ModuleType}.Build"
     enum="ModulePosition" expires_after="2026-04-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the type and position of a module when it is added to the magic
     stack of a NewTabPage. {HostSurfaceState} indicates whether the histogram is
@@ -228,8 +228,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="MagicStack.Clank.NewTabPage.{HostSurfaceState}.Module.{ModuleType}.Click"
     enum="ModulePosition" expires_after="2026-04-26">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the type and position of a module when it is clicked by users on the
     magic stack of a NewTabPage. {HostSurfaceState} indicates whether the
@@ -243,8 +243,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="MagicStack.Clank.NewTabPage.{HostSurfaceState}.Module.{ModuleType}.Impression"
     enum="ModulePosition" expires_after="2026-04-12">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records the type and position of a module when it is visible to users on the
     magic stack of a NewTabPage. {HostSurfaceState} indicates whether the
@@ -258,8 +258,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="MagicStack.Clank.NewTabPage.{HostSurfaceState}.Module.{ModuleType}.ImpressionCountBeforeInteraction"
     units="count" expires_after="2026-04-12">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     This histogram is currently logged only for educational tip cards. It tracks
     the number of times a module has been shown before user interaction and is
@@ -275,8 +275,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.Settings.{ToggleState}" enum="ModuleType"
     expires_after="2026-03-01">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Records when a module is activated or deactivated in the configuration page
     of the magic stack. The resulting histogram, which is enumerated, tallies
@@ -289,8 +289,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MagicStack.Clank.SingleTab.SeeMoreLinkClicked" enum="Boolean"
     expires_after="2026-05-26">
-  <owner>hanxi@google.com</owner>
-  <owner>huangs@google.com</owner>
+  <owner>hanxi@9oo91e.qjz9zk</owner>
+  <owner>huangs@9oo91e.qjz9zk</owner>
   <summary>
     Records each time the Single Tab Card's &quot;See more&quot; link is
     clicked, Android-only.

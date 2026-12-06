@@ -42,7 +42,7 @@ class GetReceiverConnectionInfoRequest : public boca::BocaRequest::Delegate {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "cros-edu-eng@google.com"
+              email: "cros-edu-eng@9oo91e.qjz9zk"
             }
           }
           last_reviewed: "2025-09-09"

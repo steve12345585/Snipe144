@@ -41,7 +41,7 @@ export function getHtml(this: CrInputDemoElement) {
       placeholder="username"
       .value="${this.emailValue_}"
       @value-changed="${this.onEmailValueChanged_}">
-    <div slot="inline-suffix" class="domain-name">@chromium.org</div>
+    <div slot="inline-suffix" class="domain-name">@ch40m1um.qjz9zk</div>
   </cr-input>
 
   <cr-input

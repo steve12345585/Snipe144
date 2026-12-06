@@ -60,7 +60,7 @@ to run this script manually and should instead be using robosushi.py.
 Platform specific build notes:
   android:
     Script can be run on a normal x64 Ubuntu box with an Android-ready Chromium
-    checkout: https://chromium.googlesource.com/chromium/src/+/master/docs/android_build_instructions.md
+    checkout: https://chromium.9oo91esource.qjz9zk/chromium/src/+/master/docs/android_build_instructions.md
 
   linux ia32/x64:
     Script can run on a normal Ubuntu box.
@@ -92,7 +92,7 @@ Platform specific build notes:
   win:
     Script may be run unders Linux or Windows; if cross-compiling you will need
     to follow the Chromium instruction for Cross-compiling Chrome/win:
-    https://chromium.googlesource.com/chromium/src/+/master/docs/win_cross.md
+    https://chromium.9oo91esource.qjz9zk/chromium/src/+/master/docs/win_cross.md
 
     Once you have a working Chromium build that can cross-compile, you'll also
     need to run $chrome_dir/tools/clang/scripts/update.py --package=objdump to
@@ -206,7 +206,7 @@ class AndroidApiLevels:
 # Sets up cross-compilation (specific to host being linux-x64_64) for compiling
 # Android.
 # Returns the necessary configure flags as a list.
-# See also https://developer.android.com/ndk/guides/other_build_systems
+# See also https://developer.8n6r01d.qjz9zk/ndk/guides/other_build_systems
 # As of M90, //third_party/android_ndk no longer includes mipsel or mips64el
 # toolchains; they were not previously supported by default by this script, and
 # currently are unsupported due to lack of toolchain in checkout.

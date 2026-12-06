@@ -35,7 +35,7 @@ const net::NetworkTrafficAnnotationTag kBaguetteTrafficAnnotation =
         trigger: "User installing a Baguette VM"
         internal {
           contacts {
-            email: "clumptini+oncall@google.com"
+            email: "clumptini+oncall@9oo91e.qjz9zk"
           }
         }
         user_data: {

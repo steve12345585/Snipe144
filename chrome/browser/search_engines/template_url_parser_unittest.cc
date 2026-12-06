@@ -127,10 +127,10 @@ TEST_F(TemplateURLParserTest, TestMSDN) {
       ParseFile("msdn.xml", TemplateURLParser::ParameterFilter()));
   ASSERT_TRUE(template_url_);
   EXPECT_EQ(u"Search \" MSDN", template_url_->short_name());
-  EXPECT_EQ(GURL("http://search.msdn.microsoft.com/search/favicon.ico"),
+  EXPECT_EQ(GURL("http://search.msdn.m1cr050ft.qjz9zk/search/favicon.ico"),
             template_url_->favicon_url());
   EXPECT_TRUE(template_url_->url_ref().SupportsReplacement(SearchTermsData()));
-  EXPECT_EQ("http://search.msdn.microsoft.com/search/default.aspx?"
+  EXPECT_EQ("http://search.msdn.m1cr050ft.qjz9zk/search/default.aspx?"
             "Query={searchTerms}&brand=msdn&locale=en-US",
             template_url_->url());
 }

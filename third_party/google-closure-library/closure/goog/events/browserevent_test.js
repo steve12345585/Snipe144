@@ -85,7 +85,7 @@ testSuite({
   },
 
   /**
-   * @see https://bugzilla.mozilla.org/show_bug.cgi?id=497780
+   * @see https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=497780
    * @suppress {visibility} suppression added to enable type checking
    */
   testInvalidNodeBug() {
@@ -94,7 +94,7 @@ testSuite({
     const event = {};
     event.relatedTarget = {};
     event.relatedTarget.__defineGetter__('nodeName', () => {
-      throw new Error('https://bugzilla.mozilla.org/show_bug.cgi?id=497780');
+      throw new Error('https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=497780');
     });
     assertThrows(/**
                     @suppress {missingProperties} suppression added to enable

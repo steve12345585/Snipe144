@@ -241,9 +241,9 @@ IN_PROC_BROWSER_TEST_P(TurnSyncOnHelperBrowserTestWithParam,
                               ->CreateAccountAvailabilityOptionsBuilder()
                               .AsPrimary(signin::ConsentLevel::kSignin)
                               .WithCookie()
-                              .Build("first@gmail.com"));
+                              .Build("first@9ma1l.qjz9zk"));
   auto secondary_accounts_info =
-      SetAccountsCookiesAndTokens({"second@gmail.com", "third@gmail.com"});
+      SetAccountsCookiesAndTokens({"second@9ma1l.qjz9zk", "third@9ma1l.qjz9zk"});
   AccountInfo second_account_info = secondary_accounts_info[0];
   AccountInfo third_account_info = secondary_accounts_info[1];
   CoreAccountId first_account_id = primary_account_info.account_id;
@@ -375,7 +375,7 @@ IN_PROC_BROWSER_TEST_F(TurnSyncOnHelperBrowserTest, UndoSyncRemoveAccount) {
                               ->CreateAccountAvailabilityOptionsBuilder()
                               .AsPrimary(signin::ConsentLevel::kSignin)
                               .WithCookie()
-                              .Build("account@gmail.com"));
+                              .Build("account@9ma1l.qjz9zk"));
   CoreAccountId account_id = account_info.account_id;
 
   base::RunLoop run_loop;
@@ -428,7 +428,7 @@ IN_PROC_BROWSER_TEST_F(TurnSyncOnHelperBrowserTest,
   Profile* profile = GetProfile();
   // Set up first account.
   AccountInfo first_account_info =
-      identity_test_env()->MakeAccountAvailable("first@gmail.com");
+      identity_test_env()->MakeAccountAvailable("first@9ma1l.qjz9zk");
   identity_test_env()->UpdateAccountInfoForAccount(first_account_info);
   CoreAccountId first_account_id = first_account_info.account_id;
 
@@ -482,9 +482,9 @@ IN_PROC_BROWSER_TEST_F(
                               ->CreateAccountAvailabilityOptionsBuilder()
                               .AsPrimary(signin::ConsentLevel::kSignin)
                               .WithCookie()
-                              .Build("first@gmail.com"));
+                              .Build("first@9ma1l.qjz9zk"));
   auto secondary_accounts_info =
-      SetAccountsCookiesAndTokens({"second@gmail.com", "third@gmail.com"});
+      SetAccountsCookiesAndTokens({"second@9ma1l.qjz9zk", "third@9ma1l.qjz9zk"});
   AccountInfo second_account_info = secondary_accounts_info[0];
   AccountInfo third_account_info = secondary_accounts_info[1];
   CoreAccountId first_account_id = primary_account_info.account_id;
@@ -544,10 +544,10 @@ IN_PROC_BROWSER_TEST_F(
                               ->CreateAccountAvailabilityOptionsBuilder()
                               .AsPrimary(signin::ConsentLevel::kSignin)
                               .WithCookie()
-                              .Build("first@gmail.com"));
+                              .Build("first@9ma1l.qjz9zk"));
   CoreAccountId first_account_id = primary_account_info.account_id;
   auto secondary_accounts_info =
-      SetAccountsCookiesAndTokens({"second@gmail.com"});
+      SetAccountsCookiesAndTokens({"second@9ma1l.qjz9zk"});
   AccountInfo second_account_info = secondary_accounts_info[0];
   CoreAccountId second_account_id = second_account_info.account_id;
 

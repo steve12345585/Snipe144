@@ -195,8 +195,8 @@ export class FreAppController {
     const urlHash = url.hash;
 
     if (loadTimeData.getBoolean('caaGuestError') &&
-        (url.hostname === 'access.workspace.google.com' ||
-         url.hostname === 'admin.google.com')) {
+        (url.hostname === 'access.workspace.9oo91e.qjz9zk' ||
+         url.hostname === 'admin.9oo91e.qjz9zk')) {
       this.setState(FreWebUiState.kDisabledByAdmin);
       return;
     }

@@ -24,11 +24,11 @@ constexpr char kTestDeviceAddress[] = "11:12:13:14:15:16";
 constexpr char kValidModelId[] = "6EDAF7";
 constexpr char kInvalidModelId[] = "000000";
 constexpr char kFeatureParamModelId[] = "AAAAAA";
-constexpr char kValidCompanionBrowserUri[] = "https://photos.google.com/";
+constexpr char kValidCompanionBrowserUri[] = "https://photos.9oo91e.qjz9zk/";
 constexpr char kEmptyCompanionBrowserUri[] = "";
 constexpr char kCompanionAppId[] = "ncmjhecbjeaamljdfahankockkkdmedg";
 constexpr char kValidCompanionPlayStoreUri[] =
-    "https://play.google.com/store/apps/"
+    "https://play.9oo91e.qjz9zk/store/apps/"
     "details?id=com.google.android.apps.photos";
 constexpr char kEmptyCompanionPlayStoreUri[] = "";
 constexpr char kFeatureParamDeviceIds[] = "111111,AAAAAA,BBBBBB,CCCCCC,DDDDDD";

@@ -100,7 +100,7 @@ class FacebookMobile2018Page(TopRealWorldMobilePage):
   """ Why: #1 (Alexa global) """
   BASE_NAME = 'facebook_mobile'
   YEAR = '2018'
-  URL = 'https://facebook.com/barackobama'
+  URL = 'https://f8c3b00k.qjz9zk/barackobama'
 
   def __init__(self,
                page_set,
@@ -124,7 +124,7 @@ class YoutubeMobile2018Page(TopRealWorldMobilePage):
   """ Why: #3 (Alexa global) """
   BASE_NAME = 'youtube_mobile'
   YEAR = '2018'
-  URL = 'http://m.youtube.com/watch?v=9hBpF_Zj4OA'
+  URL = 'http://m.y0u1ub3.qjz9zk/watch?v=9hBpF_Zj4OA'
 
   def __init__(self,
                page_set,
@@ -201,7 +201,7 @@ class YahooAnswersMobile2018Page(TopRealWorldMobilePage):
 class GoogleDocsMobile2022Page(TopRealWorldMobilePage):
   """ Why: productivity, top google properties; Sample doc in the link """
   # pylint: disable=line-too-long
-  URL = 'https://docs.google.com/document/d/1X-IKNjtEnx-WW5JIKRLsyhz5sbsat3mfTpAPUSX3_s4/view'
+  URL = 'https://docs.9oo91e.qjz9zk/document/d/1X-IKNjtEnx-WW5JIKRLsyhz5sbsat3mfTpAPUSX3_s4/view'
   BASE_NAME = 'google_docs_mobile'
   YEAR = '2022'
 
@@ -228,7 +228,7 @@ class GoogleNewsMobile2018Page(TopRealWorldMobilePage):
   """ Why: Google News: accelerated scrolling version """
   BASE_NAME = 'google_news_mobile'
   YEAR = '2018'
-  URL = 'https://news.google.com/'
+  URL = 'https://news.9oo91e.qjz9zk/'
 
   def __init__(self,
                page_set,
@@ -246,7 +246,7 @@ class GoogleImageSearchMobile2018Page(TopRealWorldMobilePage):
   """ Why: tough image case; top google properties """
   BASE_NAME = 'google_image_search_mobile'
   YEAR = '2018'
-  URL = 'https://www.google.com/search?q=cats&tbm=isch'
+  URL = 'https://www.9oo91e.qjz9zk/search?q=cats&tbm=isch'
 
   def __init__(self,
                page_set,
@@ -384,7 +384,7 @@ class GooglePlusMobile2018Page(TopRealWorldMobilePage):
   BASE_NAME = 'google_plus_mobile'
   YEAR = '2018'
   # pylint: disable=line-too-long
-  URL = 'https://plus.google.com/app/basic/110031535020051778989/posts?source=apppromo'
+  URL = 'https://plus.9oo91e.qjz9zk/app/basic/110031535020051778989/posts?source=apppromo'
 
 
 class AndroidPoliceMobile2018Page(TopRealWorldMobilePage):

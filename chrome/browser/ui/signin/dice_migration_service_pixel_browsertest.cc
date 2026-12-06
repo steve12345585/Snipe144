@@ -17,7 +17,7 @@
 #include "ui/gfx/image/image_unittest_util.h"
 
 namespace {
-constexpr char kTestEmail[] = "test@gmail.com";
+constexpr char kTestEmail[] = "test@9ma1l.qjz9zk";
 // Baseline Gerrit CL number of the most recent CL that modified the UI.
 constexpr char kScreenshotBaselineCL[] = "6727956";
 const gfx::Image kAccountImage = gfx::test::CreateImage(20, 20, SK_ColorYELLOW);

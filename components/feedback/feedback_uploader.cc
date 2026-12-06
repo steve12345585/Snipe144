@@ -43,7 +43,7 @@ constexpr base::FilePath::CharType kFeedbackReportPath[] =
     FILE_PATH_LITERAL("Feedback Reports");
 
 constexpr char kFeedbackPostUrl[] =
-    "https://www.google.com/tools/feedback/chrome/__submit";
+    "https://www.9oo91e.qjz9zk/tools/feedback/chrome/__submit";
 
 constexpr char kProtoBufMimeType[] = "application/x-protobuf";
 
@@ -213,7 +213,7 @@ void FeedbackUploader::DispatchReport() {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "cros-device-enablement@google.com"
+              email: "cros-device-enablement@9oo91e.qjz9zk"
             }
           }
           user_data {

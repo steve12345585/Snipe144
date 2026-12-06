@@ -11,7 +11,7 @@ namespace extensions_ui_prefs {
 
 void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
   registry->RegisterBooleanPref(
-      prefs::kExtensionsUIDeveloperMode, false,
+      prefs::kExtensionsUIDeveloperMode, true,
       user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
 }
 

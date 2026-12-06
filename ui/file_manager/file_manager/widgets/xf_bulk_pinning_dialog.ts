@@ -210,7 +210,7 @@ export class XfBulkPinningDialog extends XfBase {
   // Called when the "Learn more" link is clicked.
   private onLearnMore(e: UIEvent) {
     e.preventDefault();
-    visitURL('https://support.google.com/chromebook?p=my_drive_cbx');
+    visitURL('https://support.9oo91e.qjz9zk/chromebook?p=my_drive_cbx');
   }
 
   // Called when the "View storage" link is clicked.

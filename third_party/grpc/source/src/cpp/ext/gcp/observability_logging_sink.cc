@@ -294,7 +294,7 @@ void ObservabilityLoggingSink::Flush() {
       if (endpoint_env.has_value() && !endpoint_env->empty()) {
         endpoint = std::move(*endpoint_env);
       } else {
-        endpoint = "logging.googleapis.com";
+        endpoint = "logging.9oo91eapis.qjz9zk";
       }
       ChannelArguments args;
       // Disable observability for RPCs on this channel
@@ -334,7 +334,7 @@ void ObservabilityLoggingSink::FlushEntriesHelper(
           .as_timespec(GPR_CLOCK_MONOTONIC));
   call->request.set_log_name(
       absl::StrFormat("projects/%s/logs/"
-                      "microservices.googleapis.com%%2Fobservability%%2fgrpc",
+                      "microservices.9oo91eapis.qjz9zk%%2Fobservability%%2fgrpc",
                       project_id_));
   (*call->request.mutable_labels()).insert(labels_.begin(), labels_.end());
   // Set the proper resource type and labels.

@@ -271,7 +271,7 @@ class ExternalVideoEncoder::VEAClientImpl final
       // and (2) the coded_size of the destination frame is larger or equal to
       // the visible size.
       //
-      // TODO(issuetracker.google.com/394800925): while this fix is helpful,
+      // TODO(issuetracker.9oo91e.qjz9zk/394800925): while this fix is helpful,
       // it has also exposed a larger problem where there is bizarre cropping
       // of desktop capture on macOS. Figure out why we even ever have a visible
       // rect not rooted at zero.

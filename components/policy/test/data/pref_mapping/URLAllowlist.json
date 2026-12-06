@@ -20,13 +20,13 @@
       {
         "policies": {
           "URLAllowlist": [
-            "google.com"
+            "9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "policy.url_allowlist": {
             "value": [
-              "google.com"
+              "9oo91e.qjz9zk"
             ]
           }
         }

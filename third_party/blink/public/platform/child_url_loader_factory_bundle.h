@@ -45,14 +45,14 @@ namespace blink {
 // may forward the response back if the request initiator frame is still alive.
 // It is only set if `blink::features::kKeepAliveInBrowserMigration` is true.
 // See also crbug.com/1356128 and
-// https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
+// https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
 //
 // |pending_fetch_later_loader_factory| is used only by the frames who may send
 // fetchLater() requests. The loader factory allows such requests to be proxied
 // via the browser process.
 // It is only set if `blink::features::kFetchLaterAPI` is true.
 // See also crbug.com/1465781 and
-// https://docs.google.com/document/d/1U8XSnICPY3j-fjzG35UVm6zjwL6LvX6ETU3T8WrzLyQ
+// https://docs.9oo91e.qjz9zk/document/d/1U8XSnICPY3j-fjzG35UVm6zjwL6LvX6ETU3T8WrzLyQ
 class BLINK_PLATFORM_EXPORT ChildPendingURLLoaderFactoryBundle
     : public blink::PendingURLLoaderFactoryBundle {
  public:

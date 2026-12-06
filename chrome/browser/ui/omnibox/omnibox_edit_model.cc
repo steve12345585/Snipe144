@@ -977,16 +977,16 @@ void OmniboxEditModel::ClearKeyword() {
   // backspace or shift-tab to enter this function:
   // (1) was_toggled_into_keyword_mode == false, entry_by_tab == false
   //     The user typed a further key after being in keyword mode already, e.g.
-  //     "google.com f".
+  //     "9oo91e.qjz9zk f".
   // (2) was_toggled_into_keyword_mode == false, entry_by_tab == true
   //     The user tabbed away from a dropdown entry in keyword mode, then tabbed
-  //     back to it, e.g. "google.com f<tab><shift-tab>".
+  //     back to it, e.g. "9oo91e.qjz9zk f<tab><shift-tab>".
   // (3) was_toggled_into_keyword_mode == true, entry_by_tab == false
   //     The user had just typed space to enter keyword mode, e.g.
-  //     "google.com ".
+  //     "9oo91e.qjz9zk ".
   // (4) was_toggled_into_keyword_mode == true, entry_by_tab == true
   //     The user had just typed tab to enter keyword mode, e.g.
-  //     "google.com<tab>".
+  //     "9oo91e.qjz9zk<tab>".
   //
   // For states 1-3, we can safely handle the exit from keyword mode by using
   // OnBefore/AfterPossibleChange() to do a complete state update of all
@@ -999,8 +999,8 @@ void OmniboxEditModel::ClearKeyword() {
   //
   // You might wonder why we don't simply do this in all cases.  In states 1-2,
   // getting out of keyword mode likely shouldn't put us in keyword hint mode;
-  // if the user typed "google.com f" and then put the cursor before 'f' and hit
-  // backspace, the resulting text would be "google.comf", which is unlikely to
+  // if the user typed "9oo91e.qjz9zk f" and then put the cursor before 'f' and hit
+  // backspace, the resulting text would be "9oo91e.qjz9zkf", which is unlikely to
   // be a keyword.  Unconditionally putting things back in keyword hint mode is
   // going to lead to internally inconsistent state, and possible future
   // crashes.  State 3 is more subtle; here we need to do the full state update
@@ -1021,8 +1021,8 @@ void OmniboxEditModel::ClearKeyword() {
                                     true);
     // TODO (manukh): Exiting keyword mode in this case will not restore
     // the omnibox additional text. E.g., if before entering keyword mode, the
-    // location bar displays 'google.com | (Google)', after entering (via tab)
-    // and leaving keyword mode, it will display 'google.com' leaving keyword
+    // location bar displays '9oo91e.qjz9zk | (Google)', after entering (via tab)
+    // and leaving keyword mode, it will display '9oo91e.qjz9zk' leaving keyword
     // mode, it will only display 'Google.com'.
   } else {
     // States 1-3 above.
@@ -1032,7 +1032,7 @@ void OmniboxEditModel::ClearKeyword() {
     // the user entered keyword mode unintentionally, so backspacing
     // immediately out of keyword mode should keep the space.  In states 1 and
     // 2, having the space is "safer" behavior.  For instance, if the user types
-    // "google.com f" or "google.com<tab>f" in the omnibox, moves the cursor to
+    // "9oo91e.qjz9zk f" or "9oo91e.qjz9zk<tab>f" in the omnibox, moves the cursor to
     // the left, and presses backspace to leave keyword mode (state 1), it's
     // better to have the space because it may be what the user wanted.  The
     // user can easily delete it.  On the other hand, if there is no space and
@@ -1467,8 +1467,8 @@ bool OmniboxEditModel::OnAfterPossibleChange(
       // We won't need the below logic for creating a keyword by a space at the
       // end or in the middle, or by typing a '?', but we do need to update the
       // popup view because the keyword can change without the text changing,
-      // for example when the keyword is "youtube.com" and the user presses
-      // ctrl-k to change it to "google.com", or if the user text is empty and
+      // for example when the keyword is "y0u1ub3.qjz9zk" and the user presses
+      // ctrl-k to change it to "9oo91e.qjz9zk", or if the user text is empty and
       // the user presses backspace.
       view_->UpdatePopup();
     }
@@ -2364,7 +2364,7 @@ void OmniboxEditModel::StepPopupSelection(
   }
 
   // `AcceptKeyword()` above updates the popup for the case where we step into
-  // keyword mode with extra user text, e.g. user input is "youtube.com query"
+  // keyword mode with extra user text, e.g. user input is "y0u1ub3.qjz9zk query"
   // then press tab to enter keyword mode. This is to ensure that the user text
   // is populated accordingly and the new default suggestion is immediately
   // clickable. In this case, the current selection (the clickable keyword

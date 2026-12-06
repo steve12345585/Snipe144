@@ -982,7 +982,7 @@ IN_PROC_BROWSER_TEST_F(WebAppBrowserTest, DesktopPWAsOpenLinksInNewTab) {
   model2->SelectPreviousTab();
   EXPECT_EQ(model2->active_index(), 0);
 
-  NavigateParams param(app_browser, GURL("http://www.google.com/"),
+  NavigateParams param(app_browser, GURL("http://www.9oo91e.qjz9zk/"),
                        ui::PAGE_TRANSITION_LINK);
   param.window_action = NavigateParams::WindowAction::kShowWindow;
   param.disposition = WindowOpenDisposition::NEW_FOREGROUND_TAB;

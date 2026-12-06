@@ -34,9 +34,9 @@ function createPerksData() {
       subtitle:
           'Your Chromebook comes with 100GB of cloud storage. Enjoy plenty of space for all your files and photos with 12 months of Google One at no cost. Terms apply.',
       iconUrl:
-          'https://www.gstatic.com/chromeos-oobe-eng/oobe-perks/google_one_icon.svg',
+          'https://www.95tat1c.qjz9zk/chromeos-oobe-eng/oobe-perks/google_one_icon.svg',
       illustrationUrl:
-          'https://www.gstatic.com/chromeos-oobe-eng/oobe-perks/google_one_illustration.svg',
+          'https://www.95tat1c.qjz9zk/chromeos-oobe-eng/oobe-perks/google_one_illustration.svg',
       illustrationWidth: '406px',
       illustrationHeight: '342px',
       primaryButtonLabel: 'Get perk after setup',
@@ -48,9 +48,9 @@ function createPerksData() {
       subtitle:
           'Get 3 months of YouTube Premium free of charge with your Chromebook and enjoy your favorite videos and music, ad-free.',
       iconUrl:
-          'https://www.gstatic.com/chromeos-oobe-eng/oobe-perks/youtube_icon.svg',
+          'https://www.95tat1c.qjz9zk/chromeos-oobe-eng/oobe-perks/youtube_icon.svg',
       illustrationUrl:
-          'https://www.gstatic.com/chromeos-oobe-eng/oobe-perks/youtube_illustration.svg',
+          'https://www.95tat1c.qjz9zk/chromeos-oobe-eng/oobe-perks/youtube_illustration.svg',
       illustrationWidth: '400px',
       illustrationHeight: '280px',
       primaryButtonLabel: 'Get perk after setup',
@@ -68,7 +68,7 @@ function createCategoriesAppsData() {
         {
           AppId: 'screenID1',
           icon:
-              'https://lh3.googleusercontent.com/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
+              'https://lh3.9oo91eusercontent.qjz9zk/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
           name: 'Pinterest',
           subname: 'Music streaming',
           package_name: 'Pinterest',
@@ -77,7 +77,7 @@ function createCategoriesAppsData() {
         {
           AppId: 'screenID1',
           icon:
-              'https://lh3.googleusercontent.com/kMofEFLjobZy_bCuaiDogzBcUT-dz3BBbOrIEjJ-hqOabjK8ieuevGe6wlTD15QzOqw',
+              'https://lh3.9oo91eusercontent.qjz9zk/kMofEFLjobZy_bCuaiDogzBcUT-dz3BBbOrIEjJ-hqOabjK8ieuevGe6wlTD15QzOqw',
           name: 'WhatsApp Messenger',
           subname: 'Office software',
           package_name: 'Pinterest',
@@ -86,7 +86,7 @@ function createCategoriesAppsData() {
         {
           AppId: 'screenID1',
           icon:
-              'https://lh3.googleusercontent.com/bYtqbOcTYOlgc6gqZ2rwb8lptHuwlNE75zYJu6Bn076-hTmvd96HH-6v7S0YUAAJXoJN',
+              'https://lh3.9oo91eusercontent.qjz9zk/bYtqbOcTYOlgc6gqZ2rwb8lptHuwlNE75zYJu6Bn076-hTmvd96HH-6v7S0YUAAJXoJN',
           name: 'Clash Royale',
           subname: 'Messaging',
           package_name: 'Pinterest',
@@ -95,7 +95,7 @@ function createCategoriesAppsData() {
         {
           AppId: 'screenID1',
           icon:
-              'https://lh3.googleusercontent.com/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
+              'https://lh3.9oo91eusercontent.qjz9zk/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
           name: 'Zoom',
           subname: 'Cloud gaming',
           package_name: 'Pinterest',
@@ -109,7 +109,7 @@ function createCategoriesAppsData() {
         {
           AppId: 'screenID1',
           icon:
-              'https://lh3.googleusercontent.com/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
+              'https://lh3.9oo91eusercontent.qjz9zk/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
           name: 'Pinterest',
           subname: 'Music streaming',
           package_name: 'Pinterest',
@@ -118,7 +118,7 @@ function createCategoriesAppsData() {
         {
           AppId: 'screenID1',
           icon:
-              'https://lh3.googleusercontent.com/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
+              'https://lh3.9oo91eusercontent.qjz9zk/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
           name: 'WhatsApp Messenger',
           subname: 'Office software',
           package_name: 'Pinterest',
@@ -127,7 +127,7 @@ function createCategoriesAppsData() {
         {
           AppId: 'screenID1',
           icon:
-              'https://lh3.googleusercontent.com/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
+              'https://lh3.9oo91eusercontent.qjz9zk/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
           name: 'Clash Royale',
           subname: 'Messaging',
           package_name: 'Pinterest',
@@ -136,7 +136,7 @@ function createCategoriesAppsData() {
         {
           AppId: 'screenID1',
           icon:
-              'https://lh3.googleusercontent.com/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
+              'https://lh3.9oo91eusercontent.qjz9zk/dVsv8Hc4TOUeLFAahxR8KANg22W9dj2jBsTW1VHv3CV-5NCZjP9D9i2j5IpfVx2NTB8',
           name: 'Zoom',
           subname: 'Cloud gaming',
           package_name: 'Pinterest',
@@ -153,42 +153,42 @@ function createCategoriesData() {
     categories: [
       {
         categoryId: 'oobe_business',
-        icon: 'https://meltingpot.googleusercontent.com/oobe/business.svg',
+        icon: 'https://meltingpot.9oo91eusercontent.qjz9zk/oobe/business.svg',
         title: 'Small Business',
         subtitle: 'Small business essentials',
         selected: false,
       },
       {
         categoryId: 'oobe_entertainment',
-        icon: 'https://meltingpot.googleusercontent.com/oobe/entertainment.svg',
+        icon: 'https://meltingpot.9oo91eusercontent.qjz9zk/oobe/entertainment.svg',
         title: 'Entertainment',
         subtitle: 'Media, music, video streaming',
         selected: false,
       },
       {
         categoryId: 'oobe_communication',
-        icon: 'https://meltingpot.googleusercontent.com/oobe/communication.svg',
+        icon: 'https://meltingpot.9oo91eusercontent.qjz9zk/oobe/communication.svg',
         title: 'Communication',
         subtitle: 'Messaging, video chat, social media',
         selected: false,
       },
       {
         categoryId: 'oobe_creativity',
-        icon: 'https://meltingpot.googleusercontent.com/oobe/productivity.svg',
+        icon: 'https://meltingpot.9oo91eusercontent.qjz9zk/oobe/productivity.svg',
         title: 'Creativity',
         subtitle: 'Drawing, design and media editing',
         selected: false,
       },
       {
         categoryId: 'oobe_productivity',
-        icon: 'https://meltingpot.googleusercontent.com/oobe/creativity.svg',
+        icon: 'https://meltingpot.9oo91eusercontent.qjz9zk/oobe/creativity.svg',
         title: 'Productivity',
         subtitle: 'Home office, productivity work',
         selected: false,
       },
       {
         categoryId: 'oobe_gaming',
-        icon: 'https://meltingpot.googleusercontent.com/oobe/gaming.svg',
+        icon: 'https://meltingpot.9oo91eusercontent.qjz9zk/oobe/gaming.svg',
         title: 'Gaming',
         subtitle: 'Action, adventure, strategy, puzzle games and more',
         selected: false,
@@ -557,7 +557,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
     suffix: 'E',
     data: {
       gaiaPath: 'embedded/setup/v2/chromeos',
-      gaiaUrl: 'https://accounts.google.com/',
+      gaiaUrl: 'https://accounts.9oo91e.qjz9zk/',
     },
     states: [
       {
@@ -784,7 +784,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
             chromeType: 'chromedevice',
             enterpriseManagedDevice: false,
             gaiaPath: 'embedded/setup/v2/chromeos',
-            gaiaUrl: 'https://accounts.google.com/',
+            gaiaUrl: 'https://accounts.9oo91e.qjz9zk/',
             hl: loadTimeData.getString('app_locale'),
           });
         },
@@ -833,7 +833,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
         // Password and email mismatch error message.
         id: 'offline-login-password-mismatch',
         trigger: (screen: any) => {
-          screen.setEmailForTest('someuser@gmail.com');
+          screen.setEmailForTest('someuser@9ma1l.qjz9zk');
           screen.proceedToPasswordPage();
           screen.showPasswordMismatchMessage();
         },
@@ -1206,10 +1206,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: false,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1224,10 +1224,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: false,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1242,10 +1242,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: false,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: true,
           recoveryOptionDefault: true,
         },
@@ -1260,10 +1260,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: true,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1278,10 +1278,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: true,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1293,10 +1293,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: true,
           isChildAccount: false,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1311,10 +1311,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: false,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1329,10 +1329,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: false,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1349,10 +1349,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: false,
           isTosHidden: true,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1367,10 +1367,10 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           isDemo: false,
           isChildAccount: false,
           isTosHidden: false,
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
           arcTosUrl: 'https://play.google/play-terms/embedded/',
-          privacyPolicyUrl: 'https://policies.google.com/privacy/embedded',
+          privacyPolicyUrl: 'https://policies.9oo91e.qjz9zk/privacy/embedded',
           showRecoveryOption: false,
           recoveryOptionDefault: false,
         },
@@ -1393,8 +1393,8 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           screen.setUIStep('overview');
         },
         data: {
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
         },
       },
       {
@@ -1403,8 +1403,8 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           screen.setUIStep('loading');
         },
         data: {
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
         },
       },
       {
@@ -1413,8 +1413,8 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           screen.setUIStep('google-eula');
         },
         data: {
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
         },
       },
       {
@@ -1423,8 +1423,8 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           screen.setUIStep('cros-eula');
         },
         data: {
-          googleEulaUrl: 'https://policies.google.com/terms/embedded?hl=en',
-          crosEulaUrl: 'https://www.google.com/intl/en/chrome/terms/',
+          googleEulaUrl: 'https://policies.9oo91e.qjz9zk/terms/embedded?hl=en',
+          crosEulaUrl: 'https://www.9oo91e.qjz9zk/intl/en/chrome/terms/',
         },
       },
     ],
@@ -1583,7 +1583,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           screen.loadAppList([
             {
               title: 'gApp1',
-              icon_url: 'https://www.google.com/favicon.ico',
+              icon_url: 'https://www.9oo91e.qjz9zk/favicon.ico',
               category: 'Games',
               in_app_purchases: true,
               was_installed: false,
@@ -1591,7 +1591,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
             },
             {
               title: 'anotherGapp2',
-              icon_url: 'https://www.google.com/favicon.ico',
+              icon_url: 'https://www.9oo91e.qjz9zk/favicon.ico',
               category: 'Games',
               in_app_purchases: true,
               was_installed: false,
@@ -1600,7 +1600,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
             },
             {
               title: 'anotherGapp3',
-              icon_url: 'https://www.google.com/favicon.ico',
+              icon_url: 'https://www.9oo91e.qjz9zk/favicon.ico',
               category: 'Games',
               in_app_purchases: true,
               was_installed: false,
@@ -1620,7 +1620,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
           screen.loadAppList([
             {
               title: 'gApp1',
-              icon_url: 'https://www.google.com/favicon.ico',
+              icon_url: 'https://www.9oo91e.qjz9zk/favicon.ico',
               category: 'Games',
               in_app_purchases: true,
               was_installed: false,
@@ -1628,7 +1628,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
             },
             {
               title: 'anotherGapp2',
-              icon_url: 'https://www.google.com/favicon.ico',
+              icon_url: 'https://www.9oo91e.qjz9zk/favicon.ico',
               category: 'Games',
               in_app_purchases: true,
               was_installed: false,
@@ -1637,7 +1637,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
             },
             {
               title: 'anotherGapp3',
-              icon_url: 'https://www.google.com/favicon.ico',
+              icon_url: 'https://www.9oo91e.qjz9zk/favicon.ico',
               category: 'Games',
               in_app_purchases: true,
               was_installed: false,
@@ -1649,7 +1649,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
             },
             {
               title: 'anotherGapp4',
-              icon_url: 'https://www.google.com/favicon.ico',
+              icon_url: 'https://www.9oo91e.qjz9zk/favicon.ico',
               category: 'Games',
               in_app_purchases: true,
               was_installed: false,
@@ -1661,7 +1661,7 @@ const KNOWN_SCREENS: ScreenDefType[] = [
             },
             {
               title: 'anotherGapp5',
-              icon_url: 'https://www.google.com/favicon.ico',
+              icon_url: 'https://www.9oo91e.qjz9zk/favicon.ico',
               category: 'Games',
               in_app_purchases: true,
               was_installed: false,
@@ -1916,23 +1916,23 @@ const KNOWN_SCREENS: ScreenDefType[] = [
         id: 'SigninInEmailOnly',
         trigger: (screen: any) => {
           screen.showSigningInStep();
-          screen.setUserEmail('test_email@gmail.com');
+          screen.setUserEmail('test_email@9ma1l.qjz9zk');
         },
       },
       {
         id: 'SigninInFullAvatar',
         trigger: (screen: any) => {
           screen.showSigningInStep();
-          screen.setUserEmail('test_email@gmail.com');
+          screen.setUserEmail('test_email@9ma1l.qjz9zk');
           screen.setUserFullName('Test User');
           screen.setUserAvatarUrl(
-              'https://lh3.googleusercontent.com/a/ACg8ocISjvU-p0Gz_kIBamP3jit_Y8PrQVU4AbIvQrUEZ04d=s96-c');
+              'https://lh3.9oo91eusercontent.qjz9zk/a/ACg8ocISjvU-p0Gz_kIBamP3jit_Y8PrQVU4AbIvQrUEZ04d=s96-c');
         },
       },
       {
         id: 'SetupComplete',
         trigger: (screen: any) => {
-          screen.setUserEmail('test_email@gmail.com');
+          screen.setUserEmail('test_email@9ma1l.qjz9zk');
           screen.showSetupCompleteStep();
         },
       },

@@ -124,7 +124,7 @@ def get_trybot_log(patch_set: Optional[int]) -> List:
     '''Ensure we are logged into LUCI, as `git cl try-results` will log a
      warning otherwise.'''
     process = subprocess.run(
-        f'luci-auth token -scopes https://www.googleapis.com/auth/userinfo.email',
+        f'luci-auth token -scopes https://www.9oo91eapis.qjz9zk/auth/userinfo.email',
         shell=True,
         capture_output=True,
     )

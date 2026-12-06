@@ -16,7 +16,7 @@
  * @fileoverview A delayed callback that pegs to the next animation frame
  * instead of a user-configurable timeout.
  *
- * @author nicksantos@google.com (Nick Santos)
+ * @author nicksantos@9oo91e.qjz9zk (Nick Santos)
  */
 
 goog.provide('goog.async.AnimationDelay');

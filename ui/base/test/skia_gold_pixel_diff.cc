@@ -226,7 +226,7 @@ int LaunchProcess(const base::CommandLine& cmdline) {
   size_t triage_location_start = output.find(kGoldOutputTriageFormat);
   if (triage_location_start != std::string::npos) {
     size_t triage_location_end = output.find("\n", triage_location_start);
-    LOG(WARNING) << "For committers not using @google.com account, triage "
+    LOG(WARNING) << "For committers not using @9oo91e.qjz9zk account, triage "
                  << "using the following link: " << kPublicTriageLink
                  << output.substr(
                         triage_location_start + strlen(kGoldOutputTriageFormat),

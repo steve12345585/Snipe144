@@ -235,7 +235,7 @@ class BtmDatabaseAllColumnTest
 // Test adding entries in the `bounces` table of the BtmDatabase.
 TEST_P(BtmDatabaseAllColumnTest, AddBounce) {
   // Add a bounce for site.
-  const std::string site = GetSiteForBtm(GURL("http://www.youtube.com/"));
+  const std::string site = GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   TimestampRange bounce_1(
       {Time::FromSecondsSinceUnixEpoch(1), Time::FromSecondsSinceUnixEpoch(1)});
   EXPECT_TRUE(WriteToVariableColumn(site, bounce_1));
@@ -246,7 +246,7 @@ TEST_P(BtmDatabaseAllColumnTest, AddBounce) {
 // Test updating entries in the `bounces` table of the BtmDatabase.
 TEST_P(BtmDatabaseAllColumnTest, UpdateBounce) {
   // Add a bounce for site.
-  const std::string site = GetSiteForBtm(GURL("http://www.youtube.com/"));
+  const std::string site = GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   TimestampRange bounce_1(
       {Time::FromSecondsSinceUnixEpoch(1), Time::FromSecondsSinceUnixEpoch(1)});
   EXPECT_TRUE(WriteToVariableColumn(site, bounce_1));
@@ -266,7 +266,7 @@ TEST_P(BtmDatabaseAllColumnTest, UpdateBounce) {
 // Test deleting an entry from the `bounces` table of the BtmDatabase.
 TEST_P(BtmDatabaseAllColumnTest, DeleteBounce) {
   // Add a bounce for site.
-  const std::string site = GetSiteForBtm(GURL("http://www.youtube.com/"));
+  const std::string site = GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   TimestampRange bounce(
       {Time::FromSecondsSinceUnixEpoch(1), Time::FromSecondsSinceUnixEpoch(1)});
   EXPECT_TRUE(WriteToVariableColumn(site, bounce));
@@ -284,7 +284,7 @@ TEST_P(BtmDatabaseAllColumnTest, DeleteBounce) {
 // Test deleting many entries from the `bounces` table of the BtmDatabase.
 TEST_P(BtmDatabaseAllColumnTest, DeleteSeveralBounces) {
   // Add a bounce for site.
-  const std::string site1 = GetSiteForBtm(GURL("http://www.youtube.com/"));
+  const std::string site1 = GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   const std::string site2 = GetSiteForBtm(GURL("http://www.picasa.com/"));
 
   TimestampRange bounce(
@@ -329,9 +329,9 @@ class BtmDatabasePopupsTest : public BtmDatabaseTest,
 // Test adding entries in the `popups` table of the BtmDatabase.
 TEST_P(BtmDatabasePopupsTest, AddPopup) {
   const std::string opener_site =
-      GetSiteForBtm(GURL("http://www.youtube.com/"));
+      GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   const std::string popup_site =
-      GetSiteForBtm(GURL("http://www.doubleclick.net/"));
+      GetSiteForBtm(GURL("http://www.60u613cl1c4.n3t.qjz9zk/"));
   uint64_t access_id = 123;
   base::Time popup_time = Time::FromSecondsSinceUnixEpoch(1);
   bool is_current_interaction = true;
@@ -354,9 +354,9 @@ TEST_P(BtmDatabasePopupsTest, AddPopup) {
 // Test updating entries in the `popups` table of the BtmDatabase.
 TEST_P(BtmDatabasePopupsTest, UpdatePopup) {
   const std::string opener_site =
-      GetSiteForBtm(GURL("http://www.youtube.com/"));
+      GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   const std::string popup_site =
-      GetSiteForBtm(GURL("http://www.doubleclick.net/"));
+      GetSiteForBtm(GURL("http://www.60u613cl1c4.n3t.qjz9zk/"));
   uint64_t first_access_id = 123;
   uint64_t second_access_id = 456;
   base::Time first_popup_time = Time::FromSecondsSinceUnixEpoch(1);
@@ -392,9 +392,9 @@ TEST_P(BtmDatabasePopupsTest, UpdatePopup) {
 // popup_site.
 TEST_P(BtmDatabasePopupsTest, DeletePopup) {
   const std::string opener_site =
-      GetSiteForBtm(GURL("http://www.youtube.com/"));
+      GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   const std::string popup_site =
-      GetSiteForBtm(GURL("http://www.doubleclick.net/"));
+      GetSiteForBtm(GURL("http://www.60u613cl1c4.n3t.qjz9zk/"));
   uint64_t access_id = 123;
   base::Time popup_time = Time::FromSecondsSinceUnixEpoch(1);
 
@@ -423,11 +423,11 @@ TEST_P(BtmDatabasePopupsTest, DeletePopup) {
 TEST_P(BtmDatabasePopupsTest, DeleteSeveralPopups) {
   // Add popups to db.
   const std::string opener_site_1 =
-      GetSiteForBtm(GURL("http://www.youtube.com/"));
+      GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   const std::string opener_site_2 =
       GetSiteForBtm(GURL("http://www.picasa.com/"));
   const std::string popup_site =
-      GetSiteForBtm(GURL("http://www.doubleclick.net/"));
+      GetSiteForBtm(GURL("http://www.60u613cl1c4.n3t.qjz9zk/"));
   EXPECT_TRUE(db_->WritePopup(
       opener_site_1, popup_site,
       /*access_id=*/123, Time::FromSecondsSinceUnixEpoch(1),
@@ -458,13 +458,13 @@ TEST_P(BtmDatabasePopupsTest, ReadRecentPopupsWithInteraction) {
 
   // Add popups to db.
   const std::string opener_site_1 =
-      GetSiteForBtm(GURL("http://www.youtube.com/"));
+      GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   const std::string opener_site_2 =
       GetSiteForBtm(GURL("http://www.picasa.com/"));
   const std::string opener_site_3 =
-      GetSiteForBtm(GURL("http://www.google.com/"));
+      GetSiteForBtm(GURL("http://www.9oo91e.qjz9zk/"));
   const std::string popup_site =
-      GetSiteForBtm(GURL("http://www.doubleclick.net/"));
+      GetSiteForBtm(GURL("http://www.60u613cl1c4.n3t.qjz9zk/"));
   EXPECT_TRUE(db_->WritePopup(opener_site_1, popup_site,
                               /*access_id=*/123, now - base::Seconds(10),
                               /*is_current_interaction=*/true,
@@ -653,11 +653,11 @@ TEST_P(BtmDatabaseInteractionTest, ReadWithExpiredRows) {
 TEST_P(BtmDatabaseInteractionTest, ClearExpiredRowsFromPopupsTable) {
   // Add popups to db.
   const std::string opener_site_1 =
-      GetSiteForBtm(GURL("http://www.youtube.com/"));
+      GetSiteForBtm(GURL("http://www.y0u1ub3.qjz9zk/"));
   const std::string opener_site_2 =
       GetSiteForBtm(GURL("http://www.picasa.com/"));
   const std::string popup_site =
-      GetSiteForBtm(GURL("http://www.doubleclick.net/"));
+      GetSiteForBtm(GURL("http://www.60u613cl1c4.n3t.qjz9zk/"));
   const base::Time first_popup_time = Time::FromSecondsSinceUnixEpoch(1);
   const base::Time second_popup_time = Time::FromSecondsSinceUnixEpoch(2);
 
@@ -676,8 +676,8 @@ TEST_P(BtmDatabaseInteractionTest, ClearExpiredRowsFromPopupsTable) {
   // Verify that both sites are present.
   EXPECT_EQ(db_->ClearExpiredRows(), 0u);
   EXPECT_THAT(db_->GetAllSitesForTesting(BtmDatabaseTable::kPopups),
-              testing::UnorderedElementsAre("youtube.com", "doubleclick.net",
-                                            "picasa.com", "doubleclick.net"));
+              testing::UnorderedElementsAre("y0u1ub3.qjz9zk", "60u613cl1c4.n3t.qjz9zk",
+                                            "picasa.com", "60u613cl1c4.n3t.qjz9zk"));
 
   // Advance to after the first popup expires.
   AdvanceTimeTo(first_popup_time + BtmDatabase::kPopupTtl + tiny_delta);
@@ -685,7 +685,7 @@ TEST_P(BtmDatabaseInteractionTest, ClearExpiredRowsFromPopupsTable) {
   // Verify that only the first popup was removed from the db.
   EXPECT_EQ(db_->ClearExpiredRows(), 1u);
   EXPECT_THAT(db_->GetAllSitesForTesting(BtmDatabaseTable::kPopups),
-              testing::UnorderedElementsAre("picasa.com", "doubleclick.net"));
+              testing::UnorderedElementsAre("picasa.com", "60u613cl1c4.n3t.qjz9zk"));
 
   // Advance to after the second popup expires.
   AdvanceTimeTo(second_popup_time + BtmDatabase::kPopupTtl + tiny_delta);
@@ -1125,7 +1125,7 @@ class BtmDatabaseGarbageCollectionTest
     if (table_ == BtmDatabaseTable::kBounces) {
       ASSERT_TRUE(db_->Write(site, interaction_times, {}, waa_times));
     } else {
-      ASSERT_TRUE(db_->WritePopup(site, "doubleclick.net", /*access_id=*/123,
+      ASSERT_TRUE(db_->WritePopup(site, "60u613cl1c4.n3t.qjz9zk", /*access_id=*/123,
                                   interaction_times->second,
                                   /*is_current_interaction=*/true,
                                   /*is_authentication_interaction=*/false));
@@ -1159,7 +1159,7 @@ class BtmDatabaseGarbageCollectionTest
                                ToRange(times[(i) % 3])));
       } else {
         ASSERT_TRUE(db_->WritePopup(base::StringPrintf("entry%d.test", 7 - i),
-                                    "doubleclick.net", /*access_id=*/123,
+                                    "60u613cl1c4.n3t.qjz9zk", /*access_id=*/123,
                                     times[(i + 1) % 3],
                                     /*is_current_interaction=*/true,
                                     /*is_authentication_interaction=*/false));
@@ -1175,7 +1175,7 @@ class BtmDatabaseGarbageCollectionTest
                                ToRange(times[i % 3])));
       } else {
         ASSERT_TRUE(db_->WritePopup(base::StringPrintf("entry%d.test", 7 - i),
-                                    "doubleclick.net", /*access_id=*/123,
+                                    "60u613cl1c4.n3t.qjz9zk", /*access_id=*/123,
                                     times[(i + 1) % 3],
                                     /*is_current_interaction=*/true,
                                     /*is_authentication_interaction=*/false));
@@ -1275,9 +1275,9 @@ TEST_P(BtmDatabaseGarbageCollectionTest, GarbageCollectOldest) {
         testing::ElementsAre("entry1.test", "entry2.test", "entry3.test"));
   } else {
     EXPECT_THAT(db_->GetAllSitesForTesting(BtmDatabaseTable::kPopups),
-                testing::ElementsAre("entry1.test", "doubleclick.net",
-                                     "entry2.test", "doubleclick.net",
-                                     "entry3.test", "doubleclick.net"));
+                testing::ElementsAre("entry1.test", "60u613cl1c4.n3t.qjz9zk",
+                                     "entry2.test", "60u613cl1c4.n3t.qjz9zk",
+                                     "entry3.test", "60u613cl1c4.n3t.qjz9zk"));
   }
 }
 

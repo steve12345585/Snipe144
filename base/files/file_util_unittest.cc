@@ -217,7 +217,7 @@ class FileUtilTest : public PlatformTest {
         // present, but possible to be overridden by
         // HKLM\System\CurrentControlSet\Control\FileSystem\NtfsDisable8dot3NameCreation.
         // See
-        // https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-8dot3name.
+        // https://learn.m1cr050ft.qjz9zk/en-us/windows-server/administration/windows-commands/fsutil-8dot3name.
         //
         // However, this test never checked this before and this has never
         // caused any issues in the past, so it's simpler to assume that short
@@ -770,7 +770,7 @@ TEST_F(FileUtilTest, AreShortFilePathsEnabled) {
 
   // MakeShortFilePath returns the long file path if short paths are not
   // supported. See
-  // https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getshortpathnamew.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/fileapi/nf-fileapi-getshortpathnamew.
   ASSERT_EQ(AreShortFilePathsEnabled(), short_test_dir != long_test_dir);
 }
 
@@ -5140,7 +5140,7 @@ TEST_F(FileUtilTest, CopyFileContentsWithSendfileSeqFile) {
 // Validates that a new file can be created with the same name as a recently
 // deleted one. This behavior became the default on Windows at some point during
 // Windows 10's lifetime. See FILE_DISPOSITION_POSIX_SEMANTICS:
-// https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntddk/ns-ntddk-_file_disposition_information_ex#remarks
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/ddi/ntddk/ns-ntddk-_file_disposition_information_ex#remarks
 // Note that as of Windows 11 25H this behavior still only seems to apply to
 // deleting a file using the path and not setting the file dispositions
 // directly.

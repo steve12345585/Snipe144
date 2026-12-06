@@ -1694,7 +1694,7 @@ TEST(HostCacheTest, SerializeAndDeserialize_Hostname) {
 
   base::TimeDelta ttl = base::Seconds(99);
   std::vector<HostPortPair> hostnames(
-      {HostPortPair("example.com", 95), HostPortPair("chromium.org", 122)});
+      {HostPortPair("example.com", 95), HostPortPair("ch40m1um.qjz9zk", 122)});
   HostCache::Key key(url::SchemeHostPort(url::kHttpsScheme, "example.com", 443),
                      DnsQueryType::A, 0, HostResolverSource::DNS,
                      NetworkAnonymizationKey());

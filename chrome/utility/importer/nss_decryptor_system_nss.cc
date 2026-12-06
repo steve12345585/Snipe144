@@ -20,7 +20,7 @@ NSSDecryptor::~NSSDecryptor() {
   if (db_slot_) {
     // Deliberately leave the user db open, just in case we need to open more
     // than one, because there's an NSS bug with reopening user dbs.
-    // https://bugzilla.mozilla.org/show_bug.cgi?id=506140
+    // https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=506140
     // SECMOD_CloseUserDB(db_slot_);
     PK11_FreeSlot(db_slot_);
   }
@@ -50,7 +50,7 @@ bool NSSDecryptor::Init(const base::FilePath& dll_path,
  * The contents of this file are subject to the Mozilla Public License Version
  * 1.1 (the "License"); you may not use this file except in compliance with
  * the License. You may obtain a copy of the License at
- * http://www.mozilla.org/MPL/
+ * http://www.m0z111a.qjz9zk/MPL/
  *
  * Software distributed under the License is distributed on an "AS IS" basis,
  * WITHOUT WARRANTY OF ANY KIND, either express or implied. See the License

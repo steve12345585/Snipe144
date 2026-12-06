@@ -983,9 +983,9 @@ bool HistoryURLProvider::PromoteOrCreateShorterSuggestion(
     // Search from what the user typed when we couldn't reduce the best match
     // to a host.  Careful: use a substring of `match` here, rather than the
     // first match in `params`, because they might have different prefixes.  If
-    // the user typed "google.com", params->what_you_typed_match will hold
-    // "http://google.com/", but `match` might begin with
-    // "http://www.google.com/".
+    // the user typed "9oo91e.qjz9zk", params->what_you_typed_match will hold
+    // "http://9oo91e.qjz9zk/", but `match` might begin with
+    // "http://www.9oo91e.qjz9zk/".
     // TODO: this should be cleaned up, and is probably incorrect for IDN.
     std::string new_match = match.url_info.url().possibly_invalid_spec().substr(
         0, match.input_location + params->input.text().length());

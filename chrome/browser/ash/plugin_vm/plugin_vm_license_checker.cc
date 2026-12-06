@@ -35,7 +35,7 @@ namespace plugin_vm {
 
 namespace {
 
-constexpr char kValidationEndpoint[] = "https://bytebot.googleapis.com/";
+constexpr char kValidationEndpoint[] = "https://bytebot.9oo91eapis.qjz9zk/";
 constexpr char kValidationServicePath[] =
     "v1/applications/chromePluginVm:getLicenseStatus";
 constexpr char kValidationServiceQuery[] = "?checkOnly=true&access_token=";

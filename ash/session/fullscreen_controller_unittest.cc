@@ -27,7 +27,7 @@ namespace {
 const GURL kActiveUrl = GURL("https://wwww.test.com");
 const GURL kEmptyUrl;
 
-constexpr char kNonMatchingPattern[] = "google.com";
+constexpr char kNonMatchingPattern[] = "9oo91e.qjz9zk";
 constexpr char kMatchingPattern[] = "test.com";
 constexpr char kWildcardPattern[] = "*";
 

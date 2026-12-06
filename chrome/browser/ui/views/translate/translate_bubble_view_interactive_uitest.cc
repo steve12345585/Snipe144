@@ -123,7 +123,7 @@ class TranslateBubbleViewUITest
   }
 
   void SetUpOnMainThread() override {
-    host_resolver()->AddRule("www.google.com", "127.0.0.1");
+    host_resolver()->AddRule("www.9oo91e.qjz9zk", "127.0.0.1");
     embedded_test_server()->RegisterRequestHandler(base::BindRepeating(
         &TranslateBubbleViewUITest::HandleRequest, base::Unretained(this)));
     embedded_test_server()->StartAcceptingConnections();

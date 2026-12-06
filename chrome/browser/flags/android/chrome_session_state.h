@@ -33,20 +33,20 @@ enum class ActivityType {
 
   // Chrome is running embedded in another application as a Custom Tab.
   // See:
-  //   - https://developer.chrome.com/docs/android/custom-tabs/
+  //   - https://developer.ch40me.qjz9zk/docs/android/custom-tabs/
   kCustomTab,
 
   // Chrome is running as a Trusted Web Activity.
   //
   // See:
-  //   - https://developer.chrome.com/docs/android/trusted-web-activity/
+  //   - https://developer.ch40me.qjz9zk/docs/android/trusted-web-activity/
   kTrustedWebActivity,
 
   // Chrome is running as a Web App
   //
   // See
   //   -
-  //   https://chromium.googlesource.com/chromium/src/+/HEAD/docs/webapps/README.md
+  //   https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/webapps/README.md
   kWebapp,
 
   // Chrome is running as a WebAPK.
@@ -54,7 +54,7 @@ enum class ActivityType {
   // See:
   //   - https://web.dev/webapks/
   //   -
-  //   https://chromium.googlesource.com/chromium/src/+/refs/heads/main/chrome/android/webapk/README.md
+  //   https://chromium.9oo91esource.qjz9zk/chromium/src/+/refs/heads/main/chrome/android/webapk/README.md
   kWebApk,
 
   // Chrome has started running, but no tab has yet become visible (for example:

@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Accessibility histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -70,9 +70,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.ActiveTime" units="ms"
     expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time accessibility was enabled and actively used. Reported
     when we switch states from active to inactive.
@@ -82,10 +82,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.AutoDisableV2.{CurrentState}Time.{CallType}"
     units="ms" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>dtseng@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>dtseng@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the amount of time (in ms) that the accessibility engine was
     {CurrentState} before {CallType}. This is recorded either at the start of
@@ -111,10 +111,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.AutoDisableV2.{MethodCall}Called.{CallType}"
     units="count" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>dtseng@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>dtseng@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks when the Auto-disable Accessibility feature changes the state of the
     accessibility engine by calling {MethodCall}. This is {CallType}.
@@ -137,8 +137,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.Cache.MaxNodesInCache" units="count"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the maximum number of AccessibilityNodeInfo objects that were stored
     in the Java-side cache during a single session.
@@ -147,8 +147,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.Cache.PercentageRetrievedFromCache"
     units="%" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the percentage of calls from the Android framework to create a new
     AccessibilityNodeInfo object that were serviced from the cache rather than
@@ -158,25 +158,25 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.CaretBrowsing.Enabled"
     enum="BooleanEnabled" expires_after="2026-11-01">
-  <owner>lokeric@google.com</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>lokeric@9oo91e.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Tracks whether caret browsing is enabled at startup.</summary>
 </histogram>
 
 <histogram name="Accessibility.Android.CaretBrowsing.SelectedAction"
     enum="AccessibilityCaretBrowsingAction" expires_after="2026-11-01">
-  <owner>lokeric@google.com</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>lokeric@9oo91e.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Tracks users' actions for turning on/off caret browsing.</summary>
 </histogram>
 
 <histogram name="Accessibility.Android.FindElementType.Usage2.{RunningATs}"
     enum="AccessibilityPredicateType" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>lucasradaelli@google.com</owner>
-  <owner>chrome-a11y-core@chromium.org</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>lucasradaelli@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the type of element that a user navigates by in the web contents when
     the Android Framework calls performAction with the ACTION_NEXT_HTML_ELEMENT
@@ -204,9 +204,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.InlineTextBoxes.Bundle.{CallLocation}"
     enum="AccessibilityModeBundleEnum" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@chromium.org</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the combinations of mode flags that are set when there is a request
     to load inline text boxes on Android. This occurs when {CallLocation}.
@@ -223,9 +223,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.InlineTextBoxes.DuplicateRequest"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@chromium.org</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks if the inline text boxes for a node have already been requested and
     generated when an AT calls the addExtraDataToAccessibilityNodeInfo method to
@@ -237,11 +237,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.KeyboardShortcut.{ScreenReaderState}3"
     enum="KeyboardShortcutsSemanticMeaning" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>jhimawan@google.com</owner>
-  <owner>hitarthkothari@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>jhimawan@9oo91e.qjz9zk</owner>
+  <owner>hitarthkothari@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     When a keyboard shortcut is used on Android, tracks the action of the
     shortcut, and splits based on whether or not a screen reader is running.
@@ -257,9 +257,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.OnDemand.EventsDropped" units="count"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the number of AccessibilityEvents dropped when the OnDemand
     accessibility services feature is enabled. Recorded at the end of a session.
@@ -268,9 +268,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.OnDemand.OneHundredPercentEventsDropped"
     units="count" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the number of AccessibilityEvents dropped when the OnDemand
     accessibility services feature is enabled, and when the total percentage of
@@ -281,9 +281,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.OnDemand.OneHundredPercentEventsDropped.{AXMode}"
     units="count" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the number of AccessibilityEvents dropped when the OnDemand
     accessibility services feature is enabled, and the
@@ -306,9 +306,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.OnDemand.PercentageDropped" units="%"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the percentage of AccessibilityEvents dropped when the OnDemand
     accessibility services feature is enabled. Recorded at the end of a session.
@@ -317,9 +317,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.OnDemand.PercentageDropped.{AXMode}"
     units="%" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the percentage of AccessibilityEvents dropped when the OnDemand
     accessibility services feature is enabled, and the
@@ -341,9 +341,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.PageZoom.AppMenuEnabledState"
     enum="AccessibilityPageZoomAppMenuEnabledState" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the enabled state for the Page Zoom option on the main app menu. The
     state will be one of the following enumerated states: 0) not enabled, 1)
@@ -357,9 +357,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.PageZoom.AppMenuSliderOpened"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether the user opened the Page Zoom slider from the app menu
     option. Recorded each time the slider is opened from the app menu.
@@ -368,9 +368,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.PageZoom.AppMenuSliderZoomLevelChanged"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether the user changed the individual page zoom level on at least
     one webpage from the app menu slider view. Recorded each time the slider is
@@ -380,9 +380,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.PageZoom.AppMenuSliderZoomLevelValue"
     units="%" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     For users who changed the individual page zoom level on at least one webpage
     from the app menu slider view, tracks what zoom level has been set on the
@@ -393,8 +393,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.PageZoom.MainFrameZoomFactor"
     units="zoom factor %" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the zoom factor when visual properties of the main frame are updated.
     This will be recorded each time the properties change. The value can be
@@ -406,9 +406,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.PageZoom.SettingsDefaultZoomLevelChanged"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether the user changed the default page zoom level from the
     Accessibility Page Zoom settings page. Recorded each time the user closes
@@ -419,9 +419,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.PageZoom.SettingsDefaultZoomLevelValue"
     units="%" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     For users who changed the default page zoom level from the Accessibility
     Page Zoom settings page, tracks what default zoom level has been set in the
@@ -433,9 +433,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.PageZoom.Usage"
     enum="AccessibilityPageZoomUsageType" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks what type of user the current user is considered for the
     Accessibility Page Zoom feature. The user can be in one of four buckets: a
@@ -452,9 +452,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.Performance.CreateAccessibilityNodeInfo.TotalTime"
     units="ms" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>lucasradaelli@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>lucasradaelli@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the total amount of time that an instance of
     WebContentsAccessibilityImpl spends in the createAccessibilityNodeInfo
@@ -469,9 +469,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.Performance.OneShotTreeSearch"
     units="microseconds" expires_after="2026-06-01">
-  <owner>rickyyang@google.com</owner>
-  <owner>lucasradaelli@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rickyyang@9oo91e.qjz9zk</owner>
+  <owner>lucasradaelli@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the time it takes for a single one-shot tree search to find an
     element. This is done during the
@@ -488,8 +488,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.Performance.SpannableCreationTime2"
     units="microseconds" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the time it takes to computeText, i.e. create Spannables, for a
     single AccessibilityNodeInfo on Android. This is used to track potential
@@ -503,8 +503,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.Performance.TimeOfScrollToMakeVisible"
     units="ms" expires_after="2026-09-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the time it takes to request a scroll to make visible action and
     receive a reply in the form of a scroll position change.
@@ -514,9 +514,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.Performance.TimeUntilFirstAccessibilityFocus"
     units="ms" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>lucasradaelli@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>lucasradaelli@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the time it takes for the WebContentsAccessibilityImpl to start
     native initialization, until a node on the page is given accessibility focus
@@ -529,8 +529,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.TextFormatting.Performance.DurationForRangeCount.{Bucket}"
     units="microseconds" expires_after="M152">
-  <owner>aluh@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aluh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The total amount of time taken to populate the AccessibilityNodeInfo text
     with {Bucket} text formatting style ranges in Clank with the
@@ -552,8 +552,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.TextFormatting.Performance.{Operation}Duration{WithStyleData}"
     units="microseconds" expires_after="M152">
-  <owner>aluh@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aluh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time taken to perform the {Operation} operation
     {WithStyleData} when populating the AccessibilityNodeInfo text in Clank with
@@ -575,8 +575,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.TextFormatting.Ranges.CountForTextLength.{Bucket}"
     units="ranges" expires_after="M152">
-  <owner>aluh@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aluh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The number of text formatting style ranges when populating the
     AccessibilityNodeInfo text with {Bucket} characters in Clank with the
@@ -597,8 +597,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.TextFormatting.Ranges.TotalCount"
     units="ranges" expires_after="M152">
-  <owner>aluh@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aluh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The total number of text formatting style ranges when populating the
     AccessibilityNodeInfo text in Clank with the AccessibilityTextFormatting
@@ -609,8 +609,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.Android.TextFormatting.TextLength{WithStyleData}"
     units="characters" expires_after="M152">
-  <owner>aluh@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aluh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The length of text {WithStyleData} when populating the AccessibilityNodeInfo
     text in Clank with the AccessibilityTextFormatting feature enabled.
@@ -623,9 +623,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.UpdateAccessibilityServices.DidPoll"
     enum="BooleanHit" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time the AccessibilityState.updateAccessibilityServices
     method hit the criteria to poll. Lower number of hits is better.
@@ -634,9 +634,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.UpdateAccessibilityServices.PollCount"
     units="count" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the number of times this sequence of calls to
     AccessibilityState.updateAccessibilityServices required polling to get
@@ -646,9 +646,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.UpdateAccessibilityServices.PollTimeout"
     enum="BooleanHit" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the number of times the
     AccessibilityState.updateAccessibilityServices did not complete polling
@@ -659,9 +659,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.UpdateAccessibilityServices.Runtime"
     units="microseconds" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the amount of time the AccessibilityState.updateAccessibilityServices
     method took from start to finish (not counting async wait time). Lower time
@@ -671,8 +671,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.Usage.A11yAlwaysOn" units="ms"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the total amount of time that this WebContents spent in the
     foreground for usages with the native accessibility engine always
@@ -687,8 +687,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Android.Usage.{UsageType}" units="ms"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the total amount of time that this WebContents spent {UsageType}.
     Recorded when an instance is hidden per WebContentsObserver#wasHidden (e.g.
@@ -705,10 +705,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AndroidServiceInfo.{RunningApps}"
     enum="AccessibilityAndroidServiceInfoEnum" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aldietz@google.com</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks events, flags, feedback and capabilities of enabled accessibility
     services separated into variants based on the types of running accessibility
@@ -731,9 +731,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.ATK-APIs" enum="AccessibilityATKAPIEnum"
     expires_after="2026-06-01">
-  <owner>jdiggs@chromium.org</owner>
+  <owner>jdiggs@ch40m1um.qjz9zk</owner>
   <owner>jkim@igalia.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks usage of ATK APIs on Linux Desktop. Recorded when ATK APIs that are
     supposed to trigger AX mode enabled is called.
@@ -742,8 +742,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AutoDisabled.BlockedAfter.{EventType}"
     enum="AssistiveTech" expires_after="2026-06-01">
-  <owner>aleventhal@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     After an auto-disable heuristic was triggered without matching A11y API
     calls, this is the reason it was blocked (e.g., the presence of a known
@@ -758,8 +758,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AutoDisabled.DisabledTime" units="ms"
     expires_after="2025-05-04">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The total amount of time accessibility was disabled due to being
     auto-disabled, before being enabled again.
@@ -768,8 +768,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AutoDisabled.EnabledTime" units="ms"
     expires_after="2025-05-04">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The total amount of time accessibility was enabled before being
     auto-disabled.
@@ -778,8 +778,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AutoDisabled.EventCount" units="count"
     expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The number of user input events that were received within one time window,
     without any accompanying accessibility API usage, that triggered
@@ -790,10 +790,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.AXTreeFixing.ScreenAI.Disconnect.{DisconnectCount}"
     enum="BooleanOccurred" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram measures the amount of times that the ScreenAI service
     disconnects {DisconnectCount} from the AXTreeFixing service after it had
@@ -807,10 +807,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AXTreeFixing.ScreenAI.FoundMainNode"
     enum="BooleanFound" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram measures whether or not a main node was identified after the
     AXTreeFixing service made a request to the ScreenAI service and successfully
@@ -820,10 +820,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AXTreeFixing.ScreenAI.InitializationAttempt"
     enum="BooleanAttempted" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram measures the amount of times that the AXTreeFixing service
     attempts to initialize the ScreenAI service.
@@ -832,10 +832,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AXTreeFixing.ScreenAI.InitializedFailed"
     enum="BooleanOccurred" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram measures the amount of times that the AXTreeFixing service
     failed to initialize the ScreenAI service after 3 failed attempts.
@@ -844,10 +844,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AXTreeFixing.ScreenAI.InitializedOnAttempt"
     units="count" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram measures the amount of times that it took for the ScreenAI
     service to successfully initialize for the AXTreeFixing service. A value of
@@ -859,10 +859,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.AXTreeFixing.ScreenAI.MainNodeIdentification.ClientRequestType"
     enum="AXTreeFixingClientScreenAIRequestType" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records the type of request that clients made to the
     AXTreeFixing service for ScreenAI specifically for main node identification.
@@ -874,10 +874,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.AXTreeFixing.ScreenAI.MainNodeIdentification.RoundTripTime"
     units="ms" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram measures the total time (in ms) that a request for main node
     identification from the AXTreeFixing service to the ScreenAI service took to
@@ -888,10 +888,10 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.AXTreeFixing.ScreenAI.MainNodeIdentification.{RequestResponseType}"
     enum="BooleanOccurred" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records the number of times that the AXTreeFixing service
     {RequestResponseType} to identify the main node of a tree.
@@ -906,10 +906,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AXTreeFixing.ScreenAI.MainNodeInitialRole"
     enum="AccessibilityRole" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>zork@google.com</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>zork@9oo91e.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram measures the initial Role of an identified main node after
     the AXTreeFixing service made a request to the ScreenAI service for main
@@ -919,8 +919,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AXTreeSnapshotter.Snapshot.Error"
     enum="AXTreeSnapshotErrorReason" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The number of times that an AXTreeSnapshot request was not properly
     fulfilled, split by error reason. Each individual snapshot request can only
@@ -932,8 +932,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.AXTreeSnapshotter.Snapshot.Request"
     enum="BooleanSent" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The number of times that an AXTreeSnapshot has been requested by any client.
     Each request is per render frame, so this can be counted multiple times on a
@@ -943,8 +943,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Bundle" enum="AccessibilityModeBundleEnum"
     expires_after="2025-05-04">
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@chromium.org</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks when combinations of mode flags are set. Records when the mode flag
     changes and aligns with one of the common (named) flag bundles.
@@ -953,8 +953,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CaptionSettingsLoadedFromPrefs"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether custom caption settings were loaded from the user preferences.
     Recorded when WebKit preferences are overridden.
@@ -963,8 +963,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CaptionSettingsLoadedFromSystemSettings"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether custom caption settings were loaded from the system preferences.
     Recorded when WebKit preferences are overridden.
@@ -973,15 +973,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.ChromeVox.PerformCommand"
     enum="ChromeVoxCommand" expires_after="2026-06-01">
-  <owner>kyungjunlee@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kyungjunlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Records when a user performs a ChromeVox command.</summary>
 </histogram>
 
 <histogram name="Accessibility.ChromeVox.PerformGestureType"
     enum="ChromeVoxGestureType" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     A user can control ChromeVox via a variety of gestures on the touch screen.
     For example, swiping right with one finger causes ChromeVox to navigate to
@@ -992,8 +992,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.ChromeVox.StartUpSpeechDelay" units="ms"
     expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The duration of time from when ChromeVox was first loaded to when the
     ChromeVox welcome message was spoken.
@@ -1002,9 +1002,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosAutoclick.TrayMenu.ChangeAction"
     enum="AutoclickActionType" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a user has picked a new autoclick action type from the bubble
     menu.
@@ -1013,8 +1013,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosBounceKeysDelay" units="ms"
     expires_after="2026-06-01">
-  <owner>aluh@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aluh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The bounce keys delay duration in milliseconds set by the user if Bounce
     Keys is turned on. Logged once after startup.
@@ -1023,8 +1023,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosCaretBlinkInterval" units="ms"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The caret blink interval rate, in milliseconds, chosen by the user, from 12
     possible values in chrome os settings. 0ms means &quot;do not blink&quot;,
@@ -1037,8 +1037,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosColorCorrection.FilterAmount" units="%"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The color correction filter intensity chosen by the user. Logged once after
     startup. For how users adjust the setting from settings, see
@@ -1049,8 +1049,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosColorCorrection.FilterType"
     enum="ColorCorrectionFilterTypes" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The color correction filter type chosen by the user. Logged once seconds
     after startup. For how users adjust the setting from settings, see
@@ -1061,9 +1061,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosDictation.Language" enum="LocaleCodeBCP47"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The language used for speech recognition in dictation on ChromeOS. This is
     logged each time Dictation is toggled on. From M99 to M104 this was logged
@@ -1076,8 +1076,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.CrosDictation.ListeningDuration.NetworkRecognition"
     units="ms" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Duration that the network speech recognition service was listening for
     dictation. Recorded each time a user toggles dictation on until dictation is
@@ -1088,8 +1088,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.CrosDictation.ListeningDuration.OnDeviceRecognition"
     units="ms" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Duration that the on-device speech recognition service was listening for
     dictation. Recorded each time a user toggles dictation on until dictation is
@@ -1099,8 +1099,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosDictation.MacroFailed"
     enum="CrosDictationMacroName" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Recorded whenever Dictation fails to perform a macro. Warning: this
     histogram was expired 2023-11-30 to 2024-02-29, data might be missing.
@@ -1109,15 +1109,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosDictation.MacroRecognized"
     enum="CrosDictationMacroName" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Recorded whenever Dictation recognizes a macro.</summary>
 </histogram>
 
 <histogram name="Accessibility.CrosDictation.MacroSucceeded"
     enum="CrosDictationMacroName" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Recorded whenever Dictation successfully performs a macro. Warning: this
     histogram was expired 2023-11-30 to 2024-02-29, data might be missing.
@@ -1126,8 +1126,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosDictation.PumpkinSucceeded"
     enum="BooleanUsage" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records whether Pumpkin successfully parsed a command. This histogram is
     recorded each time Pumpkin is used to parse a command.
@@ -1136,16 +1136,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosDictation.ToggleDictationMethod"
     enum="CrosDictationToggleDictationMethod" expires_after="2026-06-01">
-  <owner>anastasi@google.com</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Records how users invoke Dictation.</summary>
 </histogram>
 
 <histogram name="Accessibility.CrosDictation.UsedOnDeviceSpeech"
     enum="BooleanUsage" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     When Dictation was toggled on, records whether on-device speech recognition
     was used. If on-device recognition was not used, network speech was used.
@@ -1154,8 +1154,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosDictation.UsedPumpkin" enum="BooleanUsage"
     expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records whether Pumpkin was used to parse a command. If Pumpkin was not
     used, then regex parsing was used. This histogram is recorded each time
@@ -1165,8 +1165,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosDisableTouchpad" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>lkupo@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>lkupo@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether the built-in touchpad is enabled or disabled. It logs when the
     touchpad is disabled, i.e. setting the internal touchpad mode to
@@ -1178,9 +1178,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosLargeCursorSize2" units="dip"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Cursor size of the Chrome OS Large Cursor (logged once after startup). This
     replaced Accessibility.CrosLargeCursorSize in M124.
@@ -1189,8 +1189,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.BackgroundShading"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether Select-to-Speak had background shading enabled when activated.
   </summary>
@@ -1198,9 +1198,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.BubbleButtonPress"
     enum="CrosSelectToSpeakAction" expires_after="2026-06-01">
-  <owner>anastasi@google.com</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records each action the user selects in the Select-to-Speak bubble.
   </summary>
@@ -1208,8 +1208,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.BubbleDismissMethod"
     enum="CrosSelectToSpeakActivationMethod" expires_after="2026-06-01">
-  <owner>ajitnarayanan@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>ajitnarayanan@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     When Select-to-speak is active, the user can dismiss the bubble menu in
     multiple ways: by clicking the cancel button on the Select-to-speak menu or
@@ -1220,8 +1220,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.EnhancedNetworkVoices"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>ajitnarayanan@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>ajitnarayanan@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether enhanced network TTS voices were enabled when Select-to-Speak was
     activated.
@@ -1230,8 +1230,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.NavigationControls"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>ajitnarayanan@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>ajitnarayanan@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether Select-to-Speak's navigation controls were on when activated.
   </summary>
@@ -1240,8 +1240,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Accessibility.CrosSelectToSpeak.OverrideSpeechRateMultiplier"
     enum="CrosSelectToSpeakOverrideSpeechRateMultiplier"
     expires_after="2026-06-01">
-  <owner>ajitnarayanan@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>ajitnarayanan@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The multiplier with which the user overrode the speech rate setting in
     Select-to-Speak. By default, the global Text-to-Speech setting is used,
@@ -1256,8 +1256,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.ParagraphNavigationMethod"
     enum="CrosSelectToSpeakActivationMethod" expires_after="2026-06-01">
-  <owner>ajitnarayanan@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>ajitnarayanan@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     When Select-to-speak is active, the user can navigate between paragraphs in
     multiple ways: by clicking the navigation buttons on the Select-to-speak
@@ -1268,8 +1268,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.SentenceNavigationMethod"
     enum="CrosSelectToSpeakActivationMethod" expires_after="2026-06-01">
-  <owner>ajitnarayanan@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>ajitnarayanan@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     When Select-to-speak is active, the user can navigate between sentences in
     multiple ways: by clicking the navigation buttons on the Select-to-speak
@@ -1279,9 +1279,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.SpeechDuration"
     units="seconds" expires_after="2026-06-01">
-  <owner>anastasi@google.com</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration that Select-to-Speak is continuously talking. This is
     recorded every time a new speech request is completed in Select-to-Speak,
@@ -1292,9 +1292,9 @@ chromium-metrics-reviews@google.com.
 <histogram name="Accessibility.CrosSelectToSpeak.SpeedSetFromBubble"
     enum="CrosSelectToSpeakOverrideSpeechRateMultiplier"
     expires_after="2026-06-01">
-  <owner>anastasi@google.com</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the speed the user selects from the Select-to-Speak speed bubble.
   </summary>
@@ -1302,8 +1302,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.StartSpeechMethod"
     enum="CrosSelectToSpeakStartSpeechMethod" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     A user may activate Select-to-Speak by holding down 'search' and clicking or
     dragging a region with the mouse, or by highlighting an area and using
@@ -1313,8 +1313,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.StateChangeEvent"
     enum="CrosSelectToSpeakStateChangeEvent" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     A user has tapped a button in the tray to change Select-to-Speak's state.
     The tap was interpreted by Select-to-Speak as a request to start selection,
@@ -1326,8 +1326,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSelectToSpeak.TtsEngineUsed"
     enum="CrosSelectToSpeakTtsEngineUsed" expires_after="2026-06-01">
-  <owner>ajitnarayanan@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>ajitnarayanan@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Which TTS engine was used for making TTS requests from Select-to-speak. This
     is recorded every time a new speech request is made in Select-to-speak. Note
@@ -1339,9 +1339,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.CrosSelectToSpeak.{BubbleType}BubbleVisibleDuration"
     units="ms" expires_after="2026-06-01">
-  <owner>anastasi@google.com</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks how long the Select-to-Speak {BubbleType} bubble is displayed
     onscreen.
@@ -1355,8 +1355,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.CrosShelfNavigationButtonsInTabletModeChanged.OOBE"
     enum="BooleanEnabled" expires_after="2021-07-27">
-  <owner>gzadina@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The value for shelf navigation buttons setting set by the user during OOBE.
     The metric will be reported after the setting has been stable for 10
@@ -1369,8 +1369,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.CrosShelfNavigationButtonsInTabletModeChanged.OsSettings"
     enum="BooleanEnabled" expires_after="2021-10-25">
-  <owner>gzadina@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     The value for shelf navigation buttons setting set by the user in Chrome OS
     Settings page. The metric will be reported after the setting change has been
@@ -1382,8 +1382,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSlowKeysDelay" units="ms"
     expires_after="2026-06-01">
-  <owner>aluh@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aluh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The slow keys delay duration in milliseconds set by the user if Slow Keys is
     turned on. Logged once after startup.
@@ -1394,17 +1394,17 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: usage drives a11y prioritization in browser and content. -->
 
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Tracks whether the Chrome OS Spoken Feedback feature is on.</summary>
 </histogram>
 
 <histogram
     name="Accessibility.CrosSpokenFeedback.BrailleDisplayConnected.ConnectionChanged"
     enum="BooleanConnected" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Logged whenever the connection state of a braille display changes between
     disconnected and connected.
@@ -1414,9 +1414,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Accessibility.CrosSpokenFeedback.BrailleDisplayConnected.ConnectionDuration"
     units="seconds" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of time that a single Braille display was connected.
     This starts when a Braille display connects at startup or due to user input,
@@ -1427,9 +1427,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosStatusArea.{FeatureName}"
     enum="BooleanToggled" expires_after="2026-06-01">
-  <owner>anastasi@google.com</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records when the ChromeOS feature, {FeatureName}, is toggled from the status
     area, also known as &quot;Quick Settings&quot;.
@@ -1444,9 +1444,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSwitchAccess.AutoScan" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>anastasi@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The value of the Switch Access &quot;Auto Scan&quot; setting, logged
     immediately after toggling. This will show us how often users are turning
@@ -1456,9 +1456,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSwitchAccess.AutoScan.KeyboardSpeedMs"
     units="ms" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>anastasi@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Measures the user-set speed for scanning between keyboard keys in Switch
     Access, logged immediately after changing the setting. Values range from 1ms
@@ -1468,9 +1468,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSwitchAccess.AutoScan.SpeedMs" units="ms"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>anastasi@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Measures the user-set speed for auto scanning between items in Switch
     Access, logged immediately after changing the setting. Values range from 1ms
@@ -1480,9 +1480,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSwitchAccess.Error"
     enum="CrosSwitchAccessError" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>anastasi@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Switch Access error occurred. See CrosSwitchAccessError enum for error
     types.
@@ -1491,9 +1491,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSwitchAccess.NextKeyCode" enum="KeyCode"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>anastasi@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Which key code user has assigned to the Next Action (e.g. 32 for the Space
     key)
@@ -1502,9 +1502,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSwitchAccess.PreviousKeyCode" enum="KeyCode"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>anastasi@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Which key code user has assigned to the Previous Action (e.g. 32 for the
     Space key)
@@ -1513,9 +1513,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.CrosSwitchAccess.SelectKeyCode" enum="KeyCode"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>anastasi@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>anastasi@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Which key code user has assigned to the Select Action (e.g. 32 for the Space
     key)
@@ -1524,8 +1524,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Accessibility.Cros{FeatureName}.SessionDuration"
     units="seconds" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of time that the {FeatureName} feature was enabled
     within a login session. This may start when the user logs in or when they
@@ -1553,9 +1553,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Cros{SettingType}" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Note: This metric is logged once after startup.
 
@@ -1590,8 +1590,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.DependencyParserModel.Create.Duration"
     units="ms" expires_after="2026-06-01">
-  <owner>xiangxiao@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>xiangxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The time takes to load the file and create the TFLite dependency parser
     model. This histogram is recorded once for each successful creation of the
@@ -1602,8 +1602,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.DependencyParserModel.DependencyParserModelState"
     enum="DependencyParserModelState" expires_after="2026-06-01">
-  <owner>xiangxiao@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>xiangxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The state of the dependency parser model used by Reading Mode. Recorded once
     per model load attempt for each renderer process.
@@ -1612,8 +1612,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.DependencyParserModel.Inference.Duration"
     units="ms" expires_after="2026-06-01">
-  <owner>xiangxiao@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>xiangxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to prepare the input and run the TFLite dependency parser
     model.
@@ -1626,8 +1626,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.DependencyParserModel.Inference.LengthInTokens"
     units="characters" expires_after="2026-06-01">
-  <owner>xiangxiao@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>xiangxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The size of the input to the TFLite dependency parser model, in number of
     tokens.
@@ -1640,8 +1640,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.DependencyParserModel.Inference.Succeed"
     enum="BooleanDetected" expires_after="2026-06-01">
-  <owner>xiangxiao@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>xiangxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether the dependency graph was successfully generated by the TFLite
     dependency parser model.
@@ -1655,8 +1655,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.DependencyParserModelLoader.DependencyParserModel.WasLoaded"
     enum="BooleanLoaded" expires_after="2026-06-01">
-  <owner>xiangxiao@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>xiangxiao@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the dependency parser model file provided by the
     OptimizationGuide was valid and was successfully loaded by the
@@ -1667,8 +1667,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.DisabledAfterHide" enum="BooleanHit"
     expires_after="2026-06-01">
-  <owner>grt@chromium.org</owner>
-  <owner>aleventhal@chromium.org</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded each time accessibility for a single WebContents is disabled due to
     the ProgressiveAccessibility feature.
@@ -1677,8 +1677,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.DlcInstallerFaceGazeAssetsInstallationDuration"
     units="ms" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The FaceGaze assets DLC installation is triggered when one of the features
     using the DLC (currently the only feature using FaceGaze assets is FaceGaze)
@@ -1690,8 +1690,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.DlcInstallerFaceGazeAssetsSuccess"
     enum="BooleanSuccess" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The FaceGaze assets DLC installation is triggered when one of the features
     using the DLC (currently the only feature using FaceGaze assets is FaceGaze)
@@ -1702,8 +1702,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.DlcInstallerPumpkinInstallationDuration"
     units="ms" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The Pumpkin DLC installation is triggered when one of the features using the
     DLC (currently the only feature using Pumpkin is Dictation) is enabled. This
@@ -1714,9 +1714,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.EngineUse.PageNavsUntilStart" units="count"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram tracks the number of page navigations from start-up until the
     kWebContents AXMode is first used, up until 10000. This is tracked only one
@@ -1726,9 +1726,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.EngineUse.TimeUntilStart" units="ms"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram tracks the time from start-up until the kWebContents AXMode
     is first used. This is tracked only one per instance, and is recorded as the
@@ -1738,8 +1738,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.EventProcessingTime3{Variation}" units="ms"
     expires_after="2026-06-01">
-  <owner>grt@chromium.org</owner>
-  <owner>aleventhal@chromium.org</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
   <summary>
     The round-trip time to send a set of accessibility mode flags from the
     browser process to a renderer and receive and process the first set of
@@ -1755,8 +1755,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ExperimentalModeFlag.FormControls"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>aldietz@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aldietz@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the experimental form controls mode flag is set for the
     AXMode. Tracked when the experimental form controls mode flag is flipped to
@@ -1772,8 +1772,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.FaceGaze.AverageFaceLandmarkerLatency"
     units="ms" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes for the FaceLandmarker API to process a single video
     frame. This histogram is recorded once every 100 frames and represents the
@@ -1787,8 +1787,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.FocusHighlight.ToggleEnabled"
     enum="BooleanEnabled" expires_after="never">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The value of the &quot;show a quick focus highlight&quot; setting, logged
     immediately after toggling. This will show us how often users are turning
@@ -1798,9 +1798,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels.Android" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Chrome accessibility image label setting is on for Android.
     Logged when the profile opens via browser startup, and any time an image
@@ -1810,9 +1810,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels.Android.DialogOption"
     enum="AccessibilityImageLabelModeAndroid" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     When a user opens the accessibility image label dialog on Android, records
     what option they select on user interaction.
@@ -1821,9 +1821,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels.Android.OnlyOnWifi"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Chrome accessibility image label setting for Android is set to
     only be enabled on a Wi-Fi connection. Logged when the profile opens via
@@ -1833,8 +1833,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels.ModalDialogAccepted"
     enum="BooleanAccepted" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
   <summary>
     Whether a user accepts or does not accept a modal dialog enabling the image
     labels option. If the user does not accept it this does not track whether
@@ -1845,9 +1845,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels.PageLanguage" enum="LanguageName"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The language of a web page where image labels were requested, as detected by
     Chrome (not necessarily what language the page claims to be in).
@@ -1856,9 +1856,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels.RequestLanguage" enum="LanguageName"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The language that was requested for image descriptions, based on the page
     language, the user's accept languages and top languages, and the server
@@ -1868,9 +1868,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels.{Result}By{Dimension}"
     units="pixels" expires_after="2026-02-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of images that got a certain result from automatic image
     labeling (empty, error, or success), as a function of the function of one of
@@ -1889,9 +1889,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels.{Result}By{Length}"
     units="characters" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of images that got a certain result from automatic image
     labeling (empty, error, or success), as a function of the function of the
@@ -1911,8 +1911,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ImageLabels2" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Chrome accessibility image label setting is on. Logged when the
     profile opens via browser startup, and any time an image labelling setting
@@ -1924,9 +1924,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.InactiveTime" units="ms"
     expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>abigailbklein@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>abigailbklein@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
   <summary>
     The amount of time accessibility was enabled but not actively used. Reported
     when we switch states from inactive to active. This histogram will not be
@@ -1936,9 +1936,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.InlineTextBoxes.Count" units="count"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@chromium.org</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the number of nodes that have inline text boxes loaded per
     AXTreeUpdate, if any are present. We track this to get a sense of the number
@@ -1950,9 +1950,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.InlineTextBoxes.PresentInUpdate" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@chromium.org</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks whether or not a given AXTreeUpdate contains any inline text boxes.
     We track this while computing pending changes of an AXTreeUpdate in
@@ -1962,8 +1962,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.iOS.NewLargerTextCategory" enum="BooleanHit"
     expires_after="2026-06-01">
-  <owner>gambard@chromium.org</owner>
-  <owner>rkgibson@google.com</owner>
+  <owner>gambard@ch40m1um.qjz9zk</owner>
+  <owner>rkgibson@9oo91e.qjz9zk</owner>
   <summary>
     This metric is related to the Preferred Content Size chosen by the user. It
     is only recorded once per session. This is hit if the chosen category is not
@@ -1977,9 +1977,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LanguageDetection.CountDetectionAttempted"
     units="count" expires_after="2026-06-01">
-  <owner>chrishall@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>chrishall@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The number of nodes on this page for which language detection was attempted.
     Warning: this histogram was expired 2023-11-30 to 2024-02-29, data might be
@@ -1989,9 +1989,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LanguageDetection.CountLabelled" units="count"
     expires_after="2026-06-01">
-  <owner>chrishall@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>chrishall@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The number of nodes on this page for which a detected language was
     successfully assigned. Warning: this histogram was expired 2023-11-30 to
@@ -2001,9 +2001,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LanguageDetection.LangsPerPage" units="count"
     expires_after="2026-06-01">
-  <owner>chrishall@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>chrishall@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The number of unique languages which were detected to be the most probable
     language for at least one node on the page, regardless of whether a detected
@@ -2014,9 +2014,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LanguageDetection.PercentageLabelledWithTop"
     units="%" expires_after="2026-06-01">
-  <owner>chrishall@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>chrishall@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Of the nodes which had a detected language assigned, the percentage for
     which the assigned language was the language detected as having the highest
@@ -2027,9 +2027,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LanguageDetection.PercentageLanguageDetected"
     units="%" expires_after="2026-06-01">
-  <owner>chrishall@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>chrishall@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Of the nodes for which language detection was attempted, the percentage for
     which a language was successfully assigned.
@@ -2038,9 +2038,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LanguageDetection.PercentageOverridden"
     units="%" expires_after="2026-06-01">
-  <owner>chrishall@chromium.org</owner>
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>chrishall@ch40m1um.qjz9zk</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Of the nodes for which a detected language was successfully assigned, the
     percentage where the assigned language differs from the author-provided
@@ -2051,8 +2051,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.AudioPropertyChanged"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether the sample rate or channel count of a Live Caption audio stream
     changed midstream. This is logged once per audio stream on the destruction
@@ -2062,8 +2062,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.CaptionBubbleError"
     enum="CaptionBubbleErrorType" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records when the caption bubble displays an error. This is logged once each
     time the caption bubble model encounters an error.
@@ -2072,8 +2072,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.Duration.CaptionBubble{Visibility}3"
     units="ms" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Measures how long SODA was running while the Live Caption UI was
     {Visibility}. Logged once on the destruction of the
@@ -2089,8 +2089,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.EnableFrom{Entrypoint}"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user enables or disables the Live Caption feature from
     {Entrypoint}.
@@ -2105,8 +2105,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.ExpandBubble"
     enum="LiveCaptionExpandBubbleEvent" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user expands or collapses the Live Caption bubble.
   </summary>
@@ -2114,8 +2114,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.FeatureEnabled2"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Live Caption feature flag is enabled. This is logged once when
     the Live Caption controller is initialized.
@@ -2124,8 +2124,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.LanguageCount" units="count"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     The number of languages used to initialize the Speech On-Device API (SODA).
     This is logged each time SODA is reset.
@@ -2134,8 +2134,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.LoadSodaErrorCode"
     enum="WinGetLastError" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     The error code of a failed attempt to load the Speech On-Device API (SODA)
     binary. This is logged once for each media stream if the SODA binary failed
@@ -2145,8 +2145,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.LoadSodaResult"
     enum="LoadSodaResult" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     The result of an attempt to load the Speech On-Device API (SODA) binary.
     This is logged once for each media stream when the SODA binary is loaded.
@@ -2155,8 +2155,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.MaskOffensiveWords" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user toggles the &quot;hide profanity&quot; option in
     settings.
@@ -2165,15 +2165,15 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.PinBubble" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>Records when a user pins or unpins the Live Caption bubble.</summary>
 </histogram>
 
 <histogram name="Accessibility.LiveCaption.Session2"
     enum="LiveCaptionSessionEvent" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Logged when the Live Caption bubble appears and disappears. Stream start
     indicates when the bubble appears due to an audio session starting. Stream
@@ -2187,8 +2187,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.LiveCaption.SodaVerificationFailureMissingIndicatorFile"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether the verification of the Speech On-Device API (SODA) component failed
     due to a mismatch of the component architecture. Logged once during the
@@ -2198,8 +2198,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption.SpeechRecognitionServiceLanguage"
     enum="SodaLanguageCode" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     The language code used to initialize the speech recognition service. Logged
     once when getting the Speech On-Device API (SODA) config path to use with
@@ -2210,8 +2210,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.LiveCaption.{SodaLanguageCode}.SessionContainsRecognizedSpeech"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether the speech recognition session contains any recognized speech. This
     is logged once per media stream upon the destruction of the
@@ -2222,8 +2222,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveCaption2" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Live Caption feature is enabled. This is logged once when the
     Live Caption controller is initialized on platforms that support Live
@@ -2233,8 +2233,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveTranslate.Ash.Boca.Babelorca.TargetLanguage"
     enum="LocaleCodeBCP47" expires_after="2026-06-01">
-  <owner>caott@google.com</owner>
-  <owner>cros-edu-eng@google.com</owner>
+  <owner>caott@9oo91e.qjz9zk</owner>
+  <owner>cros-edu-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the target language of a translation of live captions from the
     student in School Tools app. Records once per translation requested for live
@@ -2244,8 +2244,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveTranslate.CharactersTranslated"
     units="count" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of characters sent to the translate service. Records once
     per session upon the destruction of the LiveCaptionSpeechRecognitionHost.
@@ -2254,8 +2254,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveTranslate.EnableFrom{Entrypoint}"
     enum="BooleanEnabled" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user enables or disables the Live Translate feature from
     {Entrypoint}. Warning: this histogram was expired from 2024-06-13 to
@@ -2271,8 +2271,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveTranslate.SourceLanguage"
     enum="LocaleCodeBCP47" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records the source language of a request to the Cloud Translate service.
     Recorded once per call to the Cloud Translate service.
@@ -2281,8 +2281,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveTranslate.TargetLanguage"
     enum="LocaleCodeBCP47" expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records the target language of a request to the Cloud Translate service.
     Recorded once per call to the Cloud Translate service.
@@ -2291,8 +2291,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveTranslate.TranslationDispatcher.LoadResult"
     enum="TranslationDispatcherLoadResult" expires_after="2026-04-05">
-  <owner>evanliu@google.com</owner>
-  <owner>chrome-accessibility-eng@google.com</owner>
+  <owner>evanliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-accessibility-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of a URL load for the TranslationDispatcher. This is used
     to track the success and failure rates of translation requests.
@@ -2301,8 +2301,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.LiveTranslate.TranslationDispatcher.ParseResult"
     enum="TranslationDispatcherParseResult" expires_after="2026-04-05">
-  <owner>evanliu@google.com</owner>
-  <owner>chrome-accessibility-eng@google.com</owner>
+  <owner>evanliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-accessibility-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of parsing the JSON response for the
     TranslationDispatcher. This is used to track the success and failure rates
@@ -2312,8 +2312,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.MainNodeAnnotations.AnnotationResult"
     enum="MainNodeAnnotationResult" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The result of the Screen2x run to identify a main node in the accessibility
     tree. The result could successfully identify a main node; could identify an
@@ -2324,9 +2324,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ManuallyEnabled" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>kenjibaheux@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>kenjibaheux@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether Chrome has enabled accessibility support because the user passed the
     --force-renderer-accessibility flag on the command-line (logged once after
@@ -2336,8 +2336,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ModeFlag" enum="AccessibilityModeFlagEnum"
     expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether individual accessibility mode flags are set. Tracked when each mode
     flag is flipped from false to true. These flags are flipped automatically
@@ -2351,10 +2351,10 @@ even if they fit the naming pattern. -->
     expires_after="never">
 <!-- expires-never: Core metric for monitoring OOBE accessibility status. -->
 
-  <owner>jessejames@chromium.org</owner>
-  <owner>rsorokin@chromium.org</owner>
-  <owner>alemate@chromium.org</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>jessejames@ch40m1um.qjz9zk</owner>
+  <owner>rsorokin@ch40m1um.qjz9zk</owner>
+  <owner>alemate@ch40m1um.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Delay between login_prompt_visible and Chrome OS OOBE startup sound
     playback. Depends on sound subsystem initialization time.
@@ -2363,8 +2363,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.OOBEStartupSoundEnabled" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether the Chrome OS OOBE startup sound is enabled (logged once after
     startup).
@@ -2373,9 +2373,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.PDF.IsPDFTagged" enum="BooleanExists"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>kyungjunlee@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>kyungjunlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     When a PDF is constructed for accessibility, true if the PDF is tagged as
     specified by ISO 14289-1 (PDF/UA).
@@ -2384,8 +2384,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.PDF.OpenedWith{A11yFeature}.PdfOcr"
     enum="BooleanExists" expires_after="2026-06-01">
-  <owner>kyungjunlee@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kyungjunlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Record when PDF is opened with {A11yFeature} with or without PDF OCR.
   </summary>
@@ -2398,8 +2398,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.PdfOcr.CrosSelectToSpeak.PagesOcred"
     units="count" expires_after="2026-06-01">
-  <owner>kyungjunlee@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kyungjunlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of OCRed pages in the PDF file opened by Select-to-Speak
     users on ChromeOS.
@@ -2408,8 +2408,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.PdfOcr.InaccessiblePdfPageCount" units="count"
     expires_after="2026-06-01">
-  <owner>kyungjunlee@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kyungjunlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of pages in an inaccessible PDF when a PDF accessibility
     tree gets created for the PDF. This metric is only recorded when
@@ -2419,8 +2419,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.PdfOcr.MediaApp.ActiveTime" units="seconds"
     expires_after="2026-06-01">
-  <owner>kyungjunlee@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kyungjunlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the time difference between when a ChromeVox user starts reading
     OCRed content in MediaApp and when the user reads it most recently.
@@ -2429,8 +2429,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.PdfOcr.MediaApp.PdfLoaded" enum="BooleanExists"
     expires_after="2026-06-01">
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks how many PDFs were opened in the Media App while the ChromeVox screen
     reader is enabled, which causes the PDF to be OCRed.
@@ -2439,8 +2439,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.PdfOcr.MediaApp.PercentageReadingProgression"
     units="%" expires_after="2026-06-01">
-  <owner>kyungjunlee@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kyungjunlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the reading progression of a11y users in OCRed content in MediaApp
     in percentage. The reading progression (RP) is calculated with the following
@@ -2451,8 +2451,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.Performance.AccessibilityTreeSnapshotCombiner::~AccessibilityTreeSnapshotCombiner"
     units="microseconds" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent in
     AccessibilityTreeSnapshotCombiner::~AccessibilityTreeSnapshotCombiner.
@@ -2464,8 +2464,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.AXObjectCacheImpl.Incremental"
     units="bytes" expires_after="2025-04-13">
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the size of dirty tree serialization from the renderer to the browser
     process.
@@ -2479,8 +2479,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.Performance.AXObjectCacheImpl.Incremental.{DataType}"
     units="bytes" expires_after="2026-06-01">
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the contribution of {DataType} valued properties to the overall size
     of dirty tree serialization from the renderer to the browser process.
@@ -2503,8 +2503,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.AXObjectCacheImpl.Snapshot"
     units="bytes" expires_after="2026-06-01">
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the size of entire tree (snapshot) serialization from the renderer to
     the browser process. Snapshots are on demand when the entire a11y tree needs
@@ -2514,9 +2514,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.AXTree.Destroy2"
     units="microseconds" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>olivierli@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent in AXTree::Destroy.
 
@@ -2535,8 +2535,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.AXTreeCombiner::Combine"
     units="microseconds" expires_after="2025-05-04">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent in AXTreeCombiner::Combine.
 
@@ -2548,8 +2548,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.Performance.BrowserAccessibilityCocoa::childrenChanged"
     units="microseconds" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the browser main thread handling requests for children
     on Mac.
@@ -2565,8 +2565,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.Performance.BrowserAccessibilityCocoa::needsToUpdateChildren"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if children need to be re-built on a request for children in the Mac
     accessibility tree.
@@ -2578,11 +2578,11 @@ even if they fit the naming pattern. -->
     units="microseconds" expires_after="never">
 <!-- expires-never: vital accessibility performance metric -->
 
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the browser main thread handling accessibility events
     sent from the renderer process and processed by BrowserAccessibilityManager.
@@ -2605,11 +2605,11 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.Performance.BrowserAccessibilityManager::OnLocationChanges"
     units="microseconds" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the browser main thread handling location changes sent
     from the renderer process and processed by BrowserAccessibilityManager.
@@ -2624,12 +2624,12 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.FinalizingTreeLifecycleStage"
     units="microseconds" expires_after="2026-06-01">
-  <owner>lucasradaelli@google.com</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>lucasradaelli@9oo91e.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the render process executing the lifecycle stage
     FinalizingTree.
@@ -2644,9 +2644,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.HandleAXEvents2"
     units="microseconds" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the browser main thread handling accessibility events
     sent from the renderer process. Logged each time the method is run without
@@ -2662,8 +2662,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.MergeAXTreeUpdates"
     units="microseconds" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent in ui::MergeAXTreeUpdates.
 
@@ -2675,12 +2675,12 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.Performance.ProcessDeferredUpdatesLifecycleStage"
     units="microseconds" expires_after="2026-06-01">
-  <owner>lucasradaelli@google.com</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>lucasradaelli@9oo91e.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the render process executing the accessibility stage
     ProcessDeferredUpdates.
@@ -2696,11 +2696,11 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.Performance.SendPendingAccessibilityEvents.PostLoad2"
     units="microseconds" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the render process sending pending accessibility
     events. Logging commences after loading is complete and triggered each time
@@ -2718,11 +2718,11 @@ even if they fit the naming pattern. -->
     units="microseconds" expires_after="never">
 <!-- expires-never: vital accessibility performance metric -->
 
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the render process sending pending accessibility
     events. Logged each time the method is run without returning early.
@@ -2737,12 +2737,12 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.SerializeLifecycleStage"
     units="microseconds" expires_after="2026-06-01">
-  <owner>lucasradaelli@google.com</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>lucasradaelli@9oo91e.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the render process executing the lifecycle stage
     Serialize.
@@ -2757,11 +2757,11 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.SerializeLocationChanges"
     units="microseconds" expires_after="2026-06-01">
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the render process sending pending accessibility
     location changes. Logged each time the method is run without returning
@@ -2778,12 +2778,12 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.Performance.TotalAccessibilityCleanLayoutLifecycleStages"
     units="microseconds" expires_after="2026-06-01">
-  <owner>lucasradaelli@google.com</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>lucasradaelli@9oo91e.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the render process executing all the accessibility
     lifecycle stages that run when layout is clean.
@@ -2798,11 +2798,11 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.Tree.Unserialize2"
     units="microseconds" expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>kevers@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>kevers@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time spent on the browser process unserializing accessibility
     updates. Logged each time the method is run without returning early.
@@ -2817,11 +2817,11 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.WinAPIs.{API}" units="microseconds"
     expires_after="2025-05-04">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>kschmi@microsoft.com</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>dlibby@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>kschmi@m1cr050ft.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>dlibby@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks time taken to execute the public Windows API that {API}. This is
     recorded for all Windows users that call into our public APIs.
@@ -2877,11 +2877,11 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Performance.WinAPIs2.{Target}.{API}"
     units="microseconds" expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>javiercon@microsoft.com</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>benjamin.beaudry@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>javiercon@m1cr050ft.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>benjamin.beaudry@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The time to execute a call to the UMA_API_ELEMENT_PROVIDER_FROM_POINT method
     on a View by an accessibility tool. Recorded once for every call.
@@ -2939,8 +2939,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.Algorithm.AddedToScreen2x"
     enum="BooleanYesNo" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if main content extraction algorithm had any nodes to add to
     Screen2x results. This metric is recorded only when Screen2x has some
@@ -2950,8 +2950,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.Algorithm.HadWhenScreen2xEmpty"
     enum="BooleanYesNo" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if main content extraction algorithm had any nodes when Screen2x
     results was empty. This metric is recorded only when Screen2x has no
@@ -2961,8 +2961,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.AudioStartTime.{Result}" units="ms"
     expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from when the user intiates speech via the play button in
     Read aloud to when audio starts, or fails to start due to user action. The
@@ -2978,8 +2978,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.Color" enum="ReadAnythingColor"
     expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the user-chosen color theme for the Read Anything panel.
   </summary>
@@ -2987,8 +2987,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.DistillationStatusAfterOmnibox"
     enum="ReadAnythingDistillationStatus" expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether distillation was successful after opening Reading mode via
     the omnibox chip.
@@ -2997,8 +2997,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.EmptyState"
     enum="ReadAnythingEmptyState" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records when the Read Anything panel displays the empty state and whether a
     user does a selection after it's shown.
@@ -3007,8 +3007,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.EntryPointAfterOmnibox"
     enum="ReadAnythingOpenTrigger" expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records which entrypoint is used to open Reading mode after showing the
     omnibox chip.
@@ -3017,8 +3017,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.FontName"
     enum="ReadAnythingFontName" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the user-chosen font name for the Read Anything panel.
   </summary>
@@ -3026,8 +3026,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.FontScale" units="em"
     expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the user-chosen font scale for the Read Anything panel.
   </summary>
@@ -3035,8 +3035,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.Heuristics"
     enum="ReadAnythingHeuristics" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     For each node returned by main content extractor, records if the node is
     pruned by one of the heuristics, or value none if it was not puned. This
@@ -3047,8 +3047,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.Language" enum="LocaleCodeBCP47"
     expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the language of the web page shown in Read Anything after the
     corresponding AXTree is distilled.
@@ -3057,8 +3057,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.LetterSpacing"
     enum="ReadAnythingLetterSpacing" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the user-chosen letter spacing for the Read Anything panel.
   </summary>
@@ -3066,8 +3066,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.LineSpacing"
     enum="ReadAnythingLineSpacing" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the user-chosen line spacing for the Read Anything panel.
   </summary>
@@ -3075,8 +3075,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.MergedDistillationTime.{Result}"
     units="ms" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to distill a web page using the merged algorithm that
     combines results from the rules based algorithm and the ML model. Refer to
@@ -3090,8 +3090,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.NewPage" enum="ReadAnythingNewPage"
     expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records when the Read Anything panel distills a new page and whether the
     user uses Read Aloud to play the text aloud for the new page.
@@ -3100,15 +3100,15 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.OmniboxIconShown"
     enum="BooleanShown" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Records when the Read Anything omnibox icon is shown.</summary>
 </histogram>
 
 <histogram name="Accessibility.ReadAnything.OpenedAfterOmniboxIPH"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Read Anything panel is opened within a certain amount of
     time after the omnibox IPH is shown. Approximates whether or not the IPH
@@ -3118,8 +3118,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.ReadAloud.EngineVersion"
     units="yyyymmdd0" expires_after="2026-07-10">
-  <owner>lwinston@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>lwinston@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the installed TTS engine version of the format yyyymmdd0 for the
     date + revision number of the installed engine
@@ -3128,10 +3128,10 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.ReadAloud.HighlightGranularity"
     enum="ReadAnythingHighlightGranularity" expires_after="2026-06-01">
-  <owner>ajitnarayanan@google.com</owner>
-  <owner>kristislee@google.com</owner>
-  <owner>ammedina@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>ajitnarayanan@9oo91e.qjz9zk</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>ammedina@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the user-chosen highlight granularity for reading aloud in the Read
     Anything panel. There was an error in the enum before 2025-07-22. This
@@ -3142,8 +3142,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.ReadAloud.Language"
     enum="LocaleCodeBCP47" expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records which language the user is using to read aloud text in the Read
     Anything panel.
@@ -3152,8 +3152,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.ReadAloud.SettingsChange"
     enum="ReadAnythingReadAloudSettingsChange" expires_after="2026-06-01">
-  <owner>lwinston@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>lwinston@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records when the user changes a read aloud speech setting in the Read
     Anything panel.
@@ -3162,8 +3162,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.ReadAloud.Voice"
     enum="ReadAnythingReadAloudVoice2" expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records which kind of voice the user is using to read aloud text in the Read
     Anything panel. This is recorded when speech stops, either from user action
@@ -3173,8 +3173,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.ReadAloud.VoiceSpeed"
     units="speech rate %" expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the user-chosen voice speed for reading aloud in the Read Anything
     panel.
@@ -3183,8 +3183,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.ReadAloud{Action}SessionCount"
     units="count" expires_after="2026-06-01">
-  <owner>lwinston@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>lwinston@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the count per session of the number of Read Aloud {Action} actions.
   </summary>
@@ -3198,8 +3198,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.RulesDistillationTime.{Result}"
     units="ms" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to distill a web page using the rules based
     algorithm. Refer to AXTreeDistiller::DistillViaAlgorithm for details.
@@ -3212,15 +3212,15 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.ScrollEvent"
     enum="ReadAnythingScrollEvent" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Records when a scroll happens.</summary>
 </histogram>
 
 <histogram name="Accessibility.ReadAnything.SettingsChange"
     enum="ReadAnythingSettingsChange" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records when the user changes a text style setting in the Read Anything
     panel.
@@ -3229,8 +3229,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.SpeechError"
     enum="ReadAnythingSpeechError" expires_after="2026-06-01">
-  <owner>lwinston@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>lwinston@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records when a speech error event is captured with Read Anything Read Aloud.
   </summary>
@@ -3238,8 +3238,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.SpeechPlaybackSession" units="ms"
     expires_after="2026-06-01">
-  <owner>lwinston@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>lwinston@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the length of time of a speech playback session from play to pause
     or from play to speech stopped, either due to reaching the end of content or
@@ -3249,16 +3249,16 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.SpeechStopSource"
     enum="ReadAnythingSpeechStopSource" expires_after="2026-06-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>Records when speech stops and why.</summary>
 </histogram>
 
 <histogram
     name="Accessibility.ReadAnything.SystemVoiceExtensionInstallationState"
     enum="ReadAnythingExtensionInstallationState" expires_after="2026-06-01">
-  <owner>lwinston@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>lwinston@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the installation state of the WASM TTS extension engine whenever a
     system voice is used. This is intended to help understand when system voices
@@ -3269,8 +3269,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.ReadAnything.TimeFromEntryTriggeredToWebUIConnected"
     units="ms" expires_after="2026-06-01">
-  <owner>lwinston@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>lwinston@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from when opening the Read Anything side panel entry first
     triggers the renderer and when the WebUI connects.
@@ -3279,8 +3279,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.TimeFrom{Flow}StartedTo{Method}"
     units="ms" expires_after="2026-06-01">
-  <owner>lwinston@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>lwinston@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from when opening {Flow} first is triggered and when its
     {Method} is called.
@@ -3299,20 +3299,20 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.WordsDistilledAfterOmnibox"
     units="words" expires_after="2026-08-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records an estimate of how many words were distilled in Reading mode for the
     page opened via the omnibox entrypoint. Uses built-in web segmenter to count
     words using the page language. (See
-    https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter)
+    https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter)
   </summary>
 </histogram>
 
 <histogram name="Accessibility.ReadAnything.WordsHeard" units="words"
     expires_after="2026-08-01">
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records an estimate of how many words were heard via Read aloud before
     switching pages or closing Reading mode. This is very accurate if the voice
@@ -3325,9 +3325,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ReadAnything.WordsSeen" units="words"
     expires_after="2026-08-01">
-  <owner>ammedina@google.com</owner>
-  <owner>kristislee@google.com</owner>
-  <owner>komo-eng@google.com</owner>
+  <owner>ammedina@9oo91e.qjz9zk</owner>
+  <owner>kristislee@9oo91e.qjz9zk</owner>
+  <owner>komo-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records an estimate of how many words were seen in the Reading mode panel
     before switching pages or closing Reading mode. Currently works only for
@@ -3337,9 +3337,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.Reliability.Tree.UnserializeError"
     enum="AccessibilityTreeUnserializeError" expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the type of failure that occured when unserializing the accessibility
     tree. When an error in unserialization occurs, this is emitted and
@@ -3351,8 +3351,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.Component.Available2"
     enum="ComponentAvailability" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if the component was available or could be downloaded when it was
     needed. If not available, it also records if the network connection existed
@@ -3362,8 +3362,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.Component.InstallRetries" units="count"
     expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of times that the component installation has failed as
     DLC service was busy and retried before successful install.
@@ -3372,8 +3372,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.DeviceCompatible" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if ScreenAI library is compatible with the device. The metric is
     recorded when component updater or DLC downloader check if the library
@@ -3383,15 +3383,15 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.DlcInstallResult"
     enum="DlcInstallResult" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Records the result of Screen AI DLC installation.</summary>
 </histogram>
 
 <histogram name="Accessibility.ScreenAI.LibraryLoadDetailedResultOnWindows"
     enum="WinGetLastError" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records a Screen AI library load result on Windows. The result is recorded
     after initialization of Screen AI service and loading chrome_screen_ai.dll.
@@ -3401,8 +3401,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.ScreenAI.MainContentExtraction.Error.{error_type}"
     enum="MainContentExtractionClientType" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if main content extraction failed because {error_type}.
   </summary>
@@ -3419,8 +3419,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.MainContentExtraction.Latency.{result}"
     units="ms" expires_after="2026-06-01">
-  <owner>rhalavati@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to run main content extraction when it has {result}
     to return non empty results.
@@ -3433,8 +3433,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.MainContentExtraction.Successful2"
     enum="BooleanSuccess" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if a request to Main Content Extraction feature of ScreenAI service
     returned non empty results. This metric is recorded only for requests that
@@ -3444,15 +3444,15 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.ClientType" enum="OCRClientType"
     expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Records the client type of each OCR request.</summary>
 </histogram>
 
 <histogram name="Accessibility.ScreenAI.OCR.Downsampled.ClientType"
     enum="OCRClientType" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the client type of the OCR requests that have width or height above
     the threshold that results in downsampling.
@@ -3461,15 +3461,15 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.Failed.ClientType"
     enum="OCRClientType" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Records the client type of each failed OCR request.</summary>
 </histogram>
 
 <histogram name="Accessibility.ScreenAI.OCR.ImageSize.PDF.{Result}"
     units="count" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of pixels in the passed image to OCR from PDF, when the
     output had {Result}.
@@ -3482,8 +3482,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.Latency.{DownsampleStatus}"
     units="ms" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the latency for an OCR request in Screen AI service for an image
     with width and height {DownsampleStatus} downsampling threshold.
@@ -3496,8 +3496,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.LinesCount" units="count"
     expires_after="2026-06-01">
-  <owner>rhalavati@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of lines that OCR recognized for an image.
   </summary>
@@ -3505,8 +3505,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.LinesCount.PDF" units="count"
     expires_after="2026-06-01">
-  <owner>rhalavati@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of lines that OCR recognized for an image sent from PDF.
   </summary>
@@ -3514,8 +3514,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.ModeSwitch" units="count"
     expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of times that OCR mode was switched between light and
     normal during lifetime of the service. It's recorded only when service is
@@ -3525,8 +3525,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.MostDetectedLanguage.PDF"
     enum="LocaleCodeBCP47" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the language that is detected most when OCR is performed on a PDF
     page.
@@ -3535,8 +3535,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.Successful" enum="BooleanSuccess"
     expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if a request to Optical Character Recognition feature of ScreenAI
     service was successful or not.
@@ -3545,8 +3545,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.OCR.Time.PDF" units="ms"
     expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records how long an OCR request in Screen AI service takes for a PDF
     request.
@@ -3555,10 +3555,10 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.Screen2xDistillationTime.{Result}"
     units="ms" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>rhalavati@google.com</owner>
-  <owner>kyungjunlee@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>rhalavati@9oo91e.qjz9zk</owner>
+  <owner>kyungjunlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to distill a web page for cases where the action
     {Result}. It's being emitted each time whenever it distills or fails to
@@ -3573,9 +3573,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.Searchify.ScreenReaderModeEnabled"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks if screen reader mode was enabled in the browser when PDF Searchifier
     added text to a PDF. This metric is recorded only once for each PDF, and
@@ -3589,8 +3589,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.Service.NotResponsive.IsOCR"
     enum="BooleanYesNo" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records when ScreenAI service does not get a reply from the library in one
     minute after a request. Records if the request was for OCR or not.
@@ -3599,8 +3599,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.{ServiceName}.InitializationLatency"
     units="ms" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it takes to initialize {ServiceName} functionality in
     Screen AI service.
@@ -3610,8 +3610,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenAI.{Step}.Initialized"
     enum="BooleanSuccess" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if initialization of {Step} in Screen AI service was successful or
     not.
@@ -3626,8 +3626,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.ScreenReader.ScrollToImage" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether the result of a scroll to make visible accessibility action is
     performed on an image node. This roughly corresponds to accessibility focus
@@ -3638,9 +3638,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.SetValue.Role" enum="AccessibilityRole"
     expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>aluh@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>aluh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Accessibility node roles where kSetValue is being called on. This should
     help us determine whether we can deprecate kSetValue. Recorded whenever a
@@ -3650,8 +3650,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.VTTContainsStyleBlock" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether a VTT file contains an embedded style block. Recorded when a VTT
     file is parsed.
@@ -3660,8 +3660,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.CanRenderFrameUseOnDevice"
     enum="Boolean" expires_after="2026-05-30">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the render frame can use on-device speech recognition.
     Recorded each the time a speech recognition session is started and on-device
@@ -3671,8 +3671,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.Duration" units="ms"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Measures the duration of a call to the WebSpeech API. Recorded once per call
     to the Open Speech API that powers the WebSpeech API.
@@ -3681,8 +3681,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.ErrorOccurred"
     enum="SpeechRecognitionErrorCode" expires_after="2026-05-30">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Logged errors fired by the Web Speech API. Logged each time the
     ErrorOccurred event of the Web Speech API is fired.
@@ -3691,8 +3691,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.IsOnDeviceSpeechRecognitionInstalled"
     enum="Boolean" expires_after="2026-05-30">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records whether on-device speech recognition is installed for the requested
     language. Recorded each the time a speech recognition session is started and
@@ -3702,8 +3702,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.IsOnDeviceSpeechRecognitionSupported"
     enum="Boolean" expires_after="2026-05-30">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Records whether on-device speech recognition is supported on the device.
     Recorded each time the SodaInstaller is initialized during post profile
@@ -3713,8 +3713,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.OnDeviceAvailable" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether on-device speech recognition available for use with the Web Speech
     API. Logged when the speech recognition session is created.
@@ -3723,8 +3723,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.SetProcessLocally" enum="Boolean"
     expires_after="2026-05-30">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Logged when the processLocally attribute is explicitly set on the
     SpeechRecognition interface.
@@ -3733,8 +3733,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.UseAudioForwarder" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether the audio forwarder is used for the Web Speech API. Logged when the
     speech recognition session is created.
@@ -3743,8 +3743,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WebSpeech.UseOnDevice" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>evliu@google.com</owner>
-  <owner>chrome-media-ux@google.com</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>chrome-media-ux@9oo91e.qjz9zk</owner>
   <summary>
     Whether on-device speech recognition is used for the Web Speech API. Logged
     when the speech recognition session is created.
@@ -3753,18 +3753,18 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WinAPIs" enum="AccessibilityWinAPIEnum"
     expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Tracks usage of all public Windows accessibility APIs.</summary>
 </histogram>
 
 <histogram name="Accessibility.WinAPIs.GetPropertyValue"
     enum="AccessibilityWinAPIGetPropertyValueEnum" expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>nektar@chromium.org</owner>
-  <owner>dlibby@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>nektar@ch40m1um.qjz9zk</owner>
+  <owner>dlibby@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks properties requested via UI Automation GetPropertyValue(). Warning:
     this histogram was expired 2023-11-30 to 2024-02-29, data might be missing.
@@ -3773,19 +3773,19 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.WinAPIs.UIAutomation" enum="BooleanEnabled"
     expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>almaher@microsoft.com</owner>
-  <owner>benjamin.beaudry@microsoft.com</owner>
-  <owner>janewman@microsoft.com</owner>
-  <owner>javiercon@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>almaher@m1cr050ft.qjz9zk</owner>
+  <owner>benjamin.beaudry@m1cr050ft.qjz9zk</owner>
+  <owner>janewman@m1cr050ft.qjz9zk</owner>
+  <owner>javiercon@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>Tracks presence of UI Automation core library (in process).</summary>
 </histogram>
 
 <histogram name="Accessibility.WinHighContrastTheme"
     enum="AccessibilityHighContrastColorScheme" expires_after="2026-06-01">
-  <owner>aleventhal@chromium.org</owner>
-  <owner>almaher@microsoft.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>almaher@m1cr050ft.qjz9zk</owner>
   <summary>
     Tracks which Windows high contrast theme is set in system settings (logged
     once after startup). AccessibilityHighContrastColorScheme::None indicates
@@ -3797,9 +3797,9 @@ even if they fit the naming pattern. -->
     expires_after="never">
 <!-- expires-never: usage drives a11y prioritization in browser and content. -->
 
-  <owner>aleventhal@chromium.org</owner>
-  <owner>benjamin.beaudry@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>benjamin.beaudry@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks if the JAWS version predates the fix for Chrome’s UIA support. True
     if the version is newer or exactly JAWS 2022.2402.1, 2023.2402.1,
@@ -3811,9 +3811,9 @@ even if they fit the naming pattern. -->
     expires_after="never">
 <!-- expires-never: usage drives a11y prioritization in browser and content. -->
 
-  <owner>aleventhal@chromium.org</owner>
-  <owner>benjamin.beaudry@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>benjamin.beaudry@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the major version of JAWS detected. Recorded when the AXMode in the
     browser process changes, usually when an AT connects or at launch when an AT
@@ -3825,9 +3825,9 @@ even if they fit the naming pattern. -->
     expires_after="never">
 <!-- expires-never: usage drives a11y prioritization in browser and content. -->
 
-  <owner>aleventhal@chromium.org</owner>
-  <owner>benjamin.beaudry@microsoft.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>benjamin.beaudry@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the major version of NVDA detected. Recorded when the AXMode in the
     browser process changes, usually when an AT connects or at launch when an AT
@@ -3839,9 +3839,9 @@ even if they fit the naming pattern. -->
     expires_after="never">
 <!-- expires-never: usage drives a11y prioritization in browser and content. -->
 
-  <owner>kenjibaheux@google.com</owner>
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>kenjibaheux@9oo91e.qjz9zk</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether Windows system settings show that Sticky Keys are enabled.
   </summary>
@@ -3851,8 +3851,8 @@ even if they fit the naming pattern. -->
     expires_after="never">
 <!-- expires-never: usage drives a11y prioritization in browser and content. -->
 
-  <owner>aleventhal@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether the third-party ZoomText screen magnifier is running on
     Windows.
@@ -3863,9 +3863,9 @@ even if they fit the naming pattern. -->
     expires_after="never">
 <!-- expires-never: usage drives a11y prioritization in browser and content. -->
 
-  <owner>aleventhal@chromium.org</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>aleventhal@ch40m1um.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     - Tracks whether a screen reader is enabled -- {ScreenReader}.
   </summary>
@@ -3887,8 +3887,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.{ServiceName}.Service.CrashCountBeforeResume"
     units="count" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of {ServiceName} service crashes before one successful
     shutdown. It is recorded when the service shuts down due to being idle, and
@@ -3899,8 +3899,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.{ServiceName}.Service.Initialization"
     enum="BooleanSuccess" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if launching the {ServiceName} service was successful or not.
   </summary>
@@ -3910,8 +3910,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="Accessibility.{ServiceName}.Service.InitializationTime.{Result}"
     units="ms" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it took for the {ServiceName} service to {Result}.
   </summary>
@@ -3924,8 +3924,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.{ServiceName}.Service.IsSuspended"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records if {ServiceName} service was suspended due to crash. Recorded when a
     client asks for service availablity or for connection to the service.
@@ -3935,8 +3935,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.{ServiceName}.Service.LifeTime" units="ms"
     expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of {ServiceName} service. The metric is stored after
     the process shuts down or crashes.
@@ -3946,8 +3946,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="Accessibility.{ServiceName}.Service.MaxMemoryLoad" units="MB"
     expires_after="2026-06-01">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Records the maximum memory usage of {ServiceName} service. The metric is
     stored after the process shuts down or crashes and up to 1GB and only if the
@@ -3958,8 +3958,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.AdaBoostModel.NegativeScore" units="count"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the score for the ada boost model for negative scores (scores that
     prevent pages from showing). This model is used to determine if any given
@@ -3971,8 +3971,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.AdaBoostModel.PositiveScore" units="count"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the score for the ada boost model for positive scores. This model is
     used to determine if any given page is suitable for distillation. Recorded
@@ -3984,8 +3984,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Android.AnyPageSignalWithinTimeout"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     For all distillation page signals, records if the distillation result made
     it within the magic toolbar button timeout. Recorded when
@@ -3995,8 +3995,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Android.DistillablePageSignalWithinTimeout"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     For distillable pages, records if the distillation result made it within the
     magic toolbar button timeout. Recorded when ReaderModeActionProvider gets a
@@ -4006,9 +4006,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Android.EntryPoint.{TabType}"
     enum="DomDistillerEntryPoint" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>evanluo@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>evanluo@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     The entry-point into Reader Mode for a certain {TabType}, recorded when the
     user enters reader mode.
@@ -4023,9 +4023,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Android.FontScalingSelected" units="%"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>evanluo@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>evanluo@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the font scaling set by the user in the distilled page prefs UI.
     Value can range from 100% to 250% in 25% increments.
@@ -4034,9 +4034,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Android.FontStyleSelected"
     enum="ReaderModePrefsFontStyle" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>evanluo@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>evanluo@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the font style set by the user in the distilled page prefs UI.
   </summary>
@@ -4045,8 +4045,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="DomDistiller.Android.OnDistillableResult.AccessibilitySettingEnabled"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the reader mode accessibility setting is enabled. Recorded
     when ReaderModeManager gets a distillation result.
@@ -4056,8 +4056,8 @@ even if they fit the naming pattern. -->
 <histogram
     name="DomDistiller.Android.OnDistillableResult.PageDistillationResult"
     enum="DistillationResult" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the end-state of the distillation result. This is different from the
     triggering model result because it also includes android business logic.
@@ -4067,8 +4067,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Android.ReaderModeContextualPageActionEvent"
     enum="ReaderModeContextualPageActionEvent" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records various events that happen in the Reader Mode Contextual Page
     Action. These represent a funnel of user actions starting from eligibility
@@ -4078,8 +4078,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Android.ReaderModeEnabledInAccessibilitySettings"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks when the user interacts with the reader mode toggle in accessibility
     settings.
@@ -4088,9 +4088,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Android.ThemeSelected"
     enum="ReaderModePrefsTheme" expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>evanluo@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>evanluo@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the theme set by the user in the distilled page prefs UI.
   </summary>
@@ -4098,8 +4098,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Distillation.Result"
     enum="DistillationParseResult" expires_after="2026-06-01">
-  <owner>gusmartin@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>gusmartin@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether distilling the page resulted in sucess, parse failure, or no
     Data to distill
@@ -4108,8 +4108,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.IsDistillable" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the end result when determining if given page is distillable.
     Recorded for every page load.
@@ -4118,8 +4118,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.LongModel.NegativeScore" units="count"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the score for the ada boost model for negative scores (scores that
     prevent pages from showing). This model is used to determine if any given
@@ -4131,8 +4131,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.LongModel.PositiveScore" units="count"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the score for the ada boost model for positive scores. This model is
     used to determine if any given page is suitable for distillation. Recorded
@@ -4144,17 +4144,17 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.ReaderMode.EntryPoint"
     enum="ReaderModeEntryPoint" expires_after="2023-11-30">
-  <owner>katie@chromium.org</owner>
-  <owner>gilmanmh@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>gilmanmh@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>The method a user used to enter reader mode on an article.</summary>
 </histogram>
 
 <histogram name="DomDistiller.ReaderMode.ExitPoint" enum="ReaderModeEntryPoint"
     expires_after="2023-11-30">
-  <owner>katie@chromium.org</owner>
-  <owner>gilmanmh@google.com</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>gilmanmh@9oo91e.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The method a user used to exit reader mode and return to the original
     article.
@@ -4163,9 +4163,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.ReaderShownForPageLoad" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>mdjones@chromium.org</owner>
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>mdjones@ch40m1um.qjz9zk</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records if the panel became visible at any point after a page was navigated.
   </summary>
@@ -4173,8 +4173,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Time.RunDistillationJavaScript" units="ms"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time the distiller script spent running on the page. This is
     includes loading the script onto the web page. Recorded after the user has
@@ -4184,8 +4184,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Time.TimeToProvideResultToAccumulator" units="ms"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of time it takes for the reader mode signal to make it to
     SignalAccumulator. Recorded when the distillation result is passed to CPA.
@@ -4195,9 +4195,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.Time.ViewingReaderModePage" units="ms"
     expires_after="2026-06-01">
-  <owner>mdjones@chromium.org</owner>
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>mdjones@ch40m1um.qjz9zk</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of time a user spent on a Reader Mode Page. Recorded when
     the user exits reader mode. Only recorded on Android.
@@ -4206,8 +4206,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="DomDistiller.WordCount" units="count"
     expires_after="2026-06-01">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-reader-mode-team@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-reader-mode-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the word count for the distilled page. Recorded when the page
     distillation result is received. Recorded per-page even if the article has
@@ -4217,8 +4217,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="PumpkinInstaller.InstallationSuccess" enum="BooleanSuccess"
     expires_after="2025-05-04">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Pumpkin installation is triggered when one of the features using Pumpkin
     (currently the only feature using Pumpkin is Dictation) are enabled. This
@@ -4230,9 +4230,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="SodaInstaller.BinaryInstallationResult" enum="BooleanSuccess"
     expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>evliu@google.com</owner>
-  <owner>yilkal@chromium.org</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>yilkal@ch40m1um.qjz9zk</owner>
   <summary>
     Soda Installation is triggered when one of the features using SODA (e.g.
     Live Caption, Projector, Offline Dictation) are enabled. Records whether
@@ -4243,9 +4243,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="SodaInstaller.BinaryInstallation{Result}Time" units="ms"
     expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>evliu@google.com</owner>
-  <owner>yilkal@chromium.org</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>yilkal@ch40m1um.qjz9zk</owner>
   <summary>
     Soda Installation is triggered when one of the features using SODA (e.g.
     Live Caption, Projector, Offline Dictation) are enabled. Records the time
@@ -4260,9 +4260,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="SodaInstaller.Language.{SodaLanguageCode}.InstallationResult"
     enum="BooleanSuccess" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>evliu@google.com</owner>
-  <owner>yilkal@chromium.org</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>yilkal@ch40m1um.qjz9zk</owner>
   <summary>
     Soda Installation is triggered when one of the features using SODA (e.g.
     Live Caption, Projector, Offline Dictation) are enabled. Records whether
@@ -4276,9 +4276,9 @@ even if they fit the naming pattern. -->
 <histogram
     name="SodaInstaller.Language.{SodaLanguageCode}.Installation{Result}Time"
     units="ms" expires_after="2026-06-01">
-  <owner>abigailbklein@google.com</owner>
-  <owner>evliu@google.com</owner>
-  <owner>yilkal@chromium.org</owner>
+  <owner>abigailbklein@9oo91e.qjz9zk</owner>
+  <owner>evliu@9oo91e.qjz9zk</owner>
+  <owner>yilkal@ch40m1um.qjz9zk</owner>
   <summary>
     Soda Installation is triggered when one of the features using SODA (e.g.
     Live Caption, Projector, Offline Dictation) are enabled. Records the time
@@ -4294,9 +4294,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.Event" enum="TextToSpeechEvent"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Events fired by the text-to-speech engine when speaking an utterance.
     Warning: this histogram was expired 2023-11-30 to 2024-02-29, data might be
@@ -4306,9 +4306,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.ExtensionNetworkSpeechSynthesis.Playback"
     enum="AudioPlayback" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Counts when playback starts and stops on the audio element via the
     canplaythrough and ended events.
@@ -4317,8 +4317,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.Settings.GetVoiceBytes"
     enum="TextToSpeechGetVoiceBytes" expires_after="2026-06-01">
-  <owner>akihiroota@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>akihiroota@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     When the user requests a download of a text-to-speech voice, records the
     success/failure result, and service used to download it. Warning: this
@@ -4328,9 +4328,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.Utterance.FromExtensionAPI"
     enum="TextToSpeechFromExtensionAPI" expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     Indicates if an utterance spoken via synthesized text-to-speech was
     triggered by the Chrome TTS extension API or the web speech API. Warning:
@@ -4340,8 +4340,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.Utterance.HasVoiceName"
     enum="TextToSpeechHasVoiceName" expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     True if an utterance spoken via synthesized text-to-speech requested a
     specific voice by name. Warning: this histogram was expired 2023-11-30 to
@@ -4351,8 +4351,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.Utterance.Native" enum="TextToSpeechNative"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     True if an utterance is spoken with native speech provided by the operating
     system, otherwise it's spoken via a Chrome extension that implements
@@ -4363,8 +4363,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.Utterance.Rate" units="count"
     expires_after="2026-06-01">
-  <owner>dtseng@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>dtseng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The rate of an utterance to be spoken via synthesized text-to-speech.
     Warning: this histogram was expired 2023-11-30 to 2024-02-29, data might be
@@ -4374,9 +4374,9 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.Utterance.Source" enum="TextToSpeechSource"
     expires_after="2026-06-01">
-  <owner>joelriley@google.com</owner>
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>joelriley@9oo91e.qjz9zk</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     ChromeOS source that triggered text-to-speech utterance via extension API,
     from a few known accessibility clients (Select-to-speak, ChromeVox).
@@ -4387,8 +4387,8 @@ even if they fit the naming pattern. -->
 
 <histogram name="TextToSpeech.Utterance.TextLength" units="bytes"
     expires_after="2026-06-01">
-  <owner>katie@chromium.org</owner>
-  <owner>chrome-a11y-core@google.com</owner>
+  <owner>katie@ch40m1um.qjz9zk</owner>
+  <owner>chrome-a11y-core@9oo91e.qjz9zk</owner>
   <summary>
     The length of an utterance to be spoken via synthesized text-to-speech.
     Warning: this histogram was expired 2023-11-30 to 2024-02-29, data might be

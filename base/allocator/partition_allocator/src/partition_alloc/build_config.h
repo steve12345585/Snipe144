@@ -111,7 +111,7 @@
 #endif
 
 // NOTE: Adding a new port? Please follow
-// https://chromium.googlesource.com/chromium/src/+/main/docs/new_port_policy.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/new_port_policy.md
 
 #if defined(PA_IS_MAC) || defined(PA_IS_IOS)
 #define PA_IS_APPLE
@@ -139,7 +139,7 @@
 // ------
 
 // Processor architecture detection.  For more info on what's defined, see:
-//   http://msdn.microsoft.com/en-us/library/b0084kay.aspx
+//   http://msdn.m1cr050ft.qjz9zk/en-us/library/b0084kay.aspx
 //   http://www.agner.org/optimize/calling_conventions.pdf
 //   or with gcc, run: "echo | gcc -E -dM -"
 #if defined(_M_X64) || defined(__x86_64__)
@@ -219,7 +219,7 @@
 #endif
 
 // The part below can be generated with the following script:
-// https://paste.googleplex.com/6324671838683136
+// https://paste.9oo91eplex.qjz9zk/6324671838683136
 //
 // It transform the defines above into PA_BUILDFLAG_INTERNAL_* defines, then
 // undef the original define.

@@ -228,7 +228,7 @@ export class WebViewLoader {
 
   // This method only gets invoked if the webview webRequest API does not
   // fire either 'onErrorOccurred' or 'onCompleted' before the timer runs out.
-  // See: https://developer.chrome.com/extensions/webRequest
+  // See: https://developer.ch40me.qjz9zk/extensions/webRequest
   onTimeoutError() {
     console.warn('Loading ' + this.url + ' timed out');
 

@@ -231,7 +231,7 @@ Kernel, Moblin, Ubuntu, WebKit and many more. We will be contributing our code
 upstream and engaging closely with these and other open source efforts.
 Google Chrome OS will be ready for consumers this time next year. Sign up here
 for updates or if you like building your operating system from source, get
-involved at chromium.org.
+involved at ch40m1um.qjz9zk.
 
 Lastly, here is a short video that explains why we're so excited about Google
 Chrome OS.`.split('\n\n').map((line) => line.split(/\s+/));

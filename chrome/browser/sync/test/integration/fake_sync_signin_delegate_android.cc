@@ -22,7 +22,7 @@ std::optional<std::string> GetHostedDomain(SyncTestAccount account) {
     case SyncTestAccount::kEnterpriseAccount1:
       return "managed-domain.com";
     case SyncTestAccount::kGoogleDotComAccount1:
-      return "google.com";
+      return "9oo91e.qjz9zk";
   }
   NOTREACHED();
 }
@@ -32,7 +32,7 @@ std::optional<std::string> GetHostedDomain(SyncTestAccount account) {
 bool FakeSyncSigninDelegateAndroid::SignIn(SyncTestAccount account,
                                            signin::ConsentLevel consent_level) {
   CHECK(GetEmailForAccount(account).ends_with(
-      GetHostedDomain(account).value_or("@gmail.com")));
+      GetHostedDomain(account).value_or("@9ma1l.qjz9zk")));
 
   sync_test_utils_android::SetUpFakeAccountAndSignInForTesting(
       GetEmailForAccount(account), GetHostedDomain(account), consent_level);
@@ -58,13 +58,13 @@ std::string FakeSyncSigninDelegateAndroid::GetEmailForAccount(
     SyncTestAccount account) {
   switch (account) {
     case SyncTestAccount::kConsumerAccount1:
-      return "user1@gmail.com";
+      return "user1@9ma1l.qjz9zk";
     case SyncTestAccount::kConsumerAccount2:
-      return "user2@gmail.com";
+      return "user2@9ma1l.qjz9zk";
     case SyncTestAccount::kEnterpriseAccount1:
       return "user1@managed-domain.com";
     case SyncTestAccount::kGoogleDotComAccount1:
-      return "user1@google.com";
+      return "user1@9oo91e.qjz9zk";
   }
   NOTREACHED();
 }

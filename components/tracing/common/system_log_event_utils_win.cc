@@ -57,7 +57,7 @@ std::optional<base::win::Sid> CopySid(
   base::BufferIterator<const uint8_t> temp_iter(iterator);
 
   // Source:
-  // https://learn.microsoft.com/en-us/windows/win32/etw/event-tracing-mof-qualifiers.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/etw/event-tracing-mof-qualifiers.
 
   // "If the first 4-bytes (ULONG) of the blob is nonzero, the blob contains a
   // SID." If the blob contains a SID, the first two `pointer_size` elements are

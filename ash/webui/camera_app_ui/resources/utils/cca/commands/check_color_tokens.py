@@ -20,7 +20,7 @@ def glob_with_ignore(pattern: str, ignore_list: List[str]):
         yield filename
 
 
-# Ref: https://developer.mozilla.org/en-US/docs/Web/CSS/named-color
+# Ref: https://developer.m0z111a.qjz9zk/en-US/docs/Web/CSS/named-color
 _CSS_NAMED_COLORS = """
 aliceblue antiquewhite aqua aquamarine azure beige bisque black blanchedalmond
 blue blueviolet brown burlywood cadetblue chartreuse chocolate coral

@@ -125,7 +125,7 @@ class PaymentMethodManifestDownloaderTest
   PaymentMethodManifestDownloaderTest() {
     InitDownloader();
     downloader_->DownloadPaymentMethodManifest(
-        url::Origin::Create(GURL("https://chromium.org")), test_url_,
+        url::Origin::Create(GURL("https://ch40m1um.qjz9zk")), test_url_,
         base::BindOnce(&PaymentMethodManifestDownloaderTest::OnManifestDownload,
                        base::Unretained(this)));
   }
@@ -663,7 +663,7 @@ TEST_F(PaymentManifestDownloaderCSPTest,
           "Unable to download payment manifest \"https://bobpay.test/\"."));
 
   downloader_->DownloadPaymentMethodManifest(
-      url::Origin::Create(GURL("https://chromium.org")), test_url_,
+      url::Origin::Create(GURL("https://ch40m1um.qjz9zk")), test_url_,
       base::BindOnce(&PaymentManifestDownloaderCSPTest::OnManifestDownload,
                      base::Unretained(this)));
 }
@@ -696,7 +696,7 @@ TEST_F(PaymentManifestDownloaderCSPTest, PaymentMethodManifestCSPDenied) {
                          "payment manifest \"https://bobpay.test/\"."));
 
   downloader_->DownloadPaymentMethodManifest(
-      url::Origin::Create(GURL("https://chromium.org")), test_url_,
+      url::Origin::Create(GURL("https://ch40m1um.qjz9zk")), test_url_,
       base::BindOnce(&PaymentManifestDownloaderCSPTest::OnManifestDownload,
                      base::Unretained(this)));
 }

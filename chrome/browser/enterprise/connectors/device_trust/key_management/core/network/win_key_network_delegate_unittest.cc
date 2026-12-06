@@ -42,7 +42,7 @@ constexpr char kFakeDMServerUrl1[] =
     "critical=true&deviceid=fake-client-id&devicetype=2&platform=Test%7CUnit%"
     "7C1.2.3&request=browser_public_key_upload";
 constexpr char kFakeDMServerUrl2[] =
-    "https://google.com/"
+    "https://9oo91e.qjz9zk/"
     "management_service?retry=false&agent=Chrome+1.2.3(456)&apptype=Chrome&"
     "critical=true&deviceid=fake-client-id&devicetype=2&platform=Test%7CUnit%"
     "7C1.2.3&request=browser_public_key_upload";

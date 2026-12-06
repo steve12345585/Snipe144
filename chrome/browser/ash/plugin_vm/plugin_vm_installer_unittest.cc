@@ -63,9 +63,9 @@ using InstallingState = PluginVmInstaller::InstallingState;
 
 const char kProfileName[] = "p1";
 const char kUrl[] = "http://example.com";
-const char kDriveUrl[] = "https://drive.google.com/open?id=fakedriveid";
+const char kDriveUrl[] = "https://drive.9oo91e.qjz9zk/open?id=fakedriveid";
 const char kDriveId[] = "fakedriveid";
-const char kDriveUrl2[] = "https://drive.google.com/open?id=nonexistantdriveid";
+const char kDriveUrl2[] = "https://drive.9oo91e.qjz9zk/open?id=nonexistantdriveid";
 const char kDriveContentType[] = "application/zip";
 const char kPluginVmImageFile[] = "plugin_vm_image_file_1.zip";
 const char kContent[] = "This is zipped content.";

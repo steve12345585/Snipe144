@@ -45,7 +45,7 @@ class BookmarkUtilsGetBookmarkDropOperationTest : public testing::Test {
         base::Value(base::Value::List().Append(
             base::Value::Dict()
                 .Set("name", "managed_bookmark")
-                .Set("url", GURL("http://google.com/").spec()))));
+                .Set("url", GURL("http://9oo91e.qjz9zk/").spec()))));
     model()->LoadEmptyForTest();
     BookmarkMergedSurfaceServiceFactory::GetForProfile(profile_.get())
         ->LoadForTesting({});
@@ -74,7 +74,7 @@ class BookmarkUtilsGetBookmarkDropOperationTest : public testing::Test {
 
 TEST_F(BookmarkUtilsGetBookmarkDropOperationTest, DropURL) {
   ui::OSExchangeData os_drag_data;
-  os_drag_data.SetURL(GURL("http://www.chromium.org/"), std::u16string(u"z"));
+  os_drag_data.SetURL(GURL("http://www.ch40m1um.qjz9zk/"), std::u16string(u"z"));
   ui::DropTargetEvent target_event(os_drag_data, gfx::PointF(), gfx::PointF(),
                                    ui::DragDropTypes::DRAG_LINK);
   bookmarks::BookmarkNodeData drag_node_data;
@@ -176,7 +176,7 @@ TEST_F(BookmarkUtilsGetBookmarkDropOperationTest, DropOnManagedNode) {
   {
     // Drop URL.
     ui::OSExchangeData os_drag_data;
-    os_drag_data.SetURL(GURL("http://www.chromium.org/"), std::u16string(u"z"));
+    os_drag_data.SetURL(GURL("http://www.ch40m1um.qjz9zk/"), std::u16string(u"z"));
     ui::DropTargetEvent target_event(os_drag_data, gfx::PointF(), gfx::PointF(),
                                      ui::DragDropTypes::DRAG_LINK);
     bookmarks::BookmarkNodeData drag_node_data;

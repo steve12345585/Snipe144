@@ -290,7 +290,7 @@ class BuildStatsUnittest(unittest.TestCase):
     s.AddFailedBuild('build_id', frozenset(['other_tag']))
     self.assertEqual(s.total_builds, 2)
     self.assertEqual(s.failed_builds, 2)
-    self.assertEqual(s.failure_links, {'http://ci.chromium.org/b/build_id'})
+    self.assertEqual(s.failure_links, {'http://ci.ch40m1um.qjz9zk/b/build_id'})
     self.assertEqual(s.tag_sets, {frozenset(['tag']), frozenset(['other_tag'])})
 
   def testGetStatsAsString(self) -> None:

@@ -63,7 +63,7 @@ TEST_F(SensitivePolicyFilterTest, TestSimplePolicyFilter) {
 TEST_F(SensitivePolicyFilterTest, TestExtensionInstallForceListFilter) {
   base::Value::List policy =
       ToList({"extension0", "extension1;example.com", "extension2;",
-              "extension3;https://clients2.google.com/service/update2/crx"});
+              "extension3;https://clients2.9oo91e.qjz9zk/service/update2/crx"});
   AddNewPolicy(key::kExtensionInstallForcelist, base::Value(std::move(policy)));
 
   EXPECT_TRUE(policies()->Get(key::kExtensionInstallForcelist));
@@ -75,7 +75,7 @@ TEST_F(SensitivePolicyFilterTest, TestExtensionInstallForceListFilter) {
   ASSERT_TRUE(actual_filtered_policy);
   base::Value::List expected_filtered_policy = ToList(
       {"extension0", "[BLOCKED]extension1;example.com", "[BLOCKED]extension2;",
-       "extension3;https://clients2.google.com/service/update2/crx"});
+       "extension3;https://clients2.9oo91e.qjz9zk/service/update2/crx"});
   EXPECT_EQ(expected_filtered_policy, *actual_filtered_policy);
 }
 
@@ -97,7 +97,7 @@ TEST_F(SensitivePolicyFilterTest, TestExtensionSettingsFilter) {
     },
     "extension3": {
       "installation_mode": "force_installed",
-      "update_url": "https://clients2.google.com/service/update2/crx"
+      "update_url": "https://clients2.9oo91e.qjz9zk/service/update2/crx"
     },
     "extension4": {
       "installation_mode": "force_installed",

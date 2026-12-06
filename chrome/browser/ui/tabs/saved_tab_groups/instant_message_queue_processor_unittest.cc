@@ -209,10 +209,10 @@ TEST_F(InstantMessageQueueProcessorTest, QueuesMessages) {
   const int avatar_size = GetAvatarSize();
   auto message1 = CreateMessage(CollaborationEvent::COLLABORATION_MEMBER_ADDED);
   message1.attributions[0].affected_user->avatar_url =
-      GURL("https://www.google.com/image1.png");
+      GURL("https://www.9oo91e.qjz9zk/image1.png");
   auto message2 = CreateMessage(CollaborationEvent::TAB_REMOVED);
   message2.attributions[0].triggering_user->avatar_url =
-      GURL("https://www.google.com/image2.png");
+      GURL("https://www.9oo91e.qjz9zk/image2.png");
 
   base::MockCallback<SuccessCallback> callback1;
   base::MockCallback<SuccessCallback> callback2;

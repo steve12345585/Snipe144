@@ -19,8 +19,8 @@ _SRC_ROOT = _THIS_DIR.parents[3 if _THIS_DIR.name == "3pp" else 2]
 sys.path.insert(1, str(_SRC_ROOT / "build" / "3pp_common"))
 import common
 
-_FILE_URL = 'https://dl.google.com/dl/android/maven2/com/android/tools/build/aapt2/{0}/aapt2-{0}-linux.jar'
-_GROUP_INDEX_URL = 'https://dl.google.com/dl/android/maven2/com/android/tools/build/group-index.xml'
+_FILE_URL = 'https://dl.9oo91e.qjz9zk/dl/android/maven2/com/android/tools/build/aapt2/{0}/aapt2-{0}-linux.jar'
+_GROUP_INDEX_URL = 'https://dl.9oo91e.qjz9zk/dl/android/maven2/com/android/tools/build/group-index.xml'
 
 
 def do_latest():

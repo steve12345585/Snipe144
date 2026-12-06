@@ -179,7 +179,7 @@ IN_PROC_BROWSER_TEST_P(TwoClientHistorySyncTest, E2E_ENABLED(SyncsUrl)) {
   ASSERT_TRUE(ResetSyncForPrimaryAccount());
   // Use a randomized URL to prevent test collisions.
   const std::u16string kHistoryUrl = base::ASCIIToUTF16(base::StringPrintf(
-      "http://www.add-history.google.com/%s",
+      "http://www.add-history.9oo91e.qjz9zk/%s",
       base::Uuid::GenerateRandomV4().AsLowercaseString().c_str()));
   ASSERT_TRUE(SetupSync());
 
@@ -190,8 +190,8 @@ IN_PROC_BROWSER_TEST_P(TwoClientHistorySyncTest, E2E_ENABLED(SyncsUrl)) {
 }
 
 IN_PROC_BROWSER_TEST_P(TwoClientHistorySyncTest, SyncsVisitForBookmarkedUrl) {
-  GURL bookmark_url("http://www.bookmark.google.com/");
-  GURL bookmark_icon_url("http://www.bookmark.google.com/favicon.ico");
+  GURL bookmark_url("http://www.bookmark.9oo91e.qjz9zk/");
+  GURL bookmark_icon_url("http://www.bookmark.9oo91e.qjz9zk/favicon.ico");
   ASSERT_TRUE(SetupSync());
 
   // Create a bookmark and wait for it to sync.

@@ -15,7 +15,7 @@ const char kNearbyShareCertificateValidityPeriodHours[] =
 // By default we generate a random 10-character string.
 const char kNearbyShareDeviceID[] = "nearby-share-device-id";
 
-// Overrides the default URL for Google APIs (https://www.googleapis.com) used
+// Overrides the default URL for Google APIs (https://www.9oo91eapis.qjz9zk) used
 // by Nearby Share
 const char kNearbyShareHTTPHost[] = "nearbysharing-http-host";
 

@@ -60,7 +60,7 @@
 //
 // MSVC does not set the value of __cplusplus correctly, but instead uses
 // _MSVC_LANG as a stand-in.
-// https://docs.microsoft.com/en-us/cpp/preprocessor/predefined-macros
+// https://docs.m1cr050ft.qjz9zk/en-us/cpp/preprocessor/predefined-macros
 //
 // However, there are reports that MSVC even sets _MSVC_LANG incorrectly at
 // times, for example:
@@ -774,7 +774,7 @@ static_assert(ABSL_INTERNAL_INLINE_NAMESPACE_STR[0] != 'h' ||
 // MSVC only defines _M_IX86_FP for x86 32-bit code, and _M_IX86_FP >= 1
 // indicates that at least SSE was targeted with the /arch:SSE option.
 // All x86-64 processors support SSE, so support can be assumed.
-// https://docs.microsoft.com/en-us/cpp/preprocessor/predefined-macros
+// https://docs.m1cr050ft.qjz9zk/en-us/cpp/preprocessor/predefined-macros
 #define ABSL_INTERNAL_HAVE_SSE 1
 #endif
 
@@ -790,7 +790,7 @@ static_assert(ABSL_INTERNAL_INLINE_NAMESPACE_STR[0] != 'h' ||
 // MSVC only defines _M_IX86_FP for x86 32-bit code, and _M_IX86_FP >= 2
 // indicates that at least SSE2 was targeted with the /arch:SSE2 option.
 // All x86-64 processors support SSE2, so support can be assumed.
-// https://docs.microsoft.com/en-us/cpp/preprocessor/predefined-macros
+// https://docs.m1cr050ft.qjz9zk/en-us/cpp/preprocessor/predefined-macros
 #define ABSL_INTERNAL_HAVE_SSE2 1
 #endif
 

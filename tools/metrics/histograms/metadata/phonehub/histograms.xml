@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of PhoneHub histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -29,8 +29,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.Adoption.FeatureStatusChangesSinceLogin"
     enum="PhoneHubFeatureStatus" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The feature status changes to PhoneHub after login. Note that this does not
     include the steady state feature status on user login or the status changes
@@ -40,8 +40,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.Attestation.GeneratingTime" units="ms"
     expires_after="2026-02-11">
-  <owner>pushi@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The time to generate valid attestation before sending message to phone.
     Emitted when a valid attestation is generated and ready to send CrosState
@@ -51,8 +51,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.Attestation.GeneratingTime.Invalid" units="ms"
     expires_after="2026-02-11">
-  <owner>pushi@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The time to generate an invalid attestation before sending message to phone.
     Emitted when an invalid attestation is generated and ready to send CrosState
@@ -62,8 +62,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.BubbleOpened.Connectable.Failed.HostLastSeen"
     units="ms" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The time since the last successful discovery of the phone. Emitted when the
     PhoneHub tray bubble is opened prior to connected to the phone.
@@ -72,8 +72,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.BubbleOpened.Connectable.Page" enum="PhoneHubScreen"
     expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The page which is shown in the Phone Hub tray bubble when it is first
     opened. This is only emitted when we know the phone is connectable because
@@ -84,8 +84,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="PhoneHub.CameraRoll.AndroidHasStoragePermission"
     enum="PhoneHubCameraRollBooleanStorageAccessPermission"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the Android component has storage access permission. If not,
     Camera Roll is hidden and the settings toggle is grayed out. Emitted when a
@@ -95,8 +95,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CameraRoll.Content.Clicked{MediaType}"
     enum="PhoneHubCameraRollContentClicked" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records user clicks on Camera Roll items. Emmited when opening the context
     menu associated with the item.
@@ -106,8 +106,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CameraRoll.Content.Present" enum="BooleanPresent"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Emits to one and only one bucket. Used to help track engagement with Camera
     Roll. Emitted once per opening of the PhoneHub bubble when Camera Roll items
@@ -117,8 +117,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CameraRoll.Content.Shown{MediaType}"
     enum="PhoneHubCameraRollContentShown" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records Camera Roll items shown in PhoneHub. Emmited when displaying or
     updating thumbnails.
@@ -128,8 +128,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CameraRoll.ContextMenu.Download{MediaType}"
     enum="PhoneHubCameraRollContextMenuDownload" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records download events in the Camera Roll context menu. Emitted when user
     clicks on download for a Camera Roll item.
@@ -139,8 +139,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CameraRoll.DownloadItem.Result"
     enum="PhoneHubCameraRollDownloadResult" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Logs the result of attempting to download a file from Phone Hub's Camera
     Roll.
@@ -149,8 +149,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CameraRoll.DownloadItem.TransferRate" units="KB/s"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Measures the data transfer rate of downloading a recent photo or video taken
     on a connected phone via Phone Hub. Emitted when an item is downloaded
@@ -160,8 +160,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CameraRoll.Latency.RefreshItems" units="ms"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Measures the amount of time it takes for the Chromebook to receive the
     up-to-date set of recent photos and videos taken on a connected phone and
@@ -171,8 +171,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CameraRoll.OptInEntryPoint"
     enum="PhoneHubCameraRollOptInEntryPoint" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when a new multidevice suite user goes through the multidevice
     onboarding flow, when the user enables the Camera Roll toggle in Settings,
@@ -183,8 +183,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.CompletedUserAction" enum="PhoneHubUserAction"
     expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Measures actions taken by the user as part of the Phone Hub feature; emitted
     when the user attempts the actions described in the PhoneHubUserAction enum.
@@ -195,8 +195,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.Connection.Duration" units="ms"
     expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The duration of time the phone is in the connected state, and becomes
     disconnected.
@@ -205,8 +205,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.Connection.Latency" units="ms"
     expires_after="2026-04-12">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The duration of time the phone is in the connecting state and becomes
     connected. Emitted when the phone connects to the Chromebook.
@@ -215,8 +215,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.Connection.Result" enum="BooleanSuccess"
     expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Measures PhoneHub connection success rate, considering attempts where the
     phone is not nearby as failures. This is recorded at the end of each
@@ -229,8 +229,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="PhoneHub.Connection.Result.FailureReason"
     enum="SecureChannelConnectionAttemptFailureReason"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The reason for which a connection attempt to the phone has failed. This is a
     breakdown of the failure bucket of PhoneHub.Connection.Result and is
@@ -240,8 +240,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.InitialPhoneStatusSnapshot.Latency" units="ms"
     expires_after="2026-04-12">
-  <owner>pushi@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The duration of time between when the Chromebook sends CrosState request
     message, and when the Chromebook completes processing returned
@@ -251,8 +251,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.InitialPhoneStatusSnapshot.Received"
     enum="BooleanSuccess" expires_after="2026-02-11">
-  <owner>pushi@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Measures success rate of Phone Hub PhoneStatusSnapshot processing during a
     connection session. Emitted when Phone Hub is disconnected.
@@ -261,8 +261,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.InterstitialScreenEvent.{Screen}"
     enum="PhoneHubInterstitialScreenEvent" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>Events for the given PhoneHub interstitial screen. {Screen}</summary>
 <!-- The entries below should be a subset of the PhoneHubScreen enum -->
 
@@ -288,9 +288,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.LauncherButton.Loading.Latency" units="ms"
     expires_after="2026-02-11">
-  <owner>crisrael@google.com</owner>
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The duration of time it from the More Apps button in Phone Hub to go from
     intialization to finished loading apps after receiving the app list update.
@@ -300,9 +300,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.MoreAppsButton.LoadingState"
     enum="MoreAppsButtonLoadingState" expires_after="2026-02-11">
-  <owner>crisrael@google.com</owner>
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the more apps button in the recent apps list view in Phone
     Hub is showing the glimmer animation (still waiting for an apps list update)
@@ -313,8 +313,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.MultiDeviceFeatureState{PhoneHubFeature}"
     enum="MultiDevice_FeatureState" expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Indicates the feature state of Phone Hub features. This metric is emitted to
     at the creation of the user session (when the user logs in), when any
@@ -330,8 +330,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.NotificationAccessSetup.SuccessfulSetupDuration"
     units="ms" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it takes for the user to successfully go through the
     Chromebook UI that guides them through granting Phone Hub notifications
@@ -343,8 +343,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.NotificationAccessSetup.{AllStatusesOrLastStatus}"
     enum="PhoneHubNotificationAccessSetupStatus" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records {AllStatusesOrLastStatus} the Chromebook UI that guides them through
     granting Phone Hub notifications access on their phone. Emitted each time
@@ -361,8 +361,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.NotificationCount" units="notifications"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of PhoneHub notifications, logged each time a notification is
     added or removed.
@@ -371,8 +371,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.NotificationInteraction"
     enum="PhoneHubNotificationInteraction" expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Events logged after the user interacts with a PhoneHub notification by
     sending an inline reply or dismissing it.
@@ -381,8 +381,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.NotificationMessageLength" units="characters"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The message length of a mirrored PhoneHub notification, not including the
     title, logged each time a notification is added or updated.
@@ -391,16 +391,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.OptInEntryPoint" enum="PhoneHubOptInEntryPoint"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>Tracks the UI surface with which users enable Phone Hub.</summary>
 </histogram>
 
 <histogram
     name="PhoneHub.PermissionsOnboarding.DialogScreenEvents.{SetupScreen}Screen"
     enum="PhoneHubPermissionsOnboardingScreenEvent" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Actions user performed in combined multidevice feature set up {SetupScreen}.
     Event would be emitted when user click on buttons on {SetupScreen} and setup
@@ -422,9 +422,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.PermissionsOnboarding.SetUpMode.IntroScreenShown"
     enum="PhoneHubPermissionsOnboardingSetUpMode" expires_after="2026-02-11">
-  <owner>mavishsu@google.com</owner>
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>mavishsu@9oo91e.qjz9zk</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the multidevice permissions onboarding setup mode. Logged when intro
     screen is displayed.
@@ -434,9 +434,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="PhoneHub.PermissionsOnboarding.SetUpMode.SetUpFinishedScreenShown"
     enum="PhoneHubPermissionsOnboardingSetUpResult" expires_after="2026-02-11">
-  <owner>mavishsu@google.com</owner>
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>mavishsu@9oo91e.qjz9zk</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the multidevice permissions onboarding setup mode. Logged when set up
     finished screen is displayed.
@@ -445,8 +445,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.PermissionsOnboarding.SetUpMode.{ModeRecordingEvent}"
     enum="PhoneHubPermissionsOnboardingSetUpMode" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Tracks which feature combination user is setting up. Event would be emitted
     when {ModeRecordingEvent}.
@@ -460,8 +460,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.PhoneAvailabilityCheck.Latency" units="ms"
     expires_after="2026-02-11">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Tracks how long it takes to receive a ping back from the Phone after sending
     a ping request from the Chromebook. Emitted when the Chromebook receives a
@@ -471,8 +471,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.PhoneAvailabilityCheck.Result" enum="BooleanSuccess"
     expires_after="2026-02-11">
-  <owner>crisrael@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the success rate of receiving pings from the Phone after a request
     has been sent from the Chromebook. Success emitted when a ping is received,
@@ -483,16 +483,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.QuickActionClicked" enum="PhoneHubQuickAction"
     expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>Event logged after the user clicks on a quick action.</summary>
 </histogram>
 
 <histogram name="PhoneHub.RecentApps.State.OnBubbleOpened"
     enum="RecentAppsViewUiState" expires_after="2026-02-11">
-  <owner>crisrael@google.com</owner>
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Logs the recent apps UI state when the Phone Hub bubble is opened.
   </summary>
@@ -500,9 +500,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.RecentApps.TransitionToFailed.Latency" units="ms"
     expires_after="2026-02-11">
-  <owner>crisrael@google.com</owner>
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes to transition between showing the Loading state to the
     Failed state. Emitted when the Failed state is shown.
@@ -511,9 +511,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.RecentApps.TransitionToSuccess.Latency" units="ms"
     expires_after="2026-02-11">
-  <owner>crisrael@google.com</owner>
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>crisrael@9oo91e.qjz9zk</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes to transition between showing the Loading state to the app
     icons state. Emitted when the app icons are shown.
@@ -522,8 +522,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.ScreenOnSettingsButtonClicked" enum="PhoneHubScreen"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Logs the current screen when the settings button is clicked in the tray
     bubble.
@@ -532,8 +532,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.ScreenOn{BubbleEvent}" enum="PhoneHubScreen"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Logs the current screen for the PhoneHub tray given bubble event (i.e. on
     bubble open or close).
@@ -546,8 +546,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.TabContinuationChipClicked" units="tab index"
     expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     After a tab continuation chip is clicked, the index of the tab is logged.
     Tab indices are ordered left-to-right, top-to-bottom in a standard LTR
@@ -557,8 +557,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.TaskCompletion.TetherConnection.Result"
     enum="PhoneHubTetherConnectionResult" expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Logs the result of attempting a tether connection to measure the connection
     success rate.
@@ -567,8 +567,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.TaskCompletion.{MessageType}.Result"
     enum="PhoneHubMessageResult" expires_after="2026-04-12">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the result of each type of message request. Logged each time a
     request message was sent and a response was received.
@@ -589,8 +589,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.UiReady.Latency" units="ms"
     expires_after="2026-04-12">
-  <owner>pushi@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the latency between secure channel connected and Phone Hub UI is
     updated to connected state. Emitted when Phone Hub UI is updated to
@@ -600,8 +600,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.UiReady.Result" enum="PhoneHubUiResult"
     expires_after="2026-02-11">
-  <owner>pushi@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the result of Phone Hub bubble UI state during an active session.
     Emitted when Phone Hub UI is in connected state or Phone Hub is disconnected
@@ -611,8 +611,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PhoneHub.Usage.SentMessageTypeCount"
     enum="PhoneHubMessageType" expires_after="2026-02-11">
-  <owner>jonmann@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jonmann@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     Counts for each command sent. Note that PhoneHubMessageType also includes
     message types that are received by CrOS. Those will always have a zero value

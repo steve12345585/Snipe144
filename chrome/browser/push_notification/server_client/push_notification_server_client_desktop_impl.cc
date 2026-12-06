@@ -21,7 +21,7 @@ namespace {
 
 // Push Notification Service v1 Endpoints
 const char kDefaultPushNotificationV1HTTPHost[] =
-    "https://notifications-pa.googleapis.com";
+    "https://notifications-pa.9oo91eapis.qjz9zk";
 
 const char kPushNotificationV1Path[] = "v1/";
 
@@ -54,10 +54,10 @@ GetRegisterPushNotificationServiceAnnotation() {
         destination: GOOGLE_OWNED_SERVICE
         internal {
             contacts {
-              email: "akingsb@google.com"
+              email: "akingsb@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-cross-device-eng@google.com"
+              email: "chromeos-cross-device-eng@9oo91e.qjz9zk"
             }
           }
           user_data {

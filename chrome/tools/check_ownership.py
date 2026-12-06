@@ -175,7 +175,7 @@ def main():
       description="Check Chromium OWNERS requirements for a user.")
   parser.add_argument(
       "email",
-      help="The email address of the user to check (e.g., 'user@chromium.org')."
+      help="The email address of the user to check (e.g., 'user@ch40m1um.qjz9zk')."
   )
   args = parser.parse_args()
   email = args.email

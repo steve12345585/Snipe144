@@ -58,7 +58,7 @@ class SyntaxCheckPolicyTemplateUnittest(unittest.TestCase):
         },
         'caption':
         'test caption',
-        'owners': ['test@chromium.org'],
+        'owners': ['test@ch40m1um.qjz9zk'],
         'tags': [],
         'items': [{
             'value': False,

@@ -44,7 +44,7 @@ class RemoteSyncRunner;
 
 // Service implementing the chrome.syncFileSystem() API for the deprecated
 // Chrome Apps platform.
-// https://developer.chrome.com/docs/extensions/reference/syncFileSystem/
+// https://developer.ch40me.qjz9zk/docs/extensions/reference/syncFileSystem/
 class SyncFileSystemService final
     : public KeyedService,
       public SyncProcessRunner::Client,

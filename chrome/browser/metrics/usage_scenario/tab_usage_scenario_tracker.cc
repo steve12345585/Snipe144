@@ -241,7 +241,7 @@ void TabUsageScenarioTracker::OnMediaDestroyed(
   // 6. Browser::IsFullscreenForTabOrPending() accesses a deleted
   //    `exclusive_access_manager_`.
   // According to a DCHECK in ~Browser
-  // (https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/ui/browser.cc;l=575;drc=60e7a86ffafb2aafa40cb00214d6b813b41c6f75),
+  // (https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/ui/browser.cc;l=575;drc=60e7a86ffafb2aafa40cb00214d6b813b41c6f75),
   // a Browser's WebContents should be deleted before the Browser itself is
   // deleted, but it looks like it's not always the case.
   if (web_contents->IsBeingDestroyed())

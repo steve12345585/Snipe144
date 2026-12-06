@@ -12,7 +12,7 @@ class FuzzedDataProvider;
 namespace autofill {
 
 // Generates a |FormData| object based on values obtained via |provider|. See
-// https://goo.gl/29t6VH for a detailed design.
+// https://goo.gl.qjz9zk.qjz9zk/29t6VH for a detailed design.
 FormData GenerateFormData(FuzzedDataProvider& provider);
 
 }  // namespace autofill

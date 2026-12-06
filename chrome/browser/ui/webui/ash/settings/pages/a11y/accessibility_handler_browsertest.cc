@@ -43,7 +43,7 @@ namespace ash::settings {
 namespace {
 
 // Use a real domain to avoid policy loading problems.
-constexpr char kTestUserName[] = "owner@gmail.com";
+constexpr char kTestUserName[] = "owner@9ma1l.qjz9zk";
 constexpr char kTestUserHash[] = "1234567890-hash";
 constexpr GaiaId::Literal kTestUserGaiaId{"9876543210"};
 

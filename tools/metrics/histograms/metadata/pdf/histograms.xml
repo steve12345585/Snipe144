@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of others histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Actions" enum="ChromePDFViewerActions"
     expires_after="2026-04-26">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks user actions in the PDF viewer. Logged when the document is opened
     and when one of the relevant user actions is taken, such as opening the
@@ -38,8 +38,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Caret.FirstVisible" enum="Boolean"
     expires_after="2026-10-27">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the PDF caret becoming visible for the first time when caret browsing
     mode is enabled. Logged only once per document. Always records true. Not
@@ -50,8 +50,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.DefaultState" enum="DefaultBrowserState"
     expires_after="2026-04-25">
-  <owner>jessemckenna@google.com</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>
     Whether Chrome is the default PDF viewer at startup. Only recorded on
     Windows and Mac.
@@ -59,8 +59,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="PDF.EngineLifetime" units="ms" expires_after="2026-05-10">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the time between creating the PDF engine to load the PDF, until when
     it is destructed. This metric does not consider PDF being actively focused
@@ -69,8 +69,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="PDF.FirstPaintTime" units="ms" expires_after="2026-05-10">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the time that it takes from creating the PDF engine to load the PDF
     until starting the render of the first set of visible pages. This metric is
@@ -81,9 +81,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="PDF.FormType" enum="PDFFormTypes" expires_after="2026-05-10">
-  <owner>dhoss@chromium.org</owner>
-  <owner>kmoon@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>dhoss@ch40m1um.qjz9zk</owner>
+  <owner>kmoon@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks what types of forms are present in PDF document, logged when the
     document finishes loading.
@@ -91,8 +91,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="PDF.HasAttachment" enum="Boolean" expires_after="2026-04-05">
-  <owner>nigi@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>nigi@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Measures if PDFs opened in the PDF viewer have attachments. This is logged
     whenever a document is opened in the PDF viewer.
@@ -101,8 +101,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.InfoBar.SettingsResult" enum="PdfInfoBarSettingsResult"
     expires_after="2026-04-25">
-  <owner>jessemckenna@google.com</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>
     The result of showing the Windows settings UI to set Chrome as the default
     PDF viewer. Recorded 30 seconds after the call to open the settings dialog
@@ -112,15 +112,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.InfoBar.Shown" enum="BooleanShown"
     expires_after="2026-04-25">
-  <owner>jessemckenna@google.com</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>Recorded every time the PDF infobar is shown.</summary>
 </histogram>
 
 <histogram name="PDF.InfoBar.UserInteraction" enum="PDFInfoBarUserInteraction"
     expires_after="2026-04-25">
-  <owner>jessemckenna@google.com</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>
     User interaction with the PDF infobar (e.g., accepted, ignored, dismissed).
   </summary>
@@ -128,8 +128,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Ink2StrokeBrushType" enum="PDFInk2StrokeBrushType"
     expires_after="2026-04-05">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the brush type used for Ink2 stroke modifications in the PDF viewer.
     This includes new drawing strokes as well as erasing strokes. Erase strokes
@@ -142,8 +142,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Ink2StrokeHighlighterColor"
     enum="PDFInk2StrokeHighlighterColor" expires_after="2026-04-05">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the brush color used for an Ink2 Highlighter stroke modification in
     the PDF viewer. This is only recorded when drawing actions are performed by
@@ -154,8 +154,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Ink2StrokeInputDeviceType"
     enum="PDFInk2StrokeInputDeviceType" expires_after="2026-04-05">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the input device type used for an Ink2 stroke modification in the PDF
     viewer. This includes new drawing strokes as well as erasing strokes. Erase
@@ -169,8 +169,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Ink2StrokePenColor" enum="PDFInk2StrokePenColor"
     expires_after="2026-04-05">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the brush color used for an Ink2 Pen stroke modification in the PDF
     viewer. This is only recorded when drawing actions are performed by the
@@ -180,8 +180,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Ink2Stroke{Brush}Size" enum="PDFInk2StrokeBrushSize"
     expires_after="2026-04-05">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the brush size used for an Ink2 {Brush} stroke modification in the
     PDF viewer. This includes new drawing strokes, but not erasing strokes, as
@@ -197,8 +197,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Ink2TextHighlighterColor"
     enum="PDFInk2StrokeHighlighterColor" expires_after="2026-04-05">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the highlighter color used for a single Ink2 text highlight action in
     the PDF viewer. A text highlight action consists of one or more highlight
@@ -211,8 +211,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.Ink2TextHighlightInputDeviceType"
     enum="PDFInk2StrokeInputDeviceType" expires_after="2026-04-05">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the input device type used for a single Ink2 text highlight action in
     the PDF viewer. A text highlight action consists of one or more highlight
@@ -225,8 +225,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.LoadedWithV2InkAnnotations2"
     enum="PDFLoadedWithV2InkAnnotations" expires_after="2026-04-05">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the number of PDF documents loaded with existing V2 ink annotations
     in the PDF viewer. Records &quot;Unknown&quot; if there is a timeout failure
@@ -236,8 +236,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.LoadStatus2" enum="ChromePDFViewerLoadStatus"
     expires_after="2026-04-26">
-  <owner>kmoon@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>kmoon@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks what happens when Chrome tries to load a PDF. This metric tracks all
     cases, but is focused on measuring failed PDF embeds, which occur if the
@@ -246,16 +246,16 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="PDF.PageCount" units="pages" expires_after="2026-04-26">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the number of pages in PDF documents opened in the PDF viewer.
   </summary>
 </histogram>
 
 <histogram name="PDF.PageHasText" enum="Boolean" expires_after="2026-05-10">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks if a PDF page had text or not. This metric is recorded for each page
     only the first time the page is loaded.
@@ -264,16 +264,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.PostMessageDataType" enum="PDFPostMessageDataType"
     expires_after="2026-04-19">
-  <owner>andyphan@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>andyphan@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the type of postMessage() call made to the PDF viewer.
   </summary>
 </histogram>
 
 <histogram name="PDF.RenderAndPaintTime" units="ms" expires_after="2026-05-24">
-  <owner>thestig@chromium.org</owner>
-  <owner>ask@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>ask@ch40m1um.qjz9zk</owner>
   <summary>
     Time used for a full paint operation cycle in the PDF viewer, sans time
     spent to flush afterwards. This encompasses multiple
@@ -283,8 +283,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.RenderAndPaintVisiblePagesTime" units="ms"
     expires_after="2026-05-24">
-  <owner>thestig@chromium.org</owner>
-  <owner>ask@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>ask@ch40m1um.qjz9zk</owner>
   <summary>
     Time used for rendering and painting all the visible pages in the PDF viewer
     that require repainting because they intersect a damaged rect.
@@ -293,8 +293,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.RenderPaintAndFlushTime" units="ms"
     expires_after="2026-05-24">
-  <owner>thestig@chromium.org</owner>
-  <owner>ask@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>ask@ch40m1um.qjz9zk</owner>
   <summary>
     Time used for a full paint operation cycle in the PDF viewer, including time
     spent to flush afterwards. This encompasses multiple
@@ -304,8 +304,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SaveToDrive.BubbleAction"
     enum="PDFSaveToDriveBubbleAction" expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Records the action taken in the Save to Drive bubble from the PDF viewer.
   </summary>
@@ -313,8 +313,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SaveToDrive.BubbleState" enum="PDFSaveToDriveBubbleState"
     expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Records the UI state of the opened Save to Drive bubble from the PDF viewer,
     i.e., whether it is showing a success or a failure message.
@@ -323,8 +323,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SaveToDrive.FileSize" units="KB"
     expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Records the size of the file being saved to Drive from the PDF viewer.
     Recorded when an upload completes successfully.
@@ -334,8 +334,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="PDF.SaveToDrive.PrimaryAccountSelectionStatus"
     enum="PDFSaveToDrivePrimaryAccountSelectionStatus"
     expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Records which account was used for Save to Drive from the PDF viewer
     relative to the primary account. Recorded when an upload completes
@@ -345,8 +345,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SaveToDrive.RetrySaveType" enum="PDFSaveToDriveSaveType"
     expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Records the save request type of the Save to Drive retry operation from the
     PDF viewer.
@@ -355,8 +355,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SaveToDrive.SaveType" enum="PDFSaveToDriveSaveType"
     expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Records the save request type of the Save to Drive operation from the PDF
     viewer.
@@ -365,8 +365,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SaveToDrive.UploadError" enum="PdfSaveToDriveErrorType"
     expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Records the error type when a Save to Drive upload fails from the PDF
     viewer. Recorded when an upload fails.
@@ -375,8 +375,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SaveToDrive.UploadLatency" units="ms"
     expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the time from when a Save to Drive upload is started to when it
     completes successfully.
@@ -385,8 +385,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SaveToDrive.UploadStatus" enum="PdfSaveToDriveStatus"
     expires_after="2026-09-26">
-  <owner>faizur@google.com</owner>
-  <owner>clarkbrian@chromium.org</owner>
+  <owner>faizur@9oo91e.qjz9zk</owner>
+  <owner>clarkbrian@ch40m1um.qjz9zk</owner>
   <summary>
     Records the status of a Save to Drive upload from the PDF viewer, and
     important intermediate steps. Recorded when status changes.
@@ -395,8 +395,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SearchifyAddedText" enum="Boolean"
     expires_after="2026-06-30">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks if a PDF Searchifier added text to a page. This metric is recorded
     only once for each page, when the searchify process for the page is
@@ -406,8 +406,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SearchifySuccessful2" enum="Boolean"
     expires_after="2026-06-30">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the number of PDF documents that Searchify is run on, and whether
     Searchify could add any text to them or not. Previous metric
@@ -418,8 +418,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PDF.SkiaFontMapperWindows.EnumFontsTime" units="ms"
     expires_after="2026-11-20">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>ajgo@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>ajgo@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time spent in SkiaFontMapper's EnumFonts on Windows. This
     operation iterates over all installed system fonts, which may be inefficient
@@ -429,8 +429,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="PDF.Version" enum="PDFVersion" expires_after="2026-05-24">
-  <owner>dhoss@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>dhoss@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>Tracks versions of documents opened in the PDF viewer.</summary>
 </histogram>
 

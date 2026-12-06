@@ -39,7 +39,7 @@ TEST(ClassroomApiCourseWorkMaterialResponseTypesTest,
             "id": "material-1",
             "title": "Unit 1 Reading",
             "state": "PUBLISHED",
-            "alternateLink": "https://classroom.google.com/c/abc/a/def/details",
+            "alternateLink": "https://classroom.9oo91e.qjz9zk/c/abc/a/def/details",
             "creationTime": "2024-01-01T12:00:00Z",
             "updateTime": "2024-01-02T13:00:00Z",
             "materials": [
@@ -68,7 +68,7 @@ TEST(ClassroomApiCourseWorkMaterialResponseTypesTest,
   EXPECT_EQ(item1->title(), "Unit 1 Reading");
   EXPECT_EQ(item1->state(), CourseWorkMaterialItem::State::kPublished);
   EXPECT_EQ(item1->alternate_link(),
-            GURL("https://classroom.google.com/c/abc/a/def/details"));
+            GURL("https://classroom.9oo91e.qjz9zk/c/abc/a/def/details"));
 
   base::Time creation_time;
   ASSERT_TRUE(base::Time::FromString("2024-01-01T12:00:00Z", &creation_time));

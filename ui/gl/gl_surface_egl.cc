@@ -847,7 +847,7 @@ bool NativeViewGLSurfaceEGL::GetFrameTimestampInfoIfAvailable(
                                               EGL_TIMESTAMP_INVALID_ANDROID);
 
   // TODO(vikassoni): File a driver bug for eglGetFrameTimestampsANDROID().
-  // See https://bugs.chromium.org/p/chromium/issues/detail?id=966638.
+  // See https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=966638.
   // As per the spec, the driver is expected to return a valid timestamp from
   // the call eglGetFrameTimestampsANDROID() when its not
   // EGL_TIMESTAMP_PENDING_ANDROID or EGL_TIMESTAMP_INVALID_ANDROID. But

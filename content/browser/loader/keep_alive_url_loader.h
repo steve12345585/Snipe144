@@ -94,9 +94,9 @@ class WeakDocumentPtr;
 // fetch in the URLLoaderFactory sufficient.
 //
 // * Design Doc:
-// https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
+// https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
 // * Mojo Connections:
-// https://docs.google.com/document/d/1RKPgoLBrrLZBPn01XtwHJiLlH9rA7nIRXQJIR7BUqJA/edit#heading=h.y1og20bzkuf7
+// https://docs.9oo91e.qjz9zk/document/d/1RKPgoLBrrLZBPn01XtwHJiLlH9rA7nIRXQJIR7BUqJA/edit#heading=h.y1og20bzkuf7
 class CONTENT_EXPORT KeepAliveURLLoader
     : public network::mojom::URLLoader,
       public blink::ThrottlingURLLoader::ClientReceiverDelegate,
@@ -265,7 +265,7 @@ class CONTENT_EXPORT KeepAliveURLLoader
   // This method may be called more than one time until it deletes `this`.
   // WARNING: Calling this method may result in the deletion of `this`.
   // See also the "Proposed Call Sequences After Migration" section in
-  // https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY/edit?pli=1#heading=h.d006i46pmq9
+  // https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY/edit?pli=1#heading=h.d006i46pmq9
   void ForwardURLLoad();
 
   // Tells if `ForwardURLLoad()` has ever been called.
@@ -383,7 +383,7 @@ class CONTENT_EXPORT KeepAliveURLLoader
   // LINT.ThenChange(//third_party/blink/renderer/platform/loader/fetch/fetch_utils.cc)
   // Logs in-browser keepalive request related metrics.
   // Note that fetchLater requests will be skipped by this method.
-  // https://docs.google.com/document/d/15MHmkf_SN2S9WYra060yEChgjs3pgZW--aHUuiG8Y1Q/edit
+  // https://docs.9oo91e.qjz9zk/document/d/15MHmkf_SN2S9WYra060yEChgjs3pgZW--aHUuiG8Y1Q/edit
   void LogFetchKeepAliveRequestMetric(std::string_view request_state_name);
 
   // The ID to identify the request being loaded by this loader. Note that this
@@ -414,7 +414,7 @@ class CONTENT_EXPORT KeepAliveURLLoader
   network::ResourceRequest original_resource_request_;
 
   // See
-  // https://docs.google.com/document/d/1RKPgoLBrrLZBPn01XtwHJiLlH9rA7nIRXQJIR7BUqJA/edit#heading=h.y1og20bzkuf7
+  // https://docs.9oo91e.qjz9zk/document/d/1RKPgoLBrrLZBPn01XtwHJiLlH9rA7nIRXQJIR7BUqJA/edit#heading=h.y1og20bzkuf7
   class ForwardingClient;
   // Browser -> Renderer connection:
   //
@@ -540,7 +540,7 @@ class CONTENT_EXPORT KeepAliveURLLoader
   //   results to the renderer via `forwarding_client_` if the request has
   //   completed.
   // See also
-  // https://docs.google.com/document/d/1RKPgoLBrrLZBPn01XtwHJiLlH9rA7nIRXQJIR7BUqJA/edit#heading=h.y1og20bzkuf7
+  // https://docs.9oo91e.qjz9zk/document/d/1RKPgoLBrrLZBPn01XtwHJiLlH9rA7nIRXQJIR7BUqJA/edit#heading=h.y1og20bzkuf7
   std::unique_ptr<blink::ThrottlingURLLoader> url_loader_;
 
   // Request helper responsible for processing Attribution Reporting API

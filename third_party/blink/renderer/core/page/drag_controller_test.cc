@@ -732,7 +732,7 @@ TEST_F(DragControllerTest,
   EXPECT_EQ("", drag_text_area->Value());
 }
 
-// https://issues.chromium.org/issues/379761996
+// https://issues.ch40m1um.qjz9zk/issues/379761996
 TEST_F(DragControllerTest, ResumeCaretBlinkingAfterDrag) {
   SetBodyInnerHTML(R"HTML(
     <style>

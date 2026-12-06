@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Optimization histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.ApiActionType"
     enum="BrowsingTopicsApiActionType" expires_after="2026-02-22">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the action type of the request. Recorded when a topics request is
     handled in `BrowsingTopicsService`. Redirects (for fetch and xhr) will be
@@ -35,8 +35,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.BrowsingTopicsState.LoadFinishStatus"
     enum="BooleanSuccess" expires_after="2026-03-01">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the load finish status of BrowsingTopicsState. Recored when the
     state is loaded from the file at the start of each browser session.
@@ -46,8 +46,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowsingTopics.EpochTopicsCalculation.DidNotOccurAtScheduledTime.DaysSinceSessionStart"
     units="days" expires_after="2026-02-22">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     If the scheduled topics calculation fails to run on time, records the
     elapsed time (in days) since the profile session start. This check occurs
@@ -59,8 +59,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowsingTopics.EpochTopicsCalculation.DidNotOccurAtScheduledTime.HoursSinceScheduledTime"
     units="hours" expires_after="2026-02-22">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     If the scheduled topics calculation fails to run on time, records the
     elapsed time (in hours) from the scheduled time to the time of detection.
@@ -72,8 +72,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowsingTopics.EpochTopicsCalculation.EligibleDistinctHistoryHostsCount"
     units="hosts" expires_after="2025-10-26">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the count of distinct history hosts that are eligible for topics
     calculation. Recorded during each (weekly) topics calculation after the
@@ -85,8 +85,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowsingTopics.EpochTopicsCalculation.FirstTry.CalculatorResultStatus"
     enum="BrowsingTopicsCalculatorResultStatus" expires_after="2026-05-03">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the browsing topics calculation result status (i.e. success, or the
     failure reason). Topics calculations can typically occur weekly, but can
@@ -100,8 +100,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.EpochTopicsCalculation.Hanging.RetryNumber"
     units="retry number" expires_after="2025-10-07">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of consecutive retries for a topic calculation (initial
     attempt = 0). Recorded when a topic calculation times out.
@@ -110,8 +110,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.EpochTopicsCalculation.HistoryTopicsCount"
     units="topics" expires_after="2025-09-14">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the count of topics derived from history hosts in the past epoch
     (week). Recorded during each (weekly) topics calculation after the top
@@ -123,8 +123,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowsingTopics.EpochTopicsCalculation.ObservationContextDomainsCountPerTopTopic"
     units="context domains" expires_after="2025-10-26">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the count of context domains for each of the calculated top topics.
     This won't exceed the cap number
@@ -138,8 +138,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.EpochTopicsCalculation.Started.RetryNumber"
     units="retry number" expires_after="2026-02-09">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of consecutive retries for a topic calculation (initial
     attempt = 0). Recorded when a topic calculation starts.
@@ -148,9 +148,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.EpochTopicsCalculation.TimeBetweenCalculations"
     units="ms" expires_after="2025-07-13">
-  <owner>abigailkatcoff@chromium.org</owner>
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>abigailkatcoff@ch40m1um.qjz9zk</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time between top topic calculations. Recorded when a topic
     calculation finishes and results from a prior epoch are available. This
@@ -162,8 +162,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowsingTopics.EpochTopicsCalculation.TimeoutRetry.CalculatorResultStatus"
     enum="BrowsingTopicsCalculatorResultStatus" expires_after="2026-02-09">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the browsing topics calculation result status (i.e. success, or the
     failure reason), for those that are triggered due to the previous
@@ -179,8 +179,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowsingTopics.EpochTopicsCalculation.TopTopicsCountBeforePadding"
     units="topics" expires_after="2026-03-01">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the count of derived top topics before random ones are padded.
     Recorded during each (weekly) topics calculation after the top topics are
@@ -192,8 +192,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="BrowsingTopics.Fetch.InitialUrlRequest.Result"
     enum="BrowsingTopicsFetchRequestOrRedirectResult"
     expires_after="2025-08-24">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     When retrieving topics at the BrowsingTopicsURLLoaderInterceptor layer for
     the fetch() request for the initial URL, the success status or the failure
@@ -204,8 +204,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="BrowsingTopics.Fetch.RedirectedUrlRequest.Result"
     enum="BrowsingTopicsFetchRequestOrRedirectResult"
     expires_after="2025-08-24">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     When retrieving topics at the BrowsingTopicsURLLoaderInterceptor layer for
     the fetch() request for a redirected URL, the success status or the failure
@@ -215,8 +215,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.JavaScriptAPI.TimeToResolve" units="ms"
     expires_after="2026-03-01">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time it takes for document.browsingTopics() to resolve. Recorded
     each time the promise is resolved.
@@ -225,9 +225,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.OverrideList.FileLoadResult"
     enum="BrowsingTopicsOverrideListFileLoadResult" expires_after="2025-10-07">
-  <owner>robertogden@chromium.org</owner>
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>robertogden@ch40m1um.qjz9zk</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     The result of a single attempt to load the override list from disk, and
     parse it into a native object. Recorded once for every attempted load. Note
@@ -239,9 +239,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.OverrideList.UsedOverride" enum="Boolean"
     expires_after="2025-10-07">
-  <owner>robertogden@chromium.org</owner>
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>robertogden@ch40m1um.qjz9zk</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     When the override list is checked, whether it contained the given input.
     Warning: this histogram was expired from 2024-10-27 to 2025-04-07; data may
@@ -252,8 +252,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowsingTopics.RedirectChain.OnTopicsFirstInvokedForSite.TopicsCallingSitesCount"
     units="count" expires_after="2026-03-01">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of distinct sites (capped at 5) within a redirect chain
     that have triggered the Topics API. Recorded only for the first Topics API
@@ -265,8 +265,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.Result.FakeTopicCount"
     enum="BrowsingTopicsNumberOfTopics" expires_after="2026-04-12">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     When retrieving topics is a success, the number of those topics that were
     returned (weren't filtered) that were fake (noised).
@@ -275,8 +275,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.Result.FilteredTopicCount"
     enum="BrowsingTopicsNumberOfTopics" expires_after="2026-04-26">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     When retrieving topics is a success, the number of those topics that were
     not returned because they were filtered due to the caller not having
@@ -286,8 +286,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.Result.RealTopicCount"
     enum="BrowsingTopicsNumberOfTopics" expires_after="2026-04-05">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     When retrieving topics is a success, the number of those topics that were
     returned (weren't filtered) that were real topics (as opposed to noised).
@@ -296,8 +296,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.Result.Status"
     enum="BrowsingTopicsApiAccessResult" expires_after="2026-04-05">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     When retrieving topics at the BrowsingTopicsService layer (applicable to
     both javascript and headers), the success status or the failure reason.
@@ -306,8 +306,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.SiteDataStorage.FileSize.KB" units="KB"
     expires_after="2026-01-25">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     The size in kilobytes of the `BrowsingTopics` SQL database file. Recorded
     when the database is lazily and successfully initialized.
@@ -316,8 +316,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowsingTopics.SiteDataStorage.InitStatus"
     enum="BooleanSuccess" expires_after="2026-02-09">
-  <owner>yaoxia@chromium.org</owner>
-  <owner>jkarlin@chromium.org</owner>
+  <owner>yaoxia@ch40m1um.qjz9zk</owner>
+  <owner>jkarlin@ch40m1um.qjz9zk</owner>
   <summary>
     Records initialization status of BrowsingTopics SiteDataStorage database.
     Recorded when the database is lazily initialised when the first operation is

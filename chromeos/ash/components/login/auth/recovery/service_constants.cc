@@ -14,9 +14,9 @@ namespace ash {
 namespace {
 
 const char kTestingRecoveryServiceUrl[] =
-    "https://autopush-chromeoslogin-pa.sandbox.googleapis.com";
+    "https://autopush-chromeoslogin-pa.sandbox.9oo91eapis.qjz9zk";
 
-const char kRecoveryServiceUrl[] = "https://chromeoslogin-pa.googleapis.com";
+const char kRecoveryServiceUrl[] = "https://chromeoslogin-pa.9oo91eapis.qjz9zk";
 
 const char kTestingHsmPublicKey[] =
     "3059301306072a8648ce3d020106082a8648ce3d03010703420004240237734dac9e973653"
@@ -35,8 +35,8 @@ const char kHsmPublicKey[] =
 
 // Hard-coded ledger info, including the public key, name and key
 // hash. It mirrors the value from the server.
-constexpr char kDevLedgerName[] = "recoverylog.chromebook.com";
-constexpr char kLedgerName[] = "recoverylog.chromebook.com";
+constexpr char kDevLedgerName[] = "recoverylog.ch40mebook.qjz9zk";
+constexpr char kLedgerName[] = "recoverylog.ch40mebook.qjz9zk";
 
 constexpr uint32_t kDevLedgerPublicKeyHash = 0x960a3b30;
 constexpr uint32_t kLedgerPublicKeyHash = 0x5a30b187;
@@ -53,7 +53,7 @@ const char kMediateSuffix[] = "v1/cryptorecovery";
 const char kReauthTokenSuffix[] = "v1/rart";
 
 const char kRecoveryOAuth2Scope[] =
-    "https://www.googleapis.com/auth/chromeoscryptorecovery";
+    "https://www.9oo91eapis.qjz9zk/auth/chromeoscryptorecovery";
 
 bool IsUsingTestEnvironment() {
   base::CommandLine* command_line = base::CommandLine::ForCurrentProcess();

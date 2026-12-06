@@ -953,7 +953,7 @@ TEST_P(HttpStreamFactoryJobControllerDualPathTest, NoValidAlpns) {
       UploadDataStreamNotAllowHTTP1 upload("Upload data that does not matter.");
       HttpRequestInfo request_info;
       request_info.method = "GET";
-      request_info.url = GURL("https://www.google.com");
+      request_info.url = GURL("https://www.9oo91e.qjz9zk");
       request_info.upload_data_stream = &upload;
 
       Initialize(request_info);
@@ -1071,7 +1071,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, ProxyResolutionFailsSync) {
           /*quick_check_enabled=*/true);
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -1108,7 +1108,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, ProxyResolutionFailsAsync) {
           /*quick_check_enabled=*/true);
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -1139,7 +1139,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, NoSupportedProxies) {
   session_deps_.enable_quic = false;
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -2951,7 +2951,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, OnStreamFailedWithNoAlternativeJob) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -2973,7 +2973,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, OnStreamReadyWithNoAlternativeJob) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -3000,7 +3000,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, CancelJobsBeforeBinding) {
   tcp_data_->set_connect_data(MockConnect(ASYNC, OK));
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -3033,7 +3033,7 @@ TEST_F(HttpStreamFactoryJobControllerTest,
   tcp_data_->set_connect_data(MockConnect(ASYNC, OK));
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -3067,7 +3067,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -3149,7 +3149,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -3236,7 +3236,7 @@ void HttpStreamFactoryJobControllerTestBase::TestOnStreamFailedForBothJobs(
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -3318,7 +3318,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -3406,7 +3406,7 @@ void HttpStreamFactoryJobControllerTestBase::TestAltJobSucceedsMainJobDestroyed(
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -3470,7 +3470,7 @@ TEST_F(HttpStreamFactoryJobControllerTest,
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -3603,7 +3603,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -3676,7 +3676,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -3776,7 +3776,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -3886,7 +3886,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -3998,7 +3998,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -4097,7 +4097,7 @@ void HttpStreamFactoryJobControllerTestBase::
   base::HistogramTester histogram_tester;
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -4192,7 +4192,7 @@ void HttpStreamFactoryJobControllerTestBase::
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   Initialize(request_info);
 
   url::SchemeHostPort server(request_info.url);
@@ -4283,7 +4283,7 @@ TEST_F(HttpStreamFactoryJobControllerTest,
 TEST_F(HttpStreamFactoryJobControllerTest,
        MainJobSucceedsAfterDnsFailureWithAlternateName) {
   TestMainJobSucceedsAfterIgnoredError(ERR_NAME_NOT_RESOLVED, false, true,
-                                       "alternate.google.com");
+                                       "alternate.9oo91e.qjz9zk");
 }
 
 // Verifies that if the alternative job fails due to a DNS failure on a
@@ -4292,7 +4292,7 @@ TEST_F(HttpStreamFactoryJobControllerTest,
 TEST_F(HttpStreamFactoryJobControllerTest,
        MainJobSucceedsAfterDnsFailureWithAlternateNameAsyncQuicSession) {
   TestMainJobSucceedsAfterIgnoredError(ERR_NAME_NOT_RESOLVED, true, true,
-                                       "alternate.google.com");
+                                       "alternate.9oo91e.qjz9zk");
 }
 
 // Regression test for crbug/621069.
@@ -4309,7 +4309,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, GetLoadStateAfterMainJobFailed) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -4360,7 +4360,7 @@ void HttpStreamFactoryJobControllerTestBase::TestResumeMainJobWhenAltJobStalls(
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -4394,7 +4394,7 @@ TEST_F(HttpStreamFactoryJobControllerTest,
 TEST_F(HttpStreamFactoryJobControllerTest, InvalidPortForQuic) {
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   // Using a restricted port 101 for QUIC should fail and the alternative job
   // should post OnStreamFailedCall on the controller to resume the main job.
@@ -4421,12 +4421,12 @@ TEST_F(HttpStreamFactoryJobControllerTest, InvalidPortForQuic) {
 TEST_F(HttpStreamFactoryJobControllerTest, HostResolutionHang) {
   auto hanging_resolver = std::make_unique<MockHostResolver>();
   hanging_resolver->set_ondemand_mode(true);
-  hanging_resolver->rules()->AddRule("www.google.com", "1.2.3.4");
+  hanging_resolver->rules()->AddRule("www.9oo91e.qjz9zk", "1.2.3.4");
   session_deps_.host_resolver = std::move(hanging_resolver);
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -4443,7 +4443,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, HostResolutionHang) {
   ServerNetworkStats stats1;
   stats1.srtt = base::Microseconds(10);
   session_->http_server_properties()->SetServerNetworkStats(
-      url::SchemeHostPort(GURL("https://www.google.com")),
+      url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk")),
       NetworkAnonymizationKey(), stats1);
 
   url::SchemeHostPort server(request_info.url);
@@ -4514,7 +4514,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, ResumeMainJobLaterCanceled) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -4524,7 +4524,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, ResumeMainJobLaterCanceled) {
   ServerNetworkStats stats1;
   stats1.srtt = base::Microseconds(10);
   session_->http_server_properties()->SetServerNetworkStats(
-      url::SchemeHostPort(GURL("https://www.google.com")),
+      url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk")),
       NetworkAnonymizationKey(), stats1);
 
   url::SchemeHostPort server(request_info.url);
@@ -4585,7 +4585,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, DelayedTCPWithLargeSrtt) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -4602,7 +4602,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, DelayedTCPWithLargeSrtt) {
   ServerNetworkStats stats1;
   stats1.srtt = base::Seconds(100);
   session_->http_server_properties()->SetServerNetworkStats(
-      url::SchemeHostPort(GURL("https://www.google.com")),
+      url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk")),
       NetworkAnonymizationKey(), stats1);
 
   url::SchemeHostPort server(request_info.url);
@@ -4649,7 +4649,7 @@ TEST_F(HttpStreamFactoryJobControllerTest,
        DISABLED_ResumeMainJobImmediatelyOnStreamFailed) {
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -4666,7 +4666,7 @@ TEST_F(HttpStreamFactoryJobControllerTest,
   ServerNetworkStats stats1;
   stats1.srtt = base::Microseconds(10);
   session_->http_server_properties()->SetServerNetworkStats(
-      url::SchemeHostPort(GURL("https://www.google.com")),
+      url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk")),
       NetworkAnonymizationKey(), stats1);
 
   url::SchemeHostPort server(request_info.url);
@@ -4847,11 +4847,11 @@ void HttpStreamFactoryJobControllerTestBase::
   SetNotDelayMainJobWithAvailableSpdySession();
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   // Put a SpdySession in the pool.
-  HostPortPair host_port_pair("www.google.com", 443);
+  HostPortPair host_port_pair("www.9oo91e.qjz9zk", 443);
   SpdySessionKey key(host_port_pair, PRIVACY_MODE_DISABLED,
                      ProxyChain::Direct(), SessionUsage::kDestination,
                      SocketTag(), NetworkAnonymizationKey(),
@@ -4872,7 +4872,7 @@ void HttpStreamFactoryJobControllerTestBase::
   ServerNetworkStats stats1;
   stats1.srtt = base::Milliseconds(100);
   session_->http_server_properties()->SetServerNetworkStats(
-      url::SchemeHostPort(GURL("https://www.google.com")),
+      url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk")),
       NetworkAnonymizationKey(), stats1);
 
   url::SchemeHostPort server(request_info.url);
@@ -5572,7 +5572,7 @@ TEST_F(JobControllerLimitMultipleH2Requests, QuicJobNotThrottled) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   SpdySessionPoolPeer pool_peer(session_->spdy_session_pool());
@@ -5643,7 +5643,7 @@ TEST_P(HttpStreamFactoryJobControllerMisdirectedRequestRetry,
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   if (!enable_ip_based_pooling_for_h2) {
     DisableIPBasedPoolingForH2();
@@ -5753,7 +5753,7 @@ TEST_P(HttpStreamFactoryJobControllerPreconnectTest, LimitEarlyPreconnects) {
 TEST_F(HttpStreamFactoryJobControllerTest, GetAlternativeServiceInfoFor) {
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
   url::SchemeHostPort server(request_info.url);
@@ -5924,7 +5924,7 @@ TEST_F(HttpStreamFactoryJobControllerTest,
 TEST_F(HttpStreamFactoryJobControllerTest, QuicHostAllowlist) {
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
 
   Initialize(request_info);
 
@@ -5933,7 +5933,7 @@ TEST_F(HttpStreamFactoryJobControllerTest, QuicHostAllowlist) {
   session_peer.params()->quic_host_allowlist.insert("www.example.com");
   quic_context_.params()->allow_remote_alt_svc = true;
 
-  // Set alternative service for www.google.com to be www.example.com over QUIC.
+  // Set alternative service for www.9oo91e.qjz9zk to be www.example.com over QUIC.
   url::SchemeHostPort server(request_info.url);
   base::Time expiration = base::Time::Now() + base::Days(1);
   quic::ParsedQuicVersionVector supported_versions =

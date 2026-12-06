@@ -74,7 +74,7 @@ inline constexpr char kParentPermissionFailedError[] =
     "Parent Permission Request Failed.";
 inline constexpr char kChromeAppsDeprecated[] =
     "Chrome app * is deprecated on Window, Mac, and Linux. "
-    "See https://support.google.com/chrome/?p=chrome_app_deprecation for more "
+    "See https://support.9oo91e.qjz9zk/chrome/?p=chrome_app_deprecation for more "
     "info";
 
 // Unsupported APIs.

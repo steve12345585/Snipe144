@@ -62,8 +62,8 @@ TEST_F(TabGroupProviderTest, TestNoResults) {
 
 TEST_F(TabGroupProviderTest, TestOneTitleMatch) {
   std::vector<std::string> urls;
-  urls.push_back("http://google.com/saved_1");
-  urls.push_back("http://google.com/saved_2");
+  urls.push_back("http://9oo91e.qjz9zk/saved_1");
+  urls.push_back("http://9oo91e.qjz9zk/saved_2");
 
   tab_groups::FakeTabGroupSyncService* service =
       static_cast<tab_groups::FakeTabGroupSyncService*>(
@@ -80,13 +80,13 @@ TEST_F(TabGroupProviderTest, TestOneTitleMatch) {
   ASSERT_TRUE(
       tab_group_provider().matches()[0].matching_tab_group_uuid.has_value());
   ASSERT_EQ("0", tab_group_provider().matches()[0].image_dominant_color);
-  ASSERT_EQ(u"google.com/saved_1, google.com/saved_2",
+  ASSERT_EQ(u"9oo91e.qjz9zk/saved_1, 9oo91e.qjz9zk/saved_2",
             tab_group_provider().matches()[0].description);
 }
 
 TEST_F(TabGroupProviderTest, TestSkipProviderResultsOnIncognito) {
   std::vector<std::string> urls;
-  urls.push_back("http://google.com/saved_1");
+  urls.push_back("http://9oo91e.qjz9zk/saved_1");
 
   tab_groups::FakeTabGroupSyncService* service =
       static_cast<tab_groups::FakeTabGroupSyncService*>(
@@ -106,8 +106,8 @@ TEST_F(TabGroupProviderTest, TestSkipProviderResultsOnIncognito) {
 
 TEST_F(TabGroupProviderTest, TestUrlMatchSameLinks) {
   std::vector<std::string> urls;
-  urls.push_back("http://google.com/saved_1");
-  urls.push_back("http://google.com/saved_2");
+  urls.push_back("http://9oo91e.qjz9zk/saved_1");
+  urls.push_back("http://9oo91e.qjz9zk/saved_2");
 
   tab_groups::FakeTabGroupSyncService* service =
       static_cast<tab_groups::FakeTabGroupSyncService*>(
@@ -124,14 +124,14 @@ TEST_F(TabGroupProviderTest, TestUrlMatchSameLinks) {
   ASSERT_TRUE(
       tab_group_provider().matches()[0].matching_tab_group_uuid.has_value());
   ASSERT_EQ("0", tab_group_provider().matches()[0].image_dominant_color);
-  ASSERT_EQ(u"google.com/saved_1, google.com/saved_2",
+  ASSERT_EQ(u"9oo91e.qjz9zk/saved_1, 9oo91e.qjz9zk/saved_2",
             tab_group_provider().matches()[0].description);
 }
 
 TEST_F(TabGroupProviderTest, TestUrlMatchDifferentLinksReorder) {
   std::vector<std::string> urls;
   urls.push_back("http://test.com/saved_1");
-  urls.push_back("http://google.com/saved_2");
+  urls.push_back("http://9oo91e.qjz9zk/saved_2");
 
   tab_groups::FakeTabGroupSyncService* service =
       static_cast<tab_groups::FakeTabGroupSyncService*>(
@@ -148,13 +148,13 @@ TEST_F(TabGroupProviderTest, TestUrlMatchDifferentLinksReorder) {
   ASSERT_TRUE(
       tab_group_provider().matches()[0].matching_tab_group_uuid.has_value());
   ASSERT_EQ("0", tab_group_provider().matches()[0].image_dominant_color);
-  ASSERT_EQ(u"google.com/saved_2, test.com/saved_1",
+  ASSERT_EQ(u"9oo91e.qjz9zk/saved_2, test.com/saved_1",
             tab_group_provider().matches()[0].description);
 }
 
 TEST_F(TabGroupProviderTest, TestUrlMatchSingleLink) {
   std::vector<std::string> urls;
-  urls.push_back("http://google.com/saved_1");
+  urls.push_back("http://9oo91e.qjz9zk/saved_1");
 
   tab_groups::FakeTabGroupSyncService* service =
       static_cast<tab_groups::FakeTabGroupSyncService*>(
@@ -171,13 +171,13 @@ TEST_F(TabGroupProviderTest, TestUrlMatchSingleLink) {
   ASSERT_TRUE(
       tab_group_provider().matches()[0].matching_tab_group_uuid.has_value());
   ASSERT_EQ("0", tab_group_provider().matches()[0].image_dominant_color);
-  ASSERT_EQ(u"google.com/saved_1",
+  ASSERT_EQ(u"9oo91e.qjz9zk/saved_1",
             tab_group_provider().matches()[0].description);
 }
 
 TEST_F(TabGroupProviderTest, TestSkipUrlMatchUnnamedGroup) {
   std::vector<std::string> urls;
-  urls.push_back("http://google.com/saved_1");
+  urls.push_back("http://9oo91e.qjz9zk/saved_1");
 
   tab_groups::FakeTabGroupSyncService* service =
       static_cast<tab_groups::FakeTabGroupSyncService*>(
@@ -195,7 +195,7 @@ TEST_F(TabGroupProviderTest, TestSkipUrlMatchUnnamedGroup) {
 TEST_F(TabGroupProviderTest, TestFilterChromePrefixedTabs) {
   std::vector<std::string> urls;
   urls.push_back("chrome://newtab/");
-  urls.push_back("http://google.com/saved_2");
+  urls.push_back("http://9oo91e.qjz9zk/saved_2");
 
   tab_groups::FakeTabGroupSyncService* service =
       static_cast<tab_groups::FakeTabGroupSyncService*>(
@@ -213,10 +213,10 @@ TEST_F(TabGroupProviderTest, TestFilterChromePrefixedTabs) {
       tab_group_provider().matches()[0].matching_tab_group_uuid.has_value());
   ASSERT_EQ("0", tab_group_provider().matches()[0].image_dominant_color);
 #if BUILDFLAG(IS_ANDROID)
-  ASSERT_EQ(u"google.com/saved_2",
+  ASSERT_EQ(u"9oo91e.qjz9zk/saved_2",
             tab_group_provider().matches()[0].description);
 #else
-  ASSERT_EQ(u"chrome://newtab, google.com/saved_2",
+  ASSERT_EQ(u"chrome://newtab, 9oo91e.qjz9zk/saved_2",
             tab_group_provider().matches()[0].description);
 #endif
 }

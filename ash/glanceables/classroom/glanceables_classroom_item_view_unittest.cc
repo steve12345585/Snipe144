@@ -65,7 +65,7 @@ class GlanceablesClassroomItemViewTest : public AshTestBase {
 TEST_F(GlanceablesClassroomItemViewTest, RendersWithoutDueDateTime) {
   const auto assignment = GlanceablesClassroomAssignment(
       "Algebra", "Solve equation",
-      GURL("https://classroom.google.com/test-link-1"), std::nullopt,
+      GURL("https://classroom.9oo91e.qjz9zk/test-link-1"), std::nullopt,
       base::Time(), std::nullopt);
   const auto view =
       GlanceablesClassroomItemView(&assignment, base::DoNothing());
@@ -107,7 +107,7 @@ TEST_F(GlanceablesClassroomItemViewTest, RendersWithDueDateTime) {
   for (size_t i = 0; i < 9; ++i) {
     const auto assignment = GlanceablesClassroomAssignment(
         "Algebra", "Solve equation",
-        GURL("https://classroom.google.com/test-link-1"), due, base::Time(),
+        GURL("https://classroom.9oo91e.qjz9zk/test-link-1"), due, base::Time(),
         std::nullopt);
     const auto view =
         GlanceablesClassroomItemView(&assignment, base::DoNothing());
@@ -131,7 +131,7 @@ TEST_F(GlanceablesClassroomItemViewTest, RendersDueTimeIn24HrFormat) {
 
   const auto assignment = GlanceablesClassroomAssignment(
       "Algebra", "Solve equation",
-      GURL("https://classroom.google.com/test-link-1"), due, base::Time(),
+      GURL("https://classroom.9oo91e.qjz9zk/test-link-1"), due, base::Time(),
       std::nullopt);
   const auto view =
       GlanceablesClassroomItemView(&assignment, base::DoNothing());
@@ -151,7 +151,7 @@ TEST_F(GlanceablesClassroomItemViewTest, DoesNotRenderDueTimeFor2359) {
 
   const auto assignment = GlanceablesClassroomAssignment(
       "Algebra", "Solve equation",
-      GURL("https://classroom.google.com/test-link-1"), due, base::Time(),
+      GURL("https://classroom.9oo91e.qjz9zk/test-link-1"), due, base::Time(),
       std::nullopt);
   const auto view =
       GlanceablesClassroomItemView(&assignment, base::DoNothing());
@@ -164,7 +164,7 @@ TEST_F(GlanceablesClassroomItemViewTest, DoesNotRenderDueTimeFor2359) {
 TEST_F(GlanceablesClassroomItemViewTest, AccessibleProperties) {
   const auto assignment = GlanceablesClassroomAssignment(
       "Algebra", "Solve equation",
-      GURL("https://classroom.google.com/test-link-1"), std::nullopt,
+      GURL("https://classroom.9oo91e.qjz9zk/test-link-1"), std::nullopt,
       base::Time(), std::nullopt);
   auto view = GlanceablesClassroomItemView(&assignment, base::DoNothing());
   ui::AXNodeData data;

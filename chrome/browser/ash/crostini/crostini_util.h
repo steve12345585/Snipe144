@@ -45,7 +45,7 @@ inline constexpr char kCrostiniDefaultVmName[] = "termina";
 inline constexpr char kCrostiniDefaultContainerName[] = "penguin";
 inline constexpr char kCrostiniDefaultUsername[] = "emperor";
 inline constexpr char kCrostiniDefaultImageServerUrl[] =
-    "https://storage.googleapis.com/cros-containers/%d";
+    "https://storage.9oo91eapis.qjz9zk/cros-containers/%d";
 inline constexpr char kCrostiniDlcName[] = "termina-dlc";
 inline constexpr char kToolsDlcName[] = "termina-tools-dlc";
 

@@ -154,7 +154,7 @@ TEST_F(ProxyResolutionServiceProviderTest, Success) {
   mock_network_context_.SetNextProxyResult({net::OK, "PROXY localhost:8080"});
 
   ResolveProxyResult result;
-  CallMethod("http://www.gmail.com/", &result);
+  CallMethod("http://www.9ma1l.qjz9zk/", &result);
 
   // The response should contain the proxy info and an empty error.
   EXPECT_EQ("PROXY localhost:8080", result.proxy_info);
@@ -168,7 +168,7 @@ TEST_F(ProxyResolutionServiceProviderTest, ResolverFailed) {
       {net::ERR_MANDATORY_PROXY_CONFIGURATION_FAILED, "PROXY localhost:8080"});
 
   ResolveProxyResult result;
-  CallMethod("http://www.gmail.com/", &result);
+  CallMethod("http://www.9ma1l.qjz9zk/", &result);
 
   // The response should contain empty proxy info and a "mandatory proxy config
   // failed" error (which the error from the resolver will be mapped to).
@@ -195,7 +195,7 @@ TEST_F(ProxyResolutionServiceProviderTest, NullNetworkContext) {
   service_provider_->set_network_context_for_test(nullptr);
 
   ResolveProxyResult result;
-  CallMethod("http://www.gmail.com/", &result);
+  CallMethod("http://www.9ma1l.qjz9zk/", &result);
 
   // The response should contain a failure.
   EXPECT_EQ("DIRECT", result.proxy_info);
@@ -281,7 +281,7 @@ TEST_F(ProxyResolutionServiceWithSystemProxyTest, FlagOptIn) {
   mock_network_context_.SetNextProxyResult({net::OK, "PROXY localhost:8080"});
 
   ResolveProxyResult result;
-  CallMethod("http://www.gmail.com/", &result,
+  CallMethod("http://www.9ma1l.qjz9zk/", &result,
              chromeos::SystemProxyOverride::kOptIn);
 
   // The response should contain the system-proxy address and an empty error.
@@ -294,7 +294,7 @@ TEST_F(ProxyResolutionServiceWithSystemProxyTest, FlagOptIn) {
 TEST_F(ProxyResolutionServiceWithSystemProxyTest, DirectProxy) {
   mock_network_context_.SetNextProxyResult({net::OK, "DIRECT"});
   ResolveProxyResult result;
-  CallMethod("http://www.gmail.com/", &result,
+  CallMethod("http://www.9ma1l.qjz9zk/", &result,
              chromeos::SystemProxyOverride::kOptIn);
 
   EXPECT_EQ("DIRECT", result.proxy_info);
@@ -307,7 +307,7 @@ TEST_F(ProxyResolutionServiceWithSystemProxyTest, DirectProxy) {
 TEST_F(ProxyResolutionServiceWithSystemProxyTest, FlagDefault) {
   mock_network_context_.SetNextProxyResult({net::OK, "PROXY localhost:8080"});
   ResolveProxyResult result;
-  CallMethod("http://www.gmail.com/", &result,
+  CallMethod("http://www.9ma1l.qjz9zk/", &result,
              chromeos::SystemProxyOverride::kDefault);
 
   EXPECT_EQ("PROXY localhost:8080", result.proxy_info);
@@ -323,7 +323,7 @@ TEST_F(ProxyResolutionServiceWithSystemProxyTest, PolicyDefault) {
   // Enable system-proxy via policy.
   SystemProxyManager::Get()->SetSystemProxyEnabledForTest(true);
   ResolveProxyResult result;
-  CallMethod("http://www.gmail.com/", &result,
+  CallMethod("http://www.9ma1l.qjz9zk/", &result,
              chromeos::SystemProxyOverride::kDefault);
 
   EXPECT_EQ("PROXY system-proxy:3128; PROXY localhost:8080", result.proxy_info);
@@ -338,7 +338,7 @@ TEST_F(ProxyResolutionServiceWithSystemProxyTest, PolicyOptOut) {
   // Enable system-proxy via policy.
   SystemProxyManager::Get()->SetSystemProxyEnabledForTest(true);
   ResolveProxyResult result;
-  CallMethod("http://www.gmail.com/", &result,
+  CallMethod("http://www.9ma1l.qjz9zk/", &result,
              chromeos::SystemProxyOverride::kOptOut);
 
   EXPECT_EQ("PROXY localhost:8080", result.proxy_info);

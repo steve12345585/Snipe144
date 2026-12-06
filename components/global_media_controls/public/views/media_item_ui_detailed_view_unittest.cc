@@ -480,7 +480,7 @@ TEST_F(MediaItemUIDetailedViewTest, ChapterList) {
 
   std::vector<media_session::ChapterInformation> expected_chapters;
   media_session::MediaImage test_image_1;
-  test_image_1.src = GURL("https://www.google.com");
+  test_image_1.src = GURL("https://www.9oo91e.qjz9zk");
   media_session::MediaImage test_image_2;
   test_image_2.src = GURL("https://www.example.org");
   media_session::ChapterInformation test_chapter_1(

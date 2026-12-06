@@ -447,7 +447,7 @@ TEST_F(SiteEngagementScoreTest, GetDetails) {
   // Advance the clock, otherwise Now() is the same as the null Time value.
   test_clock_.Advance(base::Days(365));
 
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
 
   // Replace |score_| with one with an actual URL.
   score_ = SiteEngagementScore(&test_clock_, url, nullptr);

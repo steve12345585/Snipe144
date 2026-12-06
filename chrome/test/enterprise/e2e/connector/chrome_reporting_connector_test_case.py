@@ -45,12 +45,12 @@ class ChromeReportingConnectorTestCase(ChromeEnterpriseTestCase):
         'secrets/EncryptedReportingProductionAPIKey')
 
   def GetManagedChromeDomainEnrollmentToken(self):
-    """Get the enrollment token for the managedchrome.com domain"""
+    """Get the enrollment token for the managedch40me.qjz9zk domain"""
     return self.GetFileFromGCSBucket(
         'secrets/ManagedChromeDomain-enrollmentToken')
 
   def GetManagedChromeCustomerId(self):
-    """Get the customer id for the managedchrome.com domain"""
+    """Get the customer id for the managedch40me.qjz9zk domain"""
     return self.GetFileFromGCSBucket('secrets/ManagedChromeCustomerId')
 
   def GetCELabDefaultToken(self):

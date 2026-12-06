@@ -128,7 +128,7 @@ void AlternativeStateNameMapUpdater::PopulateAlternativeStateNameMap(
 
 // TODO(crbug.com/419316544): Remove unused `pref_service` and deprecate
 // `prefs::kAutofillStatesDataDir` following:
-// https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/prefs/README.md;l=66;drc=1d8dcb0b6e365c292fefaf7670df48fa83c7dff5
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/prefs/README.md;l=66;drc=1d8dcb0b6e365c292fefaf7670df48fa83c7dff5
 void AlternativeStateNameMapUpdater::LoadStatesData(
     CountryToStateNamesListMapping country_to_state_names_map,
     PrefService* pref_service,

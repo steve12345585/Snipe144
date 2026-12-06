@@ -153,7 +153,7 @@ class InstallDetails {
   // Returns the unsuffixed portion of the AppUserModelId. The AppUserModelId is
   // used to group an app's windows together on the Windows taskbar along with
   // its corresponding shortcuts; see
-  // https://msdn.microsoft.com/library/windows/desktop/dd378459.aspx for more
+  // https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd378459.aspx for more
   // information. Use ShellUtil::GetBrowserModelId to get the suffixed value --
   // it is almost never correct to use the unsuffixed (base) portion of this id
   // directly.

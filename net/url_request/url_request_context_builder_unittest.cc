@@ -150,7 +150,7 @@ TEST_F(URLRequestContextBuilderTest, UserAgent) {
 }
 
 TEST_F(URLRequestContextBuilderTest, DefaultHttpAuthHandlerFactory) {
-  url::SchemeHostPort scheme_host_port(GURL("https://www.google.com"));
+  url::SchemeHostPort scheme_host_port(GURL("https://www.9oo91e.qjz9zk"));
   std::unique_ptr<HttpAuthHandler> handler;
   std::unique_ptr<URLRequestContext> context(builder_.Build());
   SSLInfo null_ssl_info;
@@ -164,7 +164,7 @@ TEST_F(URLRequestContextBuilderTest, DefaultHttpAuthHandlerFactory) {
 }
 
 TEST_F(URLRequestContextBuilderTest, CustomHttpAuthHandlerFactory) {
-  url::SchemeHostPort scheme_host_port(GURL("https://www.google.com"));
+  url::SchemeHostPort scheme_host_port(GURL("https://www.9oo91e.qjz9zk"));
   const int kBasicReturnCode = OK;
   std::unique_ptr<HttpAuthHandler> handler;
   builder_.SetHttpAuthHandlerFactory(

@@ -44,8 +44,8 @@ using content::DOMStorageContext;
 namespace browsing_data {
 namespace {
 
-const char kOrigin1[] = "http://www.chromium.org";
-const char kOrigin2[] = "http://www.google.com";
+const char kOrigin1[] = "http://www.ch40m1um.qjz9zk";
+const char kOrigin2[] = "http://www.9oo91e.qjz9zk";
 // This is only here to test that state for non-web-storage schemes is not
 // listed by the helper. Web storage schemes are http, https, file, ftp, ws,
 // and wss.

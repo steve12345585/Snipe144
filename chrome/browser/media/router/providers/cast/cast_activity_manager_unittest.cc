@@ -65,7 +65,7 @@ namespace {
 constexpr int kChannelId = 42;
 constexpr int kChannelId2 = 43;
 constexpr char kClientId[] = "theClientId";
-constexpr char kOrigin[] = "https://google.com";
+constexpr char kOrigin[] = "https://9oo91e.qjz9zk";
 constexpr content::FrameTreeNodeId kFrameTreeNodeId =
     content::FrameTreeNodeId(123);
 constexpr content::FrameTreeNodeId kFrameTreeNodeId2 =

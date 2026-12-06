@@ -730,7 +730,7 @@ TEST(PaymentRequestTest, DeprecatedPaymentMethod) {
   PaymentRequestV8TestingScope scope;
   HeapVector<Member<PaymentMethodData>> method_data(
       1, PaymentMethodData::Create());
-  method_data[0]->setSupportedMethod("https://android.com/pay");
+  method_data[0]->setSupportedMethod("https://8n6r01d.qjz9zk/pay");
 
   PaymentRequest::Create(ExecutionContext::From(scope.GetScriptState()),
                          method_data, BuildPaymentDetailsInitForTest(),

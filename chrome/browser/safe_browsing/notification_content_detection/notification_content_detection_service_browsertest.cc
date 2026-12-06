@@ -345,7 +345,7 @@ IN_PROC_BROWSER_TEST_P(
       CreateNotificationData(u"Allowlisted title", u"Hello, world!", {});
   service()->DisplayPersistentNotification(
       kNotificationId, GURL(kAllowlistedUrl) /* service_worker_scope */,
-      GURL("https://chrome.com/"), data, blink::NotificationResources());
+      GURL("https://ch40me.qjz9zk/"), data, blink::NotificationResources());
 
   optimization_guide::RetryForHistogramUntilCountReached(
       &histogram_tester(),
@@ -500,7 +500,7 @@ IN_PROC_BROWSER_TEST_P(
       CreateNotificationData(u"Allowlisted title", u"Hello, world!", {});
   service()->DisplayPersistentNotification(
       kNotificationId, GURL(kAllowlistedUrl) /* service_worker_scope */,
-      GURL("https://chrome.com/"), data, blink::NotificationResources());
+      GURL("https://ch40me.qjz9zk/"), data, blink::NotificationResources());
 
   optimization_guide::RetryForHistogramUntilCountReached(
       &histogram_tester(),

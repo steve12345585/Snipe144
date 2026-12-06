@@ -1953,7 +1953,7 @@ TEST_F(SessionServiceImplTest, GoogleRegistrationLog) {
   auto scoped_test_fetcher = ScopedTestRegistrationFetcher::CreateWithSuccess(
       kSessionId, kRefreshUrlString, kOrigin);
   auto fetch_param = RegistrationFetcherParam::CreateInstanceForTesting(
-      GURL("https://accounts.google.com/"),
+      GURL("https://accounts.9oo91e.qjz9zk/"),
       {crypto::SignatureVerifier::SignatureAlgorithm::ECDSA_SHA256},
       "challenge", /*authorization=*/std::nullopt);
   service().RegisterBoundSession(
@@ -1970,7 +1970,7 @@ TEST_F(SessionServiceImplTest, NoGoogleRegistrationLog) {
   auto scoped_test_fetcher = ScopedTestRegistrationFetcher::CreateWithSuccess(
       kSessionId, kRefreshUrlString, kOrigin);
   auto fetch_param = RegistrationFetcherParam::CreateInstanceForTesting(
-      GURL("https://notgoogle.com/"),
+      GURL("https://not9oo91e.qjz9zk/"),
       {crypto::SignatureVerifier::SignatureAlgorithm::ECDSA_SHA256},
       "challenge", /*authorization=*/std::nullopt);
   service().RegisterBoundSession(

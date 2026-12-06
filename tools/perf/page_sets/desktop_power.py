@@ -55,4 +55,4 @@ class DesktopPowerStorySet(story.StorySet):
     # http://crbug.com/505052
     self.AddStory(_SitIdlePage(self, 'http://www.indiatimes.com', 'indiatimes'))
     # http://crbug.com/505002
-    self.AddStory(_SitIdlePage(self, 'http://www.microsoft.com', 'microsoft'))
+    self.AddStory(_SitIdlePage(self, 'http://www.m1cr050ft.qjz9zk', 'microsoft'))

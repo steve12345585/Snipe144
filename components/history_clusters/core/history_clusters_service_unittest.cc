@@ -1217,7 +1217,7 @@ TEST_F(HistoryClustersServiceKeywordTest, DoesQueryMatchAnyCluster) {
 
   // Deleting a history entry should clear the keyword cache. But then it will
   // refresh the cache again.
-  history_service_->DeleteURLs({GURL{"https://google.com/"}});
+  history_service_->DeleteURLs({GURL{"https://9oo91e.qjz9zk/"}});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_.get());
   {
     base::RunLoop loop;

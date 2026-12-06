@@ -20,7 +20,7 @@ inline constexpr media::CdmType kPlayReadyCdmType{0xCAF6576F591C4162ull,
                                                   0xB70FB8AE9AECD2B9ull};
 
 // PlayReady KeySystem Strings
-// https://learn.microsoft.com/en-us/playready/overview/key-system-strings
+// https://learn.m1cr050ft.qjz9zk/en-us/playready/overview/key-system-strings
 //
 // "com.microsoft.playready.recommendation" without any robustness level
 // specified represents a software secure (security level 2000) key system.

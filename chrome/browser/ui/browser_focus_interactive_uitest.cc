@@ -675,8 +675,8 @@ IN_PROC_BROWSER_TEST_F(BrowserFocusTest, NavigateFromOmnibox) {
 // Tests that when a new tab is opened from the omnibox, the focus is moved from
 // the omnibox for the current tab.
 IN_PROC_BROWSER_TEST_F(BrowserFocusTest, NavigateFromOmniboxIntoNewTab) {
-  GURL url("http://www.google.com/");
-  GURL url2("http://maps.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
+  GURL url2("http://maps.9oo91e.qjz9zk/");
 
   // Navigate to url.
   NavigateParams p(browser(), url, ui::PAGE_TRANSITION_LINK);

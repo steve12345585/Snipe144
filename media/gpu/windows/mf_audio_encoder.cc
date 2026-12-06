@@ -41,7 +41,7 @@ namespace media {
 namespace {
 
 // The following values are from:
-// https://docs.microsoft.com/en-us/windows/win32/medfound/aac-encoder
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/aac-encoder
 //
 // Number of PCM samples per AAC frame
 constexpr int kSamplesPerFrame = 1024;
@@ -57,12 +57,12 @@ constexpr std::array<int, 2> kSupportedSampleRates = {44100, 48000};
 
 // If the MFT does not specify a required block alignment, it is recommended
 // that at least a 16-byte memory alignment is used.
-// https://docs.microsoft.com/en-us/windows/win32/api/mftransform/ns-mftransform-mft_output_stream_info
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/ns-mftransform-mft_output_stream_info
 constexpr int kMinimumRecommendedBlockAlignment = 16;
 
 // Since there is only one input and one output stream, both will have an ID
 // of 0.
-// https://docs.microsoft.com/en-us/windows/win32/api/mftransform/nf-mftransform-imftransform-getstreamids#remarks
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/nf-mftransform-imftransform-getstreamids#remarks
 constexpr DWORD kStreamId = 0;
 
 // The encoder keeps two full frames of data buffered at all times, which means
@@ -127,7 +127,7 @@ HRESULT CreateMFEncoder(const IID& iid, void** out_encoder) {
   HRESULT hr = activates_span[0]->ActivateObject(iid, out_encoder);
 
   // According to Windows App Development doc,
-  // https://docs.microsoft.com/en-us/windows/win32/api/mfapi/nf-mfapi-mftenumex
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfapi/nf-mfapi-mftenumex
   // the caller must release the pointers before CoTaskMemFree function inside
   // base::win::ScopedCoMem.
   for (IMFActivate* activate : activates_span) {
@@ -140,7 +140,7 @@ HRESULT CreateMFEncoder(const IID& iid, void** out_encoder) {
 HRESULT CreateInputMediaType(const int sample_rate,
                              const int channels,
                              ComMFMediaType* input_media_type) {
-  // https://docs.microsoft.com/en-us/windows/win32/medfound/aac-encoder#input-types
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/aac-encoder#input-types
   ComMFMediaType media_type;
   RETURN_IF_FAILED(MFCreateMediaType(&media_type));
   RETURN_IF_FAILED(media_type->SetGUID(MF_MT_MAJOR_TYPE, MFMediaType_Audio));
@@ -160,7 +160,7 @@ HRESULT CreateOutputMediaType(const int sample_rate,
                               const int bitrate,
                               media::AudioEncoder::AacOutputFormat format,
                               ComMFMediaType* output_media_type) {
-  // https://docs.microsoft.com/en-us/windows/win32/medfound/aac-encoder#output-types
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/aac-encoder#output-types
   ComMFMediaType media_type;
   RETURN_IF_FAILED(MFCreateMediaType(&media_type));
   RETURN_IF_FAILED(media_type->SetGUID(MF_MT_MAJOR_TYPE, MFMediaType_Audio));
@@ -178,7 +178,7 @@ HRESULT CreateOutputMediaType(const int sample_rate,
                                          adjusted_bitrate / 8));
 
   // Set payload format.
-  // https://learn.microsoft.com/en-us/windows/win32/medfound/mf-mt-aac-payload-type
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/mf-mt-aac-payload-type
   // 0 - The stream contains raw_data_block elements only. (default)
   // 1 - Audio Data Transport Stream (ADTS).
   //     The stream contains an adts_sequence, as defined by MPEG-2.
@@ -201,13 +201,13 @@ HRESULT GetInputBufferRequirements(const ComMFTransform& mf_encoder,
 
   // `cbAlignment` contains the memory alignment required for input buffers. If
   // the MFT does not require a specific alignment, the value is zero.
-  // https://docs.microsoft.com/en-us/windows/win32/api/mftransform/ns-mftransform-mft_input_stream_info
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/ns-mftransform-mft_input_stream_info
   if (input_stream_info.cbAlignment != 0) {
     *input_buffer_alignment = input_stream_info.cbAlignment;
   } else {
     // For PCM audio formats, the block alignment is equal to the number of
     // audio channels multiplied by the number of bytes per audio sample.
-    // https://docs.microsoft.com/en-us/windows/win32/medfound/mf-mt-audio-block-alignment-attribute
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/mf-mt-audio-block-alignment-attribute
     *input_buffer_alignment =
         std::max(channels * kBytesPerSample, kMinimumRecommendedBlockAlignment);
   }
@@ -221,7 +221,7 @@ HRESULT GetInputBufferRequirements(const ComMFTransform& mf_encoder,
     // For uncompressed audio, the value should be the audio frame size, which
     // you can get from the MF_MT_AUDIO_BLOCK_ALIGNMENT attribute in the media
     // type.
-    // https://docs.microsoft.com/en-us/windows/win32/api/mftransform/ns-mftransform-mft_input_stream_info
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/ns-mftransform-mft_input_stream_info
     UINT32 input_block_attribute;
     RETURN_IF_FAILED(input_media_type->GetUINT32(MF_MT_AUDIO_BLOCK_ALIGNMENT,
                                                  &input_block_attribute));
@@ -245,13 +245,13 @@ HRESULT GetOutputBufferRequirements(const ComMFTransform& mf_encoder,
 
   // `cbAlignment` contains the memory alignment required for output buffers. If
   // the MFT does not require a specific alignment, the value is zero.
-  // https://docs.microsoft.com/en-us/windows/win32/api/mftransform/ns-mftransform-mft_output_stream_info
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/ns-mftransform-mft_output_stream_info
   if (output_stream_info.cbAlignment != 0) {
     *output_buffer_alignment = output_stream_info.cbAlignment;
   } else {
     // For PCM audio formats, the block alignment is equal to the number of
     // audio channels multiplied by the number of bytes per audio sample.
-    // https://docs.microsoft.com/en-us/windows/win32/medfound/mf-mt-audio-block-alignment-attribute
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/mf-mt-audio-block-alignment-attribute
     *output_buffer_alignment =
         std::max(channels * kBytesPerSample, kMinimumRecommendedBlockAlignment);
   }
@@ -277,7 +277,7 @@ HRESULT CreateMFSampleFromAudioBus(const AudioBus& audio_bus,
       audio_bus.channels() * audio_bus.frames() * kBytesPerSample;
 
   // `buffer_alignment - 1` converts the int to correct constant value.
-  // https://docs.microsoft.com/en-us/windows/win32/api/mfapi/nf-mfapi-mfcreatealignedmemorybuffer
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfapi/nf-mfapi-mfcreatealignedmemorybuffer
   RETURN_IF_FAILED(MFCreateAlignedMemoryBuffer(
       source_data_size, buffer_alignment - 1, &dest_buffer));
 
@@ -370,7 +370,7 @@ MFAudioEncoder::MFAudioEncoder(
 MFAudioEncoder::~MFAudioEncoder() = default;
 
 // `MFAudioEncoder` generally follows the steps outlined in this document:
-// https://docs.microsoft.com/en-us/windows/win32/medfound/basic-mft-processing-model
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/basic-mft-processing-model
 // `Initialize` performs the first few steps: Create the MFT, Set Media Types,
 //  Get Buffer Requirements, and the first portion of Process Data.
 void MFAudioEncoder::Initialize(const Options& options,
@@ -398,7 +398,7 @@ void MFAudioEncoder::Initialize(const Options& options,
   }
 
   // Create the MF encoder.
-  // https://docs.microsoft.com/en-us/windows/win32/medfound/basic-mft-processing-model#create-the-mft
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/basic-mft-processing-model#create-the-mft
   HRESULT hr = CreateMFEncoder(IID_PPV_ARGS(&mf_encoder_));
   if (FAILED(hr)) {
     std::move(done_cb).Run(EncoderStatus::Codes::kEncoderUnsupportedCodec);
@@ -426,10 +426,10 @@ void MFAudioEncoder::Initialize(const Options& options,
 
   // We skip getting the stream counts and IDs because encoders only have one
   // input and output stream, and the ID of each is always 0.
-  // https://docs.microsoft.com/en-us/windows/win32/api/mftransform/nf-mftransform-imftransform-getstreamids#remarks
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/nf-mftransform-imftransform-getstreamids#remarks
 
   // Set the input and output media types.
-  // https://docs.microsoft.com/en-us/windows/win32/medfound/basic-mft-processing-model#set-media-types
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/basic-mft-processing-model#set-media-types
   ComMFMediaType input_media_type;
   hr = CreateInputMediaType(options_.sample_rate, options_.channels,
                             &input_media_type);
@@ -462,7 +462,7 @@ void MFAudioEncoder::Initialize(const Options& options,
   }
 
   // Get buffer requirements.
-  // https://docs.microsoft.com/en-us/windows/win32/medfound/basic-mft-processing-model#get-buffer-requirements
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/basic-mft-processing-model#get-buffer-requirements
   hr = GetInputBufferRequirements(mf_encoder_, input_media_type,
                                   options_.channels, &input_buffer_alignment_,
                                   &min_input_buffer_size_);
@@ -476,7 +476,7 @@ void MFAudioEncoder::Initialize(const Options& options,
                                   options_.channels, &output_buffer_alignment_);
 
   /*
-    https://learn.microsoft.com/en-us/windows/win32/medfound/aac-encoder
+    https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/aac-encoder
 
     After the output type is set, the AAC encoder updates the type by adding
     the MF_MT_USER_DATA attribute. This attribute contains the portion of
@@ -859,7 +859,7 @@ HRESULT MFAudioEncoder::ProcessOutput(EncodedAudioBuffer& encoded_audio) {
   DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
 
   // Get buffer requirements.
-  // https://docs.microsoft.com/en-us/windows/win32/medfound/basic-mft-processing-model#get-buffer-requirements
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/basic-mft-processing-model#get-buffer-requirements
   MFT_OUTPUT_STREAM_INFO output_stream_info = {};
   RETURN_IF_FAILED(
       mf_encoder_->GetOutputStreamInfo(kStreamId, &output_stream_info));
@@ -876,7 +876,7 @@ HRESULT MFAudioEncoder::ProcessOutput(EncodedAudioBuffer& encoded_audio) {
   output_data_container.pSample = output_sample_.Get();
 
   // Retrieve the output.
-  // https://docs.microsoft.com/en-us/windows/win32/medfound/basic-mft-processing-model#process-data
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/basic-mft-processing-model#process-data
   DWORD status;
   HRESULT hr = mf_encoder_->ProcessOutput(/*flags=*/0, /*buffer_count=*/1,
                                           &output_data_container, &status);
@@ -888,7 +888,7 @@ HRESULT MFAudioEncoder::ProcessOutput(EncodedAudioBuffer& encoded_audio) {
 
   // `status` is only set if `ProcessOutput` returns
   // `MF_E_TRANSFORM_STREAM_CHANGE`.
-  // https://docs.microsoft.com/en-us/windows/win32/api/mftransform/ne-mftransform-_mft_process_output_status#remarks
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/ne-mftransform-_mft_process_output_status#remarks
   CHECK_EQ(status, 0u);
 
   if (output_data_container.pEvents) {

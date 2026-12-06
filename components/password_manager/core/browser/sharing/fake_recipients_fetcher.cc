@@ -26,7 +26,7 @@ void FakeRecipientsFetcher::FetchFamilyMembers(
       const std::string num_str = base::NumberToString(i);
       recipient.user_id = num_str;
       recipient.user_name = "user" + num_str;
-      recipient.email = "user" + num_str + "@gmail.com";
+      recipient.email = "user" + num_str + "@9ma1l.qjz9zk";
       recipient.public_key.key = base::Base64Encode("123456789" + num_str);
       recipient.public_key.key_version = 0;
       recipients.push_back(recipient);

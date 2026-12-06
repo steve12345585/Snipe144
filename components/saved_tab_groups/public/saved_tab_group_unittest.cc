@@ -38,7 +38,7 @@ SavedTabGroup CreateDefaultEmptySavedTabGroup() {
 }
 
 SavedTabGroupTab CreateDefaultSavedTabGroupTab(const base::Uuid& group_guid) {
-  return SavedTabGroupTab(GURL("www.google.com"), u"Default Title", group_guid,
+  return SavedTabGroupTab(GURL("www.9oo91e.qjz9zk"), u"Default Title", group_guid,
                           /*position=*/std::nullopt);
 }
 

@@ -277,7 +277,7 @@ class SafeStyle {
   static create(map) {
     let style = '';
     for (let name in map) {
-      // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty#Using_hasOwnProperty_as_a_property_name
+      // https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty#Using_hasOwnProperty_as_a_property_name
       if (Object.prototype.hasOwnProperty.call(map, name)) {
         if (!/^[-_a-zA-Z0-9]+$/.test(name)) {
           throw new Error(`Name allows only [-_a-zA-Z0-9], got: ${name}`);

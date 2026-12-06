@@ -94,7 +94,7 @@ bool GetMultipartContent(const std::string& predetermined_boundary,
   return true;
 }
 
-// See https://developers.google.com/drive/handle-errors
+// See https://developers.9oo91e.qjz9zk/drive/handle-errors
 google_apis::ApiErrorCode MapDriveReasonToError(google_apis::ApiErrorCode code,
                                                 const std::string& reason) {
   const char kErrorReasonRateLimitExceeded[] = "rateLimitExceeded";

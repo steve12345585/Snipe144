@@ -6,7 +6,7 @@
 // that are set seem to be emoji, variant, base, all-variants, tooltip  and
 // disabled.  I can delete the others in a follow up, but not changing this file
 // to make the revert simpler to review.
-// https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/resources/chromeos/emoji_picker/emoji_variants.html
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/resources/chromeos/emoji_picker/emoji_variants.html
 import 'chrome://resources/polymer/v3_0/paper-tooltip/paper-tooltip.js';
 
 import {PolymerElement} from 'chrome://resources/polymer/v3_0/polymer/polymer_bundled.min.js';

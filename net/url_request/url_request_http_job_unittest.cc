@@ -1907,7 +1907,7 @@ TEST_F(URLRequestHttpJobTest, ShouldBypassHSTSResponseAndConnectionNotReused) {
     // the redirect request continues, the HTTP socket connection from before
     // will not be re-used, given that "protocol" is one of the fields used to
     // create a socket connection. Documentation here:
-    // https://chromium.googlesource.com/chromium/src/+/HEAD/net/docs/life-of-a-url-request.md
+    // https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/net/docs/life-of-a-url-request.md
     // under "Socket Pools" section.
     EXPECT_EQ(delegate.redirect_info().new_url, secure_url);
     EXPECT_TRUE(delegate.redirect_info().new_url.SchemeIs("https"));

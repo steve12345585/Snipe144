@@ -202,7 +202,7 @@
       Get price tracking notifications
     </message>
     <message name="IDS_PRICE_TRACKING_SETTINGS_EMAIL_DESCRIPTION" desc="Text shown in chrome settings indicating that the price drop notifications will be sent via email. User can turn on or off the toggle next to this setting item to manage whether they want to receive such notifications.">
-      Price drop alerts will be sent to <ph name="EMAIL_ADDRESS">$1<ex>example@google.com</ex></ph>
+      Price drop alerts will be sent to <ph name="EMAIL_ADDRESS">$1<ex>example@9oo91e.qjz9zk</ex></ph>
     </message>
     <message name="IDS_PRICE_TRACKING_SETTINGS_POPUP_DESCRIPTION" desc="Text shown in chrome settings indicating that the price drop notifications will be sent via chrome popups. User can turn on or off the toggle next to this setting item to manage whether they want to receive such notifications.">
       Price drop alerts show up as popup notifications on your desktop
@@ -345,7 +345,7 @@
       Seller's terms and conditions
     </message>
     <message name="IDS_SELLER_TERMS_AND_CONDITIONS_DIALOG_FOOTER" desc="This is the footer in the 'Terms and condition' dialog. It's a disclaimer that the terms and conditions are provided by the seller.">
-      Terms and conditions provided by <ph name="URL">$1<ex>google.com</ex></ph>
+      Terms and conditions provided by <ph name="URL">$1<ex>9oo91e.qjz9zk</ex></ph>
     </message>
     <message name="IDS_SEE_SELLER_TERMS_AND_CONDITIONS" desc="This is used as a linked text in the discount dialog, when user clicks the text, it opens the 'Seller's terms and conditions' dialog to see additional qualification of the discount.">
       See seller's terms and conditions
@@ -395,7 +395,7 @@
       Email
     </message>
     <message name="IDS_PRICE_NOTIFICATIONS_SETTINGS_EMAIL_DESCRIPTION" desc="The description text for managing price drop email notifications shown on the detailed page settings in Google services. User can turn on or off the toggle next to this item to manage whether they want to receive price drop emails." formatter_data="android_java">
-      Send to <ph name="EMAIL_ADDRESS">%1$s<ex>example@google.com</ex></ph>
+      Send to <ph name="EMAIL_ADDRESS">%1$s<ex>example@9oo91e.qjz9zk</ex></ph>
     </message>
   </if>
 
@@ -579,7 +579,7 @@
     Delete comparison table
   </message>
   <message name="IDS_COMPARE_DISCLAIMER" desc="Disclaimer text shown in tab compare UIs.">
-    The tab titles and URLs of pages you add to the table are sent to Google, saved to your account <ph name="EMAIL">$1<ex>test@gmail.com</ex></ph>, and may be seen by human reviewers to improve this feature.
+    The tab titles and URLs of pages you add to the table are sent to Google, saved to your account <ph name="EMAIL">$1<ex>test@9ma1l.qjz9zk</ex></ph>, and may be seen by human reviewers to improve this feature.
   </message>
   <message name="IDS_COMPARE_EMPTY_PRODUCT_SELECTOR" desc="The text displayed in the product selector when there is no currently selected product.">
     Add a tab
@@ -734,7 +734,7 @@
     The tab titles and URLs of pages you add to the table are sent to Google
   </message>
   <message name="IDS_COMPARE_DISCLOSURE_ACCOUNT_ITEM" desc="The text for the Compare disclosure item that states where the data is stored.">
-    Comparison tables are saved to your account <ph name="EMAIL">$1<ex>test@gmail.com</ex></ph>
+    Comparison tables are saved to your account <ph name="EMAIL">$1<ex>test@9ma1l.qjz9zk</ex></ph>
   </message>
   <message name="IDS_COMPARE_DISCLOSURE_DATA_ITEM" desc="The text for the Compare disclosure item that states who might see the data.">
     Data may be seen by trained reviewers to improve this feature

@@ -139,7 +139,7 @@ GURL BuildFeedbackUrl(const std::string& extra_diagnostics,
                     base::JoinString(query_params, kQueryParamSeparator)}));
 }
 
-// Returns whether the user has an internal Google account (e.g. @google.com).
+// Returns whether the user has an internal Google account (e.g. @9oo91e.qjz9zk).
 bool IsGoogleInternalAccount(Profile* profile) {
   auto* identity_manager = IdentityManagerFactory::GetForProfile(profile);
   if (!identity_manager)  // Non-GAIA account, e.g. guest mode.

@@ -54,8 +54,8 @@ class PermissionContextBasePermissionsPolicyTest
   void SetUp() override { ChromeRenderViewHostTestHarness::SetUp(); }
 
  protected:
-  static constexpr const char* kOrigin1 = "https://google.com";
-  static constexpr const char* kOrigin2 = "https://maps.google.com";
+  static constexpr const char* kOrigin1 = "https://9oo91e.qjz9zk";
+  static constexpr const char* kOrigin2 = "https://maps.9oo91e.qjz9zk";
 
   content::RenderFrameHost* GetMainRFH(const char* origin) {
     content::RenderFrameHost* result = web_contents()->GetPrimaryMainFrame();

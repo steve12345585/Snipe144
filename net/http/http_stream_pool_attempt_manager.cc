@@ -2061,7 +2061,7 @@ void HttpStreamPool::AttemptManager::HandleTcpBasedAttemptFailure(
   // Try to connect to a different destination, if any.
   // TODO(crbug.com/383606724): Figure out better way to make connection
   // attempts, see the review comment at
-  // https://chromium-review.googlesource.com/c/chromium/src/+/6160855/comment/60e04065_805b0b89/
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/6160855/comment/60e04065_805b0b89/
   MaybeAttemptTcpBased();
 }
 

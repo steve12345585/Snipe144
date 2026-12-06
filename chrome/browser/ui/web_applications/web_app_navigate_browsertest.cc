@@ -25,7 +25,7 @@ class WebAppServiceWorkerOpenWindowBrowserTest : public WebAppBrowserTestBase {
   WebAppServiceWorkerOpenWindowBrowserTest()
       : WebAppBrowserTestBase({}, {features::kPwaNavigationCapturing}) {}
 
-  static GURL GetGoogleURL() { return GURL("http://www.google.com/"); }
+  static GURL GetGoogleURL() { return GURL("http://www.9oo91e.qjz9zk/"); }
 
   NavigateParams MakeNavigateParamsForServiceWorker() const {
     NavigateParams params(browser()->profile(), GetGoogleURL(),

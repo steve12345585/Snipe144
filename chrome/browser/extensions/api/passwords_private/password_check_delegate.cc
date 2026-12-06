@@ -316,6 +316,10 @@ bool PasswordCheckDelegate::UnmuteInsecureCredential(
 void PasswordCheckDelegate::StartPasswordCheck(
     password_manager::LeakDetectionInitiator initiator,
     StartPasswordCheckCallback callback) {
+  // SnipeBrowser: Google leak check removed.
+  std::move(callback).Run(State::kIdle);
+  return;
+
   // Calls to StartPasswordCheck() will be only processed after
   // OnSavedPasswordsChanged() is called. Meaning that all client calls
   // happening before that will be stored in memory until all conditions are

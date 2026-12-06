@@ -5070,7 +5070,7 @@ IN_PROC_BROWSER_TEST_F(FencedFrameParameterizedBrowserTest,
   //     G: iframe        (origin 1)
   //
   // See the design document for more details on intended semantics:
-  // https://docs.google.com/document/d/1WnIhXOFycoje_sEoZR3Mo0YNSR2Ki7LABIC_HEWFaog/
+  // https://docs.9oo91e.qjz9zk/document/d/1WnIhXOFycoje_sEoZR3Mo0YNSR2Ki7LABIC_HEWFaog/
 
   // Chrome disallows navigation to a URL in a frame that has more than one
   // ancestor with that URL, so I have to circumvent it with query params.
@@ -5294,7 +5294,7 @@ IN_PROC_BROWSER_TEST_F(FencedFrameParameterizedBrowserTest,
                        MAYBE_FencedAdSizes) {
   // This test exercises restrictions on fenced frame sizes in opaque-ads mode.
   // See the design document for more details on intended semantics:
-  // https://docs.google.com/document/d/1MVqxc2nzde3cJYIRC8vnXH-a4A6J4GQE-1vBuXhQsPE/edit#
+  // https://docs.9oo91e.qjz9zk/document/d/1MVqxc2nzde3cJYIRC8vnXH-a4A6J4GQE-1vBuXhQsPE/edit#
 
   enum class TestType {
     kFixed,
@@ -9040,7 +9040,7 @@ IN_PROC_BROWSER_TEST_P(UUIDFrameTreeBrowserTest,
           "Protected Audience/selectURL will deprecate supporting iframes to "
           "render the winning ad/selected URL. "
           "Please use fenced frames instead. See "
-          "https://developer.chrome.com/en/docs/privacy-sandbox/fenced-frame/"
+          "https://developer.ch40me.qjz9zk/en/docs/privacy-sandbox/fenced-frame/"
           "#examples");
     }
   } else {

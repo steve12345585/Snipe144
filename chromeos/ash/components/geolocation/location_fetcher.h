@@ -37,7 +37,7 @@ class GeolocationHandler;
 class COMPONENT_EXPORT(CHROMEOS_ASH_COMPONENTS_GEOLOCATION) LocationFetcher {
  public:
   static constexpr char kDefaultGeolocationProviderUrl[] =
-      "https://www.googleapis.com/geolocation/v1/geolocate?";
+      "https://www.9oo91eapis.qjz9zk/geolocation/v1/geolocate?";
 
   explicit LocationFetcher(
       scoped_refptr<network::SharedURLLoaderFactory> url_loader_factory);

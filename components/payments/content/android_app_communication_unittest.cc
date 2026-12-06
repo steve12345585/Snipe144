@@ -126,7 +126,7 @@ TEST_F(AndroidAppCommunicationTest, TwoActivitiesInPackage) {
 
   support_->ExpectQueryListOfPaymentAppsAndRespond(
       createApp({"com.example.app.ActivityOne", "com.example.app.ActivityTwo"},
-                "https://play.google.com/billing", {}));
+                "https://play.9oo91e.qjz9zk/billing", {}));
 
   auto communication =
       AndroidAppCommunication::GetForBrowserContext(support_->context());
@@ -155,7 +155,7 @@ TEST_F(AndroidAppCommunicationTest, TwoServicesInPackage) {
   auto scoped_initialization = support_->CreateScopedInitialization();
 
   support_->ExpectQueryListOfPaymentAppsAndRespond(
-      createApp({"com.example.app.Activity"}, "https://play.google.com/billing",
+      createApp({"com.example.app.Activity"}, "https://play.9oo91e.qjz9zk/billing",
                 {"com.example.app.ServiceOne", "com.example.app.ServiceTwo"}));
 
   auto communication =
@@ -186,7 +186,7 @@ TEST_F(AndroidAppCommunicationTest, TwoServicesInPackage) {
     ASSERT_NE(nullptr, apps.front()->activities.front().get());
     EXPECT_EQ("com.example.app.Activity",
               apps.front()->activities.front()->name);
-    EXPECT_EQ("https://play.google.com/billing",
+    EXPECT_EQ("https://play.9oo91e.qjz9zk/billing",
               apps.front()->activities.front()->default_payment_method);
   } else {
     EXPECT_TRUE(apps.empty());
@@ -197,7 +197,7 @@ TEST_F(AndroidAppCommunicationTest, ActivityAndService) {
   auto scoped_initialization = support_->CreateScopedInitialization();
 
   support_->ExpectQueryListOfPaymentAppsAndRespond(
-      createApp({"com.example.app.Activity"}, "https://play.google.com/billing",
+      createApp({"com.example.app.Activity"}, "https://play.9oo91e.qjz9zk/billing",
                 {"com.example.app.Service"}));
 
   auto communication =
@@ -223,7 +223,7 @@ TEST_F(AndroidAppCommunicationTest, ActivityAndService) {
     ASSERT_NE(nullptr, apps.front()->activities.front().get());
     EXPECT_EQ("com.example.app.Activity",
               apps.front()->activities.front()->name);
-    EXPECT_EQ("https://play.google.com/billing",
+    EXPECT_EQ("https://play.9oo91e.qjz9zk/billing",
               apps.front()->activities.front()->default_payment_method);
   } else {
     EXPECT_TRUE(apps.empty());
@@ -234,7 +234,7 @@ TEST_F(AndroidAppCommunicationTest, OnlyActivity) {
   auto scoped_initialization = support_->CreateScopedInitialization();
 
   support_->ExpectQueryListOfPaymentAppsAndRespond(createApp(
-      {"com.example.app.Activity"}, "https://play.google.com/billing", {}));
+      {"com.example.app.Activity"}, "https://play.9oo91e.qjz9zk/billing", {}));
 
   auto communication =
       AndroidAppCommunication::GetForBrowserContext(support_->context());
@@ -258,7 +258,7 @@ TEST_F(AndroidAppCommunicationTest, OnlyActivity) {
     ASSERT_NE(nullptr, apps.front()->activities.front().get());
     EXPECT_EQ("com.example.app.Activity",
               apps.front()->activities.front()->name);
-    EXPECT_EQ("https://play.google.com/billing",
+    EXPECT_EQ("https://play.9oo91e.qjz9zk/billing",
               apps.front()->activities.front()->default_payment_method);
   } else {
     EXPECT_TRUE(apps.empty());
@@ -298,7 +298,7 @@ TEST_F(AndroidAppCommunicationTest, NoPaymentInstanceForIsReadyToPay) {
   communication->SetForTesting();
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
-  stringified_method_data["https://play.google.com/billing"].insert("{}");
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert("{}");
 
   base::test::TestFuture<const std::optional<std::string>&, bool> future;
   communication->IsReadyToPay("com.example.app", "com.example.app.Service",
@@ -353,9 +353,9 @@ TEST_F(AndroidAppCommunicationTest, MoreThanOnePaymentMethodDataNotReadyToPay) {
   communication->SetForTesting();
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
-  stringified_method_data["https://play.google.com/billing"].insert(
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert(
       "{\"product_id\": \"1\"}");
-  stringified_method_data["https://play.google.com/billing"].insert(
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert(
       "{\"product_id\": \"2\"}");
 
   base::test::TestFuture<const std::optional<std::string>&, bool> future;
@@ -389,7 +389,7 @@ TEST_F(AndroidAppCommunicationTest, EmptyMethodDataIsReadyToPay) {
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
   stringified_method_data.insert(std::make_pair(
-      "https://play.google.com/billing", std::set<std::string>()));
+      "https://play.9oo91e.qjz9zk/billing", std::set<std::string>()));
 
   base::test::TestFuture<const std::optional<std::string>&, bool> future;
   communication->IsReadyToPay("com.example.app", "com.example.app.Service",
@@ -419,7 +419,7 @@ TEST_F(AndroidAppCommunicationTest, NotReadyToPay) {
   communication->SetForTesting();
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
-  stringified_method_data["https://play.google.com/billing"].insert("{}");
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert("{}");
 
   base::test::TestFuture<const std::optional<std::string>&, bool> future;
   communication->IsReadyToPay("com.example.app", "com.example.app.Service",
@@ -449,7 +449,7 @@ TEST_F(AndroidAppCommunicationTest, ReadyToPay) {
   communication->SetForTesting();
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
-  stringified_method_data["https://play.google.com/billing"].insert("{}");
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert("{}");
 
   base::test::TestFuture<const std::optional<std::string>&, bool> future;
   communication->IsReadyToPay("com.example.app", "com.example.app.Service",
@@ -479,7 +479,7 @@ TEST_F(AndroidAppCommunicationTest, NoPaymentInstanceForInvokePaymentApp) {
   communication->SetForTesting();
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
-  stringified_method_data["https://play.google.com/billing"].insert("{}");
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert("{}");
 
   base::test::TestFuture<const std::optional<std::string>&, bool,
                          const std::string&, const std::string&>
@@ -548,9 +548,9 @@ TEST_F(AndroidAppCommunicationTest, NoPaymentWithMoreThanOnePaymentMethodData) {
   communication->SetForTesting();
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
-  stringified_method_data["https://play.google.com/billing"].insert(
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert(
       "{\"product_id\": \"1\"}");
-  stringified_method_data["https://play.google.com/billing"].insert(
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert(
       "{\"product_id\": \"2\"}");
 
   base::test::TestFuture<const std::optional<std::string>&, bool,
@@ -585,7 +585,7 @@ TEST_F(AndroidAppCommunicationTest, PaymentWithEmptyMethodData) {
 
   support_->ExpectInvokePaymentAppAndRespond(
       /*is_activity_result_ok=*/true,
-      /*payment_method_identifier=*/"https://play.google.com/billing",
+      /*payment_method_identifier=*/"https://play.9oo91e.qjz9zk/billing",
       /*stringified_details*/ "{\"status\": \"ok\"}");
 
   auto communication =
@@ -594,7 +594,7 @@ TEST_F(AndroidAppCommunicationTest, PaymentWithEmptyMethodData) {
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
   stringified_method_data.insert(std::make_pair(
-      "https://play.google.com/billing", std::set<std::string>()));
+      "https://play.9oo91e.qjz9zk/billing", std::set<std::string>()));
 
   base::test::TestFuture<const std::optional<std::string>&, bool,
                          const std::string&, const std::string&>
@@ -613,7 +613,7 @@ TEST_F(AndroidAppCommunicationTest, PaymentWithEmptyMethodData) {
   if (support_->AreAndroidAppsSupportedOnThisPlatform()) {
     EXPECT_FALSE(error.has_value());
     EXPECT_TRUE(is_activity_result_ok);
-    EXPECT_EQ("https://play.google.com/billing", payment_method_identifier);
+    EXPECT_EQ("https://play.9oo91e.qjz9zk/billing", payment_method_identifier);
     EXPECT_EQ("{\"status\": \"ok\"}", stringified_details);
   } else {
     ASSERT_TRUE(error.has_value());
@@ -626,7 +626,7 @@ TEST_F(AndroidAppCommunicationTest, UserCancelInvokePaymentApp) {
 
   support_->ExpectInvokePaymentAppAndRespond(
       /*is_activity_result_ok=*/false,
-      /*payment_method_identifier=*/"https://play.google.com/billing",
+      /*payment_method_identifier=*/"https://play.9oo91e.qjz9zk/billing",
       /*stringified_details*/ "{}");
 
   auto communication =
@@ -634,7 +634,7 @@ TEST_F(AndroidAppCommunicationTest, UserCancelInvokePaymentApp) {
   communication->SetForTesting();
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
-  stringified_method_data["https://play.google.com/billing"].insert("{}");
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert("{}");
 
   base::test::TestFuture<const std::optional<std::string>&, bool,
                          const std::string&, const std::string&>
@@ -653,7 +653,7 @@ TEST_F(AndroidAppCommunicationTest, UserCancelInvokePaymentApp) {
   if (support_->AreAndroidAppsSupportedOnThisPlatform()) {
     EXPECT_FALSE(error.has_value());
     EXPECT_FALSE(is_activity_result_ok);
-    EXPECT_EQ("https://play.google.com/billing", payment_method_identifier);
+    EXPECT_EQ("https://play.9oo91e.qjz9zk/billing", payment_method_identifier);
     EXPECT_EQ("{}", stringified_details);
   } else {
     ASSERT_TRUE(error.has_value());
@@ -666,7 +666,7 @@ TEST_F(AndroidAppCommunicationTest, UserConfirmInvokePaymentApp) {
 
   support_->ExpectInvokePaymentAppAndRespond(
       /*is_activity_result_ok=*/true,
-      /*payment_method_identifier=*/"https://play.google.com/billing",
+      /*payment_method_identifier=*/"https://play.9oo91e.qjz9zk/billing",
       /*stringified_details*/ "{\"status\": \"ok\"}");
 
   auto communication =
@@ -674,7 +674,7 @@ TEST_F(AndroidAppCommunicationTest, UserConfirmInvokePaymentApp) {
   communication->SetForTesting();
 
   std::map<std::string, std::set<std::string>> stringified_method_data;
-  stringified_method_data["https://play.google.com/billing"].insert("{}");
+  stringified_method_data["https://play.9oo91e.qjz9zk/billing"].insert("{}");
 
   base::test::TestFuture<const std::optional<std::string>&, bool,
                          const std::string&, const std::string&>
@@ -693,7 +693,7 @@ TEST_F(AndroidAppCommunicationTest, UserConfirmInvokePaymentApp) {
   if (support_->AreAndroidAppsSupportedOnThisPlatform()) {
     EXPECT_FALSE(error.has_value());
     EXPECT_TRUE(is_activity_result_ok);
-    EXPECT_EQ("https://play.google.com/billing", payment_method_identifier);
+    EXPECT_EQ("https://play.9oo91e.qjz9zk/billing", payment_method_identifier);
     EXPECT_EQ("{\"status\": \"ok\"}", stringified_details);
   } else {
     ASSERT_TRUE(error.has_value());

@@ -32,7 +32,7 @@
 #include "ui/views/widget/unique_widget_ptr.h"
 
 namespace {
-const char kTestURL[] = "http://www.google.com";
+const char kTestURL[] = "http://www.9oo91e.qjz9zk";
 const char16_t kTestBookmarkTitle[] = u"Bookmark title";
 }  // namespace
 

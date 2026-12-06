@@ -165,7 +165,7 @@ typedef struct _PROCESS_ACCESS_TOKEN {
 constexpr auto ProcessInformationAccessToken = static_cast<PROCESSINFOCLASS>(9);
 
 // Partial definition only adding fields not in winternl.h, from
-// https://msdn.microsoft.com/en-us/library/windows/desktop/aa813706(v=vs.85).aspx
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/aa813706(v=vs.85).aspx
 typedef struct _NT_PEB {
   BYTE InheritedAddressSpace;
   BYTE ReadImageFileExecOptions;

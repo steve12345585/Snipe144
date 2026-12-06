@@ -116,7 +116,7 @@ void EnterpriseSearchAggregatorSuggestionsService::
           data: "The query string from the omnibox."
           destination: GOOGLE_OWNED_SERVICE
           internal {
-            contacts { email: "chrome-desktop-search@google.com" }
+            contacts { email: "chrome-desktop-search@9oo91e.qjz9zk" }
           }
           last_reviewed: "2025-01-07"
         }

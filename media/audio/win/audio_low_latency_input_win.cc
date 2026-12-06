@@ -1472,7 +1472,7 @@ void WASAPIAudioInputStream::PullCaptureDataAndPushToSink() {
       const int bytes_per_sample = input_format_.Format.wBitsPerSample / 8;
 
       // SAFETY:
-      // https://learn.microsoft.com/en-us/windows/win32/api/audioclient/nf-audioclient-iaudiocaptureclient-getbuffer
+      // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/audioclient/nf-audioclient-iaudiocaptureclient-getbuffer
       // `data_ptr` is the starting address of the next data packet read.
       //
       // `num_frames_to_read` is the frame count (number of audio frames
@@ -1642,7 +1642,7 @@ HRESULT WASAPIAudioInputStream::ActivateAudioClientInterface() {
 
   CHECK(is_process_loopback_capture_);
   // Detailed information about AUDIOCLIENT_ACTIVATION_PARAMS can be found at:
-  // https://learn.microsoft.com/en-us/windows/win32/api/audioclientactivationparams/ns-audioclientactivationparams-audioclient_activation_params
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/audioclientactivationparams/ns-audioclientactivationparams-audioclient_activation_params
   AUDIOCLIENT_ACTIVATION_PARAMS params = {
       //  Specify the process capture.
       .ActivationType = AUDIOCLIENT_ACTIVATION_TYPE_PROCESS_LOOPBACK,
@@ -2037,7 +2037,7 @@ HRESULT WASAPIAudioInputStream::InitializeAudioEngine() {
     // thread that reads the next set of samples from the capture endpoint
     // buffer. Note that |input_format_| corresponds to the preferred parameters
     // of the default output device in loopback mode.
-    // http://msdn.microsoft.com/en-us/library/windows/desktop/dd316551(v=vs.85).aspx
+    // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/dd316551(v=vs.85).aspx
     hr = audio_render_client_for_loopback_->Initialize(
         AUDCLNT_SHAREMODE_SHARED,
         AUDCLNT_STREAMFLAGS_EVENTCALLBACK | AUDCLNT_STREAMFLAGS_NOPERSIST, 0, 0,

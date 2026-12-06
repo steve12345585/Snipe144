@@ -85,7 +85,7 @@ class ParentAccessUiHandlerImplBaseTest : public testing::Test {
   ParentAccessUiHandlerImplBaseTest() {
     identity_test_env_ = std::make_unique<signin::IdentityTestEnvironment>();
     identity_test_env_->MakePrimaryAccountAvailable(
-        "testuser@gmail.com", signin::ConsentLevel::kSync);
+        "testuser@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
   }
 
   ~ParentAccessUiHandlerImplBaseTest() override = default;

@@ -923,13 +923,13 @@ void DownloadProtectionServiceTestBase<ShouldSetDbManager>::
   NiceMockDownloadItem item;
   if (type == kZip) {
     PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.zip"},  // url_chain
-                             "http://www.google.com/",              // referrer
+                             "http://www.9oo91e.qjz9zk/",              // referrer
                              FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                              FILE_PATH_LITERAL("a.zip"));  // final_path
     content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
   } else if (type == kDmg) {
     PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.dmg"},  // url_chain
-                             "http://www.google.com/",              // referrer
+                             "http://www.9oo91e.qjz9zk/",              // referrer
                              FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                              FILE_PATH_LITERAL("a.dmg"));  // final_path
     content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -967,7 +967,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadInvalidUrl) {
   {
     PrepareBasicDownloadItem(&item,
                              std::vector<std::string>(),   // empty url_chain
-                             "http://www.google.com/",     // referrer
+                             "http://www.9oo91e.qjz9zk/",     // referrer
                              FILE_PATH_LITERAL("a.tmp"),   // tmp_path
                              FILE_PATH_LITERAL("a.exe"));  // final_path
 
@@ -986,8 +986,8 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadInvalidUrl) {
   }
 
   {
-    PrepareBasicDownloadItem(&item, {"file://www.google.com/"},  // url_chain
-                             "http://www.google.com/",           // referrer
+    PrepareBasicDownloadItem(&item, {"file://www.9oo91e.qjz9zk/"},  // url_chain
+                             "http://www.9oo91e.qjz9zk/",           // referrer
                              FILE_PATH_LITERAL("a.tmp"),         // tmp_path
                              FILE_PATH_LITERAL("a.exe"));        // final_path
 
@@ -1009,7 +1009,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadNotABinary) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(
       &item, {"http://www.evil.com/a.txt"},  // url_chain
-      "http://www.google.com/",              // referrer
+      "http://www.9oo91e.qjz9zk/",              // referrer
       FILE_PATH_LITERAL("a.tmp"),            // tmp_path
       FILE_PATH_LITERAL("a.txt"),            // final_path
       // Do not use the default APK filename override for Android in
@@ -1065,7 +1065,7 @@ TEST_F(DownloadProtectionServiceTest,
             std::move(callback).Run(false);
           });
   EXPECT_CALL(*sb_service_->mock_database_manager(),
-              MatchDownloadAllowlistUrl(GURL("http://www.google.com/a.exe"), _))
+              MatchDownloadAllowlistUrl(GURL("http://www.9oo91e.qjz9zk/a.exe"), _))
       .WillRepeatedly(
           [](const GURL& url, base::OnceCallback<void(bool)> callback) {
             std::move(callback).Run(true);
@@ -1090,7 +1090,7 @@ TEST_F(DownloadProtectionServiceTest,
   }
   {
     // Check that the referrer is not matched against the allowlist.
-    referrer_ = GURL("http://www.google.com/");
+    referrer_ = GURL("http://www.9oo91e.qjz9zk/");
     RunLoop run_loop;
     EXPECT_TRUE(download_service_->MaybeCheckClientDownload(
         &item,
@@ -1107,7 +1107,7 @@ TEST_F(DownloadProtectionServiceTest,
 
   {
     // Redirect from a site shouldn't be checked either.
-    url_chain_.emplace(url_chain_.begin(), "http://www.google.com/redirect");
+    url_chain_.emplace(url_chain_.begin(), "http://www.9oo91e.qjz9zk/redirect");
     RunLoop run_loop;
     EXPECT_TRUE(download_service_->MaybeCheckClientDownload(
         &item,
@@ -1122,7 +1122,7 @@ TEST_F(DownloadProtectionServiceTest,
   }
   {
     // Only if the final url is allowlisted should it be SAFE.
-    url_chain_.emplace_back("http://www.google.com/a.exe");
+    url_chain_.emplace_back("http://www.9oo91e.qjz9zk/a.exe");
     RunLoop run_loop;
     EXPECT_TRUE(download_service_->MaybeCheckClientDownload(
         &item,
@@ -1145,7 +1145,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item,
                            std::vector<std::string>(),   // empty url_chain
-                           "http://www.google.com/",     // referrer
+                           "http://www.9oo91e.qjz9zk/",     // referrer
                            FILE_PATH_LITERAL("a.tmp"),   // tmp_path
                            FILE_PATH_LITERAL("a.exe"));  // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -1345,7 +1345,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadFetchFailed) {
 
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -1378,7 +1378,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadSuccess) {
 
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -1612,7 +1612,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadHTTPS) {
 
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -1647,7 +1647,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadBlob) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(
       &item, {"blob:http://www.evil.com/50b85f60-71e4-11e4-82f8-0800200c9a66"},
-      "http://www.google.com/",     // referrer
+      "http://www.9oo91e.qjz9zk/",     // referrer
       FILE_PATH_LITERAL("a.tmp"),   // tmp_path
       FILE_PATH_LITERAL("a.exe"));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -1745,7 +1745,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadZip) {
 
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.zip"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.zip"));           // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -1895,7 +1895,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadReportValidDmg) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/a.dmg"},                     // url_chain
-      "http://www.google.com/",                                 // referrer
+      "http://www.9oo91e.qjz9zk/",                                 // referrer
       test_dmg,                                                 // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("a.dmg")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -1931,7 +1931,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/a.dmg"},                     // url_chain
-      "http://www.google.com/",                                 // referrer
+      "http://www.9oo91e.qjz9zk/",                                 // referrer
       signed_dmg,                                               // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("a.dmg")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -1980,7 +1980,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/a.dmg"},                     // url_chain
-      "http://www.google.com/",                                 // referrer
+      "http://www.9oo91e.qjz9zk/",                                 // referrer
       unsigned_dmg,                                             // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("a.dmg")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -2019,7 +2019,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/a.dmg"},                     // url_chain
-      "http://www.google.com/",                                 // referrer
+      "http://www.9oo91e.qjz9zk/",                                 // referrer
       test_data,                                                // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("a.dmg")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -2055,7 +2055,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadReportDmgWithoutKoly) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/a.dmg"},                     // url_chain
-      "http://www.google.com/",                                 // referrer
+      "http://www.9oo91e.qjz9zk/",                                 // referrer
       test_data,                                                // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("a.dmg")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -2091,7 +2091,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadReportLargeDmg) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/a.dmg"},                     // url_chain
-      "http://www.google.com/",                                 // referrer
+      "http://www.9oo91e.qjz9zk/",                                 // referrer
       unsigned_dmg,                                             // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("a.dmg")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -2141,7 +2141,7 @@ TEST_F(DownloadProtectionServiceTest, DMGAnalysisEndToEnd) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/a.dmg"},                     // url_chain
-      "http://www.google.com/",                                 // referrer
+      "http://www.9oo91e.qjz9zk/",                                 // referrer
       dmg,                                                      // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("a.dmg")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -2193,22 +2193,22 @@ TEST_F(DownloadProtectionServiceTest, DMGAnalysisEndToEnd) {
 
 TEST_F(DownloadProtectionServiceTest, CheckClientDownloadValidateRequest) {
 #if BUILDFLAG(IS_MAC)
-  std::string download_file_path("ftp://www.google.com/bla.dmg");
+  std::string download_file_path("ftp://www.9oo91e.qjz9zk/bla.dmg");
 #else
-  std::string download_file_path("ftp://www.google.com/bla.exe");
+  std::string download_file_path("ftp://www.9oo91e.qjz9zk/bla.exe");
 #endif  //  OS_MAC
 
   NiceMockDownloadItem item;
 #if BUILDFLAG(IS_MAC)
   PrepareBasicDownloadItem(
-      &item, {"http://www.google.com/", download_file_path},  // url_chain
-      "http://www.google.com/",                               // referrer
+      &item, {"http://www.9oo91e.qjz9zk/", download_file_path},  // url_chain
+      "http://www.9oo91e.qjz9zk/",                               // referrer
       FILE_PATH_LITERAL("bla.tmp"),                           // tmp_path
       FILE_PATH_LITERAL("bla.dmg"));                          // final_path
 #else
   PrepareBasicDownloadItem(
-      &item, {"http://www.google.com/", download_file_path},  // url_chain
-      "http://www.google.com/",                               // referrer
+      &item, {"http://www.9oo91e.qjz9zk/", download_file_path},  // url_chain
+      "http://www.9oo91e.qjz9zk/",                               // referrer
       FILE_PATH_LITERAL("bla.tmp"),                           // tmp_path
       FILE_PATH_LITERAL("bla.exe"));                          // final_path
 #endif  // BUILDFLAG(IS_MAC)
@@ -2262,7 +2262,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadValidateRequest) {
   EXPECT_EQ(2, request->resources_size());
   EXPECT_TRUE(RequestContainsResource(*request,
                                       ClientDownloadRequest::DOWNLOAD_REDIRECT,
-                                      "http://www.google.com/", ""));
+                                      "http://www.9oo91e.qjz9zk/", ""));
   EXPECT_TRUE(RequestContainsResource(*request,
                                       ClientDownloadRequest::DOWNLOAD_URL,
                                       download_file_path, referrer_.spec()));
@@ -2285,22 +2285,22 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadValidateRequest) {
 TEST_F(DownloadProtectionServiceTest,
        CheckClientDownloadValidateRequestNoSignature) {
 #if BUILDFLAG(IS_MAC)
-  std::string download_file_path("ftp://www.google.com/bla.dmg");
+  std::string download_file_path("ftp://www.9oo91e.qjz9zk/bla.dmg");
 #else
-  std::string download_file_path("ftp://www.google.com/bla.exe");
+  std::string download_file_path("ftp://www.9oo91e.qjz9zk/bla.exe");
 #endif  // BUILDFLAG(IS_MAC)
 
   NiceMockDownloadItem item;
 #if BUILDFLAG(IS_MAC)
   PrepareBasicDownloadItem(
-      &item, {"http://www.google.com/", download_file_path},  // url_chain
-      "http://www.google.com/",                               // referrer
+      &item, {"http://www.9oo91e.qjz9zk/", download_file_path},  // url_chain
+      "http://www.9oo91e.qjz9zk/",                               // referrer
       FILE_PATH_LITERAL("bla.tmp"),                           // tmp_path
       FILE_PATH_LITERAL("bla.dmg"));                          // final_path
 #else
   PrepareBasicDownloadItem(
-      &item, {"http://www.google.com/", download_file_path},  // url_chain
-      "http://www.google.com/",                               // referrer
+      &item, {"http://www.9oo91e.qjz9zk/", download_file_path},  // url_chain
+      "http://www.9oo91e.qjz9zk/",                               // referrer
       FILE_PATH_LITERAL("bla.tmp"),                           // tmp_path
       FILE_PATH_LITERAL("bla.exe"));                          // final_path
 #endif  // BUILDFLAG(IS_MAC)
@@ -2342,7 +2342,7 @@ TEST_F(DownloadProtectionServiceTest,
   EXPECT_EQ(2, request->resources_size());
   EXPECT_TRUE(RequestContainsResource(*request,
                                       ClientDownloadRequest::DOWNLOAD_REDIRECT,
-                                      "http://www.google.com/", ""));
+                                      "http://www.9oo91e.qjz9zk/", ""));
   EXPECT_TRUE(RequestContainsResource(*request,
                                       ClientDownloadRequest::DOWNLOAD_URL,
                                       download_file_path, referrer_.spec()));
@@ -2356,8 +2356,8 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(
       &item,
-      {"http://www.google.com/", "http://www.google.com/bla.exe"},  // url_chain
-      "http://www.google.com/",                                     // referrer
+      {"http://www.9oo91e.qjz9zk/", "http://www.9oo91e.qjz9zk/bla.exe"},  // url_chain
+      "http://www.9oo91e.qjz9zk/",                                     // referrer
       FILE_PATH_LITERAL("bla.tmp"),                                 // tmp_path
       FILE_PATH_LITERAL("bla.exe"));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -2415,7 +2415,7 @@ TEST_F(DownloadProtectionServiceTest,
 
     ClientDownloadRequest request;
     EXPECT_TRUE(request.ParseFromString(upload_data));
-    EXPECT_EQ("http://www.google.com/bla.exe", request.url());
+    EXPECT_EQ("http://www.9oo91e.qjz9zk/bla.exe", request.url());
     EXPECT_EQ(hash_, request.digests().sha256());
     EXPECT_EQ(item.GetReceivedBytes(), request.length());
     EXPECT_EQ(item.HasUserGesture(), request.user_initiated());
@@ -2423,10 +2423,10 @@ TEST_F(DownloadProtectionServiceTest,
     EXPECT_EQ(3, request.resources_size());
     EXPECT_TRUE(RequestContainsResource(
         request, ClientDownloadRequest::DOWNLOAD_REDIRECT,
-        "http://www.google.com/", ""));
+        "http://www.9oo91e.qjz9zk/", ""));
     EXPECT_TRUE(RequestContainsResource(
         request, ClientDownloadRequest::DOWNLOAD_URL,
-        "http://www.google.com/bla.exe", referrer_.spec()));
+        "http://www.9oo91e.qjz9zk/bla.exe", referrer_.spec()));
     EXPECT_TRUE(RequestContainsResource(request, ClientDownloadRequest::TAB_URL,
                                         tab_url.spec(), tab_referrer.spec()));
     EXPECT_TRUE(request.has_signature());
@@ -2489,7 +2489,7 @@ TEST_F(DownloadProtectionServiceTest,
     ClearClientDownloadRequest();
     ClientDownloadRequest request;
     EXPECT_TRUE(request.ParseFromString(upload_data));
-    EXPECT_EQ("http://www.google.com/bla.exe", request.url());
+    EXPECT_EQ("http://www.9oo91e.qjz9zk/bla.exe", request.url());
     EXPECT_EQ(hash_, request.digests().sha256());
     EXPECT_EQ(item.GetReceivedBytes(), request.length());
     EXPECT_EQ(item.HasUserGesture(), request.user_initiated());
@@ -2497,10 +2497,10 @@ TEST_F(DownloadProtectionServiceTest,
     EXPECT_EQ(5, request.resources_size());
     EXPECT_TRUE(RequestContainsResource(
         request, ClientDownloadRequest::DOWNLOAD_REDIRECT,
-        "http://www.google.com/", ""));
+        "http://www.9oo91e.qjz9zk/", ""));
     EXPECT_TRUE(RequestContainsResource(
         request, ClientDownloadRequest::DOWNLOAD_URL,
-        "http://www.google.com/bla.exe", referrer_.spec()));
+        "http://www.9oo91e.qjz9zk/bla.exe", referrer_.spec()));
     EXPECT_TRUE(RequestContainsResource(request,
                                         ClientDownloadRequest::TAB_REDIRECT,
                                         "http://tab.com/ref1", ""));
@@ -2523,9 +2523,9 @@ TEST_F(DownloadProtectionServiceTest,
 
 TEST_F(DownloadProtectionServiceTest, TestCheckDownloadUrl) {
   std::vector<GURL> url_chain;
-  url_chain.emplace_back("http://www.google.com/");
-  url_chain.emplace_back("http://www.google.com/bla.exe");
-  GURL referrer("http://www.google.com/");
+  url_chain.emplace_back("http://www.9oo91e.qjz9zk/");
+  url_chain.emplace_back("http://www.9oo91e.qjz9zk/bla.exe");
+  GURL referrer("http://www.9oo91e.qjz9zk/");
   std::string hash = "hash";
 
   NiceMockDownloadItem item;
@@ -2646,7 +2646,7 @@ TEST_F(DownloadProtectionServiceTest,
 TEST_F(DownloadProtectionServiceMockTimeTest, TestDownloadRequestTimeout) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/bla.exe"},  // url_chain
-                           "http://www.google.com/",                // referrer
+                           "http://www.9oo91e.qjz9zk/",                // referrer
                            FILE_PATH_LITERAL("a.tmp"),              // tmp_path
                            FILE_PATH_LITERAL("a.exe"));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -2685,11 +2685,11 @@ TEST_F(DownloadProtectionServiceTest, TestDownloadItemDestroyed) {
     NiceMockDownloadItem item;
     PrepareBasicDownloadItem(&item,
                              {"http://www.evil.com/bla.exe"},  // url_chain
-                             "http://www.google.com/",         // referrer
+                             "http://www.9oo91e.qjz9zk/",         // referrer
                              FILE_PATH_LITERAL("a.tmp"),       // tmp_path
                              FILE_PATH_LITERAL("a.exe"));      // final_path
     content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
-    GURL tab_url("http://www.google.com/tab");
+    GURL tab_url("http://www.9oo91e.qjz9zk/tab");
     EXPECT_CALL(item, GetTabUrl()).WillRepeatedly(ReturnRef(tab_url));
     EXPECT_CALL(*sb_service_->mock_database_manager(),
                 MatchDownloadAllowlistUrl(_, _))
@@ -2732,12 +2732,12 @@ TEST_F(DownloadProtectionServiceTest,
   std::unique_ptr<NiceMockDownloadItem> item(new NiceMockDownloadItem);
   PrepareBasicDownloadItem(item.get(),
                            {"http://www.evil.com/bla.exe"},  // url_chain
-                           "http://www.google.com/",         // referrer
+                           "http://www.9oo91e.qjz9zk/",         // referrer
                            FILE_PATH_LITERAL("a.tmp"),       // tmp_path
                            FILE_PATH_LITERAL("a.exe"));      // final_path
   content::DownloadItemUtils::AttachInfoForTesting(item.get(), profile(),
                                                    nullptr);
-  GURL tab_url("http://www.google.com/tab");
+  GURL tab_url("http://www.9oo91e.qjz9zk/tab");
   EXPECT_CALL(*item, GetTabUrl()).WillRepeatedly(ReturnRef(tab_url));
 
   EXPECT_CALL(*sb_service_->mock_database_manager(),
@@ -2839,7 +2839,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item,
                            std::vector<std::string>(),   // empty url_chain
-                           "http://www.google.com/",     // referrer
+                           "http://www.9oo91e.qjz9zk/",     // referrer
                            FILE_PATH_LITERAL("a.tmp"),   // tmp_path
                            FILE_PATH_LITERAL("a.exe"));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -2913,7 +2913,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item,
                            std::vector<std::string>(),   // empty url_chain
-                           "http://www.google.com/",     // referrer
+                           "http://www.9oo91e.qjz9zk/",     // referrer
                            FILE_PATH_LITERAL("a.tmp"),   // tmp_path
                            FILE_PATH_LITERAL("a.exe"));  // final_path
 
@@ -2968,7 +2968,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item,
                            std::vector<std::string>(),   // empty url_chain
-                           "http://www.google.com/",     // referrer
+                           "http://www.9oo91e.qjz9zk/",     // referrer
                            FILE_PATH_LITERAL("a.tmp"),   // tmp_path
                            FILE_PATH_LITERAL("a.exe"));  // final_path
 
@@ -3033,7 +3033,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item,
                            std::vector<std::string>(),   // empty url_chain
-                           "http://www.google.com/",     // referrer
+                           "http://www.9oo91e.qjz9zk/",     // referrer
                            FILE_PATH_LITERAL("a.tmp"),   // tmp_path
                            FILE_PATH_LITERAL("a.exe"));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -3093,7 +3093,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item,
                            std::vector<std::string>(),   // empty url_chain
-                           "http://www.google.com/",     // referrer
+                           "http://www.9oo91e.qjz9zk/",     // referrer
                            FILE_PATH_LITERAL("a.tmp"),   // tmp_path
                            FILE_PATH_LITERAL("a.exe"));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -3161,7 +3161,7 @@ TEST_F(DownloadProtectionServiceTest,
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item,
                            std::vector<std::string>(),   // empty url_chain
-                           "http://www.google.com/",     // referrer
+                           "http://www.9oo91e.qjz9zk/",     // referrer
                            FILE_PATH_LITERAL("a.tmp"),   // tmp_path
                            FILE_PATH_LITERAL("a.exe"));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -3297,7 +3297,7 @@ TEST_F(DownloadProtectionServiceTest, CheckClientDownloadAllowlistedByPolicy) {
   AddDomainToEnterpriseAllowlist("example.com");
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://example.com/a.exe"},  // url_chain
-                           "http://www.google.com/",             // referrer
+                           "http://www.9oo91e.qjz9zk/",             // referrer
                            FILE_PATH_LITERAL("a.tmp"),           // tmp_path
                            FILE_PATH_LITERAL("a.exe"));          // final_path
   EXPECT_CALL(*sb_service_->mock_database_manager(),
@@ -3369,7 +3369,7 @@ class DownloadProtectionServiceFlagTest
 TEST_F(DownloadProtectionServiceFlagTest, CheckClientDownloadOverridenByFlag) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
 
@@ -3407,7 +3407,7 @@ TEST_F(DownloadProtectionServiceFlagTest,
 
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/a.exe"},  // url_chain
-      "http://www.google.com/",              // referrer
+      "http://www.9oo91e.qjz9zk/",              // referrer
       testdata_path_.AppendASCII(
           "zipfile_one_unsigned_binary.zip"),                   // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("a.zip")));  // final_path
@@ -3508,7 +3508,7 @@ TEST_F(DownloadProtectionServiceTest, DoesNotSendPingForCancelledDownloads) {
 
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.test/a.exe"},  // url_chain
-                           "http://www.google.com/",               // referrer
+                           "http://www.9oo91e.qjz9zk/",               // referrer
                            FILE_PATH_LITERAL("a.tmp"),             // tmp_path
                            FILE_PATH_LITERAL("a.exe"));            // final_path
 
@@ -3549,7 +3549,7 @@ TEST_F(DeepScanningDownloadTest, PasswordProtectedArchivesBlockedByPreference) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/encrypted.zip"},  // url_chain
-      "http://www.google.com/",                      // referrer
+      "http://www.9oo91e.qjz9zk/",                      // referrer
       test_zip,                                      // tmp_path
       temp_dir_.GetPath().Append(
           FILE_PATH_LITERAL("encrypted.zip")));  // final_path
@@ -3631,7 +3631,7 @@ TEST_F(DeepScanningDownloadTest, LargeFileBlockedByPreference) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/foo.doc"},                     // url_chain
-      "http://www.google.com/",                                   // referrer
+      "http://www.9oo91e.qjz9zk/",                                   // referrer
       file_path,                                                  // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("foo.doc")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -4048,7 +4048,7 @@ TEST_F(DownloadProtectionServiceTest,
   auto item = PrepareBasicFileSystemAccessWriteItem(
       /*tmp_path_literal=*/FILE_PATH_LITERAL("a.exe.crswap"),
       /*final_path_literal=*/kEligibleFilename);
-  item->frame_url = GURL("http://www.google.com/");
+  item->frame_url = GURL("http://www.9oo91e.qjz9zk/");
 
   GURL tab_url("http://tab.com/final");
   GURL tab_referrer("http://tab.com/referrer");
@@ -4100,7 +4100,7 @@ TEST_F(DownloadProtectionServiceTest,
 
     ClientDownloadRequest request;
     EXPECT_TRUE(request.ParseFromString(upload_data));
-    EXPECT_EQ("blob:http://www.google.com/file-system-access-write",
+    EXPECT_EQ("blob:http://www.9oo91e.qjz9zk/file-system-access-write",
               request.url());
     EXPECT_EQ(hash_, request.digests().sha256());
     EXPECT_EQ(item->size, request.length());
@@ -4108,7 +4108,7 @@ TEST_F(DownloadProtectionServiceTest,
     EXPECT_EQ(2, request.resources_size());
     EXPECT_TRUE(RequestContainsResource(
         request, ClientDownloadRequest::DOWNLOAD_URL,
-        "blob:http://www.google.com/file-system-access-write",
+        "blob:http://www.9oo91e.qjz9zk/file-system-access-write",
         referrer_.spec()));
     EXPECT_TRUE(RequestContainsResource(request, ClientDownloadRequest::TAB_URL,
                                         tab_url.spec(), tab_referrer.spec()));
@@ -4171,7 +4171,7 @@ TEST_F(DownloadProtectionServiceTest,
     ClearClientDownloadRequest();
     ClientDownloadRequest request;
     EXPECT_TRUE(request.ParseFromString(upload_data));
-    EXPECT_EQ("blob:http://www.google.com/file-system-access-write",
+    EXPECT_EQ("blob:http://www.9oo91e.qjz9zk/file-system-access-write",
               request.url());
     EXPECT_EQ(hash_, request.digests().sha256());
     EXPECT_EQ(item->size, request.length());
@@ -4179,7 +4179,7 @@ TEST_F(DownloadProtectionServiceTest,
     EXPECT_EQ(4, request.resources_size());
     EXPECT_TRUE(RequestContainsResource(
         request, ClientDownloadRequest::DOWNLOAD_URL,
-        "blob:http://www.google.com/file-system-access-write",
+        "blob:http://www.9oo91e.qjz9zk/file-system-access-write",
         referrer_.spec()));
     EXPECT_TRUE(RequestContainsResource(request,
                                         ClientDownloadRequest::TAB_REDIRECT,
@@ -4505,7 +4505,7 @@ TEST_F(DownloadProtectionServiceTest,
     NiceMockDownloadItem item1;
     PrepareBasicDownloadItem(&item1,
                              {"http://www.evil.com/a.exe"},  // url_chain
-                             "http://www.google.com/",       // referrer
+                             "http://www.9oo91e.qjz9zk/",       // referrer
                              FILE_PATH_LITERAL("a.tmp"),     // tmp_path
                              FILE_PATH_LITERAL("a.exe"));    // final_path
     content::DownloadItemUtils::AttachInfoForTesting(&item1, profile1, nullptr);
@@ -4542,7 +4542,7 @@ TEST_F(DownloadProtectionServiceTest,
     NiceMockDownloadItem item2;
     PrepareBasicDownloadItem(&item2,
                              {"http://www.evil.com/a.exe"},  // url_chain
-                             "http://www.google.com/",       // referrer
+                             "http://www.9oo91e.qjz9zk/",       // referrer
                              FILE_PATH_LITERAL("a.tmp"),     // tmp_path
                              FILE_PATH_LITERAL("a.exe"));    // final_path
     content::DownloadItemUtils::AttachInfoForTesting(&item2, profile2, nullptr);
@@ -4590,7 +4590,7 @@ TEST_F(DeepScanningDownloadTest, PolicyEnabled) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/foo.doc"},                     // url_chain
-      "http://www.google.com/",                                   // referrer
+      "http://www.9oo91e.qjz9zk/",                                   // referrer
       file_path,                                                  // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("foo.doc")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -4654,7 +4654,7 @@ TEST_F(DeepScanningDownloadTest, PolicyDisabled) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/foo.doc"},                     // url_chain
-      "http://www.google.com/",                                   // referrer
+      "http://www.9oo91e.qjz9zk/",                                   // referrer
       file_path,                                                  // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("foo.doc")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -4720,7 +4720,7 @@ TEST_F(DeepScanningDownloadTest, SafeVerdictPrecedence) {
     NiceMockDownloadItem item;
     PrepareBasicDownloadItemWithFullPaths(
         &item, {"http://www.evil.com/foo.doc"},  // url_chain
-        "http://www.google.com/",                // referrer
+        "http://www.9oo91e.qjz9zk/",                // referrer
         file_path,                               // tmp_path
         temporary_directory.GetPath().Append(
             FILE_PATH_LITERAL("foo.doc")));  // final_path
@@ -4784,7 +4784,7 @@ TEST_F(DownloadProtectionServiceTest, AdvancedProtectionRequestScan) {
                   /*upload_requested=*/true, /*request_deep_scan=*/true);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -4821,7 +4821,7 @@ TEST_F(DownloadProtectionServiceTest,
                   /*upload_requested=*/true, /*request_deep_scan=*/true);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -4860,7 +4860,7 @@ TEST_F(DownloadProtectionServiceTest, AdvancedProtectionRequestScanFalse) {
                   /*request_deep_scan=*/false);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -4894,7 +4894,7 @@ TEST_F(DownloadProtectionServiceTest, ESBRequestScanFalse) {
                   /*upload_requested=*/true, /*request_deep_scan=*/false);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -4929,7 +4929,7 @@ TEST_F(DownloadProtectionServiceTest, ESBRequestScanFalseWhenTooLarge) {
                   /*upload_requested=*/true, /*request_deep_scan=*/true);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
 
@@ -4974,7 +4974,7 @@ TEST_F(DownloadProtectionServiceTest, ESBRequestScanFalseWhenIncognito) {
   content::DownloadItemUtils::AttachInfoForTesting(&item, incognito_profile,
                                                    nullptr);
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -5012,7 +5012,7 @@ TEST_F(DownloadProtectionServiceTest, ESBRequestScanPolicyEnabled) {
                   /*upload_requested=*/true, /*request_deep_scan=*/true);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -5051,7 +5051,7 @@ TEST_F(DownloadProtectionServiceTest, ESBRequestScanPolicyDisabled) {
                   /*upload_requested=*/true, /*request_deep_scan=*/true);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -5089,7 +5089,7 @@ TEST_F(DownloadProtectionServiceTest, ESBRequestScanPolicyDisabled) {
 TEST_F(DownloadProtectionServiceTest, DownloadFeedbackOnDangerous) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -5174,7 +5174,7 @@ TEST_F(EnterpriseCsdDownloadTest, SkipsConsumerCsdWhenEnabled) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/foo.doc"},                     // url_chain
-      "http://www.google.com/",                                   // referrer
+      "http://www.9oo91e.qjz9zk/",                                   // referrer
       file_path,                                                  // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("foo.doc")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -5222,7 +5222,7 @@ TEST_F(EnterpriseCsdDownloadTest, PopulatesCsdFieldWhenEnabled) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/foo.doc"},                     // url_chain
-      "http://www.google.com/",                                   // referrer
+      "http://www.9oo91e.qjz9zk/",                                   // referrer
       file_path,                                                  // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("foo.doc")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -5270,7 +5270,7 @@ TEST_F(EnterpriseCsdDownloadTest, StillDoesMetadataCheckForLargeFile) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/foo.doc"},                     // url_chain
-      "http://www.google.com/",                                   // referrer
+      "http://www.9oo91e.qjz9zk/",                                   // referrer
       file_path,                                                  // tmp_path
       temp_dir_.GetPath().Append(FILE_PATH_LITERAL("foo.doc")));  // final_path
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);
@@ -5324,7 +5324,7 @@ TEST_F(DownloadProtectionServiceTest, ESBRequestScan) {
                   /*upload_requested=*/true, /*request_deep_scan=*/true);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -5359,7 +5359,7 @@ TEST_F(DownloadProtectionServiceTest, APPRequestScan) {
                   /*upload_requested=*/true, /*request_deep_scan=*/true);
   NiceMockDownloadItem item;
   PrepareBasicDownloadItem(&item, {"http://www.evil.com/a.exe"},  // url_chain
-                           "http://www.google.com/",              // referrer
+                           "http://www.9oo91e.qjz9zk/",              // referrer
                            FILE_PATH_LITERAL("a.tmp"),            // tmp_path
                            FILE_PATH_LITERAL("a.exe"));           // final_path
   EXPECT_CALL(*binary_feature_extractor_.get(), CheckSignature(tmp_path_, _))
@@ -5403,7 +5403,7 @@ TEST_F(DownloadProtectionServiceTest, EncryptedArchive) {
   NiceMockDownloadItem item;
   PrepareBasicDownloadItemWithFullPaths(
       &item, {"http://www.evil.com/encrypted.zip"},  // url_chain
-      "http://www.google.com/",                      // referrer
+      "http://www.9oo91e.qjz9zk/",                      // referrer
       test_zip,                                      // tmp_path
       temp_dir_.GetPath().Append(
           FILE_PATH_LITERAL("encrypted.zip")));  // final_path
@@ -5637,7 +5637,7 @@ INSTANTIATE_TEST_SUITE_P(
                      testing::Values(UrlOverrideTestCase{})));
 
 const char kDefaultAndroidDownloadRequestUrl[] =
-    "https://androidchromeprotect.pa.googleapis.com/v1/download";
+    "https://androidchromeprotect.pa.9oo91eapis.qjz9zk/v1/download";
 
 using AndroidDownloadProtectionTestWithOverrideUrl =
     AndroidDownloadProtectionTest;
@@ -5648,18 +5648,18 @@ INSTANTIATE_TEST_SUITE_P(
                      testing::ValuesIn(kSafeBrowsingStates),
                      testing::ValuesIn<UrlOverrideTestCase>({
                          // Valid URL overrides.
-                         {"https://foo.googleapis.com/path"},
-                         {"https://foo.google.com/path"},
-                         {"https://google.com/path"},
+                         {"https://foo.9oo91eapis.qjz9zk/path"},
+                         {"https://foo.9oo91e.qjz9zk/path"},
+                         {"https://9oo91e.qjz9zk/path"},
                          {kDefaultAndroidDownloadRequestUrl},
                          // Invalid cases should fall back to the default URL.
                          {"", kDefaultAndroidDownloadRequestUrl},
                          {"bogus.com", kDefaultAndroidDownloadRequestUrl},
                          // Not a Google associated domain.
-                         {"https://foo.notgoogle.com/path",
+                         {"https://foo.not9oo91e.qjz9zk/path",
                           kDefaultAndroidDownloadRequestUrl},
                          // Not HTTPS.
-                         {"http://foo.googleapis.com/path",
+                         {"http://foo.9oo91eapis.qjz9zk/path",
                           kDefaultAndroidDownloadRequestUrl},
                          {"file:///foo/bar", kDefaultAndroidDownloadRequestUrl},
                      })));
@@ -5672,7 +5672,7 @@ TEST_P(AndroidDownloadProtectionTest, CheckDownloadUrl) {
   PrepareBasicDownloadItemWithContentUri(
       &item, /*url_chain_items=*/
       {"https://www.example.test/", "http://www.evil.com/bla.apk"},
-      /*referrer_url=*/"https://www.google.com",
+      /*referrer_url=*/"https://www.9oo91e.qjz9zk",
       /*display_name=*/base::FilePath(kApkFilename));
 
   content::DownloadItemUtils::AttachInfoForTesting(&item, profile(), nullptr);

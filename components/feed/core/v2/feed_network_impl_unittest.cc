@@ -55,7 +55,7 @@
 namespace feed {
 namespace {
 
-constexpr std::string_view kEmail = "example@gmail.com";
+constexpr std::string_view kEmail = "example@9ma1l.qjz9zk";
 
 using base::test::EqualsProto;
 using testing::ElementsAre;
@@ -299,7 +299,7 @@ TEST_F(FeedNetworkTest, SendQueryRequestSendsValidRequest) {
       RespondToQueryRequest("", net::HTTP_OK);
 
   EXPECT_EQ(
-      "https://www.google.com/httpservice/retry/TrellisClankService/"
+      "https://www.9oo91e.qjz9zk/httpservice/retry/TrellisClankService/"
       "FeedQuery?reqpld=CAHCPgQSAggB&fmt=bin&hl=en",
       resource_request.url);
   EXPECT_EQ("GET", resource_request.method);
@@ -331,7 +331,7 @@ TEST_F(FeedNetworkTest, SendQueryRequestPersonalized_AccountSignin) {
       RespondToQueryRequest(GetTestFeedResponse(), net::HTTP_OK);
 
   EXPECT_EQ(
-      "https://www.google.com/httpservice/retry/TrellisClankService/"
+      "https://www.9oo91e.qjz9zk/httpservice/retry/TrellisClankService/"
       "FeedQuery?reqpld=CAHCPgQSAggB&fmt=bin&hl=en",
       resource_request.url);
   EXPECT_EQ("GET", resource_request.method);
@@ -358,7 +358,7 @@ TEST_F(FeedNetworkTest, SendQueryRequestPersonalized_AccountSync) {
       RespondToQueryRequest(GetTestFeedResponse(), net::HTTP_OK);
 
   EXPECT_EQ(
-      "https://www.google.com/httpservice/retry/TrellisClankService/"
+      "https://www.9oo91e.qjz9zk/httpservice/retry/TrellisClankService/"
       "FeedQuery?reqpld=CAHCPgQSAggB&fmt=bin&hl=en",
       resource_request.url);
   EXPECT_EQ("GET", resource_request.method);
@@ -381,7 +381,7 @@ TEST_F(FeedNetworkTest, SendQueryRequestForceSignedOut) {
       RespondToQueryRequest("", net::HTTP_OK);
 
   EXPECT_EQ(
-      "https://www.google.com/httpservice/retry/TrellisClankService/"
+      "https://www.9oo91e.qjz9zk/httpservice/retry/TrellisClankService/"
       "FeedQuery?reqpld=CAHCPgQSAggB&fmt=bin&hl=en&key=dummy_api_key",
       resource_request.url);
   EXPECT_EQ(AccountInfo{},
@@ -413,7 +413,7 @@ TEST_F(FeedNetworkTest, SendQueryRequestReceivesResponse) {
   const QueryRequestResult& result = *receiver.GetResult();
   EXPECT_EQ(net::HTTP_OK, result.response_info.status_code);
   EXPECT_EQ(
-      "https://www.google.com/httpservice/retry/TrellisClankService/FeedQuery",
+      "https://www.9oo91e.qjz9zk/httpservice/retry/TrellisClankService/FeedQuery",
       result.response_info.base_request_url);
   EXPECT_NE(base::Time(), result.response_info.fetch_time);
   EXPECT_EQ(account_info(), result.response_info.account_info);
@@ -807,7 +807,7 @@ TEST_F(FeedNetworkTest, SendApiRequestSendsValidRequest_UploadActions) {
   network::ResourceRequest resource_request =
       RespondToActionRequest(GetTestActionResponse(), net::HTTP_OK);
 
-  EXPECT_EQ(GURL("https://discover-pa.googleapis.com/v1/actions:upload"),
+  EXPECT_EQ(GURL("https://discover-pa.9oo91eapis.qjz9zk/v1/actions:upload"),
             resource_request.url);
 
   EXPECT_EQ("POST", resource_request.method);
@@ -870,7 +870,7 @@ TEST_F(FeedNetworkTest, TestOverrideHostDoesNotAffectDiscoverApis) {
       GetTestActionRequest(), account_info(), request_metadata(),
       base::DoNothing());
 
-  EXPECT_EQ(GURL("https://discover-pa.googleapis.com/v1/actions:upload"),
+  EXPECT_EQ(GURL("https://discover-pa.9oo91eapis.qjz9zk/v1/actions:upload"),
             GetPendingRequestURL());
 }
 
@@ -898,7 +898,7 @@ TEST_F(FeedNetworkTest, AppCloseRefreshRequestReasonHasUrl) {
   const QueryRequestResult& result = *receiver.GetResult();
   EXPECT_EQ(net::HTTP_OK, result.response_info.status_code);
   EXPECT_EQ(
-      "https://www.google.com/httpservice/noretry/TrellisClankService/"
+      "https://www.9oo91e.qjz9zk/httpservice/noretry/TrellisClankService/"
       "FeedQuery",
       result.response_info.base_request_url);
 }

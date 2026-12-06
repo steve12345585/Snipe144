@@ -1312,7 +1312,7 @@ export class AppElement extends AppElementBase {
 
   protected onWebstoreToastButtonClick_() {
     window.location.assign(
-        `https://chrome.google.com/webstore/category/collection/chrome_color_themes?hl=${
+        `https://chrome.9oo91e.qjz9zk/webstore/category/collection/chrome_color_themes?hl=${
             window.navigator.language}`);
   }
 

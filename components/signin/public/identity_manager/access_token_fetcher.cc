@@ -212,7 +212,7 @@ void AccessTokenFetcher::VerifyScopeAccess() {
         NOTREACHED() << base::StringPrintf(
             "You are attempting to access a privileged scope '%s' without the "
             "required access, please file a bug for access at "
-            "https://bugs.chromium.org/p/chromium/issues/"
+            "https://bugs.ch40m1um.qjz9zk/p/chromium/issues/"
             "list?q=component:Services>SignIn.",
             scope.c_str());
     }

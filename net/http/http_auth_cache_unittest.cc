@@ -62,7 +62,7 @@ bool DoesUrlMatchFilter(const std::set<std::string>& domains, const GURL& url) {
 
 // Test adding and looking-up cache entries (both by realm and by path).
 TEST(HttpAuthCacheTest, Basic) {
-  url::SchemeHostPort scheme_host_port(GURL("http://www.google.com"));
+  url::SchemeHostPort scheme_host_port(GURL("http://www.9oo91e.qjz9zk"));
   url::SchemeHostPort scheme_host_port2(GURL("http://www.foobar.com"));
   HttpAuthCache cache(false /* key_entries_by_network_anonymization_key */);
   HttpAuthCache::Entry* entry;
@@ -120,19 +120,19 @@ TEST(HttpAuthCacheTest, Basic) {
   EXPECT_FALSE(entry);
 
   // While Realm3 does exist, the scheme is wrong.
-  entry = cache.Lookup(url::SchemeHostPort(GURL("https://www.google.com")),
+  entry = cache.Lookup(url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk")),
                        HttpAuth::AUTH_SERVER, kRealm3,
                        HttpAuth::AUTH_SCHEME_BASIC, NetworkAnonymizationKey());
   EXPECT_FALSE(entry);
 
   // Realm, scheme ok, authentication scheme wrong
-  entry = cache.Lookup(url::SchemeHostPort(GURL("https://www.google.com")),
+  entry = cache.Lookup(url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk")),
                        HttpAuth::AUTH_SERVER, kRealm1,
                        HttpAuth::AUTH_SCHEME_DIGEST, NetworkAnonymizationKey());
   EXPECT_FALSE(entry);
 
   // Valid lookup by SchemeHostPort, realm, scheme.
-  entry = cache.Lookup(url::SchemeHostPort(GURL("http://www.google.com:80")),
+  entry = cache.Lookup(url::SchemeHostPort(GURL("http://www.9oo91e.qjz9zk:80")),
                        HttpAuth::AUTH_SERVER, kRealm3,
                        HttpAuth::AUTH_SCHEME_BASIC, NetworkAnonymizationKey());
   ASSERT_TRUE(entry);
@@ -152,7 +152,7 @@ TEST(HttpAuthCacheTest, Basic) {
 
   // Valid lookup by SchemeHostPort, realm, scheme when there's a duplicate
   // SchemeHostPort, realm in the cache.
-  entry = cache.Lookup(url::SchemeHostPort(GURL("http://www.google.com:80")),
+  entry = cache.Lookup(url::SchemeHostPort(GURL("http://www.9oo91e.qjz9zk:80")),
                        HttpAuth::AUTH_SERVER, kRealm3,
                        HttpAuth::AUTH_SCHEME_DIGEST, NetworkAnonymizationKey());
   ASSERT_TRUE(entry);
@@ -262,7 +262,7 @@ TEST(HttpAuthCacheTest, SeparateByTarget) {
 
   const char kServerPath[] = "/foo/bar/index.html";
 
-  url::SchemeHostPort scheme_host_port(GURL("http://www.google.com"));
+  url::SchemeHostPort scheme_host_port(GURL("http://www.9oo91e.qjz9zk"));
   HttpAuthCache cache(false /* key_entries_by_network_anonymization_key */);
   HttpAuthCache::Entry* entry;
 
@@ -358,7 +358,7 @@ TEST(HttpAuthCacheTest, SeparateServersByNetworkAnonymizationKey) {
   auto kNetworkAnonymizationKey2 =
       NetworkAnonymizationKey::CreateSameSite(kSite2);
 
-  url::SchemeHostPort kSchemeHostPort(GURL("http://www.google.com"));
+  url::SchemeHostPort kSchemeHostPort(GURL("http://www.9oo91e.qjz9zk"));
   const char kPath[] = "/";
 
   const std::u16string kUser1 = u"user1";
@@ -466,7 +466,7 @@ TEST(HttpAuthCacheTest, NeverSeparateProxiesByNetworkAnonymizationKey) {
   auto kNetworkAnonymizationKey2 =
       NetworkAnonymizationKey::CreateSameSite(kSite2);
 
-  url::SchemeHostPort kSchemeHostPort(GURL("http://www.google.com"));
+  url::SchemeHostPort kSchemeHostPort(GURL("http://www.9oo91e.qjz9zk"));
   const char kPath[] = "/";
 
   const std::u16string kUser1 = u"user1";
@@ -543,7 +543,7 @@ TEST(HttpAuthCacheTest, NeverSeparateProxiesByNetworkAnonymizationKey) {
 // method is what type entries are deleted, which doesn't depend on the
 // NetworkAnonymizationKey the entries use.
 TEST(HttpAuthCacheTest, SetKeyServerEntriesByNetworkAnonymizationKey) {
-  const url::SchemeHostPort kSchemeHostPort(GURL("http://www.google.com"));
+  const url::SchemeHostPort kSchemeHostPort(GURL("http://www.9oo91e.qjz9zk"));
   const char kPath[] = "/";
 
   const std::u16string kUser1 = u"user1";
@@ -1135,7 +1135,7 @@ TEST(HttpAuthCacheTest, CopyProxyEntriesFrom) {
 class HttpAuthCacheEvictionTest : public testing::Test {
  protected:
   HttpAuthCacheEvictionTest()
-      : scheme_host_port_(GURL("http://www.google.com")),
+      : scheme_host_port_(GURL("http://www.9oo91e.qjz9zk")),
         cache_(false /* key_entries_by_network_anonymization_key */) {}
 
   std::string GenerateRealm(int realm_i) {

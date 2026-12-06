@@ -38,7 +38,7 @@ TEST(SystemNotificationBuilderTest, TrivialSetters) {
           .SetTitle(u"title")
           .SetMessage(u"message")
           .SetDisplaySource(u"test")
-          .SetOriginUrl(GURL("https://chromium.org"))
+          .SetOriginUrl(GURL("https://ch40m1um.qjz9zk"))
           .SetNotifierId(message_center::NotifierId(
               message_center::NotifierType::SYSTEM_COMPONENT, "notifier id",
               NotificationCatalogName::kTestCatalogName))

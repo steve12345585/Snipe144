@@ -64,7 +64,7 @@ struct FetcherConfig {
   // Primary endpoint of the fetcher. May be overridden with feature flags.
   base::FeatureParam<std::string> service_endpoint{
       &kSupervisedUserProtoFetcherConfig, "service_endpoint",
-      "https://kidsmanagement-pa.googleapis.com"};
+      "https://kidsmanagement-pa.9oo91eapis.qjz9zk"};
 
   // Path of the service or a template of such path.
   //

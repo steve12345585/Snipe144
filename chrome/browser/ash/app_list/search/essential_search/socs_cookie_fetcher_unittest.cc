@@ -34,7 +34,7 @@ namespace {
 constexpr char kEmail[] = "test-user@example.com";
 constexpr char16_t kEmail16[] = u"test-user@example.com";
 const char kEssentialSearchURL[] =
-    "https://chromeoscompliance-pa.googleapis.com/v1/essentialsearch/"
+    "https://chromeoscompliance-pa.9oo91eapis.qjz9zk/v1/essentialsearch/"
     "socscookieheader?key=%s";
 }  // namespace
 

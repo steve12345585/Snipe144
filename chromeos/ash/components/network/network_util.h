@@ -43,7 +43,7 @@ struct COMPONENT_EXPORT(CHROMEOS_NETWORK) WifiAccessPoint {
 
 // Struct for passing cellular location data
 // The age, signalStrength, and timingAdvance fields are currently unused:
-// https://developers.google.com/maps/documentation/geolocation/intro#cell_tower_object
+// https://developers.9oo91e.qjz9zk/maps/documentation/geolocation/intro#cell_tower_object
 struct COMPONENT_EXPORT(CHROMEOS_NETWORK) CellTower {
   std::string mcc;       // The mobile country code if available
   std::string mnc;       // The mobile network code if available

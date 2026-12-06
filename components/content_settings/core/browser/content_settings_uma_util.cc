@@ -181,7 +181,7 @@ std::string GetProviderNameForHistograms(
 
   switch (provider_type) {
     // Update the `ContentAllProviderTypes` variants in
-    // https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/metadata/content/histograms.xml
+    // https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/metadata/content/histograms.xml
     // when new providers are added.
     case ProviderType::kWebuiAllowlistProvider:
       return "WebuiAllowlistProvider";

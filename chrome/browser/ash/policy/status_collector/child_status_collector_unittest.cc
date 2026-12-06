@@ -109,7 +109,7 @@ const char kArcStatus[] = R"(
          "permissions":[ "android.permission.INTERNET" ]
       }
    ],
-   "userEmail":"xxx@google.com"
+   "userEmail":"xxx@9oo91e.qjz9zk"
 })";
 const char kDroidGuardInfo[] = "{\"droid_guard_info\":42}";
 
@@ -213,7 +213,7 @@ class ChildStatusCollectorTest : public testing::Test {
     ASSERT_TRUE(profile_manager_->SetUp());
 
     AddChildUser(
-        AccountId::FromUserEmailGaiaId("user0@gmail.com", GaiaId("123456789")));
+        AccountId::FromUserEmailGaiaId("user0@9ma1l.qjz9zk", GaiaId("123456789")));
 
     RestartStatusCollector(base::BindRepeating(&GetEmptyAndroidStatus));
 

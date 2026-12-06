@@ -55,13 +55,13 @@ IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
       PaymentAppInstallUtil::InstallPaymentAppForPaymentMethodIdentifier(
           *GetActiveWebContents(),
           service_worker_javascript_file_url,
-          /*payment_method_identifier=*/"https://play.google.com/billing",
+          /*payment_method_identifier=*/"https://play.9oo91e.qjz9zk/billing",
           PaymentAppInstallUtil::IconInstall::kWithIcon));
 
   NavigateTo("b.com", "/can_make_payment_checker.html");
   ASSERT_EQ("false", content::EvalJs(
                          GetActiveWebContents(),
-                         "canMakePayment('https://play.google.com/billing')"));
+                         "canMakePayment('https://play.9oo91e.qjz9zk/billing')"));
 }
 
 // When an app store payment method app is available in a trusted web activity,
@@ -79,7 +79,7 @@ IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
   // success}", so the |response| here has to be distinct.
   std::string response = "App store payment method app response for test.";
   test_controller()->SetTwaPackageName("com.example.app");
-  test_controller()->SetTwaPaymentApp("https://play.google.com/billing",
+  test_controller()->SetTwaPaymentApp("https://play.9oo91e.qjz9zk/billing",
                                       "{\"status\": \"" + response + "\"}");
 
 #if BUILDFLAG(IS_CHROMEOS)
@@ -93,17 +93,17 @@ IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
             content::EvalJs(
                 GetActiveWebContents(),
                 content::JsReplace(
-                    "getStatusList(['https://play.google.com/billing', $1])",
+                    "getStatusList(['https://play.9oo91e.qjz9zk/billing', $1])",
                     method_name)));
 }
 
-// https://play.google.com/billing payment method.
+// https://play.9oo91e.qjz9zk/billing payment method.
 IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest, PlayBillingPaymentMethod) {
   ScopedTestSupport scoped_test_support;
 
   std::string response = "App store payment method app response for test.";
   test_controller()->SetTwaPackageName("com.example.app");
-  test_controller()->SetTwaPaymentApp("https://play.google.com/billing",
+  test_controller()->SetTwaPaymentApp("https://play.9oo91e.qjz9zk/billing",
                                       "{\"status\": \"" + response + "\"}");
 
 #if BUILDFLAG(IS_CHROMEOS)
@@ -111,24 +111,24 @@ IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest, PlayBillingPaymentMethod) {
 #else
   std::string expected_response =
       "NotSupportedError: The payment method "
-      "\"https://play.google.com/billing\" is not supported.";
+      "\"https://play.9oo91e.qjz9zk/billing\" is not supported.";
 #endif  // BUILDFLAG(IS_CHROMEOS)
 
   NavigateTo("b.com", "/payment_handler_status.html");
   ASSERT_EQ(expected_response,
             content::EvalJs(GetActiveWebContents(),
-                            "getStatus('https://play.google.com/billing')"));
+                            "getStatus('https://play.9oo91e.qjz9zk/billing')"));
 }
 
 // Passing a promise into PaymentRequest.show() should skip browser sheet with
-// https://play.google.com/billing payment method.
+// https://play.9oo91e.qjz9zk/billing payment method.
 IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
                        ShowPromiseShouldSkipBrowserPaymentSheet) {
   ScopedTestSupport scoped_test_support;
 
   std::string response = "App store payment method app response for test.";
   test_controller()->SetTwaPackageName("com.example.app");
-  test_controller()->SetTwaPaymentApp("https://play.google.com/billing",
+  test_controller()->SetTwaPaymentApp("https://play.9oo91e.qjz9zk/billing",
                                       "{\"status\": \"" + response + "\"}");
 
 #if BUILDFLAG(IS_CHROMEOS)
@@ -136,7 +136,7 @@ IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
 #else
   std::string expected_response =
       "NotSupportedError: The payment method "
-      "\"https://play.google.com/billing\" is not supported.";
+      "\"https://play.9oo91e.qjz9zk/billing\" is not supported.";
 #endif  // BUILDFLAG(IS_CHROMEOS)
 
   NavigateTo("b.com", "/payment_handler_status.html");
@@ -144,18 +144,18 @@ IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
             content::EvalJs(
                 GetActiveWebContents(),
                 "getStatusForMethodDataWithShowPromise([{supportedMethods:"
-                "'https://play.google.com/billing'}])"));
+                "'https://play.9oo91e.qjz9zk/billing'}])"));
 }
 
 // PaymentRequest.show(Promise.resolve({})) should skip browser sheet with
-// https://play.google.com/billing payment method.
+// https://play.9oo91e.qjz9zk/billing payment method.
 IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
                        EmptyShowPromiseShouldSkipBrowserPaymentSheet) {
   ScopedTestSupport scoped_test_support;
 
   std::string response = "App store payment method app response for test.";
   test_controller()->SetTwaPackageName("com.example.app");
-  test_controller()->SetTwaPaymentApp("https://play.google.com/billing",
+  test_controller()->SetTwaPaymentApp("https://play.9oo91e.qjz9zk/billing",
                                       "{\"status\": \"" + response + "\"}");
 
 #if BUILDFLAG(IS_CHROMEOS)
@@ -163,7 +163,7 @@ IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
 #else
   std::string expected_response =
       "NotSupportedError: The payment method "
-      "\"https://play.google.com/billing\" is not supported.";
+      "\"https://play.9oo91e.qjz9zk/billing\" is not supported.";
 #endif  // BUILDFLAG(IS_CHROMEOS)
 
   NavigateTo("b.com", "/payment_handler_status.html");
@@ -171,7 +171,7 @@ IN_PROC_BROWSER_TEST_F(AndroidPaymentAppFactoryTest,
             content::EvalJs(
                 GetActiveWebContents(),
                 "getStatusForMethodDataWithEmptyShowPromise([{supportedMethods:"
-                "'https://play.google.com/billing'}])"));
+                "'https://play.9oo91e.qjz9zk/billing'}])"));
 }
 
 }  // namespace

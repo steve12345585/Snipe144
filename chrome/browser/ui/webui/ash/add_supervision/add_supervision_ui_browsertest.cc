@@ -60,7 +60,7 @@ class AddSupervisionBrowserTest : public InProcessBrowserTest {
     // FakeGaia.IssueOAuthToken().
     identity_test_env_ = std::make_unique<signin::IdentityTestEnvironment>();
     identity_test_env_->MakePrimaryAccountAvailable(
-        "example@gmail.com", signin::ConsentLevel::kSync);
+        "example@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
     // This makes the identity manager return the string "access_token" for the
     // access token.
     identity_test_env_->SetAutomaticIssueOfAccessTokens(true);

@@ -21,7 +21,7 @@ def main():
   luci_auth = os.path.join(find_depot_tools.DEPOT_TOOLS_PATH, 'luci-auth')
   proc = subprocess.run([
       luci_auth, 'token', '-scopes',
-      'https://www.googleapis.com/auth/devstorage.read_only'
+      'https://www.9oo91eapis.qjz9zk/auth/devstorage.read_only'
   ],
                         encoding='utf-8')
   return proc.returncode

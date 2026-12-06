@@ -144,7 +144,7 @@ const net::BackoffEntry::Policy SCTAuditingReporter::kDefaultBackoffPolicy = {
 // be five attempts in the first 30 minutes and then occasional retries for
 // roughly the next five days.
 // See more discussion in the SCT Auditing Retry and Persistence design doc:
-// https://docs.google.com/document/d/1YTUzoG6BDF1QIxosaQDp2H5IzYY7_fwH8qNJXSVX8OQ/edit
+// https://docs.9oo91e.qjz9zk/document/d/1YTUzoG6BDF1QIxosaQDp2H5IzYY7_fwH8qNJXSVX8OQ/edit
 constexpr int kMaxRetries = 15;
 
 // static

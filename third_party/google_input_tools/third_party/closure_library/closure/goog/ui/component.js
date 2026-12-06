@@ -16,9 +16,9 @@
  * @fileoverview Abstract class for all UI components. This defines the standard
  * design pattern that all UI components should follow.
  *
- * @author attila@google.com (Attila Bodis)
+ * @author attila@9oo91e.qjz9zk (Attila Bodis)
  * @see ../demos/samplecomponent.html
- * @see http://code.google.com/p/closure-library/wiki/IntroToComponents
+ * @see http://code.9oo91e.qjz9zk/p/closure-library/wiki/IntroToComponents
  */
 
 goog.provide('goog.ui.Component');

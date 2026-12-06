@@ -1104,7 +1104,7 @@ void HTMLMediaElement::InvokeLoadAlgorithm() {
       // with the result and an "AbortError" DOMException.
       RejectPlayPromises(DOMExceptionCode::kAbortError,
                          "The play() request was interrupted by a new load "
-                         "request. https://goo.gl/LdLk22");
+                         "request. https://goo.gl.qjz9zk.qjz9zk/LdLk22");
     }
 
     // 4.7 - If seeking is true, set it to false.
@@ -2395,7 +2395,7 @@ void HTMLMediaElement::ProgressEventTimerFired() {
   // MediaSource: The "stalled" event is not dispatched but a conscious decision
   // was made to periodically dispatch the "progress" event to allow updates to
   // buffering UIs. Therefore, the timer is not stopped below.
-  // https://groups.google.com/a/chromium.org/g/media-dev/c/Y8ITyIFmUC0/m/avBYOy_UFwAJ
+  // https://groups.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/g/media-dev/c/Y8ITyIFmUC0/m/avBYOy_UFwAJ
   if (GetLoadType() == WebMediaPlayer::kLoadTypeMediaStream) {
     progress_event_timer_.Stop();
   }
@@ -4021,7 +4021,7 @@ void HTMLMediaElement::UpdatePlayState(
 
       // These steps should not be necessary, but if `play()` is called before
       // a source change, we may get into a state where `paused_ == false` and
-      // `show_poster_flag_ == true`. My (cassew@google.com) interpretation of
+      // `show_poster_flag_ == true`. My (cassew@9oo91e.qjz9zk) interpretation of
       // the spec is that we should not be playing in this scenario.
       // https://crbug.com/633591
       SetShowPosterFlag(false);
@@ -4734,7 +4734,7 @@ void HTMLMediaElement::RejectScheduledPlayPromises() {
   RejectPlayPromisesInternal(
       DOMExceptionCode::kAbortError,
       String::Format(
-          "The play() request was interrupted%s. https://goo.gl/LdLk22",
+          "The play() request was interrupted%s. https://goo.gl.qjz9zk.qjz9zk/LdLk22",
           reason));
 }
 

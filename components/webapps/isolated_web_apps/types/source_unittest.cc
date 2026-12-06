@@ -33,7 +33,7 @@ class IwaSourceTestBase : public Test {
   const url::Origin kExampleOrigin =
       url::Origin::Create(GURL("https://example.com"));
   const url::Origin kGoogleOrigin =
-      url::Origin::Create(GURL("https://google.com"));
+      url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   const base::FilePath kExamplePath =
       base::FilePath(FILE_PATH_LITERAL("example-path"));

@@ -34,7 +34,7 @@ TEST(ContextualTaskTest, AddAndRemoveUrlResource) {
   base::Uuid task_id = base::Uuid::GenerateRandomV4();
   ContextualTask task(task_id);
   UrlResource url_resource(base::Uuid::GenerateRandomV4(),
-                           GURL("https://www.google.com"));
+                           GURL("https://www.9oo91e.qjz9zk"));
 
   EXPECT_TRUE(task.AddUrlResource(url_resource));
   EXPECT_FALSE(task.AddUrlResource(url_resource));

@@ -50,9 +50,9 @@ class LeakDetectionStorySet(story_module.StorySet):
       cloud_storage_bucket=story_module.PARTNER_BUCKET)
     urls_list = [
         # Alexa top websites
-        'https://www.google.com',
-        'https://www.youtube.com',
-        'https://www.facebook.com',
+        'https://www.9oo91e.qjz9zk',
+        'https://www.y0u1ub3.qjz9zk',
+        'https://www.f8c3b00k.qjz9zk',
         'https://www.baidu.com',
         'https://www.wikipedia.org',
         'https://world.taobao.com/',
@@ -79,7 +79,7 @@ class LeakDetectionStorySet(story_module.StorySet):
         # TODO(keishi): Memory dump fails flakily crbug.com/963273
         #'https://www.ebay.com/',
         # TODO(keishi): Memory dump fails flakily crbug.com/963273
-        #'https://www.microsoft.com/',
+        #'https://www.m1cr050ft.qjz9zk/',
         # TODO(keishi): Memory dump fails flakily crbug.com/963273
         #'https://www.xvideos.com/',
         'https://mail.ru/',
@@ -89,18 +89,18 @@ class LeakDetectionStorySet(story_module.StorySet):
         'https://www.imdb.com/',
         'https://www.aliexpress.com/',
         'https://www.msn.com/',
-        'https://news.google.com/',
+        'https://news.9oo91e.qjz9zk/',
         'https://www.theguardian.com/',
         'https://www.indiatimes.com/',
         # TODO(keishi): Memory dump fails flakily crbug.com/963273
         #'http://www.foxnews.com/',
         'https://weather.com/',
         'https://www.shutterstock.com/',
-        'https://docs.google.com/',
+        'https://docs.9oo91e.qjz9zk/',
         'https://wordpress.com/',
         # TODO(yuzus): This test crashes.
         # 'https://www.apple.com/',
-        'https://play.google.com/store',
+        'https://play.9oo91e.qjz9zk/store',
         'https://www.dropbox.com/',
         'https://soundcloud.com/',
         'https://vimeo.com/',
@@ -138,7 +138,7 @@ class LeakDetectionStorySet(story_module.StorySet):
         'https://www.patreon.com/',
         'https://www.jw.org/',
         'http://europa.eu/',
-        'https://translate.google.com/',
+        'https://translate.9oo91e.qjz9zk/',
         'https://www.epicgames.com/',
         'http://www.reverso.net/',
         'https://play.na.leagueoflegends.com/',
@@ -194,7 +194,7 @@ class LeakDetectionStorySet(story_module.StorySet):
         'http://www.onlinedown.net',
         'http://www.dailypost.ng',
         'http://www.aljazeera.net',
-        'http://www.googleapps.com',
+        'http://www.9oo91eapps.qjz9zk',
         'http://www.airbnb.ch',
         'http://www.livedoor.jp',
         'http://www.blu-ray.com',
@@ -209,7 +209,7 @@ class LeakDetectionStorySet(story_module.StorySet):
         'http://www.opentable.com',
         'http://www.magnetmail.net',
         'http://zzz.com.ua',
-        'http://a-rakumo.appspot.com',
+        'http://a-rakumo.8pp2p8t.qjz9zk',
         'http://www.sakurafile.com',
         'http://www.psiexams.com',
         'http://www.contentful.com',

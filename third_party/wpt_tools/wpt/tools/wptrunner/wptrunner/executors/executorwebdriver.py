@@ -600,7 +600,7 @@ class WebDriverSendKeysProtocolPart(SendKeysProtocolPart):
         try:
             return element.send_keys(keys)
         except webdriver_error.UnknownErrorException as e:
-            # workaround https://bugs.chromium.org/p/chromedriver/issues/detail?id=1999
+            # workaround https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1999
             if (e.http_status != 500 or
                 e.status_code != "unknown error"):
                 raise

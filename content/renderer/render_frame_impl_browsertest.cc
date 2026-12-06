@@ -87,7 +87,7 @@ constexpr int32_t kSubframeWidgetRouteId = 21;
 const char kParentFrameHTML[] = "Parent frame <iframe name='frame'></iframe>";
 const char kSimpleScriptHtml[] = "<script>var x = 1;</script>";
 
-const char kAutoplayTestOrigin[] = "https://www.google.com";
+const char kAutoplayTestOrigin[] = "https://www.9oo91e.qjz9zk";
 
 }  // namespace
 

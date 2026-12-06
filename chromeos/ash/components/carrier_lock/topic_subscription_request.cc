@@ -34,7 +34,7 @@ namespace {
 const char kTopicSubscriptionRequestContentType[] =
     "application/x-www-form-urlencoded";
 const char kFcmRegistrationUrl[] =
-    "https://android.clients.google.com/c2dm/register3";
+    "https://android.clients.9oo91e.qjz9zk/c2dm/register3";
 
 // Request constants.
 const char kAppKey[] = "app";
@@ -152,7 +152,7 @@ void TopicSubscriptionRequest::Start() {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-                email: "cros-cellular-core@google.com"
+                email: "cros-cellular-core@9oo91e.qjz9zk"
             }
           }
           user_data {

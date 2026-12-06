@@ -72,7 +72,7 @@ void CheckOnUpdateUrls(const GURL& url, const blink::StorageKey& key) {
   //
   // Consider adding a DHCECK here once the last of those conditions is
   // resolved. See
-  // https://chromium-review.googlesource.com/c/chromium/src/+/4378900/4.
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/4378900/4.
 #endif
 }
 

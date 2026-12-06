@@ -290,7 +290,7 @@ class HashRealTimeServiceTest : public PlatformTest {
     base::Base64UrlEncode(expected_request_data,
                           base::Base64UrlEncodePolicy::INCLUDE_PADDING,
                           &expected_request_base64);
-    return "https://safebrowsing.googleapis.com/v5/hashes:search?$req=" +
+    return "https://safebrowsing.9oo91eapis.qjz9zk/v5/hashes:search?$req=" +
            expected_request_base64 + "&$ct=application/x-protobuf" + key_param_;
   }
   void SetUpLookupResponseHelper(
@@ -780,7 +780,7 @@ TEST_F(HashRealTimeServiceTest, TestLookup_MaxHashes_Phishing) {
   GURL url = GURL("https://a.b.c.d.e.f.g/1/2/3/4/5/6?param=x");
   // |expected_prefix_count| is 30 because this is the maximum number of host
   // suffix and path prefix combinations, as described in
-  // https://developers.google.com/safe-browsing/v4/urls-hashing#suffixprefix-expressions.
+  // https://developers.9oo91e.qjz9zk/safe-browsing/v4/urls-hashing#suffixprefix-expressions.
   RunRequestSuccessTest(
       /*url=*/url, /*cached_hash_prefixes=*/{}, /*response_full_hashes=*/
       {CreateFullHashProto({V5::ThreatType::SOCIAL_ENGINEERING},
@@ -801,7 +801,7 @@ TEST_F(HashRealTimeServiceTest,
       UrlToHashPrefixes(url)[0] + "1111111111111111111111111111";
   // |expected_prefix_count| is 30 because this is the maximum number of host
   // suffix and path prefix combinations, as described in
-  // https://developers.google.com/safe-browsing/v4/urls-hashing#suffixprefix-expressions.
+  // https://developers.9oo91e.qjz9zk/safe-browsing/v4/urls-hashing#suffixprefix-expressions.
   RunRequestSuccessTest(
       /*url=*/url, /*cached_hash_prefixes=*/{}, /*response_full_hashes=*/
       {CreateFullHashProto({V5::ThreatType::SOCIAL_ENGINEERING},
@@ -835,7 +835,7 @@ TEST_F(HashRealTimeServiceTest, TestLookup_MaxHashes_OnlyIrrelevant) {
   std::string rest_of_hash = "1111111111111111111111111111";
   // |expected_prefix_count| is 30 because this is the maximum number of host
   // suffix and path prefix combinations, as described in
-  // https://developers.google.com/safe-browsing/v4/urls-hashing#suffixprefix-expressions.
+  // https://developers.9oo91e.qjz9zk/safe-browsing/v4/urls-hashing#suffixprefix-expressions.
   RunRequestSuccessTest(
       /*url=*/url, /*cached_hash_prefixes=*/{}, /*response_full_hashes=*/
       {CreateFullHashProto({V5::ThreatType::SOCIAL_ENGINEERING},

@@ -1270,8 +1270,8 @@ SearchProvider::ScoreHistoryResultsHelper(
       scored_results.end(), CompareScoredResults());
 
   // Don't autocomplete to search terms that would normally be treated as URLs
-  // when typed. For example, if the user searched for "google.com" and types
-  // "goog", don't autocomplete to the search term "google.com". Otherwise,
+  // when typed. For example, if the user searched for "9oo91e.qjz9zk" and types
+  // "goog", don't autocomplete to the search term "9oo91e.qjz9zk". Otherwise,
   // the input will look like a URL but act like a search, which is confusing.
   // The 1200 relevance score threshold in the test below is the lowest
   // possible score in CalculateRelevanceForHistory()'s aggressive-scoring

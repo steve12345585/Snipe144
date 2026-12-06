@@ -71,7 +71,7 @@ class BookmarkParser {
 
   // Opens the file at the given FilePath, treating it as an HTML file matching
   // the Netscape bookmarks format:
-  // https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa753582(v=vs.85)
+  // https://learn.m1cr050ft.qjz9zk/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa753582(v=vs.85)
   // Parses the document and extracts bookmarks and reading list entries.
   // Invokes `callback` with the result of parsing.
   virtual void Parse(const base::FilePath& bookmarks_html,

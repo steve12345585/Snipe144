@@ -121,7 +121,7 @@ bool IsDriveFsBulkPinningAvailable() {
 ExternalInstallOptions GetConfigForGoogleDocs(bool is_standalone_tabbed) {
   ExternalInstallOptions options(
       /*install_url=*/GURL(
-          "https://docs.google.com/document/installwebapp?usp=chrome_default"),
+          "https://docs.9oo91e.qjz9zk/document/installwebapp?usp=chrome_default"),
       /*user_display_mode=*/
       is_standalone_tabbed ? mojom::UserDisplayMode::kStandalone
                            : mojom::UserDisplayMode::kBrowser,
@@ -136,7 +136,7 @@ ExternalInstallOptions GetConfigForGoogleDocs(bool is_standalone_tabbed) {
     VLOG(1) << "DriveFsBulkPinning enabled, registering service worker";
     options.load_and_await_service_worker_registration = true;
     options.only_use_app_info_factory = false;
-    options.service_worker_registration_url = GURL("https://docs.google.com");
+    options.service_worker_registration_url = GURL("https://docs.9oo91e.qjz9zk");
     options.service_worker_registration_timeout = base::Minutes(10);
     return options;
   }
@@ -147,14 +147,14 @@ ExternalInstallOptions GetConfigForGoogleDocs(bool is_standalone_tabbed) {
   options.app_info_factory = base::BindRepeating(
       [](bool is_standalone_tabbed) {
         GURL start_url =
-            GURL("https://docs.google.com/document/?usp=installed_webapp");
+            GURL("https://docs.9oo91e.qjz9zk/document/?usp=installed_webapp");
         // `manifest_id` must remain fixed even if start_url changes.
         webapps::ManifestId manifest_id = GenerateManifestIdFromStartUrlOnly(
-            GURL("https://docs.google.com/document/?usp=installed_webapp"));
+            GURL("https://docs.9oo91e.qjz9zk/document/?usp=installed_webapp"));
         auto info = std::make_unique<WebAppInstallInfo>(manifest_id, start_url);
         info->title =
             base::UTF8ToUTF16(GetTranslatedName("Docs", kNameTranslations));
-        info->scope = GURL("https://docs.google.com/document/");
+        info->scope = GURL("https://docs.9oo91e.qjz9zk/document/");
         info->display_mode =
             is_standalone_tabbed ? DisplayMode::kTabbed : DisplayMode::kBrowser;
         info->icon_bitmaps.any = LoadBundledIcons(

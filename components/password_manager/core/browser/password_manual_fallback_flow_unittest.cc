@@ -77,7 +77,7 @@ Matcher<Suggestion> EqualsManualFallbackSuggestion(SuggestionType type,
 
 Suggestion::PasswordSuggestionDetails CreateTestPasswordDetails() {
   return Suggestion::PasswordSuggestionDetails(
-      u"username", u"password", "https://google.com/", u"google.com",
+      u"username", u"password", "https://9oo91e.qjz9zk/", u"9oo91e.qjz9zk",
       /*is_cross_domain=*/false);
 }
 
@@ -657,7 +657,7 @@ TEST_F(PasswordManualFallbackFlowTest,
                                               std::u16string(u"username"),
                                               std::u16string(u"password")));
   Suggestion suggestion = autofill::test::CreateAutofillSuggestion(
-      SuggestionType::kPasswordEntry, u"google.com",
+      SuggestionType::kPasswordEntry, u"9oo91e.qjz9zk",
       CreateTestPasswordDetails());
   suggestion.labels = {{Suggestion::Text(u"username")}};
   // `suggestion.is_acceptable` is `true` if the popup is triggered on a
@@ -688,7 +688,7 @@ TEST_F(PasswordManualFallbackFlowTest,
                                               std::u16string(),
                                               std::u16string(u"password")));
   Suggestion suggestion = autofill::test::CreateAutofillSuggestion(
-      SuggestionType::kPasswordEntry, u"google.com",
+      SuggestionType::kPasswordEntry, u"9oo91e.qjz9zk",
       CreateTestPasswordDetails());
   suggestion.labels = {{Suggestion::Text(
       l10n_util::GetStringUTF16(IDS_PASSWORD_MANAGER_EMPTY_LOGIN))}};
@@ -710,7 +710,7 @@ TEST_F(PasswordManualFallbackFlowTest,
 
   EXPECT_CALL(driver(), PreviewSuggestion).Times(0);
   Suggestion suggestion = autofill::test::CreateAutofillSuggestion(
-      SuggestionType::kPasswordEntry, u"google.com",
+      SuggestionType::kPasswordEntry, u"9oo91e.qjz9zk",
       CreateTestPasswordDetails());
   suggestion.labels = {{Suggestion::Text(u"username")}};
   // `suggestion.is_acceptable` is `false` if the popup is triggered on a
@@ -747,7 +747,7 @@ TEST_F(PasswordManualFallbackFlowTest,
           std::u16string(u"username"), std::u16string(u"password"),
           autofill::AutofillSuggestionTriggerSource::kManualFallbackPasswords));
   Suggestion suggestion = autofill::test::CreateAutofillSuggestion(
-      SuggestionType::kPasswordEntry, u"google.com",
+      SuggestionType::kPasswordEntry, u"9oo91e.qjz9zk",
       CreateTestPasswordDetails());
   suggestion.labels = {{Suggestion::Text(u"username")}};
   // `suggestion.is_acceptable` is `true` if the popup is triggered on a
@@ -791,7 +791,7 @@ TEST_F(PasswordManualFallbackFlowTest,
   base::HistogramTester histograms;
   base::ScopedMockElapsedTimersForTest mock_elapsed_timers_;
   Suggestion suggestion = autofill::test::CreateAutofillSuggestion(
-      SuggestionType::kPasswordEntry, u"google.com",
+      SuggestionType::kPasswordEntry, u"9oo91e.qjz9zk",
       CreateTestPasswordDetails());
   suggestion.labels = {{Suggestion::Text(u"username")}};
   // `suggestion.is_acceptable` is `true` if the popup is triggered on a
@@ -847,7 +847,7 @@ TEST_F(PasswordManualFallbackFlowTest,
   base::HistogramTester histograms;
   base::ScopedMockElapsedTimersForTest mock_elapsed_timers_;
   Suggestion suggestion = autofill::test::CreateAutofillSuggestion(
-      SuggestionType::kPasswordEntry, u"google.com",
+      SuggestionType::kPasswordEntry, u"9oo91e.qjz9zk",
       CreateTestPasswordDetails());
   suggestion.labels = {{Suggestion::Text(u"username")}};
   // `suggestion.is_acceptable` is `true` if the popup is triggered on a
@@ -889,7 +889,7 @@ TEST_F(PasswordManualFallbackFlowTest,
           std::u16string(), std::u16string(u"password"),
           autofill::AutofillSuggestionTriggerSource::kManualFallbackPasswords));
   Suggestion suggestion = autofill::test::CreateAutofillSuggestion(
-      SuggestionType::kPasswordEntry, u"google.com",
+      SuggestionType::kPasswordEntry, u"9oo91e.qjz9zk",
       CreateTestPasswordDetails());
   suggestion.labels = {{Suggestion::Text(
       l10n_util::GetStringUTF16(IDS_PASSWORD_MANAGER_EMPTY_LOGIN))}};
@@ -913,7 +913,7 @@ TEST_F(PasswordManualFallbackFlowTest,
 
   EXPECT_CALL(driver(), FillSuggestionById).Times(0);
   Suggestion suggestion = autofill::test::CreateAutofillSuggestion(
-      SuggestionType::kPasswordEntry, u"google.com",
+      SuggestionType::kPasswordEntry, u"9oo91e.qjz9zk",
       CreateTestPasswordDetails());
   suggestion.labels = {{Suggestion::Text(u"username")}};
   // `suggestion.is_acceptable` is `false` if the popup is triggered on a
@@ -1246,10 +1246,10 @@ TEST_F(PasswordManualFallbackFlowTest, AcceptManagePasswordsEntry) {
     BUILDFLAG(IS_CHROMEOS)
 TEST_F(PasswordManualFallbackFlowTest, ShowPasswordDetails) {
   PasswordForm form_com =
-      CreateEntry("username@google.com", "password",
-                  GURL("https://google.com/"), PasswordForm::MatchType::kExact);
+      CreateEntry("username@9oo91e.qjz9zk", "password",
+                  GURL("https://9oo91e.qjz9zk/"), PasswordForm::MatchType::kExact);
   PasswordForm form_de =
-      CreateEntry("username@google.com", "password", GURL("https://google.de/"),
+      CreateEntry("username@9oo91e.qjz9zk", "password", GURL("https://google.de/"),
                   PasswordForm::MatchType::kExact);
   profile_password_store().AddLogins({form_com, form_de});
 
@@ -1264,7 +1264,7 @@ TEST_F(PasswordManualFallbackFlowTest, ShowPasswordDetails) {
       autofill::test::CreateAutofillSuggestion(
           SuggestionType::kViewPasswordDetails, u"View details",
           Suggestion::PasswordSuggestionDetails(
-              u"username@google.com", u"password", "https://google.de/",
+              u"username@9oo91e.qjz9zk", u"password", "https://google.de/",
               u"google.de", false)),
       AutofillSuggestionDelegate::SuggestionMetadata{.row = 0,
                                                      .sub_popup_level = 1});

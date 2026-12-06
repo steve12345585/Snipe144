@@ -34,7 +34,7 @@
 namespace nt {
 
 // Windows registry maximum lengths (in chars).  Not including null char.
-// https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry-element-size-limits
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/sysinfo/registry-element-size-limits
 constexpr size_t g_kRegMaxPathLen = 255;
 constexpr size_t g_kRegMaxValueName = 16383;
 

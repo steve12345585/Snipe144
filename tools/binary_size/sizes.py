@@ -510,7 +510,7 @@ def main():
         status = result_types.FAIL
 
       # Source comes from:
-      # infra/go/src/go.chromium.org/luci/resultdb/sink/proto/v1/test_result.proto
+      # infra/go/src/go.ch40m1um.qjz9zk/luci/resultdb/sink/proto/v1/test_result.proto
       struct_test_dict = {
           'coarseName': None,  # Not used for single tests.
           'fineName': None,  # Not used for single tests.

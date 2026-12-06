@@ -59,14 +59,14 @@ TEST_P(IntentPickerTabHelperTest, ShowOrHideIcon) {
 }
 
 TEST_P(IntentPickerTabHelperTest, ShowIconForApps) {
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
   helper()->MaybeShowIconForApps(CreateTestAppList());
 
   ASSERT_TRUE(helper()->should_show_icon());
 }
 
 TEST_P(IntentPickerTabHelperTest, ShowIconForApps_ExpandedChip) {
-  const GURL kTestUrl = GURL("https://www.google.com");
+  const GURL kTestUrl = GURL("https://www.9oo91e.qjz9zk");
 
   NavigateAndCommit(kTestUrl);
   helper()->MaybeShowIconForApps(CreateTestAppList());
@@ -75,7 +75,7 @@ TEST_P(IntentPickerTabHelperTest, ShowIconForApps_ExpandedChip) {
 }
 
 TEST_P(IntentPickerTabHelperTest, ShowIconForApps_CollapsedChip) {
-  const GURL kTestUrl = GURL("https://www.google.com");
+  const GURL kTestUrl = GURL("https://www.9oo91e.qjz9zk");
 
   // Simulate having seen the chip for this URL several times before, so that it
   // appears collapsed.
@@ -92,7 +92,7 @@ TEST_P(IntentPickerTabHelperTest, ShowIconForApps_CollapsedChip) {
 }
 
 TEST_P(IntentPickerTabHelperTest, ShowIntentIcon_ResetsExpandedState) {
-  const GURL kTestUrl = GURL("https://www.google.com");
+  const GURL kTestUrl = GURL("https://www.9oo91e.qjz9zk");
 
   NavigateAndCommit(kTestUrl);
   helper()->MaybeShowIconForApps(CreateTestAppList());
@@ -110,7 +110,7 @@ TEST_P(IntentPickerTabHelperTest, ShowIntentIcon_ResetsExpandedState) {
 TEST_P(IntentPickerTabHelperTest, LinkCapturing_EntryPointShown) {
   base::HistogramTester histogram_tester;
 
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
 
   // Create empty app list which ensures the intent picker icon is hidden.
   helper()->MaybeShowIconForApps({});
@@ -204,7 +204,7 @@ TEST_P(IntentPickerTabHelperTest, LinkCapturing_EntryPointShown) {
 TEST_P(IntentPickerTabHelperTest, IconShownMetricsTriggered) {
   base::HistogramTester histogram_tester;
 
-  NavigateAndCommit(GURL("https://www.google.com"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
 
   // Create empty app list which ensures the intent picker icon is hidden.
   helper()->MaybeShowIconForApps({});

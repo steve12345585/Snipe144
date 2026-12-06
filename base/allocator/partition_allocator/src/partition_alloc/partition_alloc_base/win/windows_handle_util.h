@@ -20,7 +20,7 @@ inline bool IsPseudoHandle(HANDLE h) {
   //
   // Cast through uintptr_t and then signed int to make the truncation to 32
   // bits explicit. Handles are size of-pointer but are always 32-bit values.
-  // https://msdn.microsoft.com/en-us/library/aa384203(VS.85).aspx says: 64-bit
+  // https://msdn.m1cr050ft.qjz9zk/en-us/library/aa384203(VS.85).aspx says: 64-bit
   // versions of Windows use 32-bit handles for interoperability.
   static constexpr int kMinimumKnownPseudoHandleValue = -12;
   const auto value = static_cast<int32_t>(reinterpret_cast<uintptr_t>(h));

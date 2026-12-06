@@ -148,7 +148,7 @@ class DisallowedHardware : public BehaviourProvider {
   }
   std::vector<std::pair<std::u16string, GURL>> GetLinks() const override {
     return {{l10n_util::GetStringUTF16(IDS_LEARN_MORE),
-             GURL("https://support.google.com/"
+             GURL("https://support.9oo91e.qjz9zk/"
                   "chromebook?p=steam_on_chromebook")}};
   }
 };
@@ -173,7 +173,7 @@ class DisallowedPrimary : public BehaviourProvider {
   std::vector<std::pair<std::u16string, GURL>> GetLinks() const override {
     // TODO(b/256699588): Replace this with a p-link.
     return {{l10n_util::GetStringUTF16(IDS_LEARN_MORE),
-             GURL("https://support.google.com/chromebook/answer/6088201")}};
+             GURL("https://support.9oo91e.qjz9zk/chromebook/answer/6088201")}};
   }
 };
 
@@ -183,7 +183,7 @@ class DisallowedChild : public BehaviourProvider {
   }
   std::vector<std::pair<std::u16string, GURL>> GetLinks() const override {
     return {{l10n_util::GetStringUTF16(IDS_LEARN_MORE),
-             GURL("https://support.google.com/"
+             GURL("https://support.9oo91e.qjz9zk/"
                   "chromebook?p=steam_on_chromebook")}};
   }
 };

@@ -35,7 +35,7 @@ class ToughCanvasPage(rendering_story.RenderingStory):
 class MicrosoftFirefliesPage(ToughCanvasPage):
   BASE_NAME = 'microsoft_fireflies'
   # pylint: disable=line-too-long
-  URL = 'http://ie.microsoft.com/testdrive/Performance/Fireflies/Default.html'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/Performance/Fireflies/Default.html'
 
 class RunwayPage(ToughCanvasPage):
   BASE_NAME = 'runway'
@@ -47,13 +47,13 @@ class RunwayPage(ToughCanvasPage):
 class MicrosoftFishIETankPage(ToughCanvasPage):
   BASE_NAME = 'microsoft_fish_ie_tank'
   # pylint: disable=line-too-long
-  URL = 'http://ie.microsoft.com/testdrive/Performance/FishIETank/Default.html'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/Performance/FishIETank/Default.html'
 
 
 class MicrosoftSpeedReadingPage(ToughCanvasPage):
   BASE_NAME = 'microsoft_speed_reading'
   # pylint: disable=line-too-long
-  URL = 'http://ie.microsoft.com/testdrive/Performance/SpeedReading/Default.html'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/Performance/SpeedReading/Default.html'
 
 
 class Kevs3DPage(ToughCanvasPage):
@@ -109,29 +109,29 @@ class HakimPage(ToughCanvasPage):
 
 class MicrosoftSnowPage(ToughCanvasPage):
   BASE_NAME = 'microsoft_snow'
-  URL = 'http://ie.microsoft.com/testdrive/Performance/LetItSnow/'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/Performance/LetItSnow/'
 
 
 class MicrosoftWorkerFountainsPage(ToughCanvasPage):
   BASE_NAME = 'microsoft_worker_fountains'
   # pylint: disable=line-too-long
-  URL = 'http://ie.microsoft.com/testdrive/Graphics/WorkerFountains/Default.html'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/Graphics/WorkerFountains/Default.html'
 
 
 class MicrosoftTweetMapPage(ToughCanvasPage):
   BASE_NAME = 'microsoft_tweet_map'
-  URL = 'http://ie.microsoft.com/testdrive/Graphics/TweetMap/Default.html'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/Graphics/TweetMap/Default.html'
 
 
 class MicrosoftVideoCityPage(ToughCanvasPage):
   BASE_NAME = 'microsoft_video_city'
-  URL = 'http://ie.microsoft.com/testdrive/Graphics/VideoCity/Default.html'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/Graphics/VideoCity/Default.html'
 
 
 class MicrosoftAsteroidBeltPage(ToughCanvasPage):
   BASE_NAME = 'microsoft_asteroid_belt'
   # pylint: disable=line-too-long
-  URL = 'http://ie.microsoft.com/testdrive/Performance/AsteroidBelt/Default.html'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/Performance/AsteroidBelt/Default.html'
 
 
 class SmashCatPage(ToughCanvasPage):

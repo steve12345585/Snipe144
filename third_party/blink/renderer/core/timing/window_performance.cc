@@ -320,7 +320,7 @@ MemoryInfo* WindowPerformance::memory(ScriptState* script_state) const {
   // The performance.memory() API has been improved so that we report precise
   // values when the process is locked to a site. The intent (which changed
   // course over time about what changes would be implemented) can be found at
-  // https://groups.google.com/a/chromium.org/forum/#!topic/blink-dev/no00RdMnGio,
+  // https://groups.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/forum/#!topic/blink-dev/no00RdMnGio,
   // and the relevant bug is https://crbug.com/807651.
   const bool is_locked_to_site = Platform::Current()->IsLockedToSite();
   auto* memory_info = MakeGarbageCollected<MemoryInfo>(
@@ -1175,7 +1175,7 @@ void WindowPerformance::ReportFirstInputTiming(
   // First Input
   //
   // See also ./First_input_state_machine.md
-  // (https://chromium.googlesource.com/chromium/src/+/main/third_party/blink/renderer/core/timing/First_input_state_machine.md)
+  // (https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/third_party/blink/renderer/core/timing/First_input_state_machine.md)
   // to understand the logics below.
   if (!first_input_timing_) {
     if (event_timing_entry->name() == event_type_names::kPointerdown) {

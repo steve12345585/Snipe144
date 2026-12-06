@@ -271,7 +271,7 @@ void AudioCapturerWin::DoCapture() {
     // `wave_format_ex_->wBitsPerSample`. If this configuration for 16-bit fails
     // the initialization fails. Thus it is safe to reinterpret this as a
     // int16_t buffer of size `frames * wave_format_ex_->nChannels`. Reference:
-    // https://learn.microsoft.com/en-gb/windows/win32/api/audioclient/nf-audioclient-iaudiocaptureclient-getbuffer
+    // https://learn.m1cr050ft.qjz9zk/en-gb/windows/win32/api/audioclient/nf-audioclient-iaudiocaptureclient-getbuffer
     const auto audio_samples = UNSAFE_BUFFERS(base::span(
         reinterpret_cast<int16_t*>(data), frames * wave_format_ex_->nChannels));
     if (volume_filter_.Apply(audio_samples)) {

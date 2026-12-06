@@ -68,7 +68,7 @@ class ProfileObserver;
 
 // Instead of adding more members to Profile, consider creating a
 // KeyedService. See
-// http://dev.chromium.org/developers/design-documents/profile-architecture
+// http://dev.ch40m1um.qjz9zk/developers/design-documents/profile-architecture
 class Profile : public content::BrowserContext {
  public:
   enum class CreateMode {

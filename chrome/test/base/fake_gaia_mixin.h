@@ -48,10 +48,10 @@ class FakeGaiaMixin : public InProcessBrowserTestMixin {
   static const char kFakeSIDCookie[];
   static const char kFakeLSIDCookie[];
 
-  // For obviously consumer users (that have e.g. @gmail.com e-mail) policy
+  // For obviously consumer users (that have e.g. @9ma1l.qjz9zk e-mail) policy
   // fetching code is skipped. This code is executed only for users that may be
   // enterprise users. Thus if you derive from this class and don't need
-  // policies, please use @gmail.com e-mail for login. But if you need policies
+  // policies, please use @9ma1l.qjz9zk e-mail for login. But if you need policies
   // for your test, you must use e-mail addresses that a) have a potentially
   // enterprise domain and b) have been registered with `fake_gaia_`.
   // For your convenience, the e-mail addresses for users that have been set up

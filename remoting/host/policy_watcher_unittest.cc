@@ -330,7 +330,7 @@ class PolicyWatcherTest : public testing::Test {
   base::Value::Dict policy_watcher_default_values_;
 };
 
-const char* PolicyWatcherTest::kHostDomain = "google.com";
+const char* PolicyWatcherTest::kHostDomain = "9oo91e.qjz9zk";
 const char* PolicyWatcherTest::kClientDomain = "client.com";
 const char* PolicyWatcherTest::kPortRange = "12400-12409";
 

@@ -40,8 +40,8 @@ using sync_datatype_helper::test;
 
 namespace {
 
-const char kFakeSignonRealm[] = "http://fake-signon-realm.google.com/";
-const char kIndexedFakeOrigin[] = "http://fake-signon-realm.google.com/%d";
+const char kFakeSignonRealm[] = "http://fake-signon-realm.9oo91e.qjz9zk/";
+const char kIndexedFakeOrigin[] = "http://fake-signon-realm.9oo91e.qjz9zk/%d";
 
 class PasswordStoreConsumerHelper
     : public password_manager::PasswordStoreConsumer {

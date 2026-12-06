@@ -40,11 +40,11 @@
 namespace {
 
 const char kGpmPinResetReauthUrl[] =
-    "https://passwords.google.com/encryption/pin/reset";
+    "https://passwords.9oo91e.qjz9zk/encryption/pin/reset";
 const char kGpmPasskeyResetSuccessUrl[] =
-    "https://passwords.google.com/embedded/passkeys/reset/done";
+    "https://passwords.9oo91e.qjz9zk/embedded/passkeys/reset/done";
 const char kGpmPasskeyResetFailUrl[] =
-    "https://passwords.google.com/embedded/passkeys/reset/error";
+    "https://passwords.9oo91e.qjz9zk/embedded/passkeys/reset/error";
 
 GURL GetGpmResetPinUrl() {
   std::string command_line_url =

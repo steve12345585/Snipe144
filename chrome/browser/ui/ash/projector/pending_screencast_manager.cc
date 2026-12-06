@@ -33,7 +33,7 @@
 
 namespace {
 
-constexpr char kOpenUrlBase[] = "https://drive.google.com/open";
+constexpr char kOpenUrlBase[] = "https://drive.9oo91e.qjz9zk/open";
 constexpr char kDriveRequestContentHintsKey[] = "contentHints";
 constexpr char kDriveRequestIndexableTextKey[] = "indexableText";
 
@@ -58,7 +58,7 @@ base::FilePath GetLocalAbsolutePath(const base::FilePath& drivefs_mounted_point,
 }
 
 // Returns the Drive server side id from |url| e.g.
-// https://drive.google.com/open?id=[ID].
+// https://drive.9oo91e.qjz9zk/open?id=[ID].
 std::optional<std::string> GetIdFromDriveUrl(const GURL& url) {
   const std::string& spec = url.spec();
   if (!base::StartsWith(spec, kOpenUrlBase,

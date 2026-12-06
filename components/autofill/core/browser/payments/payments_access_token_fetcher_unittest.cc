@@ -31,7 +31,7 @@ class PaymentsAccessTokenFetcherTest
   void SetUp() override {
     identity_test_env_.identity_manager()->AddDiagnosticsObserver(this);
     identity_test_env_.MakePrimaryAccountAvailable(
-        "example@gmail.com", signin::ConsentLevel::kSignin);
+        "example@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     token_fetcher_ = std::make_unique<PaymentsAccessTokenFetcher>(
         *identity_test_env_.identity_manager());
   }

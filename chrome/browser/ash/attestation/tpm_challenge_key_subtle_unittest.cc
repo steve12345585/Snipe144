@@ -53,7 +53,7 @@ namespace ash {
 namespace attestation {
 namespace {
 
-constexpr char kTestUserEmail[] = "test@google.com";
+constexpr char kTestUserEmail[] = "test@9oo91e.qjz9zk";
 constexpr GaiaId::Literal kTestUserGaiaId("test_gaia_id");
 constexpr char kEmptyKeyName[] = "";
 constexpr char kNonDefaultKeyName[] = "key_name_123";

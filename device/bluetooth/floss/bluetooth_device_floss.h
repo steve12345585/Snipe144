@@ -338,7 +338,7 @@ class DEVICE_BLUETOOTH_EXPORT BluetoothDeviceFloss
   // Similar to is_acl_connected_ but contains the full connection state
   // (including encryption). This is updated when |SetConnectionState| is called
   // or when |SetIsConnected| is called.
-  // (https://android.googlesource.com/platform/system/bt/+/refs/heads/android10-c2f2-release/btif/src/btif_dm.cc#737),
+  // (https://android.9oo91esource.qjz9zk/platform/system/bt/+/refs/heads/android10-c2f2-release/btif/src/btif_dm.cc#737),
   // This is used for determining if the device is paired.
   uint32_t connection_state_ = 0;
 

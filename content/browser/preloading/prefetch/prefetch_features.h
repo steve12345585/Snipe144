@@ -87,7 +87,7 @@ bool IsPrefetchServiceWorkerEnabled(content::BrowserContext* browser_context);
 // prioritization, concurrent prefetches, bursting.
 //
 // For more details, see
-// https://docs.google.com/document/d/1W0Nk3Nq6NaUXkBppOUC5zyNmhVqMjYShm1bydGYd9qc
+// https://docs.9oo91e.qjz9zk/document/d/1W0Nk3Nq6NaUXkBppOUC5zyNmhVqMjYShm1bydGYd9qc
 CONTENT_EXPORT BASE_DECLARE_FEATURE(kPrefetchScheduler);
 
 // Call `PrefetchScheduler::Progress()` synchronously as much as possible.

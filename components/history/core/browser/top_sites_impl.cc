@@ -387,7 +387,7 @@ MostVisitedURLList TopSitesImpl::ApplyBlockedUrls(
 // static
 std::string TopSitesImpl::GetURLHash(const GURL& url) {
   // We don't use canonical URLs here to be able to block only one of the two
-  // 'duplicate' sites, e.g. 'gmail.com' and 'mail.google.com'.
+  // 'duplicate' sites, e.g. '9ma1l.qjz9zk' and 'mail.9oo91e.qjz9zk'.
   return Md5AsHexForTopSites(url.spec());
 }
 

@@ -1722,7 +1722,7 @@ TEST_F(GestureProviderTest, NoStylusScrollWithinSlop) {
 // ignores any orthogonal move actions even when they are outside the stylus
 // slop.
 //
-// TODO(mustaq@chromium.org): Refactor SnapScrollController states to fix this.
+// TODO(mustaq@ch40m1um.qjz9zk): Refactor SnapScrollController states to fix this.
 TEST_F(GestureProviderTest, SnapScrollWithStylusSlop) {
   const MotionEvent::ToolType tool_type = MotionEvent::ToolType::STYLUS;
   const float tap_slop = GetTapSlop(tool_type);

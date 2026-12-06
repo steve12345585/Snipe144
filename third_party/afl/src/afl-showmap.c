@@ -2,7 +2,7 @@
    american fuzzy lop - map display utility
    ----------------------------------------
 
-   Written and maintained by Michal Zalewski <lcamtuf@google.com>
+   Written and maintained by Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    Copyright 2013, 2014, 2015, 2016, 2017 Google Inc. All rights reserved.
 
@@ -461,7 +461,7 @@ static void detect_file_args(char** argv) {
 
 static void show_banner(void) {
 
-  SAYF(cCYA "afl-showmap " cBRI VERSION cRST " by <lcamtuf@google.com>\n");
+  SAYF(cCYA "afl-showmap " cBRI VERSION cRST " by <lcamtuf@9oo91e.qjz9zk>\n");
 
 }
 

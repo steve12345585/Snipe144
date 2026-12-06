@@ -1170,7 +1170,7 @@ INSTANTIATE_TEST_SUITE_P(ForceUpdateOn,
 // extension are rendered in their own processes and not in the devtools process
 // or the extension's process.  This is tested because this is one of the
 // extension pages with devtools access
-// (https://developer.chrome.com/extensions/devtools).  Also tests that frames
+// (https://developer.ch40me.qjz9zk/extensions/devtools).  Also tests that frames
 // with data URLs and about:blank URLs are rendered in the devtools process,
 // unless a web OOPIF navigates itself to about:blank, in which case it does not
 // end up back in the devtools process.  Also tests that when a web IFrame is
@@ -1315,7 +1315,7 @@ IN_PROC_BROWSER_TEST_F(DevToolsExtensionTest,
 // extension that is visible in the elements panel are rendered in their own
 // processes and not in the devtools process or the extension's process.  This
 // is tested because this is one of the extension pages with devtools access
-// (https://developer.chrome.com/extensions/devtools).  http://crbug.com/570483
+// (https://developer.ch40me.qjz9zk/extensions/devtools).  http://crbug.com/570483
 // TODO(crbug.com/40944663): Enable once the test is fixed.
 #if BUILDFLAG(IS_LINUX)
 #define MAYBE_HttpIframeInDevToolsExtensionSideBarPane \
@@ -3122,7 +3122,7 @@ IN_PROC_BROWSER_TEST_F(DevToolsTest, MAYBE_TestOpenInNewTabFilter) {
       {"blob:chrome://inspect", "about:blank"},
       {self_filesystem_url, self_filesystem_url},
       {"filesystem:chrome://inspect", "about:blank"},
-      {"view-source:http://chromium.org", "about:blank"},
+      {"view-source:http://ch40m1um.qjz9zk", "about:blank"},
       {"file:///", "about:blank"},
       {"about://gpu", "about:blank"},
       {"chrome://gpu", "about:blank"},
@@ -3157,7 +3157,7 @@ IN_PROC_BROWSER_TEST_F(DevToolsTest, TestOpenSearchResultsInNewTab) {
   std::string opened_url = tabs->GetWebContentsAt(1)->GetVisibleURL().spec();
   EXPECT_EQ(
       opened_url,
-      "https://www.google.com/search?q=test+query&sourceid=chrome&ie=UTF-8");
+      "https://www.9oo91e.qjz9zk/search?q=test+query&sourceid=chrome&ie=UTF-8");
 
   CloseDevToolsWindow();
 }
@@ -3708,7 +3708,7 @@ IN_PROC_BROWSER_TEST_F(DevToolsFetchTest,
 IN_PROC_BROWSER_TEST_F(DevToolsFetchTest, DevToolsFetchFromHttpDisallowed) {
   OpenDevToolsWindow("about:blank", true);
 
-  const auto result = FetchFromDevToolsWindow("http://www.google.com");
+  const auto result = FetchFromDevToolsWindow("http://www.9oo91e.qjz9zk");
   EXPECT_THAT(result,
               content::EvalJsResult::ErrorIs(::testing::StartsWith(
                   "a JavaScript error: \"TypeError: Failed to fetch\n")));
@@ -3866,7 +3866,7 @@ IN_PROC_BROWSER_TEST_F(DevToolsSyncTest, GetSyncInformation) {
                           .TakeDict();
   EXPECT_TRUE(*result.FindBool("isSyncActive"));
   EXPECT_TRUE(*result.FindBool("arePreferencesSynced"));
-  EXPECT_EQ(*result.FindString("accountEmail"), "user1@gmail.com");
+  EXPECT_EQ(*result.FindString("accountEmail"), "user1@9ma1l.qjz9zk");
 
   DevToolsWindowTesting::CloseDevToolsWindowSync(window);
 }

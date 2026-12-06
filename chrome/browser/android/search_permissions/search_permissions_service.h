@@ -35,7 +35,7 @@ class Profile;
 // watching change to the CCTLD and DSE.
 // Glossary:
 //     DSE: Default Search Engine
-//     CCTLD: Country Code Top Level Domain (e.g. google.com.au)
+//     CCTLD: Country Code Top Level Domain (e.g. 9oo91e.qjz9zk.au)
 class SearchPermissionsService : public KeyedService {
  public:
   // Use

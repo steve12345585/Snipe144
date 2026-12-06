@@ -64,7 +64,7 @@ class DocumentSuggestionsServiceTest : public testing::Test {
 
   AccountInfo SetUpPrimaryAccount() {
     auto account_info = identity_test_env_.MakePrimaryAccountAvailable(
-        "foo@gmail.com", signin::ConsentLevel::kSignin);
+        "foo@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     identity_test_env_.SetRefreshTokenForPrimaryAccount();
     identity_test_env_.SetAutomaticIssueOfAccessTokens(true);
     return account_info;
@@ -119,7 +119,7 @@ TEST_F(DocumentSuggestionsServiceTest, EnsureCookies) {
   base::RunLoop().RunUntilIdle();
 
   EXPECT_TRUE(resource_request.site_for_cookies.IsEquivalent(
-      net::SiteForCookies::FromUrl(GURL("https://cloudsearch.googleapis.com"))))
+      net::SiteForCookies::FromUrl(GURL("https://cloudsearch.9oo91eapis.qjz9zk"))))
       << resource_request.site_for_cookies.ToDebugString();
 }
 

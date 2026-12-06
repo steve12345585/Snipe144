@@ -83,7 +83,7 @@ void AutocompleteActionPredictorTableTest::SetUp() {
 
   test_db_.push_back(AutocompleteActionPredictorTable::Row(
       "BD85DBA2-8C29-49F9-84AE-48E1E90880DF", u"goog",
-      GURL("http://www.google.com/"), 1, 0));
+      GURL("http://www.9oo91e.qjz9zk/"), 1, 0));
   test_db_.push_back(AutocompleteActionPredictorTable::Row(
       "BD85DBA2-8C29-49F9-84AE-48E1E90880E0", u"slash",
       GURL("http://slashdot.org/"), 3, 2));

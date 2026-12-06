@@ -21,7 +21,7 @@ class CapabilityAccessUpdateTest : public testing::Test {
   std::optional<bool> expect_microphone_;
   bool expect_microphone_changed_;
 
-  AccountId account_id_ = AccountId::FromUserEmail("test@gmail.com");
+  AccountId account_id_ = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
 
   void ExpectNoChange() {
     expect_camera_changed_ = false;

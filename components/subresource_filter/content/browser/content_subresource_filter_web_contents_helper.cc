@@ -310,7 +310,7 @@ void ContentSubresourceFilterWebContentsHelper::DidFinishNavigation(
         // the first navigation in a frame, however, in some cases we actually
         // attach this TabHelper after a navigation has occurred (possibly
         // before it has finished). See
-        // https://groups.google.com/a/chromium.org/g/navigation-dev/c/cY5V-w-xPRM/m/uC1Nsg_KAwAJ.
+        // https://groups.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/g/navigation-dev/c/cY5V-w-xPRM/m/uC1Nsg_KAwAJ.
         // CHECK(rfh->GetLastCommittedURL().is_empty() ||
         //       rfh->GetLastCommittedURL().IsAboutBlank());
         // CHECK(!GetThrottleManager(rfh->GetPage()));

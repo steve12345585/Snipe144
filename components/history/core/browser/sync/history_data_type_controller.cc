@@ -49,11 +49,11 @@ GetPreconditionStateFromManagedStatus(
     case signin::AccountManagedStatusFinder::Outcome::kConsumerWellKnown:
     case signin::AccountManagedStatusFinder::Outcome::kConsumerNotWellKnown:
     case signin::AccountManagedStatusFinder::Outcome::kEnterpriseGoogleDotCom:
-      // Regular consumer accounts and @google.com accounts are supported.
+      // Regular consumer accounts and @9oo91e.qjz9zk accounts are supported.
       return syncer::DataTypeController::PreconditionState::kPreconditionsMet;
     case signin::AccountManagedStatusFinder::Outcome::kEnterprise:
       // syncer::HISTORY isn't supported for Dasher a.k.a. enterprise
-      // accounts (with the exception of @google.com accounts).
+      // accounts (with the exception of @9oo91e.qjz9zk accounts).
       return syncer::DataTypeController::PreconditionState::
           kMustStopAndClearData;
     case signin::AccountManagedStatusFinder::Outcome::kPending:

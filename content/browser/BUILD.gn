@@ -117,6 +117,7 @@ source_set("browser") {
     "//components/filename_generation",
     "//components/history/core/browser:features",
     "//components/input",
+    "//components/lens:buildflags",
     "//components/language/core/common",
     "//components/language_detection/content/common",
     "//components/link_header_util",

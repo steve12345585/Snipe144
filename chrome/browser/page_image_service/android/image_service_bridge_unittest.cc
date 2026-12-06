@@ -75,7 +75,7 @@ class ImageServiceBridgeTest : public testing::Test {
 };
 
 TEST_F(ImageServiceBridgeTest, TestGetImageUrl) {
-  identity_test_environment()->SetPrimaryAccount("test@gmail.com",
+  identity_test_environment()->SetPrimaryAccount("test@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSync);
 
   GURL url = GURL("http://foo.com");
@@ -93,7 +93,7 @@ TEST_F(ImageServiceBridgeTest, TestGetImageUrl) {
   // Without sync consent, no call will be made for locally-tied data
   // (is_account_data is false).
   identity_test_environment()->ClearPrimaryAccount();
-  identity_test_environment()->SetPrimaryAccount("test@gmail.com",
+  identity_test_environment()->SetPrimaryAccount("test@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
   EXPECT_CALL(mock_callback, Run(testing::Eq(GURL())));
   EXPECT_CALL(mock_image_service(),
@@ -123,13 +123,13 @@ TEST_F(ImageServiceBridgeTest, TestGetImageUrlWithInvalidURL) {
 }
 
 TEST_F(ImageServiceBridgeTest, TestHasConsentToFetchImages) {
-  identity_test_environment()->SetPrimaryAccount("test@gmail.com",
+  identity_test_environment()->SetPrimaryAccount("test@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSync);
   ASSERT_TRUE(image_service_bridge()->HasConsentToFetchImagesImpl(false));
   ASSERT_TRUE(image_service_bridge()->HasConsentToFetchImagesImpl(true));
 
   identity_test_environment()->ClearPrimaryAccount();
-  identity_test_environment()->SetPrimaryAccount("testnosync@gmail.com",
+  identity_test_environment()->SetPrimaryAccount("testnosync@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSignin);
   ASSERT_FALSE(image_service_bridge()->HasConsentToFetchImagesImpl(false));
   ASSERT_TRUE(image_service_bridge()->HasConsentToFetchImagesImpl(true));

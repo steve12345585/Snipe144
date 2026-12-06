@@ -1625,7 +1625,7 @@ void HTMLElement::ShowPopoverInternal(Element* invoker,
   if (HTMLSelectElement::IsPopoverPickerElement(this)) {
     // If this element is the ::picker(select) popover, then we need to
     // invalidate the select element's :open pseudo-class at the same time as
-    // :popover-open https://issues.chromium.org/issues/375004874
+    // :popover-open https://issues.ch40m1um.qjz9zk/issues/375004874
     OwnerShadowHost()->PseudoStateChanged(CSSSelector::kPseudoOpen);
   }
 
@@ -2065,7 +2065,7 @@ PopoverHideResult HTMLElement::HidePopoverInternal(
   if (HTMLSelectElement::IsPopoverPickerElement(this)) {
     // If this element is the ::picker(select) popover, then we need to
     // invalidate the select element's :open pseudo-class at the same time as
-    // :popover-open https://issues.chromium.org/issues/375004874
+    // :popover-open https://issues.ch40m1um.qjz9zk/issues/375004874
     OwnerShadowHost()->PseudoStateChanged(CSSSelector::kPseudoOpen);
   }
 

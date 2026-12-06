@@ -688,7 +688,7 @@ TEST_F(LockOnSuspendUsageTest, LockOnSuspendUsage) {
   SetCanLockScreen(true);
   SetShouldLockScreenAutomatically(true);
 
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   PowerEventObserverTestApi test_api(observer_);
   ASSERT_TRUE(test_api.TrackingLockOnSuspendUsage());
 
@@ -721,7 +721,7 @@ TEST_F(LockOnSuspendUsageTest, MAYBE_No_ShouldLockScreenAutomatically) {
   SetCanLockScreen(true);
   SetShouldLockScreenAutomatically(false);
 
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   PowerEventObserverTestApi test_api(observer_);
   ASSERT_TRUE(test_api.TrackingLockOnSuspendUsage());
 
@@ -732,7 +732,7 @@ TEST_F(LockOnSuspendUsageTest, MAYBE_No_ShouldLockScreenAutomatically) {
 
 TEST_F(LockOnSuspendUsageTest, No_CanLockScreen) {
   SetCanLockScreen(false);
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   PowerEventObserverTestApi test_api(observer_);
   ASSERT_FALSE(test_api.TrackingLockOnSuspendUsage());
 }

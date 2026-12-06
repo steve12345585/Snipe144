@@ -531,7 +531,7 @@ BASE_FEATURE(kGlicDefaultToLastActiveConversation,
 // mode.
 BASE_FEATURE(kGlicZOrderChanges, base::FEATURE_DISABLED_BY_DEFAULT);
 
-// Whether to sync @google.com account cookies. This is only for development and
+// Whether to sync @9oo91e.qjz9zk account cookies. This is only for development and
 // testing.
 BASE_FEATURE(kGlicDevelopmentSyncGoogleCookies,
              "GlicDevelopmentCookies",
@@ -578,7 +578,7 @@ const base::FeatureParam<std::string> kGlicDefaultHotkey{
 
 BASE_FEATURE(kGlicURLConfig, base::FEATURE_ENABLED_BY_DEFAULT);
 const base::FeatureParam<std::string> kGlicGuestURL{
-    &kGlicURLConfig, "glic-guest-url", "https://gemini.google.com/glic"};
+    &kGlicURLConfig, "glic-guest-url", "https://gemini.9oo91e.qjz9zk/glic"};
 
 #if BUILDFLAG(IS_CHROMEOS)
 BASE_FEATURE(kGlicShowStatusTrayIcon, base::FEATURE_DISABLED_BY_DEFAULT);
@@ -589,7 +589,7 @@ BASE_FEATURE_PARAM(std::string,
                    &kGlicUserStatusCheck,
                    "glic-user-status-url",
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
-                   "https://geminiweb-pa.googleapis.com/v1/glicStatus"
+                   "https://geminiweb-pa.9oo91eapis.qjz9zk/v1/glicStatus"
 #else
                    ""
 #endif
@@ -605,7 +605,7 @@ BASE_FEATURE_PARAM(std::string,
                    kGeminiOAuth2Scope,
                    &kGlicUserStatusCheck,
                    "glic-user-status-oauth2-scope",
-                   "https://www.googleapis.com/auth/gemini");
+                   "https://www.9oo91eapis.qjz9zk/auth/gemini");
 
 BASE_FEATURE_PARAM(double,
                    kGlicUserStatusRequestDelayJitter,
@@ -646,7 +646,7 @@ BASE_FEATURE_PARAM(std::string,
                    kGlicFreURL,
                    &kGlicFreURLConfig,
                    "glic-fre-url",
-                   "https://gemini.google.com/glic/intro?");
+                   "https://gemini.9oo91e.qjz9zk/glic/intro?");
 
 BASE_FEATURE(kGlicLearnMoreURLConfig, base::FEATURE_ENABLED_BY_DEFAULT);
 BASE_FEATURE_PARAM(std::string,
@@ -712,7 +712,7 @@ BASE_FEATURE_PARAM(std::string,
                    &kGlicLearnMoreURLConfig,
                    "glic-extensions-management-url",
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
-                   "https://gemini.google.com/apps"
+                   "https://gemini.9oo91e.qjz9zk/apps"
 #else
                    ""
 #endif
@@ -722,7 +722,7 @@ BASE_FEATURE(kGlicCSPConfig, base::FEATURE_ENABLED_BY_DEFAULT);
 const base::FeatureParam<std::string> kGlicAllowedOriginsOverride{
     &kGlicCSPConfig, "glic-allowed-origins-override",
     // Space-delimited set of allowed origins.
-    "https://gemini.google.com https://www.google.com"};
+    "https://gemini.9oo91e.qjz9zk https://www.9oo91e.qjz9zk"};
 
 // Enable/disable Glic web client responsiveness check feature.
 BASE_FEATURE(kGlicClientResponsivenessCheck, base::FEATURE_ENABLED_BY_DEFAULT);
@@ -915,13 +915,13 @@ const base::FeatureParam<std::string> kGlicHeaderRequestTypes{
 
 BASE_FEATURE(kGlicCaaGuestError, base::FEATURE_ENABLED_BY_DEFAULT);
 extern const base::FeatureParam<std::string> kGlicCaaLinkUrl{
-    &kGlicCaaGuestError, "glic-caa-link-url", "https://gemini.google.com/"};
+    &kGlicCaaGuestError, "glic-caa-link-url", "https://gemini.9oo91e.qjz9zk/"};
 extern const base::FeatureParam<std::string> kGlicCaaLinkText{
-    &kGlicCaaGuestError, "glic-caa-link-text", "gemini.google.com"};
+    &kGlicCaaGuestError, "glic-caa-link-text", "gemini.9oo91e.qjz9zk"};
 extern const base::FeatureParam<std::string> kGlicCaaGuestRedirectPatterns{
     &kGlicCaaGuestError, "glic-caa-redirect-patterns",
-    "https://access.workspace.google.com https://admin.google.com "
-    "https://accounts.google.com/info/servicerestricted"};
+    "https://access.workspace.9oo91e.qjz9zk https://admin.9oo91e.qjz9zk "
+    "https://accounts.9oo91e.qjz9zk/info/servicerestricted"};
 
 BASE_FEATURE(kGlicEntrypointVariations, base::FEATURE_ENABLED_BY_DEFAULT);
 const base::FeatureParam<bool> kGlicEntrypointVariationsShowLabel{
@@ -1020,7 +1020,7 @@ BASE_FEATURE(kHappinessTrackingSurveysConfiguration,
 
 const base::FeatureParam<std::string> kHappinessTrackingSurveysHostedUrl{
     &kHappinessTrackingSurveysConfiguration, "custom-url",
-    "https://www.google.com/chrome/hats/index_m129.html"};
+    "https://www.9oo91e.qjz9zk/chrome/hats/index_m129.html"};
 
 // Enables or disables the Happiness Tracking System for COEP issues in Chrome
 // DevTools on Desktop.
@@ -1288,7 +1288,7 @@ BASE_FEATURE(kKAnonymityService, base::FEATURE_DISABLED_BY_DEFAULT);
 // tokens.
 constexpr base::FeatureParam<std::string> kKAnonymityServiceAuthServer{
     &kKAnonymityService, "KAnonymityServiceAuthServer",
-    "https://chromekanonymityauth-pa.googleapis.com/"};
+    "https://chromekanonymityauth-pa.9oo91eapis.qjz9zk/"};
 
 // Origin to use as a relay for OHTTP requests to the k-Anonymity Join server.
 constexpr base::FeatureParam<std::string> kKAnonymityServiceJoinRelayServer{
@@ -1298,7 +1298,7 @@ constexpr base::FeatureParam<std::string> kKAnonymityServiceJoinRelayServer{
 // Origin to use to notify the k-Anonymity Join server of group membership.
 constexpr base::FeatureParam<std::string> kKAnonymityServiceJoinServer{
     &kKAnonymityService, "KAnonymityServiceJoinServer",
-    "https://chromekanonymity-pa.googleapis.com/"};
+    "https://chromekanonymity-pa.9oo91eapis.qjz9zk/"};
 
 // Minimum amount of time allowed between notifying the Join server of
 // membership in a distinct group.
@@ -1314,7 +1314,7 @@ constexpr base::FeatureParam<std::string> kKAnonymityServiceQueryRelayServer{
 // server.
 constexpr base::FeatureParam<std::string> kKAnonymityServiceQueryServer{
     &kKAnonymityService, "KAnonymityServiceQueryServer",
-    "https://chromekanonymityquery-pa.googleapis.com/"};
+    "https://chromekanonymityquery-pa.9oo91eapis.qjz9zk/"};
 
 // Minimum amount of time allowed between requesting k-anonymity status from the
 // Query server for a distinct group.

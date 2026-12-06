@@ -63,8 +63,8 @@ const char kMockEndpoint[] = "https://my-endpoint.com";
 constexpr endpoint_fetcher::HttpMethod kHttpMethod =
     endpoint_fetcher::HttpMethod::kPost;
 const char kMockContentType[] = "mock_content_type";
-const char kEmail[] = "mock_email@gmail.com";
-const char kDefaultURL[] = "https://castedumessaging-pa.googleapis.com";
+const char kEmail[] = "mock_email@9ma1l.qjz9zk";
+const char kDefaultURL[] = "https://castedumessaging-pa.9oo91eapis.qjz9zk";
 
 const char kMalformedResponse[] = "{{{foo_device:::broken}}";
 const char kEmptyResponse[] = "";

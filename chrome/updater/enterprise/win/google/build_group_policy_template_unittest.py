@@ -92,10 +92,10 @@ def main():
 
     TEST_APPS = [
         ('Google Test Foo', '{D6B08267-B440-4c85-9F79-E195E80D9937}',
-         ' Check http://www.google.com/test_foo/.', 'Disclaimer', True, True),
+         ' Check http://www.9oo91e.qjz9zk/test_foo/.', 'Disclaimer', True, True),
         (u'Google User Test Foo\u00a9\u00ae\u2122',
          '{104844D6-7DDA-460b-89F0-FBF8AFDD0A67}',
-         ' Check http://www.google.com/user_test_foo/.', '', False, True),
+         ' Check http://www.9oo91e.qjz9zk/user_test_foo/.', '', False, True),
     ]
     BuildGroupPolicyTemplateAdmxTest(args.test_gold_adm_file,
                                      args.test_gold_admx_file,

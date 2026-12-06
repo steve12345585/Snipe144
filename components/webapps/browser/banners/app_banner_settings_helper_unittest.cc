@@ -19,10 +19,10 @@ namespace webapps {
 
 namespace {
 
-const char kTestURL[] = "https://www.google.com";
-const char kSameOriginTestURL[] = "https://www.google.com/foo.html";
-const char kSameOriginTestURL1[] = "https://www.google.com/foo1.html";
-const char kSameOriginTestURL2[] = "https://www.google.com/foo2.html";
+const char kTestURL[] = "https://www.9oo91e.qjz9zk";
+const char kSameOriginTestURL[] = "https://www.9oo91e.qjz9zk/foo.html";
+const char kSameOriginTestURL1[] = "https://www.9oo91e.qjz9zk/foo1.html";
+const char kSameOriginTestURL2[] = "https://www.9oo91e.qjz9zk/foo2.html";
 const char kTestPackageName[] = "test.package";
 
 base::Time GetReferenceTime() {

@@ -33,10 +33,10 @@ ArCoreInstallHelper::ArCoreInstallHelper() {
   // As per documentation, it's recommended to issue a call to
   // ArCoreApk.checkAvailability() early in application lifecycle & ignore the
   // result so that subsequent calls can return cached result:
-  // https://developers.google.com/ar/develop/java/enable-arcore
+  // https://developers.9oo91e.qjz9zk/ar/develop/java/enable-arcore
   // In the event that a remote call is required, it will not block on that
   // remote call per:
-  // https://developers.google.com/ar/reference/java/arcore/reference/com/google/ar/core/ArCoreApk#checkAvailability
+  // https://developers.9oo91e.qjz9zk/ar/reference/java/arcore/reference/com/google/ar/core/ArCoreApk#checkAvailability
   Java_ArCoreInstallUtils_shouldRequestInstallSupportedArCore(
       AttachCurrentThread());
 

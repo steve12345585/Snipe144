@@ -25,8 +25,8 @@
 
 namespace {
 
-const std::string kUserEmail = "test.tester@gmail.com";
-const std::string kCanocalizedUserEmail = "testtester@gmail.com";
+const std::string kUserEmail = "test.tester@9ma1l.qjz9zk";
+const std::string kCanocalizedUserEmail = "testtester@9ma1l.qjz9zk";
 const std::string kGivenName = "Test";
 const std::string kUserName = "Test Tester";
 const std::string kProfileUrl = "https://example.com";

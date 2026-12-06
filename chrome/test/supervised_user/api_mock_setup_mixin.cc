@@ -29,7 +29,7 @@ namespace supervised_user {
 
 namespace {
 constexpr std::string_view kKidsManagementServiceEndpoint{
-    "kidsmanagement.googleapis.com"};
+    "kidsmanagement.9oo91eapis.qjz9zk"};
 
 // Waits until the browser is in intended state. Specifically, for supervised
 // user, either waits for the family member to be loaded (by inspecting if a

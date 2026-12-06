@@ -75,7 +75,7 @@ BASE_FEATURE(kWinSboxNoFakeGdiInit, base::FEATURE_DISABLED_BY_DEFAULT);
 // Enables Restrict Core Sharing mitigation for the renderer process, when
 // running Windows 11 Build 26100 (24H2) and above. See param definition of
 // RestrictCoreSharing in
-// https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winnt/ns-winnt-
 // process_mitigation_side_channel_isolation_policy
 BASE_FEATURE(kWinSboxRestrictCoreSharingOnRenderer,
              base::FEATURE_DISABLED_BY_DEFAULT);
@@ -87,7 +87,7 @@ BASE_FEATURE(kEnableCsrssLockdown, base::FEATURE_DISABLED_BY_DEFAULT);
 // Enables strict handle checks for sandboxed processes by default. If this
 // feature is enabled then invalid handle references will cause an
 // EXCEPTION_INVALID_HANDLE exception to be raised. See
-// https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_strict_handle_check_policy.
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_strict_handle_check_policy.
 BASE_FEATURE(kWinSboxStrictHandleChecks, base::FEATURE_DISABLED_BY_DEFAULT);
 
 #endif  // BUILDFLAG(IS_WIN)

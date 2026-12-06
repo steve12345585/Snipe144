@@ -26,7 +26,7 @@ const TouchpadTesterElementBase = I18nMixin(PolymerElement);
 
 // TODO(b/253021171): Remove placeholder TouchPoint, TouchEvent, and
 // TouchEventObserver when mojom updated with real types.
-// See: https://goto.google.com/cros-touchpad-diagnostics-dd for intended
+// See: https://goto.9oo91e.qjz9zk/cros-touchpad-diagnostics-dd for intended
 // mojo implementation.
 interface TouchPoint {
   positionX: number;

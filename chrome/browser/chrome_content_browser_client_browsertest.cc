@@ -851,7 +851,7 @@ IN_PROC_BROWSER_TEST_F(ProtocolHandlerTest, ExternalProgramNotLaunched) {
   // tab being opened.
   EXPECT_EQ(1, browser()->tab_strip_model()->count());
   // Make sure the protocol handler redirected the navigation.
-  std::u16string expected_title = u"mail.google.com";
+  std::u16string expected_title = u"mail.9oo91e.qjz9zk";
   content::TitleWatcher title_watcher(
       browser()->tab_strip_model()->GetActiveWebContents(), expected_title);
   EXPECT_EQ(expected_title, title_watcher.WaitAndGetTitle());
@@ -1005,7 +1005,7 @@ IN_PROC_BROWSER_TEST_F(ProtocolHandlerTest,
   base::RunLoop().RunUntilIdle();
 
   const char kIntentUrl[] =
-      "intent://www.google.com/"
+      "intent://www.9oo91e.qjz9zk/"
       "#Intent;scheme=http;package=com.android.chrome;end";
 
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL(kIntentUrl)));
@@ -1220,9 +1220,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, BitmapAllowed) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1247,9 +1247,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, BitmapBlocked) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1281,9 +1281,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, TextAllowed) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1308,9 +1308,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, TextBlocked) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1342,9 +1342,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, HtmlAllowed) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1369,9 +1369,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, HtmlBlocked) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1403,9 +1403,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, SvgAllowed) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1430,9 +1430,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, SvgBlocked) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1463,9 +1463,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, RtfAllowed) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1490,9 +1490,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, RtfBlocked) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1524,9 +1524,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, CustomDataAllowed) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1555,9 +1555,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, CustomDataBlocked) {
 
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1597,9 +1597,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, DISABLED_AllFilesAllowed) {
       browser()->tab_strip_model()->GetWebContentsAt(0);
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1629,9 +1629,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, DISABLED_AllFilesBlocked) {
       browser()->tab_strip_model()->GetWebContentsAt(0);
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1667,9 +1667,9 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest, DISABLED_SomeFilesBlocked) {
       browser()->tab_strip_model()->GetWebContentsAt(0);
   client()->IsClipboardPasteAllowedByPolicy(
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com"))),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk"))),
       content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [contents] { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1696,7 +1696,7 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest,
   data_controls::SetDataControls(browser()->profile()->GetPrefs(), {R"({
       "name": "test rule",
       "sources": {
-        "urls": ["https://google.com"]
+        "urls": ["https://9oo91e.qjz9zk"]
       },
       "destinations": {
         "os_clipboard": true
@@ -1719,7 +1719,7 @@ IN_PROC_BROWSER_TEST_F(IsClipboardPasteAllowedTest,
   // policy.
   client()->IsClipboardCopyAllowedByPolicy(
       /*source=*/content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [&contents]() { return contents->GetBrowserContext(); }),
           *contents->GetPrimaryMainFrame()),
@@ -1976,7 +1976,7 @@ IN_PROC_BROWSER_TEST_F(TopChromeChromeContentBrowserClientTest,
                        ShouldReuseRendererWhenTopChromePagesPresent) {
   const GURL top_chrome_url(chrome::kChromeUITabSearchURL);
   const GURL top_chrome_url2(chrome::kChromeUIReadLaterURL);
-  const GURL random_url(GURL("www.google.com"));
+  const GURL random_url(GURL("www.9oo91e.qjz9zk"));
 
   const auto navigate_browser = [&](const GURL& url, int index) {
     ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), url));

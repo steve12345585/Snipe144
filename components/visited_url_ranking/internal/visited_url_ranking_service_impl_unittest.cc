@@ -333,8 +333,8 @@ TEST_F(VisitedURLRankingServiceImplTest,
 
   std::map<Fetcher, std::unique_ptr<URLVisitDataFetcher>> data_fetchers = {};
   std::vector<URLVisitAggregate::TabData> tab_data_entries;
-  tab_data_entries.push_back(GetSampleTabData(1, "https://mail.google.com"));
-  tab_data_entries.push_back(GetSampleTabData(2, "https://docs.google.com"));
+  tab_data_entries.push_back(GetSampleTabData(1, "https://mail.9oo91e.qjz9zk"));
+  tab_data_entries.push_back(GetSampleTabData(2, "https://docs.9oo91e.qjz9zk"));
   data_fetchers.emplace(
       Fetcher::kSession,
       CreateMockTabDataFetcherWithExpectation(std::move(tab_data_entries)));

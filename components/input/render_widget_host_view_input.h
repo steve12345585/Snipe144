@@ -43,7 +43,7 @@ class RenderWidgetHostViewInputObserver;
 // for input handling including targeting and dispatching. This interface would
 // assist VizCompositor Thread to implement input handling in the future with
 // InputVizard.
-// (https://docs.google.com/document/d/1mcydbkgFCO_TT9NuFE962L8PLJWT2XOfXUAPO88VuKE)
+// (https://docs.9oo91e.qjz9zk/document/d/1mcydbkgFCO_TT9NuFE962L8PLJWT2XOfXUAPO88VuKE)
 //
 // The lifetime of RenderWidgetHostViewInput is tied to the lifetime of the
 // renderer process. If the render process dies, the RenderWidgetHostViewInput

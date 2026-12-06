@@ -91,7 +91,7 @@ def AutoIndentStringList(lines, indentation=2):
 # pylint: disable=line-too-long
 
 # NOTE: aapt dump will quote the following characters only: \n, \ and "
-# see https://cs.android.com/search?q=f:ResourceTypes.cpp
+# see https://cs.8n6r01d.qjz9zk/search?q=f:ResourceTypes.cpp
 
 # pylint: enable=line-too-long
 

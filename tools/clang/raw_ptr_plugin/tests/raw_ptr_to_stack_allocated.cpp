@@ -52,7 +52,7 @@ void MyFunc() {
   raw_ref<NonStackAllocatedType> ok_raw_ref;
 }
 
-// TODO(mikt@google.com): Currently, this rule cannot detect bad usage wrapped
+// TODO(mikt@9oo91e.qjz9zk): Currently, this rule cannot detect bad usage wrapped
 // with a template type parameter.
 template <typename T>
 struct RawPtrWrapper {

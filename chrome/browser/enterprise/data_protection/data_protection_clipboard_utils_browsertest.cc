@@ -40,14 +40,14 @@ namespace enterprise_data_protection {
 
 namespace {
 
-constexpr char kWorkspaceUrlForUser0[] = "https://docs.google.com/u/0/";
+constexpr char kWorkspaceUrlForUser0[] = "https://docs.9oo91e.qjz9zk/u/0/";
 constexpr char kWorkspaceUrlForUser1[] =
-    "https://mail.google.com/foo/bar?authuser=1";
-constexpr char kNonWorkspaceUrl[] = "https://google.com/";
-constexpr char kUserName[] = "test-user@chromium.org";
+    "https://mail.9oo91e.qjz9zk/foo/bar?authuser=1";
+constexpr char kNonWorkspaceUrl[] = "https://9oo91e.qjz9zk/";
+constexpr char kUserName[] = "test-user@ch40m1um.qjz9zk";
 
-constexpr char kContentAreaUser0[] = "foo@gmail.com";
-constexpr char kContentAreaUser1[] = "bar@gmail.com";
+constexpr char kContentAreaUser0[] = "foo@9ma1l.qjz9zk";
+constexpr char kContentAreaUser1[] = "bar@9ma1l.qjz9zk";
 
 content::ClipboardPasteData MakeClipboardPasteData(
     std::string text,
@@ -168,7 +168,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
   base::test::TestFuture<std::optional<content::ClipboardPasteData>> future;
   PasteIfAllowedByPolicy(
       /*source=*/content::ClipboardEndpoint(std::nullopt),
-      /*destination=*/CreateURLClipboardEndpoint("https://google.com"),
+      /*destination=*/CreateURLClipboardEndpoint("https://9oo91e.qjz9zk"),
       /*metadata=*/{.size = 1234}, MakeClipboardPasteData("text", "image", {}),
       future.GetCallback());
 
@@ -270,7 +270,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "rule_name",
                                    "rule_id": "222",
                                    "destinations": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "BLOCK"}
@@ -362,7 +362,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "warn_rule_name",
                                    "rule_id": "333",
                                    "destinations": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "WARN"}
@@ -522,7 +522,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "warn rule name",
                                    "rule_id": "1416",
                                    "destinations": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "WARN"}
@@ -570,7 +570,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "report_rule_name",
                                    "rule_id": "4321",
                                    "destinations": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "BLOCK"}
@@ -678,7 +678,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "report_rule_name",
                                    "rule_id": "6543",
                                    "destinations": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "WARN"}
@@ -847,7 +847,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "report_rule_name",
                                    "rule_id": "7654",
                                    "destinations": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "WARN"}
@@ -1013,7 +1013,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "report_rule_name",
                                    "rule_id": "8765",
                                    "destinations": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "REPORT"}
@@ -1056,7 +1056,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "report_rule_name",
                                    "rule_id": "9753",
                                    "destinations": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "REPORT"}
@@ -1166,7 +1166,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest, CopyAllowed) {
       future;
   IsClipboardCopyAllowedByPolicy(
       /*source=*/content::ClipboardEndpoint(
-          ui::DataTransferEndpoint(GURL("https://google.com")),
+          ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
           base::BindLambdaForTesting(
               [this]() { return contents()->GetBrowserContext(); }),
           *contents()->GetPrimaryMainFrame()),
@@ -1242,7 +1242,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest, CopyReported) {
                                    "name": "report_only",
                                    "rule_id": "1248",
                                    "sources": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "REPORT"}
@@ -1333,7 +1333,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest, CopyBlocked) {
                                    "name": "block",
                                    "rule_id": "987",
                                    "sources": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "BLOCK"}
@@ -1431,7 +1431,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "warn",
                                    "rule_id": "3927",
                                    "sources": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "WARN"}
@@ -1534,7 +1534,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "warn_cancel",
                                    "rule_id": "101",
                                    "sources": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "destinations": {
                                      "os_clipboard": true
@@ -1640,7 +1640,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "warn_bypass",
                                    "rule_id": "12345",
                                    "sources": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "restrictions": [
                                      {"class": "CLIPBOARD", "level": "WARN"}
@@ -1802,7 +1802,7 @@ IN_PROC_BROWSER_TEST_P(DataControlsClipboardUtilsBrowserTest,
                                    "name": "warn_bypass_os",
                                    "rule_id": "111",
                                    "sources": {
-                                     "urls": ["google.com"]
+                                     "urls": ["9oo91e.qjz9zk"]
                                    },
                                    "destinations": {
                                      "os_clipboard": true

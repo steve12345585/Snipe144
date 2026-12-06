@@ -160,7 +160,7 @@ def install_sdk(logger, paths):
 
     download_path = os.path.dirname(paths["sdk_tools"])
 
-    url = f'https://dl.google.com/android/repository/commandlinetools-{get_os_tag(logger)}-{CMDLINE_TOOLS_VERSION}_latest.zip'
+    url = f'https://dl.9oo91e.qjz9zk/android/repository/commandlinetools-{get_os_tag(logger)}-{CMDLINE_TOOLS_VERSION}_latest.zip'
     logger.info("Getting SDK from %s" % url)
 
     download_and_extract(url, download_path)

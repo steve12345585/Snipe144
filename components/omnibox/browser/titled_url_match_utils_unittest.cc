@@ -82,7 +82,7 @@ class TitledUrlMatchUtilsTest : public testing::Test {
 TEST_F(TitledUrlMatchUtilsTest, TitledUrlMatchToAutocompleteMatch) {
   std::u16string input_text(u"goo");
   std::u16string match_title(u"Google Search");
-  GURL match_url("https://www.google.com/");
+  GURL match_url("https://www.9oo91e.qjz9zk/");
   AutocompleteMatchType::Type type = AutocompleteMatchType::BOOKMARK_TITLE;
   int relevance = 123;
   int bookmark_count = 3;
@@ -118,7 +118,7 @@ TEST_F(TitledUrlMatchUtilsTest, TitledUrlMatchToAutocompleteMatch) {
   EXPECT_EQ(type, autocomplete_match.type);
   EXPECT_EQ(relevance, autocomplete_match.relevance);
   EXPECT_EQ(match_url, autocomplete_match.destination_url);
-  EXPECT_EQ(u"google.com", autocomplete_match.contents);
+  EXPECT_EQ(u"9oo91e.qjz9zk", autocomplete_match.contents);
   EXPECT_TRUE(std::ranges::equal(expected_contents_class,
                                  autocomplete_match.contents_class))
       << "EXPECTED: " << ACMatchClassificationsAsString(expected_contents_class)
@@ -127,7 +127,7 @@ TEST_F(TitledUrlMatchUtilsTest, TitledUrlMatchToAutocompleteMatch) {
   EXPECT_EQ(match_title, autocomplete_match.description);
   EXPECT_TRUE(std::ranges::equal(expected_description_class,
                                  autocomplete_match.description_class));
-  EXPECT_EQ(u"https://www.google.com", autocomplete_match.fill_into_edit);
+  EXPECT_EQ(u"https://www.9oo91e.qjz9zk", autocomplete_match.fill_into_edit);
   EXPECT_TRUE(autocomplete_match.allowed_to_be_default_match);
   EXPECT_EQ(expected_inline_autocompletion,
             autocomplete_match.inline_autocompletion);
@@ -165,7 +165,7 @@ TEST_F(TitledUrlMatchUtilsTest, DoTrimHttpScheme) {
   scoped_refptr<FakeAutocompleteProvider> provider =
       base::MakeRefCounted<FakeAutocompleteProvider>(
           AutocompleteProvider::Type::TYPE_BOOKMARK);
-  GURL match_url("http://www.facebook.com/");
+  GURL match_url("http://www.f8c3b00k.qjz9zk/");
   AutocompleteMatch autocomplete_match =
       BuildTestAutocompleteMatch(provider, "face", match_url, {{11, 15}});
 
@@ -173,7 +173,7 @@ TEST_F(TitledUrlMatchUtilsTest, DoTrimHttpScheme) {
       {0, ACMatchClassification::URL | ACMatchClassification::MATCH},
       {4, ACMatchClassification::URL},
   };
-  std::u16string expected_contents(u"facebook.com");
+  std::u16string expected_contents(u"f8c3b00k.qjz9zk");
 
   EXPECT_EQ(match_url, autocomplete_match.destination_url);
   EXPECT_EQ(expected_contents, autocomplete_match.contents);
@@ -193,7 +193,7 @@ TEST_F(TitledUrlMatchUtilsTest, DontTrimHttpSchemeIfInputHasScheme) {
   scoped_refptr<FakeAutocompleteProvider> provider =
       base::MakeRefCounted<FakeAutocompleteProvider>(
           AutocompleteProvider::Type::TYPE_BOOKMARK);
-  GURL match_url("http://www.facebook.com/");
+  GURL match_url("http://www.f8c3b00k.qjz9zk/");
   AutocompleteMatch autocomplete_match = BuildTestAutocompleteMatch(
       provider, "http://face", match_url, {{11, 15}});
 
@@ -201,7 +201,7 @@ TEST_F(TitledUrlMatchUtilsTest, DontTrimHttpSchemeIfInputHasScheme) {
       {0, ACMatchClassification::URL | ACMatchClassification::MATCH},
       {11, ACMatchClassification::URL},
   };
-  std::u16string expected_contents(u"http://facebook.com");
+  std::u16string expected_contents(u"http://f8c3b00k.qjz9zk");
 
   EXPECT_EQ(match_url, autocomplete_match.destination_url);
   EXPECT_EQ(expected_contents, autocomplete_match.contents);
@@ -217,7 +217,7 @@ TEST_F(TitledUrlMatchUtilsTest, DoTrimHttpsScheme) {
   scoped_refptr<FakeAutocompleteProvider> provider =
       base::MakeRefCounted<FakeAutocompleteProvider>(
           AutocompleteProvider::Type::TYPE_BOOKMARK);
-  GURL match_url("https://www.facebook.com/");
+  GURL match_url("https://www.f8c3b00k.qjz9zk/");
   AutocompleteMatch autocomplete_match =
       BuildTestAutocompleteMatch(provider, "face", match_url, {{12, 16}});
 
@@ -225,7 +225,7 @@ TEST_F(TitledUrlMatchUtilsTest, DoTrimHttpsScheme) {
       {0, ACMatchClassification::URL | ACMatchClassification::MATCH},
       {4, ACMatchClassification::URL},
   };
-  std::u16string expected_contents(u"facebook.com");
+  std::u16string expected_contents(u"f8c3b00k.qjz9zk");
 
   EXPECT_EQ(match_url, autocomplete_match.destination_url);
   EXPECT_EQ(expected_contents, autocomplete_match.contents);
@@ -245,7 +245,7 @@ TEST_F(TitledUrlMatchUtilsTest, DontTrimHttpsSchemeIfInputHasScheme) {
   scoped_refptr<FakeAutocompleteProvider> provider =
       base::MakeRefCounted<FakeAutocompleteProvider>(
           AutocompleteProvider::Type::TYPE_BOOKMARK);
-  GURL match_url("https://www.facebook.com/");
+  GURL match_url("https://www.f8c3b00k.qjz9zk/");
   AutocompleteMatch autocomplete_match = BuildTestAutocompleteMatch(
       provider, "https://face", match_url, {{12, 16}});
 
@@ -253,7 +253,7 @@ TEST_F(TitledUrlMatchUtilsTest, DontTrimHttpsSchemeIfInputHasScheme) {
       {0, ACMatchClassification::URL | ACMatchClassification::MATCH},
       {12, ACMatchClassification::URL},
   };
-  std::u16string expected_contents(u"https://facebook.com");
+  std::u16string expected_contents(u"https://f8c3b00k.qjz9zk");
 
   EXPECT_EQ(match_url, autocomplete_match.destination_url);
   EXPECT_EQ(expected_contents, autocomplete_match.contents);
@@ -270,7 +270,7 @@ TEST_F(TitledUrlMatchUtilsTest, EmptyInlineAutocompletion) {
   // be empty.
   std::u16string input_text(u"goo");
   std::u16string match_title(u"Email by Google");
-  GURL match_url("http://www.gmail.com/google");
+  GURL match_url("http://www.9ma1l.qjz9zk/google");
   AutocompleteMatchType::Type type = AutocompleteMatchType::BOOKMARK_TITLE;
   int relevance = 123;
   int bookmark_count = 3;
@@ -293,7 +293,7 @@ TEST_F(TitledUrlMatchUtilsTest, EmptyInlineAutocompletion) {
       titled_url_match, type, relevance, bookmark_count, provider.get(),
       classifier, input, fixed_up_input);
 
-  // 'goo' in 'gmail.com/google'
+  // 'goo' in '9ma1l.qjz9zk/google'
   ACMatchClassifications expected_contents_class = {
       {0, ACMatchClassification::URL},
       {10, ACMatchClassification::URL | ACMatchClassification::MATCH},
@@ -310,7 +310,7 @@ TEST_F(TitledUrlMatchUtilsTest, EmptyInlineAutocompletion) {
   EXPECT_EQ(type, autocomplete_match.type);
   EXPECT_EQ(relevance, autocomplete_match.relevance);
   EXPECT_EQ(match_url, autocomplete_match.destination_url);
-  EXPECT_EQ(u"gmail.com/google", autocomplete_match.contents);
+  EXPECT_EQ(u"9ma1l.qjz9zk/google", autocomplete_match.contents);
   EXPECT_TRUE(std::ranges::equal(expected_contents_class,
                                  autocomplete_match.contents_class))
       << "EXPECTED: " << ACMatchClassificationsAsString(expected_contents_class)
@@ -319,7 +319,7 @@ TEST_F(TitledUrlMatchUtilsTest, EmptyInlineAutocompletion) {
   EXPECT_EQ(match_title, autocomplete_match.description);
   EXPECT_TRUE(std::ranges::equal(expected_description_class,
                                  autocomplete_match.description_class));
-  EXPECT_EQ(u"www.gmail.com/google", autocomplete_match.fill_into_edit);
+  EXPECT_EQ(u"www.9ma1l.qjz9zk/google", autocomplete_match.fill_into_edit);
   EXPECT_FALSE(autocomplete_match.allowed_to_be_default_match);
   EXPECT_TRUE(autocomplete_match.inline_autocompletion.empty());
 }

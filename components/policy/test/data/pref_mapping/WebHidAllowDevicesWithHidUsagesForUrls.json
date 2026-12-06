@@ -13,7 +13,7 @@
           "WebHidAllowDevicesWithHidUsagesForUrls": [
             {
               "urls": [
-                "https://stadia.google.com"
+                "https://stadia.9oo91e.qjz9zk"
               ],
               "usages": [
                 {
@@ -24,7 +24,7 @@
             },
             {
               "urls": [
-                "https://meet.google.com"
+                "https://meet.9oo91e.qjz9zk"
               ],
               "usages": [
                 {
@@ -40,7 +40,7 @@
             "value": [
               {
                 "urls": [
-                  "https://stadia.google.com"
+                  "https://stadia.9oo91e.qjz9zk"
                 ],
                 "usages": [
                   {
@@ -51,7 +51,7 @@
               },
               {
                 "urls": [
-                  "https://meet.google.com"
+                  "https://meet.9oo91e.qjz9zk"
                 ],
                 "usages": [
                   {

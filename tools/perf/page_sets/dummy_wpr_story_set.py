@@ -10,7 +10,7 @@ class DummyWprPage(page_module.Page):
 
   def __init__(self, page_set):
     super(DummyWprPage, self).__init__(
-      url='https://google.com',
+      url='https://9oo91e.qjz9zk',
       name='google_main_page',
       page_set=page_set)
 

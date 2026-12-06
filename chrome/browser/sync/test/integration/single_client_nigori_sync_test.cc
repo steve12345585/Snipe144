@@ -115,7 +115,7 @@ constexpr int kKeyPairVersion = 0;
 // fake accounts. Ideally it shouldn't be hardcoded here and instead the fake
 // server that implements the retrieval page should be able to determine the
 // gaia ID from cookies, but this is currently not implemented.
-constexpr GaiaId::Literal kDefaultGaiaId("gaia_id_for_user1_gmail.com");
+constexpr GaiaId::Literal kDefaultGaiaId("gaia_id_for_user1_9ma1l.qjz9zk");
 
 MATCHER_P(IsDataEncryptedWith, key_params, "") {
   const sync_pb::EncryptedData& encrypted_data = arg;

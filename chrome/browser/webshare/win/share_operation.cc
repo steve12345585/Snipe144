@@ -399,7 +399,7 @@ void ShareOperation::Run(SharedFiles files,
     // For each "file", check against the OS that it is allowed
     // The same instance cannot be used to check multiple files, so this
     // makes a new one per-file. For more details on this functionality, see
-    // https://docs.microsoft.com/en-us/windows/win32/api/shobjidl_core/nf-shobjidl_core-iattachmentexecute-checkpolicy
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/shobjidl_core/nf-shobjidl_core-iattachmentexecute-checkpolicy
     for (auto& file : files) {
       ComPtr<IAttachmentExecute> attachment_services;
       if (FAILED(CoCreateInstance(CLSID_AttachmentServices, nullptr, CLSCTX_ALL,
@@ -492,7 +492,7 @@ bool ShareOperation::PutShareContentInEventArgs(
 
   // Title is a required property for the UWP Share contract, so
   // if the provided title is empty we instead use a blank value.
-  // https://docs.microsoft.com/en-us/windows/uwp/app-to-app/share-data
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/uwp/app-to-app/share-data
   base::win::ScopedHString title_h =
       base::win::ScopedHString::Create(title_.empty() ? " " : title_.c_str());
   if (FAILED(data_prop_sets->put_Title(title_h.get())))
@@ -563,7 +563,7 @@ bool ShareOperation::PutShareContentInDataPackage(SharedFiles files,
       // ShareOperation instance. It is only invoked when the user has chosen a
       // Share target and that target decides to start reading the contents of
       // the corresponding IStorageFile. See
-      // https://docs.microsoft.com/en-us/uwp/api/windows.storage.storagefile.createstreamedfileasync
+      // https://docs.m1cr050ft.qjz9zk/en-us/uwp/api/windows.storage.storagefile.createstreamedfileasync
       // If in the future the ShareOperation class is changed to live until the
       // target app has finished fully processing the shared content this could
       // be updated to be owned/maintained by this ShareOperation instance.

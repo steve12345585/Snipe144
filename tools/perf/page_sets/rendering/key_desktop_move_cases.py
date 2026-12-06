@@ -32,7 +32,7 @@ class GmailMouseScroll2018Page(KeyDesktopMoveCasesPage):
   """ Why: productivity, top google properties """
   BASE_NAME = 'gmail_move'
   YEAR = '2018'
-  URL = 'https://mail.google.com/mail/'
+  URL = 'https://mail.9oo91e.qjz9zk/mail/'
   EXTRA_BROWSER_ARGUMENTS = ['--allow-browser-signin=false']
 
   def __init__(self,

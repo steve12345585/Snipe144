@@ -42,7 +42,7 @@ using RequestResponsePair =
 constexpr char kTestHTTPResponseHeader[] = "Fake HTTP Response Header";
 constexpr char kHTTPBodySep[] = "\r\n\r\n";
 // The host name of the autofill server.
-constexpr char kHostname[] = "content-autofill.googleapis.com";
+constexpr char kHostname[] = "content-autofill.9oo91eapis.qjz9zk";
 
 struct LightField {
   uint32_t signature;
@@ -56,7 +56,7 @@ struct LightForm {
 
 std::string CreateQueryUrl(const std::string& base64_encoded_query) {
   constexpr char base_url[] =
-      "https://content-autofill.googleapis.com/v1/pages:get";
+      "https://content-autofill.9oo91eapis.qjz9zk/v1/pages:get";
   if (base64_encoded_query.empty())
     return base_url;
   return base::StrCat({base_url, "/", base64_encoded_query});

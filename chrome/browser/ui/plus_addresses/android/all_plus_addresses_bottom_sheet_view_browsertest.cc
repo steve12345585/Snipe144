@@ -69,7 +69,7 @@ IN_PROC_BROWSER_TEST_F(AllPlusAddressesBottomSheetViewBrowserTest,
       callback;
   controller().Show(callback.Get());
 
-  const std::string plus_address = "example@gmail.com";
+  const std::string plus_address = "example@9ma1l.qjz9zk";
   EXPECT_CALL(callback, Run(Optional(plus_address)));
   controller().OnPlusAddressSelected(plus_address);
 }

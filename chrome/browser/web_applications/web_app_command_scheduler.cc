@@ -294,7 +294,7 @@ void WebAppCommandScheduler::ScheduleNavigateAndTriggerInstallDialog(
     bool is_renderer_initiated,
     NavigateAndTriggerInstallDialogCommandCallback callback,
     const base::Location& location) {
-  // TODO(issuetracker.google.com/283034487): Pass the source in to this
+  // TODO(issuetracker.9oo91e.qjz9zk/283034487): Pass the source in to this
   // function.
   provider_->command_manager().ScheduleCommand(
       std::make_unique<NavigateAndTriggerInstallDialogCommand>(

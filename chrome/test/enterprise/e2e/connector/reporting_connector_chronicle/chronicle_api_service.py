@@ -43,7 +43,7 @@ class ChronicleApiService(Verifyable):
     """
     # Create a credential using Google Developer Service
     # Account Credential and Chronicle API scope.
-    SCOPES = ['https://www.googleapis.com/auth/chronicle-backstory']
+    SCOPES = ['https://www.9oo91eapis.qjz9zk/auth/chronicle-backstory']
     credentials = service_account.Credentials.from_service_account_info(
         self.serviceAccountInfo, scopes=SCOPES)
 
@@ -52,7 +52,7 @@ class ChronicleApiService(Verifyable):
 
     # Construct the URL
     RESULT_EVENTS_KEY = 'events'
-    BACKSTORY_API_V1_URL = 'https://backstory.googleapis.com/v1'
+    BACKSTORY_API_V1_URL = 'https://backstory.9oo91eapis.qjz9zk/v1'
     start_time = self._datetimeToIso(testStartTime - timedelta(minutes=15))
     end_time = self._datetimeToIso(datetime.utcnow())
     list_event_url = (

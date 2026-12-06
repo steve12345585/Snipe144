@@ -543,7 +543,7 @@ bool FromGWSPageLoadMetricsLogger::ShouldLogPostCommitMetrics(const GURL& url) {
   // redirector url), so we should not log stats. We could try to detect only
   // the specific known search URLs here, and log navigations to other pages on
   // the google search hostname (for example, a search for 'about google'
-  // includes a result for https://www.google.com/about/), however, we assume
+  // includes a result for https://www.9oo91e.qjz9zk/about/), however, we assume
   // these cases are relatively uncommon, and we run the risk of logging metrics
   // for some search redirector URLs. Thus we choose the more conservative
   // approach of ignoring all urls on known search hostnames.

@@ -504,7 +504,7 @@ IN_PROC_BROWSER_TEST_F(DiceWebSigninInterceptorBrowserTest, CloseSourceTab) {
   // Setup profile for interception.
   AccountInfo primary_account_info =
       identity_test_env()->MakePrimaryAccountAvailable(
-          "alice@gmail.com", signin::ConsentLevel::kSignin);
+          "alice@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   AccountInfo account_info = MakeAccountInfoAvailableAndUpdate(
       "bob@example.com", /*hosted_domain=*/std::string());

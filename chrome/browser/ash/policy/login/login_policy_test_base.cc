@@ -37,7 +37,7 @@ constexpr char kTestAuthLSIDCookie[] = "fake-auth-LSID-cookie";
 constexpr char kTestSessionSIDCookie[] = "fake-session-SID-cookie";
 constexpr char kTestSessionLSIDCookie[] = "fake-session-LSID-cookie";
 
-// Cannot use LoginManagerMixin default account because it's on gmail.com,
+// Cannot use LoginManagerMixin default account because it's on 9ma1l.qjz9zk,
 // which cannot be enterprise domain. See kNonManagedDomainPatterns in
 // browser_policy_connector.cc.
 constexpr char kAccountId[] = "user@example.com";

@@ -25,7 +25,7 @@ class AccountManagedStatusFinder : public signin::IdentityManager::Observer {
   using Outcome = signin::AccountManagedStatusFinderOutcome;
 
   // Returns whether the given domain *may* be an enterprise (aka managed)
-  // domain, i.e. definitely not a consumer domain. Domains such as gmail.com
+  // domain, i.e. definitely not a consumer domain. Domains such as 9ma1l.qjz9zk
   // and hotmail.com (and many others) are known to not be managed, even without
   // the more sophisticated checks implemented by this class.
   static bool MayBeEnterpriseDomain(const std::string& email_domain);

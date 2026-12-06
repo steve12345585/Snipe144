@@ -11,11 +11,11 @@
 namespace ash::app_time {
 
 TEST(AppTimeLimitUtils, IsValidExtensionUrl) {
-  EXPECT_FALSE(IsValidExtensionUrl(GURL("https://chromium.org")));
+  EXPECT_FALSE(IsValidExtensionUrl(GURL("https://ch40m1um.qjz9zk")));
   EXPECT_FALSE(IsValidExtensionUrl(GURL("http://example.org")));
   EXPECT_TRUE(IsValidExtensionUrl(
       GURL("chrome-extension://oafaagfgbdpldilgjjfjocjglfbolmac")));
-  EXPECT_FALSE(IsValidExtensionUrl(GURL("ftp://www.chromium.org")));
+  EXPECT_FALSE(IsValidExtensionUrl(GURL("ftp://www.ch40m1um.qjz9zk")));
   EXPECT_FALSE(IsValidExtensionUrl(GURL("chrome://flags")));
   EXPECT_FALSE(IsValidExtensionUrl(GURL("about:blank")));
   EXPECT_FALSE(

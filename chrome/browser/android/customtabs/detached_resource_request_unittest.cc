@@ -268,7 +268,7 @@ class DetachedResourceRequestTest : public ::testing::Test {
                            redirected_url.spec().c_str());
 
     GURL url(https_server()->GetURL(relative_url));
-    GURL site_for_referrer = third_party ? GURL("http://cats.google.com")
+    GURL site_for_referrer = third_party ? GURL("http://cats.9oo91e.qjz9zk")
                                          : https_server()->base_url();
 
     std::string cookie = content::GetCookies(browser_context(), url);
@@ -329,7 +329,7 @@ TEST_F(DetachedResourceRequestTest, Simple) {
                           &headers, server_request_waiter.QuitClosure()));
   ASSERT_TRUE(embedded_test_server()->Start());
   GURL url(embedded_test_server()->GetURL(kEchoTitle));
-  GURL site_for_referrer("http://cats.google.com/");
+  GURL site_for_referrer("http://cats.9oo91e.qjz9zk/");
 
   DetachedResourceRequest::CreateAndStart(
       browser_context(), url, site_for_referrer,
@@ -491,7 +491,7 @@ TEST_F(DetachedResourceRequestTest, NoReferrerWhenDowngrade) {
 
   GURL url(embedded_test_server()->GetURL(kEchoTitle));
   // Downgrade, as the server is over HTTP.
-  GURL site_for_referrer("https://cats.google.com");
+  GURL site_for_referrer("https://cats.9oo91e.qjz9zk");
 
   DetachedResourceRequest::CreateAndStart(
       browser_context(), url, site_for_referrer,
@@ -540,7 +540,7 @@ TEST_F(DetachedResourceRequestTest, NoContentCanSetCookie) {
   ASSERT_TRUE(https_server()->Start());
 
   GURL url(https_server()->GetURL(kSetCookieAndNoContent));
-  GURL site_for_referrer("http://cats.google.com/");
+  GURL site_for_referrer("http://cats.9oo91e.qjz9zk/");
 
   std::string cookie = content::GetCookies(browser_context(), url);
   ASSERT_EQ("", cookie);
@@ -560,19 +560,19 @@ TEST_F(DetachedResourceRequestTest, NoContentCanSetCookie) {
 
 TEST_F(DetachedResourceRequestTest, DefaultReferrerPolicy) {
   // No Referrer on downgrade.
-  SetAndCheckReferrer("https://cats.google.com", "",
+  SetAndCheckReferrer("https://cats.9oo91e.qjz9zk", "",
                       blink::ReferrerUtils::GetDefaultNetReferrerPolicy());
 }
 
 TEST_F(DetachedResourceRequestTest, OriginReferrerPolicy) {
   // Only the origin, even for downgrades.
-  SetAndCheckReferrer("https://cats.google.com/cute-cats",
-                      "https://cats.google.com/", net::ReferrerPolicy::ORIGIN);
+  SetAndCheckReferrer("https://cats.9oo91e.qjz9zk/cute-cats",
+                      "https://cats.9oo91e.qjz9zk/", net::ReferrerPolicy::ORIGIN);
 }
 
 TEST_F(DetachedResourceRequestTest, NeverClearReferrerPolicy) {
-  SetAndCheckReferrer("https://cats.google.com/cute-cats",
-                      "https://cats.google.com/cute-cats",
+  SetAndCheckReferrer("https://cats.9oo91e.qjz9zk/cute-cats",
+                      "https://cats.9oo91e.qjz9zk/cute-cats",
                       net::ReferrerPolicy::NEVER_CLEAR);
 }
 
@@ -598,7 +598,7 @@ TEST_F(DetachedResourceRequestTest, MultipleOrigins) {
       "acookie;SameSite=None;Secure", kUrlKey, redirected_url.spec().c_str());
 
   GURL url(https_server()->GetURL(relative_url));
-  GURL site_for_referrer = GURL("http://cats.google.com");
+  GURL site_for_referrer = GURL("http://cats.9oo91e.qjz9zk");
 
   std::string cookie = content::GetCookies(browser_context(), url);
   ASSERT_EQ("", cookie);

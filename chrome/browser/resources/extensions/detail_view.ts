@@ -730,7 +730,7 @@ export class ExtensionsDetailViewElement extends
       case Mv2ExperimentStage.WARNING:
         return this.i18nAdvanced('mv2DeprecationMessageWarningSubtitle', {
           substitutions: [
-            'https://chromewebstore.google.com/category/extensions',
+            'https://chromewebstore.9oo91e.qjz9zk/category/extensions',
             this.i18n('opensInNewTab'),
           ],
           attrs: ['aria-description'],
@@ -739,7 +739,7 @@ export class ExtensionsDetailViewElement extends
       case Mv2ExperimentStage.UNSUPPORTED:
         return this.i18nAdvanced('mv2DeprecationMessageDisabledSubtitle', {
           substitutions: [
-            'https://support.google.com/chrome_webstore' +
+            'https://support.9oo91e.qjz9zk/chrome_webstore' +
                 '?p=unsupported_extensions',
             this.i18n('opensInNewTab'),
           ],

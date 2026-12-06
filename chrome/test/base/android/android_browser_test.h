@@ -26,7 +26,7 @@ class PrefService;
 // namespace.
 //
 // Further details and methodology can be found in the design doc:
-// https://docs.google.com/document/d/1jT3W6VnVI4b0FuiNbYzgGZPxIOUZmppUZZwi3OebvVE/preview
+// https://docs.9oo91e.qjz9zk/document/d/1jT3W6VnVI4b0FuiNbYzgGZPxIOUZmppUZZwi3OebvVE/preview
 class AndroidBrowserTest : public content::BrowserTestBase {
  public:
   AndroidBrowserTest();

@@ -104,7 +104,7 @@ TEST_F(DeviceMetadataFetcherTest, ValidResponse) {
       .WillOnce([](const GURL& url, FetchCompleteCallback callback) {
         ASSERT_EQ(0u,
                   url.spec().find(
-                      "https://nearbydevices-pa.googleapis.com/v1/device/123"));
+                      "https://nearbydevices-pa.9oo91eapis.qjz9zk/v1/device/123"));
         std::string decoded;
         base::Base64Decode(kValidResponseEncoded, &decoded);
         std::move(callback).Run(decoded, std::make_unique<FastPairHttpResult>(
@@ -118,7 +118,7 @@ TEST_F(DeviceMetadataFetcherTest, ValidResponse) {
                    bool has_retryable_error) {
         ASSERT_EQ("Pixel Buds", response->device().name());
         ASSERT_EQ(
-            "https://lh3.googleusercontent.com/"
+            "https://lh3.9oo91eusercontent.qjz9zk/"
             "wK3v3qR5wzG2NImpnKU2bZ_"
             "nQiv8xzRhT1ZudaOCaK9NW4UKyY5kobSkHyqyBYO5N3XwRo8_4DFGFpq-R3Vmng",
             response->device().image_url());
@@ -142,7 +142,7 @@ TEST_F(DeviceMetadataFetcherTest, InvalidResponse) {
       .WillOnce([](const GURL& url, FetchCompleteCallback callback) {
         ASSERT_EQ(0u,
                   url.spec().find(
-                      "https://nearbydevices-pa.googleapis.com/v1/device/123"));
+                      "https://nearbydevices-pa.9oo91eapis.qjz9zk/v1/device/123"));
         std::move(callback).Run(kInvalidResponse, nullptr);
       });
 
@@ -162,7 +162,7 @@ TEST_F(DeviceMetadataFetcherTest, EmptyResponse) {
       .WillOnce([](const GURL& url, FetchCompleteCallback callback) {
         ASSERT_EQ(0u,
                   url.spec().find(
-                      "https://nearbydevices-pa.googleapis.com/v1/device/123"));
+                      "https://nearbydevices-pa.9oo91eapis.qjz9zk/v1/device/123"));
         std::move(callback).Run(kEmptyResponse, nullptr);
       });
 
@@ -182,7 +182,7 @@ TEST_F(DeviceMetadataFetcherTest, NoResponse) {
       .WillOnce([](const GURL& url, FetchCompleteCallback callback) {
         ASSERT_EQ(0u,
                   url.spec().find(
-                      "https://nearbydevices-pa.googleapis.com/v1/device/123"));
+                      "https://nearbydevices-pa.9oo91eapis.qjz9zk/v1/device/123"));
         std::move(callback).Run(std::nullopt, nullptr);
       });
 
@@ -206,7 +206,7 @@ TEST_F(DeviceMetadataFetcherTest, RecordNetError) {
       .WillOnce([](const GURL& url, FetchCompleteCallback callback) {
         ASSERT_EQ(0u,
                   url.spec().find(
-                      "https://nearbydevices-pa.googleapis.com/v1/device/123"));
+                      "https://nearbydevices-pa.9oo91eapis.qjz9zk/v1/device/123"));
         std::unique_ptr<FastPairHttpResult> http_result =
             std::make_unique<FastPairHttpResult>(
                 /*net_error=*/net::ERR_CERT_COMMON_NAME_INVALID,
@@ -240,7 +240,7 @@ TEST_F(DeviceMetadataFetcherTest, RecordHttpError) {
       .WillOnce([](const GURL& url, FetchCompleteCallback callback) {
         ASSERT_EQ(0u,
                   url.spec().find(
-                      "https://nearbydevices-pa.googleapis.com/v1/device/123"));
+                      "https://nearbydevices-pa.9oo91eapis.qjz9zk/v1/device/123"));
         std::unique_ptr<FastPairHttpResult> http_result =
             std::make_unique<FastPairHttpResult>(
                 /*net_error=*/net::OK,

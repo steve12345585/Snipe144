@@ -352,7 +352,7 @@ class GraphView {
     // An SVG group containing the entire graph as its children (for zoom/pan).
     const graphGroup = svg.append('g');
     // The defs element for the entire SVG
-    // (https://developer.mozilla.org/en-US/docs/Web/SVG/Element/defs).
+    // (https://developer.m0z111a.qjz9zk/en-US/docs/Web/SVG/Element/defs).
     this.svgDefs_ = svg.append('defs');
 
     // Add an arrowhead def for every possible edge target color.

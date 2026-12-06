@@ -25,12 +25,12 @@ interface HTMLDialogElement {
   showModal(): void;
 }
 
-// https://developer.mozilla.org/en-US/docs/Web/API/UIEvent/sourceCapabilities
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/UIEvent/sourceCapabilities
 interface UIEvent extends Event {
   readonly sourceCapabilities: InputDeviceCapabilities|null;
 }
 
-// https://developer.mozilla.org/en-US/docs/Web/API/InputDeviceCapabilities
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/InputDeviceCapabilities
 declare class InputDeviceCapabilities {
   readonly firesTouchEvents: boolean;
   readonly pointerMovementScrolls: boolean;
@@ -38,14 +38,14 @@ declare class InputDeviceCapabilities {
 }
 
 interface UIEventInit {
-  // https://developer.mozilla.org/en-US/docs/Web/API/UIEvent/sourceCapabilities
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/UIEvent/sourceCapabilities
   sourceCapabilities?: InputDeviceCapabilities|null;
 }
 
 // Barcode Detection API, this is currently only supported in Chrome on
 // ChromeOS, Android or macOS.
 // https://wicg.github.io/shape-detection-api/
-// https://developer.mozilla.org/en-US/docs/Web/API/BarcodeDetector
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/BarcodeDetector
 declare class BarcodeDetector {
   static getSupportedFormats(): Promise<BarcodeFormat[]>;
   constructor(barcodeDetectorOptions?: BarcodeDetectorOptions);
@@ -88,12 +88,12 @@ interface ScrollIntoViewOptions {
 
 type ScrollIntoViewContainer = 'all'|'nearest';
 
-// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/
 interface Set<T> {
   difference(other: Set<T>): Set<T>;
 }
 
-// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array/fromBase64
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array/fromBase64
 interface Uint8ArrayConstructor {
   fromBase64(string: string, options?: {
     alphabet?: string,
@@ -101,12 +101,12 @@ interface Uint8ArrayConstructor {
   }): Uint8Array;
 }
 
-// https://developer.mozilla.org/en-US/docs/Web/API/ImageCapture/grabFrame
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/ImageCapture/grabFrame
 interface ImageCapture {
   grabFrame(): Promise<ImageBitmap>;
 }
 
-// https://developer.mozilla.org/en-US/docs/Web/API/PerformanceObserver/observe
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/PerformanceObserver/observe
 interface PerformanceObserverInit {
   durationThreshold?: number;
 }

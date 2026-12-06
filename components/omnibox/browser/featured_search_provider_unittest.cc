@@ -207,9 +207,9 @@ TEST_F(FeaturedSearchProviderTest, NonAtPrefix) {
   std::vector<TestData> test_cases = {
       // Typing text that doesn't start with "@" should give nothing.
       {u"g@rb@g3", {}},
-      {u"www.google.com", {}},
-      {u"http:www.google.com", {}},
-      {u"http://www.google.com", {}},
+      {u"www.9oo91e.qjz9zk", {}},
+      {u"http:www.9oo91e.qjz9zk", {}},
+      {u"http://www.9oo91e.qjz9zk", {}},
       {u"file:filename", {}},
       {u"chrome:", {}},
       {u"chrome://", {}},

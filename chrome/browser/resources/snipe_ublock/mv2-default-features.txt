@@ -1,0 +1,8 @@
+# Default Chromium feature overrides for Manifest V2 (patch 0015).
+# These are baked into snipe.exe at compile time — users do not need shortcut flags.
+#
+# Source: Cromite "Override-the-MV2-deprecation.patch" + community testing on M137–M140.
+# Verify after each Chromium milestone bump (Google renames flags occasionally).
+
+--enable-features=AllowLegacyMV2Extensions
+--disable-features=ExtensionManifestV2Unsupported,ExtensionManifestV2Disabled,ExtensionsManifestV3Only

@@ -13,7 +13,7 @@ from telemetry.web_perf import timeline_based_measurement
 
 
 @benchmark.Info(
-    emails=['cbruni@chromium.org', 'leszeks@chromium.org', 'vahl@chromium.org'],
+    emails=['cbruni@ch40m1um.qjz9zk', 'leszeks@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
     component='Blink>JavaScript')
 class V8Top25RuntimeStats(perf_benchmark.PerfBenchmark):
   """Runtime Stats benchmark for a 25 top V8 web pages.

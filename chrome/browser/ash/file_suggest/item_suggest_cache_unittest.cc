@@ -41,7 +41,7 @@ using base::test::ScopedFeatureList;
 constexpr char kEmail[] = "test-user@example.com";
 constexpr char16_t kEmail16[] = u"test-user@example.com";
 constexpr char kRequestUrl[] =
-    "https://appsitemsuggest-pa.googleapis.com/v1/items";
+    "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items";
 constexpr char kValidJsonResponse[] = R"(
     {
       "item": [
@@ -248,7 +248,7 @@ TEST_F(ItemSuggestCacheTest, UpdateCacheDisabledByPolicy) {
 TEST_F(ItemSuggestCacheTest, UpdateCacheServerUrlIsNotHttps) {
   scoped_feature_list_.InitAndEnableFeatureWithParameters(
       *feature_,
-      {{"server_url", "http://appsitemsuggest-pa.googleapis.com/v1/items"}});
+      {{"server_url", "http://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items"}});
   std::unique_ptr<ItemSuggestCache> item_suggest_cache =
       std::make_unique<ItemSuggestCache>("en", profile_,
                                          shared_url_loader_factory_);

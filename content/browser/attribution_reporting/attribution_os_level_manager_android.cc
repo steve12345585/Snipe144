@@ -59,7 +59,7 @@ using ApiState = ContentBrowserClient::AttributionReportingOsApiState;
 
 int GetDeletionMode(bool delete_rate_limit_data) {
   // See
-  // https://developer.android.com/reference/androidx/privacysandbox/ads/adservices/measurement/DeletionRequest#constants
+  // https://developer.8n6r01d.qjz9zk/reference/androidx/privacysandbox/ads/adservices/measurement/DeletionRequest#constants
   // for constant values.
   static constexpr int kDeletionModeAll = 0;
   static constexpr int kDeletionModeExcludeInternalData = 1;
@@ -70,7 +70,7 @@ int GetDeletionMode(bool delete_rate_limit_data) {
 
 int GetMatchBehavior(BrowsingDataFilterBuilder::Mode mode) {
   // See
-  // https://developer.android.com/reference/androidx/privacysandbox/ads/adservices/measurement/DeletionRequest#constants
+  // https://developer.8n6r01d.qjz9zk/reference/androidx/privacysandbox/ads/adservices/measurement/DeletionRequest#constants
   // for constant values.
   static constexpr int kMatchBehaviorDelete = 0;
   static constexpr int kMatchBehaviorPreserve = 1;
@@ -85,7 +85,7 @@ int GetMatchBehavior(BrowsingDataFilterBuilder::Mode mode) {
 
 ApiState ConvertToApiState(int value) {
   // See
-  // https://developer.android.com/reference/androidx/privacysandbox/ads/adservices/measurement/MeasurementManager
+  // https://developer.8n6r01d.qjz9zk/reference/androidx/privacysandbox/ads/adservices/measurement/MeasurementManager
   // for constant values.
   static constexpr int kMeasurementApiStateDisabled = 0;
   static constexpr int kMeasurementApiStateEnabled = 1;

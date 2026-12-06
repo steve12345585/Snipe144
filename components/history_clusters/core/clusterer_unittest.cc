@@ -42,7 +42,7 @@ TEST_F(ClustererTest, ClusterOneVisit) {
 
   // Fill in the visits vector with 1 visit.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visits.push_back(testing::CreateClusterVisit(visit));
 
   std::vector<history::Cluster> result_clusters =
@@ -56,11 +56,11 @@ TEST_F(ClustererTest, ClusterTwoVisitsTiedByReferringVisit) {
 
   // Visit2's referrer is visit 1 and are close together.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visits.push_back(testing::CreateClusterVisit(visit));
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/next"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/next"), base::Time::FromTimeT(2));
   visit2.referring_visit_of_redirect_chain_start = 1;
   visits.push_back(testing::CreateClusterVisit(visit2));
 
@@ -75,18 +75,18 @@ TEST_F(ClustererTest, ClusterTwoVisitsTiedByOpenerVisitOverReferrer) {
   std::vector<history::ClusterVisit> visits;
 
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visits.push_back(testing::CreateClusterVisit(visit));
 
   // Visit2's referrer is visit 5 and are close together. Have the visit IDs be
   // misordered to ensure that the visits are sorted by visit time rather than
   // by ID.
   history::AnnotatedVisit visit5 = testing::CreateDefaultAnnotatedVisit(
-      5, GURL("https://google.com/somepage"), base::Time::FromTimeT(2));
+      5, GURL("https://9oo91e.qjz9zk/somepage"), base::Time::FromTimeT(2));
   visits.push_back(testing::CreateClusterVisit(visit5));
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/next"), base::Time::FromTimeT(3));
+      2, GURL("https://9oo91e.qjz9zk/next"), base::Time::FromTimeT(3));
   visit2.referring_visit_of_redirect_chain_start = 1;
   visit2.opener_visit_of_redirect_chain_start = 5;
   visits.push_back(testing::CreateClusterVisit(visit2));
@@ -106,11 +106,11 @@ TEST_F(ClustererTest, ClusterTwoVisitsTiedByOpenerVisit) {
   // misordered to ensure that the visits are sorted by visit time rather than
   // by ID.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      5, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      5, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visits.push_back(testing::CreateClusterVisit(visit));
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/next"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/next"), base::Time::FromTimeT(2));
   visit2.opener_visit_of_redirect_chain_start = 5;
   visits.push_back(testing::CreateClusterVisit(visit2));
 
@@ -126,11 +126,11 @@ TEST_F(ClustererTest, ClusterTwoVisitsTiedBySimilarVisit) {
 
   // Visit2 has the same URL as Visit1.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/#stripped"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/#stripped"), base::Time::FromTimeT(1));
   visits.push_back(testing::CreateClusterVisit(visit));
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(2));
   visits.push_back(testing::CreateClusterVisit(visit2));
 
   std::vector<history::Cluster> result_clusters =
@@ -174,7 +174,7 @@ TEST_F(ClustererTest, MultipleClusters) {
   visits.push_back(testing::CreateClusterVisit(visit));
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(2));
   visit2.referring_visit_of_redirect_chain_start = 1;
   // Set the visit duration to be 2x the default so it has the same duration
   // after |visit| and |visit4| are deduped.
@@ -208,7 +208,7 @@ TEST_F(ClustererTest, SplitClusterOnNavigationTime) {
   std::vector<history::ClusterVisit> visits;
 
   history::AnnotatedVisit visit =
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/"));
   visit.visit_row.visit_time = base::Time::Now();
   visits.push_back(testing::CreateClusterVisit(visit));
 
@@ -239,7 +239,7 @@ TEST_F(ClustererTest, SplitClusterOnSearchVisit) {
   std::vector<history::ClusterVisit> visits;
 
   history::AnnotatedVisit visit =
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/"));
   visit.visit_row.visit_time = base::Time::Now();
   visits.push_back(testing::CreateClusterVisit(visit));
 

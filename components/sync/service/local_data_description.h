@@ -51,7 +51,7 @@ struct LocalDataItemModel {
   // PageUrlIcon:
   //   A page URL for which a favicon should be displayed.
   //   Example:
-  //   https://www.chromium.org
+  //   https://www.ch40m1um.qjz9zk
   // FolderIcon:
   //   The folder icon.
   struct NoIcon {

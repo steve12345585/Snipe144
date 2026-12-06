@@ -12,7 +12,7 @@
       {
         "policies": {
           "SameOriginTabCaptureAllowedByOrigins": [
-            "[*.]google.com",
+            "[*.]9oo91e.qjz9zk",
             "example.com",
             "https://example2.com"
           ]
@@ -20,7 +20,7 @@
         "prefs": {
           "hardware.same_origin_tab_capture_allowed_by_origins": {
             "value": [
-              "[*.]google.com",
+              "[*.]9oo91e.qjz9zk",
               "example.com",
               "https://example2.com"
             ]

@@ -37,7 +37,7 @@ class FramebustingBrowserTest : public ContentBrowserTest {
 // different origin (sometimes called "framebusting") without user activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest, FailsWithoutUserActivation) {
   ASSERT_TRUE(NavigateToURL(
       shell(), embedded_test_server()->GetURL("/defaultresponse")));
@@ -60,7 +60,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest, FailsWithoutUserActivation) {
 // origin (sometimes called "framebusting") with user activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest, SucceedsWithUserActivation) {
   ASSERT_TRUE(NavigateToURL(
       shell(), embedded_test_server()->GetURL("/defaultresponse")));
@@ -85,7 +85,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest, SucceedsWithUserActivation) {
 // a couple `setTimeout()` calls.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
                        SucceedsWithAsyncUserActivation) {
   ASSERT_TRUE(NavigateToURL(
@@ -121,7 +121,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
 // "framebusting") without user activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
                        FailsFromGrandchildPrivilegeEscalationInSandboxFlags) {
   ASSERT_TRUE(NavigateToURL(
@@ -153,7 +153,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
 // different origin (sometimes called "framebusting") without user activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
                        FailsFromGrandchildPrivilegeEscalationInDeliveredFlags) {
   ASSERT_TRUE(NavigateToURL(
@@ -188,7 +188,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
 // activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
                        FailsFromChildPrivilegeEscalationInDeliveredFlags) {
   ASSERT_TRUE(NavigateToURL(
@@ -216,7 +216,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
 // different origin (sometimes called "framebusting") without user activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest, FailsAfterCrossSiteNavigation) {
   ASSERT_TRUE(NavigateToURL(
       shell(), embedded_test_server()->GetURL("/defaultresponse")));
@@ -255,7 +255,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest, FailsAfterCrossSiteNavigation) {
 // activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
                        SucceedsAfterSameSiteNavigation) {
   ASSERT_TRUE(NavigateToURL(
@@ -290,7 +290,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
 // "framebusting") without transient user activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
                        FailsAfterSameSiteNavigationWithoutUserActivation) {
   ASSERT_TRUE(NavigateToURL(
@@ -358,7 +358,7 @@ IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
 // belonging to the top frame's origin without user activation.
 //
 // This is non-standard, unspecified behavior.
-// See also https://www.chromestatus.com/features/5851021045661696.
+// See also https://www.ch40mestatus.qjz9zk/features/5851021045661696.
 IN_PROC_BROWSER_TEST_F(FramebustingBrowserTest,
                        SucceedsInSameOriginWithoutUserActivation) {
   ASSERT_TRUE(NavigateToURL(

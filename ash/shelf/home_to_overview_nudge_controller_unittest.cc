@@ -748,7 +748,7 @@ TEST_P(HomeToOverviewNudgeControllerTestWithA11yPrefs,
   // Enters tablet mode and sets up two minimized windows. This should not
   // trigger the nudge show timer because shelf controls are on.
   TabletModeControllerTestApi().EnterTabletMode();
-  SimulateNewUserFirstLogin("test@gmail.com");
+  SimulateNewUserFirstLogin("test@9ma1l.qjz9zk");
   ScopedWindowList windows = CreateAndMinimizeWindows(2);
 
   EXPECT_FALSE(GetNudgeController());

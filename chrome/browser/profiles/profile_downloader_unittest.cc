@@ -23,11 +23,11 @@
 namespace {
 
 const char kTestEmail[] = "test@example.com";
-const char kTestHostedDomain[] = "google.com";
+const char kTestHostedDomain[] = "9oo91e.qjz9zk";
 const char kTestFullName[] = "full_name";
 const char kTestGivenName[] = "given_name";
 const char kTestLocale[] = "locale";
-const char kTestValidPictureURL[] = "http://www.google.com/";
+const char kTestValidPictureURL[] = "http://www.9oo91e.qjz9zk/";
 const char kTestInvalidPictureURL[] = "invalid_picture_url";
 
 } // namespace

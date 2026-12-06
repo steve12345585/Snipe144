@@ -208,9 +208,9 @@ TEST_F(ChromeContentBrowserClientTest, ShouldAssignSiteForURL) {
   EXPECT_FALSE(content::SiteInstance::ShouldAssignSiteForURL(
       GURL("chrome-native://test")));
   EXPECT_TRUE(content::SiteInstance::ShouldAssignSiteForURL(
-      GURL("http://www.google.com")));
+      GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(content::SiteInstance::ShouldAssignSiteForURL(
-      GURL("https://www.google.com")));
+      GURL("https://www.9oo91e.qjz9zk")));
 }
 
 // BrowserWithTestWindowTest doesn't work on Android.
@@ -233,8 +233,8 @@ TEST_F(ChromeContentBrowserClientWindowTest, OpenURL) {
 
   int previous_count = browser()->tab_strip_model()->count();
 
-  GURL urls[] = {GURL("https://www.google.com"),
-                 GURL("https://www.chromium.org")};
+  GURL urls[] = {GURL("https://www.9oo91e.qjz9zk"),
+                 GURL("https://www.ch40m1um.qjz9zk")};
 
   for (const GURL& url : urls) {
     content::OpenURLParams params(url, content::Referrer(),
@@ -366,7 +366,7 @@ TEST_F(ChromeContentBrowserClientWindowTest, AutomaticBeaconCredentials) {
 TEST_F(ChromeContentBrowserClientWindowTest, GetAutoPipInfo_AutoPipReason) {
   ChromeContentBrowserClient client;
 
-  const GURL url("https://www.google.com");
+  const GURL url("https://www.9oo91e.qjz9zk");
   content::OpenURLParams params(url, content::Referrer(),
                                 WindowOpenDisposition::NEW_FOREGROUND_TAB,
                                 ui::PAGE_TRANSITION_AUTO_TOPLEVEL, false);
@@ -1261,7 +1261,7 @@ TEST_F(ChromeContentBrowserClientCaptivePortalBrowserTest,
        NotCaptivePortalWindow) {
   auto network_context =
       SetupForTracking(false /* expected_disable_secure_dns */);
-  NavigateAndCommit(GURL("https://www.google.com"), ui::PAGE_TRANSITION_LINK);
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"), ui::PAGE_TRANSITION_LINK);
   EXPECT_TRUE(network_context->WaitAndGetInvokedURLLoaderFactory());
 }
 
@@ -1275,7 +1275,7 @@ TEST_F(ChromeContentBrowserClientCaptivePortalBrowserTest,
       base::NullCallback());
   captive_portal::CaptivePortalTabHelper::FromWebContents(web_contents())
       ->set_window_type(captive_portal::CaptivePortalWindowType::kPopup);
-  NavigateAndCommit(GURL("https://www.google.com"), ui::PAGE_TRANSITION_LINK);
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"), ui::PAGE_TRANSITION_LINK);
   EXPECT_TRUE(network_context->WaitAndGetInvokedURLLoaderFactory());
 }
 #endif
@@ -1309,7 +1309,7 @@ TEST_F(ChromeContentBrowserClientStoragePartitionTest,
   TestChromeContentBrowserClient test_content_browser_client;
   content::StoragePartitionConfig config =
       test_content_browser_client.GetStoragePartitionConfigForSite(
-          &profile_, GURL("https://google.com"));
+          &profile_, GURL("https://9oo91e.qjz9zk"));
 
   EXPECT_EQ(CreateDefaultStoragePartitionConfig(), config);
 }

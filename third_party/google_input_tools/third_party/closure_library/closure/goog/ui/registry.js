@@ -14,7 +14,7 @@
 
 /**
  * @fileoverview Global renderer and decorator registry.
- * @author attila@google.com (Attila Bodis)
+ * @author attila@9oo91e.qjz9zk (Attila Bodis)
  */
 
 goog.provide('goog.ui.registry');

@@ -145,7 +145,7 @@ class BoundSessionHeaderModificationDelegateImplTest : public testing::Test {
 };
 
 TEST_F(BoundSessionHeaderModificationDelegateImplTest, GaiaResponse) {
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   TestResponseAdapter gaia_response_adapter(response_url);
   AddValidGoogleRegistrationHeader(&gaia_response_adapter,
                                    /*registration_path=*/"startsession");
@@ -166,7 +166,7 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest, GaiaResponse) {
 
 TEST_F(BoundSessionHeaderModificationDelegateImplTest,
        GaiaMultiSessionResponse) {
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   TestResponseAdapter gaia_response_adapter(response_url);
   AddValidGoogleRegistrationHeader(&gaia_response_adapter,
                                    /*registration_path=*/"startsession");
@@ -191,10 +191,10 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest,
 // frames get handled.
 TEST_F(BoundSessionHeaderModificationDelegateImplTest,
        GaiaGoogleOriginResponse) {
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   TestResponseAdapter gaia_response_adapter(response_url);
   gaia_response_adapter.SetRequestTopFrameOrigin(
-      url::Origin::Create(GURL("https://mail.google.com")));
+      url::Origin::Create(GURL("https://mail.9oo91e.qjz9zk")));
   AddValidGoogleRegistrationHeader(&gaia_response_adapter,
                                    /*registration_path=*/"startsession");
   ASSERT_THAT(
@@ -216,7 +216,7 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest,
 // top frames are ignored.
 TEST_F(BoundSessionHeaderModificationDelegateImplTest, GaiaThirdPartyResponse) {
   TestResponseAdapter gaia_response_adapter(
-      GURL("https://accounts.google.com"));
+      GURL("https://accounts.9oo91e.qjz9zk"));
   gaia_response_adapter.SetRequestTopFrameOrigin(
       url::Origin::Create(GURL("https://example.org")));
   AddValidGoogleRegistrationHeader(&gaia_response_adapter,
@@ -238,7 +238,7 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest, GaiaThirdPartyResponse) {
 }
 
 TEST_F(BoundSessionHeaderModificationDelegateImplTest, NonGaiaResponse) {
-  TestResponseAdapter response_adapter(GURL("https://google.com"));
+  TestResponseAdapter response_adapter(GURL("https://9oo91e.qjz9zk"));
   AddValidGoogleRegistrationHeader(&response_adapter,
                                    /*registration_path=*/"startsession");
   ASSERT_THAT(BoundSessionRegistrationFetcherParam::CreateFromHeaders(
@@ -267,7 +267,7 @@ TEST(BoundSessionDisabledHeaderModificationDelegateImplTest,
 
   signin::HeaderModificationDelegateImpl header_modification_delegate(
       profile.get());
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   TestResponseAdapter gaia_response_adapter(response_url);
   AddValidGoogleRegistrationHeader(&gaia_response_adapter,
                                    /*registration_path=*/"startsession");
@@ -301,7 +301,7 @@ TEST(BoundSessionDisabledHeaderModificationDelegateImplTest,
 
   signin::HeaderModificationDelegateImpl header_modification_delegate(
       profile.get());
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   TestResponseAdapter gaia_response_adapter(response_url);
   AddValidGoogleRegistrationHeader(&gaia_response_adapter,
                                    /*registration_path=*/"startsession");
@@ -318,7 +318,7 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest,
        StandardRegistrationBlocksGoogleRegistration) {
   base::test::ScopedFeatureList feature_list(
       net::features::kDeviceBoundSessions);
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   const std::string registration_path = "startsession";
   TestResponseAdapter gaia_response_adapter(response_url);
   AddValidGoogleRegistrationHeader(&gaia_response_adapter, registration_path);
@@ -340,7 +340,7 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest,
        StandardRegistrationPartiallyBlocksGoogleRegistration) {
   base::test::ScopedFeatureList feature_list(
       net::features::kDeviceBoundSessions);
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   const std::string common_registration_path = "common_startsession";
   const std::string google_registration_path = "google_startsession";
   TestResponseAdapter gaia_response_adapter(response_url);
@@ -373,7 +373,7 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest,
        StandardFeatureIgnoredWithoutStandardRegistration) {
   base::test::ScopedFeatureList feature_list(
       net::features::kDeviceBoundSessions);
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   TestResponseAdapter gaia_response_adapter(response_url);
   // Only the Google registration is provided.
   AddValidGoogleRegistrationHeader(&gaia_response_adapter,
@@ -396,7 +396,7 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest,
        StandardRegistrationIgnoredWhenPathsDontMatch) {
   base::test::ScopedFeatureList feature_list(
       net::features::kDeviceBoundSessions);
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   TestResponseAdapter gaia_response_adapter(response_url);
   AddValidGoogleRegistrationHeader(&gaia_response_adapter,
                                    /*registration_path=*/"google_startsession");
@@ -421,7 +421,7 @@ TEST_F(BoundSessionHeaderModificationDelegateImplTest,
        StandardRegistrationIgnoredWhenStandardIsDisabled) {
   base::test::ScopedFeatureList feature_list;
   feature_list.InitAndDisableFeature(net::features::kDeviceBoundSessions);
-  const GURL response_url("https://accounts.google.com");
+  const GURL response_url("https://accounts.9oo91e.qjz9zk");
   const std::string registration_path = "startsession";
   TestResponseAdapter gaia_response_adapter(response_url);
   AddValidGoogleRegistrationHeader(&gaia_response_adapter, registration_path);

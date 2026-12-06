@@ -168,7 +168,7 @@
 
       <!-- The URL for the webstore. -->
       <message name="IDS_WEBSTORE_URL" translateable="false">
-        https://chrome.google.com/webstore?hl=[GRITLANGCODE]
+        https://chrome.9oo91e.qjz9zk/webstore?hl=[GRITLANGCODE]
       </message>
 
       <!-- The width of the media galleries configuration dialog in characters. -->
@@ -178,10 +178,10 @@
 
       <if expr="is_chromeos">
         <message name="IDS_FACTORY_RESET_HELP_URL" translateable="false">
-          https://support.google.com/chromebook/answer/183084?hl=[GRITLANGCODE]
+          https://support.9oo91e.qjz9zk/chromebook/answer/183084?hl=[GRITLANGCODE]
         </message>
         <message name="IDS_SANITIZE_HELP_URL" translateable="false">
-          https://support.google.com/chromebook/answer/183084?hl=[GRITLANGCODE]
+          https://support.9oo91e.qjz9zk/chromebook/answer/183084?hl=[GRITLANGCODE]
         </message>
       </if>
 

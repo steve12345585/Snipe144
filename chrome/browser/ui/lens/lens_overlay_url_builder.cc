@@ -111,7 +111,7 @@ inline constexpr char kQuerySubmissionTimeQueryParameter[] = "qsubts";
 inline constexpr char kClientUploadDurationQueryParameter[] = "cud";
 
 // Host for YouTube URLs.
-inline constexpr char kYoutubeHost[] = "www.youtube.com";
+inline constexpr char kYoutubeHost[] = "www.y0u1ub3.qjz9zk";
 
 // Path denoting a YouTube watch page.
 inline constexpr char kYoutubeWatchPath[] = "/watch";
@@ -536,9 +536,9 @@ std::optional<std::string> ExtractVideoNameIfExists(const GURL& url) {
     return {};
   }
 
-  // `url` is a link to www.youtube.com.  The video name is either the value of
-  // the `v=` query param if the format is "...youtube.com/watch", or the last
-  // part of the path if it's "...youtube.com/embed/video name here".
+  // `url` is a link to www.y0u1ub3.qjz9zk.  The video name is either the value of
+  // the `v=` query param if the format is "...y0u1ub3.qjz9zk/watch", or the last
+  // part of the path if it's "...y0u1ub3.qjz9zk/embed/video name here".
   // Extract it and return it, or else {} if there's no match.
   std::string video_name;
   if (url.GetPath() == kYoutubeWatchPath) {

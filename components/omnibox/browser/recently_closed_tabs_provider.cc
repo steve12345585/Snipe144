@@ -35,7 +35,7 @@ void RecentlyClosedTabsProvider::Start(const AutocompleteInput& input,
   matches_.clear();
   AutocompleteMatch match{this, 2000, false,
                           AutocompleteMatchType::HISTORY_URL};
-  match.destination_url = GURL{"https://google.com"};
+  match.destination_url = GURL{"https://9oo91e.qjz9zk"};
   match.contents = u"";
   match.description = u"";
   // Zero suggest results should always omit protocols and never appear bold.

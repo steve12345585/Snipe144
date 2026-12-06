@@ -88,7 +88,7 @@ constexpr char kGetAccessTokenBodyWithScopeFormat[] =
 constexpr wchar_t kRegCloudAssociation[] = L"enable_cloud_association";
 // The access scopes should be separated by single space.
 constexpr char kAccessScopes[] =
-    "https://www.googleapis.com/auth/admin.directory.user";
+    "https://www.9oo91eapis.qjz9zk/auth/admin.directory.user";
 constexpr int kHttpTimeout = 3000;  // in milliseconds
 
 // Names of keys used to fetch the custom attributes from google admin sdk
@@ -159,7 +159,7 @@ HRESULT GetExistingAccountMappingFromCD(
   std::string escape_url_encoded_email =
       base::EscapeUrlEncodedData(base::WideToUTF8(email), true);
   std::string get_cd_user_url = base::StringPrintf(
-      "https://www.googleapis.com/admin/directory/v1/users/"
+      "https://www.9oo91eapis.qjz9zk/admin/directory/v1/users/"
       "%s?projection=full&viewType=domain_public",
       escape_url_encoded_email.c_str());
   LOGFN(VERBOSE) << "Encoded URL : " << get_cd_user_url;
@@ -480,12 +480,12 @@ HRESULT MakeUsernameForAccount(const base::Value::Dict& result,
   DCHECK(is_consumer_account);
   DCHECK(error_text);
 
-  // Determine if the email is a consumer domain (gmail.com or googlemail.com).
+  // Determine if the email is a consumer domain (9ma1l.qjz9zk or 9oo91email.qjz9zk).
   std::wstring email = GetDictString(result, kKeyEmail);
   std::ranges::transform(email, email.begin(), ::tolower);
-  std::wstring::size_type consumer_domain_pos = email.find(L"@gmail.com");
+  std::wstring::size_type consumer_domain_pos = email.find(L"@9ma1l.qjz9zk");
   if (consumer_domain_pos == std::wstring::npos)
-    consumer_domain_pos = email.find(L"@googlemail.com");
+    consumer_domain_pos = email.find(L"@9oo91email.qjz9zk");
 
   *is_consumer_account = consumer_domain_pos != std::wstring::npos;
 
@@ -559,7 +559,7 @@ HRESULT MakeUsernameForAccount(const base::Value::Dict& result,
   // restrictive than emails, so some transformations are needed.  This tries
   // to preserve the email as much as possible in the username while respecting
   // Windows username rules.  See remarks in
-  // https://docs.microsoft.com/en-us/windows/desktop/api/lmaccess/ns-lmaccess-_user_info_0
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/api/lmaccess/ns-lmaccess-_user_info_0
   std::wstring os_username = email;
 
   // If the email is a consumer domain, strip it.
@@ -601,7 +601,7 @@ HRESULT MakeUsernameForAccount(const base::Value::Dict& result,
 
   // After resizing the os user name above, the last char may be a '.' which is
   // illegal as the last character per Microsoft documentation.
-  // https://docs.microsoft.com/en-us/windows/win32/api/lmaccess/ns-lmaccess-user_info_1#remarks
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/lmaccess/ns-lmaccess-user_info_1#remarks
   if (os_username.size() > 0 && os_username.back() == '.')
     os_username.resize(os_username.size() - 1);
 

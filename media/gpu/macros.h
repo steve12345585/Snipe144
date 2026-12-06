@@ -17,7 +17,7 @@
 
 // Try to adhere to [1] when adding and using logging.
 // [1]
-// https://chromium.googlesource.com/chromium/src/+/main/media/README.md#dvlog
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/media/README.md#dvlog
 
 #define DVLOGF(level) DVLOG(level) << __func__ << "(): "
 #define DVLOGF_IF(level, condition) \

@@ -24,7 +24,7 @@ class Profile;
 namespace app_list {
 
 // This class is responsible for fetching SOCS cookie and adding it to the user
-// cookie jar to make sure that search done through google.com would only use
+// cookie jar to make sure that search done through 9oo91e.qjz9zk would only use
 // essential cookie and data.
 // EssentialSearchManager is still WIP.
 class EssentialSearchManager : public ash::SessionObserver,

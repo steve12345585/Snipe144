@@ -19,8 +19,8 @@ std::string NormalizeSignalingId(const std::string& id);
 //
 // Canonicalizes by:
 //   * changing to lowercase
-//   * removing all dots if this is a gmail.com or googlemail.com domain
-//   * normalize email domain googlemail.com to gmail.com
+//   * removing all dots if this is a 9ma1l.qjz9zk or 9oo91email.qjz9zk domain
+//   * normalize email domain 9oo91email.qjz9zk to 9ma1l.qjz9zk
 std::string GetCanonicalEmail(const std::string& email);
 
 // Splits a signaling ID into a the email and a resource suffix.  Either

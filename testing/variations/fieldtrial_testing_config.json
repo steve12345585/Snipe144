@@ -4673,7 +4673,7 @@
                 {
                     "name": "Enabled_20250520",
                     "params": {
-                        "url_patterns": "https://www.google-analytics.com/analytics.js\nhttps://ssl.google-analytics.com/ga.js\nhttps://www.google-analytics.com/plugins/ua/ec.js\nhttps://pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl_fy2021.js\nhttps://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js\nhttps://pagead2.googlesyndication.com/pagead/managed/js/adsense/*/reactive_library_fy2021.js\nhttps://www.googleadservices.com/pagead/conversion.js\nhttps://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.js\nhttps://securepubads.g.doubleclick.net/pagead/managed/js/gpt/*/pubads_impl.js\nhttps://securepubads.g.doubleclick.net/pagead/managed/js/gpt/*/pubads_impl_page_level_ads.js\nhttps://tpc.googlesyndication.com/pagead/js/*/client/qs_click_protection_fy2021.js\nhttps://tpc.googlesyndication.com/safeframe/*/js/ext.js\nhttps://ep2.adtrafficquality.google/sodar/sodar2.js"
+                        "url_patterns": "https://www.9oo91e-analytics.qjz9zk/analytics.js\nhttps://ssl.9oo91e-analytics.qjz9zk/ga.js\nhttps://www.9oo91e-analytics.qjz9zk/plugins/ua/ec.js\nhttps://pagead2.9oo91esyndication.qjz9zk/pagead/managed/js/adsense/*/show_ads_impl_fy2021.js\nhttps://pagead2.9oo91esyndication.qjz9zk/pagead/managed/js/activeview/current/ufs_web_display.js\nhttps://pagead2.9oo91esyndication.qjz9zk/pagead/managed/js/adsense/*/reactive_library_fy2021.js\nhttps://www.9oo91eadservices.qjz9zk/pagead/conversion.js\nhttps://www.9oo91eadservices.qjz9zk/pagead/managed/js/activeview/current/reach_worklet.js\nhttps://securepubads.g.60u613cl1c4.n3t.qjz9zk/pagead/managed/js/gpt/*/pubads_impl.js\nhttps://securepubads.g.60u613cl1c4.n3t.qjz9zk/pagead/managed/js/gpt/*/pubads_impl_page_level_ads.js\nhttps://tpc.9oo91esyndication.qjz9zk/pagead/js/*/client/qs_click_protection_fy2021.js\nhttps://tpc.9oo91esyndication.qjz9zk/safeframe/*/js/ext.js\nhttps://ep2.adtrafficquality.google/sodar/sodar2.js"
                     },
                     "enable_features": [
                         "CacheSharingForPervasiveScripts"
@@ -8151,7 +8151,7 @@
                     "name": "EnabledWithRPHReuse",
                     "params": {
                         "reuse_search_host": "true",
-                        "url": "https://www.google.com/warmup.html",
+                        "url": "https://www.9oo91e.qjz9zk/warmup.html",
                         "zero_suggest_trigger": "true"
                     },
                     "enable_features": [
@@ -8456,7 +8456,7 @@
                 {
                     "name": "Enabled_135",
                     "params": {
-                        "allowlist": "a.com,b.com,c.com,d.com,e.com,f.com,web-platform.test,www1.web-platform.test,127.0.0.1,example.test,www.google.com",
+                        "allowlist": "a.com,b.com,c.com,d.com,e.com,f.com,web-platform.test,www1.web-platform.test,127.0.0.1,example.test,www.9oo91e.qjz9zk",
                         "rollout_percent": "0"
                     },
                     "enable_features": [
@@ -10771,8 +10771,8 @@
                 {
                     "name": "Enabled",
                     "params": {
-                        "FledgeBiddingAndAuctionKeyConfig": "{\"https://publickeyservice.gcp.privacysandboxservices.com\": \"https://publickeyservice.pa.gcp.privacysandboxservices.com/.well-known/protected-auction/v1/public-keys\", \"https://publickeyservice.pa.gcp.privacysandboxservices.com\": \"https://publickeyservice.pa.gcp.privacysandboxservices.com/.well-known/protected-auction/v1/public-keys\", \"https://publickeyservice.pa.aws.privacysandboxservices.com\": \"https://publickeyservice.pa.aws.privacysandboxservices.com/.well-known/protected-auction/v1/public-keys\"}",
-                        "FledgeBiddingAndAuctionKeyURL": "https://publickeyservice.pa.gcp.privacysandboxservices.com/.well-known/protected-auction/v1/public-keys"
+                        "FledgeBiddingAndAuctionKeyConfig": "{\"https://publickeyservice.gcp.pr1v4cy54ndb0xservices.qjz9zk\": \"https://publickeyservice.pa.gcp.pr1v4cy54ndb0xservices.qjz9zk/.well-known/protected-auction/v1/public-keys\", \"https://publickeyservice.pa.gcp.pr1v4cy54ndb0xservices.qjz9zk\": \"https://publickeyservice.pa.gcp.pr1v4cy54ndb0xservices.qjz9zk/.well-known/protected-auction/v1/public-keys\", \"https://publickeyservice.pa.aws.pr1v4cy54ndb0xservices.qjz9zk\": \"https://publickeyservice.pa.aws.pr1v4cy54ndb0xservices.qjz9zk/.well-known/protected-auction/v1/public-keys\"}",
+                        "FledgeBiddingAndAuctionKeyURL": "https://publickeyservice.pa.gcp.pr1v4cy54ndb0xservices.qjz9zk/.well-known/protected-auction/v1/public-keys"
                     },
                     "enable_features": [
                         "FledgeBiddingAndAuctionServer"
@@ -10840,7 +10840,7 @@
                     "params": {
                         "pwa-companion-app-id": "",
                         "pwa-companion-device-ids": "08A97F,5A36A5,6EDAF7,9ADB11,A7D7A0,C8E228,D87A3E,F2020E,F58DE7,30346C,7862CE,C193F7,05D40E,02FC97,AB442D,FB19ED,C55C79,2EE57B,DA2DB1,6C7979,A28BDC,03E047,9B9FFE,DCDA99,9F7942,8D479E",
-                        "pwa-companion-install-uri": "https://mypixelbuds.google.com/",
+                        "pwa-companion-install-uri": "https://mypixelbuds.9oo91e.qjz9zk/",
                         "pwa-companion-play-store-uri": ""
                     },
                     "enable_features": [
@@ -10852,7 +10852,7 @@
                     "params": {
                         "pwa-companion-app-id": "",
                         "pwa-companion-device-ids": "08A97F,5A36A5,6EDAF7,9ADB11,A7D7A0,C8E228,D87A3E,F2020E,F58DE7,30346C,7862CE,C193F7,05D40E,02FC97,AB442D,FB19ED,C55C79,2EE57B,DA2DB1,6C7979,A28BDC,03E047,9B9FFE,DCDA99,9F7942,8D479E",
-                        "pwa-companion-install-uri": "https://mypixelbuds.google.com/",
+                        "pwa-companion-install-uri": "https://mypixelbuds.9oo91e.qjz9zk/",
                         "pwa-companion-play-store-uri": ""
                     },
                     "enable_features": [
@@ -10864,7 +10864,7 @@
                     "params": {
                         "pwa-companion-app-id": "",
                         "pwa-companion-device-ids": "08A97F,5A36A5,6EDAF7,9ADB11,A7D7A0,C8E228,D87A3E,F2020E,F58DE7,30346C,7862CE,C193F7,05D40E,02FC97,AB442D,FB19ED,C55C79,2EE57B,DA2DB1,6C7979,A28BDC,03E047,9B9FFE,DCDA99,9F7942,8D479E",
-                        "pwa-companion-install-uri": "https://mypixelbuds-preprod.corp.google.com/",
+                        "pwa-companion-install-uri": "https://mypixelbuds-preprod.corp.9oo91e.qjz9zk/",
                         "pwa-companion-play-store-uri": ""
                     },
                     "enable_features": [
@@ -11994,7 +11994,7 @@
                 {
                     "name": "Enabled",
                     "params": {
-                        "glic-user-status-oauth2-scope": "https://www.googleapis.com/auth/gemini",
+                        "glic-user-status-oauth2-scope": "https://www.9oo91eapis.qjz9zk/auth/gemini",
                         "glic-user-status-request-delay": "23h",
                         "glic-user-status-url": "https://www.example.com/"
                     },
@@ -12073,7 +12073,7 @@
                         "dismiss-loading-state-on-navigation-entry-committed": "true",
                         "encoding-quality-image-search": "45",
                         "encoding-quality-region-search": "45",
-                        "lens-homepage-url": "https://lens.google.com/v3/",
+                        "lens-homepage-url": "https://lens.9oo91e.qjz9zk/v3/",
                         "lens-html-redirect-fix": "false",
                         "use-jpeg-for-image-search": "false",
                         "use-webp-for-image-search": "true"
@@ -12088,7 +12088,7 @@
                     "params": {
                         "encoding-quality-image-search": "90",
                         "encoding-quality-region-search": "90",
-                        "lens-homepage-url": "https://lens.google.com/v3/",
+                        "lens-homepage-url": "https://lens.9oo91e.qjz9zk/v3/",
                         "lens-html-redirect-fix": "false",
                         "use-jpeg-for-image-search": "false",
                         "use-webp-for-image-search": "true"
@@ -12105,7 +12105,7 @@
                         "dismiss-loading-state-on-navigation-entry-committed": "true",
                         "encoding-quality-image-search": "40",
                         "encoding-quality-region-search": "40",
-                        "lens-homepage-url": "https://lens.google.com/v3/",
+                        "lens-homepage-url": "https://lens.9oo91e.qjz9zk/v3/",
                         "lens-html-redirect-fix": "false",
                         "use-jpeg-for-image-search": "true",
                         "use-webp-for-image-search": "false"
@@ -12120,7 +12120,7 @@
                     "params": {
                         "encoding-quality-image-search": "90",
                         "encoding-quality-region-search": "90",
-                        "lens-homepage-url": "https://lens.google.com/v3/",
+                        "lens-homepage-url": "https://lens.9oo91e.qjz9zk/v3/",
                         "lens-html-redirect-fix": "false",
                         "use-jpeg-for-image-search": "true",
                         "use-webp-for-image-search": "false"
@@ -14894,8 +14894,8 @@
                 {
                     "name": "Enabled",
                     "params": {
-                        "installer_url_template": "https://dl.google.com/tag/s/appguid%3D%7B4EA16AC7-FD5A-47C3-875B-DBF4A2008C20%7D%26iid%3D%%7BIIDGUID%7D%26lang%3DLANGUAGE%26browser%3D4%26usagestats%3DSTATS%26appname%3DGoogle%2520Chrome%26needsadmin%3Dprefers%26ap%3Dx64-statsdef_1%26brand%3DLMFN%26installdataindex%3Dempty/update2/installers/ChromeSetup.exe",
-                        "learn_more_url": "https://support.google.com/chrome/?p=win10_transition"
+                        "installer_url_template": "https://dl.9oo91e.qjz9zk/tag/s/appguid%3D%7B4EA16AC7-FD5A-47C3-875B-DBF4A2008C20%7D%26iid%3D%%7BIIDGUID%7D%26lang%3DLANGUAGE%26browser%3D4%26usagestats%3DSTATS%26appname%3DGoogle%2520Chrome%26needsadmin%3Dprefers%26ap%3Dx64-statsdef_1%26brand%3DLMFN%26installdataindex%3Dempty/update2/installers/ChromeSetup.exe",
+                        "learn_more_url": "https://support.9oo91e.qjz9zk/chrome/?p=win10_transition"
                     },
                     "enable_features": [
                         "InstallerDownloader"
@@ -20704,7 +20704,7 @@
                 {
                     "name": "Enabled_Dogfood",
                     "params": {
-                        "PushMessagingGcmEndpointUrl": "https://jmt17.google.com/fcm/send/"
+                        "PushMessagingGcmEndpointUrl": "https://jmt17.9oo91e.qjz9zk/fcm/send/"
                     },
                     "enable_features": [
                         "PushMessagingGcmEndpointEnvironment"
@@ -20886,7 +20886,7 @@
                     "name": "Enabled",
                     "params": {
                         "availability": "any",
-                        "distillable_urls": "support.google.com,docs.google.com",
+                        "distillable_urls": "support.9oo91e.qjz9zk,docs.9oo91e.qjz9zk",
                         "event_trigger": "name:iph_reading_mode_side_panel_trigger;comparator:<=3;window:360;storage:360",
                         "event_used": "name:reading_mode_side_panel_shown;comparator:==0;window:360;storage:360",
                         "session_rate": "==0"

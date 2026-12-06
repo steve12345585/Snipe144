@@ -162,14 +162,14 @@ TEST_F(LauncherNudgeControllerTest, DisableNudgeForGuestSession) {
 TEST_F(LauncherNudgeControllerTest, NoNudgeWhenSkippedByCommandLineFlag) {
   // Unit tests run with a scoped command line, so directly set the flag.
   base::CommandLine::ForCurrentProcess()->AppendSwitch(switches::kAshNoNudges);
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
   EXPECT_FALSE(nudge_controller_->IsRecheckTimerRunningForTesting());
   EXPECT_EQ(0, GetNudgeShownCount());
 }
 
 TEST_F(LauncherNudgeControllerTest, DisableNudgeForExistingUser) {
   // Simulate a existing user logging in.
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
   ASSERT_FALSE(Shell::Get()->session_controller()->IsUserFirstLogin());
 
   // Do not show the nudge to an existing user.
@@ -182,7 +182,7 @@ TEST_F(LauncherNudgeControllerTest, BasicTest) {
   // animation to actually run in the tests.
   gfx::ScopedAnimationDurationScaleMode non_zero_duration_mode(
       gfx::ScopedAnimationDurationScaleMode::NON_ZERO_DURATION);
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   ASSERT_TRUE(Shell::Get()->session_controller()->IsUserFirstLogin());
   EXPECT_EQ(0, GetNudgeShownCount());
 
@@ -213,7 +213,7 @@ TEST_F(LauncherNudgeControllerTest, StopShowingNudgeAfterLauncherIsOpened) {
   // animation to actually run in the tests.
   gfx::ScopedAnimationDurationScaleMode non_zero_duration_mode(
       gfx::ScopedAnimationDurationScaleMode::NON_ZERO_DURATION);
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   EXPECT_EQ(0, GetNudgeShownCount());
 
   EXPECT_TRUE(nudge_controller_->IsRecheckTimerRunningForTesting());
@@ -238,7 +238,7 @@ TEST_F(LauncherNudgeControllerTest, DoNotShowNudgeInTabletMode) {
   // animation to actually run in the tests.
   gfx::ScopedAnimationDurationScaleMode non_zero_duration_mode(
       gfx::ScopedAnimationDurationScaleMode::NON_ZERO_DURATION);
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   EXPECT_EQ(0, GetNudgeShownCount());
 
   // Change to the tablet mode. Do not show the nudge in tablet mode.
@@ -261,7 +261,7 @@ TEST_F(LauncherNudgeControllerTest, ShowNudgeOnDisplayWhereCursorIsOn) {
   // animation to actually run in the tests.
   gfx::ScopedAnimationDurationScaleMode non_zero_duration_mode(
       gfx::ScopedAnimationDurationScaleMode::NON_ZERO_DURATION);
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   EXPECT_EQ(0, GetNudgeShownCount());
 
   // Create 2 displays for the test.
@@ -309,7 +309,7 @@ TEST_F(LauncherNudgeControllerTest,
       gfx::ScopedAnimationDurationScaleMode::NON_ZERO_DURATION);
 
   // New user logs in.
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   EXPECT_EQ(0, GetNudgeShownCount());
   base::TimeDelta small_delta = base::Seconds(10);
 
@@ -319,7 +319,7 @@ TEST_F(LauncherNudgeControllerTest,
   ClearLogin();
 
   // Log in again.
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
   AdvanceClock(small_delta);
 
   // Even if the nudge interval has passed since the first log in, the nudge has
@@ -353,7 +353,7 @@ TEST_F(LauncherNudgeControllerTest, NudgeLabelVisibilityTest) {
   // animation to actually run in the tests.
   gfx::ScopedAnimationDurationScaleMode non_zero_duration_mode(
       gfx::ScopedAnimationDurationScaleMode::NON_ZERO_DURATION);
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   EXPECT_EQ(GetNudgeShownCount(), 0);
 
   HomeButton* home_button = LauncherNudgeController::GetHomeButtonForDisplay(
@@ -401,7 +401,7 @@ TEST_F(LauncherNudgeControllerTest, AnimationUsedDependsOnAvailableSpace) {
   // animation to actually run in the tests.
   gfx::ScopedAnimationDurationScaleMode non_zero_duration_mode(
       gfx::ScopedAnimationDurationScaleMode::NON_ZERO_DURATION);
-  SimulateNewUserFirstLogin("user@gmail.com");
+  SimulateNewUserFirstLogin("user@9ma1l.qjz9zk");
   EXPECT_EQ(GetNudgeShownCount(), 0);
 
   HomeButton* home_button = LauncherNudgeController::GetHomeButtonForDisplay(

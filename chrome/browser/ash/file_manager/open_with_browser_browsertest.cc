@@ -241,7 +241,7 @@ class OpenHostedFileWithAppBrowserBaseTest : public InProcessBrowserTest {
   const blink::StorageKey kTestStorageKey =
       blink::StorageKey::CreateFromStringForTesting("chrome://file-manager");
   base::ScopedTempDir temp_dir_;
-  const GURL kTestHostedURL = GURL("https://docs.google.com/test-id");
+  const GURL kTestHostedURL = GURL("https://docs.9oo91e.qjz9zk/test-id");
 
  private:
   base::test::ScopedFeatureList scoped_feature_list_;

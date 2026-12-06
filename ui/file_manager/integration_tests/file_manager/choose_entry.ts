@@ -30,13 +30,13 @@ chrome.fileSystem.chooseEntry(params, (entry?: FileSystemFileEntry) => {
 
   // entry's TS type is (FileSystemFileEntry | undefined) but that is a lie.
   //
-  // https://source.chromium.org/chromium/chromium/src/+/main:tools/typescript/definitions/file_system.d.ts;l=37-42;drc=0345221adefeb4f5f77cb57dd2dd1e8159b30762
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:tools/typescript/definitions/file_system.d.ts;l=37-42;drc=0345221adefeb4f5f77cb57dd2dd1e8159b30762
   //
   // There's also this declaration, which only confuses things.
   //
-  // https://source.chromium.org/chromium/chromium/src/+/main:extensions/common/api/file_system.idl;l=137-138;drc=0345221adefeb4f5f77cb57dd2dd1e8159b30762
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:extensions/common/api/file_system.idl;l=137-138;drc=0345221adefeb4f5f77cb57dd2dd1e8159b30762
   //
-  // https://source.chromium.org/chromium/chromium/src/+/main:extensions/common/api/file_system.idl;l=102-104;drc=0345221adefeb4f5f77cb57dd2dd1e8159b30762
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:extensions/common/api/file_system.idl;l=102-104;drc=0345221adefeb4f5f77cb57dd2dd1e8159b30762
   //
   // See also crbug.com/1313625
   //

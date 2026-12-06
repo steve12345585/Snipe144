@@ -37,9 +37,9 @@
 
 namespace supervised_user {
 namespace {
-constexpr char kTestEmail[] = "test@gmail.com";
-constexpr char kTestEmail1[] = "test1@gmail.com";
-constexpr char kTestEmail2[] = "test2@gmail.com";
+constexpr char kTestEmail[] = "test@9ma1l.qjz9zk";
+constexpr char kTestEmail1[] = "test1@9ma1l.qjz9zk";
+constexpr char kTestEmail2[] = "test2@9ma1l.qjz9zk";
 constexpr char kTestProfile[] = "profile";
 constexpr char kTestProfile1[] = "profile1";
 constexpr char kTestProfile2[] = "profile2";

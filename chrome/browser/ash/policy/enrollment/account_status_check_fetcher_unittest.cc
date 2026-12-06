@@ -186,7 +186,7 @@ TEST_P(AccountStatusCheckFetcherUnitTest, DasherWithEnrollmentRequired) {
 }
 
 TEST_P(AccountStatusCheckFetcherUnitTest, ConsumerWithConsumerDomain) {
-  SetUpAccountStatusCheckFetcher("fooboo@gmail.com");
+  SetUpAccountStatusCheckFetcher("fooboo@9ma1l.qjz9zk");
   SetReply(CreateResponse(
       em::CheckUserAccountResponse::CONSUMER,
       em::CheckUserAccountResponse::UNKNOWN_ENROLLMENT_NUDGE_TYPE,

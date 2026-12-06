@@ -342,7 +342,7 @@
   }, {
     "channel": "stable",
     "contexts": ["web_page"],
-    "matches": ["https://chromewebstore.google.com/*"]
+    "matches": ["https://chromewebstore.9oo91e.qjz9zk/*"]
   }, {
     // Used for webstore testing. See comment in
     // chrome/common/extensions/webstore_override.cc

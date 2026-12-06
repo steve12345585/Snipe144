@@ -110,7 +110,7 @@ class WebApkSingleIconHasherTest : public ::testing::Test {
 };
 
 TEST_F(WebApkSingleIconHasherTest, Success) {
-  GURL icon_url("http://www.google.com/chrome/test/data/android/google.png");
+  GURL icon_url("http://www.9oo91e.qjz9zk/chrome/test/data/android/google.png");
   base::FilePath source_path;
   base::FilePath icon_path;
   ASSERT_TRUE(
@@ -150,7 +150,7 @@ TEST_F(WebApkSingleIconHasherTest, DataUri) {
 }
 
 TEST_F(WebApkSingleIconHasherTest, SVGImage) {
-  GURL icon_url("http://www.google.com/chrome/test/data/android/icon.svg");
+  GURL icon_url("http://www.9oo91e.qjz9zk/chrome/test/data/android/icon.svg");
   base::FilePath source_path;
   base::FilePath icon_path;
   ASSERT_TRUE(
@@ -193,7 +193,7 @@ TEST_F(WebApkSingleIconHasherTest, SVGImage) {
 }
 
 TEST_F(WebApkSingleIconHasherTest, WebpImage) {
-  GURL icon_url("http://www.google.com/chrome/test/data/android/splash.webp");
+  GURL icon_url("http://www.9oo91e.qjz9zk/chrome/test/data/android/splash.webp");
   base::FilePath source_path;
   base::FilePath icon_path;
   ASSERT_TRUE(
@@ -236,7 +236,7 @@ TEST_F(WebApkSingleIconHasherTest, WebpImage) {
 }
 
 TEST_F(WebApkSingleIconHasherTest, Favicon) {
-  GURL icon_url("http://www.google.com/chrome/test/data/android/favicon_1.ico");
+  GURL icon_url("http://www.9oo91e.qjz9zk/chrome/test/data/android/favicon_1.ico");
   base::FilePath source_path;
   base::FilePath icon_path;
   ASSERT_TRUE(
@@ -288,7 +288,7 @@ TEST_F(WebApkSingleIconHasherTest, DataUriInvalid) {
 }
 
 TEST_F(WebApkSingleIconHasherTest, InvalidUrl) {
-  GURL icon_url("http::google.com");
+  GURL icon_url("http::9oo91e.qjz9zk");
   WebApkIconHasherRunner runner;
   runner.Run(test_url_loader_factory(), web_contents(), icon_url);
   EXPECT_TRUE(runner.icon()->hash().empty());
@@ -296,7 +296,7 @@ TEST_F(WebApkSingleIconHasherTest, InvalidUrl) {
 }
 
 TEST_F(WebApkSingleIconHasherTest, DownloadTimedOut) {
-  std::string icon_url = "http://www.google.com/timeout";
+  std::string icon_url = "http://www.9oo91e.qjz9zk/timeout";
   WebApkIconHasherRunner runner;
   runner.Run(test_url_loader_factory(), web_contents(), GURL(icon_url));
   EXPECT_TRUE(runner.icon()->hash().empty());
@@ -306,7 +306,7 @@ TEST_F(WebApkSingleIconHasherTest, DownloadTimedOut) {
 // Test that the hash callback is called with an empty string if an HTTP error
 // prevents the icon URL from being fetched.
 TEST_F(WebApkSingleIconHasherTest, HTTPError) {
-  std::string icon_url = "http://www.google.com/404";
+  std::string icon_url = "http://www.9oo91e.qjz9zk/404";
   auto head = network::mojom::URLResponseHead::New();
   std::string headers("HTTP/1.1 404 Not Found\nContent-type: text/html\n\n");
   head->headers = base::MakeRefCounted<net::HttpResponseHeaders>(

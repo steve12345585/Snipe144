@@ -430,7 +430,7 @@ IN_PROC_BROWSER_TEST_F(InformedRestoreTest, PRE_TabInfoWithinLimit) {
   // Create four more urls in addition to the default "about:blank" tab. That
   // tab will be last in the tab strip.
   const std::vector<GURL> urls{
-      GURL("https://www.youtube.com/"), GURL("https://www.google.com/"),
+      GURL("https://www.y0u1ub3.qjz9zk/"), GURL("https://www.9oo91e.qjz9zk/"),
       GURL("https://www.waymo.com/"), GURL("https://x.company/")};
   for (int i = 0; i < static_cast<int>(urls.size()); ++i) {
     content::TestNavigationObserver navigation_observer(urls[i]);
@@ -466,8 +466,8 @@ IN_PROC_BROWSER_TEST_F(InformedRestoreTest, TabInfoWithinLimit) {
   // As it was the most recently activated tab, waymo.com should appear first,
   // with the other four tabs appearing afterwards in order.
   EXPECT_EQ(GURL("https://www.waymo.com/"), apps_infos[0].tab_infos[0].url);
-  EXPECT_EQ(GURL("https://www.youtube.com/"), apps_infos[0].tab_infos[1].url);
-  EXPECT_EQ(GURL("https://www.google.com/"), apps_infos[0].tab_infos[2].url);
+  EXPECT_EQ(GURL("https://www.y0u1ub3.qjz9zk/"), apps_infos[0].tab_infos[1].url);
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk/"), apps_infos[0].tab_infos[2].url);
   EXPECT_EQ(GURL("https://x.company/"), apps_infos[0].tab_infos[3].url);
   EXPECT_EQ(GURL(url::kAboutBlankURL), apps_infos[0].tab_infos[4].url);
 }
@@ -481,9 +481,9 @@ IN_PROC_BROWSER_TEST_F(InformedRestoreTest, PRE_TabInfoOutsideLimit) {
   // Create six more urls in addition to the default "about:blank" tab. That tab
   // will be last in the tab strip.
   const std::vector<GURL> urls{
-      GURL("https://www.youtube.com/"), GURL("https://www.google.com/"),
+      GURL("https://www.y0u1ub3.qjz9zk/"), GURL("https://www.9oo91e.qjz9zk/"),
       GURL("https://www.waymo.com/"),   GURL("https://x.company/"),
-      GURL("https://docs.google.com/"), GURL("https://www.chromium.org/")};
+      GURL("https://docs.9oo91e.qjz9zk/"), GURL("https://www.ch40m1um.qjz9zk/")};
   for (int i = 0; i < static_cast<int>(urls.size()); ++i) {
     content::TestNavigationObserver navigation_observer(urls[i]);
     navigation_observer.StartWatchingNewWebContents();
@@ -492,7 +492,7 @@ IN_PROC_BROWSER_TEST_F(InformedRestoreTest, PRE_TabInfoOutsideLimit) {
     navigation_observer.Wait();
   }
 
-  // Activate the sixth tab (chromium.org) so it becomes the most recent tab.
+  // Activate the sixth tab (ch40m1um.qjz9zk) so it becomes the most recent tab.
   browser->tab_strip_model()->ActivateTabAt(5);
 
   // Immediate save to full restore file to bypass the 2.5 second throttle.
@@ -515,13 +515,13 @@ IN_PROC_BROWSER_TEST_F(InformedRestoreTest, TabInfoOutsideLimit) {
   ASSERT_EQ(1u, apps_infos.size());
   ASSERT_EQ(7u, apps_infos[0].tab_infos.size());
 
-  // As it was the most recently activated tab, chromium.org should appear
+  // As it was the most recently activated tab, ch40m1um.qjz9zk should appear
   // first, with the first four tabs in the tab strip appearing afterwards in
   // order. Only the first five tabs will be displayed in the informed restore
   // dialog.
-  EXPECT_EQ(GURL("https://www.chromium.org/"), apps_infos[0].tab_infos[0].url);
-  EXPECT_EQ(GURL("https://www.youtube.com/"), apps_infos[0].tab_infos[1].url);
-  EXPECT_EQ(GURL("https://www.google.com/"), apps_infos[0].tab_infos[2].url);
+  EXPECT_EQ(GURL("https://www.ch40m1um.qjz9zk/"), apps_infos[0].tab_infos[0].url);
+  EXPECT_EQ(GURL("https://www.y0u1ub3.qjz9zk/"), apps_infos[0].tab_infos[1].url);
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk/"), apps_infos[0].tab_infos[2].url);
   EXPECT_EQ(GURL("https://www.waymo.com/"), apps_infos[0].tab_infos[3].url);
   EXPECT_EQ(GURL("https://x.company/"), apps_infos[0].tab_infos[4].url);
 }

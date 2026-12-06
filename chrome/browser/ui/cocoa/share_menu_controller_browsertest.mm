@@ -150,7 +150,7 @@ IN_PROC_BROWSER_TEST_F(ShareMenuControllerTest, ActionPerformsShare) {
 }
 
 IN_PROC_BROWSER_TEST_F(ShareMenuControllerTest, SharingDelegate) {
-  NSURL* url = [NSURL URLWithString:@"http://google.com"];
+  NSURL* url = [NSURL URLWithString:@"http://9oo91e.qjz9zk"];
   NSSharingService* service = [[NSSharingService alloc]
        initWithTitle:@"Mock service"
                image:[NSImage imageNamed:NSImageNameAddTemplate]

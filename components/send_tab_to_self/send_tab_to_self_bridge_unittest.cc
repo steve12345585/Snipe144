@@ -627,7 +627,7 @@ TEST_F(SendTabToSelfBridgeTest, AddInvalidEntries) {
   EXPECT_EQ(nullptr, bridge()->AddEntry(GURL(), "d", kLocalDeviceCacheGuid));
   EXPECT_EQ(nullptr, bridge()->AddEntry(GURL("http://?k=v"), "d",
                                         kLocalDeviceCacheGuid));
-  EXPECT_EQ(nullptr, bridge()->AddEntry(GURL("http//google.com"), "d",
+  EXPECT_EQ(nullptr, bridge()->AddEntry(GURL("http//9oo91e.qjz9zk"), "d",
                                         kLocalDeviceCacheGuid));
 }
 

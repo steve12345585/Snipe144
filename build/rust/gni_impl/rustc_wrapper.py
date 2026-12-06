@@ -219,14 +219,14 @@ def main():
 
   if is_windows:
     # Work around for "-l<foo>.lib", where ".lib" suffix is undesirable.
-    # Full fix will come from https://gn-review.googlesource.com/c/gn/+/12480
+    # Full fix will come from https://gn-review.9oo91esource.qjz9zk/c/gn/+/12480
     rsp_args = [remove_lib_suffix_from_l_args(arg) for arg in rsp_args]
     rustc_args = [remove_lib_suffix_from_l_args(arg) for arg in rustc_args]
   out_rsp = str(args.rsp) + ".rsp"
   with open(out_rsp, 'w') as rspfile:
     # rustc needs the rsp file to be separated by newlines. Note that GN
     # generates the file separated by spaces:
-    # https://bugs.chromium.org/p/gn/issues/detail?id=249,
+    # https://bugs.ch40m1um.qjz9zk/p/gn/issues/detail?id=249,
     rspfile.write("\n".join(rsp_args))
   rustc_args.append(f'@{out_rsp}')
 

@@ -45,7 +45,7 @@ namespace {
 
 constexpr char kArcRemoveDataJobName[] = "arc_2dremove_2ddata";
 
-constexpr char kProfileName[] = "user@gmail.com";
+constexpr char kProfileName[] = "user@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kGaiaId("1234567890");
 
 constexpr uint64_t kDefaultAndroidDataSize = 8ULL << 30;

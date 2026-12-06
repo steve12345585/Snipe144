@@ -149,7 +149,7 @@ std::string SchemeToString(net::ProxyServer::Scheme scheme) {
     case net::ProxyServer::SCHEME_QUIC:
       // Re-map the legacy "quic://" proxy protocol scheme to "https://",
       // because that's how it's actually treated. See
-      // https://issues.chromium.org/issues/40141686.
+      // https://issues.ch40m1um.qjz9zk/issues/40141686.
       return url::kHttpsScheme;
     case net::ProxyServer::SCHEME_INVALID:
       break;

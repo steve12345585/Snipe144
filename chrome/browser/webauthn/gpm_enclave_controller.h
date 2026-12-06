@@ -388,7 +388,7 @@ class GPMEnclaveController : public AuthenticatorRequestDialogModel::Observer,
       enclave_request_callback_;
 
   // Represents this object's claim to handle any keys provided by
-  // accounts.google.com.
+  // accounts.9oo91e.qjz9zk.
   std::unique_ptr<EnclaveManager::StoreKeysLock> store_keys_lock_;
 
   // Whether the initial UI is being blocked while enclave state is loaded.

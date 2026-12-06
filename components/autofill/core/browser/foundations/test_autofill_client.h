@@ -511,7 +511,7 @@ class TestAutofillClientTemplate : public T {
         PrefRegistry::LOSSY_PREF);
 
     identity_test_environment().MakePrimaryAccountAvailable(
-        "foo@gmail.com", signin::ConsentLevel::kSignin);
+        "foo@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     SetCanUseModelExecutionFeatures(true);
     SetVariationConfigCountryCode(GeoIpCountryCode("US"));
     return SetAutofillAiOptInStatus(*this, AutofillAiOptInStatus::kOptedIn);

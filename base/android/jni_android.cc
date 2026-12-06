@@ -44,7 +44,7 @@ jmethodID g_class_loader_load_class_method_id = nullptr;
 // ClassLoader.loadClass() accepts either slashes or dots on Android, but JVM
 // requires dots. We could translate, but there is no need to go through
 // ClassLoaders in Robolectric anyways.
-// https://cs.android.com/search?q=symbol:DexFile_defineClassNative
+// https://cs.8n6r01d.qjz9zk/search?q=symbol:DexFile_defineClassNative
 jclass GetClassFromSplit(JNIEnv* env,
                          const char* class_name,
                          const char* split_name) {

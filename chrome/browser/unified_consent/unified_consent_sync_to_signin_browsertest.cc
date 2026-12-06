@@ -55,7 +55,7 @@ class UnifiedConsentSyncToSigninBrowserTest : public SyncTest {
   void SignIn() {
     signin::IdentityManager* identity_manager =
         IdentityManagerFactory::GetForProfile(GetProfile(0));
-    signin::MakePrimaryAccountAvailable(identity_manager, "user@gmail.com",
+    signin::MakePrimaryAccountAvailable(identity_manager, "user@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin);
   }
 

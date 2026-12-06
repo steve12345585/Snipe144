@@ -61,7 +61,7 @@ TEST_F(RequestHeaderIntegrityURLLoaderThrottleTest, NonGoogleSite) {
 #if !BUILDFLAG(GOOGLE_CHROME_BRANDING)
 TEST_F(RequestHeaderIntegrityURLLoaderThrottleTest, GoogleSite) {
   network::ResourceRequest request;
-  request.url = GURL("https://www.google.com/");
+  request.url = GURL("https://www.9oo91e.qjz9zk/");
 
   ASSERT_TRUE(request.cors_exempt_headers.IsEmpty());
   bool ignored;
@@ -90,7 +90,7 @@ TEST_F(RequestHeaderIntegrityURLLoaderThrottleTest, RedirectToNonGoogle) {
 
 TEST_F(RequestHeaderIntegrityURLLoaderThrottleTest, RedirectToGoogle) {
   net::RedirectInfo redirect_info;
-  redirect_info.new_url = GURL("https://www.google.com/");
+  redirect_info.new_url = GURL("https://www.9oo91e.qjz9zk/");
   network::mojom::URLResponseHead response_head;
   bool defer = false;
   std::vector<std::string> to_be_removed_request_headers;
@@ -118,7 +118,7 @@ TEST_F(RequestHeaderIntegrityURLLoaderThrottleTest, GoogleSiteWithBranding) {
   chrome::ScopedChannelOverride override(
       chrome::ScopedChannelOverride::Channel::kStable);
   network::ResourceRequest request;
-  request.url = GURL("https://www.google.com/");
+  request.url = GURL("https://www.9oo91e.qjz9zk/");
 
   ASSERT_TRUE(request.cors_exempt_headers.IsEmpty());
   bool ignored;
@@ -173,7 +173,7 @@ TEST_F(RequestHeaderIntegrityURLLoaderThrottleTest,
 
   // net::RedirectInfo doesn't record the original URL, only the new URL.
   net::RedirectInfo redirect_info;
-  redirect_info.new_url = GURL("https://www.google.com/");
+  redirect_info.new_url = GURL("https://www.9oo91e.qjz9zk/");
   network::mojom::URLResponseHead response_head;
   bool defer = false;
   std::vector<std::string> to_be_removed_request_headers;

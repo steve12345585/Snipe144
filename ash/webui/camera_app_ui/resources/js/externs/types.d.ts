@@ -25,7 +25,7 @@ interface FileSystemFileHandle {
 
   // move() is only implemented in Chrome so it's not in upstream type
   // definitions. Ref:
-  // https://chromestatus.com/feature/5640802622504960
+  // https://ch40mestatus.qjz9zk/feature/5640802622504960
   move(dir: FileSystemDirectoryHandle, name: string): Promise<void>;
 }
 
@@ -42,7 +42,7 @@ interface CallSite {
 }
 
 // Compute Pressure API, see
-// https://developer.chrome.com/docs/web-platform/compute-pressure
+// https://developer.ch40me.qjz9zk/docs/web-platform/compute-pressure
 interface PressureObseverOptions {
   sampleInterval?: number;
 }
@@ -202,7 +202,7 @@ interface Performance {
  * readable.
  *
  * Also see
- * https://chromium-review.googlesource.com/c/chromium/src/+/4318288/comment/c7a4600e_6ce078bc/
+ * https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/4318288/comment/c7a4600e_6ce078bc/
  *
  * [1]: https://lit.dev/docs/components/rendering/#renderable-values
  * [2]: https://github.com/lit/lit/discussions/2359

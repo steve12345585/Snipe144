@@ -285,7 +285,7 @@ IN_PROC_BROWSER_TEST_P(ProjectorNavigationThrottleRedirectionParameterized,
   ASSERT_TRUE(ui_test_utils::NavigateToURL(
       browser(),
       GURL(
-          "https://www.google.com/url?q=https://"
+          "https://www.9oo91e.qjz9zk/url?q=https://"
           "screencast.apps.chrome&sa=D&source=hangouts&ust=1642759200000000")));
 
   // We wait for both the old browser to close and the new app browser to open.

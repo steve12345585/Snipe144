@@ -244,7 +244,7 @@ void FormInteractionsUkmLogger::LogAutofillFieldInfoAtFormRemove(
 
   // Set the fields with autofill information according to Autofill2.FieldInfo
   // UKM schema:
-  // https://docs.google.com/document/d/1ZH0JbL6bES3cD4KqZWsGR6n8I-rhnkx6no6nQOgYq5w/
+  // https://docs.9oo91e.qjz9zk/document/d/1ZH0JbL6bES3cD4KqZWsGR6n8I-rhnkx6no6nQOgYq5w/
   OptionalBoolean was_focused_by_tap_or_click = OptionalBoolean::kFalse;
   OptionalBoolean suggestion_was_available = OptionalBoolean::kUndefined;
   OptionalBoolean suggestion_was_shown = OptionalBoolean::kUndefined;

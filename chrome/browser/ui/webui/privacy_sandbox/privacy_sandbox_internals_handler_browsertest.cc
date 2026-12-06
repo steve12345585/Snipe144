@@ -133,7 +133,7 @@ IN_PROC_BROWSER_TEST_F(PrivacySandboxInternalsMojoTest,
   content_settings::CookieSettings* settings =
       CookieSettingsFactory::GetForProfile(browser()->profile()).get();
   settings->SetTemporaryCookieGrantForHeuristic(
-      GURL("https://accounts.google.com"), GURL("https://example.com"),
+      GURL("https://accounts.9oo91e.qjz9zk"), GURL("https://example.com"),
       base::Microseconds(1e10));
   base::test::TestFuture<const std::vector<ContentSettingPatternSource>&>
       future;
@@ -146,7 +146,7 @@ IN_PROC_BROWSER_TEST_F(PrivacySandboxInternalsMojoTest,
             Contains(
                 AllOf(Field(&ContentSettingPatternSource::primary_pattern,
                             ContentSettingsPattern::FromString(
-                                "https://[*.]google.com")),
+                                "https://[*.]9oo91e.qjz9zk")),
                       Field(&ContentSettingPatternSource::secondary_pattern,
                             ContentSettingsPattern::FromString(
                                 "https://[*.]example.com")),

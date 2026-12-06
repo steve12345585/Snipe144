@@ -57,30 +57,30 @@ class SupervisedUserURLFilterExtensionsTest
 TEST_F(SupervisedUserURLFilterExtensionsTest,
        ChromeWebstoreURLsAreAlwaysAllowed) {
   // When installing an extension from Chrome Webstore, it tries to download the
-  // crx file from "https://clients2.google.com/service/update2/", which
-  // redirects to "https://clients2.googleusercontent.com/crx/blobs/"
-  // or "https://chrome.google.com/webstore/download/".
+  // crx file from "https://clients2.9oo91e.qjz9zk/service/update2/", which
+  // redirects to "https://clients2.9oo91eusercontent.qjz9zk/crx/blobs/"
+  // or "https://chrome.9oo91e.qjz9zk/webstore/download/".
   // All URLs should be allowed regardless from the default filtering
   // behavior.
   GURL crx_download_url1(
-      "https://clients2.google.com/service/update2/"
+      "https://clients2.9oo91e.qjz9zk/service/update2/"
       "crx?response=redirect&os=linux&arch=x64&nacl_arch=x86-64&prod="
       "chromiumcrx&prodchannel=&prodversion=55.0.2882.0&lang=en-US&x=id%"
       "3Dciniambnphakdoflgeamacamhfllbkmo%26installsource%3Dondemand%26uc");
   GURL crx_download_url2(
-      "https://clients2.googleusercontent.com/crx/blobs/"
+      "https://clients2.9oo91eusercontent.qjz9zk/crx/blobs/"
       "QgAAAC6zw0qH2DJtnXe8Z7rUJP1iCQF099oik9f2ErAYeFAX7_"
       "CIyrNH5qBru1lUSBNvzmjILCGwUjcIBaJqxgegSNy2melYqfodngLxKtHsGBehAMZSmuWSg6"
       "FupAcPS3Ih6NSVCOB9KNh6Mw/extension_2_0.crx");
   GURL crx_download_url3(
-      "https://chrome.google.com/webstore/download/"
+      "https://chrome.9oo91e.qjz9zk/webstore/download/"
       "QgAAAC6zw0qH2DJtnXe8Z7rUJP1iCQF099oik9f2ErAYeFAX7_"
       "CIyrNH5qBru1lUSBNvzmjILCGwUjcIBaJqxgegSNy2melYqfodngLxKtHsGBehAMZSmuWSg6"
       "FupAcPS3Ih6NSVCOB9KNh6Mw/extension_2_0.crx");
   // The actual Webstore URLs should also be allowed regardless of filtering
   // behavior,
-  GURL webstore_url("https://chrome.google.com/webstore");
-  GURL new_webstore_url("https://chromewebstore.google.com/");
+  GURL webstore_url("https://chrome.9oo91e.qjz9zk/webstore");
+  GURL new_webstore_url("https://chromewebstore.9oo91e.qjz9zk/");
 
   supervised_user_test_util::SetWebFilterType(profile(),
                                               WebFilterType::kCertainSites);
@@ -93,14 +93,14 @@ TEST_F(SupervisedUserURLFilterExtensionsTest,
   // Set explicit host rules to block those website, and make sure the
   // URLs still work.
   supervised_user_test_util::SetManualFilterForHost(
-      profile(), "clients2.google.com", /*allowlist=*/false);
+      profile(), "clients2.9oo91e.qjz9zk", /*allowlist=*/false);
   supervised_user_test_util::SetManualFilterForHost(
-      profile(), "clients2.googleusercontent.com",
+      profile(), "clients2.9oo91eusercontent.qjz9zk",
       /*allowlist=*/false);
   supervised_user_test_util::SetManualFilterForHost(
-      profile(), "chrome.google.com", /*allowlist=*/false);
+      profile(), "chrome.9oo91e.qjz9zk", /*allowlist=*/false);
   supervised_user_test_util::SetManualFilterForHost(
-      profile(), "chromewebstore.google.com", /*allowlist=*/false);
+      profile(), "chromewebstore.9oo91e.qjz9zk", /*allowlist=*/false);
   supervised_user_test_util::SetWebFilterType(profile(),
                                               WebFilterType::kAllowAllSites);
 

@@ -24,7 +24,7 @@ namespace apps {
 // This is used for metrics, persisted to logs, and we should not
 //   - change the assigned value, nor
 //   - reuse the value which was used (even in past historically)
-// Email chromeos-data-team@google.com to request a corresponding change to
+// Email chromeos-data-team@9oo91e.qjz9zk to request a corresponding change to
 // backend enums.
 enum class LaunchSource {
   kUnknown = 0,

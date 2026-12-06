@@ -140,7 +140,7 @@ class AppWindowAPITest : public extensions::PlatformAppBrowserTest {
   }
 };
 
-// These tests are flaky after https://codereview.chromium.org/57433010/.
+// These tests are flaky after https://codereview.ch40m1um.qjz9zk/57433010/.
 // See http://crbug.com/319613.
 
 IN_PROC_BROWSER_TEST_F(AppWindowAPITest, TestCreate) {

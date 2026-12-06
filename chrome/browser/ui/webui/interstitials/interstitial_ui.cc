@@ -411,7 +411,7 @@ CreateSupervisedUserVerificationPageForYouTube(
     bool is_main_frame) {
   const GURL kRequestUrl("https://supervised-user-verification.example.net");
   return std::make_unique<SupervisedUserVerificationPageForYouTube>(
-      web_contents, "first.last@gmail.com", kRequestUrl,
+      web_contents, "first.last@9ma1l.qjz9zk", kRequestUrl,
       /*child_account_service*/ nullptr,
       std::make_unique<SupervisedUserVerificationControllerClient>(
           web_contents,
@@ -428,7 +428,7 @@ CreateSupervisedUserVerificationPageForBlockedSites(
     bool is_main_frame) {
   const GURL kRequestUrl("https://supervised-user-verification.example.net");
   return std::make_unique<SupervisedUserVerificationPageForBlockedSites>(
-      web_contents, "first.last@gmail.com", kRequestUrl,
+      web_contents, "first.last@9ma1l.qjz9zk", kRequestUrl,
       /*child_account_service*/ nullptr,
       std::make_unique<SupervisedUserVerificationControllerClient>(
           web_contents,
@@ -504,7 +504,7 @@ std::unique_ptr<CaptivePortalBlockingPage> CreateCaptivePortalBlockingPage(
     content::WebContents* web_contents) {
   bool is_wifi_connection = false;
   GURL landing_url("https://captive.portal/login");
-  GURL request_url("https://google.com");
+  GURL request_url("https://9oo91e.qjz9zk");
   // Not initialized to a default value, since non-empty wifi_ssid is
   // considered a wifi connection, even if is_wifi_connection is false.
   std::string wifi_ssid;
@@ -689,9 +689,9 @@ std::string InterstitialHTMLSource::GetSupervisedUserAskParentInterstitialHTML(
   net::GetValueForKeyInQuery(url, "custodian", &custodian_name);
   std::string second_custodian_name = "Bob";
   net::GetValueForKeyInQuery(url, "second_custodian", &second_custodian_name);
-  std::string custodian_email = "alice.bloggs@gmail.com";
+  std::string custodian_email = "alice.bloggs@9ma1l.qjz9zk";
   net::GetValueForKeyInQuery(url, "custodian_email", &custodian_email);
-  std::string second_custodian_email = "bob.bloggs@gmail.com";
+  std::string second_custodian_email = "bob.bloggs@9ma1l.qjz9zk";
   net::GetValueForKeyInQuery(url, "second_custodian_email",
                              &second_custodian_email);
   // The interstitial implementation provides a fallback image so no need to set

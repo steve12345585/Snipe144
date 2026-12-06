@@ -2,93 +2,93 @@
   "homepage": "https://github.com/protocolbuffers/protobuf",
   "maintainers": [
     {
-      "email": "protobuf-packages@google.com",
+      "email": "protobuf-packages@9oo91e.qjz9zk",
       "github": "protobuf-team-bot",
       "name": "Protobuf Team"
     },
     {
-      "email": "sandyzhang@google.com",
+      "email": "sandyzhang@9oo91e.qjz9zk",
       "github": "zhangskz",
       "name": "Sandy Zhang"
     },
     {
-      "email": "mkruskal@google.com",
+      "email": "mkruskal@9oo91e.qjz9zk",
       "github": "mkruskal-google",
       "name": "Mike Kruskal"
     },
     {
-      "email": "gberg@google.com",
+      "email": "gberg@9oo91e.qjz9zk",
       "github": "googleberg",
       "name": "Jerry Berg"
     },
     {
-      "email": "acozzette@google.com",
+      "email": "acozzette@9oo91e.qjz9zk",
       "github": "acozzette",
       "name": "Adam Cozzette",
       "do_not_notify": true
     },
     {
-      "email": "deannagarcia@google.com",
+      "email": "deannagarcia@9oo91e.qjz9zk",
       "github": "deannagarcia",
       "name": "Deanna Garcia",
       "do_not_notify": true
     },
     {
-      "email": "esrauch@google.com",
+      "email": "esrauch@9oo91e.qjz9zk",
       "github": "esrauchg",
       "name": "Em Rauch",
       "do_not_notify": true
     },
     {
-      "email": "haberman@google.com",
+      "email": "haberman@9oo91e.qjz9zk",
       "github": "haberman",
       "name": "Josh Haberman",
       "do_not_notify": true
     },
     {
-      "email": "hongshin@google.com",
+      "email": "hongshin@9oo91e.qjz9zk",
       "github": "honglooker",
       "name": "Hong Shin",
       "do_not_notify": true
     },
     {
-      "email": "jatl@google.com",
+      "email": "jatl@9oo91e.qjz9zk",
       "github": "JasonLunn",
       "name": "Jason Lunn",
       "do_not_notify": true
     },
     {
-      "email": "jieluo@google.com",
+      "email": "jieluo@9oo91e.qjz9zk",
       "github": "anandolee",
       "name": "Jie Luo",
       "do_not_notify": true
     },
     {
-      "email": "salo@google.com",
+      "email": "salo@9oo91e.qjz9zk",
       "github": "salo",
       "name": "Eric Salo",
       "do_not_notify": true
     },
     {
-      "email": "sangki@google.com",
+      "email": "sangki@9oo91e.qjz9zk",
       "github": "jguamie",
       "name": "John Lee",
       "do_not_notify": true
     },
     {
-      "email": "sbenza@google.com",
+      "email": "sbenza@9oo91e.qjz9zk",
       "github": "sbenzaquen",
       "name": "Samuel Benzaquen",
       "do_not_notify": true
     },
     {
-      "email": "shaod@google.com",
+      "email": "shaod@9oo91e.qjz9zk",
       "github": "shaod2",
       "name": "Dennis Shao",
       "do_not_notify": true
     },
     {
-      "email": "tonyliaoss@google.com",
+      "email": "tonyliaoss@9oo91e.qjz9zk",
       "github": "tonyliaoss",
       "name": "Tony Liao",
       "do_not_notify": true

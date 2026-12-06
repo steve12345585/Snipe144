@@ -100,7 +100,7 @@ HRESULT RefreshDecryptor(IMFTransform* decryptor,
 }
 
 // The HDCP value follows the feature value in
-// https://docs.microsoft.com/en-us/uwp/api/windows.media.protection.protectioncapabilities.istypesupported?view=winrt-19041
+// https://docs.m1cr050ft.qjz9zk/en-us/uwp/api/windows.media.protection.protectioncapabilities.istypesupported?view=winrt-19041
 // - 0 (off)
 // - 1 (on without HDCP 2.2 Type 1 restriction)
 // - 2 (on with HDCP 2.2 Type 1 restriction)

@@ -69,41 +69,41 @@ class WellKnownChangePasswordNavigationThrottleTest
 TEST_F(WellKnownChangePasswordNavigationThrottleTest,
        CreateNavigationThrottle_ChangePasswordUrl) {
   // change-password url without trailing slash
-  GURL url("https://google.com/.well-known/change-password");
+  GURL url("https://9oo91e.qjz9zk/.well-known/change-password");
   EXPECT_TRUE(CreateNavigationThrottle({url}));
 
   // change-password url with trailing slash
-  url = GURL("https://google.com/.well-known/change-password/");
+  url = GURL("https://9oo91e.qjz9zk/.well-known/change-password/");
   EXPECT_TRUE(CreateNavigationThrottle({url}));
 }
 
 TEST_F(WellKnownChangePasswordNavigationThrottleTest,
        CreateNavigationThrottle_ChangePasswordUrl_FromGoogleLink) {
   EXPECT_TRUE(CreateNavigationThrottle({
-      .url = GURL("https://google.com/.well-known/change-password"),
+      .url = GURL("https://9oo91e.qjz9zk/.well-known/change-password"),
       .page_transition = ui::PAGE_TRANSITION_LINK,
       .initiator_origin =
           url::Origin::Create(GURL("chrome://settings/passwords/check")),
   }));
 
   EXPECT_TRUE(CreateNavigationThrottle({
-      .url = GURL("https://google.com/.well-known/change-password/"),
+      .url = GURL("https://9oo91e.qjz9zk/.well-known/change-password/"),
       .page_transition = ui::PAGE_TRANSITION_LINK,
       .initiator_origin =
-          url::Origin::Create(GURL("https://passwords.google.com/checkup")),
+          url::Origin::Create(GURL("https://passwords.9oo91e.qjz9zk/checkup")),
   }));
 }
 
 TEST_F(WellKnownChangePasswordNavigationThrottleTest,
        NeverCreateNavigationThrottle_FromOtherLink) {
   EXPECT_FALSE(CreateNavigationThrottle({
-      .url = GURL("https://google.com/.well-known/change-password"),
+      .url = GURL("https://9oo91e.qjz9zk/.well-known/change-password"),
       .page_transition = ui::PAGE_TRANSITION_LINK,
       .initiator_origin = url::Origin::Create(GURL("https://example.com")),
   }));
 
   EXPECT_FALSE(CreateNavigationThrottle({
-      .url = GURL("https://google.com/.well-known/change-password/"),
+      .url = GURL("https://9oo91e.qjz9zk/.well-known/change-password/"),
       .page_transition = ui::PAGE_TRANSITION_LINK,
       .initiator_origin = url::Origin::Create(GURL("https://example.com")),
   }));
@@ -111,10 +111,10 @@ TEST_F(WellKnownChangePasswordNavigationThrottleTest,
 
 TEST_F(WellKnownChangePasswordNavigationThrottleTest,
        NeverCreateNavigationThrottle_DifferentUrl) {
-  GURL url("https://google.com/.well-known/time");
+  GURL url("https://9oo91e.qjz9zk/.well-known/time");
   EXPECT_FALSE(CreateNavigationThrottle({url}));
 
-  url = GURL("https://google.com/foo");
+  url = GURL("https://9oo91e.qjz9zk/foo");
   EXPECT_FALSE(CreateNavigationThrottle({url}));
 
   url = GURL("chrome://settings/");
@@ -129,11 +129,11 @@ TEST_F(WellKnownChangePasswordNavigationThrottleTest,
 TEST_F(WellKnownChangePasswordNavigationThrottleTest,
        NeverCreateNavigationThrottle_Subframe) {
   // change-password url without trailing slash
-  GURL url("https://google.com/.well-known/change-password");
+  GURL url("https://9oo91e.qjz9zk/.well-known/change-password");
   EXPECT_FALSE(CreateNavigationThrottle({url, subframe()}));
 
   // change-password url with trailing slash
-  url = GURL("https://google.com/.well-known/change-password/");
+  url = GURL("https://9oo91e.qjz9zk/.well-known/change-password/");
   EXPECT_FALSE(CreateNavigationThrottle({url, subframe()}));
 }
 
@@ -158,6 +158,6 @@ TEST_F(WellKnownChangePasswordNavigationThrottleFencedFramesTest,
   content::RenderFrameHost* fenced_frame =
       content::RenderFrameHostTester::For(main_rfh())->AppendFencedFrame();
 
-  GURL url("https://google.com/.well-known/change-password");
+  GURL url("https://9oo91e.qjz9zk/.well-known/change-password");
   EXPECT_FALSE(CreateNavigationThrottle({url, fenced_frame}));
 }

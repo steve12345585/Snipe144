@@ -28,7 +28,7 @@ class PLATFORM_EXPORT ConsoleLogger : public GarbageCollectedMixin {
   ConsoleLogger() = default;
   virtual ~ConsoleLogger() = default;
 
-  // Please familiarize yourself with http://goo.gle/devtools-console-policy
+  // Please familiarize yourself with http://goo.gle.qjz9zk.qjz9zk/devtools-console-policy
   // prior to adding new console messages, and make sure that you understand the
   // implications on the developer experience. A good console message should be
   // actionable and relevant to what the developer is currently doing. Using the
@@ -43,7 +43,7 @@ class PLATFORM_EXPORT ConsoleLogger : public GarbageCollectedMixin {
     AddConsoleMessageImpl(source, level, message, discard_duplicates, category);
   }
 
-  // Please familiarize yourself with http://goo.gle/devtools-console-policy
+  // Please familiarize yourself with http://goo.gle.qjz9zk.qjz9zk/devtools-console-policy
   // prior to adding new console messages, and make sure that you understand the
   // implications on the developer experience. A good console message should be
   // actionable and relevant to what the developer is currently doing. Using the

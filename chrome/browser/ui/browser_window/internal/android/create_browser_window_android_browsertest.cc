@@ -68,7 +68,7 @@ class CreateBrowserWindowAndroidBrowserTest : public AndroidBrowserTest {
          // windows created by the entire test suite won't be limited.
          //
          // See MultiWindowUtils#getMaxInstances() for the reason:
-         // https://source.chromium.org/chromium/chromium/src/+/main:chrome/android/java/src/org/chromium/chrome/browser/multiwindow/MultiWindowUtils.java;l=209;drc=0bcba72c5246a910240b311def40233f7d3f15af
+         // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/android/java/src/org/chromium/chrome/browser/multiwindow/MultiWindowUtils.java;l=209;drc=0bcba72c5246a910240b311def40233f7d3f15af
          chrome::android::kDisableInstanceLimit,
 
          // Enable incognito windows on Android.
@@ -89,7 +89,7 @@ class CreateBrowserWindowAndroidBrowserTest : public AndroidBrowserTest {
     // emulator without "--force-desktop-android".
     //
     // See MultiWindowUtils#getMaxInstances() for the reason:
-    // https://source.chromium.org/chromium/chromium/src/+/main:chrome/android/java/src/org/chromium/chrome/browser/multiwindow/MultiWindowUtils.java;l=213;drc=0bcba72c5246a910240b311def40233f7d3f15af
+    // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/android/java/src/org/chromium/chrome/browser/multiwindow/MultiWindowUtils.java;l=213;drc=0bcba72c5246a910240b311def40233f7d3f15af
     command_line->AppendSwitch(switches::kForceDesktopAndroid);
   }
 

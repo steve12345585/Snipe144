@@ -307,7 +307,7 @@ Display CreateDisplayFromDisplayInfo(
 }
 
 // The primary display has 0,0 origin on Windows.
-// https://learn.microsoft.com/en-us/windows/win32/gdi/the-virtual-screen
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/gdi/the-virtual-screen
 bool IsPrimaryScreenWinDisplay(const ScreenWinDisplay& win_display) {
   return win_display.screen_rect().origin().IsOrigin();
 }

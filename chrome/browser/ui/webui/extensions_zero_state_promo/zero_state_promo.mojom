@@ -26,11 +26,11 @@ enum WebStoreLinkClicked {
 // LINT.ThenChange(//tools/metrics/histograms/metadata/extensions/enums.xml:WebStoreLinkClicked)
 
 // URL for each WebStoreLinkClicked.
-const string kDiscoverExtensionWebStoreUrl = "https://chromewebstore.google.com/";
-const string kCouponWebStoreUrl = "https://chromewebstore.google.com/category/extensions/lifestyle/shopping";
-const string kWritingWebStoreUrl = "https://chromewebstore.google.com/collection/writing_essentials";
-const string kProductivityWebStoreUrl = "https://chromewebstore.google.com/collection/productivity";
-const string kAiWebStoreUrl = "https://chromewebstore.google.com/collection/ai_productivity";
+const string kDiscoverExtensionWebStoreUrl = "https://ark.snipesearch.net/platforms/SNIPE";
+const string kCouponWebStoreUrl = "https://ark.snipesearch.net/platforms/SNIPE";
+const string kWritingWebStoreUrl = "https://ark.snipesearch.net/platforms/SNIPE";
+const string kProductivityWebStoreUrl = "https://ark.snipesearch.net/platforms/SNIPE";
+const string kAiWebStoreUrl = "https://ark.snipesearch.net/platforms/SNIPE";
 
 // Used by the WebUI page to bootstrap bidirectional communication.
 interface PageHandlerFactory {

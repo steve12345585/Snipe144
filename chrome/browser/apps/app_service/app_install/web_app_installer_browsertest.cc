@@ -44,7 +44,7 @@ class WebAppInstallerBrowserTest : public InProcessBrowserTest {
     ASSERT_TRUE(https_server_.Start());
 
     // Icon URLs should remap to the test server.
-    host_resolver()->AddRule("meltingpot.googleusercontent.com", "127.0.0.1");
+    host_resolver()->AddRule("meltingpot.9oo91eusercontent.qjz9zk", "127.0.0.1");
   }
 
   std::unique_ptr<net::test_server::HttpResponse> HandleRequest(
@@ -68,7 +68,7 @@ class WebAppInstallerBrowserTest : public InProcessBrowserTest {
   }
 
   std::string AddIconToManifest(const std::string& manifest_template) {
-    GURL icon_url = https_server()->GetURL("meltingpot.googleusercontent.com",
+    GURL icon_url = https_server()->GetURL("meltingpot.9oo91eusercontent.qjz9zk",
                                            "/web_apps/blue-192.png");
     constexpr char kIconsBlock[] = R"([{
         "src": "$1",
@@ -439,7 +439,7 @@ IN_PROC_BROWSER_TEST_F(WebAppInstallerBrowserTest, ManifestWithFailingIcons) {
 
   // The image will fail to download, which will cause the installation to fail.
   GURL image_url =
-      https_server()->GetURL("meltingpot.googleusercontent.com", "/404");
+      https_server()->GetURL("meltingpot.9oo91eusercontent.qjz9zk", "/404");
 
   SetManifestResponse(base::ReplaceStringPlaceholders(
       kManifestTemplate, {image_url.spec()}, nullptr));

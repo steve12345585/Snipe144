@@ -137,7 +137,7 @@ using privacy_sandbox_test_util::TestOutput;
 using privacy_sandbox_test_util::TestState;
 
 const char kFirstPartySetsStateHistogram[] = "Settings.FirstPartySets.State";
-const char kDefaultProfileUsername[] = "user@gmail.com";
+const char kDefaultProfileUsername[] = "user@9ma1l.qjz9zk";
 const char kTestEmail[] = "test@test.com";
 
 const base::Version kRelatedWebsiteSetsVersion("1.2.3");
@@ -760,8 +760,8 @@ TEST_F(PrivacySandboxServiceTest, GetFledgeJoiningEtldPlusOne_InvalidTopFrame) {
 TEST_F(PrivacySandboxServiceTest, GetFledgeBlockedEtldPlusOne) {
   // Confirm that blocked FLEDGE top frame eTLD+1's are correctly produced
   // for display.
-  const std::vector<std::string> sites = {"google.com", "example.com",
-                                          "google.com.au"};
+  const std::vector<std::string> sites = {"9oo91e.qjz9zk", "example.com",
+                                          "9oo91e.qjz9zk.au"};
   for (const auto& site : sites) {
     privacy_sandbox_settings()->SetFledgeJoiningAllowed(site, false);
   }
@@ -776,7 +776,7 @@ TEST_F(PrivacySandboxServiceTest, GetFledgeBlockedEtldPlusOne) {
 
   // Settings a site back to allowed should appropriately remove it from the
   // display list.
-  privacy_sandbox_settings()->SetFledgeJoiningAllowed("google.com", true);
+  privacy_sandbox_settings()->SetFledgeJoiningAllowed("9oo91e.qjz9zk", true);
   returned_sites =
       privacy_sandbox_service()->GetBlockedFledgeJoiningTopFramesForDisplay();
   ASSERT_EQ(returned_sites.size(), 2u);
@@ -1582,10 +1582,10 @@ TEST_F(PrivacySandboxServiceTest, UsesConfiguredRelatedWebsiteSets) {
   // Simulate that the Global RWS are ready with the following
   // set:
   // { primary: "https://youtube-primary.test",
-  // associatedSites: ["https://youtube.com"]
+  // associatedSites: ["https://y0u1ub3.qjz9zk"]
   // }
   net::SchemefulSite youtube_primary_site(GURL("https://youtube-primary.test"));
-  GURL youtube_gurl("https://youtube.com");
+  GURL youtube_gurl("https://y0u1ub3.qjz9zk");
   net::SchemefulSite youtube_site(youtube_gurl);
 
   mock_first_party_sets_handler().SetGlobalSets(net::GlobalFirstPartySets(
@@ -1614,7 +1614,7 @@ TEST_F(PrivacySandboxServiceTest, UsesConfiguredRelatedWebsiteSets) {
   EXPECT_EQ(privacy_sandbox_service()->GetRelatedWebsiteSetOwner(youtube_gurl),
             youtube_primary_site);
   EXPECT_FALSE(privacy_sandbox_service()->IsPartOfManagedRelatedWebsiteSet(
-      net::SchemefulSite(GURL("https://googlesource.com"))));
+      net::SchemefulSite(GURL("https://9oo91esource.qjz9zk"))));
   EXPECT_TRUE(privacy_sandbox_service()->IsPartOfManagedRelatedWebsiteSet(
       net::SchemefulSite(GURL("https://google.de"))));
 }

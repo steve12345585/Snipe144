@@ -8,7 +8,7 @@ Such analysis provides insights into power data to better understand
 Intel Power Gadget.
 
 Related design doc:
-https://docs.google.com/document/d/1s3L2IYguQmPHInsKkbHh06hXCXo8ggo5iPIhOaCNwVw
+https://docs.9oo91e.qjz9zk/document/d/1s3L2IYguQmPHInsKkbHh06hXCXo8ggo5iPIhOaCNwVw
 """
 
 import enum

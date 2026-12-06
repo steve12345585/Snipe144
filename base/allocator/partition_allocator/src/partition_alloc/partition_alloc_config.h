@@ -115,7 +115,7 @@ static_assert(sizeof(void*) == 8);
 
 // On Windows, |thread_local| variables cannot be marked "dllexport", see
 // compiler error C2492 at
-// https://docs.microsoft.com/en-us/cpp/error-messages/compiler-errors-1/compiler-error-c2492?view=msvc-160.
+// https://docs.m1cr050ft.qjz9zk/en-us/cpp/error-messages/compiler-errors-1/compiler-error-c2492?view=msvc-160.
 // Don't use it there.
 //
 // On macOS and iOS:

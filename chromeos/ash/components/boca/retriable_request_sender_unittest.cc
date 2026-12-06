@@ -38,7 +38,7 @@ constexpr std::string_view kValue = "value";
 constexpr std::string_view kResponse = R"({"key": "value"})";
 constexpr size_t kMaxRetries = 2;
 constexpr std::string_view kTestUrl =
-    "https://schooltools-pa.googleapis.com/test";
+    "https://schooltools-pa.9oo91eapis.qjz9zk/test";
 
 class TestDelegate : public BocaRequest::Delegate {
  public:

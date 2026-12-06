@@ -400,7 +400,7 @@ base::WeakPtr<PrefetchContainer> PrefetchService::AddPrefetchRequestInternal(
   // Note that we might replace this by preserving existing prefetch and
   // additional works, e.g. adding some properties to the old one and prolonging
   // cacheable duration, to prevent additional fetch. See also
-  // https://chromium-review.googlesource.com/c/chromium/src/+/3880874/comment/5ecccbf7_8fbcba96/
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3880874/comment/5ecccbf7_8fbcba96/
   //
   // TODO(crbug.com/372186548): Revisit the merging process and comments here
   // and below.
@@ -1529,7 +1529,7 @@ void PrefetchService::PrepareProgress() {
   // Corresponds to the same code in `Prefetch()`.
   //
   // For necessity, see
-  // https://docs.google.com/document/d/1U1J8VvvVhhLL2YQSRDPH2x4tH-Vl38UjJvojMmENK0I
+  // https://docs.9oo91e.qjz9zk/document/d/1U1J8VvvVhhLL2YQSRDPH2x4tH-Vl38UjJvojMmENK0I
   //
   // TODO(crbug.com/443681583): Move the handling to `PrefetchContainer` if
   // possible.

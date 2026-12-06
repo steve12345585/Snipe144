@@ -505,7 +505,7 @@ void AudioRendererImpl::OnDeviceInfoReceived(
   // and 7.1. There will be channel config changes, so here force
   // 'expecting_config_changes_' to true to use 'hw_channel_layout'.
   // Refer to
-  // https://learn.microsoft.com/en-us/windows/win32/medfound/dolby-audio-decoder
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/dolby-audio-decoder
 #if BUILDFLAG(ENABLE_PLATFORM_AC3_EAC3_AUDIO) && BUILDFLAG(IS_WIN)
   if (current_decoder_config_.codec() == AudioCodec::kAC3 ||
       current_decoder_config_.codec() == AudioCodec::kEAC3) {

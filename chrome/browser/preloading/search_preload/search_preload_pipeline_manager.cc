@@ -225,7 +225,7 @@ SearchPreloadPipelineManager::OnAutocompleteResultChangedProcessOne(
   // Trigger prerender without waiting prefetch.
   //
   // They are coordinated by `PrefetchMatchResolver`. For more details, see
-  // https://docs.google.com/document/d/1IAIVrDBE-FnO14Qnghr8hsrxUeoFfeob5QIsV_UNRck/edit?tab=t.0#heading=h.vpxgrp4zne09
+  // https://docs.9oo91e.qjz9zk/document/d/1IAIVrDBE-FnO14Qnghr8hsrxUeoFfeob5QIsV_UNRck/edit?tab=t.0#heading=h.vpxgrp4zne09
   std::optional<SearchPreloadSignalResult> signal_result_prerender =
       std::nullopt;
   if (should_prerender) {

@@ -20,7 +20,7 @@ import {getTemplate} from './network_card.html.js';
 import type {Network, NetworkHealthProviderInterface} from './network_health_provider.mojom-webui.js';
 import {NetworkState, NetworkStateObserverReceiver, NetworkType} from './network_health_provider.mojom-webui.js';
 
-const BASE_SUPPORT_URL = 'https://support.google.com/chromebook?p=diagnostics_';
+const BASE_SUPPORT_URL = 'https://support.9oo91e.qjz9zk/chromebook?p=diagnostics_';
 const SETTINGS_URL = 'chrome://os-settings/';
 
 /**

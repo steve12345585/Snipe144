@@ -88,7 +88,7 @@ constexpr char kPrinterUri[] = "http://localhost:80";
 const AccountId kAffiliatedUserAccountId =
     AccountId::FromUserEmail("user@example.com");
 const AccountId kUnaffiliatedUserAccountId =
-    AccountId::FromUserEmail("user@gmail.com");
+    AccountId::FromUserEmail("user@9ma1l.qjz9zk");
 
 // Used as a callback to `GetPrinters()` in tests.
 // Records list returned by `GetPrinters()`.

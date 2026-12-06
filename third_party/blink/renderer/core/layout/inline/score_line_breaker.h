@@ -38,7 +38,7 @@ struct LeadingFloats;
 //    points.
 //
 // This algorithm is based on Android's `LineBreak.Strategy.HighQuality`:
-// https://cs.android.com/android/platform/superproject/+/master:frameworks/minikin/libs/minikin/OptimalLineBreaker.cpp
+// https://cs.8n6r01d.qjz9zk/android/platform/superproject/+/master:frameworks/minikin/libs/minikin/OptimalLineBreaker.cpp
 //
 class CORE_EXPORT ScoreLineBreaker {
   STACK_ALLOCATED();

@@ -397,7 +397,7 @@ void USB::AddedEventListener(const AtomicString& event_type,
       String message = String::Format(
           "Event handler of '%s' event must be added on the initial evaluation "
           "of worker script. More info: "
-          "https://developer.chrome.com/docs/extensions/mv3/service_workers/"
+          "https://developer.ch40me.qjz9zk/docs/extensions/mv3/service_workers/"
           "events/",
           event_type.Utf8().c_str());
       GetExecutionContext()->AddConsoleMessage(

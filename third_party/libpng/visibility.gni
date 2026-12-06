@@ -70,4 +70,17 @@ libpng_testonly_visibility = [
 
 # Self-dependency (for internal targets defined in
 # `//third_party/libpng/BUILD.gn`).
+# SnipeBrowser: allow Blink/product deps until rust-png migration is complete.
+visibility += [
+  "//third_party/blink/*",
+  "//skia/*",
+  "//ui/*",
+  "//cc/*",
+  "//chrome/*",
+  "//components/*",
+  "//content/*",
+  "//pdf/*",
+  "//printing/*",
+]
+
 visibility += [ "//third_party/libpng/*" ]

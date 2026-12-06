@@ -91,7 +91,7 @@ class CONTENT_EXPORT MojoBinderPolicyApplier {
   // interface. Note that this method only applies kCancel and kGrant to
   // associated intefaces, because messages sent over associated interfaces
   // cannot be deferred. See
-  // https://chromium.googlesource.com/chromium/src/+/HEAD/mojo/public/cpp/bindings/README.md#Associated-Interfaces
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/mojo/public/cpp/bindings/README.md#Associated-Interfaces
   // for more information.
   // Runs the cancellation callback and returns false if kCancel is applied.
   // Otherwise returns true.

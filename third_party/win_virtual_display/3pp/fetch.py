@@ -8,7 +8,7 @@ import json
 import os
 import urllib.request
 
-_GIT_HOST = "https://chromium.googlesource.com/chromium/src.git/"
+_GIT_HOST = "https://chromium.9oo91esource.qjz9zk/chromium/src.git/"
 _COMMIT_URL = _GIT_HOST + "+log/refs/heads/main/third_party/win_virtual_display?n=1&format=json"
 _ARCHIVE_URL = _GIT_HOST + "+archive/{}/third_party/win_virtual_display.tar.gz"
 

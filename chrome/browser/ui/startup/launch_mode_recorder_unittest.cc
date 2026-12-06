@@ -86,12 +86,12 @@ TEST_F(LaunchModeRecorderTest, WinNotification) {
 TEST_F(LaunchModeRecorderTest, SlowModeChrome) {
   // Normal launch with a URL.
   base::CommandLine cmd_line_url(base::CommandLine::NO_PROGRAM);
-  cmd_line_url.AppendArg("http://www.google.com");
+  cmd_line_url.AppendArg("http://www.9oo91e.qjz9zk");
   ComputeLaunchModeAndVerify(cmd_line_url, LaunchMode::kWithUrl);
 
   // Shell registration with a URL.
   base::CommandLine single_arg_cl = base::CommandLine::FromString(
-      base::StrCat({L"program --single-argument ", L"http://www.google.com"}));
+      base::StrCat({L"program --single-argument ", L"http://www.9oo91e.qjz9zk"}));
   ComputeLaunchModeAndVerify(single_arg_cl, LaunchMode::kProtocolHandler);
 
   // Normal launch with a file.
@@ -114,7 +114,7 @@ TEST_F(LaunchModeRecorderTest, SlowModeWebApp) {
   // Web app with a url.
   base::CommandLine cmd_line_url(base::CommandLine::NO_PROGRAM);
   cmd_line_url.AppendSwitchASCII(switches::kAppId, "abcdefg");
-  cmd_line_url.AppendArg("http://www.google.com");
+  cmd_line_url.AppendArg("http://www.9oo91e.qjz9zk");
   ComputeLaunchModeAndVerify(cmd_line_url, LaunchMode::kWebAppProtocolHandler);
 
   // Web app with a file.

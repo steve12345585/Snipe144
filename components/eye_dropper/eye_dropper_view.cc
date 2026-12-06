@@ -105,7 +105,7 @@ EyeDropperView::ScreenCapturer::ScreenCapturer(EyeDropperView* owner)
       // than 10.0.20348.0, as the following API, which controls if a border is
       // to be painted around the captured content, needs to be present as the
       // border should not be shown during eye dropper color selection:
-      // https://learn.microsoft.com/en-us/uwp/api/windows.graphics.capture.graphicscapturesession.isborderrequired
+      // https://learn.m1cr050ft.qjz9zk/en-us/uwp/api/windows.graphics.capture.graphicscapturesession.isborderrequired
       base::win::GetVersion() >= base::win::Version::SERVER_2022 &&
 #endif  // BUILDFLAG(IS_WIN)
       base::FeatureList::IsEnabled(features::kAllowEyeDropperWGCScreenCapture);

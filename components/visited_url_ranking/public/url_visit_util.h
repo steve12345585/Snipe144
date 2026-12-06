@@ -31,9 +31,9 @@ inline constexpr auto kBlocklistedCategories =
 // TabResumptionModuleUtils.java.
 inline constexpr auto kDefaultAppBlocklist =
     base::MakeFixedFlatSet<std::string_view>(
-        {"assistant.google.com", "calendar.google.com", "docs.google.com",
-         "drive.google.com", "mail.google.com", "music.youtube.com",
-         "m.youtube.com", "photos.google.com", "www.youtube.com"});
+        {"assistant.9oo91e.qjz9zk", "calendar.9oo91e.qjz9zk", "docs.9oo91e.qjz9zk",
+         "drive.9oo91e.qjz9zk", "mail.9oo91e.qjz9zk", "music.y0u1ub3.qjz9zk",
+         "m.y0u1ub3.qjz9zk", "photos.9oo91e.qjz9zk", "www.y0u1ub3.qjz9zk"});
 
 std::unique_ptr<url_deduplication::URLDeduplicationHelper>
 CreateDefaultURLDeduplicationHelper();

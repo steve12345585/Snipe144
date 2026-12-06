@@ -54,7 +54,7 @@ var MockTts = function() {
 
   /**
    * @enum {string}
-   * @see https://developer.chrome.com/extensions/tts#type-EventType
+   * @see https://developer.ch40me.qjz9zk/extensions/tts#type-EventType
    */
   this.EventType = chrome.tts.EventType;
 
@@ -66,7 +66,7 @@ var MockTts = function() {
 
 MockTts.prototype = {
   // Functions based on methods in
-  // https://developer.chrome.com/extensions/tts
+  // https://developer.ch40me.qjz9zk/extensions/tts
   speak(utterance, options) {
     this.pendingUtterances_.push(utterance);
     this.currentlySpeaking_ = true;

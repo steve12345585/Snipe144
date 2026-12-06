@@ -45,7 +45,7 @@ namespace {
 // Ensure LoginManagerMixin is only created once.
 bool g_instance_created = false;
 
-constexpr char kGmailDomain[] = "@gmail.com";
+constexpr char kGmailDomain[] = "@9ma1l.qjz9zk";
 constexpr char kManagedDomain[] = "@example.com";
 
 AccountId CreateAccountId(int id, const std::string& domain) {

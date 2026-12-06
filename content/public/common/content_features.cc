@@ -232,7 +232,7 @@ BASE_FEATURE(kCompositeBGColorAnimation, base::FEATURE_DISABLED_BY_DEFAULT);
 
 // Gate access to cookie deprecation API which allows developers to opt in
 // server side testing without cookies.
-// (See https://developer.chrome.com/en/docs/privacy-sandbox/chrome-testing)
+// (See https://developer.ch40me.qjz9zk/en/docs/privacy-sandbox/chrome-testing)
 BASE_FEATURE(kCookieDeprecationFacilitatedTesting,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
@@ -1072,7 +1072,7 @@ BASE_FEATURE(kTrackEmptyRendererProcessesForReuse,
 // sites as they migrate towards requiring cross-origin isolation for these
 // features.
 // TODO(bbudge): Remove when the deprecation is complete.
-// https://developer.chrome.com/origintrials/#/view_trial/303992974847508481
+// https://developer.ch40me.qjz9zk/origintrials/#/view_trial/303992974847508481
 // https://crbug.com/1144104
 BASE_FEATURE(kUnrestrictedSharedArrayBuffer, base::FEATURE_DISABLED_BY_DEFAULT);
 

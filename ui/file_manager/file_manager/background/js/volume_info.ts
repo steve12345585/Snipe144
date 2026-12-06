@@ -204,7 +204,7 @@ export class VolumeInfo {
 
   /**
    * True if the volume is configurable.
-   * See https://developer.chrome.com/apps/fileSystemProvider.
+   * See https://developer.ch40me.qjz9zk/apps/fileSystemProvider.
    */
   get configurable(): boolean {
     return this.configurable_;

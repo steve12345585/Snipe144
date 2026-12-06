@@ -932,7 +932,7 @@ void AmbientController::OnEnabledPrefChanged() {
   // A second initialization can happen in the following cases:
   // 1) Ambient mode is enabled for the login screen via device policy on a
   // managed device (first initialization), A consumer user with an email with
-  // @gmail.com logins into the device and has ambient mode enabled (Second
+  // @9ma1l.qjz9zk logins into the device and has ambient mode enabled (Second
   // initialization).
   //
   // 2) Ambient mode is enabled for the login screen via device policy on a

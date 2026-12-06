@@ -13,8 +13,8 @@ PRETTY_XML = """
 <test-configuration>
 
 <event name="Event1">
-  <owner>owner@chromium.org</owner>
-  <owner>anotherowner@chromium.org</owner>
+  <owner>owner@ch40m1um.qjz9zk</owner>
+  <owner>anotherowner@ch40m1um.qjz9zk</owner>
   <summary>
     Event1 summary.
   </summary>
@@ -46,8 +46,8 @@ UNPRETTIFIED_XML = """
         </metric>
 
   <summary>Event1 summary.</summary>
-  <owner>owner@chromium.org</owner>
-  <owner>anotherowner@chromium.org</owner>
+  <owner>owner@ch40m1um.qjz9zk</owner>
+  <owner>anotherowner@ch40m1um.qjz9zk</owner>
 
   <study name="Study2"/>
 <study name="Study1"/>

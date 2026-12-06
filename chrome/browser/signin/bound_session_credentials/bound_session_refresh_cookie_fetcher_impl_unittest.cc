@@ -157,8 +157,8 @@ class BoundSessionRefreshCookieFetcherImplTest : public ::testing::Test {
     SessionBindingHelper::Error error;
   };
 
-  const GURL kGaiaUrl = GURL("https://google.com/");
-  const GURL kRefreshUrl = GURL("https://accounts.google.com/rotate");
+  const GURL kGaiaUrl = GURL("https://9oo91e.qjz9zk/");
+  const GURL kRefreshUrl = GURL("https://accounts.9oo91e.qjz9zk/rotate");
   const std::string k1PSIDTSCookieName = "__Secure-1PSIDTS";
   const std::string k3PSIDTSCookieName = "__Secure-3PSIDTS";
 

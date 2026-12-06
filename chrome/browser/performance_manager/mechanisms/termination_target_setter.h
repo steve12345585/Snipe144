@@ -29,7 +29,7 @@ class TerminationTargetSetter {
   // this again with a new termination target (or nullptr) - otherwise the
   // implementation may hold onto the terminated process' handle which will
   // undesirably keep the process object alive, see
-  // https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/eprocess#eprocess.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/kernel/eprocess#eprocess.
   // `ProcessNodeObserver::OnProcessLifetimeChange` may be used to detect this.
   // Virtual to allow overriding in tests.
   virtual void SetTerminationTarget(const ProcessNode* process_node);

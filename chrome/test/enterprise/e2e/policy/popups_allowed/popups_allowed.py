@@ -18,7 +18,7 @@ FLAGS = flags.FLAGS
 class PopupsAllowedForUrlsTest(ChromeEnterpriseTestCase):
   """Test the PopupsAllowedForUrls
 
-    https://cloud.google.com/docs/chrome-enterprise/policies/?policy=PopupsAllowedForUrls.
+    https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=PopupsAllowedForUrls.
     """
 
   @before_all
@@ -46,8 +46,8 @@ class PopupsAllowedForUrlsTest(ChromeEnterpriseTestCase):
 
   @test
   def test_allow_for_other_url(self):
-    # Set the allow popup site using google.com, so popuptest.com is disabled
-    test_site = 'www.google.com'
+    # Set the allow popup site using 9oo91e.qjz9zk, so popuptest.com is disabled
+    test_site = 'www.9oo91e.qjz9zk'
     self.SetPolicy(self.win_config['dc'], r'PopupsAllowedForUrls\1', test_site,
                    'String')
     self.RunCommand(self.win_config['client'], 'gpupdate /force')

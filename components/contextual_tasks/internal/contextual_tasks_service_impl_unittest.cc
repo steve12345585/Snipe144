@@ -290,7 +290,7 @@ TEST_F(ContextualTasksServiceImplTest,
        CreateTaskFromUrl_RecordsActiveTasksHistogram) {
   base::HistogramTester histogram_tester;
   EXPECT_CALL(mock_get_active_task_count_callback_, Run()).WillOnce(Return(2));
-  service_->CreateTaskFromUrl(GURL("https://google.com"));
+  service_->CreateTaskFromUrl(GURL("https://9oo91e.qjz9zk"));
   histogram_tester.ExpectUniqueSample("ContextualTasks.ActiveTasksCount", 3, 1);
 }
 
@@ -326,7 +326,7 @@ TEST_F(ContextualTasksServiceImplTest,
       {{primary_account_info.email, primary_account_info.gaia}});
 
   ContextualTask task =
-      service_->CreateTaskFromUrl(GURL("https://google.com?authuser=0"));
+      service_->CreateTaskFromUrl(GURL("https://9oo91e.qjz9zk?authuser=0"));
   EXPECT_FALSE(task.IsEphemeral());
   EXPECT_EQ(1u, GetTasks().size());
 }
@@ -341,7 +341,7 @@ TEST_F(ContextualTasksServiceImplTest,
         signin::GetTestGaiaIdForEmail("secondary@example.com")}});
 
   ContextualTask task =
-      service_->CreateTaskFromUrl(GURL("https://google.com?authuser=0"));
+      service_->CreateTaskFromUrl(GURL("https://9oo91e.qjz9zk?authuser=0"));
   EXPECT_TRUE(task.IsEphemeral());
   EXPECT_EQ(0u, GetTasks().size());
 }
@@ -842,7 +842,7 @@ TEST_F(ContextualTasksServiceImplTest, UpdateThreadForTask_ServerIdMismatch) {
 TEST_F(ContextualTasksServiceImplTest, AttachUrlToTask) {
   service_->AddObserver(&observer_);
   ContextualTask task = service_->CreateTask();
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
 
   base::RunLoop run_loop;
   EXPECT_CALL(
@@ -863,8 +863,8 @@ TEST_F(ContextualTasksServiceImplTest, AttachUrlToTask) {
 TEST_F(ContextualTasksServiceImplTest, AttachAndDetachUrl_MultipleTasks) {
   ContextualTask task1 = service_->CreateTask();
   ContextualTask task2 = service_->CreateTask();
-  GURL url1("https://www.google.com");
-  GURL url2("https://www.youtube.com");
+  GURL url1("https://www.9oo91e.qjz9zk");
+  GURL url2("https://www.y0u1ub3.qjz9zk");
 
   service_->AttachUrlToTask(task1.GetTaskId(), url1);
   service_->AttachUrlToTask(task2.GetTaskId(), url2);
@@ -899,7 +899,7 @@ TEST_F(ContextualTasksServiceImplTest, AttachAndDetachUrl_MultipleTasks) {
 TEST_F(ContextualTasksServiceImplTest, DetachUrlFromTask) {
   service_->AddObserver(&observer_);
   ContextualTask task = service_->CreateTask();
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
 
   {
     base::RunLoop run_loop;
@@ -1239,7 +1239,7 @@ TEST_F(ContextualTasksServiceImplTest, ClearAllTabAssociationsForTask) {
 
 TEST_F(ContextualTasksServiceImplTest, GetContextForTask) {
   ContextualTask task = service_->CreateTask();
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   service_->AttachUrlToTask(task.GetTaskId(), url);
 
   EXPECT_CALL(*mock_decorator_,
@@ -1266,7 +1266,7 @@ TEST_F(ContextualTasksServiceImplTest, GetContextForTask) {
 
 TEST_F(ContextualTasksServiceImplTest, GetContextForTask_WithTitle) {
   ContextualTask task = service_->CreateTask();
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   service_->AttachUrlToTask(task.GetTaskId(), url);
 
   EXPECT_CALL(*mock_decorator_,

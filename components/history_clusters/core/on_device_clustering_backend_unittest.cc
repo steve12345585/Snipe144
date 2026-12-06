@@ -183,7 +183,7 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
 
   // Fill in the visits vector with 1 visit.
   history::AnnotatedVisit visit =
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/"));
   visits.push_back(visit);
 
   std::vector<history::Cluster> result_clusters =
@@ -200,7 +200,7 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest, ClusterOneVisit) {
 
   // Fill in the visits vector with 1 visit.
   history::AnnotatedVisit visit =
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/"));
   visits.push_back(visit);
 
   std::vector<history::Cluster> result_clusters =
@@ -218,13 +218,13 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
 
   // Visit2's referrer is visit 1 and are close together.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visit.content_annotations.model_annotations.categories = {
       {"google-category", 100}, {"com", 100}};
   visits.push_back(visit);
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/next"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/next"), base::Time::FromTimeT(2));
   visit2.content_annotations.model_annotations.entities = {
       {"google-entity", 100}, {"com", 100}};
   visit2.referring_visit_of_redirect_chain_start = 1;
@@ -245,11 +245,11 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
 
   // Visit2's referrer is visit 1 and are close together.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visits.push_back(visit);
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/next"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/next"), base::Time::FromTimeT(2));
   visit2.opener_visit_of_redirect_chain_start = 1;
   visits.push_back(visit2);
 
@@ -266,11 +266,11 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest, ClusterTwoVisitsTiedByURL) {
 
   // Visit2 has the same URL as Visit1.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visits.push_back(visit);
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(2));
   visits.push_back(visit2);
 
   std::vector<history::Cluster> result_clusters =
@@ -292,13 +292,13 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
   history::Cluster cluster1;
   cluster1.visits.emplace_back(
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          1, GURL("https://google.com/"), base::Time::FromTimeT(1))));
+          1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1))));
   clusters.push_back(cluster1);
 
   history::Cluster cluster2;
   cluster2.visits.emplace_back(
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          2, GURL("https://google.com/"), base::Time::FromTimeT(2))));
+          2, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(2))));
   clusters.push_back(cluster2);
 
   history::Cluster cluster3;
@@ -329,13 +329,13 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
   history::Cluster cluster1;
   cluster1.visits.emplace_back(
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          1, GURL("https://google.com/"), base::Time::FromTimeT(1))));
+          1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1))));
   clusters.push_back(cluster1);
 
   history::Cluster cluster2;
   cluster2.visits.emplace_back(
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          2, GURL("https://google.com/"), base::Time::FromTimeT(2))));
+          2, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(2))));
   clusters.push_back(cluster2);
 
   history::Cluster cluster3;
@@ -361,7 +361,7 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
   cluster1.should_show_on_prominent_ui_surfaces = false;
   cluster1.visits.emplace_back(
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          1, GURL("https://google.com/"), base::Time::FromTimeT(1))));
+          1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1))));
   clusters.push_back(cluster1);
 
   history::Cluster cluster2;
@@ -369,10 +369,10 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
   cluster2.should_show_on_prominent_ui_surfaces = false;
   cluster2.visits.emplace_back(
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          3, GURL("https://google.com/2"), base::Time::FromTimeT(3))));
+          3, GURL("https://9oo91e.qjz9zk/2"), base::Time::FromTimeT(3))));
   cluster2.visits.emplace_back(
       testing::CreateClusterVisit(testing::CreateDefaultAnnotatedVisit(
-          4, GURL("https://google.com/3"), base::Time::FromTimeT(4))));
+          4, GURL("https://9oo91e.qjz9zk/3"), base::Time::FromTimeT(4))));
   clusters.push_back(cluster2);
 
   std::vector<history::Cluster> result_clusters =
@@ -397,11 +397,11 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest, DedupeClusters) {
 
   // Visit2 has the same URL as Visit1.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visits.push_back(visit);
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(2));
   visits.push_back(visit2);
 
   std::vector<history::Cluster> result_clusters =
@@ -417,7 +417,7 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
 
   // Visit2 has a different URL but is linked by referring id.
   history::AnnotatedVisit visit = testing::CreateDefaultAnnotatedVisit(
-      1, GURL("https://google.com/"), base::Time::FromTimeT(1));
+      1, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(1));
   visits.push_back(visit);
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
@@ -446,7 +446,7 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest, MultipleClusters) {
   visits.push_back(visit);
 
   history::AnnotatedVisit visit2 = testing::CreateDefaultAnnotatedVisit(
-      2, GURL("https://google.com/"), base::Time::FromTimeT(2));
+      2, GURL("https://9oo91e.qjz9zk/"), base::Time::FromTimeT(2));
   visit2.referring_visit_of_redirect_chain_start = 1;
   // Set the visit duration to be 2x the default so it has the same duration
   // after |visit| and |visit4| are deduped.
@@ -486,7 +486,7 @@ TEST_F(OnDeviceClusteringWithoutContentBackendTest,
   std::vector<history::AnnotatedVisit> visits;
 
   history::AnnotatedVisit visit =
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/"));
   visit.visit_row.visit_time = base::Time::Now();
   visits.push_back(visit);
 

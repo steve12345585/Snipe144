@@ -66,7 +66,7 @@ class AppCapabilityAccessCacheTest
   std::set<std::string> updated_ids_;
   std::set<std::string> accessing_camera_apps_;
   std::set<std::string> accessing_microphone_apps_;
-  AccountId account_id_ = AccountId::FromUserEmail("test@gmail.com");
+  AccountId account_id_ = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
 };
 
 // Responds to a app_capability_access's OnCapabilityAccessUpdate to call back
@@ -189,7 +189,7 @@ class CapabilityAccessRecursiveObserver
   base::ScopedObservation<apps::AppCapabilityAccessCache,
                           apps::AppCapabilityAccessCache::Observer>
       observation_{this};
-  AccountId account_id_ = AccountId::FromUserEmail("test@gmail.com");
+  AccountId account_id_ = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
   std::set<std::string> accessing_camera_apps_;
   std::set<std::string> accessing_microphone_apps_;
 

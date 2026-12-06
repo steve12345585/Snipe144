@@ -175,7 +175,7 @@ bool SetProcessDpiAwarenessWrapper(PROCESS_DPI_AWARENESS value) {
 // Windows to scale dialogs, comctl32 controls, context menus, and non-client
 // area owned by this process on a per-monitor basis. If per-monitor V2 is not
 // available (i.e., prior to Windows 10 1703) or fails, returns false.
-// https://docs.microsoft.com/en-us/windows/desktop/hidpi/dpi-awareness-context
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/hidpi/dpi-awareness-context
 bool EnablePerMonitorV2() {
   if (!IsUser32AndGdi32Available()) {
     return false;
@@ -293,7 +293,7 @@ bool IsValidTabletDisplayConfig() {
   // All paths is expensive, therefore check only active paths.
   uint32_t flags = QDC_ONLY_ACTIVE_PATHS | QDC_VIRTUAL_MODE_AWARE;
   // Get the buffer sizes used for `QueryDisplayConfig()`.
-  // https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-querydisplayconfig
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winuser/nf-winuser-querydisplayconfig
   if (::GetDisplayConfigBufferSizes(flags, &path_count, &mode_count) !=
       ERROR_SUCCESS) {
     // Default safely to Desktop in the unlikely case these calls fail.
@@ -315,7 +315,7 @@ bool IsValidTabletDisplayConfig() {
 
   // For each active path, check if the target points to an internal
   // display and there are no extended displays.
-  // https://learn.microsoft.com/en-us/windows/win32/api/wingdi/ne-wingdi-displayconfig_video_output_technology
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/wingdi/ne-wingdi-displayconfig_video_output_technology
   bool internal_monitor_active = false;
   bool has_extended_monitor = false;
   for (auto& path : paths) {
@@ -480,7 +480,7 @@ bool SetProcessPowerThrottlingState(HANDLE process,
 // if the device is a tablet, convertible, or detachable according to
 // RtlGetDeviceFamilyInfoEnum. Looks for the following values: Tablet(2),
 // Convertible(5), or Detachable(6).
-// https://learn.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-deployment-deviceform
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-deployment-deviceform
 bool& IsDeviceFormConvertible() {
   static bool is_convertible = [] {
     DWORD deviceForm = DEVICEFAMILYDEVICEFORM_UNKNOWN;
@@ -506,7 +506,7 @@ bool& IsDeviceFormConvertible() {
 // is convertible. The value is determined via a WMI query for
 // Win32_SystemEnclosure. This should only be executed for a small amount of
 // devices that don't have ConvertibleChassis or ConvertibilityEnabled keys set.
-// https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-systemenclosure
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/cimwin32prov/win32-systemenclosure
 bool& IsChassisConvertible() {
   static bool chassis_convertible = [] {
     ScopedBlockingCall scoped_blocking_call(FROM_HERE, BlockingType::MAY_BLOCK);
@@ -749,7 +749,7 @@ class ScopedAllowBlockingForUserAccountControl : public ScopedAllowBlocking {};
 bool UserAccountControlIsEnabled() {
   // This can be slow if Windows ends up going to disk.  Should watch this key
   // for changes and only read it once, preferably on the file thread.
-  //   http://code.google.com/p/chromium/issues/detail?id=61644
+  //   http://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=61644
   ScopedAllowBlockingForUserAccountControl allow_blocking;
 
   RegKey key(HKEY_LOCAL_MACHINE,
@@ -822,7 +822,7 @@ bool SetAppIdForPropertyStore(IPropertyStore* property_store,
   // App id should be less than 128 chars and contain no space. And recommended
   // format is CompanyName.ProductName[.SubProduct.ProductNumber].
   // See
-  // https://docs.microsoft.com/en-us/windows/win32/shell/appids#how-to-form-an-application-defined-appusermodelid
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/shell/appids#how-to-form-an-application-defined-appusermodelid
   DCHECK_LT(app_id.length(), 128u);
   DCHECK_EQ(app_id.find(L' '), base::wcstring_view::npos);
 
@@ -923,7 +923,7 @@ bool IsDeviceUsedAsATablet(std::string* reason) {
   // If the device is not supporting rotation, it's unlikely to be a tablet,
   // a convertible or a detachable.
   // See
-  // https://msdn.microsoft.com/en-us/library/windows/desktop/dn629263(v=vs.85).aspx
+  // https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/dn629263(v=vs.85).aspx
   using GetAutoRotationStateType = decltype(GetAutoRotationState)*;
   static const auto get_auto_rotation_state_func =
       reinterpret_cast<GetAutoRotationStateType>(
@@ -1165,7 +1165,7 @@ bool IsRunningUnderDesktopName(std::wstring_view desktop_name) {
 
 // This method is used to detect whether current session is a remote session.
 // See:
-// https://docs.microsoft.com/en-us/windows/desktop/TermServ/detecting-the-terminal-services-environment
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/TermServ/detecting-the-terminal-services-environment
 bool IsCurrentSessionRemote() {
   if (::GetSystemMetrics(SM_REMOTESESSION)) {
     return true;

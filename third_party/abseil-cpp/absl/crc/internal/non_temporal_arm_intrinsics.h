@@ -28,7 +28,7 @@ typedef int64x2_t __m128i; /* 128-bit vector containing integers */
 
 // Guarantees that every preceding store is globally visible before any
 // subsequent store.
-// https://msdn.microsoft.com/en-us/library/5h2w73d1%28v=vs.90%29.aspx
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/5h2w73d1%28v=vs.90%29.aspx
 static inline __attribute__((always_inline)) void _mm_sfence(void) {
   __sync_synchronize();
 }
@@ -43,7 +43,7 @@ static inline __attribute__((always_inline)) void _mm_sfence(void) {
 #define _mm_lddqu_si128 _mm_loadu_si128
 
 // Loads 128-bit value. :
-// https://msdn.microsoft.com/zh-cn/library/f4k12ae8(v=vs.90).aspx
+// https://msdn.m1cr050ft.qjz9zk/zh-cn/library/f4k12ae8(v=vs.90).aspx
 static inline __attribute__((always_inline)) __m128i _mm_loadu_si128(
     const __m128i *p) {
   return vreinterpretq_m128i_s64(vld1q_s64((const int64_t*)p));
@@ -52,7 +52,7 @@ static inline __attribute__((always_inline)) __m128i _mm_loadu_si128(
 // Stores the data in a to the address p without polluting the caches.  If the
 // cache line containing address p is already in the cache, the cache will be
 // updated.
-// https://msdn.microsoft.com/en-us/library/ba08y07y%28v=vs.90%29.aspx
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/ba08y07y%28v=vs.90%29.aspx
 static inline __attribute__((always_inline)) void _mm_stream_si128(__m128i *p,
                                                                    __m128i a) {
 #if ABSL_HAVE_BUILTIN(__builtin_nontemporal_store)
@@ -63,7 +63,7 @@ static inline __attribute__((always_inline)) void _mm_stream_si128(__m128i *p,
 }
 
 // Sets the 16 signed 8-bit integer values.
-// https://msdn.microsoft.com/en-us/library/x0cx8zd3(v=vs.90).aspx
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/x0cx8zd3(v=vs.90).aspx
 static inline __attribute__((always_inline)) __m128i _mm_set_epi8(
     signed char b15, signed char b14, signed char b13, signed char b12,
     signed char b11, signed char b10, signed char b9, signed char b8,

@@ -23,19 +23,19 @@ TEST_F(ActivityLogPolicyUtilTest, StripPrivacySensitive) {
                  Action::ACTION_API_CALL,
                  "tabs.executeScript");
   action->mutable_args().Append("woof");
-  action->set_page_url(GURL("http://www.google.com/"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk/"));
   action->set_page_incognito(true);
   action->set_page_title("private");
-  action->set_arg_url(GURL("http://www.youtube.com/?privatekey"));
+  action->set_arg_url(GURL("http://www.y0u1ub3.qjz9zk/?privatekey"));
 
-  ASSERT_EQ("<incognito>http://www.google.com/", action->SerializePageUrl());
+  ASSERT_EQ("<incognito>http://www.9oo91e.qjz9zk/", action->SerializePageUrl());
 
   ActivityLogPolicy::Util::StripPrivacySensitiveFields(action);
 
   ASSERT_FALSE(action->page_url().is_valid());
   ASSERT_EQ("", action->SerializePageUrl());
   ASSERT_EQ("", action->page_title());
-  ASSERT_EQ("http://www.youtube.com/", action->arg_url().spec());
+  ASSERT_EQ("http://www.y0u1ub3.qjz9zk/", action->arg_url().spec());
 }
 
 // Test that WebRequest details are stripped for privacy.
@@ -44,7 +44,7 @@ TEST_F(ActivityLogPolicyUtilTest, StripPrivacySensitiveWebRequest) {
       "punky", base::Time::Now(), Action::ACTION_WEB_REQUEST, "webRequest");
   base::Value::Dict root;
   root.Set(web_request_activity_log_constants::kNewUrlKey,
-           "http://www.youtube.com/");
+           "http://www.y0u1ub3.qjz9zk/");
   root.Set(web_request_activity_log_constants::kAddedRequestHeadersKey,
            base::Value::List());
   action->mutable_other().Set(activity_log_constants::kActionWebRequest,
@@ -88,8 +88,8 @@ TEST_F(ActivityLogPolicyUtilTest, ParseUrls) {
                  base::Time::Now(),
                  Action::ACTION_API_CALL,
                  "tabs.executeScript");
-  action->ParsePageUrl("<incognito>http://www.google.com/");
-  EXPECT_EQ("http://www.google.com/", action->page_url().spec());
+  action->ParsePageUrl("<incognito>http://www.9oo91e.qjz9zk/");
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/", action->page_url().spec());
   EXPECT_TRUE(action->page_incognito());
 }
 

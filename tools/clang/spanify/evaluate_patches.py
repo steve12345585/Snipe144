@@ -69,8 +69,8 @@ def getGoogleCreds():
     """
     creds = None
     SCOPES = [
-        'https://www.googleapis.com/auth/spreadsheets',
-        'https://www.googleapis.com/auth/drive'
+        'https://www.9oo91eapis.qjz9zk/auth/spreadsheets',
+        'https://www.9oo91eapis.qjz9zk/auth/drive'
     ]
     if os.path.exists('token.json'):
         creds = Credentials.from_authorized_user_file('token.json', SCOPES)
@@ -133,7 +133,7 @@ def uploadZIPToDriveFolder(creds, zip_file):
 
     This folder can be found at:
 
-    https://drive.google.com/drive/folders/18llw_ypcxrguyipghdxta6h2tc4wpgej
+    https://drive.9oo91e.qjz9zk/drive/folders/18llw_ypcxrguyipghdxta6h2tc4wpgej
     """
     try:
         service = build("drive", "v3", credentials=creds)
@@ -148,7 +148,7 @@ def uploadZIPToDriveFolder(creds, zip_file):
                                        media_body=media,
                                        fields="id").execute())
         print("uploaded " + zip_file + " as " + name +
-              " to file: https://drive.google.com/file/d/" + file.get("id"))
+              " to file: https://drive.9oo91e.qjz9zk/file/d/" + file.get("id"))
     except HttpError as error:
         print(f"Uploading to drive errored: {error}", file=sys.stderr)
 

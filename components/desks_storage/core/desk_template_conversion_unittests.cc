@@ -62,7 +62,7 @@ class DeskTemplateConversionTest : public testing::Test {
 
  protected:
   DeskTemplateConversionTest()
-      : account_id_(AccountId::FromUserEmail("test@gmail.com")),
+      : account_id_(AccountId::FromUserEmail("test@9ma1l.qjz9zk")),
         cache_(std::make_unique<apps::AppRegistryCache>()) {}
 
   void SetUp() override {
@@ -130,7 +130,7 @@ TEST_F(DeskTemplateConversionTest, ParseAdminTemplatePolicy) {
             browser_restore_data_zero->second.end());
   EXPECT_THAT(
       browser_restore_data_zero_window_zero_it->second->browser_extra_info.urls,
-      testing::ElementsAre(GURL("https://www.chromium.org/")));
+      testing::ElementsAre(GURL("https://www.ch40m1um.qjz9zk/")));
 
   const auto browser_restore_data_zero_window_one_it =
       browser_restore_data_zero->second.find(30001);
@@ -139,7 +139,7 @@ TEST_F(DeskTemplateConversionTest, ParseAdminTemplatePolicy) {
   EXPECT_THAT(
       browser_restore_data_zero_window_one_it->second->browser_extra_info.urls,
       testing::ElementsAre(GURL("chrome://version/"),
-                           GURL("https://dev.chromium.org/")));
+                           GURL("https://dev.ch40m1um.qjz9zk/")));
 
   // Assert Desk Template one is correct.
   const auto* desk_template_one = templates_derived_from_policy[1].get();
@@ -172,8 +172,8 @@ TEST_F(DeskTemplateConversionTest, ParseAdminTemplatePolicy) {
             browser_restore_data_one->second.end());
   EXPECT_THAT(
       browser_restore_data_one_window_zero_it->second->browser_extra_info.urls,
-      testing::ElementsAre(GURL("https://www.google.com/"),
-                           GURL("https://www.youtube.com/")));
+      testing::ElementsAre(GURL("https://www.9oo91e.qjz9zk/"),
+                           GURL("https://www.y0u1ub3.qjz9zk/")));
 }
 
 TEST_F(DeskTemplateConversionTest, AdminTemplateConvertsCorrectly) {
@@ -230,7 +230,7 @@ TEST_F(DeskTemplateConversionTest, AdminTemplateConvertsCorrectly) {
             browser_restore_data->second.end());
   EXPECT_THAT(
       browser_restore_data_window_zero_it->second->browser_extra_info.urls,
-      testing::ElementsAre(GURL("https://www.chromium.org/")));
+      testing::ElementsAre(GURL("https://www.ch40m1um.qjz9zk/")));
 
   const auto browser_restore_data_window_one_it =
       browser_restore_data->second.find(30001);
@@ -239,7 +239,7 @@ TEST_F(DeskTemplateConversionTest, AdminTemplateConvertsCorrectly) {
   EXPECT_THAT(
       browser_restore_data_window_one_it->second->browser_extra_info.urls,
       testing::ElementsAre(GURL("chrome://version/"),
-                           GURL("https://dev.chromium.org/")));
+                           GURL("https://dev.ch40m1um.qjz9zk/")));
 }
 
 TEST_F(DeskTemplateConversionTest, ParseBrowserTemplate) {

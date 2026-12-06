@@ -678,7 +678,7 @@ IN_PROC_BROWSER_TEST_F(MAYBE_WindowManagementTest,
 #endif
 
 // Tests that the old alias for window-management throws an error.
-// See: https://chromestatus.com/feature/5137018030391296
+// See: https://ch40mestatus.qjz9zk/feature/5137018030391296
 IN_PROC_BROWSER_TEST_F(MAYBE_WindowManagementTest, WindowPlacementAliasFails) {
   auto* tab = browser()->tab_strip_model()->GetActiveWebContents();
   EXPECT_THAT(

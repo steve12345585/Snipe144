@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Printing histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.ConversionSize.Emf" units="KB"
     expires_after="2025-07-14">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     On Windows, the average size of a printed page after converting to EMF.
     Recorded after conversion.
@@ -34,8 +34,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.ConversionSize.EmfWithReducedRasterization"
     units="KB" expires_after="2025-07-14">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     On Windows, the average size of a printed page after converting to EMF with
     the reduced rasterization feature turned on. Recorded after conversion.
@@ -44,8 +44,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.ConversionSize.PostScript2" units="KB"
     expires_after="2025-07-14">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     On Windows, the average size of a printed page after converting to level 2
     PostScript. Recorded after conversion.
@@ -54,8 +54,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.ConversionSize.PostScript3" units="KB"
     expires_after="2026-01-18">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     On Windows, the average size of a printed page after converting to level 3
     PostScript. Recorded after conversion.
@@ -64,8 +64,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.ConversionSize.PostScript3WithType42Fonts" units="KB"
     expires_after="2025-07-14">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     On Windows, the average size of a printed page after converting to level 3
     PostScript with Type 42 fonts. Recorded after conversion.
@@ -74,8 +74,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.ConversionSize.Pwg" units="KB"
     expires_after="2025-07-14">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     On desktop, the average size of a printed page after converting to PWG
     Raster format. Recorded after conversion.
@@ -84,8 +84,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.AddPrinterManuallyResult" enum="BooleanSuccess"
     expires_after="2026-09-14">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of attempting to add a printer manually from the OS
     Settings Printers page. A failed result is recorded each time the user
@@ -95,8 +95,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.AddressResolutionResult" enum="BooleanSuccess"
     expires_after="2026-12-07">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>cros-printing-dev@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>cros-printing-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether resolution of a .local address via mDNS was successful. The
     metric is recorded during attempted setup of a printer discovered via mDNS.
@@ -106,9 +106,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Printing.CUPS.AutomaticSetupResultOfUsbPrinterSupportingIppAndPpd"
     enum="PrinterSetupResult" expires_after="2025-07-27">
-  <owner>pawliczek@chromium.org</owner>
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>pawliczek@ch40m1um.qjz9zk</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     The success or error code for the automatic setup of a USB printer. The
     result is recorded only if all the following conditions are fulfilled: 1.
@@ -120,8 +120,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.DPI.AllValues" units="DPI"
     expires_after="2026-07-06">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records one of the available DPI values from a printer's capabilities
     whenever the printer is selected in Print Preview. A separate record is
@@ -134,8 +134,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.DPI.Count" units="resolutions"
     expires_after="2026-07-06">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the count of all DPI values from a printer's capabilities whenever
     the printer is selected in Print Preview.
@@ -144,8 +144,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.DPI.{Type}" units="DPI"
     expires_after="2026-07-06">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the {Type} DPI value from a printer's capabilities whenever the
     printer is selected in Print Preview. The recorded value is a 32 bit
@@ -162,8 +162,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.IppDeviceReachable" enum="BooleanSuccess"
     expires_after="2026-01-25">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>cros-printing-dev@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>cros-printing-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Record if the request for IPP attributes was successful in reaching the
     printer. Recorded during the attempt to setup IPP/IPPS printers.
@@ -172,8 +172,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.JobDuration.JobCancelled" units="ms"
     expires_after="2026-05-02">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     Records the print job duration of a cancelled print job. Includes time spent
     in a suspended or error state. Only recorded on Chrome OS.
@@ -182,8 +182,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.JobDuration.JobDone" units="ms"
     expires_after="2026-05-02">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     Records the print job duration of a done/completed print job. Includes time
     spent in a suspended or error state. Only recorded on Chrome OS.
@@ -194,8 +194,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors printing health for Chrome OS. -->
 
-  <owner>bmgordon@chromium.org</owner>
-  <owner>cros-printing-dev@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>cros-printing-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The final status of every print job that was succesfully queued. Only used
     on Chrome OS.
@@ -206,9 +206,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.JobResultForUsbPrintersWithIppAndPpd"
     enum="PrintJobResult" expires_after="2025-07-27">
-  <owner>pawliczek@chromium.org</owner>
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>pawliczek@ch40m1um.qjz9zk</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     The final status of every print job that was succesfully queued for a USB
     printer that meets all of the following conditions: 1. The setup procedure
@@ -221,8 +221,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.NearbyNetworkAutomaticPrintersCount"
     units="printers" expires_after="2026-05-03">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     The number of detected network printers classified as Automatic, excluding
     Saved printers. Recorded when the user navigates to the OS Settings Printing
@@ -232,8 +232,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.NearbyNetworkDiscoveredPrintersCount"
     units="printers" expires_after="2026-03-29">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     The number of detected network printers classified as Discovered, excluding
     Saved printers. Recorded when the user navigates to the OS Settings Printing
@@ -243,8 +243,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.NearbyNetworkPrintersCount" units="printers"
     expires_after="2026-05-10">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     The number of detected network printers that have not been saved. Recorded
     when the user navigates to the OS Settings Printing page to set up printers.
@@ -254,8 +254,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrintDocumentSize" units="KB"
     expires_after="2026-01-18">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     Records the total size of the printed document (PDF) sent to CUPS. Only
     recorded on Chrome OS.
@@ -264,7 +264,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrinterAdded" enum="PrinterProtocol"
     expires_after="2026-05-03">
-  <owner>bmgordon@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
   <owner>src/chromeos/printing/OWNERS</owner>
   <summary>
     The protocol for a printer that was added. Used to track printer churn by
@@ -274,8 +274,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrinterEditDialogActions"
     enum="PrinterEditDialogActions" expires_after="2026-05-24">
-  <owner>nmuggli@google.com</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>nmuggli@9oo91e.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     Tracks when the printer edit dialog is opened and certain user interactions.
     Every time the dialog is opened, the first bucket will get incremented.
@@ -290,7 +290,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrinterRemoved" enum="PrinterProtocol"
     expires_after="2026-05-10">
-  <owner>bmgordon@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
   <owner>src/chromeos/printing/OWNERS</owner>
   <summary>
     The protocol for a printer that was removed. Used to track printer churn by
@@ -300,7 +300,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrintersDiscovered" units="printers"
     expires_after="2026-03-29">
-  <owner>bmgordon@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
   <owner>src/chromeos/printing/OWNERS</owner>
   <summary>
     The number of printers shown in the discovered printers dialog during
@@ -312,7 +312,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors printer setup health for Chrome OS. -->
 
-  <owner>bmgordon@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
   <owner>src/chromeos/printing/OWNERS</owner>
   <summary>
     The success or error code for the setup of a CUPS printer. Recorded when
@@ -324,8 +324,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrinterSetupResult.PrintPreview"
     enum="PrinterSetupResult" expires_after="2026-05-03">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>cros-printing-dev@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>cros-printing-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The success or error code for the setup of a CUPS printer. Recorded when
     setup is attempted from the print preview dialog. Only recorded on Chrome
@@ -336,8 +336,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrinterSetupResult.SettingsDiscoveredPrinters"
     enum="PrinterSetupResult" expires_after="2026-05-16">
-  <owner>gavinwill@google.com</owner>
-  <owner>bmgordon@chromium.org</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
   <owner>src/chromeos/printing/OWNERS</owner>
   <summary>
     The success or error code for the setup of printers classified as
@@ -349,8 +349,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrinterStatusQueryResult"
     enum="PrinterStatusQueryResult" expires_after="2026-07-14">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the success outcome of a printer status query to a local printer.
 
@@ -360,8 +360,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.PrinterStatusReasons"
     enum="PrinterStatusReasons" expires_after="2026-03-09">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the status reasons returned by a local printer from a printer status
     query. Each returned printer status request can contain multiple status
@@ -372,8 +372,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.ProtocolUsed" enum="PrinterProtocol"
     expires_after="2026-04-05">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>cros-printing-dev@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>cros-printing-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records the protocol for a selected printer in Chrome OS. Used to track
     usage of the various printer protocols. Since a selection occurs when print
@@ -384,8 +384,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.SavedPrintersCount" units="printers"
     expires_after="2026-12-07">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of saved printers when the user launches or refreshes the
     OS Settings Printing page.
@@ -394,8 +394,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.SettingsUserAction"
     enum="PrinterSettingsUserAction" expires_after="2026-07-06">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the action a user takes on the OS Printer settings page.
   </summary>
@@ -403,8 +403,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.TotalNetworkPrintersCount2" units="printers"
     expires_after="2026-12-07">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     The total number of detected network printers. Recorded whenever the
     background running mDNS detector reports detected printers. The mDNS
@@ -418,8 +418,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.TotalNetworkPrintersCount2.SettingsOpened"
     units="printers" expires_after="2026-12-07">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>project-bolton@google.com</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>project-bolton@9oo91e.qjz9zk</owner>
   <summary>
     The total number of detected network printers. Recorded when the user
     navigates to the OS Settings Printing page to set up printers. Only recorded
@@ -429,8 +429,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.UsbSetupSource" enum="UsbPrinterSetupSource"
     expires_after="2026-12-07">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the source from which a USB printer was configured in Chrome OS.
     Used to track relative usage of the various printer setup routes. Only emits
@@ -443,8 +443,8 @@ chromium-metrics-reviews@google.com.
     enum="PrinterSetupResult" expires_after="never">
 <!-- expires-never: Monitors printer setup health for Chrome OS. -->
 
-  <owner>kdlee@chromium.org</owner>
-  <owner>cros-printing-dev@chromium.org</owner>
+  <owner>kdlee@ch40m1um.qjz9zk</owner>
+  <owner>cros-printing-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The success or error code for the setup of a Zeroconf printer. Recorded when
     setup is attempted through the settings dialogs. Only recorded on Chrome OS.
@@ -455,8 +455,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.CUPS.ZeroconfPrinterSetupResult.PrintPreview"
     enum="PrinterSetupResult" expires_after="2026-05-03">
-  <owner>bmgordon@chromium.org</owner>
-  <owner>cros-printing-dev@chromium.org</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
+  <owner>cros-printing-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The success or error code for the setup of a Zeroconf printer. Recorded when
     setup is attempted from the print preview dialog. Only recorded on Chrome
@@ -467,8 +467,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.Oop.PrintResult" enum="PrintOopResult"
     expires_after="2026-05-03">
-  <owner>awscreen@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Records the final result of a print job where the interactions with the
     system printing APIs are performed out-of-process in the PrintBackend
@@ -483,8 +483,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.PrintDuration.LocalPrinter.Success" units="ms"
     expires_after="2025-08-14">
-  <owner>awscreen@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time to successfully print a document to a local printer. All
     print job settings are determined before the start of the measurement. This
@@ -501,8 +501,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.PrintManagement.GetPrintJobsRequestDuration"
     units="ms" expires_after="2026-09-14">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the time it takes for the Print Management UI to receive a response
     from a `getPrintJobs()` request. Recorded whenever print jobs are requested.
@@ -511,8 +511,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Printing.PrintServers.ServersToQuery" units="servers"
     expires_after="2024-09-01">
-  <owner>pawliczek@chromium.org</owner>
-  <owner>bmgordon@chromium.org</owner>
+  <owner>pawliczek@ch40m1um.qjz9zk</owner>
+  <owner>bmgordon@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of print servers that must be queried according to
     policies. Only non-zero values are recorded. The histogram is emitted when
@@ -523,8 +523,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.EnumeratePrintersTime" units="ms"
     expires_after="2026-04-05">
-  <owner>awscreen@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Time to acquire the list of local printers from the print backend, as needed
     by Print Preview.
@@ -533,8 +533,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.FetchCapabilitiesTime2" units="ms"
     expires_after="2026-02-22">
-  <owner>awscreen@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Time to acquire the set of capabilities for a local printer from the print
     backend, as needed by Print Preview.
@@ -543,8 +543,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.GetDefaultPrinterNameTime" units="ms"
     expires_after="2026-02-01">
-  <owner>awscreen@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Time to acquire the name of the default printer from the print backend, as
     needed by Print Preview. Warning: this histogram was expired from 2025-03-14
@@ -554,8 +554,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.GetPrintersTime.{PrinterType}" units="ms"
     expires_after="2026-04-20">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time it takes to fetch {PrinterType} printers. Recorded
     whenever Print Preview is opened and {PrinterType} printers are requested.
@@ -569,8 +569,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.InitialDisplayTime" units="ms"
     expires_after="2026-04-05">
-  <owner>thestig@chromium.org</owner>
-  <owner>dhoss@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>dhoss@ch40m1um.qjz9zk</owner>
   <summary>
     Time from when print preview is initiated until the initial preview is sent
     to the preview tab for rendering.
@@ -579,8 +579,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.InitialDisplayTime.LongTimes" units="ms"
     expires_after="2026-03-01">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Time from when print preview is initiated until the initial preview is sent
     to the preview tab for rendering with the minimum bucket set as 10 seconds
@@ -590,8 +590,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.InitialDisplayTimeFirstPrint" units="ms"
     expires_after="2026-02-22">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     Time from when print preview is initiated until the initial preview is sent
     to the preview tab for rendering. Only captured for the very first print
@@ -603,8 +603,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.InitialDisplayTimeFirstPrint.LongTimes"
     units="ms" expires_after="2026-03-01">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Time from when print preview is initiated until the initial preview is sent
     to the preview tab for rendering with the minimum bucket set as 10 seconds
@@ -619,8 +619,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors printing system health. -->
 
-  <owner>thestig@chromium.org</owner>
-  <owner>dhoss@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>dhoss@ch40m1um.qjz9zk</owner>
   <summary>
     Time from when print preview is initiated until the preview PDF generation
     is started.
@@ -629,8 +629,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.NumberOfPrinters" units="units"
     expires_after="2025-12-28">
-  <owner>thestig@chromium.org</owner>
-  <owner>dhoss@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>dhoss@ch40m1um.qjz9zk</owner>
   <summary>
     Count the total number of printers shown in destination drop down list.
   </summary>
@@ -638,8 +638,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.PrintAttemptOutcome" enum="PrintAttemptOutcome"
     expires_after="2026-05-10">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the outcome of a print journey on ChromeOS. This metric attempts to
     capture all expected outcomes when a user goes to print. Once Print Preview
@@ -650,8 +650,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.PrintDocumentType"
     enum="PrintPreviewPrintDocumentTypeBuckets" expires_after="2026-05-03">
-  <owner>rbpotter@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>rbpotter@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     Track type of documents printed (HTML vs PDF). Recorded immediately after a
     user requests that a document be printed.
@@ -660,9 +660,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.PrinterSettingsLaunchSource"
     enum="PrintPreviewLaunchSourceType" expires_after="2026-07-14">
-  <owner>ashleydp@google.com</owner>
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>ashleydp@9oo91e.qjz9zk</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the source element that triggers navigation to Printer settings from
     Print Preview on ChromeOS. It attempts to capture the state of Print Preview
@@ -677,8 +677,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.PrinterStatus.{StatusReason}.PrintJobSuccess"
     enum="BooleanSuccess" expires_after="2026-11-03">
-  <owner>gavinwill@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the success rate of a print job on ChromeOS while the {StatusReason}
     status is shown for the selected printer in Print Preview. The metric is
@@ -706,8 +706,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.PrintSettings" enum="PrintSettings"
     expires_after="2026-05-24">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     Track the popularity of print settings. (Settings when printing to PDF are
     excluded from this statistic.)
@@ -716,8 +716,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.PrintSettingsUi"
     enum="PrintPreviewPrintSettingsUiBuckets" expires_after="2024-07-01">
-  <owner>rbpotter@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>rbpotter@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Actions performed by the user interacting with print settings UI elements.
   </summary>
@@ -727,8 +727,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors printing system health. -->
 
-  <owner>thestig@chromium.org</owner>
-  <owner>dhoss@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>dhoss@ch40m1um.qjz9zk</owner>
   <summary>
     Time taken to render and generate PDF for print preview. (Includes time to
     reflow the page back to normal, but not the time to reflow the page to
@@ -740,8 +740,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors printing system health. -->
 
-  <owner>thestig@chromium.org</owner>
-  <owner>dhoss@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>dhoss@ch40m1um.qjz9zk</owner>
   <summary>
     Time taken to render and generate PDF for print preview divided by the
     number of pages. (Includes time to reflow the page back to normal, but not
@@ -753,8 +753,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors printing system health. -->
 
-  <owner>thestig@chromium.org</owner>
-  <owner>dhoss@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>dhoss@ch40m1um.qjz9zk</owner>
   <summary>
     Count how frequently a set of pre-defined print preview errors occur.
   </summary>
@@ -763,15 +763,15 @@ chromium-metrics-reviews@google.com.
 <histogram name="PrintPreview.RenderToPDFTime" units="ms" expires_after="never">
 <!-- expires-never: Monitors printing system health. -->
 
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>Time taken to render to PDF for print preview.</summary>
 </histogram>
 
 <histogram name="PrintPreview.StateError" enum="PrintPreviewStateError"
     expires_after="2025-07-27">
-  <owner>awscreen@chromium.org</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Records the error that puts Print Preview into an error state. The NONE
     error state is not recorded. In an error state, the Print button is
@@ -782,8 +782,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.TransitionedToReadyState" enum="BooleanSuccess"
     expires_after="2026-07-14">
-  <owner>gavinwill@google.com</owner>
-  <owner>thestig@chromium.org</owner>
+  <owner>gavinwill@9oo91e.qjz9zk</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
   <summary>
     Records `Success` when Print Preview transitions from the initial NOT_READY
     state to the READY state. Records `Failure` when Print Preview transitions
@@ -796,8 +796,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PrintPreview.UserAction" enum="PrintPreviewUserActionType"
     expires_after="2026-04-05">
-  <owner>thestig@chromium.org</owner>
-  <owner>awscreen@chromium.org</owner>
+  <owner>thestig@ch40m1um.qjz9zk</owner>
+  <owner>awscreen@ch40m1um.qjz9zk</owner>
   <summary>
     Action taken by the user in the preview tab such as print, cancel, print to
     pdf and show advanced print settings dialog.

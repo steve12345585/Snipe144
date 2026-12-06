@@ -959,7 +959,7 @@ ServiceWorkerRaceNetworkRequestURLLoaderClient::NetworkTrafficAnnotationTag() {
       destination: WEBSITE
       internal {
         contacts {
-          email: "chrome-worker@google.com"
+          email: "chrome-worker@9oo91e.qjz9zk"
         }
       }
       user_data {

@@ -105,7 +105,7 @@ using testing::SizeIs;
 
 namespace predictors {
 
-const char kChromiumUrl[] = "http://chromium.org";
+const char kChromiumUrl[] = "http://ch40m1um.qjz9zk";
 
 const char kHtmlSubresourcesPath[] = "/predictors/html_subresources.html";
 // The embedded test server runs on test.com.
@@ -1046,7 +1046,7 @@ class LCPCriticalPathPredictorBrowserTest : public LCPPBrowserTestBase {
 // Tests that the LoadingPredictor has a LCP critical path predictor
 // (LCPP) prediction after navigating to it.
 // LCPP:
-// https://docs.google.com/document/d/18qTNRyv_9K2CtvVrl_ancLzPxiAnfAcbvrCNegU9IBM
+// https://docs.9oo91e.qjz9zk/document/d/18qTNRyv_9K2CtvVrl_ancLzPxiAnfAcbvrCNegU9IBM
 // LCP: https://web.dev/lcp/
 IN_PROC_BROWSER_TEST_F(LCPCriticalPathPredictorBrowserTest,
                        LearnLCPPFromNavigation) {
@@ -3046,7 +3046,7 @@ IN_PROC_BROWSER_TEST_F(FencedFrameLoadingPredictorBrowserTest, DnsPrefetch) {
       fenced_frame_rfh->GetIsolationInfoForSubresources()
           .network_anonymization_key();
 
-  GURL dns_prefetch_url("https://chromium.org");
+  GURL dns_prefetch_url("https://ch40m1um.qjz9zk");
 
   // Add a link element in fenced frame that does a DNS prefetch.
   EXPECT_TRUE(ExecJs(fenced_frame_rfh, content::JsReplace(R"(
@@ -3088,7 +3088,7 @@ IN_PROC_BROWSER_TEST_F(FencedFrameLoadingPredictorBrowserTest,
       fenced_frame_rfh->GetIsolationInfoForSubresources()
           .network_anonymization_key();
 
-  GURL dns_prefetch_url("https://chromium.org");
+  GURL dns_prefetch_url("https://ch40m1um.qjz9zk");
 
   // Disable fenced frame untrusted network access, then add a link element
   // that does a DNS prefetch.
@@ -3141,7 +3141,7 @@ IN_PROC_BROWSER_TEST_F(FencedFrameLoadingPredictorBrowserTest,
   ASSERT_EQ(child_frames.size(), 1u);
   content::RenderFrameHost* fenced_frame_rfh = child_frames[0];
 
-  GURL dns_prefetch_url("https://chromium.org");
+  GURL dns_prefetch_url("https://ch40m1um.qjz9zk");
   GURL navigation_url =
       embedded_https_test_server().GetURL("a.test", relative_url);
 
@@ -3228,7 +3228,7 @@ IN_PROC_BROWSER_TEST_F(FencedFrameLoadingPredictorBrowserTest,
       fenced_frame_rfh->GetIsolationInfoForSubresources()
           .network_anonymization_key();
 
-  GURL dns_prefetch_url("https://chromium.org");
+  GURL dns_prefetch_url("https://ch40m1um.qjz9zk");
   GURL navigation_url =
       embedded_https_test_server().GetURL("a.test", relative_url);
 

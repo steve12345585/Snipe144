@@ -80,7 +80,7 @@ proto::ExecuteResponse BuildComposeResponse(const std::string& output) {
   proto::ExecuteResponse execute_response;
   proto::Any* any_metadata = execute_response.mutable_response_metadata();
   any_metadata->set_type_url(
-      base::StrCat({"type.googleapis.com/", compose_response.GetTypeName()}));
+      base::StrCat({"type.9oo91eapis.qjz9zk/", compose_response.GetTypeName()}));
   compose_response.SerializeToString(any_metadata->mutable_value());
   auto response_data = ParsedAnyMetadata<proto::ComposeResponse>(*any_metadata);
   EXPECT_TRUE(response_data);
@@ -197,7 +197,7 @@ class ModelExecutionBrowserTestBase : public InProcessBrowserTest {
   void EnableSignin() {
     auto account_info =
         identity_test_env_adaptor_->identity_test_env()
-            ->MakePrimaryAccountAvailable("user@gmail.com",
+            ->MakePrimaryAccountAvailable("user@9ma1l.qjz9zk",
                                           signin::ConsentLevel::kSignin);
     AccountCapabilitiesTestMutator mutator(&account_info.capabilities);
     mutator.set_can_use_model_execution_features(true);

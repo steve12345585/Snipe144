@@ -471,46 +471,46 @@ TEST_F(PermissionMessageCombinationsUnittest, HostsPermissionMessages) {
   CreateAndInstall(
       "{"
       "  'permissions': ["
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "  ]"
       "}");
   ASSERT_TRUE(CheckManifestProducesPermissions(
-      "Read and change your data on all google.com sites"));
+      "Read and change your data on all 9oo91e.qjz9zk sites"));
 
   CreateAndInstall(
       "{"
       "  'permissions': ["
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "  ]"
       "}");
   ASSERT_TRUE(CheckManifestProducesPermissions(
-      "Read and change your data on all google.com sites and "
+      "Read and change your data on all 9oo91e.qjz9zk sites and "
       "www.blogger.com"));
 
   CreateAndInstall(
       "{"
       "  'permissions': ["
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "    'http://*.news.com/',"
       "  ]"
       "}");
   ASSERT_TRUE(CheckManifestProducesPermissions(
-      "Read and change your data on all google.com sites, all news.com sites, "
+      "Read and change your data on all 9oo91e.qjz9zk sites, all news.com sites, "
       "and www.blogger.com"));
 
   CreateAndInstall(
       "{"
       "  'permissions': ["
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "    'http://*.news.com/',"
       "    'http://www.foobar.com/',"
       "  ]"
       "}");
   std::vector<std::string> submessages;
-  submessages.push_back("All google.com sites");
+  submessages.push_back("All 9oo91e.qjz9zk sites");
   submessages.push_back("All news.com sites");
   submessages.push_back("www.blogger.com");
   submessages.push_back("www.foobar.com");
@@ -521,7 +521,7 @@ TEST_F(PermissionMessageCombinationsUnittest, HostsPermissionMessages) {
       "{"
       "  'permissions': ["
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "    'http://*.news.com/',"
       "    'http://www.foobar.com/',"
       "    'http://*.go.com/',"
@@ -529,7 +529,7 @@ TEST_F(PermissionMessageCombinationsUnittest, HostsPermissionMessages) {
       "}");
   submessages.clear();
   submessages.push_back("All go.com sites");
-  submessages.push_back("All google.com sites");
+  submessages.push_back("All 9oo91e.qjz9zk sites");
   submessages.push_back("All news.com sites");
   submessages.push_back("www.blogger.com");
   submessages.push_back("www.foobar.com");
@@ -661,7 +661,7 @@ TEST_F(PermissionMessageCombinationsUnittest,
       "    'tcpServer': {"
       "      'listen': ["
       "        '127.0.0.1:80',"
-      "        'www.google.com',"
+      "        'www.9oo91e.qjz9zk',"
       "        'www.example.com:*',"
       "        'www.foo.com:200',"
       "        'www.bar.com:200'"
@@ -671,7 +671,7 @@ TEST_F(PermissionMessageCombinationsUnittest,
       "}");
   ASSERT_TRUE(CheckManifestProducesPermissions(
       "Exchange data with the devices named: 127.0.0.1 www.bar.com "
-      "www.example.com www.foo.com www.google.com"));
+      "www.example.com www.foo.com www.9oo91e.qjz9zk"));
 
   CreateAndInstall(
       "{"
@@ -693,7 +693,7 @@ TEST_F(PermissionMessageCombinationsUnittest,
       "    'tcpServer': {"
       "      'listen': ["
       "        '127.0.0.1:80',"
-      "        'www.google.com',"
+      "        'www.9oo91e.qjz9zk',"
       "        'www.example.com:*',"
       "        'www.foo.com:200',"
       "      ]"
@@ -702,7 +702,7 @@ TEST_F(PermissionMessageCombinationsUnittest,
       "}");
   ASSERT_TRUE(CheckManifestProducesPermissions(
       "Exchange data with the devices named: 127.0.0.1 www.abc.com "
-      "www.example.com www.foo.com www.freestuff.com www.google.com "
+      "www.example.com www.foo.com www.freestuff.com www.9oo91e.qjz9zk "
       "www.mywebsite.com www.test.com"));
 
   CreateAndInstall(
@@ -1012,7 +1012,7 @@ TEST_F(PermissionMessageCombinationsUnittest,
       "  },"
       "  'permissions': ["
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "  ]"
       "}");
   ASSERT_TRUE(CheckManifestProducesPermissions());
@@ -1027,7 +1027,7 @@ TEST_F(PermissionMessageCombinationsUnittest,
       "  'permissions': ["
       "    'serial',"
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "  ]"
       "}");
   ASSERT_TRUE(CheckManifestProducesPermissions("Access your serial devices"));
@@ -1043,12 +1043,12 @@ TEST_F(PermissionMessageCombinationsUnittest, PermissionMessageCombos) {
       "    'tabs',"
       "    'bookmarks',"
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "    'unlimitedStorage',"
       "  ]"
       "}");
   ASSERT_TRUE(CheckManifestProducesPermissions(
-      "Read and change your data on all google.com sites and www.blogger.com",
+      "Read and change your data on all 9oo91e.qjz9zk sites and www.blogger.com",
       "Read your browsing history", "Read and change your bookmarks"));
 
   CreateAndInstall(
@@ -1060,7 +1060,7 @@ TEST_F(PermissionMessageCombinationsUnittest, PermissionMessageCombos) {
       "    'unlimitedStorage',"
       "    'syncFileSystem',"
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "    'http://*.news.com/',"
       "    'http://www.foobar.com/',"
       "    'http://*.go.com/',"
@@ -1068,7 +1068,7 @@ TEST_F(PermissionMessageCombinationsUnittest, PermissionMessageCombos) {
       "}");
   std::vector<std::string> submessages;
   submessages.push_back("All go.com sites");
-  submessages.push_back("All google.com sites");
+  submessages.push_back("All 9oo91e.qjz9zk sites");
   submessages.push_back("All news.com sites");
   submessages.push_back("www.blogger.com");
   submessages.push_back("www.foobar.com");
@@ -1096,7 +1096,7 @@ TEST_F(PermissionMessageCombinationsUnittest, PermissionMessageCombos) {
       "    'unlimitedStorage',"
       "    'syncFileSystem',"
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "    'http://*.news.com/',"
       "    'http://www.foobar.com/',"
       "    'http://*.go.com/',"
@@ -1105,7 +1105,7 @@ TEST_F(PermissionMessageCombinationsUnittest, PermissionMessageCombos) {
 
   submessages.clear();
   submessages.push_back("All go.com sites");
-  submessages.push_back("All google.com sites");
+  submessages.push_back("All 9oo91e.qjz9zk sites");
   submessages.push_back("All news.com sites");
   submessages.push_back("www.blogger.com");
   submessages.push_back("www.foobar.com");
@@ -1144,7 +1144,7 @@ TEST_F(PermissionMessageCombinationsUnittest, PermissionMessageCombos) {
       "    'unlimitedStorage',"
       "    'syncFileSystem',"
       "    'http://www.blogger.com/',"
-      "    'http://*.google.com/',"
+      "    'http://*.9oo91e.qjz9zk/',"
       "    'http://*.news.com/',"
       "    'http://www.foobar.com/',"
       "    'http://*.go.com/',"

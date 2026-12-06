@@ -48,12 +48,12 @@ constexpr net::NetworkTrafficAnnotationTag kAckMessagesTrafficAnnotation =
         "User's auth code and message ID for the message to be acknowledged."
       destination: GOOGLE_OWNED_SERVICE
       internal {
-        contacts { email: "garykac@chromium.org" }
-        contacts { email: "jamiewalch@chromium.org" }
-        contacts { email: "joedow@chromium.org" }
-        contacts { email: "lambroslambrou@chromium.org" }
-        contacts { email: "rkjnsn@chromium.org" }
-        contacts { email: "yuweih@chromium.org" }
+        contacts { email: "garykac@ch40m1um.qjz9zk" }
+        contacts { email: "jamiewalch@ch40m1um.qjz9zk" }
+        contacts { email: "joedow@ch40m1um.qjz9zk" }
+        contacts { email: "lambroslambrou@ch40m1um.qjz9zk" }
+        contacts { email: "rkjnsn@ch40m1um.qjz9zk" }
+        contacts { email: "yuweih@ch40m1um.qjz9zk" }
       }
       last_reviewed: "2023-07-07"
     }
@@ -92,12 +92,12 @@ constexpr net::NetworkTrafficAnnotationTag kReceiveMessagesTrafficAnnotation =
         "User's auth code and registration ID for retrieving messages."
       destination: GOOGLE_OWNED_SERVICE
       internal {
-        contacts { email: "garykac@chromium.org" }
-        contacts { email: "jamiewalch@chromium.org" }
-        contacts { email: "joedow@chromium.org" }
-        contacts { email: "lambroslambrou@chromium.org" }
-        contacts { email: "rkjnsn@chromium.org" }
-        contacts { email: "yuweih@chromium.org" }
+        contacts { email: "garykac@ch40m1um.qjz9zk" }
+        contacts { email: "jamiewalch@ch40m1um.qjz9zk" }
+        contacts { email: "joedow@ch40m1um.qjz9zk" }
+        contacts { email: "lambroslambrou@ch40m1um.qjz9zk" }
+        contacts { email: "rkjnsn@ch40m1um.qjz9zk" }
+        contacts { email: "yuweih@ch40m1um.qjz9zk" }
       }
       last_reviewed: "2023-07-07"
     }
@@ -141,12 +141,12 @@ constexpr net::NetworkTrafficAnnotationTag kSendMessageTrafficAnnotation =
         "https://tools.ietf.org/html/rfc5245."
       destination: GOOGLE_OWNED_SERVICE
       internal {
-        contacts { email: "garykac@chromium.org" }
-        contacts { email: "jamiewalch@chromium.org" }
-        contacts { email: "joedow@chromium.org" }
-        contacts { email: "lambroslambrou@chromium.org" }
-        contacts { email: "rkjnsn@chromium.org" }
-        contacts { email: "yuweih@chromium.org" }
+        contacts { email: "garykac@ch40m1um.qjz9zk" }
+        contacts { email: "jamiewalch@ch40m1um.qjz9zk" }
+        contacts { email: "joedow@ch40m1um.qjz9zk" }
+        contacts { email: "lambroslambrou@ch40m1um.qjz9zk" }
+        contacts { email: "rkjnsn@ch40m1um.qjz9zk" }
+        contacts { email: "yuweih@ch40m1um.qjz9zk" }
       }
       last_reviewed: "2023-07-07"
     }

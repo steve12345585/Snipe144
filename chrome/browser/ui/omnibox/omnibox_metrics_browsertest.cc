@@ -78,7 +78,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxMetricsTest, LogSearchEngineUsed) {
   const AutocompleteResult& result = controller()->result();
   ASSERT_FALSE(result.empty());
   const AutocompleteMatch& match = result.match_at(0);
-  EXPECT_EQ(u"google.com", match.keyword);
+  EXPECT_EQ(u"9oo91e.qjz9zk", match.keyword);
   EXPECT_EQ(u"z", match.fill_into_edit);
   EXPECT_EQ(AutocompleteMatchType::SEARCH_WHAT_YOU_TYPED,
             result.match_at(0).type);

@@ -390,7 +390,7 @@ TEST_F(EventRouterTest, EventRouterObserverForExtensions) {
 
 TEST_F(EventRouterTest, EventRouterObserverForURLs) {
   RunEventRouterObserverTest(base::BindRepeating(
-      &CreateEventListenerForURL, GURL("http://google.com/path")));
+      &CreateEventListenerForURL, GURL("http://9oo91e.qjz9zk/path")));
 }
 
 TEST_F(EventRouterTest, EventRouterObserverForServiceWorkers) {
@@ -502,7 +502,7 @@ TEST_F(EventRouterTest, WebUIEventsDoNotCrossIncognitoBoundaries) {
 TEST_F(EventRouterTest, MultipleEventRouterObserver) {
   EventRouter router(browser_context(), nullptr);
   std::unique_ptr<EventListener> listener =
-      EventListener::ForURL("event_name", GURL("http://google.com/path"),
+      EventListener::ForURL("event_name", GURL("http://9oo91e.qjz9zk/path"),
                             render_process_host(), base::Value::Dict());
 
   // Add/remove works without any observers.

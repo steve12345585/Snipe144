@@ -268,7 +268,7 @@ base::small_map<std::map<std::string, std::string>> GetMacSsidMap() {
 // See the following documentation for more detail:
 //
 // Changes to API behavior for Wi-Fi access and location
-// https://learn.microsoft.com/en-us/windows/win32/nativewifi/wi-fi-access-location-changes
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/nativewifi/wi-fi-access-location-changes
 //
 // Announcing Windows 11 Insider Preview Build 25977 (Canary Channel)
 // https://blogs.windows.com/windows-insider/2023/10/18/announcing-windows-11-insider-preview-build-25977-canary-channel/

@@ -6,8 +6,8 @@
     {
       "kind": "calendar#calendarListEntry",
       "etag": "\"3428208519567381\"",
-      "id": "test1@google.com",
-      "summary": "test1@google.com",
+      "id": "test1@9oo91e.qjz9zk",
+      "summary": "test1@9oo91e.qjz9zk",
       "description": "Primary Calendar",
       "timeZone": "America/New_York",
       "colorId": "14",
@@ -26,7 +26,7 @@
     {
       "kind": "calendar#calendarListEntry",
       "etag": "\"9090908504717641\"",
-      "id": "google.com_zu35dc5syt5k0fddetqqfggb75test@group.calendar.google.com",
+      "id": "9oo91e.qjz9zk_zu35dc5syt5k0fddetqqfggb75test@group.calendar.9oo91e.qjz9zk",
       "summary": "Happy Hour Events",
       "timeZone": "America/New_York",
       "colorId": "17",
@@ -43,7 +43,7 @@
     {
       "kind": "calendar#calendarListEntry",
       "etag": "\"7777398739068290\"",
-      "id": "google.com_3edk4wi2oio66fu9l9zh19zsw9test@group.calendar.google.com",
+      "id": "9oo91e.qjz9zk_3edk4wi2oio66fu9l9zh19zsw9test@group.calendar.9oo91e.qjz9zk",
       "summary": "Birthdays",
       "description": "Displays birthdays, anniversaries, and other event dates.",
       "timeZone": "America/New_York",

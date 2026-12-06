@@ -97,7 +97,7 @@ HWND FindWindowRecursively(HWND parent, const std::wstring& class_name) {
 // TODO(joedow): Move to //remoting/base if this is needed on other platforms.
 ULONG GetScaleFactorFromDpi(UINT dpi) {
   // The set of supported scale factors is listed here:
-  // https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files
   if (dpi <= 96) {
     return 100;
   } else if (dpi <= 120) {

@@ -111,7 +111,7 @@ STDMETHODIMP MediaFoundationClearKeyDecryptor::GetStreamIDs(
   // The same thing applies to GetInputStreamAttributes(),
   // GetOutputStreamAttributes(), DeleteInputStream() and AddInputStreams()
   // methods. See
-  // https://learn.microsoft.com/en-us/windows/win32/api/mftransform/nf-mftransform-imftransform-getstreamids.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/nf-mftransform-imftransform-getstreamids.
   return E_NOTIMPL;
 }
 
@@ -156,7 +156,7 @@ STDMETHODIMP MediaFoundationClearKeyDecryptor::GetAttributes(
   // this method, we don't need it for now. However, we can implement it as
   // needed when adding more browser tests or changing to an async
   // MFT(`MF_TRANSFORM_ASYNC` to be TRUE). See
-  // https://learn.microsoft.com/en-us/windows/win32/api/mftransform/nf-mftransform-imftransform-getattributes
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mftransform/nf-mftransform-imftransform-getattributes
 
   // Optional API. Expected to return E_NOTIMPL.
   return E_NOTIMPL;
@@ -666,7 +666,7 @@ HRESULT MediaFoundationClearKeyDecryptor::GenerateDecoderBufferFromSample(
   auto decoder_buffer = DecoderBuffer::CopyFrom(
       // SAFETY: `IMFMediaBuffer::Lock` returns the length of `mf_buffer_data`
       // as `current_length`.
-      // https://learn.microsoft.com/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfmediabuffer-lock
+      // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfmediabuffer-lock
       UNSAFE_BUFFERS(base::span(mf_buffer_data, current_length)));
   RETURN_IF_FAILED(mf_buffer->Unlock());
 

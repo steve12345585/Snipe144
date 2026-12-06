@@ -455,7 +455,7 @@ absl::StatusOr<std::shared_ptr<const XdsClusterResource>> CdsResourceParse(
       errors.AddError("field not present");
     } else if (absl::string_view type_url = absl::StripPrefix(
                    UpbStringToAbsl(google_protobuf_Any_type_url(typed_config)),
-                   "type.googleapis.com/");
+                   "type.9oo91eapis.qjz9zk/");
                type_url ==
                "envoy.extensions.clusters.aggregate.v3.ClusterConfig") {
       // Retrieve aggregate clusters.

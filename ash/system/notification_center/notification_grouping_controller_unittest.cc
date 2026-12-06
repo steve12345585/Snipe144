@@ -149,7 +149,7 @@ class NotificationGroupingControllerTest : public AshTestBase {
                                                  const GURL& origin_url) {
     id_out = base::StringPrintf(kIdFormat, notifications_counter_);
     message_center::NotifierId notifier_id;
-    notifier_id.profile_id = "abc@gmail.com";
+    notifier_id.profile_id = "abc@9ma1l.qjz9zk";
     notifier_id.type = message_center::NotifierType::WEB_PAGE;
     notifier_id.url = origin_url;
     auto notification = std::make_unique<Notification>(

@@ -7,7 +7,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #ifndef GOOGLE_PROTOBUF_UITL_UNTYPED_MESSAGE_H__
 #define GOOGLE_PROTOBUF_UITL_UNTYPED_MESSAGE_H__

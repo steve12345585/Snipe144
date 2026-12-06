@@ -61,7 +61,7 @@ export class GooglePhotosZeroStateElement extends Base {
     return this.i18nAdvanced(label, {
       substitutions: [
         `<a target="_blank" href="${
-            this.i18n('googlePhotosURL')}">photos.google.com</a>`,
+            this.i18n('googlePhotosURL')}">photos.9oo91e.qjz9zk</a>`,
       ],
     });
   }

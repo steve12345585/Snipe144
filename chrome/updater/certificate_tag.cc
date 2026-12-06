@@ -133,7 +133,7 @@ std::variant<FailedParse, SuccessfulEmptyParse, SuccessfulParse> ParseTagImpl(
 
     // SAFETY: Ths boringssl api guarantees that the buffer contains the number
     // of bytes returned by `CBS_len`.
-    // https://commondatastorage.googleapis.com/chromium-boringssl-docs/bytestring.h.html#CBS_data
+    // https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/bytestring.h.html#CBS_data
     base::span<const uint8_t> oid_span =
         UNSAFE_BUFFERS(base::span(CBS_data(&oid), CBS_len(&oid)));
     if (oid_span == kTagOID) {
@@ -187,19 +187,19 @@ std::unique_ptr<PEBinary> PEBinary::Parse(base::span<const uint8_t> binary) {
            optional_header_magic = 0;
   CBS optional_header;
   // See the IMAGE_FILE_HEADER structure from
-  // http://msdn.microsoft.com/en-us/library/windows/desktop/ms680313(v=vs.85).aspx.
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms680313(v=vs.85).aspx.
   if (!CBS_skip(&bin_for_offset, kPEHeaderOffsetOffset) ||
       !CBS_get_u32le(&bin_for_offset, &pe_offset) ||
       !CBS_skip(&bin_for_header, pe_offset) ||
       !CBS_get_u32le(&bin_for_header, &pe_magic) || pe_magic != kPEMagic ||
-      // http://msdn.microsoft.com/en-us/library/windows/desktop/ms680313(v=vs.85).aspx
+      // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms680313(v=vs.85).aspx
       !CBS_skip(&bin_for_header, 16) ||
       !CBS_get_u16le(&bin_for_header, &size_of_optional_header) ||
       !CBS_get_u16le(&bin_for_header, &characteristics) ||
       (characteristics & kCOFFCharacteristicExecutableImage) == 0 ||
       (characteristics & kCOFFCharacteristicDLL) != 0 ||
       // See the IMAGE_OPTIONAL_HEADER structure from
-      // http://msdn.microsoft.com/en-us/library/windows/desktop/ms680339(v=vs.85).aspx.
+      // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms680339(v=vs.85).aspx.
       !CBS_get_bytes(&bin_for_header, &optional_header,
                      size_of_optional_header) ||
       !CBS_get_u16le(&optional_header, &optional_header_magic)) {
@@ -234,7 +234,7 @@ std::unique_ptr<PEBinary> PEBinary::Parse(base::span<const uint8_t> binary) {
       num_directory_entries <= kCertificateTableIndex ||
       !CBS_skip(&optional_header, kCertificateTableIndex * 8) ||
       // See the IMAGE_DATA_DIRECTORY structure from
-      // http://msdn.microsoft.com/en-us/library/windows/desktop/ms680305(v=vs.85).aspx.
+      // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms680305(v=vs.85).aspx.
       !CBS_get_u32le(&optional_header, &cert_entry_virtual_addr) ||
       !CBS_get_u32le(&optional_header, &cert_entry_size) ||
       size_t{cert_entry_virtual_addr} + cert_entry_size < cert_entry_size ||
@@ -250,7 +250,7 @@ std::unique_ptr<PEBinary> PEBinary::Parse(base::span<const uint8_t> binary) {
   }
 
   // See the WIN_CERTIFICATE structure from
-  // http://msdn.microsoft.com/en-us/library/ms920091.aspx.
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/ms920091.aspx.
   uint32_t certs_len = 0;
   uint16_t revision = 0, certs_type = 0;
   CBS signed_data;
@@ -483,7 +483,7 @@ std::optional<std::vector<uint8_t>> SetTagImpl(
   ret.reserve(cbb_len + padding);
   // Copy the CBB result into a std::vector, padding to 8-byte alignment.
   // SAFETY: the CBB data comes in from boringssl as a memory buffer; see
-  // https://commondatastorage.googleapis.com/chromium-boringssl-docs/bytestring.h.html#CBB_finish
+  // https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/bytestring.h.html#CBB_finish
   UNSAFE_BUFFERS(ret.insert(ret.begin(), cbb_data, cbb_data + cbb_len));
   ret.insert(ret.end(), padding, 0);
   OPENSSL_free(cbb_data);

@@ -1074,23 +1074,23 @@ TEST_F(ProtocolHandlerRegistryTest, TestMultiplePlaceholders) {
 TEST_F(ProtocolHandlerRegistryTest, InvalidHandlers) {
   // Invalid protocol.
   registry()->OnAcceptRegisterProtocolHandler(
-      CreateProtocolHandler("foo", GURL("https://www.google.com/handler%s")));
+      CreateProtocolHandler("foo", GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("foo"));
   registry()->OnAcceptRegisterProtocolHandler(
-      CreateProtocolHandler("web", GURL("https://www.google.com/handler%s")));
+      CreateProtocolHandler("web", GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("web"));
   registry()->OnAcceptRegisterProtocolHandler(
-      CreateProtocolHandler("web+", GURL("https://www.google.com/handler%s")));
+      CreateProtocolHandler("web+", GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("web+"));
   registry()->OnAcceptRegisterProtocolHandler(
-      CreateProtocolHandler("https", GURL("https://www.google.com/handler%s")));
+      CreateProtocolHandler("https", GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("https"));
 
   EXPECT_FALSE(ProtocolHandlerCanRegisterProtocol(
-      "ext+", GURL("https://www.google.com/handler%s"),
+      "ext+", GURL("https://www.9oo91e.qjz9zk/handler%s"),
       blink::ProtocolHandlerSecurityLevel::kStrict));
   EXPECT_FALSE(ProtocolHandlerCanRegisterProtocol(
-      "ext+foo", GURL("https://www.google.com/handler%s"),
+      "ext+foo", GURL("https://www.9oo91e.qjz9zk/handler%s"),
       blink::ProtocolHandlerSecurityLevel::kStrict));
 
   // Invalid handler URL.
@@ -1101,20 +1101,20 @@ TEST_F(ProtocolHandlerRegistryTest, InvalidHandlers) {
   ASSERT_FALSE(registry()->IsHandledProtocol("news"));
   // ftp:// URL.
   registry()->OnAcceptRegisterProtocolHandler(
-      CreateProtocolHandler("news", GURL("ftp://www.google.com/handler%s")));
+      CreateProtocolHandler("news", GURL("ftp://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("news"));
   // blob:// URL
   registry()->OnAcceptRegisterProtocolHandler(CreateProtocolHandler(
-      "news", GURL("blob:https://www.google.com/"
+      "news", GURL("blob:https://www.9oo91e.qjz9zk/"
                    "f2d8c47d-17d0-4bf5-8f0a-76e42cbed3bf/%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("news"));
   // http:// URL
   registry()->OnAcceptRegisterProtocolHandler(
-      CreateProtocolHandler("news", GURL("http://www.google.com/handler%s")));
+      CreateProtocolHandler("news", GURL("http://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("news"));
   // filesystem:// URL
   registry()->OnAcceptRegisterProtocolHandler(CreateProtocolHandler(
-      "news", GURL("filesystem:https://www.google.com/"
+      "news", GURL("filesystem:https://www.9oo91e.qjz9zk/"
                    "f2d8c47d-17d0-4bf5-8f0a-76e42cbed3bf/%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("news"));
 }
@@ -1124,33 +1124,33 @@ TEST_F(ProtocolHandlerRegistryTest, InvalidHandlers) {
 TEST_F(ProtocolHandlerRegistryTest, WebPlusPrefix) {
   // Not ASCII alphas.
   registry()->OnAcceptRegisterProtocolHandler(CreateProtocolHandler(
-      "web+***", GURL("https://www.google.com/handler%s")));
+      "web+***", GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("web+***"));
   registry()->OnAcceptRegisterProtocolHandler(CreateProtocolHandler(
-      "web+123", GURL("https://www.google.com/handler%s")));
+      "web+123", GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("web+123"));
   registry()->OnAcceptRegisterProtocolHandler(CreateProtocolHandler(
-      "web+   ", GURL("https://www.google.com/handler%s")));
+      "web+   ", GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("web+   "));
   registry()->OnAcceptRegisterProtocolHandler(CreateProtocolHandler(
-      "web+name123", GURL("https://www.google.com/handler%s")));
+      "web+name123", GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_FALSE(registry()->IsHandledProtocol("web+name123"));
 
   // ASCII lower alphas.
   registry()->OnAcceptRegisterProtocolHandler(
       CreateProtocolHandler("web+abcdefghijklmnopqrstuvwxyz",
-                            GURL("https://www.google.com/handler%s")));
+                            GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_TRUE(registry()->IsHandledProtocol("web+abcdefghijklmnopqrstuvwxyz"));
 
   // ASCII upper alphas are lowercased.
   registry()->OnAcceptRegisterProtocolHandler(
       CreateProtocolHandler("web+ZYXWVUTSRQPONMLKJIHGFEDCBA",
-                            GURL("https://www.google.com/handler%s")));
+                            GURL("https://www.9oo91e.qjz9zk/handler%s")));
   ASSERT_TRUE(registry()->IsHandledProtocol("web+zyxwvutsrqponmlkjihgfedcba"));
 }
 
 TEST_F(ProtocolHandlerRegistryTest, ProtocolHandlerSecurityLevels) {
-  GURL https_handler_url("https://www.google.com/handler%s");
+  GURL https_handler_url("https://www.9oo91e.qjz9zk/handler%s");
 
   // Invalid protocol.
   EXPECT_FALSE(ProtocolHandlerCanRegisterProtocol(
@@ -1181,22 +1181,22 @@ TEST_F(ProtocolHandlerRegistryTest, ProtocolHandlerSecurityLevels) {
       blink::ProtocolHandlerSecurityLevel::kExtensionFeatures));
   // ftp:// URL.
   EXPECT_FALSE(ProtocolHandlerCanRegisterProtocol(
-      "news", GURL("ftp://www.google.com/handler%s"),
+      "news", GURL("ftp://www.9oo91e.qjz9zk/handler%s"),
       blink::ProtocolHandlerSecurityLevel::kExtensionFeatures));
   // blob:// URL
   EXPECT_FALSE(ProtocolHandlerCanRegisterProtocol(
       "news",
-      GURL("blob:https://www.google.com/"
+      GURL("blob:https://www.9oo91e.qjz9zk/"
            "f2d8c47d-17d0-4bf5-8f0a-76e42cbed3bf/%s"),
       blink::ProtocolHandlerSecurityLevel::kExtensionFeatures));
   // http:// URL
   EXPECT_FALSE(ProtocolHandlerCanRegisterProtocol(
-      "news", GURL("http://www.google.com/handler%s"),
+      "news", GURL("http://www.9oo91e.qjz9zk/handler%s"),
       blink::ProtocolHandlerSecurityLevel::kExtensionFeatures));
   // filesystem:// URL
   EXPECT_FALSE(ProtocolHandlerCanRegisterProtocol(
       "news",
-      GURL("filesystem:https://www.google.com/"
+      GURL("filesystem:https://www.9oo91e.qjz9zk/"
            "f2d8c47d-17d0-4bf5-8f0a-76e42cbed3bf/%s"),
       blink::ProtocolHandlerSecurityLevel::kExtensionFeatures));
 

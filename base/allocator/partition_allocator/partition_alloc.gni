@@ -529,7 +529,7 @@ declare_args() {
   #
   # Enabled only on 64-bit Android. On 32 bit Android, PI futexes require an
   # extra level of indirection, so we don't bother enabling it. See:
-  # https://cs.android.com/android/platform/superproject/+/android14-qpr3-release:bionic/libc/bionic/pthread_mutex.cpp;drc=9108f258adad329a537e10461fbd526d5b9ad8bf;l=242
+  # https://cs.8n6r01d.qjz9zk/android/platform/superproject/+/android14-qpr3-release:bionic/libc/bionic/pthread_mutex.cpp;drc=9108f258adad329a537e10461fbd526d5b9ad8bf;l=242
   enable_partition_lock_priority_inheritance =
       is_android && (current_cpu == "x64" || current_cpu == "arm64")
 }

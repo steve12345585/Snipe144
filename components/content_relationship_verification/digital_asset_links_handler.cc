@@ -66,7 +66,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
       })");
 
 // Location on a website where the asset links file can be found, see
-// https://developers.google.com/digital-asset-links/v1/getting-started.
+// https://developers.9oo91e.qjz9zk/digital-asset-links/v1/getting-started.
 const char kAssetLinksAbsolutePath[] = ".well-known/assetlinks.json";
 
 void RecordNumFingerprints(size_t num_fingerprints) {

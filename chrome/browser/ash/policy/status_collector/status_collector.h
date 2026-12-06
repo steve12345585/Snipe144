@@ -99,7 +99,7 @@ class StatusCollector {
 
   // Methods used to determine if privacy notes should be displayed in
   // management UI.
-  // https://cs.chromium.org/search/?q=AddDeviceReportingInfo
+  // https://cs.ch40m1um.qjz9zk/search/?q=AddDeviceReportingInfo
   virtual bool IsReportingActivityTimes() const = 0;
   virtual bool IsReportingNetworkData() const = 0;
   virtual bool IsReportingHardwareData() const = 0;

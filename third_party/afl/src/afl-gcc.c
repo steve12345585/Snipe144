@@ -2,7 +2,7 @@
    american fuzzy lop - wrapper for GCC and clang
    ----------------------------------------------
 
-   Written and maintained by Michal Zalewski <lcamtuf@google.com>
+   Written and maintained by Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    Copyright 2013, 2014, 2015 Google Inc. All rights reserved.
 
@@ -303,7 +303,7 @@ int main(int argc, char** argv) {
 
   if (isatty(2) && !getenv("AFL_QUIET")) {
 
-    SAYF(cCYA "afl-cc " cBRI VERSION cRST " by <lcamtuf@google.com>\n");
+    SAYF(cCYA "afl-cc " cBRI VERSION cRST " by <lcamtuf@9oo91e.qjz9zk>\n");
 
   } else be_quiet = 1;
 

@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Security histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -35,8 +35,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.DataDecoder.Image.DecodingTime" units="ms"
     expires_after="2026-03-22">
-  <owner>lukasza@chromium.org</owner>
-  <owner>rsesek@chromium.org</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>rsesek@ch40m1um.qjz9zk</owner>
   <summary>
     Logged once for every invocation of `data_decoder::DecodeImage` and/or
     `data_decoder::DecodeImageIsolated`. Logs the time that has elapsed while
@@ -48,8 +48,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.DataDecoder.Image.Isolated.EndToEndTime" units="ms"
     expires_after="2025-03-09">
-  <owner>lukasza@chromium.org</owner>
-  <owner>rsesek@chromium.org</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>rsesek@ch40m1um.qjz9zk</owner>
   <summary>
     Logged once for every invocation of `data_decoder::DecodeImageIsolated`.
     Logs the time that has elapsed between 1) invocation of DecodeImageIsolated
@@ -72,8 +72,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.DataDecoder.Image.Isolated.ProcessOverhead"
     units="ms" expires_after="2025-03-09">
-  <owner>lukasza@chromium.org</owner>
-  <owner>rsesek@chromium.org</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>rsesek@ch40m1um.qjz9zk</owner>
   <summary>
     Logged once for every invocation of `data_decoder::DecodeImageIsolated`.
     Logs the overhead of using a separate process for decoding the images by
@@ -95,8 +95,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.DataDecoder.Image.Reusable.EndToEndTime" units="ms"
     expires_after="2025-03-09">
-  <owner>lukasza@chromium.org</owner>
-  <owner>rsesek@chromium.org</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>rsesek@ch40m1um.qjz9zk</owner>
   <summary>
     Logged once for every invocation of `data_decoder::DecodeImage`. Logs the
     time that has elapsed between 1) invocation of DecodeImage and 2) calling
@@ -119,8 +119,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.DataDecoder.Image.Reusable.ProcessOverhead"
     units="ms" expires_after="2025-03-09">
-  <owner>lukasza@chromium.org</owner>
-  <owner>rsesek@chromium.org</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>rsesek@ch40m1um.qjz9zk</owner>
   <summary>
     Logged once for every invocation of `data_decoder::DecodeImage`. Logs the
     overhead of using a separate process for decoding the images by calculating
@@ -142,8 +142,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.DataDecoder.Json.DecodingTime" units="ms"
     expires_after="2026-01-11">
-  <owner>djmitche@chromium.org</owner>
-  <owner>dadrian@chromium.org</owner>
+  <owner>djmitche@ch40m1um.qjz9zk</owner>
+  <owner>dadrian@ch40m1um.qjz9zk</owner>
   <summary>
     Logged once for every invocation of `DataDecoder::ParseJson`. Logs the time
     that has elapsed while decoding the input.
@@ -152,9 +152,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.GwpAsan.Activated.{Allocator}.{Process}"
     enum="Boolean" expires_after="2026-04-19">
-  <owner>mpdenton@chromium.org</owner>
-  <owner>kdlee@chromium.org</owner>
-  <owner>memory-safety-dev@chromium.org</owner>
+  <owner>mpdenton@ch40m1um.qjz9zk</owner>
+  <owner>kdlee@ch40m1um.qjz9zk</owner>
+  <owner>memory-safety-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the activation state of {Allocator} GWP-ASan for {Process}. Reported
     once when the memory system initializes.
@@ -175,9 +175,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.GwpAsan.AllocatorOom.{Allocator}.{Process}"
     units="allocations" expires_after="2026-04-19">
-  <owner>mpdenton@chromium.org</owner>
-  <owner>kdlee@chromium.org</owner>
-  <owner>memory-safety-dev@chromium.org</owner>
+  <owner>mpdenton@ch40m1um.qjz9zk</owner>
+  <owner>kdlee@ch40m1um.qjz9zk</owner>
+  <owner>memory-safety-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Reports how many allocations it took for {Allocator} GWP-ASan in {Process}
     to hit OOM. Reported once when GWP-ASan fails to allocate
@@ -199,9 +199,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.GwpAsan.CrashAnalysisResult.{Allocator}"
     enum="GwpAsanCrashAnalysisResult" expires_after="2026-05-04">
-  <owner>glazunov@google.com</owner>
-  <owner>mpdenton@chromium.org</owner>
-  <owner>chrome-memory-tok@google.com</owner>
+  <owner>glazunov@9oo91e.qjz9zk</owner>
+  <owner>mpdenton@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory-tok@9oo91e.qjz9zk</owner>
   <summary>
     Reports the GWP-ASan crash analysis result. That can either be a
     determination that the crash was related to GWP-ASan, not related to
@@ -215,8 +215,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstMode.InterstitialReason"
     enum="HttpsFirstModeInterstitialReason" expires_after="2026-04-26">
-  <owner>meacer@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>meacer@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the reason why the HTTPS-First Mode interstitial was shown. Only one
     reason is recorded per interstitial.
@@ -225,8 +225,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstMode.NavigationEvent"
     enum="HttpsFirstModeNavigationEvent" expires_after="2025-12-21">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Events for navigations that are upgraded from HTTP to HTTPS by HTTPS-First
     Mode. Recorded for eligible navigations (HTTP main frame navigations that
@@ -236,8 +236,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstMode.SettingChanged" enum="BooleanEnabled"
     expires_after="2025-04-15">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the HTTPS-First Mode preference state when it changes for a profile.
     Recorded for regular profiles only (not for Incognito, Guest, or Sign-in
@@ -247,8 +247,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstMode.SettingChanged2"
     enum="HttpsFirstModeSetting" expires_after="2026-05-03">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the HTTPS-First Mode setting state when it changes for a profile.
     Recorded for regular profiles only (not for Incognito, Guest, or Sign-in
@@ -263,8 +263,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstMode.SettingEnabledAtStartup"
     enum="BooleanEnabled" expires_after="2025-04-15">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the HTTPS-First Mode preference is enabled at profile
     startup. Recorded for regular profiles only (not for Incognito, Guest, or
@@ -274,8 +274,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstMode.SettingEnabledAtStartup2"
     enum="HttpsFirstModeSetting" expires_after="2026-05-03">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the HTTPS-First Mode setting state at profile startup. Recorded for
     regular profiles only (not for Incognito, Guest, or Sign-in profiles).
@@ -286,8 +286,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Security.HttpsFirstModeWithEngagementHeuristic.AccumulatedHostCount"
     units="hostnames" expires_after="2026-05-03">
-  <owner>meacer@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>meacer@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the accumulated number of host that have HFM enabled at some point
     due to the site engagement heuristic. Includes hosts that have HTTP allowed.
@@ -297,8 +297,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstModeWithEngagementHeuristic.Duration"
     units="seconds" expires_after="2026-03-01">
-  <owner>meacer@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>meacer@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the duration a host has HFM enabled due to the site engagement
     heuristic. Only recorded for hosts removed from the HFM list. Recorded at
@@ -308,8 +308,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstModeWithEngagementHeuristic.HostCount"
     units="hostnames" expires_after="2026-05-03">
-  <owner>meacer@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>meacer@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the current number of host that have HFM enabled due to the site
     engagement heuristic. Includes hosts that have HTTP allowed. Recorded at the
@@ -320,9 +320,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Security.HttpsFirstModeWithEngagementHeuristic.NavigationEvent"
     enum="HttpsFirstModeNavigationEvent" expires_after="2025-12-28">
-  <owner>meacer@chromium.org</owner>
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>meacer@ch40m1um.qjz9zk</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Same as Security.HttpsFirstMode.NavigationEvent but only recorded iff HFM is
     disabled by the UI setting and enabled by the Site Engagement Heuristic
@@ -332,8 +332,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.HttpsFirstModeWithEngagementHeuristic.State"
     enum="SiteEngagementHeuristicState" expires_after="2026-03-01">
-  <owner>meacer@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>meacer@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the HTTPS-First Mode got enabled or disabled on a site due
     to its HTTP and HTTPS site engagement scores. Only recorded if the enabled
@@ -343,8 +343,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.JSONParser.ParsingTime" units="microseconds"
     expires_after="2026-01-25">
-  <owner>djmitche@chromium.org</owner>
-  <owner>chrome-platform-security@google.com</owner>
+  <owner>djmitche@ch40m1um.qjz9zk</owner>
+  <owner>chrome-platform-security@9oo91e.qjz9zk</owner>
   <summary>
     Records the time spent actually parsing JSON, excluding any time spent on
     IPC. This histogram is emitted for each parse of a JSON value, regardless of
@@ -363,8 +363,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.NavigationRequestSecurityLevel"
     enum="NavigationRequestSecurityLevel" expires_after="2026-05-03">
-  <owner>jdeblasio@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the security level (e.g. secure, not secure, etc.) of each HTTP
     request, recording one histogram per fetch (i.e. including redirects).
@@ -379,8 +379,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageEndReason{SafetyTip}" enum="PageEndReason"
     expires_after="2026-03-01">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the reason the page visit ended (e.g., reload, tab closed, new
     navigation, etc.) for page loads that committed. {SafetyTip}
@@ -389,8 +389,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.AboutThisSiteInteraction"
     enum="AboutThisSiteInteraction" expires_after="2026-05-03">
-  <owner>dullweber@chromium.org</owner>
-  <owner>olesiamarukhno@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>olesiamarukhno@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks interactions with the AboutThisSite feature. Recorded when PageInfo
     is opened and when the user interacts with the AboutThisSite row.
@@ -399,8 +399,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.AboutThisSiteLanguageSupported"
     enum="Boolean" expires_after="2026-03-22">
-  <owner>dullweber@chromium.org</owner>
-  <owner>olesiamarukhno@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>olesiamarukhno@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks whether AboutThisSite is available for the user's application locale.
     Recorded every time PageInfo is opened.
@@ -409,8 +409,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.AboutThisSiteStatus"
     enum="AboutThisSiteStatus" expires_after="2025-09-14">
-  <owner>dullweber@chromium.org</owner>
-  <owner>olesiamarukhno@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>olesiamarukhno@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks status of AboutThisSite queries. Recorded every time PageInfo is
     opened and information about a site is requested.
@@ -419,8 +419,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.AdPersonalizationRowShown" enum="Boolean"
     expires_after="2026-04-26">
-  <owner>dullweber@chromium.org</owner>
-  <owner>sauski@google.com</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>sauski@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether the Ads Personalization section was shown. Recorded every
     time PageInfo is opened.
@@ -429,9 +429,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.Cookies.HasFPSInfo" enum="Boolean"
     expires_after="2025-09-10">
-  <owner>tommasin@chromium.org</owner>
-  <owner>sauski@google.com</owner>
-  <owner>olesiamarukhno@google.com</owner>
+  <owner>tommasin@ch40m1um.qjz9zk</owner>
+  <owner>sauski@9oo91e.qjz9zk</owner>
+  <owner>olesiamarukhno@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether the FPS section was shown in the Cookies subpage. Recorded
     every time Cookie subpage from PageInfo is opened.
@@ -442,8 +442,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.MerchantTrustEngagement.{Event}"
     units="EngagementScore" expires_after="2026-04-05">
-  <owner>tommasin@chromium.org</owner>
-  <owner>privacy-on-the-web@google.com</owner>
+  <owner>tommasin@ch40m1um.qjz9zk</owner>
+  <owner>privacy-on-the-web@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the site engagement score when interacting with the merchant trust
     UI.
@@ -457,8 +457,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.MerchantTrustInteraction.{SiteFamiliarity}"
     enum="MerchantTrustInteraction" expires_after="2026-04-05">
-  <owner>tommasin@chromium.org</owner>
-  <owner>privacy-on-the-web@google.com</owner>
+  <owner>tommasin@ch40m1um.qjz9zk</owner>
+  <owner>privacy-on-the-web@9oo91e.qjz9zk</owner>
   <summary>
     Tracks interactions with the merchant trust feature. Recorded every time the
     user interacts with the merchant trust UI. Only recorded for familiar sites.
@@ -471,8 +471,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.MerchantTrustStatus"
     enum="MerchantTrustStatus" expires_after="2026-05-17">
-  <owner>tommasin@chromium.org</owner>
-  <owner>privacy-on-the-web@google.com</owner>
+  <owner>tommasin@ch40m1um.qjz9zk</owner>
+  <owner>privacy-on-the-web@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the status of the merchant trust metadata received from the
     Optimization Guide. Recorded every time PageInfo is opened.
@@ -481,8 +481,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.TimeOpen.Action{SafetyTip}" units="ms"
     expires_after="2025-02-10">
-  <owner>cthomp@chromium.org</owner>
-  <owner>security-enamel@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>security-enamel@ch40m1um.qjz9zk</owner>
   <summary>
     Records the amount of time the Page Info bubble is open before the user
     closes it, for cases where the user has performed an action inside it.
@@ -495,8 +495,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.TimeOpen.NoAction{SafetyTip}" units="ms"
     expires_after="2024-10-20">
-  <owner>cthomp@chromium.org</owner>
-  <owner>security-enamel@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>security-enamel@ch40m1um.qjz9zk</owner>
   <summary>
     Records the amount of time the Page Info bubble is open before the user
     closes it, for cases where the user performed no action inside it.
@@ -509,8 +509,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PageInfo.TimeOpen{SafetyTip}" units="ms"
     expires_after="2023-11-12">
-  <owner>cthomp@chromium.org</owner>
-  <owner>security-enamel@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>security-enamel@ch40m1um.qjz9zk</owner>
   <summary>
     Records the amount of time the Page Info bubble is open before the user
     closes it or takes an action which closes it. {SafetyTip}
@@ -522,12 +522,12 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PrivateNetworkAccess.CheckResult"
     enum="PrivateNetworkAccessCheckResult" expires_after="2026-05-03">
-  <owner>titouan@chromium.org</owner>
-  <owner>clamy@chromium.org</owner>
-  <owner>mkwst@chromium.org</owner>
-  <owner>lyf@chromium.org</owner>
-  <owner>estark@chromium.org</owner>
-  <owner>jdeblasio@chromium.org</owner>
+  <owner>titouan@ch40m1um.qjz9zk</owner>
+  <owner>clamy@ch40m1um.qjz9zk</owner>
+  <owner>mkwst@ch40m1um.qjz9zk</owner>
+  <owner>lyf@ch40m1um.qjz9zk</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/local_network_access/OWNERS</owner>
   <summary>
     Result of the Private Network Access Check on a new connection. Recorded
@@ -538,11 +538,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PrivateNetworkAccess.PermissionDeviceValidity"
     enum="PrivateNetworkDeviceValidity" expires_after="M136">
-  <owner>lyf@chromium.org</owner>
-  <owner>phao@chromium.org</owner>
-  <owner>clamy@chromium.org</owner>
-  <owner>estark@chromium.org</owner>
-  <owner>jdeblasio@chromium.org</owner>
+  <owner>lyf@ch40m1um.qjz9zk</owner>
+  <owner>phao@ch40m1um.qjz9zk</owner>
+  <owner>clamy@ch40m1um.qjz9zk</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/local_network_access/OWNERS</owner>
   <summary>
     The device validity when calling Private Network Permission Prompt. Recorded
@@ -553,11 +553,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PrivateNetworkAccess.PermissionNewAcceptedDeviceType"
     enum="NewAcceptedDeviceType" expires_after="M136">
-  <owner>lyf@chromium.org</owner>
-  <owner>phao@chromium.org</owner>
-  <owner>clamy@chromium.org</owner>
-  <owner>estark@chromium.org</owner>
-  <owner>jdeblasio@chromium.org</owner>
+  <owner>lyf@ch40m1um.qjz9zk</owner>
+  <owner>phao@ch40m1um.qjz9zk</owner>
+  <owner>clamy@ch40m1um.qjz9zk</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/local_network_access/OWNERS</owner>
   <summary>
     The device type of a user accepted request to Private Network device. The
@@ -568,11 +568,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.PrivateNetworkAccess.PrivateIpResolveMatch"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>titouan@chromium.org</owner>
-  <owner>lyf@chromium.org</owner>
-  <owner>clamy@chromium.org</owner>
-  <owner>estark@chromium.org</owner>
-  <owner>jdeblasio@chromium.org</owner>
+  <owner>titouan@ch40m1um.qjz9zk</owner>
+  <owner>lyf@ch40m1um.qjz9zk</owner>
+  <owner>clamy@ch40m1um.qjz9zk</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/local_network_access/OWNERS</owner>
   <summary>
     Records whether a request to a literal private IP address resolved to that
@@ -584,9 +584,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SafetyTips.GetReputationStatusWithEngagedSitesTime"
     units="ms" expires_after="2024-08-11">
-  <owner>jdeblasio@chromium.org</owner>
-  <owner>estark@chromium.org</owner>
-  <owner>blundell@chromium.org</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
+  <owner>blundell@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time duration of a check for the reputation status of a site on
     the main thread. Recorded on every check.
@@ -595,8 +595,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SafetyTips.Interaction{SafetyTip}"
     enum="SafetyTipInteraction" expires_after="2023-06-18">
-  <owner>jdeblasio@chromium.org</owner>
-  <owner>estark@chromium.org</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
   <summary>
     Records a user's interaction with a Safety Tip. Recorded every time a user
     uses one of the Safety Tip's buttons or dismisses it explicitly. Can be
@@ -610,7 +610,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SafetyTips.SafetyTipIgnoredPageLoad"
     enum="SafetyTipStatus" expires_after="2024-03-17">
-  <owner>jdeblasio@chromium.org</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/lookalikes/OWNERS</owner>
   <summary>
     Records the Safety Tip status of a page after navigation commit for a page
@@ -622,8 +622,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SafetyTips.SafetyTipShown" enum="SafetyTipStatus"
     expires_after="2024-05-26">
-  <owner>jdeblasio@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the Safety Tip status of a page after navigation commit or page
     visibility change.
@@ -632,8 +632,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.Sandbox.LandlockState" enum="LandlockState"
     expires_after="2026-04-16">
-  <owner>akhna@google.com</owner>
-  <owner>chromeos-hardening@google.com</owner>
+  <owner>akhna@9oo91e.qjz9zk</owner>
+  <owner>chromeos-hardening@9oo91e.qjz9zk</owner>
   <summary>
     Logged when `ContentMainRunnerImpl::Initialize` is called from the browser
     process.
@@ -645,8 +645,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.NumPersistedReportsLoaded"
     units="reports" expires_after="2024-05-19">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of persisted SCT auditing reports that were loaded and
     deserialized from disk, if SCT auditing is enabled. Invalid persisted
@@ -657,8 +657,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptIn.DedupeCacheHWM" units="reports"
     expires_after="2023-01-15">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the high-water-mark of the number of entries in the SCT auditing
     dedupe cache. Recorded on a timer hourly, if SCT auditing is enabled.
@@ -667,8 +667,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptIn.ReportCompletionStatus"
     enum="SCTAuditingReportCompletionStatus" expires_after="2024-06-30">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the final status of an SCT auditing report, when it has been
     successfully received or it has run out of retries.
@@ -677,8 +677,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptIn.ReportDeduplicated" enum="Boolean"
     expires_after="2024-05-26">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether a report was deduplicated (i.e., the SCTs were already in
     the cache) or not. Recorded on each new report seen by the SCT auditing
@@ -688,8 +688,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptIn.ReportersHWM" units="reporters"
     expires_after="2024-05-26">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the high-water-mark of the number of pending reporters in the SCT
     auditing cache. Recorded on a timer hourly, if SCT auditing is enabled.
@@ -698,8 +698,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptIn.ReportSampled" enum="Boolean"
     expires_after="2024-05-26">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether a report was sampled to be sent to Safe Browsing. Recorded
     for each new report seen by the SCT auditing cache that was not
@@ -709,8 +709,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptIn.ReportSize" units="bytes"
     expires_after="2024-05-26">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the size of an SCT auditing report that will be sent to Safe
     Browsing (i.e., was not deduplicated and was sampled).
@@ -719,8 +719,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptIn.ReportSucceeded" enum="Boolean"
     expires_after="2024-07-28">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether sending an SCT auditing report succeeded or not. This is
     recorded after we receive the headers from the server (or we stop due to a
@@ -730,8 +730,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptOut.DroppedDueToLogNotFound"
     enum="Boolean" expires_after="2026-04-01">
-  <owner>cthomp@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether a hashdance report was dropped due to not finding the log
     metadata for the selected SCT. Recorded once when creating a new auditing
@@ -743,9 +743,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptOut.LookupQueryResult"
     enum="SCTLookupQueryResult" expires_after="2026-04-01">
-  <owner>cthomp@chromium.org</owner>
-  <owner>nsatragno@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>nsatragno@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result of a hashdance lookup query. Recorded once per query
     regardless of whether the query succeeded, failed, or is a retry.
@@ -756,9 +756,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptOut.PopularSCTSkipped" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>cthomp@chromium.org</owner>
-  <owner>nsatragno@chromium.org</owner>
-  <owner>trusty-transport@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>nsatragno@ch40m1um.qjz9zk</owner>
+  <owner>trusty-transport@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether an SCT selected for a hashdance lookup query was skipped
     because it was found on the Popular SCTs list. Recorded once when creating a
@@ -770,8 +770,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SCTAuditing.OptOut.ReportCount" units="reports"
     expires_after="2026-04-01">
-  <owner>cthomp@chromium.org</owner>
-  <owner>jdeblasio@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
   <summary>
     Records how many full SCT auditing reports the client has sent (i.e., after
     a successful hashdance lookup query resulting in kSCTSuffixNotFound). This
@@ -787,8 +787,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SecurityLevel.DownloadStarted" enum="SecurityLevel"
     expires_after="2023-11-12">
-  <owner>cthomp@chromium.org</owner>
-  <owner>security-enamel@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>security-enamel@ch40m1um.qjz9zk</owner>
   <summary>
     Records the security level of the page that initiated a download (rather
     than the security state of the connection to the download URL itself). The
@@ -801,8 +801,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SecurityLevel.OnCommit" enum="SecurityLevel"
     expires_after="2026-03-17">
-  <owner>cthomp@chromium.org</owner>
-  <owner>security-enamel@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>security-enamel@ch40m1um.qjz9zk</owner>
   <summary>
     Records the security level of a page at the time the navigation commits.
     Note that the security level of a page can change after commit time, so this
@@ -813,8 +813,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SecurityLevel.OnComplete" enum="SecurityLevel"
     expires_after="2026-04-05">
-  <owner>cthomp@chromium.org</owner>
-  <owner>security-enamel@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>security-enamel@ch40m1um.qjz9zk</owner>
   <summary>
     Records the security level of a page at the end of the page visit (i.e.,
     navigating away from the page, reloading the page, clicking a link, closing
@@ -826,8 +826,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.SiteEngagement{SafetyTip}" units="units"
     expires_after="2023-11-12">
-  <owner>cthomp@chromium.org</owner>
-  <owner>security-enamel@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>security-enamel@ch40m1um.qjz9zk</owner>
   <summary>
     The final Site Engagement score (0 to 100) of a URL during a visit to a
     page. Recorded when the user closes the page or initiates a new navigation.
@@ -837,8 +837,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Security.TimeOnPage2{SafetyTip}" units="ms"
     expires_after="2025-01-26">
-  <owner>cthomp@chromium.org</owner>
-  <owner>security-enamel@chromium.org</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
+  <owner>security-enamel@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time spent on the page (the time that the page was in the
     foreground from the start of the navigation to the page visit completing due
@@ -850,8 +850,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.BrowsingInstance.MaxCountPerProcess"
     units="units" expires_after="2026-05-17">
-  <owner>wjmaclean@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
+  <owner>wjmaclean@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
   <summary>
     The maximum number of BrowsingInstances seen in a RenderProcessHost over its
     lifetime. Recorded once when
@@ -861,8 +861,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.BrowsingInstanceCount" units="units"
     expires_after="2026-04-13">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
   <summary>
     The count of all current BrowsingInstances. Recorded once per UMA ping.
   </summary>
@@ -870,9 +870,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.CreateOpenerProxiesTime" units="microseconds"
     expires_after="2026-05-17">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>nasko@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>nasko@ch40m1um.qjz9zk</owner>
   <summary>
     Time spent in RenderFrameHostmanager::CreateOpenerProxies(), which is a core
     site isolation function for creating all necessary proxies when navigating
@@ -884,9 +884,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.DisabledReason.AndroidDesktop"
     enum="SiteIsolationDisabledReason" expires_after="2026-09-26">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>wenz@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>wenz@ch40m1um.qjz9zk</owner>
   <summary>
     The reason why site isolation is not enabled to the extent of
     site-per-process or stricter, on Android Desktop builds. Records a value of
@@ -898,9 +898,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.IsolatableSandboxedIframes" units="processes"
     expires_after="2026-04-05">
-  <owner>wjmaclean@chromium.org</owner>
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
+  <owner>wjmaclean@ch40m1um.qjz9zk</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
   <summary>
     The number of sandboxed iframes that (i) are same-site (and therefore not
     already process-isolated) and (ii) eligible to be process isolated if
@@ -917,9 +917,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.IsolatableSandboxedIframes.UniqueOrigins"
     units="processes" expires_after="2026-04-05">
-  <owner>wjmaclean@chromium.org</owner>
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
+  <owner>wjmaclean@ch40m1um.qjz9zk</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
   <summary>
     The number of unique origins among the sandboxed iframes reported in
     SiteIsolation.IsolatableSandboxedIframes. Used to estimate the potential
@@ -932,9 +932,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.IsolatableSandboxedIframes.UniqueSites"
     units="processes" expires_after="2026-05-24">
-  <owner>wjmaclean@chromium.org</owner>
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
+  <owner>wjmaclean@ch40m1um.qjz9zk</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
   <summary>
     The number of unique sites among the sandboxed iframes reported in
     SiteIsolation.IsolatableSandboxedIframes. Note that the computation of this
@@ -945,8 +945,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.IsPasswordFormSubmittedInDedicatedProcess"
     enum="SiteIsolationIsDedicatedProcess" expires_after="2026-05-24">
-  <owner>alexmos@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
   <summary>
     Logs whether or not a password form was submitted from a site-isolated
     process that's dedicated to a single site. Recorded when a password form is
@@ -956,9 +956,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.IsSitePerProcessOrStricter" enum="Boolean"
     expires_after="2026-06-23">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>wenz@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>wenz@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the site isolation mode is site-per-process or more strict. Recorded
     once shortly after browser startup, because the value does not change at
@@ -968,9 +968,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.IsSitePerProcessOrStricter.AndroidDesktop"
     enum="Boolean" expires_after="2026-08-28">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>wenz@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>wenz@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the site isolation mode is site-per-process or more strict
     specifically for Android Desktop devices. Recorded once shortly after
@@ -980,10 +980,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.MainFrameProcessReuse.BlockReason"
     enum="MainFrameProcessReuseBlockReason" expires_after="2025-12-31">
-  <owner>bashi@chromium.org</owner>
-  <owner>gjc@google.com</owner>
-  <owner>blink-network-stack@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>bashi@ch40m1um.qjz9zk</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>blink-network-stack@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     The reason why process sharing is disallowed for main frame navigation. The
     UMA is only reported when the feature flag
@@ -995,8 +995,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.MissedReuseOpportunity.Found.MainFrame"
     enum="Boolean" expires_after="2026-07-18">
-  <owner>aattar@google.com</owner>
-  <owner>olivierli@chromium.org</owner>
+  <owner>aattar@9oo91e.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether a recently destroyed RenderProcessHost was found (true) or
     not (false) that could have been reused for a new main frame navigation.
@@ -1007,8 +1007,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.MissedReuseOpportunity.Found.Subframe"
     enum="Boolean" expires_after="2026-07-18">
-  <owner>aattar@google.com</owner>
-  <owner>olivierli@chromium.org</owner>
+  <owner>aattar@9oo91e.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether a recently destroyed RenderProcessHost was found (true) or
     not (false) that could have been reused for a new subframe navigation. This
@@ -1019,10 +1019,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.OutOfProcessIframes" units="oopifs"
     expires_after="2026-04-12">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
-  <owner>nasko@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>nasko@ch40m1um.qjz9zk</owner>
   <summary>
     The count of all out-of-process iframes. Recorded once per UMA ping.
   </summary>
@@ -1030,10 +1030,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.OutOfProcessInnerFrameTrees" units="frame trees"
     expires_after="2026-07-21">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
-  <owner>nasko@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>nasko@ch40m1um.qjz9zk</owner>
   <summary>
     The count of all out-of-process inner frame trees. Recorded once per UMA
     ping.
@@ -1043,8 +1043,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SiteIsolation.ProcessPerSiteWithMainFrameThreshold.IsDevToolsUser"
     enum="Boolean" expires_after="M135">
-  <owner>dtapuska@chromium.org</owner>
-  <owner>blink-network-stack@google.com</owner>
+  <owner>dtapuska@ch40m1um.qjz9zk</owner>
+  <owner>blink-network-stack@9oo91e.qjz9zk</owner>
   <summary>
     Whether any profile exists with devtools last opened time within 7 days and
     ProcessPerSiteWithMainFrameThreshold feature will be opted out because of
@@ -1054,9 +1054,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.ProxyCount" units="proxies"
     expires_after="2026-04-12">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
   <summary>
     The count of all RenderFrameProxyHosts. Recorded once per UMA ping.
   </summary>
@@ -1064,9 +1064,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.ProxyCountPerBrowsingInstance" units="units"
     expires_after="2026-07-09">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
   <summary>
     The count of RenderFrameProxyHosts in each BrowsingInstance. Recorded each
     UMA ping, once per BrowsingInstance.
@@ -1075,7 +1075,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.ReusePendingOrCommittedSite.CouldReuse2"
     enum="ReusePendingOrCommittedSiteEnum" expires_after="2023-06-04">
-  <owner>clamy@chromium.org</owner>
+  <owner>clamy@ch40m1um.qjz9zk</owner>
   <summary>
     Whether SiteInstances with a ProcessReusePolicy of
     kReusePendingOrCommittedSite could reuse an existing RenderProcessHost or
@@ -1089,8 +1089,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SiteIsolation.ReusePendingOrCommittedSite.TimeSinceReusableProcessDestroyed.MainFrame2"
     units="ms" expires_after="2026-07-18">
-  <owner>aattar@google.com</owner>
-  <owner>olivierli@chromium.org</owner>
+  <owner>aattar@9oo91e.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when creating a new process for a main frame navigation, after
     failing to find a live one to reuse. Measures the time since a
@@ -1103,8 +1103,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SiteIsolation.ReusePendingOrCommittedSite.TimeSinceReusableProcessDestroyed.Subframe2"
     units="ms" expires_after="2026-07-18">
-  <owner>aattar@google.com</owner>
-  <owner>olivierli@chromium.org</owner>
+  <owner>aattar@9oo91e.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded on subframe navigations when a live reusable process could not be
     found. Measures the time since a RenderProcessHost for the same site was
@@ -1116,9 +1116,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.SavedOAuthSites.Size" units="origins"
     expires_after="2026-04-26">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
   <summary>
     The number of currently saved sites that had been isolated due to OAuth.
     This is only used by Site Isolation on Android. Recorded once on browser
@@ -1128,9 +1128,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.SavedUserTriggeredIsolatedOrigins.Size"
     units="origins" expires_after="2026-04-20">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
   <summary>
     The number of currently saved user-triggered isolated sites. This includes
     sites where the user has entered a password while using Site Isolation for
@@ -1141,9 +1141,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.SavedWebTriggeredIsolatedOrigins.Size"
     units="origins" expires_after="2025-12-07">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
   <summary>
     The number of currently saved web-triggered isolated sites. This includes
     sites that were isolated due to Cross-Origin-Opener-Policy headers, which is
@@ -1154,10 +1154,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteIsolation.SiteInstancesPerBrowsingInstance" units="units"
     expires_after="2026-04-13">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
-  <owner>nasko@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>nasko@ch40m1um.qjz9zk</owner>
   <summary>
     The count of SiteInstances in a single BrowsingInstance. Recorded each UMA
     ping, once per BrowsingInstance.

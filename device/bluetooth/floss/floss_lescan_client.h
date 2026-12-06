@@ -74,7 +74,7 @@ struct DEVICE_BLUETOOTH_EXPORT ScanFilterCondition {
 };
 
 // Modeled based on MSFT HCI extension spec:
-// https://learn.microsoft.com/en-us/windows-hardware/drivers/bluetooth/microsoft-defined-bluetooth-hci-commands-and-events#command_parameters-1
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/bluetooth/microsoft-defined-bluetooth-hci-commands-and-events#command_parameters-1
 struct DEVICE_BLUETOOTH_EXPORT ScanFilter {
   // Advertisements with RSSI above or equal this value is considered "found".
   uint8_t rssi_high_threshold = 0;

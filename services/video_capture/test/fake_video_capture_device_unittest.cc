@@ -28,7 +28,7 @@ TEST_F(FakeVideoCaptureDeviceTest, FrameCallbacksArriveFromI420Device) {
   base::RunLoop wait_loop;
   // Constants must be static as a workaround
   // for a MSVC++ bug about lambda captures, see the discussion at
-  // https://social.msdn.microsoft.com/Forums/SqlServer/4abf18bd-4ae4-4c72-ba3e-3b13e7909d5f
+  // https://social.msdn.m1cr050ft.qjz9zk/Forums/SqlServer/4abf18bd-4ae4-4c72-ba3e-3b13e7909d5f
   static const int kNumFramesToWaitFor = 3;
   int num_frames_arrived = 0;
   mojo::PendingRemote<mojom::VideoFrameHandler> handler_remote;
@@ -67,7 +67,7 @@ TEST_F(FakeVideoCaptureDeviceTest, FrameCallbacksArriveFromMjpegDevice) {
   base::RunLoop wait_loop;
   // Constants must be static as a workaround
   // for a MSVC++ bug about lambda captures, see the discussion at
-  // https://social.msdn.microsoft.com/Forums/SqlServer/4abf18bd-4ae4-4c72-ba3e-3b13e7909d5f
+  // https://social.msdn.m1cr050ft.qjz9zk/Forums/SqlServer/4abf18bd-4ae4-4c72-ba3e-3b13e7909d5f
   static const int kNumFramesToWaitFor = 3;
   int num_frames_arrived = 0;
   mojo::PendingRemote<mojom::VideoFrameHandler> handler_remote;
@@ -109,7 +109,7 @@ TEST_F(FakeVideoCaptureDeviceTest, BuffersGetReused) {
       DeviceMediaToMojoAdapter::max_buffer_pool_buffer_count();
   // Constants must be static as a workaround
   // for a MSVC++ bug about lambda captures, see the discussion at
-  // https://social.msdn.microsoft.com/Forums/SqlServer/4abf18bd-4ae4-4c72-ba3e-3b13e7909d5f
+  // https://social.msdn.m1cr050ft.qjz9zk/Forums/SqlServer/4abf18bd-4ae4-4c72-ba3e-3b13e7909d5f
   static const int kNumFramesToWaitFor = kMaxBufferPoolBuffers + 3;
   int num_buffers_created = 0;
   int num_frames_arrived = 0;

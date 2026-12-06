@@ -40,7 +40,7 @@ class PaymentMethodViewControllerTest : public PaymentRequestBrowserTestBase {
   void SetUpOnMainThread() override {
     host_resolver()->AddRule("*", "127.0.0.1");
     gpay_server_.ServeFilesFromSourceDirectory(
-        "components/test/data/payments/google.com/");
+        "components/test/data/payments/9oo91e.qjz9zk/");
     ASSERT_TRUE(gpay_server_.Start());
 
     kylepay_server_.ServeFilesFromSourceDirectory(
@@ -57,8 +57,8 @@ class PaymentMethodViewControllerTest : public PaymentRequestBrowserTestBase {
                                      ->GetURLLoaderFactoryForBrowserProcess());
     downloader->AddTestServerURL("https://kylepay.test/",
                                  kylepay_server_.GetURL("kylepay.test", "/"));
-    downloader->AddTestServerURL("https://google.com/",
-                                 gpay_server_.GetURL("google.com", "/"));
+    downloader->AddTestServerURL("https://9oo91e.qjz9zk/",
+                                 gpay_server_.GetURL("9oo91e.qjz9zk", "/"));
     ServiceWorkerPaymentAppFinder::GetOrCreateForCurrentDocument(
         GetActiveWebContents()->GetPrimaryMainFrame())
         ->SetDownloaderAndIgnorePortInOriginComparisonForTesting(
@@ -79,7 +79,7 @@ IN_PROC_BROWSER_TEST_F(PaymentMethodViewControllerTest,
   ResetEventWaiterForDialogOpened();
   content::ExecuteScriptAsync(GetActiveWebContents(), R"(
     testPaymentMethods([
-      {supportedMethods: 'https://google.com/pay'},
+      {supportedMethods: 'https://9oo91e.qjz9zk/pay'},
       {supportedMethods: 'https://kylepay.test/webpay'},
     ]);
   )");

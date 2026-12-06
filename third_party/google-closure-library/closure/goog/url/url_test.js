@@ -83,120 +83,120 @@ testSuite({
 
   testResolveURL: {
     testUrlParse() {
-      const url = resolveWithTestChecks('http://www.google.com');
+      const url = resolveWithTestChecks('http://www.9oo91e.qjz9zk');
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com', url.host);
-      assertEquals('http://www.google.com', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.host);
+      assertEquals('http://www.9oo91e.qjz9zk', url.origin);
       assertEquals('', url.port);
       assertEquals('/', url.pathname);
       assertEquals('', url.search);
       assertEquals('', url.hash);
-      assertEquals('http://www.google.com/', url.toString());
-      assertEquals('http://www.google.com/', url.href);
+      assertEquals('http://www.9oo91e.qjz9zk/', url.toString());
+      assertEquals('http://www.9oo91e.qjz9zk/', url.href);
     },
 
     testWithPort() {
-      const url = resolveWithTestChecks('http://www.google.com:8080');
+      const url = resolveWithTestChecks('http://www.9oo91e.qjz9zk:8080');
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com:8080', url.host);
-      assertEquals('http://www.google.com:8080', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk:8080', url.host);
+      assertEquals('http://www.9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/', url.pathname);
       assertEquals('', url.search);
       assertEquals('', url.hash);
-      assertEquals('http://www.google.com:8080/', url.toString());
-      assertEquals('http://www.google.com:8080/', url.href);
+      assertEquals('http://www.9oo91e.qjz9zk:8080/', url.toString());
+      assertEquals('http://www.9oo91e.qjz9zk:8080/', url.href);
     },
 
     testWithPath() {
-      const url = resolveWithTestChecks('http://www.google.com/search');
+      const url = resolveWithTestChecks('http://www.9oo91e.qjz9zk/search');
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com', url.host);
-      assertEquals('http://www.google.com', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.host);
+      assertEquals('http://www.9oo91e.qjz9zk', url.origin);
       assertEquals('', url.port);
       assertEquals('/search', url.pathname);
       assertEquals('', url.search);
       assertEquals('', url.hash);
-      assertEquals('http://www.google.com/search', url.toString());
-      assertEquals('http://www.google.com/search', url.href);
+      assertEquals('http://www.9oo91e.qjz9zk/search', url.toString());
+      assertEquals('http://www.9oo91e.qjz9zk/search', url.href);
     },
 
     testWithQueryData() {
-      const url = resolveWithTestChecks('http://www.google.com/path?a=b&b=c');
+      const url = resolveWithTestChecks('http://www.9oo91e.qjz9zk/path?a=b&b=c');
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com', url.host);
-      assertEquals('http://www.google.com', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.host);
+      assertEquals('http://www.9oo91e.qjz9zk', url.origin);
       assertEquals('', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?a=b&b=c', url.search);
       assertEquals('', url.hash);
-      assertEquals('http://www.google.com/path?a=b&b=c', url.toString());
-      assertEquals('http://www.google.com/path?a=b&b=c', url.href);
+      assertEquals('http://www.9oo91e.qjz9zk/path?a=b&b=c', url.toString());
+      assertEquals('http://www.9oo91e.qjz9zk/path?a=b&b=c', url.href);
     },
 
     testComplex() {
       const url = resolveWithTestChecks(
-          'http://www.google.com:8080/path?q=query#fragmento');
+          'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento');
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com:8080', url.host);
-      assertEquals('http://www.google.com:8080', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk:8080', url.host);
+      assertEquals('http://www.9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
       assertEquals('#fragmento', url.hash);
       assertEquals(
-          'http://www.google.com:8080/path?q=query#fragmento', url.toString());
+          'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento', url.toString());
       assertEquals(
-          'http://www.google.com:8080/path?q=query#fragmento', url.href);
+          'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento', url.href);
     },
 
     testWithNewline() {
       const url = resolveWithTestChecks(
-          'http://www.google.com:8080/path?q=query#frag\nmento');
+          'http://www.9oo91e.qjz9zk:8080/path?q=query#frag\nmento');
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
       assertEquals('#fragmento', url.hash);
       assertEquals(
-          'http://www.google.com:8080/path?q=query#fragmento', url.toString());
+          'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento', url.toString());
       assertEquals(
-          'http://www.google.com:8080/path?q=query#fragmento', url.href);
+          'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento', url.href);
     },
 
     testWithRelativeParam() {
       const url = resolveWithTestChecks(
-          '/path?q=query#fragmento', 'http://www.google.com:8080');
+          '/path?q=query#fragmento', 'http://www.9oo91e.qjz9zk:8080');
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
       assertEquals('#fragmento', url.hash);
       assertEquals(
-          'http://www.google.com:8080/path?q=query#fragmento', url.toString());
+          'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento', url.toString());
       assertEquals(
-          'http://www.google.com:8080/path?q=query#fragmento', url.href);
+          'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento', url.href);
     },
 
     testWithRelativeParamThatIsAbsolute() {
@@ -204,121 +204,121 @@ testSuite({
       // if it happens to be an absolute URL then its values take precidence
       // over the base.
       const url = resolveWithTestChecks(
-          'https://docs.google.com/path?q=query#fragmento',
-          'https://google.com:80');
+          'https://docs.9oo91e.qjz9zk/path?q=query#fragmento',
+          'https://9oo91e.qjz9zk:80');
       assertEquals('https:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('docs.google.com', url.hostname);
+      assertEquals('docs.9oo91e.qjz9zk', url.hostname);
       assertEquals('', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
       assertEquals('#fragmento', url.hash);
       assertEquals(
-          'https://docs.google.com/path?q=query#fragmento', url.toString());
-      assertEquals('https://docs.google.com/path?q=query#fragmento', url.href);
+          'https://docs.9oo91e.qjz9zk/path?q=query#fragmento', url.toString());
+      assertEquals('https://docs.9oo91e.qjz9zk/path?q=query#fragmento', url.href);
     },
 
     testWithBaseThatHasRelativeParts() {
       const url = resolveWithTestChecks(
-          'https://docs.google.com/path1?q=query#fragmento',
-          'https://google.com:80/path?query=q#hash');
+          'https://docs.9oo91e.qjz9zk/path1?q=query#fragmento',
+          'https://9oo91e.qjz9zk:80/path?query=q#hash');
       assertEquals('https:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('docs.google.com', url.hostname);
+      assertEquals('docs.9oo91e.qjz9zk', url.hostname);
       assertEquals('', url.port);
       assertEquals('/path1', url.pathname);
       assertEquals('?q=query', url.search);
       assertEquals('#fragmento', url.hash);
       assertEquals(
-          'https://docs.google.com/path1?q=query#fragmento', url.toString());
-      assertEquals('https://docs.google.com/path1?q=query#fragmento', url.href);
+          'https://docs.9oo91e.qjz9zk/path1?q=query#fragmento', url.toString());
+      assertEquals('https://docs.9oo91e.qjz9zk/path1?q=query#fragmento', url.href);
     },
 
     testWithBaseThatHasRelativePartsAndOnlySearchRelative() {
       const url = resolveWithTestChecks(
-          '?q=query', 'https://google.com/path?query=q#hash');
+          '?q=query', 'https://9oo91e.qjz9zk/path?query=q#hash');
       assertEquals('https:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('google.com', url.hostname);
+      assertEquals('9oo91e.qjz9zk', url.hostname);
       assertEquals('', url.port);
       // The pathname is inherited from the base
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
       assertEquals('', url.hash);
-      assertEquals('https://google.com/path?q=query', url.toString());
-      assertEquals('https://google.com/path?q=query', url.href);
+      assertEquals('https://9oo91e.qjz9zk/path?q=query', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/path?q=query', url.href);
     },
 
     testWithBaseThatHasRelativePartsAndOnlyHashRelative() {
       const url = resolveWithTestChecks(
-          '#query', 'https://google.com/path?query=q#hash');
+          '#query', 'https://9oo91e.qjz9zk/path?query=q#hash');
       assertEquals('https:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('google.com', url.hostname);
+      assertEquals('9oo91e.qjz9zk', url.hostname);
       assertEquals('', url.port);
       // The pathname is inherited from the base
       assertEquals('/path', url.pathname);
       // And so is the query
       assertEquals('?query=q', url.search);
       assertEquals('#query', url.hash);
-      assertEquals('https://google.com/path?query=q#query', url.toString());
-      assertEquals('https://google.com/path?query=q#query', url.href);
+      assertEquals('https://9oo91e.qjz9zk/path?query=q#query', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/path?query=q#query', url.href);
     },
 
     testWithBaseAndNoIndicatorsInRelative() {
       const url = resolveWithTestChecks(
-          'query', 'https://google.com/path?query=q#hash');
+          'query', 'https://9oo91e.qjz9zk/path?query=q#hash');
       assertEquals('https:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('google.com', url.hostname);
+      assertEquals('9oo91e.qjz9zk', url.hostname);
       assertEquals('', url.port);
       // The pathname is inherited from the base
       assertEquals('/query', url.pathname);
       assertEquals('', url.search);
       assertEquals('', url.hash);
-      assertEquals('https://google.com/query', url.toString());
-      assertEquals('https://google.com/query', url.href);
+      assertEquals('https://9oo91e.qjz9zk/query', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/query', url.href);
     },
 
     testResolvesRelativeToRelativePath() {
       const url = resolveWithTestChecks(
-          '/new?q=query', 'https://google.com/path?query=q#hash');
+          '/new?q=query', 'https://9oo91e.qjz9zk/path?query=q#hash');
       assertEquals('https:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('google.com', url.hostname);
+      assertEquals('9oo91e.qjz9zk', url.hostname);
       assertEquals('', url.port);
       assertEquals('/new', url.pathname);
       assertEquals('?q=query', url.search);
       assertEquals('', url.hash);
-      assertEquals('https://google.com/new?q=query', url.toString());
-      assertEquals('https://google.com/new?q=query', url.href);
+      assertEquals('https://9oo91e.qjz9zk/new?q=query', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/new?q=query', url.href);
     },
 
     testResolvesRelativeToRelativePathBackslash() {
       const url = resolveWithTestChecks(
-          '\\new?q=query', 'https://google.com/path?query=q#hash');
+          '\\new?q=query', 'https://9oo91e.qjz9zk/path?query=q#hash');
       assertEquals('https:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('google.com', url.hostname);
+      assertEquals('9oo91e.qjz9zk', url.hostname);
       assertEquals('', url.port);
       assertEquals('/new', url.pathname);
       assertEquals('?q=query', url.search);
       assertEquals('', url.hash);
-      assertEquals('https://google.com/new?q=query', url.toString());
-      assertEquals('https://google.com/new?q=query', url.href);
+      assertEquals('https://9oo91e.qjz9zk/new?q=query', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/new?q=query', url.href);
     },
 
     testResolvesTwoDots() {
       const url = resolveWithTestChecks(
-          '..', 'https://google.com/maps/search/new?hl=de#one');
-      assertEquals(url.hostname, 'google.com');
+          '..', 'https://9oo91e.qjz9zk/maps/search/new?hl=de#one');
+      assertEquals(url.hostname, '9oo91e.qjz9zk');
       assertEquals(url.protocol, 'https:');
       // Providing a path of '..' in urlStr removes everything after the second
       // to last '/'
@@ -327,13 +327,13 @@ testSuite({
       // "after" that to be removed - search and hash
       assertEquals(url.search, '');
       assertEquals(url.hash, '');
-      assertEquals('https://google.com/maps/', url.toString());
-      assertEquals('https://google.com/maps/', url.href);
+      assertEquals('https://9oo91e.qjz9zk/maps/', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/maps/', url.href);
     },
 
     testResolvesTwoDotsNoBasePath() {
-      const url = resolveWithTestChecks('..', 'https://google.com?hl=de#one');
-      assertEquals(url.hostname, 'google.com');
+      const url = resolveWithTestChecks('..', 'https://9oo91e.qjz9zk?hl=de#one');
+      assertEquals(url.hostname, '9oo91e.qjz9zk');
       assertEquals(url.protocol, 'https:');
       // Providing a path of '..' in urlStr removes everything after the second
       // to last '/'
@@ -342,14 +342,14 @@ testSuite({
       // "after" that to be removed - search and hash
       assertEquals(url.search, '');
       assertEquals(url.hash, '');
-      assertEquals('https://google.com/', url.toString());
-      assertEquals('https://google.com/', url.href);
+      assertEquals('https://9oo91e.qjz9zk/', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/', url.href);
     },
 
     testResolvesTwoDotsShortBasePath() {
       const url =
-          resolveWithTestChecks('..', 'https://google.com/maps?hl=de#one');
-      assertEquals(url.hostname, 'google.com');
+          resolveWithTestChecks('..', 'https://9oo91e.qjz9zk/maps?hl=de#one');
+      assertEquals(url.hostname, '9oo91e.qjz9zk');
       assertEquals(url.protocol, 'https:');
       // Providing a path of '..' in urlStr removes everything after the second
       // to last '/'
@@ -358,13 +358,13 @@ testSuite({
       // "after" that to be removed - search and hash
       assertEquals(url.search, '');
       assertEquals(url.hash, '');
-      assertEquals('https://google.com/', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/', url.toString());
     },
 
     testResolvesDot() {
       const url = resolveWithTestChecks(
-          '.', 'https://google.com/maps/search/new?hl=de#one');
-      assertEquals(url.hostname, 'google.com');
+          '.', 'https://9oo91e.qjz9zk/maps/search/new?hl=de#one');
+      assertEquals(url.hostname, '9oo91e.qjz9zk');
       assertEquals(url.protocol, 'https:');
       // Providing a path of '.' in urlStr removes everything after the last '/'
       assertEquals(url.pathname, '/maps/search/');
@@ -372,13 +372,13 @@ testSuite({
       // "after" that to be removed - search and hash
       assertEquals(url.search, '');
       assertEquals(url.hash, '');
-      assertEquals('https://google.com/maps/search/', url.toString());
-      assertEquals('https://google.com/maps/search/', url.href);
+      assertEquals('https://9oo91e.qjz9zk/maps/search/', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/maps/search/', url.href);
     },
 
     testResolvesDotNoBasePath() {
-      const url = resolveWithTestChecks('.', 'https://google.com?hl=de#one');
-      assertEquals(url.hostname, 'google.com');
+      const url = resolveWithTestChecks('.', 'https://9oo91e.qjz9zk?hl=de#one');
+      assertEquals(url.hostname, '9oo91e.qjz9zk');
       assertEquals(url.protocol, 'https:');
       // Providing a path of '.' in urlStr removes everything after the last '/'
       assertEquals(url.pathname, '/');
@@ -386,14 +386,14 @@ testSuite({
       // "after" that to be removed - search and hash
       assertEquals(url.search, '');
       assertEquals(url.hash, '');
-      assertEquals('https://google.com/', url.toString());
-      assertEquals('https://google.com/', url.href);
+      assertEquals('https://9oo91e.qjz9zk/', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/', url.href);
     },
 
     testResolvesDotShortBasePath() {
       const url =
-          resolveWithTestChecks('.', 'https://google.com/maps?hl=de#one');
-      assertEquals(url.hostname, 'google.com');
+          resolveWithTestChecks('.', 'https://9oo91e.qjz9zk/maps?hl=de#one');
+      assertEquals(url.hostname, '9oo91e.qjz9zk');
       assertEquals(url.protocol, 'https:');
       // Providing a path of '.' in urlStr removes everything after the last '/'
       assertEquals(url.pathname, '/');
@@ -401,29 +401,29 @@ testSuite({
       // "after" that to be removed - search and hash
       assertEquals(url.search, '');
       assertEquals(url.hash, '');
-      assertEquals('https://google.com/', url.toString());
-      assertEquals('https://google.com/', url.href);
+      assertEquals('https://9oo91e.qjz9zk/', url.toString());
+      assertEquals('https://9oo91e.qjz9zk/', url.href);
     },
 
     testResolvesEmptyString() {
       const url = resolveWithTestChecks(
-          '', 'https://google.com/maps/search/new?hl=de#one');
-      assertEquals(url.hostname, 'google.com');
+          '', 'https://9oo91e.qjz9zk/maps/search/new?hl=de#one');
+      assertEquals(url.hostname, '9oo91e.qjz9zk');
       assertEquals(url.protocol, 'https:');
 
       if (!userAgent.isEdge()) {
         assertEquals(url.pathname, '/maps/search/new');
         assertEquals(url.search, '?hl=de');
         assertEquals(
-            'https://google.com/maps/search/new?hl=de', url.toString());
-        assertEquals('https://google.com/maps/search/new?hl=de', url.href);
+            'https://9oo91e.qjz9zk/maps/search/new?hl=de', url.toString());
+        assertEquals('https://9oo91e.qjz9zk/maps/search/new?hl=de', url.href);
       } else {
         // Edge is weird here and instead follows the same conventions for '.'
         // it removes one chunk of path and every part after it.
         assertEquals(url.pathname, '/maps/search/');
         assertEquals(url.search, '');
-        assertEquals('https://google.com/maps/search/', url.toString());
-        assertEquals('https://google.com/maps/search/', url.href);
+        assertEquals('https://9oo91e.qjz9zk/maps/search/', url.toString());
+        assertEquals('https://9oo91e.qjz9zk/maps/search/', url.href);
       }
       assertEquals(url.hash, '');
     },
@@ -431,14 +431,14 @@ testSuite({
     testErrorsOnInvalidBaseURL() {
       assertThrows(() => {
         resolveWithTestChecks(
-            'https://docs.google.com/path?q=query#fragmento', 'abc');
+            'https://docs.9oo91e.qjz9zk/path?q=query#fragmento', 'abc');
       });
       assertThrows(() => {
         resolveWithTestChecks('/path?q=query#fragmento', 'abc');
       });
       assertThrows(() => {
         resolveWithTestChecks(
-            'https://docs.google.com/path?q=query#fragmento', 'https://');
+            'https://docs.9oo91e.qjz9zk/path?q=query#fragmento', 'https://');
       });
     },
 
@@ -452,7 +452,7 @@ testSuite({
   testGetSearchParams: {
     testGetOne() {
       const url =
-          resolveWithTestChecks('https://google.com?a=b&b=c&b=d&d=f&f=g&g&h=');
+          resolveWithTestChecks('https://9oo91e.qjz9zk?a=b&b=c&b=d&d=f&f=g&g&h=');
       const sp = getSearchParams(url);
       // Get should return the only value if the key is specified once.
       assertEquals('b', sp.get('a'));
@@ -468,7 +468,7 @@ testSuite({
 
     testGetAll() {
       const url =
-          resolveWithTestChecks('https://google.com?a=b&b=c&b=d&d=f&f=g&g&h=');
+          resolveWithTestChecks('https://9oo91e.qjz9zk?a=b&b=c&b=d&d=f&f=g&g&h=');
       const sp = getSearchParams(url);
       assertArrayEquals(['b'], sp.getAll('a'));
       assertArrayEquals(['c', 'd'], sp.getAll('b'));
@@ -481,7 +481,7 @@ testSuite({
 
     testHas() {
       const url =
-          resolveWithTestChecks('https://google.com?a=b&b=c&b=d&d=f&f=g&g&h=');
+          resolveWithTestChecks('https://9oo91e.qjz9zk?a=b&b=c&b=d&d=f&f=g&g&h=');
       const sp = getSearchParams(url);
       assertEquals(true, sp.has('a'));
       assertEquals(true, sp.has('b'));
@@ -492,7 +492,7 @@ testSuite({
 
     testGetUrlDecode() {
       const url = resolveWithTestChecks(
-          'https://google.com?key1=value%201&key2=value%40%21%242&key3=value%253&%26=%26&value4=%5C');
+          'https://9oo91e.qjz9zk?key1=value%201&key2=value%40%21%242&key3=value%253&%26=%26&value4=%5C');
       const sp = getSearchParams(url);
       // Get should return the only value if the key is specified once.
       assertEquals('value 1', sp.get('key1'));
@@ -506,7 +506,7 @@ testSuite({
 
     testToString() {
       const url = resolveWithTestChecks(
-          'https://google.com?key1=value%201&key2=value%40%21%242&key3=value%253&%26=%26');
+          'https://9oo91e.qjz9zk?key1=value%201&key2=value%40%21%242&key3=value%253&%26=%26');
       const sp = getSearchParams(url);
       assertEquals(
           'key1=value+1&key2=value%40%21%242&key3=value%253&%26=%26',
@@ -515,7 +515,7 @@ testSuite({
 
     testFormEncoding() {
       const url = resolveWithTestChecks(
-          'https://google.com?key1=%3A%2F%3F%23%5B%5D%40%21%24%26%27%28%29*%2B%2C%3B%3D%25%5C%7E+');
+          'https://9oo91e.qjz9zk?key1=%3A%2F%3F%23%5B%5D%40%21%24%26%27%28%29*%2B%2C%3B%3D%25%5C%7E+');
       const sp = getSearchParams(url);
       assertEquals(':/?#[]@!$&\'()*+,;=%\\~ ', sp.get('key1'));
       assertEquals(
@@ -535,9 +535,9 @@ testSuite({
 
   testResolveRelativeURL: {
     testResolves() {
-      setUrlBaseForTesting('https://google.com/#one');
+      setUrlBaseForTesting('https://9oo91e.qjz9zk/#one');
       const url = resolveRelativeUrl('/search');
-      assertEquals(url.hostname, 'google.com');
+      assertEquals(url.hostname, '9oo91e.qjz9zk');
       assertEquals(url.protocol, 'https:');
       assertEquals(url.pathname, '/search');
       assertEquals(url.search, '');
@@ -548,7 +548,7 @@ testSuite({
   testParseUserInfo: {
     testWithUsername() {
       const urlStr =
-          'http://testuser@www.google.com:8080/path?q=query#fragmento';
+          'http://testuser@www.9oo91e.qjz9zk:8080/path?q=query#fragmento';
       if (userAgent.isIE() || userAgent.isEdge()) {
         assertThrows(() => {
           resolveWithTestChecks(urlStr);
@@ -559,7 +559,7 @@ testSuite({
       assertEquals('http:', url.protocol);
       assertEquals('testuser', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
@@ -568,7 +568,7 @@ testSuite({
 
     testWithUsernameAndPassword() {
       const urlStr =
-          'http://testuser:passwd@www.google.com:8080/path?q=query#fragmento';
+          'http://testuser:passwd@www.9oo91e.qjz9zk:8080/path?q=query#fragmento';
       if (userAgent.isIE() || userAgent.isEdge()) {
         assertThrows(() => {
           resolveWithTestChecks(urlStr);
@@ -579,7 +579,7 @@ testSuite({
       assertEquals('http:', url.protocol);
       assertEquals('testuser', url.username);
       assertEquals('passwd', url.password);
-      assertEquals('www.google.com', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
@@ -588,7 +588,7 @@ testSuite({
 
     testWithPassword() {
       const urlStr =
-          'http://:passwd@www.google.com:8080/path?q=query#fragmento';
+          'http://:passwd@www.9oo91e.qjz9zk:8080/path?q=query#fragmento';
       if ((userAgent.isFirefox() && !userAgent.isVersionOrHigher('64')) ||
           userAgent.isIE() || userAgent.isEdge()) {
         assertThrows(() => {
@@ -600,7 +600,7 @@ testSuite({
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('passwd', url.password);
-      assertEquals('www.google.com', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
@@ -609,7 +609,7 @@ testSuite({
 
     testWithUsernameHasAtSymbol() {
       const urlStr =
-          'http://testuser@@www.google.com:8080/path?q=query#fragmento';
+          'http://testuser@@www.9oo91e.qjz9zk:8080/path?q=query#fragmento';
       if (userAgent.isIE() || userAgent.isEdge()) {
         assertThrows(() => {
           resolveWithTestChecks(urlStr);
@@ -620,7 +620,7 @@ testSuite({
       assertEquals('http:', url.protocol);
       assertEquals('testuser%40', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
@@ -632,7 +632,7 @@ testSuite({
     testFromJustParts() {
       const url = createUrl({
         protocol: 'http:',
-        hostname: 'www.google.com',
+        hostname: 'www.9oo91e.qjz9zk',
         port: '8080',
         pathname: '/path',
         search: '?q=query',
@@ -641,9 +641,9 @@ testSuite({
       assertEquals('http:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com:8080', url.host);
-      assertEquals('http://www.google.com:8080', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk:8080', url.host);
+      assertEquals('http://www.9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
@@ -657,13 +657,13 @@ testSuite({
             port: '5000',
           },
           resolveWithTestChecks(
-              'http://www.google.com:8080/path?q=query#fragmento'));
+              'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento'));
       assertEquals('https:', url.protocol);
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com:5000', url.host);
-      assertEquals('https://www.google.com:5000', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk:5000', url.host);
+      assertEquals('https://www.9oo91e.qjz9zk:5000', url.origin);
       assertEquals('5000', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?q=query', url.search);
@@ -675,14 +675,14 @@ testSuite({
         protocol: 'https:',
         username: 'testuser',
         password: 'passwd',
-        hostname: 'docs.google.com',
+        hostname: 'docs.9oo91e.qjz9zk',
         port: '5000',
         pathname: '/newpathname',
         search: '?a=b&b=c',
         hash: '#newhash',
       };
       const base = resolveWithTestChecks(
-          'https://www.google.com:8080/path?q=query#fragmento');
+          'https://www.9oo91e.qjz9zk:8080/path?q=query#fragmento');
       if (userAgent.isIE() || userAgent.isEdge()) {
         // IE and Edge don't support userinfo in URLs.
         assertThrows(() => {
@@ -694,9 +694,9 @@ testSuite({
       assertEquals('https:', url.protocol);
       assertEquals('testuser', url.username);
       assertEquals('passwd', url.password);
-      assertEquals('docs.google.com', url.hostname);
-      assertEquals('docs.google.com:5000', url.host);
-      assertEquals('https://docs.google.com:5000', url.origin);
+      assertEquals('docs.9oo91e.qjz9zk', url.hostname);
+      assertEquals('docs.9oo91e.qjz9zk:5000', url.host);
+      assertEquals('https://docs.9oo91e.qjz9zk:5000', url.origin);
       assertEquals('5000', url.port);
       assertEquals('/newpathname', url.pathname);
       assertEquals('?a=b&b=c', url.search);
@@ -708,21 +708,21 @@ testSuite({
       const url = createUrl(
           {
             protocol: 'https:',
-            hostname: 'docs.google.com',
+            hostname: 'docs.9oo91e.qjz9zk',
             port: '5000',
             pathname: '/newpathname',
             search: '?a=b&b=c',
             hash: '#newhash',
           },
           resolveWithTestChecks(
-              'http://www.google.com:8080/path?q=query#fragmento'));
+              'http://www.9oo91e.qjz9zk:8080/path?q=query#fragmento'));
       assertEquals('https:', url.protocol);
 
       assertEquals('', url.username);
       assertEquals('', url.password);
-      assertEquals('docs.google.com', url.hostname);
-      assertEquals('docs.google.com:5000', url.host);
-      assertEquals('https://docs.google.com:5000', url.origin);
+      assertEquals('docs.9oo91e.qjz9zk', url.hostname);
+      assertEquals('docs.9oo91e.qjz9zk:5000', url.host);
+      assertEquals('https://docs.9oo91e.qjz9zk:5000', url.origin);
       assertEquals('5000', url.port);
       assertEquals('/newpathname', url.pathname);
       assertEquals('?a=b&b=c', url.search);
@@ -736,11 +736,11 @@ testSuite({
             searchParams: newSearchParams,
           },
           resolveWithTestChecks(
-              'https://www.google.com:8080/path?q=query#fragmento'));
+              'https://www.9oo91e.qjz9zk:8080/path?q=query#fragmento'));
       assertEquals('https:', url.protocol);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com:8080', url.host);
-      assertEquals('https://www.google.com:8080', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk:8080', url.host);
+      assertEquals('https://www.9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?a=b&b=c', url.search);
@@ -753,11 +753,11 @@ testSuite({
             search: '?a=b&b=c',
           },
           resolveWithTestChecks(
-              'https://www.google.com:8080/path?q=query#fragmento'));
+              'https://www.9oo91e.qjz9zk:8080/path?q=query#fragmento'));
       assertEquals('https:', url.protocol);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com:8080', url.host);
-      assertEquals('https://www.google.com:8080', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk:8080', url.host);
+      assertEquals('https://www.9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?a=b&b=c', url.search);
@@ -765,7 +765,7 @@ testSuite({
     },
 
     testThrowsWithBothSearchAndSearchParams() {
-      const base = resolveWithTestChecks('https://www.google.com');
+      const base = resolveWithTestChecks('https://www.9oo91e.qjz9zk');
       assertThrows(() => {
         createUrl(
             {
@@ -777,7 +777,7 @@ testSuite({
     },
 
     testThrowsOnPortWithLeadingColon() {
-      const base = resolveWithTestChecks('https://www.google.com');
+      const base = resolveWithTestChecks('https://www.9oo91e.qjz9zk');
       assertThrows(() => {
         createUrl(
             {
@@ -789,7 +789,7 @@ testSuite({
 
     testOptionalLeadingCharsForSearchAndHash() {
       const base = resolveWithTestChecks(
-          'https://www.google.com:8080/path?q=query#fragmento');
+          'https://www.9oo91e.qjz9zk:8080/path?q=query#fragmento');
       const url = createUrl(
           {
             search: 'a=b&b=c',
@@ -797,9 +797,9 @@ testSuite({
           },
           base);
       assertEquals('https:', url.protocol);
-      assertEquals('www.google.com', url.hostname);
-      assertEquals('www.google.com:8080', url.host);
-      assertEquals('https://www.google.com:8080', url.origin);
+      assertEquals('www.9oo91e.qjz9zk', url.hostname);
+      assertEquals('www.9oo91e.qjz9zk:8080', url.host);
+      assertEquals('https://www.9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?a=b&b=c', url.search);
@@ -828,10 +828,10 @@ testSuite({
     },
 
     testParsesWsUrl() {
-      const url = resolveWithTestChecks('ws://google.com:8080/path?with=query');
+      const url = resolveWithTestChecks('ws://9oo91e.qjz9zk:8080/path?with=query');
       assertEquals('ws:', url.protocol);
-      assertEquals('google.com', url.hostname);
-      assertEquals('ws://google.com:8080', url.origin);
+      assertEquals('9oo91e.qjz9zk', url.hostname);
+      assertEquals('ws://9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?with=query', url.search);
@@ -840,10 +840,10 @@ testSuite({
 
     testParsesWssUrl() {
       const url =
-          resolveWithTestChecks('wss://google.com:8080/path?with=query');
+          resolveWithTestChecks('wss://9oo91e.qjz9zk:8080/path?with=query');
       assertEquals('wss:', url.protocol);
-      assertEquals('google.com', url.hostname);
-      assertEquals('wss://google.com:8080', url.origin);
+      assertEquals('9oo91e.qjz9zk', url.hostname);
+      assertEquals('wss://9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?with=query', url.search);
@@ -852,10 +852,10 @@ testSuite({
 
     testParsesFtpUrl() {
       const url =
-          resolveWithTestChecks('ftp://google.com:8080/path?with=query');
+          resolveWithTestChecks('ftp://9oo91e.qjz9zk:8080/path?with=query');
       assertEquals('ftp:', url.protocol);
-      assertEquals('google.com', url.hostname);
-      assertEquals('ftp://google.com:8080', url.origin);
+      assertEquals('9oo91e.qjz9zk', url.hostname);
+      assertEquals('ftp://9oo91e.qjz9zk:8080', url.origin);
       assertEquals('8080', url.port);
       assertEquals('/path', url.pathname);
       assertEquals('?with=query', url.search);

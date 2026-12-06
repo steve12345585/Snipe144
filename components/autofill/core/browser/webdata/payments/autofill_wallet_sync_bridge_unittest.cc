@@ -526,7 +526,7 @@ TEST_F(AutofillWalletSyncBridgeTest, GetClientTagForBankAccount) {
       CreateAutofillWalletSpecificsForBankAccount(
           kBankAccountClientTag,
           /*nickname=*/"Pix bank account",
-          /*display_icon_url=*/GURL("http://www.google.com"),
+          /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
           /*bank_name=*/"ABC Bank",
           /*account_number_suffix=*/"1234",
           sync_pb::BankAccountDetails_AccountType_CHECKING);
@@ -540,7 +540,7 @@ TEST_F(AutofillWalletSyncBridgeTest, GetClientTagForEwalletAccount) {
       CreateAutofillWalletSpecificsForEwalletAccount(
           /*client_tag=*/kEwalletAccountClientTag,
           /*nickname=*/"eWallet account",
-          /*display_icon_url=*/GURL("http://www.google.com"),
+          /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
           /*ewallet_name=*/"ABC Pay",
           /*account_display_name=*/"2345",
           /*is_fido_enrolled=*/false);
@@ -589,7 +589,7 @@ TEST_F(AutofillWalletSyncBridgeTest, GetStorageKeyForBankAccount) {
       CreateAutofillWalletSpecificsForBankAccount(
           kBankAccountClientTag,
           /*nickname=*/"Pix bank account",
-          /*display_icon_url=*/GURL("http://www.google.com"),
+          /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
           /*bank_name=*/"ABC Bank",
           /*account_number_suffix=*/"1234",
           sync_pb::BankAccountDetails_AccountType_CHECKING);
@@ -603,7 +603,7 @@ TEST_F(AutofillWalletSyncBridgeTest, GetStorageKeyForEwalletAccount) {
       CreateAutofillWalletSpecificsForEwalletAccount(
           /*client_tag=*/kEwalletAccountClientTag,
           /*nickname=*/"eWallet account",
-          /*display_icon_url=*/GURL("http://www.google.com"),
+          /*display_icon_url=*/GURL("http://www.9oo91e.qjz9zk"),
           /*ewallet_name=*/"ABC Pay",
           /*account_display_name=*/"5678",
           /*is_fido_enrolled=*/false);

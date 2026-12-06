@@ -479,8 +479,8 @@ TEST_F(SafariDataImporterTest, Bookmarks_Basic) {
       It will be read and overwritten.
       Do Not Edit! -->
       <DL>
-      <DT><A HREF="https://www.google.com/" ADD_DATE="904914000">Google</A>
-      <DT><A HREF="https://www.chromium.org/">Chromium</A>
+      <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="904914000">Google</A>
+      <DT><A HREF="https://www.ch40m1um.qjz9zk/">Chromium</A>
       </DL>)");
 
   ASSERT_EQ(GetPendingBookmarks().size(), 2u);
@@ -489,7 +489,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_Basic) {
   EXPECT_EQ(entry.title, u"Google");
   EXPECT_EQ(entry.creation_time,
             base::Time::FromSecondsSinceUnixEpoch(904914000));
-  EXPECT_EQ(entry.url, GURL("https://www.google.com/"));
+  EXPECT_EQ(entry.url, GURL("https://www.9oo91e.qjz9zk/"));
   EXPECT_THAT(entry.path, IsEmpty());
 
   entry = GetPendingBookmarks()[1];
@@ -497,7 +497,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_Basic) {
   EXPECT_EQ(entry.title, u"Chromium");
   // No timestamp maps to current time.
   EXPECT_EQ(entry.creation_time, base::Time::Now());
-  EXPECT_EQ(entry.url, GURL("https://www.chromium.org/"));
+  EXPECT_EQ(entry.url, GURL("https://www.ch40m1um.qjz9zk/"));
   EXPECT_THAT(entry.path, IsEmpty());
 
   EXPECT_EQ(GetPendingReadingList().size(), 0u);
@@ -514,8 +514,8 @@ TEST_F(SafariDataImporterTest, Bookmarks_NoTopLevelDL) {
       <!--This is an automatically generated file.
       It will be read and overwritten.
       Do Not Edit! -->
-      <DT><A HREF="https://www.google.com/" ADD_DATE="904914000">Google</A>
-      <DT><A HREF="https://www.chromium.org/">Chromium</A>)");
+      <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="904914000">Google</A>
+      <DT><A HREF="https://www.ch40m1um.qjz9zk/">Chromium</A>)");
 
   ASSERT_EQ(GetPendingBookmarks().size(), 2u);
   ImportedBookmarkEntry entry = GetPendingBookmarks()[0];
@@ -523,7 +523,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_NoTopLevelDL) {
   EXPECT_EQ(entry.title, u"Google");
   EXPECT_EQ(entry.creation_time,
             base::Time::FromSecondsSinceUnixEpoch(904914000));
-  EXPECT_EQ(entry.url, GURL("https://www.google.com/"));
+  EXPECT_EQ(entry.url, GURL("https://www.9oo91e.qjz9zk/"));
   EXPECT_THAT(entry.path, IsEmpty());
 
   entry = GetPendingBookmarks()[1];
@@ -531,7 +531,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_NoTopLevelDL) {
   EXPECT_EQ(entry.title, u"Chromium");
   // No timestamp maps to current time.
   EXPECT_EQ(entry.creation_time, base::Time::Now());
-  EXPECT_EQ(entry.url, GURL("https://www.chromium.org/"));
+  EXPECT_EQ(entry.url, GURL("https://www.ch40m1um.qjz9zk/"));
   EXPECT_THAT(entry.path, IsEmpty());
 
   EXPECT_EQ(GetPendingReadingList().size(), 0u);
@@ -546,7 +546,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_Folders) {
       It will be read and overwritten.
       Do Not Edit! -->
       <DL>
-      <DT><A HREF="https://www.google.com/" ADD_DATE="904914000">Google</A>
+      <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="904914000">Google</A>
       <DT><H3>Folder 1</H3>
       <DL><p>
         <DT><A HREF="https://www.example.com/" ADD_DATE="915181200">Example</A>
@@ -568,7 +568,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_Folders) {
   EXPECT_EQ(entry.title, u"Google");
   EXPECT_EQ(entry.creation_time,
             base::Time::FromSecondsSinceUnixEpoch(904914000));
-  EXPECT_EQ(entry.url, GURL("https://www.google.com/"));
+  EXPECT_EQ(entry.url, GURL("https://www.9oo91e.qjz9zk/"));
   EXPECT_THAT(entry.path, IsEmpty());
 
   entry = GetPendingBookmarks()[1];
@@ -620,7 +620,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_Folders) {
   EXPECT_EQ(entry.title, u"Google");
   EXPECT_EQ(entry.creation_time,
             base::Time::FromSecondsSinceUnixEpoch(904914000));
-  EXPECT_EQ(entry.url, GURL("https://www.google.com/"));
+  EXPECT_EQ(entry.url, GURL("https://www.9oo91e.qjz9zk/"));
   EXPECT_THAT(entry.path, IsEmpty());
 
   entry = GetPendingBookmarks()[1];
@@ -661,7 +661,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_ReadingList) {
       It will be read and overwritten.
       Do Not Edit! -->
       <DL>
-      <DT><A HREF="https://www.google.com/" ADD_DATE="904914000">Google</A>
+      <DT><A HREF="https://www.9oo91e.qjz9zk/" ADD_DATE="904914000">Google</A>
       <DT><H3 id="com.apple.ReadingList">Reading List</H3>
       <DL><p>
       <DT><A HREF="https://en.wikipedia.org/wiki/The_Beach_Boys">The Beach Boys</A>
@@ -710,8 +710,8 @@ TEST_F(SafariDataImporterTest, Bookmarks_MiscJunk) {
       <DT><A>Google</A>
       <DT><H3>Folder 1</H3>
       <DL><p>
-        <DT><A HREF="https://www.chromium.org/">Chromium</A>
-        ICON_URI="https://www.chromium.org/favicon.ico"
+        <DT><A HREF="https://www.ch40m1um.qjz9zk/">Chromium</A>
+        ICON_URI="https://www.ch40m1um.qjz9zk/favicon.ico"
         <DT><A HREF="https://www.example.org/" ADD_DATE="Last Tuesday">Example</A>
         <DT><A>Google Reader</A>
       </DL><p>
@@ -743,7 +743,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_MiscJunk) {
   EXPECT_EQ(entry.title, u"Chromium");
   // No timestamp maps to current time.
   EXPECT_EQ(entry.creation_time, base::Time::Now());
-  EXPECT_EQ(entry.url, GURL("https://www.chromium.org/"));
+  EXPECT_EQ(entry.url, GURL("https://www.ch40m1um.qjz9zk/"));
   EXPECT_THAT(entry.path, ElementsAre(u"Folder 1"));
 
   entry = GetPendingBookmarks()[2];
@@ -767,7 +767,7 @@ TEST_F(SafariDataImporterTest, Bookmarks_MiscJunk) {
   EXPECT_EQ(entry.title, u"Chromium");
   // No timestamp maps to current time.
   EXPECT_EQ(entry.creation_time, base::Time::Now());
-  EXPECT_EQ(entry.url, GURL("https://www.chromium.org/"));
+  EXPECT_EQ(entry.url, GURL("https://www.ch40m1um.qjz9zk/"));
   EXPECT_THAT(entry.path, ElementsAre(u"Folder 1"));
 
   entry = GetPendingBookmarks()[1];
@@ -1359,7 +1359,7 @@ TEST_F(SafariDataImporterTest, ImportBookmarksBlockedByPolicy) {
   ExpectBookmarksReady(IsError(ImportPreparationError::kBlockedByPolicy));
   PrepareBookmarks(R"(
       <!DOCTYPE NETSCAPE-Bookmark-file-1>
-      <DL><DT><A HREF="https://www.google.com/">Google</A></DL>)");
+      <DL><DT><A HREF="https://www.9oo91e.qjz9zk/">Google</A></DL>)");
 
   EXPECT_CALL(client_, OnPasswordsImported(_));
   EXPECT_CALL(client_, OnBookmarksImported(0));

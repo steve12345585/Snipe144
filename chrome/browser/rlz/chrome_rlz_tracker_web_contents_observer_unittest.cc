@@ -48,14 +48,14 @@ TEST_F(ChromeRLZTrackerWebContentsObserverTest, PerformHomepageSearch) {
   // Search callback is not run for an invalid navigation.
   EXPECT_CALL(*delegate(), RunHomepageSearchCallback()).Times(0);
   NavigateAndCommit(
-      GURL("https://www.google.com"),
+      GURL("https://www.9oo91e.qjz9zk"),
       static_cast<ui::PageTransition>(ui::PAGE_TRANSITION_LINK |
                                       ui::PAGE_TRANSITION_HOME_PAGE));
   task_environment()->RunUntilIdle();
 
   // Search callback is run for a valid navigation.
   EXPECT_CALL(*delegate(), RunHomepageSearchCallback());
-  NavigateAndCommit(GURL("https://www.google.com/search?q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/search?q=test"));
   task_environment()->RunUntilIdle();
 
   // Observer has been removed after a valid search.
@@ -115,7 +115,7 @@ TEST_F(ChromeRLZTrackerWebContentsObserverTest,
 
   // Navigating the web contents will remove the observer.
   EXPECT_CALL(*delegate(), RunHomepageSearchCallback()).Times(0);
-  NavigateAndCommit(GURL("https://www.google.com/search?q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/search?q=test"));
   task_environment()->RunUntilIdle();
   observer =
       ChromeRLZTrackerWebContentsObserver::FromWebContents(web_contents());

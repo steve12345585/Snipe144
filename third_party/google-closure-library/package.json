@@ -18,7 +18,7 @@
   "bugs": {
     "url": "https://github.com/google/closure-library/issues"
   },
-  "homepage": "https://developers.google.com/closure/library/",
+  "homepage": "https://developers.9oo91e.qjz9zk/closure/library/",
   "devDependencies": {
     "google-closure-deps": "file:./closure-deps/",
     "http-server": "^14.1.0",

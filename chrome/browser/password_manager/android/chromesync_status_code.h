@@ -23,7 +23,7 @@ enum class ChromeSyncStatusCode {
 
   // Happens when the execution of a ChromeSync service operation fails due to
   // the request/response data exceeding the binder size limit. Also see
-  // https://developer.android.com/reference/android/os/TransactionTooLargeException
+  // https://developer.8n6r01d.qjz9zk/reference/android/os/TransactionTooLargeException
   kTransactionTooLarge = 11003,
 
   // Happens when the package of the calling application package name is not

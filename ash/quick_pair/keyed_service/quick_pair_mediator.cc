@@ -228,7 +228,7 @@ void Mediator::OnDeviceFound(scoped_refptr<Device> device) {
   // Because we expect advertisements to be emitted 100ms for discoverable
   // advertisements and 250ms for not discoverable advertisements according to
   // the Fast Pair spec
-  // (https://developers.google.com/nearby/fast-pair/specifications/service/provider#advertising_interval_when_discoverable),
+  // (https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/service/provider#advertising_interval_when_discoverable),
   // this means we expect the Mediator’s `OnDeviceFound` event to be triggered
   // frequently for the same device.
   if (IsDeviceBlockedForDiscoveryNotifications(device)) {

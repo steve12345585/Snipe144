@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Cookie histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,7 +24,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.AndroidOTRRestore" enum="BooleanEnabled"
     expires_after="2026-09-22">
-  <owner>arichiv@google.com</owner>
+  <owner>arichiv@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Emits when a cookie restore is attempted by Android Incognito Mode session
@@ -39,7 +39,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.AvgCookieJarSizePerKey2" units="bytes"
     expires_after="2026-03-01">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the average sum of the sizes of the name and value of
@@ -49,7 +49,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ClockSkew.ExpiredWithoutSkew" enum="Boolean"
     expires_after="2026-03-31">
-  <owner>kyraseevers@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     For each cookie expiry, logs true if the cookie would have been expired
@@ -61,7 +61,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ClockSkew.{SkewDirection}.Subsampled" units="minutes"
     expires_after="2026-03-31">
-  <owner>kyraseevers@chromium.org</owner>
+  <owner>kyraseevers@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     For each cookie expiry, count the length of the clock skew (current_time -
@@ -101,7 +101,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.CommitProblem" enum="CookieCommitProblem"
     expires_after="2026-05-10">
-  <owner>morlovich@chromium.org</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when a problem occurs trying to commit changes to the cookie store
     back to disk, in the SQLite store.
@@ -110,7 +110,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.CookieJarSize" units="kibibytes"
     expires_after="2026-05-24">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the sum of the sizes of the name and value of all
@@ -120,7 +120,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.CookiePartitionSizeKibibytes" units="kibibytes"
     expires_after="2025-12-28">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the sum of the sizes of the name and value of all
@@ -132,7 +132,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.CookiePrefix.Subsampled" enum="CookiePrefix"
     expires_after="2025-07-13">
-  <owner>estark@chromium.org</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
   <summary>
     Number of times a cookie was set with a name prefixed by
     &quot;__Secure-&quot; or &quot;__Host-&quot; (prefixes reserved by
@@ -145,7 +145,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.CookieSchemeRequestScheme" enum="CookieRequestScheme"
     expires_after="2026-05-24">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The scheme a cookie was set by and the scheme of the request that the cookie
@@ -156,7 +156,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.CookieSourceSchemeName.Subsampled"
     enum="CookieSourceSchemeName" expires_after="2026-03-26">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     For each cookie added to the store, record the source URL's scheme. Schemes
@@ -169,7 +169,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.CorruptMetaTableRecovered" enum="Boolean"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This metric records whether the DB could be reinitialized after corruption.
@@ -182,7 +182,7 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Cookie.Count2" units="units" expires_after="2026-05-03">
-  <owner>morlovich@chromium.org</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Number of cookies in the store (recorded every 10 minutes of active browsing
@@ -193,7 +193,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Cookie.CrossSiteRedirectDowngradeChangesInclusion2.{AccessType}"
     enum="CookieSameSite2" expires_after="2026-01-11">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The SameSite attribute of a cookie whose inclusion is changed by considering
@@ -214,7 +214,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.CrossSiteRedirectType.{AccessType}.Subsampled"
     enum="ContextRedirectTypeBug1221316" expires_after="2025-08-10">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The type of redirects a cookie experienced before ultimately being accessed.
@@ -236,7 +236,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.DaysSinceRefreshForRetrieval" units="days"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Number of days since a cookie was updated, collected when cookies are loaded
@@ -247,7 +247,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.DomainHasNonASCII" enum="Boolean"
     expires_after="2024-11-17">
-  <owner>johannhof@chromium.org</owner>
+  <owner>johannhof@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Whether a site tried to set a cookie with a Domain attribute that has at
@@ -261,7 +261,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.DomainSet.Subsampled" enum="Boolean"
     expires_after="2026-02-09">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Was a cookie set with a Domain attribute.
@@ -275,7 +275,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.DoubleUnderscorePrefixedName.Subsampled" enum="Boolean"
     expires_after="2025-12-13">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Records if a cookie has a double underscore prefixed name, excluding the
@@ -291,7 +291,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.EncryptedAndPlaintextValues" enum="Boolean"
     expires_after="2026-04-05">
-  <owner>wfh@chromium.org</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Records whether or not an entry in the cookie database has both encrypted
@@ -304,7 +304,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ErrorInitializeDB" enum="SqliteLoggedResultCode"
     expires_after="2026-05-03">
-  <owner>wfh@chromium.org</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The exact database error encountered if initializing the cookies database
@@ -317,8 +317,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.Experimental.CookiesAllowedForUrlsUsage"
     enum="CookiesAllowedForUrlsUsage" expires_after="2026-02-09">
-  <owner>dylancutler@google.com</owner>
-  <owner>sandormajor@chromium.org</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
+  <owner>sandormajor@ch40m1um.qjz9zk</owner>
   <summary>
     Records what types of rules are present in the CookiesAllowedForUrls policy.
     This policy supports content settings that only apply to the cookie's site,
@@ -330,8 +330,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ExpirationDurationMinutesNonSecure.Subsampled2"
     units="minutes" expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
-  <owner>kaustubhag@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>kaustubhag@ch40m1um.qjz9zk</owner>
   <summary>
     Number of minutes until non-Secure cookie expires when set.
 
@@ -346,8 +346,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ExpirationDurationMinutesSecure.Subsampled2"
     units="minutes" expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
-  <owner>kaustubhag@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>kaustubhag@ch40m1um.qjz9zk</owner>
   <summary>
     Number of minutes until Secure cookie expires when set.
 
@@ -362,8 +362,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.FirstPartySets.ComponentSetsNonfatalErrors"
     units="sets" expires_after="2026-06-08">
-  <owner>cfredric@chromium.org</owner>
-  <owner>chrome-first-party-sets@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
+  <owner>chrome-first-party-sets@ch40m1um.qjz9zk</owner>
   <summary>
     This histogram keeps count of how many First-Party Sets are not successfully
     parsed while initializing the First-Party Sets component, but do not cause a
@@ -381,8 +381,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.FirstPartySets.ComponentSetsParsedSuccessfully"
     units="sets" expires_after="2026-06-08">
-  <owner>cfredric@chromium.org</owner>
-  <owner>chrome-first-party-sets@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
+  <owner>chrome-first-party-sets@ch40m1um.qjz9zk</owner>
   <summary>
     This histogram keeps count of how many First-Party Sets are successfully
     parsed while initializing the First-Party Sets component.
@@ -399,8 +399,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.FirstPartySets.EnqueueingDelay.{QueryType}" units="ms"
     expires_after="2026-08-04">
-  <owner>cfredric@chromium.org</owner>
-  <owner>kaustubhag@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
+  <owner>kaustubhag@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time an asynchronous {QueryType} query was delayed before it
     was answered.
@@ -417,8 +417,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.FirstPartySets.InitializationDuration.{Landmark}2"
     units="ms" expires_after="2026-04-20">
-  <owner>cfredric@chromium.org</owner>
-  <owner>kaustubhag@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
+  <owner>kaustubhag@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time taken until {Landmark} during First-Party Sets
     initialization. Each sample is measured starting from the moment the
@@ -439,8 +439,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.FirstPartySets.ProcessedEntireComponent"
     enum="BooleanSuccess" expires_after="2026-06-08">
-  <owner>cfredric@chromium.org</owner>
-  <owner>chrome-first-party-sets@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
+  <owner>chrome-first-party-sets@ch40m1um.qjz9zk</owner>
   <summary>
     This histogram tracks whether the First-Party Sets component was able to
     process all sets while starting up, or if it had to abort during the process
@@ -452,8 +452,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.FirstPartySets.{Context}.DelayedQueriesCount"
     units="queries" expires_after="2026-04-13">
-  <owner>cfredric@chromium.org</owner>
-  <owner>kaustubhag@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
+  <owner>kaustubhag@ch40m1um.qjz9zk</owner>
   <summary>
     The number of queries that were delayed (i.e. answered asynchronously
     instead of synchronously).
@@ -469,8 +469,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.FirstPartySets.{Context}.MostDelayedQueryDelta"
     units="ms" expires_after="2026-02-09">
-  <owner>cfredric@chromium.org</owner>
-  <owner>kaustubhag@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
+  <owner>kaustubhag@ch40m1um.qjz9zk</owner>
   <summary>
     The length of time between when the first asynchronous query was received,
     and when asynchronous queries started to be answered.
@@ -490,7 +490,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.FromStorageWithValidLength.{CallSite}.Subsampled"
     enum="BooleanValid" expires_after="2026-05-17">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     If a canonical cookie created via the given caller has a valid name+value
@@ -520,8 +520,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.GetCookieListWithOptions.Duration.Subsampled"
     units="microseconds" expires_after="2026-03-29">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>chrome-catan@google.com</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>chrome-catan@9oo91e.qjz9zk</owner>
   <summary>
     Records the time spent executing CookieMonster::GetCookieListWithOptions,
     plus its callback if the callback is invoked synchronously.
@@ -535,7 +535,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.HasNonASCII.{CookieField}.Subsampled" enum="Boolean"
     expires_after="2025-07-27">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     If a cookie's {CookieField} field contains a non-ASCII character.
@@ -556,7 +556,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.IncludedRequestEffectiveSameSite.Subsampled"
     enum="CookieEffectiveSameSite" expires_after="2026-04-12">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The value of the effective samesite for cookies that will be included in a
@@ -569,7 +569,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.IncludedResponseEffectiveSameSite.Subsampled"
     enum="CookieEffectiveSameSite" expires_after="2025-05-04">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The value of the effective samesite for cookies that will be accepted from a
@@ -582,8 +582,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.IsPartitionedValid.Subsampled" enum="BooleanValid"
     expires_after="2026-03-01">
-  <owner>dylancutler@google.com</owner>
-  <owner>selya@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
+  <owner>selya@9oo91e.qjz9zk</owner>
   <summary>
     If a cookie line contains the Partitioned attribute, this histogram logs
     whether it was used correctly (must have a __Host- prefix and must not have
@@ -597,8 +597,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.IsPersistentWhenSet.Subsampled" enum="Boolean"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
-  <owner>kaustubhag@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>kaustubhag@ch40m1um.qjz9zk</owner>
   <summary>
     Whether a cookie set via CookieMonster::SetCanonicalCookie or
     CookieMonster::SetAllCookies is persistent (true) or session (false).
@@ -610,7 +610,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.LoadProblem" enum="CookieLoadProblem"
     expires_after="2026-04-26">
-  <owner>morlovich@chromium.org</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Recorded when a problem is recorded when loading the persistent cookie
@@ -620,7 +620,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.MaxCookieJarSizePerKey" units="kibibytes"
     expires_after="2026-03-01">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the maximum sum of the sizes of the name and value of
@@ -631,7 +631,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.MaxSameSiteNoneCookiesPerKey" units="units"
     expires_after="2026-05-24">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Maximum number of SameSite=None cookies that belong to a single domain on
@@ -643,7 +643,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.NameOrValueHtab.Subsampled" enum="Boolean"
     expires_after="2025-07-27">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Records whether or not a cookie has internal HTABs in either its name or
@@ -658,8 +658,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Cookie.NumKeys" units="keys" expires_after="2026-04-13">
-  <owner>cfredric@chromium.org</owner>
-  <owner>kaustubhag@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
+  <owner>kaustubhag@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of distinct keys (eTLD+1's) that have any stored cookies
     (which may or may not be expired). Recorded every 10 minutes of active
@@ -669,8 +669,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.OnCookiesAccessed.BatchSize" units="accesses"
     expires_after="2026-05-03">
-  <owner>olivierli@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of cookie access details batches received in
     RenderFrameHostImpl. Recorded every time accesses are reported from the
@@ -680,8 +680,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.OnCookiesAccessed.BatchSize.CookieAccessObserver"
     units="accesses" expires_after="2026-05-03">
-  <owner>kawasin@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>kawasin@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of cookie access details batches received in
     StoragePartitionImpl::ServiceWorkerCookieAccessObserver. Recorded every time
@@ -693,8 +693,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.OnCookiesAccessed.TotalAccesses" units="accesses"
     expires_after="2026-05-03">
-  <owner>olivierli@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of cookie access details received in RenderFrameHostImpl.
     Recorded every time accesses are reported from the network service.
@@ -703,7 +703,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.PartitionCount" units="partitions"
     expires_after="2026-05-24">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the number of cookie jar partitions. This metric is
@@ -715,7 +715,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.Partitioned.AncestorChainBitFeatureEnabled"
     enum="Boolean" expires_after="2025-12-30">
-  <owner>selya@google.com</owner>
+  <owner>selya@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records if the kAncestorChainBitEnabledInPartitionedCookies
@@ -726,7 +726,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.PartitionedCookieCount" units="cookies"
     expires_after="2026-05-24">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the number of cookies in the partitioned cookie jar.
@@ -737,7 +737,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.PartitionedCookieCount.{NonceType}" units="cookies"
     expires_after="2026-03-01">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the number of partitioned cookies whose partition key
@@ -752,7 +752,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.PartitionedCookieJarSizeKibibytes" units="kibibytes"
     expires_after="2026-05-24">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the size of the names and values of all cookies in
@@ -763,7 +763,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.PartitionedCookieJarSizeKibibytes.{NonceType}"
     units="kibibytes" expires_after="2026-05-24">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the size of the names and values of all cookies in
@@ -779,7 +779,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.PartitionedCookiesInRequest" units="cookies"
     expires_after="2026-05-24">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records the number of partitioned cookies in requests. Only
@@ -789,7 +789,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.PerFirstPartySetCount" units="cookies"
     expires_after="2026-04-27">
-  <owner>cfredric@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records, for each (nontrivial) First-Party Set, the number of
@@ -800,7 +800,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.Port.OmniboxURLNavigation.Localhost"
     enum="InterestingCookiePorts" expires_after="2026-03-28">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The port of the destination for a URL omnibox navigation when the
@@ -808,7 +808,7 @@ chromium-metrics-reviews@google.com.
     Also does not take into account any redirects that destination URL may do
     before finally serving a page. In other words, it's the port of the first
     request in a possible chain. Note that the effective port is recorded which
-    includes the default port, so if https://google.com is typed then 443 will
+    includes the default port, so if https://9oo91e.qjz9zk is typed then 443 will
     be recorded.
 
     Cookie.Port.OmniboxURLNavigation.RemoteHost records the non-localhost
@@ -821,7 +821,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.Port.OmniboxURLNavigation.RemoteHost"
     enum="InterestingCookiePorts" expires_after="2026-03-18">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The port of the destination for a URL omnibox navigation when the
@@ -829,7 +829,7 @@ chromium-metrics-reviews@google.com.
     effectively reloads. Also does not take into account any redirects that
     destination URL may do before finally serving a page. In other words, it's
     the port of the first request in a possible chain. Note that the effective
-    port is recorded which includes the default port, so if https://google.com
+    port is recorded which includes the default port, so if https://9oo91e.qjz9zk
     is typed then 443 will be recorded.
 
     Cookie.Port.OmniboxURLNavigation.Localhost records the localhost version of
@@ -842,7 +842,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.Port.Read.{HostType}.Subsampled"
     enum="InterestingCookiePorts" expires_after="2026-03-10">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This is the port a cookie is being read by: For network access via HTTP(S)
@@ -867,7 +867,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.Port.ReadDiffersFromSet.{HostType}.Subsampled"
     enum="CookieSentToSamePort" expires_after="2025-12-13">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This records if a cookie is being read by the same port value that set it
@@ -901,7 +901,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.Port.Set.{HostType}.Subsampled"
     enum="InterestingCookiePorts" expires_after="2025-08-10">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This is the port a cookie is being set by: For network access via HTTP(S)
@@ -927,7 +927,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.RequestSameSiteContext.Subsampled"
     enum="SameSiteCookieContext" expires_after="2025-07-13">
-  <owner>morlovich@chromium.org</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The same-site context of a request, i.e. the relationship between the
@@ -941,7 +941,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.SameSiteAttributeValue.Subsampled"
     enum="CookieSameSiteString" expires_after="2025-07-27">
-  <owner>miketaylr@chromium.org</owner>
+  <owner>miketaylr@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The value of the cookie's SameSite attribute, if any. This is logged once
@@ -954,7 +954,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.SameSiteNoneSizeBytes.Subsampled" units="bytes"
     expires_after="2026-03-01">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Size of SameSite=None cookies in bytes. Counted whenever a cookie is set via
@@ -967,7 +967,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.SameSiteNoneSizeBytes.{IsPartitioned}.Subsampled"
     units="bytes" expires_after="2026-03-01">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Size of SameSite=None {IsPartitioned} cookies in bytes. Counted whenever a
@@ -984,7 +984,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ScriptAgeSinceLastUpdateInHoursGTOneWeek" units="hours"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Number of hours old a non-session cookie written by a script and being
@@ -995,7 +995,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ScriptAgeSinceLastUpdateInHoursLTEOneWeek"
     units="hours" expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Number of hours old a non-session cookie written by a script and being
@@ -1006,7 +1006,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ScriptExpirationInHoursGTOneWeek.Subsampled"
     units="hours" expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Number of hours in the future a non-session cookie being set via JavaScript
@@ -1020,7 +1020,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.ScriptExpirationInHoursLTEOneWeek.Subsampled"
     units="hours" expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Number of hours in the future a non-session cookie being set via JavaScript
@@ -1034,7 +1034,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.SessionAgeSinceLastUpdateInHoursGTOneWeek"
     units="hours" expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Number of hours old a session cookie being loaded for some context is (for
@@ -1046,7 +1046,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.SessionAgeSinceLastUpdateInHoursLTEOneWeek"
     units="hours" expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Number of hours old a session cookie being loaded for some context is (for
@@ -1059,7 +1059,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.SetCookieContainsPartitioned" enum="Boolean"
     expires_after="2026-05-24">
-  <owner>dylancutler@google.com</owner>
+  <owner>dylancutler@9oo91e.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     This histogram records if a Set-Cookie header resulted in a partitioned or
@@ -1071,7 +1071,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.SourceType.Subsampled" enum="CookieSourceType"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     For each cookie added to the store, record the source that wrote it. This
@@ -1085,7 +1085,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.StaleSessionCookiesDeletedOnStartup" units="cookies"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     Records the amount of stale (7 days since last access or update) session
@@ -1098,7 +1098,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.TimeBlockedOnLoad" units="ms"
     expires_after="2026-04-26">
-  <owner>wfh@chromium.org</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time (ms) between the cookie store load starting and
     completing.
@@ -1107,7 +1107,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.TimeDatabaseMigrationToV22" units="ms"
     expires_after="2026-03-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The amount of time (ms) to migrate a v21 cookie database to v22. Migration
@@ -1117,8 +1117,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.TimeDatabaseMigrationToV23" units="ms"
     expires_after="2026-04-10">
-  <owner>arichiv@chromium.org</owner>
-  <owner>selya@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>selya@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The amount of time (ms) to migrate a v22 cookie database to v23. Migration
@@ -1128,8 +1128,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.TimeDatabaseMigrationToV24" units="ms"
     expires_after="2026-02-09">
-  <owner>arichiv@chromium.org</owner>
-  <owner>wfh@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The amount of time (ms) to migrate a v23 cookie database to v24. Migration
@@ -1138,14 +1138,14 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Cookie.TimeInitializeDB" units="ms" expires_after="2026-04-26">
-  <owner>cfredric@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>The amount of time (ms) to initialize the cookies database.</summary>
 </histogram>
 
 <histogram name="Cookie.TimeOpsBlockedDueToGlobalOp" units="ms"
     expires_after="2026-04-12">
-  <owner>morlovich@chromium.org</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The amount of time (ms) cookie operations are blocked due to a global
@@ -1158,7 +1158,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.TimeToRecordPeriodicStats" units="ms"
     expires_after="2025-05-04">
-  <owner>cfredric@chromium.org</owner>
+  <owner>cfredric@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The amount of time (ms) to record periodic statistics for logging. This
@@ -1168,7 +1168,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.Type2.Subsampled" enum="CookieType"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     For each cookie added to the store, record it's type(s). A new enumeration
@@ -1181,7 +1181,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cookie.WinGetLastErrorInitializeDB" enum="WinGetLastError"
     expires_after="2024-05-19">
-  <owner>wfh@chromium.org</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
   <owner>src/net/cookies/OWNERS</owner>
   <summary>
     The result of calling ::GetLastError if initializing the cookies database

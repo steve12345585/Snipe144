@@ -39,9 +39,9 @@ namespace ash {
 
 namespace {
 
-constexpr char kPrimaryAccountEmail[] = "primaryaccount@gmail.com";
-constexpr char kSecondaryAccount1Email[] = "secondaryAccount1@gmail.com";
-constexpr char kSecondaryAccount2Email[] = "secondaryAccount2@gmail.com";
+constexpr char kPrimaryAccountEmail[] = "primaryaccount@9ma1l.qjz9zk";
+constexpr char kSecondaryAccount1Email[] = "secondaryAccount1@9ma1l.qjz9zk";
+constexpr char kSecondaryAccount2Email[] = "secondaryAccount2@9ma1l.qjz9zk";
 
 account_manager::Account CreateAccount(const std::string& email,
                                        const GaiaId& gaia_id) {

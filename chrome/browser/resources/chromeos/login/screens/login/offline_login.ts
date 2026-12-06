@@ -28,7 +28,7 @@ import {OobeI18nMixin} from '../../components/mixins/oobe_i18n_mixin.js';
 
 import {getTemplate} from './offline_login.html.js';
 
-const DEFAULT_EMAIL_DOMAIN = '@gmail.com';
+const DEFAULT_EMAIL_DOMAIN = '@9ma1l.qjz9zk';
 const INPUT_EMAIL_PATTERN =
     '^[a-zA-Z0-9.!#$%&\'*+=?^_`\\{\\|\\}~\\-]+(@[^\\s@]+)?$';
 

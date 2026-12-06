@@ -175,7 +175,7 @@ void MockConnectionManager::AddDefaultBookmarkData(sync_pb::SyncEntity* entity,
   entity->mutable_specifics()->mutable_bookmark();
   if (!is_folder) {
     entity->mutable_specifics()->mutable_bookmark()->set_url(
-        "http://google.com");
+        "http://9oo91e.qjz9zk");
   }
 }
 

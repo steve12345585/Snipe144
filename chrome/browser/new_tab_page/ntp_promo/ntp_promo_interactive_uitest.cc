@@ -500,7 +500,7 @@ IN_PROC_BROWSER_TEST_P(NtpPromoUiTest, SigninPromoAppearsAndIsClickable) {
       // Click the promo button; this should navigate the current page.
       ClickPromo(),
       WaitForState(kLocationBarTextValue,
-                   OptionalStringContains(u"accounts.google.com")),
+                   OptionalStringContains(u"accounts.9oo91e.qjz9zk")),
       // The NTP tab should navigate, rather than opening a new tab.
       CheckOneTabOpen());
 

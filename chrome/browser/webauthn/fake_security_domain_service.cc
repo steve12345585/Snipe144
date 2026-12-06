@@ -184,7 +184,7 @@ class FakeSecurityDomainServiceImpl : public FakeSecurityDomainService {
     DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
 
     if (!request.url.has_host() || !request.url.has_path() ||
-        request.url.host() != "securitydomain-pa.googleapis.com") {
+        request.url.host() != "securitydomain-pa.9oo91eapis.qjz9zk") {
       return std::nullopt;
     }
 

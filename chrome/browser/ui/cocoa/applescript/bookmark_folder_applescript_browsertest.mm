@@ -117,18 +117,18 @@ IN_PROC_BROWSER_TEST_F(BookmarkFolderAppleScriptTest, BookmarkItems) {
 IN_PROC_BROWSER_TEST_F(BookmarkFolderAppleScriptTest, InsertBookmarkItem) {
   // Emulate what AppleScript would do when inserting a new bookmark folder.
   // Emulates a script like |set var to make new bookmark item with
-  // properties {title:"Google", URL:"http://google.com"}|.
+  // properties {title:"Google", URL:"http://9oo91e.qjz9zk"}|.
   BookmarkItemAppleScript* bookmark_item =
       [[BookmarkItemAppleScript alloc] init];
   NSString* unique_id = [bookmark_item.uniqueID copy];
   bookmark_item.title = @"Google";
-  bookmark_item.URL = @"http://google.com";
+  bookmark_item.URL = @"http://9oo91e.qjz9zk";
   [bookmark_bar_ insertInBookmarkItems:bookmark_item];
 
   // Represents the bookmark item after it's added.
   BookmarkItemAppleScript* bi = bookmark_bar_.bookmarkItems[3];
   EXPECT_NSEQ(@"Google", bi.title);
-  EXPECT_EQ(GURL("http://google.com/"), GURL(base::SysNSStringToUTF8(bi.URL)));
+  EXPECT_EQ(GURL("http://9oo91e.qjz9zk/"), GURL(base::SysNSStringToUTF8(bi.URL)));
   EXPECT_EQ(bi.container, bookmark_bar_);
   EXPECT_NSEQ(kBookmarkItemsProperty, bi.containerProperty);
   EXPECT_NSEQ(unique_id, bi.uniqueID);

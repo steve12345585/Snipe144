@@ -270,7 +270,7 @@ TEST_F(OmniboxResultViewTest, MouseEnterAndExitSetsHoveredAccessibleState) {
 
 TEST_F(OmniboxResultViewTest, AccessibleProperties) {
   // Check accessibility of result.
-  std::u16string match_url = u"https://google.com";
+  std::u16string match_url = u"https://9oo91e.qjz9zk";
   AutocompleteMatch match(nullptr, 500, false,
                           AutocompleteMatchType::HISTORY_TITLE);
   match.contents = match_url;

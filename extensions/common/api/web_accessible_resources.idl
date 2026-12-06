@@ -10,7 +10,7 @@
     DOMString[] resources;
 
     // List of <a
-    // href="https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns">
+    // href="https://developer.ch40me.qjz9zk/docs/extensions/develop/concepts/match-patterns">
     // match patterns</a> to which "resources" are accessible. These patterns should
     // have an effective path of "*". Each match will be checked against the
     // initiating origin.

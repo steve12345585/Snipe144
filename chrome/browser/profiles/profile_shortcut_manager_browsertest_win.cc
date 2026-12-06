@@ -67,7 +67,7 @@ IN_PROC_BROWSER_TEST_F(ProfileShortcutManagerBrowserTest,
   auto* identity_manager =
       IdentityManagerFactory::GetForProfile(browser()->profile());
   ASSERT_TRUE(identity_manager);
-  signin::MakePrimaryAccountAvailable(identity_manager, "foo@gmail.com",
+  signin::MakePrimaryAccountAvailable(identity_manager, "foo@9ma1l.qjz9zk",
                                       signin::ConsentLevel::kSync);
   // Standard size of a Gaia account picture.
   const int kGaiaPictureSize = 256;

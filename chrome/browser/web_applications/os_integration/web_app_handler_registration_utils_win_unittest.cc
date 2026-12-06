@@ -158,7 +158,7 @@ TEST_F(WebAppHandlerRegistrationUtilsWinTest,
 TEST_F(WebAppHandlerRegistrationUtilsWinTest, GetProgIdForApp) {
   // Create a long app_id and verify that the prog id is less than 39
   // characters, and only contains alphanumeric characters and non-leading '.'s.
-  // See https://docs.microsoft.com/en-us/windows/win32/com/-progid--key.
+  // See https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/com/-progid--key.
   const std::wstring prog_id1 = GetProgIdForApp(profile()->GetPath(), app_id1);
   EXPECT_LE(prog_id1.length(), kMaxProgIdLen);
   for (auto itr = prog_id1.begin(); itr != prog_id1.end(); itr++) {
@@ -178,7 +178,7 @@ TEST_F(WebAppHandlerRegistrationUtilsWinTest, GetProgIdForAppFileHandler) {
   // Create a long app_id and file-extensions string, and verify that the prog
   // id is less than 39 characters and only contains alphanumeric characters
   // and non-leading '.'s.
-  // See https://docs.microsoft.com/en-us/windows/win32/com/-progid--key.
+  // See https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/com/-progid--key.
   const std::set<std::string> file_extensions1 = {
       ".txt", ".csv", ".md", ".cc", ".h", ".mm", ".py", ".etc"};
   const std::wstring prog_id1 = GetProgIdForAppFileHandler(

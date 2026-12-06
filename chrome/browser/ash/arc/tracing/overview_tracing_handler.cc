@@ -301,7 +301,7 @@ void OverviewTracingHandler::OnWindowActivated(ActivationReason reason,
   // at [0], and the ApplyPending...Changes calls there are committing
   // subsurfaces.
   // [0]
-  // https://source.corp.google.com/h/googleplex-android/platform/superproject/base/+/rvc-arc:vendor/google_arc/libs/wayland_service/wayland_layer_container_window.cpp;l=73-79;drc=7bf4887dc1838167c63ae6c0fc514aaab9551e2a
+  // https://source.corp.9oo91e.qjz9zk/h/googleplex-android/platform/superproject/base/+/rvc-arc:vendor/google_arc/libs/wayland_service/wayland_layer_container_window.cpp;l=73-79;drc=7bf4887dc1838167c63ae6c0fc514aaab9551e2a
   //
   // We do not need to observe the Attach event since that immediately precedes
   // the commit, and we don't care about the buffer ID.

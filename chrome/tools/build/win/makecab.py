@@ -106,7 +106,7 @@ def WriteCab(output_file, input_file, cab_stored_filename, input_size,
     chunk_size = 1 << 15
     num_chunks = int((input_size + chunk_size - 1) / chunk_size)
 
-    # https://msdn.microsoft.com/en-us/library/bb417343.aspx#cabinet_format
+    # https://msdn.m1cr050ft.qjz9zk/en-us/library/bb417343.aspx#cabinet_format
     # Write CFHEADER.
     CFHEADER = (
         '<'

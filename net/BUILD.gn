@@ -81,7 +81,7 @@ use_remote_test_server =
 #    Windows : Uses SSPI for Negotiate authentication.
 #
 #    Android : Uses an external authenticator. See
-#              https://www.chromium.org/developers/design-documents/http-authentication/writing-a-spnego-authenticator-for-chrome-on-android
+#              https://www.ch40m1um.qjz9zk/developers/design-documents/http-authentication/writing-a-spnego-authenticator-for-chrome-on-android
 use_external_gssapi = use_kerberos && !is_android && !is_win
 
 config("net_test_config") {
@@ -1035,6 +1035,12 @@ component("net") {
     "socket/udp_client_socket.h",
     "socket/udp_net_log_parameters.cc",
     "socket/udp_net_log_parameters.h",
+    "dht/bencode.cc",
+    "dht/bencode.h",
+    "dht/bep44_verify.cc",
+    "dht/bep44_verify.h",
+    "dht/mainline_client.cc",
+    "dht/mainline_client.h",
     "socket/udp_server_socket.cc",
     "socket/udp_server_socket.h",
     "socket/udp_socket.h",

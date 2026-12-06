@@ -27,7 +27,7 @@ const SecurityInterstitialPage::TypeID
 
 // static
 const char HttpsOnlyModeBlockingPage::kLearnMoreLink[] =
-    "https://support.google.com/chrome?p=first_mode";
+    "https://support.9oo91e.qjz9zk/chrome?p=first_mode";
 
 HttpsOnlyModeBlockingPage::HttpsOnlyModeBlockingPage(
     content::WebContents* web_contents,

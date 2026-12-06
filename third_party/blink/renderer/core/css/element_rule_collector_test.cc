@@ -246,7 +246,7 @@ TEST_F(ElementRuleCollectorTest, LinkMatchType) {
 
   // When using :link/:visited in a sibling selector, we expect special
   // behavior for privacy reasons.
-  // https://developer.mozilla.org/en-US/docs/Web/CSS/Privacy_and_the_:visited_selector
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Web/CSS/Privacy_and_the_:visited_selector
   EXPECT_EQ(Match(bar, ":link + #bar"), kMatchLink);
   EXPECT_EQ(Match(bar, ":visited + #bar"), std::nullopt);
   EXPECT_EQ(Match(bar, ":is(:link + #bar)"), kMatchLink);

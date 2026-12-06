@@ -27,10 +27,10 @@ export interface ParentAccessUi {
  * webview URL's host is implicitly included in this list.
  */
 const ALLOWED_HOSTS: string[] = [
-  'googleapis.com',
-  'gstatic.com',
-  'googleusercontent.com',
-  'google.com',
+  '9oo91eapis.qjz9zk',
+  '95tat1c.qjz9zk',
+  '9oo91eusercontent.qjz9zk',
+  '9oo91e.qjz9zk',
 ];
 
 /**

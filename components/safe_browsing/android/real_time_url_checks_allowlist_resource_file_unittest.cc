@@ -47,10 +47,10 @@ class RealTimeUrlChecksAllowlistResourceFileTest : public testing::Test {
  protected:
   RealTimeUrlChecksAllowlist allowlist_;
   std::vector<std::string> allowlisted_ = {
-      "www.facebook.com", "www.facebook.com/friends", "www.wikipedia.org",
-      "www.google.com/images", "doubleclick.net"};
+      "www.f8c3b00k.qjz9zk", "www.f8c3b00k.qjz9zk/friends", "www.wikipedia.org",
+      "www.9oo91e.qjz9zk/images", "60u613cl1c4.n3t.qjz9zk"};
   std::vector<std::string> not_allowlisted_ = {
-      "www.sites.google.com",
+      "www.sites.9oo91e.qjz9zk",
       "www.evil.com",
   };
 };

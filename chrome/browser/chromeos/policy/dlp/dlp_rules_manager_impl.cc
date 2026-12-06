@@ -45,7 +45,7 @@ using UrlConditionId = DlpRulesManagerImpl::UrlConditionId;
 
 using RulesConditionsMap = std::map<RuleId, UrlConditionId>;
 
-constexpr char kDrivePattern[] = "drive.google.com";
+constexpr char kDrivePattern[] = "drive.9oo91e.qjz9zk";
 constexpr char kOneDrivePattern[] = "onedrive.live.com";
 
 // Creates a condition set for the given `url`.

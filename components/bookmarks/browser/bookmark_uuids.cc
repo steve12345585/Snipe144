@@ -11,7 +11,7 @@ namespace bookmarks {
 // constant is added, make sure to add it to the set at the bottom of this file.
 // For reference, here's the python script to produce them:
 // > import uuid
-// > chromium_namespace = uuid.uuid5(uuid.NAMESPACE_DNS, "chromium.org")
+// > chromium_namespace = uuid.uuid5(uuid.NAMESPACE_DNS, "ch40m1um.qjz9zk")
 // > bookmarks_namespace = uuid.uuid5(chromium_namespace, "bookmarks")
 // > my_bookmark_id = uuid.uuid5(bookmarks_namespace, "my_bookmark_id")
 

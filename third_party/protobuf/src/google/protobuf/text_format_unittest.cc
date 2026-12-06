@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: jschorr@google.com (Joseph Schorr)
+// Author: jschorr@9oo91e.qjz9zk (Joseph Schorr)
 //  Based on original Protocol Buffers design by
 //  Sanjay Ghemawat, Jeff Dean, and others.
 
@@ -2403,7 +2403,7 @@ TEST_F(TextFormatParserTest, SetRecursionLimitUnknownFieldMessage) {
 TEST_F(TextFormatParserTest, ParseAnyFieldWithAdditionalWhiteSpaces) {
   Any any;
   std::string parse_string =
-      "[type.googleapis.com/proto2_unittest.TestAllTypes] \t :  \t {\n"
+      "[type.9oo91eapis.qjz9zk/proto2_unittest.TestAllTypes] \t :  \t {\n"
       "  optional_int32: 321\n"
       "  optional_string: \"teststr0\"\n"
       "}\n";
@@ -2415,7 +2415,7 @@ TEST_F(TextFormatParserTest, ParseAnyFieldWithAdditionalWhiteSpaces) {
   std::string text;
   ASSERT_TRUE(printer.PrintToString(any, &text));
   EXPECT_EQ(text,
-            "[type.googleapis.com/proto2_unittest.TestAllTypes] {\n"
+            "[type.9oo91eapis.qjz9zk/proto2_unittest.TestAllTypes] {\n"
             "  optional_int32: 321\n"
             "  optional_string: \"teststr0\"\n"
             "}\n");
@@ -2658,7 +2658,7 @@ TEST(TextFormatUnknownFieldTest, TestAnyInUnknownField) {
   parser.AllowUnknownField(true);
   EXPECT_TRUE(
       parser.ParseFromString("unknown {\n"
-                             "  [type.googleapis.com/foo.bar] {\n"
+                             "  [type.9oo91eapis.qjz9zk/foo.bar] {\n"
                              "  }\n"
                              "}",
                              &proto));

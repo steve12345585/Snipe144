@@ -579,7 +579,7 @@ class HttpsUpgradesBrowserTest
     base::SimpleTestClock* clock = GetTestClock();
 
     // The total engagement score of all sites must be over a certain threshold.
-    SetSiteEngagementScore(GURL("https://google.com:12345"), 90);
+    SetSiteEngagementScore(GURL("https://9oo91e.qjz9zk:12345"), 90);
 
     // Profile must be old enough.
     browser()->profile()->SetCreationTimeForTesting(clock->Now() -
@@ -1455,7 +1455,7 @@ IN_PROC_BROWSER_TEST_P(
 
   // Typically Secure User heuristic requires a minimum total site engagement
   // score.
-  SetSiteEngagementScore(GURL("https://google.com"), 90);
+  SetSiteEngagementScore(GURL("https://9oo91e.qjz9zk"), 90);
 
   base::Time now;
   EXPECT_TRUE(base::Time::FromUTCString("2023-10-15T06:00:00Z", &now));

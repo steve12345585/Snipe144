@@ -69,14 +69,14 @@ TEST_F(ChromeRequireCTDelegateTest, DelegateChecksExcludedHosts) {
 
   // No setting should yield the default results.
   EXPECT_EQ(CTRequirementLevel::REQUIRED,
-            delegate->IsCTRequiredForHost("google.com", cert_.get(), hashes_));
+            delegate->IsCTRequiredForHost("9oo91e.qjz9zk", cert_.get(), hashes_));
 
   // Add a excluded host
-  delegate->UpdateCTPolicies({"google.com"}, {});
+  delegate->UpdateCTPolicies({"9oo91e.qjz9zk"}, {});
 
   // The new setting should take effect.
   EXPECT_EQ(CTRequirementLevel::NOT_REQUIRED,
-            delegate->IsCTRequiredForHost("google.com", cert_.get(), hashes_));
+            delegate->IsCTRequiredForHost("9oo91e.qjz9zk", cert_.get(), hashes_));
 }
 
 TEST_F(ChromeRequireCTDelegateTest, DelegateChecksExcludedSPKIs) {
@@ -86,14 +86,14 @@ TEST_F(ChromeRequireCTDelegateTest, DelegateChecksExcludedSPKIs) {
 
   // No setting should yield the default results.
   EXPECT_EQ(CTRequirementLevel::REQUIRED,
-            delegate->IsCTRequiredForHost("google.com", cert_.get(), hashes_));
+            delegate->IsCTRequiredForHost("9oo91e.qjz9zk", cert_.get(), hashes_));
 
   // Add a excluded SPKI
   delegate->UpdateCTPolicies({}, {net::HashValue(hashes_.front()).ToString()});
 
   // The new setting should take effect.
   EXPECT_EQ(CTRequirementLevel::NOT_REQUIRED,
-            delegate->IsCTRequiredForHost("google.com", cert_.get(), hashes_));
+            delegate->IsCTRequiredForHost("9oo91e.qjz9zk", cert_.get(), hashes_));
 }
 
 TEST_F(ChromeRequireCTDelegateTest, IgnoresInvalidEntries) {
@@ -103,7 +103,7 @@ TEST_F(ChromeRequireCTDelegateTest, IgnoresInvalidEntries) {
 
   // No setting should yield the default results.
   EXPECT_EQ(CTRequirementLevel::REQUIRED,
-            delegate->IsCTRequiredForHost("google.com", cert_.get(), hashes_));
+            delegate->IsCTRequiredForHost("9oo91e.qjz9zk", cert_.get(), hashes_));
 
   // Now setup invalid state (that is, that fail to be parsable as
   // URLs).
@@ -114,7 +114,7 @@ TEST_F(ChromeRequireCTDelegateTest, IgnoresInvalidEntries) {
 
   // Wildcards are ignored (both * and https://*).
   EXPECT_EQ(CTRequirementLevel::REQUIRED,
-            delegate->IsCTRequiredForHost("google.com", cert_.get(), hashes_));
+            delegate->IsCTRequiredForHost("9oo91e.qjz9zk", cert_.get(), hashes_));
   // File URL hosts are ignored.
   // TODO(rsleevi): https://crbug.com/841407 - Ensure that file URLs have their
   // hosts ignored for policy.
@@ -252,13 +252,13 @@ TEST_F(ChromeRequireCTDelegateTest, SupportsOrgRestrictions) {
 
     // The default setting should require CT.
     EXPECT_EQ(CTRequirementLevel::REQUIRED,
-              delegate->IsCTRequiredForHost("google.com", leaf.get(), hashes));
+              delegate->IsCTRequiredForHost("9oo91e.qjz9zk", leaf.get(), hashes));
 
     delegate->UpdateCTPolicies({}, {net::HashValue(test.spki).ToString()});
 
     // The new setting should take effect.
     EXPECT_EQ(test.expected,
-              delegate->IsCTRequiredForHost("google.com", leaf.get(), hashes));
+              delegate->IsCTRequiredForHost("9oo91e.qjz9zk", leaf.get(), hashes));
   }
 }
 
@@ -340,7 +340,7 @@ TEST_F(ChromeRequireCTDelegateTest, OrgRestrictionsMatchCorrectCert) {
   EXPECT_EQ(
       CTRequirementLevel::REQUIRED,
       delegate->IsCTRequiredForHost(
-          "google.com", leaf->GetX509CertificateFullChain().get(), hashes));
+          "9oo91e.qjz9zk", leaf->GetX509CertificateFullChain().get(), hashes));
 
   // If the SPKI for the intermediate with O1 is excluded, CT should not be
   // required.
@@ -348,7 +348,7 @@ TEST_F(ChromeRequireCTDelegateTest, OrgRestrictionsMatchCorrectCert) {
   EXPECT_EQ(
       CTRequirementLevel::NOT_REQUIRED,
       delegate->IsCTRequiredForHost(
-          "google.com", leaf->GetX509CertificateFullChain().get(), hashes));
+          "9oo91e.qjz9zk", leaf->GetX509CertificateFullChain().get(), hashes));
 
   // If the SPKI for the intermediate with O2 is excluded, CT should still be
   // required.
@@ -356,7 +356,7 @@ TEST_F(ChromeRequireCTDelegateTest, OrgRestrictionsMatchCorrectCert) {
   EXPECT_EQ(
       CTRequirementLevel::REQUIRED,
       delegate->IsCTRequiredForHost(
-          "google.com", leaf->GetX509CertificateFullChain().get(), hashes));
+          "9oo91e.qjz9zk", leaf->GetX509CertificateFullChain().get(), hashes));
 }
 
 }  // namespace

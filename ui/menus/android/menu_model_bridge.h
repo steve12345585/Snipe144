@@ -16,9 +16,9 @@
 #include "ui/base/models/menu_model.h"
 
 // Used to translate
-// https://source.chromium.org/chromium/chromium/src/+/main:ui/base/models/menu_model.h;l=168
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:ui/base/models/menu_model.h;l=168
 // to Java List<PropertyModel>. See
-// https://source.chromium.org/chromium/chromium/src/+/main:chrome/android/java/src/org/chromium/chrome/browser/contextmenu/MenuModelBridge.java
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/android/java/src/org/chromium/chrome/browser/contextmenu/MenuModelBridge.java
 
 namespace ui {
 class COMPONENT_EXPORT(UI_MENUS) MenuModelBridge {

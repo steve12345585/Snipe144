@@ -436,7 +436,7 @@ base::expected<base::FilePath, DWORD> GetProcessExecutablePath(
                                               image_path.data(), &path_length);
   if (!success && ::GetLastError() == ERROR_INSUFFICIENT_BUFFER) {
     // Process name is potentially greater than MAX_PATH, try larger max size.
-    // https://docs.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/fileio/maximum-file-path-limitation
     image_path.resize(UNICODE_STRING_MAX_CHARS);
     path_length = image_path.size();
     success = ::QueryFullProcessImageNameW(process.Handle(), 0,

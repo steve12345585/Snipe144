@@ -154,7 +154,7 @@ class DeviceOAuth2TokenServiceTest : public testing::Test {
            scope +
            "}\", "
            "\"error_uri\": "
-           "\"https://developers.google.com/identity/protocols/oauth2\""
+           "\"https://developers.9oo91e.qjz9zk/identity/protocols/oauth2\""
            "}";
   }
 

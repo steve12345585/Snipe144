@@ -117,7 +117,7 @@ const char kMultiloginSuccessResponseTwoCookies[] =
            {
              "name":"FOO",
              "value":"FOO_value",
-             "domain":".google.com",
+             "domain":".9oo91e.qjz9zk",
              "path":"/",
              "isSecure":true,
              "isHttpOnly":false,
@@ -144,7 +144,7 @@ const char kMultiloginSuccessResponseWithSecondaryDomain[] =
            {
              "name":"SID",
              "value":"SID_value",
-             "domain":".youtube.com",
+             "domain":".y0u1ub3.qjz9zk",
              "path":"/",
              "isSecure":true,
              "isHttpOnly":false,
@@ -154,7 +154,7 @@ const char kMultiloginSuccessResponseWithSecondaryDomain[] =
            {
              "name":"FOO",
              "value":"FOO_value",
-             "domain":".google.com",
+             "domain":".9oo91e.qjz9zk",
              "path":"/",
              "isSecure":true,
              "isHttpOnly":false,
@@ -229,7 +229,7 @@ const char
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": false,
@@ -246,12 +246,12 @@ const char
                 "session_identifier": "id",
                 "refresh_url": "/RotateBoundCookies",
                 "scope": {
-                  "origin": "https://google.com",
+                  "origin": "https://9oo91e.qjz9zk",
                   "include_site": true,
                   "scope_specification" : [
                     {
                       "type": "include",
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   ]
@@ -260,12 +260,12 @@ const char
                   "type": "cookie",
                   "name": "__Secure-1PSIDTS",
                   "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                   },
-                  "attributes": "Domain=.google.com; Path=/; Secure"
+                  "attributes": "Domain=.9oo91e.qjz9zk; Path=/; Secure"
                 }],
-                "allowed_refresh_initiators": ["https://google.com"]
+                "allowed_refresh_initiators": ["https://9oo91e.qjz9zk"]
               }
             }
           ]
@@ -713,8 +713,8 @@ TEST_F(OAuthMultiloginHelperTest, MultipleCookies) {
       .WillOnce(RunSetCookieCallbackWithSuccess);
   EXPECT_CALL(
       *cookie_manager(),
-      SetCanonicalCookie(CookieMatcher("FOO", "FOO_value", ".google.com"),
-                         CookieSourceMatcher("google.com"), _, _))
+      SetCanonicalCookie(CookieMatcher("FOO", "FOO_value", ".9oo91e.qjz9zk"),
+                         CookieSourceMatcher("9oo91e.qjz9zk"), _, _))
       .WillOnce(RunSetCookieCallbackWithSuccess);
 
   // Issue access token.
@@ -746,13 +746,13 @@ TEST_F(OAuthMultiloginHelperTest, SuccessWithExternalCcResult) {
   // - immediately invoke the callback
   EXPECT_CALL(
       *cookie_manager(),
-      SetCanonicalCookie(CookieMatcher("SID", "SID_value", ".youtube.com"),
-                         CookieSourceMatcher("youtube.com"), _, _))
+      SetCanonicalCookie(CookieMatcher("SID", "SID_value", ".y0u1ub3.qjz9zk"),
+                         CookieSourceMatcher("y0u1ub3.qjz9zk"), _, _))
       .WillOnce(RunSetCookieCallbackWithSuccess);
   EXPECT_CALL(
       *cookie_manager(),
-      SetCanonicalCookie(CookieMatcher("FOO", "FOO_value", ".google.com"),
-                         CookieSourceMatcher("google.com"), _, _))
+      SetCanonicalCookie(CookieMatcher("FOO", "FOO_value", ".9oo91e.qjz9zk"),
+                         CookieSourceMatcher("9oo91e.qjz9zk"), _, _))
       .WillOnce(RunSetCookieCallbackWithSuccess);
 
   // Issue access token.
@@ -1335,8 +1335,8 @@ TEST_F(OAuthMultiloginHelperTest, BoundSessionHelperCalled) {
       .InSequence(s1);
   EXPECT_CALL(
       *cookie_manager(),
-      SetCanonicalCookie(CookieMatcher("FOO", "FOO_value", ".google.com"),
-                         CookieSourceMatcher("google.com"), _, _))
+      SetCanonicalCookie(CookieMatcher("FOO", "FOO_value", ".9oo91e.qjz9zk"),
+                         CookieSourceMatcher("9oo91e.qjz9zk"), _, _))
       .InSequence(s2);
   // `OnCookiesSet()` must be called the last.
   EXPECT_CALL(*bound_session_delegate(), OnCookiesSet).InSequence(s1, s2);
@@ -1406,7 +1406,7 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
                   &SessionParams::scope,
                   AllOf(
                       Field(&SessionParams::Scope::origin,
-                            "https://google.com"),
+                            "https://9oo91e.qjz9zk"),
                       Field(&SessionParams::Scope::include_site, true),
                       Field(
                           &SessionParams::Scope::specifications,
@@ -1416,7 +1416,7 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
                                         kInclude),
                               Field(
                                   &SessionParams::Scope::Specification::domain,
-                                  ".google.com"),
+                                  ".9oo91e.qjz9zk"),
                               Field(&SessionParams::Scope::Specification::path,
                                     "/")))))),
               Field(&SessionParams::credentials,
@@ -1424,12 +1424,12 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
                         AllOf(Field(&SessionParams::Credential::name,
                                     "__Secure-1PSIDTS"),
                               Field(&SessionParams::Credential::attributes,
-                                    "Domain=.google.com; Path=/; Secure")))),
+                                    "Domain=.9oo91e.qjz9zk; Path=/; Secure")))),
               Field(&SessionParams::allowed_refresh_initiators,
-                    UnorderedElementsAre("https://google.com")))),
+                    UnorderedElementsAre("https://9oo91e.qjz9zk")))),
           binding_key,
           UnorderedElementsAre(CookieMatcher(
-              "__Secure-1PSIDTS", "secure-1p-sidts-value", ".google.com")),
+              "__Secure-1PSIDTS", "secure-1p-sidts-value", ".9oo91e.qjz9zk")),
           _, _))
       .WillOnce(base::test::RunOnceCallback<4>(
           std::vector<net::device_bound_sessions::SessionError::ErrorType>{
@@ -1498,7 +1498,7 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": false,
@@ -1515,12 +1515,12 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
                 "session_identifier": "id",
                 "refresh_url": "/RotateBoundCookies",
                 "scope": {
-                  "origin": "https://google.com",
+                  "origin": "https://9oo91e.qjz9zk",
                   "include_site": true,
                   "scope_specification" : [
                     {
                       "type": "include",
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   ]
@@ -1529,12 +1529,12 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
                   "type": "cookie",
                   "name": "__Secure-1PSIDTS",
                   "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                   },
-                  "attributes": "Domain=.google.com; Path=/; Secure"
+                  "attributes": "Domain=.9oo91e.qjz9zk; Path=/; Secure"
                 }],
-                "allowed_refresh_initiators": ["https://google.com"]
+                "allowed_refresh_initiators": ["https://9oo91e.qjz9zk"]
               }
             },
             {
@@ -1544,12 +1544,12 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
                 "session_identifier": "id_2",
                 "refresh_url": "/RotateBoundCookies2",
                 "scope": {
-                  "origin": "https://google.com",
+                  "origin": "https://9oo91e.qjz9zk",
                   "include_site": true,
                   "scope_specification" : [
                     {
                       "type": "include",
-                      "domain": ".google.com",
+                      "domain": ".9oo91e.qjz9zk",
                       "path": "/"
                     }
                   ]
@@ -1558,12 +1558,12 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
                   "type": "cookie",
                   "name": "cookie_2",
                   "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                   },
-                  "attributes": "Domain=.google.com; Path=/; Secure"
+                  "attributes": "Domain=.9oo91e.qjz9zk; Path=/; Secure"
                 }],
-                "allowed_refresh_initiators": ["https://google.com"]
+                "allowed_refresh_initiators": ["https://9oo91e.qjz9zk"]
               }
             }
           ]
@@ -1620,7 +1620,7 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
   EXPECT_CALL(
       *mock_cookie_manager,
       SetCanonicalCookie(CookieMatcher("__Secure-1PSIDTS",
-                                       "secure-1p-sidts-value", ".google.com"),
+                                       "secure-1p-sidts-value", ".9oo91e.qjz9zk"),
                          _, _, _))
       .WillOnce(RunSetCookieCallbackWithSuccess);
 
@@ -1673,7 +1673,7 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
   EXPECT_CALL(
       *mock_cookie_manager,
       SetCanonicalCookie(CookieMatcher("__Secure-1PSIDTS",
-                                       "secure-1p-sidts-value", ".google.com"),
+                                       "secure-1p-sidts-value", ".9oo91e.qjz9zk"),
                          _, _, _))
       .WillOnce(RunSetCookieCallbackWithSuccess);
 
@@ -1687,7 +1687,7 @@ TEST_F(OAuthMultiloginHelperStandardBoundSessionsEnabledTest,
             {
               "name": "__Secure-1PSIDTS",
               "value": "secure-1p-sidts-value",
-              "domain": ".google.com",
+              "domain": ".9oo91e.qjz9zk",
               "path": "/",
               "isSecure": true,
               "isHttpOnly": false,
@@ -1752,7 +1752,7 @@ TEST_F(
   EXPECT_CALL(
       *mock_cookie_manager,
       SetCanonicalCookie(CookieMatcher("__Secure-1PSIDTS",
-                                       "secure-1p-sidts-value", ".google.com"),
+                                       "secure-1p-sidts-value", ".9oo91e.qjz9zk"),
                          _, _, _))
       .WillOnce(RunSetCookieCallbackWithSuccess);
 

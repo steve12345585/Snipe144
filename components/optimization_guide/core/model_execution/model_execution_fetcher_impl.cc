@@ -32,7 +32,7 @@ namespace optimization_guide {
 
 namespace {
 
-constexpr char kGoogleAPITypeName[] = "type.googleapis.com/";
+constexpr char kGoogleAPITypeName[] = "type.9oo91eapis.qjz9zk/";
 
 net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
     ModelBasedCapabilityKey feature) {
@@ -51,7 +51,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
             " visual style and color."
           internal {
             contacts {
-              email: "chrome-intelligence-core@google.com"
+              email: "chrome-intelligence-core@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -84,7 +84,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
             "URL and title of the tabs to organize."
           internal {
             contacts {
-              email: "chrome-intelligence-core@google.com"
+              email: "chrome-intelligence-core@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -118,7 +118,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
             "User written input text, title, URL, and content of the page"
           internal {
             contacts {
-              email: "chrome-intelligence-core@google.com"
+              email: "chrome-intelligence-core@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -157,7 +157,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
             "potentially contain user input."
           internal {
             contacts {
-              email: "chrome-intelligence-core@google.com"
+              email: "chrome-intelligence-core@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -197,7 +197,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
       data: "Title, URL, and content of the page."
       internal {
         contacts {
-          email: "chrome-intelligence-core@google.com"
+          email: "chrome-intelligence-core@9oo91e.qjz9zk"
         }
       }
       user_data {
@@ -241,7 +241,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
         "sufficient age to use Gemini in Chrome."
       internal {
         contacts {
-          email: "chrome-intelligence-core@google.com"
+          email: "chrome-intelligence-core@9oo91e.qjz9zk"
         }
       }
       user_data {
@@ -284,7 +284,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
         "URL, and user-input data in the checkout form."
       internal {
         contacts {
-          email: "chrome-intelligence-core@google.com"
+          email: "chrome-intelligence-core@9oo91e.qjz9zk"
         }
       }
       user_data {

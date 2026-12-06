@@ -1621,7 +1621,7 @@ class PolicyTemplateChecker(object):
                 'You seem to change a default value for a launched policy '
                 '\'%s\'. This will certainly break the contract if the policy '
                 'is already supported in the Admin Console. Please consider '
-                'contacting chromium-enterprise@chromium.org for guidance.' %
+                'contacting chromium-enterprise@ch40m1um.qjz9zk for guidance.' %
                 policy['name'])
             continue
 
@@ -1633,7 +1633,7 @@ class PolicyTemplateChecker(object):
                 'for a launched policy \'%s\'. This will certainly break the '
                 ' contract if the policy is already supported in the Admin '
                 'Console. Please consider contacting '
-                'chromium-enterprise@chromium.org for guidance' %
+                'chromium-enterprise@ch40m1um.qjz9zk for guidance' %
                 policy['name'])
 
     return self.errors, self.warnings

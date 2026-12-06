@@ -703,7 +703,7 @@ TEST_F(MediaEngagementContentsObserverTest, DoNotRecordAudiolessTrack) {
 
 TEST_F(MediaEngagementContentsObserverTest,
        ResetStateOnNavigationWithPlayingPlayers_AudioContext) {
-  Navigate(GURL("https://www.google.com"));
+  Navigate(GURL("https://www.9oo91e.qjz9zk"));
   SimulateAudioContextStarted(0);
   EXPECT_TRUE(IsAudioContextTimerRunning());
 
@@ -714,7 +714,7 @@ TEST_F(MediaEngagementContentsObserverTest,
 
 TEST_F(MediaEngagementContentsObserverTest,
        ResetStateOnNavigationWithPlayingPlayers_Media) {
-  Navigate(GURL("https://www.google.com"));
+  Navigate(GURL("https://www.9oo91e.qjz9zk"));
   SimulateSignificantVideoPlayer(0);
   ForceUpdateTimer(0);
   EXPECT_TRUE(IsTimerRunning());
@@ -753,7 +753,7 @@ TEST_F(MediaEngagementContentsObserverTest, VisibilityNotRequired_Media) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, RecordUkmMetricsOnDestroy) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 24, 20);
   Navigate(origin.GetURL());
 
@@ -771,7 +771,7 @@ TEST_F(MediaEngagementContentsObserverTest, RecordUkmMetricsOnDestroy) {
 
 TEST_F(MediaEngagementContentsObserverTest,
        RecordUkmMetricsOnDestroy_AudioContextOnly) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 24, 20);
   Navigate(origin.GetURL());
 
@@ -789,7 +789,7 @@ TEST_F(MediaEngagementContentsObserverTest,
 
 TEST_F(MediaEngagementContentsObserverTest,
        RecordUkmMetricsOnDestroy_NoPlaybacks) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 24, 20);
   Navigate(origin.GetURL());
 
@@ -801,7 +801,7 @@ TEST_F(MediaEngagementContentsObserverTest,
 }
 
 TEST_F(MediaEngagementContentsObserverTest, RecordUkmMetricsOnNavigate) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 24, 20);
   Navigate(origin.GetURL());
 
@@ -819,7 +819,7 @@ TEST_F(MediaEngagementContentsObserverTest, RecordUkmMetricsOnNavigate) {
 
 TEST_F(MediaEngagementContentsObserverTest,
        RecordUkmMetricsOnNavigate_AudioContextOnly) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 24, 20);
   Navigate(origin.GetURL());
 
@@ -838,7 +838,7 @@ TEST_F(MediaEngagementContentsObserverTest,
 
 TEST_F(MediaEngagementContentsObserverTest,
        RecordUkmMetricsOnNavigate_NoPlaybacks) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 27, 6);
   Navigate(origin.GetURL());
 
@@ -851,7 +851,7 @@ TEST_F(MediaEngagementContentsObserverTest,
 
 TEST_F(MediaEngagementContentsObserverTest,
        RecordUkmMetrics_MultiplePlaybackTime) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   SetScores(origin, 24, 20);
   Advance15Minutes();
   SetLastPlaybackTime(origin, Now());
@@ -890,7 +890,7 @@ TEST_F(MediaEngagementContentsObserverTest, DoNotCreateSessionOnInternalUrl) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, RecordAudiblePlayers_OnDestroy) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   Navigate(origin.GetURL());
 
   // Start three audible players and three in-audible players and also create
@@ -922,7 +922,7 @@ TEST_F(MediaEngagementContentsObserverTest, RecordAudiblePlayers_OnDestroy) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, RecordAudiblePlayers_OnNavigate) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   Navigate(origin.GetURL());
 
   // Start three audible players and three in-audible players and also create
@@ -948,7 +948,7 @@ TEST_F(MediaEngagementContentsObserverTest, RecordAudiblePlayers_OnNavigate) {
   SimulateSignificantPlaybackTimeForPlayer(2);
 
   // Navigate to a sub page and continue watching.
-  Navigate(GURL("https://www.google.com/test"));
+  Navigate(GURL("https://www.9oo91e.qjz9zk/test"));
   SimulateSignificantAudioPlayer(1);
   SimulateLongMediaPlayback(1);
   ExpectScores(origin, 0.0, 0, 0);
@@ -960,7 +960,7 @@ TEST_F(MediaEngagementContentsObserverTest, RecordAudiblePlayers_OnNavigate) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, TimerSpecificToPlayer) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   Navigate(origin.GetURL());
 
   SimulateSignificantVideoPlayer(0);
@@ -989,7 +989,7 @@ TEST_F(MediaEngagementContentsObserverTest, PagePlayerTimersDifferent) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, SignificantAudibleTabMuted_On) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   Navigate(origin.GetURL());
   SimulateSignificantVideoPlayer(0);
 
@@ -1001,7 +1001,7 @@ TEST_F(MediaEngagementContentsObserverTest, SignificantAudibleTabMuted_On) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, SignificantAudibleTabMuted_Off) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   Navigate(origin.GetURL());
   SimulateSignificantVideoPlayer(0);
 
@@ -1030,7 +1030,7 @@ TEST_F(MediaEngagementContentsObserverTest, RecordPlaybackTime) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, ShortMediaIgnored) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   Navigate(origin.GetURL());
 
   // Start three audible players.
@@ -1042,7 +1042,7 @@ TEST_F(MediaEngagementContentsObserverTest, ShortMediaIgnored) {
   SimulateSignificantPlaybackTimeForPlayer(2);
 
   // Navigate to a sub page and continue watching.
-  Navigate(GURL("https://www.google.com/test"));
+  Navigate(GURL("https://www.9oo91e.qjz9zk/test"));
   SimulateSignificantAudioPlayer(1);
   SimulatePlaybackStoppedWithTime(1, true, base::Seconds(2));
 
@@ -1054,7 +1054,7 @@ TEST_F(MediaEngagementContentsObserverTest, ShortMediaIgnored) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, TotalTimeUsedInShortCalculation) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   Navigate(origin.GetURL());
 
   SimulateSignificantAudioPlayer(0);
@@ -1071,7 +1071,7 @@ TEST_F(MediaEngagementContentsObserverTest, TotalTimeUsedInShortCalculation) {
 }
 
 TEST_F(MediaEngagementContentsObserverTest, OnlyIgnoreFinishedMedia) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   Navigate(origin.GetURL());
 
   SimulateSignificantAudioPlayer(0);

@@ -115,7 +115,7 @@ class PluginVmDiagnostics : public base::RefCounted<PluginVmDiagnostics> {
           entry.SetFail(
               IDS_VM_STATUS_PAGE_EPHEMERAL_PROFILE_EXPLANATION,
               /*learn_more_link=*/
-              GURL("https://support.google.com/chromebook?p=ephemeral_mode"));
+              GURL("https://support.9oo91e.qjz9zk/chromebook?p=ephemeral_mode"));
           break;
         case ProfileSupported::kErrorNotSupported:
           entry.SetFail(IDS_VM_STATUS_PAGE_UNSUPPORTED_PROFILE_EXPLANATION);
@@ -154,7 +154,7 @@ class PluginVmDiagnostics : public base::RefCounted<PluginVmDiagnostics> {
               .OverrideTopError(
                   IDS_VM_STATUS_PAGE_DEVICE_NOT_ENROLLED_ERROR,
                   /*learn_more_link=*/GURL(
-                      "https://support.google.com/chromebook?p=enroll_device"));
+                      "https://support.9oo91e.qjz9zk/chromebook?p=enroll_device"));
           set_standard_top_error = false;
           break;
         case PolicyConfigured::kErrorUserNotAffiliated:
@@ -227,7 +227,7 @@ class PluginVmDiagnostics : public base::RefCounted<PluginVmDiagnostics> {
                       IDS_VM_STATUS_PAGE_MISSING_DEFAULT_VM_ERROR,
                       l10n_util::GetStringUTF16(IDS_PLUGIN_VM_APP_NAME)),
                   /*learn_more_link=*/
-                  GURL("https://support.google.com/"
+                  GURL("https://support.9oo91e.qjz9zk/"
                        "chromebook?p=parallels_setup"));
         } else if (iter->storage_location() !=
                    vm_tools::concierge::STORAGE_CRYPTOHOME_PLUGINVM) {
@@ -236,7 +236,7 @@ class PluginVmDiagnostics : public base::RefCounted<PluginVmDiagnostics> {
                             base::UTF8ToUTF16(iter->name()),
                             l10n_util::GetStringUTF16(IDS_PLUGIN_VM_APP_NAME)),
                         /*learn_more_link=*/
-                        GURL("https://support.google.com/"
+                        GURL("https://support.9oo91e.qjz9zk/"
                              "chromebook?p=parallels_setup"));
         } else {
           // Everything is good. Do nothing.

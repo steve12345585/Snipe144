@@ -694,7 +694,7 @@ TEST_F(AttestationFlowIntegratedTest, GetMachineCertificateWithAccountId) {
   flow.GetCertificate(
       /*certificate_profile=*/static_cast<AttestationCertificateProfile>(
           request.certificate_profile()),
-      /*account_id=*/AccountId::FromUserEmail("username@gmail.com"),
+      /*account_id=*/AccountId::FromUserEmail("username@9ma1l.qjz9zk"),
       /*request_origin=*/request.request_origin(),
       /*force_new_key=*/true, /*key_crypto_type=*/::attestation::KEY_TYPE_RSA,
       /*key_name=*/request.key_label(),

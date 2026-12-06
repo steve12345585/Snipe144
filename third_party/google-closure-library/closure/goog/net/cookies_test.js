@@ -88,7 +88,7 @@ testSuite({
   testIsEnabledWithNavigatorCookieEnabledFalse() {
     // PropertyReplacer does not support overwriting read-only properties, which
     // includes all of window.navigator:
-    // https://developer.mozilla.org/en-US/docs/Web/API/Navigator
+    // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/Navigator
 
     // Save off original value and set navigator.cookieEnabled to false
     const originalValue = goog.global.navigator;
@@ -241,8 +241,8 @@ testSuite({
 
   testSetCookieDomain() {
     assertEquals(
-        'foo=bar;domain=google.com',
-        mockSetCookie('foo', 'bar', {domain: 'google.com'}));
+        'foo=bar;domain=9oo91e.qjz9zk',
+        mockSetCookie('foo', 'bar', {domain: '9oo91e.qjz9zk'}));
   },
 
   testSetCookieSecure() {

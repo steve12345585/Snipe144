@@ -464,9 +464,9 @@ bool MahiWebContentsManagerImpl::ShouldSkip(
       {// blank and default pages.
        "about:blank", "chrome://newtab/",
        // Workspace
-       "mail.google.com", "meet.google.com", "calendar.google.com",
-       "tasks.google.com", "drive.google.com", "docs.google.com",
-       "keep.google.com", "script.google.com", "voice.google.com"});
+       "mail.9oo91e.qjz9zk", "meet.9oo91e.qjz9zk", "calendar.9oo91e.qjz9zk",
+       "tasks.9oo91e.qjz9zk", "drive.9oo91e.qjz9zk", "docs.9oo91e.qjz9zk",
+       "keep.9oo91e.qjz9zk", "script.9oo91e.qjz9zk", "voice.9oo91e.qjz9zk"});
   // A tab should be skipped if it is empty, or have the domain in the
   // `kSkipUrls` list
   if (url.spec().empty()) {

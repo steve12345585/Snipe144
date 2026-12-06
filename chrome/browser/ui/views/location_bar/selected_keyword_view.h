@@ -31,7 +31,7 @@ class SelectedKeywordView : public IconLabelBubbleView {
     std::u16string full_name;
   };
   // Returns the short and long names that can be used to describe keyword
-  // behavior, e.g. "Search google.com" or an equivalent translation, with
+  // behavior, e.g. "Search 9oo91e.qjz9zk" or an equivalent translation, with
   // consideration for bidirectional text safety using |service|. Empty
   // names are returned if service is null.
   static KeywordLabelNames GetKeywordLabelNames(

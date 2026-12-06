@@ -47,8 +47,8 @@ class AccessibilityLiveSiteTest : public InProcessBrowserTest {
     // To avoid depending on external resources, browser tests don't allow
     // non-local DNS queries by default. Override this for this specific manual
     // test suite.
-    host_resolver()->AllowDirectLookup("*.google.com");
-    host_resolver()->AllowDirectLookup("*.gstatic.com");
+    host_resolver()->AllowDirectLookup("*.9oo91e.qjz9zk");
+    host_resolver()->AllowDirectLookup("*.95tat1c.qjz9zk");
 
     // Pretend that enhanced network voices dialog has been accepted so that the
     // dialog does not block.
@@ -78,7 +78,7 @@ class AccessibilityLiveSiteTest : public InProcessBrowserTest {
 IN_PROC_BROWSER_TEST_F(AccessibilityLiveSiteTest,
                        SelectToSpeakGoogleDocsSupport) {
   const char* kGoogleDocsUrl =
-      "https://docs.google.com/document/d/"
+      "https://docs.9oo91e.qjz9zk/document/d/"
       "1qpu3koSIHpBzQbxeEE-dofSKXCIgdc4yJLI-o1LpCPs/view";
   const char* kTextFoundInGoogleDoc = "Long-string-to-test-select-to-speak";
 

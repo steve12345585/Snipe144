@@ -2670,7 +2670,7 @@ TEST_F(SunfishTest, NudgeDoesNotShowForAllUserTypes) {
   for (const auto& test_case : kUserTypeTestCases) {
     SCOPED_TRACE(test_case.trace);
     ClearLogin();
-    SimulateUserLogin({"example@gmail.com", test_case.user_type});
+    SimulateUserLogin({"example@9ma1l.qjz9zk", test_case.user_type});
 
     auto* controller = StartCaptureSession(CaptureModeSource::kRegion,
                                            CaptureModeType::kImage);

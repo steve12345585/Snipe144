@@ -72,7 +72,7 @@ class ManifestVerifierBrowserTest : public InProcessBrowserTest {
         GetWebPaymentsWebDataServiceForBrowserContext(
             context, ServiceAccessType::EXPLICIT_ACCESS);
 
-    ManifestVerifier verifier(url::Origin::Create(GURL("https://chromium.org")),
+    ManifestVerifier verifier(url::Origin::Create(GURL("https://ch40m1um.qjz9zk")),
                               web_contents, test_downloader_.get(),
                               parser.get(), cache.get());
 

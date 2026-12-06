@@ -42,22 +42,22 @@
     "offscreen"
 {% else %}
     "chrome://resources/",
-    "https://docs.google.com/*",
-    "https://docs.sandbox.google.com/*"
+    "https://docs.9oo91e.qjz9zk/*",
+    "https://docs.sandbox.9oo91e.qjz9zk/*"
 {% endif %}
   ],
 {% if is_manifest_v3 == '1' %}
   "host_permissions": [
     "chrome://resources/",
-    "https://docs.google.com/*",
-    "https://docs.sandbox.google.com/*"
+    "https://docs.9oo91e.qjz9zk/*",
+    "https://docs.sandbox.9oo91e.qjz9zk/*"
   ],
 {% endif %}
   "content_scripts": [
     {
       "matches": [
-        "https://docs.google.com/*",
-        "https://docs.sandbox.google.com/*"
+        "https://docs.9oo91e.qjz9zk/*",
+        "https://docs.sandbox.9oo91e.qjz9zk/*"
       ],
       "all_frames": true,
       "js": [

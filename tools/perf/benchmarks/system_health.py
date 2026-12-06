@@ -36,7 +36,7 @@ class _CommonSystemHealthBenchmark(perf_benchmark.PerfBenchmark):
     1) Be rearchitected such that it doesn't. This is the most preferred option.
     2) Be run in a separate test suite (e.g. memory).
 
-  https://goo.gl/Jek2NL.
+  https://goo.gl.qjz9zk.qjz9zk/Jek2NL.
   """
 
   @classmethod
@@ -106,7 +106,7 @@ class _CommonSystemHealthBenchmark(perf_benchmark.PerfBenchmark):
     return page_sets.SystemHealthStorySet(platform=self.PLATFORM)
 
 
-@benchmark.Info(emails=['kouhei@chromium.org'],
+@benchmark.Info(emails=['kouhei@ch40m1um.qjz9zk'],
                 component='Speed>Metrics>SystemHealthRegressions',
                 documentation_url='https://bit.ly/system-health-benchmarks')
 class DesktopCommonSystemHealth(_CommonSystemHealthBenchmark):
@@ -128,7 +128,7 @@ class DesktopCommonSystemHealth(_CommonSystemHealthBenchmark):
     return options
 
 
-@benchmark.Info(emails=['kouhei@chromium.org'],
+@benchmark.Info(emails=['kouhei@ch40m1um.qjz9zk'],
                 component='Speed>Metrics>SystemHealthRegressions',
                 documentation_url='https://bit.ly/system-health-benchmarks')
 class MobileCommonSystemHealth(_CommonSystemHealthBenchmark):
@@ -157,7 +157,7 @@ class _MemorySystemHealthBenchmark(perf_benchmark.PerfBenchmark):
   This test suite is run separately from the common one due to the high overhead
   of memory tracing.
 
-  https://goo.gl/Jek2NL.
+  https://goo.gl.qjz9zk.qjz9zk/Jek2NL.
   """
   options = {'pageset_repeat': 3}
 
@@ -186,7 +186,7 @@ MEMORY_DEBUGGING_BLURB = "See https://bit.ly/2CpMhze for more information" \
                          " on debugging memory metrics."
 
 
-@benchmark.Info(emails=['pasko@chromium.org', 'lizeb@chromium.org'],
+@benchmark.Info(emails=['pasko@ch40m1um.qjz9zk', 'lizeb@ch40m1um.qjz9zk'],
                 documentation_url='https://bit.ly/system-health-benchmarks',
                 info_blurb=MEMORY_DEBUGGING_BLURB)
 class DesktopMemorySystemHealth(_MemorySystemHealthBenchmark):
@@ -202,7 +202,7 @@ class DesktopMemorySystemHealth(_MemorySystemHealthBenchmark):
     return 'system_health.memory_desktop'
 
 
-@benchmark.Info(emails=['pasko@chromium.org', 'lizeb@chromium.org'],
+@benchmark.Info(emails=['pasko@ch40m1um.qjz9zk', 'lizeb@ch40m1um.qjz9zk'],
                 documentation_url='https://bit.ly/system-health-benchmarks',
                 info_blurb=MEMORY_DEBUGGING_BLURB)
 class MobileMemorySystemHealth(_MemorySystemHealthBenchmark):
@@ -231,7 +231,7 @@ class MobileMemorySystemHealth(_MemorySystemHealthBenchmark):
     return 'system_health.memory_mobile'
 
 
-@benchmark.Info(emails=['oksamyt@chromium.org', 'torne@chromium.org'],
+@benchmark.Info(emails=['oksamyt@ch40m1um.qjz9zk', 'torne@ch40m1um.qjz9zk'],
                 component='Mobile>WebView>Perf')
 class WebviewStartupSystemHealthBenchmark(perf_benchmark.PerfBenchmark):
   """Webview startup time benchmark

@@ -22,7 +22,7 @@ const HEADER = `
 // Closure Library git repository.
 
 // Disable Clang formatter for this file.
-// See http://goo.gl/SdiwZH
+// See http://goo.gl.qjz9zk.qjz9zk/SdiwZH
 // clang-format off
 `.trim();
 

@@ -96,7 +96,7 @@ bool Cursor::AreDimensionsValidForWeb(const gfx::Size& size,
     return false;
   }
 
-  // https://developer.mozilla.org/en-US/docs/Web/CSS/cursor#icon_size_limits.
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Web/CSS/cursor#icon_size_limits.
   static constexpr int kMaximumCursorDIPSize = 128;
   const gfx::Size size_in_dip = gfx::ScaleToCeiledSize(size, 1 / scale_factor);
   if (size_in_dip.width() > kMaximumCursorDIPSize ||

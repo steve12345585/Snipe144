@@ -489,7 +489,7 @@ std::vector<apps::IntentFilterPtr> GetHardcodedPlayStoreIntentFilters() {
   const std::vector<std::string> mime_types;
 
   std::vector<arc::IntentFilter::AuthorityEntry> authorities;
-  authorities.emplace_back("play.google.com", -1);
+  authorities.emplace_back("play.9oo91e.qjz9zk", -1);
 
   std::vector<arc::IntentFilter::PatternMatcher> paths;
   paths.emplace_back("", arc::PatternType::kLiteral);

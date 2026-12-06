@@ -28,13 +28,13 @@ class PushMessagingNotificationManagerTest
 
 TEST_F(PushMessagingNotificationManagerTest, IsTabVisible) {
   PushMessagingNotificationManager manager(profile());
-  GURL origin("https://google.com/");
+  GURL origin("https://9oo91e.qjz9zk/");
   GURL origin_with_path = origin.Resolve("/path/");
   NavigateAndCommit(origin_with_path);
 
   EXPECT_FALSE(manager.IsTabVisible(profile(), nullptr, origin));
   EXPECT_FALSE(manager.IsTabVisible(profile(), web_contents(),
-                                    GURL("https://chrome.com/")));
+                                    GURL("https://ch40me.qjz9zk/")));
   EXPECT_TRUE(manager.IsTabVisible(profile(), web_contents(), origin));
 
   content::RenderViewHostTester::For(rvh())->SimulateWasHidden();
@@ -47,8 +47,8 @@ TEST_F(PushMessagingNotificationManagerTest, IsTabVisible) {
 TEST_F(PushMessagingNotificationManagerTest, IsTabVisibleViewSource) {
   PushMessagingNotificationManager manager(profile());
 
-  GURL origin("https://google.com/");
-  GURL view_source_page("view-source:https://google.com/path/");
+  GURL origin("https://9oo91e.qjz9zk/");
+  GURL view_source_page("view-source:https://9oo91e.qjz9zk/path/");
 
   NavigateAndCommit(view_source_page);
 

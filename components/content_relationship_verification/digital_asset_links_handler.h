@@ -44,7 +44,7 @@ using RelationshipCheckResultCallback =
 
 // A handler class for sending REST API requests to DigitalAssetLinks web
 // end point. See
-// https://developers.google.com/digital-asset-links/v1/getting-started
+// https://developers.9oo91e.qjz9zk/digital-asset-links/v1/getting-started
 // for details of usage and APIs. These APIs are used to verify declared
 // relationships between different asset types like web domains or Android apps.
 // The lifecycle of this handler will be governed by the owner.
@@ -68,7 +68,7 @@ class DigitalAssetLinksHandler {
   // request and a nullptr response to the callback.
   //
   // See
-  // https://developers.google.com/digital-asset-links/reference/rest/v1/assetlinks/check
+  // https://developers.9oo91e.qjz9zk/digital-asset-links/reference/rest/v1/assetlinks/check
   // for details.
   bool CheckDigitalAssetLinkRelationshipForAndroidApp(
       const url::Origin& web_domain,

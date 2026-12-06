@@ -21,7 +21,7 @@ namespace policy {
 namespace {
 
 static const char kUserInfoUrl[] =
-    "https://www.googleapis.com/oauth2/v1/userinfo";
+    "https://www.9oo91eapis.qjz9zk/oauth2/v1/userinfo";
 static const char kUserInfoResponse[] =
     "{"
     "  \"email\": \"test_user@test.com\","

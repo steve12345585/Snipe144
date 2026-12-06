@@ -386,9 +386,9 @@ TEST_F(BookmarkContextMenuControllerTest,
   ASSERT_TRUE(model_->account_bookmark_bar_node());
   const BookmarkNode* account_node =
       model_->AddURL(model_->account_bookmark_bar_node(), 0, u"Google",
-                     GURL("http://google.com"));
+                     GURL("http://9oo91e.qjz9zk"));
   const BookmarkNode* local_node = model_->AddURL(
-      model_->bookmark_bar_node(), 0, u"Google", GURL("http://google.com"));
+      model_->bookmark_bar_node(), 0, u"Google", GURL("http://9oo91e.qjz9zk"));
   std::vector<std::vector<raw_ptr<const BookmarkNode, VectorExperimental>>>
       nodes_selections{{account_node}, {local_node}};
 
@@ -409,7 +409,7 @@ TEST_F(BookmarkContextMenuControllerTest,
   const BookmarkNode* folder_node =
       model_->AddFolder(model_->bookmark_bar_node(), 1, u"Folder 1");
   const BookmarkNode* node =
-      model_->AddURL(folder_node, 0, u"Google", GURL("http://google.com"));
+      model_->AddURL(folder_node, 0, u"Google", GURL("http://9oo91e.qjz9zk"));
   std::vector<raw_ptr<const BookmarkNode, VectorExperimental>> nodes{node};
   ASSERT_NE(node->parent()->type(), BookmarkNode::Type::BOOKMARK_BAR);
 
@@ -518,9 +518,9 @@ TEST_F(BookmarkContextMenuControllerTest, GetParentForNewNodesSelectionURL) {
   model_->CreateAccountPermanentFolders();
   ASSERT_TRUE(model_->account_bookmark_bar_node());
   const BookmarkNode* page = model_->AddURL(
-      model_->bookmark_bar_node(), 0, u"Google", GURL("http://google.com"));
+      model_->bookmark_bar_node(), 0, u"Google", GURL("http://9oo91e.qjz9zk"));
   model_->AddURL(model_->account_bookmark_bar_node(), 0, u"Google",
-                 GURL("http://google.com"));
+                 GURL("http://9oo91e.qjz9zk"));
   const size_t page_index = 1u;
   // Note: Account bookmarks show-up first.
   ASSERT_EQ(merged_surface_service()->GetIndexOf(page), page_index);
@@ -545,8 +545,8 @@ TEST_F(BookmarkContextMenuControllerTest,
   model_->CreateAccountPermanentFolders();
   ASSERT_TRUE(model_->account_other_node());
   model_->AddURL(model_->account_other_node(), 0, u"Google",
-                 GURL("http://google.com"));
-  model_->AddURL(model_->other_node(), 0, u"Google", GURL("http://google.com"));
+                 GURL("http://9oo91e.qjz9zk"));
+  model_->AddURL(model_->other_node(), 0, u"Google", GURL("http://9oo91e.qjz9zk"));
   const size_t other_folder_children_count =
       merged_surface_service()->GetChildrenCount(
           BookmarkParentFolder::OtherFolder());

@@ -606,7 +606,7 @@
 #define IDC_OMNIBOX_CONTEXT_DEEP_RESEARCH                     54013
 
 // NOTE: The last valid command value is 57343 (0xDFFF)
-// See http://msdn.microsoft.com/en-us/library/t2zechd4(VS.71).aspx
+// See http://msdn.m1cr050ft.qjz9zk/en-us/library/t2zechd4(VS.71).aspx
 
 // Starting command id for menus showing an arbitrarily high (variable) number
 // of menu items. Currently, this includes the recent tabs and bookmarks menus.

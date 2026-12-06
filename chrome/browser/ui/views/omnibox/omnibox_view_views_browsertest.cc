@@ -297,7 +297,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, AyncDropCallback) {
 IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, DISABLED_SelectAllOnClick) {
   OmniboxView* omnibox_view = nullptr;
   ASSERT_NO_FATAL_FAILURE(GetOmniboxViewForBrowser(browser(), &omnibox_view));
-  omnibox_view->SetUserText(u"http://www.google.com/");
+  omnibox_view->SetUserText(u"http://www.9oo91e.qjz9zk/");
 
   // Take the focus away from the omnibox.
   ASSERT_NO_FATAL_FAILURE(ClickBrowserWindowCenter());
@@ -361,7 +361,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, DISABLED_SelectAllOnClick) {
 IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, DISABLED_SelectionClipboard) {
   OmniboxView* omnibox_view = nullptr;
   ASSERT_NO_FATAL_FAILURE(GetOmniboxViewForBrowser(browser(), &omnibox_view));
-  omnibox_view->SetUserText(u"http://www.google.com/");
+  omnibox_view->SetUserText(u"http://www.9oo91e.qjz9zk/");
   OmniboxViewViews* omnibox_view_views =
       static_cast<OmniboxViewViews*>(omnibox_view);
   ASSERT_TRUE(omnibox_view_views);
@@ -422,7 +422,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, SelectAllOnTap) {
 #endif
   OmniboxView* omnibox_view = nullptr;
   ASSERT_NO_FATAL_FAILURE(GetOmniboxViewForBrowser(browser(), &omnibox_view));
-  omnibox_view->SetUserText(u"http://www.google.com/");
+  omnibox_view->SetUserText(u"http://www.9oo91e.qjz9zk/");
 
   // Take the focus away from the omnibox.
   ASSERT_NO_FATAL_FAILURE(
@@ -500,7 +500,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, SelectAllOnTabToFocus) {
   OmniboxView* omnibox_view = nullptr;
   ASSERT_NO_FATAL_FAILURE(GetOmniboxViewForBrowser(browser(), &omnibox_view));
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com/")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk/")));
   // RevertAll after navigation to invalidate the selection range saved on blur.
   omnibox_view->RevertAll();
   EXPECT_FALSE(ui_test_utils::IsViewFocused(browser(), VIEW_ID_OMNIBOX));
@@ -522,7 +522,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, AccessibleTextSelection) {
       static_cast<OmniboxViewViews*>(omnibox_view);
 
   // Navigate to a URL.
-  std::u16string url = u"google.com";
+  std::u16string url = u"9oo91e.qjz9zk";
   omnibox_view->SetUserText(url);
   ui::AXNodeData data;
   omnibox_view_views->GetViewAccessibility().GetAccessibleNodeData(&data);
@@ -735,7 +735,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, FragmentUnescapedForDisplay) {
 IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, FriendlyAccessibleLabel) {
   OmniboxView* omnibox_view = nullptr;
   ASSERT_NO_FATAL_FAILURE(GetOmniboxViewForBrowser(browser(), &omnibox_view));
-  std::u16string match_url = u"https://google.com";
+  std::u16string match_url = u"https://9oo91e.qjz9zk";
   AutocompleteMatch match(nullptr, 500, false,
                           AutocompleteMatchType::HISTORY_TITLE);
   match.contents = match_url;
@@ -787,13 +787,13 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, FriendlyAccessibleLabel) {
   omnibox_view_views->OnTemporaryTextMaybeChanged(match_url, match, false,
                                                   false);
   omnibox_view->SelectAll(true);
-  EXPECT_EQ(u"https://google.com", omnibox_view_views->GetText());
+  EXPECT_EQ(u"https://9oo91e.qjz9zk", omnibox_view_views->GetText());
 
   // Test friendly label.
   const int kFriendlyPrefixLength = match.description.size() + 1;
   ui::AXNodeData node_data;
   omnibox_view_views->GetViewAccessibility().GetAccessibleNodeData(&node_data);
-  EXPECT_EQ(u"Google https://google.com location from history, 1 of 1",
+  EXPECT_EQ(u"Google https://9oo91e.qjz9zk location from history, 1 of 1",
             node_data.GetString16Attribute(ax::mojom::StringAttribute::kValue));
   // Selection offsets are moved over by length the inserted descriptive text
   // prefix ("Google") + 1 for the space.
@@ -816,19 +816,19 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, FriendlyAccessibleLabel) {
   set_selection_action_data.anchor_offset = kFriendlyPrefixLength + 3;
   omnibox_view_views->HandleAccessibleAction(set_selection_action_data);
 
-  EXPECT_EQ(u"https://google.com", omnibox_view_views->GetText());
+  EXPECT_EQ(u"https://9oo91e.qjz9zk", omnibox_view_views->GetText());
 
   // Type "x" to replace the selected "tt" with that character.
   ASSERT_TRUE(ui_test_utils::SendKeyPressSync(browser(), ui::VKEY_X, false,
                                               false, false, false));
   // Second character should be an "x" now.
-  EXPECT_EQ(u"hxps://google.com", omnibox_view_views->GetText());
+  EXPECT_EQ(u"hxps://9oo91e.qjz9zk", omnibox_view_views->GetText());
 
   // When editing starts, the accessible value becomes the same as the raw
   // edited text.
   node_data = ui::AXNodeData();
   omnibox_view_views->GetViewAccessibility().GetAccessibleNodeData(&node_data);
-  EXPECT_EQ(u"hxps://google.com",
+  EXPECT_EQ(u"hxps://9oo91e.qjz9zk",
             node_data.GetString16Attribute(ax::mojom::StringAttribute::kValue));
 }
 
@@ -841,7 +841,7 @@ IN_PROC_BROWSER_TEST_F(OmniboxViewViewsTest, AccessiblePopup) {
       static_cast<OmniboxViewViews*>(omnibox_view);
   chrome::FocusLocationBar(browser());
 
-  std::u16string match_url = u"https://google.com";
+  std::u16string match_url = u"https://9oo91e.qjz9zk";
   AutocompleteMatch match(nullptr, 500, false,
                           AutocompleteMatchType::HISTORY_TITLE);
   match.contents = match_url;

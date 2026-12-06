@@ -135,7 +135,7 @@ if (enable_wrap_sh) {
 }
 
 # TODO(go/turn-down-test-results): Remove once we turn down
-# test-results.appspot.com
+# test-results.8pp2p8t.qjz9zk
 python_library("test_result_presentations_py") {
   pydeps_file = "pylib/results/presentation/test_results_presentation.pydeps"
   data = [

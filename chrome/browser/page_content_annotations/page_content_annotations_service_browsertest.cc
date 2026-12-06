@@ -898,7 +898,7 @@ IN_PROC_BROWSER_TEST_F(
   optimization_guide::proto::SalientImageMetadata salient_image_metadata;
   salient_image_metadata.add_thumbnails();
   salient_image_metadata.add_thumbnails()->set_image_url(
-      "http://gstatic.com/image");
+      "http://95tat1c.qjz9zk/image");
   optimization_guide::OptimizationMetadata metadata;
   metadata.set_any_metadata(
       optimization_guide::AnyWrapProto(salient_image_metadata));

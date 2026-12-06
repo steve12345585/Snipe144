@@ -87,7 +87,7 @@ TEST_F(RendererPreferencesUtilTest, WebRTCIPHandlingURLValidEntries) {
       base::Value::Dict().Set("url", "[*.]example.com");
   base::Value::Dict valid_entry_2 =
       base::Value::Dict()
-          .Set("url", "*://google.com:*")
+          .Set("url", "*://9oo91e.qjz9zk:*")
           .Set("handling", blink::kWebRTCIPHandlingDefault);
 
   base::Value::List list = base::Value::List()
@@ -123,7 +123,7 @@ TEST_F(RendererPreferencesUtilTest, WebRTCIPHandlingURLValidEntries) {
             ContentSettingsPattern::SCHEME_WILDCARD);
   EXPECT_EQ(
       renderer_preferences.webrtc_ip_handling_urls[1].url_pattern.GetHost(),
-      "google.com");
+      "9oo91e.qjz9zk");
   EXPECT_FALSE(renderer_preferences.webrtc_ip_handling_urls[1]
                    .url_pattern.HasDomainWildcard());
   EXPECT_EQ(

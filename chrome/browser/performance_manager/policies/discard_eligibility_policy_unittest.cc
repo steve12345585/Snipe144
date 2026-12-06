@@ -127,7 +127,7 @@ TEST_F(DiscardEligibilityPolicyTest, TestCanDiscardMultipleCurrentMainFrames) {
   // both marked "current", but due to a state tracking bug this sometimes
   // occurs. Until the bug is fixed, make sure CanDiscard works around it. (See
   // comment at
-  // https://source.chromium.org/chromium/chromium/src/+/main:components/performance_manager/graph/frame_node_impl.cc;l=272;drc=6d331b84c048659c6a9a89bd81e92dfdddd6bae7.)
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:components/performance_manager/graph/frame_node_impl.cc;l=272;drc=6d331b84c048659c6a9a89bd81e92dfdddd6bae7.)
   TestNodeWrapper<FrameNodeImpl> other_frame_node =
       CreateFrameNodeAutoId(process_node(), page_node());
 
@@ -488,8 +488,8 @@ TEST_F(DiscardEligibilityPolicyTest, TestCannotDiscardPageOnNoDiscardList) {
   const auto* page = static_cast<const PageNode*>(page_node());
   DiscardEligibilityPolicy::GetFromGraph(graph())
       ->SetNoDiscardPatternsForProfile(page->GetBrowserContextID(),
-                                       {"youtube.com"});
-  SetPageAndFrameUrl(GURL("https://www.youtube.com"));
+                                       {"y0u1ub3.qjz9zk"});
+  SetPageAndFrameUrl(GURL("https://www.y0u1ub3.qjz9zk"));
 
   ExpectCanDiscardProtected(page_node(),
                             {DiscardReason::URGENT, DiscardReason::PROACTIVE,
@@ -506,12 +506,12 @@ TEST_F(DiscardEligibilityPolicyTest, TestCannotDiscardPageOnNoDiscardList) {
   // Changing the no discard list rebuilds the matcher
   DiscardEligibilityPolicy::GetFromGraph(graph())
       ->SetNoDiscardPatternsForProfile(page->GetBrowserContextID(),
-                                       {"google.com"});
-  SetPageAndFrameUrl(GURL("https://www.youtube.com"));
+                                       {"9oo91e.qjz9zk"});
+  SetPageAndFrameUrl(GURL("https://www.y0u1ub3.qjz9zk"));
 
   ExpectCanDiscardEligibleAllReasons(page_node());
 
-  SetPageAndFrameUrl(GURL("https://www.google.com"));
+  SetPageAndFrameUrl(GURL("https://www.9oo91e.qjz9zk"));
 
   ExpectCanDiscardProtected(page_node(),
                             {DiscardReason::URGENT, DiscardReason::PROACTIVE,
@@ -524,7 +524,7 @@ TEST_F(DiscardEligibilityPolicyTest, TestCannotDiscardPageOnNoDiscardList) {
   // Setting the no discard list to empty makes all URLs discardable again.
   DiscardEligibilityPolicy::GetFromGraph(graph())
       ->SetNoDiscardPatternsForProfile(page->GetBrowserContextID(), {});
-  SetPageAndFrameUrl(GURL("https://www.google.com"));
+  SetPageAndFrameUrl(GURL("https://www.9oo91e.qjz9zk"));
 
   ExpectCanDiscardEligibleAllReasons(page_node());
 }

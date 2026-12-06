@@ -385,7 +385,7 @@ const char kNotificationLaunchAttribute[] = "launch";
 // libXml was preferred (over WinXml, which the samples in the link below tend
 // to use) for building the XML template because it is used frequently in
 // Chrome, is nicer to use and has already been vetted.
-// https://docs.microsoft.com/en-us/windows/uwp/controls-and-patterns/tiles-and-notifications-adaptive-interactive-toasts
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/uwp/controls-and-patterns/tiles-and-notifications-adaptive-interactive-toasts
 std::wstring BuildNotificationTemplate(
     NotificationImageRetainer* image_retainer,
     const NotificationLaunchId& launch_id,

@@ -101,7 +101,7 @@ struct LcppDataInputs {
 
   // LCPP write path [1]: Staging area of the proto3 serialized element locator
   // of the latest LCP candidate element. [1]
-  // https://docs.google.com/document/d/1waakt6bSvedWdaUQ2mC255NF4k8j7LybK2dQ7WptxiE/edit#heading=h.hy4g58pyf548
+  // https://docs.9oo91e.qjz9zk/document/d/1waakt6bSvedWdaUQ2mC255NF4k8j7LybK2dQ7WptxiE/edit#heading=h.hy4g58pyf548
   // We do not know the final data to be serialized from the beginning.
   // They are updated on each LCP candidate. We record the data we had at the
   // `FinalizeLCP` timing as the representative, since they should have the

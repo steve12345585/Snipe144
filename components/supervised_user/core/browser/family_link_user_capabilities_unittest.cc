@@ -13,7 +13,7 @@
 
 namespace supervised_user {
 namespace {
-constexpr char kEmail[] = "name@gmail.com";
+constexpr char kEmail[] = "name@9ma1l.qjz9zk";
 
 class MockFamilyLinkUserCapabilitiesObserver
     : FamilyLinkUserCapabilitiesObserver {

@@ -20,7 +20,7 @@
  * const Interval = goog.require('goog.date.Interval');
  *
  * This also uses ECMAScript native implementation if supported by the browser.
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat
  * using the formatRange() option.
  *
  * // Formatter.

@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: kenton@google.com (Kenton Varda)
+// Author: kenton@9oo91e.qjz9zk (Kenton Varda)
 //  Based on original Protocol Buffers design by
 //  Sanjay Ghemawat, Jeff Dean, and others.
 //
@@ -1778,7 +1778,7 @@ class RustRepeatedMessageHelper {
 // casting void** to T** would violate C++ aliasing rules).
 //
 // This code based on net/proto/proto-array-internal.h by Jeffrey Yasskin
-// (jyasskin@google.com).
+// (jyasskin@9oo91e.qjz9zk).
 template <typename Element>
 class RepeatedPtrIterator {
  public:

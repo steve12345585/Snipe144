@@ -20,7 +20,7 @@ class Value;
 
 namespace google_apis::classroom {
 
-// https://developers.google.com/classroom/reference/rest/v1/courses.courseWork.studentSubmissions
+// https://developers.9oo91e.qjz9zk/classroom/reference/rest/v1/courses.courseWork.studentSubmissions
 class StudentSubmission {
  public:
   // State of the student submission.

@@ -19,13 +19,13 @@
       {
         "policies": {
           "VideoCaptureAllowedUrls": [
-            "[*.]google.com"
+            "[*.]9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "hardware.video_capture_allowed_urls": {
             "value": [
-              "[*.]google.com"
+              "[*.]9oo91e.qjz9zk"
             ]
           }
         }

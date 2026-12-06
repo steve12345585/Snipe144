@@ -345,7 +345,7 @@ TEST_F(ScoredHistoryMatchTest, MatchURLComponents) {
 
   {
     history::URLRow row(
-        MakeURLRow("http://www.google.com", "abcdef", 3, 30, 1));
+        MakeURLRow("http://www.9oo91e.qjz9zk", "abcdef", 3, 30, 1));
     PopulateWordStarts(row, &word_starts);
     ScoredHistoryMatchPublic scored_a(row, visits, u"g", Make1Term("g"),
                                       one_word_no_offset, word_starts, false, 1,

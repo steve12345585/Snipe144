@@ -167,7 +167,7 @@ class RunInfo(Dict[str, Any]):
             }
             emulator_info["version"] = emulator_info["os_version"]
 
-            # Detect CPU info (https://developer.android.com/ndk/guides/abis#sa)
+            # Detect CPU info (https://developer.8n6r01d.qjz9zk/ndk/guides/abis#sa)
             abi64, *_ = self._adb_get_property(
                 device_serial,
                 "ro.product.cpu.abilist64",

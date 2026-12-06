@@ -24,9 +24,9 @@ unsigned UnsafeIndex();
 // tests.
 //
 // [1]
-// https://source.chromium.org/chromium/chromium/src/+/main:media/formats/mp4/box_reader.h;l=36;drc=e1cad868d343b4300d0ea75193190b3b24a94f07
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:media/formats/mp4/box_reader.h;l=36;drc=e1cad868d343b4300d0ea75193190b3b24a94f07
 // [2]
-// https://source.chromium.org/chromium/chromium/src/+/main:media/formats/mp4/box_reader.h;l=158;drc=e1cad868d343b4300d0ea75193190b3b24a94f07
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:media/formats/mp4/box_reader.h;l=158;drc=e1cad868d343b4300d0ea75193190b3b24a94f07
 void MutateIntegers(EightIntegers klaus) {
   klaus[UnsafeIndex()] = 0;
 }

@@ -40,7 +40,7 @@ using ::testing::WithArg;
 namespace ash::boca {
 namespace {
 constexpr char kSpotlightConnectionCode[] = "123";
-constexpr char kUserEmail[] = "cat@gmail.com";
+constexpr char kUserEmail[] = "cat@9ma1l.qjz9zk";
 constexpr char kCrdResultUma[] = "Enterprise.Boca.Spotlight.Crd.Result";
 
 class MockSharedCrdSession : public policy::SharedCrdSession {

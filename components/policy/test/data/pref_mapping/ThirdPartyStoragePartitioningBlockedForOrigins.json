@@ -20,14 +20,14 @@
       {
         "policies": {
           "ThirdPartyStoragePartitioningBlockedForOrigins": [
-            "google.com",
+            "9oo91e.qjz9zk",
             "[*.]example.edu"
           ]
         },
         "prefs": {
           "profile.managed_third_party_storage_partitioning_blocked_for_origins": {
             "value": [
-              "google.com",
+              "9oo91e.qjz9zk",
               "[*.]example.edu"
             ]
           }

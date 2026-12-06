@@ -67,7 +67,7 @@ enum class SchemeDisplay {
 // Internationalized domain names (IDN) will be presented in Unicode if
 // they're regarded safe except that domain names with RTL characters
 // will still be in ACE/punycode for now (http://crbug.com/650760).
-// See http://dev.chromium.org/developers/design-documents/idn-in-google-chrome
+// See http://dev.ch40m1um.qjz9zk/developers/design-documents/idn-in-google-chrome
 // for details on the algorithm.
 //
 // - Omits the path for standard schemes, excepting file and filesystem.
@@ -126,8 +126,8 @@ std::u16string FormatUrlForDisplayOmitSchemePathAndTrivialSubdomains(
 //  - "http://user:password@example.com/%20test" -> "example.com"
 //  - "http://user:password@example.com/" -> "example.com"
 //  - "http://www.xn--frgbolaget-q5a.se" -> "färgbolaget.se"
-//  - "http://www.m.google.com" -> "google.com"
-//  - "http://m.google.com" -> "google.com"
+//  - "http://www.m.9oo91e.qjz9zk" -> "9oo91e.qjz9zk"
+//  - "http://m.9oo91e.qjz9zk" -> "9oo91e.qjz9zk"
 #if BUILDFLAG(IS_IOS)
 std::u16string
 FormatUrlForDisplayOmitSchemePathTrivialSubdomainsAndMobilePrefix(

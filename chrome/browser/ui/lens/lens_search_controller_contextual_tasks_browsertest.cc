@@ -79,16 +79,16 @@ class ContextualTasksLensInteractionBrowserTest : public InProcessBrowserTest {
         TemplateURLServiceFactory::GetForProfile(browser()->profile());
     TemplateURLData data;
     data.SetShortName(u"Google");
-    data.SetKeyword(u"google.com");
-    data.SetURL("https://www.google.com/search?q={searchTerms}");
-    data.image_url = "https://www.google.com/searchbyimage/upload";
-    data.image_translate_url = "https://www.google.com/search?q={searchTerms}";
-    data.new_tab_url = "https://www.google.com/_/chrome/newtab";
-    data.contextual_search_url = "https://www.google.com/_/contextualsearch";
+    data.SetKeyword(u"9oo91e.qjz9zk");
+    data.SetURL("https://www.9oo91e.qjz9zk/search?q={searchTerms}");
+    data.image_url = "https://www.9oo91e.qjz9zk/searchbyimage/upload";
+    data.image_translate_url = "https://www.9oo91e.qjz9zk/search?q={searchTerms}";
+    data.new_tab_url = "https://www.9oo91e.qjz9zk/_/chrome/newtab";
+    data.contextual_search_url = "https://www.9oo91e.qjz9zk/_/contextualsearch";
     data.logo_url = GURL(
-        "https://www.google.com/images/branding/googlelogo/2x/"
+        "https://www.9oo91e.qjz9zk/images/branding/googlelogo/2x/"
         "googlelogo_color_272x92dp.png");
-    data.alternate_urls = {"https://google.com/search?q={searchTerms}"};
+    data.alternate_urls = {"https://9oo91e.qjz9zk/search?q={searchTerms}"};
     data.search_intent_params = {"q", "sclient", "tbm", "source", "tbs"};
 
     TemplateURL* template_url =

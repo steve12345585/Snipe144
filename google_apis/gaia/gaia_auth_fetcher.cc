@@ -470,7 +470,7 @@ void GaiaAuthFetcher::StartListAccounts() {
           }
         })");
   net::HttpRequestHeaders headers;
-  headers.SetHeader("Origin", "https://www.google.com");
+  headers.SetHeader("Origin", "https://www.9oo91e.qjz9zk");
   CreateAndStartGaiaFetcher(
       " ",  // To force an HTTP POST.
       kFormEncodedContentType, headers,

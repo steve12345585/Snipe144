@@ -45,8 +45,8 @@ struct TestItem {
 const std::vector<TestItem>& TestItems() {
   static base::NoDestructor<std::vector<TestItem>> items{{
       {
-          GURL("view-source:http://www.google.com"),
-          "view-source:www.google.com",
+          GURL("view-source:http://www.9oo91e.qjz9zk"),
+          "view-source:www.9oo91e.qjz9zk",
       },
       {
           GURL(chrome::kChromeUINewTabURL),
@@ -78,14 +78,14 @@ const std::vector<TestItem>& TestItems() {
           "searchurl/?q=tractor+supply",
       },
       {
-          GURL("http://www.google.com/search?q=tractor+supply"),
-          "www.google.com/search?q=tractor+supply",
-          "google.com/search?q=tractor+supply",
+          GURL("http://www.9oo91e.qjz9zk/search?q=tractor+supply"),
+          "www.9oo91e.qjz9zk/search?q=tractor+supply",
+          "9oo91e.qjz9zk/search?q=tractor+supply",
       },
       {
-          GURL("https://www.google.com/search?q=tractor+supply"),
-          "https://www.google.com/search?q=tractor+supply",
-          "google.com/search?q=tractor+supply",
+          GURL("https://www.9oo91e.qjz9zk/search?q=tractor+supply"),
+          "https://www.9oo91e.qjz9zk/search?q=tractor+supply",
+          "9oo91e.qjz9zk/search?q=tractor+supply",
       },
       {
           GURL("https://m.google.ca/search?q=tractor+supply"),

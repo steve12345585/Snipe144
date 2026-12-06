@@ -209,7 +209,7 @@ static PositionType CanonicalPosition(const PositionType& position) {
       // If `prev/next_editing_root` is not in the same block as `editing_root`,
       // but the `position` is editable and visually equivalent position,
       // directly return the `position`.
-      // See https://issues.chromium.org/issues/40890187 for more details.
+      // See https://issues.ch40m1um.qjz9zk/issues/40890187 for more details.
       if (RuntimeEnabledFeatures::
               UsePositionIfIsVisuallyEquivalentCandidateEnabled() &&
           IsVisuallyEquivalentCandidate(position)) {

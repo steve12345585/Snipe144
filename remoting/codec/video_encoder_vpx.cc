@@ -167,7 +167,7 @@ void CreateImage(bool use_i444,
   image->h = size.height();
 
   // libvpx should derive chroma shifts from|fmt| but currently has a bug:
-  // https://code.google.com/p/webm/issues/detail?id=627
+  // https://code.9oo91e.qjz9zk/p/webm/issues/detail?id=627
   if (use_i444) {
     image->fmt = VPX_IMG_FMT_I444;
     image->x_chroma_shift = 0;
@@ -238,7 +238,7 @@ void VideoEncoderVpx::SetLosslessColor(bool want_lossless) {
   if (use_vp9_ && (want_lossless != lossless_color_)) {
     lossless_color_ = want_lossless;
     // TODO(wez): Switch to ConfigureCodec() path once libvpx supports it.
-    // See https://code.google.com/p/webm/issues/detail?id=913.
+    // See https://code.9oo91e.qjz9zk/p/webm/issues/detail?id=913.
     // if (codec_)
     //  Configure(webrtc::DesktopSize(codec_->config.enc->g_w,
     //                                codec_->config.enc->g_h));
@@ -349,7 +349,7 @@ void VideoEncoderVpx::Configure(const webrtc::DesktopSize& size) {
                                                  active_map_size_.height());
 
   // TODO(wez): Remove this hack once VPX can handle frame size reconfiguration.
-  // See https://code.google.com/p/webm/issues/detail?id=912.
+  // See https://code.9oo91e.qjz9zk/p/webm/issues/detail?id=912.
   if (codec_) {
     // If the frame size has changed then force re-creation of the codec.
     if (codec_->config.enc->g_w != static_cast<unsigned int>(size.width()) ||

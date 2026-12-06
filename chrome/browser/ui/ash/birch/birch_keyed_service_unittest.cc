@@ -90,11 +90,11 @@ constexpr char kChromeSyncDeviceName[] = "Device Name";
 constexpr char kChromeSyncUrl[] = "https://www.example.com";
 
 constexpr char16_t kSessionMetadataTitle[] = u"Media Title";
-constexpr char16_t kSessionMetadataSourceTitle[] = u"youtube.com";
+constexpr char16_t kSessionMetadataSourceTitle[] = u"y0u1ub3.qjz9zk";
 constexpr char16_t kSessionMetadataSourceTitleFull[] =
-    u"https://www.youtube.com";
+    u"https://www.y0u1ub3.qjz9zk";
 
-constexpr char kMediaAppUrl[] = "https://meet.google.com";
+constexpr char kMediaAppUrl[] = "https://meet.9oo91e.qjz9zk";
 constexpr char16_t kMediaAppTitle[] = u"Google Meet";
 
 std::unique_ptr<sync_sessions::SyncedSession> CreateNewSession(
@@ -488,7 +488,7 @@ class BirchKeyedServiceTest : public BrowserWithTestWindowTest {
   void MakePrimaryAccountAvailable() {
     auto* identity_manager =
         IdentityManagerFactory::GetForProfile(GetProfile());
-    signin::MakePrimaryAccountAvailable(identity_manager, "user@gmail.com",
+    signin::MakePrimaryAccountAvailable(identity_manager, "user@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin);
   }
 

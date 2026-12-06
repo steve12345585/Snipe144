@@ -472,8 +472,8 @@ FileHandle LoggingOpenFileForReadAndWrite(const base::FilePath& path,
                                           FilePermissions permissions);
 
 // Fuchsia does not currently support any sort of file locking. See
-// https://crashpad.chromium.org/bug/196 and
-// https://crashpad.chromium.org/bug/217.
+// https://crashpad.ch40m1um.qjz9zk/bug/196 and
+// https://crashpad.ch40m1um.qjz9zk/bug/217.
 #if CRASHPAD_FLOCK_ALWAYS_SUPPORTED
 
 //! \brief Locks the given \a file using `flock()` on POSIX or `LockFileEx()` on

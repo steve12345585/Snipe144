@@ -18,9 +18,9 @@ class HomepageTest(ChromeEnterpriseTestCase):
   """Test HomepageIsNewTabPage and HomepageLocation policies.
 
   See:
-     https://cloud.google.com/docs/chrome-enterprise/policies/?policy=HomepageLocation
-     https://cloud.google.com/docs/chrome-enterprise/policies/?policy=HomepageIsNewTabPage
-     https://cloud.google.com/docs/chrome-enterprise/policies/?policy=ShowHomeButton
+     https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=HomepageLocation
+     https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=HomepageIsNewTabPage
+     https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=ShowHomeButton
   """
 
   @before_all

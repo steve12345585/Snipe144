@@ -29,7 +29,7 @@ if str(_BUILD_ANDROID_GYP_PATH) not in sys.path:
 from util import build_utils
 
 # Refer to parse_tree.cc for GN AST implementation details:
-# https://gn.googlesource.com/gn/+/refs/heads/main/src/gn/parse_tree.cc
+# https://gn.9oo91esource.qjz9zk/gn/+/refs/heads/main/src/gn/parse_tree.cc
 # These constants should match corresponding entries in parse_tree.cc.
 # TODO: Add high-level details for the expected data structure.
 NODE_CHILD = 'child'

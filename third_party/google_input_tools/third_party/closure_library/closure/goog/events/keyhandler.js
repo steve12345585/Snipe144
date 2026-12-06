@@ -99,8 +99,8 @@
  * p:     undefined      80 undefined
  * P:     undefined      80 undefined
  *
- * @author arv@google.com (Erik Arvidsson)
- * @author eae@google.com (Emil A Eklund)
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson)
+ * @author eae@9oo91e.qjz9zk (Emil A Eklund)
  * @see ../demos/keyhandler.html
  */
 

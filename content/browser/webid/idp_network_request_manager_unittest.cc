@@ -834,8 +834,8 @@ TEST_F(IdpNetworkRequestManagerTest, ComputeWellKnownUrl) {
             ComputeWellKnownUrl(GURL("https://localhost:8000/test/"),
                                 kWellKnownPath));
 
-  EXPECT_EQ("https://google.com/.well-known/web-identity",
-            ComputeWellKnownUrl(GURL("https://www.google.com:8000/test/"),
+  EXPECT_EQ("https://9oo91e.qjz9zk/.well-known/web-identity",
+            ComputeWellKnownUrl(GURL("https://www.9oo91e.qjz9zk:8000/test/"),
                                 kWellKnownPath));
 
   EXPECT_EQ(std::nullopt, ComputeWellKnownUrl(GURL("https://192.101.0.1/test/"),

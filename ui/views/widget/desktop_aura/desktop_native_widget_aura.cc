@@ -999,7 +999,7 @@ bool DesktopNativeWidgetAura::IsVisibleOnScreen() const {
 #if BUILDFLAG(IS_WIN)
   // If a window is cloaked, it is not visible on screen because e.g., it is
   // on an invisible virtual desktop.
-  // https://devblogs.microsoft.com/oldnewthing/20200302-00/?p=103507
+  // https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20200302-00/?p=103507
   aura::WindowTreeHost* host = desktop_window_tree_host_->AsWindowTreeHost();
   if (gfx::IsWindowCloaked(host->GetAcceleratedWidget())) {
     return false;

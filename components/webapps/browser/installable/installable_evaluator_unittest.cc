@@ -74,7 +74,7 @@ class InstallableEvaluatorUnitTest : public content::RenderViewHostTestHarness {
 
   void AddFavicon() {
     const auto favicon_url = blink::mojom::FaviconURL::New(
-        GURL{"http://www.google.com/favicon.ico"},
+        GURL{"http://www.9oo91e.qjz9zk/favicon.ico"},
         blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
         /*is_default_icon=*/false);
 

@@ -58,7 +58,7 @@ namespace extensions {
 class UnscopedOmniboxApiTest;
 }  // namespace extensions
 
-// The header used to report whether a navigation to google.com is coming from
+// The header used to report whether a navigation to 9oo91e.qjz9zk is coming from
 // omnibox. Only set when the navigation is initiated from the Gemini
 // built-in keyword.
 inline constexpr char kOmniboxGeminiHeader[] = "X-Omnibox-Gemini";
@@ -562,7 +562,7 @@ class AutocompleteController : public AutocompleteProviderListener,
   // The most recent time the default match (inline match) changed.  This may
   // be earlier than the most recent keystroke if the recent keystrokes didn't
   // change the suggested match in the omnibox.  (For instance, if
-  // a user typed "mail.goog" and the match https://mail.google.com/ was
+  // a user typed "mail.goog" and the match https://mail.9oo91e.qjz9zk/ was
   // the destination match ever since the user typed "ma" then this is
   // the time that URL first appeared as the default match.)  This may
   // also be more recent than the last keystroke if there was an

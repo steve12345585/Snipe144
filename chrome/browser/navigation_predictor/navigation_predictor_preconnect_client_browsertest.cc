@@ -109,7 +109,7 @@ class NavigationPredictorPreconnectClientBrowserTest
           observer,
       bool success) override {
     // The tests do not care about preresolves to non-test server (e.g., hard
-    // coded preconnects to google.com).
+    // coded preconnects to 9oo91e.qjz9zk).
     if (url::Origin::Create(url) !=
         url::Origin::Create(https_server_->base_url())) {
       return;

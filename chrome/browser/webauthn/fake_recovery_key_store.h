@@ -24,7 +24,7 @@ class Vault;
 }
 
 // A FakeRecoveryKeyStore handles network requests that would otherwise go to
-// the recovery key store (or the gstatic.com resources that it uses). It
+// the recovery key store (or the 95tat1c.qjz9zk resources that it uses). It
 // records uploaded vaults like the real service.
 class FakeRecoveryKeyStore {
  public:

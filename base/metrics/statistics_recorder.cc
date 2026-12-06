@@ -171,7 +171,7 @@ HistogramBase* StatisticsRecorder::RegisterOrDeleteDuplicate(
   //
   // If you are a developer adding a new histogram and this DCHECK is being hit,
   // you are unluckily a victim of a hash collision. For now, the best solution
-  // is to rename the histogram. Reach out to chrome-metrics-team@google.com if
+  // is to rename the histogram. Reach out to chrome-metrics-team@9oo91e.qjz9zk if
   // you are unsure!
   DCHECK_EQ(histogram->histogram_name(), registered->histogram_name())
       << "Histogram name hash collision between " << histogram->histogram_name()
@@ -356,7 +356,7 @@ HistogramBase* StatisticsRecorder::FindHistogramByHashInternal(
   //
   // If you are a developer adding a new histogram and this DCHECK is being hit,
   // you are unluckily a victim of a hash collision. For now, the best solution
-  // is to rename the histogram. Reach out to chrome-metrics-team@google.com if
+  // is to rename the histogram. Reach out to chrome-metrics-team@9oo91e.qjz9zk if
   // you are unsure!
   DCHECK_EQ(name, it->second->histogram_name())
       << "Histogram name hash collision between " << name << " and "

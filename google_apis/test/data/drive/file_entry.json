@@ -2,9 +2,9 @@
  "kind": "drive#file",
  "id": "0B4v7G8yEYAWHUmRrU2lMS2hLABC",
  "etag": "\"WtRjAPZWbDA7_fkFjc5ojsEvDEF/MTM0MzM2NzgwMDIXYZ\"",
- "selfLink": "https://www.googleapis.com/drive/v2/files/0B4v7G8yEYAWHUmRrU2lMS2hLABC",
- "webContentLink": "https://docs.google.com/uc?id=0B4v7G8yEYAWHUmRrU2lMS2hLABC&export=download",
- "alternateLink": "https://docs.google.com/file/d/0B4v7G8yEYAWHUmRrU2lMS2hLABC/edit",
+ "selfLink": "https://www.9oo91eapis.qjz9zk/drive/v2/files/0B4v7G8yEYAWHUmRrU2lMS2hLABC",
+ "webContentLink": "https://docs.9oo91e.qjz9zk/uc?id=0B4v7G8yEYAWHUmRrU2lMS2hLABC&export=download",
+ "alternateLink": "https://docs.9oo91e.qjz9zk/file/d/0B4v7G8yEYAWHUmRrU2lMS2hLABC/edit",
  "title": "My first file data",
  "mimeType": "application/octet-stream",
  "labels": {
@@ -22,8 +22,8 @@
   {
    "kind": "drive#parentReference",
    "id": "0B4v7G8yEYAWHYW1OcExsUVZLABC",
-   "selfLink": "https://www.googleapis.com/drive/v2/files/0B4v7G8yEYAWHNGpYVHJINEFFABC/parents/0B4v7G8yEYAWHYW1OcExsUVZLABC",
-   "parentLink": "https://www.googleapis.com/drive/v2/files/0B4v7G8yEYAWHYW1OcExsUVZLABC",
+   "selfLink": "https://www.9oo91eapis.qjz9zk/drive/v2/files/0B4v7G8yEYAWHNGpYVHJINEFFABC/parents/0B4v7G8yEYAWHYW1OcExsUVZLABC",
+   "parentLink": "https://www.9oo91eapis.qjz9zk/drive/v2/files/0B4v7G8yEYAWHYW1OcExsUVZLABC",
    "isRoot": false
   }
  ],

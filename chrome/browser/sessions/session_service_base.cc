@@ -619,7 +619,7 @@ void SessionServiceBase::BuildCommandsForTab(
       sessions::CreateLastActiveTimeCommand(session_id,
                                             tab->GetLastActiveTime()));
 
-  // TODO(stahon@microsoft.com) This might be movable to SessionService
+  // TODO(stahon@m1cr050ft.qjz9zk) This might be movable to SessionService
   // when Chrome OS uses AppSessionService for app restores.
   // For now it needs to stay to support SessionService restoring apps.
   std::string app_id = apps::GetAppIdForWebContents(tab);

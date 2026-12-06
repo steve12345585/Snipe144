@@ -290,7 +290,16 @@ ResultExpr NetworkProcessPolicy::EvaluateSyscall(int sysno) const {
       // struct pointer to pass its arguments. So this rewrites socketcall()
       // calls into direct sockets-API syscalls, which will be filtered like
       // normal.
+#if defined(__i386__)
+      // SnipeBrowser i386: the SIGSYS socketcall-rewrite path is broken on
+      // 32-bit (glibc uses socketcall; the rewrite fails and connect() EPERMs,
+      // killing all networking — diagnosed via SNIPECRUMB probes). The network
+    // service is the legitimate socket owner, so allow socketcall directly
+      // as upstream already does when rewriting is unavailable.
+      return Allow();
+#else
       return CanRewriteSocketcall() ? RewriteSocketcallSIGSYS() : Allow();
+#endif
 #endif
   }
 

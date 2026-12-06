@@ -230,7 +230,7 @@ class BusinessInsiderScrollWhileLoadingMobile2021(BusinessInsiderMobile2021):
 
 class FacebookMobileStory2019(_ArticleBrowsingStory):
   NAME = 'browse:social:facebook:2019'
-  URL = 'https://www.facebook.com/rihanna'
+  URL = 'https://www.f8c3b00k.qjz9zk/rihanna'
   ITEM_SELECTOR = '._5msj'
   MAIN_PAGE_SCROLL_REPEAT = 1
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
@@ -258,7 +258,7 @@ class FacebookMobileStory2019(_ArticleBrowsingStory):
 
 class FacebookDesktopStory(_ArticleBrowsingStory):
   NAME = 'browse:social:facebook'
-  URL = 'https://www.facebook.com/rihanna'
+  URL = 'https://www.f8c3b00k.qjz9zk/rihanna'
   ITEM_SELECTOR = '._4-eo'
   IS_SINGLE_PAGE_APP = True
   # Web-page-replay does not work for this website:
@@ -428,7 +428,7 @@ class GoogleAmpStory2018(_ArticleBrowsingStory):
     news articles and then load the first amp link.
   """
   NAME = 'browse:search:amp:2018'
-  URL = 'https://www.google.com/search?q=news&hl=en'
+  URL = 'https://www.9oo91e.qjz9zk/search?q=news&hl=en'
   # Need to find the first card in the news section that has an amp
   # indicator on it
   ITEM_SELECTOR = '.sm62ie > a[class*="amp_r"]'
@@ -450,7 +450,7 @@ class GoogleAmpSXGStory2019(_ArticleBrowsingStory):
   NAME = 'browse:search:amp:sxg:2019'
   # Specific URL for site that supports SXG, travel.yahoo.co.jp
   # pylint: disable=line-too-long
-  URL='https://www.google.com/search?q=%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%80%80%E3%83%A4%E3%83%95%E3%83%BC%E3%80%80%E3%83%9B%E3%83%86%E3%83%AB&esrch=SignedExchange::Demo'
+  URL='https://www.9oo91e.qjz9zk/search?q=%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%80%80%E3%83%A4%E3%83%95%E3%83%BC%E3%80%80%E3%83%9B%E3%83%86%E3%83%AB&esrch=SignedExchange::Demo'
   # Need to find the SXG AMPlink in the results
   ITEM_SELECTOR = 'a > div > span[aria-label="AMP logo"]'
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
@@ -474,7 +474,7 @@ class GoogleAmpSXGStory2019(_ArticleBrowsingStory):
 class GoogleDesktopStory2018(_ArticleBrowsingStory):
   """
   A typical google search story:
-    _ Start at https://www.google.com/search?q=flower
+    _ Start at https://www.9oo91e.qjz9zk/search?q=flower
     _ Click on the wikipedia link & navigate to
       https://en.wikipedia.org/wiki/Flower
     _ Scroll down the wikipedia page about flower.
@@ -486,7 +486,7 @@ class GoogleDesktopStory2018(_ArticleBrowsingStory):
 
   """
   NAME = 'browse:search:google:2020'
-  URL = 'https://www.google.com/search?q=flower&hl=en'
+  URL = 'https://www.9oo91e.qjz9zk/search?q=flower&hl=en'
   _SEARCH_BOX_SELECTOR = 'input[aria-label="Search"]'
   _SEARCH_PAGE_2_SELECTOR = 'a[aria-label="Page 2"]'
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
@@ -681,7 +681,7 @@ class YouTubeMobileStory2019(_MediaBrowsingStory):
   watch each video for few seconds.
   """
   NAME = 'browse:media:youtube:2019'
-  URL = 'https://m.youtube.com/watch?v=TcMBFSGVi1c&autoplay=false'
+  URL = 'https://m.y0u1ub3.qjz9zk/watch?v=TcMBFSGVi1c&autoplay=false'
   ITEM_SELECTOR = '.compact-media-item > a'
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
   IS_SINGLE_PAGE_APP = True
@@ -698,7 +698,7 @@ class YouTubeDesktopStory2019(_MediaBrowsingStory):
   watch each video for a few seconds.
   """
   NAME = 'browse:media:youtube:2019'
-  URL = 'https://www.youtube.com/watch?v=QGfhS1hfTWw&autoplay=0'
+  URL = 'https://www.y0u1ub3.qjz9zk/watch?v=QGfhS1hfTWw&autoplay=0'
   ITEM_SELECTOR = 'ytd-compact-video-renderer.ytd-watch-next-secondary-results-renderer a'
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   IS_SINGLE_PAGE_APP = True
@@ -841,7 +841,7 @@ class PhotoshopWarmStartupDesktopStory2021(_MediaBrowsingStory):
     # Navigate to a different page to start a new renderer process. The
     # original process stores the wasm module of photoshop in an in-process
     # cache.
-    action_runner.Navigate('https://www.google.com/')
+    action_runner.Navigate('https://www.9oo91e.qjz9zk/')
     action_runner.Wait(1)
     warmup_script = js_template.Render(self.WARMUP_RUNS_SCRIPT)
     # The second navigation to photoshop stores the compiled wasm module in the
@@ -856,7 +856,7 @@ class PhotoshopWarmStartupDesktopStory2021(_MediaBrowsingStory):
     # compiled module into the cache.
     action_runner.Wait(30)
     # Reset the renderer process again.
-    action_runner.Navigate('https://www.google.com/')
+    action_runner.Navigate('https://www.9oo91e.qjz9zk/')
     action_runner.Wait(1)
     measurement_script = js_template.Render(
         '''{{@events_reported_by_page}}
@@ -918,7 +918,7 @@ class YouTubeTVDesktopStory2019(_MediaBrowsingStory):
   and watch each video for a few seconds.
   """
   NAME = 'browse:media:youtubetv:2019'
-  URL = 'https://www.youtube.com/tv#/watch/ads/control?v=PxrnoGyBw4E&resume'
+  URL = 'https://www.y0u1ub3.qjz9zk/tv#/watch/ads/control?v=PxrnoGyBw4E&resume'
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   TAGS = [story_tags.YEAR_2019]
 
@@ -998,8 +998,8 @@ class YouTubeTVDesktopWatchStory2020(_MediaBrowsingStory):
   and watch each video for a few seconds.
   """
   NAME = 'browse:media:youtubetv_watch:2020'
-  URL = ('https://www.youtube.com/tv?'
-         'env_adsUrl=http%3A%2F%2Fvastsynthesizer.appspot.com'
+  URL = ('https://www.y0u1ub3.qjz9zk/tv?'
+         'env_adsUrl=http%3A%2F%2Fvastsynthesizer.8pp2p8t.qjz9zk'
          '%2Fyshi_trv_instream_10s#/watch?v=Ylo257Av-qQ')
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   TAGS = [story_tags.YEAR_2020]
@@ -1055,7 +1055,7 @@ class FacebookPhotosMobileStory2019(_MediaBrowsingStory):
   """
   NAME = 'browse:media:facebook_photos:2019'
   URL = (
-      'https://m.facebook.com/rihanna/photos/a.10152251658271676/10156761246686676/?type=3&source=54')
+      'https://m.f8c3b00k.qjz9zk/rihanna/photos/a.10152251658271676/10156761246686676/?type=3&source=54')
   ITEM_SELECTOR = '._57-r.touchable'
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
   IS_SINGLE_PAGE_APP = True
@@ -1134,7 +1134,7 @@ class GooglePlayStoreMobileStory(_MediaBrowsingStory):
   and click "see more" of a middle category (last before second scroll).
   """
   NAME = 'browse:media:googleplaystore:2019'
-  URL = 'https://play.google.com/store/movies'
+  URL = 'https://play.9oo91e.qjz9zk/store/movies'
   ITEM_SELECTOR = ''
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
   IS_SINGLE_PAGE_APP = True
@@ -1158,7 +1158,7 @@ class GooglePlayStoreDesktopStory(_MediaBrowsingStory):
   and click "see more" of a middle category (last before second scroll).
   """
   NAME = 'browse:media:googleplaystore:2021'
-  URL = 'https://play.google.com/store/movies'
+  URL = 'https://play.9oo91e.qjz9zk/store/movies'
   ITEM_SELECTOR = ''
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   IS_SINGLE_PAGE_APP = True
@@ -1278,7 +1278,7 @@ class GoogleMapsMobileStory2019(system_health_story.SystemHealthStory):
   directions to a chosen restaurant from search results.
   """
   NAME = 'browse:tools:maps:2019'
-  URL = 'https://maps.google.com/maps?force=pwa&source=mlpwa'
+  URL = 'https://maps.9oo91e.qjz9zk/maps?force=pwa&source=mlpwa'
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
   TAGS = [
       story_tags.HEALTH_CHECK, story_tags.EMERGING_MARKET, story_tags.YEAR_2019
@@ -1331,19 +1331,19 @@ class GoogleMapsMobileStory2019(system_health_story.SystemHealthStory):
 class GoogleMapsStory2019(_BrowsingStory):
   """
   Google maps story:
-    _ Start at https://www.maps.google.com/maps
+    _ Start at https://www.maps.9oo91e.qjz9zk/maps
     _ Search for "restaurents near me" and wait for 4 sec.
     _ Click ZoomIn two times, waiting for 3 sec in between.
     _ Scroll the map horizontally and vertically.
     _ Pick a restaurant and ask for directions.
   """
   # When recording this story:
-  # Force tactile using this: http://google.com/maps?force=tt
-  # Force webgl using this: http://google.com/maps?force=webgl
+  # Force tactile using this: http://9oo91e.qjz9zk/maps?force=tt
+  # Force webgl using this: http://9oo91e.qjz9zk/maps?force=webgl
   # Reduce the speed as mentioned in the comment below for
   # RepeatableBrowserDrivenScroll
   NAME = 'browse:tools:maps:2019'
-  URL = 'https://www.google.com/maps'
+  URL = 'https://www.9oo91e.qjz9zk/maps'
   _MAPS_SEARCH_BOX_SELECTOR = '#searchboxinput'
   _MAPS_UPDATE_RESULTS_SELECTOR = '#section-query-on-pan-checkbox-id'
   _MAPS_ZOOM_IN_SELECTOR = '#widget-zoom-in'
@@ -1525,22 +1525,22 @@ class _GmailBrowsingStory(system_health_story.SystemHealthStory):
     else:
       google_login.NewLoginGoogleAccount(action_runner, 'googletest')
 
-      # Navigating to http://mail.google.com immediately leads to an infinite
+      # Navigating to http://mail.9oo91e.qjz9zk immediately leads to an infinite
       # redirection loop due to a bug in WPR (see
-      # https://bugs.chromium.org/p/chromium/issues/detail?id=1036791). We
+      # https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1036791). We
       # therefore first navigate to a dummy sub-URL to set up the session and
       # hit the resulting redirection loop. Afterwards, we can safely navigate
-      # to http://mail.google.com.
+      # to http://mail.9oo91e.qjz9zk.
       action_runner.tab.WaitForDocumentReadyStateToBeComplete()
       action_runner.Navigate(
-          'https://mail.google.com/mail/mu/mp/872/trigger_redirection_loop')
+          'https://mail.9oo91e.qjz9zk/mail/mu/mp/872/trigger_redirection_loop')
       action_runner.tab.WaitForDocumentReadyStateToBeComplete()
 
 
 class GmailLabelClickStory2020(_GmailBrowsingStory):
   NAME = 'browse:tools:gmail-labelclick:2020'
   # Needs to be http and not https.
-  URL = 'http://mail.google.com/'
+  URL = 'http://mail.9oo91e.qjz9zk/'
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   TAGS = [story_tags.YEAR_2020]
 
@@ -1591,7 +1591,7 @@ class GmailLabelClickStory2020(_GmailBrowsingStory):
 class GmailOpenConversationStory2020(_GmailBrowsingStory):
   NAME = 'browse:tools:gmail-openconversation:2020'
   # Needs to be http and not https.
-  URL = 'http://mail.google.com/'
+  URL = 'http://mail.9oo91e.qjz9zk/'
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   TAGS = [story_tags.YEAR_2020]
 
@@ -1635,7 +1635,7 @@ class GmailOpenConversationStory2020(_GmailBrowsingStory):
 class GmailSearchStory2020(_GmailBrowsingStory):
   NAME = 'browse:tools:gmail-search:2020'
   # Needs to be http and not https.
-  URL = 'http://mail.google.com/'
+  URL = 'http://mail.9oo91e.qjz9zk/'
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   TAGS = [story_tags.YEAR_2020]
 
@@ -1683,7 +1683,7 @@ class GmailSearchStory2020(_GmailBrowsingStory):
 class GmailComposeStory2020(_GmailBrowsingStory):
   NAME = 'browse:tools:gmail-compose:2020'
   # Needs to be http and not https.
-  URL = 'http://mail.google.com/'
+  URL = 'http://mail.9oo91e.qjz9zk/'
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   TAGS = [story_tags.YEAR_2020]
 
@@ -1734,7 +1734,7 @@ class GmailComposeStory2020(_GmailBrowsingStory):
 
 class GoogleSheetsDesktopStory(system_health_story.SystemHealthStory):
   NAME = 'browse:tools:sheets:2019'
-  URL = ('https://docs.google.com/spreadsheets/d/' +
+  URL = ('https://docs.9oo91e.qjz9zk/spreadsheets/d/' +
          '16jfsJs14QrWKhsbxpdJXgoYumxNpnDt08DTK82Puc2A/' +
          'edit#gid=896027318&range=C:C')
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
@@ -1854,7 +1854,7 @@ class GoogleDocsDesktopScrollingStory(system_health_story.SystemHealthStory):
   NAME = 'browse:tools:docs_scrolling'
   # Test document. safe=true forces synchronous layout which helps determinism
   # pylint: disable=line-too-long
-  URL = 'https://docs.google.com/document/d/14sZMXhI1NljEDSFfxhgA4FNI2_rSImxx3tZ4YsNRUdU/preview?safe=true&Debug=true'
+  URL = 'https://docs.9oo91e.qjz9zk/document/d/14sZMXhI1NljEDSFfxhgA4FNI2_rSImxx3tZ4YsNRUdU/preview?safe=true&Debug=true'
   # pylint: enable=line-too-long
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   TAGS = [story_tags.JAVASCRIPT_HEAVY, story_tags.YEAR_2020]
@@ -2009,7 +2009,7 @@ class DiscourseMobileStory2018(_InfiniteScrollStory):
 
 class FacebookScrollDesktopStory2018(_InfiniteScrollStory):
   NAME = 'browse:social:facebook_infinite_scroll:2018'
-  URL = 'https://www.facebook.com/shakira'
+  URL = 'https://www.f8c3b00k.qjz9zk/shakira'
   SUPPORTED_PLATFORMS = platforms.DESKTOP_ONLY
   TAGS = [story_tags.INFINITE_SCROLL, story_tags.YEAR_2018]
 
@@ -2019,7 +2019,7 @@ class FacebookScrollDesktopStory2018(_InfiniteScrollStory):
 
 class FacebookScrollMobileStory2018(_InfiniteScrollStory):
   NAME = 'browse:social:facebook_infinite_scroll:2018'
-  URL = 'https://m.facebook.com/shakira'
+  URL = 'https://m.f8c3b00k.qjz9zk/shakira'
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
   TAGS = [story_tags.YEAR_2018]
 

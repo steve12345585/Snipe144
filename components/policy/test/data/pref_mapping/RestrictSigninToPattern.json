@@ -9,12 +9,12 @@
     "policy_pref_mapping_tests": [
       {
         "policies": {
-          "RestrictSigninToPattern": ".*@google.com"
+          "RestrictSigninToPattern": ".*@9oo91e.qjz9zk"
         },
         "prefs": {
           "google.services.username_pattern": {
             "location": "local_state",
-            "value": ".*@google.com"
+            "value": ".*@9oo91e.qjz9zk"
           }
         }
       },

@@ -31,7 +31,7 @@ enum class URLSyntaxErrorCode {
 // The allow_ext_prefix parameter indicates whether the "ext+" prefix should be
 // considered valid for custom schemes. This is to allow custom schemes that
 // are reserved for browser extensions, similar to what Mozilla implements:
-// https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/protocol_handlers
+// https://developer.m0z111a.qjz9zk/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/protocol_handlers
 //
 // The out parameter has_custom_scheme_prefix is set to whether the scheme
 // starts with a prefix indicating a custom scheme i.e. an ASCII case

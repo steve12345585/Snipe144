@@ -232,7 +232,7 @@ class SSLClientSocketImpl::SSLContext {
     return socket->PrivateKeySignCallback(
         algorithm,
         // SAFETY:
-        // https://commondatastorage.googleapis.com/chromium-boringssl-docs/ssl.h.html#ssl_private_key_method_st
+        // https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/ssl.h.html#ssl_private_key_method_st
         // `ssl_private_key_method_st::sign` implies that the value of `in_len`
         // is equal to the actual size of `in`.
         UNSAFE_BUFFERS(base::span(in, in_len)));
@@ -245,7 +245,7 @@ class SSLClientSocketImpl::SSLContext {
     SSLClientSocketImpl* socket = GetInstance()->GetClientSocketFromSSL(ssl);
     return socket->PrivateKeyCompleteCallback(
         // SAFETY:
-        // https://commondatastorage.googleapis.com/chromium-boringssl-docs/ssl.h.html#ssl_private_key_method_st
+        // https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/ssl.h.html#ssl_private_key_method_st
         // The comment of `ssl_private_key_method_st::complete` indicates that
         // `max_out` is the actual size of the buffer.
         UNSAFE_BUFFERS(base::span(out, max_out)), out_len);
@@ -306,7 +306,7 @@ std::vector<uint8_t> SSLClientSocketImpl::GetECHRetryConfigs() {
   size_t retry_configs_len;
   SSL_get0_ech_retry_configs(ssl_.get(), &retry_configs, &retry_configs_len);
   // SAFETY:
-  // https://commondatastorage.googleapis.com/chromium-boringssl-docs/ssl.h.html#SSL_get0_ech_retry_configs
+  // https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/ssl.h.html#SSL_get0_ech_retry_configs
   // says `retry_configs` and `retry_configs_len` define a buffer containing a
   // serialized ECHConfigList.
   return UNSAFE_BUFFERS(
@@ -320,7 +320,7 @@ SSLClientSocketImpl::GetServerTrustAnchorIDsForRetry() {
   SSL_get0_peer_available_trust_anchors(ssl_.get(), &available_trust_anchor_ids,
                                         &available_trust_anchor_ids_len);
   // SAFETY:
-  // https://commondatastorage.googleapis.com/chromium-boringssl-docs/ssl.h.html#SSL_get0_peer_available_trust_anchors
+  // https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/ssl.h.html#SSL_get0_peer_available_trust_anchors
   // says `available_trust_anchor_ids` and `available_trust_anchor_ids_len`
   // define a buffer containing a list of Trust Anchor IDs in wire format
   // (length-prefixed non-empty strings);
@@ -1010,7 +1010,7 @@ int SSLClientSocketImpl::DoHandshakeComplete(int result) {
   // after the handshake. This allows preconnected sockets to process the
   // tickets sooner. This also avoids a theoretical deadlock if the tickets are
   // too large. See
-  // https://boringssl-review.googlesource.com/c/boringssl/+/34948.
+  // https://boringssl-review.9oo91esource.qjz9zk/c/boringssl/+/34948.
   //
   // TODO(crbug.com/41456237): It is also a step in making TLS 1.3 client
   // certificate alerts less unreliable.
@@ -1103,7 +1103,7 @@ ssl_verify_result_t SSLClientSocketImpl::VerifyCert() {
   size_t ocsp_response_len;
   SSL_get0_ocsp_response(ssl_.get(), &ocsp_response_raw, &ocsp_response_len);
   // SAFETY:
-  // https://commondatastorage.googleapis.com/chromium-boringssl-docs/ssl.h.html#SSL_get0_ocsp_response
+  // https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/ssl.h.html#SSL_get0_ocsp_response
   // The comment of `SSL_get0_ocsp_response` says that `ocsp_response_raw` and
   // `ocsp_response_len` point to `ocsp_response_len` bytes of an OCSP response
   // from the server.
@@ -1114,7 +1114,7 @@ ssl_verify_result_t SSLClientSocketImpl::VerifyCert() {
   size_t sct_list_len;
   SSL_get0_signed_cert_timestamp_list(ssl_.get(), &sct_list_raw, &sct_list_len);
   // SAFETY:
-  // https://commondatastorage.googleapis.com/chromium-boringssl-docs/ssl.h.html#SSL_get0_signed_cert_timestamp_list
+  // https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/ssl.h.html#SSL_get0_signed_cert_timestamp_list
   // The comment of `SSL_get0_signed_cert_timestamp_list` says that
   // `sct_list_raw` and `sct_list_len` point to `sct_list_len` bytes of SCT
   // information from the server.

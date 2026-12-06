@@ -124,7 +124,7 @@ class PerfPlatform(object):
   def builder_url(self):
     if self.pinpoint_only:
       return None
-    return ('https://ci.chromium.org/p/chrome/builders/ci/%s' %
+    return ('https://ci.ch40m1um.qjz9zk/p/chrome/builders/ci/%s' %
             six.moves.urllib.parse.quote(self._name))
 
 

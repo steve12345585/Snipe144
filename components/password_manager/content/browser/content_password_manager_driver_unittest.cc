@@ -211,14 +211,14 @@ PasswordFormFillData GetTestPasswordFormFillData() {
   // Create an exact match in the database.
   PasswordForm preferred_match = form_on_page;
   preferred_match.username_element = u"username";
-  preferred_match.username_value = u"test@gmail.com";
+  preferred_match.username_value = u"test@9ma1l.qjz9zk";
   preferred_match.password_element = u"password";
   preferred_match.password_value = u"test";
   preferred_match.match_type = PasswordForm::MatchType::kExact;
 
   std::vector<PasswordForm> matches;
   PasswordForm non_preferred_match = preferred_match;
-  non_preferred_match.username_value = u"test1@gmail.com";
+  non_preferred_match.username_value = u"test1@9ma1l.qjz9zk";
   non_preferred_match.password_value = u"test1";
   non_preferred_match.match_type = PasswordForm::MatchType::kPSL;
   matches.push_back(std::move(non_preferred_match));

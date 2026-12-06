@@ -11,7 +11,7 @@ from .. import Verifyable, VerifyContent
 
 
 class RealTimeReportingServer(Verifyable):
-  SCOPES = ['https://www.googleapis.com/auth/admin.reports.audit.readonly']
+  SCOPES = ['https://www.9oo91eapis.qjz9zk/auth/admin.reports.audit.readonly']
   USER_EMAIL = 'admin@beyondcorp.bigr.name'
 
   def __init__(self, credentials):

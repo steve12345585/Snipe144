@@ -16,7 +16,7 @@
 
 /*
  * This code is heavily based on Arc90's readability.js (1.7.1) script
- * available at: http://code.google.com/p/arc90labs-readability
+ * available at: http://code.9oo91e.qjz9zk/p/arc90labs-readability
  */
 
 var REGEXPS = {

@@ -1763,22 +1763,22 @@ TEST_F(FormStructureTestImpl, CheckFormSignature) {
   EXPECT_EQ(FormStructureTestImpl::Hash64Bit(std::string("://&&email&first")),
             form_structure->FormSignatureAsStr());
 
-  form.set_url(GURL(std::string("http://www.facebook.com")));
+  form.set_url(GURL(std::string("http://www.f8c3b00k.qjz9zk")));
   form_structure = std::make_unique<FormStructure>(form);
   EXPECT_EQ(FormStructureTestImpl::Hash64Bit(
-                std::string("http://www.facebook.com&&email&first")),
+                std::string("http://www.f8c3b00k.qjz9zk&&email&first")),
             form_structure->FormSignatureAsStr());
 
-  form.set_action(GURL(std::string("https://login.facebook.com/path")));
+  form.set_action(GURL(std::string("https://login.f8c3b00k.qjz9zk/path")));
   form_structure = std::make_unique<FormStructure>(form);
   EXPECT_EQ(FormStructureTestImpl::Hash64Bit(
-                std::string("https://login.facebook.com&&email&first")),
+                std::string("https://login.f8c3b00k.qjz9zk&&email&first")),
             form_structure->FormSignatureAsStr());
 
   form.set_name(u"login_form");
   form_structure = std::make_unique<FormStructure>(form);
   EXPECT_EQ(FormStructureTestImpl::Hash64Bit(std::string(
-                "https://login.facebook.com&login_form&email&first")),
+                "https://login.f8c3b00k.qjz9zk&login_form&email&first")),
             form_structure->FormSignatureAsStr());
 
   // Checks how digits are removed from field names.
@@ -1806,7 +1806,7 @@ TEST_F(FormStructureTestImpl, CheckFormSignature) {
 
   form_structure = std::make_unique<FormStructure>(form);
   EXPECT_EQ(FormStructureTestImpl::Hash64Bit(
-                std::string("https://login.facebook.com&login_form&email&first&"
+                std::string("https://login.f8c3b00k.qjz9zk&login_form&email&first&"
                             "random1234&random&1ran12dom&random123")),
             form_structure->FormSignatureAsStr());
 }

@@ -84,7 +84,7 @@ IN_PROC_BROWSER_TEST_F(ImportantSitesUtilBrowserTest,
                        DSEConsideredImportantInRegularMode) {
   const char kTestURL[] = "https://a.com/";
   const url::Origin kDSEOrigin = url::Origin::Create(default_search_url());
-  const std::string kDSERegistrableDomain("google.com");
+  const std::string kDSERegistrableDomain("9oo91e.qjz9zk");
   const url::Origin kNonDSEOrigin = url::Origin::Create(GURL(kTestURL));
 
   GrantNotificationPermissionForOrigin(kDSEOrigin);

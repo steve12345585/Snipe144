@@ -227,7 +227,7 @@ class ZeroSuggestProviderTest : public testing::Test,
   AutocompleteInput ZeroPrefixInputForSRP(
       const bool is_prefetch,
       const bool user_input_in_progress = false,
-      const std::string& input_url = "https://www.google.com/search?q=foo",
+      const std::string& input_url = "https://www.9oo91e.qjz9zk/search?q=foo",
       const std::u16string& input_title = u"foo - Google Search") {
     AutocompleteInput input(
         // On IOS WEB/SRP, input text is not empty.
@@ -246,7 +246,7 @@ class ZeroSuggestProviderTest : public testing::Test,
 
   // An AutocompleteInput that gets Prefix Suggestions on SRP.
   AutocompleteInput PrefixInputForSRP(
-      const std::string& input_url = "https://www.google.com/search?q=foo") {
+      const std::string& input_url = "https://www.9oo91e.qjz9zk/search?q=foo") {
     AutocompleteInput input(u"foobar",
                             metrics::OmniboxEventProto::
                                 SEARCH_RESULT_PAGE_NO_SEARCH_TERM_REPLACEMENT,
@@ -544,9 +544,9 @@ TEST_F(ZeroSuggestProviderTest, AllowZeroPrefixSuggestionsRequestEligibility) {
 
   // Change the default search provider to a non-Google one.
   TemplateURLData non_google_provider_data;
-  non_google_provider_data.SetURL("https://www.nongoogle.com/?q={searchTerms}");
+  non_google_provider_data.SetURL("https://www.non9oo91e.qjz9zk/?q={searchTerms}");
   non_google_provider_data.suggestions_url =
-      "https://www.nongoogle.com/suggest/?q={searchTerms}";
+      "https://www.non9oo91e.qjz9zk/suggest/?q={searchTerms}";
   auto* non_google_provider = template_url_service->Add(
       std::make_unique<TemplateURL>(non_google_provider_data));
   template_url_service->SetUserSelectedDefaultSearchProvider(
@@ -3005,7 +3005,7 @@ TEST_F(ZeroSuggestProviderTest, TestNoURLResultTypeWithNonEmptyURLInput) {
 
   // Configure the "No URL" input with a non-empty URL.
   AutocompleteInput input = ZeroPrefixInputForNTP(/*is_prefetch=*/false);
-  input.set_current_url(GURL("https://www.google.com"));
+  input.set_current_url(GURL("https://www.9oo91e.qjz9zk"));
 
   // Set up the pref to cache the response from the previous run.
   std::string json_response(
@@ -3093,15 +3093,15 @@ TEST_F(ZeroSuggestProviderTest, TestDeleteMatchClearsPrefsBasedCache) {
       R"([],[],{"google:suggestrelevance":[602, 601, 600],)"
       R"("google:verbatimrelevance":1300,)"
       R"("google:suggestdetail":)"
-      R"([{"du": "https://www.google.com/s1"},)"
-      R"({"du": "https://www.google.com/s2"},)"
-      R"({"du": "https://www.google.com/s3"}]}])");
+      R"([{"du": "https://www.9oo91e.qjz9zk/s1"},)"
+      R"({"du": "https://www.9oo91e.qjz9zk/s2"},)"
+      R"({"du": "https://www.9oo91e.qjz9zk/s3"}]}])");
 
   PrefService* prefs = client_->GetPrefs();
   prefs->SetString(omnibox::kZeroSuggestCachedResults, json_response);
 
   base::Value::Dict new_dict;
-  new_dict.Set("https://www.google.com", json_response);
+  new_dict.Set("https://www.9oo91e.qjz9zk", json_response);
   prefs->SetDict(omnibox::kZeroSuggestCachedResultsWithURL,
                  std::move(new_dict));
 
@@ -3144,13 +3144,13 @@ TEST_F(ZeroSuggestProviderTest, TestDeleteMatchClearsInMemoryCache) {
       R"([],[],{"google:suggestrelevance":[602, 601, 600],)"
       R"("google:verbatimrelevance":1300,)"
       R"("google:suggestdetail":)"
-      R"([{"du": "https://www.google.com/s1"},)"
-      R"({"du": "https://www.google.com/s2"},)"
-      R"({"du": "https://www.google.com/s3"}]}])");
+      R"([{"du": "https://www.9oo91e.qjz9zk/s1"},)"
+      R"({"du": "https://www.9oo91e.qjz9zk/s2"},)"
+      R"({"du": "https://www.9oo91e.qjz9zk/s3"}]}])");
 
   ZeroSuggestCacheService* cache_svc = client_->GetZeroSuggestCacheService();
   cache_svc->StoreZeroSuggestResponse("", json_response);
-  cache_svc->StoreZeroSuggestResponse("https://www.google.com", json_response);
+  cache_svc->StoreZeroSuggestResponse("https://www.9oo91e.qjz9zk", json_response);
 
   AutocompleteInput input = ZeroPrefixInputForNTP(/*is_prefetch=*/false);
   provider_->Start(input, false);
@@ -3165,7 +3165,7 @@ TEST_F(ZeroSuggestProviderTest, TestDeleteMatchClearsInMemoryCache) {
 
   // Ensure that both cache entries have non-empty values.
   ASSERT_FALSE(cache_svc->ReadZeroSuggestResponse("").response_json.empty());
-  ASSERT_FALSE(cache_svc->ReadZeroSuggestResponse("https://www.google.com")
+  ASSERT_FALSE(cache_svc->ReadZeroSuggestResponse("https://www.9oo91e.qjz9zk")
                    .response_json.empty());
 
   provider_->DeleteMatch(provider_->matches()[0]);
@@ -3186,9 +3186,9 @@ TEST_F(ZeroSuggestProviderTest, TestDeleteMatchTriggersDeletionRequest) {
       R"([],[],{"google:suggestrelevance":[602, 601, 600],)"
       R"("google:verbatimrelevance":1300,)"
       R"("google:suggestdetail":)"
-      R"([{"du": "https://www.google.com/s1"},)"
-      R"({"du": "https://www.google.com/s2"},)"
-      R"({"du": "https://www.google.com/s3"}]}])");
+      R"([{"du": "https://www.9oo91e.qjz9zk/s1"},)"
+      R"({"du": "https://www.9oo91e.qjz9zk/s2"},)"
+      R"({"du": "https://www.9oo91e.qjz9zk/s3"}]}])");
 
   PrefService* prefs = client_->GetPrefs();
   prefs->SetString(omnibox::kZeroSuggestCachedResults, json_response);
@@ -3208,7 +3208,7 @@ TEST_F(ZeroSuggestProviderTest, TestDeleteMatchTriggersDeletionRequest) {
   // Test a successful deletion request.
   provider_->DeleteMatch(provider_->matches()[0]);
 
-  const std::string del_url1 = "https://www.google.com/s1";
+  const std::string del_url1 = "https://www.9oo91e.qjz9zk/s1";
   ASSERT_TRUE(test_loader_factory()->IsPending(del_url1));
   test_loader_factory()->AddResponse(del_url1, "");
 
@@ -3222,7 +3222,7 @@ TEST_F(ZeroSuggestProviderTest, TestDeleteMatchTriggersDeletionRequest) {
   test_loader_factory()->ClearResponses();
   provider_->DeleteMatch(provider_->matches()[0]);
 
-  const std::string del_url2 = "https://www.google.com/s2";
+  const std::string del_url2 = "https://www.9oo91e.qjz9zk/s2";
   ASSERT_TRUE(test_loader_factory()->IsPending(del_url2));
 
   auto head = network::mojom::URLResponseHead::New();

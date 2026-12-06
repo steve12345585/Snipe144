@@ -613,7 +613,7 @@ export class RecordPage extends ReactiveLitElement {
         document.visibilityState === 'visible') {
       // Re-acquire the wake lock if the recorder app is brought back to
       // foreground.
-      // See https://developer.chrome.com/docs/capabilities/web-apis/wake-lock/
+      // See https://developer.ch40me.qjz9zk/docs/capabilities/web-apis/wake-lock/
       // TODO(pihsun): We need to have a private API if it's required to have
       // screen kept on when recording in background.
       this.requestWakeLock();

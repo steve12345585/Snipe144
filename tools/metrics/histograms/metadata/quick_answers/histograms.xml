@@ -10,13 +10,13 @@ by the Commercial Identity team along with a detailed description for
 each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -38,8 +38,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.ActiveImpression" enum="QuickAnswersResultType"
     expires_after="2026-04-05">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For quick answer impression that fulfills a user's intent, records the
     result type. ChromeOS only.
@@ -49,8 +49,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="QuickAnswers.ActiveImpression.Duration{QuickAnswersClickResultType}"
     units="ms" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For quick answer impression that fulfills a user's intent, records the
     impression duration. ChromeOS only. {QuickAnswersClickResultType}
@@ -63,8 +63,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.Click" enum="QuickAnswersResultType"
     expires_after="2026-04-05">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answer click event, records the result type. ChromeOS only.
   </summary>
@@ -72,8 +72,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.Click.Duration{QuickAnswersClickResultType}"
     units="ms" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answer click event, records the duration between fetch
     finish and user clicks. ChromeOS only. {QuickAnswersClickResultType}
@@ -88,8 +88,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.ContextMenu.Close" enum="BooleanClicked"
     expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether or not the user interacted (via clicking) with a context
     menu, whether or not that menu included any Quick Answers. Recorded when the
@@ -102,8 +102,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.ContextMenu.Close.Duration{InteractionType}"
     units="ms" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of time the context menu was shown before close if the
     user {InteractionType} (via clicking) with the context menu. Recorded on
@@ -118,8 +118,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.DictionaryIntent.Language" enum="LanguageName"
     expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For Quick answers fetch, records the query text language of dictionary
     intent generated on device. ChromeOS only. Warning: this histogram was
@@ -129,8 +129,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.DictionaryIntent.Source"
     enum="QuickAnswersDictionaryIntentSource" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For Quick answers fetch, records the source type of dictionary intent
     generated on device. ChromeOS only. Warning: this histogram was expired from
@@ -140,8 +140,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.ExitPoint" enum="QuickAnswersExitPoint"
     expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the Quick Answers exit point point when the Quick Answers UI is
     dismissed. ChromeOS only. Warning: this histogram was expired from
@@ -151,8 +151,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.FeatureEnabled" enum="BooleanEnabled"
     expires_after="2026-04-05">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the Quick Answers feature enabled status when the first user session
     starts. ChromeOS only. Warning: this histogram was expired from 2023-10-15
@@ -162,8 +162,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.Intent" enum="QuickAnswersIntentType"
     expires_after="2026-04-05">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For quick answer fetch, records the intent generated on-device. ChromeOS
     only. Warning: this histogram was expired from 2023-11-12 to 2024-02-07;
@@ -173,8 +173,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.Loading.Duration" units="ms"
     expires_after="2026-04-05">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answers fetch, records the duration between fetch start and
     fetch finish. ChromeOS only. Warning: this histogram was expired from
@@ -184,8 +184,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.Loading.Status" enum="QuickAnswersLoadStatus"
     expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answers fetch, records the result status. ChromeOS only.
     Warning: this histogram was expired from 2024-01-14 to 2024-02-07; data may
@@ -195,8 +195,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.NetworkError.IntentType"
     enum="QuickAnswersIntentType" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the intent type when network error occurs during the quick answers
     fetch. ChromeOS only. Warning: this histogram was expired from 2023-10-08 to
@@ -206,8 +206,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.NetworkError.ResponseCode.{IntentType}"
     enum="HttpResponseCode" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the Http response codes when network error occurs when fetching
     {IntentType} results. ChromeOS only. Warning: this histogram was expired
@@ -222,8 +222,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.RequestTextLength.{IntentType}"
     units="characters" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answer request, records the length of the selected text that
     is being used for fetching {IntentType} results. ChromeOS only. Warning:
@@ -239,8 +239,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.Result" enum="QuickAnswersResultType"
     expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answer result received event, records the result type.
     ChromeOS only.
@@ -249,8 +249,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.Result.Duration{QuickAnswersClickResultType}"
     units="ms" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answer result received event, records the duration between
     fetch start and fetch finish. ChromeOS only. {QuickAnswersClickResultType}
@@ -265,8 +265,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.SelectedContent.Length" units="characters"
     expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answer request, records the length of the selected text that
     is being considered for fetching quick answers. ChromeOS only.
@@ -275,8 +275,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.TextToSpeech.EngineEvent"
     enum="QuickAnswersTextToSpeechEngineEvent" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Reports the various TTS engine events received by the quick answers TTS
     utterance event delegate. Records every time TTS audio is used in quick
@@ -287,8 +287,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="QuickAnswers.V2.Consent" units="impressions"
     expires_after="2026-04-05">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answers consent impression, records how many times the user
     has seen the consent. ChromeOS only. Warning: this histogram was expired
@@ -299,8 +299,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="QuickAnswers.V2.Consent.Duration{QuickAnswersV2ConsentResultType}"
     units="ms" expires_after="2026-02-01">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answers consent result event, records how long the user has
     seen the consent before. ChromeOS only. {QuickAnswersV2ConsentResultType}
@@ -314,8 +314,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="QuickAnswers.V2.Consent.Impression{QuickAnswersV2ConsentResultType}"
     units="impressions" expires_after="2026-04-05">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For every quick answers consent result event, records how many times the
     user has seen the consent before. ChromeOS only.

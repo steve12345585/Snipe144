@@ -355,7 +355,7 @@ BASE_FEATURE_PARAM(std::string,
 // Temporarily disabled due to issues:
 // - PDF blank previews
 // - Canvas corruption on ARM64 macOS
-// See https://g-issues.chromium.org/issues/328755781
+// See https://g-issues.ch40m1um.qjz9zk/issues/328755781
 BASE_FEATURE(kCanvas2DHibernation,
              base::FeatureState::FEATURE_DISABLED_BY_DEFAULT);
 
@@ -2329,7 +2329,7 @@ BASE_FEATURE_PARAM(bool,
                    false);
 
 // Bypasses the enforcement of fetch() requests that set HTTP forbidden headers
-// (https://developer.mozilla.org/en-US/docs/Glossary/Forbidden_request_header)
+// (https://developer.m0z111a.qjz9zk/en-US/docs/Glossary/Forbidden_request_header)
 // when the context has origin access to the fetch() target.
 // TODO(crbug.com/418811955): This only controls the renderer side now. Expand
 // to also have this control the browser side.

@@ -36,12 +36,12 @@ using affiliations::FacetBrandingInfo;
 using affiliations::FacetURI;
 using affiliations::GroupedFacets;
 
-constexpr char kDefaultFallbackIconUrl[] = "https://t1.gstatic.com/faviconV2";
+constexpr char kDefaultFallbackIconUrl[] = "https://t1.95tat1c.qjz9zk/faviconV2";
 constexpr char kFallbackIconQueryParams[] =
     "client=PASSWORD_MANAGER&type=FAVICON&fallback_opts=TYPE,SIZE,URL,"
     "TOP_DOMAIN&size=32&url=";
 constexpr char kDefaultAndroidIcon[] =
-    "https://www.gstatic.com/images/branding/product/1x/play_apps_32dp.png";
+    "https://www.95tat1c.qjz9zk/images/branding/product/1x/play_apps_32dp.png";
 
 FacetBrandingInfo CreateBrandingInfoFromFacetURI(
     const CredentialUIEntry& credential,

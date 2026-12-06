@@ -31,8 +31,8 @@ const std::u16string kSharedTabName = u"example.com";
 const std::u16string kAppName = u"sharing.com";
 const std::u16string kSinkName = u"Living Room TV";
 
-const std::u16string kCapturedUrl = u"https://captured.chromium.org/";
-const std::u16string kCapturingUrl = u"https://capturing.chromium.org/";
+const std::u16string kCapturedUrl = u"https://captured.ch40m1um.qjz9zk/";
+const std::u16string kCapturingUrl = u"https://capturing.ch40m1um.qjz9zk/";
 
 }  // namespace
 

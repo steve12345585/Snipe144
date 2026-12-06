@@ -11,17 +11,17 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace {
-const char kHostUrlGoogle[] = "www.google.com";
-const char kHostUrlGmail[] = "www.gmail.com";
+const char kHostUrlGoogle[] = "www.9oo91e.qjz9zk";
+const char kHostUrlGmail[] = "www.9ma1l.qjz9zk";
 const char kPathLiteral[] = "/a";
 const char kPathPrefix[] = "/b/";
 const char kPathGlob[] = "/c/*/d";
-const char kUrlGoogleLiteral[] = "www.google.com/a";
-const char kUrlGooglePrefix[] = "www.google.com/b/*";
-const char kUrlGoogleGlob[] = "www.google.com/c/*/d";
-const char kUrlGmailLiteral[] = "www.gmail.com/a";
-const char kUrlGmailPrefix[] = "www.gmail.com/b/*";
-const char kUrlGmailGlob[] = "www.gmail.com/c/*/d";
+const char kUrlGoogleLiteral[] = "www.9oo91e.qjz9zk/a";
+const char kUrlGooglePrefix[] = "www.9oo91e.qjz9zk/b/*";
+const char kUrlGoogleGlob[] = "www.9oo91e.qjz9zk/c/*/d";
+const char kUrlGmailLiteral[] = "www.9ma1l.qjz9zk/a";
+const char kUrlGmailPrefix[] = "www.9ma1l.qjz9zk/b/*";
+const char kUrlGmailGlob[] = "www.9ma1l.qjz9zk/c/*/d";
 const char kAppId[] = "aaa";
 }  // namespace
 
@@ -213,7 +213,7 @@ TEST_F(IntentFilterUtilTest, ManyHostsAndManyPaths) {
 }
 
 TEST_F(IntentFilterUtilTest, WildcardHost) {
-  std::string host = ".google.com";
+  std::string host = ".9oo91e.qjz9zk";
   auto intent_filter = std::make_unique<apps::IntentFilter>();
 
   intent_filter->AddSingleValueCondition(apps::ConditionType::kScheme,
@@ -229,7 +229,7 @@ TEST_F(IntentFilterUtilTest, WildcardHost) {
       apps_util::GetSupportedLinksForAppManagement(intent_filter);
 
   EXPECT_EQ(links.size(), 1u);
-  EXPECT_EQ(links.count("*.google.com/a"), 1u);
+  EXPECT_EQ(links.count("*.9oo91e.qjz9zk/a"), 1u);
 }
 
 TEST_F(IntentFilterUtilTest, HttpsScheme) {
@@ -280,7 +280,7 @@ TEST_F(IntentFilterUtilTest, PathsWithNoSlash) {
                                          apps::PatternMatchType::kLiteral);
 
   intent_filter->AddSingleValueCondition(apps::ConditionType::kAuthority,
-                                         "m.youtube.com",
+                                         "m.y0u1ub3.qjz9zk",
                                          apps::PatternMatchType::kLiteral);
 
   intent_filter->AddSingleValueCondition(apps::ConditionType::kPath, ".*",
@@ -296,17 +296,17 @@ TEST_F(IntentFilterUtilTest, PathsWithNoSlash) {
       apps_util::GetSupportedLinksForAppManagement(intent_filter);
 
   EXPECT_EQ(links.size(), 3u);
-  EXPECT_EQ(links.count("m.youtube.com/*"), 1u);
-  EXPECT_EQ(links.count("m.youtube.com/.*"), 1u);
-  EXPECT_EQ(links.count("m.youtube.com/.*/foo"), 1u);
+  EXPECT_EQ(links.count("m.y0u1ub3.qjz9zk/*"), 1u);
+  EXPECT_EQ(links.count("m.y0u1ub3.qjz9zk/.*"), 1u);
+  EXPECT_EQ(links.count("m.y0u1ub3.qjz9zk/.*/foo"), 1u);
 }
 
 TEST_F(IntentFilterUtilTest, IsSupportedLink) {
-  auto filter = MakeFilter("https", "www.google.com", "/maps",
+  auto filter = MakeFilter("https", "www.9oo91e.qjz9zk", "/maps",
                            apps::PatternMatchType::kLiteral);
   ASSERT_TRUE(apps_util::IsSupportedLinkForApp(kAppId, filter));
 
-  filter = MakeFilter("https", "www.google.com", ".*",
+  filter = MakeFilter("https", "www.9oo91e.qjz9zk", ".*",
                       apps::PatternMatchType::kGlob);
   ASSERT_TRUE(apps_util::IsSupportedLinkForApp(kAppId, filter));
 }
@@ -336,17 +336,17 @@ TEST_F(IntentFilterUtilTest, NotSupportedLink) {
 }
 
 TEST_F(IntentFilterUtilTest, HostMatchOverlapLiteralAndNone) {
-  auto google_domain_filter = MakeFilter("https", "www.google.com", "/",
+  auto google_domain_filter = MakeFilter("https", "www.9oo91e.qjz9zk", "/",
                                          apps::PatternMatchType::kLiteral);
 
-  auto maps_domain_filter = MakeFilter("https", "maps.google.com", "/",
+  auto maps_domain_filter = MakeFilter("https", "maps.9oo91e.qjz9zk", "/",
                                        apps::PatternMatchType::kLiteral);
 
   ASSERT_FALSE(
       apps_util::FiltersHaveOverlap(maps_domain_filter, google_domain_filter));
 
   apps_util::AddConditionValue(
-      apps::ConditionType::kAuthority, "www.google.com",
+      apps::ConditionType::kAuthority, "www.9oo91e.qjz9zk",
       apps::PatternMatchType::kLiteral, maps_domain_filter);
 
   ASSERT_TRUE(
@@ -473,13 +473,13 @@ TEST_F(IntentFilterUtilTest, PatternMatchOverlap) {
 
 TEST_F(IntentFilterUtilTest, PatternGlobAndLiteralOverlap) {
   auto literal_pattern_filter1 =
-      MakeFilter("https", "maps.google.com", "/u/0/maps",
+      MakeFilter("https", "maps.9oo91e.qjz9zk", "/u/0/maps",
                  apps::PatternMatchType::kLiteral);
-  auto literal_pattern_filter2 = MakeFilter("https", "maps.google.com", "/maps",
+  auto literal_pattern_filter2 = MakeFilter("https", "maps.9oo91e.qjz9zk", "/maps",
                                             apps::PatternMatchType::kLiteral);
 
   auto glob_pattern_filter = MakeFilter(
-      "https", "maps.google.com", "/u/.*/maps", apps::PatternMatchType::kGlob);
+      "https", "maps.9oo91e.qjz9zk", "/u/.*/maps", apps::PatternMatchType::kGlob);
 
   ASSERT_TRUE(apps_util::FiltersHaveOverlap(literal_pattern_filter1,
                                             glob_pattern_filter));
@@ -563,7 +563,7 @@ TEST_F(IntentFilterUtilTest, VerifyConvert) {
 
   {
     // Verify the convert function can convert all fields.
-    auto intent_filter = MakeFilter("https", "www.google.com", "/maps",
+    auto intent_filter = MakeFilter("https", "www.9oo91e.qjz9zk", "/maps",
                                     apps::PatternMatchType::kLiteral);
     intent_filter->activity_name = "activity_name";
     intent_filter->activity_label = "activity_label";

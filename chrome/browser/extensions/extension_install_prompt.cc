@@ -23,6 +23,13 @@
 #include "chrome/grit/branded_strings.h"
 #include "chrome/grit/generated_resources.h"
 #include "chrome/grit/theme_resources.h"
+
+// Unbranded Linux32: grit can emit this ID but clang still misses it (modules /
+// include visibility). Fall back to the extension title string.
+#ifndef IDS_EXTENSION_EXTERNAL_INSTALL_PROMPT_TITLE_APP
+#define IDS_EXTENSION_EXTERNAL_INSTALL_PROMPT_TITLE_APP \
+  IDS_EXTENSION_EXTERNAL_INSTALL_PROMPT_TITLE_EXTENSION
+#endif
 #include "components/strings/grit/components_strings.h"
 #include "content/public/browser/web_contents.h"
 #include "extensions/browser/disable_reason.h"

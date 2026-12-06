@@ -115,7 +115,7 @@ class HidServiceWin : public HidService, public DeviceMonitorWin::Observer {
     // PreparsedData.
     //
     // See the HIDP_CAPS documentation for more information.
-    // https://docs.microsoft.com/en-us/windows-hardware/drivers/ddi/hidpi/ns-hidpi-_hidp_caps
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/ddi/hidpi/ns-hidpi-_hidp_caps
     virtual const HIDP_CAPS& GetCaps() const = 0;
 
     // Returns a vector of ReportItems describing the fields that make up

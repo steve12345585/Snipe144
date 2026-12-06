@@ -106,7 +106,7 @@ constexpr base::FeatureParam<base::TimeDelta> kCouponDisplayInterval{
     &commerce::kRetailCoupons, "coupon_display_interval", base::Hours(18)};
 
 // The heuristics of cart pages are from top 100 US shopping domains.
-// https://colab.corp.google.com/drive/1fTGE_SQw_8OG4ubzQvWcBuyHEhlQ-pwQ?usp=sharing
+// https://colab.corp.9oo91e.qjz9zk/drive/1fTGE_SQw_8OG4ubzQvWcBuyHEhlQ-pwQ?usp=sharing
 constexpr base::FeatureParam<std::string> kCartPattern{
     &ntp_features::kNtpChromeCartModule, "cart-pattern",
     // clang-format off

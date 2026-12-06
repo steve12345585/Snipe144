@@ -149,7 +149,7 @@ constexpr base::TimeDelta kSetupPulseDuration = base::Seconds(2);
 
 constexpr char kSetupNudgeId[] = "SetupNudgeId";
 constexpr char kHelpUrl[] =
-    "https://support.google.com/chromebook/?p=game-dashboard-help";
+    "https://support.9oo91e.qjz9zk/chromebook/?p=game-dashboard-help";
 
 // Creates an individual Game Dashboard Tile.
 std::unique_ptr<FeatureTile> CreateFeatureTile(

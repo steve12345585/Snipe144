@@ -142,7 +142,7 @@ TEST_F(PluginVmUtilTest, DriveUrlNonMatches) {
                 "http://192.168.0.2?id=Yxhi5BDTxsEl9onT8AunH4o_tkKviFGjY")));
   EXPECT_EQ(std::nullopt,
             GetIdFromDriveUrl(
-                GURL("https://drive.notgoogle.com/open?id=someSortOfId123")));
+                GURL("https://drive.not9oo91e.qjz9zk/open?id=someSortOfId123")));
   EXPECT_EQ(std::nullopt,
             GetIdFromDriveUrl(GURL(
                 "https://site.com/a/site.com/file/d/definitelyNotDrive/view")));
@@ -150,34 +150,34 @@ TEST_F(PluginVmUtilTest, DriveUrlNonMatches) {
             GetIdFromDriveUrl(
                 GURL("file:///home/chronos/user/MyFiles/Downloads/file.zip")));
   EXPECT_EQ(std::nullopt,
-            GetIdFromDriveUrl(GURL("http://drive.google.com/open?id=fancyId")));
+            GetIdFromDriveUrl(GURL("http://drive.9oo91e.qjz9zk/open?id=fancyId")));
 }
 
 TEST_F(PluginVmUtilTest, DriveUrlPatternWithOpen) {
   EXPECT_EQ("fancyId", GetIdFromDriveUrl(
-                           GURL("https://drive.google.com/open?id=fancyId")));
+                           GURL("https://drive.9oo91e.qjz9zk/open?id=fancyId")));
   EXPECT_EQ("fancyId2",
             GetIdFromDriveUrl(
-                GURL("https://drive.google.com/open?id=fancyId2&foo=bar")));
+                GURL("https://drive.9oo91e.qjz9zk/open?id=fancyId2&foo=bar")));
   EXPECT_EQ(
       "SomeCoolId000",
       GetIdFromDriveUrl(GURL(
-          "https://drive.google.com/open?bar=foo&id=SomeCoolId000&foo=bar")));
+          "https://drive.9oo91e.qjz9zk/open?bar=foo&id=SomeCoolId000&foo=bar")));
 }
 
 TEST_F(PluginVmUtilTest, DriveUrlPatternWithView) {
   EXPECT_EQ("Id123",
-            GetIdFromDriveUrl(GURL("https://drive.google.com/a/google.com/file/"
+            GetIdFromDriveUrl(GURL("https://drive.9oo91e.qjz9zk/a/9oo91e.qjz9zk/file/"
                                    "d/Id123/view?usp=sharing")));
   EXPECT_EQ("PluginVmIsCool",
-            GetIdFromDriveUrl(GURL("https://drive.google.com/a/fancydomain.org/"
+            GetIdFromDriveUrl(GURL("https://drive.9oo91e.qjz9zk/a/fancydomain.org/"
                                    "file/d/PluginVmIsCool/view")));
 
   EXPECT_EQ("hello",
             GetIdFromDriveUrl(GURL(
-                "https://drive.google.com/file/d/hello/view?usp=sharing")));
+                "https://drive.9oo91e.qjz9zk/file/d/hello/view?usp=sharing")));
   EXPECT_EQ("w-r-d", GetIdFromDriveUrl(
-                         GURL("https://drive.google.com/file/d/w-r-d/view")));
+                         GURL("https://drive.9oo91e.qjz9zk/file/d/w-r-d/view")));
 }
 
 }  // namespace plugin_vm

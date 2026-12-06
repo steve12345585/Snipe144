@@ -10,7 +10,7 @@ namespace remoting {
 
 namespace {
 // The default email domain for Googlers.
-constexpr char kGooglerEmailDomain[] = "@google.com";
+constexpr char kGooglerEmailDomain[] = "@9oo91e.qjz9zk";
 }  // namespace
 
 bool IsGoogleEmail(const std::string& email_address) {

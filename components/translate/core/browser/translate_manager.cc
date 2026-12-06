@@ -156,92 +156,9 @@ void TranslateManager::InitiateTranslation(const std::string& page_lang) {
 }
 
 bool TranslateManager::CanManuallyTranslate(bool menuLogging) {
-  bool can_translate = true;
-
-  if (net::NetworkChangeNotifier::IsOffline()) {
-    if (!menuLogging)
-      return false;
-    TranslateBrowserMetrics::ReportMenuTranslationUnavailableReason(
-        TranslateBrowserMetrics::MenuTranslationUnavailableReason::
-            kNetworkOffline);
-    can_translate = false;
-  }
-
-  if (!ignore_missing_key_for_testing_ &&
-      !::google_apis::HasAPIKeyConfigured()) {
-    if (!menuLogging)
-      return false;
-    TranslateBrowserMetrics::ReportMenuTranslationUnavailableReason(
-        TranslateBrowserMetrics::MenuTranslationUnavailableReason::
-            kApiKeysMissing);
-    can_translate = false;
-  }
-
-  // not supported MIME type pages currently cannot be translated.
-  // See bug: 217945, 1208340.
-  if (!IsMimeTypeSupported(translate_driver_->GetContentsMimeType())) {
-    if (!menuLogging)
-      return false;
-    TranslateBrowserMetrics::ReportMenuTranslationUnavailableReason(
-        TranslateBrowserMetrics::MenuTranslationUnavailableReason::
-            kMIMETypeUnsupported);
-    can_translate = false;
-  }
-
-  if (!translate_client_->IsTranslatableURL(
-          translate_driver_->GetVisibleURL())) {
-    if (!menuLogging)
-      return false;
-    TranslateBrowserMetrics::ReportMenuTranslationUnavailableReason(
-        TranslateBrowserMetrics::MenuTranslationUnavailableReason::
-            kURLNotTranslatable);
-    can_translate = false;
-  }
-
-  const std::string source_language = language_state_.source_language();
-  // The source language is empty when language detection has not finished
-  // running. In this case, Android queues the translation and waits until the
-  // source language has been determined. Android is the only platform that
-  // supports manual translation in this case.
-#if !BUILDFLAG(IS_ANDROID)
-  if (source_language.empty()) {
-    if (!menuLogging)
-      return false;
-    TranslateBrowserMetrics::ReportMenuTranslationUnavailableReason(
-        TranslateBrowserMetrics::MenuTranslationUnavailableReason::
-            kSourceLangUnknown);
-    can_translate = false;
-  }
-#endif
-
-  std::unique_ptr<TranslatePrefs> translate_prefs(
-      translate_client_->GetTranslatePrefs());
-  if (!translate_prefs->IsTranslateAllowedByPolicy()) {
-    if (!menuLogging)
-      return false;
-    TranslateBrowserMetrics::ReportMenuTranslationUnavailableReason(
-        TranslateBrowserMetrics::MenuTranslationUnavailableReason::
-            kNotAllowedByPolicy);
-    can_translate = false;
-  }
-
-  const std::string target_lang = GetTargetLanguage(
-      translate_prefs.get(), language_model_,
-      TranslateDownloadManager::GetLanguageCode(source_language));
-  if (target_lang.empty()) {
-    if (!menuLogging)
-      return false;
-    TranslateBrowserMetrics::ReportMenuTranslationUnavailableReason(
-        TranslateBrowserMetrics::MenuTranslationUnavailableReason::
-            kTargetLangUnknown);
-    can_translate = false;
-  }
-
-  if (menuLogging)
-    UMA_HISTOGRAM_BOOLEAN("Translate.MenuTranslation.IsAvailable",
-                          can_translate);
-
-  return can_translate;
+  // SnipeBrowser: built-in Google Translate removed (use Ark extension).
+  (void)menuLogging;
+  return false;
 }
 
 bool TranslateManager::CanPartiallyTranslateTargetLanguage() {
@@ -810,85 +727,13 @@ void TranslateManager::FilterIsTranslatePossible(
     TranslatePrefs* translate_prefs,
     const std::string& page_language_code,
     const std::string& target_lang) {
-  // Short-circuit out if not in a state where initiating translation makes
-  // sense (this method may be called multiple times for a given page).
-  if (!language_state_.page_level_translation_criteria_met() ||
-      language_state_.translation_pending() ||
-      language_state_.translation_declined() ||
-      language_state_.IsPageTranslated()) {
-    decision->PreventAllTriggering();
-    GetActiveTranslateMetricsLogger()->LogTriggerDecision(
-        TriggerDecision::kDisabledDoesntNeedTranslation);
-  }
-
-  // Also, skip if the connection is currently offline - initiation doesn't make
-  // sense there, either.
-  if (net::NetworkChangeNotifier::IsOffline()) {
-    decision->PreventAllTriggering();
-    GetActiveTranslateMetricsLogger()->LogTriggerDecision(
-        TriggerDecision::kDisabledOffline);
-  }
-
-  if (!ignore_missing_key_for_testing_ &&
-      !::google_apis::HasAPIKeyConfigured()) {
-    // Without an API key, translate won't work, so don't offer to translate in
-    // the first place. Leave kOfferTranslateEnabled on, though, because that
-    // settings syncs and we don't want to turn off translate everywhere else.
-    decision->PreventAllTriggering();
-    GetActiveTranslateMetricsLogger()->LogTriggerDecision(
-        TriggerDecision::kDisabledMissingAPIKey);
-  }
-
-  // not supported MIME type pages currently cannot be translated.
-  // See bug: 217945, 1208340.
-  if (!IsMimeTypeSupported(translate_driver_->GetContentsMimeType())) {
-    decision->PreventAllTriggering();
-    GetActiveTranslateMetricsLogger()->LogTriggerDecision(
-        TriggerDecision::kDisabledMIMETypeNotSupported);
-  }
-
-  // Don't translate any Chrome specific page, e.g., New Tab Page, Download,
-  // History, and so on.
-  const GURL& page_url = translate_driver_->GetVisibleURL();
-  if (!translate_client_->IsTranslatableURL(page_url)) {
-    decision->PreventAllTriggering();
-    GetActiveTranslateMetricsLogger()->LogTriggerDecision(
-        TriggerDecision::kDisabledURLNotSupported);
-  }
-
-  if (!translate_prefs->IsOfferTranslateEnabled()) {
-    decision->PreventAllTriggering();
-    decision->ranker_events.push_back(
-        metrics::TranslateEventProto::DISABLED_BY_PREF);
-    GetActiveTranslateMetricsLogger()->LogTriggerDecision(
-        TriggerDecision::kDisabledNeverOfferTranslations);
-  }
-
-  // Don't translate similar languages (ex: en-US to en).
-  if (page_language_code == target_lang) {
-    // This doesn't prevent *all* possible translate outcomes because some could
-    // use a different target language, making this condition only relevant to
-    // regular auto-translate/show UI.
-    decision->PreventAutoTranslate();
-    decision->PreventShowingUI();
-    GetActiveTranslateMetricsLogger()->LogTriggerDecision(
-        TriggerDecision::kDisabledSimilarLanguages);
-  }
-
-  // Nothing to do if either the language Chrome is in or the language of
-  // the page is not supported by the translation server.
-  if (target_lang.empty() ||
-      !TranslateDownloadManager::IsSupportedLanguage(page_language_code)) {
-    // This doesn't prevent *all* possible translate outcomes because some could
-    // use a different target language, making this condition only relevant to
-    // regular auto-translate/show UI.
-    decision->PreventAutoTranslate();
-    decision->PreventShowingUI();
-    decision->ranker_events.push_back(
-        metrics::TranslateEventProto::UNSUPPORTED_LANGUAGE);
-    GetActiveTranslateMetricsLogger()->LogTriggerDecision(
-        TriggerDecision::kDisabledUnsupportedLanguage);
-  }
+  // SnipeBrowser: built-in Google Translate removed (use Ark extension).
+  (void)translate_prefs;
+  (void)page_language_code;
+  (void)target_lang;
+  decision->PreventAllTriggering();
+  GetActiveTranslateMetricsLogger()->LogTriggerDecision(
+      TriggerDecision::kDisabledMissingAPIKey);
 }
 
 void TranslateManager::FilterAutoTranslate(

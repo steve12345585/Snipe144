@@ -89,7 +89,7 @@ exports.USE_ECMASCRIPT_I18N_2022 =
  * As of January 2021, RelativeTimeFormat is supported in Chrome,
  * Edge, Firefox, and Safari.
  *
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat
  */
 exports.USE_ECMASCRIPT_I18N_RDTF = exports.USE_ECMASCRIPT_I18N_2021;
 
@@ -99,7 +99,7 @@ exports.USE_ECMASCRIPT_I18N_RDTF = exports.USE_ECMASCRIPT_I18N_2021;
  * browsers based on the locale. As of January 2021, NumberFormat is
  * supported in Chrome, Edge, Firefox, and Safari.
  *
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat
  */
 exports.USE_ECMASCRIPT_I18N_NUMFORMAT = exports.USE_ECMASCRIPT_I18N_2021;
 
@@ -110,7 +110,7 @@ exports.USE_ECMASCRIPT_I18N_NUMFORMAT = exports.USE_ECMASCRIPT_I18N_2021;
  * Chrome, Firefox, Edge, and Safari.
  * PluralRules are supported in Chrome, Edge, Firefox, and Safari.
  *
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/PluralRules/
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/PluralRules/
  */
 exports.USE_ECMASCRIPT_I18N_PLURALRULES = exports.USE_ECMASCRIPT_I18N_2020;
 
@@ -399,7 +399,7 @@ exports.ECMASCRIPT_LISTFORMAT_COMMON_LOCALES_2022 =
  * locale. As of January 2022, ListFormat is supported by Chrome, Edge,
  * Firefox, and Safari.
  *
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/ListFormat
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/ListFormat
  */
 exports.USE_ECMASCRIPT_I18N_LISTFORMAT =
     (goog.FEATURESET_YEAR >= 2022 &&
@@ -413,7 +413,7 @@ exports.USE_ECMASCRIPT_I18N_LISTFORMAT =
  * locale. As of January 2022, DateFormat formatRange is supported by Chrome,
  * Edge, Firefox, and Safari.
  *
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/ListFormat
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/ListFormat
  */
 exports.USE_ECMASCRIPT_I18N_DATEINTERVALFORMAT =
     (goog.FEATURESET_YEAR >= 2022 &&

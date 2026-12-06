@@ -324,6 +324,7 @@
 #include "content/public/browser/internal_webui_config.h"
 #include "content/public/browser/isolated_web_apps_policy.h"
 #include "content/public/browser/legacy_tech_cookie_issue_details.h"
+#include "content/public/browser/navigation_entry.h"
 #include "content/public/browser/navigation_handle.h"
 #include "content/public/browser/network_service_instance.h"
 #include "content/public/browser/overlay_window.h"
@@ -1007,7 +1008,7 @@ bool ShouldHonorPolicies() {
 
 // Used by Enterprise policy. Disable blocking of navigations toward external
 // applications from a sandboxed iframe.
-// https://chromestatus.com/feature/5680742077038592
+// https://ch40mestatus.qjz9zk/feature/5680742077038592
 const char kDisableSandboxExternalProtocolSwitch[] =
     "disable-sandbox-external-protocols";
 
@@ -1095,7 +1096,7 @@ void LaunchURL(
               "'allow-top-navigation-by-user-activation', "
               "'allow-top-navigation', or "
               "'allow-popups'. See "
-              "https://chromestatus.com/feature/5680742077038592 and "
+              "https://ch40mestatus.qjz9zk/feature/5680742077038592 and "
               "https://chromeenterprise.google/policies/"
               "#SandboxExternalProtocolBlocked");
           return;
@@ -1111,7 +1112,7 @@ void LaunchURL(
               "'allow-top-navigation-by-user-activation', "
               "'allow-top-navigation', or "
               "'allow-popups'. See "
-              "https://chromestatus.com/feature/5680742077038592 and "
+              "https://ch40mestatus.qjz9zk/feature/5680742077038592 and "
               "https://chromeenterprise.google/policies/"
               "#SandboxExternalProtocolBlocked");
         }
@@ -2007,7 +2008,7 @@ bool ChromeContentBrowserClient::ShouldTreatURLSchemeAsFirstPartyWhenTopLevel(
   // This is needed to bypass the normal SameSite rules for any chrome:// page
   // embedding a secure origin, regardless of the registrable domains of any
   // intervening frames. For example, this is needed for browser UI to interact
-  // with SameSite cookies on accounts.google.com, which is used for displaying
+  // with SameSite cookies on accounts.9oo91e.qjz9zk, which is used for displaying
   // a list of available accounts on the NTP (chrome://new-tab-page), etc.
   if (is_embedded_origin_secure && scheme == content::kChromeUIScheme) {
     return true;
@@ -7874,7 +7875,7 @@ bool ChromeContentBrowserClient::AreV8OptimizationsEnabledForSite(
   // familiarity hasn't been computed yet. When the navigation receives a
   // response, this will be called a second time to determine the final
   // SiteInstance and process, and site familiarity should be available then.
-  // TODO(https://issues.chromium.org/452130797): Determine desired behavior
+  // TODO(https://issues.ch40m1um.qjz9zk/452130797): Determine desired behavior
   // for speculative RenderFrameHosts.
   return !site_familiarity_user_data ||
          site_familiarity_user_data->is_site_familiar();

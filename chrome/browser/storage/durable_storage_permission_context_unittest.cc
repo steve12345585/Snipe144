@@ -89,7 +89,7 @@ class DurableStoragePermissionContextTest
 
 TEST_F(DurableStoragePermissionContextTest, Bookmarked) {
   TestDurablePermissionContext permission_context(profile());
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   MakeOriginImportant(url);
   NavigateAndCommit(url);
 
@@ -116,7 +116,7 @@ TEST_F(DurableStoragePermissionContextTest, Bookmarked) {
 TEST_F(DurableStoragePermissionContextTest, BookmarkAndIncognitoMode) {
   TestDurablePermissionContext permission_context(
       profile()->GetPrimaryOTRProfile(/*create_if_needed=*/true));
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   MakeOriginImportant(url);
   NavigateAndCommit(url);
 
@@ -145,7 +145,7 @@ TEST_F(DurableStoragePermissionContextTest, BookmarkAndNonPrimaryOTRProfile) {
       profile()->GetOffTheRecordProfile(
           Profile::OTRProfileID::CreateUniqueForTesting(),
           /*create_if_needed=*/true));
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   MakeOriginImportant(url);
   NavigateAndCommit(url);
 
@@ -171,7 +171,7 @@ TEST_F(DurableStoragePermissionContextTest, BookmarkAndNonPrimaryOTRProfile) {
 
 TEST_F(DurableStoragePermissionContextTest, NoBookmark) {
   TestDurablePermissionContext permission_context(profile());
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   NavigateAndCommit(url);
 
   const permissions::PermissionRequestID id(
@@ -197,7 +197,7 @@ TEST_F(DurableStoragePermissionContextTest, NoBookmark) {
 
 TEST_F(DurableStoragePermissionContextTest, CookiesNotAllowed) {
   TestDurablePermissionContext permission_context(profile());
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   MakeOriginImportant(url);
   NavigateAndCommit(url);
 
@@ -228,8 +228,8 @@ TEST_F(DurableStoragePermissionContextTest, CookiesNotAllowed) {
 
 TEST_F(DurableStoragePermissionContextTest, EmbeddedFrame) {
   TestDurablePermissionContext permission_context(profile());
-  GURL url("https://www.google.com");
-  GURL requesting_url("https://www.youtube.com");
+  GURL url("https://www.9oo91e.qjz9zk");
+  GURL requesting_url("https://www.y0u1ub3.qjz9zk");
   MakeOriginImportant(url);
   NavigateAndCommit(url);
 
@@ -255,7 +255,7 @@ TEST_F(DurableStoragePermissionContextTest, EmbeddedFrame) {
 
 TEST_F(DurableStoragePermissionContextTest, NonsecureOrigin) {
   TestDurablePermissionContext permission_context(profile());
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   EXPECT_EQ(
       PermissionStatus::DENIED,

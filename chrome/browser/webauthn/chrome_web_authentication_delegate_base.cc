@@ -45,9 +45,9 @@ bool IsGoogleCorpCrdOrigin(content::BrowserContext* browser_context,
   }
 
   constexpr const char* const kGoogleCorpCrdOrigins[] = {
-      "https://remotedesktop.corp.google.com",
-      "https://remotedesktop-autopush.corp.google.com/",
-      "https://remotedesktop-daily-6.corp.google.com/",
+      "https://remotedesktop.corp.9oo91e.qjz9zk",
+      "https://remotedesktop-autopush.corp.9oo91e.qjz9zk/",
+      "https://remotedesktop-daily-6.corp.9oo91e.qjz9zk/",
   };
   for (const char* corp_crd_origin : kGoogleCorpCrdOrigins) {
     if (caller_origin == url::Origin::Create(GURL(corp_crd_origin))) {

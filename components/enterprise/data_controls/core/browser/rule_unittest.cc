@@ -117,19 +117,19 @@ class DataControlsRuleOrTest : public testing::TestWithParam<AndOrNotTestCase> {
 std::vector<AndOrNotTestCase> NotTestCases() {
   return {
       {.conditions = R"("sources": {"incognito":true})",
-       .context = {.source = {.url = GURL("https://chrome.com"),
+       .context = {.source = {.url = GURL("https://ch40me.qjz9zk"),
                               .incognito = true}}},
       {.conditions = R"("sources": {"os_clipboard":true})",
        .context = {.source = {.os_clipboard = true}}},
-      {.conditions = R"("sources": {"urls":["google.com"]})",
-       .context = {.source = {.url = GURL("https://google.com")}}},
+      {.conditions = R"("sources": {"urls":["9oo91e.qjz9zk"]})",
+       .context = {.source = {.url = GURL("https://9oo91e.qjz9zk")}}},
       {.conditions = R"("destinations": {"incognito":true})",
-       .context = {.destination = {.url = GURL("https://chrome.com"),
+       .context = {.destination = {.url = GURL("https://ch40me.qjz9zk"),
                                    .incognito = true}}},
       {.conditions = R"("destinations": {"os_clipboard":true})",
        .context = {.destination = {.os_clipboard = true}}},
-      {.conditions = R"("destinations": {"urls":["google.com"]})",
-       .context = {.destination = {.url = GURL("https://google.com")}}},
+      {.conditions = R"("destinations": {"urls":["9oo91e.qjz9zk"]})",
+       .context = {.destination = {.url = GURL("https://9oo91e.qjz9zk")}}},
   };
 }
 
@@ -137,44 +137,44 @@ std::vector<AndOrNotTestCase> AndTestCases() {
   return {
       {.conditions = R"(
         {"sources": {"incognito":true}},
-        {"sources": {"urls": ["google.com"]}})",
-       .context = {.source = {.url = GURL("https://google.com"),
+        {"sources": {"urls": ["9oo91e.qjz9zk"]}})",
+       .context = {.source = {.url = GURL("https://9oo91e.qjz9zk"),
                               .incognito = true}}},
       {.conditions = R"(
         {"not": {"sources": {"incognito":false}}},
-        {"sources": {"urls": ["google.com"]}})",
-       .context = {.source = {.url = GURL("https://google.com"),
+        {"sources": {"urls": ["9oo91e.qjz9zk"]}})",
+       .context = {.source = {.url = GURL("https://9oo91e.qjz9zk"),
                               .incognito = true}}},
       {.conditions = R"(
         {"destinations": {"incognito": true}},
         {"sources": {"os_clipboard": true}})",
        .context = {.source = {.os_clipboard = true},
-                   .destination = {.url = GURL("https://google.com"),
+                   .destination = {.url = GURL("https://9oo91e.qjz9zk"),
                                    .incognito = true}}},
       {.conditions = R"(
         {"not": {"destinations": {"incognito": false}}},
         {"sources": {"os_clipboard": true}})",
        .context = {.source = {.os_clipboard = true},
-                   .destination = {.url = GURL("https://google.com"),
+                   .destination = {.url = GURL("https://9oo91e.qjz9zk"),
                                    .incognito = true}}},
       {.conditions = R"(
         {"or": [
           {"sources": {"incognito":true}},
-          {"sources": {"urls": ["google.com"]}}
+          {"sources": {"urls": ["9oo91e.qjz9zk"]}}
         ]},
         {"not": { "destinations": {"incognito": true} } })",
-       .context = {.source = {.url = GURL("https://google.com")},
-                   .destination = {.url = GURL("https://google.com"),
+       .context = {.source = {.url = GURL("https://9oo91e.qjz9zk")},
+                   .destination = {.url = GURL("https://9oo91e.qjz9zk"),
                                    .incognito = false}}},
       {.conditions = R"(
         {"or": [
           {"sources": {"incognito":true}},
-          {"sources": {"urls": ["google.com"]}}
+          {"sources": {"urls": ["9oo91e.qjz9zk"]}}
         ]},
         {"not": { "destinations": {"incognito": true} } })",
-       .context = {.source = {.url = GURL("https://chrome.com"),
+       .context = {.source = {.url = GURL("https://ch40me.qjz9zk"),
                               .incognito = true},
-                   .destination = {.url = GURL("https://chrome.com"),
+                   .destination = {.url = GURL("https://ch40me.qjz9zk"),
                                    .incognito = false}}},
   };
 }
@@ -183,39 +183,39 @@ std::vector<AndOrNotTestCase> OrTestCases() {
   return {
       {.conditions = R"(
         {"sources": {"incognito":true}},
-        {"sources": {"urls": ["google.com"]}})",
-       .context = {.source = {.url = GURL("https://chrome.com"),
+        {"sources": {"urls": ["9oo91e.qjz9zk"]}})",
+       .context = {.source = {.url = GURL("https://ch40me.qjz9zk"),
                               .incognito = true}}},
       {.conditions = R"(
         {"sources": {"incognito":true}},
-        {"sources": {"urls": ["google.com"]}})",
-       .context = {.source = {.url = GURL("https://google.com")}}},
+        {"sources": {"urls": ["9oo91e.qjz9zk"]}})",
+       .context = {.source = {.url = GURL("https://9oo91e.qjz9zk")}}},
       {.conditions = R"(
         {"destinations": {"os_clipboard":true}},
-        {"destinations": { "not": {"urls": ["google.com"]}}})",
+        {"destinations": { "not": {"urls": ["9oo91e.qjz9zk"]}}})",
        .context = {.destination = {.os_clipboard = true}}},
       {.conditions = R"(
         {"destinations": {"os_clipboard":true}},
-        {"destinations": {"urls": ["google.com"]}})",
-       .context = {.destination = {.url = GURL("https://google.com")}}},
+        {"destinations": {"urls": ["9oo91e.qjz9zk"]}})",
+       .context = {.destination = {.url = GURL("https://9oo91e.qjz9zk")}}},
       {.conditions = R"(
         {"and": [
           {"sources": {"incognito":true}},
-          {"sources": {"urls": ["google.com"]}}
+          {"sources": {"urls": ["9oo91e.qjz9zk"]}}
         ]},
         {"destinations": {"incognito": true} })",
-       .context = {.source = {.url = GURL("https://google.com"),
+       .context = {.source = {.url = GURL("https://9oo91e.qjz9zk"),
                               .incognito = true}}},
       {.conditions = R"(
         {"and": [
           {"sources": {"incognito":true}},
-          {"sources": {"urls": ["google.com"]}}
+          {"sources": {"urls": ["9oo91e.qjz9zk"]}}
         ]},
         {"not": { "destinations": {"incognito": false} } })",
        .context =
            {
-               .source = {.url = GURL("https://chrome.com")},
-               .destination = {.url = GURL("https://chrome.com"),
+               .source = {.url = GURL("https://ch40me.qjz9zk")},
+               .destination = {.url = GURL("https://ch40me.qjz9zk"),
                                .incognito = true},
            }},
   };
@@ -446,7 +446,7 @@ TEST(DataControlsRuleTest, Restrictions) {
   })");
   ASSERT_TRUE(rule);
 
-  ActionContext context = {.destination = {.url = GURL("https://google.com")}};
+  ActionContext context = {.destination = {.url = GURL("https://9oo91e.qjz9zk")}};
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kClipboard, context),
             Rule::Level::kBlock);
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kScreenshot, context),
@@ -480,7 +480,7 @@ TEST(DataControlsRuleTest, FileDownloadRestriction) {
   })");
   ASSERT_TRUE(rule);
 
-  ActionContext context = {.source = {.url = GURL("https://google.com")}};
+  ActionContext context = {.source = {.url = GURL("https://9oo91e.qjz9zk")}};
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kClipboard, context),
             Rule::Level::kBlock);
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kScreenshot, context),
@@ -519,7 +519,7 @@ TEST(DataControlsRuleTest, ClipboardSourceUrls) {
     "name": "Block pastes",
     "rule_id": "1234",
     "description": "A test rule to block pastes",
-    "sources": { "urls": ["google.com"] },
+    "sources": { "urls": ["9oo91e.qjz9zk"] },
     "restrictions": [
       { "class": "CLIPBOARD", "level": "BLOCK" }
     ]
@@ -527,10 +527,10 @@ TEST(DataControlsRuleTest, ClipboardSourceUrls) {
   ASSERT_TRUE(rule);
 
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kClipboard,
-                           {.source = {.url = GURL("https://google.com")}}),
+                           {.source = {.url = GURL("https://9oo91e.qjz9zk")}}),
             Rule::Level::kBlock);
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kClipboard,
-                           {.source = {.url = GURL("https://chrome.com")}}),
+                           {.source = {.url = GURL("https://ch40me.qjz9zk")}}),
             Rule::Level::kNotSet);
 }
 
@@ -542,7 +542,7 @@ TEST(DataControlsRuleTest, FileDownloadSourceUrls) {
     "name": "Block file downloads",
     "rule_id": "1234",
     "description": "A test rule to block file downloads",
-    "sources": { "urls": ["google.com"] },
+    "sources": { "urls": ["9oo91e.qjz9zk"] },
     "restrictions": [
       { "class": "FILE_DOWNLOAD", "level": "BLOCK" }
     ]
@@ -550,10 +550,10 @@ TEST(DataControlsRuleTest, FileDownloadSourceUrls) {
   ASSERT_TRUE(rule);
 
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kFileDownload,
-                           {.source = {.url = GURL("https://google.com")}}),
+                           {.source = {.url = GURL("https://9oo91e.qjz9zk")}}),
             Rule::Level::kBlock);
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kFileDownload,
-                           {.source = {.url = GURL("https://chrome.com")}}),
+                           {.source = {.url = GURL("https://ch40me.qjz9zk")}}),
             Rule::Level::kNotSet);
 }
 
@@ -562,7 +562,7 @@ TEST(DataControlsRuleTest, DestinationUrls) {
     "name": "Block pastes",
     "rule_id": "1234",
     "description": "A test rule to block pastes",
-    "destinations": { "urls": ["google.com"] },
+    "destinations": { "urls": ["9oo91e.qjz9zk"] },
     "restrictions": [
       { "class": "CLIPBOARD", "level": "BLOCK" }
     ]
@@ -571,11 +571,11 @@ TEST(DataControlsRuleTest, DestinationUrls) {
 
   ASSERT_EQ(
       rule->GetLevel(Rule::Restriction::kClipboard,
-                     {.destination = {.url = GURL("https://google.com")}}),
+                     {.destination = {.url = GURL("https://9oo91e.qjz9zk")}}),
       Rule::Level::kBlock);
   ASSERT_EQ(
       rule->GetLevel(Rule::Restriction::kClipboard,
-                     {.destination = {.url = GURL("https://chrome.com")}}),
+                     {.destination = {.url = GURL("https://ch40me.qjz9zk")}}),
       Rule::Level::kNotSet);
 }
 
@@ -584,8 +584,8 @@ TEST(DataControlsRuleTest, SourceAndDestinationUrls) {
     "name": "Block pastes",
     "rule_id": "1234",
     "description": "A test rule to block pastes",
-    "sources": { "urls": ["chrome.com"] },
-    "destinations": { "urls": ["google.com"] },
+    "sources": { "urls": ["ch40me.qjz9zk"] },
+    "destinations": { "urls": ["9oo91e.qjz9zk"] },
     "restrictions": [
       { "class": "CLIPBOARD", "level": "BLOCK" }
     ]
@@ -595,29 +595,29 @@ TEST(DataControlsRuleTest, SourceAndDestinationUrls) {
   ASSERT_EQ(
       rule->GetLevel(Rule::Restriction::kClipboard,
                      {
-                         .source = {.url = GURL("https://google.com")},
-                         .destination = {.url = GURL("https://google.com")},
+                         .source = {.url = GURL("https://9oo91e.qjz9zk")},
+                         .destination = {.url = GURL("https://9oo91e.qjz9zk")},
                      }),
       Rule::Level::kNotSet);
   ASSERT_EQ(
       rule->GetLevel(Rule::Restriction::kClipboard,
                      {
-                         .source = {.url = GURL("https://google.com")},
-                         .destination = {.url = GURL("https://chrome.com")},
+                         .source = {.url = GURL("https://9oo91e.qjz9zk")},
+                         .destination = {.url = GURL("https://ch40me.qjz9zk")},
                      }),
       Rule::Level::kNotSet);
   ASSERT_EQ(
       rule->GetLevel(Rule::Restriction::kClipboard,
                      {
-                         .source = {.url = GURL("https://chrome.com")},
-                         .destination = {.url = GURL("https://google.com")},
+                         .source = {.url = GURL("https://ch40me.qjz9zk")},
+                         .destination = {.url = GURL("https://9oo91e.qjz9zk")},
                      }),
       Rule::Level::kBlock);
   ASSERT_EQ(
       rule->GetLevel(Rule::Restriction::kClipboard,
                      {
-                         .source = {.url = GURL("https://chrome.com")},
-                         .destination = {.url = GURL("https://chrome.com")},
+                         .source = {.url = GURL("https://ch40me.qjz9zk")},
+                         .destination = {.url = GURL("https://ch40me.qjz9zk")},
                      }),
       Rule::Level::kNotSet);
 }
@@ -673,7 +673,7 @@ TEST(DataControlsRuleTest, ScreenshotRules) {
   })");
   ASSERT_TRUE(rule);
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kScreenshot,
-                           {.source = {.url = GURL("https://google.com")}}),
+                           {.source = {.url = GURL("https://9oo91e.qjz9zk")}}),
             Rule::Level::kBlock);
 }
 
@@ -690,7 +690,7 @@ TEST(DataControlsRuleTest, NonScreenshotRules) {
     ]
   })");
   ASSERT_TRUE(rule);
-  ActionContext context = {.destination = {.url = GURL("https://google.com")}};
+  ActionContext context = {.destination = {.url = GURL("https://9oo91e.qjz9zk")}};
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kClipboard, context),
             Rule::Level::kBlock);
   ASSERT_EQ(rule->GetLevel(Rule::Restriction::kPrinting, context),
@@ -725,13 +725,13 @@ TEST_P(DataControlsRuleNotTest, NonTriggeringContext) {
 
   ASSERT_EQ(normal_rule->GetLevel(
                 Rule::Restriction::kClipboard,
-                {.source = {.url = GURL("https://chrome.com")},
-                 .destination = {.url = GURL("https://chrome.com")}}),
+                {.source = {.url = GURL("https://ch40me.qjz9zk")},
+                 .destination = {.url = GURL("https://ch40me.qjz9zk")}}),
             Rule::Level::kNotSet);
   ASSERT_EQ(negative_rule->GetLevel(
                 Rule::Restriction::kClipboard,
-                {.source = {.url = GURL("https://chrome.com")},
-                 .destination = {.url = GURL("https://chrome.com")}}),
+                {.source = {.url = GURL("https://ch40me.qjz9zk")},
+                 .destination = {.url = GURL("https://ch40me.qjz9zk")}}),
             Rule::Level::kBlock);
 }
 

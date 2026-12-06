@@ -53,7 +53,7 @@ std::unique_ptr<KeyedService> CreateTestSyncService(
   return std::make_unique<syncer::TestSyncService>();
 }
 
-const char kSampleUserEmail[] = "user@gmail.com";
+const char kSampleUserEmail[] = "user@9ma1l.qjz9zk";
 
 base::Value::List CreatePolicyList(const std::string& name,
                                    const std::string& url) {

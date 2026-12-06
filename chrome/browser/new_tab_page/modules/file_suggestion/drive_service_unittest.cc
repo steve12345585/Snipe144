@@ -28,11 +28,11 @@
 namespace {
 
 const char kSpreadsheetFileIconUrl[] =
-    "https://drive-thirdparty.googleusercontent.com/32/type/application/"
+    "https://drive-thirdparty.9oo91eusercontent.qjz9zk/32/type/application/"
     "vnd.google-apps.spreadsheet";
 
 const char kDocFileIconUrl[] =
-    "https://drive-thirdparty.googleusercontent.com/32/type/application/"
+    "https://drive-thirdparty.9oo91eusercontent.qjz9zk/32/type/application/"
     "vnd.google-apps.document";
 
 }  // namespace
@@ -50,7 +50,7 @@ class DriveServiceTest : public testing::Test {
             &test_url_loader_factory_),
         identity_test_env.identity_manager(),
         &mock_segmentation_platform_service_, "en-US", &prefs_);
-    identity_test_env.MakePrimaryAccountAvailable("example@google.com",
+    identity_test_env.MakePrimaryAccountAvailable("example@9oo91e.qjz9zk",
                                                   signin::ConsentLevel::kSync);
     service_->RegisterProfilePrefs(prefs_.registry());
   }
@@ -104,13 +104,13 @@ TEST_F(DriveServiceTest, PassesDataOnSuccess) {
   EXPECT_EQ("en-US", *body_value->GetDict().FindStringByDottedPath(
                          "client_info.language_code"));
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items",
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items",
       R"(
         {
           "item": [
             {
               "itemId":"234",
-              "url":"https://google.com/foo",
+              "url":"https://9oo91e.qjz9zk/foo",
               "driveItem": {
                 "title": "Foo foo",
                 "mimeType": "application/vnd.google-apps.spreadsheet"
@@ -127,7 +127,7 @@ TEST_F(DriveServiceTest, PassesDataOnSuccess) {
             },
             {
               "itemId":"123",
-              "url":"https://google.com/bar",
+              "url":"https://9oo91e.qjz9zk/bar",
               "driveItem": {
                 "title": "Bar",
                 "mimeType": "application/vnd.google-apps.document"
@@ -160,12 +160,12 @@ TEST_F(DriveServiceTest, PassesDataOnSuccess) {
   EXPECT_EQ("Foo foo", actual_documents.at(0)->title);
   EXPECT_EQ(kSpreadsheetFileIconUrl, actual_documents.at(0)->icon_url.spec());
   EXPECT_EQ("Foo foo", actual_documents.at(0)->justification_text);
-  EXPECT_EQ("https://google.com/foo", actual_documents.at(0)->item_url.spec());
+  EXPECT_EQ("https://9oo91e.qjz9zk/foo", actual_documents.at(0)->item_url.spec());
   EXPECT_EQ("Bar", actual_documents.at(1)->title);
   EXPECT_EQ("123", actual_documents.at(1)->id);
   EXPECT_EQ(kDocFileIconUrl, actual_documents.at(1)->icon_url.spec());
   EXPECT_EQ("Foo bar foo bar", actual_documents.at(1)->justification_text);
-  EXPECT_EQ("https://google.com/bar", actual_documents.at(1)->item_url.spec());
+  EXPECT_EQ("https://9oo91e.qjz9zk/bar", actual_documents.at(1)->item_url.spec());
   ASSERT_EQ(1, histogram_tester_.GetBucketCount(
                    "NewTabPage.Modules.DataRequest",
                    base::PersistentHash(ntp_modules::kDriveModuleId)));
@@ -224,13 +224,13 @@ TEST_F(DriveServiceTest, PassesDataToMultipleRequestsToDriveService) {
       "foo", base::Time());
 
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items",
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items",
       R"(
         {
           "item": [
             {
               "itemId":"234",
-              "url": "https://google.com/foo",
+              "url": "https://9oo91e.qjz9zk/foo",
               "driveItem": {
                 "title": "Foo foo",
                 "mimeType": "application/vnd.google-apps.spreadsheet"
@@ -288,7 +288,7 @@ TEST_F(DriveServiceTest, PassesCachedDataIfRequested) {
           "item": [
             {
               "itemId":"234",
-              "url":"https://google.com/foo",
+              "url":"https://9oo91e.qjz9zk/foo",
               "driveItem": {
                 "title": "Foo foo",
                 "mimeType": "application/vnd.google-apps.spreadsheet"
@@ -334,7 +334,7 @@ TEST_F(DriveServiceTest, PassesCachedDataIfRequested) {
   task_environment_.RunUntilIdle();
   EXPECT_EQ(1, test_url_loader_factory_.NumPending());
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items", kDriveData,
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items", kDriveData,
       net::HTTP_OK,
       network::TestURLLoaderFactory::ResponseMatchFlags::kUrlMatchPrefix);
   task_environment_.RunUntilQuit();
@@ -368,7 +368,7 @@ TEST_F(DriveServiceTest, PassesCachedDataIfRequested) {
   task_environment_.RunUntilIdle();
   EXPECT_EQ(1, test_url_loader_factory_.NumPending());
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items", kDriveData,
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items", kDriveData,
       net::HTTP_OK,
       network::TestURLLoaderFactory::ResponseMatchFlags::kUrlMatchPrefix);
   task_environment_.RunUntilQuit();
@@ -387,7 +387,7 @@ TEST_F(DriveServiceTest, PassesCachedDataIfRequested) {
   task_environment_.RunUntilIdle();
   EXPECT_EQ(1, test_url_loader_factory_.NumPending());
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items", kDriveData,
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items", kDriveData,
       net::HTTP_OK,
       network::TestURLLoaderFactory::ResponseMatchFlags::kUrlMatchPrefix);
   task_environment_.RunUntilQuit();
@@ -440,13 +440,13 @@ TEST_F(DriveServiceTest, PassesDataIfSegmentationIsEnabled) {
   EXPECT_EQ("en-US", *body_value->GetDict().FindStringByDottedPath(
                          "client_info.language_code"));
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items",
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items",
       R"(
         {
           "item": [
             {
               "itemId":"234",
-              "url": "https://google.com/foo",
+              "url": "https://9oo91e.qjz9zk/foo",
               "driveItem": {
                 "title": "Foo foo",
                 "mimeType": "application/vnd.google-apps.spreadsheet"
@@ -562,7 +562,7 @@ TEST_F(DriveServiceTest, PassesNoDataOnNetError) {
           .request.headers.ToString(),
       "Content-Type: application/json\r\nAuthorization: Bearer foo\r\n\r\n");
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items", std::string(),
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items", std::string(),
       net::HTTP_BAD_REQUEST,
       network::TestURLLoaderFactory::ResponseMatchFlags::kUrlMatchPrefix);
   task_environment_.RunUntilQuit();
@@ -595,7 +595,7 @@ TEST_F(DriveServiceTest, PassesNoDataOnEmptyResponse) {
       "foo", base::Time());
 
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items", "", net::HTTP_OK,
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items", "", net::HTTP_OK,
       network::TestURLLoaderFactory::ResponseMatchFlags::kUrlMatchPrefix);
   task_environment_.RunUntilQuit();
 
@@ -626,7 +626,7 @@ TEST_F(DriveServiceTest, PassesNoDataOnMissingItemKey) {
       "foo", base::Time());
 
   test_url_loader_factory_.SimulateResponseForPendingRequest(
-      "https://appsitemsuggest-pa.googleapis.com/v1/items",
+      "https://appsitemsuggest-pa.9oo91eapis.qjz9zk/v1/items",
       R"(
         {}
       )",

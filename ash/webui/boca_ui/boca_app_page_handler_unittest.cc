@@ -98,7 +98,7 @@ using ::testing::WithArg;
 namespace ash::boca {
 namespace {
 constexpr GaiaId::Literal kGaiaId("123");
-constexpr char kUserEmail[] = "cat@gmail.com";
+constexpr char kUserEmail[] = "cat@9ma1l.qjz9zk";
 constexpr char kWebviewHostName[] = "boca";
 constexpr char kTestDefaultUrl[] = "https://test";
 constexpr char kTestUrlBase[] = "https://test";
@@ -144,11 +144,11 @@ constexpr char kReceiverName[] = "receiver_name";
 mojom::OnTaskConfigPtr GetCommonTestLockOnTaskConfig() {
   std::vector<mojom::ControlledTabPtr> tabs;
   tabs.push_back(mojom::ControlledTab::New(
-      mojom::TabInfo::New(1, "google", GURL("http://google.com/"),
+      mojom::TabInfo::New(1, "google", GURL("http://9oo91e.qjz9zk/"),
                           GURL("http://data/image")),
       /*navigation_type=*/mojom::NavigationType::kOpen));
   tabs.push_back(mojom::ControlledTab::New(
-      mojom::TabInfo::New(2, "youtube", GURL("http://youtube.com/"),
+      mojom::TabInfo::New(2, "youtube", GURL("http://y0u1ub3.qjz9zk/"),
                           GURL("http://data/image")),
       /*navigation_type=*/mojom::NavigationType::kBlock));
   return mojom::OnTaskConfig::New(/*is_locked=*/true, /*is_paused=*/true,
@@ -158,7 +158,7 @@ mojom::OnTaskConfigPtr GetCommonTestLockOnTaskConfig() {
 mojom::OnTaskConfigPtr GetCommonTestUnLockedOnTaskConfig() {
   std::vector<mojom::ControlledTabPtr> tabs;
   tabs.push_back(mojom::ControlledTab::New(
-      mojom::TabInfo::New(1, "google", GURL("http://google.com/"),
+      mojom::TabInfo::New(1, "google", GURL("http://9oo91e.qjz9zk/"),
                           GURL("http://data/image")),
       /*navigation_type=*/mojom::NavigationType::kOpen));
   return mojom::OnTaskConfig::New(/*is_locked=*/false, /*is_paused=*/false,
@@ -171,13 +171,13 @@ mojom::OnTaskConfigPtr GetCommonTestUnLockedOnTaskConfig() {
   active_bundle->set_locked(true);
   active_bundle->set_lock_to_app_home(true);
   auto* content = active_bundle->mutable_content_configs()->Add();
-  content->set_url("http://google.com/");
+  content->set_url("http://9oo91e.qjz9zk/");
   content->set_favicon_url("http://data/image");
   content->set_title("google");
   content->mutable_locked_navigation_options()->set_navigation_type(
       ::boca::LockedNavigationOptions_NavigationType_OPEN_NAVIGATION);
   auto* content_1 = active_bundle->mutable_content_configs()->Add();
-  content_1->set_url("http://youtube.com/");
+  content_1->set_url("http://y0u1ub3.qjz9zk/");
   content_1->set_favicon_url("http://data/image");
   content_1->set_title("youtube");
   content_1->mutable_locked_navigation_options()->set_navigation_type(
@@ -191,7 +191,7 @@ mojom::OnTaskConfigPtr GetCommonTestUnLockedOnTaskConfig() {
   active_bundle->set_locked(false);
   active_bundle->set_lock_to_app_home(false);
   auto* content = active_bundle->mutable_content_configs()->Add();
-  content->set_url("http://google.com/");
+  content->set_url("http://9oo91e.qjz9zk/");
   content->set_favicon_url("http://data/image");
   content->set_title("google");
   content->mutable_locked_navigation_options()->set_navigation_type(
@@ -765,9 +765,9 @@ TEST_F(BocaAppPageHandlerProducerTest, CreateSessionWithFullInput) {
 
   std::vector<mojom::IdentityPtr> students;
   students.push_back(
-      mojom::Identity::New("1", "a", "a@gmail.com", GURL("cdn://s1")));
+      mojom::Identity::New("1", "a", "a@9ma1l.qjz9zk", GURL("cdn://s1")));
   students.push_back(
-      mojom::Identity::New("2", "b", "b@gmail.com", GURL("cdn://s2")));
+      mojom::Identity::New("2", "b", "b@9ma1l.qjz9zk", GURL("cdn://s2")));
 
   const auto config = mojom::Config::New(
       session_duration, std::nullopt, nullptr, std::move(students),
@@ -809,7 +809,7 @@ TEST_F(BocaAppPageHandlerProducerTest, CreateSessionWithFullInput) {
                                .students()[0]
                                .full_name());
             EXPECT_EQ(
-                "a@gmail.com",
+                "a@9ma1l.qjz9zk",
                 request->roster()->student_groups()[0].students()[0].email());
             EXPECT_EQ("cdn://s1", request->roster()
                                       ->student_groups()[0]
@@ -824,7 +824,7 @@ TEST_F(BocaAppPageHandlerProducerTest, CreateSessionWithFullInput) {
                                .students()[1]
                                .full_name());
             EXPECT_EQ(
-                "b@gmail.com",
+                "b@9ma1l.qjz9zk",
                 request->roster()->student_groups()[0].students()[1].email());
             EXPECT_EQ("cdn://s2", request->roster()
                                       ->student_groups()[0]
@@ -842,7 +842,7 @@ TEST_F(BocaAppPageHandlerProducerTest, CreateSessionWithFullInput) {
                                     ->active_bundle()
                                     .content_configs()[0]
                                     .title());
-            EXPECT_EQ("http://google.com/", request->on_task_config()
+            EXPECT_EQ("http://9oo91e.qjz9zk/", request->on_task_config()
                                                 ->active_bundle()
                                                 .content_configs()[0]
                                                 .url());
@@ -863,7 +863,7 @@ TEST_F(BocaAppPageHandlerProducerTest, CreateSessionWithFullInput) {
                                      ->active_bundle()
                                      .content_configs()[1]
                                      .title());
-            EXPECT_EQ("http://youtube.com/", request->on_task_config()
+            EXPECT_EQ("http://y0u1ub3.qjz9zk/", request->on_task_config()
                                                  ->active_bundle()
                                                  .content_configs()[1]
                                                  .url());
@@ -1102,7 +1102,7 @@ TEST_F(BocaAppPageHandlerConsumerTest, GetSessionWithFullInputTest) {
         active_bundle->set_locked(true);
         active_bundle->set_lock_to_app_home(true);
         auto* content = active_bundle->mutable_content_configs()->Add();
-        content->set_url("http://google.com/");
+        content->set_url("http://9oo91e.qjz9zk/");
         content->set_favicon_url("http://data/image");
         content->set_title("google");
         content->mutable_locked_navigation_options()->set_navigation_type(
@@ -1168,7 +1168,7 @@ TEST_F(BocaAppPageHandlerConsumerTest, GetSessionWithFullInputTest) {
   ASSERT_TRUE(result->on_task_config->is_paused);
   EXPECT_EQ(mojom::NavigationType::kOpen,
             result->on_task_config->tabs[0]->navigation_type);
-  EXPECT_EQ("http://google.com/",
+  EXPECT_EQ("http://9oo91e.qjz9zk/",
             result->on_task_config->tabs[0]->tab->url.spec());
   EXPECT_EQ("google", result->on_task_config->tabs[0]->tab->title);
   EXPECT_EQ("http://data/image", result->on_task_config->tabs[0]->tab->favicon);
@@ -2369,12 +2369,12 @@ TEST_F(BocaAppPageHandlerProducerTest,
             ASSERT_EQ(group_id, request->student_group_id());
             EXPECT_EQ("1", request->students()[0].gaia_id());
             EXPECT_EQ("a", request->students()[0].full_name());
-            EXPECT_EQ("a@gmail.com", request->students()[0].email());
+            EXPECT_EQ("a@9ma1l.qjz9zk", request->students()[0].email());
             EXPECT_EQ("cdn://s1", request->students()[0].photo_url());
 
             EXPECT_EQ("2", request->students()[1].gaia_id());
             EXPECT_EQ("b", request->students()[1].full_name());
-            EXPECT_EQ("b@gmail.com", request->students()[1].email());
+            EXPECT_EQ("b@9ma1l.qjz9zk", request->students()[1].email());
             EXPECT_EQ("cdn://s2", request->students()[1].photo_url());
             request->callback().Run(true);
           }));
@@ -2382,9 +2382,9 @@ TEST_F(BocaAppPageHandlerProducerTest,
       .Times(1);
   std::vector<mojom::IdentityPtr> students;
   students.push_back(
-      mojom::Identity::New("1", "a", "a@gmail.com", GURL("cdn://s1")));
+      mojom::Identity::New("1", "a", "a@9ma1l.qjz9zk", GURL("cdn://s1")));
   students.push_back(
-      mojom::Identity::New("2", "b", "b@gmail.com", GURL("cdn://s2")));
+      mojom::Identity::New("2", "b", "b@9ma1l.qjz9zk", GURL("cdn://s2")));
   boca_app_handler()->AddStudents(std::move(students), future_1.GetCallback());
   ::testing::Mock::VerifyAndClearExpectations(session_client_impl());
   ::testing::Mock::VerifyAndClearExpectations(session_manager());
@@ -2661,7 +2661,7 @@ TEST_F(BocaAppPageHandlerProducerTest, TestPrefGetterAndSetter) {
   base::Value::Dict nav_occurrence;
   nav_occurrence.Set("navRule", 0);
   nav_occurrence.Set("occurence", 1);
-  nav_map.Set("google.com", std::move(nav_occurrence));
+  nav_map.Set("9oo91e.qjz9zk", std::move(nav_occurrence));
   TestUserPref(mojom::BocaValidPref::kNavigationSetting,
                /*value=*/base::Value(nav_map.Clone()));
 }

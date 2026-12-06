@@ -6,8 +6,8 @@
 
 namespace enterprise_connectors::test {
 
-const char kAllowedHost[] = "allowed.google.com";
-const char kOtherHost[] = "notallowed.google.com";
+const char kAllowedHost[] = "allowed.9oo91e.qjz9zk";
+const char kOtherHost[] = "notallowed.9oo91e.qjz9zk";
 
 const char kFailedToParseChallengeJsonResponse[] =
     "{\"error\":\"failed_to_parse_challenge\"}";

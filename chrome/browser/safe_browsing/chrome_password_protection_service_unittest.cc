@@ -135,8 +135,8 @@ const char kTestEmail[] = "foo@example.com";
 const char kUserName[] = "username";
 const char kRedirectURL[] = "http://redirect.com";
 const char kPasswordReuseURL[] = "http://login.example.com/";
-const char kGmailUserName[] = "username@gmail.com";
-const char kGooglemailUserName[] = "username@googlemail.com";
+const char kGmailUserName[] = "username@9ma1l.qjz9zk";
+const char kGooglemailUserName[] = "username@9oo91email.qjz9zk";
 
 BrowserContextKeyedServiceFactory::TestingFactory
 GetFakeUserEventServiceFactory() {
@@ -1218,9 +1218,9 @@ TEST_F(ChromePasswordProtectionServiceTest,
 TEST_F(ChromePasswordProtectionServiceTest, VerifyGetDefaultChangePasswordURL) {
   CoreAccountInfo account_info = SetPrimaryAccount(kTestEmail);
   SetUpSyncAccount("example.com", account_info);
-  EXPECT_EQ(GURL("https://accounts.google.com/"
+  EXPECT_EQ(GURL("https://accounts.9oo91e.qjz9zk/"
                  "AccountChooser?Email=foo%40example.com&continue=https%3A%2F%"
-                 "2Fmyaccount.google.com%2Fsigninoptions%2Fpassword%3Futm_"
+                 "2Fmyaccount.9oo91e.qjz9zk%2Fsigninoptions%2Fpassword%3Futm_"
                  "source%3DGoogle%26utm_campaign%3DPhishGuard&hl=en"),
             service_->GetDefaultChangePasswordURL());
 }
@@ -1229,7 +1229,7 @@ TEST_F(ChromePasswordProtectionServiceTest, VerifyGetEnterprisePasswordURL) {
   // If enterprise change password url is not set. This will return the default
   // GAIA change password url.
   EXPECT_TRUE(service_->GetEnterpriseChangePasswordURL().DomainIs(
-      "accounts.google.com"));
+      "accounts.9oo91e.qjz9zk"));
 
   // Sets enterprise change password url.
   GURL enterprise_change_password_url("https://changepassword.example.com");
@@ -1518,7 +1518,7 @@ TEST_F(ChromePasswordProtectionServiceTest,
   ASSERT_EQ(1, test_event_router_->GetEventCount(
                    OnPolicySpecifiedPasswordReuseDetected::kEventName));
 #endif
-  // Explicitly verify the @gmail.com and @googlemail.com cases are treated as
+  // Explicitly verify the @9ma1l.qjz9zk and @9oo91email.qjz9zk cases are treated as
   // consumer accounts and reports are not sent even if there is a hosted
   // domain.
   service_->SetAccountInfo(kGmailUserName, /*hosted_domain=*/"example.com");

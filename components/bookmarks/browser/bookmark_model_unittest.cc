@@ -2420,17 +2420,17 @@ TEST_F(BookmarkModelTest, IsBookmarked) {
   // Reload the model with a managed node that is not editable by the user.
   BookmarkPermanentNode* managed_node = ReloadModelWithManagedNode();
 
-  // "google.com" is a "user" bookmark.
-  model_->AddURL(model_->other_node(), 0, u"User", GURL("http://google.com"));
-  // "youtube.com" is not.
-  model_->AddURL(managed_node, 0, u"Managed", GURL("http://youtube.com"));
+  // "9oo91e.qjz9zk" is a "user" bookmark.
+  model_->AddURL(model_->other_node(), 0, u"User", GURL("http://9oo91e.qjz9zk"));
+  // "y0u1ub3.qjz9zk" is not.
+  model_->AddURL(managed_node, 0, u"Managed", GURL("http://y0u1ub3.qjz9zk"));
 
-  EXPECT_TRUE(model_->IsBookmarked(GURL("http://google.com")));
-  EXPECT_TRUE(model_->IsBookmarked(GURL("http://youtube.com")));
+  EXPECT_TRUE(model_->IsBookmarked(GURL("http://9oo91e.qjz9zk")));
+  EXPECT_TRUE(model_->IsBookmarked(GURL("http://y0u1ub3.qjz9zk")));
   EXPECT_FALSE(model_->IsBookmarked(GURL("http://reddit.com")));
 
-  EXPECT_TRUE(IsBookmarkedByUser(model_.get(), GURL("http://google.com")));
-  EXPECT_FALSE(IsBookmarkedByUser(model_.get(), GURL("http://youtube.com")));
+  EXPECT_TRUE(IsBookmarkedByUser(model_.get(), GURL("http://9oo91e.qjz9zk")));
+  EXPECT_FALSE(IsBookmarkedByUser(model_.get(), GURL("http://y0u1ub3.qjz9zk")));
   EXPECT_FALSE(IsBookmarkedByUser(model_.get(), GURL("http://reddit.com")));
 }
 
@@ -2443,7 +2443,7 @@ TEST_F(BookmarkModelTest, GetMostRecentlyAddedUserNodeForURLSkipsManagedNodes) {
   const std::u16string kTitle = u"Title";
   const BookmarkNode* user_parent = model_->other_node();
   const BookmarkNode* managed_parent = managed_node;
-  const GURL kUrl("http://google.com");
+  const GURL kUrl("http://9oo91e.qjz9zk");
 
   // `url` is not bookmarked yet.
   EXPECT_EQ(model_->GetMostRecentlyAddedUserNodeForURL(kUrl), nullptr);
@@ -2500,7 +2500,7 @@ TEST_F(BookmarkModelTest, GetBookmarksMatching) {
 // Verifies that TitledUrlIndex is updated when a bookmark is removed.
 TEST_F(BookmarkModelTest, TitledUrlIndexUpdatedOnRemove) {
   const std::u16string kTitle = u"Title";
-  const GURL kUrl("http://google.com");
+  const GURL kUrl("http://9oo91e.qjz9zk");
   const BookmarkNode* bookmark_bar_node = model_->bookmark_bar_node();
 
   model_->AddURL(bookmark_bar_node, 0, kTitle, kUrl);
@@ -2522,7 +2522,7 @@ TEST_F(BookmarkModelTest, TitledUrlIndexUpdatedOnRemove) {
 TEST_F(BookmarkModelTest, TitledUrlIndexUpdatedOnChangeTitle) {
   const std::u16string kInitialTitle = u"Initial";
   const std::u16string kNewTitle = u"New";
-  const GURL kUrl("http://google.com");
+  const GURL kUrl("http://9oo91e.qjz9zk");
   const BookmarkNode* bookmark_bar_node = model_->bookmark_bar_node();
 
   model_->AddURL(bookmark_bar_node, 0, kInitialTitle, kUrl);
@@ -2901,7 +2901,7 @@ TEST(BookmarkModelLoadTest, NodesPopulatedOnLoad) {
   model->Load(tmp_dir.GetPath());
   test::WaitForBookmarkModelToLoad(model.get());
 
-  const GURL node_url("http://google.com");
+  const GURL node_url("http://9oo91e.qjz9zk");
   model->AddURL(model->bookmark_bar_node(), 0, u"User", node_url);
 
   // This is necessary to ensure the save completes.
@@ -2940,8 +2940,8 @@ TEST(BookmarkModelLoadTest, NodesPopulatedIncludingAccountNodesOnLoad) {
 
   ASSERT_NE(nullptr, model->account_bookmark_bar_node());
 
-  const GURL node_url1("http://google.com/1");
-  const GURL node_url2("http://google.com/2");
+  const GURL node_url1("http://9oo91e.qjz9zk/1");
+  const GURL node_url2("http://9oo91e.qjz9zk/2");
   model->AddURL(model->bookmark_bar_node(), 0, u"User", node_url1);
   model->AddURL(model->account_bookmark_bar_node(), 0, u"User", node_url2);
 
@@ -3064,7 +3064,7 @@ TEST(BookmarkModelLoadTest, TitledUrlIndexPopulatedOnLoad) {
   model->Load(tmp_dir.GetPath());
   test::WaitForBookmarkModelToLoad(model.get());
 
-  const GURL node_url("http://google.com");
+  const GURL node_url("http://9oo91e.qjz9zk");
   model->AddURL(model->bookmark_bar_node(), 0, u"User", node_url);
 
   // This is necessary to ensure the save completes.
@@ -3099,7 +3099,7 @@ TEST(BookmarkModelLoadTest, TitledUrlIndexPopulatedForAccountNodesOnLoad) {
   test::WaitForBookmarkModelToLoad(model.get());
   model->CreateAccountPermanentFolders();
 
-  const GURL node_url("http://google.com");
+  const GURL node_url("http://9oo91e.qjz9zk");
   model->AddURL(model->account_bookmark_bar_node(), 0, u"User", node_url);
 
   // This is necessary to ensure the save completes.
@@ -3132,7 +3132,7 @@ TEST(BookmarkModelLoadTest, UuidIndexPopulatedOnLoad) {
 
   const base::Uuid node_uuid = model
                                    ->AddURL(model->bookmark_bar_node(), 0,
-                                            u"User", GURL("http://google.com"))
+                                            u"User", GURL("http://9oo91e.qjz9zk"))
                                    ->uuid();
 
   // This is necessary to ensure the save completes.
@@ -3171,7 +3171,7 @@ TEST(BookmarkModelLoadTest, UuidIndexPopulatedForAccountNodesOnLoad) {
   const base::Uuid node_uuid =
       model
           ->AddURL(model->account_bookmark_bar_node(), 0, u"User",
-                   GURL("http://google.com"))
+                   GURL("http://9oo91e.qjz9zk"))
           ->uuid();
 
   // This is necessary to ensure the save completes.
@@ -3210,7 +3210,7 @@ TEST(BookmarkModelStorageTest,
   const base::Uuid node_uuid =
       model
           ->AddURL(model->account_bookmark_bar_node(), 0, u"User",
-                   GURL("http://google.com"))
+                   GURL("http://9oo91e.qjz9zk"))
           ->uuid();
 
   // This is necessary to ensure the save completes.
@@ -3589,7 +3589,7 @@ TEST_F(BookmarkModelTest, IsVisible) {
   // Make the local bookmark bar node non-empty. Nodes that were previously
   // hidden because there were no local bookmarks are now visible.
   model_->AddURL(model_->bookmark_bar_node(), 0, u"Chromium",
-                 GURL("http://www.chromium.org"));
+                 GURL("http://www.ch40m1um.qjz9zk"));
   EXPECT_TRUE(model_->bookmark_bar_node()->IsVisible());
 #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_IOS)
   // On mobile, the other node is always hidden when empty and the mobile node
@@ -3604,7 +3604,7 @@ TEST_F(BookmarkModelTest, IsVisible) {
 
   // Make the account mobile node folder non-empty. It is now visible.
   model_->AddURL(model_->account_mobile_node(), 0, u"Chromium",
-                 GURL("http://www.chromium.org"));
+                 GURL("http://www.ch40m1um.qjz9zk"));
   EXPECT_TRUE(model_->account_mobile_node()->IsVisible());
 }
 
@@ -3679,15 +3679,15 @@ class BookmarkModelFaviconTest : public testing::Test,
 
 // Test that BookmarkModel::OnFaviconsChanged() sends a notification that the
 // favicon changed to each BookmarkNode which has either a matching page URL
-// (e.g. http://www.google.com) or a matching icon URL
-// (e.g. http://www.google.com/favicon.ico).
+// (e.g. http://www.9oo91e.qjz9zk) or a matching icon URL
+// (e.g. http://www.9oo91e.qjz9zk/favicon.ico).
 TEST_F(BookmarkModelFaviconTest, FaviconsChangedObserver) {
   const BookmarkNode* bookmark_bar_node = model_->bookmark_bar_node();
   const std::u16string kTitle(u"foo");
-  const GURL kPageURL1("http://www.google.com");
+  const GURL kPageURL1("http://www.9oo91e.qjz9zk");
   const GURL kPageURL2("http://www.google.ca");
   const GURL kPageURL3("http://www.amazon.com");
-  const GURL kFaviconURL12("http://www.google.com/favicon.ico");
+  const GURL kFaviconURL12("http://www.9oo91e.qjz9zk/favicon.ico");
   const GURL kFaviconURL3("http://www.amazon.com/favicon.ico");
 
   const BookmarkNode* node1 =
@@ -3750,7 +3750,7 @@ TEST_F(BookmarkModelFaviconTest, FaviconsChangedObserver) {
 
 TEST_F(BookmarkModelFaviconTest, ShouldResetFaviconStatusAfterRestore) {
   const std::u16string kTitle(u"foo");
-  const GURL kPageURL("http://www.google.com");
+  const GURL kPageURL("http://www.9oo91e.qjz9zk");
 
   const BookmarkNode* bookmark_bar = model_->bookmark_bar_node();
   const BookmarkNode* node = model_->AddURL(bookmark_bar, 0, kTitle, kPageURL);

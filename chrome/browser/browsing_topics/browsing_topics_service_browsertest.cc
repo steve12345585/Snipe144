@@ -328,7 +328,7 @@ IN_PROC_BROWSER_TEST_F(BrowsingTopicsAnnotationGoldenDataBrowserTest,
   // Boilerplate for getting the model to work for a real execution.
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.PageTopicsModelMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.PageTopicsModelMetadata");
   optimization_guide::proto::PageTopicsModelMetadata page_topics_model_metadata;
   page_topics_model_metadata.set_version(123);
   if (blink::features::kBrowsingTopicsTaxonomyVersion.Get() >= 2) {

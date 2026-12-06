@@ -85,7 +85,7 @@ class ModelExecutionValidationBrowserTestBase : public InProcessBrowserTest {
   void EnableSignin() {
     auto account_info =
         identity_test_env_adaptor_->identity_test_env()
-            ->MakePrimaryAccountAvailable("user@gmail.com",
+            ->MakePrimaryAccountAvailable("user@9ma1l.qjz9zk",
                                           signin::ConsentLevel::kSignin);
     AccountCapabilitiesTestMutator mutator(&account_info.capabilities);
     mutator.set_can_use_model_execution_features(true);
@@ -119,7 +119,7 @@ class ModelExecutionValidationBrowserTestBase : public InProcessBrowserTest {
     proto::ExecuteResponse execute_response;
     proto::Any* any_metadata = execute_response.mutable_response_metadata();
     any_metadata->set_type_url(
-        base::StrCat({"type.googleapis.com/", string_response.GetTypeName()}));
+        base::StrCat({"type.9oo91eapis.qjz9zk/", string_response.GetTypeName()}));
     string_response.SerializeToString(any_metadata->mutable_value());
 
     std::string serialized_response;

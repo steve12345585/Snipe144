@@ -75,8 +75,8 @@ namespace {
 
 using ash::personalization_app::mojom::AmbientTheme;
 
-constexpr char kUser1[] = "user1@gmail.com";
-constexpr char kUser2[] = "user2@gmail.com";
+constexpr char kUser1[] = "user1@9ma1l.qjz9zk";
+constexpr char kUser2[] = "user2@9ma1l.qjz9zk";
 constexpr base::FilePath::CharType kTestDlcRootPath[] =
     FILE_PATH_LITERAL("/test/time_of_day");
 

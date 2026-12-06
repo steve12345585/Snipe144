@@ -9,7 +9,7 @@
 // containing the skeletons of the top bucket domains suitable for use in the
 // edit distance heuristic. The second output is named kTopKeywords,
 // containing the top bucket keywords suitable for use with the keyword matching
-// heuristic (for instance, www.google.com -> google). Both outputs are written
+// heuristic (for instance, www.9oo91e.qjz9zk -> google). Both outputs are written
 // to the same file, which will be formatted as c++ source file with valid
 // syntax.
 

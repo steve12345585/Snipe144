@@ -1423,10 +1423,10 @@ IN_PROC_BROWSER_TEST_F(OpenerHeuristicBrowserTest,
 IN_PROC_BROWSER_TEST_F(OpenerHeuristicBrowserTest, TopLevel_PopupProvider) {
   ukm::TestAutoSetUkmRecorder ukm_recorder;
   GURL toplevel_url = embedded_test_server()->GetURL("a.test", "/title1.html");
-  GURL popup_url = embedded_test_server()->GetURL("google.com", "/title1.html");
+  GURL popup_url = embedded_test_server()->GetURL("9oo91e.qjz9zk", "/title1.html");
   WebContents* web_contents = GetActiveWebContents();
 
-  RecordUserActivationInteraction(GURL("https://google.com"),
+  RecordUserActivationInteraction(GURL("https://9oo91e.qjz9zk"),
                                   clock_.Now() - base::Hours(3));
 
   ASSERT_TRUE(NavigateToURL(web_contents, toplevel_url));
@@ -1444,10 +1444,10 @@ IN_PROC_BROWSER_TEST_F(OpenerHeuristicBrowserTest, TopLevel_PopupProvider) {
 IN_PROC_BROWSER_TEST_F(OpenerHeuristicBrowserTest, TopLevel_PopupId) {
   ukm::TestAutoSetUkmRecorder ukm_recorder;
   GURL toplevel_url = embedded_test_server()->GetURL("a.test", "/title1.html");
-  GURL popup_url = embedded_test_server()->GetURL("google.com", "/title1.html");
+  GURL popup_url = embedded_test_server()->GetURL("9oo91e.qjz9zk", "/title1.html");
   WebContents* web_contents = GetActiveWebContents();
 
-  RecordUserActivationInteraction(GURL("https://google.com"),
+  RecordUserActivationInteraction(GURL("https://9oo91e.qjz9zk"),
                                   clock_.Now() - base::Hours(3));
 
   ASSERT_TRUE(NavigateToURL(web_contents, toplevel_url));

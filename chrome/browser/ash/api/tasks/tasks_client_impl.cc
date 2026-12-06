@@ -53,7 +53,7 @@ using ::google_apis::tasks::TaskAssignmentInfo;
 using ::google_apis::tasks::TaskRequestPayload;
 using ::google_apis::tasks::TaskStatus;
 
-constexpr char kTasksUrl[] = "https://tasks.google.com/";
+constexpr char kTasksUrl[] = "https://tasks.9oo91e.qjz9zk/";
 
 Task::OriginSurfaceType GetTaskOriginSurfaceType(
     const std::optional<TaskAssignmentInfo>& assignment_info) {

@@ -202,7 +202,7 @@ TEST_F(SharedStorageDatabaseTest, CurrentVersion_LoadFromFile) {
   clock_.SetNow(base::Time::FromDeltaSinceWindowsEpoch(
       base::Microseconds(13269546593856733)));
 
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   EXPECT_EQ(db_->Get(google_com, u"key1").data, u"value1");
   EXPECT_EQ(db_->Get(google_com, u"key1")
                 .last_used_time.ToDeltaSinceWindowsEpoch()
@@ -219,10 +219,10 @@ TEST_F(SharedStorageDatabaseTest, CurrentVersion_LoadFromFile) {
   ASSERT_TRUE(SqlDB());
   VerifySharedStorageTablesAndColumns(*SqlDB());
 
-  url::Origin youtube_com = url::Origin::Create(GURL("http://youtube.com/"));
+  url::Origin youtube_com = url::Origin::Create(GURL("http://y0u1ub3.qjz9zk/"));
   EXPECT_EQ(1L, db_->Length(youtube_com));
 
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
   EXPECT_EQ(db_->Get(chromium_org, u"a").data, u"");
   EXPECT_EQ(db_->Get(chromium_org, u"a")
                 .last_used_time.ToDeltaSinceWindowsEpoch()
@@ -281,11 +281,11 @@ TEST_F(SharedStorageDatabaseTest, CurrentVersion_LoadFromFile) {
 
   url::Origin abc_xyz = url::Origin::Create(GURL("http://abc.xyz"));
   url::Origin grow_with_google_com =
-      url::Origin::Create(GURL("http://growwithgoogle.com"));
+      url::Origin::Create(GURL("http://growwith9oo91e.qjz9zk"));
   url::Origin gv_com = url::Origin::Create(GURL("http://gv.com"));
   url::Origin waymo_com = url::Origin::Create(GURL("http://waymo.com"));
   url::Origin withgoogle_com =
-      url::Origin::Create(GURL("http://withgoogle.com"));
+      url::Origin::Create(GURL("http://with9oo91e.qjz9zk"));
 
   std::vector<url::Origin> origins;
   for (const auto& info : db_->FetchOrigins())
@@ -361,7 +361,7 @@ TEST_F(SharedStorageDatabaseTest, Version1_LoadFromFileNoBudgetTables) {
   ASSERT_TRUE(db_);
   ASSERT_TRUE(db_->is_filebacked());
 
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   EXPECT_EQ(db_->Get(google_com, u"key1").data, u"value1");
   EXPECT_EQ(db_->Get(google_com, u"key2").data, u"value2");
 
@@ -370,10 +370,10 @@ TEST_F(SharedStorageDatabaseTest, Version1_LoadFromFileNoBudgetTables) {
   ASSERT_TRUE(SqlDB());
   VerifySharedStorageTablesAndColumns(*SqlDB());
 
-  url::Origin youtube_com = url::Origin::Create(GURL("http://youtube.com/"));
+  url::Origin youtube_com = url::Origin::Create(GURL("http://y0u1ub3.qjz9zk/"));
   EXPECT_EQ(1L, db_->Length(youtube_com));
 
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
   EXPECT_EQ(db_->Get(chromium_org, u"a").data, u"");
 
   TestSharedStorageEntriesListener listener(
@@ -428,11 +428,11 @@ TEST_F(SharedStorageDatabaseTest, Version1_LoadFromFileNoBudgetTables) {
 
   url::Origin abc_xyz = url::Origin::Create(GURL("http://abc.xyz"));
   url::Origin grow_with_google_com =
-      url::Origin::Create(GURL("http://growwithgoogle.com"));
+      url::Origin::Create(GURL("http://growwith9oo91e.qjz9zk"));
   url::Origin gv_com = url::Origin::Create(GURL("http://gv.com"));
   url::Origin waymo_com = url::Origin::Create(GURL("http://waymo.com"));
   url::Origin withgoogle_com =
-      url::Origin::Create(GURL("http://withgoogle.com"));
+      url::Origin::Create(GURL("http://with9oo91e.qjz9zk"));
 
   std::vector<url::Origin> origins;
   for (const auto& info : db_->FetchOrigins())
@@ -2617,7 +2617,7 @@ TEST_F(SharedStorageDatabaseIteratorTest, Keys) {
   clock_.SetNow(base::Time::FromDeltaSinceWindowsEpoch(
       base::Microseconds(13268941676192362)));
 
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   TestSharedStorageEntriesListenerUtility utility(
       task_environment_.GetMainThreadTaskRunner());
   size_t id1 = utility.RegisterListener();
@@ -2630,7 +2630,7 @@ TEST_F(SharedStorageDatabaseIteratorTest, Keys) {
   EXPECT_EQ(9U, utility.BatchCountForId(id1));
   utility.VerifyNoErrorForId(id1);
 
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
   size_t id2 = utility.RegisterListener();
   EXPECT_EQ(
       OperationResult::kSuccess,
@@ -2674,7 +2674,7 @@ TEST_F(SharedStorageDatabaseIteratorTest, Entries) {
   clock_.SetNow(base::Time::FromDeltaSinceWindowsEpoch(
       base::Microseconds(13268941676192362)));
 
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   TestSharedStorageEntriesListenerUtility utility(
       task_environment_.GetMainThreadTaskRunner());
   size_t id1 = utility.RegisterListener();
@@ -2688,7 +2688,7 @@ TEST_F(SharedStorageDatabaseIteratorTest, Entries) {
   EXPECT_EQ(9U, utility.BatchCountForId(id1));
   utility.VerifyNoErrorForId(id1);
 
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
   size_t id2 = utility.RegisterListener();
   EXPECT_EQ(
       OperationResult::kSuccess,
@@ -2728,7 +2728,7 @@ TEST_F(SharedStorageDatabaseTest, SingleOrigin) {
   ASSERT_TRUE(db_);
   ASSERT_TRUE(db_->is_filebacked());
 
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
 
   std::vector<url::Origin> origins;
   for (const auto& info : db_->FetchOrigins())
@@ -2762,8 +2762,8 @@ TEST_F(SharedStorageDatabaseTest, FiveOrigins) {
   ASSERT_TRUE(db_->is_filebacked());
 
   url::Origin abc_xyz = url::Origin::Create(GURL("http://abc.xyz"));
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   url::Origin google_org = url::Origin::Create(GURL("http://google.org/"));
   url::Origin gv_com = url::Origin::Create(GURL("http://gv.com"));
 
@@ -2803,8 +2803,8 @@ TEST_F(SharedStorageDatabaseTest, SixOrigins) {
   ASSERT_TRUE(db_->is_filebacked());
 
   url::Origin abc_xyz = url::Origin::Create(GURL("http://abc.xyz"));
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   url::Origin google_org = url::Origin::Create(GURL("http://google.org/"));
   url::Origin gv_com = url::Origin::Create(GURL("http://gv.com"));
   url::Origin waymo_com = url::Origin::Create(GURL("http://waymo.com"));
@@ -2845,13 +2845,13 @@ TEST_F(SharedStorageDatabaseTest, SevenOrigins) {
   ASSERT_TRUE(db_->is_filebacked());
 
   url::Origin abc_xyz = url::Origin::Create(GURL("http://abc.xyz"));
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   url::Origin google_org = url::Origin::Create(GURL("http://google.org/"));
   url::Origin gv_com = url::Origin::Create(GURL("http://gv.com"));
   url::Origin waymo_com = url::Origin::Create(GURL("http://waymo.com"));
   url::Origin with_google_com =
-      url::Origin::Create(GURL("http://withgoogle.com"));
+      url::Origin::Create(GURL("http://with9oo91e.qjz9zk"));
 
   std::vector<url::Origin> origins;
   for (const auto& info : db_->FetchOrigins())
@@ -2889,14 +2889,14 @@ TEST_F(SharedStorageDatabaseTest, EightOrigins) {
   ASSERT_TRUE(db_->is_filebacked());
 
   url::Origin abc_xyz = url::Origin::Create(GURL("http://abc.xyz"));
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   url::Origin google_org = url::Origin::Create(GURL("http://google.org/"));
   url::Origin gv_com = url::Origin::Create(GURL("http://gv.com"));
   url::Origin waymo_com = url::Origin::Create(GURL("http://waymo.com"));
   url::Origin with_google_com =
-      url::Origin::Create(GURL("http://withgoogle.com"));
-  url::Origin youtube_com = url::Origin::Create(GURL("http://youtube.com/"));
+      url::Origin::Create(GURL("http://with9oo91e.qjz9zk"));
+  url::Origin youtube_com = url::Origin::Create(GURL("http://y0u1ub3.qjz9zk/"));
 
   std::vector<url::Origin> origins;
   for (const auto& info : db_->FetchOrigins())

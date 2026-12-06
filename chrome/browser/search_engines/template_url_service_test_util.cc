@@ -314,7 +314,7 @@ void TemplateURLServiceTestUtil::ResetModel(bool verify_load) {
   }
   model_ = CreateTemplateURLServiceForTesting(
       profile(),
-      std::make_unique<TestingSearchTermsData>("http://www.google.com/"),
+      std::make_unique<TestingSearchTermsData>("http://www.9oo91e.qjz9zk/"),
       web_data_service_.get(),
       std::unique_ptr<TemplateURLServiceClient>(
           new TestingTemplateURLServiceClient(

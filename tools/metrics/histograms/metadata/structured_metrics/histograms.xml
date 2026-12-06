@@ -10,10 +10,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.ExternalMetricsDropped" units="count"
     expires_after="2026-04-26">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of events that are dropped when processing External Metrics.
     Events are dropped once a threshold, 50 by default, is reached. This field
@@ -23,9 +23,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.ExternalMetricsDropped2.{Project}"
     units="count" expires_after="2026-05-03">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of events that are dropped when processing External Metrics per
     project. Events are dropped once a threshold, 50 by default, is reached.
@@ -54,9 +54,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.ExternalMetricsProduced2.{Project}"
     units="count" expires_after="2026-05-03">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of events that are produced by Platform2 per-project. This field
     is only recorded when recording is enabled.
@@ -84,9 +84,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.FlushedMap.Error" units="FlushedMapError"
     expires_after="2025-05-21">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     Logs errors that occur in FlushedMap. This metric is captured when events
     are written to disk.
@@ -95,9 +95,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.FlushedMap.LoadedFlushedKeys" units="count"
     expires_after="2025-05-21">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of flushed keys loaded from the previous session. This is
     recorded once when the Structured Metrics is created.
@@ -106,10 +106,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.InitSequence" enum="UmaInitSequence"
     expires_after="2025-07-14">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     Logged during StructuredMetricsService initialization whether the init task
     or the initial log timer completed first. The expectation is the vast
@@ -121,10 +121,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.LogStore.CompressionRatio" units="%"
     expires_after="2026-03-22">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     The compression ratio of Structured Metrics logs. Recorded when logs are
     stored.
@@ -133,10 +133,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.LogStore.Dropped" units="logs"
     expires_after="2025-07-14">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     The number of logs dropped for exceeding the log size constraints. Recorded
     when trimming the logs is complete and when the remaining logs is less then
@@ -146,10 +146,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.LogStore.DroppedSize" units="KB"
     expires_after="2025-07-14">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     The size in KB of logs trimmed by log storage for being too large. Recorded
     when trimming the log and the compressed size of a log exceeds the max log
@@ -159,9 +159,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.OnExternalMetricsCollectedDuration"
     units="microseconds" expires_after="2025-03-20">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     Messures the duration of
     AshStructuredMetricsRecorder::OnExternalMetricsCollected in microseconds.
@@ -172,10 +172,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.Reporting.ActualUploadInterval"
     units="minutes" expires_after="2025-03-30">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     The actual interval between log upload start and previous log upload
     finished within the same process. A value of 0 indicates there was no
@@ -185,10 +185,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.Reporting.HTTPErrorCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2025-05-25">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     HTTP and network errors encountered by Structured Metrics when attempting to
     upload logs to the server through an HTTPS connection.
@@ -197,10 +197,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.Reporting.HTTPResponseCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2025-05-25">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     HTTP response codes encountered by Structured Metrics when attempting to
     upload logs to the server through an HTTPS connection.
@@ -209,10 +209,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.Reporting.LogSize.OnSuccess" units="KB"
     expires_after="2025-03-30">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     Size in kilobytes (after compression) of an uploaded Structured Metrics log.
     Recorded after a successful Structured Metrics upload.
@@ -221,10 +221,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.Reporting.LogSize.RejectedSize" units="KB"
     expires_after="2025-07-14">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     Size in kilobytes (after compression) of a log rejected for being to large.
   </summary>
@@ -232,9 +232,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.StorageManager.DeletedBufferWhenOverQuota"
     units="buffers" expires_after="2025-05-21">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of flushed event buffers that were deleted when our disk quota
     was exceeded. Recorded when flushed event buffers are deleted.
@@ -243,9 +243,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.StorageManager.DiskQuotaExceededDelta"
     units="KB" expires_after="2026-04-05">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of Kibibytes the disk quota was exceeded by when buffers were
     deleted. This should be proportional to the number of event buffers deleted.
@@ -256,9 +256,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.StorageManager.Flush"
     units="StorageManagerFlushStatus" expires_after="2025-09-28">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The result of flushing an in-memory event buffer to disk. Captures success
     and errors when an event buffer is flushed.
@@ -267,9 +267,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.StorageManager.FlushedBuffersAtUpload"
     units="buffers" expires_after="2025-05-21">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of flushed buffers when an upload occurs. Currently, all flushed
     events are read at upload so this correlates to how many buffers were
@@ -281,9 +281,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.StorageManager.InMemoryEventsAtUpload"
     units="events" expires_after="2025-05-21">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of in-memory events read when an upload occurs. This is recorded
     when events are uploaded.
@@ -292,9 +292,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.StorageManager.MaxDiskDizeKB" units="KB"
     expires_after="2025-05-21">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The max amount of disk space flushed events can consume. This is recorded
     when the Storage Manager is created.
@@ -303,9 +303,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.StorageManager.MaxMemorySizeKB" units="KB"
     expires_after="2025-05-21">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The max amount of memory in-memory events can consume. This is recorded when
     the Storage Manager is created.
@@ -314,9 +314,9 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.StorageManager.RecordStatus"
     enum="RecordStatus" expires_after="2026-04-05">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of an event recording. This is recorded when an event is
     added to the StorageManager.
@@ -325,10 +325,10 @@ found in the LICENSE file.
 
 <histogram name="StructuredMetrics.UploadSize" units="bytes"
     expires_after="2026-04-05">
-  <owner>andrewbregger@google.com</owner>
-  <owner>troywang@google.com</owner>
-  <owner>chromeos-data-eng@google.com</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     The serialized size in bytes of the Structured Metrics payload attached to
     UMA. This correlates to the amount of memory Structured Metrics uses during

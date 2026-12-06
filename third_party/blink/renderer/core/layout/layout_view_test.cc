@@ -341,7 +341,7 @@ TEST_P(LayoutViewHitTestTest, FlexBlockChildren) {
             HitTest(45, 5));
 }
 
-// https://issues.chromium.org/issues/40889098
+// https://issues.ch40m1um.qjz9zk/issues/40889098
 TEST_P(LayoutViewHitTestTest, FlexBlockEditableChildren) {
   LoadAhem();
   InsertStyleElement(

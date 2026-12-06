@@ -42,7 +42,7 @@ namespace profile_management {
 namespace {
 
 constexpr char kGoogleServiceLoginUrl[] =
-    "https://www.google.com/a/%s/ServiceLogin";
+    "https://www.9oo91e.qjz9zk/a/%s/ServiceLogin";
 
 // Utility struct used to store SAML attributes related to third-party profile
 // management.

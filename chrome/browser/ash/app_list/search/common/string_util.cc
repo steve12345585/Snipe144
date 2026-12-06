@@ -26,7 +26,7 @@ std::string RemoveAppShortcutLabel(const std::string& id) {
 }
 
 std::optional<std::string> GetDriveId(const GURL& url) {
-  if (url.GetHost() != "docs.google.com") {
+  if (url.GetHost() != "docs.9oo91e.qjz9zk") {
     return std::nullopt;
   }
 

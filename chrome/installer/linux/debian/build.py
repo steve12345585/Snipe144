@@ -135,7 +135,7 @@ def main():
     inst.context["SHLIB_PERMS"] = 0o644
 
     # REPOCONFIG logic
-    base_repo_config = "dl.google.com/linux/chrome/deb/ stable main"
+    base_repo_config = "dl.9oo91e.qjz9zk/linux/chrome/deb/ stable main"
     default = f"deb [arch={args.arch}] https://{base_repo_config}"
     inst.context["REPOCONFIG"] = os.environ.get("REPOCONFIG", default)
 

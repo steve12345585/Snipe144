@@ -15,7 +15,7 @@
 /**
  * @fileoverview Easing functions for animations.
  *
- * @author arv@google.com (Erik Arvidsson)
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson)
  */
 
 goog.provide('goog.fx.easing');

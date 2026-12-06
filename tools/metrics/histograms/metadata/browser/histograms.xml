@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Browser histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -106,8 +106,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Actions.PinnedActionsCount" units="actions"
     expires_after="2026-04-26">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of actions that are currently pinned to the toolbar. This
     is emitted every time the user pins or unpins an action to the toolbar.
@@ -116,9 +116,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Cfm.Artemis.EnqueuedPayloadSize" units="bytes"
     expires_after="2026-08-01">
-  <owner>ntsirakis@google.com</owner>
-  <owner>kdgwill@google.com</owner>
-  <owner>core-devices@google.com</owner>
+  <owner>ntsirakis@9oo91e.qjz9zk</owner>
+  <owner>kdgwill@9oo91e.qjz9zk</owner>
+  <owner>core-devices@9oo91e.qjz9zk</owner>
   <summary>
     Size of enqueued payload. Only recorded on initial enqueue attempt; skipped
     during retries.
@@ -127,17 +127,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Cfm.Artemis.LoggerServiceResponse"
     enum="CfmArtemisLoggerResponse" expires_after="2026-08-01">
-  <owner>ntsirakis@google.com</owner>
-  <owner>kdgwill@google.com</owner>
-  <owner>core-devices@google.com</owner>
+  <owner>ntsirakis@9oo91e.qjz9zk</owner>
+  <owner>kdgwill@9oo91e.qjz9zk</owner>
+  <owner>core-devices@9oo91e.qjz9zk</owner>
   <summary>Response from CfM logger service after enqueue attempt.</summary>
 </histogram>
 
 <histogram name="Browser.Cfm.Artemis.NumberOfRetriesBeforeSuccessfulEnqueue"
     units="retries" expires_after="2026-08-01">
-  <owner>ntsirakis@google.com</owner>
-  <owner>kdgwill@google.com</owner>
-  <owner>core-devices@google.com</owner>
+  <owner>ntsirakis@9oo91e.qjz9zk</owner>
+  <owner>kdgwill@9oo91e.qjz9zk</owner>
+  <owner>core-devices@9oo91e.qjz9zk</owner>
   <summary>
     Number of retry attempts before we successfully enqueue a record. Should be
     zero for the majority of cases.
@@ -146,9 +146,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Cfm.Artemis.PayloadQueueSize" units="payloads"
     expires_after="2026-08-01">
-  <owner>ntsirakis@google.com</owner>
-  <owner>kdgwill@google.com</owner>
-  <owner>core-devices@google.com</owner>
+  <owner>ntsirakis@9oo91e.qjz9zk</owner>
+  <owner>kdgwill@9oo91e.qjz9zk</owner>
+  <owner>core-devices@9oo91e.qjz9zk</owner>
   <summary>
     The current queue size, recorded after every successful enqueue.
   </summary>
@@ -156,9 +156,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Cfm.Artemis.SetupStatus" enum="CfmArtemisSetupStatus"
     expires_after="2026-08-01">
-  <owner>ntsirakis@google.com</owner>
-  <owner>kdgwill@google.com</owner>
-  <owner>core-devices@google.com</owner>
+  <owner>ntsirakis@9oo91e.qjz9zk</owner>
+  <owner>kdgwill@9oo91e.qjz9zk</owner>
+  <owner>core-devices@9oo91e.qjz9zk</owner>
   <summary>
     Recorded during initial one-time setup steps. Any failures logged will imply
     that Artemis is effectively disabled. This should skew heavily towards
@@ -168,17 +168,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Cfm.Artemis.TimeSinceLastSuccessfulEnqueue" units="ms"
     expires_after="2026-08-01">
-  <owner>ntsirakis@google.com</owner>
-  <owner>kdgwill@google.com</owner>
-  <owner>core-devices@google.com</owner>
+  <owner>ntsirakis@9oo91e.qjz9zk</owner>
+  <owner>kdgwill@9oo91e.qjz9zk</owner>
+  <owner>core-devices@9oo91e.qjz9zk</owner>
   <summary>The time elapsed between successful enqueue attempts.</summary>
 </histogram>
 
 <histogram name="Browser.Cfm.Artemis.TimeWaitedBeforeEnqueueRetry" units="ms"
     expires_after="2026-08-01">
-  <owner>ntsirakis@google.com</owner>
-  <owner>kdgwill@google.com</owner>
-  <owner>core-devices@google.com</owner>
+  <owner>ntsirakis@9oo91e.qjz9zk</owner>
+  <owner>kdgwill@9oo91e.qjz9zk</owner>
+  <owner>core-devices@9oo91e.qjz9zk</owner>
   <summary>
     The delay performed before a given enqueue retry after a failure.
   </summary>
@@ -186,8 +186,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ChromeOS.HatsStatus" enum="HatsStatus"
     expires_after="2026-05-03">
-  <owner>aalsum@chromium.org</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>aalsum@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the stage up to which the user interacted with the HaTS Chrome OS
     survey. This is needed in addition to the Hats metrics data since Chrome OS
@@ -200,8 +200,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Browser.CookieAccessObserver.{CookieAccessReceiver}.Duration.Subsampled"
     units="microseconds" expires_after="2026-05-10">
-  <owner>acondor@chromium.org</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>acondor@ch40m1um.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the latency of CookieAccessObserver's callbacks.
 
@@ -213,8 +213,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.DarkModeStatus" enum="DarkModeStatus"
     expires_after="2026-05-17">
-  <owner>lgrey@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>lgrey@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the user's system is in dark mode, light mode, or if this choice is
     unavailable due to lack of system support. Updated every UMA upload.
@@ -223,9 +223,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.CachedEventsCountExp" units="events"
     expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Reflects cached events count: presents number of times a single event is
     received and placed in cache. Per-event count is incremented every time an
@@ -244,9 +244,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.ConfigFileParsingError"
     enum="EnterpriseCloudReportingStatusCode" expires_after="2026-11-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when RecordHandlerImpl catches an error while trying to parse the
     configuration file that was sent from the reporting server.
@@ -255,9 +255,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.ConfigFileSignatureVerificationError"
     enum="EnterpriseCloudReportingStatusCode" expires_after="2026-11-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when ConfigurationFileController encounters an error while trying
     to verify the signature and the signed message received from the reporting
@@ -267,9 +267,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.DataLossErrorReason"
     enum="DataLossErrorReasonBrowser" expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded once each time reporting::error::DATA_LOSS is returned in the
     browser. There is a 1:1 relationship between the UMA values and error
@@ -280,9 +280,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.EnqueueFailureDestination"
     enum="EnterpriseCloudReportingDestination" expires_after="2026-04-26">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when ReportQueue::Enqueue is called to post an event or metric to
     ERP. It counts occurences of the reporting destination for the record
@@ -292,9 +292,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.EnqueueSuccessDestination"
     enum="EnterpriseCloudReportingDestination" expires_after="2026-04-26">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when ReportQueue::Enqueue is called to post an event or metric to
     ERP. It counts occurences of the reporting destination for the record
@@ -304,9 +304,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.EventEnqueueResult"
     enum="EnterpriseCloudReportingStatusCode" expires_after="2026-04-05">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when ReportQueue::Enqueue is called to post an event to ERP. It
     counts occurrences of the call returning success or each possible error
@@ -316,9 +316,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.EventEnqueueResult.{Destination}"
     enum="EnterpriseCloudReportingStatusCode" expires_after="2026-04-26">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when ReportQueue::Enqueue is called to post an event to ERP. It
     counts occurrences of the call returning success or each possible error
@@ -361,9 +361,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.EventsUploadCountExp" units="uploads"
     expires_after="2026-12-07">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Reflects events upload count: presents number of times a single event is
     sent to the server. Per-event count is incremented every time the event is
@@ -381,9 +381,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.EventUploadSizeAdjustment.{Param}" units="bytes"
     expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     {Param} informed by the Missive daemon. Updated every time the Missive
     daemon requests uploading.
@@ -401,9 +401,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.FilteredOutEvents" enum="BooleanFiltered"
     expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an event is filtered out by FilteredReportQueue.
   </summary>
@@ -411,9 +411,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.MetricsReporting.EventMetricEnqueued"
     enum="EnterpriseCloudReportingMetricEventType" expires_after="2024-12-04">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the MetricEventObserverManager enqueues an event metric. It
     counts occurences of the event type that was extracted from the event
@@ -423,9 +423,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.MetricsReporting.{MetricCollector}NoMetricData"
     enum="EnterpriseCloudReportingDestination" expires_after="2026-11-22">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when {MetricCollector}::OnMetricDataCollected is triggered from
     samplers with no metric data to report. It counts occurences of the
@@ -440,9 +440,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.MissiveClientDbusError"
     enum="EnterpriseReportingMissiveClientDbusError" expires_after="2026-02-22">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the Missive client receives a response from sending a record
     to the Missive daemon over dBus. There are four types of responses. OK
@@ -456,9 +456,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.PsrResult" enum="EnterpriseReportingPsrResult"
     expires_after="2026-04-19">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of obtaining PSR info from healthd in the metrics
     pipeline.
@@ -467,9 +467,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.RateLimitedEvents" enum="BooleanAccepted"
     expires_after="2026-05-10">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an event is accepted by ReportQueue rate limiter.
   </summary>
@@ -477,9 +477,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.RecordProcessedByServer" enum="Boolean"
     expires_after="2026-11-02">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when we send an encrypted record and receive a valid response from
     the server (i.e. no network errors). True if the server processed the
@@ -492,9 +492,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.RecordsPerUploadFromNonChromeosDevice"
     units="records" expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when uploading records to the reporting server from a non-ChromeOS
     device (i.e. using the realtime reporting pipeline). Counts the number of
@@ -506,9 +506,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.RecordsPerUploadFrom{ManagementStatus}Device"
     units="records" expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when uploading records to the reporting server. Counts the number
     of records batched into a single upload request from a {ManagementStatus}
@@ -523,9 +523,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.ResponsePayloadSize" units="bytes"
     expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     The size of ERP's response payload as a JSON string when upload is
     successful. Updated every time when an upload succeeds AND at least one hour
@@ -536,9 +536,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.RetryEnqueueRecordStatus"
     enum="EnterpriseCloudReportingStatusCode" expires_after="2026-12-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Success or failure status of enqueuing a record to Missive after failing to
     enqueue at least once due to Missive unavailablity. Recorded once the
@@ -548,9 +548,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.SingleRequestPayloadSize" units="bytes"
     expires_after="2026-05-24">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     The size of ERP's request payload as a JSON string when upload is
     successful. Updated every time when an upload succeeds.
@@ -559,9 +559,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.TimeSpentRetryingEnqueueRecord" units="ms"
     expires_after="2026-04-26">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Amount of time spent re-trying to enqueue a record to Missive after failing
     to enqueue at least once due to Missive unavailablity. Recorded once the
@@ -571,9 +571,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.UnavailableErrorReason"
     enum="UnavailableErrorReasonBrowser" expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Recorded once each time reporting::error::UNAVAILABLE is returned in the
     browser. There is a 1:1 relationship between the UMA values and error
@@ -585,9 +585,9 @@ chromium-metrics-reviews@google.com.
 <histogram name="Browser.ERP.UnuploadedCrashShouldNotReportReason"
     enum="EnterpriseReportingUnuploadedCrashShouldNotReportReason"
     expires_after="2026-11-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     The reason that an unuploaded crash is determined that it should or should
     not be reported in crash reporting. It is recorded every time an unuploaded
@@ -599,9 +599,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.UnusualEnqueueTimestamp" enum="Boolean"
     expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Would only be true. Recorded whenever an unusual timestamp is encountered
     when enqueuing a record, which will be rejected.
@@ -610,9 +610,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.UploadMemoryUsagePercent" units="%"
     expires_after="2026-05-01">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Records memory usage by event uploader as a percent of total memory
     allocated for the client-side events upload handling. Metric is recorded
@@ -622,9 +622,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.{ManagementStatus}UploadEncryptedReport"
     enum="EnterpriseDMServerRequestSuccess" expires_after="2026-04-19">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     Status of a completed ERP upload request from a {ManagementStatus} device.
     Either successful, with a failure or with a server error. Recorded when a
@@ -638,9 +638,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.ERP.{Param}PayloadSizePerHour" units="KiB"
     expires_after="2026-05-10">
-  <owner>djzhang@google.com</owner>
-  <owner>jdudder@google.com</owner>
-  <owner>cros-reporting-team@google.com</owner>
+  <owner>djzhang@9oo91e.qjz9zk</owner>
+  <owner>jdudder@9oo91e.qjz9zk</owner>
+  <owner>cros-reporting-team@9oo91e.qjz9zk</owner>
   <summary>
     The accumulated size per hour of ERP's {Param} payload as JSON strings when
     upload is successful. Updated every hour.
@@ -653,8 +653,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.MainThreadsCongestion.1MinAfterResume" units="janks"
     expires_after="2026-05-03">
-  <owner>kawasin@google.com</owner>
-  <owner>baseos-perf@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>baseos-perf@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This metric is a specialized subset of the `Browser.MainThreadsCongestion`
@@ -668,7 +668,7 @@ chromium-metrics-reviews@google.com.
     thread executes an &quot;important&quot; task that was queued more than 100
     ms ago, or a non-important task or a native event handler that started
     executing more than 100 ms ago. See
-    https://docs.google.com/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
+    https://docs.9oo91e.qjz9zk/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
     for more details.
 
     This is supported by ChromeOS only.
@@ -678,8 +678,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Browser.MainThreadsCongestion.ExtensionContentScripts.{NumExtensions}"
     units="janks" expires_after="2025-04-27">
-  <owner>joenotcharles@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This metric is emitted every 30 seconds after main message loop start, when
@@ -689,7 +689,7 @@ chromium-metrics-reviews@google.com.
     thread executes an &quot;important&quot; task that was queued more than 100
     ms ago, or a non-important task or a native event handler that started
     executing more than 100 ms ago. See
-    https://docs.google.com/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
+    https://docs.9oo91e.qjz9zk/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
     for more details.
 
     This metric is split by the estimated number of extensions that ran content
@@ -709,8 +709,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.MainThreadsCongestion.LowMemory" units="janks"
     expires_after="2026-04-26">
-  <owner>vovoy@chromium.org</owner>
-  <owner>chromeos-memory@google.com</owner>
+  <owner>vovoy@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-memory@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This metric is emitted every 30 seconds after main message loop start, when
@@ -720,7 +720,7 @@ chromium-metrics-reviews@google.com.
     thread executes an &quot;important&quot; task that was queued more than 100
     ms ago, or a non-important task or a native event handler that started
     executing more than 100 ms ago. See
-    https://docs.google.com/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
+    https://docs.9oo91e.qjz9zk/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
     for more details.
 
     This metric is only recorded if the available physical memory is below a
@@ -730,8 +730,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.MainThreadsCongestion.Used" units="janks"
     expires_after="2026-05-03">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This metric is emitted every 30 seconds after main message loop start, when
@@ -741,7 +741,7 @@ chromium-metrics-reviews@google.com.
     thread executes an &quot;important&quot; task that was queued more than 100
     ms ago, or a non-important task or a native event handler that started
     executing more than 100 ms ago. See
-    https://docs.google.com/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
+    https://docs.9oo91e.qjz9zk/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
     for more details.
 
     This metric is only recorded if Chrome is either visible, playing audio, or
@@ -753,9 +753,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>etienneb@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This metric is emitted every 30 seconds after main message loop start, when
@@ -765,7 +765,7 @@ chromium-metrics-reviews@google.com.
     thread executes an &quot;important&quot; task that was queued more than 100
     ms ago, or a non-important task or a native event handler that started
     executing more than 100 ms ago. See
-    https://docs.google.com/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
+    https://docs.9oo91e.qjz9zk/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
     for more details.
 
     This metrics graduated from
@@ -796,8 +796,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.MainThreadsCongestion{UsageScenario}" units="janks"
     expires_after="2026-04-26">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This metric is emitted every 30 seconds after main message loop start, when
@@ -807,7 +807,7 @@ chromium-metrics-reviews@google.com.
     thread executes an &quot;important&quot; task that was queued more than 100
     ms ago, or a non-important task or a native event handler that started
     executing more than 100 ms ago. See
-    https://docs.google.com/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
+    https://docs.9oo91e.qjz9zk/document/d/1vDSGFvJblh7yJ3U3RVB_7qZLubyfTbQdQjuN1GoUNkc/edit
     for more details.
 
     This metric is split by usage scenarios (go/chrome_power_use_per_scenario).
@@ -864,8 +864,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Browser.Memory.Experimental.MemoryPressureOnProcessKill.{ProcessType}.{MetricName}"
     units="MB" expires_after="2026-04-01">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records memory pressure metrics when a process is killed. The UMA is
     recorded only on the Android platform when a process kill matching the type
@@ -888,9 +888,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.Capture.CompressedOnDiskSize" units="KB"
     expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the size of a compressed on-disk capture for the paint preview after
     a proto is written to disk if compressed.
@@ -899,9 +899,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.Capture.NumberOfFramesCaptured"
     units="units" expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of frames captured by a paint preview if it succeeded.
   </summary>
@@ -909,9 +909,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.Capture.Success" enum="BooleanSuccess"
     expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records a boolean indicating whether a capture attempt was successful.
   </summary>
@@ -919,9 +919,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.Capture.TotalCaptureDuration" units="ms"
     expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the total time spent capturing a paint preview of a page. This
     includes capture and serialization of all frames and IPC time.
@@ -930,9 +930,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.Player.CompositorProcessStartedCorrectly"
     enum="BooleanSuccess" expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records if the paint preview compositor process started correctly.
   </summary>
@@ -940,9 +940,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.Player.CompositorProcessStartupTime"
     units="ms" expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it took to start the paint preview compositor process.
   </summary>
@@ -950,17 +950,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.Player.LinkClicked" enum="BooleanSuccess"
     expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>Records when a link is clicked in the paint preview player.</summary>
 </histogram>
 
 <histogram name="Browser.PaintPreview.Player.TimeToFirstBitmap" units="ms"
     expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to from the request to start the compositor process
     to the first bitmap being loaded.
@@ -969,9 +969,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.TabbedPlayer.CompositorFailureReason"
     enum="TabbedPaintPreviewCompositorFailureReason" expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the the reason for exiting the compositor process for the
     TabbedPaintPreviewPlayer. Recorded when the compositor returns an error or
@@ -981,9 +981,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.TabbedPlayer.ExitCause"
     enum="TabbedPaintPreviewExitCause" expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the the reason for exiting TabbedPaintPreviewPlayer. Recorded when
     paint preview is removed.
@@ -992,9 +992,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.TabbedPlayer.FirstPaintBeforeTabLoad"
     enum="Boolean" expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records whether paint preview was drawn before the tab finished loading.
     Recorded when tab has finished loading.
@@ -1003,9 +1003,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.TabbedPlayer.HadCapture" enum="Boolean"
     expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a paint preview exists. Recorded when attempting to show a
     preview on startup. This in conjuction with CompositorFailureReason gives
@@ -1015,9 +1015,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.TabbedPlayer.SnackbarCount" units="units"
     expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of times that the upgrade snackbar was shown in a session
     of TabbedPaintPreviewPlayer. Recorded when paint preview is removed.
@@ -1026,9 +1026,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.TabbedPlayer.TimeToFirstBitmap"
     units="ms" expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken to from actvity creation to the first bitmap being
     shown. Recorded on first paint preview paint event.
@@ -1038,9 +1038,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Browser.PaintPreview.TabbedPlayer.UpTime{TabbedPaintPreviewPlayerUptime}"
     units="ms" expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>chrome-fdt@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>chrome-fdt@9oo91e.qjz9zk</owner>
   <summary>
     Records the length of the time that a session of TabbedPaintPreviewPlayer
     lasts. Recorded when paint preview is removed.
@@ -1066,8 +1066,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.PaintPreview.TabService.DiskUsageAtStartup" units="KB"
     expires_after="2026-04-05">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
   <summary>
     Records the total disk usage by the Paint Preview Tab Service at startup of
     the profile keyed service.
@@ -1076,8 +1076,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Responsiveness.IOJanksTotalPerMinute" units="janks"
     expires_after="2026-05-03">
-  <owner>gab@chromium.org</owner>
-  <owner>olivierli@chromium.org</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
   <summary>
     Similar to Browser.Responsiveness.IOJankyIntervalsPerMinute but sums janky
     events across all foreground threads over the monitored minute rather than
@@ -1090,8 +1090,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Responsiveness.IOJankyIntervalsPerMinute"
     units="janks" expires_after="2026-05-03">
-  <owner>gab@chromium.org</owner>
-  <owner>olivierli@chromium.org</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
+  <owner>olivierli@ch40m1um.qjz9zk</owner>
   <summary>
     This metric is emitted every minute. It reports a number between 0 and 60
     which corresponds to the number of 1 second intervals during the monitored
@@ -1109,8 +1109,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.SupportTool.SupportToolWebUIAction"
     enum="SupportToolWebUIActionType" expires_after="2025-04-06">
-  <owner>iremuguz@google.com</owner>
-  <owner>chromeos-commercial-supportability@google.com</owner>
+  <owner>iremuguz@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-supportability@9oo91e.qjz9zk</owner>
   <summary>
     Reports the actions that the user takes when they use chrome://support-tool
     WebUI. These actions include the page navigation and data collection
@@ -1121,8 +1121,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.TabDragging.DragAmongTabsPresentationTime" units="ms"
     expires_after="2024-09-01">
-  <owner>robliao@chromium.org</owner>
-  <owner>yuhengh@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>yuhengh@ch40m1um.qjz9zk</owner>
   <summary>
     Compositor presentation time when dragging tabs left or right to a different
     index. This metric is used to measure tab dragging performance. Record on
@@ -1132,8 +1132,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.TabDragging.DragToNewBrowserPresentationTime"
     units="ms" expires_after="2023-12-07">
-  <owner>robliao@chromium.org</owner>
-  <owner>yuhengh@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>yuhengh@ch40m1um.qjz9zk</owner>
   <summary>
     Compositor presentation time when dragging tabs out to a new browser. This
     metric is used to measure tab dragging performance. Record on the next
@@ -1143,8 +1143,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.TabDragging.PresentationTime" units="ms"
     expires_after="2023-12-07">
-  <owner>robliao@chromium.org</owner>
-  <owner>yuhengh@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>yuhengh@ch40m1um.qjz9zk</owner>
   <summary>
     Compositor presentation time when dragging tabs. This metric is used to
     measure tab dragging performance. Record on the next compositor frame when
@@ -1154,8 +1154,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.TabDragging.PresentationTimeMax" units="ms"
     expires_after="2024-06-30">
-  <owner>robliao@chromium.org</owner>
-  <owner>yuhengh@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>yuhengh@ch40m1um.qjz9zk</owner>
   <summary>
     Maxinum compositor presentation time when dragging tabs. This metric is used
     to measure tab dragging performance. Record after a drag and drop session is
@@ -1165,9 +1165,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Tabs.TabSwitchResult3{TabSwitchingType}"
     enum="TabSwitchResult2" expires_after="2026-04-26">
-  <owner>fdoray@chromium.org</owner>
-  <owner>joenotcharles@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Whether a frame was presented after a tab switch event. Recorded based on
     the destination tab state when the tab switch starts: {TabSwitchingType}
@@ -1177,10 +1177,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Tabs.TotalIncompleteSwitchDuration3{TabSwitchingType}"
     units="ms" expires_after="2026-05-03">
-  <owner>fdoray@chromium.org</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>joenotcharles@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The time between a tab switch input event timestamp and when the tab is
     hidden, if no frame is presented in the meantime. Recorded based on the
@@ -1191,9 +1191,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.Tabs.TotalSwitchDuration3{TabSwitchingType}"
     units="ms" expires_after="2026-04-26">
-  <owner>jonross@chromium.org</owner>
-  <owner>joenotcharles@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time between the input event timestamp and the frame presentation time
@@ -1205,8 +1205,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.WindowCount.Guest" units="units"
     expires_after="2026-03-29">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-privacy-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-privacy-core@9oo91e.qjz9zk</owner>
   <summary>
     Number of open guest windows at the same time. Recorded when a new guest
     window is created. Please note that this metric double counts the lower
@@ -1217,8 +1217,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Browser.WindowCount.Incognito" units="units"
     expires_after="2026-05-03">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-privacy-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-privacy-core@9oo91e.qjz9zk</owner>
   <summary>
     Number of open incognito windows at the same time. Recorded when a new
     incognito window is created. Please note that this metric double counts the
@@ -1230,8 +1230,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.AvailableMemory.SpareRenderer.{ProcessType}ProcessKillWithin{Time}"
     units="MB" expires_after="2026-04-05">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the size of the available memory before the spare renderer creation,
     if a process kill happens shortly afterwards. The UMA is recorded only on
@@ -1252,8 +1252,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.AvailableMemoryBeforeCreation.SpareRenderer"
     units="MB" expires_after="2026-05-24">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the size of the available memory when before creating the spare
     renderer. The UMA is recorded only on the Android platform before the
@@ -1263,8 +1263,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.BlockedByFilterURL"
     enum="RenderProcessHostBlockedURLReason" expires_after="2026-05-24">
-  <owner>creis@chromium.org</owner>
-  <owner>site-isolation-dev@chromium.org</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>site-isolation-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when RenderProcessHostImpl::FilterURL detects a disallowed URL sent
     by the renderer process and rewrites it to about:blank#blocked. See also
@@ -1277,8 +1277,8 @@ chromium-metrics-reviews@google.com.
     enum="RendererType" expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>
     Count of renderer process terminations due to a code integrity failure,
     grouped by type. This is only reported on Windows.
@@ -1289,8 +1289,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>Count of renderer process crashes grouped by type.</summary>
 </histogram>
 
@@ -1298,8 +1298,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>Count of renderer process kills grouped by type.</summary>
 </histogram>
 
@@ -1307,8 +1307,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>oshima@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>oshima@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>
     Out of BrowserRenderProcessHost.ChildKills, numer of kills due to SIGKILL,
     which is a strong signal of out of memory on Chrome OS, grouped by renderer
@@ -1320,8 +1320,8 @@ chromium-metrics-reviews@google.com.
     enum="LaunchErrorCodes" expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>
     The launch error codes for failed renderer process launches.
 
@@ -1334,8 +1334,8 @@ chromium-metrics-reviews@google.com.
     enum="RendererType" expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>
     Count of renderer process launch failures grouped by type.
 
@@ -1346,8 +1346,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.Cleanup.DelayReason"
     enum="RenderProcessHostDelayShutdownReason" expires_after="2025-04-13">
-  <owner>mych@chromium.org</owner>
-  <owner>bfcache-dev@chromium.org</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>bfcache-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded whenever a RenderProcessHost is cleaned up, with the reason the
     cleanup fails or is delayed, or kNoDelay if it succeeded quickly.
@@ -1359,8 +1359,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.Cleanup.Total" enum="Boolean"
     expires_after="2024-04-28">
-  <owner>mych@chromium.org</owner>
-  <owner>bfcache-dev@chromium.org</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>bfcache-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records true when an attempt is made to clean up a RenderProcessHost.
   </summary>
@@ -1370,8 +1370,8 @@ chromium-metrics-reviews@google.com.
     enum="RendererType" expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>
     Count of renderer process crashes that we miscounted because we took the
     exit code too early. Grouped by type.
@@ -1381,8 +1381,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.ExistingRendererIsInitializedAndNotDead"
     enum="Boolean" expires_after="2026-04-26">
-  <owner>cduvall@chromium.org</owner>
-  <owner>swarm-team@google.com</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
+  <owner>swarm-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether the existing renderer used is alive. Recorded when
     RenderProcessHostImpl::GetProcessHostForSiteInstance uses an existing
@@ -1392,8 +1392,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.FastShutdownIfPossible.DelayReason"
     enum="RenderProcessHostDelayShutdownReason" expires_after="2026-05-03">
-  <owner>mych@chromium.org</owner>
-  <owner>bfcache-dev@chromium.org</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>bfcache-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded on every attempt to fast-shutdown a RenderProcessHost. The value is
     kNoDelay on success, or the reason it couldn't take place otherwise.
@@ -1405,8 +1405,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.FastShutdownIfPossible.Total"
     enum="Boolean" expires_after="2025-06-29">
-  <owner>mych@chromium.org</owner>
-  <owner>bfcache-dev@chromium.org</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>bfcache-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records true when an attempt is made to fast shutdown a RenderProcessHost.
 
@@ -1417,8 +1417,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.LabeledInTaskManager"
     enum="BooleanLabeledRendererTask" expires_after="2024-06-30">
-  <owner>creis@chromium.org</owner>
-  <owner>avi@chromium.org</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>avi@ch40m1um.qjz9zk</owner>
   <summary>
     Reports false each time the Task Manager displays an unlabeled renderer
     process using the fallback task provider, indicating that a type of renderer
@@ -1431,8 +1431,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.MaxOutermostMainFrames"
     units="frames" expires_after="2026-05-03">
-  <owner>dtapuska@chromium.org</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>dtapuska@ch40m1um.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the maximum number of outermost main frames that were hosted in the
     process. This is logged when the RenderProcessHost is destroyed.
@@ -1441,8 +1441,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.NoSparePresentReason2"
     enum="NoSpareRendererReason" expires_after="2026-05-03">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason for there being no spare renderer present when calling
     SpareRenderProcessHostManagerImpl::MaybeTakeSpare. The UMA is recorded when
@@ -1454,8 +1454,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.NoSpareRenderer.AllocationSource.{NoSpareRendererReason}"
     enum="ProcessAllocationSource" expires_after="2026-05-10">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the detailed allocation source of the process when calling
     SpareRenderProcessHostManagerImpl::MaybeTakeSpare if there is no spare
@@ -1468,8 +1468,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.NoSpareRenderer.ForCOOP.{NoSpareRendererReason}"
     enum="Boolean" expires_after="2026-05-17">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the process creation is caused by a COOP header when calling
     SpareRenderProcessHostManagerImpl::MaybeTakeSpare if there is no spare
@@ -1482,8 +1482,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.NoSpareRenderer.NavigationStage.{NoSpareRendererReason}"
     enum="ProcessAllocationNavigationStage" expires_after="2026-05-10">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the detailed navigation stage of the process when calling
     SpareRenderProcessHostManagerImpl::MaybeTakeSpare if there is no spare
@@ -1495,8 +1495,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.ProcessPerSiteMainFrameLimit"
     units="frames" expires_after="M135">
-  <owner>dtapuska@chromium.org</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>dtapuska@ch40m1um.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of outermost main frames that were hosted in the process
     when it was determined no more should be placed in the process for the
@@ -1507,8 +1507,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.ReuseExistingProcess.ReusePolicy"
     enum="ProcessReusePolicy" expires_after="2026-07-04">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the process reuse policy when a SiteInstance reuses an existing
     process. Recorded when RenderProcessHostImpl::GetProcessHostForSiteInstance
@@ -1519,8 +1519,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SiteInstanceRenderProcessAssignment"
     enum="SiteInstanceProcessAssignment" expires_after="2026-07-04">
-  <owner>ziadyoussef@chromium.org</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>ziadyoussef@ch40m1um.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records how the main frame's SiteInstance was assigned a renderer process.
     Recorded when RenderProcessHostImpl::GetProcessHostForSiteInstance is
@@ -1530,17 +1530,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareCount" units="spares"
     expires_after="2025-08-24">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>Count of spare renderers. Recorded every 2 minutes.</summary>
 </histogram>
 
 <histogram name="BrowserRenderProcessHost.SpareProcessDelayTime" units="ms"
     expires_after="2026-01-18">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>dayeung@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time elapsed from the initiation of the spare process warm-up to
     the actual creation of the process.
@@ -1549,8 +1549,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareProcessEvictedOtherSpare"
     enum="Boolean" expires_after="2026-05-24">
-  <owner>jam@chromium.org</owner>
-  <owner>cduvall@chromium.org</owner>
+  <owner>jam@ch40m1um.qjz9zk</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
   <summary>
     Records true if SpareRenderProcessHostManager::WarmupSpare evicted an
     existing spare process that had a different BrowserContext, or false if
@@ -1560,8 +1560,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareProcessMaybeTakeAction"
     enum="SpareProcessMaybeTakeAction" expires_after="2026-05-24">
-  <owner>alexmos@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
   <summary>
     Records what happens when an attempt is made to use a spare
     RenderProcessHost - logs that either the attempt succeeded or why it failed.
@@ -1571,8 +1571,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.SpareProcessMaybeTakeAction.NavigationRequest"
     enum="SpareProcessMaybeTakeAction" expires_after="2026-05-03">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records what happens when an attempt is made to use a spare
     RenderProcessHost during a navigation request. The UMA logs that either the
@@ -1582,8 +1582,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareProcessMaybeTakeTime"
     units="seconds" expires_after="2026-05-03">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the time elapsed from the creation of a spare renderer to the point
     when the browser tries to take a spare renderer. The UMA is recorded each
@@ -1597,8 +1597,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.SpareProcessMaybeTakeTime.{SpareProcessMaybeTakeAction}"
     units="seconds" expires_after="2026-05-03">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Categorize the BrowserRenderProcessHost.SpareProcessMaybeTakeTime by the
     SpareProcessMaybeTakeAction. The UMA is recorded each time when the browser
@@ -1610,8 +1610,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareProcessRefusedByEmbedderReason"
     enum="SpareProcessRefusedByEmbedderReason" expires_after="2026-05-03">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the detailed reason if the spare process cannot be taken because of
     RefusedByEmbedder.
@@ -1620,10 +1620,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareProcessStartupTime" units="ms"
     expires_after="2026-05-24">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>dayeung@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time elapsed from the creation of the spare process to the point
     when the process becomes ready. This does not include the scheduled delay
@@ -1633,8 +1633,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareRendererDispatchResult"
     enum="SpareRendererDispatchResult" expires_after="2026-04-26">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records how a spare renderer process is used or destroyed. The UMA is
     recorded when the spare renderer is used by navigation or destroyed because
@@ -1644,8 +1644,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareRendererPreviouslyTaken.ForCOOP"
     enum="Boolean" expires_after="2026-03-08">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the process creation is caused by a COOP header in the
     previous successful call to
@@ -1660,8 +1660,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareRendererPreviouslyTaken.Source"
     enum="ProcessAllocationSource" expires_after="2026-03-08">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the allocation source of the previous successful call to
     SpareRenderProcessHostManagerImpl::MaybeTakeSpare when the same function is
@@ -1673,8 +1673,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareRendererPreviouslyTaken.Stage"
     enum="ProcessAllocationNavigationStage" expires_after="2026-01-04">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records the navigation stage of the previous successful call to
     SpareRenderProcessHostManagerImpl::MaybeTakeSpare when the same function is
@@ -1688,8 +1688,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareRendererTaken.IsReady"
     enum="BooleanReady" expires_after="2026-05-03">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether or not the spare was ready at the time it was taken.
   </summary>
@@ -1697,8 +1697,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserRenderProcessHost.SpareRendererTaken.TimeSinceCreation"
     units="seconds" expires_after="2026-05-03">
-  <owner>pmonette@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time delta since the spare RenderProcessHost was created at the
     time it is taken.
@@ -1708,8 +1708,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.SpareRendererTakenInSameNavigation.ForCOOP"
     enum="Boolean" expires_after="2026-03-15">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the current process allocation is caused by a COOP header if
     the current allocation fails and the previous allocation takes the spare
@@ -1725,8 +1725,8 @@ chromium-metrics-reviews@google.com.
     name="BrowserRenderProcessHost.SpareRendererTakenInSameNavigation.StageCombination"
     enum="ProcessAllocationNavigationStageCombination"
     expires_after="2026-05-10">
-  <owner>gjc@google.com</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>gjc@9oo91e.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a combination of the previous and the current navigation
     stage if the allocation of the spare renderer fails and the previous
@@ -1742,9 +1742,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="BrowserRenderProcessHost.SubframeProcessReuseThreshold.TotalFrames"
     units="frames" expires_after="2026-05-24">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>wjmaclean@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>wjmaclean@ch40m1um.qjz9zk</owner>
   <summary>
     Records the total number of frames at the time the subframe memory threshold
     is exceeded and the process is not reused. Only recorded the first time that
@@ -1758,8 +1758,8 @@ chromium-metrics-reviews@google.com.
     enum="BooleanRecorded" expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not kernel-mode execution was recorded for a suspended renderer
     process. This is recorded after process creation but before process
@@ -1772,8 +1772,8 @@ chromium-metrics-reviews@google.com.
     enum="BooleanRecorded" expires_after="never">
 <!-- expires-never: For monitoring stability regressions. -->
 
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-stability-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-stability-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not user-mode execution was recorded for a suspended renderer
     process. This is recorded after process creation but before process
@@ -1784,8 +1784,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserScheduler.UIThread.TaskOffCpuDuration" units="ms"
     expires_after="2026-05-03">
-  <owner>anandrv@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>anandrv@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration spent off-CPU by tasks running on the browser UI
     thread. Recorded with 0.001 probability when a task scheduled on the main
@@ -1795,8 +1795,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserScheduler.UIThread.TaskOnCpuDuration" units="ms"
     expires_after="2026-05-03">
-  <owner>anandrv@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>anandrv@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration spent on-CPU by tasks running on the browser UI thread.
     Recorded with 0.001 probability when a task scheduled on the main thread
@@ -1806,8 +1806,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserScheduler.UIThread.TaskOnCpuPercentage" units="%"
     expires_after="2026-05-03">
-  <owner>anandrv@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>anandrv@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the percentage of wall time spent on-CPU by tasks running on the
     browser UI thread. Recorded with 0.001 probability when a task scheduled on
@@ -1817,8 +1817,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserServices.TwaOpenTime.V2" units="ms"
     expires_after="2024-09-01">
-  <owner>peconn@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Triggered when a TrustedWebActivity is paused, recording the time since it
     had been resumed.
@@ -1827,8 +1827,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserServices.VerificationResult"
     enum="BrowserServicesVerificationResult" expires_after="2026-04-05">
-  <owner>peconn@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The result of Digital Asset Link verification performed when starting a
     Trusted Web Activity.
@@ -1840,8 +1840,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserServices.VerificationTime.Offline" units="ms"
     expires_after="2026-04-05">
-  <owner>peconn@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Triggered when Trusted Web Activity verification completes. Records how long
     it takes the device to realise it is offline and fall back to the cached
@@ -1854,8 +1854,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserServices.VerificationTime.Online" units="ms"
     expires_after="2026-04-05">
-  <owner>peconn@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Triggered when Trusted Web Activity verification completes. Records how long
     verification took when online.
@@ -1864,8 +1864,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.AlternativeBrowser" enum="BrowserType"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records which browser the Legacy Browser Support feature is configured to
     open (which defaults to IE). Recorded on browser startup, and when the value
@@ -1876,8 +1876,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.CacheFile.MkDirSuccess" enum="BooleanSuccess"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the &quot;AppData/Local/Google/BrowserSwitcher&quot;
     directory was successfully created. Windows only.
@@ -1886,8 +1886,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.CacheFile.MkTempSuccess" enum="BooleanSuccess"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether a temp file in
     &quot;AppData/Local/Google/BrowserSwitcher&quot; the directory was
@@ -1897,8 +1897,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.CacheFile.MoveSuccess" enum="BooleanSuccess"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the temp file in
     &quot;AppData/Local/Google/BrowserSwitcher&quot; directory was successfully
@@ -1909,8 +1909,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.ChromeLaunch.IsFromBrowserSwitcher"
     enum="Boolean" expires_after="2025-01-12">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Whether or not Chrome was launched by the Legacy Browser Support for Edge
     extension's native host. This indicates an automatic Edge=&gt;Chrome or
@@ -1921,8 +1921,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.Decision" enum="BooleanBrowserSwitch"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     On navigation and redirect, whether to switch browsers or not. Only measured
     when Legacy Browser Support is enabled via the BrowserSwitcher* policies.
@@ -1933,8 +1933,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.DecisionTime" units="ms"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     On navigation and redirect, records how long it took to compute a decision
     (stay in Chrome/open in IE). Only measured when Legacy Browser Support is
@@ -1944,8 +1944,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.ExternalGreylistSize" units="rules"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Number of rules that come from an external greylist XML file. Measured when
     the sitelist is loaded during browser startup. Desktop Chrome only.
@@ -1954,8 +1954,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.ExternalSitelistSize" units="rules"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Number of rules that come from an external sitelist XML file. Measured when
     the sitelist is loaded during browser startup. Desktop Chrome only.
@@ -1964,8 +1964,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.GreylistSize" units="rules"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Number of rules in the BrowserSwitcherUrlGreylist policy. Measured when the
     policy is loaded. Desktop Chrome only.
@@ -1974,8 +1974,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.GreylistWildcard" enum="BooleanPresent"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Whether there is a wildcard (&quot;*&quot;) rule in the
     BrowserSwitcherUrlGreylist policy. Measured when the
@@ -1985,8 +1985,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.IeemSitelistSize" units="rules"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Number of rules that come from Internet Explorer Enterprise Mode's sitelist.
     Measured when the sitelist is loaded during browser startup. Windows only.
@@ -1995,8 +1995,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.LaunchSuccess" enum="BooleanSuccess"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether an attempt to launch an alternate browser failed or
     succeeded. Desktop Chrome only.
@@ -2005,8 +2005,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.LaunchTime" units="ms"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records how long it took to launch an alternate browser (regardless of
     whether it failed or succeeded). Desktop Chrome only.
@@ -2015,8 +2015,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.UrlListSize" units="rules"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Number of rules in the BrowserSwitcherUrlList policy. Measured when the
     policy gets updated. Desktop Chrome only.
@@ -2025,8 +2025,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserSwitcher.UrlListWildcard" enum="BooleanPresent"
     expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Whether there is a wildcard (&quot;*&quot;) rule in the
     BrowserSwitcherUrlList policy. Measured when the BrowserSwitcherUrlList
@@ -2036,8 +2036,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DigitalAssetLinks.NumFingerprints" units="NumFingerprints"
     expires_after="M116">
-  <owner>swestphal@chromium.org</owner>
-  <owner>rayankans@chromium.org</owner>
+  <owner>swestphal@ch40m1um.qjz9zk</owner>
+  <owner>rayankans@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of fingerprints in assetlinks.json for every performed
     Digital Asset Link validation with a valid `sha256_cert_fingerprints`-entry.
@@ -2047,8 +2047,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="InfoBar.CountAtShow" units="InfoBars" expires_after="never">
 <!-- expires-never: Required as long as infobars exist. -->
 
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records how many infobars were visible at the moment a new infobar was
     shown. This is recorded any time a new infobar is shown. The maximum bucket
@@ -2060,8 +2060,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InfoBar.Prioritization.QueueSize" units="InfoBars"
     expires_after="2026-06-30">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the infobars pending queue size at a time of showing a new infobar.
     The maximum bucket for this metric is set to 50.
@@ -2070,8 +2070,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InfoBar.Prioritization.StarvedCount" units="InfoBars"
     expires_after="2026-06-30">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of pending infobars that were discarded (starved) when
     the InfobarManager was reset or the tab was closed.
@@ -2080,8 +2080,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InfoBar.Prioritization.{Priority}WaitTime" units="ms"
     expires_after="2026-06-30">
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     The time elapsed between an infobar being added to the prioritization queue
     and it being promoted to visible status.
@@ -2096,7 +2096,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="InfoBar.Shown" enum="InfoBarIdentifier" expires_after="never">
 <!-- expires-never: Required as long as infobars exist. -->
 
-  <owner>rkaplow@chromium.org</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <summary>
     Records how many times a particular infobar was shown to the user. On
     Android, the infobar may be partially hidden due to stacking. On desktop, a
@@ -2109,7 +2109,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Required as long as infobars exist. -->
 
-  <owner>mdjones@chromium.org</owner>
+  <owner>mdjones@ch40m1um.qjz9zk</owner>
   <summary>
     Records how many times a particular infobar was displayed in a hidden state
     due to at least one other infobar existing. If there are no existing
@@ -2124,7 +2124,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Required as long as infobars exist. -->
 
-  <owner>mdjones@chromium.org</owner>
+  <owner>mdjones@ch40m1um.qjz9zk</owner>
   <summary>
     Records how many times a particular infobar was visible and hiding a new
     infobar behind it. Only recorded on Android.
@@ -2135,7 +2135,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Required as long as infobars exist. -->
 
-  <owner>mdjones@chromium.org</owner>
+  <owner>mdjones@ch40m1um.qjz9zk</owner>
   <summary>
     Records how many times a particular infobar was displayed in a visible state
     due to no other infobars existing. If there are no existing infobars, but
@@ -2147,8 +2147,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SidePanel.ReadAnything.ShownDurationMax1Day" units="ms"
     expires_after="2026-03-22">
-  <owner>alfredohiguera@google.com</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>alfredohiguera@9oo91e.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records how long the ReadAnything side panel entry was open for (capped at
     24 hours). It is recorded in SidePanelEntry::OnEntryHidden when the entry is
@@ -2159,8 +2159,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.OpenDuration" units="ms"
     expires_after="2026-05-24">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records how long the {SidePanelType} was open for (capped at 1 hour)
     starting when the {SidePanelType} is triggered to be opened. Note this might
@@ -2172,8 +2172,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.OpenOrChangeEntryTrigger"
     enum="SidePanelOpenTrigger" expires_after="2026-03-15">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Logs the UI location from which the {SidePanelType} is triggered to be
     opened or to change the entry shown. Recorded when the {SidePanelType} is
@@ -2184,8 +2184,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.OpenTrigger" enum="SidePanelOpenTrigger"
     expires_after="2026-05-24">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Logs the UI location from which the {SidePanelType} is triggered to be
     opened. Recorded when the {SidePanelType} is shown and a trigger is
@@ -2196,8 +2196,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.ResizedWidth" units="px"
     expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the width of the side panel contents after the side panel was
     resized.
@@ -2207,8 +2207,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.ResizedWidthPercentage"
     units="% of window width" expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the width of the side panel contents as a percentage of the browser
     window width after the side panel was resized.
@@ -2218,8 +2218,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.TimeOfLongestAnimationStep" units="ms"
     expires_after="2026-04-05">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records elapsed time between animation steps for the longest step in a side
     panel open or close animation.
@@ -2229,8 +2229,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.{SidePanelEntry}.ResizedWidth" units="px"
     expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the width of the side panel contents after the side panel was
     resized, while the {SidePanelEntry} side panel entry was displayed.
@@ -2241,8 +2241,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.{SidePanelEntry}.ResizedWidthPercentage"
     units="% of window width" expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records the width of the side panel contents as a percentage of the browser
     window width after the side panel was resized, while the {SidePanelEntry}
@@ -2254,8 +2254,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.{SidePanelEntry}.ShownDuration" units="ms"
     expires_after="2026-05-24">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records how long the {SidePanelEntry} side panel entry was open for (capped
     at 1 hour). This is recorded in SidePanelEntry::OnEntryHidden when the entry
@@ -2267,8 +2267,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.{SidePanelEntry}.ShowTriggered"
     enum="SidePanelOpenTrigger" expires_after="2026-05-24">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records how a {SidePanelType} entry is triggered to be shown. (i.e. by
     toolbar button, by commbobox selection). This is recorded when a new
@@ -2281,8 +2281,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="{SidePanelType}.{SidePanelEntry}.TimeFromEntryTriggerToShown"
     units="ms" expires_after="2026-05-03">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records elapsed time between when the {SidePanelEntry} side panel entry
     triggered to be shown and when it was shown.

@@ -501,7 +501,7 @@ class GlicFreControllerRedirectTest : public GlicFreControllerUiTestBase,
     ASSERT_TRUE(fre_server().InitializeAndListen());
 
     admin_hostname_ =
-        GetParam() ? "admin.google.com" : "access.workspace.google.com";
+        GetParam() ? "admin.9oo91e.qjz9zk" : "access.workspace.9oo91e.qjz9zk";
 
     embedded_https_test_server().SetCertHostnames(
         {admin_hostname_, "127.0.0.1"});

@@ -262,7 +262,7 @@ UChar32 ReplaceControlCharacter(UChar32 codepoint) {
 #if BUILDFLAG(IS_WIN)
     // Support Microsoft defined PUA on Windows.
     // see:
-    // https://docs.microsoft.com/en-us/windows/uwp/design/style/segoe-ui-symbol-font
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/uwp/design/style/segoe-ui-symbol-font
   if (base::win::GetVersion() >= base::win::Version::WIN10) {
       switch (codepoint) {
         case 0xF093:  // ButtonA

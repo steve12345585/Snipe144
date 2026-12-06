@@ -169,7 +169,7 @@ class LobsterSystemStateProviderImplBaseTest : public testing::Test {
   void SetAccountCapabilityValue(bool satisfied) {
     AccountInfo account =
         identity_test_environment_.MakePrimaryAccountAvailable(
-            "someone@gmail.com", signin::ConsentLevel::kSignin);
+            "someone@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     AccountCapabilitiesTestMutator mutator(&account.capabilities);
     mutator.set_can_use_manta_service(satisfied);
     signin::UpdateAccountInfoForAccount(

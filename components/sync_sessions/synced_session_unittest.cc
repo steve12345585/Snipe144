@@ -100,7 +100,7 @@ TEST(SyncedSessionTest, SessionNavigationToSyncData) {
 TEST(SyncedSessionTest, SessionNavigationToSyncDataWithInvalidURL) {
   SerializedNavigationEntry navigation =
       SerializedNavigationEntryTestHelper::CreateNavigationForTest();
-  navigation.set_virtual_url(GURL("http:google.com:foo"));
+  navigation.set_virtual_url(GURL("http:9oo91e.qjz9zk:foo"));
   navigation.set_referrer_url(navigation.virtual_url());
 
   ASSERT_FALSE(navigation.virtual_url().is_valid());

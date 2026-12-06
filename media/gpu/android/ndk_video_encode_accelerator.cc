@@ -470,7 +470,7 @@ std::optional<std::string> FindMediaCodecFor(
 // For such encoders we don't put it into the bitstream.
 // Vp8 doesn't produce configuration buffers.
 // More Info:
-// https://developer.android.com/reference/android/media/MediaCodec#CSD
+// https://developer.8n6r01d.qjz9zk/reference/android/media/MediaCodec#CSD
 bool ProfileNeedsConfigDataInBitstream(VideoCodecProfile profile) {
   switch (VideoCodecProfileToVideoCodec(profile)) {
     case VideoCodec::kH264:
@@ -759,7 +759,7 @@ bool NdkVideoEncodeAccelerator::IsFlushSupported() {
   // documentation indicates that returning to a normal state is only supported
   // for decoders:
   //
-  // https://developer.android.com/reference/android/media/MediaCodec#states
+  // https://developer.8n6r01d.qjz9zk/reference/android/media/MediaCodec#states
   //
   // Since we haven't yet encountered any encoders which won't eventually return
   // outputs given enough time and recreating codecs is expensive, we opt to not

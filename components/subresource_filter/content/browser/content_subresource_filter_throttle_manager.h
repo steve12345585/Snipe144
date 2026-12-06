@@ -105,7 +105,7 @@ enum class SubresourceFilterAction {
 // per Page basis. The ContentSubresourceFilterWebContentsHelper pattern or
 // something like it should be wrapped up into a common and reusable //content
 // API. See:
-// https://docs.google.com/document/d/1p-IXk8hI5ucWRf5vJEi9K_YvJXsTr8kbvzGrjMcALDE/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1p-IXk8hI5ucWRf5vJEi9K_YvJXsTr8kbvzGrjMcALDE/edit?usp=sharing
 class ContentSubresourceFilterThrottleManager
     : public base::SupportsUserData::Data,
       public mojom::SubresourceFilterHost {

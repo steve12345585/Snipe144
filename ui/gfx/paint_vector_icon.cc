@@ -522,7 +522,8 @@ bool GetCustomIconPath(std::string icon_name, std::vector<PathElement>& custompa
     base::FilePath userdir;
     if(!base::PathService::Get(chrome::DIR_USER_DATA, &userdir))
         return false; // Things are seriously wrong if the user data directory cannot be located.
-    const base::FilePath userpath = userdir.Append(base::ASCIIToWide(icon_name));
+    // ASCIIToWide is Win-only; AppendASCII works for FilePath on all platforms.
+    const base::FilePath userpath = userdir.AppendASCII(icon_name);
     std::string bufstr;
     base::ReadFileToString(userpath, &bufstr);
 

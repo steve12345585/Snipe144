@@ -771,7 +771,7 @@ IN_PROC_BROWSER_TEST_F(
     ContextMenuFencedFrameTest,
     OpenLinkInWebAppDisabledInFencedFrameAfterNetworkCutoff) {
   // Install the URL as a web App.
-  InstallTestWebApp(GURL("https://www.google.com/"));
+  InstallTestWebApp(GURL("https://www.9oo91e.qjz9zk/"));
 
   FencedFrameContextMenuTestCase test_case = {
       .command_ids = {IDC_CONTENT_CONTEXT_OPENLINKBOOKMARKAPP},
@@ -787,7 +787,7 @@ IN_PROC_BROWSER_TEST_F(
     ContextMenuFencedFrameTest,
     OpenLinkInWebAppDisabledInNestedIframeAfterNetworkCutoff) {
   // Install the URL as a web App.
-  InstallTestWebApp(GURL("https://www.google.com/"));
+  InstallTestWebApp(GURL("https://www.9oo91e.qjz9zk/"));
 
   FencedFrameContextMenuTestCase test_case = {
       .command_ids = {IDC_CONTENT_CONTEXT_OPENLINKBOOKMARKAPP},
@@ -968,7 +968,7 @@ class ContextMenuFencedFrameProtocolHandlerTest
 
     // Add a protocol handler.
     std::string protocol{"web+search"};
-    AddProtocolHandler(protocol, GURL("https://www.google.com/%s"));
+    AddProtocolHandler(protocol, GURL("https://www.9oo91e.qjz9zk/%s"));
     custom_handlers::ProtocolHandlerRegistry* registry =
         ProtocolHandlerRegistryFactory::GetForBrowserContext(
             browser()->profile());
@@ -1213,7 +1213,7 @@ class GlicInteractiveContextMenuTest
     host_resolver()->AddRule("*", "127.0.0.1");
     signin::IdentityManager* identity_manager =
         IdentityManagerFactory::GetForProfile(browser()->profile());
-    signin::MakePrimaryAccountAvailable(identity_manager, "foo@google.com",
+    signin::MakePrimaryAccountAvailable(identity_manager, "foo@9oo91e.qjz9zk",
                                         signin::ConsentLevel::kSignin);
     signin::SetRefreshTokenForPrimaryAccount(identity_manager);
   }

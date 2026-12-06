@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Offline histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OfflineIndicator.ShownDurationV2" units="ms"
     expires_after="2022-04-17">
-  <owner>curranmax@chromium.org</owner>
-  <owner>tbansal@chromium.org</owner>
+  <owner>curranmax@ch40m1um.qjz9zk</owner>
+  <owner>tbansal@ch40m1um.qjz9zk</owner>
   <summary>
     The duration the offline indicator was shown. Recorded when the offline
     indicator stops being shown. There are two differences between this
@@ -41,8 +41,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OfflinePages.AccessPageCount"
     enum="OfflinePagesNamespaceEnumeration" expires_after="2022-08-28">
-  <owner>dimich@chromium.org</owner>
-  <owner>offline-dev@chromium.org</owner>
+  <owner>dimich@ch40m1um.qjz9zk</owner>
+  <owner>offline-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Counts the number of times an offline page is accessed. Events are reported
     per offline pages namespace.
@@ -51,8 +51,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OfflinePages.CachedOfflineStatusValid" enum="BooleanMatched"
     expires_after="2025-09-28">
-  <owner>pnoland@chromium.org</owner>
-  <owner>offline-dev@chromium.org</owner>
+  <owner>pnoland@ch40m1um.qjz9zk</owner>
+  <owner>offline-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the offline page status cached for a given tab agrees with the true
     value. Recorded with 1/100 probability each time the offline status for a
@@ -62,8 +62,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OfflinePages.DidNavigationThrottleCancelNavigation"
     enum="Boolean" expires_after="2024-05-19">
-  <owner>curranmax@chromium.org</owner>
-  <owner>tbansal@chromium.org</owner>
+  <owner>curranmax@ch40m1um.qjz9zk</owner>
+  <owner>tbansal@ch40m1um.qjz9zk</owner>
   <summary>
     Whether or not the OfflinePageNavigationThrottle canceled a navigation
     request. Requests are only canceled if and only if the navigation request

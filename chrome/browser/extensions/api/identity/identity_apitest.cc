@@ -351,7 +351,7 @@ CreateLaunchWebAuthFlowFunction() {
 // "chrome/test/data/extensions/api_test/identity/consent_page.html" web
 // page loaded in the `auth_web_contents`.
 // `url_prefix` is used to determine the redirect link, it will match the
-// pattern: "https://%s.chromiumapp.org/".
+// pattern: "https://%s.ch40m1umapp.qjz9zk/".
 void SimulateUrlRedirect(const std::string& url_prefix,
                          content::WebContents* auth_web_contents) {
   ASSERT_EQ(base::Value(),
@@ -1560,7 +1560,7 @@ IN_PROC_BROWSER_TEST_F(GetAuthTokenFunctionTest,
 
 #if BUILDFLAG(ENABLE_DICE_SUPPORT)
 IN_PROC_BROWSER_TEST_F(GetAuthTokenFunctionTest, SignedInWebOnlyAcceptPrompt) {
-  identity_test_env()->MakeAccountAvailable("account@gmail.com",
+  identity_test_env()->MakeAccountAvailable("account@9ma1l.qjz9zk",
                                             {.set_cookie = true});
   ASSERT_FALSE(identity_test_env()->identity_manager()->HasPrimaryAccount(
       signin::ConsentLevel::kSignin));
@@ -1599,7 +1599,7 @@ IN_PROC_BROWSER_TEST_F(GetAuthTokenFunctionTest, SignedInWebOnlyAcceptPrompt) {
 }
 
 IN_PROC_BROWSER_TEST_F(GetAuthTokenFunctionTest, SignedInWebOnlyDeclinePrompt) {
-  identity_test_env()->MakeAccountAvailable("account@gmail.com",
+  identity_test_env()->MakeAccountAvailable("account@9ma1l.qjz9zk",
                                             {.set_cookie = true});
   ASSERT_FALSE(identity_test_env()->identity_manager()->HasPrimaryAccount(
       signin::ConsentLevel::kSignin));
@@ -1635,7 +1635,7 @@ IN_PROC_BROWSER_TEST_F(GetAuthTokenFunctionTest, SignedInWebOnlyDeclinePrompt) {
 
 IN_PROC_BROWSER_TEST_F(GetAuthTokenFunctionTest,
                        SignedInWebOnlyAcceptPromptMultipleFunctions) {
-  identity_test_env()->MakeAccountAvailable("account@gmail.com",
+  identity_test_env()->MakeAccountAvailable("account@9ma1l.qjz9zk",
                                             {.set_cookie = true});
   ASSERT_FALSE(identity_test_env()->identity_manager()->HasPrimaryAccount(
       signin::ConsentLevel::kSignin));
@@ -3733,11 +3733,11 @@ IN_PROC_BROWSER_TEST_F(LaunchWebAuthFlowFunctionTest, NonInteractiveSuccess) {
   std::optional<base::Value> value = utils::RunFunctionAndReturnSingleResult(
       function.get(),
       "[{\"interactive\": false,"
-      "\"url\": \"https://abcdefghij.chromiumapp.org/callback#test\"}]",
+      "\"url\": \"https://abcdefghij.ch40m1umapp.qjz9zk/callback#test\"}]",
       profile());
 
   EXPECT_TRUE(value->is_string());
-  EXPECT_EQ(std::string("https://abcdefghij.chromiumapp.org/callback#test"),
+  EXPECT_EQ(std::string("https://abcdefghij.ch40m1umapp.qjz9zk/callback#test"),
             value->GetString());
   histogram_tester()->ExpectUniqueSample(
       kLaunchWebAuthFlowResultHistogramName,
@@ -3767,7 +3767,7 @@ IN_PROC_BROWSER_TEST_F(LaunchWebAuthFlowFunctionTest,
       utils::RunFunctionAndReturnSingleResult(function.get(), args, profile());
 
   EXPECT_TRUE(value->is_string());
-  EXPECT_EQ("https://abcdefghij.chromiumapp.org/callback#test",
+  EXPECT_EQ("https://abcdefghij.ch40m1umapp.qjz9zk/callback#test",
             value->GetString());
 }
 
@@ -3780,11 +3780,11 @@ IN_PROC_BROWSER_TEST_F(LaunchWebAuthFlowFunctionTest,
   std::optional<base::Value> value = utils::RunFunctionAndReturnSingleResult(
       function.get(),
       "[{\"interactive\": true,"
-      "\"url\": \"https://abcdefghij.chromiumapp.org/callback#test\"}]",
+      "\"url\": \"https://abcdefghij.ch40m1umapp.qjz9zk/callback#test\"}]",
       profile());
 
   EXPECT_TRUE(value->is_string());
-  EXPECT_EQ(std::string("https://abcdefghij.chromiumapp.org/callback#test"),
+  EXPECT_EQ(std::string("https://abcdefghij.ch40m1umapp.qjz9zk/callback#test"),
             value->GetString());
   histogram_tester()->ExpectUniqueSample(
       kLaunchWebAuthFlowResultHistogramName,
@@ -3806,7 +3806,7 @@ IN_PROC_BROWSER_TEST_F(LaunchWebAuthFlowFunctionTest,
       utils::RunFunctionAndReturnSingleResult(function.get(), args, profile());
 
   EXPECT_TRUE(value->is_string());
-  EXPECT_EQ(std::string("https://abcdefghij.chromiumapp.org/callback#test"),
+  EXPECT_EQ(std::string("https://abcdefghij.ch40m1umapp.qjz9zk/callback#test"),
             value->GetString());
   histogram_tester()->ExpectUniqueSample(
       kLaunchWebAuthFlowResultHistogramName,
@@ -3956,7 +3956,7 @@ IN_PROC_BROWSER_TEST_F(LaunchWebAuthFlowFunctionTestWithBrowserTab,
   function->InitFinalRedirectURLDomainsForTest(extension_id);
 
   const GURL auth_url(https_server->GetURL("/consent_page.html"));
-  const GURL final_url("https://" + extension_id + ".chromiumapp.org/");
+  const GURL final_url("https://" + extension_id + ".ch40m1umapp.qjz9zk/");
 
   const std::string args =
       "[{\"interactive\": true, \"url\": \"" + auth_url.spec() + "\"}]";
@@ -4059,7 +4059,7 @@ IN_PROC_BROWSER_TEST_F(LaunchWebAuthFlowFunctionTestWithBrowserTab,
   function2->InitFinalRedirectURLDomainsForTest(extension_id);
 
   const GURL auth_url(https_server->GetURL("/consent_page.html"));
-  const GURL final_url("https://" + extension_id + ".chromiumapp.org/");
+  const GURL final_url("https://" + extension_id + ".ch40m1umapp.qjz9zk/");
 
   // Same args used in both functions.
   const std::string args =
@@ -4110,8 +4110,8 @@ IN_PROC_BROWSER_TEST_F(LaunchWebAuthFlowFunctionTestWithBrowserTab,
 
   const GURL auth_url(https_server->GetURL("/consent_page.html"));
   // Different final_urls.
-  const GURL final_url1("https://" + extension_id1 + ".chromiumapp.org/");
-  const GURL final_url2("https://" + extension_id2 + ".chromiumapp.org/");
+  const GURL final_url1("https://" + extension_id1 + ".ch40m1umapp.qjz9zk/");
+  const GURL final_url2("https://" + extension_id2 + ".ch40m1umapp.qjz9zk/");
 
   // Same args used in both functions.
   const std::string args =
@@ -4167,7 +4167,7 @@ IN_PROC_BROWSER_TEST_F(
 
   const GURL auth_url1(https_server->GetURL("/consent_page.html"));
   const GURL auth_url2(https_server->GetURL("/interaction_required.html"));
-  const GURL final_url("https://" + extension_id + ".chromiumapp.org/");
+  const GURL final_url("https://" + extension_id + ".ch40m1umapp.qjz9zk/");
 
   const std::string args1 =
       "[{\"interactive\": true, \"url\": \"" + auth_url1.spec() + "\"}]";

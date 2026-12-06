@@ -30,7 +30,7 @@
 namespace content {
 
 const char kExampleStorageKey[] = "https://example.com";
-const char kGoogleStorageKey[] = "https://google.com";
+const char kGoogleStorageKey[] = "https://9oo91e.qjz9zk";
 
 class CacheStorageContextTest : public testing::Test {
  public:
@@ -128,7 +128,7 @@ TEST_F(CacheStorageContextTest, DefaultBucketCreatedOnAddReceiver) {
             blink::StorageKey::CreateFromStringForTesting(kExampleStorageKey));
   EXPECT_GT(result.id.value(), 0);
 
-  // Check default bucket exists for https://google.com.
+  // Check default bucket exists for https://9oo91e.qjz9zk.
   ASSERT_OK_AND_ASSIGN(
       result,
       quota_manager_proxy_sync.GetBucket(

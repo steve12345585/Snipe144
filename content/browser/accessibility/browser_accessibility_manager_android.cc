@@ -90,7 +90,7 @@ bool BrowserAccessibilityManagerAndroid::ShouldAllowImageDescriptions() {
 
 ui::BrowserAccessibility* BrowserAccessibilityManagerAndroid::GetFocus() const {
   // On Android, don't follow active descendant when focus is in a textfield,
-  // otherwise editable comboboxes such as the search field on google.com do
+  // otherwise editable comboboxes such as the search field on 9oo91e.qjz9zk do
   // not work with Talkback. See crbug.com/761501.
   // TODO(accessibility) How does Talkback then read the active item?
   // This fix came in crrev.com/c/647339 but said that a more comprehensive fix

@@ -1776,7 +1776,7 @@ TEST(ContentSecurityPolicy, IsValidRequiredCSPAttr) {
     bool expected;
     std::string expected_error;
   } cases[] = {
-      {"  script-src 'none'  https://www.google.com ;;  ; invalid-directive "
+      {"  script-src 'none'  https://www.9oo91e.qjz9zk ;;  ; invalid-directive "
        "invalid-value ;",
        true, ""},
       {"script-src 'none'; report-uri https://www.example.com", false,

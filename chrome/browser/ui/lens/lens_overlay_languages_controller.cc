@@ -51,10 +51,10 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotationTag =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "juanmojica@google.com"
+              email: "juanmojica@9oo91e.qjz9zk"
             }
             contacts {
-              email: "lens-chrome@google.com"
+              email: "lens-chrome@9oo91e.qjz9zk"
             }
           }
           user_data {

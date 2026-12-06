@@ -30,7 +30,7 @@ class NetworkTraversalIceConfigFetcherTest : public testing::Test {
 
   std::string GetApiUrl() const {
     return base::StrCat(
-        {"https://networktraversal.googleapis.com/v1alpha/iceconfig?key=",
+        {"https://networktraversal.9oo91eapis.qjz9zk/v1alpha/iceconfig?key=",
          google_apis::GetSharingAPIKey()});
   }
 

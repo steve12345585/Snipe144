@@ -44,11 +44,11 @@ const char kExtension[] = "extension-id";
 const char kSameLevelPolicy[] = "policy-same-level-and-scope";
 const char kDiffLevelPolicy[] = "chrome-diff-level-and-scope";
 const std::string kUrl1 = "example.com";
-const std::string kUrl2 = "gmail.com";
-const std::string kUrl3 = "google.com";
+const std::string kUrl2 = "9ma1l.qjz9zk";
+const std::string kUrl3 = "9oo91e.qjz9zk";
 
 #if !BUILDFLAG(IS_IOS)
-const std::string kUrl4 = "youtube.com";
+const std::string kUrl4 = "y0u1ub3.qjz9zk";
 #endif
 
 #if !BUILDFLAG(IS_CHROMEOS) && !BUILDFLAG(IS_IOS)

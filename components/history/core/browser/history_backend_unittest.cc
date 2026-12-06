@@ -649,7 +649,7 @@ class HistoryBackendTest : public HistoryBackendTestBase {
   // corresponding databases.
   void AddAnnotatedVisit(int relative_seconds) {
     const auto ids = backend_->AddPageVisit(
-        GURL("https://google.com/" + base::NumberToString(relative_seconds)),
+        GURL("https://9oo91e.qjz9zk/" + base::NumberToString(relative_seconds)),
         GetRelativeTime(relative_seconds), /*referring_visit=*/0,
         /*external_referrer_url=*/GURL(),
         // Must set this so that the visit is considered 'visible'.
@@ -753,7 +753,7 @@ class InMemoryHistoryBackendTest : public HistoryBackendTestBase {
   }
 
   static URLRow CreateTestTypedURL() {
-    URLRow url_row(GURL("https://www.google.com/"));
+    URLRow url_row(GURL("https://www.9oo91e.qjz9zk/"));
     url_row.set_id(10);
     url_row.set_title(u"Google Search");
     url_row.set_typed_count(1);
@@ -763,7 +763,7 @@ class InMemoryHistoryBackendTest : public HistoryBackendTestBase {
   }
 
   static URLRow CreateAnotherTestTypedURL() {
-    URLRow url_row(GURL("https://maps.google.com/"));
+    URLRow url_row(GURL("https://maps.9oo91e.qjz9zk/"));
     url_row.set_id(20);
     url_row.set_title(u"Google Maps");
     url_row.set_typed_count(2);
@@ -773,7 +773,7 @@ class InMemoryHistoryBackendTest : public HistoryBackendTestBase {
   }
 
   static URLRow CreateTestNonTypedURL() {
-    URLRow url_row(GURL("https://news.google.com/"));
+    URLRow url_row(GURL("https://news.9oo91e.qjz9zk/"));
     url_row.set_id(30);
     url_row.set_title(u"Google News");
     url_row.set_visit_count(5);
@@ -816,8 +816,8 @@ TEST_F(HistoryBackendTest, DeleteAll) {
   // adding favicon1. This is so that favicon1 one gets ID 2 autoassigned to
   // the database, which will change when the other one is deleted. This way
   // we can test that updating works properly.
-  GURL favicon_url1("http://www.google.com/favicon.ico");
-  GURL favicon_url2("http://news.google.com/favicon.ico");
+  GURL favicon_url1("http://www.9oo91e.qjz9zk/favicon.ico");
+  GURL favicon_url2("http://news.9oo91e.qjz9zk/favicon.ico");
   favicon_base::FaviconID favicon2 =
       favicon_db()->AddFavicon(favicon_url2, IconType::kFavicon);
   favicon_base::FaviconID favicon1 =
@@ -843,14 +843,14 @@ TEST_F(HistoryBackendTest, DeleteAll) {
       base::Time::Now(), kLargeSize));
 
   // First visit two URLs.
-  URLRow row1(GURL("http://www.google.com/"));
+  URLRow row1(GURL("http://www.9oo91e.qjz9zk/"));
   row1.set_visit_count(2);
   row1.set_typed_count(1);
   row1.set_last_visit(base::Time::Now());
   favicon_db()->AddIconMapping(row1.url(), favicon1,
                                favicon::PageUrlType::kRegular);
 
-  URLRow row2(GURL("http://news.google.com/"));
+  URLRow row2(GURL("http://news.9oo91e.qjz9zk/"));
   row2.set_visit_count(1);
   row2.set_last_visit(base::Time::Now());
   favicon_db()->AddIconMapping(row2.url(), favicon2,
@@ -956,8 +956,8 @@ TEST_F(HistoryBackendTest, DeleteAll) {
 TEST_F(HistoryBackendTest, DeleteAllURLPreviouslyDeleted) {
   ASSERT_TRUE(backend_.get());
 
-  GURL kPageURL("http://www.google.com");
-  GURL kFaviconURL("http://www.google.com/favicon.ico");
+  GURL kPageURL("http://www.9oo91e.qjz9zk");
+  GURL kFaviconURL("http://www.9oo91e.qjz9zk/favicon.ico");
 
   // Setup: Add visit for `kPageURL`.
   URLRow row(kPageURL);
@@ -1016,7 +1016,7 @@ TEST_F(HistoryBackendTest, DeleteAllThenAddData) {
   ASSERT_TRUE(backend_.get());
 
   base::Time visit_time = base::Time::Now();
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   HistoryAddPageArgs request(
       url, visit_time, 0, 0, std::nullopt, GURL(), RedirectList(),
       ui::PAGE_TRANSITION_KEYWORD_GENERATED, false, SOURCE_BROWSED,
@@ -1062,8 +1062,8 @@ TEST_F(HistoryBackendTest, DeleteAllThenAddData) {
 }
 
 TEST_F(HistoryBackendTest, URLsNoLongerBookmarked) {
-  GURL favicon_url1("http://www.google.com/favicon.ico");
-  GURL favicon_url2("http://news.google.com/favicon.ico");
+  GURL favicon_url1("http://www.9oo91e.qjz9zk/favicon.ico");
+  GURL favicon_url2("http://news.9oo91e.qjz9zk/favicon.ico");
 
   std::vector<unsigned char> data;
   data.push_back('1');
@@ -1077,14 +1077,14 @@ TEST_F(HistoryBackendTest, URLsNoLongerBookmarked) {
       FaviconBitmapType::ON_VISIT, base::Time::Now(), gfx::Size());
 
   // First visit two URLs.
-  URLRow row1(GURL("http://www.google.com/"));
+  URLRow row1(GURL("http://www.9oo91e.qjz9zk/"));
   row1.set_visit_count(2);
   row1.set_typed_count(1);
   row1.set_last_visit(base::Time::Now());
   EXPECT_TRUE(favicon_db()->AddIconMapping(row1.url(), favicon1,
                                            favicon::PageUrlType::kRegular));
 
-  URLRow row2(GURL("http://news.google.com/"));
+  URLRow row2(GURL("http://news.9oo91e.qjz9zk/"));
   row2.set_visit_count(1);
   row2.set_last_visit(base::Time::Now());
   EXPECT_TRUE(favicon_db()->AddIconMapping(row2.url(), favicon2,
@@ -1154,7 +1154,7 @@ TEST_F(HistoryBackendTest, URLsNoLongerBookmarked) {
 TEST_F(HistoryBackendTest, KeywordGenerated) {
   ASSERT_TRUE(backend_.get());
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
 
   base::Time visit_time = base::Time::Now() - base::Days(1);
   HistoryAddPageArgs request(
@@ -1222,7 +1222,7 @@ TEST_F(HistoryBackendTest, AddPage404) {
   ASSERT_TRUE(backend_.get());
 
   // Call `AddPage()` with a 404 visit.
-  GURL url("http://www.google.com/404");
+  GURL url("http://www.9oo91e.qjz9zk/404");
   const ContextID context_id = 1;
   const int nav_entry_id = 1;
   HistoryAddPageArgs request(
@@ -1251,9 +1251,9 @@ TEST_F(HistoryBackendTest, OpenerWithRedirect) {
   ASSERT_TRUE(backend_.get());
 
   base::Time visit_time = base::Time::Now() - base::Days(1);
-  GURL initial_url("http://google.com/c");
-  GURL server_redirect_url("http://google.com/a");
-  GURL client_redirect_url("http://google.com/b");
+  GURL initial_url("http://9oo91e.qjz9zk/c");
+  GURL server_redirect_url("http://9oo91e.qjz9zk/a");
+  GURL client_redirect_url("http://9oo91e.qjz9zk/b");
 
   ContextID context_id1 = 1;
   ContextID context_id2 = 2;
@@ -1305,20 +1305,20 @@ TEST_F(HistoryBackendTest, ClientRedirect) {
   int transition2;
 
   // Initial transition to page A.
-  GURL url_a("http://google.com/a");
+  GURL url_a("http://9oo91e.qjz9zk/a");
   AddClientRedirect(GURL(), url_a, false, base::Time(),
                     &transition1, &transition2);
   EXPECT_TRUE(transition2 & ui::PAGE_TRANSITION_CHAIN_END);
 
   // User initiated redirect to page B.
-  GURL url_b("http://google.com/b");
+  GURL url_b("http://9oo91e.qjz9zk/b");
   AddClientRedirect(url_a, url_b, false, base::Time(),
                     &transition1, &transition2);
   EXPECT_TRUE(transition1 & ui::PAGE_TRANSITION_CHAIN_END);
   EXPECT_TRUE(transition2 & ui::PAGE_TRANSITION_CHAIN_END);
 
   // Non-user initiated redirect to page C.
-  GURL url_c("http://google.com/c");
+  GURL url_c("http://9oo91e.qjz9zk/c");
   AddClientRedirect(url_b, url_c, true, base::Time(),
                     &transition1, &transition2);
   EXPECT_FALSE(transition1 & ui::PAGE_TRANSITION_CHAIN_END);
@@ -1332,7 +1332,7 @@ TEST_F(HistoryBackendTest, FormSubmitRedirect) {
   const std::u16string page2_title = u"New Page";
 
   // User goes to form page.
-  GURL url_a("http://www.google.com/a");
+  GURL url_a("http://www.9oo91e.qjz9zk/a");
   HistoryAddPageArgs request(url_a, base::Time::Now(), 0, 0, std::nullopt,
                              GURL(), RedirectList(), ui::PAGE_TRANSITION_TYPED,
                              false, SOURCE_BROWSED,
@@ -1352,7 +1352,7 @@ TEST_F(HistoryBackendTest, FormSubmitRedirect) {
   // User submits form and is redirected.
   int transition1;
   int transition2;
-  GURL url_b("http://google.com/b");
+  GURL url_b("http://9oo91e.qjz9zk/b");
   AddServerRedirect(url_a, url_b, false, base::Time::Now(), page2_title,
                     transition1, transition2);
   EXPECT_TRUE(transition1 & ui::PAGE_TRANSITION_CHAIN_START);
@@ -1370,17 +1370,17 @@ TEST_F(HistoryBackendTest, AddPagesWithDetails) {
   ASSERT_TRUE(backend_.get());
 
   // Import one non-typed URL, and two recent and one expired typed URLs.
-  URLRow row1(GURL("https://news.google.com/"));
+  URLRow row1(GURL("https://news.9oo91e.qjz9zk/"));
   row1.set_visit_count(1);
   row1.set_last_visit(base::Time::Now());
-  URLRow row2(GURL("https://www.google.com/"));
+  URLRow row2(GURL("https://www.9oo91e.qjz9zk/"));
   row2.set_typed_count(1);
   row2.set_last_visit(base::Time::Now());
-  URLRow row3(GURL("https://mail.google.com/"));
+  URLRow row3(GURL("https://mail.9oo91e.qjz9zk/"));
   row3.set_visit_count(1);
   row3.set_typed_count(1);
   row3.set_last_visit(base::Time::Now() - base::Days(7 - 1));
-  URLRow row4(GURL("https://maps.google.com/"));
+  URLRow row4(GURL("https://maps.9oo91e.qjz9zk/"));
   row4.set_visit_count(1);
   row4.set_typed_count(1);
   row4.set_last_visit(base::Time::Now() - base::Days(365 + 2));
@@ -1433,10 +1433,10 @@ TEST_F(HistoryBackendTest, SetPageTitleFiresNotificationWithCorrectDetails) {
   ASSERT_TRUE(backend_.get());
 
   // Add two pages, then change the title of the second one.
-  URLRow row1(GURL("https://news.google.com/"));
+  URLRow row1(GURL("https://news.9oo91e.qjz9zk/"));
   row1.set_typed_count(1);
   row1.set_last_visit(base::Time::Now());
-  URLRow row2(GURL("https://www.google.com/"));
+  URLRow row2(GURL("https://www.9oo91e.qjz9zk/"));
   row2.set_visit_count(2);
   row2.set_last_visit(base::Time::Now());
 
@@ -1466,20 +1466,20 @@ TEST_F(HistoryBackendTest, SetPageTitleFiresNotificationWithCorrectDetails) {
 TEST_F(HistoryBackendTest, ImportedFaviconsTest) {
   // Setup test data - two Urls in the history, one with favicon assigned and
   // one without.
-  GURL favicon_url1("http://www.google.com/favicon.ico");
+  GURL favicon_url1("http://www.9oo91e.qjz9zk/favicon.ico");
   std::vector<unsigned char> data;
   data.push_back('1');
   favicon_base::FaviconID favicon1 = favicon_db()->AddFavicon(
       favicon_url1, IconType::kFavicon,
       base::MakeRefCounted<base::RefCountedBytes>(std::move(data)),
       FaviconBitmapType::ON_VISIT, base::Time::Now(), gfx::Size());
-  URLRow row1(GURL("http://www.google.com/"));
+  URLRow row1(GURL("http://www.9oo91e.qjz9zk/"));
   row1.set_visit_count(1);
   row1.set_last_visit(base::Time::Now());
   EXPECT_TRUE(favicon_db()->AddIconMapping(row1.url(), favicon1,
                                            favicon::PageUrlType::kRegular));
 
-  URLRow row2(GURL("http://news.google.com/"));
+  URLRow row2(GURL("http://news.9oo91e.qjz9zk/"));
   row2.set_visit_count(1);
   row2.set_last_visit(base::Time::Now());
   URLRows rows;
@@ -1497,7 +1497,7 @@ TEST_F(HistoryBackendTest, ImportedFaviconsTest) {
   // a favicon.
   favicon_base::FaviconUsageDataList favicons;
   favicon_base::FaviconUsageData favicon;
-  favicon.favicon_url = GURL("http://news.google.com/favicon.ico");
+  favicon.favicon_url = GURL("http://news.9oo91e.qjz9zk/favicon.ico");
   favicon.png_data.push_back('2');
   favicon.urls.insert(row1.url());
   favicon.urls.insert(row2.url());
@@ -1521,9 +1521,9 @@ TEST_F(HistoryBackendTest, ImportedFaviconsTest) {
 
   // A URL should not be added to history (to store favicon), if
   // the URL is not bookmarked.
-  GURL url3("http://mail.google.com");
+  GURL url3("http://mail.9oo91e.qjz9zk");
   favicons.clear();
-  favicon.favicon_url = GURL("http://mail.google.com/favicon.ico");
+  favicon.favicon_url = GURL("http://mail.9oo91e.qjz9zk/favicon.ico");
   favicon.png_data.push_back('3');
   favicon.urls.insert(url3);
   favicons.push_back(favicon);
@@ -1542,8 +1542,8 @@ TEST_F(HistoryBackendTest, ImportedFaviconsTest) {
 TEST_F(HistoryBackendTest, StripUsernamePasswordTest) {
   ASSERT_TRUE(backend_.get());
 
-  GURL url("http://anyuser:anypass@www.google.com");
-  GURL stripped_url("http://www.google.com");
+  GURL url("http://anyuser:anypass@www.9oo91e.qjz9zk");
+  GURL stripped_url("http://www.9oo91e.qjz9zk");
 
   // Clear all history.
   backend_->DeleteAllHistory();
@@ -1566,7 +1566,7 @@ TEST_F(HistoryBackendTest, StripUsernamePasswordTest) {
 TEST_F(HistoryBackendTest, AddPageVisitBackForward) {
   ASSERT_TRUE(backend_.get());
 
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   // Clear all history.
   backend_->DeleteAllHistory();
@@ -1604,8 +1604,8 @@ TEST_F(HistoryBackendTest, AddPageVisitBackForward) {
 TEST_F(HistoryBackendTest, AddPageVisitRedirectBackForward) {
   ASSERT_TRUE(backend_.get());
 
-  GURL url1("http://www.google.com");
-  GURL url2("http://www.chromium.org");
+  GURL url1("http://www.9oo91e.qjz9zk");
+  GURL url2("http://www.ch40m1um.qjz9zk");
 
   // Clear all history.
   backend_->DeleteAllHistory();
@@ -1651,7 +1651,7 @@ TEST_F(HistoryBackendTest, AddPageVisitRedirectBackForward) {
 TEST_F(HistoryBackendTest, AddPageVisitSource) {
   ASSERT_TRUE(backend_.get());
 
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   // Clear all history.
   backend_->DeleteAllHistory();
@@ -1698,7 +1698,7 @@ TEST_F(HistoryBackendTest, AddPageVisitSource) {
 TEST_F(HistoryBackendTest, AddPageVisitNotLastVisit) {
   ASSERT_TRUE(backend_.get());
 
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   // Clear all history.
   backend_->DeleteAllHistory();
@@ -1736,8 +1736,8 @@ TEST_F(HistoryBackendTest, AddPageVisitNotLastVisit) {
 TEST_F(HistoryBackendTest, AddPageVisitFiresNotificationWithCorrectDetails) {
   ASSERT_TRUE(backend_.get());
 
-  GURL url1("http://www.google.com");
-  GURL url2("http://maps.google.com");
+  GURL url1("http://www.9oo91e.qjz9zk");
+  GURL url2("http://maps.9oo91e.qjz9zk");
 
   // Clear all history.
   backend_->DeleteAllHistory();
@@ -2682,10 +2682,10 @@ TEST_F(HistoryBackendTest, MigrationVisitSource) {
 // client redirects. In this case, a server-side redirect is followed by a
 // client-side one.
 TEST_F(HistoryBackendTest, RecentRedirectsForClientRedirects) {
-  GURL server_redirect_url("http://google.com/a");
-  GURL client_redirect_url("http://google.com/b");
-  GURL landing_url("http://google.com/c");
-  GURL clicked_url("http://google.com/d");
+  GURL server_redirect_url("http://9oo91e.qjz9zk/a");
+  GURL client_redirect_url("http://9oo91e.qjz9zk/b");
+  GURL landing_url("http://9oo91e.qjz9zk/c");
+  GURL clicked_url("http://9oo91e.qjz9zk/d");
 
   // Page A is browsed by user and server redirects to B.
   HistoryAddPageArgs request(
@@ -2718,10 +2718,10 @@ TEST_F(HistoryBackendTest, RecentRedirectsForClientRedirects) {
 // - Does not send a notification that the favicon for the icon URL has changed
 //   as there are no other page URLs which use the icon URL.
 TEST_F(HistoryBackendTest, FaviconChangedNotificationNewFavicon) {
-  GURL page_url1("http://www.google.com/a");
-  GURL icon_url1("http://www.google.com/favicon1.ico");
-  GURL page_url2("http://www.google.com/b");
-  GURL icon_url2("http://www.google.com/favicon2.ico");
+  GURL page_url1("http://www.9oo91e.qjz9zk/a");
+  GURL icon_url1("http://www.9oo91e.qjz9zk/favicon1.ico");
+  GURL page_url2("http://www.9oo91e.qjz9zk/b");
+  GURL icon_url2("http://www.9oo91e.qjz9zk/favicon2.ico");
 
   // SetFavicons()
   {
@@ -2753,8 +2753,8 @@ TEST_F(HistoryBackendTest, FaviconChangedNotificationNewFavicon) {
 // - Sends a notification that the favicon for the icon URL has changed (Several
 //   page URLs may be mapped to the icon URL).
 TEST_F(HistoryBackendTest, FaviconChangedNotificationBitmapDataChanged) {
-  GURL page_url("http://www.google.com");
-  GURL icon_url("http://www.google.com/favicon.ico");
+  GURL page_url("http://www.9oo91e.qjz9zk");
+  GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
 
   // Setup
   {
@@ -2793,12 +2793,12 @@ TEST_F(HistoryBackendTest, FaviconChangedNotificationBitmapDataChanged) {
 // - Sends a notification that the favicon for the page URL has changed.
 // - Does not send a notification that the favicon for the icon URL has changed.
 TEST_F(HistoryBackendTest, FaviconChangedNotificationIconMappingChanged) {
-  GURL page_url1("http://www.google.com/a");
-  GURL page_url2("http://www.google.com/b");
-  GURL page_url3("http://www.google.com/c");
-  GURL page_url4("http://www.google.com/d");
-  GURL icon_url1("http://www.google.com/favicon1.ico");
-  GURL icon_url2("http://www.google.com/favicon2.ico");
+  GURL page_url1("http://www.9oo91e.qjz9zk/a");
+  GURL page_url2("http://www.9oo91e.qjz9zk/b");
+  GURL page_url3("http://www.9oo91e.qjz9zk/c");
+  GURL page_url4("http://www.9oo91e.qjz9zk/d");
+  GURL icon_url1("http://www.9oo91e.qjz9zk/favicon1.ico");
+  GURL icon_url2("http://www.9oo91e.qjz9zk/favicon2.ico");
 
   SkBitmap bitmap = gfx::test::CreateBitmap(kSmallEdgeSize, SK_ColorBLUE);
   std::vector<SkBitmap> bitmaps = {bitmap};
@@ -2851,11 +2851,11 @@ TEST_F(HistoryBackendTest, FaviconChangedNotificationIconMappingChanged) {
 // sends notifications that the favicon for each page URL has changed.
 TEST_F(HistoryBackendTest,
        FaviconChangedNotificationIconMappingChangedForMultiplePages) {
-  GURL page_url1("http://www.google.com/a");
-  GURL page_url2("http://www.google.com/b");
-  GURL page_url3("http://www.google.com/c");
-  GURL page_url4("http://www.google.com/d");
-  GURL icon_url("http://www.google.com/favicon.ico");
+  GURL page_url1("http://www.9oo91e.qjz9zk/a");
+  GURL page_url2("http://www.9oo91e.qjz9zk/b");
+  GURL page_url3("http://www.9oo91e.qjz9zk/c");
+  GURL page_url4("http://www.9oo91e.qjz9zk/d");
+  GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
 
   SkBitmap bitmap = gfx::test::CreateBitmap(kSmallEdgeSize, SK_ColorBLUE);
   // Setup
@@ -2895,11 +2895,11 @@ TEST_F(HistoryBackendTest,
 // URL have changed.
 TEST_F(HistoryBackendTest,
        FaviconChangedNotificationIconMappingAndBitmapDataChanged) {
-  GURL page_url1("http://www.google.com/a");
-  GURL page_url2("http://www.google.com/b");
-  GURL page_url3("http://www.google.com/c");
-  GURL icon_url1("http://www.google.com/favicon1.ico");
-  GURL icon_url2("http://www.google.com/favicon2.ico");
+  GURL page_url1("http://www.9oo91e.qjz9zk/a");
+  GURL page_url2("http://www.9oo91e.qjz9zk/b");
+  GURL page_url3("http://www.9oo91e.qjz9zk/c");
+  GURL icon_url1("http://www.9oo91e.qjz9zk/favicon1.ico");
+  GURL icon_url2("http://www.9oo91e.qjz9zk/favicon2.ico");
 
   // Setup
   {
@@ -2948,10 +2948,10 @@ TEST_F(HistoryBackendTest,
 // another that a notification is sent that the favicon at the destination
 // icon URL has changed.
 TEST_F(HistoryBackendTest, FaviconChangedNotificationsMergeCopy) {
-  GURL page_url1("http://www.google.com/a");
-  GURL icon_url1("http://www.google.com/favicon1.ico");
-  GURL page_url2("http://www.google.com/b");
-  GURL icon_url2("http://www.google.com/favicon2.ico");
+  GURL page_url1("http://www.9oo91e.qjz9zk/a");
+  GURL icon_url1("http://www.9oo91e.qjz9zk/favicon1.ico");
+  GURL page_url2("http://www.9oo91e.qjz9zk/b");
+  GURL icon_url2("http://www.9oo91e.qjz9zk/favicon2.ico");
   std::vector<unsigned char> png_bytes1;
   png_bytes1.push_back('a');
   std::vector<unsigned char> png_bytes2;
@@ -2985,8 +2985,8 @@ TEST_F(HistoryBackendTest, FaviconChangedNotificationsMergeCopy) {
 // MergeFavicon() / UpdateFaviconMappingsAndFetch() did not alter the Favicon
 // database data (with the exception of the "last updated time").
 TEST_F(HistoryBackendTest, NoFaviconChangedNotifications) {
-  GURL page_url("http://www.google.com");
-  GURL icon_url("http://www.google.com/favicon.ico");
+  GURL page_url("http://www.9oo91e.qjz9zk");
+  GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
 
   SkBitmap bitmap = gfx::test::CreateBitmap(kSmallEdgeSize, SK_ColorBLUE);
   std::vector<SkBitmap> bitmaps = {bitmap};
@@ -3021,11 +3021,11 @@ TEST_F(HistoryBackendTest, NoFaviconChangedNotifications) {
 // Test that CloneFaviconMappingsForPages() propagates favicon mappings to the
 // provided pages and their redirects.
 TEST_F(HistoryBackendTest, CloneFaviconMappingsForPages) {
-  const GURL landing_page_url1("http://www.google.com/landing");
+  const GURL landing_page_url1("http://www.9oo91e.qjz9zk/landing");
   const GURL landing_page_url2("http://www.google.ca/landing");
-  const GURL redirecting_page_url1("http://www.google.com/redirect");
+  const GURL redirecting_page_url1("http://www.9oo91e.qjz9zk/redirect");
   const GURL redirecting_page_url2("http://www.google.ca/redirect");
-  const GURL icon_url("http://www.google.com/icon.png");
+  const GURL icon_url("http://www.9oo91e.qjz9zk/icon.png");
 
   // Setup
   {
@@ -3253,7 +3253,7 @@ TEST_F(HistoryBackendTest, MigrationVisitDuration) {
 TEST_F(HistoryBackendTest, AddPageNoVisitForBookmark) {
   ASSERT_TRUE(backend_.get());
 
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
   std::u16string title(u"Bookmark title");
   backend_->AddPageNoVisitForBookmark(url, title);
 
@@ -3409,7 +3409,7 @@ TEST_F(HistoryBackendTest, DeleteMatchingUrlsForKeyword) {
   ASSERT_TRUE(backend_->db()->SetKeywordSearchTermsForURL(
       url1_id, keyword_id, keyword));
 
-  GURL url2("https://www.google.com/?q=bar");
+  GURL url2("https://www.9oo91e.qjz9zk/?q=bar");
   URLRow url_info2(url2);
   url_info2.set_visit_count(0);
   url_info2.set_typed_count(0);
@@ -4043,7 +4043,7 @@ TEST_F(HistoryBackendTest, QueryMostRepeatedQueriesForKeyword) {
   for (size_t i = 0; i < result_count * 2; ++i) {
     HistoryAddPageArgs args;
     const std::u16string term = u"First" + base::NumberToString16(i + 1);
-    args.url = GURL(u"https://www.google.com/search?q=" + term);
+    args.url = GURL(u"https://www.9oo91e.qjz9zk/search?q=" + term);
     args.time = base_time + base::Days(i + 1);
     args.transition = ui::PAGE_TRANSITION_TYPED;
     backend_->AddPage(args);
@@ -4154,7 +4154,7 @@ TEST(FormatUrlForRedirectComparisonTest, TestUrlFormatting) {
 TEST_F(HistoryBackendTest, ExpireVisitDeletes) {
   ASSERT_TRUE(backend_);
 
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   const ContextID context_id = 0x1;
   const int navigation_entry_id = 2;
   HistoryAddPageArgs request(url, base::Time::Now(), context_id,
@@ -4189,7 +4189,7 @@ TEST_F(HistoryBackendTest, ExpireVisitDeletes) {
 TEST_F(HistoryBackendTest, AddPageWithContextAnnotations) {
   // Add a page including context annotations.
   base::Time visit_time = base::Time::Now();
-  GURL url("https://www.google.com/");
+  GURL url("https://www.9oo91e.qjz9zk/");
   VisitContextAnnotations::OnVisitFields context_annotations;
   context_annotations.browser_type =
       VisitContextAnnotations::BrowserType::kTabbed;
@@ -4427,7 +4427,7 @@ TEST_F(HistoryBackendTest, GetAnnotatedVisits_404s) {
 
   // Add a 404 visit.
   const auto [url_id, visit_id] = backend_->AddPageVisit(
-      GURL("https://google.com/"), GetRelativeTime(0), /*referring_visit=*/0,
+      GURL("https://9oo91e.qjz9zk/"), GetRelativeTime(0), /*referring_visit=*/0,
       /*external_referrer_url=*/GURL(),
       // Must set this so that the visit is considered 'visible'.
       ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED |
@@ -4751,7 +4751,7 @@ TEST_F(HistoryBackendTest, AddClusters_GetCluster) {
   EXPECT_EQ(cluster.visits[0].duplicate_visits[0].visit_id, 2);
   EXPECT_EQ(
       cluster.visits[0].duplicate_visits[0].url.spec(),
-      "https://google.com/1");  // The URL generated by `AddAnnotatedVisit()`.
+      "https://9oo91e.qjz9zk/1");  // The URL generated by `AddAnnotatedVisit()`.
   EXPECT_EQ(cluster.visits[0].duplicate_visits[0].visit_time,
             GetRelativeTime(1));
 
@@ -4959,16 +4959,16 @@ TEST_F(HistoryBackendTest, GetRedirectChainStart) {
                                             VisitContextAnnotations());
   };
 
-  // Navigate to 'http://google.com'.
-  add_visit("http://google.com", 0, 0, false);
-  // It redirects to 'https://www.google.com'.
-  add_visit("https://www.google.com", 1, 0, true);
+  // Navigate to 'http://9oo91e.qjz9zk'.
+  add_visit("http://9oo91e.qjz9zk", 0, 0, false);
+  // It redirects to 'https://www.9oo91e.qjz9zk'.
+  add_visit("https://www.9oo91e.qjz9zk", 1, 0, true);
   // Perform a search.
-  add_visit("https://www.google.com/query=wiki", 2, 0, false);
-  // Navigate to 'https://www.google.com' in a new tab.
-  add_visit("https://www.google.com", 0, 0, false);
+  add_visit("https://www.9oo91e.qjz9zk/query=wiki", 2, 0, false);
+  // Navigate to 'https://www.9oo91e.qjz9zk' in a new tab.
+  add_visit("https://www.9oo91e.qjz9zk", 0, 0, false);
   // Perform a search
-  add_visit("https://www.google.com/query=wiki2", 4, 0, false);
+  add_visit("https://www.9oo91e.qjz9zk/query=wiki2", 4, 0, false);
   // Follow a search result link.
   add_visit("https://www.wiki2.org", 5, 0, false);
   // It redirects.
@@ -5196,7 +5196,7 @@ TEST_F(HistoryBackendTest, AddSyncedVisitWritesIsKnownToSync) {
 
 TEST_F(HistoryBackendTest, GetIsUrlKnownToSync) {
   // Visit a url multiple times for setup.
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
   std::vector<VisitInfo> visits_info;
   visits_info.emplace_back(base::Time::Now() - base::Days(5),
                            ui::PAGE_TRANSITION_LINK);
@@ -6211,8 +6211,8 @@ TEST_P(HistoryBackendTestForVisitedLinks, AddWholeRedirectChain) {
   base::Time visit_time = base::Time::Now() - base::Days(1);
   const GURL frame_url("https://local1.url");
   const GURL top_level_url("https://local2.url");
-  const GURL server_redirect_url("http://ads.google.com");
-  const GURL client_redirect_url("http://google.com");
+  const GURL server_redirect_url("http://ads.9oo91e.qjz9zk");
+  const GURL client_redirect_url("http://9oo91e.qjz9zk");
   const ContextID context_id1 = 1;
 
   // Simulate a user clicking a link which redirects.

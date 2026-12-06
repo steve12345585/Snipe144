@@ -489,7 +489,7 @@ TEST_F(QuickStartDecoderTest, DecodeGetAssertionResponse_OnlyStatusCode) {
 TEST_F(QuickStartDecoderTest, DecodeGetAssertionResponse_Valid) {
   std::string expected_credential_id(kValidCredentialId.begin(),
                                      kValidCredentialId.end());
-  std::string email = "testcase@google.com";
+  std::string email = "testcase@9oo91e.qjz9zk";
   std::vector<uint8_t> user_id(email.begin(), email.end());
   // kSuccess
   uint8_t status = kSuccess;
@@ -548,7 +548,7 @@ TEST_F(QuickStartDecoderTest,
   // Build a valid SecondDeviceAuthPayload
   std::string expected_credential_id(kValidCredentialId.begin(),
                                      kValidCredentialId.end());
-  std::string email = "testcase@google.com";
+  std::string email = "testcase@9oo91e.qjz9zk";
   std::vector<uint8_t> user_id(email.begin(), email.end());
   std::vector<uint8_t> data = BuildEncodedResponseData(
       kValidCredentialId, kValidAuthData, kValidSignature, user_id, kSuccess);
@@ -671,7 +671,7 @@ TEST_F(QuickStartDecoderTest, ExtractFidoDataFromValidJsonResponse) {
   // Build a FIDO Message
   std::string expected_credential_id(kValidCredentialId.begin(),
                                      kValidCredentialId.end());
-  std::string email = "testcase@google.com";
+  std::string email = "testcase@9oo91e.qjz9zk";
   std::vector<uint8_t> user_id(email.begin(), email.end());
   // kSuccess
   uint8_t status = kSuccess;

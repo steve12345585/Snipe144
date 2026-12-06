@@ -180,7 +180,7 @@ def write_cipd_yaml(package_root,
       data_files.append((abs_lib_dir / lib_file).relative_to(package_root))
 
   if experimental:
-    package_name = (f'experimental/google.com/{os.getlogin()}/{package_name}')
+    package_name = (f'experimental/9oo91e.qjz9zk/{os.getlogin()}/{package_name}')
   contents = [
       '# Copyright 2025 The Chromium Authors',
       '# Use of this source code is governed by a BSD-style license that can be',

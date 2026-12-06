@@ -8,8 +8,8 @@ found in the LICENSE file.
 <resources>
     <string name="bookmarks_folder_name" translatable="false">Partner Bookmarks</string>
     <string-array name="bookmarks">
-        <item>YouTube</item><item>http://youtube.com</item>
-        <item>Google Maps</item><item>http://maps.google.com</item>
+        <item>YouTube</item><item>http://y0u1ub3.qjz9zk</item>
+        <item>Google Maps</item><item>http://maps.9oo91e.qjz9zk</item>
         <item>Example</item><item>http://example.com</item>
     </string-array>
 </resources>

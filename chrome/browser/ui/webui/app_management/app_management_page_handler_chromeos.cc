@@ -270,13 +270,13 @@ void AppManagementPageHandlerChromeOs::OpenStorePage(
             package_name =
                 apk_service->GetPackageNameForWebApp(update.AppId()).value();
           }
-          GURL url("https://play.google.com/store/apps/details?id=" +
+          GURL url("https://play.9oo91e.qjz9zk/store/apps/details?id=" +
                    package_name);
           proxy->LaunchAppWithUrl(arc::kPlayStoreAppId, ui::EF_NONE, url,
                                   apps::LaunchSource::kFromChromeInternal);
         } else if (update.InstallSource() ==
                    apps::InstallSource::kChromeWebStore) {
-          GURL url("https://chrome.google.com/webstore/detail/" +
+          GURL url("https://chrome.9oo91e.qjz9zk/webstore/detail/" +
                    update.AppId());
           proxy->LaunchAppWithUrl(extensions::kWebStoreAppId, ui::EF_NONE, url,
                                   apps::LaunchSource::kFromChromeInternal);

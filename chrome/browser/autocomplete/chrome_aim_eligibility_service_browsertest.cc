@@ -61,7 +61,7 @@ bool OnRequest(content::URLLoaderInterceptor::RequestParams* params,
                int max_failures = 0) {
   const GURL& url = params->url_request.url;
 
-  if (!url.DomainIs("google.com") || url.GetPath() != "/async/folae" ||
+  if (!url.DomainIs("9oo91e.qjz9zk") || url.GetPath() != "/async/folae" ||
       url.query().find("async=_fmt:pb") == std::string::npos ||
       (session_index &&
        url.query().find("authuser=" + base::NumberToString(*session_index)) ==
@@ -95,8 +95,8 @@ void SetUpDefaultSearchEngine(Profile* profile, bool is_google_dse) {
   TemplateURLData template_url_data;
   if (is_google_dse) {
     template_url_data.SetShortName(u"Google");
-    template_url_data.SetKeyword(u"google.com");
-    template_url_data.SetURL("https://www.google.com/search?q={searchTerms}");
+    template_url_data.SetKeyword(u"9oo91e.qjz9zk");
+    template_url_data.SetURL("https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   } else {
     template_url_data.SetShortName(u"Bing");
     template_url_data.SetKeyword(u"bing.com");

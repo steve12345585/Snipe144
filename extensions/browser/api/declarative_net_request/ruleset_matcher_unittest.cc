@@ -57,7 +57,7 @@ using RulesetMatcherTest = ExtensionsTest;
 // Tests a simple blocking rule.
 TEST_F(RulesetMatcherTest, BlockingRule) {
   TestRule rule = CreateGenericRule();
-  rule.condition->url_filter = std::string("google.com");
+  rule.condition->url_filter = std::string("9oo91e.qjz9zk");
 
   std::unique_ptr<RulesetMatcher> matcher;
   ASSERT_TRUE(CreateVerifiedMatcher({rule}, CreateTemporarySource(), &matcher));
@@ -68,7 +68,7 @@ TEST_F(RulesetMatcherTest, BlockingRule) {
     return action.has_value() && action->IsBlockOrCollapse();
   };
 
-  GURL google_url("http://google.com");
+  GURL google_url("http://9oo91e.qjz9zk");
   GURL yahoo_url("http://yahoo.com");
 
   RequestParams params;
@@ -84,7 +84,7 @@ TEST_F(RulesetMatcherTest, BlockingRule) {
 // Tests a simple redirect rule.
 TEST_F(RulesetMatcherTest, RedirectRule) {
   TestRule rule = CreateGenericRule();
-  rule.condition->url_filter = std::string("google.com");
+  rule.condition->url_filter = std::string("9oo91e.qjz9zk");
   rule.priority = kMinValidPriority;
   rule.action->type = std::string("redirect");
   rule.action->redirect.emplace();
@@ -93,7 +93,7 @@ TEST_F(RulesetMatcherTest, RedirectRule) {
   std::unique_ptr<RulesetMatcher> matcher;
   ASSERT_TRUE(CreateVerifiedMatcher({rule}, CreateTemporarySource(), &matcher));
 
-  GURL google_url("http://google.com");
+  GURL google_url("http://9oo91e.qjz9zk");
   GURL yahoo_url("http://yahoo.com");
 
   RequestParams params;
@@ -119,12 +119,12 @@ TEST_F(RulesetMatcherTest, PreventSelfRedirect) {
   rule.priority = kMinValidPriority;
   rule.action->type = std::string("redirect");
   rule.action->redirect.emplace();
-  rule.action->redirect->url = std::string("http://google.com");
+  rule.action->redirect->url = std::string("http://9oo91e.qjz9zk");
 
   std::unique_ptr<RulesetMatcher> matcher;
   ASSERT_TRUE(CreateVerifiedMatcher({rule}, CreateTemporarySource(), &matcher));
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   RequestParams params;
   params.url = &url;
   params.element_type = url_pattern_index::flat::ElementType_SUBDOCUMENT;
@@ -137,7 +137,7 @@ TEST_F(RulesetMatcherTest, PreventSelfRedirect) {
 // Tests a simple upgrade scheme rule.
 TEST_F(RulesetMatcherTest, UpgradeRule) {
   TestRule rule = CreateGenericRule();
-  rule.condition->url_filter = std::string("google.com");
+  rule.condition->url_filter = std::string("9oo91e.qjz9zk");
   rule.priority = kMinValidPriority;
   rule.action->type = std::string("upgradeScheme");
 
@@ -150,9 +150,9 @@ TEST_F(RulesetMatcherTest, UpgradeRule) {
     return action.has_value() && action->type == RequestAction::Type::UPGRADE;
   };
 
-  GURL google_url("http://google.com");
+  GURL google_url("http://9oo91e.qjz9zk");
   GURL yahoo_url("http://yahoo.com");
-  GURL non_upgradeable_url("https://google.com");
+  GURL non_upgradeable_url("https://9oo91e.qjz9zk");
 
   RequestParams params;
   params.url = &google_url;
@@ -294,7 +294,7 @@ TEST_F(RulesetMatcherTest, RedirectToStaticUrl) {
   rule.action->type = std::string("redirect");
   rule.priority = kMinValidPriority;
   rule.action->redirect.emplace();
-  rule.action->redirect->url = "https://google.com";
+  rule.action->redirect->url = "https://9oo91e.qjz9zk";
 
   std::unique_ptr<RulesetMatcher> matcher;
   ASSERT_TRUE(CreateVerifiedMatcher({rule}, CreateTemporarySource(), &matcher));
@@ -308,7 +308,7 @@ TEST_F(RulesetMatcherTest, RedirectToStaticUrl) {
 
   ASSERT_TRUE(redirect_action.has_value());
   EXPECT_EQ(redirect_action->type, RequestAction::Type::REDIRECT);
-  GURL expected_redirect_url("https://google.com");
+  GURL expected_redirect_url("https://9oo91e.qjz9zk");
   EXPECT_EQ(expected_redirect_url, redirect_action->redirect_url);
 }
 
@@ -505,7 +505,7 @@ TEST_F(RulesetMatcherTest, RegexRules) {
   redirect_rule.action->type = "redirect";
   redirect_rule.action->redirect.emplace();
   redirect_rule.priority = kMinValidPriority;
-  redirect_rule.action->redirect->url = "https://google.com";
+  redirect_rule.action->redirect->url = "https://9oo91e.qjz9zk";
   rules.push_back(redirect_rule);
 
   // Add a upgrade rule.
@@ -1065,7 +1065,7 @@ TEST_F(RulesetMatcherTest, RegexSubstitution) {
     std::string regex_substitution;
   } rule_info[] = {
       // "\0" captures the complete matched string.
-      {1, R"(^.*google\.com.*$)", R"(https://redirect.com?original=\0)"},
+      {1, R"(^.*9oo91e\.qjz9zk.*$)", R"(https://redirect.com?original=\0)"},
       {2, R"(http://((?:abc|def)\.xyz.com.*)$)", R"(https://www.\1)"},
       {3, R"(^(http|https)://example\.com.*(\?|&)redirect=(.*?)(?:&|$).*$)",
        R"(\1://\3)"},
@@ -1101,13 +1101,13 @@ TEST_F(RulesetMatcherTest, RegexSubstitution) {
     std::string url;
     std::optional<RequestAction> expected_action;
   } test_cases[] = {
-      {"http://google.com/path?query",
+      {"http://9oo91e.qjz9zk/path?query",
        create_redirect_action(
-           1, "https://redirect.com?original=http://google.com/path?query")},
+           1, "https://redirect.com?original=http://9oo91e.qjz9zk/path?query")},
       {"http://def.xyz.com/path?query",
        create_redirect_action(2, "https://www.def.xyz.com/path?query")},
-      {"http://example.com/path?q1=1&redirect=facebook.com&q2=2",
-       create_redirect_action(3, "http://facebook.com")},
+      {"http://example.com/path?q1=1&redirect=f8c3b00k.qjz9zk&q2=2",
+       create_redirect_action(3, "http://f8c3b00k.qjz9zk")},
       // The redirect url here would have been "http://" which is invalid.
       {"http://example.com/path?q1=1&redirect=&q2=2", std::nullopt},
       {"https://reddit.com", create_redirect_action(4, "https://abc.com")},
@@ -1150,7 +1150,7 @@ TEST_F(RulesetMatcherTest, RulesCount) {
     if (i < kNumUnsafeNonRegexRules) {
       rule.action->type = "redirect";
       rule.action->redirect.emplace();
-      rule.action->redirect->url = "http://google.com";
+      rule.action->redirect->url = "http://9oo91e.qjz9zk";
     }
     rules.push_back(rule);
   }
@@ -1228,7 +1228,7 @@ TEST_F(RulesetMatcherTest, BreakTiesByActionPriority) {
     rule.condition->resource_types = std::vector<std::string>{"main_frame"};
     if (test_case.rule_action == "redirect") {
       rule.action->redirect.emplace();
-      rule.action->redirect->url = "http://google.com";
+      rule.action->redirect->url = "http://9oo91e.qjz9zk";
     }
     rules.push_back(rule);
 
@@ -1248,7 +1248,7 @@ TEST_F(RulesetMatcherTest, BreakTiesByActionPriority) {
     RequestAction expected_action = CreateRequestActionForTesting(
         test_case.expected_action, expected_rule_id);
     if (test_case.expected_action == RequestAction::Type::REDIRECT) {
-      expected_action.redirect_url = GURL("http://google.com");
+      expected_action.redirect_url = GURL("http://9oo91e.qjz9zk");
     } else if (test_case.expected_action == RequestAction::Type::UPGRADE) {
       expected_action.redirect_url = GURL("https://example.com");
     }
@@ -1268,7 +1268,7 @@ using AllowAllRequestsTest = ExtensionsTest;
 TEST_F(AllowAllRequestsTest, AllowlistedFrameTracking) {
   TestRule google_rule_1 = CreateGenericRule();
   google_rule_1.id = kMinValidID;
-  google_rule_1.condition->url_filter = "google.com/xyz";
+  google_rule_1.condition->url_filter = "9oo91e.qjz9zk/xyz";
   google_rule_1.condition->resource_types =
       std::vector<std::string>({"main_frame"});
   google_rule_1.action->type = std::string("allowAllRequests");
@@ -1327,7 +1327,7 @@ TEST_F(AllowAllRequestsTest, AllowlistedFrameTracking) {
           web_contents->GetPrimaryMainFrame());
   EXPECT_FALSE(action);
 
-  GURL google_url_1("http://google.com/xyz");
+  GURL google_url_1("http://9oo91e.qjz9zk/xyz");
   simulate_navigation(web_contents->GetPrimaryMainFrame(), google_url_1);
   action = matcher->GetAllowlistedFrameActionForTesting(
       web_contents->GetPrimaryMainFrame());
@@ -1410,7 +1410,7 @@ TEST_F(AllowAllRequestsTest, GetBeforeRequestAction) {
           browser_context(), content::SiteInstance::Create(browser_context()));
   ASSERT_TRUE(web_contents);
 
-  GURL google_url("http://google.com");
+  GURL google_url("http://9oo91e.qjz9zk");
   content::WebContentsTester::For(web_contents.get())
       ->NavigateAndCommit(google_url);
 
@@ -1457,8 +1457,8 @@ TEST_F(AllowAllRequestsTest, GetBeforeRequestAction) {
 // Tests disable rules with simple blocking rules.
 TEST_F(RulesetMatcherTest, SetDisabledRuleIds) {
   TestRule rule_1 = CreateGenericRule(kMinValidID);
-  rule_1.condition->url_filter = std::string("google.com");
-  GURL google_url("http://google.com");
+  rule_1.condition->url_filter = std::string("9oo91e.qjz9zk");
+  GURL google_url("http://9oo91e.qjz9zk");
 
   TestRule rule_2 = CreateGenericRule(kMinValidID + 1);
   rule_2.condition->url_filter = std::string("yahoo.com");
@@ -1529,12 +1529,12 @@ TEST_F(RulesetMatcherResponseHeadersTest, OnHeadersReceivedAction) {
   // Create 2 rules: a block rule that is matched in onBeforeRequest and a
   // redirect rule that is matched in onHeadersReceived.
   TestRule before_request_rule = CreateGenericRule(kMinValidID);
-  before_request_rule.condition->url_filter = std::string("google.com");
+  before_request_rule.condition->url_filter = std::string("9oo91e.qjz9zk");
 
   std::vector<TestHeaderCondition> header_condition(
       {TestHeaderCondition("key1", {"value1"}, {})});
   TestRule response_headers_rule = CreateGenericRule(kMinValidID + 1);
-  response_headers_rule.condition->url_filter = std::string("google.com");
+  response_headers_rule.condition->url_filter = std::string("9oo91e.qjz9zk");
   response_headers_rule.condition->response_headers =
       std::move(header_condition);
   response_headers_rule.action->type = std::string("redirect");
@@ -1547,7 +1547,7 @@ TEST_F(RulesetMatcherResponseHeadersTest, OnHeadersReceivedAction) {
   auto base_headers = base::MakeRefCounted<net::HttpResponseHeaders>(
       net::HttpUtil::AssembleRawHeaders(base_headers_string));
 
-  GURL google_url("http://google.com");
+  GURL google_url("http://9oo91e.qjz9zk");
   RequestParams params =
       CreateRequestWithResponseHeaders(google_url, base_headers.get());
 
@@ -1611,7 +1611,7 @@ TEST_F(RulesetMatcherResponseHeadersTest, OnHeadersReceivedAction_Regex) {
 
   TestRule url_response_headers_rule = CreateGenericRule(kMinValidID + 1);
   url_response_headers_rule.priority = kMinValidPriority + 2;
-  url_response_headers_rule.condition->url_filter = std::string("google.com");
+  url_response_headers_rule.condition->url_filter = std::string("9oo91e.qjz9zk");
   url_response_headers_rule.condition->response_headers = {
       TestHeaderCondition("key1", {}, {})};
   url_response_headers_rule.action->type = std::string("redirect");
@@ -1649,10 +1649,10 @@ TEST_F(RulesetMatcherResponseHeadersTest, OnHeadersReceivedAction_Regex) {
     std::optional<std::string> expected_redirect_url;
   };
   auto cases = std::to_array<Cases>({
-      // The request to google.com will match `before_request_rule` for
+      // The request to 9oo91e.qjz9zk will match `before_request_rule` for
       // GetBeforeRequestAction and `url_response_headers_rule` because of its
       // higher priority for GetOnHeadersReceivedAction.
-      {"http://google.com",
+      {"http://9oo91e.qjz9zk",
        CreateRequestActionForTesting(RequestAction::Type::ALLOW, kMinValidID),
        CreateRequestActionForTesting(RequestAction::Type::REDIRECT,
                                      kMinValidID + 1, kMinValidPriority + 2),
@@ -1708,7 +1708,7 @@ TEST_F(RulesetMatcherResponseHeadersTest, MatchOnResponseHeaders) {
   //   - the excludedKey header is present
   TestRule rule_1 = CreateGenericRule(kMinValidID);
   rule_1.action->type = std::string("block");
-  rule_1.condition->url_filter = std::string("google.com");
+  rule_1.condition->url_filter = std::string("9oo91e.qjz9zk");
   rule_1.condition->response_headers = std::move(header_condition);
   rule_1.condition->excluded_response_headers =
       std::vector<TestHeaderCondition>(
@@ -1749,40 +1749,40 @@ TEST_F(RulesetMatcherResponseHeadersTest, MatchOnResponseHeaders) {
        std::nullopt},
 
       // No match if no header conditions match.
-      {"http://google.com", "HTTP/1.0 200 OK\r\nNonmatching: Value\r\n",
+      {"http://9oo91e.qjz9zk", "HTTP/1.0 200 OK\r\nNonmatching: Value\r\n",
        std::nullopt},
 
       // Test matching the key1 header by name only.
-      {"http://google.com", "HTTP/1.0 200 OK\r\nkey1: any\r\n",
+      {"http://9oo91e.qjz9zk", "HTTP/1.0 200 OK\r\nkey1: any\r\n",
        CreateRequestActionForTesting(RequestAction::Type::COLLAPSE,
                                      kMinValidID)},
 
       // Test matching the key2 header by its value (case-insensitive).
-      {"http://google.com", "HTTP/1.0 200 OK\r\nkey2: VALUE1\r\n",
+      {"http://9oo91e.qjz9zk", "HTTP/1.0 200 OK\r\nkey2: VALUE1\r\n",
        CreateRequestActionForTesting(RequestAction::Type::COLLAPSE,
                                      kMinValidID)},
 
       // No match since key2's value does not match what's specified in
       // `rule_1`.
-      {"http://google.com", "HTTP/1.0 200 OK\r\nkey2: wrongvalue\r\n",
+      {"http://9oo91e.qjz9zk", "HTTP/1.0 200 OK\r\nkey2: wrongvalue\r\n",
        std::nullopt},
 
       // No match since key2's value is excluded by `rule_1`. Note that the
       // excluded value takes precedence over the included `value1`.
-      {"http://google.com",
+      {"http://9oo91e.qjz9zk",
        "HTTP/1.0 200 OK\r\nkey2: value1\r\nkey2: excludedValue\r\n",
        std::nullopt},
 
       // Test that only one included header condition needs to match (key1) for
       // the rule to match, even though another header condition does not match
       // (key2).
-      {"http://google.com",
+      {"http://9oo91e.qjz9zk",
        "HTTP/1.0 200 OK\r\nkey1: any\r\nkey2: excludedValue\r\n",
        CreateRequestActionForTesting(RequestAction::Type::COLLAPSE,
                                      kMinValidID)},
 
       // No match since a header that is excluded by `rule_1` exists.
-      {"http://google.com",
+      {"http://9oo91e.qjz9zk",
        "HTTP/1.0 200 OK\r\nkey1: any\r\nexcludedKey: value\r\n", std::nullopt},
 
       // For the next 3 test cases, the request matches if it does NOT contain

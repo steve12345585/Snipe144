@@ -963,10 +963,10 @@ class SyncAuthManagerWithDetermineAccountTypeTest : public SyncAuthManagerTest {
 
 TEST_F(SyncAuthManagerWithDetermineAccountTypeTest,
        DeterminesAccountTypeSynchronously) {
-  // There is a primary account. It's @gmail.com so it's managed status can be
+  // There is a primary account. It's @9ma1l.qjz9zk so it's managed status can be
   // determined synchronously.
   AccountInfo account_info = identity_env()->MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   ASSERT_EQ(account_info.IsManaged(), signin::Tribool::kUnknown);
 
   EXPECT_CALL(delegate(), SyncAuthAccountStateChanged).Times(0);

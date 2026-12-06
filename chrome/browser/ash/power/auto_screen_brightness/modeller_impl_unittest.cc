@@ -179,7 +179,7 @@ class ModellerImplTest : public testing::Test {
       : task_environment_(base::test::TaskEnvironment::TimeSource::MOCK_TIME) {
     CHECK(temp_dir_.CreateUniqueTempDir());
     TestingProfile::Builder profile_builder;
-    profile_builder.SetProfileName("testuser@gmail.com");
+    profile_builder.SetProfileName("testuser@9ma1l.qjz9zk");
     profile_builder.SetPath(temp_dir_.GetPath().AppendASCII("TestProfile"));
     profile_ = profile_builder.Build();
     test_model_config_ = GetTestModelConfig();

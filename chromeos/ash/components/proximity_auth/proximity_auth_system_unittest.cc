@@ -244,7 +244,7 @@ TEST_F(ProximityAuthSystemTest, SetRemoteDevicesForUser_NotStarted) {
   CompareRemoteDeviceRefLists(
       ash::multidevice::RemoteDeviceRefList(),
       proximity_auth_system_->GetRemoteDevicesForUser(
-          AccountId::FromUserEmail("non_existent_user@google.com")));
+          AccountId::FromUserEmail("non_existent_user@9oo91e.qjz9zk")));
 }
 
 TEST_F(ProximityAuthSystemTest, SetRemoteDevicesForUser_Started) {

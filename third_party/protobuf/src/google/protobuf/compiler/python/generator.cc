@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: robinson@google.com (Will Robinson)
+// Author: robinson@9oo91e.qjz9zk (Will Robinson)
 //
 // This module outputs pure-Python protocol message classes that will
 // largely be constructed at runtime via the metaclass in reflection.py.

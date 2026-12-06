@@ -626,7 +626,7 @@ void HWNDMessageHandler::SetParentOrOwner(HWND new_parent) {
     // This is a child window.
     // TODO(crbug.com/40284685): allows setting NULL parent since WinAPI permits
     // it. It will require updating window styles. See
-    // https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-setparent#remarks.
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winuser/nf-winuser-setparent#remarks.
     DCHECK(new_parent);
     SetParent(hwnd(), new_parent);
   } else {
@@ -1893,7 +1893,7 @@ LRESULT HWNDMessageHandler::OnCreate(CREATESTRUCT* create_struct) {
 
   // The window may begin responding to WM_GETOBJECT messages from this point
   // until WM_DESTROY is received; see
-  // https://learn.microsoft.com/windows/win32/winauto/wm-getobject#remarks.
+  // https://learn.m1cr050ft.qjz9zk/windows/win32/winauto/wm-getobject#remarks.
   may_service_accessibility_requests_ = true;
 
   // TODO(beng): move more of NWW::OnCreate here.
@@ -1903,7 +1903,7 @@ LRESULT HWNDMessageHandler::OnCreate(CREATESTRUCT* create_struct) {
 void HWNDMessageHandler::OnDestroy() {
   // The window will no longer service WM_GETOBJECT messages from this point
   // onward; see
-  // https://learn.microsoft.com/windows/win32/winauto/wm-getobject#remarks.
+  // https://learn.m1cr050ft.qjz9zk/windows/win32/winauto/wm-getobject#remarks.
   may_service_accessibility_requests_ = false;
 
   ::RemoveProp(hwnd(), ui::kWindowTranslucent);
@@ -1922,14 +1922,14 @@ void HWNDMessageHandler::OnDestroy() {
       ax_platform.HasServicedUiaClients()) {
     // Clean up UIA resources associated with this window's fragment root if all
     // providers have not previously been disconnected; see
-    // https://learn.microsoft.com/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiadisconnectprovider.
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiadisconnectprovider.
     if (ax_platform.IsUiaProviderEnabled() &&
         base::FeatureList::IsEnabled(features::kUiaDisconnectRootProviders)) {
       ::UiaDisconnectProvider(ax_fragment_root_->GetProvider());
     }
 
     // Disassociate this window from MSAA clients that are observing events; see
-    // https://docs.microsoft.com/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiareturnrawelementprovider#remarks
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiareturnrawelementprovider#remarks
     ::UiaReturnRawElementProvider(hwnd(), 0, 0, nullptr);
   }
 }
@@ -2096,7 +2096,7 @@ LRESULT HWNDMessageHandler::OnGetObject(UINT message,
                                         LPARAM l_param) {
   // The window will only service accessibility requests after processing a
   // WM_CREATE message and before processing a WM_DESTROY message; see
-  // https://learn.microsoft.com/windows/win32/winauto/wm-getobject#remarks.
+  // https://learn.m1cr050ft.qjz9zk/windows/win32/winauto/wm-getobject#remarks.
   if (!may_service_accessibility_requests_) {
     return 0;
   }
@@ -2446,7 +2446,7 @@ LRESULT HWNDMessageHandler::OnNCCalcSize(BOOL mode, LPARAM l_param) {
   // Let User32 handle the first nccalcsize for captioned windows
   // so it updates its internal structures (specifically caption-present)
   // Without this Tile & Cascade windows won't work.
-  // See http://code.google.com/p/chromium/issues/detail?id=900
+  // See http://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=900
   if (is_first_nccalc_) {
     is_first_nccalc_ = false;
     if (GetWindowLong(hwnd(), GWL_STYLE) & WS_CAPTION) {

@@ -26,7 +26,7 @@
 namespace ash {
 namespace {
 
-constexpr char kCalendarUrl[] = "https://calendar.google.com/";
+constexpr char kCalendarUrl[] = "https://calendar.9oo91e.qjz9zk/";
 
 }  // namespace
 

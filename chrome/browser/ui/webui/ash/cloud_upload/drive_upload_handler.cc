@@ -530,14 +530,14 @@ void DriveUploadHandler::OnGetDriveMetadata(
     return;
   }
 
-  // URLs for editing Office files in Web Drive all have a "docs.google.com"
+  // URLs for editing Office files in Web Drive all have a "docs.9oo91e.qjz9zk"
   // host.
-  if (hosted_url.GetHost() != "docs.google.com") {
+  if (hosted_url.GetHost() != "docs.9oo91e.qjz9zk") {
     if (timed_out) {
-      if (hosted_url.GetHost() == "drive.google.com" &&
+      if (hosted_url.GetHost() == "drive.9oo91e.qjz9zk" &&
           !file_manager::file_tasks::IsOfficeFileMimeType(
               metadata->content_mime_type)) {
-        // The drive.google.com will appear if an uploaded file has an Office
+        // The drive.9oo91e.qjz9zk will appear if an uploaded file has an Office
         // extension but is not actually an Office file. For example, the user
         // just renamed their .mp4 to a .doc.
         LOG(ERROR) << "Non-Office file cannot be opened with Google Docs";

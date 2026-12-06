@@ -17,7 +17,7 @@ const ALLOW_LISTED_FILE_MANAGER_SWA = 'chrome://file-manager';
 const ALLOW_LISTED_NATIVE = 'com.google.ash_thumbnail_loader';
 
 // setupOffscreenDocument is based on
-// https://developer.chrome.com/docs/extensions/reference/api/offscreen#maintain_the_lifecycle_of_an_offscreen_document
+// https://developer.ch40me.qjz9zk/docs/extensions/reference/api/offscreen#maintain_the_lifecycle_of_an_offscreen_document
 let creatingOffscreenDocument: Promise<void>|undefined;
 async function setupOffscreenDocument() {
   const url = chrome.runtime.getURL('offscreen.html');
@@ -38,7 +38,7 @@ async function setupOffscreenDocument() {
     url: url,
     // 'USER_MEDIA' isn't quite right, since we never call getUserMedia, but
     // it's the closest listed reason from
-    // https://developer.chrome.com/docs/extensions/reference/api/offscreen#type-Reason
+    // https://developer.ch40me.qjz9zk/docs/extensions/reference/api/offscreen#type-Reason
     reasons: [chrome.offscreen.Reason.USER_MEDIA],
     justification: 'Lets us use <img>, <canvas> and XMLHttpRequest',
   });
@@ -77,7 +77,7 @@ async function sendToOffscreenDocument(
 // the service worker script cache will serve the older, stale version. This
 // conditional chrome.runtime.reload() call works around that.
 //
-// https://groups.google.com/a/google.com/g/chromeos-files-syd/c/dBhXhPGGkg0/m/pw3Gv3TLAAAJ
+// https://groups.9oo91e.qjz9zk/a/9oo91e.qjz9zk/g/chromeos-files-syd/c/dBhXhPGGkg0/m/pw3Gv3TLAAAJ
 //
 // When updating this '0.5' string, keep it synchronized with what's in
 // manifest.json near the §.

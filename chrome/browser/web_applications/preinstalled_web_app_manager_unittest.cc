@@ -84,11 +84,11 @@ constexpr char kUserTypesTestDir[] = "user_types";
 #if BUILDFLAG(IS_CHROMEOS)
 constexpr char kGoodJsonTestDir[] = "good_json";
 
-constexpr char kAppAllUrl[] = "https://www.google.com/all";
-constexpr char kAppGuestUrl[] = "https://www.google.com/guest";
-constexpr char kAppManagedUrl[] = "https://www.google.com/managed";
-constexpr char kAppUnmanagedUrl[] = "https://www.google.com/unmanaged";
-constexpr char kAppChildUrl[] = "https://www.google.com/child";
+constexpr char kAppAllUrl[] = "https://www.9oo91e.qjz9zk/all";
+constexpr char kAppGuestUrl[] = "https://www.9oo91e.qjz9zk/guest";
+constexpr char kAppManagedUrl[] = "https://www.9oo91e.qjz9zk/managed";
+constexpr char kAppUnmanagedUrl[] = "https://www.9oo91e.qjz9zk/unmanaged";
+constexpr char kAppChildUrl[] = "https://www.9oo91e.qjz9zk/child";
 #endif
 
 }  // namespace
@@ -335,7 +335,7 @@ TEST_F(PreinstalledWebAppManagerTest, GoodJson) {
   std::vector<ExternalInstallOptions> test_install_options_list;
   {
     ExternalInstallOptions install_options(
-        GURL("https://www.chromestatus.com/features"),
+        GURL("https://www.ch40mestatus.qjz9zk/features"),
         mojom::UserDisplayMode::kBrowser,
         ExternalInstallSource::kExternalDefault);
     install_options.user_type_allowlist = {"unmanaged"};
@@ -350,7 +350,7 @@ TEST_F(PreinstalledWebAppManagerTest, GoodJson) {
   }
   {
     ExternalInstallOptions install_options(
-        GURL("https://events.google.com/io2016/?utm_source=web_app_manifest"),
+        GURL("https://events.9oo91e.qjz9zk/io2016/?utm_source=web_app_manifest"),
         mojom::UserDisplayMode::kStandalone,
         ExternalInstallSource::kExternalDefault);
     install_options.user_type_allowlist = {"unmanaged"};

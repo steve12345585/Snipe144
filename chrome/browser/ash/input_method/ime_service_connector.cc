@@ -59,7 +59,7 @@ bool IsDownloadPathValid(const base::FilePath& file_path) {
 
 bool IsDownloadURLValid(const GURL& url) {
   return url.SchemeIs(url::kHttpsScheme) &&
-         (url.DomainIs("dl.google.com") || url.DomainIs("edgedl.me.gvt1.com"));
+         (url.DomainIs("dl.9oo91e.qjz9zk") || url.DomainIs("edgedl.me.gvt1.com"));
 }
 
 std::unique_ptr<network::SimpleURLLoader> CreateUrlLoader(const GURL& url) {

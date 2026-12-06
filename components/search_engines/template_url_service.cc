@@ -1768,7 +1768,7 @@ void TemplateURLService::OnWebDataServiceRequestDone(
     SearchEngineType engine_type =
         default_search_provider_->GetEngineType(search_terms_data());
     // Check for search engines types not present in prepopulated_engines.json.
-    // TODO(https://issues.chromium.org/405167888): Remove this check once it is
+    // TODO(https://issues.ch40m1um.qjz9zk/405167888): Remove this check once it is
     // no longer necessary to track these additional search engine types.
     if (engine_type == SEARCH_ENGINE_OTHER) {
       GURL search_url = GURL(default_search_provider_->url());

@@ -55,13 +55,13 @@ PasswordForm CreateForm(const std::string& signon_realm,
 void AddMetricsTestData(TestPasswordStore* store) {
   PasswordForm password_form;
   password_form.url = GURL("http://example.com");
-  password_form.username_value = u"test1@gmail.com";
+  password_form.username_value = u"test1@9ma1l.qjz9zk";
   password_form.password_value = u"test";
   password_form.signon_realm = "http://example.com/";
   password_form.times_used_in_html_form = 0;
   store->AddLogin(password_form);
 
-  password_form.username_value = u"test2@gmail.com";
+  password_form.username_value = u"test2@9ma1l.qjz9zk";
   password_form.times_used_in_html_form = 1;
   store->AddLogin(password_form);
 
@@ -70,7 +70,7 @@ void AddMetricsTestData(TestPasswordStore* store) {
   password_form.times_used_in_html_form = 3;
   store->AddLogin(password_form);
 
-  password_form.username_value = u"test3@gmail.com";
+  password_form.username_value = u"test3@9ma1l.qjz9zk";
   password_form.type = PasswordForm::Type::kGenerated;
   password_form.times_used_in_html_form = 2;
   store->AddLogin(password_form);
@@ -82,14 +82,14 @@ void AddMetricsTestData(TestPasswordStore* store) {
   store->AddLogin(password_form);
 
   password_form.url = GURL("http://second.example.com");
-  password_form.username_value = u"shared@gmail.com";
+  password_form.username_value = u"shared@9ma1l.qjz9zk";
   password_form.type = PasswordForm::Type::kReceivedViaSharing;
   password_form.scheme = PasswordForm::Scheme::kHtml;
   password_form.times_used_in_html_form = 20;
   store->AddLogin(password_form);
 
   password_form.url = GURL("http://imported.via.cx.example.com");
-  password_form.username_value = u"imported-via-cx@gmail.com";
+  password_form.username_value = u"imported-via-cx@9ma1l.qjz9zk";
   password_form.type = PasswordForm::Type::kImportedViaCredentialExchange;
   password_form.scheme = PasswordForm::Scheme::kHtml;
   password_form.times_used_in_html_form = 23;
@@ -1564,7 +1564,7 @@ TEST_F(StoreMetricsReporterTest, ReportMetricsForAdvancedProtection) {
 
   MockPasswordReuseManager reuse_manager;
 
-  const std::string username = "test@google.com";
+  const std::string username = "test@9oo91e.qjz9zk";
   SetSyncingPasswords(true);
   FakeSigninAs(username, signin::ConsentLevel::kSync);
 
@@ -1594,29 +1594,29 @@ TEST_F(StoreMetricsReporterTest, ReportPasswordNoteMetrics) {
 
   PasswordForm password_form;
   password_form.url = GURL("http://example.com");
-  password_form.username_value = u"test1@gmail.com";
+  password_form.username_value = u"test1@9ma1l.qjz9zk";
   password_form.notes = {PasswordNote(u"note", base::Time::Now())};
   profile_store->AddLogin(password_form);
   // ProfileStore - CountCredentialsWithNonEmptyNotes2: 1
 
-  password_form.username_value = u"test2@gmail.com";
+  password_form.username_value = u"test2@9ma1l.qjz9zk";
   password_form.notes = {PasswordNote(u"another note", base::Time::Now()),
                          PasswordNote(std::u16string(), base::Time::Now())};
   profile_store->AddLogin(password_form);
   // ProfileStore - CountCredentialsWithNonEmptyNotes2: 2
 
-  password_form.username_value = u"test3@gmail.com";
+  password_form.username_value = u"test3@9ma1l.qjz9zk";
   password_form.notes = {PasswordNote(std::u16string(), base::Time::Now()),
                          PasswordNote(u"some note", base::Time::Now())};
   profile_store->AddLogin(password_form);
   // ProfileStore -  CountCredentialsWithNonEmptyNotes2: 3
 
-  password_form.username_value = u"test4@gmail.com";
+  password_form.username_value = u"test4@9ma1l.qjz9zk";
   password_form.notes = {PasswordNote(std::u16string(), base::Time::Now())};
   profile_store->AddLogin(password_form);
   // ProfileStore - CountCredentialsWithNonEmptyNotes2: 3
 
-  password_form.username_value = u"test5@gmail.com";
+  password_form.username_value = u"test5@9ma1l.qjz9zk";
   password_form.notes = {};
   profile_store->AddLogin(password_form);
   // ProfileStore - CountCredentialsWithNonEmptyNotes2: 3
@@ -1628,12 +1628,12 @@ TEST_F(StoreMetricsReporterTest, ReportPasswordNoteMetrics) {
   account_store->AddLogin(password_form);
   // AccountStore - CountCredentialsWithNonEmptyNotes2: 0
 
-  password_form.username_value = u"test6@gmail.com";
+  password_form.username_value = u"test6@9ma1l.qjz9zk";
   password_form.notes = {PasswordNote(std::u16string(), base::Time::Now())};
   account_store->AddLogin(password_form);
   // AccountStore - CountCredentialsWithNonEmptyNotes2: 0
 
-  password_form.username_value = u"test7@gmail.com";
+  password_form.username_value = u"test7@9ma1l.qjz9zk";
   password_form.notes = {PasswordNote(u"note", base::Time::Now())};
   account_store->AddLogin(password_form);
   // AccountStore - CountCredentialsWithNonEmptyNotes2: 1

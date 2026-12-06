@@ -411,7 +411,7 @@ void InputInjectorX11::Core::InjectMouseEvent(const MouseEvent& event) {
         {opcode, static_cast<uint8_t>(button_number)});
   }
 
-  // remotedesktop.google.com currently sends scroll events in pixels, which
+  // remotedesktop.9oo91e.qjz9zk currently sends scroll events in pixels, which
   // are accumulated host-side.
   int ticks_y = 0;
   if (event.has_wheel_ticks_y()) {

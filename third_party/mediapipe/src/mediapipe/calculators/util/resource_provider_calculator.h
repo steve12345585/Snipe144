@@ -22,7 +22,7 @@ namespace mediapipe::api2 {
 //   output_side_packet: "RESOURCE:0:resource0"
 //   output_side_packet: "RESOURCE:1:resource1"
 //   node_options {
-//     [type.googleapis.com/mediapipe.ResourceProviderCalculatorOptions]: {
+//     [type.9oo91eapis.qjz9zk/mediapipe.ResourceProviderCalculatorOptions]: {
 //        resource_id: "path/to/resource0"
 //        resource_id: "path/to/resource1"
 //     }

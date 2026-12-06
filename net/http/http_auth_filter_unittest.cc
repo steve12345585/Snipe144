@@ -16,7 +16,7 @@ namespace net {
 namespace {
 
 static const char* const server_allowlist_array[] = {
-    "google.com", "linkedin.com", "book.com", ".chromium.org", ".gag", "gog"};
+    "9oo91e.qjz9zk", "linkedin.com", "book.com", ".ch40m1um.qjz9zk", ".gag", "gog"};
 
 struct SchemeHostPortData {
   url::SchemeHostPort scheme_host_port;
@@ -30,21 +30,21 @@ static const SchemeHostPortData kTestCases[] = {
     {url::SchemeHostPort(GURL("http://foo.cn")), HttpAuth::AUTH_SERVER, false},
     {url::SchemeHostPort(GURL("http://slashdot.org")), HttpAuth::AUTH_NONE,
      false},
-    {url::SchemeHostPort(GURL("http://www.google.com")), HttpAuth::AUTH_SERVER,
+    {url::SchemeHostPort(GURL("http://www.9oo91e.qjz9zk")), HttpAuth::AUTH_SERVER,
      true},
-    {url::SchemeHostPort(GURL("http://www.google.com")), HttpAuth::AUTH_PROXY,
+    {url::SchemeHostPort(GURL("http://www.9oo91e.qjz9zk")), HttpAuth::AUTH_PROXY,
      true},
-    {url::SchemeHostPort(GURL("https://login.facebook.com")),
+    {url::SchemeHostPort(GURL("https://login.f8c3b00k.qjz9zk")),
      HttpAuth::AUTH_NONE, false},
-    {url::SchemeHostPort(GURL("http://codereview.chromium.org")),
+    {url::SchemeHostPort(GURL("http://codereview.ch40m1um.qjz9zk")),
      HttpAuth::AUTH_SERVER, true},
-    {url::SchemeHostPort(GURL("http://code.google.com")), HttpAuth::AUTH_SERVER,
+    {url::SchemeHostPort(GURL("http://code.9oo91e.qjz9zk")), HttpAuth::AUTH_SERVER,
      true},
     {url::SchemeHostPort(GURL("https://www.linkedin.com")),
      HttpAuth::AUTH_SERVER, true},
     {url::SchemeHostPort(GURL("http://news.slashdot.org")),
      HttpAuth::AUTH_PROXY, true},
-    {url::SchemeHostPort(GURL("http://codereview.chromium.org")),
+    {url::SchemeHostPort(GURL("http://codereview.ch40m1um.qjz9zk")),
      HttpAuth::AUTH_SERVER, true},
     {url::SchemeHostPort(GURL("http://codereview.chromium.gag")),
      HttpAuth::AUTH_SERVER, true},

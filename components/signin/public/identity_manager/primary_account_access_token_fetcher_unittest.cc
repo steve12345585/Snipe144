@@ -90,7 +90,7 @@ class PrimaryAccountAccessTokenFetcherTest
   // Signs the user in to the primary account, returning the account ID.
   CoreAccountId SignIn() {
     return identity_test_env_
-        ->MakePrimaryAccountAvailable("me@gmail.com",
+        ->MakePrimaryAccountAvailable("me@9ma1l.qjz9zk",
                                       signin::ConsentLevel::kSync)
         .account_id;
   }
@@ -242,7 +242,7 @@ TEST_P(PrimaryAccountAccessTokenFetcherTest,
        OneShotCallsBackWhenNoRefreshToken) {
   base::RunLoop run_loop;
 
-  identity_test_env()->SetPrimaryAccount("me@gmail.com",
+  identity_test_env()->SetPrimaryAccount("me@9ma1l.qjz9zk",
                                          signin::ConsentLevel::kSync);
 
   // Signed in, but there is no refresh token -> we should get called back.
@@ -296,7 +296,7 @@ TEST_P(PrimaryAccountAccessTokenFetcherTest, ShouldWaitForRefreshToken) {
 
   CoreAccountId account_id =
       identity_test_env()
-          ->SetPrimaryAccount("me@gmail.com", signin::ConsentLevel::kSync)
+          ->SetPrimaryAccount("me@9ma1l.qjz9zk", signin::ConsentLevel::kSync)
           .account_id;
 
   // Signed in, but there is no refresh token -> we should not get called back
@@ -328,7 +328,7 @@ TEST_P(PrimaryAccountAccessTokenFetcherTest,
   // account.
   CoreAccountId account_id =
       identity_test_env()
-          ->SetPrimaryAccount("me@gmail.com", signin::ConsentLevel::kSync)
+          ->SetPrimaryAccount("me@9ma1l.qjz9zk", signin::ConsentLevel::kSync)
           .account_id;
   identity_test_env()->MakeAccountAvailable(account_id.ToString() + "2");
 
@@ -535,7 +535,7 @@ TEST_F(PrimaryAccountAccessTokenFetcherTest,
 
   // Simulate login.
   identity_test_env()->MakePrimaryAccountAvailable(
-      "me@gmail.com", signin::ConsentLevel::kSignin);
+      "me@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   // Perform an immediate fetch with consent not required.
   auto fetcher = CreateFetcher(
@@ -556,7 +556,7 @@ TEST_F(PrimaryAccountAccessTokenFetcherTest,
 
   // Simulate login.
   identity_test_env()->MakePrimaryAccountAvailable(
-      "me@gmail.com", signin::ConsentLevel::kSignin);
+      "me@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   // Try an immediate fetch with consent required.
   auto fetcher = CreateFetcher(
@@ -580,7 +580,7 @@ TEST_F(PrimaryAccountAccessTokenFetcherTest,
 
   // Simulate login.
   identity_test_env()->MakePrimaryAccountAvailable(
-      "me@gmail.com", signin::ConsentLevel::kSignin);
+      "me@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   // Once the access token request is fulfilled, we should get called back with
   // the access token.

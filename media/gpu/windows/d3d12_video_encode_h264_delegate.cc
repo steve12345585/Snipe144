@@ -466,7 +466,7 @@ EncoderStatus D3D12VideoEncodeH264Delegate::EncodeImpl(
     // client is attempting to set the H264 slice header
     // long_term_reference_flag and will do so in the output bitstream for the
     // EncodeFrame call.
-    // https://learn.microsoft.com/en-us/windows/win32/api/d3d12video/ns-d3d12video-d3d12_video_encoder_picture_control_codec_data_h264_reference_picture_marking_operation#remarks
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3d12video/ns-d3d12video-d3d12_video_encoder_picture_control_codec_data_h264_reference_picture_marking_operation#remarks
   } else {
     pic_params_.FrameType = D3D12_VIDEO_ENCODER_FRAME_TYPE_H264_P_FRAME;
     for (size_t i = 0; i < reference_buffers.size(); i++) {
@@ -765,7 +765,7 @@ EncoderStatus D3D12VideoEncodeH264Delegate::InitializeVideoEncoder(
   uint32_t gop_length = config.gop_length.value();
   // The value of log2_max_frame_num_minus4 shall be in the range of 0 to 12,
   // inclusive. See
-  // https://learn.microsoft.com/en-us/windows/win32/api/d3d12video/ns-d3d12video-d3d12_video_encoder_sequence_gop_structure_h264
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3d12video/ns-d3d12video-d3d12_video_encoder_sequence_gop_structure_h264
   constexpr uint32_t kMaxGopLength = 1 << (12 + 4);
   if (gop_length > kMaxGopLength) {
     gop_length = kMaxGopLength;

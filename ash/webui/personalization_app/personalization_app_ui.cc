@@ -49,7 +49,7 @@ namespace ash::personalization_app {
 namespace {
 
 std::u16string GetGooglePhotosURL() {
-  return u"https://photos.google.com";
+  return u"https://photos.9oo91e.qjz9zk";
 }
 
 bool IsAmbientModeAllowed() {

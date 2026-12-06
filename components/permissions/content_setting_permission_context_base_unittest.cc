@@ -268,7 +268,7 @@ class PermissionContextBaseTests : public content::RenderViewHostTestHarness {
     ukm::TestAutoSetUkmRecorder ukm_recorder;
     TestPermissionContext permission_context(browser_context(),
                                              content_settings_type);
-    GURL url("https://www.google.com");
+    GURL url("https://www.9oo91e.qjz9zk");
     SetUpUrl(url);
     base::HistogramTester histograms;
 
@@ -473,7 +473,7 @@ class PermissionContextBaseTests : public content::RenderViewHostTestHarness {
   }
 
   void TestBlockOnSeveralDismissals_TestContent() {
-    GURL url("https://www.google.com");
+    GURL url("https://www.9oo91e.qjz9zk");
     SetUpUrl(url);
     base::HistogramTester histograms;
 
@@ -485,7 +485,7 @@ class PermissionContextBaseTests : public content::RenderViewHostTestHarness {
   }
 
   void TestVariationBlockOnSeveralDismissals_TestContent() {
-    GURL url("https://www.google.com");
+    GURL url("https://www.9oo91e.qjz9zk");
     SetUpUrl(url);
     base::HistogramTester histograms;
 
@@ -562,7 +562,7 @@ class PermissionContextBaseTests : public content::RenderViewHostTestHarness {
   }
 
   void TestVariationBlockOnSeveralDismissalsAutomaticEmbargoOff_TestContent() {
-    GURL url("https://www.google.com");
+    GURL url("https://www.9oo91e.qjz9zk");
     SetUpUrl(url);
     base::HistogramTester histograms;
 
@@ -670,7 +670,7 @@ class PermissionContextBaseTests : public content::RenderViewHostTestHarness {
                                       ContentSetting expected_default) {
     TestPermissionContext permission_context(browser_context(),
                                              content_settings_type);
-    GURL url("https://www.google.com");
+    GURL url("https://www.9oo91e.qjz9zk");
     SetUpUrl(url);
 
     const PermissionRequestID id(
@@ -757,7 +757,7 @@ class PermissionContextBaseTests : public content::RenderViewHostTestHarness {
   void TestParallelRequests(ContentSetting response) {
     TestPermissionContext permission_context(browser_context(),
                                              ContentSettingsType::GEOLOCATION);
-    GURL url("http://www.google.com");
+    GURL url("http://www.9oo91e.qjz9zk");
     SetUpUrl(url);
 
     const PermissionRequestID id1(
@@ -943,16 +943,16 @@ TEST_F(PermissionContextBaseTests,
     bool expect_permission_allowed;
   } kTestCases[] = {
       // Secure-origins that should be allowed.
-      {"https://google.com", "https://foo.com",
+      {"https://9oo91e.qjz9zk", "https://foo.com",
        /*expect_allowed=*/true},
       {"https://www.bar.com", "https://foo.com",
        /*expect_allowed=*/true},
       {"https://localhost", "http://localhost",
        /*expect_allowed=*/true},
 
-      {"http://localhost", "https://google.com",
+      {"http://localhost", "https://9oo91e.qjz9zk",
        /*expect_allowed=*/true},
-      {"https://google.com", "http://localhost",
+      {"https://9oo91e.qjz9zk", "http://localhost",
        /*expect_allowed=*/true},
       {"https://foo.com", "file://some-file",
        /*expect_allowed=*/true},
@@ -1006,7 +1006,7 @@ TEST_F(PermissionContextBaseTests, TestParallelRequestsDismissed) {
 }
 
 TEST_F(PermissionContextBaseTests, TestVirtualURLDifferentOrigin) {
-  TestVirtualURL(GURL("http://www.google.com"), GURL("http://foo.com"),
+  TestVirtualURL(GURL("http://www.9oo91e.qjz9zk"), GURL("http://foo.com"),
                  CONTENT_SETTING_BLOCK,
                  content::PermissionStatusSource::VIRTUAL_URL_DIFFERENT_ORIGIN);
 }
@@ -1018,8 +1018,8 @@ TEST_F(PermissionContextBaseTests, TestVirtualURLNotHTTP) {
 }
 
 TEST_F(PermissionContextBaseTests, TestVirtualURLSameOrigin) {
-  TestVirtualURL(GURL("http://www.google.com"),
-                 GURL("http://www.google.com/foo"), CONTENT_SETTING_ASK,
+  TestVirtualURL(GURL("http://www.9oo91e.qjz9zk"),
+                 GURL("http://www.9oo91e.qjz9zk/foo"), CONTENT_SETTING_ASK,
                  content::PermissionStatusSource::UNSPECIFIED);
 }
 
@@ -1075,7 +1075,7 @@ TEST_F(PermissionContextBaseTests, ExpirationAllow) {
   TestAskAndDecide_TestContent(ContentSettingsType::GEOLOCATION,
                                CONTENT_SETTING_ALLOW);
 
-  GURL primary_url("https://www.google.com");
+  GURL primary_url("https://www.9oo91e.qjz9zk");
   GURL secondary_url;
   auto* hcsm = PermissionsClient::Get()->GetSettingsMap(browser_context());
   content_settings::SettingInfo info;
@@ -1091,7 +1091,7 @@ TEST_F(PermissionContextBaseTests, ExpirationBlock) {
   TestAskAndDecide_TestContent(ContentSettingsType::GEOLOCATION,
                                CONTENT_SETTING_BLOCK);
 
-  GURL primary_url("https://www.google.com");
+  GURL primary_url("https://www.9oo91e.qjz9zk");
   GURL secondary_url;
   auto* hcsm = PermissionsClient::Get()->GetSettingsMap(browser_context());
   content_settings::SettingInfo info;
@@ -1109,7 +1109,7 @@ TEST_F(PermissionContextBaseTests, ActorBypass_WhenActive_DeniesPermission) {
   SetIsActorActingOnWebContents(true);
   TestPermissionContext permission_context(browser_context(),
                                            ContentSettingsType::GEOLOCATION);
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   SetUpUrl(url);
   base::HistogramTester histograms;
   // Pre-condition: User has granted the permission.
@@ -1143,7 +1143,7 @@ TEST_F(PermissionContextBaseTests,
   SetIsActorActingOnWebContents(false);
   TestPermissionContext permission_context(browser_context(),
                                            ContentSettingsType::GEOLOCATION);
-  GURL url("https://www.google.com");
+  GURL url("https://www.9oo91e.qjz9zk");
   SetUpUrl(url);
   base::HistogramTester histograms;
   // Pre-condition: User has granted the permission.

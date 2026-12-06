@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Quota histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -23,8 +23,8 @@ chromium-metrics-reviews@google.com.
 <histograms>
 
 <histogram name="Quota.AgeOfDataInDays" units="days" expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     How many kilobytes are how old. Similar to |AgeOfOrigin| except a sample is
     added for each kilobyte of an origin's data. Logged hourly for all origins
@@ -35,8 +35,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.AgeOfOriginInDays" units="days"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     How many days it's been since an origin's temporary storage has been
     accessed. Logged hourly for all origins with stored data. Warning: this
@@ -46,8 +46,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.AvailableDiskSpace" units="MB"
     expires_after="2026-04-12">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Amount of free disk space for the storage directory. Logged at irregular
     intervals.
@@ -56,8 +56,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.AvailableDiskSpace2" units="MB"
     expires_after="2026-04-12">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Amount of free disk space for the storage directory. Logged when collecting
     usage information.
@@ -66,8 +66,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.DatabaseMigration{VersionUpgrades}"
     enum="BooleanSuccess" expires_after="2026-02-09">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the database migration was successful. Recorded after
     attempting to migrate the database.
@@ -79,8 +79,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.DatabaseSpecificError.{Statement}"
     enum="SqliteLoggedResultCode" expires_after="2025-12-07">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records error codes returned by SQLite for operations on the quota database.
     These are logged separately for each database operation to help isolate
@@ -117,8 +117,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.DaysSinceLastAccessed" units="days"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when the browsing context loads a quota bucket for use and updates
     the last_accessed field in the database.
@@ -129,8 +129,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Quota.DiskspaceShortage" units="MB" expires_after="2026-04-12">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Difference between acceptable lower limit of diskspace and actual free
     diskspace at beginning of an eviction round. Recorded after every eviction
@@ -140,8 +140,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.EvictedBucketAccessCount" units="units"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The number of times the evicted bucket was accessed. Logged when the bucket
     is evicted. Replaces Quota.EvictedOriginAccessCount when eviction was per
@@ -151,8 +151,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.EvictedBucketDaysSinceAccess" units="units"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The number of days since the evicted bucket was last accessed. Logged when
     the bucket is evicted. Replaces Quota.EvictedOriginDaysSinceAccess when
@@ -163,8 +163,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.EvictedBucketsPerHour" units="buckets"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Number of evicted buckets in an hour. Replaces Quota.EvictedOriginPerHour
     when eviction was per origin. Warning: this histogram was expired from
@@ -174,8 +174,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.EvictedBytesPerRound" units="MB"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Amount of usage used by evicted buckets in an eviction round. Prior to M94,
     evictions were based on per origin instead of per bucket. Warning: this
@@ -185,8 +185,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.EvictionRoundsPerHour" units="units"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Number of eviction rounds in an hour. Warning: this histogram was expired
     from 2020/10 to 2022/06 and from 2025/04 to 2025/06; data may be missing.
@@ -195,8 +195,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.GlobalTemporaryPoolSize" units="MB"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The size of the global temporary storage pool. Logged at irregular
     intervals. Warning: this histogram was expired from 2024/12 to 2025/06; data
@@ -206,8 +206,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.GlobalUsageOfTemporaryStorage" units="MB"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Global usage of temporary storage. Warning: this histogram was expired from
     2024/12 to 2025/06; data may be missing.
@@ -216,8 +216,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.NumberOfEvictedBucketsPerRound" units="units"
     expires_after="2025-04-27">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Number of evicted buckets per round. Warning: this histogram was expired
     from 2025/04 to 2025/06; data may be missing.
@@ -226,8 +226,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.OrphanBucketCount" units="areas"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of orphan (nonce-bound buckets which will never be
     loaded) on QuotaTemporaryStorageEvictor rounds. Starts recording one minute
@@ -240,8 +240,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.PercentDiskAvailable" units="%"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Percentage of the storage device that is free. Logged at irregular
     intervals. Warning: this histogram was expired from 2024/12 to 2025/06; data
@@ -251,8 +251,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.PercentDiskAvailable2" units="%"
     expires_after="2026-04-26">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Percentage of the storage device that is free. Logged when collecting usage
     information.
@@ -261,8 +261,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.PercentUsedByOrigin" units="%"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Percentage of an origin's quota that is being used by the origin. Logged at
     irregular intervals. Warning: this histogram was expired from 2024/12 to
@@ -272,8 +272,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.PercentUsedForTemporaryStorage2" units="%"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Percentage of the storage device that is being use for temporary storage.
     Logged when collecting usage information. Warning: this histogram was
@@ -283,8 +283,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.QuotaDatabaseDisabled"
     enum="QuotaDatabaseDisabledReason" expires_after="2025-12-07">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records at which step the QuotaDatabase failed to bootstrap. Warning: this
     histogram was expired from 2024/07 to 2025/06; data may be missing.
@@ -293,15 +293,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.QuotaDatabaseError" enum="SqliteLoggedResultCode"
     expires_after="2026-05-03">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>Errors reported by SQLite while using the quota database.</summary>
 </histogram>
 
 <histogram name="Quota.QuotaDatabaseReset" enum="QuotaDatabaseResetReason"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason the QuotaDatabase was reset to understand how frequently
     and why this happens. This will inform us on how we should implement data
@@ -310,8 +310,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Quota.QuotaForOrigin" units="MB" expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The quota value computed for an origin using temporary storage. Logged at
     irregular intervals. (In the process of writing new data, storage systems
@@ -325,8 +325,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.StaleBucketCount" units="areas"
     expires_after="2026-09-22">
-  <owner>arichiv@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of stale (400 days since last access or write and not
     persistent) storage buckets on QuotaTemporaryStorageEvictor rounds.
@@ -339,8 +339,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.TimeSpentToAEvictionRound" units="units"
     expires_after="2026-04-12">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Time spent to an eviction round. Warning: this histogram was expired from
     2018/08 to 2022/06 and from 2025/05 to 2025/06; data may be missing.
@@ -349,8 +349,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.TotalBucketCount" units="buckets"
     expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Total number of entries in the QuotaDatabase buckets table for a profile.
     Logged hourly. Warning: this histogram was expired from 2025/04 to 2025/06;
@@ -359,8 +359,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Quota.TotalDiskSpace" units="MB" expires_after="2026-05-24">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Total disk space for the storage directory. Logged at irregular intervals.
   </summary>
@@ -368,8 +368,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Quota.TotalDiskSpaceIsZero" enum="BooleanVolumeZero"
     expires_after="2026-04-05">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Whether base::SysInfo::AmountOfTotalDiskSpace() returned zero or a negative
     number to the quota system. Logged whenever something is pinging the system
@@ -378,8 +378,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Quota.UsageByOrigin" units="MB" expires_after="2025-12-07">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Disk space (in MB) currently used by an origin. Logged hourly.
   </summary>

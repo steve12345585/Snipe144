@@ -34,7 +34,7 @@ namespace {
 
 using ::google_apis::calendar::SingleCalendar;
 
-constexpr char kId1[] = "3edk4w2test@group.calendar.google.com";
+constexpr char kId1[] = "3edk4w2test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary1[] = "A-Team OOO";
 constexpr char kColorId1[] = "c7";
 bool kSelected1 = true;
@@ -46,61 +46,61 @@ constexpr char kColorId2[] = "c12";
 bool kSelected2 = true;
 bool kPrimary2 = true;
 
-constexpr char kId3[] = "9l9zh1z9test@group.calendar.google.com";
+constexpr char kId3[] = "9l9zh1z9test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary3[] = "Birthdays";
 constexpr char kColorId3[] = "c14";
 bool kSelected3 = true;
 bool kPrimary3 = false;
 
-constexpr char kId4[] = "zu35dc5test@group.calendar.google.com";
+constexpr char kId4[] = "zu35dc5test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary4[] = "NYC Food Pop Ups";
 constexpr char kColorId4[] = "c3";
 bool kSelected4 = true;
 bool kPrimary4 = false;
 
-constexpr char kId5[] = "o8dymp3test@group.calendar.google.com";
+constexpr char kId5[] = "o8dymp3test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary5[] = "Happy Hour Events";
 constexpr char kColorId5[] = "c5";
 bool kSelected5 = true;
 bool kPrimary5 = false;
 
-constexpr char kId6[] = "hf0yme7test@group.calendar.google.com";
+constexpr char kId6[] = "hf0yme7test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary6[] = "On-call Rotation";
 constexpr char kColorId6[] = "c12";
 bool kSelected6 = true;
 bool kPrimary6 = false;
 
-constexpr char kId7[] = "jc4eec9test@group.calendar.google.com";
+constexpr char kId7[] = "jc4eec9test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary7[] = "Running Club";
 constexpr char kColorId7[] = "c11";
 bool kSelected7 = true;
 bool kPrimary7 = false;
 
-constexpr char kId8[] = "yi2oxo6test@group.calendar.google.com";
+constexpr char kId8[] = "yi2oxo6test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary8[] = "Company holidays";
 constexpr char kColorId8[] = "c9";
 bool kSelected8 = true;
 bool kPrimary8 = false;
 
-constexpr char kId9[] = "ziy36m8test@group.calendar.google.com";
+constexpr char kId9[] = "ziy36m8test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary9[] = "Soccer Games";
 constexpr char kColorId9[] = "c10";
 bool kSelected9 = true;
 bool kPrimary9 = false;
 
-constexpr char kId10[] = "a34wrv5test@group.calendar.google.com";
+constexpr char kId10[] = "a34wrv5test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary10[] = "Writing Club";
 constexpr char kColorId10[] = "c1";
 bool kSelected10 = true;
 bool kPrimary10 = false;
 
-constexpr char kId11[] = "bx5mybotest@group.calendar.google.com";
+constexpr char kId11[] = "bx5mybotest@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary11[] = "Family";
 constexpr char kColorId11[] = "c5";
 bool kSelected11 = true;
 bool kPrimary11 = false;
 
-constexpr char kId12[] = "dfc67a8test@group.calendar.google.com";
+constexpr char kId12[] = "dfc67a8test@group.calendar.9oo91e.qjz9zk";
 constexpr char kSummary12[] = "Band Rehearsal";
 constexpr char kColorId12[] = "c7";
 bool kSelected12 = false;

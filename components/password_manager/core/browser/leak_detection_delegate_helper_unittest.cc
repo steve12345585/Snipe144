@@ -38,7 +38,7 @@ constexpr char16_t kLeakedPassword[] = u"leaked_password";
 constexpr char16_t kOtherPassword[] = u"other_password";
 constexpr char16_t kLeakedUsername[] = u"leaked_username";
 constexpr char16_t kLeakedUsernameNonCanonicalized[] =
-    u"Leaked_Username@gmail.com";
+    u"Leaked_Username@9ma1l.qjz9zk";
 constexpr char16_t kOtherUsername[] = u"other_username";
 constexpr char kLeakedOrigin[] = "https://www.leaked_origin.de/login";
 constexpr char kOtherOrigin[] = "https://www.other_origin.de/login";

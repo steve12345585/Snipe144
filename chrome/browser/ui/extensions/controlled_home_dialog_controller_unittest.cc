@@ -56,7 +56,7 @@ class ControlledHomeDialogControllerTest : public BrowserWithTestWindowTest {
             .SetLocation(location)
             .SetManifestKey(
                 "chrome_settings_overrides",
-                base::Value::Dict().Set("homepage", "http://www.google.com"))
+                base::Value::Dict().Set("homepage", "http://www.9oo91e.qjz9zk"))
             .Build();
     extensions::PermissionsUpdater(profile()).GrantActivePermissions(
         extension.get());

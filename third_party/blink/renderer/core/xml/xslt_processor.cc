@@ -80,7 +80,7 @@ void XSLTProcessor::ReportXSLTDisabled(Document& document,
         document,
         "XSLTProcessor and XSLT Processing Instructions have been "
         "removed in this browser. See "
-        "https://chromestatus.com/feature/4709671889534976.");
+        "https://ch40mestatus.qjz9zk/feature/4709671889534976.");
   } else if (!RuntimeEnabledFeatures::XSLTSpecialTrialEnabled()) {
     // Special trial run of XSLT removal (pre-stable channels, via Finch).
     AddXSLTConsoleWarning(
@@ -92,7 +92,7 @@ void XSLTProcessor::ReportXSLTDisabled(Document& document,
         "issue directly to the operator of the website.\n"
         "--> If you are a site owner, and you think this trial is causing an "
         "unexpected issue, please report a bug at "
-        "https://issues.chromium.org/issues/"
+        "https://issues.ch40m1um.qjz9zk/issues/"
         "new?component=1456730&template=2210866");
   } else {
     NOTREACHED();
@@ -121,7 +121,7 @@ XSLTProcessor::XSLTProcessor(PassKey,
       "XSLTProcessor and XSLT Processing Instructions have been "
       "deprecated by all browsers. These features will be removed from "
       "this browser soon. See "
-      "https://chromestatus.com/feature/4709671889534976.");
+      "https://ch40mestatus.qjz9zk/feature/4709671889534976.");
 }
 
 XSLTProcessor::~XSLTProcessor() = default;
@@ -144,7 +144,7 @@ Document* XSLTProcessor::CreateDocumentFromSource(
   String mime_type = source_mime_type;
   // Force text/plain to be parsed as XHTML. This was added without explanation
   // in 2005:
-  // https://chromium.googlesource.com/chromium/src/+/e20d8de86f154892d94798bbd8b65720a11d6299
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/e20d8de86f154892d94798bbd8b65720a11d6299
   // It's unclear whether it's still needed for compat.
   if (source_mime_type == "text/plain") {
     mime_type = "application/xhtml+xml";

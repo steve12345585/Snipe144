@@ -299,7 +299,7 @@ PrefetchContainer::~PrefetchContainer() {
   is_in_dtor_ = true;
 
   // Ideally, this method should be called just before dtor.
-  // https://chromium-review.googlesource.com/c/chromium/src/+/5657659/comments/0cfb14c0_3050963e
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5657659/comments/0cfb14c0_3050963e
   //
   // TODO(crbug.com/356314759): Do it.
   OnWillBeDestroyed();
@@ -1313,7 +1313,7 @@ void PrefetchContainer::OnDetectedCookiesChange(
 
   // There are cases that `prefetch_status_` is failure but this method is
   // called. For more details, see
-  // https://docs.google.com/document/d/1G48SaWbdOy1yNBT1wio2IHVuUtddF5VLFsT6BRSYPMI/edit?tab=t.hpkotaxo7tfh#heading=h.woaoy8erwx63
+  // https://docs.9oo91e.qjz9zk/document/d/1G48SaWbdOy1yNBT1wio2IHVuUtddF5VLFsT6BRSYPMI/edit?tab=t.hpkotaxo7tfh#heading=h.woaoy8erwx63
   //
   // To prevent crash, we don't call `SetPrefetchStatus()`.
   if (prefetch_status_ &&

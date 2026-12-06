@@ -123,9 +123,9 @@ enum class HasHarmfulAppsResultStatus {
   TIMEOUT = 1,
   FAILED = 2,
   // Failure occurred from SafetyNet API, see below for code definition
-  // https://developers.google.com/android/reference/com/google/android/gms/common/api/CommonStatusCodes
+  // https://developers.9oo91e.qjz9zk/android/reference/com/google/android/gms/common/api/CommonStatusCodes
   // or
-  // https://developers.google.com/android/reference/com/google/android/gms/safetynet/SafetyNetStatusCodes
+  // https://developers.9oo91e.qjz9zk/android/reference/com/google/android/gms/safetynet/SafetyNetStatusCodes
   API_FAILURE = 3,
   // Error occurred locally in Chrome
   LOCAL_FAILURE = 4,

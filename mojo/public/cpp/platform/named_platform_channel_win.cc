@@ -46,7 +46,7 @@ NamedPlatformChannel::GenerateRandomServerName() {
 std::wstring NamedPlatformChannel::GetPipeNameFromServerName(
     const NamedPlatformChannel::ServerName& server_name,
     bool is_local_pipe) {
-  // https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-createnamedpipea
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winbase/nf-winbase-createnamedpipea
   // "Windows 10, version 1709:  Pipes are only supported within an
   // app-container; ie, from one UWP process to another UWP process that's part
   // of the same app. Also, named pipes must use the syntax \\.\pipe\LOCAL\ for

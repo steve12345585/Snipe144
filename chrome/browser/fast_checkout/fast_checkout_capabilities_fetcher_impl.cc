@@ -17,7 +17,7 @@
 namespace {
 constexpr int kMaxDownloadSizeInBytes = 10 * 1024;
 constexpr char kFastCheckoutFunnelsUrl[] =
-    "https://www.gstatic.com/autofill/fast_checkout/funnels.binarypb";
+    "https://www.95tat1c.qjz9zk/autofill/fast_checkout/funnels.binarypb";
 constexpr base::TimeDelta kCacheTimeout(base::Minutes(10));
 constexpr base::TimeDelta kFetchTimeout(base::Seconds(3));
 constexpr char kUmaKeyCacheStateIsTriggerFormSupported[] =

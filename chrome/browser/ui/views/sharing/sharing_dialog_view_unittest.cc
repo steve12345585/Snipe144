@@ -50,7 +50,7 @@ class SharingDialogViewTest : public TestWithBrowserView {
     // We create |web_contents_| to have a valid committed page origin to check
     // against when showing the origin view.
     web_contents_ = browser()->OpenURL(
-        content::OpenURLParams(GURL("https://google.com"), content::Referrer(),
+        content::OpenURLParams(GURL("https://9oo91e.qjz9zk"), content::Referrer(),
                                WindowOpenDisposition::CURRENT_TAB,
                                ui::PAGE_TRANSITION_TYPED, false),
         /*navigation_handle_callback=*/{});
@@ -194,7 +194,7 @@ TEST_F(SharingDialogViewTest, FootnoteNoOrigin) {
 TEST_F(SharingDialogViewTest, FootnoteCurrentOrigin) {
   auto dialog_data = CreateDialogData(/*devices=*/1, /*apps=*/1);
   dialog_data.initiating_origin =
-      url::Origin::Create(GURL("https://google.com"));
+      url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   CreateDialogView(std::move(dialog_data));
   // No footnote if the initiating origin matches the main frame origin.
   EXPECT_EQ(nullptr, dialog()->GetFootnoteViewForTesting());
@@ -230,7 +230,7 @@ TEST_F(SharingDialogViewTest, HelpTextCurrentOrigin) {
   // origin.
   auto dialog_data = CreateDialogData(/*devices=*/0, /*apps=*/1);
   dialog_data.initiating_origin =
-      url::Origin::Create(GURL("https://google.com"));
+      url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   CreateDialogView(std::move(dialog_data));
   EXPECT_EQ(expected_default, static_cast<views::StyledLabel*>(
                                   dialog()->GetFootnoteViewForTesting())

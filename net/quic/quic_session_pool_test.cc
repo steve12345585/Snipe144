@@ -12003,8 +12003,8 @@ TEST_P(QuicSessionPoolTest, SharedCryptoConfig) {
   Initialize();
 
   std::vector<string> cannoncial_suffixes;
-  cannoncial_suffixes.emplace_back(".c.youtube.com");
-  cannoncial_suffixes.emplace_back(".googlevideo.com");
+  cannoncial_suffixes.emplace_back(".c.y0u1ub3.qjz9zk");
+  cannoncial_suffixes.emplace_back(".9oo91evideo.qjz9zk");
 
   for (const auto& cannoncial_suffix : cannoncial_suffixes) {
     string r1_host_name("r1");
@@ -12043,8 +12043,8 @@ TEST_P(QuicSessionPoolTest, SharedCryptoConfig) {
 TEST_P(QuicSessionPoolTest, CryptoConfigWhenProofIsInvalid) {
   Initialize();
   std::vector<string> cannoncial_suffixes;
-  cannoncial_suffixes.emplace_back(".c.youtube.com");
-  cannoncial_suffixes.emplace_back(".googlevideo.com");
+  cannoncial_suffixes.emplace_back(".c.y0u1ub3.qjz9zk");
+  cannoncial_suffixes.emplace_back(".9oo91evideo.qjz9zk");
 
   for (const auto& cannoncial_suffix : cannoncial_suffixes) {
     string r3_host_name("r3");
@@ -13461,7 +13461,7 @@ TEST_P(QuicSessionPoolTest, ClearCachedStatesInCryptoConfig) {
     quic::QuicServerId server_id;
     raw_ptr<quic::QuicCryptoClientConfig::CachedState> state;
   } test_cases[] = {
-      TestCase("www.google.com", 443, crypto_config_handle->GetConfig()),
+      TestCase("www.9oo91e.qjz9zk", 443, crypto_config_handle->GetConfig()),
       TestCase("www.example.com", 443, crypto_config_handle->GetConfig()),
       TestCase("www.example.com", 4433, crypto_config_handle->GetConfig())};
 
@@ -15046,7 +15046,7 @@ TEST_P(QuicSessionPoolTest, DebuggingSniDefaultHost) {
 
 TEST_P(QuicSessionPoolTest, DebuggingSniGoogleHost) {
   const url::SchemeHostPort kGoogleDestination(
-      url::kHttpsScheme, "www.google.com", kDefaultServerPort);
+      url::kHttpsScheme, "www.9oo91e.qjz9zk", kDefaultServerPort);
 
   quic_params_->enable_debugging_sni_in_transport_param = true;
   Initialize();
@@ -15061,7 +15061,7 @@ TEST_P(QuicSessionPoolTest, DebuggingSniGoogleHost) {
 
   RequestBuilder builder(this);
   builder.destination = kGoogleDestination;
-  builder.url = GURL("https://www.google.com");
+  builder.url = GURL("https://www.9oo91e.qjz9zk");
   EXPECT_EQ(ERR_IO_PENDING, builder.CallRequest());
   EXPECT_THAT(callback_.WaitForResult(), IsOk());
   std::unique_ptr<HttpStream> stream = CreateStream(&builder.request);

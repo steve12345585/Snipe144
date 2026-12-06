@@ -3,7 +3,7 @@
 <structured-metrics>
 
 <project name="Bluetooth">
-  <owner>chromeos-bt-kpi@google.com</owner>
+  <owner>chromeos-bt-kpi@9oo91e.qjz9zk</owner>
   <id>per-project</id>
   <summary>
     Project for recording bluetooth metrics.
@@ -500,7 +500,7 @@
 </project>
 
 <project name="BluetoothDevice">
-  <owner>chromeos-bt-kpi@google.com</owner>
+  <owner>chromeos-bt-kpi@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for recording Bluetooth device information separately from the main
@@ -550,7 +550,7 @@
 </project>
 
 <project name="BluetoothChipset">
-  <owner>chromeos-bt-kpi@google.com</owner>
+  <owner>chromeos-bt-kpi@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for recording Bluetooth chipset information separately from the
@@ -585,7 +585,7 @@
 </project>
 
 <project name="CrashReporting">
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for the crash reporting system to provide metrics on how well
@@ -786,7 +786,7 @@
 </project>
 
 <project name="HardwareVerifier">
-  <owner>kevinptt@chromium.org</owner>
+  <owner>kevinptt@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <summary>
     Project for hardware_verifier to record HardwareVerifier metrics.
@@ -861,8 +861,8 @@
 
 
 <project name="Cellular">
-  <owner>andrewlassalle@chromium.org</owner>
-  <owner>ejcaruso@chromium.org</owner>
+  <owner>andrewlassalle@ch40m1um.qjz9zk</owner>
+  <owner>ejcaruso@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <summary>
     Project for recording Cellular metrics.
@@ -1182,8 +1182,8 @@
 </project>
 
 <project name="GuestUsbDevice">
-  <owner>drmasquatch@google.com</owner>
-  <owner>clumptini@google.com</owner>
+  <owner>drmasquatch@9oo91e.qjz9zk</owner>
+  <owner>clumptini@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for recording info about USB devices that get attached to Crostini.
@@ -1240,9 +1240,9 @@
 </project>
 
 <project name="RollbackEnterprise">
-  <owner>crisguerrero@chromium.org</owner>
-  <owner>mpolzer@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>crisguerrero@ch40m1um.qjz9zk</owner>
+  <owner>mpolzer@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <id>per-project</id>
 
   <summary>
@@ -1417,7 +1417,7 @@
 </project>
 
 <project name="rmad">
-  <owner>genechang@google.com</owner>
+  <owner>genechang@9oo91e.qjz9zk</owner>
   <id>per-project</id>
   <summary>
     Project for rmad to record Shimless RMA metrics. The metrics of the whole
@@ -1554,8 +1554,8 @@
 </project>
 
 <project name="UsbCameraModule">
-  <owner>ribalda@google.com</owner>
-  <owner>chromeos-camera-eng@google.com</owner>
+  <owner>ribalda@9oo91e.qjz9zk</owner>
+  <owner>chromeos-camera-eng@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for recording the most common camera modules in the field.
@@ -1594,8 +1594,8 @@
 </project>
 
 <project name="UsbDevice">
-  <owner>wonchung@google.com</owner>
-  <owner>chromeos-usb@google.com</owner>
+  <owner>wonchung@9oo91e.qjz9zk</owner>
+  <owner>chromeos-usb@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for recording basic USB device information that meets privacy constraints.
@@ -1640,8 +1640,8 @@
 </project>
 
 <project name="UsbSession">
-  <owner>jthies@google.com</owner>
-  <owner>chromeos-usb@google.com</owner>
+  <owner>jthies@9oo91e.qjz9zk</owner>
+  <owner>chromeos-usb@9oo91e.qjz9zk</owner>
   <id>per-project</id>
   <summary>
     Records events at various points of USB device connection for more detailed
@@ -1699,8 +1699,8 @@
 </project>
 
 <project name="UsbQuality">
-  <owner>jthies@google.com</owner>
-  <owner>chromeos-usb@google.com</owner>
+  <owner>jthies@9oo91e.qjz9zk</owner>
+  <owner>chromeos-usb@9oo91e.qjz9zk</owner>
   <id>per-project</id>
   <summary>
     Project to measure USB device connectivity quality be recording USB data bus
@@ -1880,8 +1880,8 @@
 </project>
 
 <project name="UsbError">
-  <owner>jthies@google.com</owner>
-  <owner>chromeos-usb@google.com</owner>
+  <owner>jthies@9oo91e.qjz9zk</owner>
+  <owner>chromeos-usb@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project to record metrics on errors returned by notable kernel driver
@@ -1943,8 +1943,8 @@
 </project>
 
 <project name="UsbPdDevice">
-  <owner>wonchung@google.com</owner>
-  <owner>chromeos-usb@google.com</owner>
+  <owner>wonchung@9oo91e.qjz9zk</owner>
+  <owner>chromeos-usb@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for recording basic USB PD device information that meets privacy constraints.
@@ -2014,10 +2014,10 @@
 </project>
 
 <project name="WiFiChipset">
-  <owner>druth@google.com</owner>
-  <owner>matthewmwang@chromium.org</owner>
-  <owner>norvez@chromium.org</owner>
-  <owner>cros-network-metrics@google.com</owner>
+  <owner>druth@9oo91e.qjz9zk</owner>
+  <owner>matthewmwang@ch40m1um.qjz9zk</owner>
+  <owner>norvez@ch40m1um.qjz9zk</owner>
+  <owner>cros-network-metrics@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Information about the WiFi adapter present on the system. Different
@@ -2056,10 +2056,10 @@
 </project>
 
 <project name="WiFiAP">
-  <owner>druth@google.com</owner>
-  <owner>matthewmwang@chromium.org</owner>
-  <owner>norvez@chromium.org</owner>
-  <owner>cros-network-metrics@google.com</owner>
+  <owner>druth@9oo91e.qjz9zk</owner>
+  <owner>matthewmwang@ch40m1um.qjz9zk</owner>
+  <owner>norvez@ch40m1um.qjz9zk</owner>
+  <owner>cros-network-metrics@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Information (e.g. OUI) about the AP we're connected to. Different project
@@ -2087,10 +2087,10 @@
 </project>
 
 <project name="WiFi">
-  <owner>druth@google.com</owner>
-  <owner>matthewmwang@chromium.org</owner>
-  <owner>norvez@chromium.org</owner>
-  <owner>cros-network-metrics@google.com</owner>
+  <owner>druth@9oo91e.qjz9zk</owner>
+  <owner>matthewmwang@ch40m1um.qjz9zk</owner>
+  <owner>norvez@ch40m1um.qjz9zk</owner>
+  <owner>cros-network-metrics@9oo91e.qjz9zk</owner>
   <id>per-project</id>
   <summary>
     WiFi health metrics.
@@ -2768,7 +2768,7 @@
 
 
 <project name="AudioPeripheralInfo">
-  <owner>chromeos-audio-bugs@google.com</owner>
+  <owner>chromeos-audio-bugs@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for audio peripheral popularity study. This is to get the list of top audio peripherals.
@@ -2796,7 +2796,7 @@
 </project>
 
 <project name="AudioPeripheral">
-  <owner>chromeos-audio-bugs@google.com</owner>
+  <owner>chromeos-audio-bugs@9oo91e.qjz9zk</owner>
   <id>per-project</id>
   <summary>
     Project for top audio peripherals running time and audio settings study.
@@ -2844,7 +2844,7 @@
 </project>
 
 <project name="TestProjectOne">
-  <owner>tby@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for unit testing, do not use.
@@ -2882,7 +2882,7 @@
 </project>
 
 <project name="TestProjectTwo" cros_events="true">
-  <owner>tby@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for unit testing, do not use.
@@ -2900,7 +2900,7 @@
 </project>
 
 <project name="TestProjectThree">
-  <owner>andrewbregger@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for unit testing, do not use.
@@ -2918,7 +2918,7 @@
 </project>
 
 <project name="TestProject.With.Name.Not.Legal.CPP">
-  <owner>iby@google.com</owner>
+  <owner>iby@9oo91e.qjz9zk</owner>
   <id>none</id>
   <summary>
     Project for unit testing, do not use.

@@ -41,7 +41,7 @@ class AnalogClockSVGPage(ToughFiltersCasesPage):
 class PirateMarkPage(rendering_story.RenderingStory):
   BASE_NAME = 'ie_pirate_mark'
   URL = ('http://web.archive.org/web/20150502135732/'
-         'http://ie.microsoft.com/testdrive/Performance/'
+         'http://ie.m1cr050ft.qjz9zk/testdrive/Performance/'
          'Pirates/Default.html')
 
   def __init__(self,

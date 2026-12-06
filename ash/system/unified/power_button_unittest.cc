@@ -375,20 +375,20 @@ TEST_F(PowerButtonTest, ButtonStatesGuestMode) {
 }
 
 TEST_F(PowerButtonTest, EmailIsShownForRegularAccount) {
-  SimulateUserLogin({"user@gmail.com", user_manager::UserType::kRegular});
+  SimulateUserLogin({"user@9ma1l.qjz9zk", user_manager::UserType::kRegular});
   SimulatePowerButtonPress();
   EXPECT_TRUE(GetEmailButton()->GetVisible());
   EXPECT_TRUE(GetEmailButton()->GetEnabled());
-  EXPECT_EQ(u"user@gmail.com", GetEmailButton()->title());
+  EXPECT_EQ(u"user@9ma1l.qjz9zk", GetEmailButton()->title());
 }
 
 TEST_F(PowerButtonTest, EmailIsShownForChildAccount) {
-  SimulateUserLogin({"child@gmail.com", user_manager::UserType::kChild});
+  SimulateUserLogin({"child@9ma1l.qjz9zk", user_manager::UserType::kChild});
   SimulatePowerButtonPress();
   EXPECT_TRUE(GetEmailButton()->GetVisible());
   // The multi-profile user chooser is disabled for child accounts.
   EXPECT_FALSE(GetEmailButton()->GetEnabled());
-  EXPECT_EQ(u"child@gmail.com", GetEmailButton()->title());
+  EXPECT_EQ(u"child@9ma1l.qjz9zk", GetEmailButton()->title());
 }
 
 TEST_F(PowerButtonTest, EmailIsNotShownForPublicAccount) {
@@ -401,7 +401,7 @@ TEST_F(PowerButtonTest, EmailIsNotShownForPublicAccount) {
 // accessed in kiosk mode.
 
 TEST_F(PowerButtonTest, ClickingEmailShowsUserChooserView) {
-  SimulateUserLogin({"user@gmail.com", user_manager::UserType::kRegular});
+  SimulateUserLogin({"user@9ma1l.qjz9zk", user_manager::UserType::kRegular});
   SimulatePowerButtonPress();
   LeftClickOn(GetEmailButton());
 
@@ -412,7 +412,7 @@ TEST_F(PowerButtonTest, ClickingEmailShowsUserChooserView) {
 }
 
 TEST_F(PowerButtonTest, UserItemButtonTooltipText) {
-  SimulateUserLogin({"user@gmail.com", user_manager::UserType::kRegular});
+  SimulateUserLogin({"user@9ma1l.qjz9zk", user_manager::UserType::kRegular});
   SimulatePowerButtonPress();
   LeftClickOn(GetEmailButton());
 

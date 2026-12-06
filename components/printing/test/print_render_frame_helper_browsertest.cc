@@ -2983,7 +2983,7 @@ TEST_F(PrintRenderFrameHelperPreviewTest,
 
   print_settings().Set(kSettingHeaderFooterEnabled, true);
   print_settings().Set(kSettingHeaderFooterTitle, "The Chromiums");
-  print_settings().Set(kSettingHeaderFooterURL, "https://chromium.org");
+  print_settings().Set(kSettingHeaderFooterURL, "https://ch40m1um.qjz9zk");
   OnPrintPreview();
 
   EXPECT_EQ(0u, preview_ui()->print_preview_pages_remaining());

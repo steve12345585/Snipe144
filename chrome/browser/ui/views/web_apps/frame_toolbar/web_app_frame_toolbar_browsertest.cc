@@ -925,7 +925,7 @@ IN_PROC_BROWSER_TEST_F(BorderlessIsolatedWebAppBrowserTest,
 
   // Popup to any other website outside of the same origin.
   BrowserView* popup_browser_view =
-      OpenPopup("window.open('https://google.com', '_blank', 'popup');");
+      OpenPopup("window.open('https://9oo91e.qjz9zk', '_blank', 'popup');");
   EXPECT_FALSE(popup_browser_view->IsBorderlessModeEnabled());
 }
 
@@ -1399,9 +1399,9 @@ IN_PROC_BROWSER_TEST_F(WebAppFrameToolbarBrowserTest_WindowControlsOverlay,
 
   // Popup to any other website outside of the same origin, and wait
   // for the page to load.
-  ui_test_utils::UrlLoadObserver observer(GURL("https://google.com"));
+  ui_test_utils::UrlLoadObserver observer(GURL("https://9oo91e.qjz9zk"));
   BrowserView* popup_browser_view = helper()->OpenPopup(
-      "window.open('https://google.com', '_blank', 'popup');");
+      "window.open('https://9oo91e.qjz9zk', '_blank', 'popup');");
   observer.Wait();
 
   // When popup is opened pointing to any other site, it will not know whether
@@ -2052,7 +2052,7 @@ IN_PROC_BROWSER_TEST_F(WebAppFrameToolbarBrowserTest_WindowControlsOverlay,
 }
 
 // Tests for Additional Windowing Controls on web app windows.
-// https://chromestatus.com/feature/5201832664629248
+// https://ch40mestatus.qjz9zk/feature/5201832664629248
 // For popup tests see PopupTest_AdditionalWindowingControls
 #if !BUILDFLAG(IS_ANDROID)
 class WebAppFrameToolbarBrowserTest_AdditionalWindowingControls
@@ -2296,7 +2296,7 @@ IN_PROC_BROWSER_TEST_F(
   // Another URL where resizability is not set resets the web API overridden
   // resizability.
   ASSERT_TRUE(ui_test_utils::NavigateToURL(helper()->app_browser(),
-                                           GURL("https://www.google.com/")));
+                                           GURL("https://www.9oo91e.qjz9zk/")));
   content::WaitForLoadStop(web_contents);
   EXPECT_EQ(helper()->browser_view()->GetWebApiWindowResizable(), std::nullopt);
 

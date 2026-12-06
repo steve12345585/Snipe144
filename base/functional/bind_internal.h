@@ -118,7 +118,7 @@ class UnretainedWrapper {
   // We want the getter type to match the receiver parameter that it is passed
   // into, to minimize `raw_ptr<T>` <-> `T*` conversions. We also would like to
   // match `StorageType`, but sometimes we can't have both, as shown in
-  // https://docs.google.com/document/d/1dLM34aKqbNBfRdOYxxV_T-zQU4J5wjmXwIBJZr7JvZM/edit
+  // https://docs.9oo91e.qjz9zk/document/d/1dLM34aKqbNBfRdOYxxV_T-zQU4J5wjmXwIBJZr7JvZM/edit
   // When we can't have both, prefer the former, mostly because
   // `GetPtrType`=`raw_ptr<T>` would break if e.g. `UnretainedWrapper()` is
   // constructed using `char*`, but the receiver is of type `std::string&`.

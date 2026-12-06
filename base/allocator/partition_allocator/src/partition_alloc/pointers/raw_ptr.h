@@ -295,7 +295,7 @@ constexpr inline auto kTypeTraits = RawPtrTraits::kEmpty;
 
 // `raw_ptr<T>` is a non-owning smart pointer that has improved memory-safety
 // over raw pointers. See the documentation for details:
-// https://source.chromium.org/chromium/chromium/src/+/main:base/memory/raw_ptr.md
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:base/memory/raw_ptr.md
 //
 // raw_ptr<T> is marked as [[gsl::Pointer]] which allows the compiler to catch
 // some bugs where the raw_ptr holds a dangling pointer to a temporary object.
@@ -614,7 +614,7 @@ class PA_TRIVIAL_ABI PA_GSL_POINTER raw_ptr {
   //   expression.
   // - DO NOT use raw_ptr or T**/T*& multiple times within an expression.
   //
-  // https://chromium.googlesource.com/chromium/src/+/main/base/memory/raw_ptr.md#in_out-arguments-need-to-be-refactored
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/base/memory/raw_ptr.md#in_out-arguments-need-to-be-refactored
   class EphemeralRawAddr {
    public:
     EphemeralRawAddr(const EphemeralRawAddr&) = delete;
@@ -1132,7 +1132,7 @@ constexpr inline auto DanglingUntriaged = base::RawPtrTraits::kMayDangle;
 // dangle only occasionally on the CQ.
 //
 // These were found from CQ runs and analysed in this dashboard:
-// https://docs.google.com/spreadsheets/d/1k12PQOG4y1-UEV9xDfP1F8FSk4cVFywafEYHmzFubJ8/
+// https://docs.9oo91e.qjz9zk/spreadsheets/d/1k12PQOG4y1-UEV9xDfP1F8FSk4cVFywafEYHmzFubJ8/
 //
 // This is not meant to be added manually. You can ignore this flag.
 constexpr inline auto FlakyDanglingUntriaged = base::RawPtrTraits::kMayDangle;

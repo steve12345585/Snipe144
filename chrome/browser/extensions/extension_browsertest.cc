@@ -248,7 +248,7 @@ void ExtensionBrowserTest::SetUpCommandLine(base::CommandLine* command_line) {
     // ExtensionService and then the real profile with one, as we do when
     // running on chromeos.
     command_line->AppendSwitchASCII(ash::switches::kLoginUser,
-                                    "testuser@gmail.com");
+                                    "testuser@9ma1l.qjz9zk");
     command_line->AppendSwitchASCII(ash::switches::kLoginProfile, "user");
   }
 #endif

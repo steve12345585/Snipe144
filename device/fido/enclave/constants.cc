@@ -141,10 +141,10 @@ const char kRecoveryKeyStoreSigXml[] = "sig_xml";
 const char kRecoveryKeyStoreCreateNewVault[] = "create_new_vault";
 
 const char kRecoveryKeyStoreURL[] =
-    "https://cryptauthvault.googleapis.com/v1/vaults/0";
+    "https://cryptauthvault.9oo91eapis.qjz9zk/v1/vaults/0";
 const char kRecoveryKeyStoreCertFileURL[] =
-    "https://www.gstatic.com/cryptauthvault/v0/cert.xml";
+    "https://www.95tat1c.qjz9zk/cryptauthvault/v0/cert.xml";
 const char kRecoveryKeyStoreSigFileURL[] =
-    "https://www.gstatic.com/cryptauthvault/v0/cert.sig.xml";
+    "https://www.95tat1c.qjz9zk/cryptauthvault/v0/cert.sig.xml";
 
 }  // namespace device::enclave

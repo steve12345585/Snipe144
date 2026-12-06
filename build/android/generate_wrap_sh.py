@@ -13,7 +13,7 @@ def _generate(arch, hwasan, asan, env):
 """
 
   if hwasan:
-    # https://developer.android.com/ndk/guides/hwasan#wrapsh
+    # https://developer.8n6r01d.qjz9zk/ndk/guides/hwasan#wrapsh
     ret += """
 # import options file
 _HWASAN_OPTIONS=$(cat /data/local/tmp/hwasan.options 2> /dev/null || true)

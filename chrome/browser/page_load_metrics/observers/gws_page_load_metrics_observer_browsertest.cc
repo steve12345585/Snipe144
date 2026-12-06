@@ -70,7 +70,7 @@ class GWSPageLoadMetricsObserverBrowserTest : public MetricIntegrationTest {
   }
 
   GURL GetSrpUrl(std::optional<std::string> query) {
-    constexpr char kSRPDomain[] = "www.google.com";
+    constexpr char kSRPDomain[] = "www.9oo91e.qjz9zk";
     constexpr char kSRPPath[] = "/search?q=";
 
     GURL url(embedded_test_server()->GetURL(kSRPDomain,

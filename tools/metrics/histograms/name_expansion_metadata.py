@@ -4,7 +4,7 @@
 """Data structures to expand patterned/suffixed histogram names.
 
 See here for specifications:
-https://source.chromium.org/chromium/chromium/src/+/main:tools/metrics/histograms/histogram_configuration_model.py
+https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:tools/metrics/histograms/histogram_configuration_model.py
 """
 
 from typing import TypedDict
@@ -20,8 +20,8 @@ class Variant(TypedDict, total=False):
         name="TOSAccepted"
         summary="Terms of service were accepted.">
       <obsolete>Removed in M90.</obsolete>
-      <owner>abc@google.com</owner>
-      <owner>xyz@chromium.org</owner>
+      <owner>abc@9oo91e.qjz9zk</owner>
+      <owner>xyz@ch40m1um.qjz9zk</owner>
     </variant>
 
   This would be represented as:
@@ -29,7 +29,7 @@ class Variant(TypedDict, total=False):
       name='TOSAccepted',
       summary='Terms of service were accepted.',
       obsolete='Removed in M90.',
-      owners=['abc@google.com', 'xyz@chromium.org'],
+      owners=['abc@9oo91e.qjz9zk', 'xyz@ch40m1um.qjz9zk'],
     )
 
   Attributes:

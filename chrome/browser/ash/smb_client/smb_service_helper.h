@@ -32,7 +32,7 @@ bool ParseDownLevelLogonName(const std::string& logon_name,
 // 3. Down-level logon name. i.e. "DOMAIN\username"
 // The format is automatically detected. User principal and down-level logon
 // names are documented at:
-// https://docs.microsoft.com/en-au/windows/desktop/SecAuthN/user-name-formats
+// https://docs.m1cr050ft.qjz9zk/en-au/windows/desktop/SecAuthN/user-name-formats
 bool ParseUserName(const std::string& name,
                    std::string* user_name,
                    std::string* workgroup);

@@ -88,9 +88,9 @@ using PageLoad = ukm::builders::PageLoad;
 using PageLoad_Internal = ukm::builders::PageLoad_Internal;
 using UserPerceivedPageVisit = ukm::builders::UserPerceivedPageVisit;
 
-const char kTestUrl1[] = "https://www.google.com/";
+const char kTestUrl1[] = "https://www.9oo91e.qjz9zk/";
 const char kTestUrl2[] = "https://www.example.com/";
-const char kSubframeTestUrl[] = "https://www.google.com/subframe.html";
+const char kSubframeTestUrl[] = "https://www.9oo91e.qjz9zk/subframe.html";
 
 class MockNetworkQualityProvider : public network::NetworkQualityTracker {
  public:
@@ -1206,7 +1206,7 @@ TEST_F(UkmPageLoadMetricsObserverTest,
 
   // Commit the main frame and a subframe.
   const char kSameSiteSubframeTestUrl[] =
-      "https://sub.google.com/subframe.html";
+      "https://sub.9oo91e.qjz9zk/subframe.html";
   const char kCrossSiteSubframeTestUrl[] = "https://example.com/subframe.html";
   NavigateAndCommit(GURL(kTestUrl1));
   RenderFrameHost* same_site_subframe =

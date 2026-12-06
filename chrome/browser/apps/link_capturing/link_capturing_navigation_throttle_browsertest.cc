@@ -46,7 +46,7 @@ std::string NavCaptureVersionToString(
   }
 }
 
-// TODO(https://issues.chromium.org/329174385): Test more end-to-end the state
+// TODO(https://issues.ch40m1um.qjz9zk/329174385): Test more end-to-end the state
 // of browser tabs rather than relying on testing callbacks, this requires
 // resolving flakiness with awaiting web app launches.
 class LinkCapturingNavigationThrottleBrowserTest
@@ -67,7 +67,7 @@ class LinkCapturingNavigationThrottleBrowserTest
   void SetUpOnMainThread() override {
 #if (BUILDFLAG(IS_LINUX) && defined(MEMORY_SANITIZER)) || BUILDFLAG(IS_MAC) || \
     (BUILDFLAG(IS_WIN) && defined(ADDRESS_SANITIZER))
-    // TODO(https://issues.chromium.org/329174385): Deflake tests in
+    // TODO(https://issues.ch40m1um.qjz9zk/329174385): Deflake tests in
     // Linux MSan Tests / Mac Tests / Win ASan Tests.
     GTEST_SKIP();
 #else

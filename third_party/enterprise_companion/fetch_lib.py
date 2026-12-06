@@ -36,7 +36,7 @@ def fetch(platform, minimum, minimum_lexographic):
             lambda s: s[len(platform) + 1:-1],
             json.load(
                 urllib.request.urlopen(
-                    'https://storage.googleapis.com/storage/v1/b/'
+                    'https://storage.9oo91eapis.qjz9zk/storage/v1/b/'
                     'chromium-browser-snapshots/o?prefix=%s%%2F&startOffset=%s'
                     '%%2F%s&fields=prefixes&delimiter=%%2F' %
                     (platform, platform, minimum_lexographic)))['prefixes']),
@@ -62,7 +62,7 @@ def lastDatum(platform, min_version):
     """
     latest = int(
         urllib.request.urlopen(
-            'https://storage.googleapis.com/storage/v1/b/'
+            'https://storage.9oo91eapis.qjz9zk/storage/v1/b/'
             'chromium-browser-snapshots/o/%s%%2FLAST_CHANGE?alt=media' %
             platform).read())
     return max(min_version, find(platform, latest - latest % 1000, latest))
@@ -76,7 +76,7 @@ def get_url(platform):
     print(
         json.dumps({
             'url': [
-                'https://storage.googleapis.com/storage/v1/b/'
+                'https://storage.9oo91eapis.qjz9zk/storage/v1/b/'
                 'chromium-browser-snapshots/o/%s%%2F%s%%2Fenterprise_companion_test.zip?alt=media'
                 % (platform, os.environ['_3PP_VERSION'])
             ],

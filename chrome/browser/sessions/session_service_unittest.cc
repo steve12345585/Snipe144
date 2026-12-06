@@ -169,7 +169,7 @@ class SessionServiceTest : public BrowserWithTestWindowTest {
   bool CreateAndWriteSessionWithOneTab(bool pinned_state, bool write_always) {
     SessionID tab_id = SessionID::NewUnique();
     SerializedNavigationEntry nav1 =
-        ContentTestHelper::CreateNavigation("http://google.com", "abc");
+        ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
 
     helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
     UpdateNavigation(window_id, tab_id, nav1, true);
@@ -198,7 +198,7 @@ class SessionServiceTest : public BrowserWithTestWindowTest {
                                            SessionID tab2_id,
                                            SerializedNavigationEntry* nav1,
                                            SerializedNavigationEntry* nav2) {
-    *nav1 = ContentTestHelper::CreateNavigation("http://google.com", "abc");
+    *nav1 = ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
     *nav2 = ContentTestHelper::CreateNavigation("http://google2.com", "abcd");
 
     helper_.PrepareTabInWindow(window_id, tab1_id, 0, true);
@@ -238,7 +238,7 @@ TEST_F(SessionServiceTest, Basic) {
   ASSERT_NE(window_id, tab_id);
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntryTestHelper::SetOriginalRequestURL(
       GURL("http://original.request.com"), &nav1);
 
@@ -274,7 +274,7 @@ TEST_F(SessionServiceTest, PersistPostData) {
   ASSERT_NE(window_id, tab_id);
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntryTestHelper::SetHasPostData(true, &nav1);
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
@@ -292,7 +292,7 @@ TEST_F(SessionServiceTest, ClosingTabStaysClosed) {
   ASSERT_NE(tab_id, tab2_id);
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntry nav2 =
       ContentTestHelper::CreateNavigation("http://google2.com", "abcd");
 
@@ -324,7 +324,7 @@ TEST_F(SessionServiceTest, CloseSingleTabClosesWindowAndTab) {
   ASSERT_NE(window_id, tab_id);
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
   UpdateNavigation(window_id, tab_id, nav1, true);
@@ -348,7 +348,7 @@ TEST_F(SessionServiceTest, Pruning) {
   SessionID tab_id = SessionID::NewUnique();
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntry nav2 =
       ContentTestHelper::CreateNavigation("http://google2.com", "abcd");
 
@@ -438,7 +438,7 @@ TEST_F(SessionServiceTest, WindowWithNoTabsGetsPruned) {
   SessionID tab2_id = SessionID::NewUnique();
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
 
   helper_.PrepareTabInWindow(window_id, tab1_id, 0, true);
   UpdateNavigation(window_id, tab1_id, nav1, true);
@@ -472,7 +472,7 @@ TEST_F(SessionServiceTest, ClosingLastWindowDoesntCloseTabs) {
   ASSERT_NE(tab_id, tab2_id);
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntry nav2 =
       ContentTestHelper::CreateNavigation("http://google2.com", "abcd");
 
@@ -511,7 +511,7 @@ TEST_F(SessionServiceTest, ClosingSecondWindowClosesTabs) {
   ASSERT_NE(tab1_id, tab2_id);
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntry nav2 =
       ContentTestHelper::CreateNavigation("http://google2.com", "abcd");
 
@@ -578,7 +578,7 @@ TEST_F(SessionServiceTest, WindowCloseCommittedAfterNavigate) {
                              ui::mojom::WindowShowState::kNormal);
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntry nav2 =
       ContentTestHelper::CreateNavigation("http://google2.com", "abcd");
 
@@ -619,7 +619,7 @@ TEST_F(SessionServiceTest, RemoveUnusedRestoreWindowsTest) {
 
 // Tests pruning from the front.
 TEST_F(SessionServiceTest, PruneFromFront) {
-  const std::string base_url("http://google.com/");
+  const std::string base_url("http://9oo91e.qjz9zk/");
   SessionID tab_id = SessionID::NewUnique();
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
@@ -670,7 +670,7 @@ TEST_F(SessionServiceTest, PruneFromFront) {
 
 // Tests pruning from the middle.
 TEST_F(SessionServiceTest, PruneFromMiddle) {
-  const std::string base_url("http://google.com/");
+  const std::string base_url("http://9oo91e.qjz9zk/");
   SessionID tab_id = SessionID::NewUnique();
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
@@ -721,7 +721,7 @@ TEST_F(SessionServiceTest, PruneFromMiddle) {
 
 // Tests possible computations of available ranges.
 TEST_F(SessionServiceTest, AvailableRanges) {
-  const std::string base_url("http://google.com/");
+  const std::string base_url("http://9oo91e.qjz9zk/");
   SessionID tab_id = SessionID::NewUnique();
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
@@ -791,7 +791,7 @@ TEST_F(SessionServiceTest, AvailableRanges) {
 
 // Prunes from front so that we have no entries.
 TEST_F(SessionServiceTest, PruneToEmpty) {
-  const std::string base_url("http://google.com/");
+  const std::string base_url("http://9oo91e.qjz9zk/");
   SessionID tab_id = SessionID::NewUnique();
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
@@ -847,7 +847,7 @@ TEST_F(SessionServiceTest, PersistApplicationExtensionID) {
   std::string app_id("foo");
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
   UpdateNavigation(window_id, tab_id, nav1, true);
@@ -876,7 +876,7 @@ TEST_F(SessionServiceTest, PersistUserAgentOverrides) {
   client_hints_override.bitness = "8";
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntryTestHelper::SetIsOverridingUserAgent(true, &nav1);
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
@@ -906,7 +906,7 @@ TEST_F(SessionServiceTest, PersistExtraData) {
   constexpr char kSampleValue[] = "true";
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
   UpdateNavigation(window_id, tab_id, nav1, true);
@@ -933,7 +933,7 @@ TEST_F(SessionServiceTest, DontPersistDefault) {
   SessionID tab_id = SessionID::NewUnique();
   ASSERT_NE(window_id, tab_id);
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
   UpdateNavigation(window_id, tab_id, nav1, true);
   service()->SetWindowBounds(window_id, window_bounds,
@@ -954,7 +954,7 @@ TEST_F(SessionServiceTest, KeepPostDataWithoutPasswords) {
   std::string post_data = "data";
   std::unique_ptr<content::NavigationEntry> entry1 =
       content::NavigationEntry::Create();
-  entry1->SetURL(GURL("http://google.com"));
+  entry1->SetURL(GURL("http://9oo91e.qjz9zk"));
   entry1->SetTitle(u"title1");
   entry1->SetHasPostData(true);
   entry1->SetPostData(network::ResourceRequestBody::CreateFromCopyOfBytes(
@@ -967,7 +967,7 @@ TEST_F(SessionServiceTest, KeepPostDataWithoutPasswords) {
   // request.
   std::unique_ptr<content::NavigationEntry> entry2 =
       content::NavigationEntry::Create();
-  entry2->SetURL(GURL("http://google.com/nopost"));
+  entry2->SetURL(GURL("http://9oo91e.qjz9zk/nopost"));
   entry2->SetTitle(u"title2");
   entry2->SetHasPostData(false);
   SerializedNavigationEntry nav2 =
@@ -1006,7 +1006,7 @@ TEST_F(SessionServiceTest, RemovePostDataWithPasswords) {
   // Create a TabNavigation containing page_state and representing a POST
   // request with passwords.
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "title");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "title");
   SerializedNavigationEntryTestHelper::SetEncodedPageState(
       page_state.ToEncodedData(), &nav1);
   SerializedNavigationEntryTestHelper::SetHasPostData(true, &nav1);
@@ -1025,7 +1025,7 @@ TEST_F(SessionServiceTest, RemovePostDataWithPasswords) {
 }
 
 TEST_F(SessionServiceTest, ReplacePendingNavigation) {
-  const std::string base_url("http://google.com/");
+  const std::string base_url("http://9oo91e.qjz9zk/");
   SessionID tab_id = SessionID::NewUnique();
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
@@ -1055,7 +1055,7 @@ TEST_F(SessionServiceTest, ReplacePendingNavigation) {
 }
 
 TEST_F(SessionServiceTest, ReplacePendingNavigationAndPrune) {
-  const std::string base_url("http://google.com/");
+  const std::string base_url("http://9oo91e.qjz9zk/");
   SessionID tab_id = SessionID::NewUnique();
 
   helper_.PrepareTabInWindow(window_id, tab_id, 0, true);
@@ -1149,7 +1149,7 @@ TEST_F(SessionServiceTest, IgnoreBlockedUrls) {
   SessionID tab_id = SessionID::NewUnique();
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntry nav2 =
       ContentTestHelper::CreateNavigation(chrome::kChromeUIQuitURL, "quit");
   SerializedNavigationEntry nav3 = ContentTestHelper::CreateNavigation(

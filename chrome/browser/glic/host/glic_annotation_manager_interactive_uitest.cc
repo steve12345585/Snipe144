@@ -1580,7 +1580,7 @@ IN_PROC_BROWSER_TEST_P(GlicAnnotationManagerTestForPDF,
                       ExactTextSelector("Some text"),
                       mojom::ScrollToErrorReason::kNoMatchingDocument,
                       base::BindLambdaForTesting(
-                          [] { return GURL("https://www.google.com"); })));
+                          [] { return GURL("https://www.9oo91e.qjz9zk"); })));
 }
 
 INSTANTIATE_TEST_SUITE_P(

@@ -40,7 +40,7 @@ const char kTestNumber[] = "4234567890123456";  // Visa
 const char kTestUrl[] = "http://www.example.com/";
 const char kTestUrlWithParam[] =
     "http://www.example.com/en/payments?name=checkout";
-const char kOfferDetailsUrl[] = "http://pay.google.com";
+const char kOfferDetailsUrl[] = "http://pay.9oo91e.qjz9zk";
 
 }  // namespace
 // The anonymous namespace needs to end here because of `friend`ships between
@@ -174,7 +174,7 @@ TEST_F(AutofillOfferManagerTest, GetCardLinkedOffersMap_OnlyCardLinkedOffers) {
   AutofillOfferData offer1 = CreateCreditCardOfferForCard(
       card1, "5%", /*expired=*/false,
       /*merchant_origins=*/
-      {GURL("http://www.google.com"), GURL("http://www.youtube.com")});
+      {GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.y0u1ub3.qjz9zk")});
   AutofillOfferData offer2 = CreateCreditCardOfferForCard(
       card2, "10%", /*expired=*/false,
       /*merchant_origins=*/
@@ -199,17 +199,17 @@ TEST_F(AutofillOfferManagerTest, IsUrlEligible) {
   CreditCard card2 = CreateCreditCard(kTestGuid2, "4111111111111111", 101);
   payments_data_manager().AddAutofillOfferData(CreateCreditCardOfferForCard(
       card1, "5%", /*expired=*/false,
-      {GURL("http://www.google.com"), GURL("http://www.youtube.com")}));
+      {GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.y0u1ub3.qjz9zk")}));
   payments_data_manager().AddAutofillOfferData(CreateCreditCardOfferForCard(
-      card2, "10%", /*expired=*/false, {GURL("http://maps.google.com")}));
+      card2, "10%", /*expired=*/false, {GURL("http://maps.9oo91e.qjz9zk")}));
   autofill_offer_manager_->UpdateEligibleMerchantDomains();
 
   EXPECT_TRUE(
-      autofill_offer_manager_->IsUrlEligible(GURL("http://www.google.com")));
+      autofill_offer_manager_->IsUrlEligible(GURL("http://www.9oo91e.qjz9zk")));
   EXPECT_FALSE(
       autofill_offer_manager_->IsUrlEligible(GURL("http://www.example.com")));
   EXPECT_TRUE(
-      autofill_offer_manager_->IsUrlEligible(GURL("http://maps.google.com")));
+      autofill_offer_manager_->IsUrlEligible(GURL("http://maps.9oo91e.qjz9zk")));
 }
 
 // Verify no offer is returned given a mismatch URL.
@@ -217,7 +217,7 @@ TEST_F(AutofillOfferManagerTest, GetOfferForUrl_ReturnNothingWhenFindNoMatch) {
   CreditCard card1 = CreateCreditCard(kTestGuid, kTestNumber, 100);
   payments_data_manager().AddAutofillOfferData(CreateCreditCardOfferForCard(
       card1, "5%", /*expired=*/false,
-      {GURL("http://www.google.com"), GURL("http://www.youtube.com")}));
+      {GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.y0u1ub3.qjz9zk")}));
 
   const AutofillOfferData* result =
       autofill_offer_manager_->GetOfferForUrl(GURL("http://www.example.com"));
@@ -233,7 +233,7 @@ TEST_F(AutofillOfferManagerTest,
   AutofillOfferData offer1 = CreateCreditCardOfferForCard(
       card1, "5%", /*expired=*/false,
       /*merchant_origins=*/
-      {GURL("http://www.google.com"), GURL("http://www.youtube.com")});
+      {GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.y0u1ub3.qjz9zk")});
   AutofillOfferData offer2 = CreateCreditCardOfferForCard(
       card2, "10%", /*expired=*/false,
       /*merchant_origins=*/

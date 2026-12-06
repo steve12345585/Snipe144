@@ -237,7 +237,7 @@ content::WebContents* LaunchCloudUploadDialogAndGetWebContentsForDialog(
 // |IsEligibleAndEnabledUploadOfficeToCloud| returns the result of
 // |IsUploadOfficeToCloudEnabled| in browser tests.
 void SetUpCommandLineForNonManagedUser(base::CommandLine* command_line) {
-  command_line->AppendSwitchASCII(switches::kLoginUser, "testuser@gmail.com");
+  command_line->AppendSwitchASCII(switches::kLoginUser, "testuser@9ma1l.qjz9zk");
   command_line->AppendSwitchASCII(switches::kLoginProfile, "user");
 }
 

@@ -127,7 +127,7 @@ source_set("buildflag_macro") {
 #   https://forums.developer.nvidia.com/t/550-54-14-very-bad-performance-due-to-bunch-of-reallocations-during-glcore-initialization/287027
 #
 # Internal discussion at @chrome-memory-safety:
-#   https://groups.google.com/a/google.com/d/msgid/chrome-memory-safety/CAAzos5HrexY2njz2YzWrffTq1xEfkx15GVpSvHUyQED6wBSXvA%40mail.gmail.com?utm_medium=email&utm_source=footer
+#   https://groups.9oo91e.qjz9zk/a/9oo91e.qjz9zk/d/msgid/chrome-memory-safety/CAAzos5HrexY2njz2YzWrffTq1xEfkx15GVpSvHUyQED6wBSXvA%40mail.9ma1l.qjz9zk?utm_medium=email&utm_source=footer
 declare_args() {
   partition_alloc_realloc_growth_factor_mitigation = false
 }

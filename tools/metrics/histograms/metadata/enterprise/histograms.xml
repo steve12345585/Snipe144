@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Enterprise histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -238,8 +238,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.AccountStatusCheckResult"
     enum="EnterpriseAccountStatus" expires_after="2026-05-03">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when user enters their account on license packged device during
     enrollment process.
@@ -250,8 +250,8 @@ chromium-metrics-reviews@google.com.
     enum="EnterpriseAttributesTPMConsistencyType" expires_after="never">
 <!-- expires-never: Needed for health check. -->
 
-  <owner>igorcov@chromium.org</owner>
-  <owner>vsavu@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
   <summary>
     Consistency between TPM lock state and absence/presence of install
     attributes at boot.
@@ -261,9 +261,9 @@ chromium-metrics-reviews@google.com.
 <histogram name="Enterprise.AutoEnrollmentControllerTimeout"
     enum="EnterpriseAutoEnrollmentControllerTimeoutReport"
     expires_after="2026-07-12">
-  <owner>vsavu@google.com</owner>
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Count the number of timeouts and successes for AutoEnrollmentController.
   </summary>
@@ -271,8 +271,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.AutoEnrollmentPrivateSetMembershipSuccessTime"
     units="ms" expires_after="2026-04-06">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Duration of the private set membership request to determine enrollment state
     of the device. Only recorded if it finished successfully.
@@ -285,9 +285,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.AutoEnrollmentPsmDmServerRequestStatus{EnterpriseAutoEnrollmentType}"
     enum="EnterpriseDeviceManagementStatus" expires_after="2026-04-06">
-  <owner>sergiyb@chromium.org</owner>
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Device management server request status for auto-enrollment PSM requests.
     {EnterpriseAutoEnrollmentType}
@@ -304,9 +304,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.AutoEnrollmentPsmRequestNetworkErrorCode{EnterpriseAutoEnrollmentType}"
     enum="NetErrorCodes" expires_after="2026-04-06">
-  <owner>sergiyb@chromium.org</owner>
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Network error code (if applicable) for auto-enrollment PSM requests.
     {EnterpriseAutoEnrollmentType}
@@ -323,9 +323,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.AutoEnrollmentPsmResult{EnterpriseAutoEnrollmentType}"
     enum="PsmResult" expires_after="2026-03-09">
-  <owner>sergiyb@chromium.org</owner>
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     All possible PSM protocol results after it has executed successfully or
     terminated due to an error or timeout. This request is used to determine the
@@ -342,8 +342,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Boca.Spotlight.Crd.Result"
     enum="EnterpriseCrdSessionResultCode" expires_after="2026-04-25">
-  <owner>caott@google.com</owner>
-  <owner>cros-edu-eng@google.com</owner>
+  <owner>caott@9oo91e.qjz9zk</owner>
+  <owner>cros-edu-eng@9oo91e.qjz9zk</owner>
   <summary>
     Reports success/failure when a spotlight session in Boca app is attempted.
   </summary>
@@ -351,8 +351,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.BrowserSigninIOS.SignedOutByPolicy"
     enum="BooleanHit" expires_after="2023-06-30">
-  <owner>gujen@google.com</owner>
-  <owner>goanuj@google.com</owner>
+  <owner>gujen@9oo91e.qjz9zk</owner>
+  <owner>goanuj@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a signed-in user is automatically signed out of the browser
     due to the BrowserSignin policy being set to 0 (sign-in disabled) by their
@@ -365,8 +365,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.BrowserSigninIOS.SignInInterruptedByPolicy"
     enum="BooleanHit" expires_after="2023-06-30">
-  <owner>gujen@google.com</owner>
-  <owner>goanuj@google.com</owner>
+  <owner>gujen@9oo91e.qjz9zk</owner>
+  <owner>goanuj@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a user is in the process of signing in to the browser, but is
     interrupted due to the BrowserSignin policy being set to 0 (sign-in
@@ -379,8 +379,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CBCMPolicyInvalidations"
     enum="EnterprisePolicyInvalidations" expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>cbe-eng@google.com</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>cbe-eng@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting CBCM policy invalidations received with and without
     payloads. Invalidations indicate that a policy has been updated and should
@@ -391,8 +391,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CBCMPolicyRefresh" enum="EnterprisePolicyRefresh"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>cbe-eng@google.com</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>cbe-eng@9oo91e.qjz9zk</owner>
   <summary>
     Events measuring effectiveness of refreshing CBCM policy when invalidations
     are received from a service. For each refresh, indicates whether the policy
@@ -402,7 +402,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CBCMRealTimeReportEnqueue"
     enum="EnterpriseCloudReportingStatusCode" expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/enterprise/reporting/OWNERS</owner>
   <summary>
     Recorded when real time report enter the queue. It indicates whether the
@@ -412,9 +412,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CBCMRemoteCommand.Executed"
     enum="RemoteCommandExecutionStatus" expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
-  <owner>cbe-eng@google.com</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>cbe-eng@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting status of executed CBCM remote commands. The metric
     includes only signed CBCM remote commands. Reports a final status of
@@ -424,9 +424,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CBCMRemoteCommand.Received"
     enum="RemoteCommandReceivedStatus" expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
-  <owner>cbe-eng@google.com</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>cbe-eng@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting received CBCM remote commands. The metric includes
     signed CBCM remote commands, both valid and invalid. Valid remote command is
@@ -437,9 +437,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CBCMRemoteCommandInvalidations"
     enum="EnterprisePolicyInvalidations" expires_after="2026-05-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
-  <owner>cbe-eng@google.com</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>cbe-eng@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting CBCM remote commands invalidations received with and
     without payloads. Invalidations indicate that there is a remote command to
@@ -450,8 +450,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CertificateStore.LevelDB.InitStatus.{Retry}"
     units="code" expires_after="2026-04-12">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the initialization status returned after initializing {Retry} a
     LevelDB database instance used by the managed client certificates store.
@@ -465,8 +465,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.ClientCertificate.{Level}.CreateCertificate.Success.HasCert"
     enum="BooleanSuccess" expires_after="2026-05-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures whether the HTTP response body for the {Level} certificate creation
     request had a certificate or not.
@@ -476,8 +476,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ClientCertificate.{Level}.CreatePrivateKey.Source"
     enum="CertificatePrivateKeySource" expires_after="2026-04-12">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the source of a private key creation after it was created (e.g.
     TPM-backed or not) as part of the client certificate provisioning flow for a
@@ -488,8 +488,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ClientCertificate.{Level}.Provisioning.Error"
     enum="CertificateProvisioningError" expires_after="2026-05-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures a terminal error that occured when trying to provision a client
     certificate for a {Level}.
@@ -499,8 +499,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ClientCertificate.{Level}.Provisioning.Store.Error"
     enum="CertificateStoreError" expires_after="2026-05-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures a terminal store error that occured when trying to provision a
     client certificate for a {Level}.
@@ -511,8 +511,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.ClientCertificate.{Level}.Provisioning.{ProvisioningScenario}.Outcome"
     enum="BooleanSuccess" expires_after="2026-04-12">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures whether the {ProvisioningScenario} provisioning scenario was
     successful or not for {Level} level client certificates.
@@ -524,8 +524,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.ClientCertificate.{Level}.Provisioning.{ProvisioningScenario}.{ProvisioningOutcome}.Latency"
     units="ms" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures how long a {ProvisioningOutcome} {ProvisioningScenario}
     provisioning scenario took for {Level} level client certificates.
@@ -538,8 +538,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.ClientCertificate.{Level}.{UploadScenario}.ClientError"
     enum="CertificateUploadClientError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures a client error that occured when trying to upload a {Level}'s
     public key for {UploadScenario}.
@@ -551,8 +551,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.ClientCertificate.{Level}.{UploadScenario}.UploadCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-03-15">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the HTTP response code for the upload of a {Level}'s public key for
     {UploadScenario}.
@@ -564,8 +564,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Enterprise.ClientCertificates.ClankKeySecurityLevel"
     enum="ClankClientCertificatesBrowserKeySecurityLevel"
     expires_after="2026-02-10">
-  <owner>eliashomsi@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>eliashomsi@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the security level of a private key created for client certificate
     provisioning on Android. This indicates if the key is software-backed,
@@ -575,7 +575,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CloudExtensionRequestUpdated"
     enum="EnterpriseCloudExtensionRequestListUpdate" expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/enterprise/reporting/OWNERS</owner>
   <summary>
     Recorded when cloud extension request pending list is updated. Note that
@@ -586,8 +586,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CloudManagement.PolicyFetchingTime" units="ms"
     expires_after="2026-12-01">
-  <owner>ftirelo@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>ftirelo@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time for fetching cloud policies, measured from the moment the
     request object is created until the client receives the policy payload.
@@ -597,8 +597,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Enterprise.CloudManagementEnrollmentTokenLocation.Mac"
     enum="EnterpriseCloudManagementEnrollmentTokenLocationMac"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>igorruvinov@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
   <summary>
     Records the enrollment token location when the token is loaded.
   </summary>
@@ -606,8 +606,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CloudReportingBasicRequestSize" units="KB"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     The proto size of the basic Chrome browser cloud management reporting
     request. When a report is separated into multiple requests, all of them
@@ -617,8 +617,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CloudReportingRequestCount" units="requests"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     The number of request for one Chrome browser cloud management report. A
     report is separated into multiple requests when it's too large.
@@ -627,8 +627,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CloudReportingRequestSize" units="KB"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     The proto size of each Chrome browser cloud management reporting request. It
     includes the requests which are more than 5MB and discarded.
@@ -637,8 +637,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CloudReportingResponse"
     enum="EnterpriseCloudReportingResponse" expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     The upload result for each cloud reporting request. Note that there may be
     multiple requests per report. Also, one request may creates multiple data
@@ -650,7 +650,7 @@ chromium-metrics-reviews@google.com.
     enum="ReportSchedulerReportTrigger" expires_after="never">
 <!-- expires-never: this provides a generally useful signal regarding enterprise report uploads. -->
 
-  <owner>grt@chromium.org</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/enterprise/reporting/OWNERS</owner>
   <summary>
     The trigger detected by the ReportScheduler responsible that led to an
@@ -660,8 +660,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.CwsPromotionBannerEvent"
     enum="CwsPromotionBannerEvent" expires_after="2026-02-09">
-  <owner>szpotekagata@google.com</owner>
-  <owner>austinzzr@chromium.org</owner>
+  <owner>szpotekagata@9oo91e.qjz9zk</owner>
+  <owner>austinzzr@ch40m1um.qjz9zk</owner>
   <summary>
     It will be recorded when promotion banner is displayed or clicked on Chrome
     Web Store.
@@ -670,8 +670,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DataProtection.URLVerdictSource"
     enum="DataProtectionURLVerdictSource" expires_after="2026-05-17">
-  <owner>alshawwa@chromium.org</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>alshawwa@ch40m1um.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records where the realtime url lookup verdict is read from in the data
     protection navigation observer. It is logged once per navigation.
@@ -680,8 +680,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DataProtection.VerdictCacheEvent"
     enum="DataProtectionVerdictCacheEvent" expires_after="2026-09-23">
-  <owner>alshawwa@chromium.org</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>alshawwa@ch40m1um.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records where the realtime url lookup verdict was read from a scan request
     or the local cache.
@@ -690,15 +690,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceLocalAccountCount" units="accounts"
     expires_after="M130">
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>Logs the number of device local accounts on the device.</summary>
 </histogram>
 
 <histogram name="Enterprise.DeviceLocalAccountPolicyInvalidations2"
     enum="EnterprisePolicyInvalidations" expires_after="2026-04-19">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting device local account policy invalidations received with
     and without payloads. Invalidations indicate that a policy has been updated
@@ -712,8 +712,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceLocalAccountPolicyRefresh3"
     enum="EnterprisePolicyRefresh" expires_after="2026-04-12">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events measuring effectiveness of refreshing device local account policy
     when invalidations are received from a service. For each refresh, indicates
@@ -727,8 +727,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DevicePolicyDeviceIdValidity2.{EnrollmentType}"
     enum="EnterprisePolicyDeviceIdValidity" expires_after="2026-07-09">
-  <owner>igorcov@chromium.org</owner>
-  <owner>emaxx@chromium.org</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>emaxx@ch40m1um.qjz9zk</owner>
   <summary>
     On ChromeOS, the result of the device ID validation in the device policy
     blob compared to the device ID from install attributes. Emitted every time
@@ -746,8 +746,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DevicePolicyInvalidations2"
     enum="EnterprisePolicyInvalidations" expires_after="2026-04-26">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting device policy invalidations received with and without
     payloads. Invalidations indicate that a policy has been updated and should
@@ -762,8 +762,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DevicePolicyRefresh3"
     enum="EnterprisePolicyRefresh" expires_after="2026-04-12">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events measuring effectiveness of refreshing device policy when
     invalidations are received from a service. For each refresh, indicates
@@ -777,16 +777,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceRemoteCommand.Crd.Result"
     enum="EnterpriseCrdSessionResultCode" expires_after="2026-05-10">
-  <owner>macinashutosh@google.com</owner>
-  <owner>chromeos-commercial-crd@google.com</owner>
+  <owner>macinashutosh@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-crd@9oo91e.qjz9zk</owner>
   <summary>Reports success/failure when a session is attempted.</summary>
 </histogram>
 
 <histogram
     name="Enterprise.DeviceRemoteCommand.Crd.{Enterprise_CrdSessionType}.{Enterprise_UserSessionType}.Result"
     enum="EnterpriseCrdSessionResultCode" expires_after="2026-01-04">
-  <owner>macinashutosh@google.com</owner>
-  <owner>chromeos-commercial-crd@google.com</owner>
+  <owner>macinashutosh@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-crd@9oo91e.qjz9zk</owner>
   <summary>
     Reports success/failure when a session is attempted for the
     {Enterprise_CrdSessionType} and {Enterprise_UserSessionType}
@@ -799,8 +799,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.DeviceRemoteCommand.Executed{Enterprise_RemoteCommandType}"
     enum="RemoteCommandExecutionStatus" expires_after="2026-11-01">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting status of executed device remote commands. The metric
     includes only signed device remote commands. Reports a final status of
@@ -815,8 +815,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceRemoteCommand.FetchSupportPacket.Failure"
     enum="EnterpriseFetchSupportPacketFailureType" expires_after="2025-11-01">
-  <owner>iremuguz@google.com</owner>
-  <owner>chromeos-commercial-supportability@google.com</owner>
+  <owner>iremuguz@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-supportability@9oo91e.qjz9zk</owner>
   <summary>
     Reports the failure reason of the FETCH_SUPPORT_PACKET remote command. It
     will be recorded by DeviceCommandFetchSupportPacketJob class when the
@@ -829,8 +829,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceRemoteCommand.Received"
     enum="RemoteCommandReceivedStatus" expires_after="2026-11-01">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting received device remote commands. The metric includes
     signed device remote commands, both valid and invalid. Valid remote command
@@ -841,8 +841,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceRemoteCommandInvalidations"
     enum="EnterprisePolicyInvalidations" expires_after="2026-11-01">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting device remote commands invalidations received with and
     without payloads. Invalidations indicate that there is a remote command to
@@ -858,9 +858,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSettings.MissingPolicyMitigated"
     enum="BooleanSuccess" expires_after="2025-12-01">
-  <owner>rbock@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
-  <owner>managed-devices@google.com</owner>
+  <owner>rbock@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
+  <owner>managed-devices@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time policy file is missing or corrupted on Chrome OS. Should
     be compared to Enterprise.DeviceSettings.UpdatedStatus as happens only if
@@ -873,9 +873,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSettings.UpdatedStatus"
     enum="DeviceSettingsStatus" expires_after="M141">
-  <owner>rbock@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
-  <owner>managed-devices@google.com</owner>
+  <owner>rbock@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
+  <owner>managed-devices@9oo91e.qjz9zk</owner>
   <summary>
     Deprecated. Use Enterprise.DeviceSettings.UpdatedStatus2 instead. Recorded
     every time as DeviceSettingsProvider updates its current state. Used to
@@ -885,9 +885,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSettings.UpdatedStatus2"
     enum="DeviceSettingsStatus2" expires_after="2026-04-05">
-  <owner>rbock@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
-  <owner>managed-devices@google.com</owner>
+  <owner>rbock@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
+  <owner>managed-devices@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time as DeviceSettingsProvider updates its current state.
     Compared to Enterprise.DeviceSettings.UpdatedStatus contains the information
@@ -898,8 +898,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.Collection.CrowdStrike.Error"
     enum="DeviceSignalsParsingError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures an error that occurred while trying to get signals from the
     CrowdStrike agent.
@@ -908,8 +908,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.Collection.CrowdStrike.FromDataFile"
     enum="Boolean" expires_after="2026-04-12">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures whether the CrowdStrike identifiers were captured from the data
     file or not.
@@ -919,8 +919,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.DeviceSignals.Collection.Failure.{Signal}.{ErrorType}Error"
     enum="DeviceSignalsSignalCollectionError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actual error whenever a {Signal} signal collection request
     failed with a {ErrorType} error.
@@ -934,8 +934,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.Collection.Request.{Signal}.Items"
     units="items" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the number of items as part of the {Signal} signal collection
     response. Recorded when the collection request was received. This histogram
@@ -949,8 +949,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.Collection.SignalsCount"
     units="signals" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the number of signals requested to be collected in one request.
   </summary>
@@ -958,8 +958,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.Collection.Success.{Signal}.Items"
     units="items" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the number of items collected in a {Signal} signal collection
     response. Recorded only when the collection request was successful and the
@@ -971,8 +971,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.DeviceSignals.Collection.{Outcome}.{Signal}.Latency"
     units="ms" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the signal collection latency for the {Signal} signal. Recorded
     only when the collection {Outcome}.
@@ -986,8 +986,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.Collection.{Signal}.Delta"
     units="items" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the number of delta between requested and returned items as part of
     the {Signal} signal collection response. Recorded when the collection
@@ -1001,8 +1001,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.Collection.{Variant}"
     enum="DeviceSignalsSignalName" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded whenever a device signal collection request {Variant} for a
     particular signal.
@@ -1016,8 +1016,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.HarmfulApps.Count" units="count"
     expires_after="2026-10-01">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the number of potentialy harmful apps when SafetyNet correctly
     collect this information.
@@ -1026,8 +1026,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.HarmfulApps.Result"
     enum="DeviceSignalsHarmfulAppsStatus" expires_after="2026-10-01">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the success status of SafetyNet API when collecting potentially
     harmful apps.
@@ -1037,8 +1037,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.DeviceSignals.SystemSignalsService.Disconnect.ItemsCount"
     units="items" expires_after="2026-10-07">
-  <owner>hmare@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the number of pending request that were remaining during a system
     signals service disconnect.
@@ -1048,8 +1048,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.DeviceSignals.SystemSignalsService.MissingPendingCallback"
     enum="Boolean" expires_after="2026-10-07">
-  <owner>hmare@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures when the system signals service is running in another process.
   </summary>
@@ -1057,8 +1057,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceSignals.UserPermission"
     enum="DeviceSignalsUserPermission" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded whenever a permission evaluation has been assessed for a particular
     user for whom device signals were requested.
@@ -1067,8 +1067,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Attestation.Funnel"
     enum="DTAttestationFunnelStep" expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Various steps recorded when a device goes through the device trust connector
     attestation flow with a partner website.
@@ -1077,8 +1077,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Attestation.ResponseLatency.{Variant}"
     units="ms" expires_after="2026-04-12">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Latency of a {Variant} attestation step in the overarching Device Trust
     connector's attestation flow. This measures the amount of time required to
@@ -1093,8 +1093,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Attestation.Result"
     enum="DTAttestationResult" expires_after="2026-04-12">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Result of the attestation step in the overarching Device Trust connector's
     attestation flow. Logged whenever the attestation step finishes, success or
@@ -1104,9 +1104,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.EnrollmentStatus"
     enum="DTEnrollmentStatus" expires_after="2026-02-10">
-  <owner>lmasopust@google.com</owner>
-  <owner>rodmartin@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>lmasopust@9oo91e.qjz9zk</owner>
+  <owner>rodmartin@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a device starts the device trust attestation flow with a
     partner website. This captures the enrollment status of the device where the
@@ -1116,8 +1116,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Handshake.Result"
     enum="DTHandshakeResult" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a Device Trust handshake was completed between the browser and
     a server. This captures either the success or specific failure of the
@@ -1127,8 +1127,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Inline.Attestation.PolicyLevel"
     enum="DTAttestationPolicyLevel" expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Policy levels enabled for the Device Trust connector during the DTC inline
     flow process. The inline flow can occur during a user navigation, and the
@@ -1139,8 +1139,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Key.LoadPersistedKeyResult"
     enum="DTLoadPersistedKeyResult" expires_after="2026-02-10">
-  <owner>seblalancette@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a key loading attempt was made with an enum value representing
     either a successful attempt, or different possible errors.
@@ -1149,8 +1149,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Key.Signing.Latency.{Variant}"
     units="ms" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded every time a Device Trust {Variant} key is successfully used to
     sign a payload. Measures the signing latency in milliseconds.
@@ -1164,8 +1164,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Key.TrustLevel" enum="DTKeyTrustLevel"
     expires_after="2026-04-12">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded every time a Device Trust signing key is successfully loaded from
     persistence. This captures what trust level this key has, which in turn
@@ -1175,8 +1175,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Key.Type" enum="DTKeyType"
     expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded every time a Device Trust signing key is successfully loaded from
     persistence. This captures what algorithm this key was generated with.
@@ -1185,8 +1185,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Key.{Variant}Result"
     enum="DTKeyRotationResult" expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded every time the browser attempted to {Variant} a Device Trust
     signing key. This captures the result from this process.
@@ -1199,8 +1199,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.KeyRotationCommand.Error"
     enum="DTKeyRotationCommandError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the browser received a failed response when triggering a
     Device Trust key rotation command. The browser will then attempt to
@@ -1210,8 +1210,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.KeyRotationCommand.Error.Hresult"
     enum="Hresult" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the browser failed to trigger a Device Trust key rotation
     command through the updater for an unknown reason. This will capture the
@@ -1221,8 +1221,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.KeyRotationCommand.ExitCode"
     units="exit_code" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the browser received a failed response when triggering a
     Device Trust key rotation command. The browser will then attempt to
@@ -1233,9 +1233,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.DeviceTrust.Mac.KeychainOSStatus.{KeyType}.{Operation}"
     enum="MacSecurityFrameworkOSStatus" expires_after="2026-04-26">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>hmare@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a failed OSStatus code is returned from a Keychain Services
     API for the {KeyType} keypair during a {Operation} operation.
@@ -1256,8 +1256,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Mac.SecureEnclaveOperation.{KeyType}"
     enum="DTSecureEnclaveOperationStatus" expires_after="2026-04-26">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when a device attempts to issue an API that interacts with the
     Secure Enclave signing key in the {KeyType} key storage.
@@ -1270,8 +1270,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.ManagementService.Error"
     enum="DTManagementServiceError" expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Captures any terminal failures that occur in the Device Trust management
     service binary during the execution of a command (e.g. key rotation).
@@ -1280,9 +1280,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Origin" enum="DTOrigin"
     expires_after="2026-02-10">
-  <owner>lmasopust@google.com</owner>
-  <owner>rodmartin@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>lmasopust@9oo91e.qjz9zk</owner>
+  <owner>rodmartin@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a device starts the device trust attestation flow with a
     partner website. This captures if the attestation flow was triggered inside
@@ -1292,8 +1292,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.Persistence.{Operation}.Error"
     enum="DTKeyPersistenceError" expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Captures any terminal failures that occur during the process of creating,
     storing, and loading a Device Trust signing key pair during a key rotation.
@@ -1314,8 +1314,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.PublicKeyUpload.URLLoaderNetError"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Net error recorded when a public key upload request failed to leave the
     client.
@@ -1324,8 +1324,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.RotateSigningKey.Tries" units="tries"
     expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when a device attempts to rotate its device trust signing key.
     Chrome will retry a fixed number of times until the operation either
@@ -1335,8 +1335,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.RotateSigningKey.{Nonce}.Status"
     enum="DeviceTrustKeyRotationStatus" expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when a device attempts to rotate its device trust signing key.
     {Nonce}
@@ -1352,8 +1352,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.RotateSigningKey.{Nonce}.UploadCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     HTTP status code of the key upload request recorded when a device attempts
     to rotate its device trust signing key. {Nonce}
@@ -1369,8 +1369,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.SignalsDecorator.Latency.{Variant}"
     units="ms" expires_after="2026-04-12">
-  <owner>hmare@google.com</owner>
-  <owner>seblalancette@chromium.org</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
   <summary>
     Latency recorded when the {Variant} decorator(s) finish collecting their
     signals. Captures the amount of time required to collect the signals under
@@ -1389,8 +1389,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.SyncSigningKey.ClientError"
     enum="DTSynchronizationError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures any client-side errors that caused a key synchronization flow to
     fail.
@@ -1399,8 +1399,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DeviceTrust.SyncSigningKey.UploadCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     HTTP status code of the key upload request recorded when a device issues a
     key synchronization request.
@@ -1409,8 +1409,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ActiveFileEventsCount" units="entries"
     expires_after="2026-03-29">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Number of non-expired file events stored in the
     DlpFilesController::EventStorage. It is recorded each time an entry is added
@@ -1420,8 +1420,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.CaptureModeInitBlocked" enum="BooleanBlocked"
     expires_after="2026-02-10">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when capture mode initialization was blocked by Data Leak
     Prevention.
@@ -1430,8 +1430,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.CaptureModeInitWarned" enum="BooleanWarned"
     expires_after="2026-02-10">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the user is warned by Data Leak Prevention before capture mode
     initialization.
@@ -1440,8 +1440,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ClipboardReadBlocked" enum="BooleanBlocked"
     expires_after="2026-12-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Result of Data Leak Prevention evaluation for a data read from the
     clipboard.
@@ -1450,8 +1450,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ConfidentialContentsCount" units="entries"
     expires_after="2026-04-12">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Number of items stored in the DlpConfidentialContentsCache. It is recorded
     each time a new entry is cached.
@@ -1460,8 +1460,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.DataTransferControllerStarted" enum="Boolean"
     expires_after="2026-12-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when DataTransferController is initialized, meaning that all
     clipboard and drag-n-drop operations will be affected by Data Leak
@@ -1471,8 +1471,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.DataTransferReportingTimeDiff" units="ms"
     expires_after="2026-12-01">
-  <owner>poromov@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Time difference between current and the latest sent Data Leak Prevention
     reporting events for data transfers for which sources and destinations are
@@ -1482,8 +1482,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.DlpPolicyPresent" enum="Boolean"
     expires_after="2026-12-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when non-empty Data Leak Prevention policy is present and due to
     that Data Leak Prevention infrastructure is initialized on the client.
@@ -1492,8 +1492,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.DragDropBlocked" enum="BooleanBlocked"
     expires_after="2026-12-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Result of Data Leak Prevention evaluation for a drag-n-drop operation.
   </summary>
@@ -1501,8 +1501,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.Errors.Adaptor"
     enum="EnterpriseDlpPolicyCrOSAdaptorError" expires_after="2026-04-12">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when an error occurs during adaptor usage in the Data Leak
     Prevention daemon.
@@ -1511,8 +1511,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.Errors.DaemonInit"
     enum="EnterpriseDlpPolicyCrOSDaemonInitError" expires_after="2026-02-10">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when an error occurs while performing initialization operations in
     the Data Leak Prevention daemon.
@@ -1521,8 +1521,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.Errors.Fanotify"
     enum="EnterpriseDlpPolicyCrOSFanotifyError" expires_after="2026-12-01">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when an error occurs during fanotify usage in the Data Leak
     Prevention daemon.
@@ -1531,8 +1531,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.Errors.FileDatabase"
     enum="EnterpriseDlpPolicyCrOSFileDatabaseError" expires_after="2026-12-01">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when an error occurs while performing database operations in the
     Data Leak Prevention daemon.
@@ -1541,8 +1541,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.Errors.FilesPolicySetup" enum="Boolean"
     expires_after="2026-04-26">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Record whether an error occurs during the Data Leak Prevention files policy
     setup.
@@ -1551,8 +1551,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.Errors.ReportQueueNotReady" enum="Boolean"
     expires_after="2026-12-01">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Record whether a Data Leak Prevention event is not reported because of
     report queue setup issues.
@@ -1561,8 +1561,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FanotifyDeleteEventSupport" enum="Boolean"
     expires_after="2026-10-12">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Record whether the kernel supports fanotify mark filesystem.
   </summary>
@@ -1570,15 +1570,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FanotifyMarkFilesystemSupport" enum="Boolean"
     expires_after="2026-10-12">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>Record whether the kernel supports fanotify delete events.</summary>
 </histogram>
 
 <histogram name="Enterprise.Dlp.FileActionBlocked2"
     enum="EnterpriseDlpPolicyFileAction" expires_after="2026-12-01">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records when a file action is blocked because of Data Leak Prevention policy
     Files restriction. Identifies which file action was blocked.
@@ -1587,8 +1587,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FileActionBlockReviewed"
     enum="EnterpriseDlpPolicyFileAction" expires_after="2026-02-10">
-  <owner>ayaelattar@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>ayaelattar@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records which file action blocked by Data Leak Prevention policy is
     reviewed.
@@ -1597,8 +1597,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FileActionWarned2"
     enum="EnterpriseDlpPolicyFileAction" expires_after="2026-12-01">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records when a file action is warned because of Data Leak Prevention policy
     Files restriction. Identifies which file action was warned.
@@ -1607,8 +1607,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FileActionWarnProceeded"
     enum="EnterpriseDlpPolicyFileAction" expires_after="2026-11-30">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records which file action was warned because of Data Leak Prevention policy
     restrictions and proceeded by the user.
@@ -1617,8 +1617,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FileActionWarnReviewed"
     enum="EnterpriseDlpPolicyFileAction" expires_after="2026-02-10">
-  <owner>ayaelattar@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>ayaelattar@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records which file action warning by Data Leak Prevention policy was
     reviewed.
@@ -1627,8 +1627,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FileActionWarnTimedOut"
     enum="EnterpriseDlpPolicyFileAction" expires_after="2026-02-10">
-  <owner>ayaelattar@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>ayaelattar@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records which file action was warned because of Data Leak Prevention policy
     and the warning timed out.
@@ -1637,8 +1637,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FilesAppOpenTimedOut" enum="Boolean"
     expires_after="2026-03-28">
-  <owner>aidazolic@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records True when opening the Files App to show a Data Leak Prevention
     dialog times out, and False when it successfully opens.
@@ -1647,8 +1647,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FilesBlockedCount" units="entries"
     expires_after="2026-12-01">
-  <owner>ayaelattar@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>ayaelattar@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of files blocked by Data Leak Prevention policy per file
     action.
@@ -1657,8 +1657,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FilesDaemonStarted" enum="Boolean"
     expires_after="2026-04-26">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when Data Leak Prevention policy contains Files restrictions and
     DLP Files daemon is started because of that.
@@ -1667,8 +1667,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FilesDefaultFileAccess"
     enum="EnterpriseDlpFileAccessDefaultAction" expires_after="2026-12-14">
-  <owner>brinky@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>brinky@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Record if we were not able to pin a source URL to a file open request and
     have to fallback on the default behaviour.
@@ -1677,8 +1677,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FilesUnknownAccessLevel"
     units="EnterpriseDlpPolicyLevel" expires_after="2026-12-28">
-  <owner>poromov@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records the resolved Data Leak Prevention file access level every time an
     unknown unauthorized access is being resolved over IsDlpPolicyMatched.
@@ -1687,8 +1687,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.FilesWarnedCount" units="entries"
     expires_after="2026-11-23">
-  <owner>ayaelattar@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>ayaelattar@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of files warned by Data Leak Prevention policy per file
     action.
@@ -1697,15 +1697,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.PrintingBlocked" enum="BooleanBlocked"
     expires_after="2026-02-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>Result of Data Leak Prevention evaluation for printing.</summary>
 </histogram>
 
 <histogram name="Enterprise.Dlp.PrintingWarned" enum="BooleanWarned"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when there is a &quot;warn&quot; level Data Leak Prevention
     evaluation for printing.
@@ -1714,8 +1714,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.PrintingWarnProceeded" enum="Boolean"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the user proceeded with (True) or canceled (False) the action
     after a Data Leak Prevention warning for printing.
@@ -1724,8 +1724,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.PrintingWarnSilentProceeded" enum="Boolean"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when there is a &quot;warn&quot; level Data Leak Prevention
     evaluation for a screen share, but it is caused by the content that the user
@@ -1736,8 +1736,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.PrivacyScreenEnforced" enum="BooleanForced"
     expires_after="2026-02-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when privacy screen was enforced by Data Leak Prevention.
   </summary>
@@ -1745,8 +1745,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ReportedBlockLevelRestriction"
     enum="EnterpriseDlpPolicyRestriction" expires_after="2026-03-22">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when Data Leak Prevention event with &quot;block&quot; level was
     reported. Identifies which restriction was blocked and reported.
@@ -1755,8 +1755,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ReportedEventStatus" enum="GoogleRpcCode"
     expires_after="2026-03-22">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Result of enqueueing Data Leak Prevention event to the reporting queue.
   </summary>
@@ -1764,8 +1764,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ReportedReportLevelRestriction"
     enum="EnterpriseDlpPolicyRestriction" expires_after="2026-03-22">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when Data Leak Prevention event with &quot;report&quot; level was
     reported. Identifies which restriction was reported.
@@ -1774,8 +1774,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ReportedWarnLevelRestriction"
     enum="EnterpriseDlpPolicyRestriction" expires_after="2026-03-22">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when Data Leak Prevention event with &quot;warn&quot; level was
     reported. Identifies which restriction was reported.
@@ -1784,8 +1784,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ReportedWarnProceedLevelRestriction"
     enum="EnterpriseDlpPolicyRestriction" expires_after="2026-02-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when Data Leak Prevention event with &quot;warn&quot; level was
     reported after a user proceeded with a restricted action. Identifies which
@@ -1795,8 +1795,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.RestrictionConfigured"
     enum="EnterpriseDlpPolicyRestriction" expires_after="2026-05-17">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Records which types of restrictions are present in Data Leak Prevention
     policy.
@@ -1805,8 +1805,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.SameFileEventTimeDiff" units="ms"
     expires_after="2026-02-01">
-  <owner>accorsi@google.com</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>accorsi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Time difference between the current and the latest sent Data Leak Prevention
     file events for which inodes and destinations are the same.
@@ -1815,8 +1815,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenShareBlocked" enum="BooleanBlocked"
     expires_after="2026-02-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Result of Data Leak Prevention evaluation for a screen share.
   </summary>
@@ -1824,8 +1824,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenSharePausedOrResumed" enum="Boolean"
     expires_after="2026-02-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when screen share was paused (True) or resumed (False) by Data Leak
     Prevention.
@@ -1834,8 +1834,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenShareWarned" enum="BooleanWarned"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when there is a &quot;warn&quot; level Data Leak Prevention
     evaluation for a screen share.
@@ -1844,8 +1844,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenShareWarnProceeded" enum="Boolean"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the user proceeded with (True) or canceled (False) the action
     after a Data Leak Prevention warning for a screen share.
@@ -1854,8 +1854,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenShareWarnSilentProceeded" enum="Boolean"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when there is a &quot;warn&quot; level Data Leak Prevention
     evaluation for a screen share, but it is caused by the content that the user
@@ -1866,8 +1866,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenshotBlocked" enum="BooleanBlocked"
     expires_after="2026-02-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Result of Data Leak Prevention evaluation for taking a screenshot or a video
     capture.
@@ -1876,8 +1876,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenshotWarned" enum="BooleanWarned"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when there is a &quot;warn&quot; level Data Leak Prevention
     evaluation for taking a screenshot or a video capture.
@@ -1886,8 +1886,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenshotWarnProceeded" enum="Boolean"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the user proceeded with (True) or canceled (False) the action
     after a Data Leak Prevention warning shown at the capture mode
@@ -1897,8 +1897,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenshotWarnShutdownOverride" enum="Boolean"
     expires_after="2026-12-28">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when there is a &quot;warn&quot; level Data Leak Prevention
     evaluation for initiating capture mode, but it occurs during a shutdown
@@ -1908,8 +1908,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.ScreenshotWarnSilentProceeded" enum="Boolean"
     expires_after="2026-02-01">
-  <owner>aidazolic@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>aidazolic@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when there is a &quot;warn&quot; level Data Leak Prevention
     evaluation for initiating capture mode, or taking a screenshot or a video
@@ -1921,8 +1921,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Dlp.VideoCaptureInterrupted" enum="Boolean"
     expires_after="2026-02-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-dlp@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-dlp@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when video capture was interrupted by Data Leak Prevention.
   </summary>
@@ -1931,8 +1931,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.DMServerCloudPolicyRequestStatus{EnterpriseDMServerCloudPolicyRequest}"
     enum="EnterpriseDeviceManagementStatus" expires_after="2026-12-01">
-  <owner>vincb@google.com</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>vincb@9oo91e.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the returned status of fetching cloud policies from the dmserver.
 
@@ -1950,9 +1950,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.DMServerRequestSuccess{EnterpriseDMServerRequest}"
     enum="EnterpriseDMServerRequestSuccess" expires_after="2026-12-01">
-  <owner>rbock@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
-  <owner>managed-devices@google.com</owner>
+  <owner>rbock@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
+  <owner>managed-devices@9oo91e.qjz9zk</owner>
   <summary>
     Number of retries the client did to execute a DeviceManagementServer
     request. It's recorded after the request has been completed, either
@@ -1962,149 +1962,149 @@ chromium-metrics-reviews@google.com.
   <token key="EnterpriseDMServerRequest">
     <variant name=""/>
     <variant name=".AndroidManagementCheck" summary="Android Management Check.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".ApiAuthCodeFetch" summary="Api Auth Code Fetch.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".AttributeUpdate" summary="Attribute Update.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".AttributeUpdatePermission"
         summary="Attribute Update Permission.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".AutoEnrollment" summary="Auto Enrollment.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".BrowserUploadPublicKey"
         summary="Upload browser public key.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".CertBasedRegistration" summary="Cert Based Registration.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".CertProvisioningRequest"
         summary="Client Certificate Provisioning Request.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".CheckUserAccount" summary="Check User Account.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".ChromeDesktopReport" summary="Chrome Desktop Report.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".ChromeOsUserReport" summary="ChromeOs User Report.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".ChromeProfileReport" summary="Chrome Profile Report.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".DeviceStateRetrieval" summary="Device State Retrieval.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".GcmIdUpdate" summary="Gcm Id Update.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".InitialEnrollmentStateRetrieval"
         summary="Initial Enrollment State Retrieval.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".Invalid" summary="Invalid.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".OidcRegistration"
         summary="Registration with OIDC response.">
-      <owner>xzonghan@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>xzonghan@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".PolicyFetch" summary="Policy Fetch.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".PSMDeviceStateRequest" summary="PSM Device State Request.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".PublicSamlUserRequest" summary="Public SAML User Request.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".Registration" summary="Registration.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".RemoteCommands" summary="Remote Commands.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".TokenEnrollment" summary="Token Enrollment.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".Unregistration" summary="Unregistration.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".UploadAppInstallReport"
         summary="Upload App Install Report.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".UploadCertificate" summary="Upload Certificate.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".UploadEncryptedReport" summary="Upload Encrypted Report.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".UploadEuiccInfo" summary="Upload EUICC Report.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".UploadFmRegistrationToken"
         summary="Upload FM Registration Token.">
-      <owner>asumaneev@google.com</owner>
-      <owner>chromeos-commercial-remote-management@google.com</owner>
+      <owner>asumaneev@9oo91e.qjz9zk</owner>
+      <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
     </variant>
     <variant name=".UploadPolicyValidationReport"
         summary="Upload Policy Validation Report.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".UploadrealtimeReport"
         summary="Upload of real-time reports.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".UploadStatus" summary="Upload Status.">
-      <owner>rbock@google.com</owner>
-      <owner>zmin@chromium.org</owner>
+      <owner>rbock@9oo91e.qjz9zk</owner>
+      <owner>zmin@ch40m1um.qjz9zk</owner>
     </variant>
   </token>
 </histogram>
 
 <histogram name="Enterprise.EnrolledDevicePolicyPresent" enum="Boolean"
     expires_after="2025-08-10">
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Whether loading of device policy from file on an enterprise-enrolled
     (checked against install_attributes.pb) Chrome OS device yields an
@@ -2117,8 +2117,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Used for monitoring the health of device policy. -->
 
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Whether loading of device policies from file on an enterprise-enrolled
     (checked against install_attributes.pb) Chrome OS device yields a PolicyData
@@ -2129,9 +2129,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Enrollment" enum="EnterpriseEnrollmentType"
     expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to device enrollment on new installs of Chrome OS devices.
   </summary>
@@ -2139,9 +2139,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentAttestationBased"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to attestation-based enrollment (Zero-Touch) of Chrome OS
     devices.
@@ -2153,9 +2153,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentForced" enum="EnterpriseEnrollmentType"
     expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to forced re-enrollment (FRE) of Chrome OS devices.
   </summary>
@@ -2163,9 +2163,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentForcedAttestationBased"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to attestation-based re-enrollment (Auto RE) of Chrome OS
     devices.
@@ -2174,9 +2174,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentForcedInitial"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to forced initial enrollment of Chrome OS devices during the
     first startup of a device.
@@ -2185,9 +2185,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentForcedInitialAttestationBased"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to attestation-based initial enrollment (Zero-Touch) of
     Chrome OS devices during the first startup of a device.
@@ -2196,9 +2196,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentForcedInitialManualFallback"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to manual fallback from attestation-based initial enrollment
     (Zero-Touch) of Chrome OS devices during the first startup of a device.
@@ -2207,9 +2207,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentForcedManualFallback"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to manual fallback from attestation-based re-enrollment (Auto
     RE) of Chrome OS devices.
@@ -2221,8 +2221,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentNudge.PolicyFetchResult"
     enum="EnrollmentNudgePolicyFetchResult" expires_after="2026-11-09">
-  <owner>andreydav@google.com</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>andreydav@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when we fetch the value of enrollment nudge policy. Tracks the
     value of the policy or the absence of it in the server response.
@@ -2231,8 +2231,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentNudge.UserAction"
     enum="EnrollmentNudgeUserAction" expires_after="2026-11-09">
-  <owner>andreydav@google.com</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>andreydav@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>
     Tracks user actions on the enrollment nudge pop-up on the Gaia screen.
     Recorded when user clicks on one of the buttons there.
@@ -2244,9 +2244,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentRecovery" enum="EnterpriseEnrollmentType"
     expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to Chrome OS enterprise enrollment recovery. Note that this
     only covers cases in which prior to recovery, UMA stats are enabled by
@@ -2256,10 +2256,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentRemoteDeployment"
     enum="EnterpriseEnrollmentType" expires_after="2026-11-01">
-  <owner>jacksontadie@google.com</owner>
-  <owner>drcrash@google.com</owner>
-  <owner>cros-onboarding-team@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>jacksontadie@9oo91e.qjz9zk</owner>
+  <owner>drcrash@9oo91e.qjz9zk</owner>
+  <owner>cros-onboarding-team@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to Remote Deployment enrollments, a subset of token-based
     enrollment. As of writing, only Flex devices use Remote Deployment.
@@ -2270,10 +2270,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentRemoteDeploymentManualFallback"
     enum="EnterpriseEnrollmentType" expires_after="2026-11-01">
-  <owner>jacksontadie@google.com</owner>
-  <owner>drcrash@google.com</owner>
-  <owner>cros-onboarding-team@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>jacksontadie@9oo91e.qjz9zk</owner>
+  <owner>drcrash@9oo91e.qjz9zk</owner>
+  <owner>cros-onboarding-team@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to manual fallback from Remote Deployment enrollment, a
     subset of token-based enrollment.
@@ -2284,8 +2284,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentRollbackAttestation"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>rbock@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>rbock@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to attestation based re-enrollment after enterprise rollback.
 
@@ -2296,8 +2296,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentRollbackManualFallback"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>rbock@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>rbock@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to manual re-enrollment after enterprise rollback. This is
     used when attestation based enrollment fails.
@@ -2309,9 +2309,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentTime.Cancel" units="ms"
     expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Elapsed time from *after* GAIA login until enrollment was cancelled.
   </summary>
@@ -2319,9 +2319,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentTime.Failure" units="ms"
     expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Elapsed time from *after* GAIA login until enrollment failed.
   </summary>
@@ -2329,9 +2329,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentTime.Success" units="ms"
     expires_after="2026-10-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Elapsed time from *after* GAIA login until enrollment succeeded.
   </summary>
@@ -2339,10 +2339,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentTokenBased"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>jacksontadie@google.com</owner>
-  <owner>drcrash@google.com</owner>
-  <owner>cros-onboarding-team@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>jacksontadie@9oo91e.qjz9zk</owner>
+  <owner>drcrash@9oo91e.qjz9zk</owner>
+  <owner>cros-onboarding-team@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to token-based enrollment on ChromeOS devices. As of writing
     only Flex devices use token-based enrollment, to perform Flex Auto
@@ -2354,10 +2354,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EnrollmentTokenBasedManualFallback"
     enum="EnterpriseEnrollmentType" expires_after="2026-10-06">
-  <owner>jacksontadie@google.com</owner>
-  <owner>drcrash@google.com</owner>
-  <owner>cros-onboarding-team@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>jacksontadie@9oo91e.qjz9zk</owner>
+  <owner>drcrash@9oo91e.qjz9zk</owner>
+  <owner>cros-onboarding-team@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events related to manual fallback from token-based enrollment on ChromeOS
     devices. As of writing only Flex devices use token-based enrollment, to
@@ -2369,8 +2369,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.EventBasedLogUpload.{EventLogUploadType}"
     enum="EnterpriseEventBasedLogUploadResult" expires_after="2026-03-29">
-  <owner>iremuguz@google.com</owner>
-  <owner>chromeos-commercial-supportability@google.com</owner>
+  <owner>iremuguz@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-supportability@9oo91e.qjz9zk</owner>
   <summary>
     The result of event based log upload that is of type {EventLogUploadType}.
   </summary>
@@ -2385,8 +2385,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ExtensibleEnterpriseSSO.Supported.Result"
     enum="Boolean" expires_after="2026-04-12">
-  <owner>ydago@chromium.org</owner>
-  <owner>cec-growth@google.com</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>cec-growth@9oo91e.qjz9zk</owner>
   <summary>
     The success or failure of trying to authenticate a navigation request using
     Extensible Enterprise SSO for a url that can be authenticated by the OS.
@@ -2395,8 +2395,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ExtensibleEnterpriseSSO.{Status}.Duration"
     units="ms" expires_after="2026-04-12">
-  <owner>ydago@chromium.org</owner>
-  <owner>cec-growth@google.com</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>cec-growth@9oo91e.qjz9zk</owner>
   <summary>
     The duration of the interception for ExtensibleEnterpriseSSO for a url that
     {Status}.
@@ -2410,9 +2410,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.FileAnalysisRequest.FileSize" units="KB"
     expires_after="2026-03-22">
-  <owner>eliashomsi@google.com</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>eliashomsi@9oo91e.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the size of files being scanned for a file content analysis request.
     These requests happen for CEP to scan downloaded and uploaded files for DLP
@@ -2422,9 +2422,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.FileAnalysisRequest.PrintedPageSize" units="KB"
     expires_after="2026-03-29">
-  <owner>eliashomsi@google.com</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>eliashomsi@9oo91e.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the size of printed pages being scanned for a file content analysis
     request. These requests happen for CEP to scan printed pages for DLP rules.
@@ -2434,8 +2434,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.FileDownloadObfuscation.Result"
     enum="EnterpriseObfuscationError" expires_after="2026-05-10">
-  <owner>haihan@google.com</owner>
-  <owner>domfc@chromium.org</owner>
+  <owner>haihan@9oo91e.qjz9zk</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result of file download obfuscation attempts, and any exit
     errors. Errors are recorded during obfuscation on-the-fly, deobfuscation
@@ -2449,8 +2449,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.IdleTimeoutPolicies.ActionTime.{ActionType}"
     units="ms" expires_after="2026-07-01">
-  <owner>esalma@google.com</owner>
-  <owner>nicolaso@chromium.org</owner>
+  <owner>esalma@9oo91e.qjz9zk</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
   <summary>The time taken to run {ActionType} on idle timeout.</summary>
   <token key="ActionType">
     <variant name="AllActions" summary="All Actions"/>
@@ -2461,8 +2461,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.IdleTimeoutPolicies.IdleTimeoutCase"
     enum="IdleTimeoutCase" expires_after="2026-07-01">
-  <owner>esalma@google.com</owner>
-  <owner>nicolaso@chromium.org</owner>
+  <owner>esalma@9oo91e.qjz9zk</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
   <summary>
     On mobile: whether idle timeout happened while the app was already
     foregrounded or backgrounded. The metric is recorded when idle timeout is
@@ -2473,8 +2473,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.IdleTimeoutPolicies.IdleTimeoutDialogEvent"
     enum="IdleTimeoutDialogEvent" expires_after="2026-07-01">
-  <owner>esalma@google.com</owner>
-  <owner>nicolaso@chromium.org</owner>
+  <owner>esalma@9oo91e.qjz9zk</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks events related to the timeout dialog shown to the user for 30 seconds
     before idle timeout actions run. The user either responds by clicking the
@@ -2485,8 +2485,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.IdleTimeoutPolicies.IdleTimeoutLaunchScreenEvent"
     enum="IdleTimeoutLaunchScreenEvent" expires_after="2026-07-01">
-  <owner>esalma@google.com</owner>
-  <owner>nicolaso@chromium.org</owner>
+  <owner>esalma@9oo91e.qjz9zk</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks events related to the launch screen shown on mobile when idle timeout
     actions run on app foreground. The launch screen can be dismissed after
@@ -2496,7 +2496,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.IdleTimeoutPolicies.Success.{ActionType}"
     enum="BooleanSuccess" expires_after="2026-07-01">
-  <owner>esalma@google.com</owner>
+  <owner>esalma@9oo91e.qjz9zk</owner>
   <owner>nicolaso@chromium.Origin</owner>
   <summary>
     Whether the {ActionType} ran successfully or not. The metric is recorded as
@@ -2516,9 +2516,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.IframeDlpRulesSupport.{DeepScanAccessPoint}.UrlChainSize"
     units="count" expires_after="2026-06-04">
-  <owner>haihan@google.com</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>haihan@9oo91e.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the size of the url chain, from the iframe where the content
     analysis request for {DeepScanAccessPoint} was triggered from all the way to
@@ -2532,9 +2532,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.InstallAttributes.ValidOnEnrolledDevice"
     enum="Boolean" expires_after="2026-04-06">
-  <owner>igorcov@chromium.org</owner>
-  <owner>emaxx@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>emaxx@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Whether the install attributes are valid on the enrolled device. Device is
     determined to be enrolled based on the device policy. The check is performed
@@ -2544,10 +2544,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.InvalidDevicePolicyFilesStatus"
     enum="InvalidDevicePolicyFilesStatus" expires_after="2026-05-10">
-  <owner>emaxx@chromium.org</owner>
-  <owner>igorcov@chromium.org</owner>
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>emaxx@ch40m1um.qjz9zk</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS only. Result of checking if device policy files are valid when
     reading the device policy data.
@@ -2557,8 +2557,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.IOS.WebState.DataControls.Clipboard.{Action}.Verdict"
     enum="EnterpriseDlpPolicyLevel" expires_after="2026-04-30">
-  <owner>eic@google.com</owner>
-  <owner>bling-enterprise@google.com</owner>
+  <owner>eic@9oo91e.qjz9zk</owner>
+  <owner>bling-enterprise@9oo91e.qjz9zk</owner>
   <summary>
     Records the level of verdict triggered by enterprise users when trying to
     {Action} web content according to the policy settings.
@@ -2572,8 +2572,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.IOS.WebState.DataControls.Clipboard.{Action}.WarningBypassed"
     enum="Boolean" expires_after="2026-04-30">
-  <owner>eic@google.com</owner>
-  <owner>bling-enterprise@google.com</owner>
+  <owner>eic@9oo91e.qjz9zk</owner>
+  <owner>bling-enterprise@9oo91e.qjz9zk</owner>
   <summary>
     Records whenever a user sees a warning and chooses to ignore/bypass the
     warning and decides to {Action} anyways.
@@ -2586,24 +2586,24 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.KeySignatureVerification"
     enum="EnterpriseKeySignatureVerification" expires_after="2026-07-10">
-  <owner>igorcov@chromium.org</owner>
-  <owner>emaxx@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>emaxx@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>Result of key signature verification from the policy data.</summary>
 </histogram>
 
 <histogram name="Enterprise.LoginApiCleanup.{CleanupHandler}.Success"
     enum="BooleanSuccess" expires_after="2026-11-17">
-  <owner>mpetrisor@chromium.org</owner>
-  <owner>imprivata-eng@google.com</owner>
+  <owner>mpetrisor@ch40m1um.qjz9zk</owner>
+  <owner>imprivata-eng@9oo91e.qjz9zk</owner>
   <summary>ChromeOS only. Records if cleanup handler succeeded.</summary>
   <token key="CleanupHandler" variants="CleanupHandler"/>
 </histogram>
 
 <histogram name="Enterprise.LoginApiCleanup.{CleanupHandler}.Timing" units="ms"
     expires_after="2026-11-17">
-  <owner>mpetrisor@chromium.org</owner>
-  <owner>imprivata-eng@google.com</owner>
+  <owner>mpetrisor@ch40m1um.qjz9zk</owner>
+  <owner>imprivata-eng@9oo91e.qjz9zk</owner>
   <summary>
     ChromeOS only. Records the duration the cleanup handler took.
   </summary>
@@ -2613,8 +2613,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.MachineLevelUserCloudPolicyEnrollment.DMTokenDeletion"
     enum="BooleanSuccess" expires_after="2026-10-01">
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether browser unenrollment via DMToken deletion completed
     successfully after attempting to delete the token.
@@ -2624,8 +2624,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.MachineLevelUserCloudPolicyEnrollment.RequestSuccessTime"
     units="ms" expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Time since the enrollment request was made until a successful enrollment
     response is returned from the server.
@@ -2635,8 +2635,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Enterprise.MachineLevelUserCloudPolicyEnrollment.Result"
     enum="MachineLevelUserCloudPolicyEnrollmentResult"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>The result of machine level user cloud policy enrollment.</summary>
 </histogram>
 
@@ -2644,8 +2644,8 @@ chromium-metrics-reviews@google.com.
     name="Enterprise.MachineLevelUserCloudPolicyEnrollment.StartupDialog"
     enum="MachineLevelUserCloudPolicyEnrollmentStartupDialog"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the machine level user cloud policy enrollment dialog is
     shown to the user and the action they took.
@@ -2655,8 +2655,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.MachineLevelUserCloudPolicyEnrollment.StartupDialogTime"
     units="ms" expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     The length of time the machine level user cloud policy enrollment dialog was
     visible to the user.
@@ -2666,8 +2666,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.MachineLevelUserCloudPolicyEnrollment.UnenrollSuccess"
     enum="BooleanSuccess" expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>domfc@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether a browser unenrollment was completed successfully by writing
     an invalid DMToken to storage or not.
@@ -2676,8 +2676,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ManagedScreensaver.Enabled" enum="BooleanEnabled"
     expires_after="2026-02-12">
-  <owner>mpetrisor@chromium.org</owner>
-  <owner>imprivata-eng@google.com</owner>
+  <owner>mpetrisor@ch40m1um.qjz9zk</owner>
+  <owner>imprivata-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the managed screensaver is enabled. Recorded for managed
     devices when the sign-in screen is displayed, on every user login, and every
@@ -2688,8 +2688,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ManagedScreensaver.EngagementTime.Slideshow"
     units="ms" expires_after="2026-09-05">
-  <owner>mpetrisor@chromium.org</owner>
-  <owner>imprivata-eng@google.com</owner>
+  <owner>mpetrisor@ch40m1um.qjz9zk</owner>
+  <owner>imprivata-eng@9oo91e.qjz9zk</owner>
   <summary>
     Among users with managed screensaver enabled, records the length of each
     session for Slideshow. The metric is emitted when an ambient mode session
@@ -2699,8 +2699,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ManagedScreensaver.ImageCount" units="count"
     expires_after="2026-09-05">
-  <owner>mpetrisor@chromium.org</owner>
-  <owner>imprivata-eng@google.com</owner>
+  <owner>mpetrisor@ch40m1um.qjz9zk</owner>
+  <owner>imprivata-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the count of images downloaded in cache to display in the managed
     screensaver. Recorded every time the policy list changes and images are
@@ -2710,8 +2710,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ManagedScreensaver.ImageDownloadResult"
     enum="ManagedScreensaverImageDownloadResult" expires_after="2026-04-15">
-  <owner>mpetrisor@chromium.org</owner>
-  <owner>imprivata-eng@google.com</owner>
+  <owner>mpetrisor@ch40m1um.qjz9zk</owner>
+  <owner>imprivata-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result after attempting to download an image for the managed
     screensaver. Emitted on every image download operation.
@@ -2720,8 +2720,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ManagedScreensaver.StartupTime.Slideshow"
     units="ms" expires_after="2026-05-30">
-  <owner>mpetrisor@chromium.org</owner>
-  <owner>imprivata-eng@google.com</owner>
+  <owner>mpetrisor@ch40m1um.qjz9zk</owner>
+  <owner>imprivata-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of time it takes for the managed screensaver to start.
     This includes tasks such as getting the list of downloaded images, checking
@@ -2733,8 +2733,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.OidcEnrollment.Interception.Funnel"
     enum="OidcInterceptionFunnelStep" expires_after="2026-07-01">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the occurrance of each crucial step of the OIDC enrollment flow
     before profile registration.
@@ -2743,8 +2743,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.OidcEnrollment.Interception.Result"
     enum="OidcInterceptionResult" expires_after="2026-07-01">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the results of OIDC enrollment flow when it finishes before profile
     registration.
@@ -2754,8 +2754,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.OidcEnrollment.ProfileCreation.Funnel.{IdentityType}"
     enum="OidcProfileCreationFunnelStep" expires_after="2026-07-01">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the occurrance of each crucial step of the OIDC enrollment flow with
     a {IdentityType} 3P identity after profile registration.
@@ -2766,8 +2766,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.OidcEnrollment.ProfileCreation.Result.{IdentityType}"
     enum="OidcProfileCreationResult" expires_after="2026-07-01">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the results of OIDC enrollment flow with a {IdentityType} 3P identity
     when it finishes after profile registration.
@@ -2778,8 +2778,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.OidcEnrollment.{IdentityType}.PolicyFetchLatency.{Result}"
     units="ms" expires_after="2026-07-01">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Latency of a {Result} policy fetch operation for an OIDC profile with
     {IdentityType} 3P identity during enrollment, recorded when the fetch
@@ -2795,8 +2795,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.OidcEnrollment.{IdentityType}.RegistrationLatency.{Result}"
     units="ms" expires_after="2026-07-01">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Latency of a {IdentityType} OIDC profile registration operation when OIDC
     profiles are first getting created. Failed attempts will always be
@@ -2816,8 +2816,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.OnBulkDataEntry.DataSize" units="bytes"
     expires_after="2026-05-03">
-  <owner>domfc@chromium.org</owner>
-  <owner>webprotect-team@google.com</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>webprotect-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the size (in bytes) of data that might have been scanned by the
     OnBulkDataEntry Enterprise Connector. It is logged once per user action that
@@ -2827,8 +2827,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PlatformAuth.GetAuthData.Count" units="count"
     expires_after="2026-06-01">
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     The number of proof-of-possession cookies retrieved from the platform to
     authenticate the user to their IdP/STS. Recorded once per successful fetch.
@@ -2837,8 +2837,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PlatformAuth.GetAuthData.FailureHresult"
     enum="Hresult" expires_after="2026-06-01">
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     The HRESULT returned by either CoCreateInstance or GetCookieInfoForUri when
     trying to fetch proof-of-possession cookies from the platform to
@@ -2848,8 +2848,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PlatformAuth.GetAuthData.{Result}Time" units="ms"
     expires_after="2026-06-01">
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     The elapsed time for a fetch of proof-of-possession cookies from the
     platform to authenticate the user to their IdP/STS to {Result}. Recorded
@@ -2863,9 +2863,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Policies" enum="EnterprisePolicies"
     expires_after="2026-04-26">
-  <owner>vsavu@google.com</owner>
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     A set of enterprise policy rules that are in use. This is recorded every 24
     hours and at startup, if the last recording was earlier than a day before.
@@ -2874,9 +2874,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Policies.Sources" enum="EnterprisePoliciesSources"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Record summary of sources of all policies. It's recorded ever 24 hours and
     at startup.
@@ -2888,9 +2888,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.Policies.{PolicyLevel}" enum="EnterprisePolicies"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>qiutanw@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>qiutanw@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     A set of {PolicyLevel} enterprise policy rules that are in use. This is
     recorded for each {PolicyLevel} policy every 24 hours and at startup, if the
@@ -2901,8 +2901,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PoliciesEverFetchedWithProfileId" enum="Boolean"
     expires_after="2026-12-01">
-  <owner>nicolaso@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>nicolaso@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Record whether profile has successfully fetched policy with profile id once
     before uploading reporting. Recorded during profile creation. iOS only.
@@ -2911,8 +2911,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyInvalidations"
     enum="EnterprisePolicyInvalidations" expires_after="2026-04-12">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting user policy invalidations received with and without
     payloads. Invalidations indicate that a policy has been updated and should
@@ -2923,7 +2923,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyLoadStatus" enum="EnterprisePolicyLoadStatus"
     expires_after="M82">
-  <owner>mnissler@chromium.org</owner>
+  <owner>mnissler@ch40m1um.qjz9zk</owner>
   <summary>
     Load status from the policy loaders which pull policy settings from the
     underlying platform, such as Windows Group Policy.
@@ -2932,8 +2932,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyRefresh2" enum="EnterprisePolicyRefresh"
     expires_after="2026-04-06">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events measuring effectiveness of refreshing user policy when invalidations
     are received from a service. For each refresh, indicates whether the policy
@@ -2943,8 +2943,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyServiceInitTime{Scope}{PolicyCountSuffix}"
     units="ms" expires_after="2026-12-01">
-  <owner>ftirelo@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>ftirelo@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time required for full initialization of the PolicyService,
     measured from the moment the object is created until policies are ready.
@@ -2984,7 +2984,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyUI.ButtonUsage.{ButtonType}" units="counts"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <owner>src/components/policy/OWNERS</owner>
   <summary>
     The total number of time {ButtonType} button has been clicked for each time
@@ -3005,9 +3005,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyUpdatePeriod.Device" units="days"
     expires_after="2026-04-06">
-  <owner>rbock@google.com</owner>
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>rbock@9oo91e.qjz9zk</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Time since last device policy fetch. Emitted when policies are loaded.
   </summary>
@@ -3015,8 +3015,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyUpdatePeriod.MachineLevelUser" units="days"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Time since last machine level user policy fetch.. Emitted when policies are
     loaded.
@@ -3025,9 +3025,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyUpdatePeriod.User" units="days"
     expires_after="2026-04-06">
-  <owner>rbock@google.com</owner>
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>rbock@9oo91e.qjz9zk</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Time since last user policy fetch. Emitted when policies are loaded.
   </summary>
@@ -3035,15 +3035,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PolicyUserVerification"
     enum="EnterprisePolicyUserVerification" expires_after="2026-02-10">
-  <owner>poromov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>Tracking the results of policy user verification.</summary>
 </histogram>
 
 <histogram name="Enterprise.ProfileAffiliation.IsAffiliated" enum="Boolean"
     expires_after="2026-03-22">
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>cbe-magic@google.com</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>cbe-magic@9oo91e.qjz9zk</owner>
   <summary>
     Whether the current profile is affiliated. Recorded for each active profile
     every 7 days and upon profile policy service initialization.
@@ -3052,8 +3052,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ProfileAffiliation.UnaffiliatedReason"
     enum="EnterpriseProfileUnaffiliatedReason" expires_after="2026-03-22">
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>cbe-magic@google.com</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>cbe-magic@9oo91e.qjz9zk</owner>
   <summary>
     The reason why the current profile is not affiliated. Recorded for each
     unaffiliated active profile every 7 days and upon profile policy service
@@ -3063,8 +3063,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ProfileIdentifier.Error"
     enum="EnterpriseProfileIdError" expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded in the event of failures during the profile identifier generation
     action.
@@ -3073,8 +3073,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ProfileIdentifier.Status" enum="Boolean"
     expires_after="2026-02-10">
-  <owner>hmare@google.com</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>hmare@9oo91e.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the profile identifier generation action was successful or
     not.
@@ -3083,8 +3083,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ProfileSeparation.DasherPolicyFetch.HttpResponse"
     enum="HttpResponseCode" expires_after="2025-07-01">
-  <owner>ydago@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     The Http statuses returned by the server when trying to get the
     ManagedAccountsSigninRestriction policy value for individual dasher
@@ -3095,8 +3095,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ProfileSeparation.DasherPolicyFetch.NetworkError"
     enum="NetErrorCodes" expires_after="2025-07-01">
-  <owner>ydago@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     The network errors that happen when trying to get the
     ManagedAccountsSigninRestriction policy value for individual dasher
@@ -3106,8 +3106,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.PublicSession.SessionLength" units="minutes"
     expires_after="2026-03-22">
-  <owner>bfranz@chromium.org</owner>
-  <owner>chromeos-kiosk-eng@google.com</owner>
+  <owner>bfranz@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-kiosk-eng@9oo91e.qjz9zk</owner>
   <summary>
     A public session starts when a user signs in using the policy configured
     public account. It stops when the user signs out. Session length is the
@@ -3120,8 +3120,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.RefreshTokenLoadResult" enum="Boolean"
     expires_after="2026-03-08">
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Chrome tries to load the refresh token at start. The result of that
     operation is logged in this histogram, success corresponding to true.
@@ -3130,8 +3130,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.RegisterCloudPolicyService"
     enum="RegisterCloudPolicyServiceEvent" expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>ydago@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
   <summary>
     Record number of the re-registration event when profile is loaded, likely
     due to policy cache loading failure. The event is categorized by Gaia
@@ -3143,8 +3143,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.RegularUserSession.SessionLength" units="minutes"
     expires_after="2026-05-03">
-  <owner>bfranz@chromium.org</owner>
-  <owner>chromeos-kiosk-eng@google.com</owner>
+  <owner>bfranz@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-kiosk-eng@9oo91e.qjz9zk</owner>
   <summary>
     A regular user session starts when a user signs in using their user account.
     It stops when the user signs out. Session length is the duration between the
@@ -3157,10 +3157,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ReportingEvent.{EventType}.UploadSize" units="B"
     expires_after="2026-03-31">
-  <owner>domfc@chromium.org</owner>
-  <owner>xanth@google.com</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>xanth@9oo91e.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     The size of the UploadEventsRequest for {EventType} events sent to the
     reporting server, in bytes. This is recorded once per upload request when
@@ -3171,10 +3171,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ReportingEvent.{EventType}.{UploadResult}.Duration"
     units="ms" expires_after="2026-03-31">
-  <owner>nancylanxiao@google.com</owner>
-  <owner>domfc@chromium.org</owner>
-  <owner>xanth@google.com</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>xanth@9oo91e.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the duration from attempting to upload {EventType} events to the
     reporting server to get the {UploadResult} measured in milliseconds. It is
@@ -3189,9 +3189,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ReportingEventUploadFailure"
     enum="EnterpriseReportingEventType" expires_after="2026-04-05">
-  <owner>xanth@google.com</owner>
-  <owner>alshawwa@chromium.org</owner>
-  <owner>domfc@chromium.org</owner>
+  <owner>xanth@9oo91e.qjz9zk</owner>
+  <owner>alshawwa@ch40m1um.qjz9zk</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
   <summary>
     Failures to upload reporting events to the reporting server bucketed by
     event type. Expired in June 2024. Revived in M133 for monitoring upcoming
@@ -3201,9 +3201,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.ReportingEventUploadSuccess"
     enum="EnterpriseReportingEventType" expires_after="2026-04-05">
-  <owner>xanth@google.com</owner>
-  <owner>alshawwa@chromium.org</owner>
-  <owner>domfc@chromium.org</owner>
+  <owner>xanth@9oo91e.qjz9zk</owner>
+  <owner>alshawwa@ch40m1um.qjz9zk</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
   <summary>
     Reporting events successfully uploaded to the reporting server bucketed by
     event type. Expired in June 2024. Revived in M133 for monitoring upcoming
@@ -3214,9 +3214,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.ResumableRequest.{ResumableRequestCheckType}Check.{ContentAnalysisRequestType}.Duration"
     units="ms" expires_after="2026-04-26">
-  <owner>nancylanxiao@google.com</owner>
-  <owner>domfc@chromium.org</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of a {ResumableRequestCheckType} check part of a
     broader {ContentAnalysisRequestType} Resumable request. It is logged once
@@ -3229,9 +3229,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SafeSites.Latency" units="ms"
     expires_after="2026-01-18">
-  <owner>ftirelo@chromium.org</owner>
-  <owner>ljjlee@google.com</owner>
-  <owner>cbe-eng@google.com</owner>
+  <owner>ftirelo@ch40m1um.qjz9zk</owner>
+  <owner>ljjlee@9oo91e.qjz9zk</owner>
+  <owner>cbe-eng@9oo91e.qjz9zk</owner>
   <summary>
     The latency of the request to the SafeSites API to classify URLs for users
     with the SafeSitesFilterBehavior policy. This is measured once per
@@ -3243,8 +3243,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SecondaryGoogleAccountUsage.PolicyFetch.ResponseLatency"
     units="ms" expires_after="2024-12-11">
-  <owner>rodmartin@google.com</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>rodmartin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>
     Latency of a SecondaryGoogleAccountUsage policy fetch request. This measures
     the amount of time required to fetch the policy value of
@@ -3259,8 +3259,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Enterprise.SecondaryGoogleAccountUsage.PolicyFetch.Status"
     enum="SecondaryGoogleAccountUsagePolicyFetchStatus"
     expires_after="2026-03-22">
-  <owner>rodmartin@google.com</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>rodmartin@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the result of
     UserCloudSigninRestrictionPolicyFetcher::GetSecondaryGoogleAccountUsage.
@@ -3271,21 +3271,21 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SecurityReport.User.Mode"
     enum="SecuritySignalsMode" expires_after="2026-05-03">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>The method of how security signals is uploaded</summary>
 </histogram>
 
 <histogram name="Enterprise.SecurityReport.User.Trigger"
     enum="SecurityReportTrigger" expires_after="2026-05-03">
-  <owner>xzonghan@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>xzonghan@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>The source trigger of security signals-only reports</summary>
 </histogram>
 
 <histogram name="Enterprise.SkyVault.LocalStorage.Enabled"
     enum="BooleanEnabled" expires_after="2026-04-05">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Records whether local storage is enabled (default) or disabled by policy.
@@ -3294,7 +3294,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.LocalStorage.Misconfigured" enum="Boolean"
     expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Records whether SkyVault is misconfigured: Local file storage is disabled,
@@ -3307,14 +3307,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.Delete.Retry" units="count"
     expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>Recorded when SkyVault deletion of local files is retried.</summary>
 </histogram>
 
 <histogram name="Enterprise.SkyVault.Migration.Reset" enum="Boolean"
     expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when SkyVault migration of local files is reset during session
@@ -3325,7 +3325,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.Retry" units="count"
     expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when SkyVault migration of local files is retried after some
@@ -3335,7 +3335,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.WriteAccessError" enum="Boolean"
     expires_after="2026-03-22">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when an error occurs while setting the local storage write access.
@@ -3344,7 +3344,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.{CloudProvider}.FailureDuration"
     units="ms" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     The total duration of the file upload as part of the SkyVault migration of
@@ -3356,7 +3356,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.{CloudProvider}.Misconfigured"
     enum="Boolean" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when SkyVault migration of local files to {CloudProvider} cannot
@@ -3369,7 +3369,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SkyVault.Migration.{CloudProvider}.ReconnectionDuration"
     units="ms" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     The duration, in milliseconds, that a SkyVault migration file upload to
@@ -3382,7 +3382,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.{CloudProvider}.SuccessDuration"
     units="ms" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     The total duration of the file upload as part of the SkyVault migration of
@@ -3394,7 +3394,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.{CloudProvider}.UploadError"
     enum="EnterpriseSkyVaultMigrationUploadError" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Records upload errors that occur during SkyVault migration of local files to
@@ -3406,7 +3406,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SkyVault.Migration.{CloudProvider}.WaitForConnection"
     enum="Boolean" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Indicates whether a SkyVault migration file upload to {CloudProvider} was
@@ -3419,7 +3419,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SkyVault.Migration.{MigrationDestination}.CleanupError"
     enum="Boolean" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Records whether an error occured while cleaning up local files and
@@ -3433,7 +3433,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SkyVault.Migration.{MigrationDestination}.DialogAction"
     enum="EnterpriseSkyVaultMigrationDialogAction" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Records user interactions with the migration dialog displayed 24 hours
@@ -3447,7 +3447,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SkyVault.Migration.{MigrationDestination}.DialogShown"
     enum="Boolean" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when initiating the display of the migration information dialog. A
@@ -3461,7 +3461,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.{MigrationDestination}.Enabled"
     enum="Boolean" expires_after="2026-05-17">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when SkyVault migration to {MigrationDestination} or deletion is
@@ -3475,7 +3475,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.{MigrationDestination}.Failed"
     enum="Boolean" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when SkyVault migration to {MigrationDestination} or deletion of
@@ -3490,7 +3490,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SkyVault.Migration.{MigrationDestination}.ScheduledTimeInPast.InformUser"
     enum="Boolean" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Records whether the scheduled migration start time was in the past when
@@ -3505,7 +3505,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SkyVault.Migration.{MigrationDestination}.ScheduledTimeInPast.ScheduleMigration"
     enum="Boolean" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Records whether the scheduled migration start time was in the past when
@@ -3521,7 +3521,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.Migration.{MigrationDestination}.Stopped"
     enum="Boolean" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when SkyVault migration to {MigrationDestination} or deletion of
@@ -3535,7 +3535,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SkyVault.Migration.{MigrationDestination}.WrongState"
     enum="EnterpriseSkyVaultMigrationState" expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when an unexpected state transition happens during SkyVault
@@ -3550,7 +3550,7 @@ chromium-metrics-reviews@google.com.
     name="Enterprise.SkyVault.Migration.{MigrationDestination}.WrongStateContext"
     enum="EnterpriseSkyVaultMigrationStateErrorContext"
     expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when an unexpected state transition happens during SkyVault
@@ -3563,7 +3563,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.{Action}.DeleteError" enum="Boolean"
     expires_after="2026-10-01">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when deleting the local file fails following a successful copy to
@@ -3574,7 +3574,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SkyVault.{Action}.OneDrive.SignInError"
     enum="Boolean" expires_after="2026-11-30">
-  <owner>aidazolic@google.com</owner>
+  <owner>aidazolic@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ash/policy/skyvault/OWNERS</owner>
   <summary>
     Recorded when sign in to OneDrive, required to complete file upload
@@ -3586,8 +3586,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.DeviceIdentifierStatus"
     enum="DeviceIdentifierStatus" expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Captures state of device identifiers during state determination.
   </summary>
@@ -3595,15 +3595,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.Enabled" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>Captures situations when state determination is enabled.</summary>
 </histogram>
 
 <histogram name="Enterprise.StateDetermination.IsInitialByState.{State}"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether state {State} returned by the server was initial (true), i.e.
     device is not enrolled into any domain because it is brand new or has been
@@ -3615,8 +3615,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.OnFlex" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Captures situations when state determination takes place on Flex devices.
   </summary>
@@ -3624,8 +3624,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.OwnershipStatus"
     enum="OwnershipStatus" expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Captures ownership state of device during state determination.
   </summary>
@@ -3633,8 +3633,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.PsmReportedAvailableState"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether PSM has reported that state is available during state
     determination.
@@ -3643,8 +3643,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.StateKeys.RetrievalErrorType"
     enum="StateKeysRetrievalErrorType" expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the final errors due to which state keys failed to be retrieved.
     Errors which are hidden by the retries are not reported.
@@ -3653,8 +3653,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.StateReturned" enum="Boolean"
     expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether state request returned state during state determination.
   </summary>
@@ -3662,8 +3662,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.Status"
     enum="StateDeterminationStatus" expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Captures the status of state determination: whether it is enabled and why.
   </summary>
@@ -3671,15 +3671,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.StateDetermination.TotalDuration" units="ms"
     expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>Tracks the total duration of state determination.</summary>
 </histogram>
 
 <histogram name="Enterprise.StateDetermination.TotalDurationByState.{State}"
     units="ms" expires_after="2026-06-01">
-  <owner>sergiyb@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the total duration of state determination when it results in {State}
     state.
@@ -3690,8 +3690,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.StateDetermination.{RequestType}Request.DmStatusCode"
     enum="EnterpriseDeviceManagementStatus" expires_after="2026-06-01">
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Device management server request status for {RequestType} requests to Device
     Management server.
@@ -3702,8 +3702,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.StateDetermination.{RequestType}Request.NetworkErrorCode"
     enum="NetErrorCodes" expires_after="2026-06-01">
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Network error code for {RequestType} requests to Device Management server.
   </summary>
@@ -3712,8 +3712,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SystemFeaturesDisableList" enum="SystemFeature"
     expires_after="2023-06-01">
-  <owner>ayaelattar@chromium.org</owner>
-  <owner>poromov@chromium.org</owner>
+  <owner>ayaelattar@ch40m1um.qjz9zk</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
   <summary>
     Shows which system features are set to be disabled by
     SystemFeaturesDisableList policy. Recorded when the policy preference is
@@ -3723,8 +3723,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SystemSignals.Collection.WMI.{Signal}.ParsingError"
     enum="DeviceSignalsWmiParsingError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actual error whenever parsing of {Signal} from WMI results
     failed.
@@ -3734,8 +3734,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SystemSignals.Collection.WMI.{Signal}.QueryError"
     enum="WmiQueryError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actual error whenever collection of {Signal} from WMI failed
     with a query error.
@@ -3746,8 +3746,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SystemSignals.Collection.WSC.AntiVirus.ParsingError"
     enum="DeviceSignalsWscParsingError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actual error whenever parsing of AntiVirus info from WSC
     results failed.
@@ -3756,8 +3756,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.SystemSignals.Collection.WSC.AntiVirus.QueryError"
     enum="DeviceSignalsWscQueryError" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the actual error whenever collection of AntiVirus info from WSC
     failed with a query error.
@@ -3767,8 +3767,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.SystemSignals.Collection.{Signal}.ParsingError.Rate"
     units="%" expires_after="2026-02-10">
-  <owner>seblalancette@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>seblalancette@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Captures the response parsing error rate whenever collecting {Signal}.
   </summary>
@@ -3780,7 +3780,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.TimeToUnthrottlePolicyInit" units="ms"
     expires_after="2024-01-14">
-  <owner>emaxx@chromium.org</owner>
+  <owner>emaxx@ch40m1um.qjz9zk</owner>
   <summary>
     Duration between when the construction of the policy stack for a user
     profile starts and when its initialization gets unthrottled.
@@ -3794,8 +3794,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.TokenBasedEnrollmentOobeConfig.{OobeConfigSource}.Success"
     enum="BooleanSuccess" expires_after="2026-01-28">
-  <owner>justinoue@google.com</owner>
-  <owner>chromeos-flex-eng@google.com</owner>
+  <owner>justinoue@9oo91e.qjz9zk</owner>
+  <owner>chromeos-flex-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of a token-based enrollment that was triggered by the
     following OOBE config source: {OobeConfigSource}.
@@ -3815,8 +3815,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.UserInfoFetch.HttpErrorCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-12-01">
-  <owner>vincb@google.com</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>vincb@9oo91e.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the http error code when there is a network error that comes with a
     http error code.
@@ -3828,8 +3828,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.UserInfoFetch.Status"
     enum="EnterpriseUserInfoFetchStatus" expires_after="2026-12-01">
-  <owner>vincb@google.com</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>vincb@9oo91e.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the status of fetching user info when doing registration for user
     policy.
@@ -3840,8 +3840,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.UserPolicy.Count" units="policies"
     expires_after="2026-05-03">
-  <owner>vincb@google.com</owner>
-  <owner>ftirelo@chromium.org</owner>
+  <owner>vincb@9oo91e.qjz9zk</owner>
+  <owner>ftirelo@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of user policies that are active when using a managed
     account.
@@ -3853,17 +3853,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.UserPolicyChromeOS.ChildUser.OAuthTokenError"
     enum="GoogleServiceAuthError" expires_after="2026-04-26">
-  <owner>longbowei@google.com</owner>
-  <owner>zhangwenyu@google.com</owner>
-  <owner>michaelpg@chromium.org</owner>
+  <owner>longbowei@9oo91e.qjz9zk</owner>
+  <owner>zhangwenyu@9oo91e.qjz9zk</owner>
+  <owner>michaelpg@ch40m1um.qjz9zk</owner>
   <summary>Failure reason for OAuth token fetch for child user.</summary>
 </histogram>
 
 <histogram name="Enterprise.UserPolicyChromeOS.InitialFetch.OAuth2Error"
     enum="GoogleServiceAuthError" expires_after="2026-07-10">
-  <owner>igorcov@chromium.org</owner>
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Service error during OAuth2 access token fetch.
 
@@ -3875,18 +3875,18 @@ chromium-metrics-reviews@google.com.
 <histogram name="Enterprise.UserPolicyChromeOS.ReregistrationResult"
     enum="EnterpriseUserPolicyChromeOSReregistrationResult"
     expires_after="2026-04-26">
-  <owner>hendrich@chromium.org</owner>
-  <owner>rbock@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
-  <owner>managed-devices@google.com</owner>
+  <owner>hendrich@ch40m1um.qjz9zk</owner>
+  <owner>rbock@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
+  <owner>managed-devices@9oo91e.qjz9zk</owner>
   <summary>Re-registration results after failed policy fetch.</summary>
 </histogram>
 
 <histogram
     name="Enterprise.UserRemoteCommand.Executed{Enterprise_RemoteCommandType}"
     enum="RemoteCommandExecutionStatus" expires_after="2026-11-01">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting status of executed user remote commands. The metric
     includes only signed user remote commands. Reports a final status of
@@ -3901,8 +3901,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.UserRemoteCommand.Received"
     enum="RemoteCommandReceivedStatus" expires_after="2026-11-01">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting received user remote commands. The metric includes
     signed user remote commands, both valid and invalid. Valid remote command is
@@ -3913,8 +3913,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.UserRemoteCommandInvalidations"
     enum="EnterprisePolicyInvalidations" expires_after="2026-11-01">
-  <owner>asumaneev@google.com</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>asumaneev@9oo91e.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     Events for counting user remote commands invalidations received with and
     without payloads. Invalidations indicate that there is a remote command to
@@ -3927,9 +3927,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.VerifiedAccess.SAML.DeviceTrustMatchesEndpoints"
     enum="Boolean" expires_after="2026-02-10">
-  <owner>lmasopust@google.com</owner>
-  <owner>rodmartin@chromium.org</owner>
-  <owner>cbe-device-trust-eng@google.com</owner>
+  <owner>lmasopust@9oo91e.qjz9zk</owner>
+  <owner>rodmartin@ch40m1um.qjz9zk</owner>
+  <owner>cbe-device-trust-eng@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when building a response for a challenge from Verified Access
     server for remote attestation during SAML authentication. This captures if
@@ -3940,9 +3940,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.VpdUpdateStatus" units="units"
     expires_after="2026-07-14">
-  <owner>igorcov@chromium.org</owner>
-  <owner>tnagel@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>tnagel@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     The status code (exit code or signal) from VPD update operation (Chrome OS).
   </summary>
@@ -3951,9 +3951,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.{ContentAnalysisProtocol}Request.{ContentAnalysisRequestType}.Duration"
     units="ms" expires_after="2026-05-17">
-  <owner>nancylanxiao@google.com</owner>
-  <owner>domfc@chromium.org</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the duration of scanning requests, parametrized by the protocol used
     and the type of content that's uploaded. It is logged once per user action
@@ -3967,9 +3967,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Enterprise.{ContentAnalysisProtocol}Request.{ContentAnalysisRequestType}.Result"
     enum="SafeBrowsingBinaryUploadResult" expires_after="2026-03-22">
-  <owner>nancylanxiao@google.com</owner>
-  <owner>domfc@chromium.org</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>domfc@ch40m1um.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of scanning requests, parametrized by the protocol used
     and the type of content that's uploaded. It is logged once per user action
@@ -3982,8 +3982,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.{Page}PromotionBannerAction"
     enum="PromotionBannerAction" expires_after="2026-04-26">
-  <owner>austinzzr@chromium.org</owner>
-  <owner>esalma@google.com</owner>
+  <owner>austinzzr@ch40m1um.qjz9zk</owner>
+  <owner>esalma@9oo91e.qjz9zk</owner>
   <summary>
     Record the action the user takes when the promotion banner is shown on the
     chrome://{Page} page. The action can be to either dismiss the page or click
@@ -3994,8 +3994,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.{Page}PromotionBannerDisplayed" enum="Boolean"
     expires_after="2026-04-12">
-  <owner>austinzzr@chromium.org</owner>
-  <owner>esalma@google.com</owner>
+  <owner>austinzzr@ch40m1um.qjz9zk</owner>
+  <owner>esalma@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of times the promotion banner on chrome://{Page} is
     visited and displayed or visited but not displayed.
@@ -4005,9 +4005,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Enterprise.{UploadEvent}.FileCount" units="count"
     expires_after="2026-03-28">
-  <owner>alshawwa@chromium.org</owner>
-  <owner>nancylanxiao@google.com</owner>
-  <owner>cbe-cep-eng@google.com</owner>
+  <owner>alshawwa@ch40m1um.qjz9zk</owner>
+  <owner>nancylanxiao@9oo91e.qjz9zk</owner>
+  <owner>cbe-cep-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of files uploaded for {UploadEvent} events. It is
     recorded once per user action. The user action may be a drag and drop event,
@@ -4021,10 +4021,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.AzureADJoinStatusCheckTime" units="ms"
     expires_after="2026-12-01">
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>ydago@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Time elapsed for checking the Azure AD join status. This is only recorded
     once during the first successful join status check.
@@ -4033,8 +4033,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.InDomain" enum="BooleanEnabled"
     expires_after="2026-12-01">
-  <owner>ydago@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the machine is part of an AD domain. This check is performed once at
     start-up on Windows.
@@ -4043,8 +4043,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.InvalidJsonPolicies" enum="EnterprisePolicies"
     expires_after="2025-12-01">
-  <owner>olsen@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@google.com</owner>
+  <owner>olsen@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@9oo91e.qjz9zk</owner>
   <summary>
     A set of policy rules that failed validation due to unparsable JSON, or JSON
     that did not match the schema. This validation happens on start-up and when
@@ -4058,8 +4058,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.InvalidPolicies" enum="EnterprisePolicies"
     expires_after="2026-12-01">
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>ydago@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
   <summary>
     A set of policy rules that were ignored due to integrity violations while
     parsing the policy data which happens on start-up and when the policy has
@@ -4069,7 +4069,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.InvalidPoliciesDetected"
     units="disabled policies" expires_after="2026-12-01">
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <owner>zmin@chomium.org</owner>
   <summary>
     The number of disabled policy entries on Windows due to integrity violations
@@ -4080,8 +4080,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsDomainJoined" enum="BooleanEnabled"
     expires_after="2026-12-01">
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the machine is joined to an AD domain. This check is performed once
     at start-up on Windows.
@@ -4090,8 +4090,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsEnterpriseUser" enum="BooleanEnabled"
     expires_after="2026-12-01">
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the machine is considered an enterprise user. An enterprise user is
     either in a domain, either local or cloud via AAD. This check is performed
@@ -4101,8 +4101,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsFullyManaged2" enum="IsFullyManagedBoolean"
     expires_after="2026-12-01">
-  <owner>twellington@google.com</owner>
-  <owner>tedchcoc@chromium.org</owner>
+  <owner>twellington@9oo91e.qjz9zk</owner>
+  <owner>tedchcoc@ch40m1um.qjz9zk</owner>
   <summary>
     On Android (OS version Lollipop+): Whether the device has a &quot;device
     owner&quot; app installed. This check is performed once on application
@@ -4112,10 +4112,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsJoinedToAzureAD" enum="BooleanEnabled"
     expires_after="2026-12-01">
-  <owner>igorruvinov@chromium.org</owner>
-  <owner>ydago@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>igorruvinov@ch40m1um.qjz9zk</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the machine is joined to an Azure AD domain or the user has added
     one or more work/school accounts to their login session. This check is
@@ -4125,8 +4125,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsLocalMachine" enum="Boolean"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the full machine name is the same as the short one, identifying a
     local machine. This check is performed once at start-up on Windows.
@@ -4135,8 +4135,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsLocalUser" enum="Boolean"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the currently logged in user is a local user or not, based on its
     SAM compatible user name and machine name. This check is performed once at
@@ -4146,8 +4146,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsManaged2" enum="BooleanEnabled"
     expires_after="2026-12-01">
-  <owner>zmin@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     On Windows: Whether the machine is managed via MDM. On macOS: Whether Chrome
     found a file of managed policies to follow. On Android (OS version
@@ -4159,8 +4159,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsManagedOrEnterpriseDevice"
     enum="BooleanEnabled" expires_after="2026-12-01">
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the machine is managed or part of an enterprise. This includes
     devices that are either in a domain or managed via MDM. This check is
@@ -4170,7 +4170,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.IsRunningOnManagedProfileDuration" units="ms"
     expires_after="2026-03-29">
-  <owner>nafisabedin@google.com</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Records the time it takes to calculate whether there is a profile owner or
@@ -4180,8 +4180,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.Mac.IsCurrentUserDomainUser" enum="Boolean"
     expires_after="2026-12-01">
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     On the Mac: Whether the current user has an enterprise identity in Open
     Directory. This check is performed once at start-up.
@@ -4190,8 +4190,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.Mac.IsDeviceDomainJoined" enum="Boolean"
     expires_after="2026-12-01">
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     On the Mac: Whether the machine is joined to a domain. This check is
     performed once at start-up.
@@ -4200,8 +4200,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.Mac.IsDeviceMDMEnrolledNew"
     enum="EnterpriseMacMDMStatusNew" expires_after="2026-12-01">
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>zmin@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>zmin@ch40m1um.qjz9zk</owner>
   <summary>
     On the Mac: Whether the machine is managed via MDM, with data obtained via a
     new method (profiles) that is only available in 10.13.4 or later. This check
@@ -4211,8 +4211,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.OSType" enum="OsSuite"
     expires_after="2026-12-01">
-  <owner>ydago@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <summary>
     The rough Windows suite we are running on. This check is performed once at
     start-up on Windows. The histogram was removed in 108 and reinstated in 111.
@@ -4221,7 +4221,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.SystemCallCount" units="count"
     expires_after="2026-04-12">
-  <owner>nafisabedin@google.com</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Records the number of system calls made when trying to determine whether
@@ -4231,8 +4231,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EnterpriseCheck.WindowsProfileType" enum="WindowsProfileType"
     expires_after="2026-04-05">
-  <owner>wfh@chromium.org</owner>
-  <owner>chrome-platform-security-core@google.com</owner>
+  <owner>wfh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-platform-security-core@9oo91e.qjz9zk</owner>
   <summary>
     The Windows profile type of the current user. This is obtained by calling
     the GetProfileType API once at start-up on Windows.
@@ -4241,8 +4241,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkedProfile.Check" enum="NetworkedProfileCheck"
     expires_after="2026-04-05">
-  <owner>pastarmovj@chromium.org</owner>
-  <owner>grt@chromium.org</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks events connected with checking whether the user profile is configured
     on a network share. Windows only.
@@ -4251,8 +4251,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SkyVault.LocalUserFilesCleanupCount" units="count"
     expires_after="2025-03-01">
-  <owner>poromov@chromium.org</owner>
-  <owner>ayaelattar@chromium.org</owner>
+  <owner>poromov@ch40m1um.qjz9zk</owner>
+  <owner>ayaelattar@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times cleanup of local files was initiated after user session
     startup. Recorded at every time accumulating number of previous calls in

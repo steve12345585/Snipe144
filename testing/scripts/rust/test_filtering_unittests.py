@@ -208,7 +208,7 @@ class SetOfFilterGroupsTests(fake_filesystem_unittest.TestCase):
     def test_combining_multiple_filters2(self):
         # This test corresponds to the second test under
         # test_executable_api.md#combining-multiple-filters
-        # TODO(lukasza@chromium.org): Figure out if the 3rd test example from
+        # TODO(lukasza@ch40m1um.qjz9zk): Figure out if the 3rd test example from
         # the docs has correct inputs+outputs (or if there are some typos).
         s = _SetOfTestFiltersGroups([
             _TestFiltersGroup.from_string('Foo.Bar.*'),

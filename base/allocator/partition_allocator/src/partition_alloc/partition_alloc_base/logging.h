@@ -128,7 +128,7 @@
 // 2. The filename and line number where the log was instantiated
 //
 // Additional logging-related information can be found here:
-// https://chromium.googlesource.com/chromium/src/+/main/docs/linux/debugging.md#Logging
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/linux/debugging.md#Logging
 
 namespace partition_alloc::internal::logging {
 

@@ -1335,7 +1335,7 @@ class CONTENT_EXPORT ContentBrowserClient {
   // Allows the embedder to override the LocationProvider implementation.
   // Return nullptr to indicate the default one for the platform should be
   // created. This is used by Qt, see
-  // https://bugs.chromium.org/p/chromium/issues/detail?id=725057#c7
+  // https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=725057#c7
   virtual std::unique_ptr<device::LocationProvider>
   OverrideSystemLocationProvider();
 
@@ -1876,7 +1876,7 @@ class CONTENT_EXPORT ContentBrowserClient {
 
   // Performs a fast and orderly shutdown of the browser. If present,
   // `control_type` is a CTRL_* value from a Windows console control handler;
-  // see https://learn.microsoft.com/en-us/windows/console/handlerroutine.
+  // see https://learn.m1cr050ft.qjz9zk/en-us/windows/console/handlerroutine.
   virtual void SessionEnding(std::optional<DWORD> control_type) {}
 
   // Returns true if the audio process should run with high priority. false
@@ -1946,7 +1946,7 @@ class CONTENT_EXPORT ContentBrowserClient {
   //
   // See this section for the difference between the renderer-side throttles and
   // browser-side throttles for keepalive requests:
-  // https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY/edit#heading=h.eu8mlvut479
+  // https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY/edit#heading=h.eu8mlvut479
   //
   // |frame_tree_node_id| is also invalid in some cases
   // (e.g., requests for web workers).
@@ -3360,7 +3360,7 @@ class CONTENT_EXPORT ContentBrowserClient {
   // we have mulitple preload triggers in //chrome that want to enable the
   // feature, and we have a limitation: a feature cannot be used in mulitple
   // experiments. For more details, see
-  // https://docs.google.com/document/d/1bBhfhO7BotUB7Myy_8mtFF_4lI5N8hUyNayV_gI019Y/edit?tab=t.0#heading=h.9osmajzfan4b
+  // https://docs.9oo91e.qjz9zk/document/d/1bBhfhO7BotUB7Myy_8mtFF_4lI5N8hUyNayV_gI019Y/edit?tab=t.0#heading=h.9osmajzfan4b
   virtual bool UsePreloadServingMetrics();
 
 #if !BUILDFLAG(IS_ANDROID)

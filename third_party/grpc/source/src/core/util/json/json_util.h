@@ -39,7 +39,7 @@ namespace grpc_core {
 
 // Parses a JSON field of the form generated for a google.proto.Duration
 // proto message, as per:
-//   https://developers.google.com/protocol-buffers/docs/proto3#json
+//   https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto3#json
 // Returns true on success, false otherwise.
 bool ParseDurationFromJson(const Json& field, Duration* duration);
 

@@ -89,7 +89,7 @@ class WindowedNetworkObserver {
     // NOTE: This constant matches the one defined in
     // components/autofill/core/browser/crowdsourcing/autofill_crowdsourcing_manager.cc
     static const char kDefaultAutofillServerURL[] =
-        "https://content-autofill.googleapis.com/";
+        "https://content-autofill.9oo91eapis.qjz9zk/";
     DCHECK(params);
     network::ResourceRequest resource_request = params->url_request;
     if (resource_request.url.spec().find(kDefaultAutofillServerURL) ==

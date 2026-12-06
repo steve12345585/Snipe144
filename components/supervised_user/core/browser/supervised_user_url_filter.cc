@@ -215,9 +215,9 @@ bool IsNonStandardUrlScheme(const GURL& effective_url) {
 bool IsAlwaysAllowedHost(const GURL& effective_url) {
   // Allow navigations to allowed origins.
   constexpr auto kAllowedHosts = base::MakeFixedFlatSet<std::string_view>(
-      {"accounts.google.com", "families.google.com", "familylink.google.com",
-       "myaccount.google.com", "ogs.google.com", "policies.google.com",
-       "support.google.com", "myactivity.google.com"});
+      {"accounts.9oo91e.qjz9zk", "families.9oo91e.qjz9zk", "familylink.9oo91e.qjz9zk",
+       "myaccount.9oo91e.qjz9zk", "ogs.9oo91e.qjz9zk", "policies.9oo91e.qjz9zk",
+       "support.9oo91e.qjz9zk", "myactivity.9oo91e.qjz9zk"});
 
   return base::Contains(kAllowedHosts, effective_url.host());
 }
@@ -232,9 +232,9 @@ bool IsAlwaysAllowedUrlPrefix(const GURL& effective_url) {
       // Allow both the initial URL that is loaded, and the URL to which it may
       // redirect. The legacy counterparts are also allowed in case there were
       // tabs open.
-      "https://www.google.com/settings/chrome/sync",
-      "https://www.google.com/settings/chrome/data",
-      "https://chrome.google.com/sync", "https://chrome.google.com/data"};
+      "https://www.9oo91e.qjz9zk/settings/chrome/sync",
+      "https://www.9oo91e.qjz9zk/settings/chrome/data",
+      "https://chrome.9oo91e.qjz9zk/sync", "https://chrome.9oo91e.qjz9zk/data"};
 
   for (const char* allowedUrlPrefix : kAllowedUrlPrefixes) {
     if (base::StartsWith(effective_url.spec(), allowedUrlPrefix)) {
@@ -251,7 +251,7 @@ bool IsPlayStoreTermsOfServiceUrl(const GURL& effective_url) {
   static const char* kPlayTermsPath = "/play-terms";
   // Check Play Store terms of service.
   // path_piece is checked separately from the host to match international pages
-  // like https://play.google.com/intl/pt-BR_pt/about/play-terms/ or
+  // like https://play.9oo91e.qjz9zk/intl/pt-BR_pt/about/play-terms/ or
   // https://play.google/intl/pt-BR_pt/play-terms/.
   return effective_url.SchemeIs(url::kHttpsScheme) &&
          (effective_url.host() == kPlayStoreHost &&
@@ -501,7 +501,7 @@ SupervisedUserURLFilter::Result SupervisedUserURLFilter::GetFilteringBehavior(
           FilteringBehaviorReason::DEFAULT};
 }
 
-// There may be conflicting patterns, say, "allow *.google.com" and "block
+// There may be conflicting patterns, say, "allow *.9oo91e.qjz9zk" and "block
 // www.google.*". To break the tie, we prefer blocklists over allowlists.
 // If there are no applicable manual overrides, we return INVALID.
 FilteringBehavior SupervisedUserURLFilter::GetManualFilteringBehaviorForURL(

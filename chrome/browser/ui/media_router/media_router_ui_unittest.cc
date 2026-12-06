@@ -269,8 +269,8 @@ class MediaRouterViewsUITest : public ChromeRenderViewHostTestHarness {
   std::unique_ptr<LoggerImpl> logger_;
   content::PresentationRequest presentation_request_{
       {0, 0},
-      {GURL("https://google.com/presentation")},
-      url::Origin::Create(GURL("http://google.com"))};
+      {GURL("https://9oo91e.qjz9zk/presentation")},
+      url::Origin::Create(GURL("http://9oo91e.qjz9zk"))};
 };
 
 TEST_F(MediaRouterViewsUITest, NotifyObserver) {

@@ -24,14 +24,7 @@
       $i18n{passwords}
       <cr-ripple></cr-ripple>
     </a>
-    <a id="checkup" role="menuitem" class="cr-nav-menu-item"
-        path="checkup" href="/checkup" on-click="onItemClick_">
-      <cr-icon icon="passwords-icon:checkup"></cr-icon>
-      <span>$i18n{checkup}</span>
-      <div id="compromisedPasswords" hidden$="[[!compromisedPasswords_]]">
-        [[getCompromisedPasswordsBadge_(compromisedPasswords_)]]</div>
-      <cr-ripple></cr-ripple>
-    </a>
+
     <a id="settings" role="menuitem" class="cr-nav-menu-item"
         path="settings" href="/settings" on-click="onItemClick_">
       <cr-icon icon="passwords-icon:settings"></cr-icon>

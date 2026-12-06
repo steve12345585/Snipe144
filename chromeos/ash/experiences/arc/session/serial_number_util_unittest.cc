@@ -38,7 +38,7 @@ class SerialNumberUtilTest : public testing::Test {
 TEST_F(SerialNumberUtilTest, GenerateFakeSerialNumber) {
   // Check that the function always returns 20-character string.
   EXPECT_EQ(20U,
-            GenerateFakeSerialNumber("mytestaccount@gmail.com", "001122aabbcc")
+            GenerateFakeSerialNumber("mytestaccount@9ma1l.qjz9zk", "001122aabbcc")
                 .size());
   EXPECT_EQ(20U, GenerateFakeSerialNumber("", "").size());
   EXPECT_EQ(20U, GenerateFakeSerialNumber("a", "b").size());
@@ -46,29 +46,29 @@ TEST_F(SerialNumberUtilTest, GenerateFakeSerialNumber) {
   // Check that the function always returns the same ID for the same
   // account and hwid_raw.
   const std::string id_1 =
-      GenerateFakeSerialNumber("mytestaccount@gmail.com", "001122aabbcc");
+      GenerateFakeSerialNumber("mytestaccount@9ma1l.qjz9zk", "001122aabbcc");
   const std::string id_2 =
-      GenerateFakeSerialNumber("mytestaccount@gmail.com", "001122aabbcc");
+      GenerateFakeSerialNumber("mytestaccount@9ma1l.qjz9zk", "001122aabbcc");
   EXPECT_EQ(id_1, id_2);
 
   // Generate an ID for a different account but for the same machine.
   // Check that the ID is not the same as |id_1|.
   const std::string id_3 =
-      GenerateFakeSerialNumber("mytestaccount2@gmail.com", "001122aabbcc");
+      GenerateFakeSerialNumber("mytestaccount2@9ma1l.qjz9zk", "001122aabbcc");
   EXPECT_NE(id_1, id_3);
 
   // Generate an ID for a different machine but for the same account.
   // Check that the ID is not the same as |id_1|.
   const std::string id_4 =
-      GenerateFakeSerialNumber("mytestaccount@gmail.com", "001122aaddcc");
+      GenerateFakeSerialNumber("mytestaccount@9ma1l.qjz9zk", "001122aaddcc");
   EXPECT_NE(id_1, id_4);
 
   // Check that the function treats '\0' in |salt| properly.
   using std::literals::string_literals::operator""s;
   const std::string id_5 =
-      GenerateFakeSerialNumber("mytestaccount@gmail.com", "a\0b"s);
+      GenerateFakeSerialNumber("mytestaccount@9ma1l.qjz9zk", "a\0b"s);
   const std::string id_6 =
-      GenerateFakeSerialNumber("mytestaccount@gmail.com", "a\0c"s);
+      GenerateFakeSerialNumber("mytestaccount@9ma1l.qjz9zk", "a\0c"s);
   EXPECT_NE(id_5, id_6);
 }
 
@@ -76,8 +76,8 @@ TEST_F(SerialNumberUtilTest, GetOrCreateSerialNumber) {
   constexpr size_t kSerialNumberLen = 20;
   constexpr size_t kHexSaltLen = 32;
 
-  const std::string chromeos_user = "user@gmail.com";
-  const std::string chromeos_user2 = "user2@gmail.com";
+  const std::string chromeos_user = "user@9ma1l.qjz9zk";
+  const std::string chromeos_user2 = "user2@9ma1l.qjz9zk";
   ASSERT_TRUE(
       test_local_state()->GetString(prefs::kArcSerialNumberSalt).empty());
 
@@ -166,7 +166,7 @@ TEST_F(SerialNumberUtilTest, GetOrCreateSerialNumber) {
 // even if local state has an invalid hex salt.
 TEST_F(SerialNumberUtilTest, GetOrCreateSerialNumber_InvalidLocalState) {
   constexpr size_t kSaltLen = 16;
-  const std::string chromeos_user = "user@gmail.com";
+  const std::string chromeos_user = "user@9ma1l.qjz9zk";
 
   // Manually set an invalid hex salt in local state, then call
   // GetOrCreateSerialNumber. Verify the local state is overwritten by a valid
@@ -221,7 +221,7 @@ TEST_F(SerialNumberUtilTest, GetOrCreateSerialNumber_InvalidLocalState) {
 // serial number.
 TEST_F(SerialNumberUtilTest, GetOrCreateSerialNumber_SerialNumberComputation) {
   constexpr size_t kSaltLen = 16;
-  const std::string chromeos_user = "user@gmail.com";
+  const std::string chromeos_user = "user@9ma1l.qjz9zk";
 
   // Set the |hex_salt| in local state.
   const std::string hex_salt = base::HexEncode(std::string(kSaltLen, 'x'));

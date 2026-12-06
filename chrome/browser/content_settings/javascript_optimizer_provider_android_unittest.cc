@@ -28,7 +28,7 @@ using safe_browsing::AdvancedProtectionStatusManager;
 using safe_browsing::AdvancedProtectionStatusManagerFactory;
 using testing::_;
 
-const char* kTestUrl = "https://www.google.com/";
+const char* kTestUrl = "https://www.9oo91e.qjz9zk/";
 
 class TestAdvancedProtectionStatusManager
     : public AdvancedProtectionStatusManager {

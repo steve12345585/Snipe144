@@ -1523,7 +1523,7 @@ TEST_F(AutofillExternalDelegatePlusAddressTest,
                               _));
   const AutofillProfile profile = test::GetFullProfile();
   pdm().address_data_manager().AddProfile(profile);
-  const std::u16string email = u"example@gmail.com";
+  const std::u16string email = u"example@9ma1l.qjz9zk";
   std::vector<Suggestion> suggestions;
   suggestions.emplace_back(/*main_text=*/email, SuggestionType::kAddressEntry);
   suggestions[0].payload =

@@ -82,7 +82,7 @@ TEST_F(OmniboxAutofocusURLLoaderThrottleTest, WillStartRequest) {
 
   CreateThrottle();
   network::ResourceRequest request;
-  request.url = GURL("https://www.google.com");
+  request.url = GURL("https://www.9oo91e.qjz9zk");
   bool defer = false;
   throttle_->WillStartRequest(&request, &defer);
 
@@ -102,7 +102,7 @@ TEST_F(OmniboxAutofocusURLLoaderThrottleTest,
 
   // When redirecting to a non-Google URL, the header name should be added to
   // the list of headers to remove.
-  redirect_info.new_url = GURL("https://www.not-google.com");
+  redirect_info.new_url = GURL("https://www.not-9oo91e.qjz9zk");
   throttle_->WillRedirectRequest(&redirect_info, response_head, nullptr,
                                  &to_be_removed_headers, nullptr, nullptr);
   EXPECT_EQ(to_be_removed_headers.size(), 1u);
@@ -117,7 +117,7 @@ TEST_F(OmniboxAutofocusURLLoaderThrottleTest,
   network::mojom::URLResponseHead response_head;
 
   // When redirecting to another Google URL, the header should not be removed.
-  redirect_info.new_url = GURL("https://www.google.com");
+  redirect_info.new_url = GURL("https://www.9oo91e.qjz9zk");
   throttle_->WillRedirectRequest(&redirect_info, response_head, nullptr,
                                  &to_be_removed_headers, nullptr, nullptr);
   EXPECT_TRUE(to_be_removed_headers.empty());

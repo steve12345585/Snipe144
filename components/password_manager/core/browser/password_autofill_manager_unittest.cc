@@ -688,7 +688,7 @@ TEST_F(PasswordAutofillManagerTest, ExtractSuggestionsInSigninPending) {
 
   // Signing and simulating SigninPending state.
   signin::MakePrimaryAccountAvailable(client.GetIdentityManager(),
-                                      "test@gmail.com",
+                                      "test@9ma1l.qjz9zk",
                                       signin::ConsentLevel::kSignin);
   signin::SetInvalidRefreshTokenForPrimaryAccount(client.GetIdentityManager());
 

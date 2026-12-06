@@ -43,7 +43,7 @@ namespace {
 
 // The URL to download an album's photos from a user's Google Photos library.
 constexpr char kGooglePhotosAlbumUrl[] =
-    "https://photosfirstparty-pa.googleapis.com/v1/chromeos/"
+    "https://photosfirstparty-pa.9oo91eapis.qjz9zk/v1/chromeos/"
     "collectionById:read";
 
 // The collectionById endpoint accepts a "return_order" parameter that
@@ -53,12 +53,12 @@ constexpr char kGooglePhotosAlbumShuffledOrder[] = "2";
 
 // The URL to download the owned albums in a user's Google Photos library.
 constexpr char kGooglePhotosAlbumsUrl[] =
-    "https://photosfirstparty-pa.googleapis.com/v1/chromeos/"
+    "https://photosfirstparty-pa.9oo91eapis.qjz9zk/v1/chromeos/"
     "userCollections:read";
 
 // The URL to download the shared albums in a user's Google Photos library.
 constexpr char kGooglePhotosSharedAlbumsUrl[] =
-    "https://photosfirstparty-pa.googleapis.com/v1/chromeos/"
+    "https://photosfirstparty-pa.9oo91eapis.qjz9zk/v1/chromeos/"
     "sharedCollections:read";
 
 constexpr net::NetworkTrafficAnnotationTag
@@ -79,7 +79,7 @@ constexpr net::NetworkTrafficAnnotationTag
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "cros-p13n-eng@google.com"
+            email: "cros-p13n-eng@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -96,7 +96,7 @@ constexpr net::NetworkTrafficAnnotationTag
 
 // The URL to download whether the user is allowed to access Google Photos data.
 constexpr char kGooglePhotosEnabledUrl[] =
-    "https://photosfirstparty-pa.googleapis.com/v1/chromeos/userenabled:read";
+    "https://photosfirstparty-pa.9oo91eapis.qjz9zk/v1/chromeos/userenabled:read";
 
 constexpr net::NetworkTrafficAnnotationTag
     kGooglePhotosEnabledTrafficAnnotation =
@@ -114,7 +114,7 @@ constexpr net::NetworkTrafficAnnotationTag
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "cros-p13n-eng@google.com"
+            email: "cros-p13n-eng@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -131,11 +131,11 @@ constexpr net::NetworkTrafficAnnotationTag
 
 // The URL to download a photo from a user's Google Photos library.
 constexpr char kGooglePhotosPhotoUrl[] =
-    "https://photosfirstparty-pa.googleapis.com/v1/chromeos/itemById:read";
+    "https://photosfirstparty-pa.9oo91eapis.qjz9zk/v1/chromeos/itemById:read";
 
 // The URL to download all visible photos in a user's Google Photos library.
 constexpr char kGooglePhotosPhotosUrl[] =
-    "https://photosfirstparty-pa.googleapis.com/v1/chromeos/userItems:read";
+    "https://photosfirstparty-pa.9oo91eapis.qjz9zk/v1/chromeos/userItems:read";
 
 constexpr net::NetworkTrafficAnnotationTag
     kGooglePhotosPhotosTrafficAnnotation =
@@ -159,7 +159,7 @@ constexpr net::NetworkTrafficAnnotationTag
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "cros-p13n-eng@google.com"
+            email: "cros-p13n-eng@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -304,7 +304,7 @@ void GooglePhotosFetcher<T>::OnTokenReceived(
   // compatibility with the client or just has nothing to return. Append a
   // special parameter to request that the server always serializes repeated
   // proto fields and any other fields which might otherwise be omitted by
-  // default (https://cloud.google.com/apis/docs/system-parameters#definitions).
+  // default (https://cloud.9oo91e.qjz9zk/apis/docs/system-parameters#definitions).
   resource_request->url = net::AppendOrReplaceQueryParameter(
       service_url, "$outputDefaults", "true");
 

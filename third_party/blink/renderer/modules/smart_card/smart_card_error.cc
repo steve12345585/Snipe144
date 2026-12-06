@@ -39,7 +39,7 @@ void SmartCardError::MaybeReject(
   switch (mojom_error) {
     // SmartCardError:
     // The response code messages are mostly from
-    // https://learn.microsoft.com/en-us/windows/win32/secauthn/authentication-return-values,
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/secauthn/authentication-return-values,
     // which are also used by PCSC lite.
     case device::mojom::blink::SmartCardError::kNoService:
       resolver->Reject(MakeGarbageCollected<SmartCardError>(

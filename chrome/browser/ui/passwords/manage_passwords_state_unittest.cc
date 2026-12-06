@@ -655,8 +655,8 @@ TEST_F(ManagePasswordsStateTest, OpenPasswordDetailsBubble) {
   PasswordForm form;
   form.username_value = u"user";
   form.password_value = u"passw0rd";
-  form.signon_realm = "https://google.com/";
-  form.url = GURL("https://google.com");
+  form.signon_realm = "https://9oo91e.qjz9zk/";
+  form.url = GURL("https://9oo91e.qjz9zk");
 
   passwords_data().OpenPasswordDetailsBubble(form);
 

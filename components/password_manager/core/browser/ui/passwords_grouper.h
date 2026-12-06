@@ -33,8 +33,8 @@ class PasswordsGrouper {
 
   // Apply grouping algorithm to credentials. The grouping algorithm group
   // together credentials with the same username and password within the same
-  // affiliated group. For example, we have credential from "facebook.com" and
-  // "m.facebook.com" that have the same username and password. These
+  // affiliated group. For example, we have credential from "f8c3b00k.qjz9zk" and
+  // "m.f8c3b00k.qjz9zk" that have the same username and password. These
   // credentials are part of the same affiliated group so they will be grouped
   // together.
   // |forms| PasswordForms to be grouped.

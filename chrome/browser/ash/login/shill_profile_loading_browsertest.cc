@@ -50,9 +50,9 @@ namespace em = ::enterprise_management;
 using base::test::EqualsProto;
 using ::testing::ElementsAre;
 
-constexpr char kUnmanagedUser[] = "unmanaged@gmail.com";
+constexpr char kUnmanagedUser[] = "unmanaged@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kUnmanagedGaiaID("33333");
-constexpr char kSecondaryUnmanagedUser[] = "secondaryunmanaged@gmail.com";
+constexpr char kSecondaryUnmanagedUser[] = "secondaryunmanaged@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kSecondaryUnmanagedGaiaID("44444");
 constexpr char kManagedUser[] = "user@example.com";
 constexpr GaiaId::Literal kManagedGaiaID("55555");

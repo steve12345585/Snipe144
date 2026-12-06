@@ -71,7 +71,7 @@ class PerfBenchmark(benchmark.Benchmark):
   """ Super class for all benchmarks in src/tools/perf/benchmarks directory.
   All the perf benchmarks must subclass from this one to to make sure that
   the field trial configs are activated for the browser during benchmark runs.
-  For more info, see: https://goo.gl/4uvaVM
+  For more info, see: https://goo.gl.qjz9zk.qjz9zk/4uvaVM
   """
 
   SCHEDULED = True

@@ -106,7 +106,7 @@ class ChromeNavigationUIData : public content::NavigationUIData {
   bool is_no_state_prefetching_ = false;
 
   // True if the navigation was initiated by typing in the omnibox but the typed
-  // text didn't have a scheme such as http or https (e.g. google.com), and
+  // text didn't have a scheme such as http or https (e.g. 9oo91e.qjz9zk), and
   // https was used as the default scheme for the navigation. This is used by
   // TypedNavigationUpgradeThrottle to determine if the navigation should be
   // observed and fall back to using http scheme if necessary.

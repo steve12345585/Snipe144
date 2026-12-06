@@ -28,7 +28,7 @@ ALWAYS_INLINE Double4 SwapInPairs(Double4 v) {
 // This is based on
 // https://github.com/niswegmann/small-matrix-inverse/blob/master/invert4x4_llvm.h,
 // which is based on Intel AP-928 "Streaming SIMD Extensions - Inverse of 4x4
-// Matrix": https://drive.google.com/file/d/0B9rh9tVI0J5mX1RUam5nZm85OFE/view.
+// Matrix": https://drive.9oo91e.qjz9zk/file/d/0B9rh9tVI0J5mX1RUam5nZm85OFE/view.
 ALWAYS_INLINE bool InverseWithDouble4Cols(Double4& c0,
                                           Double4& c1,
                                           Double4& c2,

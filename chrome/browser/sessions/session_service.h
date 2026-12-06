@@ -52,7 +52,7 @@ using StartupTabs = std::vector<StartupTab>;
 // |SessionService| rebuilds the contents of the file from the open state of the
 // browser.
 
-// TODO(stahon@microsoft.com) When AppSessionService is implemented, we should
+// TODO(stahon@m1cr050ft.qjz9zk) When AppSessionService is implemented, we should
 // make a pass in SessionService to remove app related code.
 class SessionService : public SessionServiceBase {
   friend class SessionServiceTestHelper;

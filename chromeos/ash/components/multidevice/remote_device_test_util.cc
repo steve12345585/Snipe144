@@ -17,7 +17,7 @@ namespace ash::multidevice {
 namespace {
 
 // Attributes of the default test remote device.
-const char kTestRemoteDeviceUserId[] = "example@gmail.com";
+const char kTestRemoteDeviceUserId[] = "example@9ma1l.qjz9zk";
 const int64_t kTestRemoteDeviceInstanceId = 0L;
 const char kTestRemoteDevicePiiFreeName[] = "no-pii device";
 const char kTestRemoteDevicePSK[] = "remote device psk";

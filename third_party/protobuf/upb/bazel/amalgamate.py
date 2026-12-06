@@ -2,7 +2,7 @@
 #
 # Protocol Buffers - Google's data interchange format
 # Copyright 2023 Google LLC.  All rights reserved.
-# https://developers.google.com/protocol-buffers/
+# https://developers.9oo91e.qjz9zk/protocol-buffers/
 #
 # Redistribution and use in source and binary forms, with or without
 # modification, are permitted provided that the following conditions are
@@ -80,7 +80,7 @@ class Amalgamator:
           "// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH"
           " DAMAGE"
       ) and not lines[0].startswith(
-          "// https://developers.google.com/open-source/licenses/bsd"
+          "// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd"
       ):
         lines.pop(0)
       lines.pop(0)

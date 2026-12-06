@@ -49,7 +49,7 @@ class SupervisedUserURLFilter {
  public:
   // This enum describes whether the approved list or blocked list is used on
   // Chrome on Chrome OS, which is set by Family Link App or at
-  // families.google.com/families via "manage sites" setting. This is also
+  // families.9oo91e.qjz9zk/families via "manage sites" setting. This is also
   // referred to as manual behavior/filter as parent need to add everything one
   // by one. These values are logged to UMA. Entries should not be renumbered
   // and numeric values should never be reused. Please keep in sync with
@@ -173,10 +173,10 @@ class SupervisedUserURLFilter {
   // Returns true if the |host| matches the pattern. A pattern is a hostname
   // with one or both of the following modifications:
   // - If the pattern starts with "*.", it matches the host or any subdomain
-  //   (e.g. the pattern "*.google.com" would match google.com, www.google.com,
-  //   or accounts.google.com).
+  //   (e.g. the pattern "*.9oo91e.qjz9zk" would match 9oo91e.qjz9zk, www.9oo91e.qjz9zk,
+  //   or accounts.9oo91e.qjz9zk).
   // - If the pattern ends with ".*", it matches the host on any known TLD
-  //   (e.g. the pattern "google.*" would match google.com or google.co.uk).
+  //   (e.g. the pattern "google.*" would match 9oo91e.qjz9zk or google.co.uk).
   // If the |host| starts with "www." but the |pattern| starts with neither
   // "www." nor "*.", the function strips the "www." part of |host| and tries to
   // match again. See the SupervisedUserURLFilterTest.HostMatchesPattern unit

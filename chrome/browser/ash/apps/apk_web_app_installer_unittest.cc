@@ -24,8 +24,8 @@ namespace {
 
 arc::mojom::WebAppInfoPtr GetWebAppInfo() {
   return arc::mojom::WebAppInfo::New("Fake App Title",
-                                     "https://www.google.com/index.html",
-                                     "https://www.google.com/", 0xFFAABBCC);
+                                     "https://www.9oo91e.qjz9zk/index.html",
+                                     "https://www.9oo91e.qjz9zk/", 0xFFAABBCC);
 }
 
 constexpr int kGeneratedIconSize = 128;
@@ -113,9 +113,9 @@ TEST_F(ApkWebAppInstallerTest, IconDecodeCallsWebAppInstallManager) {
 
   EXPECT_EQ(u"Fake App Title",
             apk_web_app_installer.web_app_install_info().title);
-  EXPECT_EQ(GURL("https://www.google.com/index.html"),
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk/index.html"),
             apk_web_app_installer.web_app_install_info().start_url());
-  EXPECT_EQ(GURL("https://www.google.com/"),
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk/"),
             apk_web_app_installer.web_app_install_info().scope);
   EXPECT_EQ(
       0xFFAABBCC,

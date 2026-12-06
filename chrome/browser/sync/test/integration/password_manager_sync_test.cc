@@ -204,7 +204,7 @@ class PasswordManagerSyncTest : public SyncTest {
     // by the test server.
     command_line->AppendSwitchASCII(
         switches::kGaiaUrl,
-        https_test_server()->GetURL("accounts.google.com", "/").spec());
+        https_test_server()->GetURL("accounts.9oo91e.qjz9zk", "/").spec());
 
     mock_cert_verifier_.SetUpCommandLine(command_line);
   }
@@ -720,7 +720,7 @@ IN_PROC_BROWSER_TEST_F(PasswordManagerSyncTest,
 
   // Navigate to a Gaia signin form and submit a credential for the primary
   // account.
-  NavigateToFileHttps(web_contents, "accounts.google.com",
+  NavigateToFileHttps(web_contents, "accounts.9oo91e.qjz9zk",
                       "/password/simple_password.html");
   FillAndSubmitPasswordForm(
       web_contents,
@@ -749,14 +749,14 @@ IN_PROC_BROWSER_TEST_F(PasswordManagerSyncTest,
 
   // Navigate to a Gaia signin form and submit a credential for an account that
   // is *not* the primary one.
-  NavigateToFileHttps(web_contents, "accounts.google.com",
+  NavigateToFileHttps(web_contents, "accounts.9oo91e.qjz9zk",
                       "/password/simple_password.html");
   // The call ensures that the form wasn't submitted too quickly before the
   // password store returned something. Otherwise, the password prompt won't be
   // shown.
   GetAllLoginsFromProfilePasswordStore();
   GetAllLoginsFromAccountPasswordStore();
-  FillAndSubmitPasswordForm(web_contents, "different-user@gmail.com", "pass");
+  FillAndSubmitPasswordForm(web_contents, "different-user@9ma1l.qjz9zk", "pass");
 
   // Since the submitted credential is *not* for the primary account, Chrome
   // should offer to save it normally.
@@ -771,7 +771,7 @@ IN_PROC_BROWSER_TEST_F(PasswordManagerSyncTest,
   // The password for the primary account is already saved.
   AddLocalCredential(CreateTestPasswordForm(
       GetClient(0)->GetEmailForAccount(SyncTestAccount::kDefaultAccount),
-      "pass", GetHttpsOrigin("accounts.google.com")));
+      "pass", GetHttpsOrigin("accounts.9oo91e.qjz9zk")));
 
   SetupSyncTransportWithPasswordAccountStorage();
 
@@ -779,7 +779,7 @@ IN_PROC_BROWSER_TEST_F(PasswordManagerSyncTest,
 
   // Navigate to a Gaia signin form and submit a new password for the primary
   // account.
-  NavigateToFileHttps(web_contents, "accounts.google.com",
+  NavigateToFileHttps(web_contents, "accounts.9oo91e.qjz9zk",
                       "/password/simple_password.html");
   // The call ensures that the form wasn't submitted too quickly before the
   // password store returned something. Otherwise, the password prompt won't be

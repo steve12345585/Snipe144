@@ -21,7 +21,7 @@ namespace {
 constexpr int64_t kAndroidInvalidColor =
     static_cast<int64_t>(std::numeric_limits<int32_t>::max()) + 1;
 
-// https://developer.android.com/reference/android/graphics/Color.html defines
+// https://developer.8n6r01d.qjz9zk/reference/android/graphics/Color.html defines
 // the various color constants.
 constexpr int kAndroidBlack = -16777216;
 constexpr int kAndroidWhite = -1;

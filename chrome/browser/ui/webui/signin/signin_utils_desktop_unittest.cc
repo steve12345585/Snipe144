@@ -55,21 +55,21 @@ class CanOfferSigninTest : public testing::Test {
 
 TEST_F(CanOfferSigninTest, NoProfile) {
   SigninUIError error =
-      CanOfferSignin(nullptr, GaiaId("12345"), "user@gmail.com",
+      CanOfferSignin(nullptr, GaiaId("12345"), "user@9ma1l.qjz9zk",
                      /*allow_account_from_other_profile=*/false);
   EXPECT_FALSE(error.IsOk());
-  EXPECT_EQ(error, SigninUIError::Other("user@gmail.com"));
+  EXPECT_EQ(error, SigninUIError::Other("user@9ma1l.qjz9zk"));
 }
 
 TEST_F(CanOfferSigninTest, Default) {
-  EXPECT_TRUE(CanOfferSignin(profile(), GaiaId("12345"), "user@gmail.com",
+  EXPECT_TRUE(CanOfferSignin(profile(), GaiaId("12345"), "user@9ma1l.qjz9zk",
                              /*allow_account_from_other_profile=*/false)
                   .IsOk());
 }
 
 TEST_F(CanOfferSigninTest, ProfileConnected) {
   const AccountInfo account_info = signin::MakePrimaryAccountAvailable(
-      IdentityManagerFactory::GetForProfile(profile()), "foo@gmail.com",
+      IdentityManagerFactory::GetForProfile(profile()), "foo@9ma1l.qjz9zk",
       signin::ConsentLevel::kSync);
 
   EXPECT_TRUE(CanOfferSignin(profile(), account_info.gaia, account_info.email,
@@ -79,32 +79,32 @@ TEST_F(CanOfferSigninTest, ProfileConnected) {
                              /*allow_account_from_other_profile=*/false)
                   .IsOk());
   SigninUIError error =
-      CanOfferSignin(profile(), account_info.gaia, "user@gmail.com",
+      CanOfferSignin(profile(), account_info.gaia, "user@9ma1l.qjz9zk",
                      /*allow_account_from_other_profile=*/false);
   EXPECT_FALSE(error.IsOk());
-  EXPECT_EQ(error, SigninUIError::WrongReauthAccount("user@gmail.com",
+  EXPECT_EQ(error, SigninUIError::WrongReauthAccount("user@9ma1l.qjz9zk",
                                                      account_info.email));
 }
 
 TEST_F(CanOfferSigninTest, UsernameNotAllowed) {
-  SetAllowedUsernamePattern("*.google.com");
+  SetAllowedUsernamePattern("*.9oo91e.qjz9zk");
 
   SigninUIError error =
-      CanOfferSignin(profile(), GaiaId("12345"), "foo@gmail.com",
+      CanOfferSignin(profile(), GaiaId("12345"), "foo@9ma1l.qjz9zk",
                      /*allow_account_from_other_profile=*/false);
   EXPECT_FALSE(error.IsOk());
   EXPECT_EQ(error, SigninUIError::UsernameNotAllowedByPatternFromPrefs(
-                       "foo@gmail.com"));
+                       "foo@9ma1l.qjz9zk"));
 }
 
 TEST_F(CanOfferSigninTest, NoSigninCookies) {
   AllowSigninCookies(false);
 
   SigninUIError error =
-      CanOfferSignin(profile(), GaiaId("12345"), "user@gmail.com",
+      CanOfferSignin(profile(), GaiaId("12345"), "user@9ma1l.qjz9zk",
                      /*allow_account_from_other_profile=*/false);
   EXPECT_FALSE(error.IsOk());
-  EXPECT_EQ(error, SigninUIError::Other("user@gmail.com"));
+  EXPECT_EQ(error, SigninUIError::Other("user@9ma1l.qjz9zk"));
 }
 
 class CanOfferSigninWithSigninToSyncFeatureTest
@@ -119,7 +119,7 @@ class CanOfferSigninWithSigninToSyncFeatureTest
 TEST_P(CanOfferSigninWithSigninToSyncFeatureTest,
        OtherProfileAlreadySyncingWithAccount) {
   const AccountInfo first_account_info = signin::MakePrimaryAccountAvailable(
-      IdentityManagerFactory::GetForProfile(profile()), "foo@gmail.com",
+      IdentityManagerFactory::GetForProfile(profile()), "foo@9ma1l.qjz9zk",
       signin::ConsentLevel::kSync);
 
   Profile* second_profile = CreateTestingProfile("second");
@@ -137,7 +137,7 @@ TEST_P(CanOfferSigninWithSigninToSyncFeatureTest,
       switches::kBypassAccountAlreadyUsedByAnotherProfileCheck);
 
   const AccountInfo first_account_info = signin::MakePrimaryAccountAvailable(
-      IdentityManagerFactory::GetForProfile(profile()), "foo@gmail.com",
+      IdentityManagerFactory::GetForProfile(profile()), "foo@9ma1l.qjz9zk",
       signin::ConsentLevel::kSync);
 
   Profile* second_profile = CreateTestingProfile("second");
@@ -150,7 +150,7 @@ TEST_P(CanOfferSigninWithSigninToSyncFeatureTest,
 TEST_P(CanOfferSigninWithSigninToSyncFeatureTest,
        OtherProfileAlreadySignedInWithAccount) {
   const AccountInfo first_account_info = signin::MakePrimaryAccountAvailable(
-      IdentityManagerFactory::GetForProfile(profile()), "foo@gmail.com",
+      IdentityManagerFactory::GetForProfile(profile()), "foo@9ma1l.qjz9zk",
       signin::ConsentLevel::kSignin);
 
   Profile* second_profile = CreateTestingProfile("second");

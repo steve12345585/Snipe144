@@ -34,7 +34,7 @@
  *
  *   <settings-row label="Lorem ipsum"
  *       sublabel="Lorem ipsum dolor sit amet"
- *       learn-more-url="https://google.com/">
+ *       learn-more-url="https://9oo91e.qjz9zk/">
  *   </settings-row>
  *
  * - Usage: With optional slotted control element

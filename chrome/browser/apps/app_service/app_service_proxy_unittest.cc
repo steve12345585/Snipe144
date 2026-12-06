@@ -707,7 +707,7 @@ TEST_F(AppServiceProxyPreferredAppsTest, PreferredAppsWriteBeforeInit) {
 
 TEST_F(AppServiceProxyPreferredAppsTest, PreferredAppsPersistency) {
   const char kAppId1[] = "abcdefg";
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
   {
     base::RunLoop run_loop_read;
@@ -810,8 +810,8 @@ TEST_F(AppServiceProxyPreferredAppsTest, PreferredAppsOverlapSupportedLink) {
   const char kAppId1[] = "abcdefg";
   const char kAppId2[] = "hijklmn";
 
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
-  GURL filter_url_2 = GURL("http://www.google.com.au/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
+  GURL filter_url_2 = GURL("http://www.9oo91e.qjz9zk.au/abc");
   GURL filter_url_3 = GURL("https://www.abc.com/abc");
 
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
@@ -899,8 +899,8 @@ TEST_F(AppServiceProxyPreferredAppsTest, PreferredAppsDuplicatedSupportedLink) {
 
   const char kAppId1[] = "abcdefg";
 
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
-  GURL filter_url_2 = GURL("http://www.google.com.au/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
+  GURL filter_url_2 = GURL("http://www.9oo91e.qjz9zk.au/abc");
   GURL filter_url_3 = GURL("https://www.abc.com/abc");
 
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);

@@ -37,10 +37,10 @@ constexpr net::NetworkTrafficAnnotationTag kSocketTrafficAnnotiation =
             "A peer Nearby device that receives this data."
           internal {
             contacts {
-              email: "jackshira@google.com"
+              email: "jackshira@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-cross-device-eng@google.com"
+              email: "chromeos-cross-device-eng@9oo91e.qjz9zk"
             }
           }
           user_data {

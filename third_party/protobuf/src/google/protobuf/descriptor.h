@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: kenton@google.com (Kenton Varda)
+// Author: kenton@9oo91e.qjz9zk (Kenton Varda)
 //  Based on original Protocol Buffers design by
 //  Sanjay Ghemawat, Jeff Dean, and others.
 //
@@ -599,7 +599,7 @@ class PROTOBUF_EXPORT Descriptor : private internal::SymbolBase {
 
   // The number of extensions defined nested within this message type's scope.
   // See doc:
-  // https://developers.google.com/protocol-buffers/docs/proto#nested-extensions
+  // https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto#nested-extensions
   //
   // Note that the extensions may be extending *other* messages.
   //

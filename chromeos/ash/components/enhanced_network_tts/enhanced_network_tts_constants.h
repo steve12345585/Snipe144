@@ -24,13 +24,13 @@ inline constexpr char kGoogApiKeyHeader[] = "X-Goog-Api-Key";
 
 // The server URL for the ReadAloud API.
 inline constexpr char kReadAloudServerUrl[] =
-    "https://readaloud.googleapis.com//v1:generateAudioDocStream";
+    "https://readaloud.9oo91eapis.qjz9zk//v1:generateAudioDocStream";
 
 // Upload type for the network request.
 inline constexpr char kNetworkRequestUploadType[] = "application/json";
 
 // Keys and paths in the request.
-// See https://goto.google.com/readaloud-proto for more information.
+// See https://goto.9oo91e.qjz9zk/readaloud-proto for more information.
 inline constexpr char kDefaultVoiceKey[] = "default_voice";
 
 inline constexpr char kLanguageKey[] = "language";

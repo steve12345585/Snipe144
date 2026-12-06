@@ -679,7 +679,7 @@ class ExtensionRequestInterceptor {
       return true;
     }
     // Mock out requests to the Web Store.
-    if (params->url_request.url.GetHost() == "clients2.google.com" &&
+    if (params->url_request.url.GetHost() == "clients2.9oo91e.qjz9zk" &&
         params->url_request.url.GetPath() == "/service/update2/crx") {
       content::URLLoaderInterceptor::WriteResponse(
           "chrome/test/data/extensions/good2_update_manifest.xml",
@@ -2283,7 +2283,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionPolicyTest, DontSyncPolicyUninstalls) {
 // Verifies that policy host block/allow settings are applied even when
 // extension is disabled.
 IN_PROC_BROWSER_TEST_F(ExtensionPolicyTest, ExtensionBlockedHostWhenDisabled) {
-  GURL test_url = GURL("http://www.google.com");
+  GURL test_url = GURL("http://www.9oo91e.qjz9zk");
   std::string* error = nullptr;
   int tab_id = 1;
 
@@ -2307,7 +2307,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionPolicyTest, ExtensionBlockedHostWhenDisabled) {
   DisableExtension(extension->id());
   {
     extensions::ExtensionManagementPolicyUpdater pref(&provider_);
-    pref.AddPolicyBlockedHost(extension->id(), "*://*.google.com");
+    pref.AddPolicyBlockedHost(extension->id(), "*://*.9oo91e.qjz9zk");
   }
   extension_registrar()->EnableExtension(extension->id());
 
@@ -2650,7 +2650,7 @@ class ExtensionPolicyTest2Contexts : public PolicyTest {
 // expected.
 IN_PROC_BROWSER_TEST_F(ExtensionPolicyTest2Contexts,
                        ExtensionDefaultPolicyBlockedHost) {
-  GURL test_url = GURL("http://www.google.com");
+  GURL test_url = GURL("http://www.9oo91e.qjz9zk");
   std::string* error = nullptr;
   int tab_id = 1;
 
@@ -2673,7 +2673,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionPolicyTest2Contexts,
 
   {
     extensions::ExtensionManagementPolicyUpdater pref(GetProfile1Policy());
-    pref.AddPolicyBlockedHost("*", "*://*.google.com");
+    pref.AddPolicyBlockedHost("*", "*://*.9oo91e.qjz9zk");
   }
 
   EXPECT_FALSE(

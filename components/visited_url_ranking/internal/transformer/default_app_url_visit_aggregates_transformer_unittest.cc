@@ -27,7 +27,7 @@
 namespace visited_url_ranking {
 
 constexpr char kSampleUrl[] = "https://www.foo.com";
-constexpr char kUrlForDefaultApp[] = "https://docs.google.com/presentation/u/0";
+constexpr char kUrlForDefaultApp[] = "https://docs.9oo91e.qjz9zk/presentation/u/0";
 
 class DefaultAppURLVisitAggregatesTransformerTest
     : public URLVisitAggregatesTransformerTest {

@@ -14,7 +14,7 @@
 #include "partition_alloc/partition_alloc_base/cxx_wrapper/algorithm.h"
 
 // Prototype for ProcessPrng.
-// See: https://learn.microsoft.com/en-us/windows/win32/seccng/processprng
+// See: https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/seccng/processprng
 extern "C" {
 BOOL WINAPI ProcessPrng(PBYTE pbData, SIZE_T cbData);
 }

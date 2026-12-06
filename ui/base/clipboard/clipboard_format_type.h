@@ -63,7 +63,7 @@ class COMPONENT_EXPORT(UI_BASE_CLIPBOARD_TYPES) ClipboardFormatType {
 #if BUILDFLAG(IS_WIN)
   // ANSI formats. Only Windows differentiates between ANSI and UNICODE formats
   // in ClipboardFormatType. Reference:
-  // https://docs.microsoft.com/en-us/windows/win32/learnwin32/working-with-strings
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/learnwin32/working-with-strings
   static const ClipboardFormatType& UrlAType();
   static const ClipboardFormatType& PlainTextAType();
   static const ClipboardFormatType& FilenameAType();
@@ -165,7 +165,7 @@ class COMPONENT_EXPORT(UI_BASE_CLIPBOARD_TYPES) ClipboardFormatType {
   static std::map<LONG, ClipboardFormatType>& FileContentTypeMap();
 
   // FORMATETC:
-  // https://docs.microsoft.com/en-us/windows/desktop/com/the-formatetc-structure
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/com/the-formatetc-structure
   CHROME_FORMATETC data_;
 #elif defined(USE_AURA) || BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_FUCHSIA)
   explicit ClipboardFormatType(std::string_view native_format);

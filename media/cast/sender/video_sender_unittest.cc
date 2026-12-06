@@ -309,7 +309,7 @@ TEST_P(VideoSenderTest, MockEncoderGoldenCase) {
 
 // Make sure we properly handle the frame change callback, even if the encoded
 // frame result is nullptr. For more information on this test, see
-// https://issuetracker.google.com/393880773.
+// https://issuetracker.9oo91e.qjz9zk/393880773.
 TEST_P(VideoSenderTest, HandlesNullptrFrameChangeCallback) {
   CreateSender(EncoderType::kMock);
 

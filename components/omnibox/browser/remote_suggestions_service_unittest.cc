@@ -153,7 +153,7 @@ TEST_F(RemoteSuggestionsServiceTest, AttachCookies_ZeroPrefixSuggest) {
       GetUrlLoaderFactory());
 
   TemplateURLRef::SearchTermsArgs search_terms_args;
-  search_terms_args.current_page_url = "https://www.google.com/";
+  search_terms_args.current_page_url = "https://www.9oo91e.qjz9zk/";
   auto loader = service.StartZeroPrefixSuggestionsRequest(
       RemoteRequestType::kZeroSuggest, /*is_off_the_record=*/false,
       template_url_service().GetDefaultSearchProvider(), search_terms_args,
@@ -165,7 +165,7 @@ TEST_F(RemoteSuggestionsServiceTest, AttachCookies_ZeroPrefixSuggest) {
   EXPECT_TRUE(resource_request.site_for_cookies.IsEquivalent(
       net::SiteForCookies::FromUrl(resource_request.url)))
       << resource_request.site_for_cookies.ToDebugString();
-  const std::string kRequestUrl = "https://www.google.com/complete/search";
+  const std::string kRequestUrl = "https://www.9oo91e.qjz9zk/complete/search";
   EXPECT_EQ(kRequestUrl,
             resource_request.url.spec().substr(0, kRequestUrl.size()));
 }
@@ -183,7 +183,7 @@ TEST_F(RemoteSuggestionsServiceTest, AttachCookies_Suggest) {
       GetUrlLoaderFactory());
 
   TemplateURLRef::SearchTermsArgs search_terms_args;
-  search_terms_args.current_page_url = "https://www.google.com/";
+  search_terms_args.current_page_url = "https://www.9oo91e.qjz9zk/";
   auto loader = service.StartSuggestionsRequest(
       RemoteRequestType::kSearch, /*is_off_the_record=*/false,
       template_url_service().GetDefaultSearchProvider(), search_terms_args,
@@ -194,7 +194,7 @@ TEST_F(RemoteSuggestionsServiceTest, AttachCookies_Suggest) {
   EXPECT_TRUE(resource_request.site_for_cookies.IsEquivalent(
       net::SiteForCookies::FromUrl(resource_request.url)))
       << resource_request.site_for_cookies.ToDebugString();
-  const std::string kRequestUrl = "https://www.google.com/complete/search";
+  const std::string kRequestUrl = "https://www.9oo91e.qjz9zk/complete/search";
   EXPECT_EQ(kRequestUrl,
             resource_request.url.spec().substr(0, kRequestUrl.size()));
 }
@@ -211,7 +211,7 @@ TEST_F(RemoteSuggestionsServiceTest, AttachCookies_DeleteSuggest) {
       /*enterprise_search_aggregator_suggestions_service_*/ nullptr,
       GetUrlLoaderFactory());
   auto loader = service.StartDeletionRequest(
-      "https://google.com/complete/delete",
+      "https://9oo91e.qjz9zk/complete/delete",
       /*is_off_the_record=*/false, base::DoNothing());
 
   base::RunLoop().RunUntilIdle();
@@ -234,7 +234,7 @@ TEST_F(RemoteSuggestionsServiceTest, BypassCache) {
       GetUrlLoaderFactory());
 
   TemplateURLRef::SearchTermsArgs search_terms_args;
-  search_terms_args.current_page_url = "https://www.google.com/";
+  search_terms_args.current_page_url = "https://www.9oo91e.qjz9zk/";
   search_terms_args.bypass_cache = true;
   auto loader = service.StartZeroPrefixSuggestionsRequest(
       RemoteRequestType::kZeroSuggest, /*is_off_the_record=*/false,
@@ -248,7 +248,7 @@ TEST_F(RemoteSuggestionsServiceTest, BypassCache) {
   EXPECT_TRUE(resource_request.site_for_cookies.IsEquivalent(
       net::SiteForCookies::FromUrl(resource_request.url)))
       << resource_request.site_for_cookies.ToDebugString();
-  const std::string kRequestUrl = "https://www.google.com/complete/search";
+  const std::string kRequestUrl = "https://www.9oo91e.qjz9zk/complete/search";
   EXPECT_EQ(kRequestUrl,
             resource_request.url.spec().substr(0, kRequestUrl.size()));
 }
@@ -514,9 +514,9 @@ TEST_F(RemoteSuggestionsServiceTest, CrOSOverridenOrAppendedQueryParams) {
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -525,7 +525,7 @@ TEST_F(RemoteSuggestionsServiceTest, CrOSOverridenOrAppendedQueryParams) {
   endpoint_url = RemoteSuggestionsService::EndpointUrl(
       google_template_url, search_terms_args, SearchTermsData());
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/suggest?q=query&sclient=cros-launcher");
+            "https://www.9oo91e.qjz9zk/suggest?q=query&sclient=cros-launcher");
 }
 
 TEST_F(RemoteSuggestionsServiceTest,
@@ -533,9 +533,9 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}&client=chrome-compose");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}&client=chrome-compose");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}&client=chrome-compose";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}&client=chrome-compose";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -552,7 +552,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // chrome-compose param should not be getting overridden.
   ASSERT_EQ(
       endpoint_url.spec(),
-      "https://www.google.com/suggest?q=query&client=chrome-compose&azm=1");
+      "https://www.9oo91e.qjz9zk/suggest?q=query&client=chrome-compose&azm=1");
 }
 
 TEST_F(RemoteSuggestionsServiceTest,
@@ -560,9 +560,9 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -580,7 +580,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // No additional query params is appended for empty Lens suggest inputs.
   // iil is not expected to be sent for contextual searchbox requests.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs->set_encoded_request_id(
@@ -593,7 +593,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // No additional query params are appended for empty Lens suggest inputs
   // because send_gsession_vsrid_for_contextual_suggest is false.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs
@@ -603,7 +603,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Appended gsessionid and vsrids.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1&vsrid=vsrid&"
             "gsessionid=gsessionid");
 
@@ -614,7 +614,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Appended vit.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1&vit=vit&vsrid="
             "vsrid&gsessionid=gsessionid");
 }
@@ -630,9 +630,9 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -650,7 +650,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // No additional query params is appended for empty Lens suggest inputs.
   // iil is not expected to be sent for contextual searchbox requests.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs->set_encoded_request_id(
@@ -663,7 +663,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // No additional query params are appended for empty Lens suggest inputs
   // because send_gsession_vsrid_for_contextual_suggest is false.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs
@@ -673,7 +673,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Appended gsessionid and vsrids.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1&vsrid=vsrid&"
             "gsessionid=gsessionid");
 
@@ -684,7 +684,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Appended vit.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1&vit=vit&vsrid="
             "vsrid&gsessionid=gsessionid");
 }
@@ -700,9 +700,9 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -717,7 +717,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Just the client param is appended.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs->set_encoded_image_signals(
@@ -728,7 +728,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // The iil query param is appended.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal&iil=iil&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs->set_encoded_request_id(
@@ -745,7 +745,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // because send_gsession_vsrid_vit_for_lens_suggest and
   // send_vsint_for_lens_suggest are false.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal&iil=iil&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs
@@ -756,7 +756,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Appended gsessionid and vsrids.
   ASSERT_EQ(
       endpoint_url.spec(),
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "suggest?q=query&client=chrome-multimodal&iil=iil&gs_ps=1&vsrid=vsrid&"
       "gsessionid=gsessionid");
 
@@ -767,7 +767,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Appended vit.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal&iil=iil&gs_ps=1&vit=vit&"
             "vsrid=vsrid&"
             "gsessionid=gsessionid");
@@ -779,7 +779,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Appended vsint.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal&iil=iil&vsint=vsint&gs_"
             "ps=1&vit=vit&"
             "vsrid=vsrid&gsessionid=gsessionid");
@@ -790,9 +790,9 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -807,7 +807,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Just just the client param is appended.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal");
 
   search_terms_args.lens_overlay_suggest_inputs->set_encoded_image_signals(
@@ -818,7 +818,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // The iil query param is appended.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal&iil=iil");
 
   search_terms_args.lens_overlay_suggest_inputs->set_encoded_request_id(
@@ -835,7 +835,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // because send_gsession_vsrid_vit_for_lens_suggest and
   // send_vsint_for_lens_suggest are false.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal&iil=iil");
 
   search_terms_args.lens_overlay_suggest_inputs
@@ -845,7 +845,7 @@ TEST_F(RemoteSuggestionsServiceTest,
 
   // Appended gsessionid and vsrids.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-multimodal&iil=iil&vsrid=vsrid&"
             "gsessionid=gsessionid");
 
@@ -857,7 +857,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Appended vit.
   ASSERT_EQ(
       endpoint_url.spec(),
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "suggest?q=query&client=chrome-multimodal&iil=iil&vit=vit&vsrid=vsrid&"
       "gsessionid=gsessionid");
 
@@ -869,7 +869,7 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Appended vsint.
   ASSERT_EQ(
       endpoint_url.spec(),
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "suggest?q=query&client=chrome-multimodal&iil=iil&vsint=vsint&vit=vit&"
       "vsrid=vsrid&gsessionid=gsessionid");
 }
@@ -880,9 +880,9 @@ TEST_F(
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -902,7 +902,7 @@ TEST_F(
   // No additional query params are appended for empty Lens suggest inputs
   // because send_gsession_vsrid_for_contextual_suggest is false.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs
@@ -913,7 +913,7 @@ TEST_F(
   // Appended gsessionid and vsrids.
   ASSERT_EQ(
       endpoint_url.spec(),
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "suggest?q=query&client=chrome-contextual&gs_ps=1&vsrid=vsrid&gsessionid="
       "gsessionid");
 
@@ -925,7 +925,7 @@ TEST_F(
   // Appended vit.
   ASSERT_EQ(
       endpoint_url.spec(),
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "suggest?q=query&client=chrome-contextual&gs_ps=1&vit=vit&vsrid=vsrid&"
       "gsessionid=gsessionid");
 }
@@ -936,9 +936,9 @@ TEST_F(
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -958,7 +958,7 @@ TEST_F(
   // No additional query params are appended for empty Lens suggest inputs
   // because send_gsession_vsrid_for_contextual_suggest is false.
   ASSERT_EQ(endpoint_url.spec(),
-            "https://www.google.com/"
+            "https://www.9oo91e.qjz9zk/"
             "suggest?q=query&client=chrome-contextual&gs_ps=1");
 
   search_terms_args.lens_overlay_suggest_inputs
@@ -969,7 +969,7 @@ TEST_F(
   // Appended gsessionid and vsrids.
   ASSERT_EQ(
       endpoint_url.spec(),
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "suggest?q=query&client=chrome-contextual&gs_ps=1&vsrid=vsrid&gsessionid="
       "gsessionid");
 
@@ -981,7 +981,7 @@ TEST_F(
   // Appended vit.
   ASSERT_EQ(
       endpoint_url.spec(),
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "suggest?q=query&client=chrome-contextual&gs_ps=1&vit=vit&vsrid=vsrid&"
       "gsessionid=gsessionid");
 }
@@ -991,9 +991,9 @@ TEST_F(RemoteSuggestionsServiceTest,
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 
@@ -1023,7 +1023,7 @@ TEST_F(RemoteSuggestionsServiceTest,
       google_template_url, search_terms_args, SearchTermsData());
 
   // Nothing appended.
-  ASSERT_EQ(endpoint_url.spec(), "https://www.google.com/suggest?q=query");
+  ASSERT_EQ(endpoint_url.spec(), "https://www.9oo91e.qjz9zk/suggest?q=query");
 }
 
 TEST_F(RemoteSuggestionsServiceTest,
@@ -1090,9 +1090,9 @@ TEST_F(
   // Set up a Google search provider.
   TemplateURLData google_template_url_data;
   google_template_url_data.SetURL(
-      "https://www.google.com/search?q={searchTerms}");
+      "https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   google_template_url_data.suggestions_url =
-      "https://www.google.com/suggest?q={searchTerms}";
+      "https://www.9oo91e.qjz9zk/suggest?q={searchTerms}";
   google_template_url_data.id = SEARCH_ENGINE_GOOGLE;
   TemplateURL google_template_url(google_template_url_data);
 

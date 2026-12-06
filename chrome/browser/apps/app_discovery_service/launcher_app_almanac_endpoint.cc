@@ -33,7 +33,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           "to the server in over 24 hours."
         internal {
           contacts {
-            email: "cros-apps-foundation-system@google.com"
+            email: "cros-apps-foundation-system@9oo91e.qjz9zk"
           }
         }
         user_data: {

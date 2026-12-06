@@ -137,8 +137,8 @@ message_center::Notification CreateGoogleOneOfferNotification(
       message_center::SystemNotificationWarningLevel::NORMAL);
 }
 
-constexpr char kGoogleDriveDomainName[] = "drive.google.com";
-constexpr char kGooglePhotosDomainName[] = "photos.google.com";
+constexpr char kGoogleDriveDomainName[] = "drive.9oo91e.qjz9zk";
+constexpr char kGooglePhotosDomainName[] = "photos.9oo91e.qjz9zk";
 
 }  // namespace
 

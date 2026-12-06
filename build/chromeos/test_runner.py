@@ -167,7 +167,7 @@ class RemoteTest:
     # Traps SIGTERM and kills all child processes of cros_run_test when it's
     # caught. This will allow us to capture logs from the device if a test hangs
     # and gets timeout-killed by swarming. See also:
-    # https://chromium.googlesource.com/infra/luci/luci-py/+/main/appengine/swarming/doc/Bot.md#graceful-termination_aka-the-sigterm-and-sigkill-dance
+    # https://chromium.9oo91esource.qjz9zk/infra/luci/luci-py/+/main/appengine/swarming/doc/Bot.md#graceful-termination_aka-the-sigterm-and-sigkill-dance
     test_proc = None
 
     def _kill_child_procs(trapped_signal, _):
@@ -236,7 +236,7 @@ class RemoteTest:
         # 'ui_tree_Chinese Pinyin-你好.txt'. ResultDB's API rejects such
         # characters as an artifact ID, so force the file name down into ascii.
         # For more info, see:
-        # https://source.chromium.org/chromium/infra/infra/+/main:go/src/go.chromium.org/luci/resultdb/proto/v1/artifact.proto;drc=3bff13b8037ca76ec19f9810033d914af7ec67cb;l=46
+        # https://source.ch40m1um.qjz9zk/chromium/infra/infra/+/main:go/src/go.ch40m1um.qjz9zk/luci/resultdb/proto/v1/artifact.proto;drc=3bff13b8037ca76ec19f9810033d914af7ec67cb;l=46
         artifact_id = artifact_id.encode('ascii', 'replace').decode()
         artifact_id = artifact_id.replace('\\', '?')
         artifacts[artifact_id] = {
@@ -352,7 +352,7 @@ class TastTest(RemoteTest):
       return super().post_run(return_code)
 
     # See the link below for the format of the results:
-    # https://godoc.org/chromium.googlesource.com/chromiumos/platform/tast.git/src/chromiumos/cmd/tast/run#TestResult
+    # https://godoc.org/chromium.9oo91esource.qjz9zk/chromiumos/platform/tast.git/src/chromiumos/cmd/tast/run#TestResult
     with jsonlines.open(tast_results_path) as reader:
       tast_results = collections.deque(reader)
 
@@ -364,7 +364,7 @@ class TastTest(RemoteTest):
       # nanosecond precision.
       duration = dateutil.parser.parse(end) - dateutil.parser.parse(start)
       # If the duration is negative, Tast has likely reported an incorrect
-      # duration. See https://issuetracker.google.com/issues/187973541. Round
+      # duration. See https://issuetracker.9oo91e.qjz9zk/issues/187973541. Round
       # up to 0 in that case to avoid confusing RDB.
       duration_ms = max(duration.total_seconds() * 1000, 0)
       if bool(test['skipReason']):
@@ -377,7 +377,7 @@ class TastTest(RemoteTest):
       error_log = ''
       if errors:
         # See the link below for the format of these errors:
-        # https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform/tast/src/chromiumos/tast/cmd/tast/internal/run/resultsjson/resultsjson.go
+        # https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform/tast/src/chromiumos/tast/cmd/tast/internal/run/resultsjson/resultsjson.go
         primary_error_message = errors[0]['reason']
         for err in errors:
           error_log += err['stack'] + '\n'
@@ -1053,7 +1053,7 @@ def main():
   tast_test_parser = subparsers.add_parser(
       'tast',
       help='Runs a device-side set of Tast tests. For more details, see: '
-      'https://chromium.googlesource.com/chromiumos/platform/tast/+/main/docs/running_tests.md'
+      'https://chromium.9oo91esource.qjz9zk/chromiumos/platform/tast/+/main/docs/running_tests.md'
   )
   tast_test_parser.set_defaults(func=device_test)
   tast_test_parser.add_argument(

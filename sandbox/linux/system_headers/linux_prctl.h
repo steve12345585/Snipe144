@@ -16,7 +16,7 @@
 #endif
 
 // The PR_SET_VMA* symbols are originally from
-// https://android.googlesource.com/platform/bionic/+/lollipop-release/libc/private/bionic_prctl.h
+// https://android.9oo91esource.qjz9zk/platform/bionic/+/lollipop-release/libc/private/bionic_prctl.h
 // and were subsequently added to mainline Linux in Jan 2022.
 //
 // We conditionally define these symbols here to support older

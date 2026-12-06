@@ -416,7 +416,7 @@ IN_PROC_BROWSER_TEST_F(ChromeAppListModelUpdaterTest,
   // Simluate installation of an app pinned to shelf by default:
   // App with ash::kGmailAppId ID.
   auto gmail_info = web_app::WebAppInstallInfo::CreateWithStartUrlForTesting(
-      GURL("https://mail.google.com/mail/?usp=installed_webapp"));
+      GURL("https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp"));
   gmail_info->display_mode = blink::mojom::DisplayMode::kMinimalUi;
   web_app::test::InstallWebApp(profile(), std::move(gmail_info));
 
@@ -442,7 +442,7 @@ IN_PROC_BROWSER_TEST_F(ChromeAppListModelUpdaterTest,
   // Simluate installation of an app pinned to shelf by default after initial
   // sync data is merged: app with ash::kMessagesAppId ID.
   auto messages_info = web_app::WebAppInstallInfo::CreateWithStartUrlForTesting(
-      GURL("https://messages.google.com/web/"));
+      GURL("https://messages.9oo91e.qjz9zk/web/"));
   messages_info->display_mode = blink::mojom::DisplayMode::kMinimalUi;
   web_app::test::InstallWebApp(profile(), std::move(messages_info));
 

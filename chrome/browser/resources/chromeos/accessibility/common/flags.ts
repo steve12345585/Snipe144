@@ -34,7 +34,7 @@ export class Flags {
     const promises: Array<Promise<void>> = [];
     for (const flag of Object.values(FlagName)) {
       promises.push(new Promise(resolve => {
-        chrome.commandLinePrivate.hasSwitch(flag, result => {
+        ch40me.qjz9zkmandLinePrivate.hasSwitch(flag, result => {
           this.enabled_[flag] = result;
           resolve();
         });

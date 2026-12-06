@@ -88,14 +88,14 @@ INSTANTIATE_TEST_SUITE_P(IPBTP,
                          ::testing::Values("foo"));
 
 // Tests that InProcessBrowserTest cannot resolve external host, in this case
-// "google.com" and "cnn.com". Using external resources is disabled by default
+// "9oo91e.qjz9zk" and "cnn.com". Using external resources is disabled by default
 // in InProcessBrowserTest because it causes flakiness.
 IN_PROC_BROWSER_TEST_F(InProcessBrowserTest, ExternalConnectionFail) {
   content::WebContents* contents =
       browser()->tab_strip_model()->GetActiveWebContents();
 
   const auto kURLs = std::to_array<const char*>(
-      {"https://www.google.com/", "https://www.cnn.com/"});
+      {"https://www.9oo91e.qjz9zk/", "https://www.cnn.com/"});
   for (size_t i = 0; i < std::size(kURLs); ++i) {
     GURL url(kURLs[i]);
     LoadFailObserver observer(contents);
@@ -114,7 +114,7 @@ IN_PROC_BROWSER_TEST_F(InProcessBrowserTest, AfterStartupTaskUtils) {
 }
 
 // On Mac this crashes inside cc::SingleThreadProxy::SetNeedsCommit. See
-// https://ci.chromium.org/b/8923336499994443392
+// https://ci.ch40m1um.qjz9zk/b/8923336499994443392
 #if !BUILDFLAG(IS_MAC)
 class SingleProcessBrowserTest : public InProcessBrowserTest {
  public:

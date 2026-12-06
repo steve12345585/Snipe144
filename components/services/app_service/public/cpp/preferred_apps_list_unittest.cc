@@ -27,7 +27,7 @@ class PreferredAppListTest : public testing::Test {
   apps::IntentFilterPtr MakePathFilter(const std::string& pattern,
                                        apps::PatternMatchType match_type) {
     auto intent_filter =
-        apps_util::MakeSchemeAndHostOnlyFilter("https", "www.google.com");
+        apps_util::MakeSchemeAndHostOnlyFilter("https", "www.9oo91e.qjz9zk");
     intent_filter->AddSingleValueCondition(apps::ConditionType::kPath, pattern,
                                            match_type);
     return intent_filter;
@@ -40,16 +40,16 @@ class PreferredAppListTest : public testing::Test {
 // and find (or not find) the correct preferred app id for different
 // URLs.
 TEST_F(PreferredAppListTest, AddPreferredAppForURL) {
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter);
 
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(filter_url));
 
-  GURL url_in_scope = GURL("https://www.google.com/abcde");
+  GURL url_in_scope = GURL("https://www.9oo91e.qjz9zk/abcde");
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_in_scope));
 
-  GURL url_wrong_scheme = GURL("tel://www.google.com/");
+  GURL url_wrong_scheme = GURL("tel://www.9oo91e.qjz9zk/");
   EXPECT_EQ(std::nullopt,
             preferred_apps_.FindPreferredAppForUrl(url_wrong_scheme));
 
@@ -57,7 +57,7 @@ TEST_F(PreferredAppListTest, AddPreferredAppForURL) {
   EXPECT_EQ(std::nullopt,
             preferred_apps_.FindPreferredAppForUrl(url_wrong_host));
 
-  GURL url_not_in_scope = GURL("https://www.google.com/a");
+  GURL url_not_in_scope = GURL("https://www.9oo91e.qjz9zk/a");
   EXPECT_EQ(std::nullopt,
             preferred_apps_.FindPreferredAppForUrl(url_not_in_scope));
 }
@@ -71,7 +71,7 @@ TEST_F(PreferredAppListTest, TopLayerFilters) {
   GURL url_in_scope = GURL("tel://1234556/");
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_in_scope));
 
-  GURL url_not_in_scope = GURL("http://www.google.com");
+  GURL url_not_in_scope = GURL("http://www.9oo91e.qjz9zk");
   EXPECT_EQ(std::nullopt,
             preferred_apps_.FindPreferredAppForUrl(url_not_in_scope));
 }
@@ -87,12 +87,12 @@ TEST_F(PreferredAppListTest, MixLayerFilters) {
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_scheme_host);
 
   auto intent_filter_url =
-      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.google.com/"));
+      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.9oo91e.qjz9zk/"));
   preferred_apps_.AddPreferredApp(kAppId3, intent_filter_url);
 
   GURL url_1 = GURL("tel://1234556/");
   GURL url_2 = GURL("http://www.abc.com/");
-  GURL url_3 = GURL("https://www.google.com/");
+  GURL url_3 = GURL("https://www.9oo91e.qjz9zk/");
   GURL url_out_scope = GURL("https://www.abc.com/");
 
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_1));
@@ -105,7 +105,7 @@ TEST_F(PreferredAppListTest, MixLayerFilters) {
 // Test that when there are multiple preferred apps for one intent, the best
 // matching one will be picked.
 TEST_F(PreferredAppListTest, MultiplePreferredApps) {
-  GURL url = GURL("https://www.google.com/");
+  GURL url = GURL("https://www.9oo91e.qjz9zk/");
 
   auto intent_filter_scheme = apps_util::MakeSchemeOnlyFilter("https");
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_scheme);
@@ -113,13 +113,13 @@ TEST_F(PreferredAppListTest, MultiplePreferredApps) {
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url));
 
   auto intent_filter_scheme_host =
-      apps_util::MakeSchemeAndHostOnlyFilter("https", "www.google.com");
+      apps_util::MakeSchemeAndHostOnlyFilter("https", "www.9oo91e.qjz9zk");
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_scheme_host);
 
   EXPECT_EQ(kAppId2, preferred_apps_.FindPreferredAppForUrl(url));
 
   auto intent_filter_url =
-      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.google.com/"));
+      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.9oo91e.qjz9zk/"));
   preferred_apps_.AddPreferredApp(kAppId3, intent_filter_url);
 
   EXPECT_EQ(kAppId3, preferred_apps_.FindPreferredAppForUrl(url));
@@ -129,14 +129,14 @@ TEST_F(PreferredAppListTest, MultiplePreferredApps) {
 // condition values for a condition type.
 TEST_F(PreferredAppListTest, MultipleConditionValues) {
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(
-      GURL("https://www.google.com/"), /*omit_port_for_testing=*/true);
+      GURL("https://www.9oo91e.qjz9zk/"), /*omit_port_for_testing=*/true);
   apps_util::AddConditionValue(apps::ConditionType::kScheme, "http",
                                apps::PatternMatchType::kLiteral, intent_filter);
 
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter);
 
-  GURL url_https = GURL("https://www.google.com/");
-  GURL url_http = GURL("http://www.google.com/");
+  GURL url_https = GURL("https://www.9oo91e.qjz9zk/");
+  GURL url_http = GURL("http://www.9oo91e.qjz9zk/");
   GURL url_http_out_of_scope = GURL("http://www.abc.com/");
   GURL url_wrong_scheme = GURL("tel://1234567/");
 
@@ -161,10 +161,10 @@ TEST_F(PreferredAppListTest, DifferentPatterns) {
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_prefix);
   preferred_apps_.AddPreferredApp(kAppId3, intent_filter_glob);
 
-  GURL url_1 = GURL("https://www.google.com/bc");
-  GURL url_2 = GURL("https://www.google.com/abbb");
-  GURL url_3 = GURL("https://www.google.com/ccccccd");
-  GURL url_out_scope = GURL("https://www.google.com/dfg");
+  GURL url_1 = GURL("https://www.9oo91e.qjz9zk/bc");
+  GURL url_2 = GURL("https://www.9oo91e.qjz9zk/abbb");
+  GURL url_3 = GURL("https://www.9oo91e.qjz9zk/ccccccd");
+  GURL url_out_scope = GURL("https://www.9oo91e.qjz9zk/dfg");
 
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_1));
   EXPECT_EQ(kAppId2, preferred_apps_.FindPreferredAppForUrl(url_2));
@@ -175,7 +175,7 @@ TEST_F(PreferredAppListTest, DifferentPatterns) {
 
 // Test that for same intent filter, the app id will overwrite the old setting.
 TEST_F(PreferredAppListTest, OverwritePreferredApp) {
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter);
 
@@ -188,8 +188,8 @@ TEST_F(PreferredAppListTest, OverwritePreferredApp) {
 
 // Test that when overlap happens, the previous setting will be removed.
 TEST_F(PreferredAppListTest, OverlapPreferredApp) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
-  GURL filter_url_2 = GURL("http://www.google.com.au/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
+  GURL filter_url_2 = GURL("http://www.9oo91e.qjz9zk.au/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   apps_util::AddConditionValue(
       apps::ConditionType::kScheme, filter_url_2.GetScheme(),
@@ -217,8 +217,8 @@ TEST_F(PreferredAppListTest, OverlapPreferredApp) {
 
 // Test that the replaced app preferences is correct.
 TEST_F(PreferredAppListTest, ReplacedAppPreference) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
-  GURL filter_url_2 = GURL("http://www.google.com.au/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
+  GURL filter_url_2 = GURL("http://www.9oo91e.qjz9zk.au/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   apps_util::AddConditionValue(
       apps::ConditionType::kScheme, filter_url_2.GetScheme(),
@@ -293,7 +293,7 @@ TEST_F(PreferredAppListTest, ReplacedAppPreference) {
 }
 
 TEST_F(PreferredAppListTest, ReplacedAppPreferencesSameApp) {
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
 
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter);
@@ -306,8 +306,8 @@ TEST_F(PreferredAppListTest, ReplacedAppPreferencesSameApp) {
 }
 
 TEST_F(PreferredAppListTest, OverlapPreferencesSameApp) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
-  GURL filter_url_2 = GURL("http://www.google.com.au/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
+  GURL filter_url_2 = GURL("http://www.9oo91e.qjz9zk.au/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   apps_util::AddConditionValue(
       apps::ConditionType::kScheme, filter_url_2.GetScheme(),
@@ -334,8 +334,8 @@ TEST_F(PreferredAppListTest, OverlapPreferencesSameApp) {
 }
 
 TEST_F(PreferredAppListTest, AddSameEntry) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
-  GURL filter_url_2 = GURL("http://www.google.com.au/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
+  GURL filter_url_2 = GURL("http://www.9oo91e.qjz9zk.au/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   apps_util::AddConditionValue(
       apps::ConditionType::kScheme, filter_url_2.GetScheme(),
@@ -357,7 +357,7 @@ TEST_F(PreferredAppListTest, AddSameEntry) {
 // Test that for a single preferred app with URL filter, we can delete
 // the preferred app id.
 TEST_F(PreferredAppListTest, DeletePreferredAppForURL) {
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter);
 
@@ -388,13 +388,13 @@ TEST_F(PreferredAppListTest, DeleteForTopLayerFilters) {
 // condition values for a condition type.
 TEST_F(PreferredAppListTest, DeleteMultipleConditionValues) {
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(
-      GURL("https://www.google.com/"), /*omit_port_for_testing=*/true);
+      GURL("https://www.9oo91e.qjz9zk/"), /*omit_port_for_testing=*/true);
   apps_util::AddConditionValue(apps::ConditionType::kScheme, "http",
                                apps::PatternMatchType::kLiteral, intent_filter);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter);
 
-  GURL url_https = GURL("https://www.google.com/");
-  GURL url_http = GURL("http://www.google.com/");
+  GURL url_https = GURL("https://www.9oo91e.qjz9zk/");
+  GURL url_http = GURL("http://www.9oo91e.qjz9zk/");
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_https));
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_http));
 
@@ -416,9 +416,9 @@ TEST_F(PreferredAppListTest, DeleteDifferentPatterns) {
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_prefix);
   preferred_apps_.AddPreferredApp(kAppId3, intent_filter_glob);
 
-  GURL url_1 = GURL("https://www.google.com/bc");
-  GURL url_2 = GURL("https://www.google.com/abbb");
-  GURL url_3 = GURL("https://www.google.com/ccccccd");
+  GURL url_1 = GURL("https://www.9oo91e.qjz9zk/bc");
+  GURL url_2 = GURL("https://www.9oo91e.qjz9zk/abbb");
+  GURL url_3 = GURL("https://www.9oo91e.qjz9zk/ccccccd");
 
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_1));
   EXPECT_EQ(kAppId2, preferred_apps_.FindPreferredAppForUrl(url_2));
@@ -439,17 +439,17 @@ TEST_F(PreferredAppListTest, DeleteDifferentPatterns) {
 // to delete has more condition values compare with filter that was set.
 TEST_F(PreferredAppListTest, DeleteForNotCompletedFilter) {
   auto intent_filter_set =
-      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.google.com/"));
+      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.9oo91e.qjz9zk/"));
 
   auto intent_filter_to_delete =
-      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.google.com/"));
+      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.9oo91e.qjz9zk/"));
   apps_util::AddConditionValue(apps::ConditionType::kScheme, "http",
                                apps::PatternMatchType::kLiteral,
                                intent_filter_to_delete);
 
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_set);
 
-  GURL url = GURL("https://www.google.com/");
+  GURL url = GURL("https://www.9oo91e.qjz9zk/");
 
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url));
 
@@ -460,8 +460,8 @@ TEST_F(PreferredAppListTest, DeleteForNotCompletedFilter) {
 
 // Test that when there are more than one entry has overlap filter.
 TEST_F(PreferredAppListTest, DeleteOverlapFilters) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
-  GURL filter_url_2 = GURL("http://www.google.com.au/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
+  GURL filter_url_2 = GURL("http://www.9oo91e.qjz9zk.au/abc");
   GURL filter_url_3 = GURL("https://www.abc.com/abc");
   GURL filter_url_4 = GURL("http://www.example.com/abc");
 
@@ -510,7 +510,7 @@ TEST_F(PreferredAppListTest, DeleteOverlapFilters) {
 
 // Test that DeleteAppId() can delete the setting for one filter.
 TEST_F(PreferredAppListTest, DeleteAppIdForOneFilter) {
-  GURL filter_url = GURL("https://www.google.com/abc");
+  GURL filter_url = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(filter_url);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter);
 
@@ -524,7 +524,7 @@ TEST_F(PreferredAppListTest, DeleteAppIdForOneFilter) {
 // Test that when multiple filters set to the same app id, DeleteAppId() can
 // delete all of them.
 TEST_F(PreferredAppListTest, DeleteAppIdForMultipleFilters) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_1);
 
@@ -558,14 +558,14 @@ TEST_F(PreferredAppListTest, DeleteAppIdForMultipleFilters) {
 // delete them all.
 TEST_F(PreferredAppListTest, DeleteAppIdForMultipleConditionValues) {
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(
-      GURL("https://www.google.com/"), /*omit_port_for_testing=*/true);
+      GURL("https://www.9oo91e.qjz9zk/"), /*omit_port_for_testing=*/true);
   apps_util::AddConditionValue(apps::ConditionType::kScheme, "http",
                                apps::PatternMatchType::kLiteral, intent_filter);
 
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter);
 
-  GURL url_https = GURL("https://www.google.com/");
-  GURL url_http = GURL("http://www.google.com/");
+  GURL url_https = GURL("https://www.9oo91e.qjz9zk/");
+  GURL url_http = GURL("http://www.9oo91e.qjz9zk/");
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_https));
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(url_http));
 
@@ -577,7 +577,7 @@ TEST_F(PreferredAppListTest, DeleteAppIdForMultipleConditionValues) {
 // Test that for multiple filters set to different app ids, DeleteAppId() only
 // deletes the correct app id.
 TEST_F(PreferredAppListTest, DeleteAppIdForMultipleAppIds) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_1);
 
@@ -595,7 +595,7 @@ TEST_F(PreferredAppListTest, DeleteAppIdForMultipleAppIds) {
 
   EXPECT_EQ(kAppId2, preferred_apps_.FindPreferredAppForUrl(filter_url_3));
 
-  GURL filter_url_4 = GURL("https://www.google.com.au/");
+  GURL filter_url_4 = GURL("https://www.9oo91e.qjz9zk.au/");
   auto intent_filter_4 = apps_util::MakeIntentFilterForUrlScope(filter_url_4);
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_4);
 
@@ -631,7 +631,7 @@ TEST_F(PreferredAppListTest, DeleteAppIdForMultipleAppIds) {
 }
 
 TEST_F(PreferredAppListTest, DeleteSupportedLinks) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_1);
 
@@ -639,7 +639,7 @@ TEST_F(PreferredAppListTest, DeleteSupportedLinks) {
   auto intent_filter_2 = apps_util::MakeIntentFilterForUrlScope(filter_url_2);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_2);
 
-  GURL filter_url_3 = GURL("https://www.google.com.au/");
+  GURL filter_url_3 = GURL("https://www.9oo91e.qjz9zk.au/");
   auto intent_filter_3 = apps_util::MakeIntentFilterForUrlScope(filter_url_3);
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_3);
 
@@ -675,12 +675,12 @@ TEST_F(PreferredAppListTest, DeleteSupportedLinksForMultipleConditionValues) {
 // Test that FindPreferredAppsForFilters() returns an empty flat_set if there
 // are no matches.
 TEST_F(PreferredAppListTest, FindNoPreferredApps) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_1);
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(filter_url_1));
 
-  GURL filter_url_2 = GURL("https://www.google.com.au/");
+  GURL filter_url_2 = GURL("https://www.9oo91e.qjz9zk.au/");
   auto intent_filter_2 = apps_util::MakeIntentFilterForUrlScope(filter_url_2);
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_2);
 
@@ -701,12 +701,12 @@ TEST_F(PreferredAppListTest, FindNoPreferredApps) {
 // Tests that FindPreferredAppsForFilters() returns an app id if a match is
 // found.
 TEST_F(PreferredAppListTest, FindOnePreferredApps) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_1);
   EXPECT_EQ(kAppId1, preferred_apps_.FindPreferredAppForUrl(filter_url_1));
 
-  GURL filter_url_2 = GURL("https://www.google.com.au/");
+  GURL filter_url_2 = GURL("https://www.9oo91e.qjz9zk.au/");
   auto intent_filter_2 = apps_util::MakeIntentFilterForUrlScope(filter_url_2);
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_2);
 
@@ -729,7 +729,7 @@ TEST_F(PreferredAppListTest, FindOnePreferredApps) {
 // Tests that FindPreferredAppsForFilters() returns multiple app ids if matches
 // are made.
 TEST_F(PreferredAppListTest, FindMultiplePreferredApps) {
-  GURL filter_url_1 = GURL("https://www.google.com/abc");
+  GURL filter_url_1 = GURL("https://www.9oo91e.qjz9zk/abc");
   auto intent_filter_1 = apps_util::MakeIntentFilterForUrlScope(filter_url_1);
   preferred_apps_.AddPreferredApp(kAppId1, intent_filter_1);
 
@@ -747,7 +747,7 @@ TEST_F(PreferredAppListTest, FindMultiplePreferredApps) {
 
   EXPECT_EQ(kAppId2, preferred_apps_.FindPreferredAppForUrl(filter_url_3));
 
-  GURL filter_url_4 = GURL("https://www.google.com.au/");
+  GURL filter_url_4 = GURL("https://www.9oo91e.qjz9zk.au/");
   auto intent_filter_4 = apps_util::MakeIntentFilterForUrlScope(filter_url_4);
   preferred_apps_.AddPreferredApp(kAppId2, intent_filter_4);
 

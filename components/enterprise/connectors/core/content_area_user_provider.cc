@@ -20,25 +20,25 @@ namespace enterprise_connectors {
 namespace {
 
 const std::set<std::string_view>& GoogleDomains() {
-  static const std::set<std::string_view> kDomains = {"google.com"};
+  static const std::set<std::string_view> kDomains = {"9oo91e.qjz9zk"};
   return kDomains;
 }
 
 const std::set<std::string_view>& TabWorkspaceDomains() {
   static const std::set<std::string_view> kDomains = {
-      "mail.google.com",        "meet.google.com",
-      "calendar.google.com",    "drive.google.com",
-      "docs.google.com",        "sites.google.com",
-      "keep.google.com",        "script.google.com",
-      "cloudsearch.google.com", "console.cloud.google.com",
-      "datastudio.google.com",  "gemini.google.com",
+      "mail.9oo91e.qjz9zk",        "meet.9oo91e.qjz9zk",
+      "calendar.9oo91e.qjz9zk",    "drive.9oo91e.qjz9zk",
+      "docs.9oo91e.qjz9zk",        "sites.9oo91e.qjz9zk",
+      "keep.9oo91e.qjz9zk",        "script.9oo91e.qjz9zk",
+      "cloudsearch.9oo91e.qjz9zk", "console.cloud.9oo91e.qjz9zk",
+      "datastudio.9oo91e.qjz9zk",  "gemini.9oo91e.qjz9zk",
   };
   return kDomains;
 }
 
 const std::set<std::string_view>& FrameWorkspaceDomains() {
   static const std::set<std::string_view> kDomains = {
-      "ogs.google.com",
+      "ogs.9oo91e.qjz9zk",
   };
   return kDomains;
 }

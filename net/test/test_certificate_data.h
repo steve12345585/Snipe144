@@ -23,7 +23,7 @@ inline constexpr base::cstring_view kNistSPKIHash =
 // TODO(wtc): move these certificates to data files in the
 // src/net/data/ssl/certificates directory.
 
-// Google's 2009 cert. Lacks a SubjectAltName, but contains www.google.com in
+// Google's 2009 cert. Lacks a SubjectAltName, but contains www.9oo91e.qjz9zk in
 // the Subject CN field.
 
 inline constexpr unsigned char google_der[] = {

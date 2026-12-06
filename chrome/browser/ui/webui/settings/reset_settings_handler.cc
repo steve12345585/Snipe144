@@ -26,6 +26,19 @@
 #include "chrome/common/pref_names.h"
 #include "chrome/common/url_constants.h"
 #include "chrome/grit/generated_resources.h"
+// Google-only reset-settings labels; unbranded fallbacks.
+#ifndef IDS_SETTINGS_RESET_DSE
+#define IDS_SETTINGS_RESET_DSE IDS_SETTINGS_SEARCH
+#endif
+#ifndef IDS_SETTINGS_RESET_HOMEPAGE
+#define IDS_SETTINGS_RESET_HOMEPAGE IDS_SETTINGS_SHOW_HOME_BUTTON
+#endif
+#ifndef IDS_SETTINGS_RESET_PINNED_TABS
+#define IDS_SETTINGS_RESET_PINNED_TABS IDS_SETTINGS_ON_STARTUP
+#endif
+#ifndef IDS_SETTINGS_RESET_EXTENSIONS
+#define IDS_SETTINGS_RESET_EXTENSIONS IDS_MANAGE_EXTENSIONS
+#endif
 #include "components/prefs/pref_service.h"
 #include "components/search_engines/default_search_manager.h"
 #include "content/public/browser/web_ui.h"

@@ -7,8 +7,8 @@
 This file provides tools to performs shallow parsing for binary size analysis at
 chunk level, without comprehensive error detection.
 ARSC file format are extracted from:
-https://android.googlesource.com/platform/frameworks/base/+/master/libs/androidfw/include/androidfw/ResourceTypes.h
-https://android.googlesource.com/platform/frameworks/base/+/master/libs/androidfw/ResourceTypes.cpp
+https://android.9oo91esource.qjz9zk/platform/frameworks/base/+/master/libs/androidfw/include/androidfw/ResourceTypes.h
+https://android.9oo91esource.qjz9zk/platform/frameworks/base/+/master/libs/androidfw/ResourceTypes.cpp
 """
 
 import argparse

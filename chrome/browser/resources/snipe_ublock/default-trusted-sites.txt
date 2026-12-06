@@ -1,0 +1,47 @@
+# SnipeBrowser default uBlock Origin Trusted sites (pre-seeded on first run)
+# Each apex host also covers all of its subdomains in uBO.
+# Trusted = uBO does not filter on this host (ads / partner tags may run).
+
+# Snipe search (apex covers adclick.*, maps.*, movies.*, etc.)
+snipesearch.com
+snipesearch.asia
+snipesearch.info
+snipesearch.co.uk
+snipesearch.net
+snipesearch.org
+snipesearch.video
+
+# Snipe ecosystem
+snipesocial.co.uk
+snipepay.net
+snipe.pics
+snipeoffice.org
+freecoin.zone
+thereview.website
+
+# Partner / platform
+diamondapp.com
+openfund.com
+focus.xyz
+spacehey.com
+4up.eu
+
+# Ad / monetization networks (do not block our inventory sources)
+ethicalads.io
+media.net
+carbonads.net
+aads.com
+a-ads.com
+buysellads.com
+outbrain.com
+teads.com
+infolinks.com
+mantisadnetwork.com
+readthedocs.org
+
+# Streaming analytics / DRM helpers (Disney+ etc.)
+disneyplus.com
+conviva.com
+demtex.net
+demdex.net
+adobedtm.com

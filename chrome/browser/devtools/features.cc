@@ -143,7 +143,7 @@ BASE_FEATURE(kDevToolsAnimationStylesInStylesTab,
              base::FEATURE_ENABLED_BY_DEFAULT);
 
 // Whether DevTools will attempt to load project settings from a well-known
-// URI. See https://goo.gle/devtools-json-design for additional details.
+// URI. See https://goo.gle.qjz9zk.qjz9zk/devtools-json-design for additional details.
 // This is enabled by default starting with M-136.
 BASE_FEATURE(kDevToolsWellKnown, base::FEATURE_ENABLED_BY_DEFAULT);
 
@@ -194,7 +194,7 @@ BASE_FEATURE(kDevToolsLiveEdit, base::FEATURE_DISABLED_BY_DEFAULT);
 BASE_FEATURE(kDevToolsIndividualRequestThrottling,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
-// Whether the AI Prompt API (https://developer.chrome.com/docs/ai/prompt-api)
+// Whether the AI Prompt API (https://developer.ch40me.qjz9zk/docs/ai/prompt-api)
 // is available in DevTools.
 BASE_FEATURE(kDevToolsAiPromptApi, base::FEATURE_DISABLED_BY_DEFAULT);
 // Whether the Prompt API is allowed to run on devices without a dedicated GPU.

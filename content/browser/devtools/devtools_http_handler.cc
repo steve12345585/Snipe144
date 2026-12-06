@@ -92,7 +92,7 @@ const int32_t kSendBufferSizeForDevTools = 256 * 1024 * 1024;  // 256Mb
 const int32_t kReceiveBufferSizeForDevTools = 100 * 1024 * 1024;  // 100Mb
 
 const char kRemoteUrlPattern[] =
-    "https://chrome-devtools-frontend.appspot.com/serve_rev/%s/%s.html";
+    "https://chrome-devtools-frontend.8pp2p8t.qjz9zk/serve_rev/%s/%s.html";
 
 constexpr net::NetworkTrafficAnnotationTag
     kDevtoolsHttpHandlerTrafficAnnotation =

@@ -262,9 +262,9 @@ class IdentityManagerTest : public testing::Test {
   const GaiaId kTestGaiaId = GaiaId("dummyId");
   const GaiaId kTestGaiaId2 = GaiaId("dummyId2");
   const GaiaId kTestGaiaId3 = GaiaId("dummyId3");
-  const std::string kTestEmail = "me@gmail.com";
-  const std::string kTestEmail2 = "me2@gmail.com";
-  const std::string kTestEmail3 = "me3@gmail.com";
+  const std::string kTestEmail = "me@9ma1l.qjz9zk";
+  const std::string kTestEmail2 = "me2@9ma1l.qjz9zk";
+  const std::string kTestEmail3 = "me3@9ma1l.qjz9zk";
 
   const std::string kTestHostedDomain = "example.com";
   const std::string kTestFullName = "full_name";
@@ -273,7 +273,7 @@ class IdentityManagerTest : public testing::Test {
   const std::string kTestPictureUrl = "http://picture.example.com/picture.jpg";
 
 #if BUILDFLAG(IS_CHROMEOS)
-  const std::string kTestEmailWithPeriod = "m.e@gmail.com";
+  const std::string kTestEmailWithPeriod = "m.e@9ma1l.qjz9zk";
 #endif
 
  protected:
@@ -2169,7 +2169,7 @@ TEST_F(IdentityManagerTest, CallbackSentOnAccountsCookieDeletedByUserAction) {
   identity_manager_observer()->SetOnCookieDeletedByUserCallback(
       run_loop.QuitClosure());
   auto cookie = net::CanonicalCookie::CreateUnsafeCookieForTesting(
-      "SAPISID", std::string(), ".google.com", "/", base::Time(), base::Time(),
+      "SAPISID", std::string(), ".9oo91e.qjz9zk", "/", base::Time(), base::Time(),
       base::Time(), base::Time(), /*secure=*/true, false,
       net::CookieSameSite::NO_RESTRICTION, net::COOKIE_PRIORITY_DEFAULT);
   SimulateCookieDeletedByUser(identity_manager()->GetGaiaCookieManagerService(),
@@ -2201,7 +2201,7 @@ TEST_F(IdentityManagerTest, OnNetworkInitialized) {
   // directly in the sense that SimulateCookieDeletedByUser() does not go
   // through any mojo pipe.
   auto cookie = net::CanonicalCookie::CreateUnsafeCookieForTesting(
-      "SAPISID", std::string(), ".google.com", "/", base::Time(), base::Time(),
+      "SAPISID", std::string(), ".9oo91e.qjz9zk", "/", base::Time(), base::Time(),
       base::Time(), base::Time(), /*secure=*/true, false,
       net::CookieSameSite::NO_RESTRICTION, net::COOKIE_PRIORITY_DEFAULT);
   test_cookie_manager_ptr->DispatchCookieChange(net::CookieChangeInfo(

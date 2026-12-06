@@ -195,7 +195,7 @@ class CountingPolicyTest : public testing::Test {
       std::unique_ptr<Action::ActionVector> actions) {
     ASSERT_EQ(1, static_cast<int>(actions->size()));
     CheckAction(*actions->at(0), "punky", Action::ACTION_DOM_ACCESS, "lets", "",
-                "http://www.google.com/", "", "", 1);
+                "http://www.9oo91e.qjz9zk/", "", "", 1);
   }
 
   static void Arguments_GetTodaysActions(
@@ -204,7 +204,7 @@ class CountingPolicyTest : public testing::Test {
     CheckAction(*actions->at(0), "punky", Action::ACTION_API_CALL, "brewster",
                 "", "", "", "", 2);
     CheckAction(*actions->at(1), "punky", Action::ACTION_DOM_ACCESS, "lets", "",
-                "http://www.google.com/", "", "", 1);
+                "http://www.9oo91e.qjz9zk/", "", "", 1);
     CheckAction(*actions->at(2), "punky", Action::ACTION_API_CALL,
                 "extension.sendMessage", "[\"not\",\"stripped\"]", "", "", "",
                 1);
@@ -214,7 +214,7 @@ class CountingPolicyTest : public testing::Test {
       std::unique_ptr<Action::ActionVector> actions) {
     ASSERT_EQ(2, static_cast<int>(actions->size()));
     CheckAction(*actions->at(0), "punky", Action::ACTION_DOM_ACCESS, "lets", "",
-                "http://www.google.com/", "", "", 1);
+                "http://www.9oo91e.qjz9zk/", "", "", 1);
     CheckAction(*actions->at(1), "punky", Action::ACTION_API_CALL, "brewster",
                 "", "", "", "", 1);
   }
@@ -257,14 +257,14 @@ class CountingPolicyTest : public testing::Test {
     // These will be in the vector in reverse time order.
     ASSERT_EQ(5, static_cast<int>(actions->size()));
     CheckAction(*actions->at(0), "punky", Action::ACTION_DOM_ACCESS, "lets", "",
-                "http://www.google.com/", "Google", "http://www.args-url.com/",
+                "http://www.9oo91e.qjz9zk/", "Google", "http://www.args-url.com/",
                 1);
     CheckAction(*actions->at(1), "punky", Action::ACTION_DOM_ACCESS, "lets", "",
-                "http://www.google.com/", "Google", "", 1);
+                "http://www.9oo91e.qjz9zk/", "Google", "", 1);
     CheckAction(*actions->at(2), "punky", Action::ACTION_DOM_ACCESS, "lets", "",
                 "", "", "", 1);
     CheckAction(*actions->at(3), "punky", Action::ACTION_DOM_ACCESS, "lets", "",
-                "", "", "http://www.google.com/", 1);
+                "", "", "http://www.9oo91e.qjz9zk/", 1);
     CheckAction(*actions->at(4), "punky", Action::ACTION_DOM_ACCESS, "lets", "",
                 "", "", "", 1);
   }
@@ -479,13 +479,13 @@ TEST_F(CountingPolicyTest, GetTodaysActions) {
   action =
       new Action("punky", mock_clock_.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   action = new Action("scoobydoo", mock_clock_.Now(), Action::ACTION_DOM_ACCESS,
                       "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   CheckReadData(
@@ -515,19 +515,19 @@ TEST_F(CountingPolicyTest, GetOlderActions) {
   action = new Action("punky", mock_clock_.Now() - base::Days(3),
                       Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   action =
       new Action("punky", mock_clock_.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("too new");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   action = new Action("punky", mock_clock_.Now() - base::Days(7),
                       Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("too old");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   CheckReadData(policy, "punky", 3,
@@ -547,7 +547,7 @@ TEST_F(CountingPolicyTest, LogAndFetchFilteredActions) {
                            .Set("manifest_version", 2))
           .Build();
   ExtensionRegistrar::Get(profile_.get())->AddExtension(extension);
-  GURL gurl("http://www.google.com");
+  GURL gurl("http://www.9oo91e.qjz9zk");
 
   // Write some API calls
   scoped_refptr<Action> action_api = new Action(extension->id(),
@@ -591,13 +591,13 @@ TEST_F(CountingPolicyTest, LogAndFetchFilteredActions) {
           &CountingPolicyTest::RetrieveActions_FetchFilteredActions1));
 
   CheckReadFilteredData(
-      policy, "", Action::ACTION_DOM_ACCESS, "", "http://www.google.com/", "",
+      policy, "", Action::ACTION_DOM_ACCESS, "", "http://www.9oo91e.qjz9zk/", "",
       -1,
       base::BindOnce(
           &CountingPolicyTest::RetrieveActions_FetchFilteredActions1));
 
   CheckReadFilteredData(
-      policy, "", Action::ACTION_DOM_ACCESS, "", "http://www.google.com", "",
+      policy, "", Action::ACTION_DOM_ACCESS, "", "http://www.9oo91e.qjz9zk", "",
       -1,
       base::BindOnce(
           &CountingPolicyTest::RetrieveActions_FetchFilteredActions1));
@@ -687,7 +687,7 @@ TEST_F(CountingPolicyTest, StringTableCleaning) {
   scoped_refptr<Action> action =
       new Action("punky", mock_clock_.Now() - base::Days(7),
                  Action::ACTION_API_CALL, "brewster");
-  action->set_page_url(GURL("http://www.google.com/"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk/"));
   policy->ProcessAction(action);
 
   // Add an action which will not be expired, so that some strings will remain
@@ -841,7 +841,7 @@ TEST_F(CountingPolicyTest, RemoveAllURLs) {
   scoped_refptr<Action> action =
       new Action("punky", mock_clock_.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_page_title("Google");
   action->set_arg_url(GURL("http://www.args-url.com"));
   policy->ProcessAction(action);
@@ -891,7 +891,7 @@ TEST_F(CountingPolicyTest, RemoveSpecificURLs) {
   action->mutable_args().Append("vamoose");
   action->set_page_url(GURL("http://www.google1.com"));
   action->set_page_title("Google");
-  action->set_arg_url(GURL("http://www.google.com"));
+  action->set_arg_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   // This should have the page url cleared. The args url is deliberately not
@@ -909,7 +909,7 @@ TEST_F(CountingPolicyTest, RemoveSpecificURLs) {
   action =
       new Action("punky", mock_clock_.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_page_title("Google");
   action->set_arg_url(GURL("http://www.google1.com"));
   policy->ProcessAction(action);
@@ -919,7 +919,7 @@ TEST_F(CountingPolicyTest, RemoveSpecificURLs) {
   action =
       new Action("punky", mock_clock_.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_page_title("Google");
   action->set_arg_url(GURL("http://www.args-url.com"));
   action->set_count(5);
@@ -952,7 +952,7 @@ TEST_F(CountingPolicyTest, RemoveExtensionData) {
                  Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
   action->set_page_title("Google");
-  action->set_arg_url(GURL("http://www.google.com"));
+  action->set_arg_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
   policy->ProcessAction(action);
   policy->ProcessAction(action);
@@ -961,7 +961,7 @@ TEST_F(CountingPolicyTest, RemoveExtensionData) {
                                              Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
   action->set_page_title("Google");
-  action->set_arg_url(GURL("http://www.google.com"));
+  action->set_arg_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action2);
 
   policy->Flush();
@@ -1015,13 +1015,13 @@ TEST_F(CountingPolicyTest, DeleteDatabase) {
   action =
       new Action("punky", mock_clock_.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   action = new Action("scoobydoo", mock_clock_.Now(), Action::ACTION_DOM_ACCESS,
                       "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   CheckReadData(
@@ -1037,11 +1037,11 @@ TEST_F(CountingPolicyTest, DeleteDatabase) {
 
   // The following code tests that the caches of url and string tables were
   // cleared by the deletion above.
-  // https://code.google.com/p/chromium/issues/detail?id=341674.
+  // https://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=341674.
   action =
       new Action("punky", mock_clock_.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   CheckReadData(
@@ -1069,7 +1069,7 @@ TEST_F(CountingPolicyTest, DuplicateRows) {
   // Record two actions with distinct URLs.
   scoped_refptr<Action> action = base::MakeRefCounted<Action>(
       "punky", mock_clock_.Now(), Action::ACTION_API_CALL, "brewster");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   action = new Action("punky", mock_clock_.Now(), Action::ACTION_API_CALL,

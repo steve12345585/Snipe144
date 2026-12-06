@@ -1,8 +1,8 @@
 <structured-metrics>
 
 <project name="PopularDisplays">
-  <owner>markyacoub@google.com</owner>
-  <owner>chromeos-gfx-display@google.com</owner>
+  <owner>markyacoub@9oo91e.qjz9zk</owner>
+  <owner>chromeos-gfx-display@9oo91e.qjz9zk</owner>
   <id>none</id>
   <scope>device</scope>
   <key-rotation>90</key-rotation>
@@ -59,8 +59,8 @@
 </project>
 
 <project name="FastPair">
-  <owner>jackshira@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jackshira@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <id>none</id>
   <scope>profile</scope>
   <key-rotation>30</key-rotation>
@@ -201,8 +201,8 @@
 </project>
 
 <project name="Hindsight">
-  <owner>charleszhao@chromium.org</owner>
-  <owner>tby@chromium.org</owner>
+  <owner>charleszhao@ch40m1um.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -392,7 +392,7 @@
 </project>
 
 <project name="LauncherUsage">
-  <owner>tby@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -457,8 +457,8 @@
 </project>
 
 <project name="NearbyShare">
-  <owner>jackshira@chromium.org</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>jackshira@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <id>none</id>
   <scope>profile</scope>
   <key-rotation>30</key-rotation>
@@ -717,8 +717,8 @@
 </project>
 
 <project name="PhoneHub">
-  <owner>pushi@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>pushi@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <id>none</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -964,8 +964,8 @@
 </project>
 
 <project name="StructuredMetrics">
-  <owner>troywang@google.com</owner>
-  <owner>tby@chromium.org</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <scope>device</scope>
   <key-rotation>90</key-rotation>
@@ -990,7 +990,7 @@
 </project>
 
 <project name="CrOSEvents" cros_events="true" targets="webui,chromium">
-  <owner>troywang@google.com</owner>
+  <owner>troywang@9oo91e.qjz9zk</owner>
   <id>per-project</id>
   <scope>device</scope>
   <key-rotation>120</key-rotation>
@@ -3136,7 +3136,7 @@
 </project>
 
 <project name="DevTools">
-  <owner>dsv@chromium.org</owner>
+  <owner>dsv@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <scope>device</scope>
   <key-rotation>120</key-rotation>
@@ -3496,7 +3496,7 @@
 </project>
 
 <project name="TestProjectOne">
-  <owner>tby@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -3522,7 +3522,7 @@
 </project>
 
 <project name="TestProjectTwo">
-  <owner>tby@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -3554,7 +3554,7 @@
 </project>
 
 <project name="TestProjectThree">
-  <owner>tby@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>uma</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -3575,7 +3575,7 @@
 </project>
 
 <project name="TestProjectFour">
-  <owner>tby@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>per-project</id>
   <scope>device</scope>
   <key-rotation>90</key-rotation>
@@ -3596,7 +3596,7 @@
 </project>
 
 <project name="TestProjectFive">
-  <owner>tby@chromium.org</owner>
+  <owner>tby@ch40m1um.qjz9zk</owner>
   <id>none</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -3617,7 +3617,7 @@
 </project>
 
 <project name="TestProjectSix">
-  <owner>andrewbregger@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
   <id>none</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -3653,7 +3653,7 @@
 </project>
 
 <project name="TestProjectSeven">
-  <owner>andrewbregger@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
   <id>none</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>
@@ -3674,7 +3674,7 @@
 </project>
 
 <project name="SequencedTestProject" cros_events="true">
-  <owner>andrewbregger@google.com</owner>
+  <owner>andrewbregger@9oo91e.qjz9zk</owner>
   <id>per-project</id>
   <scope>profile</scope>
   <key-rotation>90</key-rotation>

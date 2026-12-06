@@ -145,7 +145,7 @@ TEST_F(JoinSessionTest, JoinSessionWithAndSucceed) {
   ::boca::UserIdentity student;
   student.set_gaia_id("1");
   student.set_full_name("Student one");
-  student.set_email("user@gmail.com");
+  student.set_email("user@9ma1l.qjz9zk");
   student.set_photo_url("http://photo");
 
   base::test::TestFuture<base::expected<std::unique_ptr<::boca::Session>,
@@ -168,7 +168,7 @@ TEST_F(JoinSessionTest, JoinSessionWithAndSucceed) {
   EXPECT_EQ("application/json", http_request.headers["Content-Type"]);
   auto* contentData =
       "{\"deviceInfo\":{\"deviceId\":\"deviceId\"},\"sessionJoinCode\":"
-      "\"code\",\"student\":{\"email\":\"user@gmail.com\",\"fullName\":"
+      "\"code\",\"student\":{\"email\":\"user@9ma1l.qjz9zk\",\"fullName\":"
       "\"Student one\",\"gaiaId\":\"1\",\"photoUrl\":\"http://photo\"}}";
   ASSERT_TRUE(http_request.has_content);
   EXPECT_EQ(contentData, http_request.content);
@@ -183,7 +183,7 @@ TEST_F(JoinSessionTest, JoinSessionAndFail) {
   ::boca::UserIdentity student;
   student.set_gaia_id("1");
   student.set_full_name("Student one");
-  student.set_email("user@gmail.com");
+  student.set_email("user@9ma1l.qjz9zk");
   student.set_photo_url("http://photo");
 
   base::test::TestFuture<base::expected<std::unique_ptr<::boca::Session>,
@@ -206,7 +206,7 @@ TEST_F(JoinSessionTest, JoinSessionAndFail) {
   EXPECT_EQ("application/json", http_request.headers["Content-Type"]);
   auto* contentData =
       "{\"deviceInfo\":{\"deviceId\":\"deviceId\"},\"sessionJoinCode\":"
-      "\"code\",\"student\":{\"email\":\"user@gmail.com\",\"fullName\":"
+      "\"code\",\"student\":{\"email\":\"user@9ma1l.qjz9zk\",\"fullName\":"
       "\"Student one\",\"gaiaId\":\"1\",\"photoUrl\":\"http://photo\"}}";
   ASSERT_TRUE(http_request.has_content);
   EXPECT_EQ(contentData, http_request.content);

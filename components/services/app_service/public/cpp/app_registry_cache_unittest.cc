@@ -218,7 +218,7 @@ class RecursiveObserver : public AppRegistryCache::Observer {
   std::string expected_name_for_p_;
   int expected_num_apps_;
   int num_apps_seen_on_app_update_;
-  AccountId account_id_ = AccountId::FromUserEmail("test@gmail.com");
+  AccountId account_id_ = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
   AppType app_type_ = AppType::kUnknown;
 
   // Records previously seen app names, keyed by app_id's, so we can check
@@ -399,7 +399,7 @@ class AppRegistryCacheTest : public testing::Test,
   int num_freshly_installed_ = 0;
 
  private:
-  AccountId account_id_ = AccountId::FromUserEmail("test@gmail.com");
+  AccountId account_id_ = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
   AppType app_type_ = AppType::kUnknown;
   int update_count_ = 0;
 };

@@ -42,7 +42,7 @@ class BackgroundGoogleStory2019(_BackgroundStory):
 
 class BackgroundFacebookMobileStory2019(_BackgroundStory):
   NAME = 'background:social:facebook:2019'
-  URL = 'https://www.facebook.com/rihanna'
+  URL = 'https://www.f8c3b00k.qjz9zk/rihanna'
   SUPPORTED_PLATFORMS = platforms.MOBILE_ONLY
   TAGS = [story_tags.HEALTH_CHECK, story_tags.YEAR_2019]
 

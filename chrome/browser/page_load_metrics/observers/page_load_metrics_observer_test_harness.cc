@@ -21,7 +21,7 @@ PageLoadMetricsObserverTestHarness::~PageLoadMetricsObserverTestHarness() =
 void PageLoadMetricsObserverTestHarness::SetUp() {
   ChromeRenderViewHostTestHarness::SetUp();
   SetContents(CreateTestWebContents());
-  NavigateAndCommit(GURL("http://www.google.com"));
+  NavigateAndCommit(GURL("http://www.9oo91e.qjz9zk"));
   // Page load metrics depends on UKM source URLs being recorded, so make sure
   // the SourceUrlRecorderWebContentsObserver is instantiated.
   ukm::InitializeSourceUrlRecorderForWebContents(web_contents());

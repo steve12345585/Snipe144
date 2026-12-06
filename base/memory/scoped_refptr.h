@@ -218,7 +218,7 @@ scoped_refptr<T> WrapRefCounted(const raw_ptr<T, Traits>& t) {
 //   }
 //
 // Also see Chromium's ownership and calling conventions:
-// https://chromium.googlesource.com/chromium/src/+/lkgr/styleguide/c++/c++.md#object-ownership-and-calling-conventions
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/lkgr/styleguide/c++/c++.md#object-ownership-and-calling-conventions
 // Specifically:
 //   If the function (at least sometimes) takes a ref on a refcounted object,
 //   declare the param as scoped_refptr<T>. The caller can decide whether it

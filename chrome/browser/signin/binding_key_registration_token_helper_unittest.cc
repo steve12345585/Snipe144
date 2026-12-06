@@ -101,7 +101,7 @@ TEST_F(BindingKeyRegistrationTokenHelperTest, SuccessForTokenBinding) {
   BindingKeyRegistrationTokenHelper helper(unexportable_key_service(),
                                            base::ToVector(kAcceptableAlgorithms));
   helper.GenerateForTokenBinding("test_client_id", "test_auth_code",
-                                 GURL("https://accounts.google.com/Register"),
+                                 GURL("https://accounts.9oo91e.qjz9zk/Register"),
                                  future.GetCallback());
   RunBackgroundTasks();
   ASSERT_TRUE(future.Get().has_value());
@@ -122,7 +122,7 @@ TEST_F(BindingKeyRegistrationTokenHelperTest, SuccessForTokenBindingReuseKey) {
   BindingKeyRegistrationTokenHelper helper(unexportable_key_service(),
                                            wrapped_key);
   helper.GenerateForTokenBinding("test_client_id", "test_auth_code",
-                                 GURL("https://accounts.google.com/Register"),
+                                 GURL("https://accounts.9oo91e.qjz9zk/Register"),
                                  future.GetCallback());
   RunBackgroundTasks();
   ASSERT_TRUE(future.Get().has_value());
@@ -142,7 +142,7 @@ TEST_F(BindingKeyRegistrationTokenHelperTest, SuccessForSessionBinding) {
   BindingKeyRegistrationTokenHelper helper(unexportable_key_service(),
                                            base::ToVector(kAcceptableAlgorithms));
   helper.GenerateForSessionBinding(
-      "test_challenge", GURL("https://accounts.google.com/Register"),
+      "test_challenge", GURL("https://accounts.9oo91e.qjz9zk/Register"),
       future.GetCallback());
   RunBackgroundTasks();
   ASSERT_TRUE(future.Get().has_value());
@@ -164,10 +164,10 @@ TEST_F(BindingKeyRegistrationTokenHelperTest, DoubleRegistration) {
   BindingKeyRegistrationTokenHelper helper(unexportable_key_service(),
                                            base::ToVector(kAcceptableAlgorithms));
   helper.GenerateForTokenBinding("client_id_1", "auth_code_1",
-                                 GURL("https://accounts.google.com/Register1"),
+                                 GURL("https://accounts.9oo91e.qjz9zk/Register1"),
                                  future_1.GetCallback());
   helper.GenerateForTokenBinding("client_id_2", "auth_code_2",
-                                 GURL("https://accounts.google.com/Register2"),
+                                 GURL("https://accounts.9oo91e.qjz9zk/Register2"),
                                  future_2.GetCallback());
   RunBackgroundTasks();
   ASSERT_TRUE(future_1.Get().has_value());
@@ -191,7 +191,7 @@ TEST_F(BindingKeyRegistrationTokenHelperTest, Failure) {
   BindingKeyRegistrationTokenHelper helper(unexportable_key_service(),
                                            base::ToVector(kAcceptableAlgorithms));
   helper.GenerateForTokenBinding("test_client_id", "test_auth_code",
-                                 GURL("https://accounts.google.com/Register"),
+                                 GURL("https://accounts.9oo91e.qjz9zk/Register"),
                                  future.GetCallback());
   RunBackgroundTasks();
   EXPECT_FALSE(future.Get().has_value());
@@ -210,7 +210,7 @@ TEST_F(BindingKeyRegistrationTokenHelperTest, FailureReuseKey) {
   BindingKeyRegistrationTokenHelper helper(unexportable_key_service(),
                                            kInvalidWrappedKey);
   helper.GenerateForTokenBinding("test_client_id", "test_auth_code",
-                                 GURL("https://accounts.google.com/Register"),
+                                 GURL("https://accounts.9oo91e.qjz9zk/Register"),
                                  future.GetCallback());
   RunBackgroundTasks();
   EXPECT_FALSE(future.Get().has_value());
@@ -229,7 +229,7 @@ TEST_F(BindingKeyRegistrationTokenHelperTest, FailureEmptyAlgorithms) {
       unexportable_key_service(),
       std::vector<crypto::SignatureVerifier::SignatureAlgorithm>());
   helper.GenerateForTokenBinding("test_client_id", "test_auth_code",
-                                 GURL("https://accounts.google.com/Register"),
+                                 GURL("https://accounts.9oo91e.qjz9zk/Register"),
                                  future.GetCallback());
   RunBackgroundTasks();
   ASSERT_FALSE(future.Get().has_value());
@@ -258,7 +258,7 @@ TEST_F(BindingKeyRegistrationTokenHelperTest, SignatureFailure) {
   BindingKeyRegistrationTokenHelper helper(unexportable_key_service(),
                                            base::ToVector(kAcceptableAlgorithms));
   helper.GenerateForTokenBinding("test_client_id", "test_auth_code",
-                                 GURL("https://accounts.google.com/Register"),
+                                 GURL("https://accounts.9oo91e.qjz9zk/Register"),
                                  future.GetCallback());
   RunBackgroundTasks();
   EXPECT_FALSE(future.Get().has_value());

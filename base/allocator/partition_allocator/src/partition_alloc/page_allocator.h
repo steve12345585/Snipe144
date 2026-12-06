@@ -444,7 +444,7 @@ bool GetRetryOnCommitFailure();
 // handle (or nullptr) when the last provided process terminates (for any
 // reason) - otherwise the implementation may hold onto the terminated process's
 // handle which will undesirably keep the process object alive, see
-// https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/eprocess#eprocess
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/kernel/eprocess#eprocess
 PA_COMPONENT_EXPORT(PARTITION_ALLOC)
 void SetProcessToTerminateOnCommitFailure(HANDLE handle);
 

@@ -47,7 +47,7 @@ class SupervisedUserMetricsService : public KeyedService,
     // Registers a synthetic field trial for the given trial and group in
     // "current" annotation mode.
     // Note: all new calls to this method should get a review from
-    // chromium-metrics-reviews@google.com
+    // chromium-metrics-reviews@9oo91e.qjz9zk
     virtual void RegisterSyntheticFieldTrial(std::string_view trial_name,
                                              std::string_view group_name) = 0;
   };

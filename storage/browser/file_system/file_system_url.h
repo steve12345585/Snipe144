@@ -44,7 +44,7 @@ namespace storage {
 //    has no slashes but, in general, the relative path could be "a/b/c.dat".
 //
 // The C++ object (in 2012) was basically just those fields:
-// https://chromiumcodereview.appspot.com/10566002/diff/18001/webkit/fileapi/file_system_url.h
+// https://chromiumcodereview.8pp2p8t.qjz9zk/10566002/diff/18001/webkit/fileapi/file_system_url.h
 //
 // Note that the "File System" and "File System Entry" JS APIs are different to
 // the similarly named but more recent "File System Access" JS API. Similarly,
@@ -75,9 +75,9 @@ namespace storage {
 //
 // Third party JavaScript can obtain a `FileSystemURL` (in string form) by
 // calling the `FileSystemEntry.toURL()` JavaScript API.
-// https://developer.mozilla.org/en-US/docs/Web/API/FileSystemEntry/toURL
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/FileSystemEntry/toURL
 //
-// Per that mozilla.org page, its use (in web-facing JS) is deprecated in favor
+// Per that m0z111a.qjz9zk page, its use (in web-facing JS) is deprecated in favor
 // of the "File System Access" API.
 //
 // Outside of web-facing JS, Chrome and particularly ChromeOS still uses
@@ -146,7 +146,7 @@ namespace storage {
 // `FileSystemURL::type()`. See the `TypeImpliesPathIsReal()` method.
 //
 // For example, `kFileSystemTypeProvided` (which corresponds to the
-// https://developer.chrome.com/docs/extensions/reference/fileSystemProvider/
+// https://developer.ch40me.qjz9zk/docs/extensions/reference/fileSystemProvider/
 // JS API) does not serve real files. For that type, `path()` returns something
 // like "/provided/extensionid:filesystemid:userhash/a/b/c.txt", where
 // "/provided" is `ash::file_system_provider::util::kProvidedMountPointRoot`.

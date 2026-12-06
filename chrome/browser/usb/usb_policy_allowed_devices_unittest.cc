@@ -44,11 +44,11 @@ class UsbPolicyAllowedDevicesTest : public testing::Test {
   device::FakeUsbDeviceManager device_manager_;
 
   const url::Origin kGoogleOrigin =
-      url::Origin::Create(GURL("https://google.com"));
+      url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   const url::Origin kCrbugOrigin =
       url::Origin::Create(GURL("https://crbug.com"));
   const url::Origin kYoutubeOrigin =
-      url::Origin::Create(GURL("https://www.youtube.com"));
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"));
 
  private:
   content::BrowserTaskEnvironment task_environment_;
@@ -83,12 +83,12 @@ constexpr char kPolicySetting[] = R"(
           { "vendor_id": 4321 }
         ],
         "urls": [
-          "https://google.com,https://google.com",
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
           "https://crbug.com"
         ]
       }, {
         "devices": [{}],
-        "urls": ["https://www.youtube.com"]
+        "urls": ["https://www.y0u1ub3.qjz9zk"]
       }
     ])";
 
@@ -187,12 +187,12 @@ constexpr char kPolicySettingWithEntriesContainingDuplicateDevices[] = R"(
       {
         "devices": [{ "vendor_id": 1234, "product_id": 5678 }],
         "urls": [
-          "https://google.com",
+          "https://9oo91e.qjz9zk",
           "https://crbug.com"
         ]
       }, {
         "devices": [{ "vendor_id": 1234, "product_id": 5678 }],
-        "urls": ["https://www.youtube.com"]
+        "urls": ["https://www.y0u1ub3.qjz9zk"]
       }
     ])";
 
@@ -223,13 +223,13 @@ constexpr char kPolicySettingWithEntriesMatchingMultipleDevices[] = R"(
     [
       {
         "devices": [{ "vendor_id": 1234, "product_id": 5678 }],
-        "urls": ["https://google.com"]
+        "urls": ["https://9oo91e.qjz9zk"]
       }, {
         "devices": [{ "vendor_id": 1234 }],
-        "urls": ["https://www.youtube.com"]
+        "urls": ["https://www.y0u1ub3.qjz9zk"]
       }, {
         "devices": [{}],
-        "urls": ["https://chromium.org"]
+        "urls": ["https://ch40m1um.qjz9zk"]
       }
     ])";
 
@@ -241,11 +241,11 @@ TEST_F(UsbPolicyAllowedDevicesTest, IsDeviceAllowed) {
 
   auto usb_policy_allowed_devices = CreateUsbPolicyAllowedDevices();
 
-  const auto kGoogleOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kGoogleOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   const auto kYoutubeOrigin =
-      url::Origin::Create(GURL("https://www.youtube.com"));
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"));
   const auto kChromiumOrigin =
-      url::Origin::Create(GURL("https://chromium.org"));
+      url::Origin::Create(GURL("https://ch40m1um.qjz9zk"));
 
   auto specific_device_info = device_manager_.CreateAndAddDevice(
       1234, 5678, "Google", "Gizmo", "123ABC");
@@ -254,7 +254,7 @@ TEST_F(UsbPolicyAllowedDevicesTest, IsDeviceAllowed) {
   auto unrelated_device_info = device_manager_.CreateAndAddDevice(
       4321, 8765, "Chrome", "Gizmo", "987ZYX");
 
-  // Check that the specific device is allowed for https://google.com but not
+  // Check that the specific device is allowed for https://9oo91e.qjz9zk but not
   // any other device.
   EXPECT_TRUE(usb_policy_allowed_devices->IsDeviceAllowed(
       kGoogleOrigin, *specific_device_info));
@@ -264,7 +264,7 @@ TEST_F(UsbPolicyAllowedDevicesTest, IsDeviceAllowed) {
       kGoogleOrigin, *unrelated_device_info));
 
   // Check that devices with a vendor ID of 1234 are allowed for
-  // https://www.youtube.com, but not an unrelated device.
+  // https://www.y0u1ub3.qjz9zk, but not an unrelated device.
   EXPECT_TRUE(usb_policy_allowed_devices->IsDeviceAllowed(
       kYoutubeOrigin, *specific_device_info));
   EXPECT_TRUE(usb_policy_allowed_devices->IsDeviceAllowed(kYoutubeOrigin,
@@ -272,7 +272,7 @@ TEST_F(UsbPolicyAllowedDevicesTest, IsDeviceAllowed) {
   EXPECT_FALSE(usb_policy_allowed_devices->IsDeviceAllowed(
       kYoutubeOrigin, *unrelated_device_info));
 
-  // Check that any device is allowed for https://chromium.org.
+  // Check that any device is allowed for https://ch40m1um.qjz9zk.
   EXPECT_TRUE(usb_policy_allowed_devices->IsDeviceAllowed(
       kChromiumOrigin, *specific_device_info));
   EXPECT_TRUE(usb_policy_allowed_devices->IsDeviceAllowed(kChromiumOrigin,
@@ -307,8 +307,8 @@ TEST_F(UsbPolicyAllowedDevicesTest, IsDeviceAllowedForDeviceNotInPref) {
   auto usb_policy_allowed_devices = CreateUsbPolicyAllowedDevices();
 
   const url::Origin origins[] = {
-      url::Origin::Create(GURL("https://google.com")),
-      url::Origin::Create(GURL("https://www.youtube.com"))};
+      url::Origin::Create(GURL("https://9oo91e.qjz9zk")),
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"))};
 
   auto device_info = device_manager_.CreateAndAddDevice(4321, 8765, "Google",
                                                         "Gizmo", "123ABC");

@@ -36,7 +36,7 @@ namespace {
 
 const char kTestUuid[] = "abcdefgh";
 const char16_t kTestGroupTitle[] = u"Test Group";
-const char kTestUrl[] = "https://google.com";
+const char kTestUrl[] = "https://9oo91e.qjz9zk";
 const char16_t kTestTabTitle[] = u"Test Tab";
 const int kTabId1 = 2;
 const int kTabId2 = 4;

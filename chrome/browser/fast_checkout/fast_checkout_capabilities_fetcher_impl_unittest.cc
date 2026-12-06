@@ -15,7 +15,7 @@
 namespace {
 
 constexpr char kFastCheckoutFunnelsUrl[] =
-    "https://www.gstatic.com/autofill/fast_checkout/funnels.binarypb";
+    "https://www.95tat1c.qjz9zk/autofill/fast_checkout/funnels.binarypb";
 constexpr char kInvalidResponseBody[] = "invalid response body";
 constexpr char kDomain[] = "https://www.example.com";
 constexpr char kDomainWithoutTriggerForm[] = "https://www.example3.com";

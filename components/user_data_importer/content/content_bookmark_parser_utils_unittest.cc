@@ -48,7 +48,7 @@ TEST(ContentBookmarkParserUtilsTest, CanImportURLAsSearchEngineTest) {
        "http://www.example.com/?q={searchTerms}&foo=bar"},
       {"http://www.example.com/%s/?q=%s&foo=bar", true,
        "http://www.example.com/{searchTerms}/?q={searchTerms}&foo=bar"},
-      {"http//google.com", false, ""},
+      {"http//9oo91e.qjz9zk", false, ""},
       {"path", false, ""},
       {"http:/path/%s/", true, "http://path/{searchTerms}/"},
       {"path", false, ""},
@@ -162,7 +162,7 @@ void ContentBookmarkParserUtilsWithDataTest::ExpectThirdFirefox2Bookmark(
   if (entry.path.size() == 1) {
     EXPECT_EQ(u"Not Empty But Default", entry.path.front());
   }
-  EXPECT_EQ("http://www.google.com/", entry.url.spec());
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/", entry.url.spec());
 }
 
 void ContentBookmarkParserUtilsWithDataTest::ExpectFirstEpiphanyBookmark(
@@ -175,7 +175,7 @@ void ContentBookmarkParserUtilsWithDataTest::ExpectFirstEpiphanyBookmark(
 void ContentBookmarkParserUtilsWithDataTest::ExpectSecondEpiphanyBookmark(
     const user_data_importer::ImportedBookmarkEntry& entry) {
   EXPECT_EQ(u"Google", entry.title);
-  EXPECT_EQ("http://www.google.com/", entry.url.spec());
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/", entry.url.spec());
   EXPECT_EQ(0U, entry.path.size());
 }
 
@@ -186,7 +186,7 @@ void ContentBookmarkParserUtilsWithDataTest::ExpectFirstFirefox23Bookmark(
   EXPECT_EQ(base::Time::FromTimeT(1376102167), entry.creation_time);
   EXPECT_FALSE(entry.last_visit_time.has_value());
   EXPECT_EQ(0U, entry.path.size());
-  EXPECT_EQ("https://www.google.com/", entry.url.spec());
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/", entry.url.spec());
 }
 
 void ContentBookmarkParserUtilsWithDataTest::ExpectSecondFirefox23Bookmark(
@@ -196,7 +196,7 @@ void ContentBookmarkParserUtilsWithDataTest::ExpectSecondFirefox23Bookmark(
   EXPECT_EQ(base::Time::FromTimeT(1376102304), entry.creation_time);
   EXPECT_EQ(1U, entry.path.size());
   EXPECT_EQ(u"Chromium", entry.path.front());
-  EXPECT_EQ("https://code.google.com/p/chromium/issues/list", entry.url.spec());
+  EXPECT_EQ("https://code.9oo91e.qjz9zk/p/chromium/issues/list", entry.url.spec());
 }
 
 void ContentBookmarkParserUtilsWithDataTest::ExpectThirdFirefox23Bookmark(
@@ -206,7 +206,7 @@ void ContentBookmarkParserUtilsWithDataTest::ExpectThirdFirefox23Bookmark(
   EXPECT_EQ(base::Time::FromTimeT(1376102224), entry.creation_time);
   EXPECT_EQ(1U, entry.path.size());
   EXPECT_EQ(u"Chromium", entry.path.front());
-  EXPECT_EQ("http://code.google.com/p/chromium/codesearch", entry.url.spec());
+  EXPECT_EQ("http://code.9oo91e.qjz9zk/p/chromium/codesearch", entry.url.spec());
 }
 
 void ContentBookmarkParserUtilsWithDataTest::
@@ -356,7 +356,7 @@ TEST_F(ContentBookmarkParserUtilsWithDataTest, ToolbarFolder) {
   EXPECT_EQ(base::Time::FromTimeT(1212447159), entry.creation_time);
   EXPECT_EQ(1U, entry.path.size());
   EXPECT_EQ(u"Toolbar folder", entry.path.front());
-  EXPECT_EQ("http://www.google.com/", entry.url.spec());
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/", entry.url.spec());
 }
 
 TEST_F(ContentBookmarkParserUtilsWithDataTest, UuidAndSyncedImport) {

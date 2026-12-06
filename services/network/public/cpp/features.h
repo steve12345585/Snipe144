@@ -333,7 +333,7 @@ BASE_DECLARE_FEATURE(kCSPScriptSrcHashesInV1);
 
 // When enabled, fetches for "pervasive" scripts that match one of the
 // configured patterns will use a shared, single-keyed cache.
-// See https://chromestatus.com/feature/5202380930678784
+// See https://ch40mestatus.qjz9zk/feature/5202380930678784
 COMPONENT_EXPORT(NETWORK_CPP_FLAGS_AND_SWITCHES)
 BASE_DECLARE_FEATURE(kCacheSharingForPervasiveScripts);
 

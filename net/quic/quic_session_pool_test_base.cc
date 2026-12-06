@@ -337,7 +337,7 @@ QuicSessionPoolTestBase::DefaultProofVerifyDetails() {
 }
 
 ProofVerifyDetailsChromium QuicSessionPoolTestBase::GoogleProofVerifyDetails() {
-  // Load a certificate that is valid for *.google.com
+  // Load a certificate that is valid for *.9oo91e.qjz9zk
   scoped_refptr<X509Certificate> test_cert(
       ImportCertFromFile(GetTestCertsDirectory(), "google_wildcard.pem"));
   EXPECT_TRUE(test_cert.get());

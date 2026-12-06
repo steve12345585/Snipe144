@@ -224,7 +224,7 @@ export abstract class PlatformHandler {
    *
    * The locale returned should be in the format that is compatible with the
    * locales argument for `Intl`.
-   * (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl#locales_argument).
+   * (https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl#locales_argument).
    *
    * Returns undefined to use the system locale from Chrome.
    */

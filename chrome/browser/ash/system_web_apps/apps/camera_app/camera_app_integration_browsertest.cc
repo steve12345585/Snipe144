@@ -56,8 +56,8 @@ IN_PROC_BROWSER_TEST_P(CameraAppIntegrationTest, OtherPageUrlNavigation) {
 // relies on work as expected. The APIs under testing are not owned by CCA team.
 // This test prevents changes to those APIs' implementations from silently
 // breaking CCA.
-// Contacts: chromeos-camera-eng@google.com, wtlee@chromium.org
-// Ported this test from Tast: jamescook@chromium.org
+// Contacts: chromeos-camera-eng@9oo91e.qjz9zk, wtlee@ch40m1um.qjz9zk
+// Ported this test from Tast: jamescook@ch40m1um.qjz9zk
 // Bug Component: 978428
 // Bug Component: ChromeOS > Platform > Technologies > Camera > App & Framework
 IN_PROC_BROWSER_TEST_P(CameraAppIntegrationTest, CCAAPI) {

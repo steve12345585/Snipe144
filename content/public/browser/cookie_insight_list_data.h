@@ -27,10 +27,10 @@ enum class InsightType {
   // https://github.com/privacysandbox/privacy-sandbox-dev-support/blob/main/3pc-migration-readiness.md
   kGitHubResource,
   // Cookie is exempted due to a grace period:
-  // https://developers.google.com/privacy-sandbox/cookies/temporary-exceptions/grace-period
+  // https://developers.9oo91e.qjz9zk/privacy-sandbox/cookies/temporary-exceptions/grace-period
   kGracePeriod,
   // Cookie is exempted due a heuristics-based exemptiuon:
-  // https://developers.google.com/privacy-sandbox/cookies/temporary-exceptions/heuristics-based-exception
+  // https://developers.9oo91e.qjz9zk/privacy-sandbox/cookies/temporary-exceptions/heuristics-based-exception
   kHeuristics
 };
 

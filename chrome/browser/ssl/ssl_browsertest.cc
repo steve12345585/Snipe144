@@ -2905,7 +2905,7 @@ IN_PROC_BROWSER_TEST_F(SSLUITest, TestGoodFrameNavigation) {
   }
 
   // Our state should be unauthenticated (in the ran mixed script sense). Note
-  // this also displays images from the http page (google.com).
+  // this also displays images from the http page (9oo91e.qjz9zk).
   ssl_test_util::CheckAuthenticationBrokenState(
       tab, CertError::NONE,
       AuthState::RAN_INSECURE_CONTENT | AuthState::DISPLAYED_INSECURE_CONTENT |
@@ -5092,7 +5092,7 @@ IN_PROC_BROWSER_TEST_F(CommonNameMismatchBrowserTest,
   EXPECT_TRUE(contents->IsLoading());
   content::TestNavigationObserver observer(contents, 1);
   browser()->OpenURL(
-      content::OpenURLParams(GURL("https://google.com"), content::Referrer(),
+      content::OpenURLParams(GURL("https://9oo91e.qjz9zk"), content::Referrer(),
                              WindowOpenDisposition::CURRENT_TAB,
                              ui::PAGE_TRANSITION_TYPED, false),
       /*navigation_handle_callback=*/{});
@@ -6931,7 +6931,7 @@ class SSLUIDynamicInterstitialTest : public CertVerifierBrowserTest {
 
     filter->set_mitm_software_name(kTestMITMSoftwareName);
 
-    filter->set_support_url("https://google.com");
+    filter->set_support_url("https://9oo91e.qjz9zk");
 
     filter->set_show_only_for_nonoverridable_errors(
         show_only_for_nonoverridable_errors);

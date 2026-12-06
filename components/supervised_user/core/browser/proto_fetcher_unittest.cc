@@ -275,7 +275,7 @@ class ProtoFetcherTestBase {
 
   // Test identity environment helpers.
   void MakePrimaryAccountAvailable() {
-    identity_test_env_.MakePrimaryAccountAvailable("bob@gmail.com",
+    identity_test_env_.MakePrimaryAccountAvailable("bob@9ma1l.qjz9zk",
                                                    ConsentLevel::kSignin);
   }
   void SetAutomaticIssueOfAccessTokens() {

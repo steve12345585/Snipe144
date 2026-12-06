@@ -174,7 +174,7 @@ FourccAndFlip GetFourccAndFlipFromPixelFormat(
         return {libyuv::FOURCC_RAW};
       } else if constexpr (BUILDFLAG(IS_WIN)) {
         // Windows RGB24 defines blue at lowest byte,
-        // see https://msdn.microsoft.com/en-us/library/windows/desktop/dd407253
+        // see https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/dd407253
 
         // TODO(wjia): Currently, for RGB24 on WIN, capture device always passes
         // in positive src_width and src_height. Remove this hardcoded value
@@ -630,7 +630,7 @@ VideoCaptureDeviceClient::CreateReadyFrameFromExternalBuffer(
   if (!base::Contains(buffer_ids_known_by_receiver_, buffer_id)) {
     // On windows, 'GetGpuMemoryBufferHandle' will duplicate a new handle which
     // refers to the same object as the original handle.
-    // https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/handleapi/nf-handleapi-duplicatehandle
     media::mojom::VideoBufferHandlePtr buffer_handle =
         media::mojom::VideoBufferHandle::NewGpuMemoryBufferHandle(
             buffer_pool_->GetGpuMemoryBufferHandle(buffer_id));

@@ -33,7 +33,7 @@ const char kTestChallengeId[] = "arbitrary challenge id";
 const char kTestNumber[] = "4234567890123456";
 const char16_t kTestNumber16[] = u"4234567890123456";
 const char16_t kMaskedPhoneNumber[] = u"(***)-***-5678";
-const char16_t kMaskedEmailAddress[] = u"a******b@google.com";
+const char16_t kMaskedEmailAddress[] = u"a******b@9oo91e.qjz9zk";
 const int64_t kTestBillingCustomerNumber = 123456;
 
 class CreditCardOtpAuthenticatorTestBase : public testing::Test {

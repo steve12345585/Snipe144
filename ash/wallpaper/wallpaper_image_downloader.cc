@@ -40,7 +40,7 @@ constexpr net::NetworkTrafficAnnotationTag
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "assistive-eng@google.com"
+            email: "assistive-eng@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -76,7 +76,7 @@ constexpr net::NetworkTrafficAnnotationTag
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "assitive-eng@google.com"
+            email: "assitive-eng@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -98,7 +98,7 @@ constexpr net::NetworkTrafficAnnotationTag
 GURL AddDimensionsToGooglePhotosURL(GURL url) {
   // Add a string with size data to the URL to make sure we get back the correct
   // resolution image, within reason and maintaining aspect ratio. See:
-  // https://developers.google.com/photos/library/guides/access-media-items
+  // https://developers.9oo91e.qjz9zk/photos/library/guides/access-media-items
   return GURL(base::StringPrintf("%s=w%d-h%d", url.spec().c_str(),
                                  kLargeWallpaperMaxWidth,
                                  kLargeWallpaperMaxHeight));

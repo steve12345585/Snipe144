@@ -52,7 +52,7 @@ class TestUserMetricsServiceClient
 
 namespace ash::settings {
 
-constexpr char kProfileName[] = "user@gmail.com";
+constexpr char kProfileName[] = "user@9ma1l.qjz9zk";
 
 class PerSessionSettingsUserActionTrackerTest : public testing::Test {
  protected:

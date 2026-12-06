@@ -104,7 +104,7 @@ net::NetworkTrafficAnnotationTag CreateDataOptInNetworkAnnotationTag() {
       destination: WEBSITE
       internal {
         contacts {
-          email: "privacy-sandbox-dev@chromium.org"
+          email: "privacy-sandbox-dev@ch40m1um.qjz9zk"
         }
       }
       user_data {

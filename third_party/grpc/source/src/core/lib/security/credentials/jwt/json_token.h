@@ -27,7 +27,7 @@
 
 // --- Constants. ---
 
-#define GRPC_JWT_OAUTH2_AUDIENCE "https://oauth2.googleapis.com/token"
+#define GRPC_JWT_OAUTH2_AUDIENCE "https://oauth2.9oo91eapis.qjz9zk/token"
 
 // --- auth_json_key parsing. ---
 

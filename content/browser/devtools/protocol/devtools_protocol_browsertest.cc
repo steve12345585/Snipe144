@@ -2693,7 +2693,7 @@ IN_PROC_BROWSER_TEST_F(DevToolsProtocolTest, SetAndGetCookies) {
   SendCommandAsync("Network.setCookie", std::move(command_params));
 
   command_params = base::Value::Dict();
-  command_params.Set("url", "https://www.chromium.org");
+  command_params.Set("url", "https://www.ch40m1um.qjz9zk");
   command_params.Set("name", "cookie_for_another_url");
   command_params.Set("value", "polyglottal");
   SendCommandAsync("Network.setCookie", std::move(command_params));

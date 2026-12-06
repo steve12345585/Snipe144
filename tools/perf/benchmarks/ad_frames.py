@@ -42,7 +42,7 @@ class _AdFramesBase(perf_benchmark.PerfBenchmark):
     return options
 
 
-@benchmark.Info(emails=['lbrady@google.com'],
+@benchmark.Info(emails=['lbrady@9oo91e.qjz9zk'],
                 component='Blink>FencedFrames',
                 documentation_url='https://tinyurl.com/fenced-frame-benchmark')
 class FencedFrameBenchmark(_AdFramesBase):
@@ -56,7 +56,7 @@ class FencedFrameBenchmark(_AdFramesBase):
     return 'ad_frames.fencedframe'
 
 
-@benchmark.Info(emails=['lbrady@google.com'],
+@benchmark.Info(emails=['lbrady@9oo91e.qjz9zk'],
                 component='Blink>FencedFrames',
                 documentation_url='https://tinyurl.com/fenced-frame-benchmark')
 class IframeBenchmark(_AdFramesBase):

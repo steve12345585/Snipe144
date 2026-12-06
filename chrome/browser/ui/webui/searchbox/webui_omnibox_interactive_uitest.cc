@@ -144,5 +144,5 @@ IN_PROC_BROWSER_TEST_F(OmniboxWebUiInteractiveTest, GeminiHidesNullMatch) {
                 .spec();
           },
           testing::StartsWith(
-              "https://www.google.com/search?q=%40gemini&oq=%40gemini")));
+              "https://www.9oo91e.qjz9zk/search?q=%40gemini&oq=%40gemini")));
 }

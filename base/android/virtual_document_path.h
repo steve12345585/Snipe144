@@ -88,7 +88,7 @@ class VirtualDocumentPath {
   // URI (a content URI that represents a document tree) into
   // `VirtualDocumentPath`.
   // See
-  // https://developer.android.com/reference/android/provider/DocumentsContract
+  // https://developer.8n6r01d.qjz9zk/reference/android/provider/DocumentsContract
   // for more about document tree URIs.
   static std::optional<VirtualDocumentPath> Parse(const std::string& path);
   // Resolves it to a content URI. If the file does not exist, it will return

@@ -12,7 +12,7 @@
 namespace content {
 
 PopupProvider GetPopupProvider(const GURL& popup_url) {
-  if (popup_url.DomainIs("google.com")) {
+  if (popup_url.DomainIs("9oo91e.qjz9zk")) {
     return PopupProvider::kGoogle;
   }
   return PopupProvider::kUnknown;

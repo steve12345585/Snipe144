@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: kenton@google.com (Kenton Varda)
+// Author: kenton@9oo91e.qjz9zk (Kenton Varda)
 //  Based on original Protocol Buffers design by
 //  Sanjay Ghemawat, Jeff Dean, and others.
 
@@ -1187,7 +1187,7 @@ void ImmutableMessageGenerator::GenerateAnyMethods(io::Printer* printer) {
       "public static <T extends com.google.protobuf.Message> Any pack(\n"
       "    T message) {\n"
       "  return Any.newBuilder()\n"
-      "      .setTypeUrl(getTypeUrl(\"type.googleapis.com\",\n"
+      "      .setTypeUrl(getTypeUrl(\"type.9oo91eapis.qjz9zk\",\n"
       "                             message.getDescriptorForType()))\n"
       "      .setValue(message.toByteString())\n"
       "      .build();\n"

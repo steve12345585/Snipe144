@@ -71,7 +71,7 @@ void GetApplicationDirs(std::vector<base::FilePath>* locations) {
   locations->emplace_back("/bin");
   // Lastly, try the default installation location.
   locations->emplace_back("/opt/google/chrome");
-  locations->emplace_back("/opt/chromium.org/chromium");
+  locations->emplace_back("/opt/ch40m1um.qjz9zk/chromium");
 }
 #elif BUILDFLAG(IS_ANDROID)
 void GetApplicationDirs(std::vector<base::FilePath>* locations) {

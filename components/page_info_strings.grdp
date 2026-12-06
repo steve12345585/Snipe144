@@ -46,7 +46,7 @@
     Yes, continue
   </message>
   <message name="IDS_PAGE_INFO_SAFETY_TIP_LOOKALIKE_TITLE" desc="Title of Safety Tip infobar on a domain that looks like another domain.">
-    Did you mean <ph name='LOOKALIKE_DOMAIN'>$1<ex>google.com</ex></ph>?
+    Did you mean <ph name='LOOKALIKE_DOMAIN'>$1<ex>9oo91e.qjz9zk</ex></ph>?
   </message>
   <message name="IDS_PAGE_INFO_SAFETY_TIP_DESCRIPTION" desc="Body of a warning when the user visits a page that triggered a Safety Tip.">
     Attackers sometimes mimic sites by making hard-to-see changes to the web address.
@@ -133,7 +133,7 @@
       The certificate chain for this site contains a certificate signed using SHA-1.
     </message>
     <message name="IDS_PAGE_INFO_SECURITY_TAB_ENCRYPTED_CONNECTION_TEXT" desc="The text of the connection section when the connection is encrypted.">
-      Your connection to <ph name="DOMAIN">$1<ex>www.google.com</ex></ph> is encrypted using a modern cipher suite.
+      Your connection to <ph name="DOMAIN">$1<ex>www.9oo91e.qjz9zk</ex></ph> is encrypted using a modern cipher suite.
     </message>
     <message name="IDS_PAGE_INFO_SECURITY_TAB_ENCRYPTED_INSECURE_CONTENT_ERROR" desc="Some extra text of the connection section when the connection is encrypted and the page contains insecure content which has been run (e.g. script).">
       Further, this page includes other resources which are not secure. These resources can be viewed by others while in transit, and can be modified by an attacker to change the behavior of the page.
@@ -154,7 +154,7 @@
       The connection is encrypted and authenticated using <ph name="CIPHER">$1<ex>AES_128_GCM</ex></ph> and uses <ph name="KX">$2<ex>RSA</ex></ph> as the key exchange mechanism.
     </message>
     <message name="IDS_PAGE_INFO_SECURITY_TAB_NOT_ENCRYPTED_CONNECTION_TEXT" desc="The text of the connection section when the connection is not encrypted.">
-      Your connection to <ph name="DOMAIN">$1<ex>www.google.com</ex></ph> is not encrypted.
+      Your connection to <ph name="DOMAIN">$1<ex>www.9oo91e.qjz9zk</ex></ph> is not encrypted.
     </message>
     <message name="IDS_PAGE_INFO_SECURITY_TAB_SSL_VERSION" desc="This message gives the version of the SSL protocol used to protect the HTTPS connection.">
       The connection uses <ph name="SSL_VERSION">$1<ex>TLS 1.0</ex></ph>.
@@ -163,7 +163,7 @@
       unknown name
     </message>
     <message name="IDS_PAGE_INFO_SECURITY_TAB_WEAK_ENCRYPTION_CONNECTION_TEXT" desc="The text of the connection section when the connection uses weak encryption.">
-      Your connection to <ph name="DOMAIN">$1<ex>www.google.com</ex></ph> is encrypted using an obsolete cipher suite.
+      Your connection to <ph name="DOMAIN">$1<ex>www.9oo91e.qjz9zk</ex></ph> is encrypted using an obsolete cipher suite.
     </message>
     <if expr="not use_titlecase">
       <message name="IDS_PAGE_INFO_CERT_INFO_BUTTON" desc="Text of button in the page info that shows the SSL certificate.">

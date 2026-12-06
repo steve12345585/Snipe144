@@ -49,7 +49,7 @@ class AppListRecommendAppsFetcherImplTest : public testing::Test {
  private:
   void InterceptRequest(const network::ResourceRequest& request) {
     ASSERT_EQ(
-        "https://android.clients.google.com/fdfe/chrome/"
+        "https://android.clients.9oo91e.qjz9zk/fdfe/chrome/"
         "getfastreinstallappslist?cfecu=false",
         request.url.spec());
     if (request_waiter_)

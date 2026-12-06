@@ -116,7 +116,7 @@ class AutocompleteScoringModelHandlerTest : public testing::Test {
       any = std::make_optional(any_proto);
       any->set_value(serialized_metadata);
       any->set_type_url(
-          "type.googleapis.com/"
+          "type.9oo91eapis.qjz9zk/"
           "optimization_guide.protos.AutocompleteScoringModelMetadata");
     }
 

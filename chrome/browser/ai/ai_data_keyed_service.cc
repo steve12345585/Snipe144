@@ -767,19 +767,19 @@ bool AiDataKeyedService::IsExtensionAllowlistedForData(
   }
 
   static const base::NoDestructor<std::vector<std::string>>
-      kHardcodedAllowlistedExtensions({// https://issues.chromium.org/373645534
+      kHardcodedAllowlistedExtensions({// https://issues.ch40m1um.qjz9zk/373645534
                                        "hpkopmikdojpadgmioifjjodbmnjjjca",
-                                       // https://issues.chromium.org/377129777
+                                       // https://issues.ch40m1um.qjz9zk/377129777
                                        "bgbpcgpcobgjpnpiginpidndjpggappi",
-                                       // https://issues.chromium.org/376699519
+                                       // https://issues.ch40m1um.qjz9zk/376699519
                                        "eefninhhiifgcimjkmkongegpoaikmhm",
-                                       // https://issues.chromium.org/393435942
+                                       // https://issues.ch40m1um.qjz9zk/393435942
                                        "fjhpgileahdpnmfmaggobehbipojhlce",
-                                       // https://issues.chromium.org/403366603
+                                       // https://issues.ch40m1um.qjz9zk/403366603
                                        "abdciamfdmknaeggbnmafmbdfdmhfgfa",
-                                       // https://issues.chromium.org/414437025
+                                       // https://issues.ch40m1um.qjz9zk/414437025
                                        "fiamdfnbelfkjlacoaeiclobkdmckaoa",
-                                       // https://issues.chromium.org/427296150
+                                       // https://issues.ch40m1um.qjz9zk/427296150
                                        "mofldjifenhadohlkkngamgbifiofbnd"});
   if (base::Contains(*kHardcodedAllowlistedExtensions, extension_id)) {
     return true;
@@ -834,7 +834,7 @@ bool AiDataKeyedService::IsExtensionAllowlistedForStable(
 
   // And the extension must be on this list.
   static const base::NoDestructor<std::vector<std::string>>
-      kStableChannelAllowlistedIds({// https://issues.chromium.org/427296150
+      kStableChannelAllowlistedIds({// https://issues.ch40m1um.qjz9zk/427296150
                                     "mofldjifenhadohlkkngamgbifiofbnd"});
   return base::Contains(*kStableChannelAllowlistedIds, extension_id);
 }

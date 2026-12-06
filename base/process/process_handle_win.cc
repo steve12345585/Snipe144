@@ -35,7 +35,7 @@ ProcessId GetProcId(ProcessHandle process) {
 
 // Local definition to include InheritedFromUniqueProcessId which contains a
 // unique identifier for the parent process. See documentation at:
-// https://learn.microsoft.com/en-us/windows/win32/api/winternl/nf-winternl-ntqueryinformationprocess
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winternl/nf-winternl-ntqueryinformationprocess
 typedef struct _PROCESS_BASIC_INFORMATION {
   PVOID Reserved1;
   PPEB PebBaseAddress;

@@ -403,7 +403,7 @@ class KeepAliveURLLoaderService::KeepAliveURLLoaderFactoriesBase {
 // itself.
 //
 // See the "Implementation Details" section of the design doc
-// https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
+// https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
 class KeepAliveURLLoaderService::KeepAliveURLLoaderFactories final
     : public KeepAliveURLLoaderService::KeepAliveURLLoaderFactoriesBase<
           network::mojom::URLLoader,
@@ -505,7 +505,7 @@ class KeepAliveURLLoaderService::KeepAliveURLLoaderFactories final
 // FetchLaterLoaderFactory from different renderers.
 //
 // See also
-// https://docs.google.com/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
+// https://docs.9oo91e.qjz9zk/document/d/1ZzxMMBvpqn8VZBZKnb7Go8TWjnrGcXuLS_USwVVRUvY
 class KeepAliveURLLoaderService::FetchLaterLoaderFactories final
     : public KeepAliveURLLoaderService::KeepAliveURLLoaderFactoriesBase<
           blink::mojom::FetchLaterLoader,

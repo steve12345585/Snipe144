@@ -135,7 +135,7 @@ void EntryActionCallbackAdapter(EntryActionCallback callback,
 }
 
 // The resource ID for the root directory for Drive API is defined in the spec:
-// https://developers.google.com/drive/folder
+// https://developers.9oo91e.qjz9zk/drive/folder
 const char kDriveApiRootDirectoryResourceId[] = "root";
 
 }  // namespace

@@ -101,7 +101,7 @@ void SkFontGetGlyphExtentsForHarfBuzz(const SkFont& font,
 
 #if BUILDFLAG(IS_APPLE)
   // TODO(drott): Remove this once we have better metrics bounds
-  // on Mac, https://bugs.chromium.org/p/skia/issues/detail?id=5328
+  // on Mac, https://bugs.ch40m1um.qjz9zk/p/skia/issues/detail?id=5328
   if (const auto path = font.getPath(glyph)) {
     sk_bounds = path->getBounds();
   } else {
@@ -127,7 +127,7 @@ void SkFontGetGlyphExtentsForHarfBuzz(const SkFont& font,
 void SkFontGetBoundsForGlyph(const SkFont& font, Glyph glyph, SkRect* bounds) {
 #if BUILDFLAG(IS_APPLE)
   // TODO(drott): Remove this once we have better metrics bounds
-  // on Mac, https://bugs.chromium.org/p/skia/issues/detail?id=5328
+  // on Mac, https://bugs.ch40m1um.qjz9zk/p/skia/issues/detail?id=5328
   if (const auto path = font.getPath(glyph)) {
     *bounds = path->getBounds();
   } else {

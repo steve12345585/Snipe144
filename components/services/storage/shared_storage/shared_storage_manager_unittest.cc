@@ -922,11 +922,11 @@ class SharedStorageManagerFromFileTest : public SharedStorageManagerTest {
 
 // Test loading current version database.
 TEST_F(SharedStorageManagerFromFileTest, CurrentVersion_LoadFromFile) {
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   EXPECT_EQ(GetSync(google_com, u"key1").data, u"value1");
   EXPECT_EQ(GetSync(google_com, u"key2").data, u"value2");
 
-  url::Origin youtube_com = url::Origin::Create(GURL("http://youtube.com/"));
+  url::Origin youtube_com = url::Origin::Create(GURL("http://y0u1ub3.qjz9zk/"));
   EXPECT_EQ(1L, LengthSync(youtube_com));
 
   EntriesResult youtube_com_entries = GetEntriesForDevToolsSync(youtube_com);
@@ -934,7 +934,7 @@ TEST_F(SharedStorageManagerFromFileTest, CurrentVersion_LoadFromFile) {
   EXPECT_THAT(youtube_com_entries.entries,
               ElementsAre(Pair("visited", "1111111")));
 
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
   EXPECT_EQ(GetSync(chromium_org, u"a").data, u"");
 
   TestSharedStorageEntriesListenerUtility listener_utility(
@@ -1022,7 +1022,7 @@ TEST_F(SharedStorageManagerFromFileTest, CurrentVersion_LoadFromFile) {
   EXPECT_EQ(46, BytesUsedSync(abc_xyz));
 
   url::Origin growwithgoogle_com =
-      url::Origin::Create(GURL("http://growwithgoogle.com"));
+      url::Origin::Create(GURL("http://growwith9oo91e.qjz9zk"));
   EXPECT_EQ(13269546593856733, GetCreationTimeSync(growwithgoogle_com)
                                    .time.ToDeltaSinceWindowsEpoch()
                                    .InMicroseconds());
@@ -1047,7 +1047,7 @@ TEST_F(SharedStorageManagerFromFileTest, CurrentVersion_LoadFromFile) {
                           growwithgoogle_com,
                           url::Origin::Create(GURL("http://gv.com")),
                           url::Origin::Create(GURL("http://waymo.com")),
-                          url::Origin::Create(GURL("http://withgoogle.com")),
+                          url::Origin::Create(GURL("http://with9oo91e.qjz9zk")),
                           youtube_com));
 }
 
@@ -1062,14 +1062,14 @@ class SharedStorageManagerFromFileV1NoBudgetTableTest
 // Test loading version 1 database.
 TEST_F(SharedStorageManagerFromFileV1NoBudgetTableTest,
        Version1_LoadFromFileNoBudgetTable) {
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   EXPECT_EQ(GetSync(google_com, u"key1").data, u"value1");
   EXPECT_EQ(GetSync(google_com, u"key2").data, u"value2");
 
-  url::Origin youtube_com = url::Origin::Create(GURL("http://youtube.com/"));
+  url::Origin youtube_com = url::Origin::Create(GURL("http://y0u1ub3.qjz9zk/"));
   EXPECT_EQ(1L, LengthSync(youtube_com));
 
-  url::Origin chromium_org = url::Origin::Create(GURL("http://chromium.org/"));
+  url::Origin chromium_org = url::Origin::Create(GURL("http://ch40m1um.qjz9zk/"));
   EXPECT_EQ(GetSync(chromium_org, u"a").data, u"");
 
   TestSharedStorageEntriesListenerUtility listener_utility(
@@ -1143,10 +1143,10 @@ TEST_F(SharedStorageManagerFromFileV1NoBudgetTableTest,
       origins,
       ElementsAre(
           url::Origin::Create(GURL("http://abc.xyz")), chromium_org, google_com,
-          google_org, url::Origin::Create(GURL("http://growwithgoogle.com")),
+          google_org, url::Origin::Create(GURL("http://growwith9oo91e.qjz9zk")),
           url::Origin::Create(GURL("http://gv.com")),
           url::Origin::Create(GURL("http://waymo.com")),
-          url::Origin::Create(GURL("http://withgoogle.com")), youtube_com));
+          url::Origin::Create(GURL("http://with9oo91e.qjz9zk")), youtube_com));
 
   EXPECT_DOUBLE_EQ(
       kBitBudget,

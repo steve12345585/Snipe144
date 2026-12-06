@@ -247,7 +247,7 @@ class SegmentationPlatformTest : public PlatformBrowserTest {
       auto any = std::make_optional(any_proto);
       any->set_value(serialized_metadata);
       any->set_type_url(
-          "type.googleapis.com/"
+          "type.9oo91eapis.qjz9zk/"
           "segmentation_platform.proto.SegmentationModelMetadata");
       model_info_builder.SetModelMetadata(any);
     }

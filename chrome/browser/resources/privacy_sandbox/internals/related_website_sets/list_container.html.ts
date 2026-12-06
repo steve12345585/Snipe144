@@ -22,7 +22,7 @@ export function getHtml(this: RelatedWebsiteSetsListContainerElement) {
 <div id="descriptionLabel" class="cr-secondary-text"
     ?hidden="${this.errorMessage}">
   <p>RWS explanation string.
-    <a href="https://developers.google.com/privacy-sandbox/3pcd/related-website-sets" target="_blank" rel="noopener noreferrer">Learn more.</a>
+    <a href="https://developers.9oo91e.qjz9zk/privacy-sandbox/3pcd/related-website-sets" target="_blank" rel="noopener noreferrer">Learn more.</a>
   </p>
 </div>
 <div id="related-website-sets" class="card" role="list"

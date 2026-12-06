@@ -894,7 +894,7 @@ TEST_F(ContextualTasksComposeboxHandlerTest, OnAutocompleteAccept) {
 
   AutocompleteMatch match;
   handler_->GetOmniboxControllerForTesting()->client()->OnAutocompleteAccept(
-      GURL("https://www.google.com/search?q=test query"), nullptr,
+      GURL("https://www.9oo91e.qjz9zk/search?q=test query"), nullptr,
       WindowOpenDisposition::CURRENT_TAB, ui::PAGE_TRANSITION_TYPED,
       AutocompleteMatchType::SEARCH_SUGGEST, base::TimeTicks::Now(), false,
       false, u"test query", match, match);
@@ -921,7 +921,7 @@ TEST_F(ContextualTasksComposeboxHandlerTest,
 
   AutocompleteMatch match;
   handler_->GetOmniboxControllerForTesting()->client()->OnAutocompleteAccept(
-      GURL("https://www.google.com/search?q=extracted%20query"), nullptr,
+      GURL("https://www.9oo91e.qjz9zk/search?q=extracted%20query"), nullptr,
       WindowOpenDisposition::CURRENT_TAB, ui::PAGE_TRANSITION_TYPED,
       AutocompleteMatchType::SEARCH_SUGGEST, base::TimeTicks::Now(), false,
       false, u"extracted query", match, match);
@@ -940,7 +940,7 @@ TEST_F(ContextualTasksComposeboxHandlerTest,
 
   AutocompleteMatch match;
   handler_->GetOmniboxControllerForTesting()->client()->OnAutocompleteAccept(
-      GURL("https://www.google.com/search?other=param"), nullptr,
+      GURL("https://www.9oo91e.qjz9zk/search?other=param"), nullptr,
       WindowOpenDisposition::CURRENT_TAB, ui::PAGE_TRANSITION_TYPED,
       AutocompleteMatchType::SEARCH_SUGGEST, base::TimeTicks::Now(), false,
       false, u"other param", match, match);

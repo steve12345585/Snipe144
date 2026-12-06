@@ -31,7 +31,7 @@ const char kToken[] = "TestFCMToken";
 const char kTopic[] = "/topics/testtopic";
 const char kLoginHeader[] = "AidLogin";
 const char kTopicSubscriptionURL[] =
-    "https://android.clients.google.com/c2dm/register3";
+    "https://android.clients.9oo91e.qjz9zk/c2dm/register3";
 
 }  // namespace
 

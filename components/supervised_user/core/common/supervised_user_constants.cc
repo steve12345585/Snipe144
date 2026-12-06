@@ -113,10 +113,10 @@ const char kLocalWebApprovalResultHistogramName[] =
     "FamilyLinkUser.LocalWebApprovalResult";
 
 const char kManagedByParentUiMoreInfoUrl[] =
-    "https://familylink.google.com/setting/resource/94";
+    "https://familylink.9oo91e.qjz9zk/setting/resource/94";
 
 const char kFamilyManagementUrl[] =
-    "https://myaccount.google.com/family/details";
+    "https://myaccount.9oo91e.qjz9zk/family/details";
 
 const char kDefaultEmptyFamilyMemberRole[] = "not_in_family";
 

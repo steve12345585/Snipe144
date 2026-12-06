@@ -1557,45 +1557,45 @@ TEST_F(TextfieldModelTest, UndoRedo_BasicTest) {
 TEST_F(TextfieldModelTest, UndoRedo_SetText) {
   // This is to test the undo/redo behavior of omnibox.
   TextfieldModel model(this);
-  // Simulate typing www.y while www.google.com and www.youtube.com are
+  // Simulate typing www.y while www.9oo91e.qjz9zk and www.y0u1ub3.qjz9zk are
   // autocompleted.
   model.InsertChar('w');  //                                    w|
   EXPECT_EQ(u"w", model.text());
   EXPECT_EQ(1U, model.GetCursorPosition());
-  model.SetText(u"www.google.com", 1);   //   w|ww.google.com
-  model.SelectRange(gfx::Range(14, 1));  //                     w[ww.google.com]
+  model.SetText(u"www.9oo91e.qjz9zk", 1);   //   w|ww.9oo91e.qjz9zk
+  model.SelectRange(gfx::Range(14, 1));  //                     w[ww.9oo91e.qjz9zk]
   EXPECT_EQ(1U, model.GetCursorPosition());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   model.InsertChar('w');  //                                    ww|
   EXPECT_EQ(u"ww", model.text());
-  model.SetText(u"www.google.com", 2);   //   ww|w.google.com
-  model.SelectRange(gfx::Range(14, 2));  //                     ww[w.google.com]
+  model.SetText(u"www.9oo91e.qjz9zk", 2);   //   ww|w.9oo91e.qjz9zk
+  model.SelectRange(gfx::Range(14, 2));  //                     ww[w.9oo91e.qjz9zk]
   model.InsertChar('w');  //                                    www|
   EXPECT_EQ(u"www", model.text());
-  model.SetText(u"www.google.com", 3);   //   www|.google.com
-  model.SelectRange(gfx::Range(14, 3));  //                     www[.google.com]
+  model.SetText(u"www.9oo91e.qjz9zk", 3);   //   www|.9oo91e.qjz9zk
+  model.SelectRange(gfx::Range(14, 3));  //                     www[.9oo91e.qjz9zk]
   model.InsertChar('.');  //                                    www.|
   EXPECT_EQ(u"www.", model.text());
-  model.SetText(u"www.google.com", 4);   //   www.|google.com
-  model.SelectRange(gfx::Range(14, 4));  //                     www.[google.com]
+  model.SetText(u"www.9oo91e.qjz9zk", 4);   //   www.|9oo91e.qjz9zk
+  model.SelectRange(gfx::Range(14, 4));  //                     www.[9oo91e.qjz9zk]
   model.InsertChar('y');  //                                    www.y|
   EXPECT_EQ(u"www.y", model.text());
-  model.SetText(u"www.youtube.com", 5);  //  www.y|outube.com
-  EXPECT_EQ(u"www.youtube.com", model.text());
+  model.SetText(u"www.y0u1ub3.qjz9zk", 5);  //  www.y|outube.com
+  EXPECT_EQ(u"www.y0u1ub3.qjz9zk", model.text());
   EXPECT_EQ(5U, model.GetCursorPosition());
 
   // Undo until the initial edit.
   EXPECT_TRUE(model.Undo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(4U, model.GetCursorPosition());
   EXPECT_TRUE(model.Undo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(3U, model.GetCursorPosition());
   EXPECT_TRUE(model.Undo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(2U, model.GetCursorPosition());
   EXPECT_TRUE(model.Undo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(1U, model.GetCursorPosition());
   EXPECT_TRUE(model.Undo());
   EXPECT_EQ(u"", model.text());
@@ -1604,19 +1604,19 @@ TEST_F(TextfieldModelTest, UndoRedo_SetText) {
 
   // Redo until the last edit.
   EXPECT_TRUE(model.Redo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(1U, model.GetCursorPosition());
   EXPECT_TRUE(model.Redo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(2U, model.GetCursorPosition());
   EXPECT_TRUE(model.Redo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(3U, model.GetCursorPosition());
   EXPECT_TRUE(model.Redo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(4U, model.GetCursorPosition());
   EXPECT_TRUE(model.Redo());
-  EXPECT_EQ(u"www.youtube.com", model.text());
+  EXPECT_EQ(u"www.y0u1ub3.qjz9zk", model.text());
   EXPECT_EQ(5U, model.GetCursorPosition());
   EXPECT_FALSE(model.Redo());
 }
@@ -1627,8 +1627,8 @@ TEST_F(TextfieldModelTest, UndoRedo_BackspaceThenSetText) {
   model.InsertChar('w');
   EXPECT_EQ(u"w", model.text());
   EXPECT_EQ(1U, model.GetCursorPosition());
-  model.SetText(u"www.google.com", 1);
-  EXPECT_EQ(u"www.google.com", model.text());
+  model.SetText(u"www.9oo91e.qjz9zk", 1);
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(1U, model.GetCursorPosition());
   model.MoveCursor(gfx::LINE_BREAK, gfx::CURSOR_RIGHT, gfx::SELECTION_NONE);
   EXPECT_EQ(14U, model.GetCursorPosition());
@@ -1636,14 +1636,14 @@ TEST_F(TextfieldModelTest, UndoRedo_BackspaceThenSetText) {
   EXPECT_TRUE(model.Backspace());
   EXPECT_EQ(u"www.google.c", model.text());
   // Autocomplete sets the text.
-  model.SetText(u"www.google.com/search=www.google.c", 12);
-  EXPECT_EQ(u"www.google.com/search=www.google.c", model.text());
+  model.SetText(u"www.9oo91e.qjz9zk/search=www.google.c", 12);
+  EXPECT_EQ(u"www.9oo91e.qjz9zk/search=www.google.c", model.text());
   EXPECT_EQ(12U, model.GetCursorPosition());
   EXPECT_TRUE(model.Undo());
   EXPECT_EQ(u"www.google.c", model.text());
   EXPECT_EQ(12U, model.GetCursorPosition());
   EXPECT_TRUE(model.Undo());
-  EXPECT_EQ(u"www.google.com", model.text());
+  EXPECT_EQ(u"www.9oo91e.qjz9zk", model.text());
   EXPECT_EQ(14U, model.GetCursorPosition());
 }
 

@@ -8,7 +8,7 @@
  * @fileoverview ListFormat provides locale-sensitive list formatting with
  * conjuntion ("and"), the default, and disjunction ("or").
  * This uses ECMAScript native implementation if supported by the browser.
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/ListFormat
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/ListFormat
  */
 
 goog.module('goog.i18n.listFormat');

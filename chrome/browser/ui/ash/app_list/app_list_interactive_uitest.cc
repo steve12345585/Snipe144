@@ -18,8 +18,8 @@ namespace {
 using AppListInteractiveUiTest = InteractiveAshTest;
 
 // Basic smoke test of the bubble launcher.
-// Contacts: chromeos-launcher@google.com, chromeos-sw-engprod@google.com
-// Ported from Tast by: jamescook@chromium.org
+// Contacts: chromeos-launcher@9oo91e.qjz9zk, chromeos-sw-engprod@9oo91e.qjz9zk
+// Ported from Tast by: jamescook@ch40m1um.qjz9zk
 // BugComponent: b:1288350
 IN_PROC_BROWSER_TEST_F(AppListInteractiveUiTest, BubbleSmoke) {
   base::AddFeatureIdTagToTestResult(

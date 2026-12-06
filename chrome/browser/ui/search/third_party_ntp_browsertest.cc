@@ -157,7 +157,7 @@ IN_PROC_BROWSER_TEST_P(
 // behavior going forward.
 //
 // [1]
-// https://chromium.googlesource.com/chromium/src/+/09911bf300f1a419907a9412154760efd0b7abc3/chrome/browser/browsing_instance.cc#55
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/09911bf300f1a419907a9412154760efd0b7abc3/chrome/browser/browsing_instance.cc#55
 IN_PROC_BROWSER_TEST_P(ThirdPartyNTPBrowserTest, ProcessPerSite) {
   GURL base_url =
       https_test_server().GetURL("ntp.example.com", "/instant_extended.html");

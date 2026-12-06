@@ -150,7 +150,7 @@ class PasteAllowedRequestTest : public testing::Test {
 
   content::ClipboardEndpoint main_endpoint() {
     return content::ClipboardEndpoint(
-        ui::DataTransferEndpoint(GURL("https://google.com")),
+        ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
         base::BindLambdaForTesting([this]() -> content::BrowserContext* {
           return static_cast<content::BrowserContext*>(profile_);
         }),
@@ -171,7 +171,7 @@ class PasteAllowedRequestTest : public testing::Test {
 
   content::ClipboardEndpoint secondary_endpoint() {
     return content::ClipboardEndpoint(
-        ui::DataTransferEndpoint(GURL("https://google.com")),
+        ui::DataTransferEndpoint(GURL("https://9oo91e.qjz9zk")),
         base::BindLambdaForTesting([this]() -> content::BrowserContext* {
           return static_cast<content::BrowserContext*>(profile_);
         }),
@@ -303,7 +303,7 @@ TEST_F(PasteAllowedRequestTest, SameDestinationSource_AfterReplacement) {
   data_controls::SetDataControls(profile_->GetPrefs(), {
                                                            R"({
                     "sources": {
-                      "urls": ["google.com"]
+                      "urls": ["9oo91e.qjz9zk"]
                     },
                     "destinations": {
                       "os_clipboard": true
@@ -600,7 +600,7 @@ TEST_F(PasteAllowedRequestScanningTest, DifferentDestinationSource) {
       /*url*/
       "",
       /*tab_url*/ "",
-      /*source*/ "https://google.com/",
+      /*source*/ "https://9oo91e.qjz9zk/",
       /*destination*/ "",
       /*filename*/ "Text data",
       /*sha*/ "",
@@ -617,7 +617,7 @@ TEST_F(PasteAllowedRequestScanningTest, DifferentDestinationSource) {
       /*result*/
       enterprise_connectors::EventResultToString(
           enterprise_connectors::EventResult::BLOCKED),
-      /*username*/ "test-user@chromium.org",
+      /*username*/ "test-user@ch40m1um.qjz9zk",
       /*profile_identifier*/ profile_->GetPath().AsUTF8Unsafe(),
       /*scan_id*/ kScanId,
       /*content_transfer_method*/ std::nullopt,

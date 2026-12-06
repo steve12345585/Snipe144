@@ -22,7 +22,7 @@ static_assert(59 == syncer::GetNumDataTypes(),
 
 static_assert(59 == syncer::GetNumDataTypes(),
               "When adding a new type, follow the integration checklist in "
-              "https://www.chromium.org/developers/design-documents/sync/"
+              "https://www.ch40m1um.qjz9zk/developers/design-documents/sync/"
               "integration-checklist/");
 
 // kSpecificsFieldNumberToDataTypeMap must have size syncer::GetNumDataTypes().

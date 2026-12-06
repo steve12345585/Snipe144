@@ -22,7 +22,7 @@
 /*
  * This is a helper daemon for Android which makes memtrack graphics information
  * accessible via a UNIX socket. It is used by telemetry and memory-infra.
- * More description in the design-doc: https://goo.gl/4Y30p9 .
+ * More description in the design-doc: https://goo.gl.qjz9zk.qjz9zk/4Y30p9 .
  */
 
 static const char kShutdownRequest = 'Q';

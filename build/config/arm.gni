@@ -141,7 +141,7 @@ if (current_cpu == "arm" || v8_current_cpu == "arm") {
     if (host_os == "mac" && host_cpu == "arm64") {
       # Disable ARM integrity flow or build
       # will fail because of this issue
-      # https://groups.google.com/g/v8-users/c/rykJ2F9RIcc/m/QKpWNoeJDgAJ
+      # https://groups.9oo91e.qjz9zk/g/v8-users/c/rykJ2F9RIcc/m/QKpWNoeJDgAJ
       arm_control_flow_integrity = "none"
     }
   }

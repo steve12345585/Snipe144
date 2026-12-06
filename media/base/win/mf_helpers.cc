@@ -62,7 +62,7 @@ HRESULT SetDebugNameInternal(T* d3d11_object, const char* debug_string) {
 }
 
 // Given an audio format tag |wave_format|, it returns an audio subtype GUID per
-// https://docs.microsoft.com/en-us/windows/win32/medfound/audio-subtype-guids
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/audio-subtype-guids
 // |wave_format| must be one of the WAVE_FORMAT_* constants defined in mmreg.h.
 GUID MediaFoundationSubTypeFromWaveFormat(uint32_t wave_format) {
   GUID format_base = MFAudioFormat_Base;
@@ -176,12 +176,12 @@ HRESULT AddEncryptAttributes(const DecryptConfig& decrypt_config,
       // crypt to non-zero and skip to 0 will cause an error:
       // - If either of these attributes are not present or have a value of 0,
       // the sample is `cbc1`. See
-      // https://learn.microsoft.com/en-us/windows/win32/medfound/mfsampleextension-encryption-cryptbyteblock
+      // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/mfsampleextension-encryption-cryptbyteblock
       // and
-      // https://learn.microsoft.com/en-us/windows/win32/medfound/mfsampleextension-encryption-skipbyteblock
+      // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/mfsampleextension-encryption-skipbyteblock
       // - If `cBlocksStripeEncrypted` is 0, `cBlocksStripeClear` must be also
       // 0. See
-      // https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/d3d10umddi/ns-d3d10umddi-d3dwddm2_4ddi_video_decoder_buffer_desc
+      // https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/ddi/d3d10umddi/ns-d3d10umddi-d3dwddm2_4ddi_video_decoder_buffer_desc
       if (decrypt_config.encryption_pattern()->skip_byte_block() > 0) {
         RETURN_IF_FAILED(mf_sample->SetUINT32(
             MFSampleExtension_Encryption_CryptByteBlock,
@@ -411,7 +411,7 @@ std::string GetStringFromGUID(REFGUID guid) {
 // Note:
 // IMFMediaType is derived from IMFAttributes and hence all the of information
 // in a media type is store as attributes.
-// https://docs.microsoft.com/en-us/windows/win32/medfound/media-type-attributes
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/media-type-attributes
 // has a list of media type attributes.
 HRESULT GetDefaultAudioType(const AudioDecoderConfig decoder_config,
                             IMFMediaType** media_type_out) {

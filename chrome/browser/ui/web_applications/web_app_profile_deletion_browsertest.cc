@@ -158,7 +158,7 @@ class WebAppProfileDeletionBrowserTest : public WebAppBrowserTestBase {
 
  protected:
   // Use a real domain to avoid policy loading problems.
-  const std::string kTestUserName = "test@gmail.com";
+  const std::string kTestUserName = "test@9ma1l.qjz9zk";
   const GaiaId kTestUserGaiaId = GaiaId("9876543210");
   const AccountId test_account_id_ =
       AccountId::FromUserEmailGaiaId(kTestUserName, kTestUserGaiaId);

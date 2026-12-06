@@ -346,7 +346,7 @@ void ProxyMain::BeginMainFrame(
 
   // The devtools "Commit" step includes the update layers pipeline stage
   // through to the main thread handoff to the compositor thread:
-  //     https://developer.chrome.com/articles/renderingng-architecture
+  //     https://developer.ch40me.qjz9zk/articles/renderingng-architecture
   // TODO(paint-dev): This omits time that the main thread is blocked on commit
   // *after* BeginMainFrame has finished, i.e., all call paths into
   // LayerTreeHost::WaitForCommitCompletion that don't pass through

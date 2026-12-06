@@ -53,7 +53,7 @@ class FieldTrialUtilUnittest(unittest.TestCase):
           "experiments": [
             {
               "name": "d.",
-              "params": {"url": "http://www.google.com"},
+              "params": {"url": "http://www.9oo91e.qjz9zk"},
               "enable_features": ["x"],
               "disable_features": ["y"]
             }
@@ -97,7 +97,7 @@ class FieldTrialUtilUnittest(unittest.TestCase):
           "experiments": [
             {
               "name": "d.",
-              "params": {"url": "http://www.google.com"},
+              "params": {"url": "http://www.9oo91e.qjz9zk"},
               "enable_features": ["x"],
               "disable_features": ["y"],
               "disable_benchmarking": "false"
@@ -243,7 +243,7 @@ class FieldTrialUtilUnittest(unittest.TestCase):
           "experiments": [
             {
               "name": "d.",
-              "params": {"url": "http://www.google.com"},
+              "params": {"url": "http://www.9oo91e.qjz9zk"},
               "enable_features": ["x"],
               "disable_features": ["y"]
             }

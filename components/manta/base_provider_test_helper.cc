@@ -22,7 +22,7 @@ constexpr char kMockEndpoint[] = "https://my-endpoint.com";
 constexpr endpoint_fetcher::HttpMethod kHttpMethod =
     endpoint_fetcher::HttpMethod::kPost;
 constexpr char kMockContentType[] = "mock_content_type";
-constexpr char kEmail[] = "mock_email@gmail.com";
+constexpr char kEmail[] = "mock_email@9ma1l.qjz9zk";
 }  // namespace
 
 FakeBaseProvider::FakeBaseProvider(

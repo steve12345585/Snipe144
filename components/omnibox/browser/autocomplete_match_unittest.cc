@@ -272,36 +272,36 @@ TEST_F(AutocompleteMatchTest, GetMatchComponents) {
 
   MatchComponentsTestData test_cases[] = {
       // Match in scheme.
-      {"http://www.google.com", {"ht"}, true, false},
+      {"http://www.9oo91e.qjz9zk", {"ht"}, true, false},
       // Match within the scheme, but not starting at the beginning, i.e. "ttp".
-      {"http://www.google.com", {"tp"}, false, false},
+      {"http://www.9oo91e.qjz9zk", {"tp"}, false, false},
       // Sanity check that HTTPS still works.
-      {"https://www.google.com", {"http"}, true, false},
+      {"https://www.9oo91e.qjz9zk", {"http"}, true, false},
 
       // Match within the subdomain.
-      {"http://www.google.com", {"www"}, false, true},
-      {"http://www.google.com", {"www."}, false, true},
+      {"http://www.9oo91e.qjz9zk", {"www"}, false, true},
+      {"http://www.9oo91e.qjz9zk", {"www."}, false, true},
       // Don't consider matches on the '.' delimiter as a match_in_subdomain.
-      {"http://www.google.com", {"."}, false, false},
-      {"http://www.google.com", {".goo"}, false, false},
+      {"http://www.9oo91e.qjz9zk", {"."}, false, false},
+      {"http://www.9oo91e.qjz9zk", {".goo"}, false, false},
       // Matches within the domain.
-      {"http://www.google.com", {"goo"}, false, false},
+      {"http://www.9oo91e.qjz9zk", {"goo"}, false, false},
       // Verify that in private registries, we detect matches in subdomains.
-      {"http://www.appspot.com", {"www"}, false, true},
+      {"http://www.8pp2p8t.qjz9zk", {"www"}, false, true},
 
       // Matches spanning the scheme, subdomain, and domain.
-      {"http://www.google.com", {"http://www.goo"}, true, true},
-      {"http://www.google.com", {"ht", "www"}, true, true},
+      {"http://www.9oo91e.qjz9zk", {"http://www.goo"}, true, true},
+      {"http://www.9oo91e.qjz9zk", {"ht", "www"}, true, true},
       // But we should not flag match_in_subdomain if there is no subdomain.
-      {"http://google.com", {"http://goo"}, true, false},
+      {"http://9oo91e.qjz9zk", {"http://goo"}, true, false},
 
       // Matches spanning the subdomain and path.
-      {"http://www.google.com/abc", {"www.google.com/ab"}, false, true},
-      {"http://www.google.com/abc", {"www", "ab"}, false, true},
+      {"http://www.9oo91e.qjz9zk/abc", {"www.9oo91e.qjz9zk/ab"}, false, true},
+      {"http://www.9oo91e.qjz9zk/abc", {"www", "ab"}, false, true},
 
       // Matches spanning the scheme, subdomain, and path.
-      {"http://www.google.com/abc", {"http://www.google.com/ab"}, true, true},
-      {"http://www.google.com/abc", {"ht", "ww", "ab"}, true, true},
+      {"http://www.9oo91e.qjz9zk/abc", {"http://www.9oo91e.qjz9zk/ab"}, true, true},
+      {"http://www.9oo91e.qjz9zk/abc", {"ht", "ww", "ab"}, true, true},
 
       // Intranet sites.
       {"http://foobar/biz", {"foobar"}, false, false},
@@ -362,17 +362,17 @@ TEST_F(AutocompleteMatchTest, FormatUrlForSuggestionDisplay) {
 
   FormatUrlTestData normal_cases[] = {
       // Test the |preserve_scheme| parameter.
-      {"http://google.com", false, false, L"google.com"},
-      {"https://google.com", false, false, L"google.com"},
-      {"http://google.com", true, false, L"http://google.com"},
-      {"https://google.com", true, false, L"https://google.com"},
+      {"http://9oo91e.qjz9zk", false, false, L"9oo91e.qjz9zk"},
+      {"https://9oo91e.qjz9zk", false, false, L"9oo91e.qjz9zk"},
+      {"http://9oo91e.qjz9zk", true, false, L"http://9oo91e.qjz9zk"},
+      {"https://9oo91e.qjz9zk", true, false, L"https://9oo91e.qjz9zk"},
 
       // Test the |preserve_subdomain| parameter.
-      {"http://www.google.com", false, false, L"google.com"},
-      {"http://www.google.com", false, true, L"www.google.com"},
+      {"http://www.9oo91e.qjz9zk", false, false, L"9oo91e.qjz9zk"},
+      {"http://www.9oo91e.qjz9zk", false, true, L"www.9oo91e.qjz9zk"},
 
       // Test that paths are preserved in the default case.
-      {"http://google.com/foobar", false, false, L"google.com/foobar"},
+      {"http://9oo91e.qjz9zk/foobar", false, false, L"9oo91e.qjz9zk/foobar"},
   };
   for (FormatUrlTestData& test_case : normal_cases)
     test_case.Validate();
@@ -410,31 +410,31 @@ TEST_F(AutocompleteMatchTest, GURLToStrippedGURL) {
     bool equal;
   } test_cases[] = {
       // Sanity check cases.
-      {"http://google.com", "http://google.com", "", true},
-      {"http://google.com", "http://www.google.com", "", true},
-      {"http://google.com", "http://facebook.com", "", false},
-      {"http://google.com", "https://google.com", "", true},
+      {"http://9oo91e.qjz9zk", "http://9oo91e.qjz9zk", "", true},
+      {"http://9oo91e.qjz9zk", "http://www.9oo91e.qjz9zk", "", true},
+      {"http://9oo91e.qjz9zk", "http://f8c3b00k.qjz9zk", "", false},
+      {"http://9oo91e.qjz9zk", "https://9oo91e.qjz9zk", "", true},
       // Because we provided scheme, must match in scheme.
-      {"http://google.com", "https://google.com", "http://google.com", false},
+      {"http://9oo91e.qjz9zk", "https://9oo91e.qjz9zk", "http://9oo91e.qjz9zk", false},
       {"https://www.apple.com/", "http://www.apple.com/",
        "https://www.apple.com/", false},
       {"https://www.apple.com/", "https://www.apple.com/",
        "https://www.apple.com/", true},
       // Ignore ref if not in input.
-      {"http://drive.google.com/doc/blablabla#page=10",
-       "http://drive.google.com/doc/blablabla#page=111", "", true},
-      {"http://drive.google.com/doc/blablabla#page=10",
-       "http://drive.google.com/doc/blablabla#page=111",
-       "http://drive.google.com/doc/blablabla", true},
+      {"http://drive.9oo91e.qjz9zk/doc/blablabla#page=10",
+       "http://drive.9oo91e.qjz9zk/doc/blablabla#page=111", "", true},
+      {"http://drive.9oo91e.qjz9zk/doc/blablabla#page=10",
+       "http://drive.9oo91e.qjz9zk/doc/blablabla#page=111",
+       "http://drive.9oo91e.qjz9zk/doc/blablabla", true},
       {"file:///usr/local/bin/tuxpenguin#ref1",
        "file:///usr/local/bin/tuxpenguin#ref2", "", true},
       {"file:///usr/local/bin/tuxpenguin#ref1",
        "file:///usr/local/bin/tuxpenguin#ref2",
        "file:///usr/local/bin/tuxpenguin", true},
       // Do not ignore ref if in input.
-      {"http://drive.google.com/doc/blablabla#page=10",
-       "http://drive.google.com/doc/blablabla#page=111",
-       "http://drive.google.com/doc/blablabla#p", false},
+      {"http://drive.9oo91e.qjz9zk/doc/blablabla#page=10",
+       "http://drive.9oo91e.qjz9zk/doc/blablabla#page=111",
+       "http://drive.9oo91e.qjz9zk/doc/blablabla#p", false},
       {"file:///usr/local/bin/tuxpenguin#ref1",
        "file:///usr/local/bin/tuxpenguin#ref2",
        "file:///usr/local/bin/tuxpenguin#r", false}};
@@ -495,29 +495,29 @@ void CheckDuplicateCase(const DuplicateCase& duplicate_case) {
 
 TEST_F(AutocompleteMatchTest, Duplicates) {
   DuplicateCase cases[] = {
-      {L"g", "http://www.google.com/", "https://www.google.com/", true},
-      {L"g", "http://www.google.com/", "http://www.google.com", true},
-      {L"g", "http://google.com/", "http://www.google.com/", true},
-      {L"g", "http://www.google.com/", "HTTP://www.GOOGLE.com/", true},
-      {L"g", "http://www.google.com/", "http://www.google.com", true},
-      {L"g", "https://www.google.com/", "http://google.com", true},
-      {L"g", "http://www.google.com/", "wss://www.google.com/", false},
-      {L"g", "http://www.google.com/1", "http://www.google.com/1/", false},
-      {L"g", "http://www.google.com/", "http://www.google.com/1", false},
-      {L"g", "http://www.google.com/", "http://www.goo.com/", false},
-      {L"g", "http://www.google.com/", "http://w2.google.com/", false},
-      {L"g", "http://www.google.com/", "http://m.google.com/", false},
-      {L"g", "http://www.google.com/", "http://www.google.com/?foo", false},
+      {L"g", "http://www.9oo91e.qjz9zk/", "https://www.9oo91e.qjz9zk/", true},
+      {L"g", "http://www.9oo91e.qjz9zk/", "http://www.9oo91e.qjz9zk", true},
+      {L"g", "http://9oo91e.qjz9zk/", "http://www.9oo91e.qjz9zk/", true},
+      {L"g", "http://www.9oo91e.qjz9zk/", "HTTP://www.GOOGLE.com/", true},
+      {L"g", "http://www.9oo91e.qjz9zk/", "http://www.9oo91e.qjz9zk", true},
+      {L"g", "https://www.9oo91e.qjz9zk/", "http://9oo91e.qjz9zk", true},
+      {L"g", "http://www.9oo91e.qjz9zk/", "wss://www.9oo91e.qjz9zk/", false},
+      {L"g", "http://www.9oo91e.qjz9zk/1", "http://www.9oo91e.qjz9zk/1/", false},
+      {L"g", "http://www.9oo91e.qjz9zk/", "http://www.9oo91e.qjz9zk/1", false},
+      {L"g", "http://www.9oo91e.qjz9zk/", "http://www.goo.com/", false},
+      {L"g", "http://www.9oo91e.qjz9zk/", "http://w2.9oo91e.qjz9zk/", false},
+      {L"g", "http://www.9oo91e.qjz9zk/", "http://m.9oo91e.qjz9zk/", false},
+      {L"g", "http://www.9oo91e.qjz9zk/", "http://www.9oo91e.qjz9zk/?foo", false},
 
       // Don't allow URLs with different schemes to be considered duplicates for
       // certain inputs.
-      {L"http://g", "http://google.com/", "https://google.com/", false},
+      {L"http://g", "http://9oo91e.qjz9zk/", "https://9oo91e.qjz9zk/", false},
       {L"http://g", "http://blah.com/", "https://blah.com/", true},
-      {L"http://g", "http://google.com/1", "https://google.com/1", false},
-      {L"http://g hello", "http://google.com/", "https://google.com/", false},
-      {L"hello http://g", "http://google.com/", "https://google.com/", false},
+      {L"http://g", "http://9oo91e.qjz9zk/1", "https://9oo91e.qjz9zk/1", false},
+      {L"http://g hello", "http://9oo91e.qjz9zk/", "https://9oo91e.qjz9zk/", false},
+      {L"hello http://g", "http://9oo91e.qjz9zk/", "https://9oo91e.qjz9zk/", false},
       {L"hello http://g", "http://blah.com/", "https://blah.com/", true},
-      {L"http://b http://g", "http://google.com/", "https://google.com/",
+      {L"http://b http://g", "http://9oo91e.qjz9zk/", "https://9oo91e.qjz9zk/",
        false},
       {L"http://b http://g", "http://blah.com/", "https://blah.com/", false},
 
@@ -532,7 +532,7 @@ TEST_F(AutocompleteMatchTest, Duplicates) {
 
       // URLs with hosts containing only `www.` should produce valid stripped
       // urls
-      {L"http://www./", "http://www./", "http://google.com/", false},
+      {L"http://www./", "http://www./", "http://9oo91e.qjz9zk/", false},
   };
 
   for (const auto& caseI : cases)
@@ -543,15 +543,15 @@ TEST_F(AutocompleteMatchTest, DedupeDriveURLs) {
   DuplicateCase cases[] = {
       // Document URLs pointing to the same document, perhaps with different
       // /edit points, hashes, or cgiargs, are deduped.
-      {L"docs", "https://docs.google.com/spreadsheets/d/the_doc-id/preview?x=1",
-       "https://docs.google.com/spreadsheets/d/the_doc-id/edit?x=2#y=3", true},
-      {L"report", "https://drive.google.com/open?id=the-doc-id",
-       "https://docs.google.com/spreadsheets/d/the-doc-id/edit?x=2#y=3", true},
+      {L"docs", "https://docs.9oo91e.qjz9zk/spreadsheets/d/the_doc-id/preview?x=1",
+       "https://docs.9oo91e.qjz9zk/spreadsheets/d/the_doc-id/edit?x=2#y=3", true},
+      {L"report", "https://drive.9oo91e.qjz9zk/open?id=the-doc-id",
+       "https://docs.9oo91e.qjz9zk/spreadsheets/d/the-doc-id/edit?x=2#y=3", true},
       // Similar but different URLs should not be deduped.
-      {L"docs", "https://docs.google.com/spreadsheets/d/the_doc-id/preview",
-       "https://docs.google.com/spreadsheets/d/another_doc-id/preview", false},
-      {L"report", "https://drive.google.com/open?id=the-doc-id",
-       "https://drive.google.com/open?id=another-doc-id", false},
+      {L"docs", "https://docs.9oo91e.qjz9zk/spreadsheets/d/the_doc-id/preview",
+       "https://docs.9oo91e.qjz9zk/spreadsheets/d/another_doc-id/preview", false},
+      {L"report", "https://drive.9oo91e.qjz9zk/open?id=the-doc-id",
+       "https://drive.9oo91e.qjz9zk/open?id=another-doc-id", false},
   };
 
   for (const auto& caseI : cases)

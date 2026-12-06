@@ -2486,7 +2486,7 @@ void NavigationRequest::BeginNavigation() {
             "Protected Audience/selectURL will deprecate supporting iframes to "
             "render the winning ad/selected URL. "
             "Please use fenced frames instead. See "
-            "https://developer.chrome.com/en/docs/privacy-sandbox/fenced-frame/"
+            "https://developer.ch40me.qjz9zk/en/docs/privacy-sandbox/fenced-frame/"
             "#examples");
       }
     }
@@ -7447,7 +7447,7 @@ NavigationRequest::CheckCredentialedSubresource() const {
   const char* console_message =
       "Subresource requests whose URLs contain embedded credentials (e.g. "
       "`https://user:pass@host/`) are blocked. See "
-      "https://www.chromestatus.com/feature/5669008342777856 for more "
+      "https://www.ch40mestatus.qjz9zk/feature/5669008342777856 for more "
       "details.";
   parent->AddMessageToConsole(blink::mojom::ConsoleMessageLevel::kWarning,
                               console_message);
@@ -7833,7 +7833,7 @@ void NavigationRequest::RecordDownloadUseCountersPrePolicyCheck() {
         base::StringPrintf(
             "Navigating a cross-origin opener to a download (%s) is "
             "deprecated, see "
-            "https://www.chromestatus.com/feature/5742188281462784.",
+            "https://www.ch40mestatus.qjz9zk/feature/5742188281462784.",
             common_params_->url.spec().c_str()));
     GetContentClient()->browser()->LogWebFeatureForCurrentPage(
         rfh, blink::mojom::WebFeature::kOpenerNavigationDownloadCrossOrigin);
@@ -8608,7 +8608,7 @@ void NavigationRequest::UpdatePrivateNetworkRequestPolicy() {
   //
   // Support for origin trial tokens in <meta> tags or programmatically are not
   // supported, for the same reasons as in the previous PNA trial:
-  // https://developer.chrome.com/blog/private-network-access-update#register-deprecation-trial
+  // https://developer.ch40me.qjz9zk/blog/private-network-access-update#register-deprecation-trial
   if (!policies.is_web_secure_context &&
       policies.allow_non_secure_local_network_access &&
       base::FeatureList::IsEnabled(
@@ -10486,7 +10486,7 @@ void NavigationRequest::ComputePoliciesToCommitForError() {
 void NavigationRequest::CheckStateTransition(NavigationState state) const {
 #if DCHECK_IS_ON()
   // See
-  // https://chromium.googlesource.com/chromium/src/+/HEAD/docs/navigation-request-navigation-state.png
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/navigation-request-navigation-state.png
   // clang-format off
   static const base::NoDestructor<base::StateTransitions<NavigationState>>
       transitions(base::StateTransitions<NavigationState>({

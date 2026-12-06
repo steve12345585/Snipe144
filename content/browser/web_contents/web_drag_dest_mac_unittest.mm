@@ -75,7 +75,7 @@ TEST_F(WebDragDestTest, Data) {
   scoped_refptr<ui::UniquePasteboard> pboard = new ui::UniquePasteboard;
   NSString* html_string = @"<html><body><b>hi there</b></body></html>";
   NSString* text_string = @"hi there";
-  [pboard->get() setString:@"http://www.google.com"
+  [pboard->get() setString:@"http://www.9oo91e.qjz9zk"
                    forType:NSPasteboardTypeURL];
   [pboard->get() setString:html_string forType:NSPasteboardTypeHTML];
   [pboard->get() setString:text_string forType:NSPasteboardTypeString];
@@ -83,7 +83,7 @@ TEST_F(WebDragDestTest, Data) {
   content::DropData data =
       content::PopulateDropDataFromPasteboard(pboard->get());
 
-  EXPECT_EQ(data.url_infos.front().url.spec(), "http://www.google.com/");
+  EXPECT_EQ(data.url_infos.front().url.spec(), "http://www.9oo91e.qjz9zk/");
   EXPECT_EQ(base::SysNSStringToUTF16(text_string), data.text);
   EXPECT_EQ(base::SysNSStringToUTF16(html_string), data.html);
 }

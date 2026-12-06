@@ -38,15 +38,15 @@ class JourneyLoggerTest : public PaymentRequestPlatformBrowserTestBase {
 
   void SetUpForGpay() {
     gpay_server_.ServeFilesFromSourceDirectory(
-        "components/test/data/payments/google.com/");
+        "components/test/data/payments/9oo91e.qjz9zk/");
     ASSERT_TRUE(gpay_server_.Start());
 
     // Set up test manifest downloader that knows how to fake origin.
-    const std::string method_name = "google.com";
+    const std::string method_name = "9oo91e.qjz9zk";
     SetDownloaderAndIgnorePortInOriginComparisonForTesting(
         {{method_name, &gpay_server_}});
 
-    gpay_scope_url_ = gpay_server_.GetURL("google.com", "/");
+    gpay_scope_url_ = gpay_server_.GetURL("9oo91e.qjz9zk", "/");
   }
 
   const GURL& main_frame_url() const { return main_frame_url_; }

@@ -387,7 +387,7 @@ bool InlineItemsBuilderTemplate<MappingBuilder>::AppendTextReusing(
               // `AppendBreakOpportunity` appends a zero width space to the
               // `text_`. If the `original_string` starts with a zero width
               // space, it should be collapsed. See
-              // https://issues.chromium.org/issues/389738294 for more details.
+              // https://issues.ch40m1um.qjz9zk/issues/389738294 for more details.
               if (RuntimeEnabledFeatures::
                       CollapseZeroWidthSpaceWhenReuseItemEnabled() &&
                   old_item0.TextType() == TextItemType::kFlowControl) {

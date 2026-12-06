@@ -41,7 +41,7 @@ namespace {
 const char kTestID[] = "test_id";
 const char kTestChallenge[] = "test_challenge";
 const char kTestCertificate[] = "test_certificate";
-const char kTestEmail[] = "test_email@chromium.org";
+const char kTestEmail[] = "test_email@ch40m1um.qjz9zk";
 
 class FakeDelegate : public PlatformVerificationFlow::Delegate {
  public:

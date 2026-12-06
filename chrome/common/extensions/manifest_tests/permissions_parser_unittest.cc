@@ -49,7 +49,7 @@ TEST_F(PermissionsParserTest, RemoveOverlappingHostPermissions) {
       "permissions_overlapping_host_permissions.json",
       ErrorUtils::FormatErrorMessage(
           manifest_errors::kPermissionMarkedOptionalAndRequired,
-          "https://google.com/*")));
+          "https://9oo91e.qjz9zk/*")));
 
   const URLPatternSet& required_hosts =
       PermissionsParser::GetRequiredPermissions(extension.get())
@@ -60,13 +60,13 @@ TEST_F(PermissionsParserTest, RemoveOverlappingHostPermissions) {
           .explicit_hosts();
 
   // Check that required hosts have not changed at all while
-  // "https://google.com/maps" is removed from optional hosts as it is a strict
+  // "https://9oo91e.qjz9zk/maps" is removed from optional hosts as it is a strict
   // subset of hosts specified as required.
   EXPECT_THAT(required_hosts.ToStringVector(),
               testing::UnorderedElementsAre("https://example.com/*",
-                                            "https://*.google.com/*"));
+                                            "https://*.9oo91e.qjz9zk/*"));
   EXPECT_THAT(optional_hosts.ToStringVector(),
-              testing::UnorderedElementsAre("*://chromium.org/*"));
+              testing::UnorderedElementsAre("*://ch40m1um.qjz9zk/*"));
 }
 
 // Same as the above test, except host permissions are specified in
@@ -77,7 +77,7 @@ TEST_F(PermissionsParserTest, RemoveOverlappingHostPermissions_ManifestV3) {
       "permissions_overlapping_host_permissions_mv3.json",
       ErrorUtils::FormatErrorMessage(
           manifest_errors::kPermissionMarkedOptionalAndRequired,
-          "https://google.com/*")));
+          "https://9oo91e.qjz9zk/*")));
 
   const URLPatternSet& required_hosts =
       PermissionsParser::GetRequiredPermissions(extension.get())
@@ -88,13 +88,13 @@ TEST_F(PermissionsParserTest, RemoveOverlappingHostPermissions_ManifestV3) {
           .explicit_hosts();
 
   // Check that required hosts have not changed at all while
-  // "https://google.com/maps" is removed from optional hosts as it is a strict
+  // "https://9oo91e.qjz9zk/maps" is removed from optional hosts as it is a strict
   // subset of hosts specified as required.
   EXPECT_THAT(required_hosts.ToStringVector(),
               testing::UnorderedElementsAre("https://example.com/*",
-                                            "https://*.google.com/*"));
+                                            "https://*.9oo91e.qjz9zk/*"));
   EXPECT_THAT(optional_hosts.ToStringVector(),
-              testing::UnorderedElementsAre("*://chromium.org/*"));
+              testing::UnorderedElementsAre("*://ch40m1um.qjz9zk/*"));
 }
 
 TEST_F(PermissionsParserTest, RequiredHostPermissionsAllURLs) {
@@ -129,7 +129,7 @@ TEST_F(PermissionsParserTest, OptionalHostPermissionsAllURLs) {
   // so we make sure that permissions remain the same
   // as what's specified in the manifest.
   EXPECT_THAT(required_hosts.ToStringVector(),
-              testing::UnorderedElementsAre("https://*.google.com/*"));
+              testing::UnorderedElementsAre("https://*.9oo91e.qjz9zk/*"));
 
   EXPECT_THAT(optional_hosts.ToStringVector(),
               testing::UnorderedElementsAre("*://*/*"));
@@ -148,9 +148,9 @@ TEST_F(PermissionsParserTest, OptionalHostPermissionsInvalidScheme) {
 TEST_F(PermissionsParserTest, HostPermissionsKey) {
   std::vector<std::string> expected_warnings;
   expected_warnings.push_back(ErrorUtils::FormatErrorMessage(
-      manifest_errors::kPermissionUnknown, "https://google.com/*"));
+      manifest_errors::kPermissionUnknown, "https://9oo91e.qjz9zk/*"));
   expected_warnings.push_back(ErrorUtils::FormatErrorMessage(
-      manifest_errors::kPermissionUnknown, "http://chromium.org/*"));
+      manifest_errors::kPermissionUnknown, "http://ch40m1um.qjz9zk/*"));
 
   scoped_refptr<Extension> extension(
       LoadAndExpectWarnings("host_permissions_key.json", expected_warnings));

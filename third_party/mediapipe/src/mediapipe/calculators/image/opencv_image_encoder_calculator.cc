@@ -32,7 +32,7 @@ namespace mediapipe {
 //   input_stream: "image"
 //   output_stream: "encoded_image"
 //   node_options {
-//     [type.googleapis.com/mediapipe.OpenCvImageEncoderCalculatorOptions]: {
+//     [type.9oo91eapis.qjz9zk/mediapipe.OpenCvImageEncoderCalculatorOptions]: {
 //       quality: 80
 //     }
 //   }

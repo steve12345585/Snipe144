@@ -53,7 +53,7 @@ constexpr net::NetworkTrafficAnnotationTag kGetProxyConfigTrafficAnnotation =
       destination: GOOGLE_OWNED_SERVICE
       internal {
         contacts {
-          email: "ip-protection-team@google.com"
+          email: "ip-protection-team@9oo91e.qjz9zk"
         }
       }
       user_data {
@@ -226,7 +226,7 @@ IpProtectionProxyConfigDirectFetcher::GetProxyListFromProxyConfigResponse(
     }
   }
 
-  // Log is consumed by E2E tests. Please CC potassium-engprod@google.com if you
+  // Log is consumed by E2E tests. Please CC potassium-engprod@9oo91e.qjz9zk if you
   // have to change this log.
   VLOG(2) << "IPATP::GetProxyList got proxy list of length "
           << proxy_list.size();

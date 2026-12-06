@@ -419,7 +419,7 @@ void FillTileInfo(v4l2_av1_tile_info* v4l2_ti, const libgav1::TileInfo& ti) {
     // Confirmed that |kMaxTileColumns| is enough size for
     // |width_in_sbs_minus_1| and |kMaxTileRows| is enough size for
     // |height_in_sbs_minus_1|
-    // https://b.corp.google.com/issues/187828854#comment19
+    // https://b.corp.9oo91e.qjz9zk/issues/187828854#comment19
     static_assert(
         std::size(decltype(v4l2_ti->width_in_sbs_minus_1){}) ==
             libgav1::kMaxTileColumns,

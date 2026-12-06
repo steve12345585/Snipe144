@@ -187,7 +187,7 @@ class AdapterTest : public testing::Test {
     }
 
     TestingProfile::Builder profile_builder;
-    profile_builder.SetProfileName("testuser@gmail.com");
+    profile_builder.SetProfileName("testuser@9ma1l.qjz9zk");
     profile_builder.SetPrefService(base::WrapUnique(regular_prefs));
 
     profile_ = profile_builder.Build();

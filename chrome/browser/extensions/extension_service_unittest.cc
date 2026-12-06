@@ -1032,8 +1032,8 @@ TEST_F(ExtensionServiceTest, LoadAllExtensionsFromDirectorySuccess) {
 
   URLPatternSet expected_patterns;
   AddPattern(&expected_patterns, "file:///*");
-  AddPattern(&expected_patterns, "http://*.google.com/*");
-  AddPattern(&expected_patterns, "https://*.google.com/*");
+  AddPattern(&expected_patterns, "http://*.9oo91e.qjz9zk/*");
+  AddPattern(&expected_patterns, "https://*.9oo91e.qjz9zk/*");
   const Extension* extension = loaded_extensions()[0].get();
   const UserScriptList& scripts =
       ContentScriptsInfo::GetContentScripts(extension);
@@ -1068,8 +1068,8 @@ TEST_F(ExtensionServiceTest, LoadAllExtensionsFromDirectorySuccess) {
             resource10.GetFilePath().NormalizePathSeparators());
 
   expected_patterns.ClearPatterns();
-  AddPattern(&expected_patterns, "http://*.google.com/*");
-  AddPattern(&expected_patterns, "https://*.google.com/*");
+  AddPattern(&expected_patterns, "http://*.9oo91e.qjz9zk/*");
+  AddPattern(&expected_patterns, "https://*.9oo91e.qjz9zk/*");
   EXPECT_EQ(
       expected_patterns,
       extension->permissions_data()->active_permissions().explicit_hosts());
@@ -1700,9 +1700,9 @@ TEST_F(ExtensionServiceTest, GrantedPermissions) {
   // Verify that the valid API permissions have been recognized.
   expected_api_perms.insert(APIPermissionID::kTab);
 
-  AddPattern(&expected_host_perms, "http://*.google.com/*");
-  AddPattern(&expected_host_perms, "https://*.google.com/*");
-  AddPattern(&expected_host_perms, "http://*.google.com.hk/*");
+  AddPattern(&expected_host_perms, "http://*.9oo91e.qjz9zk/*");
+  AddPattern(&expected_host_perms, "https://*.9oo91e.qjz9zk/*");
+  AddPattern(&expected_host_perms, "http://*.9oo91e.qjz9zk.hk/*");
   AddPattern(&expected_host_perms, "http://www.example.com/*");
 
   std::unique_ptr<const PermissionSet> known_perms =
@@ -2192,9 +2192,9 @@ TEST_F(ExtensionServiceTest, GrantedAPIAndHostPermissions) {
   URLPatternSet expected_host_permissions;
 
   expected_api_permissions.insert(APIPermissionID::kTab);
-  AddPattern(&expected_host_permissions, "http://*.google.com/*");
-  AddPattern(&expected_host_permissions, "https://*.google.com/*");
-  AddPattern(&expected_host_permissions, "http://*.google.com.hk/*");
+  AddPattern(&expected_host_permissions, "http://*.9oo91e.qjz9zk/*");
+  AddPattern(&expected_host_permissions, "https://*.9oo91e.qjz9zk/*");
+  AddPattern(&expected_host_permissions, "http://*.9oo91e.qjz9zk.hk/*");
   AddPattern(&expected_host_permissions, "http://www.example.com/*");
 
   std::set<std::string> host_permissions;
@@ -2235,9 +2235,9 @@ TEST_F(ExtensionServiceTest, GrantedAPIAndHostPermissions) {
   host_permissions.clear();
   current_perms = nullptr;
 
-  host_permissions.insert("http://*.google.com/*");
-  host_permissions.insert("https://*.google.com/*");
-  host_permissions.insert("http://*.google.com.hk/*");
+  host_permissions.insert("http://*.9oo91e.qjz9zk/*");
+  host_permissions.insert("https://*.9oo91e.qjz9zk/*");
+  host_permissions.insert("http://*.9oo91e.qjz9zk.hk/*");
 
   auto api_permissions = base::Value::List().Append("tabs");
   SetPrefList(extension_id, "granted_permissions.api", api_permissions,
@@ -3110,7 +3110,7 @@ TEST_F(ExtensionServiceTest, InstallAppsAndCheckStorageProtection) {
   EXPECT_TRUE(profile()->GetExtensionSpecialStoragePolicy()->IsStorageProtected(
       origin1));
 
-  // App 4 has a different origin (maps.google.com).
+  // App 4 has a different origin (maps.9oo91e.qjz9zk).
   extension = PackAndInstallCRX(data_dir().AppendASCII("app4"), INSTALL_NEW);
   ValidatePrefKeyCount(++pref_count);
   ASSERT_EQ(2u, registry()->enabled_extensions().size());
@@ -3461,7 +3461,7 @@ TEST_F(ExtensionServiceTest, AddPendingExtensionFromSync) {
   // turned into an error with -Werror=conversion-null:
   //   converting 'false' to pointer type for argument 1 of
   //   'char testing::internal::IsNullLiteralHelper(testing::internal::Secret*)'
-  // https://code.google.com/p/googletest/issues/detail?id=458
+  // https://code.9oo91e.qjz9zk/p/googletest/issues/detail?id=458
   EXPECT_TRUE(kFakeRemoteInstall == pending_extension_info->remote_install());
 }
 

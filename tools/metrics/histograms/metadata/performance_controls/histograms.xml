@@ -16,9 +16,9 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.BatterySaver.BubbleAction"
     enum="BatterySaverBubbleActionType" expires_after="2026-05-17">
-  <owner>agale@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logged on each battery saver mode bubble close indicating whether the bubble
     is dismissed (either by the user or by the system e.g. closed at shutdown)
@@ -30,9 +30,9 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.BatterySaver.IPHOpenSettings"
     enum="BooleanOpened" expires_after="2026-03-01">
-  <owner>agale@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logged each time the user opens the settings page through the link on the
     battery saver mode IPH. This will be combined with an existing histogram
@@ -43,8 +43,8 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.BatterySaver.SettingsChangeMode"
     enum="BatterySaverModeState" expires_after="2026-05-03">
-  <owner>charlesmeng@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>charlesmeng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the state of the battery saver mode pref when the user makes a change
     to it through the settings page. This will be used to measure the
@@ -55,9 +55,9 @@ each histogram. Maybe add here or add a new performance controls one
 <histogram
     name="PerformanceControls.Intervention.BackgroundTab.{ResourceType}.BubbleAction"
     enum="InterventionBubbleActionType" expires_after="2026-05-17">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs each time the performance intervention dialog closes. The enum logged
     indicates the action the user took in order to close the dialog. This will
@@ -77,9 +77,9 @@ each histogram. Maybe add here or add a new performance controls one
 <histogram
     name="PerformanceControls.Intervention.BackgroundTab.{ResourceType}.HealthStatusAfterDiscard.{Time}"
     enum="PerformanceDetectionManagerHealthLevel" expires_after="2026-05-17">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the resource type's health level a certain duration after the user
     discards tabs suggested by the performance intervention dialog. This will be
@@ -109,9 +109,9 @@ each histogram. Maybe add here or add a new performance controls one
 <histogram
     name="PerformanceControls.Intervention.BackgroundTab.{ResourceType}.HealthStatusChange.{Time}"
     enum="InterventionHealthChange" expires_after="2026-04-12">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the resource type's health level a certain duration after taking the
     suggested intervention. This will be used to evaluate the impact of
@@ -141,9 +141,9 @@ each histogram. Maybe add here or add a new performance controls one
 <histogram
     name="PerformanceControls.Intervention.BackgroundTab.{ResourceType}.MessageShownCount"
     units="count" expires_after="2026-05-17">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs daily the number of times the intervention message is shown to users on
     the previous day. This will be used to understand how often a user will see
@@ -162,9 +162,9 @@ each histogram. Maybe add here or add a new performance controls one
 <histogram
     name="PerformanceControls.Intervention.BackgroundTab.{ResourceType}.MessageTriggerResult"
     enum="InterventionMessageTriggerResult" expires_after="2026-05-17">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs an enum when the performance intervention message is triggered by the
     Performance Detection Manager. The enum represents result of trying to
@@ -185,9 +185,9 @@ each histogram. Maybe add here or add a new performance controls one
 <histogram
     name="PerformanceControls.Intervention.BackgroundTab.{ResourceType}.RateLimitedCount"
     units="count" expires_after="2026-05-17">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs daily the number of times the intervention message is unable to show
     due to rate limiting on the previous day. This will be used to understand
@@ -206,9 +206,9 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.Intervention.DailyAcceptancePercentage"
     units="%" expires_after="2026-05-10">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the performance intervention acceptance percentage each day. The
     acceptance percentage is determined by the last couple times performance
@@ -219,9 +219,9 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.Intervention.Dialog.TabsAfterRemovalCount"
     units="tabs" expires_after="2026-03-01">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs each time the user removes a tab from the suggested tab list in the
     performance intervention dialog. This will log the number of actionable tabs
@@ -232,9 +232,9 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.Intervention.DiscardedTabCount"
     units="tabs" expires_after="2026-05-17">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs after the user took the suggested action in the performance
     intervention dialog to discard the tabs. The number of tabs the user
@@ -245,9 +245,9 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.Intervention.DiscardedTabsPercentageUsage"
     units="%" expires_after="2026-05-24">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the total CPU usage of discarded tabs suggested by performance
     intervention right before the discard occurs. This will be used to measure
@@ -258,9 +258,9 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.Intervention.SettingsChangeNotification"
     enum="BooleanEnabled" expires_after="2026-03-08">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the performance intervention notification pref is enabled,
     whenever the user makes a change to it through the settings page. This will
@@ -271,9 +271,9 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.Intervention.SuggestedTabShownCount"
     units="count" expires_after="2026-03-01">
-  <owner>stluong@chromium.org</owner>
-  <owner>estalin@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>estalin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs each time the performance intervention dialog is shown to users. The
     number of tabs shown in the dialog is recorded. This will be used to learn
@@ -283,8 +283,8 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.MemorySaver.BubbleAction"
     enum="MemorySaverBubbleActionType" expires_after="2026-05-03">
-  <owner>agale@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logged on each memory saver mode dialog close indicating whether the user
     opened the settings page or dismissed the dialog. This will be used to
@@ -295,8 +295,8 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.MemorySaver.ChipState"
     enum="MemorySaverChipState" expires_after="2026-03-01">
-  <owner>agale@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logged the first time a user revisits a discarded tab indicating the state
     of the high efficiency page action chip. This will be used to tune the
@@ -307,8 +307,8 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.MemorySaver.DiscardRingTreatment"
     enum="BooleanEnabled" expires_after="2026-08-10">
-  <owner>charlesmeng@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>charlesmeng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the inactive tabs appearance pref is enabled, whenever the user
     makes a change to it through the settings page. This will be used to measure
@@ -318,8 +318,8 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.MemorySaver.IPHEnableMode"
     enum="BooleanEnabled" expires_after="2026-05-03">
-  <owner>agale@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logged each time the user enables memory saver mode through the link on the
     memory saver mode IPH. This will be combined with an existing histogram
@@ -330,8 +330,8 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.MemorySaver.SettingsChangeAggressiveness"
     enum="MemorySaverModeAggressiveness" expires_after="2026-03-01">
-  <owner>charlesmeng@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>charlesmeng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the state of the memory saver mode aggressiveness pref when the user
     makes a change to it through the settings page. This will be used to measure
@@ -341,8 +341,8 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.MemorySaver.SettingsChangeExceptionList"
     enum="MemorySaverModeExceptionListAction" expires_after="2026-03-01">
-  <owner>charlesmeng@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>charlesmeng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the user did an add, edit, or remove operation to the tab
     discard exception list for memory saver mode. This will be used to better
@@ -353,8 +353,8 @@ each histogram. Maybe add here or add a new performance controls one
 
 <histogram name="PerformanceControls.MemorySaver.SettingsChangeMode"
     enum="MemorySaverModeState" expires_after="2026-03-01">
-  <owner>charlesmeng@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>charlesmeng@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the state of the memory saver mode pref when the user makes a change to
     it through the settings page. This will be used to measure the

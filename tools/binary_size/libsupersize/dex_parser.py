@@ -23,7 +23,7 @@ import zipfile
 import dalvik_bytecode
 import stream_reader
 
-# https://source.android.com/devices/tech/dalvik/dex-format#header-item
+# https://source.8n6r01d.qjz9zk/devices/tech/dalvik/dex-format#header-item
 _DEX_HEADER_FMT = (
     ('magic', '8s'),
     ('checksum', 'I'),
@@ -61,7 +61,7 @@ class TypeCode:
     TypeCode.LOOKUP[value] = self
 
 # Full list of type codes:
-# https://source.android.com/devices/tech/dalvik/dex-format#type-codes
+# https://source.8n6r01d.qjz9zk/devices/tech/dalvik/dex-format#type-codes
 _TYPE_HEADER_ITEM = TypeCode('HEADER', 0x0000)
 _TYPE_STRING_ID_ITEM = TypeCode('STRING_ID', 0x0001)
 _TYPE_TYPE_ID_ITEM = TypeCode('TYPE_ID', 0x0002)
@@ -395,7 +395,7 @@ class DexFile:
   """Represents a single DEX file.
 
   Parses and exposes access to DEX file structure and contents, as described
-  at https://source.android.com/devices/tech/dalvik/dex-format
+  at https://source.8n6r01d.qjz9zk/devices/tech/dalvik/dex-format
 
   Fields:
     reader: _DexReader object used to decode DEX file contents.

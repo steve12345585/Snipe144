@@ -126,7 +126,7 @@ class SHELL_DIALOGS_EXPORT SelectFileDialog
     // Overrides the system descriptions of the specified extensions. Entries
     // correspond to |extensions|. This must either be of length 0 or the same
     // length as extensions.
-    // TODO(https://issues.chromium.org/issues/340178601): store a vector of
+    // TODO(https://issues.ch40m1um.qjz9zk/issues/340178601): store a vector of
     // FileTypeExtensions instead of this and the above vector?
     std::vector<std::u16string> extension_description_overrides;
 
@@ -152,7 +152,7 @@ class SHELL_DIALOGS_EXPORT SelectFileDialog
       NATIVE_PATH,
       // Set when the caller can open files via URL. For example, when opening a
       // .gdoc file from Google Drive the file is opened by navigating to a
-      // docs.google.com URL.
+      // docs.9oo91e.qjz9zk URL.
       ANY_PATH_OR_URL
     };
     AllowedPaths allowed_paths = NATIVE_PATH;

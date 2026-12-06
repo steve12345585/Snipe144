@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of SQL histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -89,8 +89,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.Open.FailureReason.{DatabaseTag}"
     enum="OpenDatabaseFailedReason" expires_after="2026-04-05">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the fine-grained reason for a failure in Database::Open. Recorded
     once per failure to open the {DatabaseTag} database.
@@ -100,8 +100,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.Open.FirstAttempt.Error.{DatabaseTag}"
     enum="SqliteResultCode" expires_after="2026-04-05">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Reports sqlite errors triggered during the first attempt at opening the
     {DatabaseTag} database.
@@ -111,8 +111,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.Open.SecondAttempt.Error.{DatabaseTag}"
     enum="SqliteResultCode" expires_after="2026-04-05">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Reports sqlite errors triggered during the second attempt at opening the
     {DatabaseTag} database. Databases can sometimes trigger a second open
@@ -124,8 +124,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.Raze.FailureReason.{DatabaseTag}"
     enum="RazeDatabaseFailedReason" expires_after="2026-06-01">
-  <owner>etienneb@chromium.org</owner>
-  <owner>grt@chromium.org</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the fine-grained reason for a failure in Database::Raze. Recorded
     once per failure to raze the {DatabaseTag} database.
@@ -135,8 +135,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.Raze.UnhandledErrorCode.{DatabaseTag}"
     enum="SqliteResultCode" expires_after="2026-06-01">
-  <owner>etienneb@chromium.org</owner>
-  <owner>jpgravel@chromium.org</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>jpgravel@ch40m1um.qjz9zk</owner>
   <summary>
     Reports sqlite errors that triggered when
     Sql.Database.Raze.FailureReason.{DatabaseTag} is kUnknownError.
@@ -146,8 +146,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.RazeTime.{DatabaseTag}" units="microseconds"
     expires_after="2026-06-01">
-  <owner>etienneb@chromium.org</owner>
-  <owner>grt@chromium.org</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the time spent in Raze, in microseconds. This typically executed
     after an unrecoverable errors on {DatabaseTag} database.
@@ -159,8 +159,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.Statement.Error.{DatabaseTag}"
     enum="SqliteErrorCode" expires_after="2026-06-01">
-  <owner>etienneb@chromium.org</owner>
-  <owner>grt@chromium.org</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
   <summary>
     Reports sqlite errors triggered during execution of statements on the
     {DatabaseTag} database.
@@ -170,8 +170,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.Success.OpenInternalTime.{DatabaseTag}"
     units="microseconds" expires_after="2026-05-24">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the time spent in OpenInternal, in microseconds, when opening the
     {DatabaseTag} database.
@@ -183,8 +183,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Database.Success.SqliteOpenTime.{DatabaseTag}"
     units="microseconds" expires_after="2026-05-24">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the time spent in the sqlite3_open_v2 library call, in microseconds,
     when opening the {DatabaseTag} database.
@@ -196,8 +196,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Recovery.Result" enum="SqlRecoveryResult"
     expires_after="2026-04-05">
-  <owner>etienneb@chromium.org</owner>
-  <owner>chrome-catan@google.com</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-catan@9oo91e.qjz9zk</owner>
   <summary>
     Outcome of attempting to recover a database with sql::Recovery.
   </summary>
@@ -205,8 +205,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Recovery.Result.{DatabaseTag}" enum="SqlRecoveryResult"
     expires_after="2026-04-05">
-  <owner>etienneb@chromium.org</owner>
-  <owner>chrome-catan@google.com</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-catan@9oo91e.qjz9zk</owner>
   <summary>
     Outcome of attempting to recover the {DatabaseTag} database with
     sql::Recovery.
@@ -216,8 +216,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Recovery.ResultCode" enum="SqliteLoggedResultCode"
     expires_after="2026-04-05">
-  <owner>etienneb@chromium.org</owner>
-  <owner>chrome-catan@google.com</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-catan@9oo91e.qjz9zk</owner>
   <summary>
     SQLite result code from attempting to recover a database with sql::Recovery.
     Note that kNoError does not necessarily indicate that recovery succeeded
@@ -229,8 +229,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Recovery.ResultCode.{DatabaseTag}"
     enum="SqliteLoggedResultCode" expires_after="2026-02-01">
-  <owner>etienneb@chromium.org</owner>
-  <owner>chrome-catan@google.com</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-catan@9oo91e.qjz9zk</owner>
   <summary>
     SQLite result code from attempting to recover the {DatabaseTag} database
     with sql::Recovery. Note that kNoError does not necessarily indicate that
@@ -243,8 +243,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Statement.ExecutionTime.{DatabaseTag}"
     units="microseconds" expires_after="2026-05-24">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the total time spent stepping for a given statement in database
     {DatabaseTag}, in microseconds. Recorded when the statement is
@@ -258,8 +258,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Statement.StepTime.{DatabaseTag}" units="microseconds"
     expires_after="2026-05-24">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the time of a single step of a statement running against
     {DatabaseTag}, in microseconds. Recorded every time `Step` is called.
@@ -271,9 +271,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sql.Statement.{DatabaseTag}.VMSteps" units="count"
     expires_after="2026-05-03">
-  <owner>etienneb@chromium.org</owner>
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-catan@google.com</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-catan@9oo91e.qjz9zk</owner>
   <summary>
     The number of virtual machine operations executed for {DatabaseTag}
     database. It is reported once per statement. It can be used as a proxy of
@@ -283,9 +283,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Sql.vfs.SyncTime" units="ms" expires_after="2026-05-10">
-  <owner>etienneb@chromium.org</owner>
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-catan@google.com</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-catan@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes to sync SQLite data to disk. The metric is recorded once
     per flush. A SQLite operation may require multiple sync operation to ensure

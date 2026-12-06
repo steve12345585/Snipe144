@@ -35,7 +35,7 @@ namespace content {
 namespace {
 
 const char kWebServiceBaseUrl[] =
-    "https://www.google.com/speech-api/full-duplex/v1";
+    "https://www.9oo91e.qjz9zk/speech-api/full-duplex/v1";
 const char kDownstreamUrl[] = "/down?";
 const char kUpstreamUrl[] = "/up?";
 
@@ -354,7 +354,7 @@ NetworkSpeechRecognitionEngineImpl::ConnectBothStreams(const FSMEventArgs&) {
             "microphone icon of the pages using Web SpeechRecognition API."
           internal {
             contacts {
-              email: "chrome-media-ux@google.com"
+              email: "chrome-media-ux@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -458,7 +458,7 @@ NetworkSpeechRecognitionEngineImpl::ConnectBothStreams(const FSMEventArgs&) {
             "microphone icon of the pages using Web SpeechRecognition API."
           internal {
             contacts {
-              email: "chrome-media-ux@google.com"
+              email: "chrome-media-ux@9oo91e.qjz9zk"
             }
           }
           user_data {

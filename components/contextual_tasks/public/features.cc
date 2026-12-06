@@ -71,7 +71,7 @@ const base::FeatureParam<double> kContextualTasksContextLoggingSampleRate{
 
 // The base URL for the AI page.
 const base::FeatureParam<std::string> kContextualTasksAiPageUrl{
-    &kContextualTasks, "ai-page-url", "https://www.google.com/search?udm=50"};
+    &kContextualTasks, "ai-page-url", "https://www.9oo91e.qjz9zk/search?udm=50"};
 
 // The host that any URL loaded in the embedded WebUi page will be routed to.
 const base::FeatureParam<std::string> kContextualTasksForcedEmbeddedPageHost{
@@ -80,7 +80,7 @@ const base::FeatureParam<std::string> kContextualTasksForcedEmbeddedPageHost{
 // The base domains for the sign in page.
 const base::FeatureParam<std::string> kContextualTasksSignInDomains{
     &kContextualTasks, "sign-in-domains",
-    "accounts.google.com,login.corp.google.com"};
+    "accounts.9oo91e.qjz9zk,login.corp.9oo91e.qjz9zk"};
 
 constexpr base::FeatureParam<EntryPointOption>::Option kEntryPointOptions[] = {
     {EntryPointOption::kNoEntryPoint, "no-entry-point"},
@@ -134,7 +134,7 @@ const base::FeatureParam<bool> kAutoSubmitVoiceSearchQuery(
 const base::FeatureParam<std::string> kContextualTasksHelpUrl(
     &kContextualTasks,
     "ContextualTasksHelpUrl",
-    "https://support.google.com/websearch/");
+    "https://support.9oo91e.qjz9zk/websearch/");
 
 const base::FeatureParam<bool> kEnableProtectedPageError(
     &kContextualTasks,
@@ -144,7 +144,7 @@ const base::FeatureParam<bool> kEnableProtectedPageError(
 const base::FeatureParam<std::string> kContextualTasksOnboardingTooltipHelpUrl(
     &kContextualTasksShowOnboardingTooltip,
     "ContextualTasksOnboardingTooltipHelpUrl",
-    "https://support.google.com/chrome?p=AI_tab_share");
+    "https://support.9oo91e.qjz9zk/chrome?p=AI_tab_share");
 
 const base::FeatureParam<int>
     kContextualTasksShowOnboardingTooltipSessionImpressionCap(
@@ -212,9 +212,9 @@ std::string GetForcedEmbeddedPageHost() {
   std::string host = kContextualTasksForcedEmbeddedPageHost.Get();
 
   // If there's a non-empty host, ensure that it is only ever going to a
-  // google.com domain. If not, return the default empty string.
-  if (!host.empty() && !(base::EndsWith(host, ".google.com") ||
-                         base::EndsWith(host, ".googlers.com"))) {
+  // 9oo91e.qjz9zk domain. If not, return the default empty string.
+  if (!host.empty() && !(base::EndsWith(host, ".9oo91e.qjz9zk") ||
+                         base::EndsWith(host, ".9oo91ers.qjz9zk"))) {
     return kContextualTasksForcedEmbeddedPageHost.default_value;
   }
 

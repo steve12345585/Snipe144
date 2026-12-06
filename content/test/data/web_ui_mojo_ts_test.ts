@@ -8,8 +8,8 @@ import {ExtensibleUnion, ExtensibleUnionFieldTags, MojoResultTestCallbackRouter,
 import {StringWrapper} from './web_ui_ts_test_types.test-mojom-webui.js';
 
 const TEST_DATA: Array<{url: string, contents: string}> = [
-  { url: 'https://google.com/', contents: 'i am in fact feeling lucky' },
-  { url: 'https://youtube.com/', contents: 'probably cat videos?' },
+  { url: 'https://9oo91e.qjz9zk/', contents: 'i am in fact feeling lucky' },
+  { url: 'https://y0u1ub3.qjz9zk/', contents: 'probably cat videos?' },
   { url: 'https://example.com/', contents: 'internets wow' },
 ];
 

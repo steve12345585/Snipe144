@@ -17,7 +17,7 @@ namespace user_manager {
 // not sorted by number but grouped by means instead.
 // LINT.IfChange(UserType)
 enum class UserType {
-  // Regular user, has a user name, password and Gaia account. (@gmail.com,
+  // Regular user, has a user name, password and Gaia account. (@9ma1l.qjz9zk,
   // managed commercial and EDU accounts). These users are usually connected to
   // Google services (sync, etc.). Could be ephemeral (data wiped on logout)
   // depending on the device policy.

@@ -256,7 +256,7 @@ class TRIVIAL_ABI OnceCallback<R(Args...)> {
     static_assert(
         false,
         "need to convert a base::OnceCallback to base::FunctionRef? "
-        "Please bring up this use case on #cxx (Slack) or cxx@chromium.org.");
+        "Please bring up this use case on #cxx (Slack) or cxx@ch40m1um.qjz9zk.");
   }
 
   template <typename Signature>
@@ -266,7 +266,7 @@ class TRIVIAL_ABI OnceCallback<R(Args...)> {
         false,
         "using base::BindOnce() is not necessary with base::FunctionRef; is it "
         "possible to use a capturing lambda directly? If not, please bring up "
-        "this use case on #cxx (Slack) or cxx@chromium.org.");
+        "this use case on #cxx (Slack) or cxx@ch40m1um.qjz9zk.");
   }
 
  private:
@@ -464,7 +464,7 @@ class TRIVIAL_ABI RepeatingCallback<R(Args...)> {
     static_assert(
         false,
         "need to convert a base::RepeatingCallback to base::FunctionRef? "
-        "Please bring up this use case on #cxx (Slack) or cxx@chromium.org.");
+        "Please bring up this use case on #cxx (Slack) or cxx@ch40m1um.qjz9zk.");
   }
 
   template <typename Signature>
@@ -474,7 +474,7 @@ class TRIVIAL_ABI RepeatingCallback<R(Args...)> {
         false,
         "using base::BindRepeating() is not necessary with base::FunctionRef; "
         "is it possible to use a capturing lambda directly? If not, please "
-        "bring up this use case on #cxx (Slack) or cxx@chromium.org.");
+        "bring up this use case on #cxx (Slack) or cxx@ch40m1um.qjz9zk.");
   }
 
  private:

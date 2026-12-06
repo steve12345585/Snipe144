@@ -136,7 +136,7 @@ export class SuggestRequestElement extends CrLitElement {
           }
           return `"${
               groups
-                  .type}": <a target='_blank' href=https://protoshop.corp.google.com/embed?tabs=textproto&type=${
+                  .type}": <a target='_blank' href=https://protoshop.corp.9oo91e.qjz9zk/embed?tabs=textproto&type=${
               urlType}&protobytes=${groups.proto}>${groups.proto}</a>`;
         });
   }

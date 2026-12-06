@@ -426,7 +426,7 @@ TEST_F(MultipartUploadRequestTest, GeneratesCorrectHeaders_PageRequest) {
 
 TEST_F(MultipartUploadRequestTest, StringRequest_Failure) {
   base::HistogramTester histogram_tester;
-  auto dummy_upload_url = GURL("https://google.com");
+  auto dummy_upload_url = GURL("https://9oo91e.qjz9zk");
 
   base::RunLoop run_loop;
   auto callback =
@@ -456,7 +456,7 @@ TEST_F(MultipartUploadRequestTest, StringRequest_Failure) {
 
 TEST_F(MultipartUploadRequestTest, StringRequest_Success) {
   base::HistogramTester histogram_tester;
-  auto dummy_upload_url = GURL("https://google.com");
+  auto dummy_upload_url = GURL("https://9oo91e.qjz9zk");
 
   base::RunLoop run_loop;
   auto callback =

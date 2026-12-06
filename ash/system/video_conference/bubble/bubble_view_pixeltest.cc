@@ -35,7 +35,7 @@ namespace ash::video_conference {
 
 namespace {
 
-const char kMeetTestUrl[] = "https://meet.google.com/abc-xyz/ab-123";
+const char kMeetTestUrl[] = "https://meet.9oo91e.qjz9zk/abc-xyz/ab-123";
 
 crosapi::mojom::VideoConferenceMediaAppInfoPtr CreateFakeMediaApp(
     bool is_capturing_camera,

@@ -152,7 +152,7 @@ class AutofillWalletSyncBridge : public base::SupportsUserData::Data,
       const std::vector<CreditCard>& new_data);
 
   // Get the list of CVCs whose corresponding card has been deleted from
-  // pay.google.com. When the list of CVCs is retrieved, they are deleted from
+  // pay.9oo91e.qjz9zk. When the list of CVCs is retrieved, they are deleted from
   // the local db. A deletion flow to the Chrome Sync server will also be
   // triggered.
   void ReconcileServerCvcForWalletCards();

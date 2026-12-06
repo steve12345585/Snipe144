@@ -22,7 +22,7 @@ TEST(BucketLocatorMojomTraitsTest, SerializeAndDeserialize) {
           /*is_default=*/false),
       BucketLocator(
           BucketId(123),
-          blink::StorageKey::CreateFromStringForTesting("http://google.com/"),
+          blink::StorageKey::CreateFromStringForTesting("http://9oo91e.qjz9zk/"),
           /*is_default=*/true),
       BucketLocator(
           BucketId(1000),

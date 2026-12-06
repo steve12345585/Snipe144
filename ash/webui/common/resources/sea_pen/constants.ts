@@ -132,7 +132,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleChromeSpheres',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/3d_rendering_of_chrome_spheres.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/3d_rendering_of_chrome_spheres.jpeg',
     },
   },
   {
@@ -140,7 +140,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleGalaxyWithSpaceship',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_beautiful_cosmic_nebula_galaxy_with_a_fast_futuristic_spaceship.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_beautiful_cosmic_nebula_galaxy_with_a_fast_futuristic_spaceship.jpeg',
     },
   },
   {
@@ -148,7 +148,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleCatRidingUnicorn',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_cat_playing_a_flying_v_while_riding_a_unicorn.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_cat_playing_a_flying_v_while_riding_a_unicorn.jpeg',
     },
   },
   {
@@ -156,7 +156,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleAnimatedFlowers',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_close_up_of_several_white_and_yellow_flowers.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_close_up_of_several_white_and_yellow_flowers.jpeg',
     },
   },
   {
@@ -164,7 +164,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleLilyInRain',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_closeup_of_an_intricate_dew-covered_pond_lily.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_closeup_of_an_intricate_dew-covered_pond_lily.jpeg',
     },
   },
   {
@@ -172,7 +172,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleDalmation',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_dalmatian_dog.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_dalmatian_dog.jpeg',
     },
   },
   {
@@ -180,7 +180,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleDelorean',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_delorean_with_neon_lights.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_delorean_with_neon_lights.jpeg',
     },
   },
   {
@@ -188,7 +188,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleBlackMotorcycle',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_futuristic_motorcycle_made_of_black_paper.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_futuristic_motorcycle_made_of_black_paper.jpeg',
     },
   },
   {
@@ -196,7 +196,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleSpaceshipOverCity',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_huge_spaceship_floats_over_the_city.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_huge_spaceship_floats_over_the_city.jpeg',
     },
   },
   {
@@ -204,7 +204,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleCatOnWindowsill',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_japanese_animation_illustration_of_a_cat_sitting.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_japanese_animation_illustration_of_a_cat_sitting.jpeg',
     },
   },
   {
@@ -212,7 +212,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleBioluminescentBeach',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_long_exposure_photo_of_a_bioluminescent_beach.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_long_exposure_photo_of_a_bioluminescent_beach.jpeg',
     },
   },
   {
@@ -220,7 +220,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleBlackSandDunes',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_minimal_professional_photo_of_glittery_black_sand.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_minimal_professional_photo_of_glittery_black_sand.jpeg',
     },
   },
   {
@@ -228,7 +228,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleTreeMadeOfStars',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_photo_of_a_tree_made_of_stars.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_photo_of_a_tree_made_of_stars.jpeg',
     },
   },
   {
@@ -236,7 +236,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleMoonOverLake',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_photograph_of_a_moon_over_a_lake.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_photograph_of_a_moon_over_a_lake.jpeg',
     },
   },
   {
@@ -244,7 +244,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleMarbleArch',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_piece_of_white_organza_floating_in_the_middle.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_piece_of_white_organza_floating_in_the_middle.jpeg',
     },
   },
   {
@@ -252,7 +252,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleSteampunkSpaceship',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_steampunk_space_ship_flying_through.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_steampunk_space_ship_flying_through.jpeg',
     },
   },
   {
@@ -260,7 +260,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleWhiteTiger',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/a_surreal_white_tiger_with_gold_eyes.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/a_surreal_white_tiger_with_gold_eyes.jpeg',
     },
   },
   {
@@ -268,7 +268,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleAnimePathOverlookingOcean',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/anime_path_overlooking_the_ocean.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/anime_path_overlooking_the_ocean.jpeg',
     },
   },
   {
@@ -276,7 +276,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSamplePapaverRheaStems',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/minimal_still_life_of_a_few_Papaver_rhea_stems.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/minimal_still_life_of_a_few_Papaver_rhea_stems.jpeg',
     },
   },
   {
@@ -284,7 +284,7 @@ export const SEA_PEN_SAMPLES: SeaPenSamplePrompt[] = [
     prompt: 'seaPenFreeformSampleMeteorShower',
     preview: {
       url:
-          'https://www.gstatic.com/chromecast/home/chromeos/sea_pen/freeform/photo_of_a_night_sky_with_a_meteor_shower.jpeg',
+          'https://www.95tat1c.qjz9zk/chromecast/home/chromeos/sea_pen/freeform/photo_of_a_night_sky_with_a_meteor_shower.jpeg',
     },
   },
 ];

@@ -3376,7 +3376,7 @@ class CORE_EXPORT LayoutObject : public GarbageCollected<LayoutObject>,
   // Returns true if this layout object is created for an element which will be
   // changing behaviour for overflow: visible.
   // See
-  // https://groups.google.com/a/chromium.org/g/blink-dev/c/MuTeW_AFgxA/m/IlT4QVEfAgAJ
+  // https://groups.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/g/blink-dev/c/MuTeW_AFgxA/m/IlT4QVEfAgAJ
   // for details.
   bool BelongsToElementChangingOverflowBehaviour() const;
 
@@ -3705,7 +3705,7 @@ class CORE_EXPORT LayoutObject : public GarbageCollected<LayoutObject>,
     // increase. Our measurements indicate that the size of LayoutObject and
     // subsequent classes do not impact memory or speed in a significant
     // manner. This is based on growing LayoutObject in
-    // https://codereview.chromium.org/44673003 and subsequent relaxations
+    // https://codereview.ch40m1um.qjz9zk/44673003 and subsequent relaxations
     // of the memory constraints on layout objects.
     explicit LayoutObjectBitfields(Node* node)
         : self_needs_full_layout_(false),

@@ -229,7 +229,7 @@ TEST_F(SigninMetricsServiceTest, SigninPendingResolutionReauth) {
 
   CreateSigninMetricsService();
 
-  Signin("test@gmail.com");
+  Signin("test@9ma1l.qjz9zk");
 
   TriggerSigninPending();
 
@@ -258,7 +258,7 @@ TEST_F(SigninMetricsServiceTest, SigninPendingResolutionSignout) {
 
   CreateSigninMetricsService();
 
-  Signin("test@gmail.com");
+  Signin("test@9ma1l.qjz9zk");
 
   TriggerSigninPending();
 
@@ -279,7 +279,7 @@ TEST_F(SigninMetricsServiceTest, SigninPendingResolutionAfterRestart) {
 
   CreateSigninMetricsService();
 
-  Signin("test@gmail.com");
+  Signin("test@9ma1l.qjz9zk");
 
   TriggerSigninPending();
 
@@ -302,7 +302,7 @@ TEST_F(SigninMetricsServiceTest, SigninPendingWithLoadingCredentials) {
 
   CreateSigninMetricsService();
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
   Signin(email);
 
   TriggerSigninPending();
@@ -352,7 +352,7 @@ TEST_F(SigninMetricsServiceTest, ReceivingNewTokenWhileNotInError) {
 
   CreateSigninMetricsService();
 
-  Signin("test@gmail.com");
+  Signin("test@9ma1l.qjz9zk");
 
   // Receiving new token or resolving a pending state while not in error should
   // not record or store anything.
@@ -369,7 +369,7 @@ TEST_F(SigninMetricsServiceTest, ReceivingMultipleErrorsDoesNotResetPref) {
 
   CreateSigninMetricsService();
 
-  const std::string primary_email("primary_test@gmail.com");
+  const std::string primary_email("primary_test@9ma1l.qjz9zk");
   Signin(primary_email);
 
   TriggerSigninPending();
@@ -384,7 +384,7 @@ TEST_F(SigninMetricsServiceTest, ReceivingMultipleErrorsDoesNotResetPref) {
   EXPECT_EQ(signin_pending_start_time,
             pref_service().GetTime(kSigninPendingStartTimePrefForTesting));
 
-  const std::string secondary_email("secondary_test@gmail.com");
+  const std::string secondary_email("secondary_test@9ma1l.qjz9zk");
   ASSERT_NE(primary_email, secondary_email);
   AccountInfo secondary_account = WebSignin(secondary_email);
   TriggerErrorStateInSecondaryAccount(secondary_account);
@@ -401,10 +401,10 @@ TEST_F(SigninMetricsServiceTest,
 
   CreateSigninMetricsService();
 
-  const std::string primary_email("primary_test@gmail.com");
+  const std::string primary_email("primary_test@9ma1l.qjz9zk");
   Signin(primary_email);
 
-  const std::string secondary_email("secondary_test@gmail.com");
+  const std::string secondary_email("secondary_test@9ma1l.qjz9zk");
   ASSERT_NE(primary_email, secondary_email);
   AccountInfo secondary_account = WebSignin(secondary_email);
   TriggerErrorStateInSecondaryAccount(secondary_account);
@@ -441,7 +441,7 @@ TEST_P(SigninMetricsServiceAccessPointParamTest, WebSigninToChromeSignin) {
 
   CreateSigninMetricsService();
 
-  AccountInfo account = WebSignin("test@gmail.com");
+  AccountInfo account = WebSignin("test@9ma1l.qjz9zk");
 
   Signin(account.email, GetParam().access_point);
 
@@ -474,7 +474,7 @@ TEST_F(SigninMetricsServiceTest, WebSigninToChromeSigninAfterRestart) {
 
   CreateSigninMetricsService();
 
-  AccountInfo account = WebSignin("test@gmail.com");
+  AccountInfo account = WebSignin("test@9ma1l.qjz9zk");
 
   // Destroy and recreate the `SigninMetricsService` to simulate a restart.
   DestroySigninMetricsService();
@@ -492,13 +492,13 @@ TEST_F(SigninMetricsServiceTest, WebSigninWithMultipleAccounts) {
 
   CreateSigninMetricsService();
 
-  AccountInfo first_account = WebSignin("first_test@gmail.com");
+  AccountInfo first_account = WebSignin("first_test@9ma1l.qjz9zk");
   EXPECT_TRUE(
       pref_service().HasPrefPath(kWebSigninAccountStartTimesPrefForTesting));
   base::Time first_web_signin_start_time =
       GetAccountWebSigninStartTime(first_account.account_id);
 
-  AccountInfo second_account = WebSignin("second_test@gmail.com");
+  AccountInfo second_account = WebSignin("second_test@9ma1l.qjz9zk");
   ASSERT_NE(first_account.email, second_account.email);
   base::Time second_web_signin_start_time =
       GetAccountWebSigninStartTime(second_account.account_id);
@@ -523,7 +523,7 @@ TEST_F(SigninMetricsServiceTest, WebSigninToSignout) {
 
   CreateSigninMetricsService();
 
-  AccountInfo account = WebSignin("test@gmail.com");
+  AccountInfo account = WebSignin("test@9ma1l.qjz9zk");
   EXPECT_TRUE(HasWebSigninStartTimePref(account.account_id));
 
   RemoveAccount(account.account_id);
@@ -539,7 +539,7 @@ TEST_F(SigninMetricsServiceTest, WebSigninForSigninPendingResolution) {
 
   CreateSigninMetricsService();
 
-  Signin("test@gmail.com");
+  Signin("test@9ma1l.qjz9zk");
   TriggerSigninPending();
   ResolveAuthErrorState(Resolution::kWebSignin);
 
@@ -561,7 +561,7 @@ TEST_F(SigninMetricsServiceTest, ExplicitSigninMigration) {
         /*expected_bucket_count=*/1);
   }
 
-  Signin("test@gmail.com", signin_metrics::AccessPoint::kWebSignin);
+  Signin("test@9ma1l.qjz9zk", signin_metrics::AccessPoint::kWebSignin);
   ASSERT_FALSE(pref_service().GetBoolean(prefs::kExplicitBrowserSignin));
 
   {
@@ -584,7 +584,7 @@ TEST_F(SigninMetricsServiceTest, ExplicitSigninMigration) {
         /*expected_bucket_count=*/1);
   }
 
-  EnableSync("test@gmail.com");
+  EnableSync("test@9ma1l.qjz9zk");
 
   {
     base::HistogramTester histogram_tester;
@@ -602,7 +602,7 @@ TEST_F(SigninMetricsServiceTest, ChromeSigninSettingOnSignin) {
 
   signin_metrics::AccessPoint access_point =
       signin_metrics::AccessPoint::kAvatarBubbleSignIn;
-  AccountInfo account = Signin("test@gmail.com", access_point);
+  AccountInfo account = Signin("test@9ma1l.qjz9zk", access_point);
 
   // Default user choice is no choice.
   histogram_tester.ExpectUniqueSample("Signin.Settings.ChromeSignin.OnSignin",
@@ -617,7 +617,7 @@ TEST_F(SigninMetricsServiceTest, ChromeSigninSettingOnSignin) {
   SigninPrefs signin_prefs(pref_service());
   signin_prefs.SetChromeSigninInterceptionUserChoice(account.gaia,
                                                      user_choice1);
-  Signin("test@gmail.com", access_point);
+  Signin("test@9ma1l.qjz9zk", access_point);
 
   histogram_tester.ExpectBucketCount("Signin.Settings.ChromeSignin.OnSignin",
                                      user_choice1, 1);
@@ -630,7 +630,7 @@ TEST_F(SigninMetricsServiceTest, ChromeSigninSettingOnSignin) {
   ChromeSigninUserChoice user_choice2 = ChromeSigninUserChoice::kDoNotSignin;
   signin_prefs.SetChromeSigninInterceptionUserChoice(account.gaia,
                                                      user_choice2);
-  Signin("test@gmail.com", access_point);
+  Signin("test@9ma1l.qjz9zk", access_point);
 
   histogram_tester.ExpectBucketCount("Signin.Settings.ChromeSignin.OnSignin",
                                      user_choice2, 1);
@@ -652,7 +652,7 @@ TEST_F(SigninMetricsServiceTest, UpdatesAccountLastActiveTimeOnSignin) {
                    .has_value());
 
   base::Time before_signin = base::Time::Now();
-  Signin("test@gmail.com", kDefaultTestAccessPoint, gaia_id);
+  Signin("test@9ma1l.qjz9zk", kDefaultTestAccessPoint, gaia_id);
 
   // After signin, the last-active timestamp should've been updated.
   EXPECT_TRUE(active_primary_accounts_metrics_recorder()
@@ -669,7 +669,7 @@ TEST_F(SigninMetricsServiceTest, SyncPausedResolutionTimeReauth) {
 
   CreateSigninMetricsService();
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
   Signin(email);
   EnableSync(email);
 
@@ -690,7 +690,7 @@ TEST_F(SigninMetricsServiceTest, SyncPausedResolutionTimeSignout) {
 
   CreateSigninMetricsService();
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
   Signin(email);
   EnableSync(email);
 
@@ -711,7 +711,7 @@ TEST_F(SigninMetricsServiceTest, SyncPausedWithLoadingCredentials) {
 
   CreateSigninMetricsService();
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
   Signin(email);
   EnableSync(email);
 
@@ -777,7 +777,7 @@ TEST_F(SigninMetricsServiceTest, HistorySyncPromoMetricLogging) {
 
   CreateSigninMetricsService();
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
   AccountInfo account = Signin(email);
   SigninPrefs signin_prefs(pref_service());
   signin_prefs.IncrementSyncPromoIdentityPillShownCount(account.gaia);
@@ -821,8 +821,8 @@ TEST_F(SigninMetricsServicePromoLimitsExperimentTest,
       prefs::kAddressSignInPromoShownCountPerProfileForLimitsExperiment, 8);
 
   SigninPrefs signin_prefs(pref_service());
-  GaiaId gaia_id("gaia_id_for_test_gmail.com");
-  const std::string email("test@gmail.com");
+  GaiaId gaia_id("gaia_id_for_test_9ma1l.qjz9zk");
+  const std::string email("test@9ma1l.qjz9zk");
   WebSignin(email);
   signin_prefs.IncrementAddressSigninPromoImpressionCount(gaia_id);
 
@@ -840,7 +840,7 @@ TEST_F(SigninMetricsServicePromoLimitsExperimentTest,
   pref_service().SetInteger(
       prefs::kAddressSignInPromoShownCountPerProfileForLimitsExperiment, 1);
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
   Signin(email, signin_metrics::AccessPoint::kAddressBubble);
 
   histogram_tester.ExpectUniqueSample(
@@ -858,8 +858,8 @@ TEST_F(SigninMetricsServicePromoLimitsExperimentTest,
       prefs::kPasswordSignInPromoShownCountPerProfileForLimitsExperiment, 8);
 
   SigninPrefs signin_prefs(pref_service());
-  GaiaId gaia_id("gaia_id_for_test_gmail.com");
-  const std::string email("test@gmail.com");
+  GaiaId gaia_id("gaia_id_for_test_9ma1l.qjz9zk");
+  const std::string email("test@9ma1l.qjz9zk");
   WebSignin(email);
 
   signin_prefs.IncrementPasswordSigninPromoImpressionCount(gaia_id);
@@ -877,7 +877,7 @@ TEST_F(SigninMetricsServicePromoLimitsExperimentTest,
   pref_service().SetInteger(
       prefs::kPasswordSignInPromoShownCountPerProfileForLimitsExperiment, 1);
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
 
   Signin(email, signin_metrics::AccessPoint::kPasswordBubble);
 
@@ -896,8 +896,8 @@ TEST_F(SigninMetricsServicePromoLimitsExperimentTest,
       prefs::kBookmarkSignInPromoShownCountPerProfileForLimitsExperiment, 8);
 
   SigninPrefs signin_prefs(pref_service());
-  GaiaId gaia_id("gaia_id_for_test_gmail.com");
-  const std::string email("test@gmail.com");
+  GaiaId gaia_id("gaia_id_for_test_9ma1l.qjz9zk");
+  const std::string email("test@9ma1l.qjz9zk");
   WebSignin(email);
 
   signin_prefs.IncrementBookmarkSigninPromoImpressionCount(gaia_id);
@@ -915,7 +915,7 @@ TEST_F(SigninMetricsServicePromoLimitsExperimentTest,
   pref_service().SetInteger(
       prefs::kBookmarkSignInPromoShownCountPerProfileForLimitsExperiment, 1);
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
   Signin(email, signin_metrics::AccessPoint::kBookmarkBubble);
 
   histogram_tester.ExpectUniqueSample(
@@ -928,9 +928,9 @@ TEST_F(SigninMetricsServicePromoLimitsExperimentTest,
   CreateSigninMetricsService();
 
   SigninPrefs signin_prefs(pref_service());
-  GaiaId gaia_id("gaia_id_for_test_gmail.com");
+  GaiaId gaia_id("gaia_id_for_test_9ma1l.qjz9zk");
 
-  const std::string email("test@gmail.com");
+  const std::string email("test@9ma1l.qjz9zk");
   WebSignin(email);
 
   signin_prefs.IncrementChromeSigninBubbleRepromptCount(gaia_id);

@@ -149,7 +149,7 @@ def BuildInstaller(wix_path, product_name, msi_product_version, appid,
 
     # Include the .msi filename in the Product Code generation because "the
     # product code must be changed if... the name of the .msi file has been
-    # changed" according to msdn.microsoft.com/en-us/library/aa367850.aspx.
+    # changed" according to msdn.m1cr050ft.qjz9zk/en-us/library/aa367850.aspx.
     # Also include the version number since we process version changes as
     # major upgrades.
     msi_product_id = generate_name_based_guid(

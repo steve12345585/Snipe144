@@ -28,7 +28,7 @@ const char kRequestName[] = "Pepper's Request";
 const char kMacAddress[] = "AA:BB:CC:DD:EE:FF";
 
 const char kDeviceName[] = "Test's Chromebook";
-const char kAccountName[] = "test.tester@gmail.com";
+const char kAccountName[] = "test.tester@9ma1l.qjz9zk";
 const std::vector<uint8_t> kDeviceId = {0x01, 0x23, 0x45, 0x67, 0x89, 0xab,
                                         0xcd, 0xef, 0x01, 0x23, 0x45, 0x67,
                                         0x89, 0xab, 0xcd, 0xef};

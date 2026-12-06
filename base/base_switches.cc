@@ -170,7 +170,7 @@ const char kForceDesktopAndroid[] = "force-desktop-android";
 // a bit of a hack to do this by taking advantage of the fact that the pid
 // is the same pid as the application's pid + 10000.
 // see:
-// https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/java/android/os/Process.java;l=292;drc=47fffdd53115a9af1820e3f89d8108745be4b55d
+// https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:frameworks/base/core/java/android/os/Process.java;l=292;drc=47fffdd53115a9af1820e3f89d8108745be4b55d
 // When the render process is created however, it is just a regular isolated
 // process with no particular association so we can't perform the same hack.
 // When creating minidumps, the package name is retrieved from the process

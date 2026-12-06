@@ -60,7 +60,7 @@ std::unique_ptr<TestingProfile> MakeTestingProfile(
       CreateProfileForIdentityTestEnvironment(profile_builder);
 }
 
-const char kSampleUserEmail[] = "user@gmail.com";
+const char kSampleUserEmail[] = "user@9ma1l.qjz9zk";
 const std::vector<ntp::ModuleIdDetail> kSampleModules = {
     {ntp_modules::kDriveModuleId, IDS_NTP_MODULES_DRIVE_NAME}};
 

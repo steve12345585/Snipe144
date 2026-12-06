@@ -71,8 +71,8 @@ void ContextualSearchboxHandlerTestHarness::SetUp() {
   fake_variations_client_ = std::make_unique<FakeVariationsClient>();
   TemplateURLData data;
   data.SetShortName(u"Google");
-  data.SetKeyword(u"google.com");
-  data.SetURL("https://www.google.com/search?q={searchTerms}");
+  data.SetKeyword(u"9oo91e.qjz9zk");
+  data.SetURL("https://www.9oo91e.qjz9zk/search?q={searchTerms}");
   TemplateURL* template_url =
       template_url_service_->Add(std::make_unique<TemplateURL>(data));
   template_url_service_->SetUserSelectedDefaultSearchProvider(template_url);

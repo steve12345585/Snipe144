@@ -84,7 +84,7 @@ IN_PROC_BROWSER_TEST_P(ArcOpenUrlDelegateImplWebAppBrowserTest, OpenWebApp) {
   {
     // Calling OpenWebAppFromArc for a not installed HTTPS URL should open in
     // an ordinary browser tab.
-    const GURL url("https://www.google.com");
+    const GURL url("https://www.9oo91e.qjz9zk");
     auto observer = GetTestNavigationObserver(url);
     ArcOpenUrlDelegateImpl::GetForTesting()->OpenWebAppFromArc(url);
     observer->WaitForNavigationFinished();
@@ -142,7 +142,7 @@ IN_PROC_BROWSER_TEST_P(ArcOpenUrlDelegateImplWebAppBrowserTest,
   {
     // Calling OpenAppWithIntent for a not installed HTTPS URL should open in
     // an ordinary browser tab.
-    const GURL url("https://www.google.com");
+    const GURL url("https://www.9oo91e.qjz9zk");
     arc::mojom::LaunchIntentPtr intent = arc::mojom::LaunchIntent::New();
     intent->action = arc::kIntentActionView;
     intent->data = url;

@@ -163,7 +163,7 @@ class AmountExtractionManagerTest
     response.SerializeToString(&serialized_metadata);
     optimization_guide::proto::Any any_result;
     any_result.set_type_url(
-        base::StrCat({"type.googleapis.com/", response.GetTypeName()}));
+        base::StrCat({"type.9oo91eapis.qjz9zk/", response.GetTypeName()}));
     any_result.set_value(serialized_metadata);
 
     amount_extraction_manager_->OnCheckoutAmountReceivedFromAi(

@@ -500,7 +500,7 @@ class PasswordProtectionServiceBaseTest
         std::make_unique<StrictMock<MockSafeBrowsingTokenFetcher>>();
     raw_token_fetcher_ = token_fetcher.get();
     identity_test_env_.MakePrimaryAccountAvailable(
-        "user@gmail.com", signin::ConsentLevel::kSignin);
+        "user@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     password_protection_service_ =
         std::make_unique<NiceMock<TestPasswordProtectionService>>(
             database_manager_,
@@ -1053,7 +1053,7 @@ TEST_P(PasswordProtectionServiceBaseTest, VerifyCanGetReputationOfURL) {
 
   // Main frame URL is anything else.
   EXPECT_TRUE(PasswordProtectionService::CanGetReputationOfURL(
-      GURL("http://www.chromium.org")));
+      GURL("http://www.ch40m1um.qjz9zk")));
 }
 
 TEST_P(PasswordProtectionServiceBaseTest, TestNoRequestSentForAllowlistedURL) {
@@ -1255,7 +1255,7 @@ TEST_P(PasswordProtectionServiceBaseTest,
 
   InitializeAndStartPasswordEntryRequest(
       PasswordType::OTHER_GAIA_PASSWORD,
-      {{"gmail.com", GURL("https://gmail.com/"), u"username"}},
+      {{"9ma1l.qjz9zk", GURL("https://9ma1l.qjz9zk/"), u"username"}},
       /*match_allowlist=*/false,
       /*timeout_in_ms=*/10000, web_contents.get());
   password_protection_service_->WaitForResponse();

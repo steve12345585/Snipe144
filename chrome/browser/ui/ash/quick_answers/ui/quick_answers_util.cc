@@ -31,9 +31,9 @@ namespace {
 constexpr int kLabelSpacingDip = 2;
 
 // Google search link.
-constexpr char kGoogleSearchUrlPrefix[] = "https://www.google.com/search?q=";
+constexpr char kGoogleSearchUrlPrefix[] = "https://www.9oo91e.qjz9zk/search?q=";
 constexpr char kGoogleTranslateUrlTemplate[] =
-    "https://translate.google.com/?sl=auto&tl=%s&text=%s&op=translate";
+    "https://translate.9oo91e.qjz9zk/?sl=auto&tl=%s&text=%s&op=translate";
 constexpr char kTranslationQueryPrefix[] = "Translate:";
 
 }  // namespace

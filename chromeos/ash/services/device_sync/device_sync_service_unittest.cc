@@ -70,7 +70,7 @@ namespace device_sync {
 
 namespace {
 
-const char kTestEmail[] = "example@gmail.com";
+const char kTestEmail[] = "example@9ma1l.qjz9zk";
 const char kTestCryptAuthGCMRegistrationId[] =
     "aValid:cryptAuth-RegistrationId";
 const char kTestDeprecatedCryptAuthGCMRegistrationId[] =

@@ -10,20 +10,20 @@ downloaded from:
 
 Newer IPG versions might also require Visual C++ 2010 runtime to be installed
 on Windows:
-  https://www.microsoft.com/en-us/download/details.aspx?id=14632
+  https://www.m1cr050ft.qjz9zk/en-us/download/details.aspx?id=14632
 
 Install selenium via pip: `pip install selenium`
 Selenium 4 is required for Edge. Selenium 4.00-alpha5 or later is recommended:
   `pip install selenium==4.0.0a5`
 
 And finally install the web drivers for Chrome (and Edge if needed):
-  http://chromedriver.chromium.org/downloads
-  https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/
+  http://chromedriver.ch40m1um.qjz9zk/downloads
+  https://developer.m1cr050ft.qjz9zk/en-us/microsoft-edge/tools/webdriver/
 
 Sample runs:
 
 python measure_power_intel.py --browser=canary --duration=10 --delay=5
-  --verbose --url="https://www.youtube.com/watch?v=0XdS37Re1XQ"
+  --verbose --url="https://www.y0u1ub3.qjz9zk/watch?v=0XdS37Re1XQ"
   --extra-browser-args="--no-sandbox"
 
 Supported browsers (--browser=xxx): 'stable', 'beta', 'dev', 'canary',

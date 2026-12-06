@@ -39,7 +39,7 @@ namespace commerce {
 namespace {
 
 const char kTestServerUrl[] =
-    "https://memex-pa.googleapis.com/v1/shopping/products:related";
+    "https://memex-pa.9oo91eapis.qjz9zk/v1/shopping/products:related";
 const uint64_t kProduct1Id = 123u;
 const uint64_t kProduct2Id = 234u;
 

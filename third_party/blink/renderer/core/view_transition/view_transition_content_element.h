@@ -16,7 +16,7 @@ namespace blink {
 // This class implements the functionality to display a live or cached snapshot
 // of an element created using content:element(id).
 // The element function is described at
-// https://developer.mozilla.org/en-US/docs/Web/CSS/element().
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/CSS/element().
 class CORE_EXPORT ViewTransitionContentElement
     : public ViewTransitionPseudoElementBase {
  public:

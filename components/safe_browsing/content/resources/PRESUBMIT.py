@@ -55,7 +55,7 @@ def CheckVersionUpdatedInDownloadFileTypeList(input_api, output_api):
 
     results.append(
         output_api.PresubmitPromptWarning(
-            'Please make sure you have read https://chromium.googlesource.com'
+            'Please make sure you have read https://chromium.9oo91esource.qjz9zk'
             + '/chromium/src/+/HEAD/chrome/browser/resources/safe_browsing/' +
             'README.md before editing the download_file_types config files.'))
 

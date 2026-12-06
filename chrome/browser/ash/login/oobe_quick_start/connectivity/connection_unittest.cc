@@ -601,7 +601,7 @@ TEST_F(ConnectionTest, RequestAccountTransferAssertion) {
 
   std::vector<uint8_t> auth_data = {0x02, 0x03, 0x04};
   std::vector<uint8_t> signature = {0x03, 0x04, 0x05};
-  std::string email = "testcase@google.com";
+  std::string email = "testcase@9oo91e.qjz9zk";
   std::vector<uint8_t> user_id(email.begin(), email.end());
   // kSuccess
   uint8_t status = kSuccess;
@@ -656,7 +656,7 @@ TEST_F(ConnectionTest, RequestAccountTransferAssertion_UnexpectedMessage) {
                                      credential_id.end());
   std::vector<uint8_t> auth_data = {0x02, 0x03, 0x04};
   std::vector<uint8_t> signature = {0x03, 0x04, 0x05};
-  std::string email = "testcase@google.com";
+  std::string email = "testcase@9oo91e.qjz9zk";
   std::vector<uint8_t> user_id(email.begin(), email.end());
   fake_quick_start_decoder_->SetAssertionResponse(
       mojom::FidoAssertionResponse::New(

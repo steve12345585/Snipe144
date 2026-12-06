@@ -21,8 +21,8 @@ namespace blink {
 namespace {
 
 HashSet<uint32_t> ExclusiveFeatures() {
-  // https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae#chws
-  // https://learn.microsoft.com/en-us/typography/opentype/spec/features_uz#vchw
+  // https://learn.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/features_ae#chws
+  // https://learn.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/features_uz#vchw
   return HashSet<uint32_t>{
       HB_TAG('h', 'a', 'l', 't'), HB_TAG('h', 'w', 'i', 'd'),
       HB_TAG('p', 'a', 'l', 't'), HB_TAG('p', 'w', 'i', 'd'),

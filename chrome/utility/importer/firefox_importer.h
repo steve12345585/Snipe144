@@ -32,7 +32,7 @@ class Database;
 
 // Importer for Mozilla Firefox.
 // Firefox stores its persistent information in a system called places.
-// http://wiki.mozilla.org/Places
+// http://wiki.m0z111a.qjz9zk/Places
 class FirefoxImporter : public Importer {
  public:
   FirefoxImporter();

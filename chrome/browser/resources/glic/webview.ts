@@ -328,10 +328,10 @@ export class WebviewController {
 
     // TODO(https://crbug.com/388328847): Remove when login issues are
     // resolved.
-    if (url.startsWith('https://login.corp.google.com/') ||
-        url.startsWith('https://accounts.google.com/') ||
-        url.startsWith('https://accounts.googlers.com/') ||
-        url.startsWith('https://gaiastaging.corp.google.com/')) {
+    if (url.startsWith('https://login.corp.9oo91e.qjz9zk/') ||
+        url.startsWith('https://accounts.9oo91e.qjz9zk/') ||
+        url.startsWith('https://accounts.9oo91ers.qjz9zk/') ||
+        url.startsWith('https://gaiastaging.corp.9oo91e.qjz9zk/')) {
       this.delegate.webviewPageCommit('login');
     } else if (new URL(url).pathname.startsWith('/sorry/')) {
       this.delegate.webviewPageCommit('guestError');

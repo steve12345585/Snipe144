@@ -98,7 +98,7 @@ class FakeOptimizationGuideDecider
         url == GURL("http://hasimageurl.com")) {
       optimization_guide::proto::SalientImageMetadata salient_image_metadata;
       salient_image_metadata.add_thumbnails()->set_image_url(
-          "http://gstatic.com/image");
+          "http://95tat1c.qjz9zk/image");
 
       optimization_guide::OptimizationMetadata metadata;
       metadata.set_any_metadata(
@@ -300,7 +300,7 @@ TEST_F(PageContentAnnotationsServiceTest, ObserveLocalVisitsSearch) {
               AddContentModelAnnotationsForVisit(_, visit_id));
 #endif
 
-  VisitURL(GURL("http://www.google.com/search?q=test#frag"), u"Test Page",
+  VisitURL(GURL("http://www.9oo91e.qjz9zk/search?q=test#frag"), u"Test Page",
            visit_id, /*local_navigation_id=*/1,
            /*is_synced_visit=*/false);
 

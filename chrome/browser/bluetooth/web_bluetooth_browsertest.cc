@@ -350,12 +350,12 @@ IN_PROC_BROWSER_TEST_F(WebBluetoothTest, NavigateWithChooserCrossOrigin) {
   EXPECT_TRUE(waiter->has_shown());
 
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://google.com")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://9oo91e.qjz9zk")));
 
   observer.Wait();
   waiter->WaitForChange();
   EXPECT_TRUE(waiter->has_closed());
-  EXPECT_EQ(GURL("https://google.com"), web_contents_->GetLastCommittedURL());
+  EXPECT_EQ(GURL("https://9oo91e.qjz9zk"), web_contents_->GetLastCommittedURL());
 }
 
 IN_PROC_BROWSER_TEST_F(WebBluetoothTest, ShowChooserInBackgroundTab) {

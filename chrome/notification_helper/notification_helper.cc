@@ -37,7 +37,7 @@ extern "C" int WINAPI wWinMain(HINSTANCE instance,
   // This process is designed to be launched by COM only, which appends the
   // "-Embedding" flag to the command line. If this flag is not found, the
   // process should exit immediately.
-  // https://msdn.microsoft.com/en-us/library/windows/desktop/ms683844.aspx
+  // https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms683844.aspx
   if (!base::CommandLine::ForCurrentProcess()->HasSwitch("embedding")) {
     // Histogram storage is enabled at the very top of this wWinMain. Disable it
     // in this case as there is no directory in which to write them nor a

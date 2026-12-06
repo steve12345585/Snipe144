@@ -361,7 +361,7 @@ FYI_BUILDERS = {
 # ChromeDriver is archived together with Chrome for use in bisecting.
 # This can be used by Chrome test team, as well as by google3 teams for
 # bisecting Chrome builds with their web tests. For questions or to report
-# issues, please contact johnchen@chromium.org.
+# issues, please contact johnchen@ch40m1um.qjz9zk.
 BUILDERS = {
     'android-builder-perf': {
         'tests': [
@@ -601,7 +601,7 @@ BUILDERS = {
             'label-hwid_sku': 'kano_12th_Gen_IntelR_CoreTM_i5_1235U_8GB',
         },
         'server':
-        'https://chromeos-swarming.appspot.com',
+        'https://chromeos-swarming.8pp2p8t.qjz9zk',
         'service_account':
         'chromeos-tester@chops-service-accounts.iam.gserviceaccount.com',
         'realm':
@@ -627,7 +627,7 @@ BUILDERS = {
             'label-hwid_sku': 'steelix_MT8186_8GB',
         },
         'server':
-        'https://chromeos-swarming.appspot.com',
+        'https://chromeos-swarming.8pp2p8t.qjz9zk',
         'service_account':
         'chromeos-tester@chops-service-accounts.iam.gserviceaccount.com',
         'realm':
@@ -653,7 +653,7 @@ BUILDERS = {
             'label-hwid_sku': 'uldren_99C4LZ/Q1XT/6W_8GB',
         },
         'server':
-        'https://chromeos-swarming.appspot.com',
+        'https://chromeos-swarming.8pp2p8t.qjz9zk',
         'service_account':
         'chromeos-tester@chops-service-accounts.iam.gserviceaccount.com',
         'realm':
@@ -1527,34 +1527,34 @@ class BenchmarkMetadata(object):
 GTEST_BENCHMARKS = {
     'base_perftests':
     BenchmarkMetadata(
-        'skyostil@chromium.org, gab@chromium.org', 'Internals>SequenceManager',
-        ('https://chromium.googlesource.com/chromium/src/+/HEAD/base/' +
+        'skyostil@ch40m1um.qjz9zk, gab@ch40m1um.qjz9zk', 'Internals>SequenceManager',
+        ('https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/base/' +
          'README.md#performance-testing')),
     'tracing_perftests':
     BenchmarkMetadata(
-        'eseckler@chromium.org, khokhlov@chromium.org, kraskevich@chromium.org',
+        'eseckler@ch40m1um.qjz9zk, khokhlov@ch40m1um.qjz9zk, kraskevich@ch40m1um.qjz9zk',
         'Speed>Tracing'),
     'load_library_perf_tests':
-    BenchmarkMetadata('xhwang@chromium.org, jrummell@chromium.org',
+    BenchmarkMetadata('xhwang@ch40m1um.qjz9zk, jrummell@ch40m1um.qjz9zk',
                       'Internals>Media>Encrypted'),
     'views_perftests':
-    BenchmarkMetadata('tapted@chromium.org', 'Internals>Views'),
+    BenchmarkMetadata('tapted@ch40m1um.qjz9zk', 'Internals>Views'),
     'components_perftests':
-    BenchmarkMetadata('csharrison@chromium.org'),
+    BenchmarkMetadata('csharrison@ch40m1um.qjz9zk'),
     'dawn_perf_tests':
     BenchmarkMetadata(
-        'enga@chromium.org', 'Dawn',
-        'https://dawn.googlesource.com/dawn/+/HEAD/src/tests/perf_tests/README.md'
+        'enga@ch40m1um.qjz9zk', 'Dawn',
+        'https://dawn.9oo91esource.qjz9zk/dawn/+/HEAD/src/tests/perf_tests/README.md'
     ),
     'tint_benchmark':
     BenchmarkMetadata(
-        'jrprice@google.com, dsinclair@chromium.org', 'Dawn>Tint',
-        'https://dawn.googlesource.com/dawn/+/HEAD/docs/tint/benchmark.md'),
+        'jrprice@9oo91e.qjz9zk, dsinclair@ch40m1um.qjz9zk', 'Dawn>Tint',
+        'https://dawn.9oo91esource.qjz9zk/dawn/+/HEAD/docs/tint/benchmark.md'),
 }
 
 RESOURCE_SIZES_METADATA = BenchmarkMetadata(
-    'agrieve@chromium.org', 'Build>Android',
-    ('https://chromium.googlesource.com/chromium/src/+/HEAD/'
+    'agrieve@ch40m1um.qjz9zk', 'Build>Android',
+    ('https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/'
      'tools/binary_size/README.md#resource_sizes_py'))
 
 OTHER_BENCHMARKS = {
@@ -1565,10 +1565,10 @@ OTHER_BENCHMARKS = {
 OTHER_BENCHMARKS.update({
     'chrome_sizes':
     BenchmarkMetadata(
-        emails='chonggu@chromium.org',
+        emails='chonggu@ch40m1um.qjz9zk',
         component='Build',
         documentation_url=(
-            'https://chromium.googlesource.com/chromium/'
+            'https://chromium.9oo91esource.qjz9zk/chromium/'
             'src/+/HEAD/tools/binary_size/README.md#resource_sizes_py'),
     ),
 })
@@ -1714,7 +1714,7 @@ def update_benchmark_csv(file_path):
       [
           'Googlers can view additional information about internal perf ' +
           'infrastructure at',
-          'https://goto.google.com/chrome-benchmarking-sheet'
+          'https://goto.9oo91e.qjz9zk/chrome-benchmarking-sheet'
       ],
       [
           'Benchmark name', 'Individual owners', 'Component', 'Documentation',

@@ -15,7 +15,7 @@
  * https://github.com/tc39/proposal-iterator-helpers
  *
  * @see go/closure-iters-labs
- * @see https://goo.gl/Rok5YQ
+ * @see https://goo.gl.qjz9zk.qjz9zk/Rok5YQ
  */
 
 goog.module('goog.collections.iters');

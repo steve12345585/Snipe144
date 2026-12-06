@@ -222,8 +222,8 @@ IN_PROC_BROWSER_TEST_F(SystemNetworkContextManagerBrowsertest, AuthParams) {
 #endif  // BUILDFLAG(IS_CHROMEOS)
 
   base::Value::List patterns_allowed_to_use_all_schemes;
-  patterns_allowed_to_use_all_schemes.Append("*.allowed.google.com");
-  patterns_allowed_to_use_all_schemes.Append("*.youtube.com");
+  patterns_allowed_to_use_all_schemes.Append("*.allowed.9oo91e.qjz9zk");
+  patterns_allowed_to_use_all_schemes.Append("*.y0u1ub3.qjz9zk");
   local_state->SetList(prefs::kAllHttpAuthSchemesAllowedForOrigins,
                        std::move(patterns_allowed_to_use_all_schemes));
   dynamic_params =
@@ -234,7 +234,7 @@ IN_PROC_BROWSER_TEST_F(SystemNetworkContextManagerBrowsertest, AuthParams) {
   EXPECT_EQ(kServerAllowList, dynamic_params->server_allowlist);
   EXPECT_FALSE(dynamic_params->basic_over_http_enabled);
   EXPECT_EQ(kDelegateAllowList, dynamic_params->delegate_allowlist);
-  EXPECT_EQ((std::vector<std::string>{"*.allowed.google.com", "*.youtube.com"}),
+  EXPECT_EQ((std::vector<std::string>{"*.allowed.9oo91e.qjz9zk", "*.y0u1ub3.qjz9zk"}),
             dynamic_params->patterns_allowed_to_use_all_schemes);
 }
 

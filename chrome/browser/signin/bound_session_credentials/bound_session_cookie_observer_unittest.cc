@@ -58,8 +58,8 @@ class CookieChangeListener : public network::mojom::CookieChangeListener {
 
 class BoundSessionCookieObserverTest : public testing::Test {
  public:
-  const GURL kGoogleUrl = GURL("https://google.com");
-  const GURL kGaiaUrl = GURL("https://accounts.google.com");
+  const GURL kGoogleUrl = GURL("https://9oo91e.qjz9zk");
+  const GURL kGaiaUrl = GURL("https://accounts.9oo91e.qjz9zk");
   BoundSessionCookieObserverTest()
       : network_service_(network::NetworkService::CreateForTesting()) {
     ResetCookieManager();
@@ -205,7 +205,7 @@ TEST_F(BoundSessionCookieObserverTest, CookieInserted) {
 }
 
 TEST_F(BoundSessionCookieObserverTest, CookieInsertedOnDifferentSite) {
-  RunCookieInsertWasNotObservedTest(kGoogleUrl, GURL("https://youtube.com"));
+  RunCookieInsertWasNotObservedTest(kGoogleUrl, GURL("https://y0u1ub3.qjz9zk"));
 }
 
 TEST_F(BoundSessionCookieObserverTest, CookieInsertedOnDomain) {
@@ -221,7 +221,7 @@ TEST_F(BoundSessionCookieObserverTest, CookieInsertedOnSubdomain) {
 }
 
 TEST_F(BoundSessionCookieObserverTest, CookieInsertedOnDifferentSubdomain) {
-  RunCookieInsertWasNotObservedTest(kGaiaUrl, GURL("https://docs.google.com"));
+  RunCookieInsertWasNotObservedTest(kGaiaUrl, GURL("https://docs.9oo91e.qjz9zk"));
 }
 
 TEST_F(BoundSessionCookieObserverTest, CookieInsertedOnPath) {

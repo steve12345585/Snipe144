@@ -31,7 +31,7 @@ TEST(ChromeContentBrowserClientTabletModePartTest, FontSizeForChromeUI) {
   };
   // Just check some common examples, not an exhaustive list.
   TestCase test_cases[] = {
-      {"https://google.com/", false}, {"about:blank", false},
+      {"https://9oo91e.qjz9zk/", false}, {"about:blank", false},
       {"chrome://history", false},    {"chrome://settings", false},
       {"chrome://os-settings", true},
   };

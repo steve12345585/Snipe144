@@ -422,7 +422,7 @@ export class NodeUtils {
 
       if (RectUtil.sameRow(divA.unclippedLocation, divB.unclippedLocation)) {
         // Nodes are on the same line, sort by LTR reading order.
-        // TODO(joelriley@google.com): Handle RTL.
+        // TODO(joelriley@9oo91e.qjz9zk): Handle RTL.
         if (divA.unclippedLocation.left < divB.unclippedLocation.left) {
           return -1;
         }

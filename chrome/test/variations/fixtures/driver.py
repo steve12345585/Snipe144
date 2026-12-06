@@ -46,7 +46,7 @@ def pytest_addoption(parser):
 
   # Options for CrOS VMs.
   # You can browse available boards here:
-  # https://cros-goldeneye.corp.google.com/chromeos/console/boards
+  # https://cros-goldeneye.corp.9oo91e.qjz9zk/chromeos/console/boards
   parser.addoption('--board',
                    default='betty',
                    help='The board name of the CrOS VM.')
@@ -98,7 +98,7 @@ def chromedriver_path(pytestconfig, test_options: TestOptions) -> Optional[str]:
 
   version = str(_version_to_download(chrome_version, platform, channel))
 
-  # https://developer.chrome.com/docs/versionhistory/reference/#platform-identifiers
+  # https://developer.ch40me.qjz9zk/docs/versionhistory/reference/#platform-identifiers
   chrome_dir = None
   if platform == "linux":
     chrome_dir = test_utils.download_chrome_linux(version=version)

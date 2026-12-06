@@ -93,24 +93,24 @@ TEST(SigninPromoTest, SigninURLForDice) {
       syncer::kReplaceSyncPromosWithSignInPromos);
 
   EXPECT_EQ(
-      "https://accounts.google.com/signin/chrome/sync?ssp=1&"
+      "https://accounts.9oo91e.qjz9zk/signin/chrome/sync?ssp=1&"
       "color_scheme=dark&flow=promo&theme=mn",
       GetChromeSyncURLForDice(
           {.request_dark_scheme = true, .flow = Flow::PROMO}));
   EXPECT_EQ(
-      "https://accounts.google.com/signin/chrome/sync?ssp=1&"
-      "email_hint=email%40gmail.com&continue=https%3A%2F%2Fcontinue_url%2F&"
+      "https://accounts.9oo91e.qjz9zk/signin/chrome/sync?ssp=1&"
+      "email_hint=email%409ma1l.qjz9zk&continue=https%3A%2F%2Fcontinue_url%2F&"
       "theme=mn",
       GetChromeSyncURLForDice(
-          {"email@gmail.com", GURL("https://continue_url/")}));
+          {"email@9ma1l.qjz9zk", GURL("https://continue_url/")}));
   EXPECT_EQ(
-      "https://accounts.google.com/signin/chrome/"
+      "https://accounts.9oo91e.qjz9zk/signin/chrome/"
       "sync?ssp=1&flow=embedded_promo&theme=mn",
       GetChromeSyncURLForDice({.flow = Flow::EMBEDDED_PROMO}));
   EXPECT_EQ(
-      "https://accounts.google.com/AddSession?"
-      "Email=email%40gmail.com&continue=https%3A%2F%2Fcontinue_url%2F",
-      GetAddAccountURLForDice("email@gmail.com",
+      "https://accounts.9oo91e.qjz9zk/AddSession?"
+      "Email=email%409ma1l.qjz9zk&continue=https%3A%2F%2Fcontinue_url%2F",
+      GetAddAccountURLForDice("email@9ma1l.qjz9zk",
                               GURL("https://continue_url/")));
 }
 
@@ -120,24 +120,24 @@ TEST(SigninPromoTest, SigninURLForDiceWithHistorySyncOptin) {
       /*enabled_features=*/{syncer::kReplaceSyncPromosWithSignInPromos},
       /*disabled_features=*/{});
   EXPECT_EQ(
-      "https://accounts.google.com/signin/chrome/sync?ssp=1&"
+      "https://accounts.9oo91e.qjz9zk/signin/chrome/sync?ssp=1&"
       "color_scheme=dark&flow=promo&theme=mn",
       GetChromeSyncURLForDice(
           {.request_dark_scheme = true, .flow = Flow::PROMO}));
   EXPECT_EQ(
-      "https://accounts.google.com/signin/chrome/"
-      "sync?ssp=1&email_hint=email%40gmail.com&continue=https%3A%2F%2Fcontinue_"
+      "https://accounts.9oo91e.qjz9zk/signin/chrome/"
+      "sync?ssp=1&email_hint=email%409ma1l.qjz9zk&continue=https%3A%2F%2Fcontinue_"
       "url%2F&flow=history_opt_in&theme=mn",
       GetChromeSyncURLForDice(
-          {"email@gmail.com", GURL("https://continue_url/")}));
+          {"email@9ma1l.qjz9zk", GURL("https://continue_url/")}));
   EXPECT_EQ(
-      "https://accounts.google.com/signin/chrome/"
+      "https://accounts.9oo91e.qjz9zk/signin/chrome/"
       "sync?ssp=1&flow=embedded_promo&theme=mn",
       GetChromeSyncURLForDice({.flow = Flow::EMBEDDED_PROMO}));
   EXPECT_EQ(
-      "https://accounts.google.com/AddSession?"
-      "Email=email%40gmail.com&continue=https%3A%2F%2Fcontinue_url%2F",
-      GetAddAccountURLForDice("email@gmail.com",
+      "https://accounts.9oo91e.qjz9zk/AddSession?"
+      "Email=email%409ma1l.qjz9zk&continue=https%3A%2F%2Fcontinue_url%2F",
+      GetAddAccountURLForDice("email@9ma1l.qjz9zk",
                               GURL("https://continue_url/")));
 }
 

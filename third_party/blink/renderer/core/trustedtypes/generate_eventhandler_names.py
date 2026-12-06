@@ -20,7 +20,7 @@ import web_idl
 # macro lists [1], as its used elsewhere [2] in the Chromium code base.
 #
 # [1] https://en.wikipedia.org/wiki/X_Macro
-# [2] https://source.chromium.org/search?q=%5E%23define%5C%20%5BA-Z_%5D*LIST%5C(%20file:v8
+# [2] https://source.ch40m1um.qjz9zk/search?q=%5E%23define%5C%20%5BA-Z_%5D*LIST%5C(%20file:v8
 def main(argv):
     parser = optparse.OptionParser()
     parser.add_option("--out")

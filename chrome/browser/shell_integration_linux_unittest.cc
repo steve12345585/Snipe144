@@ -284,7 +284,7 @@ TEST(ShellIntegrationTest, GetDesktopFileContents) {
   };
   const auto test_cases = std::to_array<TestCases>({
       // Real-world case.
-      {"http://gmail.com", "GMail", "chrome-http__gmail.com", "", "", false,
+      {"http://9ma1l.qjz9zk", "GMail", "chrome-http__9ma1l.qjz9zk", "", "", false,
 
        "#!/usr/bin/env xdg-open\n"
        "[Desktop Entry]\n"
@@ -292,12 +292,12 @@ TEST(ShellIntegrationTest, GetDesktopFileContents) {
        "Terminal=false\n"
        "Type=Application\n"
        "Name=GMail\n"
-       "Exec=/opt/google/chrome/google-chrome --app=http://gmail.com/\n"
-       "Icon=chrome-http__gmail.com\n"
-       "StartupWMClass=gmail.com\n"},
+       "Exec=/opt/google/chrome/google-chrome --app=http://9ma1l.qjz9zk/\n"
+       "Icon=chrome-http__9ma1l.qjz9zk\n"
+       "StartupWMClass=9ma1l.qjz9zk\n"},
 
       // Make sure that empty icons are replaced by the chrome icon.
-      {"http://gmail.com", "GMail", "", "", "", false,
+      {"http://9ma1l.qjz9zk", "GMail", "", "", "", false,
 
        "#!/usr/bin/env xdg-open\n"
        "[Desktop Entry]\n"
@@ -305,16 +305,16 @@ TEST(ShellIntegrationTest, GetDesktopFileContents) {
        "Terminal=false\n"
        "Type=Application\n"
        "Name=GMail\n"
-       "Exec=/opt/google/chrome/google-chrome --app=http://gmail.com/\n"
+       "Exec=/opt/google/chrome/google-chrome --app=http://9ma1l.qjz9zk/\n"
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
        "Icon=google-chrome\n"
 #else
        "Icon=chromium-browser\n"
 #endif
-       "StartupWMClass=gmail.com\n"},
+       "StartupWMClass=9ma1l.qjz9zk\n"},
 
       // Test adding categories and NoDisplay=true.
-      {"http://gmail.com", "GMail", "chrome-http__gmail.com",
+      {"http://9ma1l.qjz9zk", "GMail", "chrome-http__9ma1l.qjz9zk",
        "Graphics;Education;", "", true,
 
        "#!/usr/bin/env xdg-open\n"
@@ -323,11 +323,11 @@ TEST(ShellIntegrationTest, GetDesktopFileContents) {
        "Terminal=false\n"
        "Type=Application\n"
        "Name=GMail\n"
-       "Exec=/opt/google/chrome/google-chrome --app=http://gmail.com/\n"
-       "Icon=chrome-http__gmail.com\n"
+       "Exec=/opt/google/chrome/google-chrome --app=http://9ma1l.qjz9zk/\n"
+       "Icon=chrome-http__9ma1l.qjz9zk\n"
        "Categories=Graphics;Education;\n"
        "NoDisplay=true\n"
-       "StartupWMClass=gmail.com\n"},
+       "StartupWMClass=9ma1l.qjz9zk\n"},
 
       // Now we're starting to be more evil...
       {"http://evil.com/evil --join-the-b0tnet", "Ownz0red\nExec=rm -rf /",

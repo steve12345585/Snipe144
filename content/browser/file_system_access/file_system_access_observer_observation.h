@@ -29,7 +29,7 @@ class FileSystemAccessObserverHost;
 //
 // TODO(crbug.com/341213353): Consider removing this class in favor of
 // giving the ObserverHost a FileSystemAccessObserver mojo::RemoteSet. See
-// https://chromium-review.googlesource.com/c/chromium/src/+/4809069/comment/8d90508d_74ae7891/.
+// https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/4809069/comment/8d90508d_74ae7891/.
 class FileSystemAccessObserverObservation
     : public WebContentsObserver,
       public FileSystemAccessPermissionGrant::Observer {

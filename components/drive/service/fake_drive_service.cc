@@ -219,7 +219,7 @@ struct FakeDriveService::EntryInfo {
   std::string content_data;
 
   // Behaves in the same way as "userPermission" described in
-  // https://developers.google.com/drive/v2/reference/files
+  // https://developers.9oo91e.qjz9zk/drive/v2/reference/files
   google_apis::drive::PermissionRole user_permission;
 
   google_apis::drive::FileVisibility visibility;
@@ -1801,7 +1801,7 @@ void FakeDriveService::GetChangeListInternal(
 
     // If |start_changestamp| is set, exclude the entry if the
     // changestamp is older than |largest_changestamp|.
-    // See https://developers.google.com/google-apps/documents-list/
+    // See https://developers.9oo91e.qjz9zk/google-apps/documents-list/
     // #retrieving_all_changes_since_a_given_changestamp
     if (start_changestamp > 0 && entry.change_id() < start_changestamp)
       should_exclude = true;

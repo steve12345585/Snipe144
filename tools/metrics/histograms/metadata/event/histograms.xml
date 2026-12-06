@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Event histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -78,14 +78,14 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: Needed for long-term usage tracking for different types of
      pointers. -->
 
-  <owner>mustaq@chromium.org</owner>
-  <owner>nzolghadr@chromium.org</owner>
+  <owner>mustaq@ch40m1um.qjz9zk</owner>
+  <owner>nzolghadr@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the number of Android MotionEvents with ACTION_DOWN or
     ACTION_POINTER_DOWN or ACTION_BUTTON_PRESS for each ToolType (unknown,
     finger, mouse or stylus).
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
@@ -93,7 +93,7 @@ chromium-metrics-reviews@google.com.
     name="Event.DownEventCount.PerInputFormFactorDestinationCombination2"
     enum="DownEventInputFormFactorDestinationCombination2"
     expires_after="2026-05-24">
-  <owner>tbuckley@chromium.org</owner>
+  <owner>tbuckley@ch40m1um.qjz9zk</owner>
   <summary>
     The number of down events received per destination, input and form factor
     combination.
@@ -109,10 +109,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.DragDrop.Tool" enum="DragAndDropToolType"
     expires_after="2026-08-01">
-  <owner>mustaq@chromium.org</owner>
-  <owner>gastonr@microsoft.com</owner>
-  <owner>gerchiko@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>mustaq@ch40m1um.qjz9zk</owner>
+  <owner>gastonr@m1cr050ft.qjz9zk</owner>
+  <owner>gerchiko@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Records the completion of a drag and drop operation using the enumerated
     tool as the device for the drag. The tool used for drags is not discernible
@@ -123,8 +123,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.EscKeyPressedDownWithModifier" enum="Boolean"
     expires_after="2024-07-15">
-  <owner>muyaoxu@google.com</owner>
-  <owner>openscreen-eng@google.com</owner>
+  <owner>muyaoxu@9oo91e.qjz9zk</owner>
+  <owner>openscreen-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the Esc key is pressed down with another modifier key.
     Recorded when a Esc Key press event is prehandled by the browser, regardless
@@ -134,8 +134,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.GestureCreated" enum="UIEventType"
     expires_after="2025-06-22">
-  <owner>kuscher@google.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>kuscher@9oo91e.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The gesture-events recognized and dispatched by the browser gesture
     recognizer. This replaces Ash.GestureCreated, which did not record events on
@@ -147,8 +147,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.GestureScrollEnd.BrowserCompositorFrame.Count"
     units="counts" expires_after="2026-05-17">
-  <owner>peilinwang@google.com</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>peilinwang@9oo91e.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of compositor frames submitted by browser main between a
     GestureScrollBegin and the corresponding GestureScrollEnd event. Recorded
@@ -158,8 +158,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.InputEventPrediction.Scroll.Frame{ScoreType}"
     units="pixels" expires_after="2024-12-30">
-  <owner>flackr@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     NOTE: this metric was expired from M97 to 2023-03-14. Overshoot distance in
     pixels between a predicted scroll position and the corresponding
@@ -168,7 +168,7 @@ chromium-metrics-reviews@google.com.
     The difference between {ScoreType} and Frame{ScoreType} is the former uses
     prediction time and the later uses frame time.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
   <token key="ScoreType">
     <variant name="OverPrediction" summary="Positive score values"/>
@@ -179,8 +179,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.InputEventPrediction.Scroll.PredictionJitter"
     units="pixels" expires_after="2026-04-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     NOTE: this metric was expired from M97 to 2023-03-14 and from 2024-03-13 to
     2024-06-28. Euclidean distance in pixels between two successive variations
@@ -188,34 +188,34 @@ chromium-metrics-reviews@google.com.
     position and its corresponding interpolated real position that occurred at
     prediction time.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram name="Event.InputEventPrediction.Scroll.VisualJitter" units="pixels"
     expires_after="2026-04-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     NOTE: this metric was expired from M97 to 2023-03-14 and from 2024-03-13 to
     2024-06-28. Euclidean distance in pixels between two successive variations
     of touch scroll deltas which are the difference between a predicted scroll
     position and the interpolated real position that occurred at frame time.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram name="Event.InputEventPrediction.Scroll.{ScoreType}" units="pixels"
     expires_after="2025-01-26">
-  <owner>flackr@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     NOTE: this metric was expired from M97 to 2023-03-14. Overshoot distance in
     pixels between a predicted scroll position and the corresponding
     interpolated real scroll position that occurred at the frame time.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
   <token key="ScoreType">
     <variant name="OverPrediction" summary="Positive score values"/>
@@ -226,8 +226,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.Jank.PredictorJankyFramePercentage2" units="%"
     expires_after="2026-04-19">
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A frame is deemed janky if an irregular jump in screen displacement occured
@@ -239,17 +239,17 @@ chromium-metrics-reviews@google.com.
     For more details about this metric, please check
     http://doc/1Y0u0Tq5eUZff75nYUzQVw6JxmbZAW9m64pJidmnGWsY.
 
-    Example of a slow scroll: https://youtube.com/shorts/K1ZhyjYr0No
+    Example of a slow scroll: https://y0u1ub3.qjz9zk/shorts/K1ZhyjYr0No
 
-    Example of a fast scroll: https://youtube.com/shorts/dGj6XTD-PYA
+    Example of a fast scroll: https://y0u1ub3.qjz9zk/shorts/dGj6XTD-PYA
   </summary>
 </histogram>
 
 <histogram
     name="Event.Jank.ScrollUpdate.{ScrollSpeed}.{VsyncStatus}.FrameAboveJankyThreshold2"
     units="ratio * 100" expires_after="2026-03-29">
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance@google.com</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This metric is the ratio between a larger screen displacement divided by a
@@ -278,9 +278,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.Latency.OS2{EventType}" units="ms"
     expires_after="2026-05-03">
-  <owner>flackr@chromium.org</owner>
-  <owner>joenotcharles@google.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time between input event received by OS and sent to Chrome, recorded for
@@ -310,13 +310,13 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.Latency.ScrollBegin.Touch.AverageLagPresentation"
     units="pixels" expires_after="2026-04-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>sahir.vellani@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>sahir.vellani@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Measures an average distance that represents how the page sticks to the
     finger when user scrolls. Only reports touch scrolling. See
-    https://docs.google.com/document/d/154jddNiKtxELBvrjLz9v6A7sA1J3iwQQzySHgtY12Oo/
+    https://docs.9oo91e.qjz9zk/document/d/154jddNiKtxELBvrjLz9v6A7sA1J3iwQQzySHgtY12Oo/
 
     This is the lag observed in processing the Gesture Scroll Begin Event. In
     each touch interaction there is a GSB followed by multiple Gesture Scroll
@@ -325,21 +325,21 @@ chromium-metrics-reviews@google.com.
 
     Note: This histogram was expired from 2022-05-01 to 2023-06-20.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram
     name="Event.Latency.ScrollBegin.Touch.AverageLagPresentation.NoPrediction"
     units="pixels" expires_after="2026-04-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>sahir.vellani@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>sahir.vellani@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Measures an average distance that represents how the page sticks to the
     finger when user scrolls if prediction was disabled. Only reports touch
     scrolling. See
-    https://docs.google.com/document/d/154jddNiKtxELBvrjLz9v6A7sA1J3iwQQzySHgtY12Oo/
+    https://docs.9oo91e.qjz9zk/document/d/154jddNiKtxELBvrjLz9v6A7sA1J3iwQQzySHgtY12Oo/
 
     This is the lag observed in processing the Gesture Scroll Begin Event. In
     each touch interaction there is a GSB followed by multiple Gesture Scroll
@@ -348,56 +348,56 @@ chromium-metrics-reviews@google.com.
 
     Note: This histogram was expired from 2022-11-23 to 2023-06-20.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram name="Event.Latency.ScrollUpdate.Touch.AverageLagPresentation"
     units="pixels" expires_after="2026-04-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>sahir.vellani@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>sahir.vellani@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Measures an average distance that represents how the page sticks to the
     finger when user scrolls. Only reports touch scrolling. See
-    https://docs.google.com/document/d/154jddNiKtxELBvrjLz9v6A7sA1J3iwQQzySHgtY12Oo/
+    https://docs.9oo91e.qjz9zk/document/d/154jddNiKtxELBvrjLz9v6A7sA1J3iwQQzySHgtY12Oo/
 
     This is the lag observed in processing the Gesture Scroll Updates occurring
     in the lifetime of a scroll interaction.
 
     Note: This histogram was expired from 2022-12-25 to 2023-06-20.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram
     name="Event.Latency.ScrollUpdate.Touch.AverageLagPresentation.NoPrediction"
     units="pixels" expires_after="2026-04-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>sahir.vellani@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>sahir.vellani@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Measures an average distance that represents how the page sticks to the
     finger when user scrolls if prediction was disabled. Only reports touch
     scrolling. See
-    https://docs.google.com/document/d/154jddNiKtxELBvrjLz9v6A7sA1J3iwQQzySHgtY12Oo/
+    https://docs.9oo91e.qjz9zk/document/d/154jddNiKtxELBvrjLz9v6A7sA1J3iwQQzySHgtY12Oo/
 
     This is the lag observed in processing the Gesture Scroll Updates occurring
     in the lifetime of a scroll interaction.
 
     Note: This histogram was expired from 2022-11-23 to 2023-06-12.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram
     name="Event.Latency.ScrollUpdate.Touch.AverageLagPresentation.RemainingLagPercentage"
     units="%" expires_after="2026-04-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>sahir.vellani@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>sahir.vellani@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Percentage of touch lag that prediction wasn't able to remove.
 
@@ -420,16 +420,16 @@ chromium-metrics-reviews@google.com.
 
     Note: This histogram was expired from 2022-11-23 to 2023-06-20.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram
     name="Event.Latency.ScrollUpdate.Touch.AverageLagPresentation.{PredictionImpact}"
     units="pixels" expires_after="2026-04-10">
-  <owner>flackr@chromium.org</owner>
-  <owner>sahir.vellani@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>sahir.vellani@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Improvement of prediction in touch lag. It is defined as
     (Lag_without_prediction - Lag_with_prediction).
@@ -454,7 +454,7 @@ chromium-metrics-reviews@google.com.
 
     Note: This histogram was expired from 2022-11-23 to 2023-06-20.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
   <token key="PredictionImpact">
     <variant name="PredictionNegative" summary="Negative impact values"/>
@@ -466,8 +466,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Needed for long-term tracking of dragging vs clicking behavior. -->
 
-  <owner>mustaq@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>mustaq@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     The maximum Euclidean distance (in DIPs, device independent pixels) a
     single-pointer gesture travels from its starting position during the period
@@ -485,19 +485,19 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.PassiveListeners" enum="EventResultType"
     expires_after="2025-02-10">
-  <owner>dtapuska@chromium.org</owner>
+  <owner>dtapuska@ch40m1um.qjz9zk</owner>
   <summary>
     The result of handling of MouseWheel, TouchStart, TouchMove, TouchEnd events
     in the renderer.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram name="Event.ReceivedAfterHidden" units="ms"
     expires_after="2026-05-27">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Emitted when an input event is received in the Renderer, while the Renderer
     is hidden. This is not emitted if DevTools are attached, as automation can
@@ -508,8 +508,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.Scroll.{ScrollInputType}" units="ms"
     expires_after="2026-04-11">
-  <owner>kraskevich@google.com</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>kraskevich@9oo91e.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Tracks total duration of scrolls for {ScrollInputType} input type.
   </summary>
@@ -519,10 +519,10 @@ chromium-metrics-reviews@google.com.
     units="%" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The percentage of frames not presented during a scroll or a fling[1],
@@ -554,9 +554,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.DelayedFramesPercentage.PerScroll" units="%"
     expires_after="2026-05-24">
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A frame is deemed janky during a scroll if there was no presented frame in
@@ -575,10 +575,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.DelayedFramesPercentage4.FixedWindow{Reason}"
     units="%" expires_after="2026-05-17">
-  <owner>petrcermak@chromium.org</owner>
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>petrcermak@ch40m1um.qjz9zk</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     NOTE: This 'scroll jank v4 metric' is a new refined version of
@@ -619,7 +619,7 @@ chromium-metrics-reviews@google.com.
     in a window of 64 frames.
 
     For more details about this metric, please check
-    https://docs.google.com/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
+    https://docs.9oo91e.qjz9zk/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
 
     [1] An inertial scroll (aka a fling) is a finger boosted scroll, meaning the
     screen is moving after the user has accelerated their finger on the screen
@@ -630,10 +630,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.DelayedFramesPercentage4.PerScroll" units="%"
     expires_after="2026-05-17">
-  <owner>petrcermak@chromium.org</owner>
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>petrcermak@ch40m1um.qjz9zk</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     NOTE: This 'scroll jank v4 metric' is a new refined version of
@@ -669,7 +669,7 @@ chromium-metrics-reviews@google.com.
     This metric emits zero in the case when no frames were delayed in a scroll.
 
     For more details about this metric, please check
-    https://docs.google.com/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
+    https://docs.9oo91e.qjz9zk/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
 
     [1] An inertial scroll (aka a fling) is a finger boosted scroll, meaning the
     screen is moving after the user has accelerated their finger on the screen
@@ -679,8 +679,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.EmptyGestureScrollUpdateFrame" enum="Boolean"
     expires_after="M145">
-  <owner>oksamyt@google.com</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>oksamyt@9oo91e.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether an empty gesture scroll update caused a frame to be produced when it
     is the only input (as a result of resampling).
@@ -689,10 +689,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.FrameStageCalculationResult"
     enum="ScrollJankFrameStageCalculationResult" expires_after="2026-03-10">
-  <owner>petrcermak@chromium.org</owner>
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>petrcermak@ch40m1um.qjz9zk</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Results and issues encountered by the
     `cc::ScrollJankV4FrameStage::CalculateStages()` method when processing
@@ -702,9 +702,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.MissedVsyncs.PerFrame" units="counts"
     expires_after="2026-05-03">
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A frame is deemed janky during a scroll if there was no presented frame in
@@ -727,9 +727,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.MissedVsyncs{Operator}.FixedWindow"
     units="counts" expires_after="2026-04-12">
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A frame is deemed janky during a scroll if there was no presented frame in
@@ -753,9 +753,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.MissedVsyncs{Operator}.PerScroll"
     units="counts" expires_after="2026-04-12">
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A frame is deemed janky during a scroll if there was no presented frame in
@@ -778,10 +778,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.ScrollJank.MissedVsyncs{Operator}4.FixedWindow"
     units="counts" expires_after="2026-05-17">
-  <owner>petrcermak@chromium.org</owner>
-  <owner>kartarsingh@google.com</owner>
-  <owner>jonross@chromium.org</owner>
-  <owner>woa-performance-team@google.com</owner>
+  <owner>petrcermak@ch40m1um.qjz9zk</owner>
+  <owner>kartarsingh@9oo91e.qjz9zk</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>woa-performance-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     NOTE: This 'scroll jank v4 metric' is a new refined version of
@@ -822,7 +822,7 @@ chromium-metrics-reviews@google.com.
     a window of 64 frames.
 
     For more details about this metric, please check
-    https://docs.google.com/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
+    https://docs.9oo91e.qjz9zk/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
 
     [1] An inertial scroll (aka a fling) is a finger boosted scroll, meaning the
     screen is moving after the user has accelerated their finger on the screen
@@ -833,8 +833,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Event.Touch.TimedOutOnDesktopSite" enum="BooleanTimedOut"
     expires_after="2023-10-31">
-  <owner>flackr@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     On non-mobile-optimized (desktop) sites, whether the ack response from the
     renderer for any event in a contiguous touch sequence exceeds the
@@ -843,14 +843,14 @@ chromium-metrics-reviews@google.com.
     Warning: This histogram has incomplete data. It expired on 2021-08-15 and
     then got re-enabled on M110.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram name="Event.Touch.TimedOutOnMobileSite" enum="BooleanTimedOut"
     expires_after="2023-10-31">
-  <owner>flackr@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>flackr@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     On mobile-optimized sites, whether the ack response from the renderer for
     any event in a contiguous touch sequence exceeds the mobile-specific timeout
@@ -859,14 +859,14 @@ chromium-metrics-reviews@google.com.
     Warning: This histogram has incomplete data. It expired on 2021-08-15 and
     then got re-enabled on M110.
 
-    Team: input-dev@chromium.org.
+    Team: input-dev@ch40m1um.qjz9zk.
   </summary>
 </histogram>
 
 <histogram name="Event.UserActivation.TriggerFor{ActivationGatedApiType}"
     enum="UserActivationTriggerEnum" expires_after="2023-09-30">
-  <owner>mustaq@chromium.org</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>mustaq@ch40m1um.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks the notification-type for the user activation that resulted in a
     successful call for an activation-gated API (of type sticky, transient or
@@ -883,9 +883,9 @@ chromium-metrics-reviews@google.com.
     units="microseconds" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     When a user performs a scroll using touchscreen, a sequence of touch-move
@@ -905,8 +905,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EventLatency.GestureScrollUpdate.Touchscreen.TotalLatency2"
     units="microseconds" expires_after="2026-04-12">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     When a user performs a scroll using touchscreen, a sequence of touch-move
@@ -928,8 +928,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="EventLatency.GestureScrollUpdate.{NonTouchscreenScrollInputType}.TotalLatency2"
     units="microseconds" expires_after="2026-04-26">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks total latency of {NonTouchscreenScrollInputType}
@@ -950,8 +950,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EventLatency.TotalLatency" units="microseconds"
     expires_after="2026-05-03">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks total latency of all event types, from when the user input causing
@@ -965,8 +965,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="EventLatency.{NonGsuScrollEventType}.{ScrollInputType}.TotalLatency2"
     units="microseconds" expires_after="2026-05-03">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks total latency of {ScrollInputType} {NonGsuScrollEventType}, from when
@@ -999,8 +999,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EventLatency.{NonScrollPinchEventType}.TotalLatency"
     units="microseconds" expires_after="2026-04-12">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks total latency of {NonScrollPinchEventType}, from when the user input
@@ -1036,8 +1036,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EventLatency.{PinchEventType}.{PinchInputType}.TotalLatency"
     units="microseconds" expires_after="2026-05-03">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks total latency of {PinchInputType} {PinchEventType}, from when the
@@ -1061,8 +1061,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EventLatency.{ScrollEventType}.GenerationToBrowserMain"
     units="microseconds" expires_after="2026-05-17">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks latency from when the user input causing the event is generated until
@@ -1076,8 +1076,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EventLatency.{ScrollEventType}.TotalLatency2"
     units="microseconds" expires_after="2026-04-19">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Tracks total latency of {ScrollEventType}, from when the user input causing
@@ -1091,8 +1091,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="EventLatency.{ScrollEventType}.{TopControls}"
     units="microseconds" expires_after="2026-05-17">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks total latency of {ScrollEventType}, from when the user input causing
     the event is performed generated until the frame caused by the event is

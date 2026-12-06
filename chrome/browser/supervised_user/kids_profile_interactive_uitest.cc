@@ -28,9 +28,9 @@ namespace supervised_user {
 namespace {
 
 // Unblocks rendering the youtube iframe.
-constexpr std::string_view kYouTubeHostPattern = "*.youtube.com";
+constexpr std::string_view kYouTubeHostPattern = "*.y0u1ub3.qjz9zk";
 // Unblocks playing back the video
-constexpr std::string_view kGoogleVideoHostPattern = "*.googlevideo.com";
+constexpr std::string_view kGoogleVideoHostPattern = "*.9oo91evideo.qjz9zk";
 // When this string is present in frame's HTML, it indicates that the
 // interstitial is shown.
 constexpr std::string_view kInterstitialBodyClass =

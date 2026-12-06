@@ -488,7 +488,7 @@ class MultiProfileDriveFileSystemExtensionApiTest
     // Register persisted users.
     user_manager::TestHelper::RegisterPersistedUser(
         *local_state,
-        AccountId::FromUserEmailGaiaId("testuser@gmail.com", GaiaId("123456")));
+        AccountId::FromUserEmailGaiaId("testuser@9ma1l.qjz9zk", GaiaId("123456")));
     user_manager::TestHelper::RegisterPersistedUser(
         *local_state, AccountId::FromUserEmailGaiaId(kSecondProfileAccount,
                                                      kSecondProfileGaiaId));

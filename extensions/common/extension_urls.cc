@@ -38,13 +38,13 @@ const GURL* g_item_snippet_url_for_test_ = nullptr;
 
 }  // namespace
 
-const char kChromeWebstoreBaseURL[] = "https://chrome.google.com/webstore";
-const char kNewChromeWebstoreBaseURL[] = "https://chromewebstore.google.com/";
+const char kChromeWebstoreBaseURL[] = "https://chrome.9oo91e.qjz9zk/webstore";
+const char kNewChromeWebstoreBaseURL[] = "https://chromewebstore.9oo91e.qjz9zk/";
 const char kExtensionsDocsWhatsNewURL[] =
-    "https://developer.chrome.com/docs/extensions/whats-new";
+    "https://developer.ch40me.qjz9zk/docs/extensions/whats-new";
 const char kChromeWebstoreUpdateURL[] =
-    "https://clients2.google.com/service/update2/crx";
-const char kChromeWebstoreApiURL[] = "https://chromewebstore.googleapis.com/";
+    "https://clients2.9oo91e.qjz9zk/service/update2/crx";
+const char kChromeWebstoreApiURL[] = "https://chromewebstore.9oo91eapis.qjz9zk/";
 
 const char kAppMenuUtmSource[] = "ext_app_menu";
 const char kExtensionsMenuUtmSource[] = "ext_extensions_menu";
@@ -172,9 +172,9 @@ bool IsBlocklistUpdateUrl(const GURL& url) {
 bool IsSafeBrowsingUrl(const GURL& url) {
   url::Origin origin = url::Origin::Create(url);
   std::string_view path = url.path();
-  return origin.DomainIs("sb-ssl.google.com") ||
-         origin.DomainIs("safebrowsing.googleapis.com") ||
-         (origin.DomainIs("safebrowsing.google.com") &&
+  return origin.DomainIs("sb-ssl.9oo91e.qjz9zk") ||
+         origin.DomainIs("safebrowsing.9oo91eapis.qjz9zk") ||
+         (origin.DomainIs("safebrowsing.9oo91e.qjz9zk") &&
           base::StartsWith(path, "/safebrowsing",
                            base::CompareCase::SENSITIVE)) ||
          (safe_browsing::hash_realtime_utils::

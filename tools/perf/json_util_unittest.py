@@ -257,7 +257,7 @@ class JsonUtilTest(unittest.TestCase):
         {
             'type': 'GenericSet',
             'guid': '947e0701-97ef-4e0c-8bde-2b565aa1a087',
-            'values': ['cbruni@chromium.org', 'vahl@chromium.org'],
+            'values': ['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
         },
         {
             'type': 'GenericSet',
@@ -338,7 +338,7 @@ class JsonUtilTest(unittest.TestCase):
             'GenericSet',
             'guid':
             '8563ece0-740a-44c0-ae72-418721ee56d8',
-            'values': [('https://storage.cloud.google.com/'
+            'values': [('https://storage.cloud.9oo91e.qjz9zk/'
                         'chrome-telemetry-output/20251112T181417_63858/'
                         'rendering.desktop/balls_css_transition_all_properties/'
                         'retry_0/trace.pb')]
@@ -434,18 +434,18 @@ class JsonUtilTest(unittest.TestCase):
     }
     links = {
         'Build Page':
-        ('https://ci.chromium.org/ui/p/chrome/builders/ci/win-10-perf/39376'),
+        ('https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-10-perf/39376'),
         'OS Version':
         '10.0.19045',
         'Bot Id':
         'win-222-e504',
         'Chromium Commit Position':
         'https://crrev.com/1405221',
-        'V8': ('https://chromium.googlesource.com/v8/v8/+/'
+        'V8': ('https://chromium.9oo91esource.qjz9zk/v8/v8/+/'
                '60e67b93909a1c858305b27111d9988f94fff0f8'),
-        'WebRTC': ('https://webrtc.googlesource.com/src/+/'
+        'WebRTC': ('https://webrtc.9oo91esource.qjz9zk/src/+/'
                    '1e19045eaa63d00a3b4017fd43c5b502c6ed73a2'),
-        'Tracing uri': ('https://storage.cloud.google.com/'
+        'Tracing uri': ('https://storage.cloud.9oo91e.qjz9zk/'
                         'chrome-telemetry-output/20251112T181417_63858/'
                         'rendering.desktop/balls_css_transition_all_properties/'
                         'retry_0/trace.pb'),
@@ -464,14 +464,14 @@ class JsonUtilTest(unittest.TestCase):
     details = json_util.PerfBuilderDetails(
         bot='win-10-perf',
         builder_page=(
-            'https://ci.chromium.org/ui/p/chrome/builders/ci/win-10-perf/39376'
+            'https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-10-perf/39376'
         ),
         git_hash='CP:1405221',
         chromium_commit_position='https://crrev.com/1405221',
         master='ChromiumPerf',
-        v8_git_hash=('https://chromium.googlesource.com/v8/v8/+/'
+        v8_git_hash=('https://chromium.9oo91esource.qjz9zk/v8/v8/+/'
                      '60e67b93909a1c858305b27111d9988f94fff0f8'),
-        webrtc_git_hash=('https://webrtc.googlesource.com/src/+/'
+        webrtc_git_hash=('https://webrtc.9oo91esource.qjz9zk/src/+/'
                          '1e19045eaa63d00a3b4017fd43c5b502c6ed73a2'),
     )
     with self.subTest(name='no_synthetic_measurements'):
@@ -1103,14 +1103,14 @@ class JsonUtilTest(unittest.TestCase):
     builder_details = json_util.PerfBuilderDetails(
         bot='win-10-perf',
         builder_page=(
-            'https://ci.chromium.org/ui/p/chrome/builders/ci/win-10-perf/39376'
+            'https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-10-perf/39376'
         ),
         git_hash='CP:1405221',
         chromium_commit_position='https://crrev.com/1405221',
         master='ChromiumPerf',
-        v8_git_hash=('https://chromium.googlesource.com/v8/v8/+/'
+        v8_git_hash=('https://chromium.9oo91esource.qjz9zk/v8/v8/+/'
                      '60e67b93909a1c858305b27111d9988f94fff0f8'),
-        webrtc_git_hash=('https://webrtc.googlesource.com/src/+/'
+        webrtc_git_hash=('https://webrtc.9oo91esource.qjz9zk/src/+/'
                          '1e19045eaa63d00a3b4017fd43c5b502c6ed73a2'),
     )
     got = json_util.key_from_builder_details(builder_details=builder_details,
@@ -1126,14 +1126,14 @@ class JsonUtilTest(unittest.TestCase):
     builder_details = json_util.PerfBuilderDetails(
         bot='win-10-perf',
         builder_page=(
-            'https://ci.chromium.org/ui/p/chrome/builders/ci/win-10-perf/39376'
+            'https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-10-perf/39376'
         ),
         git_hash='CP:1405221',
         chromium_commit_position='https://crrev.com/1405221',
         master='ChromiumPerf',
-        v8_git_hash=('https://chromium.googlesource.com/v8/v8/+/'
+        v8_git_hash=('https://chromium.9oo91esource.qjz9zk/v8/v8/+/'
                      '60e67b93909a1c858305b27111d9988f94fff0f8'),
-        webrtc_git_hash=('https://webrtc.googlesource.com/src/+/'
+        webrtc_git_hash=('https://webrtc.9oo91esource.qjz9zk/src/+/'
                          '1e19045eaa63d00a3b4017fd43c5b502c6ed73a2'),
     )
     got = json_util.links_from_builder_details(
@@ -1143,16 +1143,16 @@ class JsonUtilTest(unittest.TestCase):
         trace_urls=[])
     expected = {
         'Build Page':
-        ('https://ci.chromium.org/ui/p/chrome/builders/ci/win-10-perf/39376'),
+        ('https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-10-perf/39376'),
         'OS Version':
         '10.0.19045',
         'Bot Id':
         'win-222-e504, win-223-e504, win-224-e504',
         'Chromium Commit Position':
         'https://crrev.com/1405221',
-        'V8': ('https://chromium.googlesource.com/v8/v8/+/'
+        'V8': ('https://chromium.9oo91esource.qjz9zk/v8/v8/+/'
                '60e67b93909a1c858305b27111d9988f94fff0f8'),
-        'WebRTC': ('https://webrtc.googlesource.com/src/+/'
+        'WebRTC': ('https://webrtc.9oo91esource.qjz9zk/src/+/'
                    '1e19045eaa63d00a3b4017fd43c5b502c6ed73a2'),
     }
     self.assertDictEqual(got, expected)
@@ -1180,7 +1180,7 @@ class JsonUtilTest(unittest.TestCase):
     expected = json_util.PerfBuilderDetails(
         bot='win64-builder-perf',
         builder_page=
-        'https://ci.chromium.org/ui/p/chrome/builders/ci/win-11-perf/9719',
+        'https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-11-perf/9719',
         git_hash='CP:1415171',
         chromium_commit_position='refs/heads/main@{#1415171}',
         master='ChromiumPerf',
@@ -1395,7 +1395,7 @@ class JsonUtilTest(unittest.TestCase):
               'results': [],
               'links': {
                   'Build Page':
-                  ('https://ci.chromium.org/ui/p/chrome/builders/ci/win-10-perf/39376'
+                  ('https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-10-perf/39376'
                    ),
                   'OS Version':
                   '10.0.19045',
@@ -1403,9 +1403,9 @@ class JsonUtilTest(unittest.TestCase):
                   'win-222-e504',
                   'Chromium Commit Position':
                   'https://crrev.com/1405221',
-                  'V8': ('https://chromium.googlesource.com/v8/v8/+/'
+                  'V8': ('https://chromium.9oo91esource.qjz9zk/v8/v8/+/'
                          '60e67b93909a1c858305b27111d9988f94fff0f8'),
-                  'WebRTC': ('https://webrtc.googlesource.com/src/+/'
+                  'WebRTC': ('https://webrtc.9oo91esource.qjz9zk/src/+/'
                              '1e19045eaa63d00a3b4017fd43c5b502c6ed73a2'),
               }
           },
@@ -1461,7 +1461,7 @@ class JsonUtilTest(unittest.TestCase):
               }],
               'links': {
                   'Build Page':
-                  ('https://ci.chromium.org/ui/p/chrome/builders/ci/win-10-perf/39376'
+                  ('https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-10-perf/39376'
                    ),
                   'OS Version':
                   '10.0.19045',
@@ -1469,9 +1469,9 @@ class JsonUtilTest(unittest.TestCase):
                   'win-222-e504',
                   'Chromium Commit Position':
                   'https://crrev.com/1405221',
-                  'V8': ('https://chromium.googlesource.com/v8/v8/+/'
+                  'V8': ('https://chromium.9oo91esource.qjz9zk/v8/v8/+/'
                          '60e67b93909a1c858305b27111d9988f94fff0f8'),
-                  'WebRTC': ('https://webrtc.googlesource.com/src/+/'
+                  'WebRTC': ('https://webrtc.9oo91esource.qjz9zk/src/+/'
                              '1e19045eaa63d00a3b4017fd43c5b502c6ed73a2'),
               }
           },

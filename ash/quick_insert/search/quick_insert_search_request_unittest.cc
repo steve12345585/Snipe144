@@ -135,7 +135,7 @@ TEST_F(QuickInsertSearchRequestTest, ShowsResultsFromOmniboxSearch) {
                    ElementsAre(VariantWith<QuickInsertBrowsingHistoryResult>(
                        Field("url", &QuickInsertBrowsingHistoryResult::url,
                              Property("spec", &GURL::spec,
-                                      "https://www.google.com/search?q=cat")))),
+                                      "https://www.9oo91e.qjz9zk/search?q=cat")))),
                    /*has_more_results=*/false))
       .Times(AtLeast(1));
 
@@ -148,7 +148,7 @@ TEST_F(QuickInsertSearchRequestTest, ShowsResultsFromOmniboxSearch) {
   client().cros_search_callback().Run(
       AppListSearchResultType::kOmnibox,
       {QuickInsertBrowsingHistoryResult(
-          GURL("https://www.google.com/search?q=cat"), u"cat - Google Search",
+          GURL("https://www.9oo91e.qjz9zk/search?q=cat"), u"cat - Google Search",
           ui::ImageModel())});
 }
 
@@ -229,7 +229,7 @@ TEST_F(QuickInsertSearchRequestTest, DeduplicatesGoogleCorpGoLinks) {
                                  GURL("https://example.com/2"))),
                        VariantWith<QuickInsertBrowsingHistoryResult>(
                            Field("url", &QuickInsertBrowsingHistoryResult::url,
-                                 GURL("https://goto2.corp.google.com/link2"))),
+                                 GURL("https://goto2.corp.9oo91e.qjz9zk/link2"))),
                        VariantWith<QuickInsertBrowsingHistoryResult>(
                            Field("url", &QuickInsertBrowsingHistoryResult::url,
                                  GURL("https://example.com/3")))),
@@ -250,14 +250,14 @@ TEST_F(QuickInsertSearchRequestTest, DeduplicatesGoogleCorpGoLinks) {
           QuickInsertBrowsingHistoryResult(GURL("http://go/link"), u"", {}),
           QuickInsertBrowsingHistoryResult(GURL("https://example.com/2"), u"",
                                            {}),
-          QuickInsertBrowsingHistoryResult(GURL("https://goto.google.com/link"),
+          QuickInsertBrowsingHistoryResult(GURL("https://goto.9oo91e.qjz9zk/link"),
                                            u"", {}),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://goto2.corp.google.com/link2"), u"", {}),
+              GURL("https://goto2.corp.9oo91e.qjz9zk/link2"), u"", {}),
           QuickInsertBrowsingHistoryResult(GURL("https://example.com/3"), u"",
                                            {}),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://goto.corp.google.com/link2"), u"", {}),
+              GURL("https://goto.corp.9oo91e.qjz9zk/link2"), u"", {}),
       });
 }
 
@@ -311,7 +311,7 @@ TEST_F(QuickInsertSearchRequestTest,
   client().cros_search_callback().Run(
       AppListSearchResultType::kOmnibox,
       {QuickInsertBrowsingHistoryResult(
-          GURL("https://www.google.com/search?q=cat"), u"cat - Google Search",
+          GURL("https://www.9oo91e.qjz9zk/search?q=cat"), u"cat - Google Search",
           ui::ImageModel())});
 }
 
@@ -328,7 +328,7 @@ TEST_F(QuickInsertSearchRequestTest, RecordsOmniboxMetrics) {
   client().cros_search_callback().Run(
       AppListSearchResultType::kOmnibox,
       {QuickInsertBrowsingHistoryResult(
-          GURL("https://www.google.com/search?q=cat"), u"cat - Google Search",
+          GURL("https://www.9oo91e.qjz9zk/search?q=cat"), u"cat - Google Search",
           ui::ImageModel())});
 
   histogram.ExpectUniqueTimeSample(
@@ -451,7 +451,7 @@ TEST_F(
     client().cros_search_callback().Run(
         AppListSearchResultType::kOmnibox,
         {QuickInsertBrowsingHistoryResult(
-            GURL("https://www.google.com/search?q=cat"), u"cat - Google Search",
+            GURL("https://www.9oo91e.qjz9zk/search?q=cat"), u"cat - Google Search",
             ui::ImageModel())});
   }
 
@@ -626,7 +626,7 @@ TEST_F(QuickInsertSearchRequestTest,
     client().cros_search_callback().Run(
         AppListSearchResultType::kOmnibox,
         {QuickInsertBrowsingHistoryResult(
-            GURL("https://www.google.com/search?q=cat"), u"cat - Google Search",
+            GURL("https://www.9oo91e.qjz9zk/search?q=cat"), u"cat - Google Search",
             ui::ImageModel())});
   }
 
@@ -803,7 +803,7 @@ TEST_F(QuickInsertSearchRequestTest,
     client().cros_search_callback().Run(
         AppListSearchResultType::kOmnibox,
         {QuickInsertBrowsingHistoryResult(
-            GURL("https://www.google.com/search?q=cat"), u"cat - Google Search",
+            GURL("https://www.9oo91e.qjz9zk/search?q=cat"), u"cat - Google Search",
             ui::ImageModel())});
   }
 

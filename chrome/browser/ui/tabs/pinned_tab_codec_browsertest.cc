@@ -23,7 +23,7 @@ using PinnedTabCodecBrowserTest = InProcessBrowserTest;
 
 // Make sure nothing is restored when the browser has no pinned tabs.
 IN_PROC_BROWSER_TEST_F(PinnedTabCodecBrowserTest, NoPinnedTabs) {
-  GURL url1("https://www.google.com");
+  GURL url1("https://www.9oo91e.qjz9zk");
 
   ui_test_utils::NavigateToURLWithDisposition(
       browser(), url1, WindowOpenDisposition::NEW_FOREGROUND_TAB,
@@ -39,8 +39,8 @@ IN_PROC_BROWSER_TEST_F(PinnedTabCodecBrowserTest, NoPinnedTabs) {
 // Creates a browser with one pinned tab and one normal tab, does restore and
 // makes sure we get back another pinned tab.
 IN_PROC_BROWSER_TEST_F(PinnedTabCodecBrowserTest, PinnedAndNonPinned) {
-  GURL url1("https://www.google.com");
-  GURL url2("https://www.google.com/2");
+  GURL url1("https://www.9oo91e.qjz9zk");
+  GURL url2("https://www.9oo91e.qjz9zk/2");
   ui_test_utils::NavigateToURLWithDisposition(
       browser(), url1, WindowOpenDisposition::NEW_BACKGROUND_TAB,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP);
@@ -59,7 +59,7 @@ IN_PROC_BROWSER_TEST_F(PinnedTabCodecBrowserTest, PinnedAndNonPinned) {
   StartupTabs pinned_tabs =
       PinnedTabCodec::ReadPinnedTabs(browser()->profile());
   std::string result = PinnedTabTestUtils::TabsToString(pinned_tabs);
-  EXPECT_EQ("https://www.google.com/:pinned", result);
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/:pinned", result);
 
   // Update pinned tabs and restore back the old value directly.
   browser()->tab_strip_model()->SetTabPinned(1, true);
@@ -67,11 +67,11 @@ IN_PROC_BROWSER_TEST_F(PinnedTabCodecBrowserTest, PinnedAndNonPinned) {
   PinnedTabCodec::WritePinnedTabs(browser()->profile());
   result = PinnedTabTestUtils::TabsToString(
       PinnedTabCodec::ReadPinnedTabs(browser()->profile()));
-  EXPECT_EQ("https://www.google.com/:pinned https://www.google.com/2:pinned",
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/:pinned https://www.9oo91e.qjz9zk/2:pinned",
             result);
 
   PinnedTabCodec::WritePinnedTabs(browser()->profile(), pinned_tabs);
   result = PinnedTabTestUtils::TabsToString(
       PinnedTabCodec::ReadPinnedTabs(browser()->profile()));
-  EXPECT_EQ("https://www.google.com/:pinned", result);
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/:pinned", result);
 }

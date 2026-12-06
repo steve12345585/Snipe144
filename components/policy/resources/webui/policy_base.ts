@@ -91,7 +91,7 @@ export class Page {
       promotionRedirectButton?.addEventListener('click', () => {
         chrome.send('recordBannerRedirected');
         window.open(
-            'https://admin.google.com/ac/chrome/guides/?ref=browser&utm_source=chrome_policy_cec',
+            'https://admin.9oo91e.qjz9zk/ac/chrome/guides/?ref=browser&utm_source=chrome_policy_cec',
             '_blank',
         );
       });

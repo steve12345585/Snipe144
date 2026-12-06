@@ -73,7 +73,7 @@ goog.async.nextTick = function(callback, opt_context, opt_useSetImmediate) {
   // because that indicates that it has been replaced by goog.testing.MockClock
   // which we do want to support.
   // See
-  // http://connect.microsoft.com/IE/feedback/details/801823/setimmediate-and-messagechannel-are-broken-in-ie10
+  // http://connect.m1cr050ft.qjz9zk/IE/feedback/details/801823/setimmediate-and-messagechannel-are-broken-in-ie10
   //
   // Note we do allow callers to also request setImmediate if they are willing
   // to accept the possible tradeoffs of incorrectness in exchange for speed.

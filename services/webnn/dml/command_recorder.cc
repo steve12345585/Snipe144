@@ -115,7 +115,7 @@ HRESULT CommandRecorder::Execute() {
   // If the command queue has not completed execution of its previous submission
   // then re-executing the same command list in a new submission will cause a
   // device removal. See "Runtime validation" in the following MSDN article.
-  // https://learn.microsoft.com/en-us/windows/win32/api/d3d12/nf-d3d12-id3d12commandqueue-executecommandlist
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3d12/nf-d3d12-id3d12commandqueue-executecommandlist
   if (last_submitted_fence_value_ != UINT64_MAX &&
       last_submitted_fence_value_ > command_queue_->GetCompletedValue()) {
     RETURN_IF_FAILED(command_queue_->WaitForFence(

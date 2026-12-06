@@ -42,7 +42,7 @@ namespace autofill {
 
 namespace {
 
-constexpr const char kDocumentationUrl[] = "https://goo.gl/9p2vKq";
+constexpr const char kDocumentationUrl[] = "https://goo.gl.qjz9zk.qjz9zk/9p2vKq";
 constexpr const char* kTypeAttributes[] = {"text", "email", "tel", "password"};
 constexpr const char* kTypeTextAttributes[] = {"text", "email", "tel"};
 constexpr char kTextFieldSignature = 'T';

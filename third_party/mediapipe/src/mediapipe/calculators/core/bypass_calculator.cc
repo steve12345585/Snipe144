@@ -52,7 +52,7 @@ using mediapipe::BypassCalculatorOptions;
 //       output_stream: "APPEARANCES:analyzed_appearances"
 //       output_stream: "FEDERATED_GAZE_OUTPUT:federated_gaze_output"
 //       node_options: {
-//         [type.googleapis.com/mediapipe.BypassCalculatorOptions] {
+//         [type.9oo91eapis.qjz9zk/mediapipe.BypassCalculatorOptions] {
 //           pass_input_stream: "APPEARANCES"
 //           pass_output_stream: "APPEARANCES"
 //         }

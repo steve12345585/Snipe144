@@ -42,7 +42,7 @@ constexpr base::FeatureParam<int> kTimeoutMs{&commerce::kShoppingList,
                                              kTimeoutParam, kDefaultTimeoutMs};
 
 const char kDefaultServiceBaseUrl[] =
-    "https://memex-pa.googleapis.com/v1/shopping/subscriptions";
+    "https://memex-pa.9oo91eapis.qjz9zk/v1/shopping/subscriptions";
 const char kBaseUrlParam[] = "subscriptions_service_base_url";
 constexpr base::FeatureParam<std::string> kServiceBaseUrl{
     &commerce::kShoppingList, kBaseUrlParam, kDefaultServiceBaseUrl};

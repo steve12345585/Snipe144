@@ -271,7 +271,7 @@ struct DisplayData {
 // List of known ChromeOS display. Any new [diagonal size, resolution] entries
 // should also be added to the display list used for the ui.DisplayValidation
 // tast test.
-// https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform/tast-tests/src/go.chromium.org/tast-tests/cros/local/bundles/cros/ui/displayvalidation/utils.go
+// https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform/tast-tests/src/go.ch40m1um.qjz9zk/tast-tests/cros/local/bundles/cros/ui/displayvalidation/utils.go
 inline constexpr DisplayData lcd_display_configs[] = {
     // clang-format off
     // inch, resolution, DSF,        size in DP,  Bad range, size error

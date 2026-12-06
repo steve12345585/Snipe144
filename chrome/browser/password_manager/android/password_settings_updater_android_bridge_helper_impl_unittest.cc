@@ -25,7 +25,7 @@ using testing::StrictMock;
 using SyncingAccount =
     PasswordSettingsUpdaterAndroidDispatcherBridge::SyncingAccount;
 
-constexpr char kTestAccount[] = "test@gmail.com";
+constexpr char kTestAccount[] = "test@9ma1l.qjz9zk";
 
 class MockConsumer
     : public PasswordSettingsUpdaterAndroidReceiverBridge::Consumer {

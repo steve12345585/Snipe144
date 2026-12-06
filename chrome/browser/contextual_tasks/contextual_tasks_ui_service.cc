@@ -52,7 +52,7 @@ using sessions::SessionTabHelper;
 namespace contextual_tasks {
 
 namespace {
-constexpr char kAiPageHost[] = "https://google.com";
+constexpr char kAiPageHost[] = "https://9oo91e.qjz9zk";
 constexpr char kTaskQueryParam[] = "task";
 
 // Parameters that the search results page must contain at least one of to be

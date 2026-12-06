@@ -122,7 +122,7 @@ IN_PROC_BROWSER_TEST_F(MirrorResponseBrowserTest, Incognito) {
   ui_test_utils::BrowserCreatedObserver browser_created_observer;
 
   NavigateToURL(GetUrlWithManageAccountsHeader({{"action", "INCOGNITO"}}),
-                url::Origin::Create(GURL("https://google.com")));
+                url::Origin::Create(GURL("https://9oo91e.qjz9zk")));
 
   // Incognito window should have been displayed, the browser count goes up.
   EXPECT_GT(chrome::GetTotalBrowserCount(), browser_count);
@@ -163,7 +163,7 @@ IN_PROC_BROWSER_TEST_F(MirrorResponseBrowserTest,
   size_t browser_count = chrome::GetTotalBrowserCount();
 
   NavigateToURL(GetUrlWithManageAccountsHeader({{"action", "INCOGNITO"}}),
-                url::Origin::Create(GURL("https://storage.googleapis.com")));
+                url::Origin::Create(GURL("https://storage.9oo91eapis.qjz9zk")));
 
   // Incognito window should not have been displayed, the browser count
   // stays the same.
@@ -202,7 +202,7 @@ IN_PROC_BROWSER_TEST_F(MirrorResponseBrowserTest, BackgroundResponseIgnored) {
   size_t browser_count = chrome::GetTotalBrowserCount();
   GURL url = GetUrlWithManageAccountsHeader({{"action", "INCOGNITO"}});
   NavigateParams params(browser(), url, ui::PAGE_TRANSITION_FROM_API);
-  params.initiator_origin = url::Origin::Create(GURL("https://google.com"));
+  params.initiator_origin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
   // Use `NEW_BACKGROUND_TAB` to avoid activating `browser()`.
   params.disposition = WindowOpenDisposition::NEW_BACKGROUND_TAB;
   params.is_renderer_initiated = true;

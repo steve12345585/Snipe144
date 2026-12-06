@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Notifications histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -95,9 +95,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Actions" enum="NotificationActionType"
     expires_after="2026-05-10">
-  <owner>dewittj@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>cros-status-area-eng@google.com</owner>
+  <owner>dewittj@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>cros-status-area-eng@9oo91e.qjz9zk</owner>
   <summary>
     The actions taken on notifications, recorded every time they happen. This
     histogram will record every single event that happens separately.
@@ -106,8 +106,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.Build" enum="BooleanSuccess"
     expires_after="2024-01-14">
-  <owner>peter@chromium.org</owner>
-  <owner>knollr@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether we could successfully build a notification using Android's
     Notification Builder. If unsuccessful, we will silently drop the
@@ -118,8 +118,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Notifications.Android.CachedChannelsStatusOnFirstGetRuleIterator"
     enum="BooleanInitialized" expires_after="2024-12-31">
-  <owner>qinmin@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when the first GetRuleIterator() is called to retrieve notification
     channel content settings, whether cached channels are initialized. This is
@@ -130,8 +130,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.ImageMemorySizeInKB" units="KB"
     expires_after="2026-03-29">
-  <owner>peilinwang@google.com</owner>
-  <owner>clank-performance-team@google.com</owner>
+  <owner>peilinwang@9oo91e.qjz9zk</owner>
+  <owner>clank-performance-team@9oo91e.qjz9zk</owner>
   <summary>
     Record the memory size in KB of notification images. Recorded whenever we
     try to display a notification with an image on Android with API level
@@ -141,8 +141,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.IntentProcessedInParallel"
     units="intents" expires_after="2025-04-13">
-  <owner>peter@chromium.org</owner>
-  <owner>qinmin@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of notification that are processed in parallel. A sample
     is recorded when a new intent is received by TrampolineActivity and
@@ -153,8 +153,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Notifications.Android.IntentStartToFinishDuration.{NativeInitialized}"
     units="ms" expires_after="2025-04-13">
-  <owner>peter@chromium.org</owner>
-  <owner>qinmin@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records how long it takes from receiving a notification in the
     TrampolineActivity to finish processing the notification. A sample is
@@ -170,8 +170,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.IntentStartToNativeInitializedDuration"
     units="ms" expires_after="2025-04-13">
-  <owner>peter@chromium.org</owner>
-  <owner>qinmin@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records how long it takes from receiving a notification in the
     TrampolineActivity to finish initializing the native library. A sample is
@@ -182,8 +182,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.JobIsAlreadyPending{IntentAction}"
     enum="Boolean" expires_after="2025-06-22">
-  <owner>peter@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded before a call to JobScheduler.schedule() in response to a
     notification intent, and indicates whether there was a job already pending
@@ -198,8 +198,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.JobNativeStartupDuration{IntentAction}"
     units="ms" expires_after="2026-05-03">
-  <owner>peter@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <summary>
     Records how long native start-up took before dispatching a notification
     event to the NotificationPlatformBridge. For completeness, a sample is
@@ -216,8 +216,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.JobPendingReason{IntentAction}"
     enum="NotificationPendingJobReason" expires_after="2025-04-13">
-  <owner>peter@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <summary>
     After a call to JobScheduler.schedule() to handle a notification click,
     records whether the job ends up pending, and if so, the reason why. Recorded
@@ -232,8 +232,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.JobScheduleResult{IntentAction}"
     enum="BooleanSuccess" expires_after="2025-04-13">
-  <owner>peter@chromium.org</owner>
-  <owner>engey@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>engey@ch40m1um.qjz9zk</owner>
   <summary>
     Records wheher JobScheduler.schedule() succeeds when it is called to
     schedule a job with the JobScheduler to handle a notification click.
@@ -247,8 +247,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.JobStage{IntentAction}"
     enum="NotificationJobStage" expires_after="2026-05-10">
-  <owner>peter@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <summary>
     After a call to JobScheduler.schedule() to handle a notification click,
     records a sample into a specific bucket whenever the job reaches a specific
@@ -263,8 +263,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.JobStartDelay{IntentAction}" units="ms"
     expires_after="2025-06-22">
-  <owner>peter@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <summary>
     Records the delay between scheduling a job with the JobScheduler (with a
     desired latency of 0ms, in response to a notification click) and receiving
@@ -279,7 +279,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.NotificationEvent"
     enum="NotificationEvent" expires_after="2025-10-31">
-  <owner>qinmin@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records various events on calling Android NotificationManager. One record is
     emitted both before and after the call. This metric captures whether a call
@@ -290,7 +290,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Android.SitesChannel" enum="BooleanUsage"
     expires_after="2025-01-26">
-  <owner>peter@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when the Sites channel (which we hope to deprecate) is used as a
     fallback, when a site-specific notification channel is expected to exist but
@@ -303,7 +303,7 @@ chromium-metrics-reviews@google.com.
     enum="NotificationAppStatus" expires_after="never">
 <!-- expires-never: Indicates whether Chrome has notification permission. -->
 
-  <owner>peter@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether notifications are enabled for Chrome, as the Android app,
     for each Web Notification that is being shown to the user.
@@ -312,8 +312,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Blocker.ScreenCapture.ClosedCount"
     units="notifications" expires_after="2023-11-12">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The number of muted notifications that got closed programmatically (e.g. by
     the developer via JS) during a screen capture session before they were shown
@@ -328,8 +328,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Blocker.ScreenCapture.MutedCount"
     units="notifications" expires_after="2023-09-10">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The number of notifications that got muted during a screen capture session
     instead of being shown to the user. This number might be higher than the
@@ -349,8 +349,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Blocker.ScreenCapture.ReplacedCount"
     units="notifications" expires_after="2023-09-10">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The number of muted notifications that got replaced during a screen capture
     session. The user will only see the final state of the notification without
@@ -365,8 +365,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Blocker.ScreenCapture.RevealDuration" units="ms"
     expires_after="2023-07-09">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time from the start of a screen capture session until the user
     decided to reveal notification content again. Only logged if and when the
@@ -384,8 +384,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Blocker.ScreenCapture.SessionDuration"
     units="ms" expires_after="2023-11-12">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the length of a screen capture session. Notifications will be muted
     initially but the user may reveal them during a session. This metric will be
@@ -403,8 +403,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Blocker.ScreenCapture.SnoozedCount"
     units="notifications" expires_after="2023-07-09">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The number of snoozed notifications that got prevented from showing up on
     screen during a screen capture session. This means that the user clicked on
@@ -424,8 +424,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Chime.Android.Events" enum="ChimeEvent"
     expires_after="never">
-  <owner>dtrainor@chromium.org</owner>
-  <owner>nyquist@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>nyquist@ch40m1um.qjz9zk</owner>
 <!-- expires-never: Monitors Chime notification stability. -->
 
   <summary>
@@ -437,8 +437,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Chime.Android.Registration"
     enum="BooleanSuccess" expires_after="never">
-  <owner>dtrainor@chromium.org</owner>
-  <owner>nyquist@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>nyquist@ch40m1um.qjz9zk</owner>
 <!-- expires-never: Monitors Chime notification stability. -->
 
   <summary>
@@ -450,8 +450,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Cros.Actions.{NotificationAction}"
     enum="NotificationTypeDetailed" expires_after="2026-05-10">
-  <owner>newcomer@chromium.org</owner>
-  <owner>cros-status-area-eng@google.com</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>cros-status-area-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the notification type when a notification interaction occurs:
     {NotificationAction}. ChromeOS only.
@@ -462,8 +462,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Notifications.Cros.Actions.{NotificationAction}.GroupedByCatalog"
     enum="NotificationCatalogName" expires_after="2026-07-14">
-  <owner>newcomer@chromium.org</owner>
-  <owner>cros-status-area-eng@google.com</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>cros-status-area-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the notification catalog name when a notification interaction
     occurs: {NotificationAction}. ChromeOS only. Note that this histogram is
@@ -474,8 +474,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.DeleteAllForOriginsResult"
     enum="NotificationDatabaseStatus" expires_after="M98">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of deleting all notification data for given
     origins. This happens when notification permissions are revoked for a site.
@@ -484,8 +484,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.DeleteBeforeWriteResult"
     enum="NotificationDatabaseStatus" expires_after="2024-01-07">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of deleting notification data from the Web
     Notification database that share their tag (replacement identifier) with a
@@ -498,8 +498,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.DeleteResult"
     enum="NotificationDatabaseStatus" expires_after="2024-01-07">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of deleting notification data from the Web
     Notification database.
@@ -511,8 +511,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.DestroyResult"
     enum="NotificationDatabaseStatus" expires_after="2024-01-07">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of destroying the Web Notification database
     altogether.
@@ -524,8 +524,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.ExpiredNotificationCount"
     units="notifications" expires_after="2023-10-22">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of expired notifications that were stored in the database
     and therefore got removed and closed on the system. Logged once at startup
@@ -536,8 +536,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.OldestNotificationTimeInMinutes"
     units="minutes" expires_after="2022-04-17">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the age of the oldest notification for an origin. Logged after
     handling a push event for that origin.
@@ -546,8 +546,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.OpenAfterCorruptionResult"
     enum="NotificationDatabaseStatus" expires_after="2024-01-07">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of opening the Web Notification database
     after it has been destroyed in response to data corruption.
@@ -561,8 +561,8 @@ chromium-metrics-reviews@google.com.
     enum="NotificationDatabaseStatus" expires_after="never">
 <!-- expires-never: core storage metric; consumed in separate dashboard (go/chrome-storage-dashboard) -->
 
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of opening the Web Notification database.
 
@@ -574,8 +574,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.ReadForServiceWorkerResult"
     enum="NotificationDatabaseStatus" expires_after="2024-01-07">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of reading data of all notifications
     associated with a Service Worker from the Web Notification database.
@@ -587,8 +587,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.ReadResult"
     enum="NotificationDatabaseStatus" expires_after="2023-06-18">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of reading data of a single notification
     from the Web Notification database.
@@ -597,8 +597,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.WriteNotificationMetadataReadResult"
     enum="NotificationDatabaseStatus" expires_after="2026-04-22">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the response status after trying to find the existing
     NotificationDatabase entry that corresponds to the one we should update with
@@ -609,8 +609,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.WriteNotificationMetadataUpdateResult"
     enum="NotificationDatabaseStatus" expires_after="2026-04-22">
-  <owner>skrakowi@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>skrakowi@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the response status after trying to update an existing
     NotificationDatabase entry with notification content detection metadata.
@@ -621,8 +621,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Database.WriteResult"
     enum="NotificationDatabaseStatus" expires_after="2023-04-16">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result status codes of writing data for a notification to the
     Web Notification database.
@@ -631,8 +631,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Engagement.{Type}.Volume{Volume}"
     units="site-engagement-score*2" expires_after="2026-04-05">
-  <owner>antoniosartori@chromium.org</owner>
-  <owner>feuunk@chromium.org</owner>
+  <owner>antoniosartori@ch40m1um.qjz9zk</owner>
+  <owner>feuunk@ch40m1um.qjz9zk</owner>
   <summary>
     Records site engagement of sites when notifications are shown or clicked. A
     metric is recorded for every displayed notification, clicked notification,
@@ -660,8 +660,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.LoadProfileResult" enum="BooleanSuccess"
     expires_after="2022-04-17">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the result of loading the profile when forwarding a notification
     event. Logged on each notification action (click, close, settings, disable)
@@ -672,8 +672,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.macOS.AppShimProcess.UptimeOnDisconnect"
     units="ms" expires_after="2026-03-01">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The uptime of the notification service in an app shim (PWA) process. Logged
     when the connection to the service in an app shim process is lost, either on
@@ -684,8 +684,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Notifications.macOS.AppShimProcess.UptimeOnUnexpectedDisconnect"
     units="ms" expires_after="2026-03-01">
-  <owner>mek@chromium.org</owner>
-  <owner>pwa-team@google.com</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>pwa-team@9oo91e.qjz9zk</owner>
   <summary>
     The uptime of the notification service in an app shim (PWA) process before
     it got killed unexpectedly (for example crashed). Logged when the connection
@@ -696,8 +696,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.macOS.ServiceProcessKilled" units="ms"
     expires_after="2024-08-07">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The uptime of the macOS notification service process to display alerts
     before it got killed unexpectedly. Logged when the service process dies.
@@ -709,8 +709,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.macOS.ServiceProcessRuntime" units="ms"
     expires_after="2024-08-14">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The uptime of the macOS notification service process to display alerts.
     Logged when we close the connection to the service process either on purpose
@@ -723,8 +723,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.NonPersistentNotificationThirdPartyCount"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>awillia@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of non-persistent notifications that are displayed from a
     third-party context. Logged from
@@ -735,8 +735,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.NotificationHelper.ComServerModuleStatus"
     enum="NotificationHelperComServerModuleStatus" expires_after="2025-01-05">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The execute status of a ComServerModule class instance. Logged whenever a
     notification_helper process is launched by Windows. Note: Not logged after
@@ -748,8 +748,8 @@ chromium-metrics-reviews@google.com.
     name="Notifications.NotificationHelper.NotificationActivatorPrimaryStatus"
     enum="NotificationHelperNotificationActivatorPrimaryStatus"
     expires_after="2026-05-24">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The primary execute status of NotificationActivator::Activate. Logged
     whenever a notification_helper process is launched by Windows. Note: Not
@@ -762,8 +762,8 @@ chromium-metrics-reviews@google.com.
     name="Notifications.NotificationHelper.NotificationActivatorSecondaryStatus"
     enum="NotificationHelperNotificationActivatorSecondaryStatus"
     expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The secondary execute status of NotificationActivator::Activate. Logged
     whenever a notification_helper process is launched by Windows. Note: Not
@@ -774,8 +774,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.NotificationHelper.ServerRuntime" units="ms"
     expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The runtime of the notification_helper server process. This process is
     created when a notification is activated from the Windows Action Center.
@@ -789,9 +789,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.NotifierType" enum="NotifierType"
     expires_after="2024-01-14">
-  <owner>tbarzic@chromium.org</owner>
-  <owner>tengs@chromium.org</owner>
-  <owner>gzadina@google.com</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
+  <owner>tengs@ch40m1um.qjz9zk</owner>
+  <owner>gzadina@9oo91e.qjz9zk</owner>
   <summary>
     The number of times a notification was added for the various types of
     sources.
@@ -800,8 +800,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Permissions.RevokeDeleteCount" units="units"
     expires_after="2022-08-28">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The number of notifications that got deleted from the NotificationDatabase
     after the notification permissions got revoked.
@@ -811,8 +811,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Notifications.Permissions.UNNotification.{Style}.PermissionRequest"
     enum="UNNotificationPermissionRequestResult" expires_after="2026-03-01">
-  <owner>mek@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The permission request result for sending out UNNotifications through the
     MacNotificationServiceUN. This is recorded when instantiating the service
@@ -825,8 +825,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Notifications.Permissions.UNNotification.{Style}.PermissionStatus"
     enum="UNNotificationPermissionStatus" expires_after="2026-03-01">
-  <owner>mek@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The permission status for sending out UNNotifications through the
     MacNotificationServiceUN. This is recorded when instantiating the service
@@ -838,8 +838,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Permissions.UNNotification.{Style}.Style"
     enum="UNNotificationStyle" expires_after="2026-03-01">
-  <owner>mek@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>mek@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The style of notifications being used for sending out UNNotifications
     through the MacNotificationServiceUN. This is recorded when instantiating
@@ -852,9 +852,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.PerNotificationActions"
     enum="NotificationActionType" expires_after="2026-03-15">
-  <owner>dewittj@chromium.org</owner>
-  <owner>newcomer@chromium.org</owner>
-  <owner>cros-status-area-eng@google.com</owner>
+  <owner>dewittj@ch40m1um.qjz9zk</owner>
+  <owner>newcomer@ch40m1um.qjz9zk</owner>
+  <owner>cros-status-area-eng@9oo91e.qjz9zk</owner>
   <summary>
     The actions taken on notifications, recorded once per notification, when it
     is closed. This differs from the Notifications.Actions histogram in that
@@ -865,7 +865,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.PersistentNotificationActionCount"
     units="buttons" expires_after="2026-03-22">
-  <owner>peter@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The number of action buttons the developer provided for a persistent Web
     Notification. Logged whenever showNotification is called.
@@ -874,8 +874,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.PersistentNotificationDisplayResult"
     enum="PersistentNotificationDisplayResult" expires_after="2026-04-26">
-  <owner>knollr@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The result of the promise returned by showNotification, indicating whether
     the notification could be shown successfully. Logged whenever
@@ -888,8 +888,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.PersistentNotificationThirdPartyCount"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>awillia@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of persistent notifications that are displayed from a
     third-party context. Logged from
@@ -900,7 +900,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.PersistentWebNotificationClickResult"
     enum="PlatformNotificationStatus" expires_after="2023-04-23">
-  <owner>peter@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <owner>deepak.m1@samsung.com</owner>
   <summary>
     Recorded delivery status for persistent notification clicks to a Service
@@ -910,8 +910,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.PersistentWebNotificationCloseResult"
     enum="PlatformNotificationStatus" expires_after="2022-09-11">
-  <owner>peter@chromium.org</owner>
-  <owner>knollr@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
   <summary>
     Records delivery status for persistent notification close events sent to a
     Service Worker when the event has been handled.
@@ -920,8 +920,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Scheduler.BackgroundTask.NotificationShown"
     units="notifications" expires_after="2023-06-04">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>nyquist@chromium.org</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>nyquist@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of notifications shown in each background task run.
   </summary>
@@ -931,8 +931,8 @@ chromium-metrics-reviews@google.com.
     name="Notifications.Scheduler.NotificationLifeCycleEvent{NotificationSchedulerClientType}"
     enum="NotificationSchedulerNotificationLifeCycleEvent"
     expires_after="2026-03-05">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>nyquist@chromium.org</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>nyquist@ch40m1um.qjz9zk</owner>
   <summary>
     Records life cycle events for a scheduled notification, when notification is
     scheduled, shown or encountering any error.
@@ -957,8 +957,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Notifications.Scheduler.Tips.FeatureTypeAction{NotificationTipsFeatureType}"
     enum="NotificationSchedulerUserActionType" expires_after="2026-03-05">
-  <owner>wylieb@google.com</owner>
-  <owner>bjfong@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>bjfong@9oo91e.qjz9zk</owner>
   <summary>
     Records user actions for a shown tips notification, when the notification is
     clicked through the body or button, or dismissed. This is for Android only.
@@ -975,8 +975,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Scheduler.Tips.FeatureTypeShown"
     enum="TipsNotificationsFeatureType" expires_after="2026-03-05">
-  <owner>wylieb@google.com</owner>
-  <owner>bjfong@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>bjfong@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of shown tips notifications broken down by feature type,
     recorded just before the notification is expected to be shown. This is for
@@ -987,8 +987,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Notifications.Tips.FeatureTipPromo.EventType{NotificationTipsFeatureType}"
     enum="NotificationSchedulerUserActionType" expires_after="2026-03-05">
-  <owner>wylieb@google.com</owner>
-  <owner>bjfong@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>bjfong@9oo91e.qjz9zk</owner>
   <summary>
     Records user actions for a shown feature tip promo, when the promo is shown,
     interacted with through dismissal, accepted on both the main and detail
@@ -1006,8 +1006,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Tips.OptInPromo.EventType"
     enum="TipsNotificationsOptInPromoEventType" expires_after="2026-03-05">
-  <owner>wylieb@google.com</owner>
-  <owner>bjfong@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>bjfong@9oo91e.qjz9zk</owner>
   <summary>
     Records the event type for user actions on the Tips Opt In Promo. This is
     recorded on show, on promo acceptance, and on promo ignore. Ignoring the
@@ -1020,9 +1020,9 @@ chromium-metrics-reviews@google.com.
     enum="BooleanSystemNotifications" expires_after="never">
 <!-- expires-never: core to the notification user experience. -->
 
-  <owner>peter@chromium.org</owner>
-  <owner>knollr@chromium.org</owner>
-  <owner>thomasanderson@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
+  <owner>thomasanderson@ch40m1um.qjz9zk</owner>
   <summary>
     Indicates if Chrome is using system notifications or the Chrome notification
     center. Logged on each start up.
@@ -1031,8 +1031,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.WebPlatformV2.{Action}.TimeToActivity"
     units="ms" expires_after="M112">
-  <owner>peconn@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the delay between the user clicking on the {Action} of a web
     platform notification, and an Activity being launched. Only records if the
@@ -1046,8 +1046,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.WebPlatformV2.{Action}.TimeToClose" units="ms"
     expires_after="M112">
-  <owner>peconn@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>peconn@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the delay between the user clicking on the {Action} of a web
     platform notification, and the notification being closed. Only records if
@@ -1061,8 +1061,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.ActivationStatus"
     enum="WindowsNotificationActivationStatus" expires_after="2026-04-05">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of Activation requests in NotificationPlatformBridgeWin (Windows
     only). Logged whenever an activation from a notification occurs. Note: Not
@@ -1072,8 +1072,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.CloseStatus"
     enum="WindowsNotificationCloseStatus" expires_after="2025-03-09">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of Close requests in NotificationPlatformBridgeWin (Windows
     only). Logged whenever a notification is closed. Note: Not logged after M98
@@ -1084,8 +1084,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.CreateToastManagerErrorCode"
     enum="Hresult" expires_after="2025-03-09">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The HRESULT returned by the Windows Action Center, when trying to create a
     toast manager fails. This provides a more detailed error in the cases the
@@ -1097,8 +1097,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.DisplayFailure" enum="Hresult"
     expires_after="2025-05-11">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The HRESULT returned by the Windows Action Center, when showing a
     notification fails. Note: Not logged at the beginning of Sept 2023
@@ -1107,8 +1107,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.DisplayStatus"
     enum="WindowsNotificationDisplayStatus" expires_after="2025-03-09">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of Display requests in NotificationPlatformBridgeWin (Windows
     only). Logged whenever a notification is displayed. For a more detailed
@@ -1122,8 +1122,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Notifications.Windows.GetDisplayedLaunchIdStatus"
     enum="WindowsNotificationGetDisplayedLaunchIdStatus"
     expires_after="2025-05-11">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of decoding launch ids while processing a GetDisplayed requests
     in NotificationPlatformBridgeWin (Windows only). Logged whenever a request
@@ -1134,8 +1134,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.GetDisplayedStatus"
     enum="WindowsNotificationGetDisplayedStatus" expires_after="2025-01-05">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of GetDisplayedStatus requests in NotificationPlatformBridgeWin
     (Windows only). Logged whenever a request to retrieve all displayed
@@ -1147,8 +1147,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Notifications.Windows.GetNotificationLaunchIdStatus"
     enum="WindowsNotificationGetNotificationLaunchIdStatus"
     expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of GetNotificationLaunchId requests in
     NotificationPlatformBridgeWin (Windows only). Logged whenever a request to
@@ -1160,8 +1160,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.GetSettingPolicy"
     enum="WindowsNotificationGetSettingPolicy" expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The policy value provided by get_Setting in NotificationPlatformBridgeWin
     (Windows only). Logged whenever a request to show a notification comes in.
@@ -1172,8 +1172,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.GetSettingPolicyStartup"
     enum="WindowsNotificationGetSettingPolicy" expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The policy value provided by get_Setting in NotificationPlatformBridgeWin
     (Windows only). Logged only once at startup on a task runner. Note: Not
@@ -1183,8 +1183,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.GetSettingStatus"
     enum="WindowsNotificationGetSettingStatus" expires_after="2025-01-05">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The return value of get_Setting calls in NotificationPlatformBridgeWin
     (Windows only). Logged whenever a request to show a notification comes in.
@@ -1194,8 +1194,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.GetSettingStatusStartup"
     enum="WindowsNotificationGetSettingStatus" expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The return value of get_Setting calls in NotificationPlatformBridgeWin
     (Windows only). Logged only once at startup on a task runner. Note: Not
@@ -1205,8 +1205,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.HandleEventStatus"
     enum="WindowsNotificationHandleEventStatus" expires_after="2025-01-05">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of HandleEvent requests in NotificationPlatformBridgeWin (Windows
     only). Logged whenever a notification event is being handled. Note: Not
@@ -1217,8 +1217,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.HistoryStatus"
     enum="WindowsNotificationHistoryStatus" expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of History requests in NotificationPlatformBridgeWin (Windows
     only). Logged whenever history is requested for notifications. Note: Not
@@ -1229,8 +1229,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.LaunchIdDecodeStatus"
     enum="WindowsNotificationLaunchIdDecodeStatus" expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Used to indicate the status of decoding an input launch id string (Windows
     only). Logged whenever a notification event is being handled. Note: Not
@@ -1241,8 +1241,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.OnFailedStatus"
     enum="WindowsNotificationOnFailedStatus" expires_after="2025-01-05">
-  <owner>chengx@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>chengx@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of OnFailed requests in NotificationPlatformBridgeWin (Windows
     only). Logged whenever a failed event is handled. Note: Not logged after M98
@@ -1253,8 +1253,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Notifications.Windows.SetReadyCallbackStatus2"
     enum="WindowsNotificationSetReadyCallbackStatus2"
     expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The status of SetReadyCallback requests in NotificationPlatformBridgeWin
     (Windows only). Logged once at startup. Note: Not logged after M98 until end
@@ -1264,8 +1264,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Notifications.Windows.ShowFailedErrorCode" enum="Hresult"
     expires_after="2025-01-05">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The HRESULT returned by the Windows Action Center, when trying to create a
     toast manager fails. This provides a more detailed error in the cases the
@@ -1278,8 +1278,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Notifications.Windows.StartMenuShortcutStatus"
     enum="WindowsNotificationStartMenuShortcutStatus"
     expires_after="2024-09-01">
-  <owner>finnur@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>finnur@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Used to indicate the status of start menu shortcut (Windows only). Logged
     whenever a notification display attempt is made. Note: Not logged after M98

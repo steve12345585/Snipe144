@@ -29,7 +29,7 @@ namespace {
 
 using quick_answers::prefs::ConsentStatus;
 
-constexpr char kTestUser[] = "user@gmail.com";
+constexpr char kTestUser[] = "user@9ma1l.qjz9zk";
 
 }  // namespace
 

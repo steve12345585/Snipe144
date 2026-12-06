@@ -32,13 +32,13 @@ class AudioParameters;
 
 // Encodes PCM audio samples into AAC samples with ADTS headers on Win8+ and raw
 // AAC frames on Win7 using the Media Foundation AAC encoder.
-// https://docs.microsoft.com/en-us/windows/win32/medfound/aac-encoder
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/aac-encoder
 //
 // The encoder is a synchronous MF Transform, but this class operates
 // asynchronously.
-// https://docs.microsoft.com/en-us/windows/win32/medfound/media-foundation-transforms
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/media-foundation-transforms
 // It generally follows the basic MFT processing model.
-// https://docs.microsoft.com/en-us/windows/win32/medfound/basic-mft-processing-model
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/basic-mft-processing-model
 //
 // This class must be run on a COM initialized thread. The GPU process
 // initializes its main thread as COM MTA, and subsequently all child threads

@@ -19,7 +19,7 @@ std::unique_ptr<message_center::Notification> CreateSimpleNotification(
     const GURL& origin_url,
     bool has_inline_reply) {
   message_center::NotifierId notifier_id;
-  notifier_id.profile_id = "abc@gmail.com";
+  notifier_id.profile_id = "abc@9ma1l.qjz9zk";
   notifier_id.type = message_center::NotifierType::WEB_PAGE;
   notifier_id.url = origin_url;
 

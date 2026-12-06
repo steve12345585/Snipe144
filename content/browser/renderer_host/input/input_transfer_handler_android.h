@@ -164,7 +164,7 @@ class CONTENT_EXPORT InputTransferHandlerAndroid {
   raw_ptr<InputTransferHandlerAndroidClient> client_ = nullptr;
   // Stores the down time of first down event of the most recent touch sequence
   // transferred to VizCompositor. See
-  // (https://developer.android.com/reference/android/view/MotionEvent#getDownTime())
+  // (https://developer.8n6r01d.qjz9zk/reference/android/view/MotionEvent#getDownTime())
   base::TimeTicks cached_transferred_sequence_down_time_ms_;
   // When a touch sequence is successfully transferred to Viz then current time
   // is written into `last_successful_transfer_time_`.

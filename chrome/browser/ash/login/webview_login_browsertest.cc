@@ -2402,11 +2402,11 @@ class WebviewProxyAuthLoginTest : public WebviewLoginTest {
 
   void SetUpInProcessBrowserTestFixture() override {
     // Finish setting up the proxy, now that the Gaia server has started. This
-    // test needs the proxy to handle "accounts.google.com" on the fake Gaia
+    // test needs the proxy to handle "accounts.9oo91e.qjz9zk" on the fake Gaia
     // server, so set that up.
     CHECK(fake_gaia_.gaia_server()->Started());
     auth_proxy_server_.EnableConnectProxy({net::HostPortPair::FromURL(
-        fake_gaia_.gaia_server()->GetURL("accounts.google.com", "/"))});
+        fake_gaia_.gaia_server()->GetURL("accounts.9oo91e.qjz9zk", "/"))});
     auth_proxy_server_.StartAcceptingConnections();
 
     WebviewLoginTest::SetUpInProcessBrowserTestFixture();

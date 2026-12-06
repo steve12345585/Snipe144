@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: kenton@google.com (Kenton Varda)
+// Author: kenton@9oo91e.qjz9zk (Kenton Varda)
 // emulates google3/file/base/file.h
 
 #ifndef GOOGLE_PROTOBUF_TESTING_FILE_H__

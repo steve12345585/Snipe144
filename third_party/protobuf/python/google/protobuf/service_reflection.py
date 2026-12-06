@@ -3,7 +3,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Contains metaclasses used to create protocol service and service stub
 classes from ServiceDescriptor objects at runtime.
@@ -13,7 +13,7 @@ inject all useful functionality into the classes output by the protocol
 compiler at compile-time.
 """
 
-__author__ = 'petar@google.com (Petar Petrov)'
+__author__ = 'petar@9oo91e.qjz9zk (Petar Petrov)'
 
 
 class GeneratedServiceType(type):

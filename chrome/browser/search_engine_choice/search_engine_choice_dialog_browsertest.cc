@@ -655,7 +655,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineChoiceDialogBrowserTest,
   chrome::AddTabAt(app_browser, GURL(), -1, true);
   EXPECT_TRUE(app_browser->is_type_app());
 
-  GURL url = GURL("https://www.google.com/");
+  GURL url = GURL("https://www.9oo91e.qjz9zk/");
   content::TestNavigationObserver observer(url);
   observer.StartWatchingNewWebContents();
 

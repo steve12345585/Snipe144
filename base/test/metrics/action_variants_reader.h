@@ -15,7 +15,7 @@ namespace base::test {
 // Variant name is substituted in the action name in place of the {token}.
 // Each variant has a summary
 // <action name="Bookmarks.Opened{Bookmarks_Opened_Type}">
-//   <owner>chrome-collections@google.com</owner>
+//   <owner>chrome-collections@9oo91e.qjz9zk</owner>
 //   <description>""</description>
 //   <token key="Bookmarks_Opened_Type">
 //     <variant name="" summary="aggregated"/>

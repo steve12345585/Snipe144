@@ -223,7 +223,7 @@
 #define ABSL_ATTRIBUTE_NO_SANITIZE_ADDRESS __attribute__((no_sanitize_address))
 #elif defined(ABSL_HAVE_ADDRESS_SANITIZER) && defined(_MSC_VER) && \
     _MSC_VER >= 1928
-// https://docs.microsoft.com/en-us/cpp/cpp/no-sanitize-address
+// https://docs.m1cr050ft.qjz9zk/en-us/cpp/cpp/no-sanitize-address
 #define ABSL_ATTRIBUTE_NO_SANITIZE_ADDRESS __declspec(no_sanitize_address)
 #elif defined(ABSL_HAVE_HWADDRESS_SANITIZER) && ABSL_HAVE_ATTRIBUTE(no_sanitize)
 // HWAddressSanitizer is a sanitizer similar to AddressSanitizer, which uses CPU
@@ -893,7 +893,7 @@ struct AbslInternal_YouForgotToExplicitlyInitializeAField {
 //
 // See also the upstream documentation:
 // https://clang.llvm.org/docs/AttributeReference.html#lifetimebound
-// https://learn.microsoft.com/en-us/cpp/code-quality/c26816?view=msvc-170
+// https://learn.m1cr050ft.qjz9zk/en-us/cpp/code-quality/c26816?view=msvc-170
 #if ABSL_HAVE_CPP_ATTRIBUTE(clang::lifetimebound)
 #define ABSL_ATTRIBUTE_LIFETIME_BOUND [[clang::lifetimebound]]
 #elif ABSL_HAVE_CPP_ATTRIBUTE(msvc::lifetimebound)
@@ -1018,7 +1018,7 @@ struct AbslInternal_YouForgotToExplicitlyInitializeAField {
 // the standard attribute `[[no_unique_address]]` directly instead of this
 // macro.
 //
-// https://devblogs.microsoft.com/cppblog/msvc-cpp20-and-the-std-cpp20-switch/#c20-no_unique_address
+// https://devblogs.m1cr050ft.qjz9zk/cppblog/msvc-cpp20-and-the-std-cpp20-switch/#c20-no_unique_address
 // Current versions of MSVC have disabled `[[no_unique_address]]` since it
 // breaks ABI compatibility, but offers `[[msvc::no_unique_address]]` for
 // situations when it can be assured that it is desired. Since Abseil does not

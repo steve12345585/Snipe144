@@ -180,7 +180,7 @@ class VIZ_SERVICE_EXPORT OverlayCandidate {
   // sometimes called pillarboxing. However here letterboxing is also used in a
   // general sense, to mean scaling a video image to fit any given display area.
   // Check out more information from
-  // https://learn.microsoft.com/en-us/windows/win32/medfound/picture-aspect-ratio#letterboxing.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/picture-aspect-ratio#letterboxing.
   // Two conditions to make possible_video_fullscreen_letterboxing be true:
   // 1. Current page is in full screen mode which is decided by
   // AggregatedFrame::page_fullscreen_mode.

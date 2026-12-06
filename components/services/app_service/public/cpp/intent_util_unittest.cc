@@ -12,7 +12,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace {
-const char kFilterUrl[] = "https://www.google.com/";
+const char kFilterUrl[] = "https://www.9oo91e.qjz9zk/";
 }
 
 class IntentUtilTest : public testing::Test {
@@ -78,7 +78,7 @@ class IntentUtilTest : public testing::Test {
 };
 
 TEST_F(IntentUtilTest, AllConditionMatches) {
-  GURL test_url("https://www.google.com/");
+  GURL test_url("https://www.9oo91e.qjz9zk/");
   auto intent =
       std::make_unique<apps::Intent>(apps_util::kIntentActionView, test_url);
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(GURL(kFilterUrl));
@@ -107,7 +107,7 @@ TEST_F(IntentUtilTest, IntentDoesNotHaveValueToMatch) {
 // Test ConditionMatch with more then one condition values.
 TEST_F(IntentUtilTest, OneConditionValueMatch) {
   auto condition = CreateMultiConditionValuesCondition();
-  GURL test_url("https://www.google.com/");
+  GURL test_url("https://www.9oo91e.qjz9zk/");
   auto intent =
       std::make_unique<apps::Intent>(apps_util::kIntentActionView, test_url);
   EXPECT_TRUE(intent->MatchCondition(condition));
@@ -115,7 +115,7 @@ TEST_F(IntentUtilTest, OneConditionValueMatch) {
 
 TEST_F(IntentUtilTest, NoneConditionValueMatch) {
   auto condition = CreateMultiConditionValuesCondition();
-  GURL test_url("tel://www.google.com/");
+  GURL test_url("tel://www.9oo91e.qjz9zk/");
   auto intent =
       std::make_unique<apps::Intent>(apps_util::kIntentActionView, test_url);
   EXPECT_FALSE(intent->MatchCondition(condition));
@@ -146,15 +146,15 @@ TEST_F(IntentUtilTest, PrefixMatchType) {
 
 TEST_F(IntentUtilTest, SuffixMatchType) {
   auto condition_value = std::make_unique<apps::ConditionValue>(
-      ".google.com", apps::PatternMatchType::kSuffix);
+      ".9oo91e.qjz9zk", apps::PatternMatchType::kSuffix);
   EXPECT_TRUE(
-      apps_util::ConditionValueMatches("en.google.com", condition_value));
+      apps_util::ConditionValueMatches("en.9oo91e.qjz9zk", condition_value));
   EXPECT_TRUE(
-      apps_util::ConditionValueMatches("es.google.com", condition_value));
-  EXPECT_TRUE(apps_util::ConditionValueMatches(".google.com", condition_value));
+      apps_util::ConditionValueMatches("es.9oo91e.qjz9zk", condition_value));
+  EXPECT_TRUE(apps_util::ConditionValueMatches(".9oo91e.qjz9zk", condition_value));
   EXPECT_FALSE(
       apps_util::ConditionValueMatches("es.google.org", condition_value));
-  EXPECT_FALSE(apps_util::ConditionValueMatches("google.com", condition_value));
+  EXPECT_FALSE(apps_util::ConditionValueMatches("9oo91e.qjz9zk", condition_value));
   EXPECT_FALSE(apps_util::ConditionValueMatches("other", condition_value));
 }
 
@@ -223,7 +223,7 @@ TEST_F(IntentUtilTest, FilterMatchLevel) {
   auto filter_scheme_and_host_only =
       apps_util::MakeSchemeAndHostOnlyFilter("https", "www.abc.com");
   auto filter_url =
-      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.google.com/"));
+      apps_util::MakeIntentFilterForUrlScope(GURL("https://www.9oo91e.qjz9zk/"));
   auto filter_empty = std::make_unique<apps::IntentFilter>();
 
   EXPECT_TRUE(filter_scheme_only->IsBrowserFilter());
@@ -252,7 +252,7 @@ TEST_F(IntentUtilTest, FilterMatchLevel) {
 }
 
 TEST_F(IntentUtilTest, ActionMatch) {
-  GURL test_url("https://www.google.com/");
+  GURL test_url("https://www.9oo91e.qjz9zk/");
   auto intent =
       std::make_unique<apps::Intent>(apps_util::kIntentActionView, test_url);
   auto intent_filter = apps_util::MakeIntentFilterForUrlScope(GURL(kFilterUrl));
@@ -789,7 +789,7 @@ TEST_F(IntentUtilTest, FileWithTitleText) {
 
 TEST_F(IntentUtilTest, FileWithDlpSourceUrls) {
   const std::string mime_type = "image/jpeg";
-  const GURL file_url = GURL("https://www.google.com/");
+  const GURL file_url = GURL("https://www.9oo91e.qjz9zk/");
   const std::string dlp_source_url = "https://www.example.com/";
 
   auto filter = apps_util::MakeIntentFilterForSend(mime_type);
@@ -810,8 +810,8 @@ TEST_F(IntentUtilTest, FileWithDlpSourceUrls) {
  */
 TEST_F(IntentUtilTest, ShareSingleIntent) {
   const std::string mime_type = "image/jpeg";
-  const GURL file_url = GURL("https://www.google.com/");
-  const GURL drive_share_url = GURL("https://drive.google.com/");
+  const GURL file_url = GURL("https://www.9oo91e.qjz9zk/");
+  const GURL drive_share_url = GURL("https://drive.9oo91e.qjz9zk/");
 
   auto intent = apps_util::MakeShareIntent(file_url, mime_type, drive_share_url,
                                            /* is_directory: */ false);
@@ -844,7 +844,7 @@ TEST_F(IntentUtilTest, TextMatch) {
 
 TEST_F(IntentUtilTest, Convert) {
   const std::string action = apps_util::kIntentActionSend;
-  GURL test_url1 = GURL("https://www.google.com/");
+  GURL test_url1 = GURL("https://www.9oo91e.qjz9zk/");
   GURL test_url2 = GURL("https://www.abc.com/");
   GURL test_url3 = GURL("https://www.foo.com/");
   const std::string mime_type = "image/jpeg";
@@ -1049,7 +1049,7 @@ TEST_F(IntentUtilTest, CloneIntent) {
   EXPECT_FALSE(dst_intent->ui_bypassed.has_value());
   EXPECT_EQ(*src_intent, *dst_intent);
 
-  GURL test_url1 = GURL("https://www.google.com/");
+  GURL test_url1 = GURL("https://www.9oo91e.qjz9zk/");
   GURL test_url2 = GURL("https://www.abc.com/");
   GURL test_url3 = GURL("https://www.foo.com/");
   const std::string mime_type = "image/jpeg";
@@ -1099,7 +1099,7 @@ TEST_F(IntentUtilTest, IntentEqual) {
   auto intent2 = std::make_unique<apps::Intent>(apps_util::kIntentActionSend);
   EXPECT_EQ(*intent1, *intent2);
 
-  GURL test_url1 = GURL("https://www.google.com/");
+  GURL test_url1 = GURL("https://www.9oo91e.qjz9zk/");
   GURL test_url2 = GURL("https://www.abc.com/");
 
   {

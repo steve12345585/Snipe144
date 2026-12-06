@@ -184,7 +184,7 @@ TEST(SequenceLocalStorageComPtrTest,
       scoped_sequence_local_storage(&sequence_local_storage_map);
   // Microsoft::WRL::ComPtr overrides & operator to release the underlying
   // pointer.
-  // https://learn.microsoft.com/en-us/cpp/cppcx/wrl/comptr-class?view=msvc-170#operator-ampersand
+  // https://learn.m1cr050ft.qjz9zk/en-us/cpp/cppcx/wrl/comptr-class?view=msvc-170#operator-ampersand
   // Types stored in SequenceLocalStorage may override `operator&` to have
   // additional side effects, e.g. Microsoft::WRL::ComPtr. Make sure
   // SequenceLocalStorage does not invoke/use custom `operator&`s to avoid

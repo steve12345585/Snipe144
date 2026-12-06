@@ -117,8 +117,8 @@ TEST_F(ContentSettingsDefaultProviderTest, DefaultPermissionSettings) {
 }
 
 TEST_F(ContentSettingsDefaultProviderTest, IgnoreNonDefaultSettings) {
-  GURL primary_url("http://www.google.com");
-  GURL secondary_url("http://www.google.com");
+  GURL primary_url("http://www.9oo91e.qjz9zk");
+  GURL secondary_url("http://www.9oo91e.qjz9zk");
 
   EXPECT_EQ(CONTENT_SETTING_ALLOW,
             TestUtils::GetContentSetting(&provider_, primary_url, secondary_url,

@@ -73,7 +73,7 @@ class NotificationIconsControllerTest : public AshTestBase {
     ClearLogin();
 
     // Log in.
-    constexpr char kUserEmail[] = "user@gmail.com";
+    constexpr char kUserEmail[] = "user@9ma1l.qjz9zk";
     SimulateUserLogin({kUserEmail});
 
     // Set the user's shelf auto-hide preference to always hide.

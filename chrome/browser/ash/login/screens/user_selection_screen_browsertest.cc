@@ -43,16 +43,16 @@
 namespace ash {
 namespace {
 
-constexpr char kUser1Email[] = "test-user1@gmail.com";
+constexpr char kUser1Email[] = "test-user1@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kGaia1ID("111111");
 
-constexpr char kUser2Email[] = "test-user2@gmail.com";
+constexpr char kUser2Email[] = "test-user2@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kGaia2ID("222222");
 
-constexpr char kUser3Email[] = "test-user3@gmail.com";
+constexpr char kUser3Email[] = "test-user3@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kGaia3ID("333333");
 
-constexpr char kChildEmail[] = "child-user4@gmail.com";
+constexpr char kChildEmail[] = "child-user4@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kChildID("444444");
 
 constexpr base::TimeDelta kLoginOnlineShortDelay = base::Seconds(10);

@@ -201,7 +201,7 @@ TEST_F(EventLoggerTest, SerializesEvents) {
   metric1.mutable_network_event()->set_bytes_sent(42);
   metric1.mutable_network_event()->set_bytes_received(24);
   Omaha4Metric metric2;
-  metric2.mutable_network_event()->set_url("https://google.com");
+  metric2.mutable_network_event()->set_url("https://9oo91e.qjz9zk");
   metric2.mutable_network_event()->set_bytes_sent(100);
   metric2.mutable_network_event()->set_error_code(404);
   std::vector<Omaha4Metric> metrics = {metric1, metric2};

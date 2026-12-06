@@ -162,7 +162,7 @@ def _CheckColorReferences(input_api, output_api):
     Your new code contains hard coded hex color values in a resource file. You
     likely should be using a @macro or color state list to support dynamic
     colors, see
-    https://chromium.googlesource.com/chromium/src/+/main/docs/ui/android/dynamic_colors.md
+    https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/ui/android/dynamic_colors.md
 
     In the cases where you purposefully want fixed colors (like incognito), at
     the very least @color references to color_palette.xml or one_off_colors.xml
@@ -182,7 +182,7 @@ def _CheckColorReferences(input_api, output_api):
     Your new code contains hard coded hex color values in a resource file. You
     likely should be using a @macro or color state list to support dynamic
     colors, see
-    https://chromium.googlesource.com/chromium/src/+/main/docs/ui/android/dynamic_colors.md
+    https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/ui/android/dynamic_colors.md
 
     In the cases where you purposefully want fixed colors (like incognito), at
     the very least @color references to color_palette.xml or one_off_colors.xml
@@ -351,7 +351,7 @@ Dynamic Color Reference Check warning:
   dynamic colors. Instead you should use a @macro that routes into an ?attr.
   Note using color references is currently okay for incognito code, as it should
   not be dynamically colored. See
-  https://chromium.googlesource.com/chromium/src/+/main/docs/ui/android/dynamic_colors.md.
+  https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/ui/android/dynamic_colors.md.
           ''', warnings)
     ]
 
@@ -462,7 +462,7 @@ def _CheckTextAppearance(input_api, output_api):
         ...
       </style>
 
-    Please contact clank-ux@google.com for UX approval, and
+    Please contact clank-ux@9oo91e.qjz9zk for UX approval, and
     src/chrome/android/java/res/OWNERS for questions.
     See https://crbug.com/775198 for more information.
   ''')
@@ -492,7 +492,7 @@ def _CheckNewTextAppearance(input_api, output_api):
     If you are removing or editing an existing text appearance style, or your
     new text appearance style is approved by UX, please bypass this check.
 
-    Otherwise, please contact clank-ux@google.com for UX approval, and
+    Otherwise, please contact clank-ux@9oo91e.qjz9zk for UX approval, and
     src/chrome/android/java/res/OWNERS for questions.
     See https://crbug.com/775198 for more information.
   ''', errors)
@@ -640,7 +640,7 @@ def _CheckStringResourceQuotesPunctuations(input_api, output_api):
     Please reach out to the UX designer/writer in your team to double check
     which punctuation should be correctly used. Ignore this warning if UX has confirmed.
 
-    Reach out to writing-strings@chromium.org if you have any question about writing strings.
+    Reach out to writing-strings@ch40m1um.qjz9zk if you have any question about writing strings.
   '''
   return _checkStringResourcePunctuations(
       re.compile(u'[\u0022\u0027\u0060\u00B4]'), warning, input_api, output_api)
@@ -657,7 +657,7 @@ def _CheckStringResourceEllipsisPunctuations(input_api, output_api):
     Please reach out to the UX designer/writer in your team to double check
     which punctuation should be correctly used. Ignore this warning if UX has confirmed.
 
-    Reach out to writing-strings@chromium.org if you have any question about writing strings.
+    Reach out to writing-strings@ch40m1um.qjz9zk if you have any question about writing strings.
   '''
   return _checkStringResourcePunctuations(re.compile(u'[\u002E]{3}'), warning,
                                           input_api, output_api)

@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Session histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.Android.TabbedSessionContainedGoogleSearch"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>nafisabedin@google.com</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     Records true if the Google Search Results Page is ever visited during a
     session for a given ChromeTabbedActivity, false otherwise.
@@ -36,7 +36,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.Background.TotalDuration" units="ms"
     expires_after="2026-04-26">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Sum of this metric yields the total time Chrome was running in the
@@ -50,8 +50,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.BrowserFullscreen.DurationUpTo24H" units="ms"
     expires_after="2026-05-24">
-  <owner>avi@chromium.org</owner>
-  <owner>chrome-mac-dev@google.com</owner>
+  <owner>avi@ch40m1um.qjz9zk</owner>
+  <owner>chrome-mac-dev@9oo91e.qjz9zk</owner>
   <summary>
     The total time a Chrome browser window spends in fullscreen. Content
     fullscreen is not represented. Records are capped at 24 hours.
@@ -66,8 +66,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.ID.RestoredDifference" units="Session IDs"
     expires_after="2026-02-28">
-  <owner>gambard@chromium.org</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>gambard@ch40m1um.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <summary>
     Records the difference between the highest restored SessionID and the value
     of the pref used for the next SessionID. If the difference is negative, 0 is
@@ -80,7 +80,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.IsActive" enum="BooleanActive"
     expires_after="2026-05-03">
-  <owner>rogerm@chromium.org</owner>
+  <owner>rogerm@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Was a browsing session active when the UMA record was captured? This metric
@@ -99,8 +99,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.OpenedTabCounts" units="operations"
     expires_after="2026-05-03">
-  <owner>rohitrao@chromium.org</owner>
-  <owner>marq@chromium.org</owner>
+  <owner>rohitrao@ch40m1um.qjz9zk</owner>
+  <owner>marq@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times the user changed the active tab (this can happen when
     manually selecting a new tab, when a pre-rendered tab is made active, when
@@ -113,8 +113,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.Restore.SettingChanged.{SessionRestoreInfobarType}"
     enum="Boolean" expires_after="2026-09-01">
-  <owner>musalmaan@chromium.org</owner>
-  <owner>koretadaniel@chromium.org</owner>
+  <owner>musalmaan@ch40m1um.qjz9zk</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the user changed the session restore setting after being
     shown the session restore infobar that informs the user about
@@ -137,8 +137,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Session.TimeSpentInFocusMode" units="s" expires_after="M80">
-  <owner>yiningwang@google.com</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>yiningwang@9oo91e.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Time spent in focus mode browser. This is recorded when the focus mode
     window closes. This metric is only recorded on Win/Mac/Linux/ChromeOS.
@@ -148,9 +148,9 @@ chromium-metrics-reviews@google.com.
 <histogram name="Session.TotalDuration" units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>asvitkine@chromium.org</owner>
-  <owner>chrisha@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>chrisha@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     The length of a session (launch/foregrounding to quitting/backgrounding) in
     milliseconds, recorded at the end of the session. See
@@ -224,13 +224,13 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is in the process of being replaced with the equivalent
     histogram Session.TotalDurationMax1Day.NotOptedInToSyncWithAccount; the only
@@ -271,13 +271,13 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is in the process of being replaced with the equivalent
     histogram
@@ -317,13 +317,13 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is in the process of being replaced with the equivalent
     histogram Session.TotalDurationMax1Day.NotOptedInToSyncWithoutAccount; the
@@ -372,13 +372,13 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is in the process of being replaced with the equivalent
     histogram Session.TotalDurationMax1Day.OptedInToSyncWithAccount; the only
@@ -415,13 +415,13 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is in the process of being replaced with the equivalent
     histogram Session.TotalDurationMax1Day.OptedInToSyncWithoutAccount; the only
@@ -470,11 +470,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.TotalDuration.TimeInTabletMode" units="times"
     expires_after="2026-07-08">
-  <owner>robliao@chromium.org</owner>
-  <owner>arakeri@microsoft.com</owner>
-  <owner>gerchiko@microsoft.com</owner>
-  <owner>wangsongjin@microsoft.com</owner>
-  <owner>input-dev@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>arakeri@m1cr050ft.qjz9zk</owner>
+  <owner>gerchiko@m1cr050ft.qjz9zk</owner>
+  <owner>wangsongjin@m1cr050ft.qjz9zk</owner>
+  <owner>input-dev@ch40m1um.qjz9zk</owner>
   <summary>
     Time spent in tablet mode in each session (as defined by
     DesktopSessionDurationTracker). Samples correspond one-to-one with
@@ -488,8 +488,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.TotalDuration.TouchMode" units="times"
     expires_after="2024-01-14">
-  <owner>collinbaker@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>collinbaker@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Time spent in touch mode in each session (as defined by
     DesktopSessionDurationTracker). Samples correspond one-to-one with
@@ -505,12 +505,12 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is in the process of being replaced with the equivalent
     histogram Session.TotalDurationMax1Day.WithAccount; the only difference is
@@ -550,12 +550,12 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is in the process of being replaced with the equivalent
     histogram Session.TotalDurationMax1Day.WithoutAccount; the only difference
@@ -598,9 +598,9 @@ chromium-metrics-reviews@google.com.
 <histogram name="Session.TotalDurationMax1Day" units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>asvitkine@chromium.org</owner>
-  <owner>chrisha@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>chrisha@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     The length of a session (launch/foregrounding to quitting/backgrounding) in
     milliseconds, recorded at the end of the session. See Session.TotalDuration
@@ -617,13 +617,13 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     The amount of active browsing time that was spent with sync disabled while
     having a valid refresh token for the primary account. This corresponds to
@@ -661,13 +661,13 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     The amount of active browsing time that was spent with sync disabled while
     having a primary account with an invalid refresh token. This corresponds to
@@ -702,13 +702,13 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     The amount of active browsing time that was spent with sync disabled and
     signed out of Chrome (no primary account or invalid token for the primary
@@ -753,13 +753,13 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     The total session duration (see Session.TotalDuration) that was spent with
     sync enabled and signed in to Chrome (valid token for the primary account).
@@ -792,13 +792,13 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     The total session duration (see Session.TotalDuration) that was being spent
     with sync inactive due to an invalid refresh token for the primary account
@@ -845,12 +845,12 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     The total session duration (see Session.TotalDuration) that was spent with a
     Google account signed into the content area.
@@ -886,12 +886,12 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>bsazonov@chromium.org</owner>
-  <owner>droger@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>tschumann@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>bsazonov@ch40m1um.qjz9zk</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>tschumann@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     The total session duration (see Session.TotalDuration) that was spent
     without a Google account signed into the content area.
@@ -929,10 +929,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.TotalDurationMax1Day.{HistorySyncState}" units="ms"
     expires_after="2026-05-17">
-  <owner>mastiz@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>mastiz@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     The amount of active browsing time that was spent with history sync
     {HistorySyncState}.
@@ -973,10 +973,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.TotalDurationMax1Day.{MsbbState}" units="ms"
     expires_after="2026-05-17">
-  <owner>mastiz@chromium.org</owner>
-  <owner>msarda@chromium.org</owner>
-  <owner>treib@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>mastiz@ch40m1um.qjz9zk</owner>
+  <owner>msarda@ch40m1um.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     The amount of active browsing time that was spent with &quot;Make Searches
     and Browsing Better&quot; {MsbbState}.
@@ -1007,8 +1007,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.AllSerializedCertPolicyCachesSize"
     units="KB" expires_after="2026-08-25">
-  <owner>justincohen@chromium.org</owner>
-  <owner>bling-fundamentals@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>bling-fundamentals@9oo91e.qjz9zk</owner>
   <summary>
     The size of all cert policy caches for all open tabs. Recorded when
     SessionServiceIOS encodes the data, which happens on page loads, tab changes
@@ -1018,8 +1018,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.LoadingTimeOnMainThread" units="ms"
     expires_after="2026-04-05">
-  <owner>fedegermi@google.com</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>fedegermi@9oo91e.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <summary>
     The time spent on the main thread to restore a session as a continuous task.
     It's recorded every time a session is loaded (which happens on application
@@ -1034,8 +1034,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.NativeRestoreHasFetchers"
     enum="BooleanHasFetchers" expires_after="2025-12-28">
-  <owner>justincohen@chromium.org</owner>
-  <owner>michaeldo@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>michaeldo@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the WKWebView native session restore has any fetchers or
     not. Recorded each time a native session restore is attempted.
@@ -1044,8 +1044,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.NativeRestoreSession" enum="BooleanSuccess"
     expires_after="2026-04-26">
-  <owner>justincohen@chromium.org</owner>
-  <owner>michaeldo@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>michaeldo@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether generic WKWebView native session restore succeeded in
     creating navigation items. Recorded each time a generic native session
@@ -1055,8 +1055,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.NativeRestoreSessionFromCache"
     enum="BooleanSuccess" expires_after="2025-12-21">
-  <owner>justincohen@chromium.org</owner>
-  <owner>michaeldo@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>michaeldo@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether WKWebView native session restore from cached data succeeded
     in creating navigation items. Recorded each time a cached native session
@@ -1066,8 +1066,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.NativeRestoreSessionFromCacheHasData"
     enum="BooleanHasData" expires_after="2025-12-21">
-  <owner>justincohen@chromium.org</owner>
-  <owner>michaeldo@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>michaeldo@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the WKWebView native session restore from cached data
     fetcher has data or not. Recorded each time a cached native session restore
@@ -1077,8 +1077,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.NativeRestoreSessionHasData"
     enum="BooleanHasData" expires_after="2025-12-28">
-  <owner>justincohen@chromium.org</owner>
-  <owner>michaeldo@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>michaeldo@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the generic WKWebView native session restore fetcher has
     data or not. Recorded each time a generic native session restore is
@@ -1088,8 +1088,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.ReadFromFileTime" units="ms"
     expires_after="2025-04-20">
-  <owner>justincohen@chromium.org</owner>
-  <owner>rohitrao@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>rohitrao@ch40m1um.qjz9zk</owner>
   <summary>
     The time needed to read iOS session webState data from a file. It's recorded
     every time a webState is restored, typically on app startup.
@@ -1098,8 +1098,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.SavingTimeOnMainThread" units="ms"
     expires_after="2026-05-17">
-  <owner>fedegermi@google.com</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>fedegermi@9oo91e.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <summary>
     The time spend on the main thread to save a session as a continuous task.
     It's recorded every time a session is saved (which is scheduled on page
@@ -1115,8 +1115,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.SerializedCertPolicyCacheSize" units="KB"
     expires_after="2026-08-25">
-  <owner>justincohen@chromium.org</owner>
-  <owner>bling-fundamentals@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>bling-fundamentals@9oo91e.qjz9zk</owner>
   <summary>
     The size of a single cert policy cache for one tab. Recorded when
     CRWNavigationItemStorage encodes the data, which happens on page loads, tab
@@ -1126,8 +1126,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.StorageFormat" enum="SessionStorageFormat"
     expires_after="2026-04-05">
-  <owner>fedegermi@google.com</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>fedegermi@9oo91e.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <summary>
     The format used for the session storage. Recorded during every startup of
     the application (after the migration if one is needed). Corresponds to the
@@ -1137,8 +1137,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.StorageMigrationDuration" units="ms"
     expires_after="2026-04-19">
-  <owner>fedegermi@google.com</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>fedegermi@9oo91e.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <summary>
     The time spent to migrate the session storage. This corresponds to the time
     the user has to wait during the application startup (and includes the time
@@ -1154,8 +1154,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.StorageMigrationStatus"
     enum="SessionStorageMigrationStatus" expires_after="2026-04-05">
-  <owner>fedegermi@google.com</owner>
-  <owner>sdefresne@chromium.org</owner>
+  <owner>fedegermi@9oo91e.qjz9zk</owner>
+  <owner>sdefresne@ch40m1um.qjz9zk</owner>
   <summary>
     The status of the session storage format migration (from legacy to optimized
     or from optimized to legacy). Recorded during every startup of the
@@ -1170,8 +1170,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Session.WebStates.WriteToFileTime" units="ms"
     expires_after="2025-04-20">
-  <owner>justincohen@chromium.org</owner>
-  <owner>rohitrao@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>rohitrao@ch40m1um.qjz9zk</owner>
   <summary>
     The time needed to write iOS session webState data to a file. It's recorded
     every time the file is written to storage, which happens on page loads, tab
@@ -1181,8 +1181,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SessionRestore.ForegroundTabFirstPaint4.FinishReason"
     enum="SessionRestoreFinishReason" expires_after="2026-04-26">
-  <owner>joenotcharles@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The reason for which attempt to record
     SessionRestore.ForegroundTabFirstPaint4 was deemed complete. Logged once per
@@ -1196,8 +1196,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SessionRestore.ForegroundTabFirstPaint4{SessionRestoreTabCounts}"
     units="ms" expires_after="2026-04-26">
-  <owner>joenotcharles@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time from SessionRestore start until a restored tab's first paint.
@@ -1222,8 +1222,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SessionRestore.InfoBar.TurnOffFromRestart"
     enum="SessionRestoreInfoBarAction" expires_after="2026-09-01">
-  <owner>musalmaan@chromium.org</owner>
-  <owner>koretadaniel@chromium.org</owner>
+  <owner>musalmaan@ch40m1um.qjz9zk</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
   <summary>
     Records user interaction with the session restore infobar when it is shown
     to inform the user about turning off session restore from browser restart.
@@ -1232,8 +1232,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SessionRestore.InfoBar.TurnOnSessionRestore"
     enum="SessionRestoreInfoBarAction" expires_after="2026-09-01">
-  <owner>musalmaan@chromium.org</owner>
-  <owner>koretadaniel@chromium.org</owner>
+  <owner>musalmaan@ch40m1um.qjz9zk</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
   <summary>
     Records user interaction with the session restore infobar when it is shown
     to inform the user about turning on session restore.
@@ -1242,8 +1242,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SessionRestore.PageStateOldVersions" units="version"
     expires_after="2026-04-26">
-  <owner>creis@chromium.org</owner>
-  <owner>chrome-security-architecture@google.com</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>chrome-security-architecture@9oo91e.qjz9zk</owner>
   <summary>
     The number of times a PageState with the given non-current PageState version
     number was decoded during session restore. Old PageState versions with
@@ -1255,8 +1255,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SessionRestore.TabCount{TabType}" units="tabs"
     expires_after="2026-05-03">
-  <owner>joenotcharles@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The number of {TabType} available to restore in a session. Logged once per
     session restore. Not all of the tabs in the session will ultimately be
@@ -1288,8 +1288,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SessionRestore.UnrecoverableWriteErrorCount"
     units="operations" expires_after="2022-08-07">
-  <owner>sky@chromium.org</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>sky@ch40m1um.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when SessionService is shutdown (which generally corresponds to
     when chrome is shutdown). The count is the number of times a write error
@@ -1300,8 +1300,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="SessionStorageContext.CachePurgedInKB{DOMStorageCachePurgeReason}"
     units="KB" expires_after="2024-12-01">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Total size of the HTML5 SessionStorage browser-side cache purged in KB,
     recorded when memory pressure signal is triggered or cache size hit the
@@ -1326,8 +1326,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SessionStorageContext.CacheSizeInKB" units="KB"
     expires_after="2024-12-01">
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Total size of the HTML5 SessionStorage databases in KB in the browser-side
     cache. Recorded each time a new database is opened in memory.
@@ -1340,8 +1340,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: core storage metric; consumed in separate dashboard (go/chrome-storage-dashboard) -->
 
-  <owner>ayui@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The result (success, failure, or database recreated) of trying to open the
     LevelDB database for sessionStorage.

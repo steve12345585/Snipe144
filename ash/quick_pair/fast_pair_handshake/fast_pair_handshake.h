@@ -32,7 +32,7 @@ class FastPairGattServiceClient;
 //  1. Create a GATT connection to the device.
 //  2. Create a data encryptor instance with the appropriate keys.
 //  3. Write the Key-Based Pairing Request to the characteristic
-//  (https://developers.google.com/nearby/fast-pair/spec#table1.1)
+//  (https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#table1.1)
 //  4. Decrypt the response.
 //  5. Validate response.
 //  6. Set classic address field on |Device| instance.

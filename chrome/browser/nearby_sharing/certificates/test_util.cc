@@ -84,7 +84,7 @@ const char kTestDeviceName[] = "device_name";
 const char kTestMetadataFullName[] = "full_name";
 const char kTestMetadataIconUrl[] = "icon_url";
 const char kTestUnparsedBluetoothMacAddress[] = "4E:65:61:72:62:79";
-const char kTestAccountName[] = "test@google.com";
+const char kTestAccountName[] = "test@9oo91e.qjz9zk";
 
 const std::array<uint8_t, kNearbyShareNumBytesSecretKey>&
 GetNearbyShareTestSecretKey() {

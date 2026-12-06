@@ -12,13 +12,13 @@
       {
         "policies": {
           "PopupsAllowedForUrls": [
-            "[*.]google.com"
+            "[*.]9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "profile.managed_popups_allowed_for_urls": {
             "value": [
-              "[*.]google.com"
+              "[*.]9oo91e.qjz9zk"
             ]
           }
         }

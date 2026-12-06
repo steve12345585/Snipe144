@@ -101,7 +101,7 @@ BASE_DECLARE_FEATURE(kSkipResetServiceWorkerURLLoaderFactories);
 BASE_DECLARE_FEATURE(kEnableWebHidInWebView);
 
 #if BUILDFLAG(ENABLE_DESKTOP_ANDROID_EXTENSIONS)
-// If enabled, extensions will be enabled for @google.com and @managedchrome.com
+// If enabled, extensions will be enabled for @9oo91e.qjz9zk and @managedch40me.qjz9zk
 // users on desktop Android. Otherwise they will be blocked.
 BASE_DECLARE_FEATURE(kEnableExtensionsForCorpDesktopAndroid);
 #endif
@@ -202,7 +202,7 @@ BASE_DECLARE_FEATURE(kStructuredCloningForMessaging);
 
 // If enabled, APIs of the Telemetry Extension platform that have pending
 // approval will be enabled. Read more about the platform here:
-// https://chromium.googlesource.com/chromium/src/+/master/docs/telemetry_extension/README.md.
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/master/docs/telemetry_extension/README.md.
 BASE_DECLARE_FEATURE(kTelemetryExtensionPendingApprovalApi);
 
 // Used to control whether downloads initiated by `WebstoreInstaller` are marked

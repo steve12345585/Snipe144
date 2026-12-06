@@ -9,9 +9,9 @@ found in the LICENSE file.
 <histograms>
 
 <histogram name="Toast.FailedToShow" enum="ToastId" expires_after="2026-05-30">
-  <owner>agale@chromium.org</owner>
-  <owner>stluong@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the ToastId of the toast that fails to show to users. This is logged
     each time a feature attempts to trigger the toast and a toast does not
@@ -21,9 +21,9 @@ found in the LICENSE file.
 
 <histogram name="Toast.FrequencyPrefChanged" enum="ToastAlertLevel"
     expires_after="2026-05-30">
-  <owner>agale@chromium.org</owner>
-  <owner>stluong@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the message frequency pref every time the user changes it on the
     settings page. This is used to understand how often users change this
@@ -33,9 +33,9 @@ found in the LICENSE file.
 
 <histogram name="Toast.TriggeredToShow" enum="ToastId"
     expires_after="2026-05-30">
-  <owner>agale@chromium.org</owner>
-  <owner>stluong@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the ToastId of the toast that is triggered to shown to users. This is
     logged each time a feature triggers the toast and is used to learn how often
@@ -45,9 +45,9 @@ found in the LICENSE file.
 
 <histogram name="Toast.{ToastName}.Dismissed" enum="ToastCloseReason"
     expires_after="2026-05-30">
-  <owner>agale@chromium.org</owner>
-  <owner>stluong@chromium.org</owner>
-  <owner>chrome-performance-ui-sea@google.com</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>stluong@ch40m1um.qjz9zk</owner>
+  <owner>chrome-performance-ui-sea@9oo91e.qjz9zk</owner>
   <summary>
     Logs the reason why the {ToastName} toast was dismissed. This is used to
     gain insight on if the user ignores or interacts with the toast.

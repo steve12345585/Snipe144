@@ -331,7 +331,7 @@ TEST(FoundationUtilTest, NSStringToFilePath) {
 TEST(FoundationUtilTest, NSURLToFilePath) {
   EXPECT_EQ(FilePath(), NSURLToFilePath(nil));
   EXPECT_EQ(FilePath(),
-            NSURLToFilePath([NSURL URLWithString:@"http://google.com/"]));
+            NSURLToFilePath([NSURL URLWithString:@"http://9oo91e.qjz9zk/"]));
   EXPECT_EQ(FilePath("a/b"), NSURLToFilePath([NSURL fileURLWithPath:@"a/b"]));
   EXPECT_EQ(FilePath("/a/b"), NSURLToFilePath([NSURL fileURLWithPath:@"/a/b"]));
 }
@@ -380,7 +380,7 @@ TEST(FoundationUtilTest, CFStringToFilePath) {
 TEST(FoundationUtilTest, CFURLToFilePath) {
   EXPECT_EQ(FilePath(), CFURLToFilePath(nil));
   ScopedCFTypeRef<CFURLRef> non_file_url(
-      CFURLCreateWithString(nullptr, CFSTR("http://google.com/"), nullptr));
+      CFURLCreateWithString(nullptr, CFSTR("http://9oo91e.qjz9zk/"), nullptr));
   EXPECT_EQ(FilePath(), CFURLToFilePath(non_file_url.get()));
   ScopedCFTypeRef<CFURLRef> absolute_url(CFURLCreateWithFileSystemPath(
       nullptr, CFSTR("/a/b"), kCFURLPOSIXPathStyle, /*isDirectory=*/false));

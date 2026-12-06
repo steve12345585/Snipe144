@@ -97,7 +97,7 @@ class IndexedDBContextTest : public testing::Test {
   const blink::StorageKey example_storage_key_ =
       blink::StorageKey::CreateFromStringForTesting("https://example.com");
   const blink::StorageKey google_storage_key_ =
-      blink::StorageKey::CreateFromStringForTesting("https://google.com");
+      blink::StorageKey::CreateFromStringForTesting("https://9oo91e.qjz9zk");
 };
 
 TEST_F(IndexedDBContextTest, DefaultBucketCreatedOnBindIndexedDB) {
@@ -144,7 +144,7 @@ TEST_F(IndexedDBContextTest, DefaultBucketCreatedOnBindIndexedDB) {
   EXPECT_EQ(result.storage_key, example_storage_key_);
   EXPECT_GT(result.id.value(), 0);
 
-  // Check default bucket exists for https://google.com.
+  // Check default bucket exists for https://9oo91e.qjz9zk.
   ASSERT_OK_AND_ASSIGN(
       result, quota_manager_proxy_sync.GetBucket(google_storage_key_,
                                                  storage::kDefaultBucketName));

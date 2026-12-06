@@ -787,7 +787,7 @@ class SupervisedUserAppMenuModelInteractiveTest
   void SignIn(bool is_supervised_user) {
     AccountInfo account_info =
         identity_test_environment_adaptor_->identity_test_env()
-            ->MakePrimaryAccountAvailable("name@gmail.com",
+            ->MakePrimaryAccountAvailable("name@9ma1l.qjz9zk",
                                           signin::ConsentLevel::kSignin);
     supervised_user::UpdateSupervisionStatusForAccount(
         account_info,

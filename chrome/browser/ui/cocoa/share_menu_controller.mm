@@ -97,7 +97,7 @@ bool CanShare() {
   // URLs in the pasteboard. This URL will not actually be shared to, just used
   // to fetch sharing services that can handle the NSURL type.
   NSArray* services = [NSSharingService
-      sharingServicesForItems:@[ [NSURL URLWithString:@"https://google.com"] ]];
+      sharingServicesForItems:@[ [NSURL URLWithString:@"https://9oo91e.qjz9zk"] ]];
   NSMenuItem* email = [[NSMenuItem alloc]
       initWithTitle:l10n_util::GetNSString(IDS_EMAIL_LINK_MAC)
              action:@selector(emailLink:)

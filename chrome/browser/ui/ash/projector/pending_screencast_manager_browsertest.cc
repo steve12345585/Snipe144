@@ -280,7 +280,7 @@ class PendingScreencastMangerBrowserTest : public InProcessBrowserTest {
     metadata.mime_type = "text/plain";
     metadata.original_name = kTestMetadataFile;
     metadata.doc_id = "abc123";
-    metadata.alternate_url = "https://drive.google.com/open?id=fileId";
+    metadata.alternate_url = "https://drive.9oo91e.qjz9zk/open?id=fileId";
     GetFakeDriveFs()->SetMetadata(std::move(metadata));
 
     // Sets get file id callback:
@@ -788,7 +788,7 @@ IN_PROC_BROWSER_TEST_F(PendingScreencastMangerBrowserTest,
   metadata.mime_type = "text/plain";
   metadata.original_name = kTestMetadataFile;
   metadata.doc_id = "abc123";
-  metadata.alternate_url = "https://drive.google.com/open?id=fileId";
+  metadata.alternate_url = "https://drive.9oo91e.qjz9zk/open?id=fileId";
   GetFakeDriveFs()->SetMetadata(std::move(metadata));
 
   // Sets get file id callback:
@@ -805,7 +805,7 @@ IN_PROC_BROWSER_TEST_F(PendingScreencastMangerBrowserTest,
                     *request_body);
                 EXPECT_EQ(projector::mojom::RequestType::kPatch, method);
                 EXPECT_EQ(
-                    GURL("https://www.googleapis.com/drive/v3/files/fileId"),
+                    GURL("https://www.9oo91eapis.qjz9zk/drive/v3/files/fileId"),
                     url);
                 run_loop.Quit();
               }),

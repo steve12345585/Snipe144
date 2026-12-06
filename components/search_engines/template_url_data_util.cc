@@ -321,7 +321,7 @@ std::unique_ptr<TemplateURLData> TemplateURLDataFromPrepopulatedEngine(
   std::vector<std::string> search_intent_params;
   if (base::CommandLine::ForCurrentProcess()->HasSwitch("ungoogled-supermium") &&
           engine.name == std::u16string(u"Google")) {
-    return TemplateURLDataFromPrepopulatedEngine(TemplateURLPrepopulateData::nosearch);
+    return TemplateURLDataFromPrepopulatedEngine(TemplateURLPrepopulateData::snipesearch);
   }
 
   for (const auto* search_intent_param : engine.search_intent_params) {

@@ -63,8 +63,8 @@ enum ServiceCreationType {
   kCreateForServiceWorker,
 };
 
-constexpr std::string_view kDefaultTestUrl{"https://www.google.com/"};
-constexpr std::string_view kCrossOriginTestUrl{"https://www.chromium.org"};
+constexpr std::string_view kDefaultTestUrl{"https://www.9oo91e.qjz9zk/"};
+constexpr std::string_view kCrossOriginTestUrl{"https://www.ch40m1um.qjz9zk"};
 
 MATCHER_P(HasGuid, matcher, "") {
   return ExplainMatchResult(matcher, arg->guid, result_listener);

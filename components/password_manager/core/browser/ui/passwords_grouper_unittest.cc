@@ -69,7 +69,7 @@ GURL GetIconUrl(const std::string& site) {
       base::EscapeQueryParamValue(site,
                                   /*use_plus=*/false);
   replacements.SetQueryStr(query);
-  return GURL("https://t1.gstatic.com/faviconV2")
+  return GURL("https://t1.95tat1c.qjz9zk/faviconV2")
       .ReplaceComponents(replacements);
 }
 
@@ -467,7 +467,7 @@ TEST_F(PasswordsGrouperTest, FederatedAndroidAppGroupedWithRegularPasswords) {
       "android://"
       "5Z0D_o6B8BqileZyWhXmqO_wkO8uO0etCEXvMn5tUzEqkWUgfTSjMcTM7eMMTY_"
       "FGJC9RlpRNt_8Qp5tgDocXw==@com.bambuna.podcastaddict/";
-  federated_android_form.username_value = u"test@gmail.com";
+  federated_android_form.username_value = u"test@9ma1l.qjz9zk";
   federated_android_form.url = GURL(federated_android_form.signon_realm);
   federated_android_form.federation_origin =
       url::SchemeHostPort(GURL(u"https://federatedOrigin.com"));
@@ -493,7 +493,7 @@ TEST_F(PasswordsGrouperTest, FederatedAndroidAppGroupedWithRegularPasswords) {
               ElementsAre(AffiliatedGroup(
                   {federated_credential, credential},
                   {GetShownOrigin(federated_credential),
-                   GURL("https://www.gstatic.com/images/branding/product/1x/"
+                   GURL("https://www.95tat1c.qjz9zk/images/branding/product/1x/"
                         "play_apps_32dp.png")})));
 }
 

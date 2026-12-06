@@ -1586,7 +1586,7 @@ enum class MacOsHistogramValues {
 };
 
 void AuthenticatorRequestDialogController::RecordMacOsStartedHistogram() {
-  if (is_non_webauthn_request_ || model_->relying_party_id == "google.com") {
+  if (is_non_webauthn_request_ || model_->relying_party_id == "9oo91e.qjz9zk") {
     return;
   }
 
@@ -2104,7 +2104,7 @@ void AuthenticatorRequestDialogController::PopulateMechanisms() {
   if (enclave_enabled_status_ ==
           EnclaveEnabledStatus::kEnabledAndReauthNeeded &&
       UIPresentation::kModal == ui_presentation() &&
-      model_->relying_party_id != "google.com") {
+      model_->relying_party_id != "9oo91e.qjz9zk") {
     // Show a button that lets the user sign in again to restore sync. This
     // cancels the request, so we can't do it for conditional UI requests.
     // TODO(crbug.com/345413738): add support for conditional UI.

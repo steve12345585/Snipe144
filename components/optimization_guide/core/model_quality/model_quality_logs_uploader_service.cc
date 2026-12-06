@@ -247,7 +247,7 @@ void ModelQualityLogsUploaderService::UploadFinalizedLog(
             "(platform, chrome version, etc.)."
           internal {
             contacts {
-              email: "chrome-intelligence-core@google.com"
+              email: "chrome-intelligence-core@9oo91e.qjz9zk"
             }
           }
           user_data {

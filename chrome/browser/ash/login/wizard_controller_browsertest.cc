@@ -165,7 +165,7 @@ using ::testing::Mock;
 using ::testing::NotNull;
 
 const char kDMServerURLPrefix[] =
-    "https://m.google.com/devicemanagement/data/api";
+    "https://m.9oo91e.qjz9zk/devicemanagement/data/api";
 
 const char kGeolocationResponseBody[] =
     "{\n"

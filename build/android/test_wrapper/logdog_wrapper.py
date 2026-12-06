@@ -26,7 +26,7 @@ from devil.utils import signal_handler
 from devil.utils import timeout_retry
 
 OUTPUT = 'logdog'
-COORDINATOR_HOST = 'luci-logdog.appspot.com'
+COORDINATOR_HOST = 'luci-logdog.8pp2p8t.qjz9zk'
 LOGDOG_TERMINATION_TIMEOUT = 30
 
 

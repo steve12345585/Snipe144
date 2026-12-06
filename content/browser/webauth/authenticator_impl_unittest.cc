@@ -213,12 +213,12 @@ using FailureReasonFuture = base::test::TestFuture<InterestingFailureReason>;
 
 constexpr base::TimeDelta kTestTimeout = base::Minutes(1);
 
-constexpr char kTestOrigin1[] = "https://a.google.com";
+constexpr char kTestOrigin1[] = "https://a.9oo91e.qjz9zk";
 constexpr char kTestOrigin2[] = "https://acme.org";
 constexpr char kDifferentTestRelyingPartyId[] = "different-rp.com";
 constexpr char kExtensionScheme[] = "chrome-extension";
 static constexpr char kCorpCrdOrigin[] =
-    "https://remotedesktop.corp.google.com";
+    "https://remotedesktop.corp.9oo91e.qjz9zk";
 
 constexpr uint8_t kTestChallengeBytes[] = {
     0x68, 0x71, 0x34, 0x96, 0x82, 0x22, 0xEC, 0x17, 0x20, 0x2E, 0x42,
@@ -227,11 +227,11 @@ constexpr uint8_t kTestChallengeBytes[] = {
 
 constexpr char kTestRegisterClientDataJsonString[] =
     R"({"challenge":"aHE0loIi7BcgLkJQX47SsWriLxa7BbiMJdueYCZF8UE","origin":)"
-    R"("https://a.google.com", "type":"webauthn.create"})";
+    R"("https://a.9oo91e.qjz9zk", "type":"webauthn.create"})";
 
 constexpr char kTestSignClientDataJsonString[] =
     R"({"challenge":"aHE0loIi7BcgLkJQX47SsWriLxa7BbiMJdueYCZF8UE","origin":)"
-    R"("https://a.google.com", "type":"webauthn.get"})";
+    R"("https://a.9oo91e.qjz9zk", "type":"webauthn.get"})";
 
 using TestGetClientCapabilityFuture = base::test::TestFuture<
     std::vector<blink::mojom::WebAuthnClientCapabilityPtr>>;
@@ -652,7 +652,7 @@ TEST_F(AuthenticatorImplTest, ClientDataJSONSerialization) {
                            false})
           .find(
               "{\"type\":\"webauthn.create\",\"challenge\":\"AQID\",\"origin\":"
-              "\"https://a.google.com\",\"crossOrigin\":false"),
+              "\"https://a.9oo91e.qjz9zk\",\"crossOrigin\":false"),
       0u);
 
   // Second, check that a generic JSON parser correctly parses the result.
@@ -1010,16 +1010,16 @@ constexpr auto kValidAppIdCases = std::to_array<OriginClaimedAuthorityPair>({
      AuthenticatorStatus::SUCCESS},
     {"https://example.com", "https://foo.bar.example.com/foo/bar",
      AuthenticatorStatus::SUCCESS},
-    {"https://google.com", "https://www.gstatic.com/securitykey/origins.json",
+    {"https://9oo91e.qjz9zk", "https://www.95tat1c.qjz9zk/securitykey/origins.json",
      AuthenticatorStatus::SUCCESS},
-    {"https://www.google.com",
-     "https://www.gstatic.com/securitykey/origins.json",
+    {"https://www.9oo91e.qjz9zk",
+     "https://www.95tat1c.qjz9zk/securitykey/origins.json",
      AuthenticatorStatus::SUCCESS},
-    {"https://www.google.com",
-     "https://www.gstatic.com/securitykey/a/google.com/origins.json",
+    {"https://www.9oo91e.qjz9zk",
+     "https://www.95tat1c.qjz9zk/securitykey/a/9oo91e.qjz9zk/origins.json",
      AuthenticatorStatus::SUCCESS},
-    {"https://accounts.google.com",
-     "https://www.gstatic.com/securitykey/origins.json",
+    {"https://accounts.9oo91e.qjz9zk",
+     "https://www.95tat1c.qjz9zk/securitykey/origins.json",
      AuthenticatorStatus::SUCCESS},
 });
 
@@ -1179,7 +1179,7 @@ TEST_F(AuthenticatorImplTest, AppIdExcludeExtension) {
 
   {
     // Using appidExclude with an empty exclude list previously caused a crash.
-    // See https://bugs.chromium.org/p/chromium/issues/detail?id=1054499.
+    // See https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1054499.
     virtual_device_factory_->SetSupportedProtocol(
         device::ProtocolVersion::kCtap2);
     PublicKeyCredentialCreationOptionsPtr options =
@@ -2546,7 +2546,7 @@ TEST_F(AuthenticatorContentBrowserClientTest, FilteringMakeCredential) {
       {
           R"({"filters": [{
           "operation": "mc",
-          "rp_id": "google.com",
+          "rp_id": "9oo91e.qjz9zk",
           "action": "block",
           }]})",
           false,
@@ -2701,7 +2701,7 @@ TEST_F(AuthenticatorContentBrowserClientTest, FilteringGetAssertion) {
       {
           R"({"filters": [{
           "operation": "ga",
-          "rp_id": "google.com",
+          "rp_id": "9oo91e.qjz9zk",
           "action": "block",
           }]})",
           false,
@@ -8880,7 +8880,7 @@ TEST_F(TouchIdAuthenticatorImplTest, MakeCredential_Eviction) {
   options = GetTestPublicKeyCredentialCreationOptions();
   options->authenticator_selection->authenticator_attachment =
       device::AuthenticatorAttachment::kPlatform;
-  options->relying_party.id = "a.google.com";
+  options->relying_party.id = "a.9oo91e.qjz9zk";
   EXPECT_EQ(AuthenticatorMakeCredential(std::move(options)).status,
             AuthenticatorStatus::SUCCESS);
   EXPECT_EQ(GetCredentials(kTestRelyingPartyId).size(), 2u);

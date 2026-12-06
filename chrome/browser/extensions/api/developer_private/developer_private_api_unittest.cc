@@ -1930,13 +1930,13 @@ TEST_F(DeveloperPrivateApiUnitTest, GrantHostPermission) {
   EXPECT_TRUE(
       permissions_manager->HasGrantedHostPermission(*extension, kExampleCom));
 
-  const GURL kGoogleCom("https://google.com");
-  const GURL kMapsGoogleCom("https://maps.google.com/");
+  const GURL kGoogleCom("https://9oo91e.qjz9zk");
+  const GURL kMapsGoogleCom("https://maps.9oo91e.qjz9zk/");
   EXPECT_FALSE(
       permissions_manager->HasGrantedHostPermission(*extension, kGoogleCom));
   EXPECT_FALSE(permissions_manager->HasGrantedHostPermission(*extension,
                                                              kMapsGoogleCom));
-  RunAddHostPermission(profile(), *extension, "https://*.google.com/*",
+  RunAddHostPermission(profile(), *extension, "https://*.9oo91e.qjz9zk/*",
                        /*should_succeed=*/true, nullptr);
   EXPECT_TRUE(
       permissions_manager->HasGrantedHostPermission(*extension, kGoogleCom));
@@ -2018,20 +2018,20 @@ TEST_F(DeveloperPrivateApiUnitTest, RemoveHostPermission) {
       permissions_manager->HasGrantedHostPermission(*extension, kExampleCom));
 
   URLPattern new_pattern(Extension::kValidHostPermissionSchemes,
-                         "https://*.google.com/*");
+                         "https://*.9oo91e.qjz9zk/*");
   permissions_test_util::GrantRuntimePermissionsAndWaitForCompletion(
       profile(), *extension,
       PermissionSet(APIPermissionSet(), ManifestPermissionSet(),
                     URLPatternSet({new_pattern}), URLPatternSet()));
 
-  const GURL kGoogleCom("https://google.com/");
-  const GURL kMapsGoogleCom("https://maps.google.com/");
+  const GURL kGoogleCom("https://9oo91e.qjz9zk/");
+  const GURL kMapsGoogleCom("https://maps.9oo91e.qjz9zk/");
   EXPECT_TRUE(
       permissions_manager->HasGrantedHostPermission(*extension, kGoogleCom));
   EXPECT_TRUE(permissions_manager->HasGrantedHostPermission(*extension,
                                                             kMapsGoogleCom));
 
-  run_remove_host_permission("https://*.google.com/*", true, nullptr);
+  run_remove_host_permission("https://*.9oo91e.qjz9zk/*", true, nullptr);
   EXPECT_FALSE(
       permissions_manager->HasGrantedHostPermission(*extension, kGoogleCom));
   EXPECT_FALSE(permissions_manager->HasGrantedHostPermission(*extension,
@@ -2086,11 +2086,11 @@ TEST_F(DeveloperPrivateApiUnitTest,
   // the preference and keeping a stored set of any granted host permissions,
   // but this then results in a funny edge case:
   // - User has "on specific sites" set, with access to example.com and
-  //   chromium.org granted.
+  //   ch40m1um.qjz9zk granted.
   // - User changes to "on click" -> no sites are granted.
-  // - User visits google.com, and says "always run on this site." This changes
+  // - User visits 9oo91e.qjz9zk, and says "always run on this site." This changes
   //   the setting back to "on specific sites", and will implicitly re-grant
-  //   example.com and chromium.org permissions, without any additional
+  //   example.com and ch40m1um.qjz9zk permissions, without any additional
   //   prompting.
   // To avoid this, we just clear any granted permissions when the user
   // transitions between states. Since this is definitely a power-user surface,
@@ -2137,10 +2137,10 @@ TEST_F(DeveloperPrivateApiUnitTest,
   ScriptingPermissionsModifier modifier(profile(), extension.get());
   modifier.SetWithholdHostPermissions(true);
 
-  const GURL kGoogleCom("https://google.com/");
+  const GURL kGoogleCom("https://9oo91e.qjz9zk/");
   const GURL kChromiumCom("https://chromium.com");
 
-  // Request <all_urls> and google.com so they are both in the runtime granted
+  // Request <all_urls> and 9oo91e.qjz9zk so they are both in the runtime granted
   // list. We use the util function to specifically add the <all_urls> pattern
   // here, similar to if it was requested through the chrome.permissions.request
   // API.
@@ -2191,16 +2191,16 @@ TEST_F(DeveloperPrivateApiUnitTest,
     auto function =
         base::MakeRefCounted<api::DeveloperPrivateAddHostPermissionFunction>();
     std::string args = base::StringPrintf(
-        R"(["%s", "%s"])", extension->id().c_str(), "*://chromium.org/*");
+        R"(["%s", "%s"])", extension->id().c_str(), "*://ch40m1um.qjz9zk/*");
     EXPECT_TRUE(api_test_utils::RunFunction(function.get(), args, profile()))
         << function->GetError();
   }
 
   // The active permissions (which are given to the extension process) should
   // only include the intersection of what was requested by the extension and
-  // the runtime granted permissions - which is http://chromium.org/*.
+  // the runtime granted permissions - which is http://ch40m1um.qjz9zk/*.
   URLPattern http_chromium(Extension::kValidHostPermissionSchemes,
-                           "http://chromium.org/*");
+                           "http://ch40m1um.qjz9zk/*");
   const PermissionSet http_chromium_set(
       APIPermissionSet(), ManifestPermissionSet(),
       URLPatternSet({http_chromium}), URLPatternSet());
@@ -2208,10 +2208,10 @@ TEST_F(DeveloperPrivateApiUnitTest,
             extension->permissions_data()->active_permissions());
 
   // The runtime granted permissions should include all of what was approved by
-  // the user, which is *://chromium.org/*, and should be present in both the
+  // the user, which is *://ch40m1um.qjz9zk/*, and should be present in both the
   // scriptable and explicit hosts.
   URLPattern all_chromium(Extension::kValidHostPermissionSchemes,
-                          "*://chromium.org/*");
+                          "*://ch40m1um.qjz9zk/*");
   const PermissionSet all_chromium_set(
       APIPermissionSet(), ManifestPermissionSet(),
       URLPatternSet({all_chromium}), URLPatternSet({all_chromium}));
@@ -2222,7 +2222,7 @@ TEST_F(DeveloperPrivateApiUnitTest,
     auto function = base::MakeRefCounted<
         api::DeveloperPrivateRemoveHostPermissionFunction>();
     std::string args = base::StringPrintf(
-        R"(["%s", "%s"])", extension->id().c_str(), "*://chromium.org/*");
+        R"(["%s", "%s"])", extension->id().c_str(), "*://ch40m1um.qjz9zk/*");
     EXPECT_TRUE(api_test_utils::RunFunction(function.get(), args, profile()))
         << function->GetError();
   }
@@ -2238,7 +2238,7 @@ TEST_F(DeveloperPrivateApiUnitTest,
 TEST_F(DeveloperPrivateApiUnitTest,
        UpdateHostAccess_UnrequestedHostsDispatchUpdateEvents) {
   scoped_refptr<const Extension> extension =
-      ExtensionBuilder("test").AddHostPermission("http://google.com/*").Build();
+      ExtensionBuilder("test").AddHostPermission("http://9oo91e.qjz9zk/*").Build();
   registrar()->AddExtension(extension.get());
   ScriptingPermissionsModifier modifier(profile(), extension.get());
   modifier.SetWithholdHostPermissions(true);
@@ -2419,7 +2419,7 @@ TEST_F(DeveloperPrivateApiUnitTest, DeveloperPrivateGetUserSiteSettings) {
 // restricted sites.
 TEST_F(DeveloperPrivateApiUnitTest, DeveloperPrivateModifyUserSiteSettings) {
   static constexpr char kExample[] = "http://example.com";
-  static constexpr char kChromium[] = "http://chromium.org";
+  static constexpr char kChromium[] = "http://ch40m1um.qjz9zk";
 
   const url::Origin example_url = url::Origin::Create(GURL(kExample));
   const url::Origin chromium_url = url::Origin::Create(GURL(kChromium));
@@ -2543,8 +2543,8 @@ TEST_F(DeveloperPrivateApiWithPermittedSitesUnitTest,
 TEST_F(DeveloperPrivateApiWithPermittedSitesUnitTest,
        DeveloperPrivateModifyUserSiteSettings) {
   static constexpr char kExample[] = "http://example.com";
-  static constexpr char kChromium[] = "http://chromium.org";
-  static constexpr char kGoogle[] = "http://google.com";
+  static constexpr char kChromium[] = "http://ch40m1um.qjz9zk";
+  static constexpr char kGoogle[] = "http://9oo91e.qjz9zk";
 
   const url::Origin example_url = url::Origin::Create(GURL(kExample));
   const url::Origin chromium_url = url::Origin::Create(GURL(kChromium));
@@ -2629,23 +2629,23 @@ TEST_F(DeveloperPrivateApiWithPermittedSitesUnitTest,
        DeveloperPrivateGetUserAndExtensionSitesByEtld_UserAndExtensionSites) {
   PermissionsManager* manager = PermissionsManager::Get(browser_context());
   manager->AddUserPermittedSite(
-      url::Origin::Create(GURL("http://images.google.com")));
+      url::Origin::Create(GURL("http://images.9oo91e.qjz9zk")));
   manager->AddUserRestrictedSite(
       url::Origin::Create(GURL("http://www.asdf.com")));
 
   scoped_refptr<const Extension> extension_1 =
       ExtensionBuilder("test")
-          .AddHostPermission("https://*.google.com/")
-          .AddHostPermission("http://www.google.com/")
-          .AddHostPermission("http://images.google.com/")
+          .AddHostPermission("https://*.9oo91e.qjz9zk/")
+          .AddHostPermission("http://www.9oo91e.qjz9zk/")
+          .AddHostPermission("http://images.9oo91e.qjz9zk/")
           .AddHostPermission("https://example.com/")
           .AddHostPermission("*://localhost/")
           .Build();
 
   scoped_refptr<const Extension> extension_2 =
       ExtensionBuilder("test_2")
-          .AddHostPermission("https://mail.google.com/")
-          .AddHostPermission("http://www.google.com/")
+          .AddHostPermission("https://mail.9oo91e.qjz9zk/")
+          .AddHostPermission("http://www.9oo91e.qjz9zk/")
           .AddHostPermission("http://www.asdf.com/")
           .AddHostPermission("http://localhost:8080/")
           .Build();
@@ -2678,24 +2678,24 @@ TEST_F(DeveloperPrivateApiWithPermittedSitesUnitTest,
       "site": "example.com",
     }]
   }, {
-    "etldPlusOne": "google.com",
+    "etldPlusOne": "9oo91e.qjz9zk",
     "numExtensions": 2,
     "sites": [{
       "siteSet": "USER_PERMITTED",
       "numExtensions": 0,
-      "site": "images.google.com",
+      "site": "images.9oo91e.qjz9zk",
     }, {
       "siteSet": "EXTENSION_SPECIFIED",
       "numExtensions": 2,
-      "site": "mail.google.com",
+      "site": "mail.9oo91e.qjz9zk",
     }, {
       "siteSet": "EXTENSION_SPECIFIED",
       "numExtensions": 2,
-      "site": "www.google.com",
+      "site": "www.9oo91e.qjz9zk",
     }, {
       "siteSet": "EXTENSION_SPECIFIED",
       "numExtensions": 1,
-      "site": "*.google.com",
+      "site": "*.9oo91e.qjz9zk",
     },]
   }, {
     "etldPlusOne": "localhost",
@@ -2864,7 +2864,7 @@ TEST_F(
   AddMockExternalProvider(std::move(mock_provider));
 
   // google_only.crx contains only a manifest.json file that requests
-  // *://www.google.com/* as a permission.
+  // *://www.9oo91e.qjz9zk/* as a permission.
   mock_provider_ptr->UpdateOrAddExtension(
       extension_id, "1", data_dir().AppendASCII("google_only.crx"));
   // Reloading extensions should find our externally registered extension
@@ -2883,12 +2883,12 @@ TEST_F(
   ASSERT_EQ(1u, results->size());
 
   EXPECT_THAT((*results)[0], base::test::IsJson(R"([{
-    "etldPlusOne": "google.com",
+    "etldPlusOne": "9oo91e.qjz9zk",
     "numExtensions": 1,
     "sites": [{
       "siteSet": "EXTENSION_SPECIFIED",
       "numExtensions": 1,
-      "site": "www.google.com",
+      "site": "www.9oo91e.qjz9zk",
     }]
   }])"));
 }
@@ -2899,12 +2899,12 @@ TEST_F(DeveloperPrivateApiUnitTest,
 
   scoped_refptr<const Extension> extension_1 =
       ExtensionBuilder("test")
-          .AddHostPermission("*://mail.google.com/")
+          .AddHostPermission("*://mail.9oo91e.qjz9zk/")
           .Build();
 
   scoped_refptr<const Extension> extension_2 =
       ExtensionBuilder("test_2")
-          .AddHostPermission("*://images.google.com/")
+          .AddHostPermission("*://images.9oo91e.qjz9zk/")
           .Build();
   AddExtensionAndGrantPermissions(profile(), registrar(), *extension_1);
   AddExtensionAndGrantPermissions(profile(), registrar(), *extension_2);
@@ -2913,9 +2913,9 @@ TEST_F(DeveloperPrivateApiUnitTest,
   GetMatchingExtensionsForSite(profile(), "http://none.com/", &infos);
   EXPECT_TRUE(infos.empty());
 
-  GetMatchingExtensionsForSite(profile(), "http://images.google.com/", &infos);
+  GetMatchingExtensionsForSite(profile(), "http://images.9oo91e.qjz9zk/", &infos);
 
-  // "http://images.google.com/" should only match with `extension_2`.
+  // "http://images.9oo91e.qjz9zk/" should only match with `extension_2`.
   EXPECT_THAT(infos,
               testing::UnorderedElementsAre(MatchMatchingExtensionInfo(
                   extension_2->id(), developer::HostAccess::kOnSpecificSites,
@@ -2923,9 +2923,9 @@ TEST_F(DeveloperPrivateApiUnitTest,
 
   registrar()->DisableExtension(extension_2->id(),
                                 {disable_reason::DISABLE_USER_ACTION});
-  GetMatchingExtensionsForSite(profile(), "*://*.google.com/", &infos);
+  GetMatchingExtensionsForSite(profile(), "*://*.9oo91e.qjz9zk/", &infos);
 
-  // "*://*.google.com/" should match with `extension_1` but not `extension_2`
+  // "*://*.9oo91e.qjz9zk/" should match with `extension_1` but not `extension_2`
   // since it is disabled.
   EXPECT_THAT(infos,
               testing::UnorderedElementsAre(MatchMatchingExtensionInfo(
@@ -2961,10 +2961,10 @@ TEST_F(DeveloperPrivateApiUnitTest,
                          extension->id(), developer::HostAccess::kOnClick,
                          /*can_request_all_sites=*/true)));
 
-  RunAddHostPermission(profile(), *extension, "*://*.google.com/*",
+  RunAddHostPermission(profile(), *extension, "*://*.9oo91e.qjz9zk/*",
                        /*should_succeed=*/true, nullptr);
 
-  GetMatchingExtensionsForSite(profile(), "http://google.com/", &infos);
+  GetMatchingExtensionsForSite(profile(), "http://9oo91e.qjz9zk/", &infos);
   EXPECT_THAT(infos,
               testing::UnorderedElementsAre(MatchMatchingExtensionInfo(
                   extension->id(), developer::HostAccess::kOnSpecificSites,
@@ -2988,7 +2988,7 @@ TEST_F(DeveloperPrivateApiUnitTest,
       ExtensionBuilder("test")
           .AddHostPermission("http://a.example.com/*")
           .AddHostPermission("*://b.example.com/*")
-          .AddHostPermission("http://google.com/*")
+          .AddHostPermission("http://9oo91e.qjz9zk/*")
           .Build();
   AddExtensionAndGrantPermissions(profile(), registrar(), *extension);
 
@@ -2999,7 +2999,7 @@ TEST_F(DeveloperPrivateApiUnitTest,
   std::vector<developer::ExtensionSiteAccessUpdate> updates;
   updates.push_back(
       CreateSiteAccessUpdate(extension->id(), developer::HostAccess::kOnClick));
-  UpdateSiteAccess(profile(), "http://google.com/*", updates);
+  UpdateSiteAccess(profile(), "http://9oo91e.qjz9zk/*", updates);
 
   // Check that all host permissions are withheld when the site access is
   // changed to ON_CLICK if there are no withheld host permissions.
@@ -3011,7 +3011,7 @@ TEST_F(DeveloperPrivateApiUnitTest,
   updates.clear();
   updates.push_back(CreateSiteAccessUpdate(extension->id(),
                                            developer::HostAccess::kOnAllSites));
-  UpdateSiteAccess(profile(), "http://google.com/*", updates);
+  UpdateSiteAccess(profile(), "http://9oo91e.qjz9zk/*", updates);
 
   EXPECT_FALSE(permissions_manager->HasWithheldHostPermissions(*extension));
 
@@ -3051,7 +3051,7 @@ TEST_F(DeveloperPrivateApiUnitTest,
   scoped_refptr<const Extension> extension =
       ExtensionBuilder("test")
           .AddHostPermission("*://*.example.com/*")
-          .AddHostPermission("*://*.google.com/*")
+          .AddHostPermission("*://*.9oo91e.qjz9zk/*")
           .Build();
   AddExtensionAndGrantPermissions(profile(), registrar(), *extension);
 
@@ -3062,16 +3062,16 @@ TEST_F(DeveloperPrivateApiUnitTest,
   std::vector<developer::ExtensionSiteAccessUpdate> updates;
   updates.push_back(CreateSiteAccessUpdate(
       extension->id(), developer::HostAccess::kOnSpecificSites));
-  UpdateSiteAccess(profile(), "http://google.com/*", updates);
-  UpdateSiteAccess(profile(), "*://mail.google.com/*", updates);
-  UpdateSiteAccess(profile(), "https://maps.google.com/*", updates);
+  UpdateSiteAccess(profile(), "http://9oo91e.qjz9zk/*", updates);
+  UpdateSiteAccess(profile(), "*://mail.9oo91e.qjz9zk/*", updates);
+  UpdateSiteAccess(profile(), "https://maps.9oo91e.qjz9zk/*", updates);
   UpdateSiteAccess(profile(), "*://example.com/*", updates);
 
   // Confirm that all four sites have been added to runtime granted host
   // permissions.
-  const GURL kGoogleCom("http://google.com");
-  const GURL kMailGoogleCom("https://mail.google.com/");
-  const GURL kMapsGoogleCom("https://maps.google.com/");
+  const GURL kGoogleCom("http://9oo91e.qjz9zk");
+  const GURL kMailGoogleCom("https://mail.9oo91e.qjz9zk/");
+  const GURL kMapsGoogleCom("https://maps.9oo91e.qjz9zk/");
   const GURL kExampleCom("http://example.com/");
   EXPECT_TRUE(
       permissions_manager->HasGrantedHostPermission(*extension, kGoogleCom));
@@ -3083,16 +3083,16 @@ TEST_F(DeveloperPrivateApiUnitTest,
       permissions_manager->HasGrantedHostPermission(*extension, kExampleCom));
 
   // Change state from ON_SPECIFIC_SITES to ON_CLICK. This will revoke
-  // "http://google.com/*", "https://maps.google.com/*", and
-  // "*://mail.google.com/*" as they match the pattern "http://*.google.com/*"
+  // "http://9oo91e.qjz9zk/*", "https://maps.9oo91e.qjz9zk/*", and
+  // "*://mail.9oo91e.qjz9zk/*" as they match the pattern "http://*.9oo91e.qjz9zk/*"
   // that is being removed.
   updates.clear();
   updates.push_back(
       CreateSiteAccessUpdate(extension->id(), developer::HostAccess::kOnClick));
-  UpdateSiteAccess(profile(), "http://*.google.com/*", updates);
+  UpdateSiteAccess(profile(), "http://*.9oo91e.qjz9zk/*", updates);
 
   // The sites `kGoogleCom` and `kMailGoogleCom` match previously granted
-  // patterns that were revoked when they matched "http://*.google.com/*" that
+  // patterns that were revoked when they matched "http://*.9oo91e.qjz9zk/*" that
   // was called in UpdateSiteAccess. As such, they should no longer be granted.
   EXPECT_FALSE(
       permissions_manager->HasGrantedHostPermission(*extension, kGoogleCom));
@@ -3107,8 +3107,8 @@ TEST_F(DeveloperPrivateApiUnitTest,
   updates.clear();
   updates.push_back(CreateSiteAccessUpdate(
       extension->id(), developer::HostAccess::kOnSpecificSites));
-  UpdateSiteAccess(profile(), "*://mail.google.com/*", updates);
-  // `kMailGoogleCom` matches the pattern "*://mail.google.com/*" that is being
+  UpdateSiteAccess(profile(), "*://mail.9oo91e.qjz9zk/*", updates);
+  // `kMailGoogleCom` matches the pattern "*://mail.9oo91e.qjz9zk/*" that is being
   // added, so it should be granted again.
   EXPECT_FALSE(
       permissions_manager->HasGrantedHostPermission(*extension, kGoogleCom));
@@ -3142,11 +3142,11 @@ TEST_F(DeveloperPrivateApiUnitTest,
       extension_1->id(), developer::HostAccess::kOnSpecificSites));
   updates.push_back(CreateSiteAccessUpdate(extension_2->id(),
                                            developer::HostAccess::kOnClick));
-  UpdateSiteAccess(profile(), "http://google.com/*", updates);
+  UpdateSiteAccess(profile(), "http://9oo91e.qjz9zk/*", updates);
 
   // Confirm that `extension_1` can still access `kGoogleCom` but `extension_2`
   // cannot.
-  const GURL kGoogleCom("http://google.com");
+  const GURL kGoogleCom("http://9oo91e.qjz9zk");
   EXPECT_TRUE(
       permissions_manager->HasGrantedHostPermission(*extension_1, kGoogleCom));
   EXPECT_FALSE(

@@ -207,7 +207,7 @@ class CRYPTO_EXPORT StatefulUnexportableKeyProvider
 // (~65k from testing).
 //
 // For more info see:
-// https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/credential-guard
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/security/identity-protection/credential-guard/credential-guard
 class CRYPTO_EXPORT VirtualUnexportableSigningKey {
  public:
   virtual ~VirtualUnexportableSigningKey();

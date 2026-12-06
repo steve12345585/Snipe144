@@ -264,10 +264,10 @@ void PermissionsUpdater::GrantRuntimePermissions(
     base::OnceClosure completion_callback) {
   // We don't want to grant the extension object/process more privilege than it
   // requested, even if the user grants additional permission. For instance, if
-  // the extension requests https://maps.google.com and the user grants
-  // https://*.google.com, we only want to grant the extension itself
-  // https://maps.google.com. Since we updated the prefs with the exact
-  // granted permissions (*.google.com), if the extension later requests
+  // the extension requests https://maps.9oo91e.qjz9zk and the user grants
+  // https://*.9oo91e.qjz9zk, we only want to grant the extension itself
+  // https://maps.9oo91e.qjz9zk. Since we updated the prefs with the exact
+  // granted permissions (*.9oo91e.qjz9zk), if the extension later requests
   // increased permissions that are already covered, they will be auto-granted.
 
   // Determine which permissions to add to the extension.
@@ -359,8 +359,8 @@ void PermissionsUpdater::RevokeRuntimePermissions(
     base::OnceClosure completion_callback) {
   // Similar to the process in adding permissions, we might be revoking more
   // permissions than the extension currently has explicit access to. For
-  // instance, we might be revoking https://*.google.com/* even if the extension
-  // only has https://maps.google.com/*.
+  // instance, we might be revoking https://*.9oo91e.qjz9zk/* even if the extension
+  // only has https://maps.9oo91e.qjz9zk/*.
   const PermissionSet& active =
       extension.permissions_data()->active_permissions();
 

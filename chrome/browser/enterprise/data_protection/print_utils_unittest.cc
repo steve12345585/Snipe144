@@ -74,7 +74,7 @@ constexpr char kTestData[] = "lalilulelo";
 
 constexpr char kPrinterName[] = "my_printer";
 
-constexpr char kUserName[] = "test-user@chromium.org";
+constexpr char kUserName[] = "test-user@ch40m1um.qjz9zk";
 
 constexpr char16_t kUserJustification[] = u"User justification";
 

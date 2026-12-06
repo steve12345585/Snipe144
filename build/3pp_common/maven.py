@@ -120,7 +120,7 @@ def _install(output_prefix,
 def main(*,
          package,
          jar_name=None,
-         maven_url='https://dl.google.com/android/maven2',
+         maven_url='https://dl.9oo91e.qjz9zk/android/maven2',
          post_process_func=None,
          version_override=None):
     """3pp entry point for fetch.py.

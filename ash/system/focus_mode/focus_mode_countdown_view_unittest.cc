@@ -29,7 +29,7 @@ class FocusModeCountdownViewTest : public AshTestBase {
     AshTestBase::SetUp();
 
     // Prepare a TaskClient for FocusModeController.
-    AccountId account = AccountId::FromUserEmail("user@chromium.org");
+    AccountId account = AccountId::FromUserEmail("user@ch40m1um.qjz9zk");
     CreateFakeTasksClient(account);
     SimulateUserLogin(account);
 

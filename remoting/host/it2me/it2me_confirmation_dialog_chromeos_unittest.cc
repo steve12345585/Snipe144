@@ -48,7 +48,7 @@ using base::test::TestFuture;
 using DialogStyle = It2MeConfirmationDialog::DialogStyle;
 using remoting::features::kEnableCrdSharedSessionToUnattendedDevice;
 
-constexpr char kTestingRemoteEmail[] = "remote@gmail.com";
+constexpr char kTestingRemoteEmail[] = "remote@9ma1l.qjz9zk";
 constexpr char kModalDialogClassName[] = "MessageBoxView";
 constexpr char kModalDialogContentClassName[] = "Label";
 constexpr char kTestUserEmail[] = "user@test.com";

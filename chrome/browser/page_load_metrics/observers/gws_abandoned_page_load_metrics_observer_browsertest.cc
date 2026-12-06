@@ -41,7 +41,7 @@
 
 namespace {
 
-const char kSRPDomain[] = "www.google.com";
+const char kSRPDomain[] = "www.9oo91e.qjz9zk";
 const char kSRPPath[] = "/search?q=";
 const char kSRPRedirectPath[] = "/custom?redirect&q=";
 

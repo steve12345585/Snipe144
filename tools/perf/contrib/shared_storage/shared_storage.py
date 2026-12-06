@@ -153,7 +153,7 @@ class SharedStoragePerfBase(perf_benchmark.PerfBenchmark):
         xvfb_process=self.xvfb_process)
 
 
-@benchmark.Info(emails=['cammie@chromium.org'],
+@benchmark.Info(emails=['cammie@ch40m1um.qjz9zk'],
                 component='Blink>Storage>SharedStorage',
                 documentation_url='')
 class SharedStoragePerfFreshDB(SharedStoragePerfBase):
@@ -164,7 +164,7 @@ class SharedStoragePerfFreshDB(SharedStoragePerfBase):
     return 'shared_storage.fresh'
 
 
-@benchmark.Info(emails=['cammie@chromium.org'],
+@benchmark.Info(emails=['cammie@ch40m1um.qjz9zk'],
                 component='Blink>Storage>SharedStorage',
                 documentation_url='')
 class SharedStoragePerfSmallDB(SharedStoragePerfBase):
@@ -175,7 +175,7 @@ class SharedStoragePerfSmallDB(SharedStoragePerfBase):
     return 'shared_storage.small'
 
 
-@benchmark.Info(emails=['cammie@chromium.org'],
+@benchmark.Info(emails=['cammie@ch40m1um.qjz9zk'],
                 component='Blink>Storage>SharedStorage',
                 documentation_url='')
 class SharedStoragePerfMediumDB(SharedStoragePerfBase):
@@ -186,7 +186,7 @@ class SharedStoragePerfMediumDB(SharedStoragePerfBase):
     return 'shared_storage.medium'
 
 
-@benchmark.Info(emails=['cammie@chromium.org'],
+@benchmark.Info(emails=['cammie@ch40m1um.qjz9zk'],
                 component='Blink>Storage>SharedStorage',
                 documentation_url='')
 class SharedStoragePerfLargeDB(SharedStoragePerfBase):

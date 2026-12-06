@@ -61,8 +61,8 @@ constexpr char kTabUrl1SubDomainHost[] = "example.child.com";
 constexpr char kTabUrl1FrontSubDomainHost[] = "sub.example.com";
 constexpr char kTabUrl2Host[] = "www.company.org";
 constexpr char kTabUrlRedirectHost[] = "redirect-url.com";
-constexpr char kTabGoogleHost[] = "www.google.com";
-constexpr char kTabGoogleDocsHost[] = "docs.google.com";
+constexpr char kTabGoogleHost[] = "www.9oo91e.qjz9zk";
+constexpr char kTabGoogleDocsHost[] = "docs.9oo91e.qjz9zk";
 
 // Fake delegate implementation for the `OnTaskNotificationsManager` to minimize
 // dependency on Ash UI.

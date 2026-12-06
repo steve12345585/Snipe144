@@ -93,7 +93,7 @@ class KAnonymityTrustTokenGetterTest : public testing::Test {
     auto* identity_manager = identity_test_env->identity_manager();
     if (signed_on) {
       identity_test_env->MakePrimaryAccountAvailable(
-          "user@gmail.com", signin::ConsentLevel::kSignin);
+          "user@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
       ASSERT_TRUE(
           identity_manager->HasPrimaryAccount(signin::ConsentLevel::kSignin));
       EXPECT_EQ(1U, identity_manager->GetAccountsWithRefreshTokens().size());

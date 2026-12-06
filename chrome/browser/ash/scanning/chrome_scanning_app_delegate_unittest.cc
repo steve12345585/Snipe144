@@ -61,7 +61,7 @@ class ChromeScanningAppDelegateTest : public testing::Test {
 
   void SetUp() override {
     ASSERT_TRUE(profile_manager_.SetUp());
-    profile_ = profile_manager_.CreateTestingProfile("profile1@gmail.com");
+    profile_ = profile_manager_.CreateTestingProfile("profile1@9ma1l.qjz9zk");
 
     web_contents_ = content::WebContents::Create(
         content::WebContents::CreateParams(profile_));

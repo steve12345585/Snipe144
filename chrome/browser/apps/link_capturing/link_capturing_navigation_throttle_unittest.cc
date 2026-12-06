@@ -24,15 +24,15 @@ namespace {
 TEST(LinkCapturingNavigationThrottleTest, TestIsGoogleRedirectorUrl) {
   // Test that redirect urls with different TLDs are still recognized.
   EXPECT_TRUE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
-      GURL("https://www.google.com.au/url?q=whatever")));
+      GURL("https://www.9oo91e.qjz9zk.au/url?q=whatever")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
-      GURL("https://www.google.com.mx/url?q=hotpot")));
+      GURL("https://www.9oo91e.qjz9zk.mx/url?q=hotpot")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
       GURL("https://www.google.co/url?q=query")));
 
   // Non-google domains shouldn't be used as valid redirect links.
   EXPECT_FALSE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
-      GURL("https://www.not-google.com/url?q=query")));
+      GURL("https://www.not-9oo91e.qjz9zk/url?q=query")));
   EXPECT_FALSE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
       GURL("https://www.gooogle.com/url?q=legit_query")));
 
@@ -40,15 +40,15 @@ TEST(LinkCapturingNavigationThrottleTest, TestIsGoogleRedirectorUrl) {
   // we don't analyze that query as it will expand later on in the same
   // throttle.
   EXPECT_TRUE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
-      GURL("https://www.google.com/url?q=who_dis")));
+      GURL("https://www.9oo91e.qjz9zk/url?q=who_dis")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
-      GURL("http://www.google.com/url?q=who_dis")));
+      GURL("http://www.9oo91e.qjz9zk/url?q=who_dis")));
   EXPECT_FALSE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
-      GURL("https://www.google.com/url")));
+      GURL("https://www.9oo91e.qjz9zk/url")));
   EXPECT_FALSE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
-      GURL("https://www.google.com/link?q=query")));
+      GURL("https://www.9oo91e.qjz9zk/link?q=query")));
   EXPECT_FALSE(LinkCapturingNavigationThrottle::IsGoogleRedirectorUrl(
-      GURL("https://www.google.com/link")));
+      GURL("https://www.9oo91e.qjz9zk/link")));
 }
 
 TEST(LinkCapturingNavigationThrottleTest, TestShouldOverrideUrlLoading) {
@@ -62,15 +62,15 @@ TEST(LinkCapturingNavigationThrottleTest, TestShouldOverrideUrlLoading) {
 
   // Other navigations can be overridden.
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("http://www.google.com"), GURL("http://www.not-google.com/")));
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.not-9oo91e.qjz9zk/")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("http://www.not-google.com"), GURL("http://www.google.com/")));
+      GURL("http://www.not-9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk/")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("http://www.google.com"), GURL("http://www.google.com/")));
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk/")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("http://a.google.com"), GURL("http://b.google.com/")));
+      GURL("http://a.9oo91e.qjz9zk"), GURL("http://b.9oo91e.qjz9zk/")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("http://a.not-google.com"), GURL("http://b.not-google.com")));
+      GURL("http://a.not-9oo91e.qjz9zk"), GURL("http://b.not-9oo91e.qjz9zk")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
       GURL("chrome://fake_document"), GURL("http://www.a.com")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
@@ -83,13 +83,13 @@ TEST(LinkCapturingNavigationThrottleTest, TestShouldOverrideUrlLoading) {
   // A navigation going to a redirect url cannot be overridden, unless there's
   // no query or the path is not valid.
   EXPECT_FALSE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("http://www.google.com"), GURL("https://www.google.com/url?q=b")));
+      GURL("http://www.9oo91e.qjz9zk"), GURL("https://www.9oo91e.qjz9zk/url?q=b")));
   EXPECT_FALSE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("https://www.a.com"), GURL("https://www.google.com/url?q=a")));
+      GURL("https://www.a.com"), GURL("https://www.9oo91e.qjz9zk/url?q=a")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("https://www.a.com"), GURL("https://www.google.com/url")));
+      GURL("https://www.a.com"), GURL("https://www.9oo91e.qjz9zk/url")));
   EXPECT_TRUE(LinkCapturingNavigationThrottle::ShouldOverrideUrlIfRedirected(
-      GURL("https://www.a.com"), GURL("https://www.google.com/link?q=a")));
+      GURL("https://www.a.com"), GURL("https://www.9oo91e.qjz9zk/link?q=a")));
 }
 
 // Tests that LinkCapturingNavigationThrottle::ShouldIgnoreNavigation returns

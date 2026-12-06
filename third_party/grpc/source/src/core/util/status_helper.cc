@@ -42,7 +42,7 @@ namespace grpc_core {
 
 namespace {
 
-#define TYPE_URL_PREFIX "type.googleapis.com/grpc.status."
+#define TYPE_URL_PREFIX "type.9oo91eapis.qjz9zk/grpc.status."
 #define TYPE_INT_TAG "int."
 #define TYPE_STR_TAG "str."
 #define TYPE_TIME_TAG "time."

@@ -596,7 +596,7 @@ class ProxyAuthLockscreenWebUiTest : public LockscreenWebUiTest {
     // Finish setting up the proxy, now that the EmbeddedTestServer has started.
     CHECK(embedded_test_server()->Started());
     proxy_server_.EnableConnectProxy({net::HostPortPair::FromURL(
-        embedded_test_server()->GetURL("accounts.google.com", "/"))});
+        embedded_test_server()->GetURL("accounts.9oo91e.qjz9zk", "/"))});
     proxy_server_.StartAcceptingConnections();
 
     LockscreenWebUiTest::SetUpOnMainThread();
@@ -1175,12 +1175,12 @@ IN_PROC_BROWSER_TEST_F(SamlUnlockTest, SAMLBlocklistNavigationDisallowed) {
 
   ASSERT_TRUE(reauth_dialog_helper);
 
-  // TODO(https://issuetracker.google.com/290830337): Make this test class
+  // TODO(https://issuetracker.9oo91e.qjz9zk/290830337): Make this test class
   // support propagating device policies to prefs with the logic in
   // `LoginProfilePolicyProvider`, and instead of setting prefs here directly,
   // just set the right device policies using
   // `DeviceStateMixin::RequestDevicePolicyUpdate`.
-  // TODO(https://issuetracker.google.com/290821299): Add browser tests for
+  // TODO(https://issuetracker.9oo91e.qjz9zk/290821299): Add browser tests for
   // allowlisting.
   Profile::FromBrowserContext(
       BrowserContextHelper::Get()->GetLockScreenBrowserContext())

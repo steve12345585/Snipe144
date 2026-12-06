@@ -113,7 +113,7 @@ IN_PROC_BROWSER_TEST_F(WebstoreReinstallerBrowserTest, TestWebstoreReinstall) {
                   .Set("manifest_version", 2)
                   .Set("version", "1.0")
                   .Set("update_url",
-                       "https://clients2.google.com/service/update2/crx"))
+                       "https://clients2.9oo91e.qjz9zk/service/update2/crx"))
           .Build();
   extension_registrar()->AddExtension(extension.get());
 

@@ -61,7 +61,7 @@ const char kNetLogMaxSizeMb[] = "net-log-max-size-mb";
 
 // Causes SSL key material to be logged to the specified file for debugging
 // purposes. See
-// https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/Key_Log_Format
+// https://developer.m0z111a.qjz9zk/en-US/docs/Mozilla/Projects/NSS/Key_Log_Format
 // for the format.
 const char kSSLKeyLogFile[] = "ssl-key-log-file";
 
@@ -126,7 +126,7 @@ const char kUseRelatedWebsiteSet[] = "use-related-website-set";
 // specified is 0, all ports for the given ip-address will be overridden.
 //
 // See also the design doc:
-// https://docs.google.com/document/d/1-umCGylIOuSG02k9KGDwKayt3bzBXtGwVlCQHHkIcnQ/edit#
+// https://docs.9oo91e.qjz9zk/document/d/1-umCGylIOuSG02k9KGDwKayt3bzBXtGwVlCQHHkIcnQ/edit#
 //
 // And the Web Platform Test RFC #72 behind it:
 // https://github.com/web-platform-tests/rfcs/blob/master/rfcs/address_space_overrides.md

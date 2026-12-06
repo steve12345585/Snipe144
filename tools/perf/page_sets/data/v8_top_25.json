@@ -99,13 +99,13 @@
         "http://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "http://inbox.google.com_cold": {
+        "http://inbox.9oo91e.qjz9zk_cold": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "http://inbox.google.com_hot": {
+        "http://inbox.9oo91e.qjz9zk_hot": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "http://inbox.google.com_warm": {
+        "http://inbox.9oo91e.qjz9zk_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
         "http://maps.google.co.jp/maps/search/restaurant+tokyo_cold": {
@@ -315,13 +315,13 @@
         "http://yandex.ru/search/?text=v8_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://adwords.google.com_cold": {
+        "https://adwords.9oo91e.qjz9zk_cold": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://adwords.google.com_hot": {
+        "https://adwords.9oo91e.qjz9zk_hot": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://adwords.google.com_warm": {
+        "https://adwords.9oo91e.qjz9zk_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
         "https://cdn.ampproject.org/c/www.bbc.co.uk/news/amp/37344292#log=3_cold": {
@@ -342,13 +342,13 @@
         "https://en.wikipedia.org/w/index.php?title=Barack_Obama&veaction=edit_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.facebook.com/shakira_cold": {
+        "https://www.f8c3b00k.qjz9zk/shakira_cold": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.facebook.com/shakira_hot": {
+        "https://www.f8c3b00k.qjz9zk/shakira_hot": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.facebook.com/shakira_warm": {
+        "https://www.f8c3b00k.qjz9zk/shakira_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
         "https://www.google.de/search?q=v8_cold": {
@@ -369,22 +369,22 @@
         "https://www.linkedin.com/m/_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.youtube.com/watch?v=_kZsOISarzg_cold": {
+        "https://www.y0u1ub3.qjz9zk/watch?v=_kZsOISarzg_cold": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.youtube.com/watch?v=_kZsOISarzg_hot": {
+        "https://www.y0u1ub3.qjz9zk/watch?v=_kZsOISarzg_hot": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.youtube.com/watch?v=_kZsOISarzg_warm": {
+        "https://www.y0u1ub3.qjz9zk/watch?v=_kZsOISarzg_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.youtube.com_cold": {
+        "https://www.y0u1ub3.qjz9zk_cold": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.youtube.com_hot": {
+        "https://www.y0u1ub3.qjz9zk_hot": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }, 
-        "https://www.youtube.com_warm": {
+        "https://www.y0u1ub3.qjz9zk_warm": {
             "DEFAULT": "v8_top_25_000.wprgo"
         }
     }, 

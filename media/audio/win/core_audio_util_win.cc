@@ -345,7 +345,7 @@ ChannelLayout GetChannelLayout(
   // Left speaker, the next least significant bit corresponds to the Front
   // Right speaker, and so on, continuing in the order defined in KsMedia.h.
   // See
-  // http://msdn.microsoft.com/en-us/library/windows/hardware/ff537083.aspx
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/hardware/ff537083.aspx
   // for more details.
   ChannelConfig channel_config = mix_format.GetExtensible()->dwChannelMask;
 
@@ -800,7 +800,7 @@ std::string CoreAudioUtil::GetAudioControllerID(IMMDevice* device) {
   // Windows uses device container to represent the same physical device
   // regardless of the number of devices nodes. The container id is a GUID
   // and can be retrieved by using the `DEVPKEY_Device_ContainerId`.
-  // https://learn.microsoft.com/en-us/windows-hardware/drivers/install/devpkey-device-containerid.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/install/devpkey-device-containerid.
   ComPtr<IPropertyStore> properties;
   base::win::ScopedPropVariant instance_id;
   if (FAILED(device->OpenPropertyStore(STGM_READ, &properties)) ||

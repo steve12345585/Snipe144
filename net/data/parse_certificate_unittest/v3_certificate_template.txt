@@ -1,5 +1,5 @@
 # This is cert.pem from BoringSSL's tests.
-# https://boringssl.googlesource.com/boringssl/+/5acc423517ec9d53e6cf2cd1b968405e0972c745/ssl/test/runner/cert.pem
+# https://boringssl.9oo91esource.qjz9zk/boringssl/+/5acc423517ec9d53e6cf2cd1b968405e0972c745/ssl/test/runner/cert.pem
 
 # This file is itself valid ascii-der, however uses comments to name various
 # sections (using BEGIN and END). These named sections can be overlapping, and

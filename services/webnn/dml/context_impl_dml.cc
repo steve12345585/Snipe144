@@ -46,7 +46,7 @@ ContextImplDml::BackendForTesting* g_backend_for_testing = nullptr;
 }  // namespace
 
 // The context properties follow the supported feature level on the platform.
-// https://learn.microsoft.com/en-us/windows/ai/directml/dml-feature-level-history
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-feature-level-history
 //
 // TODO(crbug.com/345271830): update the context properties based on a certain
 // feature level once there is a bundled DirectML.dll.
@@ -104,29 +104,29 @@ ContextProperties ContextImplDml::GetProperties(
       {/*input=*/{DataTypeConstraint::kAllDataTypesAtLeast8bits, kMaxRank},
        /*constant=*/{DataTypeConstraint::kAllDataTypesAtLeast8bits, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_argmax_operator_desc#tensor-support
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_argmin_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_argmax_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_argmin_operator_desc#tensor-support
        /*arg_min_max_input=*/
        {DataTypeConstraint::kAllDataTypesAtLeast8bits, kMaxRank},
        /*arg_min_max_output=*/{DataTypeConstraint::kInt32To64, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_batch_normalization_operator_desc#tensor-support
        /*batch_normalization_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
        /*batch_normalization_mean=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_cast_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_cast_operator_desc#tensor-support
        /*cast_input=*/
        {DataTypeConstraint::kAllDataTypesAtLeast8bits, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_clip_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_clip_operator_desc#tensor-support
        /*clamp_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_join_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_join_operator_desc#tensor-support
        /*concat_inputs=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_convolution_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_convolution_operator_desc#tensor-support
        /*conv2d_input=*/{DataTypeConstraint::kFloat16To32, {3, 5}},
        /*conv2d_bias=*/
        {DataTypeConstraint::kFloat16To32, SupportedRanks::Exactly(1)},
@@ -134,49 +134,49 @@ ContextProperties ContextImplDml::GetProperties(
        /*conv_transpose2d_bias=*/
        {DataTypeConstraint::kFloat16To32, SupportedRanks::Exactly(1)},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_cumulative_summation_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_cumulative_summation_operator_desc#tensor-support
        /*cumulative_sum_input=*/{kFloat16To32Ints32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_dequantize_linear_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_dequantize_linear_operator_desc#tensor-support
        /*dequantize_linear_input=*/{kInts8To32, kMaxRank},
        /*dequantize_linear_scale=*/{DataTypeConstraint::kFloat32, kMaxRank},
        /*dequantize_linear_zero_point=*/{kInts8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_add_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_add_operator_desc#tensor-support
        /*add_input=*/{kFloat16To32Ints32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_subtract_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_subtract_operator_desc#tensor-support
        /*sub_input=*/{kFloat16To32Ints32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_multiply_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_multiply_operator_desc#tensor-support
        /*mul_input=*/{kFloat16To32Ints32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_divide_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_divide_operator_desc#tensor-support
        /*div_input=*/{kFloat16To32Ints32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_max_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_max_operator_desc#tensor-support
        /*max_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_min_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_min_operator_desc#tensor-support
        /*min_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_pow_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_pow_operator_desc#tensor-support
        /*pow_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_equals_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_equals_operator_desc#tensor-support
        /*equal_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_greater_than_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_greater_than_operator_desc#tensor-support
        /*greater_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_greater_than_or_equal_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_greater_than_or_equal_operator_desc#tensor-support
        /*greater_or_equal_input=*/
        {kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_less_than_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_less_than_operator_desc#tensor-support
        /*lesser_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_less_than_or_equal_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_less_than_or_equal_operator_desc#tensor-support
        /*lesser_or_equal_input=*/
        {kFloat16To32Ints8To32, kMaxRank},
 
@@ -184,54 +184,54 @@ ContextProperties ContextImplDml::GetProperties(
        // DML_OPERATOR_ELEMENT_WISE_LOGICAL_NOT.
        /*not_equal_input=*/{kUint8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_and_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_and_operator_desc#tensor-support
        /*logical_and_input=*/{kUint8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_or_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_or_operator_desc#tensor-support
        /*logical_or_input=*/{kUint8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_xor_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_xor_operator_desc#tensor-support
        /*logical_xor_input=*/{kUint8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_not_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_logical_not_operator_desc#tensor-support
        /*logical_not_input=*/{kUint8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_is_nan_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_is_nan_operator_desc#tensor-support
        /*is_nan_input=*/{DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_is_infinity_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_is_infinity_operator_desc#tensor-support
        /*is_infinite_input=*/{DataTypeConstraint::kFloat16To32, kMaxRank},
 
        /*logical_output=*/kUint8To32,
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_abs_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_abs_operator_desc#tensor-support
        /*abs_input=*/
        {DataTypeConstraint::kFloat16To32Int8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_ceil_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_ceil_operator_desc#tensor-support
        /*ceil_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_cos_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_cos_operator_desc#tensor-support
        /*cos_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_erf_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_erf_operator_desc#tensor-support
        /*erf_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_exp_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_exp_operator_desc#tensor-support
        /*exp_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_floor_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_floor_operator_desc#tensor-support
        /*floor_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_identity_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_identity_operator_desc#tensor-support
        /*identity_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_log_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_log_operator_desc#tensor-support
        /*log_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
@@ -239,65 +239,65 @@ ContextProperties ContextImplDml::GetProperties(
        // data type limits is set based on the spec.
        // DML_ELEMENT_WISE_NEGATE_OPERATOR_DESC introduced in feature level 5.0
        // also supports int64.
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_negate_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_negate_operator_desc#tensor-support
        /*neg_input=*/
        {DataTypeConstraint::kFloat16To32Int8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_recip_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_recip_operator_desc#tensor-support
        /*reciprocal_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_round_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_round_operator_desc#tensor-support
        /*round_even_input*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_sign_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_sign_operator_desc#tensor-support
        /*sign_input=*/
        {DataTypeConstraint::kFloat16To32Int8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_sin_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_sin_operator_desc#tensor-support
        /*sin_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_sqrt_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_sqrt_operator_desc#tensor-support
        /*sqrt_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_tan_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_tan_operator_desc#tensor-support
        /*tan_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_elu_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_elu_operator_desc#tensor-support
        /*elu_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
        // Expand is emulated by identity.
        /*expand_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gather_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gather_operator_desc#tensor-support
        /*gather_input=*/{kFloat16To32Ints8To32, kMaxRank},
        /*gather_indices=*/{kGatherScatterIndicesSupportedDataTypes, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gather_elements_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gather_elements_operator_desc#tensor-support
        /*gather_elements_input=*/{kFloat16To32Ints8To32, kMaxRank},
        /*gather_elements_indices=*/
        {kGatherScatterIndicesSupportedDataTypes, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gather_nd_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gather_nd_operator_desc#tensor-support
        /*gather_nd_input=*/{kFloat16To32Ints8To32, kMaxRank},
        /*gather_nd_indices=*/
        {kGatherScatterIndicesSupportedDataTypes, kMaxRank},
 
        // Gelu is emulated when the feature level is less than 5.1.
-       // https://learn.microsoft.com/en-us/windows/ai/directml/api/ns-directml-dml_activation_gelu_operator_desc#availability
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/api/ns-directml-dml_activation_gelu_operator_desc#availability
        /*gelu_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gemm_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gemm_operator_desc#tensor-support
        /*gemm_a=*/{DataTypeConstraint::kFloat16To32, {2, 4}},
        /*gemm_c=*/{DataTypeConstraint::kFloat16To32, SupportedRanks::UpTo(2)},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_gru_operator_desc#tensor-support
        /*gru_input=*/
        {DataTypeConstraint::kFloat16To32, SupportedRanks::Exactly(3)},
        /*gru_bias=*/
@@ -309,16 +309,16 @@ ContextProperties ContextImplDml::GetProperties(
        /*gru_cell_bias=*/
        {DataTypeConstraint::kFloat16To32, SupportedRanks::Exactly(1)},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_hard_sigmoid_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_hard_sigmoid_operator_desc#tensor-support
        /*hard_sigmoid_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
        // HardSwish is emulated when the feature level is less than 6.2.
-       // https://learn.microsoft.com/en-us/windows/ai/directml/api/ns-directml-dml_activation_hard_swish_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/api/ns-directml-dml_activation_hard_swish_operator_desc#tensor-support
        /*hard_swish_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_mean_variance_normalization1_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_mean_variance_normalization1_operator_desc#tensor-support
        /*instance_normalization_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
        /*instance_normalization_scale=*/
@@ -326,15 +326,15 @@ ContextProperties ContextImplDml::GetProperties(
        /*layer_normalization_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_leaky_relu_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_leaky_relu_operator_desc#tensor-support
        /*leaky_relu_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_linear_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_linear_operator_desc#tensor-support
        /*linear_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_lstm_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_lstm_operator_desc#tensor-support
        /*lstm_input=*/
        {DataTypeConstraint::kFloat16To32, SupportedRanks::Exactly(3)},
        /*lstm_bias=*/
@@ -351,26 +351,26 @@ ContextProperties ContextImplDml::GetProperties(
        /*matmul_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_padding_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_padding_operator_desc#tensor-support
        /*pad_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_average_pooling_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_average_pooling_operator_desc#tensor-support
        /*average_pool2d_input=*/{DataTypeConstraint::kFloat16To32, {4, 5}},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_lp_pooling_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_lp_pooling_operator_desc#tensor-support
        /*l2_pool2d_input=*/{DataTypeConstraint::kFloat16To32, {4, 5}},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_max_pooling_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_max_pooling_operator_desc#tensor-support
        /*max_pool2d_input=*/{kFloat16To32Ints8, {4, 5}},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_parameterized_relu_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_parameterized_relu_operator_desc#tensor-support
        /*prelu_input=*/{DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_quantize_linear_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_quantize_linear_operator_desc#tensor-support
        /*quantize_linear_input=*/{DataTypeConstraint::kFloat32, kMaxRank},
        /*quantize_linear_zero_point=*/{DataTypeConstraint::kInts8, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_reduce_operator_desc#tensor-support-according-to-function
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_reduce_operator_desc#tensor-support-according-to-function
        /*reduce_l1_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
        /*reduce_l2_input=*/
@@ -389,11 +389,11 @@ ContextProperties ContextImplDml::GetProperties(
        /*reduce_sum_square_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_relu_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_relu_operator_desc#tensor-support
        /*relu_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_resample_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_resample_operator_desc#tensor-support
        /*resample2d_input=*/
        {DataTypeConstraint::kFloat16To32, SupportedRanks::Exactly(4)},
 
@@ -403,45 +403,45 @@ ContextProperties ContextImplDml::GetProperties(
        // Reverse is emulated by slice.
        /*reverse_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_scatter_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_scatter_operator_desc#tensor-support
        /*scatter_elements_input=*/{kFloat16To32Ints8To32, kMaxRank},
        /*scatter_elements_indices=*/
        {kGatherScatterIndicesSupportedDataTypes, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_scatter_nd_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_scatter_nd_operator_desc#tensor-support
        /*scatter_nd_input=*/{kFloat16To32Ints8To32, kMaxRank},
        /*scatter_nd_indices=*/
        {kGatherScatterIndicesSupportedDataTypes, kMaxRank},
        /*scatter_nd_updates=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_sigmoid_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_sigmoid_operator_desc#tensor-support
        /*sigmoid_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_slice_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_slice_operator_desc#tensor-support
        /*slice_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
        // Softmax is emulated when the feature level is less than 5.1.
-       // https://learn.microsoft.com/en-us/windows/ai/directml/api/ns-directml-dml_activation_softmax1_operator_desc#availability
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/api/ns-directml-dml_activation_softmax1_operator_desc#availability
        /*softmax_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_relu_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_relu_operator_desc#tensor-support
        /*softplus_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_softsign_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_softsign_operator_desc#tensor-support
        /*softsign_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_split_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_split_operator_desc#tensor-support
        /*split_input=*/{kFloat16To32Ints8To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_activation_tanh_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_activation_tanh_operator_desc#tensor-support
        /*tanh_input=*/
        {DataTypeConstraint::kFloat16To32, kMaxRank},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_tile_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_tile_operator_desc#tensor-support
        /*tile_input=*/
        {DataTypeConstraint::kAllDataTypesAtLeast8bits, kMaxRank},
 
@@ -454,10 +454,10 @@ ContextProperties ContextImplDml::GetProperties(
        // DML_ELEMENT_WISE_IDENTITY_OPERATOR_DESC and DML_SLICE_OPERATOR_DESC
        // when the feature level is less than 5.1, or for ranks higher than 4
        // so the data type limit is set based on these ops.
-       // https://learn.microsoft.com/en-us/windows/ai/directml/api/ns-directml-dml_diagonal_matrix1_operator_desc#tensor-support
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/api/ns-directml-dml_diagonal_matrix1_operator_desc#tensor-support
        /*triangular_input=*/{kFloat16To32Ints32, {2, 8}},
 
-       // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_if_operator_desc
+       // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_element_wise_if_operator_desc
        /*where_condition=*/{DataTypeConstraint::kUint8, kMaxRank},
        /*where_value=*/{kFloat16To32Ints8To32, kMaxRank}});
 
@@ -666,7 +666,7 @@ ContextImplDml::CreateTensorImpl(
   }
 
   // DML requires resources to be in multiple of 4 bytes.
-  // https://learn.microsoft.com/en-us/windows/ai/directml/dml-helper-functions#dmlcalcbuffertensorsize
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-helper-functions#dmlcalcbuffertensorsize
   constexpr uint64_t kDMLBufferAlignment = 4ull;
   if (std::numeric_limits<uint64_t>::max() - kDMLBufferAlignment <
       static_cast<uint64_t>(tensor_info->descriptor.PackedByteLength())) {
@@ -736,7 +736,7 @@ ContextImplDml::CreateTensorFromSharedImageImpl(
     WebNNTensorImpl::RepresentationPtr representation) {
   // Validate D3D12 buffer size matches TensorInfo.
   // DML requires resources to be in multiple of 4 bytes.
-  // https://learn.microsoft.com/en-us/windows/ai/directml/dml-helper-functions#dmlcalcbuffertensorsize
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-helper-functions#dmlcalcbuffertensorsize
   if (representation->GetD3D12Buffer()->GetDesc().Width !=
       base::bits::AlignUp(
           static_cast<uint64_t>(tensor_info->descriptor.PackedByteLength()),

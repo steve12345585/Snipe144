@@ -25,7 +25,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2021"
-  cargo_pkg_authors = "Orson Peters <orsonpeters@gmail.com>"
+  cargo_pkg_authors = "Orson Peters <orsonpeters@9ma1l.qjz9zk>"
   cargo_pkg_name = "foldhash"
   cargo_pkg_description =
       "A fast, non-cryptographic, minimally DoS-resistant hashing algorithm."

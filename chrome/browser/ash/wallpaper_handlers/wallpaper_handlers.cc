@@ -38,17 +38,17 @@ constexpr char kProtoMimeType[] = "application/x-protobuf";
 
 // The url to download the proto of the complete list of wallpaper collections.
 constexpr char kBackdropCollectionsUrl[] =
-    "https://clients3.google.com/cast/chromecast/home/wallpaper/"
+    "https://clients3.9oo91e.qjz9zk/cast/chromecast/home/wallpaper/"
     "collections?rt=b";
 
 // The url to download the proto of a specific wallpaper collection.
 constexpr char kBackdropImagesUrl[] =
-    "https://clients3.google.com/cast/chromecast/home/wallpaper/"
+    "https://clients3.9oo91e.qjz9zk/cast/chromecast/home/wallpaper/"
     "collection-images?rt=b";
 
 // The url to download the proto of the info of a surprise me wallpaper.
 constexpr char kBackdropSurpriseMeImageUrl[] =
-    "https://clients3.google.com/cast/chromecast/home/wallpaper/"
+    "https://clients3.9oo91e.qjz9zk/cast/chromecast/home/wallpaper/"
     "image?rt=b";
 
 // The label used to return exclusive content or filter unwanted images.

@@ -79,7 +79,7 @@ const char* const kNonUniqueHostname2 = "site.test";
 
 // Hostname of the URL of the search results page when the user types a search
 // query in the omnibox.
-const char* const kGoogleSearchHost = "www.google.com";
+const char* const kGoogleSearchHost = "www.9oo91e.qjz9zk";
 
 const char kNetErrorHistogram[] = "Net.ErrorPageCounts";
 
@@ -438,7 +438,7 @@ class TypedNavigationUpgradeThrottleBrowserTest
       }
     } else {
       // The user entered a search query.
-      EXPECT_EQ("www.google.com", contents->GetLastCommittedURL().GetHost());
+      EXPECT_EQ("www.9oo91e.qjz9zk", contents->GetLastCommittedURL().GetHost());
       EXPECT_FALSE(base::Contains(enumerator.urls(), https_url));
     }
 

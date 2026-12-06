@@ -41,8 +41,8 @@ constexpr char kAcceleratorModificationActionKey[] = "action";
 constexpr char kAcceleratorStateKey[] = "state";
 constexpr char kAcceleratorTypeKey[] = "type";
 constexpr char kAcceleratorKeyStateKey[] = "key_state";
-constexpr char kFakeUserEmail[] = "fakeuser@gmail.com";
-constexpr char kFakeUserEmail2[] = "fakeuser2@gmail.com";
+constexpr char kFakeUserEmail[] = "fakeuser@9ma1l.qjz9zk";
+constexpr char kFakeUserEmail2[] = "fakeuser2@9ma1l.qjz9zk";
 
 class UpdatedAcceleratorsObserver
     : public ash::AshAcceleratorConfiguration::Observer {

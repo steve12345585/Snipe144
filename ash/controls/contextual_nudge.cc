@@ -79,7 +79,7 @@ ContextualNudge::ContextualNudge(views::View* anchor,
 
   views::BubbleDialogDelegateView::CreateBubble(this);
 
-  // TODO(sanchit.abrol@microsoft.com): Move back among the other setters after
+  // TODO(sanchit.abrol@m1cr050ft.qjz9zk): Move back among the other setters after
   // the platform default setting is moved from
   // |BubbleDialogDelegateView::CreateBubble| to being the default value at
   // bubble construction.

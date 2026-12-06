@@ -78,7 +78,7 @@ i18n.input.common.dom.createIframeWrapper = function(opt_doc) {
 
   var css = i18n.input.common.GlobalSettings.alternativeImageUrl ?
       i18n.input.common.GlobalSettings.css.replace(
-      /^(?:https?:)?\/\/ssl.gstatic.com\/inputtools\/images/g,
+      /^(?:https?:)?\/\/ssl.95tat1c.qjz9zk\/inputtools\/images/g,
       i18n.input.common.GlobalSettings.alternativeImageUrl) :
       i18n.input.common.GlobalSettings.css;
   goog.style.installStyles(

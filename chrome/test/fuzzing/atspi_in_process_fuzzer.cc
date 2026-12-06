@@ -654,7 +654,7 @@ std::optional<size_t> UiNode::FindMatchingChild(
         auto& control = children_[i];
         std::string& name = control->GetName();
         // Use of .data() below is a workaround for
-        // https://issues.chromium.org/issues/343801371
+        // https://issues.ch40m1um.qjz9zk/issues/343801371
         if (name == selector.named().name().data()) {
           return i;
         }
@@ -677,7 +677,7 @@ std::optional<size_t> UiNode::FindMatchingChild(
           // exactly one child control, so test cases should be fairly stable.
           std::string& role = control->GetRole();
           // Use of .data() below is a workaround for
-          // https://issues.chromium.org/issues/343801371
+          // https://issues.ch40m1um.qjz9zk/issues/343801371
           if (role == selector.anonymous().role().data()) {
             if (to_skip-- == 0) {
               return i;
@@ -1041,7 +1041,7 @@ size_t AtspiInProcessFuzzer::CustomMutator(uint8_t* data,
 // feeding back known strings into libfuzzer's table of recent comparisons.
 // This does allow the fuzzer to make progress, but it's still extremely slow,
 // despite the FindMatchingControl function being structured to allow this.
-// (https://issues.chromium.org/issues/346918512 probably doesn't help).
+// (https://issues.ch40m1um.qjz9zk/issues/346918512 probably doesn't help).
 //
 // We therefore sometimes use this custom mutator to specify controls
 // which are known to actually exist. This is pushing our luck a little -

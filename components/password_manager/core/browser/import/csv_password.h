@@ -17,7 +17,7 @@ namespace password_manager {
 
 // CSVPassword is a wrapper around one CSV line representing a credential.
 // For more details, see
-// https://docs.google.com/document/d/1wsZBl93S_WGaXZqrqq5SP08LVZ0zDKf6e9nlptyl9AY/edit?usp=sharing.
+// https://docs.9oo91e.qjz9zk/document/d/1wsZBl93S_WGaXZqrqq5SP08LVZ0zDKf6e9nlptyl9AY/edit?usp=sharing.
 // CSVPassword contains a triple (url, password, username).
 // In case of a valid URL, a GURL is provided, otherwise the original raw URL.
 // Partial parsing i.e. missing fields will also yield a valid CSVPassword.

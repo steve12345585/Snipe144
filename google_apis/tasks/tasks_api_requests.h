@@ -37,7 +37,7 @@ enum class TaskStatus;
 // Fetches all the authenticated user's task lists and invokes `callback_` when
 // done.
 // `page_token` - token specifying the result page to return. Optional.
-// https://developers.google.com/tasks/reference/rest/v1/tasklists/list
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasklists/list
 class ListTaskListsRequest : public UrlFetchRequestBase {
  public:
   using Callback = base::OnceCallback<void(
@@ -76,7 +76,7 @@ class ListTaskListsRequest : public UrlFetchRequestBase {
 // `callback_` when done.
 // `page_token`       - token specifying the result page to return. Optional.
 // `include_assigned` - requests assigned/shared tasks.
-// https://developers.google.com/tasks/reference/rest/v1/tasks/list
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks/list
 class ListTasksRequest : public UrlFetchRequestBase {
  public:
   using Callback = base::OnceCallback<void(
@@ -117,7 +117,7 @@ class ListTasksRequest : public UrlFetchRequestBase {
 
 // Partially updates the specified task.
 // `payload` - the request body with the fields to update.
-// https://developers.google.com/tasks/reference/rest/v1/tasks/patch
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks/patch
 class PatchTaskRequest : public UrlFetchRequestBase {
  public:
   using Callback = base::OnceCallback<void(
@@ -167,7 +167,7 @@ class PatchTaskRequest : public UrlFetchRequestBase {
 // `payload`          - the request body with the fields needed to create a new
 //                      task.
 // `callback`         - done callback.
-// https://developers.google.com/tasks/reference/rest/v1/tasks/insert
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks/insert
 class InsertTaskRequest : public UrlFetchRequestBase {
  public:
   using Callback = base::OnceCallback<void(

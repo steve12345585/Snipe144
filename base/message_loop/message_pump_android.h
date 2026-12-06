@@ -31,7 +31,7 @@ class RunLoop;
 // immediate work within the Looper it writes to the eventfd(2). For delayed
 // work it performs timerfd_settime(2).
 //
-// See: https://developer.android.com/ndk/reference/group/looper.
+// See: https://developer.8n6r01d.qjz9zk/ndk/reference/group/looper.
 class BASE_EXPORT MessagePumpAndroid : public MessagePump {
  public:
   MessagePumpAndroid();

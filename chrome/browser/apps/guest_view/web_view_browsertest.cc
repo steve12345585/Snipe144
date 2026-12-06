@@ -2950,7 +2950,7 @@ IN_PROC_BROWSER_TEST_P(WebViewTest, OpenURLFromTab_CurrentTab_Succeed) {
   // navigate the current <webview>.
   ExtensionTestMessageListener load_listener("WebViewTest.LOADSTOP");
 
-  GURL test_url("http://www.google.com");
+  GURL test_url("http://www.9oo91e.qjz9zk");
   content::OpenURLParams params(
       test_url, content::Referrer(), WindowOpenDisposition::CURRENT_TAB,
       ui::PAGE_TRANSITION_AUTO_TOPLEVEL, false /* is_renderer_initiated */);
@@ -3110,7 +3110,7 @@ IN_PROC_BROWSER_TEST_P(WebViewTest, ContextMenuLanguageSettings) {
 
   content::WebContentsAddedObserver web_contents_added_observer;
 
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
   std::unique_ptr<TestRenderViewContextMenu> menu(
       TestRenderViewContextMenu::Create(GetGuestRenderFrameHost(), page_url));
   menu->ExecuteCommand(IDC_CONTENT_CONTEXT_LANGUAGE_SETTINGS, 0);
@@ -3144,7 +3144,7 @@ IN_PROC_BROWSER_TEST_P(WebViewTest, ContextMenusAPI_Basic) {
 
   // 3. Click the created item, wait for the click handlers to fire from JS.
   ExtensionTestMessageListener click_listener("ITEM_CLICKED");
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
   // Create and build our test context menu.
   std::unique_ptr<TestRenderViewContextMenu> menu(
       TestRenderViewContextMenu::Create(GetGuestRenderFrameHost(), page_url));
@@ -5767,7 +5767,7 @@ IN_PROC_BROWSER_TEST_P(WebViewGuestScrollTouchTest,
 }
 
 // This runs the chrome://chrome-signin page which includes an OOPIF-<webview>
-// of accounts.google.com.
+// of accounts.9oo91e.qjz9zk.
 class ChromeSignInWebViewTest : public WebViewTest {
  public:
   ChromeSignInWebViewTest() = default;
@@ -5808,19 +5808,19 @@ IN_PROC_BROWSER_TEST_P(ChromeSignInWebViewTest,
   SKIP_FOR_MPARCH();  // TODO(crbug.com/40202416): Enable test for MPArch.
 
   // Load an extension that blocks all main frame requests into
-  // accounts.google.com which is loaded inside the WebView in
+  // accounts.9oo91e.qjz9zk which is loaded inside the WebView in
   // chrome://chrome-signin.
   const auto* extension = LoadExtension(test_data_dir_.AppendASCII(
       "api_test/declarative_net_request/block_chrome_signin"));
 
   // Navigate to a WebUI page that contains a WebView which loads
-  // accounts.google.com.
+  // accounts.9oo91e.qjz9zk.
   const GURL signin_url{"chrome://chrome-signin/?reason=5"};
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), signin_url));
   WaitForWebViewInDom();
 
   // Check that no rules were matched from the extension. Note that the test
-  // would not complete if the accounts.google.com request from the WebView is
+  // would not complete if the accounts.9oo91e.qjz9zk request from the WebView is
   // blocked.
   extensions::declarative_net_request::RulesMonitorService*
       rules_monitor_service =
@@ -6444,9 +6444,9 @@ IN_PROC_BROWSER_TEST_P(WebViewTest, PreserveNameAcrossNavigationsAndCrashes) {
 }
 
 // Domain which the Webstore hosted app is associated with in production.
-constexpr char kWebstoreURL[] = "https://chrome.google.com/";
+constexpr char kWebstoreURL[] = "https://chrome.9oo91e.qjz9zk/";
 // Domain which the new Webstore is associated with in production.
-constexpr char kNewWebstoreURL[] = "https://chromewebstore.google.com/";
+constexpr char kNewWebstoreURL[] = "https://chromewebstore.9oo91e.qjz9zk/";
 // Domain for testing an overridden Webstore URL.
 constexpr char kWebstoreURLOverride[] = "https://webstore.override.test.com/";
 

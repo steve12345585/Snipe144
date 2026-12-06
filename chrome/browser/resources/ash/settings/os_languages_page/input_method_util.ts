@@ -745,7 +745,7 @@ export function getOptionSubtitleName(option: OptionType): string {
   switch (option) {
     // TODO(b/234790486): The subtitle is not forced to the next line if it is
     // too short. You end up with something like :
-    // https://screenshot.googleplex.com/8xk2BfbBXcGqhvs This likely also
+    // https://screenshot.9oo91eplex.qjz9zk/8xk2BfbBXcGqhvs This likely also
     // affects the diacritics label. This is not currently an issue since both
     // string are long enough and force themself to the next line, but it may be
     // an issue in other languages or with future strings which may be shorter.

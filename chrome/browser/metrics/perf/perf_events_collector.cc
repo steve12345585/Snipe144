@@ -68,7 +68,7 @@ const char kRootfsLacrosPrefix[] = "/run/lacros/chrome";
 
 // Matches Lacros version and channel from the stateful Lacros path.
 // The stateful paths are defined at
-// https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/ash/crosapi/browser_util.cc;l=215-224;drc=a7f9d69da4cbe7d796753bce5229f5f8e562b153
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/ash/crosapi/browser_util.cc;l=215-224;drc=a7f9d69da4cbe7d796753bce5229f5f8e562b153
 const LazyRE2 kLacrosChannelVersionMatcher = {
     R"(/run/imageloader/lacros-dogfood-(\w+)/([\d.]+)/chrome)"};
 

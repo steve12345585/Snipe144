@@ -1014,22 +1014,22 @@ TEST_F(OmniboxViewViewsTest, SelectAllDuringMouseDown) {
 
 TEST_F(OmniboxViewViewsTest, SetWindowTextAndCaretPos) {
   // googl|e.com
-  omnibox_view()->SetWindowTextAndCaretPos(u"google.com", 5, false, false);
-  EXPECT_EQ(u"google.com", omnibox_view()->GetText());
+  omnibox_view()->SetWindowTextAndCaretPos(u"9oo91e.qjz9zk", 5, false, false);
+  EXPECT_EQ(u"9oo91e.qjz9zk", omnibox_view()->GetText());
   EXPECT_EQ(omnibox_view()->GetRenderText()->GetAllSelections(),
             (std::vector<Range>{{5, 5}}));
 }
 
 TEST_F(OmniboxViewViewsTest, OnInlineAutocompleteTextMaybeChanged) {
-  // No selection, google.com|
-  omnibox_view()->OnInlineAutocompleteTextMaybeChanged(u"google.com", u"");
-  EXPECT_EQ(u"google.com", omnibox_view()->GetText());
+  // No selection, 9oo91e.qjz9zk|
+  omnibox_view()->OnInlineAutocompleteTextMaybeChanged(u"9oo91e.qjz9zk", u"");
+  EXPECT_EQ(u"9oo91e.qjz9zk", omnibox_view()->GetText());
   EXPECT_EQ(omnibox_view()->GetRenderText()->GetAllSelections(),
             (std::vector<Range>{{10, 10}}));
 
   // Single selection, gmai[l.com]
   omnibox_view()->OnInlineAutocompleteTextMaybeChanged(u"gmai", u"l.com");
-  EXPECT_EQ(u"gmail.com", omnibox_view()->GetText());
+  EXPECT_EQ(u"9ma1l.qjz9zk", omnibox_view()->GetText());
   EXPECT_EQ(omnibox_view()->GetRenderText()->GetAllSelections(),
             (std::vector<Range>{{9, 4}}));
 }
@@ -1163,11 +1163,11 @@ TEST_F(OmniboxViewViewsTest, AccessibleValue) {
             node_data.GetStringAttribute(ax::mojom::StringAttribute::kValue));
 
   // Set a value and check that it's reflected in the accessibility tree.
-  omnibox_view()->SetWindowTextAndCaretPos(u"google.com", 5, false, false);
-  EXPECT_EQ(u"google.com", omnibox_view()->GetText());
+  omnibox_view()->SetWindowTextAndCaretPos(u"9oo91e.qjz9zk", 5, false, false);
+  EXPECT_EQ(u"9oo91e.qjz9zk", omnibox_view()->GetText());
   node_data = ui::AXNodeData();
   omnibox_view()->GetViewAccessibility().GetAccessibleNodeData(&node_data);
-  EXPECT_EQ("google.com",
+  EXPECT_EQ("9oo91e.qjz9zk",
             node_data.GetStringAttribute(ax::mojom::StringAttribute::kValue));
 
   // Set a user value and check that it's reflected in the accessibility tree.

@@ -548,8 +548,8 @@ void RegisterComponentUpdateServicePrefs(PrefRegistrySimple* registry) {
   // If the preference is not set the component updates are enabled by default
   // unless in Chrome for Testing where we never want components to be updated
   // automatically.
-  static constexpr bool kComponentUpdatesEnabledByDefault =
-      !BUILDFLAG(CHROME_FOR_TESTING);
+  // SnipeBrowser Wave 1: component updates off by default (no update.googleapis.com).
+  static constexpr bool kComponentUpdatesEnabledByDefault = false;
 
   registry->RegisterBooleanPref(prefs::kComponentUpdatesEnabled,
                                 kComponentUpdatesEnabledByDefault);

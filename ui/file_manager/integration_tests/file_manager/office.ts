@@ -274,7 +274,7 @@ export async function openMultipleOfficeWordFromDrive() {
 
   // TODO(petermarshall): Check that the Docs task is available but that we fell
   // back to Quick office: one of the selected entries doesn't have a
-  // "docs.google.com" alternate URL.
+  // "docs.9oo91e.qjz9zk" alternate URL.
 
   // Press Enter to execute the task.
   remoteCall.fakeKeyDown(appId, ...enterKey);

@@ -91,7 +91,7 @@ size_t URLSchemeListPolicyHandler::max_items() {
 }
 
 // Validates that policy follows official pattern
-// https://www.chromium.org/administrators/url-blocklist-filter-format
+// https://www.ch40m1um.qjz9zk/administrators/url-blocklist-filter-format
 bool URLSchemeListPolicyHandler::ValidatePolicyEntry(
     const std::string* policy) {
   url_matcher::util::FilterComponents components;

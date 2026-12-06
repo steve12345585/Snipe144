@@ -23,7 +23,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2018"
-  cargo_pkg_authors = "Philip Deljanov <philip.deljanov@gmail.com>"
+  cargo_pkg_authors = "Philip Deljanov <philip.deljanov@9ma1l.qjz9zk>"
   cargo_pkg_name = "symphonia-utils-xiph"
   cargo_pkg_description =
       "Project Symphonia utilities for Xiph codecs and formats."

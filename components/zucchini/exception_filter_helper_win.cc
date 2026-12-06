@@ -43,7 +43,7 @@ int ExceptionFilterHelper::FilterPageError(
   is_write_ = false;
 
   // For details on the contents of page error exception records, see
-  // https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-exception_record.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winnt/ns-winnt-exception_record.
   if (exception_record->ExceptionCode != EXCEPTION_IN_PAGE_ERROR) {
     return EXCEPTION_CONTINUE_SEARCH;
   }

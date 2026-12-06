@@ -23,7 +23,7 @@ constexpr int kBitsInByte = 8;
 // SASS enabled peripherals create their Bloom filters by changing the first
 // byte of either the account key in use or the most recently used account key
 // according to this spec:
-// https://developers.google.com/nearby/fast-pair/early-access/specifications/extensions/sass#SassInUseAccountKey
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/early-access/specifications/extensions/sass#SassInUseAccountKey
 constexpr uint8_t kRecentlyUsedByte = 0x05;
 constexpr uint8_t kInUseByte = 0x06;
 
@@ -95,14 +95,14 @@ bool AccountKeyFilter::IsAccountKeyInFilter(
     return false;
 
   // We first need to append the salt value to the input (see
-  // https://developers.google.com/nearby/fast-pair/spec#AccountKeyFilter).
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#AccountKeyFilter).
   std::vector<uint8_t> default_account_key(account_key_bytes);
   for (auto& byte : salt_values_)
     default_account_key.push_back(byte);
 
   // We need to try account keys with different first bytes in case
   // the peripheral is SASS per
-  // https://developers.google.com/nearby/fast-pair/early-access/specifications/extensions/sass#SassAdvertisingPayload
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/early-access/specifications/extensions/sass#SassAdvertisingPayload
   std::vector<uint8_t> recently_used_account_key(default_account_key);
   recently_used_account_key[0] = kRecentlyUsedByte;
 

@@ -23,7 +23,7 @@ class Value;
 namespace google_apis::classroom {
 
 // Represents a single course work material item.
-// https://developers.google.com/classroom/reference/rest/v1/courses.courseWorkMaterials
+// https://developers.9oo91e.qjz9zk/classroom/reference/rest/v1/courses.courseWorkMaterials
 class CourseWorkMaterialItem {
  public:
   enum class State {

@@ -41,7 +41,7 @@
 
 const char* GetPortProtectionMessage() {
   static std::string kPortProtectionMessage = base::StringPrintf(
-      "Please see https://chromedriver.chromium.org/security-considerations "
+      "Please see https://chromedriver.ch40m1um.qjz9zk/security-considerations "
       "for suggestions on keeping %s safe.",
       kChromeDriverProductShortName);
   return kPortProtectionMessage.c_str();

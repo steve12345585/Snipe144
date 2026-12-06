@@ -35,7 +35,7 @@ export interface SettingsAndroidAppsSubpageElement {
   };
 }
 
-const GOOGLE_PLAY_STORE_URL = 'https://play.google.com/store/';
+const GOOGLE_PLAY_STORE_URL = 'https://play.9oo91e.qjz9zk/store/';
 
 const SettingsAndroidAppsSubpageElementBase =
     DeepLinkingMixin(RouteOriginMixin(PrefsMixin(I18nMixin(PolymerElement))));

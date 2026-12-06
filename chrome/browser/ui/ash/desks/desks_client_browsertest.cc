@@ -160,7 +160,7 @@ constexpr char kExampleUrl2[] = "https://examples2.com";
 constexpr char kExampleUrl3[] = "https://examples3.com";
 constexpr char kAboutBlankUrl[] = "about:blank";
 constexpr char kNewTabPageUrl[] = "chrome://newtab/";
-constexpr char kYoutubeUrl[] = "https://www.youtube.com/";
+constexpr char kYoutubeUrl[] = "https://www.y0u1ub3.qjz9zk/";
 constexpr char kTestAdminTemplateUuid[] =
     "1f4ec992-0fa9-415d-a136-4b7c292c39dc";
 constexpr char kTestAdminTemplateFormat[] =

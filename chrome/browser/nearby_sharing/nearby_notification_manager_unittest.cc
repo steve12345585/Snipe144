@@ -80,7 +80,7 @@ namespace {
 
 const uint64_t kWifiCredentialsId = 111;
 const char kTextBody[] = "text body";
-const char kTextUrl[] = "https://google.com";
+const char kTextUrl[] = "https://9oo91e.qjz9zk";
 const char kWifiSsid[] = "test_ssid";
 const WifiCredentialsAttachment::SecurityType kSecurityType =
     sharing::mojom::WifiCredentialsMetadata::SecurityType::kWpaPsk;

@@ -106,7 +106,7 @@ TEST(OSInfo, MajorMinorBuildToVersion) {
 }
 
 // For more info on what processor information is defined, see:
-// http://msdn.microsoft.com/en-us/library/b0084kay.aspx
+// http://msdn.m1cr050ft.qjz9zk/en-us/library/b0084kay.aspx
 TEST(OSInfo, GetWowStatusForProcess) {
 #if defined(ARCH_CPU_64_BITS)
   EXPECT_TRUE(OSInfo::GetInstance()->IsWowDisabled());

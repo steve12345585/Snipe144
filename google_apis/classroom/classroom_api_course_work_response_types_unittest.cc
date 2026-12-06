@@ -41,7 +41,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
             "id": "course-work-item-1",
             "title": "Math assignment",
             "state": "PUBLISHED",
-            "alternateLink": "https://classroom.google.com/c/abc/a/def/details",
+            "alternateLink": "https://classroom.9oo91e.qjz9zk/c/abc/a/def/details",
             "creationTime": "2023-07-03T06:55:54.456Z",
             "updateTime": "2023-07-09T06:55:54.456Z",
             "workType": "ASSIGNMENT"
@@ -50,7 +50,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
             "id": "course-work-item-2",
             "title": "Math short answer question",
             "state": "DRAFT",
-            "alternateLink": "https://classroom.google.com/c/ghi/a/jkl/details",
+            "alternateLink": "https://classroom.9oo91e.qjz9zk/c/ghi/a/jkl/details",
             "creationTime": "2023-04-03T00:10:55.000Z",
             "updateTime": "2023-04-04T00:10:55.000Z",
             "workType": "SHORT_ANSWER_QUESTION"
@@ -59,7 +59,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
             "id": "course-work-item-3",
             "title": "Math multiple choice question",
             "state": "DRAFT",
-            "alternateLink": "https://classroom.google.com/c/ghi/a/jkl/details",
+            "alternateLink": "https://classroom.9oo91e.qjz9zk/c/ghi/a/jkl/details",
             "creationTime": "2023-04-03T00:10:55.000Z",
             "updateTime": "2023-04-04T00:10:55.000Z",
             "workType": "MULTIPLE_CHOICE_QUESTION"
@@ -68,7 +68,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
             "id": "course-work-item-4",
             "title": "Math type unspecified",
             "state": "DRAFT",
-            "alternateLink": "https://classroom.google.com/c/ghi/a/jkl/details",
+            "alternateLink": "https://classroom.9oo91e.qjz9zk/c/ghi/a/jkl/details",
             "creationTime": "2023-04-03T00:10:55.000Z",
             "updateTime": "2023-04-04T00:10:55.000Z",
             "workType": "COURSE_WORK_TYPE_UNSPECIFIED"
@@ -77,7 +77,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
             "id": "course-work-item-5",
             "title": "Math no work type",
             "state": "DRAFT",
-            "alternateLink": "https://classroom.google.com/c/ghi/a/jkl/details",
+            "alternateLink": "https://classroom.9oo91e.qjz9zk/c/ghi/a/jkl/details",
             "creationTime": "2023-04-03T00:10:55.000Z",
             "updateTime": "2023-04-04T00:10:55.000Z"
           }
@@ -96,7 +96,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
   EXPECT_EQ(course_work->items().at(0)->state(),
             CourseWorkItem::State::kPublished);
   EXPECT_EQ(course_work->items().at(0)->alternate_link(),
-            "https://classroom.google.com/c/abc/a/def/details");
+            "https://classroom.9oo91e.qjz9zk/c/abc/a/def/details");
   EXPECT_FALSE(course_work->items().at(0)->due_date_time());
   EXPECT_FALSE(course_work->items().at(0)->due_date_time());
   EXPECT_EQ(
@@ -111,7 +111,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
   EXPECT_EQ(course_work->items().at(1)->title(), "Math short answer question");
   EXPECT_EQ(course_work->items().at(1)->state(), CourseWorkItem::State::kOther);
   EXPECT_EQ(course_work->items().at(1)->alternate_link(),
-            "https://classroom.google.com/c/ghi/a/jkl/details");
+            "https://classroom.9oo91e.qjz9zk/c/ghi/a/jkl/details");
   EXPECT_FALSE(course_work->items().at(1)->due_date_time());
   EXPECT_FALSE(course_work->items().at(1)->due_date_time());
   EXPECT_EQ(
@@ -127,7 +127,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
             "Math multiple choice question");
   EXPECT_EQ(course_work->items().at(2)->state(), CourseWorkItem::State::kOther);
   EXPECT_EQ(course_work->items().at(2)->alternate_link(),
-            "https://classroom.google.com/c/ghi/a/jkl/details");
+            "https://classroom.9oo91e.qjz9zk/c/ghi/a/jkl/details");
   EXPECT_FALSE(course_work->items().at(2)->due_date_time());
   EXPECT_FALSE(course_work->items().at(2)->due_date_time());
   EXPECT_EQ(
@@ -142,7 +142,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
   EXPECT_EQ(course_work->items().at(3)->title(), "Math type unspecified");
   EXPECT_EQ(course_work->items().at(3)->state(), CourseWorkItem::State::kOther);
   EXPECT_EQ(course_work->items().at(3)->alternate_link(),
-            "https://classroom.google.com/c/ghi/a/jkl/details");
+            "https://classroom.9oo91e.qjz9zk/c/ghi/a/jkl/details");
   EXPECT_FALSE(course_work->items().at(3)->due_date_time());
   EXPECT_FALSE(course_work->items().at(3)->due_date_time());
   EXPECT_EQ(
@@ -157,7 +157,7 @@ TEST(ClassroomApiCourseWorkResponseTypesTest, ConvertsCourseWork) {
   EXPECT_EQ(course_work->items().at(4)->title(), "Math no work type");
   EXPECT_EQ(course_work->items().at(4)->state(), CourseWorkItem::State::kOther);
   EXPECT_EQ(course_work->items().at(4)->alternate_link(),
-            "https://classroom.google.com/c/ghi/a/jkl/details");
+            "https://classroom.9oo91e.qjz9zk/c/ghi/a/jkl/details");
   EXPECT_FALSE(course_work->items().at(4)->due_date_time());
   EXPECT_FALSE(course_work->items().at(4)->due_date_time());
   EXPECT_EQ(

@@ -31,7 +31,7 @@
 
 namespace {
 
-constexpr char kSecondaryEDUEmail[] = "testuser1@managedchrome.com";
+constexpr char kSecondaryEDUEmail[] = "testuser1@managedch40me.qjz9zk";
 
 // Returns the user type for the primary test account for logging in.
 ash::LoggedInUserMixin::LogInType GetPrimaryLogInType(

@@ -38,7 +38,7 @@
  * </pre>
  *
  *                                            in IE and event object patching]
- * @author arv@google.com (Erik Arvidsson)
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson)
  *
  * @see ../demos/events.html
  * @see ../demos/event-propagation.html

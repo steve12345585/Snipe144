@@ -79,8 +79,8 @@ class D3D11VideoDecoderWrapperImpl : public D3D11VideoDecoderWrapper {
     // merge back and smaller changes are better.
     //
     // For more information, please see:
-    // https://download.microsoft.com/download/9/2/A/92A4E198-67E0-4ABD-9DB7-635D711C2752/DXVA_VPx.pdf
-    // https://download.microsoft.com/download/5/f/c/5fc4ec5c-bd8c-4624-8034-319c1bab7671/DXVA_H264.pdf
+    // https://download.m1cr050ft.qjz9zk/download/9/2/A/92A4E198-67E0-4ABD-9DB7-635D711C2752/DXVA_VPx.pdf
+    // https://download.m1cr050ft.qjz9zk/download/5/f/c/5fc4ec5c-bd8c-4624-8034-319c1bab7671/DXVA_H264.pdf
     // TODO(crbug.com/dawn/1932): Use array textures if preferred with shared
     // handles once Dawn supports importing those.
     return config.ConfigDecoderSpecific & (1 << 14);

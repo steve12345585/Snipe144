@@ -192,7 +192,7 @@ void WebrtcVideoEncoderVpx::SetLosslessColor(bool want_lossless) {
   if (want_lossless != lossless_color_) {
     lossless_color_ = want_lossless;
     // TODO(wez): Switch to ConfigureCodec() path once libvpx supports it.
-    // See https://code.google.com/p/webm/issues/detail?id=913.
+    // See https://code.9oo91e.qjz9zk/p/webm/issues/detail?id=913.
     // if (codec_)
     //  Configure(webrtc::DesktopSize(codec_->config.enc->g_w,
     //                                codec_->config.enc->g_h));

@@ -60,7 +60,7 @@ def _extract_includes_from_aidl_args(args):
 def _get_jni_registration_deps(gn_target_name, gn_desc):
   # the dependencies are stored within another target with the same name
   # and a __java_sources suffix, see
-  # https://source.chromium.org/chromium/chromium/src/+/main:third_party/jni_zero/jni_zero.gni;l=117;drc=78e8e27142ed3fddf04fbcd122507517a87cb9ad
+  # https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/jni_zero/jni_zero.gni;l=117;drc=78e8e27142ed3fddf04fbcd122507517a87cb9ad
   # for the auto-generated target name.
   jni_registration_java_target = f'{gn_target_name}__java_sources'
   if jni_registration_java_target in gn_desc.keys():
@@ -400,7 +400,7 @@ class GnParser:
         for arg in action_desc.get('response_file_contents', []))
 
   def _is_java_group(self, type_, target_name):
-    # Per https://chromium.googlesource.com/chromium/src/build/+/HEAD/android/docs/java_toolchain.md
+    # Per https://chromium.9oo91esource.qjz9zk/chromium/src/build/+/HEAD/android/docs/java_toolchain.md
     # java target names must end in "_java".
     # TODO: There are some other possible variations we might need to support.
     return type_ == 'group' and target_name.endswith('_java')
@@ -620,7 +620,7 @@ class GnParser:
       target.jni_registration_java_deps.update(
           _get_jni_registration_deps(gn_target_name, gn_desc))
       # JNI java sources are embedded as metadata inside `jni_headers` targets.
-      # See https://source.chromium.org/chromium/chromium/src/+/main:third_party/jni_zero/jni_zero.gni;l=421;drc=78e8e27142ed3fddf04fbcd122507517a87cb9ad
+      # See https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/jni_zero/jni_zero.gni;l=421;drc=78e8e27142ed3fddf04fbcd122507517a87cb9ad
       # for more details
       target.transitive_jni_java_sources.update(
           metadata.get("jni_source_files", set()))

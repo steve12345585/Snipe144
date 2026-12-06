@@ -381,7 +381,7 @@ TEST_F(PEPCInitiatedPermissionRequestTest, PEPCRequestBlockedByKillSwitch) {
 }
 
 TEST_F(PEPCInitiatedPermissionRequestTest, PEPCRequestBlockedOnInsecureOrigin) {
-  GURL insecure_origin("http://google.com");
+  GURL insecure_origin("http://9oo91e.qjz9zk");
   NavigateAndCommit(insecure_origin);
   RebindPermissionService();
 

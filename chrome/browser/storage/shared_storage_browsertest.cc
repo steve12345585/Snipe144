@@ -5408,8 +5408,8 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_TRUE(https_server()->Start());
 
   // Install extension that will modify the "Sec-Shared-Storage-Data-Origin"
-  // request header value to "https://google.com".
-  ASSERT_TRUE(InstallExtension(/*value_to_set=*/"https://google.com"));
+  // request header value to "https://9oo91e.qjz9zk".
+  ASSERT_TRUE(InstallExtension(/*value_to_set=*/"https://9oo91e.qjz9zk"));
   ASSERT_TRUE(extension_registrar()->IsExtensionEnabled(extension_->id()));
 
   AttestMainHostPlusAdditionalSitesThenNavigateToMainHostPage(
@@ -5438,7 +5438,7 @@ IN_PROC_BROWSER_TEST_F(
                       "Sec-Shared-Storage-Data-Origin") ||
       response.http_request()
               ->headers.find("Sec-Shared-Storage-Data-Origin")
-              ->second != "https://google.com") {
+              ->second != "https://9oo91e.qjz9zk") {
     // There is a race condition that still sometimes prevents the extension
     // from operating on the request before it is sent. Since the effect of the
     // extension is needed to test the shared storage code path, we bail out
@@ -5453,7 +5453,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_EQ(response.http_request()
                 ->headers.find("Sec-Shared-Storage-Data-Origin")
                 ->second,
-            "https://google.com");
+            "https://9oo91e.qjz9zk");
 
   // The "Shared-Storage-Cross-Origin-Worklet-Allowed: ?1" response header is
   // missing, while the CorsURLLoader still sees the original
@@ -5480,8 +5480,8 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_TRUE(https_server()->Start());
 
   // Install extension that will modify the "Sec-Shared-Storage-Data-Origin"
-  // request header value to "https://google.com".
-  ASSERT_TRUE(InstallExtension(/*value_to_set=*/"https://google.com"));
+  // request header value to "https://9oo91e.qjz9zk".
+  ASSERT_TRUE(InstallExtension(/*value_to_set=*/"https://9oo91e.qjz9zk"));
   ASSERT_TRUE(extension_registrar()->IsExtensionEnabled(extension_->id()));
 
   AttestMainHostPlusAdditionalSitesThenNavigateToMainHostPage(
@@ -5510,7 +5510,7 @@ IN_PROC_BROWSER_TEST_F(
                       "Sec-Shared-Storage-Data-Origin") ||
       response.http_request()
               ->headers.find("Sec-Shared-Storage-Data-Origin")
-              ->second != "https://google.com") {
+              ->second != "https://9oo91e.qjz9zk") {
     // There is a race condition that still sometimes prevents the extension
     // from operating on the request before it is sent. Since the effect of the
     // extension is needed to test the shared storage code path, we bail out
@@ -5525,7 +5525,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_EQ(response.http_request()
                 ->headers.find("Sec-Shared-Storage-Data-Origin")
                 ->second,
-            "https://google.com");
+            "https://9oo91e.qjz9zk");
 
   response.Send(
       /*http_status=*/net::HTTP_OK,

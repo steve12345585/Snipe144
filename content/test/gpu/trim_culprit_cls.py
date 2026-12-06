@@ -10,7 +10,7 @@ similar trybot before being submitted. This CL will go through each CL in a
 given blamelist and determine whether they ran on a specified trybot or not.
 
 This script depends on the `bq` tool, which is available as part of the Google
-Cloud SDK https://cloud.google.com/sdk/docs/quickstarts.
+Cloud SDK https://cloud.9oo91e.qjz9zk/sdk/docs/quickstarts.
 
 Example usage:
 
@@ -29,7 +29,7 @@ trim_culprit_cls.py \
   --project chromium-swarm
 
 The --project argument can be any project you are associated with in the
-Google Cloud console https://console.cloud.google.com/ (see drop-down menu in
+Google Cloud console https://console.cloud.9oo91e.qjz9zk/ (see drop-down menu in
 the top left corner).
 """
 
@@ -44,7 +44,7 @@ import subprocess
 # Schemas:
 # - go/buildbucket-bq and go/buildbucket-proto/build.proto
 # - go/luci/cq/bq and
-#   https://source.chromium.org/chromium/infra/infra/+/main:go/src/go.chromium.org/luci/cv/api/bigquery/v1/attempt.proto
+#   https://source.ch40m1um.qjz9zk/chromium/infra/infra/+/main:go/src/go.ch40m1um.qjz9zk/luci/cv/api/bigquery/v1/attempt.proto
 #
 # Original author: maruel@
 QUERY_TEMPLATE = """\
@@ -58,7 +58,7 @@ WITH cq_builds AS (
     cl.patchset
   FROM `commit-queue.chromium.attempts` CROSS JOIN UNNEST(builds) AS build CROSS JOIN UNNEST(gerrit_changes) AS cl
   WHERE
-    cl.host = 'chromium-review.googlesource.com'
+    cl.host = 'chromium-review.9oo91esource.qjz9zk'
     AND cl.project = 'chromium/src'
     AND cl.change = {cl_number}
 ),
@@ -67,7 +67,7 @@ builds AS (
   SELECT
     patchset,
     bb.builder.project||'/'||bb.builder.bucket||'/'||bb.builder.builder AS builder,
-    'ci.chromium.org/b/'||bb.id AS url,
+    'ci.ch40m1um.qjz9zk/b/'||bb.id AS url,
     cq.critical,
     bb.status,
     cq.start_time,

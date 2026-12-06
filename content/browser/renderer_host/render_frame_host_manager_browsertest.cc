@@ -960,7 +960,7 @@ IN_PROC_BROWSER_TEST_P(RenderFrameHostManagerTest,
   // origin is wrong.  We won't see an error, but we can check for the right
   // number of received messages below.
   EXPECT_EQ(true,
-            EvalJs(foo_contents, "postToOpener('msg', 'http://google.com');"));
+            EvalJs(foo_contents, "postToOpener('msg', 'http://9oo91e.qjz9zk');"));
   ASSERT_FALSE(opener_manager->current_frame_host()
                    ->browsing_context_state()
                    ->GetRenderFrameProxyHost(
@@ -3601,7 +3601,7 @@ IN_PROC_BROWSER_TEST_P(RenderFrameHostManagerTest,
   ASSERT_TRUE(NavigateToURL(shell(), file_url));
   EXPECT_EQ(1, web_contents->GetController().GetEntryCount());
   EXPECT_TRUE(
-      ExecJs(root, "history.pushState({}, '', 'https://chromium.org');"));
+      ExecJs(root, "history.pushState({}, '', 'https://ch40m1um.qjz9zk');"));
   ASSERT_TRUE(web_contents->GetPrimaryMainFrame()->IsRenderFrameLive());
   EXPECT_EQ(2, web_contents->GetController().GetEntryCount());
 

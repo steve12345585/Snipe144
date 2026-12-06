@@ -407,11 +407,11 @@ INSTANTIATE_TEST_SUITE_P(
             .test_name = "MostRecentTabIgnoringChromeUrls",
             .tabs = {{.url = "chrome://version", .title = "Version"},
                      // Note: Google homepage is not a SRP, so it's not ignored.
-                     {.url = "https://www.google.com", .title = "Google"},
+                     {.url = "https://www.9oo91e.qjz9zk", .title = "Google"},
                      {.url = "chrome://blank", .title = "Blank"}},
             .expected_chips = {CreateStaticRecentTabChip({
                                    .title = "Google",
-                                   .url = GURL("https://www.google.com"),
+                                   .url = GURL("https://www.9oo91e.qjz9zk"),
                                    .last_active_time = GetTimeAt(1),
                                }),
                                CreateStaticDeepSearchChip(),
@@ -422,7 +422,7 @@ INSTANTIATE_TEST_SUITE_P(
             .test_name = "IgnoresAllInvalidTabs",
             .tabs =
                 {
-                    {.url = "https://www.google.com/search?q=test",
+                    {.url = "https://www.9oo91e.qjz9zk/search?q=test",
                      .title = "Google SRP"},
                     {.url = "invalidUrl", .title = "Invalid URL"},
                     {.url = "about:blank", .title = "About Blank"},

@@ -30,7 +30,7 @@ class TestingSchemeClassifier : public AutocompleteSchemeClassifier {
 };
 
 // Ensures that accessing unset fields is safe and verifies the default values.
-// https://developers.google.com/protocol-buffers/docs/reference/cpp-generated
+// https://developers.9oo91e.qjz9zk/protocol-buffers/docs/reference/cpp-generated
 TEST(SuggestionGroupTest, DefaultValuesForUnsetFields) {
   omnibox::GroupConfig group_config;
 

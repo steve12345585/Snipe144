@@ -67,42 +67,42 @@ class GuestUtilMultiInstanceTest : public testing::TestWithParam<bool> {
 };
 
 TEST(GuestUtilTest, GetLocalizedGuestURLAddsLanguageParameter) {
-  EXPECT_EQ(GURL("https://www.google.com?hl=en"),
-            GetLocalizedGuestURL(GURL("https://www.google.com")));
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk?hl=en"),
+            GetLocalizedGuestURL(GURL("https://www.9oo91e.qjz9zk")));
 }
 
 TEST(GuestUtilTest, GetLocalizedGuestURLDoesNotChangeLanguageParameter) {
-  EXPECT_EQ(GURL("https://www.google.com?hl=es"),
-            GetLocalizedGuestURL(GURL("https://www.google.com?hl=es")));
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk?hl=es"),
+            GetLocalizedGuestURL(GURL("https://www.9oo91e.qjz9zk?hl=es")));
 }
 
 TEST_P(GuestUtilMultiInstanceTest,
        MaybeAddMultiInstanceParameterAddsParameter) {
   if (IsMultiInstanceEnabled()) {
-    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.google.com")),
-              GURL("https://www.google.com?mode=mi"));
-    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.google.com/")),
-              GURL("https://www.google.com/?mode=mi"));
-    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.google.com/?")),
-              GURL("https://www.google.com/?mode=mi"));
-    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.google.com/?&")),
-              GURL("https://www.google.com/?mode=mi"));
+    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk")),
+              GURL("https://www.9oo91e.qjz9zk?mode=mi"));
+    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/")),
+              GURL("https://www.9oo91e.qjz9zk/?mode=mi"));
+    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/?")),
+              GURL("https://www.9oo91e.qjz9zk/?mode=mi"));
+    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/?&")),
+              GURL("https://www.9oo91e.qjz9zk/?mode=mi"));
     EXPECT_EQ(
-        MaybeAddMultiInstanceParameter(GURL("https://www.google.com/?a=b")),
-        GURL("https://www.google.com/?a=b&mode=mi"));
+        MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/?a=b")),
+        GURL("https://www.9oo91e.qjz9zk/?a=b&mode=mi"));
     EXPECT_EQ(
-        MaybeAddMultiInstanceParameter(GURL("https://www.google.com/?a=b&")),
-        GURL("https://www.google.com/?a=b&mode=mi"));
-    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.google.com/?c")),
-              GURL("https://www.google.com/?c&mode=mi"));
+        MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/?a=b&")),
+        GURL("https://www.9oo91e.qjz9zk/?a=b&mode=mi"));
+    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/?c")),
+              GURL("https://www.9oo91e.qjz9zk/?c&mode=mi"));
   } else {
-    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.google.com")),
-              GURL("https://www.google.com"));
+    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk")),
+              GURL("https://www.9oo91e.qjz9zk"));
     EXPECT_EQ(
-        MaybeAddMultiInstanceParameter(GURL("https://www.google.com?a=b")),
-        GURL("https://www.google.com?a=b"));
-    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.google.com/")),
-              GURL("https://www.google.com/"));
+        MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk?a=b")),
+        GURL("https://www.9oo91e.qjz9zk?a=b"));
+    EXPECT_EQ(MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/")),
+              GURL("https://www.9oo91e.qjz9zk/"));
   }
 }
 
@@ -110,21 +110,21 @@ TEST_P(GuestUtilMultiInstanceTest,
        MaybeAddMultiInstanceParameterReplacesParameter) {
   if (IsMultiInstanceEnabled()) {
     EXPECT_EQ(
-        MaybeAddMultiInstanceParameter(GURL("https://www.google.com?mode=si")),
-        GURL("https://www.google.com?mode=mi"));
+        MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk?mode=si")),
+        GURL("https://www.9oo91e.qjz9zk?mode=mi"));
     EXPECT_EQ(
-        MaybeAddMultiInstanceParameter(GURL("https://www.google.com/?mode=si")),
-        GURL("https://www.google.com/?mode=mi"));
+        MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/?mode=si")),
+        GURL("https://www.9oo91e.qjz9zk/?mode=mi"));
     EXPECT_EQ(MaybeAddMultiInstanceParameter(
-                  GURL("https://www.google.com/?a=b&mode=si")),
-              GURL("https://www.google.com/?a=b&mode=mi"));
+                  GURL("https://www.9oo91e.qjz9zk/?a=b&mode=si")),
+              GURL("https://www.9oo91e.qjz9zk/?a=b&mode=mi"));
     EXPECT_EQ(MaybeAddMultiInstanceParameter(
-                  GURL("https://www.google.com/?mode=si&a=b")),
-              GURL("https://www.google.com/?mode=mi&a=b"));
+                  GURL("https://www.9oo91e.qjz9zk/?mode=si&a=b")),
+              GURL("https://www.9oo91e.qjz9zk/?mode=mi&a=b"));
   } else {
     EXPECT_EQ(
-        MaybeAddMultiInstanceParameter(GURL("https://www.google.com/?mode=si")),
-        GURL("https://www.google.com/?mode=si"));
+        MaybeAddMultiInstanceParameter(GURL("https://www.9oo91e.qjz9zk/?mode=si")),
+        GURL("https://www.9oo91e.qjz9zk/?mode=si"));
   }
 }
 

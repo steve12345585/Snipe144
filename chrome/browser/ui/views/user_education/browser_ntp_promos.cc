@@ -196,7 +196,7 @@ void MaybeRegisterNtpPromos(user_education::NtpPromoRegistry& registry) {
       base::BindRepeating(&InvokeSignInPromo),
       /*show_after=*/{},
       user_education::Metadata(
-          141, "cjgrant@google.com",
+          141, "cjgrant@9oo91e.qjz9zk",
           "Promotes sign-in capability on the New Tab Page")));
 
   registry.AddPromo(NtpPromoSpecification(
@@ -207,7 +207,7 @@ void MaybeRegisterNtpPromos(user_education::NtpPromoRegistry& registry) {
       /*show_callback=*/base::DoNothing(),
       base::BindRepeating(&InvokeCustomizationPromo),
       /*show_after=*/{},
-      user_education::Metadata(141, "cjgrant@google.com",
+      user_education::Metadata(141, "cjgrant@9oo91e.qjz9zk",
                                "Promotes customization of the New Tab Page")));
 
   registry.AddPromo(NtpPromoSpecification(
@@ -219,6 +219,6 @@ void MaybeRegisterNtpPromos(user_education::NtpPromoRegistry& registry) {
       base::BindRepeating(&InvokeExtensionsPromo),
       /*show_after=*/{},
       user_education::Metadata(
-          141, "cjgrant@google.com",
+          141, "cjgrant@9oo91e.qjz9zk",
           "Promotes Chrome extensions on the New Tab Page")));
 }

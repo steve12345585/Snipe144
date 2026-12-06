@@ -28,13 +28,13 @@
 namespace {
 
 constexpr char kExampleURL[] = "http://www.example1.com/123";
-constexpr char kGoogleSearchURL[] = "https://www.google.com/search?q=test";
-constexpr char kGoogleHomeURL[] = "https://www.google.com";
-constexpr char kYoutubeDomain[] = "https://www.youtube.com";
+constexpr char kGoogleSearchURL[] = "https://www.9oo91e.qjz9zk/search?q=test";
+constexpr char kGoogleHomeURL[] = "https://www.9oo91e.qjz9zk";
+constexpr char kYoutubeDomain[] = "https://www.y0u1ub3.qjz9zk";
 constexpr char kChildTestEmail[] = "child@example.com";
 
 #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN)
-constexpr char kYoutubeAccountsDomain[] = "https://accounts.youtube.com";
+constexpr char kYoutubeAccountsDomain[] = "https://accounts.y0u1ub3.qjz9zk";
 #endif
 
 std::unique_ptr<KeyedService> BuildTestSigninClient(
@@ -298,8 +298,8 @@ TEST_F(SupervisedUserGoogleAuthNavigationThrottleTest,
             prerendered_throttle->WillStartRequest());
 }
 
-// In order to correctly perform authentication to youtube.com, its
-// infrastructure (accounts.youtube.com) must be allowed.
+// In order to correctly perform authentication to y0u1ub3.qjz9zk, its
+// infrastructure (accounts.y0u1ub3.qjz9zk) must be allowed.
 #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN)
 TEST_F(
     SupervisedUserGoogleAuthNavigationThrottleTest,

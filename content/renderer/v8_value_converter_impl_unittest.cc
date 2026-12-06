@@ -455,7 +455,7 @@ TEST_F(V8ValueConverterImplTest, ObjectExceptions) {
   base::Value::Dict* converted = base_value->GetIfDict();
   ASSERT_TRUE(converted);
 
-  // http://code.google.com/p/v8/issues/detail?id=1342
+  // http://code.9oo91e.qjz9zk/p/v8/issues/detail?id=1342
   // EXPECT_EQ(2u, converted);
   // EXPECT_TRUE(IsNull(*converted, "foo"));
   EXPECT_EQ(1u, converted->size());
@@ -498,7 +498,7 @@ TEST_F(V8ValueConverterImplTest, ArrayExceptions) {
       converter.FromV8Value(array, context);
   ASSERT_TRUE(converted);
   ASSERT_TRUE(converted->is_list());
-  // http://code.google.com/p/v8/issues/detail?id=1342
+  // http://code.9oo91e.qjz9zk/p/v8/issues/detail?id=1342
   EXPECT_EQ(2u, converted->GetList().size());
   EXPECT_TRUE(IsNull(converted->GetList(), 0));
 

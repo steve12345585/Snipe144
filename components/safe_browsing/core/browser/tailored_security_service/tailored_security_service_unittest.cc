@@ -38,7 +38,7 @@ namespace safe_browsing {
 namespace {
 
 const char kQueryTailoredSecurityServiceUrl[] =
-    "https://history.google.com/history/api/lookup?client=aesb";
+    "https://history.9oo91e.qjz9zk/history/api/lookup?client=aesb";
 
 // A testing tailored security service that does extra checks and creates a
 // TestRequest instead of a normal request.
@@ -623,22 +623,22 @@ TEST_F(TailoredSecurityServiceTest,
 
 TEST_F(TailoredSecurityServiceTest, CanQueryTailoredSecurityForUrl) {
   // Test cases for URLs that should be allowed.
-  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://google.com")));
+  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://9oo91e.qjz9zk")));
   EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://google.ae")));
-  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://google.com.bz")));
+  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://9oo91e.qjz9zk.bz")));
   EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://google.se")));
-  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://www.google.com")));
+  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://www.9oo91e.qjz9zk")));
   EXPECT_TRUE(
-      CanQueryTailoredSecurityForUrl(GURL("https://subdomain.google.com")));
+      CanQueryTailoredSecurityForUrl(GURL("https://subdomain.9oo91e.qjz9zk")));
   // Non-standard port
   EXPECT_TRUE(
-      CanQueryTailoredSecurityForUrl(GURL("https://www.google.com:8080")));
-  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://youtube.com")));
-  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://www.youtube.com")));
+      CanQueryTailoredSecurityForUrl(GURL("https://www.9oo91e.qjz9zk:8080")));
+  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://y0u1ub3.qjz9zk")));
+  EXPECT_TRUE(CanQueryTailoredSecurityForUrl(GURL("https://www.y0u1ub3.qjz9zk")));
   // Test cases for URLs that should not be allowed.
   EXPECT_FALSE(CanQueryTailoredSecurityForUrl(GURL("https://example.com")));
   EXPECT_FALSE(
-      CanQueryTailoredSecurityForUrl(GURL("https://google.com.example.com")));
+      CanQueryTailoredSecurityForUrl(GURL("https://9oo91e.qjz9zk.example.com")));
 }
 
 struct TailoredSecurityServiceCallbackTestParams {

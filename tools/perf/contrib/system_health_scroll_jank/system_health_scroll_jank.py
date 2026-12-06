@@ -31,7 +31,7 @@ _BENCHMARK_UMA = [
 ]
 
 
-@benchmark.Info(emails=['khokhlov@google.com'])
+@benchmark.Info(emails=['khokhlov@9oo91e.qjz9zk'])
 class SystemHealthScrollJankMobile(system_health.MobileCommonSystemHealth):
   """A subset of system_health.common_mobile benchmark.
 

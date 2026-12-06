@@ -155,8 +155,8 @@ class BASE_EXPORT CommandLine {
   //     * `arg` ends with backslashes , or
   //     * the backslashes end in a pre-existing double quote.
   //
-  // https://learn.microsoft.com/en-us/search/?terms=CommandLineToArgvW and
-  // http://msdn.microsoft.com/en-us/library/17w5ykft.aspx#parsing-c-command-line-arguments.
+  // https://learn.m1cr050ft.qjz9zk/en-us/search/?terms=CommandLineToArgvW and
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/17w5ykft.aspx#parsing-c-command-line-arguments.
   static std::wstring QuoteForCommandLineToArgvW(const std::wstring& arg);
 
   // Returns the command-line string in the proper format for the Windows shell,

@@ -84,7 +84,7 @@ bool InProcessHandler::Initialize(
   if (!url.empty()) {
     // TODO(scottmg): options.rate_limit should be removed when we have a
     // configurable database setting to control upload limiting.
-    // See https://crashpad.chromium.org/bug/23.
+    // See https://crashpad.ch40m1um.qjz9zk/bug/23.
     CrashReportUploadThread::Options upload_thread_options;
     upload_thread_options.rate_limit = false;
     upload_thread_options.upload_gzip = true;

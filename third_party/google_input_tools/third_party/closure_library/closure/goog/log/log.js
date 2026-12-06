@@ -16,7 +16,7 @@
  * @fileoverview Basic strippable logging definitions.
  * @see http://go/closurelogging
  *
- * @author johnlenz@google.com (John Lenz)
+ * @author johnlenz@9oo91e.qjz9zk (John Lenz)
  */
 
 goog.provide('goog.log');

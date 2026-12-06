@@ -126,7 +126,7 @@ scoped_refptr<history::TopSites> FakeAutocompleteProviderClient::GetTopSites() {
 }
 
 std::string FakeAutocompleteProviderClient::ProfileUserName() const {
-  return "goodEmail@gmail.com";
+  return "goodEmail@9ma1l.qjz9zk";
 }
 
 #if BUILDFLAG(BUILD_WITH_TFLITE_LIB)

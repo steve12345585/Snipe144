@@ -25,7 +25,7 @@ class TabGroupMenuUtilsTest : public testing::Test {
  protected:
   const std::u16string kGroupTitle1 = u"Group 1";
   const std::u16string kTabTitle1 = u"Tab 1";
-  const GURL kTabUrl1{"https://www.google.com/"};
+  const GURL kTabUrl1{"https://www.9oo91e.qjz9zk/"};
 };
 
 TEST_F(TabGroupMenuUtilsTest, GetMenuTextForGroup) {

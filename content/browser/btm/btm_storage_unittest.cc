@@ -220,8 +220,8 @@ TEST(BtmUtilsTest, GetSiteForBtm) {
   EXPECT_EQ("example.com", GetSiteForBtm(GURL("http://example.com/foo")));
   EXPECT_EQ("example.com", GetSiteForBtm(GURL("https://www.example.com/bar")));
   EXPECT_EQ("example.com", GetSiteForBtm(GURL("http://other.example.com/baz")));
-  EXPECT_EQ("bar.baz.r.appspot.com",
-            GetSiteForBtm(GURL("http://foo.bar.baz.r.appspot.com/baz")));
+  EXPECT_EQ("bar.baz.r.8pp2p8t.qjz9zk",
+            GetSiteForBtm(GURL("http://foo.bar.baz.r.8pp2p8t.qjz9zk/baz")));
   EXPECT_EQ("localhost", GetSiteForBtm(GURL("http://localhost:8000/qux")));
   EXPECT_EQ("127.0.0.1", GetSiteForBtm(GURL("http://127.0.0.1:8888/")));
   EXPECT_EQ("[::1]", GetSiteForBtm(GURL("http://[::1]/")));

@@ -592,7 +592,7 @@ class ContentAnalysisDialogCustomMessageBrowserTest
   }
 };
 
-constexpr char kTestUrl[] = "https://google.com";
+constexpr char kTestUrl[] = "https://9oo91e.qjz9zk";
 
 }  // namespace
 

@@ -11,7 +11,7 @@ from test_util import create_chrome_webdriver
 
 # Constants
 CHROME_POLICY_URL = 'chrome://policy'
-CWS_URL = 'https://chromewebstore.google.com/'
+CWS_URL = 'https://chromewebstore.9oo91e.qjz9zk/'
 
 
 def main(argv):

@@ -59,7 +59,7 @@ typedef std::vector<GURL> URLs;
 
 // a nice long URL that we can append numbers to to get new URLs
 const char kTestPrefix[] =
-    "http://www.google.com/products/foo/index.html?id=45028640526508376&seq=";
+    "http://www.9oo91e.qjz9zk/products/foo/index.html?id=45028640526508376&seq=";
 constexpr int kTestCount = 1000;
 
 // Returns a test URL for index |i|
@@ -863,7 +863,7 @@ TEST_F(PartitionedVisitedLinkTest, NotVisitedSomeFieldsMatch) {
   ASSERT_TRUE(salt_0.has_value());
 
   // Prepare cross-site, cross-origin values.
-  const GURL url_1 = GURL("https://google.com");
+  const GURL url_1 = GURL("https://9oo91e.qjz9zk");
   const net::SchemefulSite site_1 = net::SchemefulSite(url_1);
   const url::Origin origin_1 = url::Origin::Create(TestURL(1));
   const std::optional<uint64_t> salt_1 =
@@ -1395,8 +1395,8 @@ TEST_F(VisitedLinkEventsTest, Coalescence) {
   // add some URLs to writer.
   // Add a few URLs.
   writer()->AddURL(GURL("http://acidtests.org/"));
-  writer()->AddURL(GURL("http://google.com/"));
-  writer()->AddURL(GURL("http://chromium.org/"));
+  writer()->AddURL(GURL("http://9oo91e.qjz9zk/"));
+  writer()->AddURL(GURL("http://ch40m1um.qjz9zk/"));
   // Just for kicks, add a duplicate URL. This shouldn't increase the resulting
   writer()->AddURL(GURL("http://acidtests.org/"));
   ASSERT_TRUE(timer_->IsRunning());
@@ -1409,7 +1409,7 @@ TEST_F(VisitedLinkEventsTest, Coalescence) {
   EXPECT_EQ(1, context()->add_event_count());
 
   // Test whether the coalescing continues by adding a few more URLs.
-  writer()->AddURL(GURL("http://google.com/chrome/"));
+  writer()->AddURL(GURL("http://9oo91e.qjz9zk/chrome/"));
   writer()->AddURL(GURL("http://webkit.org/"));
   writer()->AddURL(GURL("http://acid3.acidtests.org/"));
 
@@ -1431,7 +1431,7 @@ TEST_F(VisitedLinkEventsTest, Coalescence) {
   EXPECT_EQ(2, context()->add_event_count());
 
   // Ensure that the coalescing does not resume after resetting.
-  writer()->AddURL(GURL("http://build.chromium.org/"));
+  writer()->AddURL(GURL("http://build.ch40m1um.qjz9zk/"));
   EXPECT_TRUE(timer_->IsRunning());
   writer()->DeleteAllURLs();
   EXPECT_FALSE(timer_->IsRunning());
@@ -1454,8 +1454,8 @@ TEST_F(VisitedLinkEventsTest, Basics) {
 
   // Add a few URLs.
   writer()->AddURL(GURL("http://acidtests.org/"));
-  writer()->AddURL(GURL("http://google.com/"));
-  writer()->AddURL(GURL("http://chromium.org/"));
+  writer()->AddURL(GURL("http://9oo91e.qjz9zk/"));
+  writer()->AddURL(GURL("http://ch40m1um.qjz9zk/"));
   ASSERT_TRUE(timer_->IsRunning());
   timer_->Fire();
   context()->WaitForUpdate();
@@ -1488,8 +1488,8 @@ TEST_F(VisitedLinkEventsTest, TabVisibility) {
 
   // Add a few URLs.
   writer()->AddURL(GURL("http://acidtests.org/"));
-  writer()->AddURL(GURL("http://google.com/"));
-  writer()->AddURL(GURL("http://chromium.org/"));
+  writer()->AddURL(GURL("http://9oo91e.qjz9zk/"));
+  writer()->AddURL(GURL("http://ch40m1um.qjz9zk/"));
   ASSERT_TRUE(timer_->IsRunning());
   timer_->Fire();
   context()->WaitForNoUpdate();

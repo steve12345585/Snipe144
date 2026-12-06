@@ -5,7 +5,7 @@
 // Windows Timer Primer
 //
 // A good article:  http://www.ddj.com/windows/184416651
-// A good mozilla bug:  http://bugzilla.mozilla.org/show_bug.cgi?id=363258
+// A good mozilla bug:  http://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=363258
 //
 // The default windows timer, GetSystemTimePreciseAsFileTime is quite precise.
 // However it is not always fast on some hardware and is slower than the
@@ -98,7 +98,7 @@ uint64_t QPCNowRaw() {
   LARGE_INTEGER perf_counter_now = {};
   // According to the MSDN documentation for QueryPerformanceCounter(), this
   // will never fail on systems that run XP or later.
-  // https://msdn.microsoft.com/library/windows/desktop/ms644904.aspx
+  // https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/ms644904.aspx
   ::QueryPerformanceCounter(&perf_counter_now);
   return perf_counter_now.QuadPart;
 }
@@ -540,7 +540,7 @@ double TSCTicksPerSecond() {
   //   stddev of less than 1 tick/us between multiple runs.
   // Note: According to the MSDN documentation for QueryPerformanceFrequency(),
   //   this will never fail on systems that run XP or later.
-  //   https://msdn.microsoft.com/library/windows/desktop/ms644905.aspx
+  //   https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/ms644905.aspx
   LARGE_INTEGER perf_counter_frequency = {};
   ::QueryPerformanceFrequency(&perf_counter_frequency);
   PA_BASE_DCHECK(perf_counter_now >= perf_counter_initial);

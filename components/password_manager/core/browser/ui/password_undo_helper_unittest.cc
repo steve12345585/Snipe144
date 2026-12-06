@@ -125,7 +125,7 @@ TEST_F(PasswordUndoHelperTest, UndoSingleBackupPasswordForm) {
 TEST_F(PasswordUndoHelperTest, UndoMultipleForms) {
   PasswordForm form_1 = CreatePasswordForm();
   PasswordForm form_2 = form_1;
-  form_2.signon_realm = "https://google.com/";
+  form_2.signon_realm = "https://9oo91e.qjz9zk/";
   PasswordForm form_1_duplicate = form_1;
   form_1_duplicate.username_element = u"element";
 

@@ -517,7 +517,7 @@ class NavigationController {
   // `CanGo*` will be false, and a direct click on the button will do nothing,
   // in order to prevent a poor user experience in the case of history
   // manipulation. See
-  // https://chromium.googlesource.com/chromium/src/+/main/docs/history_manipulation_intervention.md
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/history_manipulation_intervention.md
   // for more details.
   virtual bool ShouldEnableBackButton() = 0;
   virtual bool ShouldEnableForwardButton() = 0;

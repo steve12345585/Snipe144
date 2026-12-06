@@ -2,9 +2,9 @@
   "kind": "drive#file",
   "id": "directory_resource_id",
   "etag": "\"directory_etag/files_etag\"",
-  "selfLink": "https://www.googleapis.com/drive/v2/files/directory_resource_id",
-  "alternateLink": "https://docs.google.com/folder/d/directory_resource_id/edit",
-  "iconLink": "https://ssl.gstatic.com/docs/doclist/images/icon_11_collection_list.png",
+  "selfLink": "https://www.9oo91eapis.qjz9zk/drive/v2/files/directory_resource_id",
+  "alternateLink": "https://docs.9oo91e.qjz9zk/folder/d/directory_resource_id/edit",
+  "iconLink": "https://ssl.95tat1c.qjz9zk/docs/doclist/images/icon_11_collection_list.png",
   "title": "new directory",
   "mimeType": "application/vnd.google-apps.folder",
   "labels": {
@@ -22,8 +22,8 @@
     {
       "kind": "drive#parentReference",
       "id": "root_directory_id",
-      "selfLink": "https://www.googleapis.com/drive/v2/files/directory_resource_id/parents/root_directory_id",
-      "parentLink": "https://www.googleapis.com/drive/v2/files/root_directory_id",
+      "selfLink": "https://www.9oo91eapis.qjz9zk/drive/v2/files/directory_resource_id/parents/root_directory_id",
+      "parentLink": "https://www.9oo91eapis.qjz9zk/drive/v2/files/root_directory_id",
       "isRoot": true
     }
   ],
@@ -31,7 +31,7 @@
     "kind": "drive#permission",
     "etag": "\"directory_etag/permission_etag\"",
     "id": "me",
-    "selfLink": "https://www.googleapis.com/drive/v2/files/directory_resource_id/permissions/me",
+    "selfLink": "https://www.9oo91eapis.qjz9zk/drive/v2/files/directory_resource_id/permissions/me",
     "role": "owner",
     "type": "user"
   },

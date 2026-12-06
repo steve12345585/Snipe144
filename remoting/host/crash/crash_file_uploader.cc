@@ -61,7 +61,7 @@ const base::FilePath::CharType kUploadResultFilePath[] =
     FILE_PATH_LITERAL("upload_result.txt");
 
 constexpr char kCrashReportUploadUrl[] =
-    "https://clients2.google.com/cr/report";
+    "https://clients2.9oo91e.qjz9zk/cr/report";
 
 // Used to reserve space for the non-file data in the post form to prevent
 // string re-allocations which building up the multi-part post form.
@@ -91,7 +91,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "chromoting-team@google.com"
+              email: "chromoting-team@9oo91e.qjz9zk"
             }
           }
           user_data {

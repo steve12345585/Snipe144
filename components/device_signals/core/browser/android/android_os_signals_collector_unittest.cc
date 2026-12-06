@@ -38,7 +38,7 @@ namespace {
 using safe_browsing::HasHarmfulAppsResultStatus;
 using safe_browsing::VerifyAppsEnabledResult;
 
-constexpr char kFakeBrowserEnrollmentDomain[] = "fake.domain.google.com";
+constexpr char kFakeBrowserEnrollmentDomain[] = "fake.domain.9oo91e.qjz9zk";
 constexpr char kHarmfulAppsResultHistogramName[] =
     "Enterprise.DeviceSignals.HarmfulApps.Result";
 constexpr char kHarmfulAppsCountHistogramName[] =

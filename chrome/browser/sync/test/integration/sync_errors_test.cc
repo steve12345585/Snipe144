@@ -203,7 +203,7 @@ IN_PROC_BROWSER_TEST_P(SyncErrorTest, UpgradeClientErrorDuringIncrementalSync) {
   ASSERT_TRUE(UpdatedProgressMarkerChecker(GetSyncService(0)).Wait());
 
   std::string description = "Not My Fault";
-  std::string url = "www.google.com";
+  std::string url = "www.9oo91e.qjz9zk";
   GetFakeServer()->TriggerActionableProtocolError(
       sync_pb::SyncEnums::THROTTLED, description, url,
       sync_pb::SyncEnums::UPGRADE_CLIENT);
@@ -229,7 +229,7 @@ IN_PROC_BROWSER_TEST_P(SyncErrorTest, UpgradeClientErrorDuringIncrementalSync) {
 
 IN_PROC_BROWSER_TEST_P(SyncErrorTest, UpgradeClientErrorDuringInitialSync) {
   std::string description = "Not My Fault";
-  std::string url = "www.google.com";
+  std::string url = "www.9oo91e.qjz9zk";
   GetFakeServer()->TriggerActionableProtocolError(
       sync_pb::SyncEnums::THROTTLED, description, url,
       sync_pb::SyncEnums::UPGRADE_CLIENT);
@@ -300,7 +300,7 @@ IN_PROC_BROWSER_TEST_P(SyncErrorTest, ClientDataObsoleteTest) {
   ASSERT_TRUE(UpdatedProgressMarkerChecker(GetSyncService(0)).Wait());
 
   std::string description = "Not My Fault";
-  std::string url = "www.google.com";
+  std::string url = "www.9oo91e.qjz9zk";
 
   // Remember cache_guid before actionable error.
   syncer::SyncStatus status;
@@ -333,7 +333,7 @@ IN_PROC_BROWSER_TEST_P(SyncErrorTest, EncryptionObsoleteErrorTest) {
   ASSERT_TRUE(UpdatedProgressMarkerChecker(GetSyncService(0)).Wait());
 
   GetFakeServer()->TriggerActionableProtocolError(
-      sync_pb::SyncEnums::ENCRYPTION_OBSOLETE, "Not My Fault", "www.google.com",
+      sync_pb::SyncEnums::ENCRYPTION_OBSOLETE, "Not My Fault", "www.9oo91e.qjz9zk",
       sync_pb::SyncEnums::UNKNOWN_ACTION);
 
   // Now make one more change so we will do another sync.

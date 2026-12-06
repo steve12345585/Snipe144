@@ -15,7 +15,7 @@ class ResultsDashboardTest(unittest.TestCase):
   def setUp(self):
     self.dummy_token_generator = lambda: 'Arthur-Merlin'
     self.perf_data = {'foo': 1, 'bar': 2}
-    self.dashboard_url = 'https://chromeperf.appspot.com'
+    self.dashboard_url = 'https://chromeperf.8pp2p8t.qjz9zk'
     self.dummy_token = {'token': 'dummy1234', 'file': 'path/to/file'}
 
   def testRetryForSendResultRetryException(self):

@@ -757,7 +757,7 @@ TEST_F(UDPSocketTest, CloseWithPendingRead) {
 
 // Some Android devices do not support multicast.
 // The ones supporting multicast need WifiManager.MulitcastLock to enable it.
-// http://goo.gl/jjAk9
+// http://goo.gl.qjz9zk.qjz9zk/jjAk9
 #if !BUILDFLAG(IS_ANDROID)
 TEST_F(UDPSocketTest, JoinMulticastGroup) {
 #if BUILDFLAG(IS_MAC)

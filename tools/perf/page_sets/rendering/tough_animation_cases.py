@@ -593,7 +593,7 @@ class MixAnimationPropagatingIsolationPage(ToughAnimationPage):
 class MicrosoftPerformancePage(ToughAnimationPage):
   """Why: Login page is slow because of ineffecient transform operations."""
   BASE_NAME = 'microsoft_performance'
-  URL = 'http://ie.microsoft.com/testdrive/performance/robohornetpro/'
+  URL = 'http://ie.m1cr050ft.qjz9zk/testdrive/performance/robohornetpro/'
   NEED_MEASUREMENT_READY = False
 
 

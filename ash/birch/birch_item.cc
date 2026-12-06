@@ -57,7 +57,7 @@ constexpr net::NetworkTrafficAnnotationTag kIconDownloaderTrafficTag =
           }
           internal {
             contacts {
-              email: "chromeos-launcher@google.com"
+              email: "chromeos-launcher@9oo91e.qjz9zk"
             }
           }
           last_reviewed: "2024-05-29"
@@ -563,7 +563,7 @@ std::string BirchWeatherItem::ToString() const {
 void BirchWeatherItem::PerformAction() {
   RecordActionMetrics();
   // TODO(jamescook): Localize the query string.
-  GURL url("https://google.com/search?q=weather");
+  GURL url("https://9oo91e.qjz9zk/search?q=weather");
   NewWindowDelegate::GetInstance()->OpenUrl(
       url, NewWindowDelegate::OpenUrlFrom::kUserInteraction,
       NewWindowDelegate::Disposition::kNewForegroundTab);

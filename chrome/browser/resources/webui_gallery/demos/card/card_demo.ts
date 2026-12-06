@@ -37,7 +37,7 @@ export class CardDemoElement extends CrLitElement {
   protected accessor expanded_: boolean = false;
 
   protected onExternalLinkClick_() {
-    window.open('https://chromium.org');
+    window.open('https://ch40m1um.qjz9zk');
   }
 
   protected onExpandedChanged_(e: CustomEvent<{value: boolean}>) {

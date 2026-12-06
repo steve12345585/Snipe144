@@ -27,6 +27,11 @@
 #include "chrome/common/webui_url_constants.h"
 #include "chrome/grit/branded_strings.h"
 #include "chrome/grit/generated_resources.h"
+
+// Unbranded builds omit Google-only side-panel title; use unbranded menu string.
+#ifndef IDS_SIDE_PANEL_CUSTOMIZE_CHROME_TITLE
+#define IDS_SIDE_PANEL_CUSTOMIZE_CHROME_TITLE IDS_SHOW_CUSTOMIZE_CHROME_SIDE_PANEL
+#endif
 #include "components/search/ntp_features.h"
 #include "components/vector_icons/vector_icons.h"
 #include "content/public/browser/navigation_entry.h"

@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of others histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -36,8 +36,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Conversions.AggregatableDebugReport.HttpResponseOrNetErrorCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Error info for sending an aggregatable debug report, recorded for each sent
     aggregatable debug report. The net error code is recorded if the HTTP
@@ -48,8 +48,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Conversions.AggregatableDebugReport.ProcessResult"
     enum="ConversionAggregatableDebugReportProcessResult"
     expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often aggregatable debug reports are processed successfully or
     null-ed and why. Recorded once for each aggregatable debug report created
@@ -61,8 +61,8 @@ chromium-metrics-reviews@google.com.
     name="Conversions.AggregatableDebugReporting.SourceRegistrationError"
     enum="ConversionAggregatableDebugReportingRegistrationError"
     expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often aggregatable debug reporting parsing in source
     registration failed and why. Recorded only when parsing failed; not recorded
@@ -74,8 +74,8 @@ chromium-metrics-reviews@google.com.
     name="Conversions.AggregatableDebugReporting.TriggerRegistrationError"
     enum="ConversionAggregatableDebugReportingRegistrationError"
     expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often aggregatable debug reporting parsing in trigger
     registration failed and why. Recorded only when parsing failed; not recorded
@@ -85,8 +85,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AggregatableFilteringIdMaxBytesValue"
     units="count" expires_after="2026-03-15">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     When a trigger is received by the attribution manager, records the
     configured aggregatable filtering id max bytes value. That value defaults to
@@ -97,8 +97,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Conversions.AggregatableReport.AssembleReportStatus"
     enum="ConversionAssembleAggregatableReportStatus"
     expires_after="2026-04-26">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often aggregatable reports are assembled successfully or failed
     and why. Recorded once for each aggregatable report processed by the
@@ -110,8 +110,8 @@ chromium-metrics-reviews@google.com.
     enum="ConversionCreateAggregatableReportStatus" expires_after="never">
 <!-- expires-never: critical system health metric for monitoring -->
 
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often aggregatable reports are stored successfully or rejected
     and why. Recorded once for each trigger event processed by the attribution
@@ -119,7 +119,7 @@ chromium-metrics-reviews@google.com.
     doesn't declare aggregatable data.
 
     This is a critical histogram monitored by alerts to
-    measurement-api-dev+alerts@google.com. Please make sure future versions of
+    measurement-api-dev+alerts@9oo91e.qjz9zk. Please make sure future versions of
     this histogram are properly set up for alerting, but prefer not to version
     the histogram if possible.
   </summary>
@@ -127,8 +127,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AggregatableReport.DroppedKeysPercentage"
     units="%" expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the percentage of aggregation keys dropped per trigger. Recorded
     when creating the aggregatable histogram. Not recorded if no aggregation
@@ -139,8 +139,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Conversions.AggregatableReport.ExtraReportDelayForSuccessfulSend"
     units="ms" expires_after="2026-05-24">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the &quot;extra&quot; non-scheduled time it took to confirm the
     aggregatable attribution report was sent. This is primarily due to a
@@ -152,8 +152,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AggregatableReport.FilteredTriggerDataPercentage"
     units="%" expires_after="2026-03-29">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the percentage of aggregatable trigger data filtered per trigger.
     Recorded when creating the aggregatable histogram. Not recorded if no
@@ -167,15 +167,15 @@ chromium-metrics-reviews@google.com.
     enum="ConversionReportSendOutcome" expires_after="never">
 <!-- expires-never: critical system health metric for monitoring -->
 
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the high level request status of an aggregatable report. Recorded
     once per aggregatable report. For aggregatable report that has been retried,
     only the last retry will be counted.
 
     This is a critical histogram monitored by alerts to
-    measurement-api-dev+alerts@google.com. Please make sure future versions of
+    measurement-api-dev+alerts@9oo91e.qjz9zk. Please make sure future versions of
     this histogram are properly set up for alerting, but prefer not to version
     the histogram if possible.
   </summary>
@@ -184,8 +184,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Conversions.AggregatableReport.TimeFromTriggerToReportAssembly2"
     units="ms" expires_after="2026-03-15">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between a trigger and its assembly. This is emitted
     whenever an aggregatable report is to be assembled by the aggregation
@@ -196,8 +196,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Conversions.AggregatableReport.TimeFromTriggerToReportSentSuccessfully"
     units="ms" expires_after="2026-03-01">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between a trigger and its reporting. This is emitted only
     when an aggregatable report is sent succeessfully to the reporting endpoint,
@@ -207,8 +207,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AggregatableReport.TotalBudgetPerReport"
     units="budget consumed" expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the total budget consumed per aggregatable report. Recorded as
     100,000 when the total budget exceeds 65,536. Recorded when creating the
@@ -218,8 +218,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AggregatableReport.{ContextType}ExtraReportDelay"
     units="ms" expires_after="2026-01-11">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the &quot;extra&quot; non-scheduled time it took to send a
     particular aggregatable attribution report. This is primarily due to a
@@ -233,8 +233,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AllowedByPermissionPolicy" enum="BooleanAllowed"
     expires_after="2026-04-26">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records whether an attribution event is allowed by the client's permission
     policy. This is emitted whenever the permission policy is checked upon an
@@ -244,8 +244,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AndroidOperationResult2.{Operation}"
     enum="ConversionAndroidOperationResult" expires_after="2026-04-12">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often attribution OS operations were successfully delegated to
     Android or failed and why. Only recorded on Android when the
@@ -264,8 +264,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AttributionBehavior"
     enum="ConversionAttributionBehavior" expires_after="2025-09-01">
-  <owner>pbirk@chromium.org</owner>
-  <owner>jdeabreu@chromium.org</owner>
+  <owner>pbirk@ch40m1um.qjz9zk</owner>
+  <owner>jdeabreu@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     Records the Attribution Behavior for WebView. This behavior can be changed
@@ -280,8 +280,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AttributionOsLevelApiState"
     enum="ConversionAttributionOsLevelApiState" expires_after="2026-05-03">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records whether OS-level attribution is supported on the device. Only
     recorded on Android when the AttributionReportingCrossAppWeb feature is
@@ -291,8 +291,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AttributionReportDebugKeyUsage"
     enum="ConversionReportDebugKeyUsage" expires_after="2026-06-01">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the usage of debug keys in event-level and aggregatable attribution
     reports. Recorded once for each event-level and aggregatable attribution
@@ -306,8 +306,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AttributionResult"
     enum="ConversionAttributionResult" expires_after="2026-04-26">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often an attribution trigger creates an event-level report, an
     aggregatable report, or both. Recorded once for each attribution trigger
@@ -317,8 +317,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.AttributionSrcRequestStatus.{Type}"
     enum="ConversionAttributionSrcRequestStatus" expires_after="2026-05-17">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of the attributionsrc requests. Recorded when the request
     started, redirected and finished.
@@ -332,8 +332,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.BackgroundNavigation.Outcome"
     enum="ConversionBackgroundNavigationOutcome" expires_after="2026-03-02">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     When background registrations tied to a navigation are received, they need
     additional context from the navigation itself to be able to process
@@ -346,8 +346,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.ClearDataTime" units="ms"
     expires_after="2026-03-29">
-  <owner>csharrison@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it takes to clear conversion data. Logged any time site
     data is cleared in Chrome.
@@ -359,9 +359,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.CorruptReportsInDatabase5"
     enum="ConversionCorruptReportStatus" expires_after="2026-02-22">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the cause of report corruption when deserializing from the database.
     Multiple ReportCorruptionStatus values can be associated to a single report
@@ -372,9 +372,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.Corrupt{Types}DeletedOnMigration" units="count"
     expires_after="2026-02-22">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of corrupted reports/sources with reports deleted from
     the database. Reports/sources are deleted during database migration.
@@ -389,16 +389,16 @@ chromium-metrics-reviews@google.com.
     enum="ConversionStorageCreateReportStatus" expires_after="never">
 <!-- expires-never: critical system health metric for monitoring -->
 
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often event-level triggers are stored successfully or rejected
     and why. Recorded once for each conversion event processed by the
     attribution storage layer.
 
     This is a critical histogram monitored by alerts to
-    measurement-api-dev+alerts@google.com. Please make sure future versions of
+    measurement-api-dev+alerts@9oo91e.qjz9zk. Please make sure future versions of
     this histogram are properly set up for alerting, but prefer not to version
     the histogram if possible.
   </summary>
@@ -406,8 +406,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.DataAvailableCall.{MethodCall}"
     enum="DataAvailableCallsite" expires_after="2025-09-01">
-  <owner>pbirk@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>pbirk@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records when attribution_reporting::mojom::DataHost::OsSourceDataAvailable
     is called in Blink and when a method is received by the browser.
@@ -435,8 +435,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Conversions.DebugReport.HttpResponseOrNetErrorCodeAggregatable"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-02-04">
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Error info for sending a debug attribution report, recorded for each sent
     aggregatable report. The HTTP response code is recorded if there is no net
@@ -447,8 +447,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.DebugReport.HttpResponseOrNetErrorCodeEventLevel"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-02-04">
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Error info for sending a debug attribution report, recorded for each sent
     event-level report. The HTTP response code is recorded if there is no net
@@ -459,8 +459,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.DeferredDataHostProcessedAfterTimeout"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     When registering an attribution data host, its registration will be deferred
     if it can register triggers and there are pending navigation-source
@@ -475,8 +475,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.DistinctReportingOrigins" units="origins"
     expires_after="2026-03-08">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how many distinct reporting origins are in a given database.
     Reporting origins are counted during database initialization and migration.
@@ -485,8 +485,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.ExtraReportDelay2" units="ms"
     expires_after="2026-05-03">
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>csharrison@chromium.org</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
   <summary>
     Records the &quot;extra&quot; non-scheduled time it took to send a
     particular conversion report. This is primarily due to a report's scheduled
@@ -497,8 +497,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.ExtraReportDelayForSuccessfulSend" units="ms"
     expires_after="2026-04-26">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the &quot;extra&quot; non-scheduled time it took to confirm the
     particular attribution report was sent. This is primarily due to a report's
@@ -509,8 +509,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.GetAllDataKeysTime" units="ms"
     expires_after="2026-04-26">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Attribution Reporting API considers reporting origins as data keys for the
     browsing data model. Records the time it takes to get all data keys from
@@ -520,8 +520,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.GetMeasurementStatusTime" units="ms"
     expires_after="2026-02-22">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it took to go througth JNI to invoke Android API to get
     measurement status. Only recorded on Android when the
@@ -533,8 +533,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.HasAttributionHeaderInAttributionSrcResponse"
     enum="Boolean" expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the response to an attributionsrc request contains
     Attribution Reporting headers. This is emitted whenever a redirect or final
@@ -544,9 +544,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.HeadersSize.Register{Type}" units="bytes"
     expires_after="2026-05-24">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the size of attribution response headers for registering sources or
     triggers in bytes. Recorded when Attribution Response Headers are received
@@ -562,8 +562,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.HttpResponseOrNetErrorCodeEventLevel"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-04-26">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Error info for sending an attribution report, recorded for each sent
     event-level report. The HTTP response code is recorded if there is no net
@@ -574,8 +574,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.ImpressionsDeletedInDataClearOperation"
     units="impressions" expires_after="2026-02-04">
-  <owner>csharrison@chromium.org</owner>
-  <owner>linnan@chromium.org</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of impressions deleted per clearing operation.
   </summary>
@@ -583,8 +583,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.IncrementalTaintingFailures"
     units="failed registrations" expires_after="2026-04-26">
-  <owner>csharrison@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the number of failures via the proposed insecure tainting
     mechanism, where a redirect chain will be considered &quot;tainted&quot;
@@ -599,8 +599,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.NamedBudgetsPer{Type}Registration"
     units="named_budgets" expires_after="2026-03-29">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how many named budgets are in a {Type} registration. Recorded when
     a {Type} registration is successfully parsed.
@@ -613,8 +613,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.NavigationDataHostStatus3"
     enum="ConversionNavigationDataHostStatus" expires_after="2026-03-29">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records status for navigation data hosts. A single navigation data host may
     emit two status, one when the navigation started and the data host was
@@ -625,8 +625,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Conversions.NavigationUnexpectedRegistration"
     enum="ConversionNavigationUnexpectedRegistration"
     expires_after="2026-05-17">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Used to further investigate the root cause of https://crbug.com/1500667.
 
@@ -641,8 +641,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.NonDefaultAggregatableFilteringId" enum="Boolean"
     expires_after="2026-03-15">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     When a trigger is received by the attribution manager, records whether it
     includes a non-default aggregatable filtering id.
@@ -652,8 +652,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Conversions.NumDataHostsRegisteredOnClientBounce.{Interaction}.{Duration}"
     units="data hosts" expires_after="2026-03-22">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     We consider a non-user-initiated navigation to be a client bounce if it
     navigates the page away within {Duration} without any {Interaction}.
@@ -676,9 +676,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.NumTriggerStates" units="states"
     expires_after="2026-04-05">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the number of possible trigger states in a source registration.
     Records when generating the randomized response for a given source
@@ -688,8 +688,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.OsRegistrationItemsPerHeader" units="count"
     expires_after="2026-06-01">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of registration items per OS attribution header.
 
@@ -701,8 +701,8 @@ chromium-metrics-reviews@google.com.
     enum="ConversionOsRegistrationResult" expires_after="never">
 <!-- expires-never: critical system health metric for monitoring -->
 
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often attribution OS registrations were successfully registered
     with Android or failed and why. Only recorded on Android when the
@@ -710,7 +710,7 @@ chromium-metrics-reviews@google.com.
     registration processed by the attribution manager layer.
 
     This is a critical histogram monitored by alerts to
-    measurement-api-dev+alerts@google.com. Please make sure future versions of
+    measurement-api-dev+alerts@9oo91e.qjz9zk. Please make sure future versions of
     this histogram are properly set up for alerting, but prefer not to version
     the histogram if possible.
   </summary>
@@ -719,8 +719,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.OsRegistrationsSkipBufferRegistrationsSize"
     units="count" expires_after="2026-03-29">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     The OS allows associating a navigation's input event to a single call. As a
     result, all registrations tied to a navigation are buffered before
@@ -738,8 +738,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.RegisterDataHostOutcome"
     enum="ConversionRegisterDataHostOutcome" expires_after="2026-04-26">
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of a data host registraton. Its status is influenced by
     trigger buffering.
@@ -748,8 +748,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.RegistrationInfoError"
     enum="ConversionRegistrationInfoError" expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often registration info parsing failed and why. Recorded only
     when parsing failed; not recorded when parsing succeeded.
@@ -758,8 +758,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.RegistrationMethod2"
     enum="ConversionsRegistrationMethod" expires_after="2026-04-19">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the method used to register an attribution.
 
@@ -775,8 +775,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.RegistrationsPerRedirectChain"
     units="registrations" expires_after="2026-04-26">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the number of sources or triggers registered per redirect chain.
     Recorded when the corresponding resource client finishes.
@@ -785,8 +785,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.ReportsDeletedInDataClearOperation.Aggregatable"
     units="conversions" expires_after="2026-03-02">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of aggregatable attribution reports deleted per clearing
     operation.
@@ -795,8 +795,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.ReportsDeletedInDataClearOperation.Event"
     units="conversions" expires_after="2026-02-22">
-  <owner>csharrison@chromium.org</owner>
-  <owner>linnan@chromium.org</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of event-level attribution reports deleted per clearing
     operation.
@@ -807,15 +807,15 @@ chromium-metrics-reviews@google.com.
     enum="ConversionReportSendOutcome" expires_after="never">
 <!-- expires-never: critical system health metric for monitoring -->
 
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the high level request status of a conversion report. Recorded once
     per conversion report. For conversion report that has been retried, only the
     last retry will be counted.
 
     This is a critical histogram monitored by alerts to
-    measurement-api-dev+alerts@google.com. Please make sure future versions of
+    measurement-api-dev+alerts@9oo91e.qjz9zk. Please make sure future versions of
     this histogram are properly set up for alerting, but prefer not to version
     the histogram if possible.
   </summary>
@@ -823,8 +823,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.RequestSupportHeader"
     enum="ConversionRequestSupportHeader" expires_after="2026-04-26">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the Attribution-Reporting-Support header value of outgoing
     attribution-eligible requests. This is only recorded when the cross app web
@@ -834,8 +834,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.ScopesPer{Type}Registration" units="scopes"
     expires_after="2026-04-26">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how many attribution scopes are in a {Type} registration. Recorded
     when a {Type} registration is successfully parsed.
@@ -845,9 +845,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.SentVerboseDebugReportType4"
     enum="ConversionVerboseDebugReportType" expires_after="2026-06-01">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often verbose debug reports are sent and the corresponding
     report type. Recorded when the verbose debug report is created. As there may
@@ -858,8 +858,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.SourceDestinationLimitResult"
     enum="AttributionSourceDestinationLimitResult" expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the destination limit covered by unexpired sources
     (https://wicg.github.io/attribution-reporting-api/#max-destinations-covered-by-unexpired-sources)
@@ -870,9 +870,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.SourceRegistrationError13"
     enum="ConversionSourceRegistrationError" expires_after="2026-05-03">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often source registration parsing failed and why. Recorded only
     when parsing failed; not recorded when parsing succeeded.
@@ -881,8 +881,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.SourceRegistrationTimeConfig"
     enum="SourceRegistrationTimeConfig" expires_after="2026-04-12">
-  <owner>csharrison@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the aggregatable source registration time configuration associated
     with a trigger registration. Recorded for all successful triggers that
@@ -895,16 +895,16 @@ chromium-metrics-reviews@google.com.
     enum="ConversionStorageSourceStatus" expires_after="never">
 <!-- expires-never: critical system health metric for monitoring -->
 
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often sources are stored successfully or rejected and why.
     Recorded once for each source event processed by the attribution storage
     layer.
 
     This is a critical histogram monitored by alerts to
-    measurement-api-dev+alerts@google.com. Please make sure future versions of
+    measurement-api-dev+alerts@9oo91e.qjz9zk. Please make sure future versions of
     this histogram are properly set up for alerting, but prefer not to version
     the histogram if possible.
   </summary>
@@ -912,8 +912,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.Storage.ClearDataWithFilterDuration" units="ms"
     expires_after="2026-03-29">
-  <owner>csharrison@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it took to do perform a clear operation on the database
     when supplied an origin filter. Recorded when the conversion database
@@ -927,8 +927,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.Storage.CreationTime" units="ms"
     expires_after="2026-05-17">
-  <owner>csharrison@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it took to initialize a new conversions database from
     scratch. Recorded when the conversion database finishes initialization. Only
@@ -938,8 +938,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.Storage.FindMatchingSourceTime" units="ms"
     expires_after="2026-03-22">
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it took to find matching sources for a trigger, regardless
     of whether the query succeeded.
@@ -948,8 +948,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.Storage.MigrationTime" units="ms"
     expires_after="2026-05-17">
-  <owner>csharrison@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time it took to migrate a preexisting conversions database to
     the latest schema. Recorded when the conversion database finishes
@@ -962,8 +962,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.Storage.Sql.FileSize2" units="KB"
     expires_after="2026-02-04">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     When the storage database is initialized upon the API's first use, records
     the file size of the database in KB. Only recorded if initialization is
@@ -973,8 +973,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.Storage.Sql.InitStatus2"
     enum="ConversionStorageSqlInitStatus" expires_after="2026-06-01">
-  <owner>csharrison@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records initialisation statuses of ConversionStorageSql. Note: currently
     ConversionStorageSql is initialised lazily.
@@ -983,8 +983,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.TimeFromConversionToReportSend" units="hours"
     expires_after="2026-03-15">
-  <owner>csharrison@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between a conversion and its reporting. This is emitted
     whenever a conversion report is sent.
@@ -996,8 +996,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.TimeFromTriggerToReportSentSuccessfully"
     units="hours" expires_after="2026-06-01">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the time between a trigger and its reporting. This is emitted only
     when an event-level report is sent successfully to the reporting endpoint,
@@ -1007,9 +1007,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.TriggerDataMatchingRegistration"
     enum="ConversionTriggerDataMatching" expires_after="2026-04-12">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the trigger data matching mode when registering a source (modulus is
     the default mode). Recorded on successful source registration.
@@ -1018,9 +1018,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.TriggerRegistrationError11"
     enum="ConversionTriggerRegistrationError" expires_after="2026-04-26">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often trigger registration parsing failed and why. Recorded
     only when parsing failed; not recorded when parsing succeeded.
@@ -1030,8 +1030,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Conversions.UniqueReportingOriginsPerDestAndReportingSiteForSource"
     units="reporting origins" expires_after="2026-03-01">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the number of unique reporting origins per (destination site,
     reporting site) in the last day. Recorded once per destination site for each
@@ -1041,8 +1041,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.UniqueReportingOriginsPerReportingSiteForSource"
     units="reporting origins" expires_after="2026-03-01">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures the number of unique reporting origins per reporting site in the
     last day. Recorded once for each successful source registration, including
@@ -1052,9 +1052,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.ValidReportsInDatabase" units="Reports"
     expires_after="2026-01-04">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of valid reports in a client's database. Reports are
     scanned during database initialization.
@@ -1063,8 +1063,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.VerboseDebugReport.HttpResponseOrNetErrorCode"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-03-01">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Error info for sending a verbose debug report, recorded for each sent
     verbose debug report. The net error code is recorded if the HTTP response
@@ -1075,8 +1075,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Conversions.{ContextType}HttpResponseOrNetErrorCodeAggregatable2"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-03">
-  <owner>apaseltiner@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>apaseltiner@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Error info for sending an attribution report, recorded for each sent
     aggregatable report. The HTTP response code is recorded if there is no net
@@ -1089,8 +1089,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.{ReportType}.ReportBodySize" units="bytes"
     expires_after="2026-01-11">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the uncompressed size of non-debug attribution report request
     bodies. Recorded for each sent event-level and aggregatable attribution
@@ -1104,8 +1104,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.{ReportType}.ReportRetriesTillSuccessOrFailure2"
     enum="ConversionReportSendRetryCount" expires_after="2026-04-26">
-  <owner>tquintanilla@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>tquintanilla@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of retries before a report is successfully sent or
     records 'Failed' if report delivery fails after reaching the max number of
@@ -1119,8 +1119,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Conversions.{Type}RegistrationRegistrarIssue"
     enum="ConversionRegistrationRegistrarIssue" expires_after="2026-02-04">
-  <owner>linnan@chromium.org</owner>
-  <owner>measurement-api-dev+metrics@google.com</owner>
+  <owner>linnan@ch40m1um.qjz9zk</owner>
+  <owner>measurement-api-dev+metrics@9oo91e.qjz9zk</owner>
   <summary>
     Measures how often an attribution {Type} registration encounters an error
     related to registrars. Recorded only when issue occured. Multiple samples

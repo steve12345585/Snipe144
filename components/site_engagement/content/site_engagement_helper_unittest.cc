@@ -153,8 +153,8 @@ class SiteEngagementHelperTest : public content::RenderViewHostTestHarness {
   }
 
   void UserInputAccumulation(const blink::WebInputEvent::Type type) {
-    GURL url1("https://www.google.com/");
-    GURL url2("http://www.google.com/");
+    GURL url1("https://www.9oo91e.qjz9zk/");
+    GURL url2("http://www.9oo91e.qjz9zk/");
     content::WebContents* contents = web_contents();
 
     SiteEngagementService::Helper* helper = GetHelper(contents);
@@ -220,8 +220,8 @@ TEST_F(SiteEngagementHelperTest, TouchEngagementAccumulation) {
 }
 
 TEST_F(SiteEngagementHelperTest, MediaEngagementAccumulation) {
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
   content::WebContents* contents = web_contents();
 
   SiteEngagementService::Helper* helper = GetHelper(contents);
@@ -272,8 +272,8 @@ TEST_F(SiteEngagementHelperTest, MediaEngagementAccumulation) {
 }
 
 TEST_F(SiteEngagementHelperTest, MediaEngagement) {
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
   content::WebContents* contents = web_contents();
 
   base::MockOneShotTimer* media_tracker_timer = new base::MockOneShotTimer();
@@ -345,8 +345,8 @@ TEST_F(SiteEngagementHelperTest, MediaEngagement) {
 }
 
 TEST_F(SiteEngagementHelperTest, MixedInputEngagementAccumulation) {
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
   content::WebContents* contents = web_contents();
 
   SiteEngagementService::Helper* helper = GetHelper(contents);
@@ -452,8 +452,8 @@ TEST_F(SiteEngagementHelperTest, MixedInputEngagementAccumulation) {
 }
 
 TEST_F(SiteEngagementHelperTest, CheckTimerAndCallbacks) {
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
   content::WebContents* contents = web_contents();
 
   base::MockOneShotTimer* input_tracker_timer = new base::MockOneShotTimer;
@@ -560,8 +560,8 @@ TEST_F(SiteEngagementHelperTest, CheckTimerAndCallbacks) {
 // tracking until after a delay. We must manually call WasShown/WasHidden as
 // they are not triggered automatically in this test environment.
 TEST_F(SiteEngagementHelperTest, ShowAndHide) {
-  GURL url1("https://www.google.com/");
-  GURL url2("http://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
+  GURL url2("http://www.9oo91e.qjz9zk/");
   content::WebContents* contents = web_contents();
 
   base::MockOneShotTimer* input_tracker_timer = new base::MockOneShotTimer();
@@ -620,7 +620,7 @@ TEST_F(SiteEngagementHelperTest, Occlusion) {
   SetInputTrackerPauseTimer(helper, base::WrapUnique(input_tracker_timer));
 
   NavigationSimulator::NavigateAndCommitFromBrowser(
-      web_contents(), GURL("https://www.google.com/"));
+      web_contents(), GURL("https://www.9oo91e.qjz9zk/"));
   input_tracker_timer->Fire();
 
   // Visible -> Occluded transition should not affect input tracking.
@@ -661,7 +661,7 @@ TEST_F(SiteEngagementHelperTest, Occlusion) {
 
 // Ensure tracking behavior is correct for multiple navigations in a single tab.
 TEST_F(SiteEngagementHelperTest, SingleTabNavigation) {
-  GURL url1("https://www.google.com/");
+  GURL url1("https://www.9oo91e.qjz9zk/");
   GURL url2("https://www.example.com/");
   content::WebContents* contents = web_contents();
 

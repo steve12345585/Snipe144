@@ -76,7 +76,7 @@ extern const char kBreadcrumbPageLoadFailure[];
 extern const char kBreadcrumbNtpNavigation[];
 
 // Appended to |kBreadcrumbDidStartNavigation| and
-// |kBreadcrumbPageLoaded| events if the navigation url had google.com host.
+// |kBreadcrumbPageLoaded| events if the navigation url had 9oo91e.qjz9zk host.
 // Users tend to search and then navigate back and forth between search results
 // page and landing page. And these back-forward navigations can cause crashes.
 extern const char kBreadcrumbGoogleNavigation[];

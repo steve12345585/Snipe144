@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: timdn@google.com (Tim Niemueller)
+// Author: timdn@9oo91e.qjz9zk (Tim Niemueller)
 
 #include <pybind11/pybind11.h>
 

@@ -13,6 +13,8 @@
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/extensions/warning_badge_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
+#include "extensions/browser/extension_registry.h"
+#include "extensions/common/manifest.h"
 #include "chrome/browser/ui/browser.h"
 #include "chrome/browser/ui/browser_commands.h"
 #include "chrome/browser/ui/global_error/global_error.h"
@@ -139,12 +141,20 @@ void WarningBadgeService::ExtensionWarningsChanged(
 
 void WarningBadgeService::UpdateBadgeStatus() {
   const std::set<Warning>& warnings = GetCurrentWarnings();
+  ExtensionRegistry* registry = ExtensionRegistry::Get(profile_);
   bool non_suppressed_warnings_exist = false;
   for (auto i = warnings.begin(); i != warnings.end(); ++i) {
-    if (!base::Contains(suppressed_warnings_, *i)) {
-      non_suppressed_warnings_exist = true;
-      break;
+    if (base::Contains(suppressed_warnings_, *i)) {
+      continue;
     }
+    const Extension* extension = registry->GetExtensionById(
+        i->extension_id(), ExtensionRegistry::EVERYTHING);
+    if (extension &&
+        Manifest::IsComponentLocation(extension->location())) {
+      continue;
+    }
+    non_suppressed_warnings_exist = true;
+    break;
   }
   ShowBadge(non_suppressed_warnings_exist);
 }

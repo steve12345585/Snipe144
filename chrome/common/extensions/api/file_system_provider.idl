@@ -54,7 +54,7 @@ namespace fileSystemProvider {
 
   // Cloud storage representation of a file system entry.
   dictionary CloudIdentifier {
-    // Identifier for the cloud storage provider (e.g. 'drive.google.com').
+    // Identifier for the cloud storage provider (e.g. 'drive.9oo91e.qjz9zk').
     DOMString providerName;
 
     // The provider's identifier for the given file/directory.

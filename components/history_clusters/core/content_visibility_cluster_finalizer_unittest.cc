@@ -33,7 +33,7 @@ class ContentVisibilityClusterFinalizerTest : public ::testing::Test {
 TEST_F(ContentVisibilityClusterFinalizerTest, OneVisitNoVisibilityScore) {
   // Visit2 has the same URL as Visit1.
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
 
   history::Cluster cluster;
   cluster.visits = {visit};
@@ -45,7 +45,7 @@ TEST_F(ContentVisibilityClusterFinalizerTest,
        OneVisitNoVisibilityScoreButExplicitlyNotShownBefore) {
   // Visit2 has the same URL as Visit1.
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
 
   history::Cluster cluster;
   cluster.visits = {visit};
@@ -57,7 +57,7 @@ TEST_F(ContentVisibilityClusterFinalizerTest,
 TEST_F(ContentVisibilityClusterFinalizerTest, MultipleVisitsOneBelowThreshold) {
   base::HistogramTester histogram_tester;
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
   visit.annotated_visit.content_annotations.model_annotations.visibility_score =
       1.0;
 
@@ -77,7 +77,7 @@ TEST_F(ContentVisibilityClusterFinalizerTest, MultipleVisitsOneBelowThreshold) {
 TEST_F(ContentVisibilityClusterFinalizerTest, AllVisitsAboveThreshold) {
   base::HistogramTester histogram_tester;
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
   visit.annotated_visit.content_annotations.model_annotations.visibility_score =
       1.0;
 

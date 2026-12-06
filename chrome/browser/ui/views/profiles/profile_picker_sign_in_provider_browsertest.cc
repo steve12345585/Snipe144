@@ -33,7 +33,7 @@ using testing::Not;
 namespace {
 
 const char kExpectedSigninBaseUrl[] =
-    "https://accounts.google.com/signin/chrome/sync";
+    "https://accounts.9oo91e.qjz9zk/signin/chrome/sync";
 
 Profile* GetContentsProfile(content::WebContents* contents) {
   return Profile::FromBrowserContext(contents->GetBrowserContext());

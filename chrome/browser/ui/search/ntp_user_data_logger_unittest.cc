@@ -538,7 +538,7 @@ TEST_F(NTPUserDataLoggerTest,
        ShouldNotRecordShortcutsAreCustomizedFromNTPOther) {
   base::HistogramTester histogram_tester;
 
-  TestNTPUserDataLogger logger(GURL("https://www.notgoogle.com/newtab"));
+  TestNTPUserDataLogger logger(GURL("https://www.not9oo91e.qjz9zk/newtab"));
   logger.is_google_ = false;
 
   base::TimeDelta delta_tiles_loaded = base::Milliseconds(100);
@@ -557,7 +557,7 @@ TEST_F(NTPUserDataLoggerTest,
        ShouldNotRecordCustomizedShortcutSettingsFromNTPOther) {
   base::HistogramTester histogram_tester;
 
-  TestNTPUserDataLogger logger(GURL("https://www.notgoogle.com/newtab"));
+  TestNTPUserDataLogger logger(GURL("https://www.not9oo91e.qjz9zk/newtab"));
   logger.is_google_ = false;
 
   base::TimeDelta delta_tiles_loaded = base::Milliseconds(100);
@@ -575,7 +575,7 @@ TEST_F(NTPUserDataLoggerTest,
 TEST_F(NTPUserDataLoggerTest, ShouldNotRecordCustomizationActionFromNTPOther) {
   base::HistogramTester histogram_tester;
 
-  TestNTPUserDataLogger logger(GURL("https://www.notgoogle.com/newtab"));
+  TestNTPUserDataLogger logger(GURL("https://www.not9oo91e.qjz9zk/newtab"));
   logger.is_google_ = false;
 
   base::TimeDelta delta_tiles_loaded = base::Milliseconds(100);

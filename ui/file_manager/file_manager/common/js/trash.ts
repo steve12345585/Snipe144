@@ -286,7 +286,7 @@ export class TrashEntry implements Entry {
    * copy, etc.
    */
   // Adding suppression since this class implements FileSystemEntry from
-  // https://developer.mozilla.org/en-US/docs/Web/API/FileSystemEntry
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/FileSystemEntry
   // eslint-disable-next-line @typescript-eslint/naming-convention
   toURL(): string {
     return this.filesEntry.toURL();

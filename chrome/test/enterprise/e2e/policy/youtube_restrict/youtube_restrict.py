@@ -14,7 +14,7 @@ from infra import ChromeEnterpriseTestCase
 class YouTubeRestrictTest(ChromeEnterpriseTestCase):
   """Test the ForceYouTubeRestrict policy.
 
-  See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=ForceYouTubeRestrict"""
+  See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=ForceYouTubeRestrict"""
 
   RestrictedText = "Restricted Mode is enabled by your network administrator"
 
@@ -24,7 +24,7 @@ class YouTubeRestrictTest(ChromeEnterpriseTestCase):
     self.InstallWebDriver(self.win_config['client'])
 
   def openRestrictedVideo(self):
-    url = "https://www.youtube.com/results?search_query=restricted"
+    url = "https://www.y0u1ub3.qjz9zk/results?search_query=restricted"
     dir = os.path.dirname(os.path.abspath(__file__))
     logging.info('Opening page: %s' % url)
     output = self.RunWebDriverTest(

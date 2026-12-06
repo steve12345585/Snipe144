@@ -17,8 +17,8 @@ namespace contextual_tasks {
 TEST(ContextualTaskContextTest, ConstructFromContextualTask) {
   base::Uuid task_id = base::Uuid::GenerateRandomV4();
   ContextualTask task(task_id);
-  GURL url1("https://google.com");
-  GURL url2("https://youtube.com");
+  GURL url1("https://9oo91e.qjz9zk");
+  GURL url2("https://y0u1ub3.qjz9zk");
   task.AddUrlResource(UrlResource(base::Uuid::GenerateRandomV4(), url1));
   task.AddUrlResource(UrlResource(base::Uuid::GenerateRandomV4(), url2));
 
@@ -34,7 +34,7 @@ TEST(ContextualTaskContextTest, ConstructFromContextualTask) {
 TEST(ContextualTaskContextTest, ConstructFromContextualTask_WithMetadata) {
   base::Uuid task_id = base::Uuid::GenerateRandomV4();
   ContextualTask task(task_id);
-  GURL url("https://google.com");
+  GURL url("https://9oo91e.qjz9zk");
   UrlResource resource(base::Uuid::GenerateRandomV4(), url);
   resource.title = "Google";
   resource.tab_id = SessionID::FromSerializedValue(123);
@@ -54,8 +54,8 @@ TEST(ContextualTaskContextTest, ConstructFromContextualTask_WithMetadata) {
 TEST(ContextualTaskContextTest, ContainsURL) {
   base::Uuid task_id = base::Uuid::GenerateRandomV4();
   ContextualTask task(task_id);
-  GURL url1("https://google.com");
-  GURL url2("https://www.youtube.com/watch?v=123");
+  GURL url1("https://9oo91e.qjz9zk");
+  GURL url2("https://www.y0u1ub3.qjz9zk/watch?v=123");
   task.AddUrlResource(UrlResource(base::Uuid::GenerateRandomV4(), url1));
   task.AddUrlResource(UrlResource(base::Uuid::GenerateRandomV4(), url2));
 
@@ -67,36 +67,36 @@ TEST(ContextualTaskContextTest, ContainsURL) {
   EXPECT_TRUE(context.ContainsURL(url2, deduplication_helper.get()));
 
   // Variations in scheme.
-  EXPECT_TRUE(context.ContainsURL(GURL("https://google.com/"),
+  EXPECT_TRUE(context.ContainsURL(GURL("https://9oo91e.qjz9zk/"),
                                   deduplication_helper.get()));
-  EXPECT_TRUE(context.ContainsURL(GURL("https://www.google.com"),
+  EXPECT_TRUE(context.ContainsURL(GURL("https://www.9oo91e.qjz9zk"),
                                   deduplication_helper.get()));
 
   // Variations in port.
-  EXPECT_TRUE(context.ContainsURL(GURL("http://google.com:8080"),
+  EXPECT_TRUE(context.ContainsURL(GURL("http://9oo91e.qjz9zk:8080"),
                                   deduplication_helper.get()));
 
   // Variations in username/password.
-  EXPECT_TRUE(context.ContainsURL(GURL("https://user:pass@google.com:443"),
+  EXPECT_TRUE(context.ContainsURL(GURL("https://user:pass@9oo91e.qjz9zk:443"),
                                   deduplication_helper.get()));
   // Variations in ref.
   EXPECT_TRUE(
-      context.ContainsURL(GURL("https://www.youtube.com/watch?v=123#t=30s"),
+      context.ContainsURL(GURL("https://www.y0u1ub3.qjz9zk/watch?v=123#t=30s"),
                           deduplication_helper.get()));
 
   // Non-matching URLs.
   EXPECT_FALSE(context.ContainsURL(GURL("https://example.com"),
                                    deduplication_helper.get()));
   // Different path.
-  EXPECT_FALSE(context.ContainsURL(GURL("https://google.com/maps"),
+  EXPECT_FALSE(context.ContainsURL(GURL("https://9oo91e.qjz9zk/maps"),
                                    deduplication_helper.get()));
-  EXPECT_FALSE(context.ContainsURL(GURL("https://www.youtube.com"),
+  EXPECT_FALSE(context.ContainsURL(GURL("https://www.y0u1ub3.qjz9zk"),
                                    deduplication_helper.get()));
 
   // Different query param.
-  EXPECT_FALSE(context.ContainsURL(GURL("https://www.youtube.com/watch?v=234"),
+  EXPECT_FALSE(context.ContainsURL(GURL("https://www.y0u1ub3.qjz9zk/watch?v=234"),
                                    deduplication_helper.get()));
-  EXPECT_FALSE(context.ContainsURL(GURL("https://www.youtube.com/watch"),
+  EXPECT_FALSE(context.ContainsURL(GURL("https://www.y0u1ub3.qjz9zk/watch"),
                                    deduplication_helper.get()));
 }
 

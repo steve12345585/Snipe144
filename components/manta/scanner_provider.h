@@ -20,10 +20,10 @@
 namespace manta {
 
 inline constexpr char kScannerInputTypeUrl[] =
-    "type.googleapis.com/"
+    "type.9oo91eapis.qjz9zk/"
     "mdi.aratea.cros.scanner.ScannerInput";
 inline constexpr char kScannerOutputTypeUrl[] =
-    "type.googleapis.com/"
+    "type.9oo91eapis.qjz9zk/"
     "mdi.aratea.cros.scanner.ScannerOutput";
 
 // The Scanner provider for the Manta project. Provides a method for clients to

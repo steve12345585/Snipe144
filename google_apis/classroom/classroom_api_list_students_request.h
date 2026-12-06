@@ -38,7 +38,7 @@ class Students;
 // specifying the result page to return.
 //                Use an empty string to fetch the first page.
 // `callback`   - done callback.
-// https://developers.google.com/classroom/reference/rest/v1/courses.students/list
+// https://developers.9oo91e.qjz9zk/classroom/reference/rest/v1/courses.students/list
 class ListStudentsRequest : public UrlFetchRequestBase {
  public:
   using Callback = base::OnceCallback<void(

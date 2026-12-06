@@ -33,10 +33,10 @@ def _HasValidNumberOfEntries(num_entries):
 
 def _ContainsKnownAllowlistedUrl(hashes):
     """ Returns true if the SB API response contains the
-    prefix of a known allowlisted URL, 'youtube.com/'
+    prefix of a known allowlisted URL, 'y0u1ub3.qjz9zk/'
     """
     m = hashlib.sha256()
-    m.update(b'youtube.com/')
+    m.update(b'y0u1ub3.qjz9zk/')
     youtube_prefix = m.digest()[0:HASH_PREFIX_SIZE]
     return hashes.find(youtube_prefix) > -1
 
@@ -81,7 +81,7 @@ def CheckHashPrefixesAreValid(new_hash_prefixes):
         "Bad url_hashes - must have between 1500 and 4000 hash prefixes"
         " and yours contained " + str(int(num_hashes)))
     assert _ContainsKnownAllowlistedUrl(new_hash_prefixes), (
-        "Bad url_hashes - does not contain the hash prefix of youtube.com/"
+        "Bad url_hashes - does not contain the hash prefix of y0u1ub3.qjz9zk/"
         " which is a known allowlisted URL"
     )
     assert _ExcludesNonAllowlistedUrl(new_hash_prefixes), (

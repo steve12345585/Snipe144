@@ -170,10 +170,10 @@ TEST(URLUtilTest, GetEmbeddedURLAmpCache) {
 TEST(URLUtilTest, GetEmbeddedURLGoogleAmpViewer) {
   // Base case.
   EXPECT_EQ(GURL("http://example.com"),
-            GetEmbeddedURL("https://www.google.com/amp/example.com"));
+            GetEmbeddedURL("https://www.9oo91e.qjz9zk/amp/example.com"));
   // "s/" means "use https".
   EXPECT_EQ(GURL("https://example.com"),
-            GetEmbeddedURL("https://www.google.com/amp/s/example.com"));
+            GetEmbeddedURL("https://www.9oo91e.qjz9zk/amp/s/example.com"));
   // Different Google TLDs are supported.
   EXPECT_EQ(GURL("http://example.com"),
             GetEmbeddedURL("https://www.google.de/amp/example.com"));
@@ -181,30 +181,30 @@ TEST(URLUtilTest, GetEmbeddedURLGoogleAmpViewer) {
             GetEmbeddedURL("https://www.google.co.uk/amp/example.com"));
   // With path.
   EXPECT_EQ(GURL("http://example.com/path"),
-            GetEmbeddedURL("https://www.google.com/amp/example.com/path"));
+            GetEmbeddedURL("https://www.9oo91e.qjz9zk/amp/example.com/path"));
   // Query is *not* part of the embedded URL.
   EXPECT_EQ(
       GURL("http://example.com/path"),
-      GetEmbeddedURL("https://www.google.com/amp/example.com/path?q=baz"));
+      GetEmbeddedURL("https://www.9oo91e.qjz9zk/amp/example.com/path?q=baz"));
   // Query and fragment in percent-encoded form *are* part of the embedded URL.
   EXPECT_EQ(
       GURL("http://example.com/path?q=foo#bar"),
       GetEmbeddedURL(
-          "https://www.google.com/amp/example.com/path%3fq=foo%23bar?q=baz"));
+          "https://www.9oo91e.qjz9zk/amp/example.com/path%3fq=foo%23bar?q=baz"));
   // "/" may also be percent-encoded.
   EXPECT_EQ(GURL("http://example.com/path?q=foo#bar"),
-            GetEmbeddedURL("https://www.google.com/amp/"
+            GetEmbeddedURL("https://www.9oo91e.qjz9zk/amp/"
                            "example.com%2fpath%3fq=foo%23bar?q=baz"));
 
   // Missing "amp/".
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://www.google.com/example.com"));
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://www.9oo91e.qjz9zk/example.com"));
   // Path component before the "amp/".
   EXPECT_EQ(GURL(),
-            GetEmbeddedURL("https://www.google.com/foo/amp/example.com"));
+            GetEmbeddedURL("https://www.9oo91e.qjz9zk/foo/amp/example.com"));
   // Different host.
   EXPECT_EQ(GURL(), GetEmbeddedURL("https://www.other.com/amp/example.com"));
   // Different subdomain.
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://mail.google.com/amp/example.com"));
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://mail.9oo91e.qjz9zk/amp/example.com"));
   // Invalid TLD.
   EXPECT_EQ(GURL(), GetEmbeddedURL("https://www.google.nope/amp/example.com"));
 
@@ -213,112 +213,112 @@ TEST(URLUtilTest, GetEmbeddedURLGoogleAmpViewer) {
   // name, as is the case here, they're replaced by equivalent punycode by the
   // GURL constructor.
   EXPECT_EQ(GURL("http://www.xn--iv8h.com/"),
-            GetEmbeddedURL("https://www.google.com/amp/www.%F0%9F%94%8F.com/"));
+            GetEmbeddedURL("https://www.9oo91e.qjz9zk/amp/www.%F0%9F%94%8F.com/"));
   // Invalid UTF-8 characters.
   EXPECT_EQ(GURL("http://example.com/%81%82%83"),
-            GetEmbeddedURL("https://www.google.com/amp/example.com/%81%82%83"));
+            GetEmbeddedURL("https://www.9oo91e.qjz9zk/amp/example.com/%81%82%83"));
 }
 
 TEST(URLUtilTest, GetEmbeddedURLGoogleWebCache) {
   // Base case.
   EXPECT_EQ(GURL("http://example.com"),
-            GetEmbeddedURL("https://webcache.googleusercontent.com/"
+            GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                            "search?q=cache:ABCDEFGHI-JK:example.com/"));
   // With search query.
   EXPECT_EQ(
       GURL("http://example.com"),
-      GetEmbeddedURL("https://webcache.googleusercontent.com/"
+      GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                      "search?q=cache:ABCDEFGHI-JK:example.com/+search_query"));
   // Without fingerprint.
   EXPECT_EQ(GURL("http://example.com"),
-            GetEmbeddedURL("https://webcache.googleusercontent.com/"
+            GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                            "search?q=cache:example.com/"));
   // With search query, without fingerprint.
   EXPECT_EQ(GURL("http://example.com"),
-            GetEmbeddedURL("https://webcache.googleusercontent.com/"
+            GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                            "search?q=cache:example.com/+search_query"));
   // Query params other than "q=" don't matter.
   EXPECT_EQ(GURL("http://example.com"),
-            GetEmbeddedURL("https://webcache.googleusercontent.com/"
+            GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                            "search?a=b&q=cache:example.com/&c=d"));
   // With scheme.
   EXPECT_EQ(GURL("http://example.com"),
-            GetEmbeddedURL("https://webcache.googleusercontent.com/"
+            GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                            "search?q=cache:http://example.com/"));
   // Preserve https.
   EXPECT_EQ(GURL("https://example.com"),
-            GetEmbeddedURL("https://webcache.googleusercontent.com/"
+            GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                            "search?q=cache:https://example.com/"));
 
   // Wrong host.
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://www.googleusercontent.com/"
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://www.9oo91eusercontent.qjz9zk/"
                                    "search?q=cache:example.com/"));
   // Wrong path.
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.googleusercontent.com/"
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                                    "path?q=cache:example.com/"));
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.googleusercontent.com/"
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                                    "path/search?q=cache:example.com/"));
   // Missing "cache:".
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.googleusercontent.com/"
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                                    "search?q=example.com"));
   // Wrong fingerprint.
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.googleusercontent.com/"
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                                    "search?q=cache:123:example.com/"));
   // Wrong query param.
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.googleusercontent.com/"
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                                    "search?a=cache:example.com/"));
   // Invalid scheme.
-  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.googleusercontent.com/"
+  EXPECT_EQ(GURL(), GetEmbeddedURL("https://webcache.9oo91eusercontent.qjz9zk/"
                                    "search?q=cache:abc://example.com/"));
 }
 
 TEST(URLUtilTest, GetEmbeddedURLTranslate) {
   // Base case.
   EXPECT_EQ(GURL("http://example.com"),
-            GetEmbeddedURL("https://translate.google.com/path?u=example.com"));
+            GetEmbeddedURL("https://translate.9oo91e.qjz9zk/path?u=example.com"));
   // Different TLD.
   EXPECT_EQ(GURL("http://example.com"),
             GetEmbeddedURL("https://translate.google.de/path?u=example.com"));
   // Alternate base URL.
   EXPECT_EQ(GURL("http://example.com"),
             GetEmbeddedURL(
-                "https://translate.googleusercontent.com/path?u=example.com"));
+                "https://translate.9oo91eusercontent.qjz9zk/path?u=example.com"));
   // With scheme.
   EXPECT_EQ(
       GURL("http://example.com"),
-      GetEmbeddedURL("https://translate.google.com/path?u=http://example.com"));
+      GetEmbeddedURL("https://translate.9oo91e.qjz9zk/path?u=http://example.com"));
   // With https scheme.
   EXPECT_EQ(GURL("https://example.com"),
             GetEmbeddedURL(
-                "https://translate.google.com/path?u=https://example.com"));
+                "https://translate.9oo91e.qjz9zk/path?u=https://example.com"));
   // With other parameters.
   EXPECT_EQ(
       GURL("http://example.com"),
       GetEmbeddedURL(
-          "https://translate.google.com/path?a=asdf&u=example.com&b=fdsa"));
+          "https://translate.9oo91e.qjz9zk/path?a=asdf&u=example.com&b=fdsa"));
 
   // Different subdomain is not supported.
   EXPECT_EQ(GURL(), GetEmbeddedURL(
-                        "https://translate.foo.google.com/path?u=example.com"));
+                        "https://translate.foo.9oo91e.qjz9zk/path?u=example.com"));
   EXPECT_EQ(GURL(), GetEmbeddedURL(
-                        "https://translate.www.google.com/path?u=example.com"));
+                        "https://translate.www.9oo91e.qjz9zk/path?u=example.com"));
   EXPECT_EQ(
       GURL(),
-      GetEmbeddedURL("https://translate.google.google.com/path?u=example.com"));
+      GetEmbeddedURL("https://translate.google.9oo91e.qjz9zk/path?u=example.com"));
   EXPECT_EQ(GURL(), GetEmbeddedURL(
-                        "https://foo.translate.google.com/path?u=example.com"));
+                        "https://foo.translate.9oo91e.qjz9zk/path?u=example.com"));
   EXPECT_EQ(GURL(),
-            GetEmbeddedURL("https://translate2.google.com/path?u=example.com"));
+            GetEmbeddedURL("https://translate2.9oo91e.qjz9zk/path?u=example.com"));
   EXPECT_EQ(GURL(),
             GetEmbeddedURL(
-                "https://translate2.googleusercontent.com/path?u=example.com"));
+                "https://translate2.9oo91eusercontent.qjz9zk/path?u=example.com"));
   // Different TLD is not supported for googleusercontent.
   EXPECT_EQ(GURL(),
             GetEmbeddedURL(
                 "https://translate.googleusercontent.de/path?u=example.com"));
   // Query parameter ("u=...") is missing.
   EXPECT_EQ(GURL(),
-            GetEmbeddedURL("https://translate.google.com/path?t=example.com"));
+            GetEmbeddedURL("https://translate.9oo91e.qjz9zk/path?t=example.com"));
 }
 
 INSTANTIATE_TEST_SUITE_P(URLUtilTest,
@@ -338,23 +338,23 @@ TEST_P(OnlyWildcardTest, OnlyWildcard) {
   const std::string path = std::get<3>(GetParam());
   const std::string query = std::get<4>(GetParam());
   const std::string url =
-      scheme + opt_host + "google.com" + port + path + query;
+      scheme + opt_host + "9oo91e.qjz9zk" + port + path + query;
   EXPECT_TRUE(MatchFilters({"*"}, url));
 }
 
 TEST(URLUtilTest, SingleFilter) {
   // Match domain and all subdomains, for any filtered scheme.
-  EXPECT_TRUE(MatchFilters({"google.com"}, "http://google.com"));
-  EXPECT_TRUE(MatchFilters({"google.com"}, "http://google.com/"));
-  EXPECT_TRUE(MatchFilters({"google.com"}, "http://google.com/whatever"));
-  EXPECT_TRUE(MatchFilters({"google.com"}, "https://google.com/"));
-  EXPECT_TRUE(MatchFilters({"google.com"}, "bogus://google.com/"));
-  EXPECT_FALSE(MatchFilters({"google.com"}, "http://notgoogle.com/"));
-  EXPECT_TRUE(MatchFilters({"google.com"}, "http://mail.google.com"));
-  EXPECT_TRUE(MatchFilters({"google.com"}, "http://x.mail.google.com"));
-  EXPECT_TRUE(MatchFilters({"google.com"}, "https://x.mail.google.com/"));
-  EXPECT_TRUE(MatchFilters({"google.com"}, "http://x.y.google.com/a/b"));
-  EXPECT_FALSE(MatchFilters({"google.com"}, "http://youtube.com/"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "http://9oo91e.qjz9zk"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "http://9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "http://9oo91e.qjz9zk/whatever"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "https://9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "bogus://9oo91e.qjz9zk/"));
+  EXPECT_FALSE(MatchFilters({"9oo91e.qjz9zk"}, "http://not9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "http://mail.9oo91e.qjz9zk"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "http://x.mail.9oo91e.qjz9zk"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "https://x.mail.9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchFilters({"9oo91e.qjz9zk"}, "http://x.y.9oo91e.qjz9zk/a/b"));
+  EXPECT_FALSE(MatchFilters({"9oo91e.qjz9zk"}, "http://y0u1ub3.qjz9zk/"));
 
   // Filter only http, ftp and ws schemes.
   EXPECT_TRUE(MatchFilters({"http://secure.com"}, "http://secure.com"));
@@ -403,19 +403,19 @@ TEST(URLUtilTest, SingleFilter) {
   EXPECT_FALSE(MatchFilters({"123.123.123.123"}, "http://123.123.123.124/"));
 
   // Open an exception.
-  EXPECT_FALSE(MatchFilters({"plus.google.com"}, "http://google.com/"));
-  EXPECT_FALSE(MatchFilters({"plus.google.com"}, "http://www.google.com/"));
-  EXPECT_TRUE(MatchFilters({"plus.google.com"}, "http://plus.google.com/"));
+  EXPECT_FALSE(MatchFilters({"plus.9oo91e.qjz9zk"}, "http://9oo91e.qjz9zk/"));
+  EXPECT_FALSE(MatchFilters({"plus.9oo91e.qjz9zk"}, "http://www.9oo91e.qjz9zk/"));
+  EXPECT_TRUE(MatchFilters({"plus.9oo91e.qjz9zk"}, "http://plus.9oo91e.qjz9zk/"));
 
-  // Match exactly "google.com", only for http.
-  EXPECT_TRUE(MatchFilters({"http://.google.com"}, "http://google.com/"));
-  EXPECT_FALSE(MatchFilters({"http://.google.com"}, "https://google.com/"));
-  EXPECT_FALSE(MatchFilters({"http://.google.com"}, "http://www.google.com/"));
+  // Match exactly "9oo91e.qjz9zk", only for http.
+  EXPECT_TRUE(MatchFilters({"http://.9oo91e.qjz9zk"}, "http://9oo91e.qjz9zk/"));
+  EXPECT_FALSE(MatchFilters({"http://.9oo91e.qjz9zk"}, "https://9oo91e.qjz9zk/"));
+  EXPECT_FALSE(MatchFilters({"http://.9oo91e.qjz9zk"}, "http://www.9oo91e.qjz9zk/"));
 }
 
 TEST(URLUtilTest, BasicCoverage) {
   // Tests to cover the documentation from
-  // http://www.chromium.org/administrators/url-blocklist-filter-format
+  // http://www.ch40m1um.qjz9zk/administrators/url-blocklist-filter-format
 
   // [scheme://][.]host[:port][/path][@query]
   // Scheme can be http, https, ftp, chrome, etc. This field is optional, and
@@ -556,63 +556,63 @@ TEST(URLUtilTest, MultipleFilters) {
 
   // Match queries.
   std::vector<std::string> queries = {"*?q=1234", "*?q=5678", "*?a=1&b=2",
-                                      "youtube.com?foo=baz",
-                                      "youtube.com?foo=bar*"};
-  EXPECT_TRUE(MatchFilters(queries, "http://google.com?q=1234"));
-  EXPECT_TRUE(MatchFilters(queries, "http://google.com?q=5678"));
-  EXPECT_TRUE(MatchFilters(queries, "http://google.com?a=1&b=2"));
-  EXPECT_TRUE(MatchFilters(queries, "http://google.com?b=2&a=1"));
-  EXPECT_TRUE(MatchFilters(queries, "http://google.com?a=1&b=4&q=1234"));
-  EXPECT_TRUE(MatchFilters(queries, "http://youtube.com?foo=baz"));
-  EXPECT_TRUE(MatchFilters(queries, "http://youtube.com?foo=barbaz"));
-  EXPECT_TRUE(MatchFilters(queries, "http://youtube.com?a=1&foo=barbaz"));
-  EXPECT_FALSE(MatchFilters(queries, "http://google.com?r=1234"));
-  EXPECT_FALSE(MatchFilters(queries, "http://google.com?r=5678"));
-  EXPECT_FALSE(MatchFilters(queries, "http://google.com?a=2&b=1"));
-  EXPECT_FALSE(MatchFilters(queries, "http://google.com?b=1&a=2"));
-  EXPECT_FALSE(MatchFilters(queries, "http://google.com?a=1&b=3"));
-  EXPECT_FALSE(MatchFilters(queries, "http://youtube.com?foo=meh"));
-  EXPECT_FALSE(MatchFilters(queries, "http://youtube.com?foo=bazbar"));
-  EXPECT_FALSE(MatchFilters(queries, "http://youtube.com?foo=ba"));
+                                      "y0u1ub3.qjz9zk?foo=baz",
+                                      "y0u1ub3.qjz9zk?foo=bar*"};
+  EXPECT_TRUE(MatchFilters(queries, "http://9oo91e.qjz9zk?q=1234"));
+  EXPECT_TRUE(MatchFilters(queries, "http://9oo91e.qjz9zk?q=5678"));
+  EXPECT_TRUE(MatchFilters(queries, "http://9oo91e.qjz9zk?a=1&b=2"));
+  EXPECT_TRUE(MatchFilters(queries, "http://9oo91e.qjz9zk?b=2&a=1"));
+  EXPECT_TRUE(MatchFilters(queries, "http://9oo91e.qjz9zk?a=1&b=4&q=1234"));
+  EXPECT_TRUE(MatchFilters(queries, "http://y0u1ub3.qjz9zk?foo=baz"));
+  EXPECT_TRUE(MatchFilters(queries, "http://y0u1ub3.qjz9zk?foo=barbaz"));
+  EXPECT_TRUE(MatchFilters(queries, "http://y0u1ub3.qjz9zk?a=1&foo=barbaz"));
+  EXPECT_FALSE(MatchFilters(queries, "http://9oo91e.qjz9zk?r=1234"));
+  EXPECT_FALSE(MatchFilters(queries, "http://9oo91e.qjz9zk?r=5678"));
+  EXPECT_FALSE(MatchFilters(queries, "http://9oo91e.qjz9zk?a=2&b=1"));
+  EXPECT_FALSE(MatchFilters(queries, "http://9oo91e.qjz9zk?b=1&a=2"));
+  EXPECT_FALSE(MatchFilters(queries, "http://9oo91e.qjz9zk?a=1&b=3"));
+  EXPECT_FALSE(MatchFilters(queries, "http://y0u1ub3.qjz9zk?foo=meh"));
+  EXPECT_FALSE(MatchFilters(queries, "http://y0u1ub3.qjz9zk?foo=bazbar"));
+  EXPECT_FALSE(MatchFilters(queries, "http://y0u1ub3.qjz9zk?foo=ba"));
 }
 
 INSTANTIATE_TEST_SUITE_P(
     URLUtilTest,
     FilterToComponentsTest,
     testing::Values(
-        FilterTestParams("google.com",
+        FilterTestParams("9oo91e.qjz9zk",
                          std::string(),
-                         ".google.com",
+                         ".9oo91e.qjz9zk",
                          true,
                          0u,
                          std::string()),
-        FilterTestParams(".google.com",
+        FilterTestParams(".9oo91e.qjz9zk",
                          std::string(),
-                         "google.com",
+                         "9oo91e.qjz9zk",
                          false,
                          0u,
                          std::string()),
-        FilterTestParams("http://google.com",
+        FilterTestParams("http://9oo91e.qjz9zk",
                          "http",
-                         ".google.com",
+                         ".9oo91e.qjz9zk",
                          true,
                          0u,
                          std::string()),
-        FilterTestParams("google.com/",
+        FilterTestParams("9oo91e.qjz9zk/",
                          std::string(),
-                         ".google.com",
+                         ".9oo91e.qjz9zk",
                          true,
                          0u,
                          "/"),
-        FilterTestParams("http://google.com:8080/whatever",
+        FilterTestParams("http://9oo91e.qjz9zk:8080/whatever",
                          "http",
-                         ".google.com",
+                         ".9oo91e.qjz9zk",
                          true,
                          8080u,
                          "/whatever"),
-        FilterTestParams("http://user:pass@google.com:8080/whatever",
+        FilterTestParams("http://user:pass@9oo91e.qjz9zk:8080/whatever",
                          "http",
-                         ".google.com",
+                         ".9oo91e.qjz9zk",
                          true,
                          8080u,
                          "/whatever"),

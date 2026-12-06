@@ -23,7 +23,7 @@ class FencedFrameTest : public RenderViewHostImplTestHarness {
 };
 
 TEST_F(FencedFrameTest, FencedFrameSanityTest) {
-  NavigateAndCommit(GURL("https://google.com"));
+  NavigateAndCommit(GURL("https://9oo91e.qjz9zk"));
   RenderFrameHostImpl* fenced_frame_root = main_test_rfh()->AppendFencedFrame();
   EXPECT_TRUE(fenced_frame_root->IsFencedFrameRoot());
   EXPECT_FALSE(fenced_frame_root->GetPage().IsPrimary());

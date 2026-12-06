@@ -15,7 +15,7 @@ namespace {
 sync_pb::PowerBookmarkSpecifics CreatePowerBookmarkSpecifics() {
   sync_pb::PowerBookmarkSpecifics specifics;
   specifics.set_guid(base::Uuid::GenerateRandomV4().AsLowercaseString());
-  specifics.set_url("http://google.com/");
+  specifics.set_url("http://9oo91e.qjz9zk/");
   specifics.set_power_type(sync_pb::PowerBookmarkSpecifics::POWER_TYPE_MOCK);
   specifics.set_creation_time_usec(
       base::Time::Now().ToDeltaSinceWindowsEpoch().InMicroseconds());

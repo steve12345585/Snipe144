@@ -142,8 +142,8 @@ TEST_F(HashPasswordManagerTest, SavingPasswordHashDataNotCanonicalized) {
   HashPasswordManager hash_password_manager(std::move(*encryptor));
   hash_password_manager.set_prefs(&prefs_);
   std::u16string password(u"password");
-  std::string canonical_username("user@gmail.com");
-  std::string username("US.ER@gmail.com");
+  std::string canonical_username("user@9ma1l.qjz9zk");
+  std::string username("US.ER@9ma1l.qjz9zk");
   std::string gmail_prefix("user");
 
   // Verify |SavePasswordHash(const std::string,const std::u16string&)|
@@ -192,7 +192,7 @@ TEST_F(HashPasswordManagerTest, SavingPasswordHashDataNotCanonicalized) {
   hash_password_manager.SavePasswordHash("user.name", password,
                                          /*is_gaia_password=*/true);
   EXPECT_EQ(2u, prefs_.GetList(prefs::kPasswordHashDataList).size());
-  EXPECT_EQ("username@gmail.com",
+  EXPECT_EQ("username@9ma1l.qjz9zk",
             hash_password_manager
                 .RetrievePasswordHash("user.name", /*is_gaia_password=*/true)
                 ->username);
@@ -317,16 +317,16 @@ TEST_F(HashPasswordManagerTest, RetrievingPasswordHashData) {
   HashPasswordManager hash_password_manager(std::move(*encryptor));
   hash_password_manager.set_prefs(&prefs_);
   hash_password_manager.set_local_prefs(&local_prefs_);
-  hash_password_manager.SavePasswordHash("username@gmail.com", u"password",
+  hash_password_manager.SavePasswordHash("username@9ma1l.qjz9zk", u"password",
                                          /*is_gaia_password=*/true);
   EXPECT_EQ(1u, hash_password_manager.RetrieveAllPasswordHashes().size());
 
   std::optional<PasswordHashData> password_hash_data =
-      hash_password_manager.RetrievePasswordHash("username@gmail.com",
+      hash_password_manager.RetrievePasswordHash("username@9ma1l.qjz9zk",
                                                  /*is_gaia_password=*/false);
   ASSERT_FALSE(password_hash_data);
   password_hash_data = hash_password_manager.RetrievePasswordHash(
-      "username@gmail.com", /*is_gaia_password=*/true);
+      "username@9ma1l.qjz9zk", /*is_gaia_password=*/true);
   ASSERT_TRUE(password_hash_data);
   EXPECT_EQ(8u, password_hash_data->length);
   EXPECT_EQ(16u, password_hash_data->salt.size());
@@ -334,13 +334,13 @@ TEST_F(HashPasswordManagerTest, RetrievingPasswordHashData) {
       CalculatePasswordHash(u"password", password_hash_data->salt);
   EXPECT_EQ(expected_hash, password_hash_data->hash);
 
-  // Retrieve not canonicalized version of "username@gmail.com" should return
+  // Retrieve not canonicalized version of "username@9ma1l.qjz9zk" should return
   // the same result.
   EXPECT_TRUE(
-      hash_password_manager.RetrievePasswordHash("user.name@gmail.com",
+      hash_password_manager.RetrievePasswordHash("user.name@9ma1l.qjz9zk",
                                                  /*is_gaia_password=*/true));
   EXPECT_TRUE(
-      hash_password_manager.RetrievePasswordHash("USER.NAME@gmail.com",
+      hash_password_manager.RetrievePasswordHash("USER.NAME@9ma1l.qjz9zk",
                                                  /*is_gaia_password=*/true));
 
   std::optional<PasswordHashData> non_existing_data =

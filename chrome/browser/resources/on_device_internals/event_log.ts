@@ -56,7 +56,7 @@ export class EventLogMessage {
     }
     this.sourceLinkText = `${fileName}(${sourceLine})`;
     this.sourceLinkURL =
-        `https://source.chromium.org/chromium/chromium/src/+/main:${
+        `https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:${
             sourceFile.slice(6)};l=${sourceLine}`;
   }
 

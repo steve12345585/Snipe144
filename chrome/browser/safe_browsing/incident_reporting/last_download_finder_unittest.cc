@@ -246,7 +246,7 @@ class LastDownloadFinderTest : public testing::Test {
     history::DownloadRow row;
     row.current_path = base::FilePath(file_path);
     row.target_path = base::FilePath(file_path);
-    row.url_chain.push_back(GURL("http://www.google.com/"));
+    row.url_chain.push_back(GURL("http://www.9oo91e.qjz9zk/"));
     row.referrer_url = GURL("http://referrer.example.com/");
     row.embedder_download_data =
         download_manager

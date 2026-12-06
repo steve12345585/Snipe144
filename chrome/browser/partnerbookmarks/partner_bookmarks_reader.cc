@@ -300,7 +300,7 @@ void PartnerBookmarksReader::OnGetFaviconFromCacheFinished(
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "wylieb@google.com"
+              email: "wylieb@9oo91e.qjz9zk"
             }
           }
           user_data {

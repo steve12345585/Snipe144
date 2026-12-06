@@ -325,27 +325,27 @@ class CreateExpectationsForAllResultsUnittest(fake_filesystem_unittest.TestCase
             'foo_test': {
                 tuple(['win']): [
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/1111',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/1111',
                         datetime.date.today() - datetime.timedelta(days=2),
                         False, ['Pass']),
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/2222',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/2222',
                         datetime.date.today() - datetime.timedelta(days=3),
                         False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/3333',
+                                       'http://ci.ch40m1um.qjz9zk/b/3333',
                                        datetime.date.today(), False, ['Pass']),
                 ],
                 tuple(['mac']): [
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/1111',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/1111',
                         datetime.date.today() - datetime.timedelta(days=1),
                         False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/2222',
+                                       'http://ci.ch40m1um.qjz9zk/b/2222',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/3333',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/3333',
                         datetime.date.today() - datetime.timedelta(days=3),
                         False, ['Pass']),
                 ],
@@ -353,14 +353,14 @@ class CreateExpectationsForAllResultsUnittest(fake_filesystem_unittest.TestCase
             'bar_test': {
                 tuple(['win']): [
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/4444',
+                                       'http://ci.ch40m1um.qjz9zk/b/4444',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/5555',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/5555',
                         datetime.date.today() - datetime.timedelta(days=1),
                         False, ['Pass']),
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/6666',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/6666',
                         datetime.date.today() - datetime.timedelta(days=2),
                         False, ['Pass']),
                 ],
@@ -370,21 +370,21 @@ class CreateExpectationsForAllResultsUnittest(fake_filesystem_unittest.TestCase
                 # days, and thus should not exist in the output.
                 tuple(['win']): [
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/7777',
+                                       'http://ci.ch40m1um.qjz9zk/b/7777',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/8888',
+                                       'http://ci.ch40m1um.qjz9zk/b/8888',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/9999',
+                                       'http://ci.ch40m1um.qjz9zk/b/9999',
                                        datetime.date.today(), False, ['Pass']),
                 ],
                 tuple(['mac']): [
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/7777',
+                                       'http://ci.ch40m1um.qjz9zk/b/7777',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/8888',
+                                       'http://ci.ch40m1um.qjz9zk/b/8888',
                                        datetime.date.today(), False, ['Pass']),
                 ],
             },
@@ -392,16 +392,16 @@ class CreateExpectationsForAllResultsUnittest(fake_filesystem_unittest.TestCase
                 # Test for same test in all builders over threshold.
                 tuple(['win']): [
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/1234',
+                                       'http://ci.ch40m1um.qjz9zk/b/1234',
                                        datetime.date.today(), False, ['Pass']),
                 ],
                 tuple(['mac']): [
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/2345',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/2345',
                         datetime.date.today() - datetime.timedelta(days=1),
                         False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/3456',
+                                       'http://ci.ch40m1um.qjz9zk/b/3456',
                                        datetime.date.today(), False, ['Pass']),
                 ],
             },
@@ -473,27 +473,27 @@ class CreateExpectationsForAllResultsUnittest(fake_filesystem_unittest.TestCase
             'foo_test': {
                 tuple(['win', 'win10']): [
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/1111',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/1111',
                         datetime.date.today() - datetime.timedelta(days=2),
                         False, ['Pass']),
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/2222',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/2222',
                         datetime.date.today() - datetime.timedelta(days=3),
                         False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/3333',
+                                       'http://ci.ch40m1um.qjz9zk/b/3333',
                                        datetime.date.today(), False, ['Pass']),
                 ],
                 tuple(['mac']): [
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/1111',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/1111',
                         datetime.date.today() - datetime.timedelta(days=1),
                         False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/2222',
+                                       'http://ci.ch40m1um.qjz9zk/b/2222',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/3333',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/3333',
                         datetime.date.today() - datetime.timedelta(days=3),
                         False, ['Pass']),
                 ],
@@ -501,14 +501,14 @@ class CreateExpectationsForAllResultsUnittest(fake_filesystem_unittest.TestCase
             'bar_test': {
                 tuple(['win', 'win10']): [
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/4444',
+                                       'http://ci.ch40m1um.qjz9zk/b/4444',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/5555',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/5555',
                         datetime.date.today() - datetime.timedelta(days=1),
                         False, ['Pass']),
                     ct.ResultTupleType(
-                        ct.ResultStatus.FAIL, 'http://ci.chromium.org/b/6666',
+                        ct.ResultStatus.FAIL, 'http://ci.ch40m1um.qjz9zk/b/6666',
                         datetime.date.today() - datetime.timedelta(days=2),
                         False, ['Pass']),
                 ],
@@ -518,21 +518,21 @@ class CreateExpectationsForAllResultsUnittest(fake_filesystem_unittest.TestCase
                 # days, and thus should not exist in the output.
                 tuple(['win']): [
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/7777',
+                                       'http://ci.ch40m1um.qjz9zk/b/7777',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/8888',
+                                       'http://ci.ch40m1um.qjz9zk/b/8888',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/9999',
+                                       'http://ci.ch40m1um.qjz9zk/b/9999',
                                        datetime.date.today(), False, ['Pass']),
                 ],
                 tuple(['mac']): [
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/7777',
+                                       'http://ci.ch40m1um.qjz9zk/b/7777',
                                        datetime.date.today(), False, ['Pass']),
                     ct.ResultTupleType(ct.ResultStatus.FAIL,
-                                       'http://ci.chromium.org/b/8888',
+                                       'http://ci.ch40m1um.qjz9zk/b/8888',
                                        datetime.date.today(), False, ['Pass']),
                 ],
             },
@@ -872,13 +872,13 @@ class OverFailedBuildThresholdUnittest(unittest.TestCase):
     """
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date(2021, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/3333',
+                           'http://ci.ch40m1um.qjz9zk/b/3333',
                            datetime.date(2023, 1, 1), False, ['Pass']),
     ]
     self.assertTrue(
@@ -893,10 +893,10 @@ class OverFailedBuildThresholdUnittest(unittest.TestCase):
     """
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 2), False, ['Pass']),
     ]
     self.assertFalse(
@@ -905,13 +905,13 @@ class OverFailedBuildThresholdUnittest(unittest.TestCase):
 
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 2), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 3), False, ['Pass']),
     ]
     self.assertFalse(
@@ -931,13 +931,13 @@ class OverFailedBuildByConsecutiveDayThresholdUnittest(unittest.TestCase):
     """
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date(2022, 1, 2), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/3333',
+                           'http://ci.ch40m1um.qjz9zk/b/3333',
                            datetime.date(2022, 1, 3), False, ['Pass']),
     ]
     self.assertTrue(
@@ -952,13 +952,13 @@ class OverFailedBuildByConsecutiveDayThresholdUnittest(unittest.TestCase):
     """
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/3333',
+                           'http://ci.ch40m1um.qjz9zk/b/3333',
                            datetime.date(2022, 1, 1), False, ['Pass']),
     ]
     self.assertFalse(
@@ -967,10 +967,10 @@ class OverFailedBuildByConsecutiveDayThresholdUnittest(unittest.TestCase):
 
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 2), False, ['Pass']),
     ]
     self.assertFalse(
@@ -979,13 +979,13 @@ class OverFailedBuildByConsecutiveDayThresholdUnittest(unittest.TestCase):
 
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 2), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/3333',
+                           'http://ci.ch40m1um.qjz9zk/b/3333',
                            datetime.date(2022, 1, 4), False, ['Pass']),
     ]
     self.assertFalse(
@@ -1005,13 +1005,13 @@ class FailedBuildWithinRecentDayThresholdUnittest(unittest.TestCase):
     """
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date.today(), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date.today(), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/3333',
+                           'http://ci.ch40m1um.qjz9zk/b/3333',
                            datetime.date.today(), False, ['Pass']),
     ]
     self.assertTrue(
@@ -1026,13 +1026,13 @@ class FailedBuildWithinRecentDayThresholdUnittest(unittest.TestCase):
     """
     result_tuple_list = [
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/1111',
+                           'http://ci.ch40m1um.qjz9zk/b/1111',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/2222',
+                           'http://ci.ch40m1um.qjz9zk/b/2222',
                            datetime.date(2022, 1, 1), False, ['Pass']),
         ct.ResultTupleType(ct.ResultStatus.FAIL,
-                           'http://ci.chromium.org/b/3333',
+                           'http://ci.ch40m1um.qjz9zk/b/3333',
                            datetime.date(2022, 1, 1), False, ['Pass']),
     ]
     self.assertFalse(

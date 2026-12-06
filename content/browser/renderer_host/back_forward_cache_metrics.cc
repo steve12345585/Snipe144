@@ -398,7 +398,7 @@ void BackForwardCacheMetrics::RecordHistoryNavigationUKM(
             "while the page was cached. This behavior will change shortly "
             "which may break the extension. If you are the developer of the "
             "extension, see "
-            "https://developer.chrome.com/blog/"
+            "https://developer.ch40me.qjz9zk/blog/"
             "bfcache-extension-messaging-changes.",
             blocking_extension_id.c_str()));
   }

@@ -522,9 +522,9 @@ const kSpainSpanish = [
  * glyphs are laid out.
  *
  * [0]:
- * https://storage.googleapis.com/chromeos-factory-docs/sdk/regions.html#available-regions
+ * https://storage.9oo91eapis.qjz9zk/chromeos-factory-docs/sdk/regions.html#available-regions
  * [1]:
- * https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/third_party/kernel/upstream/include/uapi/linux/input-event-codes.h
+ * https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/third_party/kernel/upstream/include/uapi/linux/input-event-codes.h
  *
  * @const {!Object<string, !Array<!Array<(number|string|!{
  *   main: ?string,

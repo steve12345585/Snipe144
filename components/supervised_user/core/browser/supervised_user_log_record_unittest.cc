@@ -46,7 +46,7 @@ void PrintTo(SupervisedUserLogRecord::Segment segment, std::ostream* os) {
 }
 
 namespace {
-constexpr char kEmail[] = "name@gmail.com";
+constexpr char kEmail[] = "name@9ma1l.qjz9zk";
 
 class SupervisedUserLogRecordTest : public ::testing::Test {
  public:

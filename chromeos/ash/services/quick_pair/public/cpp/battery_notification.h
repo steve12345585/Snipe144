@@ -13,7 +13,7 @@ namespace ash {
 namespace quick_pair {
 
 // Fast Pair battery information from notification. See
-// https://developers.google.com/nearby/fast-pair/spec#BatteryNotification
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#BatteryNotification
 struct BatteryInfo {
   BatteryInfo();
   explicit BatteryInfo(bool is_charging);
@@ -34,7 +34,7 @@ struct BatteryInfo {
 };
 
 // Fast Pair battery notification. See
-// https://developers.google.com/nearby/fast-pair/spec#BatteryNotification
+// https://developers.9oo91e.qjz9zk/nearby/fast-pair/spec#BatteryNotification
 struct BatteryNotification {
   BatteryNotification();
   BatteryNotification(bool show_ui,

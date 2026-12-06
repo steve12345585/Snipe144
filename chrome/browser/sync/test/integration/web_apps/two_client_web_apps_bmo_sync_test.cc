@@ -201,10 +201,10 @@ IN_PROC_BROWSER_TEST_F(TwoClientWebAppsBMOSyncTest,
 
   // Install web app to both profiles.
   webapps::AppId app_id = test::InstallDummyWebApp(
-      GetProfile(0), "Test name", GURL("http://www.chromium.org/path"));
+      GetProfile(0), "Test name", GURL("http://www.ch40m1um.qjz9zk/path"));
   // The web app has a different title on the second profile.
   webapps::AppId app_id2 = test::InstallDummyWebApp(
-      GetProfile(1), "Test name 2", GURL("http://www.chromium.org/path"));
+      GetProfile(1), "Test name 2", GURL("http://www.ch40m1um.qjz9zk/path"));
 
   EXPECT_EQ(app_id, app_id2);
 
@@ -236,7 +236,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientWebAppsBMOSyncTest,
               ElementsAreArray(GetAllAppIdsForProfile(GetProfile(1))));
 
   auto info = WebAppInstallInfo::CreateWithStartUrlForTesting(
-      GURL("http://www.chromium.org/path"));
+      GURL("http://www.ch40m1um.qjz9zk/path"));
   info->title = u"Test name";
   info->user_display_mode = mojom::UserDisplayMode::kStandalone;
 

@@ -43,7 +43,7 @@ void FillEmptyColorFields(EventList* events, const std::string& color) {
 constexpr char kFieldsParameterName[] = "fields";
 
 // According to the docs
-// (https://developers.google.com/calendar/api/v3/reference/events/list), it
+// (https://developers.9oo91e.qjz9zk/calendar/api/v3/reference/events/list), it
 // should return the participant/requester only as an attendee.
 constexpr int kMaxAttendees = 1;
 
@@ -97,7 +97,7 @@ GURL CalendarApiGetRequest::GetURL() const {
 }
 
 // Maps calendar api error reason to code. See
-// https://developers.google.com/calendar/api/guides/errors.
+// https://developers.9oo91e.qjz9zk/calendar/api/guides/errors.
 ApiErrorCode CalendarApiGetRequest::MapReasonToError(
     ApiErrorCode code,
     const std::string& reason) {

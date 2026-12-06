@@ -242,7 +242,7 @@ TEST_F(WalletablePassIngestionControllerTest,
 TEST_F(WalletablePassIngestionControllerTest,
        StartWalletablePassDetectionFlow_Eligible) {
   test_identity_environment().MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   GURL url("https://example.com");
   EXPECT_CALL(mock_decider(),
               CanApplyOptimization(
@@ -279,7 +279,7 @@ TEST_F(WalletablePassIngestionControllerTest,
 TEST_F(WalletablePassIngestionControllerTest,
        StartWalletablePassDetectionFlow_Eligible_OptedIn) {
   test_identity_environment().MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   GURL url("https://example.com");
   EXPECT_CALL(mock_decider(),
               CanApplyOptimization(
@@ -313,7 +313,7 @@ TEST_F(WalletablePassIngestionControllerTest,
 TEST_F(WalletablePassIngestionControllerTest,
        StartWalletablePassDetectionFlow_NotEligible_UrlNotAllowlisted) {
   test_identity_environment().MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   GURL url("https://example.com");
   EXPECT_CALL(mock_decider(),
               CanApplyOptimization(
@@ -327,7 +327,7 @@ TEST_F(WalletablePassIngestionControllerTest,
 TEST_F(WalletablePassIngestionControllerTest,
        StartWalletablePassDetectionFlow_NotEligible_NotAllowedCountryCode) {
   test_identity_environment().MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   GURL url("https://example.com");
 
   // Set country code to something not in allowlist (allowlist is US).
@@ -354,7 +354,7 @@ TEST_F(WalletablePassIngestionControllerTest,
 TEST_F(WalletablePassIngestionControllerTest,
        ShowConsentBubble_Accepted_GetsPageContent) {
   test_identity_environment().MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   GURL url("https://example.com");
 
   // Expect ShowWalletablePassConsentBubble to be called.

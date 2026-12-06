@@ -16,7 +16,7 @@
 // PlatformBrowserTest is aliased to either AndroidBrowserTest or
 // InProcessBrowserTest, depending on the platform.
 // Further details and methodology can be found in the design doc:
-// https://docs.google.com/document/d/1jT3W6VnVI4b0FuiNbYzgGZPxIOUZmppUZZwi3OebvVE/preview
+// https://docs.9oo91e.qjz9zk/document/d/1jT3W6VnVI4b0FuiNbYzgGZPxIOUZmppUZZwi3OebvVE/preview
 #if BUILDFLAG(IS_ANDROID)
 using PlatformBrowserTest = AndroidBrowserTest;
 #else

@@ -901,10 +901,10 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
                                GURL("https://example.com"))),
                            VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                                "url", &QuickInsertBrowsingHistoryResult::url,
-                               GURL("https://docs.google.com/notmatched"))),
+                               GURL("https://docs.9oo91e.qjz9zk/notmatched"))),
                            VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                                "url", &QuickInsertBrowsingHistoryResult::url,
-                               GURL("https://drive.google.com/"
+                               GURL("https://drive.9oo91e.qjz9zk/"
                                     "notmatched")))))))))
       .Times(1);
 
@@ -932,17 +932,17 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
           QuickInsertBrowsingHistoryResult(GURL("https://example.com"), u"",
                                            ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/notmatched"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1"), u"", ui::ImageModel()),
+              GURL("https://docs.9oo91e.qjz9zk/driveid1"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1?edit"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/driveid1?edit"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/driveid2"), u"", ui::ImageModel()),
+              GURL("https://drive.9oo91e.qjz9zk/driveid2"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/notmatched"), u"",
+              GURL("https://drive.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
       },
       /*has_more_results=*/true);
@@ -981,10 +981,10 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
                                GURL("https://example.com"))),
                            VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                                "url", &QuickInsertBrowsingHistoryResult::url,
-                               GURL("https://docs.google.com/notmatched"))),
+                               GURL("https://docs.9oo91e.qjz9zk/notmatched"))),
                            VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                                "url", &QuickInsertBrowsingHistoryResult::url,
-                               GURL("https://drive.google.com/"
+                               GURL("https://drive.9oo91e.qjz9zk/"
                                     "notmatched")))))))))
       .Times(1);
 
@@ -999,17 +999,17 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
           QuickInsertBrowsingHistoryResult(GURL("https://example.com"), u"",
                                            ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/notmatched"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1"), u"", ui::ImageModel()),
+              GURL("https://docs.9oo91e.qjz9zk/driveid1"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1?edit"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/driveid1?edit"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/driveid2"), u"", ui::ImageModel()),
+              GURL("https://drive.9oo91e.qjz9zk/driveid2"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/notmatched"), u"",
+              GURL("https://drive.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
       },
       /*has_more_results=*/true);
@@ -1064,10 +1064,10 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
                               GURL("https://example.com"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://docs.google.com/notmatched"))),
+                              GURL("https://docs.9oo91e.qjz9zk/notmatched"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://drive.google.com/"
+                              GURL("https://drive.9oo91e.qjz9zk/"
                                    "notmatched")))))))))
       .Times(1);
 
@@ -1096,17 +1096,17 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
           QuickInsertBrowsingHistoryResult(GURL("https://example.com"), u"",
                                            ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/notmatched"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1"), u"", ui::ImageModel()),
+              GURL("https://docs.9oo91e.qjz9zk/driveid1"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1?edit"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/driveid1?edit"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/driveid2"), u"", ui::ImageModel()),
+              GURL("https://drive.9oo91e.qjz9zk/driveid2"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/notmatched"), u"",
+              GURL("https://drive.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
       },
       /*has_more_results=*/true);
@@ -1147,10 +1147,10 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
                               GURL("https://example.com"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://docs.google.com/notmatched"))),
+                              GURL("https://docs.9oo91e.qjz9zk/notmatched"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://drive.google.com/"
+                              GURL("https://drive.9oo91e.qjz9zk/"
                                    "notmatched")))))))))
       .Times(1);
 
@@ -1179,17 +1179,17 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
           QuickInsertBrowsingHistoryResult(GURL("https://example.com"), u"",
                                            ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/notmatched"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1"), u"", ui::ImageModel()),
+              GURL("https://docs.9oo91e.qjz9zk/driveid1"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1?edit"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/driveid1?edit"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/driveid2"), u"", ui::ImageModel()),
+              GURL("https://drive.9oo91e.qjz9zk/driveid2"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/notmatched"), u"",
+              GURL("https://drive.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
       },
       /*has_more_results=*/true);
@@ -1211,19 +1211,19 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
                               GURL("https://example.com"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://docs.google.com/notmatched"))),
+                              GURL("https://docs.9oo91e.qjz9zk/notmatched"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://docs.google.com/driveid1"))),
+                              GURL("https://docs.9oo91e.qjz9zk/driveid1"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://docs.google.com/driveid1?edit"))),
+                              GURL("https://docs.9oo91e.qjz9zk/driveid1?edit"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://drive.google.com/driveid2"))),
+                              GURL("https://drive.9oo91e.qjz9zk/driveid2"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://drive.google.com/"
+                              GURL("https://drive.9oo91e.qjz9zk/"
                                    "notmatched")))))))))
       .Times(1);
   EXPECT_CALL(
@@ -1251,17 +1251,17 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
           QuickInsertBrowsingHistoryResult(GURL("https://example.com"), u"",
                                            ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/notmatched"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1"), u"", ui::ImageModel()),
+              GURL("https://docs.9oo91e.qjz9zk/driveid1"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1?edit"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/driveid1?edit"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/driveid2"), u"", ui::ImageModel()),
+              GURL("https://drive.9oo91e.qjz9zk/driveid2"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/notmatched"), u"",
+              GURL("https://drive.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
       },
       /*has_more_results=*/true);
@@ -1297,19 +1297,19 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
                               GURL("https://example.com"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://docs.google.com/notmatched"))),
+                              GURL("https://docs.9oo91e.qjz9zk/notmatched"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://docs.google.com/driveid1"))),
+                              GURL("https://docs.9oo91e.qjz9zk/driveid1"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://docs.google.com/driveid1?edit"))),
+                              GURL("https://docs.9oo91e.qjz9zk/driveid1?edit"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://drive.google.com/driveid2"))),
+                              GURL("https://drive.9oo91e.qjz9zk/driveid2"))),
                           VariantWith<QuickInsertBrowsingHistoryResult>(Field(
                               "url", &QuickInsertBrowsingHistoryResult::url,
-                              GURL("https://drive.google.com/"
+                              GURL("https://drive.9oo91e.qjz9zk/"
                                    "notmatched")))))))))
       .Times(1);
   EXPECT_CALL(
@@ -1338,17 +1338,17 @@ TEST_F(QuickInsertSearchAggregatorMultipleSourcesTest,
           QuickInsertBrowsingHistoryResult(GURL("https://example.com"), u"",
                                            ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/notmatched"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1"), u"", ui::ImageModel()),
+              GURL("https://docs.9oo91e.qjz9zk/driveid1"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://docs.google.com/driveid1?edit"), u"",
+              GURL("https://docs.9oo91e.qjz9zk/driveid1?edit"), u"",
               ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/driveid2"), u"", ui::ImageModel()),
+              GURL("https://drive.9oo91e.qjz9zk/driveid2"), u"", ui::ImageModel()),
           QuickInsertBrowsingHistoryResult(
-              GURL("https://drive.google.com/notmatched"), u"",
+              GURL("https://drive.9oo91e.qjz9zk/notmatched"), u"",
               ui::ImageModel()),
       },
       /*has_more_results=*/true);

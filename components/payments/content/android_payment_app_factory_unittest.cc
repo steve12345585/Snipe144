@@ -47,7 +47,7 @@ class AndroidPaymentAppFactoryTest : public testing::Test {
             std::make_unique<MockAndroidAppCommunication>(&context_)),
         factory_(mock_communication_->GetWeakPtr()) {
     auto method_data = mojom::PaymentMethodData::New();
-    method_data->supported_method = "https://play.google.com/billing";
+    method_data->supported_method = "https://play.9oo91e.qjz9zk/billing";
     method_data->stringified_data = "{}";
     delegate_ = std::make_unique<MockPaymentAppFactoryDelegate>(
         web_contents_factory_.CreateWebContents(&context_),
@@ -92,12 +92,12 @@ TEST_F(AndroidPaymentAppFactoryTest, NullRenderFrameHost) {
                 std::make_unique<AndroidActivityDescription>());
             apps.back()->activities.back()->name = "com.example.app.Activity";
             apps.back()->activities.back()->default_payment_method =
-                "https://play.google.com/billing";
+                "https://play.9oo91e.qjz9zk/billing";
             apps.back()->activities.emplace_back(
                 std::make_unique<AndroidActivityDescription>());
             apps.back()->activities.back()->name = "com.example.app.Activity2";
             apps.back()->activities.back()->default_payment_method =
-                "https://play.google.com/billing";
+                "https://play.9oo91e.qjz9zk/billing";
             std::move(callback).Run(std::nullopt, std::move(apps));
           });
 
@@ -114,7 +114,7 @@ class AndroidPaymentAppFactoryIntegrationTest : public testing::Test {
       : support_(AndroidAppCommunicationTestSupport::Create()),
         factory_(GetCommunication(support_->context())) {
     auto method_data = mojom::PaymentMethodData::New();
-    method_data->supported_method = "https://play.google.com/billing";
+    method_data->supported_method = "https://play.9oo91e.qjz9zk/billing";
     method_data->stringified_data = "{}";
     delegate_ = std::make_unique<MockPaymentAppFactoryDelegate>(
         web_contents_factory_.CreateWebContents(support_->context()),
@@ -221,7 +221,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
   EXPECT_CALL(*delegate_,
               OnPaymentAppCreated(PaymentAppMatches(
                   PaymentApp::Type::NATIVE_MOBILE_APP, "com.example.app",
-                  "https://play.google.com/billing")))
+                  "https://play.9oo91e.qjz9zk/billing")))
       .Times(support_->AreAndroidAppsSupportedOnThisPlatform() ? 1 : 0);
   EXPECT_CALL(*delegate_, GetChromeOSTWAInstanceId())
       .Times(support_->AreAndroidAppsSupportedOnThisPlatform() ? 1 : 0);
@@ -234,7 +234,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.example.app.Activity";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
   support_->ExpectQueryListOfPaymentAppsAndRespond(std::move(apps));
 
   // There is no IS_READY_TO_PAY service to invoke.
@@ -268,7 +268,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
   EXPECT_CALL(*delegate_,
               OnPaymentAppCreated(PaymentAppMatches(
                   PaymentApp::Type::NATIVE_MOBILE_APP, "com.example.app",
-                  "https://play.google.com/billing")))
+                  "https://play.9oo91e.qjz9zk/billing")))
       .Times(support_->AreAndroidAppsSupportedOnThisPlatform() ? 1 : 0);
 
   EXPECT_CALL(*delegate_, GetChromeOSTWAInstanceId())
@@ -282,7 +282,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.example.app.Activity";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
   support_->ExpectQueryListOfPaymentAppsAndRespond(std::move(apps));
 
   // The IS_READY_TO_PAY service should not be invoked when off the record.
@@ -312,7 +312,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
   EXPECT_CALL(*delegate_,
               OnPaymentAppCreated(PaymentAppMatches(
                   PaymentApp::Type::NATIVE_MOBILE_APP, "com.twa.app",
-                  "https://play.google.com/billing")))
+                  "https://play.9oo91e.qjz9zk/billing")))
       .Times(support_->AreAndroidAppsSupportedOnThisPlatform() ? 1 : 0);
   EXPECT_CALL(*delegate_, GetChromeOSTWAInstanceId())
       .Times(support_->AreAndroidAppsSupportedOnThisPlatform() ? 1 : 0);
@@ -325,7 +325,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.twa.app.Activity";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
   support_->ExpectQueryListOfPaymentAppsAndRespond(std::move(apps));
   support_->ExpectQueryIsReadyToPayAndRespond(/*is_ready_to_pay=*/true);
 
@@ -360,7 +360,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.example.app.Activity";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
   support_->ExpectQueryListOfPaymentAppsAndRespond(std::move(apps));
   support_->ExpectQueryIsReadyToPayAndRespond(/*is_ready_to_pay=*/false);
 
@@ -388,12 +388,12 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest, FindTheCorrectTwaAppInTwaMode) {
   EXPECT_CALL(*delegate_,
               OnPaymentAppCreated(PaymentAppMatches(
                   PaymentApp::Type::NATIVE_MOBILE_APP, "com.correct-twa.app",
-                  "https://play.google.com/billing")))
+                  "https://play.9oo91e.qjz9zk/billing")))
       .Times(support_->AreAndroidAppsSupportedOnThisPlatform() ? 1 : 0);
   EXPECT_CALL(*delegate_,
               OnPaymentAppCreated(PaymentAppMatches(
                   PaymentApp::Type::NATIVE_MOBILE_APP, "com.different.app",
-                  "https://play.google.com/billing")))
+                  "https://play.9oo91e.qjz9zk/billing")))
       .Times(0);
   EXPECT_CALL(*delegate_, GetChromeOSTWAInstanceId())
       .Times(support_->AreAndroidAppsSupportedOnThisPlatform() ? 1 : 0);
@@ -406,7 +406,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest, FindTheCorrectTwaAppInTwaMode) {
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.correct-twa.app.Activity";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
 
   apps.emplace_back(std::make_unique<AndroidAppDescription>());
   apps.back()->package = "com.different.app";
@@ -415,7 +415,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest, FindTheCorrectTwaAppInTwaMode) {
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.different.app.Activity";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
 
   support_->ExpectQueryListOfPaymentAppsAndRespond(std::move(apps));
   support_->ExpectQueryIsReadyToPayAndRespond(/*is_ready_to_pay=*/true);
@@ -449,7 +449,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest, IgnoreNonTwaAppsInTwaMode) {
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.non-twa.app.Activity";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
   support_->ExpectQueryListOfPaymentAppsAndRespond(std::move(apps));
   support_->ExpectNoIsReadyToPayQuery();
 
@@ -564,7 +564,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
   EXPECT_CALL(*delegate_,
               OnPaymentAppCreated(PaymentAppMatches(
                   PaymentApp::Type::NATIVE_MOBILE_APP, "com.twa.app",
-                  "https://play.google.com/billing")))
+                  "https://play.9oo91e.qjz9zk/billing")))
       .Times(support_->AreAndroidAppsSupportedOnThisPlatform() ? 1 : 0);
   EXPECT_CALL(*delegate_, OnPaymentAppCreated(PaymentAppMatches(
                               PaymentApp::Type::NATIVE_MOBILE_APP,
@@ -582,7 +582,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.twa.app.ActivityOne";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
 
   apps.back()->activities.emplace_back(
       std::make_unique<AndroidActivityDescription>());
@@ -633,7 +633,7 @@ TEST_F(AndroidPaymentAppFactoryIntegrationTest,
       std::make_unique<AndroidActivityDescription>());
   apps.back()->activities.back()->name = "com.example.app.Activity";
   apps.back()->activities.back()->default_payment_method =
-      "https://play.google.com/billing";
+      "https://play.9oo91e.qjz9zk/billing";
   support_->ExpectQueryListOfPaymentAppsAndRespond(std::move(apps));
   support_->ExpectNoIsReadyToPayQuery();
 

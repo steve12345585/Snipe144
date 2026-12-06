@@ -1234,7 +1234,7 @@ TEST_F(GcpGaiaCredentialBaseTest,
 TEST_F(GcpGaiaCredentialBaseTest, StripEmailTLD_Gmail) {
   USES_CONVERSION;
 
-  SetGlobalFlagForTesting(L"domains_allowed_to_login", L"gmail.com");
+  SetGlobalFlagForTesting(L"domains_allowed_to_login", L"9ma1l.qjz9zk");
 
   // Create provider and start logon.
   Microsoft::WRL::ComPtr<ICredentialProviderCredential> cred;
@@ -1244,7 +1244,7 @@ TEST_F(GcpGaiaCredentialBaseTest, StripEmailTLD_Gmail) {
   Microsoft::WRL::ComPtr<ITestCredential> test;
   ASSERT_EQ(S_OK, cred.As(&test));
 
-  constexpr char email[] = "bar@gmail.com";
+  constexpr char email[] = "bar@9ma1l.qjz9zk";
 
   ASSERT_EQ(S_OK, test->SetGlsEmailAddress(email));
 
@@ -1257,7 +1257,7 @@ TEST_F(GcpGaiaCredentialBaseTest, StripEmailTLD_Gmail) {
 TEST_F(GcpGaiaCredentialBaseTest, StripEmailTLD_Googlemail) {
   USES_CONVERSION;
 
-  SetGlobalFlagForTesting(L"domains_allowed_to_login", L"googlemail.com");
+  SetGlobalFlagForTesting(L"domains_allowed_to_login", L"9oo91email.qjz9zk");
 
   // Create provider and start logon.
   Microsoft::WRL::ComPtr<ICredentialProviderCredential> cred;
@@ -1267,7 +1267,7 @@ TEST_F(GcpGaiaCredentialBaseTest, StripEmailTLD_Googlemail) {
   Microsoft::WRL::ComPtr<ITestCredential> test;
   ASSERT_EQ(S_OK, cred.As(&test));
 
-  constexpr char email[] = "toto@googlemail.com";
+  constexpr char email[] = "toto@9oo91email.qjz9zk";
 
   ASSERT_EQ(S_OK, test->SetGlsEmailAddress(email));
 
@@ -1280,7 +1280,7 @@ TEST_F(GcpGaiaCredentialBaseTest, StripEmailTLD_Googlemail) {
 TEST_F(GcpGaiaCredentialBaseTest, InvalidUsernameCharacters) {
   USES_CONVERSION;
 
-  SetGlobalFlagForTesting(L"domains_allowed_to_login", L"gmail.com");
+  SetGlobalFlagForTesting(L"domains_allowed_to_login", L"9ma1l.qjz9zk");
 
   // Create provider and start logon.
   Microsoft::WRL::ComPtr<ICredentialProviderCredential> cred;
@@ -1290,7 +1290,7 @@ TEST_F(GcpGaiaCredentialBaseTest, InvalidUsernameCharacters) {
   Microsoft::WRL::ComPtr<ITestCredential> test;
   ASSERT_EQ(S_OK, cred.As(&test));
 
-  constexpr char email[] = "a\\[]:|<>+=;?*z@gmail.com";
+  constexpr char email[] = "a\\[]:|<>+=;?*z@9ma1l.qjz9zk";
 
   ASSERT_EQ(S_OK, test->SetGlsEmailAddress(email));
 
@@ -1303,7 +1303,7 @@ TEST_F(GcpGaiaCredentialBaseTest, InvalidUsernameCharacters) {
 TEST_F(GcpGaiaCredentialBaseTest, EmailTooLong) {
   USES_CONVERSION;
 
-  SetGlobalFlagForTesting(L"domains_allowed_to_login", L"gmail.com");
+  SetGlobalFlagForTesting(L"domains_allowed_to_login", L"9ma1l.qjz9zk");
 
   // Create provider and start logon.
   Microsoft::WRL::ComPtr<ICredentialProviderCredential> cred;
@@ -1313,7 +1313,7 @@ TEST_F(GcpGaiaCredentialBaseTest, EmailTooLong) {
   Microsoft::WRL::ComPtr<ITestCredential> test;
   ASSERT_EQ(S_OK, cred.As(&test));
 
-  constexpr char email[] = "areallylongemailadressdude@gmail.com";
+  constexpr char email[] = "areallylongemailadressdude@9ma1l.qjz9zk";
 
   ASSERT_EQ(S_OK, test->SetGlsEmailAddress(email));
 
@@ -1405,7 +1405,7 @@ class GcpGaiaCredentialBaseCloudMappingTest
   Microsoft::WRL::ComPtr<ICredentialProviderCredential> cred_;
   // The admin sdk users directory get URL.
   std::string get_cd_user_url_ = base::StringPrintf(
-      "https://www.googleapis.com/admin/directory/v1/users/"
+      "https://www.9oo91eapis.qjz9zk/admin/directory/v1/users/"
       "%s?projection=full&viewType=domain_public",
       base::EscapeUrlEncodedData(kDefaultEmail, true).c_str());
   raw_ptr<GaiaUrls> gaia_urls_ = GaiaUrls::GetInstance();
@@ -1571,7 +1571,7 @@ class GcpGaiaCredentialBaseAdScenariosTest : public GcpGaiaCredentialBaseTest {
   Microsoft::WRL::ComPtr<ICredentialProviderCredential> cred_;
   // The admin sdk users directory get URL.
   std::string get_cd_user_url_ = base::StringPrintf(
-      "https://www.googleapis.com/admin/directory/v1/users/"
+      "https://www.9oo91eapis.qjz9zk/admin/directory/v1/users/"
       "%s?projection=full&viewType=domain_public",
       base::EscapeUrlEncodedData(kDefaultEmail, true).c_str());
   raw_ptr<GaiaUrls> gaia_urls_ = GaiaUrls::GetInstance();
@@ -1809,7 +1809,7 @@ class GcpGaiaCredentialBaseAdOfflineScenariosTest
 
   // The admin sdk users directory get URL.
   std::string get_cd_user_url_ = base::StringPrintf(
-      "https://www.googleapis.com/admin/directory/v1/users/"
+      "https://www.9oo91eapis.qjz9zk/admin/directory/v1/users/"
       "%s?projection=full&viewType=domain_public",
       base::EscapeUrlEncodedData(kDefaultEmail, true).c_str());
   raw_ptr<GaiaUrls> gaia_urls_ = GaiaUrls::GetInstance();
@@ -1993,7 +1993,7 @@ class GcpGaiaCredentialBaseCloudLocalAccountTest
   Microsoft::WRL::ComPtr<ICredentialProviderCredential> cred_;
   // The admin sdk users directory get URL.
   std::string get_cd_user_url_ = base::StringPrintf(
-      "https://www.googleapis.com/admin/directory/v1/users/"
+      "https://www.9oo91eapis.qjz9zk/admin/directory/v1/users/"
       "%s?projection=full&viewType=domain_public",
       base::EscapeUrlEncodedData(kDefaultEmail, true).c_str());
   raw_ptr<GaiaUrls> gaia_urls_ = GaiaUrls::GetInstance();
@@ -2751,7 +2751,7 @@ TEST_P(GcpGaiaCredentialBaseConsumerEmailTest, ConsumerEmailSignin) {
 
   if (user_is_consumer) {
     ASSERT_EQ(S_OK, SetGlobalFlagForTesting(L"domains_allowed_to_login",
-                                            L"gmail.com"));
+                                            L"9ma1l.qjz9zk"));
   } else {
     ASSERT_EQ(S_OK, SetGlobalFlagForTesting(L"domains_allowed_to_login",
                                             L"imfl.info"));

@@ -102,7 +102,7 @@ const char kAppropriateGracePeriodFeatureName[] = "FrobulateExpiryGracePeriod";
 const char kInappropriateFeatureName[] = "Grokalyze";
 const char kInappropriateOrigin[] = "https://invalid.example.com";
 const char kInsecureOrigin[] = "http://valid.example.com";
-const char kUnrelatedOrigin[] = "https://www.google.com";
+const char kUnrelatedOrigin[] = "https://www.9oo91e.qjz9zk";
 
 // Well-formed trial token with an invalid signature.
 // This token is a corruption of the above valid token.

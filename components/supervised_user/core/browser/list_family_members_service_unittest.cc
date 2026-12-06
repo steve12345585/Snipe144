@@ -22,7 +22,7 @@ namespace supervised_user {
 namespace {
 
 const char kListMembersRequestPath[] =
-    "https://kidsmanagement-pa.googleapis.com/kidsmanagement/v1/families/"
+    "https://kidsmanagement-pa.9oo91eapis.qjz9zk/kidsmanagement/v1/families/"
     "mine/members?alt=proto&allow_empty_family=true";
 
 // Configures the account_info so that ListFamilyMembersService will fetch
@@ -99,7 +99,7 @@ TEST_F(ListFamilyMembersServiceTest, FamilyFlowsFromFetcherToPreferences) {
 
   // Test the `fetcher_`.
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "username_hoh@gmail.com", signin::ConsentLevel::kSignin);
+      "username_hoh@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   identity_test_env_.UpdateAccountInfoForAccount(
       WithFamilyInfoFetching(primary_account));
   test_list_family_members_service_->Init();
@@ -136,7 +136,7 @@ TEST_F(ListFamilyMembersServiceTest, FamilyRolePrefReflectsAccountCapability) {
 
   // Test the `fetcher_`.
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "username_hoh@gmail.com", signin::ConsentLevel::kSignin);
+      "username_hoh@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   AccountCapabilitiesTestMutator mutator(&primary_account.capabilities);
   identity_test_env_.UpdateAccountInfoForAccount(
       WithFamilyInfoFetching(primary_account));
@@ -176,7 +176,7 @@ TEST_F(ListFamilyMembersServiceTest,
 
   // Test the `fetcher_`.
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "username_hoh@gmail.com", signin::ConsentLevel::kSignin);
+      "username_hoh@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   AccountCapabilitiesTestMutator mutator(&primary_account.capabilities);
   identity_test_env_.UpdateAccountInfoForAccount(
       WithFamilyInfoFetching(primary_account));
@@ -223,7 +223,7 @@ TEST_F(ListFamilyMembersServiceTest, IneligibleAccountForFamilyFetch) {
 
   // Test the `fetcher_`.
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "username_hoh@gmail.com", signin::ConsentLevel::kSignin);
+      "username_hoh@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   test_list_family_members_service_->Init();
 
   // No requests made for ineligible account.
@@ -250,7 +250,7 @@ TEST_F(ListFamilyMembersServiceTest, AccountEligibilityUpdated) {
 
   // Test the `fetcher_`.
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "username_hoh@gmail.com", signin::ConsentLevel::kSignin);
+      "username_hoh@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   test_list_family_members_service_->Init();
 
   // No requests made for ineligible account.
@@ -282,7 +282,7 @@ TEST_F(ListFamilyMembersServiceTest,
   // list family response from fetches. We check if the response is correct at
   // the last step with `hoh_username`.
   std::string response_hoh_username;
-  const std::string child_email = "username@gmail.com";
+  const std::string child_email = "username@9ma1l.qjz9zk";
   auto extract_hoh_display_name_from_response = base::BindLambdaForTesting(
       [&](const kidsmanagement::ListMembersResponse& response) {
         ASSERT_FALSE(response.members().empty());
@@ -342,7 +342,7 @@ TEST_F(ListFamilyMembersServiceTest,
 
   // Test the `fetcher_`.
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "username_hoh@gmail.com", signin::ConsentLevel::kSignin);
+      "username_hoh@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   AccountCapabilitiesTestMutator mutator(&primary_account.capabilities);
   identity_test_env_.UpdateAccountInfoForAccount(
       WithFamilyInfoFetching(primary_account));
@@ -383,7 +383,7 @@ TEST_F(ListFamilyMembersServiceTest, ListFamilyFetcherClearsResponseOnSignout) {
 
   // Test the `fetcher_`.
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "username_hoh@gmail.com", signin::ConsentLevel::kSignin);
+      "username_hoh@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   identity_test_env_.UpdateAccountInfoForAccount(
       WithFamilyInfoFetching(primary_account));
   test_list_family_members_service_->Init();
@@ -428,7 +428,7 @@ TEST_F(ListFamilyMembersServiceTest, ListFamilyFetcherResetsPrefOnSignout) {
 
   // Test the `fetcher_`.
   AccountInfo primary_account = identity_test_env_.MakePrimaryAccountAvailable(
-      "username_hoh@gmail.com", signin::ConsentLevel::kSignin);
+      "username_hoh@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   identity_test_env_.UpdateAccountInfoForAccount(
       WithFamilyInfoFetching(primary_account));
   test_list_family_members_service_->Init();

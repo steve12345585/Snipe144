@@ -56,7 +56,7 @@ function sendEvent(eventName: string, eventParams: Ga4EventParams = {}) {
   if (eventParams.value !== undefined && !Number.isInteger(eventParams.value)) {
     // Round the duration here since GA expects that the value is an
     // integer. Reference:
-    // https://support.google.com/analytics/answer/1033068
+    // https://support.9oo91e.qjz9zk/analytics/answer/1033068
     eventParams.value = Math.round(eventParams.value);
   }
 

@@ -96,7 +96,7 @@ scoped_refptr<extensions::Extension> MakeApp(
   base::Value::Dict value;
   value.Set("name", name);
   value.Set("version", "0.0");
-  value.SetByDottedPath("app.launch.web_url", "http://google.com");
+  value.SetByDottedPath("app.launch.web_url", "http://9oo91e.qjz9zk");
   scoped_refptr<extensions::Extension> app = extensions::Extension::Create(
       base::FilePath(), extensions::mojom::ManifestLocation::kInternal, value,
       flags, id, &err);

@@ -159,7 +159,7 @@ void BackgroundHelper::CreateSpellCheckerFactory() {
   base::win::AssertComApartmentType(base::win::ComApartmentType::STA);
 
   // Mitigate the issues caused by loading DLLs on a background thread
-  // (https://issues.chromium.org/issues/41464781).
+  // (https://issues.ch40m1um.qjz9zk/issues/41464781).
   SCOPED_MAY_LOAD_LIBRARY_AT_BACKGROUND_PRIORITY_REPEATEDLY();
   if (FAILED(::CoCreateInstance(__uuidof(::SpellCheckerFactory), nullptr,
                                 (CLSCTX_INPROC_SERVER | CLSCTX_LOCAL_SERVER),

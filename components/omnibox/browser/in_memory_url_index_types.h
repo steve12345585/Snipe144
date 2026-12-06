@@ -97,7 +97,7 @@ String16Set String16SetFromString16(const std::u16string& cleaned_uni_string,
 // then clears and pushes the word starts onto `word_starts`.
 //
 // Example:
-//   Given: `cleaned_uni_string`: "http://www.google.com/ harry the_rabbit."
+//   Given: `cleaned_uni_string`: "http://www.9oo91e.qjz9zk/ harry the_rabbit."
 //   Returns: "http", "www", "google", "com", "harry", "the", "rabbit"
 String16Vector String16VectorFromString16(
     const std::u16string& cleaned_uni_string,

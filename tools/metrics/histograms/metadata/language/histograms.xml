@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of others histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.ClassifyText.Detected"
     enum="BooleanDetected" expires_after="2026-05-24">
-  <owner>fergal@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether a language was detected by the TFLite detection model.
 
@@ -37,8 +37,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.ClassifyText.Duration"
     units="ms" expires_after="2026-04-05">
-  <owner>fergal@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to prepare the input and run the TFLite detection model.
 
@@ -51,8 +51,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="LanguageDetection.TFLiteModel.ClassifyText.HighestConfidenceLanguage"
     enum="LocaleCodeBCP47" expires_after="2026-04-05">
-  <owner>fergal@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The language code with the highest confidence according to the TFLite
     detection model.
@@ -66,8 +66,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.ClassifyText.Size"
     units="characters" expires_after="2026-04-05">
-  <owner>fergal@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The size of the input to the TFLite detection model.
 
@@ -79,8 +79,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.ClassifyText.Size.PreTruncation"
     units="characters" expires_after="2025-01-20">
-  <owner>fergal@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The size of the input to LanguageDetectionModel::Predict before truncation
     for passing to the TFLite detection model.
@@ -93,8 +93,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.Create.Duration" units="ms"
     expires_after="2026-02-01">
-  <owner>fergal@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to load the file and create the TFLite detection model. Note
     that on Windows, this operation is a file read, on other platforms it is an
@@ -106,8 +106,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.DetectPageLanguage.Duration"
     units="ms" expires_after="2026-04-05">
-  <owner>fergal@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The total time taken to prepare the input and run the TFLite detection model
     possibly multiple times on samples of text from the page.
@@ -118,8 +118,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.DetectPageLanguage.Size"
     units="characters" expires_after="2025-01-20">
-  <owner>fergal@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The total size in chracters of the page under consideration.
 
@@ -129,8 +129,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.LanguageDetectionModelState"
     enum="LanguageDetectionModelState" expires_after="2026-03-01">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The state of the language detection model used by a TranslateAgent. Recorded
     once per model load attempt for each renderer process.
@@ -140,8 +140,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="LanguageDetection.TFLiteModel.UpdateLanaguageDetectionModelTime"
     units="ms" expires_after="2026-03-01">
-  <owner>suzukikeita@chromium.org</owner>
-  <owner>chrome-loading@google.com</owner>
+  <owner>suzukikeita@ch40m1um.qjz9zk</owner>
+  <owner>chrome-loading@9oo91e.qjz9zk</owner>
   <summary>
     The duration of `TranslateAgent::UpdateLanaguageDetectionModel`. This is
     recorded whenever this method is called. It is used to measure and breakdown
@@ -152,8 +152,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.WasModelAvailableForDetection"
     enum="BooleanAvailable" expires_after="2026-04-26">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether the TFLite-based language detection model was available when page
     content was extracted and a language determination was needed. Recorded once
@@ -163,8 +163,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageDetection.TFLiteModel.WasModelRequestDeferred"
     enum="BooleanDeferred" expires_after="2026-03-24">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether the request to load the TFLite-based language detection model
     deferred because the associated frame was hidden. This is recorded once per
@@ -175,8 +175,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="LanguageDetection.TFLiteModel.WasModelUnavailableDueToDeferredLoad"
     enum="Boolean" expires_after="2026-03-24">
-  <owner>mcrouse@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether the model was unavilable for detecting the page language because the
     request to load the model was deferred because the frame was hidden when the
@@ -186,8 +186,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.Actions" enum="LanguageSettingsActionType"
     expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The actions on the languages settings page that result in a preference
     change. This histogram will record every single event that happens
@@ -198,8 +198,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.AppLanguagePrompt.Action"
     enum="LanguageSettingsAppLanguagePromptAction" expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The action taken by a user from the app language prompt shown on second run.
     Each option can only be taken once for each time the prompt is shown. An
@@ -210,8 +210,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.AppLanguagePrompt.IsOnline"
     enum="BooleanYesNo" expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the device is online when the App Language Prompt should be
     shown. If offline the prompt is not shown and will be shown the next time
@@ -224,8 +224,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.AppLanguagePrompt.IsTopLanguageSelected"
     enum="BooleanYesNo" expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the language selected for the app language prompt is one of
     the top suggested languages or not.
@@ -238,8 +238,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.AppLanguagePrompt.Language"
     enum="LocaleCodeBCP47" expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The ISO-639 language code for the selected language from the app language
     prompt shown at second run. The default system language is recorded as the
@@ -253,8 +253,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.AppLanguagePrompt.OtherLanguagesShown"
     enum="BooleanYesNo" expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the &quot;Other Languages&quot; have been shown for the
     AppLanguagePrompt was displayed.
@@ -265,8 +265,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.AppLanguagePrompt.TopLanguageCount"
     units="count" expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The count of top languages not hidden behind the &quot;Other languages&quot;
     button.
@@ -277,8 +277,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.AppLanguagePrompt.TopULPMatchStatus"
     enum="ULPTopLanguageMatch" expires_after="2026-04-26">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the Chrome UI language matches the top ULP language when the
     AppLanguagePrompt should be shown. Logged when checking if the prompt should
@@ -290,8 +290,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.PageImpression"
     enum="LanguageSettingsPageType" expires_after="2026-05-03">
-  <owner>googleo@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>googleo@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Impressions of pages, sections, or dialogs viewed from language settings.
     Page impressions do not result in preferences changes. See
@@ -301,8 +301,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageSettings.SplitInstallFinalStatus"
     enum="LanguageSettingsSplitInstallStatus" expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of a language split install when it has reached a final
     status.
@@ -313,8 +313,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.AcceptLanguage" enum="LanguageName"
     expires_after="2026-05-03">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Accept languages with country codes removed. Recorded once per profile
     intitalization. Incognito profiles are ignored.
@@ -323,8 +323,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.AcceptLanguage.Count" units="count"
     expires_after="2026-05-03">
-  <owner>dvallet@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>dvallet@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The number of accepted languages in the user preferences recorded once per
     profile initialization. Incognito profiles are ignored.
@@ -333,8 +333,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.AcceptLanguage.Count2" units="count"
     expires_after="2026-03-29">
-  <owner>victortan@chromium.org</owner>
-  <owner>katabolism-finch@google.com</owner>
+  <owner>victortan@ch40m1um.qjz9zk</owner>
+  <owner>katabolism-finch@9oo91e.qjz9zk</owner>
   <summary>
     The number of accepted languages in the user preferences recorded when the
     user's language preferences change. This metric ignores cases when the
@@ -345,8 +345,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.AcceptLanguage.FirstAcceptLanguage"
     enum="LanguageName" expires_after="2026-03-29">
-  <owner>victortan@chromium.org</owner>
-  <owner>katabolism-finch@google.com</owner>
+  <owner>victortan@ch40m1um.qjz9zk</owner>
+  <owner>katabolism-finch@9oo91e.qjz9zk</owner>
   <summary>
     The first accept language with country codes removed. Recorded once per
     profile initialization. Incognito profiles are ignored.
@@ -355,8 +355,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.AcceptLanguageAndContentLanguageUsage"
     enum="AcceptLanguageAndContentLanguageUsage" expires_after="2026-05-03">
-  <owner>victortan@chromium.org</owner>
-  <owner>katabolism-finch@google.com</owner>
+  <owner>victortan@ch40m1um.qjz9zk</owner>
+  <owner>katabolism-finch@9oo91e.qjz9zk</owner>
   <summary>
     Metrics that record matches between the Content-Language response header and
     Accept-Language request header values. This is recorded every time
@@ -366,8 +366,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.AcceptLanguageAndXmlHtmlLangUsage"
     enum="AcceptLanguageAndXmlHtmlLangUsage" expires_after="2026-05-03">
-  <owner>victortan@chromium.org</owner>
-  <owner>katabolism-finch@google.com</owner>
+  <owner>victortan@ch40m1um.qjz9zk</owner>
+  <owner>katabolism-finch@9oo91e.qjz9zk</owner>
   <summary>
     Metrics that record matches between the xml:lang, html lang and
     Accept-Language request header values. This is recorded every time the
@@ -377,8 +377,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.MostFrequentPageLanguages" enum="LanguageName"
     expires_after="2026-05-03">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Records the source page languages from the UrlLanguageHistogram service.
 
@@ -395,8 +395,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.UI.Android.Availability"
     enum="LanguageUsage.UI.Android.Availability" expires_after="2026-12-10">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The availability status of Android system languages for use as the Chromium
     UI language. If the Chromium UI language is overridden, it must be
@@ -411,8 +411,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.UI.Android.Correctness"
     enum="LanguageUsage.UI.Android.Correctness" expires_after="2026-12-10">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The status of the current Chromium UI. It is correct when the UI matches
     what the JVM default language is set to.
@@ -423,8 +423,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.UI.Android.Correctness.NoOverride"
     enum="LanguageUsage.UI.Android.Correctness" expires_after="2026-12-10">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The status of the current Chromium UI when the UI language is not
     overridden. The UI language is correct when it matches the default Android
@@ -437,8 +437,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.UI.Android.Correctness.Override"
     enum="LanguageUsage.UI.Android.Correctness" expires_after="2026-12-10">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The status of the current Chromium UI when the UI language is overridden.
     The UI language is correct when it matches the override UI value set as the
@@ -453,8 +453,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="LanguageUsage.UI.Android.IsLocaleUpdated"
     enum="LanguageUsage.UI.Android.LocaleUpdateStatus"
     expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Records if and how the system or override locale has changed. The status is
     found by comparing the current system locale to the previous system locale.
@@ -467,8 +467,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.UI.Android.OverrideLanguage"
     enum="LocaleCodeBCP47" expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The ISO-639 language code for the Android override language. If no override
     is set the empty string is recorded. Before M93 the empty string was also
@@ -481,8 +481,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="LanguageUsage.UI.Android.OverrideLanguage.IsSystemLanguage"
     enum="LanguageUsage.UI.Android.OverrideLanguage.IsSystemLanguage"
     expires_after="2026-03-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the Chrome override language matches the Android system
     language. An exact match means that the full locale tag matches (e.g.
@@ -497,8 +497,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="LanguageUsage.ULP.Initiation.AcceptLanguagesPageLanguageOverlap.Base"
     units="%" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The ratio of page languages in the user's Accept Languages over the total
     number of languages in their LanguageProfile. This answers the question:
@@ -512,8 +512,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.ULP.Initiation.AcceptLanguagesULPOverlap.Base"
     units="%" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The ratio of ULP languages in the user's Accept Languages over the total
     number of languages in their LanguageProfile. This answers the question:
@@ -527,8 +527,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.ULP.Initiation.ChromeUILanguageInULP"
     enum="ULPLanguageStatus" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Records whether Chrome's UI language exists in the user's ULP
     LanguageProfile and if it is the top language. Also records if it is an
@@ -540,8 +540,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.ULP.Initiation.Count" units="count"
     expires_after="2026-04-12">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The number of unique languages present in the user's LanguageProfile.
 
@@ -551,8 +551,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.ULP.Initiation.NeverLanguagesMissingFromULP"
     enum="LocaleCodeBCP47" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The language code of each Never Translate language that is not in a users
     ULP.
@@ -564,8 +564,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="LanguageUsage.ULP.Initiation.NeverLanguagesMissingFromULP.Count"
     units="count" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Count of Never Translate languages that are not in a users ULP.
 
@@ -575,8 +575,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.ULP.Initiation.PageLanguagesMissingFromULP"
     enum="LocaleCodeBCP47" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The language code of each page language that is not in a users ULP.
 
@@ -587,8 +587,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="LanguageUsage.ULP.Initiation.PageLanguagesMissingFromULP.Count"
     units="count" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Count of page languages that are not in a users ULP.
 
@@ -598,8 +598,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.ULP.Initiation.Status{AccountType}"
     enum="ULPInitiationStatus" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     The result of initializing ULP, including {AccountType}.
 
@@ -614,8 +614,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.ULP.Initiation.TopAcceptLanguageInULP"
     enum="ULPLanguageStatus" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the first accept language exists in the user's ULP
     LanguageProfile and if it is the top language. Also records if it is an
@@ -627,8 +627,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="LanguageUsage.ULP.Initiation.TranslateTargetInULP"
     enum="ULPLanguageStatus" expires_after="2026-12-10">
-  <owner>perrier@google.com</owner>
-  <owner>chrome-language@google.com</owner>
+  <owner>perrier@9oo91e.qjz9zk</owner>
+  <owner>chrome-language@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the current translate target language exists in the user's
     ULP LanguageProfile and if it is the top language. Also records if it is an

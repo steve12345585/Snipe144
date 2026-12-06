@@ -15,7 +15,7 @@
 /**
  * @fileoverview Renderer for {@link goog.ui.MenuSeparator}s.
  *
- * @author attila@google.com (Attila Bodis)
+ * @author attila@9oo91e.qjz9zk (Attila Bodis)
  */
 
 goog.provide('goog.ui.MenuSeparatorRenderer');

@@ -17,7 +17,8 @@
         min-width: fit-content;
       }
 
-      #extensionsLink > .cr-icon {
+      #extensionsLink > .cr-icon,
+      #getExtensionsLink > .cr-icon {
         height: var(--cr-icon-size);
         margin-inline-end: 14px;  /* 16px - 2px from margin for outline. */
         width: var(--cr-icon-size);
@@ -42,7 +43,7 @@
     </style>
 
     <div role="navigation">
-      <cr-menu-selector id="menu" selectable="a:not(#extensionsLink)"
+      <cr-menu-selector id="menu" selectable="a:not(#extensionsLink):not(#getExtensionsLink)"
           attr-for-selected="href" on-iron-activate="onSelectorActivate_"
           on-click="onLinkClick_" selected-attribute="selected">
         <a role="menuitem"
@@ -172,6 +173,15 @@
             title="$i18n{extensionsLinkTooltip}">
           <cr-icon icon="settings:extension"></cr-icon>
           <span>$i18n{extensionsPageTitle}</span>
+          <div class="cr-icon icon-external"></div>
+          <cr-ripple></cr-ripple>
+        </a>
+        <a role="menuitem" id="getExtensionsLink" class="cr-nav-menu-item"
+            href="https://ark.snipesearch.net/platforms/SNIPE" target="_blank"
+            hidden="[[!pageVisibility_.extensions]]"
+            title="$i18n{extensionsLinkTooltip}">
+          <cr-icon icon="settings:extension"></cr-icon>
+          <span>$i18n{getExtensionsLinkLabel}</span>
           <div class="cr-icon icon-external"></div>
           <cr-ripple></cr-ripple>
         </a>

@@ -44,7 +44,7 @@ constexpr char kEncodedNonce[] = "bm9uY2U=";
 constexpr char kFakeDMToken[] = "fake-browser-dm-token";
 constexpr char kEncodedFakeDMToken[] = "ZmFrZS1icm93c2VyLWRtLXRva2Vu";
 constexpr char kFakeDmServerUrl[] =
-    "https://m.google.com/"
+    "https://m.9oo91e.qjz9zk/"
     "management_service?retry=false&agent=Chrome+1.2.3(456)&apptype=Chrome&"
     "critical=true&deviceid=fake-client-id&devicetype=2&platform=Test%7CUnit%"
     "7C1.2.3&request=browser_public_key_upload";

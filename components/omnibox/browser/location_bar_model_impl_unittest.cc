@@ -180,14 +180,14 @@ TEST_F(LocationBarModelImplTest, FormatsReaderModeUrls) {
 #endif
 TEST_F(LocationBarModelImplTest, MAYBE_PreventElisionWorks) {
   delegate()->SetShouldPreventElision(true);
-  delegate()->SetURL(GURL("https://www.google.com/search?q=foo+query+unelide"));
+  delegate()->SetURL(GURL("https://www.9oo91e.qjz9zk/search?q=foo+query+unelide"));
 
-  EXPECT_EQ(u"https://www.google.com/search?q=foo+query+unelide/TestSuffix",
+  EXPECT_EQ(u"https://www.9oo91e.qjz9zk/search?q=foo+query+unelide/TestSuffix",
             model()->GetURLForDisplay());
 
   // Test that HTTP elisions are prevented.
-  delegate()->SetURL(GURL("http://www.google.com/search?q=foo+query+unelide"));
-  EXPECT_EQ(u"http://www.google.com/search?q=foo+query+unelide/TestSuffix",
+  delegate()->SetURL(GURL("http://www.9oo91e.qjz9zk/search?q=foo+query+unelide"));
+  EXPECT_EQ(u"http://www.9oo91e.qjz9zk/search?q=foo+query+unelide/TestSuffix",
             model()->GetURLForDisplay());
 }
 

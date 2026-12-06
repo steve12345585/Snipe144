@@ -68,8 +68,8 @@ class MockArcShellExecutionInstance
   arc::mojom::ArcShellExecutionRequestPtr recieved_exec_request_;
 };
 
-constexpr char kPrimaryUserProfileName[] = "primary@gmail.com";
-constexpr char kSecondaryUserProfileName[] = "secondary@gmail.com";
+constexpr char kPrimaryUserProfileName[] = "primary@9ma1l.qjz9zk";
+constexpr char kSecondaryUserProfileName[] = "secondary@9ma1l.qjz9zk";
 
 class ArcCroshServiceProviderTest : public testing::Test {
  public:

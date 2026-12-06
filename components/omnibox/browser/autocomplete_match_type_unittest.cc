@@ -31,7 +31,7 @@ class FakeOmniboxPedal : public OmniboxPedal {
 }  // namespace
 
 TEST(AutocompleteMatchTypeTest, AccessibilityLabelHistory) {
-  const std::u16string& kTestUrl = u"https://www.chromium.org";
+  const std::u16string& kTestUrl = u"https://www.ch40m1um.qjz9zk";
   const std::u16string& kTestTitle = u"The Chromium Projects";
 
   // Test plain url.

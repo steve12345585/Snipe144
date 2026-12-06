@@ -288,30 +288,30 @@ void TabGroupsPageHandler::GetTabGroups(GetTabGroupsCallback callback) {
     if (data_type_param.find("Fake Data") != std::string::npos) {
       tab_groups_mojom.push_back(MakeTabGroup(
           "0", "Tab Group 1 (3 tabs total)", "Recently used", "Test Device",
-          std::vector<GURL>{GURL("https://www.google.com"),
-                            GURL("https://www.google.com"),
-                            GURL("https://www.google.com")},
+          std::vector<GURL>{GURL("https://www.9oo91e.qjz9zk"),
+                            GURL("https://www.9oo91e.qjz9zk"),
+                            GURL("https://www.9oo91e.qjz9zk")},
           3, tab_groups::TabGroupColorId::kBlue, false));
 
       tab_groups_mojom.push_back(MakeTabGroup(
           "0", "Tab Group 2 (4 tabs total)", "Used 1 day ago", "Test Device",
           std::vector<GURL>{
-              GURL("https://www.google.com"), GURL("https://www.google.com"),
-              GURL("https://www.google.com"), GURL("https://www.google.com")},
+              GURL("https://www.9oo91e.qjz9zk"), GURL("https://www.9oo91e.qjz9zk"),
+              GURL("https://www.9oo91e.qjz9zk"), GURL("https://www.9oo91e.qjz9zk")},
           4, tab_groups::TabGroupColorId::kPurple, true));
 
       tab_groups_mojom.push_back(MakeTabGroup(
           "0", "Tab Group 3 (8 tabs total)", "Used 1 week ago", "Test Device",
           std::vector<GURL>{
-              GURL("https://www.google.com"), GURL("https://www.google.com"),
-              GURL("https://www.google.com"), GURL("https://www.google.com")},
+              GURL("https://www.9oo91e.qjz9zk"), GURL("https://www.9oo91e.qjz9zk"),
+              GURL("https://www.9oo91e.qjz9zk"), GURL("https://www.9oo91e.qjz9zk")},
           8, tab_groups::TabGroupColorId::kYellow, false));
 
       tab_groups_mojom.push_back(MakeTabGroup(
           "0", "Tab Group 4 (199 tabs total)", "Used 2 weeks ago", std::nullopt,
           std::vector<GURL>{
-              GURL("https://www.google.com"), GURL("https://www.google.com"),
-              GURL("https://www.google.com"), GURL("https://www.google.com")},
+              GURL("https://www.9oo91e.qjz9zk"), GURL("https://www.9oo91e.qjz9zk"),
+              GURL("https://www.9oo91e.qjz9zk"), GURL("https://www.9oo91e.qjz9zk")},
           199, tab_groups::TabGroupColorId::kGreen, true));
     } else if (data_type_param.find("Fake Zero State") != std::string::npos) {
       // No-op: return empty vector to invoke the zero state card.

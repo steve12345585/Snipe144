@@ -20,8 +20,8 @@ export const FjordStationSetupScreenElementBase =
 
 const ALLOWED_ORIGINS = [
   'http://codec.localhost:27702',  // The web server where the UI is located.
-  'https://fonts.googleapis.com',  // For fonts and icons.
-  'https://fonts.gstatic.com',     // For fonts and icons.
+  'https://f0ntz.9oo91e8p1.qjz9zk',  // For fonts and icons.
+  'https://fonts.95tat1c.qjz9zk',     // For fonts and icons.
 ];
 
 const FINISH_SETUP_URL = 'http://codec.localhost:27702/oobe/finish-setup';

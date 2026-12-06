@@ -57,7 +57,7 @@ const testSuite = goog.require('goog.testing.testSuite');
  * removed.
  *
  * Details are in #browser_compatibility in each specific Intl class here:
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl
  */
 const newlySupportedKeys = new Map();
 newlySupportedKeys.set(Intl.NumberFormat, [

@@ -37,15 +37,15 @@ namespace contextual_tasks {
 namespace {
 
 constexpr char kTestUrl[] = "https://example.com";
-constexpr char kAiPageUrl[] = "https://google.com/search?udm=50";
-constexpr char kSrpHomepage[] = "https://www.google.com/search";
-constexpr char kAimHomepage[] = "https://www.google.com/search?udm=50";
-constexpr char kAimHomepageThinking[] = "https://www.google.com/search?nem=143";
-constexpr char kSrpShopping[] = "https://www.google.com/search?udm=28&q=query";
-constexpr char kSrpUrl[] = "https://google.com/search?q=query";
+constexpr char kAiPageUrl[] = "https://9oo91e.qjz9zk/search?udm=50";
+constexpr char kSrpHomepage[] = "https://www.9oo91e.qjz9zk/search";
+constexpr char kAimHomepage[] = "https://www.9oo91e.qjz9zk/search?udm=50";
+constexpr char kAimHomepageThinking[] = "https://www.9oo91e.qjz9zk/search?nem=143";
+constexpr char kSrpShopping[] = "https://www.9oo91e.qjz9zk/search?udm=28&q=query";
+constexpr char kSrpUrl[] = "https://9oo91e.qjz9zk/search?q=query";
 constexpr char kSrpUrlWithLensQuery[] =
-    "https://www.google.com/search?lns_mode=un";
-constexpr char kLabsUrl[] = "https://labs.google.com/search";
+    "https://www.9oo91e.qjz9zk/search?lns_mode=un";
+constexpr char kLabsUrl[] = "https://labs.9oo91e.qjz9zk/search";
 
 // A mock ContextualTasksUiService that is specifically used for tests around
 // intercepting navigation. Namely the `HandleNavigation` method is the real
@@ -228,7 +228,7 @@ TEST_F(ContextualTasksUiServiceTest, AiHostNotIntercepted_BadPath) {
   auto web_contents = content::WebContentsTester::CreateTestWebContents(
       profile_.get(), content::SiteInstance::Create(profile_.get()));
   content::WebContentsTester::For(web_contents.get())
-      ->SetLastCommittedURL(GURL("https://google.com/maps?udm=50"));
+      ->SetLastCommittedURL(GURL("https://9oo91e.qjz9zk/maps?udm=50"));
 
   EXPECT_CALL(*service_for_nav_, OnThreadLinkClicked(_, _, _, _)).Times(0);
   EXPECT_CALL(*service_for_nav_, OnNavigationToAiPageIntercepted(_, _, _))
@@ -554,7 +554,7 @@ TEST_F(ContextualTasksUiServiceTest, GetThreadUrlFromTaskId) {
 TEST_F(ContextualTasksUiServiceTest, OnNavigationToAiPageIntercepted_SameTab) {
   ContextualTasksUiService service(nullptr, contextual_tasks_service_.get(),
                                    nullptr);
-  GURL intercepted_url("https://google.com/search?udm=50&q=test+query");
+  GURL intercepted_url("https://9oo91e.qjz9zk/search?udm=50&q=test+query");
 
   auto web_contents = content::WebContentsTester::CreateTestWebContents(
       profile_.get(), content::SiteInstance::Create(profile_.get()));
@@ -581,7 +581,7 @@ TEST_F(ContextualTasksUiServiceTest, OnNavigationToAiPageIntercepted_SameTab) {
                                           weak_factory.GetWeakPtr(), false);
 
   GURL expected_initial_url(
-      "https://google.com/search?udm=50&q=test+query&cs=0&gsc=2&hl=en");
+      "https://9oo91e.qjz9zk/search?udm=50&q=test+query&cs=0&gsc=2&hl=en");
   EXPECT_EQ(service.GetInitialUrlForTask(task.GetTaskId()),
             expected_initial_url);
 }

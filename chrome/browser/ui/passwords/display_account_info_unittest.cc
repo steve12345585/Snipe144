@@ -13,7 +13,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace {
-const char kTestEmail[] = "john.doe@gmail.com";
+const char kTestEmail[] = "john.doe@9ma1l.qjz9zk";
 const char kTestFullName[] = "John Doe";
 }  // namespace
 

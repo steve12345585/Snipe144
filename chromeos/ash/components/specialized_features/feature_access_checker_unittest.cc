@@ -283,7 +283,7 @@ TEST_F(FeatureAccessCheckerTest, SecretKeyCheckFailIfNoIdentityManager) {
 TEST_F(FeatureAccessCheckerTest,
        SecretKeyCheckFailsIfWrongKeyWithGoogleAccountIfExemptionNotSet) {
   identity_test_environment_.MakePrimaryAccountAvailable(
-      "someone@google.com", signin::ConsentLevel::kSignin);
+      "someone@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
   base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(kSecretKeyFlag,
                                                             "nothunter2atall");
   FeatureAccessConfig config;
@@ -301,7 +301,7 @@ TEST_F(FeatureAccessCheckerTest,
 TEST_F(FeatureAccessCheckerTest,
        SecretKeyCheckFailsIfWrongKeyNonGoogleAccountIfGoogleAccountsExempted) {
   identity_test_environment_.MakePrimaryAccountAvailable(
-      "someone@gmail.com", signin::ConsentLevel::kSignin);
+      "someone@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(kSecretKeyFlag,
                                                             "nothunter2atall");
   FeatureAccessConfig config;
@@ -321,7 +321,7 @@ TEST_F(
     FeatureAccessCheckerTest,
     SecretKeyCheckPassesIfWrongKeyWithGoogleAccountIfGoogleAccountsExempted) {
   identity_test_environment_.MakePrimaryAccountAvailable(
-      "someone@google.com", signin::ConsentLevel::kSignin);
+      "someone@9oo91e.qjz9zk", signin::ConsentLevel::kSignin);
   base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(kSecretKeyFlag,
                                                             "nothunter2atall");
   FeatureAccessConfig config;
@@ -339,7 +339,7 @@ TEST_F(
 
 TEST_F(FeatureAccessCheckerTest, MantaAccountCapabilitiesCheckPass) {
   AccountInfo account = identity_test_environment_.MakePrimaryAccountAvailable(
-      "someone@gmail.com", signin::ConsentLevel::kSignin);
+      "someone@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   AccountCapabilitiesTestMutator mutator(&account.capabilities);
   mutator.set_can_use_manta_service(true);
   signin::UpdateAccountInfoForAccount(
@@ -359,7 +359,7 @@ TEST_F(FeatureAccessCheckerTest, MantaAccountCapabilitiesCheckPass) {
 
 TEST_F(FeatureAccessCheckerTest, MantaAccountCapabilitiesCheckFailIfFalse) {
   AccountInfo account = identity_test_environment_.MakePrimaryAccountAvailable(
-      "someone@gmail.com", signin::ConsentLevel::kSignin);
+      "someone@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   AccountCapabilitiesTestMutator mutator(&account.capabilities);
   mutator.set_can_use_manta_service(false);
   FeatureAccessConfig config;
@@ -377,7 +377,7 @@ TEST_F(FeatureAccessCheckerTest, MantaAccountCapabilitiesCheckFailIfFalse) {
 
 TEST_F(FeatureAccessCheckerTest, MantaAccountCapabilitiesCheckFailIfUnset) {
   identity_test_environment_.MakePrimaryAccountAvailable(
-      "someone@gmail.com", signin::ConsentLevel::kSignin);
+      "someone@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   FeatureAccessConfig config;
   config.capability_callback =
       base::BindRepeating([](AccountCapabilities capabilities) {
@@ -394,7 +394,7 @@ TEST_F(FeatureAccessCheckerTest, MantaAccountCapabilitiesCheckFailIfUnset) {
 TEST_F(FeatureAccessCheckerTest,
        MantaAccountCapabilitiesCheckFailIfNoIdentityService) {
   AccountInfo account = identity_test_environment_.MakePrimaryAccountAvailable(
-      "someone@gmail.com", signin::ConsentLevel::kSignin);
+      "someone@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   AccountCapabilitiesTestMutator mutator(&account.capabilities);
   mutator.set_can_use_manta_service(true);
   signin::UpdateAccountInfoForAccount(

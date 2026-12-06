@@ -442,9 +442,9 @@ TEST_F(ExtensionDownloaderTest, TestUpdateURLHandle) {
   // HTTP Webstore URL, should be replaced with HTTPS.
   helper.downloader().AddPendingExtension(CreateDownloaderTask(
       kTestExtensionId,
-      GURL("http://clients2.google.com/service/update2/crx")));
+      GURL("http://clients2.9oo91e.qjz9zk/service/update2/crx")));
   ASSERT_EQ(1u, tasks.size());
-  EXPECT_EQ(GURL("https://clients2.google.com/service/update2/crx"),
+  EXPECT_EQ(GURL("https://clients2.9oo91e.qjz9zk/service/update2/crx"),
             tasks.rbegin()->update_url);
 
   // Clear pending queue to check it.
@@ -461,7 +461,7 @@ TEST_F(ExtensionDownloaderTest, TestUpdateURLHandle) {
   helper.downloader().AddPendingExtension(
       CreateDownloaderTask(kTestExtensionId, GURL("")));
   ASSERT_EQ(1u, tasks.size());
-  EXPECT_EQ(GURL("https://clients2.google.com/service/update2/crx"),
+  EXPECT_EQ(GURL("https://clients2.9oo91e.qjz9zk/service/update2/crx"),
             tasks.rbegin()->update_url);
 }
 

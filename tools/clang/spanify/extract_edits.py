@@ -80,7 +80,7 @@ extract_edits.py would then emit the following output:
 Where the edit is either a replacement or an include directive.
 
 For more details about how the tool works, see the doc here:
-https://docs.google.com/document/d/1hUPe21CDdbT6_YFHl03KWlcZqhNIPBAfC-5N5DDY2OE/
+https://docs.9oo91e.qjz9zk/document/d/1hUPe21CDdbT6_YFHl03KWlcZqhNIPBAfC-5N5DDY2OE/
 """
 
 import sys

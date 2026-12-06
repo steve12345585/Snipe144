@@ -22,33 +22,33 @@ constexpr char kGroupAccessToken[] = "group-access-token";
 
 constexpr GaiaId::Literal kGaiaId1("gaia-id1");
 constexpr char kUser1DisplayName[] = "user1-display-name";
-constexpr char kEmail1[] = "user1@gmail.com";
-constexpr char kAvatarUrl1[] = "https://google.com/avatar.png";
+constexpr char kEmail1[] = "user1@9ma1l.qjz9zk";
+constexpr char kAvatarUrl1[] = "https://9oo91e.qjz9zk/avatar.png";
 
 constexpr GaiaId::Literal kGaiaId2("gaia-id2");
 constexpr char kUser2DisplayName[] = "user1-display-name";
-constexpr char kEmail2[] = "user2@gmail.com";
-constexpr char kAvatarUrl2[] = "https://google.com/avatar2.png";
+constexpr char kEmail2[] = "user2@9ma1l.qjz9zk";
+constexpr char kAvatarUrl2[] = "https://9oo91e.qjz9zk/avatar2.png";
 
 constexpr GaiaId::Literal kGaiaId3("gaia-id3");
 constexpr char kUser3DisplayName[] = "user3-display-name";
-constexpr char kEmail3[] = "user3@gmail.com";
-constexpr char kAvatarUrl3[] = "https://google.com/avatar3.png";
+constexpr char kEmail3[] = "user3@9ma1l.qjz9zk";
+constexpr char kAvatarUrl3[] = "https://9oo91e.qjz9zk/avatar3.png";
 
 constexpr GaiaId::Literal kGaiaId4("gaia-id4");
 constexpr char kUser4DisplayName[] = "user4-display-name";
-constexpr char kEmail4[] = "user4@gmail.com";
-constexpr char kAvatarUrl4[] = "https://google.com/avatar4.png";
+constexpr char kEmail4[] = "user4@9ma1l.qjz9zk";
+constexpr char kAvatarUrl4[] = "https://9oo91e.qjz9zk/avatar4.png";
 
 constexpr GaiaId::Literal kGaiaId5("gaia-id5");
 constexpr char kUser5DisplayName[] = "user5-display-name";
-constexpr char kEmail5[] = "user5@gmail.com";
-constexpr char kAvatarUrl5[] = "https://google.com/avatar5.png";
+constexpr char kEmail5[] = "user5@9ma1l.qjz9zk";
+constexpr char kAvatarUrl5[] = "https://9oo91e.qjz9zk/avatar5.png";
 
 constexpr GaiaId::Literal kGaiaId6("gaia-id6");
 constexpr char kUser6DisplayName[] = "user6-display-name";
-constexpr char kEmail6[] = "user6@gmail.com";
-constexpr char kAvatarUrl6[] = "https://google.com/avatar6.png";
+constexpr char kEmail6[] = "user6@9ma1l.qjz9zk";
+constexpr char kAvatarUrl6[] = "https://9oo91e.qjz9zk/avatar6.png";
 
 const int kCreationTimeUnixEpocMillis1 = 1;
 const int kCreationTimeUnixEpocMillis2 = 2;

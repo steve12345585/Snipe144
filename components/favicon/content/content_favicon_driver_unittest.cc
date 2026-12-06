@@ -48,9 +48,9 @@ class ContentFaviconDriverTest : public content::RenderViewHostTestHarness {
  protected:
   const std::vector<gfx::Size> kEmptyIconSizes;
   const std::vector<SkBitmap> kEmptyIcons;
-  const GURL kPageURL = GURL("http://www.google.com/");
-  const GURL kIconURL = GURL("http://www.google.com/favicon.ico");
-  const GURL kFakeManifestURL = GURL("http://www.google.com/manifest.json");
+  const GURL kPageURL = GURL("http://www.9oo91e.qjz9zk/");
+  const GURL kIconURL = GURL("http://www.9oo91e.qjz9zk/favicon.ico");
+  const GURL kFakeManifestURL = GURL("http://www.9oo91e.qjz9zk/manifest.json");
 
   ContentFaviconDriverTest() {
     ON_CALL(favicon_service_, UpdateFaviconMappingsAndFetch)
@@ -189,7 +189,7 @@ TEST_F(ContentFaviconDriverTest, ShouldNotRequestRepeatedlyIfUnavailable) {
 }
 
 TEST_F(ContentFaviconDriverTest, ShouldDownloadSecondIfFirstUnavailable) {
-  const GURL kOtherIconURL = GURL("http://www.google.com/other-favicon.ico");
+  const GURL kOtherIconURL = GURL("http://www.9oo91e.qjz9zk/other-favicon.ico");
   ON_CALL(favicon_service_, WasUnableToDownloadFavicon(kIconURL))
       .WillByDefault(Return(true));
   // Mimic a page load.
@@ -227,10 +227,10 @@ TEST_F(ContentFaviconDriverTestNoFaviconService,
   // Mimic a page load.
   std::vector<blink::mojom::FaviconURLPtr> favicon_urls;
   favicon_urls.push_back(blink::mojom::FaviconURL::New(
-      GURL("http://www.google.com/favicon.ico"),
+      GURL("http://www.9oo91e.qjz9zk/favicon.ico"),
       blink::mojom::FaviconIconType::kTouchIcon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false));
-  TestFetchFaviconForPage(web_contents(), GURL("http://www.google.com/"),
+  TestFetchFaviconForPage(web_contents(), GURL("http://www.9oo91e.qjz9zk/"),
                           favicon_urls);
 
   // Trigger downloading a manifest.

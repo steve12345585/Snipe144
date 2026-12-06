@@ -188,7 +188,7 @@ PreloadingDecider::PreloadingDecider(RenderFrameHost* rfh)
   // `devtools_instrumentation`.
   //
   // For more details, see
-  // https://docs.google.com/document/d/1ZP7lYrtqZL9jC2xXieNY_UBMJL1sCrfmzTB8K6v4sD4/edit?resourcekey=0-fkbeQhkT3PhBb9FnnPgnZA&tab=t.e4x3d1nxzmy3#heading=h.4lvl0yr9vmh7
+  // https://docs.9oo91e.qjz9zk/document/d/1ZP7lYrtqZL9jC2xXieNY_UBMJL1sCrfmzTB8K6v4sD4/edit?resourcekey=0-fkbeQhkT3PhBb9FnnPgnZA&tab=t.e4x3d1nxzmy3#heading=h.4lvl0yr9vmh7
   //
   // We found that there is a case that
   // `devtools_instrumentation::DidUpdatePrerenderStatus()` in the same stack
@@ -216,7 +216,7 @@ PreloadingDecider::PreloadingDecider(RenderFrameHost* rfh)
   // - `SupportsUserData::ClearAllUserData()` (which is called from
   //   `DocumentAssociatedData::dtor()`) swaps user data with an empty map and
   //   then drops the swapped map at the end of scope, which calls each dtor.
-  //   https://source.chromium.org/chromium/chromium/src/+/main:base/supports_user_data.cc;l=142;drc=5f14562c01775211a40ebc3056d0a773c3569008
+  //   https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:base/supports_user_data.cc;l=142;drc=5f14562c01775211a40ebc3056d0a773c3569008
   //   So, `DevToolsPreloadStorage::GetForCurrentDocument()` returns non null
   //   pointer iff the call is before `DocumentAssociatedData::dtor()` call. We
   //   can branch by the condition.

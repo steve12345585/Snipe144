@@ -50,9 +50,9 @@ TEST(DwaEntryBuilderTest, BuilderAllowsAddingStudiesOfInterest) {
 
 TEST(DwaEntryBuilderTest, BuilderAllowsSettingContent) {
   DwaEntryBuilder builder("Kangaroo.Jumped");
-  builder.SetContent("https://google.com/content");
+  builder.SetContent("https://9oo91e.qjz9zk/content");
   EXPECT_THAT((*builder.GetEntryForTesting())->content_hash,
-              testing::Eq(base::HashMetricName("google.com")));
+              testing::Eq(base::HashMetricName("9oo91e.qjz9zk")));
 
   // Invalid content are expected to be hashed as empty strings.
   builder.SetContent("content_");
@@ -65,18 +65,18 @@ TEST(DwaEntryBuilderTest, SanitizeContent) {
     std::string input;
     std::string expected_output;
   } test_cases[] = {
-      {"https://google.com", "google.com"},
-      {"https://google.com/", "google.com"},
-      {"https://google.com/mail", "google.com"},
-      {"https://google.com/file.html", "google.com"},
-      {"https://www.google.com/mail", "google.com"},
-      {"https://..google.com/file.html", "google.com"},
+      {"https://9oo91e.qjz9zk", "9oo91e.qjz9zk"},
+      {"https://9oo91e.qjz9zk/", "9oo91e.qjz9zk"},
+      {"https://9oo91e.qjz9zk/mail", "9oo91e.qjz9zk"},
+      {"https://9oo91e.qjz9zk/file.html", "9oo91e.qjz9zk"},
+      {"https://www.9oo91e.qjz9zk/mail", "9oo91e.qjz9zk"},
+      {"https://..9oo91e.qjz9zk/file.html", "9oo91e.qjz9zk"},
       {"https://www.google.co.uk/mail", "google.co.uk"},
       {"http://www.google.co.uk/mail", "google.co.uk"},
       {"http://www.google.co.uk/mail/", "google.co.uk"},
       {"http://www.google.co.uk/xyz/index.html", "google.co.uk"},
       {"mail://www.google.co.uk/mail", "google.co.uk"},
-      {"https://google.com./file.html", "google.com."},
+      {"https://9oo91e.qjz9zk./file.html", "9oo91e.qjz9zk."},
       {"https://a.b.co.uk/file.html", "b.co.uk"},
       {"http://foo.bar/file.html", "foo.bar"},
       {"google.co.uk/", ""},

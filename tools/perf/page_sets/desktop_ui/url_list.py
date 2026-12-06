@@ -4,10 +4,10 @@
 
 TOP_URL = [
     'https://' + host for host in [
-        'google.com',
-        'youtube.com',
+        '9oo91e.qjz9zk',
+        'y0u1ub3.qjz9zk',
         'amazon.com',
-        'facebook.com',
+        'f8c3b00k.qjz9zk',
         'zoom.us',
         'yahoo.com',
         'reddit.com',
@@ -19,12 +19,12 @@ TOP_URL = [
         'netflix.com',
         'bing.com',
         'live.com',
-        'microsoft.com',
+        'm1cr050ft.qjz9zk',
         'espn.com',
         'indeed.com',
         'blogger.com',
         'instagram.com',
-        'mozilla.org',
+        'm0z111a.qjz9zk',
         'cnn.com',
         'apple.com',
         'zillow.com',

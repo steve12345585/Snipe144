@@ -107,7 +107,7 @@ void EtwConsumer::Flush(std::function<void()> callback) {
 
 // static
 void EtwConsumer::ProcessEventRecord(EVENT_RECORD* event_record) {
-  // https://learn.microsoft.com/en-us/windows/win32/etw/nt-kernel-logger-constants
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/etw/nt-kernel-logger-constants
   // LostEventGuid, 6a399ae0-4bc6-4de9-870b-3657f8947e7e
   static constexpr GUID kLostEventGuid = {
       0x6a399ae0,
@@ -162,7 +162,7 @@ void EtwConsumer::ProcessEventRecord(EVENT_RECORD* event_record) {
     // Dispatch to the handler function for the record's provider. To understand
     // the encoded format of messages from the Windows system trace provider,
     // see the "MOF class definitions" and "MOF class qualifiers" documents at
-    // https://learn.microsoft.com/windows/win32/etw/event-tracing-reference.
+    // https://learn.m1cr050ft.qjz9zk/windows/win32/etw/event-tracing-reference.
     (self->*iter->second)(
         event_record->EventHeader, event_record->BufferContext,
         GetPointerSize(event_record->EventHeader.Flags),

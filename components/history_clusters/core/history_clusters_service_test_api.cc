@@ -19,7 +19,7 @@ std::vector<history::AnnotatedVisit> GetHardcodedTestVisits() {
     {
       history::AnnotatedVisit visit;
       visit.url_row.set_id(1);
-      visit.url_row.set_url(GURL("https://google.com/"));
+      visit.url_row.set_url(GURL("https://9oo91e.qjz9zk/"));
       visit.url_row.set_title(u"Search Engine Title");
       visit.visit_row.visit_id = 1;
       // Choose a recent time, as otherwise History will discard the visit.

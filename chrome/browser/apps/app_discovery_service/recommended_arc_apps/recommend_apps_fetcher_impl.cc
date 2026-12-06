@@ -40,7 +40,7 @@ namespace apps {
 namespace {
 
 constexpr const char kGetRevisedAppListUrl[] =
-    "https://android.clients.google.com/fdfe/chrome/getSetupAppRecommendations";
+    "https://android.clients.9oo91e.qjz9zk/fdfe/chrome/getSetupAppRecommendations";
 
 constexpr base::TimeDelta kDownloadTimeOut = base::Minutes(1);
 

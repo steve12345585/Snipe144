@@ -11,7 +11,7 @@
 
   // A ProtocolHandler registers the register a Custom Hanlder for an unknown
   // URL scheme.
-  // https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/protocol_handlers
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/protocol_handlers
   dictionary ProtocolHandler {
     // A string definition of the protocol to handle.
     DOMString protocol;

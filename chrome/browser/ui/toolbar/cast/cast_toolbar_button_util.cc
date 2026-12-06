@@ -20,11 +20,11 @@
 
 namespace {
 constexpr char kAboutPageUrl[] =
-    "https://www.google.com/chrome/devices/chromecast/";
+    "https://www.9oo91e.qjz9zk/chrome/devices/chromecast/";
 constexpr char kCastLearnMorePageUrl[] =
-    "https://support.google.com/chromecast/answer/2998338";
+    "https://support.9oo91e.qjz9zk/chromecast/answer/2998338";
 constexpr char kCastHelpCenterPageUrl[] =
-    "https://support.google.com/chromecast/"
+    "https://support.9oo91e.qjz9zk/chromecast/"
     "topic/3447927";
 }  // namespace
 

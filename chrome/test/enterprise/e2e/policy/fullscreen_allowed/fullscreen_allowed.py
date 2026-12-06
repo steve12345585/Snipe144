@@ -13,7 +13,7 @@ from infra import ChromeEnterpriseTestCase
 class FullscreenAllowedTest(ChromeEnterpriseTestCase):
   """Test the FullscreenAllowed policy.
 
-  See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=FullscreenAllowed"""
+  See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=FullscreenAllowed"""
 
   Policy = 'FullscreenAllowed'
 

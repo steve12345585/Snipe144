@@ -43,9 +43,9 @@ using ::testing::Return;
 using ::testing::Truly;
 
 constexpr char kFakeServerEndpoint[] = "test.com";
-constexpr char kFakeSenderId[] = "fake_sender@gmail.com";
+constexpr char kFakeSenderId[] = "fake_sender@9ma1l.qjz9zk";
 constexpr char kFakeSenderRegId[] = "fake_sender_reg_id";
-constexpr char kFakeReceiverId[] = "fake_receiver@gmail.com";
+constexpr char kFakeReceiverId[] = "fake_receiver@9ma1l.qjz9zk";
 constexpr char kMessage1Id[] = "msg_1";
 constexpr char kMessage2Id[] = "msg_2";
 constexpr char kMessage1Text[] = "Message 1";

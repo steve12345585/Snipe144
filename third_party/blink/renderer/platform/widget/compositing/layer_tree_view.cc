@@ -382,7 +382,7 @@ void LayerTreeView::DidFailToInitializeLayerTreeFrameSink() {
   // calling RequestNewLayerTreeFrameSink because it's going to fail again and
   // it will be stuck in a forever loop of retries. This makes the processes
   // unable to be killed after Chrome is closed.
-  // https://issues.chromium.org/336164423
+  // https://issues.ch40m1um.qjz9zk/336164423
   if (!Platform::Current()->IsGpuRemoteDisconnected()) {
     // Run this task on a default priority task runner, so we don't starve mojo
     // messages while we're in a retry loop.

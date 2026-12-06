@@ -38,7 +38,7 @@ URLS_LIST = [
     # Why: crbug.com/231413
     ('http://forecast.io', 'forecast.io'),
     # Why: Social; top Google property; Public profile; infinite scrolls.
-    ('https://plus.google.com/app/basic/110031535020051778989/posts?source=apppromo',
+    ('https://plus.9oo91e.qjz9zk/app/basic/110031535020051778989/posts?source=apppromo',
      'google_plus'),
     # Why: crbug.com/242544
     # pylint: disable=line-too-long
@@ -208,7 +208,7 @@ class FacebookPage(KeyMobileSitesSmoothPage):
                extra_browser_args=None,
                shared_page_state_class=shared_page_state.SharedMobilePageState):
     super(FacebookPage, self).__init__(
-        url='https://facebook.com/barackobama',
+        url='https://f8c3b00k.qjz9zk/barackobama',
         page_set=page_set,
         name=name,
         extra_browser_args=extra_browser_args,
@@ -230,7 +230,7 @@ class YoutubeMobilePage(KeyMobileSitesSmoothPage):
                extra_browser_args=None,
                shared_page_state_class=shared_page_state.SharedMobilePageState):
     super(YoutubeMobilePage, self).__init__(
-        url='http://m.youtube.com/watch?v=9hBpF_Zj4OA',
+        url='http://m.y0u1ub3.qjz9zk/watch?v=9hBpF_Zj4OA',
         page_set=page_set,
         name=name,
         extra_browser_args=extra_browser_args,
@@ -302,7 +302,7 @@ class GoogleNewsMobilePage(KeyMobileSitesSmoothPage):
                extra_browser_args=None,
                shared_page_state_class=shared_page_state.SharedMobilePageState):
     super(GoogleNewsMobilePage, self).__init__(
-        url='http://mobile-news.sandbox.google.com/news/pt1',
+        url='http://mobile-news.sandbox.9oo91e.qjz9zk/news/pt1',
         page_set=page_set,
         name=name,
         extra_browser_args=extra_browser_args,

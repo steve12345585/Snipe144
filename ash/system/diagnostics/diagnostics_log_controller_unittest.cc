@@ -35,7 +35,7 @@ namespace {
 const char kTestSessionLogFileName[] = "test_session_log.txt";
 const char kDiangosticsDirName[] = "diagnostics";
 const char kTmpDiagnosticsDir[] = "/tmp/diagnostics";
-const char kTestUserEmail[] = "test-user@gmail.com";
+const char kTestUserEmail[] = "test-user@9ma1l.qjz9zk";
 const char kFakeUserDir[] = "fake-user";
 
 // Log headers content.

@@ -902,7 +902,7 @@ bool IsTextField(ax::mojom::Role role) {
 bool IsUIAEmbeddedObject(ax::mojom::Role role) {
   // A UIA embedded object "is any element that has non-textual boundaries such
   // as an image, hyperlink, table", etc. For more info, see
-  // https://docs.microsoft.com/en-us/windows/win32/winauto/uiauto-textpattern-and-embedded-objects-overview.
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/uiauto-textpattern-and-embedded-objects-overview.
   switch (role) {
     case ax::mojom::Role::kButton:
     case ax::mojom::Role::kCanvas:

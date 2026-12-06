@@ -51,7 +51,7 @@ namespace installer_downloader {
 namespace {
 
 constexpr const char kUrlPrefix[] =
-    "https://dl.google.com/tag/s/appguid%3D%7B";
+    "https://dl.9oo91e.qjz9zk/tag/s/appguid%3D%7B";
 constexpr const char kUrlSuffix[] =
     "%7D%26iid%3D%7BIIDGUID%7D%26lang%3DLANGUAGE%26browser%3D4%26usagestats%"
     "3DSTATS%26appname%3DGoogle%2520Chrome%26needsadmin%3Dprefers%26ap%"

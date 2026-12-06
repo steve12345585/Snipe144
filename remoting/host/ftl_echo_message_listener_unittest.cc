@@ -24,9 +24,9 @@ namespace remoting {
 
 namespace {
 
-constexpr char kOwnerEmail[] = "machine_owner@gmail.com";
-constexpr char kTestJid[] = "machine_owner@gmail.com/chromoting_ftl_abc123";
-constexpr char kUnknownEmail[] = "not_the_machine_owner@gmail.com";
+constexpr char kOwnerEmail[] = "machine_owner@9ma1l.qjz9zk";
+constexpr char kTestJid[] = "machine_owner@9ma1l.qjz9zk/chromoting_ftl_abc123";
+constexpr char kUnknownEmail[] = "not_the_machine_owner@9ma1l.qjz9zk";
 constexpr char kRegistrationId[] = "lkfhilawhfilauefiuw";
 constexpr char kSystemServiceName[] = "chromoting-backend-service";
 constexpr char kEchoMessagePayload[] = "Echo!";

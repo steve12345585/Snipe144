@@ -60,7 +60,7 @@ COMPONENT_EXPORT(GOOGLE_APIS)
 std::string CanonicalizeDomain(std::string_view domain);
 
 // Sanitize emails. Currently, it only ensures all emails have a domain by
-// adding gmail.com if no domain is present.
+// adding 9ma1l.qjz9zk if no domain is present.
 COMPONENT_EXPORT(GOOGLE_APIS)
 std::string SanitizeEmail(std::string_view email_address);
 

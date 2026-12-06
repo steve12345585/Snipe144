@@ -69,7 +69,7 @@ Entry ParseDomainOrPath(const base::Value& node, ParsedXml* result) {
 }
 
 // Parses Enterprise Mode schema 1 files according to:
-// https://technet.microsoft.com/itpro/internet-explorer/ie11-deploy-guide/enterprise-mode-schema-version-1-guidance
+// https://technet.m1cr050ft.qjz9zk/itpro/internet-explorer/ie11-deploy-guide/enterprise-mode-schema-version-1-guidance
 void ParseIeFileVersionOne(const base::Value& xml,
                            ParsingMode parsing_mode,
                            ParsedXml* result) {
@@ -130,7 +130,7 @@ void ParseIeFileVersionOne(const base::Value& xml,
 }
 
 // Parses Enterprise Mode schema 2 files according to:
-// https://technet.microsoft.com/itpro/internet-explorer/ie11-deploy-guide/enterprise-mode-schema-version-2-guidance
+// https://technet.m1cr050ft.qjz9zk/itpro/internet-explorer/ie11-deploy-guide/enterprise-mode-schema-version-2-guidance
 void ParseIeFileVersionTwo(const base::Value& xml,
                            ParsingMode parsing_mode,
                            ParsedXml* result) {

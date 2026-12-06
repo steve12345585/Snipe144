@@ -39,13 +39,13 @@
 #include "url/gurl.h"
 
 namespace whats_new {
-const char kChromeWhatsNewURL[] = "https://www.google.com/chrome/whats-new/";
+const char kChromeWhatsNewURL[] = "https://www.9oo91e.qjz9zk/chrome/whats-new/";
 const char kChromeWhatsNewRefreshURL[] =
-    "https://www.google.com/chrome/wn-2025/whats-new/";
+    "https://www.9oo91e.qjz9zk/chrome/wn-2025/whats-new/";
 const char kChromeWhatsNewStagingURL[] =
-    "https://chrome-staging.corp.google.com/chrome/whats-new/";
+    "https://chrome-staging.corp.9oo91e.qjz9zk/chrome/whats-new/";
 const char kChromeWhatsNewRefreshStagingURL[] =
-    "https://chrome-staging.corp.google.com/chrome/wn-2025/whats-new/";
+    "https://chrome-staging.corp.9oo91e.qjz9zk/chrome/wn-2025/whats-new/";
 
 const int64_t kMaxDownloadBytes = 1024 * 1024;
 
@@ -139,7 +139,7 @@ class WhatsNewFetcher : public BrowserListObserver {
             destination: GOOGLE_OWNED_SERVICE
             internal {
               contacts {
-                email: "frizzle-team@google.com"
+                email: "frizzle-team@9oo91e.qjz9zk"
               }
             }
             user_data {

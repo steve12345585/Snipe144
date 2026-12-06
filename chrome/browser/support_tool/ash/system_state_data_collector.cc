@@ -169,7 +169,7 @@ void SystemStateDataCollector::OnGotAllExtraLogs(
       debugd::FeedbackLogType::OS_RELEASE_INFO};
 
   // DBus operations on Chromium is run on UI thread (see
-  // https://chromium.googlesource.com/chromiumos/docs/+/master/dbus_in_chrome.md#using-system-daemons_d_bus-services).
+  // https://chromium.9oo91esource.qjz9zk/chromiumos/docs/+/master/dbus_in_chrome.md#using-system-daemons_d_bus-services).
   // `debugd_client` will run the callback on original thread (see
   // dbus/object_proxy.h for more details).
   debugd_client->GetFeedbackLogs(

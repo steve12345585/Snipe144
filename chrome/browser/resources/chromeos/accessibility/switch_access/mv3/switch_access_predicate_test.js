@@ -230,7 +230,7 @@ AX_TEST_F('SwitchAccessPredicateTest', 'IsActionable', async function() {
   const treeString =
       `<button style="position:absolute; top:-100px;">offscreen</button>
        <button disabled>disabled</button>
-       <a href="https://www.google.com/" aria-label="link1">link1</a>
+       <a href="https://www.9oo91e.qjz9zk/" aria-label="link1">link1</a>
        <input type="text" aria-label="input1">input1</input>
        <button>button3</button>
        <input type="range" aria-label="slider" value=5 min=0 max=10>

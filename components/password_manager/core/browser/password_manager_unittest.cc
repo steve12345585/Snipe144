@@ -597,23 +597,23 @@ class PasswordManagerTestBase : public testing::Test {
 
   PasswordForm MakeSimpleGAIAForm() {
     PasswordForm form = MakeSimpleForm();
-    form.form_data.set_url(GURL("https://accounts.google.com"));
-    form.url = GURL("https://accounts.google.com");
+    form.form_data.set_url(GURL("https://accounts.9oo91e.qjz9zk"));
+    form.url = GURL("https://accounts.9oo91e.qjz9zk");
     form.signon_realm = form.url.spec();
     return form;
   }
 
   FormData MakeSimpleGAIAFormData() {
     FormData form_data = MakeSimpleFormData();
-    form_data.set_url(GURL("https://accounts.google.com"));
+    form_data.set_url(GURL("https://accounts.9oo91e.qjz9zk"));
     return form_data;
   }
 
   FormData MakeGAIAChangePasswordFormData() {
     FormData form_data(MakeSimpleFormData());
     test_api(form_data).field(1).set_autocomplete_attribute("new-password");
-    form_data.set_url(GURL("https://accounts.google.com"));
-    form_data.set_action(GURL("http://www.google.com/a/Login"));
+    form_data.set_url(GURL("https://accounts.9oo91e.qjz9zk"));
+    form_data.set_action(GURL("http://www.9oo91e.qjz9zk/a/Login"));
     form_data.set_name(u"the-form-name");
     return form_data;
   }
@@ -645,8 +645,8 @@ class PasswordManagerTestBase : public testing::Test {
 
   PasswordForm MakeAndroidCredential() {
     PasswordForm android_form;
-    android_form.url = GURL("android://hash@google.com/");
-    android_form.signon_realm = "android://hash@google.com/";
+    android_form.url = GURL("android://hash@9oo91e.qjz9zk/");
+    android_form.signon_realm = "android://hash@9oo91e.qjz9zk/";
     android_form.username_value = u"google";
     android_form.password_value = u"password";
     android_form.in_store = PasswordForm::Store::kProfileStore;
@@ -830,9 +830,9 @@ class PasswordManagerTestBase : public testing::Test {
     manager()->OnPasswordFormSubmitted(&driver_, form_data);
   }
 
-  const GURL test_form_url_{"https://www.google.com/a/LoginAuth"};
-  const GURL test_form_action_{"https://www.google.com/a/Login"};
-  const std::string test_signon_realm_ = "https://www.google.com/";
+  const GURL test_form_url_{"https://www.9oo91e.qjz9zk/a/LoginAuth"};
+  const GURL test_form_action_{"https://www.9oo91e.qjz9zk/a/Login"};
+  const std::string test_signon_realm_ = "https://www.9oo91e.qjz9zk/";
   base::test::SingleThreadTaskEnvironment task_environment_{
       base::test::SingleThreadTaskEnvironment::TimeSource::MOCK_TIME};
   autofill::test::AutofillUnitTestEnvironment autofill_environment_{
@@ -2266,7 +2266,7 @@ TEST_P(PasswordManagerTest, LoginFormReappearance) {
   // renderer ids.
   FormData form_data_after_navigation = MakeSimpleFormData();
   form_data_after_navigation.set_url(
-      GURL("https://accounts.google.com/login/error?redirect_after_login"));
+      GURL("https://accounts.9oo91e.qjz9zk/login/error?redirect_after_login"));
   observed.push_back(form_data_after_navigation);
 
   // A PasswordForm appears, and is visible in the layout:
@@ -2325,7 +2325,7 @@ TEST_P(PasswordManagerTest, ChangePasswordFormReappearance) {
   form_data_after_navigation.set_renderer_id(
       FormRendererId(form_data_after_navigation.renderer_id().value() + 1000));
   form_data_after_navigation.set_url(
-      GURL("https://accounts.google.com/login/error?redirect_after_login"));
+      GURL("https://accounts.9oo91e.qjz9zk/login/error?redirect_after_login"));
   for (auto& field : test_api(form_data_after_navigation).fields()) {
     field.set_value({});
   }
@@ -4779,7 +4779,7 @@ TEST_P(PasswordManagerTest, UsernameFirstFlowSavingWithServerPredictions) {
   // Simulate the user typed a previously not saved username in the username
   // form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  const std::u16string username = u"newusername@gmail.com";
+  const std::u16string username = u"newusername@9ma1l.qjz9zk";
   ASSERT_NE(saved_form.username_value, username);
   EXPECT_CALL(driver_, GetLastCommittedURL)
       .WillRepeatedly(ReturnRef(username_form.url));
@@ -4839,7 +4839,7 @@ TEST_P(PasswordManagerTest, UsernameFirstFlowSignUpFormWithIntermediaryFields) {
   // Simulate the user typed a previously not saved username in the username
   // form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  const std::u16string single_username = u"newusername@gmail.com";
+  const std::u16string single_username = u"newusername@9ma1l.qjz9zk";
   EXPECT_CALL(driver_, GetLastCommittedURL())
       .WillRepeatedly(ReturnRef(username_form.url));
   manager()->OnUserModifiedNonPasswordField(
@@ -4927,7 +4927,7 @@ TEST_P(PasswordManagerTest, UsernameFirstFlowSignInFormWithIntermediaryFields) {
   // Simulate the user typed a previously not saved username in the username
   // form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  const std::u16string single_username = u"newusername@gmail.com";
+  const std::u16string single_username = u"newusername@9ma1l.qjz9zk";
   EXPECT_CALL(driver_, GetLastCommittedURL())
       .WillRepeatedly(ReturnRef(username_form.url));
   manager()->OnUserModifiedNonPasswordField(
@@ -4993,7 +4993,7 @@ TEST_P(PasswordManagerTest, UsernameFirstFlowSavingOnPasswordFormWithCaptcha) {
   // Simulate the user typed a previously not saved username in the username
   // form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  const std::u16string single_username = u"newusername@gmail.com";
+  const std::u16string single_username = u"newusername@9ma1l.qjz9zk";
   EXPECT_CALL(driver_, GetLastCommittedURL())
       .WillRepeatedly(ReturnRef(username_form.url));
   manager()->OnUserModifiedNonPasswordField(
@@ -5061,7 +5061,7 @@ TEST_P(PasswordManagerTest,
   // Simulate the user typed a previously not saved username in the username
   // form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  const std::u16string single_username = u"newusername@gmail.com";
+  const std::u16string single_username = u"newusername@9ma1l.qjz9zk";
   EXPECT_CALL(driver_, GetLastCommittedURL())
       .WillRepeatedly(ReturnRef(username_form.url));
   manager()->OnUserModifiedNonPasswordField(
@@ -5204,7 +5204,7 @@ TEST_P(PasswordManagerTest,
   // Simulate the user typed a previously not saved username in the username
   // form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  const std::u16string single_username = u"newusername@gmail.com";
+  const std::u16string single_username = u"newusername@9ma1l.qjz9zk";
   EXPECT_CALL(driver_, GetLastCommittedURL())
       .WillRepeatedly(ReturnRef(username_form.url));
   manager()->OnUserModifiedNonPasswordField(
@@ -5266,7 +5266,7 @@ TEST_P(PasswordManagerTest, UsernameFirstFlowSavingWithoutServerPredictions) {
 
   // Simulate the user typed a previously not saved username in username form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  const std::u16string username = u"newusername@gmail.com";
+  const std::u16string username = u"newusername@9ma1l.qjz9zk";
   ASSERT_TRUE(saved_form.username_value != username);
   EXPECT_CALL(driver_, GetLastCommittedURL)
       .WillRepeatedly(ReturnRef(username_form.url));
@@ -5319,7 +5319,7 @@ TEST_P(PasswordManagerTest, UsernameFirstFlowKeepServerPredictions) {
 
   // Simulate the user typed in a username form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  std::u16string username = u"newusername@gmail.com";
+  std::u16string username = u"newusername@9ma1l.qjz9zk";
   EXPECT_CALL(driver_, GetLastCommittedURL)
       .WillRepeatedly(ReturnRef(username_form.url));
   manager()->OnUserModifiedNonPasswordField(
@@ -5335,7 +5335,7 @@ TEST_P(PasswordManagerTest, UsernameFirstFlowKeepServerPredictions) {
                               /*is_override=*/false));
 
   // User modifies the string further.
-  username = u"newusername+spam@gmail.com";
+  username = u"newusername+spam@9ma1l.qjz9zk";
   manager()->OnUserModifiedNonPasswordField(
       &driver_, username_form.form_data.fields()[0].renderer_id(),
       /*value=*/username,
@@ -5357,7 +5357,7 @@ TEST_P(PasswordManagerTest, UsernameFirstFlowKeepServerPredictions) {
 TEST_P(PasswordManagerTest, UsernameFirstFlowOTPPasswordForm) {
   // Simulate the user typed a previously not saved username in username form.
   PasswordForm username_form(MakeSimpleFormWithOnlyUsernameField());
-  const std::u16string kUsername = u"newusername@gmail.com";
+  const std::u16string kUsername = u"newusername@9ma1l.qjz9zk";
   EXPECT_CALL(driver_, GetLastCommittedURL)
       .WillRepeatedly(ReturnRef(username_form.url));
   manager()->OnUserModifiedNonPasswordField(

@@ -1451,7 +1451,7 @@ TEST_F(AutocompleteResultTest, SortAndCullPermitSearchForSchemeMatching) {
   // Make sure the scheme checker is not causing trouble when the default
   // suggestion is Search.
   const AutocompleteMatchTestData data[] = {
-      {"https://google.com/search?q=chrome:123",
+      {"https://9oo91e.qjz9zk/search?q=chrome:123",
        AutocompleteMatchType::SEARCH_SUGGEST},
       {"chrome://history", AutocompleteMatchType::HISTORY_URL}};
   ACMatches matches;

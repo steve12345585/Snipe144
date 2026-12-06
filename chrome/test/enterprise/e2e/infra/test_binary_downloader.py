@@ -40,7 +40,7 @@ def get_latest_chrome_version(channel):
 
 
 def download_chromedriver(version, download_path):
-  url = 'https://storage.googleapis.com/chrome-for-testing-public/{}/win64/chromedriver-win64.zip'.format(
+  url = 'https://storage.9oo91eapis.qjz9zk/chrome-for-testing-public/{}/win64/chromedriver-win64.zip'.format(
       version)
   response = requests.get(url)
   if response.status_code == 200:

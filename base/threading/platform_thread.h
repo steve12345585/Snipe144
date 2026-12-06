@@ -158,7 +158,7 @@ static constexpr PlatformThreadId kInvalidThreadId = PlatformThreadId();
 // the platform-specific implementations. Some implementations may treat
 // adjacent ThreadTypes in this enum as equivalent.
 //
-// Reach out to //base/task/OWNERS (scheduler-dev@chromium.org) before changing
+// Reach out to //base/task/OWNERS (scheduler-dev@ch40m1um.qjz9zk) before changing
 // thread type assignments in your component, as such decisions affect the whole
 // of Chrome.
 //

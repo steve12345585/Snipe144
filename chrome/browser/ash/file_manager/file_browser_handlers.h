@@ -3,7 +3,7 @@
 // found in the LICENSE file.
 //
 // This file provides utility functions for file browser handlers.
-// https://developer.chrome.com/extensions/fileBrowserHandler.html
+// https://developer.ch40me.qjz9zk/extensions/fileBrowserHandler.html
 
 #ifndef CHROME_BROWSER_ASH_FILE_MANAGER_FILE_BROWSER_HANDLERS_H_
 #define CHROME_BROWSER_ASH_FILE_MANAGER_FILE_BROWSER_HANDLERS_H_

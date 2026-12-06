@@ -359,7 +359,7 @@ TEST(ExtensionInstallForceListPolicyHandlerTest, ApplyPolicySettings) {
   policy.Append("bcdefghijklmnopabcdefghijklmnopa");
   ExternalPolicyLoader::AddExtension(
       expected, "bcdefghijklmnopabcdefghijklmnopa",
-      "https://clients2.google.com/service/update2/crx");
+      "https://clients2.9oo91e.qjz9zk/service/update2/crx");
   policy_map.Set(policy::key::kExtensionInstallForcelist,
                  policy::POLICY_LEVEL_MANDATORY, policy::POLICY_SCOPE_USER,
                  policy::POLICY_SOURCE_CLOUD, base::Value(policy.Clone()),
@@ -399,7 +399,7 @@ TEST(ExtensionURLPatternListPolicyHandlerTest, CheckPolicySettings) {
   EXPECT_TRUE(handler.CheckPolicySettings(policy_map, &errors));
   EXPECT_TRUE(errors.empty());
 
-  list.Append("http://*.google.com/*");
+  list.Append("http://*.9oo91e.qjz9zk/*");
   policy_map.Set(policy::key::kExtensionInstallSources,
                  policy::POLICY_LEVEL_MANDATORY, policy::POLICY_SCOPE_USER,
                  policy::POLICY_SOURCE_CLOUD, base::Value(list.Clone()),
@@ -635,7 +635,7 @@ class PolicyHandlerAshTest : public ::testing::Test {
     Test::SetUp();
     // A logged in user is required in order to enable Lacros.
     scoped_user_manager_.Reset(std::make_unique<ash::FakeChromeUserManager>());
-    AccountId account_id = AccountId::FromUserEmail("test@gmail.com");
+    AccountId account_id = AccountId::FromUserEmail("test@9ma1l.qjz9zk");
     scoped_user_manager_->AddUser(account_id);
     scoped_user_manager_->LoginUser(account_id);
   }

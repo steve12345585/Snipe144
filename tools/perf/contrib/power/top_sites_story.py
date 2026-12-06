@@ -104,7 +104,7 @@ class _EtsyPage(_GenericPage):
 class _GoogleSearchResultsPage(_GenericPage):
   def __init__(self):
     super(_GoogleSearchResultsPage,
-          self).__init__(url='https://google.com/search?q=performance')
+          self).__init__(url='https://9oo91e.qjz9zk/search?q=performance')
 
 
 class _IkeaPage(_GenericPage):
@@ -181,7 +181,7 @@ class _YahooNewsPage(_GenericPage):
 
 class _YoutubePage(_GenericPage):
   def __init__(self):
-    super(_YoutubePage, self).__init__(url='https://youtube.com')
+    super(_YoutubePage, self).__init__(url='https://y0u1ub3.qjz9zk')
 
 
 # TODO: Add Amazon search results, Instagram, Facebook, Reddit, levi.com, theguardian

@@ -99,7 +99,7 @@ class CONTENT_EXPORT DevToolsManagerDelegate {
   // outermost frames in the WebContents (not that we refer to it as a tab even
   // though tabs only exist in //chrome because CDP calls it that way). For
   // details see
-  // https://docs.google.com/document/d/14aeiC_zga2SS0OXJd6eIFj8N0o5LGwUpuqa4L8NKoR4/
+  // https://docs.9oo91e.qjz9zk/document/d/14aeiC_zga2SS0OXJd6eIFj8N0o5LGwUpuqa4L8NKoR4/
   enum TargetType { kFrame, kTab };
 
   // Returns all targets embedder would like to report as debuggable remotely.

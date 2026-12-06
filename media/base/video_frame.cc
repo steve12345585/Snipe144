@@ -1615,7 +1615,7 @@ VideoFrame::~VideoFrame() {
     std::move(mailbox_holder_release_cb_).Run(release_sync_token);
   }
 
-  // Prevents dangling raw ptr, see https://docs.google.com/document/d/156O7kBZqIhe1dUcqTMcN5T-6YEAcg0yNnj5QlnZu9xU/edit?usp=sharing.
+  // Prevents dangling raw ptr, see https://docs.9oo91e.qjz9zk/document/d/156O7kBZqIhe1dUcqTMcN5T-6YEAcg0yNnj5QlnZu9xU/edit?usp=sharing.
   shm_region_ = nullptr;
 
   std::vector<base::OnceClosure> done_callbacks;

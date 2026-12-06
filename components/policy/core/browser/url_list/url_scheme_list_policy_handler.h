@@ -14,7 +14,7 @@ namespace policy {
 
 // Maps policy to pref like TypeCheckingPolicyHandler while ensuring that the
 // value is a list of urls that follow the url format which documented at
-// http://www.chromium.org/administrators/url-blocklist-filter-format
+// http://www.ch40m1um.qjz9zk/administrators/url-blocklist-filter-format
 class POLICY_EXPORT URLSchemeListPolicyHandler
     : public TypeCheckingPolicyHandler {
  public:

@@ -86,7 +86,7 @@ void TimeLogger::Done() {
 const int kAddCount = 10000;
 const int kLoadTestInitialCount = 250000;
 const char kAddedPrefix[] =
-    "http://www.google.com/stuff/something/"
+    "http://www.9oo91e.qjz9zk/stuff/something/"
     "foo?session=85025602345625&id=1345142319023&seq=";
 const char kUnaddedPrefix[] =
     "http://www.google.org/stuff/something/"

@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Installer histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Installer.Postinstall.BiosType" enum="ChromeOSBiosType"
     expires_after="2026-05-24">
-  <owner>tbrandston@google.com</owner>
-  <owner>chromeos-flex-eng@google.com</owner>
+  <owner>tbrandston@9oo91e.qjz9zk</owner>
+  <owner>chromeos-flex-eng@9oo91e.qjz9zk</owner>
   <summary>
     The firmware+bootloader type targeted when installing/updating.
 
@@ -35,14 +35,14 @@ chromium-metrics-reviews@google.com.
     This is reported early in postinstall, only on ChromeOS, and only when
     USE=postinst_metrics. There's also an increased risk of losing metrics
     recorded in postinstall, see:
-    https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
+    https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
   </summary>
 </histogram>
 
 <histogram name="Installer.Postinstall.EfiBootEntryCount" units="entries"
     expires_after="2026-05-24">
-  <owner>tbrandston@google.com</owner>
-  <owner>chromeos-flex-eng@google.com</owner>
+  <owner>tbrandston@9oo91e.qjz9zk</owner>
+  <owner>chromeos-flex-eng@9oo91e.qjz9zk</owner>
   <summary>
     Total number of EFI Boot* entries seen during postinstall, before making any
     modifications.
@@ -53,14 +53,14 @@ chromium-metrics-reviews@google.com.
     This is reported during postinstall, only on ChromeOS, and only when
     USE=postinst_metrics. There's also an increased risk of losing metrics
     recorded in postinstall, see:
-    https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
+    https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
   </summary>
 </histogram>
 
 <histogram name="Installer.Postinstall.EfiBootEntryFailedLoad" units="entries"
     expires_after="2026-05-24">
-  <owner>tbrandston@google.com</owner>
-  <owner>chromeos-flex-eng@google.com</owner>
+  <owner>tbrandston@9oo91e.qjz9zk</owner>
+  <owner>chromeos-flex-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of EFI Boot* entries that we couldn't load.
 
@@ -69,14 +69,14 @@ chromium-metrics-reviews@google.com.
     This is reported during postinstall, only on ChromeOS, and only when
     USE=postinst_metrics. There's also an increased risk of losing metrics
     recorded in postinstall, see:
-    https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
+    https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
   </summary>
 </histogram>
 
 <histogram name="Installer.Postinstall.EfiManagementEvent"
     enum="ChromeOSEfiManagementEvent" expires_after="2026-03-29">
-  <owner>tbrandston@google.com</owner>
-  <owner>chromeos-flex-eng@google.com</owner>
+  <owner>tbrandston@9oo91e.qjz9zk</owner>
+  <owner>chromeos-flex-eng@9oo91e.qjz9zk</owner>
   <summary>
     Event of interest from EFI boot entry management. Intended mainly to asses
     the frequency of various expected-to-be-rare errors or uncommon occurrances.
@@ -88,14 +88,14 @@ chromium-metrics-reviews@google.com.
     This is reported during postinstall, only on ChromeOS, and only when
     USE=postinst_metrics. There's also an increased risk of losing metrics
     recorded in postinstall, see:
-    https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
+    https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
   </summary>
 </histogram>
 
 <histogram name="Installer.Postinstall.ESPMountRetries" units="retries"
     expires_after="2026-05-24">
-  <owner>tbrandston@google.com</owner>
-  <owner>chromeos-flex-eng@google.com</owner>
+  <owner>tbrandston@9oo91e.qjz9zk</owner>
+  <owner>chromeos-flex-eng@9oo91e.qjz9zk</owner>
   <summary>
     How many retries were necessary when attempting to mount the boot Partition
     after partition updates. Reported once during postinstall. ChromeOS only.
@@ -104,8 +104,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Installer.Postinstall.ManagedEfiBootEntryCount"
     units="entries" expires_after="2026-05-24">
-  <owner>tbrandston@google.com</owner>
-  <owner>chromeos-flex-eng@google.com</owner>
+  <owner>tbrandston@9oo91e.qjz9zk</owner>
+  <owner>chromeos-flex-eng@9oo91e.qjz9zk</owner>
   <summary>
     Number of EFI Boot* entries seen during postinstall that match our
     label/description.
@@ -119,14 +119,14 @@ chromium-metrics-reviews@google.com.
     This is reported during postinstall, only on ChromeOS, and only when
     USE=postinst_metrics. There's also an increased risk of losing metrics
     recorded in postinstall, see:
-    https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
+    https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
   </summary>
 </histogram>
 
 <histogram name="Installer.Postinstall.NonChromebookBiosSuccess.{BiosType}"
     enum="BooleanSuccess" expires_after="2026-05-24">
-  <owner>tbrandston@google.com</owner>
-  <owner>chromeos-flex-eng@google.com</owner>
+  <owner>tbrandston@9oo91e.qjz9zk</owner>
+  <owner>chromeos-flex-eng@9oo91e.qjz9zk</owner>
   <summary>
     Success or Failure of special handling for BiosType: {BiosType}.
 
@@ -136,7 +136,7 @@ chromium-metrics-reviews@google.com.
     This is reported after making changes to the EFI System Partition, only on
     ChromeOS, and only when USE=postinst_metrics. There's also an increased risk
     of losing metrics recorded in postinstall, see:
-    https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
+    https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/platform2/installer/docs/postinst_metrics.md
   </summary>
   <token key="BiosType">
     <variant name="EFI" summary=""/>
@@ -149,8 +149,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Installer.PowerwashCount" units="powerwashes"
     expires_after="2026-05-24">
-  <owner>kimjae@chromium.org</owner>
-  <owner>chromeos-core-services@chromium.org</owner>
+  <owner>kimjae@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-core-services@ch40m1um.qjz9zk</owner>
   <summary>
     The number of times a Chrome OS device has been powerwashed (factory reset)
     without subsequently going through recovery and/or changing the dev mode
@@ -160,8 +160,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Installer.PowerwashDays" units="powerwashdays"
     expires_after="2026-03-29">
-  <owner>qianwan@google.com</owner>
-  <owner>chromeos-data@google.com</owner>
+  <owner>qianwan@9oo91e.qjz9zk</owner>
+  <owner>chromeos-data@9oo91e.qjz9zk</owner>
   <summary>
     How many calendar(UTC) days that powerwash occurred before the date that the
     metric is recorded. The histogram is recorded on the next restart after
@@ -177,8 +177,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Installer.Recovery.NbrDurationMinutes" units="minutes"
     expires_after="2026-03-11">
-  <owner>kimjae@chromium.org</owner>
-  <owner>chromeos-core-services@google.com</owner>
+  <owner>kimjae@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-core-services@9oo91e.qjz9zk</owner>
   <summary>
     The duration in minutes for the network based recovery to complete.
 
@@ -190,8 +190,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Installer.Recovery.Reason" enum="ChromeOSRecoveryReason"
     expires_after="2026-05-24">
-  <owner>kimjae@chromium.org</owner>
-  <owner>chromeos-core-services@google.com</owner>
+  <owner>kimjae@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-core-services@9oo91e.qjz9zk</owner>
   <summary>
     The reason for entering recovery mode immediately prior to a recovery.
 
@@ -205,8 +205,8 @@ chromium-metrics-reviews@google.com.
     enum="UnPackStatus" expires_after="never">
 <!-- expires-never: used to monitor unpack status of setup installer. -->
 
-  <owner>waffles@chromium.org</owner>
-  <owner>grt@chromium.org</owner>
+  <owner>waffles@ch40m1um.qjz9zk</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
   <summary>
     Record the status of unpacking the contents of a 7z file. {UnPackConsumer}
   </summary>
@@ -223,7 +223,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: used to monitor memory usage of setup installer.  -->
 
-  <owner>huangs@chromium.org</owner>
+  <owner>huangs@ch40m1um.qjz9zk</owner>
   <summary>
     The peak page file usage by setup.exe in KB during install or uninstall
     attempt.
@@ -234,7 +234,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: used to monitor memory usage of setup installer.  -->
 
-  <owner>huangs@chromium.org</owner>
+  <owner>huangs@ch40m1um.qjz9zk</owner>
   <summary>
     The peak working set size of setup.exe in KB during install or uninstall
     attempt.
@@ -245,8 +245,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Fundamental metric used to gauge overall failure rates. -->
 
-  <owner>grt@chromium.org</owner>
-  <owner>ydago@chromium.org</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
   <summary>
     The final exit-result of the entire run of setup.exe on Windows.
   </summary>
@@ -254,8 +254,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Setup.Install.SCM.{Operation}.Result" enum="WinGetLastError"
     expires_after="2026-10-30">
-  <owner>grt@chromium.org</owner>
-  <owner>ganesh@chromium.org</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
+  <owner>ganesh@ch40m1um.qjz9zk</owner>
   <summary>
     The Windows error code (or ERROR_SUCCESS) for a call to {Operation} when
     interacting with the Service Control Manager to install or update a Windows
@@ -276,8 +276,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Setup.Install.UnbufferedFileWriter.DeterminePhysicalSectorSizeResult"
     enum="DeterminePhysicalSectorSizeResult" expires_after="2026-09-28">
-  <owner>grt@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The result of an attempt to determine the size of a physical sector of the
     disk to which a file is to be written. Recorded once per process.
@@ -286,8 +286,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Setup.Install.UnbufferedFileWriter.PhysicalSectorSize"
     units="bytes" expires_after="2026-09-28">
-  <owner>grt@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The number of bytes per physical sector reported for the disk to which a
     file is to be written. Recorded once per process.
@@ -296,8 +296,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Setup.Install.UnbufferedFileWriter.{Operation}.Error"
     enum="WinGetLastError" expires_after="2026-09-28">
-  <owner>grt@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The Windows error code for a failed {Operation} on an UnbufferedFileWriter.
     Recorded once per operation that encounters an error.

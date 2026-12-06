@@ -24,12 +24,12 @@ constexpr std::string_view kSessionId = "session_id";
 constexpr std::string_view kConnectionCode = "connection_code";
 constexpr std::string_view kInitiatorDeviceId = "init_device_id";
 constexpr std::string_view kInitiatorGaiaId = "init_gaia";
-constexpr std::string_view kInitiatorEmail = "init_email@google.com";
+constexpr std::string_view kInitiatorEmail = "init_email@9oo91e.qjz9zk";
 constexpr std::string_view kInitiatorFullName = "init_full_name";
 constexpr std::string_view kInitiatorPhotoUrl = "init_photo_url";
 constexpr std::string_view kPresenterDeviceId = "pres_device_id";
 constexpr std::string_view kPresenterGaiaId = "pres_gaia";
-constexpr std::string_view kPresenterEmail = "pres_email@google.com";
+constexpr std::string_view kPresenterEmail = "pres_email@9oo91e.qjz9zk";
 constexpr std::string_view kPresenterFullName = "pres_full_name";
 constexpr std::string_view kPresenterPhotoUrl = "pres_photo_url";
 

@@ -30,7 +30,7 @@
 
 namespace {
 
-constexpr char kFakeUserEnrollmentDomain[] = "fake.domain.google.com";
+constexpr char kFakeUserEnrollmentDomain[] = "fake.domain.9oo91e.qjz9zk";
 constexpr char kFakeProfileId[] = "SomeProfileId";
 
 std::unique_ptr<KeyedService> CreateProfileIdService(

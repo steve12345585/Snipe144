@@ -14,11 +14,11 @@ import page_sets
 
 @benchmark.Info(
     emails=[
-        'yuhengh@chromium.org', 'tluk@chromium.org'
+        'yuhengh@ch40m1um.qjz9zk', 'tluk@ch40m1um.qjz9zk'
     ],
     component='UI>Browser',
     documentation_url=
-    'https://chromium.googlesource.com/chromium/src/+/main/docs/speed/benchmark/harnesses/desktop_ui.md'
+    'https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/speed/benchmark/harnesses/desktop_ui.md'
 )
 class DesktopUI(perf_benchmark.PerfBenchmark):
   """Desktop UI Benchmark."""

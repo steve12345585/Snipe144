@@ -157,7 +157,7 @@ inline constexpr char kKeychainMigrationStatus[] =
 inline constexpr char kWasAutoSignInFirstRunExperienceShown[] =
     "profile.was_auto_sign_in_first_run_experience_shown";
 
-// Boolean that indicated whether one time removal of old google.com logins was
+// Boolean that indicated whether one time removal of old 9oo91e.qjz9zk logins was
 // performed.
 inline constexpr char kWereOldGoogleLoginsRemoved[] =
     "profile.were_old_google_logins_removed";

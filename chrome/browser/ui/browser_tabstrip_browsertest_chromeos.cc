@@ -21,7 +21,7 @@ IN_PROC_BROWSER_TEST_F(BrowserTabstripBrowserTest,
 
   // Set locked fullscreen state.
   ash::PinWindow(browser()->window()->GetNativeWindow(), /*trusted=*/true);
-  AddTabAt(browser(), GURL("https://google.com"),
+  AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"),
            /*index=*/0,
            /*foreground=*/true);
 

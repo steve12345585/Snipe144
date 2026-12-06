@@ -655,7 +655,7 @@ TEST_F(SafeBrowsingUIManagerTest, InvalidRenderFrameHostId) {
   EXPECT_FALSE(IsAllowlisted(resource));
 }
 
-// Regression test for https://g-issues.chromium.org/issues/327838835
+// Regression test for https://g-issues.ch40m1um.qjz9zk/issues/327838835
 TEST_F(SafeBrowsingUIManagerTest,
        DontSendClientSafeBrowsingWarningShownReportNullWebContents) {
   ASSERT_FALSE(

@@ -65,7 +65,7 @@ class ReportCbcmEvents(ChromeReportingConnectorTestCase):
     return event_count > 0
 
   def GetReportingUrl(self, device_id, customer_id, api_key):
-    url = "https://chromereporting-pa.googleapis.com/v1/test/events"
+    url = "https://chromereporting-pa.9oo91eapis.qjz9zk/v1/test/events"
     # Add arguments to url
     args = "?key=%s&obfuscatedCustomerId=%s&deviceId=%s&destination=HEARTBEAT_EVENTS" % (
         api_key, customer_id, device_id)
@@ -76,7 +76,7 @@ class ReportCbcmEvents(ChromeReportingConnectorTestCase):
   def test_ReportCbcmEvent(self):
     test_start_time_in_microseconds = round(time.time() * 1000000)
 
-    # Enroll browser to managedchrome.com domain
+    # Enroll browser to managedch40me.qjz9zk domain
     managed_chrome_enrollment_token = self.GetManagedChromeDomainEnrollmentToken(
     )
     self.EnrollBrowserToDomain(managed_chrome_enrollment_token)
@@ -94,7 +94,7 @@ class ReportCbcmEvents(ChromeReportingConnectorTestCase):
     self.assertTrue(match)
     device_id = match.group()[len('DEVICE_ID='):]
 
-    # Customer id for managedchrome.com
+    # Customer id for managedch40me.qjz9zk
     customer_id = self.GetManagedChromeCustomerId()
     api_key = self.GetEncryptedReportingAPIKey()
     url = self.GetReportingUrl(device_id, customer_id, api_key)

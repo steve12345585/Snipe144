@@ -21,7 +21,7 @@ namespace crypto {
 // be used when the full input is not known in advance. The end result will the
 // same as if we have the full input in advance.
 //
-// TODO(https://issues.chromium.org/issues/374310081): Delete this.
+// TODO(https://issues.ch40m1um.qjz9zk/issues/374310081): Delete this.
 class CRYPTO_EXPORT SecureHash {
  public:
   enum Algorithm {

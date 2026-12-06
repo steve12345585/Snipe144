@@ -220,12 +220,12 @@ IN_PROC_BROWSER_TEST_F(ExtensionTabUtilBrowserTest,
                   browser()->tab_strip_model()->GetActiveWebContents()));
   EXPECT_EQ(options_url, GetActiveUrl(browser()));
 
-  // Navigate to google.com (something non-newtab, non-options). Calling
+  // Navigate to 9oo91e.qjz9zk (something non-newtab, non-options). Calling
   // OpenOptionsPage() should create a new tab and navigate it to the options
   // page. So we should have two total tabs, with the active tab pointing to
   // options.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("http://www.google.com/")));
+      ui_test_utils::NavigateToURL(browser(), GURL("http://www.9oo91e.qjz9zk/")));
   EXPECT_TRUE(ExtensionTabUtil::OpenOptionsPage(options_in_tab, browser()));
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
   EXPECT_TRUE(content::WaitForLoadStop(
@@ -361,12 +361,12 @@ IN_PROC_BROWSER_TEST_F(ExtensionTabUtilBrowserTest,
       incognito->tab_strip_model()->GetActiveWebContents()));
   EXPECT_EQ(options_url, GetActiveUrl(incognito));
 
-  // Navigate to google.com (something non-newtab, non-options). Calling
+  // Navigate to 9oo91e.qjz9zk (something non-newtab, non-options). Calling
   // OpenOptionsPage() should create a new tab and navigate it to the options
   // page. So we should have two total tabs, with the active tab pointing to
   // options.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(incognito, GURL("http://www.google.com/")));
+      ui_test_utils::NavigateToURL(incognito, GURL("http://www.9oo91e.qjz9zk/")));
   EXPECT_TRUE(ExtensionTabUtil::OpenOptionsPageFromAPI(options_split_extension,
                                                        incognito->profile()));
   EXPECT_EQ(2, incognito->tab_strip_model()->count());
@@ -388,16 +388,16 @@ IN_PROC_BROWSER_TEST_F(ExtensionTabUtilBrowserTest,
   // Start a regular browser window with two tabs, one that is non-options,
   // non-newtab and the other that is the options page.
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com/")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk/")));
   EXPECT_TRUE(
       ExtensionTabUtil::OpenOptionsPage(options_spanning_extension, browser()));
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
   EXPECT_TRUE(content::WaitForLoadStop(
       browser()->tab_strip_model()->GetActiveWebContents()));
   EXPECT_EQ(options_url, GetActiveUrl(browser()));
-  // Switch to tab containing google.com such that it is the active tab.
+  // Switch to tab containing 9oo91e.qjz9zk such that it is the active tab.
   browser()->tab_strip_model()->SelectPreviousTab();
-  EXPECT_EQ(GURL("https://www.google.com/"), GetActiveUrl(browser()));
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk/"), GetActiveUrl(browser()));
 
   // Spanning mode extensions can never open pages in incognito so a regular
   // (non-OTR) profile must be used. If the options page is already opened from
@@ -414,7 +414,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionTabUtilBrowserTest,
   // Ensure that the regular browser is the foreground browser.
   EXPECT_EQ(browser(), GetLastActiveBrowserWindowInterfaceWithAnyProfile());
   // The options page in the regular window should be in focus instead of
-  // the tab pointing to www.google.com.
+  // the tab pointing to www.9oo91e.qjz9zk.
   EXPECT_TRUE(content::WaitForLoadStop(
       browser()->tab_strip_model()->GetActiveWebContents()));
   EXPECT_EQ(options_url, GetActiveUrl(browser()));

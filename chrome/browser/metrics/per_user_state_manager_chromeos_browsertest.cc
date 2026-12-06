@@ -57,9 +57,9 @@ using ::testing::Ne;
 
 // Create fake test users in order to test different owner and secondary user
 // consent flows.
-constexpr char kTestUser1[] = "test-user1@gmail.com";
+constexpr char kTestUser1[] = "test-user1@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kTestUser1GaiaId("1111111111");
-constexpr char kTestUser2[] = "test-user2@gmail.com";
+constexpr char kTestUser2[] = "test-user2@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kTestUser2GaiaId("2222222222");
 
 }  // namespace

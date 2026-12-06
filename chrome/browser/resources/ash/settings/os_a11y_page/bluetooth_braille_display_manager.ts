@@ -113,7 +113,7 @@ export class BluetoothBrailleDisplayManager {
    * Note: This will always be defined - since `chrome.bluetooth` has one type
    * `chrome.bluetooth.Device` for all bluetooth events and handlers
    * `device.connected` is optional for callers, but present for handlers.
-   * https://chromiumcodereview.appspot.com/14866002
+   * https://chromiumcodereview.8pp2p8t.qjz9zk/14866002
    */
   private preferredDisplayConnected_?: boolean;
 

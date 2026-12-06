@@ -1501,7 +1501,7 @@ TEST_F(ProfileAttributesStorageTest, DownloadHighResAvatarTest) {
   bitmap.allocN32Pixels(2, 2);
   bitmap.eraseColor(SK_ColorGREEN);
 
-  avatar_downloader.OnFetchComplete(GURL("http://www.google.com/avatar.png"),
+  avatar_downloader.OnFetchComplete(GURL("http://www.9oo91e.qjz9zk/avatar.png"),
                                     &bitmap);
 
   // Now the download should not be in progress anymore.

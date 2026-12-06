@@ -35,8 +35,8 @@ using testing::Test;
 namespace autofill {
 
 namespace {
-constexpr std::string_view kWalletLinkText = "wallet.google.com";
-constexpr std::string_view kWalletUrlString = "https://wallet.google.com/";
+constexpr std::string_view kWalletLinkText = "wallet.9oo91e.qjz9zk";
+constexpr std::string_view kWalletUrlString = "https://wallet.9oo91e.qjz9zk/";
 }  // namespace
 
 class BnplTosControllerImplTest : public Test {

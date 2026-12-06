@@ -608,6 +608,34 @@ void ComponentLoader::AddDefaultComponentExtensionsWithBackgroundPages(
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING) && !BUILDFLAG(IS_CHROMEOS)
   AddNetworkSpeechSynthesisExtension();
 #endif  // BUILDFLAG(GOOGLE_CHROME_BRANDING) && !BUILDFLAG(IS_CHROMEOS)
+
+  // SnipeBrowser Wave 3: bundled uBlock Origin + Ruffle under DIR_RESOURCES.
+  if (!skip_session_components) {
+    base::FilePath resources_dir;
+    if (base::PathService::Get(chrome::DIR_RESOURCES, &resources_dir)) {
+      std::string error;
+      base::FilePath ubo_root =
+          resources_dir.Append(FILE_PATH_LITERAL("ublock-origin"));
+      std::optional<base::Value::Dict> ubo_manifest(
+          file_util::LoadManifest(ubo_root, &error));
+      if (ubo_manifest) {
+        Add(std::move(*ubo_manifest), ubo_root);
+      } else if (!error.empty()) {
+        LOG(ERROR) << "Snipe uBlock Origin: " << error;
+      }
+
+      error.clear();
+      base::FilePath ruffle_root =
+          resources_dir.Append(FILE_PATH_LITERAL("ruffle"));
+      std::optional<base::Value::Dict> ruffle_manifest(
+          file_util::LoadManifest(ruffle_root, &error));
+      if (ruffle_manifest) {
+        Add(std::move(*ruffle_manifest), ruffle_root);
+      } else if (!error.empty()) {
+        LOG(ERROR) << "Snipe Ruffle: " << error;
+      }
+    }
+  }
 }
 
 void ComponentLoader::

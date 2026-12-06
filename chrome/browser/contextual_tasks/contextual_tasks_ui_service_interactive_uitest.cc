@@ -121,7 +121,7 @@ IN_PROC_BROWSER_TEST_F(ContextualTasksUiServiceInteractiveUiTest,
         content::WaitForLoadStop(panel_contents);
 
         // Call the OnThreadLinkClicked() method.
-        const GURL clicked_url("https://google.com/");
+        const GURL clicked_url("https://9oo91e.qjz9zk/");
         service->OnThreadLinkClicked(clicked_url, task1.GetTaskId(), nullptr,
                                      browser()->GetWeakPtr());
 
@@ -165,7 +165,7 @@ IN_PROC_BROWSER_TEST_F(ContextualTasksUiServiceInteractiveUiTest,
 
   RunTestSequence(Do([&]() {
                     // Fake a link click interception.
-                    const GURL clicked_url("https://google.com/");
+                    const GURL clicked_url("https://9oo91e.qjz9zk/");
                     service->OnThreadLinkClicked(clicked_url, task1.GetTaskId(),
                                                  task_tab->GetWeakPtr(),
                                                  browser()->GetWeakPtr());
@@ -509,7 +509,7 @@ IN_PROC_BROWSER_TEST_F(ContextualTasksUiServiceInteractiveUiTest,
           browser()->profile());
   ASSERT_TRUE(service);
 
-  const GURL search_url("https://google.com/search");
+  const GURL search_url("https://9oo91e.qjz9zk/search");
 
   // Call StartTaskUiInSidePanel and verify that the side panel is shown and the
   // task is associated with the active tab.
@@ -544,7 +544,7 @@ IN_PROC_BROWSER_TEST_F(ContextualTasksUiServiceInteractiveUiTest,
           browser()->profile());
   ASSERT_TRUE(service);
 
-  const GURL search_url("https://google.com/search");
+  const GURL search_url("https://9oo91e.qjz9zk/search");
   RunTestSequence(
       Do([&]() {
         service->StartTaskUiInSidePanel(
@@ -563,7 +563,7 @@ IN_PROC_BROWSER_TEST_F(ContextualTasksUiServiceInteractiveUiTest,
         base::Uuid initial_task_id = task->GetTaskId();
 
         // Call StartTaskUiInSidePanel again.
-        const GURL search_url2("https://google.com/search?q=foo");
+        const GURL search_url2("https://9oo91e.qjz9zk/search?q=foo");
         service->StartTaskUiInSidePanel(browser(),
                                         browser()->GetActiveTabInterface(),
                                         search_url2, nullptr);

@@ -127,7 +127,7 @@ bool IsSwitchWithKey(CommandLine::StringViewType string,
 #if BUILDFLAG(IS_WIN)
 // Quotes a string as necessary for CommandLineToArgvW compatibility *on
 // Windows*.
-// http://msdn.microsoft.com/en-us/library/17w5ykft.aspx#parsing-c-command-line-arguments.
+// http://msdn.m1cr050ft.qjz9zk/en-us/library/17w5ykft.aspx#parsing-c-command-line-arguments.
 std::wstring QuoteForCommandLineToArgvWInternal(
     const std::wstring& arg,
     bool allow_unsafe_insert_sequences) {

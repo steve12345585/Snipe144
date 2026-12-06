@@ -10,7 +10,7 @@ namespace printing {
 
 TEST(WinHelperTest, GetDriverVersionString) {
   // A sample driver version, as represented by DRIVER_INFO_6.dwlDriverVersion.
-  // https://learn.microsoft.com/en-us/windows/win32/printdocs/driver-info-6
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/printdocs/driver-info-6
   constexpr DWORDLONG kDriverVersion = 0x1234567813572468;
 
   // Breaking the version number into 16 bit chunks:

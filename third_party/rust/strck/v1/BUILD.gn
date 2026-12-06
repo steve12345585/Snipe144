@@ -26,7 +26,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2021"
-  cargo_pkg_authors = "Quinn Okabayashi <quinnokabayashi@gmail.com>"
+  cargo_pkg_authors = "Quinn Okabayashi <quinnokabayashi@9ma1l.qjz9zk>"
   cargo_pkg_name = "strck"
   cargo_pkg_description = "Checked owned and borrowed strings"
   cargo_pkg_repository = "https://github.com/QnnOkabayashi/strck"

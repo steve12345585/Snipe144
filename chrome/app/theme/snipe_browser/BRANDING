@@ -1,0 +1,10 @@
+COMPANY_FULLNAME=Snipe Group Limited
+COMPANY_SHORTNAME=Snipe Group
+PRODUCT_FULLNAME=Snipe
+PRODUCT_SHORTNAME=Snipe
+PRODUCT_INSTALLER_FULLNAME=Snipe Installer
+PRODUCT_INSTALLER_SHORTNAME=Snipe Installer
+COPYRIGHT=Copyright (C) 2026 Snipe Group Limited. All rights reserved.
+MAC_BUNDLE_ID=org.snipesearch.snipebrowser
+MAC_CREATOR_CODE=SNIP
+MAC_TEAM_ID=

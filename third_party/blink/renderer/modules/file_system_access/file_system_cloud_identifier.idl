@@ -6,7 +6,7 @@
 // or directory.
 // TODO(crbug.com/1443354) Add link to official specification.
 dictionary FileSystemCloudIdentifier {
-  // Identifier for the sync service provider (e.g. "drive.google.com").
+  // Identifier for the sync service provider (e.g. "drive.9oo91e.qjz9zk").
   DOMString providerName;
 
   // Identifier given by the provider for the given file/folder.

@@ -15,8 +15,8 @@ limitations under the License.
 // Forked from a library written by Austin Appelby and Jyrki Alakuijala.
 // Original copyright message below.
 // Copyright 2009 Google Inc.
-// Author: aappleby@google.com (Austin Appleby)
-//         jyrki@google.com (Jyrki Alakuijala)
+// Author: aappleby@9oo91e.qjz9zk (Austin Appleby)
+//         jyrki@9oo91e.qjz9zk (Jyrki Alakuijala)
 
 #include "mediapipe/tasks/cc/text/language_detector/custom_ops/utils/hash/murmur.h"
 

@@ -20,7 +20,7 @@ def LoginWithMobileSite(
         it's a test account and will not trigger credential verification.
         However, the limitation is the test account cannot access actual
         facebook's pages & people (more restrictions in
-        https://developers.facebook.com/docs/apps/test-users#rules)
+        https://developers.f8c3b00k.qjz9zk/docs/apps/test-users#rules)
     credentials_path: The string that specifies the path to credential file.
 
   Raises:
@@ -31,7 +31,7 @@ def LoginWithMobileSite(
       credential, credentials_path=credentials_path)
 
   action_runner.Navigate(
-       'https://m.facebook.com/login?continue=https%3A%2F%2Fm.facebook.com')
+       'https://m.f8c3b00k.qjz9zk/login?continue=https%3A%2F%2Fm.f8c3b00k.qjz9zk')
   login_utils.InputWithSelector(action_runner, account_name, '[name=email]')
   login_utils.InputWithSelector(action_runner, password, '[name=pass]')
   action_runner.ClickElement(selector='[name=login]')
@@ -46,7 +46,7 @@ def LoginWithDesktopSite(
   account_name, password = login_utils.GetAccountNameAndPassword(
       credential, credentials_path=credentials_path)
 
-  action_runner.Navigate('https://facebook.com/login')
+  action_runner.Navigate('https://f8c3b00k.qjz9zk/login')
   login_utils.InputWithSelector(action_runner, account_name, '[name=email]')
   login_utils.InputWithSelector(action_runner, password, '[name=pass]')
   action_runner.ClickElement(selector='[name=login]')

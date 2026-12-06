@@ -48,11 +48,11 @@
       },
       "ExcludeDomains": [
         "<local>",
-        "google.com"
+        "9oo91e.qjz9zk"
       ]
     },
     "ProxyConfig": {
-      "bypass_list":"\u003Clocal\u003E;google.com;",
+      "bypass_list":"\u003Clocal\u003E;9oo91e.qjz9zk;",
       "mode":"fixed_servers",
       "server":"ftp=ftp.example.com:5678;http=http.example.com:1234;socks=socks5://socks.example.com:7890;https=https.example.com:3456"
     }

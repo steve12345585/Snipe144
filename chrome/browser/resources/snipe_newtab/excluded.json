@@ -1,0 +1,19 @@
+{
+  "note": "Third-party profile / partner links — not shown on the new-tab grid (domain lacks snipe or ttwrite).",
+  "links": [
+    { "label": "Facebook", "url": "https://www.facebook.com/snipesearch" },
+    { "label": "X (Twitter)", "url": "https://x.com/snipesearch_uk" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/company/snipesearch/" },
+    { "label": "VK", "url": "https://vk.com/snipesearch_uk" },
+    { "label": "Bluesky", "url": "https://bsky.app/profile/snipesearch.bsky.social" },
+    { "label": "Friendica", "url": "https://friendica.world/profile/snipesearch" },
+    { "label": "Focus Social", "url": "https://focus.xyz/snipesearch" },
+    { "label": "Diamond Social", "url": "https://diamondapp.com/u/snipesearch" },
+    { "label": "Spacehey", "url": "https://spacehey.com/snipesearch" },
+    { "label": "Adclicks Guides", "url": "https://adclicks.thereview.website/" },
+    { "label": "Adclicks Book (Amazon)", "url": "https://amzn.to/4peDF0o" },
+    { "label": "Social Media Course (Udemy)", "url": "https://www.udemy.com/course/social-media-marketing-essentials/" },
+    { "label": "Snipecoin CC2 (Deso)", "url": "https://openfund.com/trade/snipesearch" },
+    { "label": "FreeCoin.zone", "url": "https://freecoin.zone/" }
+  ]
+}

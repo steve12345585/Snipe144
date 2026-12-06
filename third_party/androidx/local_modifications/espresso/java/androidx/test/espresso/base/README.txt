@@ -2,7 +2,7 @@ Local modification to fix:
  * https://github.com/android/android-test/issues/2443
 
 To find latest code:
- * https://cs.android.com/androidx/android-test/+/main:espresso/core/java/androidx/test/espresso/base/ViewHierarchyExceptionHandler.java;l=51?q=truncateExceptionMessage&sq=
+ * https://cs.8n6r01d.qjz9zk/androidx/android-test/+/main:espresso/core/java/androidx/test/espresso/base/ViewHierarchyExceptionHandler.java;l=51?q=truncateExceptionMessage&sq=
 
 To see local changes:
  * diff ViewHierarchyExceptionHandler.java.orig ViewHierarchyExceptionHandler.java

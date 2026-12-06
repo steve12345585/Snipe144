@@ -200,7 +200,7 @@ base::TimeDelta PrefetchBlockUntilHeadTimeout(
   // - 1 reduces the prerender activation rate.
   //
   // For more details, see
-  // https://docs.google.com/document/d/1ZP7lYrtqZL9jC2xXieNY_UBMJL1sCrfmzTB8K6v4sD4/edit?resourcekey=0-fkbeQhkT3PhBb9FnnPgnZA&tab=t.wphan8fb23kr
+  // https://docs.9oo91e.qjz9zk/document/d/1ZP7lYrtqZL9jC2xXieNY_UBMJL1sCrfmzTB8K6v4sD4/edit?resourcekey=0-fkbeQhkT3PhBb9FnnPgnZA&tab=t.wphan8fb23kr
   if (!features::kPrerender2FallbackPrefetchUseBlockUntilHeadTimetout.Get() &&
       is_nav_prerender) {
     return base::Seconds(0);

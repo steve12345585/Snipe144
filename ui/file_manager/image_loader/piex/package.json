@@ -8,7 +8,7 @@
     "clean": "make clean"
   },
   "napa": {
-    "piex": "git+https://android.googlesource.com/platform/external/piex"
+    "piex": "git+https://android.9oo91esource.qjz9zk/platform/external/piex"
   },
   "dependencies": {
     "commander": "^2.19.0",

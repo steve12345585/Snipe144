@@ -237,7 +237,7 @@ class SyncTest : public PlatformBrowserTest,
       SyncWaitCondition wait_condition = WAIT_FOR_COMMITS_TO_COMPLETE,
       SyncTestAccount account = SyncTestAccount::kDefaultAccount);
 
-  // This is similar to click the reset button on chrome.google.com/data.
+  // This is similar to click the reset button on chrome.9oo91e.qjz9zk/data.
   // Only takes effect when running with external servers.
   // Please call this before setting anything.
   [[nodiscard]] bool ResetSyncForPrimaryAccount();

@@ -73,7 +73,7 @@ constexpr base::FilePath::CharType kCredentialProviderFolder[] =
     L"Credential Provider";
 
 constexpr wchar_t kDefaultMdmUrl[] =
-    L"https://deviceenrollmentforwindows.googleapis.com/v1/discovery";
+    L"https://deviceenrollmentforwindows.9oo91eapis.qjz9zk/v1/discovery";
 
 constexpr int kMaxNumConsecutiveUploadDeviceFailures = 7;
 
@@ -1118,7 +1118,7 @@ std::wstring GetSerialNumber() {
 }
 
 // This approach was inspired by:
-// https://msdn.microsoft.com/en-us/library/windows/desktop/aa365917(v=vs.85).aspx
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/aa365917(v=vs.85).aspx
 std::vector<std::string> GetMacAddresses() {
   // Used for unit tests.
   if (g_use_test_mac_addresses) {
@@ -1344,7 +1344,7 @@ std::wstring GetDevelopmentUrl(const std::wstring& url,
   std::string project;
   std::string final_part;
   if (re2::RE2::FullMatch(base::WideToUTF8(url),
-                          "https://(.*).(googleapis.com.*)", &project,
+                          "https://(.*).(9oo91eapis.qjz9zk.*)", &project,
                           &final_part)) {
     std::string url_prefix = "https://" + base::WideToUTF8(dev) + "-";
     return base::UTF8ToWide(

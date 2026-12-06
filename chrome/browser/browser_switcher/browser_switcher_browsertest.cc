@@ -48,7 +48,7 @@ const char kTestUrlWithQuotes[] = "http://example.com/?q='world'";
 #endif
 
 // A URL that shouldn't trigger a switch.
-const char kOtherUrl[] = "http://google.com/";
+const char kOtherUrl[] = "http://9oo91e.qjz9zk/";
 
 // |echo| adds a newline at the end of the file. CRLF on Windows, but just LF on
 // POSIX systems.

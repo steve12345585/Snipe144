@@ -70,7 +70,7 @@ class BookmarkUIOperationsHelperTest : public testing::Test {
         base::Value::List().Append(
             base::Value::Dict()
                 .Set("name", "Google")
-                .Set("url", GURL("http://google.com/").spec())));
+                .Set("url", GURL("http://9oo91e.qjz9zk/").spec())));
     CHECK(managed_bookmark_service());
 
     model_ = BookmarkModelFactory::GetForBrowserContext(profile_.get());
@@ -213,7 +213,7 @@ TYPED_TEST(BookmarkUIOperationsHelperTest, DropBookmarksFromAnotherProfile) {
 #if !BUILDFLAG(IS_MAC)
 TYPED_TEST(BookmarkUIOperationsHelperTest, PasteBookmarkFromURL) {
   BookmarkModel* model = this->model();
-  const std::u16string url_text = u"http://www.google.com/";
+  const std::u16string url_text = u"http://www.9oo91e.qjz9zk/";
   const BookmarkNode* new_folder =
       model->AddFolder(model->bookmark_bar_node(), 0, u"New_Folder");
   // Write blank text to clipboard.
@@ -247,7 +247,7 @@ TYPED_TEST(BookmarkUIOperationsHelperTest, PasteBookmarkFromURL) {
 // Test for updating title such that url and title pair are unique among the
 // children of parent.
 TYPED_TEST(BookmarkUIOperationsHelperTest, MakeTitleUnique) {
-  const std::u16string url_text = u"http://www.google.com/";
+  const std::u16string url_text = u"http://www.9oo91e.qjz9zk/";
   const std::u16string title_text = u"foobar";
   BookmarkModel* model = this->model();
   const BookmarkNode* bookmark_bar_node = model->bookmark_bar_node();
@@ -284,7 +284,7 @@ TYPED_TEST(BookmarkUIOperationsHelperTest, MakeTitleUnique) {
 TYPED_TEST(BookmarkUIOperationsHelperTest, CopyPasteMetaInfo) {
   BookmarkModel* model = this->model();
   const BookmarkNode* node = model->AddURL(model->other_node(), 0, u"foo bar",
-                                           GURL("http://www.google.com"));
+                                           GURL("http://www.9oo91e.qjz9zk"));
   model->SetNodeMetaInfo(node, "somekey", "somevalue");
   model->SetNodeMetaInfo(node, "someotherkey", "someothervalue");
 
@@ -320,7 +320,7 @@ TYPED_TEST(BookmarkUIOperationsHelperTest, CopyPasteMetaInfo) {
 TYPED_TEST(BookmarkUIOperationsHelperTest, CopyPaste) {
   BookmarkModel* model = this->model();
   const BookmarkNode* node = model->AddURL(model->other_node(), 0, u"foo bar ",
-                                           GURL("http://www.google.com"));
+                                           GURL("http://www.9oo91e.qjz9zk"));
 
   // Copy a node to the clipboard.
   std::vector<raw_ptr<const BookmarkNode, VectorExperimental>> nodes{node};
@@ -350,9 +350,9 @@ TYPED_TEST(BookmarkUIOperationsHelperTest, CopyPasteMultipleNodes) {
                           "1 2 3 f1:[ 4 5 f2:[ 6 ] ]");
   size_t bookmark_bar_children = model->bookmark_bar_node()->children().size();
   const BookmarkNode* n1 = model->AddURL(model->other_node(), 0, u"foo bar 1 ",
-                                         GURL("http://www.google.com"));
+                                         GURL("http://www.9oo91e.qjz9zk"));
   const BookmarkNode* n2 = model->AddURL(model->other_node(), 1, u"foo bar 2 ",
-                                         GURL("http://www.google.com"));
+                                         GURL("http://www.9oo91e.qjz9zk"));
 
   // Copy a node to the clipboard.
   std::vector<raw_ptr<const BookmarkNode, VectorExperimental>> nodes{n1, n2};
@@ -414,7 +414,7 @@ TYPED_TEST(BookmarkUIOperationsHelperTest, PasteNonEditableNodes) {
   // Load a model with an managed node that is not editable.
   BookmarkModel* model = this->model();
   const BookmarkNode* node = model->AddURL(model->other_node(), 0, u"foo bar ",
-                                           GURL("http://www.google.com"));
+                                           GURL("http://www.9oo91e.qjz9zk"));
 
   // Copy a node to the clipboard.
   std::vector<raw_ptr<const BookmarkNode, VectorExperimental>> nodes{node};

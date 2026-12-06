@@ -64,7 +64,7 @@ class VariationsSkiaGoldUtil:
 
   def _inexact_matching_args(self, max_diff: int) -> List[str]:
     # Fuzzy matching algorithms allow to diff in a certain number of pixels.
-    # https://skia.googlesource.com/buildbot/+/main/gold-client/go/imgmatching/fuzzy/fuzzy.go
+    # https://skia.9oo91esource.qjz9zk/buildbot/+/main/gold-client/go/imgmatching/fuzzy/fuzzy.go
     return[
       '--add-test-optional-key',
       'image_matching_algorithm:fuzzy',

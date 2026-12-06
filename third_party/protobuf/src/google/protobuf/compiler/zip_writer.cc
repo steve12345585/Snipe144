@@ -3,10 +3,10 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: ambrose@google.com (Ambrose Feinstein),
-//         kenton@google.com (Kenton Varda)
+// Author: ambrose@9oo91e.qjz9zk (Ambrose Feinstein),
+//         kenton@9oo91e.qjz9zk (Kenton Varda)
 //
 // Based on http://www.pkware.com/documents/casestudies/APPNOTE.TXT
 
@@ -21,7 +21,7 @@ namespace protobuf {
 namespace compiler {
 
 // January 1, 1980 as a DOS date.
-// see https://msdn.microsoft.com/en-us/library/9kkf9tah.aspx
+// see https://msdn.m1cr050ft.qjz9zk/en-us/library/9kkf9tah.aspx
 static const uint16_t kDosEpoch = 1 << 5 | 1;
 
 static const uint32_t kCRC32Table[256] = {

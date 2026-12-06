@@ -252,7 +252,7 @@ class ResultsProcessorIntegrationTests(unittest.TestCase):
     self.assertEqual(
         hist.diagnostics['traceUrls'],
         generic_set.GenericSet(
-            ['https://storage.cloud.google.com/bucket/trace.html']))
+            ['https://storage.cloud.9oo91e.qjz9zk/bucket/trace.html']))
 
   def testHistogramsOutputResetResults(self):
     self.SerializeIntermediateResults(

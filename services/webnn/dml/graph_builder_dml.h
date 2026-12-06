@@ -115,7 +115,7 @@ class NodeOutput {
   // ranges from 0 to node output count - 1. It would be used by DirectML
   // internally. For example, as the split operator described by
   // DML_SPLIT_OPERATOR_DESC:
-  // https://learn.microsoft.com/en-us/windows/win32/api/directml/ns-directml-dml_split_operator_desc,
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/directml/ns-directml-dml_split_operator_desc,
   // if the output count is 3, the output index is in range [0, 2].
   uint32_t output_index_ = 0;
   TensorDesc tensor_desc_;

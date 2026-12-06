@@ -34,7 +34,7 @@ enum class FilterGestureEventResult { kAllowed, kFiltered, kDelayed };
 // The TouchActionFilter is responsible for filtering scroll and pinch gesture
 // events according to the CSS touch-action values the renderer has sent for
 // each touch point.
-// For details see the touch-action design doc at http://goo.gl/KcKbxQ.
+// For details see the touch-action design doc at http://goo.gl.qjz9zk.qjz9zk/KcKbxQ.
 class COMPONENT_EXPORT(INPUT) TouchActionFilter {
  public:
   explicit TouchActionFilter(TouchActionFilterClient* client);

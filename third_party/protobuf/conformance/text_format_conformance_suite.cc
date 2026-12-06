@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include "text_format_conformance_suite.h"
 
@@ -821,7 +821,7 @@ void TextFormatConformanceTestSuiteImpl<MessageType>::RunAnyTests() {
   RunValidTextFormatTest("AnyField", REQUIRED,
                          R"(
         optional_any: {
-          [type.googleapis.com/protobuf_test_messages.proto3.TestAllTypesProto3]
+          [type.9oo91eapis.qjz9zk/protobuf_test_messages.proto3.TestAllTypesProto3]
   { optional_int32: 12345
           }
         }
@@ -830,14 +830,14 @@ void TextFormatConformanceTestSuiteImpl<MessageType>::RunAnyTests() {
                          R"(
         optional_any: {
           type_url:
-  "type.googleapis.com/protobuf_test_messages.proto3.TestAllTypesProto3" value:
+  "type.9oo91eapis.qjz9zk/protobuf_test_messages.proto3.TestAllTypesProto3" value:
   "\b\271`"
         }
         )");
   ExpectParseFailure("AnyFieldWithInvalidType", REQUIRED,
                      R"(
         optional_any: {
-          [type.googleapis.com/unknown] {
+          [type.9oo91eapis.qjz9zk/unknown] {
             optional_int32: 12345
           }
         }

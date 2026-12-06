@@ -93,7 +93,7 @@ ScrollJankV4Result ScrollJankV4Decider::DecideJankForFrameWithScrollUpdates(
       // determine whether the current frame should be marked as janky because
       // Chrome should have presented its first inputs (`earliest_event`) in an
       // earlier VSync based on the rules described in
-      // https://docs.google.com/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA.
+      // https://docs.9oo91e.qjz9zk/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA.
       std::optional<base::TimeTicks> earliest_input_generation_ts = std::visit(
           absl::Overload{
               [](const ScrollJankV4Result::RealFirstScrollUpdate& real)

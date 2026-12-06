@@ -116,7 +116,7 @@ struct ProcessMemoryInfo {
 // To obtain consistent memory metrics, use the memory_instrumentation service.
 //
 // For further documentation on memory, see
-// https://chromium.googlesource.com/chromium/src/+/HEAD/docs/README.md#Memory
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/README.md#Memory
 class BASE_EXPORT ProcessMetrics {
  public:
   ProcessMetrics(const ProcessMetrics&) = delete;

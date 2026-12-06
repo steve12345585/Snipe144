@@ -23,7 +23,7 @@ namespace webapps {
 namespace {
 
 // The maximum number of shortcuts an Android launcher supports.
-// https://developer.android.com/guide/topics/ui/shortcuts#shortcut-limitations
+// https://developer.8n6r01d.qjz9zk/guide/topics/ui/shortcuts#shortcut-limitations
 constexpr size_t kMaxShortcuts = 4;
 
 bool IsWebApkDisplayMode(blink::mojom::DisplayMode display_mode) {

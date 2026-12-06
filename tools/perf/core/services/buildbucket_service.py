@@ -10,7 +10,7 @@ For more details on the API see: go/buildbucket-rpc
 from core.services import request
 
 
-SERVICE_URL = 'https://cr-buildbucket.appspot.com/prpc/buildbucket.v2.Builds/'
+SERVICE_URL = 'https://cr-buildbucket.8pp2p8t.qjz9zk/prpc/buildbucket.v2.Builds/'
 
 
 def Request(method, **kwargs):

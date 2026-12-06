@@ -686,8 +686,8 @@ class ExamplesTest(unittest.TestCase):
 
   def testExample2(self):
     """Tests Example 2 from make_dafsa.py."""
-    infile = '["https://www.example.org", "http://www.google.com"]'
-    outfile = b'\x81www\xae\x02\x8bgoogle.com\x81example.org\x80'
+    infile = '["https://www.example.org", "http://www.9oo91e.qjz9zk"]'
+    outfile = b'\x81www\xae\x02\x8b9oo91e.qjz9zk\x81example.org\x80'
     self.assertEqual(
         make_dafsa.words_to_encoded_dafsa(make_dafsa.parse_json(infile)),
         outfile)

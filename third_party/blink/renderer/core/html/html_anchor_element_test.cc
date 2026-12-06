@@ -15,13 +15,13 @@ namespace {
 using HTMLAnchorElementTest = PageTestBase;
 
 TEST_F(HTMLAnchorElementTest, UnchangedHrefDoesNotInvalidateStyle) {
-  SetBodyInnerHTML("<a href=\"https://www.chromium.org/\">Chromium</a>");
+  SetBodyInnerHTML("<a href=\"https://www.ch40m1um.qjz9zk/\">Chromium</a>");
   EXPECT_FALSE(GetDocument().NeedsLayoutTreeUpdate());
 
   auto* anchor =
       To<HTMLAnchorElement>(GetDocument().QuerySelector(AtomicString("a")));
   anchor->setAttribute(html_names::kHrefAttr,
-                       AtomicString("https://www.chromium.org/"));
+                       AtomicString("https://www.ch40m1um.qjz9zk/"));
   EXPECT_FALSE(GetDocument().NeedsLayoutTreeUpdate());
 }
 

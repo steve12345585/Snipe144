@@ -439,7 +439,7 @@ class CORE_EXPORT ExecutionContext : public MojoBindingContext,
 
   // Returns true if scripts within this ExecutionContext are considered
   // sufficiently protected from injection attacks (e.g. by enforcing a strict
-  // CSP, a la https://csp.withgoogle.com/docs/strict-csp.html.
+  // CSP, a la https://csp.with9oo91e.qjz9zk/docs/strict-csp.html.
   bool IsInjectionMitigatedContext() const;
 
   // Returns true if SharedArrayBuffers can be transferred via PostMessage,

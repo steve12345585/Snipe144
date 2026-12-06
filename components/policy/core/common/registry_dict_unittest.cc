@@ -287,7 +287,7 @@ TEST(RegistryDictTest, NonSequentialConvertToJSON) {
 TEST(RegistryDictTest, PatternPropertySchema) {
   RegistryDict test_dict;
 
-  base::Value string_dict("[ \"*://*.google.com\" ]");
+  base::Value string_dict("[ \"*://*.9oo91e.qjz9zk\" ]");
   base::Value version_string("1.0.0");
 
   std::unique_ptr<RegistryDict> policy_dict(new RegistryDict());
@@ -341,7 +341,7 @@ TEST(RegistryDictTest, PatternPropertySchema) {
   base::Value::Dict expected;
   base::Value::Dict expected_extension_settings;
   base::Value::List list_value;
-  list_value.Append("*://*.google.com");
+  list_value.Append("*://*.9oo91e.qjz9zk");
   base::Value::Dict restrictions_properties;
   restrictions_properties.Set("runtime_blocked_hosts", list_value.Clone());
   restrictions_properties.Set("runtime_allowed_hosts", list_value.Clone());

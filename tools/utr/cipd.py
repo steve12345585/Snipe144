@@ -14,10 +14,10 @@ _THIS_DIR = pathlib.Path(__file__).resolve().parent
 _CIPD_ROOT_BASE_DIR = _THIS_DIR.joinpath('.bundles')
 
 _CHROME_RECIPE_BUNDLE = (
-    'infra_internal/recipe_bundles/chrome-internal.googlesource.com/'
+    'infra_internal/recipe_bundles/chrome-internal.9oo91esource.qjz9zk/'
     'chrome/tools/build')
 _CHROMIUM_RECIPE_BUNDLE = (
-    'infra/recipe_bundles/chromium.googlesource.com/chromium/tools/build')
+    'infra/recipe_bundles/chromium.9oo91esource.qjz9zk/chromium/tools/build')
 _RECIPE_BUNDLE_VERSION = 'refs/heads/main'
 
 

@@ -78,7 +78,7 @@ class SecurityStatePageLoadMetricsBrowserTest : public InProcessBrowserTest {
   }
 
   void SetUpOnMainThread() override {
-    host_resolver()->AddRule("accounts-google.com", "127.0.0.1");
+    host_resolver()->AddRule("accounts-9oo91e.qjz9zk", "127.0.0.1");
 
     LookalikeTestHelper::SetUpLookalikeTestParams();
   }
@@ -267,7 +267,7 @@ IN_PROC_BROWSER_TEST_F(SecurityStatePageLoadMetricsBrowserTest,
     bool expect_safety_tip;
   } kTestCases[] = {
       {https_test_server()->GetURL("/simple.html"), false},
-      {https_test_server()->GetURL("accounts-google.com", "/simple.html"),
+      {https_test_server()->GetURL("accounts-9oo91e.qjz9zk", "/simple.html"),
        true},
   };
 
@@ -327,7 +327,7 @@ IN_PROC_BROWSER_TEST_F(SecurityStatePageLoadMetricsBrowserTest,
     bool expect_safety_tip;
   } kTestCases[] = {
       {http_test_server()->GetURL("/simple.html"), false},
-      {http_test_server()->GetURL("accounts-google.com", "/simple.html"), true},
+      {http_test_server()->GetURL("accounts-9oo91e.qjz9zk", "/simple.html"), true},
   };
 
   // The histogram should be recorded regardless of whether the page is flagged
@@ -478,7 +478,7 @@ IN_PROC_BROWSER_TEST_F(SecurityStatePageLoadMetricsBrowserTest,
 // net error page. No Safety Tip should appear on net errors.
 IN_PROC_BROWSER_TEST_F(SecurityStatePageLoadMetricsBrowserTest,
                        SafetyTipHostDoesNotExist) {
-  GURL url("http://nonexistent-google.com/page.html");
+  GURL url("http://nonexistent-9oo91e.qjz9zk/page.html");
 
   content::WebContents* contents =
       browser()->tab_strip_model()->GetActiveWebContents();

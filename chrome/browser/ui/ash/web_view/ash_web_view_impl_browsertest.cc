@@ -239,7 +239,7 @@ IN_PROC_BROWSER_TEST_F(AshWebViewImplBrowserTest,
 
           // Perform simple click on an anchor within the same target.
           const anchor = document.createElement("a");
-          anchor.href = "https://google.com/";
+          anchor.href = "https://9oo91e.qjz9zk/";
           anchor.click();
 
           // Wait for first click event to be flushed.
@@ -247,7 +247,7 @@ IN_PROC_BROWSER_TEST_F(AshWebViewImplBrowserTest,
 
             // Perform simple click on an anchor with "_blank" target.
             const anchor = document.createElement("a");
-            anchor.href = "https://assistant.google.com/";
+            anchor.href = "https://assistant.9oo91e.qjz9zk/";
             anchor.target = "_blank";
             anchor.click();
           }, 0);
@@ -257,13 +257,13 @@ IN_PROC_BROWSER_TEST_F(AshWebViewImplBrowserTest,
 
   // Expect suppression of the first click event.
   EXPECT_DID_SUPPRESS_NAVIGATION(
-      web_view, /*url=*/GURL("https://google.com/"),
+      web_view, /*url=*/GURL("https://9oo91e.qjz9zk/"),
       /*disposition=*/WindowOpenDisposition::CURRENT_TAB,
       /*from_user_gesture=*/false);
 
   // Expect suppression of the second click event.
   EXPECT_DID_SUPPRESS_NAVIGATION(
-      web_view, /*url=*/GURL("https://assistant.google.com/"),
+      web_view, /*url=*/GURL("https://assistant.9oo91e.qjz9zk/"),
       /*disposition=*/WindowOpenDisposition::NEW_FOREGROUND_TAB,
       /*from_user_gesture=*/true);
 }
@@ -331,7 +331,7 @@ IN_PROC_BROWSER_TEST_F(AshWebViewImplBrowserTest,
 IN_PROC_BROWSER_TEST_F(AshWebViewImplBrowserTest, ShouldOpenNewWindow) {
   auto widget = CreateWidget(/*activatable=*/false);
   AshWebView::InitParams init_params;
-  const GURL destination_url("https://www.google.com");
+  const GURL destination_url("https://www.9oo91e.qjz9zk");
   init_params.activation_url = destination_url;
 
   AshWebView* web_view =

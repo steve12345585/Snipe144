@@ -277,7 +277,7 @@ bool CheckBlankPasswordWithPrefs(const WCHAR* username,
     // In the case the password is blank, then LogonUser returns a failure,
     // handle is INVALID_HANDLE_VALUE, and GetLastError() is
     // ERROR_ACCOUNT_RESTRICTION.
-    // http://msdn.microsoft.com/en-us/library/windows/desktop/ms681385
+    // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms681385
     blank_password = (logon_result || last_error == ERROR_ACCOUNT_RESTRICTION);
   }
 

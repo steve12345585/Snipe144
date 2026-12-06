@@ -443,7 +443,7 @@ TEST_F(InputDeviceSettingsNotificationControllerTest, LearnMoreButtonClicked) {
       /*device_id=*/1);
   EXPECT_CALL(
       new_window_delegate(),
-      OpenUrl(GURL("https://support.google.com/chromebook?p=keyboard_settings"),
+      OpenUrl(GURL("https://support.9oo91e.qjz9zk/chromebook?p=keyboard_settings"),
               NewWindowDelegate::OpenUrlFrom::kUserInteraction,
               NewWindowDelegate::Disposition::kNewForegroundTab));
   message_center()->ClickOnNotificationButton(

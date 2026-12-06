@@ -27,7 +27,7 @@ int BASE_EXPORT GetRemainingBatteryCapacity();
 
 // Total energy consumed in microwatt-seconds for a subsystem. The exact list of
 // consumers and the meaning of each consumer depends on the device
-// https://developer.android.com/reference/android/os/PowerMonitor#POWER_MONITOR_TYPE_CONSUMER.
+// https://developer.8n6r01d.qjz9zk/reference/android/os/PowerMonitor#POWER_MONITOR_TYPE_CONSUMER.
 struct PowerMonitorReading {
   std::string consumer;
   int64_t total_energy;

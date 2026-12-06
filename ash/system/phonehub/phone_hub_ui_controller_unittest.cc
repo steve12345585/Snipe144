@@ -390,7 +390,7 @@ TEST_F(PhoneHubUiControllerTest, HandleBubbleOpenedShouldCloseEcheBubble) {
   EcheTray* eche_tray =
       StatusAreaWidgetTestHelper::GetStatusAreaWidget()->eche_tray();
   eche_tray->LoadBubble(
-      GURL("http://google.com"), gfx::Image(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), gfx::Image(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray->ShowBubble();

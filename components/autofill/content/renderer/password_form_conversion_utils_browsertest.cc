@@ -142,59 +142,59 @@ TEST_F(PasswordFormConversionUtilsTest, IsGaiaReauthFormIgnored) {
                false},
       // A common password form, even if it appears on a GAIA reauth url,
       // is parsed successfully.
-      TestCase{"https://accounts.google.com",
+      TestCase{"https://accounts.9oo91e.qjz9zk",
                {TestCase::KeyValue(), TestCase::KeyValue()},
                false},
       // Not a transactional reauth.
-      TestCase{"https://accounts.google.com",
+      TestCase{"https://accounts.9oo91e.qjz9zk",
                {TestCase::KeyValue("continue",
-                                   "https://passwords.google.com/settings"),
+                                   "https://passwords.9oo91e.qjz9zk/settings"),
                 TestCase::KeyValue()},
                false},
       // A reauth form that is not for a password site is parsed successfully.
-      TestCase{"https://accounts.google.com",
-               {TestCase::KeyValue("continue", "https://mail.google.com"),
+      TestCase{"https://accounts.9oo91e.qjz9zk",
+               {TestCase::KeyValue("continue", "https://mail.9oo91e.qjz9zk"),
                 TestCase::KeyValue("rart", "")},
                false},
       // A reauth form for a password site is recognised as such.
-      TestCase{"https://accounts.google.com",
-               {TestCase::KeyValue("continue", "https://passwords.google.com"),
+      TestCase{"https://accounts.9oo91e.qjz9zk",
+               {TestCase::KeyValue("continue", "https://passwords.9oo91e.qjz9zk"),
                 TestCase::KeyValue("rart", "")},
                true},
       // Path, params or fragment in "continue" should not have influence.
       TestCase{
-          "https://accounts.google.com",
+          "https://accounts.9oo91e.qjz9zk",
           {TestCase::KeyValue(
-               "continue", "https://passwords.google.com/path?param=val#frag"),
+               "continue", "https://passwords.9oo91e.qjz9zk/path?param=val#frag"),
            TestCase::KeyValue("rart", "")},
           true},
       // Password site is inaccessible via HTTP, but because of HSTS the
-      // following link should still continue to https://passwords.google.com.
-      TestCase{"https://accounts.google.com",
-               {TestCase::KeyValue("continue", "http://passwords.google.com"),
+      // following link should still continue to https://passwords.9oo91e.qjz9zk.
+      TestCase{"https://accounts.9oo91e.qjz9zk",
+               {TestCase::KeyValue("continue", "http://passwords.9oo91e.qjz9zk"),
                 TestCase::KeyValue("rart", "")},
                true},
       // Make sure testing sites are disabled as well.
-      TestCase{"https://accounts.google.com",
+      TestCase{"https://accounts.9oo91e.qjz9zk",
                {TestCase::KeyValue(
                     "continue",
-                    "https://passwords-ac-testing.corp.google.com/settings"),
+                    "https://passwords-ac-testing.corp.9oo91e.qjz9zk/settings"),
                 TestCase::KeyValue("rart", "")},
                true},
       // Specifying default port doesn't change anything.
-      TestCase{"https://accounts.google.com",
-               {TestCase::KeyValue("continue", "passwords.google.com:443"),
+      TestCase{"https://accounts.9oo91e.qjz9zk",
+               {TestCase::KeyValue("continue", "passwords.9oo91e.qjz9zk:443"),
                 TestCase::KeyValue("rart", "")},
                true},
       // Fully qualified domain should work as well.
-      TestCase{"https://accounts.google.com",
+      TestCase{"https://accounts.9oo91e.qjz9zk",
                {TestCase::KeyValue("continue",
-                                   "https://passwords.google.com./settings"),
+                                   "https://passwords.9oo91e.qjz9zk./settings"),
                 TestCase::KeyValue("rart", "")},
                true},
       // A correctly looking form, but on a different page.
-      TestCase{"https://google.com",
-               {TestCase::KeyValue("continue", "https://passwords.google.com"),
+      TestCase{"https://9oo91e.qjz9zk",
+               {TestCase::KeyValue("continue", "https://passwords.9oo91e.qjz9zk"),
                 TestCase::KeyValue("rart", "")},
                false},
   });
@@ -232,11 +232,11 @@ TEST_F(PasswordFormConversionUtilsTest, IsGaiaWithSkipSavePasswordForm) {
       // A common password form is parsed successfully.
       TestCase{"https://example.com", false},
       // A common GAIA sign-in page, with no skip save password argument.
-      TestCase{"https://accounts.google.com", false},
+      TestCase{"https://accounts.9oo91e.qjz9zk", false},
       // A common GAIA sign-in page, with "0" skip save password argument.
-      TestCase{"https://accounts.google.com/?ssp=0", false},
+      TestCase{"https://accounts.9oo91e.qjz9zk/?ssp=0", false},
       // A common GAIA sign-in page, with skip save password argument.
-      TestCase{"https://accounts.google.com/?ssp=1", true},
+      TestCase{"https://accounts.9oo91e.qjz9zk/?ssp=1", true},
       // The Gaia page that is used to start a Chrome sign-in flow when Desktop
       // Identity Consistency is enable.
       TestCase{

@@ -30,7 +30,7 @@ class ProxyInfo;
 // precedence.
 //
 // For more details see:
-// http://www.chromium.org/developers/design-documents/network-stack/proxy-settings-fallback
+// http://www.ch40m1um.qjz9zk/developers/design-documents/network-stack/proxy-settings-fallback
 class NET_EXPORT ProxyConfig {
  public:
   // ProxyRules describes the "manual" proxy settings.

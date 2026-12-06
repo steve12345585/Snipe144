@@ -140,7 +140,7 @@ int StylusHandwritingControllerWin::GetStylusHandwritingToleranceInDips(
     aura::Window& window) const {
   SIZE screen_size;
 
-  // https://learn.microsoft.com/en-us/windows/win32/api/shellhandwriting/nf-shellhandwriting-itfhandwriting-gethandwritingdistancethreshold
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/shellhandwriting/nf-shellhandwriting-itfhandwriting-gethandwritingdistancethreshold
   // TODO(crbug.com/355578906): Check with the Windows OS team if this value can
   // be 0.
   handwriting_->GetHandwritingDistanceThreshold(&screen_size);
@@ -156,7 +156,7 @@ void StylusHandwritingControllerWin::OnStartStylusWriting(
   BOOL accepted;
   Microsoft::WRL::ComPtr<ITfHandwritingRequest> handwriting_request = nullptr;
 
-  // https://learn.microsoft.com/en-us/windows/win32/api/shellhandwriting/nf-shellhandwriting-itfhandwriting-requesthandwritingforpointer
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/shellhandwriting/nf-shellhandwriting-itfhandwriting-requesthandwritingforpointer
   HRESULT hr = handwriting_->RequestHandwritingForPointer(
       properties.handwriting_pointer_id, properties.handwriting_stroke_id,
       &accepted, &handwriting_request);
@@ -191,7 +191,7 @@ void StylusHandwritingControllerWin::BindInterfaces() {
   CHECK(!g_instance);
   g_bind_interfaces_called_for_testing = true;
   if (const auto thread_manager = GetThreadManager()) {
-    // https://learn.microsoft.com/en-us/windows/win32/api/shellhandwriting/nf-shellhandwriting-itfhandwriting-sethandwritingstate
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/shellhandwriting/nf-shellhandwriting-itfhandwriting-sethandwritingstate
     const bool initialized_successfully =
         SUCCEEDED(thread_manager.As(&handwriting_)) &&
         SUCCEEDED(handwriting_->SetHandwritingState(

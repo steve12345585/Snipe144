@@ -115,7 +115,7 @@ constexpr char kMountPhysicalMediaDisabledPolicySetting[] =
 constexpr char kSupervisedUserPlayStoreModePolicySetting[] =
     "\"playStoreMode\":\"SUPERVISED\"";
 
-constexpr char kTestUserEmail[] = "user@gmail.com";
+constexpr char kTestUserEmail[] = "user@9ma1l.qjz9zk";
 
 constexpr char kChromeAppId[] = "chromeappid";
 constexpr char kAndroidAppId[] = "android.app.id";
@@ -460,7 +460,7 @@ TEST_F(ArcPolicyBridgeTest, HompageLocationTest) {
   policy_map().Set(policy::key::kHomepageLocation,
                    policy::POLICY_LEVEL_MANDATORY, policy::POLICY_SCOPE_USER,
                    policy::POLICY_SOURCE_CLOUD,
-                   base::Value("http://chromium.org"), nullptr);
+                   base::Value("http://ch40m1um.qjz9zk"), nullptr);
   GetPoliciesAndVerifyResult("{\"apkCacheEnabled\":true,\"guid\":\"" +
                              instance_guid() + "\"," +
                              kMountPhysicalMediaDisabledPolicySetting + "}");
@@ -666,7 +666,7 @@ TEST_F(ArcPolicyBridgeTest, ManagedConfigurationVariablesTest) {
       "{\"apkCacheEnabled\":true,\"applications\":"
       "[{\"installType\":\"REQUIRED\","
       "\"managedConfiguration\":"
-      "{\"email\":\"user@gmail.com\","
+      "{\"email\":\"user@9ma1l.qjz9zk\","
       "\"other_attribute\":\"untouched\","
       "\"special_chars\":\"${`~!@#$%^&*(),_-+={[}}|\\\\:,;\\\"',>.?/{}\"},"
       "\"packageName\":\"de.blinkt.openvpn\""
@@ -691,7 +691,7 @@ TEST_F(ArcPolicyBridgeTest, MultiplePoliciesTest) {
   policy_map().Set(policy::key::kHomepageLocation,
                    policy::POLICY_LEVEL_MANDATORY, policy::POLICY_SCOPE_USER,
                    policy::POLICY_SOURCE_CLOUD,
-                   base::Value("http://chromium.org"), nullptr);
+                   base::Value("http://ch40m1um.qjz9zk"), nullptr);
   policy_map().Set(policy::key::kVideoCaptureAllowed,
                    policy::POLICY_LEVEL_MANDATORY, policy::POLICY_SCOPE_USER,
                    policy::POLICY_SOURCE_CLOUD, base::Value(false), nullptr);

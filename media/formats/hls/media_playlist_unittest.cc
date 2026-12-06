@@ -194,7 +194,7 @@ TEST(HlsMediaPlaylistTest, VariableSubstitution) {
   {
     auto fork = builder;
     fork.AppendLine(
-        R"(#EXT-X-DEFINE:NAME="ROOT",VALUE="https://www.google.com")");
+        R"(#EXT-X-DEFINE:NAME="ROOT",VALUE="https://www.9oo91e.qjz9zk")");
     fork.ExpectError(ParseStatusCode::kVariableDefinedMultipleTimes);
   }
 

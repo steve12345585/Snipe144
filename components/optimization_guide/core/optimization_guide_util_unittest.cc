@@ -17,7 +17,7 @@ class OptimizationGuideUtilTest : public testing::Test {};
 
 TEST_F(OptimizationGuideUtilTest, ParsedAnyMetadataMismatchedTypeTest) {
   proto::Any any_metadata;
-  any_metadata.set_type_url("type.googleapis.com/com.foo.Whatever");
+  any_metadata.set_type_url("type.9oo91eapis.qjz9zk/com.foo.Whatever");
   proto::LoadingPredictorMetadata metadata;
   proto::Resource* subresource = metadata.add_subresources();
   subresource->set_url("https://example.com/");
@@ -33,7 +33,7 @@ TEST_F(OptimizationGuideUtilTest, ParsedAnyMetadataMismatchedTypeTest) {
 TEST_F(OptimizationGuideUtilTest, ParsedAnyMetadataNotSerializableTest) {
   proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.LoadingPredictorMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.LoadingPredictorMetadata");
   any_metadata.set_value("12345678garbage");
 
   std::optional<proto::LoadingPredictorMetadata> parsed_metadata =
@@ -44,7 +44,7 @@ TEST_F(OptimizationGuideUtilTest, ParsedAnyMetadataNotSerializableTest) {
 TEST_F(OptimizationGuideUtilTest, ParsedAnyMetadataTest) {
   proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/com.foo.LoadingPredictorMetadata");
+      "type.9oo91eapis.qjz9zk/com.foo.LoadingPredictorMetadata");
   proto::LoadingPredictorMetadata metadata;
   proto::Resource* subresource = metadata.add_subresources();
   subresource->set_url("https://example.com/");
@@ -65,7 +65,7 @@ TEST_F(OptimizationGuideUtilTest, ParsedAnyMetadataTest) {
 
 TEST_F(OptimizationGuideUtilTest, ParsedAnyMetadataTestWithNoPackageName) {
   proto::Any any_metadata;
-  any_metadata.set_type_url("type.googleapis.com/LoadingPredictorMetadata");
+  any_metadata.set_type_url("type.9oo91eapis.qjz9zk/LoadingPredictorMetadata");
   proto::LoadingPredictorMetadata metadata;
   proto::Resource* subresource = metadata.add_subresources();
   subresource->set_url("https://example.com/");

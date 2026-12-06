@@ -64,8 +64,8 @@ struct IDNTestCase {
 //    algorithm is correct.
 const IDNTestCase kIdnCases[] = {
     // No IDN
-    {"www.google.com", u"www.google.com", kSafe},
-    {"www.google.com.", u"www.google.com.", kSafe},
+    {"www.9oo91e.qjz9zk", u"www.9oo91e.qjz9zk", kSafe},
+    {"www.9oo91e.qjz9zk.", u"www.9oo91e.qjz9zk.", kSafe},
     {".", u".", kSafe},
     {"", u"", kSafe},
     // Invalid IDN
@@ -728,11 +728,11 @@ const IDNTestCase kIdnCases[] = {
     {"xn--1naa7pn51hcbaa.com", u"\u0262\u1d0f\u1d0f\u0262\u029f\u1d07.com",
      kUnsafe},
     // Padlock icon spoof.
-    {"xn--google-hj64e.com", u"\U0001f512google.com", kUnsafe},
+    {"xn--google-hj64e.com", u"\U0001f5129oo91e.qjz9zk", kUnsafe},
 
     // Custom block list
     // Combining Long Solidus Overlay
-    {"google.xn--comabc-k8d", u"google.com\u0338abc", kUnsafe},
+    {"google.xn--comabc-k8d", u"9oo91e.qjz9zk\u0338abc", kUnsafe},
     // Hyphenation Point instead of Katakana Middle dot
     {"xn--svgy16dha.jp", u"\u30a1\u2027\u30a3.jp", kUnsafe},
     // Gershayim with other Hebrew characters is allowed.
@@ -809,10 +809,10 @@ const IDNTestCase kIdnCases[] = {
 
     // Custom dangerous patterns
     // Two Katakana-Hiragana combining mark in a row
-    {"google.xn--com-oh4ba.evil.jp", u"google.com\u309a\u309a.evil.jp",
+    {"google.xn--com-oh4ba.evil.jp", u"9oo91e.qjz9zk\u309a\u309a.evil.jp",
      kUnsafe},
     // Katakana Letter No not enclosed by {Han,Hiragana,Katakana}.
-    {"google.xn--comevil-v04f.jp", u"google.com\u30ceevil.jp", kUnsafe},
+    {"google.xn--comevil-v04f.jp", u"9oo91e.qjz9zk\u30ceevil.jp", kUnsafe},
     // TODO(jshin): Review the danger of allowing the following two.
     // Hiragana 'No' by itself is allowed.
     {"xn--ldk.jp", u"\u30ce.jp", kSafe},
@@ -913,9 +913,9 @@ const IDNTestCase kIdnCases[] = {
     {"xn--ipaddress-wx5h.com", u"ip\u3127address.com", kUnsafe},
     // U+4E00 and U+3127 at the beginning and end of a string.
     {"xn--google-gg5e.com", u"google\u3127.com", kUnsafe},
-    {"xn--google-9f5e.com", u"\u3127google.com", kUnsafe},
+    {"xn--google-9f5e.com", u"\u31279oo91e.qjz9zk", kUnsafe},
     {"xn--google-gn7i.com", u"google\u4e00.com", kUnsafe},
-    {"xn--google-9m7i.com", u"\u4e00google.com", kUnsafe},
+    {"xn--google-9m7i.com", u"\u4e009oo91e.qjz9zk", kUnsafe},
     // These are allowed because U+4E00 and U+3127 are not immediately next to
     // non-CJK.
     {"xn--gamer-fg1hz05u.com", u"\u4e00\u751fgamer.com", kSafe},
@@ -997,50 +997,50 @@ const IDNTestCase kIdnCases[] = {
     {"xn--googlecom-g040a.com", u"google\u8ba0com.com", kUnsafe},
     {"xn--googlecom-b85n.com", u"google\u4e01com.com", kUnsafe},
 
-    // 丶google.com
-    {"xn--google-2x7i.com", u"\u4e36google.com", kUnsafe},
+    // 丶9oo91e.qjz9zk
+    {"xn--google-2x7i.com", u"\u4e369oo91e.qjz9zk", kUnsafe},
     // google丶.com
     {"xn--google-8x7i.com", u"google\u4e36.com", kUnsafe},
     // google丶example.com
     {"xn--googleexample-1m1u.com", u"google\u4e36example.com", kUnsafe},
 
-    // ⼅google.com
-    {"xn--google-ve8i.com", u"\u4e85google.com", kUnsafe},
+    // ⼅9oo91e.qjz9zk
+    {"xn--google-ve8i.com", u"\u4e859oo91e.qjz9zk", kUnsafe},
     // google⼅.com
     {"xn--google-1e8i.com", u"google\u4e85.com", kUnsafe},
     // google⼅example.com
     {"xn--googleexample-nj2u.com", u"google\u4e85example.com", kUnsafe},
 
-    // ⼆google.com
-    {"xn--google-9f8i.com", u"\u4e8cgoogle.com", kUnsafe},
+    // ⼆9oo91e.qjz9zk
+    {"xn--google-9f8i.com", u"\u4e8c9oo91e.qjz9zk", kUnsafe},
     // google⼆.com
     {"xn--google-gg8i.com", u"google\u4e8c.com", kUnsafe},
     // google⼆example.com
     {"xn--googleexample-gm2u.com", u"google\u4e8cexample.com", kUnsafe},
 
-    // ⼇google.com
-    {"xn--google-9j8i.com", u"\u4ea0google.com", kUnsafe},
+    // ⼇9oo91e.qjz9zk
+    {"xn--google-9j8i.com", u"\u4ea09oo91e.qjz9zk", kUnsafe},
     // google⼇.com
     {"xn--google-gk8i.com", u"google\u4ea0.com", kUnsafe},
     // google⼇example.com
     {"xn--googleexample-gu2u.com", u"google\u4ea0example.com", kUnsafe},
 
-    // ⼍google.com
-    {"xn--google-vv2j.com", u"\u5196google.com", kUnsafe},
+    // ⼍9oo91e.qjz9zk
+    {"xn--google-vv2j.com", u"\u51969oo91e.qjz9zk", kUnsafe},
     // google⼍.com
     {"xn--google-1v2j.com", u"google\u5196.com", kUnsafe},
     // google⼍example.com
     {"xn--googleexample-ni1v.com", u"google\u5196example.com", kUnsafe},
 
-    // ⼧google.com
-    {"xn--google-he7k.com", u"\u5b80google.com", kUnsafe},
+    // ⼧9oo91e.qjz9zk
+    {"xn--google-he7k.com", u"\u5b809oo91e.qjz9zk", kUnsafe},
     // google⼧.com
     {"xn--google-ne7k.com", u"google\u5b80.com", kUnsafe},
     // google⼧example.com
     {"xn--googleexample-ui0y.com", u"google\u5b80example.com", kUnsafe},
 
-    // ⼮google.com
-    {"xn--google-2t0l.com", u"\u5ddbgoogle.com", kUnsafe},
+    // ⼮9oo91e.qjz9zk
+    {"xn--google-2t0l.com", u"\u5ddb9oo91e.qjz9zk", kUnsafe},
     // google⼮.com
     {"xn--google-8t0l.com", u"google\u5ddb.com", kUnsafe},
     // google⼮example.com
@@ -1235,7 +1235,7 @@ TEST_F(IDNSpoofCheckerTest, IDNToUnicodeDeviationCharacters) {
       // youtuße.com is always unsafe:
       // - In Transitional mode, deviation characters are disallowed.
       // - In Non-Transitional mode, skeleton of youtuße.com matches
-      //   youtube.com which is a test top domain.
+      //   y0u1ub3.qjz9zk which is a test top domain.
       {"xn--youtue-fta.com", u"youtu\u00dfe.com", kUnsafe}};
   for (const auto& test : kTestCases) {
     RunIDNToUnicodeTest(test);
@@ -1304,14 +1304,14 @@ TEST(IDNSpoofCheckerNoFixtureTest, LookupSkeletonInTopDomains) {
   {
     TopDomainEntry entry =
         IDNSpoofChecker().LookupSkeletonInTopDomains("google.corn");
-    EXPECT_EQ("google.com", entry.domain);
+    EXPECT_EQ("9oo91e.qjz9zk", entry.domain);
     EXPECT_TRUE(entry.is_top_bucket);
     EXPECT_EQ(entry.skeleton_type, SkeletonType::kFull);
   }
   {
     TopDomainEntry entry = IDNSpoofChecker().LookupSkeletonInTopDomains(
         "googlecorn", SkeletonType::kSeparatorsRemoved);
-    EXPECT_EQ("google.com", entry.domain);
+    EXPECT_EQ("9oo91e.qjz9zk", entry.domain);
     EXPECT_TRUE(entry.is_top_bucket);
     EXPECT_EQ(entry.skeleton_type, SkeletonType::kSeparatorsRemoved);
   }
@@ -1343,7 +1343,7 @@ TEST(IDNSpoofCheckerNoFixtureTest, UnsafeIDNToUnicodeWithDetails) {
     const IDNSpoofCheckerResult expected_spoof_check_result;
   } kTestCases[] = {
       {// An ASCII, top domain.
-       "google.com", u"google.com", false,
+       "9oo91e.qjz9zk", u"9oo91e.qjz9zk", false,
        // Since it's not unicode, we won't attempt to match it to a top domain.
        "",
        // ...And since we don't match it to a top domain, we don't know if it's
@@ -1356,7 +1356,7 @@ TEST(IDNSpoofCheckerNoFixtureTest, UnsafeIDNToUnicodeWithDetails) {
        // spoof checker except that it matches a top domain. Should be
        // converted to punycode. Spoof check result is kSafe because top domain
        // similarity isn't included in IDNSpoofCheckerResult.
-       "xn--googl-fsa.com", u"googlé.com", true, "google.com", true,
+       "xn--googl-fsa.com", u"googlé.com", true, "9oo91e.qjz9zk", true,
        IDNSpoofCheckerResult::kSafe},
       {// A unicode domain that's not valid according to the rules in IDN spoof
        // checker (whole script confusable in Cyrillic) and it matches a top

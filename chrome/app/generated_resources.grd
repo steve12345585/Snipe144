@@ -19737,6 +19737,9 @@ Please help our engineers fix this problem. Tell us what happened right before y
     <message name="IDS_TIPS_NOTIFICATIONS_BOTTOM_OMNIBOX_SUBTITLE" desc="Subtitle for the bottom omnibox tip notification.">
       Switch the position of your address bar for a customized browsing experience
     </message>
+<message name='IDS_PASSWORD_MANAGER_IMPORT_DIALOG_TITLE' desc=''>Import passwords</message>    <message name='IDS_PASSWORD_MANAGER_EXPORT_DIALOG_TITLE' desc=''>Export passwords</message>    <message name='IDS_AI_MODE_FRIENDLY_ZERO_STATE_TITLE' desc=''>Ask anything</message>    <message name='IDS_AI_MODE_FRIENDLY_ZERO_STATE_TITLE_WITHOUT_NAME' desc=''>Ask anything</message>    <message name='IDS_GLIC_STATUS_ICON_MENU_TOGGLE' desc=''>Toggle Gemini</message>    <message name='IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE' desc=''>Toggle Gemini</message>    <message name='IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_CANARY' desc=''>Toggle Gemini Canary</message>    <message name='IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_DEV' desc=''>Toggle Gemini Dev</message>    <message name='IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_BETA' desc=''>Toggle Gemini Beta</message>    <message name='IDS_EXTENSION_EXTERNAL_INSTALL_PROMPT_TITLE_THEME' desc=''>Install theme</message>    <message name='IDS_EXTENSION_EXTERNAL_INITIAL_INSTALL_PROMPT_TITLE_EXTENSION' desc=''>Install extension</message>    <message name='IDS_EXTENSION_EXTERNAL_INSTALL_PROMPT_TITLE_EXTENSION' desc=''>Install extension</message>    <message name='IDS_EXTENSION_EXTERNAL_INSTALL_PROMPT_ABORT_BUTTON' desc=''>Abort</message>
+    <message name='IDS_EXTENSION_EXTERNAL_INSTALL_PROMPT_TITLE_APP' desc=''>Install app</message>
+    <message name='IDS_NTP_MODULES_SETUP_LIST_TITLE' desc='Unbranded stub for Setup List card title.'>Make SnipeBrowser Yours</message>
   </messages>
 </release>
 </grit>

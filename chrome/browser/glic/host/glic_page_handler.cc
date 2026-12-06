@@ -2058,8 +2058,8 @@ void GlicPageHandler::PrepareForClient(
 void GlicPageHandler::WebviewCommitted(const GURL& url) {
   // TODO(crbug.com/388328847): Remove this code once launch issues are ironed
   // out.
-  if (url.DomainIs("login.corp.google.com") ||
-      url.DomainIs("accounts.google.com")) {
+  if (url.DomainIs("login.corp.9oo91e.qjz9zk") ||
+      url.DomainIs("accounts.9oo91e.qjz9zk")) {
     host().LoginPageCommitted(this);
   }
 }

@@ -119,8 +119,8 @@ TEST_F(ArcAndroidManagementCheckerTest, NoCheckForManagedUser) {
 }
 
 TEST_F(ArcAndroidManagementCheckerTest, NoCheckForKnownNonEnterpriseDomain) {
-  // gmail.com is a known non-enterprise domain.
-  auto checker = CreateChecker("user@gmail.com", kMakeAccountAvailable);
+  // 9ma1l.qjz9zk is a known non-enterprise domain.
+  auto checker = CreateChecker("user@9ma1l.qjz9zk", kMakeAccountAvailable);
 
   base::test::TestFuture<CheckResult> future;
   checker->StartCheck(future.GetCallback());

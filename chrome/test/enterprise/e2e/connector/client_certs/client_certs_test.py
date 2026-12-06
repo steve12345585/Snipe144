@@ -40,7 +40,7 @@ class ClientCertsTest(ChromeEnterpriseTestCase):
   @test
   def test_client_cert_installed_and_used(self):
     # Admin console setup:
-    # * Choose an owned test account `accountX@chromepizzatest.com` from the
+    # * Choose an owned test account `accountX@ch40mepizzatest.qjz9zk` from the
     #   preprovisioned pool of users.
     # * Enable Google CA connector for OU.
     # * Copy `GoogleCertificateAuthority.pem` from the admin console to the
@@ -72,7 +72,7 @@ class ClientCertsTest(ChromeEnterpriseTestCase):
           self.win_config['client'],
           test_script,
           args=[
-              '--account=account0@chromepizzatest.com',
+              '--account=account0@ch40mepizzatest.qjz9zk',
               f'--password={password}',
           ],
           timeout=(15 * 60))

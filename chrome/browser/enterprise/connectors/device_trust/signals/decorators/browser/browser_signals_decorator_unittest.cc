@@ -42,8 +42,8 @@ namespace enterprise_connectors {
 
 namespace {
 
-constexpr char kFakeBrowserEnrollmentDomain[] = "fake.domain.google.com";
-constexpr char kFakeUserEnrollmentDomain[] = "user.fake.domain.google.com";
+constexpr char kFakeBrowserEnrollmentDomain[] = "fake.domain.9oo91e.qjz9zk";
+constexpr char kFakeUserEnrollmentDomain[] = "user.fake.domain.9oo91e.qjz9zk";
 constexpr char kLatencyHistogram[] =
     "Enterprise.DeviceTrust.SignalsDecorator.Latency.Browser";
 

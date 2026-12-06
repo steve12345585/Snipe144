@@ -422,7 +422,7 @@ TEST_F(AudioStreamMonitorTest, MultipleAudibleClients) {
 TEST_F(AudioStreamMonitorTest, MultipleAudibleClientsMultipleRenderFrames) {
   ExpectNotCurrentlyAudible();
   // We need to navigate once before we can add child frames.
-  const char kDefaultTestUrl[] = "https://google.com/";
+  const char kDefaultTestUrl[] = "https://9oo91e.qjz9zk/";
   content::NavigationSimulator::NavigateAndCommitFromBrowser(
       web_contents(), GURL(kDefaultTestUrl));
 

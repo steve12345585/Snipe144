@@ -345,7 +345,7 @@ class MotionMarkFixed2SecondsSuits(MotionMarkFixed2SecondsPage):
                                                         2800, 5)
 
 
-@benchmark.Info(emails=['chrome-skia-graphite@google.com'],
+@benchmark.Info(emails=['chrome-skia-graphite@9oo91e.qjz9zk'],
                 component='Internals>GPU>Internals')
 class MotionMarkRampCompositeGraphite(MotionMarkRampComposite):
   BASE_NAME = 'motionmark_ramp_composite_graphite'
@@ -353,7 +353,7 @@ class MotionMarkRampCompositeGraphite(MotionMarkRampComposite):
   EXTRA_BROWSER_ARGS = '--enable-features=SkiaGraphite'
 
 
-@benchmark.Info(emails=['chrome-skia-graphite@google.com'],
+@benchmark.Info(emails=['chrome-skia-graphite@9oo91e.qjz9zk'],
                 component='Internals>GPU>Internals')
 class MotionMarkRampCompositeGanesh(MotionMarkRampComposite):
   BASE_NAME = 'motionmark_ramp_composite_ganesh'

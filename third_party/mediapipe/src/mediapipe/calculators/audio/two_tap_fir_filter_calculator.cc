@@ -51,7 +51,7 @@ using ::mediapipe::api2::Output;
 //   input_stream: "INPUT:input"
 //   output_stream: "OUTPUT:output"
 //   node_options {
-//     [type.googleapis.com/mediapipe.TwoTapFirFilterCalculatorOptions] {
+//     [type.9oo91eapis.qjz9zk/mediapipe.TwoTapFirFilterCalculatorOptions] {
 //       gain_now: 1.0
 //       gain_prev: -0.97  # preemph coefficient
 //     }

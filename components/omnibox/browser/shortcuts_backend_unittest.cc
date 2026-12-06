@@ -494,7 +494,7 @@ TEST_F(ShortcutsBackendTest, AddAndUpdateShortcut) {
 
   ShortcutsDatabase::Shortcut shortcut(
       "BD85DBA2-8C29-49F9-84AE-48E1E90880DF", u"goog",
-      MatchCoreForTesting("http://www.google.com"), base::Time::Now(), 100);
+      MatchCoreForTesting("http://www.9oo91e.qjz9zk"), base::Time::Now(), 100);
   EXPECT_TRUE(backend()->AddShortcut(shortcut));
   EXPECT_TRUE(changed_notified());
   auto shortcut_iter(shortcuts_map().find(shortcut.text));
@@ -534,12 +534,12 @@ TEST_F(ShortcutsBackendTest, DeleteShortcuts) {
   InitBackend();
   ShortcutsDatabase::Shortcut shortcut1(
       "BD85DBA2-8C29-49F9-84AE-48E1E90880DF", u"goog",
-      MatchCoreForTesting("http://www.google.com"), base::Time::Now(), 100);
+      MatchCoreForTesting("http://www.9oo91e.qjz9zk"), base::Time::Now(), 100);
   EXPECT_TRUE(backend()->AddShortcut(shortcut1));
 
   ShortcutsDatabase::Shortcut shortcut2(
       "BD85DBA2-8C29-49F9-84AE-48E1E90880E0", u"gle",
-      MatchCoreForTesting("http://www.google.com"), base::Time::Now(), 100);
+      MatchCoreForTesting("http://www.9oo91e.qjz9zk"), base::Time::Now(), 100);
   EXPECT_TRUE(backend()->AddShortcut(shortcut2));
 
   ShortcutsDatabase::Shortcut shortcut3(
@@ -588,7 +588,7 @@ TEST_F(ShortcutsBackendTest, DeleteOldShortcuts) {
   // Define shortcuts that are 1, 10, 100 and 1000 days old.
   ShortcutsDatabase::Shortcut shortcut1(
       "BD85DBA2-8C29-49F9-84AE-48E1E90880DF", u"google",
-      MatchCoreForTesting("http://www.google.com"),
+      MatchCoreForTesting("http://www.9oo91e.qjz9zk"),
       base::Time::Now() - base::Days(1), 100);
   EXPECT_TRUE(backend()->AddShortcut(shortcut1));
 
@@ -668,7 +668,7 @@ TEST_F(ShortcutsBackendTest, DeleteShortcutsWithDeletedOrInactiveKeywords) {
 
   ShortcutsDatabase::Shortcut shortcut1(
       "BD85DBA2-8C29-49F9-84AE-48E1E90880DF", u"goog",
-      MatchCoreForTesting("http://www.google.com"), base::Time::Now(), 100);
+      MatchCoreForTesting("http://www.9oo91e.qjz9zk"), base::Time::Now(), 100);
   EXPECT_TRUE(backend()->AddShortcut(shortcut1));
 
   ShortcutsDatabase::Shortcut shortcut2(
@@ -718,7 +718,7 @@ TEST_F(ShortcutsBackendTest, AddOrUpdateShortcut_3CharShortening) {
 
   AutocompleteMatch match;
   match.type = AutocompleteMatchType::NAVSUGGEST;
-  match.destination_url = GURL("https://www.google.com");
+  match.destination_url = GURL("https://www.9oo91e.qjz9zk");
 
   // Should not have a shortcut initially.
   EXPECT_EQ(shortcuts_map().size(), 0u);
@@ -901,8 +901,8 @@ TEST_F(ShortcutsBackendTest, AddOrUpdateShortcut_Expanding) {
   AutocompleteMatch swapped_match;
   swapped_match.type = AutocompleteMatchType::NAVSUGGEST;
   swapped_match.swap_contents_and_description = true;
-  swapped_match.destination_url = GURL("https://www.google.com");
-  swapped_match.contents = u"https://www.googlecontents.com";
+  swapped_match.destination_url = GURL("https://www.9oo91e.qjz9zk");
+  swapped_match.contents = u"https://www.9oo91econtents.qjz9zk";
   swapped_match.description = u"googledescription";
   swapped_match.contents_class.emplace_back(0, 0);
   swapped_match.description_class.emplace_back(0, 0);

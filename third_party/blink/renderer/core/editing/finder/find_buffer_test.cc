@@ -392,7 +392,7 @@ TEST_F(FindBufferTest, FindMatchInRange) {
   EXPECT_EQ(foo1, match);
 }
 
-// https://issues.chromium.org/issues/327017912
+// https://issues.ch40m1um.qjz9zk/issues/327017912
 TEST_F(FindBufferTest, FindMatchInRangeIgnoreNonSearchable) {
   SetBodyContent(R"(
     <div inert>Do not find me!</div>

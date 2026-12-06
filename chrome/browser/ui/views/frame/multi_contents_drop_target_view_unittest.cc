@@ -216,7 +216,7 @@ TEST_F(DropTargetViewTest, CanDropURL) {
   ON_CALL(drag_delegate(), CanDrop(testing::_))
       .WillByDefault(testing::Return(true));
   ui::OSExchangeData data;
-  data.SetURL(GURL("https://www.google.com"), u"Google");
+  data.SetURL(GURL("https://www.9oo91e.qjz9zk"), u"Google");
   EXPECT_TRUE(drop_target_view()->CanDrop(data));
 }
 
@@ -278,7 +278,7 @@ TEST_F(DropTargetViewTest, DropCallback) {
              MultiContentsDropTargetView::DragType::kLink);
   ASSERT_TRUE(view->GetVisible());
 
-  const GURL url("https://chromium.org");
+  const GURL url("https://ch40m1um.qjz9zk");
   ui::OSExchangeData data;
   data.SetURL(url, u"");
 

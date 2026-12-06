@@ -35,7 +35,7 @@ using SyncingAccount = password_manager::
 using testing::_;
 using testing::Eq;
 
-const char kTestAccount[] = "testaccount@gmail.com";
+const char kTestAccount[] = "testaccount@9ma1l.qjz9zk";
 
 class MockPasswordSettingsUpdaterBridgeHelper
     : public PasswordSettingsUpdaterAndroidBridgeHelper {

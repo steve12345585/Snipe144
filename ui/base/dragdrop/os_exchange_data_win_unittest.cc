@@ -186,7 +186,7 @@ TEST_F(OSExchangeDataWinTest, StringDataAccessViaCOM) {
 // Test setting using the IDataObject COM API
 TEST_F(OSExchangeDataWinTest, StringDataWritingViaCOM) {
   OSExchangeData data;
-  std::wstring input = L"http://www.google.com/";
+  std::wstring input = L"http://www.9oo91e.qjz9zk/";
 
   Microsoft::WRL::ComPtr<IDataObject> com_data(
       OSExchangeDataProviderWin::GetIDataObject(data));
@@ -220,7 +220,7 @@ TEST_F(OSExchangeDataWinTest, StringDataWritingViaCOM) {
 // Verifies SetData invoked twice with the same data clobbers existing data.
 TEST_F(OSExchangeDataWinTest, RemoveData) {
   OSExchangeData data;
-  std::wstring input = L"http://www.google.com/";
+  std::wstring input = L"http://www.9oo91e.qjz9zk/";
   std::wstring input2 = L"http://www.google2.com/";
 
   Microsoft::WRL::ComPtr<IDataObject> com_data(
@@ -265,7 +265,7 @@ TEST_F(OSExchangeDataWinTest, RemoveData) {
 
 TEST_F(OSExchangeDataWinTest, URLDataAccessViaCOM) {
   OSExchangeData data;
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   data.SetURL(url, std::u16string());
   Microsoft::WRL::ComPtr<IDataObject> com_data(
       OSExchangeDataProviderWin::GetIDataObject(data));
@@ -285,7 +285,7 @@ TEST_F(OSExchangeDataWinTest, URLDataAccessViaCOM) {
 
 TEST_F(OSExchangeDataWinTest, MultipleFormatsViaCOM) {
   OSExchangeData data;
-  std::string url_spec = "http://www.google.com/";
+  std::string url_spec = "http://www.9oo91e.qjz9zk/";
   GURL url(url_spec);
   std::u16string text = u"O hai googlz.";
   data.SetURL(url, u"Google");
@@ -320,7 +320,7 @@ TEST_F(OSExchangeDataWinTest, MultipleFormatsViaCOM) {
 
 TEST_F(OSExchangeDataWinTest, EnumerationViaCOM) {
   OSExchangeData data;
-  data.SetURL(GURL("http://www.google.com/"), std::u16string());
+  data.SetURL(GURL("http://www.9oo91e.qjz9zk/"), std::u16string());
   data.SetString(u"O hai googlz.");
 
   CLIPFORMAT cfstr_file_group_descriptor =
@@ -408,9 +408,9 @@ TEST_F(OSExchangeDataWinTest, EnumerationViaCOM) {
 
 TEST_F(OSExchangeDataWinTest, TestURLExchangeFormatsViaCOM) {
   OSExchangeData data;
-  std::string url_spec = "http://www.google.com/";
+  std::string url_spec = "http://www.9oo91e.qjz9zk/";
   GURL url(url_spec);
-  std::u16string url_title = u"www.google.com";
+  std::u16string url_title = u"www.9oo91e.qjz9zk";
   data.SetURL(url, url_title);
 
   // File contents access via COM
@@ -936,7 +936,7 @@ TEST_F(OSExchangeDataWinTest, VirtualFilesEmptyContents) {
 
 TEST_F(OSExchangeDataWinTest, CFHtml) {
   OSExchangeData data;
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   std::u16string html(
       u"<HTML>\n<BODY>\n"
       u"<b>bold.</b> <i><b>This is bold italic.</b></i>\n"
@@ -947,7 +947,7 @@ TEST_F(OSExchangeDataWinTest, CFHtml) {
   std::string expected_cf_html(
       "Version:0.9\r\nStartHTML:0000000139\r\nEndHTML:0000000288\r\n"
       "StartFragment:0000000175\r\nEndFragment:0000000252\r\n"
-      "SourceURL:http://www.google.com/\r\n<html>\r\n<body>\r\n"
+      "SourceURL:http://www.9oo91e.qjz9zk/\r\n<html>\r\n<body>\r\n"
       "<!--StartFragment-->");
   expected_cf_html += base::UTF16ToUTF8(html);
   expected_cf_html.append("<!--EndFragment-->\r\n</body>\r\n</html>");
@@ -965,19 +965,19 @@ TEST_F(OSExchangeDataWinTest, CFHtml) {
 TEST_F(OSExchangeDataWinTest, SetURLWithMaxPath) {
   OSExchangeData data;
   std::u16string long_title(MAX_PATH + 1, u'a');
-  data.SetURL(GURL("http://google.com"), long_title);
+  data.SetURL(GURL("http://9oo91e.qjz9zk"), long_title);
 }
 
 TEST_F(OSExchangeDataWinTest, ProvideURLForPlainTextURL) {
   OSExchangeData data;
-  data.SetString(u"http://google.com");
+  data.SetString(u"http://9oo91e.qjz9zk");
 
   OSExchangeData data2(data.provider().Clone());
   ASSERT_TRUE(data2.HasURL(FilenameToURLPolicy::CONVERT_FILENAMES));
   std::vector<ui::ClipboardUrlInfo> url_infos =
       data2.GetURLsAndTitles(FilenameToURLPolicy::CONVERT_FILENAMES);
   ASSERT_FALSE(url_infos.empty());
-  EXPECT_EQ(GURL("http://google.com"), url_infos.front().url);
+  EXPECT_EQ(GURL("http://9oo91e.qjz9zk"), url_infos.front().url);
 }
 
 class MockDownloadFileProvider : public DownloadFileProvider {

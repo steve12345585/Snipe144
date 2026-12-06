@@ -201,7 +201,7 @@ struct SerializeObject {
 
 // IMPORTANT: When making updates to the PageState serialization code, be sure
 // to first read
-// https://chromium.googlesource.com/chromium/src/+/main/docs/modifying_session_history_serialization.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/modifying_session_history_serialization.md
 
 // Version ID of serialized format.
 // 11: Min version

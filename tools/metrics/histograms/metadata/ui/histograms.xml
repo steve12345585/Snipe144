@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Views histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -126,24 +126,24 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bubble.{BubbleName}.CloseReason" enum="WidgetClosedReason"
     expires_after="2026-01-25">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>dayeung@chromium.org</owner>
-  <owner>temao@chromium.org</owner>
-  <owner>yuhengh@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>yuhengh@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>Records the reason a bubble was closed.</summary>
   <token key="BubbleName" variants="BubbleName"/>
 </histogram>
 
 <histogram name="Bubble.{BubbleName}.CreateToPresentationTime" units="ms"
     expires_after="2026-01-25">
-  <owner>temao@chromium.org</owner>
-  <owner>yuhengh@chromium.org</owner>
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>dayeung@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>yuhengh@ch40m1um.qjz9zk</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time it takes from a bubble construction to when the compositor
     finishes the first presentation.
@@ -153,12 +153,12 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bubble.{BubbleName}.CreateToVisibleTime" units="ms"
     expires_after="2026-01-25">
-  <owner>temao@chromium.org</owner>
-  <owner>yuhengh@chromium.org</owner>
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>dayeung@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>yuhengh@ch40m1um.qjz9zk</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time it takes from a bubble construction to when the bubble
     becomes visible.
@@ -168,20 +168,20 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bubble.{BubbleName}.TimeVisible" units="ms"
     expires_after="2026-01-25">
-  <owner>yuhengh@chromium.org</owner>
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>dayeung@chromium.org</owner>
-  <owner>temao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>yuhengh@ch40m1um.qjz9zk</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>Records the time a bubble is visible.</summary>
   <token key="BubbleName" variants="BubbleName"/>
 </histogram>
 
 <histogram name="ContextMenu.LensSupportStatus" enum="LensSupportStatus"
     expires_after="2026-05-24">
-  <owner>benwgold@google.com</owner>
-  <owner>lens-chrome@google.com</owner>
+  <owner>benwgold@9oo91e.qjz9zk</owner>
+  <owner>lens-chrome@9oo91e.qjz9zk</owner>
   <summary>
     Whether the user supports the Lens intent and if not, the reason why.
     Recorded only if the feature is enabled when the long-press context menu is
@@ -193,8 +193,8 @@ chromium-metrics-reviews@google.com.
     enum="ContextMenuOptionAndroid" expires_after="never">
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>twellington@chromium.org</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>twellington@ch40m1um.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     {Type}
 
@@ -209,8 +209,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextMenu.SelectedOptionDesktop{ContextMenuTypeDesktop}"
     enum="ContextMenuOptionDesktop" expires_after="2026-05-24">
-  <owner>avi@chromium.org</owner>
-  <owner>mpearson@chromium.org</owner>
+  <owner>avi@ch40m1um.qjz9zk</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <summary>
     The option that the user selected from a context menu on desktop. This is
     logged on desktop only; check out ContextMenu.SelectedOptionIOS for iOS, and
@@ -236,9 +236,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextMenu.Shown{Type}" enum="BooleanPresent"
     expires_after="2026-05-03">
-  <owner>mpearson@chromium.org</owner>
-  <owner>twellington@chromium.org</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>twellington@ch40m1um.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     {Type}
 
@@ -257,8 +257,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextMenu.TimeToSelectShare" units="ms"
     expires_after="2023-02-19">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it takes to press on &quot;Share&quot; from the time
     context menu is shown. Android only.
@@ -267,7 +267,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ContextMenu.ViewsTextServices.Emoji" enum="Boolean"
     expires_after="2023-10-08">
-  <owner>yyushkina@chromium.org</owner>
+  <owner>yyushkina@ch40m1um.qjz9zk</owner>
   <summary>
     Number of times the emoji item in the views text services context menu is
     used.
@@ -276,8 +276,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DefaultBrowser.InfoBar.TimesShownBeforeAccept" units="count"
     expires_after="2026-01-18">
-  <owner>agale@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>agale@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     Times the default browser info bar has been shown before the user accepted
     the prompt.
@@ -286,8 +286,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DefaultBrowser.InfoBar.UserInteraction"
     enum="DefaultBrowserInfoBarUserInteraction" expires_after="2026-05-24">
-  <owner>pmonette@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     Possible user interactions with the default browser info bar.
   </summary>
@@ -295,8 +295,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DefaultBrowser.PinInfoBar.UserInteraction"
     enum="PinInfoBarUserInteraction" expires_after="2026-07-17">
-  <owner>jessemckenna@google.com</owner>
-  <owner>davidbienvenu@chromium.org</owner>
+  <owner>jessemckenna@9oo91e.qjz9zk</owner>
+  <owner>davidbienvenu@ch40m1um.qjz9zk</owner>
   <summary>
     User interaction with the pin-to-taskbar infobar (e.g., accepted, ignored,
     dismissed).
@@ -307,8 +307,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Used to keep track of desktop browser ecosystem. -->
 
-  <owner>gab@chromium.org</owner>
-  <owner>pmonette@chromium.org</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
+  <owner>pmonette@ch40m1um.qjz9zk</owner>
   <summary>
     Whether Chrome was the default browser when it started up.
 
@@ -329,10 +329,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DefaultBrowser.{DefaultBrowserEntrypointType}.Interaction"
     enum="DefaultBrowserUserInteraction" expires_after="2026-07-01">
-  <owner>alsan@chromium.org</owner>
-  <owner>atharvmaan@chromium.org</owner>
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>chrome-desktop-ui-waterloo@google.com</owner>
+  <owner>alsan@ch40m1um.qjz9zk</owner>
+  <owner>atharvmaan@ch40m1um.qjz9zk</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ui-waterloo@9oo91e.qjz9zk</owner>
   <summary>
     Records the action taken by user when presented with an option to set Chrome
     as the default browser from {DefaultBrowserEntrypointType}.
@@ -341,10 +341,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DefaultBrowser.{DefaultBrowserEntrypointType}.Shown"
     units="count" expires_after="2026-07-01">
-  <owner>alsan@chromium.org</owner>
-  <owner>atharvmaan@chromium.org</owner>
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>chrome-desktop-ui-waterloo@google.com</owner>
+  <owner>alsan@ch40m1um.qjz9zk</owner>
+  <owner>atharvmaan@ch40m1um.qjz9zk</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ui-waterloo@9oo91e.qjz9zk</owner>
   <summary>
     Records how many times {DefaultBrowserEntrypointType} entrypoint was shown
     to the user.
@@ -353,10 +353,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DefaultBrowser.{DefaultBrowserSetterType}.Result"
     enum="BooleanSuccess" expires_after="2026-07-01">
-  <owner>alsan@chromium.org</owner>
-  <owner>atharvmaan@chromium.org</owner>
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>chrome-desktop-ui-waterloo@google.com</owner>
+  <owner>alsan@ch40m1um.qjz9zk</owner>
+  <owner>atharvmaan@ch40m1um.qjz9zk</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ui-waterloo@9oo91e.qjz9zk</owner>
   <summary>
     Records whether setting Chrome as the default browser was successful using
     {DefaultBrowserSetterType}.
@@ -365,10 +365,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DefaultBrowser.{DefaultBrowserStateValidator}Result"
     enum="DefaultBrowserStateValidationResult" expires_after="2026-11-25">
-  <owner>alsan@chromium.org</owner>
-  <owner>atharvmaan@chromium.org</owner>
-  <owner>koretadaniel@chromium.org</owner>
-  <owner>chrome-desktop-ui-waterloo@google.com</owner>
+  <owner>alsan@ch40m1um.qjz9zk</owner>
+  <owner>atharvmaan@ch40m1um.qjz9zk</owner>
+  <owner>koretadaniel@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-ui-waterloo@9oo91e.qjz9zk</owner>
   <summary>
     Only logged on Windows.
 
@@ -386,8 +386,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InitialWebUI.ReloadButton.ChangeVisibleModeToNextPaintIn{VisibleMode}"
     units="ms" expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the latency from the initiation of a visible mode change to the
     first paint of the button in the new {VisibleMode} mode, i.e. the duration
@@ -407,8 +407,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InitialWebUI.ReloadButton.InputCount"
     enum="ReloadButtonInputType" expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of times the ReloadButton is activated, sliced by input
     type.
@@ -420,8 +420,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InitialWebUI.ReloadButton.InputToNextPaint{InputType}"
     units="ms" expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the latency from a {InputType} input event to the next paint of the
     button.
@@ -437,8 +437,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InitialWebUI.ReloadButton.InputToReload{InputType}" units="ms"
     expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the latency from a {InputType} input event to the completion of the
     browser's reload command execution.
@@ -454,8 +454,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InitialWebUI.ReloadButton.InputToStop{InputType}" units="ms"
     expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the latency from a {InputType} input event to the completion of the
     browser's stop command execution.
@@ -471,8 +471,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InitialWebUI.ReloadButton.MouseHoverToNextPaint" units="ms"
     expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from a mouseenter event on the ReloadButton to the
     completion of its immediate visual update (e.g., painted in hovered state).
@@ -484,8 +484,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="InitialWebUI.ReloadButton.MousePressToNextPaint" units="ms"
     expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from a mousedown event on the ReloadButton to the
     completion of its immediate visual update (e.g., painted in pressed state).
@@ -500,8 +500,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InitialWebUI.Startup{SessionRestore}.BrowserWindow.FirstPaint{StartupTemperature}"
     units="ms" expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time from {SessionRestore} browser application startup to the
     first presentation of the browser window onto the
@@ -525,8 +525,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InitialWebUI.Startup{SessionRestore}.ReloadButton.FirstContentfulPaint{StartupTemperature}"
     units="ms" expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time spent initializing a newly constructed ReloadButton in the
     {SessionRestore} browser application startup with pre/post InitialWebUI
@@ -554,8 +554,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="InitialWebUI.Startup{SessionRestore}.ReloadButton.FirstPaint{StartupTemperature}"
     units="ms" expires_after="2026-04-30">
-  <owner>mych@chromium.org</owner>
-  <owner>chrome-waap-eng@google.com</owner>
+  <owner>mych@ch40m1um.qjz9zk</owner>
+  <owner>chrome-waap-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the time spent initializing a newly constructed ReloadButton in the
     {SessionRestore} browser application startup with pre/post InitialWebUI
@@ -580,8 +580,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="ListMenuUtils.SetupCallbacksRecursively.Duration"
     units="microseconds" expires_after="2026-10-01">
-  <owner>jhimawan@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>jhimawan@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Timing histogram for ListMenuUtils#SetupCallbacksRecursively method.
   </summary>
@@ -589,8 +589,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="MenuModelBridge.AddExtensionItems.Duration"
     units="microseconds" expires_after="2026-10-01">
-  <owner>jhimawan@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>jhimawan@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Timing histogram for MenuModelBridge#AddExtensionItems method. This is
     recorded only for clients with high-resolution clocks.
@@ -599,8 +599,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="RenderTextHarfBuzz.GetFallbackFontsTime" units="ms"
     expires_after="2026-09-14">
-  <owner>dayeung@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Time retrieve the fallback fonts on the system used for
     RenderTextHarfBuzz::ShapeRuns. This metric is known to be quite slow on bad
@@ -610,8 +610,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="RenderTextHarfBuzz.GetFallbackFontTime" units="ms"
     expires_after="2026-11-16">
-  <owner>dayeung@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Time retrieve the preferred fallback font on the system used for
     RenderTextHarfBuzz::ShapeRuns. Fallback font is determined based on the
@@ -621,15 +621,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="RenderTextHarfBuzz.MissingGlyphCount" units="count"
     expires_after="2025-07-13">
-  <owner>dayeung@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>Count of missing glyphs at the end of text shaping.</summary>
 </histogram>
 
 <histogram name="RenderTextHarfBuzz.ShapeRunsFallback" enum="ShapeRunFallback"
     expires_after="2026-05-24">
-  <owner>dayeung@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     This metric records the fallback font mechanism required to complete the
     shaping of a text.
@@ -638,8 +638,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="RenderTextHarfBuzz.ShapeRunsWithFallbackFontsTime" units="ms"
     expires_after="2026-05-10">
-  <owner>dayeung@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Time to perform RenderTextHarfBuzz::ShapeRuns with retrieved the fallback
     fonts. This metric is known to be quite slow on bad cases.
@@ -648,8 +648,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="RenderViewContextMenu.OpenLinkAsProfile" enum="OpenLinkAs"
     expires_after="2026-02-22">
-  <owner>droger@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>droger@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     Count the clicks and displays of renderer view context menu item Open Link
     as Profile, as well as Open Link in Incognito Window for comparison. If Open
@@ -661,9 +661,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="RenderViewContextMenu.Shown" enum="RenderViewContextMenuItem"
     expires_after="2026-05-24">
-  <owner>avi@chromium.org</owner>
-  <owner>edwardjung@chromium.org</owner>
-  <owner>mpearson@chromium.org</owner>
+  <owner>avi@ch40m1um.qjz9zk</owner>
+  <owner>edwardjung@ch40m1um.qjz9zk</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
   <summary>Count of renderer view context menu items shown.</summary>
 </histogram>
 
@@ -671,9 +671,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>avi@chromium.org</owner>
-  <owner>mpearson@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>avi@ch40m1um.qjz9zk</owner>
+  <owner>mpearson@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     Count of renderer view context menu items (Only commands now) used. Note
     that this counts cases where the context menu item is used, but the item has
@@ -695,7 +695,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Required as long as snackbars exist. -->
 
-  <owner>pavely@chromium.org</owner>
+  <owner>pavely@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ui/messages/OWNERS</owner>
   <summary>
     Records the identifier of a snackbar every time one is shown.
@@ -710,8 +710,8 @@ fully rolled out. We want teams that add their features to Chrome Labs to
 continue to have access to metrics on how many users enable (or disable) their
 features through Chrome Labs. -->
 
-  <owner>elainechien@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>elainechien@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome Labs features user-facing experiments through a button in the
     toolbar.
@@ -729,8 +729,8 @@ features through Chrome Labs. -->
 
 <histogram name="Views.ColorProviderCacheSize" units="entries"
     expires_after="2026-01-11">
-  <owner>tluk@chromium.org</owner>
-  <owner>skau@chromium.org</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>skau@ch40m1um.qjz9zk</owner>
   <summary>
     Records the size of the ColorProviderManager cache when a new ColorProvider
     is generated. New entries are generated when a client requests a
@@ -742,9 +742,9 @@ features through Chrome Labs. -->
 
 <histogram name="Views.InvalidatesDuringLayout" units="count"
     expires_after="2026-05-17">
-  <owner>dpranke@chromium.org</owner>
-  <owner>elainechien@chromium.org</owner>
-  <owner>kylixrd@chromium.org</owner>
+  <owner>dpranke@ch40m1um.qjz9zk</owner>
+  <owner>elainechien@ch40m1um.qjz9zk</owner>
+  <owner>kylixrd@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of times a view's InvalidateLayout() method is called
     during a Layout() call. Calling InvalidateLayout() during a layout call
@@ -754,9 +754,9 @@ features through Chrome Labs. -->
 
 <histogram name="Views.LayoutCallDepth" units="count"
     expires_after="2025-07-06">
-  <owner>dpranke@chromium.org</owner>
-  <owner>elainechien@chromium.org</owner>
-  <owner>kylixrd@chromium.org</owner>
+  <owner>dpranke@ch40m1um.qjz9zk</owner>
+  <owner>elainechien@ch40m1um.qjz9zk</owner>
+  <owner>kylixrd@ch40m1um.qjz9zk</owner>
   <summary>
     The maximum reentrant call depth seen during a view's layout. Normally this
     value will be one (Layout() was not reentered). But, we know Layout() is
@@ -768,9 +768,9 @@ features through Chrome Labs. -->
 
 <histogram name="Views.UnnecessaryLayouts" units="count"
     expires_after="2025-07-06">
-  <owner>elainechien@chromium.org</owner>
-  <owner>kylixrd@chromium.org</owner>
-  <owner>pkasting@chromium.org</owner>
+  <owner>elainechien@ch40m1um.qjz9zk</owner>
+  <owner>kylixrd@ch40m1um.qjz9zk</owner>
+  <owner>pkasting@ch40m1um.qjz9zk</owner>
   <summary>
     Records excess layouts of a view that will not be visible. This includes
     doing more than one layout between paints, or any layouts after the final
@@ -784,9 +784,9 @@ features through Chrome Labs. -->
 <histogram
     name="Views.{Process}.NumColorProvidersInitializedDuringOnNativeThemeUpdated"
     units="providers" expires_after="2026-05-17">
-  <owner>pkasting@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>skau@chromium.org</owner>
+  <owner>pkasting@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>skau@ch40m1um.qjz9zk</owner>
   <summary>
     Records the number of ColorProvider instances constructed and initialized by
     the ColorProviderManager following a NativeTheme update in a {Process}
@@ -801,9 +801,9 @@ features through Chrome Labs. -->
 
 <histogram name="Views.{Process}.TimeSpentInitializingColorProvider" units="ms"
     expires_after="2026-01-11">
-  <owner>pkasting@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>skau@chromium.org</owner>
+  <owner>pkasting@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>skau@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time spent initializing a newly constructed ColorProvider
     instance in a {Process} process. The timer starts immediately before the
@@ -818,9 +818,9 @@ features through Chrome Labs. -->
 
 <histogram name="Views.{Process}.TimeSpentProcessingOnNativeThemeUpdatedEvent"
     units="ms" expires_after="2026-01-11">
-  <owner>pkasting@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>skau@chromium.org</owner>
+  <owner>pkasting@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>skau@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time spent synchronously processing the the
     NotifyOnNativeThemeUpdated() event in a {Process} process. The timer starts
@@ -835,8 +835,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUI.ColorsStylesheetServingDuration" units="ms"
     expires_after="2026-04-05">
-  <owner>skau@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>skau@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time in milliseconds to generate chrome://theme/colors.css and queue it
@@ -849,16 +849,16 @@ features through Chrome Labs. -->
 
 <histogram name="WebUI.CreatedForUrl" enum="WebUIUrlHashes"
     expires_after="2026-05-17">
-  <owner>dpapad@chromium.org</owner>
-  <owner>chrome-webui@google.com</owner>
+  <owner>dpapad@ch40m1um.qjz9zk</owner>
+  <owner>chrome-webui@9oo91e.qjz9zk</owner>
   <summary>URLs for which Chrome creates WebUIControllers.</summary>
 </histogram>
 
 <histogram name="WebUI.Settings.PathVisited" enum="WebUISettingsPathHashes"
     expires_after="2026-05-03">
-  <owner>dschuyler@chromium.org</owner>
-  <owner>tbuckley@chromium.org</owner>
-  <owner>bettes@chromium.org</owner>
+  <owner>dschuyler@ch40m1um.qjz9zk</owner>
+  <owner>tbuckley@ch40m1um.qjz9zk</owner>
+  <owner>bettes@ch40m1um.qjz9zk</owner>
   <summary>
     Paths within chrome://settings visited. For evaluating popularity and
     priorities for chrome://settings GUI. Note that this metric used to include
@@ -871,9 +871,9 @@ features through Chrome Labs. -->
 
 <histogram name="WebUI.ShownUrl" enum="WebUIUrlHashes"
     expires_after="2026-04-05">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>dpapad@chromium.org</owner>
-  <owner>chrome-webui@google.com</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>dpapad@ch40m1um.qjz9zk</owner>
+  <owner>chrome-webui@9oo91e.qjz9zk</owner>
   <summary>
     WebUI URLs that are shown to the user. For WebUIs that don't have a WebUI
     object (e.g. chrome://dino), recorded on the network request. For others,
@@ -886,9 +886,9 @@ features through Chrome Labs. -->
 
 <histogram name="WebUI.TopChrome.Preload.Reason" enum="WebUIPreloadReason"
     expires_after="2026-03-29">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     The reason of preloading a WebUI. Logged when a preloaded WebUI is created.
   </summary>
@@ -896,11 +896,11 @@ features through Chrome Labs. -->
 
 <histogram name="WebUI.TopChrome.Preload.Result" enum="WebUIPreloadResult"
     expires_after="2026-03-29">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>dayeung@chromium.org</owner>
-  <owner>elainechien@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>dayeung@ch40m1um.qjz9zk</owner>
+  <owner>elainechien@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     The result of attempting to use a preloaded WebUI when a new Top Chrome
     WebUI is requested.
@@ -909,8 +909,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUI.TopChrome.RequestToFCP{WebUIName}" units="ms"
     expires_after="2026-04-19">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>chrome-webui-for-features@google.com</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-webui-for-features@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Measures the time elapsed from the initiation of a WebUI request to its
@@ -923,8 +923,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUI.TopChrome.RequestToLCP{WebUIName}" units="ms"
     expires_after="2026-04-19">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>chrome-webui-for-features@google.com</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-webui-for-features@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Measures the time elapsed from the initiation of a WebUI request to its
@@ -937,9 +937,9 @@ features through Chrome Labs. -->
 
 <histogram name="WebUI.WebUIURLLoaderFactory.URLRequestLoadTime" units="ms"
     expires_after="2022-10-30">
-  <owner>dpapad@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>dpapad@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     The elapsed time for URL requests made through the WebUIURLLoaderFactory.
     The reported duration is the time spent in the browser process from the
@@ -949,8 +949,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUICodeCache.FeatureEnabled" enum="Boolean"
     expires_after="2025-06-08">
-  <owner>temao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>temao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     True if WebUICodeCache feature is enabled. This counts the number of times
     generated WebUICodeCache JS code cache is instantiated.
@@ -959,8 +959,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.CloseAction" enum="WebUITabStripCloseActions"
     expires_after="2025-11-12">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     The WebUI tab strip is a more touch-friendly tab strip used in place of
     Chrome's native tab strip in some cases. It can be opened and closed. This
@@ -970,8 +970,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.CloseTabAction"
     enum="WebUITabStripCloseTabActions" expires_after="2025-11-12">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     The WebUI tab strip is a more touch-friendly tab strip used in place of
     Chrome's native tab strip in some cases. This records how a user closed a
@@ -981,8 +981,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.LoadCompletedTime" units="ms"
     expires_after="2026-05-17">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time between the RenderFrameHost StartProvisionalLoad event
     and the RenderFrameHost DocumentOnLoadCompleted event for the WebUI tab
@@ -994,8 +994,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.LoadDocumentTime" units="ms"
     expires_after="2026-05-17">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time between the RenderFrameHost StartProvisionalLoad and
     DidFinishDocumentLoad events for the WebUI tab strip page. This happens once
@@ -1007,8 +1007,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.OpenAction" enum="WebUITabStripOpenActions"
     expires_after="2026-04-19">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     The WebUI tab strip is a more touch-friendly tab strip used in place of
     Chrome's native tab strip in some cases. It can be opened and closed. This
@@ -1018,8 +1018,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.OpenDuration" units="ms"
     expires_after="2026-05-17">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     The WebUI tab strip is a more touch-friendly tab strip used in place of
     Chrome's native tab strip in some cases. It can be opened and closed. This
@@ -1029,8 +1029,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.TabActivation" units="ms"
     expires_after="2025-11-12">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     WebUI Tabstrip: Time from activating a tab from WebUI to receiving an
     activation notification in WebUI.
@@ -1039,8 +1039,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.TabCreation{WebUITabStripTabCount}" units="ms"
     expires_after="2025-11-12">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     WebUI Tabstrip: Time needed to create all of the tab elements at launch.
     {WebUITabStripTabCount}
@@ -1049,8 +1049,8 @@ features through Chrome Labs. -->
 
 <histogram name="WebUITabStrip.TabDataReceived{WebUITabStripTabCount}"
     units="ms" expires_after="2025-11-12">
-  <owner>robliao@chromium.org</owner>
-  <owner>tluk@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
   <summary>
     WebUI Tabstrip: Time from requesting the tab data to receiving the data.
     {WebUITabStripTabCount}
@@ -1059,15 +1059,15 @@ features through Chrome Labs. -->
 
 <histogram name="WrenchMenu.MenuAction" enum="WrenchMenuAction"
     expires_after="2026-05-03">
-  <owner>ainslie@chromium.org</owner>
-  <owner>edwardjung@chromium.org</owner>
+  <owner>ainslie@ch40m1um.qjz9zk</owner>
+  <owner>edwardjung@ch40m1um.qjz9zk</owner>
   <summary>Number of times that each menu item is clicked.</summary>
 </histogram>
 
 <histogram name="WrenchMenu.TimeToAction.{Action}" units="ms"
     expires_after="2026-05-03">
-  <owner>ainslie@chromium.org</owner>
-  <owner>edwardjung@chromium.org</owner>
+  <owner>ainslie@ch40m1um.qjz9zk</owner>
+  <owner>edwardjung@ch40m1um.qjz9zk</owner>
   <summary>
     The time a user takes to select a menu item after opening the menu.
   </summary>

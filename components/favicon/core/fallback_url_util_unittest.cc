@@ -26,9 +26,9 @@ TEST(FallbackURLUtilTest, GetFallbackIconText) {
       {"this is not an URL", u""},
       {"!@#$%^&*()", u""},
       // Test URLs with a domain in the registry.
-      {"http://www.google.com/", u"G"},
+      {"http://www.9oo91e.qjz9zk/", u"G"},
       {"ftp://GOogLE.com/", u"G"},
-      {"https://www.google.com:8080/path?query#ref", u"G"},
+      {"https://www.9oo91e.qjz9zk:8080/path?query#ref", u"G"},
       {"http://www.amazon.com", u"A"},
       {"http://zmzaon.co.uk/", u"Z"},
       {"http://w-3.137.org", u"1"},

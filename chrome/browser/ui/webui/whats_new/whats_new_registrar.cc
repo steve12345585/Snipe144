@@ -32,35 +32,35 @@ void RegisterWhatsNewModules(whats_new::WhatsNewRegistry* registry) {
   // Register modules here.
   // 129
   registry->RegisterModule(
-      WhatsNewModule("Googlepayreauth", "vinnypersky@google.com",
+      WhatsNewModule("Googlepayreauth", "vinnypersky@9oo91e.qjz9zk",
                      BrowserCommand::kOpenPaymentsSettings));
 
   registry->RegisterModule(
-      WhatsNewModule(::features::kReadAnythingReadAloud, "trewin@google.com"));
+      WhatsNewModule(::features::kReadAnythingReadAloud, "trewin@9oo91e.qjz9zk"));
 
   // M138
   registry->RegisterModule(
-      WhatsNewModule("TabGroupsSync", "dpenning@google.com"));
+      WhatsNewModule("TabGroupsSync", "dpenning@9oo91e.qjz9zk"));
 
   // M142
   registry->RegisterModule(WhatsNewModule(::features::kSideBySide,
-                                          "agale@google.com",
+                                          "agale@9oo91e.qjz9zk",
                                           BrowserCommand::kOpenSplitView));
   // M143
   registry->RegisterModule(
-      WhatsNewModule(::syncer::kSyncAccountSettings, "vizcay@google.com",
+      WhatsNewModule(::syncer::kSyncAccountSettings, "vizcay@9oo91e.qjz9zk",
                      BrowserCommand::kOpenAutofillSettings));
 
   // M144
 #if BUILDFLAG(ENABLE_PDF)
   registry->RegisterModule(
-      WhatsNewModule(chrome_pdf::features::kPdfInk2, "andyphan@chromium.org"));
+      WhatsNewModule(chrome_pdf::features::kPdfInk2, "andyphan@ch40m1um.qjz9zk"));
 #endif  // BUILDFLAG(ENABLE_PDF)
 
   // M144
 #if BUILDFLAG(ENABLE_PDF_SAVE_TO_DRIVE)
   registry->RegisterModule(WhatsNewModule(chrome_pdf::features::kPdfSaveToDrive,
-                                          "faizur@google.com"));
+                                          "faizur@9oo91e.qjz9zk"));
 #endif  // BUILDFLAG(ENABLE_PDF_SAVE_TO_DRIVE)
 }
 
@@ -68,7 +68,7 @@ void RegisterWhatsNewEditions(whats_new::WhatsNewRegistry* registry) {
   // Register editions here.
 #if BUILDFLAG(ENABLE_GLIC)
   registry->RegisterEdition(WhatsNewEdition(
-      ::features::kGlicRollout, "tommasin@chromium.org",
+      ::features::kGlicRollout, "tommasin@ch40m1um.qjz9zk",
       std::vector<BrowserCommand>{BrowserCommand::kOpenGlic,
                                   BrowserCommand::kOpenGlicSettings,
                                   BrowserCommand::kPrewarmGlicFre}));

@@ -394,7 +394,7 @@ bool ShouldDeleteProfile(const base::CommandLine& cmd_line,
 }
 
 // Removes XP-era filetype registration making Chrome the default browser.
-// MSDN (see http://msdn.microsoft.com/library/windows/desktop/cc144148.aspx)
+// MSDN (see http://msdn.m1cr050ft.qjz9zk/library/windows/desktop/cc144148.aspx)
 // tells us not to do this, but certain applications break following
 // uninstallation if we don't.
 void RemoveFiletypeRegistration(const InstallerState& installer_state,
@@ -697,7 +697,7 @@ bool DeleteChromeRegistrationKeys(const InstallerState& installer_state,
       install_static::GetBaseAppName().append(browser_entry_suffix));
 
   // Delete the App Paths and Applications keys that let Explorer find Chrome:
-  // http://msdn.microsoft.com/en-us/library/windows/desktop/ee872121
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ee872121
   std::wstring app_key(ShellUtil::kRegClasses);
   app_key.push_back(base::FilePath::kSeparators[0]);
   app_key.append(L"Applications");
@@ -711,7 +711,7 @@ bool DeleteChromeRegistrationKeys(const InstallerState& installer_state,
   DeleteRegistryKey(root, app_path_key, WorkItem::kWow64Default);
 
   // Cleanup OpenWithList and OpenWithProgids:
-  // http://msdn.microsoft.com/en-us/library/bb166549
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/bb166549
   std::wstring file_assoc_key;
   std::wstring open_with_list_key;
   std::wstring open_with_progids_key;
@@ -771,7 +771,7 @@ bool DeleteChromeRegistrationKeys(const InstallerState& installer_state,
 void RemoveChromeLegacyRegistryKeys(const base::FilePath& chrome_exe) {
   // We used to register Chrome to handle crx files, but this turned out
   // to be not worth the hassle. Remove these old registry entries if
-  // they exist. See: http://codereview.chromium.org/210007
+  // they exist. See: http://codereview.ch40m1um.qjz9zk/210007
 
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
   const wchar_t kChromeExtProgId[] = L"ChromeExt";

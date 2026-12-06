@@ -97,7 +97,7 @@ TEST_F(BookmarkCounterTest, CountWithPeriod) {
   bookmarks::test::WaitForBookmarkModelToLoad(model());
   base::Time now = base::Time::Now();
   AddNodes("1 2 3 ");
-  GURL url("https://google.com");
+  GURL url("https://9oo91e.qjz9zk");
   const bookmarks::BookmarkNode* node1 =
       model()->AddURL(model()->bookmark_bar_node(), 0, u"4", url);
   model()->SetDateAdded(node1, now - base::Minutes(30));

@@ -254,7 +254,7 @@ constexpr base::FeatureParam<std::string> kHashPrefixRealTimeLookupsKeyFetchUrl{
     &kHashPrefixRealTimeLookups,
     "SafeBrowsingHashPrefixRealTimeLookupsKeyFetchUrl",
     /*default_value=*/
-    "https://safebrowsingohttpgateway.googleapis.com/v1/ohttp/hpkekeyconfig"};
+    "https://safebrowsingohttpgateway.9oo91eapis.qjz9zk/v1/ohttp/hpkekeyconfig"};
 
 BASE_FEATURE(kHashPrefixRealTimeLookupsSamplePing,
              "SafeBrowsingHashPrefixRealTimeLookupsSamplePing",

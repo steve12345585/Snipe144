@@ -63,17 +63,17 @@ def normalize_channel(channel):
     if channel == "stable":
         return (
             "stable",
-            "https://chromereleases.googleblog.com/search/label/Stable%20updates",
+            "https://chromereleases.9oo91eblog.qjz9zk/search/label/Stable%20updates",
         )
     elif channel in ["beta", "testing"]:
         return (
             "beta",
-            "https://chromereleases.googleblog.com/search/label/Beta%20updates",
+            "https://chromereleases.9oo91eblog.qjz9zk/search/label/Beta%20updates",
         )
     elif channel in ["dev", "unstable", "alpha"]:
         return (
             "unstable",
-            "https://chromereleases.googleblog.com/search/label/Dev%20updates",
+            "https://chromereleases.9oo91eblog.qjz9zk/search/label/Dev%20updates",
         )
     elif channel == "canary":
         return "canary", "N/A"

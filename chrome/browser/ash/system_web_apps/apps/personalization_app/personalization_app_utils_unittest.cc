@@ -121,7 +121,7 @@ TEST_F(PersonalizationAppUtilsTest, IsEligibleForSeaPenNoProfile) {
 }
 
 TEST_F(PersonalizationAppUtilsTest, IsEligibleForSeaPenGoogler) {
-  const std::string email = "user@google.com";
+  const std::string email = "user@9oo91e.qjz9zk";
   auto* googler_profile = profile_manager().CreateTestingProfile(email);
   googler_profile->GetProfilePolicyConnector()->OverrideIsManagedForTesting(
       true);

@@ -700,7 +700,7 @@ TEST_F(AutocompleteControllerTest, UpdateResult_ZPSEnabledAndShownInSession) {
   TemplateURLData turl_data;
   turl_data.SetShortName(u"Keyword");
   turl_data.SetKeyword(u"keyword");
-  turl_data.SetURL("https://google.com/search?q={searchTerms}");
+  turl_data.SetURL("https://9oo91e.qjz9zk/search?q={searchTerms}");
   controller_.template_url_service_->Add(
       std::make_unique<TemplateURL>(turl_data));
 
@@ -2071,7 +2071,7 @@ TEST_F(AutocompleteControllerTest, UpdateResult_ContextualSuggestionsAndLens) {
   TemplateURLData turl_data;
   turl_data.SetShortName(u"Keyword");
   turl_data.SetKeyword(u"keyword");
-  turl_data.SetURL("https://google.com/search?q={searchTerms}");
+  turl_data.SetURL("https://9oo91e.qjz9zk/search?q={searchTerms}");
   controller_.template_url_service_->Add(
       std::make_unique<TemplateURL>(turl_data));
 
@@ -2164,7 +2164,7 @@ TEST_F(AutocompleteControllerTest, ExtraHeaders) {
     TemplateURLData turl_data;
     turl_data.SetShortName(u"Keyword");
     turl_data.SetKeyword(u"keyword");
-    turl_data.SetURL("https://google.com/search?q={searchTerms}");
+    turl_data.SetURL("https://9oo91e.qjz9zk/search?q={searchTerms}");
     controller_.template_url_service_->Add(
         std::make_unique<TemplateURL>(turl_data));
   }
@@ -2177,7 +2177,7 @@ TEST_F(AutocompleteControllerTest, ExtraHeaders) {
   }
 
   const std::string expected_gemini_url =
-      "https://gemini.google.com/prompt?"
+      "https://gemini.9oo91e.qjz9zk/prompt?"
       "utm_source=chrome_omnibox&utm_medium=owned&utm_campaign=gemini_shortcut";
 
   {
@@ -2270,7 +2270,7 @@ TEST_F(AutocompleteControllerTest, ExtraHeaders) {
 
     controller_.SetMatchDestinationURL(&match);
     EXPECT_TRUE(match.extra_headers.empty());
-    EXPECT_EQ(match.destination_url, "https://google.com/search?q=search+term");
+    EXPECT_EQ(match.destination_url, "https://9oo91e.qjz9zk/search?q=search+term");
   }
 }
 
@@ -2345,18 +2345,18 @@ TEST_F(AutocompleteControllerTest,
                           TestSchemeClassifier());
   controller_.input_ = input;
 
-  // Populate template URL service with an entry for drive.google.com (to test
+  // Populate template URL service with an entry for drive.9oo91e.qjz9zk (to test
   // document provider) and a generic keyword entry.
   TemplateURLData drive_turl_data;
   drive_turl_data.SetShortName(u"Google Drive");
-  drive_turl_data.SetKeyword(u"drive.google.com");
-  drive_turl_data.SetURL("https://drive.google.com/search?q={searchTerms}");
+  drive_turl_data.SetKeyword(u"drive.9oo91e.qjz9zk");
+  drive_turl_data.SetURL("https://drive.9oo91e.qjz9zk/search?q={searchTerms}");
   controller_.template_url_service_->Add(
       std::make_unique<TemplateURL>(drive_turl_data));
   TemplateURLData turl_data;
   turl_data.SetShortName(u"Test Keyword");
   turl_data.SetKeyword(u"keyword");
-  turl_data.SetURL("https://google.com/search?q={searchTerms}");
+  turl_data.SetURL("https://9oo91e.qjz9zk/search?q={searchTerms}");
   controller_.template_url_service_->Add(
       std::make_unique<TemplateURL>(turl_data));
 
@@ -2386,8 +2386,8 @@ TEST_F(AutocompleteControllerTest,
         << AutocompleteProvider::TypeToString(provider->type());
   }
 
-  // For drive.google.com, run document provider.
-  controller_.input_.UpdateText(u"drive.google.com", 0, {});
+  // For drive.9oo91e.qjz9zk, run document provider.
+  controller_.input_.UpdateText(u"drive.9oo91e.qjz9zk", 0, {});
   excluded_provider_types = {
       AutocompleteProvider::TYPE_OPEN_TAB,
       AutocompleteProvider::TYPE_HISTORY_CLUSTER_PROVIDER,
@@ -2743,7 +2743,7 @@ TEST_F(AutocompleteControllerTest, ContextualQueryAppendsSearchboxStats) {
   turl_data.SetShortName(u"Contextual");
   turl_data.SetKeyword(u"contextual");
   turl_data.SetURL(
-      "https://google.com/search?q={searchTerms}/{google:assistedQueryStats}");
+      "https://9oo91e.qjz9zk/search?q={searchTerms}/{google:assistedQueryStats}");
   controller_.template_url_service_->Add(
       std::make_unique<TemplateURL>(turl_data));
 
@@ -2854,7 +2854,7 @@ TEST_F(AutocompleteControllerTest, UpdateAssociatedKeywords) {
                          bool is_featured_enterprise_search = false) {
     TemplateURLData turl_data;
     turl_data.SetShortName(u"name");
-    turl_data.SetURL("https://google.com/search?q={searchTerms}");
+    turl_data.SetURL("https://9oo91e.qjz9zk/search?q={searchTerms}");
     turl_data.is_active = TemplateURLData::ActiveStatus::kTrue;
     turl_data.SetKeyword(keyword);
     if (is_starter_pack) {

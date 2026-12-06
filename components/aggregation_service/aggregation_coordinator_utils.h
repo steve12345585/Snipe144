@@ -14,10 +14,10 @@
 namespace aggregation_service {
 
 inline constexpr std::string_view kDefaultAggregationCoordinatorAwsCloud =
-    "https://publickeyservice.msmt.aws.privacysandboxservices.com";
+    "https://publickeyservice.msmt.aws.pr1v4cy54ndb0xservices.qjz9zk";
 
 inline constexpr std::string_view kDefaultAggregationCoordinatorGcpCloud =
-    "https://publickeyservice.msmt.gcp.privacysandboxservices.com";
+    "https://publickeyservice.msmt.gcp.pr1v4cy54ndb0xservices.qjz9zk";
 
 COMPONENT_EXPORT(AGGREGATION_SERVICE)
 url::Origin GetDefaultAggregationCoordinatorOrigin();

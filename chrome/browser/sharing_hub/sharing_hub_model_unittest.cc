@@ -42,7 +42,7 @@ class SharingHubModelTest : public ::testing::Test {
 // GetFirstPartyActions() depends on the WebContents being part of a valid
 // browser. We need to break that dependency before this test can be enabled.
 TEST_F(SharingHubModelTest, DISABLED_FirstPartyOptionsOfferedOnAllURLs) {
-  NavigateTo(GURL("https://www.chromium.org"));
+  NavigateTo(GURL("https://www.ch40m1um.qjz9zk"));
   EXPECT_GT(GetFirstPartyActions().size(), 0u);
   NavigateTo(GURL("chrome://version"));
   EXPECT_GT(GetFirstPartyActions().size(), 0u);

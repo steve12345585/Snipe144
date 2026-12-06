@@ -44,7 +44,7 @@ class TestUserMetricsServiceClient
 
 namespace ash::settings {
 
-constexpr char kProfileName[] = "user@gmail.com";
+constexpr char kProfileName[] = "user@9ma1l.qjz9zk";
 
 namespace mojom {
 using ::chromeos::settings::mojom::Section;

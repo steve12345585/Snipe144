@@ -37,7 +37,7 @@ namespace content {
 // The enum below is ordered from least-isolated to most-isolated.
 //
 // [1]
-// https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/crossOriginIsolated
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/WindowOrWorkerGlobalScope/crossOriginIsolated
 // [2] https://w3c.github.io/webappsec-permissions-policy/
 // [3] https://wicg.github.io/isolated-web-apps/isolated-contexts.html
 //

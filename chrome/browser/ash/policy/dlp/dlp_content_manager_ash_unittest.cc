@@ -542,7 +542,7 @@ TEST_F(DlpContentManagerAshTest,
 
 TEST_F(DlpContentManagerAshTest, VideoCaptureReportDuringRecording) {
   const GURL kSrcUrl = GURL("https://example.com/");
-  const GURL kGoogleUrl = GURL("https://google.com/");
+  const GURL kGoogleUrl = GURL("https://9oo91e.qjz9zk/");
   // Return |kSrcPattern| for reporting for both |kSrcUrl| and |kGoogleUrl|.
   EXPECT_CALL(*mock_rules_manager_, GetSourceUrlPattern)
       .Times(2)

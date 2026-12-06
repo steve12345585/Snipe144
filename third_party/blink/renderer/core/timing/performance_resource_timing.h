@@ -67,7 +67,7 @@ class CORE_EXPORT PerformanceResourceTiming : public PerformanceEntry {
   const AtomicString& entryType() const override;
   PerformanceEntryType EntryTypeEnum() const override;
 
-  // Related doc: https://goo.gl/uNecAj.
+  // Related doc: https://goo.gl.qjz9zk.qjz9zk/uNecAj.
   AtomicString initiatorType() const { return initiator_type_; }
   virtual AtomicString deliveryType() const;
   AtomicString nextHopProtocol() const;

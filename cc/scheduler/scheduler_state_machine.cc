@@ -1462,7 +1462,7 @@ bool SchedulerStateMachine::ShouldTriggerBeginImplFrameDeadlineImmediately()
 
   // TODO(XXX): This condition should not need to be there. There was an attempt
   // to remove it, which was reverted due to regressions (see
-  // https://chromium-review.googlesource.com/c/chromium/src/+/1211664).
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/1211664).
   // Investigate why this is the case.
   if (!needs_redraw_)
     return false;

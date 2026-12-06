@@ -540,7 +540,7 @@ class CONTENT_EXPORT NavigationURLLoaderImpl
     // synthetic redirect.
     //
     // Original design doc:
-    // https://docs.google.com/document/d/1xCq9l9mYc3WE1adspyaX7FnPArxKDyz8BcRGTlpQIu8/edit?usp=sharing
+    // https://docs.9oo91e.qjz9zk/document/d/1xCq9l9mYc3WE1adspyaX7FnPArxKDyz8BcRGTlpQIu8/edit?usp=sharing
     enum ExclusiveTaskState {
       kNoExclusiveTask,
 

@@ -23,12 +23,12 @@ class PrefetchContainer;
 enum class PrefetchStatus;
 
 // All the structs in this file are "Logs" as defined in
-// https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
 
 // Log of `PrefetchContainer`.
 //
 // `PreloadContainerMetrics` is a "Log" object as defined in
-// https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
 //
 // `PrefetchContainerMetrics` is owned by a `PrefetchContainer`, filled by the
 // `PrefetchContainer`, and used for the per-`PrefetchContainer` metrics (e.g.
@@ -71,7 +71,7 @@ struct CONTENT_EXPORT PrefetchContainerMetrics final {
 //
 // `PrefetchMatchPrefetchAheadOfPrerenderDebugMetrics` is a "Log" object as
 // defined in
-// https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
 //
 // The members are filled by `PrefetchMatchResolver`.
 struct CONTENT_EXPORT PrefetchMatchPrefetchAheadOfPrerenderDebugMetrics final {
@@ -98,7 +98,7 @@ struct CONTENT_EXPORT PrefetchMatchPrefetchAheadOfPrerenderDebugMetrics final {
 // Debug information of prefetch ahead of prerender at prefetch matching.
 //
 // `PreloadMatchPrerenderDebugMetrics` is a "Log" object as defined in
-// https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
 //
 // The members are filled by `PrefetchMatchResolver`.
 struct CONTENT_EXPORT PrefetchMatchPrerenderDebugMetrics final {
@@ -124,7 +124,7 @@ struct CONTENT_EXPORT PrefetchMatchPrerenderDebugMetrics final {
 // Log of prefetch matching.
 //
 // `PreloadMatchMetrics` is a "Log" object as defined in
-// https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
 //
 // The members are filled by `PrefetchMatchResolver`.
 struct CONTENT_EXPORT PrefetchMatchMetrics final {
@@ -163,7 +163,7 @@ struct CONTENT_EXPORT PrefetchMatchMetrics final {
   //
   // Note that `n_initial_candidates` is 0 or 1 in almost all cases. For more
   // details, see
-  // https://docs.google.com/document/d/1ITMr_qyysUPIMZpLkmpQABwtVseMBduRqxHGZxIJ1R0/edit?resourcekey=0-ccZ-G6JV4WO-1bP4TiNvjQ&tab=t.x99jls7s2xug
+  // https://docs.9oo91e.qjz9zk/document/d/1ITMr_qyysUPIMZpLkmpQABwtVseMBduRqxHGZxIJ1R0/edit?resourcekey=0-ccZ-G6JV4WO-1bP4TiNvjQ&tab=t.x99jls7s2xug
   std::optional<PrefetchPotentialCandidateServingResult>
       prefetch_potential_candidate_serving_result_last = std::nullopt;
   // The information of the prefetch-ahead-prerender `PrefetchContainer`
@@ -192,7 +192,7 @@ struct CONTENT_EXPORT PrefetchMatchMetrics final {
 // Log of preloads related to a navigation
 //
 // `PreloadServingMetrics` is a "Log" object as defined in
-// https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#Logs
 //
 // The members are filled by `PreloadServingMetrics`.
 struct CONTENT_EXPORT PreloadServingMetrics final {
@@ -244,7 +244,7 @@ class CONTENT_EXPORT PreloadServingMetricsCapsuleImpl final
   // `NavigationHandle`.
   //
   // See
-  // https://chromium.googlesource.com/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#life-of-PreloadServingMetrics
+  // https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/content/browser/preloading/preload_serving_metrics.md#life-of-PreloadServingMetrics
   static std::unique_ptr<PreloadServingMetricsCapsule> TakeFromNavigationHandle(
       NavigationHandle& navigation_handle);
 

@@ -79,7 +79,7 @@ access token identifying and authenticating the " "Google account, and the
 subject of seeding identified by Gaia Id." destination: GOOGLE_OWNED_SERVICE
   internal {
     contacts {
-      email: "chrome-kids-eng@google.com"
+      email: "chrome-kids-eng@9oo91e.qjz9zk"
     }
   }
   user_data {

@@ -61,7 +61,7 @@ class COMPONENT_EXPORT(MIRRORING_SERVICE) RemotingSender final
 
  private:
   // Ctor that takes a media::cast::FrameSender for unit tests.
-  // TODO(issues.chromium.org/329781397): Remove unnecessary wrapper objects in
+  // TODO(issues.ch40m1um.qjz9zk/329781397): Remove unnecessary wrapper objects in
   // Chrome's implementation of the Cast sender.
   RemotingSender(scoped_refptr<media::cast::CastEnvironment> cast_environment,
                  std::unique_ptr<media::cast::FrameSender> sender,

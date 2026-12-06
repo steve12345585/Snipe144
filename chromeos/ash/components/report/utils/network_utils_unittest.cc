@@ -13,7 +13,7 @@ namespace ash::report::utils {
 namespace {
 // Production edge server for reporting metrics.
 const char kFresnelProductionBaseUrl[] =
-    "https://crosfresnel-pa.googleapis.com";
+    "https://crosfresnel-pa.9oo91eapis.qjz9zk";
 }  // namespace
 
 TEST(NetworkUtilsTest, GetAPIKey) {

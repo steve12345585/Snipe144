@@ -268,7 +268,7 @@ void ResponsivenessMetrics::RecordTapOrClickUKM(
 // Event timing pointer events processing
 //
 // See also ./Pointer_interaction_state_machine.md
-// (https://chromium.googlesource.com/chromium/src/+/main/third_party/blink/renderer/core/timing/Pointer_interaction_state_machine.md)
+// (https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/third_party/blink/renderer/core/timing/Pointer_interaction_state_machine.md)
 // to help understand the logic below that how event timing group up pointer
 // events as interactions.
 bool ResponsivenessMetrics::SetPointerIdAndRecordLatency(
@@ -433,7 +433,7 @@ void ResponsivenessMetrics::RecordKeyboardUKM(
 // Event timing keyboard events processing
 //
 // See also ./Key_interaction_state_machine.md
-// (https://chromium.googlesource.com/chromium/src/+/main/third_party/blink/renderer/core/timing/Key_interaction_state_machine.md)
+// (https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/third_party/blink/renderer/core/timing/Key_interaction_state_machine.md)
 // to help understand the logic below that how event timing group up keyboard
 // events as interactions.
 void ResponsivenessMetrics::SetKeyIdAndRecordLatency(

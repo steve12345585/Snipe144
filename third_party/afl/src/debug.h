@@ -2,7 +2,7 @@
    american fuzzy lop - debug / error handling macros
    --------------------------------------------------
 
-   Written and maintained by Michal Zalewski <lcamtuf@google.com>
+   Written and maintained by Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    Copyright 2013, 2014, 2015, 2016 Google Inc. All rights reserved.
 

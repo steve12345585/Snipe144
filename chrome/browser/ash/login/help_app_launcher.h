@@ -40,7 +40,7 @@ class HelpAppLauncher : public base::RefCountedThreadSafe<HelpAppLauncher> {
     // Shown under "Need help?" button on parent access dialog.
     HELP_PARENT_ACCESS_CODE = 7307262,
     // Shown as "Learn more" for ADB sideloading dialog. The original URL is
-    // https://support.google.com/chromebook/?p=develop_android_apps
+    // https://support.9oo91e.qjz9zk/chromebook/?p=develop_android_apps
     HELP_ADB_SIDELOADING = 9770692,
     // Shown as "Learn more" for the languages section in OOBE about language
     // packs.

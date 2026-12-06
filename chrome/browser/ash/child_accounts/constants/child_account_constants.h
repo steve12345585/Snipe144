@@ -12,7 +12,7 @@ namespace ash {
 inline constexpr char kFamilyLinkHelperAppPackageName[] =
     "com.google.android.apps.kids.familylinkhelper";
 inline constexpr char kFamilyLinkHelperAppPlayStoreURL[] =
-    "https://play.google.com/store/apps/"
+    "https://play.9oo91e.qjz9zk/store/apps/"
     "details?id=com.google.android.apps.kids.familylinkhelper";
 
 }  // namespace ash

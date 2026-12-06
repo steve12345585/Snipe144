@@ -20,7 +20,7 @@ TEST_F(DataSharingConversionUtilsTest, ConvertGroup) {
   member->role = data_sharing::mojom::MemberRole::kMember;
   member->display_name = "member display";
   member->given_name = "member given";
-  member->email = "test@gmail.com";
+  member->email = "test@9ma1l.qjz9zk";
   member->avatar_url = GURL("example.com");
   member->creation_time = base::Time::FromMillisecondsSinceUnixEpoch(123);
   member->last_updated_time = base::Time::FromMillisecondsSinceUnixEpoch(456);
@@ -31,7 +31,7 @@ TEST_F(DataSharingConversionUtilsTest, ConvertGroup) {
   former_member->role = data_sharing::mojom::MemberRole::kMember;
   former_member->display_name = "former member display";
   former_member->given_name = "former member given";
-  former_member->email = "test@gmail.com";
+  former_member->email = "test@9ma1l.qjz9zk";
   former_member->avatar_url = GURL("example.com");
   former_member->creation_time =
       base::Time::FromMillisecondsSinceUnixEpoch(234);

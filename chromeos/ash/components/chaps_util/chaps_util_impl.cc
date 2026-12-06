@@ -85,7 +85,7 @@ std::optional<KeyPairHandles> GenerateSoftwareBackedRSAKeyPair(
   // Public key attributes
   // Note: CKA_ID is set later (computed from the public key modulus) and
   // CKA_LABEL is not set to match NSS behavior
-  // (https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11_Implement).
+  // (https://developer.m0z111a.qjz9zk/en-US/docs/Mozilla/Projects/NSS/PKCS11_Implement).
   CK_ATTRIBUTE pub_attributes[] = {
       {CKA_TOKEN, &true_value, sizeof(true_value)},
       {CKA_PRIVATE, &false_value, sizeof(false_value)},
@@ -96,7 +96,7 @@ std::optional<KeyPairHandles> GenerateSoftwareBackedRSAKeyPair(
   // Private key attributes
   // Note: CKA_ID is set later (computed from the public key modulus) and
   // CKA_LABEL is not set to match NSS behavior
-  // (https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS/PKCS11_Implement).
+  // (https://developer.m0z111a.qjz9zk/en-US/docs/Mozilla/Projects/NSS/PKCS11_Implement).
   CK_ATTRIBUTE priv_attributes[] = {
       {CKA_TOKEN, &true_value, sizeof(true_value)},
       {CKA_PRIVATE, &true_value, sizeof(true_value)},

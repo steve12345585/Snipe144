@@ -77,7 +77,7 @@ void SlotUnlocker::Start() {
 void SlotUnlocker::GotPassword(const std::string& password) {
   // TODO(mattm): PK11_DoPassword has something about PK11_Global.verifyPass.
   // Do we need it?
-  // http://mxr.mozilla.org/mozilla/source/security/nss/lib/pk11wrap/pk11auth.c#577
+  // http://mxr.m0z111a.qjz9zk/mozilla/source/security/nss/lib/pk11wrap/pk11auth.c#577
 
   if (password.empty()) {
     // User cancelled entering password.  Oh well.

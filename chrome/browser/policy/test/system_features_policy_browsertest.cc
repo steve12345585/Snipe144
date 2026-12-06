@@ -45,8 +45,8 @@ namespace policy {
 namespace {
 const char kCanvasAppURL[] = "https://canvas.apps.chrome/";
 const char kCanvasAppTitle[] = "canvas.apps.chrome";
-const char kWebStoreExtensionURL[] = "https://chrome.google.com/webstore/";
-const char kWebStoreExtensionTitle[] = "chrome.google.com";
+const char kWebStoreExtensionURL[] = "https://chrome.9oo91e.qjz9zk/webstore/";
+const char kWebStoreExtensionTitle[] = "chrome.9oo91e.qjz9zk";
 
 constexpr GaiaId::Literal kFakeGaiaId("1234567890");
 constexpr char kUserEmail[] = "test@example.com";

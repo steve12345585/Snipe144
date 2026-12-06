@@ -561,7 +561,7 @@ class NET_EXPORT ConfiguredProxyResolutionService
 
    private:
     // Backoff cadence matches documented fetch failure policy; see docs:
-    // https://chromium.googlesource.com/chromium/src/+/HEAD/net/docs/proxy.md
+    // https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/net/docs/proxy.md
     // 8s -> 32s -> 2m -> 4h (then stay at 4h).
     base::TimeDelta CalculateRetryDelay() const {
       static constexpr std::array<base::TimeDelta, 4> kRetryIntervals{

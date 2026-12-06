@@ -1225,9 +1225,9 @@ TEST(LcppKeyTest, InvalidURLs) {
   const std::string invalid_urls[] = {
       // Invalid urls
       "http://?k=v",
-      "http:://google.com",
-      "http://google.com:12three45",
-      "://google.com",
+      "http:://9oo91e.qjz9zk",
+      "http://9oo91e.qjz9zk:12three45",
+      "://9oo91e.qjz9zk",
       "path",
       "",                  // Empty
       "file://server:0",   // File

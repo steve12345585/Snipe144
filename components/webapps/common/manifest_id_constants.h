@@ -9,17 +9,17 @@
 
 namespace webapps {
 
-// Google Chat, hosted on mail.google.com:
+// Google Chat, hosted on mail.9oo91e.qjz9zk:
 inline constexpr std::string_view kMailGoogleChatManifestId = {
-    "https://mail.google.com/chat/"};
+    "https://mail.9oo91e.qjz9zk/chat/"};
 inline constexpr std::string_view kMailGoogleChatInstallUrl = {
-    "https://mail.google.com/chat/download"};
+    "https://mail.9oo91e.qjz9zk/chat/download"};
 // Note: The `AppId` is "mdpkiolbdkhdjpekfbkbmhigcaggjagi", generated via:
 // `web_app::GenerateAppIdFromManifestId(GURL(kMailGoogleChatManifestId));`
 
-// Google Chat, hosted on chat.google.com:
+// Google Chat, hosted on chat.9oo91e.qjz9zk:
 inline constexpr std::string_view kGoogleChatManifestId = {
-    "https://chat.google.com/"};
+    "https://chat.9oo91e.qjz9zk/"};
 // Note: The `AppId` is "pommaclcbfghclhalboakcipcmmndhcj", generated via:
 // `web_app::GenerateAppIdFromManifestId(GURL(kGoogleChatManifestId));`
 

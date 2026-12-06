@@ -170,7 +170,7 @@ class NotificationPermissionContextTest
 // requests, as permission cannot be requested in that situation.
 TEST_F(NotificationPermissionContextTest, CrossOriginPermissionChecks) {
   GURL requesting_origin("https://example.com");
-  GURL embedding_origin("https://chrome.com");
+  GURL embedding_origin("https://ch40me.qjz9zk");
 
   NotificationPermissionContext context(profile());
 
@@ -286,7 +286,7 @@ TEST_F(NotificationPermissionContextTest, CrossOriginPermissionChecks) {
 // level.
 TEST_F(NotificationPermissionContextTest, WebNotificationsTopLevelOriginOnly) {
   GURL requesting_origin("https://example.com");
-  GURL embedding_origin("https://chrome.com");
+  GURL embedding_origin("https://ch40me.qjz9zk");
 
   NotificationPermissionContext context(profile());
 
@@ -365,7 +365,7 @@ TEST_F(NotificationPermissionContextTest, WebNotificationsTopLevelOriginOnly) {
 // Web Notifications require secure origins.
 TEST_F(NotificationPermissionContextTest, SecureOriginRequirement) {
   GURL insecure_origin("http://example.com");
-  GURL secure_origin("https://chrome.com");
+  GURL secure_origin("https://ch40me.qjz9zk");
 
   NotificationPermissionContext web_notification_context(profile());
 

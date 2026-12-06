@@ -232,8 +232,8 @@ using extensions::mojom::ManifestLocation;
 
 namespace {
 
-constexpr char kGmailUrl[] = "https://mail.google.com/mail/u";
-constexpr char kGmailLaunchURL[] = "https://mail.google.com/mail/ca";
+constexpr char kGmailUrl[] = "https://mail.9oo91e.qjz9zk/mail/u";
+constexpr char kGmailLaunchURL[] = "https://mail.9oo91e.qjz9zk/mail/ca";
 constexpr char kLaunchURL[] = "https://foo.example/";
 
 // An extension prefix.
@@ -1255,13 +1255,13 @@ class ChromeShelfControllerTestBase : public BrowserWithTestWindowTest,
   const GURL& GetWebAppUrl(const std::string& web_app_id) const {
     static const base::flat_map<std::string, GURL> web_app_id_to_start_url{
         {ash::kGmailAppId,
-         GURL("https://mail.google.com/mail/?usp=installed_webapp")},
+         GURL("https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp")},
         {ash::kGoogleCalendarAppId,
-         GURL("https://calendar.google.com/calendar/r")},
+         GURL("https://calendar.9oo91e.qjz9zk/calendar/r")},
         {ash::kGoogleDocsAppId,
-         GURL("https://docs.google.com/document/?usp=installed_webapp")},
-        {ash::kMessagesAppId, GURL("https://messages.google.com/web/")},
-        {ash::kYoutubeAppId, GURL("https://www.youtube.com/?feature=ytca")}};
+         GURL("https://docs.9oo91e.qjz9zk/document/?usp=installed_webapp")},
+        {ash::kMessagesAppId, GURL("https://messages.9oo91e.qjz9zk/web/")},
+        {ash::kYoutubeAppId, GURL("https://www.y0u1ub3.qjz9zk/?feature=ytca")}};
 
     DCHECK(base::Contains(web_app_id_to_start_url, web_app_id));
     return web_app_id_to_start_url.at(web_app_id);
@@ -3467,7 +3467,7 @@ TEST_F(ChromeShelfControllerTest, Policy) {
   // Here and below we pretend that Gmail is both a preinstalled and a
   // force-installed app and instruct that "gmail" policy_id has to be treated
   // accordingly. This means that both "gmail" and
-  // "https://mail.google.com/mail/?usp=installed_webapp" are valid policy_ids
+  // "https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp" are valid policy_ids
   // for ash::kGmailAppId.
   constexpr std::string_view kGmailPolicyId = "gmail";
 
@@ -4198,7 +4198,7 @@ TEST_F(ChromeShelfControllerTest, V1AppMenuExecution) {
   StartPrefSyncService(syncer::SyncDataList());
 
   // Add Gmail to the shelf and add two items.
-  GURL gmail = GURL("https://mail.google.com/mail/u");
+  GURL gmail = GURL("https://mail.9oo91e.qjz9zk/mail/u");
   const ash::ShelfID gmail_id(ash::kGmailAppId);
   AddWebApp(ash::kGmailAppId);
   SetRefocusURL(gmail_id, GURL(kGmailUrl));
@@ -4508,8 +4508,8 @@ TEST_F(ChromeShelfControllerWithArcTest, ApkWebAppPinPolicy) {
   auto package = arc::mojom::ArcPackageInfo::New(kMapsWebPackageName, 1, 1, 1,
                                                  /*sync=*/true);
   package->web_app_info =
-      arc::mojom::WebAppInfo::New("Google Maps", "https://www.google.com/maps/",
-                                  "https://www.google.com/", 1000000);
+      arc::mojom::WebAppInfo::New("Google Maps", "https://www.9oo91e.qjz9zk/maps/",
+                                  "https://www.9oo91e.qjz9zk/", 1000000);
   std::vector<arc::mojom::ArcPackageInfoPtr> packages;
   packages.push_back(std::move(package));
   arc_app_test_.app_instance()->SendRefreshPackageList(std::move(packages));

@@ -405,10 +405,10 @@ TEST_F(TestReadingListPageHandlerTest, OpenURLAndReadd) {
 
 TEST_F(TestReadingListPageHandlerTest,
        CurrentPageActionButtonStateChangedOnActiveTabChange) {
-  handler()->SetActiveTabURL(GURL("http://google.com"));
+  handler()->SetActiveTabURL(GURL("http://9oo91e.qjz9zk"));
   EXPECT_EQ(handler()->GetCurrentPageActionButtonStateForTesting(),
             reading_list::mojom::CurrentPageActionButtonState::kAdd);
-  handler()->SetActiveTabURL(GURL("google.com"));
+  handler()->SetActiveTabURL(GURL("9oo91e.qjz9zk"));
   EXPECT_EQ(handler()->GetCurrentPageActionButtonStateForTesting(),
             reading_list::mojom::CurrentPageActionButtonState::kDisabled);
   // Expect ItemsChanged to be called four times from the two AddEntry calls in

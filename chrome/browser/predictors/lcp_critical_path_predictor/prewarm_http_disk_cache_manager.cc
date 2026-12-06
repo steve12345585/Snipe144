@@ -40,7 +40,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
       destination: LOCAL
       internal {
         contacts {
-          email: "chrome-loading@google.com"
+          email: "chrome-loading@9oo91e.qjz9zk"
         }
       }
       last_reviewed: "2023-12-13"

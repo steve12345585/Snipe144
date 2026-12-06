@@ -135,7 +135,7 @@ GetMusicSectionRequest::~GetMusicSectionRequest() = default;
 GURL GetMusicSectionRequest::GetURL() const {
   // TODO(b/341324009): Move to an util file or class.
   return GURL(
-      "https://youtubemediaconnect.googleapis.com/v1/musicSections/"
+      "https://youtubemediaconnect.9oo91eapis.qjz9zk/v1/musicSections/"
       "root:load?intent=focus&category=music&sectionRecommendationLimit=10");
 }
 
@@ -212,7 +212,7 @@ GetPlaylistRequest::~GetPlaylistRequest() = default;
 GURL GetPlaylistRequest::GetURL() const {
   // TODO(b/341324009): Move to an util file or class.
   return GURL(
-      base::StringPrintf("https://youtubemediaconnect.googleapis.com/v1/%s",
+      base::StringPrintf("https://youtubemediaconnect.9oo91eapis.qjz9zk/v1/%s",
                          playlist_name_.c_str()));
 }
 
@@ -281,7 +281,7 @@ PlaybackQueuePrepareRequest::~PlaybackQueuePrepareRequest() = default;
 GURL PlaybackQueuePrepareRequest::GetURL() const {
   // TODO(b/341324009): Move to an util file or class.
   GURL url(
-      "https://youtubemediaconnect.googleapis.com/v1/queues/"
+      "https://youtubemediaconnect.9oo91eapis.qjz9zk/v1/queues/"
       "default:preparePlayback");
   return url;
 }
@@ -361,7 +361,7 @@ PlaybackQueueNextRequest::~PlaybackQueueNextRequest() = default;
 GURL PlaybackQueueNextRequest::GetURL() const {
   // TODO(b/341324009): Move to an util file or class.
   return GURL(base::StringPrintf(
-      "https://youtubemediaconnect.googleapis.com/v1/%s:next",
+      "https://youtubemediaconnect.9oo91eapis.qjz9zk/v1/%s:next",
       playback_queue_name_.c_str()));
 }
 
@@ -431,7 +431,7 @@ ReportPlaybackRequest::ReportPlaybackRequest(
     Callback callback)
     : SignedRequest(sender),
       payload_(std::move(payload)),
-      base_url_("https://youtubemediaconnect.googleapis.com"),
+      base_url_("https://youtubemediaconnect.9oo91eapis.qjz9zk"),
       callback_(std::move(callback)) {
   CHECK(payload_);
   CHECK(!callback_.is_null());

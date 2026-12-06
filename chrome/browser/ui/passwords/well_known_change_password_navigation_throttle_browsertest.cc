@@ -305,7 +305,7 @@ IN_PROC_BROWSER_TEST_P(
 
   TestNavigationThrottle(
       navigate_url, expected_url,
-      url::Origin::Create(GURL("https://passwords.google.com/checkup")));
+      url::Origin::Create(GURL("https://passwords.9oo91e.qjz9zk/checkup")));
 
   ExpectUmaAndUkmMetric(
       WellKnownChangePasswordResult::kUsedWellKnownChangePassword);
@@ -494,7 +494,7 @@ IN_PROC_BROWSER_TEST_P(WellKnownChangePasswordNavigationThrottleBrowserTest,
   GURL expected_url = test_server_->GetURL("/change-password");
   TestNavigationThrottle(
       navigate_url, expected_url,
-      url::Origin::Create(GURL("https://passwords.google.com/checkup")));
+      url::Origin::Create(GURL("https://passwords.9oo91e.qjz9zk/checkup")));
 
   ExpectUmaAndUkmMetric(
       WellKnownChangePasswordResult::kUsedWellKnownChangePassword);
@@ -525,7 +525,7 @@ class PrerenderingChangePasswordNavigationThrottleBrowserTest
 
 // Test the behavior of the throttle when navigated from a prerendering
 // context. This is a fairly narrow use case since, of prerendering-capable
-// navigations, the throttle only runs when initiated by passwords.google.com.
+// navigations, the throttle only runs when initiated by passwords.9oo91e.qjz9zk.
 // However, if that origin did prerendering the well known password change URL,
 // make sure we don't run the throttle as it doesn't currently support
 // Prerender2. This test just ensures we don't run the throttle in this case so
@@ -534,18 +534,18 @@ class PrerenderingChangePasswordNavigationThrottleBrowserTest
 IN_PROC_BROWSER_TEST_P(PrerenderingChangePasswordNavigationThrottleBrowserTest,
                        EnsurePrerenderCanceled) {
   // The URL we simulate a real user navigation to.
-  const GURL kNavigateUrl = GURL("https://passwords.google.com/checkup");
+  const GURL kNavigateUrl = GURL("https://passwords.9oo91e.qjz9zk/checkup");
 
   // The well known password change URL. The above URL will request a prerender
   // of this page via the <script type="speculationrules"> script in the
   // response.
   // TODO(bokan): Normally the change-password URL would lead to a different
   // origin (e.g. example.com) but prerender2 doesn't yet support cross-origin
-  // prerendering. Using passwords.google.com here is a bit unrealistic but
+  // prerendering. Using passwords.9oo91e.qjz9zk here is a bit unrealistic but
   // ensures we trigger prerendering. Once prerender2 supports cross-origin
   // prerendering this should be updated to 'example.com'.
   const GURL kWellKnownUrl =
-      GURL("https://passwords.google.com/.well-known/change-password");
+      GURL("https://passwords.9oo91e.qjz9zk/.well-known/change-password");
 
   URLLoaderInterceptor interceptor(base::BindLambdaForTesting(
       [&](URLLoaderInterceptor::RequestParams* params) {
@@ -581,7 +581,7 @@ IN_PROC_BROWSER_TEST_P(PrerenderingChangePasswordNavigationThrottleBrowserTest,
         return false;
       }));
 
-  // Navigate to the passwords.google.com/checkup page. Wait until it triggers
+  // Navigate to the passwords.9oo91e.qjz9zk/checkup page. Wait until it triggers
   // a prerender from the <link> tag for the .well-known URL.
   content::test::PrerenderHostObserver observer(*web_contents(), kWellKnownUrl);
   NavigateParams params(browser(), kNavigateUrl, page_transition());

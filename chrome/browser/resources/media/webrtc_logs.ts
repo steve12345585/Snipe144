@@ -110,7 +110,7 @@ function updateWebRtcTextLogsList(
         template: 'Defect report from user',
         comment: commentLines.join('\n'),
       };
-      let href = 'http://code.google.com/p/chromium/issues/entry';
+      let href = 'http://code.9oo91e.qjz9zk/p/chromium/issues/entry';
       for (const param in params) {
         href = appendParam(
             href, param, (params as {[key: string]: string})[param]);

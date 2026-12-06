@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of histograms related to
 importing user data along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -48,8 +48,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.Bookmarks.Error"
     enum="UserDataImportBookmarksReadingListError" expires_after="2026-01-28">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     Records the specific error encountered when parsing bookmarks. This is
     independent of other data types; it's possible for this to fail but another
@@ -60,8 +60,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.FlowDuration" units="ms"
     expires_after="2026-04-05">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     The total time taken for the user data import process to complete, end to
     end, once the input file(s) have been presented to the importer. Note that
@@ -72,8 +72,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.Passwords.Error"
     enum="UserDataImportPasswordsError" expires_after="2026-01-28">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     Records the specific error encountered when preparing passwords, generally
     indicating an issue with parsing. This is independent of other data types;
@@ -85,8 +85,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.ReadingList.Error"
     enum="UserDataImportBookmarksReadingListError" expires_after="2026-01-28">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     Records the specific error encountered when parsing reading list items. This
     is independent of other data types; it's possible for this to fail but
@@ -97,8 +97,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.TotalFailureError"
     enum="UserDataImportTotalFailureError" expires_after="2026-05-10">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     Records the specific error which caused the entire import process to fail,
     if such an error occurred. An error in this histogram would indicate that no
@@ -109,8 +109,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.TotalFileSize" units="KB"
     expires_after="2026-04-05">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     The total size of the input file or data package provided for the user data
     import process, in KB.
@@ -120,8 +120,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.{ImportDataType}.FileSize"
     units="KB" expires_after="2026-04-05">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     The size of the data to be imported for this data type, in KB.
   </summary>
@@ -131,8 +131,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.{ImportDataType}.Flow"
     enum="BooleanStartedCompleted" expires_after="2026-04-05">
-  <owner>fsenra@google.com</owner>
-  <owner>treib@chromium.org</owner>
+  <owner>fsenra@9oo91e.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <summary>
     Records when the import for the data type has started or completed.
   </summary>
@@ -142,8 +142,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.{ImportDataType}.FlowDuration"
     units="ms" expires_after="2026-04-05">
-  <owner>fsenra@google.com</owner>
-  <owner>treib@chromium.org</owner>
+  <owner>fsenra@9oo91e.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <summary>
     The time taken to parse the data and import it into the user's storage for
     the data type. Recorded once the import for the data type is completed.
@@ -155,8 +155,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="UserDataImporter.{ImportSource}.{ImportDataType}.ImportDuration"
     units="ms" expires_after="2026-04-05">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to import the data into the Chrome backends. Note that other
     parts of the flow, like UI steps, file IO, parsing, etc. may have occurred
@@ -169,8 +169,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="UserDataImporter.{ImportSource}.{ImportDataType}.ImportedCount"
     units="count" expires_after="2026-04-05">
-  <owner>fsenra@google.com</owner>
-  <owner>treib@chromium.org</owner>
+  <owner>fsenra@9oo91e.qjz9zk</owner>
+  <owner>treib@ch40m1um.qjz9zk</owner>
   <summary>
     The number of items successfully imported for this data type. Recorded once
     the import for the data type is completed.
@@ -181,8 +181,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.{ImportDataType}.Outcome"
     enum="UserDataImportOutcome" expires_after="2026-04-05">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     Records the final outcome of attempting to import a given data type.
   </summary>
@@ -193,8 +193,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="UserDataImporter.{ImportSource}.{ImportDataType}.PreparedCount"
     units="items" expires_after="2026-04-05">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     The number of items prepared for import for this data type. Note that in
     certain cases (notably history, which is parsed in a streaming manner) this
@@ -207,8 +207,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="UserDataImporter.{ImportSource}.{ImportDataType}.PrepareDuration"
     units="ms" expires_after="2026-04-05">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     The time taken to prepare the data for import for this data type. Usually
     this involves parsing, but note that in certain cases (notably history,
@@ -221,8 +221,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="UserDataImporter.{ImportSource}.{ImportDataType}.SuccessRate"
     units="%" expires_after="2026-04-05">
-  <owner>tmartino@chromium.org</owner>
-  <owner>bling-transactions@google.com</owner>
+  <owner>tmartino@ch40m1um.qjz9zk</owner>
+  <owner>bling-transactions@9oo91e.qjz9zk</owner>
   <summary>
     The percentage of prepared items that were successfully imported
     (ImportedCount / PreparedCount) for this data type. Note that in some cases

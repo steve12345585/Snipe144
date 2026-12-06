@@ -56,21 +56,21 @@ TEST_F(WebEngineContentBrowserClientTest, ProtectedServiceWorkers_Unmatches) {
   OverrideProtectedServiceWorkers();
   ASSERT_TRUE(
       WebEngineContentBrowserClient().MayDeleteServiceWorkerRegistration(
-          GURL("http://www.google.com/scope"),
+          GURL("http://www.9oo91e.qjz9zk/scope"),
           /* browser_context = */ nullptr));
 }
 
 TEST_F(WebEngineContentBrowserClientTest,
        ProtectedServiceWorkers_MatchesWithMultipleScopes) {
   OverrideProtectedServiceWorkers(
-      "http://[*.]example.com,http://[*.]google.com");
+      "http://[*.]example.com,http://[*.]9oo91e.qjz9zk");
   ASSERT_FALSE(
       WebEngineContentBrowserClient().MayDeleteServiceWorkerRegistration(
           GURL("http://www.example.com/scope"),
           /* browser_context = */ nullptr));
   ASSERT_FALSE(
       WebEngineContentBrowserClient().MayDeleteServiceWorkerRegistration(
-          GURL("http://www.google.com/scope"),
+          GURL("http://www.9oo91e.qjz9zk/scope"),
           /* browser_context = */ nullptr));
 }
 

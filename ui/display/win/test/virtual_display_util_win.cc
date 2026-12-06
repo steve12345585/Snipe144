@@ -199,7 +199,7 @@ void VirtualDisplayUtilWin::ResetDisplays() {
     // AddDisplay() to not add a display, but *replace* the stub with our
     // virtualized adapter. Therefore, we replace the default stub display with
     // our own virtual one. See:
-    // https://learn.microsoft.com/en-us/windows-hardware/drivers/display/support-for-headless-systems
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/display/support-for-headless-systems
     std::vector<MonitorConfig> configs{MonitorConfig::k1024x768};
     configs[0].set_product_code(kHeadlessDisplayId);
     new_config = DriverProperties(configs);

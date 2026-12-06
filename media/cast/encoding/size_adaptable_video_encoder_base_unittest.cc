@@ -236,7 +236,7 @@ TEST_F(SizeAdaptableVideoEncoderBaseTest,
 // still invoke the frame change callback if the encoder returns a nullptr
 // `SenderEncodedFrame` object.
 //
-// For more information on this test, see issuetracker.google.com/393880773.
+// For more information on this test, see issuetracker.9oo91e.qjz9zk/393880773.
 TEST_F(SizeAdaptableVideoEncoderBaseTest,
        CallbackShouldBeCalledEvenIfEncodedFrameIsEmpty) {
   // Create a valid video frame with non-empty size.

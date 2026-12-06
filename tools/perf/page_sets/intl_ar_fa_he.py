@@ -45,7 +45,7 @@ class IntlArFaHePageSet(story.StorySet):
       'http://www.masrawy.com/',
       'http://www.startimes.com/f.aspx',
       'http://www.aljayyash.net/',
-      'http://www.google.com.sa/'
+      'http://www.9oo91e.qjz9zk.sa/'
     ]
 
     for url in urls_list:

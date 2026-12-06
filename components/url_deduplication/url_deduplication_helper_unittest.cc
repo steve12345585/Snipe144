@@ -64,13 +64,13 @@ TEST_F(URLDeduplicationHelperTest, StripURL) {
 
 TEST_F(URLDeduplicationHelperTest, StripURLWithHandlers) {
   GURL full_url =
-      GURL("https://www.google.com/search#heading=h.xaresuk9ir9a?q=test");
+      GURL("https://www.9oo91e.qjz9zk/search#heading=h.xaresuk9ir9a?q=test");
   DeduplicationStrategy strategy;
   auto handler1 = std::make_unique<MockURLStripHandler>();
   auto handler2 = std::make_unique<MockURLStripHandler>();
   EXPECT_CALL(*handler1, StripExtraParams(testing::_))
       .Times(1)
-      .WillOnce([](GURL url) { return GURL("http://google.com/search"); });
+      .WillOnce([](GURL url) { return GURL("http://9oo91e.qjz9zk/search"); });
   EXPECT_CALL(*handler2, StripExtraParams(testing::_)).Times(0);
   std::vector<std::unique_ptr<URLStripHandler>> handlers;
   handlers.push_back(std::move(handler1));
@@ -78,7 +78,7 @@ TEST_F(URLDeduplicationHelperTest, StripURLWithHandlers) {
   InitHelper(std::move(handlers), strategy);
   std::string stripped_url =
       Helper()->ComputeURLDeduplicationKey(full_url, kSamplePageTitle);
-  ASSERT_EQ("http://google.com/search", stripped_url);
+  ASSERT_EQ("http://9oo91e.qjz9zk/search", stripped_url);
 }
 
 TEST_F(URLDeduplicationHelperTest, DeduplicateByDomainAndTitle) {
@@ -89,7 +89,7 @@ TEST_F(URLDeduplicationHelperTest, DeduplicateByDomainAndTitle) {
 
   constexpr char kSampleCalendarPageTitle[] =
       "Google.com - Calendar - Week of Januaray 5, 2024";
-  constexpr char kSampleBaseCalendarUrl[] = "https://calendar.google.com/";
+  constexpr char kSampleBaseCalendarUrl[] = "https://calendar.9oo91e.qjz9zk/";
   const std::string expected_dedup_url_key =
       base::StrCat({kSampleBaseCalendarUrl, "#", kSampleCalendarPageTitle});
   EXPECT_EQ(expected_dedup_url_key,
@@ -104,9 +104,9 @@ TEST_F(URLDeduplicationHelperTest, DeduplicateByDomainAndTitle) {
 }
 
 TEST_F(URLDeduplicationHelperTest, StripPrefix) {
-  GURL url_1 = GURL("https://accounts.google.com");
-  GURL url_2 = GURL("https://myaccount.google.com");
-  GURL url_3 = GURL("https://login.corp.google.com");
+  GURL url_1 = GURL("https://accounts.9oo91e.qjz9zk");
+  GURL url_2 = GURL("https://myaccount.9oo91e.qjz9zk");
+  GURL url_3 = GURL("https://login.corp.9oo91e.qjz9zk");
   DeduplicationStrategy strategy;
   strategy.excluded_prefixes = {"www.", "accounts.", "myaccount.",
                                 "login.corp."};

@@ -9,7 +9,7 @@
 namespace mediapipe {
 
 // Implementation of a unique file descriptor wrapper inspired by
-// https://android.googlesource.com/platform/bionic/+/master/docs/fdsan.md
+// https://android.9oo91esource.qjz9zk/platform/bionic/+/master/docs/fdsan.md
 //
 // This class is a wrapper around a file descriptor that ensures that the
 // descriptor is closed when the wrapper goes out of scope.

@@ -221,7 +221,7 @@ bool ChromePageInfoUiDelegate::ShouldShowSettingsLinkForPermission(
       // This can be extracted into
       // SystemPermissionSettings::IsPermissionDenied() in a similar way as it
       // is done for camera and mic. I attempted to do this (see
-      // https://chromium-review.googlesource.com/c/chromium/src/+/5424111/27..28
+      // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5424111/27..28
       // ), however as we don't have any testcase for this branch, the changes
       // were refused by the test coverage bot.
       // TODO(b/345431801): Add a testcase to cover this case.

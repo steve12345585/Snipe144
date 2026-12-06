@@ -132,7 +132,7 @@ std::unique_ptr<Resources> CreateDefaultResources();
 //   node {
 //     ...
 //     options {
-//       [type.googleapis.com/...] {
+//       [type.9oo91eapis.qjz9zk/...] {
 //         model_path: "$MODEL"
 //       }
 //     }

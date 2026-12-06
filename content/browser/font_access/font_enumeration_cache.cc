@@ -86,7 +86,7 @@ void FontEnumerationCache::BuildEnumerationCache(
 
   // Postscript names, according to spec, are expected to be encoded in a subset
   // of ASCII. See:
-  // https://docs.microsoft.com/en-us/typography/opentype/spec/name This is why
+  // https://docs.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/name This is why
   // a "simple" byte-wise comparison is used.
   std::sort(table.mutable_fonts()->begin(), table.mutable_fonts()->end(),
             [](const blink::FontEnumerationTable_FontData& a,

@@ -245,9 +245,9 @@ PreconnectManagerImplTest::~PreconnectManagerImplTest() {
 }
 
 TEST_F(PreconnectManagerImplTest, TestStartOneUrlPreresolve) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   url::Origin origin_to_preresolve =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled()).WillOnce(Return(true));
   EXPECT_CALL(
@@ -267,11 +267,11 @@ TEST_F(PreconnectManagerImplTest, TestStartOneUrlPreresolve) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestStartOneUrlPreconnect) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled()).WillOnce(Return(true));
   EXPECT_CALL(
@@ -300,11 +300,11 @@ TEST_F(PreconnectManagerImplTest, TestLimitPreconnectCount) {
   feature_list.InitAndEnableFeature(
       features::kLoadingPredictorLimitPreconnectSocketCount);
 
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled()).WillOnce(Return(true));
   EXPECT_CALL(
@@ -330,11 +330,11 @@ TEST_F(PreconnectManagerImplTest, TestLimitPreconnectCount) {
 
 TEST_F(PreconnectManagerImplTest,
        TestStartOneUrlPreconnectWithNetworkIsolationKey) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled()).WillOnce(Return(true));
   EXPECT_CALL(
@@ -363,7 +363,7 @@ TEST_F(PreconnectManagerImplTest,
 // for the same webpage is sent again. Verifies that all the preconnects
 // related to the second request are dispatched on the network.
 TEST_F(PreconnectManagerImplTest, TestStartOneUrlPreconnect_MultipleTimes) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   size_t count = PreconnectManagerImpl::kMaxInflightPreresolves;
@@ -371,7 +371,7 @@ TEST_F(PreconnectManagerImplTest, TestStartOneUrlPreconnect_MultipleTimes) {
   for (size_t i = 0; i < count + 1; ++i) {
     // Exactly PreconnectManagerImpl::kMaxInflightPreresolves should be
     // preresolved.
-    std::string url = base::StringPrintf("http://cdn%" PRIuS ".google.com", i);
+    std::string url = base::StringPrintf("http://cdn%" PRIuS ".9oo91e.qjz9zk", i);
     requests.emplace_back(url::Origin::Create(GURL(url)), 1,
                           network_anonymization_key);
   }
@@ -441,20 +441,20 @@ TEST_F(PreconnectManagerImplTest, TestStartOneUrlPreconnect_MultipleTimes) {
 // related to the second request are dispatched on the network.
 TEST_F(PreconnectManagerImplTest,
        TestTwoConcurrentMainFrameUrls_MultipleTimes) {
-  GURL main_frame_url_1("http://google.com");
+  GURL main_frame_url_1("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url_1);
   size_t count = PreconnectManagerImpl::kMaxInflightPreresolves;
   std::vector<PreconnectRequest> requests;
   for (size_t i = 0; i < count + 1; ++i) {
-    std::string url = base::StringPrintf("http://cdn%" PRIuS ".google.com", i);
+    std::string url = base::StringPrintf("http://cdn%" PRIuS ".9oo91e.qjz9zk", i);
     requests.emplace_back(url::Origin::Create(GURL(url)), 1,
                           network_anonymization_key);
   }
 
   // This is same origin to `main_frame_url_1` because that ensures both URLs
   // would, in real usage, have the same NetworkAnonymizationKey.
-  GURL main_frame_url_2("http://google.com/2");
+  GURL main_frame_url_2("http://9oo91e.qjz9zk/2");
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled())
       .WillRepeatedly(Return(true));
@@ -565,7 +565,7 @@ TEST_F(PreconnectManagerImplTest,
       .WillRepeatedly(Return(true));
   for (size_t i = 0; i < count - 1; ++i) {
     std::string url =
-        base::StringPrintf("http://hanging.cdn%" PRIuS ".google.com", i);
+        base::StringPrintf("http://hanging.cdn%" PRIuS ".9oo91e.qjz9zk", i);
     requests.emplace_back(url::Origin::Create(GURL(url)), 1,
                           network_anonymization_key_1);
 
@@ -655,7 +655,7 @@ TEST_F(PreconnectManagerImplTest,
 // that the second preconnect request is dispatched to the network.
 TEST_F(PreconnectManagerImplTest,
        TestStartOneUrlPreconnect_MultipleTimes_LessThanThree) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect_1 =
@@ -728,11 +728,11 @@ TEST_F(PreconnectManagerImplTest,
 }
 
 TEST_F(PreconnectManagerImplTest, TestStopOneUrlBeforePreconnect) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled())
       .WillRepeatedly(Return(true));
@@ -755,11 +755,11 @@ TEST_F(PreconnectManagerImplTest, TestStopOneUrlBeforePreconnect) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestGetCallbackAfterDestruction) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled()).WillOnce(Return(true));
   EXPECT_CALL(
       *mock_delegate_,
@@ -778,7 +778,7 @@ TEST_F(PreconnectManagerImplTest, TestGetCallbackAfterDestruction) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestUnqueuedPreresolvesCanceled) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   size_t count = PreconnectManagerImpl::kMaxInflightPreresolves;
@@ -787,7 +787,7 @@ TEST_F(PreconnectManagerImplTest, TestUnqueuedPreresolvesCanceled) {
   for (size_t i = 0; i < count; ++i) {
     // Exactly PreconnectManagerImpl::kMaxInflightPreresolves should be
     // preresolved.
-    std::string url = base::StringPrintf("http://cdn%" PRIuS ".google.com", i);
+    std::string url = base::StringPrintf("http://cdn%" PRIuS ".9oo91e.qjz9zk", i);
     requests.emplace_back(url::Origin::Create(GURL(url)), 1,
                           network_anonymization_key);
     EXPECT_CALL(*mock_delegate_,
@@ -812,7 +812,7 @@ TEST_F(PreconnectManagerImplTest, TestUnqueuedPreresolvesCanceled) {
 TEST_F(PreconnectManagerImplTest, TestQueueingMetricsRecorded) {
   base::HistogramTester histogram_tester;
 
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   size_t num_preresolves = PreconnectManagerImpl::kMaxInflightPreresolves;
@@ -821,7 +821,7 @@ TEST_F(PreconnectManagerImplTest, TestQueueingMetricsRecorded) {
   for (size_t i = 0; i < num_preresolves; ++i) {
     // Exactly PreconnectManagerImpl::kMaxInflightPreresolves should be
     // preresolved.
-    std::string url = base::StringPrintf("http://cdn%" PRIuS ".google.com", i);
+    std::string url = base::StringPrintf("http://cdn%" PRIuS ".9oo91e.qjz9zk", i);
     requests.emplace_back(url::Origin::Create(GURL(url)), 1,
                           network_anonymization_key);
     EXPECT_CALL(*mock_delegate_,
@@ -852,16 +852,16 @@ TEST_F(PreconnectManagerImplTest, TestQueueingMetricsRecorded) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestTwoConcurrentMainFrameUrls) {
-  GURL main_frame_url1("http://google.com");
+  GURL main_frame_url1("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key1 =
       CreateNetworkAnonymizationKey(main_frame_url1);
   url::Origin origin_to_preconnect1 =
-      url::Origin::Create(GURL("http://cdn.google.com"));
-  GURL main_frame_url2("http://facebook.com");
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
+  GURL main_frame_url2("http://f8c3b00k.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key2 =
       CreateNetworkAnonymizationKey(main_frame_url2);
   url::Origin origin_to_preconnect2 =
-      url::Origin::Create(GURL("http://cdn.facebook.com"));
+      url::Origin::Create(GURL("http://cdn.f8c3b00k.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled())
       .WillRepeatedly(Return(true));
@@ -907,16 +907,16 @@ TEST_F(PreconnectManagerImplTest, TestTwoConcurrentMainFrameUrls) {
 // Checks that the PreconnectManager queues up preconnect requests for URLs
 // with same host.
 TEST_F(PreconnectManagerImplTest, TestTwoConcurrentSameHostMainFrameUrls) {
-  GURL main_frame_url1("http://google.com/search?query=cats");
+  GURL main_frame_url1("http://9oo91e.qjz9zk/search?query=cats");
   net::NetworkAnonymizationKey network_anonymization_key1 =
       CreateNetworkAnonymizationKey(main_frame_url1);
   url::Origin origin_to_preconnect1 =
-      url::Origin::Create(GURL("http://cats.google.com"));
-  GURL main_frame_url2("http://google.com/search?query=dogs");
+      url::Origin::Create(GURL("http://cats.9oo91e.qjz9zk"));
+  GURL main_frame_url2("http://9oo91e.qjz9zk/search?query=dogs");
   net::NetworkAnonymizationKey network_anonymization_key2 =
       CreateNetworkAnonymizationKey(main_frame_url2);
   url::Origin origin_to_preconnect2 =
-      url::Origin::Create(GURL("http://dogs.google.com"));
+      url::Origin::Create(GURL("http://dogs.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled())
       .WillRepeatedly(Return(true));
@@ -962,8 +962,8 @@ TEST_F(PreconnectManagerImplTest, TestTwoConcurrentSameHostMainFrameUrls) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestStartPreresolveHost) {
-  GURL url("http://cdn.google.com/script.js");
-  GURL origin("http://cdn.google.com");
+  GURL url("http://cdn.9oo91e.qjz9zk/script.js");
+  GURL origin("http://cdn.9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(origin);
 
@@ -985,8 +985,8 @@ TEST_F(PreconnectManagerImplTest, TestStartPreresolveHost) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestStartPreresolveHostDisabled) {
-  GURL url("http://cdn.google.com/script.js");
-  GURL origin("http://cdn.google.com");
+  GURL url("http://cdn.9oo91e.qjz9zk/script.js");
+  GURL origin("http://cdn.9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(origin);
 
@@ -1001,8 +1001,8 @@ TEST_F(PreconnectManagerImplTest, TestStartPreresolveHostDisabled) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestStartPreresolveHosts) {
-  GURL cdn("http://cdn.google.com");
-  GURL fonts("http://fonts.google.com");
+  GURL cdn("http://cdn.9oo91e.qjz9zk");
+  GURL fonts("http://fonts.9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(cdn);
 
@@ -1019,8 +1019,8 @@ TEST_F(PreconnectManagerImplTest, TestStartPreresolveHosts) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestStartPreresolveHostsDisabled) {
-  GURL cdn("http://cdn.google.com");
-  GURL fonts("http://fonts.google.com");
+  GURL cdn("http://cdn.9oo91e.qjz9zk");
+  GURL fonts("http://fonts.9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(cdn);
 
@@ -1035,10 +1035,10 @@ TEST_F(PreconnectManagerImplTest, TestStartPreresolveHostsDisabled) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestStartPreconnectUrl) {
-  GURL url("http://cdn.google.com/script.js");
+  GURL url("http://cdn.9oo91e.qjz9zk/script.js");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(url);
-  GURL origin("http://cdn.google.com");
+  GURL origin("http://cdn.9oo91e.qjz9zk");
   bool allow_credentials = false;
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled())
@@ -1070,10 +1070,10 @@ TEST_F(PreconnectManagerImplTest, TestStartPreconnectUrl) {
 }
 
 TEST_F(PreconnectManagerImplTest, TestStartPreconnectUrlDisabled) {
-  GURL url("http://cdn.google.com/script.js");
+  GURL url("http://cdn.9oo91e.qjz9zk/script.js");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(url);
-  GURL origin("http://cdn.google.com");
+  GURL origin("http://cdn.9oo91e.qjz9zk");
   bool allow_credentials = false;
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled())
@@ -1090,8 +1090,8 @@ TEST_F(PreconnectManagerImplTest, TestStartPreconnectUrlDisabled) {
 
 TEST_F(PreconnectManagerImplTest,
        TestStartPreconnectUrlWithNetworkIsolationKey) {
-  GURL url("http://cdn.google.com/script.js");
-  GURL origin("http://cdn.google.com");
+  GURL url("http://cdn.9oo91e.qjz9zk/script.js");
+  GURL origin("http://cdn.9oo91e.qjz9zk");
   bool allow_credentials = false;
   net::SchemefulSite requesting_site =
       net::SchemefulSite(GURL("http://foo.test"));
@@ -1118,7 +1118,7 @@ TEST_F(PreconnectManagerImplTest,
 }
 
 TEST_F(PreconnectManagerImplTest, TestDetachedRequestHasHigherPriority) {
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   size_t count = PreconnectManagerImpl::kMaxInflightPreresolves;
@@ -1128,7 +1128,7 @@ TEST_F(PreconnectManagerImplTest, TestDetachedRequestHasHigherPriority) {
 
   // Create enough asynchronous jobs to leave the last one in the queue.
   for (size_t i = 0; i < count; ++i) {
-    std::string url = base::StringPrintf("http://cdn%" PRIuS ".google.com", i);
+    std::string url = base::StringPrintf("http://cdn%" PRIuS ".9oo91e.qjz9zk", i);
     requests.emplace_back(url::Origin::Create(GURL(url)), 0,
                           network_anonymization_key);
     EXPECT_CALL(*mock_delegate_,
@@ -1138,13 +1138,13 @@ TEST_F(PreconnectManagerImplTest, TestDetachedRequestHasHigherPriority) {
   }
   // This url will wait in the queue.
   url::Origin queued_origin =
-      url::Origin::Create(GURL("http://fonts.google.com"));
+      url::Origin::Create(GURL("http://fonts.9oo91e.qjz9zk"));
   requests.emplace_back(queued_origin, 0, network_anonymization_key);
   preconnect_manager_->Start(main_frame_url, requests,
                              TRAFFIC_ANNOTATION_FOR_TESTS);
 
   // This url should come to the front of the queue.
-  GURL detached_preresolve("http://ads.google.com");
+  GURL detached_preresolve("http://ads.9oo91e.qjz9zk");
   preconnect_manager_->StartPreresolveHost(
       detached_preresolve, network_anonymization_key,
       TRAFFIC_ANNOTATION_FOR_TESTS,
@@ -1175,11 +1175,11 @@ TEST_F(PreconnectManagerImplTest, TestDetachedRequestHasHigherPriority) {
 
 TEST_F(PreconnectManagerImplTest, TestSuccessfulProxyLookup) {
   mock_network_context_->EnableProxyTesting();
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled()).WillOnce(Return(true));
   EXPECT_CALL(
@@ -1204,11 +1204,11 @@ TEST_F(PreconnectManagerImplTest, TestSuccessfulProxyLookup) {
 
 TEST_F(PreconnectManagerImplTest, TestStartDisabled) {
   mock_network_context_->EnableProxyTesting();
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled())
       .WillOnce(testing::Return(false));
@@ -1224,13 +1224,13 @@ TEST_F(PreconnectManagerImplTest, TestStartDisabled) {
 TEST_F(PreconnectManagerImplTest,
        TestSuccessfulHostLookupAfterProxyLookupFailure) {
   mock_network_context_->EnableProxyTesting();
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
   url::Origin origin_to_preconnect2 =
-      url::Origin::Create(GURL("http://ads.google.com"));
+      url::Origin::Create(GURL("http://ads.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled()).WillOnce(Return(true));
   EXPECT_CALL(
@@ -1279,11 +1279,11 @@ TEST_F(PreconnectManagerImplTest,
 
 TEST_F(PreconnectManagerImplTest, TestBothProxyAndHostLookupFailed) {
   mock_network_context_->EnableProxyTesting();
-  GURL main_frame_url("http://google.com");
+  GURL main_frame_url("http://9oo91e.qjz9zk");
   net::NetworkAnonymizationKey network_anonymization_key =
       CreateNetworkAnonymizationKey(main_frame_url);
   url::Origin origin_to_preconnect =
-      url::Origin::Create(GURL("http://cdn.google.com"));
+      url::Origin::Create(GURL("http://cdn.9oo91e.qjz9zk"));
 
   EXPECT_CALL(*mock_delegate_, IsPreconnectEnabled()).WillOnce(Return(true));
 

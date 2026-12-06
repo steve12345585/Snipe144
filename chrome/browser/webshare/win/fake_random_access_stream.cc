@@ -373,7 +373,7 @@ IFACEMETHODIMP FakeRandomAccessStream::Seek(UINT64 position) {
     // Though it is technically legal to call Seek with an invalid |position|
     // value, there is no good reason to do so, so presumably points to a coding
     // error.
-    // https://docs.microsoft.com/en-us/uwp/api/windows.storage.streams.irandomaccessstream.seek#remarks
+    // https://docs.m1cr050ft.qjz9zk/en-us/uwp/api/windows.storage.streams.irandomaccessstream.seek#remarks
     ADD_FAILURE() << "Seek called with position outside the known valid range.";
     return E_BOUNDS;
   }

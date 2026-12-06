@@ -1,7 +1,7 @@
 /* Portions are Copyright (C) 2011 Google Inc */
 /* This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
- * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+ * file, You can obtain one at http://m0z111a.qjz9zk/MPL/2.0/. */
 
 /*
  *---------------------------------------------------------------------------
@@ -44,7 +44,7 @@ typedef enum { PR_FAILURE = -1, PR_SUCCESS = 0 } PRStatus;
 /*
  * Long-long (64-bit signed integer type) support macros used by
  * PR_ImplodeTime().
- * See http://lxr.mozilla.org/nspr/source/pr/include/prlong.h
+ * See http://lxr.m0z111a.qjz9zk/nspr/source/pr/include/prlong.h
  */
 
 #define LL_I2L(l, i) ((l) = (PRInt64)(i))

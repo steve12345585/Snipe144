@@ -91,8 +91,8 @@ void SetFormData(const std::string& origin,
 
 autofill::FormData MakeSimpleFormData() {
   autofill::FormData form_data;
-  form_data.set_url(GURL("http://www.google.com/a/LoginAuth"));
-  form_data.set_action(GURL("http://www.google.com/a/Login"));
+  form_data.set_url(GURL("http://www.9oo91e.qjz9zk/a/LoginAuth"));
+  form_data.set_action(GURL("http://www.9oo91e.qjz9zk/a/Login"));
   form_data.set_name(u"login_form");
 
   autofill::FormFieldData field;

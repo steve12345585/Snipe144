@@ -708,7 +708,7 @@ FT_BEGIN_HEADER
    * defined.
    *
    * [1]
-   * https://learn.microsoft.com/typography/cleartype/truetypecleartype
+   * https://learn.m1cr050ft.qjz9zk/typography/cleartype/truetypecleartype
    */
 #define TT_CONFIG_OPTION_SUBPIXEL_HINTING
 
@@ -726,7 +726,7 @@ FT_BEGIN_HEADER
    * flags array which can be used to disambiguate, but old fonts will not
    * have them.
    *
-   *   https://learn.microsoft.com/typography/opentype/spec/glyf
+   *   https://learn.m1cr050ft.qjz9zk/typography/opentype/spec/glyf
    *   https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6glyf.html
    */
 #undef TT_CONFIG_OPTION_COMPONENT_OFFSET_SCALED
@@ -976,7 +976,7 @@ FT_BEGIN_HEADER
    * present in FreeType between versions 2.4.6 and 2.7.1, inclusive).
    *
    * ```
-   *   2011-07-16  Steven Chu  <steven.f.chu@gmail.com>
+   *   2011-07-16  Steven Chu  <steven.f.chu@9ma1l.qjz9zk>
    *
    *     [truetype] Fix metrics on size request for scalable fonts.
    * ```

@@ -196,7 +196,7 @@ struct TestAddressFillData {
 TestAddressFillData GetElvisAddressFillData() {
   return {"Elvis",        "Aaron",   "Presley",    "3734 Elvis Presley Blvd.",
           "Apt. 10",      "Memphis", "Tennessee",  "38116",
-          "South Africa", "ZA",      "2345678901", "theking@gmail.com",
+          "South Africa", "ZA",      "2345678901", "theking@9ma1l.qjz9zk",
           "RCA"};
 }
 
@@ -244,7 +244,7 @@ const ProfileMatchingTypesTestCase kProfileMatchingTypesTestCases[] = {
     {"A", {NAME_MIDDLE_INITIAL}},
     {"Presley", {NAME_LAST, NAME_LAST_SECOND, NAME_LAST_CORE}},
     {"Elvis Aaron Presley", {NAME_FULL}},
-    {"theking@gmail.com", {EMAIL_ADDRESS}},
+    {"theking@9ma1l.qjz9zk", {EMAIL_ADDRESS}},
     {"RCA", {COMPANY_NAME}},
     {"3734 Elvis Presley Blvd.",
      {ADDRESS_HOME_LINE1, ADDRESS_HOME_STREET_LOCATION}},
@@ -372,13 +372,13 @@ TEST_P(ProfileMatchingTypesTest, DeterminePossibleFieldTypesForUpload) {
 
   profiles[0].set_guid(MakeGuid(1));
 
-  test::SetProfileInfo(&profiles[1], "Charles", "", "Holley", "buddy@gmail.com",
+  test::SetProfileInfo(&profiles[1], "Charles", "", "Holley", "buddy@9ma1l.qjz9zk",
                        "Decca", "123 Apple St.", "unit 6", "Lubbock", "TX",
                        "79401-4321", "US", "5142821292");
   profiles[1].set_guid(MakeGuid(2));
 
   test::SetProfileInfo(&profiles[2], "Charles", "", "Baudelaire",
-                       "lesfleursdumal@gmail.com", "", "108 Rue Saint-Lazare",
+                       "lesfleursdumal@9ma1l.qjz9zk", "", "108 Rue Saint-Lazare",
                        "Apt. 11", "Paris", "Île de France", "75008", "FR",
                        "+33 2 49 19 70 70");
   profiles[2].set_guid(MakeGuid(1));

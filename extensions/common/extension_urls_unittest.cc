@@ -19,7 +19,7 @@ namespace extension_urls {
 // Tests that the URL for the extensions category in the webstore is what
 // we expect.
 TEST(ExtensionWebstoreURLsTest, GetWebstoreExtensionsCategoryURL) {
-  EXPECT_EQ("https://chromewebstore.google.com/category/extensions",
+  EXPECT_EQ("https://chromewebstore.9oo91e.qjz9zk/category/extensions",
             GetWebstoreExtensionsCategoryURL().spec());
 }
 
@@ -27,7 +27,7 @@ TEST(ExtensionWebstoreURLsTest, GetWebstoreExtensionsCategoryURL) {
 // what we expect.
 TEST(ExtensionWebstoreURLsTest, GetWebstoreBlockStatusURL) {
   EXPECT_EQ(
-      "https://chromewebstore.googleapis.com/v2/items:"
+      "https://chromewebstore.9oo91eapis.qjz9zk/v2/items:"
       "batchFetchItemBlockStatusForEnterprise",
       GetWebstoreBlockStatusURL().spec());
 }

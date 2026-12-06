@@ -42,7 +42,7 @@ class ZipUtilTest(unittest.TestCase):
           ]
 
     # Some versions of zipalign add 4 bytes when none are needed :/.
-    # https://android-review.googlesource.com/c/platform/build/+/1467998/9#message-e05d1da10ab2189ddd662fcb14a8006114f8a206
+    # https://android-review.9oo91esource.qjz9zk/c/platform/build/+/1467998/9#message-e05d1da10ab2189ddd662fcb14a8006114f8a206
     alignments = [x % 4 for x in alignments]
     self.assertEqual([1, 0, 3], alignments)
 

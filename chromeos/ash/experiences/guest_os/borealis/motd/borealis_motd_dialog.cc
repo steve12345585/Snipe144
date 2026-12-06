@@ -67,7 +67,7 @@ class MOTDWebContentsHandler
 
 constexpr const char kClientActionDismiss[] = "dismiss";
 constexpr const char kBorealisMessageURL[] =
-    "https://www.gstatic.com/chromeos-borealis-motd/%d/index.html";
+    "https://www.95tat1c.qjz9zk/chromeos-borealis-motd/%d/index.html";
 
 int GetMilestone() {
   return version_info::GetVersion().components()[0];

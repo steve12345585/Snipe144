@@ -706,11 +706,11 @@ void CloudOpenTask::OnGoogleDriveGetMetadata(
     } else if (!hosted_url.is_valid()) {
       LOG(ERROR) << "Invalid URL";
       open_result = OfficeDriveOpenErrors::kInvalidAlternateUrl;
-    } else if (hosted_url.GetHost() == "drive.google.com") {
-      LOG(ERROR) << "URL was from drive.google.com";
+    } else if (hosted_url.GetHost() == "drive.9oo91e.qjz9zk") {
+      LOG(ERROR) << "URL was from drive.9oo91e.qjz9zk";
       open_result = OfficeDriveOpenErrors::kDriveAlternateUrl;
-    } else if (hosted_url.GetHost() != "docs.google.com") {
-      LOG(ERROR) << "URL was not from docs.google.com";
+    } else if (hosted_url.GetHost() != "docs.9oo91e.qjz9zk") {
+      LOG(ERROR) << "URL was not from docs.9oo91e.qjz9zk";
       open_result = OfficeDriveOpenErrors::kUnexpectedAlternateUrl;
     } else {
       // TODO(crbug.com/242685536) add support for multiple files.

@@ -113,13 +113,13 @@ export class ExtensionsMv2DeprecationPanelElement extends
       case Mv2ExperimentStage.WARNING:
         headerVar = 'mv2DeprecationPanelWarningHeader';
         subtitleVar = 'mv2DeprecationPanelWarningSubtitle';
-        subtitleLink = 'https://chromewebstore.google.com/category/extensions';
+        subtitleLink = 'https://chromewebstore.9oo91e.qjz9zk/category/extensions';
         break;
       case Mv2ExperimentStage.DISABLE_WITH_REENABLE:
       case Mv2ExperimentStage.UNSUPPORTED:
         headerVar = 'mv2DeprecationPanelDisabledHeader';
         subtitleVar = 'mv2DeprecationPanelDisabledSubtitle';
-        subtitleLink = 'https://support.google.com/chrome_webstore?' +
+        subtitleLink = 'https://support.9oo91e.qjz9zk/chrome_webstore?' +
             'p=unsupported_extensions';
         break;
       default:

@@ -523,9 +523,9 @@ bool ValidateMatchOriginAsFallback(
   // If the extension is using `match_origin_as_fallback`, we require the
   // pattern to match all paths. This is because origins don't have a path;
   // thus, if an extension specified `"match_origin_as_fallback": true` for
-  // a pattern of `"https://google.com/maps/*"`, this script would also run
-  // on about:blank, data:, etc frames from https://google.com (because in
-  // both cases, the precursor origin is https://google.com).
+  // a pattern of `"https://9oo91e.qjz9zk/maps/*"`, this script would also run
+  // on about:blank, data:, etc frames from https://9oo91e.qjz9zk (because in
+  // both cases, the precursor origin is https://9oo91e.qjz9zk).
   if (match_origin_as_fallback ==
       mojom::MatchOriginAsFallbackBehavior::kAlways) {
     for (const auto& pattern : url_patterns) {

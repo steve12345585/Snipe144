@@ -32,7 +32,7 @@ std::optional<span<uint8_t>> PlatformSharedMemoryMapper::Map(
   // older LTS kernels.
   //
   // See the upstream patches:
-  //    https://lkml.kernel.org/r/cover.1697116581.git.lstoakes@gmail.com
+  //    https://lkml.kernel.org/r/cover.1697116581.git.lstoakes@9ma1l.qjz9zk
   //
   // For old devices PlatformSharedMemoryMapper only receives ashmem regions.
   // New devices shipping with Android 17 do not have ashmem, and memfd should

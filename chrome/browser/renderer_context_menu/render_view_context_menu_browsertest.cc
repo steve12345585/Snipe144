@@ -194,8 +194,8 @@ using ::testing::TestWithParam;
 
 namespace {
 
-const char kAppUrl1[] = "https://www.google.com/";
-const char kAppUrl2[] = "https://docs.google.com/";
+const char kAppUrl1[] = "https://www.9oo91e.qjz9zk/";
+const char kAppUrl2[] = "https://docs.9oo91e.qjz9zk/";
 
 class AllowPreCommitInputFlagMixin : public InProcessBrowserTestMixin {
  public:
@@ -708,8 +708,8 @@ class PdfPluginContextMenuBrowserTestWithOopifOverride
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest,
                        NonExtensionMenuItemsAlwaysVisible) {
   std::unique_ptr<TestRenderViewContextMenu> menu1 =
-      CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                     GURL("http://www.google.com/"));
+      CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                     GURL("http://www.9oo91e.qjz9zk/"));
 
   EXPECT_TRUE(menu1->IsCommandIdVisible(IDC_CONTENT_CONTEXT_OPENLINKNEWTAB));
   EXPECT_TRUE(menu1->IsCommandIdVisible(IDC_CONTENT_CONTEXT_OPENLINKNEWWINDOW));
@@ -725,7 +725,7 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest,
   EXPECT_TRUE(menu2->IsCommandIdVisible(IDC_CONTENT_CONTEXT_OPENLINKINPROFILE));
 
   std::unique_ptr<TestRenderViewContextMenu> menu3 = CreateContextMenu(
-      GURL("http://www.google.com/"), GURL("http://www.google.com/"), u"",
+      GURL("http://www.9oo91e.qjz9zk/"), GURL("http://www.9oo91e.qjz9zk/"), u"",
       blink::mojom::ContextMenuDataMediaType::kNone,
       ui::mojom::MenuSourceType::kTouch);
 
@@ -744,14 +744,14 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest,
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest,
                        MAYBE_SaveLinkAsEntryIsDisabledForBlockedUrls) {
   base::Value::List list;
-  list.Append("google.com");
+  list.Append("9oo91e.qjz9zk");
   browser()->profile()->GetPrefs()->SetList(policy::policy_prefs::kUrlBlocklist,
                                             std::move(list));
   base::RunLoop().RunUntilIdle();
 
   std::unique_ptr<TestRenderViewContextMenu> menu =
-      CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                     GURL("http://www.google.com/"));
+      CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                     GURL("http://www.9oo91e.qjz9zk/"));
 
   ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_SAVELINKAS));
   EXPECT_FALSE(menu->IsCommandIdEnabled(IDC_CONTENT_CONTEXT_SAVELINKAS));
@@ -786,7 +786,7 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest,
   auto initial_url = embedded_test_server()->GetURL("/empty.html");
   browser()->profile()->GetPrefs()->SetList(
       policy::policy_prefs::kUrlBlocklist,
-      base::Value::List().Append("google.com"));
+      base::Value::List().Append("9oo91e.qjz9zk"));
   base::RunLoop().RunUntilIdle();
 
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), initial_url));
@@ -871,13 +871,13 @@ class ContextMenuForSupervisedUsersBrowserTest
 IN_PROC_BROWSER_TEST_F(ContextMenuForSupervisedUsersBrowserTest,
                        SaveLinkAsEntryIsDisabledForUrlsNotAccessibleForChild) {
   supervised_user_test_util::SetManualFilterForHost(
-      browser()->profile(), "www.google.com", /*allowlist=*/false);
+      browser()->profile(), "www.9oo91e.qjz9zk", /*allowlist=*/false);
 
   base::RunLoop().RunUntilIdle();
 
   std::unique_ptr<TestRenderViewContextMenu> menu =
-      CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                     GURL("http://www.google.com/"));
+      CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                     GURL("http://www.9oo91e.qjz9zk/"));
 
   ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_SAVELINKAS));
   EXPECT_FALSE(menu->IsCommandIdEnabled(IDC_CONTENT_CONTEXT_SAVELINKAS));
@@ -1002,7 +1002,7 @@ class ContextMenuForLockedFullscreenBrowserTest
 IN_PROC_BROWSER_TEST_P(ContextMenuForLockedFullscreenBrowserTest,
                        ItemsAreDisabledWhenPinnedAndNotLockedForOnTask) {
   browser()->SetLockedForOnTask(false);
-  const GURL kTestUrl("http://www.google.com/");
+  const GURL kTestUrl("http://www.9oo91e.qjz9zk/");
   const std::unique_ptr<TestRenderViewContextMenu> menu =
       CreateContextMenuMediaTypeImage(/*url=*/kTestUrl);
 
@@ -1035,7 +1035,7 @@ IN_PROC_BROWSER_TEST_P(ContextMenuForLockedFullscreenBrowserTest,
 
 IN_PROC_BROWSER_TEST_P(ContextMenuForLockedFullscreenBrowserTest,
                        CriticalItemsAreEnabledWhenPinnedAndLockedForOnTask) {
-  const GURL kTestUrl("http://www.google.com/");
+  const GURL kTestUrl("http://www.9oo91e.qjz9zk/");
   const std::unique_ptr<TestRenderViewContextMenu> menu =
       CreateContextMenuMediaTypeImage(/*url=*/kTestUrl);
 
@@ -1086,7 +1086,7 @@ IN_PROC_BROWSER_TEST_P(ContextMenuForLockedFullscreenBrowserTest,
 
 IN_PROC_BROWSER_TEST_P(ContextMenuForLockedFullscreenBrowserTest,
                        CriticalItemsAreEnabledWhenLockedForOnTask) {
-  const GURL kTestUrl("http://www.google.com/");
+  const GURL kTestUrl("http://www.9oo91e.qjz9zk/");
   const std::unique_ptr<TestRenderViewContextMenu> menu =
       CreateContextMenuMediaTypeImage(/*url=*/kTestUrl);
 
@@ -1139,8 +1139,8 @@ INSTANTIATE_TEST_SUITE_P(ContextMenuForLockedFullscreenBrowserTests,
 
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenEntryPresentForNormalURLs) {
   std::unique_ptr<TestRenderViewContextMenu> menu =
-      CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                     GURL("http://www.google.com/"));
+      CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                     GURL("http://www.9oo91e.qjz9zk/"));
 
   ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWTAB));
   ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWWINDOW));
@@ -1383,8 +1383,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest,
 }
 
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, ShowsToastOnLinkCopied) {
-  auto menu = CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                             GURL("http://www.google.com/"));
+  auto menu = CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                             GURL("http://www.9oo91e.qjz9zk/"));
   menu->ExecuteCommand(IDC_CONTENT_CONTEXT_COPYLINKLOCATION,
                        /*event_flags=*/0);
   EXPECT_TRUE(browser()->GetFeatures().toast_controller()->IsShowingToast());
@@ -1418,8 +1418,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest,
   ASSERT_TRUE(web_contents);
 
   auto menu = CreateContextMenuInWebContents(
-      web_contents, GURL("http://www.google.com/"),
-      GURL("http://www.google.com/"), u"Google",
+      web_contents, GURL("http://www.9oo91e.qjz9zk/"),
+      GURL("http://www.9oo91e.qjz9zk/"), u"Google",
       blink::mojom::ContextMenuDataMediaType::kCanvas,
       ui::mojom::MenuSourceType::kMouse);
   menu->ExecuteCommand(IDC_CONTENT_CONTEXT_COPYIMAGE, /*event_flags=*/0);
@@ -1538,7 +1538,7 @@ INSTANTIATE_TEST_SUITE_P(
 
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, CopyLinkTextMouse) {
   std::unique_ptr<TestRenderViewContextMenu> menu = CreateContextMenu(
-      GURL("http://www.google.com/"), GURL("http://www.google.com/"), u"Google",
+      GURL("http://www.9oo91e.qjz9zk/"), GURL("http://www.9oo91e.qjz9zk/"), u"Google",
       blink::mojom::ContextMenuDataMediaType::kNone,
       ui::mojom::MenuSourceType::kMouse);
 
@@ -1547,7 +1547,7 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, CopyLinkTextMouse) {
 
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, CopyLinkTextTouchNoText) {
   std::unique_ptr<TestRenderViewContextMenu> menu = CreateContextMenu(
-      GURL("http://www.google.com/"), GURL("http://www.google.com/"), u"",
+      GURL("http://www.9oo91e.qjz9zk/"), GURL("http://www.9oo91e.qjz9zk/"), u"",
       blink::mojom::ContextMenuDataMediaType::kNone,
       ui::mojom::MenuSourceType::kTouch);
 
@@ -1556,7 +1556,7 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, CopyLinkTextTouchNoText) {
 
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, CopyLinkTextTouchTextOnly) {
   std::unique_ptr<TestRenderViewContextMenu> menu = CreateContextMenu(
-      GURL("http://www.google.com/"), GURL("http://www.google.com/"), u"Google",
+      GURL("http://www.9oo91e.qjz9zk/"), GURL("http://www.9oo91e.qjz9zk/"), u"Google",
       blink::mojom::ContextMenuDataMediaType::kNone,
       ui::mojom::MenuSourceType::kTouch);
 
@@ -1565,7 +1565,7 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, CopyLinkTextTouchTextOnly) {
 
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, CopyLinkTextTouchTextImage) {
   std::unique_ptr<TestRenderViewContextMenu> menu = CreateContextMenu(
-      GURL("http://www.google.com/"), GURL("http://www.google.com/"), u"Google",
+      GURL("http://www.9oo91e.qjz9zk/"), GURL("http://www.9oo91e.qjz9zk/"), u"Google",
       blink::mojom::ContextMenuDataMediaType::kImage,
       ui::mojom::MenuSourceType::kTouch);
 
@@ -2111,8 +2111,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenImageInNewTab) {
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenLinkInProfileEntryPresent) {
   {
     std::unique_ptr<TestRenderViewContextMenu> menu(
-        CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                       GURL("http://www.google.com/")));
+        CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                       GURL("http://www.9oo91e.qjz9zk/")));
 
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWTAB));
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWWINDOW));
@@ -2138,8 +2138,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenLinkInProfileEntryPresent) {
 
   {
     std::unique_ptr<TestRenderViewContextMenu> menu(
-        CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                       GURL("http://www.google.com/")));
+        CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                       GURL("http://www.9oo91e.qjz9zk/")));
 
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWTAB));
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWWINDOW));
@@ -2179,8 +2179,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenLinkInProfileEntryPresent) {
 
   {
     std::unique_ptr<TestRenderViewContextMenu> menu(
-        CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                       GURL("http://www.google.com/")));
+        CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                       GURL("http://www.9oo91e.qjz9zk/")));
 
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWTAB));
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWWINDOW));
@@ -2199,8 +2199,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenLinkInProfileEntryPresent) {
 
   {
     std::unique_ptr<TestRenderViewContextMenu> menu(
-        CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                       GURL("http://www.google.com/")));
+        CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                       GURL("http://www.9oo91e.qjz9zk/")));
 
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWTAB));
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWWINDOW));
@@ -2218,8 +2218,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenLinkInProfileEntryPresent) {
 
   {
     std::unique_ptr<TestRenderViewContextMenu> menu(
-        CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                       GURL("http://www.google.com/")));
+        CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                       GURL("http://www.9oo91e.qjz9zk/")));
 
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWTAB));
     ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPENLINKNEWWINDOW));
@@ -3224,8 +3224,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, BrowserlessWebContentsCrash) {
       content::WebContents::Create(
           content::WebContents::CreateParams(browser()->profile()));
   CreateContextMenuInWebContents(web_contents.get(),
-                                 GURL("http://www.google.com/"),
-                                 GURL("http://www.google.com/"), u"Google",
+                                 GURL("http://www.9oo91e.qjz9zk/"),
+                                 GURL("http://www.9oo91e.qjz9zk/"), u"Google",
                                  blink::mojom::ContextMenuDataMediaType::kNone,
                                  ui::mojom::MenuSourceType::kMouse);
 }
@@ -3371,8 +3371,8 @@ IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenInReadingMode) {
   ASSERT_TRUE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPEN_IN_READING_MODE));
 
   // Open in reading mode is NOT an option for links.
-  menu = CreateContextMenuMediaTypeNone(GURL("http://www.google.com/"),
-                                        GURL("http://www.google.com/"));
+  menu = CreateContextMenuMediaTypeNone(GURL("http://www.9oo91e.qjz9zk/"),
+                                        GURL("http://www.9oo91e.qjz9zk/"));
   ASSERT_FALSE(menu->IsItemPresent(IDC_CONTENT_CONTEXT_OPEN_IN_READING_MODE));
 
   // Open in reading mode is NOT an option for <image>.
@@ -3580,8 +3580,8 @@ IN_PROC_BROWSER_TEST_P(SubframeContextMenuBrowserTest,
 IN_PROC_BROWSER_TEST_P(ContextMenuBrowserTest, OpenNonStandardLink) {
   std::unique_ptr<TestRenderViewContextMenu> menu1 =
       CreateContextMenuMediaTypeNone(
-          /*unfiltered_url=*/GURL("mailto:me@google.com"),
-          /*url=*/GURL("mailto:me@google.com"));
+          /*unfiltered_url=*/GURL("mailto:me@9oo91e.qjz9zk"),
+          /*url=*/GURL("mailto:me@9oo91e.qjz9zk"));
 
   EXPECT_TRUE(menu1->IsItemEnabled(IDC_CONTENT_CONTEXT_OPENLINKNEWTAB));
   EXPECT_TRUE(menu1->IsItemEnabled(IDC_CONTENT_CONTEXT_OPENLINKNEWWINDOW));

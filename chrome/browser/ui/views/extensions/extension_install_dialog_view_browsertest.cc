@@ -266,7 +266,7 @@ IN_PROC_BROWSER_TEST_F(ScrollbarTest, LongPromptScrollbar) {
 #endif
 IN_PROC_BROWSER_TEST_F(ScrollbarTest, MAYBE_ScrollbarRegression) {
   std::u16string permission_string(
-      u"Read and modify your data on *.facebook.com");
+      u"Read and modify your data on *.f8c3b00k.qjz9zk");
   PermissionMessages permissions;
   permissions.emplace_back(permission_string, PermissionIDSet());
   std::unique_ptr<ExtensionInstallPrompt::Prompt> prompt =
@@ -1190,7 +1190,7 @@ IN_PROC_BROWSER_TEST_F(WebstoreReinstallerDialogViewTest,
           .SetLocation(extensions::mojom::ManifestLocation::kInternal)
           .SetID(kTestExtensionId)
           .SetManifestKey("update_url",
-                          "https://clients2.google.com/service/update2/crx")
+                          "https://clients2.9oo91e.qjz9zk/service/update2/crx")
           .Build();
 
   extension_registrar()->AddExtension(extension.get());
@@ -1220,7 +1220,7 @@ IN_PROC_BROWSER_TEST_F(WebstoreReinstallerDialogViewTest,
   // open a new tab in order to keep the browser alive when we close the first
   // tab.
   ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("https://www.google.com/"),
+      browser(), GURL("https://www.9oo91e.qjz9zk/"),
       WindowOpenDisposition::NEW_FOREGROUND_TAB,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP);
   base::RunLoop run_loop;

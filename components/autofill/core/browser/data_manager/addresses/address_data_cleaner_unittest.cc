@@ -308,7 +308,7 @@ TEST_F(AddressDataCleanerTest, Deduplicate_MergingSubsets) {
   // Setup subset with count: 5 and use date: Now - 5 minutes.
   AutofillProfile subset_profile(AddressCountryCode("US"));
   subset_profile.SetInfoWithVerificationStatus(
-      EMAIL_ADDRESS, u"test@gmail.com", "en-US",
+      EMAIL_ADDRESS, u"test@9ma1l.qjz9zk", "en-US",
       VerificationStatus::kUserVerified);
   test_api(subset_profile)
       .set_record_type(AutofillProfile::RecordType::kLocalOrSyncable);
@@ -319,7 +319,7 @@ TEST_F(AddressDataCleanerTest, Deduplicate_MergingSubsets) {
   // Setup superset with count: 10 and use date: Now - 10 minutes.
   AutofillProfile superset_profile_1(AddressCountryCode("US"));
   superset_profile_1.SetInfoWithVerificationStatus(
-      EMAIL_ADDRESS, u"test@gmail.com", "en-US",
+      EMAIL_ADDRESS, u"test@9ma1l.qjz9zk", "en-US",
       VerificationStatus::kUserVerified);
   superset_profile_1.SetInfoWithVerificationStatus(
       ADDRESS_HOME_CITY, u"Warsaw", "en-US", VerificationStatus::kUserVerified);
@@ -333,7 +333,7 @@ TEST_F(AddressDataCleanerTest, Deduplicate_MergingSubsets) {
   // use date: Now.
   AutofillProfile superset_profile_2(AddressCountryCode("US"));
   superset_profile_2.SetInfoWithVerificationStatus(
-      EMAIL_ADDRESS, u"test@gmail.com", "en-US",
+      EMAIL_ADDRESS, u"test@9ma1l.qjz9zk", "en-US",
       VerificationStatus::kUserVerified);
   superset_profile_2.SetInfoWithVerificationStatus(
       ADDRESS_HOME_CITY, u"Munich", "en-US", VerificationStatus::kUserVerified);
@@ -459,7 +459,7 @@ TEST_F(AddressDataCleanerTest, Deduplicate_kAccountNameEmailSubset) {
   account_name_email_profile.SetInfoWithVerificationStatus(
       NAME_FULL, u"John Doe", "en-US", VerificationStatus::kUserVerified);
   account_name_email_profile.SetInfoWithVerificationStatus(
-      EMAIL_ADDRESS, u"test@gmail.com", "en-US",
+      EMAIL_ADDRESS, u"test@9ma1l.qjz9zk", "en-US",
       VerificationStatus::kUserVerified);
   account_name_email_profile.FinalizeAfterImport();
   test_api(account_name_email_profile)
@@ -470,7 +470,7 @@ TEST_F(AddressDataCleanerTest, Deduplicate_kAccountNameEmailSubset) {
   superset_profile.SetInfoWithVerificationStatus(
       NAME_FULL, u"John Doe", "en-US", VerificationStatus::kUserVerified);
   superset_profile.SetInfoWithVerificationStatus(
-      EMAIL_ADDRESS, u"test@gmail.com", "en-US",
+      EMAIL_ADDRESS, u"test@9ma1l.qjz9zk", "en-US",
       VerificationStatus::kUserVerified);
   superset_profile.FinalizeAfterImport();
   test_api(superset_profile)
@@ -592,7 +592,7 @@ TEST_F(AddressDataCleanerTest, CalculateMinimalIncompatibleTypeSets) {
   AutofillProfile other_profile1 = test::GetFullProfile2();
   // Add a profile that only differs from `profile` in its email address.
   AutofillProfile other_profile2 = test::GetFullProfile();
-  other_profile2.SetRawInfo(EMAIL_ADDRESS, u"other-email@gmail.com");
+  other_profile2.SetRawInfo(EMAIL_ADDRESS, u"other-email@9ma1l.qjz9zk");
   std::vector<const AutofillProfile*> other_profiles = {&other_profile1,
                                                         &other_profile2};
   // Expect that the only minimal set is the email address.

@@ -70,7 +70,7 @@ TEST(SpdyHttpUtilsTest, ConvertSpdy3PriorityToRequestPriority) {
 }
 
 TEST(SpdyHttpUtilsTest, CreateSpdyHeadersFromHttpRequestHTTP2) {
-  GURL url("https://www.google.com/index.html");
+  GURL url("https://www.9oo91e.qjz9zk/index.html");
   HttpRequestInfo request;
   request.method = "GET";
   request.url = url;
@@ -82,7 +82,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersFromHttpRequestHTTP2) {
   CheckOrdering(headers);
   EXPECT_EQ("GET", headers[":method"]);
   EXPECT_EQ("https", headers[":scheme"]);
-  EXPECT_EQ("www.google.com", headers[":authority"]);
+  EXPECT_EQ("www.9oo91e.qjz9zk", headers[":authority"]);
   EXPECT_EQ("/index.html", headers[":path"]);
   EXPECT_EQ("u=0, i", headers[net::kHttp2PriorityHeader]);
   EXPECT_EQ(headers.end(), headers.find(":version"));
@@ -90,7 +90,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersFromHttpRequestHTTP2) {
 }
 
 TEST(SpdyHttpUtilsTest, CreateSpdyHeadersFromHttpRequestForExtendedConnect) {
-  GURL url("https://www.google.com/index.html");
+  GURL url("https://www.9oo91e.qjz9zk/index.html");
   HttpRequestInfo request;
   request.method = "CONNECT";
   request.url = url;
@@ -103,7 +103,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersFromHttpRequestForExtendedConnect) {
   CheckOrdering(headers);
   EXPECT_EQ("CONNECT", headers[":method"]);
   EXPECT_EQ("https", headers[":scheme"]);
-  EXPECT_EQ("www.google.com", headers[":authority"]);
+  EXPECT_EQ("www.9oo91e.qjz9zk", headers[":authority"]);
   EXPECT_EQ("connect-ftp", headers[":protocol"]);
   EXPECT_EQ("/index.html", headers[":path"]);
   EXPECT_EQ("u=0, i", headers[net::kHttp2PriorityHeader]);
@@ -111,7 +111,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersFromHttpRequestForExtendedConnect) {
 }
 
 TEST(SpdyHttpUtilsTest, CreateSpdyHeadersWithDefaultPriority) {
-  GURL url("https://www.google.com/index.html");
+  GURL url("https://www.9oo91e.qjz9zk/index.html");
   HttpRequestInfo request;
   request.method = "GET";
   request.url = url;
@@ -123,7 +123,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersWithDefaultPriority) {
   CheckOrdering(headers);
   EXPECT_EQ("GET", headers[":method"]);
   EXPECT_EQ("https", headers[":scheme"]);
-  EXPECT_EQ("www.google.com", headers[":authority"]);
+  EXPECT_EQ("www.9oo91e.qjz9zk", headers[":authority"]);
   EXPECT_EQ("/index.html", headers[":path"]);
   EXPECT_FALSE(headers.contains(net::kHttp2PriorityHeader));
   EXPECT_FALSE(headers.contains(":version"));
@@ -131,7 +131,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersWithDefaultPriority) {
 }
 
 TEST(SpdyHttpUtilsTest, CreateSpdyHeadersWithExistingPriority) {
-  GURL url("https://www.google.com/index.html");
+  GURL url("https://www.9oo91e.qjz9zk/index.html");
   HttpRequestInfo request;
   request.method = "GET";
   request.url = url;
@@ -145,7 +145,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersWithExistingPriority) {
   CheckOrdering(headers);
   EXPECT_EQ("GET", headers[":method"]);
   EXPECT_EQ("https", headers[":scheme"]);
-  EXPECT_EQ("www.google.com", headers[":authority"]);
+  EXPECT_EQ("www.9oo91e.qjz9zk", headers[":authority"]);
   EXPECT_EQ("/index.html", headers[":path"]);
   EXPECT_EQ("explicit-priority", headers[net::kHttp2PriorityHeader]);
   EXPECT_EQ(headers.end(), headers.find(":version"));
@@ -153,7 +153,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersWithExistingPriority) {
 }
 
 TEST(SpdyHttpUtilsTest, CreateSpdyHeadersFromHttpRequestConnectHTTP2) {
-  GURL url("https://www.google.com/index.html");
+  GURL url("https://www.9oo91e.qjz9zk/index.html");
   HttpRequestInfo request;
   request.method = "CONNECT";
   request.url = url;
@@ -164,7 +164,7 @@ TEST(SpdyHttpUtilsTest, CreateSpdyHeadersFromHttpRequestConnectHTTP2) {
   CheckOrdering(headers);
   EXPECT_EQ("CONNECT", headers[":method"]);
   EXPECT_TRUE(headers.end() == headers.find(":scheme"));
-  EXPECT_EQ("www.google.com:443", headers[":authority"]);
+  EXPECT_EQ("www.9oo91e.qjz9zk:443", headers[":authority"]);
   EXPECT_EQ(headers.end(), headers.find(":path"));
   EXPECT_EQ(headers.end(), headers.find(":scheme"));
   EXPECT_TRUE(headers.end() == headers.find(":version"));

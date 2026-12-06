@@ -100,7 +100,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionLoadingTest,
   // The extension takes a couple round-trips to the renderer in order
   // to crash, so open a new tab to wait long enough.
   ASSERT_FALSE(AddTabAtIndex(browser()->tab_strip_model()->count(),
-                             GURL("http://www.google.com/"),
+                             GURL("http://www.9oo91e.qjz9zk/"),
                              ui::PAGE_TRANSITION_TYPED));
 
   // Check that the extension hasn't crashed.
@@ -205,7 +205,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionLoadingTest,
 
   // This is due to how these keepalive counters are managed by the extension
   // process manager:
-  // https://source.chromium.org/chromium/chromium/src/+/refs/heads/main:extensions/browser/process_manager.cc;drc=8ce14ef97f8607b1b57f8d02da575ed5150eea9e;l=924
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/refs/heads/main:extensions/browser/process_manager.cc;drc=8ce14ef97f8607b1b57f8d02da575ed5150eea9e;l=924
   // It bumps them each time it sees a DevToolsAgentHost associated to an
   // extension, and in case of the tab target mode, there's one agent host for
   // the WebContents and one for the render frame.

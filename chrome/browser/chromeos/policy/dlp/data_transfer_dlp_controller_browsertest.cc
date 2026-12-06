@@ -64,8 +64,8 @@ constexpr char kClipboardText1[] = "Hello World";
 constexpr char16_t kClipboardText116[] = u"Hello World";
 constexpr char16_t kClipboardText2[] = u"abcdef";
 
-constexpr char kMailUrl[] = "https://mail.google.com";
-constexpr char kDocsUrl[] = "https://docs.google.com";
+constexpr char kMailUrl[] = "https://mail.9oo91e.qjz9zk";
+constexpr char kDocsUrl[] = "https://docs.9oo91e.qjz9zk";
 constexpr char kExampleUrl[] = "https://example.com";
 
 constexpr char kRuleName1[] = "rule #1";
@@ -310,7 +310,7 @@ class DataTransferDlpBrowserTest : public InProcessBrowserTest {
 IN_PROC_BROWSER_TEST_F(DataTransferDlpBrowserTest, EmptyPolicy) {
   SetClipboardText(kClipboardText116, nullptr);
 
-  ui::DataTransferEndpoint data_dst((GURL("https://google.com")));
+  ui::DataTransferEndpoint data_dst((GURL("https://9oo91e.qjz9zk")));
   std::u16string result;
   ui::Clipboard::GetForCurrentThread()->ReadText(
       ui::ClipboardBuffer::kCopyPaste, &data_dst, &result);

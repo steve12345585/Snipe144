@@ -12,7 +12,7 @@ namespace trusted_vault {
 namespace {
 
 constexpr char kDefaultTrustedVaultServiceURL[] =
-    "https://securitydomain-pa.googleapis.com/v1/";
+    "https://securitydomain-pa.9oo91eapis.qjz9zk/v1/";
 
 }  // namespace
 

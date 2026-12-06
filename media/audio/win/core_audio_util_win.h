@@ -200,7 +200,7 @@ class MEDIA_EXPORT CoreAudioUtil {
   // channel stream. The least significant bit corresponds with the Front Left
   // speaker, the next least significant bit corresponds to the Front Right
   // speaker, and so on, continuing in the order defined in KsMedia.h.
-  // See http://msdn.microsoft.com/en-us/library/windows/hardware/ff537083(v=vs.85).aspx
+  // See http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/hardware/ff537083(v=vs.85).aspx
   // for more details.
   static ChannelConfig GetChannelConfig(const std::string& device_id,
                                         EDataFlow data_flow);
@@ -252,7 +252,7 @@ class MEDIA_EXPORT CoreAudioUtil {
   // the client supports audio offload, and at the same time the offload pin
   // for client's output is selected. For more details of audio offload, refer
   // to:
-  // https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/hardware-offloaded-audio-processing
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/audio/hardware-offloaded-audio-processing
   static bool EnableOffloadForClient(IAudioClient* client);
 
   // Check if audio offload can be enabled for client.

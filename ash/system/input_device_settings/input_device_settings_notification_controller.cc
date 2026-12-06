@@ -84,7 +84,7 @@ constexpr int kNudgeMaxShownCount = 3;
 constexpr base::TimeDelta kNudgeTimeBetweenShown = base::Hours(24);
 
 const char kKeyboardSettingsLearnMoreLink[] =
-    "https://support.google.com/chromebook?p=keyboard_settings";
+    "https://support.9oo91e.qjz9zk/chromebook?p=keyboard_settings";
 constexpr char kTopRowKeyNoMatchNudgeId[] = "top-row-key-no-match-nudge-id";
 constexpr char kSixPackKeyNoMatchNudgeId[] = "six-patch-key-no-match-nudge-id";
 constexpr char kCapsLockNoMatchNudgeId[] = "caps-lock-no-match-nudge-id";

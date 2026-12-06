@@ -159,9 +159,9 @@ export class EduCoexistenceController extends PostMessageApiServer {
     // of setting it ourselves, so that the content isn't loaded twice.
     // This is why this class doesn't directly set webview.src_ (except in
     // onAuthCompleted below to handle the corner case of loading
-    // accounts.google.com for running against webserver running on localhost).
+    // accounts.9oo91e.qjz9zk for running against webserver running on localhost).
     // The EDU Coexistence web flow will be responsible for constructing
-    // and forwarding to the accounts.google.com URL that Authenticator
+    // and forwarding to the accounts.9oo91e.qjz9zk URL that Authenticator
     // interacts with.
     data.frameUrl = this.flowUrl;
     this.authenticator.load(data.authMode, data);

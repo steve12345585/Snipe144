@@ -21,7 +21,7 @@
 // The following link explains how Shell extensions are registered on Windows.
 // Different types of handlers can be applied to different types of Shell
 // objects.
-// https://docs.microsoft.com/en-us/windows/desktop/shell/reg-shell-exts
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/shell/reg-shell-exts
 
 namespace {
 

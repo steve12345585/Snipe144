@@ -39,7 +39,7 @@ namespace enterprise_connectors {
 
 namespace {
 
-constexpr char kFakeEnrollmentDomain[] = "fake.domain.google.com";
+constexpr char kFakeEnrollmentDomain[] = "fake.domain.9oo91e.qjz9zk";
 constexpr char kFakeAffilationID[] = "fake_affiliation_id";
 
 constexpr char kFakeImei[] = "fake_imei";

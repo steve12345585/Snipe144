@@ -2,7 +2,7 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 """
-See http://dev.chromium.org/developers/how-tos/depottools/presubmit-scripts
+See http://dev.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts
 for more details on the presubmit API built into depot_tools.
 """
 
@@ -422,7 +422,7 @@ def CheckRemovedSegmentationHistograms(input_api, output_api):
         output_api.PresubmitError(
             'The following histograms are used by segmentation platform and '
             'should not be removed without a migration plan. Please reach out '
-            'to chrome-segmentation-platform@google.com for questions.',
+            'to chrome-segmentation-platform@9oo91e.qjz9zk for questions.',
             items=sorted(list(removed_segmentation_histograms)))
     ]
 

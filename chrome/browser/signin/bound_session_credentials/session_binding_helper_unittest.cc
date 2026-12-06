@@ -98,7 +98,7 @@ TEST_F(SessionBindingHelperTest, GenerateBindingKeyAssertion) {
       base::expected<std::string, SessionBindingHelper::Error>>
       sign_future;
   helper.GenerateBindingKeyAssertion(
-      "challenge", GURL("https://accounts.google.com/RotateBoundCookies"),
+      "challenge", GURL("https://accounts.9oo91e.qjz9zk/RotateBoundCookies"),
       sign_future.GetCallback());
   base::expected<std::string, SessionBindingHelper::Error> assertion_or_error =
       sign_future.Get();
@@ -118,7 +118,7 @@ TEST_F(SessionBindingHelperTest, GenerateBindingKeyAssertionInvalidBindingKey) {
       base::expected<std::string, SessionBindingHelper::Error>>
       sign_future;
   helper.GenerateBindingKeyAssertion(
-      "challenge", GURL("https://accounts.google.com/RotateBoundCookies"),
+      "challenge", GURL("https://accounts.9oo91e.qjz9zk/RotateBoundCookies"),
       sign_future.GetCallback());
   base::expected<std::string, SessionBindingHelper::Error> assertion_or_error =
       sign_future.Get();
@@ -151,7 +151,7 @@ TEST_F(SessionBindingHelperTest, ReloadKeyAfterFailure) {
         .WillOnce(RunOnceCallback<2>(base::unexpected(
             unexportable_keys::ServiceError::kCryptoApiFailed)));
     helper.GenerateBindingKeyAssertion(
-        "challenge", GURL("https://accounts.google.com/RotateBoundCookies"),
+        "challenge", GURL("https://accounts.9oo91e.qjz9zk/RotateBoundCookies"),
         sign_future.GetCallback());
     ASSERT_EQ(sign_future.Get(),
               base::unexpected(SessionBindingHelper::Error::kLoadKeyFailure));
@@ -169,7 +169,7 @@ TEST_F(SessionBindingHelperTest, ReloadKeyAfterFailure) {
             &unexportable_key_service(),
             &unexportable_keys::UnexportableKeyService::SignSlowlyAsync));
     helper.GenerateBindingKeyAssertion(
-        "challenge", GURL("https://accounts.google.com/RotateBoundCookies"),
+        "challenge", GURL("https://accounts.9oo91e.qjz9zk/RotateBoundCookies"),
         sign_future.GetCallback());
     // Verify that the key was loaded successfully.
     EXPECT_THAT(sign_future.Get(), base::test::HasValue());

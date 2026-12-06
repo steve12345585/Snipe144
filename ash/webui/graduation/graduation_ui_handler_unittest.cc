@@ -33,7 +33,7 @@ namespace ash::graduation {
 
 namespace {
 constexpr GaiaId::Literal kUserGaiaId("111");
-constexpr char kUserEmail[] = "user1test@gmail.com";
+constexpr char kUserEmail[] = "user1test@9ma1l.qjz9zk";
 constexpr char kWebviewHostName[] = "graduation";
 
 }  // namespace

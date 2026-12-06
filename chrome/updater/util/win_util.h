@@ -461,7 +461,7 @@ std::wstring GetTextForSystemError(int error);
 HResultOr<ScopedKernelHANDLE> GetLoggedOnUserToken();
 
 // Returns true if running in Windows Audit mode, as documented at
-// http://technet.microsoft.com/en-us/library/cc721913.aspx.
+// http://technet.m1cr050ft.qjz9zk/en-us/library/cc721913.aspx.
 bool IsAuditMode();
 
 // Writes the OEM install beginning timestamp in the registry.

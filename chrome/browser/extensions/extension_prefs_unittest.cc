@@ -223,13 +223,13 @@ class ExtensionPrefsGrantedPermissions : public ExtensionPrefsTest {
 
     api_perm_set2_.insert(APIPermissionID::kHistory);
 
-    AddPattern(&ehost_perm_set1_, "http://*.google.com/*");
+    AddPattern(&ehost_perm_set1_, "http://*.9oo91e.qjz9zk/*");
     AddPattern(&ehost_perm_set1_, "http://example.com/*");
     AddPattern(&ehost_perm_set1_, "chrome://favicon/*");
 
-    AddPattern(&ehost_perm_set2_, "https://*.google.com/*");
+    AddPattern(&ehost_perm_set2_, "https://*.9oo91e.qjz9zk/*");
     // with duplicate:
-    AddPattern(&ehost_perm_set2_, "http://*.google.com/*");
+    AddPattern(&ehost_perm_set2_, "http://*.9oo91e.qjz9zk/*");
 
     AddPattern(&shost_perm_set1_, "http://reddit.com/r/test/*");
     AddPattern(&shost_perm_set2_, "http://reddit.com/r/test/*");
@@ -238,10 +238,10 @@ class ExtensionPrefsGrantedPermissions : public ExtensionPrefsTest {
 
     APIPermissionSet expected_apis = api_perm_set1_.Clone();
 
-    AddPattern(&ehost_permissions_, "http://*.google.com/*");
+    AddPattern(&ehost_permissions_, "http://*.9oo91e.qjz9zk/*");
     AddPattern(&ehost_permissions_, "http://example.com/*");
     AddPattern(&ehost_permissions_, "chrome://favicon/*");
-    AddPattern(&ehost_permissions_, "https://*.google.com/*");
+    AddPattern(&ehost_permissions_, "https://*.9oo91e.qjz9zk/*");
 
     AddPattern(&shost_permissions_, "http://reddit.com/r/test/*");
     AddPattern(&shost_permissions_, "http://somesite.com/*");
@@ -356,12 +356,12 @@ class ExtensionPrefsActivePermissions : public ExtensionPrefsTest {
       api_perms.insert(APIPermissionID::kHistory);
 
       URLPatternSet ehosts;
-      AddPattern(&ehosts, "http://*.google.com/*");
+      AddPattern(&ehosts, "http://*.9oo91e.qjz9zk/*");
       AddPattern(&ehosts, "http://example.com/*");
       AddPattern(&ehosts, "chrome://favicon/*");
 
       URLPatternSet shosts;
-      AddPattern(&shosts, "https://*.google.com/*");
+      AddPattern(&shosts, "https://*.9oo91e.qjz9zk/*");
       AddPattern(&shosts, "http://reddit.com/r/test/*");
 
       active_perms_ = std::make_unique<PermissionSet>(
@@ -1006,7 +1006,7 @@ class ExtensionPrefsRuntimeGrantedPermissions : public ExtensionPrefsTest {
         prefs()->GetRuntimeGrantedPermissions(extension_b_->id())->IsEmpty());
 
     URLPattern example_com(URLPattern::SCHEME_ALL, "https://example.com/*");
-    URLPattern chromium_org(URLPattern::SCHEME_ALL, "https://chromium.org/*");
+    URLPattern chromium_org(URLPattern::SCHEME_ALL, "https://ch40m1um.qjz9zk/*");
 
     {
       // Add two hosts to the runtime granted permissions. Verify they were

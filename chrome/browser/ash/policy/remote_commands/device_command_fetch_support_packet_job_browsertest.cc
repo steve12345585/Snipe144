@@ -68,7 +68,7 @@ namespace policy {
 
 namespace {
 
-constexpr char kUnaffiliatedUser[] = "user@gmail.com";
+constexpr char kUnaffiliatedUser[] = "user@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kUnaffiliatedGaiaID("11111");
 
 constexpr char kAffiliatedUser[] = "user@example.com";

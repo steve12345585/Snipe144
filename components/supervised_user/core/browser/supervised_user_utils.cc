@@ -39,20 +39,20 @@ namespace {
 constexpr char kParentAccessResultQueryParameter[] = "result";
 
 // Url that contains the approval result in PACP parent approval requests.
-constexpr char kPacpOriginUrlHost[] = "families.google.com";
+constexpr char kPacpOriginUrlHost[] = "families.9oo91e.qjz9zk";
 
 // Parent Access widget constants, used in the local web approval
 // flow.
 // URL hosting the Parent Access widget.
 constexpr char kParentAccessBaseURL[] =
-    "https://families.google.com/parentaccess";
+    "https://families.9oo91e.qjz9zk/parentaccess";
 // URL to which the Parent Access widget redirects on approval.
-constexpr char kParentAccessContinueURL[] = "https://families.google.com";
+constexpr char kParentAccessContinueURL[] = "https://families.9oo91e.qjz9zk";
 // Caller Ids for Desktop and iOS platforms.
 constexpr char kParentAccessIOSCallerID[] = "qSTnVRdQ";
 constexpr char kParentAccessDesktopCallerID[] = "clwAA5XJ";
 constexpr char kPacpUrlPayloadMessageType[] =
-    "type.googleapis.com/"
+    "type.9oo91eapis.qjz9zk/"
     "kids.platform.parentaccess.ui.common.proto.LocalApprovalPayload";
 
 // A templated function to merge multiple values of the same type into either:

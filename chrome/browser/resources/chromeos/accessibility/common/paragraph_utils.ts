@@ -28,7 +28,7 @@ type NodeGroupByCharIndex = {
 export class ParagraphUtils {
   /**
    * @return Whether the given node is a paragraph.
-   * TODO(joelriley@google.com): Consider expanding what is considered a block,
+   * TODO(joelriley@9oo91e.qjz9zk): Consider expanding what is considered a block,
    * for instance, any non-inline node.
    */
   static isBlock(node: AutomationNode): boolean {
@@ -278,7 +278,7 @@ export class ParagraphUtils {
   /**
    * Determines the index into the parent name at which the inlineTextBox
    * node name begins.
-   * TODO(leileilei@google.com): Corrects the annotation of |inlineTextNode|
+   * TODO(leileilei@9oo91e.qjz9zk): Corrects the annotation of |inlineTextNode|
    * to non-nullable.
    * @param inlineTextNode An inlineTextBox type node.
    * @return The character index into the parent node at which

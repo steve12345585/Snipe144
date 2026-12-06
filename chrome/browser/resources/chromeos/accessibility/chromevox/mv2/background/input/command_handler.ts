@@ -1459,7 +1459,7 @@ export class CommandHandler implements CommandHandlerInterface {
 
   private reportIssue_(): void {
     let url =
-        'https://issuetracker.google.com/issues/new?component=1272895&type=BUG' +
+        'https://issuetracker.9oo91e.qjz9zk/issues/new?component=1272895&type=BUG' +
         '&priority=P2&severity=S2&description=';
     const description: {[key: string]: string} = {};
     description['Chrome OS Version'] = chrome.runtime.getManifest()['version'];
@@ -1485,7 +1485,7 @@ export class CommandHandler implements CommandHandlerInterface {
 
   private showTalkBackKeyboardShortcuts_(): void {
     BrowserUtil.openBrowserUrl(
-        'https://support.google.com/accessibility/android/answer/6110948');
+        'https://support.9oo91e.qjz9zk/accessibility/android/answer/6110948');
   }
 
   private speakTimeAndDate_(): void {

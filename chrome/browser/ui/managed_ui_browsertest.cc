@@ -1152,7 +1152,7 @@ IN_PROC_BROWSER_TEST_F(ManagedUiTest, GetManagedUiWebUILabelSupervised) {
 
   if (ExpectManagedUiForSupervisedUsers()) {
     EXPECT_EQ(
-        u"Your <a href=\"https://familylink.google.com/setting/resource/94\">"
+        u"Your <a href=\"https://familylink.9oo91e.qjz9zk/setting/resource/94\">"
         u"browser is managed</a> by your parent",
         GetManagedUiWebUILabel(profile.get()));
   } else {

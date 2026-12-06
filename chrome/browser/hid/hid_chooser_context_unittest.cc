@@ -369,7 +369,7 @@ class HidChooserContextTest : public HidChooserContextTestBase,
 }  // namespace
 
 TEST_F(HidChooserContextTest, GrantAndRevokeEphemeralDevice) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a device that is only eligible for ephemeral permissions.
   auto device = ConnectEphemeralDeviceBlocking();
@@ -402,7 +402,7 @@ TEST_F(HidChooserContextTest, GrantAndRevokeEphemeralDevice) {
 }
 
 TEST_F(HidChooserContextTest, GrantAndForgetEphemeralDevice) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a device with multiple HID interfaces that is only eligible for
   // ephemeral permissions.
@@ -439,7 +439,7 @@ TEST_F(HidChooserContextTest, GrantAndForgetEphemeralDevice) {
 }
 
 TEST_F(HidChooserContextTest, GrantTwoEphemeralDevicesForgetOne) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect two devices that are only eligible for ephemeral permissions.
   auto device1 = ConnectDeviceBlocking(CreateDevice(
@@ -477,7 +477,7 @@ TEST_F(HidChooserContextTest, GrantTwoEphemeralDevicesForgetOne) {
 }
 
 TEST_F(HidChooserContextTest, GrantAndDisconnectEphemeralDevice) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a device that is only eligible for ephemeral permissions.
   auto device = ConnectEphemeralDeviceBlocking();
@@ -513,7 +513,7 @@ TEST_F(HidChooserContextTest, GrantAndDisconnectEphemeralDevice) {
 }
 
 TEST_F(HidChooserContextTest, GrantDisconnectRevokeUsbPersistentDevice) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a USB device eligible for persistent permissions.
   auto device = ConnectPersistentUsbDeviceBlocking();
@@ -552,7 +552,7 @@ TEST_F(HidChooserContextTest, GrantDisconnectRevokeUsbPersistentDevice) {
 }
 
 TEST_F(HidChooserContextTest, GrantForgetUsbPersistentDevice) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a USB device with multiple HID interfaces eligible for
   // persistent permissions.
@@ -580,7 +580,7 @@ TEST_F(HidChooserContextTest, GrantForgetUsbPersistentDevice) {
 }
 
 TEST_F(HidChooserContextTest, GuardPermission) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a device that is only eligible for ephemeral permissions.
   auto device = ConnectEphemeralDeviceBlocking();
@@ -604,7 +604,7 @@ TEST_F(HidChooserContextTest, GuardPermission) {
 }
 
 TEST_F(HidChooserContextTest, ConnectionErrorWithEphemeralPermission) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a device that is only eligible for ephemeral permissions.
   auto device = ConnectEphemeralDeviceBlocking();
@@ -636,7 +636,7 @@ TEST_F(HidChooserContextTest, ConnectionErrorWithEphemeralPermission) {
 }
 
 TEST_F(HidChooserContextTest, ConnectionErrorWithPersistentPermission) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a USB device eligible for persistent permissions.
   auto device = ConnectPersistentUsbDeviceBlocking();
@@ -752,7 +752,7 @@ class HidChooserContextBlocklistTest
 }  // namespace
 
 TEST_P(HidChooserContextBlocklistTest, Blocklist) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   if (GetParam().blocklist)
     SetDynamicBlocklist(GetParam().blocklist);
@@ -776,7 +776,7 @@ INSTANTIATE_TEST_SUITE_P(HidChooserContextBlocklistTestInstance,
                          ::testing::ValuesIn(kBlocklistTestData));
 
 TEST_F(HidChooserContextTest, PolicyGuardPermission) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a device.
   auto device = ConnectPersistentUsbDeviceBlocking();
@@ -1343,7 +1343,7 @@ class HidChooserContextLoginScreenTest : public HidChooserContextTestBase,
 }  // namespace
 
 TEST_F(HidChooserContextLoginScreenTest, ApplyPolicyOnLoginScreen) {
-  const auto kOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect a device.
   auto device = ConnectPersistentUsbDeviceBlocking();
@@ -1353,7 +1353,7 @@ TEST_F(HidChooserContextLoginScreenTest, ApplyPolicyOnLoginScreen) {
       [
         {
           "devices": [{ "vendor_id": 4660, "product_id": 43981 }],
-          "urls": [ "https://google.com" ]
+          "urls": [ "https://9oo91e.qjz9zk" ]
         }
       ])");
 
@@ -1386,7 +1386,7 @@ class HidChooserContextWebViewTest : public HidChooserContextTest {
 TEST_F(HidChooserContextWebViewTest, GrantDevicePermissionToWebView) {
   const auto kEmbeddingOrigin = url::Origin::Create(
       GURL("chrome-extension://" + std::string(kTestExtensionId)));
-  const auto kWebViewOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kWebViewOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect an ephemeral device and grant permission to the extension.
   auto device = ConnectEphemeralDeviceBlocking();
@@ -1413,7 +1413,7 @@ TEST_F(HidChooserContextWebViewTest, GrantDevicePermissionToWebView) {
 TEST_F(HidChooserContextWebViewTest, RevokeDevicePermissionFromEmbedder) {
   const auto kEmbeddingOrigin = url::Origin::Create(
       GURL("chrome-extension://" + std::string(kTestExtensionId)));
-  const auto kWebViewOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kWebViewOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect an ephemeral device and grant permission to the embedder and
   // WebView.
@@ -1442,7 +1442,7 @@ TEST_F(HidChooserContextWebViewTest, RevokeDevicePermissionFromEmbedder) {
 TEST_F(HidChooserContextWebViewTest, RevokeDevicePermissionFromWebView) {
   const auto kEmbeddingOrigin = url::Origin::Create(
       GURL("chrome-extension://" + std::string(kTestExtensionId)));
-  const auto kWebViewOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kWebViewOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect an ephemeral device and grant permission to the embedder and
   // WebView.
@@ -1468,7 +1468,7 @@ TEST_F(HidChooserContextWebViewTest, RevokeDevicePermissionFromWebView) {
 TEST_F(HidChooserContextWebViewTest, WebsitePermissionDoesNotLeakToWebView) {
   const auto kEmbeddingOrigin = url::Origin::Create(
       GURL("chrome-extension://" + std::string(kTestExtensionId)));
-  const auto kWebViewOrigin = url::Origin::Create(GURL("https://google.com"));
+  const auto kWebViewOrigin = url::Origin::Create(GURL("https://9oo91e.qjz9zk"));
 
   // Connect an ephemeral device and grant permission to the WebView's origin.
   auto device = ConnectEphemeralDeviceBlocking();

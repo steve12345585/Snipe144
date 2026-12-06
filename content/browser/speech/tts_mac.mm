@@ -281,7 +281,7 @@ void TtsPlatformImplMac::ProcessSpeech(
     //
     // References:
     //
-    // https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisUtterance/rate
+    // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/SpeechSynthesisUtterance/rate
     // https://github.com/WebKit/WebKit/blob/main/Source/WebCore/platform/cocoa/PlatformSpeechSynthesizerCocoa.mm
     //  ^ This is the WebKit implementation. It appears to have a bug in
     //    scaling, where a Web Speech API rate of 2 is scaled to

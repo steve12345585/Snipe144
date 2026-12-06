@@ -179,12 +179,12 @@ base::expected<scoped_refptr<Adapter>, mojom::ErrorPtr> Adapter::Create(
   // D3D_FEATURE_LEVEL_1_0_CORE allows Microsoft Compute Driver Model (MCDM)
   // devices (NPUs) to be used. D3D_FEATURE_LEVEL_11_0 targets features
   // supported by Direct3D 11.0.
-  // https://learn.microsoft.com/en-us/windows/win32/api/d3dcommon/ne-d3dcommon-d3d_feature_level
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3dcommon/ne-d3dcommon-d3d_feature_level
   //
   // Prefer using D3D12_COMMAND_LIST_TYPE_COMPUTE over a direct command queue
   // as these are easier for the windows kernel to preempt. For NPU devices,
   // only compute command queues are supported.
-  // https://learn.microsoft.com/en-us/windows/win32/api/d3d12/ne-d3d12-d3d12_command_list_type
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3d12/ne-d3d12-d3d12_command_list_type
   D3D_FEATURE_LEVEL d3d_feature_level = D3D_FEATURE_LEVEL_11_0;
   Microsoft::WRL::ComPtr<IDXCoreAdapter> dxcore_adapter;
   if (SUCCEEDED(dxgi_or_dxcore_adapter->QueryInterface(
@@ -361,7 +361,7 @@ bool Adapter::IsDMLDeviceCompileGraphSupportedForTesting() const {
   CHECK_IS_TEST();
   // IDMLDevice1::CompileGraph was introduced in DirectML version 1.2.0 or
   // DML_FEATURE_LEVEL_2_1.
-  // https://learn.microsoft.com/en-us/windows/ai/directml/dml-feature-level-history
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-feature-level-history
   return IsDMLFeatureLevelSupported(DML_FEATURE_LEVEL_2_1);
 }
 

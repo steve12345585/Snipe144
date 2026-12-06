@@ -309,7 +309,7 @@ class WallpaperSearchOptimizationGuideInteractiveTest
                 optimization_guide::proto::Any result;
                 result.set_value(serialized_metadata);
                 result.set_type_url(base::StrCat(
-                    {"type.googleapis.com/", response.GetTypeName()}));
+                    {"type.9oo91eapis.qjz9zk/", response.GetTypeName()}));
 
                 std::move(done_callback_arg)
                     .Run(optimization_guide::

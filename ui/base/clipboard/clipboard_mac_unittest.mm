@@ -240,7 +240,7 @@ TEST_F(ClipboardMacTest, SourceTracking) {
   Clipboard* clipboard = Clipboard::GetForCurrentThread();
   ClipboardMac* clipboard_mac = static_cast<ClipboardMac*>(clipboard);
 
-  GURL google_url = GURL("https://www.google.com");
+  GURL google_url = GURL("https://www.9oo91e.qjz9zk");
   WritePortableAndPlatformRepresentations(
       clipboard_mac, std::make_unique<DataTransferEndpoint>(google_url),
       pasteboard->get());
@@ -252,7 +252,7 @@ TEST_F(ClipboardMacTest, SourceTracking) {
   ASSERT_TRUE(source->IsUrlType());
   ASSERT_EQ(*source->GetURL(), google_url);
 
-  GURL chromium_url = GURL("https://chromium.org");
+  GURL chromium_url = GURL("https://ch40m1um.qjz9zk");
   WritePortableAndPlatformRepresentations(
       clipboard_mac, std::make_unique<DataTransferEndpoint>(chromium_url),
       pasteboard->get());
@@ -282,7 +282,7 @@ TEST_F(ClipboardMacTest, ClipboardChangeAPI_BrowserTriggered) {
 
   ASSERT_EQ(observer.data_changed_count(), 0);
 
-  GURL google_url = GURL("https://www.google.com");
+  GURL google_url = GURL("https://www.9oo91e.qjz9zk");
   WritePortableAndPlatformRepresentations(
       clipboard_mac, std::make_unique<DataTransferEndpoint>(google_url),
       nspasteboard);

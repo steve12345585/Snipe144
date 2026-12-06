@@ -148,8 +148,8 @@ em::CloudPolicySettings GetTestPolicy(const char* homepage) {
   em::StringListPolicyProto* url_blocklist = settings.mutable_urlblocklist();
   url_blocklist->mutable_policy_options()->set_mode(
       em::PolicyOptions::MANDATORY);
-  url_blocklist->mutable_value()->add_entries("dev.chromium.org");
-  url_blocklist->mutable_value()->add_entries("youtube.com");
+  url_blocklist->mutable_value()->add_entries("dev.ch40m1um.qjz9zk");
+  url_blocklist->mutable_value()->add_entries("y0u1ub3.qjz9zk");
 
   em::StringPolicyProto* default_search_provider_name =
       settings.mutable_defaultsearchprovidername();
@@ -176,8 +176,8 @@ void GetExpectedTestPolicy(PolicyMap* expected, const char* homepage) {
                 POLICY_SCOPE_USER, POLICY_SOURCE_CLOUD, base::Value(4),
                 nullptr);
   base::Value::List list;
-  list.Append("dev.chromium.org");
-  list.Append("youtube.com");
+  list.Append("dev.ch40m1um.qjz9zk");
+  list.Append("y0u1ub3.qjz9zk");
   expected->Set(key::kURLBlocklist, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
                 POLICY_SOURCE_CLOUD, base::Value(std::move(list)), nullptr);
   expected->Set(key::kDefaultSearchProviderName, POLICY_LEVEL_MANDATORY,
@@ -403,9 +403,9 @@ IN_PROC_BROWSER_TEST_P(CloudPolicyTest, FetchPolicy) {
   EXPECT_TRUE(default_policy.Equals(policy_service->GetPolicies(
       PolicyNamespace(POLICY_DOMAIN_CHROME, std::string()))));
 
-  ASSERT_NO_FATAL_FAILURE(SetServerPolicy(GetTestPolicy("google.com"), 1));
+  ASSERT_NO_FATAL_FAILURE(SetServerPolicy(GetTestPolicy("9oo91e.qjz9zk"), 1));
   PolicyMap expected;
-  GetExpectedTestPolicy(&expected, "google.com");
+  GetExpectedTestPolicy(&expected, "9oo91e.qjz9zk");
   {
     base::RunLoop run_loop;
     // This fetches the new policies, using the same key.
@@ -447,7 +447,7 @@ IN_PROC_BROWSER_TEST_P(CloudPolicyTest, InvalidatePolicy) {
   policy_service->AddObserver(POLICY_DOMAIN_CHROME, this);
 
   // Perform the initial fetch.
-  ASSERT_NO_FATAL_FAILURE(SetServerPolicy(GetTestPolicy("google.com"), 1));
+  ASSERT_NO_FATAL_FAILURE(SetServerPolicy(GetTestPolicy("9oo91e.qjz9zk"), 1));
   {
     base::RunLoop run_loop;
     policy_service->RefreshPolicies(run_loop.QuitClosure(),
@@ -456,7 +456,7 @@ IN_PROC_BROWSER_TEST_P(CloudPolicyTest, InvalidatePolicy) {
   }
 
   // Update the homepage in the policy and trigger an invalidation.
-  ASSERT_NO_FATAL_FAILURE(SetServerPolicy(GetTestPolicy("youtube.com"), 1));
+  ASSERT_NO_FATAL_FAILURE(SetServerPolicy(GetTestPolicy("y0u1ub3.qjz9zk"), 1));
 
   FirePolicyInvalidation();
 
@@ -468,7 +468,7 @@ IN_PROC_BROWSER_TEST_P(CloudPolicyTest, InvalidatePolicy) {
 
   // Check that the updated policy was fetched.
   PolicyMap expected;
-  GetExpectedTestPolicy(&expected, "youtube.com");
+  GetExpectedTestPolicy(&expected, "y0u1ub3.qjz9zk");
   EXPECT_TRUE(expected.Equals(policy_service->GetPolicies(
       PolicyNamespace(POLICY_DOMAIN_CHROME, std::string()))));
 
@@ -503,9 +503,9 @@ IN_PROC_BROWSER_TEST_P(CloudPolicyTest, FetchPolicyWithRotatedKey) {
       PolicyNamespace(POLICY_DOMAIN_CHROME, std::string()))));
 
   // Set the new policies and a new key at the server.
-  ASSERT_NO_FATAL_FAILURE(SetServerPolicy(GetTestPolicy("google.com"), 2));
+  ASSERT_NO_FATAL_FAILURE(SetServerPolicy(GetTestPolicy("9oo91e.qjz9zk"), 2));
   PolicyMap expected;
-  GetExpectedTestPolicy(&expected, "google.com");
+  GetExpectedTestPolicy(&expected, "9oo91e.qjz9zk");
   {
     base::RunLoop run_loop;
     // This fetches the new policies and does a key rotation.
@@ -564,7 +564,7 @@ TEST(CloudPolicyProtoTest, VerifyProtobufEquivalence) {
   // Build a ChromeSettingsProto message with one policy of each supported type.
   em::ChromeSettingsProto chrome_settings;
   chrome_settings.mutable_homepagelocation()->set_homepagelocation(
-      "chromium.org");
+      "ch40m1um.qjz9zk");
   chrome_settings.mutable_savingbrowserhistorydisabled()
       ->set_savingbrowserhistorydisabled(true);
   chrome_settings.mutable_defaultjavascriptsetting()
@@ -585,7 +585,7 @@ TEST(CloudPolicyProtoTest, VerifyProtobufEquivalence) {
 
   // Build an equivalent CloudPolicySettings message.
   em::CloudPolicySettings cloud_policy;
-  cloud_policy.mutable_homepagelocation()->set_value("chromium.org");
+  cloud_policy.mutable_homepagelocation()->set_value("ch40m1um.qjz9zk");
   cloud_policy.mutable_savingbrowserhistorydisabled()->set_value(true);
   cloud_policy.mutable_defaultjavascriptsetting()->set_value(2);
   list = cloud_policy.mutable_synctypeslistdisabled()->mutable_value();

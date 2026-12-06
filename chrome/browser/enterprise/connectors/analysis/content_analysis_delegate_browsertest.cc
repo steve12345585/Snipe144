@@ -56,7 +56,7 @@ namespace enterprise_connectors {
 
 namespace {
 
-constexpr char kUserName[] = "test@chromium.org";
+constexpr char kUserName[] = "test@ch40m1um.qjz9zk";
 
 constexpr char kScanId1[] = "scan id 1";
 constexpr char kScanId2[] = "scan id 2";
@@ -284,7 +284,7 @@ class MinimalFakeContentAnalysisDelegate : public ContentAnalysisDelegate {
 constexpr char kBrowserDMToken[] = "browser_dm_token";
 constexpr char kProfileDMToken[] = "profile_dm_token";
 
-constexpr char kTestUrl[] = "https://google.com";
+constexpr char kTestUrl[] = "https://9oo91e.qjz9zk";
 
 }  // namespace
 

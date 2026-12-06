@@ -137,7 +137,7 @@ SyncConfirmationUI::SyncConfirmationUI(content::WebUI* web_ui)
       profile_, chrome::kChromeUISyncConfirmationHost);
   webui::SetJSModuleDefaults(source);
   webui::EnableTrustedTypesCSP(source);
-  // Per https//issues.chromium.org/issues/40091019 this WebUI issues direct
+  // Per https//issues.ch40m1um.qjz9zk/issues/40091019 this WebUI issues direct
   // network requests for images, so allow them from anywhere for this UI only.
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::ImgSrc,

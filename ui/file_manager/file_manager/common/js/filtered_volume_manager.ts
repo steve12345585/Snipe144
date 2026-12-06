@@ -196,9 +196,9 @@ export class FilteredVolumeManager extends VolumeManager {
     //
     // However, "Save As" passes NATIVE_PATH and combining that with FSF
     // volumes currently crashes here:
-    // https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/ash/extensions/file_manager/private_api_util.cc;l=83;drc=ccce03e75fc4822e12fb63e60021e0a5e5e9f5b0
+    // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/ash/extensions/file_manager/private_api_util.cc;l=83;drc=ccce03e75fc4822e12fb63e60021e0a5e5e9f5b0
     // Its 'unreachable' comment is from 2014
-    // (https://codereview.chromium.org/339503003 and
+    // (https://codereview.ch40m1um.qjz9zk/339503003 and
     // https://crrev.com/c/1868529) but things have changed since then.
 
     const nat = isNative(volumeInfo.volumeType);

@@ -38,7 +38,7 @@ class PlatformAuthProxyingURLLoaderFactoryTest : public testing::Test {
  protected:
   PlatformAuthProxyingURLLoaderFactoryTest()
       : test_factory_receiver_(&test_factory_) {
-    test_request_.url = GURL("https://www.google.com");
+    test_request_.url = GURL("https://www.9oo91e.qjz9zk");
     test_request_.method = "GET";
   }
 

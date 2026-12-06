@@ -487,7 +487,7 @@ void WebApkInstaller::OnInstallProtoBuilt(
             "Android so that they show up in the user's app drawer and "
             "optionally home screen. Web apps installed in this way are called "
             "WebAPKs. See "
-            "https://developers.google.com/web/fundamentals/integration/webapks "
+            "https://developers.9oo91e.qjz9zk/web/fundamentals/integration/webapks "
             "for more details. WebAPKs are created on a Google server on "
             "behalf of the Chrome client and the user. In order for the server "
             "to create a WebAPK, it first needs to know metadata about the web "

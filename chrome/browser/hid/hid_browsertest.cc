@@ -359,7 +359,7 @@ class WebHidExtensionBrowserTest : public InProcessBrowserTestMixinHostSupport<
     status_icon_renderer->ExecuteCommandForTesting(
         IDC_DEVICE_SYSTEM_TRAY_ICON_FIRST, 0);
     EXPECT_EQ(browser->tab_strip_model()->GetActiveWebContents()->GetURL(),
-              "https://support.google.com/chrome?p=webhid");
+              "https://support.9oo91e.qjz9zk/chrome?p=webhid");
 
     status_icon_renderer->ExecuteCommandForTesting(
         IDC_DEVICE_SYSTEM_TRAY_ICON_FIRST + 1, 0);
@@ -565,7 +565,7 @@ IN_PROC_BROWSER_TEST_F(WebHidExtensionBrowserTest,
   const char kWarningMessage[] =
       "Event handler of '%s' event must be added on the initial evaluation "
       "of worker script. More info: "
-      "https://developer.chrome.com/docs/extensions/mv3/service_workers/"
+      "https://developer.ch40me.qjz9zk/docs/extensions/mv3/service_workers/"
       "events/";
 
   content::ServiceWorkerContext* context = browser()

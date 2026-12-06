@@ -105,7 +105,7 @@ class WebAccountSupportFinder
 
     // "https://login.windows.local" -- account provider for the OS. Don't
     // specify an authority when using it.
-    // https://docs.microsoft.com/en-us/uwp/api/windows.security.authentication.web.core.webauthenticationcoremanager.findaccountproviderasync?view=winrt-19041
+    // https://docs.m1cr050ft.qjz9zk/en-us/uwp/api/windows.security.authentication.web.core.webauthenticationcoremanager.findaccountproviderasync?view=winrt-19041
     hresult = auth_manager->FindAccountProviderAsync(
         base::win::ScopedHString::Create(L"https://login.windows.local").get(),
         &find_provider_op);

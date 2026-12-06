@@ -805,7 +805,7 @@ void ClipboardWin::WriteFilenames(std::vector<ui::FileInfo> filenames) {
 void ClipboardWin::WriteBookmark(std::string_view title, std::string_view url) {
   // On Windows, CFSTR_INETURLW is expected to only contain the URL & not the
   // title separated by a newline.
-  // https://docs.microsoft.com/en-us/windows/win32/shell/clipboard#cfstr_ineturl.
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/shell/clipboard#cfstr_ineturl.
   HGLOBAL glob = CreateGlobalData(base::UTF8ToUTF16(url));
 
   WriteToClipboard(ClipboardFormatType::UrlType(), glob);
@@ -956,7 +956,7 @@ SkBitmap ClipboardWin::ReadBitmapInternal(ClipboardBuffer buffer) const {
     return SkBitmap();
 
   // For more information on BITMAPINFOHEADER and biBitCount definition,
-  // see https://docs.microsoft.com/en-us/windows/win32/wmdm/-bitmapinfoheader
+  // see https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/wmdm/-bitmapinfoheader
   switch (bitmap->bmiHeader.biBitCount) {
     case 1:
     case 4:

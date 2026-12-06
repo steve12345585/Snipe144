@@ -139,14 +139,14 @@ BASE_EXPORT void IsDeviceInTabletMode(HWND hwnd,
 // if the device is a tablet, convertible, or detachable according to
 // RtlGetDeviceFamilyInfoEnum. Looks for the following values: Tablet(2),
 // Convertible(5), or Detachable(6).
-// https://learn.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-deployment-deviceform
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/customize/desktop/unattend/microsoft-windows-deployment-deviceform
 BASE_EXPORT bool& IsDeviceFormConvertible();
 
 // Returns a reference to a cached boolean that is true if the device hardware
 // is convertible. The value is determined via a WMI query for
 // Win32_SystemEnclosure. This should only be executed for a small amount of
 // devices that don't have ConvertibleChassis or ConvertibilityEnabled keys set.
-// https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-systemenclosure
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/cimwin32prov/win32-systemenclosure
 BASE_EXPORT bool& IsChassisConvertible();
 
 // Returns a reference to a cached boolean optional. If a value exists, it means
@@ -174,7 +174,7 @@ bool (*&HasCSMStateChanged(void))();
 // determination. As such, it must not be called from contexts that disallow
 // blocking (i.e., the UI thread). The steps to determine the convertibility are
 // based on the following publication:
-// https://learn.microsoft.com/en-us/windows-hardware/customize/desktop/settings-for-better-tablet-experiences?source=recommendations
+// https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/customize/desktop/settings-for-better-tablet-experiences?source=recommendations
 BASE_EXPORT bool QueryDeviceConvertibility();
 
 // Return true if the device is physically used as a tablet independently of
@@ -269,17 +269,17 @@ BASE_EXPORT std::wstring GetWindowObjectName(HANDLE handle);
 
 // Gets information about the pointer device. When successful, updates `result`
 // and returns true, otherwise returns false without modifying `result`.
-// https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getpointerdevice
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winuser/nf-winuser-getpointerdevice
 BASE_EXPORT bool GetPointerDevice(HANDLE device, POINTER_DEVICE_INFO& result);
 
 // Gets information about the pointer devices attached to the system.
-// https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getpointerdevices
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winuser/nf-winuser-getpointerdevices
 BASE_EXPORT std::optional<std::vector<POINTER_DEVICE_INFO>> GetPointerDevices();
 
 // Registers a window to process the WM_POINTERDEVICECHANGE event, and
 // optionally WM_POINTERDEVICEINRANGE and WM_POINTERDEVICEOUTOFRANGE events when
 // `notify_proximity_changes` is set.
-// https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerpointerdevicenotifications
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winuser/nf-winuser-registerpointerdevicenotifications
 BASE_EXPORT bool RegisterPointerDeviceNotifications(
     HWND hwnd,
     bool notify_proximity_changes = false);
@@ -326,7 +326,7 @@ BASE_EXPORT expected<std::wstring, NTSTATUS> GetObjectTypeName(HANDLE handle);
 // child processes as well. Callers can explicitly tell the OS to enable or
 // disable throttling for specific processes with the SetProcessInformation API
 // and the PROCESS_POWER_THROTTLING_STATE structure.
-// https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocessinformation
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocessinformation
 // Before Win11 22H2 there was no way to query the current state using
 // GetProcessInformation. This is needed in Process::GetPriority to accurately
 // determine the current priority. Calls made to set the process power
@@ -383,7 +383,7 @@ BASE_EXPORT bool ViewToUnicodeString(std::wstring_view str,
 
 // Enables strict handle checking for the current process.
 // See
-// https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_strict_handle_check_policy.
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_strict_handle_check_policy.
 BASE_EXPORT bool EnableStrictHandleCheckingForCurrentProcess();
 
 // Allows changing the domain enrolled state for the life time of the object.

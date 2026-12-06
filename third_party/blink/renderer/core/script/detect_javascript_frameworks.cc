@@ -376,7 +376,7 @@ void DetectJavascriptFrameworksOnLoad(Document& document) {
   // WindowProxy isn't already initialized, there are no JS frameworks by
   // definition. As a bonus, this also helps preserve a historical quirk for Gin
   // Java Bridge in Android WebView:
-  // https://docs.google.com/document/d/1R5170is5vY425OO2Ru-HJBEraEKu0HjQEakcYldcSzM/edit?usp=sharing
+  // https://docs.9oo91e.qjz9zk/document/d/1R5170is5vY425OO2Ru-HJBEraEKu0HjQEakcYldcSzM/edit?usp=sharing
   v8::HandleScope handle_scope(isolate);
   v8::Local<v8::Context> context =
       ToV8ContextMaybeEmpty(frame, DOMWrapperWorld::MainWorld(isolate));

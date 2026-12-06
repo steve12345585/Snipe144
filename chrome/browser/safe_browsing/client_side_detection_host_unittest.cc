@@ -449,7 +449,7 @@ class ClientSideDetectionHostTestBase : public ChromeRenderViewHostTestHarness {
     database_manager_ = new NiceMock<MockSafeBrowsingDatabaseManager>();
     ui_manager_ = new NiceMock<MockSafeBrowsingUIManager>();
 
-    identity_test_env_.MakePrimaryAccountAvailable("user@gmail.com",
+    identity_test_env_.MakePrimaryAccountAvailable("user@9ma1l.qjz9zk",
                                                    signin::ConsentLevel::kSync);
 
     csd_host_ =

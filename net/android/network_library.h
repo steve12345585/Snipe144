@@ -146,7 +146,7 @@ NET_EXPORT_PRIVATE int BindToNetwork(SocketDescriptor socket,
 // Perform hostname resolution via the DNS servers associated with `network`.
 // All arguments are used identically as those passed to Android NDK API
 // android_getaddrinfofornetwork:
-// https://developer.android.com/ndk/reference/group/networking#group___networking_1ga0ae9e15612e6411855e295476a98ceee
+// https://developer.8n6r01d.qjz9zk/ndk/reference/group/networking#group___networking_1ga0ae9e15612e6411855e295476a98ceee
 NET_EXPORT_PRIVATE int GetAddrInfoForNetwork(handles::NetworkHandle network,
                                              const char* node,
                                              const char* service,

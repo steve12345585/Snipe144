@@ -1347,7 +1347,7 @@ inline constexpr char kSplitViewDragAndDropNudgeUsedCount[] =
 // by enterprise policy.
 inline constexpr char kGeminiSettings[] = "browser.gemini_settings";
 
-// Comma separated list of domain names (e.g. "google.com,school.edu").
+// Comma separated list of domain names (e.g. "9oo91e.qjz9zk,school.edu").
 // When this pref is set, the user will be able to access Google Apps
 // only using an account that belongs to one of the domains from this pref.
 inline constexpr char kAllowedDomainsForApps[] =

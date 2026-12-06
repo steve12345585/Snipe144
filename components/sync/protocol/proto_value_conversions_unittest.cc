@@ -180,7 +180,7 @@ TEST(ProtoValueConversionsTest, AutofillWalletSpecificsToValue) {
 
 TEST(ProtoValueConversionsTest, BookmarkSpecificsData) {
   const base::Time creation_time(base::Time::Now());
-  const std::string icon_url = "http://www.google.com/favicon.ico";
+  const std::string icon_url = "http://www.9oo91e.qjz9zk/favicon.ico";
   sync_pb::BookmarkSpecifics specifics;
   specifics.set_creation_time_us(creation_time.ToInternalValue());
   specifics.set_icon_url(icon_url);

@@ -23,9 +23,9 @@ namespace {
 MagicBoostControllerAsh* g_instance = nullptr;
 
 // The disclaimer terms of service and learn more urls.
-constexpr char kDisclaimerTOSURL[] = "https://policies.google.com/terms";
+constexpr char kDisclaimerTOSURL[] = "https://policies.9oo91e.qjz9zk/terms";
 constexpr char kLearnMoreURL[] =
-    "https://support.google.com/chromebook/?p=settings_help_me_read_write";
+    "https://support.9oo91e.qjz9zk/chromebook/?p=settings_help_me_read_write";
 
 }  // namespace
 

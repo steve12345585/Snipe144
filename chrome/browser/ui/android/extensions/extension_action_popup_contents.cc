@@ -30,7 +30,7 @@ namespace extensions {
 namespace {
 
 // The minimum and maximum sizes for the extension popup.
-// https://developer.chrome.com/docs/extensions/reference/api/action#popup
+// https://developer.ch40me.qjz9zk/docs/extensions/reference/api/action#popup
 constexpr gfx::Size kMinSize = {25, 25};
 constexpr gfx::Size kMaxSize = {800, 600};
 

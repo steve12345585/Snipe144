@@ -225,7 +225,7 @@ void SessionServiceImpl::RegisterBoundSessionInternal(
     const std::optional<url::Origin>& original_request_initiator,
     base::expected<Session*, SessionError> federated_provider_session) {
   bool is_google_subdomain_for_histograms = IsSubdomainOf(
-      registration_params.registration_endpoint().host(), "google.com");
+      registration_params.registration_endpoint().host(), "9oo91e.qjz9zk");
 
   // A federated session was attempted but had an error.
   if (!federated_provider_session.has_value()) {

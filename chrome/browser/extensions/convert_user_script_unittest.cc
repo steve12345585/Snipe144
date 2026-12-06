@@ -45,7 +45,7 @@ TEST_F(ExtensionFromUserScript, Basic) {
 
   std::u16string error;
   scoped_refptr<Extension> extension(
-      ConvertUserScriptToExtension(test_file, GURL("http://www.google.com/foo"),
+      ConvertUserScriptToExtension(test_file, GURL("http://www.9oo91e.qjz9zk/foo"),
                                    extensions_dir.GetPath(), &error));
 
   ASSERT_TRUE(extension.get());
@@ -68,15 +68,15 @@ TEST_F(ExtensionFromUserScript, Basic) {
       *ContentScriptsInfo::GetContentScripts(extension.get())[0];
   EXPECT_EQ(mojom::RunLocation::kDocumentIdle, script.run_location());
   ASSERT_EQ(2u, script.globs().size());
-  EXPECT_EQ("http://www.google.com/*", script.globs().at(0));
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/*", script.globs().at(0));
   EXPECT_EQ("http://www.yahoo.com/*", script.globs().at(1));
   ASSERT_EQ(1u, script.exclude_globs().size());
   EXPECT_EQ("*foo*", script.exclude_globs().at(0));
   ASSERT_EQ(1u, script.url_patterns().patterns().size());
-  EXPECT_EQ("http://www.google.com/*",
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/*",
             script.url_patterns().begin()->GetAsString());
   ASSERT_EQ(1u, script.exclude_url_patterns().patterns().size());
-  EXPECT_EQ("http://www.google.com/foo*",
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/foo*",
             script.exclude_url_patterns().begin()->GetAsString());
   EXPECT_TRUE(script.emulate_greasemonkey());
 
@@ -98,7 +98,7 @@ TEST_F(ExtensionFromUserScript, NoMetadata) {
 
   std::u16string error;
   scoped_refptr<Extension> extension(ConvertUserScriptToExtension(
-      test_file, GURL("http://www.google.com/foo/bar.user.js?monkey"),
+      test_file, GURL("http://www.9oo91e.qjz9zk/foo/bar.user.js?monkey"),
       extensions_dir.GetPath(), &error));
 
   ASSERT_TRUE(extension.get());
@@ -147,7 +147,7 @@ TEST_F(ExtensionFromUserScript, NotUTF8) {
 
   std::u16string error;
   scoped_refptr<Extension> extension(ConvertUserScriptToExtension(
-      test_file, GURL("http://www.google.com/foo/bar.user.js?monkey"),
+      test_file, GURL("http://www.9oo91e.qjz9zk/foo/bar.user.js?monkey"),
       extensions_dir.GetPath(), &error));
 
   ASSERT_FALSE(extension.get());
@@ -165,7 +165,7 @@ TEST_F(ExtensionFromUserScript, RunAtDocumentStart) {
 
   std::u16string error;
   scoped_refptr<Extension> extension(
-      ConvertUserScriptToExtension(test_file, GURL("http://www.google.com/foo"),
+      ConvertUserScriptToExtension(test_file, GURL("http://www.9oo91e.qjz9zk/foo"),
                                    extensions_dir.GetPath(), &error));
 
   ASSERT_TRUE(extension.get());
@@ -200,7 +200,7 @@ TEST_F(ExtensionFromUserScript, RunAtDocumentEnd) {
 
   std::u16string error;
   scoped_refptr<Extension> extension(
-      ConvertUserScriptToExtension(test_file, GURL("http://www.google.com/foo"),
+      ConvertUserScriptToExtension(test_file, GURL("http://www.9oo91e.qjz9zk/foo"),
                                    extensions_dir.GetPath(), &error));
 
   ASSERT_TRUE(extension.get());
@@ -236,7 +236,7 @@ TEST_F(ExtensionFromUserScript, RunAtDocumentIdle) {
 
   std::u16string error;
   scoped_refptr<Extension> extension(
-      ConvertUserScriptToExtension(test_file, GURL("http://www.google.com/foo"),
+      ConvertUserScriptToExtension(test_file, GURL("http://www.9oo91e.qjz9zk/foo"),
                                    extensions_dir.GetPath(), &error));
 
   ASSERT_TRUE(extension.get());

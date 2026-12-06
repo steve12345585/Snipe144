@@ -109,7 +109,7 @@ PDFiumTestBase::InitializeEngineWithoutLoadingImpl(
   result.engine->SetDocumentLoaderForTesting(std::move(document_loader));
 
   if (!result.engine->HandleDocumentLoad(nullptr,
-                                         "https://chromium.org/dummy.pdf")) {
+                                         "https://ch40m1um.qjz9zk/dummy.pdf")) {
     client->set_engine(nullptr);
     result.engine = nullptr;
     result.document_loader = nullptr;

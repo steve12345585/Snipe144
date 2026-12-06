@@ -449,7 +449,7 @@ void PreconnectHelperForURL(int num_streams,
 
 void PreconnectHelper(const TestCase& test, HttpNetworkSession* session) {
   GURL url =
-      test.ssl ? GURL("https://www.google.com") : GURL("http://www.google.com");
+      test.ssl ? GURL("https://www.9oo91e.qjz9zk") : GURL("http://www.9oo91e.qjz9zk");
   PreconnectHelperForURL(test.num_streams, url, NetworkAnonymizationKey(),
                          SecureDnsPolicy::kAllow, session);
 }
@@ -457,12 +457,12 @@ void PreconnectHelper(const TestCase& test, HttpNetworkSession* session) {
 ClientSocketPool::GroupId GetGroupId(const TestCase& test) {
   if (test.ssl) {
     return ClientSocketPool::GroupId(
-        url::SchemeHostPort(url::kHttpsScheme, "www.google.com", 443),
+        url::SchemeHostPort(url::kHttpsScheme, "www.9oo91e.qjz9zk", 443),
         PrivacyMode::PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
         SecureDnsPolicy::kAllow, /*disable_cert_network_fetches=*/false);
   }
   return ClientSocketPool::GroupId(
-      url::SchemeHostPort(url::kHttpScheme, "www.google.com", 80),
+      url::SchemeHostPort(url::kHttpScheme, "www.9oo91e.qjz9zk", 80),
       PrivacyMode::PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
       SecureDnsPolicy::kAllow, /*disable_cert_network_fetches=*/false);
 }
@@ -716,7 +716,7 @@ TEST_P(HttpStreamFactoryTest, PreconnectDirectWithExistingSpdySession) {
     HttpNetworkSessionPeer peer(session.get());
 
     // Put a SpdySession in the pool.
-    HostPortPair host_port_pair("www.google.com", 443);
+    HostPortPair host_port_pair("www.9oo91e.qjz9zk", 443);
     SpdySessionKey key(host_port_pair, PRIVACY_MODE_DISABLED,
                        ProxyChain::Direct(), SessionUsage::kDestination,
                        SocketTag(), NetworkAnonymizationKey(),
@@ -750,7 +750,7 @@ TEST_P(HttpStreamFactoryTest, PreconnectDirectWithExistingSpdySession) {
       peer.SetClientSocketPoolManager(std::move(mock_pool_manager));
       PreconnectHelper(test, session.get());
       // We shouldn't be preconnecting if we have an existing session, which is
-      // the case for https://www.google.com.
+      // the case for https://www.9oo91e.qjz9zk.
       if (test.ssl) {
         EXPECT_EQ(-1, transport_conn_pool->last_num_streams());
       } else {
@@ -771,7 +771,7 @@ TEST_P(HttpStreamFactoryTest, PreconnectUnsafePort) {
       SpdySessionDependencies::SpdyCreateSession(&session_deps));
 
   auto DoPreconnect = [&] {
-    PreconnectHelperForURL(1, GURL("http://www.google.com:7"),
+    PreconnectHelperForURL(1, GURL("http://www.9oo91e.qjz9zk:7"),
                            NetworkAnonymizationKey(), SecureDnsPolicy::kAllow,
                            session.get());
   };
@@ -989,7 +989,7 @@ TEST_P(HttpStreamFactoryTest, JobNotifiesProxy) {
   // list.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
 
@@ -1042,7 +1042,7 @@ TEST_P(HttpStreamFactoryTest, NoProxyFallbackOnTunnelFail) {
   // tunnel through the proxy.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
 
@@ -1114,7 +1114,7 @@ TEST_P(HttpStreamFactoryTest, QuicProxyMarkedAsBad) {
     session_context.http_server_properties = &http_server_properties;
     session_context.quic_context = &quic_context;
 
-    host_resolver.rules()->AddRule("www.google.com", "2.3.4.5");
+    host_resolver.rules()->AddRule("www.9oo91e.qjz9zk", "2.3.4.5");
     host_resolver.rules()->AddRule("bad", "1.2.3.4");
 
     auto session =
@@ -1136,7 +1136,7 @@ TEST_P(HttpStreamFactoryTest, QuicProxyMarkedAsBad) {
     // list.
     HttpRequestInfo request_info;
     request_info.method = "GET";
-    request_info.url = GURL("http://www.google.com");
+    request_info.url = GURL("http://www.9oo91e.qjz9zk");
     request_info.traffic_annotation =
         MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
 
@@ -1215,7 +1215,7 @@ std::vector<QuicTestParams> GetTestParams() {
 
 TEST_P(HttpStreamFactoryTest, UsePreConnectIfNoZeroRTT) {
   for (int num_streams = 1; num_streams < 3; ++num_streams) {
-    GURL url = GURL("https://www.google.com");
+    GURL url = GURL("https://www.9oo91e.qjz9zk");
 
     SpdySessionDependencies session_deps(
         ConfiguredProxyResolutionService::CreateFixedFromProxyChainsForTest(
@@ -1384,7 +1384,7 @@ TEST_P(HttpStreamFactoryTest, PrivacyModeUsesDifferentSocketPoolGroup) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.privacy_mode = PRIVACY_MODE_DISABLED;
   request_info.traffic_annotation =
@@ -1454,7 +1454,7 @@ TEST_P(HttpStreamFactoryTest, DisableSecureDnsUsesDifferentSocketPoolGroup) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.privacy_mode = PRIVACY_MODE_DISABLED;
   request_info.traffic_annotation =
@@ -1506,7 +1506,7 @@ TEST_P(HttpStreamFactoryTest, GetLoadState) {
 
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
 
@@ -1536,7 +1536,7 @@ TEST_P(HttpStreamFactoryTest, RequestHttpStream) {
   // list.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1581,7 +1581,7 @@ TEST_P(HttpStreamFactoryTest, ReprioritizeAfterStreamReceived) {
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1635,7 +1635,7 @@ TEST_P(HttpStreamFactoryTest, RequestHttpStreamOverSSL) {
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1672,7 +1672,7 @@ TEST_P(HttpStreamFactoryTest, RequestHttpStreamOverProxy) {
   // list.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1719,7 +1719,7 @@ TEST_P(HttpStreamFactoryTest, RequestWebSocketBasicHandshakeStream) {
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("ws://www.google.com");
+  request_info.url = GURL("ws://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1762,7 +1762,7 @@ TEST_P(HttpStreamFactoryTest, RequestWebSocketBasicHandshakeStreamOverSSL) {
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("wss://www.google.com");
+  request_info.url = GURL("wss://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1803,7 +1803,7 @@ TEST_P(HttpStreamFactoryTest, RequestWebSocketBasicHandshakeStreamOverProxy) {
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("ws://www.google.com");
+  request_info.url = GURL("ws://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1849,14 +1849,14 @@ TEST_P(HttpStreamFactoryTest, RequestSpdyHttpStreamHttpsURL) {
   ssl_socket_data.next_proto = NextProto::kProtoHTTP2;
   session_deps.socket_factory->AddSSLSocketDataProvider(&ssl_socket_data);
 
-  HostPortPair host_port_pair("www.google.com", 443);
+  HostPortPair host_port_pair("www.9oo91e.qjz9zk", 443);
   std::unique_ptr<HttpNetworkSession> session(
       SpdySessionDependencies::SpdyCreateSession(&session_deps));
 
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1908,7 +1908,7 @@ TEST_P(HttpStreamFactoryTest, RequestSpdyHttpStreamHttpURL) {
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -1979,7 +1979,7 @@ TEST_P(HttpStreamFactoryTest,
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("http://www.google.com");
+  request_info.url = GURL("http://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.network_isolation_key = kNetworkIsolationKey1;
   request_info.network_anonymization_key = kNetworkAnonymizationKey1;
@@ -2039,7 +2039,7 @@ TEST_P(HttpStreamFactoryTest, NewSpdySessionCloseIdleH2Sockets) {
   std::unique_ptr<HttpNetworkSession> session(
       SpdySessionDependencies::SpdyCreateSession(&session_deps));
 
-  url::SchemeHostPort destination(url::kHttpsScheme, "www.google.com", 443);
+  url::SchemeHostPort destination(url::kHttpsScheme, "www.9oo91e.qjz9zk", 443);
 
   // Create some HTTP/2 sockets.
   std::vector<std::unique_ptr<ClientSocketHandle>> handles;
@@ -2076,7 +2076,7 @@ TEST_P(HttpStreamFactoryTest, NewSpdySessionCloseIdleH2Sockets) {
   // Request two streams at once and make sure they use the same connection.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -2131,7 +2131,7 @@ TEST_P(HttpStreamFactoryTest, TwoSpdyConnects) {
       SpdySessionDependencies::SpdyCreateSession(&session_deps);
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -2192,7 +2192,7 @@ TEST_P(HttpStreamFactoryTest, RequestBidirectionalStreamImpl) {
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);
@@ -2991,7 +2991,7 @@ TEST_P(HttpStreamFactoryTest, RequestBidirectionalStreamImplFailure) {
   // Now request a stream.
   HttpRequestInfo request_info;
   request_info.method = "GET";
-  request_info.url = GURL("https://www.google.com");
+  request_info.url = GURL("https://www.9oo91e.qjz9zk");
   request_info.load_flags = 0;
   request_info.traffic_annotation =
       MutableNetworkTrafficAnnotationTag(TRAFFIC_ANNOTATION_FOR_TESTS);

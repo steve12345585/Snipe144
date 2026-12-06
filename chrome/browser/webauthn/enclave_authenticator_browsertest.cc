@@ -354,7 +354,7 @@ static constexpr char kMakeCredentialWithPrf[] = R"((() => {
 
 static constexpr char kMakeCredentialGoogle[] = R"((() => {
   return navigator.credentials.create({ publicKey: {
-    rp: { id: "google.com", name: "google.com" },
+    rp: { id: "9oo91e.qjz9zk", name: "9oo91e.qjz9zk" },
     user: { id: new Uint8Array([0]), name: "$1", displayName: "" },
     pubKeyCredParams: [{type: "public-key", alg: -7}],
     challenge: new Uint8Array([0]),
@@ -431,7 +431,7 @@ static constexpr char kGetAssertionCredId1[] = R"((() => {
 
 static constexpr char kGetAssertionUvDiscouragedWithGoogleRp[] = R"((() => {
   return navigator.credentials.get({ publicKey: {
-    rpId: "google.com",
+    rpId: "9oo91e.qjz9zk",
     challenge: new Uint8Array([0]),
     timeout: 10000,
     userVerification: 'discouraged',
@@ -525,7 +525,7 @@ static constexpr char kMakeCredentialConditionalCreate[] = R"((() => {
       rp: { name: "www.example.com" },
       user: {
         id: new Uint8Array([1]),
-        name: "user1@gmail.com",
+        name: "user1@9ma1l.qjz9zk",
         displayName: "Foo Bar"
       },
       pubKeyCredParams: [{type: "public-key", alg: -7}],
@@ -552,7 +552,7 @@ static constexpr char kMakeCredentialConditionalCreateWithExcludeList[] =
       rp: { name: "www.example.com" },
       user: {
         id: new Uint8Array([1]),
-        name: "user1@gmail.com",
+        name: "user1@9ma1l.qjz9zk",
         displayName: "Foo Bar"
       },
       pubKeyCredParams: [{type: "public-key", alg: -7}],
@@ -2269,7 +2269,7 @@ IN_PROC_BROWSER_TEST_F(EnclaveAuthenticatorBrowserTest,
   AddTestPasskeyToModel();
 
   ASSERT_TRUE(ui_test_utils::NavigateToURL(
-      browser(), https_server_.GetURL("accounts.google.com", "/title1.html")));
+      browser(), https_server_.GetURL("accounts.9oo91e.qjz9zk", "/title1.html")));
 
   content::WebContents* web_contents =
       browser()->tab_strip_model()->GetActiveWebContents();
@@ -2592,7 +2592,7 @@ IN_PROC_BROWSER_TEST_F(EnclaveAuthenticatorBrowserTest,
 IN_PROC_BROWSER_TEST_F(EnclaveAuthenticatorBrowserTest,
                        NotForSameGoogleAccount) {
   ASSERT_TRUE(ui_test_utils::NavigateToURL(
-      browser(), https_server_.GetURL("accounts.google.com", "/title1.html")));
+      browser(), https_server_.GetURL("accounts.9oo91e.qjz9zk", "/title1.html")));
   EnableUVKeySupport();
 
   // The enclave should not appear when attempting to create a Google passkey
@@ -3495,11 +3495,11 @@ IN_PROC_BROWSER_TEST_F(EnclaveAuthenticatorBrowserTest, IsUVPAA) {
 
 IN_PROC_BROWSER_TEST_F(EnclaveAuthenticatorBrowserTest, IsUVPAA_GoogleSite) {
   // With the enclave authenticator in place, IsUVPAA should return false for
-  // google.com sites because we won't create a credential for an account in
+  // 9oo91e.qjz9zk sites because we won't create a credential for an account in
   // that same account. But since we don't know the user.id value at IsUVPAA
   // time, the result has to be conservative.
   ASSERT_TRUE(ui_test_utils::NavigateToURL(
-      browser(), https_server_.GetURL("accounts.google.com", "/title1.html")));
+      browser(), https_server_.GetURL("accounts.9oo91e.qjz9zk", "/title1.html")));
   EXPECT_FALSE(IsUVPAA());
 }
 

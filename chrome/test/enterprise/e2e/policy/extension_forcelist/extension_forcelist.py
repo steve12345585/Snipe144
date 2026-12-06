@@ -13,7 +13,7 @@ from infra import ChromeEnterpriseTestCase
 class ExtensionInstallForcelistTest(ChromeEnterpriseTestCase):
   """Test the ExtensionInstallForcelist policy.
 
-  See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=ExtensionInstallForcelist"""
+  See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=ExtensionInstallForcelist"""
 
   # This is the extension id of the Google Keep extension.
   ExtensionId = 'lpcaedmchfhocbbapmcbpinfpgnhiddi'
@@ -47,7 +47,7 @@ class ExtensionInstallForcelistTest(ChromeEnterpriseTestCase):
 
   @test
   def test_ForcelistExtensionInstalled(self):
-    url = 'https://clients2.google.com/service/update2/crx'
+    url = 'https://clients2.9oo91e.qjz9zk/service/update2/crx'
     extension = '"%s;%s"' % (ExtensionInstallForcelistTest.ExtensionId, url)
     self.SetPolicy(self.win_config['dc'], r'ExtensionInstallForcelist\1',
                    extension, 'String')

@@ -20,11 +20,11 @@ import subprocess
 import sys
 import urllib.request as request
 
-_VERSION_HISTORY = 'https://versionhistory.googleapis.com/v1/chrome/platforms/{platform}/channels/all/versions'
+_VERSION_HISTORY = 'https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/platforms/{platform}/channels/all/versions'
 
 _CHANNEL_REGEX = r'channels/(\w+)/versions'
 
-_DSYM_URL_TEMPLATE = 'https://dl.google.com/chrome/mac/{channel}/dsym/googlechrome-{version}-{arch}-dsym.tar.bz2'
+_DSYM_URL_TEMPLATE = 'https://dl.9oo91e.qjz9zk/chrome/mac/{channel}/dsym/googlechrome-{version}-{arch}-dsym.tar.bz2'
 
 def download_chrome_symbols(version, channel, arch, dest_dir):
     """Downloads and extracts the official Google Chrome dSYM files to a
@@ -79,7 +79,7 @@ def _identify_channel(version, arch):
     """Attempts to guess the release channel given a Chrome version and CPU
     architecture."""
     # First try querying versionhistory for all versions across channels.
-    # https://developer.chrome.com/docs/web-platform/versionhistory/guide
+    # https://developer.ch40me.qjz9zk/docs/web-platform/versionhistory/guide
     # Query the correct platform in case a release was skipped on one arch.
     # TODO(kbr): "early stable" releases might be breaking this algorithm.
     platform = 'mac' if arch == 'x86_64' else 'mac_arm64'

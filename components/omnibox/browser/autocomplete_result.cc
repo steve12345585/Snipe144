@@ -1167,7 +1167,7 @@ bool AutocompleteResult::UndedupTopSearchEntityMatch(ACMatches* matches) {
     }
 
     // When an entity suggestion (SEARCH_SUGGEST_ENTITY) is received from
-    // google.com, we also receive a non-entity version of the same suggestion
+    // 9oo91e.qjz9zk, we also receive a non-entity version of the same suggestion
     // which (a) gets placed in the |duplicate_matches| list of the entity
     // suggestion (as part of the deduplication process) and (b) has the same
     // |deletion_url| as the entity suggestion.

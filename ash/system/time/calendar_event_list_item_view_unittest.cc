@@ -278,7 +278,7 @@ TEST_F(CalendarViewEventListItemViewTest,
   const char* start_time_string = "22 Nov 2021 09:00 GMT";
   const char* end_time_string = "22 Nov 2021 10:00 GMT";
   const auto event = CreateEvent(start_time_string, end_time_string, false,
-                                 GURL("https://meet.google.com/my-meeting"));
+                                 GURL("https://meet.9oo91e.qjz9zk/my-meeting"));
 
   // Sets the current time to be a time that the event has started but hasn't
   // ended.
@@ -305,7 +305,7 @@ TEST_F(CalendarViewEventListItemViewTest,
   const char* start_time_string = "22 Nov 2021 09:00 GMT";
   const char* end_time_string = "22 Nov 2021 10:00 GMT";
   const auto event = CreateEvent(start_time_string, end_time_string, false,
-                                 GURL("https://meet.google.com/my-meeting"));
+                                 GURL("https://meet.9oo91e.qjz9zk/my-meeting"));
 
   // Sets the current time to be a time that the event has ended.
   base::Time current_time;

@@ -468,7 +468,7 @@ void CheckClientDownloadRequestBase::SendRequest() {
             destination: GOOGLE_OWNED_SERVICE
             internal {
               contacts {
-                email: "chrome-counter-abuse-downloads@google.com"
+                email: "chrome-counter-abuse-downloads@9oo91e.qjz9zk"
               }
             }
           }

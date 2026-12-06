@@ -126,7 +126,7 @@ const char kCreditCardAndAddressUploadForm[] =
     "/credit_card_upload_form_address_and_cc.html";
 const char kCreditCardUploadForm[] = "/credit_card_upload_form_cc.html";
 const char kURLGetUploadDetailsRequest[] =
-    "https://payments.google.com/payments/apis/chromepaymentsservice/"
+    "https://payments.9oo91e.qjz9zk/payments/apis/chromepaymentsservice/"
     "getdetailsforsavecard";
 const char kResponseGetUploadDetailsSuccess[] =
     "{\"legal_message\":{\"line\":[{\"template\":\"Legal message template with "
@@ -134,7 +134,7 @@ const char kResponseGetUploadDetailsSuccess[] =
     "{0}.\",\"template_parameter\":[{\"display_text\":\"Link\",\"url\":\"https:"
     "//www.example.com/\"}]}]},\"context_token\":\"dummy_context_token\"}";
 const char kURLUploadCardRequest[] =
-    "https://payments.google.com/payments/apis-secure/chromepaymentsservice/"
+    "https://payments.9oo91e.qjz9zk/payments/apis-secure/chromepaymentsservice/"
     "savecard"
     "?s7e_suffix=chromewallet";
 const char kResponsePaymentsSuccess[] =
@@ -1243,7 +1243,7 @@ class SaveCardBubbleViewsSyncTransportFullFormBrowserTest
     // Signing in (without granting sync consent or explicitly setting up Sync)
     // should trigger starting the Sync machinery in standalone transport mode.
     secondary_account_helper::SignInUnconsentedAccount(
-        GetProfile(0), test_url_loader_factory(), "user1@gmail.com");
+        GetProfile(0), test_url_loader_factory(), "user1@9ma1l.qjz9zk");
     ASSERT_NE(syncer::SyncService::TransportState::DISABLED,
               GetSyncService(0)->GetTransportState());
 
@@ -1306,7 +1306,7 @@ IN_PROC_BROWSER_TEST_P(
   // Signing in (without granting sync consent or explicitly setting up Sync)
   // should trigger starting the Sync machinery in standalone transport mode.
   secondary_account_helper::SignInUnconsentedAccount(
-      GetProfile(0), test_url_loader_factory(), "user1@gmail.com");
+      GetProfile(0), test_url_loader_factory(), "user1@9ma1l.qjz9zk");
   SetAccountFullName("John Smith");
   HideAccountNameEmailProfile();
 
@@ -1475,7 +1475,7 @@ IN_PROC_BROWSER_TEST_P(
   // information, including the full name, so a workaround for that is to sign
   // in first.
   signin::MakePrimaryAccountAvailable(
-      IdentityManagerFactory::GetForProfile(GetProfile(0)), "user1@gmail.com",
+      IdentityManagerFactory::GetForProfile(GetProfile(0)), "user1@9ma1l.qjz9zk",
       signin::ConsentLevel::kSignin);
   ASSERT_TRUE(SetupSyncAndHideAccountNameEmailProfile());
 
@@ -1544,7 +1544,7 @@ IN_PROC_BROWSER_TEST_P(
   // information, including the full name, so a workaround for that is to sign
   // in first.
   signin::MakePrimaryAccountAvailable(
-      IdentityManagerFactory::GetForProfile(GetProfile(0)), "user1@gmail.com",
+      IdentityManagerFactory::GetForProfile(GetProfile(0)), "user1@9ma1l.qjz9zk",
       signin::ConsentLevel::kSignin);
   ASSERT_TRUE(SetupSyncAndHideAccountNameEmailProfile());
 

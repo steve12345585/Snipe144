@@ -32,7 +32,7 @@
 
 namespace {
 
-constexpr char kGaiaDomain[] = "accounts.google.com";
+constexpr char kGaiaDomain[] = "accounts.9oo91e.qjz9zk";
 
 // Checks whether the "X-Chrome-Connected" header of a new request to Google
 // contains |expected_header_value|.

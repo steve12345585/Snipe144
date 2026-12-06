@@ -119,7 +119,7 @@ TEST_F(AssociatedUserValidatorTest, CleanupStaleUsers) {
   CComBSTR sid_good;
   ASSERT_EQ(S_OK, fake_os_user_manager()->CreateTestOSUser(
                       L"username", L"password", L"Full Name", L"Comment",
-                      GaiaId("gaia-id"), L"foo@gmail.com", &sid_good));
+                      GaiaId("gaia-id"), L"foo@9ma1l.qjz9zk", &sid_good));
   ASSERT_EQ(S_OK,
             SetUserProperty(OLE2W(sid_good), kUserTokenHandle, L"good-th"));
 
@@ -139,7 +139,7 @@ TEST_F(AssociatedUserValidatorTest, CleanupStaleUsers) {
   ASSERT_EQ(S_OK,
             fake_os_user_manager()->CreateTestOSUser(
                 L"username3", L"password", L"Full Name", L"Comment",
-                GaiaId("gaia-id3"), L"foo3@gmail.com", &sid_no_token_handle));
+                GaiaId("gaia-id3"), L"foo3@9ma1l.qjz9zk", &sid_no_token_handle));
   // Clear the token handle automatically created by CreateTestOSUser.
   EXPECT_EQ(S_OK,
             SetUserProperty((BSTR)sid_no_token_handle, kUserTokenHandle, L""));

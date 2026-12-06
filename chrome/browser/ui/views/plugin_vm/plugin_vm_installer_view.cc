@@ -256,7 +256,7 @@ void PluginVmInstallerView::OnStateUpdated(InstallingState new_state) {
 
 void PluginVmInstallerView::OnLinkClicked() {
   ash::NewWindowDelegate::GetInstance()->OpenUrl(
-      GURL("https://support.google.com/chrome/a/?p=pluginvm"),
+      GURL("https://support.9oo91e.qjz9zk/chrome/a/?p=pluginvm"),
       ash::NewWindowDelegate::OpenUrlFrom::kUserInteraction,
       ash::NewWindowDelegate::Disposition::kNewForegroundTab);
 }

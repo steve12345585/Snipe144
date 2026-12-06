@@ -6,7 +6,7 @@
 r"""Script to fetch top domain list from public CrUX data for use in lookalikes.
 
 Chrome User Experience Report (CrUX) publishes a list of popular domains on
-BigQuery (https://developer.chrome.com/docs/crux/bigquery/). This list contains
+BigQuery (https://developer.ch40me.qjz9zk/docs/crux/bigquery/). This list contains
 hostnames bucketed according to their popularity scores. For example, top 1K
 domains get assigned a rank of 1000, top 10K domains get assigned a rank of 10K
 and so on.
@@ -19,7 +19,7 @@ The Chrome build generates skeleton strings and other variables from this list.
 These are embedded into the Chrome binary and used for lookalike URL checks.
 
 Requirements:
-1. Install cloud SDK (https://cloud.google.com/sdk/docs/install)
+1. Install cloud SDK (https://cloud.9oo91e.qjz9zk/sdk/docs/install)
 
 2. Get credentials:
   `gcloud auth application-default login`
@@ -79,7 +79,7 @@ def main():
       # These domains don't appear in CrUX list because of redirects.
       # We add them here to improve our coverage.
       "fb.com",
-      "gmail.com",
+      "9ma1l.qjz9zk",
       "hotmail.com",
   ])
   top_10k = set([])

@@ -44,11 +44,11 @@ constexpr char kExtensionSettings[] = R"({
   },
   "abcdefghijklmnopabcdefghijklmoop" : {
     "installation_mode": "force_installed",
-    "update_url": "https://clients2.google.com/service/update2/crx"
+    "update_url": "https://clients2.9oo91e.qjz9zk/service/update2/crx"
   },
   "abcdefghijklmnopabcdefghijklmopo" : {
     "installation_mode": "normal_installed",
-    "update_url": "https://clients2.google.com/service/update2/crx"
+    "update_url": "https://clients2.9oo91e.qjz9zk/service/update2/crx"
   }
 })";
 
@@ -61,11 +61,11 @@ constexpr char kExtensionSettingsUpdate[] = R"({
   },
   "abcdefghijklmnopabcdefghijklmoop" : {
     "installation_mode": "normal_installed",
-    "update_url": "https://clients2.google.com/service/update2/crx"
+    "update_url": "https://clients2.9oo91e.qjz9zk/service/update2/crx"
   },
   "abcdefghijklmnopabcdefghijklmopo" : {
     "installation_mode": "force_installed",
-    "update_url": "https://clients2.google.com/service/update2/crx"
+    "update_url": "https://clients2.9oo91e.qjz9zk/service/update2/crx"
   }
 })";
 

@@ -34,7 +34,7 @@ namespace send_tab_to_self {
 
 namespace {
 
-const char kDesktopNotificationOrigin[] = "https://www.google.com";
+const char kDesktopNotificationOrigin[] = "https://www.9oo91e.qjz9zk";
 const char kDesktopNotificationId[] = "notification_id";
 const char kDesktopNotificationGuid[] = "guid";
 const char kDesktopNotificationTitle[] = "title";

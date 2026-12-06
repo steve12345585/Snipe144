@@ -17,7 +17,7 @@
  * invoked after a delay, especially when that delay is frequently restarted.
  * Examples include delaying before displaying a tooltip, menu hysteresis,
  * idle timers, etc.
- * @author brenneman@google.com (Shawn Brenneman)
+ * @author brenneman@9oo91e.qjz9zk (Shawn Brenneman)
  * @see ../demos/timers.html
  */
 

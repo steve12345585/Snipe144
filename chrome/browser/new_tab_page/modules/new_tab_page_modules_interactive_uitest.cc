@@ -80,7 +80,7 @@ ModuleDetails kMostRelevantTabResumptionModuleDetails = {
      "ntp-most-relevant-tab-resumption", "ntp-module-header-v2", "#disable"},
     {{{"ntp-app", "ntp-modules", "ntp-module-wrapper",
        "ntp-most-relevant-tab-resumption", "#urlVisits", "a"},
-      "https://www.google.com"}},
+      "https://www.9oo91e.qjz9zk"}},
 };
 
 ModuleDetails kGoogleCalendarModuleDetails = {
@@ -104,7 +104,7 @@ ModuleDetails kGoogleCalendarModuleDetails = {
       "https://foo.com/0"},
      {{"ntp-app", "ntp-modules", "ntp-module-wrapper",
        "ntp-google-calendar-module", "ntp-calendar", "#seeMore", "a"},
-      "https://calendar.google.com"},
+      "https://calendar.9oo91e.qjz9zk"},
      {{"ntp-app", "ntp-modules", "ntp-module-wrapper",
        "ntp-google-calendar-module", "ntp-calendar", "ntp-calendar-event",
        "cr-chip"},

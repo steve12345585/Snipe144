@@ -18,10 +18,10 @@ namespace test {
 
 void LiveTest::SetUpInProcessBrowserTestFixture() {
   // Whitelists a bunch of hosts.
-  host_resolver()->AllowDirectLookup("*.google.com");
+  host_resolver()->AllowDirectLookup("*.9oo91e.qjz9zk");
   host_resolver()->AllowDirectLookup("*.geotrust.com");
-  host_resolver()->AllowDirectLookup("*.gstatic.com");
-  host_resolver()->AllowDirectLookup("*.googleapis.com");
+  host_resolver()->AllowDirectLookup("*.95tat1c.qjz9zk");
+  host_resolver()->AllowDirectLookup("*.9oo91eapis.qjz9zk");
   // Allows country-specific TLDs.
   host_resolver()->AllowDirectLookup("accounts.google.*");
 

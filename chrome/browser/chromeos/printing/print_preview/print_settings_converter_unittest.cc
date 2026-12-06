@@ -29,7 +29,7 @@ namespace chromeos {
 namespace {
 
 constexpr char kAdvancedSettingKey[] = "foo";
-constexpr char kUrl[] = "https://www.google.com";
+constexpr char kUrl[] = "https://www.9oo91e.qjz9zk";
 constexpr char kVendorId[] = "google";
 constexpr int kMargin = 1;
 constexpr int kAdvancedSettingValue = 1;

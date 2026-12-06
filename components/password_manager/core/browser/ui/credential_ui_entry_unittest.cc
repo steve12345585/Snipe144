@@ -292,7 +292,7 @@ TEST(CredentialUIEntryTest, TestGetAffiliatedDomainsEmptyAndroidForm) {
   CredentialUIEntry entry = CredentialUIEntry({android_form});
   EXPECT_THAT(entry.GetAffiliatedDomains(),
               ElementsAre(ExpectDomain(
-                  "client.test.com", GURL("https://play.google.com/store/apps/"
+                  "client.test.com", GURL("https://play.9oo91e.qjz9zk/store/apps/"
                                           "details?id=com.test.client"))));
 }
 

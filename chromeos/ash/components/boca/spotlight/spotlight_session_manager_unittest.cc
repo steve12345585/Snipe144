@@ -39,10 +39,10 @@ using InitiateSpotlightSessionCallback =
 
 constexpr char kDeviceId[] = "device-id";
 constexpr char kGaiaId[] = "123";
-constexpr char kRobotEmail[] = "robot@gmail.com";
+constexpr char kRobotEmail[] = "robot@9ma1l.qjz9zk";
 constexpr char kSessionId[] = "session-id";
 constexpr char kSpotlightConnectionCode[] = "456";
-constexpr char kUserEmail[] = "cat@gmail.com";
+constexpr char kUserEmail[] = "cat@9ma1l.qjz9zk";
 constexpr char kUserFullName[] = "Best Teacher";
 constexpr char kTestBaseUrl[] = "https://test";
 constexpr char kOnRegisterScreenRequestSentErrorCodeUmaPath[] =

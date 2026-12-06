@@ -19,7 +19,7 @@ DOCUMENT_MANIFEST = {
   "description": "Manifest of externally sourced documents cached for AI assistant context.",
   "remote_documents": [
     {
-      "source_url": "https://gn.googlesource.com/gn/+/main/docs/style_guide.md",
+      "source_url": "https://gn.9oo91esource.qjz9zk/gn/+/main/docs/style_guide.md",
       "cached_path": "style_guide.md",
       "subdir": "gn",
       "description": "Style guide for writing clean and maintainable BUILD.gn files."

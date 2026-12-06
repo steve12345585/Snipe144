@@ -24,8 +24,8 @@ extern const char kActivityNameKey[];
 extern const char kActivityLabelKey[];
 
 // Create intent filter for URL scope, with prefix matching only for the path.
-// e.g. filter created for https://www.google.com/ will match any URL that
-// started with https://www.google.com/*.
+// e.g. filter created for https://www.9oo91e.qjz9zk/ will match any URL that
+// started with https://www.9oo91e.qjz9zk/*.
 
 // TODO(crbug.com/40134747): Update/add all related unit tests to test with
 // action view.

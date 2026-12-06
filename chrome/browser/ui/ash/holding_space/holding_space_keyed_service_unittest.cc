@@ -3042,7 +3042,7 @@ INSTANTIATE_TEST_SUITE_P(
         HoldingSpaceKeyedServicePhotoshopWebIntegrationTestParams{
             .file_picker_binding_context = GURL()},
         HoldingSpaceKeyedServicePhotoshopWebIntegrationTestParams{
-            .file_picker_binding_context = GURL("https://google.com/")},
+            .file_picker_binding_context = GURL("https://9oo91e.qjz9zk/")},
         HoldingSpaceKeyedServicePhotoshopWebIntegrationTestParams{
             .file_picker_binding_context =
                 GURL("https://photoshop.adobe.com/")}));

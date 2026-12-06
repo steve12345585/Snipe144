@@ -29,10 +29,10 @@ using LockScreen = AshIntegrationTest;
 // Bug Component b:1207311
 //     (ChromeOS > Software > Commercial (Enterprise) > Identity > LURS)
 // Contacts:
-//     cros-lurs@google.com
-//     antrim@chromium.org
-//     chromeos-sw-engprod@google.com
-//     cros-exp-wg+testresults@google.com (for fieldtrial_testing_config)
+//     cros-lurs@9oo91e.qjz9zk
+//     antrim@ch40m1um.qjz9zk
+//     chromeos-sw-engprod@9oo91e.qjz9zk
+//     cros-exp-wg+testresults@9oo91e.qjz9zk (for fieldtrial_testing_config)
 IN_PROC_BROWSER_TEST_F(LockScreen, CloseLidDbusIntegration) {
   PowerManagerEmitter emitter;
   ash::ScreenLockerTester locker_tester;

@@ -15,19 +15,19 @@ TEST_HISTOGRAM_WITH_TOKENS = """
 <histograms>
 <histogram name="HistogramName.{Color}{Size}" units="things"
     expires_after="2017-10-16">
-  <owner>me@chromium.org</owner>
+  <owner>me@ch40m1um.qjz9zk</owner>
   <summary>
     This is a histogram for button of {Color} color and {Size} size.
   </summary>
   <token key="Color">
     <variant name="green">
-      <owner>green@chromium.org</owner>
+      <owner>green@ch40m1um.qjz9zk</owner>
     </variant>
   </token>
   <token key="Size">
     <variant name="" summary="all"/>
     <variant name=".small" summary="small">
-      <owner>small@chromium.org</owner>
+      <owner>small@ch40m1um.qjz9zk</owner>
     </variant>
     <variant name=".medium" summary="medium"/>
     <variant name=".large" summary="large"/>
@@ -43,7 +43,7 @@ TEST_HISTOGRAM_WITH_VARIANTS = """
 <variants name="HistogramNameSize">
   <variant name="" summary="all"/>
   <variant name=".small" summary="small">
-    <owner>small@chromium.org</owner>
+    <owner>small@ch40m1um.qjz9zk</owner>
   </variant>
   <variant name=".medium" summary="medium"/>
   <variant name=".large" summary="large"/>
@@ -51,13 +51,13 @@ TEST_HISTOGRAM_WITH_VARIANTS = """
 
 <histogram name="HistogramName.{Color}{Size}" units="things"
     expires_after="2017-10-16">
-  <owner>me@chromium.org</owner>
+  <owner>me@ch40m1um.qjz9zk</owner>
   <summary>
     This is a histogram for button of {Color} color and {Size} size.
   </summary>
   <token key="Color">
     <variant name="green">
-      <owner>green@chromium.org</owner>
+      <owner>green@ch40m1um.qjz9zk</owner>
     </variant>
   </token>
   <token key="Size" variants="HistogramNameSize"/>
@@ -72,7 +72,7 @@ TEST_HISTOGRAM_WITH_IMPLICIT_VARIANTS = """
 <variants name="Size">
   <variant name="" summary="all"/>
   <variant name=".small" summary="small">
-    <owner>small@chromium.org</owner>
+    <owner>small@ch40m1um.qjz9zk</owner>
   </variant>
   <variant name=".medium" summary="medium"/>
   <variant name=".large" summary="large"/>
@@ -80,13 +80,13 @@ TEST_HISTOGRAM_WITH_IMPLICIT_VARIANTS = """
 
 <histogram name="HistogramName.{Color}{Size}" units="things"
     expires_after="2017-10-16">
-  <owner>me@chromium.org</owner>
+  <owner>me@ch40m1um.qjz9zk</owner>
   <summary>
     This is a histogram for button of {Color} color and {Size} size.
   </summary>
   <token key="Color">
     <variant name="green">
-      <owner>green@chromium.org</owner>
+      <owner>green@ch40m1um.qjz9zk</owner>
     </variant>
   </token>
 </histogram>
@@ -99,7 +99,7 @@ TEST_HISTOGRAM_TOKENS_DUPLICATE = """
 <histograms>
 <histogram name="Histogram{Color}{Size}" units="things"
     expires_after="2017-10-16">
-  <owner>me@chromium.org</owner>
+  <owner>me@ch40m1um.qjz9zk</owner>
   <summary>
     This is a histogram for button of {Color} color and {Size} size.
   </summary>
@@ -133,7 +133,7 @@ TEST_HISTOGRAM_VARIANTS_DUPLICATE = """
 <histograms>
 <histogram name="Histogram{Color}{Size}" units="things"
     expires_after="2017-10-16">
-  <owner>me@chromium.org</owner>
+  <owner>me@ch40m1um.qjz9zk</owner>
   <summary>
     This is a histogram for button of {Color} color and {Size} size.
   </summary>
@@ -158,13 +158,13 @@ TEST_HISTOGRAM_WITH_MIXED_VARIANTS = """
 
 <histogram name="HistogramName.{Color}{Size}" units="things"
     expires_after="2017-10-16">
-  <owner>me@chromium.org</owner>
+  <owner>me@ch40m1um.qjz9zk</owner>
   <summary>
     This is a histogram for button of {Color} color and {Size} size.
   </summary>
   <token key="Color">
     <variant name="green">
-      <owner>green@chromium.org</owner>
+      <owner>green@ch40m1um.qjz9zk</owner>
     </variant>
   </token>
   <token key="Size" variants="HistogramNameSize">
@@ -184,7 +184,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histograms>
 
 <histogram name="Histogram.Name" units="units" {}>
-  <owner>SomeOne@google.com</owner>
+  <owner>SomeOne@9oo91e.qjz9zk</owner>
   <summary>Summary</summary>
 </histogram>
 
@@ -239,7 +239,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histograms>
 
 <histogram name="Histogram.Name" units="units" {}>
-  <owner>SomeOne@google.com</owner>
+  <owner>SomeOne@9oo91e.qjz9zk</owner>
   <summary>Summary</summary>
 </histogram>
 
@@ -277,7 +277,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histograms>
   <histogram name="MultiParagraphTest.Test1" units="units"
       expires_after="2019-01-01">
-    <owner>chrome-metrics-team@google.com</owner>
+    <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
     <summary>
       Sample description
       Sample description.
@@ -286,7 +286,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 
   <histogram name="MultiParagraphTest.Test2" units="units"
       expires_after="2019-01-01">
-    <owner>chrome-metrics-team@google.com</owner>
+    <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
     <summary>
       Multi-paragraph sample description UI&gt;Browser.
       Words.
@@ -316,7 +316,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histogram-configuration>
 <histograms>
   <histogram name="Coffee" expires_after="2022-01-01" units="cups">
-    <owner>histogram_owner@google.com</owner>
+    <owner>histogram_owner@9oo91e.qjz9zk</owner>
     <summary>An ode to coffee.</summary>
     <component>Liquid&gt;Hot</component>
     <component>Caffeine</component>
@@ -342,7 +342,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histogram-configuration>
 <histograms>
  <histogram name="Test.Histogram" units="things" expires_after="2019-01-01">
-   <owner>person@chromium.org</owner>
+   <owner>person@ch40m1um.qjz9zk</owner>
  </histogram>
 </histograms>
 </histogram-configuration>
@@ -356,7 +356,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histogram-configuration>
 <histograms>
  <histogram name="Test.Histogram" units="things" expires_after="2019-01-01">
-   <owner>person@chromium.org</owner>
+   <owner>person@ch40m1um.qjz9zk</owner>
    <summary/>
  </histogram>
 </histograms>
@@ -371,7 +371,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histogram-configuration>
 <histograms>
  <histogram name="Test.Histogram" expires_after="2019-01-01">
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary> This is a summary </summary>
  </histogram>
 </histograms>
@@ -387,7 +387,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histograms>
  <histogram name="Test.Histogram" enum="MyEnumType" unit="things"
     expires_after="2019-01-01">
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary> This is a summary </summary>
  </histogram>
 </histograms>
@@ -424,7 +424,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histograms>
  <histogram name="Test.Histogram.Enum" enum="MyEnumType"
     expires_after="2019-01-01">
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary> This is a summary </summary>
  </histogram>
 </histograms>
@@ -466,7 +466,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histogram-configuration>
 <histograms>
  <histogram name="Test.Histogram" units="units" expires_after="2019-01-01">
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary> This is a summary </summary>
  </histogram>
 </histograms>
@@ -510,7 +510,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histogram-configuration>
 <histograms>
  <histogram name="Test.Histogram" units="things" expires_after="2019-01-01">
-  <owner>cait@chromium.org, paul@chromium.org</owner>
+  <owner>cait@ch40m1um.qjz9zk, paul@ch40m1um.qjz9zk</owner>
   <summary> This is a summary </summary>
  </histogram>
 </histograms>
@@ -540,7 +540,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histogram-configuration>
 <histograms>
  <histogram name="Test.Histogram" units="things" expires_after="2019-01-01">
-  <owner>histogram_owner@google.com</owner>
+  <owner>histogram_owner@9oo91e.qjz9zk</owner>
   <summary>This is a summary with &amp; and &quot; and &apos;</summary>
  </histogram>
 </histograms>
@@ -642,11 +642,11 @@ class ExtractHistogramsTest(unittest.TestCase):
     histograms_dict, _ = extract_histograms._UpdateHistogramsWithTokens(
         histograms_dict, tokens_dict)
 
-    self.assertEqual(['green@chromium.org'],
+    self.assertEqual(['green@ch40m1um.qjz9zk'],
                      histograms_dict['HistogramName.green.medium']['owners'])
-    self.assertEqual(['green@chromium.org'],
+    self.assertEqual(['green@ch40m1um.qjz9zk'],
                      histograms_dict['HistogramName.green.large']['owners'])
-    self.assertEqual(['green@chromium.org'],
+    self.assertEqual(['green@ch40m1um.qjz9zk'],
                      histograms_dict['HistogramName.green']['owners'])
 
   @parameterized.expand([
@@ -670,7 +670,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histograms>
 <histogram name="Histogram{Color}{SizeNone}" units="things"
     expires_after="2017-10-16">
-  <owner>me@chromium.org</owner>
+  <owner>me@ch40m1um.qjz9zk</owner>
   <summary>
     This is a histogram for button of {Color} color and {SizeNone} size.
   </summary>
@@ -694,7 +694,7 @@ class ExtractHistogramsTest(unittest.TestCase):
         <histograms>
           <histogram name="Test{Version}" units="things"
             expires_after="2017-10-16">
-            <owner>chrome-metrics-team@google.com</owner>
+            <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
             <summary>
               Sample description.
             </summary>
@@ -728,7 +728,7 @@ class ExtractHistogramsTest(unittest.TestCase):
 <histograms>
 
 <histogram name="{histogram_name}" expires_after="M100" units="units">
-  <owner>owner@chromium.org</owner>
+  <owner>owner@ch40m1um.qjz9zk</owner>
   {improvement_tag}
   <summary>The improvement tag says a higher value is good!</summary>
 </histogram>

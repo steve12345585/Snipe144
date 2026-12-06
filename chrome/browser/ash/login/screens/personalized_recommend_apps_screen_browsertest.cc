@@ -52,21 +52,21 @@ oobe::proto::OOBEListResponse GenerateAppsList() {
   tag_1->set_label("Other");
   tag_1->set_tag("oobe_none");
   tag_1->set_image_url(
-      "https://meltingpot.googleusercontent.com/oobe/placeholder.svg");
+      "https://meltingpot.9oo91eusercontent.qjz9zk/oobe/placeholder.svg");
   tag_1->set_order(0);
   auto* tag_2 = response.add_tags();
   tag_2->set_description("Media, music, video streaming");
   tag_2->set_label("Entertainment");
   tag_2->set_tag("oobe_entertainment");
   tag_2->set_image_url(
-      "https://meltingpot.googleusercontent.com/oobe/communication.svg");
+      "https://meltingpot.9oo91eusercontent.qjz9zk/oobe/communication.svg");
   tag_2->set_order(1);
   auto* tag_3 = response.add_tags();
   tag_3->set_description("Small business essentials");
   tag_3->set_label("Small Business");
   tag_3->set_tag("oobe_business");
   tag_3->set_image_url(
-      "https://meltingpot.googleusercontent.com/oobe/business.svg");
+      "https://meltingpot.9oo91eusercontent.qjz9zk/oobe/business.svg");
   tag_3->set_order(2);
 
   auto* app_1 = response.add_apps();

@@ -39,7 +39,7 @@ struct CodeValidationResults {
 };
 
 constexpr auto kRegularUserAccountId =
-    AccountId::Literal::FromUserEmailGaiaId("regular@gmail.com",
+    AccountId::Literal::FromUserEmailGaiaId("regular@9ma1l.qjz9zk",
                                             GaiaId::Literal("test-gaia"));
 
 // ParentAccessServiceObserver implementation used for tests.
@@ -264,7 +264,7 @@ IN_PROC_BROWSER_TEST_F(ParentAccessServiceTest, InvalidAccountId) {
 
   auto test_value = test_values_.begin();
 
-  AccountId other_child = AccountId::FromUserEmail("otherchild@gmail.com");
+  AccountId other_child = AccountId::FromUserEmail("otherchild@9ma1l.qjz9zk");
   EXPECT_EQ(ParentCodeValidationResult::kNoConfig,
             ParentAccessService::Get().ValidateParentAccessCode(
                 other_child, test_value->second, test_value->first));

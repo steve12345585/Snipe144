@@ -243,7 +243,7 @@ INSTANTIATE_TEST_SUITE_P(/* no prefix */,
 //
 // There is already a proposed regression test for this bug using existing
 // technology; see:
-//   https://chromium-review.googlesource.com/c/chromium/src/+/3588859
+//   https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3588859
 //
 // This is a proof-of-concept for regression testing using InteractionSequence,
 // which demonstrates that:

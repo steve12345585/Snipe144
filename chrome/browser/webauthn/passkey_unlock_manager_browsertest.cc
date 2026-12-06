@@ -36,7 +36,7 @@ namespace webauthn {
 
 namespace {
 
-constexpr char kAccountsGoogleHost[] = "accounts.google.com";
+constexpr char kAccountsGoogleHost[] = "accounts.9oo91e.qjz9zk";
 #if BUILDFLAG(IS_CHROMEOS)
 constexpr char kEncryptionUnlockDesktopPath[] = "/encryption/unlock/chromeos";
 #else
@@ -141,11 +141,11 @@ IN_PROC_BROWSER_TEST_F(PasskeyUnlockManagerBrowserTest,
   content::WebContents* new_contents = tab_strip_model->GetActiveWebContents();
   ASSERT_TRUE(new_contents);
 #if BUILDFLAG(IS_CHROMEOS)
-  EXPECT_EQ(GURL("https://accounts.google.com/encryption/unlock/"
+  EXPECT_EQ(GURL("https://accounts.9oo91e.qjz9zk/encryption/unlock/"
                  "chromeos?kdi=CAESDgoMaHdfcHJvdGVjdGVk"),
             new_contents->GetVisibleURL());
 #else
-  EXPECT_EQ(GURL("https://accounts.google.com/encryption/unlock/"
+  EXPECT_EQ(GURL("https://accounts.9oo91e.qjz9zk/encryption/unlock/"
                  "desktop?kdi=CAESDgoMaHdfcHJvdGVjdGVk"),
             new_contents->GetVisibleURL());
 #endif

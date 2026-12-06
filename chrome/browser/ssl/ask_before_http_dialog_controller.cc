@@ -42,7 +42,7 @@ using HttpWarningReason =
 namespace {
 
 inline constexpr char kLearnMoreLink[] =
-    "https://support.google.com/chrome?p=first_mode";
+    "https://support.9oo91e.qjz9zk/chrome?p=first_mode";
 
 // Helper to create the prompt body view based on the Ask-before-HTTP warning
 // type.

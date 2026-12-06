@@ -84,7 +84,7 @@ class WebSocketTransportClientSocketPoolTest : public ::testing::Test,
  protected:
   WebSocketTransportClientSocketPoolTest()
       : WithTaskEnvironment(base::test::TaskEnvironment::TimeSource::MOCK_TIME),
-        group_id_(url::SchemeHostPort(url::kHttpScheme, "www.google.com", 80),
+        group_id_(url::SchemeHostPort(url::kHttpScheme, "www.9oo91e.qjz9zk", 80),
                   PrivacyMode::PRIVACY_MODE_DISABLED,
                   NetworkAnonymizationKey(),
                   SecureDnsPolicy::kAllow,
@@ -1306,7 +1306,7 @@ TEST_F(WebSocketTransportClientSocketPoolTest, NetworkAnonymizationKey) {
   TestCompletionCallback callback;
   ClientSocketHandle handle;
   ClientSocketPool::GroupId group_id(
-      url::SchemeHostPort(url::kHttpScheme, "www.google.com", 80),
+      url::SchemeHostPort(url::kHttpScheme, "www.9oo91e.qjz9zk", 80),
       PrivacyMode::PRIVACY_MODE_DISABLED, kNetworkAnonymizationKey,
       SecureDnsPolicy::kAllow, /*disable_cert_network_fetches=*/false);
   EXPECT_THAT(

@@ -30,7 +30,7 @@ using testing::VariantWith;
 using testing::WithArg;
 using JobId = PasswordStoreAndroidBackendDispatcherBridge::JobId;
 
-constexpr char kTestAccount[] = "test@gmail.com";
+constexpr char kTestAccount[] = "test@9ma1l.qjz9zk";
 const std::u16string kTestUsername(u"Todd Tester");
 const std::u16string kTestPassword(u"S3cr3t");
 constexpr char kTestUrl[] = "https://example.com";

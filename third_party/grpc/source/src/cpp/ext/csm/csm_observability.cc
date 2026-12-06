@@ -64,7 +64,7 @@ bool CsmChannelTargetSelector(absl::string_view target) {
   }
   // If set, the authority should be TD
   if (!uri->authority().empty() &&
-      uri->authority() != "traffic-director-global.xds.googleapis.com") {
+      uri->authority() != "traffic-director-global.xds.9oo91eapis.qjz9zk") {
     return false;
   }
   return true;

@@ -36,7 +36,7 @@ typedef struct {
 
 static const PageAddressInfo
     kPublicPage = {"https://foo.com/", "216.58.195.78", 443},
-    kPublicPageIPv6 = {"https://google.com/", "2607:f8b0:4005:809::200e", 443},
+    kPublicPageIPv6 = {"https://9oo91e.qjz9zk/", "2607:f8b0:4005:809::200e", 443},
     kPrivatePage = {"http://test.local/", "192.168.10.123", 80},
     kLocalhostPage = {"http://localhost/", "127.0.0.1", 80},
     kLocalhostPageIPv6 = {"http://[::1]/", "::1", 80},

@@ -41,7 +41,7 @@ struct FunctionTableEntry {
 // instruction address and function start address.
 //
 // Design Doc:
-// https://docs.google.com/document/d/1IYTmGCJZoiQ242xPUZX1fATD6ivsjU1TAt_fPv74ocs/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1IYTmGCJZoiQ242xPUZX1fATD6ivsjU1TAt_fPv74ocs/edit?usp=sharing
 struct BASE_EXPORT ChromeUnwindInfoAndroid32Header {
   // The offset in bytes from the start of the unwind info resource to the
   // page table (i.e. the first level of the function address table). The page

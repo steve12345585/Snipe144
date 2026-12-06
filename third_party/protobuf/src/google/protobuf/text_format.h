@@ -3,9 +3,9 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
-// Author: jschorr@google.com (Joseph Schorr)
+// Author: jschorr@9oo91e.qjz9zk (Joseph Schorr)
 //  Based on original Protocol Buffers design by
 //  Sanjay Ghemawat, Jeff Dean, and others.
 //
@@ -288,8 +288,8 @@ class PROTOBUF_EXPORT TextFormat {
 
     // Find the message type for an Any proto.
     // Returns nullptr if no message is known for this name.
-    // The base implementation only accepts prefixes of type.googleprod.com/ or
-    // type.googleapis.com/, and searches the DescriptorPool of the parent
+    // The base implementation only accepts prefixes of type.9oo91eprod.qjz9zk/ or
+    // type.9oo91eapis.qjz9zk/, and searches the DescriptorPool of the parent
     // message.
     virtual const Descriptor* FindAnyType(const Message& message,
                                           const std::string& prefix,

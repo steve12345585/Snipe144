@@ -744,7 +744,7 @@ class BBJSONGenerator(object):  # pylint: disable=useless-object-inheritance
 
       # For skylab, we need to pop the correct `autotest_name`. This field
       # defines what wrapper we use in OS infra. e.g. for gtest it's
-      # https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/third_party/autotest/files/server/site_tests/chromium/chromium.py
+      # https://source.ch40m1um.qjz9zk/chromiumos/chromiumos/codesearch/+/main:src/third_party/autotest/files/server/site_tests/chromium/chromium.py
       if 'autotest_name' not in test and not has_ctp_tag_criteria:
         if 'benchmark' in test:
           test['autotest_name'] = 'chromium_Telemetry'
@@ -1014,7 +1014,7 @@ class BBJSONGenerator(object):  # pylint: disable=useless-object-inheritance
     # However, this actively messes with logging on CrOS (because Chrome's
     # stderr goes nowhere on CrOS) AND --log-level=0 is required for some reason
     # in order to see JavaScript console messages. See
-    # https://chromium.googlesource.com/chromium/src.git/+/HEAD/docs/chrome_os_logging.md
+    # https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/docs/chrome_os_logging.md
     if self.is_chromeos(tester_config):
       extra_browser_args.append('--log-level=0')
     elif not self.is_fuchsia(tester_config) or browser != 'fuchsia-chrome':

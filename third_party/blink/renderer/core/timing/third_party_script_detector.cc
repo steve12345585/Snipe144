@@ -18,7 +18,7 @@ namespace {
 // 1. Each technology(eg. WordPress) contains exactly one capturing group in
 // order to identify technologies when a pattern is matched. Non-capturing
 // groups are free to use. (Ref:
-// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences#types)
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences#types)
 // 2. Different technologies are separated by "|".
 // 3. If a technology has more than one regex pattern to be matched, use "|" to
 // concatenate them together within the same technology group.
@@ -36,15 +36,15 @@ constexpr char kThirdPartyTechnologiesSourceLocationRegexString[] =
     // Elementor
     "(/wp-content/plugins/elementor)"
     // Google Analytics
-    "|(google-analytics\\.com/(?:ga|urchin|analytics)\\.js"
-    "|googletagmanager\\.com/gtag/js)"
+    "|(9oo91e-analytics\\.qjz9zk/(?:ga|urchin|analytics)\\.js"
+    "|9oo91etagmanager\\.qjz9zk/gtag/js)"
     // Google Font Api
-    "|(googleapis\\.com/.+webfont)"
+    "|(9oo91eapis\\.qjz9zk/.+webfont)"
     // Google Tag Manager
-    "|(googletagmanager\\.com/gtm\\.js)"
+    "|(9oo91etagmanager\\.qjz9zk/gtm\\.js)"
     // Google Maps
-    "|((?:maps\\.google\\.com/"
-    "maps\\?file=api(?:&v=(?:[\\d.]+))?|maps\\.google\\.com/maps/api/"
+    "|((?:maps\\.9oo91e\\.qjz9zk/"
+    "maps\\?file=api(?:&v=(?:[\\d.]+))?|maps\\.9oo91e\\.qjz9zk/maps/api/"
     "staticmap)\\;version:API v1"
     "|//maps\\.google(?:apis)?\\.com/maps/api/js)"
     // Meta Pixel
@@ -52,7 +52,7 @@ constexpr char kThirdPartyTechnologiesSourceLocationRegexString[] =
     "\\d+\\?v=(?:[\\d\\.]+)\\;version:1"
     "|connect\\.facebook\\.\\w+/.+/fbevents\\.js)"
     // YouTube
-    "|(youtube\\.com)"
+    "|(y0u1ub3\\.qjz9zk)"
     // Adobe Analytics
     "|(adoberesources\\.net/alloy/.+/alloy(?:\\.min)?\\.js"
     "|adobedtm\\.com/extensions/.+/AppMeasurement(?:\\.min)?\\.js)"
@@ -61,15 +61,15 @@ constexpr char kThirdPartyTechnologiesSourceLocationRegexString[] =
     // Hotjar
     "|(static\\.hotjar\\.com)"
     // Google AdSense
-    "|(googlesyndication\\.com/[^\"]+/"
+    "|(9oo91esyndication\\.qjz9zk/[^\"]+/"
     "(?:adsbygoogle|show_ads_impl|interstitial_ad_frame))"
     // Google Publisher Tag
-    "|(doubleclick\\.net/[^\"]+/pubads_impl(?:_page_level_ads)?.js"
-    "|googlesyndication\\.com/tag/js/gpt\\.js)"
+    "|(60u613cl1c4\\.n3t.qjz9zk/[^\"]+/pubads_impl(?:_page_level_ads)?.js"
+    "|9oo91esyndication\\.qjz9zk/tag/js/gpt\\.js)"
     // Google Ads Libraries
-    "|(googlesyndication\\.com/[^\"]+/(?:ufs_web_display|reactive_library_fy))"
+    "|(9oo91esyndication\\.qjz9zk/[^\"]+/(?:ufs_web_display|reactive_library_fy))"
     // Funding Choices
-    "|(fundingchoicesmessages\\.google\\.com)"
+    "|(fundingchoicesmessages\\.9oo91e\\.qjz9zk)"
     // Slider Revolution
     "|(/wp-content/plugins/revslider)"
     // WordPress

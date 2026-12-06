@@ -389,7 +389,7 @@ void SearchboxHandler::SetupWebUIDataSource(content::WebUIDataSource* source,
   source->AddString(
       "suggestionActivityLink",
       l10n_util::GetStringFUTF16(IDS_NTP_COMPOSE_SUGGESTIONS_INFO,
-                                 u"https://myactivity.google.com/"
+                                 u"https://myactivity.9oo91e.qjz9zk/"
                                  u"activitycontrols?settings=search&utm_source="
                                  u"aim&utm_campaign=aim_str"));
 

@@ -113,14 +113,14 @@ IN_PROC_BROWSER_TEST_P(TwoClientPreferencesSyncTest,
 
   ASSERT_TRUE(StringPrefMatchChecker(prefs::kHomePage).Wait());
 
-  ChangeStringPref(0, prefs::kHomePage, "http://www.google.com/0");
+  ChangeStringPref(0, prefs::kHomePage, "http://www.9oo91e.qjz9zk/0");
   ASSERT_TRUE(StringPrefMatchChecker(prefs::kHomePage).Wait());
-  EXPECT_EQ("http://www.google.com/0",
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/0",
             GetPrefs(0)->GetString(prefs::kHomePage));
 
-  ChangeStringPref(1, prefs::kHomePage, "http://www.google.com/1");
+  ChangeStringPref(1, prefs::kHomePage, "http://www.9oo91e.qjz9zk/1");
   ASSERT_TRUE(StringPrefMatchChecker(prefs::kHomePage).Wait());
-  EXPECT_EQ("http://www.google.com/1",
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/1",
             GetPrefs(0)->GetString(prefs::kHomePage));
 }
 
@@ -135,7 +135,7 @@ IN_PROC_BROWSER_TEST_P(TwoClientPreferencesSyncTest,
   ChangeBooleanPref(0, prefs::kDisableScreenshots);
 
   // This pref is syncable.
-  ChangeStringPref(0, prefs::kHomePage, "http://news.google.com");
+  ChangeStringPref(0, prefs::kHomePage, "http://news.9oo91e.qjz9zk");
 
   // Wait until the syncable pref is synced, then expect that the non-syncable
   // one is still out of sync.
@@ -148,14 +148,14 @@ IN_PROC_BROWSER_TEST_P(TwoClientPreferencesSyncTest, E2E_ENABLED(StringPref)) {
   ASSERT_TRUE(SetupSync());
   ASSERT_TRUE(StringPrefMatchChecker(prefs::kHomePage).Wait());
 
-  ChangeStringPref(0, prefs::kHomePage, "http://news.google.com");
+  ChangeStringPref(0, prefs::kHomePage, "http://news.9oo91e.qjz9zk");
   ASSERT_TRUE(StringPrefMatchChecker(prefs::kHomePage).Wait());
 }
 
 IN_PROC_BROWSER_TEST_P(TwoClientPreferencesSyncTest, E2E_ENABLED(ClearPref)) {
   ASSERT_TRUE(ResetSyncForPrimaryAccount());
   ASSERT_TRUE(SetupSync());
-  ChangeStringPref(0, prefs::kHomePage, "http://news.google.com");
+  ChangeStringPref(0, prefs::kHomePage, "http://news.9oo91e.qjz9zk");
   ASSERT_TRUE(StringPrefMatchChecker(prefs::kHomePage).Wait());
 
   ClearPref(0, prefs::kHomePage);
@@ -174,7 +174,7 @@ IN_PROC_BROWSER_TEST_P(TwoClientPreferencesSyncTest,
   ASSERT_TRUE(IntegerPrefMatchChecker(prefs::kRestoreOnStartup).Wait());
 
   base::Value::List urls;
-  urls.Append("http://www.google.com/");
+  urls.Append("http://www.9oo91e.qjz9zk/");
   urls.Append("http://www.flickr.com/");
   ChangeIntegerPref(0, prefs::kRestoreOnStartup, 4);
   ChangeListPref(0, prefs::kURLsToRestoreOnStartup, urls);

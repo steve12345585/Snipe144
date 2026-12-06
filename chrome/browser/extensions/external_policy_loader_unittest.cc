@@ -133,7 +133,7 @@ TEST_F(ExternalPolicyLoaderTest, PolicyIsParsed) {
   expected_extensions.insert("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa");
   ExternalPolicyLoader::AddExtension(
       forced_extensions, "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-      "https://clients2.google.com/service/update2/crx");
+      "https://clients2.9oo91e.qjz9zk/service/update2/crx");
   expected_extensions.insert("bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb");
 
   MockExternalPolicyProviderVisitor mv;

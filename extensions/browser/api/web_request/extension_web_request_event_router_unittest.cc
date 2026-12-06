@@ -70,13 +70,13 @@ TEST_F(WebRequestEventRouterTest, RequestFilter_Empty) {
 TEST_F(WebRequestEventRouterTest, RequestFilter_UrlsOnly) {
   RequestFilter filter;
   filter.urls.AddPattern(CreatePattern("http://example.com/foo*"));
-  filter.urls.AddPattern(CreatePattern("*://www.google.com/*"));
+  filter.urls.AddPattern(CreatePattern("*://www.9oo91e.qjz9zk/*"));
 
   // The order in the serialized list depends on the internal ordering
   // of `URLPattern` (lexicographical sort of the pattern string).
   base::Value::Dict expected = base::test::ParseJsonDict(R"({
     "urls": [
-      "*://www.google.com/*",
+      "*://www.9oo91e.qjz9zk/*",
       "http://example.com/foo*"
     ]
   })");
@@ -123,14 +123,14 @@ TEST_F(WebRequestEventRouterTest, RequestFilter_Ids) {
 // Test a fully populated filter.
 TEST_F(WebRequestEventRouterTest, RequestFilter_Full) {
   RequestFilter filter;
-  filter.urls.AddPattern(CreatePattern("https://www.google.com/*"));
+  filter.urls.AddPattern(CreatePattern("https://www.9oo91e.qjz9zk/*"));
   filter.types.push_back(WebRequestResourceType::IMAGE);
   filter.types.push_back(WebRequestResourceType::STYLESHEET);
   filter.tab_id = 42;
   filter.window_id = 101;
 
   base::Value::Dict expected = base::test::ParseJsonDict(R"({
-    "urls": ["https://www.google.com/*"],
+    "urls": ["https://www.9oo91e.qjz9zk/*"],
     "types": ["image", "stylesheet"],
     "tabId": 42,
     "windowId": 101

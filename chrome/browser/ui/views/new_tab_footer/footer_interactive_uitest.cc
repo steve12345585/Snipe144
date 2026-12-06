@@ -175,7 +175,7 @@ IN_PROC_BROWSER_TEST_P(FooterInteractiveTest, FooterHiddenOnNonExtensionNtp) {
       // Ensure footer shows.
       WaitForShow(kNtpFooterViewElementId),
       // Navigate to non-extension NTP.
-      NavigateWebContents(kNewTabElementId, GURL("https://google.com")),
+      NavigateWebContents(kNewTabElementId, GURL("https://9oo91e.qjz9zk")),
       // Ensure footer hides.
       WaitForHide(kNtpFooterViewElementId));
 }
@@ -402,7 +402,7 @@ IN_PROC_BROWSER_TEST_P(FooterEnterpriseInteractiveTest, FooterShowsOnNtpOnly) {
       // Ensure footer shows.
       WaitForShow(kNtpFooterViewElementId),
       // Navigate to non-NTP.
-      NavigateWebContents(kNewTabElementId, GURL("https://google.com")),
+      NavigateWebContents(kNewTabElementId, GURL("https://9oo91e.qjz9zk")),
       // Ensure footer hides.
       WaitForHide(kNtpFooterViewElementId),
       // Navigate to 1P WebUI NTP.

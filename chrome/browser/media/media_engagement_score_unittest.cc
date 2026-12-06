@@ -205,7 +205,7 @@ TEST_F(MediaEngagementScoreTest, PopulatedDictionary) {
 // Test getting and commiting the score works correctly with different
 // origins.
 TEST_F(MediaEngagementScoreTest, ContentSettingsMultiOrigin) {
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
 
   // Replace |score_| with one with an actual URL, and with a settings map.
   HostContentSettingsMap* settings_map =
@@ -221,7 +221,7 @@ TEST_F(MediaEngagementScoreTest, ContentSettingsMultiOrigin) {
 
   // Now confirm the correct score is present on the same origin,
   // but zero for a different origin.
-  url::Origin same_origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin same_origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   url::Origin different_origin =
       url::Origin::Create(GURL("https://www.google.co.uk"));
   MediaEngagementScore new_score(&test_clock, origin, settings_map);
@@ -242,7 +242,7 @@ TEST_F(MediaEngagementScoreTest, ContentSettings) {
   int example_media_playbacks = 5;
 
   // Store some example data in content settings.
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   base::Value::Dict score_dict;
   score_dict.Set(MediaEngagementScore::kVisitsKey, example_num_visits);
   score_dict.Set(MediaEngagementScore::kMediaPlaybacksKey,
@@ -475,7 +475,7 @@ TEST_F(MediaEngagementScoreTest, DoNotStoreDeprecatedFields) {
   // should not be deleted.
   constexpr char kNotDeprectedUnknown[] = "unknown";
 
-  url::Origin origin = url::Origin::Create(GURL("https://www.google.com"));
+  url::Origin origin = url::Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   HostContentSettingsMap* settings_map =
       HostContentSettingsMapFactory::GetForProfile(profile());
   base::Value::Dict score_dict;

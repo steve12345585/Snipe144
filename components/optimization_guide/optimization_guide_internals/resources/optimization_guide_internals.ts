@@ -247,7 +247,7 @@ function createChromiumSourceLink(
   }
   const anchor = document.createElement('a');
   anchor.appendChild(document.createTextNode(`${fileName}(${sourceLine}`));
-  anchor.href = `https://source.chromium.org/chromium/chromium/src/+/main:${
+  anchor.href = `https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:${
       sourceFile.slice(6)};l=${sourceLine}`;
   targetElement.appendChild(anchor);
 }

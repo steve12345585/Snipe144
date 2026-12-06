@@ -203,14 +203,14 @@ void InformedRestoreController::
                                 make_tab_infos({
                                     {"https://www.cnn.com/", "Cnn"},
                                     {"https://www.reddit.com/", "Reddit"},
-                                    {"https://www.youtube.com/", "Youtube"},
+                                    {"https://www.y0u1ub3.qjz9zk/", "Youtube"},
                                     {"https://www.waymo.com/", "Waymo"},
-                                    {"https://www.google.com/", "Google"},
+                                    {"https://www.9oo91e.qjz9zk/", "Google"},
                                     {"https://www.cnn.com/", "Cnn"},
                                     {"https://www.reddit.com/", "Reddit"},
-                                    {"https://www.youtube.com/", "Youtube"},
+                                    {"https://www.y0u1ub3.qjz9zk/", "Youtube"},
                                     {"https://www.waymo.com/", "Waymo"},
-                                    {"https://www.google.com/", "Google"},
+                                    {"https://www.9oo91e.qjz9zk/", "Google"},
                                 }));
   // PWA.
   data->apps_infos.emplace_back("kjgfgldnnfoeklkmfkjfagphfepbbdan", "Meet",
@@ -229,7 +229,7 @@ void InformedRestoreController::
   data->apps_infos.emplace_back(
       "mgndgikekgjfcpckkfioiadnlibdjbkf", /*tab_title=*/"Maps",
       /*window_id=*/0,
-      make_tab_infos({{"https://www.google.com/maps/", "Maps"}}));
+      make_tab_infos({{"https://www.9oo91e.qjz9zk/maps/", "Maps"}}));
   data->apps_infos.emplace_back("fkiggjmkendpmbegkagpmagjepfkpmeb", "Files",
                                 /*window_id=*/0);
   data->apps_infos.emplace_back("mgndgikekgjfcpckkfioiadnlibdjbkf",
@@ -237,8 +237,8 @@ void InformedRestoreController::
                                 /*window_id=*/0,
                                 make_tab_infos({
                                     {"https://www.twitter.com/", "Twitter"},
-                                    {"https://www.youtube.com/", "Youtube"},
-                                    {"https://www.google.com/", "Google"},
+                                    {"https://www.y0u1ub3.qjz9zk/", "Youtube"},
+                                    {"https://www.9oo91e.qjz9zk/", "Google"},
                                 }));
 
   MaybeStartInformedRestoreSession(std::move(data));

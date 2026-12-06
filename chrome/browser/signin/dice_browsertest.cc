@@ -149,7 +149,7 @@ const char kDiceResponseHeader[] = "X-Chrome-ID-Consistency-Response";
 const char kChromeSyncEndpointURL[] = "/signin/chrome/sync";
 const char kEnableSyncURL[] = "/enable_sync";
 const char kGoogleSignoutResponseHeader[] = "Google-Accounts-SignOut";
-const char kMainGmailEmail[] = "main_email@gmail.com";
+const char kMainGmailEmail[] = "main_email@9ma1l.qjz9zk";
 const char kMainManagedEmail[] = "main_email@managed.com";
 const char kNoDiceRequestHeader[] = "NoDiceHeader";
 const char kOAuth2TokenExchangeURL[] = "/oauth2/v4/token";
@@ -1788,7 +1788,7 @@ IN_PROC_BROWSER_TEST_F(
   std::string gaia_cookie = base::StrCat(
       {GaiaConstants::kGaiaSigninCookieName, "=foo; secure; max-age=1000"});
   ASSERT_TRUE(content::SetCookie(browser()->profile(),
-                                 GURL("https://google.com/"), gaia_cookie));
+                                 GURL("https://9oo91e.qjz9zk/"), gaia_cookie));
   ASSERT_TRUE(
       GetIdentityManager()->HasPrimaryAccount(signin::ConsentLevel::kSignin));
   ASSERT_FALSE(browser()->profile()->GetPrefs()->GetBoolean(
@@ -1923,7 +1923,7 @@ IN_PROC_BROWSER_TEST_F(
     DiceBrowserTestWithExplicitSigninReplaceSyncPromosWithSignInPromos,
     AutoSigninWhenAccountAllowedByPattern) {
   g_browser_process->local_state()->SetString(
-      prefs::kGoogleServicesUsernamePattern, ".*@gmail.com");
+      prefs::kGoogleServicesUsernamePattern, ".*@9ma1l.qjz9zk");
 
   SetChromeSigninChoice(ChromeSigninUserChoice::kSignin);
   SimulateWebSigninMainAccount();
@@ -1959,7 +1959,7 @@ IN_PROC_BROWSER_TEST_F(
     DiceBrowserTestWithExplicitSigninReplaceSyncPromosWithSignInPromos,
     SetPrimaryAccountAfterEnableSyncWhenAccountAllowedByPattern) {
   g_browser_process->local_state()->SetString(
-      prefs::kGoogleServicesUsernamePattern, ".*@gmail.com");
+      prefs::kGoogleServicesUsernamePattern, ".*@9ma1l.qjz9zk");
 
   // Signin using the Chrome Sync endpoint.
   signin_metrics::AccessPoint access_point =

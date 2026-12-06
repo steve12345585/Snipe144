@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Startup histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -39,7 +39,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.AfterStartupTaskCount" units="units"
     expires_after="2025-10-26">
-  <owner>michaeln@chromium.org</owner>
+  <owner>michaeln@ch40m1um.qjz9zk</owner>
   <summary>
     The number of after-startup tasks that were queued prior to startup
     completion and deferred until that time.
@@ -48,7 +48,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.AfterStartupTaskDelayedUntilTime" units="ms"
     expires_after="2026-05-10">
-  <owner>michaeln@chromium.org</owner>
+  <owner>michaeln@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from the process creation until deferred after-startup tasks began
@@ -58,8 +58,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.BrowserProcessCreationReason"
     enum="ProcessCreationReason" expires_after="2026-04-26">
-  <owner>mthiesse@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>mthiesse@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     Records the first type of component created after process creation - most
     likely the reason the process was created - at the time the component is
@@ -73,8 +73,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.FirstPaintOccurredPreForeground"
     enum="Boolean" expires_after="2026-05-24">
-  <owner>blundell@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>blundell@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the first paint of StartupPaintPreview after a cold start
     occurred before UmaUtils.hasComeToForegroundWithNative() became true.
@@ -84,9 +84,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.FirstSafeBrowsingApiResponseTime2.Tabbed"
     units="ms" expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>nafisabedin@google.com</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time it took GmsCore SafeBrowsing API to respond to the first
@@ -123,8 +123,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Startup.Android.Cold.TimeToFirstContentfulPaint.{StartActivityType}"
     units="ms" expires_after="2026-04-05">
-  <owner>pasko@chromium.org</owner>
-  <owner>alexilin@chromium.org</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
+  <owner>alexilin@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Android: The time from the activity creation point to the first contentful
@@ -138,8 +138,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Startup.Android.Cold.TimeToFirstContentfulPaint3.{StartActivityType}"
     units="ms" expires_after="2026-04-05">
-  <owner>pasko@chromium.org</owner>
-  <owner>nafisabedin@google.com</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time from activity creation on a cold start to FirstContentfulPaint
@@ -178,8 +178,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.TimeToFirstFrame" units="ms"
     expires_after="2026-05-05">
-  <owner>nafisabedin@google.com</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time from activity creation to the moment the first frame is drawn for
@@ -197,8 +197,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Startup.Android.Cold.TimeToFirstNavigationCommit.{StartActivityType}"
     units="ms" expires_after="2026-04-05">
-  <owner>pasko@chromium.org</owner>
-  <owner>alexilin@chromium.org</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
+  <owner>alexilin@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Android: The time from the activity creation point to the moment the first
@@ -212,8 +212,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.TimeToFirstNavigationCommit2.Tabbed"
     units="ms" expires_after="2026-03-22">
-  <owner>pasko@chromium.org</owner>
-  <owner>agrieve@chromium.org</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
+  <owner>agrieve@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Same as Startup.Android.Cold.TimeToFirstNavigationCommit.Tabbed with two
@@ -239,9 +239,9 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: used for a guiding metric: TimeToFirstVisibleContent4 -->
 
-  <owner>pasko@chromium.org</owner>
-  <owner>agrieve@chromium.org</owner>
-  <owner>nafisabedin@google.com</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
+  <owner>agrieve@ch40m1um.qjz9zk</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time from activity creation on a cold start to the FirstNavigationCommit
@@ -273,9 +273,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.TimeToFirstVisibleContent2" units="ms"
     expires_after="2026-05-10">
-  <owner>yfriedman@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     This histogram (the v2) will soon stop being recorded. It is superceded by
@@ -295,11 +295,11 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>yfriedman@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
-  <owner>fredmello@chromium.org</owner>
-  <owner>nafisabedin@google.com</owner>
-  <owner>chrome-ds@google.com</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
+  <owner>fredmello@ch40m1um.qjz9zk</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>chrome-ds@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time from the first Chrome tabbed activity creation to the moment Chrome
@@ -358,8 +358,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.TimeToStartupFcpOrPaintPreview"
     units="ms" expires_after="2026-04-22">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>nafisabedin@google.com</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Android: The time from the activity creation point to the moment the content
@@ -378,7 +378,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.TimeToVisibleContent" units="ms"
     expires_after="2026-05-24">
-  <owner>ckitagawa@chromium.org</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Android: The time from the activity creation point to the moment the content
@@ -397,8 +397,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.{FirstDrawSurface}.TimeToFirstDraw"
     units="ms" expires_after="2026-05-24">
-  <owner>nafisabedin@google.com</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time from the start of the activity on a cold start until the first draw
@@ -423,8 +423,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Cold.{StartupType}.TimeSpentInBinder"
     units="ms" expires_after="2026-04-26">
-  <owner>nafisabedin@google.com</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Records the total time spent handling Binder calls on a cold start for a
@@ -444,8 +444,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.DurationSinceLastBackgroundTime" units="ms"
     expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Android: The elapsed time from the last time when Chrome goes to background
     till it becomes foreground again. The histogram is recorded when
@@ -455,9 +455,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Experimental.{name}.Tabbed.ColdStartTracker"
     units="ms" expires_after="2026-02-22">
-  <owner>pasko@chromium.org</owner>
-  <owner>mthiesse@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
+  <owner>mthiesse@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The time from activity creation on a cold start to the {name} happening in
@@ -501,8 +501,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.GURLEnsureMainDexInitialized" units="ms"
     expires_after="2026-05-03">
-  <owner>mthiesse@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>mthiesse@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Measures the amount of time startup has likely been delayed due to GURL
@@ -512,8 +512,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.IsLastBackgroundTimeLogged" enum="Boolean"
     expires_after="2026-05-24">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Android: Records whether the last time when Chrome went to background or
     closed was logged. The histogram is recorded when onResumeWithNative() is
@@ -523,8 +523,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.IsLastVisibleTimeLogged" enum="Boolean"
     expires_after="2026-05-17">
-  <owner>hanxi@chromium.org</owner>
-  <owner>xinyiji@chromium.org</owner>
+  <owner>hanxi@ch40m1um.qjz9zk</owner>
+  <owner>xinyiji@ch40m1um.qjz9zk</owner>
   <summary>
     Android: Records whether the last time when Chrome was showing in foreground
     was logged. The histogram is recorded when onResumeWithNative() is called.
@@ -533,8 +533,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.MainIconLaunchTotalWaitTime" units="ms"
     expires_after="2026-05-24">
-  <owner>nafisabedin@google.com</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     The total time a user waits for the Clank startup ablation study. The
     enabled arms of the study prescribes an amount of time to delay the launch
@@ -549,8 +549,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.MainIntentIsColdStart" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>nafisabedin@google.com</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether Chrome started cold or warm when the main Chrome launcher
     icon is used to start the app i.e. LaunchCauseType is MAIN_LAUNCHER_ICON or
@@ -569,8 +569,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.PrivacySandbox.AdsNoticeCCTAppIDCheck"
     enum="Boolean" expires_after="2026-03-01">
-  <owner>jacobstanley@google.com</owner>
-  <owner>koilos@google.com</owner>
+  <owner>jacobstanley@9oo91e.qjz9zk</owner>
+  <owner>koilos@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the current AppID matches the required AppID from the
     PrivacySandboxAdsNoticeCCT feature parameter. Returns true if required AppID
@@ -581,8 +581,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Startup.Android.PrivacySandbox.DialogNotShownDueToTabLaunchedFromExternalApp"
     enum="Boolean" expires_after="2024-08-04">
-  <owner>tommasin@chromium.org</owner>
-  <owner>kartoffel-core-eng@google.com</owner>
+  <owner>tommasin@ch40m1um.qjz9zk</owner>
+  <owner>kartoffel-core-eng@9oo91e.qjz9zk</owner>
   <summary>
     Android: PrivacySandbox dialog not shown because Chrome Tab was launched
     from an external app.
@@ -591,8 +591,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.PrivacySandbox.ShouldShowAdsNoticeCCT"
     enum="Boolean" expires_after="2026-02-22">
-  <owner>jacobstanley@google.com</owner>
-  <owner>koilos@google.com</owner>
+  <owner>jacobstanley@9oo91e.qjz9zk</owner>
+  <owner>koilos@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the user using a CCT meets the requirements to view the
     Privacy Sandbox Ads Notice.
@@ -601,8 +601,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Android.Warm.MainIntentTimeToFirstDraw" units="ms"
     expires_after="2026-04-26">
-  <owner>nafisabedin@google.com</owner>
-  <owner>mthiesse@chromium.org</owner>
+  <owner>nafisabedin@9oo91e.qjz9zk</owner>
+  <owner>mthiesse@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Records the time duration from a warm, main intent launch until the first
@@ -612,7 +612,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.BringToForegroundReason"
     enum="BooleanBringToForegroundReason" expires_after="2026-05-24">
-  <owner>peter@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     Records the cause, each time Chrome is brought to the foreground. Currently
     only checks if a NotificationUIManager notification was shown in the last 5
@@ -622,7 +622,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.BrowserMainRunnerImplInitializeLongTime" units="ms"
     expires_after="2026-05-03">
-  <owner>robliao@chromium.org</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The amount of time that elapsed during BrowserMainRunnerImpl::Initialize.
@@ -631,8 +631,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.BrowserMessageLoopFirstIdle{StartupTemperature}"
     units="ms" expires_after="2026-04-26">
-  <owner>gab@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from application start to the first time MainMessageLoopRun() reaches
@@ -656,8 +656,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: breakdown metric for Startup.FirstWebContents.NonEmptyPaint2
      guardrail metrics -->
 
-  <owner>etienneb@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time between Startup.BrowserMessageLoopStartTime and
@@ -685,8 +685,8 @@ chromium-metrics-reviews@google.com.
      kColdStartHardFaultCountThreshold and WarmStartHardFaultCountThreshold in
      startup_metric_utils.cc for details -->
 
-  <owner>chrisha@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>chrisha@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The number of hard faults incurred in the browser process from startup to
     start of the main thread's message loop, not including first runs of the
@@ -698,8 +698,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: only metric to ensure that first run doesn't regress -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from application start to the start of the main thread's message loop.
@@ -718,8 +718,8 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: used to diagnose regressions to Startup.FirstWebContents.NonEmptyPaint3 -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from application start to the start of the main thread's message loop.
@@ -738,7 +738,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.BrowserWindow.FirstPaint{StartupTemperature}"
     units="ms" expires_after="2026-05-03">
-  <owner>gab@chromium.org</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
 <!-- expires-never: used to diagnose regressions to Startup.FirstWebContents.NonEmptyPaint3 -->
 
   <owner>mblsha@yandex-team.ru</owner>
@@ -772,8 +772,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: used to diagnose regressions to Startup.FirstWebContents.NonEmptyPaint3 -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from application start to the time the browser window initially becomes
@@ -789,8 +789,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.ColdStartFromMain" units="ms"
     expires_after="2026-04-05">
-  <owner>justincohen@chromium.org</owner>
-  <owner>olivierrobin@chromium.org</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The duration of all initializations from the call to main to UI ready to
@@ -818,8 +818,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.ConsecutiveDidFinishLaunchingWithoutLaunch"
     units="count" expires_after="2025-09-18">
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>justincohen@chromium.org</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
   <summary>
     [IOS] The number of time [UIApplicationDelegate
     application:didFinishLaynching] was called but no scene was activated.
@@ -829,8 +829,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.ConsecutiveLoadsWithoutLaunch" units="count"
     expires_after="2025-08-03">
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>justincohen@chromium.org</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
   <summary>
     [IOS] The number of time +load was called but no scene was activated.
     Recorded when first scene is becomes active.
@@ -840,8 +840,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Startup.CreateFirstProfile" units="ms" expires_after="never">
 <!-- expires-never: used to diagnose regressions to Startup.FirstWebContents.NonEmptyPaint3 -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     How long it takes to load the original profile synchronously on the UI
@@ -851,8 +851,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.CreateProcessLauncher2.{Status}" units="ms"
     expires_after="2025-02-05">
-  <owner>ganesh@chromium.org</owner>
-  <owner>grt@chromium.org</owner>
+  <owner>ganesh@ch40m1um.qjz9zk</owner>
+  <owner>grt@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time it took for the creation attempt of the ProcessLauncher COM
     class when {Status}. The `AtStartup` variants record the creation attempt
@@ -872,8 +872,8 @@ chromium-metrics-reviews@google.com.
     enum="StartupProfilingFinishReason" expires_after="never">
 <!-- expires-never: used to understand user behavior shifts when Startup.FirstWebContents.NonEmptyPaint3 regresses -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <summary>
     [Desktop] The reason for which startup profiling was deemed complete. Logged
     once per session on startup.
@@ -892,8 +892,8 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: used to diagnose regressions to Startup.FirstWebContents.NonEmptyPaint3 -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     [Desktop] Measure the elapsed time from application start to the moment when
@@ -926,8 +926,8 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: used to diagnose regressions to Startup.FirstWebContents.NonEmptyPaint3 -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     [Desktop] Measure the elapsed time from application start to the beginning
@@ -958,10 +958,10 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>etiennep@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
-  <owner>chrome-ds@google.com</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
+  <owner>chrome-ds@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     [Desktop] Measure the elapsed time from the application start to the first
@@ -988,7 +988,7 @@ chromium-metrics-reviews@google.com.
     metric is not recorded.
 
     Do not modify this metric in any way without contacting
-    chrome-ds@google.com.
+    chrome-ds@9oo91e.qjz9zk.
 
     {StartupTemperature}
   </summary>
@@ -996,8 +996,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.GPU.LoadTime.ApplicationStartToGpuInitialized"
     units="ms" expires_after="2026-04-05">
-  <owner>spvm@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from when the application started to when the GPU finishes its
@@ -1020,8 +1020,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.GPU.LoadTime.ChromeMainToGpuInitialized" units="ms"
     expires_after="2026-04-05">
-  <owner>spvm@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from when ChromeMain was entered in the GPU process to when the GPU
@@ -1035,8 +1035,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.GPU.LoadTime.ProcessCreationToGpuInitialized"
     units="ms" expires_after="2026-04-26">
-  <owner>spvm@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from when the GPU process was created according to the OS, to when the
@@ -1052,9 +1052,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.IncognitoForcedStart" enum="IncognitoForcedStart"
     expires_after="M140">
-  <owner>arabm@google.com</owner>
-  <owner>dullweber@chromium.org</owner>
-  <owner>chrome-incognito@google.com</owner>
+  <owner>arabm@9oo91e.qjz9zk</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>chrome-incognito@9oo91e.qjz9zk</owner>
   <summary>
     Records whether Incognito switch was present in commmand line switches and
     if Incognito mode was enforced or denied. This is recorded during browser
@@ -1064,8 +1064,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.IOSColdStartType" enum="IOSColdStartType"
     expires_after="2026-04-01">
-  <owner>jlebel@chromium.org</owner>
-  <owner>chrome-signin-team@chromium.org</owner>
+  <owner>jlebel@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@ch40m1um.qjz9zk</owner>
   <summary>
     Records session type for a cold start. It is recorded at cold start.
     Histogram only for iOS.
@@ -1077,9 +1077,9 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: used to diagnose regressions to Startup.FirstWebContents.NonEmptyPaint3 -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>etiennep@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from the application start to the C++ ChromeMain() function being
@@ -1097,9 +1097,9 @@ chromium-metrics-reviews@google.com.
     units="ms" expires_after="never">
 <!-- expires-never: used to diagnose regressions to Startup.FirstWebContents.NonEmptyPaint3 -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>etiennep@chromium.org</owner>
-  <owner>gab@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>gab@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from the process creation to application start, i.e. time recorded as
@@ -1114,8 +1114,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.LoadTime.RecordedProcessCreation" enum="Boolean"
     expires_after="2024-12-30">
-  <owner>spvm@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     Whether Process::Current().CreationTime() was able to acquire the process
     startup time. Recorded once per process startup, as early as possible.
@@ -1124,8 +1124,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.MobileSessionStartAction"
     enum="MobileSessionStartAction" expires_after="2026-05-24">
-  <owner>thegreenfrog@chromium.org</owner>
-  <owner>olivierrobin@chromium.org</owner>
+  <owner>thegreenfrog@ch40m1um.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
   <summary>
     The action requested on the application startup when called from another app
     or the OS.
@@ -1134,15 +1134,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.MobileSessionStartFromApps"
     enum="MobileSessionCallerApp" expires_after="2026-05-24">
-  <owner>thegreenfrog@chromium.org</owner>
-  <owner>olivierrobin@chromium.org</owner>
+  <owner>thegreenfrog@ch40m1um.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
   <summary>The calling application (if any).</summary>
 </histogram>
 
 <histogram name="Startup.PrefetchOverrideErrorCode" enum="WinGetLastError"
     expires_after="2025-03-30">
-  <owner>spvm@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <summary>
     Error code returned by ::SetProcessInformation() when overriding the
     prefetch parameter for subsequent browser launches. On success,
@@ -1156,7 +1156,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.PreMainMessageLoopRunImplLongTime" units="ms"
     expires_after="2025-09-14">
-  <owner>rkaplow@chromium.org</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The amount of time that elapsed during
@@ -1167,8 +1167,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Startup.Renderer.LoadTime.ApplicationStartToRendererStartRunLoop"
     units="ms" expires_after="2026-05-24">
-  <owner>spvm@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from application start to renderer run loop start.
@@ -1185,8 +1185,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.Renderer.LoadTime.ChromeMainToRendererStartRunLoop"
     units="ms" expires_after="2026-05-24">
-  <owner>spvm@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from when ChromeMain in the renderer process was entered to when the
@@ -1201,8 +1201,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Startup.Renderer.LoadTime.ProcessCreationToRendererStartRunLoop"
     units="ms" expires_after="2026-05-24">
-  <owner>spvm@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time from when the renderer process was created (CreateProcess call) to when
@@ -1216,8 +1216,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.ShowDefaultPromoFromApps"
     enum="MobileSessionCallerApp" expires_after="2023-05-23">
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-pandamonium@google.com</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-pandamonium@9oo91e.qjz9zk</owner>
   <summary>
     The external application requesting showing the default browser settings.
     Logged when the command is received from the external application. Histogram
@@ -1227,9 +1227,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.StartupBrowserCreator.LaunchBrowser" units="ms"
     expires_after="2026-04-05">
-  <owner>hidehiko@chromium.org</owner>
-  <owner>junis@google.com</owner>
-  <owner>cros-sw-perf+metrics@google.com</owner>
+  <owner>hidehiko@ch40m1um.qjz9zk</owner>
+  <owner>junis@9oo91e.qjz9zk</owner>
+  <owner>cros-sw-perf+metrics@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The amount of time that elapsed during
@@ -1239,8 +1239,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.StartupTabs.IsWelcomePageSkipped"
     enum="BooleanSkipped" expires_after="2026-05-20">
-  <owner>dgn@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>dgn@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether a chrome://welcome page requested from startup tabs has been
     skipped. Logged on first runs where that page is included in the startup
@@ -1256,8 +1256,8 @@ chromium-metrics-reviews@google.com.
      Shouldn't truly expire but kColdStartHardFaultCountThreshold should be
      surveyed yearly. -->
 
-  <owner>chrisha@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>chrisha@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     Indicates whether or not the given startup was warm, cold or unable to be
     determined. This is based off observing the number of hard faults that occur
@@ -1268,8 +1268,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.TimeFromMainToDidFinishLaunchingCall" units="ms"
     expires_after="2026-04-05">
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>justincohen@chromium.org</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     [IOS] The duration between the call to main and the call to
@@ -1280,8 +1280,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.TimeFromMainToSceneConnection" units="ms"
     expires_after="2026-04-05">
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>justincohen@chromium.org</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     [IOS] The duration between the call to main and the call to the first scene
@@ -1291,9 +1291,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Startup.{Process}.LoadTime.PreReadFile" units="ms"
     expires_after="2026-05-24">
-  <owner>spvm@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
-  <owner>etienneb@chromium.org</owner>
+  <owner>spvm@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     Time that it took to call base::PreReadFile() during main DLL

@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include "python/message.h"
 
@@ -1195,7 +1195,7 @@ static PyObject* PyUpb_Message_CheckCalledFromGeneratedFile(
       "use pure-Python parsing and will be much slower).\n"
       "\n"
       "More information: "
-      "https://developers.google.com/protocol-buffers/docs/news/"
+      "https://developers.9oo91e.qjz9zk/protocol-buffers/docs/news/"
       "2022-05-06#python-updates");
   return NULL;
 }

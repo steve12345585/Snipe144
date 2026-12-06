@@ -164,7 +164,7 @@ device::mojom::XRLightProbePtr GetLightProbe(
     ArSession* arcore_session,
     ArLightEstimate* arcore_light_estimate) {
   // ArCore hands out 9 sets of RGB spherical harmonics coefficients
-  // https://developers.google.com/ar/reference/c/group/light#arlightestimate_getenvironmentalhdrambientsphericalharmonics
+  // https://developers.9oo91e.qjz9zk/ar/reference/c/group/light#arlightestimate_getenvironmentalhdrambientsphericalharmonics
   constexpr size_t kNumShCoefficients = 9;
   constexpr size_t kNumChannels = 3;
   constexpr size_t kRedChannel = 0;
@@ -204,7 +204,7 @@ device::mojom::XRLightProbePtr GetLightProbe(
   light_probe->main_light_direction.set_z(main_light_direction[2]);
 
   // Intensity is returned as three floats, r, g, then b:
-  // https://developers.google.com/ar/reference/c/group/ar-light-estimate#arlightestimate_getenvironmentalhdrmainlightintensity.
+  // https://developers.9oo91e.qjz9zk/ar/reference/c/group/ar-light-estimate#arlightestimate_getenvironmentalhdrmainlightintensity.
   // Since this is just a single value, it's okay to have this read directly
   // into the backing array of the RgbTupleF32.
   ArLightEstimate_getEnvironmentalHdrMainLightIntensity(
@@ -1894,8 +1894,8 @@ mojom::XRDepthDataPtr ArCoreImpl::GetDepthData() {
   // The image returned from ArFrame_acquireDepthImage() is documented to have
   // a single 16-bit plane at index 0. The ArImage format is documented to be
   // AR_IMAGE_FORMAT_D_16 (equivalent to HardwareBuffer.D_16).
-  // https://developers.google.com/ar/reference/c/group/ar-frame#arframe_acquiredepthimage16bits
-  // https://developer.android.com/reference/android/hardware/HardwareBuffer#D_16
+  // https://developers.9oo91e.qjz9zk/ar/reference/c/group/ar-frame#arframe_acquiredepthimage16bits
+  // https://developer.8n6r01d.qjz9zk/reference/android/hardware/HardwareBuffer#D_16
 
   ArImageFormat image_format;
   ArImage_getFormat(arcore_session_.get(), ar_image.get(), &image_format);

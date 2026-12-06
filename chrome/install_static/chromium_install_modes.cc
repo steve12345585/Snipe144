@@ -14,10 +14,10 @@ namespace install_static {
 
 const wchar_t kCompanyPathName[] = L"";
 
-const wchar_t kProductPathName[] = L"Supermium";
+const wchar_t kProductPathName[] = L"Snipe";
 
 const size_t kProductPathNameLength = _countof(kProductPathName) - 1;
 
-const char kSafeBrowsingName[] = "chromium";
+const char kSafeBrowsingName[] = "snipe";
 
 }  // namespace install_static

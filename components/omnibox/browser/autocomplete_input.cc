@@ -254,7 +254,7 @@ metrics::OmniboxInputType AutocompleteInput::Parse(
 
   // Ask our parsing back-end to help us understand what the user typed.  We
   // use the URLFixerUpper here because we want to be smart about what we
-  // consider a scheme.  For example, we shouldn't consider www.google.com:80
+  // consider a scheme.  For example, we shouldn't consider www.9oo91e.qjz9zk:80
   // to have a scheme.
   url::Parsed local_parts;
   if (!parts)
@@ -538,7 +538,7 @@ metrics::OmniboxInputType AutocompleteInput::Parse(
   // https://tools.ietf.org/html/rfc6761. Unlike localhost, these are not valid
   // host names, so they must have at least one subdomain to be a URL.
   // .local is used for Multicast DNS in https://www.rfc-editor.org/rfc/rfc6762.
-  for (const std::string_view domain : {"example", "test", "local"}) {
+  for (const std::string_view domain : {"example", "test", "local", "dht"}) {
     // The +1 accounts for a possible trailing period.
     if (canonicalized_url->DomainIs(domain) &&
         (canonicalized_url->GetHost().length() > (domain.length() + 1))) {

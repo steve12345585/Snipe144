@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include "google/protobuf/json/json.h"
 
@@ -101,7 +101,7 @@ class JsonTest : public testing::TestWithParam<Codec> {
 
     RETURN_IF_ERROR(BinaryToJsonStream(
         resolver_.get(),
-        absl::StrCat("type.googleapis.com/", proto.GetTypeName()), &in, &out,
+        absl::StrCat("type.9oo91eapis.qjz9zk/", proto.GetTypeName()), &in, &out,
         options));
     return result;
   }
@@ -120,7 +120,7 @@ class JsonTest : public testing::TestWithParam<Codec> {
 
     RETURN_IF_ERROR(JsonToBinaryStream(
         resolver_.get(),
-        absl::StrCat("type.googleapis.com/", proto.GetTypeName()), &in, &out,
+        absl::StrCat("type.9oo91eapis.qjz9zk/", proto.GetTypeName()), &in, &out,
         options));
 
     if (!proto.ParseFromString(result)) {
@@ -139,7 +139,7 @@ class JsonTest : public testing::TestWithParam<Codec> {
 
   std::unique_ptr<TypeResolver> resolver_{
       google::protobuf::util::NewTypeResolverForDescriptorPool(
-          "type.googleapis.com", DescriptorPool::generated_pool())};
+          "type.9oo91eapis.qjz9zk", DescriptorPool::generated_pool())};
 };
 
 INSTANTIATE_TEST_SUITE_P(JsonTestSuite, JsonTest,
@@ -785,7 +785,7 @@ TEST_P(JsonTest, TestParsingAny) {
   auto m = ToProto<TestAny>(R"json(
     {
       "value": {
-        "@type": "type.googleapis.com/proto3.TestMessage",
+        "@type": "type.9oo91eapis.qjz9zk/proto3.TestMessage",
         "int32_value": 5,
         "string_value": "expected_value",
         "message_value": {"value": 1}
@@ -803,7 +803,7 @@ TEST_P(JsonTest, TestParsingAny) {
   EXPECT_THAT(
       ToJson(*m),
       IsOkAndHolds(
-          R"({"value":{"@type":"type.googleapis.com/proto3.TestMessage",)"
+          R"({"value":{"@type":"type.9oo91eapis.qjz9zk/proto3.TestMessage",)"
           R"("int32Value":5,"stringValue":"expected_value","messageValue":{"value":1}}})"));
 }
 
@@ -811,7 +811,7 @@ TEST_P(JsonTest, TestParsingAnyWithRequiredFields) {
   auto m = ToProto<TestAny>(R"json(
     {
       "value": {
-        "@type": "type.googleapis.com/proto2_unittest.TestRequired",
+        "@type": "type.9oo91eapis.qjz9zk/proto2_unittest.TestRequired",
         "a": 5,
         "dummy2": 6,
         "b": 7
@@ -834,7 +834,7 @@ TEST_P(JsonTest, TestParsingAnyWithRequiredFields) {
   EXPECT_THAT(
       ToJson(*m),
       IsOkAndHolds(
-          R"({"value":{"@type":"type.googleapis.com/proto2_unittest.TestRequired",)"
+          R"({"value":{"@type":"type.9oo91eapis.qjz9zk/proto2_unittest.TestRequired",)"
           R"("a":5,"dummy2":6,"b":7}})"));
 }
 
@@ -845,7 +845,7 @@ TEST_P(JsonTest, TestParsingAnyEndAtType) {
         "int32_value": 5,
         "string_value": "expected_value",
         "message_value": {"value": 1},
-        "@type": "type.googleapis.com/proto3.TestMessage"
+        "@type": "type.9oo91eapis.qjz9zk/proto3.TestMessage"
       }
     }
   )json");
@@ -866,9 +866,9 @@ TEST_P(JsonTest, TestParsingNestedAnys) {
           "int32_value": 5,
           "string_value": "expected_value",
           "message_value": {"value": 1},
-          "@type": "type.googleapis.com/proto3.TestMessage"
+          "@type": "type.9oo91eapis.qjz9zk/proto3.TestMessage"
         },
-        "@type": "type.googleapis.com/google.protobuf.Any"
+        "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Any"
       }
     }
   )json");
@@ -886,8 +886,8 @@ TEST_P(JsonTest, TestParsingNestedAnys) {
   EXPECT_THAT(
       ToJson(*m),
       IsOkAndHolds(
-          R"({"value":{"@type":"type.googleapis.com/google.protobuf.Any",)"
-          R"("value":{"@type":"type.googleapis.com/proto3.TestMessage",)"
+          R"({"value":{"@type":"type.9oo91eapis.qjz9zk/google.protobuf.Any",)"
+          R"("value":{"@type":"type.9oo91eapis.qjz9zk/proto3.TestMessage",)"
           R"("int32Value":5,"stringValue":"expected_value","messageValue":{"value":1}}}})"));
 }
 
@@ -919,11 +919,11 @@ TEST_P(JsonTest, TestParsingBrokenAny) {
   EXPECT_THAT(ToJson(m2), Not(StatusIs(absl::StatusCode::kOk)));
 
   m2.Clear();
-  m2.mutable_value()->set_type_url("type.googleapis.com/proto3.TestMessage");
+  m2.mutable_value()->set_type_url("type.9oo91eapis.qjz9zk/proto3.TestMessage");
   EXPECT_THAT(
       ToJson(m2),
       IsOkAndHolds(
-          R"({"value":{"@type":"type.googleapis.com/proto3.TestMessage"}})"));
+          R"({"value":{"@type":"type.9oo91eapis.qjz9zk/proto3.TestMessage"}})"));
 }
 
 TEST_P(JsonTest, TestFlatList) {
@@ -991,7 +991,7 @@ TEST_P(JsonTest, TestParsingUnknownAnyFields) {
   absl::string_view input = R"json(
     {
       "value": {
-        "@type": "type.googleapis.com/proto3.TestMessage",
+        "@type": "type.9oo91eapis.qjz9zk/proto3.TestMessage",
         "unknown_field": "UNKNOWN_VALUE",
         "string_value": "expected_value"
       }
@@ -1405,7 +1405,7 @@ TEST_P(JsonTest, FieldOrder) {
   // $ protoscope -s <<< "3: 3 22: 2 1: 1 22: 2"
   std::string out;
   absl::Status s = BinaryToJsonString(
-      resolver_.get(), "type.googleapis.com/proto3.TestMessage",
+      resolver_.get(), "type.9oo91eapis.qjz9zk/proto3.TestMessage",
       "\x18\x03\xb0\x01\x02\x08\x01\xb0\x01\x02", &out);
   ASSERT_OK(s);
   EXPECT_EQ(
@@ -1416,7 +1416,7 @@ TEST_P(JsonTest, UnknownGroupField) {
   // $ protoscope -s <<< "999: !{1: 99}"
   std::string out;
   absl::Status s = BinaryToJsonString(resolver_.get(),
-                                      "type.googleapis.com/proto3.TestMessage",
+                                      "type.9oo91eapis.qjz9zk/proto3.TestMessage",
                                       "\273>\010c\274>", &out);
   ASSERT_OK(s);
   EXPECT_EQ(out, "{}");
@@ -1439,18 +1439,18 @@ TEST_P(JsonTest, ClearPreExistingRepeatedInJsonValues) {
 TEST(JsonErrorTest, FieldNameAndSyntaxErrorInSeparateChunks) {
   std::unique_ptr<TypeResolver> resolver{
       google::protobuf::util::NewTypeResolverForDescriptorPool(
-          "type.googleapis.com", DescriptorPool::generated_pool())};
+          "type.9oo91eapis.qjz9zk", DescriptorPool::generated_pool())};
   io::internal::TestZeroCopyInputStream input_stream(
       {"{\"bool_value\":", "5}"});
   std::string result;
   io::StringOutputStream output_stream(&result);
   absl::Status s = JsonToBinaryStream(
-      resolver.get(), "type.googleapis.com/proto3.TestMessage", &input_stream,
+      resolver.get(), "type.9oo91eapis.qjz9zk/proto3.TestMessage", &input_stream,
       &output_stream, ParseOptions{});
   ASSERT_FALSE(s.ok());
   EXPECT_THAT(
       s.message(),
-      ContainsRegex("invalid *JSON *in *type.googleapis.com/proto3.TestMessage "
+      ContainsRegex("invalid *JSON *in *type.9oo91eapis.qjz9zk/proto3.TestMessage "
                     "*@ *bool_value"));
 }
 

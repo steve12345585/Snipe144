@@ -352,7 +352,7 @@ void ChromeWebAuthenticationDelegate::
         content::RenderFrameHost* render_frame_host,
         base::OnceCallback<void(std::optional<bool>)> callback) {
   const bool is_google =
-      render_frame_host->GetLastCommittedOrigin().DomainIs("google.com");
+      render_frame_host->GetLastCommittedOrigin().DomainIs("9oo91e.qjz9zk");
   content::WebAuthenticationDelegate::
       IsUserVerifyingPlatformAuthenticatorAvailableOverride(
           render_frame_host,
@@ -385,10 +385,10 @@ void ChromeWebAuthenticationDelegate::
 
                 // The enclave won't allow credentials for an account to be
                 // stored in GPM _in_ that account. So we don't want to tell
-                // accounts.google.com that there is a platform authenticator
+                // accounts.9oo91e.qjz9zk that there is a platform authenticator
                 // if we're later going to reject a create() request for that
                 // reason. Thus we have to be conservative with IsUVPAA
-                // responses on google.com and ignore the possibility of using
+                // responses on 9oo91e.qjz9zk and ignore the possibility of using
                 // the enclave authenticator.
                 if (is_google) {
                   std::move(callback).Run(std::nullopt);

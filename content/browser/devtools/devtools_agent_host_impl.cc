@@ -90,7 +90,7 @@ int AdoptHandle(const std::string& serialized_pipe, int flags) {
   // We use the fact that inherited handles in the child process have the same
   // value and access rights as in the parent process.
   // See:
-  // https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessa
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessa
   uint32_t handle_as_uint32;
   if (!base::StringToUint(serialized_pipe, &handle_as_uint32)) {
     return -1;

@@ -111,7 +111,7 @@ class IsGuestModeEnabledTest : public testing::TestWithParam<bool> {
         "Profile %zu",
         profile_manager_.profile_manager()->GetNumberOfProfiles());
     const std::string email = base::StringPrintf(
-        "account%zu@gmail.com",
+        "account%zu@9ma1l.qjz9zk",
         profile_manager_.profile_manager()->GetNumberOfProfiles());
 
     Profile* profile = profile_manager_.CreateTestingProfile(

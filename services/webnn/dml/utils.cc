@@ -108,7 +108,7 @@ uint64_t CalculateDMLBufferTensorSize(
 
   // Calculate the total size of the tensor in bytes. It should be rounded up to
   // the nearest 4 bytes according to the alignment requirement:
-  // https://learn.microsoft.com/en-us/windows/ai/directml/dml-helper-functions#dmlcalcbuffertensorsize
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-helper-functions#dmlcalcbuffertensorsize
   uint64_t buffer_tensor_size = base::bits::AlignUp<uint64_t>(
       checked_buffer_length_in_bytes.ValueOrDie<uint64_t>(), 4);
 
@@ -142,7 +142,7 @@ DML_FEATURE_LEVEL GetMaxSupportedDMLFeatureLevel(IDMLDevice1* dml_device) {
   // DML_FEATURE_FEATURE_LEVELS was introduced in DirectML version 1.1
   // and is not supported by DirectML version 1.0 which uses
   // DML_FEATURE_LEVEL_1_0.
-  // https://learn.microsoft.com/en-us/windows/ai/directml/dml-feature-level-history
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-feature-level-history
   DML_FEATURE_DATA_FEATURE_LEVELS feature_levels_supported = {};
   if (FAILED(dml_device->CheckFeatureSupport(
           DML_FEATURE_FEATURE_LEVELS, sizeof(feature_levels_query),
@@ -340,7 +340,7 @@ HRESULT CreateCustomUploadBuffer(
                name_for_debugging);
   // Create the equivalent custom heap properties regarding to upload heap,
   // based on the adapter's architectural properties.
-  // https://learn.microsoft.com/en-us/previous-versions/dn788678(v=vs.85)
+  // https://learn.m1cr050ft.qjz9zk/en-us/previous-versions/dn788678(v=vs.85)
   auto heap_properties =
       device->GetCustomHeapProperties(0, D3D12_HEAP_TYPE_UPLOAD);
   auto resource_desc =
@@ -365,7 +365,7 @@ HRESULT CreateCustomReadbackBuffer(
                name_for_debugging);
   // Create the equivalent custom heap properties regarding to readback heap,
   // based on the adapter's architectural properties.
-  // https://learn.microsoft.com/en-us/previous-versions/dn788678(v=vs.85)
+  // https://learn.m1cr050ft.qjz9zk/en-us/previous-versions/dn788678(v=vs.85)
   auto heap_properties =
       device->GetCustomHeapProperties(0, D3D12_HEAP_TYPE_READBACK);
   auto resource_desc =

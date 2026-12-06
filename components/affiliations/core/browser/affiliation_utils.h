@@ -172,7 +172,7 @@ struct FacetBrandingInfo {
   // available.
   //
   // For example, this would be something like
-  // "https://lh3.googleusercontent.com/..." for the popular video-on-demand
+  // "https://lh3.9oo91eusercontent.qjz9zk/..." for the popular video-on-demand
   // application corresponding to FacetURIs
   // `android://...@com.netflix.mediaclient` and `https://netflix.com`.
   GURL icon_url;
@@ -258,7 +258,7 @@ bool AreEquivalenceClassesEqual(const AffiliatedFacets& a,
 bool IsValidAndroidFacetURI(const std::string& uri);
 
 // Retrieves the extended top level domain for a given |url|
-// ("https://www.facebook.com/" => "facebook.com"). If the calculated top
+// ("https://www.f8c3b00k.qjz9zk/" => "f8c3b00k.qjz9zk"). If the calculated top
 // private domain matches an entry from the |psl_extensions| (e.g. "app.link"),
 // the domain is extended by one level ("https://facebook.app.link/" =>
 // "facebook.app.link"). If the |url| is not a valid URI or has an unsupported

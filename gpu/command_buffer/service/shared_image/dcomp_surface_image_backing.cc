@@ -183,7 +183,7 @@ std::unique_ptr<DCompSurfaceImageBacking> DCompSurfaceImageBacking::Create(
     gpu::SharedImageUsageSet usage,
     std::string debug_label) {
   // IDCompositionSurface only supports the following formats:
-  // https://learn.microsoft.com/en-us/windows/win32/api/dcomp/nf-dcomp-idcompositiondevice2-createsurface#remarks
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/dcomp/nf-dcomp-idcompositiondevice2-createsurface#remarks
   DCHECK(internal_format == DXGI_FORMAT_B8G8R8A8_UNORM ||
          internal_format == DXGI_FORMAT_R8G8B8A8_UNORM ||
          internal_format == DXGI_FORMAT_R16G16B16A16_FLOAT)

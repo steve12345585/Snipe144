@@ -327,7 +327,7 @@ class CONTENT_EXPORT IndexedDBContextImpl
   // open and close new file handles for all the files in the LevelDB data
   // directory before calculating usage, as this updates the file system
   // directory entry's metadata. See crbug.com/1489517 and
-  // https://devblogs.microsoft.com/oldnewthing/20111226-00/?p=8813
+  // https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20111226-00/?p=8813
   //
   // TODO(crbug.com/40285925): use an abstract model for quota instead of real
   // world bytes.

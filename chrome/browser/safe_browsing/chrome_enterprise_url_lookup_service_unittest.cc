@@ -53,7 +53,7 @@ namespace safe_browsing {
 
 namespace {
 constexpr char kRealTimeLookupUrl[] =
-    "https://enterprise-safebrowsing.googleapis.com/safebrowsing/clientreport/"
+    "https://enterprise-safebrowsing.9oo91eapis.qjz9zk/safebrowsing/clientreport/"
     "realtime";
 
 constexpr char kTestProfileEmail[] = "test@example.com";
@@ -554,7 +554,7 @@ TEST_F(ChromeEnterpriseRealTimeUrlLookupServiceTest,
 
 TEST_F(ChromeEnterpriseRealTimeUrlLookupServiceTest, CanCheckUrl_IPAddresses) {
   EXPECT_TRUE(
-      enterprise_rt_service()->CanCheckUrl(GURL("https://google.com/")));
+      enterprise_rt_service()->CanCheckUrl(GURL("https://9oo91e.qjz9zk/")));
   EXPECT_TRUE(enterprise_rt_service()->CanCheckUrl(GURL("http://192.168.1.1")));
   EXPECT_TRUE(enterprise_rt_service()->CanCheckUrl(GURL("http://172.16.2.2")));
   EXPECT_TRUE(enterprise_rt_service()->CanCheckUrl(GURL("http://127.0.0.1")));

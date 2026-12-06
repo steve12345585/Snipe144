@@ -39,7 +39,7 @@ namespace {
 // (mostly-alphabetical) order as the Windows accelerators in
 // ../../app/chrome_dll.rc.
 // Do not use Ctrl-Alt as a shortcut modifier, as it is used by i18n keyboards:
-// https://devblogs.microsoft.com/oldnewthing/20040329-00/?p=40003
+// https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20040329-00/?p=40003
 const AcceleratorMapping kAcceleratorMap[] = {
 // To add an accelerator to macOS that uses modifier keys, either:
 //   1) Update the main menu built in main_menu_builder.mm to include a new menu
@@ -322,7 +322,7 @@ std::vector<AcceleratorMapping> GetAcceleratorList() {
 #endif
     }
 
-    // See https://devblogs.microsoft.com/oldnewthing/20040329-00/?p=40003
+    // See https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20040329-00/?p=40003
     // Doing this check here and not at the bottom since kUIDebugAcceleratorMap
     // contains Ctrl+Alt keys but we don't enable those for the public.
 #if DCHECK_IS_ON() && BUILDFLAG(IS_WIN)

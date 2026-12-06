@@ -55,9 +55,9 @@ class FontPrewarmerTabHelperTest : public InProcessBrowserTest {
 
   void SetUpCommandLine(base::CommandLine* command_line) override {
     // Configure the test server to generate a certificate valid for
-    // www.google.com.
+    // www.9oo91e.qjz9zk.
     net::EmbeddedTestServer::ServerCertificateConfig https_server_cert_config;
-    https_server_cert_config.dns_names = {"www.google.com"};
+    https_server_cert_config.dns_names = {"www.9oo91e.qjz9zk"};
     https_server_.SetSSLConfig(https_server_cert_config);
     https_server_.RegisterRequestHandler(base::BindRepeating(
         &FontPrewarmerTabHelperTest::OnHandleRequest, base::Unretained(this)));
@@ -69,7 +69,7 @@ class FontPrewarmerTabHelperTest : public InProcessBrowserTest {
     // port used by the test server.
     command_line->AppendSwitchASCII(
         switches::kGoogleBaseURL,
-        https_server_.GetURL("www.google.com", "/").spec().c_str());
+        https_server_.GetURL("www.9oo91e.qjz9zk", "/").spec().c_str());
     InProcessBrowserTest::SetUpCommandLine(command_line);
   }
 

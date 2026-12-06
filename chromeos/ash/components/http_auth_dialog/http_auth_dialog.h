@@ -20,7 +20,7 @@ namespace ash {
 // plaintext username/password ACL. This is typically implemented by
 // web-browsers by showing a dialog to users part-way through a navigation with
 // username/password textfields.
-// https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/HTTP/Authentication
 //
 // There are some pieces of UI in ash-chrome unrelated to web-browsing that
 // expect fine grained control over the dialog that is shown. This class

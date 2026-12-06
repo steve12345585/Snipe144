@@ -79,7 +79,7 @@ class VersionHistoryClientTest : public ::testing::Test {
 // Tests that GetLastServedDate() returns the correct date when the server is
 // responsive.
 TEST_F(VersionHistoryClientTest, GetLastServedDateSimple) {
-  SetAPIResponse(GURL("https://versionhistory.googleapis.com/v1/chrome/"
+  SetAPIResponse(GURL("https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/"
                       "platforms/" CURRENT_PLATFORM
                       "/channels/stable/versions/131.0.6778.205/releases/"
                       "?order_by=endtime%20desc&page_size=1"),
@@ -115,7 +115,7 @@ TEST_F(VersionHistoryClientTest, GetLastServedDateSimple) {
 
 // Tests that GetLastServedDate() returns nullopt when the server returns a 404.
 TEST_F(VersionHistoryClientTest, GetLastServedDate404) {
-  SetAPIResponse(GURL("https://versionhistory.googleapis.com/v1/chrome/"
+  SetAPIResponse(GURL("https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/"
                       "platforms/" CURRENT_PLATFORM
                       "/channels/stable/versions/131.0.6778.205/releases/"
                       "?order_by=endtime%20desc&page_size=1"),
@@ -134,7 +134,7 @@ TEST_F(VersionHistoryClientTest, GetLastServedDate404) {
 // Tests that GetLastServedDate() returns nullopt when the server returns
 // invalid JSON.
 TEST_F(VersionHistoryClientTest, GetLastServedDateInvalidJSON) {
-  SetAPIResponse(GURL("https://versionhistory.googleapis.com/v1/chrome/"
+  SetAPIResponse(GURL("https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/"
                       "platforms/" CURRENT_PLATFORM
                       "/channels/stable/versions/131.0.6778.205/releases/"
                       "?order_by=endtime%20desc&page_size=1"),
@@ -153,7 +153,7 @@ TEST_F(VersionHistoryClientTest, GetLastServedDateInvalidJSON) {
 // Tests that GetLastServedDate() returns nullopt when the server returns a
 // response with a missing endTime.
 TEST_F(VersionHistoryClientTest, GetLastServedDateMissingEndTime) {
-  SetAPIResponse(GURL("https://versionhistory.googleapis.com/v1/chrome/"
+  SetAPIResponse(GURL("https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/"
                       "platforms/" CURRENT_PLATFORM
                       "/channels/stable/versions/131.0.6778.205/releases/"
                       "?order_by=endtime%20desc&page_size=1"),
@@ -185,7 +185,7 @@ TEST_F(VersionHistoryClientTest, GetLastServedDateMissingEndTime) {
 // Tests that GetLastServedDate() returns nullopt when the server returns a
 // response with an empty releases array.
 TEST_F(VersionHistoryClientTest, GetLastServedDateEmptyReleases) {
-  SetAPIResponse(GURL("https://versionhistory.googleapis.com/v1/chrome/"
+  SetAPIResponse(GURL("https://versionhistory.9oo91eapis.qjz9zk/v1/chrome/"
                       "platforms/" CURRENT_PLATFORM
                       "/channels/stable/versions/131.0.6778.205/releases/"
                       "?order_by=endtime%20desc&page_size=1"),

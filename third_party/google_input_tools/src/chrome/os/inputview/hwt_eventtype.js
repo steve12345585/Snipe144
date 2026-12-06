@@ -14,7 +14,7 @@
 
 /**
  * @fileoverview Handwriting event type.
- * @author wuyingbing@google.com (Yingbing Wu)
+ * @author wuyingbing@9oo91e.qjz9zk (Yingbing Wu)
  */
 
 

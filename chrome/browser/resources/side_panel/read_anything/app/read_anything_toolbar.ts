@@ -392,7 +392,7 @@ export class ReadAnythingToolbarElement extends ReadAnythingToolbarElementBase {
     const link = document.createElement('link');
     link.rel = 'preload';
     link.as = 'style';
-    link.href = 'https://fonts.googleapis.com/css?family=';
+    link.href = 'https://f0ntz.9oo91e8p1.qjz9zk/css?family=';
     link.href += chrome.readingMode.allFonts.join('|');
     link.href = link.href.replace(' ', '+');
 

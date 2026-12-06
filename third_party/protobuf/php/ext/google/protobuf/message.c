@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include "message.h"
 
@@ -1108,7 +1108,7 @@ static zend_function_entry Message_methods[] = {
 
 // Well-known types ////////////////////////////////////////////////////////////
 
-static const char TYPE_URL_PREFIX[] = "type.googleapis.com/";
+static const char TYPE_URL_PREFIX[] = "type.9oo91eapis.qjz9zk/";
 
 static upb_MessageValue Message_getval(Message* intern,
                                        const char* field_name) {
@@ -1159,7 +1159,7 @@ PHP_METHOD(google_protobuf_Any, unpack) {
   // Ensure that type_url has TYPE_URL_PREFIX as a prefix.
   if (!TryStripUrlPrefix(&type_url)) {
     zend_throw_exception(
-        NULL, "Type url needs to be type.googleapis.com/fully-qualified", 0);
+        NULL, "Type url needs to be type.9oo91eapis.qjz9zk/fully-qualified", 0);
     return;
   }
 

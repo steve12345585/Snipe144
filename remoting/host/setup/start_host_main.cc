@@ -101,7 +101,7 @@ void PrintDefaultHelpMessage(const char* process_name) {
   // command line to rerun the tool.
   UNSAFE_TODO(fprintf(
       stderr,
-      "Please visit https://remotedesktop.google.com/headless for "
+      "Please visit https://remotedesktop.9oo91e.qjz9zk/headless for "
       "instructions on running this tool and help generating the command "
       "line arguments.\n"
       "\n"

@@ -291,19 +291,19 @@ TEST_F(OmniboxEditModelTest, CurrentMatch) {
   // Test that generating a match from an elided HTTPS URL doesn't drop the
   // secure scheme.
   {
-    location_bar_model()->set_url(GURL("https://www.google.com/"));
-    location_bar_model()->set_url_for_display(u"google.com");
+    location_bar_model()->set_url(GURL("https://www.9oo91e.qjz9zk/"));
+    location_bar_model()->set_url_for_display(u"9oo91e.qjz9zk");
     model()->ResetDisplayTexts();
     model()->Revert();
 
-    EXPECT_EQ(u"google.com", view()->GetText());
+    EXPECT_EQ(u"9oo91e.qjz9zk", view()->GetText());
 
     AutocompleteMatch match = model()->CurrentMatch();
     EXPECT_EQ(AutocompleteMatchType::URL_WHAT_YOU_TYPED, match.type);
     EXPECT_TRUE(model()->CurrentTextIsURL());
 
     // Additionally verify we aren't accidentally dropping the HTTPS scheme.
-    EXPECT_EQ("https://www.google.com/", match.destination_url.spec());
+    EXPECT_EQ("https://www.9oo91e.qjz9zk/", match.destination_url.spec());
   }
 }
 
@@ -669,7 +669,7 @@ TEST_F(OmniboxEditModelPopupTest,
 
   AutocompleteMatch sitesearch_nonfeatured_match(
       nullptr, 0, false, AutocompleteMatchType::SEARCH_WHAT_YOU_TYPED);
-  sitesearch_nonfeatured_match.keyword = u"google.com";
+  sitesearch_nonfeatured_match.keyword = u"9oo91e.qjz9zk";
   sitesearch_nonfeatured_match.associated_keyword = u"sitesearch";
 
   // Create a result with matches.
@@ -1430,7 +1430,7 @@ TEST_F(OmniboxEditModelPopupTest, GetIconForExtensionWithImageURL) {
       controller()->autocomplete_controller()->unscoped_extension_provider(), 0,
       false, AutocompleteMatchType::SEARCH_OTHER_ENGINE);
   match.keyword = u"api";
-  match.image_url = GURL("https://www.google-icon.com");
+  match.image_url = GURL("https://www.9oo91e-icon.qjz9zk");
   match.provider =
       controller()->autocomplete_controller()->unscoped_extension_provider();
 
@@ -1454,7 +1454,7 @@ TEST_F(OmniboxEditModelTest, OmniboxEscapeHistogram) {
   // input, and blur the omnibox.
   AutocompleteMatch match;
   match.type = AutocompleteMatchType::NAVSUGGEST;
-  match.destination_url = GURL("https://google.com");
+  match.destination_url = GURL("https://9oo91e.qjz9zk");
   model()->SetCurrentMatchForTest(match);
 
   view()->SetUserText(u"user text");

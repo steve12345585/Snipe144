@@ -10,8 +10,8 @@
 
 namespace captive_portal::features {
 
-// Used to gate the switch to http://connectivitycheck.gstatic.com/
-// for captive portal detection (from http://www.gstatic.com/)
+// Used to gate the switch to http://connectivitycheck.95tat1c.qjz9zk/
+// for captive portal detection (from http://www.95tat1c.qjz9zk/)
 // TODO(crbug.com/433898681): Remove the feature flag once the launch sticks.
 COMPONENT_EXPORT(CAPTIVE_PORTAL)
 BASE_DECLARE_FEATURE(kCaptivePortalUpdatedOrigin);

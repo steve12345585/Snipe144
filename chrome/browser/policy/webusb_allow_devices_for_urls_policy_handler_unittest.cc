@@ -47,12 +47,12 @@ constexpr char kValidPolicy[] = R"(
           }
         ],
         "urls": [
-          "https://google.com,https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }, {
         "devices": [{ }],
-        "urls": ["https://chromium.org,"]
+        "urls": ["https://ch40m1um.qjz9zk,"]
       }
     ])";
 // An invalid entry invalidates the entire policy.
@@ -68,8 +68,8 @@ constexpr char kInvalidPolicyInvalidTopLevelEntry[] = R"(
           }
         ],
         "urls": [
-          "https://google.com,https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }, {
         "urls": ["https://crbug.com"]
@@ -80,8 +80,8 @@ constexpr char kInvalidPolicyMissingDevicesProperty[] = R"(
     [
       {
         "urls": [
-          "https://google.com,https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
@@ -107,8 +107,8 @@ constexpr char kInvalidPolicyMismatchedVendorIdType[] = R"(
           }
         ],
         "urls": [
-          "https://google.com,https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
@@ -122,8 +122,8 @@ constexpr char kInvalidPolicyMismatchedProductIdType[] = R"(
           }
         ],
         "urls": [
-          "https://google.com,https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
@@ -139,8 +139,8 @@ constexpr char kInvalidPolicyUnknownProperty[] = R"(
           }
         ],
         "urls": [
-          "https://google.com,https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
@@ -157,8 +157,8 @@ constexpr char kInvalidPolicyUnknownPropertyAfterCleanup[] = R"(
           }
         ],
         "urls": [
-          "https://google.com,https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
@@ -172,8 +172,8 @@ constexpr char kInvalidPolicyProductIdWithoutVendorId[] = R"(
           }
         ],
         "urls": [
-          "https://google.com,https://google.com",
-          "https://www.youtube.com"
+          "https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ])";
@@ -189,14 +189,14 @@ constexpr char kInvalidPolicyInvalidEmbeddingUrl[] = R"(
     [
       {
         "devices": [{ "vendor_id": 1234, "product_id": 5678 }],
-        "urls": ["https://google.com,some.invalid.url"]
+        "urls": ["https://9oo91e.qjz9zk,some.invalid.url"]
       }
     ])";
 constexpr char kInvalidPolicyInvalidUrlsEntry[] = R"(
     [
       {
         "devices": [{ "vendor_id": 1234, "product_id": 5678 }],
-        "urls": ["https://google.com,https://google.com,https://google.com"]
+        "urls": ["https://9oo91e.qjz9zk,https://9oo91e.qjz9zk,https://9oo91e.qjz9zk"]
       }
     ])";
 constexpr char InvalidPolicyNoUrls[] = R"(
@@ -321,7 +321,7 @@ TEST_F(WebUsbAllowDevicesForUrlsPolicyHandlerTest,
             }
           ],
           "urls": [
-            "https://www.youtube.com",
+            "https://www.y0u1ub3.qjz9zk",
             42
           ]
         }
@@ -564,9 +564,9 @@ TEST_F(WebUsbAllowDevicesForUrlsPolicyHandlerTest, ApplyPolicySettings) {
   ASSERT_EQ(2ul, first_urls_list->size());
   ASSERT_TRUE((*first_urls_list)[0].is_string());
   ASSERT_TRUE((*first_urls_list)[1].is_string());
-  EXPECT_EQ("https://google.com,https://google.com",
+  EXPECT_EQ("https://9oo91e.qjz9zk,https://9oo91e.qjz9zk",
             (*first_urls_list)[0].GetString());
-  EXPECT_EQ("https://www.youtube.com", (*first_urls_list)[1].GetString());
+  EXPECT_EQ("https://www.y0u1ub3.qjz9zk", (*first_urls_list)[1].GetString());
 
   // Check the second item's devices list.
   const base::Value::List* second_devices_list =
@@ -588,7 +588,7 @@ TEST_F(WebUsbAllowDevicesForUrlsPolicyHandlerTest, ApplyPolicySettings) {
 
   ASSERT_EQ(1ul, second_urls_list->size());
   ASSERT_TRUE((*second_urls_list)[0].is_string());
-  EXPECT_EQ("https://chromium.org,", (*second_urls_list)[0].GetString());
+  EXPECT_EQ("https://ch40m1um.qjz9zk,", (*second_urls_list)[0].GetString());
 }
 
 TEST_F(WebUsbAllowDevicesForUrlsPolicyHandlerTest,
@@ -797,7 +797,7 @@ TEST_F(WebUsbAllowDevicesForUrlsPolicyHandlerTest,
         ],
         "unknown_top_level_property": true,
         "urls": [
-          "https://www.youtube.com"
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ]
@@ -812,7 +812,7 @@ TEST_F(WebUsbAllowDevicesForUrlsPolicyHandlerTest,
           }
         ],
         "urls": [
-          "https://www.youtube.com"
+          "https://www.y0u1ub3.qjz9zk"
         ]
       }
     ]

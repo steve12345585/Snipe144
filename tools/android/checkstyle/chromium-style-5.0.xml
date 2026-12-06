@@ -2,7 +2,7 @@
 <!DOCTYPE module PUBLIC "-//Puppy Crawl//DTD Check Configuration 1.3//EN" "http://www.puppycrawl.com/dtds/configuration_1_3.dtd">
 
 <!--
-  See installation instructions: https://sites.google.com/a/chromium.org/dev/developers/checkstyle
+  See installation instructions: https://sites.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/dev/developers/checkstyle
 -->
 <module name="Checker">
   <property name="severity" value="warning"/>
@@ -114,7 +114,7 @@
     </module>
     <module name="NoFinalizer">
       <property name="severity" value="warning"/>
-      <message key="avoid.finalizer.method" value="Use of finalize() is banned. https://chromium.googlesource.com/chromium/src/+/main/styleguide/java/java.md#Finalizers" />
+      <message key="avoid.finalizer.method" value="Use of finalize() is banned. https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/styleguide/java/java.md#Finalizers" />
     </module>
     <module name="NeedBraces">
       <property name="severity" value="warning"/>
@@ -224,7 +224,7 @@
       <property name="id" value="InclusiveLanguageCheck"/>
       <property name="severity" value="warning"/>
       <property name="format" value="([dD]ummy)|([sS]anity)|([bB]lind)"/>
-      <property name="message" value="&#xA;&#xA;Please use inclusive language where possible.&#xA;&#xA;Instead of 'dummy', use a term such as placeholder or empty (e.g. PlaceholderImpl, not DummyImpl).&#xA;Instead of 'sanity', use a term such as 'confidence' (e.g. confidence check, not sanity check).&#xA;Instead of 'blind', use a term such as unaware (e.g. being unaware of, not being blind to. unconfirmed change, not blind change).&#xA;&#xA;For more info see: https://developers.google.com/style/word-list&#xA;"/>
+      <property name="message" value="&#xA;&#xA;Please use inclusive language where possible.&#xA;&#xA;Instead of 'dummy', use a term such as placeholder or empty (e.g. PlaceholderImpl, not DummyImpl).&#xA;Instead of 'sanity', use a term such as 'confidence' (e.g. confidence check, not sanity check).&#xA;Instead of 'blind', use a term such as unaware (e.g. being unaware of, not being blind to. unconfirmed change, not blind change).&#xA;&#xA;For more info see: https://developers.9oo91e.qjz9zk/style/word-list&#xA;"/>
     </module>
     <module name="RegexpSinglelineJava">
       <property name="id" value="SettingsFragmentCheck"/>
@@ -282,7 +282,7 @@
       <property name="severity" value="warning"/>
       <property name="format" value="\benum [A-Z].*\{"/>
       <property name="ignoreComments" value="true"/>
-      <property name="message" value="Use an @IntDef / @StringDef / @LongDef / custom class rather than an enum. See https://chromium.googlesource.com/chromium/src/+/main/styleguide/java/java.md#Enums" />
+      <property name="message" value="Use an @IntDef / @StringDef / @LongDef / custom class rather than an enum. See https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/styleguide/java/java.md#Enums" />
     </module>
     <module name="RegexpSinglelineJava">
       <property name="id" value="NoNonNull"/>

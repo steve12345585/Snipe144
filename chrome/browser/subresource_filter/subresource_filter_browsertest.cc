@@ -96,7 +96,7 @@ GURL GetURLWithFragment(const GURL& url, std::string_view fragment) {
 constexpr const char kBlinkDisallowChildFrameConsoleMessageFormat[] =
     "Chrome blocked resource %s on this site because this site tends to show "
     "ads that interrupt, distract, mislead, or prevent user control. Learn "
-    "more at https://www.chromestatus.com/feature/5738264052891648";
+    "more at https://www.ch40mestatus.qjz9zk/feature/5738264052891648";
 
 }  // namespace
 

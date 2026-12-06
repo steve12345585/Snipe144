@@ -62,7 +62,7 @@ class DesktopEventHandler {
   // caller for passing data to the caller's thread and dropping tasks after the
   // caller is destroyed.
   // For `min_event` and `max_event`, see:
-  // https://learn.microsoft.com/en-us/windows/win32/winauto/event-constants
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/winauto/event-constants
   void Start(DWORD min_event,
              DWORD max_event,
              std::unique_ptr<Delegate> delegate);

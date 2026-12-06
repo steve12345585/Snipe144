@@ -400,14 +400,14 @@ void CustomizeChromePageHandler::UpdateThemeEditable(bool is_theme_editable) {
 
 void CustomizeChromePageHandler::OpenChromeWebStore() {
   open_url_callback_.Run(
-      GURL("https://chromewebstore.google.com/category/themes"));
+      GURL("https://chromewebstore.9oo91e.qjz9zk/category/themes"));
   UMA_HISTOGRAM_ENUMERATION("NewTabPage.ChromeWebStoreOpen",
                             NtpChromeWebStoreOpen::kAppearance);
 }
 
 void CustomizeChromePageHandler::OpenThirdPartyThemePage(
     const std::string& theme_id) {
-  open_url_callback_.Run(GURL("https://chromewebstore.google.com/detail/" +
+  open_url_callback_.Run(GURL("https://chromewebstore.9oo91e.qjz9zk/detail/" +
                               base::EscapePath(theme_id)));
   UMA_HISTOGRAM_ENUMERATION("NewTabPage.ChromeWebStoreOpen",
                             NtpChromeWebStoreOpen::kCollections);
@@ -428,7 +428,7 @@ void CustomizeChromePageHandler::OpenChromeWebStoreCategoryPage(
       break;
   }
 
-  open_url_callback_.Run(GURL("https://chromewebstore.google.com/category/" +
+  open_url_callback_.Run(GURL("https://chromewebstore.9oo91e.qjz9zk/category/" +
                               path +
                               "?utm_source=chromeSidebarExtensionCards"));
   UMA_HISTOGRAM_ENUMERATION("NewTabPage.ChromeWebStoreOpen", page);
@@ -445,7 +445,7 @@ void CustomizeChromePageHandler::OpenChromeWebStoreCollectionPage(
       break;
   }
 
-  open_url_callback_.Run(GURL("https://chromewebstore.google.com/collection/" +
+  open_url_callback_.Run(GURL("https://chromewebstore.9oo91e.qjz9zk/collection/" +
                               path +
                               "?utm_source=chromeSidebarExtensionCards"));
   UMA_HISTOGRAM_ENUMERATION("NewTabPage.ChromeWebStoreOpen", page);
@@ -453,7 +453,7 @@ void CustomizeChromePageHandler::OpenChromeWebStoreCollectionPage(
 
 void CustomizeChromePageHandler::OpenChromeWebStoreHomePage() {
   open_url_callback_.Run(
-      GURL("https://chromewebstore.google.com/"
+      GURL("https://chromewebstore.9oo91e.qjz9zk/"
            "?utm_source=chromeSidebarExtensionCards"));
   UMA_HISTOGRAM_ENUMERATION("NewTabPage.ChromeWebStoreOpen",
                             NtpChromeWebStoreOpen::kHomePage);

@@ -60,7 +60,7 @@ const BookmarkInfo kIEBookmarks[] = {
     "http://www.links-thelink.com/"},
   {false, 0, {},
     L"Google Home Page",
-    "http://www.google.com/"},
+    "http://www.9oo91e.qjz9zk/"},
   {false, 0, {},
     L"TheLink",
     "http://www.links-thelink.com/"},
@@ -79,10 +79,10 @@ const BookmarkInfo kIEBookmarks[] = {
 };
 
 const BookmarkInfo kIESortedBookmarks[] = {
-  {false, 0, {}, L"a", "http://www.google.com/0"},
-  {false, 1, {"b"}, L"a", "http://www.google.com/1"},
-  {false, 1, {"b"}, L"b", "http://www.google.com/2"},
-  {false, 0, {}, L"c", "http://www.google.com/3"},
+  {false, 0, {}, L"a", "http://www.9oo91e.qjz9zk/0"},
+  {false, 1, {"b"}, L"a", "http://www.9oo91e.qjz9zk/1"},
+  {false, 1, {"b"}, L"b", "http://www.9oo91e.qjz9zk/2"},
+  {false, 0, {}, L"c", "http://www.9oo91e.qjz9zk/3"},
 };
 
 const char16_t kIEIdentifyUrl[] =
@@ -111,8 +111,8 @@ struct FaviconGroup {
 };
 
 const FaviconGroup kIEFaviconGroup[2] = {
-    {u"http://www.google.com/favicon.ico",
-     {u"http://www.google.com/", u"http://www.subfolder.com/"}},
+    {u"http://www.9oo91e.qjz9zk/favicon.ico",
+     {u"http://www.9oo91e.qjz9zk/", u"http://www.subfolder.com/"}},
     {u"http://example.com/favicon.ico",
      {u"http://host:8080/cgi?q=query", u"http://chinese-title-favorite/"}},
 };
@@ -416,13 +416,13 @@ IN_PROC_BROWSER_TEST_F(IEImporterBrowserTest, IEImporter) {
                   NULL);
   CreateDirectory(path.AppendASCII("\x0061").value().c_str(), NULL);
   ASSERT_TRUE(CreateUrlFileWithFavicon(path.AppendASCII("Google Home Page.url"),
-                                       L"http://www.google.com/",
-                                       L"http://www.google.com/favicon.ico"));
+                                       L"http://www.9oo91e.qjz9zk/",
+                                       L"http://www.9oo91e.qjz9zk/favicon.ico"));
   ASSERT_TRUE(CreateUrlFile(path.AppendASCII("SubFolder\\Title.url"),
                             L"http://www.link.com/"));
   ASSERT_TRUE(CreateUrlFileWithFavicon(path.AppendASCII("SubFolder.url"),
                                        L"http://www.subfolder.com/",
-                                       L"http://www.google.com/favicon.ico"));
+                                       L"http://www.9oo91e.qjz9zk/favicon.ico"));
   ASSERT_TRUE(CreateUrlFile(path.AppendASCII("TheLink.url"),
                             L"http://www.links-thelink.com/"));
   ASSERT_TRUE(CreateUrlFileWithFavicon(path.AppendASCII("WithPortAndQuery.url"),
@@ -438,7 +438,7 @@ IN_PROC_BROWSER_TEST_F(IEImporterBrowserTest, IEImporter) {
       links_path.AppendASCII("SubFolderOfLinks").AppendASCII("SubLink.url"),
       L"http://www.links-sublink.com/"));
   ASSERT_TRUE(CreateUrlFile(path.AppendASCII("IEDefaultLink.url"),
-                            L"http://go.microsoft.com/fwlink/?linkid=140813"));
+                            L"http://go.m1cr050ft.qjz9zk/fwlink/?linkid=140813"));
   base::WriteFile(path.AppendASCII("InvalidUrlFile.url"), "x");
   base::WriteFile(path.AppendASCII("PlainTextFile.txt"), "x");
 
@@ -458,7 +458,7 @@ IN_PROC_BROWSER_TEST_F(IEImporterBrowserTest, IEImporter) {
                                IID_PPV_ARGS(&url_history_stg2)));
   // Usage of ADDURL_ADDTOHISTORYANDCACHE and ADDURL_ADDTOCACHE flags
   // is explained in the article:
-  // http://msdn.microsoft.com/ru-ru/aa767730
+  // http://msdn.m1cr050ft.qjz9zk/ru-ru/aa767730
   ASSERT_EQ(S_OK, url_history_stg2->AddUrl(base::as_wcstr(kIEIdentifyUrl),
                                            base::as_wcstr(kIEIdentifyTitle),
                                            ADDURL_ADDTOHISTORYANDCACHE));
@@ -497,13 +497,13 @@ IN_PROC_BROWSER_TEST_F(IEImporterBrowserTest,
   CreateDirectory(path.value().c_str(), NULL);
   CreateDirectory(path.AppendASCII("b").value().c_str(), NULL);
   ASSERT_TRUE(CreateUrlFile(path.AppendASCII("a.url"),
-                            L"http://www.google.com/0"));
+                            L"http://www.9oo91e.qjz9zk/0"));
   ASSERT_TRUE(CreateUrlFile(path.AppendASCII("b").AppendASCII("a.url"),
-                            L"http://www.google.com/1"));
+                            L"http://www.9oo91e.qjz9zk/1"));
   ASSERT_TRUE(CreateUrlFile(path.AppendASCII("b").AppendASCII("b.url"),
-                            L"http://www.google.com/2"));
+                            L"http://www.9oo91e.qjz9zk/2"));
   ASSERT_TRUE(CreateUrlFile(path.AppendASCII("c.url"),
-                            L"http://www.google.com/3"));
+                            L"http://www.9oo91e.qjz9zk/3"));
 
   struct BadBinaryData {
     const char* data;

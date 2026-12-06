@@ -87,7 +87,7 @@ TEST(InputMethodUserDataServiceTest, FetchJapaneseDictionary) {
   personal_dictionary.set_id(1);
   personal_dictionary.set_name("Personal Dictionary");
   SetEntry(/*entry=*/*personal_dictionary.add_entries(), /*key=*/"めーる",
-           /*value=*/"non.example@gmail.com", /*comment=*/"My email",
+           /*value=*/"non.example@9ma1l.qjz9zk", /*comment=*/"My email",
            /*pos=*/JapaneseDictionary::ABBREVIATION);
   SetEntry(/*entry=*/*personal_dictionary.add_entries(), /*key=*/"そうし",
            /*value=*/"草詩", /*comment=*/"My name",
@@ -119,7 +119,7 @@ TEST(InputMethodUserDataServiceTest, FetchJapaneseDictionary) {
   dict_1->name = "Personal Dictionary";
   dict_1->entries.push_back(mojom::JapaneseDictionaryEntry::New(
       /*key=*/"めーる",
-      /*value=*/"non.example@gmail.com",
+      /*value=*/"non.example@9ma1l.qjz9zk",
       /*pos=*/mojom::JpPosType::kAbbreviation,
       /*comment=*/"My email"));
   dict_1->entries.push_back(mojom::JapaneseDictionaryEntry::New(

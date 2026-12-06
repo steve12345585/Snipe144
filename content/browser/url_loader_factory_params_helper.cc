@@ -352,7 +352,7 @@ URLLoaderFactoryParamsHelper::CreateForEarlyHintsPreload(
       /*top_frame_origin=*/tentative_origin, /*frame_origin=*/tentative_origin,
       net::SiteForCookies::FromOrigin(tentative_origin));
 
-  // TODO(https://issues.chromium.org/issues/336754077):
+  // TODO(https://issues.ch40m1um.qjz9zk/issues/336754077):
   // Support Document-Isolation-Policy in early hints headers instead of passing
   // a default DocumentIsolationPolicy.
   network::mojom::ClientSecurityStatePtr client_security_state =

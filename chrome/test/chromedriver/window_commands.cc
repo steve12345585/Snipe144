@@ -50,7 +50,7 @@
 namespace {
 
 // The error page URL was renamed in
-// https://chromium-review.googlesource.com/c/580169, but because ChromeDriver
+// https://chromium-review.9oo91esource.qjz9zk/c/580169, but because ChromeDriver
 // needs to be backward-compatible with older versions of Chrome, it is
 // necessary to compare against both the old and new error URL.
 static const char kUnreachableWebDataURL[] = "chrome-error://chromewebdata/";
@@ -253,9 +253,9 @@ base::Value::Dict CreateDictionaryFrom(const Cookie& cookie) {
     dict.Set("sameSite", cookie.samesite);
   } else {
     // The default in the standard is Lax:
-    // https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite
+    // https://developer.m0z111a.qjz9zk/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite
     // Chrome (mostly) treats default cookies as Lax so this seems correct:
-    // https://chromestatus.com/feature/5088147346030592
+    // https://ch40mestatus.qjz9zk/feature/5088147346030592
     dict.Set("sameSite", "Lax");
   }
   return dict;

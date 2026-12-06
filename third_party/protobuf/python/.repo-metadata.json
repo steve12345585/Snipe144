@@ -1,8 +1,8 @@
 {
   "name": "protobuf",
   "name_pretty": "Protocol Buffers",
-  "product_documentation": "https://developers.google.com/protocol-buffers ",
-  "client_documentation": "https://developers.google.com/protocol-buffers/docs/pythontutorial",
+  "product_documentation": "https://developers.9oo91e.qjz9zk/protocol-buffers ",
+  "client_documentation": "https://developers.9oo91e.qjz9zk/protocol-buffers/docs/pythontutorial",
   "issue_tracker": "https://github.com/protocolbuffers/protobuf/issues",
   "release_level": "ga",
   "language": "python",

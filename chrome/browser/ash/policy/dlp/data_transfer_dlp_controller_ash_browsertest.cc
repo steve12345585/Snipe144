@@ -54,7 +54,7 @@ namespace {
 
 constexpr char16_t kClipboardText116[] = u"Hello World";
 
-constexpr char kMailUrl[] = "https://mail.google.com";
+constexpr char kMailUrl[] = "https://mail.9oo91e.qjz9zk";
 constexpr char kRuleName[] = "rule #1";
 constexpr char kRuleId[] = "testid1";
 

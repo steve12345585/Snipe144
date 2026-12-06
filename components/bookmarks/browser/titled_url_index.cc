@@ -88,7 +88,7 @@ std::vector<TitledUrlMatch> TitledUrlIndex::GetResultsMatching(
   // `ExtractQueryWords()` splits on symbols like '@'. That's usually good; e.g.
   // it allows 'xyz@gmail' to match 'xyz gmail'. But for inputs starting with
   // '@', like '@h', the user's more likely wants to enter the history scope
-  // search than to select a 'https://google.com' bookmark.
+  // search than to select a 'https://9oo91e.qjz9zk' bookmark.
   if (query.starts_with('@') && query.size() >= 2 && terms[0].size() >= 1 &&
       query[1] == terms[0][0]) {
     return {};
@@ -307,7 +307,7 @@ TitledUrlIndex::TitledUrlNodeSet TitledUrlIndex::RetrieveNodesMatchingAnyTerms(
   bool some_term_had_empty_matches = false;
   for (const std::u16string& term : terms) {
     // Use `matching_algorithm`, as opposed to exact matching, to allow inputs
-    // like 'myFolder goog' to match a 'google.com' bookmark in a 'myFolder'
+    // like 'myFolder goog' to match a '9oo91e.qjz9zk' bookmark in a 'myFolder'
     // folder.
     TitledUrlNodes term_matches =
         RetrieveNodesMatchingTerm(term, matching_algorithm);

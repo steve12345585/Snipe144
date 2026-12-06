@@ -126,7 +126,7 @@ std::wstring GetBaseAppName();
 // Returns the unsuffixed portion of the AppUserModelId. The AppUserModelId is
 // used to group an app's windows together on the Windows taskbar along with its
 // corresponding shortcuts; see
-// https://msdn.microsoft.com/library/windows/desktop/dd378459.aspx for more
+// https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd378459.aspx for more
 // information. Use ShellUtil::GetBrowserModelId to get the suffixed value -- it
 // is almost never correct to use the unsuffixed (base) portion of this id
 // directly.
@@ -135,7 +135,7 @@ const wchar_t* GetBaseAppId();
 // Returns the browser's ProgID prefix (e.g., ChromeHTML or ChromiumHTM). The
 // full id is of the form |prefix|.|suffix| and is limited to a maximum length
 // of 39 characters including null-terminator; see
-// https://msdn.microsoft.com/library/windows/desktop/dd542719.aspx for details.
+// https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd542719.aspx for details.
 // We define |suffix| as a fixed-length 26-character alphanumeric identifier,
 // therefore the return value of this function must have a maximum length of
 // 39 - 1(null-term) - 26(|suffix|) - 1(dot separator) = 11 characters.

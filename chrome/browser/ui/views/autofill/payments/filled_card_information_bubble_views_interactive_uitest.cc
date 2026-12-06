@@ -255,7 +255,7 @@ IN_PROC_BROWSER_TEST_P(FilledCardInformationBubbleViewsInteractiveUiTest,
   views::test::WidgetDestroyedWaiter destroyed_waiter(
       GetBubbleViews()->GetWidget());
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk")));
   destroyed_waiter.Wait();
   EXPECT_FALSE(GetBubbleViews());
   EXPECT_FALSE(GetIconView()->GetVisible());

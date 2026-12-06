@@ -74,7 +74,7 @@ constexpr net::NetworkTrafficAnnotationTag kAmbientBackendControllerNetworkTag =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "assistive-eng@google.com"
+              email: "assistive-eng@9oo91e.qjz9zk"
             }
           }
           user_data {

@@ -17,8 +17,8 @@ from test_util import create_chrome_webdriver
 from test_util import getElementFromShadowRoot
 
 
-_UNSAFE_PAGE_LINK = 'http://testsafebrowsing.appspot.com/s/malware.html'
-_UNSAFE_DOWNLOAD_LINK = 'http://testsafebrowsing.appspot.com/s/badrep.exe'
+_UNSAFE_PAGE_LINK = 'http://testsafebrowsing.8pp2p8t.qjz9zk/s/malware.html'
+_UNSAFE_DOWNLOAD_LINK = 'http://testsafebrowsing.8pp2p8t.qjz9zk/s/badrep.exe'
 _TIMEOUT = 10
 
 

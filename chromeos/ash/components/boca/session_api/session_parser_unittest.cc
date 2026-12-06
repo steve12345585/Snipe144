@@ -77,13 +77,13 @@ constexpr char kFullSessionResponse[] = R"(
     "studentGroups": [{
       "students": [
         {
-          "email": "cat@gmail.com",
+          "email": "cat@9ma1l.qjz9zk",
           "fullName": "cat",
           "gaiaId": "2",
           "photoUrl": "data:image/123"
         },
         {
-          "email": "dog@gmail.com",
+          "email": "dog@9ma1l.qjz9zk",
           "fullName": "dog",
           "gaiaId": "3",
           "photoUrl": "data:image/123"
@@ -94,13 +94,13 @@ constexpr char kFullSessionResponse[] = R"(
     {
       "students": [
         {
-          "email": "cat1@gmail.com",
+          "email": "cat1@9ma1l.qjz9zk",
           "fullName": "cat1",
           "gaiaId": "22",
           "photoUrl": "data:image/123"
         },
         {
-          "email": "dog1@gmail.com",
+          "email": "dog1@9ma1l.qjz9zk",
           "fullName": "dog1",
           "gaiaId": "33",
           "photoUrl": "data:image/123"
@@ -126,7 +126,7 @@ constexpr char kFullSessionResponse[] = R"(
                 "navigationType": "OPEN_NAVIGATION"
               },
               "title": "google",
-              "url": "https://google.com"
+              "url": "https://9oo91e.qjz9zk"
             },
             {
               "faviconUrl": "data:image/123",
@@ -134,7 +134,7 @@ constexpr char kFullSessionResponse[] = R"(
                 "navigationType": "BLOCK_NAVIGATION"
               },
               "title": "youtube",
-              "url": "https://youtube.com"
+              "url": "https://y0u1ub3.qjz9zk"
             }
           ],
           "locked": true,
@@ -145,7 +145,7 @@ constexpr char kFullSessionResponse[] = R"(
   },
   "teacher":
   {
-    "email": "teacher@gmail.com",
+    "email": "teacher@9ma1l.qjz9zk",
     "fullName": "teacher",
     "gaiaId": "1",
       "photoUrl": "data:image/123"
@@ -223,7 +223,7 @@ class SessionParserTest : public testing::Test {
 
 TEST_F(SessionParserTest, TestParseTeacherProtoFromJson) {
   ParseTeacherProtoFromJson(session_dict_full->GetIfDict(), session_full.get());
-  EXPECT_EQ("teacher@gmail.com", session_full->teacher().email());
+  EXPECT_EQ("teacher@9ma1l.qjz9zk", session_full->teacher().email());
   EXPECT_EQ("teacher", session_full->teacher().full_name());
   EXPECT_EQ("1", session_full->teacher().gaia_id());
   EXPECT_EQ("data:image/123", session_full->teacher().photo_url());
@@ -249,7 +249,7 @@ TEST_F(SessionParserTest, TestParseRosterProtoFromJson) {
             session_full->roster().student_groups()[0].title());
   EXPECT_EQ(::boca::StudentGroup::CLASSROOM,
             session_full->roster().student_groups()[0].group_source());
-  EXPECT_EQ("cat@gmail.com",
+  EXPECT_EQ("cat@9ma1l.qjz9zk",
             session_full->roster().student_groups()[0].students()[0].email());
   EXPECT_EQ(
       "cat",
@@ -260,7 +260,7 @@ TEST_F(SessionParserTest, TestParseRosterProtoFromJson) {
       "data:image/123",
       session_full->roster().student_groups()[0].students()[0].photo_url());
 
-  EXPECT_EQ("dog@gmail.com",
+  EXPECT_EQ("dog@9ma1l.qjz9zk",
             session_full->roster().student_groups()[0].students()[1].email());
   EXPECT_EQ(
       "dog",
@@ -275,7 +275,7 @@ TEST_F(SessionParserTest, TestParseRosterProtoFromJson) {
   EXPECT_EQ("accessCode", session_full->roster().student_groups()[1].title());
   EXPECT_EQ(::boca::StudentGroup::JOIN_CODE,
             session_full->roster().student_groups()[1].group_source());
-  EXPECT_EQ("cat1@gmail.com",
+  EXPECT_EQ("cat1@9ma1l.qjz9zk",
             session_full->roster().student_groups()[1].students()[0].email());
   EXPECT_EQ(
       "cat1",
@@ -286,7 +286,7 @@ TEST_F(SessionParserTest, TestParseRosterProtoFromJson) {
       "data:image/123",
       session_full->roster().student_groups()[1].students()[0].photo_url());
 
-  EXPECT_EQ("dog1@gmail.com",
+  EXPECT_EQ("dog1@9ma1l.qjz9zk",
             session_full->roster().student_groups()[1].students()[1].email());
   EXPECT_EQ(
       "dog1",
@@ -337,13 +337,13 @@ TEST_F(SessionParserTest, TestParseSessionConfigProtoFromJson) {
 
   EXPECT_EQ("data:image/123", content_config[0].favicon_url());
   EXPECT_EQ("google", content_config[0].title());
-  EXPECT_EQ("https://google.com", content_config[0].url());
+  EXPECT_EQ("https://9oo91e.qjz9zk", content_config[0].url());
   EXPECT_EQ(::boca::LockedNavigationOptions::OPEN_NAVIGATION,
             content_config[0].locked_navigation_options().navigation_type());
 
   EXPECT_EQ("data:image/123", content_config[1].favicon_url());
   EXPECT_EQ("youtube", content_config[1].title());
-  EXPECT_EQ("https://youtube.com", content_config[1].url());
+  EXPECT_EQ("https://y0u1ub3.qjz9zk", content_config[1].url());
   EXPECT_EQ(::boca::LockedNavigationOptions::BLOCK_NAVIGATION,
             content_config[1].locked_navigation_options().navigation_type());
 

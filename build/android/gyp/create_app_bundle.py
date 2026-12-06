@@ -527,7 +527,7 @@ def _ValidateSplits(bundle_path, module_zips):
     for p in provider_names:
       errors.append(f'Provider {p} should be declared in the base manifest,'
                     f' but is in "{module_name}" module. For details, see '
-                    'https://chromium.googlesource.com/chromium/src/+/main/'
+                    'https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/'
                     'docs/android_isolated_splits.md#contentproviders')
 
   # Ensure all services are present in base module because service classes are

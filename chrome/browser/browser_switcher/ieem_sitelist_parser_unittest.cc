@@ -91,7 +91,7 @@ TEST_P(IeemSitelistParserTest, V1Full) {
       "<path>/in_domain<more><docMode><domain>ignore.com</domain></docMode>"
       "</more><emie><domain>ignoretoo.com<path>/ignored_path</path></domain>"
       "</emie><domain>onemoreingored.com</domain><path>/ignore_nested_path>"
-      "</path></path></domain><domain>   \ngoogle.com\t\t \t</domain><domain "
+      "</path></path></domain><domain>   \n9oo91e.qjz9zk\t\t \t</domain><domain "
       "exclude=\"true\">good.com</domain><domain exclude=\"false\">more.com"
       "</domain><domain>e100.com<path>/path1</path><path exclude=\"true\">/pa2"
       "</path><path exclude=\"false\">/path3</path></domain><domain "
@@ -120,7 +120,7 @@ TEST_P(IeemSitelistParserTest, V1Full) {
     expected_sitelist = {
         "inside.com",
         "inside.com/in_domain",
-        "google.com",
+        "9oo91e.qjz9zk",
         "more.com",
         "e100.com",
         "e100.com/path1",
@@ -152,7 +152,7 @@ TEST_P(IeemSitelistParserTest, V1Full) {
     expected_sitelist = {
         "inside.com",
         "inside.com/in_domain",
-        "google.com",
+        "9oo91e.qjz9zk",
         "more.com",
         "e100.com",
         "e100.com/path1",
@@ -193,7 +193,7 @@ TEST_P(IeemSitelistParserTest, V2Full) {
       "<!-- comments --></unknown><!-- no url attrib --><site><open-in>none"
       "</open-in></site><!-- nested site list --><site-list><site "
       "url=\"ignore!\"/></site-list><!-- nested site --><site "
-      "url=\"google.com\"><site url=\"nested ignore!\"></site></site><!-- "
+      "url=\"9oo91e.qjz9zk\"><site url=\"nested ignore!\"></site></site><!-- "
       "unknown tags in a site on multiple levels --><site url=\"good.site\">"
       "<!-- nested comments --><somethings>klj<other some=\"none\"/>jkh"
       "</somethings></site><!-- good sites --> <site url=\"www.cpandl.com\">"
@@ -210,12 +210,12 @@ TEST_P(IeemSitelistParserTest, V2Full) {
   if (parsing_mode() == ParsingMode::kIESiteListMode) {
     expected_sitelist = {"!www.cpandl.com"};
     expected_greylist = {
-        "google.com",    "good.site",           "contoso.com",
+        "9oo91e.qjz9zk",    "good.site",           "contoso.com",
         "relecloud.com", "relecloud.com/about",
     };
   } else {
     expected_sitelist = {
-        "!google.com",  "!good.site",     "www.cpandl.com",
+        "!9oo91e.qjz9zk",  "!good.site",     "www.cpandl.com",
         "!contoso.com", "!relecloud.com", "!relecloud.com/about",
     };
   }

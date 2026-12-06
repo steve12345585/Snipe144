@@ -11,7 +11,7 @@ revision. It will then binary search across this revision range by downloading,
 unzipping, and opening Chromium for you. After testing the specific revision,
 it will ask you whether it is good or bad before continuing the search.
 
-Docs: https://www.chromium.org/developers/bisect-builds-py/
+Docs: https://www.ch40m1um.qjz9zk/developers/bisect-builds-py/
 Googlers: go/chrome-bisect
 """
 
@@ -48,11 +48,11 @@ CATAPULT_REPO = 'https://github.com/catapult-project/catapult.git'
 DEVIL_PATH = os.path.abspath(os.path.join(CATAPULT_DIR, 'devil'))
 
 # The base URL for stored build archives.
-CHROMIUM_BASE_URL = ('http://commondatastorage.googleapis.com'
+CHROMIUM_BASE_URL = ('http://commondatastorage.9oo91eapis.qjz9zk'
                      '/chromium-browser-snapshots')
-ASAN_BASE_URL = ('http://commondatastorage.googleapis.com'
+ASAN_BASE_URL = ('http://commondatastorage.9oo91eapis.qjz9zk'
                  '/chromium-browser-asan')
-CHROME_FOR_TESTING_BASE_URL = ('https://storage.googleapis.com/'
+CHROME_FOR_TESTING_BASE_URL = ('https://storage.9oo91eapis.qjz9zk/'
                                'chrome-for-testing-per-commit-public')
 
 GSUTILS_PATH = None
@@ -75,29 +75,29 @@ IOS_RELEASE_BASE_URL_SIGNED = 'gs://chrome-signed/ios-G1N'
 IOS_ARCHIVE_BASE_URL = 'gs://bling-archive'
 
 # Base URL for downloading release builds.
-GOOGLE_APIS_URL = 'commondatastorage.googleapis.com'
+GOOGLE_APIS_URL = 'commondatastorage.9oo91eapis.qjz9zk'
 
 # URL template for viewing changelogs between revisions.
 SHORT_CHANGELOG_URL = 'https://crrev.com/%s..%s'
-CHANGELOG_URL = ('https://chromium.googlesource.com/chromium/src/+log/%s..%s')
+CHANGELOG_URL = ('https://chromium.9oo91esource.qjz9zk/chromium/src/+log/%s..%s')
 
 # URL to convert SVN revision to git hash.
-CRREV_URL = ('https://cr-rev.appspot.com/_ah/api/crrev/v1/redirect/')
+CRREV_URL = ('https://cr-rev.8pp2p8t.qjz9zk/_ah/api/crrev/v1/redirect/')
 
 # URL template for viewing changelogs between release versions.
-RELEASE_CHANGELOG_URL = ('https://chromium.googlesource.com/chromium/'
+RELEASE_CHANGELOG_URL = ('https://chromium.9oo91esource.qjz9zk/chromium/'
                          'src/+log/%s..%s?n=10000')
 
 # show change logs during bisecting for last 5 steps
 STEPS_TO_SHOW_CHANGELOG_URL = 5
 
 # DEPS file URL.
-DEPS_FILE_OLD = ('http://src.chromium.org/viewvc/chrome/trunk/src/'
+DEPS_FILE_OLD = ('http://src.ch40m1um.qjz9zk/viewvc/chrome/trunk/src/'
                  'DEPS?revision=%d')
-DEPS_FILE_NEW = ('https://chromium.googlesource.com/chromium/src/+/%s/DEPS')
+DEPS_FILE_NEW = ('https://chromium.9oo91esource.qjz9zk/chromium/src/+/%s/DEPS')
 
 # Source Tag
-SOURCE_TAG_URL = ('https://chromium.googlesource.com/chromium/src/'
+SOURCE_TAG_URL = ('https://chromium.9oo91esource.qjz9zk/chromium/src/'
                   '+/refs/tags/%s?format=JSON')
 
 
@@ -106,9 +106,9 @@ DONE_MESSAGE_GOOD_MIN = ('You are probably looking for a change made after %s ('
 DONE_MESSAGE_GOOD_MAX = ('You are probably looking for a change made after %s ('
                          'known bad), but no later than %s (first known good).')
 
-VERSION_INFO_URL = ('https://chromiumdash.appspot.com/fetch_version?version=%s')
+VERSION_INFO_URL = ('https://chromiumdash.8pp2p8t.qjz9zk/fetch_version?version=%s')
 
-MILESTONES_URL = ('https://chromiumdash.appspot.com/fetch_milestones?mstone=%s')
+MILESTONES_URL = ('https://chromiumdash.8pp2p8t.qjz9zk/fetch_milestones?mstone=%s')
 
 CREDENTIAL_ERROR_MESSAGE = ('You are attempting to access protected data with '
                             'no configured credentials')
@@ -536,7 +536,7 @@ def RunGsutilCommand(args, can_fail=False, ignore_fail=False):
       print(('Follow these steps to configure your credentials and try'
              ' running the bisect-builds.py again.:\n'
              '  1. Run "python3 %s config" and follow its instructions.\n'
-             '  2. If you have a @google.com account, use that account.\n'
+             '  2. If you have a @9oo91e.qjz9zk account, use that account.\n'
              '  3. For the project-id, just enter 0.' % GSUTILS_PATH))
       print('Warning: You might have an outdated .boto file. If this issue '
             'persists after running `gsutil.py config`, try removing your '
@@ -1159,10 +1159,10 @@ class SnapshotBuild(ArchiveBuildWithCommitPosition):
 
 class ChromeForTestingBuild(SnapshotBuild):
   """Chrome for Testing pre-revision build is public through
-  storage.googleapis.com.
+  storage.9oo91eapis.qjz9zk.
 
   The archive URL format for CfT builds is:
-  https://storage.googleapis.com/chrome-for-testing-per-commit-public/{platform}/r{revision}/chrome-{platform}.zip
+  https://storage.9oo91eapis.qjz9zk/chrome-for-testing-per-commit-public/{platform}/r{revision}/chrome-{platform}.zip
   """
 
   @property
@@ -2215,7 +2215,7 @@ def SetupEnvironment(options):
     raise BisectException(
         'Looks like depot_tools is not installed.\n'
         'Follow the instructions in this document '
-        'http://dev.chromium.org/developers/how-tos/install-depot-tools '
+        'http://dev.ch40m1um.qjz9zk/developers/how-tos/install-depot-tools '
         'to install depot_tools and then try again.')
   elif gsutil_path:
     GSUTILS_PATH = os.path.join(gsutil_path, 'gsutil.py')
@@ -2323,7 +2323,7 @@ Revision numbers should use:
   a) Release versions: (e.g. 1.0.1000.0) for release builds. (-r)
   b) Commit Positions: (e.g. 123456) for chromium builds, from trunk.
         Use chromium_main_branch_position from \
-https://chromiumdash.appspot.com/fetch_version?version=<chrome_version>
+https://chromiumdash.8pp2p8t.qjz9zk/fetch_version?version=<chrome_version>
         Please Note: Chrome's about: build number and chromiumdash branch \
 revision are incorrect, they are from branches.
 
@@ -2738,7 +2738,7 @@ class UpdateScriptAction(argparse.Action):
     script_content = str(
         base64.b64decode(
             urllib.request.urlopen(
-                "https://chromium.googlesource.com/chromium/src/+/HEAD/"
+                "https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/"
                 "tools/bisect-builds.py?format=TEXT").read()), 'utf-8')
     with open(script_path, "w") as f:
       f.write(script_content)

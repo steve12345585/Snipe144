@@ -219,7 +219,7 @@ class NoStatePrefetchTest : public testing::Test {
   // NoStatePrefetchLinkManager and the NoStatePrefetchManager returned a
   // handle. The referrer is set to a google domain.
   bool AddSimpleGWSLinkTrigger(const GURL& url) {
-    return AddLinkTrigger(url, GURL("https://www.google.com"), kDefaultChildId,
+    return AddLinkTrigger(url, GURL("https://www.9oo91e.qjz9zk"), kDefaultChildId,
                           kDefaultRenderViewRouteId,
                           kDefaultRenderFrameRouteId);
   }
@@ -278,7 +278,7 @@ class NoStatePrefetchTest : public testing::Test {
 };
 
 TEST_F(NoStatePrefetchTest, RespectsThirdPartyCookiesPref) {
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   profile()->GetPrefs()->SetInteger(
       prefs::kCookieControlsMode,
       static_cast<int>(content_settings::CookieControlsMode::kBlockThirdParty));
@@ -296,7 +296,7 @@ class NoStatePrefetchGWSPrefetchHoldbackTest : public NoStatePrefetchTest {
 
 TEST_F(NoStatePrefetchGWSPrefetchHoldbackTest,
        GWSPrefetchHoldbackNonGWSSReferrer) {
-  GURL url("http://www.notgoogle.com/");
+  GURL url("http://www.not9oo91e.qjz9zk/");
   no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
       url, FINAL_STATUS_PROFILE_DESTROYED);
 
@@ -304,9 +304,9 @@ TEST_F(NoStatePrefetchGWSPrefetchHoldbackTest,
 }
 
 TEST_F(NoStatePrefetchGWSPrefetchHoldbackTest, GWSPrefetchHoldbackGWSReferrer) {
-  GURL url("http://www.notgoogle.com/");
+  GURL url("http://www.not9oo91e.qjz9zk/");
   no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
-      url, url::Origin::Create(GURL("www.google.com")), ORIGIN_GWS_PRERENDER,
+      url, url::Origin::Create(GURL("www.9oo91e.qjz9zk")), ORIGIN_GWS_PRERENDER,
       FINAL_STATUS_PROFILE_DESTROYED);
 
   EXPECT_FALSE(AddSimpleGWSLinkTrigger(url));
@@ -321,7 +321,7 @@ class NoStatePrefetchGWSPrefetchHoldbackOffTest : public NoStatePrefetchTest {
 
 TEST_F(NoStatePrefetchGWSPrefetchHoldbackOffTest,
        GWSPrefetchHoldbackOffNonGWSReferrer) {
-  GURL url("http://www.notgoogle.com/");
+  GURL url("http://www.not9oo91e.qjz9zk/");
   no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
       url, FINAL_STATUS_PROFILE_DESTROYED);
 
@@ -330,9 +330,9 @@ TEST_F(NoStatePrefetchGWSPrefetchHoldbackOffTest,
 
 TEST_F(NoStatePrefetchGWSPrefetchHoldbackOffTest,
        GWSPrefetchHoldbackOffGWSReferrer) {
-  GURL url("http://www.notgoogle.com/");
+  GURL url("http://www.not9oo91e.qjz9zk/");
   no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
-      url, url::Origin::Create(GURL("www.google.com")), ORIGIN_GWS_PRERENDER,
+      url, url::Origin::Create(GURL("www.9oo91e.qjz9zk")), ORIGIN_GWS_PRERENDER,
       FINAL_STATUS_PROFILE_DESTROYED);
 
   EXPECT_TRUE(AddSimpleGWSLinkTrigger(url));
@@ -348,9 +348,9 @@ class PrerendererNavigationPredictorPrefetchHoldbackTest
 
 TEST_F(PrerendererNavigationPredictorPrefetchHoldbackTest,
        PredictorPrefetchHoldbackNonPredictorReferrer) {
-  GURL url("http://www.notgoogle.com/");
+  GURL url("http://www.not9oo91e.qjz9zk/");
   no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
-      url, url::Origin::Create(GURL("www.notgoogle.com")),
+      url, url::Origin::Create(GURL("www.not9oo91e.qjz9zk")),
       ORIGIN_LINK_REL_PRERENDER_CROSSDOMAIN, FINAL_STATUS_PROFILE_DESTROYED);
 
   EXPECT_TRUE(AddSimpleLinkTrigger(url));
@@ -358,14 +358,14 @@ TEST_F(PrerendererNavigationPredictorPrefetchHoldbackTest,
 
 // Verify that link-rel:next URLs are not prefetched.
 TEST_F(NoStatePrefetchTest, LinkRelNextWithNSPDisabled) {
-  GURL url("http://www.notgoogle.com/");
+  GURL url("http://www.not9oo91e.qjz9zk/");
   no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
-      url, url::Origin::Create(GURL("www.notgoogle.com")), ORIGIN_LINK_REL_NEXT,
+      url, url::Origin::Create(GURL("www.not9oo91e.qjz9zk")), ORIGIN_LINK_REL_NEXT,
       FINAL_STATUS_PROFILE_DESTROYED);
   EXPECT_EQ(nullptr, no_state_prefetch_manager()
                          ->StartPrefetchingWithPreconnectFallbackForTesting(
                              ORIGIN_LINK_REL_NEXT, url,
-                             url::Origin::Create(GURL("www.notgoogle.com"))));
+                             url::Origin::Create(GURL("www.not9oo91e.qjz9zk"))));
   histogram_tester().ExpectUniqueSample(
       "Prerender.FinalStatus", FINAL_STATUS_LINK_REL_NEXT_NOT_ALLOWED, 1);
 }
@@ -380,9 +380,9 @@ class PrerendererNavigationPredictorPrefetchHoldbackDisabledTest
 
 TEST_F(PrerendererNavigationPredictorPrefetchHoldbackDisabledTest,
        PredictorPrefetchHoldbackOffNonPredictorReferrer) {
-  GURL url("http://www.notgoogle.com/");
+  GURL url("http://www.not9oo91e.qjz9zk/");
   no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
-      url, url::Origin::Create(GURL("www.notgoogle.com")),
+      url, url::Origin::Create(GURL("www.not9oo91e.qjz9zk")),
       ORIGIN_LINK_REL_PRERENDER_CROSSDOMAIN, FINAL_STATUS_PROFILE_DESTROYED);
 
   EXPECT_TRUE(AddSimpleLinkTrigger(url));
@@ -390,7 +390,7 @@ TEST_F(PrerendererNavigationPredictorPrefetchHoldbackDisabledTest,
 
 // Flaky on Android and Mac, crbug.com/1087876.
 TEST_F(NoStatePrefetchTest, DISABLED_PrerenderDisabledOnLowEndDevice) {
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   no_state_prefetch_manager()->SetIsLowEndDevice(true);
   EXPECT_FALSE(AddSimpleLinkTrigger(url));
   histogram_tester().ExpectUniqueSample("Prerender.FinalStatus",
@@ -404,7 +404,7 @@ TEST_F(NoStatePrefetchTest, FoundTest) {
 
   no_state_prefetch_manager()->SetTickClockForTesting(tick_clock());
 
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
           url, FINAL_STATUS_USED);
@@ -439,7 +439,7 @@ TEST_F(NoStatePrefetchTest, FoundTest) {
 // This test is the same as the "DuplicateTest" above, but for NoStatePrefetch.
 TEST_F(NoStatePrefetchTest, DISABLED_DuplicateTest_NoStatePrefetch) {
   SetConcurrency(2);
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
           url, FINAL_STATUS_USED);
@@ -463,7 +463,7 @@ TEST_F(NoStatePrefetchTest, DISABLED_DuplicateTest_NoStatePrefetch) {
 // Ensure that we expire a prerendered page after the max. permitted time.
 TEST_F(NoStatePrefetchTest, ExpireTest) {
   no_state_prefetch_manager()->SetTickClockForTesting(tick_clock());
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
           url, FINAL_STATUS_TIMED_OUT);
@@ -478,7 +478,7 @@ TEST_F(NoStatePrefetchTest, ExpireTest) {
 // Ensure that we don't launch prerenders of bad urls (in this case, a mailto:
 // url)
 TEST_F(NoStatePrefetchTest, BadURLTest) {
-  GURL url("mailto:test@gmail.com");
+  GURL url("mailto:test@9ma1l.qjz9zk");
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
           url, FINAL_STATUS_UNSUPPORTED_SCHEME);
@@ -600,7 +600,7 @@ TEST_F(NoStatePrefetchTest, LinkManagerNavigateAwayLaunchAnother) {
 // Prefetching the same URL twice during |time_to_live| results in a duplicate
 // and is aborted.
 TEST_F(NoStatePrefetchTest, NoStatePrefetchDuplicate) {
-  const GURL kUrl("http://www.google.com/");
+  const GURL kUrl("http://www.9oo91e.qjz9zk/");
   const url::Origin kOrigin = url::Origin::Create(kUrl);
   predictors::LoadingPredictorConfig config;
   PopulateTestConfig(&config);
@@ -680,7 +680,7 @@ TEST_F(NoStatePrefetchTest, MaxConcurrencyTest) {
     // Launch prerenders up to the maximum this launcher can support.
     for (size_t j = 0; j < effective_max_link_concurrency; ++j) {
       urls.push_back(GURL(base::StringPrintf(
-          "http://google.com/use#%" PRIuS "%" PRIuS, j, test_id)));
+          "http://9oo91e.qjz9zk/use#%" PRIuS "%" PRIuS, j, test_id)));
       no_state_prefetch_contentses.push_back(
           no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
               urls.back(), FINAL_STATUS_USED));
@@ -694,7 +694,7 @@ TEST_F(NoStatePrefetchTest, MaxConcurrencyTest) {
     if (current_test.max_link_concurrency > effective_max_link_concurrency) {
       // We should be able to launch more prerenders on this system, but not for
       // the default launcher.
-      GURL extra_url("http://google.com/extraurl");
+      GURL extra_url("http://9oo91e.qjz9zk/extraurl");
       size_t trigger_count = CountExistingTriggers();
       EXPECT_FALSE(AddSimpleLinkTrigger(extra_url));
       EXPECT_EQ(trigger_count + 1, CountExistingTriggers());
@@ -704,7 +704,7 @@ TEST_F(NoStatePrefetchTest, MaxConcurrencyTest) {
     }
 
     GURL url_to_delay(
-        base::StringPrintf("http://www.google.com/delayme#%" PRIuS, test_id));
+        base::StringPrintf("http://www.9oo91e.qjz9zk/delayme#%" PRIuS, test_id));
     FakeNoStatePrefetchContents* no_state_prefetch_contents_to_delay =
         no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
             url_to_delay, FINAL_STATUS_USED);
@@ -733,10 +733,10 @@ TEST_F(NoStatePrefetchTest, MaxConcurrencyTest) {
 TEST_F(NoStatePrefetchTest, DISABLED_AliasURLTest) {
   SetConcurrency(7);
 
-  GURL url("http://www.google.com/");
-  GURL alias_url1("http://www.google.com/index.html");
-  GURL alias_url2("http://google.com/");
-  GURL not_an_alias_url("http://google.com/index.html");
+  GURL url("http://www.9oo91e.qjz9zk/");
+  GURL alias_url1("http://www.9oo91e.qjz9zk/index.html");
+  GURL alias_url2("http://9oo91e.qjz9zk/");
+  GURL not_an_alias_url("http://9oo91e.qjz9zk/index.html");
   std::vector<GURL> alias_urls;
   alias_urls.push_back(alias_url1);
   alias_urls.push_back(alias_url2);
@@ -784,7 +784,7 @@ TEST_F(NoStatePrefetchTest, DISABLED_AliasURLTest) {
 // exist.  On failure, the DCHECK in CreateNoStatePrefetchContents() above
 // should be triggered.
 TEST_F(NoStatePrefetchTest, SourceRenderViewClosed) {
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
       url, FINAL_STATUS_PROFILE_DESTROYED);
   AddLinkTrigger(url, url, 100, 200, 300);
@@ -794,7 +794,7 @@ TEST_F(NoStatePrefetchTest, SourceRenderViewClosed) {
 // Tests that prerendering is cancelled when we launch a second prerender of
 // the same target within a short time interval.
 TEST_F(NoStatePrefetchTest, RecentlyVisited) {
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
 
   no_state_prefetch_manager()->RecordNavigation(url);
 
@@ -807,7 +807,7 @@ TEST_F(NoStatePrefetchTest, RecentlyVisited) {
 
 TEST_F(NoStatePrefetchTest, NotSoRecentlyVisited) {
   no_state_prefetch_manager()->SetTickClockForTesting(tick_clock());
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
 
   no_state_prefetch_manager()->RecordNavigation(url);
   tick_clock()->Advance(base::Milliseconds(
@@ -825,7 +825,7 @@ TEST_F(NoStatePrefetchTest, NotSoRecentlyVisited) {
 
 // Tests that the prerender manager matches include the fragment.
 TEST_F(NoStatePrefetchTest, FragmentMatchesTest) {
-  GURL fragment_url("http://www.google.com/#test");
+  GURL fragment_url("http://www.9oo91e.qjz9zk/#test");
 
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
@@ -840,8 +840,8 @@ TEST_F(NoStatePrefetchTest, FragmentMatchesTest) {
 // Tests that the prerender manager uses fragment references when matching
 // prerender URLs in the case a different fragment is in both URLs.
 TEST_F(NoStatePrefetchTest, FragmentsDifferTest) {
-  GURL fragment_url("http://www.google.com/#test");
-  GURL other_fragment_url("http://www.google.com/#other_test");
+  GURL fragment_url("http://www.9oo91e.qjz9zk/#test");
+  GURL other_fragment_url("http://www.9oo91e.qjz9zk/#other_test");
 
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
@@ -858,7 +858,7 @@ TEST_F(NoStatePrefetchTest, FragmentsDifferTest) {
 
 // Make sure that clearing works as expected.
 TEST_F(NoStatePrefetchTest, ClearTest) {
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
           url, FINAL_STATUS_CACHE_OR_HISTORY_CLEARED);
@@ -871,7 +871,7 @@ TEST_F(NoStatePrefetchTest, ClearTest) {
 
 // Make sure canceling works as expected.
 TEST_F(NoStatePrefetchTest, CancelAllTest) {
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
           url, FINAL_STATUS_CANCELLED);
@@ -925,10 +925,10 @@ TEST_P(NoStatePrefetchFallbackToPreconnectTest, LinkRelPrerender) {
 
 TEST_F(NoStatePrefetchTest, LinkRelStillAllowedWhenDisabled) {
   DisablePrerender();
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   FakeNoStatePrefetchContents* no_state_prefetch_contents =
       no_state_prefetch_manager()->CreateNextNoStatePrefetchContents(
-          url, url::Origin::Create(GURL("https://www.notgoogle.com")),
+          url, url::Origin::Create(GURL("https://www.not9oo91e.qjz9zk")),
           ORIGIN_LINK_REL_PRERENDER_CROSSDOMAIN, FINAL_STATUS_USED);
   EXPECT_TRUE(AddSimpleLinkTrigger(url));
   EXPECT_TRUE(no_state_prefetch_contents->prefetching_has_started());
@@ -1322,7 +1322,7 @@ TEST_F(NoStatePrefetchTest, NoStatePrefetchContentsIsValidHttpMethod) {
 }
 
 TEST_F(NoStatePrefetchTest, NoPrerenderInSingleProcess) {
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   auto* command_line = base::CommandLine::ForCurrentProcess();
   ASSERT_TRUE(command_line != nullptr);
   command_line->AppendSwitch(switches::kSingleProcess);

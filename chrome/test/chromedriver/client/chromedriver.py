@@ -146,7 +146,7 @@ class ChromeDriver(object):
     if sys.platform.startswith('linux') and android_package is None:
       # Workaround for crbug.com/611886.
       chrome_switches.append('no-sandbox')
-      # https://bugs.chromium.org/p/chromedriver/issues/detail?id=1695
+      # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1695
       chrome_switches.append('disable-gpu')
 
     chrome_switches.append('force-color-profile=srgb')

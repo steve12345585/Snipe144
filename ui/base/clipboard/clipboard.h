@@ -381,7 +381,7 @@ class COMPONENT_EXPORT(UI_BASE_CLIPBOARD) Clipboard
   // order maximizes the amount of data that can be extracted by various
   // programs.  Documentation on motivation for format ordering is also
   // available here:
-  // https://docs.microsoft.com/en-us/windows/win32/dataxchg/clipboard-formats#multiple-clipboard-formats
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/dataxchg/clipboard-formats#multiple-clipboard-formats
   using Data = std::variant<BitmapData,
                             HtmlData,
                             RtfData,

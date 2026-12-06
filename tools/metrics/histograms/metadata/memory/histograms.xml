@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Memory histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -805,25 +805,25 @@ chromium-metrics-reviews@google.com.
 
 <variants name="UtilityProcessType">
   <variant name="AudioService">
-    <owner>olka@chromium.org</owner>
-    <owner>fhernqvist@google.com</owner>
-    <owner>tguilbert@chromium.org</owner>
-    <owner>webrtc-audio-uma@google.com</owner>
+    <owner>olka@ch40m1um.qjz9zk</owner>
+    <owner>fhernqvist@9oo91e.qjz9zk</owner>
+    <owner>tguilbert@ch40m1um.qjz9zk</owner>
+    <owner>webrtc-audio-uma@9oo91e.qjz9zk</owner>
   </variant>
   <variant name="CdmService">
-    <owner>xhwang@chromium.org</owner>
-    <owner>media-dev-uma@chromium.org</owner>
+    <owner>xhwang@ch40m1um.qjz9zk</owner>
+    <owner>media-dev-uma@ch40m1um.qjz9zk</owner>
   </variant>
   <variant name="MediaFoundationService">
-    <owner>xhwang@chromium.org</owner>
-    <owner>media-dev-uma@chromium.org</owner>
+    <owner>xhwang@ch40m1um.qjz9zk</owner>
+    <owner>media-dev-uma@ch40m1um.qjz9zk</owner>
   </variant>
   <variant name="PaintPreviewCompositor">
-    <owner>ckitagawa@chromium.org</owner>
-    <owner>fredmello@chromium.org</owner>
+    <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+    <owner>fredmello@ch40m1um.qjz9zk</owner>
   </variant>
   <variant name="Utility">
-    <owner>jam@chromium.org</owner>
+    <owner>jam@ch40m1um.qjz9zk</owner>
   </variant>
 </variants>
 
@@ -842,8 +842,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.BloomFilterHitCount{Process}"
     units="hits" expires_after="2026-05-24">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The number of calls to PoissonAllocationSampler::OnFree in {Process} with a
     pointer that was in the bloom filter, since the last heap snapshot was
@@ -856,8 +856,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.BloomFilterHitRate{Process}"
     units="1/100 %" expires_after="2026-05-24">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The proportion of calls to PoissonAllocationSampler::OnFree in {Process}
     with a pointer that was in the bloom filter, since the last heap snapshot
@@ -871,8 +871,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.BloomFilterMaxSaturation{Process}"
     units="bits" expires_after="2026-05-24">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The number of bits set in PoissonAllocationSampler's bloom filter in
     {Process}, since the last heap snapshot was taken. Emitted once per snapshot
@@ -884,8 +884,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.Enabled{Process}"
     enum="BooleanEnabled" expires_after="2026-04-26">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     One metric is emitted on every process start, recording whether the
     in-process heap profiler is enabled in {Process} for this Chrome session.
@@ -896,8 +896,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="HeapProfiling.InProcess.SampledAddressCacheBucketLengths{Process}"
     units="nodes" expires_after="2026-04-05">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The length of the node list in each bucket of PoissonAllocationSampler's
     hash set in {Process}. Emitted for each bucket each time a snapshot is taken
@@ -908,8 +908,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.SampledAddressCacheHitCount{Process}"
     units="hits" expires_after="2026-05-03">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The number of calls to PoissonAllocationSampler::OnFree in {Process} with a
     pointer that was in the sampled addresses hash set, since the last heap
@@ -921,8 +921,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.SampledAddressCacheHitRate{Process}"
     units="1/100 %" expires_after="2026-04-05">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The proportion of calls to PoissonAllocationSampler::OnFree in {Process}
     with a pointer that was in the sampled addresses hash set, since the last
@@ -937,8 +937,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="HeapProfiling.InProcess.SampledAddressCacheMaxLoadFactor{Process}"
     units="%" expires_after="2026-05-03">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The highest load factor of PoissonAllocationSampler's sampled addresses hash
     set in {Process}, since the last heap snapshot was taken. Emitted once per
@@ -949,8 +949,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.SampledAddressCacheMaxSize{Process}"
     units="entries" expires_after="2026-05-03">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The highest number of entries PoissonAllocationSampler's sampled addresses
     hash set in {Process}, since the last heap snapshot was taken. Emitted once
@@ -962,8 +962,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="HeapProfiling.InProcess.SampledAddressCacheUniformity{Process}"
     units="%" expires_after="2026-04-05">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The uniformity of results of PoissonAllocationSampler's hash function in
     {Process}. This is the result of a chi-squared test, multiplied by 100 to
@@ -976,8 +976,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.SamplesPerSnapshot{Process}"
     units="samples" expires_after="2026-04-26">
-  <owner>joenotcharles@google.com</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The number of samples in a heap snapshot taken in {Process}. Emitted once
     per snapshot when the in-process heap profiler is enabled.
@@ -987,9 +987,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="HeapProfiling.InProcess.TotalSampledMemory{Process}"
     units="MB" expires_after="2026-05-24">
-  <owner>joenotcharles@google.com</owner>
-  <owner>etienneb@chromium.org</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>joenotcharles@9oo91e.qjz9zk</owner>
+  <owner>etienneb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     The total amount of memory in a heap snapshot taken in {Process}. This is an
     estimate of total memory allocations in the code being sampled. Because it
@@ -1002,8 +1002,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.MappingsCount" units="count"
     expires_after="2026-05-03">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     How many memory mappings are present in the process, at the time of
     recording.
@@ -1017,9 +1017,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>erikchen@chromium.org</owner>
-  <owner>justincohen@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     This metric is only recorded on iOS. This measures the sum of
     PrivateMemoryFootprint and SharedMemoryFootprint, which is possible because
@@ -1049,8 +1049,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.MemoryFootprint.Active" units="MB"
     expires_after="2026-04-29">
-  <owner>justincohen@chromium.org</owner>
-  <owner>bling-fundamentals@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>bling-fundamentals@9oo91e.qjz9zk</owner>
   <summary>
     This metric is only recorded on iOS. Same as Memory.Browser.MemoryFootprint
     but only recorded when UIApplication.sharedApplication.applicationState is
@@ -1060,8 +1060,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.MemoryFootprint.Active.Over200MBWatermark"
     enum="BooleanGreaterOrEqualThan200MB" expires_after="2026-04-29">
-  <owner>justincohen@chromium.org</owner>
-  <owner>bling-fundamentals@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>bling-fundamentals@9oo91e.qjz9zk</owner>
   <summary>
     This metric is only recorded on iOS when
     UIApplication.sharedApplication.applicationState is
@@ -1076,8 +1076,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.MemoryFootprint.Background" units="MB"
     expires_after="2026-04-29">
-  <owner>justincohen@chromium.org</owner>
-  <owner>bling-fundamentals@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>bling-fundamentals@9oo91e.qjz9zk</owner>
   <summary>
     This metric is only recorded on iOS. Same as Memory.Browser.MemoryFootprint
     but only recorded when UIApplication.sharedApplication.applicationState is
@@ -1092,8 +1092,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.MemoryFootprint.Inactive" units="MB"
     expires_after="2026-04-29">
-  <owner>justincohen@chromium.org</owner>
-  <owner>bling-fundamentals@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>bling-fundamentals@9oo91e.qjz9zk</owner>
   <summary>
     This metric is only recorded on iOS. Same as Memory.Browser.MemoryFootprint
     but only recorded when UIApplication.sharedApplication.applicationState is
@@ -1105,8 +1105,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.MemoryFootprint.NumOpenTabs" units="tabs"
     expires_after="2026-04-29">
-  <owner>justincohen@chromium.org</owner>
-  <owner>rkgibson@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>rkgibson@9oo91e.qjz9zk</owner>
   <summary>
     Investigation into crbug.com/1102494 shows that OverscrollActionsController
     is allocating thousands of objects in it's -initWithScrollView:. This is
@@ -1120,8 +1120,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.MemoryFootprint.OnBackground" units="MiB"
     expires_after="2026-04-29">
-  <owner>justincohen@chromium.org</owner>
-  <owner>bling-fundamentals@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>bling-fundamentals@9oo91e.qjz9zk</owner>
   <summary>
     This metric is only recorded on iOS. Same as Memory.Browser.MemoryFootprint
     but recorded right after the app transitions into background. According to
@@ -1132,8 +1132,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.MemoryFootprint.Startup" units="MB"
     expires_after="2026-04-29">
-  <owner>justincohen@chromium.org</owner>
-  <owner>bling-fundamentals@google.com</owner>
+  <owner>justincohen@ch40m1um.qjz9zk</owner>
+  <owner>bling-fundamentals@9oo91e.qjz9zk</owner>
   <summary>
     This metric is only recorded on iOS. Same as Memory.Browser.MemoryFootprint
     but recorded during startup after the deferred initialization blocks queue
@@ -1145,8 +1145,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>erikchen@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A rough estimate of the private memory footprint of the browser process.
@@ -1168,8 +1168,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.PrivateSwapFootprint" units="MB"
     expires_after="2026-05-03">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     An amount of private memory of the browser process placed in swap (VmSwap).
     Available on Android, Linux and ChromeOS.
@@ -1182,7 +1182,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="Memory.Browser.ResidentSet" units="MiB" expires_after="never">
 <!-- expires-never: Generic system health metric used to diagnose various performance issues. -->
 
-  <owner>fdoray@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the resident memory in the browser process. This is influenced
     by factors we control (e.g. memory that is not accessed can be swapped) and
@@ -1204,7 +1204,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Browser.SharedMemoryFootprint" units="MB"
     expires_after="2026-05-03">
-  <owner>erikchen@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the shared memory footprint of the browser process.
 
@@ -1219,8 +1219,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.CommitAvailableMB" units="MB"
     expires_after="2026-05-10">
-  <owner>aattar@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>aattar@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Reported for Windows only. This represents the amount of virtual memory
     currently available for the system to commit, measured in megabytes. This
@@ -1233,8 +1233,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Memory.CommitLimitMB" units="MB" expires_after="2026-05-10">
-  <owner>aattar@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>aattar@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Reported for Windows only. This represents the total amount of virtual
     memory that can be committed on the system. Virtual memory includes both
@@ -1247,8 +1247,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.CommitPercentageUsed" units="%"
     expires_after="2026-04-26">
-  <owner>aattar@google.com</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>aattar@9oo91e.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     Reported for Windows only. This metric provides a clear picture of memory
     utilization by expressing the currently committed memory as a percentage of
@@ -1260,8 +1260,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Discardable.FreelistSize.Foreground" units="KiB"
     expires_after="2023-03-05">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Freelist size used by ClientDiscardableMemoryManager in the foreground only.
     Recorded during |OnMemoryDump|.
@@ -1270,8 +1270,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Discardable.LargeAllocationFromFreelist"
     enum="BooleanLargeAllocationFromFreelist" expires_after="2023-03-19">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Boolean metric which tracks whether or not large chunks of discardable
     memory are allocated from the freelist or via IPC.
@@ -1280,8 +1280,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Discardable.LockingSuccess"
     enum="BooleanLockingSuccess" expires_after="2023-05-07">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Boolean metric which tracks whether or not discardable memory had already
     been discarded when an attempt is made to lock it.
@@ -1290,8 +1290,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Discardable.Size.Foreground" units="KiB"
     expires_after="2023-03-05">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Effective memory used by ClientDiscardableMemoryManager in the foreground
     only. Recorded during |OnMemoryDump|.
@@ -1300,8 +1300,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Discardable.VirtualSize.Foreground" units="KiB"
     expires_after="2023-03-19">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Virtual memory used by ClientDiscardableMemoryManager in the foreground
     only. Recorded during |OnMemoryDump|.
@@ -1310,8 +1310,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.DiscardableAllocationSize" units="KB"
     expires_after="2023-03-19">
-  <owner>reveman@chromium.org</owner>
-  <owner>thiabaud@google.com</owner>
+  <owner>reveman@ch40m1um.qjz9zk</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
   <summary>
     The discardable memory allocation size in KB. Recorded each time a new
     discardable memory instance is created.
@@ -1320,8 +1320,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.AvailableMemoryMB" units="MB"
     expires_after="2025-11-16">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of available physical memory on the system as reported by
     base::SysInfo::AmountOfAvailablePhysicalMemory().
@@ -1332,8 +1332,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.AvailableMemoryPercent" units="%"
     expires_after="2026-05-24">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The percentage of physical memory on the system considered
     &quot;available&quot; by base::SysInfo::AmountOfAvailablePhysicalMemory()
@@ -1346,11 +1346,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Browser2.Custom{ProcessMemoryAllocatorCustom2}"
     units="bytes" expires_after="2026-05-17">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The browser process's memory usage reported by the memory instrumentation
     service in bytes.
@@ -1363,9 +1363,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Browser2.Small{ProcessMemoryAllocatorSmall2}"
     units="KB" expires_after="2026-03-29">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The browser process's memory usage reported by the memory instrumentation
     service in KB.
@@ -1378,11 +1378,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Browser2.Tiny{ProcessMemoryAllocatorTiny2}"
     units="bytes" expires_after="2025-09-21">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The browser process's memory usage reported by the memory instrumentation
     service in bytes.
@@ -1394,9 +1394,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Browser2{ProcessMemoryAllocator2}"
     units="MB" expires_after="2026-05-17">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The browser process's memory usage reported by the memory instrumentation
     service in MB.
@@ -1409,11 +1409,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Extension2.Custom{ProcessMemoryAllocatorCustom2}"
     units="bytes" expires_after="2026-01-10">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The extension process's memory usage reported by the memory instrumentation
     service in bytes.
@@ -1426,9 +1426,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Extension2.Small{ProcessMemoryAllocatorSmall2}"
     units="KB" expires_after="2025-10-12">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The extension process's memory usage reported by the memory instrumentation
     service in KB.
@@ -1441,11 +1441,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Extension2.Tiny{ProcessMemoryAllocatorTiny2}"
     units="bytes" expires_after="2026-01-10">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The extension process's memory usage reported by the memory instrumentation
     service in bytes.
@@ -1457,9 +1457,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Extension2{ProcessMemoryAllocator2}"
     units="MB" expires_after="2026-05-17">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The extension process's memory usage reported by the memory instrumentation
     service in MB.
@@ -1472,11 +1472,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Gpu2.Custom{ProcessMemoryAllocatorCustom2}"
     units="bytes" expires_after="2026-03-29">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The gpu process's memory usage reported by the memory instrumentation
@@ -1489,9 +1489,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Gpu2.Small{ProcessMemoryAllocatorSmall2}"
     units="KB" expires_after="2026-04-05">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The gpu process's memory usage reported by the memory instrumentation
@@ -1504,11 +1504,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Gpu2.Tiny{ProcessMemoryAllocatorTiny2}"
     units="bytes" expires_after="2025-05-25">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The gpu process's memory usage reported by the memory instrumentation
@@ -1521,9 +1521,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Gpu2{ProcessMemoryAllocator2}" units="MB"
     expires_after="2026-04-05">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     The gpu process's memory usage reported by the memory instrumentation
@@ -1536,8 +1536,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.MacAvailableMemoryPercentFreePageCache2"
     units="%" expires_after="2026-05-24">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The percentage of physical memory on the system considered
     &quot;available&quot; by base::SysInfo::AmountOfAvailablePhysicalMemory()
@@ -1552,8 +1552,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.MacFileBackedMemoryMB2" units="MB"
     expires_after="2025-03-09">
-  <owner>anthonyvd@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>anthonyvd@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of memory reported as &quot;file-backed&quot; or associated to
     &quot;external_pages&quot; by vm_stat.
@@ -1565,11 +1565,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.NetworkService2.Custom{ProcessMemoryAllocatorCustom2}"
     units="bytes" expires_after="2026-01-10">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The network service process's memory usage reported by the memory
     instrumentation service in bytes.
@@ -1582,11 +1582,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.NetworkService2.Small{ProcessMemoryAllocatorSmall2}"
     units="KiB" expires_after="2026-01-10">
-  <owner>mmenke@chromium.org</owner>
-  <owner>morlovich@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>mmenke@ch40m1um.qjz9zk</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The network service process's memory usage reported by the memory
     instrumentation service in KiB.
@@ -1599,11 +1599,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.NetworkService2.Tiny{ProcessMemoryAllocatorTiny2}"
     units="bytes" expires_after="2025-05-25">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The network service process's memory usage reported by the memory
     instrumentation service in bytes.
@@ -1615,11 +1615,11 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.NetworkService2{ProcessMemoryAllocator2}"
     units="MiB" expires_after="2026-05-17">
-  <owner>mmenke@chromium.org</owner>
-  <owner>morlovich@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>mmenke@ch40m1um.qjz9zk</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The network service process's memory usage reported by the memory
     instrumentation service in MiB.
@@ -1631,8 +1631,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Renderer.AvailableMemoryAfterOOM"
     units="MB" expires_after="2026-05-10">
-  <owner>etiennep@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of available memory on the system as reported by MemAvailable
     from /proc/meminfo when a foreground renderer OOM occurs. This is recorded
@@ -1643,8 +1643,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Renderer.AvailableMemoryBeforeOOM"
     units="MB" expires_after="2026-05-10">
-  <owner>etiennep@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of available memory on the system as reported by MemAvailable
     from /proc/meminfo when a foreground renderer OOM occurs. This is the last
@@ -1655,8 +1655,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Renderer.HighestPrivateMemoryFootprint"
     units="MB" expires_after="2025-11-02">
-  <owner>tasak@google.com</owner>
-  <owner>mikt@chromium.org</owner>
+  <owner>tasak@9oo91e.qjz9zk</owner>
+  <owner>mikt@ch40m1um.qjz9zk</owner>
   <summary>
     The highest private memory footprint of a renderer process in (X mins after
     the first page navigation, Y mins after the first page navigation]. (X, Y]
@@ -1674,8 +1674,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Renderer.SwapFreeAfterOOM" units="MB"
     expires_after="2026-05-03">
-  <owner>etiennep@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     Amount of swap space as reported by SwapFree from /proc/meminfo when a
     foreground renderer OOM occurs. This is recorded during OOM handling, it is
@@ -1686,8 +1686,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Renderer.SwapFreeBeforeOOM" units="MB"
     expires_after="2026-05-10">
-  <owner>etiennep@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     Amount of swap space as reported by SwapFree from /proc/meminfo when a
     foreground renderer OOM occurs. This is the last recorded metric by renderer
@@ -1697,8 +1697,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Renderer.TotalMemoryAfterOOM" units="MB"
     expires_after="2026-05-10">
-  <owner>etiennep@chromium.org</owner>
-  <owner>fdoray@chromium.org</owner>
+  <owner>etiennep@ch40m1um.qjz9zk</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The total amount of memory on the system as reported by MemTotal from
     /proc/meminfo when a foreground renderer OOM occurs. This is recorded during
@@ -1710,11 +1710,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Renderer2.Custom{ProcessMemoryAllocatorCustom2}"
     units="bytes" expires_after="2026-01-10">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The renderer process's memory usage reported by the memory instrumentation
     service in bytes.
@@ -1727,9 +1727,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Renderer2.Small{ProcessMemoryAllocatorSmall2}"
     units="KB" expires_after="2026-03-29">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The renderer process's memory usage reported by the memory instrumentation
     service in KB.
@@ -1742,11 +1742,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Renderer2.Tiny{ProcessMemoryAllocatorTiny2}"
     units="bytes" expires_after="2026-01-25">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The renderer process's memory usage reported by the memory instrumentation
     service in bytes.
@@ -1758,9 +1758,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Renderer2{ProcessMemoryAllocator2}"
     units="MB" expires_after="2026-04-05">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The renderer process's memory usage reported by the memory instrumentation
     service in MB.
@@ -1773,8 +1773,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.UserLevelMemoryPressureSignal.RendererPrivateMemoryFootprintBefore"
     units="MB" expires_after="2022-05-01">
-  <owner>keishi@chromium.org</owner>
-  <owner>tasak@chromium.org</owner>
+  <owner>keishi@ch40m1um.qjz9zk</owner>
+  <owner>tasak@ch40m1um.qjz9zk</owner>
   <summary>
     The renderer process' private memory footprint right before a memory
     pressure signal is generated.
@@ -1791,8 +1791,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.UserLevelMemoryPressureSignal.TotalPrivateMemoryFootprintVisibleOrHigherPriorityRenderersAfter"
     units="MB" expires_after="2024-05-05">
-  <owner>tasak@google.com</owner>
-  <owner>chrome-memory-tok@google.com</owner>
+  <owner>tasak@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory-tok@9oo91e.qjz9zk</owner>
   <summary>
     The total private memory footprint excluding lower priority renderers' 10
     seconds after a user-level memory pressure signal is generated. Recorded on
@@ -1803,8 +1803,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.UserLevelMemoryPressureSignal.TotalPrivateMemoryFootprintVisibleOrHigherPriorityRenderersBefore"
     units="MB" expires_after="2024-05-05">
-  <owner>tasak@google.com</owner>
-  <owner>chrome-memory-tok@google.com</owner>
+  <owner>tasak@9oo91e.qjz9zk</owner>
+  <owner>chrome-memory-tok@9oo91e.qjz9zk</owner>
   <summary>
     The total private memory footprint excluding lower priority renderers' right
     before a user-level memory pressure signal is generated. Recorded on
@@ -1822,11 +1822,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Utility2.Custom{ProcessMemoryAllocatorCustom2}"
     units="bytes" expires_after="2026-01-10">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The utility process's memory usage reported by the memory instrumentation
     service in bytes.
@@ -1839,9 +1839,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Utility2.Small{ProcessMemoryAllocatorSmall2}"
     units="KB" expires_after="2026-02-01">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The utility process's memory usage reported by the memory instrumentation
     service in KB.
@@ -1854,11 +1854,11 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Experimental.Utility2.Tiny{ProcessMemoryAllocatorTiny2}"
     units="bytes" expires_after="2025-05-25">
-  <owner>sashamcintosh@chromium.org</owner>
-  <owner>chromeos-gfx@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>sashamcintosh@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-gfx@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The utility process's memory usage reported by the memory instrumentation
     service in bytes.
@@ -1870,9 +1870,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Experimental.Utility2{ProcessMemoryAllocator2}"
     units="MB" expires_after="2026-01-10">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     The utility process's memory usage reported by the memory instrumentation
     service in MB.
@@ -1884,8 +1884,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Extension.PrivateMemoryFootprint" units="MB"
     expires_after="2026-05-03">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the private memory footprint of the extension process.
 
@@ -1905,7 +1905,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Generic system health metric used to diagnose various performance issues. -->
 
-  <owner>fdoray@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the resident memory in an extension process. This is influenced
     by factors we control (e.g. memory that is not accessed can be swapped) and
@@ -1927,8 +1927,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Gpu.MappingsCount" units="count"
     expires_after="2026-05-03">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     How many memory mappings are present in the process, at the time of
     recording.
@@ -1940,8 +1940,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.GPU.PeakMemoryAllocationSource2.{Usage}.{Source}"
     units="MB" expires_after="2026-05-24">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The maximum amount of memory of the GPU process allocated by {Source} during
     the following user interaction: {Usage}.
@@ -1960,8 +1960,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.GPU.PeakMemoryUsage2.{Usage}" units="MB"
     expires_after="2026-05-24">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     The maximum amount of memory of the GPU process during the following user
     interaction: {Usage}.
@@ -1973,9 +1973,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A rough estimate of the private memory footprint of the gpu process.
@@ -2007,7 +2007,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="Memory.Gpu.ResidentSet" units="MiB" expires_after="never">
 <!-- expires-never: Generic system health metric used to diagnose various performance issues. -->
 
-  <owner>fdoray@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the resident memory in the GPU process. This is influenced by
     factors we control (e.g. memory that is not accessed can be swapped) and
@@ -2029,8 +2029,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Gpu.SharedMemoryFootprint" units="MB"
     expires_after="2026-04-19">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the shared memory footprint of the gpu process.
 
@@ -2046,11 +2046,11 @@ chromium-metrics-reviews@google.com.
 <histogram name="Memory.Graphics" units="MB" expires_after="never">
 <!-- expires-never: "heartbeat" metric (internal: used for chromeos memory) -->
 
-  <owner>hajimehoshi@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>kenjibaheux@google.com</owner>
-  <owner>kouhei@chromium.org</owner>
-  <owner>bgeffon@chromium.org</owner>
+  <owner>hajimehoshi@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>kenjibaheux@9oo91e.qjz9zk</owner>
+  <owner>kouhei@ch40m1um.qjz9zk</owner>
+  <owner>bgeffon@ch40m1um.qjz9zk</owner>
   <summary>
     System-wide graphics driver memory consumption. Recorded on Chrome OS for
     platforms where it is exposed by the kernel (for example, Intel i915 and
@@ -2060,8 +2060,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.LowMemoryKiller.Count" units="low-memory kills"
     expires_after="2026-05-03">
-  <owner>khmel@google.com</owner>
-  <owner>vovoy@google.com</owner>
+  <owner>khmel@9oo91e.qjz9zk</owner>
+  <owner>vovoy@9oo91e.qjz9zk</owner>
   <summary>
     Cumulative count of low memory kills in one user session. This is recorded
     by MemoryKillsMonitor every time a low memory kill occurs.
@@ -2070,8 +2070,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.LowMemoryKiller.FirstKillLatency" units="ms"
     expires_after="2024-12-08">
-  <owner>khmel@google.com</owner>
-  <owner>vovoy@google.com</owner>
+  <owner>khmel@9oo91e.qjz9zk</owner>
+  <owner>vovoy@9oo91e.qjz9zk</owner>
   <summary>
     When Chrome OS is in low memory state, TabManager kills some victims to free
     memory. This value is the elapsed time between TabManager receiving the low
@@ -2081,15 +2081,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.LowMemoryKiller.FreedSize" units="KB"
     expires_after="2024-07-21">
-  <owner>khmel@google.com</owner>
-  <owner>vovoy@google.com</owner>
+  <owner>khmel@9oo91e.qjz9zk</owner>
+  <owner>vovoy@9oo91e.qjz9zk</owner>
   <summary>The memory size freed by each low memory kill event.</summary>
 </histogram>
 
 <histogram name="Memory.MemoryDumpOutcome" enum="RequestOutcome"
     expires_after="2026-04-12">
-  <owner>fdoray@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The outcome of memory dump request made to emit memory metrics. Recorded at
     Poisson sampled time intervals with a mean of 5 minutes on Android and 30
@@ -2102,8 +2102,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.NativeLibrary.MappedAndResidentMemoryFootprint3"
     units="KB" expires_after="2026-04-05">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the resident memory for the native library code across all
     processes. This metric is computed by parsing proc/self/pagemap and counting
@@ -2118,8 +2118,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.NativeLibrary.MappedAndResidentMemoryFootprintCollectionStatus"
     enum="MappedAndResidentPagesDumpState" expires_after="2024-02-04">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     Result of an attempt to read /proc/self/pagemap when determining the amount
     of resident memory mapped by the current process. Reading the file is
@@ -2134,8 +2134,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.NativeLibrary.NotResidentOrderedCodeMemoryFootprint"
     units="KB" expires_after="2024-04-28">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the native library code which was ordered, yet is not resident
     in memory, across all processes. This metric is computed by parsing
@@ -2149,8 +2149,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.NativeLibrary.ResidentNotOrderedCodeMemoryFootprint"
     units="KB" expires_after="2024-02-04">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the native library code which is outside the ordered section,
     yet is resident in memory, across all processes. This metric is computed by
@@ -2165,10 +2165,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.NetworkService.PrivateMemoryFootprint" units="MiB"
     expires_after="2026-05-24">
-  <owner>mmenke@chromium.org</owner>
-  <owner>morlovich@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>mmenke@ch40m1um.qjz9zk</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the private memory footprint of the network service
     process.
@@ -2187,10 +2187,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.NetworkService.PrivateSwapFootprint" units="MiB"
     expires_after="2023-01-10">
-  <owner>mmenke@chromium.org</owner>
-  <owner>morlovich@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>mmenke@ch40m1um.qjz9zk</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     An amount of private memory of the network service process placed in swap
     (VmSwap). Available on Android, Linux and ChromeOS.
@@ -2204,10 +2204,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.NetworkService.SharedMemoryFootprint" units="MiB"
     expires_after="2025-10-26">
-  <owner>mmenke@chromium.org</owner>
-  <owner>morlovich@chromium.org</owner>
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>mmenke@ch40m1um.qjz9zk</owner>
+  <owner>morlovich@ch40m1um.qjz9zk</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the shared memory footprint of the network service
     process.
@@ -2225,14 +2225,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.OOMKills.Count" units="kills"
     expires_after="2026-05-24">
-  <owner>vovoy@google.com</owner>
-  <owner>wvk@google.com</owner>
+  <owner>vovoy@9oo91e.qjz9zk</owner>
+  <owner>wvk@9oo91e.qjz9zk</owner>
   <summary>Cumulative count of OOM kills in one user session.</summary>
 </histogram>
 
 <histogram name="Memory.OOMKills.Daily" units="kills"
     expires_after="2026-05-24">
-  <owner>vovoy@google.com</owner>
+  <owner>vovoy@9oo91e.qjz9zk</owner>
   <owner>src/chromeos/ash/components/memory/OWNERS</owner>
   <summary>
     The number of OOM kills since last emit. The emit interval is at least 24
@@ -2242,8 +2242,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.OnDiskSize.5min" units="KiB"
     expires_after="2024-06-30">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Size of encoded image data of ParkableImages that are on disk. Collected
     once, 5 minutes after the first ParkableImage is created.
@@ -2254,8 +2254,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.Read.Latency" units="microseconds"
     expires_after="2024-06-30">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded each time a ParkableImage is read from disk. Records the time taken
     to read a ParkableImage from disk. Note: This metric drops reports on
@@ -2269,8 +2269,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.Read.Throughput" units="MiBps"
     expires_after="2024-06-30">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded each time a ParkableImage is read from disk. Records the throughput
     of reading the ParkableImage from disk, in MiB/s.
@@ -2279,8 +2279,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.TotalReadTime.5min" units="ms"
     expires_after="2025-02-10">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Total time spent reading images from disk. Collected once, 5 minutes after
     the first ParkableImage is created.
@@ -2291,8 +2291,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.TotalSize.5min" units="KiB"
     expires_after="2024-06-30">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Total size of encoded image data of ParkableImages. Collected once, 5
     minutes after the first ParkableImage is created.
@@ -2303,8 +2303,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.TotalWriteTime.5min" units="ms"
     expires_after="2024-06-30">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Total time spent writing images to disk. Collected once, 5 minutes after the
     first ParkableImage is created.
@@ -2313,8 +2313,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.UnparkedSize.5min" units="KiB"
     expires_after="2024-09-22">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Size of encoded image data of ParkableImages that are not written to disk.
     Collected once, 5 minutes after the first ParkableImage is created.
@@ -2325,8 +2325,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.Write.Latency" units="microseconds"
     expires_after="2024-06-30">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded each time a ParkableImage is written to disk. Records the time
     taken to write the ParkableImage to disk. Note: This metric drops reports on
@@ -2340,8 +2340,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableImage.Write.Size" units="KiB"
     expires_after="2024-06-30">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded each time a ParkableImage is written to disk. Records the size of
     the write, in KiB.
@@ -2352,8 +2352,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.Compression.Latency"
     units="microseconds" expires_after="2026-05-03">
-  <owner>lizeb@chromium.org</owner>
-  <owner>thiabaud@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
   <summary>
     Time to compress a ParkableString, in us. Note: This metric drops reports on
     clients with low-resolution clocks, which means these reports will be biased
@@ -2364,8 +2364,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.Compression.SizeKb" units="KB"
     expires_after="2025-12-07">
-  <owner>lizeb@chromium.org</owner>
-  <owner>thiabaud@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
   <summary>
     Size of a compressed ParkableString, recorded at compression time.
   </summary>
@@ -2373,8 +2373,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.Decompression.Latency"
     units="microseconds" expires_after="2026-02-22">
-  <owner>lizeb@chromium.org</owner>
-  <owner>thiabaud@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
   <summary>
     Time to decompress a ParkableString, in us. Note: This metric drops reports
     on clients with low-resolution clocks, which means these reports will be
@@ -2387,8 +2387,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.Decompression.ThroughputMBps"
     units="MBps" expires_after="2025-02-10">
-  <owner>lizeb@chromium.org</owner>
-  <owner>thiabaud@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
   <summary>
     Original size of a compressed ParkableString, recorded at decompression
     time.
@@ -2399,8 +2399,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.DiskReadTime.5min" units="ms"
     expires_after="2025-06-22">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     Total main thread time used by ParkableStrings for reading over the first 5
     minutes of a renderer lifetime. Starting time is from the first
@@ -2410,8 +2410,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.DiskWriteTime.5min" units="ms"
     expires_after="2025-02-16">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     Total time used by ParkableStrings for writing to disk over the first 5
     minutes of a renderer lifetime. Starting time is from the first
@@ -2423,8 +2423,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.OnDiskSizeKb.5min" units="KB"
     expires_after="2026-05-24">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     Total size of ParkableStrings discarded to disk, excluding allocator waste,
     in KB. Recorded once, 5 minutes after the first ParkableString is added to a
@@ -2437,8 +2437,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.Read.Latency" units="microseconds"
     expires_after="2026-04-26">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     Time to read a ParkableString from disk, in us. Note: This metric drops
     reports on clients with low-resolution clocks, which means these reports
@@ -2451,8 +2451,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.TotalParkingThreadTime.5min" units="ms"
     expires_after="2025-02-23">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     Total thread time (on background threads) used by ParkableStrings for
     compression over the first 5 minutes of a renderer lifetime. Starting time
@@ -2463,8 +2463,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ParkableString.TotalUnparkingTime.5min" units="ms"
     expires_after="2025-06-29">
-  <owner>lizeb@chromium.org</owner>
-  <owner>pasko@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>pasko@ch40m1um.qjz9zk</owner>
   <summary>
     Total time used by ParkableStrings for unparking over the first 5 minutes of
     a renderer lifetime. Starting time is from the first ParkableString being
@@ -2475,8 +2475,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.PartitionAlloc.PartitionRoot.ExtrasSize" units="bytes"
     expires_after="2025-10-12">
-  <owner>keishi@chromium.org</owner>
-  <owner>kdlee@chromium.org</owner>
+  <owner>keishi@ch40m1um.qjz9zk</owner>
+  <owner>kdlee@ch40m1um.qjz9zk</owner>
   <summary>
     Size of the extras configured for PartitionAlloc's `PartitionRoot` struct.
     This is specific to the main partition, which powers the bulk of
@@ -2490,8 +2490,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.PartitionAlloc.PeriodicPurge.Subsampled"
     units="microseconds" expires_after="2026-10-26">
-  <owner>yukishiino@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>yukishiino@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Time it takes for PartitionAlloc's periodic purge to run once. Collected at
     each purge, for all process types.
@@ -2505,8 +2505,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.PreFreeze2.RecordMetricsFailureType"
     enum="PreFreezeMetricsFailureType" expires_after="2025-06-08">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a pre-freeze notification arrives or when we try to record
     metrics (after pre-freeze trimming should have finished) and fail.
@@ -2515,8 +2515,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.PreFreeze2{Process}.PrivateMemoryFootprint.{Timing}"
     units="MiB" expires_after="2026-04-26">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     The private memory footprint of {Process}, recorded when we get a
     notification that the application is about to be frozen. {Timing} Recorded
@@ -2529,8 +2529,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.PreFreeze2{Process}.Vulkan.{Timing}" units="MiB"
     expires_after="2025-08-10">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     The Vulkan memory usage of {Process}, recorded when we get a notification
     that the application is about to be frozen. {Timing} Recorded only on
@@ -2545,8 +2545,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Generic system health metric used to diagnose various performance issues. -->
 
-  <owner>fdoray@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The time spent in each memory pressure state, in seconds. Recorded when the
     memory pressure state changes, at shutdown, or when it hasn't been recorded
@@ -2560,8 +2560,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.PressureWindowDuration.{Type}" units="ms"
     expires_after="2026-05-03">
-  <owner>fdoray@chromium.org</owner>
-  <owner>catan-team@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>catan-team@ch40m1um.qjz9zk</owner>
   <summary>
     The time spent in each of the memory pressure state. Recorded when
     transitioning from a memory pressure state to the other and when exiting
@@ -2577,8 +2577,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.ProcessCount2" units="processes"
     expires_after="2026-05-03">
-  <owner>creis@chromium.org</owner>
-  <owner>nasko@chromium.org</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>nasko@ch40m1um.qjz9zk</owner>
   <summary>
     The count of all active processes.
 
@@ -2589,8 +2589,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Renderer.EvictedLockedResources.{Source}" units="KB"
     expires_after="2026-03-01">
-  <owner>jonross@chromium.org</owner>
-  <owner>chrome-gpu-memory@google.com</owner>
+  <owner>jonross@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-memory@9oo91e.qjz9zk</owner>
   <summary>
     The estimated memory size of viz::TransferableResources that are locked
     against deletion. This is reported by a ClientResourceProvider once it has
@@ -2624,8 +2624,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Renderer.MappingsCount" units="count"
     expires_after="2026-03-01">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     How many memory mappings are present in the process, at the time of
     recording.
@@ -2639,10 +2639,10 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>speed-metrics-dev@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>speed-metrics-dev@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A rough estimate of the private memory footprint of the renderer process.
@@ -2658,14 +2658,14 @@ chromium-metrics-reviews@google.com.
     different nature of memory management on each platform.
 
     Do not modify this metric in any way without contacting
-    speed-metrics-dev@chromium.org AND chrome-analysis-team@google.com.
+    speed-metrics-dev@ch40m1um.qjz9zk AND chrome-analysis-team@9oo91e.qjz9zk.
   </summary>
 </histogram>
 
 <histogram name="Memory.Renderer.PrivateSwapFootprint" units="MB"
     expires_after="2026-05-03">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     An amount of private memory of the renderer process placed in swap (VmSwap).
     Available on Android, Linux and ChromeOS.
@@ -2678,7 +2678,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="Memory.Renderer.ResidentSet" units="MiB" expires_after="never">
 <!-- expires-never: Generic system health metric used to diagnose various performance issues. -->
 
-  <owner>fdoray@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the resident memory in a renderer process. This is influenced by
     factors we control (e.g. memory that is not accessed can be swapped) and
@@ -2700,8 +2700,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Renderer.SharedMemoryFootprint" units="MB"
     expires_after="2024-03-24">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the shared memory footprint of the renderer process.
 
@@ -2716,8 +2716,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.RendererProcessCount2" units="processes"
     expires_after="2026-05-24">
-  <owner>creis@chromium.org</owner>
-  <owner>nasko@chromium.org</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>nasko@ch40m1um.qjz9zk</owner>
   <summary>
     The count of active renderer processes. Excludes renderers hosting
     chrome-extension:// and/or chrome:// URLs.
@@ -2735,10 +2735,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.RenderProcessHost.Count2.All" units="processes"
     expires_after="2026-04-26">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
-  <owner>nasko@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>nasko@ch40m1um.qjz9zk</owner>
   <summary>
     The count of all renderer processes. Covers all renderer processes,
     including ones hosting web content (i.e. http(s):// and/or file://),
@@ -2755,10 +2755,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.RenderProcessHost.Count2.InitializedAndNotDead"
     units="processes" expires_after="2026-04-19">
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
-  <owner>lukasza@chromium.org</owner>
-  <owner>nasko@chromium.org</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
+  <owner>lukasza@ch40m1um.qjz9zk</owner>
+  <owner>nasko@ch40m1um.qjz9zk</owner>
   <summary>
     The count of active renderer processes. Recorded once per UMA ping. Covers
     all renderer processes, including ones hosting web content (i.e. http(s)://
@@ -2775,9 +2775,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.RenderProcessHost.Count2.OriginAgentClusterOverhead"
     units="processes" expires_after="2026-04-05">
-  <owner>wjmaclean@chromium.org</owner>
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
+  <owner>wjmaclean@ch40m1um.qjz9zk</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
   <summary>
     An estimate of additional processes created due to origin-keyed processes,
     including OriginAgentCluster (OAC) headers and OriginKeyedProcessesByDefault
@@ -2800,9 +2800,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.RenderProcessHost.Count2.SandboxedIframeOverhead"
     units="processes" expires_after="2026-04-05">
-  <owner>wjmaclean@chromium.org</owner>
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
+  <owner>wjmaclean@ch40m1um.qjz9zk</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
   <summary>
     The number of renderer processes that represent sandboxed iframes, computed
     by counting the number of RenderProcessHosts allocated to them. This will be
@@ -2813,9 +2813,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.RenderProcessHost.Percent.OriginAgentClusterOverhead"
     units="%" expires_after="2026-04-26">
-  <owner>wjmaclean@chromium.org</owner>
-  <owner>alexmos@chromium.org</owner>
-  <owner>creis@chromium.org</owner>
+  <owner>wjmaclean@ch40m1um.qjz9zk</owner>
+  <owner>alexmos@ch40m1um.qjz9zk</owner>
+  <owner>creis@ch40m1um.qjz9zk</owner>
   <summary>
     The percentage of the total renderer process count that is due to
     origin-keyed processes, based on the overhead estimate from
@@ -2837,8 +2837,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.RunningOrSelfCompact.Renderer.Cancellation.Reason"
     enum="SelfCompactionCancellationReason" expires_after="2026-04-12">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     The reason that self-compaction or running-compaction was cancelled.
     Recorded once each time compaction is cancelled while running. This metric
@@ -2848,8 +2848,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.StackSamplingProfiler.StackSampleSize2" units="KB"
     expires_after="2026-04-26">
-  <owner>iby@chromium.org</owner>
-  <owner>chromeos-data-eng@google.com</owner>
+  <owner>iby@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-data-eng@9oo91e.qjz9zk</owner>
   <summary>
     The size of the stack copied during a stack profiler capture. One sample per
     199 stack captures. Only recorded by clients in the stack-sampled metrics
@@ -2859,8 +2859,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.System.MemAvailableMB" units="MB"
     expires_after="2026-05-03">
-  <owner>andreaorru@chromium.org</owner>
-  <owner>hidehiko@chromium.org</owner>
+  <owner>andreaorru@ch40m1um.qjz9zk</owner>
+  <owner>hidehiko@ch40m1um.qjz9zk</owner>
   <summary>
     System-wide estimate of memory available in ChromeOS, without swapping.
     Calculated from MemFree, SReclaimable, the size of the file LRU lists, and
@@ -2871,8 +2871,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Memory.System.MemUsedMB" units="MB" expires_after="2026-05-03">
-  <owner>andreaorru@chromium.org</owner>
-  <owner>hidehiko@chromium.org</owner>
+  <owner>andreaorru@ch40m1um.qjz9zk</owner>
+  <owner>hidehiko@ch40m1um.qjz9zk</owner>
   <summary>
     System-wide estimate of memory used in ChromeOS, calculated as the
     difference between the amount of total and available memory.
@@ -2882,8 +2882,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.SystemMemoryLists.ExhaustedIntervalsPerThirtySeconds.{PageList}"
     units="intervals" expires_after="2026-07-13">
-  <owner>spvm@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>spvm@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Recorded on Windows only. Every 100ms, the size of the system memory lists
     are queried (and if this query fails, the entire process is cancelled and
@@ -2900,8 +2900,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.SystemMemoryLists.QueryFailureStatus" enum="NTSTATUS"
     expires_after="2026-07-13">
-  <owner>spvm@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>spvm@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Recorded on Windows only. The status if unsuccessful of querying for the
     size of system memory lists. If Recorded at-most once per startup 100ms
@@ -2913,8 +2913,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.SystemMemoryLists.TotalIntervalsRecorded"
     units="intervals" expires_after="2026-07-13">
-  <owner>spvm@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>spvm@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     Recorded on Windows only. The SystemMemoryPressureEvaluator attempts to
     query the size of the system memory lists 300 times per 30 seconds. This
@@ -2926,8 +2926,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.SystemMemoryLists.{PageCount}Count" units="pages"
     expires_after="2026-07-13">
-  <owner>spvm@google.com</owner>
-  <owner>etienneb@google.com</owner>
+  <owner>spvm@9oo91e.qjz9zk</owner>
+  <owner>etienneb@9oo91e.qjz9zk</owner>
   <summary>
     The size of the system memory list of {PageCount}. Recorded on Windows only.
     Recorded every 30s, after browser main message loop start.
@@ -2941,8 +2941,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.GpuMappedMemory" units="MB"
     expires_after="2026-05-24">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-memory@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory@ch40m1um.qjz9zk</owner>
   <summary>
     Total size of all mapped memory buffers for GPU to/from client transfers.
 
@@ -2953,8 +2953,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.HibernatedCanvas.OriginalSize" units="MB"
     expires_after="2026-05-24">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-memory@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory@ch40m1um.qjz9zk</owner>
   <summary>
     Total size of all hibernated canvases across all renderers, prior to
     compression.
@@ -2966,8 +2966,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.HibernatedCanvas.Size" units="MB"
     expires_after="2026-05-24">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-memory@chromium.org</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory@ch40m1um.qjz9zk</owner>
   <summary>
     Total size of all hibernated canvases across all renderers.
 
@@ -2980,9 +2980,9 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: guiding metric (internal: go/chrome-browser-guiding-metrics) -->
 
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <improvement direction="LOWER_IS_BETTER"/>
   <summary>
     A rough estimate of the private memory footprint of all processes.
@@ -3004,8 +3004,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.PrivateMemoryFootprintExcludingWaivedRenderers"
     units="MB" expires_after="2026-05-24">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the private memory footprint of all processes on Android
     ignoring Renderers with only Waived process bindings.
@@ -3018,8 +3018,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Total.PrivateMemoryFootprintVisibleOrHigherPriorityRenderers"
     units="MB" expires_after="2026-05-24">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the private memory footprint of all visible or higher
     importance processes on Android. This ignores Renderers with Waived or Not
@@ -3032,8 +3032,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.PrivateSwapFootprint" units="MB"
     expires_after="2026-07-13">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     An amount of private memory of all processes placed in swap (VmSwap).
     Available on Android only.
@@ -3044,8 +3044,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.RendererBlinkGC" units="MB"
     expires_after="2026-05-24">
-  <owner>fdoray@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Memory from the Blink heap in all renderer processes.
 
@@ -3056,8 +3056,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.RendererBlinkGC.Fragmentation" units="MB"
     expires_after="2026-05-24">
-  <owner>fdoray@chromium.org</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     Memory from the Blink heap which is not used by allocated objects in all
     renderer processes.
@@ -3069,8 +3069,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.RendererMalloc" units="MB"
     expires_after="2025-01-31">
-  <owner>keishi@chromium.org</owner>
-  <owner>kdlee@chromium.org</owner>
+  <owner>keishi@ch40m1um.qjz9zk</owner>
+  <owner>kdlee@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of memory allocated by malloc in all renderer processes.
 
@@ -3081,7 +3081,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.RendererPrivateMemoryFootprint" units="MB"
     expires_after="2026-05-24">
-  <owner>tommckee@chromium.org</owner>
+  <owner>tommckee@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the private memory footprint of all renderer processes.
 
@@ -3099,8 +3099,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.RendererPrivateMemoryFootprintExcludingWaived"
     units="MB" expires_after="2026-03-22">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the private memory footprint of all renderer processes
     on Android ignoring Renderers with only Waived process bindings.
@@ -3113,8 +3113,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Memory.Total.RendererPrivateMemoryFootprintVisibleOrHigherPriority"
     units="MB" expires_after="2026-05-24">
-  <owner>ckitagawa@chromium.org</owner>
-  <owner>yfriedman@chromium.org</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
+  <owner>yfriedman@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the private memory footprint of all renderer processes
     with visible or higher importance on Android. This ignores Renderers with
@@ -3127,8 +3127,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.RendererPrivateSwapFootprint" units="MB"
     expires_after="2026-07-13">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@chromium.org</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
   <summary>
     An amount of private memory of all renderer processes placed in swap
     (VmSwap). Available on Android only.
@@ -3140,7 +3140,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="Memory.Total.ResidentSet" units="MiB" expires_after="never">
 <!-- expires-never: Generic system health metric used to diagnose various performance issues. -->
 
-  <owner>fdoray@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the resident memory in all processes. This is influenced by
     factors we control (e.g. memory that is not accessed can be swapped) and
@@ -3167,8 +3167,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.SharedMemoryFootprint" units="MB"
     expires_after="2026-04-19">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the shared memory footprint of all processes.
 
@@ -3183,8 +3183,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Total.SystemCommitLimit" units="GB"
     expires_after="2023-05-07">
-  <owner>zmo@chromium.org</owner>
-  <owner>chrome-gpu-metric-alerts@chromium.org</owner>
+  <owner>zmo@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-metric-alerts@ch40m1um.qjz9zk</owner>
   <summary>
     Records the system commit limit (number of total pages) x page size,
     collected in the info collection GPU process, once per UMA ping. This is
@@ -3193,8 +3193,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Memory.Total.TileMemory" units="MB" expires_after="2026-05-24">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-gpu-memory@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-gpu-memory@9oo91e.qjz9zk</owner>
   <summary>
     Total (GPU) memory used for tiles, across all consumers.
 
@@ -3205,8 +3205,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.Utility.MappingsCount" units="count"
     expires_after="2025-06-22">
-  <owner>lizeb@chromium.org</owner>
-  <owner>chrome-memory@google.com</owner>
+  <owner>lizeb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-memory@9oo91e.qjz9zk</owner>
   <summary>
     How many memory mappings are present in the process, at the time of
     recording.
@@ -3218,9 +3218,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VMMMS.{ClientName}.DecisionLatency" units="ms"
     expires_after="2026-09-07">
-  <owner>kalutes@google.com</owner>
-  <owner>cwd@google.com</owner>
-  <owner>cros-vm-technology@google.com</owner>
+  <owner>kalutes@9oo91e.qjz9zk</owner>
+  <owner>cwd@9oo91e.qjz9zk</owner>
+  <owner>cros-vm-technology@9oo91e.qjz9zk</owner>
   <summary>
     The time the Virtual Machine Memory Management Service added to a kill
     decision from a client. Logged after a client asks the VMMMS to change a
@@ -3231,9 +3231,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VMMMS.{ClientName}.DecisionTimeout"
     enum="VmmmsRequestPriority" expires_after="2026-09-07">
-  <owner>kalutes@google.com</owner>
-  <owner>cwd@google.com</owner>
-  <owner>cros-vm-technology@google.com</owner>
+  <owner>kalutes@9oo91e.qjz9zk</owner>
+  <owner>cwd@9oo91e.qjz9zk</owner>
+  <owner>cros-vm-technology@9oo91e.qjz9zk</owner>
   <summary>
     The priority of each kill decision request that timed out. Logged after a
     client asks the VMMMS to change a balloon size to avoid killing an app or
@@ -3244,9 +3244,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VMMMS.{ClientName}.UnnecessaryKill"
     enum="VmmmsRequestPriority" expires_after="2026-09-07">
-  <owner>kalutes@google.com</owner>
-  <owner>cwd@google.com</owner>
-  <owner>cros-vm-technology@google.com</owner>
+  <owner>kalutes@9oo91e.qjz9zk</owner>
+  <owner>cwd@9oo91e.qjz9zk</owner>
+  <owner>cros-vm-technology@9oo91e.qjz9zk</owner>
   <summary>
     The priority of each kill decision request that timed out leading to an
     unnecessary app kill or tab discard. Logged after a client asks the VMMMS to
@@ -3257,9 +3257,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VMMMS.{VmName}.Deflate" units="MiB"
     expires_after="2026-09-07">
-  <owner>kalutes@google.com</owner>
-  <owner>cwd@google.com</owner>
-  <owner>cros-vm-technology@google.com</owner>
+  <owner>kalutes@9oo91e.qjz9zk</owner>
+  <owner>cwd@9oo91e.qjz9zk</owner>
+  <owner>cros-vm-technology@9oo91e.qjz9zk</owner>
   <summary>
     When the balloon for a given VM is deflated, the size of the deflation.
   </summary>
@@ -3268,9 +3268,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VMMMS.{VmName}.Inflate" units="MiB"
     expires_after="2026-09-07">
-  <owner>kalutes@google.com</owner>
-  <owner>cwd@google.com</owner>
-  <owner>cros-vm-technology@google.com</owner>
+  <owner>kalutes@9oo91e.qjz9zk</owner>
+  <owner>cwd@9oo91e.qjz9zk</owner>
+  <owner>cros-vm-technology@9oo91e.qjz9zk</owner>
   <summary>
     When the balloon for a given VM is inflated, the size of the inlfation.
   </summary>
@@ -3279,9 +3279,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VMMMS.{VmName}.ResizeInterval" units="ms"
     expires_after="2026-09-07">
-  <owner>kalutes@google.com</owner>
-  <owner>cwd@google.com</owner>
-  <owner>cros-vm-technology@google.com</owner>
+  <owner>kalutes@9oo91e.qjz9zk</owner>
+  <owner>cwd@9oo91e.qjz9zk</owner>
+  <owner>cros-vm-technology@9oo91e.qjz9zk</owner>
   <summary>
     When the balloon for a given VM resizes, the time since the previous resize.
   </summary>
@@ -3290,9 +3290,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VMMMS.{VmName}.Size10Minutes" units="MiB"
     expires_after="2026-09-07">
-  <owner>kalutes@google.com</owner>
-  <owner>cwd@google.com</owner>
-  <owner>cros-vm-technology@google.com</owner>
+  <owner>kalutes@9oo91e.qjz9zk</owner>
+  <owner>cwd@9oo91e.qjz9zk</owner>
+  <owner>cros-vm-technology@9oo91e.qjz9zk</owner>
   <summary>
     The size of the balloon for a given VM. Logged every 10 minutes.
   </summary>
@@ -3301,17 +3301,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VMMMS.{VmName}.StallThroughput" units="MiB/s"
     expires_after="2026-09-07">
-  <owner>kalutes@google.com</owner>
-  <owner>cwd@google.com</owner>
-  <owner>cros-vm-technology@google.com</owner>
+  <owner>kalutes@9oo91e.qjz9zk</owner>
+  <owner>cwd@9oo91e.qjz9zk</owner>
+  <owner>cros-vm-technology@9oo91e.qjz9zk</owner>
   <summary>The inflation rate of a balloon when a stall is detected.</summary>
   <token key="VmName" variants="VmmmsVmName"/>
 </histogram>
 
 <histogram name="Memory.VmmSwap.TotalBytesWrittenInAWeek" units="MiB"
     expires_after="2025-08-24">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     The total bytes written by vmm-swap feature for a week. This is sent weekly
     once any disk writes for vmm-swap has done. Once reporting has started it
@@ -3321,8 +3321,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.ActiveAfterEnableDuration"
     units="Hours" expires_after="2025-11-02">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     The duration how long it was spent with vmm-swap enabled. This is sent with
     &quot;.InactiveBeforeEnableDuration&quot; metrics when vmm-swap is disabled.
@@ -3335,8 +3335,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.AvgPagesInFile" units="Pages"
     expires_after="2025-06-22">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     An lower bound estimate of the average number of pages resident on disk over
     the duration of the vmm-swap period. Even if the actual page size is not
@@ -3348,8 +3348,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.DisableReason"
     enum="VmmSwapDisableReason" expires_after="2025-06-22">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     Tracks events that would cause vmm-swap to be disabled. This is sent
     regardless of whether or not vmm-swap was actually active - i.e. alongside
@@ -3362,8 +3362,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.InactiveBeforeEnableDuration"
     units="Hours" expires_after="2025-02-10">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     The duration how long it was spent waiting to enable vmm-swap since it
     becomes swappable-idle. This is sent with
@@ -3374,8 +3374,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.InactiveNoEnableDuration"
     units="Hours" expires_after="2025-06-22">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     The duration how long it was spend without vmm-swap enabled and it exits
     swappable-idle. This is sent when vmm-swap is disabled. If reported values
@@ -3387,8 +3387,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.MinPagesInFile" units="Pages"
     expires_after="2025-06-22">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     The minimum number of pages resident on disk any given point during the
     vmm-swap period. Even if the actual page size is not 4KiB, it is
@@ -3400,8 +3400,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.PageAverageDurationInFile"
     units="Seconds" expires_after="2025-06-22">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     The average duration of each page of the guest memory lives in the swap
     file. We expect most cold pages live in the swap file for a long time and
@@ -3414,8 +3414,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.PolicyResult"
     enum="VmmSwapPolicyResult" expires_after="2025-06-22">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the policy decision made when deciding how to handle a swap enable
     dbus request. Indicates if a request was accepted or why it was rejected.
@@ -3427,8 +3427,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.VmmSwap.{VmName}.State" enum="VmmSwapState"
     expires_after="2025-08-24">
-  <owner>kawasin@google.com</owner>
-  <owner>sstan@google.com</owner>
+  <owner>kawasin@9oo91e.qjz9zk</owner>
+  <owner>sstan@9oo91e.qjz9zk</owner>
   <summary>
     Sends the vmm-swap state (enabled or disabled) every 10 minutes while the vm
     is swappable-idle. Vmm-swap may not be enabled by policies to protect disk.
@@ -3440,8 +3440,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.{Type}.Renderer.AreAllPagesFrozen"
     enum="BooleanAreAllPagesFrozen" expires_after="2026-04-12">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     Whether all pages in the renderer are frozen. Recorded right before we begin
     self-compaction.
@@ -3451,8 +3451,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.{Type}.Renderer.ReadProcMaps"
     enum="PreFreezeReadProcMapsType" expires_after="2026-04-12">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     Whether we were able to read /proc/self/maps successfully. If
     self-compaction is not enabled, this will always record as success. Recorded
@@ -3463,8 +3463,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.{Type}.Renderer.SelfCompactionTime" units="ms"
     expires_after="2026-04-12">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     How long self-compaction took. Recorded after self-compaction has finished.
   </summary>
@@ -3473,8 +3473,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.{Type}.Renderer.TimeSinceLastCancel" units="ms"
     expires_after="2026-04-12">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     Time since the last time we cancelled self-compaction. Recorded after we
     finish self compaction.
@@ -3484,8 +3484,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.{Type}.Renderer.{Metric}.Diff.{Timing}.{Direction}"
     units="MiB" expires_after="2026-04-12">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     The difference in the chosen metric, taken from /proc/self/smaps_rollup at
     the two specified times. &quot;Increase&quot; metrics are recorded when the
@@ -3501,8 +3501,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.{Type}.Renderer.{Metric}.{Timing}" units="MiB"
     expires_after="2026-04-12">
-  <owner>thiabaud@google.com</owner>
-  <owner>lizeb@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
+  <owner>lizeb@9oo91e.qjz9zk</owner>
   <summary>
     The amount of memory used, taken from /proc/self/smaps_rollup. Recorded
     directly before self-compaction, directly after, and after the specified
@@ -3518,8 +3518,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: useful diagnostic metric for changes in
      Memory.Total.PrivateMemoryFootprint, which never expires. -->
 
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the private memory footprint of the {UtilityProcessType}
     process.
@@ -3539,8 +3539,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.{UtilityProcessType}.PrivateSwapFootprint" units="MB"
     expires_after="2025-08-24">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     An amount of private memory of the {UtilityProcessType} process placed in
     swap (VmSwap). Available on Android, Linux and ChromeOS.
@@ -3557,7 +3557,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Generic system health metric used to diagnose various performance issues. -->
 
-  <owner>fdoray@chromium.org</owner>
+  <owner>fdoray@ch40m1um.qjz9zk</owner>
   <summary>
     The size of the resident memory in a {UtilityProcessType} process. This is
     influenced by factors we control (e.g. memory that is not accessed can be
@@ -3580,8 +3580,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory.{UtilityProcessType}.SharedMemoryFootprint" units="MB"
     expires_after="2026-05-03">
-  <owner>erikchen@chromium.org</owner>
-  <owner>ssid@chromium.org</owner>
+  <owner>erikchen@ch40m1um.qjz9zk</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
   <summary>
     A rough estimate of the shared memory footprint of the {UtilityProcessType}
     process.
@@ -3602,8 +3602,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: used internally for filtering -->
 
-  <owner>ssid@chromium.org</owner>
-  <owner>chrome-metrics-team@google.com</owner>
+  <owner>ssid@ch40m1um.qjz9zk</owner>
+  <owner>chrome-metrics-team@9oo91e.qjz9zk</owner>
   <summary>
     Whether Chrome is running in low ram mode. This histogram is reported on
     every upload by Android devices. A device is considered low-RAM if it has
@@ -3613,7 +3613,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory{ProfiledProcess}.Pss2" units="MiB"
     expires_after="2026-07-13">
-  <owner>thiabaud@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
   <summary>
     PSS metric for the process. Recorded on Android, Linux, and ChromeOS only.
     The value &quot;0&quot; is expected on kernels that don't support
@@ -3624,7 +3624,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Memory{ProfiledProcess}.SwapPss2" units="MiB"
     expires_after="2026-07-13">
-  <owner>thiabaud@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
   <summary>
     Swap PSS metric for the process. Recorded on Android, Linux, and ChromeOS
     only.

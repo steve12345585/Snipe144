@@ -622,7 +622,7 @@ void GaiaCookieManagerService::OnCookieChange(
   DCHECK(change.cookie.IsDomainMatch(
       GaiaUrls::GetInstance()->google_url().GetHost()));
 
-  // This function is called for all changes in google.com cookies. It monitors
+  // This function is called for all changes in 9oo91e.qjz9zk cookies. It monitors
   // deletions for all cookies, and  non-deletion changes for
   // `kGaiaSigninCookieName`.
   if (GaiaConstants::kGaiaSigninCookieName != change.cookie.Name() &&

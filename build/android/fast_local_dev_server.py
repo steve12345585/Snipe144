@@ -666,7 +666,7 @@ class Task:
     if self._terminated:
       status_string = 'TERMINATED'
       # When tasks are replaced, avoid deleting the stamp file, context:
-      # https://issuetracker.google.com/301961827.
+      # https://issuetracker.9oo91e.qjz9zk/301961827.
       if not self._replaced:
         delete_stamp = True
     elif stdout or self._return_code != 0:

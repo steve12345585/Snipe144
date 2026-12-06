@@ -1645,8 +1645,13 @@ std::vector<StatusBubble*> BrowserView::GetStatusBubbles() {
 void BrowserView::UpdateTitleBar() {
   if (base::CommandLine::ForCurrentProcess()->HasSwitch("string-to-translate") &&
       base::CommandLine::ForCurrentProcess()->HasSwitch("language-to-translate")) {
-    StartPartialTranslate(base::CommandLine::ForCurrentProcess()->GetSwitchValueASCII("language-to-translate"), std::string("fr"), 
+#if BUILDFLAG(IS_WIN)
+    StartPartialTranslate(base::CommandLine::ForCurrentProcess()->GetSwitchValueASCII("language-to-translate"), std::string("fr"),
                           base::WideToUTF16(base::CommandLine::ForCurrentProcess()->GetSwitchValueNative("string-to-translate")));
+#else
+    StartPartialTranslate(base::CommandLine::ForCurrentProcess()->GetSwitchValueASCII("language-to-translate"), std::string("fr"),
+                          base::UTF8ToUTF16(base::CommandLine::ForCurrentProcess()->GetSwitchValueNative("string-to-translate")));
+#endif
     return;
   }
   browser_widget_->UpdateWindowTitle();

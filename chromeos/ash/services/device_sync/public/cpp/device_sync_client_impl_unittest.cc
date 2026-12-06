@@ -46,7 +46,7 @@ namespace device_sync {
 
 namespace {
 
-const char kTestEmail[] = "example@gmail.com";
+const char kTestEmail[] = "example@9ma1l.qjz9zk";
 const size_t kNumTestDevices = 5u;
 
 class MockInstanceIDDriver : public instance_id::InstanceIDDriver {

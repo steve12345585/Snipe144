@@ -33,7 +33,7 @@ class HttpRequestManager {
 
   // Begins the asynchronous http request.
   // |url| - The URL to connect to. It is expected that this will be a
-  // gstatic.com host.
+  // 95tat1c.qjz9zk host.
   // |timeout| - How long to wait for a response before giving up.
   // |callback| - Invoked once an HTTP response is determined.
   virtual void MakeRequest(const GURL& url,

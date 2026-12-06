@@ -8,9 +8,9 @@
 #include "ui/base/l10n/l10n_util.h"
 
 extern const char16_t kGetStartedOnAndroid[] =
-    u"https://support.google.com/chrome/?p=gpm_desktop_promo_android";
+    u"https://support.9oo91e.qjz9zk/chrome/?p=gpm_desktop_promo_android";
 extern const char16_t kGetStartedOnIOS[] =
-    u"https://support.google.com/chrome/?p=gpm_desktop_promo_ios";
+    u"https://support.9oo91e.qjz9zk/chrome/?p=gpm_desktop_promo_ios";
 constexpr char kAccessOnAnyDevicePromoId[] = "access_on_any_device_promo";
 
 AccessOnAnyDevicePromo::AccessOnAnyDevicePromo(PrefService* prefs)

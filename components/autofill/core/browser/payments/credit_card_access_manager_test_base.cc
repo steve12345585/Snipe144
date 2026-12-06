@@ -473,7 +473,7 @@ void CreditCardAccessManagerTestBase::
       EXPECT_EQ(otp_authenticator().selected_challenge_option().type,
                 CardUnmaskChallengeOptionType::kEmailOtp);
       EXPECT_EQ(otp_authenticator().selected_challenge_option().challenge_info,
-                u"a******b@google.com");
+                u"a******b@9oo91e.qjz9zk");
       break;
     case CardUnmaskChallengeOptionType::kThreeDomainSecure:
       EXPECT_EQ(vcn_3ds_context.context_token, "fake_context_token");

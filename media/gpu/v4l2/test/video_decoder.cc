@@ -112,7 +112,7 @@ void VideoDecoder::NegotiateCAPTUREFormat() {
 void VideoDecoder::CreateOUTPUTQueue(uint32_t compressed_fourcc) {
   // TODO(stevecho): might need to consider using more than 1 file descriptor
   // (fd) & buffer with the output queue for 4K60 requirement.
-  // https://buganizer.corp.google.com/issues/202214561#comment31
+  // https://buganizer.corp.9oo91e.qjz9zk/issues/202214561#comment31
   OUTPUT_queue_ = std::make_unique<V4L2Queue>(
       V4L2_BUF_TYPE_VIDEO_OUTPUT_MPLANE, display_resolution_, V4L2_MEMORY_MMAP);
   OUTPUT_queue_->set_fourcc(compressed_fourcc);

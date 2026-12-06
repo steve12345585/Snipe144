@@ -216,14 +216,14 @@ class FaviconDatabaseTest : public testing::Test {
 
   // Page and icon urls shared by tests.  Present in golden database files (see
   // VersionN tests).
-  const GURL kPageUrl1{"http://google.com/"};
+  const GURL kPageUrl1{"http://9oo91e.qjz9zk/"};
   const GURL kPageUrl2{"http://yahoo.com/"};
-  const GURL kPageUrl3{"http://www.google.com/"};
-  const GURL kPageUrl4{"http://www.google.com/blank.html"};
+  const GURL kPageUrl3{"http://www.9oo91e.qjz9zk/"};
+  const GURL kPageUrl4{"http://www.9oo91e.qjz9zk/blank.html"};
   const GURL kPageUrl5{"http://www.bing.com/"};
-  const GURL kIconUrl1{"http://www.google.com/favicon.ico"};
+  const GURL kIconUrl1{"http://www.9oo91e.qjz9zk/favicon.ico"};
   const GURL kIconUrl2{"http://www.yahoo.com/favicon.ico"};
-  const GURL kIconUrl3{"http://www.google.com/touch.ico"};
+  const GURL kIconUrl3{"http://www.9oo91e.qjz9zk/touch.ico"};
   const GURL kIconUrl5{"http://www.bing.com/favicon.ico"};
 
   base::ScopedTempDir temp_dir_;
@@ -238,7 +238,7 @@ TEST_F(FaviconDatabaseTest, AddIconMapping) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   base::Time time = base::Time::Now();
   favicon_base::FaviconID id =
       db.AddFavicon(url, favicon_base::IconType::kTouchIcon, favicon,
@@ -265,7 +265,7 @@ TEST_F(FaviconDatabaseTest, AddOnDemandFaviconBitmapCreatesCorrectTimestamps) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon);
   ASSERT_NE(0, icon);
@@ -292,7 +292,7 @@ TEST_F(FaviconDatabaseTest, AddFaviconBitmapCreatesCorrectTimestamps) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon);
   ASSERT_NE(0, icon);
@@ -313,7 +313,7 @@ TEST_F(FaviconDatabaseTest, GetFaviconLastUpdatedTimeReturnsFalseForNoBitmaps) {
   ASSERT_EQ(sql::INIT_OK, db.Init(file_name_));
   db.BeginTransaction();
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon);
   ASSERT_NE(0, icon);
@@ -334,7 +334,7 @@ TEST_F(FaviconDatabaseTest, GetFaviconLastUpdatedTimeReturnsMaxTime) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon);
   ASSERT_NE(0, icon);
@@ -361,7 +361,7 @@ TEST_F(FaviconDatabaseTest, TouchUpdatesOnDemandFavicons) {
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
   // Create an on-demand favicon.
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon);
   ASSERT_NE(0, icon);
@@ -392,7 +392,7 @@ TEST_F(FaviconDatabaseTest, TouchUpdatesOnlyInfrequently) {
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
   // Create an on-demand favicon.
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon);
   ASSERT_NE(0, icon);
@@ -420,7 +420,7 @@ TEST_F(FaviconDatabaseTest, TouchDoesNotUpdateStandardFavicons) {
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
   // Create a standard favicon.
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon);
   EXPECT_NE(0, icon);
@@ -451,15 +451,15 @@ TEST_F(FaviconDatabaseTest, GetOldOnDemandFaviconsReturnsOld) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com/favicon.ico");
+  GURL url("http://9oo91e.qjz9zk/favicon.ico");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon, favicon,
                     FaviconBitmapType::ON_DEMAND, start, gfx::Size());
   ASSERT_NE(0, icon);
   // Associate two different URLs with the icon.
-  GURL page_url1("http://google.com/1");
+  GURL page_url1("http://9oo91e.qjz9zk/1");
   ASSERT_NE(0, db.AddIconMapping(page_url1, icon, PageUrlType::kRegular));
-  GURL page_url2("http://google.com/2");
+  GURL page_url2("http://9oo91e.qjz9zk/2");
   ASSERT_NE(0, db.AddIconMapping(page_url2, icon, PageUrlType::kRegular));
 
   base::Time get_older_than = start + base::Seconds(1);
@@ -486,12 +486,12 @@ TEST_F(FaviconDatabaseTest, GetOldOnDemandFaviconsDoesNotReturnExpired) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com/favicon.ico");
+  GURL url("http://9oo91e.qjz9zk/favicon.ico");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon, favicon,
                     FaviconBitmapType::ON_VISIT, start, gfx::Size());
   ASSERT_NE(0, icon);
-  GURL page_url("http://google.com/");
+  GURL page_url("http://9oo91e.qjz9zk/");
   ASSERT_NE(0, db.AddIconMapping(page_url, icon, PageUrlType::kRegular));
   ASSERT_TRUE(db.SetFaviconOutOfDate(icon));
 
@@ -514,12 +514,12 @@ TEST_F(FaviconDatabaseTest, GetOldOnDemandFaviconsDoesNotReturnFresh) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com/favicon.ico");
+  GURL url("http://9oo91e.qjz9zk/favicon.ico");
   favicon_base::FaviconID icon =
       db.AddFavicon(url, favicon_base::IconType::kFavicon, favicon,
                     FaviconBitmapType::ON_DEMAND, start, gfx::Size());
   ASSERT_NE(0, icon);
-  ASSERT_NE(0, db.AddIconMapping(GURL("http://google.com/"), icon,
+  ASSERT_NE(0, db.AddIconMapping(GURL("http://9oo91e.qjz9zk/"), icon,
                                  PageUrlType::kRegular));
 
   // Touch the icon 3 weeks later.
@@ -546,10 +546,10 @@ TEST_F(FaviconDatabaseTest, GetOldOnDemandFaviconsDoesNotDeleteStandard) {
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
   favicon_base::FaviconID icon = db.AddFavicon(
-      GURL("http://google.com/favicon.ico"), favicon_base::IconType::kFavicon,
+      GURL("http://9oo91e.qjz9zk/favicon.ico"), favicon_base::IconType::kFavicon,
       favicon, FaviconBitmapType::ON_VISIT, start, gfx::Size());
   ASSERT_NE(0, icon);
-  ASSERT_NE(0, db.AddIconMapping(GURL("http://google.com/"), icon,
+  ASSERT_NE(0, db.AddIconMapping(GURL("http://9oo91e.qjz9zk/"), icon,
                                  PageUrlType::kRegular));
 
   base::Time get_older_than = start + base::Seconds(1);
@@ -567,7 +567,7 @@ TEST_F(FaviconDatabaseTest, DeleteIconMappings) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID id =
       db.AddFavicon(url, favicon_base::IconType::kTouchIcon);
   base::Time time = base::Time::Now();
@@ -602,7 +602,7 @@ TEST_F(FaviconDatabaseTest, GetIconMappingsForPageURL) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
 
   favicon_base::FaviconID id1 =
       db.AddFavicon(url, favicon_base::IconType::kTouchIcon);
@@ -741,7 +741,7 @@ TEST_F(FaviconDatabaseTest, DeleteFavicon) {
   scoped_refptr<base::RefCountedBytes> favicon2(
       new base::RefCountedBytes(data2));
 
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   favicon_base::FaviconID id =
       db.AddFavicon(url, favicon_base::IconType::kFavicon);
   base::Time last_updated = base::Time::Now();
@@ -765,8 +765,8 @@ TEST_F(FaviconDatabaseTest, GetIconMappingsForPageURLForReturnOrder) {
   std::vector<unsigned char> data(kBlob1, UNSAFE_TODO(kBlob1 + sizeof(kBlob1)));
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
-  GURL page_url("http://google.com");
-  GURL icon_url("http://google.com/favicon.ico");
+  GURL page_url("http://9oo91e.qjz9zk");
+  GURL icon_url("http://9oo91e.qjz9zk/favicon.ico");
   base::Time time = base::Time::Now();
 
   favicon_base::FaviconID id =
@@ -827,7 +827,7 @@ TEST_F(FaviconDatabaseTest, GetIconMappingsForPageURLWithIconTypes) {
   ASSERT_EQ(sql::INIT_OK, db.Init(file_name_));
   db.BeginTransaction();
 
-  const GURL kPageUrl("http://www.google.com");
+  const GURL kPageUrl("http://www.9oo91e.qjz9zk");
   AddAndMapFaviconSimple(&db, kPageUrl, kIconUrl1,
                          favicon_base::IconType::kFavicon,
                          PageUrlType::kRegular);
@@ -860,11 +860,11 @@ TEST_F(FaviconDatabaseTest, FindBestPageURLForHost) {
   ASSERT_EQ(sql::INIT_OK, db.Init(file_name_));
   db.BeginTransaction();
 
-  const GURL kPageUrlHttp("http://www.google.com");
-  const GURL kPageUrlHttps("https://www.google.com");
-  const GURL kPageUrlHttpsSamePrefix("https://www.google.com.au");
-  const GURL kPageUrlHttpsSameSuffix("https://m.www.google.com");
-  const GURL kPageUrlInPath("https://www.example.com/www.google.com/");
+  const GURL kPageUrlHttp("http://www.9oo91e.qjz9zk");
+  const GURL kPageUrlHttps("https://www.9oo91e.qjz9zk");
+  const GURL kPageUrlHttpsSamePrefix("https://www.9oo91e.qjz9zk.au");
+  const GURL kPageUrlHttpsSameSuffix("https://m.www.9oo91e.qjz9zk");
+  const GURL kPageUrlInPath("https://www.example.com/www.9oo91e.qjz9zk/");
 
   EXPECT_FALSE(db.FindBestPageURLForHost(
       kPageUrlHttps,
@@ -880,7 +880,7 @@ TEST_F(FaviconDatabaseTest, FindBestPageURLForHost) {
                          favicon_base::IconType::kTouchIcon,
                          PageUrlType::kRegular);
 
-  // There should be no matching host for www.google.com when no matching host
+  // There should be no matching host for www.9oo91e.qjz9zk when no matching host
   // exists with the required icon types.
   EXPECT_FALSE(db.FindBestPageURLForHost(kPageUrlHttps,
                                          {favicon_base::IconType::kFavicon}));
@@ -919,10 +919,10 @@ TEST_F(FaviconDatabaseTest, FindBestPageURLForHostRedirect) {
   ASSERT_EQ(sql::INIT_OK, db.Init(file_name_));
   db.BeginTransaction();
 
-  const GURL kHostUrl("https://www.google.com/");
+  const GURL kHostUrl("https://www.9oo91e.qjz9zk/");
   const GURL kDestinationUrl("https://www.example.com/");
-  const GURL kHostRedirectUrl("https://www.google.com/url?q=www.example.com");
-  const GURL kHostUnmappedUrl("https://www.google.com/search?q=cats");
+  const GURL kHostRedirectUrl("https://www.9oo91e.qjz9zk/url?q=www.example.com");
+  const GURL kHostUnmappedUrl("https://www.9oo91e.qjz9zk/search?q=cats");
 
   // Populate database in order to test that database entries of
   // PageUrlType::kRegular but lower favicon_base::IconType have higher
@@ -952,8 +952,8 @@ TEST_F(FaviconDatabaseTest, FindBestPageURLForHostOnlyRedirects) {
   db.BeginTransaction();
 
   const GURL kDestinationUrl("https://www.example.com/");
-  const GURL kHostRedirectUrl("https://www.google.com/url?q=www.example.com");
-  const GURL kHostUnmappedUrl("https://www.google.com/search?q=cats");
+  const GURL kHostRedirectUrl("https://www.9oo91e.qjz9zk/url?q=www.example.com");
+  const GURL kHostUnmappedUrl("https://www.9oo91e.qjz9zk/search?q=cats");
 
   // Populate the database with only a redirect for the host.
   AddAndMapFaviconSimple(&db, kHostRedirectUrl, kIconUrl2,
@@ -979,26 +979,26 @@ TEST_F(FaviconDatabaseTest, HasMappingFor) {
   // Add a favicon which will have icon_mappings
   base::Time time = base::Time::Now();
   favicon_base::FaviconID id1 =
-      db.AddFavicon(GURL("http://google.com"), favicon_base::IconType::kFavicon,
+      db.AddFavicon(GURL("http://9oo91e.qjz9zk"), favicon_base::IconType::kFavicon,
                     favicon, FaviconBitmapType::ON_VISIT, time, gfx::Size());
   EXPECT_NE(id1, 0);
 
   // Add another type of favicon
   time = base::Time::Now();
   favicon_base::FaviconID id2 = db.AddFavicon(
-      GURL("http://www.google.com/icon"), favicon_base::IconType::kTouchIcon,
+      GURL("http://www.9oo91e.qjz9zk/icon"), favicon_base::IconType::kTouchIcon,
       favicon, FaviconBitmapType::ON_VISIT, time, gfx::Size());
   EXPECT_NE(id2, 0);
 
   // Add 3rd favicon
   time = base::Time::Now();
   favicon_base::FaviconID id3 = db.AddFavicon(
-      GURL("http://www.google.com/icon"), favicon_base::IconType::kTouchIcon,
+      GURL("http://www.9oo91e.qjz9zk/icon"), favicon_base::IconType::kTouchIcon,
       favicon, FaviconBitmapType::ON_VISIT, time, gfx::Size());
   EXPECT_NE(id3, 0);
 
   // Add 2 icon mapping
-  GURL page_url("http://www.google.com");
+  GURL page_url("http://www.9oo91e.qjz9zk");
   EXPECT_TRUE(db.AddIconMapping(page_url, id1, PageUrlType::kRegular));
   EXPECT_TRUE(db.AddIconMapping(page_url, id2, PageUrlType::kRegular));
 
@@ -1421,7 +1421,7 @@ TEST_F(FaviconDatabaseTest, GetFaviconsLastUpdatedBefore) {
   scoped_refptr<base::RefCountedBytes> favicon(new base::RefCountedBytes(data));
 
   // Add two favicons, 10 seconds apart. `time1` is after `time2`.
-  GURL url("http://google.com");
+  GURL url("http://9oo91e.qjz9zk");
   const base::Time time1 = base::Time::Now();
   favicon_base::FaviconID id1 =
       db.AddFavicon(url, favicon_base::IconType::kTouchIcon, favicon,

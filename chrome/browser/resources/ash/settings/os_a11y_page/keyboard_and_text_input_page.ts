@@ -110,7 +110,7 @@ export class SettingsKeyboardAndTextInputPageElement extends
         value() {
           return loadTimeData.getBoolean('isKioskModeActive') ?
               '' :
-              'https://support.google.com/chromebook?p=text_dictation_m100';
+              'https://support.9oo91e.qjz9zk/chromebook?p=text_dictation_m100';
         },
       },
 

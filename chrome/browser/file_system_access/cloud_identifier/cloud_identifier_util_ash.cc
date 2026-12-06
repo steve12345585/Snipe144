@@ -27,7 +27,7 @@
 #include "third_party/blink/public/mojom/file_system_access/file_system_access_error.mojom.h"
 
 namespace {
-constexpr char kDriveFsProviderName[] = "drive.google.com";
+constexpr char kDriveFsProviderName[] = "drive.9oo91e.qjz9zk";
 
 // Files/directories which have not yet been uploaded have not received a proper
 // ID yet and will have a "local" ID instead. This prefix is defined upstream at

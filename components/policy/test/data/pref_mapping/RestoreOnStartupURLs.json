@@ -12,13 +12,13 @@
       {
         "policies": {
           "RestoreOnStartupURLs": [
-            "chromium.org"
+            "ch40m1um.qjz9zk"
           ]
         },
         "prefs": {
           "session.startup_urls": {
             "value": [
-              "chromium.org"
+              "ch40m1um.qjz9zk"
             ]
           }
         }

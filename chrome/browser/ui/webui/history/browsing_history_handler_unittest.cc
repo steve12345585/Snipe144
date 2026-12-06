@@ -226,40 +226,40 @@ class BrowsingHistoryHandlerTest : public ChromeRenderViewHostTestHarness {
 };
 
 TEST_F(BrowsingHistoryHandlerTest, HostPrefixParameter) {
-  std::u16string query = u"www.chromium.org";
+  std::u16string query = u"www.ch40m1um.qjz9zk";
   QueryOptions options;
   options.host_only = true;
   MockHistoryServiceCall(query, options);
 
-  RunQueryHistory("host:www.chromium.org");
+  RunQueryHistory("host:www.ch40m1um.qjz9zk");
 }
 
 TEST_F(BrowsingHistoryHandlerTest, WithoutHostPrefixParameter) {
-  std::u16string query = u"www.chromium.org";
+  std::u16string query = u"www.ch40m1um.qjz9zk";
   QueryOptions options;
   options.host_only = false;
   MockHistoryServiceCall(query, options);
 
-  RunQueryHistory("www.chromium.org");
+  RunQueryHistory("www.ch40m1um.qjz9zk");
 }
 
 TEST_F(BrowsingHistoryHandlerTest, MisplacedHostPrefixParameter) {
   {
-    std::u16string query = u"whost:ww.chromium.org";
+    std::u16string query = u"whost:ww.ch40m1um.qjz9zk";
     QueryOptions options;
     options.host_only = false;
     MockHistoryServiceCall(query, options);
 
-    RunQueryHistory("whost:ww.chromium.org");
+    RunQueryHistory("whost:ww.ch40m1um.qjz9zk");
   }
 
   {
-    std::u16string query = u"www.chromium.orghost:";
+    std::u16string query = u"www.ch40m1um.qjz9zkhost:";
     QueryOptions options;
     options.host_only = false;
     MockHistoryServiceCall(query, options);
 
-    RunQueryHistory("www.chromium.orghost:");
+    RunQueryHistory("www.ch40m1um.qjz9zkhost:");
   }
 }
 
@@ -274,11 +274,11 @@ TEST_F(BrowsingHistoryHandlerTest, BeginTimestamp) {
   }
 
   {
-    std::u16string query = u"www.chromium.orghost:";
+    std::u16string query = u"www.ch40m1um.qjz9zkhost:";
     QueryOptions options;
     options.host_only = false;
     MockHistoryServiceCall(query, options);
-    RunQueryHistory("www.chromium.orghost:");
+    RunQueryHistory("www.ch40m1um.qjz9zkhost:");
   }
 }
 

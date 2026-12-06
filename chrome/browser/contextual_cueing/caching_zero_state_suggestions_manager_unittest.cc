@@ -62,7 +62,7 @@ class CachingContextualCueingServiceTest : public testing::Test {
   std::unique_ptr<content::WebContents> CreateWebContentsAt(GURL url) {
     std::unique_ptr<content::WebContents> contents =
         content::WebContentsTester::CreateTestWebContents(profile(), nullptr);
-    NavigateAndCommitContents(contents.get(), GURL("https://www.google.com"));
+    NavigateAndCommitContents(contents.get(), GURL("https://www.9oo91e.qjz9zk"));
     return contents;
   }
 
@@ -78,7 +78,7 @@ TEST_F(CachingContextualCueingServiceTest, FocusedTabRequestIsPassedThrough) {
   TestContextualCueingService contextual_cueing_service;
   auto cache =
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
-  auto focus = CreateWebContentsAt(GURL("https://www.google.com"));
+  auto focus = CreateWebContentsAt(GURL("https://www.9oo91e.qjz9zk"));
   base::test::TestFuture<std::vector<std::string>> result;
   cache->GetContextualGlicZeroStateSuggestionsForFocusedTab(
       focus.get(), true, std::nullopt, result.GetCallback());
@@ -93,7 +93,7 @@ TEST_F(CachingContextualCueingServiceTest,
   auto cache =
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
   contextual_cueing_service.will_generate_pinned_tab_suggestions_ = true;
-  auto focus = CreateWebContentsAt(GURL("https://www.google.com"));
+  auto focus = CreateWebContentsAt(GURL("https://www.9oo91e.qjz9zk"));
   base::test::TestFuture<std::vector<std::string>> result;
   EXPECT_TRUE(cache->GetContextualGlicZeroStateSuggestionsForPinnedTabs(
       {focus.get()}, true, std::nullopt, focus.get(), result.GetCallback()));
@@ -108,7 +108,7 @@ TEST_F(CachingContextualCueingServiceTest,
   auto cache =
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
   contextual_cueing_service.will_generate_pinned_tab_suggestions_ = false;
-  auto focus = CreateWebContentsAt(GURL("https://www.google.com"));
+  auto focus = CreateWebContentsAt(GURL("https://www.9oo91e.qjz9zk"));
   base::test::TestFuture<std::vector<std::string>> result;
   EXPECT_FALSE(cache->GetContextualGlicZeroStateSuggestionsForPinnedTabs(
       {focus.get()}, true, std::nullopt, focus.get(), result.GetCallback()));
@@ -123,7 +123,7 @@ TEST_F(CachingContextualCueingServiceTest,
   auto cache =
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
   contextual_cueing_service.will_generate_pinned_tab_suggestions_ = true;
-  auto focus = CreateWebContentsAt(GURL("https://www.google.com"));
+  auto focus = CreateWebContentsAt(GURL("https://www.9oo91e.qjz9zk"));
   base::test::TestFuture<std::vector<std::string>> result;
   EXPECT_TRUE(cache->GetContextualGlicZeroStateSuggestionsForPinnedTabs(
       {focus.get()}, true, std::nullopt, focus.get(), result.GetCallback()));
@@ -140,7 +140,7 @@ TEST_F(CachingContextualCueingServiceTest, CachedResultIsReturned) {
   TestContextualCueingService contextual_cueing_service;
   auto cache =
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
-  auto focus = CreateWebContentsAt(GURL("https://www.google.com"));
+  auto focus = CreateWebContentsAt(GURL("https://www.9oo91e.qjz9zk"));
   base::test::TestFuture<std::vector<std::string>> result1;
   cache->GetContextualGlicZeroStateSuggestionsForFocusedTab(
       focus.get(), true, std::nullopt, result1.GetCallback());
@@ -159,7 +159,7 @@ TEST_F(CachingContextualCueingServiceTest,
   TestContextualCueingService contextual_cueing_service;
   auto cache =
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
-  auto focus = CreateWebContentsAt(GURL("https://www.google.com"));
+  auto focus = CreateWebContentsAt(GURL("https://www.9oo91e.qjz9zk"));
   base::test::TestFuture<std::vector<std::string>> result1;
   cache->GetContextualGlicZeroStateSuggestionsForFocusedTab(
       focus.get(), true, std::nullopt, result1.GetCallback());
@@ -176,8 +176,8 @@ TEST_F(CachingContextualCueingServiceTest, CacheMissTriggersNewRequest) {
   TestContextualCueingService contextual_cueing_service;
   auto cache =
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
-  auto focus1 = CreateWebContentsAt(GURL("https://www.google.com/tab1"));
-  auto focus2 = CreateWebContentsAt(GURL("https://www.google.com/tab2"));
+  auto focus1 = CreateWebContentsAt(GURL("https://www.9oo91e.qjz9zk/tab1"));
+  auto focus2 = CreateWebContentsAt(GURL("https://www.9oo91e.qjz9zk/tab2"));
 
   // First request, populates cache.
   base::test::TestFuture<std::vector<std::string>> result1;
@@ -205,7 +205,7 @@ TEST_F(CachingContextualCueingServiceTest, EvictCompleteCacheEntries) {
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
   for (int i = 0; i < 12; ++i) {
     auto focus = CreateWebContentsAt(
-        GURL("https://www.google.com/tab" + base::NumberToString(i)));
+        GURL("https://www.9oo91e.qjz9zk/tab" + base::NumberToString(i)));
     base::test::TestFuture<std::vector<std::string>> result;
     std::string suggestion = "S" + base::NumberToString(i);
     cache->GetContextualGlicZeroStateSuggestionsForFocusedTab(
@@ -231,7 +231,7 @@ TEST_F(CachingContextualCueingServiceTest, EvictIncompleteCacheEntries) {
       CreateCachingZeroStateSuggestionsManager(&contextual_cueing_service);
   for (int i = 0; i < 12; ++i) {
     auto focus = CreateWebContentsAt(
-        GURL("https://www.google.com/tab" + base::NumberToString(i)));
+        GURL("https://www.9oo91e.qjz9zk/tab" + base::NumberToString(i)));
     base::test::TestFuture<std::vector<std::string>> result;
     cache->GetContextualGlicZeroStateSuggestionsForFocusedTab(
         focus.get(), true, std::nullopt, callback);

@@ -58,9 +58,9 @@ TEST_P(SafetyListManagerTest, InitializeWithHardcodedLists) {
 
   if (initialize_hardcoded_blocklist()) {
     EXPECT_TRUE(blocked_list.ContainsUrlPair(
-        GURL("https://anything.com"), GURL("https://www.googleplex.com")));
+        GURL("https://anything.com"), GURL("https://www.9oo91eplex.qjz9zk")));
     EXPECT_TRUE(blocked_list.ContainsUrlPair(GURL("https://anything.com"),
-                                             GURL("https://corp.google.com")));
+                                             GURL("https://corp.9oo91e.qjz9zk")));
   }
 }
 
@@ -125,7 +125,7 @@ TEST_P(SafetyListManagerTest, ParseSafetyLists_ValidPatterns) {
   manager().ParseSafetyLists(R"json(
     {
       "navigation_allowed": [
-        { "from": "[*.]google.com", "to": "youtube.com" },
+        { "from": "[*.]9oo91e.qjz9zk", "to": "y0u1ub3.qjz9zk" },
         { "from": "foo.com", "to": "[*.]bar.com" },
         { "from": "https://a.com:8080", "to": "https://*" },
         { "from": "127.0.0.1", "to": "*" }
@@ -137,8 +137,8 @@ TEST_P(SafetyListManagerTest, ParseSafetyLists_ValidPatterns) {
   )json");
   const SafetyList& allowed_list = manager().get_allowed_list();
   EXPECT_EQ(allowed_list.size(), 4u);
-  EXPECT_TRUE(allowed_list.ContainsUrlPair(GURL("https://www.google.com"),
-                                           GURL("https://youtube.com")));
+  EXPECT_TRUE(allowed_list.ContainsUrlPair(GURL("https://www.9oo91e.qjz9zk"),
+                                           GURL("https://y0u1ub3.qjz9zk")));
   EXPECT_TRUE(allowed_list.ContainsUrlPair(GURL("http://foo.com"),
                                            GURL("https://sub.bar.com")));
   EXPECT_FALSE(allowed_list.ContainsUrlPair(GURL("https://a.com:8080"),
@@ -158,15 +158,15 @@ TEST_P(SafetyListManagerTest, ParseBlockLists_MultipleParses) {
   manager().ParseSafetyLists(R"json(
     {
       "navigation_blocked": [
-        { "from": "[*.]google.com", "to": "youtube.com" },
+        { "from": "[*.]9oo91e.qjz9zk", "to": "y0u1ub3.qjz9zk" },
         { "from": "foo.com", "to": "[*.]bar.com" }
       ]
     }
   )json");
   SafetyList blocked_list = manager().get_blocked_list();
   EXPECT_EQ(blocked_list.size(), initialize_hardcoded_blocklist() ? 4u : 2u);
-  EXPECT_TRUE(blocked_list.ContainsUrlPair(GURL("https://www.google.com"),
-                                           GURL("https://youtube.com")));
+  EXPECT_TRUE(blocked_list.ContainsUrlPair(GURL("https://www.9oo91e.qjz9zk"),
+                                           GURL("https://y0u1ub3.qjz9zk")));
   EXPECT_TRUE(blocked_list.ContainsUrlPair(GURL("http://foo.com"),
                                            GURL("https://sub.bar.com")));
 
@@ -180,8 +180,8 @@ TEST_P(SafetyListManagerTest, ParseBlockLists_MultipleParses) {
   )json");
   blocked_list = manager().get_blocked_list();
   EXPECT_EQ(blocked_list.size(), initialize_hardcoded_blocklist() ? 4u : 2u);
-  EXPECT_FALSE(blocked_list.ContainsUrlPair(GURL("https://www.google.com"),
-                                            GURL("https://youtube.com")));
+  EXPECT_FALSE(blocked_list.ContainsUrlPair(GURL("https://www.9oo91e.qjz9zk"),
+                                            GURL("https://y0u1ub3.qjz9zk")));
   EXPECT_FALSE(blocked_list.ContainsUrlPair(GURL("http://foo.com"),
                                             GURL("https://sub.bar.com")));
   EXPECT_TRUE(blocked_list.ContainsUrlPair(GURL("https://www.yahoo.com"),

@@ -246,7 +246,7 @@ GcpUsingChromeTest::GaiaHtmlResponseHandler(
   http_response->set_content_type("text/html");
   std::string content = "<html><head>";
   // When the "/embedded/setup/chrome" is requested on the gaia web site
-  // (accounts.google.com) then the embedded server can send a page with scripts
+  // (accounts.9oo91e.qjz9zk) then the embedded server can send a page with scripts
   // that can force immediate signin.
   if (request.GetURL().GetPath().find("/embedded/setup/chrome") == 0) {
     // This is the  header that is sent by Gaia that the inline sign in page

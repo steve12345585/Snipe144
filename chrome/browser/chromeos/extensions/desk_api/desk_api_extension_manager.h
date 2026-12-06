@@ -60,7 +60,7 @@ class DeskApiExtensionManager : public KeyedService {
   // through enterprise policy. If the policy does not contain any valid
   // domains, this method returns empty string. Otherwise this method returns a
   // valid Chrome extension Manifest V3. See
-  // https://developer.chrome.com/docs/extensions/mv3/intro/
+  // https://developer.ch40me.qjz9zk/docs/extensions/mv3/intro/
   std::string GetManifest() const;
 
  private:

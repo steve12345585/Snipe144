@@ -514,7 +514,7 @@ class CloudPolicyClientTest : public testing::Test {
 
   base::Value::Dict MakeDefaultRealtimeReport() {
     base::Value::Dict context;
-    context.SetByDottedPath("profile.gaiaEmail", "name@gmail.com");
+    context.SetByDottedPath("profile.gaiaEmail", "name@9ma1l.qjz9zk");
     context.SetByDottedPath("browser.userAgent", "User-Agent");
     context.SetByDottedPath("profile.profileName", "Profile 1");
     context.SetByDottedPath("profile.profilePath", "C:\\User Data\\Profile 1");
@@ -534,7 +534,7 @@ class CloudPolicyClientTest : public testing::Test {
   ::chrome::cros::reporting::proto::UploadEventsRequest
   MakeDefaultUploadEventsRequest() {
     ::chrome::cros::reporting::proto::UploadEventsRequest request;
-    request.mutable_profile()->set_gaia_email("name@gmail.com");
+    request.mutable_profile()->set_gaia_email("name@9ma1l.qjz9zk");
     request.mutable_browser()->set_user_agent("User-Agent");
     request.mutable_profile()->set_profile_name("Profile 1");
     request.mutable_profile()->set_profile_path("C:\\User Data\\Profile 1");
@@ -2931,7 +2931,7 @@ TEST_F(CloudPolicyClientTest, RealtimeReportMerge) {
   // Add one report to the config.
   {
     ::chrome::cros::reporting::proto::UploadEventsRequest request1;
-    request1.mutable_profile()->set_gaia_email("name@gmail.com");
+    request1.mutable_profile()->set_gaia_email("name@9ma1l.qjz9zk");
     request1.mutable_browser()->set_user_agent("User-Agent");
     request1.mutable_profile()->set_profile_name("Profile 1");
     request1.mutable_profile()->set_profile_path("C:\\User Data\\Profile 1");
@@ -2950,7 +2950,7 @@ TEST_F(CloudPolicyClientTest, RealtimeReportMerge) {
   // Add a second report to the config with a different context.
   {
     ::chrome::cros::reporting::proto::UploadEventsRequest request2;
-    request2.mutable_profile()->set_gaia_email("name2@gmail.com");
+    request2.mutable_profile()->set_gaia_email("name2@9ma1l.qjz9zk");
     request2.mutable_browser()->set_user_agent("User-Agent2");
     request2.mutable_browser()->set_chrome_version("1.0.0.0");
 
@@ -2969,7 +2969,7 @@ TEST_F(CloudPolicyClientTest, RealtimeReportMerge) {
   ::chrome::cros::reporting::proto::UploadEventsRequest merged_request;
   merged_request.ParseFromString(job_config->GetPayload());
 
-  ASSERT_EQ("name2@gmail.com", merged_request.profile().gaia_email());
+  ASSERT_EQ("name2@9ma1l.qjz9zk", merged_request.profile().gaia_email());
   ASSERT_EQ("User-Agent2", merged_request.browser().user_agent());
   ASSERT_EQ("Profile 1", merged_request.profile().profile_name());
   ASSERT_EQ("C:\\User Data\\Profile 1",
@@ -2987,7 +2987,7 @@ TEST_F(CloudPolicyClientTest, RealtimeReportMergeDeprecated) {
   // Add one report to the config.
   {
     base::Value::Dict context;
-    context.SetByDottedPath("profile.gaiaEmail", "name@gmail.com");
+    context.SetByDottedPath("profile.gaiaEmail", "name@9ma1l.qjz9zk");
     context.SetByDottedPath("browser.userAgent", "User-Agent");
     context.SetByDottedPath("profile.profileName", "Profile 1");
     context.SetByDottedPath("profile.profilePath", "C:\\User Data\\Profile 1");
@@ -3013,7 +3013,7 @@ TEST_F(CloudPolicyClientTest, RealtimeReportMergeDeprecated) {
   // Add a second report to the config with a different context.
   {
     base::Value::Dict context;
-    context.SetByDottedPath("profile.gaiaEmail", "name2@gmail.com");
+    context.SetByDottedPath("profile.gaiaEmail", "name2@9ma1l.qjz9zk");
     context.SetByDottedPath("browser.userAgent", "User-Agent2");
     context.SetByDottedPath("browser.version", "1.0.0.0");
 
@@ -3042,7 +3042,7 @@ TEST_F(CloudPolicyClientTest, RealtimeReportMergeDeprecated) {
   ASSERT_TRUE(payload);
   const base::Value::Dict& payload_dict = payload->GetDict();
 
-  ASSERT_EQ("name2@gmail.com",
+  ASSERT_EQ("name2@9ma1l.qjz9zk",
             *payload_dict.FindStringByDottedPath("profile.gaiaEmail"));
   ASSERT_EQ("User-Agent2",
             *payload_dict.FindStringByDottedPath("browser.userAgent"));

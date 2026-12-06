@@ -74,9 +74,9 @@ class DiceWebSigninInterceptionBubbleViewTestBase : public testing::Test {
         .set_is_subject_to_enterprise_features(true);
     identity_test_env->UpdateAccountInfoForAccount(enterprise_account_);
     personal_account_ =
-        identity_test_env->MakeAccountAvailable("alice@gmail.com");
+        identity_test_env->MakeAccountAvailable("alice@9ma1l.qjz9zk");
     personal_account_2_ =
-        identity_test_env->MakeAccountAvailable("carol@gmail.com");
+        identity_test_env->MakeAccountAvailable("carol@9ma1l.qjz9zk");
   }
 
   signin::IdentityTestEnvironment* identity_test_env() {

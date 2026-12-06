@@ -131,7 +131,7 @@ class UsersPrivateApiTest
         ExtensionApiTest>::SetUpInProcessBrowserTestFixture();
 
     policy::CachedDevicePolicyUpdater updater;
-    updater.policy_data().set_username("testuser@gmail.com");
+    updater.policy_data().set_username("testuser@9ma1l.qjz9zk");
     updater.policy_data().set_management_mode(
         enterprise_management::PolicyData::LOCAL_OWNER);
     updater.Commit();

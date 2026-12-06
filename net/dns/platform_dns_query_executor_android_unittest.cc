@@ -82,13 +82,13 @@ TEST_F(PlatformDnsQueryExecutorAndroidTest, Success) {
 
     MockDelegate delegate;
 
-    EXPECT_CALL(delegate, Query(NETWORK_UNSPECIFIED, StrEq("www.google.com"),
+    EXPECT_CALL(delegate, Query(NETWORK_UNSPECIFIED, StrEq("www.9oo91e.qjz9zk"),
                                 ns_c_in, ns_t_a, 0))
         .WillOnce(Return(fd.get()));
 
     EXPECT_CALL(delegate, Result(fd.get(), _, _))
         .WillOnce([&](int, int* rcode, base::span<uint8_t> answer) {
-          // A real DNS response for www.google.com -> 192.168.1.1
+          // A real DNS response for www.9oo91e.qjz9zk -> 192.168.1.1
           const std::vector<uint8_t> dns_response = {
               0x00, 0x00, 0x81, 0x80, 0x00, 0x01, 0x00, 0x01, 0x00, 0x00,
               0x00, 0x00, 0x03, 0x77, 0x77, 0x77, 0x06, 0x67, 0x6f, 0x6f,
@@ -103,7 +103,7 @@ TEST_F(PlatformDnsQueryExecutorAndroidTest, Success) {
         });
 
     PlatformDnsQueryExecutorAndroid executor(
-        "www.google.com", handles::kInvalidNetworkHandle, &delegate);
+        "www.9oo91e.qjz9zk", handles::kInvalidNetworkHandle, &delegate);
 
     ResultsCallbackTestFuture future;
     executor.Start(future.GetCallback());

@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Cryptohome histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -58,8 +58,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.AuthFactorBackingStoreConfig"
     enum="CryptohomeAuthFactorBackingStoreConfig" expires_after="2026-01-18">
-  <owner>jadmanski@chromium.org</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>jadmanski@ch40m1um.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     Records the current type of backing stores in use for storing Cryptohome
     authentication factors. Recorded whenever a new auth session is started
@@ -71,7 +71,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.DeletedUserProfiles" units="profiles"
     expires_after="2026-09-20">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     In low disk space scenarios, Cryptohome erases whole user profiles. This is
@@ -82,8 +82,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.DiskCleanupProgress"
     enum="CryptohomeDiskCleanupProgress" expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     In low disk space scenarios, Cryptohome erases caches while target amount of
     free disk space is not reached. It starts from low priority categories. This
@@ -94,14 +94,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.DiskCleanupResult"
     enum="CryptohomeDiskCleanupResult" expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>Records the result of triggering disk cleanup.</summary>
 </histogram>
 
 <histogram name="Cryptohome.DownloadsBindMountMigration.{Operation}"
     enum="PopularOSErrno" expires_after="2026-05-17">
-  <owner>wenbojie@chromium.org</owner>
+  <owner>wenbojie@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Error or success of the {Operation} operation that happened when migrating
@@ -124,7 +124,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.DownloadsBindMountMigrationStatus"
     enum="CryptohomeDownloadsMigrationStatus" expires_after="2026-05-17">
-  <owner>wenbojie@chromium.org</owner>
+  <owner>wenbojie@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     This metric records events that happen during the migration of the
@@ -134,15 +134,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.Errors" enum="CryptohomeError"
     expires_after="2026-05-24">
-  <owner>apronin@chromium.org</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>apronin@ch40m1um.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>Cryptohome errors.</summary>
 </histogram>
 
 <histogram name="Cryptohome.Fingerprint.AuthSignal"
     enum="CryptohomeFingerprintScanResult" expires_after="2025-05-18">
-  <owner>hcyang@google.com</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>hcyang@9oo91e.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Fingerprint scan result signals during fingerprint authentication. Reporting
     happens during the auth session started when the user presses their finger
@@ -155,8 +155,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.Fingerprint.EnrollSignal"
     enum="CryptohomeFingerprintScanResult" expires_after="2025-05-18">
-  <owner>hcyang@google.com</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>hcyang@9oo91e.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Fingerprint scan result signals during fingerprint enrollment. Reporting
     happens during the enroll session started when the user adds a new
@@ -169,8 +169,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.FreedCacheVaultDiskSpaceInMb" units="MB"
     expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     This is an amount of Dmcrypt cache vault space (MB) which was evicted by
     cryptohome due to shortage of remaining disk space. Reported only if
@@ -180,8 +180,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.FreeDiskSpaceDuringLoginTotalFreedInMb" units="MiB"
     expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     Background: In critically low disk space scenarios, cryptohome performs
     cleanup before allowing login to proceed. If enough space is available, this
@@ -195,8 +195,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.FreeDiskSpaceTotalFreedInMb" units="MiB"
     expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     Background: In low disk space scenarios, cryptohome performs cleanup
     periodically. If enough space is available, this operation is skipped and
@@ -209,8 +209,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.FreeDiskSpaceTotalTime2" units="ms"
     expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     In low disk space scenarios, Cryptohome performs a lot of disk space
     operations to erase data. This is a number of milliseconds taken to perform
@@ -221,8 +221,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.GCache.FreedDiskSpaceInMb" units="MB"
     expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     This is an amount of Google Drive cache (MB) which was evicted by cryptohome
     due to shortage of remaining disk space. Reported only if something was
@@ -232,7 +232,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.HomedirEncryptionType" enum="HomedirEncryptionType"
     expires_after="2025-10-26">
-  <owner>dspaid@chromium.org</owner>
+  <owner>dspaid@ch40m1um.qjz9zk</owner>
   <summary>
     The encryption type used for a user's cryptohome directory. This is logged
     each time the cryptohome is mounted.
@@ -241,8 +241,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.LoginDiskCleanupAvailableSpace" units="MiB"
     expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of free space available (in MiB) on a device before login
     cleanup is executed. Only recorded when login disk cleanup can run.
@@ -251,8 +251,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.LoginDiskCleanupProgress"
     enum="CryptohomeLoginDiskCleanupProgress" expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     When disk space is very low during login, cryptohome will remove other users
     to ensure that the current user can successfully log in. This metric tracks
@@ -266,8 +266,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.LoginDiskCleanupResult"
     enum="CryptohomeDiskCleanupResult" expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of triggering disk cleanup during login. Reports failure
     when any error is encountered and skipped if enough disk space is already
@@ -277,8 +277,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.LoginDiskCleanupTotalTime" units="ms"
     expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     When disk space is very low during login, cryptohome will remove other users
     to ensure that the current user can successfully log in. This metric records
@@ -288,7 +288,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.MaskedDownloadsItems" units="items"
     expires_after="2026-05-10">
-  <owner>benreich@chromium.org</owner>
+  <owner>benreich@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     If the Downloads bind mount fails, files may be saved to ~/MyFiles/Downloads
@@ -301,7 +301,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.MigrationUI.ConsumedBatteryPercent" units="%"
     expires_after="2024-10-01">
-  <owner>dlunev@chromium.org</owner>
+  <owner>dlunev@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of consumed battery level during cryptohome encryption migration.
     This is logged when the battery level decreases during migration, and the
@@ -312,7 +312,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.MigrationUI.FirstScreen"
     enum="MigrationUIFirstScreen" expires_after="2024-10-01">
-  <owner>dlunev@chromium.org</owner>
+  <owner>dlunev@ch40m1um.qjz9zk</owner>
   <summary>
     The first screen in the encryption migration UI, which is shown when a user
     attempts to log in to the system and old encryption (eCryptfs) is detected.
@@ -321,7 +321,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.MigrationUI.MigrationResult"
     enum="MigrationUIMigrationResult" expires_after="2024-10-01">
-  <owner>dlunev@chromium.org</owner>
+  <owner>dlunev@ch40m1um.qjz9zk</owner>
   <summary>
     The result of encryption migration from eCryptfs to Ext4 dircrypto. The
     recorded result is what the migration UI in Chrome side is notified from
@@ -331,7 +331,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.MigrationUI.RemoveCryptohomeResult"
     enum="MigrationUIRemoveCryptohomeResult" expires_after="2024-10-01">
-  <owner>dlunev@chromium.org</owner>
+  <owner>dlunev@ch40m1um.qjz9zk</owner>
   <summary>
     The result of the removal of user's cryptohome. When the migration UI is
     notified that the migration failed, the UI tries to remove the user's
@@ -342,7 +342,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.MigrationUI.UserChoice"
     enum="MigrationUIUserChoice" expires_after="2024-10-01">
-  <owner>dlunev@chromium.org</owner>
+  <owner>dlunev@ch40m1um.qjz9zk</owner>
   <summary>
     User's choice when the system is ready to migrate encryption. The user can
     start migration or skip it. It is used to know how many users have skipped
@@ -352,7 +352,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.MigrationUI.VisibleScreen" enum="MigrationUIScreen"
     expires_after="2024-10-01">
-  <owner>dlunev@chromium.org</owner>
+  <owner>dlunev@ch40m1um.qjz9zk</owner>
   <summary>
     How many times each screen in migration UI is shown to the user. A screen is
     recorded as a visible screen when the screen is kept displayed at least for
@@ -362,8 +362,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.OOPMountCleanupResult"
     enum="CryptohomeOOPMountCleanupResult" expires_after="2026-02-01">
-  <owner>sarthakkukreti@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>sarthakkukreti@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The result of a cryptohome out-of-process mount cleanup. Recorded once per
     logout.
@@ -372,8 +372,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.OOPMountOperationResult"
     enum="CryptohomeOOPMountOperationResult" expires_after="2026-04-05">
-  <owner>sarthakkukreti@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>sarthakkukreti@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The result of a cryptohome out-of-process mount operation. Recorded once per
     login attempt.
@@ -382,8 +382,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.RecoverableKeyStore.ProviderUpdateCertResult"
     enum="BackendCertProviderUpdateCertResult" expires_after="2025-05-04">
-  <owner>hcyang@google.com</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>hcyang@9oo91e.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of updating the certificate in the recoverable key store
     backend cert provider. This is recorded whenever a certificate file is
@@ -393,8 +393,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.RecoverableKeyStore.VerifyAndParseCertResult"
     enum="VerifyAndParseBackendCertResult" expires_after="2025-05-04">
-  <owner>hcyang@google.com</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>hcyang@9oo91e.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of verifying and parsing the a recoverable key store
     backend certificate file instance. This is recorded when the cert provider
@@ -405,8 +405,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeBetweenFreeDiskSpace" units="s"
     expires_after="2026-10-01">
-  <owner>vsavu@google.com</owner>
-  <owner>chromeos-disk-cleanup@google.com</owner>
+  <owner>vsavu@9oo91e.qjz9zk</owner>
+  <owner>chromeos-disk-cleanup@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time (s) between disk cleanup runs. If there is sufficient
     disk space, nothing is reported. The first cleanup run after boot is not
@@ -416,8 +416,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToAuthSessionRemoveAuthFactorUSS" units="ms"
     expires_after="2026-02-01">
-  <owner>thomascedeno@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>thomascedeno@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     AuthSession is a DBus API for various operations dealing with credential
     storage, processing, and authentication. This metrics record the time an
@@ -428,8 +428,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToCreatePersistentUser" units="ms"
     expires_after="2026-02-01">
-  <owner>thomascedeno@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>thomascedeno@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     AuthSession is a DBus API for various operations dealing with credential
     storage, processing, and authentication. This metric records the amount of
@@ -441,8 +441,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToGenerateEccAuthValue" units="ms"
     expires_after="2026-05-24">
-  <owner>yich@google.com</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>yich@9oo91e.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time (ms) for the ECC auth value generating process. It should
     perform within a certain window: faster than the RSA implementation, but not
@@ -454,8 +454,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToInitPkcs11" units="ms"
     expires_after="2026-04-12">
-  <owner>apronin@chromium.org</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>apronin@ch40m1um.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time (ms) for Chrome OS cryptohome daemon to initialize the
     PKCS#11. Initializations under 1 second represent checks on a previously
@@ -465,8 +465,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToMountEx" units="ms"
     expires_after="2026-02-01">
-  <owner>sarthakkukreti@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>sarthakkukreti@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time for Chrome OS cryptohome to mount the encrypted home
     directory.
@@ -475,8 +475,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToMountGuestEx" units="ms"
     expires_after="2026-02-01">
-  <owner>sarthakkukreti@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>sarthakkukreti@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time for Chrome OS cryptohome to mount the encrypted guest
     home directory.
@@ -485,8 +485,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToPerformEphemeralMount" units="ms"
     expires_after="2026-02-01">
-  <owner>sarthakkukreti@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>sarthakkukreti@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time cryptohome spends actively performing mounts when
     creating an ephemeral user data directory. Does not include any process or
@@ -496,8 +496,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToPerformMount" units="ms"
     expires_after="2026-02-01">
-  <owner>sarthakkukreti@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>sarthakkukreti@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time cryptohome spends performing the mounts for the user's
     encrypted home directory. Does not include any process or async dispatch
@@ -507,8 +507,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToRelabelSELinuxContexts" units="ms"
     expires_after="2026-02-01">
-  <owner>sarthakkukreti@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>sarthakkukreti@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time for ChromeOS cryptohome to relabel SELinux contexts for
     all files in the user cryptohome.
@@ -517,8 +517,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToSetupVault" units="ms"
     expires_after="2026-02-01">
-  <owner>sarthakkukreti@google.com</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>sarthakkukreti@9oo91e.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time for ChromeOS cryptohome to set up the encrypted user
     vault for mount.
@@ -527,8 +527,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToUSSLoadPersisted" units="ms"
     expires_after="2026-02-01">
-  <owner>thomascedeno@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>thomascedeno@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time cryptohome spends reading persistent storage to populate
     an encrypted USS container flatbuffer, or the time
@@ -540,8 +540,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TimeToUSSPersist" units="ms"
     expires_after="2026-02-01">
-  <owner>thomascedeno@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>thomascedeno@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time cryptohome spends writing the USS container flatbuffer to
     persistent storage. This metric records the time UserSecretStash::Persist()
@@ -553,7 +553,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.TpmResults" enum="CryptohomeTpmResults"
     expires_after="2023-10-30">
-  <owner>afakhry@chromium.org</owner>
+  <owner>afakhry@ch40m1um.qjz9zk</owner>
   <summary>
     The errors resulting from interacting with the Trusted Platform Module (TPM)
     device.
@@ -562,9 +562,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.WrappingKeyDerivation.Create"
     enum="WrappingKeyDerivation" expires_after="2023-05-01">
-  <owner>tnagel@chromium.org</owner>
-  <owner>zauri@chromium.org</owner>
-  <owner>pwg-cros@google.com</owner>
+  <owner>tnagel@ch40m1um.qjz9zk</owner>
+  <owner>zauri@ch40m1um.qjz9zk</owner>
+  <owner>pwg-cros@9oo91e.qjz9zk</owner>
   <summary>
     Derivation types of the Cryptohome's wrapping key. Reporting happens when
     the Cryptohome is being created or when the new keys are added to the
@@ -576,9 +576,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.WrappingKeyDerivation.Mount"
     enum="WrappingKeyDerivation" expires_after="2024-01-14">
-  <owner>tnagel@chromium.org</owner>
-  <owner>zauri@chromium.org</owner>
-  <owner>pwg-cros@google.com</owner>
+  <owner>tnagel@ch40m1um.qjz9zk</owner>
+  <owner>zauri@ch40m1um.qjz9zk</owner>
+  <owner>pwg-cros@9oo91e.qjz9zk</owner>
   <summary>
     Derivation types of the Cryptohome's wrapping key. Reporting happens mostly
     when the Cryptohome is being mounted. Concretely the reporting happens
@@ -590,8 +590,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.{Action}AuthBlockType"
     enum="CryptohomeAuthBlockType" expires_after="2026-05-24">
-  <owner>yich@google.com</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>yich@9oo91e.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     The type of auth block that we {Action} in cryptohome. Recorded when
     cryptohome accesses the auth block.
@@ -604,8 +604,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.{AuthBlockType}.PrepareForRemovalResult"
     enum="CryptohomeCryptoError" expires_after="2026-09-15">
-  <owner>jadmanski@chromium.org</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>jadmanski@ch40m1um.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of PrepareForRemoval() call of an auth factor. Reported
     when an auth factor is deleted.
@@ -615,8 +615,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.{AuthBlockType}.RevokeCredentialResult"
     enum="HwsecRetryActionEnum" expires_after="2026-09-24">
-  <owner>jadmanski@chromium.org</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>jadmanski@ch40m1um.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of credentials revocation Revoke() method, which removes
     the credential label from PinWeaver. Reported when an auth factor which uses
@@ -627,8 +627,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.{AuthSessionFunction}.{AuthBlockType}" units="ms"
     expires_after="2026-01-18">
-  <owner>thomascedeno@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>thomascedeno@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     AuthSession is a DBus API for various operations dealing with credential
     storage, processing, and authentication. These metrics record the time an
@@ -661,8 +661,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.{AuthSessionLifetime}.{Type}" units="ms"
     expires_after="2026-01-13">
-  <owner>thomascedeno@google.com</owner>
-  <owner>cros-security-cryptohome+uma@google.com</owner>
+  <owner>thomascedeno@9oo91e.qjz9zk</owner>
+  <owner>cros-security-cryptohome+uma@9oo91e.qjz9zk</owner>
   <summary>
     The amount of time an AuthSession lives for after authentication and
     overall. This is 5 minutes by default, but can be extended through the
@@ -682,8 +682,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.{ErrorOperation}{AuthFactorType}.AllLocations"
     enum="CryptohomeErrorLocation" expires_after="2025-05-04">
-  <owner>zuan@chromium.org</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>zuan@ch40m1um.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Background context on this histogram: A CryptohomeError in this context
     refers to an error that occurred in response to a dbus request to selected
@@ -718,8 +718,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Cryptohome.{ErrorOperation}{AuthFactorType}.DevUnexpectedState"
     enum="CryptohomeErrorLocation" expires_after="2026-05-17">
-  <owner>zuan@chromium.org</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>zuan@ch40m1um.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Background context on this histogram: A CryptohomeError in this context
     refers to an error that occurred in response to a dbus request to selected
@@ -755,8 +755,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.{ErrorOperation}{AuthFactorType}.HashedStack"
     enum="CryptohomeErrorHashed" expires_after="2026-09-07">
-  <owner>zuan@chromium.org</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>zuan@ch40m1um.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Background context on this histogram: A CryptohomeError in this context
     refers to an error that occurred in response to a dbus request to selected
@@ -790,8 +790,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Cryptohome.{ErrorOperation}{AuthFactorType}.LeafErrorWithTPM"
     enum="CryptohomeErrorLocationWithTPMError" expires_after="2026-05-17">
-  <owner>zuan@chromium.org</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>zuan@ch40m1um.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Background context on this histogram: A CryptohomeError in this context
     refers to an error that occurred in response to a dbus request to selected
@@ -833,8 +833,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="CryptohomeClient{CryptohomeClientDBusMethod}" units="ms"
     expires_after="2025-03-24">
-  <owner>zuan@chromium.org</owner>
-  <owner>cros-hwsec+uma@google.com</owner>
+  <owner>zuan@ch40m1um.qjz9zk</owner>
+  <owner>cros-hwsec+uma@9oo91e.qjz9zk</owner>
   <summary>
     Records the time duration of every dbus outgoing calls issued from the
     client of Crypthome in Chrome side.

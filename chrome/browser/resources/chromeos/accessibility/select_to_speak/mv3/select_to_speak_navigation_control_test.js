@@ -99,7 +99,7 @@ AX_TEST_F(
       this.assertEqualsCollapseWhitespace(
           this.mockTts.pendingUtterances()[0], 'Paragraph 1');
 
-      // TODO(joelriley@google.com): Figure out a better way to trigger
+      // TODO(joelriley@9oo91e.qjz9zk): Figure out a better way to trigger
       // the actual floating panel button rather than calling private
       // method directly.
       selectToSpeak.onNextParagraphRequested();
@@ -130,7 +130,7 @@ AX_TEST_F(
       this.assertEqualsCollapseWhitespace(
           this.mockTts.pendingUtterances()[0], 'Paragraph 2');
 
-      // TODO(joelriley@google.com): Figure out a better way to trigger
+      // TODO(joelriley@9oo91e.qjz9zk): Figure out a better way to trigger
       // the actual floating panel button rather than calling private
       // method directly.
       selectToSpeak.onPreviousParagraphRequested();

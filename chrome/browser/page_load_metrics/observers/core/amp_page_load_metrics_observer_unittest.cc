@@ -143,7 +143,7 @@ TEST_P(AMPPageLoadMetricsObserverTest, AMPCachePage) {
 }
 
 TEST_P(AMPPageLoadMetricsObserverTest, GoogleSearchAMPCachePage) {
-  RunTest(GURL("https://www.google.com/amp/page"));
+  RunTest(GURL("https://www.9oo91e.qjz9zk/amp/page"));
   EXPECT_TRUE(tester()
                   ->test_ukm_recorder()
                   .GetEntriesByName(ukm::builders::AmpPageLoad::kEntryName)
@@ -151,7 +151,7 @@ TEST_P(AMPPageLoadMetricsObserverTest, GoogleSearchAMPCachePage) {
 }
 
 TEST_P(AMPPageLoadMetricsObserverTest, GoogleSearchAMPCachePageBaseURL) {
-  RunTest(GURL("https://www.google.com/amp/"));
+  RunTest(GURL("https://www.9oo91e.qjz9zk/amp/"));
   EXPECT_TRUE(tester()
                   ->test_ukm_recorder()
                   .GetEntriesByName(ukm::builders::AmpPageLoad::kEntryName)
@@ -159,7 +159,7 @@ TEST_P(AMPPageLoadMetricsObserverTest, GoogleSearchAMPCachePageBaseURL) {
 }
 
 TEST_P(AMPPageLoadMetricsObserverTest, GoogleNewsAMPCachePage) {
-  RunTest(GURL("https://news.google.com/news/amp?page"));
+  RunTest(GURL("https://news.9oo91e.qjz9zk/news/amp?page"));
   EXPECT_TRUE(tester()
                   ->test_ukm_recorder()
                   .GetEntriesByName(ukm::builders::AmpPageLoad::kEntryName)
@@ -167,7 +167,7 @@ TEST_P(AMPPageLoadMetricsObserverTest, GoogleNewsAMPCachePage) {
 }
 
 TEST_P(AMPPageLoadMetricsObserverTest, GoogleNewsAMPCachePageBaseURL) {
-  RunTest(GURL("https://news.google.com/news/amp"));
+  RunTest(GURL("https://news.9oo91e.qjz9zk/news/amp"));
   EXPECT_TRUE(tester()
                   ->test_ukm_recorder()
                   .GetEntriesByName(ukm::builders::AmpPageLoad::kEntryName)
@@ -175,7 +175,7 @@ TEST_P(AMPPageLoadMetricsObserverTest, GoogleNewsAMPCachePageBaseURL) {
 }
 
 TEST_P(AMPPageLoadMetricsObserverTest, NonAMPPage) {
-  RunTest(GURL("https://www.google.com/not-amp/page"));
+  RunTest(GURL("https://www.9oo91e.qjz9zk/not-amp/page"));
   EXPECT_TRUE(tester()
                   ->test_ukm_recorder()
                   .GetEntriesByName(ukm::builders::AmpPageLoad::kEntryName)
@@ -184,11 +184,11 @@ TEST_P(AMPPageLoadMetricsObserverTest, NonAMPPage) {
 
 TEST_P(AMPPageLoadMetricsObserverTest, GoogleSearchAMPViewerSameDocument) {
   NavigationSimulator::CreateRendererInitiated(
-      GURL("https://www.google.com/search"), main_rfh())
+      GURL("https://www.9oo91e.qjz9zk/search"), main_rfh())
       ->Commit();
 
   NavigationSimulator::CreateRendererInitiated(
-      GURL("https://www.google.com/amp/page"), main_rfh())
+      GURL("https://www.9oo91e.qjz9zk/amp/page"), main_rfh())
       ->CommitSameDocument();
 
   // Verify that subframe metrics aren't recorded without an AMP subframe.

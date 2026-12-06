@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include <cstdlib>
 #include <string>
@@ -28,8 +28,8 @@ using UrlType = std::string;
 using ValueType = std::string;
 
 const char kAnyFullTypeName[] = "google.protobuf.Any";
-const char kTypeGoogleApisComPrefix[] = "type.googleapis.com/";
-const char kTypeGoogleProdComPrefix[] = "type.googleprod.com/";
+const char kTypeGoogleApisComPrefix[] = "type.9oo91eapis.qjz9zk/";
+const char kTypeGoogleProdComPrefix[] = "type.9oo91eprod.qjz9zk/";
 
 std::string GetTypeUrl(absl::string_view message_name,
                        absl::string_view type_url_prefix) {

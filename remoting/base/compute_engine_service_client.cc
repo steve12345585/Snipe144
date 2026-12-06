@@ -31,16 +31,16 @@ namespace {
 // Shielded Instances also provide an HTTPS endpoint. For compatibility, we
 // use the HTTP endpoint for fail-fast decisions or to provide an identity token
 // but rely on our backend services to validate the token and metadata. More
-// info at: https://cloud.google.com/compute/docs/metadata/querying-metadata.
+// info at: https://cloud.9oo91e.qjz9zk/compute/docs/metadata/querying-metadata.
 constexpr char kDefaultMetadataServerHost[] = "metadata.google.internal";
 // TODO: joedow - Add support for the HTTPS endpoint:
-// https://cloud.google.com/compute/docs/metadata/querying-metadata#query-https-mds
+// https://cloud.9oo91e.qjz9zk/compute/docs/metadata/querying-metadata#query-https-mds
 constexpr char kHttpMetadataServerBaseUrlFormat[] =
     "http://%s/computeMetadata/v1/instance/service-accounts/default";
 // Cloud users can configure a custom metadata server for the VM and direct CLI
 // tools to call it instead by providing a hostname, hostname:port, or IP
 // address in this environment variable.
-// https://cloud.google.com/nodejs/docs/reference/gcp-metadata/latest#environment-variables
+// https://cloud.9oo91e.qjz9zk/nodejs/docs/reference/gcp-metadata/latest#environment-variables
 constexpr char kGceMetadataHostVarName[] = "GCE_METADATA_HOST";
 
 constexpr size_t kMaxResponseSize = 4096;
@@ -63,7 +63,7 @@ constexpr net::NetworkTrafficAnnotationTag kInstanceIdentityTrafficAnnotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "chromoting-team@google.com"
+              email: "chromoting-team@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -97,7 +97,7 @@ constexpr net::NetworkTrafficAnnotationTag kAccessTokenTrafficAnnotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "chromoting-team@google.com"
+              email: "chromoting-team@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -132,7 +132,7 @@ constexpr net::NetworkTrafficAnnotationTag kAccessTokenScopesTrafficAnnotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "chromoting-team@google.com"
+              email: "chromoting-team@9oo91e.qjz9zk"
             }
           }
           user_data {

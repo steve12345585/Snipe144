@@ -107,7 +107,7 @@ const std::vector<TestData> DefaultTestData() {
           {false, {GURL("http://www.b.biz/"), u"B biz"}},
           {false, {GURL("http://www.c.com/"), u"C com"}},
           {false, {GURL("http://www.d.de/"), u"D de"}},
-          {true, {GURL("http://www.google.com/search?q=abc"), u"abc"}}};
+          {true, {GURL("http://www.9oo91e.qjz9zk/search?q=abc"), u"abc"}}};
 }
 
 class MockHistoryService : public history::HistoryService {
@@ -329,7 +329,7 @@ void MostVisitedSitesProviderTest::OnProviderUpdate(
 
 #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_IOS)
 
-constexpr const auto* SRP_URL = u"https://www.google.com/?q=flowers";
+constexpr const auto* SRP_URL = u"https://www.9oo91e.qjz9zk/?q=flowers";
 constexpr const auto* FTP_URL = u"ftp://just.for.filtering.com";
 
 TEST_F(MostVisitedSitesProviderTest, TestMostVisitedCallback) {
@@ -836,11 +836,11 @@ TEST_F(MostVisitedSitesProviderTest, BlocklistedURLs) {
   history::MostVisitedURLList result;
   std::vector<TestData> test_data = {
       {false, {GURL("http://www.nonblocked.com"), u"Non blocked"}},
-      {false, {GURL("http://accounts.google.com/signin"), u"Blocked"}}};
+      {false, {GURL("http://accounts.9oo91e.qjz9zk/signin"), u"Blocked"}}};
   result.push_back(test_data[0].entry);
   result.push_back(test_data[1].entry);
   provider_->OnMostVisitedUrlsAvailable(input, result);
-  // Shouldn't include the "accounts.google.com" URL since it is blocklisted.
+  // Shouldn't include the "accounts.9oo91e.qjz9zk" URL since it is blocklisted.
   ASSERT_EQ(1u, provider_->matches().size());
   ASSERT_EQ("http://www.nonblocked.com/",
             provider_->matches().at(0).destination_url.spec());

@@ -60,12 +60,12 @@ const GURL& GetCalendarEventTemplateUrl() {
   // Required to delay the creation of this GURL to avoid hitting the
   // `url::DoSchemeModificationPreamble` DCHECK.
   static GURL kGoogleCalendarEventTemplateUrl(
-      "https://calendar.google.com/calendar/render?action=TEMPLATE");
+      "https://calendar.9oo91e.qjz9zk/calendar/render?action=TEMPLATE");
   return kGoogleCalendarEventTemplateUrl;
 }
 
 const GURL& GetGoogleContactsBaseUrl() {
-  static GURL kGoogleContactsBaseUrl("https://contacts.google.com/");
+  static GURL kGoogleContactsBaseUrl("https://contacts.9oo91e.qjz9zk/");
   return kGoogleContactsBaseUrl;
 }
 

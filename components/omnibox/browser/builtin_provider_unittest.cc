@@ -183,9 +183,9 @@ TEST_F(BuiltinProviderTest, NonEmbedderURLs) {
   TestData test_cases[] = {
       // Typing an unrelated scheme should give nothing.
       {u"g@rb@g3", {}},
-      {u"www.google.com", {}},
-      {u"http:www.google.com", {}},
-      {u"http://www.google.com", {}},
+      {u"www.9oo91e.qjz9zk", {}},
+      {u"http:www.9oo91e.qjz9zk", {}},
+      {u"http://www.9oo91e.qjz9zk", {}},
       {u"file:filename", {}},
       {u"scheme:", {}},
       {u"scheme://", {}},

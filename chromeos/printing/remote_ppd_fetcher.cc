@@ -81,7 +81,7 @@ class RemotePpdFetcherImpl : public RemotePpdFetcher {
             destination: OTHER
             internal: {
               contacts: {
-                email: "ust@google.com"
+                email: "ust@9oo91e.qjz9zk"
               }
             }
             last_reviewed: "2023-12-27"

@@ -34,5 +34,5 @@ void SetDelayLoadHookCallback(DelayLoadCallbackFunction callback_function) {
 // |__pfnDliNotifyHook2| gets called automatically by delay load runtime
 // at several points throughout delay loading, providing application the
 // ability to modify delayload behavior. See
-// https://learn.microsoft.com/en-us/cpp/build/reference/understanding-the-helper-function
+// https://learn.m1cr050ft.qjz9zk/en-us/cpp/build/reference/understanding-the-helper-function
 extern "C" const PfnDliHook __pfnDliNotifyHook2 = DelayLoadNotifyHook;

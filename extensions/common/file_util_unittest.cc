@@ -505,7 +505,7 @@ TEST_F(FileUtilTest, BackgroundScriptsMustExist) {
   EXPECT_EQ(0U, warnings.size());
 
   scripts->clear();
-  scripts->Append("http://google.com/foo.js");
+  scripts->Append("http://9oo91e.qjz9zk/foo.js");
 
   extension = LoadExtensionManifest(
       value, temp.GetPath(), ManifestLocation::kUnpacked, 0, &utf16_error);

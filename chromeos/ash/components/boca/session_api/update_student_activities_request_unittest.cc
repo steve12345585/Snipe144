@@ -122,7 +122,7 @@ TEST_F(UpdateStudentActivitiesRequestTest, UpdateActivityAndSucceed) {
           future.GetCallback());
 
   request->OverrideURLForTesting(test_server_.base_url().spec());
-  request->set_active_tab_title("google.com");
+  request->set_active_tab_title("9oo91e.qjz9zk");
   request_sender()->StartRequestWithAuthRetry(std::move(request));
 
   ASSERT_TRUE(future.Wait());
@@ -134,7 +134,7 @@ TEST_F(UpdateStudentActivitiesRequestTest, UpdateActivityAndSucceed) {
       http_request.relative_url);
   EXPECT_EQ("application/json", http_request.headers["Content-Type"]);
   auto* contentData =
-      "{\"activities\":[{\"activeTab\":{\"title\":\"google.com\"}}]}";
+      "{\"activities\":[{\"activeTab\":{\"title\":\"9oo91e.qjz9zk\"}}]}";
   ASSERT_TRUE(http_request.has_content);
   EXPECT_EQ(contentData, http_request.content);
   EXPECT_EQ(true, result.value());
@@ -193,7 +193,7 @@ TEST_F(UpdateStudentActivitiesRequestTest, UpdateActivityAndFail) {
           future.GetCallback());
 
   request->OverrideURLForTesting(test_server_.base_url().spec());
-  request->set_active_tab_title("google.com");
+  request->set_active_tab_title("9oo91e.qjz9zk");
 
   request_sender()->StartRequestWithAuthRetry(std::move(request));
 
@@ -206,7 +206,7 @@ TEST_F(UpdateStudentActivitiesRequestTest, UpdateActivityAndFail) {
       http_request.relative_url);
   EXPECT_EQ("application/json", http_request.headers["Content-Type"]);
   auto* contentData =
-      "{\"activities\":[{\"activeTab\":{\"title\":\"google.com\"}}]}";
+      "{\"activities\":[{\"activeTab\":{\"title\":\"9oo91e.qjz9zk\"}}]}";
   ASSERT_TRUE(http_request.has_content);
   EXPECT_EQ(contentData, http_request.content);
   EXPECT_EQ(google_apis::HTTP_INTERNAL_SERVER_ERROR, result.error());

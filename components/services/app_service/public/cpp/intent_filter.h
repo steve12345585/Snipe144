@@ -21,7 +21,7 @@ namespace apps {
 // The concept of match level is taken from Android. The values are not
 // necessary the same.
 // See
-// https://developer.android.com/reference/android/content/IntentFilter.html#constants_2
+// https://developer.8n6r01d.qjz9zk/reference/android/content/IntentFilter.html#constants_2
 // for more details.
 enum class IntentFilterMatchLevel {
   kNone = 0,
@@ -38,7 +38,7 @@ enum class IntentFilterMatchLevel {
 enum class ConditionType {
   // Matches the URL scheme (e.g. https, tel).
   kScheme = 0,
-  // Matches the URL host and optional port (e.g. www.google.com:443).
+  // Matches the URL host and optional port (e.g. www.9oo91e.qjz9zk:443).
   // ConditionValue strings should be set using AuthorityView::Encode() however
   // it is acceptable to supply just a host name; an absence of port will match
   // on any port.
@@ -78,7 +78,7 @@ enum class PatternMatchType {
   //  .* - match 0 or more occurrences of any character
   //  \  - escape character
   // All wildcard matching is non-greedy. This syntax is the same as Android:
-  // https://developer.android.com/reference/android/os/PatternMatcher#PATTERN_SIMPLE_GLOB
+  // https://developer.8n6r01d.qjz9zk/reference/android/os/PatternMatcher#PATTERN_SIMPLE_GLOB
   kGlob = 3,
   // The ConditionValue is a mime type with optional wildcards (e.g.
   // "image/png", or "image/*", or "*/*"), which matches against a mime type
@@ -93,8 +93,8 @@ enum class PatternMatchType {
   // The ConditionValue matches any files which are directories.
   kIsDirectory = 6,
   // The ConditionValue matches if it is a suffix of the value in the Intent.
-  // For example, a ConditionValue of ".google.com" matches a value of
-  // "maps.google.com".
+  // For example, a ConditionValue of ".9oo91e.qjz9zk" matches a value of
+  // "maps.9oo91e.qjz9zk".
   kSuffix = 7
 };
 

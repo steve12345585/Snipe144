@@ -53,6 +53,19 @@
 #include "chrome/common/url_constants.h"
 #include "chrome/grit/branded_strings.h"
 #include "chrome/grit/generated_resources.h"
+// Google-only reset-settings labels; unbranded fallbacks.
+#ifndef IDS_SETTINGS_RESET_DSE
+#define IDS_SETTINGS_RESET_DSE IDS_SETTINGS_SEARCH
+#endif
+#ifndef IDS_SETTINGS_RESET_HOMEPAGE
+#define IDS_SETTINGS_RESET_HOMEPAGE IDS_SETTINGS_SHOW_HOME_BUTTON
+#endif
+#ifndef IDS_SETTINGS_RESET_PINNED_TABS
+#define IDS_SETTINGS_RESET_PINNED_TABS IDS_SETTINGS_ON_STARTUP
+#endif
+#ifndef IDS_SETTINGS_RESET_EXTENSIONS
+#define IDS_SETTINGS_RESET_EXTENSIONS IDS_MANAGE_EXTENSIONS
+#endif
 #include "components/autofill/content/browser/content_autofill_client.h"
 #include "components/autofill/content/browser/content_autofill_driver.h"
 #include "components/autofill/content/browser/content_autofill_driver_factory.h"
@@ -190,6 +203,7 @@ void AddCommonStrings(content::WebUIDataSource* html_source, Profile* profile) {
       {"done", IDS_DONE},
       {"edit", IDS_SETTINGS_EDIT},
       {"extensionsLinkTooltip", IDS_SETTINGS_MENU_EXTENSIONS_LINK_TOOLTIP},
+      {"getExtensionsLinkLabel", IDS_SETTINGS_GET_EXTENSIONS_LINK},
       {"fonts", IDS_SETTINGS_FONTS},
       {"learnMore", IDS_LEARN_MORE},
       {"manage", IDS_SETTINGS_MANAGE},
@@ -2430,7 +2444,7 @@ void AddPrivacyStrings(content::WebUIDataSource* html_source,
   // The link to the Advanced Protection Program landing page, with a referrer
   // from Chrome settings.
   GURL advanced_protection_url(
-      "https://landing.google.com/advancedprotection/");
+      "https://landing.9oo91e.qjz9zk/advancedprotection/");
   advanced_protection_url = net::AppendQueryParameter(advanced_protection_url,
                                                       "utm_source", "Chrome");
   advanced_protection_url = net::AppendQueryParameter(

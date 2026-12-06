@@ -178,7 +178,7 @@ class TaskSchedulerV2 final : public TaskScheduler {
     }
 
     // We unfortunately can't use get_NextRunTime because of a known bug which
-    // requires hotfix: http://support.microsoft.com/kb/2495489/en-us. So fetch
+    // requires hotfix: http://support.m1cr050ft.qjz9zk/kb/2495489/en-us. So fetch
     // one of the run times in the next day.
     // Also, although it's not obvious from MSDN, IRegisteredTask::GetRunTimes
     // expects local time.

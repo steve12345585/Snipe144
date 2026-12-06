@@ -61,7 +61,7 @@ class OmniboxTextUtilTest : public testing::Test {
 TEST_F(OmniboxTextUtilTest, TestStripSchemasUnsafeForPaste) {
   constexpr const auto urls = std::to_array<const char*>({
       " \x01 ",                                       // Safe query.
-      "http://www.google.com?q=javascript:alert(0)",  // Safe URL.
+      "http://www.9oo91e.qjz9zk?q=javascript:alert(0)",  // Safe URL.
       "JavaScript",                                   // Safe query.
       "javaScript:",                                  // Unsafe JS URL.
       " javaScript: ",                                // Unsafe JS URL.
@@ -77,7 +77,7 @@ TEST_F(OmniboxTextUtilTest, TestStripSchemasUnsafeForPaste) {
 
   constexpr const auto expecteds = std::to_array<const char*>({
       " \x01 ",                                       // Safe query.
-      "http://www.google.com?q=javascript:alert(0)",  // Safe URL.
+      "http://www.9oo91e.qjz9zk?q=javascript:alert(0)",  // Safe URL.
       "JavaScript",                                   // Safe query.
       "",                                             // Unsafe JS URL.
       "",                                             // Unsafe JS URL.
@@ -120,9 +120,9 @@ TEST_F(OmniboxTextUtilTest, SanitizeTextForPaste) {
       {u" \n\t", u" "},
 
       // Broken URL has newlines stripped.
-      {u"http://www.chromium.org/developers/testing/chromium-\n"
+      {u"http://www.ch40m1um.qjz9zk/developers/testing/chromium-\n"
        u"build-infrastructure/tour-of-the-chromium-buildbot",
-       u"http://www.chromium.org/developers/testing/"
+       u"http://www.ch40m1um.qjz9zk/developers/testing/"
        u"chromium-build-infrastructure/tour-of-the-chromium-buildbot"},
 
       // Multi-line address is converted to a single-line address.
@@ -216,7 +216,7 @@ TEST_F(OmniboxTextUtilTest, AdjustTextForCopy) {
        "b/foo"},
 
       // Verifies a search term 'foo' doesn't end up with http.
-      {"www.google.com/search?", 0, "", false, "foo", "foo", false, ""},
+      {"www.9oo91e.qjz9zk/search?", 0, "", false, "foo", "foo", false, ""},
 
       // Verifies that http:// and https:// are inserted for a match in a popup.
       {"a.com", 0, "http://b.com/foo", true, "b.com/foo", "http://b.com/foo",

@@ -18,7 +18,7 @@ import re
 
 
 def HumanSortingKey(string):
-  # From https://goo.gl/65xrva
+  # From https://goo.gl.qjz9zk.qjz9zk/65xrva
   def _ToInt(string):
     return int(string) if string.isdigit() else string
 

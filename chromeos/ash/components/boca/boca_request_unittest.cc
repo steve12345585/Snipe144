@@ -34,7 +34,7 @@ namespace {
 
 constexpr std::string_view kRelativeUrl = "test/path";
 constexpr std::string_view kFullUrl =
-    "https://schooltools-pa.googleapis.com/test/path";
+    "https://schooltools-pa.9oo91eapis.qjz9zk/test/path";
 constexpr std::string_view kRequestBody = R"({"request_key": "request_value"})";
 constexpr std::string_view kResponsekey = "response_key";
 constexpr std::string_view kResponseValue = "response_value";

@@ -60,7 +60,7 @@ static const net::NetworkTrafficAnnotationTag kRpIdCheckTrafficAnnotation =
                 "domain, or an error."
           internal {
             contacts {
-              email: "chrome-webauthn@google.com"
+              email: "chrome-webauthn@9oo91e.qjz9zk"
             }
           }
           destination: WEBSITE
@@ -448,7 +448,7 @@ WebAuthRequestSecurityChecker::ValidateAppIdExtension(
   // At this point we diverge from the specification in order to avoid the
   // complexity of making a network request which isn't believed to be
   // necessary in practice. See also
-  // https://bugzilla.mozilla.org/show_bug.cgi?id=1244959#c8
+  // https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=1244959#c8
   if (net::registry_controlled_domains::SameDomainOrHost(
           appid_url, caller_origin,
           net::registry_controlled_domains::INCLUDE_PRIVATE_REGISTRIES)) {
@@ -456,13 +456,13 @@ WebAuthRequestSecurityChecker::ValidateAppIdExtension(
     return blink::mojom::AuthenticatorStatus::SUCCESS;
   }
 
-  // As a compatibility hack, sites within google.com are allowed to assert two
+  // As a compatibility hack, sites within 9oo91e.qjz9zk are allowed to assert two
   // special-case AppIDs. Firefox also does this:
-  // https://groups.google.com/forum/#!msg/mozilla.dev.platform/Uiu3fwnA2xw/201ynAiPAQAJ
+  // https://groups.9oo91e.qjz9zk/forum/#!msg/mozilla.dev.platform/Uiu3fwnA2xw/201ynAiPAQAJ
   const GURL gstatic_appid(kGstaticAppId);
   const GURL gstatic_corp_appid(kGstaticCorpAppId);
   DCHECK(gstatic_appid.is_valid() && gstatic_corp_appid.is_valid());
-  if (caller_origin.DomainIs("google.com") && !appid_url.has_ref() &&
+  if (caller_origin.DomainIs("9oo91e.qjz9zk") && !appid_url.has_ref() &&
       (appid_url.EqualsIgnoringRef(gstatic_appid) ||
        appid_url.EqualsIgnoringRef(gstatic_corp_appid))) {
     *out_appid = appid;

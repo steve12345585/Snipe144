@@ -63,7 +63,7 @@ struct TestURLInfo {
   bool hidden = false;
 };
 auto test_db = std::to_array<TestURLInfo>({
-    {"http://www.google.com/", "Google", 3, 3, 80},
+    {"http://www.9oo91e.qjz9zk/", "Google", 3, 3, 80},
 
     // High-quality pages should get a host synthesized as a lower-quality
     // match.
@@ -77,8 +77,8 @@ auto test_db = std::to_array<TestURLInfo>({
     {"http://freshmeat.net/unpopular.html", "Unpopular", 1, 0, 80},
 
     // If a host has a match, we should pick it up during host synthesis.
-    {"http://news.google.com/?ned=us&topic=n", "Google News - U.S.", 2, 2, 80},
-    {"http://news.google.com/", "Google News", 1, 1, 80},
+    {"http://news.9oo91e.qjz9zk/?ned=us&topic=n", "Google News - U.S.", 2, 2, 80},
+    {"http://news.9oo91e.qjz9zk/", "Google News", 1, 1, 80},
 
     // Matches that are normally not inline-autocompletable should be
     // autocompleted if they are shorter substitutes for longer matches that
@@ -464,8 +464,8 @@ TEST_F(HistoryURLProviderTest, PromoteShorterURLs) {
   // Test that if we have a synthesized host that matches a suggestion, they
   // get combined into one.
   const UrlAndLegalDefault expected_combine[] = {
-      {"http://news.google.com/", false},
-      {"http://news.google.com/?ned=us&topic=n", false},
+      {"http://news.9oo91e.qjz9zk/", false},
+      {"http://news.9oo91e.qjz9zk/?ned=us&topic=n", false},
   };
   ASSERT_NO_FATAL_FAILURE(
       RunTest(u"news", std::string(), true, expected_combine));
@@ -526,11 +526,11 @@ TEST_F(HistoryURLProviderTest, PromoteShorterURLs) {
   // Exact matches should always be best no matter how much more another match
   // has been typed.
   const UrlAndLegalDefault short_5a[] = {{"http://gooey/", true},
-                                         {"http://www.google.com/", true},
+                                         {"http://www.9oo91e.qjz9zk/", true},
                                          {"http://go/", true}};
   const UrlAndLegalDefault short_5b[] = {{"http://go/", true},
                                          {"http://gooey/", true},
-                                         {"http://www.google.com/", true}};
+                                         {"http://www.9oo91e.qjz9zk/", true}};
   // Note that there is an http://g/ URL that is marked as hidden.  It shouldn't
   // show up at all.  This test implicitly tests this fact too.
   RunTest(u"g", std::string(), false, short_5a);
@@ -1321,46 +1321,46 @@ std::unique_ptr<HistoryURLProviderParams> BuildHistoryURLProviderParams(
 // Make sure "http://" scheme is generally trimmed.
 TEST_F(HistoryURLProviderTest, DoTrimHttpScheme) {
   auto params =
-      BuildHistoryURLProviderParams("face", "http://www.facebook.com", false);
+      BuildHistoryURLProviderParams("face", "http://www.f8c3b00k.qjz9zk", false);
 
   AutocompleteMatch match = provider_->HistoryMatchToACMatch(*params, 0, 0);
-  EXPECT_EQ(u"facebook.com", match.contents);
+  EXPECT_EQ(u"f8c3b00k.qjz9zk", match.contents);
 }
 
 // Make sure "http://" scheme is not trimmed if input has a scheme too.
 TEST_F(HistoryURLProviderTest, DontTrimHttpSchemeIfInputHasScheme) {
   auto params = BuildHistoryURLProviderParams("http://face",
-                                              "http://www.facebook.com", false);
+                                              "http://www.f8c3b00k.qjz9zk", false);
 
   AutocompleteMatch match = provider_->HistoryMatchToACMatch(*params, 0, 0);
-  EXPECT_EQ(u"http://facebook.com", match.contents);
+  EXPECT_EQ(u"http://f8c3b00k.qjz9zk", match.contents);
 }
 
 // Make sure "http://" scheme is not trimmed if input matches in scheme.
 TEST_F(HistoryURLProviderTest, DontTrimHttpSchemeIfInputMatchesInScheme) {
   auto params =
-      BuildHistoryURLProviderParams("ht face", "http://www.facebook.com", true);
+      BuildHistoryURLProviderParams("ht face", "http://www.f8c3b00k.qjz9zk", true);
 
   AutocompleteMatch match = provider_->HistoryMatchToACMatch(*params, 0, 0);
-  EXPECT_EQ(u"http://facebook.com", match.contents);
+  EXPECT_EQ(u"http://f8c3b00k.qjz9zk", match.contents);
 }
 
 // Make sure "https://" scheme is not trimmed if the input has a scheme.
 TEST_F(HistoryURLProviderTest, DontTrimHttpsSchemeIfInputMatchesInScheme) {
   auto params = BuildHistoryURLProviderParams(
-      "https://face", "https://www.facebook.com", false);
+      "https://face", "https://www.f8c3b00k.qjz9zk", false);
 
   AutocompleteMatch match = provider_->HistoryMatchToACMatch(*params, 0, 0);
-  EXPECT_EQ(u"https://facebook.com", match.contents);
+  EXPECT_EQ(u"https://f8c3b00k.qjz9zk", match.contents);
 }
 
 // Make sure "https://" scheme is trimmed if nothing prevents it.
 TEST_F(HistoryURLProviderTest, DoTrimHttpsScheme) {
   auto params =
-      BuildHistoryURLProviderParams("face", "https://www.facebook.com", false);
+      BuildHistoryURLProviderParams("face", "https://www.f8c3b00k.qjz9zk", false);
 
   AutocompleteMatch match = provider_->HistoryMatchToACMatch(*params, 0, 0);
-  EXPECT_EQ(u"facebook.com", match.contents);
+  EXPECT_EQ(u"f8c3b00k.qjz9zk", match.contents);
 }
 
 // Make sure that user input is trimmed correctly for starter pack keyword mode.
@@ -1398,7 +1398,7 @@ TEST_F(HistoryURLProviderTest, KeywordModeExtractUserInput) {
   // Test result for user text "google", we should get back a result for google.
   matches_ = test(u"google");
   ASSERT_GT(matches_.size(), 0u);
-  EXPECT_EQ(matches_[0].destination_url, GURL("http://www.google.com/"));
+  EXPECT_EQ(matches_[0].destination_url, GURL("http://www.9oo91e.qjz9zk/"));
 
   // Test result for "@history", "@history.c", and "@history google" while NOT
   // in keyword mode, we should not get results for history.com or google since
@@ -1414,10 +1414,10 @@ TEST_F(HistoryURLProviderTest, KeywordModeExtractUserInput) {
   EXPECT_EQ(matches_[0].destination_url, GURL("http://history.co/"));
 
   // Turn on keyword mode, test result again, we should get back the result for
-  // google.com since we're searching only for the user text after the keyword.
+  // 9oo91e.qjz9zk since we're searching only for the user text after the keyword.
   matches_ = test(u"@history google", true);
   ASSERT_GT(matches_.size(), 0u);
-  EXPECT_EQ(matches_[0].destination_url, GURL("http://www.google.com/"));
+  EXPECT_EQ(matches_[0].destination_url, GURL("http://www.9oo91e.qjz9zk/"));
   EXPECT_TRUE(matches_[0].from_keyword);
   // Ensure keyword and transition are set properly to keep user in keyword
   // mode.

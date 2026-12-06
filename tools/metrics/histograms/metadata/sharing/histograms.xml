@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Sharing histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -31,9 +31,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.AndroidShareSheet.SharedState"
     enum="LinkGenerationSharedStatus" expires_after="2026-01-04">
-  <owner>sebsg@chromium.org</owner>
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>sebsg@ch40m1um.qjz9zk</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of the link generation when a user shares content using
     the feature on Android.
@@ -42,8 +42,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.AsyncTask.Iterations" units="iterations"
     expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Indicates number of iterations it took for AsyncFindBuffer to finish the
     search. AsyncFindBuffer is used only for validating generated text fragment
@@ -53,8 +53,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.AsyncTask.SearchDuration" units="ms"
     expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Time it took in milliseconds for AsyncFindBuffer to finish the search.
     AsyncFindBuffer is used only for validating generated text fragment
@@ -64,9 +64,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.Desktop.CopiedLinkType"
     enum="LinkGenerationCopiedLinkType" expires_after="2024-05-19">
-  <owner>sebsg@chromium.org</owner>
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>sebsg@ch40m1um.qjz9zk</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of shared highlighting link the user copied on desktop.
   </summary>
@@ -74,8 +74,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.LinkGenerated.Error"
     enum="LinkGenerationError" expires_after="2026-04-19">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Records errors that caused text fragment selector generation to fail.
     Recorded for all the failed link generation runs. This histogram is a
@@ -85,8 +85,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.LinkGenerated.Error.Iterations"
     units="iterations" expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Indicates number of iterations it took for the unsuccessful text fragment
     selector generation run.
@@ -95,8 +95,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.LinkGenerated.Error.Requested"
     enum="LinkGenerationError" expires_after="2026-04-19">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Records errors that caused text fragment selector generation to fail.
     Recorded only for failure cases that were requested by users.
@@ -105,8 +105,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.LinkGenerated.Error.TimeToGenerate"
     units="ms" expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Time it took in millisecons for a failed text fragment selector generation
     attempt.
@@ -115,8 +115,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.LinkGenerated.StateAtRequest"
     enum="LinkGenerationState" expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Records the state of the link generation when link to text request is
     received from the browser process.
@@ -125,8 +125,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.LinkGenerated.TimeToGenerate" units="ms"
     expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     How long it took in milliseconds to successfully generate text fragment
     selector.
@@ -135,8 +135,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.LinkGenerated{Requested}"
     enum="BooleanSuccess" expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Indicates whether text fragment selector generation was successful for
     {Requested}.
@@ -154,8 +154,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.LinkToTextDiagnoseStatus"
     enum="LinkToTextDiagnoseStatus" expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Records the status of link to text flow on Android for diagnostic purposes.
     Intended to be temporary for debug purposes.
@@ -164,8 +164,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SharedHighlights.ObtainReshareLink.Status"
     enum="LinkToTextReshareStatus" expires_after="2024-03-01">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Records if obtaining reshare link was successful. Otherwise, it records the
     failure reason.
@@ -174,8 +174,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.Android.Origin" enum="ShareOrigin"
     expires_after="2026-05-24">
-  <owner>jinsukkim@chromium.org</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>jinsukkim@ch40m1um.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the origin of the sharing action in the Intent object. Recorded when
     the Intent is processed in browser app for viewing. Android only.
@@ -184,8 +184,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.AndroidPageSummary.SheetEvents"
     enum="PageSummarySheetEvents" expires_after="2024-06-30">
-  <owner>salg@google.com</owner>
-  <owner>ssid@google.com</owner>
+  <owner>salg@9oo91e.qjz9zk</owner>
+  <owner>ssid@9oo91e.qjz9zk</owner>
   <summary>
     Records ocurrences of various UI events related to the page summary sharing
     sheet (open sheet, dismiss sheet, send feedback, etc.). Recorded based on
@@ -195,8 +195,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.AnyShareStarted" enum="ShareSourceAndroid"
     expires_after="never">
-  <owner>dimich@chromium.org</owner>
-  <owner>sophey@chromium.org</owner>
+  <owner>dimich@ch40m1um.qjz9zk</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <improvement direction="HIGHER_IS_BETTER"/>
   <summary>
@@ -209,7 +209,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.AnyShareStartedDesktop" enum="ShareSourceDesktop"
     expires_after="never">
-  <owner>dimich@chromium.org</owner>
+  <owner>dimich@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <improvement direction="HIGHER_IS_BETTER"/>
   <summary>
@@ -222,8 +222,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.ClickToCallDialerPresent" enum="BooleanPresent"
     expires_after="2023-06-25">
-  <owner>mvanouwerkerk@chromium.org</owner>
-  <owner>knollr@chromium.org</owner>
+  <owner>mvanouwerkerk@ch40m1um.qjz9zk</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
   <summary>
     Logged when we try to fire a dial intent in click to call. Distinguishes
     between if the user has an app that can handle dial intent or not. Android
@@ -233,8 +233,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.DefaultSharesheetAndroid.Opened" enum="ShareOrigin"
     expires_after="2026-04-26">
-  <owner>wenyufu@chromium.org</owner>
-  <owner>sophey@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Records the origin of the share that opened the default sharesheet. Recorded
@@ -244,8 +244,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.MessageReceivedType" enum="SharingMessageType"
     expires_after="2026-05-24">
-  <owner>mvanouwerkerk@chromium.org</owner>
-  <owner>peter@chromium.org</owner>
+  <owner>mvanouwerkerk@ch40m1um.qjz9zk</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
   <summary>
     The type of SharingMessage (aka the PayloadCase). This is logged when a
     message is received through FCM by the handler in the Sharing service. All
@@ -255,7 +255,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.PreparePreviewFaviconDuration" units="ms"
     expires_after="2025-06-08">
-  <owner>wenyufu@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     The time to download the favicon as the image preview or processing the
@@ -266,7 +266,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.Screenshot.Action" enum="SharingScreenshotAction"
     expires_after="2023-11-19">
-  <owner>jeffreycohen@chromium.org</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Logged when actions are taken in the sharing screenshot image editing
@@ -276,7 +276,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.ScreenshotFallback.Action"
     enum="SharingScreenshotFallbackAction" expires_after="2022-12-25">
-  <owner>jeffreycohen@chromium.org</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Logged when actions are taken in the sharing screenshot fallback feature.
@@ -286,7 +286,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="Sharing.ScrollCapture.BitmapGeneratorStatus"
     enum="SharingScrollCaptureBitmapGenerationStatus"
     expires_after="2026-04-01">
-  <owner>ckitagawa@chromium.org</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
   <owner>src/components/paint_preview/OWNERS</owner>
   <summary>
     Records the status of the Bitmap Generator when capturing scroll capture
@@ -298,7 +298,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.ScrollCapture.SuccessfulCaptureDuration" units="ms"
     expires_after="2026-04-01">
-  <owner>ckitagawa@chromium.org</owner>
+  <owner>ckitagawa@ch40m1um.qjz9zk</owner>
   <owner>src/components/paint_preview/OWNERS</owner>
   <summary>
     Records the total time spent capturing a long screenshot of a page using
@@ -310,8 +310,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Sharing.SendMessageResult{DevicePlatformOrChannel}{PulseIntervalOrSharingMessage}"
     enum="SharingSendMessageResult" expires_after="2026-04-26">
-  <owner>peter@chromium.org</owner>
-  <owner>knollr@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
   <summary>
     Result of sending a SharingMessage by the Sharing service. Logged after the
     send message callback is run. Not logged for sending ack messages.
@@ -356,7 +356,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SendMessageUsingSync" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>rushans@google.com</owner>
+  <owner>rushans@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Records whether a SharingMessage is being sent over sync. Recorded for all
@@ -366,7 +366,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SendTabToSelf.NotificationStatus"
     enum="SendTabToSelfNotificationStatus" expires_after="2026-05-03">
-  <owner>jeffreycohen@chromium.org</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Status of STTS notifications. Recorded whenever a target device is chosen, a
@@ -376,7 +376,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SharingHubAndroid.CustomAction"
     enum="ShareCustomAction" expires_after="2026-05-17">
-  <owner>wenyufu@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Records the custom action when the user clicked one on the share sheet.
@@ -386,8 +386,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SharingHubAndroid.Opened" enum="ShareOrigin"
     expires_after="2026-04-26">
-  <owner>wenyufu@chromium.org</owner>
-  <owner>sophey@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Records the origin of the share that opened the sharing hub. Recorded when
@@ -397,8 +397,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SharingHubAndroid.ThirdPartyAppUsage"
     enum="SharingHubBottomRowIndex" expires_after="2024-07-08">
-  <owner>wenyufu@chromium.org</owner>
-  <owner>sophey@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Records the index of the third party app selected from the bottom row of the
@@ -408,7 +408,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SharingHubAndroid.TimeToCustomAction" units="ms"
     expires_after="2026-05-17">
-  <owner>wenyufu@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Records the amount of time taken for the user to select a custom action
@@ -421,8 +421,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SharingHubAndroid.TimeToShowShareSheet" units="ms"
     expires_after="2025-02-23">
-  <owner>wenyufu@chromium.org</owner>
-  <owner>sophey@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Records the amount of time taken for the custom share sheet to open after a
@@ -432,8 +432,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SharingHubAndroid.{DetailedContentType}.{ShareStatus}"
     enum="LinkToggleState" expires_after="2024-07-08">
-  <owner>wenyufu@chromium.org</owner>
-  <owner>sophey@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     Records what the link toggle state is when a share of a
@@ -456,7 +456,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SmsFetcherAvailableDeviceCount" units="devices"
     expires_after="2026-05-03">
-  <owner>yigu@chromium.org</owner>
+  <owner>yigu@ch40m1um.qjz9zk</owner>
   <owner>src/content/browser/sms/OWNERS</owner>
   <summary>
     The number of available devices when making a request on desktop which is
@@ -467,7 +467,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SmsFetcherScreenOnAndUnlocked" enum="Boolean"
     expires_after="2026-02-12">
-  <owner>yigu@chromium.org</owner>
+  <owner>yigu@ch40m1um.qjz9zk</owner>
   <owner>src/content/browser/sms/OWNERS</owner>
   <summary>
     Records whether the phone is on and unlocked when we show the notification
@@ -478,7 +478,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.SmsFetcherTapWithChromeDestroyed" enum="Boolean"
     expires_after="2026-04-12">
-  <owner>yigu@chromium.org</owner>
+  <owner>yigu@ch40m1um.qjz9zk</owner>
   <owner>src/content/browser/sms/OWNERS</owner>
   <summary>
     Records whether a user taps/dismisses the notification after Chrome is
@@ -490,8 +490,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.WebRtc.IceConfigFetched" units="ice_servers"
     expires_after="2022-04-03">
-  <owner>peter@chromium.org</owner>
-  <owner>knollr@chromium.org</owner>
+  <owner>peter@ch40m1um.qjz9zk</owner>
+  <owner>knollr@ch40m1um.qjz9zk</owner>
   <summary>
     Number of ice servers fetched by network traversal API call. Logged after
     receiving response of API call.
@@ -500,7 +500,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Sharing.{ShareSurface}.ShareContentType"
     enum="SharingContentTypeAndroid" expires_after="2026-05-03">
-  <owner>wenyufu@chromium.org</owner>
+  <owner>wenyufu@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/share/OWNERS</owner>
   <summary>
     The content type being shared when using a share sheet. Recorded when share
@@ -514,8 +514,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="TextFragmentAnchor.LinkOpenSource"
     enum="TextFragmentLinkOpenSource" expires_after="2024-09-29">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Recorded for every navigation to a link with a valid text fragment selector
     (e.g. #:=:text=SELECTOR). Indicates source type that navigation originated
@@ -534,8 +534,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="TextFragmentAnchor{TextFragmentSource}.AmbiguousMatch"
     enum="Boolean" expires_after="2024-06-30">
-  <owner>bokan@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>bokan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     Whether we found multiple matches for a selector. Recorded when
     TextFragmentAnchor finishes searching once the page is loaded.
@@ -547,8 +547,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="TextFragmentAnchor{TextFragmentSource}.MatchRate" units="%"
     expires_after="2024-06-30">
-  <owner>bokan@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>bokan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     The percentage of selectors for which a match was found in the document.
     Recorded when TextFragmentAnchor finishes searching once the page is loaded.
@@ -560,8 +560,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="TextFragmentAnchor{TextFragmentSource}.TimeToScrollIntoView"
     units="ms" expires_after="2024-06-30">
-  <owner>bokan@chromium.org</owner>
-  <owner>chrome-shared-highlighting@google.com</owner>
+  <owner>bokan@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shared-highlighting@9oo91e.qjz9zk</owner>
   <summary>
     The time between creating the TextFragmentAnchor (i.e. when it is parsed)
     and scrolling the target into view. Only recorded if there is a match and we

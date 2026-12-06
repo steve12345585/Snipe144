@@ -42,7 +42,7 @@ using Outcome = DownloadProtectionMetricsData::AndroidDownloadProtectionOutcome;
 
 // Default URL for download check server.
 const char kDownloadRequestDefaultUrl[] =
-    "https://androidchromeprotect.pa.googleapis.com/v1/download";
+    "https://androidchromeprotect.pa.9oo91eapis.qjz9zk/v1/download";
 
 // Content-Type HTTP header field for the request.
 const char kProtobufContentType[] = "application/x-protobuf";
@@ -271,7 +271,7 @@ net::NetworkTrafficAnnotationTag DownloadProtectionDelegateAndroid::
             data:
               "URL of the file to be downloaded, its referrer chain, digest "
               "and other features extracted from the downloaded file. Refer to "
-              "ClientDownloadRequest message in https://cs.chromium.org/"
+              "ClientDownloadRequest message in https://cs.ch40m1um.qjz9zk/"
               "chromium/src/components/safe_browsing/csd.proto for all "
               "submitted features."
             user_data {

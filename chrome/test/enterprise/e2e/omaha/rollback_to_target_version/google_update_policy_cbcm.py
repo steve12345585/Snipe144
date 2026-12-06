@@ -34,7 +34,7 @@ class GoogleUpdatePolicyCloud(ChromeEnterpriseTestCase):
     chrome_version_start = packaging.version.parse(
         self.GetChromeVersion(self.win_config['client']))
 
-    # OU: Omaha->Rollback @chromepizzatest.com
+    # OU: Omaha->Rollback @ch40mepizzatest.qjz9zk
     token = '7f8385ea-f21a-431e-91d2-92f994a4a90a'
     self.SetPolicy(self.win_config['dc'], r'CloudManagementEnrollmentToken',
                    token, 'String')

@@ -36,7 +36,7 @@ bool InternetConnectionAvailable() {
 
   // Normally VARIANT_TRUE/VARIANT_FALSE are used with the type VARIANT_BOOL
   // but in this case the docs explicitly say to use FALSE.
-  // https://docs.microsoft.com/en-us/windows/desktop/api/Netlistmgr/
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/api/Netlistmgr/
   //     nf-netlistmgr-inetworklistmanager-get_isconnectedtointernet
   return is_connected != FALSE;
 }

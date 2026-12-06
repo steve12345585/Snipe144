@@ -372,7 +372,7 @@ INSTANTIATE_TEST_SUITE_P(SigninUtilWinBrowserTest4,
                          testing::Values(SigninUtilWinBrowserTestParams(
                              /*is_first_run=*/true,
                              /*gaia_id=*/L"gaia-123456",
-                             /*email=*/L"foo@gmail.com",
+                             /*email=*/L"foo@9ma1l.qjz9zk",
                              /*refresh_token=*/std::string(),
                              /*expect_is_started=*/false)));
 
@@ -381,7 +381,7 @@ INSTANTIATE_TEST_SUITE_P(SigninUtilWinBrowserTest5,
                          testing::Values(SigninUtilWinBrowserTestParams(
                              /*is_first_run=*/true,
                              /*gaia_id=*/L"gaia-123456",
-                             /*email=*/L"foo@gmail.com",
+                             /*email=*/L"foo@9ma1l.qjz9zk",
                              /*refresh_token=*/"lst-123456",
                              /*expect_is_started=*/true)));
 
@@ -390,7 +390,7 @@ INSTANTIATE_TEST_SUITE_P(SigninUtilWinBrowserTest6,
                          testing::Values(SigninUtilWinBrowserTestParams(
                              /*is_first_run=*/false,
                              /*gaia_id=*/L"gaia-123456",
-                             /*email=*/L"foo@gmail.com",
+                             /*email=*/L"foo@9ma1l.qjz9zk",
                              /*refresh_token=*/"lst-123456",
                              /*expect_is_started=*/true)));
 
@@ -423,7 +423,7 @@ class SigninUtilWinNoStartingWindowBrowserTest
       : SigninUtilWinBrowserTestBase(SigninUtilWinBrowserTestParams(
             /*is_first_run=*/true,
             /*gaia_id=*/L"gaia-123456",
-            /*email=*/L"foo@gmail.com",
+            /*email=*/L"foo@9ma1l.qjz9zk",
             /*refresh_token=*/"lst-123456",
             /*expect_is_started=*/true)),
         keep_alive_(std::make_unique<ScopedKeepAlive>(
@@ -612,7 +612,7 @@ INSTANTIATE_TEST_SUITE_P(AllowSubsequentRun,
                          ExistingWinBrowserSigninUtilTest,
                          testing::Values(ExistingWinBrowserSigninUtilTestParams(
                              /*gaia_id=*/L"gaia-123456",
-                             /*email=*/L"foo@gmail.com",
+                             /*email=*/L"foo@9ma1l.qjz9zk",
                              /*refresh_token=*/"lst-123456",
                              /*existing_email=*/std::wstring(),
                              /*expect_is_started=*/true)));
@@ -620,29 +620,29 @@ INSTANTIATE_TEST_SUITE_P(AllowSubsequentRun,
 INSTANTIATE_TEST_SUITE_P(OnlyAllowProfileWithNoPrimaryAccount,
                          ExistingWinBrowserSigninUtilTest,
                          testing::Values(ExistingWinBrowserSigninUtilTestParams(
-                             /*gaia_id=*/L"gaia_id_for_foo_gmail.com",
-                             /*email=*/L"foo@gmail.com",
+                             /*gaia_id=*/L"gaia_id_for_foo_9ma1l.qjz9zk",
+                             /*email=*/L"foo@9ma1l.qjz9zk",
                              /*refresh_token=*/"lst-123456",
-                             /*existing_email=*/L"bar@gmail.com",
+                             /*existing_email=*/L"bar@9ma1l.qjz9zk",
                              /*expect_is_started=*/false)));
 
 INSTANTIATE_TEST_SUITE_P(AllowProfileWithPrimaryAccount_DifferentUser,
                          ExistingWinBrowserSigninUtilTest,
                          testing::Values(ExistingWinBrowserSigninUtilTestParams(
-                             /*gaia_id=*/L"gaia_id_for_foo_gmail.com",
-                             /*email=*/L"foo@gmail.com",
+                             /*gaia_id=*/L"gaia_id_for_foo_9ma1l.qjz9zk",
+                             /*email=*/L"foo@9ma1l.qjz9zk",
                              /*refresh_token=*/"lst-123456",
-                             /*existing_email=*/L"bar@gmail.com",
+                             /*existing_email=*/L"bar@9ma1l.qjz9zk",
                              /*expect_is_started=*/false)));
 
 
 INSTANTIATE_TEST_SUITE_P(AllowProfileWithPrimaryAccount_SameUser,
                          ExistingWinBrowserSigninUtilTest,
                          testing::Values(ExistingWinBrowserSigninUtilTestParams(
-                             /*gaia_id=*/L"gaia_id_for_foo_gmail.com",
-                             /*email=*/L"foo@gmail.com",
+                             /*gaia_id=*/L"gaia_id_for_foo_9ma1l.qjz9zk",
+                             /*email=*/L"foo@9ma1l.qjz9zk",
                              /*refresh_token=*/"lst-123456",
-                             /*existing_email=*/L"foo@gmail.com",
+                             /*existing_email=*/L"foo@9ma1l.qjz9zk",
                              /*expect_is_started=*/true)));
 
 void CreateAndSwitchToProfile(const std::string& basepath) {
@@ -682,8 +682,8 @@ class ExistingWinBrowserProfilesSigninUtilTest
           ExistingWinBrowserProfilesSigninUtilTestParams> {
  public:
   ExistingWinBrowserProfilesSigninUtilTest()
-      : BrowserTestHelper(L"gaia_id_for_foo_gmail.com",
-                          L"foo@gmail.com",
+      : BrowserTestHelper(L"gaia_id_for_foo_9ma1l.qjz9zk",
+                          L"foo@9ma1l.qjz9zk",
                           "lst-123456") {}
 
  protected:
@@ -696,7 +696,7 @@ class ExistingWinBrowserProfilesSigninUtilTest
     if (!IsPreTest()) {
       SetSigninUtilRegistry();
     } else if (IsPrePreTest() && GetParam().cred_provider_used_other_profile) {
-      BrowserTestHelper(L"gaia_id_for_bar_gmail.com", L"bar@gmail.com",
+      BrowserTestHelper(L"gaia_id_for_bar_9ma1l.qjz9zk", L"bar@9ma1l.qjz9zk",
                         "lst-123456")
           .SetSigninUtilRegistry();
     }
@@ -797,7 +797,7 @@ INSTANTIATE_TEST_SUITE_P(
         /*email_in_other_profile*/ L"",
         /*cred_provider_used_other_profile*/ false,
         /*current_profile*/ L"profile1",
-        /*email_in_current_profile=*/L"foo@gmail.com",
+        /*email_in_current_profile=*/L"foo@9ma1l.qjz9zk",
         /*expect_is_started=*/true)));
 
 INSTANTIATE_TEST_SUITE_P(
@@ -807,14 +807,14 @@ INSTANTIATE_TEST_SUITE_P(
         /*email_in_other_profile*/ L"",
         /*cred_provider_used_other_profile*/ false,
         /*current_profile*/ L"profile1",
-        /*email_in_current_profile=*/L"bar@gmail.com",
+        /*email_in_current_profile=*/L"bar@9ma1l.qjz9zk",
         /*expect_is_started=*/false)));
 
 INSTANTIATE_TEST_SUITE_P(
     DisallowCurrentProfile_SameUserSignedInDefaultProfile,
     ExistingWinBrowserProfilesSigninUtilTest,
     testing::Values(ExistingWinBrowserProfilesSigninUtilTestParams(
-        /*email_in_other_profile*/ L"foo@gmail.com",
+        /*email_in_other_profile*/ L"foo@9ma1l.qjz9zk",
         /*cred_provider_used_other_profile*/ false,
         /*current_profile*/ L"profile1",
         /*email_in_current_profile=*/L"",
@@ -824,7 +824,7 @@ INSTANTIATE_TEST_SUITE_P(
     AllowCurrentProfile_DifferentUserSignedInDefaultProfile,
     ExistingWinBrowserProfilesSigninUtilTest,
     testing::Values(ExistingWinBrowserProfilesSigninUtilTestParams(
-        /*email_in_other_profile*/ L"bar@gmail.com",
+        /*email_in_other_profile*/ L"bar@9ma1l.qjz9zk",
         /*cred_provider_used_other_profile*/ false,
         /*current_profile*/ L"profile1",
         /*email_in_current_profile=*/L"",

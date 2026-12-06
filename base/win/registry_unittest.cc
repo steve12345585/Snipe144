@@ -644,7 +644,7 @@ class RegistryTestHKLMAdmin : public RegistryTestHKLM {
 
 // This test requires running as an Administrator as it tests redirected
 // registry writes to HKLM\Software
-// http://msdn.microsoft.com/en-us/library/windows/desktop/aa384253.aspx
+// http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/aa384253.aspx
 TEST_F(RegistryTestHKLMAdmin, Wow64RedirectedFromNative) {
   RegKey key;
 

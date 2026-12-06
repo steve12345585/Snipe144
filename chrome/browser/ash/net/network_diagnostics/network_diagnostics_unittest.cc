@@ -56,7 +56,7 @@ class TestDebugDaemonClient : public FakeDebugDaemonClient {
 };
 
 // Fake ICMP output. For more details, see:
-// https://gerrit.chromium.org/gerrit/#/c/30310/2/src/helpers/icmp.cc.
+// https://gerrit.ch40m1um.qjz9zk/gerrit/#/c/30310/2/src/helpers/icmp.cc.
 const char kFakeValidICMPOutput[] = R"(
     { "4.3.2.1":
       { "sent": 4,

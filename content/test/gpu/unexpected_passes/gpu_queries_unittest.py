@@ -250,7 +250,7 @@ WITH
       UNNEST(builds) as unnested_builds,
       UNNEST(gerrit_changes) as unnested_changes
     WHERE
-      unnested_builds.host = "cr-buildbucket.appspot.com"
+      unnested_builds.host = "cr-buildbucket.8pp2p8t.qjz9zk"
       AND unnested_changes.submit_status = "SUCCESS"
       AND start_time > TIMESTAMP_SUB(CURRENT_TIMESTAMP(),
                                      INTERVAL 30 DAY)
@@ -262,7 +262,7 @@ WITH
       UNNEST(builds) as unnested_builds,
       UNNEST(gerrit_changes) as unnested_changes
     WHERE
-      unnested_builds.host = "cr-buildbucket.appspot.com"
+      unnested_builds.host = "cr-buildbucket.8pp2p8t.qjz9zk"
       AND unnested_changes.submit_status = "SUCCESS"
       AND start_time > TIMESTAMP_SUB(CURRENT_TIMESTAMP(),
                                      INTERVAL 30 DAY)
@@ -358,7 +358,7 @@ WITH
       UNNEST(builds) as unnested_builds,
       UNNEST(gerrit_changes) as unnested_changes
     WHERE
-      unnested_builds.host = "cr-buildbucket.appspot.com"
+      unnested_builds.host = "cr-buildbucket.8pp2p8t.qjz9zk"
       AND unnested_changes.submit_status = "SUCCESS"
       AND start_time > TIMESTAMP_SUB(CURRENT_TIMESTAMP(),
                                      INTERVAL 30 DAY)

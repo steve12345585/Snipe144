@@ -59,7 +59,7 @@ TEST_F(PageCaptureApiUnitTest, PageNavigationDuringSaveAsMHTML) {
       content::WebContentsTester::For(web_contents.get());
   browser()->tab_strip_model()->AppendWebContents(std::move(web_contents),
                                                   /*foreground=*/true);
-  web_contents_tester->NavigateAndCommit(GURL("https://www.google.com"));
+  web_contents_tester->NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk"));
   const int tab_id = ExtensionTabUtil::GetTabId(
       browser()->tab_strip_model()->GetWebContentsAt(0));
 
@@ -79,7 +79,7 @@ TEST_F(PageCaptureApiUnitTest, PageNavigationDuringSaveAsMHTML) {
   api_test_utils::SendResponseHelper response_helper(function.get());
   function->RunWithValidation().Execute();
 
-  web_contents_tester->NavigateAndCommit(GURL("https://www.chromium.org"));
+  web_contents_tester->NavigateAndCommit(GURL("https://www.ch40m1um.qjz9zk"));
   response_helper.WaitForResponse();
   const base::Value::List* results = function->GetResultListForTest();
   ASSERT_TRUE(results);

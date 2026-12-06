@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of IpProtection histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.AllowListMatch.BytesReceived2"
     units="bytes" expires_after="2026-05-10">
-  <owner>aakallam@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total bytes received over the network for an HttpJob request that would be
@@ -45,8 +45,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.AllowListMatch.BytesSent2"
     units="bytes" expires_after="2026-05-10">
-  <owner>aakallam@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total bytes sent over the network for an HttpJob request that would be
@@ -64,9 +64,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Net.HttpJob.IpProtection.AllowListMatch.PrefilterBytesRead.Net"
     units="bytes" expires_after="2026-01-07">
-  <owner>aakallam@chromium.org</owner>
-  <owner>abhijithnair@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
+  <owner>abhijithnair@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total prefilter (e.g., before decompression) bytes read for an HttpJob
@@ -81,8 +81,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.BytesSent" units="bytes"
     expires_after="2026-05-10">
-  <owner>aakallam@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total bytes sent over the network for an HttpJob request that is covered by
@@ -94,7 +94,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.BytesSent2" units="bytes"
     expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total bytes sent over the network for an HttpJob request that is covered by
@@ -107,7 +107,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.Fallback.BytesSent" units="bytes"
     expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total bytes sent over the network for an HttpJob request that is covered by
@@ -118,7 +118,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.Fallback.PrefilterBytesRead.Net"
     units="bytes" expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total prefilter (e.g., before decompression) bytes read for an HttpJob
@@ -130,7 +130,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.Fallback.TotalTimeNotCached2"
     units="ms" expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Time it takes to complete an HttpJob that attempted IP Protection, from
@@ -144,7 +144,7 @@ chromium-metrics-reviews@google.com.
     enum="IpProtectionJobResult" expires_after="never">
 <!-- expires-never: This is used for dashboard metrics (internal: go/ipp-e2e-slos) -->
 
-  <owner>dschinazi@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Result of a UrlRequestHttpJob with respect to IP Protection: not protected,
@@ -162,7 +162,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.JobResult.{Chain}"
     enum="IpProtectionJobResult" expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Result of a UrlRequestHttpJob with respect to IP Protection: successfully
@@ -182,8 +182,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.PrefilterBytesRead.Net" units="bytes"
     expires_after="2026-05-10">
-  <owner>aakallam@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total prefilter (e.g., before decompression) bytes read for an HttpJob
@@ -196,7 +196,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.PrefilterBytesRead.Net2"
     units="bytes" expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Total prefilter (e.g., before decompression) bytes read for an HttpJob
@@ -210,8 +210,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.TotalTimeNotCached" units="ms"
     expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Time it takes to complete an HttpJob that is covered by IP Protection, from
@@ -224,8 +224,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.TotalTimeNotCached.{Chain}"
     units="ms" expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Similar to Net.HttpJob.IpProtection.TotalTimeNotCached, but only chains with
@@ -240,7 +240,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.HttpJob.IpProtection.TotalTimeNotCached3" units="ms"
     expires_after="2026-06-21">
-  <owner>dschinazi@chromium.org</owner>
+  <owner>dschinazi@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Time it takes to complete an HttpJob that attempted IP Protection, from
@@ -254,7 +254,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.IpProtection.CanFalloverToNextProxy2.Error.{Chain}"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-04-26">
-  <owner>rsailer@chromium.org</owner>
+  <owner>rsailer@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the error code passed to CanFalloverToNextProxy() for IP Protection
@@ -271,7 +271,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.IpProtection.StreamCreationError.{Chain}"
     enum="NetErrorCodes" expires_after="2026-06-21">
-  <owner>ortuno@chromium.org</owner>
+  <owner>ortuno@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     The net error code when creating a stream for a given IP Protection proxy
@@ -288,7 +288,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Net.IpProtection.StreamCreation{Result}Time.{Chain}"
     units="ms" expires_after="2026-06-21">
-  <owner>ortuno@chromium.org</owner>
+  <owner>ortuno@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Time it takes to create a stream for a given IP Protection proxy chain. This
@@ -310,8 +310,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.EmptyTokenCache2"
     enum="IpProtectionProxyLayer" expires_after="2026-05-10">
-  <owner>awillia@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records which token cache (if any) was empty when calling
@@ -322,7 +322,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.GeoChangeTokenPresence"
     enum="BooleanAvailable" expires_after="2026-05-10">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     This histogram is emitted to when changing to a new geo, and tracks whether
@@ -349,8 +349,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.GetAuthTokenResult"
     enum="BooleanSuccess" expires_after="2026-05-10">
-  <owner>awillia@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     The result of a call to `IpProtectionConfigCache::GetAuthToken()`, which
@@ -362,7 +362,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.GetAuthTokenResultForGeo"
     enum="IpProtectionGetAuthTokenResultForGeo" expires_after="2026-01-07">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     This metric tracks the effectiveness of token caching in IpProtection,
@@ -383,8 +383,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.GetProxyListResult"
     enum="IpProtectionGetProxyListResult" expires_after="2026-05-10">
-  <owner>awillia@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Whether a call to `IpProtectionConfigCache::GetProxyList()` resulted in
@@ -404,7 +404,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.OAuthTokenFetchTime" units="ms"
     expires_after="2026-05-10">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the elapsed time for successful requests by IpProtectionConfigGetter
@@ -415,7 +415,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NetworkService.IpProtection.ProxyAllowList.FlatbufferBuildTime"
     units="ms" expires_after="2026-05-10">
-  <owner>aakallam@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the time it takes to build the MaskedDomainList flatbuffer data
@@ -426,8 +426,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.ProxyAllowList.UpdateSuccess"
     enum="BooleanSuccess" expires_after="2026-05-10">
-  <owner>aakallam@chromium.org</owner>
-  <owner>abhijithnair@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
+  <owner>abhijithnair@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the result of an attempt to update the MaskedDomainListManager with
@@ -438,8 +438,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.ProxyChainFallback"
     enum="IpProtectionProxyChainId" expires_after="2026-03-08">
-  <owner>awillia@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Logged when a proxy chain failure is detected in the proxy delegate's
@@ -450,8 +450,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.ProxyListRefreshTime" units="ms"
     expires_after="2026-01-07">
-  <owner>awillia@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Time taken to successfully refresh the IP Protection proxy list, measured
@@ -474,7 +474,7 @@ chromium-metrics-reviews@google.com.
     enum="IpProtectionProxyResolutionResult" expires_after="never">
 <!-- expires-never: This is used for dashboard metrics (internal: go/ipp-e2e-slos) -->
 
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     The result of determining whether a request should be proxied (as
@@ -494,7 +494,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.QuicProxiesFailed"
     units="requests" expires_after="2026-03-08">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Recorded when a connection to a QUIC proxy for IP Protection failed and the
@@ -511,8 +511,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.TokenBatchGenerationTime"
     units="ms" expires_after="2026-03-08">
-  <owner>awillia@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the time taken for a successful attempt to generate auth tokens.
@@ -538,7 +538,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="NetworkService.IpProtection.TokenBatchGenerationTime.{BlindSignAuthPhase}"
     units="ms" expires_after="2026-04-12">
-  <owner>jtoohill@google.com</owner>
+  <owner>jtoohill@9oo91e.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the time taken for the {BlindSignAuthPhase} step of generating auth
@@ -568,7 +568,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.TokenBatchRequestTime" units="ms"
     expires_after="2026-03-08">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the elapsed time for successful requests by IpProtectionConfigGetter
@@ -583,8 +583,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.TokenDemandDuringBatchGeneration"
     units="tokens" expires_after="2026-04-05">
-  <owner>jtoohill@google.com</owner>
-  <owner>awillia@chromium.org</owner>
+  <owner>jtoohill@9oo91e.qjz9zk</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     An upper bound on the number of tokens that might have been spent while a
@@ -596,19 +596,19 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.TryGetAuthTokensErrors"
     enum="IpProtectionTokenBatchRequestError" expires_after="2026-05-10">
-  <owner>linxinan@chromium.org</owner>
+  <owner>linxinan@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     This histogram is emitted when any error returned by GetTokens call into the
     BSA library. The error message is hashed into unsigned 32 bit integer. For
     more information on the possible errors from BSA see
-    https://docs.google.com/document/d/1zv3AqLkALZGsvCKYd1M3UytNpyY0ecK55LdsioubmC4.
+    https://docs.9oo91e.qjz9zk/document/d/1zv3AqLkALZGsvCKYd1M3UytNpyY0ecK55LdsioubmC4.
   </summary>
 </histogram>
 
 <histogram name="NetworkService.IpProtection.TryGetAuthTokensResult2"
     enum="IpProtectionTokenBatchRequestResult" expires_after="2026-05-24">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     The result of handling a request by the network process to the browser
@@ -618,7 +618,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.{ProxyLayer}.TokenCount.{Event}"
     units="tokens" expires_after="2026-03-22">
-  <owner>awillia@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the number of IP Protection auth tokens involved in a specific event
@@ -645,8 +645,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.IpProtection.{ProxyLayer}.TokenExpirationRate"
     units="tokens" expires_after="2026-05-10">
-  <owner>awillia@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>awillia@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Number of auth tokens for {ProxyLayer} that expired before they were used,
@@ -661,7 +661,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.MaskedDomainList.DiskUsage" units="KB"
     expires_after="2026-05-17">
-  <owner>djmitche@chromium.org</owner>
+  <owner>djmitche@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the on-disk size of each MDL, when stored on disk (in the flatbuffer
@@ -675,7 +675,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.MaskedDomainList.EstimatedMemoryUsage"
     units="KB" expires_after="2025-12-14">
-  <owner>aakallam@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the estimated memory usage of the MaskedDomainListManager every time
@@ -685,8 +685,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.MaskedDomainList.FirstUpdateTime" units="ms"
     expires_after="2026-01-11">
-  <owner>aakallam@chromium.org</owner>
-  <owner>ashleynewson@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
+  <owner>ashleynewson@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Delay between a MaskedDomainListManager being constructed and its
@@ -708,7 +708,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.MaskedDomainList.MatchesTime"
     units="microseconds" expires_after="2026-05-24">
-  <owner>djmitche@chromium.org</owner>
+  <owner>djmitche@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Records the time required to call the `Matches` method on the MDL. This is a
@@ -722,7 +722,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="NetworkService.MaskedDomainList.Size2" units="KB"
     expires_after="2026-04-26">
-  <owner>aakallam@chromium.org</owner>
+  <owner>aakallam@ch40m1um.qjz9zk</owner>
   <owner>src/components/ip_protection/OWNERS</owner>
   <summary>
     Record the size of the Masked Domain List proto in KB. Emitted when the raw

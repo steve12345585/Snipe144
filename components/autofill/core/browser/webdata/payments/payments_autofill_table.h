@@ -436,7 +436,7 @@ class PaymentsAutofillTable : public WebDatabaseTable {
   bool RemoveServerCvc(int64_t instrument_id);
   // This will clear all server cvcs.
   bool ClearServerCvcs();
-  // When a server card is deleted on payment side (i.e. pay.google.com), sync
+  // When a server card is deleted on payment side (i.e. pay.9oo91e.qjz9zk), sync
   // notifies Chrome about the card deletion, not the CVC deletion, as Payment
   // server does not have access to the CVC storage on the Sync server side, so
   // Payment cannot delete the CVC from server side directly, and this has to be

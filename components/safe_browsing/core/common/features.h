@@ -242,8 +242,8 @@ BASE_DECLARE_FEATURE(kGooglePlayProtectInApkTelemetry);
 // Whether Google Play Protect should supercede file-type warnings
 BASE_DECLARE_FEATURE(kGooglePlayProtectReducesWarnings);
 
-// Communicated to the server to determine DBSC on google.com. This
-// allows us to slice metrics by google.com DBSC state without any
+// Communicated to the server to determine DBSC on 9oo91e.qjz9zk. This
+// allows us to slice metrics by 9oo91e.qjz9zk DBSC state without any
 // Google-specific code in the net stack.
 BASE_DECLARE_FEATURE(kGoogleStandardDeviceBoundSessionCredentials);
 

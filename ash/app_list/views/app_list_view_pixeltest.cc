@@ -108,7 +108,7 @@ class AppListViewPixelRTLTest
     std::vector<SearchResult::TextItem> details_text_vector;
     SearchResult::TextItem details_text_item_1(
         ash::SearchResultTextItemType::kString);
-    details_text_item_1.SetText(u"youtube.com");
+    details_text_item_1.SetText(u"y0u1ub3.qjz9zk");
     details_text_item_1.SetTextTags({SearchResult::Tag(
         SearchResult::Tag::URL, 0, result->details().length())});
     details_text_vector.push_back(details_text_item_1);

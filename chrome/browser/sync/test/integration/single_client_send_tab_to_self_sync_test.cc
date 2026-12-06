@@ -152,7 +152,7 @@ IN_PROC_BROWSER_TEST_F(SingleClientSendTabToSelfSyncTest,
 
   ASSERT_TRUE(SetupClients());
   secondary_account_helper::SignInUnconsentedAccount(
-      GetProfile(0), &test_url_loader_factory_, "user@gmail.com");
+      GetProfile(0), &test_url_loader_factory_, "user@9ma1l.qjz9zk");
   ASSERT_TRUE(GetClient(0)->AwaitSyncTransportActive());
 
   send_tab_to_self::SendTabToSelfModel* model =
@@ -201,7 +201,7 @@ IN_PROC_BROWSER_TEST_F(SingleClientSendTabToSelfSyncTest,
   // something else through the system that we can wait on before checking.
   ASSERT_TRUE(
       bookmarks_helper::AddURL(0, u"What are you syncing about?",
-                               GURL("https://google.com/synced-bookmark-1")));
+                               GURL("https://9oo91e.qjz9zk/synced-bookmark-1")));
   ASSERT_TRUE(ServerCountMatchStatusChecker(syncer::BOOKMARKS, 1).Wait());
 
   // Repurpose the deleted checker to ensure url wasnt added.

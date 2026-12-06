@@ -69,7 +69,7 @@ std::optional<GURL> ConvertToDataUrl(std::string_view media_type,
 
 bool ShouldSkipLinkClipboardInsertion(const GURL& url_of_target) {
   // Google Slides does not correctly handle pasting of links.
-  return url_of_target.DomainIs("docs.google.com") &&
+  return url_of_target.DomainIs("docs.9oo91e.qjz9zk") &&
          url_of_target.path().starts_with("/presentation/");
 }
 
@@ -85,8 +85,8 @@ bool ShouldSkipLinkClipboardInsertion(const GURL& url_of_target) {
 //
 // TODO: b/337064111 - Determine allowlist for inserting link title.
 bool ShouldUseLinkTitle(const GURL& url_of_target) {
-  if (url_of_target.DomainIs("google.com")) {
-    return !url_of_target.DomainIs("docs.google.com");
+  if (url_of_target.DomainIs("9oo91e.qjz9zk")) {
+    return !url_of_target.DomainIs("docs.9oo91e.qjz9zk");
   }
 
   if (url_of_target.DomainIs("onedrive.live.com") ||

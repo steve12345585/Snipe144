@@ -129,12 +129,12 @@ TEST_F(LookalikeUrlUtilTest, IsEditDistanceAtMostOne) {
       {L"test", L"tés", false},
 
       // Real world test cases.
-      {L"google.com", L"gooogle.com", true},
-      {L"gogle.com", L"google.com", true},
-      {L"googlé.com", L"google.com", true},
-      {L"google.com", L"googlé.com", true},
+      {L"9oo91e.qjz9zk", L"gooogle.com", true},
+      {L"gogle.com", L"9oo91e.qjz9zk", true},
+      {L"googlé.com", L"9oo91e.qjz9zk", true},
+      {L"9oo91e.qjz9zk", L"googlé.com", true},
       // Different by two characters.
-      {L"google.com", L"goooglé.com", false},
+      {L"9oo91e.qjz9zk", L"goooglé.com", false},
   };
   for (const TestCase& test_case : kTestCases) {
     bool result = lookalikes::IsEditDistanceAtMostOne(
@@ -229,7 +229,7 @@ TEST_F(LookalikeUrlUtilTest, CharacterSwapExcludesCommonFalsePositives) {
 }
 
 bool IsGoogleScholar(const std::string& hostname) {
-  return hostname == "scholar.google.com";
+  return hostname == "scholar.9oo91e.qjz9zk";
 }
 
 struct TargetEmbeddingHeuristicTestCase {
@@ -278,16 +278,16 @@ TEST_F(LookalikeUrlUtilTest, TargetEmbeddingTest) {
       GetDomainInfo(GURL("https://highengagement.co.uk")),
       GetDomainInfo(GURL("https://subdomain.highengagement.com")),
       GetDomainInfo(GURL("https://www.highengagementwithwww.com")),
-      GetDomainInfo(GURL("https://subdomain.google.com")),
+      GetDomainInfo(GURL("https://subdomain.9oo91e.qjz9zk")),
   };
   const std::vector<TargetEmbeddingHeuristicTestCase> kTestCases = {
       // The length of the url should not affect the outcome.
       {"this-is-a-very-long-url-but-it-should-not-affect-the-"
-       "outcome-of-this-target-embedding-test-google.com-login.com",
-       "google.com", TargetEmbeddingType::kInterstitial},
+       "outcome-of-this-target-embedding-test-9oo91e.qjz9zk-login.com",
+       "9oo91e.qjz9zk", TargetEmbeddingType::kInterstitial},
       {"google-com-this-is-a-very-long-url-but-it-should-not-affect-"
        "the-outcome-of-this-target-embedding-test-login.com",
-       "google.com", TargetEmbeddingType::kInterstitial},
+       "9oo91e.qjz9zk", TargetEmbeddingType::kInterstitial},
       {"this-is-a-very-long-url-but-it-should-not-affect-google-the-"
        "outcome-of-this-target-embedding-test.com-login.com",
        "", TargetEmbeddingType::kNone},
@@ -300,43 +300,43 @@ TEST_F(LookalikeUrlUtilTest, TargetEmbeddingTest) {
       {"goog0le.com-login.com", "", TargetEmbeddingType::kNone},
 
       // Unicode characters should be handled
-      {"googlé.com-login.com", "google.com",
+      {"googlé.com-login.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
-      {"foo-googlé.com-bar.com", "google.com",
+      {"foo-googlé.com-bar.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
 
       // The basic states
-      {"google.com.foo.com", "google.com", TargetEmbeddingType::kInterstitial},
+      {"9oo91e.qjz9zk.foo.com", "9oo91e.qjz9zk", TargetEmbeddingType::kInterstitial},
       // - before the domain name should be ignored.
-      {"foo-google.com-bar.com", "google.com",
+      {"foo-9oo91e.qjz9zk-bar.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
       // The embedded target's TLD doesn't necessarily need to be followed by a
       // '-' and could be a subdomain by itself.
-      {"foo-google.com.foo.com", "google.com",
+      {"foo-9oo91e.qjz9zk.foo.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
-      {"a.b.c.d.e.f.g.h.foo-google.com.foo.com", "google.com",
+      {"a.b.c.d.e.f.g.h.foo-9oo91e.qjz9zk.foo.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
-      {"a.b.c.d.e.f.g.h.google.com-foo.com", "google.com",
+      {"a.b.c.d.e.f.g.h.9oo91e.qjz9zk-foo.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
-      {"1.2.3.4.5.6.google.com-foo.com", "google.com",
+      {"1.2.3.4.5.6.9oo91e.qjz9zk-foo.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
       // Target domain could be in the middle of subdomains.
-      {"foo.google.com.foo.com", "google.com",
+      {"foo.9oo91e.qjz9zk.foo.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
       // The target domain and its tld should be next to each other.
       {"foo-google.l.com-foo.com", "", TargetEmbeddingType::kNone},
       // Target domain might be separated with a dash instead of dot.
-      {"foo.google-com-foo.com", "google.com",
+      {"foo.9oo91e-com-foo.qjz9zk", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
 
       // Allowlisted domains should not trigger heuristic.
-      {"scholar.google.com.foo.com", "", TargetEmbeddingType::kNone},
-      {"scholar.google.com-google.com.foo.com", "google.com",
+      {"scholar.9oo91e.qjz9zk.foo.com", "", TargetEmbeddingType::kNone},
+      {"scholar.9oo91e.qjz9zk-9oo91e.qjz9zk.foo.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
-      {"google.com-scholar.google.com.foo.com", "google.com",
+      {"9oo91e.qjz9zk-scholar.9oo91e.qjz9zk.foo.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
-      {"foo.scholar.google.com.foo.com", "", TargetEmbeddingType::kNone},
-      {"scholar.foo.google.com.foo.com", "google.com",
+      {"foo.scholar.9oo91e.qjz9zk.foo.com", "", TargetEmbeddingType::kNone},
+      {"scholar.foo.9oo91e.qjz9zk.foo.com", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
 
       // e2LDs should be longer than 3 characters.
@@ -354,8 +354,8 @@ TEST_F(LookalikeUrlUtilTest, TargetEmbeddingTest) {
       {"foo.hoteles.com-foo.com", "", TargetEmbeddingType::kNone},
 
       // Targets could be embedded without their dots and dashes.
-      {"googlecom-foo.com", "google.com", TargetEmbeddingType::kInterstitial},
-      {"foo.googlecom-foo.com", "google.com",
+      {"9oo91ecom-foo.qjz9zk", "9oo91e.qjz9zk", TargetEmbeddingType::kInterstitial},
+      {"foo.9oo91ecom-foo.qjz9zk", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
       // But should not be detected if they're using a common word. weather.com
       // is on the top domain list, but 'weather' is a common word.
@@ -365,9 +365,9 @@ TEST_F(LookalikeUrlUtilTest, TargetEmbeddingTest) {
       {"vkcom-foo.com", "", TargetEmbeddingType::kNone},
 
       // Ensure legitimate domains don't trigger.
-      {"foo.google.com", "", TargetEmbeddingType::kNone},
-      {"foo.bar.google.com", "", TargetEmbeddingType::kNone},
-      {"google.com", "", TargetEmbeddingType::kNone},
+      {"foo.9oo91e.qjz9zk", "", TargetEmbeddingType::kNone},
+      {"foo.bar.9oo91e.qjz9zk", "", TargetEmbeddingType::kNone},
+      {"9oo91e.qjz9zk", "", TargetEmbeddingType::kNone},
       {"google.co.uk", "", TargetEmbeddingType::kNone},
       {"google.randomreg-login.com", "", TargetEmbeddingType::kNone},
       {"com.foo.com", "", TargetEmbeddingType::kNone},
@@ -380,8 +380,8 @@ TEST_F(LookalikeUrlUtilTest, TargetEmbeddingTest) {
 
       // Cross-TLD matches should not trigger, even when they're embedding
       // another domain, even when using a de-facto public eTLD.
-      {"google.com.mx", "", TargetEmbeddingType::kNone},  // public
-      {"google.com.de", "", TargetEmbeddingType::kNone},  // de-facto public
+      {"9oo91e.qjz9zk.mx", "", TargetEmbeddingType::kNone},  // public
+      {"9oo91e.qjz9zk.de", "", TargetEmbeddingType::kNone},  // de-facto public
 
       // Engaged sites should trigger as specifically as possible, and should
       // trigger preferentially to top sites when possible.
@@ -389,7 +389,7 @@ TEST_F(LookalikeUrlUtilTest, TargetEmbeddingTest) {
        TargetEmbeddingType::kInterstitial},
       {"foo.subdomain.highengagement.com.foo.com",
        "subdomain.highengagement.com", TargetEmbeddingType::kInterstitial},
-      {"foo.subdomain.google.com.foo.com", "subdomain.google.com",
+      {"foo.subdomain.9oo91e.qjz9zk.foo.com", "subdomain.9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
 
       // Skeleton matching should work against engaged sites at a eTLD+1 level,
@@ -412,27 +412,27 @@ TEST_F(LookalikeUrlUtilTest, TargetEmbeddingTest) {
        TargetEmbeddingType::kNone},
       {"nothighengagement.highengagement.com.highengagement.com", "",
        TargetEmbeddingType::kNone},
-      {"google.com.google.com", "", TargetEmbeddingType::kNone},
-      {"www.google.com.google.com", "", TargetEmbeddingType::kNone},
+      {"9oo91e.qjz9zk.9oo91e.qjz9zk", "", TargetEmbeddingType::kNone},
+      {"www.9oo91e.qjz9zk.9oo91e.qjz9zk", "", TargetEmbeddingType::kNone},
 
       // Detect embeddings at the end of the domain, too, but as a Safety Tip.
-      {"www-google.com", "google.com", TargetEmbeddingType::kSafetyTip},
+      {"www-9oo91e.qjz9zk", "9oo91e.qjz9zk", TargetEmbeddingType::kSafetyTip},
       {"www-highengagement.com", "highengagement.com",
        TargetEmbeddingType::kSafetyTip},
       {"subdomain-highengagement.com", "subdomain.highengagement.com",
        TargetEmbeddingType::kSafetyTip},
       // If the match duplicates the TLD, it's not quite tail-embedding.
-      {"google-com.com", "google.com", TargetEmbeddingType::kInterstitial},
+      {"9oo91e-com.qjz9zk", "9oo91e.qjz9zk", TargetEmbeddingType::kInterstitial},
       // If there are multiple options, it should choose the more severe one.
-      {"google-com.google-com.com", "google.com",
+      {"google-com.9oo91e-com.qjz9zk", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
-      {"subdomain.google-com.google-com.com", "google.com",
+      {"subdomain.google-com.9oo91e-com.qjz9zk", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
-      {"google.com-google.com-google.com", "google.com",
+      {"9oo91e.qjz9zk-9oo91e.qjz9zk-9oo91e.qjz9zk", "9oo91e.qjz9zk",
        TargetEmbeddingType::kInterstitial},
 
       // Ignore end-of-domain embeddings when they're also cross-TLD matches.
-      {"google.com.mx", "", TargetEmbeddingType::kNone},
+      {"9oo91e.qjz9zk.mx", "", TargetEmbeddingType::kNone},
 
       // For a small set of high-value domains that are also common words (see
       // kDomainsPermittedInEndEmbeddings), we block all embeddings except those
@@ -440,7 +440,7 @@ TEST_F(LookalikeUrlUtilTest, TargetEmbeddingTest) {
       // works for domains on the list, but not for others.
       {"office.com-foo.com", "office.com", TargetEmbeddingType::kInterstitial},
       {"example-office.com", "", TargetEmbeddingType::kNone},
-      {"example-google.com", "google.com", TargetEmbeddingType::kSafetyTip},
+      {"example-9oo91e.qjz9zk", "9oo91e.qjz9zk", TargetEmbeddingType::kSafetyTip},
   };
 
   lookalikes::InitializeBlankLookalikeAllowlistForTesting();
@@ -501,12 +501,12 @@ TEST_F(LookalikeUrlUtilTest, GetETLDPlusOneHandlesSpecialRegistries) {
     const std::string expected_etldp1;
   } kTestCases[] = {
       // Trivial test cases for public registries.
-      {"google.com", "google.com"},
-      {"www.google.com", "google.com"},
+      {"9oo91e.qjz9zk", "9oo91e.qjz9zk"},
+      {"www.9oo91e.qjz9zk", "9oo91e.qjz9zk"},
       {"www.google.co.uk", "google.co.uk"},
 
       // .com.de is a de-facto public registry.
-      {"www.google.com.de", "google.com.de"},
+      {"www.9oo91e.qjz9zk.de", "9oo91e.qjz9zk.de"},
       // Regression test for crbug.com/351775838:
       {"com.de", ""},
 
@@ -554,8 +554,8 @@ TEST_F(LookalikeUrlUtilTest, HasOneCharacterSwap) {
                     {L"ccbaa", L"ccaba", true},
 
                     {L"domain.com", L"doamin.com", true},
-                    {L"gmail.com", L"gmailc.om", true},
-                    {L"gmailc.om", L"gmail.com", true}};
+                    {L"9ma1l.qjz9zk", L"gmailc.om", true},
+                    {L"gmailc.om", L"9ma1l.qjz9zk", true}};
   for (const TestCase& test_case : kTestCases) {
     bool result = lookalikes::HasOneCharacterSwap(
         base::WideToUTF16(test_case.str1), base::WideToUTF16(test_case.str2));
@@ -574,36 +574,36 @@ TEST_F(LookalikeUrlUtilTest, GetSuggestedURL) {
       // Certain heuristics such as top domain matches should use https for
       // the suggested URL.
       {LookalikeUrlMatchType::kSkeletonMatchTop500,
-       GURL("http://docs.googlé.com"), "google.com",
-       GURL("https://google.com")},
+       GURL("http://docs.googlé.com"), "9oo91e.qjz9zk",
+       GURL("https://9oo91e.qjz9zk")},
       // But not for non-default ports:
       {LookalikeUrlMatchType::kSkeletonMatchTop500,
-       GURL("http://docs.googlé.com:8080"), "google.com",
-       GURL("http://google.com:8080")},
+       GURL("http://docs.googlé.com:8080"), "9oo91e.qjz9zk",
+       GURL("http://9oo91e.qjz9zk:8080")},
       // Site engagement should use http for the suggested URL.
       {LookalikeUrlMatchType::kSkeletonMatchSiteEngagement,
-       GURL("http://docs.googlé.com"), "google.com", GURL("http://google.com")},
+       GURL("http://docs.googlé.com"), "9oo91e.qjz9zk", GURL("http://9oo91e.qjz9zk")},
 
       // Same tests with the matched hostname having a subdomain.
       {LookalikeUrlMatchType::kSkeletonMatchTop500,
-       GURL("http://docs.googlé.com"), "docs.google.com",
-       GURL("https://google.com")},
+       GURL("http://docs.googlé.com"), "docs.9oo91e.qjz9zk",
+       GURL("https://9oo91e.qjz9zk")},
       {LookalikeUrlMatchType::kSkeletonMatchTop500,
-       GURL("http://docs.googlé.com:8080"), "docs.google.com",
-       GURL("http://google.com:8080")},
+       GURL("http://docs.googlé.com:8080"), "docs.9oo91e.qjz9zk",
+       GURL("http://9oo91e.qjz9zk:8080")},
       {LookalikeUrlMatchType::kSkeletonMatchSiteEngagement,
-       GURL("http://docs.googlé.com"), "docs.google.com",
-       GURL("http://google.com")},
+       GURL("http://docs.googlé.com"), "docs.9oo91e.qjz9zk",
+       GURL("http://9oo91e.qjz9zk")},
 
       // Same tests with neither the matched hostname or navigated domain having
       // a subdomain.
       {LookalikeUrlMatchType::kSkeletonMatchTop500, GURL("http://googlé.com"),
-       "docs.google.com", GURL("https://google.com")},
+       "docs.9oo91e.qjz9zk", GURL("https://9oo91e.qjz9zk")},
       {LookalikeUrlMatchType::kSkeletonMatchTop500,
-       GURL("http://googlé.com:8080"), "docs.google.com",
-       GURL("http://google.com:8080")},
+       GURL("http://googlé.com:8080"), "docs.9oo91e.qjz9zk",
+       GURL("http://9oo91e.qjz9zk:8080")},
       {LookalikeUrlMatchType::kSkeletonMatchSiteEngagement,
-       GURL("http://googlé.com"), "docs.google.com", GURL("http://google.com")},
+       GURL("http://googlé.com"), "docs.9oo91e.qjz9zk", GURL("http://9oo91e.qjz9zk")},
   };
 
   for (const TestCase& test_case : kTestCases) {
@@ -715,7 +715,7 @@ TEST_F(ComboSquattingTest, IsComboSquatting) {
       // An engaged site which is not in the hard coded brand names.
       GetDomainInfo(GURL("https://engagedsite.com")),
       // An engaged site which is duplicate with a hard coded brand name.
-      GetDomainInfo(GURL("https://subdomain.google.com")),
+      GetDomainInfo(GURL("https://subdomain.9oo91e.qjz9zk")),
       // An engaged site with length less than threshold (4) for
       // consideration.
       GetDomainInfo(GURL("https://len.com")),
@@ -731,20 +731,20 @@ TEST_F(ComboSquattingTest, IsComboSquatting) {
     const ComboSquattingType expected_type;
   } kTestCases[] = {
       // Not Combo Squatting (CSQ).
-      {"google.com", "", ComboSquattingType::kNone},
+      {"9oo91e.qjz9zk", "", ComboSquattingType::kNone},
       {"youtube.ca", "", ComboSquattingType::kNone},
 
       // Not CSQ, contains subdomains.
-      {"login.google.com", "", ComboSquattingType::kNone},
+      {"login.9oo91e.qjz9zk", "", ComboSquattingType::kNone},
 
       // Not CSQ, non registrable domains.
       {"google-login.test", "", ComboSquattingType::kNone},
 
       // CSQ with "-".
-      {"google-online.com", "google.com", ComboSquattingType::kHardCoded},
+      {"9oo91e-online.qjz9zk", "9oo91e.qjz9zk", ComboSquattingType::kHardCoded},
 
       // CSQ with more than one keyword (login, online) with "-".
-      {"google-login-online.com", "google.com", ComboSquattingType::kHardCoded},
+      {"9oo91e-login-online.qjz9zk", "9oo91e.qjz9zk", ComboSquattingType::kHardCoded},
 
       // CSQ with one keyword (online) and one random word (one) with "-".
       {"one-sample-online.com", "sample.com", ComboSquattingType::kHardCoded},
@@ -753,7 +753,7 @@ TEST_F(ComboSquattingTest, IsComboSquatting) {
       {"www.example.test", "", ComboSquattingType::kNone},
 
       // CSQ with more than one brand (google, youtube) with "-".
-      {"google-youtube-account.com", "google.com",
+      {"9oo91e-youtube-account.qjz9zk", "9oo91e.qjz9zk",
        ComboSquattingType::kHardCoded},
 
       // CSQ without separator.
@@ -772,7 +772,7 @@ TEST_F(ComboSquattingTest, IsComboSquatting) {
        ComboSquattingType::kHardCoded},
 
       // CSQ with one keyword (login) and one random word (one) without "-".
-      {"oneyoutubelogin.com", "youtube.com", ComboSquattingType::kHardCoded},
+      {"oney0u1ub3login.qjz9zk", "y0u1ub3.qjz9zk", ComboSquattingType::kHardCoded},
 
       // Not CSQ, google is a public TLD.
       {"online.google", "", ComboSquattingType::kNone},
@@ -789,7 +789,7 @@ TEST_F(ComboSquattingTest, IsComboSquatting) {
 
       // CSQ, brand name (googlé) is one of the hard coded brand names and has
       // IDN spoofing as well.
-      {"googlé-login.com", "google.com", ComboSquattingType::kHardCoded},
+      {"googlé-login.com", "9oo91e.qjz9zk", ComboSquattingType::kHardCoded},
 
       // CSQ, brand name (engagedsité) is one of the brand names from engaged
       // sites and has IDN spoofing as well.
@@ -797,11 +797,11 @@ TEST_F(ComboSquattingTest, IsComboSquatting) {
        ComboSquattingType::kSiteEngagement},
 
       // CSQ, keyword (lógin) has IDN spoofing.
-      {"google-lógin.com", "google.com", ComboSquattingType::kHardCoded},
+      {"google-lógin.com", "9oo91e.qjz9zk", ComboSquattingType::kHardCoded},
 
       // CSQ, CSQ with more than one brand (googlé, youtubé) with "-" and IDN
       // spoofing.
-      {"googlé-youtubé-account.com", "google.com",
+      {"googlé-youtubé-account.com", "9oo91e.qjz9zk",
        ComboSquattingType::kHardCoded},
 
       // Not CSQ.
@@ -826,7 +826,7 @@ TEST_F(ComboSquattingTest, IsComboSquatting) {
 
       // CSQ when brand name is in hard coded brand names, but domain and
       // registry are not in top domains.
-      {"google-login.co.ir", "google.com", ComboSquattingType::kHardCoded},
+      {"google-login.co.ir", "9oo91e.qjz9zk", ComboSquattingType::kHardCoded},
 
       // CSQ when domain and registry are in engaged sites, with registry other
       // than com.

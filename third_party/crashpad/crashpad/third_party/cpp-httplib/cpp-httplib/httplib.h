@@ -3923,7 +3923,7 @@ socket_t create_socket(const std::string &host, const std::string &ip, int port,
      * Let's try to create a socket the old way in this case.
      *
      * Reference:
-     * https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-wsasocketa
+     * https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/winsock2/nf-winsock2-wsasocketa
      *
      * WSA_FLAG_NO_HANDLE_INHERIT:
      * This flag is supported on Windows 7 with SP1, Windows Server 2008 R2 with

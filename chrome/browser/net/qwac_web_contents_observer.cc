@@ -48,7 +48,7 @@ const net::NetworkTrafficAnnotationTag kTrafficAnnotation =
         destination: WEBSITE
         internal {
           contacts {
-            email: "chrome-secure-web-and-net@chromium.org"
+            email: "chrome-secure-web-and-net@ch40m1um.qjz9zk"
           }
         }
         last_reviewed: "2025-05-16"

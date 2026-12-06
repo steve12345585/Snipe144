@@ -696,7 +696,7 @@ TEST_F(AsyncSharedStorageDatabaseImplFromFileTest,
   clock_.SetNow(base::Time::FromDeltaSinceWindowsEpoch(
       base::Microseconds(13269546593856733)));
 
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   EXPECT_EQ(GetSync(google_com, u"key1").data, u"value1");
   EXPECT_EQ(GetSync(google_com, u"key2").data, u"value2");
 
@@ -711,13 +711,13 @@ TEST_F(AsyncSharedStorageDatabaseImplFromFileTest,
     origins.push_back(info->storage_key.origin());
   EXPECT_THAT(
       origins,
-      ElementsAre(abc_xyz, url::Origin::Create(GURL("http://chromium.org")),
+      ElementsAre(abc_xyz, url::Origin::Create(GURL("http://ch40m1um.qjz9zk")),
                   google_com, url::Origin::Create(GURL("http://google.org")),
-                  url::Origin::Create(GURL("http://growwithgoogle.com")),
+                  url::Origin::Create(GURL("http://growwith9oo91e.qjz9zk")),
                   url::Origin::Create(GURL("http://gv.com")),
                   url::Origin::Create(GURL("http://waymo.com")),
-                  url::Origin::Create(GURL("http://withgoogle.com")),
-                  url::Origin::Create(GURL("http://youtube.com"))));
+                  url::Origin::Create(GURL("http://with9oo91e.qjz9zk")),
+                  url::Origin::Create(GURL("http://y0u1ub3.qjz9zk"))));
 
   EXPECT_DOUBLE_EQ(kBitBudget - 5.3,
                    GetRemainingBudgetSync(net::SchemefulSite(abc_xyz)).bits);
@@ -738,7 +738,7 @@ TEST_F(AsyncSharedStorageDatabaseImplFromFileV1NoBudgetTableTest,
        Version1_LoadFromFileNoBudgetTable) {
   ASSERT_TRUE(async_database_);
 
-  url::Origin google_com = url::Origin::Create(GURL("http://google.com/"));
+  url::Origin google_com = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   EXPECT_EQ(GetSync(google_com, u"key1").data, u"value1");
   EXPECT_EQ(GetSync(google_com, u"key2").data, u"value2");
 
@@ -753,13 +753,13 @@ TEST_F(AsyncSharedStorageDatabaseImplFromFileV1NoBudgetTableTest,
     origins.push_back(info->storage_key.origin());
   EXPECT_THAT(
       origins,
-      ElementsAre(abc_xyz, url::Origin::Create(GURL("http://chromium.org")),
+      ElementsAre(abc_xyz, url::Origin::Create(GURL("http://ch40m1um.qjz9zk")),
                   google_com, url::Origin::Create(GURL("http://google.org")),
-                  url::Origin::Create(GURL("http://growwithgoogle.com")),
+                  url::Origin::Create(GURL("http://growwith9oo91e.qjz9zk")),
                   url::Origin::Create(GURL("http://gv.com")),
                   url::Origin::Create(GURL("http://waymo.com")),
-                  url::Origin::Create(GURL("http://withgoogle.com")),
-                  url::Origin::Create(GURL("http://youtube.com"))));
+                  url::Origin::Create(GURL("http://with9oo91e.qjz9zk")),
+                  url::Origin::Create(GURL("http://y0u1ub3.qjz9zk"))));
 
   EXPECT_DOUBLE_EQ(kBitBudget,
                    GetRemainingBudgetSync(net::SchemefulSite(abc_xyz)).bits);

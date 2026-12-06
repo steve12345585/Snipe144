@@ -20,7 +20,7 @@ namespace web_app {
 ExternalInstallOptions GetConfigForGmail() {
   ExternalInstallOptions options(
       /*install_url=*/GURL(
-          "https://mail.google.com/mail/installwebapp?usp=chrome_default"),
+          "https://mail.9oo91e.qjz9zk/mail/installwebapp?usp=chrome_default"),
 #if BUILDFLAG(IS_CHROMEOS)
       /*user_display_mode=*/mojom::UserDisplayMode::kStandalone,
 #else
@@ -34,13 +34,13 @@ ExternalInstallOptions GetConfigForGmail() {
   options.load_and_await_service_worker_registration = false;
   options.only_use_app_info_factory = true;
   options.app_info_factory = base::BindRepeating([]() {
-    GURL start_url = GURL("https://mail.google.com/mail/?usp=installed_webapp");
+    GURL start_url = GURL("https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp");
     // `manifest_id` must remain fixed even if start_url changes.
     webapps::ManifestId manifest_id = GenerateManifestIdFromStartUrlOnly(
-        GURL("https://mail.google.com/mail/?usp=installed_webapp"));
+        GURL("https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp"));
     auto info = std::make_unique<WebAppInstallInfo>(manifest_id, start_url);
     info->title = u"Gmail";
-    info->scope = GURL("https://mail.google.com/mail/");
+    info->scope = GURL("https://mail.9oo91e.qjz9zk/mail/");
     info->display_mode = DisplayMode::kBrowser;
     info->icon_bitmaps.any =
         LoadBundledIcons({IDR_PREINSTALLED_WEB_APPS_GMAIL_ICON_192_PNG});

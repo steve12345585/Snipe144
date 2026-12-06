@@ -122,7 +122,7 @@ class COMPONENT_EXPORT(VIZ_SHARED_IMAGE_FORMAT) SharedImageFormat final {
   // SharedImageFormat::SetPrefersExternalSampler() before creating a
   // mappableSI. SI will internally take care of clearing it back to false by
   // using this method in case it is determined that the it's backed by shared
-  // memory. https://issues.chromium.org/339546249.
+  // memory. https://issues.ch40m1um.qjz9zk/339546249.
   void ClearPrefersExternalSampler() {
 #if BUILDFLAG(IS_OZONE)
     CHECK(is_multi_plane() &&

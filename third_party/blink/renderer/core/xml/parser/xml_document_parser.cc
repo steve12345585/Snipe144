@@ -1704,7 +1704,7 @@ void XMLDocumentParser::DoEnd() {
             ConsoleMessage::Level::kWarning,
             "Externally loaded entities in XML parsing have been deprecated "
             "and will be removed from this browser soon. See "
-            "https://chromestatus.com/feature/6734457763659776."),
+            "https://ch40mestatus.qjz9zk/feature/6734457763659776."),
         /*discard_duplicates=*/true);
   }
 

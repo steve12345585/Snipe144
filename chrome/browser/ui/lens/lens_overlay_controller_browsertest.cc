@@ -279,7 +279,7 @@ constexpr char kTextQueryParamKey[] = "q";
 constexpr char kChromeSidePanelParameterKey[] = "gsc";
 constexpr char kLensRequestQueryParameter[] = "vsrid";
 
-constexpr char kResultsSearchBaseUrl[] = "https://www.google.com/search";
+constexpr char kResultsSearchBaseUrl[] = "https://www.9oo91e.qjz9zk/search";
 
 // The test time.
 constexpr base::Time kTestTime = base::Time::FromSecondsSinceUnixEpoch(1000);
@@ -1918,7 +1918,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Issuing a region selection request should update the results page.
   const GURL first_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.menu&vsint=KgwKAggHEgIIAxgBIAI&q=&lns_fp=1"
       "&lns_mode=un&cs=0&gsc=2&hl=en-US");
   controller->IssueLensRegionRequestForTesting(kTestRegion->Clone(),
@@ -2293,7 +2293,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
   controller->OpenSidePanelForTesting();
 
   // Loading a url in the side panel should show the results page.
-  const GURL search_url("https://www.google.com/search");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
 
@@ -2334,7 +2334,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the side panel even if we
   // expect the navigation to fail.
-  const GURL search_url("https://www.google.com/search");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
   EXPECT_TRUE(content::WaitForLoadStop(
@@ -2450,7 +2450,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page. This needs to
   // be done to set up the WebContentsObserver.
-  const GURL search_url("https://www.google.com/search");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
 
@@ -2476,7 +2476,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
   EXPECT_TRUE(results_frame);
 
   // Simulate a same-origin navigation on the results frame.
-  const GURL nav_url("https://www.google.com/search?q=apples");
+  const GURL nav_url("https://www.9oo91e.qjz9zk/search?q=apples");
   content::TestNavigationObserver observer(
       controller->GetSidePanelWebContentsForTesting(),
       /*expected_number_of_navigations=*/2);
@@ -2533,7 +2533,7 @@ IN_PROC_BROWSER_TEST_F(
 
   // Loading a url in the side panel should show the results page. This needs to
   // be done to set up the WebContentsObserver.
-  const GURL search_url("https://www.google.com/search");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
 
@@ -2561,7 +2561,7 @@ IN_PROC_BROWSER_TEST_F(
   // Simulate a same-origin navigation that should open in a new tab on the
   // results frame.
   ui_test_utils::AllBrowserTabAddedWaiter add_tab;
-  const GURL nav_url("https://www.google.com/search?q=apples&udm=28");
+  const GURL nav_url("https://www.9oo91e.qjz9zk/search?q=apples&udm=28");
   EXPECT_TRUE(content::ExecJs(
       results_frame, content::JsReplace(kSameTabLinkClickScript, nav_url),
       content::EvalJsOptions::EXECUTE_SCRIPT_NO_RESOLVE_PROMISES));
@@ -2603,7 +2603,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page. This needs to
   // be done to set up the WebContentsObserver.
-  const GURL search_url("https://www.google.com/search");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
 
@@ -2699,7 +2699,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Simulate a same-origin navigation on the results frame.
   ui_test_utils::AllBrowserTabAddedWaiter add_tab;
-  const GURL nav_url("https://www.google.com/search?q=apples#:~:text=apple");
+  const GURL nav_url("https://www.9oo91e.qjz9zk/search?q=apples#:~:text=apple");
   EXPECT_TRUE(content::ExecJs(
       results_frame, content::JsReplace(kSameTabLinkClickScript, nav_url),
       content::EvalJsOptions::EXECUTE_SCRIPT_NO_RESOLVE_PROMISES));
@@ -3043,7 +3043,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page. This needs to
   // be done to set up the WebContentsObserver.
-  const GURL search_url("https://www.google.com/search");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
 
@@ -3058,7 +3058,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
   content::RenderFrameHost* results_frame = content::ChildFrameAt(
       controller->GetSidePanelWebContentsForTesting()->GetPrimaryMainFrame(),
       0);
-  const GURL nav_url("https://www.google.com/search?q=apples");
+  const GURL nav_url("https://www.9oo91e.qjz9zk/search?q=apples");
   content::OverrideLastCommittedOrigin(results_frame,
                                        url::Origin::Create(search_url));
   EXPECT_TRUE(results_frame);
@@ -3123,7 +3123,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page. This needs to
   // be done to set up the WebContentsObserver.
-  const GURL search_url("https://www.google.com/search");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
 
@@ -3188,7 +3188,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page. This needs to
   // be done to set up the WebContentsObserver.
-  const GURL search_url("https://www.google.com/search");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
 
@@ -3285,7 +3285,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page. This needs to
   // be done to set up the WebContentsObserver.
-  const GURL search_url("https://www.google.com/search?gsc=2&vsrid=12345");
+  const GURL search_url("https://www.9oo91e.qjz9zk/search?gsc=2&vsrid=12345");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       search_url);
 
@@ -3490,7 +3490,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page.
   const GURL first_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.menu&q=oranges&lns_fp=1&lns_mode=text"
       "&cs=0&gsc=2&hl=en-US");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
@@ -3515,7 +3515,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a second url in the side panel should show the results page.
   const GURL second_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.menu&q=kiwi&lns_fp=1&lns_mode=text&gsc=2"
       "&hl=en-US&cs=0");
   // We can't use content::WaitForLoadStop here since the last navigation is
@@ -3584,7 +3584,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Issuing a text selection request should show the results page.
   const GURL first_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.menu&vsint=CAMiCSoHb3JhbmdlcyoMCgIIBxICCAMYASAC&"
       "q=oranges"
       "&lns_fp=1&lns_mode=text&lns_surface=42&cs=0&gsc=2&hl=en-US");
@@ -3611,7 +3611,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Issuing a region selection request should update the results page.
   const GURL second_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.menu&vsint=KgwKAggHEgIIAxgBIAI&q=&lns_fp=1"
       "&lns_mode=un&cs=0&gsc=2&hl=en-US");
   // We can't use content::WaitForLoadStop here and below since the last
@@ -3636,7 +3636,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading another url in the side panel should update the results page.
   const GURL third_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.menu&vsint=CAMiBioEa2l3aSoKCgIIBxICCAMgAg&q="
       "kiwi&lns_fp=1"
       "&lns_mode=text&lns_surface=42&cs=0&gsc=2&hl=en-US");
@@ -3763,7 +3763,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page.
   const GURL first_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.ctxi&q=&lns_fp=1&lns_mode=un"
       "&cs=0&gsc=2&hl=en-US");
 
@@ -3786,7 +3786,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a second url in the side panel should show the results page.
   const GURL second_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.ctxi&vsint=CAMiBioEa2l3aSoKCgIIBxICCAMgAg&q="
       "kiwi&lns_fp="
       "1&lns_mode=text&lns_surface=42&cs=0&gsc=2&hl=en-US");
@@ -3882,7 +3882,7 @@ IN_PROC_BROWSER_TEST_F(
 
   // Loading a url in the side panel should show the results page.
   const GURL first_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.cr.ctxi&q=&lns_fp=1&lns_mode=un"
       "&cs=0&gsc=2&hl=en-US");
 
@@ -3905,7 +3905,7 @@ IN_PROC_BROWSER_TEST_F(
 
   // Loading a second url in the side panel should show the results page.
   const GURL second_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.gsc&ie=UTF-8&oq=green&vsint=KgwKAggHEgIIEhgAIAI&"
       "cs=0&gsc=2&hl=en-US&q=green&lns_mode=mu&lns_fp=1&udm=24");
   // We can't use content::WaitForLoadStop here since the last navigation is
@@ -3935,7 +3935,7 @@ IN_PROC_BROWSER_TEST_F(
 
   // Loading a third search url in the side panel should show the results page.
   const GURL third_search_url(
-      "https://www.google.com/"
+      "https://www.9oo91e.qjz9zk/"
       "search?source=chrome.gsc&ie=UTF-8&oq=red&vsint=KgwKAggHEgIIEhgAIAI&"
       "cs=0&gsc=2&hl=en-US&q=red&lns_mode=mu&lns_fp=1&udm=24");
   // We can't use content::WaitForLoadStop here since the last navigation is
@@ -4033,7 +4033,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a url in the side panel should show the results page.
   const GURL first_search_url(
-      "https://www.google.com/search?q=oranges&gsc=2&hl=en-US");
+      "https://www.9oo91e.qjz9zk/search?q=oranges&gsc=2&hl=en-US");
   GetLensOverlaySidePanelCoordinator()->LoadURLInResultsFrameForTesting(
       first_search_url);
   EXPECT_TRUE(content::WaitForLoadStop(
@@ -4041,7 +4041,7 @@ IN_PROC_BROWSER_TEST_F(LensOverlayControllerBrowserTest,
 
   // Loading a second url in the side panel should show the results page.
   const GURL second_search_url(
-      "https://www.google.com/search?q=kiwi&gsc=2&hl=en-US");
+      "https://www.9oo91e.qjz9zk/search?q=kiwi&gsc=2&hl=en-US");
   // We can't use content::WaitForLoadStop here since the last navigation is
   // successful.
   content::TestNavigationObserver observer(

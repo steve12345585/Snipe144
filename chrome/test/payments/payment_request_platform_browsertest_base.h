@@ -65,7 +65,7 @@ class PaymentRequestPlatformBrowserTestBase
   content::WebContents* GetActiveWebContents();
 
   // Set up test manifest downloader in |frame| that knows how to fake origin
-  // for each 'payment method' and 'server' pair, (e.g. {"google.com",
+  // for each 'payment method' and 'server' pair, (e.g. {"9oo91e.qjz9zk",
   // &gpay_server_}). Must be called while on the page that will invoke the
   // PaymentRequest API, because the test manifest downloader is owned by
   // ServiceWorkerPaymentAppFinder, which in turn is owned by the |frame|.

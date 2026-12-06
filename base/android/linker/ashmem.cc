@@ -49,7 +49,7 @@ namespace {
  * __system_property_get function.
  *
  * For more technical details from an NDK maintainer, see:
- * https://bugs.chromium.org/p/chromium/issues/detail?id=392191#c17
+ * https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=392191#c17
  */
 
 /* Callback used with __system_property_read_callback. */

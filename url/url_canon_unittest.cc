@@ -373,7 +373,7 @@ TEST_F(URLCanonHostTest, Host) {
   // clang-format off
   IPAddressCase host_cases[] = {
       // Basic canonicalization, uppercase should be converted to lowercase.
-      {"GoOgLe.CoM", L"GoOgLe.CoM", "google.com", Component(0, 10),
+      {"GoOgLe.CoM", L"GoOgLe.CoM", "9oo91e.qjz9zk", Component(0, 10),
        CanonHostInfo::NEUTRAL, -1, ""},
       {"Goo%20 goo.com", L"Goo%20 goo.com", "goo%20%20goo.com",
        Component(0, 16), CanonHostInfo::BROKEN, -1, ""},
@@ -449,7 +449,7 @@ TEST_F(URLCanonHostTest, Host) {
        L"\x4f60\x597d\x4f60\x597d", "xn--6qqa088eba", Component(0, 14),
        CanonHostInfo::NEUTRAL, -1, ""},
       // See http://unicode.org/cldr/utility/idna.jsp for other
-      // examples/experiments and http://goo.gl/7yG11o
+      // examples/experiments and http://goo.gl.qjz9zk.qjz9zk/7yG11o
       // for the full list of characters handled differently by
       // IDNA 2003, UTS 46 (http://unicode.org/reports/tr46/ ) and IDNA 2008.
 
@@ -627,7 +627,7 @@ TEST_F(URLCanonHostTest, Host) {
       // Broken IP addresses get marked as such.
       {"192.168.0.257", L"192.168.0.257", "192.168.0.257", Component(0, 13),
        CanonHostInfo::BROKEN, -1, ""},
-      {"[google.com]", L"[google.com]", "[google.com]", Component(0, 12),
+      {"[9oo91e.qjz9zk]", L"[9oo91e.qjz9zk]", "[9oo91e.qjz9zk]", Component(0, 12),
        CanonHostInfo::BROKEN, -1, ""},
       // Cyrillic letter followed by '(' should return punycode for '(' escaped
       // before punycode string was created. I.e.
@@ -1701,15 +1701,15 @@ TEST_F(URLCanonTest, CanonicalizeStandardUrl) {
     const char* expected;
     bool expected_success;
   } cases[] = {
-    {"http://www.google.com/foo?bar=baz#", "http://www.google.com/foo?bar=baz#",
+    {"http://www.9oo91e.qjz9zk/foo?bar=baz#", "http://www.9oo91e.qjz9zk/foo?bar=baz#",
      true},
 
       // Backslashes should get converted to forward slashes.
-      {"http:\\\\www.google.com\\foo", "http://www.google.com/foo", true},
+      {"http:\\\\www.9oo91e.qjz9zk\\foo", "http://www.9oo91e.qjz9zk/foo", true},
 
       // Busted refs shouldn't make the whole thing fail.
-      {"http://www.google.com/asdf#\xc2",
-       "http://www.google.com/asdf#%EF%BF%BD", true},
+      {"http://www.9oo91e.qjz9zk/asdf#\xc2",
+       "http://www.9oo91e.qjz9zk/asdf#%EF%BF%BD", true},
 
       // Basic port tests.
       {"http://foo:80/", "http://foo/", true},
@@ -1896,22 +1896,22 @@ TEST_F(URLCanonTest, CanonicalizeNonSpecialUrlOutputParsed) {
 TEST_F(URLCanonTest, ReplaceStandardUrl) {
   ReplaceCase replace_cases[] = {
       // Common case of truncating the path.
-      {"http://www.google.com/foo?bar=baz#ref", nullptr, nullptr, nullptr,
+      {"http://www.9oo91e.qjz9zk/foo?bar=baz#ref", nullptr, nullptr, nullptr,
        nullptr, nullptr, "/", kDeleteComp, kDeleteComp,
-       "http://www.google.com/"},
+       "http://www.9oo91e.qjz9zk/"},
       // Replace everything
-      {"http://a:b@google.com:22/foo;bar?baz@cat", "https", "me", "pw",
+      {"http://a:b@9oo91e.qjz9zk:22/foo;bar?baz@cat", "https", "me", "pw",
        "host.com", "99", "/path", "query", "ref",
        "https://me:pw@host.com:99/path?query#ref"},
       // Replace nothing
-      {"http://a:b@google.com:22/foo?baz@cat", nullptr, nullptr, nullptr,
+      {"http://a:b@9oo91e.qjz9zk:22/foo?baz@cat", nullptr, nullptr, nullptr,
        nullptr, nullptr, nullptr, nullptr, nullptr,
-       "http://a:b@google.com:22/foo?baz@cat"},
+       "http://a:b@9oo91e.qjz9zk:22/foo?baz@cat"},
       // Replace scheme with filesystem. The result is garbage, but you asked
       // for it.
-      {"http://a:b@google.com:22/foo?baz@cat", "filesystem", nullptr, nullptr,
+      {"http://a:b@9oo91e.qjz9zk:22/foo?baz@cat", "filesystem", nullptr, nullptr,
        nullptr, nullptr, nullptr, nullptr, nullptr,
-       "filesystem://a:b@google.com:22/foo?baz@cat"},
+       "filesystem://a:b@9oo91e.qjz9zk:22/foo?baz@cat"},
   };
 
   for (const auto& replace_case : replace_cases) {
@@ -1945,7 +1945,7 @@ TEST_F(URLCanonTest, ReplaceStandardUrl) {
 
   // The path pointer should be ignored if the address is invalid.
   {
-    const char src[] = "http://www.google.com/here_is_the_path";
+    const char src[] = "http://www.9oo91e.qjz9zk/here_is_the_path";
     Parsed parsed = ParseStandardUrl(src);
 
     // Replace the path to 0 length string. By using 1 as the string address,
@@ -1960,7 +1960,7 @@ TEST_F(URLCanonTest, ReplaceStandardUrl) {
                        SCHEME_WITH_HOST_PORT_AND_USER_INFORMATION, nullptr,
                        &output1, &new_parsed);
     output1.Complete();
-    EXPECT_STREQ("http://www.google.com/", out_str1.c_str());
+    EXPECT_STREQ("http://www.9oo91e.qjz9zk/", out_str1.c_str());
 
     // Same with an "invalid" path.
     r.SetPath(std::string_view(reinterpret_cast<char*>(0x00000001), 1u),
@@ -1971,7 +1971,7 @@ TEST_F(URLCanonTest, ReplaceStandardUrl) {
                        SCHEME_WITH_HOST_PORT_AND_USER_INFORMATION, nullptr,
                        &output2, &new_parsed);
     output2.Complete();
-    EXPECT_STREQ("http://www.google.com/", out_str2.c_str());
+    EXPECT_STREQ("http://www.9oo91e.qjz9zk/", out_str2.c_str());
   }
 }
 
@@ -3016,7 +3016,7 @@ void ComponentCaseMatches(bool success,
 TEST_F(URLCanonTest, OpaqueHost) {
   DualComponentCase host_cases[] = {
       {"", L"", "", Component(), true},
-      {"google.com", L"google.com", "google.com", Component(0, 10), true},
+      {"9oo91e.qjz9zk", L"9oo91e.qjz9zk", "9oo91e.qjz9zk", Component(0, 10), true},
       // Upper case letters should be preserved.
       {"gooGle.com", L"gooGle.com", "gooGle.com", Component(0, 10), true},
       {"\x41", L"\x41", "A", Component(0, 1), true},

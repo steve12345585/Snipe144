@@ -10,17 +10,17 @@ namespace device_sync {
 
 namespace switches {
 
-// Overrides the default URL for Google APIs (https://www.googleapis.com) used
+// Overrides the default URL for Google APIs (https://www.9oo91eapis.qjz9zk) used
 // by CryptAuth.
 const char kCryptAuthHTTPHost[] = "cryptauth-http-host";
 
 // Overrides the default URL for CryptAuth v2 Enrollment:
-// https://cryptauthenrollment.googleapis.com.
+// https://cryptauthenrollment.9oo91eapis.qjz9zk.
 const char kCryptAuthV2EnrollmentHTTPHost[] =
     "cryptauth-v2-enrollment-http-host";
 
 // Overrides the default URL for CryptAuth v2 DeviceSync:
-// https://cryptauthdevicesync.googleapis.com.
+// https://cryptauthdevicesync.9oo91eapis.qjz9zk.
 const char kCryptAuthV2DeviceSyncHTTPHost[] =
     "cryptauth-v2-devicesync-http-host";
 

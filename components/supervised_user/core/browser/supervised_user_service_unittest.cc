@@ -83,7 +83,7 @@ TEST_F(SupervisedUserServiceTest, ApprovalRequestsEnabled) {
 TEST_F(SupervisedUserServiceTest, UrlIsBlockedForUser) {
   Initialize(InitialSupervisionState::kFamilyLinkCertainSites);
   EXPECT_TRUE(supervised_user_test_environment_->url_filter()
-                  ->GetFilteringBehavior(GURL("http://google.com"))
+                  ->GetFilteringBehavior(GURL("http://9oo91e.qjz9zk"))
                   .IsBlocked());
 }
 
@@ -91,7 +91,7 @@ TEST_F(SupervisedUserServiceTest, UrlIsBlockedForUser) {
 TEST_F(SupervisedUserServiceTest, UrlIsAllowedForUser) {
   Initialize(InitialSupervisionState::kFamilyLinkAllowAllSites);
   EXPECT_TRUE(supervised_user_test_environment_->url_filter()
-                  ->GetFilteringBehavior(GURL("http://google.com"))
+                  ->GetFilteringBehavior(GURL("http://9oo91e.qjz9zk"))
                   .IsAllowed());
 }
 
@@ -186,7 +186,7 @@ TEST_F(SupervisedUserServiceTestUnsupervised,
                 prefs::kDefaultSupervisedUserFilteringBehavior));
 
   EXPECT_FALSE(supervised_user_test_environment_->service()->IsBlockedURL(
-      GURL("http://google.com")));
+      GURL("http://9oo91e.qjz9zk")));
 }
 
 // Tests that supervision restrictions do not apply to unsupervised users.
@@ -203,14 +203,14 @@ TEST_F(SupervisedUserServiceTestUnsupervised,
       prefs::kSupervisedUserSafeSites));
 
   EXPECT_FALSE(supervised_user_test_environment_->service()->IsBlockedURL(
-      GURL("http://google.com")));
+      GURL("http://9oo91e.qjz9zk")));
 }
 
 // Tests that supervision restrictions do not apply to unsupervised users.
 TEST_F(SupervisedUserServiceTestUnsupervised, UrlIsAllowedForUser) {
   SetWebFilterType(WebFilterType::kCertainSites);
   EXPECT_FALSE(supervised_user_test_environment_->service()->IsBlockedURL(
-      GURL("http://google.com")));
+      GURL("http://9oo91e.qjz9zk")));
 }
 
 // This test suite verifies how web filter type changes are propagated from this

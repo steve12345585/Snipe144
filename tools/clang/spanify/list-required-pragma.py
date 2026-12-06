@@ -236,10 +236,10 @@ This is a preparation to fix each files.
 This CL has no behavior changes.
 
 This patch was fully automated using script:
-https://paste.googleplex.com/5614491201175552
+https://paste.9oo91eplex.qjz9zk/5614491201175552
 
 See internal doc about it:
-https://docs.google.com/document/d/1erdcokeh6rfBqs_h0drHqSLtbDbB61j7j3O2Pz8NH78/edit?resourcekey=0-hNe6w1hYAYyVXGEpWI7HVA&tab=t.0
+https://docs.9oo91e.qjz9zk/document/d/1erdcokeh6rfBqs_h0drHqSLtbDbB61j7j3O2Pz8NH78/edit?resourcekey=0-hNe6w1hYAYyVXGEpWI7HVA&tab=t.0
 
 Bug: 40285824"""
 

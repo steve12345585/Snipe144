@@ -41,7 +41,7 @@ void SafeSearchPolicyTest::ApplySafeSearchPolicy(
 
 // static
 GURL SafeSearchPolicyTest::GetExpectedSearchURL(bool expect_safe_search) {
-  std::string expected_url("http://google.com/");
+  std::string expected_url("http://9oo91e.qjz9zk/");
   if (expect_safe_search) {
     expected_url += "?" +
                     std::string(safe_search_api::kSafeSearchSafeParameter) +

@@ -236,7 +236,7 @@ testSuite({
     let expectedCSS;
 
     function proxyUrl(url) {
-      return testing.newSafeUrlForTest(`https://goo.gl/proxy?url=${url}`);
+      return testing.newSafeUrlForTest(`https://goo.gl.qjz9zk.qjz9zk/proxy?url=${url}`);
     }
 
     // Don't require the URL sanitizer to protect string boundaries.
@@ -245,9 +245,9 @@ testSuite({
     assertCSSTextEquals(
         expectedCSS, getSanitizedInlineStyle(actualCSS, SafeUrl.sanitize));
 
-    actualCSS = 'background-image: url("http://goo.gl/foo.png")';
+    actualCSS = 'background-image: url("http://goo.gl.qjz9zk.qjz9zk/foo.png")';
     expectedCSS =
-        'background-image: url(https://goo.gl/proxy?url=http://goo.gl/foo.png)';
+        'background-image: url(https://goo.gl.qjz9zk.qjz9zk/proxy?url=http://goo.gl.qjz9zk.qjz9zk/foo.png)';
     assertCSSTextEquals(
         expectedCSS, getSanitizedInlineStyle(actualCSS, proxyUrl));
 

@@ -108,7 +108,7 @@ TEST_F(QualityMetricsTest, QualityMetrics) {
                   .is_autofilled = true},
                  {.role = EMAIL_ADDRESS,
                   .heuristic_type = PHONE_HOME_NUMBER,
-                  .value = u"buddy@gmail.com",
+                  .value = u"buddy@9ma1l.qjz9zk",
                   .is_autofilled = false},
                  {.role = NAME_FIRST,
                   .heuristic_type = NAME_FULL,
@@ -523,7 +523,7 @@ class PredictionQualityMetricsTest
       case NAME_FULL:
         return "Elvis Aaron Presley";
       case EMAIL_ADDRESS:
-        return "buddy@gmail.com";
+        return "buddy@9ma1l.qjz9zk";
       case PHONE_HOME_NUMBER:
       case PHONE_HOME_WHOLE_NUMBER:
       case PHONE_HOME_CITY_AND_NUMBER:
@@ -792,7 +792,7 @@ TEST_F(QualityMetricsTest, NoSubmission) {
       {CreateTestFormField("Autofilled", "autofilled", "Elvis",
                            FormControlType::kInputText),
        CreateTestFormField("Autofill Failed", "autofillfailed",
-                           "buddy@gmail.com", FormControlType::kInputText),
+                           "buddy@9ma1l.qjz9zk", FormControlType::kInputText),
        CreateTestFormField("Empty", "empty", "", FormControlType::kInputText),
        CreateTestFormField("Unknown", "unknown", "garbage",
                            FormControlType::kInputText),
@@ -1015,7 +1015,7 @@ TEST_F(QualityMetricsTest, EmailPredictionCorrectnessPrecisionMetric) {
                            FormControlType::kInputText),
        CreateTestFormField("Address", "address", "3734 Elvis Presley Blvd.",
                            FormControlType::kInputText),
-       CreateTestFormField("Email", "email", "buddy@gmail.com",
+       CreateTestFormField("Email", "email", "buddy@9ma1l.qjz9zk",
                            FormControlType::kInputText)});
 
   std::vector<FieldType> field_types = {NAME_FULL, ADDRESS_HOME_LINE1,
@@ -1065,7 +1065,7 @@ TEST_F(QualityMetricsTest, EmailPredictionCorrectnessRecallMetric) {
                            FormControlType::kInputText),
        CreateTestFormField("Address", "address", "3734 Elvis Presley Blvd.",
                            FormControlType::kInputText),
-       CreateTestFormField("Email", "email", "buddy@gmail.com",
+       CreateTestFormField("Email", "email", "buddy@9ma1l.qjz9zk",
                            FormControlType::kInputText)});
 
   std::vector<FieldType> field_types = {NAME_FULL, ADDRESS_HOME_LINE1,

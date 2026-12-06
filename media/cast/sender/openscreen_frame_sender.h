@@ -32,14 +32,14 @@ struct SenderEncodedFrame;
 // classes.
 //
 // For more information, see the Cast Streaming README.md located at:
-// https://source.chromium.org/chromium/chromium/src/+/main:third_party/openscreen/src/cast/streaming/README.md
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/openscreen/src/cast/streaming/README.md
 //
 // NOTE: This class mostly exists to wrap an openscreen::cast::Sender, implement
 // frame dropping logic, and support type translation between Chrome and Open
 // Screen.  See if it can be removed by migrating functionality into
 // openscreen::cast::Sender.
 //
-// TODO(issues.chromium.org/329781397): Remove unnecessary wrapper objects in
+// TODO(issues.ch40m1um.qjz9zk/329781397): Remove unnecessary wrapper objects in
 // Chrome's implementation of the Cast sender.
 class OpenscreenFrameSender : public FrameSender,
                               openscreen::cast::Sender::Observer {

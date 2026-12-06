@@ -132,7 +132,7 @@ ALWAYS_INLINE static size_t FindLengthOfDeclarationList(
     // technique based on group theory that could be used to reliably
     // deal with this case; see:
     //
-    //   https://chromium-review.googlesource.com/c/chromium/src/+/5592448
+    //   https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/5592448
     //
     // However, it is notably slower, and this computation is definitely
     // on the critical path, so we settle for just detection.

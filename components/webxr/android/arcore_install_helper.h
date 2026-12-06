@@ -19,7 +19,7 @@ namespace webxr {
 
 // Equivalent of ArCoreApk.Availability enum.
 // For detailed description, please see:
-// https://developers.google.com/ar/reference/java/arcore/reference/com/google/ar/core/ArCoreApk.Availability
+// https://developers.9oo91e.qjz9zk/ar/reference/java/arcore/reference/com/google/ar/core/ArCoreApk.Availability
 // GENERATED_JAVA_ENUM_PACKAGE: org.chromium.components.webxr
 enum class ArCoreAvailability : int {
   kSupportedApkTooOld = 0,

@@ -301,7 +301,7 @@ TEST_P(ActionChipGeneratorWithNoRecentTabTest,
 TEST(ActionChipGeneratorTest,
      GenerateStaticChipsWhenNtpNextShowStaticTextParamIsTrue) {
   EnvironmentFixture env;
-  const GURL page_url("https://google.com/");
+  const GURL page_url("https://9oo91e.qjz9zk/");
   const std::u16string page_title(u"Google");
   TabFixture tab_fixture(page_url, page_title);
   GeneratorFixture generator_fixture;
@@ -372,7 +372,7 @@ INSTANTIATE_TEST_SUITE_P(
 TEST_P(ActionChipGeneratorStaticChipsGenerationWithAimEligibilityTest,
        GenerateStaticChipsWhenNtpNextShowStaticTextParamIsTrue) {
   EnvironmentFixture env;
-  const GURL page_url("https://google.com/");
+  const GURL page_url("https://9oo91e.qjz9zk/");
   const std::u16string page_title(u"Google");
   std::optional<TabFixture> tab_fixture;
   if (GetParam().tab_exists) {
@@ -417,7 +417,7 @@ TEST_P(ActionChipGeneratorStaticChipsGenerationWithAimEligibilityTest,
 TEST(ActionChipGeneratorWithNoRecentTabTest,
      GenerateStaticChipsWhenHistorySyncIsOptOut) {
   EnvironmentFixture env;
-  const GURL page_url("https://google.com/");
+  const GURL page_url("https://9oo91e.qjz9zk/");
   const std::u16string page_title(u"Google");
   TabFixture tab_fixture(page_url, page_title);
   GeneratorFixture generator_fixture;
@@ -739,7 +739,7 @@ TEST(ActionChipGeneratorTest,
 TEST(ActionChipGeneratorTest,
      GenerateSimplifiedRecentTabChipWhenSimplificationUIParamIsTrue) {
   EnvironmentFixture env;
-  const GURL page_url("https://www.google.com/");
+  const GURL page_url("https://www.9oo91e.qjz9zk/");
   const std::u16string page_title(u"Some Title");
   TabFixture tab_fixture(page_url, page_title);
   GeneratorFixture generator_fixture;

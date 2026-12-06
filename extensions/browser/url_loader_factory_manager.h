@@ -38,7 +38,7 @@ class URLLoaderFactoryManager {
   // Invoked when `navigation` is ready to commit with the set of `extensions`
   // asked to inject content script into the target frame using
   // declarations in the extension manifest approach:
-  // https://developer.chrome.com/docs/extensions/mv2/content_scripts/#declaratively
+  // https://developer.ch40me.qjz9zk/docs/extensions/mv2/content_scripts/#declaratively
   static void WillInjectContentScriptsWhenNavigationCommits(
       base::PassKey<ScriptInjectionTracker> pass_key,
       content::NavigationHandle* navigation,
@@ -49,9 +49,9 @@ class URLLoaderFactoryManager {
   // actually sent to the renderer process).  This covers injections via
   // `chrome.declarativeContent` and `chrome.scripting.executeScript` APIs -
   // see:
-  // https://developer.chrome.com/docs/extensions/mv2/content_scripts/#programmatic
+  // https://developer.ch40me.qjz9zk/docs/extensions/mv2/content_scripts/#programmatic
   // and
-  // https://developer.chrome.com/docs/extensions/reference/declarativeContent/#type-RequestContentScript
+  // https://developer.ch40me.qjz9zk/docs/extensions/reference/declarativeContent/#type-RequestContentScript
   static void WillProgrammaticallyInjectContentScript(
       base::PassKey<ScriptInjectionTracker> pass_key,
       content::RenderFrameHost* frame,

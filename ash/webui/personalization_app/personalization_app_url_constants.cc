@@ -12,6 +12,6 @@ const char kAmbientSubpageRelativeUrl[] = "ambient";
 const char kUserSubpageRelativeUrl[] = "user";
 const char kWallpaperSubpageRelativeUrl[] = "wallpaper";
 const char kPrivacyHubGeolocationAccuracyLearnMoreURL[] =
-    "https://support.google.com/android/?p=location_accuracy";
+    "https://support.9oo91e.qjz9zk/android/?p=location_accuracy";
 
 }  // namespace ash::personalization_app

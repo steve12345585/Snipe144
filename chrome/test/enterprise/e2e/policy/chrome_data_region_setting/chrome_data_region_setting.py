@@ -18,7 +18,7 @@ class ChromeDataRegionSettingTest(ChromeEnterpriseTestCase):
   """Test ChromeDataRegionSetting policy.
 
   See:
-     https://cloud.google.com/docs/chrome-enterprise/policies/?policy=ChromeDataRegionSetting
+     https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=ChromeDataRegionSetting
   """
 
   @before_all
@@ -34,7 +34,7 @@ class ChromeDataRegionSettingTest(ChromeEnterpriseTestCase):
 
   @test
   def test_cloudMachine_ChromeDataRegionSettingNoPreference(self):
-    # Domain: chromepizzatest.com / OrgUnit: CBCM-DRZ > No Preference
+    # Domain: ch40mepizzatest.qjz9zk / OrgUnit: CBCM-DRZ > No Preference
     # Enroll browser in OU with ChromeDataRegionSetting set to No Preference (0)
     path = "gs://%s/secrets/ChromeDataRegionSettingNoPref-enrollToken" % (
         self.gsbucket)
@@ -59,7 +59,7 @@ class ChromeDataRegionSettingTest(ChromeEnterpriseTestCase):
 
   @test
   def test_cloudMachine_ChromeDataRegionSettingEurope(self):
-    # Domain: chromepizzatest.com / OrgUnit: CBCM-DRZ > Europe
+    # Domain: ch40mepizzatest.qjz9zk / OrgUnit: CBCM-DRZ > Europe
     # Enroll browser in OU with ChromeDataRegionSetting set to Europe (2)
     path = "gs://%s/secrets/ChromeDataRegionSettingEurope-enrollToken" % (
         self.gsbucket)
@@ -83,10 +83,10 @@ class ChromeDataRegionSettingTest(ChromeEnterpriseTestCase):
 
   @test
   def test_cloudUser_ChromeDataRegionSettingNoPreference(self):
-    # Domain: chromepizzatest.com
+    # Domain: ch40mepizzatest.qjz9zk
     # OrgUnit: CBCM testing > Policy Testing > Automated2
     # User belongs to an OU with ChromeDataRegionSetting set to No Preference (0)
-    account = "account2@chromepizzatest.com"
+    account = "account2@ch40mepizzatest.qjz9zk"
     path = f"gs://{self.gsbucket}/secrets/account2-password"
     cmd = r"gsutil cat " + path
     password = self.RunCommand(self.win_config["dc"], cmd).strip().decode()
@@ -106,10 +106,10 @@ class ChromeDataRegionSettingTest(ChromeEnterpriseTestCase):
 
   @test
   def test_cloudUser_ChromeDataRegionSettingEurope(self):
-    # Domain: chromepizzatest.com
+    # Domain: ch40mepizzatest.qjz9zk
     # OrgUnit: CBCM testing > Policy Testing > Automated1
     # User belongs to an OU with ChromeDataRegionSetting set to Europe (2)
-    account = "account1@chromepizzatest.com"
+    account = "account1@ch40mepizzatest.qjz9zk"
     path = f"gs://{self.gsbucket}/secrets/account1-password"
     cmd = r"gsutil cat " + path
     password = self.RunCommand(self.win_config["dc"], cmd).strip().decode()

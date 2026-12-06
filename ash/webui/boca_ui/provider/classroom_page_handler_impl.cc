@@ -40,7 +40,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
                          "courselist to control their in-classroom experience."
             internal {
               contacts {
-                  email: "cros-edu-eng@google.com"
+                  email: "cros-edu-eng@9oo91e.qjz9zk"
               }
             }
             user_data {

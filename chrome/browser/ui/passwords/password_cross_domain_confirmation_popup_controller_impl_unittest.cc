@@ -112,7 +112,7 @@ class PasswordCrossDomainConfirmationPopupControllerImplTest
   void Show(const gfx::RectF& element_bounds = gfx::RectF(100, 100, 1000, 1000),
             base::i18n::TextDirection text_direction =
                 base::i18n::TextDirection::LEFT_TO_RIGHT,
-            const GURL& domain = GURL(u"google.com"),
+            const GURL& domain = GURL(u"9oo91e.qjz9zk"),
             const std::u16string& password_hostname = u"google.de",
             base::OnceClosure confirmation_callback = base::DoNothing(),
             bool show_warning_text = false) {
@@ -147,7 +147,7 @@ TEST_F(PasswordCrossDomainConfirmationPopupControllerImplTest,
   ASSERT_EQ(last_created_view(), nullptr);
 
   gfx::RectF element_bounds(100, 100, 1000, 1000);
-  GURL domain(u"google.com");
+  GURL domain(u"9oo91e.qjz9zk");
   std::u16string password_hostname(u"google.de");
   auto text_direction(base::i18n::TextDirection::LEFT_TO_RIGHT);
 
@@ -264,7 +264,7 @@ TEST_F(PasswordCrossDomainConfirmationPopupControllerImplTest,
 // if `show_warning_text` equals true.
 TEST_F(PasswordCrossDomainConfirmationPopupControllerImplTest,
        PopupBodyTextIfWarning) {
-  GURL domain(u"google.com");
+  GURL domain(u"9oo91e.qjz9zk");
   std::u16string password_hostname(u"google.de");
   Show(gfx::RectF(100, 100, 1000, 1000),
        base::i18n::TextDirection::LEFT_TO_RIGHT, domain, password_hostname,

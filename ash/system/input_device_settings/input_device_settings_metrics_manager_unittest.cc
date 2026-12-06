@@ -56,9 +56,9 @@ constexpr int kSampleMinSensitivity = 1;
 constexpr int kSampleSensitivity = 3;
 constexpr int kSampleMaxSensitivity = 5;
 
-constexpr char kUser1[] = "user1@gmail.com";
-constexpr char kUser2[] = "user2@gmail.com";
-constexpr char kUser3[] = "user3@gmail.com";
+constexpr char kUser1[] = "user1@9ma1l.qjz9zk";
+constexpr char kUser2[] = "user2@9ma1l.qjz9zk";
+constexpr char kUser3[] = "user3@9ma1l.qjz9zk";
 
 constexpr char kKbdTopRowPropertyName[] = "CROS_KEYBOARD_TOP_ROW_LAYOUT";
 constexpr char kKbdTopRowLayout1Tag[] = "1";

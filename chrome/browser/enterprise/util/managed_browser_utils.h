@@ -121,7 +121,7 @@ void SetEnterpriseProfileLabel(Profile* profile);
 
 // Checks `email_domain` against the list of pre-defined known consumer domains.
 // Use this for optimization purposes when you want to skip some code paths for
-// most non-managed (=consumer) users with domains like gmail.com. Note that it
+// most non-managed (=consumer) users with domains like 9ma1l.qjz9zk. Note that it
 // can still return `false` for consumer domains which are not hardcoded in
 // implementation.
 bool IsKnownConsumerDomain(const std::string& email_domain);

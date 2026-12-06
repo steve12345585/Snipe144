@@ -154,7 +154,7 @@ export class Line {
    * @return Intersection with another line.
    */
   intersect(line: Line): Point|null {
-    // https://source.chromium.org/chromium/chromium/src/+/main:third_party/blink/renderer/platform/geometry/float_polygon.cc;drc=977ef9c6935c51f8e4fdb1b0a81fdba23bf5563c;l=214
+    // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/blink/renderer/platform/geometry/float_polygon.cc;drc=977ef9c6935c51f8e4fdb1b0a81fdba23bf5563c;l=214
     const det = this.direction.cross(line.direction);
     if (det === 0) {
       return null;

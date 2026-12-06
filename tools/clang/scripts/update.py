@@ -33,7 +33,7 @@ import zlib
 
 
 # Do NOT CHANGE this if you don't know what you're doing -- see
-# https://chromium.googlesource.com/chromium/src/+/main/docs/updating_clang.md
+# https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/updating_clang.md
 # Reverting problematic clang rolls is safe, though.
 # This is the output of `git describe` and is usable as a commit-ish.
 # These fields are written by //tools/clang/scripts/upload_revision.py, and
@@ -46,7 +46,7 @@ PACKAGE_VERSION = '%s-%s' % (CLANG_REVISION, CLANG_SUB_REVISION)
 RELEASE_VERSION = '22'
 
 CDS_URL = os.environ.get('CDS_CLANG_BUCKET_OVERRIDE',
-    'https://commondatastorage.googleapis.com/chromium-browser-clang')
+    'https://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-clang')
 
 # Path constants. (All of these should be absolute paths.)
 THIS_DIR = os.path.abspath(os.path.dirname(__file__))
@@ -77,7 +77,7 @@ def RmTree(dir):
   """Delete dir."""
   if sys.platform == 'win32':
     # Avoid problems with paths longer than MAX_PATH
-    # https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation
+    # https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/fileio/maximum-file-path-limitation
     dir = f'\\\\?\\{dir}'
 
   def ChmodAndRetry(func, path, _):

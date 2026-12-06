@@ -7,6 +7,7 @@
 
 #include <compare>
 #include <string>
+#include <utility>
 
 #include "base/base_export.h"
 #include "base/memory/raw_ptr_exclusion.h"

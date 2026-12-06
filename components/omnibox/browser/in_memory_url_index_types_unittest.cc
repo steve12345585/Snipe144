@@ -35,7 +35,7 @@ class InMemoryURLIndexTypesTest : public testing::Test {};
 
 TEST_F(InMemoryURLIndexTypesTest, StaticFunctions) {
   // Test String16VectorFromString16
-  std::u16string string_a(u"http://www.google.com/ frammy  the brammy");
+  std::u16string string_a(u"http://www.9oo91e.qjz9zk/ frammy  the brammy");
   WordStarts actual_starts_a;
   String16Vector string_vec =
       String16VectorFromString16(string_a, &actual_starts_a);
@@ -61,7 +61,7 @@ TEST_F(InMemoryURLIndexTypesTest, StaticFunctions) {
   size_t expected_starts_b[] = {1, 7, 9, 16, 22, 32, 43, 52, 55};
   EXPECT_TRUE(IntArraysEqual(expected_starts_b, actual_starts_b));
 
-  std::u16string string_c(u"http://www.google.com/frammy_the_brammy");
+  std::u16string string_c(u"http://www.9oo91e.qjz9zk/frammy_the_brammy");
   WordStarts actual_starts_c;
   string_vec = String16VectorFromString16(string_c, &actual_starts_c);
   ASSERT_EQ(7U, string_vec.size());
@@ -76,7 +76,7 @@ TEST_F(InMemoryURLIndexTypesTest, StaticFunctions) {
   EXPECT_TRUE(IntArraysEqual(expected_starts_c, actual_starts_c));
 
   // Test trailing underscore case. https://crbug.com/1071216
-  std::u16string string_d(u"http://www.google.com/frammy_");
+  std::u16string string_d(u"http://www.9oo91e.qjz9zk/frammy_");
   WordStarts actual_starts_d;
   string_vec = String16VectorFromString16(string_d, &actual_starts_d);
   ASSERT_EQ(5U, string_vec.size());
@@ -89,7 +89,7 @@ TEST_F(InMemoryURLIndexTypesTest, StaticFunctions) {
   EXPECT_TRUE(IntArraysEqual(expected_starts_d, actual_starts_d));
 
   // Test String16SetFromString16
-  std::u16string string_e(u"http://web.google.com/search Google Web Search");
+  std::u16string string_e(u"http://web.9oo91e.qjz9zk/search Google Web Search");
   WordStarts actual_starts_e;
   String16Set string_set = String16SetFromString16(string_e, &actual_starts_e);
   EXPECT_EQ(5U, string_set.size());

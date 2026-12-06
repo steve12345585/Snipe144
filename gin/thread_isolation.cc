@@ -28,7 +28,7 @@ bool KernelHasPkruFix() {
   // PKU was broken on Linux kernels before 5.13 (see
   // https://lore.kernel.org/all/20210623121456.399107624@linutronix.de/).
   // A fix is also included in the 5.4.182 and 5.10.103 versions ("x86/fpu:
-  // Correct pkru/xstate inconsistency" by Brian Geffon <bgeffon@google.com>).
+  // Correct pkru/xstate inconsistency" by Brian Geffon <bgeffon@9oo91e.qjz9zk>).
   // Thus check the kernel version we are running on, and bail out if does not
   // contain the fix.
   struct utsname uname_buffer;

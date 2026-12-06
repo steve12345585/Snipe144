@@ -1,7 +1,7 @@
 {
   "kind": "calendar#events",
   "etag": "\"p32ofplf5q6gf20g\"",
-  "summary": "test1@google.com",
+  "summary": "test1@9oo91e.qjz9zk",
   "updated": "2021-06-18T07:17:10.718Z",
   "timeZone": "America/Los_Angeles",
   "accessRole": "owner",
@@ -18,18 +18,18 @@
       "etag": "\"3231955547274000\"",
       "id": "or8221sirt4ogftest",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest",
       "created": "2018-05-14T18:55:59.000Z",
       "updated": "2021-03-17T10:42:53.637Z",
       "summary": "Mobile weekly team meeting ",
-      "description": "\u003ca href=\"https://docs.google.com/document/d/1BSA5pn6dpPQOIBuvtest/edit\"\u003eMeeting agenda and notes\u003c/a\u003e",
+      "description": "\u003ca href=\"https://docs.9oo91e.qjz9zk/document/d/1BSA5pn6dpPQOIBuvtest/edit\"\u003eMeeting agenda and notes\u003c/a\u003e",
       "colorId": "3",
       "creator": {
-        "email": "test2@google.com",
+        "email": "test2@9oo91e.qjz9zk",
         "displayName": "test2 testlatname2"
       },
       "organizer": {
-        "email": "test3@google.com"
+        "email": "test3@9oo91e.qjz9zk"
       },
       "start": {
         "dateTime": "2020-11-02T10:00:00-08:00",
@@ -42,38 +42,38 @@
       "recurrence": [
         "RRULE:FREQ=WEEKLY;UNTIL=20201109T075959Z;BYDAY=MO"
       ],
-      "iCalUID": "or8221test@google.com",
+      "iCalUID": "or8221test@9oo91e.qjz9zk",
       "sequence": 6,
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "responseStatus": "declined"
         },
         {
-          "email": "google.com_726f6f6d5f75735f6d7test@resource.calendar.google.com",
+          "email": "9oo91e.qjz9zk_726f6f6d5f75735f6d7test@resource.calendar.9oo91e.qjz9zk",
           "displayName": "MTV-1055-2-Pellucid (3) [GVC, Jamboard, Phone]",
           "resource": true,
           "responseStatus": "accepted"
         },
         {
-          "email": "test1@google.com",
+          "email": "test1@9oo91e.qjz9zk",
           "displayName": "test1 testlatname1",
           "self": true,
           "responseStatus": "needsAction"
         },
         {
-          "email": "test2@google.com",
+          "email": "test2@9oo91e.qjz9zk",
           "displayName": "test2 testlatname2",
           "responseStatus": "declined"
         }
       ],
-      "hangoutLink": "https://meet.google.com/jbe-test",
+      "hangoutLink": "https://meet.9oo91e.qjz9zk/jbe-test",
       "conferenceData": {
         "entryPoints": [
           {
             "entryPointType": "video",
-            "uri": "https://meet.google.com/jbe-test",
-            "label": "meet.google.com/jbe-test"
+            "uri": "https://meet.9oo91e.qjz9zk/jbe-test",
+            "label": "meet.9oo91e.qjz9zk/jbe-test"
           },
           {
             "entryPointType": "more",
@@ -93,7 +93,7 @@
             "type": "hangoutsMeet"
           },
           "name": "Google Meet",
-          "iconUri": "https://fonts.gstatic.com/s/i/productlogos/meet_2020q4/v6/web-512dp/logo_meet_2020q4_color_2x_web_512dp.png"
+          "iconUri": "https://fonts.95tat1c.qjz9zk/s/i/productlogos/meet_2020q4/v6/web-512dp/logo_meet_2020q4_color_2x_web_512dp.png"
         },
         "conferenceId": "jbe-test",
         "signature": "ACn9hYFMw8sU85VncET68xXqnRrE"
@@ -110,19 +110,19 @@
       "etag": "\"3246207098130000\"",
       "id": "7749obefodf44k4kt7r8lr0l8b",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=Nzc0OW9iZWZvZGY0NGs0a3Q3cjtest",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=Nzc0OW9iZWZvZGY0NGs0a3Q3cjtest",
       "created": "2021-05-24T18:52:31.000Z",
       "updated": "2021-06-07T22:05:49.065Z",
       "summary": "Calendar view weekly meeting",
-      "description": "meeting notes: \u003ca href=\"https://docs.google.com/document/d/1UikvkL__BYOtest/edit?resourcekey=0-e1MW5R3-74eHVaj4Fad_vw#\"\u003ehttps://docs.google.com/document/d/1UikvkL__BYOtest/edit?resourcekey=0-e1MW5R3-74eHVaj4Fad_vw#\u003c/a\u003e",
+      "description": "meeting notes: \u003ca href=\"https://docs.9oo91e.qjz9zk/document/d/1UikvkL__BYOtest/edit?resourcekey=0-e1MW5R3-74eHVaj4Fad_vw#\"\u003ehttps://docs.9oo91e.qjz9zk/document/d/1UikvkL__BYOtest/edit?resourcekey=0-e1MW5R3-74eHVaj4Fad_vw#\u003c/a\u003e",
       "colorId": "3",
       "creator": {
-        "email": "test1@google.com",
+        "email": "test1@9oo91e.qjz9zk",
         "displayName": "test1 testlatname1",
         "self": true
       },
       "organizer": {
-        "email": "test1@google.com",
+        "email": "test1@9oo91e.qjz9zk",
         "displayName": "test1 testlatname1",
         "self": true
       },
@@ -132,34 +132,34 @@
       "end": {
         "dateTime": "2021-06-07T15:30:00-07:00"
       },
-      "iCalUID": "7749obefodf44k4kt7r8lr0l8b@google.com",
+      "iCalUID": "7749obefodf44k4kt7r8lr0l8b@9oo91e.qjz9zk",
       "sequence": 1,
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "displayName": "test test4",
           "responseStatus": "declined"
         },
         {
-          "email": "test6@google.com",
+          "email": "test6@9oo91e.qjz9zk",
           "displayName": "test test6",
           "responseStatus": "declined"
         },
         {
-          "email": "test1@google.com",
+          "email": "test1@9oo91e.qjz9zk",
           "displayName": "test1 testlatname1",
           "organizer": true,
           "self": true,
           "responseStatus": "accepted"
         }
       ],
-      "hangoutLink": "https://meet.google.com/dbp-qnpu-dtr",
+      "hangoutLink": "https://meet.9oo91e.qjz9zk/dbp-qnpu-dtr",
       "conferenceData": {
         "entryPoints": [
           {
             "entryPointType": "video",
-            "uri": "https://meet.google.com/dbp-qnpu-dtr",
-            "label": "meet.google.com/dbp-qnpu-dtr"
+            "uri": "https://meet.9oo91e.qjz9zk/dbp-qnpu-dtr",
+            "label": "meet.9oo91e.qjz9zk/dbp-qnpu-dtr"
           },
           {
             "entryPointType": "more",
@@ -179,7 +179,7 @@
             "type": "hangoutsMeet"
           },
           "name": "Google Meet",
-          "iconUri": "https://fonts.gstatic.com/s/i/productlogos/meet_2020q4/v6/web-512dp/logo_meet_2020q4_color_2x_web_512dp.png"
+          "iconUri": "https://fonts.95tat1c.qjz9zk/s/i/productlogos/meet_2020q4/v6/web-512dp/logo_meet_2020q4_color_2x_web_512dp.png"
         },
         "conferenceId": "dbp-qnpu-dtr",
         "signature": "ACn9hYEoGEiIFbVraLJKk6nZMT8W"
@@ -195,16 +195,16 @@
       "etag": "\"3246695702310000\"",
       "id": "1a5n209tijjtrd1mhn2lkgdaq9",
       "status": "confirmed",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MWE1bjIwOXRpamp0cmQxbWhuMmxrZ2RhcTlfMjAyMTA1MTBUMTgzMDAwWiBqaWFtaW5nY0Bnb29nbGUuY29t",
+      "htmlLink": "https://www.9oo91e.qjz9zk/calendar/event?eid=MWE1bjIwOXRpamp0cmQxbWhuMmxrZ2RhcTlfMjAyMTA1MTBUMTgzMDAwWiBqaWFtaW5nY0Bnb29nbGUuY29t",
       "created": "2021-05-07T18:17:01.000Z",
       "updated": "2021-06-10T17:57:31.155Z",
       "summary": "System UI sync",
       "creator": {
-        "email": "test5@google.com",
+        "email": "test5@9oo91e.qjz9zk",
         "displayName": "test test5"
       },
       "organizer": {
-        "email": "test5@google.com",
+        "email": "test5@9oo91e.qjz9zk",
         "displayName": "test test5"
       },
       "start": {
@@ -218,27 +218,27 @@
       "recurrence": [
         "RRULE:FREQ=WEEKLY;UNTIL=20210614T065959Z;BYDAY=MO"
       ],
-      "iCalUID": "1a5n209tijjtrd1mhn2lkgdaq9@google.com",
+      "iCalUID": "1a5n209tijjtrd1mhn2lkgdaq9@9oo91e.qjz9zk",
       "sequence": 0,
       "attendees": [
         {
-          "email": "test4@google.com",
+          "email": "test4@9oo91e.qjz9zk",
           "responseStatus": "needsAction"
         },
         {
-          "email": "test1@google.com",
+          "email": "test1@9oo91e.qjz9zk",
           "displayName": "test1 testlatname1",
           "self": true,
           "responseStatus": "accepted"
         }
       ],
-      "hangoutLink": "https://meet.google.com/kid-test",
+      "hangoutLink": "https://meet.9oo91e.qjz9zk/kid-test",
       "conferenceData": {
         "entryPoints": [
           {
             "entryPointType": "video",
-            "uri": "https://meet.google.com/kid-test",
-            "label": "meet.google.com/kid-test"
+            "uri": "https://meet.9oo91e.qjz9zk/kid-test",
+            "label": "meet.9oo91e.qjz9zk/kid-test"
           },
           {
             "entryPointType": "more",
@@ -258,7 +258,7 @@
             "type": "hangoutsMeet"
           },
           "name": "Google Meet",
-          "iconUri": "https://fonts.gstatic.com/s/i/productlogos/meet_2020q4/v6/web-512dp/logo_meet_2020q4_color_2x_web_512dp.png"
+          "iconUri": "https://fonts.95tat1c.qjz9zk/s/i/productlogos/meet_2020q4/v6/web-512dp/logo_meet_2020q4_color_2x_web_512dp.png"
         },
         "conferenceId": "kid-test",
         "signature": "ACn9hYECv1wqAa2nRcODwiTjDSb9"

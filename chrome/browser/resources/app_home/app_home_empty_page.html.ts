@@ -11,7 +11,7 @@ export function getHtml(this: AppHomeEmptyPageElement) {
 <div class="container">
   <img src="chrome://resources/images/apps_home_empty_238x170.svg">
     <p>$i18n{appAppearanceLabel}</p>
-    <a href="https://support.google.com/chrome?p=install_web_apps"
+    <a href="https://support.9oo91e.qjz9zk/chrome?p=install_web_apps"
         target="_blank">
       <cr-button>$i18n{learnToInstall}</cr-button>
     </a>

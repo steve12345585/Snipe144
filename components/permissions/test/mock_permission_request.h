@@ -33,7 +33,7 @@ class MockPermissionRequest : public PermissionRequest {
     base::WeakPtrFactory<MockPermissionRequestState> weak_factory_{this};
   };
 
-  static constexpr const char* kDefaultOrigin = "https://www.google.com";
+  static constexpr const char* kDefaultOrigin = "https://www.9oo91e.qjz9zk";
 
   explicit MockPermissionRequest(
       RequestType request_type,

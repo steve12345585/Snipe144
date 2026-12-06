@@ -15,7 +15,7 @@ class GeminiSettingsTest(ChromeEnterpriseTestCase):
   """Test GeminiSettings policy.
 
   See:
-     https://cloud.google.com/docs/chrome-enterprise/policies/?policy=GeminiSettings
+     https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=GeminiSettings
   """
 
   @before_all
@@ -27,11 +27,11 @@ class GeminiSettingsTest(ChromeEnterpriseTestCase):
 
   @test
   def test_GeminiSettingsUnset_GenAiDefaultSettingsAllowedWithLogging(self):
-    # Domain: chromepizzatest.com
+    # Domain: ch40mepizzatest.qjz9zk
     # OrgUnit: Policy Settings > Automated0
     # User belongs to an OU with GenAiDefaultSettings set to allowed with
     # logging.
-    account = 'account0@chromepizzatest.com'
+    account = 'account0@ch40mepizzatest.qjz9zk'
     path = f"gs://{self.gsbucket}/secrets/account0-password"
     cmd = r"gsutil cat " + path
     password = self.RunCommand(self.win_config["dc"], cmd).strip().decode()
@@ -50,11 +50,11 @@ class GeminiSettingsTest(ChromeEnterpriseTestCase):
 
   @test
   def test_GeminiSettingsUnset_GenAiDefaultSettingsAllowedWithoutLogging(self):
-    # Domain: chromepizzatest.com
+    # Domain: ch40mepizzatest.qjz9zk
     # OrgUnit: Policy Settings > Automated1
     # User belongs to an OU with GenAiDefaultSettings set to allowed without
     # logging.
-    account = 'account1@chromepizzatest.com'
+    account = 'account1@ch40mepizzatest.qjz9zk'
     path = f"gs://{self.gsbucket}/secrets/account1-password"
     cmd = r"gsutil cat " + path
     password = self.RunCommand(self.win_config["dc"], cmd).strip().decode()
@@ -73,10 +73,10 @@ class GeminiSettingsTest(ChromeEnterpriseTestCase):
 
   @test
   def test_GeminiSettingsUnset_GenAiDefaultSettingsDoNotAllow(self):
-    # Domain: chromepizzatest.com
+    # Domain: ch40mepizzatest.qjz9zk
     # OrgUnit: Policy Settings > Automated2
     # User belongs to an OU with GenAiDefaultSettings set to do not allow.
-    account = 'account2@chromepizzatest.com'
+    account = 'account2@ch40mepizzatest.qjz9zk'
     path = f"gs://{self.gsbucket}/secrets/account2-password"
     cmd = r"gsutil cat " + path
     password = self.RunCommand(self.win_config["dc"], cmd).strip().decode()
@@ -95,10 +95,10 @@ class GeminiSettingsTest(ChromeEnterpriseTestCase):
 
   @test
   def test_GeminiSettingsUnset_GenAiDefaultSettingsUnset(self):
-    # Domain: chromepizzatest.com
+    # Domain: ch40mepizzatest.qjz9zk
     # OrgUnit: Policy Settings > Automated3
     # User belongs to an OU with GenAiDefaultSettings unset.
-    account = 'account3@chromepizzatest.com'
+    account = 'account3@ch40mepizzatest.qjz9zk'
     path = f"gs://{self.gsbucket}/secrets/account3-password"
     cmd = r"gsutil cat " + path
     password = self.RunCommand(self.win_config["dc"], cmd).strip().decode()

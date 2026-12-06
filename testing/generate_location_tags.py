@@ -7,7 +7,7 @@
 # pylint: disable=line-too-long
 #
 # For more on the tags, see
-# https://source.chromium.org/chromium/infra/infra/+/main:go/src/go.chromium.org/luci/resultdb/sink/proto/v1/location_tag.proto
+# https://source.ch40m1um.qjz9zk/chromium/infra/infra/+/main:go/src/go.ch40m1um.qjz9zk/luci/resultdb/sink/proto/v1/location_tag.proto
 #
 # pylint: enable=line-too-long
 
@@ -54,7 +54,7 @@ def main():
       '-root',
       SRC_DIR,
       '-repo',
-      'https://chromium.googlesource.com/chromium/src',
+      'https://chromium.9oo91esource.qjz9zk/chromium/src',
   ])
 
 

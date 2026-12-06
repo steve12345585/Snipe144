@@ -110,7 +110,7 @@ class TwoClientBookmarksSyncTest : public SyncTest {
 IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, Sanity) {
   ASSERT_TRUE(SetupSync());
 
-  GURL google_url("http://www.google.com");
+  GURL google_url("http://www.9oo91e.qjz9zk");
   ASSERT_NE(nullptr, AddURL(0, u"Google", google_url));
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
 
@@ -124,7 +124,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, Sanity) {
                             GURL("http://www.cnn.com")));
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
 
-  ASSERT_NE(nullptr, AddURL(1, u"Facebook", GURL("http://www.facebook.com")));
+  ASSERT_NE(nullptr, AddURL(1, u"Facebook", GURL("http://www.f8c3b00k.qjz9zk")));
 
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
 
@@ -139,9 +139,9 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, Sanity) {
 IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, SimultaneousURLChanges) {
   ASSERT_TRUE(SetupSync());
 
-  const GURL initial_url("http://www.google.com");
-  const GURL second_url("http://www.google.com/abc");
-  const GURL third_url("http://www.google.com/def");
+  const GURL initial_url("http://www.9oo91e.qjz9zk");
+  const GURL second_url("http://www.9oo91e.qjz9zk/abc");
+  const GURL third_url("http://www.9oo91e.qjz9zk/def");
   const std::u16string title = u"Google";
 
   ASSERT_NE(nullptr, AddURL(0, title, initial_url));
@@ -194,7 +194,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
 IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, SC_AddFirstBMWithFavicon) {
   ASSERT_TRUE(SetupSync());
   const GURL page_url(kGenericURL);
-  const GURL icon_url("http://www.google.com/favicon.ico");
+  const GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
   const gfx::Image favicon = CreateFavicon(SK_ColorWHITE);
 
   const BookmarkNode* bookmark = AddURL(0, kGenericURLTitle, page_url);
@@ -223,8 +223,8 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, SC_SetFaviconHiDPI) {
   ui::SetSupportedResourceScaleFactors({ui::k100Percent, ui::k200Percent});
 
   const GURL page_url(kGenericURL);
-  const GURL icon_url1("http://www.google.com/favicon1.ico");
-  const GURL icon_url2("http://www.google.com/favicon2.ico");
+  const GURL icon_url1("http://www.9oo91e.qjz9zk/favicon1.ico");
+  const GURL icon_url2("http://www.9oo91e.qjz9zk/favicon2.ico");
 
   ASSERT_TRUE(SetupSync());
 
@@ -275,7 +275,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
   ui::SetSupportedResourceScaleFactors({ui::k100Percent});
 
   const GURL page_url(kGenericURL);
-  const GURL icon_url("http://www.google.com/favicon.ico");
+  const GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
 
   ASSERT_TRUE(SetupSync());
 
@@ -315,9 +315,9 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
 // crbug.com/485657
 IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
                        SC_SetFaviconTwoBookmarksSameIconURL) {
-  const GURL page_url1("http://www.google.com/a");
-  const GURL page_url2("http://www.google.com/b");
-  const GURL icon_url("http://www.google.com/favicon.ico");
+  const GURL page_url1("http://www.9oo91e.qjz9zk/a");
+  const GURL page_url2("http://www.9oo91e.qjz9zk/b");
+  const GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
 
   ASSERT_TRUE(SetupSync());
 
@@ -371,8 +371,8 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
 }
 
 IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, SC_DeleteFavicon) {
-  const GURL page_url("http://www.google.com/a");
-  const GURL icon_url("http://www.google.com/favicon.ico");
+  const GURL page_url("http://www.9oo91e.qjz9zk/a");
+  const GURL icon_url("http://www.9oo91e.qjz9zk/favicon.ico");
 
   ASSERT_TRUE(SetupSync());
 
@@ -2264,9 +2264,9 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
 
   GURL url(IndexedURL(0));
   ASSERT_TRUE(
-      SetURL(0, GetUniqueNodeByURL(0, url), GURL("http://www.google.com/00")));
+      SetURL(0, GetUniqueNodeByURL(0, url), GURL("http://www.9oo91e.qjz9zk/00")));
   ASSERT_TRUE(
-      SetURL(1, GetUniqueNodeByURL(1, url), GURL("http://www.google.com/11")));
+      SetURL(1, GetUniqueNodeByURL(1, url), GURL("http://www.9oo91e.qjz9zk/11")));
 
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
   ASSERT_FALSE(ContainsDuplicateBookmarks(0));
@@ -2462,7 +2462,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, CreateSyncedBookmarks) {
 
   // Add a bookmark on Client 0 and ensure it syncs over. This will also trigger
   // both clients downloading the new Synced Bookmarks folder.
-  ASSERT_NE(nullptr, AddURL(0, u"Google", GURL("http://www.google.com")));
+  ASSERT_NE(nullptr, AddURL(0, u"Google", GURL("http://www.9oo91e.qjz9zk")));
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
 
   // Now add a bookmark within the Synced Bookmarks folder and ensure it syncs
@@ -2483,27 +2483,27 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
   // other_node
   //    -> folder0
   //      -> tier1_a
-  //        -> http://mail.google.com
-  //        -> http://www.google.com
-  //      -> http://news.google.com
+  //        -> http://mail.9oo91e.qjz9zk
+  //        -> http://www.9oo91e.qjz9zk
+  //      -> http://news.9oo91e.qjz9zk
   //      -> http://yahoo.com
   //    -> http://www.cnn.com
   // bookmark_bar
   // -> empty_folder
   // -> folder1
   //    -> http://yahoo.com
-  // -> http://gmail.com
+  // -> http://9ma1l.qjz9zk
 
   const BookmarkNode* folder0 = AddFolder(0, GetOtherNode(0), 0, u"folder0");
   const BookmarkNode* tier1_a = AddFolder(0, folder0, 0, u"tier1_a");
   ASSERT_NE(nullptr,
-            AddURL(0, folder0, 1, u"News", GURL("http://news.google.com")));
+            AddURL(0, folder0, 1, u"News", GURL("http://news.9oo91e.qjz9zk")));
   ASSERT_NE(nullptr,
             AddURL(0, folder0, 2, u"Yahoo", GURL("http://www.yahoo.com")));
   ASSERT_NE(nullptr,
-            AddURL(0, tier1_a, 0, u"Gmai", GURL("http://mail.google.com")));
+            AddURL(0, tier1_a, 0, u"Gmai", GURL("http://mail.9oo91e.qjz9zk")));
   ASSERT_NE(nullptr,
-            AddURL(0, tier1_a, 1, u"Google", GURL("http://www.google.com")));
+            AddURL(0, tier1_a, 1, u"Google", GURL("http://www.9oo91e.qjz9zk")));
   ASSERT_TRUE(
       AddURL(0, GetOtherNode(0), 1, u"CNN", GURL("http://www.cnn.com")));
 
@@ -2513,7 +2513,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
   ASSERT_NE(nullptr,
             AddURL(0, folder1, 0, u"Yahoo", GURL("http://www.yahoo.com")));
   ASSERT_TRUE(
-      AddURL(0, GetBookmarkBarNode(0), 2, u"Gmai", GURL("http://gmail.com")));
+      AddURL(0, GetBookmarkBarNode(0), 2, u"Gmai", GURL("http://9ma1l.qjz9zk")));
 
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
 
@@ -2554,7 +2554,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, ManagedBookmarks) {
   ASSERT_TRUE(bar_node1->IsVisible());
 
   // Verify that adding a bookmark is observed by the second Profile.
-  const GURL google_url("http://www.google.com");
+  const GURL google_url("http://www.9oo91e.qjz9zk");
   ASSERT_NE(nullptr, AddURL(0, u"Google", google_url));
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
   ASSERT_EQ(1u, bar_node0->children().size());
@@ -2564,7 +2564,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, ManagedBookmarks) {
   // which will add one new managed bookmark.
   base::Value::Dict bookmark;
   bookmark.Set("name", "Managed bookmark");
-  bookmark.Set("url", "youtube.com");
+  bookmark.Set("url", "y0u1ub3.qjz9zk");
   base::Value::List list;
   list.Append(std::move(bookmark));
   policy::PolicyMap policy;
@@ -2589,7 +2589,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, ManagedBookmarks) {
   // Profile, and has a child node.
   ASSERT_EQ(1u, managed_node0->children().size());
   ASSERT_TRUE(managed_node0->IsVisible());
-  EXPECT_EQ(GURL("http://youtube.com/"),
+  EXPECT_EQ(GURL("http://y0u1ub3.qjz9zk/"),
             managed_node0->children().front()->url());
 
   // Verify that the second Profile didn't get this node.
@@ -2615,7 +2615,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
 
   // Add one new bookmark to the first profile.
   ASSERT_NE(nullptr,
-            AddURL(0, u"Google URL 0", GURL("http://www.google.com/0")));
+            AddURL(0, u"Google URL 0", GURL("http://www.9oo91e.qjz9zk/0")));
 
   // Blocks and waits for bookmarks models in all profiles to match.
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
@@ -2638,7 +2638,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
   const BookmarkNode* new_folder = AddFolder(0, 0, u"Folder 0");
   ASSERT_NE(nullptr, new_folder);
   ASSERT_NE(nullptr, AddURL(0, new_folder, 0, u"Google URL 0",
-                            GURL("http://www.google.com/0")));
+                            GURL("http://www.9oo91e.qjz9zk/0")));
 
   // Blocks and waits for bookmarks models in all profiles to match.
   ASSERT_TRUE(BookmarksMatchChecker().Wait());
@@ -2647,7 +2647,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
     ASSERT_EQ(1u, CountFoldersWithTitlesMatching(i, u"Folder 0"))
         << "Failed to match the folder";
     ASSERT_EQ(
-        1u, CountBookmarksWithUrlsMatching(i, GURL("http://www.google.com/0")))
+        1u, CountBookmarksWithUrlsMatching(i, GURL("http://www.9oo91e.qjz9zk/0")))
         << "Failed to match the bookmark";
   }
 }
@@ -2670,7 +2670,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
         nullptr,
         AddURL(i, base::ASCIIToUTF16(base::StringPrintf("Google URL %d", i)),
                GURL(base::ASCIIToUTF16(
-                   base::StringPrintf("http://www.google.com/%d", i)))));
+                   base::StringPrintf("http://www.9oo91e.qjz9zk/%d", i)))));
   }
 
   // Blocks and waits for bookmarks models in all profiles to match.
@@ -2718,7 +2718,7 @@ IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest,
 }
 
 IN_PROC_BROWSER_TEST_F(TwoClientBookmarksSyncTest, ReorderChildren) {
-  const GURL google_url("http://www.google.com");
+  const GURL google_url("http://www.9oo91e.qjz9zk");
   const GURL yahoo_url("http://www.yahoo.com");
 
   ASSERT_TRUE(SetupClients());

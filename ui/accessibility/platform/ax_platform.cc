@@ -124,7 +124,7 @@ void AXPlatform::DisableActiveUiaProvider() {
 
   // We must call this *after* we disabled the UIA provider to ensure that we
   // don't respond with the same provider to a re-entrant WM_GETOBJECT call. See
-  // https://learn.microsoft.com/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiadisconnectallproviders
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiadisconnectallproviders
   // for more info.
   HRESULT hr = ::UiaDisconnectAllProviders();
   DCHECK(SUCCEEDED(hr));

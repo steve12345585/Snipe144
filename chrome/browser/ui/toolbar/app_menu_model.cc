@@ -94,6 +94,26 @@
 #include "chrome/common/pref_names.h"
 #include "chrome/grit/branded_strings.h"
 #include "chrome/grit/generated_resources.h"
+
+// Unbranded builds omit Google-only app-menu strings; map to Chromium equivalents.
+#ifndef IDS_OTHER_CHROME_PROFILES_TITLE
+#define IDS_OTHER_CHROME_PROFILES_TITLE IDS_PROFILE_MENU_PROFILES_LIST_TITLE
+#endif
+#ifndef IDS_MANAGE_CHROME_PROFILES
+#define IDS_MANAGE_CHROME_PROFILES IDS_PROFILE_MENU_MANAGE_PROFILES
+#endif
+#ifndef IDS_CUSTOMIZE_CHROME
+#define IDS_CUSTOMIZE_CHROME IDS_SHOW_CUSTOMIZE_CHROME_SIDE_PANEL
+#endif
+#ifndef IDS_IDENTITY_DOCS_SUBMENU_OPTION
+#define IDS_IDENTITY_DOCS_SUBMENU_OPTION IDS_YOUR_SAVED_INFO_CONTACT_INFO_SUBMENU_OPTION
+#endif
+#ifndef IDS_TRAVEL_SUBMENU_OPTION
+#define IDS_TRAVEL_SUBMENU_OPTION IDS_YOUR_SAVED_INFO_PAYMENTS_SUBMENU_OPTION
+#endif
+#ifndef IDS_SETTINGS_YOUR_SAVED_INFO
+#define IDS_SETTINGS_YOUR_SAVED_INFO IDS_PASSWORDS_AND_AUTOFILL_MENU
+#endif
 #include "chrome/grit/theme_resources.h"
 #include "components/autofill/core/common/autofill_features.h"
 #include "components/bookmarks/common/bookmark_pref_names.h"

@@ -148,8 +148,8 @@ TEST_F(ExtensionUserScriptLoaderTest, Parse1) {
     "// It does stuff.\n"
     "// ==UserScript==   trailing garbage\n"
     "// @name foobar script\n"
-    "// @namespace http://www.google.com/\n"
-    "// @include *mail.google.com*\n"
+    "// @namespace http://www.9oo91e.qjz9zk/\n"
+    "// @include *mail.9oo91e.qjz9zk*\n"
     "// \n"
     "// @othergarbage\n"
     "// @include *mail.yahoo.com*\r\n"
@@ -163,7 +163,7 @@ TEST_F(ExtensionUserScriptLoaderTest, Parse1) {
   UserScript script;
   EXPECT_TRUE(ExtensionUserScriptLoader::ParseMetadataHeader(text, &script));
   ASSERT_EQ(3U, script.globs().size());
-  EXPECT_EQ("*mail.google.com*", script.globs()[0]);
+  EXPECT_EQ("*mail.9oo91e.qjz9zk*", script.globs()[0]);
   EXPECT_EQ("*mail.yahoo.com*", script.globs()[1]);
   EXPECT_EQ("*mail.msn.com*", script.globs()[2]);
 }
@@ -192,12 +192,12 @@ TEST_F(ExtensionUserScriptLoaderTest, Parse3) {
 TEST_F(ExtensionUserScriptLoaderTest, Parse4) {
   const std::string text(
     "// ==UserScript==\n"
-    "// @match http://*.mail.google.com/*\n"
+    "// @match http://*.mail.9oo91e.qjz9zk/*\n"
     "// @match  \t http://mail.yahoo.com/*\n"
     "// ==/UserScript==\n");
 
   URLPatternSet expected_patterns;
-  AddPattern(&expected_patterns, "http://*.mail.google.com/*");
+  AddPattern(&expected_patterns, "http://*.mail.9oo91e.qjz9zk/*");
   AddPattern(&expected_patterns, "http://mail.yahoo.com/*");
 
   UserScript script;
@@ -209,7 +209,7 @@ TEST_F(ExtensionUserScriptLoaderTest, Parse4) {
 TEST_F(ExtensionUserScriptLoaderTest, Parse5) {
   const std::string text(
     "// ==UserScript==\n"
-    "// @match http://*mail.google.com/*\n"
+    "// @match http://*mail.9oo91e.qjz9zk/*\n"
     "// ==/UserScript==\n");
 
   // Invalid @match value.
@@ -220,7 +220,7 @@ TEST_F(ExtensionUserScriptLoaderTest, Parse5) {
 TEST_F(ExtensionUserScriptLoaderTest, Parse6) {
   const std::string text(
     "// ==UserScript==\n"
-    "// @include http://*.mail.google.com/*\n"
+    "// @include http://*.mail.9oo91e.qjz9zk/*\n"
     "// @match  \t http://mail.yahoo.com/*\n"
     "// ==/UserScript==\n");
 
@@ -251,18 +251,18 @@ TEST_F(ExtensionUserScriptLoaderTest, Parse8) {
   const std::string text(
     "// ==UserScript==\n"
     "// @name myscript\n"
-    "// @match http://www.google.com/*\n"
-    "// @exclude_match http://www.google.com/foo*\n"
+    "// @match http://www.9oo91e.qjz9zk/*\n"
+    "// @exclude_match http://www.9oo91e.qjz9zk/foo*\n"
     "// ==/UserScript==\n");
 
   UserScript script;
   EXPECT_TRUE(ExtensionUserScriptLoader::ParseMetadataHeader(text, &script));
   ASSERT_EQ("myscript", script.name());
   ASSERT_EQ(1U, script.url_patterns().patterns().size());
-  EXPECT_EQ("http://www.google.com/*",
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/*",
             script.url_patterns().begin()->GetAsString());
   ASSERT_EQ(1U, script.exclude_url_patterns().patterns().size());
-  EXPECT_EQ("http://www.google.com/foo*",
+  EXPECT_EQ("http://www.9oo91e.qjz9zk/foo*",
             script.exclude_url_patterns().begin()->GetAsString());
 }
 

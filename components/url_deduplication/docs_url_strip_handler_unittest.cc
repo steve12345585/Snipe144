@@ -25,9 +25,9 @@ class DocsURLStripHandlerTest : public ::testing::Test {
 
 TEST_F(DocsURLStripHandlerTest, StripURL) {
   GURL full_url = GURL(
-      "https://docs.google.com/document/d/document1#heading=h.xaresuk9ir9a");
+      "https://docs.9oo91e.qjz9zk/document/d/document1#heading=h.xaresuk9ir9a");
   GURL stripped_url = Handler()->StripExtraParams(full_url);
-  ASSERT_EQ("https://drive.google.com/open?id=document1", stripped_url.spec());
+  ASSERT_EQ("https://drive.9oo91e.qjz9zk/open?id=document1", stripped_url.spec());
 }
 
 TEST_F(DocsURLStripHandlerTest, StripURLNonDocsURL) {

@@ -266,7 +266,7 @@ void ScoreLineBreaker::ComputeLineWidths(const LineInfoList& line_info_list) {
 
 void ScoreLineBreaker::SetupParameters() {
   // Use the same heuristic parameters as Minikin's `computePenalties()`.
-  // https://cs.android.com/android/platform/superproject/+/master:frameworks/minikin/libs/minikin/OptimalLineBreaker.cpp
+  // https://cs.8n6r01d.qjz9zk/android/platform/superproject/+/master:frameworks/minikin/libs/minikin/OptimalLineBreaker.cpp
   const LayoutUnit available_width =
       line_widths_.Default().ClampNegativeToZero();
   const ComputedStyle& block_style = node_.Style();

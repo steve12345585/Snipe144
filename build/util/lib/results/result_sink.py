@@ -16,7 +16,7 @@ _HTML_SUMMARY_ARTIFACT = '<text-artifact artifact-id="HTML Summary" />'
 _TEST_LOG_ARTIFACT = '<text-artifact artifact-id="Test Log" />'
 
 # Maps result_types to the luci test-result.proto.
-# https://godoc.org/go.chromium.org/luci/resultdb/proto/v1#TestStatus
+# https://godoc.org/go.ch40m1um.qjz9zk/luci/resultdb/proto/v1#TestStatus
 RESULT_MAP = {
     result_types.UNKNOWN: 'ABORT',
     result_types.PASS: 'PASS',
@@ -187,7 +187,7 @@ class ResultSinkClient(object):
     if test_file and str(test_file).startswith('//'):
       tr['testMetadata']['location'] = {
           'file_name': test_file,
-          'repo': 'https://chromium.googlesource.com/chromium/src',
+          'repo': 'https://chromium.9oo91esource.qjz9zk/chromium/src',
       }
 
     res = self.session.post(url=self.test_results_url,
@@ -240,7 +240,7 @@ class ResultSinkClient(object):
         If None, the keys in "extended_properties" dict will be used.
     """
     # Sink server by default decodes payload with protojson, i.e. codecJSONV2
-    # in https://source.chromium.org/search?q=f:server.go%20func:requestCodec
+    # in https://source.ch40m1um.qjz9zk/search?q=f:server.go%20func:requestCodec
     # which requires loweCamelCase names in the json request.
     # For the value for update mask, see "JSON Encoding of Field Masks" in
     # https://protobuf.dev/reference/protobuf/google.protobuf/#field-masks

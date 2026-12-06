@@ -423,7 +423,7 @@ TEST_F(SessionStoreTest, ShouldUpdateTrackerWithForeignDataAndInvalidURL) {
   const int kTabId1 = 7;
   const int kTabNodeId1 = 2;
   const GURL kValidURL("http://validurl.com/");
-  const GURL kInvalidURL("http:google.com:foo");
+  const GURL kInvalidURL("http:9oo91e.qjz9zk:foo");
 
   ASSERT_TRUE(kValidURL.is_valid());
   ASSERT_FALSE(kInvalidURL.is_empty());

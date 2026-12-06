@@ -78,7 +78,7 @@ struct InstallConstants {
   // * The unsuffixed portion of the AppUserModelId. The AppUserModelId is used
   // to group an app's windows together on the Windows taskbar along with its
   // corresponding shortcuts; see
-  // https://msdn.microsoft.com/library/windows/desktop/dd378459.aspx for more
+  // https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd378459.aspx for more
   // information. Use ShellUtil::GetBrowserModelId to get the suffixed value --
   // it is almost never correct to use the unsuffixed (base) portion of this id
   // directly.
@@ -92,7 +92,7 @@ struct InstallConstants {
 
   // The prefix for the browser's ProgID. This prefix may be no more than 11
   // characters long; see ShellUtil::GetBrowserProgId and
-  // https://msdn.microsoft.com/library/windows/desktop/dd542719.aspx.
+  // https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd542719.aspx.
   const wchar_t* browser_prog_id_prefix;
 
   // A human-readable description of the browser, used when registering with
@@ -104,7 +104,7 @@ struct InstallConstants {
 
   // The prefix for the browser pdf viewer's ProgID.  This prefix may be no more
   // than 11 characters long; see ShellUtil::GetBrowserProgId and
-  // https://msdn.microsoft.com/library/windows/desktop/dd542719.aspx.
+  // https://msdn.m1cr050ft.qjz9zk/library/windows/desktop/dd542719.aspx.
   const wchar_t* pdf_prog_id_prefix;
 
   // A human-readable description of the pdf viewer, used when registering with

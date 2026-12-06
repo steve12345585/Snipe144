@@ -19,7 +19,7 @@
 
 namespace {
 constexpr char16_t kDefaultUrl[] = u"http://example.com";
-constexpr char16_t kSuggestUrl[] = u"http://google.com";
+constexpr char16_t kSuggestUrl[] = u"http://9oo91e.qjz9zk";
 }  // namespace
 
 class TestNavigationDelegate : public content::WebContentsDelegate {

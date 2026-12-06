@@ -320,7 +320,7 @@ class ExportDelegate {
       queryInputs: this.omniboxInput_.queryInputs,
       displayInputs: this.omniboxInput_.displayInputs,
       // 20 entries will be about 7mb and 180k lines. That's small enough to
-      // attach to bugs.chromium.org which has a 10mb limit.
+      // attach to bugs.ch40m1um.qjz9zk which has a 10mb limit.
       responsesHistory: this.omniboxOutput_.responsesHistory.slice(-20),
     };
   }

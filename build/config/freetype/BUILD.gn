@@ -31,5 +31,9 @@ group("freetype") {
 
     # Other dependencies that we think are PDFium-related:
     "//components/services/font:font_service_unittests",
+
+    # SnipeBrowser: Blink still uses FreeType with Fontations bridge.
+    "//third_party/blink/*",
+    "//skia/*",
   ]
 }

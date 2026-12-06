@@ -30,7 +30,7 @@
 namespace {
 
 const char kCRSLearnMoreLink[] =
-    "https://chromium.googlesource.com/chromium/src/+/main/net/data/ssl/"
+    "https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/net/data/ssl/"
     "chrome_root_store/faq.md";
 
 void AddCertificateManagerV2Strings(content::WebUIDataSource* html_source) {

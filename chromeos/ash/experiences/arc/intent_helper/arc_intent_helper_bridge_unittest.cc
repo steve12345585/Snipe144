@@ -214,33 +214,33 @@ TEST_F(ArcIntentHelperTest, TestObserver) {
 
 // Tests that OnOpenUrl opens the URL in Chrome browser.
 TEST_F(ArcIntentHelperTest, TestOnOpenUrl) {
-  instance_->OnOpenUrl("http://google.com");
-  EXPECT_EQ(GURL("http://google.com"),
+  instance_->OnOpenUrl("http://9oo91e.qjz9zk");
+  EXPECT_EQ(GURL("http://9oo91e.qjz9zk"),
             test_open_url_delegate_->TakeLastOpenedUrl());
 
-  instance_->OnOpenUrl("https://google.com");
-  EXPECT_EQ(GURL("https://google.com"),
+  instance_->OnOpenUrl("https://9oo91e.qjz9zk");
+  EXPECT_EQ(GURL("https://9oo91e.qjz9zk"),
             test_open_url_delegate_->TakeLastOpenedUrl());
 }
 
 // Tests that OnOpenWebApp opens only HTTPS URLs or localhost.
 TEST_F(ArcIntentHelperTest, TestOnOpenWebApp) {
-  instance_->OnOpenWebApp("http://google.com");
+  instance_->OnOpenWebApp("http://9oo91e.qjz9zk");
   EXPECT_EQ(GURL(), test_open_url_delegate_->TakeLastOpenedUrl());
 
   instance_->OnOpenWebApp("http://localhost/");
   EXPECT_EQ(GURL("http://localhost/"),
             test_open_url_delegate_->TakeLastOpenedUrl());
 
-  instance_->OnOpenWebApp("https://google.com");
-  EXPECT_EQ(GURL("https://google.com"),
+  instance_->OnOpenWebApp("https://9oo91e.qjz9zk");
+  EXPECT_EQ(GURL("https://9oo91e.qjz9zk"),
             test_open_url_delegate_->TakeLastOpenedUrl());
 }
 
 // Tests that OnOpenUrl does not open URLs with the 'chrome://' and equivalent
 // schemes like 'about:'.
 TEST_F(ArcIntentHelperTest, TestOnOpenUrl_ChromeScheme) {
-  instance_->OnOpenUrl("chrome://www.google.com");
+  instance_->OnOpenUrl("chrome://www.9oo91e.qjz9zk");
   EXPECT_FALSE(test_open_url_delegate_->TakeLastOpenedUrl().is_valid());
 
   instance_->OnOpenUrl("chrome://settings");
@@ -261,13 +261,13 @@ TEST_F(ArcIntentHelperTest, TestOnOpenAppWithIntent) {
   auto intent = mojom::LaunchIntent::New();
   intent->action = arc::kIntentActionSend;
   intent->extra_text = "Foo";
-  instance_->OnOpenAppWithIntent(GURL("https://www.google.com"),
+  instance_->OnOpenAppWithIntent(GURL("https://www.9oo91e.qjz9zk"),
                                  std::move(intent));
-  EXPECT_EQ(GURL("https://www.google.com"),
+  EXPECT_EQ(GURL("https://www.9oo91e.qjz9zk"),
             test_open_url_delegate_->TakeLastOpenedUrl());
   EXPECT_EQ("Foo", test_open_url_delegate_->TakeLastOpenedIntent()->extra_text);
 
-  instance_->OnOpenAppWithIntent(GURL("http://www.google.com"),
+  instance_->OnOpenAppWithIntent(GURL("http://www.9oo91e.qjz9zk"),
                                  mojom::LaunchIntent::New());
   EXPECT_FALSE(test_open_url_delegate_->TakeLastOpenedUrl().is_valid());
   EXPECT_TRUE(test_open_url_delegate_->TakeLastOpenedIntent().is_null());

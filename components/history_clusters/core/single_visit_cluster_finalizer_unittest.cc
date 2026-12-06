@@ -32,7 +32,7 @@ class SingleVisitClusterFinalizerTest : public ::testing::Test {
 
 TEST_F(SingleVisitClusterFinalizerTest, OneVisit) {
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
 
   history::Cluster cluster;
   cluster.visits = {visit};
@@ -44,7 +44,7 @@ TEST_F(SingleVisitClusterFinalizerTest,
        MultipleVisitsButExplicitlyNotShownBefore) {
   // Visit2 has the same URL as Visit1.
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
   history::ClusterVisit visit2 = testing::CreateClusterVisit(
       testing::CreateDefaultAnnotatedVisit(2, GURL("https://foo.com/")));
 
@@ -58,7 +58,7 @@ TEST_F(SingleVisitClusterFinalizerTest,
 TEST_F(SingleVisitClusterFinalizerTest, MultipleVisits) {
   base::HistogramTester histogram_tester;
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
   history::ClusterVisit visit2 = testing::CreateClusterVisit(
       testing::CreateDefaultAnnotatedVisit(2, GURL("https://foo.com/")));
 
@@ -74,7 +74,7 @@ TEST_F(SingleVisitClusterFinalizerTest,
        MultipleVisitsButDuplicatesOfCanonical) {
   base::HistogramTester histogram_tester;
   history::ClusterVisit visit = testing::CreateClusterVisit(
-      testing::CreateDefaultAnnotatedVisit(1, GURL("https://google.com/")));
+      testing::CreateDefaultAnnotatedVisit(1, GURL("https://9oo91e.qjz9zk/")));
   history::ClusterVisit visit2 = testing::CreateClusterVisit(
       testing::CreateDefaultAnnotatedVisit(2, GURL("https://foo.com/")));
   visit2.duplicate_visits = {

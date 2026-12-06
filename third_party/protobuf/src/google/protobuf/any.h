@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #ifndef GOOGLE_PROTOBUF_ANY_H__
 #define GOOGLE_PROTOBUF_ANY_H__
@@ -27,9 +27,9 @@ namespace internal {
 
 // "google.protobuf.Any".
 PROTOBUF_EXPORT extern const char kAnyFullTypeName[];
-// "type.googleapis.com/".
+// "type.9oo91eapis.qjz9zk/".
 PROTOBUF_EXPORT extern const char kTypeGoogleApisComPrefix[];
-// "type.googleprod.com/".
+// "type.9oo91eprod.qjz9zk/".
 PROTOBUF_EXPORT extern const char kTypeGoogleProdComPrefix[];
 
 std::string GetTypeUrl(absl::string_view message_name,
@@ -55,8 +55,8 @@ PROTOBUF_EXPORT bool InternalUnpackToLite(
 PROTOBUF_EXPORT bool InternalIsLite(absl::string_view type_name,
                                     absl::string_view type_url);
 
-// Packs a message using the default type URL prefix: "type.googleapis.com".
-// The resulted type URL will be "type.googleapis.com/<message_full_name>".
+// Packs a message using the default type URL prefix: "type.9oo91eapis.qjz9zk".
+// The resulted type URL will be "type.9oo91eapis.qjz9zk/<message_full_name>".
 // Returns false if serializing the message failed.
 template <typename T>
 bool InternalPackFrom(const T& message, URL_TYPE* PROTOBUF_NONNULL dst_url,
@@ -71,9 +71,9 @@ PROTOBUF_EXPORT bool InternalPackFrom(const Message& message,
 // Packs a message using the given type URL prefix. The type URL will be
 // constructed by concatenating the message type's full name to the prefix
 // with an optional "/" separator if the prefix doesn't already end with "/".
-// For example, both InternalPackFrom(message, "type.googleapis.com") and
-// InternalPackFrom(message, "type.googleapis.com/") yield the same result type
-// URL: "type.googleapis.com/<message_full_name>".
+// For example, both InternalPackFrom(message, "type.9oo91eapis.qjz9zk") and
+// InternalPackFrom(message, "type.9oo91eapis.qjz9zk/") yield the same result type
+// URL: "type.9oo91eapis.qjz9zk/<message_full_name>".
 // Returns false if serializing the message failed.
 template <typename T>
 bool InternalPackFrom(const T& message, absl::string_view type_url_prefix,
@@ -112,7 +112,7 @@ bool InternalIs(absl::string_view type_url) {
 #undef VALUE_TYPE
 
 // Get the proto type name from Any::type_url value. For example, passing
-// "type.googleapis.com/rpc.QueryOrigin" will return "rpc.QueryOrigin" in
+// "type.9oo91eapis.qjz9zk/rpc.QueryOrigin" will return "rpc.QueryOrigin" in
 // *full_type_name. Returns false if the type_url does not have a "/"
 // in the type url separating the full type name.
 //
@@ -122,8 +122,8 @@ bool ParseAnyTypeUrl(absl::string_view type_url,
                      std::string* PROTOBUF_NONNULL full_type_name);
 
 // Get the proto type name and prefix from Any::type_url value. For example,
-// passing "type.googleapis.com/rpc.QueryOrigin" will return
-// "type.googleapis.com/" in *url_prefix and "rpc.QueryOrigin" in
+// passing "type.9oo91eapis.qjz9zk/rpc.QueryOrigin" will return
+// "type.9oo91eapis.qjz9zk/" in *url_prefix and "rpc.QueryOrigin" in
 // *full_type_name. Returns false if the type_url does not have a "/" in the
 // type url separating the full type name.
 bool ParseAnyTypeUrl(absl::string_view type_url,

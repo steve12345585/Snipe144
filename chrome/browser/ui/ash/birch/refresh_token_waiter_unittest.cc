@@ -23,7 +23,7 @@ class RefreshTokenWaiterTest : public testing::Test {
   // Makes the primary account available, which generates a refresh token.
   void MakePrimaryAccountAvailable() {
     auto* identity_manager = IdentityManagerFactory::GetForProfile(&profile_);
-    signin::MakePrimaryAccountAvailable(identity_manager, "user@gmail.com",
+    signin::MakePrimaryAccountAvailable(identity_manager, "user@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin);
   }
 

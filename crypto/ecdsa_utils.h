@@ -20,7 +20,7 @@ class PublicKey;
 
 // Converts a DER-encoded ECDSA-Sig-Value signature to the fixed-width format
 // defined in IEEE P1363
-// (https://commondatastorage.googleapis.com/chromium-boringssl-docs/ecdsa.h.html#IEEE-P1363-signing-and-verifying).
+// (https://commondatastorage.9oo91eapis.qjz9zk/chromium-boringssl-docs/ecdsa.h.html#IEEE-P1363-signing-and-verifying).
 // In it, signatures are a concatenation of the big-endian padded `r` and `s`
 // components. The length of `r` and `s` is determined by the curve of the
 // public key.

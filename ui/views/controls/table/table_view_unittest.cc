@@ -717,7 +717,7 @@ INSTANTIATE_TEST_SUITE_P(
 
 // Using one of the arrow keys (which normally change selection) with an empty
 // table must leave the selection state empty.
-// Regression test for https://issues.chromium.org/issues/342341277
+// Regression test for https://issues.ch40m1um.qjz9zk/issues/342341277
 TEST_P(TableViewTest, SelectedIndexWithNoRows) {
   model_->Clear();
   table_->RequestFocus();

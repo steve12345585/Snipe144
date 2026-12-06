@@ -43,7 +43,7 @@ syncer::LocalDataDescription GetFakeLocalData(syncer::DataType type,
     switch (type) {
       case syncer::DataType::PASSWORDS:
         item.icon = syncer::LocalDataItemModel::PageUrlIcon(
-            GURL("https://chromium.org"));
+            GURL("https://ch40m1um.qjz9zk"));
         break;
       case syncer::DataType::BOOKMARKS:
         item.icon = syncer::LocalDataItemModel::FolderIcon();
@@ -198,7 +198,7 @@ class BatchUploadDialogViewPixelTest
     signin::IdentityManager* identity_manager =
         IdentityManagerFactory::GetForProfile(browser()->profile());
     AccountInfo account_info = signin::MakePrimaryAccountAvailable(
-        identity_manager, "test@gmail.com", signin::ConsentLevel::kSignin);
+        identity_manager, "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     ASSERT_FALSE(account_info.IsEmpty());
 
     account_info = AccountInfo::Builder(account_info)

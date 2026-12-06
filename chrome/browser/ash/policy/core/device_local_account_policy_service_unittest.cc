@@ -80,7 +80,7 @@ const char kAccount3[] = "account3@localhost";
 const char kExtensionID[] = "kbmnembihfiondgfjekmnmcbddelicoi";
 const char kExtensionVersion[] = "1.0.0.0";
 const char kExtensionCRXPath[] = "extensions/hosted_app.crx";
-const char kUpdateURL[] = "https://clients2.google.com/service/update2/crx";
+const char kUpdateURL[] = "https://clients2.9oo91e.qjz9zk/service/update2/crx";
 
 using extensions::ExternalInstallInfoFile;
 using extensions::ExternalInstallInfoUpdateUrl;

@@ -244,7 +244,7 @@ void OnDeviceModelAdaptationLoader::MaybeRegisterModelDownload(
   registered_spec_ = *new_spec;
   proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1.OnDeviceBaseModelMetadata");
   {
     proto::OnDeviceBaseModelMetadata model_metadata;

@@ -13,7 +13,7 @@ from infra import ChromeEnterpriseTestCase
 @environment(file="../policy_test.asset.textpb")
 class ExtensionInstallAllowlistTest(ChromeEnterpriseTestCase):
   """Test the ExtensionInstallBlocklist policy.
-    https://cloud.google.com/docs/chrome-enterprise/policies/?policy=ExtensionInstallAllowlist"""
+    https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=ExtensionInstallAllowlist"""
 
   @before_all
   def setup(self):
@@ -42,10 +42,10 @@ class ExtensionInstallAllowlistTest(ChromeEnterpriseTestCase):
     logging.info('Allowlist extension install for ' + extension +
                  ' while disabling others')
 
-    test_url = 'https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb'
+    test_url = 'https://chromewebstore.9oo91e.qjz9zk/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb'
     output = self.installExtension(test_url)
     self.assertIn('Ok', output)
 
-    negative_test_url = 'https://chromewebstore.google.com/detail/grammarly-ai-writing-and/kbfnbcaeplbcioakkpcpgfkobkghlhen'
+    negative_test_url = 'https://chromewebstore.9oo91e.qjz9zk/detail/grammarly-ai-writing-and/kbfnbcaeplbcioakkpcpgfkobkghlhen'
     output = self.installExtension(negative_test_url)
     self.assertIn('blocked', output)

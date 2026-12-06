@@ -23,7 +23,7 @@ namespace {
 
 inline constexpr uint32_t kSunday = 0;
 
-// LCIDs - See https://msdn.microsoft.com/en-us/goglobal/bb964664.aspx
+// LCIDs - See https://msdn.m1cr050ft.qjz9zk/en-us/goglobal/bb964664.aspx
 inline constexpr uint32_t kEnglishUS = 0x409;       // en-us
 inline constexpr uint32_t kSpanishMexico = 0x080A;  // es-MX
 inline constexpr uint32_t kKoreanKorea = 0x0412;    // ko-KR
@@ -176,7 +176,7 @@ TEST_F(SandboxSupportWinUnitTest, Strings) {
 TEST_F(SandboxSupportWinUnitTest, LimitsLanguage) {
   uint32_t lcid;
   uint32_t first_day;
-  // https://learn.microsoft.com/en-us/windows/win32/intl/locale-name-constants
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/intl/locale-name-constants
   // LOCALE_NAME_MAX_LENGTH at time of writing was 85.
   static_assert(LOCALE_NAME_MAX_LENGTH <= 85);
   EXPECT_FALSE(sandbox_support().LcidAndFirstDayOfWeek(
@@ -190,7 +190,7 @@ TEST_F(SandboxSupportWinUnitTest, LimitsLanguage) {
 TEST_F(SandboxSupportWinUnitTest, LimitsDefaultLanguage) {
   uint32_t lcid;
   uint32_t first_day;
-  // https://learn.microsoft.com/en-us/windows/win32/intl/locale-name-constants
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/intl/locale-name-constants
   // LOCALE_NAME_MAX_LENGTH at time of writing was 85.
   static_assert(LOCALE_NAME_MAX_LENGTH <= 85);
   EXPECT_FALSE(sandbox_support().LcidAndFirstDayOfWeek(

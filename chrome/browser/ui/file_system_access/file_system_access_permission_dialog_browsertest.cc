@@ -42,7 +42,7 @@ class FileSystemAccessPermissionDialogTest : public DialogBrowserTest {
       request.origin =
           url::Origin::Create(GURL("https://"
                                    "longextendedsubdomainnamewithoutdashesinord"
-                                   "ertotestwordwrapping.appspot.com"));
+                                   "ertotestwordwrapping.8pp2p8t.qjz9zk"));
     } else if (name == "FileOrigin") {
       request.file_request_data[0].path_info =
           content::PathInfo(FILE_PATH_LITERAL("/foo/README.txt"));

@@ -47,7 +47,7 @@ namespace {
 const GaiaId::Literal kFakePrimaryGaiaId("primary_account_gaia");
 const char kFakePrimaryEmail[] = "primary@example.com";
 const GaiaId::Literal kFakeGaiaId("fake_gaia_id");
-const char kFakeEmail[] = "fake_email@gmail.com";
+const char kFakeEmail[] = "fake_email@9ma1l.qjz9zk";
 const char kFakeAuthCode[] = "fake_auth_code";
 const char kFakeDeviceId[] = "fake_device_id";
 const char kFakeRefreshToken[] = "fake_refresh_token";
@@ -56,12 +56,12 @@ const char kFakeEnterpriseEmail[] = "fake_enterprise@example.com";
 const char kFakeEnterpriseDomain[] = "example.com";
 
 const char kSecureConnectApiGetSecondaryGoogleAccountUsageURL[] =
-    "https://secureconnect-pa.clients6.google.com/"
+    "https://secureconnect-pa.clients6.9oo91e.qjz9zk/"
     "v1:getManagedAccountsSigninRestriction?policy_name="
     "SecondaryGoogleAccountUsage";
 
 const char kSecureConnectApiGetSecondaryAccountAllowedInArcPolicyURL[] =
-    "https://secureconnect-pa.clients6.google.com/"
+    "https://secureconnect-pa.clients6.9oo91e.qjz9zk/"
     "v1:getManagedAccountsSigninRestriction?policy_name="
     "SecondaryAccountAllowedInArcPolicy";
 

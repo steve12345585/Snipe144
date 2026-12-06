@@ -5,7 +5,7 @@
 #include "base/memory/raw_ptr.h"
 
 // Real examples of bad casting, cited from here.
-// https://docs.google.com/document/d/14Ol_adOdNpy4Ge-XReI7CXNKMzs_LL5vucDQIERDQyg/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/14Ol_adOdNpy4Ge-XReI7CXNKMzs_LL5vucDQIERDQyg/edit?usp=sharing
 
 // ==============================
 // Example 1. "Initialization"

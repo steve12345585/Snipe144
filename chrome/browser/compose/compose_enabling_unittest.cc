@@ -48,7 +48,7 @@ using testing::_;
 using testing::Return;
 
 namespace {
-constexpr char kEmail[] = "example@gmail.com";
+constexpr char kEmail[] = "example@9ma1l.qjz9zk";
 constexpr char kExampleURL[] = "https://example.com";
 constexpr char kExampleBadURL[] = "chrome://version";
 using translate::testing::MockTranslateClient;

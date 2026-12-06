@@ -28,7 +28,7 @@
 namespace {
 
 constexpr auto kTestAccountId =
-    AccountId::Literal::FromUserEmailGaiaId("test@gmail.com",
+    AccountId::Literal::FromUserEmailGaiaId("test@9ma1l.qjz9zk",
                                             GaiaId::Literal("123456789"));
 
 std::string GetDTCDefaultKeyName(std::string username) {
@@ -53,7 +53,7 @@ class AshAttestationCleanupManagerTest : public testing::Test {
     // To make user removable, two (or more) users are needed.
     user_manager::TestHelper test_helper(user_manager_.Get());
     constexpr auto kOwnerAccountId = AccountId::Literal::FromUserEmailGaiaId(
-        "owner@gmail.com", GaiaId::Literal("987654321"));
+        "owner@9ma1l.qjz9zk", GaiaId::Literal("987654321"));
     ASSERT_TRUE(test_helper.AddRegularUser(kOwnerAccountId));
     ASSERT_TRUE(test_helper.AddRegularUser(kTestAccountId));
 

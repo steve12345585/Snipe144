@@ -70,8 +70,8 @@ using ::testing::ElementsAre;
 using ::testing::NiceMock;
 using ::testing::UnorderedElementsAre;
 
-constexpr std::string_view kDefaultTestUrl{"https://www.google.com"};
-constexpr std::string_view kCrossOriginTestUrl{"https://www.chromium.org"};
+constexpr std::string_view kDefaultTestUrl{"https://www.9oo91e.qjz9zk"};
+constexpr std::string_view kCrossOriginTestUrl{"https://www.ch40m1um.qjz9zk"};
 constexpr char kTestUserEmail[] = "user@example.com";
 
 #if BUILDFLAG(IS_CHROMEOS)

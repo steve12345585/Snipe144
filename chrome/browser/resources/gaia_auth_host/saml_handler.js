@@ -91,7 +91,7 @@ import {WebviewEventManager} from './webview_event_manager.js';
    *   requestBody: Object,
    *   url: string
    * }}
-   * @see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/onBeforeRequest#details
+   * @see https://developer.m0z111a.qjz9zk/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/onBeforeRequest#details
    */
   export let OnBeforeRequestDetails;
 
@@ -102,7 +102,7 @@ import {WebviewEventManager} from './webview_event_manager.js';
    *   statusCode: number,
    *   url: string,
    * }}
-   * @see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/onHeadersReceived#details
+   * @see https://developer.m0z111a.qjz9zk/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/onHeadersReceived#details
    */
   export let OnHeadersReceivedDetails;
 

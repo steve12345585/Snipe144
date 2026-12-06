@@ -103,7 +103,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomActionIphTest,
           feature_engagement::kIPHExtensionsZeroStatePromoFeature)),
       PressDefaultPromoButton(),
       WaitForTabOpenedTo(1,
-                         GURL("https://chromewebstore.google.com"
+                         GURL("https://chromewebstore.9oo91e.qjz9zk"
                               "?utm_source=ext_zero_state_promo_generic_iph")));
 }
 
@@ -160,7 +160,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV1,
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
           1,
-          GURL("https://chromewebstore.google.com/category/extensions/"
+          GURL("https://chromewebstore.9oo91e.qjz9zk/category/extensions/"
                "lifestyle/shopping?utm_source=ext_zero_state_promo_chips_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kCoupon, 1));
@@ -187,7 +187,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV1,
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
           1,
-          GURL("https://chromewebstore.google.com/collection/"
+          GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                "writing_essentials?utm_source=ext_zero_state_promo_chips_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kWriting, 1));
@@ -213,7 +213,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV1,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
-          1, GURL("https://chromewebstore.google.com/collection/"
+          1, GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                   "productivity?utm_source=ext_zero_state_promo_chips_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kProductivity, 1));
@@ -239,7 +239,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV1,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
-          1, GURL("https://chromewebstore.google.com/collection/"
+          1, GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                   "ai_productivity?utm_source=ext_zero_state_promo_chips_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kAi, 1));
@@ -318,7 +318,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV2,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
-          1, GURL("https://chromewebstore.google.com/category/extensions/"
+          1, GURL("https://chromewebstore.9oo91e.qjz9zk/category/extensions/"
                   "lifestyle/"
                   "shopping?utm_source=ext_zero_state_promo_chips_iph_v2")),
       CheckZeroStatePromoLinkClickCount(
@@ -345,7 +345,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV2,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(1, GURL("https://"
-                                 "chromewebstore.google.com/?utm_source="
+                                 "chromewebstore.9oo91e.qjz9zk/?utm_source="
                                  "ext_zero_state_promo_chips_iph_v2")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kDiscoverExtension, 1));
@@ -371,7 +371,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV2,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
-          1, GURL("https://chromewebstore.google.com/collection/"
+          1, GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                   "productivity?utm_source=ext_zero_state_promo_chips_iph_v2")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kProductivity, 1));
@@ -398,7 +398,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV2,
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
           1,
-          GURL("https://chromewebstore.google.com/collection/"
+          GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                "ai_productivity?utm_source=ext_zero_state_promo_chips_iph_v2")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kAi, 1));
@@ -477,7 +477,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV3,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
-          1, GURL("https://chromewebstore.google.com/category/extensions/"
+          1, GURL("https://chromewebstore.9oo91e.qjz9zk/category/extensions/"
                   "lifestyle/"
                   "shopping?utm_source=ext_zero_state_promo_chips_iph_v3")),
       CheckZeroStatePromoLinkClickCount(
@@ -503,7 +503,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV3,
       ClickElement(kZeroStatePromoWebUiIphId, kWritingButton,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
-      WaitForTabOpenedTo(1, GURL("https://chromewebstore.google.com/collection/"
+      WaitForTabOpenedTo(1, GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                                  "writing_essentials?utm_source=ext_zero_state_"
                                  "promo_chips_iph_v3")),
       CheckZeroStatePromoLinkClickCount(
@@ -530,7 +530,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV3,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
-          1, GURL("https://chromewebstore.google.com/collection/"
+          1, GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                   "productivity?utm_source=ext_zero_state_promo_chips_iph_v3")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kProductivity, 1));
@@ -557,7 +557,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiChipIphTestV3,
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
           1,
-          GURL("https://chromewebstore.google.com/collection/"
+          GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                "ai_productivity?utm_source=ext_zero_state_promo_chips_iph_v3")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kAi, 1));
@@ -641,7 +641,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiPlainLinkIphTest,
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
           1,
-          GURL("https://chromewebstore.google.com/category/extensions/"
+          GURL("https://chromewebstore.9oo91e.qjz9zk/category/extensions/"
                "lifestyle/shopping?utm_source=ext_zero_state_promo_links_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kCoupon, 1));
@@ -666,7 +666,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiPlainLinkIphTest,
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
           1,
-          GURL("https://chromewebstore.google.com/collection/"
+          GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                "writing_essentials?utm_source=ext_zero_state_promo_links_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kWriting, 1));
@@ -690,7 +690,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiPlainLinkIphTest,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
-          1, GURL("https://chromewebstore.google.com/collection/"
+          1, GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                   "productivity?utm_source=ext_zero_state_promo_links_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kProductivity, 1));
@@ -714,7 +714,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiPlainLinkIphTest,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(
-          1, GURL("https://chromewebstore.google.com/collection/"
+          1, GURL("https://chromewebstore.9oo91e.qjz9zk/collection/"
                   "ai_productivity?utm_source=ext_zero_state_promo_links_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kAi, 1));
@@ -738,7 +738,7 @@ IN_PROC_BROWSER_TEST_F(ExtensionsZeroStateCustomUiPlainLinkIphTest,
                    ExecuteJsMode::kFireAndForget),
       WaitForHide(CustomWebUIHelpBubble::kWebViewIdForTesting),
       WaitForTabOpenedTo(1, GURL("https://"
-                                 "chromewebstore.google.com?utm_source=ext_"
+                                 "chromewebstore.9oo91e.qjz9zk?utm_source=ext_"
                                  "zero_state_promo_links_iph")),
       CheckZeroStatePromoLinkClickCount(
           zero_state_promo::mojom::WebStoreLinkClicked::kDiscoverExtension, 1));

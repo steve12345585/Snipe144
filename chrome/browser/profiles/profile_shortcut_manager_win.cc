@@ -63,7 +63,7 @@ using content::BrowserThread;
 namespace {
 
 // Characters that are not allowed in Windows filenames. Taken from
-// http://msdn.microsoft.com/en-us/library/aa365247.aspx
+// http://msdn.m1cr050ft.qjz9zk/en-us/library/aa365247.aspx
 const char16_t kReservedCharacters[] =
     u"<>:\"/"
     u"\\|?*"

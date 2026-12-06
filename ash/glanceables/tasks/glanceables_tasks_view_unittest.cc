@@ -173,7 +173,7 @@ class GlanceablesTasksViewTest : public AshTestBase {
   }
 
  private:
-  AccountId account_id_ = AccountId::FromUserEmail("test_user@gmail.com");
+  AccountId account_id_ = AccountId::FromUserEmail("test_user@9ma1l.qjz9zk");
   std::unique_ptr<api::FakeTasksClient> fake_glanceables_tasks_client_;
   raw_ptr<GlanceablesTasksView, DanglingUntriaged> view_;
   std::unique_ptr<views::Widget> widget_;
@@ -729,7 +729,7 @@ TEST_F(GlanceablesTasksViewTest, ShowTasksWebUIFromHeaderView) {
   const auto* const header_icon_button = GetHeaderIconView();
   GestureTapOn(header_icon_button);
   EXPECT_EQ(new_window_delegate()->GetLastOpenedUrl(),
-            "https://tasks.google.com/");
+            "https://tasks.9oo91e.qjz9zk/");
   EXPECT_EQ(1, user_actions.GetActionCount(
                    "Glanceables_Tasks_LaunchTasksApp_HeaderButton"));
   EXPECT_EQ(0, user_actions.GetActionCount(
@@ -757,7 +757,7 @@ TEST_F(GlanceablesTasksViewTest, ShowTasksWebUIFromEditInBrowserView) {
   // Verify that tapping on the button will record the action.
   GestureTapOn(edit_in_browser_button);
   EXPECT_EQ(new_window_delegate()->GetLastOpenedUrl(),
-            "https://tasks.google.com/task/TaskListItem1");
+            "https://tasks.9oo91e.qjz9zk/task/TaskListItem1");
   EXPECT_EQ(1, user_actions.GetActionCount(
                    "Glanceables_Tasks_LaunchTasksApp_EditInGoogleTasksButton"));
   histogram_tester.ExpectTotalCount(

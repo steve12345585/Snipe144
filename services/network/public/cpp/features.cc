@@ -297,7 +297,7 @@ BASE_FEATURE(kReduceTransferSizeUpdatedIPC, base::FEATURE_ENABLED_BY_DEFAULT);
 
 // Enables content decoding in the renderer process.
 // See https://crbug.com/391950057 and this doc for more details.
-// https://docs.google.com/document/d/1LwgPlrtQtUhGz_ilTsRun-7o4TuHo9jbXll6FRq-dKk/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1LwgPlrtQtUhGz_ilTsRun-7o4TuHo9jbXll6FRq-dKk/edit?usp=sharing
 BASE_FEATURE(kRendererSideContentDecoding, base::FEATURE_DISABLED_BY_DEFAULT);
 // When non-zero, a Mojo data pipe of this size will be used between the
 // decoding thread and the data receiving thread.

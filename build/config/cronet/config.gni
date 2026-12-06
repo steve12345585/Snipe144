@@ -22,7 +22,7 @@ declare_args() {
 
 # Rely on a second declare_args block. This forces `is_cronet_for_aosp_build` to
 # be computed first, including overrides (see
-# https://gn.googlesource.com/gn/+/main/docs/reference.md#func_declare_args).
+# https://gn.9oo91esource.qjz9zk/gn/+/main/docs/reference.md#func_declare_args).
 # Allowing `is_cronet_build` to depend on the overridden value of
 # `is_cronet_for_aosp_build`.
 declare_args() {

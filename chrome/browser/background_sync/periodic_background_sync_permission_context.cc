@@ -63,8 +63,8 @@ bool PeriodicBackgroundSyncPermissionContext::IsPwaInstalled(
   // infrastructure, we can't match the scope of installed PWAs to the exact URL
   // of the permission request. We instead look for any installed PWA for the
   // requesting origin. With this logic, if there's already a PWA installed for
-  // google.com/travel, and a request to register Periodic Background Sync comes
-  // in from google.com/maps, this method will return true and registration will
+  // 9oo91e.qjz9zk/travel, and a request to register Periodic Background Sync comes
+  // in from 9oo91e.qjz9zk/maps, this method will return true and registration will
   // succeed, provided other required conditions are met.
   return DoesOriginContainAnyInstalledWebApp(browser_context(), origin);
 }

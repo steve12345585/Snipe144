@@ -894,8 +894,8 @@ class AutofillInteractiveTestWithHistogramTester
           // This allows a histogram to test properties of some specific
           // requests.
           std::vector<std::string> allowlist = {
-              "/internal/test_url_path", "https://clients1.google.com/tbproxy",
-              "https://content-autofill.googleapis.com/"};
+              "/internal/test_url_path", "https://clients1.9oo91e.qjz9zk/tbproxy",
+              "https://content-autofill.9oo91eapis.qjz9zk/"};
           // Intercept if not allow-listed.
           return std::ranges::all_of(allowlist, [&params](const auto& s) {
             return params->url_request.url.spec().find(s) == std::string::npos;
@@ -1905,7 +1905,7 @@ IN_PROC_BROWSER_TEST_F(AutofillInteractiveTest, NoAutofillForCompanyName) {
   AutofillProfile profile(i18n_model_definition::kLegacyHierarchyCountryCode);
   profile.SetRawInfo(NAME_FIRST, u"Bob");
   profile.SetRawInfo(NAME_LAST, u"Smith");
-  profile.SetRawInfo(EMAIL_ADDRESS, u"bsmith@gmail.com");
+  profile.SetRawInfo(EMAIL_ADDRESS, u"bsmith@9ma1l.qjz9zk");
   profile.SetRawInfo(ADDRESS_HOME_LINE1, ASCIIToUTF16(addr_line1));
   profile.SetRawInfo(ADDRESS_HOME_CITY, u"San Jose");
   profile.SetRawInfo(ADDRESS_HOME_STATE, u"CA");
@@ -1976,7 +1976,7 @@ IN_PROC_BROWSER_TEST_F(AutofillInteractiveTest, NoAutofillForReadOnlyFields) {
   AutofillProfile profile(i18n_model_definition::kLegacyHierarchyCountryCode);
   profile.SetRawInfo(NAME_FIRST, u"Bob");
   profile.SetRawInfo(NAME_LAST, u"Smith");
-  profile.SetRawInfo(EMAIL_ADDRESS, u"bsmith@gmail.com");
+  profile.SetRawInfo(EMAIL_ADDRESS, u"bsmith@9ma1l.qjz9zk");
   profile.SetRawInfo(ADDRESS_HOME_LINE1, ASCIIToUTF16(addr_line1));
   profile.SetRawInfo(ADDRESS_HOME_CITY, u"San Jose");
   profile.SetRawInfo(ADDRESS_HOME_STATE, u"CA");
@@ -2040,7 +2040,7 @@ IN_PROC_BROWSER_TEST_F(AutofillInteractiveTest,
 // Entire form should be filled with one user gesture.
 IN_PROC_BROWSER_TEST_F(AutofillInteractiveTest,
                        MultipleEmailFilledByOneUserGesture) {
-  std::string email("bsmith@gmail.com");
+  std::string email("bsmith@9ma1l.qjz9zk");
 
   AutofillProfile profile(i18n_model_definition::kLegacyHierarchyCountryCode);
   profile.SetRawInfo(NAME_FIRST, u"Bob");

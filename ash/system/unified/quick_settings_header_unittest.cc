@@ -128,7 +128,7 @@ TEST_F(QuickSettingsHeaderTest, ShowChannelViewBeforeLoginOnNonStable) {
 
 TEST_F(QuickSettingsHeaderTest, ShowsChannelViewAfterLogin) {
   test_shell_delegate_->set_channel(version_info::Channel::BETA);
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
 
   CreateQuickSettingsHeader();
 
@@ -141,7 +141,7 @@ TEST_F(QuickSettingsHeaderTest, ShowsChannelViewAfterLogin) {
 
 TEST_F(QuickSettingsHeaderTest, EolNoticeVisible) {
   Shell::Get()->system_tray_model()->SetShowEolNotice(true);
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
 
   CreateQuickSettingsHeader();
   // Header is shown.
@@ -173,7 +173,7 @@ TEST_F(QuickSettingsHeaderTest, EolNoticeNotVisibleBeforeLogin) {
 
 TEST_F(QuickSettingsHeaderTest, ChannelIndicatorNotShownWithEolNotice) {
   test_shell_delegate_->set_channel(version_info::Channel::BETA);
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
 
   Shell::Get()->system_tray_model()->SetShowEolNotice(true);
 
@@ -191,7 +191,7 @@ TEST_F(QuickSettingsHeaderTest, ChannelIndicatorNotShownWithEolNotice) {
 
 TEST_F(QuickSettingsHeaderTest, ExtendedUpdatesNoticeVisible) {
   Shell::Get()->system_tray_model()->SetShowExtendedUpdatesNotice(true);
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
 
   base::HistogramTester histogram_tester;
   CreateQuickSettingsHeader();
@@ -233,7 +233,7 @@ TEST_F(QuickSettingsHeaderTest, ExtendedUpdatesNoticeNotVisibleBeforeLogin) {
 TEST_F(QuickSettingsHeaderTest,
        ChannelIndicatorNotShownWithExtendedUpdatesNotice) {
   test_shell_delegate_->set_channel(version_info::Channel::BETA);
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
 
   Shell::Get()->system_tray_model()->SetShowExtendedUpdatesNotice(true);
 
@@ -255,7 +255,7 @@ TEST_F(QuickSettingsHeaderTest,
 }
 
 TEST_F(QuickSettingsHeaderTest, ExtendedUpdatesNoticeNotShownWithEolNotice) {
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
 
   Shell::Get()->system_tray_model()->SetShowEolNotice(true);
   Shell::Get()->system_tray_model()->SetShowExtendedUpdatesNotice(true);
@@ -311,7 +311,7 @@ TEST_F(QuickSettingsHeaderTest, BothChannelAndEnterpriseVisible) {
   test_shell_delegate_->set_channel(version_info::Channel::BETA);
   GetEnterpriseDomainModel()->SetDeviceEnterpriseInfo(DeviceEnterpriseInfo{
       "example.com", ManagementDeviceMode::kChromeEnterprise});
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
 
   CreateQuickSettingsHeader();
 
@@ -328,7 +328,7 @@ TEST_F(QuickSettingsHeaderTest, BothEolNoticeAndEnterpriseVisible) {
   GetEnterpriseDomainModel()->SetDeviceEnterpriseInfo(DeviceEnterpriseInfo{
       "example.com", ManagementDeviceMode::kChromeEnterprise});
   Shell::Get()->system_tray_model()->SetShowEolNotice(true);
-  SimulateUserLogin({"user@gmail.com"});
+  SimulateUserLogin({"user@9ma1l.qjz9zk"});
 
   CreateQuickSettingsHeader();
 

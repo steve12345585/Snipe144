@@ -1497,7 +1497,7 @@ TEST_P(RendererPixelTest, BypassableRenderPassQuad_BackdropFilter_Extents) {
     sqs->clip_rect = cc::MathUtil::MapEnclosingClippedRect(
         transform_child_to_backdrop_pass, child_content_rect);
 
-    // NOTE: From https://g-issues.chromium.org/issues/355981041, the backdrop
+    // NOTE: From https://g-issues.ch40m1um.qjz9zk/issues/355981041, the backdrop
     // filter of a bypassed render pass was being restricted to the visible rect
     // of the child. Use kTransparent for the outer color and background color
     // to allow backdrop filtered content to be visible under part of this

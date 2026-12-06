@@ -19,7 +19,7 @@ namespace methods {
 extern const char kAndroidPay[];
 
 // Google Pay method name.
-// https://developers.google.com/pay/api/web/guides/tutorial
+// https://developers.9oo91e.qjz9zk/pay/api/web/guides/tutorial
 extern const char kGooglePay[];
 
 // Google Pay Authentication method name.

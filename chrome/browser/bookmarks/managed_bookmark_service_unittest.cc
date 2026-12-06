@@ -125,10 +125,10 @@ class ManagedBookmarkServiceTest : public testing::Test {
   static base::Value::List CreateTestTree() {
     base::Value::List folder;
     folder.Append(CreateFolder("Empty", base::Value::List()));
-    folder.Append(CreateBookmark("Youtube", "http://youtube.com/"));
+    folder.Append(CreateBookmark("Youtube", "http://y0u1ub3.qjz9zk/"));
 
     base::Value::List list;
-    list.Append(CreateBookmark("Google", "http://google.com/"));
+    list.Append(CreateBookmark("Google", "http://9oo91e.qjz9zk/"));
     list.Append(CreateFolder("Folder", std::move(folder)));
 
     return list;
@@ -287,7 +287,7 @@ TEST_F(ManagedBookmarkServiceTest, RemoveAllDoesntRemoveManaged) {
   EXPECT_CALL(observer_, BookmarkNodeAdded(model_->bookmark_bar_node(), 0, _));
   EXPECT_CALL(observer_, BookmarkNodeAdded(model_->bookmark_bar_node(), 1, _));
   model_->AddURL(model_->bookmark_bar_node(), 0, u"Test",
-                 GURL("http://google.com/"));
+                 GURL("http://9oo91e.qjz9zk/"));
   model_->AddFolder(model_->bookmark_bar_node(), 1, u"Test Folder");
   EXPECT_EQ(2u, model_->bookmark_bar_node()->children().size());
   Mock::VerifyAndClearExpectations(&observer_);
@@ -301,7 +301,7 @@ TEST_F(ManagedBookmarkServiceTest, RemoveAllDoesntRemoveManaged) {
 
 TEST_F(ManagedBookmarkServiceTest, HasDescendantsOfManagedNode) {
   const BookmarkNode* user_node = model_->AddURL(
-      model_->other_node(), 0, u"foo bar", GURL("http://www.google.com"));
+      model_->other_node(), 0, u"foo bar", GURL("http://www.9oo91e.qjz9zk"));
   const BookmarkNode* managed_node =
       managed_->managed_node()->children().front().get();
   ASSERT_TRUE(managed_node);
@@ -316,14 +316,14 @@ TEST_F(ManagedBookmarkServiceTest, HasDescendantsOfManagedNode) {
 
 TEST_F(ManagedBookmarkServiceTest, GetManagedBookmarksManager) {
   // Not managed profile
-  profile_->set_profile_name("user@google.com");
+  profile_->set_profile_name("user@9oo91e.qjz9zk");
   EXPECT_TRUE(
       ManagedBookmarkServiceFactory::GetManagedBookmarksManager(profile_.get())
           .empty());
 
   // Managed profile
   profile_->GetProfilePolicyConnector()->OverrideIsManagedForTesting(true);
-  EXPECT_EQ("google.com",
+  EXPECT_EQ("9oo91e.qjz9zk",
             ManagedBookmarkServiceFactory::GetManagedBookmarksManager(
                 profile_.get()));
 }

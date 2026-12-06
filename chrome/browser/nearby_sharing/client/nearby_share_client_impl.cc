@@ -31,7 +31,7 @@ namespace {
 // -------------------- Nearby Share Service v1 Endpoints --------------------
 
 const char kDefaultNearbyShareV1HTTPHost[] =
-    "https://nearbysharing-pa.googleapis.com";
+    "https://nearbysharing-pa.9oo91eapis.qjz9zk";
 
 const char kNearbyShareV1Path[] = "v1/";
 

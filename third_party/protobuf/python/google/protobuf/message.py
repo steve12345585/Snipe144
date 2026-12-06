@@ -3,7 +3,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 # TODO: We should just make these methods all "pure-virtual" and move
 # all implementation out, into reflection.py for now.
@@ -11,7 +11,7 @@
 
 """Contains an abstract base class for protocol messages."""
 
-__author__ = 'robinson@google.com (Will Robinson)'
+__author__ = 'robinson@9oo91e.qjz9zk (Will Robinson)'
 
 _INCONSISTENT_MESSAGE_ATTRIBUTES = ('Extensions',)
 

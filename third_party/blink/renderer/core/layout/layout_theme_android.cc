@@ -54,9 +54,9 @@ Color LayoutThemeAndroid::PlatformActiveSelectionForegroundColor(
 Color LayoutThemeAndroid::PlatformGrammarMarkerUnderlineColor() const {
   // Using the same color as Android default "holo blue light"
   // See TextAppearance.GrammarErrorSuggestion:
-  // https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/styles.xml
+  // https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/styles.xml
   // See holo_blue_light:
-  // https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/colors_holo.xml
+  // https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/colors_holo.xml
   return base::FeatureList::IsEnabled(
              blink::features::kAndroidSpellcheckNativeUi)
              ? Color::FromRGBA(0x33, 0xB5, 0xE5, 0xFF)
@@ -66,9 +66,9 @@ Color LayoutThemeAndroid::PlatformGrammarMarkerUnderlineColor() const {
 Color LayoutThemeAndroid::PlatformSpellingMarkerUnderlineColor() const {
   // Using the same color as Android default "holo red light"
   // See TextAppearance.MisspellingErrorSuggestion:
-  // https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/styles.xml
+  // https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/styles.xml
   // See holo_red_light:
-  // https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/colors_holo.xml
+  // https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:frameworks/base/core/res/res/values/colors_holo.xml
   return base::FeatureList::IsEnabled(
              blink::features::kAndroidSpellcheckNativeUi)
              ? Color::FromRGBA(0xFF, 0x44, 0x44, 0xFF)

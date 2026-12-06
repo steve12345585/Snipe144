@@ -42,7 +42,7 @@ class OnDeviceTailModelServiceTest : public ::testing::Test {
 
     optimization_guide::proto::Any any_metadata;
     any_metadata.set_type_url(
-        "type.googleapis.com/com.foo.OnDeviceTailSuggestModelMetadata");
+        "type.9oo91eapis.qjz9zk/com.foo.OnDeviceTailSuggestModelMetadata");
 
     base::FilePath test_data_dir;
     base::PathService::Get(base::DIR_SRC_TEST_DATA_ROOT, &test_data_dir);

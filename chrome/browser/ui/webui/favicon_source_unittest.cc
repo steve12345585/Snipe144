@@ -189,7 +189,7 @@ TEST_F(FaviconSourceTestWithLegacyFormat,
       .Times(0);
 
   source().StartDataRequest(
-      GURL(base::StrCat({kDummyPrefix, "size/16@1x/https://www.google.com"})),
+      GURL(base::StrCat({kDummyPrefix, "size/16@1x/https://www.9oo91e.qjz9zk"})),
       test_web_contents_getter(), base::DoNothing());
 }
 
@@ -203,7 +203,7 @@ TEST_F(FaviconSourceTestWithLegacyFormat, ShouldNotQueryIfDesiredSizeTooLarge) {
   // 1000x scale factor runs into the max cap.
   source().StartDataRequest(
       GURL(
-          base::StrCat({kDummyPrefix, "size/16@1000x/https://www.google.com"})),
+          base::StrCat({kDummyPrefix, "size/16@1000x/https://www.9oo91e.qjz9zk"})),
       test_web_contents_getter(), base::DoNothing());
 }
 
@@ -216,7 +216,7 @@ TEST_F(FaviconSourceTestWithLegacyFormat, ShouldNotQueryIfInvalidScaleFactor) {
 
   // A negative scale factor cannot be parsed.
   source().StartDataRequest(
-      GURL(base::StrCat({kDummyPrefix, "size/16@-2x/https://www.google.com"})),
+      GURL(base::StrCat({kDummyPrefix, "size/16@-2x/https://www.9oo91e.qjz9zk"})),
       test_web_contents_getter(), base::DoNothing());
 }
 
@@ -237,7 +237,7 @@ TEST_P(FaviconSourceTestWithFavicon2Format,
        ShouldNotRecordFaviconResourceHistogram) {
   base::HistogramTester tester;
   source().StartDataRequest(
-      GURL(base::StrCat({kDummyPrefix, "size/16@1x/https://www.google.com"})),
+      GURL(base::StrCat({kDummyPrefix, "size/16@1x/https://www.9oo91e.qjz9zk"})),
       test_web_contents_getter(), base::DoNothing());
   std::unique_ptr<base::HistogramSamples> samples(
       tester.GetHistogramSamplesSinceCreation(
@@ -266,7 +266,7 @@ TEST_P(FaviconSourceTestWithFavicon2Format, LightOverride) {
   EXPECT_CALL(source(), LoadIconBytes(_, IDR_DEFAULT_FAVICON));
   source().StartDataRequest(
       GURL(base::StrCat({kDummyPrefix,
-                         "?pageUrl=https%3A%2F%2Fwww.google.com"
+                         "?pageUrl=https%3A%2F%2Fwww.9oo91e.qjz9zk"
                          "&forceLightMode"})),
       test_web_contents_getter(), base::DoNothing());
 }
@@ -276,7 +276,7 @@ TEST_P(FaviconSourceTestWithFavicon2Format, ForceEmptyDefaultFaviconIsTrue) {
   EXPECT_CALL(source(), LoadIconBytes(_, _)).Times(0);
   source().StartDataRequest(
       GURL(base::StrCat({kDummyPrefix,
-                         "?pageUrl=https%3A%2F%2Fwww.google.com&"
+                         "?pageUrl=https%3A%2F%2Fwww.9oo91e.qjz9zk&"
                          "forceEmptyDefaultFavicon=1"})),
       test_web_contents_getter(),
       base::BindLambdaForTesting(
@@ -291,7 +291,7 @@ TEST_P(FaviconSourceTestWithFavicon2Format, ForceEmptyDefaultFaviconIsFalse) {
   EXPECT_CALL(source(), LoadIconBytes(_, IDR_DEFAULT_FAVICON));
   source().StartDataRequest(
       GURL(base::StrCat({kDummyPrefix,
-                         "?pageUrl=https%3A%2F%2Fwww.google.com&"
+                         "?pageUrl=https%3A%2F%2Fwww.9oo91e.qjz9zk&"
                          "forceEmptyDefaultFavicon=0"})),
       test_web_contents_getter(), base::DoNothing());
 }
@@ -300,7 +300,7 @@ TEST_P(FaviconSourceTestWithFavicon2Format, ForceEmptyDefaultFaviconIsOmitted) {
   EXPECT_CALL(source(), LoadIconBytes(_, IDR_DEFAULT_FAVICON));
   source().StartDataRequest(
       GURL(base::StrCat(
-          {kDummyPrefix, "?pageUrl=https%3A%2F%2Fwww.google.com"})),
+          {kDummyPrefix, "?pageUrl=https%3A%2F%2Fwww.9oo91e.qjz9zk"})),
       test_web_contents_getter(), base::DoNothing());
 }
 
@@ -345,7 +345,7 @@ TEST_P(
       ->SetLastCommittedURL(GURL(chrome::kChromeUIHistoryURL));
 
   EXPECT_CALL(mock_history_ui_favicon_request_handler(),
-              GetRawFaviconForPageURL(GURL("https://www.google.com"), _, _, _))
+              GetRawFaviconForPageURL(GURL("https://www.9oo91e.qjz9zk"), _, _, _))
       .Times(1);
 
   source().StartDataRequest(
@@ -363,7 +363,7 @@ TEST_P(
       ->SetLastCommittedURL(GURL(chrome::kChromeUIUntrustedDataSharingURL));
 
   EXPECT_CALL(mock_history_ui_favicon_request_handler(),
-              GetRawFaviconForPageURL(GURL("https://www.google.com"), _, _, _))
+              GetRawFaviconForPageURL(GURL("https://www.9oo91e.qjz9zk"), _, _, _))
       .Times(1);
 
   source().StartDataRequest(
@@ -386,7 +386,7 @@ TEST_P(FaviconSourceTestWithFavicon2Format,
   source().StartDataRequest(
       GURL(base::StrCat(
           {kDummyPrefix,
-           "?size=16&scaleFactor=1000x&pageUrl=https%3A%2F%2Fwww.google.com"})),
+           "?size=16&scaleFactor=1000x&pageUrl=https%3A%2F%2Fwww.9oo91e.qjz9zk"})),
       test_web_contents_getter(), base::DoNothing());
 }
 
@@ -402,7 +402,7 @@ TEST_P(FaviconSourceTestWithFavicon2Format,
   source().StartDataRequest(
       GURL(base::StrCat(
           {kDummyPrefix,
-           "?size=16&scaleFactor=-2x&pageUrl=https%3A%2F%2Fwww.google.com"})),
+           "?size=16&scaleFactor=-2x&pageUrl=https%3A%2F%2Fwww.9oo91e.qjz9zk"})),
       test_web_contents_getter(), base::DoNothing());
 }
 

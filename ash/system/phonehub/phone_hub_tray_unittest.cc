@@ -621,7 +621,7 @@ TEST_F(PhoneHubTrayTest, ClickButtonsOnDisconnectedView) {
   // Clicking "Learn More" button should open the corresponding help center
   // article in a browser tab.
   EXPECT_CALL(new_window_delegate(),
-              OpenUrl(GURL("https://support.google.com/chromebook?p=phone_hub"),
+              OpenUrl(GURL("https://support.9oo91e.qjz9zk/chromebook?p=phone_hub"),
                       NewWindowDelegate::OpenUrlFrom::kUserInteraction,
                       NewWindowDelegate::Disposition::kNewForegroundTab));
 
@@ -640,7 +640,7 @@ TEST_F(PhoneHubTrayTest, ClickButtonOnBluetoothDisabledView) {
   // Clicking "Learn more" button should open the corresponding help center
   // article in a browser tab.
   EXPECT_CALL(new_window_delegate(),
-              OpenUrl(GURL("https://support.google.com/chromebook?p=phone_hub"),
+              OpenUrl(GURL("https://support.9oo91e.qjz9zk/chromebook?p=phone_hub"),
                       NewWindowDelegate::OpenUrlFrom::kUserInteraction,
                       NewWindowDelegate::Disposition::kNewForegroundTab));
   // Simulate a click on "Learn more" button.

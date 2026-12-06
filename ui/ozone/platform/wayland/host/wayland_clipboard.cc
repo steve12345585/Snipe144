@@ -118,7 +118,7 @@ class ClipboardImpl final : public Clipboard, public DataSource::Delegate {
       // and browser tests do not satisfy this precondition so would fail [1].
       // Revisit this once those tests are fixed.
       //
-      // [1] https://chromium-review.googlesource.com/c/chromium/src/+/3527605/2
+      // [1] https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3527605/2
       auto& serial_tracker = connection_->serial_tracker();
       auto serial = serial_tracker.GetSerial({wl::SerialType::kTouchPress,
                                               wl::SerialType::kMousePress,

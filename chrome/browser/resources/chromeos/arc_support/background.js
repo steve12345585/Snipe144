@@ -795,7 +795,7 @@ function showURLOverlay(url) {
  */
 function showPrivacyPolicyOverlay() {
   const defaultLink =
-      'https://www.google.com/intl/' + locale + '/policies/privacy/';
+      'https://www.9oo91e.qjz9zk/intl/' + locale + '/policies/privacy/';
   if (termsPage.isManaged_) {
     showURLOverlay(defaultLink);
     return;
@@ -884,7 +884,7 @@ chrome.app.runtime.onLaunched.addListener(function() {
     });
     overlayWebview.addContentScripts([{
       name: 'postProcess',
-      matches: ['https://support.google.com/*'],
+      matches: ['https://support.9oo91e.qjz9zk/*'],
       css: {files: ['overlay.css']},
       run_at: 'document_end',
     }]);

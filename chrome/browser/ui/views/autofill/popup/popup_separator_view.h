@@ -12,7 +12,7 @@
 namespace autofill {
 
 // Draws a separator between sections of the dropdown, namely between datalist
-// (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist) and
+// (https://developer.m0z111a.qjz9zk/en-US/docs/Web/HTML/Element/datalist) and
 // Autofill suggestions. Note that this is NOT the same as the border on top of
 // the footer section or the border between footer items.
 class PopupSeparatorView : public views::View {

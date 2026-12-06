@@ -32,7 +32,7 @@ namespace device_sync {
 
 namespace {
 
-const char kTestUserEmail[] = "test@gmail.com";
+const char kTestUserEmail[] = "test@9ma1l.qjz9zk";
 const char kTestUserPrivateKey[] = "testUserPrivateKey";
 const char kTestRemoteDeviceInstanceIdPrefix[] = "instanceId-";
 const char kTestRemoteDeviceNamePrefix[] = "name-";

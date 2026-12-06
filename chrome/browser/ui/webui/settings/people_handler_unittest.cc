@@ -93,7 +93,7 @@ using ::testing::Mock;
 using ::testing::Return;
 using ::testing::Values;
 
-constexpr char kTestUser[] = "chrome_p13n_test@gmail.com";
+constexpr char kTestUser[] = "chrome_p13n_test@9ma1l.qjz9zk";
 constexpr char kTestCallbackId[] = "test-callback-id";
 
 #if BUILDFLAG(ENABLE_DICE_SUPPORT)
@@ -1228,9 +1228,9 @@ TEST(PeopleHandlerDiceTest, StoredAccountsList) {
   identity_test_env->SetTestURLLoaderFactory(&url_loader_factory);
 
   auto account_1 = identity_test_env->MakeAccountAvailable(
-      "a@gmail.com", {.set_cookie = true});
+      "a@9ma1l.qjz9zk", {.set_cookie = true});
   auto account_2 = identity_test_env->MakeAccountAvailable(
-      "b@gmail.com", {.set_cookie = true});
+      "b@9ma1l.qjz9zk", {.set_cookie = true});
   identity_test_env->SetPrimaryAccount(account_1.email,
                                        signin::ConsentLevel::kSignin);
 
@@ -1240,8 +1240,8 @@ TEST(PeopleHandlerDiceTest, StoredAccountsList) {
   ASSERT_EQ(2u, accounts.size());
   ASSERT_TRUE(accounts[0].GetDict().FindString("email"));
   ASSERT_TRUE(accounts[1].GetDict().FindString("email"));
-  EXPECT_EQ("a@gmail.com", *accounts[0].GetDict().FindString("email"));
-  EXPECT_EQ("b@gmail.com", *accounts[1].GetDict().FindString("email"));
+  EXPECT_EQ("a@9ma1l.qjz9zk", *accounts[0].GetDict().FindString("email"));
+  EXPECT_EQ("b@9ma1l.qjz9zk", *accounts[1].GetDict().FindString("email"));
 }
 #endif  // BUILDFLAG(ENABLE_DICE_SUPPORT)
 
@@ -1260,14 +1260,14 @@ TEST(PeopleHandlerGuestModeTest, GetStoredAccountsList) {
 
 TEST_F(PeopleHandlerTest, GetStoredAccountsList) {
   // Chrome OS sets an unconsented primary account on login.
-  identity_test_env()->MakePrimaryAccountAvailable("user@gmail.com",
+  identity_test_env()->MakePrimaryAccountAvailable("user@9ma1l.qjz9zk",
                                                    ConsentLevel::kSignin);
   ASSERT_FALSE(identity_manager()->HasPrimaryAccount(ConsentLevel::kSync));
 
   CreatePeopleHandler();
   base::Value::List accounts = handler_->GetStoredAccountsList();
   ASSERT_EQ(1u, accounts.size());
-  EXPECT_EQ("user@gmail.com", *accounts[0].GetDict().FindString("email"));
+  EXPECT_EQ("user@9ma1l.qjz9zk", *accounts[0].GetDict().FindString("email"));
 }
 
 TEST_F(PeopleHandlerTest, SyncCookiesDisabled) {
@@ -1298,7 +1298,7 @@ TEST_F(PeopleHandlerTest, ChromeSigninUserChoice) {
   ExpectChromeSigninUserChoiceInfoFromWebUiResponse(
       false, ChromeSigninUserChoice::kNoChoice, "");
 
-  std::string email("user@gmail.com");
+  std::string email("user@9ma1l.qjz9zk");
   identity_test_env()->MakePrimaryAccountAvailable(email,
                                                    ConsentLevel::kSignin);
 
@@ -1323,7 +1323,7 @@ TEST_F(PeopleHandlerTest, ChromeSigninUserChoice) {
 
 TEST_F(PeopleHandlerTest,
        ChromeSigninUserAvailableOnExplicitChromeSigninSignout) {
-  const std::string email("user@gmail.com");
+  const std::string email("user@9ma1l.qjz9zk");
   identity_test_env()->MakePrimaryAccountAvailable(email,
                                                    ConsentLevel::kSignin);
   SetExplicitSignin(true);
@@ -1346,7 +1346,7 @@ TEST_F(PeopleHandlerTest,
 }
 
 TEST_F(PeopleHandlerTest, ChromeSigninUserAvailableOnDiceSignin) {
-  const std::string email("user@gmail.com");
+  const std::string email("user@9ma1l.qjz9zk");
   identity_test_env()->MakePrimaryAccountAvailable(email,
                                                    ConsentLevel::kSignin);
   // Simulates Dice signin.
@@ -1360,7 +1360,7 @@ TEST_F(PeopleHandlerTest, ChromeSigninUserAvailableOnDiceSignin) {
 }
 
 TEST_F(PeopleHandlerTest, ChromeSigninUserInfoUpdateOnPrefValueChange) {
-  const std::string email("user@gmail.com");
+  const std::string email("user@9ma1l.qjz9zk");
   AccountInfo account_info = identity_test_env()->MakePrimaryAccountAvailable(
       email, ConsentLevel::kSignin);
   SetExplicitSignin(true);
@@ -1385,7 +1385,7 @@ TEST_F(PeopleHandlerTest, ChromeSigninUserInfoUpdateOnSignin) {
 
   ASSERT_FALSE(HasChromeSigninUserChoiceInfoChangeEvent());
 
-  const std::string email("user@gmail.com");
+  const std::string email("user@9ma1l.qjz9zk");
   // Explicit browser signin.
   identity_test_env()->MakePrimaryAccountAvailable(email,
                                                    ConsentLevel::kSignin);
@@ -1400,7 +1400,7 @@ TEST_F(PeopleHandlerTest, ChromeSigninUserInfoUpdateOnSync) {
 
   ASSERT_FALSE(HasChromeSigninUserChoiceInfoChangeEvent());
 
-  const std::string email("user@gmail.com");
+  const std::string email("user@9ma1l.qjz9zk");
   // Sync is a form of explicit browser signin.
   identity_test_env()->MakePrimaryAccountAvailable(email, ConsentLevel::kSync);
 
@@ -1455,7 +1455,7 @@ TEST(PeopleHandlerWebOnlySigninTest, ChromeSigninUserAvailableOnWebSignin) {
     EXPECT_FALSE(should_show_settings.value());
   }
 
-  const std::string email("user@gmail.com");
+  const std::string email("user@9ma1l.qjz9zk");
   // Signs in to the web only.
   identity_test_env->MakeAccountAvailable(email, {.set_cookie = true});
   ASSERT_FALSE(identity_test_env->identity_manager()->HasPrimaryAccount(
@@ -1581,13 +1581,13 @@ TEST_F(PeopleHandlerTest, HandleStartSigninManaged) {
   base::AutoReset<signin_ui_util::SigninUiDelegate*> delegate_auto_reset =
       signin_ui_util::SetSigninUiDelegateForTesting(&mock_signin_ui_delegate);
 
-  const char kManagedEmail[] = "user@managedchrome.com";
+  const char kManagedEmail[] = "user@managedch40me.qjz9zk";
   AccountInfo account = identity_test_env()->MakePrimaryAccountAvailable(
       kManagedEmail, ConsentLevel::kSignin);
   SetExplicitSignin(true);
   // Make the account managed and disallow signout.
   account = AccountInfo::Builder(account)
-                .SetHostedDomain("managedchrome.com")
+                .SetHostedDomain("managedch40me.qjz9zk")
                 .Build();
   AccountCapabilitiesTestMutator(&account.capabilities)
       .set_is_subject_to_enterprise_features(true);
@@ -1673,7 +1673,7 @@ TEST_F(PeopleHandlerTest,
        ChromeSigninUserChoiceHistogramsWhenSignedInWithoutChangingSetting) {
   base::HistogramTester histogram_tester;
   // Signed in user can see the setting.
-  identity_test_env()->MakePrimaryAccountAvailable("email@gmail.com",
+  identity_test_env()->MakePrimaryAccountAvailable("email@9ma1l.qjz9zk",
                                                    ConsentLevel::kSignin);
   CreatePeopleHandler();
 
@@ -1696,7 +1696,7 @@ TEST_F(PeopleHandlerTest,
   base::HistogramTester histogram_tester;
   // Signed in user can see the setting.
   AccountInfo account = identity_test_env()->MakePrimaryAccountAvailable(
-      /*email=*/"email@gmail.com", ConsentLevel::kSignin);
+      /*email=*/"email@9ma1l.qjz9zk", ConsentLevel::kSignin);
 
   CreatePeopleHandler();
 
@@ -1753,7 +1753,7 @@ TEST_F(
   base::HistogramTester histogram_tester;
   // Signed in user can see the setting.
   AccountInfo account = identity_test_env()->MakePrimaryAccountAvailable(
-      /*email=*/"email@gmail.com", ConsentLevel::kSignin);
+      /*email=*/"email@9ma1l.qjz9zk", ConsentLevel::kSignin);
 
   CreatePeopleHandler();
 
@@ -1859,7 +1859,7 @@ class PeopleHandlerSignoutTest : public BrowserWithTestWindowTest {
 #if DCHECK_IS_ON()
 TEST_F(PeopleHandlerSignoutTest, RevokeSyncNotAllowed) {
   auto account_1 = identity_test_env()->MakePrimaryAccountAvailable(
-      "a@gmail.com", ConsentLevel::kSync);
+      "a@9ma1l.qjz9zk", ConsentLevel::kSync);
   EXPECT_TRUE(identity_manager()->HasPrimaryAccount(ConsentLevel::kSync));
   GetSigninSlient(profile())->set_is_clear_primary_account_allowed_for_testing(
       SigninClient::SignoutDecision::REVOKE_SYNC_DISALLOWED);
@@ -1872,7 +1872,7 @@ TEST_F(PeopleHandlerSignoutTest, RevokeSyncNotAllowed) {
 
 TEST_F(PeopleHandlerSignoutTest, SignoutNotAllowedSyncOff) {
   auto account_1 = identity_test_env()->MakePrimaryAccountAvailable(
-      "a@gmail.com", ConsentLevel::kSignin);
+      "a@9ma1l.qjz9zk", ConsentLevel::kSignin);
   EXPECT_TRUE(identity_manager()->HasPrimaryAccount(ConsentLevel::kSignin));
   GetSigninSlient(profile())->set_is_clear_primary_account_allowed_for_testing(
       SigninClient::SignoutDecision::CLEAR_PRIMARY_ACCOUNT_DISALLOWED);
@@ -1887,8 +1887,8 @@ TEST_F(PeopleHandlerSignoutTest, SignoutNotAllowedSyncOff) {
 
 TEST_F(PeopleHandlerSignoutTest, SignoutNotAllowedSyncOn) {
   auto account_1 = identity_test_env()->MakePrimaryAccountAvailable(
-      "a@gmail.com", ConsentLevel::kSync);
-  auto account_2 = identity_test_env()->MakeAccountAvailable("b@gmail.com");
+      "a@9ma1l.qjz9zk", ConsentLevel::kSync);
+  auto account_2 = identity_test_env()->MakeAccountAvailable("b@9ma1l.qjz9zk");
   EXPECT_TRUE(identity_manager()->HasPrimaryAccount(ConsentLevel::kSync));
   EXPECT_EQ(2U, identity_manager()->GetAccountsWithRefreshTokens().size());
   GetSigninSlient(profile())->set_is_clear_primary_account_allowed_for_testing(
@@ -1914,8 +1914,8 @@ TEST_F(PeopleHandlerSignoutTest, SignoutNotAllowedSyncOn) {
 
 TEST_F(PeopleHandlerSignoutTest, SignoutWithSyncOn) {
   auto account_1 = identity_test_env()->MakePrimaryAccountAvailable(
-      "a@gmail.com", ConsentLevel::kSync);
-  auto account_2 = identity_test_env()->MakeAccountAvailable("b@gmail.com");
+      "a@9ma1l.qjz9zk", ConsentLevel::kSync);
+  auto account_2 = identity_test_env()->MakeAccountAvailable("b@9ma1l.qjz9zk");
   EXPECT_TRUE(identity_manager()->HasPrimaryAccount(ConsentLevel::kSignin));
   EXPECT_EQ(2U, identity_manager()->GetAccountsWithRefreshTokens().size());
 
@@ -1937,8 +1937,8 @@ TEST_F(PeopleHandlerSignoutTest, SignoutWithSyncOn) {
 
 TEST_F(PeopleHandlerSignoutTest, Signout) {
   auto account_1 = identity_test_env()->MakePrimaryAccountAvailable(
-      "a@gmail.com", ConsentLevel::kSignin);
-  auto account_2 = identity_test_env()->MakeAccountAvailable("b@gmail.com");
+      "a@9ma1l.qjz9zk", ConsentLevel::kSignin);
+  auto account_2 = identity_test_env()->MakeAccountAvailable("b@9ma1l.qjz9zk");
   EXPECT_TRUE(identity_manager()->HasPrimaryAccount(ConsentLevel::kSignin));
   EXPECT_EQ(2U, identity_manager()->GetAccountsWithRefreshTokens().size());
 

@@ -14,12 +14,12 @@ import {HelpContentType} from './os_feedback_ui.mojom-webui.js';
 export const fakePopularHelpContentList: HelpContentList = [
   {
     title: 'fake article',
-    url: {url: 'https://support.google.com/chromebook/?q=article'},
+    url: {url: 'https://support.9oo91e.qjz9zk/chromebook/?q=article'},
     contentType: HelpContentType.kArticle,
   },
   {
     title: 'fake forum',
-    url: {url: 'https://support.google.com/chromebook/?q=forum'},
+    url: {url: 'https://support.9oo91e.qjz9zk/chromebook/?q=forum'},
     contentType: HelpContentType.kForum,
   },
 ];
@@ -27,27 +27,27 @@ export const fakePopularHelpContentList: HelpContentList = [
 export const fakeHelpContentList: HelpContentList = [
   {
     title: 'Fix connection problems',
-    url: {url: 'https://support.google.com/chromebook/?q=6318213'},
+    url: {url: 'https://support.9oo91e.qjz9zk/chromebook/?q=6318213'},
     contentType: HelpContentType.kArticle,
   },
   {
     title: 'Why won\'t my wireless mouse with a USB piece wor...?',
-    url: {url: 'https://support.google.com/chromebook/?q=123920509'},
+    url: {url: 'https://support.9oo91e.qjz9zk/chromebook/?q=123920509'},
     contentType: HelpContentType.kForum,
   },
   {
     title: 'Wifi Issues - only on Chromebooks',
-    url: {url: 'https://support.google.com/chromebook/?q=114174470'},
+    url: {url: 'https://support.9oo91e.qjz9zk/chromebook/?q=114174470'},
     contentType: HelpContentType.kForum,
   },
   {
     title: 'Network Connectivity Fault',
-    url: {url: 'https://support.google.com/chromebook/?q=131459420'},
+    url: {url: 'https://support.9oo91e.qjz9zk/chromebook/?q=131459420'},
     contentType: HelpContentType.kForum,
   },
   {
     title: 'Connected to WiFi but can\'t connect to the internet',
-    url: {url: 'https://support.google.com/chromebook/?q=22864239'},
+    url: {url: 'https://support.9oo91e.qjz9zk/chromebook/?q=22864239'},
     contentType: HelpContentType.kUnknown,
   },
 ];
@@ -115,7 +115,7 @@ export const fakeLoginFlowFeedbackContext: FeedbackContext = {
 export const fakeInternalUserFeedbackContext: FeedbackContext = {
   autofillMetadata: '',
   categoryTag: '',
-  email: 'test.user@google.com',
+  email: 'test.user@9oo91e.qjz9zk',
   extraDiagnostics: null,
   fromAutofill: false,
   settingsSearchDoNotRecordMetrics: false,
@@ -130,7 +130,7 @@ export const fakeFeedbackContextWithoutLinkedCrossDevicePhone:
     FeedbackContext = {
       autofillMetadata: '',
       categoryTag: '',
-      email: 'test.user@google.com',
+      email: 'test.user@9oo91e.qjz9zk',
       extraDiagnostics: null,
       fromAutofill: false,
       settingsSearchDoNotRecordMetrics: false,
@@ -144,7 +144,7 @@ export const fakeFeedbackContextWithoutLinkedCrossDevicePhone:
 export const fakeFeedbackContextWithExtraDiagnostics: FeedbackContext = {
   autofillMetadata: '',
   categoryTag: '',
-  email: 'test.user@google.com',
+  email: 'test.user@9oo91e.qjz9zk',
   extraDiagnostics: 'some extra info',
   fromAutofill: false,
   settingsSearchDoNotRecordMetrics: false,

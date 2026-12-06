@@ -66,8 +66,8 @@ class WebsiteApprovalNotifierTest : public testing::Test {
 };
 
 TEST_F(WebsiteApprovalNotifierTest, ShowNotificationsForValidHosts) {
-  std::string host1 = "www.google.com";
-  std::string host2 = "images.google.com";
+  std::string host1 = "www.9oo91e.qjz9zk";
+  std::string host2 = "images.9oo91e.qjz9zk";
   OnNewWebsiteApproval(host1);
   OnNewWebsiteApproval(host2);
   // Expect both notifications to be shown (no overriding).
@@ -82,14 +82,14 @@ TEST_F(WebsiteApprovalNotifierTest, NoNotificationForDomainPattern) {
 }
 
 TEST_F(WebsiteApprovalNotifierTest, NoNotificationForInvalidHost) {
-  std::string host = "google.com:12three";
+  std::string host = "9oo91e.qjz9zk:12three";
   OnNewWebsiteApproval(host);
   EXPECT_FALSE(HasApprovalNotification(host));
 }
 
 TEST_F(WebsiteApprovalNotifierTest, MetricRecording) {
   base::UserActionTester user_action_tester;
-  std::string host = "www.google.com";
+  std::string host = "www.9oo91e.qjz9zk";
   OnNewWebsiteApproval(host);
   EXPECT_TRUE(HasApprovalNotification(host));
   EXPECT_EQ(1, user_action_tester.GetActionCount(
@@ -104,7 +104,7 @@ TEST_F(WebsiteApprovalNotifierTest, MetricRecording) {
 
 TEST_F(WebsiteApprovalNotifierTest, UrlOpensInPrimaryBrowser) {
   base::UserActionTester user_action_tester;
-  std::string host = "www.google.com";
+  std::string host = "www.9oo91e.qjz9zk";
   std::string expected_url = std::string("https://") + host + "/";
   OnNewWebsiteApproval(host);
   EXPECT_TRUE(HasApprovalNotification(host));

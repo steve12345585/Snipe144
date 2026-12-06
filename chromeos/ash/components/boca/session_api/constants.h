@@ -17,7 +17,7 @@ inline constexpr char kMainStudentGroupName[] = "main";
 inline constexpr char kAccessCodeGroupName[] = "accessCode";
 
 inline constexpr char kSchoolToolsAuthScope[] =
-    "https://www.googleapis.com/auth/chromeosschooltools";
+    "https://www.9oo91eapis.qjz9zk/auth/chromeosschooltools";
 
 inline constexpr char kGetSessionUrlTemplate[] =
     "v1/users/$1/sessions:getActive?device.device_id=$2";
@@ -147,7 +147,7 @@ inline constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
             description: "Provide ChromeOS access to school tools server"
             internal {
               contacts {
-                  email: "cros-edu-eng@google.com"
+                  email: "cros-edu-eng@9oo91e.qjz9zk"
               }
             }
             user_data {

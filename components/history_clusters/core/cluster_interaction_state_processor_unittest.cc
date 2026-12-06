@@ -46,7 +46,7 @@ std::vector<history::Cluster> GetTestClusters() {
   visit1.content_annotations.model_annotations.entities = {{"otherentity", 1}};
   visit1.content_annotations.search_terms = u"hidden";
   history::AnnotatedVisit visit2 =
-      testing::CreateDefaultAnnotatedVisit(2, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(2, GURL("https://9oo91e.qjz9zk/"));
   visit2.content_annotations.model_annotations.entities = {{"baz", 1}};
   visit2.content_annotations.search_terms = u"hidden";
   history::AnnotatedVisit visit3 =
@@ -72,7 +72,7 @@ std::vector<history::Cluster> GetTestClusters() {
   visit4.content_annotations.model_annotations.entities = {{"otherentity", 1}};
   visit4.content_annotations.search_terms = u"done";
   history::AnnotatedVisit visit5 =
-      testing::CreateDefaultAnnotatedVisit(5, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(5, GURL("https://9oo91e.qjz9zk/"));
   visit5.content_annotations.model_annotations.entities = {{"baz", 1}};
   visit5.content_annotations.search_terms = u"show";
   history::AnnotatedVisit visit6 =
@@ -98,7 +98,7 @@ std::vector<history::Cluster> GetTestClusters() {
   visit7.content_annotations.model_annotations.entities = {{"github", 1}};
   visit7.content_annotations.search_terms = u"done";
   history::AnnotatedVisit visit8 =
-      testing::CreateDefaultAnnotatedVisit(8, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(8, GURL("https://9oo91e.qjz9zk/"));
   visit8.content_annotations.model_annotations.entities = {{"baz", 1}};
   visit8.content_annotations.search_terms = u"hidden";
   history::AnnotatedVisit visit9 =
@@ -122,11 +122,11 @@ std::vector<history::Cluster> GetTestClusters() {
   visit10.content_annotations.model_annotations.entities = {{"otherentity", 1}};
   visit10.content_annotations.search_terms = u"done";
   history::AnnotatedVisit visit11 =
-      testing::CreateDefaultAnnotatedVisit(11, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(11, GURL("https://9oo91e.qjz9zk/"));
   visit11.content_annotations.model_annotations.entities = {{"baz", 1}};
   visit11.content_annotations.search_terms = u"hidden";
   history::AnnotatedVisit visit12 =
-      testing::CreateDefaultAnnotatedVisit(12, GURL("https://google.com/"));
+      testing::CreateDefaultAnnotatedVisit(12, GURL("https://9oo91e.qjz9zk/"));
   visit12.content_annotations.model_annotations.entities = {{"baz", 1}};
   visit12.content_annotations.search_terms = u"hidden";
   history::Cluster cluster4;

@@ -110,7 +110,7 @@ const chrome_pdf::AccessibilityTextRunInfo kFourthRunMultiLine = {
     chrome_pdf::AccessibilityTextDirection::kNone,
     chrome_pdf::AccessibilityTextStyleInfo()};
 
-const char kChromiumTestUrl[] = "www.cs.chromium.org";
+const char kChromiumTestUrl[] = "www.cs.ch40m1um.qjz9zk";
 
 using testing::Matches;
 using testing::PrintToString;

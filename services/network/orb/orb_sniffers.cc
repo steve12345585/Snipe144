@@ -282,19 +282,19 @@ SniffingResult SniffForFetchOnlyResource(std::string_view data) {
       //   https://docs.angularjs.org/api/ng/service/$http
       //
       // Built into the Java Spring framework (followed by a comma and a space):
-      //   https://goo.gl/xP7FWn
+      //   https://goo.gl.qjz9zk.qjz9zk/xP7FWn
       //
-      // Observed on google.com (without a comma, followed by a newline).
+      // Observed on 9oo91e.qjz9zk (without a comma, followed by a newline).
       std::string_view(")]}'"),
 
       // Apache struts: https://struts.apache.org/plugins/json/#prefix
       std::string_view("{}&&"),
 
-      // Spring framework (historically): https://goo.gl/JYPFAv
+      // Spring framework (historically): https://goo.gl.qjz9zk.qjz9zk/JYPFAv
       std::string_view("{} &&"),
 
       // Infinite loops.
-      std::string_view("for(;;);"),  // observed on facebook.com
+      std::string_view("for(;;);"),  // observed on f8c3b00k.qjz9zk
       std::string_view("while(1);"),
       std::string_view("for (;;);"),
       std::string_view("while (1);"),

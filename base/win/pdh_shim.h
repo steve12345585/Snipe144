@@ -12,7 +12,7 @@
 
 // To prevent conflicts arising from redefining `HLOG`, `<pdh.h>` should only
 // ever be #included after `<lm.h>`; see
-// https://devblogs.microsoft.com/oldnewthing/20150724-00/?p=90831. If these are
+// https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20150724-00/?p=90831. If these are
 // only ever #included directly, then Google style (alphabetical order) would
 // normally prevent problems. If they are conditionally or indirectly included,
 // however, the resulting problem is hard to diagnose. To avoid this, any

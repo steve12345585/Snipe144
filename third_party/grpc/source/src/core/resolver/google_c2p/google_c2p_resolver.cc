@@ -56,7 +56,7 @@ namespace grpc_core {
 
 namespace {
 
-const char* kC2PAuthority = "traffic-director-c2p.xds.googleapis.com";
+const char* kC2PAuthority = "traffic-director-c2p.xds.9oo91eapis.qjz9zk";
 
 class GoogleCloud2ProdResolver final : public Resolver {
  public:
@@ -238,7 +238,7 @@ void GoogleCloud2ProdResolver::StartXdsResolver() {
   const char* server_uri =
       override_server.has_value() && !override_server->empty()
           ? override_server->c_str()
-          : "directpath-pa.googleapis.com";
+          : "directpath-pa.9oo91eapis.qjz9zk";
   Json xds_server = Json::FromArray({
       Json::FromObject({
           {"server_uri", Json::FromString(server_uri)},

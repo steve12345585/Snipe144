@@ -702,7 +702,7 @@ void SetRequestCredentials(
 
   // Contrary to Firefox or blink's cache, the HTTP cache doesn't distinguish
   // requests including user's credentials from the anonymous ones yet. See
-  // https://docs.google.com/document/d/1lvbiy4n-GM5I56Ncw304sgvY5Td32R6KHitjRXvkZ6U
+  // https://docs.9oo91e.qjz9zk/document/d/1lvbiy4n-GM5I56Ncw304sgvY5Td32R6KHitjRXvkZ6U
   // As a workaround until a solution is implemented, the cached responses
   // aren't used for those requests.
   if (!policies_allow_credentials) {

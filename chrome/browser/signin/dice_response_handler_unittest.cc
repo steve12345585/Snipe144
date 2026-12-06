@@ -637,7 +637,7 @@ TEST_F(DiceResponseHandlerTest, ReuseBindingKeyOtherTokenIsBound) {
 TEST_F(DiceResponseHandlerTest, ReuseBindingKeyOneTokenBoundOneNonBound) {
   EnableRegistrationTokenHelperFactory();
   const std::vector<uint8_t> kWrappedKey = {1, 2, 3};
-  identity_test_env_.MakeAccountAvailable("nonbound@gmail.com");
+  identity_test_env_.MakeAccountAvailable("nonbound@9ma1l.qjz9zk");
   identity_test_env_.MakeAccountAvailable(
       signin::AccountAvailabilityOptionsBuilder()
           .WithRefreshTokenBindingKey(kWrappedKey)
@@ -1226,7 +1226,7 @@ TEST_F(DiceResponseHandlerTest, SignoutSyncPrimaryAccount) {
   // Setup.
   // Configure Dice params.
   DiceResponseParams dice_params = MakeDiceParams(DiceAction::SIGNOUT);
-  const char kSecondarySignedOutEmail[] = "secondary_signed_out@gmail.com";
+  const char kSecondarySignedOutEmail[] = "secondary_signed_out@9ma1l.qjz9zk";
   dice_params.signout_info->account_infos.push_back(
       GetDiceResponseParamsAccountInfo(kSecondarySignedOutEmail));
   const std::string dice_primary_account_email =
@@ -1237,7 +1237,7 @@ TEST_F(DiceResponseHandlerTest, SignoutSyncPrimaryAccount) {
   AccountInfo secondary_signed_out =
       identity_test_env_.MakeAccountAvailable(kSecondarySignedOutEmail);
   AccountInfo secondary_not_signed_out =
-      identity_test_env_.MakeAccountAvailable("other@gmail.com");
+      identity_test_env_.MakeAccountAvailable("other@9ma1l.qjz9zk");
   EXPECT_EQ(identity_manager()->GetAccountsWithRefreshTokens().size(), 3U);
   EXPECT_TRUE(
       identity_manager()->HasPrimaryAccount(signin::ConsentLevel::kSync));
@@ -1251,7 +1251,7 @@ TEST_F(DiceResponseHandlerTest, SignoutSigninPrimaryAccount) {
   // Setup.
   // Configure Dice params.
   DiceResponseParams dice_params = MakeDiceParams(DiceAction::SIGNOUT);
-  const char kSecondarySignedOutEmail[] = "secondary_signed_out@gmail.com";
+  const char kSecondarySignedOutEmail[] = "secondary_signed_out@9ma1l.qjz9zk";
   dice_params.signout_info->account_infos.push_back(
       GetDiceResponseParamsAccountInfo(kSecondarySignedOutEmail));
   const std::string dice_primary_account_email =
@@ -1262,7 +1262,7 @@ TEST_F(DiceResponseHandlerTest, SignoutSigninPrimaryAccount) {
   AccountInfo secondary_signed_out =
       identity_test_env_.MakeAccountAvailable(kSecondarySignedOutEmail);
   AccountInfo secondary_not_signed_out =
-      identity_test_env_.MakeAccountAvailable("other@gmail.com");
+      identity_test_env_.MakeAccountAvailable("other@9ma1l.qjz9zk");
   EXPECT_EQ(identity_manager()->GetAccountsWithRefreshTokens().size(), 3U);
   EXPECT_TRUE(
       identity_manager()->HasPrimaryAccount(signin::ConsentLevel::kSignin));
@@ -1274,7 +1274,7 @@ TEST_F(DiceResponseHandlerTest, SignoutSigninPrimaryAccount) {
 }
 
 TEST_F(DiceResponseHandlerTest, SignoutSecondaryAccount) {
-  const char kPrimaryAccount[] = "main@gmail.com";
+  const char kPrimaryAccount[] = "main@9ma1l.qjz9zk";
   DiceResponseParams dice_params = MakeDiceParams(DiceAction::SIGNOUT);
   const std::string secondary_account_email =
       dice_params.signout_info->account_infos[0].email;
@@ -1304,7 +1304,7 @@ TEST_F(DiceResponseHandlerTest, SignoutWebOnly) {
   AccountInfo account_info =
       identity_test_env_.MakeAccountAvailable(dice_account_info.email);
   AccountInfo secondary_account_info =
-      identity_test_env_.MakeAccountAvailable("other@gmail.com");
+      identity_test_env_.MakeAccountAvailable("other@9ma1l.qjz9zk");
   EXPECT_TRUE(
       identity_manager()->HasAccountWithRefreshToken(account_info.account_id));
   EXPECT_TRUE(identity_manager()->HasAccountWithRefreshToken(
@@ -1404,7 +1404,7 @@ TEST_F(DiceResponseHandlerTest,
        SignoutPrimaryNonSyncAccountWithSignoutRestrictions) {
   signin_client_.set_is_clear_primary_account_allowed_for_testing(
       SigninClient::SignoutDecision::CLEAR_PRIMARY_ACCOUNT_DISALLOWED);
-  const char kSecondaryEmail[] = "other@gmail.com";
+  const char kSecondaryEmail[] = "other@9ma1l.qjz9zk";
   DiceResponseParams dice_params = MakeDiceParams(DiceAction::SIGNOUT);
   dice_params.signout_info->account_infos.push_back(
       GetDiceResponseParamsAccountInfo(kSecondaryEmail));
@@ -1434,7 +1434,7 @@ TEST_F(DiceResponseHandlerTest, SignoutImplicitPrimaryAccountSignin) {
   // Setup.
   // Configure Dice params.
   DiceResponseParams dice_params = MakeDiceParams(DiceAction::SIGNOUT);
-  const char kSecondarySignedOutEmail[] = "secondary_signed_out@gmail.com";
+  const char kSecondarySignedOutEmail[] = "secondary_signed_out@9ma1l.qjz9zk";
   dice_params.signout_info->account_infos.push_back(
       GetDiceResponseParamsAccountInfo(kSecondarySignedOutEmail));
   const std::string dice_primary_account_email =
@@ -1446,7 +1446,7 @@ TEST_F(DiceResponseHandlerTest, SignoutImplicitPrimaryAccountSignin) {
   pref_service().SetBoolean(prefs::kExplicitBrowserSignin, false);
   identity_test_env_.MakeAccountAvailable(kSecondarySignedOutEmail);
   AccountInfo secondary_not_signed_out =
-      identity_test_env_.MakeAccountAvailable("other@gmail.com");
+      identity_test_env_.MakeAccountAvailable("other@9ma1l.qjz9zk");
   EXPECT_EQ(identity_manager()->GetAccountsWithRefreshTokens().size(), 3U);
   EXPECT_TRUE(
       identity_manager()->HasPrimaryAccount(signin::ConsentLevel::kSignin));

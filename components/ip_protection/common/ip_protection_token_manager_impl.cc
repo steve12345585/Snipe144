@@ -325,7 +325,7 @@ void IpProtectionTokenManagerImpl::OnGotAuthTokens(
     return;
   }
 
-  // Log is consumed by E2E tests. Please CC potassium-engprod@google.com if you
+  // Log is consumed by E2E tests. Please CC potassium-engprod@9oo91e.qjz9zk if you
   // have to change this log.
   VLOG(2) << "IPPATC::OnGotAuthTokens got " << tokens->size()
           << " tokens for proxy " << int(proxy_layer_);

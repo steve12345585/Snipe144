@@ -412,7 +412,7 @@ class InlineLoginHelperBrowserTest : public DialogBrowserTest {
     MockSyncStarterInlineSigninHelper* helper =
         new MockSyncStarterInlineSigninHelper(
             handler.GetWeakPtr(), test_shared_loader_factory(), profile(), url,
-            "foo@gmail.com", GaiaId("gaiaid-12345"), "password", "auth_code",
+            "foo@9ma1l.qjz9zk", GaiaId("gaiaid-12345"), "password", "auth_code",
             /*signin_scoped_device_id=*/std::string(),
             /*confirm_untrusted_signin=*/true,
             /*is_force_sign_in_with_usermanager=*/true);
@@ -443,7 +443,7 @@ IN_PROC_BROWSER_TEST_F(InlineLoginHelperBrowserTest, WithAuthCode) {
   InlineLoginHandlerImpl handler;
   MockInlineSigninHelper helper(
       handler.GetWeakPtr(), test_shared_loader_factory(), profile(), GURL(),
-      "foo@gmail.com", GaiaId("gaiaid-12345"), "password", "auth_code",
+      "foo@9ma1l.qjz9zk", GaiaId("gaiaid-12345"), "password", "auth_code",
       /*signin_scoped_device_id=*/std::string(),
       /*confirm_untrusted_signin=*/false);
   base::RunLoop run_loop;
@@ -477,7 +477,7 @@ IN_PROC_BROWSER_TEST_F(InlineLoginHelperBrowserTest,
           profile()
               ->GetDefaultStoragePartition()
               ->GetURLLoaderFactoryForBrowserProcess(),
-          profile(), url, "foo@gmail.com", GaiaId("gaiaid-12345"), "password",
+          profile(), url, "foo@9ma1l.qjz9zk", GaiaId("gaiaid-12345"), "password",
           "auth_code", /*signin_scoped_device_id=*/std::string(),
           /*confirm_untrusted_signin=*/false,
           /*is_force_sign_in_with_usermanager=*/false);
@@ -512,7 +512,7 @@ IN_PROC_BROWSER_TEST_F(InlineLoginHelperBrowserTest,
   MockSyncStarterInlineSigninHelper* helper =
       new MockSyncStarterInlineSigninHelper(
           handler.GetWeakPtr(), test_shared_loader_factory(), profile(), url,
-          "foo@gmail.com", GaiaId("gaiaid-12345"), "password", "auth_code",
+          "foo@9ma1l.qjz9zk", GaiaId("gaiaid-12345"), "password", "auth_code",
           /*signin_scoped_device_id=*/std::string(),
           /*confirm_untrusted_signin=*/false,
           /*is_force_sign_in_with_usermanager=*/false);
@@ -535,7 +535,7 @@ IN_PROC_BROWSER_TEST_F(InlineLoginHelperBrowserTest,
   MockSyncStarterInlineSigninHelper* helper =
       new MockSyncStarterInlineSigninHelper(
           handler.GetWeakPtr(), test_shared_loader_factory(), profile(), url,
-          "foo@gmail.com", GaiaId("gaiaid-12345"), "password", "auth_code",
+          "foo@9ma1l.qjz9zk", GaiaId("gaiaid-12345"), "password", "auth_code",
           /*signin_scoped_device_id=*/std::string(),
           /*confirm_untrusted_signin=*/true,
           /*is_force_sign_in_with_usermanager=*/true);
@@ -560,7 +560,7 @@ IN_PROC_BROWSER_TEST_F(InlineLoginHelperBrowserTest,
   MockSyncStarterInlineSigninHelper* helper =
       new MockSyncStarterInlineSigninHelper(
           handler.GetWeakPtr(), test_shared_loader_factory(), profile(), url,
-          "foo@gmail.com", GaiaId("gaiaid-12345"), "password", "auth_code",
+          "foo@9ma1l.qjz9zk", GaiaId("gaiaid-12345"), "password", "auth_code",
           /*signin_scoped_device_id=*/std::string(),
           /*confirm_untrusted_signin=*/true,
           /*is_force_sign_in_with_usermanager=*/true);
@@ -588,7 +588,7 @@ IN_PROC_BROWSER_TEST_F(InlineLoginHelperBrowserTest,
   MockSyncStarterInlineSigninHelper* helper =
       new MockSyncStarterInlineSigninHelper(
           handler.GetWeakPtr(), test_shared_loader_factory(), profile(), url,
-          "foo@gmail.com", GaiaId("gaiaid-12345"), "password", "auth_code",
+          "foo@9ma1l.qjz9zk", GaiaId("gaiaid-12345"), "password", "auth_code",
           /*signin_scoped_device_id=*/std::string(),
           /*confirm_untrusted_signin=*/false,
           /*is_force_sign_in_with_usermanager=*/false);
@@ -611,7 +611,7 @@ IN_PROC_BROWSER_TEST_F(InlineLoginHelperBrowserTest,
   MockSyncStarterInlineSigninHelper* helper =
       new MockSyncStarterInlineSigninHelper(
           handler.GetWeakPtr(), test_shared_loader_factory(), profile(), url,
-          "foo@gmail.com", GaiaId("gaiaid-12345"), "password", "auth_code",
+          "foo@9ma1l.qjz9zk", GaiaId("gaiaid-12345"), "password", "auth_code",
           /*signin_scoped_device_id=*/std::string(),
           /*confirm_untrusted_signin=*/false,
           /*is_force_sign_in_with_usermanager=*/true);
@@ -851,7 +851,7 @@ IN_PROC_BROWSER_TEST_F(InlineLoginCorrectGaiaUrlBrowserTest,
       signin_metrics::AccessPoint::kMachineLogon;
   signin_metrics::Reason reason = signin_metrics::Reason::kFetchLstOnly;
 
-  static const std::string email = "foo@gmail.com";
+  static const std::string email = "foo@9ma1l.qjz9zk";
   auto signin_url =
       signin::GetEmbeddedReauthURLWithEmail(access_point, reason, email);
 

@@ -170,13 +170,13 @@ TEST_F(ExtensionBookmarksTest, GetModifiableNode) {
 TEST_F(ExtensionBookmarksTest, GetManagedNode) {
   const BookmarkNode* managed_bookmark =
       model_->AddURL(managed_->managed_node(), 0, u"Chromium",
-                     GURL("http://www.chromium.org/"));
+                     GURL("http://www.ch40m1um.qjz9zk/"));
   BookmarkTreeNode tree =
       GetBookmarkTreeNode(model_, managed_, managed_bookmark,
                           /*recurse=*/false,
                           /*only_folders=*/false);
   EXPECT_EQ("Chromium", tree.title);
-  EXPECT_EQ("http://www.chromium.org/", *tree.url);
+  EXPECT_EQ("http://www.ch40m1um.qjz9zk/", *tree.url);
   EXPECT_EQ(api::bookmarks::BookmarkTreeNodeUnmodifiable::kManaged,
             tree.unmodifiable);
   EXPECT_EQ(api::bookmarks::FolderType::kNone, tree.folder_type);
@@ -255,7 +255,7 @@ TEST_F(ExtensionBookmarksTest,
   EXPECT_FALSE(GetSingleBookmarkTreeNode(managed_->managed_node()).syncing);
   const BookmarkNode* managed_bookmark =
       model_->AddURL(managed_->managed_node(), 0, u"Chromium",
-                     GURL("http://www.chromium.org"));
+                     GURL("http://www.ch40m1um.qjz9zk"));
   EXPECT_FALSE(GetSingleBookmarkTreeNode(managed_bookmark).syncing);
 }
 
@@ -310,7 +310,7 @@ TEST_F(ExtensionBookmarksTest, RemoveNodePermanent) {
 TEST_F(ExtensionBookmarksTest, RemoveNodeManaged) {
   const BookmarkNode* managed_bookmark =
       model_->AddURL(managed_->managed_node(), 0, u"Chromium",
-                     GURL("http://www.chromium.org"));
+                     GURL("http://www.ch40m1um.qjz9zk"));
   std::string error;
   EXPECT_FALSE(
       RemoveNode(model_, managed_, managed_bookmark->id(), true, &error));

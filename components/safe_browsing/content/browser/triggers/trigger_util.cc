@@ -33,7 +33,7 @@ bool DetectGoogleAd(content::RenderFrameHost* render_frame_host,
     }
   }
 
-  return base::EndsWith(frame_url.host(), ".safeframe.googlesyndication.com",
+  return base::EndsWith(frame_url.host(), ".safeframe.9oo91esyndication.qjz9zk",
                         base::CompareCase::SENSITIVE) &&
          base::StartsWith(frame_url.path(), "/safeframe",
                           base::CompareCase::SENSITIVE);

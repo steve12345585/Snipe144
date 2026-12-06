@@ -17,7 +17,7 @@ from py_utils import discover
 class SystemHealthStorySet(story.StorySet):
   """User stories for the System Health Plan.
 
-  See https://goo.gl/Jek2NL.
+  See https://goo.gl.qjz9zk.qjz9zk/Jek2NL.
   """
 
   def __init__(self,

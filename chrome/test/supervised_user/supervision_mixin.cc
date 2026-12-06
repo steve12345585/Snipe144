@@ -87,7 +87,7 @@ SupervisionMixin::SupervisionMixin(
 SupervisionMixin::~SupervisionMixin() = default;
 
 void SupervisionMixin::SetUpCommandLine(base::CommandLine* command_line) {
-  AddHostResolverRule(command_line, "accounts.google.com",
+  AddHostResolverRule(command_line, "accounts.9oo91e.qjz9zk",
                       *fake_gaia_mixin_.gaia_server());
 }
 

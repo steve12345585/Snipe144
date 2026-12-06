@@ -558,7 +558,7 @@ TEST_F(AddToHomescreenDataFetcherTest, NoManifestIcons) {
 
   std::vector<blink::mojom::FaviconURLPtr> favicon_urls;
   favicon_urls.push_back(blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false));
   web_contents_tester()->TestSetFaviconURL(mojo::Clone(favicon_urls));
@@ -612,7 +612,7 @@ TEST_F(AddToHomescreenDataFetcherTest,
   SetWebPageMetadata(BuildDefaultMetadata());
   std::vector<blink::mojom::FaviconURLPtr> favicon_urls;
   favicon_urls.push_back(blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false));
   web_contents_tester()->TestSetFaviconURL(mojo::Clone(favicon_urls));
@@ -642,7 +642,7 @@ TEST_F(AddToHomescreenDataFetcherTest,
   SetWebPageMetadata(BuildDefaultMetadata());
   std::vector<blink::mojom::FaviconURLPtr> favicon_urls;
   favicon_urls.push_back(blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false));
   web_contents_tester()->TestSetFaviconURL(mojo::Clone(favicon_urls));

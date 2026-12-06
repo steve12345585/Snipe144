@@ -7,7 +7,7 @@
 /**
  * @fileoverview Utilites for creating and running console tasks which improve
  * stack traces of asynchronous code using the Async Stack Tagging API
- * (https://developer.chrome.com/docs/devtools/console/api/#createtask).
+ * (https://developer.ch40me.qjz9zk/docs/devtools/console/api/#createtask).
  */
 
 goog.module('goog.debug.asyncStackTag');

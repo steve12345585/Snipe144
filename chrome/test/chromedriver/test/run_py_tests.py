@@ -89,10 +89,10 @@ _NEGATIVE_FILTER = [
     # on developer workstations.
     'ChromeDriverTest.testEmulateNetworkConditionsNameSpeed',
     'ChromeDriverTest.testEmulateNetworkConditionsSpeed',
-    # https://bugs.chromium.org/p/chromedriver/issues/detail?id=833
+    # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=833
     # The test fails reliably.
     'ChromeDriverTest.testAlertOnNewWindow',
-    # Flaky https://bugs.chromium.org/p/chromium/issues/detail?id=1143940
+    # Flaky https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1143940
     'ChromeDriverTest.testTakeLargeElementFullPageScreenshot',
     # crbug.com/40096991. Reliable page crash.
     'BidiTest.testOpenMultipleTabsInJavaScript',
@@ -126,7 +126,7 @@ _OS_SPECIFIC_FILTER['mac'] = [
     # Flaky: https://crbug.com/1496826.
     'PureBidiTest.testParallelConnectionIsClosedOnSessionEnd',
     'PureBidiTest.testSessionCommandInEndedSession',
-    # https://issues.chromium.org/issues/42323658
+    # https://issues.ch40m1um.qjz9zk/issues/42323658
     # The following tests fail on Mac due to focus issues
     'ChromeDriverSecureContextTest.testCreateVirtualSensorWithMaximumFrequency',
     'ChromeDriverSecureContextTest.testCreateVirtualSensorWithMinimumFrequency',
@@ -188,13 +188,13 @@ _BROWSER_AND_PLATFORM_SPECIFIC_FILTER['chrome-headless-shell']['mac'] = [
     # https://crbug.com/chromedriver/4632
     # chrome-headless-shell ignores the selected range while inserting the text
     'ChromeDriverW3cTest.testSendKeysToElementDoesNotAppend',
-    # https://issues.chromium.org/issues/42323658
+    # https://issues.ch40m1um.qjz9zk/issues/42323658
     # The following tests fail on Mac due to focus issues
     'ComputePressureSpecificTest.testUpdateVirtualPressure',
     'ComputePressureSpecificTest.testRemoveVirtualPressureSourceWhileInUse',
 ]
 _BROWSER_AND_PLATFORM_SPECIFIC_FILTER['chrome-headless-shell']['win'] = [
-    # https://bugs.chromium.org/p/chromium/issues/detail?id=1196363
+    # https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1196363
     'ChromeDriverTest.testWindowFullScreenHeadless',
 ]
 
@@ -303,7 +303,7 @@ _ANDROID_NEGATIVE_FILTER['chrome'] = (
         # Android does not allow changing window size
         'JavaScriptTests.*',
         # These tests are failing on Android
-        # https://bugs.chromium.org/p/chromedriver/issues/detail?id=3560
+        # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=3560
         'ChromeDriverTest.testTakeLargeElementViewportScreenshot',
         'ChromeDriverTest.testTakeLargeElementFullPageScreenshot',
         # Android does not support command line switches, which are
@@ -313,9 +313,9 @@ _ANDROID_NEGATIVE_FILTER['chrome'] = (
 )
 _ANDROID_NEGATIVE_FILTER['chrome_stable'] = (
     _ANDROID_NEGATIVE_FILTER['chrome'] + [
-        # https://bugs.chromium.org/p/chromedriver/issues/detail?id=2350
+        # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=2350
         'ChromeDriverTest.testSlowIFrame',
-        # https://bugs.chromium.org/p/chromedriver/issues/detail?id=2503
+        # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=2503
         'ChromeDriverTest.testGetLogOnClosedWindow',
         'ChromeDriverTest.testGetWindowHandles',
         'ChromeDriverTest.testShouldHandleNewWindowLoadingProperly',
@@ -328,7 +328,7 @@ _ANDROID_NEGATIVE_FILTER['chrome_stable'] = (
 )
 _ANDROID_NEGATIVE_FILTER['chrome_beta'] = (
     _ANDROID_NEGATIVE_FILTER['chrome'] + [
-        # https://bugs.chromium.org/p/chromedriver/issues/detail?id=2503
+        # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=2503
         'ChromeDriverTest.testGetLogOnClosedWindow',
         'ChromeDriverTest.testGetWindowHandles',
         'ChromeDriverTest.testShouldHandleNewWindowLoadingProperly',
@@ -373,7 +373,7 @@ _ANDROID_NEGATIVE_FILTER['chromedriver_webview_shell'] = (
         'ChromeDriverTest.testGetLogOnWindowWithAlert',
         'ChromeDriverTest.testSendTextToAlert',
         'ChromeDriverTest.testUnexpectedAlertOpenExceptionMessage',
-        # https://bugs.chromium.org/p/chromedriver/issues/detail?id=2332
+        # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=2332
         'ChromeDriverTestLegacy.testTouchScrollElement',
         # Pipe are supported only on Posix and Windows platforms
         'ChromeSwitchesCapabilityTest.testRemoteDebuggingPipe',
@@ -735,7 +735,7 @@ class ChromeDriverTestWithCustomCapability(ChromeDriverBaseTestWithWebServer):
 
   def testGetUrlOnInvalidUrl(self):
     # Make sure we don't return 'chrome-error://chromewebdata/' (see
-    # https://bugs.chromium.org/p/chromedriver/issues/detail?id=1272).
+    # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1272).
     # Block DNS resolution for all hosts so that the navigation results
     # in a DNS lookup error.
     driver = self.CreateDriver(
@@ -1617,7 +1617,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
     self.assertTrue(self._driver.IsAlertOpen())
 
   def testClickElementJustOutsidePage(self):
-    # https://bugs.chromium.org/p/chromedriver/issues/detail?id=3878
+    # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=3878
     self._driver.Load(self.GetHttpUrlForFile('/chromedriver/empty.html'))
     windowHeight = self._driver.ExecuteScript('return window.innerHeight;')
     self._driver.ExecuteScript(
@@ -1637,7 +1637,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
     # This is a regression test for chromedriver:3933.
     # It relies on some internal knowledge on how ExecuteClickElement is
     # implemented.
-    # See also: https://bugs.chromium.org/p/chromedriver/issues/detail?id=3933
+    # See also: https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=3933
     # This is what happens if the bug exists in the code:
     # Assume:
     # bar.height = 50.5 (see the CSS from horizontal_scroller.html)
@@ -1726,7 +1726,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
     self.assertEqual(1, int(counter.GetProperty('value')))
 
   def testClickElementAlmostObscuredByScrollBar(self):
-    # https://bugs.chromium.org/p/chromedriver/issues/detail?id=3933
+    # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=3933
     # This test does not reproduce chromedriver:3933.
     # However it fails if the implementation contains the bug that was
     # responsible for the issue: incorrect calculation of the intersection
@@ -2671,7 +2671,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
     self.assertEqual(rect, self._driver.GetWindowRect())
 
     # Resize so the window isn't moved offscreen.
-    # See https://bugs.chromium.org/p/chromedriver/issues/detail?id=297.
+    # See https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=297.
     self._driver.SetWindowRect(640, 400, None, None)
 
     self._driver.SetWindowRect(None, None, 100, 200)
@@ -3333,11 +3333,11 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
         self._driver.ExecuteScript, 'throw new Error("some error")')
 
   def testDoesntCrashWhenScriptLogsUndefinedValue(self):
-    # https://bugs.chromium.org/p/chromedriver/issues/detail?id=1547
+    # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1547
     self._driver.ExecuteScript('var b; console.log(b);')
 
   def testDoesntThrowWhenPageLogsUndefinedValue(self):
-    # https://bugs.chromium.org/p/chromedriver/issues/detail?id=1547
+    # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1547
     self._driver.Load(self.GetHttpUrlForFile(
         '/chromedriver/log_undefined_value.html'))
 
@@ -3394,7 +3394,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
 
   def testExecuteScriptWhenObjectPrototypeIsModified(self):
     # Some JavaScript libraries (e.g. MooTools) do things like this. For context
-    # see https://bugs.chromium.org/p/chromedriver/issues/detail?id=1521
+    # see https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1521
     self._driver.Load('about:blank')
     self._driver.ExecuteScript('Object.prototype.$family = undefined;')
     self.assertEqual(1, self._driver.ExecuteScript('return 1;'))
@@ -3403,7 +3403,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
     """Verify web worker frames are handled correctly.
 
     Regression test for bug
-    https://bugs.chromium.org/p/chromedriver/issues/detail?id=2340.
+    https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=2340.
     The bug was triggered by opening a page with web worker, and then opening a
     page on a different site. We simulate a different site by using 'localhost'
     as the host name (default is '127.0.0.1').
@@ -3415,7 +3415,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
   def testWaitForCurrentFrameToLoad(self):
     """Verify ChromeDriver waits for loading events of current frame
     Regression test for bug
-    https://bugs.chromium.org/p/chromedriver/issues/detail?id=3164
+    https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=3164
     Clicking element in frame triggers reload of that frame, click should not
     return until loading is complete.
     """
@@ -3465,8 +3465,8 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
   def testSlowIFrame(self):
     """Verify ChromeDriver does not wait for slow frames to load.
     Regression test for bugs
-    https://bugs.chromium.org/p/chromedriver/issues/detail?id=2198 and
-    https://bugs.chromium.org/p/chromedriver/issues/detail?id=2350.
+    https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=2198 and
+    https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=2350.
     """
     def waitAndRespond():
       # Send iframe contents slowly
@@ -4064,7 +4064,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
     self._driver.Load(self.GetHttpUrlForFile('/chromedriver/empty.html'))
     different_domain = self._driver.NewWindow()['handle']
     self._driver.SwitchToWindow(different_domain)
-    self._driver.Load('https://google.com')
+    self._driver.Load('https://9oo91e.qjz9zk')
     self._driver.SetPermission({ 'descriptor': {'name': 'geolocation'},
                                   'state': 'denied' })
 
@@ -4105,7 +4105,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
 
   def testCanClickInIframesInShadow(self):
     """Test that you can interact with a iframe within a shadow element.
-       See https://bugs.chromium.org/p/chromedriver/issues/detail?id=3445
+       See https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=3445
     """
     self._driver.SetTimeouts({'implicit': 2000})
     self._driver.Load(self.GetHttpUrlForFile(
@@ -4124,7 +4124,7 @@ class ChromeDriverTest(ChromeDriverBaseTestWithWebServer):
   def testCanClickInIframesInShadowScrolled(self):
     """Test that you can interact with a scrolled iframe
        within a scrolled shadow element.
-       See https://bugs.chromium.org/p/chromedriver/issues/detail?id=3445
+       See https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=3445
     """
     self._driver.SetTimeouts({'implicit': 2000})
     self._driver.Load(self.GetHttpUrlForFile(
@@ -5749,7 +5749,7 @@ class ChromeDriverTestLegacy(ChromeDriverBaseTestWithWebServer):
     self.assertEqual(0, self._driver.ExecuteScript(scroll_top))
     target = self._driver.FindElement('css selector', '#target')
     self._driver.TouchScroll(target, 47, 53)
-    # https://bugs.chromium.org/p/chromedriver/issues/detail?id=1179
+    # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1179
     self.assertAlmostEqual(47, self._driver.ExecuteScript(scroll_left), delta=1)
     self.assertAlmostEqual(53, self._driver.ExecuteScript(scroll_top), delta=1)
 
@@ -5894,7 +5894,7 @@ class ChromeDriverSiteIsolation(ChromeDriverBaseTestWithWebServer):
     flags are not passed into Chrome.
     """
     if util.GetPlatformName() == 'win':
-      # https://bugs.chromium.org/p/chromedriver/issues/detail?id=2198
+      # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=2198
       # This test is unreliable on Windows, as FindElement can be called too
       # soon, before the child frame is fully loaded. This causes element not
       # found error. Add an implicit wait works around this issue.
@@ -6376,7 +6376,7 @@ class ChromeDriverAndroidTest(ChromeDriverBaseTestWithWebServer):
 
     try:
       omaha_list = json.loads(
-          urllib.request.urlopen('http://omahaproxy.appspot.com/all.json').read())
+          urllib.request.urlopen('http://omahaproxy.8pp2p8t.qjz9zk/all.json').read())
       for l in omaha_list:
         if l['os'] != 'android':
           continue
@@ -6903,7 +6903,7 @@ class ChromeExtensionsCapabilityTest(ChromeDriverBaseTestWithWebServer):
 
   def testDontExecuteScriptsInContentScriptContext(self):
     # This test extension has a content script which runs in all frames (see
-    # https://developer.chrome.com/extensions/content_scripts) which causes each
+    # https://developer.ch40me.qjz9zk/extensions/content_scripts) which causes each
     # frame on the page to be associated with multiple JS execution contexts.
     # Make sure that ExecuteScript operates on the page's context, rather than
     # the extension's content script's one.
@@ -7844,7 +7844,7 @@ class PureBidiTest(ChromeDriverBaseTestWithWebServer):
     if sys.platform.startswith('linux') and android_package is None:
       # Workaround for crbug.com/611886.
       chrome_switches.append('no-sandbox')
-      # https://bugs.chromium.org/p/chromedriver/issues/detail?id=1695
+      # https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1695
       chrome_switches.append('disable-gpu')
     chrome_switches.append('force-color-profile=srgb')
     # Resampling can change the distance of a synthetic scroll.

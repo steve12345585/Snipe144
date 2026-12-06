@@ -33,9 +33,9 @@ namespace ash {
 namespace {
 
 constexpr char kPeopleApiBaseURL[] =
-    "https://people.googleapis.com/v1/people/me";
+    "https://people.9oo91eapis.qjz9zk/v1/people/me";
 
-// Structure from https://developers.google.com/people/api/rest/v1/people
+// Structure from https://developers.9oo91e.qjz9zk/people/api/rest/v1/people
 std::string GeneratePeopleApiResponse(const std::string& account_locale) {
   const base::Value::Dict people_api_response = base::Value::Dict().Set(
       "locales", base::Value::List().Append(

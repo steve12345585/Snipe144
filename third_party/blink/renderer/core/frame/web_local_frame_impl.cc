@@ -2391,7 +2391,7 @@ void WebLocalFrameImpl::InitializeCoreFrameInternal(
   // 2. A document replacing the previous, one via a navigation.
   //
   // 1.b. will get the special sandbox flags. See:
-  // https://docs.google.com/document/d/1RO4NkQk_XaEE7vuysM9LJilZYsoOhydfh93sOvrPQxU/edit
+  // https://docs.9oo91e.qjz9zk/document/d/1RO4NkQk_XaEE7vuysM9LJilZYsoOhydfh93sOvrPQxU/edit
   // For 1.c., this is used to define sandbox flags for
   // the initial empty document in a new popup.
   if (frame_->IsMainFrame()) {

@@ -97,7 +97,7 @@ viz::HitTestQuery* GetHitTestQuery(viz::HitTestDataProvider* provider,
 // Class owned by WebContentsImpl uniquely for the purpose of directing input
 // events to the correct RenderWidgetHost on pages with multiple
 // RenderWidgetHosts in the browser process. With InputVizard
-// (https://docs.google.com/document/d/1mcydbkgFCO_TT9NuFE962L8PLJWT2XOfXUAPO88VuKE),
+// (https://docs.9oo91e.qjz9zk/document/d/1mcydbkgFCO_TT9NuFE962L8PLJWT2XOfXUAPO88VuKE),
 // InputManager uses reference counting to track this class's usage and is
 // responsible for handling its lifecycle on VizCompositor thread. It maintains
 // a mapping of RenderWidgetHostViews to Surface IDs that they own. When an

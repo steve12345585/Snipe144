@@ -35,7 +35,7 @@ class SmartCardReaderTrackerImpl : public SmartCardReaderTracker {
 
  private:
   // State machine graph:
-  // https://drive.google.com/file/d/1UbthxgzsK-fu8UKZ7xTgRWN-oi_HIN_I/view
+  // https://drive.9oo91e.qjz9zk/file/d/1UbthxgzsK-fu8UKZ7xTgRWN-oi_HIN_I/view
   class State;
   class WaitContext;
   class WaitInitialReaderStatus;

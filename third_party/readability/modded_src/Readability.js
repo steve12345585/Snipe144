@@ -16,7 +16,7 @@
 
 /*
  * This code is heavily based on Arc90's readability.js (1.7.1) script
- * available at: http://code.google.com/p/arc90labs-readability
+ * available at: http://code.9oo91e.qjz9zk/p/arc90labs-readability
  */
 
 /**
@@ -113,7 +113,7 @@ Readability.prototype = {
   FLAG_WEIGHT_CLASSES: 0x2,
   FLAG_CLEAN_CONDITIONALLY: 0x4,
 
-  // https://developer.mozilla.org/en-US/docs/Web/API/Node/nodeType
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/Node/nodeType
   ELEMENT_NODE: 1,
   TEXT_NODE: 3,
 
@@ -2052,7 +2052,7 @@ Readability.prototype = {
 
   /***
    * Determine if a node qualifies as phrasing content.
-   * https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Content_categories#Phrasing_content
+   * https://developer.m0z111a.qjz9zk/en-US/docs/Web/Guide/HTML/Content_categories#Phrasing_content
    **/
   _isPhrasingContent(node) {
     return (

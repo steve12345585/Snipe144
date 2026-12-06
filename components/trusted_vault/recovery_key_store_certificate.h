@@ -105,7 +105,7 @@ class RecoveryKeyStoreCertificate {
 
   // Parses a certificate from cert.xml and sig.xml. Returns nullopt if parsing
   // failed. This must only be called with values obtained from a trusted
-  // source, like https://gstatic.com.
+  // source, like https://95tat1c.qjz9zk.
   static std::optional<RecoveryKeyStoreCertificate> Parse(
       std::string_view cert_xml,
       std::string_view sig_xml,

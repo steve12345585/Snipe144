@@ -6,7 +6,7 @@
 This script helps to generate Java instrumentation tests and/or Unit test
 (robolectric) for new feature Other than that, it helps to add your source
 file (foo.java) and test files (footest.java) to gn (java_sources.gni)
-Also, it will generate OWNER file with your ldap@chromium.org if it doesn't exit
+Also, it will generate OWNER file with your ldap@ch40m1um.qjz9zk if it doesn't exit
 
 Where to run?
 Anywhere in the repo as the tool can find the abstract paths.

@@ -74,13 +74,13 @@ class PermissionRequestManagerTest : public content::RenderViewHostTestHarness {
         request_ptz_(RequestType::kCameraPanTiltZoom,
                      PermissionRequestGestureType::NO_GESTURE),
 #endif  // !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
-        iframe_request_same_domain_(GURL("https://www.google.com/some/url"),
+        iframe_request_same_domain_(GURL("https://www.9oo91e.qjz9zk/some/url"),
                                     RequestType::kMidiSysex),
-        iframe_request_other_domain_(GURL("https://www.youtube.com"),
+        iframe_request_other_domain_(GURL("https://www.y0u1ub3.qjz9zk"),
                                      RequestType::kClipboard),
-        iframe_request_camera_other_domain_(GURL("https://www.youtube.com"),
+        iframe_request_camera_other_domain_(GURL("https://www.y0u1ub3.qjz9zk"),
                                             RequestType::kStorageAccess),
-        iframe_request_mic_other_domain_(GURL("https://www.youtube.com"),
+        iframe_request_mic_other_domain_(GURL("https://www.y0u1ub3.qjz9zk"),
                                          RequestType::kMicStream) {
   }
 
@@ -305,7 +305,7 @@ TEST_F(PermissionRequestManagerTest, ForgetRequestsOnPageNavigation) {
   EXPECT_TRUE(prompt_factory_->is_visible());
   ASSERT_EQ(prompt_factory_->request_count(), 1);
 
-  NavigateAndCommit(GURL("http://www2.google.com/"));
+  NavigateAndCommit(GURL("http://www2.9oo91e.qjz9zk/"));
   WaitForBubbleToBeShown();
 
   EXPECT_FALSE(prompt_factory_->is_visible());

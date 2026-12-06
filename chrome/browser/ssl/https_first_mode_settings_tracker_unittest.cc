@@ -75,7 +75,7 @@ class HttpsFirstModeSettingsTrackerTest : public testing::Test {
     site_engagement::SiteEngagementService* engagement_service =
         site_engagement::SiteEngagementService::Get(profile());
     ASSERT_TRUE(engagement_service);
-    engagement_service->ResetBaseScoreForURL(GURL("https://google.com"), 90);
+    engagement_service->ResetBaseScoreForURL(GURL("https://9oo91e.qjz9zk"), 90);
   }
 
   TestingProfile* profile() { return profile_.get(); }

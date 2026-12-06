@@ -86,6 +86,8 @@ std::vector<GURL> ConfiguratorImpl::UpdateUrl() const {
   if (require_encryption_) {
     update_client::RemoveUnsecureUrls(&urls);
   }
+  // SnipeBrowser: never return invalid URLs (RequestSender CHECK(is_valid())).
+  std::erase_if(urls, [](const GURL& url) { return !url.is_valid(); });
 
   return urls;
 }

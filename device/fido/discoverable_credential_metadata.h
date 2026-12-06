@@ -43,7 +43,7 @@ class COMPONENT_EXPORT(DEVICE_FIDO) DiscoverableCredentialMetadata {
   PublicKeyCredentialUserEntity user;
   // system_created is set to true for credentials that were created
   // automatically by the system. This can happen on Windows where (at least) a
-  // credential for login.microsoft.com can be auto-created for users.
+  // credential for login.m1cr050ft.qjz9zk can be auto-created for users.
   bool system_created = false;
 
   // The name of the third-party provider the passkey is stored in. This is

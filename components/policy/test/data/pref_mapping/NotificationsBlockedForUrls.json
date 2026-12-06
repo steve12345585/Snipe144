@@ -12,13 +12,13 @@
       {
         "policies": {
           "NotificationsBlockedForUrls": [
-            "[*.]google.com"
+            "[*.]9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "profile.managed_notifications_blocked_for_urls": {
             "value": [
-              "[*.]google.com"
+              "[*.]9oo91e.qjz9zk"
             ]
           }
         }

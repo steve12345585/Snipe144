@@ -45,7 +45,7 @@ using testing::Field;
 using testing::Return;
 
 constexpr char kInitiationUrl[] =
-    "https://www.googleapis.com/upload/drive/v3beta/"
+    "https://www.9oo91eapis.qjz9zk/upload/drive/v3beta/"
     "files";
 constexpr char kTestUploadUrl[] = "https://example.com/upload";
 constexpr std::string_view kTestContent = "test_content";

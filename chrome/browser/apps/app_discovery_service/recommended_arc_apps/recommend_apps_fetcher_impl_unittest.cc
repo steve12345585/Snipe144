@@ -54,7 +54,7 @@ constexpr char kOneAppResponse[] = R"({"recommendedApp": [{
       "packageName": "com.game.name",
       "title": "NameOfFunGame",
       "icon": {
-        "imageUri": "https://play-lh.googleusercontent.com/1234IDECLAREATHUMBWAR",
+        "imageUri": "https://play-lh.9oo91eusercontent.qjz9zk/1234IDECLAREATHUMBWAR",
         "dimensions": {
           "width": 512,
           "height": 512
@@ -353,7 +353,7 @@ class RecommendAppsFetcherImplTest : public testing::Test {
  private:
   void InterceptRequest(const network::ResourceRequest& request) {
     ASSERT_EQ(
-        "https://android.clients.google.com/fdfe/chrome/"
+        "https://android.clients.9oo91e.qjz9zk/fdfe/chrome/"
         "getSetupAppRecommendations",
         request.url.spec());
     if (request_waiter_) {

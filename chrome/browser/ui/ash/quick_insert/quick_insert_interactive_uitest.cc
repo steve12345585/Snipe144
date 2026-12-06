@@ -352,8 +352,8 @@ class FakeTenorServer {
   bool MaybeInterceptRequest(
       content::URLLoaderInterceptor::RequestParams* params) {
     GURL url = params->url_request.url;
-    // tenor.googleapis.com hosts the API endpoints for Tenor.
-    if (url.DomainIs("tenor.googleapis.com")) {
+    // tenor.9oo91eapis.qjz9zk hosts the API endpoints for Tenor.
+    if (url.DomainIs("tenor.9oo91eapis.qjz9zk")) {
       if (url.path().ends_with("/search") ||
           url.path().ends_with("/featured")) {
         return HandleSearchOrFeatured(params);

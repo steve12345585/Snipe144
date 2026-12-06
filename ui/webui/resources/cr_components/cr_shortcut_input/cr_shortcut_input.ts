@@ -192,7 +192,7 @@ export class CrShortcutInputElement extends CrShortcutInputElementBase {
 
     // Don't allow both Ctrl and Alt in the same keybinding. Profile saved
     // shortcuts convert command to Ctrl so command + alt is not allowed either.
-    // See https://devblogs.microsoft.com/oldnewthing/20040329-00/?p=40003 for
+    // See https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20040329-00/?p=40003 for
     // more information.
     // TODO(devlin): This really should go in hasValidModifiers,
     // but that requires updating the existing page as well.

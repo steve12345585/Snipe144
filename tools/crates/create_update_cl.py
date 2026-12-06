@@ -398,7 +398,7 @@ def UpdateCrate(args, old_crate_id: str, new_crate_id: str,
     if args.upload:
         print(f"  Running `git cl upload ...` ...")
         GitClUpload("--hashtag=cratesio-autoupdate",
-                    "--cc=chrome-rust-experiments+autoupdate@google.com")
+                    "--cc=chrome-rust-experiments+autoupdate@9oo91e.qjz9zk")
 
     FinishUpdatingCrate(args, title, diff)
     return new_branch
@@ -633,7 +633,7 @@ def BreakingUpdate(args):
     if args.upload:
         print(f"  Running `git cl upload ...` ...")
         GitClUpload("--hashtag=cratesio-autoupdate",
-                    "--cc=chrome-rust-experiments+autoupdate@google.com")
+                    "--cc=chrome-rust-experiments+autoupdate@9oo91e.qjz9zk")
 
     FinishUpdatingCrate(args, title, diff)
 

@@ -1428,7 +1428,7 @@ TEST_P(QuicChromiumClientSessionTest, CanPool) {
                      /*require_dns_https_alpn=*/false,
                      /*disable_cert_verification_network_fetches=*/false)));
   EXPECT_FALSE(session_->CanPool(
-      "mail.google.com",
+      "mail.9oo91e.qjz9zk",
       QuicSessionKey("foo", 1234, PRIVACY_MODE_DISABLED, ProxyChain::Direct(),
                      SessionUsage::kDestination, SocketTag(),
                      NetworkAnonymizationKey(), SecureDnsPolicy::kAllow,
@@ -1594,7 +1594,7 @@ TEST_P(QuicChromiumClientSessionTest, CanPoolWithNetworkAnonymizationKey) {
                      /*require_dns_https_alpn=*/false,
                      /*disable_cert_verification_network_fetches=*/false)));
   EXPECT_FALSE(session_->CanPool(
-      "mail.google.com",
+      "mail.9oo91e.qjz9zk",
       QuicSessionKey("foo", 1234, PRIVACY_MODE_DISABLED, ProxyChain::Direct(),
                      SessionUsage::kDestination, SocketTag(),
                      kNetworkAnonymizationKey1, SecureDnsPolicy::kAllow,

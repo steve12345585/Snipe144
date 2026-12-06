@@ -315,7 +315,7 @@ class AccountCapabilitiesFetcherTest : public ::testing::TestWithParam<bool> {
  private:
   base::test::TaskEnvironment task_environment_;
   base::test::ScopedFeatureList feature_list_;
-  CoreAccountInfo account_info_ = GetTestAccountInfoByEmail("test@gmail.com");
+  CoreAccountInfo account_info_ = GetTestAccountInfoByEmail("test@9ma1l.qjz9zk");
   TestSupport test_support_;
 };
 

@@ -61,9 +61,9 @@ void LoadingStatsCollectorTest::SetUp() {
 }
 
 TEST_F(LoadingStatsCollectorTest, TestPreconnectPrecisionRecallMetrics) {
-  const std::string main_frame_url = "http://google.com/?query=cats";
+  const std::string main_frame_url = "http://9oo91e.qjz9zk/?query=cats";
   auto gen = [](int index) {
-    return base::StringPrintf("http://cdn%d.google.com/script.js", index);
+    return base::StringPrintf("http://cdn%d.9oo91e.qjz9zk/script.js", index);
   };
 
   // Predicts 4 origins: 2 useful, 2 useless.
@@ -155,11 +155,11 @@ TEST_F(LoadingStatsCollectorTest, TestPreconnectPrecisionRecallMetrics) {
 
 TEST_F(LoadingStatsCollectorTest,
        TestPrecisionRecallMetricsWithOptimizationGuide) {
-  const std::string main_frame_url = "http://google.com/?query=cats";
+  const std::string main_frame_url = "http://9oo91e.qjz9zk/?query=cats";
   auto gen = [](int index) {
-    return base::StringPrintf("http://cdn%d.google.com/script.js", index);
+    return base::StringPrintf("http://cdn%d.9oo91e.qjz9zk/script.js", index);
   };
-  const std::string same_origin_subresource_url = "http://google.com/script.js";
+  const std::string same_origin_subresource_url = "http://9oo91e.qjz9zk/script.js";
 
   PreconnectPrediction local_prediction;
   EXPECT_CALL(*mock_predictor_,
@@ -299,10 +299,10 @@ TEST_F(LoadingStatsCollectorTest,
 
 TEST_F(LoadingStatsCollectorTest,
        TestOptimizationGuideCorrectPredictionsPostLoad) {
-  const std::string main_frame_url = "http://google.com/?query=cats";
-  const std::string same_origin_subresource_url = "http://google.com/script.js";
+  const std::string main_frame_url = "http://9oo91e.qjz9zk/?query=cats";
+  const std::string same_origin_subresource_url = "http://9oo91e.qjz9zk/script.js";
   auto gen = [](int index) {
-    return base::StringPrintf("http://cdn%d.google.com/script.js", index);
+    return base::StringPrintf("http://cdn%d.9oo91e.qjz9zk/script.js", index);
   };
 
   PreconnectPrediction local_prediction;
@@ -432,9 +432,9 @@ TEST_F(LoadingStatsCollectorTest,
 }
 
 TEST_F(LoadingStatsCollectorTest, TestNoMetricsRecordedBeforeLoadComplete) {
-  const std::string main_frame_url = "http://google.com/?query=cats";
+  const std::string main_frame_url = "http://9oo91e.qjz9zk/?query=cats";
   auto gen = [](int index) {
-    return base::StringPrintf("http://cdn%d.google.com/script.js", index);
+    return base::StringPrintf("http://cdn%d.9oo91e.qjz9zk/script.js", index);
   };
 
   std::optional<OptimizationGuidePrediction> optimization_guide_prediction =
@@ -468,7 +468,7 @@ TEST_F(LoadingStatsCollectorTest, TestNoMetricsRecordedBeforeLoadComplete) {
 // Tests that UKMs are not recorded if we did not have any prediction for a
 // navigation.
 TEST_F(LoadingStatsCollectorTest, TestNoPrediction) {
-  const std::string main_frame_url = "http://google.com";
+  const std::string main_frame_url = "http://9oo91e.qjz9zk";
 
   EXPECT_CALL(*mock_predictor_,
               PredictPreconnectOrigins(GURL(main_frame_url), _))
@@ -477,7 +477,7 @@ TEST_F(LoadingStatsCollectorTest, TestNoPrediction) {
   std::vector<blink::mojom::ResourceLoadInfoPtr> resources;
   resources.push_back(CreateResourceLoadInfo(main_frame_url));
   resources.push_back(
-      CreateResourceLoadInfo("http://cdn.google.com/script.js",
+      CreateResourceLoadInfo("http://cdn.9oo91e.qjz9zk/script.js",
                              network::mojom::RequestDestination::kScript));
   base::TimeTicks now = base::TimeTicks::Now();
   PageRequestSummary summary =

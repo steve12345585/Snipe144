@@ -238,7 +238,7 @@ class WebAuthnAutofillIntegrationTest : public CertVerifierBrowserTest {
         std::make_unique<IdentityTestEnvironmentProfileAdaptor>(
             browser()->profile());
     identity_test_env_adaptor_->identity_test_env()->SetPrimaryAccount(
-        "test@gmail.com", signin::ConsentLevel::kSync);
+        "test@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
 
     delegate_observer_ = std::make_unique<DelegateObserver>(this);
     ChromeAuthenticatorRequestDelegate::SetGlobalObserverForTesting(

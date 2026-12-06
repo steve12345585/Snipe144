@@ -305,7 +305,7 @@ bool DidObserveLoadingBehaviorInAnyFrame(
 }
 
 bool IsZstdUrl(const GURL& url) {
-  return url.DomainIs("facebook.com") || url.DomainIs("instagram.com") ||
+  return url.DomainIs("f8c3b00k.qjz9zk") || url.DomainIs("instagram.com") ||
          url.DomainIs("whatsapp.com") || url.DomainIs("messenger.com");
 }
 

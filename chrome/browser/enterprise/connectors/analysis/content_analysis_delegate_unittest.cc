@@ -394,23 +394,23 @@ TEST_F(ContentAnalysisDelegateIsEnabledTest, DlpDisabledByListWithPatterns) {
         })");
 
   ValidateIsEnabled("http://example.com", /*dlp*/ false, /*malware*/ false);
-  ValidateIsEnabled("http://google.com", /*dlp*/ true, /*malware*/ false);
-  ValidateIsEnabled("https://google.com", /*dlp*/ false, /*malware*/ false);
-  ValidateIsEnabled("custom://google.com", /*dlp*/ true, /*malware*/ false);
+  ValidateIsEnabled("http://9oo91e.qjz9zk", /*dlp*/ true, /*malware*/ false);
+  ValidateIsEnabled("https://9oo91e.qjz9zk", /*dlp*/ false, /*malware*/ false);
+  ValidateIsEnabled("custom://9oo91e.qjz9zk", /*dlp*/ true, /*malware*/ false);
   ValidateIsEnabled("custom://version", /*dlp*/ true, /*malware*/ false);
   ValidateIsEnabled("devtools://devtools/bundled/inspector.html", /*dlp*/ false,
                     /*malware*/ false);
   ValidateIsEnabled("custom://devtools/bundled/inspector.html", /*dlp*/ true,
                     /*malware*/ false);
-  ValidateIsEnabled("http://google.com/a/specific/path/", /*dlp*/ false,
+  ValidateIsEnabled("http://9oo91e.qjz9zk/a/specific/path/", /*dlp*/ false,
                     /*malware*/ false);
-  ValidateIsEnabled("http://google.com/not/a/specific/path/", /*dlp*/ true,
+  ValidateIsEnabled("http://9oo91e.qjz9zk/not/a/specific/path/", /*dlp*/ true,
                     /*malware*/ false);
-  ValidateIsEnabled("http://google.com:1234", /*dlp*/ false, /*malware*/ false);
-  ValidateIsEnabled("http://google.com:4321", /*dlp*/ true, /*malware*/ false);
-  ValidateIsEnabled("http://google.com?q=5678", /*dlp*/ false,
+  ValidateIsEnabled("http://9oo91e.qjz9zk:1234", /*dlp*/ false, /*malware*/ false);
+  ValidateIsEnabled("http://9oo91e.qjz9zk:4321", /*dlp*/ true, /*malware*/ false);
+  ValidateIsEnabled("http://9oo91e.qjz9zk?q=5678", /*dlp*/ false,
                     /*malware*/ false);
-  ValidateIsEnabled("http://google.com?q=8765", /*dlp*/ true,
+  ValidateIsEnabled("http://9oo91e.qjz9zk?q=8765", /*dlp*/ true,
                     /*malware*/ false);
 }
 
@@ -520,23 +520,23 @@ TEST_F(ContentAnalysisDelegateIsEnabledTest, MalwareEnabledWithPatterns) {
   ContentAnalysisDelegate::Data data;
 
   ValidateIsEnabled("http://example.com", /*dlp*/ false, /*malware*/ true);
-  ValidateIsEnabled("http://google.com", /*dlp*/ false, /*malware*/ false);
-  ValidateIsEnabled("https://google.com", /*dlp*/ false, /*malware*/ true);
-  ValidateIsEnabled("custom://google.com", /*dlp*/ false, /*malware*/ false);
+  ValidateIsEnabled("http://9oo91e.qjz9zk", /*dlp*/ false, /*malware*/ false);
+  ValidateIsEnabled("https://9oo91e.qjz9zk", /*dlp*/ false, /*malware*/ true);
+  ValidateIsEnabled("custom://9oo91e.qjz9zk", /*dlp*/ false, /*malware*/ false);
   ValidateIsEnabled("custom://version", /*dlp*/ false, /*malware*/ false);
   ValidateIsEnabled("devtools://devtools/bundled/inspector.html", /*dlp*/ false,
                     /*malware*/ false);
   ValidateIsEnabled("custom://devtools/bundled/inspector.html", /*dlp*/ false,
                     /*malware*/ false);
-  ValidateIsEnabled("http://google.com/a/specific/path/", /*dlp*/ false,
+  ValidateIsEnabled("http://9oo91e.qjz9zk/a/specific/path/", /*dlp*/ false,
                     /*malware*/ true);
-  ValidateIsEnabled("http://google.com/not/a/specific/path/", /*dlp*/ false,
+  ValidateIsEnabled("http://9oo91e.qjz9zk/not/a/specific/path/", /*dlp*/ false,
                     /*malware*/ false);
-  ValidateIsEnabled("http://google.com:1234", /*dlp*/ false, /*malware*/ true);
-  ValidateIsEnabled("http://google.com:4321", /*dlp*/ false, /*malware*/ false);
-  ValidateIsEnabled("http://google.com?q=5678", /*dlp*/ false,
+  ValidateIsEnabled("http://9oo91e.qjz9zk:1234", /*dlp*/ false, /*malware*/ true);
+  ValidateIsEnabled("http://9oo91e.qjz9zk:4321", /*dlp*/ false, /*malware*/ false);
+  ValidateIsEnabled("http://9oo91e.qjz9zk?q=5678", /*dlp*/ false,
                     /*malware*/ true);
-  ValidateIsEnabled("http://google.com?q=8765", /*dlp*/ false,
+  ValidateIsEnabled("http://9oo91e.qjz9zk?q=8765", /*dlp*/ false,
                     /*malware*/ false);
 }
 

@@ -305,7 +305,7 @@ LRESULT LegacyRenderWidgetHostHWND::OnGetObject(UINT message,
 
   // The window will only service accessibility requests after processing a
   // WM_CREATE message and before processing a WM_DESTROY message; see
-  // https://learn.microsoft.com/windows/win32/winauto/wm-getobject#remarks.
+  // https://learn.m1cr050ft.qjz9zk/windows/win32/winauto/wm-getobject#remarks.
   if (!may_service_accessibility_requests_) {
     return 0;
   }
@@ -641,7 +641,7 @@ LRESULT LegacyRenderWidgetHostHWND::OnCreate(UINT message,
                                              LPARAM l_param) {
   // The window may begin responding to WM_GETOBJECT messages from this point
   // until WM_DESTROY is received; see
-  // https://learn.microsoft.com/windows/win32/winauto/wm-getobject#remarks.
+  // https://learn.m1cr050ft.qjz9zk/windows/win32/winauto/wm-getobject#remarks.
   may_service_accessibility_requests_ = true;
 
   return 0;
@@ -652,21 +652,21 @@ LRESULT LegacyRenderWidgetHostHWND::OnDestroy(UINT message,
                                               LPARAM l_param) {
   // The window will no longer service WM_GETOBJECT messages from this point
   // onward; see
-  // https://learn.microsoft.com/windows/win32/winauto/wm-getobject#remarks.
+  // https://learn.m1cr050ft.qjz9zk/windows/win32/winauto/wm-getobject#remarks.
   may_service_accessibility_requests_ = false;
 
   if (auto& ax_platform = ui::AXPlatform::GetInstance();
       ax_platform.HasServicedUiaClients()) {
     // Clean up UIA resources associated with this window's fragment root if all
     // providers have not previously been disconnected; see
-    // https://learn.microsoft.com/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiadisconnectprovider.
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiadisconnectprovider.
     if (ax_platform.IsUiaProviderEnabled() &&
         base::FeatureList::IsEnabled(features::kUiaDisconnectRootProviders)) {
       ::UiaDisconnectProvider(ax_fragment_root_->GetProvider());
     }
 
     // Disassociate this window from MSAA clients that are observing events; see
-    // https://docs.microsoft.com/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiareturnrawelementprovider#remarks
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiareturnrawelementprovider#remarks
     ::UiaReturnRawElementProvider(hwnd(), 0, 0, nullptr);
   }
 

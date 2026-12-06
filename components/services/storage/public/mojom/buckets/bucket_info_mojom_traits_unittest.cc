@@ -24,7 +24,7 @@ TEST(BucketInfoMojomTraitsTest, SerializeAndDeserialize) {
           blink::mojom::BucketDurability::kRelaxed),
       BucketInfo(
           BucketId(123),
-          blink::StorageKey::CreateFromStringForTesting("http://google.com/"),
+          blink::StorageKey::CreateFromStringForTesting("http://9oo91e.qjz9zk/"),
           "inbox", base::Time::Now() + base::Days(1), 100, true,
           blink::mojom::BucketDurability::kStrict),
       BucketInfo(

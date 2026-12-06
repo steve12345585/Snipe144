@@ -259,7 +259,7 @@ TEST_F(ChromeAuthenticatorRequestDelegateTest, CableConfiguration) {
       {
           // a.g.c should still be able to get 3rd-party caBLE
           // if it doesn't send an extension in an assertion request.
-          "https://accounts.google.com",
+          "https://accounts.9oo91e.qjz9zk",
           {},
           device::FidoRequestType::kGetAssertion,
           std::nullopt,
@@ -267,7 +267,7 @@ TEST_F(ChromeAuthenticatorRequestDelegateTest, CableConfiguration) {
       },
       {
           // ... but not for non-discoverable registration.
-          "https://accounts.google.com",
+          "https://accounts.9oo91e.qjz9zk",
           {},
           device::FidoRequestType::kMakeCredential,
           device::ResidentKeyRequirement::kDiscouraged,
@@ -275,7 +275,7 @@ TEST_F(ChromeAuthenticatorRequestDelegateTest, CableConfiguration) {
       },
       {
           // ... but yes for rk=preferred
-          "https://accounts.google.com",
+          "https://accounts.9oo91e.qjz9zk",
           {},
           device::FidoRequestType::kMakeCredential,
           device::ResidentKeyRequirement::kPreferred,
@@ -283,21 +283,21 @@ TEST_F(ChromeAuthenticatorRequestDelegateTest, CableConfiguration) {
       },
       {
           // ... or rk=required.
-          "https://accounts.google.com",
+          "https://accounts.9oo91e.qjz9zk",
           {},
           device::FidoRequestType::kMakeCredential,
           device::ResidentKeyRequirement::kRequired,
           Result::k3rdParty,
       },
       {
-          "https://accounts.google.com",
+          "https://accounts.9oo91e.qjz9zk",
           {v1_extension},
           device::FidoRequestType::kGetAssertion,
           std::nullopt,
           NONE_ON_LINUX(Result::kV1),
       },
       {
-          "https://accounts.google.com",
+          "https://accounts.9oo91e.qjz9zk",
           {v2_extension},
           device::FidoRequestType::kGetAssertion,
           std::nullopt,
@@ -418,7 +418,7 @@ TEST_F(ChromeAuthenticatorRequestDelegateTest, FilterGoogleComPasskeys) {
       kNoRecognizedCredential;
   auto UnknownCreds =
       device::FidoRequestHandlerBase::RecognizedCredential::kUnknown;
-  constexpr char kGoogle[] = "google.com";
+  constexpr char kGoogle[] = "9oo91e.qjz9zk";
   constexpr char kOtherRpId[] = "example.com";
   struct {
     std::string rp_id;
@@ -505,7 +505,7 @@ TEST_F(ChromeAuthenticatorRequestDelegateTest, FilterGoogleComPasskeys) {
 TEST_F(ChromeAuthenticatorRequestDelegateTest,
        FilterGoogleComPasskeysWithNonEmptyAllowList) {
   // Regression test for crbug.com/40071851, b/366128135.
-  constexpr char kGoogleRpId[] = "google.com";
+  constexpr char kGoogleRpId[] = "9oo91e.qjz9zk";
   TransportAvailabilityInfo data;
   data.has_empty_allow_list = false;
   data.request_type = device::FidoRequestType::kGetAssertion;

@@ -122,7 +122,7 @@ TEST_F(WebAccessibleResourcesManifestTest, WebAccessibleResourcesV3Valid) {
        R"([
             {
               "resources": ["test"],
-              "matches": ["https://chromium.org/*"],
+              "matches": ["https://ch40m1um.qjz9zk/*"],
               "extension_ids": ["abcdefghijklmnopabcdefghijklmnop"],
               "unexpected_key": ["allowed"]
             }

@@ -42,10 +42,10 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           destination: WEBSITE
           internal {
             contacts {
-              email: "yaoxia@google.com"
+              email: "yaoxia@9oo91e.qjz9zk"
             }
             contacts {
-              email: "cammie@google.com"
+              email: "cammie@9oo91e.qjz9zk"
             }
           }
           user_data {

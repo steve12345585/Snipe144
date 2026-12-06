@@ -38,7 +38,7 @@ unsigned int RegisterClipboardFormatChecked(const wchar_t* format) {
 
 // ClipboardFormatType implementation.
 // Windows formats are backed by "Clipboard Formats", documented here:
-// https://docs.microsoft.com/en-us/windows/win32/dataxchg/clipboard-formats
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/dataxchg/clipboard-formats
 ClipboardFormatType::ClipboardFormatType() = default;
 
 ClipboardFormatType::ClipboardFormatType(UINT native_format)

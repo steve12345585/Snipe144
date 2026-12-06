@@ -55,7 +55,7 @@ namespace {
 
 // TODO: b/330936766 - Prioritise "earlier" domains in this list.
 constexpr auto kGoogleCorpGotoHosts = base::MakeFixedFlatSet<std::string_view>(
-    {"goto2.corp.google.com", "goto.corp.google.com", "goto.google.com", "go"});
+    {"goto2.corp.9oo91e.qjz9zk", "goto.corp.9oo91e.qjz9zk", "goto.9oo91e.qjz9zk", "go"});
 
 constexpr int kMaxGifsToSearch = 25;
 

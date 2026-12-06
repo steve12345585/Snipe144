@@ -287,10 +287,10 @@ TEST_F(LongScreenshotsTabServiceTest, CaptureTabFailed) {
 }
 
 TEST_F(LongScreenshotsTabServiceTest, AmpPageDetection) {
-  GURL amp_url("https://www.google.com/amp/s/example");
+  GURL amp_url("https://www.9oo91e.qjz9zk/amp/s/example");
   GURL amp_cahe_url(
       "https://www-example-com.cdn.ampproject.org/c/www.example.com");
-  GURL google_news_url("https://news.google.com/articles/foo");
+  GURL google_news_url("https://news.9oo91e.qjz9zk/articles/foo");
   GURL non_amp_url("https://foo.com/amp/bar/");
 
   ASSERT_TRUE(TabService_IsAmpUrl(amp_url));

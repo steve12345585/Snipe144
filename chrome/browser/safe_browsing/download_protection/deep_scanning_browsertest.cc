@@ -78,10 +78,10 @@ namespace safe_browsing {
 
 namespace {
 
-constexpr char kUserName[] = "test@chromium.org";
+constexpr char kUserName[] = "test@ch40m1um.qjz9zk";
 
 constexpr char kResumableUploadUrl[] =
-    "http://uploads.google.com?upload_id=ABC&upload_protocol=resumable";
+    "http://uploads.9oo91e.qjz9zk?upload_id=ABC&upload_protocol=resumable";
 
 constexpr int64_t kSingleChunkObfuscationOverhead =
     enterprise_obfuscation::kKeySize + enterprise_obfuscation::kNonceSize +
@@ -298,10 +298,10 @@ class DownloadDeepScanningBrowserTestBase
   void PrepareConnectorUrl(const std::vector<std::string>& tags) {
     if (is_consumer_) {
       connector_url_ =
-          "https://safebrowsing.google.com/safebrowsing/uploads/consumer";
+          "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/consumer";
     } else {
       connector_url_ =
-          "https://safebrowsing.google.com/safebrowsing/uploads/"
+          "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/"
           "scan?device_token=dm_token&connector=OnFileDownloaded";
       for (const std::string& tag : tags) {
         connector_url_ += ("&tag=" + tag);

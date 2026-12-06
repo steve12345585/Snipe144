@@ -54,14 +54,14 @@ TEST_F(WalletablePermissionUtilsTest, OptInStatus_NullIdentityManager) {
 
 TEST_F(WalletablePermissionUtilsTest, OptInStatus_SignedInDefault) {
   identity_test_env().MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   EXPECT_FALSE(
       GetWalletablePassDetectionOptInStatus(prefs(), identity_manager()));
 }
 
 TEST_F(WalletablePermissionUtilsTest, OptInStatus_SetAndGet) {
   identity_test_env().MakePrimaryAccountAvailable(
-      "test@gmail.com", signin::ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   SetWalletablePassDetectionOptInStatus(prefs(), identity_manager(), true);
   EXPECT_TRUE(
@@ -75,7 +75,7 @@ TEST_F(WalletablePermissionUtilsTest, OptInStatus_SetAndGet) {
 #if !BUILDFLAG(IS_CHROMEOS)  // Signing out does not work on ChromeOS.
 TEST_F(WalletablePermissionUtilsTest, OptInStatus_TiedToAccount) {
   AccountInfo account1 = identity_test_env().MakePrimaryAccountAvailable(
-      "test1@gmail.com", signin::ConsentLevel::kSignin);
+      "test1@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   SetWalletablePassDetectionOptInStatus(prefs(), identity_manager(), true);
   EXPECT_TRUE(
       GetWalletablePassDetectionOptInStatus(prefs(), identity_manager()));
@@ -87,7 +87,7 @@ TEST_F(WalletablePermissionUtilsTest, OptInStatus_TiedToAccount) {
 
   // Sign in with a different account.
   identity_test_env().MakePrimaryAccountAvailable(
-      "test2@gmail.com", signin::ConsentLevel::kSignin);
+      "test2@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   EXPECT_FALSE(
       GetWalletablePassDetectionOptInStatus(prefs(), identity_manager()));
 
@@ -131,7 +131,7 @@ TEST_F(WalletablePermissionUtilsForEligibilityTest,
 TEST_F(WalletablePermissionUtilsForEligibilityTest,
        IsEligibleForWalletablePassDetection_EmptyCountry) {
   identity_test_env().MakePrimaryAccountAvailable(
-      "test @gmail.com", signin::ConsentLevel::kSignin);
+      "test @9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   EXPECT_TRUE(IsEligibleForWalletablePassDetection(identity_manager(),
                                                    GeoIpCountryCode("")));
@@ -140,7 +140,7 @@ TEST_F(WalletablePermissionUtilsForEligibilityTest,
 TEST_F(WalletablePermissionUtilsForEligibilityTest,
        IsEligibleForWalletablePassDetection_CountryInAllowlist) {
   identity_test_env().MakePrimaryAccountAvailable(
-      "test @gmail.com", signin::ConsentLevel::kSignin);
+      "test @9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   EXPECT_TRUE(IsEligibleForWalletablePassDetection(identity_manager(),
                                                    GeoIpCountryCode("US")));
@@ -149,7 +149,7 @@ TEST_F(WalletablePermissionUtilsForEligibilityTest,
 TEST_F(WalletablePermissionUtilsForEligibilityTest,
        IsEligibleForWalletablePassDetection_CountryNotInAllowlist) {
   identity_test_env().MakePrimaryAccountAvailable(
-      "test @gmail.com", signin::ConsentLevel::kSignin);
+      "test @9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   EXPECT_FALSE(IsEligibleForWalletablePassDetection(identity_manager(),
                                                     GeoIpCountryCode("CA")));
@@ -160,7 +160,7 @@ TEST_F(WalletablePermissionUtilsForEligibilityTest,
   base::test::ScopedFeatureList feature_list;
   feature_list.InitAndDisableFeature(kWalletablePassDetection);
   identity_test_env().MakePrimaryAccountAvailable(
-      "test @gmail.com", signin::ConsentLevel::kSignin);
+      "test @9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
   EXPECT_FALSE(IsEligibleForWalletablePassDetection(identity_manager(),
                                                     GeoIpCountryCode("US")));

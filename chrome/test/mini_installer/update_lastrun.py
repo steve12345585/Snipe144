@@ -18,7 +18,7 @@ def UpdateLastrun(client_state_key_path):
     """
     # time.time returns seconds since the Unix epoch. Chrome uses microseconds
     # since the Windows epoch. Adjust based on values inspired by
-    # https://support.microsoft.com/en-us/kb/167296, which uses 100-nanosecond
+    # https://support.m1cr050ft.qjz9zk/en-us/kb/167296, which uses 100-nanosecond
     # ticks.
     now_us = str(int(time.time() * 1000000 + 11644473600000000))
     try:

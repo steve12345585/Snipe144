@@ -17,7 +17,7 @@ namespace input {
 // running on Android V+. AInputReceiver allows receiving input through
 // registered callbacks. NDK documentation for these APIs is not yet live but we
 // can find the relevant methods and comments here:
-// https://cs.android.com/android/platform/superproject/main/+/main:frameworks/native/include/android/surface_control_input_receiver.h
+// https://cs.8n6r01d.qjz9zk/android/platform/superproject/main/+/main:frameworks/native/include/android/surface_control_input_receiver.h
 
 class COMPONENT_EXPORT(INPUT) ScopedInputReceiver {
  public:

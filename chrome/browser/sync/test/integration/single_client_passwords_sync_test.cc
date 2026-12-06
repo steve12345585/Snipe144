@@ -666,11 +666,11 @@ IN_PROC_BROWSER_TEST_F(SingleClientPasswordsWithAccountStorageSyncTest,
                   ElementsAre(MatchesLocalDataItemModel(
                       /*id=*/_,
                       syncer::LocalDataItemModel::PageUrlIcon(
-                          GURL("http://fake-signon-realm.google.com/0")),
-                      /*title=*/"fake-signon-realm.google.com",
+                          GURL("http://fake-signon-realm.9oo91e.qjz9zk/0")),
+                      /*title=*/"fake-signon-realm.9oo91e.qjz9zk",
                       /*subtitle=*/"username0")),
                   /*item_count=*/1u,
-                  /*domains=*/ElementsAre("fake-signon-realm.google.com"),
+                  /*domains=*/ElementsAre("fake-signon-realm.9oo91e.qjz9zk"),
                   /*domain_count=*/1u));
 }
 

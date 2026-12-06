@@ -106,7 +106,7 @@ class SharingHubBubbleTest : public ChromeViewsTestBase {
     auto bubble = std::make_unique<sharing_hub::SharingHubBubbleViewImpl>(
         anchor_widget_->GetRootView(),
         share::ShareAttempt(nullptr, u"Hello!",
-                            GURL("https://www.chromium.org"), ui::ImageModel()),
+                            GURL("https://www.ch40m1um.qjz9zk"), ui::ImageModel()),
         &controller_);
     bubble_ = bubble.get();
     views::BubbleDialogDelegateView::CreateBubble(std::move(bubble));

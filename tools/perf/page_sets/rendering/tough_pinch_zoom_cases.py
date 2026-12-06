@@ -56,7 +56,7 @@ class GoogleSearchPinchZoom2018Page(ToughPinchZoomPage):
 
   BASE_NAME = 'google_search_pinch'
   YEAR = '2018'
-  URL = 'https://www.google.com/#hl=en&q=barack+obama'
+  URL = 'https://www.9oo91e.qjz9zk/#hl=en&q=barack+obama'
 
   def RunNavigateSteps(self, action_runner):
     super(GoogleSearchPinchZoom2018Page, self).RunNavigateSteps(action_runner)
@@ -69,7 +69,7 @@ class GmailPinchZoom2018Page(ToughPinchZoomPage):
 
   BASE_NAME = 'gmail_pinch'
   YEAR = '2018'
-  URL = 'https://mail.google.com/mail/'
+  URL = 'https://mail.9oo91e.qjz9zk/mail/'
   EXTRA_BROWSER_ARGUMENTS = ['--allow-browser-signin=false']
 
   def RunNavigateSteps(self, action_runner):
@@ -90,7 +90,7 @@ class GoogleCalendarPinchZoom2018Page(ToughPinchZoomPage):
 
   BASE_NAME = 'google_calendar_pinch'
   YEAR = '2018'
-  URL = 'https://www.google.com/calendar/'
+  URL = 'https://www.9oo91e.qjz9zk/calendar/'
   EXTRA_BROWSER_ARGUMENTS = ['--allow-browser-signin=false']
 
   def RunNavigateSteps(self, action_runner):
@@ -110,7 +110,7 @@ class GoogleImagePinchZoom2018Page(ToughPinchZoomPage):
 
   BASE_NAME = 'google_image_pinch'
   YEAR = '2018'
-  URL = 'https://www.google.com/search?q=cats&tbm=isch'
+  URL = 'https://www.9oo91e.qjz9zk/search?q=cats&tbm=isch'
 
 
 class YoutubePinchZoom2018Page(ToughPinchZoomPage):
@@ -119,7 +119,7 @@ class YoutubePinchZoom2018Page(ToughPinchZoomPage):
 
   BASE_NAME = 'youtube_pinch'
   YEAR = '2018'
-  URL = 'http://www.youtube.com'
+  URL = 'http://www.y0u1ub3.qjz9zk'
 
   def RunNavigateSteps(self, action_runner):
     super(YoutubePinchZoom2018Page, self).RunNavigateSteps(action_runner)
@@ -148,7 +148,7 @@ class FacebookPinchZoom2018Page(ToughPinchZoomPage):
 
   BASE_NAME = 'facebook_pinch'
   YEAR = '2018'
-  URL = 'http://www.facebook.com/barackobama'
+  URL = 'http://www.f8c3b00k.qjz9zk/barackobama'
 
   def RunNavigateSteps(self, action_runner):
     super(FacebookPinchZoom2018Page, self).RunNavigateSteps(action_runner)

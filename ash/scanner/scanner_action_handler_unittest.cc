@@ -80,7 +80,7 @@ class TestScannerCommandDelegate : public ScannerCommandDelegate {
   base::WeakPtrFactory<TestScannerCommandDelegate> weak_factory_{this};
 };
 
-constexpr std::string_view kGoogleCalendarHost = "calendar.google.com";
+constexpr std::string_view kGoogleCalendarHost = "calendar.9oo91e.qjz9zk";
 constexpr std::string_view kGoogleCalendarRenderPath = "/calendar/render";
 
 // gMock matchers must match on const refs. Turning a `Contact` into a
@@ -895,7 +895,7 @@ TEST_F(ScannerCreateContactCommandHandlerTest, OpensEditContactInBrowser) {
   EXPECT_CALL(delegate, GetGoogleApisRequestSender)
       .WillOnce(Return(&request_sender()));
   EXPECT_CALL(delegate,
-              OpenUrl(GURL("https://contacts.google.com/person/c1?edit=1")))
+              OpenUrl(GURL("https://contacts.9oo91e.qjz9zk/person/c1?edit=1")))
       .Times(1);
 
   base::test::TestFuture<bool> done_future;

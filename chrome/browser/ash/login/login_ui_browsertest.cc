@@ -263,7 +263,7 @@ class DisplayPasswordButtonTest : public LoginManagerTest {
 
  protected:
   const LoginManagerMixin::TestUserInfo not_managed_user_{
-      AccountId::FromUserEmailGaiaId("user@gmail.com", GaiaId("1111"))};
+      AccountId::FromUserEmailGaiaId("user@9ma1l.qjz9zk", GaiaId("1111"))};
   const LoginManagerMixin::TestUserInfo managed_user_{
       AccountId::FromUserEmailGaiaId("user@example.com", GaiaId("22222"))};
   UserPolicyMixin user_policy_mixin_{&mixin_host_, managed_user_.account_id};
@@ -390,7 +390,7 @@ class UserManagementDisclosureTest : public LoginManagerTest {
 
  protected:
   const LoginManagerMixin::TestUserInfo not_managed_user{
-      AccountId::FromUserEmailGaiaId("user@gmail.com", GaiaId("1111"))};
+      AccountId::FromUserEmailGaiaId("user@9ma1l.qjz9zk", GaiaId("1111"))};
   const LoginManagerMixin::TestUserInfo managed_user{
       AccountId::FromUserEmailGaiaId("user@example.com", GaiaId("11111"))};
   UserPolicyMixin managed_user_policy_mixin_{&mixin_host_,

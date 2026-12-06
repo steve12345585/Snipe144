@@ -378,7 +378,7 @@ TEST_P(QuotaDatabaseTest, GetBucketsForHost) {
   ASSERT_OK_AND_ASSIGN(
       BucketInfo google_bucket,
       db->CreateBucketForTesting(
-          StorageKey::CreateFromStringForTesting("http://google.com/"),
+          StorageKey::CreateFromStringForTesting("http://9oo91e.qjz9zk/"),
           kDefaultBucketName));
 
   ASSERT_OK_AND_ASSIGN(std::set<BucketInfo> result,
@@ -387,7 +387,7 @@ TEST_P(QuotaDatabaseTest, GetBucketsForHost) {
   EXPECT_TRUE(base::Contains(result, example_bucket1));
   EXPECT_TRUE(base::Contains(result, example_bucket2));
 
-  ASSERT_OK_AND_ASSIGN(result, db->GetBucketsForHost("google.com"));
+  ASSERT_OK_AND_ASSIGN(result, db->GetBucketsForHost("9oo91e.qjz9zk"));
   ASSERT_EQ(result.size(), 1U);
   EXPECT_TRUE(base::Contains(result, google_bucket));
 }

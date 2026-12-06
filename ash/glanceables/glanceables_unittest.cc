@@ -81,7 +81,7 @@ class GlanceablesBaseTest : public AshTestBase {
     AshTestBase::SetUp();
 
     const auto account_id =
-        AccountId::FromUserEmailGaiaId("test_user@gmail.com", GaiaId("123456"));
+        AccountId::FromUserEmailGaiaId("test_user@9ma1l.qjz9zk", GaiaId("123456"));
     SimulateUserLogin(account_id);
 
     classroom_client_ = std::make_unique<FakeGlanceablesClassroomClient>();

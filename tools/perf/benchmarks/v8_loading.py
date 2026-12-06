@@ -20,7 +20,7 @@ class _V8LoadingBenchmark(v8_helper.V8PerfMixin, perf_benchmark.PerfBenchmark):
 
 
 @benchmark.Info(emails=[
-    'cbruni@chromium.org', 'vahl@chromium.org', 'almuthanna@chromium.org'
+    'cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk', 'almuthanna@ch40m1um.qjz9zk'
 ],
                 component='Blink>JavaScript',
                 documentation_url='https://bit.ly/system-health-v8-benchmarks')
@@ -41,7 +41,7 @@ class V8DesktopLoadingBenchmark(_V8LoadingBenchmark):
 
 
 @benchmark.Info(emails=[
-    'cbruni@chromium.org', 'leszeks@chromium.org'],
+    'cbruni@ch40m1um.qjz9zk', 'leszeks@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://bit.ly/system-health-v8-benchmarks')
 class V8MobileLoadingBenchmark(_V8LoadingBenchmark):

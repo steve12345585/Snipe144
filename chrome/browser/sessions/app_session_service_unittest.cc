@@ -122,7 +122,7 @@ class AppSessionServiceTest : public BrowserWithTestWindowTest {
   void CreateAndWriteSessionWithTwoApps(SessionID app2_id,
                                         SessionID tab1_id,
                                         SerializedNavigationEntry* nav1) {
-    *nav1 = ContentTestHelper::CreateNavigation("http://google.com", "abc");
+    *nav1 = ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
 
     app_service()->SetWindowType(app2_id, Browser::TYPE_APP);
     app_service()->SetWindowBounds(app2_id, window_bounds_,
@@ -220,7 +220,7 @@ TEST_F(AppSessionServiceTest, RestoreAppWithAppSessionService) {
   app_helper_.service()->SetWindowAppName(window2_id, "TestApp");
 
   SerializedNavigationEntry nav1 =
-      ContentTestHelper::CreateNavigation("http://google.com", "abc");
+      ContentTestHelper::CreateNavigation("http://9oo91e.qjz9zk", "abc");
   SerializedNavigationEntry nav2 =
       ContentTestHelper::CreateNavigation("http://google2.com", "abcd");
 

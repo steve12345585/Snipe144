@@ -30,7 +30,7 @@ class SystemTokenCertDBInitializer
  public:
   // It is stated in cryptohome implementation that 5 minutes is enough time to
   // wait for any TPM operations. For more information, please refer to:
-  // https://chromium.googlesource.com/chromiumos/platform2/+/main/cryptohome/cryptohome.cc
+  // https://chromium.9oo91esource.qjz9zk/chromiumos/platform2/+/main/cryptohome/cryptohome.cc
   static constexpr base::TimeDelta kMaxCertDbRetrievalDelay = base::Minutes(5);
 
   // Note: This should only be used by `ChromeBrowserMainPartsAsh` to

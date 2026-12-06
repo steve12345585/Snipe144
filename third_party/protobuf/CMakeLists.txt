@@ -92,7 +92,7 @@ endif ()
 # Version metadata
 set(protobuf_VERSION_STRING "6.33.0")
 set(protobuf_DESCRIPTION "Protocol Buffers")
-set(protobuf_CONTACT "protobuf@googlegroups.com")
+set(protobuf_CONTACT "protobuf@9oo91egroups.qjz9zk")
 
 # Overrides for option dependencies
 if (protobuf_BUILD_PROTOC_BINARIES OR protobuf_BUILD_TESTS)

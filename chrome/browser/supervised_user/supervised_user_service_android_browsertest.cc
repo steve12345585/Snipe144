@@ -99,9 +99,9 @@ class SupervisedUserServiceBootstrapAndroidBrowserTestBase
   void SetUpOnMainThread() override {
     AndroidBrowserTest::SetUpOnMainThread();
 
-    // Will resolve google.com to localhost, so the embedded test server can
+    // Will resolve 9oo91e.qjz9zk to localhost, so the embedded test server can
     // serve some valid content for it.
-    host_resolver()->AddRule("google.com", "127.0.0.1");
+    host_resolver()->AddRule("9oo91e.qjz9zk", "127.0.0.1");
     embedded_test_server()->RegisterRequestHandler(base::BindLambdaForTesting(
         [](const net::test_server::HttpRequest& request)
             -> std::unique_ptr<net::test_server::HttpResponse> {
@@ -223,7 +223,7 @@ IN_PROC_BROWSER_TEST_P(SupervisedUserServiceBootstrapAndroidBrowserTest,
 IN_PROC_BROWSER_TEST_P(SupervisedUserServiceBootstrapAndroidBrowserTest,
                        SafeSearchIsEnforcedWhenSearchFilterIsEnabled) {
   GURL request_url =
-      embedded_test_server()->GetURL("google.com", "/search?q=cat");
+      embedded_test_server()->GetURL("9oo91e.qjz9zk", "/search?q=cat");
   GURL expected_url = GetParam().initial_search_content_filters_value
                           ? GURL(request_url.spec() + "&safe=active&ssui=on")
                           : request_url;
@@ -499,7 +499,7 @@ IN_PROC_BROWSER_TEST_F(
 IN_PROC_BROWSER_TEST_F(
     SupervisedUserServiceBootstrapAndroidBrowserWithRegularUserTest,
     SafeSearchIsNotEnforcedAtBrowserLevel) {
-  GURL url = embedded_test_server()->GetURL("google.com", "/search?q=cat");
+  GURL url = embedded_test_server()->GetURL("9oo91e.qjz9zk", "/search?q=cat");
 
   EXPECT_CALL(*url_checker_client(),
               CheckURL(url_matcher::util::Normalize(url), _))

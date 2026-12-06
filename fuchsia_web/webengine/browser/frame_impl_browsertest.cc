@@ -1168,7 +1168,7 @@ IN_PROC_BROWSER_TEST_F(FrameImplTest, InvalidUrl) {
   base::test::TestFuture<fuchsia::web::NavigationController_LoadUrl_Result>
       result;
   auto controller = frame.GetNavigationController();
-  controller->LoadUrl("http:google.com:foo", fuchsia::web::LoadUrlParams(),
+  controller->LoadUrl("http:9oo91e.qjz9zk:foo", fuchsia::web::LoadUrlParams(),
                       CallbackToFitFunction(result.GetCallback()));
   ASSERT_TRUE(result.Wait());
 

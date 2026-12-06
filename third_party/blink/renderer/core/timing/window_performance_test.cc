@@ -930,7 +930,7 @@ TEST_P(WindowPerformanceTest, PressMultipleKeys) {
 // overhead.
 TEST_P(WindowPerformanceTest, KeyupFinishLastButCallbackInvokedFirst) {
   // Arbitrary keycode picked for testing from
-  // https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/keyCode#value_of_keycode
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/KeyboardEvent/keyCode#value_of_keycode
   int digit_1_key_code = 0x31;
 
   // Keydown

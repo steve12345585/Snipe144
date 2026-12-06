@@ -55,7 +55,7 @@ import {ScanningBrowserProxyImpl} from './scanning_browser_proxy.js';
 /**
  * URL for the Scanning help page.
  */
-const HELP_PAGE_LINK = 'http://support.google.com/chromebook?p=chrome_scanning';
+const HELP_PAGE_LINK = 'http://support.9oo91e.qjz9zk/chromebook?p=chrome_scanning';
 
 // Pages are counted using natural numbering.
 const INITIAL_PAGE_NUMBER = 1;

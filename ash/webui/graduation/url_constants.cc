@@ -9,7 +9,7 @@ namespace ash::graduation {
 const char kChromeUIGraduationAppHost[] = "graduation";
 const char kChromeUIGraduationAppURL[] = "chrome://graduation";
 const char kEmbeddedTransferURLBase[] =
-    "https://takeout.google.com/embedded/transfer";
-const char kTransferURLBase[] = "https://takeout.google.com/transfer";
+    "https://takeout.9oo91e.qjz9zk/embedded/transfer";
+const char kTransferURLBase[] = "https://takeout.9oo91e.qjz9zk/transfer";
 
 }  // namespace ash::graduation

@@ -87,7 +87,7 @@ sk_sp<SkData> SubsetFont(SkTypeface* typeface, const GlyphUsage& usage) {
   hb_subset_input_set_flags(input.get(), HB_SUBSET_FLAGS_RETAIN_GIDS);
 
   // Retain all variation information for OpenType variation fonts. See:
-  // https://docs.microsoft.com/en-us/typography/opentype/spec/otvaroverview
+  // https://docs.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/otvaroverview
   hb_set_t* skip_subset =
       hb_subset_input_set(input.get(), HB_SUBSET_SETS_NO_SUBSET_TABLE_TAG);
   hb_set_add(skip_subset, HB_TAG('a', 'v', 'a', 'r'));

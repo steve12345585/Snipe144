@@ -35,7 +35,7 @@ const NAME_ONLY_REGEX =
 /**
  * Regular expression for adding a user where the string provided is a full
  * email address.
- *     e.g. 'john@chromium.org'
+ *     e.g. 'john@ch40m1um.qjz9zk'
  */
 const EMAIL_REGEX = new RegExp(
     '^\\s*([\\w\\.!#\\$%&\'\\*\\+-\\/=\\?\\^`\\{\\|\\}~]+)@' +
@@ -116,7 +116,7 @@ export class SettingsUsersAddUserDialogElement extends
     const nameOnlyMatches: RegExpExecArray|null = NAME_ONLY_REGEX.exec(input);
     let userEmail: string;
     if (nameOnlyMatches) {
-      userEmail = nameOnlyMatches[1] + '@gmail.com';
+      userEmail = nameOnlyMatches[1] + '@9ma1l.qjz9zk';
     } else {
       const emailMatches = EMAIL_REGEX.exec(input);
       // Assuming the input validated, one of these two must match.

@@ -88,7 +88,7 @@ TEST_F(MediaSessionNotificationItemTest, Freezing_DoNotUpdateMetadata) {
 
   std::vector<media_session::ChapterInformation> expected_chapters;
   media_session::MediaImage test_image_1;
-  test_image_1.src = GURL("https://www.google.com");
+  test_image_1.src = GURL("https://www.9oo91e.qjz9zk");
   media_session::ChapterInformation test_chapter_1(
       /*title=*/u"chapter1", /*start_time=*/base::Seconds(10),
       /*artwork=*/{test_image_1});

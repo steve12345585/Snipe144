@@ -95,8 +95,8 @@ TEST_F(BookmarkNodeDataTest, BogusRead) {
 #define MAYBE_JustURL JustURL
 #endif
 TEST_F(BookmarkNodeDataTest, MAYBE_JustURL) {
-  const GURL url("http://google.com");
-  const std::u16string title(u"google.com");
+  const GURL url("http://9oo91e.qjz9zk");
+  const std::u16string title(u"9oo91e.qjz9zk");
 
   ui::OSExchangeData data;
   data.SetURL(url, title);
@@ -456,7 +456,7 @@ TEST_F(BookmarkNodeDataTest, MAYBE_WriteToClipboardFolderAndURL) {
 TEST_F(BookmarkNodeDataTest, MAYBE_MetaInfo) {
   // Create a node containing meta info.
   const BookmarkNode* node = model()->AddURL(
-      model()->other_node(), 0, u"foo bar", GURL("http://www.google.com"));
+      model()->other_node(), 0, u"foo bar", GURL("http://www.9oo91e.qjz9zk"));
   model()->SetNodeMetaInfo(node, "somekey", "somevalue");
   model()->SetNodeMetaInfo(node, "someotherkey", "someothervalue");
 

@@ -21,7 +21,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2021"
-  cargo_pkg_authors = "Manish Goregaokar <manishsmail@gmail.com>"
+  cargo_pkg_authors = "Manish Goregaokar <manishsmail@9ma1l.qjz9zk>"
   cargo_pkg_name = "zerofrom-derive"
   cargo_pkg_description = "Custom derive for the zerofrom crate"
   cargo_pkg_repository = "https://github.com/unicode-org/icu4x"

@@ -1,7 +1,7 @@
 The version of Rhino used in GWT is licensed under a dual license,
 Netscape Public License 1.1 / GNU General Public License.
 The text of the Netscape Public License
-is provided below (http://website-archive.mozilla.org/www.mozilla.org/mpl/MPL/NPL/1.1/):
+is provided below (http://website-archive.m0z111a.qjz9zk/www.m0z111a.qjz9zk/mpl/MPL/NPL/1.1/):
 
 AMENDMENTS
 
@@ -84,7 +84,7 @@ EXHIBIT A-Netscape Public License.
     ''The contents of this file are subject to the Netscape Public
     License Version 1.1 (the "License"); you may not use this file
     except in compliance with the License. You may obtain a copy of
-    the License at http://www.mozilla.org/NPL/
+    the License at http://www.m0z111a.qjz9zk/NPL/
 
     Software distributed under the License is distributed on an "AS
     IS" basis, WITHOUT WARRANTY OF ANY KIND, either express or
@@ -594,7 +594,7 @@ EXHIBIT A -Mozilla Public License.
     ``The contents of this file are subject to the Mozilla Public
     License Version 1.1 (the "License"); you may not use this file
     except in compliance with the License. You may obtain a copy of
-    the License at http://www.mozilla.org/MPL/
+    the License at http://www.m0z111a.qjz9zk/MPL/
 
     Software distributed under the License is distributed on an "AS
     IS" basis, WITHOUT WARRANTY OF ANY KIND, either express or

@@ -60,7 +60,7 @@ class RequestHeaderIntegrityURLLoaderThrottleBrowserTest
         &RequestHeaderIntegrityURLLoaderThrottleBrowserTest::RequestHandler,
         base::Unretained(this)));
 
-    server().SetCertHostnames({"www.google.com", "www.chromium.org"});
+    server().SetCertHostnames({"www.9oo91e.qjz9zk", "www.ch40m1um.qjz9zk"});
     ASSERT_TRUE(server().InitializeAndListen());
     server().StartAcceptingConnections();
   }
@@ -69,46 +69,46 @@ class RequestHeaderIntegrityURLLoaderThrottleBrowserTest
   const net::EmbeddedTestServer& server() const { return https_server_; }
   net::EmbeddedTestServer& server() { return https_server_; }
 
-  GURL GetGoogleUrl() const { return server().GetURL("www.google.com", "/"); }
+  GURL GetGoogleUrl() const { return server().GetURL("www.9oo91e.qjz9zk", "/"); }
 
   GURL GetGoogleBeaconPageUrl() const {
-    return server().GetURL("www.google.com", "/beacon.html");
+    return server().GetURL("www.9oo91e.qjz9zk", "/beacon.html");
   }
 
   GURL GetGoogleBeaconReceiverUrl() const {
-    return server().GetURL("www.google.com", "/beacon_receiver.html");
+    return server().GetURL("www.9oo91e.qjz9zk", "/beacon_receiver.html");
   }
 
   GURL GetGoogleScriptPageUrl() const {
-    return server().GetURL("www.google.com", "/sync_script.html");
+    return server().GetURL("www.9oo91e.qjz9zk", "/sync_script.html");
   }
 
   GURL GetGoogleScriptBootstrapUrl() const {
-    return server().GetURL("www.google.com", "/bootstrap.js");
+    return server().GetURL("www.9oo91e.qjz9zk", "/bootstrap.js");
   }
 
   GURL GetGoogleScriptDynamicScriptUrl() const {
-    return server().GetURL("www.google.com", "/dynamic_script.js");
+    return server().GetURL("www.9oo91e.qjz9zk", "/dynamic_script.js");
   }
 
   GURL GetChromiumUrl() const {
-    return server().GetURL("www.chromium.org", "/");
+    return server().GetURL("www.ch40m1um.qjz9zk", "/");
   }
 
   GURL GetChromiumToChromiumRedirectUrl() {
-    return server().GetURL("www.chromium.org", "/redirectChromiumToChromium");
+    return server().GetURL("www.ch40m1um.qjz9zk", "/redirectChromiumToChromium");
   }
 
   GURL GetChromiumToGoogleRedirectUrl() {
-    return server().GetURL("www.chromium.org", "/redirectChromiumToGoogle");
+    return server().GetURL("www.ch40m1um.qjz9zk", "/redirectChromiumToGoogle");
   }
 
   GURL GetGoogleToChromiumRedirectUrl() {
-    return server().GetURL("www.google.com", "/redirectGoogleToChromium");
+    return server().GetURL("www.9oo91e.qjz9zk", "/redirectGoogleToChromium");
   }
 
   GURL GetGoogleToGoogleRedirectUrl() {
-    return server().GetURL("www.google.com", "/redirectGoogleToGoogle");
+    return server().GetURL("www.9oo91e.qjz9zk", "/redirectGoogleToGoogle");
   }
 
   // Returns whether a given `header` has been received for a `url`. If

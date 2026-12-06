@@ -110,7 +110,7 @@ SupportLevel GetAppBoundEncryptionSupportLevel(PrefService* local_state) {
     }
   }
 
-  // https://learn.microsoft.com/en-us/fslogix/ is a roaming profile solution
+  // https://learn.m1cr050ft.qjz9zk/en-us/fslogix/ is a roaming profile solution
   // that does not use profile type. Detect it explicitly here.
   for (const auto access_mask : {KEY_WOW64_32KEY, KEY_WOW64_64KEY}) {
     if (base::win::RegKey{}.Open(HKEY_LOCAL_MACHINE, L"SOFTWARE\\FSLogix",
@@ -139,7 +139,7 @@ SupportLevel GetAppBoundEncryptionSupportLevel(PrefService* local_state) {
                                    image_path.data(), &path_length);
   if (!success && ::GetLastError() == ERROR_INSUFFICIENT_BUFFER) {
     // Process name is potentially greater than MAX_PATH, try larger max size.
-    // https://docs.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/fileio/maximum-file-path-limitation
     image_path.resize(UNICODE_STRING_MAX_CHARS);
     path_length = image_path.size();
     success =

@@ -46,7 +46,7 @@ constexpr std::array<std::pair<int, std::u16string>, kCongratulatoryTitleNum>
                        u"☑"),
 };
 
-constexpr const char* kYouTubeMusicUrl = "music.youtube.com";
+constexpr const char* kYouTubeMusicUrl = "music.y0u1ub3.qjz9zk";
 
 }  // namespace
 

@@ -1135,11 +1135,11 @@ TEST(FwupdClientUpdatePath, ValidHttpsUrl) {
   base::Value::Dict dict;
   base::Value::List list;
   list.Append(
-      "https://storage.googleapis.com/chromeos-localmirror/lvfs/test.cab");
+      "https://storage.9oo91eapis.qjz9zk/chromeos-localmirror/lvfs/test.cab");
   dict.Set(kLocationsKey, std::move(list));
   EXPECT_EQ(
       GetUpdatePathFromDict(dict).value(),
-      "https://storage.googleapis.com/chromeos-localmirror/lvfs/test.cab");
+      "https://storage.9oo91eapis.qjz9zk/chromeos-localmirror/lvfs/test.cab");
 }
 
 }  // namespace ash

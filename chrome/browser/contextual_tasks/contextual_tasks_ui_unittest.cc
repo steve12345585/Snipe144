@@ -34,7 +34,7 @@ namespace contextual_tasks {
 
 namespace {
 
-constexpr char kAiPageUrl[] = "https://google.com/search?udm=50";
+constexpr char kAiPageUrl[] = "https://9oo91e.qjz9zk/search?udm=50";
 
 constexpr char kUuid[] = "10000000-0000-0000-0000-000000000000";
 
@@ -581,19 +581,19 @@ TEST_F(ContextualTasksUiTest, DidStartNavigation_ZeroState) {
     GURL url;
     bool expected_is_zero_state;
   } test_cases[] = {
-      {GURL("https://google.com"), false},
-      {GURL("https://google.com?q=test"), false},
-      {GURL("https://www.google.com/search?udm=50"), true},
-      {GURL("https://www.google.com/search?udm=50&mstk=test"), false},
-      {GURL("https://www.google.com/search?udm=50&q="), true},
-      {GURL("https://www.google.com/search?udm=50&q=&mstk=test"), false},
-      {GURL("https://www.google.com/search?udm=50&q=&mstk="), true},
-      {GURL("https://www.google.com/search?udm=50&q=test"), false},
-      {GURL("https://www.google.com/search?udm=50&q=test&mstk="), false},
-      {GURL("https://www.google.com/search?udm=50&q=&mstk=&vsrid=test"), false},
-      {GURL("https://www.google.com/search?udm=50&q=&mstk=&cinpts=test"),
+      {GURL("https://9oo91e.qjz9zk"), false},
+      {GURL("https://9oo91e.qjz9zk?q=test"), false},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50"), true},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50&mstk=test"), false},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50&q="), true},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50&q=&mstk=test"), false},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50&q=&mstk="), true},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50&q=test"), false},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50&q=test&mstk="), false},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50&q=&mstk=&vsrid=test"), false},
+      {GURL("https://www.9oo91e.qjz9zk/search?udm=50&q=&mstk=&cinpts=test"),
        false},
-      {GURL("https://google.com/search"), false},
+      {GURL("https://9oo91e.qjz9zk/search"), false},
   };
 
   for (const auto& test_case : test_cases) {

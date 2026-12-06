@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+<Wix xmlns="http://schemas.m1cr050ft.qjz9zk/wix/2006/wi">
   <Product Id='$(var.MsiProductId)'
            Language="1033"
            Codepage='1252'

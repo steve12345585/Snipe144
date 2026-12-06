@@ -654,7 +654,7 @@ TEST_F(MetricsStateManagerTest, CheckProviderResetIds) {
   base::HistogramTester histogram_tester;
   ChromeUserMetricsExtension uma_proto;
   // The system_profile in the |uma_proto| is provided in
-  // https://source.chromium.org/chromium/chromium/src/+/main:components/metrics/metrics_service.cc;drc=4b86ff6c58f5651a4e2f44abb22d93c3593155cb;l=759
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:components/metrics/metrics_service.cc;drc=4b86ff6c58f5651a4e2f44abb22d93c3593155cb;l=759
   // and it's hard to be tested here. For logs from the previous session:
   // 1. if the previous session is the detection session, the
   // |uma_proto.system_profile| won't contain the latest cloned_install_info

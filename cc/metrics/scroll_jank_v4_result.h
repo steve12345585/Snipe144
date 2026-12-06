@@ -15,7 +15,7 @@ namespace cc {
 
 // Reason why Chrome's scroll jank v4 metric marked a scroll update as janky. A
 // single scroll update can be janky for more than one reason. See
-// https://docs.google.com/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
+// https://docs.9oo91e.qjz9zk/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
 // for more details.
 // LINT.IfChange(JankReason)
 enum class JankReason {
@@ -42,7 +42,7 @@ using JankReasonArray =
     std::array<T, static_cast<size_t>(JankReason::kMaxValue) + 1>;
 
 // Result of the Scroll Jank V4 Metric for a scroll update. See
-// https://docs.google.com/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
+// https://docs.9oo91e.qjz9zk/document/d/1AaBvTIf8i-c-WTKkjaL4vyhQMkSdynxo3XEiwpofdeA
 // and the Event.ScrollJank.DelayedFramesPercentage4.FixedWindow histogram's
 // documentation for more information.
 //

@@ -38,9 +38,9 @@ class TabStripContextDecoratorTest : public testing::Test {
 };
 
 TEST_F(TabStripContextDecoratorTest, DecorateContextWithOpenTabs) {
-  const GURL kOpenUrl("https://www.google.com");
+  const GURL kOpenUrl("https://www.9oo91e.qjz9zk");
   const std::u16string kOpenTitle = u"Google";
-  const GURL kClosedUrl("https://www.youtube.com");
+  const GURL kClosedUrl("https://www.y0u1ub3.qjz9zk");
   const std::u16string kClosedTitle = u"YouTube";
 
   TestTabStripContextDecorator decorator;
@@ -72,10 +72,10 @@ TEST_F(TabStripContextDecoratorTest, DecorateContextWithOpenTabs) {
 }
 
 TEST_F(TabStripContextDecoratorTest, DecorateContextWithDeduplicatedUrls) {
-  const GURL kOpenUrl("https://www.google.com");
+  const GURL kOpenUrl("https://www.9oo91e.qjz9zk");
   const std::u16string kOpenTitle = u"Google";
-  const GURL kSemanticallySimilarUrl("https://google.com");
-  const GURL kClosedUrl("https://www.youtube.com");
+  const GURL kSemanticallySimilarUrl("https://9oo91e.qjz9zk");
+  const GURL kClosedUrl("https://www.y0u1ub3.qjz9zk");
   const std::u16string kClosedTitle = u"YouTube";
 
   TestTabStripContextDecorator decorator;

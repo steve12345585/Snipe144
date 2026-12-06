@@ -105,9 +105,9 @@ TEST(TokenizedStringTest, Basic) {
 
 TEST(TokenizedStringTest, TokenizeWords) {
   {
-    std::u16string text(u"?! wi-fi abc@gmail.com?!");
+    std::u16string text(u"?! wi-fi abc@9ma1l.qjz9zk?!");
     TokenizedString token_words(text, TokenizedString::Mode::kWords);
-    EXPECT_EQ(u"wi-fi{3,8} abc@gmail.com{9,22}", GetContent(token_words));
+    EXPECT_EQ(u"wi-fi{3,8} abc@9ma1l.qjz9zk{9,22}", GetContent(token_words));
   }
   {
     std::u16string text(u"Hello?! \t \b   World! ");

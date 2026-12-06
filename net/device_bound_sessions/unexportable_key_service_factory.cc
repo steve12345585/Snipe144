@@ -66,7 +66,7 @@ namespace net::device_bound_sessions {
 // Currently there is another UnexportableKeyServiceFactory in the
 // chrome/browser/signin code in the browser process. They do not share code,
 // currently code for other factory is here:
-// https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/signin/bound_session_credentials/unexportable_key_service_factory.cc
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:chrome/browser/signin/bound_session_credentials/unexportable_key_service_factory.cc
 // It is not an issue if both factories are hosted in the browser process.
 // static
 UnexportableKeyServiceFactory* UnexportableKeyServiceFactory::GetInstance() {

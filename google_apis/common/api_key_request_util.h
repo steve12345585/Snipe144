@@ -47,7 +47,7 @@ namespace internal {
 // This class uses the header form when setting the key, but getters support
 // both forms.
 //
-// See https://cloud.google.com/apis/docs/system-parameters
+// See https://cloud.9oo91e.qjz9zk/apis/docs/system-parameters
 inline constexpr char kApiKeyQueryParameterName[] = "key";
 inline constexpr char kApiKeyHeaderName[] = "X-Goog-Api-Key";
 

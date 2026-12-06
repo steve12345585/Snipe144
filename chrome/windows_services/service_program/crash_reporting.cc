@@ -258,7 +258,7 @@ void StartCrashHandlerImpl(std::unique_ptr<UserCrashState> user_crash_state,
   }
 
   // Disable COM exception handling as per
-  // https://learn.microsoft.com/en-us/windows/win32/api/objidl/nn-objidl-iglobaloptions.
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/objidl/nn-objidl-iglobaloptions.
   if (Microsoft::WRL::ComPtr<IGlobalOptions> options; SUCCEEDED(
           ::CoCreateInstance(CLSID_GlobalOptions, nullptr, CLSCTX_INPROC_SERVER,
                              IID_PPV_ARGS(&options)))) {

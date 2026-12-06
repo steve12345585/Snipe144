@@ -13,7 +13,7 @@ namespace google_apis::people {
 
 // A generic Person returned from the People API.
 // While most Persons returned from the API are contact-based
-// (https://developers.google.com/people#understanding_merged_person_data), this
+// (https://developers.9oo91e.qjz9zk/people#understanding_merged_person_data), this
 // struct intentionally does not enforce any of the contact-based Person
 // invariants - see the `Contact` struct for more details - and is intended to
 // be a thin wrapper around the exact response returned from the API.
@@ -27,7 +27,7 @@ namespace google_apis::people {
 // order, but each non-empty field is guaranteed to have exactly one field with
 // `metadata.primary` set to true.
 //
-// https://developers.google.com/people/api/rest/v1/people#resource:-person
+// https://developers.9oo91e.qjz9zk/people/api/rest/v1/people#resource:-person
 struct Person {
   // The resource name for the person, assigned by the server. An ASCII string
   // in the form of `people/{person_id}`.

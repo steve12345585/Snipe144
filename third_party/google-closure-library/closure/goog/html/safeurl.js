@@ -326,7 +326,7 @@ goog.html.SafeUrl.tryFromDataUrl = function(dataUrl) {
   // browser to interpret the contents as html.
   // All modern browsers consider `data:` URL documents to have unique empty
   // origins. Only Firefox for versions prior to v57 behaves differently:
-  // https://blog.mozilla.org/security/2017/10/04/treating-data-urls-unique-origins-firefox-57/
+  // https://blog.m0z111a.qjz9zk/security/2017/10/04/treating-data-urls-unique-origins-firefox-57/
   // Older versions of IE don't understand `data:` urls, so it is not an issue.
   if (match) {
     return goog.html.SafeUrl.createSafeUrlSecurityPrivateDoNotAccessOrElse(

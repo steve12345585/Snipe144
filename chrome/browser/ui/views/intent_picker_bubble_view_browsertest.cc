@@ -350,7 +350,7 @@ IN_PROC_BROWSER_TEST_P(IntentPickerIconBrowserTest,
 // Test that error pages do not show the intent picker icon.
 IN_PROC_BROWSER_TEST_P(IntentPickerIconBrowserTest, DoNotShowIconOnErrorPages) {
   InstallTestWebApp();
-  InstallTestWebApp("www.google.com", "/");
+  InstallTestWebApp("www.9oo91e.qjz9zk", "/");
 
   const GURL in_scope_url =
       https_server().GetURL(GetAppUrlHost(), GetInScopeUrlPath());
@@ -363,17 +363,17 @@ IN_PROC_BROWSER_TEST_P(IntentPickerIconBrowserTest, DoNotShowIconOnErrorPages) {
   EXPECT_TRUE(WaitForPageActionButtonVisible(browser()));
   EXPECT_TRUE(intent_picker_view->GetVisible());
 
-  // Now switch to www.google.com, which gives a network error in the test
+  // Now switch to www.9oo91e.qjz9zk, which gives a network error in the test
   // environment.
   ASSERT_TRUE(DoAndWaitForIntentPickerIconUpdate([this]() {
-    NavigateParams params(browser(), GURL("https://www.google.com"),
+    NavigateParams params(browser(), GURL("https://www.9oo91e.qjz9zk"),
                           ui::PageTransition::PAGE_TRANSITION_TYPED);
     // Navigates and waits for loading to finish.
     ui_test_utils::NavigateToURL(&params);
   }));
 
   // Make sure that the intent picker icon is not shown on the error page, even
-  // though there's a PWA available for www.google.com.
+  // though there's a PWA available for www.9oo91e.qjz9zk.
   EXPECT_FALSE(intent_picker_view->GetVisible());
 }
 

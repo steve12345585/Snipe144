@@ -275,7 +275,7 @@ static OSStatus CheckSignature(SecStaticCodeRef distant_code) {
   SecRequirementRef req;
   OSStatus rc = SecRequirementCreateWithString(
       // Magic numbers from
-      // https://chromium.googlesource.com/chromium/src/+/7b1441f65d5bef3c0fe531809cccdeb40f9465c6/chrome/browser/safe_browsing/incident_reporting/binary_integrity_analyzer_mac.cc#49
+      // https://chromium.9oo91esource.qjz9zk/chromium/src/+/7b1441f65d5bef3c0fe531809cccdeb40f9465c6/chrome/browser/safe_browsing/incident_reporting/binary_integrity_analyzer_mac.cc#49
       CFSTR("anchor apple generic and "
             "certificate 1[field.1.2.840.113635.100.6.2.6] and "
             "certificate leaf[field.1.2.840.113635.100.6.1.13] and "

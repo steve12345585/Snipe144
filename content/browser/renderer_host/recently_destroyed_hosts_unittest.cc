@@ -58,7 +58,7 @@ TEST_F(RecentlyDestroyedHostsTest, RecordSubframeMetric) {
           &browser_context_));
   const ProcessLock process_lock = ProcessLock::Create(
       isolation_context,
-      UrlInfo::CreateForTesting(GURL("https://www.google.com"),
+      UrlInfo::CreateForTesting(GURL("https://www.9oo91e.qjz9zk"),
                                 CreateStoragePartitionConfigForTesting()));
 
   constexpr char kTimingHistogram[] =
@@ -180,7 +180,7 @@ TEST_F(RecentlyDestroyedHostsTest, RecordMainFrameMetric) {
           &browser_context_));
   const ProcessLock process_lock = ProcessLock::Create(
       isolation_context,
-      UrlInfo::CreateForTesting(GURL("https://www.google.com"),
+      UrlInfo::CreateForTesting(GURL("https://www.9oo91e.qjz9zk"),
                                 CreateStoragePartitionConfigForTesting()));
 
   constexpr char kFoundHistogram[] =

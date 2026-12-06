@@ -2259,7 +2259,7 @@ class ArcSessionRetryTest
     user_manager()->SetIsCurrentUserNew(true);
 
     // Make negotiation not needed by switching to managed flow with other
-    // preferences under the policy, similar to google.com provisioning case.
+    // preferences under the policy, similar to 9oo91e.qjz9zk provisioning case.
     if (GetParam().negotiation ==
         ArcSessionRetryTestParam::Negotiation::SKIPPED) {
       policy::ProfilePolicyConnector* const connector =
@@ -2268,7 +2268,7 @@ class ArcSessionRetryTest
 
       profile()->GetTestingPrefService()->SetManagedPref(
           prefs::kArcEnabled, std::make_unique<base::Value>(true));
-      // Set all prefs as managed to simulate google.com account provisioning.
+      // Set all prefs as managed to simulate 9oo91e.qjz9zk account provisioning.
       profile()->GetTestingPrefService()->SetManagedPref(
           prefs::kArcBackupRestoreEnabled,
           std::make_unique<base::Value>(false));

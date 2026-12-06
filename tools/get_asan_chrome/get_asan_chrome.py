@@ -60,7 +60,7 @@ def fetch_json(release_info_url):
 
 
 def get_release_metadata_by_version(version):
-    uri = (f'https://chromiumdash.appspot.com/fetch_version'
+    uri = (f'https://chromiumdash.8pp2p8t.qjz9zk/fetch_version'
            f'?version={version}')
     json_response = fetch_json(uri)
     return json_response['chromium_main_branch_position']
@@ -75,7 +75,7 @@ def get_release_metadata_by_channel(release_info):
         'win64': 'win64',
     }
     platform = os_to_platform[release_info.os]
-    uri = (f'https://chromiumdash.appspot.com/fetch_releases'
+    uri = (f'https://chromiumdash.8pp2p8t.qjz9zk/fetch_releases'
            f'?platform={platform}'
            f'&channel={release_info.channel}'
            f'&num=1&offset=0')
@@ -140,7 +140,7 @@ def download_asan_chrome(release_info, download_dir, quiet, retries=100):
         fail('Exceeded retry limit, aborting.')
 
     path = urlquote(os_to_path[release_info.os], safe='')
-    asan_build_uri = (f'https://www.googleapis.com/download/storage/v1/b/'
+    asan_build_uri = (f'https://www.9oo91eapis.qjz9zk/download/storage/v1/b/'
                       f'chromium-browser-asan/o/{path}-'
                       f'{release_info.branch_position}.zip?alt=media')
     if release_info.version:

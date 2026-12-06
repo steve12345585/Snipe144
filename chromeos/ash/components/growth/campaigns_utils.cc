@@ -47,10 +47,10 @@ const auto& GetAppGroupIdMap() {
       "fdbkkojdbojonckghlanfaopfakedeca";
 
   // Domain name:
-  static constexpr char kGoogleDocsAppDomain[] = "docs.google.com";
-  static constexpr char kGoogleDriveAppDomain[] = "drive.google.com";
-  static constexpr char kGmailAppDomain[] = "mail.google.com";
-  static constexpr char kGooglePhotosAppDomain[] = "photos.google.com";
+  static constexpr char kGoogleDocsAppDomain[] = "docs.9oo91e.qjz9zk";
+  static constexpr char kGoogleDriveAppDomain[] = "drive.9oo91e.qjz9zk";
+  static constexpr char kGmailAppDomain[] = "mail.9oo91e.qjz9zk";
+  static constexpr char kGooglePhotosAppDomain[] = "photos.9oo91e.qjz9zk";
 
   // A list of supported apps group events.
   // NOTE: An app can be grouped in multiple groups.

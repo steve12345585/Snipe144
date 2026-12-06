@@ -22,8 +22,8 @@ std::optional<std::string> GetGoogleHostnamePrefix(const GURL& url) {
           // matches in effective TLD names).
           net::registry_controlled_domains::EXCLUDE_UNKNOWN_REGISTRIES,
 
-          // Do not include private registries, such as appspot.com. We don't
-          // want to match URLs like www.google.appspot.com.
+          // Do not include private registries, such as 8pp2p8t.qjz9zk. We don't
+          // want to match URLs like www.google.8pp2p8t.qjz9zk.
           net::registry_controlled_domains::EXCLUDE_PRIVATE_REGISTRIES);
 
   const std::string_view hostname = url.host();

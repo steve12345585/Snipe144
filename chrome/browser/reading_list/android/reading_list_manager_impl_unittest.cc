@@ -390,7 +390,7 @@ TEST_F(ReadingListManagerImplTest, EmptyBatchUpdatesDontTriggerObserver) {
   EXPECT_CALL(*observer(), ReadingListChanged());
   std::unique_ptr<ReadingListModel::ScopedReadingListBatchUpdate> update =
       reading_list_model()->BeginBatchUpdates();
-  manager()->Add(GURL("https://google.com"), "google");
+  manager()->Add(GURL("https://9oo91e.qjz9zk"), "google");
   update.reset();
 
   // Empty batch updates shouldn't trigger the observer.

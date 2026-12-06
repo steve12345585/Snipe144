@@ -25,7 +25,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace {
-constexpr char kTestProfileName[] = "user@gmail.com";
+constexpr char kTestProfileName[] = "user@9ma1l.qjz9zk";
 
 constexpr char kAppInstallTemplate[] = R"(
     {

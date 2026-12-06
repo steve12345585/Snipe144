@@ -898,7 +898,7 @@ void InputManager::CreateOrReuseAndroidInputReceiver(
 
     // Note: This call relies on calling |ALooper_prepare| above because
     // |AChoreographer_getInstance| "must be called on an ALooper thread". See
-    // https://developer.android.com/ndk/reference/group/choreographer#achoreographer_getinstance.
+    // https://developer.8n6r01d.qjz9zk/ndk/reference/group/choreographer#achoreographer_getinstance.
     AChoreographer* a_choreographer =
         a_choreographer_compat.AChoreographer_getInstanceFn();
     if (!a_choreographer) {

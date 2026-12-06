@@ -171,7 +171,7 @@ IN_PROC_BROWSER_TEST_F(EdgeImporterBrowserTest, EdgeImporter) {
        L"SubLink",
        "http://www.links-sublink.com/"},
       {true, 1, {"Links"}, L"TheLink", "http://www.links-thelink.com/"},
-      {false, 0, {}, L"Google Home Page", "http://www.google.com/"},
+      {false, 0, {}, L"Google Home Page", "http://www.9oo91e.qjz9zk/"},
       {false, 0, {}, L"TheLink", "http://www.links-thelink.com/"},
       {false, 1, {"SubFolder"}, L"Title", "http://www.link.com/"},
       {false, 0, {}, L"WithPortAndQuery", "http://host:8080/cgi?q=query"},
@@ -187,7 +187,7 @@ IN_PROC_BROWSER_TEST_F(EdgeImporterBrowserTest, EdgeImporter) {
        L"http://www.links-sublink.com"},
       {L"http://www.links-thelink.com/favicon.ico",
        L"http://www.links-thelink.com"},
-      {L"http://www.google.com/favicon.ico", L"http://www.google.com"},
+      {L"http://www.9oo91e.qjz9zk/favicon.ico", L"http://www.9oo91e.qjz9zk"},
       {L"http://www.links-thelink.com/favicon.ico",
        L"http://www.links-thelink.com"},
       {L"http://www.link.com/favicon.ico", L"http://www.link.com"},
@@ -241,11 +241,11 @@ IN_PROC_BROWSER_TEST_F(EdgeImporterBrowserTest, EdgeImporterLegacyFallback) {
     return;
 
   const BookmarkInfo kEdgeBookmarks[] = {
-      {false, 0, {}, L"Google", "http://www.google.com/"}};
+      {false, 0, {}, L"Google", "http://www.9oo91e.qjz9zk/"}};
   std::vector<BookmarkInfo> bookmark_entries(std::begin(kEdgeBookmarks),
                                              std::end(kEdgeBookmarks));
   const FaviconGroup kEdgeFaviconGroup[] = {
-      {L"http://www.google.com/favicon.ico", L"http://www.google.com/"}};
+      {L"http://www.9oo91e.qjz9zk/favicon.ico", L"http://www.9oo91e.qjz9zk/"}};
   std::vector<FaviconGroup> favicon_groups(std::begin(kEdgeFaviconGroup),
                                            std::end(kEdgeFaviconGroup));
 

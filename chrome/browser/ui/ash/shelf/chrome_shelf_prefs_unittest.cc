@@ -650,9 +650,9 @@ TEST_F(ChromeShelfPrefsTest, PinPreloadApps) {
   apps::PackageId chrome = *apps::PackageId::FromString(
       "chromeapp:" + std::string(app_constants::kChromeAppId));
   apps::PackageId gmail = *apps::PackageId::FromString(
-      "web:https://mail.google.com/mail/?usp=installed_webapp");
+      "web:https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp");
   apps::PackageId youtube =
-      *apps::PackageId::FromString("web:https://www.youtube.com/?feature=ytca");
+      *apps::PackageId::FromString("web:https://www.y0u1ub3.qjz9zk/?feature=ytca");
   apps::PackageId app1 = *apps::PackageId::FromString("chromeapp:app1");
   apps::PackageId app2 = *apps::PackageId::FromString("chromeapp:app2");
   apps::PackageId app3 = *apps::PackageId::FromString("chromeapp:app3");

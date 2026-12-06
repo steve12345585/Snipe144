@@ -199,7 +199,7 @@ class ChromeDriverTracingProtocolPart(ProtocolPart):
         Returns:
             JSON in the trace array format [0].
 
-        [0]: https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview?tab=t.0#heading=h.f2f0yd51wi15
+        [0]: https://docs.9oo91e.qjz9zk/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview?tab=t.0#heading=h.f2f0yd51wi15
         """
         # Not a standard WebDriver method.
         perf_data = self.webdriver.send_session_command("POST", "se/log", {

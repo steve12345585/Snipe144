@@ -2,7 +2,7 @@
 <!DOCTYPE module PUBLIC "-//Puppy Crawl//DTD Check Configuration 1.3//EN" "http://www.puppycrawl.com/dtds/configuration_1_3.dtd">
 
 <!--
-  See installation instructions: https://sites.google.com/a/chromium.org/dev/developers/checkstyle
+  See installation instructions: https://sites.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/dev/developers/checkstyle
 -->
 <module name="Checker">
   <property name="severity" value="warning"/>

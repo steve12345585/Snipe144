@@ -128,12 +128,12 @@ void ParseFormatAndCompare(const char* message_text, JingleMessage* parsed) {
 // Session-initiate message for current ICE-based protocol.
 TEST(JingleMessageTest, SessionInitiate) {
   const char* kTestSessionInitiateMessage =
-      "<iq to='user@gmail.com/chromoting016DBB07' type='set' "
-        "from='user@gmail.com/chromiumsy5C6A652D' "
+      "<iq to='user@9ma1l.qjz9zk/chromoting016DBB07' type='set' "
+        "from='user@9ma1l.qjz9zk/chromiumsy5C6A652D' "
         "xmlns='jabber:client'>"
         "<jingle xmlns='urn:xmpp:jingle:1' "
           "action='session-initiate' sid='2227053353' "
-          "initiator='user@gmail.com/chromiumsy5C6A652D'>"
+          "initiator='user@9ma1l.qjz9zk/chromiumsy5C6A652D'>"
           "<content name='chromoting' creator='initiator'>"
             "<description xmlns='google:remoting'>"
               "<standard-ice/>"
@@ -160,12 +160,12 @@ TEST(JingleMessageTest, SessionInitiate) {
 // Session-initiate message for WebRTC-based protocol.
 TEST(JingleMessageTest, SessionInitiateWebrtc) {
   const char* kTestSessionInitiateMessage =
-      "<iq to='user@gmail.com/chromoting016DBB07' type='set' "
-        "from='user@gmail.com/chromiumsy5C6A652D' "
+      "<iq to='user@9ma1l.qjz9zk/chromoting016DBB07' type='set' "
+        "from='user@9ma1l.qjz9zk/chromiumsy5C6A652D' "
         "xmlns='jabber:client'>"
         "<jingle xmlns='urn:xmpp:jingle:1' "
           "action='session-initiate' sid='2227053353' "
-          "initiator='user@gmail.com/chromiumsy5C6A652D'>"
+          "initiator='user@9ma1l.qjz9zk/chromiumsy5C6A652D'>"
           "<content name='chromoting' creator='initiator'>"
             "<description xmlns='google:remoting'>"
               "<authentication><auth-token>"
@@ -189,12 +189,12 @@ TEST(JingleMessageTest, SessionInitiateWebrtc) {
 // protocol.
 TEST(JingleMessageTest, SessionInitiateHybrid) {
   const char* kTestSessionInitiateMessage =
-      "<iq to='user@gmail.com/chromoting016DBB07' type='set' "
-        "from='user@gmail.com/chromiumsy5C6A652D' "
+      "<iq to='user@9ma1l.qjz9zk/chromoting016DBB07' type='set' "
+        "from='user@9ma1l.qjz9zk/chromiumsy5C6A652D' "
         "xmlns='jabber:client'>"
         "<jingle xmlns='urn:xmpp:jingle:1' "
           "action='session-initiate' sid='2227053353' "
-          "initiator='user@gmail.com/chromiumsy5C6A652D'>"
+          "initiator='user@9ma1l.qjz9zk/chromiumsy5C6A652D'>"
           "<content name='chromoting' creator='initiator'>"
             "<description xmlns='google:remoting'>"
               "<standard-ice/>"
@@ -223,12 +223,12 @@ TEST(JingleMessageTest, SessionInitiateHybrid) {
 // supported.
 TEST(JingleMessageTest, SessionInitiateNoIce) {
   const char* kTestSessionInitiateMessage =
-      "<iq to='user@gmail.com/chromoting016DBB07' type='set' "
-        "from='user@gmail.com/chromiumsy5C6A652D' "
+      "<iq to='user@9ma1l.qjz9zk/chromoting016DBB07' type='set' "
+        "from='user@9ma1l.qjz9zk/chromiumsy5C6A652D' "
         "xmlns='jabber:client'>"
         "<jingle xmlns='urn:xmpp:jingle:1' "
           "action='session-initiate' sid='2227053353' "
-          "initiator='user@gmail.com/chromiumsy5C6A652D'>"
+          "initiator='user@9ma1l.qjz9zk/chromiumsy5C6A652D'>"
           "<content name='chromoting' creator='initiator'>"
             "<description xmlns='google:remoting'>"
               "<control transport='stream' version='2'/>"
@@ -253,8 +253,8 @@ TEST(JingleMessageTest, SessionInitiateNoIce) {
 // Session-accept message for current ICE-based protocol.
 TEST(JingleMessageTest, SessionAccept) {
   const char* kTestSessionAcceptMessage =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-        "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+        "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
         "xmlns:cli='jabber:client'>"
         "<jingle action='session-accept' sid='2227053353' "
           "xmlns='urn:xmpp:jingle:1'>"
@@ -284,8 +284,8 @@ TEST(JingleMessageTest, SessionAccept) {
 // Session-accept message for WebRTC-based protocol.
 TEST(JingleMessageTest, SessionAcceptWebrtc) {
   const char* kTestSessionAcceptMessage =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-        "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+        "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
         "xmlns:cli='jabber:client'>"
         "<jingle action='session-accept' sid='2227053353' "
           "xmlns='urn:xmpp:jingle:1'>"
@@ -312,8 +312,8 @@ TEST(JingleMessageTest, SessionAcceptWebrtc) {
 // supported.
 TEST(JingleMessageTest, SessionAcceptNoIce) {
   const char* kTestSessionAcceptMessage =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-        "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+        "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
         "xmlns:cli='jabber:client'>"
         "<jingle action='session-accept' sid='2227053353' "
           "xmlns='urn:xmpp:jingle:1'>"
@@ -341,7 +341,7 @@ TEST(JingleMessageTest, SessionAcceptNoIce) {
 
 TEST(JingleMessageTest, IceTransportInfo) {
   const char* kTestIceTransportInfoMessage =
-      "<cli:iq to='user@gmail.com/chromoting016DBB07' "
+      "<cli:iq to='user@9ma1l.qjz9zk/chromoting016DBB07' "
       "        from='foo@bar.com/resource' "
       "        type='set' xmlns:cli='jabber:client'>"
       "  <jingle xmlns='urn:xmpp:jingle:1' action='transport-info' "
@@ -376,8 +376,8 @@ TEST(JingleMessageTest, IceTransportInfo) {
 
 TEST(JingleMessageTest, SessionTerminate) {
   const char* kTestSessionTerminateMessage =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-      "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+      "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
       "xmlns:cli='jabber:client'><jingle action='session-terminate' "
       "sid='2227053353' xmlns='urn:xmpp:jingle:1'><reason><success/>"
       "</reason></jingle></cli:iq>";
@@ -389,8 +389,8 @@ TEST(JingleMessageTest, SessionTerminate) {
 
 TEST(JingleMessageTest, SessionInfo) {
   const char* kTestSessionInfoMessage =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-      "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+      "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
       "xmlns:cli='jabber:client'><jingle action='session-info' "
       "sid='2227053353' xmlns='urn:xmpp:jingle:1'><test-info>TestMessage"
       "</test-info></jingle></cli:iq>";
@@ -406,14 +406,14 @@ TEST(JingleMessageTest, SessionInfo) {
 
 TEST(JingleMessageReplyTest, ToXml) {
   const char* kTestIncomingMessage1 =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' id='4' "
-      "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' id='4' "
+      "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
       "xmlns:cli='jabber:client'><jingle action='session-terminate' "
       "sid='2227053353' xmlns='urn:xmpp:jingle:1'><reason><success/>"
       "</reason></jingle></cli:iq>";
   const char* kTestIncomingMessage2 =
-      "<cli:iq from='remoting@bot.talk.google.com' id='4' "
-      "to='user@gmail.com/chromoting_ftl_5C6A652D' type='set' "
+      "<cli:iq from='remoting@bot.talk.9oo91e.qjz9zk' id='4' "
+      "to='user@9ma1l.qjz9zk/chromoting_ftl_5C6A652D' type='set' "
       "xmlns:cli='jabber:client'><jingle action='session-terminate' "
       "sid='2227053353' xmlns='urn:xmpp:jingle:1'><reason><success/>"
       "</reason></jingle></cli:iq>";
@@ -427,56 +427,56 @@ TEST(JingleMessageReplyTest, ToXml) {
   auto tests = std::to_array<TestCase>({
       {JingleMessageReply::BAD_REQUEST, "",
        "<iq xmlns='jabber:client' "
-       "to='user@gmail.com/chromoting016DBB07' id='4' type='error'><jingle "
+       "to='user@9ma1l.qjz9zk/chromoting016DBB07' id='4' type='error'><jingle "
        "action='session-terminate' sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
        "<reason><success/></reason></jingle><error type='modify'><bad-request/>"
        "</error></iq>",
        kTestIncomingMessage1},
       {JingleMessageReply::BAD_REQUEST, "ErrorText",
        "<iq xmlns='jabber:client' "
-       "to='user@gmail.com/chromoting016DBB07' id='4' type='error'><jingle "
+       "to='user@9ma1l.qjz9zk/chromoting016DBB07' id='4' type='error'><jingle "
        "action='session-terminate' sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
        "<reason><success/></reason></jingle><error type='modify'><bad-request/>"
        "<text xml:lang='en'>ErrorText</text></error></iq>",
        kTestIncomingMessage1},
       {JingleMessageReply::NOT_IMPLEMENTED, "",
        "<iq xmlns='jabber:client' "
-       "to='user@gmail.com/chromoting016DBB07' id='4' type='error'><jingle "
+       "to='user@9ma1l.qjz9zk/chromoting016DBB07' id='4' type='error'><jingle "
        "action='session-terminate' sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
        "<reason><success/></reason></jingle><error type='cancel'>"
        "<feature-bad-request/></error></iq>",
        kTestIncomingMessage1},
       {JingleMessageReply::INVALID_SID, "",
        "<iq xmlns='jabber:client' "
-       "to='user@gmail.com/chromoting016DBB07' id='4' type='error'><jingle "
+       "to='user@9ma1l.qjz9zk/chromoting016DBB07' id='4' type='error'><jingle "
        "action='session-terminate' sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
        "<reason><success/></reason></jingle><error type='modify'>"
        "<item-not-found/><text xml:lang='en'>Invalid SID</text></error></iq>",
        kTestIncomingMessage1},
       {JingleMessageReply::INVALID_SID, "ErrorText",
        "<iq xmlns='jabber:client' "
-       "to='user@gmail.com/chromoting016DBB07' id='4' type='error'><jingle "
+       "to='user@9ma1l.qjz9zk/chromoting016DBB07' id='4' type='error'><jingle "
        "action='session-terminate' sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
        "<reason><success/></reason></jingle><error type='modify'>"
        "<item-not-found/><text xml:lang='en'>ErrorText</text></error></iq>",
        kTestIncomingMessage1},
       {JingleMessageReply::UNEXPECTED_REQUEST, "",
        "<iq xmlns='jabber:client' "
-       "to='user@gmail.com/chromoting016DBB07' id='4' type='error'><jingle "
+       "to='user@9ma1l.qjz9zk/chromoting016DBB07' id='4' type='error'><jingle "
        "action='session-terminate' sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
        "<reason><success/></reason></jingle><error type='modify'>"
        "<unexpected-request/></error></iq>",
        kTestIncomingMessage1},
       {JingleMessageReply::INVALID_SID, "ErrorText",
        "<iq xmlns='jabber:client' "
-       "to='remoting@bot.talk.google.com' id='4' "
+       "to='remoting@bot.talk.9oo91e.qjz9zk' id='4' "
        "type='error'><jingle "
        "action='session-terminate' sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
        "<reason><success/></reason></jingle><error type='modify'>"
        "<item-not-found/><text xml:lang='en'>ErrorText</text></error></iq>",
        kTestIncomingMessage2},
       {JingleMessageReply::NONE, "",
-       "<iq xmlns='jabber:client' to='remoting@bot.talk.google.com' id='4' "
+       "<iq xmlns='jabber:client' to='remoting@bot.talk.9oo91e.qjz9zk' id='4' "
        "type='result'><jingle xmlns='urn:xmpp:jingle:1'/></iq>",
        kTestIncomingMessage2},
   });
@@ -506,12 +506,12 @@ TEST(JingleMessageReplyTest, ToXml) {
 
 TEST(JingleMessageTest, ErrorMessage) {
   const char* kTestSessionInitiateErrorMessage =
-      "<iq to='user@gmail.com/chromoting016DBB07' type='error' "
-        "from='user@gmail.com/chromiumsy5C6A652D' "
+      "<iq to='user@9ma1l.qjz9zk/chromoting016DBB07' type='error' "
+        "from='user@9ma1l.qjz9zk/chromiumsy5C6A652D' "
         "xmlns='jabber:client'>"
         "<jingle xmlns='urn:xmpp:jingle:1' "
         "action='session-initiate' sid='2227053353' "
-        "initiator='user@gmail.com/chromiumsy5C6A652D'>"
+        "initiator='user@9ma1l.qjz9zk/chromiumsy5C6A652D'>"
           "<content name='chromoting' creator='initiator'>"
             "<description xmlns='google:remoting'>"
               "<control transport='stream' version='2'/>"
@@ -543,8 +543,8 @@ TEST(JingleMessageTest, ErrorMessage) {
 
 TEST(JingleMessageTest, RemotingErrorCode) {
   const char* kTestSessionTerminateMessageBegin =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-      "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+      "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
       "xmlns:cli='jabber:client'><jingle action='session-terminate' "
       "sid='2227053353' xmlns='urn:xmpp:jingle:1'><reason><decline/></reason>"
       "<gr:error-code xmlns:gr='google:remoting'>";
@@ -574,8 +574,8 @@ TEST(JingleMessageTest, RemotingErrorCode) {
 
 TEST(JingleMessageTest, ErrorDetails) {
   static constexpr char kTestSessionTerminateMessage[] =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-      "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+      "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
       "xmlns:cli='jabber:client'><jingle action='session-terminate' "
       "sid='2227053353' xmlns='urn:xmpp:jingle:1'><reason><decline/></reason>"
       "<gr:error-details xmlns:gr='google:remoting'>"
@@ -591,8 +591,8 @@ TEST(JingleMessageTest, ErrorDetails) {
 
 TEST(JingleMessageTest, ErrorLocation) {
   static constexpr char kTestSessionTerminateMessage[] =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-      "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+      "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
       "xmlns:cli='jabber:client'><jingle action='session-terminate' "
       "sid='2227053353' xmlns='urn:xmpp:jingle:1'><reason><decline/></reason>"
       "<gr:error-location xmlns:gr='google:remoting'>"
@@ -612,8 +612,8 @@ TEST(JingleMessageTest, AttachmentsMessage) {
   // JingleMessage implementation always puts it before other tags, so we do the
   // same thing in test cases.
   const char* kMessageWithPluginTag =
-      "<cli:iq from='user@gmail.com/chromoting016DBB07' "
-      "to='user@gmail.com/chromiumsy5C6A652D' type='set' "
+      "<cli:iq from='user@9ma1l.qjz9zk/chromoting016DBB07' "
+      "to='user@9ma1l.qjz9zk/chromiumsy5C6A652D' type='set' "
       "xmlns:cli='jabber:client'><jingle action='$1' "
       "sid='2227053353' xmlns='urn:xmpp:jingle:1'>"
       "<gr:attachments xmlns:gr='google:remoting'>"

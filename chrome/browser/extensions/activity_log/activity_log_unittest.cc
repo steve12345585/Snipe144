@@ -227,7 +227,7 @@ class ActivityLogTest : public ChromeRenderViewHostTestHarness {
     ASSERT_EQ(Action::ACTION_CONTENT_SCRIPT, last->action_type());
     ASSERT_EQ("[\"script\"]",
               ActivityLogPolicy::Util::Serialize(last->args()));
-    ASSERT_EQ("http://www.google.com/", last->SerializePageUrl());
+    ASSERT_EQ("http://www.9oo91e.qjz9zk/", last->SerializePageUrl());
     ASSERT_EQ("{\"prerender\":true}",
               ActivityLogPolicy::Util::Serialize(last->other()));
     ASSERT_EQ("", last->api_name());
@@ -242,7 +242,7 @@ class ActivityLogTest : public ChromeRenderViewHostTestHarness {
     ASSERT_EQ("XMLHttpRequest.open", action->api_name());
     ASSERT_EQ("[\"POST\",\"\\u003Carg_url>\"]",
               ActivityLogPolicy::Util::Serialize(action->args()));
-    ASSERT_EQ("http://api.google.com/", action->arg_url().spec());
+    ASSERT_EQ("http://api.9oo91e.qjz9zk/", action->arg_url().spec());
     // Test that the dom_verb field was changed to XHR (from METHOD).  This
     // could be tested on all retrieved XHR actions but it would be redundant,
     // so just test once.
@@ -256,7 +256,7 @@ class ActivityLogTest : public ChromeRenderViewHostTestHarness {
     ASSERT_EQ("XMLHttpRequest.open", action->api_name());
     ASSERT_EQ("[\"POST\",\"\\u003Carg_url>\"]",
               ActivityLogPolicy::Util::Serialize(action->args()));
-    ASSERT_EQ("http://www.google.com/api/", action->arg_url().spec());
+    ASSERT_EQ("http://www.9oo91e.qjz9zk/api/", action->arg_url().spec());
 
     action = i->at(2);
     ASSERT_EQ("XMLHttpRequest.open", action->api_name());
@@ -312,7 +312,7 @@ TEST_F(ActivityLogTest, LogAndFetchActions) {
                       base::Time::Now(),
                       Action::ACTION_DOM_ACCESS,
                       "document.write");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   activity_log->LogAction(action);
 
   activity_log->GetFilteredActions(
@@ -332,7 +332,7 @@ TEST_F(ActivityLogTest, LogPrerender) {
   ActivityLog* activity_log = ActivityLog::GetInstance(profile());
   EXPECT_TRUE(activity_log->ShouldLog(extension->id()));
   ASSERT_TRUE(GetDatabaseEnabled());
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   prerender::NoStatePrefetchManager* no_state_prefetch_manager =
       prerender::NoStatePrefetchManagerFactory::GetForBrowserContext(profile());
@@ -371,9 +371,9 @@ TEST_F(ActivityLogTest, ArgUrlExtraction) {
                                             now,
                                             Action::ACTION_DOM_ACCESS,
                                             "XMLHttpRequest.open");
-  action->set_page_url(GURL("http://www.google.com/"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk/"));
   action->mutable_args().Append("POST");
-  action->mutable_args().Append("http://api.google.com/");
+  action->mutable_args().Append("http://api.9oo91e.qjz9zk/");
   action->mutable_other().Set(activity_log_constants::kActionDomVerb,
                               DomActionType::METHOD);
   activity_log->LogAction(action);
@@ -382,7 +382,7 @@ TEST_F(ActivityLogTest, ArgUrlExtraction) {
   // resolved relative to the page URL.
   action = new Action(kExtensionId, now - base::Seconds(1),
                       Action::ACTION_DOM_ACCESS, "XMLHttpRequest.open");
-  action->set_page_url(GURL("http://www.google.com/"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk/"));
   action->mutable_args().Append("POST");
   action->mutable_args().Append("/api/");
   action->mutable_other().Set(activity_log_constants::kActionDomVerb,
@@ -435,7 +435,7 @@ TEST_F(ActivityLogTest, UninstalledExtension) {
                       base::Time::Now(),
                       Action::ACTION_DOM_ACCESS,
                       "document.write");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
 
   activity_log->OnExtensionUninstalled(
       nullptr, extension.get(), extensions::UNINSTALL_REASON_FOR_TESTING);
@@ -478,7 +478,7 @@ TEST_F(ActivityLogTest, DeleteActivitiesByExtension) {
   action =
       base::MakeRefCounted<Action>(kOtherExtensionId, base::Time::Now(),
                                    Action::ACTION_DOM_ACCESS, "document.write");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   activity_log->LogAction(action);
 
   activity_log->RemoveExtensionData(kExtensionId);

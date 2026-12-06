@@ -55,14 +55,14 @@ constexpr char kNudgeShownUserActionName[] = "Tabs.SplitView.NudgeShown";
 content::DropData ValidUrlDropData() {
   content::DropData valid_url_data;
   valid_url_data.url_infos = {
-      ui::ClipboardUrlInfo(GURL("https://mail.google.com"), u"")};
+      ui::ClipboardUrlInfo(GURL("https://mail.9oo91e.qjz9zk"), u"")};
   return valid_url_data;
 }
 
 content::DropData NonStandardUrlDropData() {
   content::DropData valid_url_data;
   valid_url_data.url_infos = {
-      ui::ClipboardUrlInfo(GURL("mailto:me@google.com"), u"")};
+      ui::ClipboardUrlInfo(GURL("mailto:me@9oo91e.qjz9zk"), u"")};
   return valid_url_data;
 }
 
@@ -166,7 +166,7 @@ class MultiContentsViewDropTargetControllerTestBase
 
   void DropLink() {
     ASSERT_TRUE(drop_target_view().GetVisible());
-    const GURL url("https://www.google.com");
+    const GURL url("https://www.9oo91e.qjz9zk");
     ui::OSExchangeData drop_data;
     drop_data.SetURL(url, u"Google");
     const ui::DropTargetEvent drop_event(
@@ -843,7 +843,7 @@ TEST_F(MultiContentsViewDropTargetControllerDragTest, DragDelegateMethods) {
 
   // CanDrop
   ui::OSExchangeData data;
-  data.SetURL(GURL("https://www.google.com"), u"Google");
+  data.SetURL(GURL("https://www.9oo91e.qjz9zk"), u"Google");
   EXPECT_TRUE(controller().CanDrop(data));
   ui::OSExchangeData non_url_data;
   non_url_data.SetString(u"Some random string");

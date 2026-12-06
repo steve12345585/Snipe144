@@ -40,7 +40,7 @@ void* GetStackTop() {
       reinterpret_cast<NT_TIB*>(NtCurrentTeb())->StackBase);
 #elif PA_BUILDFLAG(PA_ARCH_CPU_ARM64)
   // Windows 8 and later, see
-  // https://docs.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getcurrentthreadstacklimits
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getcurrentthreadstacklimits
   ULONG_PTR lowLimit, highLimit;
   ::GetCurrentThreadStackLimits(&lowLimit, &highLimit);
   return reinterpret_cast<void*>(highLimit);
@@ -73,7 +73,7 @@ void* GetStackTop() {
   // pthread_getattr_np can fail for the main thread. In this case
   // just like NaCl we rely on the __libc_stack_end to give us
   // the start of the stack.
-  // See https://code.google.com/p/nativeclient/issues/detail?id=3431.
+  // See https://code.9oo91e.qjz9zk/p/nativeclient/issues/detail?id=3431.
   return __libc_stack_end;
 #else
   return nullptr;

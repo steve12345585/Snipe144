@@ -108,7 +108,7 @@ TEST(EditorFeedback, SendFeedbackRedactsDescription) {
       "test@email.com", on_report_sent_future.GetRepeatingCallback());
 
   EXPECT_TRUE(SendEditorFeedback(
-      profile.get(), "http://www.google.com test@email.com 111.222.3.4"));
+      profile.get(), "http://www.9oo91e.qjz9zk test@email.com 111.222.3.4"));
 
   auto feedback_data =
       on_report_sent_future.Get<userfeedback::ExtensionSubmit>();
@@ -124,7 +124,7 @@ TEST(EditorFeedback, SendFeedbackOnlyContainsNecessaryInformation) {
       "CHROMEOS_RELEASE_VERSION=42", base::Time::Now());
   base::test::TestFuture<userfeedback::ExtensionSubmit> on_report_sent_future;
   std::unique_ptr<TestingProfile> profile = CreateTestingProfile(
-      "test@google.com", on_report_sent_future.GetRepeatingCallback());
+      "test@9oo91e.qjz9zk", on_report_sent_future.GetRepeatingCallback());
 
   EXPECT_TRUE(SendEditorFeedback(profile.get(), "test description"));
 

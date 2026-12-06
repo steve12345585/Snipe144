@@ -237,7 +237,7 @@ std::optional<MONITORINFOEX> ScreenWinHeadless::MonitorInfoFromWindow(
 
   // ScreenWin::MonitorInfoFromWindow() calls Win32 ::MonitorFromWindow() so
   // replicate its behavior according to
-  // https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-monitorfromwindow
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winuser/nf-winuser-monitorfromwindow
   if (const Display* display =
           FindDisplayWithBiggestIntersection(GetAllDisplays(), bounds)) {
     return GetMONITORINFOFromDisplayId(display->id());

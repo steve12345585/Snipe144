@@ -127,7 +127,7 @@ TEST_F(WebHistoryServiceTest, VerifyReadResponse) {
   // Test that properly formatted response with good response code returns true
   // as expected.
   std::unique_ptr<WebHistoryService::Request> request(
-      new TestRequest(GURL("http://history.google.com/"), base::DoNothing(),
+      new TestRequest(GURL("http://history.9oo91e.qjz9zk/"), base::DoNothing(),
                       net::HTTP_OK, /* response code */
                       "{\n"         /* response body */
                       "  \"history_recording_enabled\": true\n"
@@ -145,7 +145,7 @@ TEST_F(WebHistoryServiceTest, VerifyReadResponse) {
   // Test that properly formatted response with good response code returns false
   // as expected.
   std::unique_ptr<WebHistoryService::Request> request2(new TestRequest(
-      GURL("http://history.google.com/"), base::DoNothing(), net::HTTP_OK,
+      GURL("http://history.9oo91e.qjz9zk/"), base::DoNothing(), net::HTTP_OK,
       "{\n"
       "  \"history_recording_enabled\": false\n"
       "}"));
@@ -161,7 +161,7 @@ TEST_F(WebHistoryServiceTest, VerifyReadResponse) {
 
   // Test that a bad response code returns false.
   std::unique_ptr<WebHistoryService::Request> request3(
-      new TestRequest(GURL("http://history.google.com/"), base::DoNothing(),
+      new TestRequest(GURL("http://history.9oo91e.qjz9zk/"), base::DoNothing(),
                       net::HTTP_UNAUTHORIZED,
                       "{\n"
                       "  \"history_recording_enabled\": true\n"
@@ -175,7 +175,7 @@ TEST_F(WebHistoryServiceTest, VerifyReadResponse) {
   //   "Non-JSON response received from history server".
   // This test tests how that situation is handled.
   std::unique_ptr<WebHistoryService::Request> request4(new TestRequest(
-      GURL("http://history.google.com/"), base::DoNothing(), net::HTTP_OK,
+      GURL("http://history.9oo91e.qjz9zk/"), base::DoNothing(), net::HTTP_OK,
       "{\n"
       "  \"history_recording_enabled\": not true\n"
       "}"));
@@ -185,7 +185,7 @@ TEST_F(WebHistoryServiceTest, VerifyReadResponse) {
 
   // Test that improperly formatted response returns false.
   std::unique_ptr<WebHistoryService::Request> request5(new TestRequest(
-      GURL("http://history.google.com/"), base::DoNothing(), net::HTTP_OK,
+      GURL("http://history.9oo91e.qjz9zk/"), base::DoNothing(), net::HTTP_OK,
       "{\n"
       "  \"history_recording\": true\n"
       "}"));

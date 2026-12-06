@@ -125,7 +125,7 @@ TEST_F(ProfileRelatedFileSystemUtilTest, IsDriveFsBulkPinningAvailable) {
     const user_manager::TypedScopedUserManager<ash::FakeChromeUserManager>
         user_manager(std::make_unique<ash::FakeChromeUserManager>());
     user_manager->AddUser(AccountId::FromUserEmailGaiaId(
-        "foobar@google.com", GaiaId(FakeGaiaMixin::kEnterpriseUser1GaiaId)));
+        "foobar@9oo91e.qjz9zk", GaiaId(FakeGaiaMixin::kEnterpriseUser1GaiaId)));
 
     EXPECT_TRUE(IsDriveFsBulkPinningAvailable(nullptr));
     EXPECT_TRUE(IsDriveFsBulkPinningAvailable(&profile));
@@ -163,7 +163,7 @@ TEST_F(ProfileRelatedFileSystemUtilTest,
   const user_manager::TypedScopedUserManager<ash::FakeChromeUserManager>
       user_manager(std::make_unique<ash::FakeChromeUserManager>());
   const AccountId account_id(AccountId::FromUserEmailGaiaId(
-      "foobar@google.com", GaiaId(FakeGaiaMixin::kEnterpriseUser1GaiaId)));
+      "foobar@9oo91e.qjz9zk", GaiaId(FakeGaiaMixin::kEnterpriseUser1GaiaId)));
   user_manager->AddUser(account_id);
   user_manager->LoginUser(account_id);
   ash::ProfileHelper::Get()->SetUserToProfileMappingForTesting(

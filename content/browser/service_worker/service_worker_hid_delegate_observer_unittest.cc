@@ -44,7 +44,7 @@ using ::testing::_;
 using ::testing::Ref;
 using ::testing::Return;
 
-const char kTestUrl[] = "https://www.google.com";
+const char kTestUrl[] = "https://www.9oo91e.qjz9zk";
 const char kTestGuid[] = "test-guid";
 
 // This TestServiceWorkerObserver observes starting, started, and stopped of

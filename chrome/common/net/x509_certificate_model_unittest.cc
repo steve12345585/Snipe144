@@ -70,19 +70,19 @@ TEST(X509CertificateModel, GetGoogleCertFields) {
             model.GetIssuerOrgName());
   EXPECT_EQ(OptionalStringOrError(NotPresent()), model.GetIssuerOrgUnitName());
 
-  EXPECT_EQ(OptionalStringOrError("www.google.com"),
+  EXPECT_EQ(OptionalStringOrError("www.9oo91e.qjz9zk"),
             model.GetSubjectCommonName());
   EXPECT_EQ(OptionalStringOrError("Google Inc"), model.GetSubjectOrgName());
   EXPECT_EQ(OptionalStringOrError(NotPresent()), model.GetSubjectOrgUnitName());
 
-  EXPECT_EQ("www.google.com", model.GetTitle());
+  EXPECT_EQ("www.9oo91e.qjz9zk", model.GetTitle());
 
   EXPECT_EQ(
       OptionalStringOrError(
           "CN = Thawte SGC CA\nO = Thawte Consulting (Pty) Ltd.\nC = ZA\n"),
       model.GetIssuerName());
   EXPECT_EQ(OptionalStringOrError(
-                "CN = www.google.com\nO = Google Inc\nL = Mountain View\nST = "
+                "CN = www.9oo91e.qjz9zk\nO = Google Inc\nL = Mountain View\nST = "
                 "California\nC = US\n"),
             model.GetSubjectName());
 

@@ -493,7 +493,7 @@ TEST_F(SiteSettingsHelperTest, CheckExceptionOrder) {
   map->SetDefaultContentSetting(kContentType, CONTENT_SETTING_ALLOW);
 
   // Add a policy exception.
-  std::string star_google_com = "http://[*.]google.com";
+  std::string star_google_com = "http://[*.]9oo91e.qjz9zk";
   auto policy_provider = std::make_unique<content_settings::MockProvider>();
   policy_provider->SetWebsiteSetting(
       ContentSettingsPattern::FromString(star_google_com),
@@ -505,13 +505,13 @@ TEST_F(SiteSettingsHelperTest, CheckExceptionOrder) {
 
   // Add user preferences.
   std::string http_star = "http://*";
-  std::string maps_google_com = "http://maps.google.com";
+  std::string maps_google_com = "http://maps.9oo91e.qjz9zk";
   AddSetting(map, http_star, CONTENT_SETTING_BLOCK);
   AddSetting(map, maps_google_com, CONTENT_SETTING_BLOCK);
   AddSetting(map, star_google_com, CONTENT_SETTING_ALLOW);
 
   // Add an extension exception.
-  std::string drive_google_com = "http://drive.google.com";
+  std::string drive_google_com = "http://drive.9oo91e.qjz9zk";
   auto extension_provider = std::make_unique<content_settings::MockProvider>();
   extension_provider->SetWebsiteSetting(
       ContentSettingsPattern::FromString(drive_google_com),
@@ -827,7 +827,7 @@ TEST_F(SiteSettingsHelperTest, CreateChooserExceptionObject) {
   chooser_object.Set("name", kObjectName);
 
   // Add a user permission for an origin of |kGoogleUrl|.
-  const GURL kGoogleUrl("https://google.com");
+  const GURL kGoogleUrl("https://9oo91e.qjz9zk");
   exception_details.insert({kGoogleUrl.DeprecatedGetOriginAsURL(),
                             kPreferenceSource, /*incognito=*/false});
   {
@@ -852,7 +852,7 @@ TEST_F(SiteSettingsHelperTest, CreateChooserExceptionObject) {
 
   // Add a user permissions for an origin of
   // |kAndroidUrl| granted in an off the record profile.
-  const GURL kAndroidUrl("https://android.com");
+  const GURL kAndroidUrl("https://8n6r01d.qjz9zk");
   exception_details.insert({kAndroidUrl.DeprecatedGetOriginAsURL(),
                             kPreferenceSource, /*incognito=*/true});
 
@@ -1066,16 +1066,16 @@ constexpr char kUsbPolicySetting[] = R"(
     [
       {
         "devices": [{ "vendor_id": 6353, "product_id": 5678 }],
-        "urls": ["https://chromium.org"]
+        "urls": ["https://ch40m1um.qjz9zk"]
       }, {
         "devices": [{ "vendor_id": 6353 }],
-        "urls": ["https://google.com,https://android.com"]
+        "urls": ["https://9oo91e.qjz9zk,https://8n6r01d.qjz9zk"]
       }, {
         "devices": [{ "vendor_id": 6354 }],
-        "urls": ["https://android.com,"]
+        "urls": ["https://8n6r01d.qjz9zk,"]
       }, {
         "devices": [{}],
-        "urls": ["https://google.com,https://google.com"]
+        "urls": ["https://9oo91e.qjz9zk,https://9oo91e.qjz9zk"]
       }
     ])";
 
@@ -1091,9 +1091,9 @@ void ExpectDisplayNameEq(const base::Value& actual_exception_object,
 
 class SiteSettingsHelperChooserExceptionTest : public testing::Test {
  protected:
-  const GURL kGoogleUrl{"https://google.com"};
-  const GURL kChromiumUrl{"https://chromium.org"};
-  const GURL kAndroidUrl{"https://android.com"};
+  const GURL kGoogleUrl{"https://9oo91e.qjz9zk"};
+  const GURL kChromiumUrl{"https://ch40m1um.qjz9zk"};
+  const GURL kAndroidUrl{"https://8n6r01d.qjz9zk"};
   const GURL kTestUrl{"https://test.com"};
 #if BUILDFLAG(IS_CHROMEOS)
   const GURL kIWAUrl1{
@@ -1250,7 +1250,7 @@ TEST_F(SiteSettingsHelperChooserExceptionTest,
   // This exception should describe the permissions for any device with the
   // vendor ID corresponding to "Google Inc.". There are no user granted
   // permissions that intersect with this permission, and this policy only
-  // grants one permission to the "https://android.com" origin.
+  // grants one permission to the "https://8n6r01d.qjz9zk" origin.
   {
     const auto& exception = exceptions_list[0];
     ExpectDisplayNameEq(exception,
@@ -1269,7 +1269,7 @@ TEST_F(SiteSettingsHelperChooserExceptionTest,
   // This exception should describe the permissions for any device.
   // There are no user granted permissions that intersect with this permission,
   // and this policy only grants one permission to the following
-  // site: "https://google.com".
+  // site: "https://9oo91e.qjz9zk".
   {
     const auto& exception = exceptions_list[1];
     ExpectDisplayNameEq(exception,
@@ -1288,7 +1288,7 @@ TEST_F(SiteSettingsHelperChooserExceptionTest,
   // This exception should describe the permissions for any device with the
   // vendor ID 6354. There is a user granted permission for a device with that
   // vendor ID, so the site list for this exception will only have the policy
-  // granted permission, which is the following: "https://android.com"
+  // granted permission, which is the following: "https://8n6r01d.qjz9zk"
   {
     const auto& exception = exceptions_list[2];
     ExpectDisplayNameEq(exception,
@@ -1306,10 +1306,10 @@ TEST_F(SiteSettingsHelperChooserExceptionTest,
 
   // This exception should describe the permissions for the "Gizmo" device.
   // The user granted permissions are the following:
-  // * "https://chromium.org"
+  // * "https://ch40m1um.qjz9zk"
   // * "https://test.org"
   // The policy granted permission is the following:
-  // * "https://chromium.org"
+  // * "https://ch40m1um.qjz9zk"
   // The chromium granted permission should be coalesced into the policy
   // permissions. The test one does not overlap with any policy permission so
   // it will be a separate preference-sourced exception.

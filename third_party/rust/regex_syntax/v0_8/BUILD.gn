@@ -53,7 +53,7 @@ cargo_crate("lib") {
   build_native_rust_unit_tests = false
   edition = "2021"
   cargo_pkg_authors =
-      "The Rust Project Developers, Andrew Gallant <jamslam@gmail.com>"
+      "The Rust Project Developers, Andrew Gallant <jamslam@9ma1l.qjz9zk>"
   cargo_pkg_name = "regex-syntax"
   cargo_pkg_description = "A regular expression parser."
   cargo_pkg_repository = "https://github.com/rust-lang/regex"

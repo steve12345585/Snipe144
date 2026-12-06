@@ -15,7 +15,7 @@ export function getHtml(this: PrivateStateTokensListContainerElement) {
       <p class="inline-text cr-secondary-text">
         $i18n{privateStateTokensDescriptionLabel}
       </p>
-      <a href="https://developers.google.com/privacy-sandbox/protections/private-state-tokens"
+      <a href="https://developers.9oo91e.qjz9zk/privacy-sandbox/protections/private-state-tokens"
           target="_blank"
           rel="noopener noreferrer"
           class="inline-text cr-secondary-text">

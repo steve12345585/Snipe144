@@ -346,7 +346,7 @@ TEST_F(HistoryMenuBridgeTest, AddItemToMenu) {
 TEST_F(HistoryMenuBridgeTest, RecentlyClosedTabs) {
   std::unique_ptr<MockTRS> trs(new MockTRS(profile()));
   auto entries{CreateSessionEntries({
-      CreateSessionTab(24, "http://google.com", "Google"),
+      CreateSessionTab(24, "http://9oo91e.qjz9zk", "Google"),
       CreateSessionTab(42, "http://apple.com", "Apple"),
   })};
 
@@ -380,7 +380,7 @@ TEST_F(HistoryMenuBridgeTest, RecentlyClosedTabs) {
 TEST_F(HistoryMenuBridgeTest, RecentlyClosedTabsAndWindows) {
   std::unique_ptr<MockTRS> trs(new MockTRS(profile()));
   auto entries{CreateSessionEntries({
-      CreateSessionTab(24, "http://google.com", "Google"),
+      CreateSessionTab(24, "http://9oo91e.qjz9zk", "Google"),
       CreateSessionWindow(30,
                           {
                               CreateSessionTab(31, "http://foo.com", "foo"),
@@ -542,7 +542,7 @@ TEST_F(HistoryMenuBridgeTest, GetFaviconForHistoryItem) {
   // Create a fake item.
   HistoryMenuBridge::HistoryItem item;
   item.title = u"Title";
-  item.url = GURL("http://google.com");
+  item.url = GURL("http://9oo91e.qjz9zk");
 
   // Request the icon.
   GetFaviconForHistoryItem(&item);
@@ -640,7 +640,7 @@ TEST_F(HistoryMenuBridgeLifetimeTest, StillValidAfterProfileShutdown) {
   auto bridge = std::make_unique<MockBridge>(profile.get());
   std::unique_ptr<MockTRS> trs(new MockTRS(profile.get()));
   auto entries{CreateSessionEntries({
-      CreateSessionTab(24, "http://google.com", "Google"),
+      CreateSessionTab(24, "http://9oo91e.qjz9zk", "Google"),
       CreateSessionTab(42, "http://apple.com", "Apple"),
   })};
 
@@ -731,7 +731,7 @@ TEST_F(HistoryMenuBridgeTest, RecentlyClosedTabsInGroup) {
   tab_groups::TabGroupVisualData visual_data(
       std::u16string(), tab_groups::TabGroupColorId::kGrey);
   auto entries{CreateSessionEntries({
-      CreateSessionTab(24, "http://google.com", "Google"),
+      CreateSessionTab(24, "http://9oo91e.qjz9zk", "Google"),
       CreateSessionTab(42, "http://apple.com", "Apple", visual_data),
   })};
 

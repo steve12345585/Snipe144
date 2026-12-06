@@ -136,7 +136,7 @@ std::vector<Suggestion> CreatePasswordSuggestions(
   suggestions.emplace_back(u"Password main text",
                            SuggestionType::kPasswordEntry);
   suggestions.back().labels = {
-      {Suggestion::Text(u"example.username@gmail.com")}};
+      {Suggestion::Text(u"example.username@9ma1l.qjz9zk")}};
   suggestions.back().icon = Suggestion::Icon::kGlobe;
   suggestions.back().acceptability = acceptability;
 

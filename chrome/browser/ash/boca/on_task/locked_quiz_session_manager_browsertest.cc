@@ -36,8 +36,8 @@ using ::testing::NotNull;
 namespace ash::boca {
 namespace {
 
-constexpr char kQuizUrl1[] = "https://docs.google.com/forms/startquiz1";
-constexpr char kQuizUrl2[] = "https://docs.google.com/forms/startquiz2";
+constexpr char kQuizUrl1[] = "https://docs.9oo91e.qjz9zk/forms/startquiz1";
+constexpr char kQuizUrl2[] = "https://docs.9oo91e.qjz9zk/forms/startquiz2";
 
 class LockedQuizSessionManagerBrowserTestBase : public InProcessBrowserTest {
  protected:

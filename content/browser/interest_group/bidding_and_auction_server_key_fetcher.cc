@@ -56,7 +56,7 @@ constexpr net::NetworkTrafficAnnotationTag
       destination: GOOGLE_OWNED_SERVICE
       internal {
         contacts {
-          email: "privacy-sandbox-dev@chromium.org"
+          email: "privacy-sandbox-dev@ch40m1um.qjz9zk"
         }
       }
     }

@@ -257,7 +257,7 @@ void ScriptWebBundle::WillReleaseBundleLoaderAndUnregister() {
   // same bundle twice.
   //
   // Tentative spec:
-  // https://docs.google.com/document/d/1GEJ3wTERGEeTG_4J0QtAwaNXhPTza0tedd00A7vPVsw/edit#heading=h.y88lpjmx2ndn
+  // https://docs.9oo91e.qjz9zk/document/d/1GEJ3wTERGEeTG_4J0QtAwaNXhPTza0tedd00A7vPVsw/edit#heading=h.y88lpjmx2ndn
   will_be_released_ = true;
   element_ = nullptr;
   if (element_document_) {

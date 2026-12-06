@@ -411,7 +411,7 @@ void PreSandboxInit() {
   base::SysInfo::NumberOfEfficientProcessors();
 
   // Pre-acquire resources needed by BoringSSL. See
-  // https://boringssl.googlesource.com/boringssl/+/HEAD/SANDBOXING.md
+  // https://boringssl.9oo91esource.qjz9zk/boringssl/+/HEAD/SANDBOXING.md
   CRYPTO_pre_sandbox_init();
 
   // Pre-read /proc/sys/fs/inotify/max_user_watches so it doesn't have to be

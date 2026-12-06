@@ -43,7 +43,7 @@ class WebContents;
 // default notification when it is.
 //
 // See the following document and bug for more context:
-// https://docs.google.com/document/d/13VxFdLJbMwxHrvnpDm8RXnU41W2ZlcP0mdWWe9zXQT8/edit
+// https://docs.9oo91e.qjz9zk/document/d/13VxFdLJbMwxHrvnpDm8RXnU41W2ZlcP0mdWWe9zXQT8/edit
 // https://crbug.com/437277
 class PushMessagingNotificationManager {
  public:

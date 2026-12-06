@@ -193,7 +193,7 @@ void FrameEvictionManager::CullOldUnlockedFrames() {
     // later. This should be a rare case, so don't bother rescheduling earlier
     // than the next timer tick.
     //
-    // See https://chromium-review.googlesource.com/c/chromium/src/+/2585790 for
+    // See https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/2585790 for
     // an example where this can happen.
     if (old_size - 1 != unlocked_frames_.size())
       break;

@@ -24,7 +24,7 @@ from typ import expectations_parser
 
 CHROMIUM_SRC_DIR = os.path.realpath(
     os.path.join(os.path.dirname(__file__), '..', '..'))
-GITILES_URL = 'https://chromium.googlesource.com/chromium/src/+/refs/heads/main'
+GITILES_URL = 'https://chromium.9oo91esource.qjz9zk/chromium/src/+/refs/heads/main'
 TEXT_FORMAT_ARG = '?format=TEXT'
 
 TAG_GROUP_REGEX = re.compile(r'# tags: \[([^\]]*)\]', re.MULTILINE | re.DOTALL)

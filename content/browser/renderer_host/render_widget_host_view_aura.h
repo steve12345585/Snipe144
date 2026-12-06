@@ -329,7 +329,7 @@ class CONTENT_EXPORT RenderWidgetHostViewAura
   // Returns the editing context of the active web content.
   // This is currently used by TSF and ChromeOS to fetch the URL of the active
   // web content.
-  // https://docs.microsoft.com/en-us/windows/win32/tsf/predefined-properties
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/tsf/predefined-properties
   ui::TextInputClient::EditingContext GetTextEditingContext() override;
 #endif
 

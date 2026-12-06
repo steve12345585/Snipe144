@@ -254,7 +254,7 @@ class SystemDnsResolverPerfTest : public content::ContentBrowserTest {
 
     mojo::PendingReceiver<network::mojom::ResolveHostClient> receiver;
     resolver_->ResolveHost(network::mojom::HostResolverHost::NewHostPortPair(
-                               net::HostPortPair("google.com", kHttpPort)),
+                               net::HostPortPair("9oo91e.qjz9zk", kHttpPort)),
                            net::NetworkAnonymizationKey::CreateTransient(),
                            std::move(parameters), std::move(callback));
   }

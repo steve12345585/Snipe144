@@ -51,20 +51,20 @@ class _LongRunningStory(system_health_story.SystemHealthStory):
 # TODO(rnephew): Merge _Login() and _DidLoadDocument() with methods in
 # loading_stories.
 class _LongRunningGmailBase(_LongRunningStory):
-  URL = 'https://mail.google.com/mail/'
+  URL = 'https://mail.9oo91e.qjz9zk/mail/'
   ABSTRACT_STORY = True
 
   def _Login(self, action_runner):
     google_login.LoginGoogleAccount(action_runner, 'googletest')
 
-    # Navigating to https://mail.google.com immediately leads to an infinite
+    # Navigating to https://mail.9oo91e.qjz9zk immediately leads to an infinite
     # redirection loop due to a bug in WPR (see
     # https://github.com/chromium/web-page-replay/issues/70). We therefore first
     # navigate to a sub-URL to set up the session and hit the resulting
     # redirection loop. Afterwards, we can safely navigate to
-    # https://mail.google.com.
+    # https://mail.9oo91e.qjz9zk.
     action_runner.Navigate(
-        'https://mail.google.com/mail/mu/mp/872/trigger_redirection_loop')
+        'https://mail.9oo91e.qjz9zk/mail/mu/mp/872/trigger_redirection_loop')
     action_runner.tab.WaitForDocumentReadyStateToBeComplete()
 
 class _LongRunningGmailMobileBase(_LongRunningGmailBase):

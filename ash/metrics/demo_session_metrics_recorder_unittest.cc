@@ -33,7 +33,7 @@
 namespace ash {
 namespace {
 
-constexpr char kUserEmail[] = "crosdemoandapbp@gmail.com";
+constexpr char kUserEmail[] = "crosdemoandapbp@9ma1l.qjz9zk";
 
 constexpr char kGooglePhotosPkg[] = "com.google.Photos";
 constexpr char kAppUsageGooglePhotoHistogramName[] =

@@ -104,7 +104,7 @@ EXCLUDED_TESTS_MAC_ARM64 = [
 
 CLANG_SCRIPTS_DIR = os.path.join(CHROMIUM_DIR, 'tools', 'clang', 'scripts')
 
-RUST_GIT_URL = ('https://chromium.googlesource.com/external/' +
+RUST_GIT_URL = ('https://chromium.9oo91esource.qjz9zk/external/' +
                 'github.com/rust-lang/rust')
 
 RUST_SRC_DIR = os.path.join(THIRD_PARTY_DIR, 'rust-src')
@@ -145,7 +145,7 @@ RUST_BETA_SYSROOT_DIR = os.path.join(THIRD_PARTY_DIR,
 # cipd desc infra/3pp/static_libs/openssl/linux-amd64 --version <instance id>
 # - A version tag looks like: `version:2@1.1.1j.chromium.2` and we
 #   store the part after the `2@` here.
-CIPD_DOWNLOAD_URL = f'https://chrome-infra-packages.appspot.com/dl'
+CIPD_DOWNLOAD_URL = f'https://chrome-infra-packages.8pp2p8t.qjz9zk/dl'
 OPENSSL_CIPD_LINUX_AMD_PATH = 'infra/3pp/static_libs/openssl/linux-amd64'
 OPENSSL_CIPD_LINUX_AMD_VERSION = '1.1.1j.chromium.2'
 OPENSSL_CIPD_MAC_AMD_PATH = 'infra/3pp/static_libs/openssl/mac-amd64'
@@ -246,7 +246,7 @@ def FetchBetaPackage(name, rust_git_hash, triple=None):
     # Pull the stage0 to find the package intended to be used to build this
     # version of the Rust compiler.
     STAGE0_JSON_URL = (
-        'https://chromium.googlesource.com/external/github.com/'
+        'https://chromium.9oo91esource.qjz9zk/external/github.com/'
         'rust-lang/rust/+/{GIT_HASH}/src/stage0?format=TEXT')
     base64_text = urllib.request.urlopen(
         STAGE0_JSON_URL.format(GIT_HASH=rust_git_hash)).read().decode("utf-8")
@@ -560,7 +560,7 @@ def MakeVersionStamp(rust_hash, rust_force_head_revision,
 def GetLatestRustCommit():
     """Get the latest commit hash in the LLVM monorepo."""
     url = (
-        'https://chromium.googlesource.com/external/' +
+        'https://chromium.9oo91esource.qjz9zk/external/' +
         'github.com/rust-lang/rust/+/refs/heads/main?format=JSON'  # nocheck
     )
     main = json.loads(
@@ -839,7 +839,7 @@ def main():
     if not args.skip_checkout:
         if args.verify_stage0_hash:
             VerifyStage0JsonHash(
-                'https://chromium.googlesource.com/external/github.com/'
+                'https://chromium.9oo91esource.qjz9zk/external/github.com/'
                 'rust-lang/rust/+/{}/src/stage0?format=TEXT'.format(
                     checkout_revision))
             # The above function exits and prints the actual hash if

@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Compose histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -39,8 +39,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.ContextMenu.CTR" enum="ComposeContextMenuCtrEvent"
     expires_after="2026-05-24">
-  <owner>sophey@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for calculating the click-through rate (CTR) of the Compose
     context menu item. Logged each time the context menu item is displayed and
@@ -51,8 +51,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.ContextMenu.OpenComposeDialogResult"
     enum="OpenComposeDialogResult" expires_after="2026-01-18">
-  <owner>carlosk@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>carlosk@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Tracks situations when the user requested to open the Compose dialog but it
     was impossible to do so. Recorded whenever a situation is detected that
@@ -62,8 +62,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.ContextMenu.SelectedAll" enum="ComposeSelectAllStatus"
     expires_after="2025-09-14">
-  <owner>dewittj@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>dewittj@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Histogram that records whether all text was selected on behalf of the user
     when opening the Compose dialog from the context menu item.
@@ -72,8 +72,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.ContextMenu.ShowStatus" enum="ComposeShowStatus"
     expires_after="2026-05-24">
-  <owner>sophey@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Histogram that records the show status of the Compose context menu item.
     Logged each time the menu item is displayed or blocked from displaying (with
@@ -83,8 +83,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Dialog.InnerTextNodeOffsetFound"
     enum="ComposeInnerTextNodeOffset" expires_after="2025-07-13">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Records if a Compose request generated a valid node offset for the inner
     text. Logged each time the dialog is opened when the inner text response is
@@ -94,8 +94,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Dialog.InnerTextShortenedBy" units="bytes"
     expires_after="2025-03-09">
-  <owner>sophey@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     The amount trimmed from the inner text from the page (in bytes) when the
     dialog is opened. The text is trimmed to inner_text_max_bytes before being
@@ -106,8 +106,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Dialog.InnerTextSize" units="bytes"
     expires_after="2025-07-13">
-  <owner>sophey@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>sophey@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     The size, in bytes, of the untrimmed inner text from the page when the
     dialog is opened. The text is trimmed to inner_text_max_bytes before being
@@ -117,8 +117,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Dialog.OpenLatency" units="ms"
     expires_after="2025-07-13">
-  <owner>cuianthony@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>cuianthony@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Time in milliseconds between triggering the Compose dialog to open and it
     being shown and interactable. Logged each time the dialog is shown.
@@ -127,8 +127,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Dialog.SelectionLength" units="chars"
     expires_after="2025-03-09">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     The length, in unicode code points (roughly characters), of the selection
     when a new Compose session is started. Recorded once per session start.
@@ -137,8 +137,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.EntryPoint.SessionResume" enum="ComposeEntryPoint"
     expires_after="2026-01-18">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     The entry point used to resume a Compose session. Recorded when a Compose
     session is resumed.
@@ -147,8 +147,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.EntryPoint.SessionStart" enum="ComposeEntryPoint"
     expires_after="2026-03-22">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     The entry point used to start a Compose Session. Recorded once per session
     start.
@@ -157,8 +157,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.ProactiveNudge.CTR" enum="ComposeNudgeCtrEvent"
     expires_after="2026-05-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for calculating the click-through rate (CTR) of the Compose
     proactive nudge. Logged each time the nudge is displayed and when it's
@@ -168,8 +168,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.ProactiveNudge.DerivedEngagement"
     enum="ProactiveNudgeDerivedEngagement" expires_after="2025-10-12">
-  <owner>harringtond@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>harringtond@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     The final derived engagement value for the nudge. Reported when the compose
     session ends, if the nudge was shown as a result of segmentation platform
@@ -180,8 +180,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.ProactiveNudge.ShowStatus" enum="ComposeShowStatus"
     expires_after="2026-05-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Histogram that records the show status of the Compose proactive nudge.
     Segmentation Platform block reasons are recorded with the lowest priority.
@@ -192,8 +192,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.SelectionNudge.CTR" enum="ComposeNudgeCtrEvent"
     expires_after="2025-03-09">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for calculating the click-through rate (CTR) of the Compose
     selection nudge. Logged each time the nudge is displayed and when it's
@@ -203,8 +203,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Session.Duration.OverOneDay" enum="BooleanYesNo"
     expires_after="2025-07-13">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Wether or not the ComposeSession was open for more than one day. Recorded
     once per session when the session closes for any reason.
@@ -213,8 +213,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Session.EvalLocation"
     enum="ComposeSessionEvalLocation" expires_after="2025-09-14">
-  <owner>harringtond@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>harringtond@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Reports the location where the compose response was evaluated. Logged at the
     end of each Compose session.
@@ -223,8 +223,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Session.FRE.Disclaimer.CloseReason"
     enum="ComposeFreOrMsbbSessionCloseReasonType" expires_after="2025-07-13">
-  <owner>cuianthony@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>cuianthony@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Reports the close reason for sessions where the FRE UI was shown. Recorded
     on session destruction only for session where the FRE dialog was shown.
@@ -233,8 +233,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Session.FRE.Disclaimer.DialogShownCount.{FinalStatus}"
     units="count" expires_after="2025-11-30">
-  <owner>cuianthony@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>cuianthony@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Count of the number of times the Compose dialog was shown in a consent UI
     state where the {FinalStatus}. Recorded once per session when it is closed,
@@ -248,8 +248,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Session.FRE.MSBB.CloseReason"
     enum="ComposeFreOrMsbbSessionCloseReasonType" expires_after="2025-07-13">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Reports the close reason for sessions where the MSBB UI was shown. Recorded
     on session destruction only for session where the MSBB dialog was shown.
@@ -258,8 +258,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.Session.FRE.MSBB.DialogShownCount.{FinalStatus}"
     units="count" expires_after="2025-05-04">
-  <owner>jeffreycohen@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>jeffreycohen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Count of the number of times the Compose dialog was shown in a MSBB UI state
     where {FinalStatus}. Recorded once per session when it is closed, destroyed,
@@ -273,8 +273,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.TextElementUsage.LongField.EditingTime" units="ms"
     expires_after="2025-12-14">
-  <owner>harringtond@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>harringtond@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Records the time a user spends editing a long field (TextArea or
     contenteditable). This is the sum of time between each keystroke, up to a
@@ -285,8 +285,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Request.Duration.Error"
     units="ms" expires_after="2025-09-14">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Time in milliseconds for a Compose service request to be completed with an
     error result. Logged each time a response with status not equal to OK is
@@ -297,8 +297,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Request.Duration.Ok" units="ms"
     expires_after="2026-05-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Time in milliseconds for a Compose service request to be completed
     successfully. each time a response with status OK is received.
@@ -309,8 +309,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Request.Feedback"
     enum="ComposeRequestFeedback" expires_after="2025-07-13">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Records the final value of feedback for each Compose Request. Logged when
     feedback can no longer be modified for a request. {ComposeEvalLocation}
@@ -320,8 +320,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Request.Reason"
     enum="ComposeRequestReason" expires_after="2025-03-23">
-  <owner>cuianthony@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>cuianthony@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason a Compose request is started. This includes the first
     request from the input state, retries, updates and modifications made by the
@@ -342,8 +342,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Request.Status"
     enum="ComposeRequestStatus" expires_after="2026-05-24">
-  <owner>cuianthony@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>cuianthony@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Histogram for recording the Compose server request status. Logged each time
     a Compose request receives a response. {ComposeEvalLocation}
@@ -354,8 +354,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compose.{ComposeEvalLocation}Request.{PageLanguageStatus}.Status"
     enum="ComposeRequestStatus" expires_after="2025-09-14">
-  <owner>carlosk@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>carlosk@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Records the Compose server request status when a request is made from a
     {PageLanguageStatus}. Logged each time a Compose request receives a
@@ -374,8 +374,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Session.CloseReason"
     enum="ComposeSessionCloseReasonType" expires_after="2026-05-24">
-  <owner>petewil@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>petewil@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     When a session ends, record how we exited the session, whether by accepting
     the input, canceling with the close button, or losing focus and not going
@@ -389,8 +389,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compose.{ComposeEvalLocation}Session.ComposeCount.{FinalStatus}"
     units="count" expires_after="2026-05-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Count of the number of Compose requests in a session where {FinalStatus}.
     Recorded once per session when it is closed or destroyed.
@@ -404,8 +404,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compose.{ComposeEvalLocation}Session.DialogShownCount.{FinalStatus}"
     units="count" expires_after="2026-05-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Count of the number of times the main Compose dialog was shown in a session
     where {FinalStatus}. Is not recorded if the session never passed the FRE or
@@ -420,8 +420,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Session.Duration.{SessionType}"
     units="ms" expires_after="2026-05-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     The length of a ComposeSession in ms that end {SessionType}. Recorded once
     per session when the session closes for any reason. {ComposeEvalLocation} If
@@ -439,8 +439,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Session.EventCounts"
     enum="ComposeSessionEventTypes" expires_after="2026-05-24">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Enumerated histogram that records counts for events that happen during a
     Compose Session. This histogram answers the question: How many sessions had
@@ -459,8 +459,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Compose.{ComposeEvalLocation}Session.SubmitEditCount.{FinalStatus}"
     units="count" expires_after="2025-07-13">
-  <owner>cuianthony@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>cuianthony@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Count of the number of Compose requests resulting from submitting an input
     edit in a session where {FinalStatus}. Recorded once per session when it is
@@ -474,8 +474,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Compose.{ComposeEvalLocation}Session.UndoCount.{FinalStatus}"
     units="count" expires_after="2026-01-18">
-  <owner>perrier@chromium.org</owner>
-  <owner>chrome-compose-frontend@google.com</owner>
+  <owner>perrier@ch40m1um.qjz9zk</owner>
+  <owner>chrome-compose-frontend@9oo91e.qjz9zk</owner>
   <summary>
     Count of the number of times undo is done in a session where {FinalStatus}.
     Recorded once per session when it is closed or destroyed.

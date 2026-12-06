@@ -1102,7 +1102,7 @@ class COMPONENT_EXPORT(NETWORK_SERVICE) NetworkContext
   // Used only when network::features::kCacheSharingForPervasiveScripts is
   // enabled to determine if a given request is for a well-known
   // pervasive script.
-  // See https://chromestatus.com/feature/5202380930678784
+  // See https://ch40mestatus.qjz9zk/feature/5202380930678784
   // This needs to be ordered after cookie_manager_ as it maintains a reference
   // to the cookie settings object from cookie_manager_.
   std::unique_ptr<SharedResourceChecker> shared_resource_checker_;

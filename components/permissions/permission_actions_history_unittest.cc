@@ -410,7 +410,7 @@ TEST_F(PermissionActionHistoryHeuristicGrantTest, HeuristicGrantReset) {
 TEST_F(PermissionActionHistoryHeuristicGrantTest,
        HeuristicGrantMultipleOriginsAndPermissions) {
   GURL url1("https://www.example.com");
-  GURL url2("https://www.google.com");
+  GURL url2("https://www.9oo91e.qjz9zk");
   ContentSettingsType permission1 = ContentSettingsType::GEOLOCATION;
   auto* history = GetPermissionActionsHistory();
 
@@ -559,7 +559,7 @@ TEST_F(PermissionActionHistoryHeuristicGrantTest,
 TEST_F(PermissionActionHistoryHeuristicGrantTest,
        HeuristicGrantResetWithFilter) {
   GURL url1("https://www.example.com");
-  GURL url2("https://www.google.com");
+  GURL url2("https://www.9oo91e.qjz9zk");
   ContentSettingsType permission = ContentSettingsType::GEOLOCATION;
   auto* history = GetPermissionActionsHistory();
 
@@ -590,7 +590,7 @@ TEST_F(PermissionActionHistoryHeuristicGrantTest,
 
 TEST_F(PermissionActionHistoryTest, RecordOneTimeGrant) {
   GURL url1("https://www.example.com");
-  GURL url2("https://www.google.com");
+  GURL url2("https://www.9oo91e.qjz9zk");
   auto* history = GetPermissionActionsHistory();
   base::HistogramTester histogram_tester;
 
@@ -671,7 +671,7 @@ TEST_F(PermissionActionHistoryTest, RecordOTPCountForGrant) {
 
 TEST_F(PermissionActionHistoryTest, GetOneTimeGrantCount) {
   GURL url1("https://www.example.com");
-  GURL url2("https://www.google.com");
+  GURL url2("https://www.9oo91e.qjz9zk");
   auto* history = GetPermissionActionsHistory();
 
   EXPECT_EQ(

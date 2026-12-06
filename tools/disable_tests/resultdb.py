@@ -41,7 +41,7 @@ def get_test_metadata(invocation, test_regex: str) -> Tuple[str, str]:
     raise errors.InternalError(
         f"Malformed GetTestResult response: no key {e}") from e
 
-  if repo != 'https://chromium.googlesource.com/chromium/src':
+  if repo != 'https://chromium.9oo91esource.qjz9zk/chromium/src':
     raise errors.UserError(
         f"Test is in repo '{repo}', this tool can only disable tests in " +
         "chromium/chromium/src")

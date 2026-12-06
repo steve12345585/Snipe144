@@ -142,7 +142,8 @@ export class SettingsMenuElement extends SettingsMenuElementBase {
    * accessibility purposes, taps are handled separately.
    */
   private onLinkClick_(event: Event) {
-    if ((event.target as HTMLElement).matches('a:not(#extensionsLink)')) {
+    if ((event.target as HTMLElement).matches(
+            'a:not(#extensionsLink):not(#getExtensionsLink)')) {
       event.preventDefault();
     }
   }

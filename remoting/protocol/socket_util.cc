@@ -22,7 +22,7 @@ SocketErrorAction GetSocketErrorAction(int error) {
       return SOCKET_ERROR_ACTION_IGNORE;
 
     // May be returned when the packet is blocked by local firewall (see
-    // https://code.google.com/p/webrtc/issues/detail?id=1207). The firewall may
+    // https://code.9oo91e.qjz9zk/p/webrtc/issues/detail?id=1207). The firewall may
     // still allow us to send to other addresses, so ignore the error for this
     // particular send.
     case net::ERR_ACCESS_DENIED:

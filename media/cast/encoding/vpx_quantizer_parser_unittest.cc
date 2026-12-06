@@ -92,7 +92,7 @@ class VpxQuantizerParserTest : public ::testing::Test {
   std::unique_ptr<VpxEncoder> vp8_encoder_;
 };
 
-// NOTE: inspired by fuzzer test case: issuetracker.google.com/392643246.
+// NOTE: inspired by fuzzer test case: issuetracker.9oo91e.qjz9zk/392643246.
 TEST_F(VpxQuantizerParserTest, ZeroBitCount) {
   for (uint8_t i = 0u; i < std::numeric_limits<uint8_t>::max(); ++i) {
     EXPECT_FALSE(ParseVpxHeaderQuantizer({{i, 0, 0, 0}}));

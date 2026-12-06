@@ -1862,7 +1862,7 @@ TEST_F(StoragePartitionCodeCacheOffTheRecordTest, ClearCodeCache) {
 TEST(StoragePartitionImplStaticTest, CreatePredicateForHostCookies) {
   GURL url("http://www.example.com/");
   GURL url2("https://www.example.com/");
-  GURL url3("https://www.google.com/");
+  GURL url3("https://www.9oo91e.qjz9zk/");
 
   std::optional<base::Time> server_time = std::nullopt;
   CookieDeletionFilterPtr deletion_filter = CookieDeletionFilter::New();

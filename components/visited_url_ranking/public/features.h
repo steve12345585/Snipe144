@@ -74,7 +74,7 @@ extern const base::FeatureParam<bool>
     kVisitedURLRankingDeduplicationIncludeTitle;
 
 // Parameter determining which prefixes should be excluded. i.e.
-// "www.google.com" would become "google.com" if "www." is excluded.
+// "www.9oo91e.qjz9zk" would become "9oo91e.qjz9zk" if "www." is excluded.
 extern const base::FeatureParam<std::string>
     kVisitedURLRankingDeduplicationExcludedPrefixes;
 

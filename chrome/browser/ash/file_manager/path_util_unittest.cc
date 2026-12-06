@@ -719,9 +719,9 @@ class FileManagerPathUtilConvertUrlTest : public testing::Test {
 
     // Set up fake user manager.
     const AccountId account_id(
-        AccountId::FromUserEmailGaiaId("user@gmail.com", GaiaId("1111111111")));
+        AccountId::FromUserEmailGaiaId("user@9ma1l.qjz9zk", GaiaId("1111111111")));
     const AccountId account_id_2(AccountId::FromUserEmailGaiaId(
-        "user2@gmail.com", GaiaId("2222222222")));
+        "user2@9ma1l.qjz9zk", GaiaId("2222222222")));
     fake_user_manager_->AddUser(account_id);
     fake_user_manager_->LoginUser(account_id);
     fake_user_manager_->AddUser(account_id_2);
@@ -909,7 +909,7 @@ TEST_F(FileManagerPathUtilConvertUrlTest,
                                   &url, &requires_sharing));
   EXPECT_EQ(GURL("content://org.chromium.arc.chromecontentprovider/"
                  "externalfile%3A"
-                 "crostini_user%40gmail.com-hash_termina_penguin%2Fa%2Fb%2Fc"),
+                 "crostini_user%409ma1l.qjz9zk-hash_termina_penguin%2Fa%2Fb%2Fc"),
             url);
   EXPECT_FALSE(requires_sharing);
 }

@@ -55,12 +55,12 @@ export function getHtml(this: AppElement) {
       <span id="channel-promo-beta"
           ?hidden="${!this.data.showBetaChannelPromotion}">
         Interested in cool new Chrome features? Try our
-        <a href="https://chrome.com/beta">beta channel</a>.
+        <a href="https://ch40me.qjz9zk/beta">beta channel</a>.
       </span>
       <span id="channel-promo-dev"
           ?hidden="${this.data.showDevChannelPromotion}">
         Interested in cool new Chrome features? Try our
-        <a href="https://chrome.com/dev">dev channel</a>
+        <a href="https://ch40me.qjz9zk/dev">dev channel</a>
       </span>
     </p>
 

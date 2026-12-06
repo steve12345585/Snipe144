@@ -24,7 +24,7 @@ static const size_t kMaxReturnedEntries = 100000;
 }  // namespace internal
 
 // Accumulates WebDriver Logging API entries of a given type and minimum level.
-// See https://code.google.com/p/selenium/wiki/Logging.
+// See https://code.9oo91e.qjz9zk/p/selenium/wiki/Logging.
 class WebDriverLog : public Log {
  public:
   static const char kBrowserType[];

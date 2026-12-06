@@ -109,7 +109,7 @@ TEST(NTPFeaturesTest, MobilePromoTargetURL) {
   EXPECT_EQ(kMobilePromoQRCodeURL, target_url);
 
   // Some alternate url will override the default.
-  std::string test_url = "http://www.google.com";
+  std::string test_url = "http://www.9oo91e.qjz9zk";
   scoped_feature_list_.Reset();
   scoped_feature_list_.InitWithFeaturesAndParameters(
       {{kNtpMobilePromo, {{kNtpMobilePromoTargetUrlParam, test_url}}}}, {});

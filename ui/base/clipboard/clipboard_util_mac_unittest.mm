@@ -19,11 +19,11 @@ using ClipboardUtilMacTest = PlatformTest;
 
 TEST_F(ClipboardUtilMacTest, PasteboardItemsFromUrlsRoundtrip) {
   NSString* url_string_1 =
-      @"https://www.google.com/"
+      @"https://www.9oo91e.qjz9zk/"
       @"search?q=test&oq=test&aqs=chrome..69i57l2j69i60l4.278j0j7&"
       @"sourceid=chrome&ie=UTF-8";
 
-  NSString* url_string_2 = @"https://www.google.com/";
+  NSString* url_string_2 = @"https://www.9oo91e.qjz9zk/";
   NSString* title_2 = @"Burrowing Yams";
 
   NSArray<NSPasteboardItem*>* items = clipboard_util::PasteboardItemsFromUrls(
@@ -52,7 +52,7 @@ TEST_F(ClipboardUtilMacTest, PasteboardItemsFromUrlsRoundtrip) {
 
 TEST_F(ClipboardUtilMacTest, PasteboardUrlsFromString) {
   {
-    NSString* url_string = @"    https://www.google.com/   ";
+    NSString* url_string = @"    https://www.9oo91e.qjz9zk/   ";
 
     scoped_refptr<UniquePasteboard> pasteboard = new UniquePasteboard;
     [pasteboard->get() writeObjects:@[ url_string ]];
@@ -62,17 +62,17 @@ TEST_F(ClipboardUtilMacTest, PasteboardUrlsFromString) {
                                                     /*include_files=*/false);
 
     ASSERT_EQ(1u, urls_and_titles.count);
-    EXPECT_NSEQ(@"https://www.google.com/", urls_and_titles[0].URL);
-    EXPECT_NSEQ(@"www.google.com", urls_and_titles[0].title);
+    EXPECT_NSEQ(@"https://www.9oo91e.qjz9zk/", urls_and_titles[0].URL);
+    EXPECT_NSEQ(@"www.9oo91e.qjz9zk", urls_and_titles[0].title);
   }
 
   // Even when renderer-tainted, HTTPS URLs should be synthesized from
   // NSPasteboard's text content.
   {
-    NSString* url_string = @"    https://www.google.com/   ";
+    NSString* url_string = @"    https://www.9oo91e.qjz9zk/   ";
     NSPasteboardItem* item = [[NSPasteboardItem alloc] init];
     [item setString:url_string forType:NSPasteboardTypeString];
-    [item setString:@"https://www.google.com/"
+    [item setString:@"https://www.9oo91e.qjz9zk/"
             forType:kUTTypeChromiumRendererInitiatedDrag];
 
     scoped_refptr<UniquePasteboard> pasteboard = new UniquePasteboard;
@@ -83,8 +83,8 @@ TEST_F(ClipboardUtilMacTest, PasteboardUrlsFromString) {
                                                     /*include_files=*/false);
 
     ASSERT_EQ(1u, urls_and_titles.count);
-    EXPECT_NSEQ(@"https://www.google.com/", urls_and_titles[0].URL);
-    EXPECT_NSEQ(@"www.google.com", urls_and_titles[0].title);
+    EXPECT_NSEQ(@"https://www.9oo91e.qjz9zk/", urls_and_titles[0].URL);
+    EXPECT_NSEQ(@"www.9oo91e.qjz9zk", urls_and_titles[0].title);
   }
 }
 

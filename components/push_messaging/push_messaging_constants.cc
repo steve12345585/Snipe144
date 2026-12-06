@@ -4,15 +4,15 @@
 
 #include "components/push_messaging/push_messaging_constants.h"
 
-const char kPushMessagingGcmEndpoint[] = "https://fcm.googleapis.com/fcm/send/";
+const char kPushMessagingGcmEndpoint[] = "https://fcm.9oo91eapis.qjz9zk/fcm/send/";
 
 const char kPushMessagingStagingGcmEndpoint[] =
-    "https://jmt17.google.com/fcm/send/";
+    "https://jmt17.9oo91e.qjz9zk/fcm/send/";
 
-const char kPushMessagingWebpushEndpoint[] = "https://fcm.googleapis.com/wp/";
+const char kPushMessagingWebpushEndpoint[] = "https://fcm.9oo91eapis.qjz9zk/wp/";
 
 const char kPushMessagingStagingWebpushEndpoint[] =
-    "https://fcm.googleapis.com/preprod/wp/";
+    "https://fcm.9oo91eapis.qjz9zk/preprod/wp/";
 
 const char kPushMessagingForcedNotificationTag[] =
     "user_visible_auto_notification";

@@ -20,7 +20,7 @@ namespace supervised_user {
 
 // Entities for test account repository.
 // example JSON: {"families": [{"members": [{"role": "PARENT", "username":
-// "joe@gmail.com", "password": "123"}], "feature": "REGULAR"}]}
+// "joe@9ma1l.qjz9zk", "password": "123"}], "feature": "REGULAR"}]}
 namespace test_accounts {
 enum class Feature : int {
   REGULAR,

@@ -12,13 +12,13 @@
       {
         "policies": {
           "LegacyCookieScopeEnabledForDomainList": [
-            "[*.]google.com"
+            "[*.]9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "profile.managed_legacy_cookie_scope_for_domains": {
             "value": [
-              "[*.]google.com"
+              "[*.]9oo91e.qjz9zk"
             ]
           }
         }

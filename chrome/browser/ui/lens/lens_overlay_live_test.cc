@@ -54,7 +54,7 @@ namespace {
 using State = LensOverlayController::State;
 using LensOverlayInvocationSource = lens::LensOverlayInvocationSource;
 
-constexpr char kResultsSearchBaseUrl[] = "https://www.google.com/search";
+constexpr char kResultsSearchBaseUrl[] = "https://www.9oo91e.qjz9zk/search";
 
 constexpr char kDivObjectClass[] = "object";
 constexpr char kDivTranslatedLineClass[] = "translated-line";

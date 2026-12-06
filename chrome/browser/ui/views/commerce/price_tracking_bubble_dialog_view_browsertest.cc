@@ -27,7 +27,7 @@
 #include "ui/gfx/image/image_skia.h"
 
 namespace {
-const char kTestURL[] = "http://www.google.com";
+const char kTestURL[] = "http://www.9oo91e.qjz9zk";
 }  // namespace
 
 class PriceTrackingBubbleDialogViewBrowserTest : public DialogBrowserTest {

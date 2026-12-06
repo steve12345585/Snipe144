@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Variations histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,7 +24,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.AppliedSeed.Size" units="bytes"
     expires_after="2026-09-10">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The size (up to 1M bytes) of the variations seed (serialized uncompressed
@@ -37,7 +37,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.AppliedSeed.Size.V2" units="bytes"
     expires_after="2026-09-10">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The size (up to 10M bytes) of the variations seed (serialized uncompressed
@@ -50,7 +50,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.AppliedSeed.StudyCount" units="studies"
     expires_after="2026-09-10">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of studies contained in the seed that is being used. Note that
@@ -62,7 +62,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.AppSeedFreshness" units="minutes"
     expires_after="2026-04-05">
-  <owner>ntfschr@chromium.org</owner>
+  <owner>ntfschr@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     The time interval between when a WebView-using app's copy of the variations
@@ -77,7 +77,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.ExtendedSafeMode.BeaconFileDeserializationError"
     enum="JsonDeserializationError" expires_after="2026-09-10">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <component>1456342</component>
   <summary>
@@ -95,7 +95,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.ExtendedSafeMode.BeaconFileStateAtStartup"
     enum="BeaconFileState" expires_after="2026-09-10">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <component>1456342</component>
   <summary>
@@ -112,7 +112,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.ExtendedSafeMode.BeaconFileWrite"
     enum="BooleanSuccess" expires_after="2026-09-10">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <component>1456342</component>
   <summary>
@@ -129,7 +129,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.FieldTriamParamsLogInvalidValue"
     enum="VariationsLogInvalidValue" expires_after="2026-11-01">
-  <owner>thiabaud@google.com</owner>
+  <owner>thiabaud@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Logged whenever |base::LogInvalidValue| is called, i.e. whenever an invalid
@@ -141,9 +141,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.FirstRun.DeltaCompression"
     enum="VariationsDeltaCompression" expires_after="2023-08-08">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
-  <owner>swestphal@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
+  <owner>swestphal@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
@@ -155,8 +155,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.FirstRun.SeedConnectTime" units="ms"
     expires_after="2026-11-01">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The latency of connection to the variations server when fetching an initial
@@ -170,8 +170,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.FirstRun.SeedFetchResult"
     enum="VariationsSeedFetchResult" expires_after="2026-11-01">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The result of attempting to fetch an initial variations seed during Android
@@ -183,8 +183,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.FirstRun.SeedFetchTime" units="ms"
     expires_after="2026-11-01">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The latency of fetching an initial variations seed during Android Chrome
@@ -194,8 +194,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.FirstRunResult" enum="VariationsFirstRunResult"
     expires_after="2026-03-22">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The result of attempting to import an initial variations seed during Android
@@ -209,7 +209,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.ForcedFieldTrialsAtStartupForInternalsPage"
     enum="Boolean" expires_after="2026-11-01">
-  <owner>harringtond@google.com</owner>
+  <owner>harringtond@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Reports whether any field trials were overridden with the metrics-internals
@@ -219,7 +219,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.Headers.DomainOwner" enum="VariationsHeadersOwner"
     expires_after="2026-11-01">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The owner of the top-level domain from which certain subframe-initiated HTTP
@@ -233,8 +233,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.Headers.ExperimentCount" units="units"
     expires_after="2026-09-10">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records number of experiment ids in the X-Client-Data header at the time the
@@ -244,8 +244,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.Headers.RequestContextCategory"
     enum="VariationsHeadersRequestContextCategory" expires_after="2026-11-01">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>caitlinfischer@google.com</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Details about the request context in which an HTTP request is made. Logged
@@ -256,7 +256,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.Headers.TimeSource" enum="VariationsTimeSource"
     expires_after="2026-11-01">
-  <owner>rogerm@google.com</owner>
+  <owner>rogerm@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The time source used by the variations service to get the current time.
@@ -266,7 +266,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Variations.Headers.URLValidationResult{VariationsHeadersURLValidationResult}"
     enum="VariationsHeadersURLValidationResult" expires_after="2023-11-01">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The result of whether to append Variations headers to a request. Logged when
@@ -285,7 +285,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.InvalidLayerReason"
     enum="VariationsInvalidLayerReason" expires_after="2026-09-10">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the reason for rejecting an invalid layer. Recorded when processing
@@ -295,7 +295,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.InvalidStudyReason"
     enum="VariationsInvalidStudyReason" expires_after="2026-09-10">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the reason for rejecting an invalid study. Recorded when processing
@@ -306,7 +306,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="Variations.LimitedEntropy.SeedRejectionReason"
     enum="VariationsLimitedEntropySeedRejectionReason"
     expires_after="2026-09-10">
-  <owner>yulunz@chromium.org</owner>
+  <owner>yulunz@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the reason for rejecting a variations seed that contains a layer
@@ -317,7 +317,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.Limits.VariationKeySize.{Size}" units="KiB"
     expires_after="2026-11-01">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of kilobytes of the variations crash keys, recorded every time
@@ -338,8 +338,8 @@ chromium-metrics-reviews@google.com.
 <histogram name="Variations.LoadPermanentConsistencyCountryResult"
     enum="VariationsPermanentConsistencyCountryResult"
     expires_after="2026-11-01">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records how the country code saved in prefs used for filtering permanent
@@ -350,8 +350,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.LoadSeedSignature" enum="VariationSeedSignature"
     expires_after="2026-05-03">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The result of verifying the latest variations seed's signature, recorded
@@ -362,8 +362,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.PolicyRestriction"
     enum="VariationsRestrictionPolicyValues" expires_after="2023-12-30">
-  <owner>ydago@chromium.org</owner>
-  <owner>pastarmovj@chromium.org</owner>
+  <owner>ydago@ch40m1um.qjz9zk</owner>
+  <owner>pastarmovj@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the restrictions on how experiment variations are applied on the
@@ -381,8 +381,8 @@ chromium-metrics-reviews@google.com.
   <expired_intentionally>
     Kept as a diagnostic metric.
   </expired_intentionally>
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Counts the number of times the VariationsService is allowed or not allowed
@@ -393,7 +393,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SafeMode.CrashStreakDiscrepancy" units="crashes"
     expires_after="2026-11-01">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The absolute value of the difference between the beacon-file-based crash
@@ -407,7 +407,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SafeMode.LoadSafeSeed.Result"
     enum="VariationsSeedLoadResult" expires_after="2026-05-24">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records whether the safe variations seed was successfully read from disk on
@@ -420,7 +420,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SafeMode.LoadSafeSeed.SignatureValidity"
     enum="VariationSeedSignature" expires_after="2026-05-17">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The result of verifying the safe variations seed's signature. Recorded when
@@ -433,7 +433,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SafeMode.StoreSafeSeed.Result"
     enum="VariationsSeedStoreResult" expires_after="2026-05-17">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the result of attempting to store a safe variations seed (and all
@@ -445,7 +445,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SafeMode.StoreSafeSeed.SignatureValidity"
     enum="VariationSeedSignature" expires_after="2023-06-04">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The result of verifying the safe variations seed's signature. Recorded when
@@ -457,7 +457,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SafeMode.Streak.Crashes" units="crashes"
     expires_after="2026-09-10">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of consecutive crashes observed by the VariationsService without
@@ -470,7 +470,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SafeMode.Streak.FetchFailures" units="failures"
     expires_after="2026-09-10">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The number of consecutive failed attempts to fetch a new seed by the
@@ -483,7 +483,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Needed to detect and evaluate severity of before-native crashes behind cached flags. -->
 
-  <owner>hnakashima@chromium.org</owner>
+  <owner>hnakashima@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/flags/OWNERS</owner>
   <summary>
     The number of consecutive crashes observed by Android's CachedFeatureFlags
@@ -498,7 +498,7 @@ chromium-metrics-reviews@google.com.
     enum="VariationsSafeModeCachedFlagsBehavior" expires_after="never">
 <!-- expires-never: Needed to detect and evaluate severity of before-native crashes behind cached flags. -->
 
-  <owner>hnakashima@chromium.org</owner>
+  <owner>hnakashima@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/flags/OWNERS</owner>
   <summary>
     What behavior of Safe Mode for CachedFlags (including not engaging it) was
@@ -530,8 +530,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedDateChange" enum="VariationsSeedDateChange"
     expires_after="2026-05-24">
-  <owner>jwd@chromium.org</owner>
-  <owner>asvitkine@chromium.org</owner>
+  <owner>jwd@ch40m1um.qjz9zk</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Counts if a response from the variations server is the first response of the
@@ -544,8 +544,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedFetchResponseOrErrorCode{ConnectionType}"
     enum="CombinedHttpResponseAndNetErrorCode" expires_after="2026-05-24">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     HTTP response codes and network error encountered by VariationsService when
@@ -560,7 +560,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedFetchTimeOnFirstRun" units="ms"
     expires_after="2026-11-01">
-  <owner>ginnyhuang@chromium.org</owner>
+  <owner>ginnyhuang@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The latency of fetching an initial variations seed during first run on
@@ -575,7 +575,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedFileRead.{SeedFile}" enum="BooleanSuccess"
     expires_after="2026-05-17">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the success or failure of reading a seed file, distinguishing
@@ -592,7 +592,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedFileReadResult.{SeedFile}"
     enum="VariationsSeedLoadResult" expires_after="2026-06-22">
-  <owner>rcanoaparicio@google.com</owner>
+  <owner>rcanoaparicio@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the result of reading the seed file. This metric is emitted only by
@@ -606,7 +606,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedFileWriteEmptySeed.{SeedFile}"
     enum="BooleanEmpty" expires_after="2026-03-22">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Whether a seed copied from local state to the {SeedFile} is empty. Emitted
@@ -622,8 +622,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedFreshness" units="minutes"
     expires_after="2026-09-10">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The time interval between when the variations seed was downloaded and when
@@ -651,7 +651,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedFreshnessDiff" units="minutes"
     expires_after="2026-08-04">
-  <owner>ntfschr@chromium.org</owner>
+  <owner>ntfschr@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     Logs the difference between the age of the seed (Seed Freshness) and the
@@ -669,7 +669,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedLoadBlockingTime" units="ms"
     expires_after="2026-11-01">
-  <owner>ntfschr@chromium.org</owner>
+  <owner>ntfschr@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
@@ -685,8 +685,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedLoadResult" enum="VariationsSeedLoadResult"
     expires_after="2026-05-24">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records whether the latest variations seed was successfully read from local
@@ -697,7 +697,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedProcessingTime" units="ms"
     expires_after="2026-05-24">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records how long it takes to load and apply a variations seed. Recorded only
@@ -709,7 +709,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedSource.{SeedFile}" enum="SeedSource"
     expires_after="2026-06-22">
-  <owner>rcanoaparicio@google.com</owner>
+  <owner>rcanoaparicio@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the source where the seed was read from successfully.
@@ -722,8 +722,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedStoreResult" enum="VariationsSeedStoreResult"
     expires_after="2026-05-24">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Records the result of storing the variations seed that was received from the
@@ -733,7 +733,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.SeedUsage" enum="VariationsSeedUsage"
     expires_after="2026-09-10">
-  <owner>caitlinfischer@google.com</owner>
+  <owner>caitlinfischer@9oo91e.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Captures details about Chrome's attempt to use a VariationsSeed, e.g.
@@ -748,8 +748,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.StoreSeed.DataSize" units="KiB"
     expires_after="2026-05-10">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The size of the variations seed data, which may be a partial (delta) or
@@ -759,7 +759,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.StoreSeed.Time" units="ms"
     expires_after="2026-05-10">
-  <owner>asvitkine@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The UI thread run time of the VariationsSeedStore::StoreSeedData function.
@@ -768,8 +768,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.StoreSeedSignature" enum="VariationSeedSignature"
     expires_after="2026-11-01">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The result of verifying the variations seed signature, recorded when the
@@ -780,8 +780,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.TimeSinceLastFetchAttempt" units="minutes"
     expires_after="2026-11-01">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     The time since the previous attempt to fetch the variations seed within the
@@ -792,8 +792,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.UserChannel" enum="UserChannels"
     expires_after="2026-05-24">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Log the user channel assigned at browser startup used for evaluating the
@@ -803,8 +803,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.VariationsStateEncryptionStatus"
     enum="VariationsStateEncryptionStatus" expires_after="2026-04-05">
-  <owner>svenzheng@google.com</owner>
-  <owner>vivianz@google.com</owner>
+  <owner>svenzheng@9oo91e.qjz9zk</owner>
+  <owner>vivianz@9oo91e.qjz9zk</owner>
   <summary>
     Capture the status of variations state encryption in Chrome feedback report.
   </summary>
@@ -812,7 +812,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.WebViewDownloadJobInterval" units="minutes"
     expires_after="2026-04-05">
-  <owner>ntfschr@chromium.org</owner>
+  <owner>ntfschr@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     The time between the start of two consecutive WebView seed downloads by
@@ -823,7 +823,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.WebViewDownloadJobQueueTime" units="minutes"
     expires_after="2026-04-05">
-  <owner>ntfschr@chromium.org</owner>
+  <owner>ntfschr@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     The delay between when a WebView seed download was scheduled by the service
@@ -833,8 +833,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Variations.{Mode}CreateTrials.SeedExpiry"
     enum="VariationsSeedExpiry" expires_after="2026-05-24">
-  <owner>asvitkine@chromium.org</owner>
-  <owner>rkaplow@chromium.org</owner>
+  <owner>asvitkine@ch40m1um.qjz9zk</owner>
+  <owner>rkaplow@ch40m1um.qjz9zk</owner>
   <owner>src/base/metrics/OWNERS</owner>
   <summary>
     Stores the state of the loaded variations seed, e.g. not expired. Recorded

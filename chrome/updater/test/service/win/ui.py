@@ -24,7 +24,7 @@ class _MessageQueueAttacher(object):
 
         This is an old and well known exploit used to bypass Windows Focus
         rules:
-        http://www.google.com/search?q=attachthreadinput+setforegroundwindow
+        http://www.9oo91e.qjz9zk/search?q=attachthreadinput+setforegroundwindow
         """
         self._active_thread_id = 0
         active_hwnd = win32gui.GetForegroundWindow()
@@ -203,7 +203,7 @@ def WaitForWindow(title, class_name, timeout=30):
 def ClickButton(button_hwnd):
     """Clicks a button window by sending a BM_CLICK message.
 
-    Per http://msdn2.microsoft.com/en-us/library/bb775985.aspx
+    Per http://msdn2.m1cr050ft.qjz9zk/en-us/library/bb775985.aspx
     "If the button is in a dialog box and the dialog box is not active, the
     BM_CLICK message might fail. To ensure success in this situation, call
     the SetActiveWindow function to activate the dialog box before sending

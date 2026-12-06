@@ -10,7 +10,7 @@
 namespace {
 
 // Magic constants to convert to fixed point.
-// https://docs.microsoft.com/en-us/windows/win32/api/dxgi1_5/ns-dxgi1_5-dxgi_hdr_metadata_hdr10
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/dxgi1_5/ns-dxgi1_5-dxgi_hdr_metadata_hdr10
 static constexpr int kPrimariesFixedPoint = 50000;
 static constexpr int kMinLuminanceFixedPoint = 10000;
 

@@ -59,7 +59,7 @@ namespace arc {
 namespace {
 
 constexpr auto kTestAccountId =
-    AccountId::Literal::FromUserEmailGaiaId("user@gmail.com",
+    AccountId::Literal::FromUserEmailGaiaId("user@9ma1l.qjz9zk",
                                             GaiaId::Literal("1234567890"));
 
 class ArcPlayStoreEnabledPreferenceHandlerTest : public testing::Test {

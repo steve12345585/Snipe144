@@ -10,10 +10,10 @@ from pywinauto.application import Application
 
 from test_util import create_chrome_webdriver
 
-UnsafePageLink = "http://testsafebrowsing.appspot.com/s/malware.html"
+UnsafePageLink = "http://testsafebrowsing.8pp2p8t.qjz9zk/s/malware.html"
 UnsafePageLinkTabText = "Security error"
 
-UnsafeDownloadLink = "http://testsafebrowsing.appspot.com/s/badrep.exe"
+UnsafeDownloadLink = "http://testsafebrowsing.8pp2p8t.qjz9zk/s/badrep.exe"
 UnsafeDownloadTextRe = ".* is dangerous,\s*so\s*Chrom.* has blocked it"
 
 

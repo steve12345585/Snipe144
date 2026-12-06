@@ -46,7 +46,7 @@ inline constexpr char kSurveyParam[] = "whats_new_survey_id";
 // a milestone launches does not need to register a WhatsNewModule. The
 // content will always be shown. Regardless, do remember to create metrics
 // variants for these modules using the module name you agreed upon
-// with frizzle-team@google.com. However, if this module triggers
+// with frizzle-team@9oo91e.qjz9zk. However, if this module triggers
 // a browser command, it still needs to be created and registered,
 // albeit without a base::Feature.
 //

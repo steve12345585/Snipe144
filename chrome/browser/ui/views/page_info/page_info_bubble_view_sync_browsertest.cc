@@ -138,7 +138,7 @@ IN_PROC_BROWSER_TEST_F(PageInfoBubbleViewSyncBrowserTest,
   safe_browsing::ChromePasswordProtectionService* service =
       safe_browsing::ChromePasswordProtectionService::
           GetPasswordProtectionService(GetProfile(0));
-  service->set_username_for_last_shown_warning("user@gmail.com");
+  service->set_username_for_last_shown_warning("user@9ma1l.qjz9zk");
   content::WebContents* contents =
       GetBrowser(0)->tab_strip_model()->GetActiveWebContents();
   safe_browsing::ReusedPasswordAccountType account_type;

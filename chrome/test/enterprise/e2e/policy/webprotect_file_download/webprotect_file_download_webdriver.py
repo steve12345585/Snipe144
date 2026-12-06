@@ -14,9 +14,9 @@ from pywinauto.findwindows import ElementNotFoundError
 
 from test_util import create_chrome_webdriver
 
-encrypted_file_url = "https://storage.googleapis.com/testfiles-webprotect/malware_file_encrypted.zip"
-large_file_url = "https://storage.googleapis.com/testfiles-webprotect/large_file.bin"
-unknown_malware_url = "https://storage.googleapis.com/testfiles-webprotect/malware_file.zip"
+encrypted_file_url = "https://storage.9oo91eapis.qjz9zk/testfiles-webprotect/malware_file_encrypted.zip"
+large_file_url = "https://storage.9oo91eapis.qjz9zk/testfiles-webprotect/large_file.bin"
+unknown_malware_url = "https://storage.9oo91eapis.qjz9zk/testfiles-webprotect/malware_file.zip"
 
 encrypted_block_text = ".* is\nencrypted\. Ask its owner to decrypt\."
 large_block_text = ".* is too big for a security\ncheck\. You can open files up to 50 MB\."

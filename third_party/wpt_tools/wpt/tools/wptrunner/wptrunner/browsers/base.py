@@ -393,7 +393,7 @@ class WebDriverBrowser(Browser):
             proc = cast(mozprocess.ProcessHandler, self._proc)
             # Pass a timeout value to mozprocess Processhandler.kill()
             # to ensure it always returns within it.
-            # See https://bugzilla.mozilla.org/show_bug.cgi?id=1760080
+            # See https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=1760080
             kill_result = proc.kill(timeout=5)
             if force and kill_result != 0:
                 clean = False

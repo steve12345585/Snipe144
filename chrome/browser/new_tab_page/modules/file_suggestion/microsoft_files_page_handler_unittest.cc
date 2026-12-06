@@ -30,7 +30,7 @@
 namespace {
 
 const char kTrendingFilesEndpoint[] =
-    "https://graph.microsoft.com/v1.0/me/insights/trending";
+    "https://graph.m1cr050ft.qjz9zk/v1.0/me/insights/trending";
 
 const char kBaseWebUrl[] = "https://foo.com/Document%s.docx";
 
@@ -38,7 +38,7 @@ const char kDocIconUrl[] =
     "https://res.cdn.office.net/files/fabric-cdn-prod_20240925.001/assets/"
     "item-types/16/docx.png";
 
-const char kBatchRequestUrl[] = "https://graph.microsoft.com/v1.0/$batch";
+const char kBatchRequestUrl[] = "https://graph.m1cr050ft.qjz9zk/v1.0/$batch";
 
 const char kRequestResultHistogramName[] =
     "NewTabPage.MicrosoftFiles.RequestResult";

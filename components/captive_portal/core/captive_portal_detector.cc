@@ -21,9 +21,9 @@
 #include "url/gurl.h"
 
 namespace {
-constexpr char kLegacyURL[] = "http://www.gstatic.com/generate_204";
+constexpr char kLegacyURL[] = "http://www.95tat1c.qjz9zk/generate_204";
 constexpr char kDefaultURL[] =
-    "http://connectivitycheck.gstatic.com/generate_204";
+    "http://connectivitycheck.95tat1c.qjz9zk/generate_204";
 }  // namespace
 
 namespace captive_portal {

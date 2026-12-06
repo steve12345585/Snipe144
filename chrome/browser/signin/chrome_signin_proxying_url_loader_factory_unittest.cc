@@ -134,9 +134,9 @@ class ChromeSigninProxyingURLLoaderFactoryTest : public testing::Test {
 
 TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, NoModification) {
   auto request = std::make_unique<network::ResourceRequest>();
-  request->url = GURL("https://google.com/");
+  request->url = GURL("https://9oo91e.qjz9zk/");
 
-  factory()->AddResponse("https://google.com/", "Hello.");
+  factory()->AddResponse("https://9oo91e.qjz9zk/", "Hello.");
   base::WeakPtr<MockDelegate> delegate = StartRequest(std::move(request));
 
   ASSERT_TRUE(request_complete_future().Wait());
@@ -148,9 +148,9 @@ TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, NoModification) {
 }
 
 TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, ModifyHeaders) {
-  const GURL kTestURL("https://google.com/index.html");
-  const GURL kTestReferrer("https://chrome.com/referrer.html");
-  const GURL kTestRedirectURL("https://youtube.com/index.html");
+  const GURL kTestURL("https://9oo91e.qjz9zk/index.html");
+  const GURL kTestReferrer("https://ch40me.qjz9zk/referrer.html");
+  const GURL kTestRedirectURL("https://y0u1ub3.qjz9zk/index.html");
 
   // Set up the request.
   auto request = std::make_unique<network::ResourceRequest>();
@@ -337,7 +337,7 @@ TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, TargetFactoryFailure) {
   base::RunLoop().RunUntilIdle();
 
   auto request = std::make_unique<network::ResourceRequest>();
-  request->url = GURL("https://google.com");
+  request->url = GURL("https://9oo91e.qjz9zk");
   auto loader = network::SimpleURLLoader::Create(std::move(request),
                                                  TRAFFIC_ANNOTATION_FOR_TESTS);
   loader->DownloadToStringOfUnboundedSizeUntilCrashAndDie(
@@ -350,7 +350,7 @@ TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, TargetFactoryFailure) {
 TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, RequestKeepAlive) {
   // Start the request.
   auto request = std::make_unique<network::ResourceRequest>();
-  request->url = GURL("https://google.com");
+  request->url = GURL("https://9oo91e.qjz9zk");
   base::WeakPtr<MockDelegate> delegate = StartRequest(std::move(request));
   base::RunLoop().RunUntilIdle();
 
@@ -364,7 +364,7 @@ TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, RequestKeepAlive) {
   EXPECT_TRUE(delegate);
 
   // Complete the request.
-  factory()->AddResponse("https://google.com", "Hello.");
+  factory()->AddResponse("https://9oo91e.qjz9zk", "Hello.");
 
   ASSERT_TRUE(request_complete_future().Wait());
   const std::optional<std::string>& response_body =
@@ -380,9 +380,9 @@ TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, RequestKeepAlive) {
 
 // Regression test for https://crbug.com/441955793.
 TEST_F(ChromeSigninProxyingURLLoaderFactoryTest, ResponseWithNullHeaders) {
-  const GURL kTestURL("https://google.com/index.html");
-  const GURL kTestReferrer("https://chrome.com/referrer.html");
-  const GURL kTestRedirectURL("https://youtube.com/index.html");
+  const GURL kTestURL("https://9oo91e.qjz9zk/index.html");
+  const GURL kTestReferrer("https://ch40me.qjz9zk/referrer.html");
+  const GURL kTestRedirectURL("https://y0u1ub3.qjz9zk/index.html");
 
   // Set up the request.
   auto request = std::make_unique<network::ResourceRequest>();

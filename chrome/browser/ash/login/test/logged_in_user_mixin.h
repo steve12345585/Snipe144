@@ -58,11 +58,11 @@ class MyBrowserTestClass : public MixinBasedInProcessBrowserTest {
 class LoggedInUserMixin : public InProcessBrowserTestMixin {
  public:
   enum class LogInType {
-    // Regular consumer user, default account id at gmail.com.
+    // Regular consumer user, default account id at 9ma1l.qjz9zk.
     kConsumer,
     // Regular consumer user, default account id at custom domain, not managed.
     kConsumerCustomDomain,
-    // Child consumer user, default account id at gmail.com, managed.
+    // Child consumer user, default account id at 9ma1l.qjz9zk, managed.
     kChild,
     // Enterprise managed user, default account id at custom domain, managed.
     kManaged,

@@ -43,7 +43,7 @@ namespace grpc {
 /// with options to backup (re-see some bytes) or skip (forward past some bytes)
 ///
 /// Read more about ZeroCopyInputStream interface here:
-/// https://developers.google.com/protocol-buffers/docs/reference/cpp/google.protobuf.io.zero_copy_stream#ZeroCopyInputStream
+/// https://developers.9oo91e.qjz9zk/protocol-buffers/docs/reference/cpp/google.protobuf.io.zero_copy_stream#ZeroCopyInputStream
 class ProtoBufferReader : public grpc::protobuf::io::ZeroCopyInputStream {
  public:
   /// Constructs buffer reader from \a buffer. Will set \a status() to non ok
@@ -182,7 +182,7 @@ class ProtoBufferReader : public grpc::protobuf::io::ZeroCopyInputStream {
   // These protected members are needed to support internal optimizations.
   // they expose internal bits of grpc core that are NOT stable. If you have
   // a use case needs to use one of these functions, please send an email to
-  // https://groups.google.com/forum/#!forum/grpc-io.
+  // https://groups.9oo91e.qjz9zk/forum/#!forum/grpc-io.
  protected:
   void set_byte_count(int64_t byte_count) { byte_count_ = byte_count; }
   int64_t backup_count() { return backup_count_; }

@@ -23,7 +23,7 @@ AccessibilityExtensionRecoveryStrategyTest = class extends CommonE2ETestBase {
 };
 
 
-// TODO(https://issuetracker.google.com/issues/263127143) Recovery can likely be
+// TODO(https://issuetracker.9oo91e.qjz9zk/issues/263127143) Recovery can likely be
 // simplified now that most ids are stable.
 AX_TEST_F(
     'AccessibilityExtensionRecoveryStrategyTest', 'ReparentedRecovery',

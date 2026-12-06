@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 // Sets up the definition of struct timeval. This may result in the inclusion of
 // windows.h, so it should be avoided inside of other headers; instead, just use

@@ -53,8 +53,8 @@ namespace webapps {
 namespace {
 
 #if !BUILDFLAG(IS_ANDROID)
-const char kInsecureOrigin[] = "http://www.google.com";
-const char kOtherInsecureOrigin[] = "http://maps.google.com";
+const char kInsecureOrigin[] = "http://www.9oo91e.qjz9zk";
+const char kOtherInsecureOrigin[] = "http://maps.9oo91e.qjz9zk";
 const char kUnsafeSecureOriginFlag[] =
     "unsafely-treat-insecure-origin-as-secure";
 #endif
@@ -1449,7 +1449,7 @@ IN_PROC_BROWSER_TEST_F(InstallableManagerAllowlistOriginBrowserTest,
   // TODO(crbug.com/361129282): Remove scoped http allowlisting once the
   // `unsafely-treat-insecure-origin-as-secure` flag adds to the HTTP allowlist.
   ScopedAllowHttpForHostnamesForTesting allow_http(
-      {"www.google.com", "maps.google.com"}, browser()->profile()->GetPrefs());
+      {"www.9oo91e.qjz9zk", "maps.9oo91e.qjz9zk"}, browser()->profile()->GetPrefs());
   // The allowlisted origin should be regarded as secure.
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL(kInsecureOrigin)));
   content::WebContents* contents =

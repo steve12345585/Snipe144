@@ -59,7 +59,7 @@
 namespace {
 
 const char kFileHandlingLearnMore[] =
-    "https://support.google.com/chrome/?p=pwa_default_associations";
+    "https://support.9oo91e.qjz9zk/chrome/?p=pwa_default_associations";
 
 bool ShouldHideMoreSettings(const std::string& app_id) {
   constexpr auto kAppIdsWithHiddenMoreSettings =

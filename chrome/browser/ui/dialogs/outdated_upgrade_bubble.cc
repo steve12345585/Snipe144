@@ -33,7 +33,7 @@
 namespace {
 
 // The URL to be used to re-install Chrome when auto-update failed for too long.
-const char* kUpdateBrowserRedirectUrl = "https://www.google.com/chrome";
+const char* kUpdateBrowserRedirectUrl = "https://www.9oo91e.qjz9zk/chrome";
 
 bool g_upgrade_bubble_is_showing = false;
 

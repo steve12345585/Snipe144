@@ -390,7 +390,7 @@ TEST(SearchSuggestionParserTest, SuggestClassification) {
 TEST(SearchSuggestionParserTest, NavigationClassification) {
   TestSchemeClassifier scheme_classifier;
   SearchSuggestionParser::NavigationResult result(
-      scheme_classifier, GURL("https://news.google.com/"),
+      scheme_classifier, GURL("https://news.9oo91e.qjz9zk/"),
       AutocompleteMatchType::Type::NAVSUGGEST, omnibox::TYPE_NAVIGATION, {},
       std::u16string(), std::string(), false, omnibox::NAV_INTENT_HIGH, 400,
       true, u"google");
@@ -634,7 +634,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionEntityInfo) {
     first_entity_info.set_annotation("2022 film");
     first_entity_info.set_dominant_color("#424242");
     first_entity_info.set_image_url(
-        "https://encrypted-tbn0.gstatic.com/"
+        "https://encrypted-tbn0.95tat1c.qjz9zk/"
         "images?q=the+menu");
     first_entity_info.set_suggest_search_parameters(
         "gs_ssp=eJzj4tVP1zc0LCwoKssryyg3YPTiKMlIVchNzSsFAGrSCGQ");
@@ -645,7 +645,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionEntityInfo) {
     second_entity_info.set_annotation("Thriller series");
     second_entity_info.set_dominant_color("#283e75");
     second_entity_info.set_image_url(
-        "https://encrypted-tbn0.gstatic.com/"
+        "https://encrypted-tbn0.95tat1c.qjz9zk/"
         "images?q=the+midnight+club");
     second_entity_info.set_suggest_search_parameters(
         "gs_ssp=eJzj4tVP1zc0zMqrNCvJNkwyYPQSLMlIVcjNTMnLTM8oUUjOKU0CALmyCz8");
@@ -798,7 +798,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
     omnibox::AnswerData* answer_data = answer_template->add_answers();
     answer_data->mutable_headline()->set_text("weather los angeles");
     answer_data->mutable_subhead()->set_text("68F Fri - Los Angeles, CA");
-    answer_data->mutable_image()->set_url("//www.gstatic.com/images/image.png");
+    answer_data->mutable_image()->set_url("//www.95tat1c.qjz9zk/images/image.png");
 
     std::string json_data =
         R"([
@@ -816,7 +816,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
             "ansa": {
               "l": [{"il": {"t": [{"t": "weather new york", "tt": 8}]}},
                 {"il": {"at": {"t": "Fri - New York, NY","tt": 19},
-                "i": {"d": "//www.gstatic.com/images/image.png", "t": 3},
+                "i": {"d": "//www.95tat1c.qjz9zk/images/image.png", "t": 3},
                 "t": [{"t": "50F", "tt": 18}]}}]
             },
             "ansb": "8",
@@ -870,7 +870,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
     // Change `answer_data` image URL to formatted version to reflect formatting
     // done when parsing results. Now the protos should be equal.
     answer_data->mutable_image()->set_url(
-        "https://www.gstatic.com/images/image.png");
+        "https://www.95tat1c.qjz9zk/images/image.png");
     ASSERT_TRUE(
         ProtosAreEqual(results.suggest_results[0].answer_template().value(),
                        *answer_template));
@@ -893,7 +893,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
             "ansa": {
               "l": [{"il": {"t": [{"t": "weather los angeles", "tt": 8}]}},
                 {"il": {"at": {"t": "Fri - Los Angeles, CA","tt": 19},
-                "i": {"d": "//www.gstatic.com/images/image.png", "t": 3},
+                "i": {"d": "//www.95tat1c.qjz9zk/images/image.png", "t": 3},
                 "t": [{"t": "68F", "tt": 18}]}}]
             },
             "ansb": "8"
@@ -942,7 +942,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
     EXPECT_EQ(answer_data.headline().text(), "weather los angeles");
     EXPECT_EQ(answer_data.subhead().text(), "68F Fri - Los Angeles, CA");
     EXPECT_EQ(answer_data.image().url(),
-              "https://www.gstatic.com/images/image.png");
+              "https://www.95tat1c.qjz9zk/images/image.png");
   }
   {
     // Fallback to JSON parsing when decoding RichAnswerTemplate fails.
@@ -961,7 +961,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
             "ansa": {
               "l": [{"il": {"t": [{"t": "weather los angeles", "tt": 8}]}},
                 {"il": {"at": {"t": "Fri - Los Angeles, CA","tt": 19},
-                "i": {"d": "//www.gstatic.com/images/image.png", "t": 3},
+                "i": {"d": "//www.95tat1c.qjz9zk/images/image.png", "t": 3},
                 "t": [{"t": "68F", "tt": 18}]}}]
             },
             "ansb": "8",
@@ -1011,7 +1011,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
     EXPECT_EQ(answer_data.headline().text(), "weather los angeles");
     EXPECT_EQ(answer_data.subhead().text(), "68F Fri - Los Angeles, CA");
     EXPECT_EQ(answer_data.image().url(),
-              "https://www.gstatic.com/images/image.png");
+              "https://www.95tat1c.qjz9zk/images/image.png");
   }
   // Test behavior with template present but has no answers.
   {
@@ -1085,7 +1085,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
     omnibox::AnswerData* answer_data = answer_template->add_answers();
     answer_data->mutable_headline()->set_text("weather los angeles");
     answer_data->mutable_subhead()->set_text("68F Fri - Los Angeles, CA");
-    answer_data->mutable_image()->set_url("//www.gstatic.com/images/image.png");
+    answer_data->mutable_image()->set_url("//www.95tat1c.qjz9zk/images/image.png");
 
     std::string json_data =
         R"([
@@ -1103,7 +1103,7 @@ TEST(SearchSuggestionParserTest, ParseSuggestionTemplateInfo) {
             "ansa": {
               "l": [{"il": {"t": [{"t": "weather los angeles", "tt": 8}]}},
                 {"il": {"at": {"t": "Fri - Los Angeles, CA","tt": 19},
-                "i": {"d": "//www.gstatic.com/images/image.png", "t": 3},
+                "i": {"d": "//www.95tat1c.qjz9zk/images/image.png", "t": 3},
                 "t": [{"t": "68F", "tt": 18}]}}]
             },
             "ansb": "20",
@@ -1477,7 +1477,7 @@ TEST(SearchSuggestionParserTest, ParseCalculatorSuggestion) {
   omnibox::EntityInfo entity_info;
   entity_info.set_annotation("Song");
   entity_info.set_dominant_color("#424242");
-  entity_info.set_image_url("https://encrypted-tbn0.gstatic.com/images?q=song");
+  entity_info.set_image_url("https://encrypted-tbn0.95tat1c.qjz9zk/images?q=song");
   entity_info.set_suggest_search_parameters(
       "gs_ssp=eJzj4tFP1zcsNjAzMykwKDZg9GI1VNBWMAQAOlEEsA");
   entity_info.set_name("1+1");
@@ -1562,7 +1562,7 @@ TEST(SearchSuggestionParserTest, ParseCalculatorSuggestion) {
   ASSERT_EQ(u"Song", results.suggest_results[2].annotation());
   ASSERT_EQ("#424242",
             results.suggest_results[2].entity_info().dominant_color());
-  ASSERT_EQ("https://encrypted-tbn0.gstatic.com/images?q=song",
+  ASSERT_EQ("https://encrypted-tbn0.95tat1c.qjz9zk/images?q=song",
             results.suggest_results[2].entity_info().image_url());
   ASSERT_EQ(
       "gs_ssp=eJzj4tFP1zcsNjAzMykwKDZg9GI1VNBWMAQAOlEEsA",

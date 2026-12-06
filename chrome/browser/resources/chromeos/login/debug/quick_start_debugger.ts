@@ -103,7 +103,7 @@ export class QuickStartDebugger extends QuickStartDebuggerBase {
 
       username: {
         type: String,
-        value: 'testuser@gmail.com',
+        value: 'testuser@9ma1l.qjz9zk',
       },
 
       deviceId: {

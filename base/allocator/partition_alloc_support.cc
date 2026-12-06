@@ -650,7 +650,7 @@ void DanglingRawPtrReleased(uintptr_t id) {
     print_traces(stack_trace_release, task_trace_release, error);
 
     error << "Please check for more information on:\n";
-    error << "https://chromium.googlesource.com/chromium/src/+/main/docs/";
+    error << "https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/";
     error << "dangling_ptr_guide.md\n";
     error << "\n";
   }
@@ -785,7 +785,7 @@ void UnretainedDanglingRawPtrDetectedCrash(uintptr_t id) {
       "\n"
       "\n"
       "Please check for more information on:\n"
-      "https://chromium.googlesource.com/chromium/src/+/main/docs/"
+      "https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/"
       "unretained_dangling_ptr_guide.md\n";
   debug::TaskTrace task_trace;
   debug::StackTrace stack_trace;

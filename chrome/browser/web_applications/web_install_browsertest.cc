@@ -984,7 +984,7 @@ class WebInstallOriginTrialBrowserTest
   void SetUpCommandLine(base::CommandLine* command_line) override {
     WebInstallCurrentDocumentBrowserTest::SetUpCommandLine(command_line);
     // Add the public key following:
-    // https://chromium.googlesource.com/chromium/src/+/HEAD/docs/origin_trials_integration.md#manual-testing.
+    // https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/origin_trials_integration.md#manual-testing.
     command_line->AppendSwitchASCII(
         "origin-trial-public-key",
         "dRCs+TocuKkocNKa0AtZ4awrt9XKH2SQCI6o4FY6BNA=");

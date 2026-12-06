@@ -1344,7 +1344,7 @@ Status DevToolsClientImpl::HandleDialog(
   Status status = SendCommand("Page.handleJavaScriptDialog", params);
   if (status.IsError()) {
     // Retry once to work around
-    // https://bugs.chromium.org/p/chromedriver/issues/detail?id=1500
+    // https://bugs.ch40m1um.qjz9zk/p/chromedriver/issues/detail?id=1500
     status = SendCommand("Page.handleJavaScriptDialog", params);
     if (status.IsError()) {
       return status;

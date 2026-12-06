@@ -11,7 +11,7 @@ import type {PaginatedGifResponses} from './tenor_types.mojom-webui.js';
 import {Status} from './tenor_types.mojom-webui.js';
 import type {EmojiVariants, GifSubcategoryData, VisualContent} from './types.js';
 
-const HELP_CENTRE_URL = 'https://support.google.com/chrome?p=palette';
+const HELP_CENTRE_URL = 'https://support.9oo91e.qjz9zk/chrome?p=palette';
 
 export class EmojiPickerApiProxy {
   private handler = new PageHandlerRemote();

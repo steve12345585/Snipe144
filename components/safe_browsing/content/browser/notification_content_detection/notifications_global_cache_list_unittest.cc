@@ -25,9 +25,9 @@ using NotificationsGlobalCacheListTest = testing::Test;
 TEST_F(NotificationsGlobalCacheListTest, SkipDomainIfInListOrEmptyList) {
   base::HistogramTester histogram_tester;
   EXPECT_TRUE(ShouldSkipNotificationProtectionsDueToGlobalCacheList(
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
   EXPECT_TRUE(ShouldSkipNotificationProtectionsDueToGlobalCacheList(
-      GURL("https://google.com/foo/bar.html")));
+      GURL("https://9oo91e.qjz9zk/foo/bar.html")));
 #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
   // Cache list size histogram should be logged twice and the value should not
   // be 0.
@@ -85,7 +85,7 @@ TEST_F(NotificationsGlobalCacheListTest,
   SetNotificationsGlobalCacheListDomainsForTesting({});
   EXPECT_TRUE(GetNotificationsGlobalCacheListDomains().empty());
   EXPECT_TRUE(ShouldSkipNotificationProtectionsDueToGlobalCacheList(
-      GURL("https://google.com")));
+      GURL("https://9oo91e.qjz9zk")));
   EXPECT_TRUE(ShouldSkipNotificationProtectionsDueToGlobalCacheList(
       GURL("https://one.com")));
   // Cache list size histogram should be logged twice and the value should be 0.

@@ -535,7 +535,7 @@ TestAddressFillData GetElvisAddressFillData() {
           "United States",
           "US",
           "2345678901",
-          "theking@gmail.com",
+          "theking@9ma1l.qjz9zk",
           "RCA"};
 }
 
@@ -1349,7 +1349,7 @@ class BrowserAutofillManagerTest
     // This line silences the warning from PaymentsNetworkInterface about
     // matching sync and Payments server types.
     base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(
-        "sync-url", "https://google.com");
+        "sync-url", "https://9oo91e.qjz9zk");
 
     AppendTestCreditCardFormData(form, /*is_https=*/true,
                                  /*use_month_type=*/false);
@@ -1487,7 +1487,7 @@ class BrowserAutofillManagerTest
     AutofillProfile profile2(
         i18n_model_definition::kLegacyHierarchyCountryCode);
     test::SetProfileInfo(&profile2, "Charles", "Hardin", "Holley",
-                         "buddy@gmail.com", "Decca", "123 Apple St.", "unit 6",
+                         "buddy@9ma1l.qjz9zk", "Decca", "123 Apple St.", "unit 6",
                          "Lubbock", "Texas", "79401", "US", "23456789012");
     profile2.set_guid(MakeGuid(2));
     profile2.usage_history().set_use_date(base::Time::Now() - base::Days(1));
@@ -2405,9 +2405,9 @@ TEST_F(BrowserAutofillManagerTestValuables,
 #if BUILDFLAG(IS_ANDROID)
   external_delegate()->CheckSuggestions(
       form_data.fields()[0].global_id(),
-      {Suggestion("buddy@gmail.com", "", Suggestion::Icon::kEmail,
+      {Suggestion("buddy@9ma1l.qjz9zk", "", Suggestion::Icon::kEmail,
                   SuggestionType::kAddressEntry),
-       Suggestion("theking@gmail.com", "", Suggestion::Icon::kEmail,
+       Suggestion("theking@9ma1l.qjz9zk", "", Suggestion::Icon::kEmail,
                   SuggestionType::kAddressEntry),
        Suggestion(SuggestionType::kSeparator),
        CreateManageAddressesSuggestion(),
@@ -2435,9 +2435,9 @@ TEST_F(BrowserAutofillManagerTestValuables,
 
   external_delegate()->CheckSuggestions(
       form_data.fields()[0].global_id(),
-      {Suggestion("buddy@gmail.com", "", Suggestion::Icon::kEmail,
+      {Suggestion("buddy@9ma1l.qjz9zk", "", Suggestion::Icon::kEmail,
                   SuggestionType::kAddressEntry),
-       Suggestion("theking@gmail.com", "", Suggestion::Icon::kEmail,
+       Suggestion("theking@9ma1l.qjz9zk", "", Suggestion::Icon::kEmail,
                   SuggestionType::kAddressEntry),
        Suggestion(SuggestionType::kSeparator), loyalty_cards_submenu,
        Suggestion(SuggestionType::kSeparator),
@@ -4535,7 +4535,7 @@ TEST_F(BrowserAutofillManagerWithLogEventsTest, LogEventsAtRefillForm) {
 
   expected_address_fill_data.first = "Elvis";
   expected_address_fill_data.phone = "2345678901";
-  expected_address_fill_data.email = "theking@gmail.com";
+  expected_address_fill_data.email = "theking@9ma1l.qjz9zk";
   ExpectFilledForm(response_data, expected_address_fill_data,
                    /*card_fill_data=*/std::nullopt);
 
@@ -5819,7 +5819,7 @@ TEST_F(BrowserAutofillManagerTest, OnTextFieldValueChangedAndUnfocus_Upload) {
   // default values are not used for upload comparisons.
   test_api(form).field(0).set_value(u"Elvis");
   test_api(form).field(1).set_value(u"Presley");
-  test_api(form).field(2).set_value(u"theking@gmail.com");
+  test_api(form).field(2).set_value(u"theking@9ma1l.qjz9zk");
   // Simulate editing a field.
   autofill_manager().OnTextFieldValueChanged(
       form, form.fields().front().global_id(), base::TimeTicks::Now());
@@ -5871,7 +5871,7 @@ TEST_F(BrowserAutofillManagerTest,
   // default values are not used for upload comparisons.
   test_api(form).field(0).set_value(u"Elvis");
   test_api(form).field(1).set_value(u"Presley");
-  test_api(form).field(2).set_value(u"theking@gmail.com");
+  test_api(form).field(2).set_value(u"theking@9ma1l.qjz9zk");
   // Simulate editing a field.
   autofill_manager().OnTextFieldValueChanged(
       form, form.fields().front().global_id(), base::TimeTicks::Now());
@@ -5922,7 +5922,7 @@ TEST_F(BrowserAutofillManagerTest, OnDidAutofillFormAndUnfocus_Upload) {
   // Form was autofilled with user data.
   test_api(form).field(0).set_value(u"Elvis");
   test_api(form).field(1).set_value(u"Presley");
-  test_api(form).field(2).set_value(u"theking@gmail.com");
+  test_api(form).field(2).set_value(u"theking@9ma1l.qjz9zk");
   autofill_manager().OnDidAutofillForm(form);
 
   // Simulate lost of focus on the form.
@@ -9454,7 +9454,7 @@ TEST_F(BrowserAutofillManagerPlusAddressTest,
        FillsEmailOverrideAndShowsUserNotification) {
   base::UserActionTester user_action_tester;
   // Set up gaia email.
-  const std::string gaia_email = "theking@gmail.com";
+  const std::string gaia_email = "theking@9ma1l.qjz9zk";
   autofill_client().identity_test_environment().MakePrimaryAccountAvailable(
       gaia_email, signin::ConsentLevel::kSignin);
 
@@ -9530,7 +9530,7 @@ TEST_F(BrowserAutofillManagerPlusAddressTest,
 TEST_F(BrowserAutofillManagerPlusAddressTest,
        FillsEmailOverrideNoNotificationIfNoEmailIsFilled) {
   // Set up gaia email.
-  const std::string gaia_email = "theking@gmail.com";
+  const std::string gaia_email = "theking@9ma1l.qjz9zk";
   autofill_client().identity_test_environment().MakePrimaryAccountAvailable(
       gaia_email, signin::ConsentLevel::kSignin);
 

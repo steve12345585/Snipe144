@@ -113,9 +113,9 @@ using ::testing::InvokeWithoutArgs;
 using ::testing::Mock;
 using ::testing::Return;
 
-const char kNewUser[] = "new_test_user@gmail.com";
+const char kNewUser[] = "new_test_user@9ma1l.qjz9zk";
 const GaiaId::Literal kNewGaiaID("11111");
-const char kExistingUser[] = "existing_test_user@gmail.com";
+const char kExistingUser[] = "existing_test_user@9ma1l.qjz9zk";
 const GaiaId::Literal kExistingGaiaID("22222");
 const char kManagedUser[] = "user@example.com";
 const GaiaId::Literal kManagedGaiaID("33333");
@@ -846,7 +846,7 @@ class ExistingUserControllerAuthFailureTest : public OobeBaseTest {
  protected:
   FakeGaiaMixin fake_gaia_{&mixin_host_};
   const LoginManagerMixin::TestUserInfo test_user_{
-      AccountId::FromUserEmailGaiaId("user@gmail.com", GaiaId("user"))};
+      AccountId::FromUserEmailGaiaId("user@9ma1l.qjz9zk", GaiaId("user"))};
   LoginManagerMixin login_manager_{&mixin_host_, {test_user_}};
 };
 

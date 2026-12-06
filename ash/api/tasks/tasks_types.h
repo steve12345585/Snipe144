@@ -18,7 +18,7 @@ namespace ash::api {
 // Lightweight TaskList definition to separate API and ash/ui-friendly types.
 // Contains information that describes a single task list. All values are from
 // the API resource
-// https://developers.google.com/tasks/reference/rest/v1/tasklists.
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasklists.
 struct ASH_EXPORT TaskList {
   TaskList(const std::string& id,
            const std::string& title,
@@ -39,7 +39,7 @@ struct ASH_EXPORT TaskList {
 
 // Lightweight Task definition to separate API and ash/ui-friendly types.
 // All values are from the API resource
-// https://developers.google.com/tasks/reference/rest/v1/tasks.
+// https://developers.9oo91e.qjz9zk/tasks/reference/rest/v1/tasks.
 struct ASH_EXPORT Task {
   // The type of surface a task originates from.
   enum class OriginSurfaceType {

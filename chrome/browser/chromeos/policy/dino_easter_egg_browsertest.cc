@@ -20,9 +20,9 @@ namespace {
 // Tests the behavior of the AllowDinosaurEasterEgg policy.
 // Bug Component b:1363915
 // Contacts:
-// * cros-edu-eng@google.com
-// * dorianbrandon@google.com
-// * jamescook@google.com (ported test from Tast)
+// * cros-edu-eng@9oo91e.qjz9zk
+// * dorianbrandon@9oo91e.qjz9zk
+// * jamescook@9oo91e.qjz9zk (ported test from Tast)
 class DinoEasterEggBrowserTest
     : public policy::PolicyTest,
       public testing::WithParamInterface<policy::PolicyTest::BooleanPolicy> {

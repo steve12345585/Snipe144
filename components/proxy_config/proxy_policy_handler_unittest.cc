@@ -101,10 +101,10 @@ class ProxyPolicyHandlerTest : public ConfigurationPolicyPrefStoreTest {
 TEST_F(ProxyPolicyHandlerTest, ManualOptions) {
   PolicyMap policy;
   policy.Set(kProxyBypassList, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-             POLICY_SOURCE_CLOUD, base::Value("http://chromium.org/override"),
+             POLICY_SOURCE_CLOUD, base::Value("http://ch40m1um.qjz9zk/override"),
              nullptr);
   policy.Set(kProxyServer, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-             POLICY_SOURCE_CLOUD, base::Value("chromium.org"), nullptr);
+             POLICY_SOURCE_CLOUD, base::Value("ch40m1um.qjz9zk"), nullptr);
   policy.Set(
       kProxyServerMode, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
       POLICY_SOURCE_CLOUD,
@@ -113,8 +113,8 @@ TEST_F(ProxyPolicyHandlerTest, ManualOptions) {
       nullptr);
   UpdateProviderPolicy(policy);
 
-  VerifyProxyPrefs("chromium.org", std::string(), std::nullopt,
-                   "http://chromium.org/override",
+  VerifyProxyPrefs("ch40m1um.qjz9zk", std::string(), std::nullopt,
+                   "http://ch40m1um.qjz9zk/override",
                    ProxyPrefs::MODE_FIXED_SERVERS);
 }
 
@@ -127,14 +127,14 @@ TEST_F(ProxyPolicyHandlerTest, ManualOptionsReversedApplyOrder) {
           ProxyPolicyHandler::PROXY_MANUALLY_CONFIGURED_PROXY_SERVER_MODE),
       nullptr);
   policy.Set(kProxyBypassList, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-             POLICY_SOURCE_CLOUD, base::Value("http://chromium.org/override"),
+             POLICY_SOURCE_CLOUD, base::Value("http://ch40m1um.qjz9zk/override"),
              nullptr);
   policy.Set(kProxyServer, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-             POLICY_SOURCE_CLOUD, base::Value("chromium.org"), nullptr);
+             POLICY_SOURCE_CLOUD, base::Value("ch40m1um.qjz9zk"), nullptr);
   UpdateProviderPolicy(policy);
 
-  VerifyProxyPrefs("chromium.org", std::string(), std::nullopt,
-                   "http://chromium.org/override",
+  VerifyProxyPrefs("ch40m1um.qjz9zk", std::string(), std::nullopt,
+                   "http://ch40m1um.qjz9zk/override",
                    ProxyPrefs::MODE_FIXED_SERVERS);
 }
 
@@ -293,10 +293,10 @@ TEST_F(ProxyPolicyHandlerTest, ProxyInvalid) {
              POLICY_SOURCE_CLOUD, base::Value("http://short.org/proxy.pac"),
              nullptr);
   policy.Set(kProxyBypassList, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-             POLICY_SOURCE_CLOUD, base::Value("http://chromium.org/override"),
+             POLICY_SOURCE_CLOUD, base::Value("http://ch40m1um.qjz9zk/override"),
              nullptr);
   policy.Set(kProxyServer, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
-             POLICY_SOURCE_CLOUD, base::Value("chromium.org"), nullptr);
+             POLICY_SOURCE_CLOUD, base::Value("ch40m1um.qjz9zk"), nullptr);
   for (int i = 0; i < ProxyPolicyHandler::MODE_COUNT; ++i) {
     policy.Set(kProxyServerMode, POLICY_LEVEL_MANDATORY, POLICY_SCOPE_USER,
                POLICY_SOURCE_CLOUD, base::Value(i), nullptr);

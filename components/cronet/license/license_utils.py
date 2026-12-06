@@ -152,7 +152,7 @@ def resolve_license_path(readme_chromium_path: str, license_path: str) -> str:
     if license_path.startswith("//"):
         # This is an relative path that starts from the root of external/cronet
         # repository, we should not use the directory path for resolution here.
-        # See https://source.chromium.org/chromium/chromium/src/+/main:third_party/rust/bytes/v1/README.chromium as
+        # See https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/rust/bytes/v1/README.chromium as
         # an example of such case.
         return license_path[2:]
     # Relative path from the README.chromium, append the path from root of repo

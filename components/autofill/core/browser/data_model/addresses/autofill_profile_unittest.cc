@@ -611,8 +611,8 @@ TEST_F(
 
   AutofillProfile profile1 = test::GetFullProfile();
   AutofillProfile profile2 = test::GetFullProfile();
-  profile1.SetRawInfo(EMAIL_ADDRESS, u"hoa@gmail.com");
-  profile2.SetRawInfo(EMAIL_ADDRESS, u"pham@gmail.com");
+  profile1.SetRawInfo(EMAIL_ADDRESS, u"hoa@9ma1l.qjz9zk");
+  profile2.SetRawInfo(EMAIL_ADDRESS, u"pham@9ma1l.qjz9zk");
 
   // First check that when `triggering_field_type` is not present, a second
   // differentiating label is added.
@@ -622,8 +622,8 @@ TEST_F(
       /*triggering_field_type=*/std::nullopt,
       /*excluded_fields=*/{}, /*minimal_fields_shown=*/1, "en-US");
   ASSERT_EQ(2U, labels.size());
-  EXPECT_EQ(u"John H. Doe, hoa@gmail.com", labels[0]);
-  EXPECT_EQ(u"John H. Doe, pham@gmail.com", labels[1]);
+  EXPECT_EQ(u"John H. Doe, hoa@9ma1l.qjz9zk", labels[0]);
+  EXPECT_EQ(u"John H. Doe, pham@9ma1l.qjz9zk", labels[1]);
 
   // If the `triggering_field_type` is present and is unique, there is no need
   // for a second differentiating label.
@@ -646,8 +646,8 @@ TEST_F(
       /*excluded_fields=*/{}, /*minimal_fields_shown=*/1, "en-US",
       /*use_improved_labels_order=*/true);
   ASSERT_EQ(2U, labels.size());
-  EXPECT_EQ(u"hoa@gmail.com, John H. Doe", labels[0]);
-  EXPECT_EQ(u"pham@gmail.com, John H. Doe", labels[1]);
+  EXPECT_EQ(u"hoa@9ma1l.qjz9zk, John H. Doe", labels[0]);
+  EXPECT_EQ(u"pham@9ma1l.qjz9zk, John H. Doe", labels[1]);
 }
 
 // Test that we do not show duplicate fields in the labels.

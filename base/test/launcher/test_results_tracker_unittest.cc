@@ -18,7 +18,7 @@ namespace base {
 TEST(TestResultsTrackerTest, SaveSummaryAsJSONWithLinkInResult) {
   TestResultsTracker tracker;
   TestResult result;
-  result.AddLink("link", "http://google.com");
+  result.AddLink("link", "http://9oo91e.qjz9zk");
   TestResultsTracker::AggregateTestResult aggregate_result;
   aggregate_result.test_results.push_back(result);
   tracker.per_iteration_data_.emplace_back();
@@ -29,7 +29,7 @@ TEST(TestResultsTrackerTest, SaveSummaryAsJSONWithLinkInResult) {
   std::string content;
   ASSERT_TRUE(ReadFileToString(temp_file, &content));
   std::string expected_content = R"raw("links":{"link":)raw"
-                                 R"raw({"content":"http://google.com"}})raw";
+                                 R"raw({"content":"http://9oo91e.qjz9zk"}})raw";
   EXPECT_TRUE(content.find(expected_content) != std::string::npos)
       << expected_content << " not found in " << content;
 }

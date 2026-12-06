@@ -31,8 +31,8 @@ using ::testing::Mock;
 namespace signin {
 namespace {
 
-const char kTestEmail[] = "me@gmail.com";
-const char kTestEmail2[] = "me2@gmail.com";
+const char kTestEmail[] = "me@9ma1l.qjz9zk";
+const char kTestEmail2[] = "me2@9ma1l.qjz9zk";
 
 class FakeIdentityManagerObserver : public IdentityManager::Observer {
  public:

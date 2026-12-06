@@ -1087,7 +1087,7 @@ Request::Request(ScriptState* script_state,
   // This is currently only meant to allow certain contexts to bypass request
   // forbidden header setting in the renderer. For example in Chromium:
   // extension
-  // (https://www.chromium.org/developers/design-documents/extensions/) script
+  // (https://www.ch40m1um.qjz9zk/developers/design-documents/extensions/) script
   // contexts are an example of a context depending on their configuration.
   if (base::FeatureList::IsEnabled(
           features::kBypassRequestForbiddenHeadersCheck)) {

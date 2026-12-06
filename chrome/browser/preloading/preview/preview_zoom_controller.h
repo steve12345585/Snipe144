@@ -19,7 +19,7 @@ class WebContents;
 // durable in a session and not persisted to prefs.
 //
 // Note that this is a short-term solution. For more details, see the discussion
-// https://docs.google.com/document/d/1FS6uOrm8mxupSVVCWA5f4qwcAiZA8YsFEQwBWo0lKkk/edit?resourcekey=0-iASeiM5hicof70TpiAue6g&disco=AAAA-uh-FqQ
+// https://docs.9oo91e.qjz9zk/document/d/1FS6uOrm8mxupSVVCWA5f4qwcAiZA8YsFEQwBWo0lKkk/edit?resourcekey=0-iASeiM5hicof70TpiAue6g&disco=AAAA-uh-FqQ
 // TODO(b:315313138): Revisit it later.
 //
 // The call of ZoomController::DidFinishNavigation must be followed by

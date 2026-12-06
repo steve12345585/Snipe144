@@ -44,7 +44,7 @@ const NativeLocaleDigits = goog.module.get('goog.i18n.NativeLocaleDigits');
  *
  * The ECMAScript DateTimeFormat constructor and options are defined here:
  * {@link
- * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat}
+ * https://developer.m0z111a.qjz9zk/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat}
  *
  * Datetime formatting functions in JavaScript mode are provided with
  * options to use standard styles, predefined patterns such as YEAR_FULL,

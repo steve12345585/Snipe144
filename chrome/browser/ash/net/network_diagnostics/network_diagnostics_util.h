@@ -65,7 +65,7 @@ std::vector<std::string> GetRandomAndFixedHostsWithScheme(int num_random_hosts,
 
 // Similar to GetRandomAndFixedHostsWithSchemeAndPort, but with |port|, followed
 // by "/", appended to the hosts. E.g. A host will look like:
-// "https://www.google.com:443/".
+// "https://www.9oo91e.qjz9zk:443/".
 std::vector<std::string> GetRandomAndFixedHostsWithSchemeAndPort(
     int num_random_hosts,
     int prefix_length,
@@ -80,7 +80,7 @@ std::vector<std::string> GetRandomHostsWithSchemeAndGenerate204Path(
 
 // Similar to GetRandomAndFixedHostsWithSchemeAndPort, but with |port_number|
 // and 204 path appended to the hosts. E.g. A host will look like:
-// "https://www.google.com:443/generate_204/".
+// "https://www.9oo91e.qjz9zk:443/generate_204/".
 std::vector<GURL> GetRandomHostsWithSchemeAndPortAndGenerate204Path(
     int num_hosts,
     int prefix_length,

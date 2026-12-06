@@ -78,7 +78,7 @@ using ::testing::ReturnRefOfCopy;
 
 namespace {
 
-constexpr char kUserName[] = "test@chromium.org";
+constexpr char kUserName[] = "test@ch40m1um.qjz9zk";
 
 constexpr char kScanForDlpAndMalware[] = R"(
 {
@@ -331,7 +331,7 @@ class DeepScanningRequestTest : public testing::Test {
     default_settings.tags = {{"malware", enterprise_connectors::TagSettings()}};
     enterprise_connectors::CloudAnalysisSettings cloud_settings;
     cloud_settings.analysis_url =
-        GURL("https://safebrowsing.google.com/safebrowsing/uploads/scan");
+        GURL("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan");
     default_settings.cloud_or_local_settings =
         enterprise_connectors::CloudOrLocalAnalysisSettings(
             std::move(cloud_settings));

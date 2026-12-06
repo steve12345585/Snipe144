@@ -15,7 +15,7 @@
 /**
  * @fileoverview Abstract base class for positioning implementations.
  *
- * @author eae@google.com (Emil A Eklund)
+ * @author eae@9oo91e.qjz9zk (Emil A Eklund)
  */
 
 goog.provide('goog.positioning.AbstractPosition');

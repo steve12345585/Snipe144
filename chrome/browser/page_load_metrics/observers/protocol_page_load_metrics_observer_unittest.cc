@@ -37,7 +37,7 @@ class ProtocolPageLoadMetricsObserverTest
   }
 
   void SimulateNavigation(net::HttpConnectionInfo connection_info) {
-    NavigateAndCommit(GURL("http://google.com"));
+    NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
     // Force the ConnectionInfo that the observer received from the
     // NavigationHandle.

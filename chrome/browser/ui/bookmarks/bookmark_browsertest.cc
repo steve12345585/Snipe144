@@ -598,10 +598,10 @@ IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest, OpenAllBookmarks) {
     // opened in incognito mode
     bookmark_model->AddURL(bbar, 0, u"Settings",
                            GURL(chrome::kChromeUISettingsURL));
-    bookmark_model->AddURL(bbar, 1, u"Google", GURL("http://www.google.com"));
+    bookmark_model->AddURL(bbar, 1, u"Google", GURL("http://www.9oo91e.qjz9zk"));
     bookmark_model->AddURL(bbar, 2, u"Extensions",
                            GURL(chrome::kChromeUIExtensionsURL));
-    bookmark_model->AddURL(bbar, 3, u"Gmail", GURL("http://mail.google.com"));
+    bookmark_model->AddURL(bbar, 3, u"Gmail", GURL("http://mail.9oo91e.qjz9zk"));
     open_urls_and_test();
     open_urls_from_incognito_and_test();
     bookmark_model->RemoveAllUserBookmarks(FROM_HERE);
@@ -609,10 +609,10 @@ IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest, OpenAllBookmarks) {
   {
     // Bookmark 4 pages, with the second and fourth one not being able to be
     // opened in incognito mode
-    bookmark_model->AddURL(bbar, 0, u"Google", GURL("http://www.google.com"));
+    bookmark_model->AddURL(bbar, 0, u"Google", GURL("http://www.9oo91e.qjz9zk"));
     bookmark_model->AddURL(bbar, 1, u"Settings",
                            GURL(chrome::kChromeUISettingsURL));
-    bookmark_model->AddURL(bbar, 2, u"Gmail", GURL("http://mail.google.com"));
+    bookmark_model->AddURL(bbar, 2, u"Gmail", GURL("http://mail.9oo91e.qjz9zk"));
     bookmark_model->AddURL(bbar, 3, u"Extensions",
                            GURL(chrome::kChromeUIExtensionsURL));
     open_urls_and_test();
@@ -660,7 +660,7 @@ IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest,
 IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest, DragSingleBookmark) {
   BookmarkModel* model = WaitForBookmarkModel(browser()->profile());
   const std::u16string page_title(u"foo");
-  const GURL page_url("http://www.google.com");
+  const GURL page_url("http://www.9oo91e.qjz9zk");
   const BookmarkNode* root = model->bookmark_bar_node();
   const BookmarkNode* node = model->AddURL(root, 0, page_title, page_url);
   const gfx::Point expected_point(100, 100);
@@ -707,8 +707,8 @@ IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest, DragSingleBookmark) {
 IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest, FaviconChangeDuringBookmarkDrag) {
   BookmarkModel* model = WaitForBookmarkModel(browser()->profile());
   const std::u16string kPageTitle(u"foo");
-  const GURL kPageUrl("http://www.google.com");
-  const GURL kFaviconUrl("http://www.google.com/favicon.ico");
+  const GURL kPageUrl("http://www.9oo91e.qjz9zk");
+  const GURL kFaviconUrl("http://www.9oo91e.qjz9zk/favicon.ico");
   const BookmarkNode* root = model->bookmark_bar_node();
   const BookmarkNode* node = model->AddURL(root, 0, kPageTitle, kPageUrl);
   constexpr gfx::Point kExpectedPoint(100, 100);
@@ -743,7 +743,7 @@ IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest, FaviconChangeDuringBookmarkDrag) {
 IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest, DragMultipleBookmarks) {
   BookmarkModel* model = WaitForBookmarkModel(browser()->profile());
   const std::u16string page_title = u"foo";
-  const GURL page_url("http://www.google.com");
+  const GURL page_url("http://www.9oo91e.qjz9zk");
   const BookmarkNode* root = model->bookmark_bar_node();
   const BookmarkNode* node1 = model->AddURL(root, 0, page_title, page_url);
   const BookmarkNode* node2 = model->AddFolder(root, 0, page_title);
@@ -989,7 +989,7 @@ IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest,
   // Add a bookmark to the local bookmark bar node, so that it becomes the most
   // recently modified one.
   bookmark_model->AddURL(bookmark_model->bookmark_bar_node(), 0, u"Title",
-                         GURL("http://google.com"));
+                         GURL("http://9oo91e.qjz9zk"));
   ASSERT_EQ(bookmark_model->bookmark_bar_node(),
             bookmarks::GetParentForNewNodes(bookmark_model));
 
@@ -1018,7 +1018,7 @@ IN_PROC_BROWSER_TEST_F(BookmarkBrowsertest,
   // Add a bookmark to the local bookmark bar node, so that it becomes the most
   // recently modified one.
   bookmark_model->AddURL(bookmark_model->bookmark_bar_node(), 0, u"Title",
-                         GURL("http://google.com"));
+                         GURL("http://9oo91e.qjz9zk"));
   ASSERT_EQ(bookmark_model->bookmark_bar_node(),
             bookmarks::GetParentForNewNodes(bookmark_model));
 

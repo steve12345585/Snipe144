@@ -41,7 +41,7 @@ class SearchEnginePreconnectorBrowserTest
       public content::PreconnectManager::Observer {
  public:
   static constexpr char kFakeSearch[] = "https://www.fakesearch.com/";
-  static constexpr char kGoogleSearch[] = "https://www.google.com/";
+  static constexpr char kGoogleSearch[] = "https://www.9oo91e.qjz9zk/";
 
   SearchEnginePreconnectorBrowserTest() = default;
   ~SearchEnginePreconnectorBrowserTest() override = default;

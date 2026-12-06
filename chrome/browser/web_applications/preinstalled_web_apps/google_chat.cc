@@ -21,16 +21,16 @@ namespace web_app {
 ExternalInstallOptions GetConfigForGoogleChat(bool is_standalone,
                                               bool only_for_new_users) {
   constexpr std::string_view kOldInstallUrl =
-      "https://mail.google.com/chat/download?usp=chrome_default";
-  constexpr std::string_view kOldStartUrl = "https://mail.google.com/chat/";
-  constexpr std::string_view kOldScope = "https://mail.google.com/chat/";
-  constexpr std::string_view kOldManifestId = "https://mail.google.com/chat/";
+      "https://mail.9oo91e.qjz9zk/chat/download?usp=chrome_default";
+  constexpr std::string_view kOldStartUrl = "https://mail.9oo91e.qjz9zk/chat/";
+  constexpr std::string_view kOldScope = "https://mail.9oo91e.qjz9zk/chat/";
+  constexpr std::string_view kOldManifestId = "https://mail.9oo91e.qjz9zk/chat/";
 
   constexpr std::string_view kInstallUrl =
-      "https://chat.google.com/download?usp=chrome_default";
-  constexpr std::string_view kStartUrl = "https://chat.google.com/";
-  constexpr std::string_view kScope = "https://chat.google.com/";
-  constexpr std::string_view kManifestId = "https://chat.google.com/";
+      "https://chat.9oo91e.qjz9zk/download?usp=chrome_default";
+  constexpr std::string_view kStartUrl = "https://chat.9oo91e.qjz9zk/";
+  constexpr std::string_view kScope = "https://chat.9oo91e.qjz9zk/";
+  constexpr std::string_view kManifestId = "https://chat.9oo91e.qjz9zk/";
 
   const bool use_dedicated_origin_chat =
       base::FeatureList::IsEnabled(features::kWebAppMigratePreinstalledChat);

@@ -81,9 +81,9 @@ using AuthCodeAdditionalChallengesOnTargetResponse =
 namespace {
 
 constexpr char kGetChallengeDataUrl[] =
-    "https://devicesignin-pa.googleapis.com/v1/getchallengedata";
+    "https://devicesignin-pa.9oo91eapis.qjz9zk/v1/getchallengedata";
 constexpr char kStartSessionUrl[] =
-    "https://devicesignin-pa.googleapis.com/v1/startsession";
+    "https://devicesignin-pa.9oo91eapis.qjz9zk/v1/startsession";
 constexpr char kFakeChallengeDataResponse[] = R"({
       "challengeData": {
         "challenge": "eA=="

@@ -18,7 +18,7 @@ namespace ash::enhanced_network_tts {
 inline constexpr double kDoubleCompareAccuracy = 0.000001;
 
 // The template for a full request that contains utterance, rate, voice name,
-// and language. See https://goto.google.com/readaloud-proto for more
+// and language. See https://goto.9oo91e.qjz9zk/readaloud-proto for more
 // information.
 inline constexpr char kFullRequestTemplate[] =
     R"({
@@ -38,7 +38,7 @@ inline constexpr char kFullRequestTemplate[] =
       })";
 
 // The template for a simple request that only contains utterance and rate.
-// See https://goto.google.com/readaloud-proto for more information.
+// See https://goto.9oo91e.qjz9zk/readaloud-proto for more information.
 inline constexpr char kSimpleRequestTemplate[] =
     R"({"advanced_options": {
           "audio_generation_options": {"speed_factor": %.1f}

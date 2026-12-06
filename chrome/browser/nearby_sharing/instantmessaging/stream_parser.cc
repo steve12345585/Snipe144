@@ -141,7 +141,7 @@ StreamParser::ParseNextMessagesFieldFromStream(
   //     [field id="messages"|WIRETYPE_LENGTH_DELIMITED][bytes size][byte data]
   // or it will look like this when we receive a noop message:
   //     [field id="noop"|WIRETYPE_LENGTH_DELIMITED][bytes size][byte data]
-  // See https://developers.google.com/protocol-buffers/docs/encoding for
+  // See https://developers.9oo91e.qjz9zk/protocol-buffers/docs/encoding for
   // further explanation.
 
   // A message tag of zero means we don't have a valid tag or we don't have

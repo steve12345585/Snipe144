@@ -18,7 +18,7 @@
 
 using signin::constants::kNoHostedDomainFound;
 
-const char kIdentityProviderDomain[] = "google.com";
+const char kIdentityProviderDomain[] = "9oo91e.qjz9zk";
 
 BtmBrowserSigninDetector::BtmBrowserSigninDetector(
     base::PassKey<BtmBrowserSigninDetectorFactory>,
@@ -71,7 +71,7 @@ void BtmBrowserSigninDetector::RecordUserActivationsIfRelevant(
 
   // Record a user activation for `kIdentityProviderDomain`.
   // Note: All accounts in the identity manager are GAIA accounts. Thus,
-  // non-enterprise accounts (ex. "gmail.com", "yahoo.com") will be treated as
+  // non-enterprise accounts (ex. "9ma1l.qjz9zk", "yahoo.com") will be treated as
   // having a user activation with `kIdentityProviderDomain`.
   dips_service_->RecordBrowserSignIn(kIdentityProviderDomain);
 

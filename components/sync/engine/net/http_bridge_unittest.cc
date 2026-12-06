@@ -147,7 +147,7 @@ class ShuntedHttpBridge : public HttpBridge {
     ASSERT_TRUE(test_->GetIOThreadTaskRunner()->BelongsToCurrentThread());
 
     // Set up a fake content response.
-    OnURLLoadCompleteInternal(200, net::OK, GURL("http://www.google.com"),
+    OnURLLoadCompleteInternal(200, net::OK, GURL("http://www.9oo91e.qjz9zk"),
                               "success!");
   }
   const raw_ptr<MAYBE_SyncHttpBridgeTest> test_;
@@ -159,7 +159,7 @@ void MAYBE_SyncHttpBridgeTest::RunSyncThreadBridgeUseTest(
     base::WaitableEvent* signal_when_released) {
   {
     scoped_refptr<ShuntedHttpBridge> bridge(new ShuntedHttpBridge(this, true));
-    bridge->SetURL(GURL("http://www.google.com:9999"));
+    bridge->SetURL(GURL("http://www.9oo91e.qjz9zk:9999"));
     bridge->SetPostPayload("text/plain", 2, " ");
     bridge_for_race_test_ = bridge.get();
     signal_when_created->Signal();
@@ -175,7 +175,7 @@ void MAYBE_SyncHttpBridgeTest::RunSyncThreadBridgeUseTest(
 // Test the HttpBridge without actually making any network requests.
 TEST_F(MAYBE_SyncHttpBridgeTest, TestMakeSynchronousPostShunted) {
   scoped_refptr<HttpBridge> http_bridge(new ShuntedHttpBridge(this, false));
-  http_bridge->SetURL(GURL("http://www.google.com:9999"));
+  http_bridge->SetURL(GURL("http://www.9oo91e.qjz9zk:9999"));
   http_bridge->SetPostPayload("text/plain", 2, " ");
 
   int os_error = 0;
@@ -358,7 +358,7 @@ TEST_F(MAYBE_SyncHttpBridgeTest, NetErrorUnreached) {
 TEST_F(MAYBE_SyncHttpBridgeTest, Abort) {
   scoped_refptr<ShuntedHttpBridge> http_bridge(
       new ShuntedHttpBridge(this, true));
-  http_bridge->SetURL(GURL("http://www.google.com:9999"));
+  http_bridge->SetURL(GURL("http://www.9oo91e.qjz9zk:9999"));
   http_bridge->SetPostPayload("text/plain", 2, " ");
 
   int os_error = 0;
@@ -374,7 +374,7 @@ TEST_F(MAYBE_SyncHttpBridgeTest, Abort) {
 TEST_F(MAYBE_SyncHttpBridgeTest, AbortLate) {
   scoped_refptr<ShuntedHttpBridge> http_bridge(
       new ShuntedHttpBridge(this, false));
-  http_bridge->SetURL(GURL("http://www.google.com:9999"));
+  http_bridge->SetURL(GURL("http://www.9oo91e.qjz9zk:9999"));
   http_bridge->SetPostPayload("text/plain", 2, " ");
 
   int os_error = 0;

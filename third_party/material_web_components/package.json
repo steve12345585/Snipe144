@@ -1,7 +1,7 @@
 {
   "name": "chromium-material-web-components",
   "version": "1.0.0",
-  "author": "calamity@chromium.org",
+  "author": "calamity@ch40m1um.qjz9zk",
   "dependencies": {
     "@material/web": "2.3.0",
     "@lit/task": "1.0.0",

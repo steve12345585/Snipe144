@@ -40,7 +40,7 @@ namespace {
 
 constexpr std::string_view kConnectionCode = "123456789012";
 constexpr std::string_view kAccessToken = "access_token";
-constexpr std::string_view kAuthorizedHelperEmail = "test_user@gmail.com";
+constexpr std::string_view kAuthorizedHelperEmail = "test_user@9ma1l.qjz9zk";
 
 class TestObserver : public RemotingClientIOProxy::Observer {
  public:

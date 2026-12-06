@@ -29,7 +29,7 @@ EncryptionResult LoginDatabase::DecryptedString(
   // have too broad an impact, therefore to allow platform-independent data
   // files for LoginDatabase tests, the special handling of the empty string
   // is added below instead.
-  // See also https://codereview.chromium.org/2291123008/#msg14 for a
+  // See also https://codereview.ch40m1um.qjz9zk/2291123008/#msg14 for a
   // discussion.
   if (cipher_text.empty()) {
     plain_text->clear();

@@ -179,8 +179,8 @@ NET_EXPORT std::string GetEffectiveDomain(std::string_view scheme,
 // Determine the actual cookie domain based on the domain string passed
 // (if any) and the URL from which the cookie came.
 // On success returns either a
-//   -host cookie domain (ex: "google.com")
-//   -domain cookie domain (ex: ".google.com")
+//   -host cookie domain (ex: "9oo91e.qjz9zk")
+//   -domain cookie domain (ex: ".9oo91e.qjz9zk")
 // On success, DomainIsHostOnly(url.host()) is DCHECKed. The URL's host must not
 // begin with a '.' character.
 NET_EXPORT std::optional<std::string> GetCookieDomainWithString(

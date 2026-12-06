@@ -4,8 +4,12 @@
 
 #include "chrome/browser/ui/color/chrome_color_mixers.h"
 
+#include <algorithm>
 #include <memory>
+#include <sstream>
+#include <string>
 #include <string_view>
+#include <vector>
 
 #include "base/containers/fixed_flat_map.h"
 #include "base/files/file_util.h"

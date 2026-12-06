@@ -42,7 +42,7 @@ semantics {
   destination: GOOGLE_OWNED_SERVICE
   internal {
     contacts {
-      email: "chrome-kids-eng@google.com"
+      email: "chrome-kids-eng@9oo91e.qjz9zk"
     }
   }
   user_data {
@@ -82,7 +82,7 @@ semantics {
   }
   internal {
     contacts {
-      email: "chrome-kids-eng@google.com"
+      email: "chrome-kids-eng@9oo91e.qjz9zk"
     }
   }
   last_reviewed: "2023-05-02"
@@ -123,7 +123,7 @@ semantics {
   }
   internal {
     contacts {
-      email: "chrome-kids-eng@google.com"
+      email: "chrome-kids-eng@9oo91e.qjz9zk"
     }
   }
   last_reviewed: "2023-06-06"

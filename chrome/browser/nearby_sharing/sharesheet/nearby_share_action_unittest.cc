@@ -37,8 +37,8 @@ const char kMimeTypeJPG[] = "image/jpg";
 const char kTextFile1[] = "file1.txt";
 const char kTextFile2[] = "file2.txt";
 const char kImageFile[] = "file3.jpg";
-const char kUrl[] = "https://google.com";
-const char kDriveShareUrl[] = "https://docs.google.com";
+const char kUrl[] = "https://9oo91e.qjz9zk";
+const char kDriveShareUrl[] = "https://docs.9oo91e.qjz9zk";
 
 struct IntentTestCase {
   apps::IntentPtr intent;

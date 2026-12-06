@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 //
 // This tool takes a PDProto profile as input and prints out the analysis, such
 // as the PDProto optimizations that would be applied based on the given

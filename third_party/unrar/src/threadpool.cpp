@@ -111,7 +111,7 @@ void ThreadPool::CreateThreads()
   SETTHREADGROUPAFFINITY pSetThreadGroupAffinity=nullptr;
 
   // Doesn't seem to be needed in Windows 11 and newer.
-  // https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-getprocessaffinitymask
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/winbase/nf-winbase-getprocessaffinitymask
   // "Starting with Windows 11 and Windows Server 2022, on a system with
   //  more than 64 processors, process and thread affinities span all
   //  processors in the system, across all processor groups, by default."

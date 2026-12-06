@@ -36,7 +36,7 @@
 namespace {
 
 constexpr char kPasspointHelpPage[] =
-    "https://support.google.com/chromebook?p=wifi_passpoint";
+    "https://support.9oo91e.qjz9zk/chromebook?p=wifi_passpoint";
 
 }  // namespace
 

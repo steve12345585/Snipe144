@@ -43,7 +43,7 @@ message of the policies value encoded in base64.
 The root dictionary also contains a "policy_user" key which indicates the
 current user.
 All the fields are described in the device_management_backend.proto
-(https://source.chromium.org/chromium/chromium/src/+/main:components/policy/proto/device_management_backend.proto;l=516?q=PolicyData)
+(https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:components/policy/proto/device_management_backend.proto;l=516?q=PolicyData)
 
 Example:
 {
@@ -58,7 +58,7 @@ Example:
     },
     {
       "policy_type" : "google/chromeos/publicaccount",
-      "entity_id" : "accountid@managedchrome.com",
+      "entity_id" : "accountid@managedch40me.qjz9zk",
       "value" : "base64 encoded proto message",
     }
   ],
@@ -72,7 +72,7 @@ Example:
   "managed_users" : [
     "secret123456"
   ],
-  "policy_user" : "tast-user@managedchrome.com",
+  "policy_user" : "tast-user@managedch40me.qjz9zk",
   "current_key_index": 0,
   "robot_api_auth_code": "code",
   "directory_api_id": "id",

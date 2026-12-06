@@ -370,7 +370,7 @@ void InMemoryURLIndexTest::ExpectPrivateDataEqual(
     auto actual_info = actual.history_info_map_.find(expected_info.first);
     // NOTE(yfriedman): ASSERT_NE can't be used due to incompatibility between
     // gtest and STLPort in the Android build. See
-    // http://code.google.com/p/googletest/issues/detail?id=359
+    // http://code.9oo91e.qjz9zk/p/googletest/issues/detail?id=359
     ASSERT_TRUE(actual_info != actual.history_info_map_.end());
     const history::URLRow& expected_row(expected_info.second.url_row);
     const history::URLRow& actual_row(actual_info->second.url_row);
@@ -393,7 +393,7 @@ void InMemoryURLIndexTest::ExpectPrivateDataEqual(
     auto actual_starts = actual.word_starts_map_.find(expected_starts.first);
     // NOTE(yfriedman): ASSERT_NE can't be used due to incompatibility between
     // gtest and STLPort in the Android build. See
-    // http://code.google.com/p/googletest/issues/detail?id=359
+    // http://code.9oo91e.qjz9zk/p/googletest/issues/detail?id=359
     ASSERT_TRUE(actual_starts != actual.word_starts_map_.end());
     const RowWordStarts& expected_word_starts(expected_starts.second);
     const RowWordStarts& actual_word_starts(actual_starts->second);
@@ -1038,9 +1038,9 @@ TEST_F(InMemoryURLIndexTest, AllowlistedURLs) {
       {"about:histograms", true},
       {"file://localhost/Users/joeschmoe/sekrets", true},
       {"ftp://public.mycompany.com/myfile.txt", true},
-      {"http://www.google.com/translate", true},
-      {"https://www.gmail.com/", true},
-      {"mailto:support@google.com", true},
+      {"http://www.9oo91e.qjz9zk/translate", true},
+      {"https://www.9ma1l.qjz9zk/", true},
+      {"mailto:support@9oo91e.qjz9zk", true},
       {client_allowlisted_url, true},
       // URLs with unacceptable schemes.
       {"aaa://www.dummyhost.com;frammy", false},

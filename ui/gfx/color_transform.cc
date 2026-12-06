@@ -542,7 +542,7 @@ class ColorTransformToneMapInRec2020Linear : public ColorTransformStep {
     return src_max_lum_nits / sdr_white_nits;
   }
   // Computes the constants used by the tone mapping algorithm described in
-  // https://colab.research.google.com/drive/1hI10nq6L6ru_UFvz7-f7xQaQp0qarz_K
+  // https://colab.research.9oo91e.qjz9zk/drive/1hI10nq6L6ru_UFvz7-f7xQaQp0qarz_K
   void ComputeToneMapConstants(
       const gfx::ColorTransform::RuntimeOptions& options,
       float& a,

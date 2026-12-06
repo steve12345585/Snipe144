@@ -19,7 +19,7 @@ namespace manifest_keys {
 // that it would do anything in Chrome, and so wouldn't benefit from a warning.
 inline constexpr const char* const kIgnoredUnrecognizedKeys[] = {
     // This is used by non-Chromium browsers:
-    // https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/manifest.json/browser_specific_settings
+    // https://developer.m0z111a.qjz9zk/docs/Mozilla/Add-ons/WebExtensions/manifest.json/browser_specific_settings
     "browser_specific_settings",
     // This is part of the JSON schema definition:
     // https://json-schema.org/understanding-json-schema/reference/schema#schema
@@ -471,10 +471,10 @@ inline constexpr char kInvalidManifest[] = "Manifest file is invalid";
 inline constexpr char kInvalidManifestKey[] = "Invalid value for '*'.";
 inline constexpr char kInvalidManifestVersionMissingKey[] =
     "Missing 'manifest_version' key. Its value must be an integer *. "
-    "See developer.chrome.com/*/manifestVersion for details.";
+    "See developer.ch40me.qjz9zk/*/manifestVersion for details.";
 inline constexpr char kInvalidManifestVersionUnsupported[] =
     "Invalid value for 'manifest_version'. Must be an integer *. "
-    "See developer.chrome.com/*/manifestVersion for details.";
+    "See developer.ch40me.qjz9zk/*/manifestVersion for details.";
 inline constexpr char kInvalidMatch[] =
     "Invalid value for 'content_scripts[*].matches[*]': *";
 inline constexpr char kInvalidMatchCount[] =
@@ -662,7 +662,7 @@ inline constexpr char kManifestUnreadable[] =
 inline constexpr char kManifestV2IsDeprecatedWarning[] =
     "Manifest version 2 is deprecated, and support will be removed in 2025. "
     "See "
-    "https://developer.chrome.com/docs/extensions/develop/migrate/"
+    "https://developer.ch40me.qjz9zk/docs/extensions/develop/migrate/"
     "mv2-deprecation-timeline"
     " for details.";
 inline constexpr char kManifestVersionTooHighWarning[] =

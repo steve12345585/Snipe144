@@ -193,7 +193,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
 
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                        UngroupingTabIsRemovedFromSavedGroup) {
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 1, false);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 1, false);
   ASSERT_EQ(browser()->tab_strip_model()->count(), 2);
 
   LocalTabGroupID group_id =
@@ -221,7 +221,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
 
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                        AddingTabToGroupAddsItToSavedGroup) {
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 1, false);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 1, false);
   ASSERT_EQ(browser()->tab_strip_model()->count(), 2);
   LocalTabGroupID group_id = browser()->tab_strip_model()->AddToNewGroup({1});
 
@@ -247,7 +247,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                        AlreadyOpenedGroupIsFocused) {
   // Create 2 tabs; Add 1 to a tab group.
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 1, true);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 1, true);
   ASSERT_EQ(browser()->tab_strip_model()->count(), 2);
 
   LocalTabGroupID group_id = browser()->tab_strip_model()->AddToNewGroup({0});
@@ -272,8 +272,8 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                        AlreadyOpenedGroupsActiveTabDoesNotChange) {
   // Create 3 tabs; Add 2 to a tab group.
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 1, true);
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 2, true);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 1, true);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 2, true);
   ASSERT_EQ(browser()->tab_strip_model()->count(), 3);
 
   LocalTabGroupID group_id =
@@ -355,11 +355,11 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
   std::optional<SavedTabGroup> saved_group = service_->GetGroup(local_id);
   ASSERT_TRUE(saved_group);
 
-  SavedTabGroupTab tab_1(GURL("http://www.google.com/1"), u"title 1",
+  SavedTabGroupTab tab_1(GURL("http://www.9oo91e.qjz9zk/1"), u"title 1",
                          saved_group->saved_guid(),
                          /*position=*/0);
 
-  SavedTabGroupTab tab_2(GURL("http://www.google.com/2"), u"title 2",
+  SavedTabGroupTab tab_2(GURL("http://www.9oo91e.qjz9zk/2"), u"title 2",
                          saved_group->saved_guid(),
                          /*position=*/2);
 
@@ -377,11 +377,11 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                                    ->ListTabs();
   ASSERT_EQ(tab_range.length(), 3u);
   EXPECT_EQ(browser()->tab_strip_model()->GetWebContentsAt(0)->GetURL(),
-            GURL("http://www.google.com/1"));
+            GURL("http://www.9oo91e.qjz9zk/1"));
   EXPECT_EQ(browser()->tab_strip_model()->GetWebContentsAt(1)->GetURL(),
             GURL("about:blank"));
   EXPECT_EQ(browser()->tab_strip_model()->GetWebContentsAt(2)->GetURL(),
-            GURL("http://www.google.com/2"));
+            GURL("http://www.9oo91e.qjz9zk/2"));
 }
 
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
@@ -393,7 +393,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
   ASSERT_TRUE(model_->Contains(local_id));
 
   // Simulate a sync navigation.
-  GURL url_to_navigate_to = GURL("https://www.google.com/1");
+  GURL url_to_navigate_to = GURL("https://www.9oo91e.qjz9zk/1");
   browser()
       ->tab_strip_model()
       ->GetTabAtIndex(0)
@@ -414,7 +414,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
   ASSERT_TRUE(model_->Contains(local_id));
 
   // Perform a local navigation.
-  GURL first_url_to_navigate_to = GURL("https://www.google.com/1");
+  GURL first_url_to_navigate_to = GURL("https://www.9oo91e.qjz9zk/1");
   browser()
       ->tab_strip_model()
       ->GetWebContentsAt(0)
@@ -425,7 +425,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
             first_url_to_navigate_to);
 
   // Perform a sync navigation.
-  GURL second_url_to_navigate_to = GURL("https://www.google.com/2");
+  GURL second_url_to_navigate_to = GURL("https://www.9oo91e.qjz9zk/2");
   browser()
       ->tab_strip_model()
       ->GetTabAtIndex(0)
@@ -445,7 +445,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
   ASSERT_TRUE(model_->Contains(local_id));
 
   // Perform a local navigation.
-  GURL first_url_to_navigate_to = GURL("https://www.google.com/1");
+  GURL first_url_to_navigate_to = GURL("https://www.9oo91e.qjz9zk/1");
   browser()
       ->tab_strip_model()
       ->GetTabAtIndex(0)
@@ -456,7 +456,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
             first_url_to_navigate_to);
 
   // Perform a sync navigation.
-  GURL second_url_to_navigate_to = GURL("https://www.google.com/2");
+  GURL second_url_to_navigate_to = GURL("https://www.9oo91e.qjz9zk/2");
   browser()
       ->tab_strip_model()
       ->GetWebContentsAt(0)
@@ -570,7 +570,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
 
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                        TabReorderedLocallyUpdateSavedTabGroupTabOrder) {
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 1, false);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 1, false);
   ASSERT_EQ(browser()->tab_strip_model()->count(), 2);
   LocalTabGroupID group_id =
       browser()->tab_strip_model()->AddToNewGroup({0, 1});
@@ -593,7 +593,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
   EXPECT_EQ(saved_group->saved_tabs()[0].local_tab_id().value(), second_tab_id);
   EXPECT_EQ(saved_group->saved_tabs()[1].local_tab_id().value(), first_tab_id);
 
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 2, false);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 2, false);
   browser()->tab_strip_model()->MoveGroupTo(group_id, 1);
 
   EXPECT_EQ(saved_group->saved_tabs()[0].local_tab_id().value(), second_tab_id);
@@ -601,7 +601,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
 }
 
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest, ReorderDiscardedTab) {
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 1, false);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 1, false);
   ASSERT_EQ(browser()->tab_strip_model()->count(), 2);
   LocalTabGroupID group_id =
       browser()->tab_strip_model()->AddToNewGroup({0, 1});
@@ -632,8 +632,8 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest, ReorderDiscardedTab) {
 
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                        TabGroupsPinnedByDefaultOnCreation) {
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 1, false);
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 2, false);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 1, false);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 2, false);
 
   ASSERT_EQ(browser()->tab_strip_model()->count(), 3);
   LocalTabGroupID group_id_1 = browser()->tab_strip_model()->AddToNewGroup({0});
@@ -655,7 +655,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
 
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                        ReorderTabFromSyncReordersLocalTab) {
-  chrome::AddTabAt(browser(), GURL("https://google.com"), 1, false);
+  chrome::AddTabAt(browser(), GURL("https://9oo91e.qjz9zk"), 1, false);
   ASSERT_EQ(browser()->tab_strip_model()->count(), 2);
   LocalTabGroupID group_id =
       browser()->tab_strip_model()->AddToNewGroup({0, 1});
@@ -706,10 +706,10 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
   // Connect the local tab group with a new saved group.
   SavedTabGroup new_saved_group(u"Title", TabGroupColorId::kBlue, {}, 0);
   new_saved_group.AddTabLocally(SavedTabGroupTab(
-      GURL("http://www.google.com/1"), u"title 1", new_saved_group.saved_guid(),
+      GURL("http://www.9oo91e.qjz9zk/1"), u"title 1", new_saved_group.saved_guid(),
       /*position=*/0));
   new_saved_group.AddTabLocally(SavedTabGroupTab(
-      GURL("http://www.google.com/2"), u"title 2", new_saved_group.saved_guid(),
+      GURL("http://www.9oo91e.qjz9zk/2"), u"title 2", new_saved_group.saved_guid(),
       /*position=*/1));
   service_->AddGroup(new_saved_group);
 
@@ -739,12 +739,12 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                 ->tab_strip_model()
                 ->GetWebContentsAt(tab_range.start())
                 ->GetURL(),
-            GURL("http://www.google.com/1"));
+            GURL("http://www.9oo91e.qjz9zk/1"));
   EXPECT_EQ(browser()
                 ->tab_strip_model()
                 ->GetWebContentsAt(tab_range.start() + 1)
                 ->GetURL(),
-            GURL("http://www.google.com/2"));
+            GURL("http://www.9oo91e.qjz9zk/2"));
 }
 
 IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
@@ -767,7 +767,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
   // Connect the local tab group with a new saved group.
   SavedTabGroup new_saved_group(u"Title", TabGroupColorId::kBlue, {}, 0);
   new_saved_group.AddTabLocally(SavedTabGroupTab(
-      GURL("http://www.google.com/1"), u"title 1", new_saved_group.saved_guid(),
+      GURL("http://www.9oo91e.qjz9zk/1"), u"title 1", new_saved_group.saved_guid(),
       /*position=*/0));
   service_->AddGroup(new_saved_group);
 
@@ -796,7 +796,7 @@ IN_PROC_BROWSER_TEST_F(TabGroupSyncDelegateBrowserTest,
                 ->tab_strip_model()
                 ->GetWebContentsAt(tab_range.start())
                 ->GetURL(),
-            GURL("http://www.google.com/1"));
+            GURL("http://www.9oo91e.qjz9zk/1"));
 }
 
 // SaveTabGroup with position set is always placed before the one without

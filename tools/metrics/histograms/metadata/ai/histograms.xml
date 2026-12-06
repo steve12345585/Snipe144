@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of AI histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -63,8 +63,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.LanguageModel.APIUsage.Messages.Role"
     enum="LanguageModelInputRole" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded for each message provided to a LanguageModel `prompt` or
@@ -75,8 +75,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.LanguageModel.APIUsage.Messages.Text.Length"
     units="characters" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded for each message content provided to a LanguageModel
@@ -87,8 +87,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.LanguageModel.APIUsage.Messages.Type"
     enum="LanguageModelInputType" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded for each message content provided to a LanguageModel
@@ -100,8 +100,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="AI.LanguageModel.APIUsage.{LanguageModelFunctionName}.TemperatureX1000"
     units="tempX1000" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the LanguageModel `create` or `availability`
@@ -115,8 +115,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.LanguageModel.APIUsage.{LanguageModelFunctionName}.TopK"
     units="tokens" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the LanguageModel `create` or `availability`
@@ -129,8 +129,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="AI.LanguageModel.APIUsage.{LanguageModelFunctionName}.{LanguageModelExpectedInputOrOutput}.Language"
     enum="LocaleCodeBCP47" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the LanguageModel `create` or `availability`
@@ -146,8 +146,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="AI.LanguageModel.APIUsage.{LanguageModelFunctionName}.{LanguageModelExpectedInputOrOutput}.Type"
     enum="LanguageModelInputType" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the LanguageModel `create` or `availability`
@@ -161,7 +161,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.ContextTime" units="ms"
     expires_after="2026-05-19">
-  <owner>cduvall@chromium.org</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Measures the time it takes to process prompt input. This is recorded each
@@ -172,7 +172,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.ContextTokens" units="tokens"
     expires_after="2026-05-19">
-  <owner>cduvall@chromium.org</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Measures the size of the prompt in tokens. This is recorded each time a
@@ -183,7 +183,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.Crashed" enum="BooleanYesNo"
     expires_after="2026-05-19">
-  <owner>cduvall@chromium.org</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Records whether the model crashed while a session was active. Recorded each
@@ -194,7 +194,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.FirstResponseTime" units="ms"
     expires_after="2026-05-19">
-  <owner>cduvall@chromium.org</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Measures the time it takes until the first tokens of the response are
@@ -205,8 +205,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.PromptRequestSize" units="bytes"
     expires_after="2026-05-03">
-  <owner>leimy@chromium.org</owner>
-  <owner>fergal@chromium.org</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>fergal@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Measures the size of the prompt request in bytes. This is recorded each time
@@ -217,8 +217,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.PromptResponseCallbackCount"
     units="times" expires_after="2026-04-27">
-  <owner>leimy@chromium.org</owner>
-  <owner>fergal@chromium.org</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>fergal@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Measures the number of times that the callback is triggered in one prompt
@@ -229,8 +229,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.PromptResponseSize" units="bytes"
     expires_after="2026-05-03">
-  <owner>leimy@chromium.org</owner>
-  <owner>fergal@chromium.org</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>fergal@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Measures the size of the prompt response in bytes. This is recorded each
@@ -241,8 +241,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.PromptResponseStatus"
     enum="AIModelStreamingResponseStatus" expires_after="2026-05-03">
-  <owner>leimy@chromium.org</owner>
-  <owner>fergal@chromium.org</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>fergal@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Records the final response status for each prompt request. This is recorded
@@ -253,7 +253,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.ResponseCompleteTime" units="ms"
     expires_after="2026-05-19">
-  <owner>cduvall@chromium.org</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Measures the time it takes until the full response is complete. This is
@@ -264,7 +264,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Session.{SessionType}.ResponseTokens" units="tokens"
     expires_after="2026-05-19">
-  <owner>cduvall@chromium.org</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Measures the number of tokens in the completed response. This is recorded
@@ -276,8 +276,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="AI.Summarizer.APIUsage.{WritingAssistanceFunctionName}.CoreOptionType"
     enum="WritingAssistanceMetricsOptionType" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the WritingAssistance function is invoked.
@@ -289,8 +289,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Translation.LoadTranslateKitErrorCode"
     enum="WinGetLastError" expires_after="2026-04-27">
-  <owner>mych@google.com</owner>
-  <owner>fergal@google.com</owner>
+  <owner>mych@9oo91e.qjz9zk</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Records the error code of a failed attempt to load the TranslateKit binary
@@ -302,8 +302,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.Translation.LoadTranslateKitResult"
     enum="LoadTranslateKitResult" expires_after="2026-05-03">
-  <owner>mych@google.com</owner>
-  <owner>fergal@google.com</owner>
+  <owner>mych@9oo91e.qjz9zk</owner>
+  <owner>fergal@9oo91e.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Records the result of an attempt to load the TranslateKit binary for
@@ -315,8 +315,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="AI.{SessionType}.AvailabilityV2" enum="Availability"
     expires_after="2026-05-03">
-  <owner>leimy@chromium.org</owner>
-  <owner>fergal@chromium.org</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>fergal@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     Records the availability of model execution as returned in methods like
@@ -328,8 +328,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="AI.{WritingAssistanceType}.APIUsage.{WritingAssistanceFunctionName}.CoreOptionFormat"
     enum="WritingAssistanceMetricsOptionFormat" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the WritingAssistance function is invoked.
@@ -343,8 +343,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="AI.{WritingAssistanceType}.APIUsage.{WritingAssistanceFunctionName}.CoreOptionLength"
     enum="WritingAssistanceMetricsOptionLength" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the WritingAssistance function is invoked.
@@ -358,8 +358,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="AI.{WritingAssistanceType}.APIUsage.{WritingAssistanceFunctionName}.CoreOptionTone"
     enum="WritingAssistanceMetricsOptionTone" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the WritingAssistance function is invoked.
@@ -373,8 +373,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="AI.{WritingAssistanceType}.APIUsage.{WritingAssistanceFunctionName}.{LanguageMetric}"
     enum="LocaleCodeBCP47" expires_after="2026-04-27">
-  <owner>btriebw@chromium.org</owner>
-  <owner>ayui@chromium.org</owner>
+  <owner>btriebw@ch40m1um.qjz9zk</owner>
+  <owner>ayui@ch40m1um.qjz9zk</owner>
   <owner>src/chrome/browser/ai/OWNERS</owner>
   <summary>
     This is recorded each time when the WritingAssistance function is invoked.

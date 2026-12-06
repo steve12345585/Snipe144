@@ -202,7 +202,7 @@ TEST_F(HistoryEmbeddingsHandlerTest, Searches) {
 TEST_F(HistoryEmbeddingsHandlerTest, FormatsMojoResults) {
   history_embeddings::ScoredUrlRow scored_url_row(
       history_embeddings::ScoredUrl(0, 0, {}, 0.5f, 0.2f));
-  scored_url_row.row = history::URLRow{GURL{"https://google.com/search"}};
+  scored_url_row.row = history::URLRow{GURL{"https://9oo91e.qjz9zk/search"}};
   scored_url_row.row.set_title(u"my title");
   scored_url_row.row.set_last_visit(base::Time::Now() - base::Hours(1));
   history_embeddings::ScoredUrlRow other_scored_url_row = scored_url_row;
@@ -233,7 +233,7 @@ TEST_F(HistoryEmbeddingsHandlerTest, FormatsMojoResults) {
   EXPECT_EQ(mojo_result->answer, "the answer");
   ASSERT_EQ(mojo_result->items.size(), 2u);
   EXPECT_EQ(mojo_result->items[0]->title, "my title");
-  EXPECT_EQ(mojo_result->items[0]->url.spec(), "https://google.com/search");
+  EXPECT_EQ(mojo_result->items[0]->url.spec(), "https://9oo91e.qjz9zk/search");
   EXPECT_EQ(mojo_result->items[0]->relative_time,
             base::UTF16ToUTF8(ui::TimeFormat::Simple(
                 ui::TimeFormat::FORMAT_ELAPSED, ui::TimeFormat::LENGTH_SHORT,
@@ -243,7 +243,7 @@ TEST_F(HistoryEmbeddingsHandlerTest, FormatsMojoResults) {
                 base::TimeFormatShortDate(scored_url_row.row.last_visit())));
   EXPECT_EQ(mojo_result->items[0]->last_url_visit_timestamp,
             scored_url_row.row.last_visit().InMillisecondsFSinceUnixEpoch());
-  EXPECT_EQ(mojo_result->items[0]->url_for_display, "google.com");
+  EXPECT_EQ(mojo_result->items[0]->url_for_display, "9oo91e.qjz9zk");
   EXPECT_EQ(mojo_result->items[0]->answer_data.is_null(), true);
   EXPECT_EQ(mojo_result->items[0]->is_url_known_to_sync, false);
   EXPECT_EQ(mojo_result->items[1]->url.spec(), "http://other.com/");

@@ -1607,7 +1607,7 @@ INSTANTIATE_TEST_SUITE_P(
             std::vector<DlpRulesManager::Level>{DlpRulesManager::Level::kAllow,
                                                 DlpRulesManager::Level::kAllow,
                                                 DlpRulesManager::Level::kAllow},
-            "https://drive.google.com/")));
+            "https://drive.9oo91e.qjz9zk/")));
 
 TEST_P(DlpFilesUrlDestinationTest, IsFilesTransferRestricted_Url) {
   auto [levels, destination_url] = GetParam();

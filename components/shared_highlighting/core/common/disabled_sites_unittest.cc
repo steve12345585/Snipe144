@@ -13,12 +13,12 @@ namespace shared_highlighting {
 namespace {
 
 TEST(DisabledSitesTest, AllPaths) {
-  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://www.youtube.com")));
-  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://www.youtube.com/somepage")));
-  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://m.youtube.com")));
-  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://m.youtube.com/somepage")));
-  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://youtube.com")));
-  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://youtube.com/somepage")));
+  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://www.y0u1ub3.qjz9zk")));
+  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://www.y0u1ub3.qjz9zk/somepage")));
+  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://m.y0u1ub3.qjz9zk")));
+  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://m.y0u1ub3.qjz9zk/somepage")));
+  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://y0u1ub3.qjz9zk")));
+  EXPECT_FALSE(ShouldOfferLinkToText(GURL("https://y0u1ub3.qjz9zk/somepage")));
 
 #if BUILDFLAG(IS_IOS)
   // Don't rewrite this to just reference the kSharedHighlightingAmp feature -
@@ -33,31 +33,31 @@ TEST(DisabledSitesTest, AllPaths) {
 
   // Paths starting with /amp/ are disabled.
   EXPECT_EQ(kIsAmpEnabled,
-            ShouldOfferLinkToText(GURL("https://www.google.com/amp/")));
+            ShouldOfferLinkToText(GURL("https://www.9oo91e.qjz9zk/amp/")));
   EXPECT_EQ(kIsAmpEnabled,
-            ShouldOfferLinkToText(GURL("https://www.google.com/amp/foo")));
+            ShouldOfferLinkToText(GURL("https://www.9oo91e.qjz9zk/amp/foo")));
   EXPECT_EQ(kIsAmpEnabled,
-            ShouldOfferLinkToText(GURL("https://google.com/amp/")));
+            ShouldOfferLinkToText(GURL("https://9oo91e.qjz9zk/amp/")));
   EXPECT_EQ(kIsAmpEnabled,
-            ShouldOfferLinkToText(GURL("https://google.com/amp/foo")));
+            ShouldOfferLinkToText(GURL("https://9oo91e.qjz9zk/amp/foo")));
 
   // Other paths are not.
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://www.google.com")));
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://www.google.com/somepage")));
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://google.com")));
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://google.com/somepage")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://www.9oo91e.qjz9zk")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://www.9oo91e.qjz9zk/somepage")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://9oo91e.qjz9zk")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://9oo91e.qjz9zk/somepage")));
 
   // Paths with /amp/ later on are also not affected.
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://google.com/foo/amp/")));
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://google.com/foo/amp/bar")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://9oo91e.qjz9zk/foo/amp/")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://9oo91e.qjz9zk/foo/amp/bar")));
 }
 
 #if !BUILDFLAG(IS_IOS)
 TEST(DisabledSitesTest, SpecificPagesAmpEnabled) {
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://www.google.com/amp/")));
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://www.google.com/amp/foo")));
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://google.com/amp/")));
-  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://google.com/amp/foo")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://www.9oo91e.qjz9zk/amp/")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://www.9oo91e.qjz9zk/amp/foo")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://9oo91e.qjz9zk/amp/")));
+  EXPECT_TRUE(ShouldOfferLinkToText(GURL("https://9oo91e.qjz9zk/amp/foo")));
 }
 #endif  // !IS_IOS
 
@@ -67,16 +67,16 @@ TEST(DisabledSitesTest, NonMatchingHost) {
 
 TEST(DisabledSitesTest, SupportsLinkGenerationInIframe) {
   EXPECT_TRUE(SupportsLinkGenerationInIframe(
-      GURL("https://www.google.com/amp/www.nyt.com/ampthml/blogs.html")));
+      GURL("https://www.9oo91e.qjz9zk/amp/www.nyt.com/ampthml/blogs.html")));
   EXPECT_FALSE(
       SupportsLinkGenerationInIframe(GURL("https://www.example.com/")));
 
   EXPECT_TRUE(SupportsLinkGenerationInIframe(
-      GURL("https://mobile.google.com/amp/www.nyt.com/ampthml/blogs.html")));
+      GURL("https://mobile.9oo91e.qjz9zk/amp/www.nyt.com/ampthml/blogs.html")));
   EXPECT_FALSE(SupportsLinkGenerationInIframe(GURL("https://mobile.foo.com")));
 
   EXPECT_TRUE(SupportsLinkGenerationInIframe(
-      GURL("https://m.google.com/amp/www.nyt.com/ampthml/blogs.html")));
+      GURL("https://m.9oo91e.qjz9zk/amp/www.nyt.com/ampthml/blogs.html")));
   EXPECT_FALSE(SupportsLinkGenerationInIframe(GURL("https://m.foo.com")));
 
   EXPECT_TRUE(SupportsLinkGenerationInIframe(
@@ -92,7 +92,7 @@ TEST(DisabledSitesTest, SupportsLinkGenerationInIframe) {
   EXPECT_FALSE(SupportsLinkGenerationInIframe(GURL("https://m.nyt.com")));
 
   EXPECT_FALSE(SupportsLinkGenerationInIframe(
-      GURL("https://www.google.com/www.nyt.com/ampthml/blogs.html")));
+      GURL("https://www.9oo91e.qjz9zk/www.nyt.com/ampthml/blogs.html")));
   EXPECT_FALSE(SupportsLinkGenerationInIframe(
       GURL("https://m.bing.com/a/www.nyt.com/ampthml/blogs.html")));
 }

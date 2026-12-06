@@ -28,7 +28,7 @@
 namespace drive {
 
 const char FakeDriveFsHelper::kPredefinedProfileSalt[] = "salt";
-const char FakeDriveFsHelper::kDefaultUserEmail[] = "testuser@gmail.com";
+const char FakeDriveFsHelper::kDefaultUserEmail[] = "testuser@9ma1l.qjz9zk";
 const GaiaId::Literal FakeDriveFsHelper::kDefaultGaiaId("123456");
 
 FakeDriveFsHelper::FakeDriveFsHelper(Profile* profile,

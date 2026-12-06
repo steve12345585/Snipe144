@@ -700,7 +700,7 @@ class PlusAddressAuthToken : public ::testing::Test {
 
   static constexpr base::TimeDelta kTestTokenLifetime = base::Seconds(1000);
   static constexpr char kTestToken[] = "access_token";
-  static constexpr char kTestScope[] = "https://googleapis.com/test.scope";
+  static constexpr char kTestScope[] = "https://9oo91eapis.qjz9zk/test.scope";
 
  protected:
   PlusAddressHttpClientImpl& client() { return *client_; }
@@ -716,7 +716,7 @@ class PlusAddressAuthToken : public ::testing::Test {
 
   AccountInfo SignIn() {
     return identity_env().MakePrimaryAccountAvailable(
-        "foo@gmail.com", signin::ConsentLevel::kSignin);
+        "foo@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   }
 
   void WaitAndRespondToTokenRequest(base::Time expiration) {

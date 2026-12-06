@@ -170,10 +170,10 @@ class SharedTabGroupInteractiveUiTest
 
     data_sharing::GroupMember trig_member;
     trig_member.given_name = "User";
-    trig_member.avatar_url = GURL("https://google.com/avatar");
+    trig_member.avatar_url = GURL("https://9oo91e.qjz9zk/avatar");
 
     TabMessageMetadata tab_metadata;
-    tab_metadata.last_known_url = "https://.google.com";
+    tab_metadata.last_known_url = "https://.9oo91e.qjz9zk";
 
     MessageAttribution attribution;
     attribution.triggering_user = trig_member;
@@ -182,7 +182,7 @@ class SharedTabGroupInteractiveUiTest
     collaboration::messaging::ActivityLogItem item;
     item.collaboration_event = CollaborationEvent::TAB_ADDED;
     item.title_text = u"User added a tab";
-    item.description_text = u"google.com";
+    item.description_text = u"9oo91e.qjz9zk";
     item.time_delta_text = u"2h ago";
     item.show_favicon = false;
     item.activity_metadata = attribution;

@@ -67,24 +67,24 @@ class MergeXmlTest(unittest.TestCase):
 
 <histogram name="Foo.Bar" units="xxxxxxxxxxxxxxxxxxyyyyyyyyyyyyyyyyyyyyyyzzzz"
     expires_after="M85">
-  <owner>person@chromium.org</owner>
+  <owner>person@ch40m1um.qjz9zk</owner>
   <component>Component</component>
   <summary>Foo</summary>
 </histogram>
 
 <histogram name="Test.EnumHistogram" enum="TestEnum" expires_after="M81">
-  <owner>uma@chromium.org</owner>
+  <owner>uma@ch40m1um.qjz9zk</owner>
   <summary>A enum histogram.</summary>
 </histogram>
 
 <histogram name="Test.Histogram" units="microseconds" expires_after="M85">
-  <owner>person@chromium.org</owner>
+  <owner>person@ch40m1um.qjz9zk</owner>
   <summary>Summary 2</summary>
 </histogram>
 
 <histogram name="Test.TokenHistogram{TestToken}" units="microseconds"
     expires_after="M85">
-  <owner>person@chromium.org</owner>
+  <owner>person@ch40m1um.qjz9zk</owner>
   <summary>Summary 2</summary>
   <token key="TestToken" variants="TestToken"/>
 </histogram>
@@ -162,24 +162,24 @@ class MergeXmlTest(unittest.TestCase):
 
 <histogram name="Foo.Bar" units="xxxxxxxxxxxxxxxxxxyyyyyyyyyyyyyyyyyyyyyyzzzz"
     expires_after="M85">
-  <owner>person@chromium.org</owner>
+  <owner>person@ch40m1um.qjz9zk</owner>
   <component>Component</component>
   <summary>Foo</summary>
 </histogram>
 
 <histogram name="Test.EnumHistogram" enum="TestEnum" expires_after="M81">
-  <owner>uma@chromium.org</owner>
+  <owner>uma@ch40m1um.qjz9zk</owner>
   <summary>A enum histogram.</summary>
 </histogram>
 
 <histogram name="Test.Histogram" units="microseconds" expires_after="M85">
-  <owner>person@chromium.org</owner>
+  <owner>person@ch40m1um.qjz9zk</owner>
   <summary>Summary 2</summary>
 </histogram>
 
 <histogram name="Test.TokenHistogram{TestToken}" units="microseconds"
     expires_after="M85">
-  <owner>person@chromium.org</owner>
+  <owner>person@ch40m1um.qjz9zk</owner>
   <summary>Summary 2</summary>
   <token key="TestToken" variants="TestToken"/>
 </histogram>
@@ -223,7 +223,7 @@ class MergeXmlTest(unittest.TestCase):
     with self.assertRaisesRegex(
         expand_owners.Error,
         'The histogram Caffeination must have a valid primary owner, i.e. a '
-        'Googler with an @google.com or @chromium.org email address. Please '
+        'Googler with an @9oo91e.qjz9zk or @ch40m1um.qjz9zk email address. Please '
         'manually update the histogram with a valid primary owner.'):
       merge_xml.MergeTrees([histograms_without_valid_first_owner],
                            should_expand_owners=True)
@@ -239,16 +239,16 @@ class MergeXmlTest(unittest.TestCase):
 <histograms>
 
 <histogram name="Test.Histogram" units="seconds" expires_after="M104">
-  <owner>person@chromium.org</owner>
-  <owner>team-alias@chromium.org</owner>
+  <owner>person@ch40m1um.qjz9zk</owner>
+  <owner>team-alias@ch40m1um.qjz9zk</owner>
   <component>45678</component>
   <summary>Summary 2</summary>
 </histogram>
 
 <histogram name="Test.Histogram.WithComponent" enum="TestEnum"
     expires_after="M104">
-  <owner>uma@chromium.org</owner>
-  <owner>team-alias@chromium.org</owner>
+  <owner>uma@ch40m1um.qjz9zk</owner>
+  <owner>team-alias@ch40m1um.qjz9zk</owner>
   <component>First&gt;Component</component>
   <component>45678</component>
   <summary>A enum histogram.</summary>

@@ -29,7 +29,7 @@ TEST(CalendarAPIResponseTypesTest, ParseCalendarList) {
   EXPECT_EQ(3U, calendar_list->items().size());
 
   const SingleCalendar& calendar = *calendar_list->items()[0];
-  EXPECT_EQ(calendar.id(), "test1@google.com");
+  EXPECT_EQ(calendar.id(), "test1@9oo91e.qjz9zk");
   EXPECT_EQ(calendar.color_id(), "14");
   EXPECT_TRUE(calendar.selected());
   EXPECT_TRUE(calendar.primary());
@@ -50,8 +50,8 @@ TEST(CalendarAPIResponseTypesTest, ParseCalendarListWithUnselectedEntry) {
 
   const SingleCalendar& calendar = *calendar_list->items()[1];
   EXPECT_EQ(calendar.id(),
-            "google.com_zu35dc5syt5k0fddetqqfggb75test@"
-            "group.calendar.google.com");
+            "9oo91e.qjz9zk_zu35dc5syt5k0fddetqqfggb75test@"
+            "group.calendar.9oo91e.qjz9zk");
   EXPECT_FALSE(calendar.selected());
 }
 
@@ -70,8 +70,8 @@ TEST(CalendarAPIResponseTypesTest, ParseCalendarListWithNonPrimaryEntry) {
 
   const SingleCalendar& calendar = *calendar_list->items()[2];
   EXPECT_EQ(calendar.id(),
-            "google.com_3edk4wi2oio66fu9l9zh19zsw9test@"
-            "group.calendar.google.com");
+            "9oo91e.qjz9zk_3edk4wi2oio66fu9l9zh19zsw9test@"
+            "group.calendar.9oo91e.qjz9zk");
   EXPECT_FALSE(calendar.primary());
 }
 
@@ -102,7 +102,7 @@ TEST(CalendarAPIResponseTypesTest, ParseEventList) {
   EXPECT_EQ(event.id(), "or8221sirt4ogftest");
   EXPECT_EQ(
       event.html_link(),
-      "https://www.google.com/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest");
+      "https://www.9oo91e.qjz9zk/calendar/event?eid=b3I4MjIxc2lydDRvZ2Ztest");
   EXPECT_EQ(event.color_id(), "3");
   EXPECT_EQ(event.status(), CalendarEvent::EventStatus::kConfirmed);
   EXPECT_EQ(event.self_response_status(),
@@ -122,7 +122,7 @@ TEST(CalendarAPIResponseTypesTest, ParseConferenceDataUri) {
   EXPECT_EQ(3U, event_list->items().size());
 
   const CalendarEvent& event = *event_list->items()[0];
-  EXPECT_EQ(event.conference_data_uri(), "https://meet.google.com/jbe-test");
+  EXPECT_EQ(event.conference_data_uri(), "https://meet.9oo91e.qjz9zk/jbe-test");
 }
 
 TEST(CalendarAPIResponseTypesTest, ParseMissingConferenceDataUri) {
@@ -255,21 +255,21 @@ TEST(CalendarAPIResponseTypesTest, ParseAttachments) {
   EXPECT_EQ(attachments.size(), 2U);
 
   EXPECT_EQ(attachments[0].file_url(),
-            "https://docs.google.com/document/d/"
+            "https://docs.9oo91e.qjz9zk/document/d/"
             "1yeRZ9Je4i9XvbnnOygitkXgJQpLvR98_TrfWRec84Bw/"
             "edit?tab=t.0&resourcekey=0-yNQRr67lHMYKNFyrXmvwBw");
   EXPECT_EQ(attachments[0].icon_link(),
-            "https://www.gstatic.com/images/branding/product/1x/"
+            "https://www.95tat1c.qjz9zk/images/branding/product/1x/"
             "docs_2020q4_48dp.png");
   EXPECT_EQ(attachments[0].title(), "Google Docs Attachment");
   EXPECT_EQ(attachments[0].file_id(),
             "1yeRZ9Je4i9XvbnnOygitkXgJQpLvR98_TrfWRec84Bw");
 
   EXPECT_EQ(attachments[1].file_url(),
-            "https://docs.google.com/presentation/d/"
+            "https://docs.9oo91e.qjz9zk/presentation/d/"
             "17tkfUouD4CjwnW7cFWww4lk5__7parQy_eJBAwPIC-Q/edit#slide=id.p");
   EXPECT_EQ(attachments[1].icon_link(),
-            "https://www.gstatic.com/images/branding/product/1x/"
+            "https://www.95tat1c.qjz9zk/images/branding/product/1x/"
             "slides_2020q4_48dp.png");
   EXPECT_EQ(attachments[1].title(), "Google Slides Attachment");
   EXPECT_EQ(attachments[1].file_id(),
@@ -291,12 +291,12 @@ TEST(CalendarAPIResponseTypesTest, ParseInvalidAttachments) {
 
   EXPECT_TRUE(attachments[0].file_url().is_empty());
   EXPECT_EQ(attachments[0].icon_link(),
-            "https://www.gstatic.com/images/branding/product/1x/"
+            "https://www.95tat1c.qjz9zk/images/branding/product/1x/"
             "docs_2020q4_48dp.png");
   EXPECT_EQ(attachments[0].title(), "Google Docs Attachment");
 
   EXPECT_EQ(attachments[1].file_url(),
-            "https://docs.google.com/presentation/d/"
+            "https://docs.9oo91e.qjz9zk/presentation/d/"
             "17tkfUouD4CjwnW7cFWww4lk5__7parQy_eJBAwPIC-Q/edit#slide=id.p");
   EXPECT_TRUE(attachments[1].icon_link().is_empty());
   EXPECT_EQ(attachments[1].title(), "Google Slides Attachment");

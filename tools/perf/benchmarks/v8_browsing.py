@@ -21,7 +21,7 @@ class _V8BrowsingBenchmark(v8_helper.V8PerfMixin, perf_benchmark.PerfBenchmark):
 
 
 @benchmark.Info(emails=[
-    'cbruni@chromium.org', 'vahl@chromium.org', 'almuthanna@chromium.org'
+    'cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk', 'almuthanna@ch40m1um.qjz9zk'
 ],
                 component='Blink>JavaScript',
                 documentation_url='https://bit.ly/system-health-v8-benchmarks')
@@ -39,7 +39,7 @@ class V8DesktopBrowsingBenchmark(_V8BrowsingBenchmark):
 
 
 @benchmark.Info(emails=[
-    'cbruni@chromium.org', 'leszeks@chromium.org'],
+    'cbruni@ch40m1um.qjz9zk', 'leszeks@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://bit.ly/system-health-v8-benchmarks')
 class V8MobileBrowsingBenchmark(
@@ -60,7 +60,7 @@ class V8MobileBrowsingBenchmark(
 
 
 @benchmark.Info(emails=[
-    'cbruni@chromium.org', 'almuthanna@chromium.org'],
+    'cbruni@ch40m1um.qjz9zk', 'almuthanna@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://bit.ly/system-health-v8-benchmarks')
 class V8FutureDesktopBrowsingBenchmark(_V8BrowsingBenchmark):
@@ -82,7 +82,7 @@ class V8FutureDesktopBrowsingBenchmark(_V8BrowsingBenchmark):
 
 
 @benchmark.Info(emails=[
-    'cbruni@chromium.org', 'leszeks@chromium.org'],
+    'cbruni@ch40m1um.qjz9zk', 'leszeks@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://bit.ly/system-health-v8-benchmarks')
 class V8FutureMobileBrowsingBenchmark(_V8BrowsingBenchmark):

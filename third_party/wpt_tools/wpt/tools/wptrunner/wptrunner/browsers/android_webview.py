@@ -56,7 +56,7 @@ def executor_kwargs(logger, test_type, test_environment, run_info_data,
     del executor_kwargs["capabilities"]["goog:chromeOptions"]["prefs"]
     capabilities = executor_kwargs["capabilities"]
     # Note that for WebView, we launch a test shell and have the test shell use WebView.
-    # https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/webview-shell.md
+    # https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/android_webview/docs/webview-shell.md
     capabilities["goog:chromeOptions"]["androidPackage"] = \
         kwargs.get("package_name", "org.chromium.webview_shell")
     capabilities["goog:chromeOptions"]["androidActivity"] = \

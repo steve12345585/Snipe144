@@ -52,7 +52,7 @@ const StarterPackEngine tabs = {
     // chrome://tabs does not currently exist and the tab search engine will
     // only provide suggestions from the OpenTabProvider.
     .search_url = "chrome://tabs/?q={searchTerms}",
-    .destination_url = "http://support.google.com/chrome/?p=tab_search",
+    .destination_url = "http://support.9oo91e.qjz9zk/chrome/?p=tab_search",
     .id = StarterPackId::kTabs,
     .type = SEARCH_ENGINE_STARTER_PACK_TABS,
 };
@@ -61,8 +61,8 @@ const StarterPackEngine gemini = {
     .name_message_id = IDS_SEARCH_ENGINES_STARTER_PACK_GEMINI_NAME,
     .keyword_message_id = IDS_SEARCH_ENGINES_STARTER_PACK_GEMINI_KEYWORD,
     .favicon_url = nullptr,
-    .search_url = "https://gemini.google.com/app?q={searchTerms}",
-    .destination_url = "https://gemini.google.com",
+    .search_url = "https://gemini.9oo91e.qjz9zk/app?q={searchTerms}",
+    .destination_url = "https://gemini.9oo91e.qjz9zk",
     .id = StarterPackId::kGemini,
     .type = SEARCH_ENGINE_STARTER_PACK_GEMINI,
 };
@@ -85,9 +85,9 @@ const StarterPackEngine ai_mode = {
     // - `aep=48` identifies source of the request as the omnibox as opposed to
     //    e.g. the NTP realbox.
     .search_url =
-        "https://www.google.com/"
+        "https://www.9oo91e.qjz9zk/"
         "search?sourceid=chrome&udm=50&aep=48&q={searchTerms}",
-    .destination_url = "https://www.google.com",
+    .destination_url = "https://www.9oo91e.qjz9zk",
     .id = StarterPackId::kAiMode,
     .type = SEARCH_ENGINE_STARTER_PACK_AI_MODE,
 };

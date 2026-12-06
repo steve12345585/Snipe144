@@ -24,7 +24,7 @@
 
 namespace signin {
 namespace {
-constexpr char kPrimaryAccountEmail[] = "primary@gmail.com ";
+constexpr char kPrimaryAccountEmail[] = "primary@9ma1l.qjz9zk ";
 
 gaia::ListedAccount GetListedAccountFromAccountInfo(
     const AccountInfo& account_info,
@@ -70,7 +70,7 @@ TEST_F(DiceAccountReconcilorDelegateTest, GetConsentLevelForPrimaryAccount) {
 
   // Sign in.
   identity_test_environment().MakePrimaryAccountAvailable(
-      "test@gmail.com", ConsentLevel::kSignin);
+      "test@9ma1l.qjz9zk", ConsentLevel::kSignin);
   // Simulate Dice User migrating.
   pref_service()->SetBoolean(prefs::kExplicitBrowserSignin, false);
   EXPECT_EQ(delegate().GetConsentLevelForPrimaryAccount(), ConsentLevel::kSync);
@@ -92,28 +92,28 @@ TEST_F(DiceAccountReconcilorDelegateTest,
 TEST_F(DiceAccountReconcilorDelegateTest,
        RevokeSecondaryTokensForReconcileIfNeededPreChromeSignIn) {
   AccountInfo valid_account =
-      identity_test_environment().MakeAccountAvailable("account@gmail.com");
+      identity_test_environment().MakeAccountAvailable("account@9ma1l.qjz9zk");
 
   // Accounts with invalid refresh token should be revoked.
   AccountInfo account_with_invalid_refresh_token =
       identity_test_environment().MakeAccountAvailable(
           AccountAvailabilityOptionsBuilder()
               .WithRefreshToken(GaiaConstants::kInvalidRefreshToken)
-              .Build("invalid_refresh_token@gmail.com"));
+              .Build("invalid_refresh_token@9ma1l.qjz9zk"));
 
   // Accounts not in the gaia cookie should be revoked.
   AccountInfo no_cookie_account =
-      identity_test_environment().MakeAccountAvailable("no_cookie@gmail.com");
+      identity_test_environment().MakeAccountAvailable("no_cookie@9ma1l.qjz9zk");
   AccountInfo cookie_no_refresh_token_account =
       identity_test_environment().MakeAccountAvailable(
           AccountAvailabilityOptionsBuilder().WithoutRefreshToken().Build(
-              "no_refresh_token_with_cookie@gmail.com"));
+              "no_refresh_token_with_cookie@9ma1l.qjz9zk"));
 
   // Setup account with refresh token and invalid cookie account.
   // The refresh token should be revoked
   AccountInfo invalid_cookie_account =
       identity_test_environment().MakeAccountAvailable(
-          "invalid_cookie@gmail.com");
+          "invalid_cookie@9ma1l.qjz9zk");
 
   // Verify the test setup.
   EXPECT_THAT(identity_manager()->GetAccountsWithRefreshTokens(),
@@ -136,7 +136,7 @@ TEST_F(DiceAccountReconcilorDelegateTest,
 
 TEST_F(DiceAccountReconcilorDelegateTest, RevokeSecondaryTokensForReconcile) {
   AccountInfo valid_account =
-      identity_test_environment().MakeAccountAvailable("account@gmail.com");
+      identity_test_environment().MakeAccountAvailable("account@9ma1l.qjz9zk");
 
   identity_test_environment().SetPrimaryAccount(valid_account.email,
                                                 ConsentLevel::kSignin);
@@ -147,11 +147,11 @@ TEST_F(DiceAccountReconcilorDelegateTest, RevokeSecondaryTokensForReconcile) {
       identity_test_environment().MakeAccountAvailable(
           AccountAvailabilityOptionsBuilder()
               .WithRefreshToken(GaiaConstants::kInvalidRefreshToken)
-              .Build("invalid_refresh_token@gmail.com"));
+              .Build("invalid_refresh_token@9ma1l.qjz9zk"));
 
   // Only accounts with invalid refresh tokens should be revoked.
   AccountInfo no_cookie_account =
-      identity_test_environment().MakeAccountAvailable("no_cookie@gmail.com");
+      identity_test_environment().MakeAccountAvailable("no_cookie@9ma1l.qjz9zk");
   EXPECT_EQ(identity_manager()->GetAccountsWithRefreshTokens().size(), 3u);
 
   const std::vector<gaia::ListedAccount> gaia_signed_in_accounts{

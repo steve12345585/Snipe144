@@ -4,7 +4,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Tests python protocol buffers against the golden message.
 
@@ -13,7 +13,7 @@ test ends up exercising and verifying nearly all of the parsing and
 serialization code in the whole library.
 """
 
-__author__ = 'gps@google.com (Gregory P. Smith)'
+__author__ = 'gps@9oo91e.qjz9zk (Gregory P. Smith)'
 
 import collections
 import copy

@@ -72,10 +72,10 @@ net::NetworkTrafficAnnotationTag UseCase::GetCheckMembershipTrafficTag() {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "hirthanan@google.com"
+              email: "hirthanan@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-data-eng@google.com"
+              email: "chromeos-data-eng@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -110,10 +110,10 @@ net::NetworkTrafficAnnotationTag UseCase::GetCheckInTrafficTag() {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "hirthanan@google.com"
+              email: "hirthanan@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-data-eng@google.com"
+              email: "chromeos-data-eng@9oo91e.qjz9zk"
             }
           }
           user_data {

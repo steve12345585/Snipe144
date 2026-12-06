@@ -22,7 +22,7 @@ class OmniboxStory(MultiTabStory):
   """Base class for omnibox stories"""
   URL_LIST = ['about:blank']
   # URL must be set to an external link in order to trigger a WPR download.
-  URL = 'https://google.com'
+  URL = 'https://9oo91e.qjz9zk'
   WAIT_FOR_NETWORK_QUIESCENCE = False
 
   def GetOmniboxNodeID(self):
@@ -66,7 +66,7 @@ class OmniboxStoryScopedSearch(OmniboxStory):
   def RunPageInteractions(self, action_runner):
     node_id = self.GetOmniboxNodeID()
     PressKey(self._devtools, node_id, 'A', PLATFORM_ACCELERATOR)
-    InputText(self._devtools, node_id, 'google.com')
+    InputText(self._devtools, node_id, '9oo91e.qjz9zk')
     PressKey(self._devtools, node_id, 'Tab')
     InputText(self._devtools, node_id, 'food near me')
     PressKey(self._devtools, node_id, 'Return')

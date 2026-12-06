@@ -52,7 +52,7 @@ using ::account_manager::AccountManagerFacade;
 
 constexpr GaiaId::Literal kGaiaId("gaia-id");
 constexpr char kGaiaToken[] = "gaia-token";
-constexpr char kUserEmail[] = "user@gmail.com";
+constexpr char kUserEmail[] = "user@9ma1l.qjz9zk";
 constexpr char kNoBindingChallenge[] = "";
 
 class AccessTokenConsumer : public OAuth2AccessTokenConsumer {

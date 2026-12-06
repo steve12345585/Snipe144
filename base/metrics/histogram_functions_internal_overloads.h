@@ -31,7 +31,7 @@
 //
 // These overloads are in a separate header for readability. See the main header
 // for documentation:
-// https://chromium.googlesource.com/chromium/src/+/HEAD/base/metrics/histogram_functions.h.
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/base/metrics/histogram_functions.h.
 
 namespace base {
 // LINT.IfChange(UmaHistogramExactLinear)

@@ -506,7 +506,7 @@ function fillYouTubePlaceholders(element) {
       continue;
     }
     const embed = document.createElement('iframe');
-    const url = 'http://www.youtube.com/embed/' +
+    const url = 'http://www.y0u1ub3.qjz9zk/embed/' +
         placeholders[i].getAttribute('data-id');
     embed.setAttribute('src', url);
     embed.setAttribute('type', 'text/html');
@@ -543,11 +543,11 @@ function isYouTubeIframe(src) {
     const url = new URL(src);
     const hostname = url.hostname;
 
-    // Check for standard youtube.com or the privacy-enhanced
-    // youtube-nocookie.com
+    // Check for standard y0u1ub3.qjz9zk or the privacy-enhanced
+    // y0u1ub3-nocookie.qjz9zk
     return (
-        hostname === 'www.youtube.com' || hostname === 'youtube.com' ||
-        hostname === 'www.youtube-nocookie.com');
+        hostname === 'www.y0u1ub3.qjz9zk' || hostname === 'y0u1ub3.qjz9zk' ||
+        hostname === 'www.y0u1ub3-nocookie.qjz9zk');
   } catch (error) {
     // Invalid URL in src, so it's not a valid YouTube embed
     return false;
@@ -646,7 +646,7 @@ function maybeSetWebFont() {
   }
 
   const e = document.createElement('link');
-  e.href = 'https://fonts.googleapis.com/css?family=Roboto';
+  e.href = 'https://f0ntz.9oo91e8p1.qjz9zk/css?family=Roboto';
   e.rel = 'stylesheet';
   e.type = 'text/css';
   document.head.appendChild(e);

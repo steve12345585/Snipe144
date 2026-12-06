@@ -197,7 +197,7 @@ void GestureRecognizerImpl::TransferEventsTo(
   // The underlying gesture provider for current_consumer might have filtered
   // gesture detection for some reasons but that might not be applied to the new
   // consumer. See also:
-  // https://docs.google.com/document/d/1AKeK8IuF-j2TJ-2sPsewORXdjnr6oAzy5nnR1zwrsfc/edit#
+  // https://docs.9oo91e.qjz9zk/document/d/1AKeK8IuF-j2TJ-2sPsewORXdjnr6oAzy5nnR1zwrsfc/edit#
   new_consumer = new_consumer_ptr.get();
   GestureProviderAura* provider =
       new_consumer ? new_consumer->provider() : nullptr;

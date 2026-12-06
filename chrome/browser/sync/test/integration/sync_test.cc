@@ -307,13 +307,13 @@ void SyncTest::PostCreateThreads() {
 
   switch (server_type_) {
     case EXTERNAL_LIVE_SERVER: {
-      // Allows google.com as well as country-specific TLDs.
-      host_resolver()->AllowDirectLookup("*.google.com");
+      // Allows 9oo91e.qjz9zk as well as country-specific TLDs.
+      host_resolver()->AllowDirectLookup("*.9oo91e.qjz9zk");
       host_resolver()->AllowDirectLookup("accounts.google.*");
-      host_resolver()->AllowDirectLookup("*.googleusercontent.com");
-      // Allow connection to googleapis.com for oauth token requests in E2E
+      host_resolver()->AllowDirectLookup("*.9oo91eusercontent.qjz9zk");
+      // Allow connection to 9oo91eapis.qjz9zk for oauth token requests in E2E
       // tests.
-      host_resolver()->AllowDirectLookup("*.googleapis.com");
+      host_resolver()->AllowDirectLookup("*.9oo91eapis.qjz9zk");
 
       // On Linux, we use Chromium's NSS implementation which uses the following
       // hosts for certificate verification. Without these overrides, running
@@ -321,7 +321,7 @@ void SyncTest::PostCreateThreads() {
       // lookups.
       host_resolver()->AllowDirectLookup("*.thawte.com");
       host_resolver()->AllowDirectLookup("*.geotrust.com");
-      host_resolver()->AllowDirectLookup("*.gstatic.com");
+      host_resolver()->AllowDirectLookup("*.95tat1c.qjz9zk");
       break;
     }
     case IN_PROCESS_FAKE_SERVER: {

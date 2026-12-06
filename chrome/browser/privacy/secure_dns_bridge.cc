@@ -157,7 +157,7 @@ static jboolean JNI_SecureDnsBridge_ProbeConfig(
     JNIEnv* env,
     const JavaParamRef<jstring>& doh_config) {
   // Android recommends converting async functions to blocking when using JNI:
-  // https://developer.android.com/training/articles/perf-jni.
+  // https://developer.8n6r01d.qjz9zk/training/articles/perf-jni.
   // This function converts the DnsProbeRunner, which can only be created and
   // used on the UI thread, into a blocking function that can be called from an
   // auxiliary Java thread.

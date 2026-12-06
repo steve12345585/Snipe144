@@ -209,7 +209,7 @@ class PrimaryAccountManagerTest : public testing::Test,
 TEST_F(PrimaryAccountManagerTest, SignOut) {
   CreatePrimaryAccountManager();
   CoreAccountId main_account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
   AccountInfo account_info = account_tracker()->GetAccountInfo(main_account_id);
 #if BUILDFLAG(ENABLE_DICE_SUPPORT)
   {
@@ -258,9 +258,9 @@ TEST_F(PrimaryAccountManagerTest, SignOut) {
 TEST_F(PrimaryAccountManagerTest, SignOutRevoke) {
   CreatePrimaryAccountManager();
   CoreAccountId main_account_id =
-      AddToAccountTracker(GaiaId("main_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("main_id"), "user@9ma1l.qjz9zk");
   CoreAccountId other_account_id =
-      AddToAccountTracker(GaiaId("other_id"), "other@gmail.com");
+      AddToAccountTracker(GaiaId("other_id"), "other@9ma1l.qjz9zk");
   token_service_->UpdateCredentials(main_account_id, "token");
   token_service_->UpdateCredentials(other_account_id, "token");
   manager_->SetPrimaryAccountInfo(
@@ -292,7 +292,7 @@ TEST_F(PrimaryAccountManagerTest, SignOutWhileProhibited) {
   EXPECT_TRUE(manager_->GetPrimaryAccountId(ConsentLevel::kSync).empty());
 
   CoreAccountId main_account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   manager_->SetPrimaryAccountInfo(
       account_tracker()->GetAccountInfo(main_account_id), ConsentLevel::kSync,
       AccessPoint::kUnknown);
@@ -334,7 +334,7 @@ TEST_F(PrimaryAccountManagerTest, UnconsentedSignOutWhileProhibited) {
   EXPECT_TRUE(manager_->GetPrimaryAccountId(ConsentLevel::kSync).empty());
 
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   CoreAccountInfo account_info = account_tracker()->GetAccountInfo(account_id);
   manager_->SetPrimaryAccountInfo(account_info, ConsentLevel::kSignin,
                                   AccessPoint::kUnknown);
@@ -365,7 +365,7 @@ TEST_F(PrimaryAccountManagerTest, RevokeSyncConsentAllowedSignoutProhibited) {
   EXPECT_TRUE(manager_->GetPrimaryAccountId(ConsentLevel::kSync).empty());
 
   CoreAccountId main_account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   manager_->SetPrimaryAccountInfo(
       account_tracker()->GetAccountInfo(main_account_id), ConsentLevel::kSync,
       AccessPoint::kUnknown);
@@ -402,7 +402,7 @@ TEST_F(PrimaryAccountManagerTest, NoopSignOutDoesNotNotifyObservers) {
   EXPECT_FALSE(manager_->HasPrimaryAccount(ConsentLevel::kSync));
 
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   CoreAccountInfo account_info = account_tracker()->GetAccountInfo(account_id);
   manager_->SetPrimaryAccountInfo(account_info, ConsentLevel::kSignin,
                                   AccessPoint::kUnknown);
@@ -427,7 +427,7 @@ TEST_F(PrimaryAccountManagerTest, SignIn) {
   CheckSigninMetrics({});
 
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   base::RunLoop loop;
   manager_->SetPrimaryAccountInfo(account_tracker()->GetAccountInfo(account_id),
                                   ConsentLevel::kSync, AccessPoint::kSettings,
@@ -435,7 +435,7 @@ TEST_F(PrimaryAccountManagerTest, SignIn) {
 
   EXPECT_EQ(1, num_successful_signins_);
   EXPECT_EQ(1, num_unconsented_account_changed_);
-  EXPECT_EQ("user@gmail.com",
+  EXPECT_EQ("user@9ma1l.qjz9zk",
             manager_->GetPrimaryAccountInfo(ConsentLevel::kSync).email);
   EXPECT_EQ(account_id, manager_->GetPrimaryAccountId(ConsentLevel::kSync));
   EXPECT_EQ(manager_->GetPrimaryAccountInfo(ConsentLevel::kSignin),
@@ -460,12 +460,12 @@ TEST_F(PrimaryAccountManagerTest,
   EXPECT_EQ(0, num_unconsented_account_changed_);
 
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   manager_->SetPrimaryAccountInfo(account_tracker()->GetAccountInfo(account_id),
                                   ConsentLevel::kSync, AccessPoint::kSettings);
   EXPECT_EQ(1, num_successful_signins_);
   EXPECT_EQ(1, num_unconsented_account_changed_);
-  EXPECT_EQ("user@gmail.com",
+  EXPECT_EQ("user@9ma1l.qjz9zk",
             manager_->GetPrimaryAccountInfo(ConsentLevel::kSync).email);
   EXPECT_EQ(account_id, manager_->GetPrimaryAccountId(ConsentLevel::kSync));
   CheckSigninMetrics({.sign_in = AccessPoint::kSettings,
@@ -475,7 +475,7 @@ TEST_F(PrimaryAccountManagerTest,
                                   ConsentLevel::kSync, AccessPoint::kWebSignin);
   EXPECT_EQ(1, num_successful_signins_);
   EXPECT_EQ(1, num_unconsented_account_changed_);
-  EXPECT_EQ("user@gmail.com",
+  EXPECT_EQ("user@9ma1l.qjz9zk",
             manager_->GetPrimaryAccountInfo(ConsentLevel::kSync).email);
   EXPECT_EQ(account_id, manager_->GetPrimaryAccountId(ConsentLevel::kSync));
   CheckSigninMetrics({.sign_in = AccessPoint::kSettings,
@@ -486,7 +486,7 @@ TEST_F(PrimaryAccountManagerTest,
 TEST_F(PrimaryAccountManagerTest, GaiaIdMigration) {
   ASSERT_EQ(AccountTrackerService::MIGRATION_DONE,
             account_tracker()->GetMigrationState());
-  std::string email = "user@gmail.com";
+  std::string email = "user@9ma1l.qjz9zk";
   GaiaId gaia_id("account_gaia_id");
 
   PrefService* client_prefs = signin_client()->GetPrefs();
@@ -516,7 +516,7 @@ TEST_F(PrimaryAccountManagerTest, GaiaIdMigration) {
 TEST_F(PrimaryAccountManagerTest, GaiaIdMigrationCrashInTheMiddle) {
   ASSERT_EQ(AccountTrackerService::MIGRATION_DONE,
             account_tracker()->GetMigrationState());
-  std::string email = "user@gmail.com";
+  std::string email = "user@9ma1l.qjz9zk";
   GaiaId gaia_id("account_gaia_id");
 
   PrefService* client_prefs = signin_client()->GetPrefs();
@@ -549,11 +549,11 @@ TEST_F(PrimaryAccountManagerTest, GaiaIdMigrationCrashInTheMiddle) {
 
 TEST_F(PrimaryAccountManagerTest, RestoreFromPrefsConsented) {
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   user_prefs_.SetString(prefs::kGoogleServicesAccountId, account_id.ToString());
   user_prefs_.SetBoolean(prefs::kGoogleServicesConsentedToSync, true);
   CreatePrimaryAccountManager();
-  EXPECT_EQ("user@gmail.com",
+  EXPECT_EQ("user@9ma1l.qjz9zk",
             manager_->GetPrimaryAccountInfo(ConsentLevel::kSync).email);
   EXPECT_EQ(account_id, manager_->GetPrimaryAccountId(ConsentLevel::kSync));
   EXPECT_EQ(manager_->GetPrimaryAccountInfo(ConsentLevel::kSignin),
@@ -565,11 +565,11 @@ TEST_F(PrimaryAccountManagerTest, RestoreFromPrefsConsented) {
 
 TEST_F(PrimaryAccountManagerTest, RestoreFromPrefsUnconsented) {
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   user_prefs_.SetString(prefs::kGoogleServicesAccountId, account_id.ToString());
   user_prefs_.SetBoolean(prefs::kGoogleServicesConsentedToSync, false);
   CreatePrimaryAccountManager();
-  EXPECT_EQ("user@gmail.com",
+  EXPECT_EQ("user@9ma1l.qjz9zk",
             manager_->GetPrimaryAccountInfo(ConsentLevel::kSignin).email);
   EXPECT_EQ(account_id,
             manager_->GetPrimaryAccountInfo(ConsentLevel::kSignin).account_id);
@@ -591,7 +591,7 @@ TEST_F(PrimaryAccountManagerTest, SetPrimaryAccountInfoWithSigninConsent) {
 
   // Set the primary account with sign-in consent.
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   CoreAccountInfo account_info = account_tracker()->GetAccountInfo(account_id);
 
   base::RunLoop loop;
@@ -606,7 +606,7 @@ TEST_F(PrimaryAccountManagerTest, SetPrimaryAccountInfoWithSigninConsent) {
   EXPECT_EQ(CoreAccountInfo(),
             manager_->GetPrimaryAccountInfo(ConsentLevel::kSync));
   EXPECT_EQ(user_prefs_.GetString(prefs::kGoogleServicesLastSignedInUsername),
-            "user@gmail.com");
+            "user@9ma1l.qjz9zk");
   EXPECT_EQ(user_prefs_.GetString(prefs::kGoogleServicesLastSyncingUsername),
             std::string());
   CheckSigninMetrics({.sign_in = AccessPoint::kSettings});
@@ -631,7 +631,7 @@ TEST_F(PrimaryAccountManagerTest, SetPrimaryAccountInfoWithSigninConsent) {
 
   // Change the email to another equivalent email. The account is updated but
   // observers are not notified.
-  account_info.email = "us.er@gmail.com";
+  account_info.email = "us.er@9ma1l.qjz9zk";
   manager_->SetPrimaryAccountInfo(account_info, ConsentLevel::kSignin,
                                   AccessPoint::kFullscreenSigninPromo);
   EXPECT_EQ(0, num_successful_signins_);
@@ -656,7 +656,7 @@ TEST_F(PrimaryAccountManagerTest, SetPrimaryAccountInfoWithSyncConsent) {
 
   // Set the primary account with sync consent.
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   CoreAccountInfo account_info = account_tracker()->GetAccountInfo(account_id);
 
   base::RunLoop loop;
@@ -670,9 +670,9 @@ TEST_F(PrimaryAccountManagerTest, SetPrimaryAccountInfoWithSyncConsent) {
             manager_->GetPrimaryAccountInfo(ConsentLevel::kSignin));
   EXPECT_EQ(account_info, manager_->GetPrimaryAccountInfo(ConsentLevel::kSync));
   EXPECT_EQ(user_prefs_.GetString(prefs::kGoogleServicesLastSignedInUsername),
-            "user@gmail.com");
+            "user@9ma1l.qjz9zk");
   EXPECT_EQ(user_prefs_.GetString(prefs::kGoogleServicesLastSyncingUsername),
-            "user@gmail.com");
+            "user@9ma1l.qjz9zk");
   CheckSigninMetrics({.sign_in = AccessPoint::kSettings,
                       .sync_opt_in = AccessPoint::kSettings});
 
@@ -696,7 +696,7 @@ TEST_F(PrimaryAccountManagerTest, SetPrimaryAccountInfoWithSyncConsent) {
 
   // Change the email to another equivalent email. The account is updated but
   // observers are not notified.
-  account_info.email = "us.er@gmail.com";
+  account_info.email = "us.er@9ma1l.qjz9zk";
   manager_->SetPrimaryAccountInfo(account_info, ConsentLevel::kSync,
                                   AccessPoint::kFullscreenSigninPromo);
   EXPECT_EQ(1, num_successful_signins_);
@@ -712,7 +712,7 @@ TEST_F(PrimaryAccountManagerTest, SetPrimaryAccountInfoWithSyncConsent) {
 TEST_F(PrimaryAccountManagerTest, RevokeSyncConsent) {
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   manager_->SetPrimaryAccountInfo(account_tracker()->GetAccountInfo(account_id),
                                   ConsentLevel::kSync, AccessPoint::kUnknown);
   EXPECT_TRUE(manager_->HasPrimaryAccount(ConsentLevel::kSync));
@@ -729,7 +729,7 @@ TEST_F(PrimaryAccountManagerTest, RevokeSyncConsent) {
 TEST_F(PrimaryAccountManagerTest, ClearPrimaryAccount) {
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("gaia_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   manager_->SetPrimaryAccountInfo(account_tracker()->GetAccountInfo(account_id),
                                   ConsentLevel::kSync, AccessPoint::kUnknown);
   EXPECT_TRUE(manager_->HasPrimaryAccount(ConsentLevel::kSync));
@@ -743,10 +743,10 @@ TEST_F(PrimaryAccountManagerTest, ClearPrimaryAccount) {
 
 TEST_F(PrimaryAccountManagerTest, RestoreSyncAccountInfo) {
   user_prefs_.SetString(prefs::kGoogleServicesLastSyncingUsername,
-                        "user@gmail.com");
+                        "user@9ma1l.qjz9zk");
   user_prefs_.SetString(prefs::kGoogleServicesLastSyncingGaiaId, "gaia_id");
   CoreAccountId account_id = account_tracker()->PickAccountIdForAccount(
-      GaiaId("gaia_id"), "user@gmail.com");
+      GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   ASSERT_FALSE(account_id.empty());
   ASSERT_TRUE(account_tracker()->GetAccountInfo(account_id).IsEmpty());
   user_prefs_.SetString(prefs::kGoogleServicesAccountId, account_id.ToString());
@@ -758,7 +758,7 @@ TEST_F(PrimaryAccountManagerTest, RestoreSyncAccountInfo) {
   ASSERT_FALSE(account_info.IsEmpty());
   EXPECT_EQ(account_id, account_info.account_id);
   EXPECT_EQ(GaiaId("gaia_id"), account_info.gaia);
-  EXPECT_EQ("user@gmail.com", account_info.email);
+  EXPECT_EQ("user@9ma1l.qjz9zk", account_info.email);
   CheckInitializeAccountInfoStateHistogram(
       PrimaryAccountManager::InitializeAccountInfoState::
           kEmptyAccountInfo_RestoreSuccessFromLastSyncInfo);
@@ -766,9 +766,9 @@ TEST_F(PrimaryAccountManagerTest, RestoreSyncAccountInfo) {
 
 TEST_F(PrimaryAccountManagerTest, RestoreFailedLastSyncGaiaIDMissing) {
   user_prefs_.SetString(prefs::kGoogleServicesLastSyncingUsername,
-                        "user@gmail.com");
+                        "user@9ma1l.qjz9zk");
   CoreAccountId account_id = account_tracker()->PickAccountIdForAccount(
-      GaiaId("gaia_id"), "user@gmail.com");
+      GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   ASSERT_FALSE(account_id.empty());
   ASSERT_TRUE(account_tracker()->GetAccountInfo(account_id).IsEmpty());
   user_prefs_.SetString(prefs::kGoogleServicesAccountId, account_id.ToString());
@@ -785,7 +785,7 @@ TEST_F(PrimaryAccountManagerTest, RestoreFailedLastSyncGaiaIDMissing) {
 TEST_F(PrimaryAccountManagerTest, RestoreFailedLastSyncEmailMissing) {
   user_prefs_.SetString(prefs::kGoogleServicesLastSyncingGaiaId, "gaia_id");
   CoreAccountId account_id = account_tracker()->PickAccountIdForAccount(
-      GaiaId("gaia_id"), "user@gmail.com");
+      GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   ASSERT_FALSE(account_id.empty());
   ASSERT_TRUE(account_tracker()->GetAccountInfo(account_id).IsEmpty());
   user_prefs_.SetString(prefs::kGoogleServicesAccountId, account_id.ToString());
@@ -801,7 +801,7 @@ TEST_F(PrimaryAccountManagerTest, RestoreFailedLastSyncEmailMissing) {
 
 TEST_F(PrimaryAccountManagerTest, RestoreFailedNotSyncing) {
   CoreAccountId account_id = account_tracker()->PickAccountIdForAccount(
-      GaiaId("gaia_id"), "user@gmail.com");
+      GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   ASSERT_FALSE(account_id.empty());
   ASSERT_TRUE(account_tracker()->GetAccountInfo(account_id).IsEmpty());
   user_prefs_.SetString(prefs::kGoogleServicesAccountId, account_id.ToString());
@@ -820,10 +820,10 @@ TEST_F(PrimaryAccountManagerTest, RestoreFailedFeatureNotEnabled) {
   scoped_feature_list.InitAndDisableFeature(kRestorePrimaryAccountInfo);
 
   user_prefs_.SetString(prefs::kGoogleServicesLastSyncingUsername,
-                        "user@gmail.com");
+                        "user@9ma1l.qjz9zk");
   user_prefs_.SetString(prefs::kGoogleServicesLastSyncingGaiaId, "gaia_id");
   CoreAccountId account_id = account_tracker()->PickAccountIdForAccount(
-      GaiaId("gaia_id"), "user@gmail.com");
+      GaiaId("gaia_id"), "user@9ma1l.qjz9zk");
   ASSERT_FALSE(account_id.empty());
   ASSERT_TRUE(account_tracker()->GetAccountInfo(account_id).IsEmpty());
   user_prefs_.SetString(prefs::kGoogleServicesAccountId, account_id.ToString());
@@ -840,7 +840,7 @@ TEST_F(PrimaryAccountManagerTest, RestoreFailedFeatureNotEnabled) {
 TEST_F(PrimaryAccountManagerTest, ExplicitSigninPref) {
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(prefs()->GetBoolean(prefs::kExplicitBrowserSignin));
   ASSERT_FALSE(prefs()->GetBoolean(
@@ -874,7 +874,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninPref) {
 TEST_F(PrimaryAccountManagerTest, ImplicitSigninDoesNotSetExplicitSigninPref) {
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(prefs()->GetBoolean(prefs::kExplicitBrowserSignin));
   ASSERT_FALSE(prefs()->GetBoolean(
@@ -893,7 +893,7 @@ TEST_F(PrimaryAccountManagerTest, ImplicitSigninDoesNotSetExplicitSigninPref) {
 TEST_F(PrimaryAccountManagerTest, ExplicitSigninFollowedByUnknownSignin) {
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(prefs()->GetBoolean(prefs::kExplicitBrowserSignin));
   ASSERT_FALSE(prefs()->GetBoolean(
@@ -915,7 +915,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninFollowedByUnknownSignin) {
 
   // Creating a second account.
   CoreAccountId account_id2 =
-      AddToAccountTracker(GaiaId("account_id2"), "user2@gmail.com");
+      AddToAccountTracker(GaiaId("account_id2"), "user2@9ma1l.qjz9zk");
 
   // Simulating an sign in from an unknown access point without prior sign out.
   manager_->SetPrimaryAccountInfo(
@@ -935,7 +935,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninFollowedByWebSignin) {
 
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(prefs()->GetBoolean(prefs::kExplicitBrowserSignin));
   ASSERT_FALSE(prefs()->GetBoolean(
@@ -958,7 +958,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninFollowedByWebSignin) {
 
   // Creating a second account.
   CoreAccountId account_id2 =
-      AddToAccountTracker(GaiaId("account_id2"), "user2@gmail.com");
+      AddToAccountTracker(GaiaId("account_id2"), "user2@9ma1l.qjz9zk");
 
   // Simulating an sign in from a web signin access point without prior sign
   // out.
@@ -976,7 +976,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninFollowedByWebSignin) {
 TEST_F(PrimaryAccountManagerTest, SigninAllowedPrefChangesWithinSession) {
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
 
   // Simulate an explicit signin through the Chrome Signin Intercept bubble.
   manager_->SetPrimaryAccountInfo(
@@ -995,7 +995,7 @@ TEST_F(PrimaryAccountManagerTest, SigninAllowedPrefChangesWithinSession) {
 TEST_F(PrimaryAccountManagerTest, SigninAllowedPrefChangesAfterRestart) {
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
 
   // Simulate an explicit signin through the Chrome Signin Intercept bubble.
   manager_->SetPrimaryAccountInfo(
@@ -1022,7 +1022,7 @@ TEST_F(PrimaryAccountManagerTest, SigninAllowedPrefChangesAfterRestart) {
 TEST_F(PrimaryAccountManagerTest, SigninAllowedPrefChangesWithSync) {
   CreatePrimaryAccountManager();
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
 
   // Simulate a user with sync consent.
   manager_->SetPrimaryAccountInfo(
@@ -1050,7 +1050,7 @@ TEST_F(PrimaryAccountManagerTest, AccountStoragePrefFeatureDisabled) {
       prefs::kPrefsThemesSearchEnginesAccountStorageEnabled));
   // Signing in does not set the pref.
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
   manager_->SetPrimaryAccountInfo(
       account_tracker()->GetAccountInfo(account_id),
       signin::ConsentLevel::kSignin,
@@ -1072,7 +1072,7 @@ TEST_F(PrimaryAccountManagerTest, AccountStoragePrefExistingSyncUser) {
     feature.InitAndDisableFeature(switches::kEnablePreferencesAccountStorage);
     CreatePrimaryAccountManager();
     CoreAccountId account_id =
-        AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+        AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
     manager_->SetPrimaryAccountInfo(
         account_tracker()->GetAccountInfo(account_id),
         signin::ConsentLevel::kSync,
@@ -1114,7 +1114,7 @@ TEST_F(PrimaryAccountManagerTest, AccountStoragePrefNewUser) {
   EXPECT_FALSE(prefs()->GetBoolean(
       prefs::kPrefsThemesSearchEnginesAccountStorageEnabled));
   CoreAccountId account_id =
-      AddToAccountTracker(GaiaId("account_id"), "user@gmail.com");
+      AddToAccountTracker(GaiaId("account_id"), "user@9ma1l.qjz9zk");
   // Signing in sets the pref.
   manager_->SetPrimaryAccountInfo(
       account_tracker()->GetAccountInfo(account_id),
@@ -1139,7 +1139,7 @@ TEST_F(PrimaryAccountManagerTest, AccountStoragePrefNewUser) {
 TEST_F(PrimaryAccountManagerTest, ExplicitSigninExtensionPref) {
   CreatePrimaryAccountManager();
   GaiaId gaia_id("account_id");
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(
       SigninPrefs(*prefs()).GetExtensionsExplicitBrowserSignin(gaia_id));
@@ -1166,7 +1166,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninExtensionPref) {
   // The pref should not record an extension explicit sign in for them.
   GaiaId other_gaia_id("other_account_id");
   CoreAccountId other_account_id =
-      AddToAccountTracker(other_gaia_id, "user2@gmail.com");
+      AddToAccountTracker(other_gaia_id, "user2@9ma1l.qjz9zk");
 
   manager_->SetPrimaryAccountInfo(
       account_tracker()->GetAccountInfo(other_account_id),
@@ -1218,7 +1218,7 @@ TEST_F(PrimaryAccountManagerTest,
        ExplicitSigninExtensionPref_NonExtensionAccessPoint) {
   CreatePrimaryAccountManager();
   GaiaId gaia_id("account_id");
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(
       SigninPrefs(*prefs()).GetExtensionsExplicitBrowserSignin(gaia_id));
@@ -1242,7 +1242,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninBookmarksPref) {
 
   CreatePrimaryAccountManager();
   GaiaId gaia_id("account_id");
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(
       SigninPrefs(*prefs()).GetBookmarksExplicitBrowserSignin(gaia_id));
@@ -1263,7 +1263,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninBookmarksPref) {
   // The pref should not record a bookmark explicit sign in for them.
   GaiaId other_gaia_id("other_account_id");
   CoreAccountId other_account_id =
-      AddToAccountTracker(other_gaia_id, "user2@gmail.com");
+      AddToAccountTracker(other_gaia_id, "user2@9ma1l.qjz9zk");
 
   manager_->SetPrimaryAccountInfo(
       account_tracker()->GetAccountInfo(other_account_id),
@@ -1296,7 +1296,7 @@ TEST_F(PrimaryAccountManagerTest,
 
   CreatePrimaryAccountManager();
   GaiaId gaia_id("account_id");
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(
       SigninPrefs(*prefs()).GetBookmarksExplicitBrowserSignin(gaia_id));
@@ -1320,7 +1320,7 @@ TEST_F(PrimaryAccountManagerTest, ExplicitSigninBookmarksPref_FlagNotEnabled) {
 
   CreatePrimaryAccountManager();
   GaiaId gaia_id("account_id");
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(
       SigninPrefs(*prefs()).GetBookmarksExplicitBrowserSignin(gaia_id));
@@ -1343,7 +1343,7 @@ TEST_F(PrimaryAccountManagerTest,
 
   CreatePrimaryAccountManager();
   GaiaId gaia_id("account_id");
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(
       SigninPrefs(*prefs()).GetBookmarksExplicitBrowserSignin(gaia_id));
@@ -1387,7 +1387,7 @@ TEST_F(PrimaryAccountManagerTest,
         switches::kSyncEnableBookmarksInTransportMode};
 
     CreatePrimaryAccountManager();
-    CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+    CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
     // Simulate an explicit signin through the bookmark bubble.
     manager_->SetPrimaryAccountInfo(
@@ -1456,7 +1456,7 @@ TEST_F(PrimaryAccountManagerTest,
   SigninPrefs(*prefs()).SetBookmarksExplicitBrowserSignin(gaia_id, true);
 
   CreatePrimaryAccountManager();
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   // Simulate an implicit signin.
   manager_->SetPrimaryAccountInfo(account_tracker()->GetAccountInfo(account_id),
@@ -1484,7 +1484,7 @@ TEST_F(
   GaiaId gaia_id("account_id");
 
   CreatePrimaryAccountManager();
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(prefs()->GetBoolean(prefs::kExplicitBrowserSignin));
 
@@ -1515,7 +1515,7 @@ TEST_F(PrimaryAccountManagerTest,
   GaiaId gaia_id("account_id");
 
   CreatePrimaryAccountManager();
-  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@gmail.com");
+  CoreAccountId account_id = AddToAccountTracker(gaia_id, "user@9ma1l.qjz9zk");
 
   ASSERT_FALSE(prefs()->GetBoolean(prefs::kExplicitBrowserSignin));
 

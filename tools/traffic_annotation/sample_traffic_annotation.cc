@@ -10,7 +10,7 @@
 // and
 // out/Debug/gen/components/policy/proto/chrome_settings.proto
 // For more information on policies, please refer to:
-// https://cloud.google.com/docs/chrome-enterprise/policies
+// https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies
 
 // A template for one level traffic annotation.
 void network_traffic_annotation_template() {
@@ -71,10 +71,10 @@ void network_traffic_annotation_sample() {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "john-doe@chromium.org"
+              email: "john-doe@ch40m1um.qjz9zk"
             }
             contacts {
-              email: "spellcheck-team@google.com"
+              email: "spellcheck-team@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -124,10 +124,10 @@ void PrefetchImage1(const GURL& url) {
           destination: WEBSITE
           internal {
             contacts {
-              email: "john-doe@chromium.org"
+              email: "john-doe@ch40m1um.qjz9zk"
             }
             contacts {
-              email: "omnibox-team@google.com"
+              email: "omnibox-team@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -171,10 +171,10 @@ void PrefetchImage2(const GURL& url) {
           destination: WEBSITE
           internal {
             contacts {
-              email: "john-doe@chromium.org"
+              email: "john-doe@ch40m1um.qjz9zk"
             }
             contacts {
-              email: "password-manager-team@google.com"
+              email: "password-manager-team@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -230,7 +230,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotation(
             "Usage statistics contain information such as preferences, button "
             "clicks, and memory usage and do not include web page URLs or "
             "personal information. See more at "
-            "https://www.google.com/chrome/browser/privacy/ under 'Usage "
+            "https://www.9oo91e.qjz9zk/chrome/browser/privacy/ under 'Usage "
             "statistics and crash reports'. Usage statistics are tied to a "
             "pseudonymous machine identifier and not to your email address."
         })");
@@ -271,10 +271,10 @@ void UploadLog(const bool& uma_service_type) {
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "john-doe@chromium.org"
+              email: "john-doe@ch40m1um.qjz9zk"
             }
             contacts {
-              email: "metrics-team@google.com"
+              email: "metrics-team@9oo91e.qjz9zk"
             }
           }
           user_data {

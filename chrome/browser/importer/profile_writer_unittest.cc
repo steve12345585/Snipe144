@@ -46,7 +46,7 @@ PasswordForm MakePasswordForm() {
   PasswordForm form;
   form.url = GURL("https://example.com/");
   form.signon_realm = form.url.DeprecatedGetOriginAsURL().spec();
-  form.username_value = u"user@gmail.com";
+  form.username_value = u"user@9ma1l.qjz9zk";
   form.password_value = u"s3cre3t";
   form.in_store = PasswordForm::Store::kProfileStore;
   return form;
@@ -97,7 +97,7 @@ class ProfileWriterTest : public testing::Test {
   // Create test bookmark entries to be added to ProfileWriter to
   // simulate bookmark importing.
   void CreateImportedBookmarksEntries() {
-    AddImportedBookmarkEntry(GURL("http://www.google.com"), u"Google");
+    AddImportedBookmarkEntry(GURL("http://www.9oo91e.qjz9zk"), u"Google");
     AddImportedBookmarkEntry(GURL("http://www.yahoo.com"), u"Yahoo");
   }
 
@@ -120,7 +120,7 @@ class ProfileWriterTest : public testing::Test {
   // simulate history importing.
   void CreateHistoryPageEntries() {
     history::URLRow row1(
-        MakeURLRow("http://www.google.com", u"Google", 3, 10, 1));
+        MakeURLRow("http://www.9oo91e.qjz9zk", u"Google", 3, 10, 1));
     history::URLRow row2(
         MakeURLRow("http://www.yahoo.com", u"Yahoo", 3, 30, 10));
     pages_.push_back(row1);

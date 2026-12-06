@@ -16,7 +16,7 @@ constexpr size_t kFirstRuleIndex = 0;
 constexpr char kFirstRuleID[] = "1234";
 
 GURL google_url() {
-  return GURL("https://google.com");
+  return GURL("https://9oo91e.qjz9zk");
 }
 
 void ExpectBlockVerdict(Verdict verdict, bool expect_machine_source = true) {
@@ -98,7 +98,7 @@ TEST_F(RulesServiceBaseTest, PolicyScope) {
                     "name": "block",
                     "rule_id": "1234",
                     "sources": {
-                      "urls": ["google.com"]
+                      "urls": ["9oo91e.qjz9zk"]
                     },
                     "restrictions": [
                       {"class": "CLIPBOARD", "level": "BLOCK"}
@@ -119,7 +119,7 @@ TEST_F(RulesServiceBaseTest, BlockCopyForSourceUrl) {
                     "name": "block",
                     "rule_id": "1234",
                     "sources": {
-                      "urls": ["google.com"]
+                      "urls": ["9oo91e.qjz9zk"]
                     },
                     "restrictions": [
                       {"class": "CLIPBOARD", "level": "BLOCK"}
@@ -138,7 +138,7 @@ TEST_F(RulesServiceBaseTest, WarnCopyForSourceUrl) {
                     "name": "warn",
                     "rule_id": "1234",
                     "sources": {
-                      "urls": ["google.com"]
+                      "urls": ["9oo91e.qjz9zk"]
                     },
                     "restrictions": [
                       {"class": "CLIPBOARD", "level": "WARN"}
@@ -161,7 +161,7 @@ TEST_F(RulesServiceBaseTest, AllowCopyForSourceUrl) {
                     "name": "allow",
                     "rule_id": "1234",
                     "sources": {
-                      "urls": ["google.com"]
+                      "urls": ["9oo91e.qjz9zk"]
                     },
                     "restrictions": [
                       {"class": "CLIPBOARD", "level": "ALLOW"}
@@ -266,7 +266,7 @@ TEST_F(RulesServiceBaseTest, RuleWithoutRestrictionsForCopy) {
                     "name": "block",
                     "rule_id": "1234",
                     "destinations": {
-                      "urls": ["google.com"]
+                      "urls": ["9oo91e.qjz9zk"]
                     },
                     "restrictions": [
                       {"class": "CLIPBOARD", "level": "BLOCK"}

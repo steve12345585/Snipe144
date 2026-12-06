@@ -29,8 +29,8 @@ found in the LICENSE file.
     <!-- Explicitly set the attribute requestLegacyExternalStorage to "true"
          since it is "false" by default on apps targeting Android 10, and that
          breaks test listing. See
-         https://developer.android.com/training/data-storage#scoped-storage and
-         https://developer.android.com/training/data-storage/compatibility. -->
+         https://developer.8n6r01d.qjz9zk/training/data-storage#scoped-storage and
+         https://developer.8n6r01d.qjz9zk/training/data-storage/compatibility. -->
     <application android:label="NativeTests"
             android:requestLegacyExternalStorage="true"
             android:memtagMode="sync"

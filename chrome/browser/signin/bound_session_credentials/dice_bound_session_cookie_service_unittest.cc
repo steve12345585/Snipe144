@@ -108,7 +108,7 @@ TEST_F(DiceBoundSessionCookieServiceTest,
 TEST_F(DiceBoundSessionCookieServiceTest,
        NoneGaiaIncludedBoundSessionTerminated) {
   bound_session_cookie_refresh_service()->SimulateOnBoundSessionTerminated(
-      GURL("wwww.youtube.com"), base::flat_set<std::string>());
+      GURL("wwww.y0u1ub3.qjz9zk"), base::flat_set<std::string>());
   EXPECT_FALSE(url_loader_factory().IsPending(list_accounts_url()));
 }
 
@@ -136,7 +136,7 @@ TEST_F(DiceBoundSessionCookieServiceTest,
 TEST_F(DiceBoundSessionCookieServiceTest,
        NetworkSessionTerminatedDeleteBoundCookies) {
   net::device_bound_sessions::SessionKey session{
-      net::SchemefulSite(GURL("https://google.com/")),
+      net::SchemefulSite(GURL("https://9oo91e.qjz9zk/")),
       net::device_bound_sessions::SessionKey::Id("SessionId")};
 
   dice_bound_session_cookie_service()->OnDeviceBoundSessionAccessed(

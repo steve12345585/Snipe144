@@ -13,7 +13,7 @@
 class FakeSecurityDomainService;
 class FakeRecoveryKeyStore;
 
-// Magic Arch is the name given to the service on accounts.google.com that
+// Magic Arch is the name given to the service on accounts.9oo91e.qjz9zk that
 // performs recovery of Zuul and passkey security domain secrets. This fake
 // implements some of the same operations so that tests can check that
 // generated vaults are valid and contain the expected secret.

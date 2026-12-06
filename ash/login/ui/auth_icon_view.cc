@@ -58,7 +58,7 @@ constexpr SkScalar kTransformScaleUpSize = 3;
 constexpr SkScalar kTransformScaleDownSize = 0.01;
 
 // See spec:
-// https://carbon.googleplex.com/cr-os-motion-work/pages/sign-in/undefined/e05c4091-eea2-4c5a-a6f8-38fd37953e7b#a929eb9f-2840-4b37-be52-97d96ca2aafa
+// https://carbon.9oo91eplex.qjz9zk/cr-os-motion-work/pages/sign-in/undefined/e05c4091-eea2-4c5a-a6f8-38fd37953e7b#a929eb9f-2840-4b37-be52-97d96ca2aafa
 constexpr ShakeAnimationStep kShakeAnimationSteps[] = {
     {-5, 83}, {8, 83}, {-7, 66}, {7, 66}, {-7, 66}, {7, 66}, {-3, 83}};
 

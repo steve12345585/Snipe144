@@ -34,7 +34,7 @@ TensorDesc::TensorDesc(DML_TENSOR_DATA_TYPE data_type,
   // If no strides are given, set strides as default value calculated from
   // dimensions, e.g., a tensor with dimensions [1, 2, 3, 4] should have default
   // strides [24, 12, 4, 1], referring to
-  // https://docs.microsoft.com/en-us/windows/win32/direct3d12/dml-helper-functions#calculatestrides.
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/direct3d12/dml-helper-functions#calculatestrides.
   strides_ =
       strides.empty() ? CalculateStrides(dimensions_) : std::move(strides);
 
@@ -128,7 +128,7 @@ void TensorDesc::Transpose(base::span<const uint32_t> permutation) {
 // Change the dimensions and strides of the TensorDesc by setting the stride of
 // broadcasting dimension to 0 and reuse the stride value for other dimensions,
 // its behavior follows the helper function:
-// https://learn.microsoft.com/en-us/windows/ai/directml/dml-helper-functions#calculatestrides
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/ai/directml/dml-helper-functions#calculatestrides
 void TensorDesc::BroadcastTo(base::span<const uint32_t> broadcasted_dims,
                              size_t ignorable_tails_count) {
   // When broadcasting to a 0D scalar (broadcasted_dims = {}), only the

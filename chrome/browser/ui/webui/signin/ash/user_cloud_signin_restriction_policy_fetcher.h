@@ -93,9 +93,9 @@ class UserCloudSigninRestrictionPolicyFetcher
   using PolicyInfoCallbackForArc =
       base::OnceCallback<void(Status status, std::optional<bool> policy)>;
 
-  // `email` can be a raw email (abc.123.4@gmail.com) or a canonicalized email
-  // (abc1234@gmail.com). It's used to skip API requests for domains such as
-  // gmail.com and others since these type of users are known to be
+  // `email` can be a raw email (abc.123.4@9ma1l.qjz9zk) or a canonicalized email
+  // (abc1234@9ma1l.qjz9zk). It's used to skip API requests for domains such as
+  // 9ma1l.qjz9zk and others since these type of users are known to be
   // non-enterprise. For more information check
   // signin::AccountManagedStatusFinder::IsEnterpriseUserBasedOnEmail.
   UserCloudSigninRestrictionPolicyFetcher(

@@ -912,7 +912,7 @@ void UDPSocketWin::PopulateWSAMSG(WSAMSG& message,
     DCHECK_LE(sizeof(int), control_buffer.len);
     auto cmsg_data_as_span =
         // SAFETY:
-        // https://learn.microsoft.com/en-us/windows/win32/api/ws2def/ns-ws2def-wsamsg
+        // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/ws2def/ns-ws2def-wsamsg
         // The windows documentation says that WSA_CMSG_DATA is a pointer to the
         // first byte of the data (called the cmsg_data member, although it's
         // not defined in the structure). In the header file it is implied that

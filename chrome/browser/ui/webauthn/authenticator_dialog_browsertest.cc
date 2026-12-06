@@ -638,12 +638,12 @@ class GPMPasskeysAuthenticatorDialogTest : public DialogBrowserTest {
 
     device::DiscoverableCredentialMetadata gpm_cred(
         device::AuthenticatorType::kEnclave, "example.com", {1},
-        device::PublicKeyCredentialUserEntity({1}, "elisa.g.beckett@gmail.com",
+        device::PublicKeyCredentialUserEntity({1}, "elisa.g.beckett@9ma1l.qjz9zk",
                                               "Elisa Beckett"),
         std::nullopt);
     device::DiscoverableCredentialMetadata local_cred1(
         device::AuthenticatorType::kTouchID, "example.com", {1},
-        device::PublicKeyCredentialUserEntity({1}, "elisa.g.beckett@gmail.com",
+        device::PublicKeyCredentialUserEntity({1}, "elisa.g.beckett@9ma1l.qjz9zk",
                                               "Elisa Beckett"),
         std::nullopt);
     device::DiscoverableCredentialMetadata local_cred2(
@@ -653,7 +653,7 @@ class GPMPasskeysAuthenticatorDialogTest : public DialogBrowserTest {
         std::nullopt);
     device::DiscoverableCredentialMetadata ick_cred1(
         device::AuthenticatorType::kICloudKeychain, "example.com", {5},
-        device::PublicKeyCredentialUserEntity({1}, "elisa.beckett@gmail.com",
+        device::PublicKeyCredentialUserEntity({1}, "elisa.beckett@9ma1l.qjz9zk",
                                               "Elisa Beckett"),
         "Example Passkey Provider");
     device::DiscoverableCredentialMetadata ick_cred2(
@@ -1101,7 +1101,7 @@ class PasskeyUpgradeConfirmationBubbleTest : public DialogBrowserTest {
     host_resolver()->AddRule("*", "127.0.0.1");
     signin::MakePrimaryAccountAvailable(
         IdentityManagerFactory::GetForProfile(browser()->profile()),
-        "user@gmail.com", signin::ConsentLevel::kSync);
+        "user@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
   }
 
   // DialogBrowserTest:

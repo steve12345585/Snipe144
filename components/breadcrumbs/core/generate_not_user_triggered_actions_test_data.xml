@@ -18,7 +18,7 @@ which are not. The longest action name is 65 characters.
 <actions>
 
 <action name="TestAction">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 
@@ -26,14 +26,14 @@ which are not. The longest action name is 65 characters.
   <obsolete>
     Deprecated
   </obsolete>
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 
 <action name="ObsoleteAction2">
   <obsolete>Deprecated</obsolete>
-  <owner>test@chromium.org</owner>
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>
     Description description description description description description
     description description description description description description
@@ -41,38 +41,38 @@ which are not. The longest action name is 65 characters.
 </action>
 
 <action name="NotUserTriggeredAction" not_user_triggered="true">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 
 <action name="TestAction2">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 
 <action name="NotUserTriggeredAction2" not_user_triggered="true">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 
 <action name="TestAction3">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 
 <action name="TestAction4">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 
 <action name="TestAction5" not_user_triggered="false">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 
 <action name="NotUserTriggeredActionWithLoooooooooooooooooooooooooooooooongName"
   not_user_triggered="true">
-  <owner>test@chromium.org</owner>
+  <owner>test@ch40m1um.qjz9zk</owner>
   <description>Description</description>
 </action>
 

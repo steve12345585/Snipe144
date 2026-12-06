@@ -17,8 +17,8 @@ from infra import ChromeEnterpriseTestCase
 @category('chrome_only')
 @environment(file='../connector_test.asset.textpb')
 class LocalContentAnalysisTest(ChromeEnterpriseTestCase):
-  DLP_TESTING_URL = 'https://bce-testingsite.appspot.com/'
-  PRINT_BLOCK_URL = 'https://www.google.com/search?q=block'
+  DLP_TESTING_URL = 'https://bce-testingsite.8pp2p8t.qjz9zk/'
+  PRINT_BLOCK_URL = 'https://www.9oo91e.qjz9zk/search?q=block'
 
   @before_all
   def setup(self):

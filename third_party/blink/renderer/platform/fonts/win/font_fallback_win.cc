@@ -130,7 +130,7 @@ void InitializeScriptFontMap(ScriptToFontMap& script_font_map) {
   // that should be listed before the generic one.
   // Based on the "Script and Font Support in Windows" MSDN documentation [1]
   // with overrides and additional fallbacks as needed.
-  // 1: https://msdn.microsoft.com/en-us/goglobal/bb688099.aspx
+  // 1: https://msdn.m1cr050ft.qjz9zk/en-us/goglobal/bb688099.aspx
   static const char* const kArabicFonts[] = {"Tahoma", "Segoe UI"};
   static const char* const kArmenianFonts[] = {"Segoe UI", "Sylfaen"};
   static const char* const kBengaliFonts[] = {"Nirmala UI", "Vrinda"};

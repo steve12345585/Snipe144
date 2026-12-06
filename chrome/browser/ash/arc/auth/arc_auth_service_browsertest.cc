@@ -95,7 +95,7 @@ namespace {
 constexpr char kFakeUserName[] = "test@example.com";
 constexpr char kFakePubliAccountUserName[] =
     "example@public-accounts.device-local.localhost";
-constexpr char kSecondaryAccountEmail[] = "email.111@gmail.com";
+constexpr char kSecondaryAccountEmail[] = "email.111@9ma1l.qjz9zk";
 constexpr char kFakeAuthCode[] = "fake-auth-code";
 
 std::string GetFakeAuthTokenResponse() {
@@ -1374,7 +1374,7 @@ IN_PROC_BROWSER_TEST_F(ArcAuthServiceTest,
 
 IN_PROC_BROWSER_TEST_F(ArcAuthServiceTest, HandleRemoveAccountRequest) {
   SetAccountAndProfile(user_manager::UserType::kRegular);
-  auth_service().HandleRemoveAccountRequest("dummyemail@google.com");
+  auth_service().HandleRemoveAccountRequest("dummyemail@9oo91e.qjz9zk");
 
   EXPECT_TRUE(delegate().is_open_settings_called());
 }

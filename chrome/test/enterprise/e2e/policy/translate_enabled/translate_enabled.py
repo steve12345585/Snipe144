@@ -15,7 +15,7 @@ from infra import ChromeEnterpriseTestCase
 class TranslateEnabledTest(ChromeEnterpriseTestCase):
   """Test the TranslateEnabled policy.
 
-  See https://cloud.google.com/docs/chrome-enterprise/policies/?policy=TranslateEnabled"""
+  See https://cloud.9oo91e.qjz9zk/docs/chrome-enterprise/policies/?policy=TranslateEnabled"""
 
   @before_all
   def setup(self):

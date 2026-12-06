@@ -202,7 +202,7 @@ TEST_F(GlanceablesClassroomClientImplIsDisabledByAdminTest,
        BlockedClassroomUrl) {
   auto prefs = GetDefaultPrefs();
   base::Value::List blocklist;
-  blocklist.Append("classroom.google.com");
+  blocklist.Append("classroom.9oo91e.qjz9zk");
   prefs->SetManagedPref(policy::policy_prefs::kUrlBlocklist,
                         std::move(blocklist));
 
@@ -443,19 +443,19 @@ TEST_F(GlanceablesClassroomClientImplTest, FetchCourseWork) {
                   "id": "course-work-item-1",
                   "title": "Math assignment",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1"
                 },
                 {
                   "id": "course-work-item-2",
                   "title": "Math multiple choice question",
                   "state": "DRAFT",
-                  "alternateLink": "https://classroom.google.com/test-link-2"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-2"
                 },
                 {
                   "id": "course-work-item-3",
                   "title": "Math assignment with due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -487,7 +487,7 @@ TEST_F(GlanceablesClassroomClientImplTest, FetchCourseWork) {
             course_work_map.at("course-work-item-1");
         EXPECT_EQ(course_work_1.title(), "Math assignment");
         EXPECT_EQ(course_work_1.link(),
-                  "https://classroom.google.com/test-link-1");
+                  "https://classroom.9oo91e.qjz9zk/test-link-1");
         EXPECT_FALSE(course_work_1.due());
 
         ASSERT_TRUE(course_work_map.contains("course-work-item-3"));
@@ -495,7 +495,7 @@ TEST_F(GlanceablesClassroomClientImplTest, FetchCourseWork) {
             course_work_map.at("course-work-item-3");
         EXPECT_EQ(course_work_3.title(), "Math assignment with due date");
         EXPECT_EQ(course_work_3.link(),
-                  "https://classroom.google.com/test-link-3");
+                  "https://classroom.9oo91e.qjz9zk/test-link-3");
         ASSERT_TRUE(course_work_3.due());
         EXPECT_EQ(FormatTimeAsString(course_work_3.due().value()),
                   "2023-04-25T15:09:25.250Z");
@@ -528,19 +528,19 @@ TEST_F(GlanceablesClassroomClientImplTest, FetchCourseWorkAndSubmissions) {
                   "id": "course-work-item-1",
                   "title": "Math assignment",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1"
                 },
                 {
                   "id": "course-work-item-2",
                   "title": "Math multiple choice question",
                   "state": "DRAFT",
-                  "alternateLink": "https://classroom.google.com/test-link-2"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-2"
                 },
                 {
                   "id": "course-work-item-3",
                   "title": "Math assignment with due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -553,7 +553,7 @@ TEST_F(GlanceablesClassroomClientImplTest, FetchCourseWorkAndSubmissions) {
                   "id": "course-work-item-4",
                   "title": "Math assignment with no submissions",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-4"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-4"
                 }
               ]
             })"))));
@@ -636,7 +636,7 @@ TEST_F(GlanceablesClassroomClientImplTest, FetchCourseWorkAndSubmissions) {
             course_work_map.at("course-work-item-1");
         EXPECT_EQ(course_work_1.title(), "Math assignment");
         EXPECT_EQ(course_work_1.link(),
-                  "https://classroom.google.com/test-link-1");
+                  "https://classroom.9oo91e.qjz9zk/test-link-1");
         EXPECT_FALSE(course_work_1.due());
         EXPECT_EQ(course_work_1.total_submissions(), 1);
         EXPECT_EQ(course_work_1.turned_in_submissions(), 0);
@@ -647,7 +647,7 @@ TEST_F(GlanceablesClassroomClientImplTest, FetchCourseWorkAndSubmissions) {
             course_work_map.at("course-work-item-3");
         EXPECT_EQ(course_work_3.title(), "Math assignment with due date");
         EXPECT_EQ(course_work_3.link(),
-                  "https://classroom.google.com/test-link-3");
+                  "https://classroom.9oo91e.qjz9zk/test-link-3");
         ASSERT_TRUE(course_work_3.due());
         EXPECT_EQ(FormatTimeAsString(course_work_3.due().value()),
                   "2023-04-25T15:09:25.250Z");
@@ -660,7 +660,7 @@ TEST_F(GlanceablesClassroomClientImplTest, FetchCourseWorkAndSubmissions) {
             course_work_map.at("course-work-item-4");
         EXPECT_EQ(course_work_4.title(), "Math assignment with no submissions");
         EXPECT_EQ(course_work_4.link(),
-                  "https://classroom.google.com/test-link-4");
+                  "https://classroom.9oo91e.qjz9zk/test-link-4");
         EXPECT_FALSE(course_work_4.due());
         EXPECT_EQ(course_work_4.total_submissions(), 0);
         EXPECT_EQ(course_work_4.turned_in_submissions(), 0);
@@ -1195,7 +1195,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Math assignment",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1"
                 }
               ]
             })"))));
@@ -1219,7 +1219,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
             course_work_map.at("course-work-item-1");
         EXPECT_EQ(course_work.title(), "Math assignment");
         EXPECT_EQ(course_work.link(),
-                  "https://classroom.google.com/test-link-1");
+                  "https://classroom.9oo91e.qjz9zk/test-link-1");
         EXPECT_FALSE(course_work.due());
         EXPECT_EQ(course_work.total_submissions(), 7);
         EXPECT_EQ(course_work.turned_in_submissions(), 2);
@@ -1296,19 +1296,19 @@ TEST_F(GlanceablesClassroomClientImplTest, ReturnsCompletedStudentAssignments) {
                   "id": "course-work-item-1",
                   "title": "Math assignment",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1"
                 },
                 {
                   "id": "course-work-item-2",
                   "title": "Math assignment - submission graded",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-2"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-2"
                 },
                 {
                   "id": "course-work-item-3",
                   "title": "Math assignment - submission turned in",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3"
                 },
                 {
                   "id": "deleted-course-work-item",
@@ -1319,7 +1319,7 @@ TEST_F(GlanceablesClassroomClientImplTest, ReturnsCompletedStudentAssignments) {
                   "id": "course-work-item-4",
                   "title": "Math assignment - submission graded two",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-4"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-4"
                 }
               ]
             })"))));
@@ -1374,7 +1374,7 @@ TEST_F(GlanceablesClassroomClientImplTest, ReturnsCompletedStudentAssignments) {
   EXPECT_EQ(assignments.at(0)->course_work_title,
             "Math assignment - submission turned in");
   EXPECT_EQ(assignments.at(0)->link,
-            "https://classroom.google.com/test-link-3");
+            "https://classroom.9oo91e.qjz9zk/test-link-3");
   EXPECT_FALSE(assignments.at(0)->due);
   EXPECT_FALSE(assignments.at(0)->submissions_state);
 
@@ -1382,7 +1382,7 @@ TEST_F(GlanceablesClassroomClientImplTest, ReturnsCompletedStudentAssignments) {
   EXPECT_EQ(assignments.at(1)->course_work_title,
             "Math assignment - submission graded two");
   EXPECT_EQ(assignments.at(1)->link,
-            "https://classroom.google.com/test-link-4");
+            "https://classroom.9oo91e.qjz9zk/test-link-4");
   EXPECT_FALSE(assignments.at(1)->due);
   EXPECT_FALSE(assignments.at(1)->submissions_state);
 
@@ -1390,7 +1390,7 @@ TEST_F(GlanceablesClassroomClientImplTest, ReturnsCompletedStudentAssignments) {
   EXPECT_EQ(assignments.at(2)->course_work_title,
             "Math assignment - submission graded");
   EXPECT_EQ(assignments.at(2)->link,
-            "https://classroom.google.com/test-link-2");
+            "https://classroom.9oo91e.qjz9zk/test-link-2");
   EXPECT_FALSE(assignments.at(2)->due);
   EXPECT_FALSE(assignments.at(2)->submissions_state);
 
@@ -1421,7 +1421,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Math assignment - missed due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 5},
                   "dueTime": {
                     "hours": 15,
@@ -1434,7 +1434,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-2",
                   "title": "Math assignment - approaching due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-2",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-2",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1447,7 +1447,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-3",
                   "title": "Math assignment - approaching due date, completed",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1460,7 +1460,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-4",
                   "title": "Math assignment - approaching due date two",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-4",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-4",
                   "dueDate": {"year": 2023, "month": 6, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1473,7 +1473,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-5",
                   "title": "Math assignment - approaching due date three",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-5",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-5",
                   "dueDate": {"year": 2023, "month": 5, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1530,7 +1530,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
   EXPECT_EQ(assignments.at(0)->course_work_title,
             "Math assignment - approaching due date");
   EXPECT_EQ(assignments.at(0)->link,
-            "https://classroom.google.com/test-link-2");
+            "https://classroom.9oo91e.qjz9zk/test-link-2");
   EXPECT_EQ(FormatTimeAsString(assignments.at(0)->due.value()),
             "2023-04-25T15:09:25.250Z");
   EXPECT_FALSE(assignments.at(0)->submissions_state);
@@ -1539,7 +1539,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
   EXPECT_EQ(assignments.at(1)->course_work_title,
             "Math assignment - approaching due date three");
   EXPECT_EQ(assignments.at(1)->link,
-            "https://classroom.google.com/test-link-5");
+            "https://classroom.9oo91e.qjz9zk/test-link-5");
   EXPECT_EQ(FormatTimeAsString(assignments.at(1)->due.value()),
             "2023-05-25T15:09:25.250Z");
   EXPECT_FALSE(assignments.at(1)->submissions_state);
@@ -1548,7 +1548,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
   EXPECT_EQ(assignments.at(2)->course_work_title,
             "Math assignment - approaching due date two");
   EXPECT_EQ(assignments.at(2)->link,
-            "https://classroom.google.com/test-link-4");
+            "https://classroom.9oo91e.qjz9zk/test-link-4");
   EXPECT_EQ(FormatTimeAsString(assignments.at(2)->due.value()),
             "2023-06-25T15:09:25.250Z");
   EXPECT_FALSE(assignments.at(2)->submissions_state);
@@ -1580,7 +1580,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Math assignment - missed due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 3, "day": 20},
                   "dueTime": {
                     "hours": 15,
@@ -1593,7 +1593,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-2",
                   "title": "Math assignment - approaching due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-2",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-2",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1606,7 +1606,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-3",
                   "title": "Math assignment - missed due date, completed",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3",
                   "dueDate": {"year": 2023, "month": 4, "day": 5},
                   "dueTime": {
                     "hours": 15,
@@ -1619,7 +1619,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-4",
                   "title": "Math assignment - missed due date, turned in",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-4",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-4",
                   "dueDate": {"year": 2023, "month": 4, "day": 5},
                   "dueTime": {
                     "hours": 15,
@@ -1632,7 +1632,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-5",
                   "title": "Math assignment - missed due date two",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-5",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-5",
                   "dueDate": {"year": 2023, "month": 4, "day": 5},
                   "dueTime": {
                     "hours": 15,
@@ -1645,7 +1645,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-6",
                   "title": "Math assignment - missed due date three",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-6",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-6",
                   "dueDate": {"year": 2023, "month": 3, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1707,7 +1707,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
   EXPECT_EQ(assignments.at(0)->course_work_title,
             "Math assignment - missed due date two");
   EXPECT_EQ(assignments.at(0)->link,
-            "https://classroom.google.com/test-link-5");
+            "https://classroom.9oo91e.qjz9zk/test-link-5");
   EXPECT_EQ(FormatTimeAsString(assignments.at(0)->due.value()),
             "2023-04-05T15:09:25.250Z");
   EXPECT_FALSE(assignments.at(0)->submissions_state);
@@ -1716,7 +1716,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
   EXPECT_EQ(assignments.at(1)->course_work_title,
             "Math assignment - missed due date three");
   EXPECT_EQ(assignments.at(1)->link,
-            "https://classroom.google.com/test-link-6");
+            "https://classroom.9oo91e.qjz9zk/test-link-6");
   EXPECT_EQ(FormatTimeAsString(assignments.at(1)->due.value()),
             "2023-03-25T15:09:25.250Z");
   EXPECT_FALSE(assignments.at(1)->submissions_state);
@@ -1725,7 +1725,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
   EXPECT_EQ(assignments.at(2)->course_work_title,
             "Math assignment - missed due date");
   EXPECT_EQ(assignments.at(2)->link,
-            "https://classroom.google.com/test-link-1");
+            "https://classroom.9oo91e.qjz9zk/test-link-1");
   EXPECT_EQ(FormatTimeAsString(assignments.at(2)->due.value()),
             "2023-03-20T15:09:25.250Z");
   EXPECT_FALSE(assignments.at(2)->submissions_state);
@@ -1757,14 +1757,14 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Math assignment",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "creationTime": "2023-03-10T15:09:25.250Z"
                 },
                 {
                   "id": "course-work-item-2",
                   "title": "Math assignment - with due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-2",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-2",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1777,20 +1777,20 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-3",
                   "title": "Math assignment - submission graded",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3"
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3"
                 },
                 {
                   "id": "course-work-item-4",
                   "title": "Math assignment one",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-4",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-4",
                   "creationTime": "2023-03-20T15:09:25.250Z"
                 },
                 {
                   "id": "course-work-item-5",
                   "title": "Math assignment two",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-5",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-5",
                   "creationTime": "2023-03-15T15:09:25.250Z"
                 }
               ]
@@ -1840,21 +1840,21 @@ TEST_F(GlanceablesClassroomClientImplTest,
   EXPECT_EQ(assignments.at(0)->course_title, "Active Course 1");
   EXPECT_EQ(assignments.at(0)->course_work_title, "Math assignment one");
   EXPECT_EQ(assignments.at(0)->link,
-            "https://classroom.google.com/test-link-4");
+            "https://classroom.9oo91e.qjz9zk/test-link-4");
   EXPECT_FALSE(assignments.at(0)->due);
   EXPECT_FALSE(assignments.at(0)->submissions_state);
 
   EXPECT_EQ(assignments.at(1)->course_title, "Active Course 1");
   EXPECT_EQ(assignments.at(1)->course_work_title, "Math assignment two");
   EXPECT_EQ(assignments.at(1)->link,
-            "https://classroom.google.com/test-link-5");
+            "https://classroom.9oo91e.qjz9zk/test-link-5");
   EXPECT_FALSE(assignments.at(1)->due);
   EXPECT_FALSE(assignments.at(1)->submissions_state);
 
   EXPECT_EQ(assignments.at(2)->course_title, "Active Course 1");
   EXPECT_EQ(assignments.at(2)->course_work_title, "Math assignment");
   EXPECT_EQ(assignments.at(2)->link,
-            "https://classroom.google.com/test-link-1");
+            "https://classroom.9oo91e.qjz9zk/test-link-1");
   EXPECT_FALSE(assignments.at(2)->due);
   EXPECT_FALSE(assignments.at(2)->submissions_state);
 
@@ -1927,7 +1927,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Math assignment - missed due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 5},
                   "dueTime": {
                     "hours": 15,
@@ -1940,7 +1940,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-2",
                   "title": "Math assignment - approaching due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-2",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-2",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1953,7 +1953,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-3",
                   "title": "Math assignment - approaching due date, completed",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -1993,7 +1993,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "student-course-work-item-1",
                   "title": "Math assignment - missed due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 5},
                   "dueTime": {
                     "hours": 15,
@@ -2011,7 +2011,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "student-course-work-item-1",
                   "title": "Math assignment - missed due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 5},
                   "dueTime": {
                     "hours": 15,
@@ -2024,7 +2024,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "student-course-work-item-2",
                   "title": "Math assignment - approaching due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-2",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-2",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2283,7 +2283,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "student-course-work-item-1",
                   "title": "Math assignment - missed due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 5},
                   "dueTime": {
                     "hours": 15,
@@ -2386,7 +2386,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Math assignment - approaching due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2408,7 +2408,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Final assignment",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2537,7 +2537,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Math assignment - approaching due date",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2559,7 +2559,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Final assignment",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2647,7 +2647,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Assignment 1",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2660,7 +2660,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-2",
                   "title": "Assignment 2",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 16,
@@ -2679,7 +2679,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-4",
                   "title": "Assignment 4",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 16,
@@ -2793,7 +2793,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Assignment 1",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2806,7 +2806,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-2",
                   "title": "Assignment 2",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 16,
@@ -2824,7 +2824,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-3",
                   "title": "Assignment 3",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 17,
@@ -2837,7 +2837,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Assignment 1",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2856,7 +2856,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-4",
                   "title": "Assignment 4",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2971,7 +2971,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Assignment 1",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -2984,7 +2984,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-2",
                   "title": "Assignment 2",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 16,
@@ -3002,7 +3002,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Assignment 1",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -3015,7 +3015,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-3",
                   "title": "Assignment 3",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 17,
@@ -3033,7 +3033,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-4",
                   "title": "Assignment 4",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -3127,7 +3127,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Assignment 1",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -3140,7 +3140,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-2",
                   "title": "Assignment 2",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 16,
@@ -3158,7 +3158,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-1",
                   "title": "Assignment 1",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -3171,7 +3171,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-3",
                   "title": "Assignment 3",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 17,
@@ -3189,7 +3189,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-3",
                   "title": "Assignment 3",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-1",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-1",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 15,
@@ -3202,7 +3202,7 @@ TEST_F(GlanceablesClassroomClientImplTest,
                   "id": "course-work-item-4",
                   "title": "Assignment 4",
                   "state": "PUBLISHED",
-                  "alternateLink": "https://classroom.google.com/test-link-3",
+                  "alternateLink": "https://classroom.9oo91e.qjz9zk/test-link-3",
                   "dueDate": {"year": 2023, "month": 4, "day": 25},
                   "dueTime": {
                     "hours": 17,

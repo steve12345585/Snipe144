@@ -67,9 +67,9 @@ void VerifyReturnToAppButtonInfo(
 }
 
 // Used for verifying displayed url.
-const std::string kMeetTestUrl = "https://meet.google.com/abc-xyz/ab-123";
+const std::string kMeetTestUrl = "https://meet.9oo91e.qjz9zk/abc-xyz/ab-123";
 const std::u16string kExpectedMeetDisplayedUrl =
-    u"meet.google.com/abc-xyz/ab-123";
+    u"meet.9oo91e.qjz9zk/abc-xyz/ab-123";
 
 }  // namespace
 

@@ -74,13 +74,13 @@ constexpr auto kStudentAssignmentsListTypeToLabel =
          {StudentAssignmentsListType::kDone,
           IDS_GLANCEABLES_CLASSROOM_STUDENT_DONE_LIST_NAME}});
 
-constexpr char kClassroomHomePage[] = "https://classroom.google.com/u/0/h";
+constexpr char kClassroomHomePage[] = "https://classroom.9oo91e.qjz9zk/u/0/h";
 constexpr char kClassroomWebUIAssignedUrl[] =
-    "https://classroom.google.com/u/0/a/not-turned-in/all";
+    "https://classroom.9oo91e.qjz9zk/u/0/a/not-turned-in/all";
 constexpr char kClassroomWebUIMissingUrl[] =
-    "https://classroom.google.com/u/0/a/missing/all";
+    "https://classroom.9oo91e.qjz9zk/u/0/a/missing/all";
 constexpr char kClassroomWebUIDoneUrl[] =
-    "https://classroom.google.com/u/0/a/turned-in/all";
+    "https://classroom.9oo91e.qjz9zk/u/0/a/turned-in/all";
 
 constexpr char kLastSelectedAssignmentsListPref[] =
     "ash.glanceables.classroom.student.last_selected_assignments_list";

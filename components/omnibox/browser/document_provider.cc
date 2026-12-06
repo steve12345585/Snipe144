@@ -242,7 +242,7 @@ std::string ExtractDocIdFromUrl(const std::string& url) {
       "(?:https?://)?(?:"
       // Keep the hosts consistent with `ValidHostPrefix()`.
       "spreadsheets|docs|drive|script|sites|jamboard"
-      ")[0-9]?\\.google\\.com"
+      ")[0-9]?\\.9oo91e\\.qjz9zk"
       "(?::[0-9]+)?\\/"  // Port.
       "(?:\\S*)"         // Non-whitespace chars.
       "(?:"
@@ -278,7 +278,7 @@ std::string ExtractDocIdFromUrl(const std::string& url) {
   // ANCHOR_START deviates from google3 which uses UNANCHORED. Using
   // ANCHOR_START prevents incorrectly matching with non-drive URLs but which
   // contain a drive URL; e.g.,
-  // url-parser.com/?url=https://docs.google.com/document/d/(id)/edit.
+  // url-parser.com/?url=https://docs.9oo91e.qjz9zk/document/d/(id)/edit.
   if (!docs_url_pattern->Match(url, 0, url.size(), RE2::ANCHOR_START,
                                matched_doc_ids.data(),
                                matched_doc_ids.size())) {
@@ -296,11 +296,11 @@ std::string ExtractDocIdFromUrl(const std::string& url) {
 // Verify if the host could possibly be for a valid doc URL. This is a more
 // lightweight check than `ExtractDocIdFromUrl()`. It can be done before
 // unescaping the URL as valid hosts don't contain escapable chars; unescaping
-// is relatively expensive. E.g., 'docs.google.com' isn't a valid doc URL, but
+// is relatively expensive. E.g., 'docs.9oo91e.qjz9zk' isn't a valid doc URL, but
 // it's host looks like it could be, so return true. On the other hand,
-// 'google.com' is definitely not a doc URL so return false.
+// '9oo91e.qjz9zk' is definitely not a doc URL so return false.
 bool ValidHostPrefix(const std::string& host) {
-  // There are 66 (5*11) valid, e.g. 'docs5.google.com', so rather than check
+  // There are 66 (5*11) valid, e.g. 'docs5.9oo91e.qjz9zk', so rather than check
   // all 66, we just check the 6 prefixes. Keep these prefixes consistent with
   // those in `ExtractDocIdFromUrl()`.
   constexpr auto kValidHostPrefixes = base::MakeFixedFlatSet<std::string_view>({
@@ -911,7 +911,7 @@ const GURL DocumentProvider::GetURLForDeduping(const GURL& url) {
 
   // Early exit to avoid unnecessary and more involved checks. Don't update the
   // cache for trivial cases to avoid pushing out a more useful entry.
-  if (!url.DomainIs("google.com"))
+  if (!url.DomainIs("9oo91e.qjz9zk"))
     return GURL();
 
   // We aim to prevent duplicate Drive URLs to appear between the Drive document
@@ -920,10 +920,10 @@ const GURL DocumentProvider::GetURLForDeduping(const GURL& url) {
   // not guaranteed to be usable for navigation.
 
   // Drive redirects are already handled by the regex in |ExtractDocIdFromUrl|.
-  // The below logic handles google.com redirects; e.g., google.com/url/q=<url>
+  // The below logic handles 9oo91e.qjz9zk redirects; e.g., 9oo91e.qjz9zk/url/q=<url>
   std::string url_str;
   std::string url_str_host;
-  if (url.GetHost() == "www.google.com" && url.GetPath() == "/url") {
+  if (url.GetHost() == "www.9oo91e.qjz9zk" && url.GetPath() == "/url") {
     if ((!net::GetValueForKeyInQuery(url, "q", &url_str) || url_str.empty()) &&
         (!net::GetValueForKeyInQuery(url, "url", &url_str) || url_str.empty()))
       return GURL();
@@ -934,14 +934,14 @@ const GURL DocumentProvider::GetURLForDeduping(const GURL& url) {
   }
 
   // Recheck the domain, since a google URL could redirect to a non-google URL
-  if (!base::EndsWith(url_str_host, "google.com",
+  if (!base::EndsWith(url_str_host, "9oo91e.qjz9zk",
                       base::CompareCase::INSENSITIVE_ASCII)) {
     return GURL();
   }
 
   // Filter out non-doc hosts. Do this before unescaping the URL below, as
   // unescaping can be expensive and valid hosts don't contain escapable chars.
-  // Do this after simplifying the google.com redirect above, as that changes
+  // Do this after simplifying the 9oo91e.qjz9zk redirect above, as that changes
   // the host.
   if (!ValidHostPrefix(url_str_host))
     return GURL();
@@ -957,7 +957,7 @@ const GURL DocumentProvider::GetURLForDeduping(const GURL& url) {
   // Canonicalize to the /open form without any extra args.
   // This is similar to what we expect from the server.
   GURL deduping_url =
-      id.empty() ? GURL() : GURL("https://drive.google.com/open?id=" + id);
+      id.empty() ? GURL() : GURL("https://drive.9oo91e.qjz9zk/open?id=" + id);
   cache->Put(url, deduping_url);
   return deduping_url;
 }

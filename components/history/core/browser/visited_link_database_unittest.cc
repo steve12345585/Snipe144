@@ -59,7 +59,7 @@ class VisitedLinkDatabaseTest : public testing::Test,
   URLID PopulateURLTable() {
     // Add a row to the URLDatabase to reference in the
     // VisitedLinkDatabase.
-    const GURL url("http://www.google.com/");
+    const GURL url("http://www.9oo91e.qjz9zk/");
     URLRow url_row(url);
     url_row.set_title(u"Google");
     url_row.set_visit_count(4);
@@ -81,14 +81,14 @@ class VisitedLinkDatabaseTest : public testing::Test,
 // VisitedLinkDatabase.
 TEST_F(VisitedLinkDatabaseTest, AddVisitedLink) {
   // Add two rows to the VisitedLinkDatabase.
-  const GURL top_level_url1("http://docs.google.com/");
-  const GURL frame_url1("http://meet.google.com/");
+  const GURL top_level_url1("http://docs.9oo91e.qjz9zk/");
+  const GURL frame_url1("http://meet.9oo91e.qjz9zk/");
   VisitedLinkID row1_id = AddVisitedLink(GetLinkURLID(), top_level_url1,
                                          frame_url1, /*visit_count=*/1);
   EXPECT_TRUE(row1_id);
 
-  const GURL top_level_url2("http://mail.google.com/");
-  const GURL frame_url2("http://mail.google.com/");
+  const GURL top_level_url2("http://mail.9oo91e.qjz9zk/");
+  const GURL frame_url2("http://mail.9oo91e.qjz9zk/");
   VisitedLinkID row2_id = AddVisitedLink(GetLinkURLID(), top_level_url2,
                                          frame_url2, /*visit_count=*/1024);
   EXPECT_TRUE(row2_id);
@@ -116,8 +116,8 @@ TEST_F(VisitedLinkDatabaseTest, AddVisitedLink) {
 
 TEST_F(VisitedLinkDatabaseTest, UpdateVisitedLink) {
   // Add a row to the VisitedLinkDatabase.
-  const GURL top_level_url("http://mail.google.com/");
-  const GURL frame_url("http://maps.google.com/");
+  const GURL top_level_url("http://mail.9oo91e.qjz9zk/");
+  const GURL frame_url("http://maps.9oo91e.qjz9zk/");
   VisitedLinkID row_id = AddVisitedLink(GetLinkURLID(), top_level_url,
                                         frame_url, /*visit_count=*/1);
   EXPECT_TRUE(row_id);

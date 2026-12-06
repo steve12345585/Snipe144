@@ -814,7 +814,7 @@ bool BrowserAccessibilityManagerWin::
 UiaRaiseActiveTextPositionChangedEventFunction
 BrowserAccessibilityManagerWin::GetUiaActiveTextPositionChangedEventFunction() {
   // MSDN
-  // (https://learn.microsoft.com/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiaraiseactivetextpositionchangedevent)
+  // (https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/uiautomationcoreapi/nf-uiautomationcoreapi-uiaraiseactivetextpositionchangedevent)
   // claims this API is fully supported from Win8.1 ownwards, but older
   // versions of this dll on Win10 (e.g., Windows-10-15063 aka. version 1703)
   // don't seem to have the API, which makes chrome.dll fail to load, if

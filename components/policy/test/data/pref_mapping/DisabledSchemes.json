@@ -36,14 +36,14 @@
             "file"
           ],
           "URLBlocklist": [
-            "google.com"
+            "9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "policy.url_blocklist": {
             "value": [
               "file://*",
-              "google.com"
+              "9oo91e.qjz9zk"
             ]
           }
         }

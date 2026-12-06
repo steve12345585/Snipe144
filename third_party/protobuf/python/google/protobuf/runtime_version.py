@@ -3,7 +3,7 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Protobuf Runtime versions and validators.
 
@@ -11,7 +11,7 @@ It should only be accessed by Protobuf gencodes and tests. DO NOT USE it
 elsewhere.
 """
 
-__author__ = 'shaod@google.com (Dennis Shao)'
+__author__ = 'shaod@9oo91e.qjz9zk (Dennis Shao)'
 
 from enum import Enum
 import os

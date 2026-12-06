@@ -19,7 +19,7 @@ BASE_DECLARE_FEATURE(kInstallerDownloader);
 inline constexpr base::FeatureParam<std::string> kLearnMoreUrl(
     &kInstallerDownloader,
     "learn_more_url",
-    "https://support.google.com/chrome/?p=win10_transition");
+    "https://support.9oo91e.qjz9zk/chrome/?p=win10_transition");
 
 // Intentionally defaulted to an empty string. It will either be set by an
 // experiment or a default value will be computed during runtime.

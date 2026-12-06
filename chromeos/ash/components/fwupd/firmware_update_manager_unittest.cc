@@ -71,10 +71,10 @@ const char kFakeUpdateUriForTesting[] =
     "file:///usr/share/fwupd/remotes.d/vendor/firmware/testFirmwarePath-V1.cab";
 const char kFakeUpdateFileNameForTesting[] = "testFirmwarePath-V1.cab";
 const char kChecksumFileUriForTesting[] =
-    "https://storage.googleapis.com/chromeos-localmirror/lvfs/"
+    "https://storage.9oo91eapis.qjz9zk/chromeos-localmirror/lvfs/"
     "firmware.xml.xz.jcat";
 const char kFirmwareFileUriForTesting[] =
-    "https://storage.googleapis.com/chromeos-localmirror/lvfs/"
+    "https://storage.9oo91eapis.qjz9zk/chromeos-localmirror/lvfs/"
     "firmware-07171-test.xml.xz";
 const char kEmptyFileSha256ForTesting[] =
     "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855";

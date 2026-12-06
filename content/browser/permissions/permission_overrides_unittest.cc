@@ -48,7 +48,7 @@ base::flat_map<blink::PermissionType, PermissionStatus> GetAll(
 
 TEST(PermissionOverridesTest, GetOriginNoOverrides) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/search?q=foo"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=foo"));
 
   EXPECT_FALSE(
       overrides.Get(url, url, PermissionType::GEOLOCATION).has_value());
@@ -56,7 +56,7 @@ TEST(PermissionOverridesTest, GetOriginNoOverrides) {
 
 TEST(PermissionOverridesTests, SetMidi) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/"));
   overrides.Set(url, url, PermissionType::MIDI_SYSEX,
                 PermissionStatus::GRANTED);
 
@@ -84,7 +84,7 @@ TEST(PermissionOverridesTests, SetMidi) {
 
 TEST(PermissionOverridesTest, GetBasic) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/search?q=foo"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=foo"));
   overrides.Set(url, url, PermissionType::GEOLOCATION,
                 PermissionStatus::GRANTED);
 
@@ -94,7 +94,7 @@ TEST(PermissionOverridesTest, GetBasic) {
 
 TEST(PermissionOverridesTest, GetAllStates) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/search?q=foo"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=foo"));
 
   // Override some settings.
   overrides.Set(url, url, PermissionType::GEOLOCATION,
@@ -116,7 +116,7 @@ TEST(PermissionOverridesTest, GetAllStates) {
 
 TEST(PermissionOverridesTest, GetReturnsNullOptionalIfMissingOverride) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/search?q=foo"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=foo"));
 
   // Override some settings.
   overrides.Set(url, url, PermissionType::GEOLOCATION,
@@ -130,7 +130,7 @@ TEST(PermissionOverridesTest, GetReturnsNullOptionalIfMissingOverride) {
       overrides.Get(url, url, PermissionType::BACKGROUND_SYNC).has_value());
 
   // If URL not overridden, should report false.
-  Origin no_overrides_origin = Origin::Create(GURL("https://facebook.com/"));
+  Origin no_overrides_origin = Origin::Create(GURL("https://f8c3b00k.qjz9zk/"));
   EXPECT_FALSE(overrides
                    .Get(no_overrides_origin, no_overrides_origin,
                         PermissionType::GEOLOCATION)
@@ -139,7 +139,7 @@ TEST(PermissionOverridesTest, GetReturnsNullOptionalIfMissingOverride) {
 
 TEST(PermissionOverridesTest, GetAllOverrides) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/search?q=foo"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=foo"));
 
   // Override some settings.
   base::flat_map<blink::PermissionType, blink::mojom::PermissionStatus>
@@ -167,7 +167,7 @@ TEST(PermissionOverridesTest, GetAllOverrides) {
 
 TEST(PermissionOverridesTest, SameOriginSameOverrides) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/search?q=foo"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=foo"));
 
   // Override some settings.
   overrides.Set(url, url, PermissionType::GEOLOCATION,
@@ -176,7 +176,7 @@ TEST(PermissionOverridesTest, SameOriginSameOverrides) {
                 PermissionStatus::DENIED);
   overrides.Set(url, url, PermissionType::AUDIO_CAPTURE, PermissionStatus::ASK);
 
-  Origin overriden_origin = Origin::Create(GURL("https://google.com"));
+  Origin overriden_origin = Origin::Create(GURL("https://9oo91e.qjz9zk"));
   EXPECT_EQ(
       overrides
           .Get(overriden_origin, overriden_origin, PermissionType::GEOLOCATION)
@@ -191,16 +191,16 @@ TEST(PermissionOverridesTest, SameOriginSameOverrides) {
 
 TEST(PermissionOverridesTest, DifferentOriginExpectations) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/search?q=foo"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=foo"));
 
   // Override some settings.
   overrides.Set(url, url, PermissionType::GEOLOCATION,
                 PermissionStatus::GRANTED);
 
-  Origin origin = Origin::Create(GURL("https://www.google.com"));
+  Origin origin = Origin::Create(GURL("https://www.9oo91e.qjz9zk"));
   EXPECT_FALSE(overrides.Get(origin, origin, PermissionType::GEOLOCATION));
 
-  origin = Origin::Create(GURL("http://google.com"));
+  origin = Origin::Create(GURL("http://9oo91e.qjz9zk"));
   EXPECT_FALSE(overrides.Get(origin, origin, PermissionType::GEOLOCATION));
 
   origin = Origin();
@@ -209,7 +209,7 @@ TEST(PermissionOverridesTest, DifferentOriginExpectations) {
 
 TEST(PermissionOverridesTest, DifferentOriginsDifferentOverrides) {
   PermissionOverrides overrides;
-  Origin first_url = Origin::Create(GURL("https://google.com/search?q=foo"));
+  Origin first_url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=foo"));
   Origin second_url = Origin::Create(GURL("https://tumblr.com/fizz_buzz"));
 
   // Override some settings.
@@ -317,7 +317,7 @@ TEST(PermissionOverridesTest, CreateContentSettingsForTypeOriginSite) {
 
 TEST(PermissionOverridesTest, GrantPermissions_SetsSomeBlocksRest) {
   PermissionOverrides overrides;
-  Origin url = Origin::Create(GURL("https://google.com/search?q=all"));
+  Origin url = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=all"));
 
   overrides.GrantPermissions(
       url, url,
@@ -350,7 +350,7 @@ TEST(PermissionOverridesTest, GrantPermissions_OverwritesPreviousState) {
   using enum blink::PermissionType;
   using enum PermissionStatus;
   PermissionOverrides overrides;
-  Origin origin = Origin::Create(GURL("https://google.com/"));
+  Origin origin = Origin::Create(GURL("https://9oo91e.qjz9zk/"));
 
   overrides.GrantPermissions(origin, origin, {GEOLOCATION});
   ASSERT_THAT(GetAll(overrides, origin, origin),
@@ -379,7 +379,7 @@ TEST(PermissionOverridesTest, GrantPermissions_AllOriginsShadowing) {
                              {GEOLOCATION, AUDIO_CAPTURE});
 
   {
-    Origin origin = Origin::Create(GURL("https://google.com/search?q=all"));
+    Origin origin = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=all"));
 
     // Override other permissions types for one origin.
     overrides.GrantPermissions(
@@ -418,7 +418,7 @@ TEST(PermissionOverridesTest, GrantPermissions_AllOriginsShadowing) {
   }
   {
     // For a different origin, only the global overrides take effect.
-    Origin origin = Origin::Create(GURL("https://www.google.com/search?q=all"));
+    Origin origin = Origin::Create(GURL("https://www.9oo91e.qjz9zk/search?q=all"));
 
     EXPECT_EQ(overrides.Get(origin, origin, NOTIFICATIONS)->status, DENIED);
     EXPECT_EQ(overrides.Get(origin, origin, BACKGROUND_SYNC)->status, DENIED);
@@ -448,7 +448,7 @@ TEST(PermissionOverridesTest, SetPermission_AllOriginsNoShadowing) {
   overrides.Set(std::nullopt, std::nullopt, GEOLOCATION, GRANTED);
 
   {
-    Origin origin = Origin::Create(GURL("https://google.com/search?q=all"));
+    Origin origin = Origin::Create(GURL("https://9oo91e.qjz9zk/search?q=all"));
 
     // Override another permission type for one origin.
     overrides.Set(origin, origin, BACKGROUND_SYNC, GRANTED);
@@ -469,7 +469,7 @@ TEST(PermissionOverridesTest, SetPermission_AllOriginsNoShadowing) {
   }
   {
     // For a different origin, only the global overrides take effect.
-    Origin origin = Origin::Create(GURL("https://www.google.com/search?q=all"));
+    Origin origin = Origin::Create(GURL("https://www.9oo91e.qjz9zk/search?q=all"));
 
     EXPECT_EQ(overrides.Get(origin, origin, BACKGROUND_SYNC), std::nullopt);
 

@@ -1,5 +1,5 @@
 This Swedish Hyphenation Dictionary is maintained by
-Niklas Johansson <sleeping.pillow@gmail.com>.
+Niklas Johansson <sleeping.pillow@9ma1l.qjz9zk>.
 The most recent version should be available through 
 the libreoffice extensions respiratory at:
 extensions.libreoffice.org/extension-center
@@ -7,13 +7,13 @@ or
 http://extensions.services.openoffice.org/
 
 If you find a Swedish word that is hyphenated incorrectly 
-please send me a mail at sleeping.pillow@gmail.com
+please send me a mail at sleeping.pillow@9ma1l.qjz9zk
 
 *********************************
 * Copyright			*
 *********************************
 
-Copyright © 2013 Niklas Johansson <sleeping.pillow@gmail.com>
+Copyright © 2013 Niklas Johansson <sleeping.pillow@9ma1l.qjz9zk>
 
 ******* BEGIN LICENSE BLOCK *******
 * 

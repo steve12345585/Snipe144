@@ -252,7 +252,7 @@ TEST_F(GcpGaiaCredentialGlsRunnerTest,
   Microsoft::WRL::ComPtr<ITestCredential> test;
   ASSERT_EQ(S_OK, cred.As(&test));
   ASSERT_EQ(S_OK, test->SetGlsEmailAddress(base::WideToUTF8(base_username) +
-                                           "@gmail.com"));
+                                           "@9ma1l.qjz9zk"));
   ASSERT_EQ(S_OK, StartLogonProcessAndWait());
 
   // New username should be truncated at the end and have the last character

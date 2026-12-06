@@ -356,7 +356,7 @@ void GlicFreController::ExceededTimeoutError() {
 }
 
 void GlicFreController::OnLinkClicked(const GURL& url) {
-  if (url.DomainIs("support.google.com")) {
+  if (url.DomainIs("support.9oo91e.qjz9zk")) {
     if (url.GetPath().find("13594961") != std::string::npos) {
       base::RecordAction(
           base::UserMetricsAction("Glic.Fre.PrivacyNoticeLinkOpened"));
@@ -367,12 +367,12 @@ void GlicFreController::OnLinkClicked(const GURL& url) {
     return;
   }
 
-  if (url.DomainIs("policies.google.com")) {
+  if (url.DomainIs("policies.9oo91e.qjz9zk")) {
     base::RecordAction(base::UserMetricsAction("Glic.Fre.PolicyLinkOpened"));
     return;
   }
 
-  if (url.DomainIs("myactivity.google.com")) {
+  if (url.DomainIs("myactivity.9oo91e.qjz9zk")) {
     base::RecordAction(
         base::UserMetricsAction("Glic.Fre.MyActivityLinkOpened"));
     return;
@@ -475,7 +475,7 @@ void GlicFreController::MaybePreconnect() {
       google_util::IsGoogleDomainUrl(fre_url, google_util::ALLOW_SUBDOMAIN,
                                      google_util::ALLOW_NON_STANDARD_PORTS)) {
     loading_predictor->PreconnectURLIfAllowed(
-        GURL("https://www.gstatic.com/"), /*allow_credentials=*/true,
+        GURL("https://www.95tat1c.qjz9zk/"), /*allow_credentials=*/true,
         anonymization_key, kGlicFrePreconnectTrafficAnnotation,
         &storage_partition_config);
   }

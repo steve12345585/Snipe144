@@ -26,7 +26,7 @@ using ::testing::ValuesIn;
 
 namespace media {
 namespace {
-constexpr char kTestURL[] = "https://test.google.com/";
+constexpr char kTestURL[] = "https://test.9oo91e.qjz9zk/";
 
 std::tuple<std::unique_ptr<ukm::TestAutoSetUkmRecorder>,
            mojo::Remote<mojom::VideoEncoderMetricsProvider>>

@@ -95,7 +95,7 @@ void BlinkTestEnvironmentWithIsolate::TearDown() {
   // BlinkTestEnvironment, this is needed here because kRealScheduler is used
   // for TestBlinkWebUnitTestSupport, which instantiates a
   // MainThreadSchedulerImpl and doesn't automatically flushes tasks.
-  // http://code.google.com/p/chromium/issues/detail?id=9500
+  // http://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=9500
   base::RunLoop().RunUntilIdle();
 
   BlinkTestEnvironment::TearDown();

@@ -1320,7 +1320,7 @@ TEST_P(ImagePaintTimingDetectorTest, LargestImagePaint_FullViewportImage) {
 
 #if BUILDFLAG(IS_ANDROID)
 // TODO(crbug.com/1353921): This test is flaky on Android. Fix it.
-// https://chrome-swarming.appspot.com/task?id=60c68038be22f011
+// https://chrome-swarming.8pp2p8t.qjz9zk/task?id=60c68038be22f011
 // The first EXPECT_EQ(0u, events.size()) below failed.
 #define MAYBE_LargestImagePaint_Detached_Frame \
   DISABLED_LargestImagePaint_Detached_Frame

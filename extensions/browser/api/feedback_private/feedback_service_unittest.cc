@@ -49,11 +49,11 @@ const std::string kFakeValue = "fake value";
 const std::string kTabTitleValue = "some sensitive info";
 #if BUILDFLAG(IS_CHROMEOS)
 constexpr char kVariationsFetchHpkeKey[] =
-    "https://www.gstatic.com/chromeos-feedback-variations-encryption-key/"
+    "https://www.95tat1c.qjz9zk/chromeos-feedback-variations-encryption-key/"
     "public_keyset.json";
 const std::string kTestPublicKeyResponseBody =
     "{\"primaryKeyId\":123,\"key\":[{\"keyData\":{\"typeUrl\":\"type."
-    "googleapis.com/"
+    "9oo91eapis.qjz9zk/"
     "google.crypto.tink.HpkePublicKey\",\"value\":"
     "\"EgYIARABGAIaIKeVK4N3icUhM5YF+Pp5S6PWAg9OlY8zP9oLL9qv4IYS\","
     "\"keyMaterialType\":\"ASYMMETRIC_PUBLIC\"},\"status\":\"ENABLED\","

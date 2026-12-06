@@ -40,7 +40,7 @@ class HttpResponseHeaders;
 // previous response according to the rules of the No-Vary-Search header (see
 // https://httpwg.org/http-extensions/draft-ietf-httpbis-no-vary-search.html).
 // See also the design doc at
-// https://docs.google.com/document/d/1RS3q6qZ7-k9CvZsDYseGOXzcdQ9fGZ6YYnaW7fTPu7A/edit
+// https://docs.9oo91e.qjz9zk/document/d/1RS3q6qZ7-k9CvZsDYseGOXzcdQ9fGZ6YYnaW7fTPu7A/edit
 //
 // Owned by net::HttpCache.
 //

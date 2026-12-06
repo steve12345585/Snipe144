@@ -47,7 +47,7 @@ constexpr char kTestActionXml[] = R"(
   </action>
 
   <action name="Action.WithNoTokens">
-    <owner>test@google.com</owner>
+    <owner>test@9oo91e.qjz9zk</owner>
     <description>An action with no variants.</description>
   </action>
 

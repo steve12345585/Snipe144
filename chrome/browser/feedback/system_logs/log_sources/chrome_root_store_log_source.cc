@@ -22,7 +22,7 @@ constexpr char kChromeRootStoreKey[] = "chrome_root_store";
 // Process returned Chrome Root Store certs. Certs that are processed here are
 // (a) compiled into the Chrome binary or (b) from Component Updater, which
 // makes parsing these bytes not a Rule of 2 violation
-// (https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/rule-of-2.md).
+// (https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/security/rule-of-2.md).
 void PopulateChromeRootStoreLogsAsync(
     system_logs::SysLogsSourceCallback callback,
     cert_verifier::mojom::ChromeRootStoreInfoPtr info) {

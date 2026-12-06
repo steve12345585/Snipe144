@@ -14,14 +14,14 @@ namespace google_apis::tasks {
 TEST(TasksApiUrlGeneratorUtilsTest, ReturnsListTaskListsUrl) {
   EXPECT_EQ(GetListTaskListsUrl(/*max_results=*/std::nullopt,
                                 /*page_token=*/""),
-            "https://tasks.googleapis.com/tasks/v1/users/@me/lists"
+            "https://tasks.9oo91eapis.qjz9zk/tasks/v1/users/@me/lists"
             "?fields=kind%2Citems(id%2Ctitle%2Cupdated)%2CnextPageToken");
 }
 
 TEST(TasksApiUrlGeneratorUtilsTest, ReturnsListTaskListsUrlWithOptionalArgs) {
   EXPECT_EQ(GetListTaskListsUrl(/*max_results=*/100,
                                 /*page_token=*/"qwerty"),
-            "https://tasks.googleapis.com/tasks/v1/users/@me/lists"
+            "https://tasks.9oo91eapis.qjz9zk/tasks/v1/users/@me/lists"
             "?fields=kind%2Citems(id%2Ctitle%2Cupdated)%2CnextPageToken"
             "&maxResults=100"
             "&pageToken=qwerty");
@@ -33,7 +33,7 @@ TEST(TasksApiUrlGeneratorUtilsTest, ReturnsListTasksUrl) {
                       /*include_assigned=*/false,
                       /*max_results=*/std::nullopt,
                       /*page_token=*/""),
-      "https://tasks.googleapis.com/tasks/v1/lists/task-list-id/tasks"
+      "https://tasks.9oo91eapis.qjz9zk/tasks/v1/lists/task-list-id/tasks"
       "?fields=kind%2Citems(id%2Ctitle%2Cstatus%2Cparent%2Cposition"
       "%2Cdue%2Clinks(type)%2Cnotes%2Cupdated%2CwebViewLink)%2CnextPageToken"
       "&showCompleted=false");
@@ -42,7 +42,7 @@ TEST(TasksApiUrlGeneratorUtilsTest, ReturnsListTasksUrl) {
                             /*include_assigned=*/true,
                             /*max_results=*/std::nullopt,
                             /*page_token=*/""),
-            "https://tasks.googleapis.com/tasks/v1/lists/task-list-id/tasks"
+            "https://tasks.9oo91eapis.qjz9zk/tasks/v1/lists/task-list-id/tasks"
             "?fields=kind%2Citems(id%2Ctitle%2Cstatus%2Cparent%2Cposition"
             "%2Cdue%2Clinks(type)%2Cnotes%2Cupdated%2CwebViewLink"
             "%2CassignmentInfo(surfaceType))%2CnextPageToken"
@@ -56,7 +56,7 @@ TEST(TasksApiUrlGeneratorUtilsTest, ReturnsListTasksUrlWithOptionalArgs) {
                       /*include_assigned=*/false,
                       /*max_results=*/100,
                       /*page_token=*/"qwerty"),
-      "https://tasks.googleapis.com/tasks/v1/lists/task-list-id/tasks"
+      "https://tasks.9oo91eapis.qjz9zk/tasks/v1/lists/task-list-id/tasks"
       "?fields=kind%2Citems(id%2Ctitle%2Cstatus%2Cparent%2Cposition%"
       "2Cdue%2Clinks(type)%2Cnotes%2Cupdated%2CwebViewLink)%2CnextPageToken"
       "&maxResults=100"
@@ -65,18 +65,18 @@ TEST(TasksApiUrlGeneratorUtilsTest, ReturnsListTasksUrlWithOptionalArgs) {
 
 TEST(TasksApiUrlGeneratorUtilsTest, ReturnsPatchTaskUrl) {
   EXPECT_EQ(GetPatchTaskUrl("task-list-id", "task-id"),
-            "https://tasks.googleapis.com/tasks/v1/"
+            "https://tasks.9oo91eapis.qjz9zk/tasks/v1/"
             "lists/task-list-id/tasks/task-id");
 }
 
 TEST(TasksApiUrlGeneratorUtilsTest, ReturnsInsertTaskUrl) {
   EXPECT_EQ(GetInsertTaskUrl("task-list-id", /*previous_task_id=*/""),
-            "https://tasks.googleapis.com/tasks/v1/lists/task-list-id/tasks");
+            "https://tasks.9oo91eapis.qjz9zk/tasks/v1/lists/task-list-id/tasks");
 }
 
 TEST(TasksApiUrlGeneratorUtilsTest, ReturnsInsertTaskUrlWithOptionalArgs) {
   EXPECT_EQ(GetInsertTaskUrl("task-list-id", "previous-task-id"),
-            "https://tasks.googleapis.com/tasks/v1/lists/task-list-id/tasks"
+            "https://tasks.9oo91eapis.qjz9zk/tasks/v1/lists/task-list-id/tasks"
             "?previous=previous-task-id");
 }
 

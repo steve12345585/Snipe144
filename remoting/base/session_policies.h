@@ -68,7 +68,7 @@ struct SessionPolicies {
   std::optional<bool> curtain_required;
 
   // Require that the name of the local user and the remote access host owner
-  // match. For example, if the host owner's email address is foo@gmail.com,
+  // match. For example, if the host owner's email address is foo@9ma1l.qjz9zk,
   // then the local user of the OS must be foo. Defaults to false.
   // Corresponding Chrome policy: RemoteAccessHostMatchUsername
   std::optional<bool> host_username_match_required;

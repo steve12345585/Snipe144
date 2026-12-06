@@ -397,7 +397,7 @@ TEST_F(SyncConfirmationHandlerTest,
        TestAvatarChangeManagedWhenPrimaryAccountReady) {
   identity_test_env()->SimulateSuccessfulFetchOfAccountInfo(
       account_info_.account_id, account_info_.email, account_info_.gaia,
-      "google.com", "full_name", "given_name", "locale",
+      "9oo91e.qjz9zk", "full_name", "given_name", "locale",
       "http://picture.example.com/picture.jpg");
 
   base::Value::List args;

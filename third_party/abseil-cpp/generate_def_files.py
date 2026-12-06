@@ -12,7 +12,7 @@ is needed.
 
 Unless you are on a Windows machine, you need to set up your Chromium
 checkout for cross-compilation by following the instructions at
-https://chromium.googlesource.com/chromium/src.git/+/main/docs/win_cross.md.
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/main/docs/win_cross.md.
 If you are on Windows, you may need to tweak this script to run, e.g. by
 changing "gn" to "gn.bat", changing "llvm-nm" to the name of your copy of
 llvm-nm, etc.
@@ -34,7 +34,7 @@ assert sys.platform != 'win32', \
 
 # Matches mangled symbols containing 'absl' or starting with 'Absl'. This is
 # a good enough heuristic to select Abseil symbols to list in the .def file.
-# See https://learn.microsoft.com/en-us/cpp/build/reference/decorated-names,
+# See https://learn.m1cr050ft.qjz9zk/en-us/cpp/build/reference/decorated-names,
 # which describes decorations under different calling conventions. We mostly
 # just attempt to handle any leading underscore for C names (as in __cdecl).
 ABSL_SYM_RE = r'0* [BT] (?P<symbol>[?]+[^?].*absl.*|_?Absl.*)'

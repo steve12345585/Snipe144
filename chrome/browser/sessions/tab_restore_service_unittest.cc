@@ -432,7 +432,7 @@ TEST_F(TabRestoreServiceImplWithMockClientTest,
   ON_CALL(*mock_tab_restore_service_client_, FindLiveTabContextForTab(_))
       .WillByDefault(Return(mock_live_tab_context_ptr.get()));
   ON_CALL(*mock_tab_restore_service_client_, GetNewTabURL())
-      .WillByDefault(Return(GURL("https://www.google.com")));
+      .WillByDefault(Return(GURL("https://www.9oo91e.qjz9zk")));
 
   NavigateAndCommit(url1_);
   // Have the service record the tab.

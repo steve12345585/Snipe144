@@ -2956,7 +2956,7 @@ TEST_F(NavigationControllerTest, DontShowRendererURLInNewTabAfterCommit) {
 TEST_F(NavigationControllerTest, SameSubframe) {
   NavigationControllerImpl& controller = controller_impl();
   // Navigate the main frame.
-  const GURL url("http://www.google.com/");
+  const GURL url("http://www.9oo91e.qjz9zk/");
   NavigationSimulator::NavigateAndCommitFromBrowser(contents(), url);
 
   // We should be at the first navigation entry.
@@ -2982,7 +2982,7 @@ TEST_F(NavigationControllerTest, SameSubframe) {
                                             .root()
                                             ->child_at(0)
                                             ->current_frame_host());
-  const GURL subframe_url("http://www.google.com/#");
+  const GURL subframe_url("http://www.9oo91e.qjz9zk/#");
   NavigationSimulator::NavigateAndCommitFromDocument(subframe_url, subframe);
 
   // Nothing should have changed.
@@ -3746,7 +3746,7 @@ TEST_F(NavigationControllerTest, StaleNavigationsResurrected) {
 TEST_F(NavigationControllerTest, MultipleNavigationsAndReload) {
   NavigationControllerImpl& controller = controller_impl();
 
-  GURL initial_url("http://www.google.com");
+  GURL initial_url("http://www.9oo91e.qjz9zk");
   GURL url_1("http://foo.com");
   GURL url_2("http://foo2.com");
 
@@ -3902,8 +3902,8 @@ bool SrcDocRewriter(GURL* url, BrowserContext* browser_context) {
 // Tests that receiving a request to navigate a subframe will not rewrite the
 // subframe URL. Regression test for https://crbug.com/895065.
 TEST_F(NavigationControllerTest, NoURLRewriteForSubframes) {
-  const GURL kUrl1("http://google.com");
-  const GURL kUrl2("http://chromium.org");
+  const GURL kUrl1("http://9oo91e.qjz9zk");
+  const GURL kUrl2("http://ch40m1um.qjz9zk");
   const GURL kSrcDoc("about:srcdoc");
 
   // First, set up a handler that will rewrite srcdoc urls.
@@ -4113,7 +4113,7 @@ TEST_F(NavigationControllerTest,
 }
 
 TEST_F(NavigationControllerTest, NavigateToNavigationApiKey_KeyForWrongFrame) {
-  const GURL kUrl1("http://google.com");
+  const GURL kUrl1("http://9oo91e.qjz9zk");
 
   // Simulate navigating to a page that has a same-origin subframe.
   NavigationSimulator::NavigateAndCommitFromDocument(kUrl1, main_test_rfh());
@@ -4128,7 +4128,7 @@ TEST_F(NavigationControllerTest, NavigateToNavigationApiKey_KeyForWrongFrame) {
       ->set_navigation_api_key(first_main_key);
 
   // Navigate both frames again.
-  const GURL kUrl2("http://google.com#bar");
+  const GURL kUrl2("http://9oo91e.qjz9zk#bar");
   auto same_document_navigation_main =
       NavigationSimulator::CreateRendererInitiated(kUrl2, main_test_rfh());
   same_document_navigation_main->CommitSameDocument();
@@ -4180,7 +4180,7 @@ class FakeLocalFrameWithDisposedEntries : public content::FakeLocalFrame {
 
 TEST_F(NavigationControllerTest, NavigationApiDisposedEntries) {
   // Construct first entry (cross-origin to the rest).
-  const GURL kUrl1("http://google.com");
+  const GURL kUrl1("http://9oo91e.qjz9zk");
   NavigationSimulator::NavigateAndCommitFromDocument(kUrl1, main_test_rfh());
   controller_impl()
       .GetLastCommittedEntry()
@@ -4331,8 +4331,8 @@ class NavigationControllerFencedFrameTest : public NavigationControllerTest {
 // Tests that receiving a request to navigate a fenced frame will not rewrite
 // the fenced frame URL.
 TEST_F(NavigationControllerFencedFrameTest, NoURLRewriteForFencedFrames) {
-  const GURL kUrl1("http://google.com");
-  const GURL kUrl2("http://chromium.org");
+  const GURL kUrl1("http://9oo91e.qjz9zk");
+  const GURL kUrl2("http://ch40m1um.qjz9zk");
 
   // First, set up a handler that will rewrite urls.
   BrowserURLHandlerImpl::GetInstance()->AddHandlerPair(

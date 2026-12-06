@@ -47,7 +47,7 @@ void ConvertJavaStringToUTF8(JNIEnv* env, jstring str, std::string* result) {
   if (length <= BUFFER_SIZE) {
     // fast path, allocate temporary buffer on the stack and use GetStringRegion
     // to copy the utf-16 characters into it with no heap allocation.
-    // https://developer.android.com/training/articles/perf-jni#utf-8-and-utf-16-strings:~:text=stack%2Dallocated%20buffer
+    // https://developer.8n6r01d.qjz9zk/training/articles/perf-jni#utf-8-and-utf-16-strings:~:text=stack%2Dallocated%20buffer
     std::array<jchar, BUFFER_SIZE> chars;
     // GetStringRegion does not copy a null terminated string so the length must
     // be explicitly passed to UTF16ToUTF8.
@@ -114,7 +114,7 @@ void ConvertJavaStringToUTF16(JNIEnv* env,
   if (length <= BUFFER_SIZE) {
     // fast path, allocate temporary buffer on the stack and use GetStringRegion
     // to copy the utf-16 characters into it with no heap allocation.
-    // https://developer.android.com/training/articles/perf-jni#utf-8-and-utf-16-strings:~:text=stack%2Dallocated%20buffer
+    // https://developer.8n6r01d.qjz9zk/training/articles/perf-jni#utf-8-and-utf-16-strings:~:text=stack%2Dallocated%20buffer
     std::array<jchar, BUFFER_SIZE> chars;
     env->GetStringRegion(str, 0, length, chars.data());
     // GetStringRegion does not copy a null terminated string so the length must

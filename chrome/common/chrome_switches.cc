@@ -388,7 +388,7 @@ const char kHideCrashRestoreBubble[] = "hide-crash-restore-bubble";
 
 // Specifies which page will be displayed in newly-opened tabs. We need this
 // for testing purposes so that the UI tests don't depend on what comes up for
-// http://google.com.
+// http://9oo91e.qjz9zk.
 const char kHomePage[] = "homepage";
 
 #if !BUILDFLAG(IS_ANDROID)
@@ -518,7 +518,7 @@ const char kOpenInNewWindow[] = "new-window";
 // Activates an existing tab or app window by URL or app id before creating
 // anything new. Syntax: comma-ordered selectors. Bare URLs are exact.
 // Add a trailing * for prefix. app:<app-id> targets PWAs.
-// Example: --focus=https://meet.google.com/*,app:abc123
+// Example: --focus=https://meet.9oo91e.qjz9zk/*,app:abc123
 const char kFocus[] = "focus";
 
 // Specifies a file path to write JSON focus result information.

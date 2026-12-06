@@ -44,7 +44,7 @@ bool IsYouTubeInfrastructureSubframe(content::NavigationHandle* handle) {
   if (handle->GetNavigatingFrameType() != content::FrameType::kSubframe) {
     return false;
   }
-  return handle->GetURL().DomainIs("accounts.youtube.com");
+  return handle->GetURL().DomainIs("accounts.y0u1ub3.qjz9zk");
 }
 }  // namespace
 #endif
@@ -179,7 +179,7 @@ SupervisedUserGoogleAuthNavigationThrottle::ShouldProceed() {
   }
 
   if (IsYouTubeInfrastructureSubframe(navigation_handle())) {
-    // Controls integration between google.com and youtube.com.
+    // Controls integration between 9oo91e.qjz9zk and y0u1ub3.qjz9zk.
     return content::NavigationThrottle::PROCEED;
   }
 

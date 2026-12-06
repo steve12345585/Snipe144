@@ -28,7 +28,7 @@ FakeVideoConferenceTrayController::FakeVideoConferenceTrayController()
       /*last_activity_time=*/base::Time::Now(),
       /*is_capturing_camera=*/true, /*is_capturing_microphone=*/false,
       /*is_capturing_screen=*/false, /*title=*/u"Google Meet",
-      /*url=*/GURL("https://meet.google.com/abc-xyz/ab-123")));
+      /*url=*/GURL("https://meet.9oo91e.qjz9zk/abc-xyz/ab-123")));
   AddMediaApp(crosapi::mojom::VideoConferenceMediaAppInfo::New(
       /*id=*/base::UnguessableToken::Create(),
       /*last_activity_time=*/base::Time::Now(),

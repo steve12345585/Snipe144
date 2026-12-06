@@ -13,7 +13,7 @@ BASE_FEATURE(kProtoDBSharedMigration, base::FEATURE_ENABLED_BY_DEFAULT);
 // may be lost in case of operating system or power failure (note: a mere
 // process crash wouldn't prevent a write from completing), but leveldb_proto
 // clients don't have strong persistence requirements (see
-// https://docs.google.com/document/d/1nd74W_uUZrU0sOFjWO9xyxFhQPIR1uBcJyoRWkw0_LA/edit?usp=sharing).
+// https://docs.9oo91e.qjz9zk/document/d/1nd74W_uUZrU0sOFjWO9xyxFhQPIR1uBcJyoRWkw0_LA/edit?usp=sharing).
 // Database corruption is not a concern due to leveldb's journaling system. More
 // details at
 // https://github.com/google/leveldb/blob/main/doc/index.md#synchronous-writes.

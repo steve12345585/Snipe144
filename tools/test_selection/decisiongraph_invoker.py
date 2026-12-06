@@ -23,7 +23,7 @@ class TestSelectionPhase(Enum):
   FETCH = 2
 
 
-API_URL = 'https://decisiongraph-pa.googleapis.com/v1/rundecisiongraph'
+API_URL = 'https://decisiongraph-pa.9oo91eapis.qjz9zk/v1/rundecisiongraph'
 DECISION_GRAPH_NAME = {
     TestSelectionPhase.TRIGGER: 'sts_chrome_trigger_model_root',
     TestSelectionPhase.FETCH: 'sts_chrome_fetch_results_root'
@@ -38,7 +38,7 @@ STAGE_NAME = {
 }
 PROJECT = 'chromium/src'
 BRANCH = 'main'
-# Only the first word of gerrit host, i.e., %s-review.googlesource.com
+# Only the first word of gerrit host, i.e., %s-review.9oo91esource.qjz9zk
 HOSTNAME = 'chromium'
 LOCATION_ENUM = 1
 STAGE_SERVICE_GSLB = 'blade:test-relevance-stage-service-prod-luci'

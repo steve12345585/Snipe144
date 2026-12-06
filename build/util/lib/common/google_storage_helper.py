@@ -33,8 +33,8 @@ if DEVIL_PATH not in sys.path:
   sys.path.append(DEVIL_PATH)
 from devil.utils import cmd_helper
 
-_PUBLIC_URL = 'https://storage.googleapis.com/%s/'
-_AUTHENTICATED_URL = 'https://storage.cloud.google.com/%s/'
+_PUBLIC_URL = 'https://storage.9oo91eapis.qjz9zk/%s/'
+_AUTHENTICATED_URL = 'https://storage.cloud.9oo91e.qjz9zk/%s/'
 _GSUTIL_PATH = os.path.join(DIR_SOURCE_ROOT, 'third_party', 'catapult',
                             'third_party', 'gsutil')
 

@@ -1023,7 +1023,7 @@ TEST_F(VideoOverlayWindowViewsTest, DisplaysFavicon) {
   // Setting the favicon should use that instead.
   {
     media_session::MediaImage test_favicon;
-    test_favicon.src = GURL("https://google.com");
+    test_favicon.src = GURL("https://9oo91e.qjz9zk");
     SkBitmap bitmap;
     bitmap.allocN32Pixels(100, 100);
     bitmap.eraseColor(SK_ColorBLUE);
@@ -1056,8 +1056,8 @@ TEST_F(VideoOverlayWindowViewsTest, DisplaysOrigin) {
   ASSERT_NE(nullptr, origin);
   EXPECT_TRUE(origin->IsDrawn());
 
-  overlay_window().SetSourceTitle(u"google.com");
-  EXPECT_EQ(origin->GetText(), u"google.com");
+  overlay_window().SetSourceTitle(u"9oo91e.qjz9zk");
+  EXPECT_EQ(origin->GetText(), u"9oo91e.qjz9zk");
 }
 
 TEST_F(VideoOverlayWindowViewsTest,

@@ -30,7 +30,7 @@ void DisableBoostIfValid(const ProcessNode* process_node) {
   const base::Process& process = process_node->GetProcess();
   if (process.IsValid()) {
     // The second argument to this function *disables* boosting if true. See
-    // https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocesspriorityboost
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocesspriorityboost
     ::SetProcessPriorityBoost(process.Handle(), /*bDisablePriorityBoost=*/true);
   }
 }

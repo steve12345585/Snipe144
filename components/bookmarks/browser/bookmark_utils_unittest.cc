@@ -121,7 +121,7 @@ class SuggestFolderClient : public TestBookmarkClient {
 TEST_F(BookmarkUtilsTest, GetBookmarksMatchingPropertiesWordPhraseQuery) {
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   const BookmarkNode* node1 = model->AddURL(model->other_node(), 0, u"foo bar",
-                                            GURL("http://www.google.com"));
+                                            GURL("http://www.9oo91e.qjz9zk"));
   const BookmarkNode* node2 = model->AddURL(model->other_node(), 0, u"baz buz",
                                             GURL("http://www.cnn.com"));
   const BookmarkNode* folder1 =
@@ -160,15 +160,15 @@ TEST_F(BookmarkUtilsTest, GetBookmarksMatchingPropertiesWordPhraseQuery) {
 TEST_F(BookmarkUtilsTest, GetBookmarksMatchingPropertiesUrl) {
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   const BookmarkNode* node1 = model->AddURL(model->other_node(), 0, u"Google",
-                                            GURL("https://www.google.com/"));
+                                            GURL("https://www.9oo91e.qjz9zk/"));
   model->AddURL(model->other_node(), 0, u"Google Calendar",
-                GURL("https://www.google.com/calendar"));
+                GURL("https://www.9oo91e.qjz9zk/calendar"));
 
   model->AddFolder(model->other_node(), 0, u"Folder");
 
   QueryFields query;
   query.url = std::make_unique<std::u16string>();
-  *query.url = u"https://www.google.com/";
+  *query.url = u"https://www.9oo91e.qjz9zk/";
   EXPECT_THAT(GetBookmarksMatchingProperties(model.get(), query, 100),
               UnorderedElementsAre(node1));
 
@@ -184,9 +184,9 @@ TEST_F(BookmarkUtilsTest, GetBookmarksMatchingPropertiesUrl) {
 TEST_F(BookmarkUtilsTest, GetBookmarksMatchingPropertiesTitle) {
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   const BookmarkNode* node1 = model->AddURL(model->other_node(), 0, u"Google",
-                                            GURL("https://www.google.com/"));
+                                            GURL("https://www.9oo91e.qjz9zk/"));
   model->AddURL(model->other_node(), 0, u"Google Calendar",
-                GURL("https://www.google.com/calendar"));
+                GURL("https://www.9oo91e.qjz9zk/calendar"));
 
   const BookmarkNode* folder1 =
       model->AddFolder(model->other_node(), 0, u"Folder");
@@ -210,9 +210,9 @@ TEST_F(BookmarkUtilsTest, GetBookmarksMatchingPropertiesTitle) {
 TEST_F(BookmarkUtilsTest, GetBookmarksMatchingPropertiesConjunction) {
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   const BookmarkNode* node1 = model->AddURL(model->other_node(), 0, u"Google",
-                                            GURL("https://www.google.com/"));
+                                            GURL("https://www.9oo91e.qjz9zk/"));
   model->AddURL(model->other_node(), 0, u"Google Calendar",
-                GURL("https://www.google.com/calendar"));
+                GURL("https://www.9oo91e.qjz9zk/calendar"));
 
   model->AddFolder(model->other_node(), 0, u"Folder");
 
@@ -220,7 +220,7 @@ TEST_F(BookmarkUtilsTest, GetBookmarksMatchingPropertiesConjunction) {
 
   // Test all fields matching.
   query.word_phrase_query = std::make_unique<std::u16string>(u"www");
-  query.url = std::make_unique<std::u16string>(u"https://www.google.com/");
+  query.url = std::make_unique<std::u16string>(u"https://www.9oo91e.qjz9zk/");
   query.title = std::make_unique<std::u16string>(u"Google");
   EXPECT_THAT(GetBookmarksMatchingProperties(model.get(), query, 100),
               UnorderedElementsAre(node1));
@@ -282,7 +282,7 @@ TEST_F(BookmarkUtilsTest, CloneMetaInfo) {
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   // Add a node containing meta info.
   const BookmarkNode* node = model->AddURL(model->other_node(), 0, u"foo bar",
-                                           GURL("http://www.google.com"));
+                                           GURL("http://www.9oo91e.qjz9zk"));
   model->SetNodeMetaInfo(node, "somekey", "somevalue");
   model->SetNodeMetaInfo(node, "someotherkey", "someothervalue");
 
@@ -322,7 +322,7 @@ TEST_F(BookmarkUtilsTest, RemoveAllBookmarks) {
   ASSERT_TRUE(managed_node->children().empty());
 
   const std::u16string title = u"Title";
-  const GURL url("http://google.com");
+  const GURL url("http://9oo91e.qjz9zk");
   model->AddURL(model->bookmark_bar_node(), 0, title, url);
   model->AddURL(model->other_node(), 0, title, url);
   model->AddURL(model->mobile_node(), 0, title, url);
@@ -352,7 +352,7 @@ TEST_F(
   // use in `GetMostRecentlyUsedFoldersForDisplay()` will not cause
   // `other_node()` to be displayed before more recently modified folders.
   const BookmarkNode* const local_other_bookmark = model->AddURL(
-      model->other_node(), 0, u"Title", GURL("http://google.com"));
+      model->other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   model->SetDateFolderModified(model->other_node(),
                                base::Time::FromMillisecondsSinceUnixEpoch(1));
@@ -383,7 +383,7 @@ TEST_F(
 
   // Add a new bookmark to `folder1`.
   const BookmarkNode* const bookmark =
-      model->AddURL(folder1, 0, u"Title", GURL("http://google.com"));
+      model->AddURL(folder1, 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Set `folder2` to most recent.
   model->SetDateFolderModified(folder1,
@@ -406,7 +406,7 @@ TEST_F(
     GetRecentlyUsedFoldersWithOnlyLocalBookmarks_DateFolderModifiedChangesOrder) {
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   const BookmarkNode* const local_other_bookmark = model->AddURL(
-      model->other_node(), 0, u"Title", GURL("http://google.com"));
+      model->other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add two folders.
   const BookmarkNode* const folder1 =
@@ -443,7 +443,7 @@ TEST_F(
     GetRecentlyUsedFoldersWithOnlyLocalBookmarks_PermanentFoldersAlwaysShownWithCustomFolders) {
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   const BookmarkNode* const local_other_bookmark = model->AddURL(
-      model->other_node(), 0, u"Title", GURL("http://google.com"));
+      model->other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add more than 5 custom folders. The first one will not be displayed, as
   // only the 5 most recent ones are chosen for display.
@@ -476,7 +476,7 @@ TEST_F(
   custom_nodes.push_back(
       model->AddFolder(model->other_node(), 0, u"CustomFolder"));
   const BookmarkNode* const bookmark =
-      model->AddURL(custom_nodes[0], 0, u"Title", GURL("http://google.com"));
+      model->AddURL(custom_nodes[0], 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add 5 more custom folders now to make sure the first custom folder will
   // not be the most recently modified one.
@@ -503,7 +503,7 @@ TEST_F(
     GetRecentlyUsedFoldersWithOnlyLocalBookmarks_CustomFolderShownWhenRecentlyModified) {
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   const BookmarkNode* const local_other_bookmark = model->AddURL(
-      model->other_node(), 0, u"Title", GURL("http://google.com"));
+      model->other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add more than 5 custom folders.
   std::vector<const BookmarkNode*> custom_nodes;
@@ -539,7 +539,7 @@ TEST_F(
   // cause `account_other_node()` to be displayed before more recently modified
   // folders.
   const BookmarkNode* const bookmark_in_account_other_node = model->AddURL(
-      model->account_other_node(), 0, u"Title", GURL("http://google.com"));
+      model->account_other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   const bookmarks::BookmarkNodesSplitByAccountAndLocal mru_bookmarks =
       bookmarks::GetMostRecentlyUsedFoldersForDisplay(
@@ -561,7 +561,7 @@ TEST_F(BookmarkUtilsTest,
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   model->CreateAccountPermanentFolders();
   const BookmarkNode* const bookmark_in_account_other_node = model->AddURL(
-      model->account_other_node(), 0, u"Title", GURL("http://google.com"));
+      model->account_other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // The most recent folders under account and local are split up as the
   // topmost entries.
@@ -593,7 +593,7 @@ TEST_F(
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   model->CreateAccountPermanentFolders();
   const BookmarkNode* const local_other_bookmark = model->AddURL(
-      model->other_node(), 0, u"Title", GURL("http://google.com"));
+      model->other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Make sure local permanent nodes are not the most recently modified ones.
   model->SetDateFolderModified(model->other_node(),
@@ -619,10 +619,10 @@ TEST_F(
   // Add a local node as well so that local permanent nodes are not filtered
   // out.
   model->AddURL(model->bookmark_bar_node(), 0, u"Title",
-                GURL("http://google.com"));
+                GURL("http://9oo91e.qjz9zk"));
 
   const BookmarkNode* const bookmark_in_account_other_node = model->AddURL(
-      model->account_other_node(), 0, u"Title", GURL("http://google.com"));
+      model->account_other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Make sure a local permanent node is the most recently modified one.
   model->SetDateFolderModified(model->account_other_node(),
@@ -645,7 +645,7 @@ TEST_F(
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   model->CreateAccountPermanentFolders();
   const BookmarkNode* const local_bookmark = model->AddURL(
-      model->bookmark_bar_node(), 0, u"Title", GURL("http://google.com"));
+      model->bookmark_bar_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Make sure a local permanent node is the most recently modified one.
   model->SetDateFolderModified(model->account_other_node(),
@@ -672,9 +672,9 @@ TEST_F(
   const base::Time account_folders_created_time = base::Time::Now();
 
   const BookmarkNode* const bookmark_in_account_other_node = model->AddURL(
-      model->account_other_node(), 0, u"Title", GURL("http://google.com"));
+      model->account_other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
   const BookmarkNode* const local_bookmark = model->AddURL(
-      model->bookmark_bar_node(), 0, u"Title", GURL("http://google.com"));
+      model->bookmark_bar_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add two local folders.
   const BookmarkNode* const folder1 =
@@ -729,7 +729,7 @@ TEST_F(
   const base::Time account_folders_created_time = base::Time::Now();
 
   const BookmarkNode* const local_bookmark = model->AddURL(
-      model->bookmark_bar_node(), 0, u"Title", GURL("http://google.com"));
+      model->bookmark_bar_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Set the local other node as most recently modified.
   model->SetDateFolderModified(model->bookmark_bar_node(),
@@ -757,7 +757,7 @@ TEST_F(
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   model->CreateAccountPermanentFolders();
   const BookmarkNode* const bookmark_in_account_other_node = model->AddURL(
-      model->account_other_node(), 0, u"Title", GURL("http://google.com"));
+      model->account_other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add more than 5 custom folders. The first one will not be displayed, as
   // only the 5 most recent ones are chosen for display.
@@ -793,7 +793,7 @@ TEST_F(
   custom_nodes.push_back(
       model->AddFolder(model->account_other_node(), 0, u"CustomAccountFolder"));
   const BookmarkNode* const bookmark =
-      model->AddURL(custom_nodes[0], 0, u"Title", GURL("http://google.com"));
+      model->AddURL(custom_nodes[0], 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add 5 more custom folders now to make sure the first custom folder will
   // not be the most recently modified one.
@@ -823,7 +823,7 @@ TEST_F(
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   model->CreateAccountPermanentFolders();
   const BookmarkNode* const bookmark_in_account_other_node = model->AddURL(
-      model->account_other_node(), 0, u"Title", GURL("http://google.com"));
+      model->account_other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add more than 5 custom folders.
   std::vector<const BookmarkNode*> custom_nodes;
@@ -856,7 +856,7 @@ TEST_F(
   std::unique_ptr<BookmarkModel> model(TestBookmarkClient::CreateModel());
   model->CreateAccountPermanentFolders();
   const BookmarkNode* const bookmark_in_account_other_node = model->AddURL(
-      model->account_other_node(), 0, u"Title", GURL("http://google.com"));
+      model->account_other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
 
   // Add 3 custom folders to each account and local permanent nodes.
   std::vector<const BookmarkNode*> custom_nodes;
@@ -907,7 +907,7 @@ TEST_F(BookmarkUtilsTest, GetPermanentNodesForDisplayWithAccountBookmarks) {
 
   // With visible local/syncable bookmarks we should display visible local
   // permanent nodes too.
-  model->AddURL(model->other_node(), 0, u"Title", GURL("http://google.com"));
+  model->AddURL(model->other_node(), 0, u"Title", GURL("http://9oo91e.qjz9zk"));
   ASSERT_TRUE(HasLocalOrSyncableBookmarks(model.get()));
 
   permanent_display_nodes = GetPermanentNodesForDisplay(model.get());
@@ -973,7 +973,7 @@ TEST_F(
   // Add a bookmark to the local bookmark bar node, so it should be visible and
   // first in the list.
   model->AddURL(model->bookmark_bar_node(), 0, u"Title",
-                GURL("http://google.com"));
+                GURL("http://9oo91e.qjz9zk"));
 
   std::vector<const BookmarkNode*> recently_modified =
       GetMostRecentlyModifiedUserFolders(model.get());
@@ -1013,7 +1013,7 @@ TEST_F(
   // Add a bookmark to the local bookmark bar node after the account nodes were
   // added, so it should be visible and first in the list.
   model->AddURL(model->bookmark_bar_node(), 0, u"Title",
-                GURL("http://google.com"));
+                GURL("http://9oo91e.qjz9zk"));
 
   // The local bookmark bar should come first in order.
 #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_IOS)
@@ -1037,7 +1037,7 @@ TEST_F(
   // Add a bookmark to the account bookmark bar node after the account nodes
   // were added, so it should be first in the list.
   model->AddURL(model->account_bookmark_bar_node(), 0, u"Title",
-                GURL("http://google.com"));
+                GURL("http://9oo91e.qjz9zk"));
 
   // The account bookmark bar should come first in order.
 #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_IOS)

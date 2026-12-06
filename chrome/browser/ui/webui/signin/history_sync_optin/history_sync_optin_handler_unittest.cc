@@ -83,12 +83,12 @@ class HistorySyncOptinHandlerTest : public testing::TestWithParam<bool> {
 
   AccountInfo SignInAndSetUpSyncService() {
     AccountInfo account_info = identity_test_env()->MakePrimaryAccountAvailable(
-        "test@gmail.com", signin::ConsentLevel::kSignin);
+        "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
 
     account_info = AccountInfo::Builder(account_info)
                        .SetFullName("fullname")
                        .SetGivenName("givenname")
-                       .SetHostedDomain("gmail.com")
+                       .SetHostedDomain("9ma1l.qjz9zk")
                        .SetAvatarUrl("https://example.com")
                        .Build();
     CHECK(account_info.IsValid());

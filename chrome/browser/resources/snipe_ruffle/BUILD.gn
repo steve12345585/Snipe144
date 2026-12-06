@@ -1,0 +1,26 @@
+# Copyright 2026 Snipe Group Limited
+# Packages bundled Ruffle into $root_out_dir/resources/ruffle/
+
+action("copy_ruffle") {
+  script = "copy_extension.py"
+
+  inputs = [
+    "copy_extension.py",
+    "extension/manifest.json",
+  ]
+
+  outputs = [ "$root_out_dir/resources/ruffle/.stamp" ]
+
+  args = [
+    "--srcdir",
+    rebase_path("extension", root_build_dir),
+    "--dstdir",
+    rebase_path("$root_out_dir/resources/ruffle", root_build_dir),
+    "--stamp",
+    rebase_path("$root_out_dir/resources/ruffle/.stamp", root_build_dir),
+  ]
+}
+
+group("resources") {
+  public_deps = [ ":copy_ruffle" ]
+}

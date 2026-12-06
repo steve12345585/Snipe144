@@ -28,7 +28,7 @@ class CrostiniInstaller : public KeyedService,
   // numeric values should never be reused.
   // When you add entries to this enum don't forget to update enums.xml and the
   // plx scripts in
-  // https://plx.corp.google.com/home2/home/collections/c16e3c1474497b821
+  // https://plx.corp.9oo91e.qjz9zk/home2/home/collections/c16e3c1474497b821
   enum class SetupResult {
     kNotStarted = 0,
     // kUserCancelled = 1,

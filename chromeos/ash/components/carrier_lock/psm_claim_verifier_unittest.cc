@@ -23,7 +23,7 @@ namespace ash::carrier_lock {
 namespace psm_rlwe = private_membership::rlwe;
 
 namespace {
-#define kPrivateSetBaseUrl "https://privatemembership-pa.googleapis.com"
+#define kPrivateSetBaseUrl "https://privatemembership-pa.9oo91eapis.qjz9zk"
 const char kPrivateSetOprfUrl[] = kPrivateSetBaseUrl "/v1/membership:oprf";
 const char kPrivateSetQueryUrl[] = kPrivateSetBaseUrl "/v1/membership:query";
 

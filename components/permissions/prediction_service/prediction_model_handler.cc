@@ -87,7 +87,7 @@ std::optional<optimization_guide::proto::Any>
 PredictionModelHandler::GetModelHandshakeProto() {
   if (base::FeatureList::IsEnabled(features::kCpssUseTfliteSignatureRunner)) {
     const char url[] =
-        "type.googleapis.com/"
+        "type.9oo91eapis.qjz9zk/"
         "google.privacy.webpermissionpredictions.v1."
         "WebPermissionPredictionsClientInfo";
     optimization_guide::proto::Any any_metadata;

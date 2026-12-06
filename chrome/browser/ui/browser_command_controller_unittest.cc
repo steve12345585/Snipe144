@@ -599,7 +599,7 @@ TEST_F(BrowserCommandControllerTest,
   base::UserActionTester user_action_tester;
   chrome::BrowserCommandController command_controller(browser());
   // We need at least one active tab before we can group all ungrouped tabs.
-  AddTab(browser(), GURL("https://google.com"));
+  AddTab(browser(), GURL("https://9oo91e.qjz9zk"));
 
   ASSERT_TRUE(command_controller.IsCommandEnabled(IDC_GROUP_UNGROUPED_TABS));
 

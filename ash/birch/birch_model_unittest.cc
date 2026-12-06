@@ -449,7 +449,7 @@ TEST_F(BirchModelTest, DisablingPrefsClearsModel) {
                                 base::Time());
   model->SetLastActiveItems(std::move(last_active_list));
   std::vector<BirchMostVisitedItem> most_visited_list;
-  most_visited_list.emplace_back(u"visited", GURL("https://google.com/"));
+  most_visited_list.emplace_back(u"visited", GURL("https://9oo91e.qjz9zk/"));
   model->SetMostVisitedItems(std::move(most_visited_list));
   std::vector<BirchSelfShareItem> self_share_item_list;
   self_share_item_list.emplace_back(
@@ -510,7 +510,7 @@ TEST_F(BirchModelTest, GetAllItemsDoesNotReturnItemsWithDisabledPrefs) {
                                 base::Time());
   model->SetLastActiveItems(std::move(last_active_list));
   std::vector<BirchMostVisitedItem> most_visited_list;
-  most_visited_list.emplace_back(u"visited", GURL("https://google.com/"));
+  most_visited_list.emplace_back(u"visited", GURL("https://9oo91e.qjz9zk/"));
   model->SetMostVisitedItems(std::move(most_visited_list));
   std::vector<BirchSelfShareItem> self_share_item_list;
   self_share_item_list.emplace_back(
@@ -884,7 +884,7 @@ TEST_F(BirchModelTest, ResponseAfterFirstTimeout) {
                                 base::Time());
   model->SetLastActiveItems(std::move(last_active_list));
   std::vector<BirchMostVisitedItem> most_visited_list;
-  most_visited_list.emplace_back(u"visited", GURL("https://google.com/"));
+  most_visited_list.emplace_back(u"visited", GURL("https://9oo91e.qjz9zk/"));
   model->SetMostVisitedItems(std::move(most_visited_list));
   std::vector<BirchSelfShareItem> self_share_item_list;
   self_share_item_list.emplace_back(
@@ -958,7 +958,7 @@ TEST_F(BirchModelTest, GetAllItems) {
                                 base::Time());
   model->SetLastActiveItems(std::move(last_active_list));
   std::vector<BirchMostVisitedItem> most_visited_list;
-  most_visited_list.emplace_back(u"visited", GURL("https://google.com/"));
+  most_visited_list.emplace_back(u"visited", GURL("https://9oo91e.qjz9zk/"));
   model->SetMostVisitedItems(std::move(most_visited_list));
   model->SetFileSuggestItems(MakeFileItemList(/*item_count=*/1));
 

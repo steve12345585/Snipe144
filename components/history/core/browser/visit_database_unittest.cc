@@ -420,7 +420,7 @@ TEST_F(VisitDatabaseTest, GetMostRecentVisitsForURL_404Policy) {
 TEST_F(VisitDatabaseTest, GetRedirectFromVisit) {
   // Add a visit chain: 1 -> 2 -> 3, where -> is a redirect.
   // Within a redirect chain, all visits have the same timestamp.
-  GURL url1("http://www.google.com/url1");
+  GURL url1("http://www.9oo91e.qjz9zk/url1");
   URLRow url_row1(url1);
   URLID url_id1 = AddURL(url_row1);
   ASSERT_NE(0, url_id1);
@@ -430,7 +430,7 @@ TEST_F(VisitDatabaseTest, GetRedirectFromVisit) {
                   0, false, 0);
   ASSERT_TRUE(AddVisit(&visit1));
 
-  GURL url2("http://www.google.com/url2");
+  GURL url2("http://www.9oo91e.qjz9zk/url2");
   URLRow url_row2(url2);
   URLID url_id2 = AddURL(url_row2);
   ASSERT_NE(0, url_id2);
@@ -441,7 +441,7 @@ TEST_F(VisitDatabaseTest, GetRedirectFromVisit) {
       0, false, 0);
   ASSERT_TRUE(AddVisit(&visit2));
 
-  GURL url3("http://www.google.com/url3");
+  GURL url3("http://www.9oo91e.qjz9zk/url3");
   URLRow url_row3(url3);
   URLID url_id3 = AddURL(url_row3);
   ASSERT_NE(0, url_id3);
@@ -459,7 +459,7 @@ TEST_F(VisitDatabaseTest, GetRedirectFromVisit) {
   EXPECT_TRUE(GetRedirectFromVisit(visit2.visit_id, &to_visit_id, &to_url,
                                    VisitQuery404sPolicy::kInclude404s));
   EXPECT_EQ(visit3.visit_id, to_visit_id);
-  EXPECT_EQ(GURL("http://www.google.com/url3"), to_url);
+  EXPECT_EQ(GURL("http://www.9oo91e.qjz9zk/url3"), to_url);
 
   // Get redirect from visit1.
   to_visit_id = 0;
@@ -467,7 +467,7 @@ TEST_F(VisitDatabaseTest, GetRedirectFromVisit) {
   EXPECT_TRUE(GetRedirectFromVisit(visit1.visit_id, &to_visit_id, &to_url,
                                    VisitQuery404sPolicy::kInclude404s));
   EXPECT_EQ(visit2.visit_id, to_visit_id);
-  EXPECT_EQ(GURL("http://www.google.com/url2"), to_url);
+  EXPECT_EQ(GURL("http://www.9oo91e.qjz9zk/url2"), to_url);
 
   // Get redirect from visit3 (no referrer)
   to_visit_id = 0;
@@ -497,7 +497,7 @@ TEST_F(VisitDatabaseTest, GetRedirectFromVisit) {
 
 TEST_F(VisitDatabaseTest, GetRedirectToVisit_404Policy) {
   // Within a redirect chain, all visits have the same timestamp.
-  GURL url1("http://www.google.com/url1");
+  GURL url1("http://www.9oo91e.qjz9zk/url1");
   URLRow url_row1(url1);
   URLID url_id1 = AddURL(url_row1);
   ASSERT_NE(0, url_id1);
@@ -510,7 +510,7 @@ TEST_F(VisitDatabaseTest, GetRedirectToVisit_404Policy) {
   // Add a 404 visit
   VisitContextAnnotations context_annotations_404;
   context_annotations_404.on_visit = {.response_code = 404};
-  GURL url2("http://www.google.com/404");
+  GURL url2("http://www.9oo91e.qjz9zk/404");
   URLRow url_row2(url2);
   URLID url_id2 = AddURL(url_row2);
   ASSERT_NE(0, url_id2);
@@ -528,7 +528,7 @@ TEST_F(VisitDatabaseTest, GetRedirectToVisit_404Policy) {
   EXPECT_TRUE(GetRedirectFromVisit(visit1.visit_id, &to_visit_id, &to_url,
                                    VisitQuery404sPolicy::kInclude404s));
   EXPECT_EQ(visit404.visit_id, to_visit_id);
-  EXPECT_EQ(GURL("http://www.google.com/404"), to_url);
+  EXPECT_EQ(GURL("http://www.9oo91e.qjz9zk/404"), to_url);
 
   // When 404s are disabled, redirects from visit1 should return false.
   to_visit_id = 0;
@@ -541,7 +541,7 @@ TEST_F(VisitDatabaseTest, GetRedirectToVisit_404Policy) {
 
 TEST_F(VisitDatabaseTest, GetVisibleVisitCountToHost) {
   // Add a primary main frame non-redirect visit to a URL.
-  GURL url("http://www.google.com/");
+  GURL url("http://www.9oo91e.qjz9zk/");
   URLRow url_row(url);
   URLID url_id = AddURL(url_row);
   ASSERT_NE(0, url_id);
@@ -574,7 +574,7 @@ TEST_F(VisitDatabaseTest, GetVisibleVisitCountToHost) {
   EXPECT_EQ(visit1.visit_time, first_visit_time);
 
   // Add a visit with a 404 response code.
-  GURL url2("http://www.google.com/foo");
+  GURL url2("http://www.9oo91e.qjz9zk/foo");
   URLRow url_row2(url2);
   URLID url_id2 = AddURL(url_row2);
   ASSERT_NE(0, url_id2);
@@ -594,7 +594,7 @@ TEST_F(VisitDatabaseTest, GetVisibleVisitCountToHost) {
   EXPECT_EQ(2, count);
 
   // Add a visit with a 403 response code.
-  GURL url3("http://www.google.com/bar");
+  GURL url3("http://www.9oo91e.qjz9zk/bar");
   URLRow url_row3(url3);
   URLID url_id3 = AddURL(url_row3);
   ASSERT_NE(0, url_id3);
@@ -628,7 +628,7 @@ TEST_F(VisitDatabaseTest, GetVisibleVisitCountToHost) {
   EXPECT_EQ(3, count);
 
   // Add a visit for a different origin (this one is HTTPS instead of HTTP).
-  GURL url4("https://www.google.com/");
+  GURL url4("https://www.9oo91e.qjz9zk/");
   URLRow url_row4(url4);
   URLID url_id4 = AddURL(url_row4);
   ASSERT_NE(0, url_id4);
@@ -1533,7 +1533,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_NoVisits) {
   base::Time last_visit;
   GURL last_visited_url;
   EXPECT_TRUE(GetLastVisitToOrigin(
-      url::Origin::Create(GURL("https://www.chromium.org")), base::Time::Min(),
+      url::Origin::Create(GURL("https://www.ch40m1um.qjz9zk")), base::Time::Min(),
       base::Time::Max(), VisitQuery404sPolicy::kInclude404s, &last_visit,
       &last_visited_url));
   EXPECT_EQ(last_visit, base::Time());
@@ -1544,7 +1544,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_VisitsOutsideRange) {
   base::Time begin_time = base::Time::Now();
   base::Time end_time = begin_time + base::Hours(1);
 
-  VisitRow row1{AddURL(URLRow(GURL("https://www.chromium.org"))),
+  VisitRow row1{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk"))),
                 begin_time - base::Hours(1),
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1552,7 +1552,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_VisitsOutsideRange) {
                 false,
                 0};
   AddVisit(&row1);
-  VisitRow row2{AddURL(URLRow(GURL("https://www.chromium.org"))),
+  VisitRow row2{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk"))),
                 end_time + base::Hours(1),
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1564,7 +1564,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_VisitsOutsideRange) {
   base::Time last_visit;
   GURL last_visited_url;
   EXPECT_TRUE(GetLastVisitToOrigin(
-      url::Origin::Create(GURL("https://www.chromium.org")), begin_time,
+      url::Origin::Create(GURL("https://www.ch40m1um.qjz9zk")), begin_time,
       end_time, VisitQuery404sPolicy::kInclude404s, &last_visit,
       &last_visited_url));
   EXPECT_EQ(last_visit, base::Time());
@@ -1575,7 +1575,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_EndTimeNotIncluded) {
   base::Time begin_time = base::Time::Now();
   base::Time end_time = begin_time + base::Hours(1);
 
-  VisitRow row1{AddURL(URLRow(GURL("https://www.chromium.org"))),
+  VisitRow row1{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk"))),
                 begin_time,
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1583,7 +1583,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_EndTimeNotIncluded) {
                 false,
                 0};
   AddVisit(&row1);
-  VisitRow row2{AddURL(URLRow(GURL("https://www.chromium.org"))),
+  VisitRow row2{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk"))),
                 end_time,
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1595,18 +1595,18 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_EndTimeNotIncluded) {
   base::Time last_visit;
   GURL last_visited_url;
   EXPECT_TRUE(GetLastVisitToOrigin(
-      url::Origin::Create(GURL("https://www.chromium.org")), begin_time,
+      url::Origin::Create(GURL("https://www.ch40m1um.qjz9zk")), begin_time,
       end_time, VisitQuery404sPolicy::kInclude404s, &last_visit,
       &last_visited_url));
   EXPECT_EQ(last_visit, begin_time);
-  EXPECT_EQ(last_visited_url, GURL("https://www.chromium.org"));
+  EXPECT_EQ(last_visited_url, GURL("https://www.ch40m1um.qjz9zk"));
 }
 
 TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_SameOriginOnly) {
   base::Time begin_time = base::Time::Now();
   base::Time end_time = begin_time + base::Hours(1);
 
-  VisitRow row1{AddURL(URLRow(GURL("https://other.origin.chromium.org"))),
+  VisitRow row1{AddURL(URLRow(GURL("https://other.origin.ch40m1um.qjz9zk"))),
                 begin_time,
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1614,7 +1614,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_SameOriginOnly) {
                 false,
                 0};
   AddVisit(&row1);
-  VisitRow row2{AddURL(URLRow(GURL("https://www.chromium.org/path?query=foo"))),
+  VisitRow row2{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk/path?query=foo"))),
                 begin_time + base::Minutes(1),
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1626,18 +1626,18 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_SameOriginOnly) {
   base::Time last_visit;
   GURL last_visited_url;
   EXPECT_TRUE(GetLastVisitToOrigin(
-      url::Origin::Create(GURL("https://www.chromium.org")), begin_time,
+      url::Origin::Create(GURL("https://www.ch40m1um.qjz9zk")), begin_time,
       end_time, VisitQuery404sPolicy::kInclude404s, &last_visit,
       &last_visited_url));
   EXPECT_EQ(last_visit, begin_time + base::Minutes(1));
-  EXPECT_EQ(last_visited_url, GURL("https://www.chromium.org/path?query=foo"));
+  EXPECT_EQ(last_visited_url, GURL("https://www.ch40m1um.qjz9zk/path?query=foo"));
 }
 
 TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_MostRecentVisitTime) {
   base::Time begin_time = base::Time::Now();
   base::Time end_time = begin_time + base::Hours(1);
 
-  VisitRow row1{AddURL(URLRow(GURL("https://chromium.org/"))),
+  VisitRow row1{AddURL(URLRow(GURL("https://ch40m1um.qjz9zk/"))),
                 begin_time,
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1645,7 +1645,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_MostRecentVisitTime) {
                 false,
                 0};
   AddVisit(&row1);
-  VisitRow row2{AddURL(URLRow(GURL("https://www.chromium.org/"))),
+  VisitRow row2{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk/"))),
                 begin_time + base::Minutes(1),
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1653,7 +1653,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_MostRecentVisitTime) {
                 false,
                 0};
   AddVisit(&row2);
-  VisitRow row3{AddURL(URLRow(GURL("https://www.chromium.org/"))),
+  VisitRow row3{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk/"))),
                 begin_time + base::Minutes(2),
                 0,
                 ui::PageTransitionFromInt(0),
@@ -1665,11 +1665,11 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_MostRecentVisitTime) {
   base::Time last_visit;
   GURL last_visited_url;
   EXPECT_TRUE(GetLastVisitToOrigin(
-      url::Origin::Create(GURL("https://www.chromium.org")), begin_time,
+      url::Origin::Create(GURL("https://www.ch40m1um.qjz9zk")), begin_time,
       end_time, VisitQuery404sPolicy::kInclude404s, &last_visit,
       &last_visited_url));
   EXPECT_EQ(last_visit, begin_time + base::Minutes(2));
-  EXPECT_EQ(last_visited_url, GURL("https://www.chromium.org"));
+  EXPECT_EQ(last_visited_url, GURL("https://www.ch40m1um.qjz9zk"));
 }
 
 TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_PolicyFor404Visits) {
@@ -1680,7 +1680,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToOrigin_PolicyFor404Visits) {
   VisitContextAnnotations context_annotations_404;
   context_annotations_404.on_visit = {.response_code = 404};
 
-  const GURL kChromiumUrl("https://chromium.org/");
+  const GURL kChromiumUrl("https://ch40m1um.qjz9zk/");
 
   // Add two visits to the same origin. The more recent one is a 404, and the
   // older one is a 200.
@@ -1731,7 +1731,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_DifferentScheme) {
   base::Time begin_time = base::Time::Now();
   base::Time end_time = begin_time + base::Hours(1);
 
-  VisitRow row1{AddURL(URLRow(GURL("https://www.chromium.org"))),
+  VisitRow row1{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk"))),
                 begin_time,
                 0,
                 ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED |
@@ -1741,7 +1741,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_DifferentScheme) {
                 false,
                 0};
   AddVisit(&row1);
-  VisitRow row2{AddURL(URLRow(GURL("http://www.chromium.org"))),
+  VisitRow row2{AddURL(URLRow(GURL("http://www.ch40m1um.qjz9zk"))),
                 begin_time + base::Minutes(1),
                 0,
                 ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED |
@@ -1756,17 +1756,17 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_DifferentScheme) {
   GURL last_visited_url;
   VisitRow row;
   EXPECT_TRUE(GetLastVisitToHost(
-      GURL("https://www.chromium.org").GetHost(), begin_time, end_time,
+      GURL("https://www.ch40m1um.qjz9zk").GetHost(), begin_time, end_time,
       VisitQuery404sPolicy::kInclude404s, &last_visit, &last_visited_url));
   EXPECT_EQ(last_visit, begin_time + base::Minutes(1));
-  EXPECT_EQ(last_visited_url, GURL("http://www.chromium.org"));
+  EXPECT_EQ(last_visited_url, GURL("http://www.ch40m1um.qjz9zk"));
 }
 
 TEST_F(VisitDatabaseTest, GetLastVisitToHost_IncludePort) {
   base::Time begin_time = base::Time::Now();
   base::Time end_time = begin_time + base::Hours(1);
 
-  VisitRow row1{AddURL(URLRow(GURL("https://www.chromium.org"))),
+  VisitRow row1{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk"))),
                 begin_time,
                 0,
                 ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED |
@@ -1776,7 +1776,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_IncludePort) {
                 false,
                 0};
   AddVisit(&row1);
-  VisitRow row2{AddURL(URLRow(GURL("https://www.chromium.org:8080"))),
+  VisitRow row2{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk:8080"))),
                 begin_time + base::Minutes(1),
                 0,
                 ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED |
@@ -1790,17 +1790,17 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_IncludePort) {
   base::Time last_visit;
   GURL last_visited_url;
   EXPECT_TRUE(GetLastVisitToHost(
-      GURL("https://www.chromium.org").GetHost(), begin_time, end_time,
+      GURL("https://www.ch40m1um.qjz9zk").GetHost(), begin_time, end_time,
       VisitQuery404sPolicy::kInclude404s, &last_visit, &last_visited_url));
   EXPECT_EQ(last_visit, begin_time + base::Minutes(1));
-  EXPECT_EQ(last_visited_url, GURL("https://www.chromium.org:8080"));
+  EXPECT_EQ(last_visited_url, GURL("https://www.ch40m1um.qjz9zk:8080"));
 }
 
 TEST_F(VisitDatabaseTest, GetLastVisitToHost_DifferentPorts) {
   base::Time begin_time = base::Time::Now();
   base::Time end_time = begin_time + base::Hours(1);
 
-  VisitRow row1{AddURL(URLRow(GURL("https://www.chromium.org:8080"))),
+  VisitRow row1{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk:8080"))),
                 begin_time,
                 0,
                 ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED |
@@ -1810,7 +1810,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_DifferentPorts) {
                 false,
                 0};
   AddVisit(&row1);
-  VisitRow row2{AddURL(URLRow(GURL("https://www.chromium.org:32256"))),
+  VisitRow row2{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk:32256"))),
                 begin_time + base::Minutes(1),
                 0,
                 ui::PageTransitionFromInt(ui::PAGE_TRANSITION_TYPED |
@@ -1824,10 +1824,10 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_DifferentPorts) {
   base::Time last_visit;
   GURL last_visited_url;
   EXPECT_TRUE(GetLastVisitToHost(
-      GURL("https://www.chromium.org:8080").GetHost(), begin_time, end_time,
+      GURL("https://www.ch40m1um.qjz9zk:8080").GetHost(), begin_time, end_time,
       VisitQuery404sPolicy::kInclude404s, &last_visit, &last_visited_url));
   EXPECT_EQ(last_visit, begin_time + base::Minutes(1));
-  EXPECT_EQ(last_visited_url, GURL("https://www.chromium.org:32256"));
+  EXPECT_EQ(last_visited_url, GURL("https://www.ch40m1um.qjz9zk:32256"));
 }
 
 TEST_F(VisitDatabaseTest, GetLastVisitToHost_Only404Entry) {
@@ -1835,7 +1835,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_Only404Entry) {
   base::Time end_time = begin_time + base::Hours(1);
 
   // Add a 404 visit.
-  const GURL k404URL("https://www.chromium.org");
+  const GURL k404URL("https://www.ch40m1um.qjz9zk");
   VisitRow row1{AddURL(URLRow(k404URL)),
                 begin_time + base::Minutes(1),
                 0,
@@ -1872,7 +1872,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_404) {
   base::Time end_time = begin_time + base::Hours(1);
 
   // Add a non-404 visit.
-  const GURL kEarlierVisitNon404Url("https://www.chromium.org/path?query=foo");
+  const GURL kEarlierVisitNon404Url("https://www.ch40m1um.qjz9zk/path?query=foo");
   VisitRow row1{AddURL(URLRow(kEarlierVisitNon404Url)),
                 begin_time,
                 0,
@@ -1883,7 +1883,7 @@ TEST_F(VisitDatabaseTest, GetLastVisitToHost_404) {
   row1.visit_id = AddVisit(&row1);
 
   // Add a later 404 visit to the same host.
-  const GURL kLaterVisit404Url("https://www.chromium.org");
+  const GURL kLaterVisit404Url("https://www.ch40m1um.qjz9zk");
   VisitRow row2{AddURL(URLRow(kLaterVisit404Url)),
                 begin_time + base::Minutes(1),
                 0,
@@ -1968,7 +1968,7 @@ TEST_F(VisitDatabaseTest, GetDailyVisitsToOrigin_NoVisits) {
   base::Time end_time = begin_time + base::Days(10);
 
   // A non-user visible visit.
-  VisitRow row{AddURL(URLRow(GURL("https://www.chromium.org"))),
+  VisitRow row{AddURL(URLRow(GURL("https://www.ch40m1um.qjz9zk"))),
                begin_time,
                0,
                ui::PageTransitionFromInt(0),
@@ -1978,7 +1978,7 @@ TEST_F(VisitDatabaseTest, GetDailyVisitsToOrigin_NoVisits) {
   AddVisit(&row);
 
   DailyVisitsResult result = GetDailyVisitsToOrigin(
-      url::Origin::Create(GURL("https://www.chromium.org")), begin_time,
+      url::Origin::Create(GURL("https://www.ch40m1um.qjz9zk")), begin_time,
       end_time, VisitQuery404sPolicy::kInclude404s);
   EXPECT_TRUE(result.success);
   EXPECT_EQ(0, result.days_with_visits);
@@ -2068,7 +2068,7 @@ TEST_F(VisitDatabaseTest,
                0};
   AddVisit(&row);
   // In range, exactly begin time.
-  row = {AddURL(URLRow(GURL("https://www.google.com/search?q=foo"))),
+  row = {AddURL(URLRow(GURL("https://www.9oo91e.qjz9zk/search?q=foo"))),
          begin_time,
          0,
          ui::PageTransitionFromInt(0),
@@ -2098,7 +2098,7 @@ TEST_F(VisitDatabaseTest,
   EXPECT_THAT(
       GetGoogleDomainVisitsFromSearchesInRange(begin_time,
                                                begin_time + base::Days(1)),
-      ElementsAre(AllOf(Property(&DomainVisit::domain, "www.google.com"),
+      ElementsAre(AllOf(Property(&DomainVisit::domain, "www.9oo91e.qjz9zk"),
                         Property(&DomainVisit::visit_time, begin_time)),
                   AllOf(Property(&DomainVisit::domain, "www.google.ch"),
                         Property(&DomainVisit::visit_time,

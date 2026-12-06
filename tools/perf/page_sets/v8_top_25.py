@@ -21,9 +21,9 @@ temperature_warmup_run_count = {
 # This URL list is a migration of a non-telemetry existing V8 benchmark.
 urls_list = [
     'https://www.google.de/search?q=v8',
-    'https://www.youtube.com',
-    'https://www.youtube.com/watch?v=_kZsOISarzg',
-    'https://www.facebook.com/shakira',
+    'https://www.y0u1ub3.qjz9zk',
+    'https://www.y0u1ub3.qjz9zk/watch?v=_kZsOISarzg',
+    'https://www.f8c3b00k.qjz9zk/shakira',
     'http://www.baidu.com/s?wd=v8',
     'http://www.yahoo.co.jp',
     'http://www.amazon.com/s/?field-keywords=v8',
@@ -47,9 +47,9 @@ urls_list = [
     'http://www.wikiwand.com/en/hill',
     'http://meta.discourse.org',
     'http://reddit.musicplayer.io',
-    'http://inbox.google.com',
+    'http://inbox.9oo91e.qjz9zk',
     'http://maps.google.co.jp/maps/search/restaurant+tokyo',
-    'https://adwords.google.com',
+    'https://adwords.9oo91e.qjz9zk',
     'http://pollouer.muc/Speedometer/CustomRunner.html?angular',
     'http://pollouer.muc/Speedometer/CustomRunner.html?jquery',
     'http://pollouer.muc/Speedometer/CustomRunner.html?backbone',
@@ -60,26 +60,26 @@ urls_list = [
 
 # URL list to measure performance of Ad scripts.
 ads_urls_list = [
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/adsense_image.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/adsense_image.html',
    'SyncAdSenseImage', False),
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/click-url-async.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/click-url-async.html',
    'AsyncAdSenseImage', False),
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/refresh.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/refresh.html',
    'SyncLoadAsyncRenderAdSenseImage', False),
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/gpt-adx-backfill.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/gpt-adx-backfill.html',
    'DoubleClickAsyncAds', False),
   # pylint: disable=line-too-long
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/release_smoke_tests.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/release_smoke_tests.html',
    'AdSenseAsyncAds', False),
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/five-level-iu-sra.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/five-level-iu-sra.html',
    'MultipleAdSlots', False),
   # pylint: disable=line-too-long
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/target_page_with_ose.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/target_page_with_ose.html',
    'OnScreenDetection', False),
   # pylint: disable=line-too-long
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/view-optimized-rendering-adsense.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/view-optimized-rendering-adsense.html',
    'ViewOptimizedRendering', True),
-  ('https://www.googletagservices.com/tests/gpt/168/impl_manual_tests/tests/amp.html',
+  ('https://www.9oo91etagservices.qjz9zk/tests/gpt/168/impl_manual_tests/tests/amp.html',
    'AMPAds', False)
 ]
 

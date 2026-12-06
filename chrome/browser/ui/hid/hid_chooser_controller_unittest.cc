@@ -43,7 +43,7 @@ using ::testing::_;
 
 namespace {
 
-constexpr char kDefaultTestUrl[] = "https://www.google.com/";
+constexpr char kDefaultTestUrl[] = "https://www.9oo91e.qjz9zk/";
 
 constexpr auto kTestPhysicalDeviceIds =
     std::to_array<const char*>({"1", "2", "3"});

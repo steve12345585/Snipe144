@@ -11,13 +11,13 @@ this directory. Some enums may instead be listed in the central enums.xml file
 at src/tools/metrics/histograms/enums.xml when multiple files use them.
 
 For best practices on writing enumerations descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md#Enum-Histograms
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md#Enum-Histograms
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -108,7 +108,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of codes to indicate why Bluetooth A2DP audio session exits the
     connected state. CRAS side definition in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
   </summary>
   <int value="0" label="A2DP_EXIT_IDLE">
     Disconnected while idle. The default exit code without anything special.
@@ -151,7 +151,7 @@ chromium-metrics-reviews@google.com.
 <enum name="CrasClientType">
   <summary>
     List of the client type of CRAS. The list can be found in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/common/cras_types.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/common/cras_types.h
     (enum CRAS_CLIENT_TYPE).
   </summary>
   <int value="0" label="CRAS_CLIENT_TYPE_UNKNOWN">Unknown client.</int>
@@ -178,7 +178,7 @@ chromium-metrics-reviews@google.com.
 <enum name="CrasDeviceDspOffloadStatus">
   <summary>
     List of the device DSP offload status of CRAS. The list can be found in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
     (enum CRAS_DEVICE_DSP_OFFLOAD_STATUS).
   </summary>
   <int value="0" label="CRAS_DEVICE_DSP_OFFLOAD_SUCCESS">
@@ -201,7 +201,7 @@ chromium-metrics-reviews@google.com.
 <enum name="CrasDeviceOpenStatus">
   <summary>
     List of the device open status of CRAS. The list can be found in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
     (enum CRAS_DEVICE_OPEN_STATUS).
   </summary>
   <int value="0" label="CRAS_DEVICE_OPEN_SUCCESS"/>
@@ -214,7 +214,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of the device pair of CRAS. The value is combined from two device
     types.
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.c
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.c
     (enum CRAS_METRICS_DEVICE_TYPE).
   </summary>
   <int value="0" label="INTERNAL_SPEAKER, INTERNAL_SPEAKER"/>
@@ -898,7 +898,7 @@ chromium-metrics-reviews@google.com.
 <enum name="CrasDeviceType">
   <summary>
     List of the device type of CRAS. The list can be found in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.c
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.c
     (enum CRAS_METRICS_DEVICE_TYPE).
   </summary>
   <int value="0" label="CRAS_METRICS_DEVICE_INTERNAL_SPEAKER"/>
@@ -932,7 +932,7 @@ chromium-metrics-reviews@google.com.
 <enum name="CrasDlcManagerDlcStatus">
   <summary>
     Availability of CRAS DLC. This list should be aligned with CRAS:
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
   </summary>
   <int value="0" label="CRAS_METRICS_DLC_STATUS_UNAVAILABLE"/>
   <int value="1" label="CRAS_METRICS_DLC_STATUS_AVAILABLE"/>
@@ -948,7 +948,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of known battery indicator supports in Bluetooth Hands-free profile.
     This list should be aligned with CRAS:
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_hfp_slc.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_hfp_slc.h
   </summary>
   <int value="0" label="CRAS_HFP_BATTERY_INDICATOR_NONE"/>
   <int value="1" label="CRAS_HFP_BATTERY_INDICATOR_HFP"/>
@@ -964,7 +964,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of codec ids used for SCO audio, in Bluetooth Hands-free profile. This
     list should be aligned with CRAS:
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_hfp_slc.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_hfp_slc.h
   </summary>
   <int value="0" label="HFP_CODEC_UNUSED"/>
   <int value="1" label="HFP_CODEC_ID_CVSD"/>
@@ -975,7 +975,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of status types of Super Resolution for the bluetooth microphone audio.
     This list should be aligned with CRAS:
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
   </summary>
   <int value="0" label="CRAS_METRICS_HFP_MIC_SR_ENABLE_SUCCESS"/>
   <int value="1" label="CRAS_METRICS_HFP_MIC_SR_ENABLE_FAILED"/>
@@ -988,7 +988,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of results(success or error code) of setting up a SCO connection for
     Bluetooth Hands-free profile. This list should be aligned with CRAS:
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
   </summary>
   <int value="0" label="SKT_SUCCESS"/>
   <int value="1" label="SKT_CONNECTION_ERROR"/>
@@ -1001,7 +1001,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of Bluetooth hfp telephony events from Floss sent to CRAS. CRAS side
     definition in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
   </summary>
   <int value="0" label="HFP_TELEPHONY_UHID_OPEN">
     uhid device is opened. This event usually happens when the user enables a
@@ -1013,7 +1013,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of status types of Noise Cancellation for the supported audio device.
     This list should be aligned with CRAS:
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_alsa_io.c
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_alsa_io.c
   </summary>
   <int value="0" label="CRAS_NOISE_CANCELLATION_BLOCKED"/>
   <int value="1" label="CRAS_NOISE_CANCELLATION_DISABLED"/>
@@ -1024,7 +1024,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of errors could happen when CRAS adds a stream to its audio thread.
     Cras side definition in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
   </summary>
   <int value="0" label="CRAS_STREAM_ADD_IO_ERROR">
     The IO device has encountered error.
@@ -1039,7 +1039,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of status when client requests to connect a stream to CRAS. Cras side
     definition in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
   </summary>
   <int value="0" label="CRAS_STREAM_CONN_SUCCESS"/>
   <int value="1" label="CRAS_STREAM_CONN_INVALID_FORMAT">
@@ -1063,7 +1063,7 @@ chromium-metrics-reviews@google.com.
   <summary>
     List of errors could happen when CRAS creates a stream. Cras side definition
     in
-    https://chromium.googlesource.com/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
+    https://chromium.9oo91esource.qjz9zk/chromiumos/third_party/adhd/+/main/cras/src/server/cras_server_metrics.h
   </summary>
   <int value="0" label="CRAS_STREAM_CREATE_ERROR_INVALID_PARAM">
     Certain arguments are invalid.

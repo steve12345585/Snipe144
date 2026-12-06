@@ -357,7 +357,7 @@ TEST_P(FastPairDataEncryptorImplTest, GetPublicKey) {
 TEST_P(FastPairDataEncryptorImplTest, CreateAdditionalDataPacket_Success) {
   // // Values from Fast Pair Spec successful test:
   // //
-  // https://developers.google.com/nearby/fast-pair/specifications/appendix/testcases#encode_personalized_name_to_additional_data_packet
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/appendix/testcases#encode_personalized_name_to_additional_data_packet
   const std::string input_string = "Someone's Google Headphone";
   std::vector<uint8_t> input{input_string.begin(), input_string.end()};
 
@@ -415,7 +415,7 @@ TEST_P(FastPairDataEncryptorImplTest,
 
 TEST_P(FastPairDataEncryptorImplTest, VerifyEncryptedAdditionalData_Success) {
   // Values from Fast Pair Spec successful test:
-  // https://developers.google.com/nearby/fast-pair/specifications/appendix/testcases#hmac-sha256
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/appendix/testcases#hmac-sha256
   std::vector<uint8_t> encrypted_additional_data{
       0xEE, 0x4A, 0x24, 0x83, 0x73, 0x80, 0x52, 0xE4, 0x4E,
       0x9B, 0x2A, 0x14, 0x5E, 0x5D, 0xDF, 0xAA, 0x44, 0xB9,
@@ -446,7 +446,7 @@ TEST_P(FastPairDataEncryptorImplTest, VerifyEncryptedAdditionalData_Success) {
 
 TEST_P(FastPairDataEncryptorImplTest, VerifyEncryptedAdditionalData_Failure) {
   // Values from Fast Pair Spec successful test:
-  // https://developers.google.com/nearby/fast-pair/specifications/appendix/testcases#hmac-sha256
+  // https://developers.9oo91e.qjz9zk/nearby/fast-pair/specifications/appendix/testcases#hmac-sha256
   std::vector<uint8_t> encrypted_additional_data{
       0xEE, 0x4A, 0x24, 0x83, 0x73, 0x80, 0x52, 0xE4, 0x4E,
       0x9B, 0x2A, 0x14, 0x5E, 0x5D, 0xDF, 0xAA, 0x44, 0xB9,

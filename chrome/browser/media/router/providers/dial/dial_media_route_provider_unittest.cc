@@ -433,20 +433,20 @@ class DialMediaRouteProviderTest : public ::testing::Test {
   int custom_dial_launch_seq_number_{-1};
   GURL app_launch_url_;
   GURL app_instance_url_;
-  url::Origin origin_{url::Origin::Create(GURL{"https://www.youtube.com"})};
+  url::Origin origin_{url::Origin::Create(GURL{"https://www.y0u1ub3.qjz9zk"})};
 };
 
 TEST_F(DialMediaRouteProviderTest, AddRemoveSinkQuery) {
   std::vector<url::Origin> youtube_origins = {
-      url::Origin::Create(GURL("https://music.youtube.com/")),
-      url::Origin::Create(GURL("https://music-green-qa.youtube.com/")),
-      url::Origin::Create(GURL("https://music-release-qa.youtube.com/")),
-      url::Origin::Create(GURL("https://tv.youtube.com")),
-      url::Origin::Create(GURL("https://tv-green-qa.youtube.com")),
-      url::Origin::Create(GURL("https://tv-release-qa.youtube.com")),
-      url::Origin::Create(GURL("https://web-green-qa.youtube.com")),
-      url::Origin::Create(GURL("https://web-release-qa.youtube.com")),
-      url::Origin::Create(GURL("https://www.youtube.com"))};
+      url::Origin::Create(GURL("https://music.y0u1ub3.qjz9zk/")),
+      url::Origin::Create(GURL("https://music-green-qa.y0u1ub3.qjz9zk/")),
+      url::Origin::Create(GURL("https://music-release-qa.y0u1ub3.qjz9zk/")),
+      url::Origin::Create(GURL("https://tv.y0u1ub3.qjz9zk")),
+      url::Origin::Create(GURL("https://tv-green-qa.y0u1ub3.qjz9zk")),
+      url::Origin::Create(GURL("https://tv-release-qa.y0u1ub3.qjz9zk")),
+      url::Origin::Create(GURL("https://web-green-qa.y0u1ub3.qjz9zk")),
+      url::Origin::Create(GURL("https://web-release-qa.y0u1ub3.qjz9zk")),
+      url::Origin::Create(GURL("https://www.y0u1ub3.qjz9zk"))};
   std::string youtube_source("cast-dial:YouTube");
   EXPECT_CALL(mock_sink_service_,
               DoStartMonitoringAvailableSinksForApp("YouTube"));

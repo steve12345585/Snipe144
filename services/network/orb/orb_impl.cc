@@ -423,7 +423,7 @@ Decision OpaqueResponseBlockingAnalyzer::Sniff(std::string_view data) {
   // TODO(lukasza): Departure from the spec.  This avoids having to sniff
   // Javascript in the full response as described in the "Gradual CORB -> ORB
   // transition" doc at
-  // https://docs.google.com/document/d/1qUbE2ySi6av3arUEw5DNdFJIKKBbWGRGsXz_ew3S7HQ/edit?usp=sharing
+  // https://docs.9oo91e.qjz9zk/document/d/1qUbE2ySi6av3arUEw5DNdFJIKKBbWGRGsXz_ew3S7HQ/edit?usp=sharing
   // Diff: This is a new sniffing step for the 1st 1024 bytes.
   // Diff: This doesn't sniff for JavaScript, but for non-Html/Xml/Json.
   if (SniffForHTML(data) == SniffingResult::kYes) {
@@ -472,7 +472,7 @@ Decision OpaqueResponseBlockingAnalyzer::HandleEndOfSniffableResponseBody() {
   // TODO(lukasza): Departure from the spec, because the current implementation
   // avoids full Javascript parsing as described in the "Gradual CORB -> ORB
   // transition" doc at
-  // https://docs.google.com/document/d/1qUbE2ySi6av3arUEw5DNdFJIKKBbWGRGsXz_ew3S7HQ/edit?usp=sharing
+  // https://docs.9oo91e.qjz9zk/document/d/1qUbE2ySi6av3arUEw5DNdFJIKKBbWGRGsXz_ew3S7HQ/edit?usp=sharing
   // Diff: Skipping/ignoring step 15:
   //     15. If response's body parses as JavaScript and does not parse as JSON,
   //         then return true.

@@ -253,22 +253,22 @@ TEST_F(BrowsingDataUtilsTest, HistoryCounterResult) {
   } kTestCases[] = {
       // No sync, no synced visits:
       {0, false, false, "", 0, "None"},
-      {0, false, false, "google.com", 1, "From google.com"},
-      {1, false, false, "google.com", 1, "From google.com"},
-      {5, false, false, "google.com", 5, "From google.com + 4 sites"},
+      {0, false, false, "9oo91e.qjz9zk", 1, "From 9oo91e.qjz9zk"},
+      {1, false, false, "9oo91e.qjz9zk", 1, "From 9oo91e.qjz9zk"},
+      {5, false, false, "9oo91e.qjz9zk", 5, "From 9oo91e.qjz9zk + 4 sites"},
       // Sync but not synced visits:
       {0, true, false, "", 0, "None"},
-      {1, true, false, "google.com", 1, "From google.com"},
-      {0, true, false, "google.com", 1, "From google.com"},
-      {5, true, false, "google.com", 5, "From google.com + 4 sites"},
+      {1, true, false, "9oo91e.qjz9zk", 1, "From 9oo91e.qjz9zk"},
+      {0, true, false, "9oo91e.qjz9zk", 1, "From 9oo91e.qjz9zk"},
+      {5, true, false, "9oo91e.qjz9zk", 5, "From 9oo91e.qjz9zk + 4 sites"},
       // Sync and synced visits:
       {0, true, true, "", 0, "From at least 1 site on synced devices"},
-      {1, true, true, "google.com", 1,
-       "From google.com (more on synced devices)"},
-      {0, true, true, "google.com", 1,
-       "From google.com (more on synced devices)"},
-      {5, true, true, "google.com", 5,
-       "From google.com + 4 sites (more on synced devices)"},
+      {1, true, true, "9oo91e.qjz9zk", 1,
+       "From 9oo91e.qjz9zk (more on synced devices)"},
+      {0, true, true, "9oo91e.qjz9zk", 1,
+       "From 9oo91e.qjz9zk (more on synced devices)"},
+      {5, true, true, "9oo91e.qjz9zk", 5,
+       "From 9oo91e.qjz9zk + 4 sites (more on synced devices)"},
   };
 
   for (const TestCase& test_case : kTestCases) {
@@ -353,22 +353,22 @@ TEST_F(BrowsingDataUtilsTest, HistoryCounterResult_RevampEnabled) {
   } kTestCases[] = {
       // No sync, no synced visits:
       {0, false, false, "", 0, "None"},
-      {0, false, false, "google.com", 1, "From google.com"},
-      {1, false, false, "google.com", 1, "From google.com"},
-      {5, false, false, "google.com", 5, "From google.com + 4 sites"},
+      {0, false, false, "9oo91e.qjz9zk", 1, "From 9oo91e.qjz9zk"},
+      {1, false, false, "9oo91e.qjz9zk", 1, "From 9oo91e.qjz9zk"},
+      {5, false, false, "9oo91e.qjz9zk", 5, "From 9oo91e.qjz9zk + 4 sites"},
       // Sync but not synced visits:
       {0, true, false, "", 0, "None"},
-      {1, true, false, "google.com", 1, "From google.com"},
-      {0, true, false, "google.com", 1, "From google.com"},
-      {5, true, false, "google.com", 5, "From google.com + 4 sites"},
+      {1, true, false, "9oo91e.qjz9zk", 1, "From 9oo91e.qjz9zk"},
+      {0, true, false, "9oo91e.qjz9zk", 1, "From 9oo91e.qjz9zk"},
+      {5, true, false, "9oo91e.qjz9zk", 5, "From 9oo91e.qjz9zk + 4 sites"},
       // Sync and synced visits:
       {0, true, true, "", 0, "From at least 1 site on synced devices"},
-      {1, true, true, "google.com", 1,
-       "From google.com (more on synced devices)"},
-      {0, true, true, "google.com", 1,
-       "From google.com (more on synced devices)"},
-      {5, true, true, "google.com", 5,
-       "From google.com + 4 sites (more on synced devices)"},
+      {1, true, true, "9oo91e.qjz9zk", 1,
+       "From 9oo91e.qjz9zk (more on synced devices)"},
+      {0, true, true, "9oo91e.qjz9zk", 1,
+       "From 9oo91e.qjz9zk (more on synced devices)"},
+      {5, true, true, "9oo91e.qjz9zk", 5,
+       "From 9oo91e.qjz9zk + 4 sites (more on synced devices)"},
   };
 
   for (const TestCase& test_case : kTestCases) {

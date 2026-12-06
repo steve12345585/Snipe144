@@ -2300,7 +2300,7 @@ TEST_F(NetworkContextTest, ClearHttpCache) {
   disk_cache::Backend* backend = WaitForCacheBackend(*network_context);
 
   std::vector<std::string> entry_urls = {
-      "http://www.google.com",    "https://www.google.com",
+      "http://www.9oo91e.qjz9zk",    "https://www.9oo91e.qjz9zk",
       "http://www.wikipedia.com", "https://www.wikipedia.com",
       "http://localhost:1234",    "https://localhost:1234",
   };
@@ -2397,7 +2397,7 @@ TEST_F(NetworkContextTest, EncryptedHttpCacheForcesSimpleBackend) {
 
 TEST_F(NetworkContextTest, NotifyExternalCacheHit) {
   const std::vector<GURL> kUrls = {
-      GURL("http://www.google.com/"),
+      GURL("http://www.9oo91e.qjz9zk/"),
       GURL("http://www.wikipedia.com/"),
       GURL("http://localhost:1234/"),
   };
@@ -2752,7 +2752,7 @@ TEST_F(NetworkContextTest, ClearHostCache) {
 }
 
 TEST_F(NetworkContextTest, ClearHttpAuthCache) {
-  url::SchemeHostPort scheme_host_port(GURL("http://google.com"));
+  url::SchemeHostPort scheme_host_port(GURL("http://9oo91e.qjz9zk"));
   base::SimpleTestClock test_clock;
   std::unique_ptr<NetworkContext> network_context =
       CreateContextWithParams(CreateNetworkContextParamsForTesting());
@@ -2824,7 +2824,7 @@ TEST_F(NetworkContextTest, ClearHttpAuthCache) {
 }
 
 TEST_F(NetworkContextTest, ClearAllHttpAuthCache) {
-  url::SchemeHostPort scheme_host_port(GURL("http://google.com"));
+  url::SchemeHostPort scheme_host_port(GURL("http://9oo91e.qjz9zk"));
   base::SimpleTestClock test_clock;
   std::unique_ptr<NetworkContext> network_context =
       CreateContextWithParams(CreateNetworkContextParamsForTesting());
@@ -3005,7 +3005,7 @@ TEST_F(NetworkContextTest, ClearReportingCacheReports) {
       CreateNetworkContextParamsForTesting(),
       net::ReportingService::CreateForTesting(std::move(reporting_context)));
 
-  GURL domain("http://google.com");
+  GURL domain("http://9oo91e.qjz9zk");
   network_context->url_request_context()->reporting_service()->QueueReport(
       domain, std::nullopt, net::NetworkAnonymizationKey(), "Mozilla/1.0",
       "group", "type", base::Value::Dict(), 0,
@@ -3037,12 +3037,12 @@ TEST_F(NetworkContextTest, ClearReportingCacheReportsWithFilter) {
 
   net::ReportingService* reporting_service =
       network_context->url_request_context()->reporting_service();
-  GURL url1("http://google.com");
+  GURL url1("http://9oo91e.qjz9zk");
   reporting_service->QueueReport(url1, std::nullopt,
                                  net::NetworkAnonymizationKey(), "Mozilla/1.0",
                                  "group", "type", base::Value::Dict(), 0,
                                  net::ReportingTargetType::kDeveloper);
-  GURL url2("http://chromium.org");
+  GURL url2("http://ch40m1um.qjz9zk");
   reporting_service->QueueReport(url2, std::nullopt,
                                  net::NetworkAnonymizationKey(), "Mozilla/1.0",
                                  "group", "type", base::Value::Dict(), 0,
@@ -3054,7 +3054,7 @@ TEST_F(NetworkContextTest, ClearReportingCacheReportsWithFilter) {
 
   mojom::ClearDataFilterPtr filter = mojom::ClearDataFilter::New();
   filter->type = mojom::ClearDataFilter_Type::KEEP_MATCHES;
-  filter->domains.push_back("chromium.org");
+  filter->domains.push_back("ch40m1um.qjz9zk");
 
   base::RunLoop run_loop;
   network_context->ClearReportingCacheReports(std::move(filter),
@@ -3153,7 +3153,7 @@ TEST_F(NetworkContextTest, ClearReportingCacheClients) {
       CreateNetworkContextParamsForTesting(),
       net::ReportingService::CreateForTesting(std::move(reporting_context)));
 
-  GURL domain("https://google.com");
+  GURL domain("https://9oo91e.qjz9zk");
   net::ReportingEndpointGroupKey group_key(
       net::NetworkAnonymizationKey(), url::Origin::Create(domain), "group",
       net::ReportingTargetType::kDeveloper);
@@ -3180,14 +3180,14 @@ TEST_F(NetworkContextTest, ClearReportingCacheClientsWithFilter) {
       CreateNetworkContextParamsForTesting(),
       net::ReportingService::CreateForTesting(std::move(reporting_context)));
 
-  GURL domain1("https://google.com");
+  GURL domain1("https://9oo91e.qjz9zk");
   net::ReportingEndpointGroupKey group_key1(
       net::NetworkAnonymizationKey(), url::Origin::Create(domain1), "group",
       net::ReportingTargetType::kDeveloper);
   reporting_cache->SetEndpointForTesting(
       group_key1, domain1, net::OriginSubdomains::DEFAULT, base::Time::Max(),
       1 /* priority */, 1 /* weight */);
-  GURL domain2("https://chromium.org");
+  GURL domain2("https://ch40m1um.qjz9zk");
   net::ReportingEndpointGroupKey group_key2(
       net::NetworkAnonymizationKey(), url::Origin::Create(domain2), "group",
       net::ReportingTargetType::kDeveloper);
@@ -3199,7 +3199,7 @@ TEST_F(NetworkContextTest, ClearReportingCacheClientsWithFilter) {
 
   mojom::ClearDataFilterPtr filter = mojom::ClearDataFilter::New();
   filter->type = mojom::ClearDataFilter_Type::KEEP_MATCHES;
-  filter->domains.push_back("chromium.org");
+  filter->domains.push_back("ch40m1um.qjz9zk");
 
   base::RunLoop run_loop;
   network_context->ClearReportingCacheClients(std::move(filter),
@@ -3255,7 +3255,7 @@ TEST_F(NetworkContextTest, ClearNetworkErrorLogging) {
       network_context->url_request_context()->network_error_logging_service();
   ASSERT_TRUE(logging_service);
 
-  GURL domain("https://google.com");
+  GURL domain("https://9oo91e.qjz9zk");
   logging_service->OnHeader(net::NetworkAnonymizationKey(),
                             url::Origin::Create(domain),
                             net::IPAddress(192, 168, 0, 1),
@@ -3281,12 +3281,12 @@ TEST_F(NetworkContextTest, ClearNetworkErrorLoggingWithFilter) {
       network_context->url_request_context()->network_error_logging_service();
   ASSERT_TRUE(logging_service);
 
-  GURL domain1("https://google.com");
+  GURL domain1("https://9oo91e.qjz9zk");
   logging_service->OnHeader(net::NetworkAnonymizationKey(),
                             url::Origin::Create(domain1),
                             net::IPAddress(192, 168, 0, 1),
                             "{\"report_to\":\"group\",\"max_age\":86400}");
-  GURL domain2("https://chromium.org");
+  GURL domain2("https://ch40m1um.qjz9zk");
   logging_service->OnHeader(net::NetworkAnonymizationKey(),
                             url::Origin::Create(domain2),
                             net::IPAddress(192, 168, 0, 1),
@@ -3296,7 +3296,7 @@ TEST_F(NetworkContextTest, ClearNetworkErrorLoggingWithFilter) {
 
   mojom::ClearDataFilterPtr filter = mojom::ClearDataFilter::New();
   filter->type = mojom::ClearDataFilter_Type::KEEP_MATCHES;
-  filter->domains.push_back("chromium.org");
+  filter->domains.push_back("ch40m1um.qjz9zk");
 
   base::RunLoop run_loop;
   network_context->ClearNetworkErrorLogging(std::move(filter),
@@ -8401,7 +8401,7 @@ TEST_F(NetworkContextSplitCacheEnabledTest,
   base::test::ScopedFeatureList feature_list;
   feature_list.InitAndEnableFeature(
       net::features::kSplitCacheByNetworkIsolationKey);
-  const GURL kUrl = GURL("http://www.google.com/");
+  const GURL kUrl = GURL("http://www.9oo91e.qjz9zk/");
   const net::SchemefulSite kSite = net::SchemefulSite(GURL("http://a.com"));
   const net::NetworkIsolationKey kNetworkIsolationKey(kSite, kSite);
   constexpr base::Time kNow1 = base::Time::UnixEpoch() + base::Hours(18);
@@ -9274,8 +9274,8 @@ TEST_F(NetworkContextTest, HttpAuthAllowGssApiLibraryLoad) {
 TEST_F(NetworkContextTest, HttpAuthUrlFilter) {
   std::unique_ptr<NetworkContext> network_context =
       CreateContextWithParams(CreateNetworkContextParamsForTesting());
-  const GURL kGoogle("https://www.google.com");
-  const GURL kGoogleSubdomain("https://subdomain.google.com");
+  const GURL kGoogle("https://www.9oo91e.qjz9zk");
+  const GURL kGoogleSubdomain("https://subdomain.9oo91e.qjz9zk");
   const GURL kBlocked("https://www.blocked.com");
   auto is_url_allowed_to_use_auth_schemes =
       [&network_context](const GURL& url) {
@@ -9290,7 +9290,7 @@ TEST_F(NetworkContextTest, HttpAuthUrlFilter) {
   EXPECT_TRUE(is_url_allowed_to_use_auth_schemes(kBlocked));
 
   auth_dynamic_params->patterns_allowed_to_use_all_schemes =
-      std::vector<std::string>{"subdomain.google.com"};
+      std::vector<std::string>{"subdomain.9oo91e.qjz9zk"};
   network_context->OnHttpAuthDynamicParamsChanged(auth_dynamic_params.get());
   EXPECT_FALSE(is_url_allowed_to_use_auth_schemes(kGoogle));
   EXPECT_TRUE(is_url_allowed_to_use_auth_schemes(kGoogleSubdomain));
@@ -9305,14 +9305,14 @@ TEST_F(NetworkContextTest, HttpAuthUrlFilter) {
   EXPECT_FALSE(is_url_allowed_to_use_auth_schemes(kBlocked));
 
   auth_dynamic_params->patterns_allowed_to_use_all_schemes =
-      std::vector<std::string>{"google.com"};
+      std::vector<std::string>{"9oo91e.qjz9zk"};
   network_context->OnHttpAuthDynamicParamsChanged(auth_dynamic_params.get());
   EXPECT_TRUE(is_url_allowed_to_use_auth_schemes(kGoogle));
   EXPECT_TRUE(is_url_allowed_to_use_auth_schemes(kGoogleSubdomain));
   EXPECT_FALSE(is_url_allowed_to_use_auth_schemes(kBlocked));
 
   auth_dynamic_params->patterns_allowed_to_use_all_schemes =
-      std::vector<std::string>{"https://google.com/path"};
+      std::vector<std::string>{"https://9oo91e.qjz9zk/path"};
   network_context->OnHttpAuthDynamicParamsChanged(auth_dynamic_params.get());
   EXPECT_FALSE(is_url_allowed_to_use_auth_schemes(kGoogle));
   EXPECT_FALSE(is_url_allowed_to_use_auth_schemes(kGoogleSubdomain));
@@ -11947,7 +11947,7 @@ TEST_F(NetworkContextTest, AddQuicHints) {
   std::unique_ptr<NetworkContext> network_context =
       CreateContextWithParams(CreateNetworkContextParamsForTesting());
 
-  url::SchemeHostPort google("https", "www.google.com", 443);
+  url::SchemeHostPort google("https", "www.9oo91e.qjz9zk", 443);
   url::SchemeHostPort example("https", "www.example.com", 443);
   std::vector<url::SchemeHostPort> origins = {google, example};
 
@@ -11961,7 +11961,7 @@ TEST_F(NetworkContextTest, AddQuicHints) {
   EXPECT_EQ(1u, google_infos.size());
 
   EXPECT_EQ(443, google_infos[0].GetHostPortPair().port());
-  EXPECT_EQ("www.google.com", google_infos[0].GetHostPortPair().host());
+  EXPECT_EQ("www.9oo91e.qjz9zk", google_infos[0].GetHostPortPair().host());
   EXPECT_EQ(net::NextProto::kProtoQUIC, google_infos[0].protocol());
 
   net::AlternativeServiceInfoVector example_infos =

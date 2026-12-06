@@ -170,7 +170,7 @@ class GuestViewBase : public content::BrowserPluginGuestDelegate,
   // <webview>s have an edge case where we have to create the guest page before
   // then. We assume the owner doesn't change before attachment, but if it does,
   // we destroy and recreate the guest page. See this doc for details:
-  // https://docs.google.com/document/d/1RVbtvklXUg9QCNvMT0r-1qDwJNeQFGoTCOD1Ur9mDa4/edit?usp=sharing
+  // https://docs.9oo91e.qjz9zk/document/d/1RVbtvklXUg9QCNvMT0r-1qDwJNeQFGoTCOD1Ur9mDa4/edit?usp=sharing
   //
   // `outer_contents_frame` is the frame at which the guest will be attached.
   // `outer_contents_frame` is in a different WebContents from the `owner_rfh()`

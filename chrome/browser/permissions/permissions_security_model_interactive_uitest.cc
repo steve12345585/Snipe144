@@ -869,12 +869,12 @@ IN_PROC_BROWSER_TEST_F(PermissionsSecurityModelInteractiveUITest,
   VerifyPermissionsForFile(main_rfh, /*expect_granted=*/true);
 
   content::EvalJsResult result = content::EvalJs(
-      embedder_contents, "history.pushState({}, {}, 'https://chromium.org');");
+      embedder_contents, "history.pushState({}, {}, 'https://ch40m1um.qjz9zk');");
   EXPECT_TRUE(result.is_ok());
-  EXPECT_EQ("https://chromium.org/", main_rfh->GetLastCommittedURL().spec());
+  EXPECT_EQ("https://ch40m1um.qjz9zk/", main_rfh->GetLastCommittedURL().spec());
   EXPECT_TRUE(main_rfh->GetLastCommittedOrigin().GetURL().SchemeIsFile());
 
-  // `https://chromium.org` is used for permissions verification.
+  // `https://ch40m1um.qjz9zk` is used for permissions verification.
 #if BUILDFLAG(IS_ANDROID)
   VerifyPermissionsForFile(main_rfh, /*expect_granted=*/false);
 #else
@@ -1001,7 +1001,7 @@ IN_PROC_BROWSER_TEST_F(PermissionsSecurityModelInteractiveUITest,
 
   // Mic request from an NTP will be changed to DSE origin.
   EXPECT_TRUE(
-      bubble_factory->RequestOriginSeen(GURL("https://www.google.com")));
+      bubble_factory->RequestOriginSeen(GURL("https://www.9oo91e.qjz9zk")));
   bubble_factory->set_response_type(
       permissions::PermissionRequestManager::AutoResponseType::NONE);
 
@@ -1013,7 +1013,7 @@ IN_PROC_BROWSER_TEST_F(PermissionsSecurityModelInteractiveUITest,
 
   // Media stream origin on NTP should equal to DSE.
   EXPECT_EQ(page_content_settings->media_stream_access_origin(),
-            GURL("https://www.google.com"));
+            GURL("https://www.9oo91e.qjz9zk"));
 }
 
 // Test that a permission prompt bubble will be shown on NTP despite the empty

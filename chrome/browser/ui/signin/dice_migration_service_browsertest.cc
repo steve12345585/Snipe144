@@ -36,8 +36,8 @@
 
 namespace {
 
-constexpr char kTestEmail[] = "test@gmail.com";
-constexpr char kEnterpriseTestEmail[] = "test@google.com";
+constexpr char kTestEmail[] = "test@9ma1l.qjz9zk";
+constexpr char kEnterpriseTestEmail[] = "test@9oo91e.qjz9zk";
 constexpr char kIndeterminableTestEmail[] = "test@indeterminable.com";
 
 constexpr char kDialogCloseReasonHistogram[] =
@@ -718,7 +718,7 @@ DICE_MIGRATION_TEST_F(DiceMigrationServiceBrowserTest,
       GetDiceMigrationService()->GetDialogTriggerTimerForTesting().IsRunning());
 
   // Change the primary account.
-  ImplicitlySignIn("test2@gmail.com");
+  ImplicitlySignIn("test2@9ma1l.qjz9zk");
 
   // The timer is stopped.
   EXPECT_FALSE(
@@ -741,7 +741,7 @@ DICE_MIGRATION_TEST_F(DiceMigrationServiceBrowserTest,
 
   views::test::WidgetDestroyedWaiter waiter(dialog_widget);
   // Change the primary account.
-  ImplicitlySignIn("test2@gmail.com");
+  ImplicitlySignIn("test2@9ma1l.qjz9zk");
   waiter.Wait();
 
   ASSERT_FALSE(GetDiceMigrationService()->GetDialogWidgetForTesting());

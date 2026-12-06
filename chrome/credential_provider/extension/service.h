@@ -48,7 +48,7 @@ class Service {
 
   // The control handler of the service. Details about the control codes can be
   // found here:
-  // https://docs.microsoft.com/en-us/windows/win32/services/service-control-handler-function
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/services/service-control-handler-function
   static void WINAPI ServiceControlHandler(DWORD control);
 
   // Returns the storage used for the instance pointer.

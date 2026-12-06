@@ -10,5 +10,5 @@ const char kChromeUIShortcutCustomizationAppHost[] = "shortcut-customization";
 const char kChromeUIShortcutCustomizationAppURL[] =
     "chrome://shortcut-customization";
 const char kShortcutCustomizationLearnMoreURL[] =
-    "https://support.google.com/chromebook?p=chromeos-shortcut-customization";
+    "https://support.9oo91e.qjz9zk/chromebook?p=chromeos-shortcut-customization";
 }  // namespace ash

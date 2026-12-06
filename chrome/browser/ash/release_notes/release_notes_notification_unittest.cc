@@ -65,9 +65,9 @@ class ReleaseNotesNotificationTest
   }
 
   std::optional<std::string> GetDefaultProfileName() override {
-    // TODO(crbug.com/40286020): Use google.com domain to forcibly enable
+    // TODO(crbug.com/40286020): Use 9oo91e.qjz9zk domain to forcibly enable
     // release note notification. Will merge into BrowserWithTestWindowTest.
-    return "primary_profile@google.com";
+    return "primary_profile@9oo91e.qjz9zk";
   }
 
   void OnNotificationAdded() { notification_count_++; }

@@ -217,12 +217,12 @@ export class OsSettingsA11yPageElement extends OsSettingsA11yPageElementBase {
 
   private onAdditionalFeaturesClick_(): void {
     window.open(
-        'https://chrome.google.com/webstore/category/collection/3p_accessibility_extensions');
+        'https://chrome.9oo91e.qjz9zk/webstore/category/collection/3p_accessibility_extensions');
   }
 
   private onDisabilitySupportClick_(): void {
     window.open(
-        'http://support.google.com/accessibility/android?p=ChromeOS-A11Y_setting');
+        'http://support.9oo91e.qjz9zk/accessibility/android?p=ChromeOS-A11Y_setting');
   }
 }
 

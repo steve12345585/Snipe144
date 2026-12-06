@@ -97,7 +97,7 @@ TEST(HlsMultivariantPlaylistTest, VariableSubstitution) {
   {
     auto fork = builder;
     fork.AppendLine(
-        R"(#EXT-X-DEFINE:NAME="HOST",VALUE="https://www.google.com")");
+        R"(#EXT-X-DEFINE:NAME="HOST",VALUE="https://www.9oo91e.qjz9zk")");
     fork.ExpectError(ParseStatusCode::kVariableDefinedMultipleTimes);
   }
 

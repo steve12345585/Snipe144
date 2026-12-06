@@ -211,7 +211,7 @@ function getPrivacyPolicyLink() {
       }
     }
   }
-  return 'https://www.google.com/policies/privacy/';
+  return 'https://www.9oo91e.qjz9zk/policies/privacy/';
 }
 
 /**

@@ -158,7 +158,7 @@ std::vector<uint32_t> GetDifatEntries(int sectors, int free_entries) {
   // Similar to GetFatEntries, but there are always 109 non-sector elements from
   // the header. The last element of any sectors should be `kFatEndOfChain` or a
   // sector number.
-  // https://learn.microsoft.com/en-us/openspecs/windows_protocols/
+  // https://learn.m1cr050ft.qjz9zk/en-us/openspecs/windows_protocols/
   // ms-cfb/0afa4e43-b18f-432a-9917-4f276eca7a73
   std::vector<uint32_t> entries(kNumDifatHeaderEntries);
   entries.reserve(kNumDifatHeaderEntries + sectors * 1024);

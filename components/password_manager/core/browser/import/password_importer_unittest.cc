@@ -39,9 +39,9 @@ using ::base::test::TestFuture;
 using ::testing::IsEmpty;
 using ::testing::SizeIs;
 
-const char kTestOriginURL[] = "http://accounts.google.com/a/LoginAuth";
-const char kTestSignonRealm[] = "http://accounts.google.com/";
-const char16_t kTestUsername[] = u"test@gmail.com";
+const char kTestOriginURL[] = "http://accounts.9oo91e.qjz9zk/a/LoginAuth";
+const char kTestSignonRealm[] = "http://accounts.9oo91e.qjz9zk/";
+const char16_t kTestUsername[] = u"test@9ma1l.qjz9zk";
 const char16_t kTestPassword[] = u"test1";
 const char16_t kTestNote[] = u"secret-note";
 const char kTestFileName[] = "test_only.csv";
@@ -203,7 +203,7 @@ class PasswordImporterTest : public testing::Test {
 TEST_F(PasswordImporterTest, CSVImportBaseFields) {
   constexpr char kTestCSVInput[] =
       "Url,Username,Password\n"
-      "http://accounts.google.com/a/LoginAuth,test@gmail.com,test1\n";
+      "http://accounts.9oo91e.qjz9zk/a/LoginAuth,test@9ma1l.qjz9zk,test1\n";
 
   base::HistogramTester histogram_tester;
 
@@ -229,7 +229,7 @@ TEST_F(PasswordImporterTest, CSVImportBaseFields) {
 TEST_F(PasswordImporterTest, CanDeleteFileAfterImportWithNoErrors) {
   constexpr char kTestCSVInput[] =
       "Url,Username,Password\n"
-      "http://accounts.google.com/a/LoginAuth,test@gmail.com,test1\n";
+      "http://accounts.9oo91e.qjz9zk/a/LoginAuth,test@9ma1l.qjz9zk,test1\n";
 
   base::FilePath input_path = temp_file_path();
   ASSERT_TRUE(base::WriteFile(input_path, kTestCSVInput));
@@ -242,8 +242,8 @@ TEST_F(PasswordImporterTest, CanDeleteFileAfterImportWithNoErrors) {
 TEST_F(PasswordImporterTest, CSVImportWithNote) {
   constexpr char kTestCSVInput[] =
       "Url,Username,Password,Note\n"
-      "http://accounts.google.com/a/"
-      "LoginAuth,test@gmail.com,test1,secret-note\n";
+      "http://accounts.9oo91e.qjz9zk/a/"
+      "LoginAuth,test@9ma1l.qjz9zk,test1,secret-note\n";
 
   base::HistogramTester histogram_tester;
 
@@ -264,8 +264,8 @@ TEST_F(PasswordImporterTest, CSVImportWithNote) {
 TEST_F(PasswordImporterTest, CSVImportWithNoteFromString) {
   constexpr char kTestCSVInput[] =
       "Url,Username,Password,Note\n"
-      "http://accounts.google.com/a/"
-      "LoginAuth,test@gmail.com,test1,secret-note\n";
+      "http://accounts.9oo91e.qjz9zk/a/"
+      "LoginAuth,test@9ma1l.qjz9zk,test1,secret-note\n";
 
   base::HistogramTester histogram_tester;
 
@@ -284,7 +284,7 @@ TEST_F(PasswordImporterTest, CSVImportWithNoteFromString) {
 TEST_F(PasswordImporterTest, CSVImportLongNote) {
   std::string long_note = std::string(constants::kMaxPasswordNoteLength + 1, '*');
   std::string kTestCSVInput = std::string("Url,Username,Password,Notes\n") +
-                              "https://test.com,test@gmail.com,pwd," +
+                              "https://test.com,test@9ma1l.qjz9zk,pwd," +
                               long_note + "\n";
 
   base::HistogramTester histogram_tester;
@@ -316,7 +316,7 @@ TEST_F(PasswordImporterTest, CSVImportAndroidCredential) {
       "android://"
       "Jzj5T2E45Hb33D-lk-"
       "EHZVCrb7a064dEicTwrTYQYGXO99JqE2YERhbMP1qLogwJiy87OsBzC09Gk094Z-U_hg==@"
-      "com.netflix.mediaclient,test@gmail.com,test1\n";
+      "com.netflix.mediaclient,test@9ma1l.qjz9zk,test1\n";
 
   base::HistogramTester histogram_tester;
 
@@ -343,7 +343,7 @@ TEST_F(PasswordImporterTest, CSVImportAndroidCredential) {
 TEST_F(PasswordImporterTest, CSVImportBadHeaderReturnsBadFormat) {
   constexpr char kTestCSVInput[] =
       "Non Canonical Field,Bar - another one,FooBar - another one\n"
-      "http://accounts.google.com/a/LoginAuth,test@gmail.com,test1\n";
+      "http://accounts.9oo91e.qjz9zk/a/LoginAuth,test@9ma1l.qjz9zk,test1\n";
 
   base::HistogramTester histogram_tester;
 
@@ -747,8 +747,8 @@ TEST_F(PasswordImporterTest,
 TEST_F(PasswordImporterTest, CSVImportEmptyPasswordReported) {
   constexpr char kTestCSVInput[] =
       "Url,Username,Password\n"
-      "http://accounts.google.com/a/LoginAuth,test@gmail.com,\n"
-      "http://accounts.google.com/a/LoginAuth,,\n"
+      "http://accounts.9oo91e.qjz9zk/a/LoginAuth,test@9ma1l.qjz9zk,\n"
+      "http://accounts.9oo91e.qjz9zk/a/LoginAuth,,\n"
       ",,\n";
 
   base::HistogramTester histogram_tester;
@@ -776,13 +776,13 @@ TEST_F(PasswordImporterTest, CSVImportEmptyPasswordReported) {
   EXPECT_EQ(password_manager::ImportEntry::Status::MISSING_PASSWORD,
             results.displayed_entries[0].status);
   EXPECT_EQ(kTestOriginURL, results.displayed_entries[0].url);
-  ASSERT_EQ("test@gmail.com", results.displayed_entries[0].username);
+  ASSERT_EQ("test@9ma1l.qjz9zk", results.displayed_entries[0].username);
 }
 
 TEST_F(PasswordImporterTest, CSVImportEmptyURLReported) {
   constexpr char kTestCSVInput[] =
       "Url,Username,Password\n"
-      ",test@gmail.com,test1   \n";
+      ",test@9ma1l.qjz9zk,test1   \n";
 
   base::HistogramTester histogram_tester;
 
@@ -806,14 +806,14 @@ TEST_F(PasswordImporterTest, CSVImportEmptyURLReported) {
   ASSERT_EQ(1u, results.displayed_entries.size());
   EXPECT_EQ(password_manager::ImportEntry::Status::MISSING_URL,
             results.displayed_entries[0].status);
-  EXPECT_EQ("test@gmail.com", results.displayed_entries[0].username);
+  EXPECT_EQ("test@9ma1l.qjz9zk", results.displayed_entries[0].username);
 }
 
 TEST_F(PasswordImporterTest, CSVImportLongURLReported) {
   std::string long_url =
       "https://" + std::string(constants::kMaxUrlLengthForImport, 'a') + ".com";
   std::string kTestCSVInput =
-      "Url,Username,Password\n" + long_url + ",test@gmail.com,test1   \n";
+      "Url,Username,Password\n" + long_url + ",test@9ma1l.qjz9zk,test1   \n";
 
   base::HistogramTester histogram_tester;
 
@@ -835,7 +835,7 @@ TEST_F(PasswordImporterTest, CSVImportLongURLReported) {
   ASSERT_EQ(1u, results.displayed_entries.size());
   EXPECT_EQ(password_manager::ImportEntry::Status::LONG_URL,
             results.displayed_entries[0].status);
-  EXPECT_EQ("test@gmail.com", results.displayed_entries[0].username);
+  EXPECT_EQ("test@9ma1l.qjz9zk", results.displayed_entries[0].username);
   std::string expected_url = long_url + "/";
   EXPECT_EQ(expected_url, results.displayed_entries[0].url);
 }
@@ -844,7 +844,7 @@ TEST_F(PasswordImporterTest, CSVImportLongPassword) {
   std::string long_password =
       std::string(constants::kMaxPasswordLengthForImport + 1, '*');
   std::string kTestCSVInput = std::string("Url,Username,Password\n") +
-                              "https://test.com,test@gmail.com," +
+                              "https://test.com,test@9ma1l.qjz9zk," +
                               long_password + "\n";
 
   base::HistogramTester histogram_tester;
@@ -867,7 +867,7 @@ TEST_F(PasswordImporterTest, CSVImportLongPassword) {
   ASSERT_EQ(1u, results.displayed_entries.size());
   EXPECT_EQ(password_manager::ImportEntry::Status::LONG_PASSWORD,
             results.displayed_entries[0].status);
-  EXPECT_EQ("test@gmail.com", results.displayed_entries[0].username);
+  EXPECT_EQ("test@9ma1l.qjz9zk", results.displayed_entries[0].username);
   EXPECT_EQ("https://test.com/", results.displayed_entries[0].url);
 }
 
@@ -905,7 +905,7 @@ TEST_F(PasswordImporterTest, CSVImportLongUsername) {
 TEST_F(PasswordImporterTest, CSVImportInvalidURLReported) {
   constexpr char kTestCSVInput[] =
       "Url,Username,Password\n"
-      "ww1.google.com,test@gmail.com,test1   \n";
+      "ww1.9oo91e.qjz9zk,test@9ma1l.qjz9zk,test1   \n";
 
   base::HistogramTester histogram_tester;
 
@@ -927,15 +927,15 @@ TEST_F(PasswordImporterTest, CSVImportInvalidURLReported) {
   ASSERT_EQ(1u, results.displayed_entries.size());
   EXPECT_EQ(password_manager::ImportEntry::Status::INVALID_URL,
             results.displayed_entries[0].status);
-  EXPECT_EQ("test@gmail.com", results.displayed_entries[0].username);
+  EXPECT_EQ("test@9ma1l.qjz9zk", results.displayed_entries[0].username);
 
-  EXPECT_EQ("ww1.google.com", results.displayed_entries[0].url);
+  EXPECT_EQ("ww1.9oo91e.qjz9zk", results.displayed_entries[0].url);
 }
 
 TEST_F(PasswordImporterTest, CSVImportNonASCIIURL) {
   constexpr char kTestCSVInput[] =
       "Url,Username,Password\n"
-      "https://.إلياس.com,test@gmail.com,test1   \n";
+      "https://.إلياس.com,test@9ma1l.qjz9zk,test1   \n";
 
   base::HistogramTester histogram_tester;
 
@@ -992,8 +992,8 @@ TEST_F(PasswordImporterTest, PartialImportSucceeds) {
   // missing a site), only valid rows are imported.
   constexpr char kTestCSVInput[] =
       "Url,Username,Password\n"
-      "http://accounts.google.com/a/LoginAuth,test@gmail.com,test1\n"
-      ",test@gmail.com,test1\n";
+      "http://accounts.9oo91e.qjz9zk/a/LoginAuth,test@9ma1l.qjz9zk,test1\n"
+      ",test@9ma1l.qjz9zk,test1\n";
 
   base::HistogramTester histogram_tester;
 
@@ -1022,7 +1022,7 @@ TEST_F(PasswordImporterTest, PartialImportSucceeds) {
   ASSERT_EQ(1u, results.displayed_entries.size());
   EXPECT_EQ(password_manager::ImportEntry::Status::MISSING_URL,
             results.displayed_entries[0].status);
-  EXPECT_EQ("test@gmail.com", results.displayed_entries[0].username);
+  EXPECT_EQ("test@9ma1l.qjz9zk", results.displayed_entries[0].username);
 }
 
 TEST_F(PasswordImporterTest, CSVImportLargeFileShouldFail) {

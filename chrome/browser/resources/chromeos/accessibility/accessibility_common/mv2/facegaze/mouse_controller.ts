@@ -48,7 +48,7 @@ const IGNORE_UPDATES_AFTER_MOUSE_MOVE_MS = 500;
 /**
  * The indices of the tracked landmarks in a FaceLandmarkerResult.
  * See all landmarks at
- * https://storage.googleapis.com/mediapipe-assets/documentation/mediapipe_face_landmark_fullsize.png.
+ * https://storage.9oo91eapis.qjz9zk/mediapipe-assets/documentation/mediapipe_face_landmark_fullsize.png.
  */
 const LANDMARK_INDICES = [
   {name: LandmarkType.FOREHEAD, index: 8},

@@ -23,7 +23,7 @@ using testing::UnorderedElementsAre;
 
 using OriginState = DeviceConnectionTracker::OriginState;
 
-constexpr char kTestProfileName[] = "user@gmail.com";
+constexpr char kTestProfileName[] = "user@9ma1l.qjz9zk";
 
 }  // namespace
 

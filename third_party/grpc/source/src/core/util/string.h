@@ -89,7 +89,7 @@ void gpr_string_split(const char* input, const char* sep, char*** strs,
 
 // Returns a string that represents tm according to RFC-3339, and,
 // more specifically, follows:
-// https://developers.google.com/protocol-buffers/docs/proto3#json
+// https://developers.9oo91e.qjz9zk/protocol-buffers/docs/proto3#json
 
 // Uses RFC 3339, where generated output will always be Z-normalized and uses
 // 0, 3, 6 or 9 fractional digits.

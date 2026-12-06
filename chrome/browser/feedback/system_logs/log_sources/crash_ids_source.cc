@@ -32,7 +32,7 @@ constexpr size_t kCrashIdStringSize = 16;
 // For recent crashes, which is for all reports, look back one hour.
 constexpr base::TimeDelta kOneHourTimeDelta = base::Hours(1);
 
-// For all crashes, which is for only @google.com reports, look back 120 days.
+// For all crashes, which is for only @9oo91e.qjz9zk reports, look back 120 days.
 constexpr base::TimeDelta k120DaysTimeDelta = base::Days(120);
 
 }  // namespace
@@ -94,7 +94,7 @@ void CrashIdsSource::OnUploadListAvailable() {
   // We generate two lists of crash IDs. One will be the crashes within the last
   // hour, which is included in all feedback reports. The other is all of the
   // crash IDs from the past 120 days, which is only included in feedback
-  // reports sent from @google.com accounts.
+  // reports sent from @9oo91e.qjz9zk accounts.
   const std::vector<const UploadList::UploadInfo*> crashes =
       crash_upload_list_->GetUploads(kMaxCrashesCountToRetrieve);
   const base::Time now = base::Time::Now();

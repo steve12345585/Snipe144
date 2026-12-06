@@ -10,7 +10,7 @@
 // # ./out/libfuzzer/content_security_policy_util_fuzzer
 //
 // For more details, see
-// https://chromium.googlesource.com/chromium/src/+/main/testing/libfuzzer/README.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/testing/libfuzzer/README.md
 
 #include "content/renderer/content_security_policy_util.h"
 

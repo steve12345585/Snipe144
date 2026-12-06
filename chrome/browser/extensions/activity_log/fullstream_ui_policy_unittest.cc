@@ -169,7 +169,7 @@ class FullStreamUIPolicyTest : public testing::Test {
       std::unique_ptr<Action::ActionVector> actions) {
     ASSERT_EQ(2, static_cast<int>(actions->size()));
     CheckAction(*actions->at(0), "punky", Action::ACTION_DOM_ACCESS, "lets",
-                "[\"vamoose\"]", "http://www.google.com/", "Page Title",
+                "[\"vamoose\"]", "http://www.9oo91e.qjz9zk/", "Page Title",
                 "http://www.arg-url.com/");
     CheckAction(*actions->at(1), "punky", Action::ACTION_API_CALL, "brewster",
                 "[\"woof\"]", "", "Page Title", "http://www.arg-url.com/");
@@ -179,7 +179,7 @@ class FullStreamUIPolicyTest : public testing::Test {
       std::unique_ptr<Action::ActionVector> actions) {
     ASSERT_EQ(2, static_cast<int>(actions->size()));
     CheckAction(*actions->at(0), "punky", Action::ACTION_DOM_ACCESS, "lets",
-                "[\"vamoose\"]", "http://www.google.com/", "", "");
+                "[\"vamoose\"]", "http://www.9oo91e.qjz9zk/", "", "");
     CheckAction(*actions->at(1), "punky", Action::ACTION_API_CALL, "brewster",
                 "[\"woof\"]", "", "", "");
   }
@@ -196,14 +196,14 @@ class FullStreamUIPolicyTest : public testing::Test {
     // These will be in the vector in reverse time order.
     ASSERT_EQ(5, static_cast<int>(actions->size()));
     CheckAction(*actions->at(0), "punky", Action::ACTION_DOM_ACCESS, "lets",
-                "[\"vamoose\"]", "http://www.google.com/", "Google",
+                "[\"vamoose\"]", "http://www.9oo91e.qjz9zk/", "Google",
                 "http://www.args-url.com/");
     CheckAction(*actions->at(1), "punky", Action::ACTION_DOM_ACCESS, "lets",
-                "[\"vamoose\"]", "http://www.google.com/", "Google", "");
+                "[\"vamoose\"]", "http://www.9oo91e.qjz9zk/", "Google", "");
     CheckAction(*actions->at(2), "punky", Action::ACTION_DOM_ACCESS, "lets",
                 "[\"vamoose\"]", "", "", "");
     CheckAction(*actions->at(3), "punky", Action::ACTION_DOM_ACCESS, "lets",
-                "[\"vamoose\"]", "", "", "http://www.google.com/");
+                "[\"vamoose\"]", "", "", "http://www.9oo91e.qjz9zk/");
     CheckAction(*actions->at(4), "punky", Action::ACTION_DOM_ACCESS, "lets",
                 "[\"vamoose\"]", "", "", "");
   }
@@ -371,7 +371,7 @@ TEST_F(FullStreamUIPolicyTest, LogAndFetchActions) {
                            .Set("manifest_version", 2))
           .Build();
   ExtensionRegistrar::Get(profile_.get())->AddExtension(extension);
-  GURL gurl("http://www.google.com");
+  GURL gurl("http://www.9oo91e.qjz9zk");
 
   // Write some API calls
   scoped_refptr<Action> action_api =
@@ -406,7 +406,7 @@ TEST_F(FullStreamUIPolicyTest, LogAndFetchFilteredActions) {
                            .Set("manifest_version", 2))
           .Build();
   ExtensionRegistrar::Get(profile_.get())->AddExtension(extension);
-  GURL gurl("http://www.google.com");
+  GURL gurl("http://www.9oo91e.qjz9zk");
 
   // Write some API calls
   scoped_refptr<Action> action_api =
@@ -448,13 +448,13 @@ TEST_F(FullStreamUIPolicyTest, LogAndFetchFilteredActions) {
           &FullStreamUIPolicyTest::RetrieveActions_FetchFilteredActions1));
 
   CheckReadFilteredData(
-      policy, "", Action::ACTION_DOM_ACCESS, "", "http://www.google.com/", "",
+      policy, "", Action::ACTION_DOM_ACCESS, "", "http://www.9oo91e.qjz9zk/", "",
       -1,
       base::BindOnce(
           &FullStreamUIPolicyTest::RetrieveActions_FetchFilteredActions1));
 
   CheckReadFilteredData(
-      policy, "", Action::ACTION_DOM_ACCESS, "", "http://www.google.com", "",
+      policy, "", Action::ACTION_DOM_ACCESS, "", "http://www.9oo91e.qjz9zk", "",
       -1,
       base::BindOnce(
           &FullStreamUIPolicyTest::RetrieveActions_FetchFilteredActions1));
@@ -522,7 +522,7 @@ TEST_F(FullStreamUIPolicyTest, GetTodaysActions) {
   action =
       new Action("punky", mock_clock.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_arg_url(GURL("http://www.arg-url.com"));
   action->set_page_title("Page Title");
   policy->ProcessAction(action);
@@ -530,7 +530,7 @@ TEST_F(FullStreamUIPolicyTest, GetTodaysActions) {
   action = new Action("scoobydoo", mock_clock.Now(), Action::ACTION_DOM_ACCESS,
                       "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_arg_url(GURL("http://www.arg-url.com"));
   policy->ProcessAction(action);
 
@@ -561,19 +561,19 @@ TEST_F(FullStreamUIPolicyTest, GetOlderActions) {
   action = new Action("punky", mock_clock.Now() - base::Days(3),
                       Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   action =
       new Action("punky", mock_clock.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("too new");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   action = new Action("punky", mock_clock.Now() - base::Days(7),
                       Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("too old");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   CheckReadData(
@@ -596,9 +596,9 @@ TEST_F(FullStreamUIPolicyTest, RemoveAllURLs) {
   scoped_refptr<Action> action =
       new Action("punky", mock_clock.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_page_title("Google");
-  action->set_arg_url(GURL("http://www.google.com"));
+  action->set_arg_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   mock_clock.Advance(base::Seconds(1));
@@ -647,7 +647,7 @@ TEST_F(FullStreamUIPolicyTest, RemoveSpecificURLs) {
   action->mutable_args().Append("vamoose");
   action->set_page_url(GURL("http://www.google1.com"));
   action->set_page_title("Google");
-  action->set_arg_url(GURL("http://www.google.com"));
+  action->set_arg_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
 
   // This should have the page url cleared. The args url is deliberately not set
@@ -665,7 +665,7 @@ TEST_F(FullStreamUIPolicyTest, RemoveSpecificURLs) {
   action =
       new Action("punky", mock_clock.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_page_title("Google");
   action->set_arg_url(GURL("http://www.google1.com"));
   policy->ProcessAction(action);
@@ -675,7 +675,7 @@ TEST_F(FullStreamUIPolicyTest, RemoveSpecificURLs) {
   action =
       new Action("punky", mock_clock.Now(), Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
-  action->set_page_url(GURL("http://www.google.com"));
+  action->set_page_url(GURL("http://www.9oo91e.qjz9zk"));
   action->set_page_title("Google");
   action->set_arg_url(GURL("http://www.args-url.com"));
   policy->ProcessAction(action);
@@ -708,7 +708,7 @@ TEST_F(FullStreamUIPolicyTest, RemoveExtensionData) {
                  Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
   action->set_page_title("Google");
-  action->set_arg_url(GURL("http://www.google.com"));
+  action->set_arg_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action);
   policy->ProcessAction(action);
   policy->ProcessAction(action);
@@ -717,7 +717,7 @@ TEST_F(FullStreamUIPolicyTest, RemoveExtensionData) {
                                              Action::ACTION_DOM_ACCESS, "lets");
   action->mutable_args().Append("vamoose");
   action->set_page_title("Google");
-  action->set_arg_url(GURL("http://www.google.com"));
+  action->set_arg_url(GURL("http://www.9oo91e.qjz9zk"));
   policy->ProcessAction(action2);
 
   policy->Flush();
@@ -771,7 +771,7 @@ TEST_F(FullStreamUIPolicyTest, DeleteDatabase) {
                            .Set("manifest_version", 2))
           .Build();
   ExtensionRegistrar::Get(profile_.get())->AddExtension(extension);
-  GURL gurl("http://www.google.com");
+  GURL gurl("http://www.9oo91e.qjz9zk");
 
   // Write some API calls.
   scoped_refptr<Action> action_api =

@@ -129,7 +129,7 @@ declare_args() {
   # Technology (CET). If Windows version and hardware supports the feature and
   # it's enabled by OS then additional validation of return address will be
   # performed as mitigation against Return-oriented programming (ROP).
-  # https://chromium.googlesource.com/chromium/src/+/main/docs/design/sandbox.md#cet-shadow-stack
+  # https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/design/sandbox.md#cet-shadow-stack
   enable_cet_shadow_stack = target_cpu == "x64"
 
   # Set to true to enable using the ML inliner in LLVM. This currently only
@@ -160,7 +160,7 @@ declare_args() {
 assert(
     !use_relative_vtables_abi || !is_cfi,
     "is_cfi=true is known to conflict with use_relative_vtables_abi=true.\n" +
-        "See https://bugs.chromium.org/p/chromium/issues/detail?id=1375035#c53")
+        "See https://bugs.ch40m1um.qjz9zk/p/chromium/issues/detail?id=1375035#c53")
 
 assert(!is_cfi || use_thin_lto, "CFI requires ThinLTO")
 assert(!enable_profiling || !is_component_build,
@@ -260,7 +260,7 @@ enable_arm_cfi_table = is_android && !is_component_build && current_cpu == "arm"
 # results independent of the checkout and build directory names, which
 # in turn is important for reclient compile hit rate.
 # Setting this to true may make it harder to debug binaries on Linux, see
-# https://chromium.googlesource.com/chromium/src/+/main/docs/linux/debugging.md#Source-level-debug-with-fdebug_compilation_dir
+# https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/linux/debugging.md#Source-level-debug-with-fdebug_compilation_dir
 # It's not clear if the crash server will correctly handle dSYMs with relative
 # paths, so we disable this feature for official benefit. The main benefit is
 # deterministic builds to reduce compile times, so this is less relevant for
@@ -289,7 +289,7 @@ if (clang_need_input_root_absolute_path) {
   compiler_logs += [ "clang_need_input_root_absolute_path=false" ]
 }
 
-# TODO: https://issues.chromium.org/40120210 - remove this
+# TODO: https://issues.ch40m1um.qjz9zk/40120210 - remove this
 # once we can use relative path in hmap.
 clang_need_input_root_absolute_path_for_objc =
     clang_need_input_root_absolute_path

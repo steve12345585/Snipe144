@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Assistant histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,8 +24,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.ButtonClickCount" enum="AssistantButtonId"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     The number of times buttons on Assistant UI (e.g., minimize) are clicked.
   </summary>
@@ -33,8 +33,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.DspHotwordDetection"
     enum="DspHotwordDetectionStatus" expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of times Dsp hotword gets detected in each status, to help
     capture the hotword false acceptance rate.
@@ -43,8 +43,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.EntryPoint" enum="AssistantEntryPoint"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the Assistant entry point where Assistant UI becomes visible.
     ChromeOS only.
@@ -53,8 +53,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.ExitPoint" enum="AssistantExitPoint"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the Assistant exit point where Assistant UI becomes invisible.
     ChromeOS only.
@@ -63,8 +63,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.HotwordEnableNotification" enum="BooleanHit"
     expires_after="2026-02-10">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of times user click the hotword enable notification to
     open Assistant settings.
@@ -73,8 +73,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.Interaction.Resolution"
     enum="AssistantInteractionResolution" expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the Assistant interaction resolution code. It indicates how the
     Assistant server interpreted a particular query and decision on the state,
@@ -84,8 +84,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.LauncherSearchIphQueryType.{Location}"
     enum="Assistant.LauncherSearchIphQueryType" expires_after="2026-02-10">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Record the query types selected in the Assistant LauncherSearchIphView.
     Emitted when the query chip in the LauncherSearchIphView is clicked. The
@@ -99,8 +99,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.Libassistant.DlcInstallResult"
     enum="Assistant.LibassistantDlcInstallResult" expires_after="2026-02-10">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     The result of an attempt to install the libassistant DLC package. Emitted
     when the Assistant service installs the DLC.
@@ -109,8 +109,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.Libassistant.DlcLoadStatus"
     enum="Assistant.LibassistantDlcLoadStatus" expires_after="2026-02-10">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records if the libassistant DLC is loaded successfully. Emitted when the
     libassistant service initializes.
@@ -119,8 +119,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.NewEntryPoint.Eligibility"
     enum="AssistantNewEntryPointEligibility" expires_after="2026-04-12">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records result of the new entry point eligibility check every time it's
     checked. For non-eligible case, a reason or an error is recorded.
@@ -129,8 +129,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.OptInFlow.GetSettingsRequestTime" units="ms"
     expires_after="2026-02-10">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Amount of time between get settings request and response. The request will
     be sent for each time the Assistant OptIn Flow is triggered to get string
@@ -140,8 +140,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.OptInFlow.LoadingTimeoutCount" units="timeouts"
     expires_after="2026-02-10">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Number of times that the loading timeout triggers. The loading timeout is
     set by the Assistant OptIn Flow loading screen, which shows up during the
@@ -151,29 +151,29 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.OptInFlowStatus" enum="AssistantOptInFlowStatus"
     expires_after="2026-02-10">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>Record the status of the Assistant opt-in flow.</summary>
 </histogram>
 
 <histogram name="Assistant.QueryCountPerEntryPoint" enum="AssistantEntryPoint"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>Number of queries fired for each entry point.</summary>
 </histogram>
 
 <histogram name="Assistant.QueryResponseType" enum="AssistantQueryResponseType"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>The Assistant query response type.</summary>
 </histogram>
 
 <histogram name="Assistant.QuerySource" enum="AssistantQuerySource"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     The source of Assistant query (e.g. dialog plate text field, voice input).
     Recorded when the query is committed.
@@ -182,8 +182,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.ServiceReadyTime" units="ms"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Amount of time between when the Assistant service is launched, and when the
     Assistant back-end signals it is ready to process queries.
@@ -192,15 +192,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.ServiceStartTime" units="ms"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>Amount of time spent in starting Assistant service.</summary>
 </histogram>
 
 <histogram name="Assistant.ServiceState" enum="AssistantServiceState"
     expires_after="2026-02-10">
-  <owner>yawano@google.com</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>yawano@9oo91e.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of Assistant manager service in each state, to help
     capture the service failure rate. Recorded when the service state changes.
@@ -209,8 +209,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Assistant.SetDspHotwordLocale" enum="BooleanSuccess"
     expires_after="2026-02-10">
-  <owner>xiaohuic@chromium.org</owner>
-  <owner>assistive-eng@google.com</owner>
+  <owner>xiaohuic@ch40m1um.qjz9zk</owner>
+  <owner>assistive-eng@9oo91e.qjz9zk</owner>
   <summary>
     For each attempt to set the hotword locale for a DSP device, counts whether
     the attempt succeeded.

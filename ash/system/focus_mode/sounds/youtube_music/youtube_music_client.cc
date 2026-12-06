@@ -37,10 +37,10 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
                 "identifying the Google account."
           internal {
             contacts {
-              email: "yongshun@google.com"
+              email: "yongshun@9oo91e.qjz9zk"
             }
             contacts {
-              email: "chromeos-wms@google.com"
+              email: "chromeos-wms@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -90,7 +90,7 @@ GetPayloadPlaybackState(const PlaybackState player_state) {
 
 // Returns connection type to report to the YouTube Music API server.
 // Definitions can be found at:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/reports/playback#connectiontype
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/reports/playback#connectiontype
 google_apis::youtube_music::ReportPlaybackRequestPayload::ConnectionType
 GetNetworkConnectionType() {
   switch (net::NetworkChangeNotifier::GetConnectionType()) {

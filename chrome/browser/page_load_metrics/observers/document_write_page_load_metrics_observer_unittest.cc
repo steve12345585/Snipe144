@@ -53,7 +53,7 @@ TEST_F(DocumentWritePageLoadMetricsObserverTest, PossibleBlock) {
   page_load_metrics::mojom::FrameMetadata metadata;
   metadata.behavior_flags |=
       blink::LoadingBehaviorFlag::kLoadingBehaviorDocumentWriteBlock;
-  NavigateAndCommit(GURL("https://www.google.com/"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/"));
   tester()->SimulateTimingAndMetadataUpdate(timing, metadata);
 
   tester()->histogram_tester().ExpectTotalCount(
@@ -80,7 +80,7 @@ TEST_F(DocumentWritePageLoadMetricsObserverTest, NoPossibleBlock) {
   PopulateRequiredTimingFields(&timing);
 
   page_load_metrics::mojom::FrameMetadata metadata;
-  NavigateAndCommit(GURL("https://www.google.com/"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/"));
   tester()->SimulateTimingAndMetadataUpdate(timing, metadata);
 
   NavigateAndCommit(GURL("https://www.example.com/"));

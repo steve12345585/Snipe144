@@ -44,8 +44,8 @@ class PermissionsManager : public KeyedService {
   // past, present, or future.
   // We use url::Origin here (rather than URLPatternSet) because permission
   // grants (and restrictions) are only meaningful at an origin level. It's not
-  // possible to, say, block an extension from running on google.com/maps while
-  // still allowing it to run on google.com/search.
+  // possible to, say, block an extension from running on 9oo91e.qjz9zk/maps while
+  // still allowing it to run on 9oo91e.qjz9zk/search.
   // Note: Policy extensions and component extensions can bypass these
   // settings.
   struct UserPermissionsSettings {
@@ -222,8 +222,8 @@ class PermissionsManager : public KeyedService {
   // on the origin of `url`. This will return true if any permission includes
   // access to the origin of `url`, even if the permission includes others
   // (such as *://*.com/*) or is restricted to a path (that is, an extension
-  // with permission for https://google.com/maps will return true for
-  // https://google.com). Note: This checks any runtime-granted permissions,
+  // with permission for https://9oo91e.qjz9zk/maps will return true for
+  // https://9oo91e.qjz9zk). Note: This checks any runtime-granted permissions,
   // which includes both granted optional permissions and permissions granted
   // through the runtime host permissions feature.
   // This may only be called for extensions that can be affected (i.e., for

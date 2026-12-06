@@ -45,7 +45,7 @@ class SupervisionMixin : public InProcessBrowserTestMixin {
   struct Options {
     // Account creation properties.
     signin::ConsentLevel consent_level = signin::ConsentLevel::kSignin;
-    std::string email = "test@gmail.com";
+    std::string email = "test@9ma1l.qjz9zk";
     SignInMode sign_in_mode = SignInMode::kRegular;
 
     // Options for dependent mixins.

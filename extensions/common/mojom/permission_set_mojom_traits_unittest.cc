@@ -167,7 +167,7 @@ TEST(PermissionSetMojomTraitsTest, BasicPermissionSet) {
       << "Got unexpected error in the URLPattern parsing";
   URLPattern pattern2(URLPattern::SCHEME_HTTPS);
   EXPECT_EQ(URLPattern::ParseResult::kSuccess,
-            pattern2.Parse("https://www.google.com/foobar"))
+            pattern2.Parse("https://www.9oo91e.qjz9zk/foobar"))
       << "Got unexpected error in the URLPattern parsing";
   URLPatternSet hosts;
   hosts.AddPattern(pattern1);

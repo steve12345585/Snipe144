@@ -42,7 +42,7 @@ namespace ash {
 
 namespace {
 
-const char kUser[] = "user@gmail.com";
+const char kUser[] = "user@9ma1l.qjz9zk";
 const AccountId kAccountId =
     AccountId::FromUserEmailGaiaId(kUser, GaiaId("1111"));
 const style::mojom::ColorScheme kLocalColorScheme =

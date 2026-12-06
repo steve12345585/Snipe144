@@ -133,7 +133,7 @@ class PageSpecificContentSettingsTest
 };
 
 TEST_F(PageSpecificContentSettingsTest, BlockedContent) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
@@ -155,7 +155,7 @@ TEST_F(PageSpecificContentSettingsTest, BlockedContent) {
 
   // Set a cookie, block access to images, block mediastream access and block a
   // popup.
-  GURL origin("http://google.com");
+  GURL origin("http://9oo91e.qjz9zk");
   std::unique_ptr<net::CanonicalCookie> cookie1(
       net::CanonicalCookie::CreateForTesting(origin, "A=B", base::Time::Now()));
   ASSERT_TRUE(cookie1);
@@ -177,7 +177,7 @@ TEST_F(PageSpecificContentSettingsTest, BlockedContent) {
           PageSpecificContentSettings::kMicrophoneBlocked,
           PageSpecificContentSettings::kCameraAccessed,
           PageSpecificContentSettings::kCameraBlocked};
-  content_settings->OnMediaStreamPermissionSet(GURL("http://google.com"),
+  content_settings->OnMediaStreamPermissionSet(GURL("http://9oo91e.qjz9zk"),
                                                blocked_microphone_camera_state);
 
   // Check that only the respective content types are affected.
@@ -217,11 +217,11 @@ TEST_F(PageSpecificContentSettingsTest, BlockedContent) {
   // Create a pending navigation.
   std::unique_ptr<content::NavigationSimulator> simulator =
       content::NavigationSimulator::CreateBrowserInitiated(
-          GURL("http://google.com"), web_contents());
+          GURL("http://9oo91e.qjz9zk"), web_contents());
   simulator->SetTransition(ui::PAGE_TRANSITION_LINK);
   simulator->Start();
   GetHandle()->OnServiceWorkerAccessed(
-      simulator->GetNavigationHandle(), GURL("http://google.com"),
+      simulator->GetNavigationHandle(), GURL("http://9oo91e.qjz9zk"),
       content::AllowServiceWorkerResult::FromPolicy(true, false));
   content_settings = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -233,13 +233,13 @@ TEST_F(PageSpecificContentSettingsTest, BlockedContent) {
 
   // Block a javascript when page starts to start ServiceWorker.
   GetHandle()->OnServiceWorkerAccessed(
-      web_contents()->GetPrimaryMainFrame(), GURL("http://google.com"),
+      web_contents()->GetPrimaryMainFrame(), GURL("http://9oo91e.qjz9zk"),
       content::AllowServiceWorkerResult::FromPolicy(true, false));
   EXPECT_TRUE(
       content_settings->IsContentBlocked(ContentSettingsType::JAVASCRIPT));
 
   // Reset blocked content settings.
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   content_settings = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
@@ -257,7 +257,7 @@ TEST_F(PageSpecificContentSettingsTest, BlockedContent) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, BlockedFileSystems) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   auto* rfh = web_contents()->GetPrimaryMainFrame();
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(rfh);
@@ -275,7 +275,7 @@ TEST_F(PageSpecificContentSettingsTest, BlockedFileSystems) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, AllowedContent) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
@@ -292,7 +292,7 @@ TEST_F(PageSpecificContentSettingsTest, AllowedContent) {
       ContentSettingsType::MEDIASTREAM_CAMERA));
 
   // Record a cookie.
-  GURL origin("http://google.com");
+  GURL origin("http://9oo91e.qjz9zk");
   std::unique_ptr<net::CanonicalCookie> cookie1(
       net::CanonicalCookie::CreateForTesting(origin, "A=B", base::Time::Now()));
   ASSERT_TRUE(cookie1);
@@ -321,7 +321,7 @@ TEST_F(PageSpecificContentSettingsTest, AllowedContent) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, AllowlistJavaScript) {
-  const GURL url("http://google.com");
+  const GURL url("http://9oo91e.qjz9zk");
   MockPageSpecificContentSettingsDelegate* mock_delegate =
       InstallMockDelegate();
 
@@ -353,7 +353,7 @@ TEST_F(PageSpecificContentSettingsTest, AllowlistJavaScript) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, InterestGroupJoin) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
@@ -383,7 +383,7 @@ TEST_F(PageSpecificContentSettingsTest, InterestGroupJoin) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, BrowsingDataAccessed) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
@@ -422,7 +422,7 @@ TEST_F(PageSpecificContentSettingsTest, BrowsingDataAccessed) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, EmptyCookieList) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
@@ -433,8 +433,8 @@ TEST_F(PageSpecificContentSettingsTest, EmptyCookieList) {
       content_settings->IsContentBlocked(ContentSettingsType::COOKIES));
   GetHandle()->OnCookiesAccessed(
       web_contents()->GetPrimaryMainFrame(),
-      {content::CookieAccessDetails::Type::kRead, GURL("http://google.com"),
-       GURL("http://google.com"), net::CookieAccessResultList(), true});
+      {content::CookieAccessDetails::Type::kRead, GURL("http://9oo91e.qjz9zk"),
+       GURL("http://9oo91e.qjz9zk"), net::CookieAccessResultList(), true});
   ASSERT_FALSE(
       content_settings->IsContentAllowed(ContentSettingsType::COOKIES));
   ASSERT_FALSE(
@@ -442,26 +442,26 @@ TEST_F(PageSpecificContentSettingsTest, EmptyCookieList) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, BlockedThirdPartyCookie) {
-  NavigateAndCommit(GURL("https://google.com"));
+  NavigateAndCommit(GURL("https://9oo91e.qjz9zk"));
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
 
   std::unique_ptr<net::CanonicalCookie> cookie(
       net::CanonicalCookie::CreateForTesting(
-          GURL("https://google.com"),
+          GURL("https://9oo91e.qjz9zk"),
           "CookieName=CookieValue;Secure;SameSite=None", base::Time::Now()));
 
   // 1P cookie should not be blocked.
   GetHandle()->OnCookiesAccessed(
       web_contents()->GetPrimaryMainFrame(),
       {content::CookieAccessDetails::Type::kRead,
-       /*url=*/GURL("https://google.com"),
-       /*first_party_url=*/GURL("https://google.com"),
+       /*url=*/GURL("https://9oo91e.qjz9zk"),
+       /*first_party_url=*/GURL("https://9oo91e.qjz9zk"),
        {{*cookie}},
        /*blocked_by_policy=*/true,
        /*is_ad_tagged=*/false,
        net::CookieSettingOverrides(),
-       net::SiteForCookies::FromUrl(GURL("https://google.com"))});
+       net::SiteForCookies::FromUrl(GURL("https://9oo91e.qjz9zk"))});
 
   auto* blocked_data_model = pscs->blocked_browsing_data_model();
   size_t count = 0u;
@@ -476,8 +476,8 @@ TEST_F(PageSpecificContentSettingsTest, BlockedThirdPartyCookie) {
   GetHandle()->OnCookiesAccessed(
       web_contents()->GetPrimaryMainFrame(),
       {content::CookieAccessDetails::Type::kRead,
-       /*url=*/GURL("https://google.com"),
-       /*first_party_url=*/GURL("https://google.com"),
+       /*url=*/GURL("https://9oo91e.qjz9zk"),
+       /*first_party_url=*/GURL("https://9oo91e.qjz9zk"),
        {{*cookie}},
        /*blocked_by_policy=*/true,
        /*is_ad_tagged=*/false,
@@ -501,7 +501,7 @@ TEST_F(PageSpecificContentSettingsTest, BlockedThirdPartyCookie) {
   GetHandle()->OnCookiesAccessed(
       web_contents()->GetPrimaryMainFrame(),
       {content::CookieAccessDetails::Type::kRead,
-       /*url=*/GURL("https://google.com"),
+       /*url=*/GURL("https://9oo91e.qjz9zk"),
        /*first_party_url=*/GURL("https://example.com"),
        {{*third_party_cookie}},
        /*blocked_by_policy=*/true,
@@ -519,13 +519,13 @@ TEST_F(PageSpecificContentSettingsTest, BlockedThirdPartyCookie) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, SiteDataObserver) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   auto* rfh = web_contents()->GetPrimaryMainFrame();
   MockSiteDataObserver mock_observer(web_contents());
   EXPECT_CALL(mock_observer, OnSiteDataAccessed).Times(5);
 
   bool blocked_by_policy = false;
-  GURL origin("http://google.com");
+  GURL origin("http://9oo91e.qjz9zk");
   std::unique_ptr<net::CanonicalCookie> cookie(
       net::CanonicalCookie::CreateForTesting(origin, "A=B", base::Time::Now()));
   ASSERT_TRUE(cookie);
@@ -538,7 +538,7 @@ TEST_F(PageSpecificContentSettingsTest, SiteDataObserver) {
 
   net::CookieAccessResultList cookie_list;
   std::unique_ptr<net::CanonicalCookie> other_cookie(
-      net::CanonicalCookie::CreateForTesting(GURL("http://google.com"),
+      net::CanonicalCookie::CreateForTesting(GURL("http://9oo91e.qjz9zk"),
                                              "CookieName=CookieValue",
                                              base::Time::Now()));
   ASSERT_TRUE(other_cookie);
@@ -546,8 +546,8 @@ TEST_F(PageSpecificContentSettingsTest, SiteDataObserver) {
   cookie_list.emplace_back(*other_cookie);
   GetHandle()->OnCookiesAccessed(
       rfh,
-      {content::CookieAccessDetails::Type::kRead, GURL("http://google.com"),
-       GURL("http://google.com"), cookie_list, blocked_by_policy});
+      {content::CookieAccessDetails::Type::kRead, GURL("http://9oo91e.qjz9zk"),
+       GURL("http://9oo91e.qjz9zk"), cookie_list, blocked_by_policy});
 
   auto google_storage_key = rfh->GetStorageKey();
   PageSpecificContentSettings::StorageAccessed(
@@ -562,7 +562,7 @@ TEST_F(PageSpecificContentSettingsTest, SiteDataObserver) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, BrowsingDataModelTrustToken) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -570,7 +570,7 @@ TEST_F(PageSpecificContentSettingsTest, BrowsingDataModelTrustToken) {
 
   // Before Trust Token accesses, there should be no objects here.
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*allowed_browsing_data_model));
-  const url::Origin origin = url::Origin::Create(GURL("http://google.com/"));
+  const url::Origin origin = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   const url::Origin issuer =
       url::Origin::Create(GURL("http://issuer.example/"));
   // Access a Trust Token.
@@ -585,7 +585,7 @@ TEST_F(PageSpecificContentSettingsTest, BrowsingDataModelTrustToken) {
 
 TEST_F(PageSpecificContentSettingsTest,
        BrowsingDataModelTrustTokenPendingNavigation) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   std::unique_ptr<content::NavigationSimulator> simulator =
       content::NavigationSimulator::CreateBrowserInitiated(
@@ -593,7 +593,7 @@ TEST_F(PageSpecificContentSettingsTest,
   simulator->SetTransition(ui::PAGE_TRANSITION_LINK);
   simulator->Start();
 
-  const url::Origin origin = url::Origin::Create(GURL("http://google.com/"));
+  const url::Origin origin = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   const url::Origin issuer =
       url::Origin::Create(GURL("http://issuer.example/"));
   // Access a Trust Token.
@@ -613,7 +613,7 @@ TEST_F(PageSpecificContentSettingsTest,
 }
 
 TEST_F(PageSpecificContentSettingsTest, BrowsingDataModelSharedDictionary) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -623,7 +623,7 @@ TEST_F(PageSpecificContentSettingsTest, BrowsingDataModelSharedDictionary) {
   // Before Shared Dictionary accesses, there should be no objects here.
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*allowed_browsing_data_model));
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*blocked_browsing_data_model));
-  const url::Origin origin = url::Origin::Create(GURL("http://google.com/"));
+  const url::Origin origin = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   net::SharedDictionaryIsolationKey isolation_key(origin,
                                                   net::SchemefulSite(origin));
   // Access a Shared Dictionary.
@@ -638,14 +638,14 @@ TEST_F(PageSpecificContentSettingsTest, BrowsingDataModelSharedDictionary) {
   EXPECT_EQ(1, browsing_data::GetUniqueHostCount(*allowed_browsing_data_model));
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*blocked_browsing_data_model));
   ASSERT_EQ(1u, allowed_browsing_data_model->size());
-  EXPECT_EQ("google.com",
+  EXPECT_EQ("9oo91e.qjz9zk",
             *std::get_if<std::string>(
                 &*(*allowed_browsing_data_model->begin()).data_owner));
 }
 
 TEST_F(PageSpecificContentSettingsTest,
        BrowsingDataModelSharedDictionaryBlocked) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -655,7 +655,7 @@ TEST_F(PageSpecificContentSettingsTest,
   // Before Shared Dictionary accesses, there should be no objects here.
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*allowed_browsing_data_model));
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*blocked_browsing_data_model));
-  const url::Origin origin = url::Origin::Create(GURL("http://google.com/"));
+  const url::Origin origin = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   net::SharedDictionaryIsolationKey isolation_key(origin,
                                                   net::SchemefulSite(origin));
   // Blocked a Shared Dictionary access.
@@ -670,14 +670,14 @@ TEST_F(PageSpecificContentSettingsTest,
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*allowed_browsing_data_model));
   EXPECT_EQ(1, browsing_data::GetUniqueHostCount(*blocked_browsing_data_model));
   ASSERT_EQ(1u, blocked_browsing_data_model->size());
-  EXPECT_EQ("google.com",
+  EXPECT_EQ("9oo91e.qjz9zk",
             *std::get_if<std::string>(
                 &*(*blocked_browsing_data_model->begin()).data_owner));
 }
 
 TEST_F(PageSpecificContentSettingsTest,
        BrowsingDataModelSharedDictionaryPendingNavigation) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   std::unique_ptr<content::NavigationSimulator> simulator =
       content::NavigationSimulator::CreateBrowserInitiated(
@@ -686,7 +686,7 @@ TEST_F(PageSpecificContentSettingsTest,
   simulator->Start();
 
   // Access a Shared Dictionary.
-  const url::Origin origin = url::Origin::Create(GURL("http://google.com/"));
+  const url::Origin origin = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   net::SharedDictionaryIsolationKey isolation_key(origin,
                                                   net::SchemefulSite(origin));
   network::mojom::SharedDictionaryAccessDetailsPtr details =
@@ -706,14 +706,14 @@ TEST_F(PageSpecificContentSettingsTest,
   EXPECT_EQ(1, browsing_data::GetUniqueHostCount(*allowed_browsing_data_model));
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*blocked_browsing_data_model));
   ASSERT_EQ(1u, allowed_browsing_data_model->size());
-  EXPECT_EQ("google.com",
+  EXPECT_EQ("9oo91e.qjz9zk",
             *std::get_if<std::string>(
                 &*(*allowed_browsing_data_model->begin()).data_owner));
 }
 
 TEST_F(PageSpecificContentSettingsTest,
        BrowsingDataModelSharedDictionaryPendingNavigationBlocked) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   std::unique_ptr<content::NavigationSimulator> simulator =
       content::NavigationSimulator::CreateBrowserInitiated(
@@ -722,7 +722,7 @@ TEST_F(PageSpecificContentSettingsTest,
   simulator->Start();
 
   // Blocked a Shared Dictionary access.
-  const url::Origin origin = url::Origin::Create(GURL("http://google.com/"));
+  const url::Origin origin = url::Origin::Create(GURL("http://9oo91e.qjz9zk/"));
   net::SharedDictionaryIsolationKey isolation_key(origin,
                                                   net::SchemefulSite(origin));
   network::mojom::SharedDictionaryAccessDetailsPtr details =
@@ -742,7 +742,7 @@ TEST_F(PageSpecificContentSettingsTest,
   EXPECT_EQ(0, browsing_data::GetUniqueHostCount(*allowed_browsing_data_model));
   EXPECT_EQ(1, browsing_data::GetUniqueHostCount(*blocked_browsing_data_model));
   ASSERT_EQ(1u, blocked_browsing_data_model->size());
-  EXPECT_EQ("google.com",
+  EXPECT_EQ("9oo91e.qjz9zk",
             *std::get_if<std::string>(
                 &*(*blocked_browsing_data_model->begin()).data_owner));
 }
@@ -750,7 +750,7 @@ TEST_F(PageSpecificContentSettingsTest,
 #if !BUILDFLAG(IS_IOS)
 TEST_F(PageSpecificContentSettingsTest,
        IndicatorChangedOnContentSettingChange) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
@@ -795,7 +795,7 @@ TEST_F(PageSpecificContentSettingsTest,
 TEST_F(PageSpecificContentSettingsTest, AllowedSitesCountedFromBothModels) {
   // Populate containers with hosts.
   bool blocked_by_policy = false;
-  auto googleURL = GURL("http://google.com");
+  auto googleURL = GURL("http://9oo91e.qjz9zk");
   auto exampleURL = GURL("https://example.com");
   auto cookie1 = net::CanonicalCookie::CreateForTesting(googleURL, "k1=v",
                                                         base::Time::Now());
@@ -827,20 +827,20 @@ TEST_F(PageSpecificContentSettingsTest, AllowedSitesCountedFromBothModels) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, BrowsingDataModelStorageAccess) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   PageSpecificContentSettings* content_settings =
       PageSpecificContentSettings::GetForFrame(
           web_contents()->GetPrimaryMainFrame());
   bool blocked_by_policy = false;
 
   content_settings->OnBrowsingDataAccessed(
-      CreateUnpartitionedStorageKey(GURL("https://www.google.com")),
+      CreateUnpartitionedStorageKey(GURL("https://www.9oo91e.qjz9zk")),
       BrowsingDataModel::StorageType::kQuotaStorage, blocked_by_policy);
   content_settings->OnBrowsingDataAccessed(
       CreateUnpartitionedStorageKey(GURL("http://example.com")),
       BrowsingDataModel::StorageType::kLocalStorage, blocked_by_policy);
   content_settings->OnBrowsingDataAccessed(
-      CreateUnpartitionedStorageKey(GURL("https://www.youtube.com")),
+      CreateUnpartitionedStorageKey(GURL("https://www.y0u1ub3.qjz9zk")),
       BrowsingDataModel::StorageType::kSharedStorage, blocked_by_policy);
 
   const auto* allowed_browsing_data_model =
@@ -875,8 +875,8 @@ class PageSpecificContentSettingsWithPrerenderTest
 };
 
 TEST_F(PageSpecificContentSettingsWithPrerenderTest, SiteDataAccessed) {
-  NavigateAndCommit(GURL("http://google.com"));
-  const GURL& prerender_url = GURL("http://google.com/foo");
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
+  const GURL& prerender_url = GURL("http://9oo91e.qjz9zk/foo");
   content::RenderFrameHost* prerender_frame = AddPrerender(prerender_url);
   PageSpecificContentSettings* pscs =
       PageSpecificContentSettings::GetForFrame(prerender_frame);
@@ -889,7 +889,7 @@ TEST_F(PageSpecificContentSettingsWithPrerenderTest, SiteDataAccessed) {
     EXPECT_CALL(mock_observer, OnSiteDataAccessed).Times(0);
     // Set a cookie, block access to images, block mediastream access and block
     // a popup.
-    GURL origin("http://google.com");
+    GURL origin("http://9oo91e.qjz9zk");
     std::unique_ptr<net::CanonicalCookie> cookie1(
         net::CanonicalCookie::CreateForTesting(origin, "A=B",
                                                base::Time::Now()));
@@ -921,8 +921,8 @@ TEST_F(PageSpecificContentSettingsWithPrerenderTest,
        DelegateUpdatesSentAfterActivation) {
   MockPageSpecificContentSettingsDelegate* mock_delegate =
       InstallMockDelegate();
-  NavigateAndCommit(GURL("http://google.com"));
-  const GURL& prerender_url = GURL("http://google.com/foo");
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
+  const GURL& prerender_url = GURL("http://9oo91e.qjz9zk/foo");
   content::RenderFrameHost* prerender_frame = AddPrerender(prerender_url);
   PageSpecificContentSettings* pscs =
       PageSpecificContentSettings::GetForFrame(prerender_frame);
@@ -931,7 +931,7 @@ TEST_F(PageSpecificContentSettingsWithPrerenderTest,
   EXPECT_CALL(*mock_delegate, OnContentAllowed).Times(0);
   EXPECT_CALL(*mock_delegate, OnContentBlocked).Times(0);
 
-  const GURL url = GURL("http://google.com");
+  const GURL url = GURL("http://9oo91e.qjz9zk");
   auto cookie =
       net::CanonicalCookie::CreateForTesting(url, "k=v", base::Time::Now());
   pscs->OnCookiesAccessed({content::CookieAccessDetails::Type::kRead,
@@ -961,8 +961,8 @@ TEST_F(PageSpecificContentSettingsWithPrerenderTest,
        UpdateLocationBarAfterActivation) {
   MockPageSpecificContentSettingsDelegate* mock_delegate =
       InstallMockDelegate();
-  NavigateAndCommit(GURL("http://google.com"));
-  const GURL& prerender_url = GURL("http://google.com/foo");
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
+  const GURL& prerender_url = GURL("http://9oo91e.qjz9zk/foo");
   content::RenderFrameHost* prerender_frame = AddPrerender(prerender_url);
   PageSpecificContentSettings* pscs =
       PageSpecificContentSettings::GetForFrame(prerender_frame);
@@ -981,8 +981,8 @@ TEST_F(PageSpecificContentSettingsWithPrerenderTest,
 TEST_F(PageSpecificContentSettingsWithPrerenderTest, ContentAllowedAndBlocked) {
   MockPageSpecificContentSettingsDelegate* mock_delegate =
       InstallMockDelegate();
-  NavigateAndCommit(GURL("http://google.com"));
-  const GURL& prerender_url = GURL("http://google.com/foo");
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
+  const GURL& prerender_url = GURL("http://9oo91e.qjz9zk/foo");
   content::RenderFrameHost* prerender_frame = AddPrerender(prerender_url);
   PageSpecificContentSettings* pscs =
       PageSpecificContentSettings::GetForFrame(prerender_frame);
@@ -1009,7 +1009,7 @@ TEST_F(PageSpecificContentSettingsWithPrerenderTest, ContentAllowedAndBlocked) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, Topics) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
   EXPECT_FALSE(pscs->HasAccessedTopics());
@@ -1060,7 +1060,7 @@ class PageSpecificContentSettingsWithFencedFrameTest
 };
 
 TEST_F(PageSpecificContentSettingsWithFencedFrameTest, SiteDataAccessed) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   const GURL& fenced_frame_url = GURL("http://foo.com");
   content::RenderFrameHost* fenced_frame_root =
       CreateFencedFrame(fenced_frame_url);
@@ -1074,7 +1074,7 @@ TEST_F(PageSpecificContentSettingsWithFencedFrameTest, SiteDataAccessed) {
     EXPECT_CALL(mock_observer, OnSiteDataAccessed).Times(1);
     // Set a cookie, block access to images, block mediastream access and block
     // a popup.
-    GURL origin("http://google.com");
+    GURL origin("http://9oo91e.qjz9zk");
     std::unique_ptr<net::CanonicalCookie> cookie1(
         net::CanonicalCookie::CreateForTesting(origin, "A=B",
                                                base::Time::Now()));
@@ -1091,7 +1091,7 @@ TEST_F(PageSpecificContentSettingsWithFencedFrameTest, DelegateUpdatesSent) {
   MockPageSpecificContentSettingsDelegate* mock_delegate =
       InstallMockDelegate();
 
-  const GURL main_url("http://google.com");
+  const GURL main_url("http://9oo91e.qjz9zk");
   const GURL& ff_url = GURL("http://foo.com");
   const url::Origin& ff_origin = url::Origin::Create(ff_url);
 
@@ -1123,7 +1123,7 @@ TEST_F(PageSpecificContentSettingsWithFencedFrameTest,
        ContentAllowedAndBlocked) {
   MockPageSpecificContentSettingsDelegate* mock_delegate =
       InstallMockDelegate();
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   const GURL& fenced_frame_url = GURL("http://foo.com");
   content::RenderFrameHost* fenced_frame_root =
       CreateFencedFrame(fenced_frame_url);
@@ -1146,7 +1146,7 @@ TEST_F(PageSpecificContentSettingsTest,
   scoped_feature_list_.InitAndEnableFeature(
       content_settings::features::kLeftHandSideActivityIndicators);
 
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1170,7 +1170,7 @@ TEST_F(PageSpecificContentSettingsTest,
 }
 
 TEST_F(PageSpecificContentSettingsTest, MediaIndicatorsMinHoldDurationDelay) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1210,7 +1210,7 @@ TEST_F(PageSpecificContentSettingsTest, MediaIndicatorsMinHoldDurationDelay) {
 // Tests that if media indicator display time almost equals to the min hold
 // duration, a delay should be not less than 1 second.
 TEST_F(PageSpecificContentSettingsTest, AlmostExpiredMinHoldDurationDelay) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1249,7 +1249,7 @@ TEST_F(PageSpecificContentSettingsTest, AlmostExpiredMinHoldDurationDelay) {
 
 TEST_F(PageSpecificContentSettingsTest,
        MediaIndicatorsHoldAfterUseDurationDelay) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1285,7 +1285,7 @@ TEST_F(PageSpecificContentSettingsTest,
 
 TEST_F(PageSpecificContentSettingsTest,
        MediaIndicatorsReenableCameraWhileMinHoldDurationDelay) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1323,7 +1323,7 @@ TEST_F(PageSpecificContentSettingsTest,
 // Tests that `PageSpecificContentSettings` will return locally saved last used
 // time if it exists.
 TEST_F(PageSpecificContentSettingsTest, GetLastUsedTimeLocalTimeTest) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1339,7 +1339,7 @@ TEST_F(PageSpecificContentSettingsTest, GetLastUsedTimeLocalTimeTest) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, GetLastUsedReturnsDefaultTimeTest) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   HostContentSettingsMap* map = settings_map();
 
@@ -1356,7 +1356,7 @@ TEST_F(PageSpecificContentSettingsTest, GetLastUsedReturnsDefaultTimeTest) {
 }
 
 TEST_F(PageSpecificContentSettingsTest, GetLastUsedReturnCorrectTimeTest) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   HostContentSettingsMap* map = settings_map();
 
@@ -1382,7 +1382,7 @@ TEST_F(PageSpecificContentSettingsTest, MediaBlockedIndicatorsDismissDelay) {
   scoped_feature_list_.InitWithFeatures(
       {}, {content_settings::features::kLeftHandSideActivityIndicators});
 
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1395,7 +1395,7 @@ TEST_F(PageSpecificContentSettingsTest, MediaBlockedIndicatorsDismissDelay) {
       blocked_microphone_camera_state = {
           PageSpecificContentSettings::kMicrophoneAccessed,
           PageSpecificContentSettings::kMicrophoneBlocked};
-  pscs->OnMediaStreamPermissionSet(GURL("http://google.com"),
+  pscs->OnMediaStreamPermissionSet(GURL("http://9oo91e.qjz9zk"),
                                    blocked_microphone_camera_state);
 
   EXPECT_TRUE(pscs->get_media_blocked_indicator_timer_for_testing().contains(
@@ -1420,7 +1420,7 @@ TEST_F(PageSpecificContentSettingsTest, MediaBlockedIndicatorsDismissDelay) {
 TEST_F(PageSpecificContentSettingsTest,
        MediaIndicatorsDoNotDismissIfOpenedDelay) {
   base::test::ScopedFeatureList scoped_feature_list_;
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1430,7 +1430,7 @@ TEST_F(PageSpecificContentSettingsTest,
       blocked_microphone_camera_state = {
           PageSpecificContentSettings::kMicrophoneAccessed,
           PageSpecificContentSettings::kMicrophoneBlocked};
-  pscs->OnMediaStreamPermissionSet(GURL("http://google.com"),
+  pscs->OnMediaStreamPermissionSet(GURL("http://9oo91e.qjz9zk"),
                                    blocked_microphone_camera_state);
 
   EXPECT_TRUE(pscs->get_media_blocked_indicator_timer_for_testing().contains(
@@ -1487,7 +1487,7 @@ TEST_F(PageSpecificContentSettingsTest, MediaBlockedStateIsResetIfMediaUsed) {
   scoped_feature_list_.InitAndEnableFeature(
       content_settings::features::kLeftHandSideActivityIndicators);
 
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1497,7 +1497,7 @@ TEST_F(PageSpecificContentSettingsTest, MediaBlockedStateIsResetIfMediaUsed) {
       blocked_microphone_camera_state = {
           PageSpecificContentSettings::kMicrophoneAccessed,
           PageSpecificContentSettings::kMicrophoneBlocked};
-  pscs->OnMediaStreamPermissionSet(GURL("http://google.com"),
+  pscs->OnMediaStreamPermissionSet(GURL("http://9oo91e.qjz9zk"),
                                    blocked_microphone_camera_state);
 
   EXPECT_TRUE(pscs->GetMicrophoneCameraState().Has(
@@ -1513,7 +1513,7 @@ TEST_F(PageSpecificContentSettingsTest, MediaBlockedStateIsResetIfMediaUsed) {
 // The only currently implemented object-based type is for now ChromeOS only
 #if BUILDFLAG(IS_CHROMEOS)
 TEST_F(PageSpecificContentSettingsTest, ObjectBasedInUseIndicator) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());
@@ -1549,7 +1549,7 @@ TEST_F(PageSpecificContentSettingsTest, ObjectBasedInUseIndicator) {
 TEST_F(PageSpecificContentSettingsTest, ProtectedMediaIdentifier) {
   MockPageSpecificContentSettingsDelegate* mock_delegate =
       InstallMockDelegate();
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
 
   PageSpecificContentSettings* pscs = PageSpecificContentSettings::GetForFrame(
       web_contents()->GetPrimaryMainFrame());

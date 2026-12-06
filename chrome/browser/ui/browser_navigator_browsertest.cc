@@ -86,7 +86,7 @@ const char16_t kExpectedTitle16[] = u"PASSED!";
 const char kEchoTitleCommand[] = "/echotitle";
 
 GURL GetGoogleURL() {
-  return GURL("http://www.google.com/");
+  return GURL("http://www.9oo91e.qjz9zk/");
 }
 
 GURL GetSettingsURL() {
@@ -337,7 +337,7 @@ IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, Disposition_CurrentTab) {
 // This test verifies that a singleton tab is refocused if one is already opened
 // in another or an existing window, or added if it is not.
 IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, Disposition_SingletonTabExisting) {
-  const GURL singleton_url1("http://maps.google.com/");
+  const GURL singleton_url1("http://maps.9oo91e.qjz9zk/");
 
   chrome::AddSelectedTabWithURL(browser(), singleton_url1,
                                 ui::PAGE_TRANSITION_LINK);
@@ -366,7 +366,7 @@ IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, Disposition_SingletonTabExisting) {
 
 IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest,
                        Disposition_SingletonTabNoneExisting) {
-  const GURL singleton_url1("http://maps.google.com/");
+  const GURL singleton_url1("http://maps.9oo91e.qjz9zk/");
 
   // We should have one browser with 1 tab.
   EXPECT_EQ(1u, chrome::GetTotalBrowserCount());
@@ -779,7 +779,7 @@ IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, Disposition_NewWindow) {
 // be switched away from and closed. It verifies that if we close the
 // earlier tab, that we don't use a stale index, and select the wrong tab.
 IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, OutOfOrderTabSwitchTest) {
-  const GURL singleton_url("http://maps.google.com/");
+  const GURL singleton_url("http://maps.9oo91e.qjz9zk/");
 
   NavigateHelper(singleton_url, browser(),
                  WindowOpenDisposition::NEW_FOREGROUND_TAB, true);
@@ -819,8 +819,8 @@ IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, NavigateOnTabSwitchLostTest) {
 // This test verifies that SWITCH_TO_TAB will switch to a tab even if the scheme
 // mismatches, as long as the rest of the URL does.
 IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, SchemeMismatchTabSwitchTest) {
-  GURL navigate_url("https://www.chromium.org/");
-  GURL search_url("http://www.chromium.org/");
+  GURL navigate_url("https://www.ch40m1um.qjz9zk/");
+  GURL search_url("http://www.ch40m1um.qjz9zk/");
   GURL dino_url("chrome://dino");
 
   NavigateHelper(navigate_url, browser(), WindowOpenDisposition::CURRENT_TAB,
@@ -873,8 +873,8 @@ IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, SaveAfterFocusTabSwitchTest) {
 // interactive UI test, since we'd have to wait for the async window activation
 // to complete to avoid flakes.
 IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, SwitchToTabCorrectWindow) {
-  const GURL url1("http://example1.chromium.org");
-  const GURL url2("http://example2.chromium.org");
+  const GURL url1("http://example1.ch40m1um.qjz9zk");
+  const GURL url2("http://example2.ch40m1um.qjz9zk");
 
   // Make singleton tab.
   Browser* browser1 =
@@ -898,21 +898,21 @@ IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, SwitchToTabCorrectWindow) {
 // if multiple exist.
 IN_PROC_BROWSER_TEST_F(BrowserNavigatorTest, DISABLED_SwitchToTabLatestWindow) {
   // Navigate to a site.
-  NavigateHelper(GURL("http://maps.google.com/"), browser(),
+  NavigateHelper(GURL("http://maps.9oo91e.qjz9zk/"), browser(),
                  WindowOpenDisposition::CURRENT_TAB, true);
 
   // Navigate to a new window.
-  Browser* browser1 = NavigateHelper(GURL("http://maps.google.com/"), browser(),
+  Browser* browser1 = NavigateHelper(GURL("http://maps.9oo91e.qjz9zk/"), browser(),
                                      WindowOpenDisposition::NEW_WINDOW, true);
 
   // Make yet another window.
-  Browser* browser2 = NavigateHelper(GURL("http://maps.google.com/"), browser(),
+  Browser* browser2 = NavigateHelper(GURL("http://maps.9oo91e.qjz9zk/"), browser(),
                                      WindowOpenDisposition::NEW_WINDOW, true);
 
   // Navigate to the latest copy of the URL, in spite of specifying
   // the previous browser.
   Browser* test_browser =
-      NavigateHelper(GURL("http://maps.google.com/"), browser1,
+      NavigateHelper(GURL("http://maps.9oo91e.qjz9zk/"), browser1,
                      WindowOpenDisposition::SWITCH_TO_TAB, false);
 
   EXPECT_EQ(browser2, test_browser);

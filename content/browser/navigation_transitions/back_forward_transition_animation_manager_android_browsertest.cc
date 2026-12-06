@@ -2190,7 +2190,7 @@ IN_PROC_BROWSER_TEST_F(BackForwardTransitionAnimationManagerBrowserTest,
                         kFloatTolerance);
 }
 
-// E.g., google.com --back nav--> bank.com. Bank.com commits, but before the
+// E.g., 9oo91e.qjz9zk --back nav--> bank.com. Bank.com commits, but before the
 // invoke animation has finished, bank.com's document redirects the user to
 // bank.com/login.html.
 IN_PROC_BROWSER_TEST_F(BackForwardTransitionAnimationManagerBrowserTest,

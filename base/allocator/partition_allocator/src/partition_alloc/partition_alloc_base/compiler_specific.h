@@ -164,7 +164,7 @@
 // ```
 //
 // Unfortunately MSVC ignores [[no_unique_address]] (see
-// https://devblogs.microsoft.com/cppblog/msvc-cpp20-and-the-std-cpp20-switch/#msvc-extensions-and-abi),
+// https://devblogs.m1cr050ft.qjz9zk/cppblog/msvc-cpp20-and-the-std-cpp20-switch/#msvc-extensions-and-abi),
 // and clang-cl matches it for ABI compatibility reasons. We need to prefer
 // [[msvc::no_unique_address]] when available if we actually want any effect.
 #if PA_HAS_CPP_ATTRIBUTE(msvc::no_unique_address)

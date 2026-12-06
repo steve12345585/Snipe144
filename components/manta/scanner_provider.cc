@@ -38,7 +38,7 @@ constexpr auto kTrafficAnnotation =
           "User selecting a region via the Scanner UI."
         internal {
           contacts {
-            email: "e14s-eng@google.com"
+            email: "e14s-eng@9oo91e.qjz9zk"
           }
         }
         user_data {

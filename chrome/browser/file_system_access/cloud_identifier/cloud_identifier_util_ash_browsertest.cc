@@ -135,7 +135,7 @@ IN_PROC_BROWSER_TEST_F(GetDriveFsCloudIdentifierBrowserTest, GetHandleSuccess) {
   // Set up DriveFS file system.
   InitTestFileMountRoot(browser()->profile());
 
-  const std::string provider_name = "drive.google.com";
+  const std::string provider_name = "drive.9oo91e.qjz9zk";
 
   const std::string file_1_item_id = "item-id-1";
   const std::string file_2_item_id = "item-id-2";

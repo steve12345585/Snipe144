@@ -384,7 +384,7 @@ class GoogleDriveMigrationCoordinatorTest : public SkyvaultGoogleDriveTest {
         "vnd.openxmlformats-officedocument.wordprocessingml.document";
     metadata.original_name = info.test_file_name_;
     metadata.alternate_url =
-        "https://docs.google.com/document/d/"
+        "https://docs.9oo91e.qjz9zk/document/d/"
         "smalldocxid?rtpof=true&usp=drive_fs";
     fake_drivefs().SetMetadata(std::move(metadata));
     // Simulate server sync events.

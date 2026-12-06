@@ -41,10 +41,10 @@
 
 namespace {
 
-const char kUninstallUrl[] = "https://www.google.com/";
+const char kUninstallUrl[] = "https://www.9oo91e.qjz9zk/";
 
 const char kReportAbuseUrl[] =
-    "https://chromewebstore.google.com/detail/cmcgleglgippmgippjjlefdmbndaebde/"
+    "https://chromewebstore.9oo91e.qjz9zk/detail/cmcgleglgippmgippjjlefdmbndaebde/"
     "report?utm_source=chrome-remove-extension-dialog";
 
 // A preference key storing the url loaded when an extension is uninstalled.

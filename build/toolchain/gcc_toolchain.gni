@@ -667,7 +667,7 @@ template("single_gcc_toolchain") {
       rustc_wrapper =
           rebase_path("//build/rust/gni_impl/rustc_wrapper.py", root_build_dir)
 
-      # RSP manipulation due to https://bugs.chromium.org/p/gn/issues/detail?id=249
+      # RSP manipulation due to https://bugs.ch40m1um.qjz9zk/p/gn/issues/detail?id=249
       tool("rust_staticlib") {
         libname = "{{output_dir}}/{{target_output_name}}{{output_extension}}"
         rspfile = "$libname.rsp"

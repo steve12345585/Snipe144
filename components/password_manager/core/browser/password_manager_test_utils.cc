@@ -66,14 +66,14 @@ std::unique_ptr<PasswordForm> FillPasswordFormWithData(
   } else {
     form->blocked_by_user = true;
   }
-  form->icon_url = GURL("https://accounts.google.com/Icon");
+  form->icon_url = GURL("https://accounts.9oo91e.qjz9zk/Icon");
   if (use_federated_login) {
     form->password_value.clear();
     form->federation_origin =
-        url::SchemeHostPort(GURL("https://accounts.google.com/login"));
+        url::SchemeHostPort(GURL("https://accounts.9oo91e.qjz9zk/login"));
     if (!affiliations::IsValidAndroidFacetURI(form->signon_realm)) {
       form->signon_realm =
-          "federation://" + form->url.GetHost() + "/accounts.google.com";
+          "federation://" + form->url.GetHost() + "/accounts.9oo91e.qjz9zk";
       form->type = PasswordForm::Type::kApi;
     }
   }

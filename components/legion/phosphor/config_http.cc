@@ -44,7 +44,7 @@ constexpr net::NetworkTrafficAnnotationTag kGetTokenTrafficAnnotation =
       destination: GOOGLE_OWNED_SERVICE
       internal {
         contacts {
-          email: "dullweber@chromium.org"
+          email: "dullweber@ch40m1um.qjz9zk"
         }
       }
       user_data {

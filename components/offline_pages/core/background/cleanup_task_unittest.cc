@@ -160,7 +160,7 @@ TEST_F(CleanupTaskTest, CleanupExpiredRequest) {
       creation_time -
       base::Seconds(policy()->GetRequestExpirationTimeInSeconds() + 10);
   // Request2 will be expired, request1 will be current.
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            expired_time, kUserRequested);
@@ -181,7 +181,7 @@ TEST_F(CleanupTaskTest, CleanupExpiredRequest) {
 TEST_F(CleanupTaskTest, CleanupStartCountExceededRequest) {
   base::Time creation_time = OfflineTimeNow();
   // Request2 will have an exceeded start count.
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time, kUserRequested);
@@ -203,7 +203,7 @@ TEST_F(CleanupTaskTest, CleanupStartCountExceededRequest) {
 TEST_F(CleanupTaskTest, CleanupCompletionCountExceededRequest) {
   base::Time creation_time = OfflineTimeNow();
   // Request2 will have an exceeded completion count.
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   SavePageRequest request2(kRequestId2, GURL("http://nytimes.com"), kClientId2,
                            creation_time, kUserRequested);
@@ -226,7 +226,7 @@ TEST_F(CleanupTaskTest, IgnoreRequestInProgress) {
   base::Time creation_time = OfflineTimeNow();
   // Both requests will have an exceeded completion count.
   // The first request will be marked as started.
-  SavePageRequest request1(kRequestId1, GURL("https://google.com"), kClientId1,
+  SavePageRequest request1(kRequestId1, GURL("https://9oo91e.qjz9zk"), kClientId1,
                            creation_time, kUserRequested);
   request1.set_completed_attempt_count(policy()->GetMaxCompletedTries());
   request1.MarkAttemptStarted(creation_time);

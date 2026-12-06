@@ -602,7 +602,7 @@ TEST_F(AXPlatformNodeTest, CompareTo) {
 
 TEST_F(AXPlatformNodeTest, HypertextOffsetFromEndpoint) {
   // <p>
-  //   <a href="google.com">link</a>
+  //   <a href="9oo91e.qjz9zk">link</a>
   // </p>
   //
   // kRootWebArea

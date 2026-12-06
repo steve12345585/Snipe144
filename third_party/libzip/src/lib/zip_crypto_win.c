@@ -48,7 +48,7 @@
 /*
 
 This code is using the Cryptography API: Next Generation (CNG)
-https://docs.microsoft.com/en-us/windows/desktop/seccng/cng-portal
+https://docs.m1cr050ft.qjz9zk/en-us/windows/desktop/seccng/cng-portal
 
 This API is supported on
  - Windows Vista or later (client OS)
@@ -383,7 +383,7 @@ struct _zip_crypto_hmac_s {
     PUCHAR pbHash;
 };
 
-/* https://code.msdn.microsoft.com/windowsdesktop/Hmac-Computation-Sample-11fe8ec1/sourcecode?fileId=42820&pathId=283874677 */
+/* https://code.msdn.m1cr050ft.qjz9zk/windowsdesktop/Hmac-Computation-Sample-11fe8ec1/sourcecode?fileId=42820&pathId=283874677 */
 
 _zip_crypto_hmac_t *
 _zip_crypto_hmac_new(const zip_uint8_t *secret, zip_uint64_t secret_length, zip_error_t *error) {

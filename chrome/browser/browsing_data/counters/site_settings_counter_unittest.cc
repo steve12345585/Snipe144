@@ -135,10 +135,10 @@ class SiteSettingsCounterTest : public testing::Test {
 // Tests that the counter correctly counts each setting.
 TEST_F(SiteSettingsCounterTest, Count) {
   map()->SetContentSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::POPUPS, CONTENT_SETTING_ALLOW);
   map()->SetContentSettingDefaultScope(
-      GURL("http://maps.google.com"), GURL("http://maps.google.com"),
+      GURL("http://maps.9oo91e.qjz9zk"), GURL("http://maps.9oo91e.qjz9zk"),
       ContentSettingsType::GEOLOCATION, CONTENT_SETTING_ALLOW);
 
   counter()->Restart();
@@ -153,19 +153,19 @@ TEST_F(SiteSettingsCounterTest, CountWithTimePeriod) {
   // Create a setting at Now()-90min.
   test_clock.SetNow(base::Time::Now() - base::Minutes(90));
   map()->SetContentSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::POPUPS, CONTENT_SETTING_ALLOW);
 
   // Create a setting at Now()-30min.
   test_clock.SetNow(base::Time::Now() - base::Minutes(30));
   map()->SetContentSettingDefaultScope(
-      GURL("http://maps.google.com"), GURL("http://maps.google.com"),
+      GURL("http://maps.9oo91e.qjz9zk"), GURL("http://maps.9oo91e.qjz9zk"),
       ContentSettingsType::GEOLOCATION, CONTENT_SETTING_ALLOW);
 
   // Create a setting at Now()-31days.
   test_clock.SetNow(base::Time::Now() - base::Days(31));
   map()->SetContentSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::MEDIASTREAM_CAMERA, CONTENT_SETTING_ALLOW);
 
   test_clock.SetNow(base::Time::Now());
@@ -183,9 +183,9 @@ TEST_F(SiteSettingsCounterTest, CountWithTimePeriod) {
 // Tests that the counter doesn't count website settings
 TEST_F(SiteSettingsCounterTest, OnlyCountContentSettings) {
   map()->SetContentSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::POPUPS, CONTENT_SETTING_ALLOW);
-  map()->SetWebsiteSettingDefaultScope(GURL("http://maps.google.com"), GURL(),
+  map()->SetWebsiteSettingDefaultScope(GURL("http://maps.9oo91e.qjz9zk"), GURL(),
                                        ContentSettingsType::SITE_ENGAGEMENT,
                                        base::Value(base::Value::Type::DICT));
 
@@ -195,8 +195,8 @@ TEST_F(SiteSettingsCounterTest, OnlyCountContentSettings) {
 
 // Tests that the counter counts WebUSB settings
 TEST_F(SiteSettingsCounterTest, CountWebUsbSettings) {
-  map()->SetWebsiteSettingDefaultScope(GURL("http://www.google.com"),
-                                       GURL("http://www.google.com"),
+  map()->SetWebsiteSettingDefaultScope(GURL("http://www.9oo91e.qjz9zk"),
+                                       GURL("http://www.9oo91e.qjz9zk"),
                                        ContentSettingsType::USB_CHOOSER_DATA,
                                        base::Value(base::Value::Type::DICT));
 
@@ -207,7 +207,7 @@ TEST_F(SiteSettingsCounterTest, CountWebUsbSettings) {
 // Tests that the counter counts approximate Geolocation settings
 TEST_F(SiteSettingsCounterTest, CountGeolocationSettings) {
   map()->SetPermissionSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::GEOLOCATION_WITH_OPTIONS,
       GeolocationSetting{PermissionOption::kAllowed,
                          PermissionOption::kDenied});
@@ -220,10 +220,10 @@ TEST_F(SiteSettingsCounterTest, CountGeolocationSettings) {
 // once.
 TEST_F(SiteSettingsCounterTest, OnlyCountPatternOnce) {
   map()->SetContentSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::POPUPS, CONTENT_SETTING_ALLOW);
   map()->SetContentSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::GEOLOCATION, CONTENT_SETTING_ALLOW);
 
   counter()->Restart();
@@ -235,7 +235,7 @@ TEST_F(SiteSettingsCounterTest, OnlyCountPatternOnce) {
 TEST_F(SiteSettingsCounterTest, PrefChanged) {
   SetSiteSettingsDeletionPref(false);
   map()->SetContentSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::POPUPS, CONTENT_SETTING_ALLOW);
 
   SetSiteSettingsDeletionPref(true);
@@ -245,7 +245,7 @@ TEST_F(SiteSettingsCounterTest, PrefChanged) {
 // Tests that changing the deletion period restarts the counting.
 TEST_F(SiteSettingsCounterTest, PeriodChanged) {
   map()->SetContentSettingDefaultScope(
-      GURL("http://www.google.com"), GURL("http://www.google.com"),
+      GURL("http://www.9oo91e.qjz9zk"), GURL("http://www.9oo91e.qjz9zk"),
       ContentSettingsType::POPUPS, CONTENT_SETTING_ALLOW);
 
   SetDeletionPeriodPref(browsing_data::TimePeriod::LAST_HOUR);
@@ -254,40 +254,40 @@ TEST_F(SiteSettingsCounterTest, PeriodChanged) {
 
 #if !BUILDFLAG(IS_ANDROID)
 TEST_F(SiteSettingsCounterTest, ZoomLevel) {
-  zoom_map()->SetZoomLevelForHost("google.com", 1.5);
-  zoom_map()->SetZoomLevelForHost("www.google.com", 1.5);
+  zoom_map()->SetZoomLevelForHost("9oo91e.qjz9zk", 1.5);
+  zoom_map()->SetZoomLevelForHost("www.9oo91e.qjz9zk", 1.5);
 
   counter()->Restart();
   EXPECT_EQ(2, GetResult());
 }
 
 TEST_F(SiteSettingsCounterTest, AllSiteSettingsMixed) {
-  zoom_map()->SetZoomLevelForHost("google.com", 1.5);
-  zoom_map()->SetZoomLevelForHost("www.google.com", 1.5);
+  zoom_map()->SetZoomLevelForHost("9oo91e.qjz9zk", 1.5);
+  zoom_map()->SetZoomLevelForHost("www.9oo91e.qjz9zk", 1.5);
 
   map()->SetContentSettingDefaultScope(
-      GURL("https://www.google.com"), GURL("https://www.google.com"),
+      GURL("https://www.9oo91e.qjz9zk"), GURL("https://www.9oo91e.qjz9zk"),
       ContentSettingsType::POPUPS, CONTENT_SETTING_ALLOW);
   map()->SetContentSettingDefaultScope(
-      GURL("https://maps.google.com"), GURL("https://maps.google.com"),
+      GURL("https://maps.9oo91e.qjz9zk"), GURL("https://maps.9oo91e.qjz9zk"),
       ContentSettingsType::POPUPS, CONTENT_SETTING_ALLOW);
 
   base::Time now = base::Time::Now();
   handler_registry()->OnAcceptRegisterProtocolHandler(
-      ProtocolHandler("news", GURL("https://www.google.com"), now,
+      ProtocolHandler("news", GURL("https://www.9oo91e.qjz9zk"), now,
                       blink::ProtocolHandlerSecurityLevel::kStrict));
   handler_registry()->OnAcceptRegisterProtocolHandler(
-      ProtocolHandler("news", GURL("https://docs.google.com"), now,
+      ProtocolHandler("news", GURL("https://docs.9oo91e.qjz9zk"), now,
                       blink::ProtocolHandlerSecurityLevel::kStrict));
   handler_registry()->OnAcceptRegisterProtocolHandler(
-      ProtocolHandler("news", GURL("https://slides.google.com"), now,
+      ProtocolHandler("news", GURL("https://slides.9oo91e.qjz9zk"), now,
                       blink::ProtocolHandlerSecurityLevel::kStrict));
 
   auto translate_prefs =
       ChromeTranslateClient::CreateTranslatePrefs(profile()->GetPrefs());
-  translate_prefs->AddSiteToNeverPromptList("www.google.com");
-  translate_prefs->AddSiteToNeverPromptList("docs.google.com");
-  translate_prefs->AddSiteToNeverPromptList("photos.google.com");
+  translate_prefs->AddSiteToNeverPromptList("www.9oo91e.qjz9zk");
+  translate_prefs->AddSiteToNeverPromptList("docs.9oo91e.qjz9zk");
+  translate_prefs->AddSiteToNeverPromptList("photos.9oo91e.qjz9zk");
   counter()->Restart();
   EXPECT_EQ(6, GetResult());
 }
@@ -297,10 +297,10 @@ TEST_F(SiteSettingsCounterTest, ProtocolHandlerCounting) {
   base::Time now = base::Time::Now();
 
   handler_registry()->OnAcceptRegisterProtocolHandler(
-      ProtocolHandler("news", GURL("https://www.google.com"), now,
+      ProtocolHandler("news", GURL("https://www.9oo91e.qjz9zk"), now,
                       blink::ProtocolHandlerSecurityLevel::kStrict));
   handler_registry()->OnAcceptRegisterProtocolHandler(ProtocolHandler(
-      "mailto", GURL("https://maps.google.com"), now - base::Minutes(90),
+      "mailto", GURL("https://maps.9oo91e.qjz9zk"), now - base::Minutes(90),
       blink::ProtocolHandlerSecurityLevel::kStrict));
   EXPECT_TRUE(handler_registry()->IsHandledProtocol("news"));
   EXPECT_TRUE(handler_registry()->IsHandledProtocol("mailto"));
@@ -314,8 +314,8 @@ TEST_F(SiteSettingsCounterTest, ProtocolHandlerCounting) {
 TEST_F(SiteSettingsCounterTest, TranslatedSitesCounting) {
   auto translate_prefs =
       ChromeTranslateClient::CreateTranslatePrefs(profile()->GetPrefs());
-  translate_prefs->AddSiteToNeverPromptList("www.google.com");
-  translate_prefs->AddSiteToNeverPromptList("maps.google.com");
+  translate_prefs->AddSiteToNeverPromptList("www.9oo91e.qjz9zk");
+  translate_prefs->AddSiteToNeverPromptList("maps.9oo91e.qjz9zk");
 
   SetDeletionPeriodPref(browsing_data::TimePeriod::ALL_TIME);
   EXPECT_EQ(2, GetResult());

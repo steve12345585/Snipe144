@@ -19,7 +19,7 @@ let menu: Menu;
  * @return The return value is false if event is cancelable and at
  *     least one of the event handlers which received event called
  *     Event.preventDefault(). Otherwise it returns true.
- *     https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/dispatchEvent
+ *     https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/EventTarget/dispatchEvent
  */
 function mouseUpAt(x: number, y: number): boolean {
   const mouseUpEvent = new MouseEvent('mouseup', {

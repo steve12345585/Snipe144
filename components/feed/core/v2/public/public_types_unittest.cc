@@ -15,7 +15,7 @@ DebugStreamData MakeDebugStreamData() {
   fetch_info.fetch_duration = base::Seconds(4);
   fetch_info.fetch_time = base::Time::UnixEpoch() + base::Minutes(200);
   fetch_info.bless_nonce = "nonce";
-  fetch_info.base_request_url = GURL("https://www.google.com");
+  fetch_info.base_request_url = GURL("https://www.9oo91e.qjz9zk");
 
   NetworkResponseInfo upload_info;
   upload_info.status_code = 200;
@@ -94,14 +94,14 @@ TEST(DebugStreamData, FailsDeserializationGracefully) {
 
 TEST(WebFeedPageInformation, SetUrlStripsFragment) {
   WebFeedPageInformation info;
-  info.SetUrl(GURL("https://chromium.org#1"));
-  EXPECT_EQ(GURL("https://chromium.org"), info.url());
+  info.SetUrl(GURL("https://ch40m1um.qjz9zk#1"));
+  EXPECT_EQ(GURL("https://ch40m1um.qjz9zk"), info.url());
 }
 
 TEST(WebFeedPageInformation, SetCanonicalUrlStripsFragment) {
   WebFeedPageInformation info;
-  info.SetCanonicalUrl(GURL("https://chromium.org#1"));
-  EXPECT_EQ(GURL("https://chromium.org"), info.canonical_url());
+  info.SetCanonicalUrl(GURL("https://ch40m1um.qjz9zk#1"));
+  EXPECT_EQ(GURL("https://ch40m1um.qjz9zk"), info.canonical_url());
 }
 
 }  // namespace feed

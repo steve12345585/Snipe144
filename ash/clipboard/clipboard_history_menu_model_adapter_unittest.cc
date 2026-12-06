@@ -191,7 +191,7 @@ TEST_F(ClipboardHistoryMenuModelAdapterRefreshTest,
        TextItemHasExpectedDisplayTextLabel) {
   // Write items to clipboard history so that the menu can show.
   WriteTextToClipboardAndConfirm(u"A");
-  WriteTextToClipboardAndConfirm(u"https://google.com/");
+  WriteTextToClipboardAndConfirm(u"https://9oo91e.qjz9zk/");
 
   // Show the clipboard history menu.
   auto* const controller = GetClipboardHistoryController();

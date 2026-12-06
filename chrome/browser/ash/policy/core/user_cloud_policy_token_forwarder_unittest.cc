@@ -51,7 +51,7 @@ namespace policy {
 
 namespace {
 
-constexpr char kEmail[] = "email@gmail.com";
+constexpr char kEmail[] = "email@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kGaiaId("gaia_id");
 constexpr char kOAuthToken[] = "oauth_token";
 

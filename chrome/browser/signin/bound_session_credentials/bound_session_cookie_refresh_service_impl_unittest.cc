@@ -395,8 +395,8 @@ bound_session_credentials::BoundSessionParams CreateBoundSessionParams(
 
 class BoundSessionCookieRefreshServiceImplTestBase : public testing::Test {
  public:
-  const GURL kTestGoogleURL = GURL("https://google.com");
-  const GURL kTestYoutubeURL = GURL("https://youtube.com");
+  const GURL kTestGoogleURL = GURL("https://9oo91e.qjz9zk");
+  const GURL kTestYoutubeURL = GURL("https://y0u1ub3.qjz9zk");
   const GURL kTestOtherURL = GURL("https://example.org");
 
   BoundSessionCookieRefreshServiceImplTestBase() {
@@ -667,11 +667,11 @@ TEST_F(BoundSessionCookieRefreshServiceImplTest,
 TEST_F(BoundSessionCookieRefreshServiceImplTest,
        VerifyBoundSessionWithSubdomainScope) {
   bound_session_credentials::BoundSessionParams params =
-      CreateBoundSessionParams(GURL("https://google.com"), kTestSessionId, {});
+      CreateBoundSessionParams(GURL("https://9oo91e.qjz9zk"), kTestSessionId, {});
   *params.add_credentials() =
-      CreateCookieCredential("cookieA", GURL("https://accounts.google.com"));
+      CreateCookieCredential("cookieA", GURL("https://accounts.9oo91e.qjz9zk"));
   *params.add_credentials() =
-      CreateCookieCredential("cookieB", GURL("https://accounts.google.com"));
+      CreateCookieCredential("cookieB", GURL("https://accounts.9oo91e.qjz9zk"));
 
   ASSERT_TRUE(storage()->SaveParams(params));
   GetOrCreateCookieRefreshServiceImpl();
@@ -907,7 +907,7 @@ TEST_F(BoundSessionCookieRefreshServiceImplTest,
                                base::flat_set<std::string>(
                                    {k1PSIDTSCookieName, k3PSIDTSCookieName})))
       .Times(1);
-  service->MaybeTerminateSession(GURL("https://google.com/SignOut"),
+  service->MaybeTerminateSession(GURL("https://9oo91e.qjz9zk/SignOut"),
                                  headers.get());
   VerifyNoBoundSession();
   histogram_tester().ExpectUniqueSample(
@@ -940,7 +940,7 @@ TEST_F(BoundSessionCookieRefreshServiceImplTest,
                                base::flat_set<std::string>(
                                    {k1PSIDTSCookieName, k3PSIDTSCookieName})))
       .Times(1);
-  service->MaybeTerminateSession(GURL("https://google.com/SignOut"),
+  service->MaybeTerminateSession(GURL("https://9oo91e.qjz9zk/SignOut"),
                                  headers.get());
   VerifyNoBoundSession();
   histogram_tester().ExpectUniqueSample(
@@ -971,7 +971,7 @@ TEST_F(BoundSessionCookieRefreshServiceImplTest,
                                    {k1PSIDTSCookieName, k3PSIDTSCookieName})))
       .Times(1);
   service->MaybeTerminateSession(
-      GURL("https://accounts.google.com/accounts/SignOut"), headers.get());
+      GURL("https://accounts.9oo91e.qjz9zk/accounts/SignOut"), headers.get());
   VerifyNoBoundSession();
   histogram_tester().ExpectUniqueSample(
       kSessionTerminationTriggerHistogramName,
@@ -1211,7 +1211,7 @@ TEST_F(BoundSessionCookieRefreshServiceImplTest,
 
   ClearOriginData(
       content::StoragePartition::REMOVE_DATA_MASK_DEVICE_BOUND_SESSIONS,
-      url::Origin::Create(GURL("https://accounts.google.com")));
+      url::Origin::Create(GURL("https://accounts.9oo91e.qjz9zk")));
   VerifyBoundSession(params);
   VerifyNoSessionTerminationTriggerRecorded();
 }
@@ -1659,7 +1659,7 @@ TEST_F(BoundSessionCookieRefreshServiceImplMultiSessionTest,
 
 TEST_F(BoundSessionCookieRefreshServiceImplMultiSessionTest,
        HandleRequestBlockedOnCookieNotCovered) {
-  // No youtube.com session.
+  // No y0u1ub3.qjz9zk session.
   std::vector<bound_session_credentials::BoundSessionParams> all_params = {
       CreateBoundSessionParams(kGoogleSessionKeyOne, {"cookieA", "cookieB"}),
       CreateBoundSessionParams(kGoogleSessionKeyTwo, {"cookieC"})};
@@ -1836,7 +1836,7 @@ TEST_F(BoundSessionCookieRefreshServiceImplMultiSessionTest,
       .WillOnce([this] { PruneDestroyedControllers(); });
   BoundSessionCookieRefreshServiceImpl* service =
       GetOrCreateCookieRefreshServiceImpl();
-  service->MaybeTerminateSession(GURL("https://google.com/SignOut"),
+  service->MaybeTerminateSession(GURL("https://9oo91e.qjz9zk/SignOut"),
                                  headers.get());
   // all_params[0] should have been terminated.
   VerifyBoundSessions({all_params[1], all_params[2]});

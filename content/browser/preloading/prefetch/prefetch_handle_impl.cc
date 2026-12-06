@@ -40,7 +40,7 @@ void PrefetchContainerObserver::OnDeterminedHead(
   if (on_prefetch_head_received_) {
     // This condition will be used in a callback provided in the future.
     // See
-    // https://chromium-review.googlesource.com/c/chromium/src/+/6615559/comment/3f439d19_8c9cf99a
+    // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/6615559/comment/3f439d19_8c9cf99a
     //
     // TODO(crbug.com/400761083): Use the callback.
     if (prefetch_container.GetNonRedirectResponseReader() &&

@@ -20,7 +20,7 @@ namespace network_diagnostics {
 namespace {
 
 const char kFakeUrl[] =
-    "https://abcdefgh-ccd-testing-v4.metric.gstatic.com/generate_204";
+    "https://abcdefgh-ccd-testing-v4.metric.95tat1c.qjz9zk/generate_204";
 const int timeout_ms = 500;
 
 }  // namespace

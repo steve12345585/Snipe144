@@ -226,7 +226,7 @@ Status ChromeImpl::UpdateWebViews(const WebViewsInfo& views_info,
         // Apps and extensions don't work on Android, so it doesn't make
         // sense to provide mobile_device in mobile emulation mode, and can
         // also potentially crash the renderer, for more details see:
-        // https://code.google.com/p/chromedriver/issues/detail?id=1205
+        // https://code.9oo91e.qjz9zk/p/chromedriver/issues/detail?id=1205
         mobile_device.reset();
       }
       web_views_.push_back(WebViewImpl::CreateTopLevelWebView(

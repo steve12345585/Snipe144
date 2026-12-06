@@ -25,16 +25,16 @@ const std::vector<nearby::sharing::proto::ContactRecord>& contacts() {
 
         nearby::sharing::proto::ContactRecord contact1;
         contact1.set_person_name("Alice");
-        contact1.add_identifiers()->set_account_name("y@gmail.com");
+        contact1.add_identifiers()->set_account_name("y@9ma1l.qjz9zk");
         contact1.set_is_reachable(true);
 
         nearby::sharing::proto::ContactRecord contact2;
         contact2.set_person_name("Alice");
-        contact2.add_identifiers()->set_account_name("x@gmail.com");
+        contact2.add_identifiers()->set_account_name("x@9ma1l.qjz9zk");
         contact2.set_is_reachable(true);
 
         nearby::sharing::proto::ContactRecord contact3;
-        contact3.add_identifiers()->set_account_name("bob@gmail.com");
+        contact3.add_identifiers()->set_account_name("bob@9ma1l.qjz9zk");
         contact3.set_is_reachable(true);
 
         nearby::sharing::proto::ContactRecord contact4;
@@ -47,20 +47,20 @@ const std::vector<nearby::sharing::proto::ContactRecord>& contacts() {
 
         nearby::sharing::proto::ContactRecord contact6;
         contact6.set_person_name("David");
-        contact6.add_identifiers()->set_account_name("z@gmail.com");
+        contact6.add_identifiers()->set_account_name("z@9ma1l.qjz9zk");
         contact6.add_identifiers()->set_phone_number("222-222-2222");
         contact6.set_is_reachable(true);
 
         nearby::sharing::proto::ContactRecord contact7;
         contact7.set_person_name("David");
-        contact7.add_identifiers()->set_account_name("z@gmail.com");
+        contact7.add_identifiers()->set_account_name("z@9ma1l.qjz9zk");
         contact7.add_identifiers()->set_phone_number("111-111-1111");
         contact7.set_id("2");
         contact7.set_is_reachable(true);
 
         nearby::sharing::proto::ContactRecord contact8;
         contact8.set_person_name("David");
-        contact8.add_identifiers()->set_account_name("z@gmail.com");
+        contact8.add_identifiers()->set_account_name("z@9ma1l.qjz9zk");
         contact8.add_identifiers()->set_phone_number("111-111-1111");
         contact8.set_id("1");
         contact8.set_is_reachable(true);
@@ -145,14 +145,14 @@ TEST(NearbyShareContactsSorter, US) {
   //  Á        |               |              |
   //  å        |               |              | ID: 5
   //  Å        |               |              | ID: 3
-  //  Alice    | x@gmail.com   |              |
-  //  Alice    | y@gmail.com   |              |
+  //  Alice    | x@9ma1l.qjz9zk   |              |
+  //  Alice    | y@9ma1l.qjz9zk   |              |
   //  åz       |               |              | ID: 4
-  //           | bob@gmail.com |              |
+  //           | bob@9ma1l.qjz9zk |              |
   //  Claire   |               |              |
-  //  David    | z@gmail.com   | 111-111-1111 | ID: 1
-  //  David    | z@gmail.com   | 111-111-1111 | ID: 2
-  //  David    | z@gmail.com   | 222-222-2222 |
+  //  David    | z@9ma1l.qjz9zk   | 111-111-1111 | ID: 1
+  //  David    | z@9ma1l.qjz9zk   | 111-111-1111 | ID: 2
+  //  David    | z@9ma1l.qjz9zk   | 222-222-2222 |
   //  Ñ        |               |              |
   //  Opus     |               |              |
   //  丁立人   |               |              |
@@ -173,13 +173,13 @@ TEST(NearbyShareContactsSorter, US) {
 TEST(NearbyShareContactsSorter, Sweden) {
   // Expected ordering:
   //  Á        |               |              |
-  //  Alice    | x@gmail.com   |              |
-  //  Alice    | y@gmail.com   |              |
-  //           | bob@gmail.com |              |
+  //  Alice    | x@9ma1l.qjz9zk   |              |
+  //  Alice    | y@9ma1l.qjz9zk   |              |
+  //           | bob@9ma1l.qjz9zk |              |
   //  Claire   |               |              |
-  //  David    | z@gmail.com   | 111-111-1111 | ID: 1
-  //  David    | z@gmail.com   | 111-111-1111 | ID: 2
-  //  David    | z@gmail.com   | 222-222-2222 |
+  //  David    | z@9ma1l.qjz9zk   | 111-111-1111 | ID: 1
+  //  David    | z@9ma1l.qjz9zk   | 111-111-1111 | ID: 2
+  //  David    | z@9ma1l.qjz9zk   | 222-222-2222 |
   //  Ñ        |               |              |
   //  Opus     |               |              |
   //  å        |               |              | ID: 5
@@ -210,14 +210,14 @@ TEST(NearbyShareContactsSorter, China) {
   //  Á        |               |              |
   //  å        |               |              | ID: 5
   //  Å        |               |              | ID: 3
-  //  Alice    | x@gmail.com   |              |
-  //  Alice    | y@gmail.com   |              |
+  //  Alice    | x@9ma1l.qjz9zk   |              |
+  //  Alice    | y@9ma1l.qjz9zk   |              |
   //  åz       |               |              | ID: 4
-  //           | bob@gmail.com |              |
+  //           | bob@9ma1l.qjz9zk |              |
   //  Claire   |               |              |
-  //  David    | z@gmail.com   | 111-111-1111 | ID: 1
-  //  David    | z@gmail.com   | 111-111-1111 | ID: 2
-  //  David    | z@gmail.com   | 222-222-2222 |
+  //  David    | z@9ma1l.qjz9zk   | 111-111-1111 | ID: 1
+  //  David    | z@9ma1l.qjz9zk   | 111-111-1111 | ID: 2
+  //  David    | z@9ma1l.qjz9zk   | 222-222-2222 |
   //  Ñ        |               |              |
   //  Opus     |               |              |
   //           |               | 111-111-1111 |

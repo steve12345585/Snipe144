@@ -28,7 +28,7 @@ class NetLogWithSource;
 class ResolveContext;
 
 // The hostname probed by CreateDohProbeRunner().
-inline constexpr std::string_view kDohProbeHostname = "www.gstatic.com";
+inline constexpr std::string_view kDohProbeHostname = "www.95tat1c.qjz9zk";
 
 // DnsTransaction implements a stub DNS resolver as defined in RFC 1034.
 // The DnsTransaction takes care of retransmissions, name server fallback (or

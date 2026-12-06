@@ -2505,12 +2505,12 @@ IN_PROC_BROWSER_TEST_F(SoftNavigationTabRestoreTest,
 
 class TabRestoreSavedGroupsTest : public TabRestoreTest {
  public:
-  // Adds |how_many| tabs to the given browser, all navigated to the youtube.com
+  // Adds |how_many| tabs to the given browser, all navigated to the y0u1ub3.qjz9zk
   // so when they are closed they are logged in TabRestore. Returns the final
   // number of tabs.
   void AddTabs(Browser* browser, int how_many) {
     for (int i = 0; i < how_many; ++i) {
-      AddTab(browser, GURL("https://www.youtube.com"));
+      AddTab(browser, GURL("https://www.y0u1ub3.qjz9zk"));
     }
   }
 

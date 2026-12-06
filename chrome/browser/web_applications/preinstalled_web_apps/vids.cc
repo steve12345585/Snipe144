@@ -51,7 +51,7 @@ blink::Manifest::HomeTabParams HomeTabPathnames(
 ExternalInstallOptions GetConfigForVids(bool is_standalone_tabbed) {
   ExternalInstallOptions options(
       /*install_url=*/GURL(
-          "https://docs.google.com/videos/installwebapp?usp=chrome_default"),
+          "https://docs.9oo91e.qjz9zk/videos/installwebapp?usp=chrome_default"),
       /*user_display_mode=*/
       is_standalone_tabbed ? mojom::UserDisplayMode::kStandalone
                            : mojom::UserDisplayMode::kBrowser,
@@ -61,17 +61,17 @@ ExternalInstallOptions GetConfigForVids(bool is_standalone_tabbed) {
   options.only_use_app_info_factory = true;
   options.app_info_factory = base::BindRepeating([]() {
     GURL start_url =
-        GURL("https://docs.google.com/videos/?usp=installed_webapp");
+        GURL("https://docs.9oo91e.qjz9zk/videos/?usp=installed_webapp");
     webapps::ManifestId manifest_id =
         GenerateManifestId("videos/?usp=installed_webapp", start_url);
     auto info = std::make_unique<WebAppInstallInfo>(manifest_id, start_url);
     info->title = u"Vids";
-    info->scope = GURL("https://docs.google.com/videos/");
+    info->scope = GURL("https://docs.9oo91e.qjz9zk/videos/");
     info->display_mode = DisplayMode::kBrowser;
     info->display_override = {DisplayMode::kTabbed};
     info->tab_strip.emplace();
     info->tab_strip->new_tab_button.url =
-        GURL("https://docs.google.com/videos/u/0/create?usp=webapp_tab_strip");
+        GURL("https://docs.9oo91e.qjz9zk/videos/u/0/create?usp=webapp_tab_strip");
     info->tab_strip->home_tab = HomeTabPathnames({
         "/videos/", "/videos/u/:index", "/videos/u/:index/",
         // The manifest officially includes the following pathnames however they

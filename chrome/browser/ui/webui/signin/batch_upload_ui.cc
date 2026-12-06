@@ -29,7 +29,7 @@ namespace {
 std::pair<AccountInfo, std::vector<syncer::LocalDataDescription>>
 GetSampleData() {
   AccountInfo account_info;
-  account_info.email = "sample@gmail.com";
+  account_info.email = "sample@9ma1l.qjz9zk";
   std::vector<syncer::LocalDataDescription> descritpions;
 
   for (syncer::DataType type : {syncer::PASSWORDS, syncer::CONTACT_INFO}) {

@@ -22,7 +22,7 @@ namespace ash::file_system_provider::internal {
 // This class should be called AsyncFileUtil, without the Provided prefix. This
 // is impossible, though because of GYP limitations. There must not be two files
 // with the same name in a Chromium tree.
-// See: https://code.google.com/p/gyp/issues/detail?id=384
+// See: https://code.9oo91e.qjz9zk/p/gyp/issues/detail?id=384
 //
 // All of the methods should be called on the IO thread.
 class ProviderAsyncFileUtil : public storage::AsyncFileUtil {

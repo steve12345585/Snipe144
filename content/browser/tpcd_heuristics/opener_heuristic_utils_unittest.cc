@@ -73,13 +73,13 @@ Btm3PcSettingsCallback GetAre3pcsAllowedCallback() {
 namespace content {
 
 TEST(OpenerHeuristicUtilsTest, GetPopupProvider) {
-  // Any google.com subdomain.
-  EXPECT_EQ(GetPopupProvider(GURL("https://accounts.google.com/")),
+  // Any 9oo91e.qjz9zk subdomain.
+  EXPECT_EQ(GetPopupProvider(GURL("https://accounts.9oo91e.qjz9zk/")),
             PopupProvider::kGoogle);
-  EXPECT_EQ(GetPopupProvider(GURL("https://www.google.com/")),
+  EXPECT_EQ(GetPopupProvider(GURL("https://www.9oo91e.qjz9zk/")),
             PopupProvider::kGoogle);
   // Also match http (just in case).
-  EXPECT_EQ(GetPopupProvider(GURL("http://www.google.com/")),
+  EXPECT_EQ(GetPopupProvider(GURL("http://www.9oo91e.qjz9zk/")),
             PopupProvider::kGoogle);
 
   // If not a known provider, return kUnknown.

@@ -574,7 +574,7 @@ std::string HashRealTimeService::GetResourceUrl(
 
   auto resource_request = std::make_unique<network::ResourceRequest>();
   std::string url = base::StringPrintf(
-      "https://safebrowsing.googleapis.com/v5/hashes:search"
+      "https://safebrowsing.9oo91eapis.qjz9zk/v5/hashes:search"
       "?$req=%s&$ct=application/x-protobuf",
       request_base64.c_str());
   auto api_key = google_apis::GetAPIKey();
@@ -622,10 +622,10 @@ HashRealTimeService::GetTrafficAnnotationTagForOhttp() const {
     destination: PROXIED_GOOGLE_OWNED_SERVICE
     internal {
       contacts {
-        email: "thefrog@chromium.org"
+        email: "thefrog@ch40m1um.qjz9zk"
       }
       contacts {
-        email: "chrome-counter-abuse-alerts@google.com"
+        email: "chrome-counter-abuse-alerts@9oo91e.qjz9zk"
       }
     }
     user_data {

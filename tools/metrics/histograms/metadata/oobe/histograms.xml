@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of OOBE histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -476,8 +476,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.BootToOOBECompleted.{CompletedOobeFlowType}" units="ms"
     expires_after="2026-04-01">
-  <owner>osamafathy@chromium.org</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@ch40m1um.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Time from boot until pre-login OOBE is completed. If the device was rebooted
     during OOBE, the time is calculated since the last boot.
@@ -491,8 +491,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.BootToSignInCompleted" units="ms"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Time from the login screen start to user session start.
 
@@ -503,8 +503,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.CategoriesSelectionScreen.LoadingTime" units="ms"
     expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Amount of time it took for screen to finish the loading UI step. Metric is
     not recorded when screen is skipped due to the loading error. Current
@@ -514,8 +514,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.CategoriesSelectionScreen.SelectedUseCaseIDs"
     units="useCaseID" expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Order number that we got from the server-side of a use-case that user
     selected. Temporary solution before we use another approach to emit the
@@ -525,8 +525,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.CategoriesSelectionScreen.SelectedUseCasesCount"
     units="use-cases" expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     The number of use-cases user selected on the Device Use-Case screen. This
     histogram is recorded only when at least one use-cases is selected. If user
@@ -537,8 +537,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.CategoriesSelectionScreen.SelectedUseCasesPercentage"
     units="%" expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Ratio of selected use-cases to the number of use-cases fetched from the
     server. This histogram is recorded only when at least one use-cases is
@@ -548,8 +548,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.CHOOBE.FlowSkipped" enum="BooleanSkipped"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether the CHOOBE flow was skipped without selecting any screens. Recorded
     after the user completes the CHOOBE flow.
@@ -558,8 +558,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.CHOOBE.ScreenCompleted.{OOBEOptionalScreens}"
     enum="BooleanSelected" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether the {OOBEOptionalScreens} screen was selected and completed from the
     CHOOBE screen. Recorded after the user completes the CHOOBE flow. If the
@@ -574,8 +574,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.CHOOBE.SettingChanged.{OOBEOptionalScreens}"
     enum="BooleanChanged" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether the setting in {OOBEOptionalScreens} screen was changed when the
     screen was visited. Recorded when the user clicks &quot;next&quot; or
@@ -589,8 +589,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ChromeVersionBeforeUpdate" units="custom"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Chrome major version recorded in OOBE before any updates are applied.
   </summary>
@@ -598,9 +598,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsolidatedConsentScreen.RecoveryOptInResult"
     enum="RecoveryOptInResult" expires_after="2026-04-01">
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the result of the cryptohome recovery opt-in on the consolidated
     consent screen. Recorded when user exists the consolidated consent screen.
@@ -609,8 +609,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsolidatedConsentScreen.UserActions"
     enum="ConsolidatedConsentScreenUserAction" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Tracks user actions on the consolidated consent screen. Recorded when user
     clicks on buttons on the consolidated consent screen.
@@ -619,8 +619,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsumerUpdateScreen.EstimatorErrorExceed" units="ms"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Displays the difference between estimated update time and actual update
     time, specifically highlighting instances where the estimated time was
@@ -630,8 +630,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsumerUpdateScreen.EstimatorErrorShort" units="ms"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Displays the difference between estimated update time and actual update
     time, specifically highlighting instances where the estimated time was
@@ -644,8 +644,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsumerUpdateScreen.EstimatorTimeLeft" units="ms"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Time estimated for consumer update completion, calculated by the update
     estimator during the process.
@@ -654,8 +654,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsumerUpdateScreen.IsMandatory" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether the consumer update was mandatory or optional. This is decided based
     on the estimate of time needed for the update to be applied. This is
@@ -666,8 +666,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsumerUpdateScreen.IsOptionalUpdateSkipped"
     enum="Boolean" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether the optional consumer update was skipped. This is recorded when the
     skip button is clicked or when the update is completed. or stay hidden.
@@ -676,8 +676,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsumerUpdateScreen.SkipReason"
     enum="OobeConsumerUpdateScreenSkippedReason" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     The reason for skipping the update. These reasons do not include when the
     user skips the update screen but the update continues in the background.
@@ -686,8 +686,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsumerUpdateScreen.UpdateAvailable" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether an update was avaialble within the consumer update screen.
   </summary>
@@ -695,8 +695,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ConsumerUpdateScreen.UpdateTime.{ConsumerUpdateType}"
     units="ms" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Time spent starting from the update screen is shown until the
     {ConsumerUpdateType} update is completed before rebooting the device.
@@ -709,8 +709,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.Drive-pinning.Enabled" enum="BooleanEnabled"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether the user has enabled or disabled Drive Pinning. Recorded once with
     the final decision made by the user. The recording is done after onboarding
@@ -720,8 +720,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.Enrollment.IsUserEnrollingAConsumer" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether the enrollment screen is shown for a user that was already
     determined to be a consumer during the consumer update.
@@ -737,8 +737,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: Core metric for monitoring OOBE flow regressions.
     go/oobe-cmp-dd -->
 
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Time spent on error screens during {OOBEScreenShownBeforeNetworkError} when
     the last error is {OOBENetworkError} error. Recorded when the host screen is
@@ -751,8 +751,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.FingerprintSetupScreen.UserActions"
     enum="FingerprintSetupScreenUserAction" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Tracks all user actions on the fingerprint screen. Recorded when user clicks
     on buttons on the fingerprint screen.
@@ -760,8 +760,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="OOBE.GaiaLoginTime" units="ms" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of time spent by user to complete GAIA login during
     first-run OOBE. Recorded after receiving authentication success signal. Not
@@ -771,8 +771,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.GaiaScreen.LoginRequests" enum="GaiaLoginVariant"
     expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Tracks all user login requests differentiated by flows on the Gaia screen.
     Recorded when password is entered for authentication. Note: this is not
@@ -785,8 +785,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.GaiaScreen.PasswordIgnoredChars" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Records whether user password contains characters ignored by Gaia. The
     histogram is recorded after online login and not recorded for SAML users.
@@ -795,8 +795,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.GaiaScreen.PasswordlessLoginRequests" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>yunkez@google.com</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>yunkez@9oo91e.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Records whether password or passwordless login is used on the Gaia screen.
     The histogram is recorded when the user is on an unmanaged device and
@@ -807,8 +807,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.GaiaScreen.SuccessLoginRequests" enum="GaiaLoginVariant"
     expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Tracks all successful user login requests differentiated by flows on the
     Gaia screen. Recorded when authentication is successful. Note: this is not
@@ -822,8 +822,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="OOBE.GestureNavigationScreen.PageShownTime.{OOBEGestureNavigationPage}"
     units="ms" expires_after="2026-04-01">
-  <owner>mmourgos@chromium.org</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>mmourgos@ch40m1um.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     Records the amount of time that each page within the gesture navigation OOBE
     screen is shown. Recorded when the gesture navigation oobe screen is
@@ -838,8 +838,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="OOBE.HidDetectionScreen.BluetoothPairing.Duration.{PairingResult}"
     units="ms" expires_after="2026-04-01">
-  <owner>chadduffin@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>chadduffin@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records how long it takes for a pairing attempt, initiated automatically
     during the OOBE HID detection screen, to finish. If the user needed to go
@@ -854,8 +854,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.HidDetectionScreen.BluetoothPairing.Result"
     enum="HidDetectionBluetoothPairingResult" expires_after="2026-04-01">
-  <owner>chadduffin@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>chadduffin@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records if a HID pairing attempt (initiated automatically by the OOBE HID
     detection screen) paired successfully via Bluetooth or did not pair
@@ -867,8 +867,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.HidDetectionScreen.BluetoothPairing.TimeoutExceeded"
     enum="BooleanSuccess" expires_after="2026-04-01">
-  <owner>chadduffin@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>chadduffin@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records success each time a pairing session times out while on the OOBE HID
     detection page.
@@ -877,8 +877,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.HidDetectionScreen.BluetoothPairingAttempts"
     units="attempts" expires_after="2026-04-01">
-  <owner>chadduffin@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>chadduffin@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the total number of pairing attempts with Bluetooth human interface
     devices (HID). This metric is emitted after the HID detection screen exits
@@ -889,8 +889,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.HidDetectionScreen.HidConnected" enum="HidType"
     expires_after="2026-04-01">
-  <owner>chadduffin@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>chadduffin@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of a connected human interface device (HID). This metric is
     emitted each time a HID is connected during the HID detection screen in
@@ -901,8 +901,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.HidDetectionScreen.HidDisconnected" enum="HidType"
     expires_after="2026-04-01">
-  <owner>chadduffin@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>chadduffin@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the type of a connected human interface device (HID) that is
     disconnected. This metric is emitted each time a HID is disconnected during
@@ -913,8 +913,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.HidDetectionScreen.InitialHidsMissing" enum="HidsMissing"
     expires_after="2026-04-01">
-  <owner>chadduffin@google.com</owner>
-  <owner>cros-device-enablement@google.com</owner>
+  <owner>chadduffin@9oo91e.qjz9zk</owner>
+  <owner>cros-device-enablement@9oo91e.qjz9zk</owner>
   <summary>
     Records the types of human interface devices (HIDs) that are not connected
     when OOBE starts. This metric is not emitted for Chrome OS devices that have
@@ -925,8 +925,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="OOBE.MarketingOptInScreen.BackendConnector.{OOBEMarketingCountry}"
     enum="MarketingOptInBackendConnectorEvent" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     The result of a request performed by the MarketingBackendConnector used in
     the OOBE MarketingOptInScreen when subscribing users in
@@ -938,8 +938,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.MarketingOptInScreen.Event.{OOBEMarketingCountry}"
     enum="MarketingOptInScreenEvent" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records the choice users in {OOBEMarketingCountry} takes when prompted with
     a toggle on the OOBE MarketingOptInScreen to subscribe to Chromebook emails.
@@ -949,8 +949,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.MarketingOptInScreen.GeolocationResolve"
     enum="MarketingOptInGeolocationEvent" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the user's geolocation was resolved successfully.
   </summary>
@@ -958,8 +958,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.MetricsClientIdReset" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether the metrics client ID was reset during OOBE. Recorded at the end of
     OOBE flow before the first session starts.
@@ -973,8 +973,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.MetricsClientIdReset2"
     enum="OobeMetricsClientIdResetState" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     State of the metrics client ID during OOBE. Recorded at the end of OOBE flow
     before the first session starts.
@@ -990,8 +990,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.NetworkErrorShown.{OOBEScreenShownBeforeNetworkError}"
     enum="NetworkErrorType" expires_after="2026-04-01">
-  <owner>achuith@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>achuith@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Number of times error screen has appeared during
     {OOBEScreenShownBeforeNetworkError}
@@ -1002,8 +1002,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.OnboardingFlowDuration.{OnboardingType}" units="ms"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records the total time it took the user to complete the onboarding flow,
     starting from after the login of the new user (before the first onboarding
@@ -1019,8 +1019,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: Core metric for monitoring OOBE flow regressions.
     go/oobe-cmp-dd -->
 
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records &quot;Started&quot; and &quot;Completed&quot; events for the entire
     onboarding flow of a new user. &quot;Started&quot; is recorded after a new
@@ -1033,8 +1033,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.OobeConfig.DeleteFlexOobeConfig.DBusResult"
     enum="DeleteFlexOobeConfigDBusResult" expires_after="2026-04-01">
-  <owner>jacksontadie@google.com</owner>
-  <owner>cros-onboarding-team@google.com</owner>
+  <owner>jacksontadie@9oo91e.qjz9zk</owner>
+  <owner>cros-onboarding-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the different possible results when attempting to invoke the
     DeleteFlexOobeConfig DBus method.
@@ -1042,8 +1042,8 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="OOBE.OobeFlowDuration" units="ms" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records the total time it took the user to complete OOBE, starting from the
     first start of OOBE (before the first OOBE screen is shown) and ending after
@@ -1058,8 +1058,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: Core metric for monitoring OOBE flow regressions.
     go/oobe-cmp-dd -->
 
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records &quot;Started&quot; and &quot;Completed&quot; events for the entire
     OOBE flow. &quot;Started&quot; is recorded at the first start of OOBE before
@@ -1071,8 +1071,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.OobeNotCompletedErrorTrigger"
     enum="OobeNotCompletedErrorTrigger" expires_after="2026-10-22">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records the specific trigger cause when the &quot;OOBE Not Completed&quot;
     error screen is displayed. This is emitted before showing the error screen.
@@ -1084,8 +1084,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.OobeStartToOnboardingStartTime" units="ms"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records the total time it took the user to complete OOBE, starting from the
     first start of OOBE (before the first OOBE screen is shown) and ending after
@@ -1097,9 +1097,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PerksDiscoveryScreen.ErrorReason"
     enum="PerksDiscoveryErrorReason" expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records different error codes that we could get during data processing on
     the screen. Emits either before we show overview step of the screen or after
@@ -1109,9 +1109,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PerksDiscoveryScreen.Selected.{PerksID}" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether {PerksID} perk was selected by a user. Recorded when user finished
     traversing through the all avaialble perks.
@@ -1121,9 +1121,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PerksDiscoveryScreen.SelectedPerksCount" units="perks"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     The number of perks user selected on the Perks Discovery screen. Recorded
     when user finished traversing through the all avaialble perks.
@@ -1132,9 +1132,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PerksDiscoveryScreen.SelectedPerksPercentage" units="%"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Ratio of selected perks to the number of perks fetched from the server.
     Recorded when user finished traversing through the all avaialble perks.
@@ -1143,8 +1143,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PersonalizedAppsScreen.LoadingTime" units="ms"
     expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Amount of time it took for screen to finish the loading UI step. Metric is
     not recorded when screen is skipped due to the loading error. Current
@@ -1154,8 +1154,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PersonalizedAppsScreen.SelectedAppIDs" units="appID"
     expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Ordering number that we got from the server-side of an app that user
     selected to install. Temporary solution before we use another approach to
@@ -1166,8 +1166,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="OOBE.PersonalizedAppsScreen.SelectedAppsCount.{PersonalizedAppsType}"
     units="apps" expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     The number of {PersonalizedAppsType} apps selected to install.
   </summary>
@@ -1177,8 +1177,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="OOBE.PersonalizedAppsScreen.SelectedAppsPercentage.{PersonalizedAppsType}"
     units="%" expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Ratio of selected apps to install to the number of apps of a type
     {PersonalizedAppsType} fetched for the selected use-cases.
@@ -1188,8 +1188,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PersonalizedAppsScreen.SelectedAppsTotalCount"
     units="apps" expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     The total number of apps user selected on the Personalized App Recs screen.
   </summary>
@@ -1197,8 +1197,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PersonalizedAppsScreen.SelectedAppsTotalPercentage"
     units="%" expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Ratio of total selected apps to install to the number of apps fetched for
     the selected use-cases.
@@ -1207,8 +1207,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.PinSetupScreen.UserActions"
     enum="PinSetupScreenUserAction" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Tracks all user actions on the PinSetup screen. Recorded when user clicks on
     buttons on the PinSetup screen or when screen is automatically skipped.
@@ -1217,56 +1217,56 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.RecommendApps.Fetcher.DownloadTime" units="ms"
     expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
-  <owner>chromesky-eng@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
+  <owner>chromesky-eng@9oo91e.qjz9zk</owner>
   <summary>The time it takes to fetch the recommended apps.</summary>
 </histogram>
 
 <histogram name="OOBE.RecommendApps.Fetcher.ResponseCode"
     enum="HttpResponseCode" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
-  <owner>chromesky-eng@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
+  <owner>chromesky-eng@9oo91e.qjz9zk</owner>
   <summary>The response code of fetching the recommended apps.</summary>
 </histogram>
 
 <histogram name="OOBE.RecommendApps.Screen.Action"
     enum="RecommendAppsScreenAction" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
-  <owner>chromesky-eng@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
+  <owner>chromesky-eng@9oo91e.qjz9zk</owner>
   <summary>The user action on the recommend apps screen.</summary>
 </histogram>
 
 <histogram name="OOBE.RecommendApps.Screen.SelectedAppCount" units="apps"
     expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
-  <owner>chromesky-eng@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
+  <owner>chromesky-eng@9oo91e.qjz9zk</owner>
   <summary>The number of apps user selected.</summary>
 </histogram>
 
 <histogram name="OOBE.RecommendApps.Screen.SelectedRecommendedPercentage"
     units="%" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
-  <owner>chromesky-eng@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
+  <owner>chromesky-eng@9oo91e.qjz9zk</owner>
   <summary>The ratio of selected and recommended apps.</summary>
 </histogram>
 
 <histogram name="OOBE.RecommendApps.Screen.State"
     enum="RecommendAppsScreenState" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
-  <owner>chromesky-eng@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
+  <owner>chromesky-eng@9oo91e.qjz9zk</owner>
   <summary>Whether the reocmmend apps screen is shown.</summary>
 </histogram>
 
 <histogram name="OOBE.StatsReportingControllerReportedReset" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether `StatsReportingController::IsEnabled()` returned true then later
     returned false during OOBE. Recorded at the end of OOBE flow before the
@@ -1288,17 +1288,17 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: Core metric for monitoring OOBE flow regressions.
     go/oobe-cmp-dd -->
 
-  <owner>alemate@chromium.org</owner>
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>alemate@ch40m1um.qjz9zk</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>Time spent on {OOBELegacyScreenName} OOBE screen.</summary>
   <token key="OOBELegacyScreenName" variants="OOBELegacyScreenName"/>
 </histogram>
 
 <histogram name="OOBE.StepCompletionTime2.{CommonScreenName}.{OnboardingType}"
     units="ms" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Time spent on {CommonScreenName} OOBE screen. Recorded only after exiting
     the screen.
@@ -1309,8 +1309,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.StepCompletionTime2.{OOBEOnlyScreenName}" units="ms"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Time spent on {OOBEOnlyScreenName} OOBE screen. Recorded only after exiting
     the screen.
@@ -1321,16 +1321,16 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="OOBE.StepCompletionTimeByExitReason.{OOBEScreenName_ExitReason}"
     units="ms" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>Time spent on specific OOBE screen grouped by exit reason.</summary>
   <token key="OOBEScreenName_ExitReason" variants="OOBEScreenName_ExitReason"/>
 </histogram>
 
 <histogram name="OOBE.StepShownStatus.Multidevice-setup-screen.Skipped"
     enum="OobeMultideviceScreenSkippedReason" expires_after="2026-04-01">
-  <owner>bhartmire@google.com</owner>
-  <owner>chromeos-cross-device-eng@google.com</owner>
+  <owner>bhartmire@9oo91e.qjz9zk</owner>
+  <owner>chromeos-cross-device-eng@9oo91e.qjz9zk</owner>
   <summary>
     The reason why the Multidevice setup screen is skipped in OOBE. Recorded
     when determining that the screen should be skipped. This metric breaks down
@@ -1344,8 +1344,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: Core metric for monitoring OOBE flow regressions.
     go/oobe-cmp-dd -->
 
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Whether {OOBELegacyScreenName} screen was shown or not. Recorded before
     showing screen.
@@ -1355,8 +1355,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.StepShownStatus2.{CommonScreenName}.{OnboardingType}"
     enum="BooleanShown" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether {CommonScreenName} screen was shown or not. Recorded before showing
     screen.
@@ -1371,8 +1371,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.StepShownStatus2.{OOBEOnlyScreenName}"
     enum="BooleanShown" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether {OOBEOnlyScreenName} screen was shown or not. Recorded before
     showing screen.
@@ -1386,8 +1386,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.Behavior" enum="SyncConsentBehavior"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Whether the sync consent screen was shown, skipped with sync disabled, or
     skipped with sync enabled. Recorded when the screen is closed. Metrics
@@ -1401,8 +1401,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.IsCapabilityKnown" enum="BooleanKnown"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Indicates whether account capability information is fetched for user when
     SyncConsent screen is shown.
@@ -1414,8 +1414,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.IsMinorUser" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Indicates whether the current user is a minor user (impacted by AADC
     regulations). We cannot use nudge techniques on UI if the user is a minor
@@ -1425,8 +1425,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.LacrosSyncOptIns.DataType.{OsDataType}"
     enum="BooleanEnabled" expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records the selected data type to sync during the OS Sync consent screen in
     OOBE flow with Lacros enabled.
@@ -1444,8 +1444,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.LacrosSyncOptIns.SyncEverything"
     enum="BooleanEnabled" expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Indicate if sync all os types is enabled for the sync consent OOBE when
     Lacros enabled.
@@ -1457,8 +1457,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.LoadingTime" units="ms"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Records the amount of time while waiting for sync engine to be initialized,
     before the SyncConsent screen is shown.
@@ -1470,8 +1470,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.ReviewFollowingSetup"
     enum="BooleanChecked" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Whether the review following setup box is checked. Recorded when user leaves
     SyncConsent screen.
@@ -1480,8 +1480,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.SyncEnabled" enum="BooleanEnabled"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Final state of the sync service at the end of the sync consent OOBE step.
     The dialog may have been shown or skipped (e.g. by enterprise policy). See
@@ -1491,8 +1491,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.SyncConsentScreen.UserChoice"
     enum="SyncConsentUserChoice" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Which button the user clicked on the out-of-box sync consent screen.
     Recorded when the user clicks the button, which also closes the screen.
@@ -1501,8 +1501,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.ThemeSelectionScreen.SelectedTheme" enum="SelectedTheme"
     expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Theme selected from OOBE theme selection screen. Recorded after the next
     button is clicked.
@@ -1511,15 +1511,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.UpdateScreen.CheckTimeout" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>Indicate if update screen exit with update check timeout.</summary>
 </histogram>
 
 <histogram name="OOBE.UpdateScreen.StageTime.{UpdateStage}" units="ms"
     expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Time spent on {UpdateStage} stage of the ChromeOS update. Recorded when the
     stage is done and the next is about to start.
@@ -1529,8 +1529,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.UpdateScreen.UpdateDownloadingTime" units="ms"
     expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Time spent on downloading ChromeOS update when critical updated is found
     during OOBE. Recorded when update is uploaded and ChromeOS device is about
@@ -1540,8 +1540,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.VersionUpdater.UpdateCheckDuration" units="ms"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records the total time it took the version updater to receive a non idle
     state from the update engine.
@@ -1550,8 +1550,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.VersionUpdater.UpdateCheckRetriesCount" units="retries"
     expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Records the total number of retires attempts with VersionUpdater checking
     for update in OOBE (both ConsumerUpdateScreen and CriticalUpdateScreen).
@@ -1561,8 +1561,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="OOBE.VersionUpdater.UpdateEngineOperation.{UpdateEngineOperationType}"
     enum="UpdateEngineOperation" expires_after="2026-04-01">
-  <owner>bchikhaoui@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bchikhaoui@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Recorded the update engine operation received during OOBE when the operation
     type is {UpdateEngineOperationType}.
@@ -1577,8 +1577,8 @@ chromium-metrics-reviews@google.com.
 <!-- expires-never: Core metric for monitoring OOBE flow regressions.
     go/oobe-cmp-dd -->
 
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Time required for ChromeOS to load the First Run WebUI (i.e. out-of-box
     experience). Recorded at most once per Chrome lifetime (if OOBE is shown).
@@ -1587,8 +1587,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.WebViewLoader.FirstLoadResult.{WebViewID}"
     enum="OobeWebViewLoadResult" expires_after="2026-04-01">
-  <owner>osamafathy@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>osamafathy@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Records the first result of loading the webview {WebViewID} in OOBE flow.
     This metric is emitted every time a webview in OOBE is loaded using OOBE
@@ -1608,8 +1608,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.WelcomeScreen.A11yUserActions"
     enum="WelcomeScreenA11yUserAction" expires_after="2026-04-01">
-  <owner>dkuzmin@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>dkuzmin@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Measures usage of the accessibility options on the welcome screen during
     OOBE. Recorded when user enables or disables any of the accessibility
@@ -1619,8 +1619,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.WelcomeScreen.AcceptChromeVoxHint" enum="BooleanEnabled"
     expires_after="2026-04-01">
-  <owner>akihiroota@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>akihiroota@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the user accepted the ChromeVox hint. Recorded when the user
     interacts with the ChromeVox hint dialog.
@@ -1629,8 +1629,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.WelcomeScreen.ChromeVoxHintSpokenSuccess"
     enum="BooleanEnabled" expires_after="2026-04-01">
-  <owner>akihiroota@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>akihiroota@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the ChromeVox hint was successfully spoken. Recorded when the
     ChromeVox hint dialog is shown.
@@ -1642,8 +1642,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="OOBE.WelcomeScreen.UserChangedLocale" enum="Boolean"
     expires_after="2026-04-01">
-  <owner>bohdanty@google.com</owner>
-  <owner>cros-oobe@google.com</owner>
+  <owner>bohdanty@9oo91e.qjz9zk</owner>
+  <owner>cros-oobe@9oo91e.qjz9zk</owner>
   <summary>
     Whether or not the user changed the language on the Welcome Screen. Records
     when the user leaves the Welcome Screen if they have changed the locale in

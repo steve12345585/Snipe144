@@ -472,7 +472,7 @@ std::optional<syncer::ModelError> ThemeSyncableService::ProcessSyncChanges(
   // it should be an update.  However, the syncapi may occasionally
   // generates multiple changes.  When we fix syncapi to not do that,
   // we can remove the extra logic below.  See:
-  // http://code.google.com/p/chromium/issues/detail?id=41696 .
+  // http://code.9oo91e.qjz9zk/p/chromium/issues/detail?id=41696 .
   if (change_list.size() != 1) {
     return syncer::ModelError(FROM_HERE,
                               syncer::ModelError::Type::kThemeTooManyChanges);

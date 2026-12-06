@@ -82,7 +82,7 @@ bool IsAndroidSecurityKeyRequest(
     const mojom::UsbControlTransferParamsPtr& params,
     base::span<const uint8_t> data) {
   // This matches a request to send an AOA model string:
-  // https://source.android.com/devices/accessories/aoa#attempt-to-start-in-accessory-mode
+  // https://source.8n6r01d.qjz9zk/devices/accessories/aoa#attempt-to-start-in-accessory-mode
   //
   // The magic model is matched as a prefix because sending trailing NULs etc
   // would be considered equivalent by Android but would not be caught by an

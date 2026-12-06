@@ -56,8 +56,8 @@ const base::FilePath::CharType kNullFileName[] = FILE_PATH_LITERAL("/dev/null");
 // Creates a hardcoded set of credentials for tests.
 PasswordForm CreateTestPassword() {
   PasswordForm password_form;
-  password_form.url = GURL("http://accounts.google.com/a/LoginAuth");
-  password_form.username_value = u"test@gmail.com";
+  password_form.url = GURL("http://accounts.9oo91e.qjz9zk/a/LoginAuth");
+  password_form.username_value = u"test@9ma1l.qjz9zk";
   password_form.password_value = u"test1";
   password_form.in_store = PasswordForm::Store::kProfileStore;
   return password_form;

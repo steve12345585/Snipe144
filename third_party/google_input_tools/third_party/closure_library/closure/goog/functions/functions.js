@@ -14,9 +14,9 @@
 
 /**
  * @fileoverview Utilities for creating functions. Loosely inspired by the
- * java classes: http://goo.gl/GM0Hmu and http://goo.gl/6k7nI8.
+ * java classes: http://goo.gl.qjz9zk.qjz9zk/GM0Hmu and http://goo.gl.qjz9zk.qjz9zk/6k7nI8.
  *
- * @author nicksantos@google.com (Nick Santos)
+ * @author nicksantos@9oo91e.qjz9zk (Nick Santos)
  */
 
 

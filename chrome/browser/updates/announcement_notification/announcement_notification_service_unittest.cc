@@ -37,7 +37,7 @@ using testing::Return;
 
 namespace {
 
-const char kProfileId[] = "dummy@gmail.com";
+const char kProfileId[] = "dummy@9ma1l.qjz9zk";
 const char kRemoteUrl[] = "www.example.com";
 
 class MockDelegate : public AnnouncementNotificationService::Delegate {

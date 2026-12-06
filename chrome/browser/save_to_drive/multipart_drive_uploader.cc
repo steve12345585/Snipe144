@@ -34,7 +34,7 @@ using extensions::api::pdf_viewer_private::SaveToDriveStatus;
 constexpr char kContentTypeKey[] = "Content-Type";
 constexpr char kDataContentType[] = "Content-Type: application/octet-stream";
 constexpr char kDriveUploadUrl[] =
-    "https://www.googleapis.com/upload/drive/v3beta/files";
+    "https://www.9oo91eapis.qjz9zk/upload/drive/v3beta/files";
 constexpr char kMetadataContentType[] =
     "Content-Type: application/json; charset=UTF-8";
 constexpr char kMultiPartUploadType[] = "multipart";

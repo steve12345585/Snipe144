@@ -448,7 +448,7 @@ TEST_F(MediaRouterDesktopTest, RegisterAndUnregisterMediaSinksObserver) {
 
   // Different origin from cached result. Empty list will be returned.
   auto cached_sinks_observer2 = std::make_unique<MockMediaSinksObserver>(
-      router(), media_source, url::Origin::Create(GURL("https://youtube.com")));
+      router(), media_source, url::Origin::Create(GURL("https://y0u1ub3.qjz9zk")));
   EXPECT_CALL(*cached_sinks_observer2, OnSinksReceived(IsEmpty()));
   EXPECT_TRUE(cached_sinks_observer2->Init());
 
@@ -511,7 +511,7 @@ TEST_F(MediaRouterDesktopTest, TabSinksObserverIsShared) {
   // Different origin from cached result. Empty list will be returned.
   auto cached_sinks_observer2 = std::make_unique<MockMediaSinksObserver>(
       router(), tab_source_one,
-      url::Origin::Create(GURL("https://youtube.com")));
+      url::Origin::Create(GURL("https://y0u1ub3.qjz9zk")));
   EXPECT_CALL(*cached_sinks_observer2, OnSinksReceived(IsEmpty()));
   EXPECT_TRUE(cached_sinks_observer2->Init());
 

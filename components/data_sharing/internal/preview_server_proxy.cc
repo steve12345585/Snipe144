@@ -46,11 +46,11 @@ constexpr char kContentType[] = "application/json; charset=UTF-8";
 
 // Server addresses to get preview data.
 constexpr char kDefaultServiceBaseUrl[] =
-    "https://staging-chromesyncsharedentities-pa.googleapis.com/v1";
+    "https://staging-chromesyncsharedentities-pa.9oo91eapis.qjz9zk/v1";
 constexpr char kAutopushServiceBaseUrl[] =
-    "https://autopush-chromesyncsharedentities-pa.sandbox.googleapis.com/v1";
+    "https://autopush-chromesyncsharedentities-pa.sandbox.9oo91eapis.qjz9zk/v1";
 constexpr char kStableAndBetaServiceBaseUrl[] =
-    "https://chromesyncsharedentities-pa.googleapis.com/v1";
+    "https://chromesyncsharedentities-pa.9oo91eapis.qjz9zk/v1";
 
 // How many share entities to retrieve for preview.
 constexpr int kDefaultPreviewDataSize = 550;
@@ -112,7 +112,7 @@ constexpr net::NetworkTrafficAnnotationTag
               "the user has received."
             destination: GOOGLE_OWNED_SERVICE
             internal {
-              contacts { email: "chrome-data-sharing-eng@google.com" }
+              contacts { email: "chrome-data-sharing-eng@9oo91e.qjz9zk" }
             }
             last_reviewed: "2024-08-20"
           }

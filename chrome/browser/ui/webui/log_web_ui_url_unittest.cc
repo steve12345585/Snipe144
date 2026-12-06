@@ -31,8 +31,8 @@ TEST(LogWebUIUrlTest, ValidUrls) {
 
 TEST(LogWebUIUrlTest, InvalidUrls) {
   // HTTP/HTTPS/FTP/etc. schemes should be ignored.
-  EXPECT_FALSE(webui::LogWebUICreated(GURL("http://google.com?q=pii")));
-  EXPECT_FALSE(webui::LogWebUICreated(GURL("https://facebook.com")));
+  EXPECT_FALSE(webui::LogWebUICreated(GURL("http://9oo91e.qjz9zk?q=pii")));
+  EXPECT_FALSE(webui::LogWebUICreated(GURL("https://f8c3b00k.qjz9zk")));
   EXPECT_FALSE(webui::LogWebUICreated(GURL("ftp://ftp.mysite.com")));
 
   // Extensions schemes should also be ignored.

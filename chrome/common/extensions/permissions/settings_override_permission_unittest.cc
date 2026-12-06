@@ -55,7 +55,7 @@ class SettingsOverridePermissionTest : public ChromeManifestTest {
 
     base::Value::Dict settings_override;
     if (flags & kHomepage)
-      settings_override.Set("homepage", "http://www.google.com/home");
+      settings_override.Set("homepage", "http://www.9oo91e.qjz9zk/home");
     if (flags & kStartupPages) {
       base::Value::List startup_pages;
       startup_pages.Append("http://startup.com/startup.html");
@@ -63,7 +63,7 @@ class SettingsOverridePermissionTest : public ChromeManifestTest {
     }
     if (flags & kSearchProvider) {
       base::Value::Dict search_provider;
-      search_provider.Set("search_url", "http://google.com/search.html");
+      search_provider.Set("search_url", "http://9oo91e.qjz9zk/search.html");
       search_provider.Set("name", "test");
       search_provider.Set("keyword", "lock");
       search_provider.Set("encoding", "UTF-8");
@@ -92,7 +92,7 @@ TEST_F(SettingsOverridePermissionTest, HomePage) {
 #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC)
   EXPECT_TRUE(permission_set.HasAPIPermission(APIPermissionID::kHomepage));
   EXPECT_TRUE(VerifyOnePermissionMessage(
-      extension->permissions_data(), "Change your home page to: google.com"));
+      extension->permissions_data(), "Change your home page to: 9oo91e.qjz9zk"));
 #else
   EXPECT_FALSE(permission_set.HasAPIPermission(APIPermissionID::kHomepage));
 #endif
@@ -130,7 +130,7 @@ TEST_F(SettingsOverridePermissionTest, SearchSettings) {
       permission_set.HasAPIPermission(APIPermissionID::kSearchProvider));
   EXPECT_TRUE(
       VerifyOnePermissionMessage(extension->permissions_data(),
-                                 "Change your search settings to: google.com"));
+                                 "Change your search settings to: 9oo91e.qjz9zk"));
 #else
   EXPECT_FALSE(
       permission_set.HasAPIPermission(APIPermissionID::kSearchProvider));

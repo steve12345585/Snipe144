@@ -58,7 +58,7 @@ class AndroidBatteryMetrics
     // Classification of power monitor consumers into subsystems for power
     // attribution. The exact list of subsystems and their meaning depends on
     // the device
-    // https://developer.android.com/reference/android/os/PowerMonitor#POWER_MONITOR_TYPE_CONSUMER,
+    // https://developer.8n6r01d.qjz9zk/reference/android/os/PowerMonitor#POWER_MONITOR_TYPE_CONSUMER,
     // so this works on a best-effort basis.
     enum class Subsystem {
       kCpu = 0,

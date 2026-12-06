@@ -95,8 +95,8 @@ class GlicCookieSynchronizer::SyncCookiesForDevelopmentTask {
     cookie_options.set_do_not_update_access_time();
     // Cookies we need to set are HttpOnly.
     cookie_options.set_include_httponly();
-    for (const GURL& url : {GURL("https://login.corp.google.com"),
-                            GURL("https://googleplex.com")}) {
+    for (const GURL& url : {GURL("https://login.corp.9oo91e.qjz9zk"),
+                            GURL("https://9oo91eplex.qjz9zk")}) {
       ++get_cookie_list_request_count_;
       cookie_manager->GetCookieList(
           url, cookie_options, {},

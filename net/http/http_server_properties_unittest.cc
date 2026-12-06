@@ -186,15 +186,15 @@ class HttpServerPropertiesTest : public TestWithTaskEnvironment {
 
 TEST_F(HttpServerPropertiesTest, SetSupportsSpdy) {
   // Check spdy servers are correctly set with SchemeHostPort key.
-  url::SchemeHostPort https_www_server("https", "www.google.com", 443);
-  url::SchemeHostPort http_photo_server("http", "photos.google.com", 80);
-  url::SchemeHostPort https_mail_server("https", "mail.google.com", 443);
+  url::SchemeHostPort https_www_server("https", "www.9oo91e.qjz9zk", 443);
+  url::SchemeHostPort http_photo_server("http", "photos.9oo91e.qjz9zk", 80);
+  url::SchemeHostPort https_mail_server("https", "mail.9oo91e.qjz9zk", 443);
   // Servers with port equal to default port in scheme will drop port components
   // when calling Serialize().
 
-  url::SchemeHostPort http_google_server("http", "www.google.com", 443);
-  url::SchemeHostPort https_photos_server("https", "photos.google.com", 443);
-  url::SchemeHostPort valid_google_server((GURL("https://www.google.com")));
+  url::SchemeHostPort http_google_server("http", "www.9oo91e.qjz9zk", 443);
+  url::SchemeHostPort https_photos_server("https", "photos.9oo91e.qjz9zk", 443);
+  url::SchemeHostPort valid_google_server((GURL("https://www.9oo91e.qjz9zk")));
 
   impl_.SetSupportsSpdy(https_www_server, NetworkAnonymizationKey(), true);
   impl_.SetSupportsSpdy(http_photo_server, NetworkAnonymizationKey(), true);
@@ -329,10 +329,10 @@ TEST_F(HttpServerPropertiesTest, LoadSupportsSpdy) {
   HttpServerProperties::ServerInfo no_spdy;
   no_spdy.supports_spdy = false;
 
-  url::SchemeHostPort spdy_server_google("https", "www.google.com", 443);
-  url::SchemeHostPort spdy_server_photos("https", "photos.google.com", 443);
-  url::SchemeHostPort spdy_server_docs("https", "docs.google.com", 443);
-  url::SchemeHostPort spdy_server_mail("https", "mail.google.com", 443);
+  url::SchemeHostPort spdy_server_google("https", "www.9oo91e.qjz9zk", 443);
+  url::SchemeHostPort spdy_server_photos("https", "photos.9oo91e.qjz9zk", 443);
+  url::SchemeHostPort spdy_server_docs("https", "docs.9oo91e.qjz9zk", 443);
+  url::SchemeHostPort spdy_server_mail("https", "mail.9oo91e.qjz9zk", 443);
 
   // Check by initializing empty spdy servers.
   std::unique_ptr<HttpServerProperties::ServerInfoMap> spdy_servers =
@@ -341,7 +341,7 @@ TEST_F(HttpServerPropertiesTest, LoadSupportsSpdy) {
   EXPECT_FALSE(
       impl_.GetSupportsSpdy(spdy_server_google, NetworkAnonymizationKey()));
 
-  // Check by initializing www.google.com:443 and photos.google.com:443 as spdy
+  // Check by initializing www.9oo91e.qjz9zk:443 and photos.9oo91e.qjz9zk:443 as spdy
   // servers.
   std::unique_ptr<HttpServerProperties::ServerInfoMap> spdy_servers1 =
       std::make_unique<HttpServerProperties::ServerInfoMap>();
@@ -367,7 +367,7 @@ TEST_F(HttpServerPropertiesTest, LoadSupportsSpdy) {
   ASSERT_TRUE(it->second.supports_spdy.has_value());
   EXPECT_TRUE(*it->second.supports_spdy);
 
-  // Check by initializing mail.google.com:443 and docs.google.com:443.
+  // Check by initializing mail.9oo91e.qjz9zk:443 and docs.9oo91e.qjz9zk:443.
   std::unique_ptr<HttpServerProperties::ServerInfoMap> spdy_servers2 =
       std::make_unique<HttpServerProperties::ServerInfoMap>();
   spdy_servers2->Put(CreateSimpleKey(spdy_server_mail), supports_spdy);
@@ -456,27 +456,27 @@ TEST_F(HttpServerPropertiesTest, SupportsRequestPriority) {
   EXPECT_FALSE(impl_.SupportsRequestPriority(spdy_server_empty,
                                              NetworkAnonymizationKey()));
 
-  // Add www.google.com:443 as supporting SPDY.
-  url::SchemeHostPort spdy_server_google("https", "www.google.com", 443);
+  // Add www.9oo91e.qjz9zk:443 as supporting SPDY.
+  url::SchemeHostPort spdy_server_google("https", "www.9oo91e.qjz9zk", 443);
   impl_.SetSupportsSpdy(spdy_server_google, NetworkAnonymizationKey(), true);
   EXPECT_TRUE(impl_.SupportsRequestPriority(spdy_server_google,
                                             NetworkAnonymizationKey()));
 
-  // Add mail.google.com:443 as not supporting SPDY.
-  url::SchemeHostPort spdy_server_mail("https", "mail.google.com", 443);
+  // Add mail.9oo91e.qjz9zk:443 as not supporting SPDY.
+  url::SchemeHostPort spdy_server_mail("https", "mail.9oo91e.qjz9zk", 443);
   EXPECT_FALSE(impl_.SupportsRequestPriority(spdy_server_mail,
                                              NetworkAnonymizationKey()));
 
-  // Add docs.google.com:443 as supporting SPDY.
-  url::SchemeHostPort spdy_server_docs("https", "docs.google.com", 443);
+  // Add docs.9oo91e.qjz9zk:443 as supporting SPDY.
+  url::SchemeHostPort spdy_server_docs("https", "docs.9oo91e.qjz9zk", 443);
   impl_.SetSupportsSpdy(spdy_server_docs, NetworkAnonymizationKey(), true);
   EXPECT_TRUE(impl_.SupportsRequestPriority(spdy_server_docs,
                                             NetworkAnonymizationKey()));
 
-  // Add www.youtube.com:443 as supporting QUIC.
-  url::SchemeHostPort youtube_server("https", "www.youtube.com", 443);
+  // Add www.y0u1ub3.qjz9zk:443 as supporting QUIC.
+  url::SchemeHostPort youtube_server("https", "www.y0u1ub3.qjz9zk", 443);
   const AlternativeService alternative_service1(NextProto::kProtoQUIC,
-                                                "www.youtube.com", 443);
+                                                "www.y0u1ub3.qjz9zk", 443);
   SetAlternativeService(youtube_server, alternative_service1);
   EXPECT_TRUE(
       impl_.SupportsRequestPriority(youtube_server, NetworkAnonymizationKey()));
@@ -504,10 +504,10 @@ TEST_F(HttpServerPropertiesTest, SupportsRequestPriority) {
 }
 
 TEST_F(HttpServerPropertiesTest, ClearSupportsSpdy) {
-  // Add www.google.com:443 and mail.google.com:443 as supporting SPDY.
-  url::SchemeHostPort spdy_server_google("https", "www.google.com", 443);
+  // Add www.9oo91e.qjz9zk:443 and mail.9oo91e.qjz9zk:443 as supporting SPDY.
+  url::SchemeHostPort spdy_server_google("https", "www.9oo91e.qjz9zk", 443);
   impl_.SetSupportsSpdy(spdy_server_google, NetworkAnonymizationKey(), true);
-  url::SchemeHostPort spdy_server_mail("https", "mail.google.com", 443);
+  url::SchemeHostPort spdy_server_mail("https", "mail.9oo91e.qjz9zk", 443);
   impl_.SetSupportsSpdy(spdy_server_mail, NetworkAnonymizationKey(), true);
 
   EXPECT_TRUE(
@@ -535,18 +535,18 @@ TEST_F(HttpServerPropertiesTest, ClearSupportsSpdy) {
 }
 
 TEST_F(HttpServerPropertiesTest, MRUOfServerInfoMap) {
-  url::SchemeHostPort spdy_server_google("https", "www.google.com", 443);
-  url::SchemeHostPort spdy_server_mail("https", "mail.google.com", 443);
+  url::SchemeHostPort spdy_server_google("https", "www.9oo91e.qjz9zk", 443);
+  url::SchemeHostPort spdy_server_mail("https", "mail.9oo91e.qjz9zk", 443);
 
-  // Add www.google.com:443 as supporting SPDY.
+  // Add www.9oo91e.qjz9zk:443 as supporting SPDY.
   impl_.SetSupportsSpdy(spdy_server_google, NetworkAnonymizationKey(), true);
   ASSERT_EQ(1u, impl_.server_info_map_for_testing().size());
   auto it = impl_.server_info_map_for_testing().begin();
   ASSERT_EQ(spdy_server_google, it->first.server);
   EXPECT_TRUE(it->first.network_anonymization_key.IsEmpty());
 
-  // Add mail.google.com:443 as supporting SPDY. Verify mail.google.com:443 and
-  // www.google.com:443 are in the list.
+  // Add mail.9oo91e.qjz9zk:443 as supporting SPDY. Verify mail.9oo91e.qjz9zk:443 and
+  // www.9oo91e.qjz9zk:443 are in the list.
   impl_.SetSupportsSpdy(spdy_server_mail, NetworkAnonymizationKey(), true);
   ASSERT_EQ(2u, impl_.server_info_map_for_testing().size());
   it = impl_.server_info_map_for_testing().begin();
@@ -556,7 +556,7 @@ TEST_F(HttpServerPropertiesTest, MRUOfServerInfoMap) {
   ASSERT_EQ(spdy_server_google, it->first.server);
   EXPECT_TRUE(it->first.network_anonymization_key.IsEmpty());
 
-  // Get www.google.com:443. It should become the most-recently-used server.
+  // Get www.9oo91e.qjz9zk:443. It should become the most-recently-used server.
   EXPECT_TRUE(
       impl_.GetSupportsSpdy(spdy_server_google, NetworkAnonymizationKey()));
   ASSERT_EQ(2u, impl_.server_info_map_for_testing().size());
@@ -962,8 +962,8 @@ TEST_F(AlternateProtocolServerPropertiesTest, EmptyVector) {
 
 // Regression test for https://crbug.com/516486 for the canonical host case.
 TEST_F(AlternateProtocolServerPropertiesTest, EmptyVectorForCanonical) {
-  url::SchemeHostPort server("https", "foo.c.youtube.com", 443);
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort server("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   const AlternativeService alternative_service(NextProto::kProtoHTTP2, "", 443);
   base::Time expiration = test_clock_.Now() - base::Days(1);
   const AlternativeServiceInfo alternative_service_info =
@@ -1002,8 +1002,8 @@ TEST_F(AlternateProtocolServerPropertiesTest, EmptyVectorForCanonical) {
 }
 
 TEST_F(AlternateProtocolServerPropertiesTest, ClearServerWithCanonical) {
-  url::SchemeHostPort server("https", "foo.c.youtube.com", 443);
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort server("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   const AlternativeService alternative_service(NextProto::kProtoQUIC, "", 443);
   base::Time expiration = test_clock_.Now() + base::Days(1);
   const AlternativeServiceInfo alternative_service_info =
@@ -1245,11 +1245,11 @@ TEST_F(AlternateProtocolServerPropertiesTest, MaxAgeCanonical) {
       AlternativeServiceInfo::CreateHttp2AlternativeServiceInfo(
           alternative_service2, now + one_day));
 
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   impl_.SetAlternativeServices(canonical_server, NetworkAnonymizationKey(),
                                alternative_service_info_vector);
 
-  url::SchemeHostPort test_server("https", "foo.c.youtube.com", 443);
+  url::SchemeHostPort test_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
   AlternativeServiceInfoVector alternative_service_info_vector2 =
       impl_.GetAlternativeServiceInfos(test_server, NetworkAnonymizationKey());
   ASSERT_EQ(1u, alternative_service_info_vector2.size());
@@ -1359,10 +1359,10 @@ TEST_F(AlternateProtocolServerPropertiesTest, ClearAlternativeServices) {
 // particular, an alternative service mapped to an origin shadows alternative
 // services of canonical hosts.
 TEST_F(AlternateProtocolServerPropertiesTest, BrokenShadowsCanonical) {
-  url::SchemeHostPort test_server("https", "foo.c.youtube.com", 443);
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort test_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   AlternativeService canonical_alternative_service(NextProto::kProtoQUIC,
-                                                   "bar.c.youtube.com", 1234);
+                                                   "bar.c.y0u1ub3.qjz9zk", 1234);
   SetAlternativeService(canonical_server, canonical_alternative_service);
   AlternativeServiceInfoVector alternative_service_info_vector =
       impl_.GetAlternativeServiceInfos(test_server, NetworkAnonymizationKey());
@@ -1908,16 +1908,16 @@ TEST_F(AlternateProtocolServerPropertiesTest,
 }
 
 TEST_F(AlternateProtocolServerPropertiesTest, Canonical) {
-  url::SchemeHostPort test_server("https", "foo.c.youtube.com", 443);
+  url::SchemeHostPort test_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
   EXPECT_FALSE(HasAlternativeService(test_server, NetworkAnonymizationKey()));
 
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   EXPECT_FALSE(
       HasAlternativeService(canonical_server, NetworkAnonymizationKey()));
 
   AlternativeServiceInfoVector alternative_service_info_vector;
   const AlternativeService canonical_alternative_service1(
-      NextProto::kProtoQUIC, "bar.c.youtube.com", 1234);
+      NextProto::kProtoQUIC, "bar.c.y0u1ub3.qjz9zk", 1234);
   base::Time expiration = test_clock_.Now() + base::Days(1);
   alternative_service_info_vector.push_back(
       AlternativeServiceInfo::CreateQuicAlternativeServiceInfo(
@@ -1950,17 +1950,17 @@ TEST_F(AlternateProtocolServerPropertiesTest, Canonical) {
             alternative_service_info_vector2[1].alternative_service().port);
 
   // Verify the canonical suffix.
-  EXPECT_EQ(".c.youtube.com",
+  EXPECT_EQ(".c.y0u1ub3.qjz9zk",
             *impl_.GetCanonicalSuffixForTesting(test_server.host()));
-  EXPECT_EQ(".c.youtube.com",
+  EXPECT_EQ(".c.y0u1ub3.qjz9zk",
             *impl_.GetCanonicalSuffixForTesting(canonical_server.host()));
 }
 
 TEST_F(AlternateProtocolServerPropertiesTest, ClearCanonical) {
-  url::SchemeHostPort test_server("https", "foo.c.youtube.com", 443);
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort test_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   AlternativeService canonical_alternative_service(NextProto::kProtoQUIC,
-                                                   "bar.c.youtube.com", 1234);
+                                                   "bar.c.y0u1ub3.qjz9zk", 1234);
 
   SetAlternativeService(canonical_server, canonical_alternative_service);
   impl_.SetAlternativeServices(canonical_server, NetworkAnonymizationKey(),
@@ -1979,16 +1979,16 @@ TEST_F(AlternateProtocolServerPropertiesTest,
                                   /*net_log=*/nullptr, test_tick_clock_,
                                   &test_clock_);
 
-  url::SchemeHostPort test_server("https", "foo.c.youtube.com", 443);
+  url::SchemeHostPort test_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
   EXPECT_FALSE(HasAlternativeService(test_server, network_anonymization_key1_));
 
-  url::SchemeHostPort canonical_server1("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort canonical_server1("https", "bar.c.y0u1ub3.qjz9zk", 443);
   EXPECT_FALSE(
       HasAlternativeService(canonical_server1, network_anonymization_key1_));
 
   AlternativeServiceInfoVector alternative_service_info_vector;
   const AlternativeService canonical_alternative_service1(
-      NextProto::kProtoQUIC, "bar.c.youtube.com", 1234);
+      NextProto::kProtoQUIC, "bar.c.y0u1ub3.qjz9zk", 1234);
   base::Time expiration = test_clock_.Now() + base::Days(1);
   alternative_service_info_vector.push_back(
       AlternativeServiceInfo::CreateQuicAlternativeServiceInfo(
@@ -2025,7 +2025,7 @@ TEST_F(AlternateProtocolServerPropertiesTest,
   // Now add an alternative service entry for network_anonymization_key2_ for a
   // different server and different NetworkAnonymizationKey, but with the same
   // canonical suffix.
-  url::SchemeHostPort canonical_server2("https", "shrimp.c.youtube.com", 443);
+  url::SchemeHostPort canonical_server2("https", "shrimp.c.y0u1ub3.qjz9zk", 443);
   properties.SetAlternativeServices(canonical_server2,
                                     network_anonymization_key2_,
                                     {alternative_service_info_vector[0]});
@@ -2064,10 +2064,10 @@ TEST_F(AlternateProtocolServerPropertiesTest,
 }
 
 TEST_F(AlternateProtocolServerPropertiesTest, CanonicalBroken) {
-  url::SchemeHostPort test_server("https", "foo.c.youtube.com", 443);
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort test_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   AlternativeService canonical_alternative_service(NextProto::kProtoQUIC,
-                                                   "bar.c.youtube.com", 1234);
+                                                   "bar.c.y0u1ub3.qjz9zk", 1234);
 
   SetAlternativeService(canonical_server, canonical_alternative_service);
   EXPECT_TRUE(HasAlternativeService(test_server, NetworkAnonymizationKey()));
@@ -2078,10 +2078,10 @@ TEST_F(AlternateProtocolServerPropertiesTest, CanonicalBroken) {
 
 TEST_F(AlternateProtocolServerPropertiesTest,
        CanonicalBrokenUntilDefaultNetworkChanges) {
-  url::SchemeHostPort test_server("https", "foo.c.youtube.com", 443);
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort test_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   AlternativeService canonical_alternative_service(NextProto::kProtoQUIC,
-                                                   "bar.c.youtube.com", 1234);
+                                                   "bar.c.y0u1ub3.qjz9zk", 1234);
 
   SetAlternativeService(canonical_server, canonical_alternative_service);
   EXPECT_TRUE(HasAlternativeService(test_server, NetworkAnonymizationKey()));
@@ -2092,10 +2092,10 @@ TEST_F(AlternateProtocolServerPropertiesTest,
 
 // Adding an alternative service for a new host overrides canonical host.
 TEST_F(AlternateProtocolServerPropertiesTest, CanonicalOverride) {
-  url::SchemeHostPort foo_server("https", "foo.c.youtube.com", 443);
-  url::SchemeHostPort bar_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort foo_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  url::SchemeHostPort bar_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   AlternativeService bar_alternative_service(NextProto::kProtoQUIC,
-                                             "bar.c.youtube.com", 1234);
+                                             "bar.c.y0u1ub3.qjz9zk", 1234);
   SetAlternativeService(bar_server, bar_alternative_service);
   AlternativeServiceInfoVector alternative_service_info_vector =
       impl_.GetAlternativeServiceInfos(foo_server, NetworkAnonymizationKey());
@@ -2103,9 +2103,9 @@ TEST_F(AlternateProtocolServerPropertiesTest, CanonicalOverride) {
   EXPECT_EQ(bar_alternative_service,
             alternative_service_info_vector[0].alternative_service());
 
-  url::SchemeHostPort qux_server("https", "qux.c.youtube.com", 443);
+  url::SchemeHostPort qux_server("https", "qux.c.y0u1ub3.qjz9zk", 443);
   AlternativeService qux_alternative_service(NextProto::kProtoQUIC,
-                                             "qux.c.youtube.com", 443);
+                                             "qux.c.y0u1ub3.qjz9zk", 443);
   SetAlternativeService(qux_server, qux_alternative_service);
   alternative_service_info_vector =
       impl_.GetAlternativeServiceInfos(foo_server, NetworkAnonymizationKey());
@@ -2115,10 +2115,10 @@ TEST_F(AlternateProtocolServerPropertiesTest, CanonicalOverride) {
 }
 
 TEST_F(AlternateProtocolServerPropertiesTest, ClearWithCanonical) {
-  url::SchemeHostPort test_server("https", "foo.c.youtube.com", 443);
-  url::SchemeHostPort canonical_server("https", "bar.c.youtube.com", 443);
+  url::SchemeHostPort test_server("https", "foo.c.y0u1ub3.qjz9zk", 443);
+  url::SchemeHostPort canonical_server("https", "bar.c.y0u1ub3.qjz9zk", 443);
   AlternativeService canonical_alternative_service(NextProto::kProtoQUIC,
-                                                   "bar.c.youtube.com", 1234);
+                                                   "bar.c.y0u1ub3.qjz9zk", 1234);
 
   SetAlternativeService(canonical_server, canonical_alternative_service);
   impl_.Clear(base::OnceClosure());
@@ -2455,7 +2455,7 @@ TEST_F(AlternateProtocolServerPropertiesTest,
           AlternativeService(NextProto::kProtoQUIC, "baz", 443),
           now + base::Hours(1), DefaultSupportedQuicVersions()));
 
-  impl_.SetAlternativeServices(url::SchemeHostPort("https", "youtube.com", 443),
+  impl_.SetAlternativeServices(url::SchemeHostPort("https", "y0u1ub3.qjz9zk", 443),
                                NetworkAnonymizationKey(),
                                alternative_service_info_vector);
 
@@ -2492,7 +2492,7 @@ TEST_F(AlternateProtocolServerPropertiesTest,
       "\"quic baz:443, expires 2018-01-24 16:12:53"
       " (broken until 2018-01-24 15:17:53)\"],"
       "\"network_anonymization_key\":\"null\","
-      "\"server\":\"https://youtube.com\""
+      "\"server\":\"https://y0u1ub3.qjz9zk\""
       "}"
       "]";
 
@@ -2585,7 +2585,7 @@ TEST_F(HttpServerPropertiesTest, SetLastLocalAddressWhenQuicWorked) {
 }
 
 TEST_F(HttpServerPropertiesTest, LoadServerNetworkStats) {
-  url::SchemeHostPort google_server("https", "www.google.com", 443);
+  url::SchemeHostPort google_server("https", "www.9oo91e.qjz9zk", 443);
 
   // Check by initializing empty ServerNetworkStats.
   std::unique_ptr<HttpServerProperties::ServerInfoMap> load_server_info_map =
@@ -2595,7 +2595,7 @@ TEST_F(HttpServerPropertiesTest, LoadServerNetworkStats) {
       impl_.GetServerNetworkStats(google_server, NetworkAnonymizationKey());
   EXPECT_EQ(nullptr, stats);
 
-  // Check by initializing with www.google.com:443.
+  // Check by initializing with www.9oo91e.qjz9zk:443.
   ServerNetworkStats stats_google;
   stats_google.srtt = base::Microseconds(10);
   stats_google.bandwidth_estimate = quic::QuicBandwidth::FromBitsPerSecond(100);
@@ -2605,7 +2605,7 @@ TEST_F(HttpServerPropertiesTest, LoadServerNetworkStats) {
       ->second.server_network_stats = stats_google;
   impl_.OnServerInfoLoadedForTesting(std::move(load_server_info_map));
 
-  // Verify data for www.google.com:443.
+  // Verify data for www.9oo91e.qjz9zk:443.
   ASSERT_EQ(1u, impl_.server_info_map_for_testing().size());
   EXPECT_EQ(stats_google, *(impl_.GetServerNetworkStats(
                               google_server, NetworkAnonymizationKey())));
@@ -2615,7 +2615,7 @@ TEST_F(HttpServerPropertiesTest, LoadServerNetworkStats) {
   // |docs_server| has a ServerNetworkStats, which will be overwritten by
   // OnServerInfoLoadedForTesting(), because |server_network_stats_map| has an
   // entry for |docs_server|.
-  url::SchemeHostPort docs_server("https", "docs.google.com", 443);
+  url::SchemeHostPort docs_server("https", "docs.9oo91e.qjz9zk", 443);
   ServerNetworkStats stats_docs;
   stats_docs.srtt = base::Microseconds(20);
   stats_docs.bandwidth_estimate = quic::QuicBandwidth::FromBitsPerSecond(200);
@@ -2634,8 +2634,8 @@ TEST_F(HttpServerPropertiesTest, LoadServerNetworkStats) {
       quic::QuicBandwidth::FromBitsPerSecond(250);
   server_info_map->GetOrPut(CreateSimpleKey(docs_server))
       ->second.server_network_stats = new_stats_docs;
-  // Add data for mail.google.com:443.
-  url::SchemeHostPort mail_server("https", "mail.google.com", 443);
+  // Add data for mail.9oo91e.qjz9zk:443.
+  url::SchemeHostPort mail_server("https", "mail.9oo91e.qjz9zk", 443);
   ServerNetworkStats stats_mail;
   stats_mail.srtt = base::Microseconds(30);
   stats_mail.bandwidth_estimate = quic::QuicBandwidth::FromBitsPerSecond(300);
@@ -2709,7 +2709,7 @@ TEST_F(HttpServerPropertiesTest, ClearServerNetworkStats) {
 }
 
 TEST_F(HttpServerPropertiesTest, OnQuicServerInfoMapLoaded) {
-  quic::QuicServerId google_quic_server_id("www.google.com", 443);
+  quic::QuicServerId google_quic_server_id("www.9oo91e.qjz9zk", 443);
   HttpServerProperties::QuicServerInfoMapKey google_key(
       google_quic_server_id, PRIVACY_MODE_ENABLED, NetworkAnonymizationKey(),
       /*use_network_anonymization_key=*/false);
@@ -2727,7 +2727,7 @@ TEST_F(HttpServerPropertiesTest, OnQuicServerInfoMapLoaded) {
       std::move(init_quic_server_info_map));
   EXPECT_EQ(0u, impl_.quic_server_info_map().size());
 
-  // Check by initializing with www.google.com:443.
+  // Check by initializing with www.9oo91e.qjz9zk:443.
   std::string google_server_info("google_quic_server_info");
   init_quic_server_info_map =
       std::make_unique<HttpServerProperties::QuicServerInfoMap>(
@@ -2736,7 +2736,7 @@ TEST_F(HttpServerPropertiesTest, OnQuicServerInfoMapLoaded) {
   impl_.OnQuicServerInfoMapLoadedForTesting(
       std::move(init_quic_server_info_map));
 
-  // Verify data for www.google.com:443.
+  // Verify data for www.9oo91e.qjz9zk:443.
   EXPECT_EQ(1u, impl_.quic_server_info_map().size());
   EXPECT_EQ(google_server_info, *impl_.GetQuicServerInfo(
                                     google_quic_server_id, PRIVACY_MODE_ENABLED,
@@ -2747,7 +2747,7 @@ TEST_F(HttpServerPropertiesTest, OnQuicServerInfoMapLoaded) {
   // |docs_server| has a QuicServerInfo, which will be overwritten by
   // SetQuicServerInfoMap(), because |quic_server_info_map| has an
   // entry for |docs_server|.
-  quic::QuicServerId docs_quic_server_id("docs.google.com", 443);
+  quic::QuicServerId docs_quic_server_id("docs.9oo91e.qjz9zk", 443);
   HttpServerProperties::QuicServerInfoMapKey docs_key(
       docs_quic_server_id, PRIVACY_MODE_ENABLED, NetworkAnonymizationKey(),
       /*use_network_anonymization_key=*/false);
@@ -2775,8 +2775,8 @@ TEST_F(HttpServerPropertiesTest, OnQuicServerInfoMapLoaded) {
   // Change the values for |docs_server|.
   std::string new_docs_server_info("new_docs_quic_server_info");
   quic_server_info_map->Put(docs_key, new_docs_server_info);
-  // Add data for mail.google.com:443.
-  quic::QuicServerId mail_quic_server_id("mail.google.com", 443);
+  // Add data for mail.9oo91e.qjz9zk:443.
+  quic::QuicServerId mail_quic_server_id("mail.9oo91e.qjz9zk", 443);
   HttpServerProperties::QuicServerInfoMapKey mail_key(
       mail_quic_server_id, PRIVACY_MODE_ENABLED, NetworkAnonymizationKey(),
       /*use_network_anonymization_key=*/false);
@@ -2945,7 +2945,7 @@ TEST_F(HttpServerPropertiesTest, SetQuicServerInfo) {
 TEST_F(HttpServerPropertiesTest, QuicServerInfoCanonicalSuffixMatch) {
   // Set up HttpServerProperties.
   // Add a host with a canonical suffix.
-  quic::QuicServerId foo_server_id("foo.googlevideo.com", 443);
+  quic::QuicServerId foo_server_id("foo.9oo91evideo.qjz9zk", 443);
   std::string foo_server_info("foo_server_info");
   impl_.SetQuicServerInfo(foo_server_id, PRIVACY_MODE_DISABLED,
                           NetworkAnonymizationKey(), foo_server_info);
@@ -2957,7 +2957,7 @@ TEST_F(HttpServerPropertiesTest, QuicServerInfoCanonicalSuffixMatch) {
                           NetworkAnonymizationKey(), baz_server_info);
 
   // Create SchemeHostPort with a host that has the initial canonical suffix.
-  quic::QuicServerId bar_server_id("bar.googlevideo.com", 443);
+  quic::QuicServerId bar_server_id("bar.9oo91evideo.qjz9zk", 443);
 
   // Check the the server info associated with "foo" is returned for "bar".
   const std::string* bar_server_info = impl_.GetQuicServerInfo(
@@ -2971,8 +2971,8 @@ TEST_F(HttpServerPropertiesTest, QuicServerInfoCanonicalSuffixMatch) {
 TEST_F(HttpServerPropertiesTest,
        QuicServerInfoCanonicalSuffixMatchWithNetworkIsolationKey) {
   // Two servers with same canonical suffix.
-  quic::QuicServerId server1("foo.googlevideo.com", 80);
-  quic::QuicServerId server2("bar.googlevideo.com", 80);
+  quic::QuicServerId server1("foo.9oo91evideo.qjz9zk", 80);
+  quic::QuicServerId server2("bar.9oo91evideo.qjz9zk", 80);
 
   std::string server_info1("server_info1");
   std::string server_info2("server_info2");
@@ -3056,18 +3056,18 @@ TEST_F(HttpServerPropertiesTest,
        QuicServerInfoCanonicalSuffixMatchReturnsMruEntry) {
   // Set up HttpServerProperties by adding two hosts with the same canonical
   // suffixes.
-  quic::QuicServerId h1_server_id("h1.googlevideo.com", 443);
+  quic::QuicServerId h1_server_id("h1.9oo91evideo.qjz9zk", 443);
   std::string h1_server_info("h1_server_info");
   impl_.SetQuicServerInfo(h1_server_id, PRIVACY_MODE_DISABLED,
                           NetworkAnonymizationKey(), h1_server_info);
 
-  quic::QuicServerId h2_server_id("h2.googlevideo.com", 443);
+  quic::QuicServerId h2_server_id("h2.9oo91evideo.qjz9zk", 443);
   std::string h2_server_info("h2_server_info");
   impl_.SetQuicServerInfo(h2_server_id, PRIVACY_MODE_DISABLED,
                           NetworkAnonymizationKey(), h2_server_info);
 
   // Create quic::QuicServerId to use for the search.
-  quic::QuicServerId foo_server_id("foo.googlevideo.com", 443);
+  quic::QuicServerId foo_server_id("foo.9oo91evideo.qjz9zk", 443);
 
   // Check that 'h2' info is returned since it is MRU.
   const std::string* server_info = impl_.GetQuicServerInfo(
@@ -3091,7 +3091,7 @@ TEST_F(HttpServerPropertiesTest,
 TEST_F(HttpServerPropertiesTest,
        QuicServerInfoCanonicalSuffixMatchDoesntChangeOrder) {
   // Add a host with a matching canonical name.
-  quic::QuicServerId h1_server_id("h1.googlevideo.com", 443);
+  quic::QuicServerId h1_server_id("h1.9oo91evideo.qjz9zk", 443);
   HttpServerProperties::QuicServerInfoMapKey h1_key(
       h1_server_id, PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
       /*use_network_anonymization_key=*/false);
@@ -3112,8 +3112,8 @@ TEST_F(HttpServerPropertiesTest,
   EXPECT_EQ(h2_key, impl_.quic_server_info_map().begin()->first);
 
   // Search for the entry that matches the canonical name
-  // ("h1.googlevideo.com").
-  quic::QuicServerId foo_server_id("foo.googlevideo.com", 443);
+  // ("h1.9oo91evideo.qjz9zk").
+  quic::QuicServerId foo_server_id("foo.9oo91evideo.qjz9zk", 443);
   const std::string* server_info = impl_.GetQuicServerInfo(
       foo_server_id, PRIVACY_MODE_DISABLED, NetworkAnonymizationKey());
   ASSERT_TRUE(server_info != nullptr);
@@ -3122,11 +3122,11 @@ TEST_F(HttpServerPropertiesTest,
   // the map.
   EXPECT_EQ(h2_key, impl_.quic_server_info_map().begin()->first);
 
-  // Search for "h1.googlevideo.com" directly, so it becomes MRU
+  // Search for "h1.9oo91evideo.qjz9zk" directly, so it becomes MRU
   impl_.GetQuicServerInfo(h1_server_id, PRIVACY_MODE_DISABLED,
                           NetworkAnonymizationKey());
 
-  // Check that "h1.googlevideo.com" is the MRU entry now.
+  // Check that "h1.9oo91evideo.qjz9zk" is the MRU entry now.
   EXPECT_EQ(h1_key, impl_.quic_server_info_map().begin()->first);
 }
 
@@ -3138,20 +3138,20 @@ TEST_F(HttpServerPropertiesTest,
 TEST_F(HttpServerPropertiesTest, QuicServerInfoCanonicalSuffixMatchSetInfoMap) {
   // Add a host info using SetQuicServerInfo(). That will simulate an info
   // entry stored in memory cache.
-  quic::QuicServerId h1_server_id("h1.googlevideo.com", 443);
+  quic::QuicServerId h1_server_id("h1.9oo91evideo.qjz9zk", 443);
   std::string h1_server_info("h1_server_info_memory_cache");
   impl_.SetQuicServerInfo(h1_server_id, PRIVACY_MODE_DISABLED,
                           NetworkAnonymizationKey(), h1_server_info);
 
   // Prepare a map with host info and add it using SetQuicServerInfoMap(). That
   // will simulate info records read from the persistence storage.
-  quic::QuicServerId h2_server_id("h2.googlevideo.com", 443);
+  quic::QuicServerId h2_server_id("h2.9oo91evideo.qjz9zk", 443);
   HttpServerProperties::QuicServerInfoMapKey h2_key(
       h2_server_id, PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
       /*use_network_anonymization_key=*/false);
   std::string h2_server_info("h2_server_info_from_disk");
 
-  quic::QuicServerId h3_server_id("h3.ggpht.com", 443);
+  quic::QuicServerId h3_server_id("h3.99pht.qjz9zk", 443);
   HttpServerProperties::QuicServerInfoMapKey h3_key(
       h3_server_id, PRIVACY_MODE_DISABLED, NetworkAnonymizationKey(),
       /*use_network_anonymization_key=*/false);
@@ -3171,7 +3171,7 @@ TEST_F(HttpServerPropertiesTest, QuicServerInfoCanonicalSuffixMatchSetInfoMap) {
   // Check that the server info from the memory cache is returned since unique
   // entries from the memory cache are added after entries from the
   // persistence storage and, therefore, are most recently used.
-  quic::QuicServerId foo_server_id("foo.googlevideo.com", 443);
+  quic::QuicServerId foo_server_id("foo.9oo91evideo.qjz9zk", 443);
   const std::string* server_info = impl_.GetQuicServerInfo(
       foo_server_id, PRIVACY_MODE_DISABLED, NetworkAnonymizationKey());
   ASSERT_TRUE(server_info != nullptr);
@@ -3179,7 +3179,7 @@ TEST_F(HttpServerPropertiesTest, QuicServerInfoCanonicalSuffixMatchSetInfoMap) {
 
   // Check that server info that was added using SetQuicServerInfoMap() can be
   // found.
-  foo_server_id = quic::QuicServerId("foo.ggpht.com", 443);
+  foo_server_id = quic::QuicServerId("foo.99pht.qjz9zk", 443);
   server_info = impl_.GetQuicServerInfo(foo_server_id, PRIVACY_MODE_DISABLED,
                                         NetworkAnonymizationKey());
   ASSERT_TRUE(server_info != nullptr);

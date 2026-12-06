@@ -31,9 +31,9 @@ namespace {
 const char* kAllowedDomainAndPathsForEmojiSuggester[][2] = {
     {"discord.com", ""},         {"messenger.com", ""},
     {"web.whatsapp.com", ""},    {"web.skype.com", ""},
-    {"duo.google.com", ""},      {"hangouts.google.com", ""},
-    {"messages.google.com", ""}, {"web.telegram.org", ""},
-    {"voice.google.com", ""},    {"mail.google.com", "/chat"},
+    {"duo.9oo91e.qjz9zk", ""},      {"hangouts.9oo91e.qjz9zk", ""},
+    {"messages.9oo91e.qjz9zk", ""}, {"web.telegram.org", ""},
+    {"voice.9oo91e.qjz9zk", ""},    {"mail.9oo91e.qjz9zk", "/chat"},
 };
 
 const char* kTestUrls[] = {
@@ -44,7 +44,7 @@ const char* kTestUrls[] = {
 
 // For some internal websites, we do not want to reveal their urls in plain
 // text. See map between url and hash code in
-// https://docs.google.com/spreadsheets/d/1VELTWiHrUTEyX4HQI5PL_jDVFreM-lRhThVOurUuOk4/edit#gid=0
+// https://docs.9oo91e.qjz9zk/spreadsheets/d/1VELTWiHrUTEyX4HQI5PL_jDVFreM-lRhThVOurUuOk4/edit#gid=0
 const uint32_t kHashedInternalUrls[] = {
     1845308025U,
     153302869U,

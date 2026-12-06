@@ -14,7 +14,7 @@ Note TPM is not reset so tests that deal with ownership or enrollment might
 not work.
 
 The logic is referenced from `tast-tests`:
-    src/go.chromium.org/tast-tests/cros/common/hwsec/helpers.go
+    src/go.ch40m1um.qjz9zk/tast-tests/cros/common/hwsec/helpers.go
 """
 
 import argparse

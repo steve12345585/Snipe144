@@ -234,7 +234,7 @@ void PingManagerTest::RunReportThreatDetailsTest(
       base::MakeRefCounted<network::WeakWrapperSharedURLLoaderFactory>(
           &test_url_loader_factory));
   test_url_loader_factory.AddResponse(
-      "https://safebrowsing.google.com/safebrowsing/clientreport/"
+      "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/clientreport/"
       "malware?client=unittest&appver=1.0&pver=4.0" +
           key_param_,
       "");
@@ -302,7 +302,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
     hp.is_enhanced_protection = true;
 
     EXPECT_EQ(
-        "https://safebrowsing.google.com/safebrowsing/report?client=unittest&"
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/report?client=unittest&"
         "appver=1.0&pver=4.0" +
             key_param_ +
             "&ext=1&enh=1&evts=malblhit&evtd=http%3A%2F%2Fmalicious.url.com%2F&"
@@ -320,7 +320,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
     hp.is_metrics_reporting_active = true;
     hp.is_enhanced_protection = false;
     EXPECT_EQ(
-        "https://safebrowsing.google.com/safebrowsing/report?client=unittest&"
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/report?client=unittest&"
         "appver=1.0&pver=4.0" +
             key_param_ +
             "&ext=1&evts=phishblhit&"
@@ -339,7 +339,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
     hp.is_metrics_reporting_active = true;
     hp.is_enhanced_protection = true;
     EXPECT_EQ(
-        "https://safebrowsing.google.com/safebrowsing/report?client=unittest&"
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/report?client=unittest&"
         "appver=1.0&pver=4.0" +
             key_param_ +
             "&ext=2&enh=1&evts=phishblhit&"
@@ -358,7 +358,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
     hp.is_subresource = false;
     hp.is_enhanced_protection = true;
     EXPECT_EQ(
-        "https://safebrowsing.google.com/safebrowsing/report?client=unittest&"
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/report?client=unittest&"
         "appver=1.0&pver=4.0" +
             key_param_ +
             "&ext=0&enh=1&evts=phishcsdhit&"
@@ -378,7 +378,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
     hp.is_metrics_reporting_active = true;
     hp.is_enhanced_protection = true;
     EXPECT_EQ(
-        "https://safebrowsing.google.com/safebrowsing/report?client=unittest&"
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/report?client=unittest&"
         "appver=1.0&pver=4.0" +
             key_param_ +
             "&ext=2&enh=1&evts=phishblhit&"
@@ -398,7 +398,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
     hp.is_metrics_reporting_active = false;
     hp.is_enhanced_protection = false;
     EXPECT_EQ(
-        "https://safebrowsing.google.com/safebrowsing/report?client=unittest&"
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/report?client=unittest&"
         "appver=1.0&pver=4.0" +
             key_param_ +
             "&ext=2&evts=phishblhit&"
@@ -418,7 +418,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
     hp.is_metrics_reporting_active = false;
     hp.is_enhanced_protection = false;
     EXPECT_EQ(
-        "https://safebrowsing.google.com/safebrowsing/report?client=unittest&"
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/report?client=unittest&"
         "appver=1.0&pver=4.0" +
             key_param_ +
             "&ext=2&evts=phishblhit&"
@@ -438,7 +438,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
     hp.is_metrics_reporting_active = false;
     hp.is_enhanced_protection = false;
     EXPECT_EQ(
-        "https://safebrowsing.google.com/safebrowsing/report?client=unittest&"
+        "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/report?client=unittest&"
         "appver=1.0&pver=4.0" +
             key_param_ +
             "&ext=2&evts=phishblhit&"
@@ -451,7 +451,7 @@ TEST_F(PingManagerTest, TestSafeBrowsingHitUrl) {
 
 TEST_F(PingManagerTest, TestThreatDetailsUrl) {
   EXPECT_EQ(
-      "https://safebrowsing.google.com/safebrowsing/clientreport/malware?"
+      "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/clientreport/malware?"
       "client=unittest&appver=1.0&pver=4.0" +
           key_param_,
       ping_manager()->ThreatDetailsUrl().spec());
@@ -473,7 +473,7 @@ TEST_F(PingManagerTest, TestReportThreatDetails_BadRequestLog) {
 
   network::TestURLLoaderFactory test_url_loader_factory;
   test_url_loader_factory.AddResponse(
-      "https://safebrowsing.google.com/safebrowsing/clientreport/"
+      "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/clientreport/"
       "malware?client=unittest&appver=1.0&pver=4.0" +
           key_param_,
       "", net::HTTP_BAD_REQUEST);
@@ -832,7 +832,7 @@ TEST_F(PingManagerTest, ReportSafeBrowsingHit) {
       base::MakeRefCounted<network::WeakWrapperSharedURLLoaderFactory>(
           &test_url_loader_factory));
   test_url_loader_factory.AddResponse(
-      "https://safebrowsing.google.com/safebrowsing/"
+      "https://safebrowsing.9oo91e.qjz9zk/safebrowsing/"
       "report?client=unittest&appver=1.0&pver=4.0" +
           key_param_ +
           "&ext=2&evts=phishblhit&evtd=&evtr=&evhr=&evtb=0&src=l4&m=0",

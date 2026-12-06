@@ -51,7 +51,7 @@ constexpr int kAmbientModeElapsedTimeHistogramBuckets = 144;
 constexpr std::string_view kVideoFieldPlaybackStarted = "playback_started";
 //
 // These reflect the VideoPlaybackQuality JS API:
-// https://developer.mozilla.org/en-US/docs/Web/API/VideoPlaybackQuality
+// https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/VideoPlaybackQuality
 //
 // Total number of video frames dropped since playback started.
 constexpr std::string_view kVideoFieldDroppedFrames = "dropped_frames";

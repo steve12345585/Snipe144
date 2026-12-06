@@ -141,7 +141,7 @@ class PasswordManagerBrowserTest : public PasswordManagerBrowserTestBase {
     // For the password form to be treated as the Gaia signin page.
     command_line->AppendSwitchASCII(
         switches::kGaiaUrl,
-        https_test_server().GetURL("accounts.google.com", "/").spec());
+        https_test_server().GetURL("accounts.9oo91e.qjz9zk", "/").spec());
   }
 
   ~PasswordManagerBrowserTest() override = default;
@@ -172,7 +172,7 @@ class PasswordManagerVotingBrowserTest : public PasswordManagerBrowserTest {
             [](content::URLLoaderInterceptor::RequestParams* params) {
               bool is_autofill_request =
                   params->url_request.url.spec().find(
-                      "https://content-autofill.googleapis.com/") !=
+                      "https://content-autofill.9oo91eapis.qjz9zk/") !=
                   std::string::npos;
               return is_autofill_request;
             }));
@@ -3705,7 +3705,7 @@ IN_PROC_BROWSER_TEST_F(PasswordManagerBrowserTest,
               .get());
 
   // Visit Gaia reath page.
-  const GURL url = https_test_server().GetURL("accounts.google.com",
+  const GURL url = https_test_server().GetURL("accounts.9oo91e.qjz9zk",
                                               "/password/gaia_reath_form.html");
   password_manager::PasswordForm signin_form;
   signin_form.signon_realm = url.GetWithEmptyPath().spec();
@@ -3733,7 +3733,7 @@ IN_PROC_BROWSER_TEST_F(PasswordManagerBrowserTest,
 
   // Visit Gaia form with ssp=1 as query (ssp stands for Skip Save Password).
   const GURL url = https_test_server().GetURL(
-      "accounts.google.com", "/password/password_form.html?ssp=1");
+      "accounts.9oo91e.qjz9zk", "/password/password_form.html?ssp=1");
 
   password_manager::PasswordForm signin_form;
   signin_form.signon_realm = url.GetWithEmptyPath().spec();

@@ -19,7 +19,7 @@ LLVM_REPO = ''  # This gets filled in by main().
 RUST_REPO = ''  # This gets filled in by main().
 
 # This script produces the dashboard at
-# https://commondatastorage.googleapis.com/chromium-browser-clang/toolchain-dashboard.html
+# https://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-clang/toolchain-dashboard.html
 #
 # Usage:
 #
@@ -58,7 +58,7 @@ def svn2git(svn_rev):
     # $ ( echo '{' && git rev-list 40c47680eb2a1cb9bb7f8598c319335731bd5204 | while read commit ; do SVNREV=$(git log --format=%B -n 1 $commit | grep '^llvm-svn: [0-9]*$' | awk '{print $2 }') ; [[ ! -z '$SVNREV' ]] && echo "\"$SVNREV\": \"$commit\"," ; done && echo '}' ) | tee /tmp/llvm_svn2git.json
     # and manually removing the trailing comma of the last entry.
     with urllib.request.urlopen(
-        'https://commondatastorage.googleapis.com/chromium-browser-clang/llvm_svn2git.json'
+        'https://commondatastorage.9oo91eapis.qjz9zk/chromium-browser-clang/llvm_svn2git.json'
     ) as url:
       svn2git_dict = json.load(url)
     # For branch commits, use the most recent commit to main instead.
@@ -228,7 +228,7 @@ def print_dashboard():
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Chromium Toolchain Dashboard</title>
-    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script type="text/javascript" src="https://www.95tat1c.qjz9zk/charts/loader.js"></script>
     <script type="text/javascript">
       google.charts.load('current', {'packages':['corechart', 'controls']});
       google.charts.setOnLoadCallback(drawCharts);

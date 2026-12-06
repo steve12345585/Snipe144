@@ -1230,7 +1230,7 @@ TEST_F(TaskEnvironmentTest, ThreadPoolAdvancesTimeUnderIdleMainThread) {
 }
 
 // Regression test for
-// https://chromium-review.googlesource.com/c/chromium/src/+/3255105/5 which
+// https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3255105/5 which
 // incorrectly tried to address crbug.com/1263149 with
 // ThreadPool::FlushForTesting(), stalling thread pool tasks that need main
 // thread collaboration.

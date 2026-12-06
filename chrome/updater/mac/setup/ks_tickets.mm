@@ -293,7 +293,7 @@ NSString* const kKSTicketVersionKeyKey = @"versionKey";
       brandKey_ = kCRUTicketBrandKey;
     }
     serverURL_ =
-        [NSURL URLWithString:@"https://tools.google.com/service/update2"];
+        [NSURL URLWithString:@"https://tools.9oo91e.qjz9zk/service/update2"];
     serverType_ = @"Omaha";
     ticketVersion_ = 1;
   }

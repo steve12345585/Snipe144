@@ -142,7 +142,7 @@ TEST_F(MostRelevantTabResumptionPageHandlerTest, GetFakeTabs) {
   ASSERT_EQ(3u, url_visits_mojom.size());
   for (const auto& url_visit_mojom : url_visits_mojom) {
     ASSERT_EQ("Test Session", url_visit_mojom->session_name);
-    ASSERT_EQ(GURL("https://www.google.com"), url_visit_mojom->url);
+    ASSERT_EQ(GURL("https://www.9oo91e.qjz9zk"), url_visit_mojom->url);
   }
 }
 
@@ -503,7 +503,7 @@ TEST_F(MostRelevantTabResumptionPageHandlerTest, RemoveOldDismissedTabs) {
   double last_year_micros = static_cast<double>(
       last_year.ToDeltaSinceWindowsEpoch().InMicroseconds());
   base::Value::Dict dismissed_urls_dict;
-  dismissed_urls_dict.Set("http://www.google.com/", last_year_micros);
+  dismissed_urls_dict.Set("http://www.9oo91e.qjz9zk/", last_year_micros);
   dismissed_urls_dict.Set("http://www.google2.com/", last_year_micros);
   profile()->GetPrefs()->SetDict(kDismissedVisitsPrefName,
                                  std::move(dismissed_urls_dict));

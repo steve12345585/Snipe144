@@ -24,7 +24,7 @@ namespace youtube_music {
 
 // Request that gets music sections from the API server. For now this always
 // sets the intent to "focus". For API usage, please check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/musicSections/load
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/musicSections/load
 class GetMusicSectionRequest : public UrlFetchRequestBase {
  public:
   using Callback = base::OnceCallback<void(
@@ -65,7 +65,7 @@ class GetMusicSectionRequest : public UrlFetchRequestBase {
 
 // Request that gets playlist with name `playlist_name` from the API server. For
 // API usage, please check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/playlists/get
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/playlists/get
 class GetPlaylistRequest : public UrlFetchRequestBase {
  public:
   using Callback = base::OnceCallback<void(
@@ -109,7 +109,7 @@ class GetPlaylistRequest : public UrlFetchRequestBase {
 
 // Request that prepares the playback queue for the API server. For API usage,
 // please check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues/preparePlayback
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues/preparePlayback
 class PlaybackQueuePrepareRequest : public SignedRequest {
  public:
   using Callback = base::OnceCallback<void(
@@ -151,7 +151,7 @@ class PlaybackQueuePrepareRequest : public SignedRequest {
 
 // Request to play the next in the playback queue for the API server. For API
 // usage, please check below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/queues/next
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/queues/next
 class PlaybackQueueNextRequest : public SignedRequest {
  public:
   using Callback = base::OnceCallback<void(
@@ -203,7 +203,7 @@ class PlaybackQueueNextRequest : public SignedRequest {
 
 // Request to report the playback to the API server. For API usage, please check
 // below:
-//   https://developers.google.com/youtube/mediaconnect/reference/rest/v1/reports/playback
+//   https://developers.9oo91e.qjz9zk/youtube/mediaconnect/reference/rest/v1/reports/playback
 class ReportPlaybackRequest : public SignedRequest {
  public:
   using Callback = base::OnceCallback<void(

@@ -24,8 +24,8 @@ namespace l10n_util {
 // such as Hebrew.
 COMPONENT_EXPORT(UI_BASE) void HWNDSetRTLLayout(HWND hwnd);
 
-// See https://devblogs.microsoft.com/oldnewthing/20050915-23/?p=34173
-// and https://devblogs.microsoft.com/oldnewthing/20060626-11/?p=30743 as to why
+// See https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20050915-23/?p=34173
+// and https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20060626-11/?p=30743 as to why
 // we need these next three functions.
 
 COMPONENT_EXPORT(UI_BASE)

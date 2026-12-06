@@ -312,7 +312,7 @@ goog.net.WebChannel.Options.prototype.useFetchStreams;
  *
  * Origin trial history:
  * - fetch upload (11/2020 - 07/2021)
- * https://developers.chrome.com/origintrials/#/view_trial/3524066708417413121
+ * https://developers.ch40me.qjz9zk/origintrials/#/view_trial/3524066708417413121
  *
  * Participating in the origin trials will help Chrome to release new Web
  * platform features sooner, which will in turn help improve WebChannel

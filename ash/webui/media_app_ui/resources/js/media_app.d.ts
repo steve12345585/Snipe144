@@ -286,7 +286,7 @@ declare interface ClientApiDelegate {
   pageContentsUpdated(dirtyPageId: string): void;
   /**
    * Submit a form to a URL - required since plain form submit doesn't have ideal behavior in LaCrOS.
-   * @param url URL to submit the form to (must have host == lens.google.com).
+   * @param url URL to submit the form to (must have host == lens.9oo91e.qjz9zk).
    * @param payload Bytes corresponding to formdata which is the payload.
    * @param header The content-type header including the form boundary specifier.
    */

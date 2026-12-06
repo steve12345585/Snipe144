@@ -46,77 +46,77 @@ inline constexpr char kFirmwareUpdateAppId[] =
 
 // Generated as: web_app::GenerateAppIdFromManifestId(
 //     web_app::GenerateManifestIdFromStartUrlOnly(GURL(
-//         "https://gemini.google.com/")));
+//         "https://gemini.9oo91e.qjz9zk/")));
 inline constexpr char kGeminiAppId[] = "caidcmannjgahlnbpmidmiecjcoiiigg";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://mail.google.com/mail/?usp=installed_webapp"))
+//     "https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp"))
 inline constexpr char kGmailAppId[] = "fmgjjmmmlfnkbppncabfkddbjimcfncm";
 inline constexpr char kGmailManifestId[] =
-    "https://mail.google.com/mail/?usp=installed_webapp";
+    "https://mail.9oo91e.qjz9zk/mail/?usp=installed_webapp";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://calendar.google.com/calendar/r"))
+//     "https://calendar.9oo91e.qjz9zk/calendar/r"))
 inline constexpr char kGoogleCalendarAppId[] =
     "kjbdgfilnfhdoflbpgamdcdgpehopbep";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://mail.google.com/chat/"))
+//     "https://mail.9oo91e.qjz9zk/chat/"))
 inline constexpr char kOldGoogleChatAppId[] =
     "mdpkiolbdkhdjpekfbkbmhigcaggjagi";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://chat.google.com/"))
+//     "https://chat.9oo91e.qjz9zk/"))
 inline constexpr char kGoogleChatAppId[] = "pommaclcbfghclhalboakcipcmmndhcj";
 
 // Generated as: web_app::GenerateAppIdFromManifestId(webapps::ManifestId(
-//     "https://classroom.google.com/?lfhs=2"))
+//     "https://classroom.9oo91e.qjz9zk/?lfhs=2"))
 inline constexpr char kGoogleClassroomAppId[] =
     "kjcjfjccmpngedeildfijeanhihmolck";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://docs.google.com/document/?usp=installed_webapp"))
+//     "https://docs.9oo91e.qjz9zk/document/?usp=installed_webapp"))
 inline constexpr char kGoogleDocsAppId[] = "mpnpojknpmmopombnjdcgaaiekajbnjb";
 inline constexpr char kGoogleDocsManifestId[] =
-    "https://docs.google.com/document/?usp=installed_webapp";
+    "https://docs.9oo91e.qjz9zk/document/?usp=installed_webapp";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://drive.google.com/?lfhs=2"))
+//     "https://drive.9oo91e.qjz9zk/?lfhs=2"))
 inline constexpr char kGoogleDriveAppId[] = "aghbiahbpaijignceidepookljebhfak";
 inline constexpr char kGoogleDriveManifestId[] =
-    "https://drive.google.com/?lfhs=2";
+    "https://drive.9oo91e.qjz9zk/?lfhs=2";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://keep.google.com/?usp=installed_webapp"))
+//     "https://keep.9oo91e.qjz9zk/?usp=installed_webapp"))
 inline constexpr char kGoogleKeepAppId[] = "eilembjdkfgodjkcjnpgpaenohkicgjd";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://www.google.com/maps?force=tt&source=ttpwa"))
+//     "https://www.9oo91e.qjz9zk/maps?force=tt&source=ttpwa"))
 inline constexpr char kGoogleMapsAppId[] = "mnhkaebcjjhencmpkapnbdaogjamfbcj";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://meet.google.com/landing?lfhs=2"))
+//     "https://meet.9oo91e.qjz9zk/landing?lfhs=2"))
 inline constexpr char kGoogleMeetAppId[] = "kjgfgldnnfoeklkmfkjfagphfepbbdan";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://play.google.com/store/movies?usp=installed_webapp"))
+//     "https://play.9oo91e.qjz9zk/store/movies?usp=installed_webapp"))
 inline constexpr char kGoogleMoviesAppId[] = "aiihaadhfoadjgjcegeomiajkajbjlcn";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://news.google.com/?lfhs=2"))
+//     "https://news.9oo91e.qjz9zk/?lfhs=2"))
 inline constexpr char kGoogleNewsAppId[] = "kfgapjallbhpciobgmlhlhokknljkgho";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://docs.google.com/spreadsheets/?usp=installed_webapp"))
+//     "https://docs.9oo91e.qjz9zk/spreadsheets/?usp=installed_webapp"))
 inline constexpr char kGoogleSheetsAppId[] = "fhihpiojkbmbpdjeoajapmgkhlnakfjf";
 inline constexpr char kGoogleSheetsManifestId[] =
-    "https://docs.google.com/spreadsheets/?usp=installed_webapp";
+    "https://docs.9oo91e.qjz9zk/spreadsheets/?usp=installed_webapp";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://docs.google.com/presentation/?usp=installed_webapp"))
+//     "https://docs.9oo91e.qjz9zk/presentation/?usp=installed_webapp"))
 inline constexpr char kGoogleSlidesAppId[] = "kefjledonklijopmnomlcbpllchaibag";
 inline constexpr char kGoogleSlidesManifestId[] =
-    "https://docs.google.com/presentation/?usp=installed_webapp";
+    "https://docs.9oo91e.qjz9zk/presentation/?usp=installed_webapp";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
 //     "chrome://graduation/"))
@@ -127,7 +127,7 @@ inline constexpr char kGraduationAppId[] = "dcmgllglecpogfcjmdkdncendnjphdcd";
 inline constexpr char kHelpAppId[] = "nbljnnecbjbmifnoehiemkgefbnpoeak";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://notebooklm.google.com/"))
+//     "https://notebooklm.9oo91e.qjz9zk/"))
 inline constexpr char kNotebookLmAppId[] = "gjcmcplpgihbecacndmmbaenpfgimlec";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
@@ -135,11 +135,11 @@ inline constexpr char kNotebookLmAppId[] = "gjcmcplpgihbecacndmmbaenpfgimlec";
 inline constexpr char kMediaAppId[] = "jhdjimmaggjajfjphpljagpgkidjilnj";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://messages.google.com/web/"))
+//     "https://messages.9oo91e.qjz9zk/web/"))
 inline constexpr char kMessagesAppId[] = "hpfldicfbfomlpcikngkocigghgafkph";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://messages-web.sandbox.google.com/web/"))
+//     "https://messages-web.sandbox.9oo91e.qjz9zk/web/"))
 inline constexpr char kMessagesDogfoodDeprecatedAppId[] =
     "gkgiochgbaoelfjibmnaomdepldjceib";
 
@@ -170,7 +170,7 @@ inline constexpr char kPersonalizationAppId[] =
     "glenkcidjgckcomnliblmkokolehpckn";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://books.google.com/ebooks/app"))
+//     "https://books.9oo91e.qjz9zk/ebooks/app"))
 inline constexpr char kPlayBooksAppId[] = "jglfhlbohpgcbefmhdmpancnijacbbji";
 
 // Generated as:web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
@@ -208,21 +208,21 @@ inline constexpr char kShimlessRMAAppId[] = "ijolhdommgkkhpenofmpkkhlepahelcm";
 inline constexpr char kShowtimeAppId[] = "eoccpgmpiempcflglfokeengliildkag";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://docs.google.com/videos/?usp=installed_webapp"))
+//     "https://docs.9oo91e.qjz9zk/videos/?usp=installed_webapp"))
 inline constexpr char kVidsAppId[] = "cfkjhppcnjbkjoclfcjjkphpicbpoaeg";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://www.youtube.com/?feature=ytca"))
+//     "https://www.y0u1ub3.qjz9zk/?feature=ytca"))
 inline constexpr char kYoutubeAppId[] = "agimnkijcaahngcdmfeangaknmldooml";
 inline constexpr char kYoutubeManifestId[] =
-    "https://www.youtube.com/?feature=ytca";
+    "https://www.y0u1ub3.qjz9zk/?feature=ytca";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://music.youtube.com/?source=pwa"))
+//     "https://music.y0u1ub3.qjz9zk/?source=pwa"))
 inline constexpr char kYoutubeMusicAppId[] = "cinhimbnkkaeohfgghhklpknlkffjgod";
 
 // Generated as: web_app::GenerateAppId(/*manifest_id=*/std::nullopt, GURL(
-//     "https://tv.youtube.com/"))
+//     "https://tv.y0u1ub3.qjz9zk/"))
 inline constexpr char kYoutubeTVAppId[] = "kiemjbkkegajmpbobdfngbmjccjhnofh";
 
 #if !defined(OFFICIAL_BUILD)

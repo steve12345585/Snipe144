@@ -289,8 +289,8 @@ void CommitLiteralToken(StringBuilder& literal_buffer,
 //     g -> G
 //     gg -> ignore
 //
-// [1] http://msdn.microsoft.com/en-us/library/dd317787(v=vs.85).aspx
-// [2] http://msdn.microsoft.com/en-us/library/dd318148(v=vs.85).aspx
+// [1] http://msdn.m1cr050ft.qjz9zk/en-us/library/dd317787(v=vs.85).aspx
+// [2] http://msdn.m1cr050ft.qjz9zk/en-us/library/dd318148(v=vs.85).aspx
 // [3] LDML http://unicode.org/reports/tr35/tr35-6.html#Date_Format_Patterns
 String ConvertWindowsDateTimeFormat(const String& format) {
   StringBuilder converted;
@@ -524,14 +524,14 @@ void LocaleWin::InitializeLocaleData() {
   if (did_initialize_number_data_)
     return;
   // LOCALE_IDIGITSUBSTITUTION values from:
-  // https://learn.microsoft.com/en-us/windows/win32/intl/locale-idigitsubstitution
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/intl/locale-idigitsubstitution
   enum DigitSubstitution {
     kDigitSubstitutionContext = 0,
     kDigitSubstitution0to9 = 1,
     kDigitSubstitutionNative = 2,
   };
   // LOCALE_INEGNUMBER constants from:
-  // https://learn.microsoft.com/en-us/windows/win32/intl/locale-ineg-constants
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/intl/locale-ineg-constants
   enum NegativeFormat {
     kNegativeFormatParenthesis = 0,
     kNegativeFormatSignPrefix = 1,

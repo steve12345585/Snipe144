@@ -29,7 +29,7 @@ using testing::StrictMock;
 
 namespace {
 
-constexpr char kFakeBrowserEnrollmentDomain[] = "fake.domain.google.com";
+constexpr char kFakeBrowserEnrollmentDomain[] = "fake.domain.9oo91e.qjz9zk";
 
 }  // namespace
 

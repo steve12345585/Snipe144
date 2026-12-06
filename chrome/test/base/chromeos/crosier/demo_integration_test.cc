@@ -30,12 +30,12 @@ class DemoIntegrationTest : public MixinBasedInProcessBrowserTest {
     // By default, we don't allow any network access in tests to
     // avoid flakiness. This is just a showcase so people can
     // interact with the browser try out a few websites.
-    host_resolver()->AllowDirectLookup("*.google.com");
+    host_resolver()->AllowDirectLookup("*.9oo91e.qjz9zk");
     host_resolver()->AllowDirectLookup("*.geotrust.com");
-    host_resolver()->AllowDirectLookup("*.gstatic.com");
-    host_resolver()->AllowDirectLookup("*.googleapis.com");
+    host_resolver()->AllowDirectLookup("*.95tat1c.qjz9zk");
+    host_resolver()->AllowDirectLookup("*.9oo91eapis.qjz9zk");
     host_resolver()->AllowDirectLookup("accounts.google.*");
-    host_resolver()->AllowDirectLookup("*.chromium.org");
+    host_resolver()->AllowDirectLookup("*.ch40m1um.qjz9zk");
 
     InProcessBrowserTest::SetUpInProcessBrowserTestFixture();
   }
@@ -68,9 +68,9 @@ Manually:
   1 Launch Chrome
   2 Go to chrome://version
   3 Make sure the page can open successfully.)");
-  info.add_contacts("svenzheng@chromium.org");
-  info.add_contacts("jamescook@chromium.org");
-  info.set_team_email("crosier-team@google.com");
+  info.add_contacts("svenzheng@ch40m1um.qjz9zk");
+  info.add_contacts("jamescook@ch40m1um.qjz9zk");
+  info.set_team_email("crosier-team@9oo91e.qjz9zk");
   info.set_buganizer("1394295");
   crosier_util::AddTestInfo(info);
   base::AddFeatureIdTagToTestResult(

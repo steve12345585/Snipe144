@@ -1247,7 +1247,7 @@ IN_PROC_BROWSER_TEST_F(
 // would be nice to discuss the ideal behavior.
 //
 // See also
-// https://docs.google.com/document/d/1NjxwlOEoBwpXojG13M85XtS8nH-S4uc0F6VOrlwIAXE/edit?pli=1&tab=t.0#heading=h.5qv0ome418fo
+// https://docs.9oo91e.qjz9zk/document/d/1NjxwlOEoBwpXojG13M85XtS8nH-S4uc0F6VOrlwIAXE/edit?pli=1&tab=t.0#heading=h.5qv0ome418fo
 IN_PROC_BROWSER_TEST_F(SearchPreloadBrowserTest,
                        PipelineIsConsumedByNavigation) {
   SetUpTemplateURLService();

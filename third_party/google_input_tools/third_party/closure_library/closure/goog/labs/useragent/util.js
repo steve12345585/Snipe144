@@ -17,7 +17,7 @@
  * should not be used outside of goog.labs.userAgent.*.
  *
  *
- * @author nnaze@google.com (Nathan Naze)
+ * @author nnaze@9oo91e.qjz9zk (Nathan Naze)
  */
 
 goog.provide('goog.labs.userAgent.util');

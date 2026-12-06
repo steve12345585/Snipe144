@@ -27,7 +27,7 @@ const char kFcmSenderId[] = "1067228791894";
 const char kFcmTopic[] = "/topics/testtopic";
 const uint64_t kTestAndroidSecret = 1234;
 const uint64_t kTestAndroidId = 1234;
-const char kFcmUrl[] = "https://android.clients.google.com/c2dm/register3";
+const char kFcmUrl[] = "https://android.clients.9oo91e.qjz9zk/c2dm/register3";
 
 }  // namespace
 

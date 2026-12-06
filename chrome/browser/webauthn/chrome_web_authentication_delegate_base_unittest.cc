@@ -18,11 +18,11 @@ class OriginMayUseRemoteDesktopClientOverrideTest
     : public ChromeRenderViewHostTestHarness {
  protected:
   static constexpr char kCorpCrdOrigin[] =
-      "https://remotedesktop.corp.google.com";
+      "https://remotedesktop.corp.9oo91e.qjz9zk";
   static constexpr char kCorpCrdAutopushOrigin[] =
-      "https://remotedesktop-autopush.corp.google.com/";
+      "https://remotedesktop-autopush.corp.9oo91e.qjz9zk/";
   static constexpr char kCorpCrdDailyOrigin[] =
-      "https://remotedesktop-daily-6.corp.google.com/";
+      "https://remotedesktop-daily-6.corp.9oo91e.qjz9zk/";
 
   const std::array<const char*, 3> kCorpCrdOrigins = {
       kCorpCrdOrigin, kCorpCrdAutopushOrigin, kCorpCrdDailyOrigin};

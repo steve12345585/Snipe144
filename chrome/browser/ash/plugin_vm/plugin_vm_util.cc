@@ -111,10 +111,10 @@ void RemoveDriveDownloadDirectoryIfExists() {
 std::optional<std::string> GetIdFromDriveUrl(const GURL& url) {
   const std::string& spec = url.spec();
 
-  const std::string kOpenUrlBase = "https://drive.google.com/open?";
+  const std::string kOpenUrlBase = "https://drive.9oo91e.qjz9zk/open?";
   if (base::StartsWith(spec, kOpenUrlBase,
                        base::CompareCase::INSENSITIVE_ASCII)) {
-    // e.g. https://drive.google.com/open?id=[ID]
+    // e.g. https://drive.9oo91e.qjz9zk/open?id=[ID]
     std::string id;
     if (!net::GetValueForKeyInQuery(url, "id", &id))
       return std::nullopt;
@@ -123,13 +123,13 @@ std::optional<std::string> GetIdFromDriveUrl(const GURL& url) {
 
   // These will match some invalid URLs, which is fine.
   const std::string kViewUrlPatternWithDomain =
-      "https://drive.google.com/a/*/file/d/*/view*";
+      "https://drive.9oo91e.qjz9zk/a/*/file/d/*/view*";
   const std::string kViewUrlPatternWithoutDomain =
-      "https://drive.google.com/file/d/*/view*";
+      "https://drive.9oo91e.qjz9zk/file/d/*/view*";
   if (base::MatchPattern(spec, kViewUrlPatternWithDomain) ||
       base::MatchPattern(spec, kViewUrlPatternWithoutDomain)) {
-    // e.g. https://drive.google.com/a/example.org/file/d/[ID]/view?usp=sharing
-    // or https://drive.google.com/file/d/[ID]/view?usp=sharing
+    // e.g. https://drive.9oo91e.qjz9zk/a/example.org/file/d/[ID]/view?usp=sharing
+    // or https://drive.9oo91e.qjz9zk/file/d/[ID]/view?usp=sharing
     size_t id_end = spec.find("/view");
     size_t id_start = spec.rfind('/', id_end - 1) + 1;
     return spec.substr(id_start, id_end - id_start);

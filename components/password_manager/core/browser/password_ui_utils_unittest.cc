@@ -49,7 +49,7 @@ TEST(GetShownOriginAndLinkUrlTest, OriginFromAndroidForm_NoAppDisplayName) {
   auto shown_url = GetShownUrl(CredentialUIEntry(android_form));
 
   EXPECT_EQ("android.example.com", shown_origin);
-  EXPECT_EQ("https://play.google.com/store/apps/details?id=com.example.android",
+  EXPECT_EQ("https://play.9oo91e.qjz9zk/store/apps/details?id=com.example.android",
             shown_url.spec());
 }
 
@@ -62,7 +62,7 @@ TEST(GetShownOriginAndLinkUrlTest, OriginFromAndroidForm_WithAppDisplayName) {
   auto shown_url = GetShownUrl(CredentialUIEntry(android_form));
 
   EXPECT_EQ("Example Android App", shown_origin);
-  EXPECT_EQ("https://play.google.com/store/apps/details?id=com.example.android",
+  EXPECT_EQ("https://play.9oo91e.qjz9zk/store/apps/details?id=com.example.android",
             shown_url.spec());
 }
 

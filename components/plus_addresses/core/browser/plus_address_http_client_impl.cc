@@ -61,7 +61,7 @@ constexpr net::NetworkTrafficAnnotationTag kReservePlusAddressAnnotation =
         trigger: "User enters the create plus address UX flow."
         internal {
           contacts {
-              email: "dc-komics@google.com"
+              email: "dc-komics@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -91,7 +91,7 @@ constexpr net::NetworkTrafficAnnotationTag kConfirmPlusAddressAnnotation =
         trigger: "User confirms to create the displayed plus address."
         internal {
           contacts {
-              email: "dc-komics@google.com"
+              email: "dc-komics@9oo91e.qjz9zk"
           }
         }
         user_data {
@@ -126,7 +126,7 @@ constexpr net::NetworkTrafficAnnotationTag kPreallocatePlusAddressesAnnotation =
                   "3) The pre-allocated Plus Address on the device expired."
         internal {
           contacts {
-              email: "dc-komics@google.com"
+              email: "dc-komics@9oo91e.qjz9zk"
           }
         }
         user_data {

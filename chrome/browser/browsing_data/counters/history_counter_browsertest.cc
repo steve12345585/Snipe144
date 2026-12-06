@@ -154,26 +154,26 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, DuplicateVisits) {
   ASSERT_TRUE(base::Time::FromUTCString("1 Jul 2020 10:00 GMT", &time));
   SetTime(time);
 
-  AddVisit("https://www.google.com");  // 1 visit and 1 unique domain
-  AddVisit("https://www.google.com");
-  AddVisit("https://www.chrome.com");  // 2 visits and 2 unique domains
-  AddVisit("https://www.chrome.com");
-  AddVisit("https://www.chrome.com");
+  AddVisit("https://www.9oo91e.qjz9zk");  // 1 visit and 1 unique domain
+  AddVisit("https://www.9oo91e.qjz9zk");
+  AddVisit("https://www.ch40me.qjz9zk");  // 2 visits and 2 unique domains
+  AddVisit("https://www.ch40me.qjz9zk");
+  AddVisit("https://www.ch40me.qjz9zk");
   AddVisit("https://www.example.com");  // 3 visits
 
   RevertTimeInDays(1);
-  AddVisit("https://www.google.com");   // 4 visits
+  AddVisit("https://www.9oo91e.qjz9zk");   // 4 visits
   AddVisit("https://www.example.com");  // 5 visits and 3 unique domains
   AddVisit("https://www.example.com");
 
   RevertTimeInDays(1);
-  AddVisit("https://www.chrome.com");  // 6 visits
-  AddVisit("https://www.chrome.com");
-  AddVisit("https://www.google.com");  // 7 visits
-  AddVisit("https://www.chrome.com");
-  AddVisit("https://www.google.com");
-  AddVisit("https://www.google.com");
-  AddVisit("https://www.chrome.com");
+  AddVisit("https://www.ch40me.qjz9zk");  // 6 visits
+  AddVisit("https://www.ch40me.qjz9zk");
+  AddVisit("https://www.9oo91e.qjz9zk");  // 7 visits
+  AddVisit("https://www.ch40me.qjz9zk");
+  AddVisit("https://www.9oo91e.qjz9zk");
+  AddVisit("https://www.9oo91e.qjz9zk");
+  AddVisit("https://www.ch40me.qjz9zk");
 
   Profile* profile = browser()->profile();
 
@@ -198,8 +198,8 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, DuplicateVisits) {
 // Tests that the counter works without |web_history_service_callback| and
 // |sync_service|.
 IN_PROC_BROWSER_TEST_F(HistoryCounterTest, WithoutSyncService) {
-  AddVisit("https://www.google.com");
-  AddVisit("https://www.chrome.com");
+  AddVisit("https://www.9oo91e.qjz9zk");
+  AddVisit("https://www.ch40me.qjz9zk");
 
   Profile* profile = browser()->profile();
 
@@ -216,7 +216,7 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, WithoutSyncService) {
 
   WaitForCounting();
   EXPECT_EQ(2u, GetLocalResult());
-  EXPECT_EQ("chrome.com", GetLastVisitedDomain());
+  EXPECT_EQ("ch40me.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(2u, GetUniqueDomainsResult());
 }
 
@@ -224,8 +224,8 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, WithoutSyncService) {
 // pref changes to true.
 IN_PROC_BROWSER_TEST_F(HistoryCounterTest, PrefChanged) {
   SetHistoryDeletionPref(false);
-  AddVisit("https://www.google.com");
-  AddVisit("https://www.chrome.com");
+  AddVisit("https://www.9oo91e.qjz9zk");
+  AddVisit("https://www.ch40me.qjz9zk");
 
   Profile* profile = browser()->profile();
 
@@ -243,27 +243,27 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, PrefChanged) {
 
   WaitForCounting();
   EXPECT_EQ(2u, GetLocalResult());
-  EXPECT_EQ("chrome.com", GetLastVisitedDomain());
+  EXPECT_EQ("ch40me.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(2u, GetUniqueDomainsResult());
 }
 
 // Tests that changing the deletion period restarts the counting, and that
 // the result takes visit dates into account.
 IN_PROC_BROWSER_TEST_F(HistoryCounterTest, PeriodChanged) {
-  AddVisit("https://www.google.com");
+  AddVisit("https://www.9oo91e.qjz9zk");
 
   RevertTimeInDays(2);
-  AddVisit("https://www.google.com");
+  AddVisit("https://www.9oo91e.qjz9zk");
   AddVisit("https://www.example.com");
 
   RevertTimeInDays(4);
-  AddVisit("https://www.chrome.com");
-  AddVisit("https://www.chrome.com");
+  AddVisit("https://www.ch40me.qjz9zk");
+  AddVisit("https://www.ch40me.qjz9zk");
   AddVisit("https://www.example.com");
 
   RevertTimeInDays(20);
-  AddVisit("https://www.google.com");
-  AddVisit("https://www.chrome.com");
+  AddVisit("https://www.9oo91e.qjz9zk");
+  AddVisit("https://www.ch40me.qjz9zk");
   AddVisit("https://www.example.com");
 
   RevertTimeInDays(10);
@@ -272,7 +272,7 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, PeriodChanged) {
   AddVisit("https://www.example.com");
 
   RevertTimeInDays(100);
-  AddVisit("https://www.google.com");
+  AddVisit("https://www.9oo91e.qjz9zk");
   AddVisit("https://www.example.com");
   AddVisit("https://www.example.com");
 
@@ -292,31 +292,31 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, PeriodChanged) {
   SetDeletionPeriodPref(browsing_data::TimePeriod::LAST_HOUR);
   WaitForCounting();
   EXPECT_EQ(1u, GetLocalResult());
-  EXPECT_EQ("google.com", GetLastVisitedDomain());
+  EXPECT_EQ("9oo91e.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(1u, GetUniqueDomainsResult());
 
   SetDeletionPeriodPref(browsing_data::TimePeriod::LAST_DAY);
   WaitForCounting();
   EXPECT_EQ(1u, GetLocalResult());
-  EXPECT_EQ("google.com", GetLastVisitedDomain());
+  EXPECT_EQ("9oo91e.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(1u, GetUniqueDomainsResult());
 
   SetDeletionPeriodPref(browsing_data::TimePeriod::LAST_WEEK);
   WaitForCounting();
   EXPECT_EQ(5u, GetLocalResult());
-  EXPECT_EQ("google.com", GetLastVisitedDomain());
+  EXPECT_EQ("9oo91e.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(3u, GetUniqueDomainsResult());
 
   SetDeletionPeriodPref(browsing_data::TimePeriod::FOUR_WEEKS);
   WaitForCounting();
   EXPECT_EQ(8u, GetLocalResult());
-  EXPECT_EQ("google.com", GetLastVisitedDomain());
+  EXPECT_EQ("9oo91e.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(3u, GetUniqueDomainsResult());
 
   SetDeletionPeriodPref(browsing_data::TimePeriod::ALL_TIME);
   WaitForCounting();
   EXPECT_EQ(11u, GetLocalResult());
-  EXPECT_EQ("google.com", GetLastVisitedDomain());
+  EXPECT_EQ("9oo91e.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(3u, GetUniqueDomainsResult());
 
   SetDeletionPeriodPref(browsing_data::TimePeriod::OLDER_THAN_30_DAYS);
@@ -360,8 +360,8 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, Synced) {
   // No entries locally. There are some entries in Sync, but they are out of the
   // time range.
   SetDeletionPeriodPref(browsing_data::TimePeriod::LAST_HOUR);
-  service->AddSyncedVisit("www.google.com", GetCurrentTime() - base::Hours(2));
-  service->AddSyncedVisit("www.chrome.com", GetCurrentTime() - base::Hours(2));
+  service->AddSyncedVisit("www.9oo91e.qjz9zk", GetCurrentTime() - base::Hours(2));
+  service->AddSyncedVisit("www.ch40me.qjz9zk", GetCurrentTime() - base::Hours(2));
   service->SetupFakeResponse(true /* success */, net::HTTP_OK);
   counter.Restart();
   WaitForCounting();
@@ -371,7 +371,7 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, Synced) {
   EXPECT_EQ(0u, GetUniqueDomainsResult());
 
   // No entries locally, but some entries in Sync.
-  service->AddSyncedVisit("www.google.com", GetCurrentTime());
+  service->AddSyncedVisit("www.9oo91e.qjz9zk", GetCurrentTime());
   service->SetupFakeResponse(true /* success */, net::HTTP_OK);
   counter.Restart();
   WaitForCounting();
@@ -402,14 +402,14 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, Synced) {
   EXPECT_EQ(0u, GetUniqueDomainsResult());
 
   // Nonzero local count, nonempty sync.
-  AddVisit("https://www.google.com");
-  AddVisit("https://www.chrome.com");
+  AddVisit("https://www.9oo91e.qjz9zk");
+  AddVisit("https://www.ch40me.qjz9zk");
   service->SetupFakeResponse(true /* success */, net::HTTP_OK);
   counter.Restart();
   WaitForCounting();
   EXPECT_EQ(2u, GetLocalResult());
   EXPECT_TRUE(HasSyncedVisits());
-  EXPECT_EQ("chrome.com", GetLastVisitedDomain());
+  EXPECT_EQ("ch40me.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(2u, GetUniqueDomainsResult());
 
   // Nonzero local count, empty sync.
@@ -419,7 +419,7 @@ IN_PROC_BROWSER_TEST_F(HistoryCounterTest, Synced) {
   WaitForCounting();
   EXPECT_EQ(2u, GetLocalResult());
   EXPECT_FALSE(HasSyncedVisits());
-  EXPECT_EQ("chrome.com", GetLastVisitedDomain());
+  EXPECT_EQ("ch40me.qjz9zk", GetLastVisitedDomain());
   EXPECT_EQ(2u, GetUniqueDomainsResult());
 }
 

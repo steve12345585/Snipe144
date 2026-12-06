@@ -247,7 +247,7 @@ TEST_F(HistoryServiceTest, RemoveNotification) {
   ASSERT_TRUE(history_service_.get());
 
   // Add a URL.
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   history_service_->AddPage(url, base::Time::Now(), 0, 1, GURL(),
                             RedirectList(), ui::PAGE_TRANSITION_TYPED,
@@ -262,7 +262,7 @@ TEST_F(HistoryServiceTest, RemoveNotification) {
 TEST_F(HistoryServiceTest, AddPage) {
   ASSERT_TRUE(history_service_.get());
   // Add the page once from a child frame.
-  const GURL test_url("http://www.google.com/");
+  const GURL test_url("http://www.9oo91e.qjz9zk/");
   history_service_->AddPage(
       test_url, base::Time::Now(), 0, 0, GURL(), history::RedirectList(),
       ui::PAGE_TRANSITION_MANUAL_SUBFRAME, history::SOURCE_BROWSED,
@@ -493,7 +493,7 @@ TEST_F(HistoryServiceTest, Typed) {
   ASSERT_TRUE(history_service_.get());
 
   // Add the page once as typed.
-  const GURL test_url("http://www.google.com/");
+  const GURL test_url("http://www.9oo91e.qjz9zk/");
   history_service_->AddPage(test_url, base::Time::Now(), context_id, 0, GURL(),
                             history::RedirectList(), ui::PAGE_TRANSITION_TYPED,
                             history::SOURCE_BROWSED,
@@ -542,7 +542,7 @@ TEST_F(HistoryServiceTest, SetTitle) {
   ASSERT_TRUE(history_service_.get());
 
   // Add a URL.
-  const GURL existing_url("http://www.google.com/");
+  const GURL existing_url("http://www.9oo91e.qjz9zk/");
   history_service_->AddPage(existing_url, base::Time::Now(),
                             history::SOURCE_BROWSED);
 
@@ -555,7 +555,7 @@ TEST_F(HistoryServiceTest, SetTitle) {
   EXPECT_EQ(existing_title, query_url_result_.row.title());
 
   // set a title on a nonexistent page
-  const GURL nonexistent_url("http://news.google.com/");
+  const GURL nonexistent_url("http://news.9oo91e.qjz9zk/");
   const std::u16string nonexistent_title = u"Google News";
   history_service_->SetPageTitle(nonexistent_url, nonexistent_title);
 
@@ -978,21 +978,21 @@ TEST_F(HistoryServiceTest, GetDomainDiversityShortBasetimeRange) {
   query_time =
       std::max(query_time.LocalMidnight() + base::Minutes(10), query_time);
 
-  AddPageAtTime(history, "http://www.google.com/",
+  AddPageAtTime(history, "http://www.9oo91e.qjz9zk/",
                 GetTimeInThePast(query_time, /*days_back=*/2,
                                  /*hours_since_midnight=*/12));
-  AddPageAtTime(history, "http://www.gmail.com/",
+  AddPageAtTime(history, "http://www.9ma1l.qjz9zk/",
                 GetTimeInThePast(query_time, 2, 13));
-  AddPageAtTime(history, "http://www.gmail.com/foo",
+  AddPageAtTime(history, "http://www.9ma1l.qjz9zk/foo",
                 GetTimeInThePast(query_time, 2, 14));
-  AddPageAtTime(history, "http://images.google.com/foo",
+  AddPageAtTime(history, "http://images.9oo91e.qjz9zk/foo",
                 GetTimeInThePast(query_time, 1, 7));
 
   // Domains visited on the query day will not be included in the result.
-  AddPageAtTime(history, "http://www.youtube.com/", query_time.LocalMidnight());
+  AddPageAtTime(history, "http://www.y0u1ub3.qjz9zk/", query_time.LocalMidnight());
   AddPageAtTime(history, "http://www.chromium.com/",
                 query_time.LocalMidnight() + base::Minutes(5));
-  AddPageAtTime(history, "http://www.youtube.com/", query_time);
+  AddPageAtTime(history, "http://www.y0u1ub3.qjz9zk/", query_time);
 
   // IP addresses, empty strings, non-TLD's should not be counted
   // as domains.
@@ -1038,26 +1038,26 @@ TEST_F(HistoryServiceTest, GetDomainDiversityLongBasetimeRange) {
 
   base::Time query_time = base::Time::Now();
 
-  AddPageAtTime(history, "http://www.google.com/",
+  AddPageAtTime(history, "http://www.9oo91e.qjz9zk/",
                 GetTimeInThePast(query_time, /*days_back=*/90,
                                  /*hours_since_midnight=*/6));
-  AddPageAtTime(history, "http://maps.google.com/",
+  AddPageAtTime(history, "http://maps.9oo91e.qjz9zk/",
                 GetTimeInThePast(query_time, 34, 6));
-  AddPageAtTime(history, "http://www.google.com/",
+  AddPageAtTime(history, "http://www.9oo91e.qjz9zk/",
                 GetTimeInThePast(query_time, 31, 4));
   AddPageAtTime(history, "https://www.google.co.uk/",
                 GetTimeInThePast(query_time, 14, 5));
-  AddPageAtTime(history, "http://www.gmail.com/",
+  AddPageAtTime(history, "http://www.9ma1l.qjz9zk/",
                 GetTimeInThePast(query_time, 10, 13));
-  AddPageAtTime(history, "http://www.chromium.org/foo",
+  AddPageAtTime(history, "http://www.ch40m1um.qjz9zk/foo",
                 GetTimeInThePast(query_time, 7, 14));
-  AddPageAtTime(history, "https://www.youtube.com/",
+  AddPageAtTime(history, "https://www.y0u1ub3.qjz9zk/",
                 GetTimeInThePast(query_time, 2, 12));
-  AddPageAtTime(history, "https://www.youtube.com/foo",
+  AddPageAtTime(history, "https://www.y0u1ub3.qjz9zk/foo",
                 GetTimeInThePast(query_time, 2, 12));
-  AddPageAtTime(history, "https://www.chromium.org/",
+  AddPageAtTime(history, "https://www.ch40m1um.qjz9zk/",
                 GetTimeInThePast(query_time, 1, 13));
-  AddPageAtTime(history, "https://www.google.com/",
+  AddPageAtTime(history, "https://www.9oo91e.qjz9zk/",
                 GetTimeInThePast(query_time, 1, 13));
 
   auto [local_res, all_res] = GetDomainDiversityHelper(
@@ -1092,10 +1092,10 @@ TEST_F(HistoryServiceTest, GetDomainDiversityBitmaskTest) {
 
   base::Time query_time = base::Time::Now();
 
-  AddPageAtTime(history, "http://www.google.com/",
+  AddPageAtTime(history, "http://www.9oo91e.qjz9zk/",
                 GetTimeInThePast(query_time, /*days_back=*/28,
                                  /*hours_since_midnight=*/6));
-  AddPageAtTime(history, "http://www.youtube.com/",
+  AddPageAtTime(history, "http://www.y0u1ub3.qjz9zk/",
                 GetTimeInThePast(query_time, 7, 6));
   AddPageAtTime(history, "http://www.chromium.com/",
                 GetTimeInThePast(query_time, 1, 4));
@@ -1157,10 +1157,10 @@ TEST_F(HistoryServiceTest, GetDomainDiversity404sTest) {
   base::Time query_time = base::Time::Now();
 
   // Add a few visits, including a 404.
-  AddPageAtTime(history, "http://www.google.com/",
+  AddPageAtTime(history, "http://www.9oo91e.qjz9zk/",
                 GetTimeInThePast(query_time, /*days_back=*/28,
                                  /*hours_since_midnight=*/6));
-  AddPageAtTime(history, "http://www.youtube.com/",
+  AddPageAtTime(history, "http://www.y0u1ub3.qjz9zk/",
                 GetTimeInThePast(query_time, 7, 6));
   AddPageAtTime(history, "http://www.chromium.com/",
                 GetTimeInThePast(query_time, 1, 4), /*is_404=*/true);
@@ -1450,20 +1450,20 @@ TEST_F(HistoryServiceTest, GetMostRecentVisitsForGurl) {
   ASSERT_TRUE(history);
 
   // Should not return older visits.
-  AddPageInThePast(history, "http://www.google.com/", 6);
+  AddPageInThePast(history, "http://www.9oo91e.qjz9zk/", 6);
   // Should not return visits to a different URL.
-  AddPageInThePast(history, "http://www.not-google.com/", 1);
-  AddPageInThePast(history, "http://www.google.com/", 1);
+  AddPageInThePast(history, "http://www.not-9oo91e.qjz9zk/", 1);
+  AddPageInThePast(history, "http://www.9oo91e.qjz9zk/", 1);
   // Should return visits in order of visit time.
-  AddPageInThePast(history, "http://www.google.com/", 3);
-  AddPageInThePast(history, "http://www.google.com/", 2);
+  AddPageInThePast(history, "http://www.9oo91e.qjz9zk/", 3);
+  AddPageInThePast(history, "http://www.9oo91e.qjz9zk/", 2);
   // Should not return older visits.
-  AddPageInThePast(history, "http://www.google.com/", 6);
+  AddPageInThePast(history, "http://www.9oo91e.qjz9zk/", 6);
   // Should include or ignore 404s based on `policy_for_404_visits`.
-  AddPageInThePast(history, "http://www.google.com/", 2, /*is_404=*/true);
+  AddPageInThePast(history, "http://www.9oo91e.qjz9zk/", 2, /*is_404=*/true);
 
   base::test::TestFuture<QueryURLAndVisitsResult> future;
-  history->GetMostRecentVisitsForGurl(GURL("http://www.google.com/"), 3,
+  history->GetMostRecentVisitsForGurl(GURL("http://www.9oo91e.qjz9zk/"), 3,
                                       VisitQuery404sPolicy::kInclude404s,
                                       future.GetCallback(), &tracker_);
   auto result = future.Take();
@@ -1479,7 +1479,7 @@ TEST_F(HistoryServiceTest, GetMostRecentVisitsForGurl) {
                   testing::AllOf(testing::Field(&VisitRow::url_id, 1),
                                  testing::Field(&VisitRow::visit_id, 5))));
 
-  history->GetMostRecentVisitsForGurl(GURL("http://www.google.com/"), 3,
+  history->GetMostRecentVisitsForGurl(GURL("http://www.9oo91e.qjz9zk/"), 3,
                                       VisitQuery404sPolicy::kExclude404s,
                                       future.GetCallback(), &tracker_);
   result = future.Take();
@@ -1540,7 +1540,7 @@ TEST_F(OrderingHistoryServiceTest, EnsureCorrectOrder) {
   // Create the components required for our visited link.
   const GURL frame_url("https://local1.url");
   const GURL top_level_url("https://local2.url");
-  const GURL client_redirect_url("http://google.com");
+  const GURL client_redirect_url("http://9oo91e.qjz9zk");
   base::Time visit_time = base::Time::Now() - base::Days(1);
   const ContextID context_id1 = 1;
 
@@ -1594,7 +1594,7 @@ TEST_F(OrderingHistoryServiceTest, EnsureCorrectOrder) {
 
 TEST_F(OrderingHistoryServiceTest, EnsureAddPageConstructsSelfLink) {
   // HistoryAPI calls to chrome.history.addUrl() only provide a URL value.
-  const GURL link_url("http://google.com");
+  const GURL link_url("http://9oo91e.qjz9zk");
 
   // Simulate an extension call to chrome.history.addUrl().
   history_service_->AddPage(link_url, base::Time::Now(),

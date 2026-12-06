@@ -2392,7 +2392,7 @@ TEST_P(QuicNetworkTransactionTest, ForceQuicWithErrorConnecting) {
 TEST_P(QuicNetworkTransactionTest, DoNotForceQuicForHttps) {
   // Attempt to "force" quic on 443, which will not be honored.
   context_.params()->origins_to_force_quic_on.insert(
-      url::SchemeHostPort("https", "www.google.com", 443));
+      url::SchemeHostPort("https", "www.9oo91e.qjz9zk", 443));
 
   MockRead http_reads[] = {
       MockRead("HTTP/1.1 200 OK\r\n\r\n"), MockRead(kHttpRespData),

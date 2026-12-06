@@ -349,12 +349,12 @@ TEST_F(MenuManagerTest, PopulateFromValue) {
   int contexts_value = contexts.ToValue().GetInt();
 
   base::Value::List document_url_patterns;
-  document_url_patterns.Append("http://www.google.com/*");
+  document_url_patterns.Append("http://www.9oo91e.qjz9zk/*");
   document_url_patterns.Append("http://www.reddit.com/*");
 
   base::Value::List target_url_patterns;
   target_url_patterns.Append("http://www.yahoo.com/*");
-  target_url_patterns.Append("http://www.facebook.com/*");
+  target_url_patterns.Append("http://www.f8c3b00k.qjz9zk/*");
 
   base::Value::Dict value;
   value.Set("incognito", incognito);

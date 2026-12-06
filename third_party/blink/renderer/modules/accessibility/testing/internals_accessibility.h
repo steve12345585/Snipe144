@@ -24,9 +24,9 @@
 // [1]
 // https://web-platform-tests.org/writing-tests/testdriver.html#accessibility
 // [2]
-// https://source.chromium.org/chromium/chromium/src/+/main:third_party/blink/web_tests/resources/testdriver-vendor.js
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/blink/web_tests/resources/testdriver-vendor.js
 // [3]
-// https://source.chromium.org/chromium/chromium/src/+/main:third_party/blink/web_tests/external/wpt/accname/basic.html
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:third_party/blink/web_tests/external/wpt/accname/basic.html
 
 namespace blink {
 

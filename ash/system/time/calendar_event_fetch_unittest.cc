@@ -342,7 +342,7 @@ TEST_F(CalendarEventFetchTest, FetchEventsForNonPrimaryCalendar) {
   base::Time start_of_month = GetStartOfMonthFromString("01 Oct 2023 8:00 GMT");
 
   // The ID and color ID of the calendar we want to fetch events for.
-  std::string calendar_id = "google.com_zu5cft6test@group.calendar.google.com";
+  std::string calendar_id = "9oo91e.qjz9zk_zu5cft6test@group.calendar.9oo91e.qjz9zk";
   std::string calendar_color_id = "14";
 
   // Inject some events.

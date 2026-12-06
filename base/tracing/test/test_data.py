@@ -25,7 +25,7 @@ own test_data download script (third_party/perfetto/tools/test_data).
 
 The script outputs a GCS entry which should be manually added to the
 deps dict in /DEPS. See
-https://chromium.googlesource.com/chromium/src/+/HEAD/docs/gcs_dependencies.md.
+https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/gcs_dependencies.md.
 
 The files are uploaded as gs://perfetto/test_data/file_name-a1b2c3f4.
 """
@@ -79,7 +79,7 @@ def upload_file(filepath: str, dry_run: bool, force: bool):
 
   if completed_process.returncode == 0:
     print('Manually add the deps entry below to the DEPS file. See '
-          'https://chromium.googlesource.com/chromium/src/+/HEAD/docs/gcs_dependencies.md '
+          'https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/gcs_dependencies.md '
           'for more details. Run `test_data.py get_all_deps` to get the full deps entry.')
     sys.stdout.buffer.write(completed_process.stdout)
   else:

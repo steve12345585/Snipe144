@@ -31,7 +31,7 @@
 namespace arc {
 namespace {
 
-constexpr char kTestProfileName[] = "user@gmail.com";
+constexpr char kTestProfileName[] = "user@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kTestGaiaId("1234567890");
 constexpr int64_t kTestTimeMs = 100;
 

@@ -53,7 +53,7 @@ namespace extensions {
 
 namespace {
 
-const char kMatchingUrl[] = "http://google.com/";
+const char kMatchingUrl[] = "http://9oo91e.qjz9zk/";
 const char kMatchingPrefsUrl[] = "http://prefs.com/";
 const char kNotMatchingUrl[] = "http://example.com/";
 const ExtensionId kTestExtensionId = "behllobkkfkfnphdnhnkndlbkcpglgmj";

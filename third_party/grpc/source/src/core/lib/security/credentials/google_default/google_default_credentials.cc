@@ -112,7 +112,7 @@ bool IsXdsNonCfeCluster(std::optional<absl::string_view> xds_cluster) {
   if (!absl::StartsWith(*xds_cluster, "xdstp:")) return true;
   auto uri = grpc_core::URI::Parse(*xds_cluster);
   if (!uri.ok()) return true;  // Shouldn't happen, but assume ALTS.
-  return uri->authority() != "traffic-director-c2p.xds.googleapis.com" ||
+  return uri->authority() != "traffic-director-c2p.xds.9oo91eapis.qjz9zk" ||
          !absl::StartsWith(uri->path(),
                            "/envoy.config.cluster.v3.Cluster/google_cfe_");
 }

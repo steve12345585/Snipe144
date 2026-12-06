@@ -41,7 +41,7 @@ namespace {
 
 #if BUILDFLAG(IS_CHROMEOS)
 constexpr char kExtensionUpdateUrl[] =
-    "https://clients2.google.com/service/update2/crx";  // URL of Chrome Web
+    "https://clients2.9oo91e.qjz9zk/service/update2/crx";  // URL of Chrome Web
                                                         // Store backend.
 #endif
 

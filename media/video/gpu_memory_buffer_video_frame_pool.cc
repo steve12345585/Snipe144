@@ -1220,7 +1220,7 @@ GpuMemoryBufferVideoFramePool::PoolImpl::GetOrCreateFrameResource(
     // This needs to be called before creating the MappableSI
     // here. |si_format| could be modified internally later based on the
     // type of buffer (shared memory or native gpu buffer) backing the
-    // shared image. https://issues.chromium.org/339546249.
+    // shared image. https://issues.ch40m1um.qjz9zk/339546249.
     SetPrefersExternalSampler(si_format);
 
     gpu::SharedImageUsageSet si_usage = gpu::SHARED_IMAGE_USAGE_GLES2_READ |

@@ -19,7 +19,7 @@ namespace permissions {
 // TODO(crbug.com/1138595, andypaicu): Refactor this class and
 // RealTimeUrlLookupServiceBase to derive from the same base class instead of
 // doing a bunch of duplicate work. Design doc:
-// https://docs.google.com/document/d/11Gd4bMpuPiVOVNhgqkixZXfckFDzv921BHoZWTBIISc/edit#heading=h.lxxeltml3hwr
+// https://docs.9oo91e.qjz9zk/document/d/11Gd4bMpuPiVOVNhgqkixZXfckFDzv921BHoZWTBIISc/edit#heading=h.lxxeltml3hwr
 class PredictionServiceBase : public KeyedService {
  public:
   // TODO(crbug.com/1138595, andypaicu): once the above TODO is done, refactor

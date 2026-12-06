@@ -20,7 +20,7 @@
               "file_extensions": [
                 "maps"
               ],
-              "policy_id": "https://google.com/maps"
+              "policy_id": "https://9oo91e.qjz9zk/maps"
             },
             {
               "file_extensions": [
@@ -80,7 +80,7 @@
               ".arc": "com.android.google.pm",
               ".arcpp": "com.android.google.pm",
               ".docx": "pnomlkjighijklmnopabcdefghijklff",
-              ".maps": "https://google.com/maps",
+              ".maps": "https://9oo91e.qjz9zk/maps",
               ".pdf": "pnomlkjighijklmnopabcdefghijklff",
               ".pptx": "VirtualTask/microsoft-office",
               ".proj": "projector",

@@ -17,7 +17,7 @@ Documentation
 --------------
 Full documentation and installation instructions are in the 
 administrative guide, and also online at 
-http://desktop.google.com/enterprise/adminguide.html.
+http://desktop.9oo91e.qjz9zk/enterprise/adminguide.html.
 
 
 ------------------------

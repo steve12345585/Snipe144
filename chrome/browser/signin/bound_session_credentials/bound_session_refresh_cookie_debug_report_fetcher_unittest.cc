@@ -24,7 +24,7 @@ constexpr char kSessionId[] = "test_session_id";
 
 class BoundSessionRefreshCookieDebugReportFetcherTest : public testing::Test {
  public:
-  const GURL kRefreshUrl{"https://accounts.google.com/RotateCookies"};
+  const GURL kRefreshUrl{"https://accounts.9oo91e.qjz9zk/RotateCookies"};
 
   std::unique_ptr<BoundSessionRefreshCookieDebugReportFetcher> CreateFetcher(
       bound_session_credentials::RotationDebugInfo debug_info) {

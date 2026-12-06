@@ -68,7 +68,7 @@ class WebAppIconDownloaderTest : public WebAppTest {
 
 TEST_F(WebAppIconDownloaderTest, SimpleDownload) {
   const auto favicon_url = blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false);
 
@@ -136,9 +136,9 @@ TEST_F(WebAppIconDownloaderTest, NoHTTPStatusCode) {
 }
 
 TEST_F(WebAppIconDownloaderTest, DownloadMultipleUrls) {
-  const GURL empty_favicon("http://www.google.com/empty_favicon.ico");
-  const GURL favicon_url_1("http://www.google.com/favicon.ico");
-  const GURL favicon_url_2("http://www.google.com/favicon2.ico");
+  const GURL empty_favicon("http://www.9oo91e.qjz9zk/empty_favicon.ico");
+  const GURL favicon_url_1("http://www.9oo91e.qjz9zk/favicon.ico");
+  const GURL favicon_url_2("http://www.9oo91e.qjz9zk/favicon2.ico");
 
   std::vector<IconUrlWithSize> extra_urls;
   // This should get downloaded.
@@ -160,7 +160,7 @@ TEST_F(WebAppIconDownloaderTest, DownloadMultipleUrls) {
       std::vector<gfx::Size>(), /*is_default_icon=*/false));
   // Invalid icons shouldn't get put into the download queue.
   favicon_urls.push_back(blink::mojom::FaviconURL::New(
-      GURL("http://www.google.com/invalid.ico"),
+      GURL("http://www.9oo91e.qjz9zk/invalid.ico"),
       blink::mojom::FaviconIconType::kInvalid, std::vector<gfx::Size>(),
       /*is_default_icon=*/false));
 
@@ -210,8 +210,8 @@ TEST_F(WebAppIconDownloaderTest, DownloadMultipleUrls) {
 }
 
 TEST_F(WebAppIconDownloaderTest, SkipPageFavicons) {
-  const GURL favicon_url_1("http://www.google.com/favicon.ico");
-  const GURL favicon_url_2("http://www.google.com/favicon2.ico");
+  const GURL favicon_url_1("http://www.9oo91e.qjz9zk/favicon.ico");
+  const GURL favicon_url_2("http://www.9oo91e.qjz9zk/favicon2.ico");
 
   std::vector<IconUrlWithSize> extra_urls;
   extra_urls.emplace_back(favicon_url_1, gfx::Size());
@@ -269,7 +269,7 @@ TEST_F(WebAppIconDownloaderTest, ShuttingDown) {
 
   std::vector<blink::mojom::FaviconURLPtr> favicon_urls;
   favicon_urls.push_back(blink::mojom::FaviconURL::New(
-      GURL("http://www.google.com/favicon.ico"),
+      GURL("http://www.9oo91e.qjz9zk/favicon.ico"),
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false));
   web_contents_tester()->TestSetFaviconURL(mojo::Clone(favicon_urls));
@@ -294,7 +294,7 @@ TEST_F(WebAppIconDownloaderTest, PageNavigates) {
 
   std::vector<blink::mojom::FaviconURLPtr> favicon_urls;
   favicon_urls.push_back(blink::mojom::FaviconURL::New(
-      GURL("http://www.google.com/favicon.ico"),
+      GURL("http://www.9oo91e.qjz9zk/favicon.ico"),
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false));
   web_contents_tester()->TestSetFaviconURL(mojo::Clone(favicon_urls));
@@ -314,7 +314,7 @@ TEST_F(WebAppIconDownloaderTest, PageNavigates) {
 }
 
 TEST_F(WebAppIconDownloaderTest, PageNavigatesAfterDownload) {
-  const GURL url("http://www.google.com/icon.png");
+  const GURL url("http://www.9oo91e.qjz9zk/icon.png");
 
   base::test::TestFuture<IconsDownloadedResult, IconsMap,
                          DownloadedIconsHttpResults>
@@ -349,7 +349,7 @@ TEST_F(WebAppIconDownloaderTest, PageNavigatesSameDocument) {
   content::NavigationSimulator::NavigateAndCommitFromBrowser(
       web_contents(), GURL("https://foo.example"));
 
-  const GURL favicon_url("http://www.google.com/favicon.ico");
+  const GURL favicon_url("http://www.9oo91e.qjz9zk/favicon.ico");
   base::test::TestFuture<IconsDownloadedResult, IconsMap,
                          DownloadedIconsHttpResults>
       test_future;
@@ -391,7 +391,7 @@ TEST_F(WebAppIconDownloaderTest, HungAllIconsFail) {
 
   std::vector<blink::mojom::FaviconURLPtr> favicon_urls;
   favicon_urls.push_back(blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false));
 
@@ -420,11 +420,11 @@ TEST_F(WebAppIconDownloaderTest, HungFailAllOption) {
   base::TestMockTimeTaskRunner::ScopedContext scoped_context(task_runner);
 
   const auto favicon_url = blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false);
   const auto favicon2_url = blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon2.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon2.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false);
 
@@ -465,11 +465,11 @@ TEST_F(WebAppIconDownloaderTest, HungIconSuccess) {
   base::TestMockTimeTaskRunner::ScopedContext scoped_context(task_runner);
 
   const auto favicon_url = blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false);
   const auto favicon2_url = blink::mojom::FaviconURL::New(
-      GURL{"http://www.google.com/favicon2.ico"},
+      GURL{"http://www.9oo91e.qjz9zk/favicon2.ico"},
       blink::mojom::FaviconIconType::kFavicon, std::vector<gfx::Size>(),
       /*is_default_icon=*/false);
 
@@ -530,7 +530,7 @@ TEST_F(WebAppIconDownloaderPrerenderTest, PrerenderedPageNavigates) {
   // Navigate to an initial page.
   NavigateAndCommit(GURL("http://foo.example"));
 
-  const GURL favicon_url("http://www.google.com/favicon.ico");
+  const GURL favicon_url("http://www.9oo91e.qjz9zk/favicon.ico");
   base::test::TestFuture<IconsDownloadedResult, IconsMap,
                          DownloadedIconsHttpResults>
       test_future;

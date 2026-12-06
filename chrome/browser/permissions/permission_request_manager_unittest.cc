@@ -336,7 +336,7 @@ TEST_F(PermissionRequestManagerTest, UMAForIgnores) {
   WaitForBubbleToBeShown();
   histograms.ExpectTotalCount("Permissions.Engagement.Ignored.Geolocation", 0);
 
-  GURL youtube("http://www.youtube.com/");
+  GURL youtube("http://www.y0u1ub3.qjz9zk/");
   NavigateAndCommit(youtube);
   histograms.ExpectUniqueSample("Permissions.Engagement.Ignored.Geolocation",
                                 kTestEngagementScore, 1);
@@ -415,8 +415,8 @@ TEST_F(PermissionRequestManagerTest, TestEmbargoForEmbeddedPermissionRequest) {
 #if BUILDFLAG(IS_CHROMEOS)
 TEST_F(PermissionRequestManagerTest, TestWebKioskModeSameOrigin) {
   auto request_state =
-      MakeRequestInWebKioskMode(/*url*/ GURL("https://google.com/page"),
-                                /*app_url*/ GURL("https://google.com/launch"));
+      MakeRequestInWebKioskMode(/*url*/ GURL("https://9oo91e.qjz9zk/page"),
+                                /*app_url*/ GURL("https://9oo91e.qjz9zk/launch"));
 
   WaitForBubbleToBeShown();
   // It should be granted by default.
@@ -426,7 +426,7 @@ TEST_F(PermissionRequestManagerTest, TestWebKioskModeSameOrigin) {
 TEST_F(PermissionRequestManagerTest, TestWebKioskModeDifferentOrigin) {
   auto request_state =
       MakeRequestInWebKioskMode(/*url*/ GURL("https://example.com/page"),
-                                /*app_url*/ GURL("https://google.com/launch"));
+                                /*app_url*/ GURL("https://9oo91e.qjz9zk/launch"));
 
   WaitForBubbleToBeShown();
   // It should not be granted by default.
@@ -443,7 +443,7 @@ TEST_F(PermissionRequestManagerTest,
 
   auto request_state =
       MakeRequestInWebKioskMode(/*url*/ GURL("https://example.com/page"),
-                                /*app_url*/ GURL("https://google.com/launch"));
+                                /*app_url*/ GURL("https://9oo91e.qjz9zk/launch"));
 
   WaitForBubbleToBeShown();
 
@@ -465,7 +465,7 @@ TEST_P(PermissionRequestManagerTest,
 
   auto request_state =
       MakeRequestInWebKioskMode(/*url*/ GURL("https://example.com/page"),
-                                /*app_url*/ GURL("https://google.com/launch"));
+                                /*app_url*/ GURL("https://9oo91e.qjz9zk/launch"));
 
   WaitForBubbleToBeShown();
 
@@ -483,7 +483,7 @@ TEST_P(PermissionRequestManagerTest,
 
   auto request_state =
       MakeRequestInWebKioskMode(/*url*/ GURL("https://example.com/page"),
-                                /*app_url*/ GURL("https://google.com/launch"));
+                                /*app_url*/ GURL("https://9oo91e.qjz9zk/launch"));
 
   WaitForBubbleToBeShown();
 

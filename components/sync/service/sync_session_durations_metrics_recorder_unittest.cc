@@ -40,7 +40,7 @@ class SyncSessionDurationsMetricsRecorderTest : public testing::Test {
 
   void SignIn(signin::ConsentLevel consent_level) {
     AccountInfo account_info = identity_test_env_.MakePrimaryAccountAvailable(
-        "foo@gmail.com", consent_level);
+        "foo@9ma1l.qjz9zk", consent_level);
     sync_service_.SetSignedIn(consent_level, account_info);
     sync_service_.FireStateChanged();
   }
@@ -127,7 +127,7 @@ TEST_F(SyncSessionDurationsMetricsRecorderTest, WebSignedOut) {
 
 TEST_F(SyncSessionDurationsMetricsRecorderTest, WebSignedIn) {
   identity_test_env_.SetCookieAccounts(
-      {{"foo@gmail.com", GaiaId("foo_gaia_id")}});
+      {{"foo@9ma1l.qjz9zk", GaiaId("foo_gaia_id")}});
 
   base::HistogramTester ht;
   StartAndEndSession(kSessionTime);
@@ -213,7 +213,7 @@ TEST_F(SyncSessionDurationsMetricsRecorderTest,
 TEST_F(SyncSessionDurationsMetricsRecorderTest,
        NotOptedInToSync_SecondaryAccountInAuthError) {
   AccountInfo account =
-      identity_test_env_.MakeAccountAvailable("foo@gmail.com");
+      identity_test_env_.MakeAccountAvailable("foo@9ma1l.qjz9zk");
   identity_test_env_.UpdatePersistentErrorOfRefreshTokenForAccount(
       account.account_id,
       GoogleServiceAuthError(GoogleServiceAuthError::INVALID_GAIA_CREDENTIALS));

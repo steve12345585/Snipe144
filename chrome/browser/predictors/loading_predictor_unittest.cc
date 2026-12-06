@@ -42,8 +42,8 @@ namespace predictors {
 namespace {
 
 // First two are preconnectable, last one is not (see SetUp()).
-const char kUrl[] = "http://www.google.com/cats";
-const char kUrl2[] = "http://www.google.com/dogs";
+const char kUrl[] = "http://www.9oo91e.qjz9zk/cats";
+const char kUrl2[] = "http://www.9oo91e.qjz9zk/dogs";
 const char kUrl3[] =
     "file://unknown.website/catsanddogs";  // Non http(s) scheme to avoid
                                            // preconnect to the main frame.
@@ -631,8 +631,8 @@ TEST_F(LoadingPredictorPreconnectTest, TestHandleHintWithOpaqueOrigins) {
 // Checks that the behavior of HandleHintByOrigin is expected when
 // only_allow_https = true.
 TEST_F(LoadingPredictorPreconnectTest, TestHandleHintWhenOnlyHttpsAllowed) {
-  GURL main_frame_url_non_https("http://www.google.com/cats");
-  GURL main_frame_url_https("https://www.google.com/cats");
+  GURL main_frame_url_non_https("http://www.9oo91e.qjz9zk/cats");
+  GURL main_frame_url_https("https://www.9oo91e.qjz9zk/cats");
   LoadingPredictor::PreconnectData preconnect_data;
   EXPECT_FALSE(predictor_->HandleHintByOrigin(main_frame_url_non_https,
                                               /*preconnectable=*/true,
@@ -652,8 +652,8 @@ TEST_F(LoadingPredictorPreconnectTest, TestHandleHintWhenOnlyHttpsAllowed) {
 // Checks that HandleHintByOrigin can preresolve correctly.
 TEST_F(LoadingPredictorPreconnectTest,
        TestHandleHintPreresolveWhenOnlyHttpsAllowed) {
-  GURL main_frame_url_non_https("http://www.google.com/cats");
-  GURL main_frame_url_https("https://www.google.com/cats");
+  GURL main_frame_url_non_https("http://www.9oo91e.qjz9zk/cats");
+  GURL main_frame_url_https("https://www.9oo91e.qjz9zk/cats");
   LoadingPredictor::PreconnectData preconnect_data;
   EXPECT_FALSE(predictor_->HandleHintByOrigin(main_frame_url_non_https,
                                               /*preconnectable=*/false,

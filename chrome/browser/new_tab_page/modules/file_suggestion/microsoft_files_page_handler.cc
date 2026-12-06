@@ -28,7 +28,7 @@ using ntp_features::NtpSharepointModuleDataType;
 namespace {
 
 const char kTrendingFilesEndpoint[] =
-    "https://graph.microsoft.com/v1.0/me/insights/trending";
+    "https://graph.m1cr050ft.qjz9zk/v1.0/me/insights/trending";
 
 constexpr net::NetworkTrafficAnnotationTag traffic_annotation =
     net::DefineNetworkTrafficAnnotation("microsoft_files_page_handler", R"(
@@ -51,7 +51,7 @@ constexpr net::NetworkTrafficAnnotationTag traffic_annotation =
           destination_other: "Microsoft Graph API"
           internal {
             contacts {
-              email: "chrome-desktop-ntp@google.com"
+              email: "chrome-desktop-ntp@9oo91e.qjz9zk"
             }
           }
           last_reviewed: "2025-1-16"
@@ -154,7 +154,7 @@ const char kFakeTrendingData[] =
 
 constexpr base::TimeDelta kModuleDismissalDuration = base::Hours(12);
 
-const char kBatchRequestUrl[] = "https://graph.microsoft.com/v1.0/$batch";
+const char kBatchRequestUrl[] = "https://graph.m1cr050ft.qjz9zk/v1.0/$batch";
 const char kNonInsightsRequestBody[] =
     R"({
   "requests": [

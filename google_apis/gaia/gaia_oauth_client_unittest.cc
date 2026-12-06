@@ -139,7 +139,7 @@ const std::string kTestAccessToken = "1/fFAGRNJru1FTz70BzhT3Zg";
 const std::string kTestAccessTokenHandle = "1/kjhH87dfgkj87Hhj5KJkjZ";
 const std::string kTestRefreshToken =
     "1/6BMfW9j53gdGImsixUH6kU5RsR4zwI9lUVX-tqf8JXQ";
-const std::string kTestUserEmail = "a_user@gmail.com";
+const std::string kTestUserEmail = "a_user@9ma1l.qjz9zk";
 const std::string kTestUserId = "8675309";
 const int kTestExpiresIn = 3920;
 
@@ -162,22 +162,22 @@ const std::string kDummyFullUserInfoResult =
     "{"
       "\"family_name\": \"Bar\", "
       "\"name\": \"Foo Bar\", "
-      "\"picture\": \"https://lh4.googleusercontent.com/hash/photo.jpg\", "
+      "\"picture\": \"https://lh4.9oo91eusercontent.qjz9zk/hash/photo.jpg\", "
       "\"locale\": \"en\", "
       "\"gender\": \"male\", "
-      "\"link\": \"https://plus.google.com/+FooBar\", "
+      "\"link\": \"https://plus.9oo91e.qjz9zk/+FooBar\", "
       "\"given_name\": \"Foo\", "
       "\"id\": \"12345678901234567890\""
     "}";
 
 const std::string kDummyTokenInfoResult =
-    "{\"issued_to\": \"1234567890.apps.googleusercontent.com\","
-    "\"audience\": \"1234567890.apps.googleusercontent.com\","
-    "\"scope\": \"https://googleapis.com/oauth2/v2/tokeninfo\","
+    "{\"issued_to\": \"1234567890.apps.9oo91eusercontent.qjz9zk\","
+    "\"audience\": \"1234567890.apps.9oo91eusercontent.qjz9zk\","
+    "\"scope\": \"https://9oo91eapis.qjz9zk/oauth2/v2/tokeninfo\","
     "\"expires_in\":" + base::NumberToString(kTestExpiresIn) + "}";
 
 const std::string kDummyTokenHandleInfoResult =
-    "{\"audience\": \"1234567890.apps.googleusercontent.com\","
+    "{\"audience\": \"1234567890.apps.9oo91eusercontent.qjz9zk\","
     "\"expires_in\":" + base::NumberToString(kTestExpiresIn) + "}";
 
 const std::string kDummyAccountCapabilitiesResult =
@@ -491,7 +491,7 @@ TEST_F(GaiaOAuthClientTest, GetTokenInfo) {
 
   std::string* issued_to = captured_result.FindString("issued_to");
   ASSERT_NE(issued_to, nullptr);
-  ASSERT_EQ("1234567890.apps.googleusercontent.com", *issued_to);
+  ASSERT_EQ("1234567890.apps.9oo91eusercontent.qjz9zk", *issued_to);
 }
 
 TEST_F(GaiaOAuthClientTest, GetTokenHandleInfo) {
@@ -512,7 +512,7 @@ TEST_F(GaiaOAuthClientTest, GetTokenHandleInfo) {
 
   std::string* audience = captured_result.FindString("audience");
   ASSERT_NE(audience, nullptr);
-  ASSERT_EQ("1234567890.apps.googleusercontent.com", *audience);
+  ASSERT_EQ("1234567890.apps.9oo91eusercontent.qjz9zk", *audience);
 }
 
 TEST_P(GaiaOAuthClientGetAccountCapabilitiesTest, GetAccountCapabilities) {

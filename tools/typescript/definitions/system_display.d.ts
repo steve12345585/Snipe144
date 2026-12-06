@@ -12,7 +12,7 @@ declare global {
     export namespace system {
       export namespace display {
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-Bounds
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-Bounds
          */
         export interface Bounds {
           left: number;
@@ -22,7 +22,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-Insets
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-Insets
          */
         export interface Insets {
           left: number;
@@ -32,7 +32,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-DisplayMode
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-DisplayMode
          */
         export interface DisplayMode {
           width: number;
@@ -48,7 +48,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-LayoutPosition
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-LayoutPosition
          */
         export enum LayoutPosition {
           TOP = 'top',
@@ -58,7 +58,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-ActiveState
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-ActiveState
          */
         export enum ActiveState {
           ACTIVE = 'active',
@@ -66,7 +66,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-DisplayLayout
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-DisplayLayout
          */
         export interface DisplayLayout {
           id: string;
@@ -76,7 +76,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-Edid
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-Edid
          */
         export interface Edid {
           manufacturerId: string;
@@ -85,7 +85,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-DisplayUnitInfo
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-DisplayUnitInfo
          */
         export interface DisplayUnitInfo {
           id: string;
@@ -113,7 +113,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-DisplayProperties
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-DisplayProperties
          */
         export interface DisplayProperties {
           isUnified?: boolean;
@@ -128,14 +128,14 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-GetInfoFlags
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-GetInfoFlags
          */
         export interface GetInfoFlags {
           singleUnified?: boolean;
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-MirrorMode
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-MirrorMode
          */
         export enum MirrorMode {
           OFF = 'off',
@@ -144,7 +144,7 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#type-MirrorModeInfo
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#type-MirrorModeInfo
          */
         export interface MirrorModeInfo {
           mode: MirrorMode;
@@ -153,62 +153,62 @@ declare global {
         }
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-getDisplayLayout
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-getDisplayLayout
          */
         export function getDisplayLayout(): Promise<DisplayLayout[]>;
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-getInfo
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-getInfo
          */
         export function getInfo(flags?: GetInfoFlags):
             Promise<DisplayUnitInfo[]>;
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-overscanCalibrationAdjust
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-overscanCalibrationAdjust
          */
         export function overscanCalibrationAdjust(id: string, delta: Insets):
             void;
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-overscanCalibrationComplete
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-overscanCalibrationComplete
          */
         export function overscanCalibrationComplete(id: string): void;
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-overscanCalibrationReset
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-overscanCalibrationReset
          */
         export function overscanCalibrationReset(id: string): void;
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-overscanCalibrationStart
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-overscanCalibrationStart
          */
         export function overscanCalibrationStart(id: string): void;
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-setDisplayLayout
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-setDisplayLayout
          */
         export function setDisplayLayout(layouts: DisplayLayout[]):
             Promise<void>;
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-setDisplayProperties
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-setDisplayProperties
          */
         export function setDisplayProperties(
             id: string, info: DisplayProperties): Promise<void>;
 
         /**
-         * @see https://developer.chrome.com/docs/extensions/reference/system_display/#method-setMirrorMode
+         * @see https://developer.ch40me.qjz9zk/docs/extensions/reference/system_display/#method-setMirrorMode
          */
         export function setMirrorMode(info: MirrorModeInfo): Promise<void>;
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#method-showNativeTouchCalibration
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#method-showNativeTouchCalibration
          */
         export function showNativeTouchCalibration(id: string):
             Promise<boolean>;
 
         /**
-         * @see https://developer.chrome.com/extensions/system.display#event-onDisplayChanged
+         * @see https://developer.ch40me.qjz9zk/extensions/system.display#event-onDisplayChanged
          */
         export const onDisplayChanged: ChromeEvent<() => void>;
       }

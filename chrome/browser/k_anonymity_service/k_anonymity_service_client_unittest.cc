@@ -62,7 +62,7 @@ class KAnonymityServiceClientTest : public testing::Test {
   }
 
   void InitializeIdentity(bool signed_on) {
-    const std::string kTestEmail = "user@gmail.com";
+    const std::string kTestEmail = "user@9ma1l.qjz9zk";
     auto identity_test_env_adaptor =
         std::make_unique<IdentityTestEnvironmentProfileAdaptor>(profile_.get());
     auto* identity_test_env = identity_test_env_adaptor->identity_test_env();
@@ -100,7 +100,7 @@ class KAnonymityServiceClientTest : public testing::Test {
 
   void RespondWithTrustTokenNonUniqueUserID(int id) {
     SimulateResponseForPendingRequest(
-        "https://chromekanonymityauth-pa.googleapis.com/v1/"
+        "https://chromekanonymityauth-pa.9oo91eapis.qjz9zk/v1/"
         "generateShortIdentifier",
         base::StringPrintf("{\"shortClientIdentifier\": %d}", id));
   }
@@ -108,7 +108,7 @@ class KAnonymityServiceClientTest : public testing::Test {
   void RespondWithTrustTokenKeys(int id) {
     SimulateResponseForPendingRequest(
         base::StringPrintf(
-            "https://chromekanonymityauth-pa.googleapis.com/v1/%d/fetchKeys",
+            "https://chromekanonymityauth-pa.9oo91eapis.qjz9zk/v1/%d/fetchKeys",
             id),
         R"({
           "protocolVersion":"TrustTokenV3VOPRF",
@@ -126,7 +126,7 @@ class KAnonymityServiceClientTest : public testing::Test {
 
   void RespondWithTrustTokenIssued(int id) {
     SimulateResponseForPendingRequest(
-        base::StringPrintf("https://chromekanonymityauth-pa.googleapis.com/v1/"
+        base::StringPrintf("https://chromekanonymityauth-pa.9oo91eapis.qjz9zk/v1/"
                            "%d/issueTrustToken",
                            id),
         "");
@@ -290,7 +290,7 @@ TEST_F(KAnonymityServiceClientTest, TryJoinSetFailureDropsAllRequests) {
                           }));
   }
   SimulateFailedResponseForPendingRequest(
-      "https://chromekanonymityauth-pa.googleapis.com/v1/"
+      "https://chromekanonymityauth-pa.9oo91eapis.qjz9zk/v1/"
       "generateShortIdentifier");
   run_loop.Run();
   EXPECT_EQ(0, GetNumPendingURLRequests());
@@ -439,13 +439,13 @@ class OhttpTestNetworkContext : public network::TestNetworkContext {
       EXPECT_EQ(kJoinRelayURL, request->relay_url);
       EXPECT_TRUE(base::StartsWith(
           request->resource_url.spec(),
-          "https://chromekanonymity-pa.googleapis.com/v1/types/"
+          "https://chromekanonymity-pa.9oo91eapis.qjz9zk/v1/types/"
           "fledge/sets/"));
     } else {
       EXPECT_EQ(kQueryRelayURL, request->relay_url);
       EXPECT_TRUE(base::StartsWith(
           request->resource_url.spec(),
-          "https://chromekanonymityquery-pa.googleapis.com/v1:query"));
+          "https://chromekanonymityquery-pa.9oo91eapis.qjz9zk/v1:query"));
     }
     ASSERT_TRUE(request->padding_params);
     EXPECT_FALSE(request->padding_params->add_exponential_pad);
@@ -552,7 +552,7 @@ class KAnonymityServiceClientJoinQueryTest
 
   void RespondWithJoinKey() {
     SimulateResponseForPendingRequest(
-        "https://chromekanonymity-pa.googleapis.com/v1/proxy/keys",
+        "https://chromekanonymity-pa.9oo91eapis.qjz9zk/v1/proxy/keys",
         "binaryKeyInBase64");
   }
 
@@ -563,7 +563,7 @@ class KAnonymityServiceClientJoinQueryTest
 
   void RespondWithQueryKey() {
     SimulateResponseForPendingRequest(
-        "https://chromekanonymityquery-pa.googleapis.com/v1/proxy/keys",
+        "https://chromekanonymityquery-pa.9oo91eapis.qjz9zk/v1/proxy/keys",
         "binaryKeyInBase64");
   }
 
@@ -602,7 +602,7 @@ TEST_F(KAnonymityServiceClientJoinQueryTest, TryJoinSetGetOHTTPKeyFailed) {
                       run_loop.Quit();
                     }));
   SimulateFailedResponseForPendingRequest(
-      "https://chromekanonymity-pa.googleapis.com/v1/proxy/keys");
+      "https://chromekanonymity-pa.9oo91eapis.qjz9zk/v1/proxy/keys");
   run_loop.Run();
   CheckJoinSetHistogramActions(
       hist, {{KAnonymityServiceJoinSetAction::kJoinSet, 1},
@@ -798,7 +798,7 @@ TEST_F(KAnonymityServiceClientJoinQueryTest, TryQuerySetGetOHTTPKeyFailed) {
         ASSERT_EQ(0u, result.size());
       }));
   SimulateFailedResponseForPendingRequest(
-      "https://chromekanonymityquery-pa.googleapis.com/v1/proxy/keys");
+      "https://chromekanonymityquery-pa.9oo91eapis.qjz9zk/v1/proxy/keys");
   run_loop.Run();
   CheckQuerySetHistogramActions(
       hist,
@@ -1039,7 +1039,7 @@ TEST_F(KAnonymityServiceClientJoinQueryTest,
                                   EXPECT_EQ(2, callback_count++);
                                 }));
   SimulateFailedResponseForPendingRequest(
-      "https://chromekanonymityquery-pa.googleapis.com/v1/proxy/keys");
+      "https://chromekanonymityquery-pa.9oo91eapis.qjz9zk/v1/proxy/keys");
   run_loop.Run();
   CheckQuerySetHistogramActions(
       hist,

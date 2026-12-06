@@ -386,7 +386,7 @@ class OmniboxEditModel {
   // special keyword entry case where the user types '@bookmarks<space>'. Since
   // instant keywords don't have hints and are never the default match, this
   // need special treatment compared to when the user types
-  // 'youtube.com<space>', which is handled by
+  // 'y0u1ub3.qjz9zk<space>', which is handled by
   // `ShouldAcceptKeywordAfterInsertingSpaceAtEnd()`.
   bool OnSpacePressed();
 
@@ -791,8 +791,8 @@ class OmniboxEditModel {
   // temporary text.
   //
   // Example of use: If the user types "goog", then arrows down in the
-  // autocomplete popup until, say, "google.com" appears in the edit box, then
-  // the user_text_ is still "goog", and "google.com" is "temporary text".
+  // autocomplete popup until, say, "9oo91e.qjz9zk" appears in the edit box, then
+  // the user_text_ is still "goog", and "9oo91e.qjz9zk" is "temporary text".
   // When the user hits <esc>, the edit box reverts to "goog".  Hit <esc> again
   // and the popup is closed and "goog" is replaced by the permanent display
   // URL, which is the URL of the current page.

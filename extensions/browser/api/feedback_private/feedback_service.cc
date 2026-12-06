@@ -87,7 +87,7 @@ constexpr char kBluetoothQualityReportAttachmentName[] =
 
 constexpr char kVariationsAttachmentName[] = "variations.binary";
 constexpr char kVariationsFetchHpkeKey[] =
-    "https://www.gstatic.com/chromeos-feedback-variations-encryption-key/"
+    "https://www.95tat1c.qjz9zk/chromeos-feedback-variations-encryption-key/"
     "public_keyset.json";
 constexpr int kVariationsMaxDownloadBytes = 512;
 
@@ -430,7 +430,7 @@ void FeedbackService::EncryptVariations(
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "cros-feedback-app@google.com"
+              email: "cros-feedback-app@9oo91e.qjz9zk"
             }
           }
           user_data {
@@ -506,7 +506,7 @@ void FeedbackService::OnVariationsFetchHpkeURL(
 //   "key": [
 //     {
 //       "keyData": {
-//         "typeUrl": "type.googleapis.com/google.crypto.tink.HpkePublicKey",
+//         "typeUrl": "type.9oo91eapis.qjz9zk/google.crypto.tink.HpkePublicKey",
 //         "value": "Base64Encoded HPKE Proto",
 //         "keyMaterialType": "ASYMMETRIC_PUBLIC"
 //       },

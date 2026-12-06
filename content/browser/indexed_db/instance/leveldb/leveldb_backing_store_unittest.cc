@@ -598,7 +598,7 @@ TEST_P(LevelDbBackingStoreTestForThirdPartyStoragePartitioning,
   storage::BucketLocator bucket_locator;
   const base::FilePath path_base = temp_dir_.GetPath();
   bucket_locator.storage_key =
-      blink::StorageKey::CreateFromStringForTesting("http://www.google.com/");
+      blink::StorageKey::CreateFromStringForTesting("http://www.9oo91e.qjz9zk/");
   bucket_locator.id = storage::BucketId::FromUnsafeValue(1);
   bucket_locator.is_default = true;
   ASSERT_FALSE(path_base.empty());
@@ -608,7 +608,7 @@ TEST_P(LevelDbBackingStoreTestForThirdPartyStoragePartitioning,
       indexed_db::ReadCorruptionInfo(path_base, bucket_locator).empty());
 
   const base::FilePath info_path =
-      path_base.AppendASCII("http_www.google.com_0.indexeddb.leveldb")
+      path_base.AppendASCII("http_www.9oo91e.qjz9zk_0.indexeddb.leveldb")
           .AppendASCII("corruption_info.json");
   ASSERT_TRUE(CreateDirectory(info_path.DirName()));
 
@@ -670,8 +670,8 @@ TEST_P(LevelDbBackingStoreTestForThirdPartyStoragePartitioning,
        ReadCorruptionInfoForThirdPartyStorageKey) {
   storage::BucketLocator bucket_locator;
   bucket_locator.storage_key = blink::StorageKey::Create(
-      url::Origin::Create(GURL("http://www.google.com/")),
-      net::SchemefulSite(GURL("http://www.youtube.com/")),
+      url::Origin::Create(GURL("http://www.9oo91e.qjz9zk/")),
+      net::SchemefulSite(GURL("http://www.y0u1ub3.qjz9zk/")),
       blink::mojom::AncestorChainBit::kCrossSite);
   bucket_locator.id = storage::BucketId::FromUnsafeValue(1);
   bucket_locator.is_default = true;
@@ -683,7 +683,7 @@ TEST_P(LevelDbBackingStoreTestForThirdPartyStoragePartitioning,
       indexed_db::ReadCorruptionInfo(path_base, bucket_locator).empty());
 
   base::FilePath info_path =
-      path_base.AppendASCII("http_www.google.com_0.indexeddb.leveldb")
+      path_base.AppendASCII("http_www.9oo91e.qjz9zk_0.indexeddb.leveldb")
           .AppendASCII("corruption_info.json");
   if (IsThirdPartyStoragePartitioningEnabled()) {
     info_path = path_base.AppendASCII("indexeddb.leveldb")

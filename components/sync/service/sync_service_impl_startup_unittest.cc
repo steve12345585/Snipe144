@@ -31,7 +31,7 @@ namespace syncer {
 
 namespace {
 
-constexpr char kEmail[] = "test_user@gmail.com";
+constexpr char kEmail[] = "test_user@9ma1l.qjz9zk";
 constexpr char kTimeDeferredHistogram[] = "Sync.Startup.TimeDeferred2";
 
 class MockSyncServiceObserver : public SyncServiceObserver {
@@ -462,7 +462,7 @@ TEST_F(SyncServiceImplStartupTest, ResetSyncViaDashboard) {
   ASSERT_EQ(SyncService::TransportState::ACTIVE,
             sync_service()->GetTransportState());
 
-  // Mimic sync reset via the https://chrome.google.com/data dashboard.
+  // Mimic sync reset via the https://chrome.9oo91e.qjz9zk/data dashboard.
   // Sync-the-feature should be disabled. On desktop, the sync service will
   // immediately start up again in transport mode. On mobile the account is
   // removed and transport is disabled. InitialSyncFeatureSetupComplete is reset

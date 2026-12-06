@@ -13,7 +13,7 @@ namespace blink {
 // TextFragmentSelector represents a single text=... selector of a
 // TextFragmentAnchor, parsed into its components.
 // TODO(bokan): This should be renamed to TextSelectorParams:
-// https://docs.google.com/document/d/1yE75LfQn9GsooOyWWH---obsV46gT4JAUr9uWIYXp28/edit?usp=sharing.
+// https://docs.9oo91e.qjz9zk/document/d/1yE75LfQn9GsooOyWWH---obsV46gT4JAUr9uWIYXp28/edit?usp=sharing.
 class CORE_EXPORT TextFragmentSelector final {
  public:
   // Parses the serialized form into a TextFragmentSelector object. The

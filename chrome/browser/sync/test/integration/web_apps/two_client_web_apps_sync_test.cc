@@ -124,11 +124,11 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest, Basic) {
   install_observer.BeginListening();
 
   std::u16string app_name = u"Test name";
-  auto start_url = GURL("http://www.chromium.org/path");
+  auto start_url = GURL("http://www.ch40m1um.qjz9zk/path");
   auto info = WebAppInstallInfo::CreateWithStartUrlForTesting(start_url);
   info->title = app_name;
   info->description = u"Test description";
-  info->scope = GURL("http://www.chromium.org/");
+  info->scope = GURL("http://www.ch40m1um.qjz9zk/");
   webapps::AppId app_id =
       apps_helper::InstallWebApp(GetProfile(0), std::move(info));
 
@@ -136,7 +136,7 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest, Basic) {
   const WebAppRegistrar& registrar = GetRegistrar(GetProfile(1));
   EXPECT_EQ(base::UTF8ToUTF16(registrar.GetAppShortName(app_id)), app_name);
   EXPECT_EQ(registrar.GetAppStartUrl(app_id), start_url);
-  EXPECT_EQ(registrar.GetAppScope(app_id), GURL("http://www.chromium.org/"));
+  EXPECT_EQ(registrar.GetAppScope(app_id), GURL("http://www.ch40m1um.qjz9zk/"));
 
   EXPECT_TRUE(AllProfilesHaveSameWebAppIds());
 }
@@ -146,12 +146,12 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest, Minimal) {
   install_observer.BeginListening();
 
   webapps::AppId app_id = web_app::test::InstallDummyWebApp(
-      GetProfile(0), "Test name", GURL("http://www.chromium.org/"));
+      GetProfile(0), "Test name", GURL("http://www.ch40m1um.qjz9zk/"));
 
   EXPECT_EQ(install_observer.Wait(), app_id);
   const WebAppRegistrar& registrar = GetRegistrar(GetProfile(1));
   EXPECT_EQ(registrar.GetAppShortName(app_id), "Test name");
-  EXPECT_EQ(registrar.GetAppStartUrl(app_id), GURL("http://www.chromium.org/"));
+  EXPECT_EQ(registrar.GetAppStartUrl(app_id), GURL("http://www.ch40m1um.qjz9zk/"));
 
   EXPECT_TRUE(AllProfilesHaveSameWebAppIds());
 }
@@ -160,11 +160,11 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest, ThemeColor) {
   WebAppTestInstallObserver install_observer(GetProfile(1));
   install_observer.BeginListening();
 
-  auto start_url = GURL("http://www.chromium.org/");
+  auto start_url = GURL("http://www.ch40m1um.qjz9zk/");
   SkColor theme_color = SK_ColorBLUE;
   std::u16string app_name = u"Test name";
   auto info = WebAppInstallInfo::CreateWithStartUrlForTesting(
-      GURL("http://www.chromium.org/"));
+      GURL("http://www.ch40m1um.qjz9zk/"));
   info->title = app_name;
   info->theme_color = theme_color;
   webapps::AppId app_id =
@@ -185,7 +185,7 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest, IsLocallyInstalled) {
   install_observer.BeginListening();
 
   webapps::AppId app_id = web_app::test::InstallDummyWebApp(
-      GetProfile(0), "Test name", GURL("http://www.chromium.org/"));
+      GetProfile(0), "Test name", GURL("http://www.ch40m1um.qjz9zk/"));
   EXPECT_EQ(GetRegistrar(GetProfile(0)).GetInstallState(app_id),
             web_app::proto::INSTALLED_WITH_OS_INTEGRATION);
 
@@ -215,9 +215,9 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest,
   const WebAppRegistrar& registrar1 = GetRegistrar(GetProfile(1));
 
   std::u16string title_a = u"Test name A";
-  auto scope_a = GURL("http://www.chromium.org/path/to/");
+  auto scope_a = GURL("http://www.ch40m1um.qjz9zk/path/to/");
   SkColor theme_color_a = SK_ColorBLUE;
-  auto start_url = GURL("http://www.chromium.org/path/to/start_url");
+  auto start_url = GURL("http://www.ch40m1um.qjz9zk/path/to/start_url");
   auto info_a = WebAppInstallInfo::CreateWithStartUrlForTesting(start_url);
   info_a->title = title_a;
   info_a->description = u"Description A";
@@ -237,7 +237,7 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest,
 
   std::u16string title_b = u"Test name B";
   std::u16string description_b = u"Description B";
-  auto scope_b = GURL("http://www.chromium.org/path/to/");
+  auto scope_b = GURL("http://www.ch40m1um.qjz9zk/path/to/");
   SkColor theme_color_b = SK_ColorRED;
   // Reinstall same app in Profile 0 with a different metadata aside from the
   // start_url.
@@ -259,7 +259,7 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest,
   // sync has propagated to the other profile.
   webapps::AppId app_id_c =
       web_app::test::InstallDummyWebApp(GetProfile(0), "Different test name",
-                                        GURL("http://www.notchromium.org/"));
+                                        GURL("http://www.notch40m1um.qjz9zk/"));
   EXPECT_NE(app_id_a, app_id_c);
   EXPECT_EQ(WebAppTestInstallObserver(GetProfile(1)).BeginListeningAndWait(),
             app_id_c);
@@ -474,10 +474,10 @@ IN_PROC_BROWSER_TEST_P(TwoClientWebAppsSyncTest, SyncUserDisplayModeChange) {
   install_observer.BeginListening();
 
   auto info = WebAppInstallInfo::CreateWithStartUrlForTesting(
-      GURL("http://www.chromium.org/path"));
+      GURL("http://www.ch40m1um.qjz9zk/path"));
   info->title = u"Test name";
   info->description = u"Test description";
-  info->scope = GURL("http://www.chromium.org/");
+  info->scope = GURL("http://www.ch40m1um.qjz9zk/");
   info->user_display_mode = mojom::UserDisplayMode::kStandalone;
   webapps::AppId app_id =
       apps_helper::InstallWebApp(GetProfile(0), std::move(info));

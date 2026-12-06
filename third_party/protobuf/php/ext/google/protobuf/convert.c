@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 #include "convert.h"
 
@@ -514,5 +514,5 @@ void Convert_ModuleInit(void) {
 
   zend_declare_class_constant_string(GPBUtil_class_entry, prefix_name,
                                      strlen(prefix_name),
-                                     "type.googleapis.com/");
+                                     "type.9oo91eapis.qjz9zk/");
 }

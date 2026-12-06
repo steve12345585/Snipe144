@@ -36,7 +36,7 @@ class TestPageTest : public RenderViewHostImplTestHarness,
 
 TEST_F(TestPageTest, UpdateManifestUrl) {
   TestPage& page = main_test_rfh()->GetPage();
-  const GURL kFakeManifestURL = GURL("http://www.google.com/manifest.json");
+  const GURL kFakeManifestURL = GURL("http://www.9oo91e.qjz9zk/manifest.json");
 
   page.UpdateManifestUrl(kFakeManifestURL);
   auto& manifest_url = page.GetManifestUrl();

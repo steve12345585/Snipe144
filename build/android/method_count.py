@@ -73,7 +73,7 @@ class DexStatsCollector:
   def GetDexCacheSize(self, pre_oreo):
     """Returns number of bytes of dirty RAM is consumed from all dex files."""
     # Dex Cache was optimized in Android Oreo:
-    # https://source.android.com/devices/tech/dalvik/improvements#dex-cache-removal
+    # https://source.8n6r01d.qjz9zk/devices/tech/dalvik/improvements#dex-cache-removal
     if pre_oreo:
       total = sum(self.GetTotalCounts().values())
     else:

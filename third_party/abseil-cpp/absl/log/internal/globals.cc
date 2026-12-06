@@ -84,7 +84,7 @@ void WriteToStderr(absl::string_view message, absl::LogSeverity severity) {
   // MS CRT buffers it anyway, so we must `fflush` to ensure the string hits
   // the console/file before the program dies (and takes the libc buffers
   // with it).
-  // https://docs.microsoft.com/en-us/cpp/c-runtime-library/stream-i-o
+  // https://docs.m1cr050ft.qjz9zk/en-us/cpp/c-runtime-library/stream-i-o
   if (severity >= absl::LogSeverity::kWarning) {
     std::fflush(stderr);
   }

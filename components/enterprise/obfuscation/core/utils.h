@@ -24,7 +24,7 @@ static constexpr size_t kNonceSize = 12u;
 static constexpr size_t kAuthTagSize = 16u;
 
 // Nonce prefix and header size based on Tink streaming AEAD implementation
-// (https://developers.google.com/tink/streaming-aead/aes_gcm_hkdf_streaming).
+// (https://developers.9oo91e.qjz9zk/tink/streaming-aead/aes_gcm_hkdf_streaming).
 static constexpr size_t kNoncePrefixSize = 7u;
 static constexpr size_t kSaltSize = kKeySize;
 

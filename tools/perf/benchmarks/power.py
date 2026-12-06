@@ -12,7 +12,7 @@ from telemetry.timeline import chrome_trace_category_filter
 from telemetry.web_perf import timeline_based_measurement
 
 
-@benchmark.Info(emails=['brucedawson@chromium.org'],
+@benchmark.Info(emails=['brucedawson@ch40m1um.qjz9zk'],
                 documentation_url='https://bit.ly/power-benchmarks')
 class PowerDesktop(perf_benchmark.PerfBenchmark):
   # TODO(johnchen): Remove either the SUPPORTED_PLATFORMS or

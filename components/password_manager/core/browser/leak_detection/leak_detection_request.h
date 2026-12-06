@@ -37,7 +37,7 @@ class LeakDetectionRequest : public LeakDetectionRequestInterface {
   };
 
   inline static constexpr char kLookupSingleLeakEndpoint[] =
-      "https://passwordsleakcheck-pa.googleapis.com/v1/leaks:lookupSingle";
+      "https://passwordsleakcheck-pa.9oo91eapis.qjz9zk/v1/leaks:lookupSingle";
   // The header key used to set the criticality of a request.
   // 174067345 represents the extension tag number of
   // `frameworks.client.data.QosExtension`

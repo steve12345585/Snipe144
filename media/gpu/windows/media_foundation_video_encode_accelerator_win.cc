@@ -73,7 +73,7 @@ constexpr uint32_t kDefaultGOPLength = 3000;
 constexpr uint32_t kDefaultTargetBitrate = 5000000u;
 constexpr size_t kNumInputBuffers = 3;
 // Media Foundation uses 100 nanosecond units for time, see
-// https://msdn.microsoft.com/en-us/library/windows/desktop/ms697282(v=vs.85).aspx.
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms697282(v=vs.85).aspx.
 constexpr size_t kOneMicrosecondInMFSampleTimeUnits = 10;
 
 // Get distance from current frame to next temporal base layer frame.
@@ -87,7 +87,7 @@ uint32_t GetDistanceToNextTemporalBaseLayer(uint32_t frame_number,
 }
 
 // Per
-// https://learn.microsoft.com/en-us/windows/win32/medfound/handling-stream-changes,
+// https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/handling-stream-changes,
 // encoders should only accept an input type that matches the currently
 // configured output type. If we want to change the frame rate, a
 // stream restart flow is needed, which in turn generates a key-frame on the
@@ -1320,7 +1320,7 @@ bool MediaFoundationVideoEncodeAccelerator::ActivateAsyncEncoder(
 
       // The component that calls ActivateObject is
       // responsible for calling ShutdownObject,
-      // https://docs.microsoft.com/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfactivate-shutdownobject.
+      // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/mfobjects/nf-mfobjects-imfactivate-shutdownobject.
       activate->ShutdownObject();
     }
   }
@@ -1334,7 +1334,7 @@ bool MediaFoundationVideoEncodeAccelerator::ActivateAsyncEncoder(
   hr = encoder_->GetAttributes(&all_attributes);
   if (SUCCEEDED(hr)) {
     // An asynchronous MFT must support dynamic format changes,
-    // https://docs.microsoft.com/en-us/windows/win32/medfound/asynchronous-mfts#format-changes.
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/asynchronous-mfts#format-changes.
     UINT32 dynamic = FALSE;
     hr = all_attributes->GetUINT32(MFT_SUPPORT_DYNAMIC_FORMAT_CHANGE, &dynamic);
     if (!dynamic) {
@@ -1343,7 +1343,7 @@ bool MediaFoundationVideoEncodeAccelerator::ActivateAsyncEncoder(
     }
 
     // Unlock the selected asynchronous MFTs,
-    // https://docs.microsoft.com/en-us/windows/win32/medfound/asynchronous-mfts#unlocking-asynchronous-mfts.
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/asynchronous-mfts#unlocking-asynchronous-mfts.
     UINT32 async = FALSE;
     hr = all_attributes->GetUINT32(MF_TRANSFORM_ASYNC, &async);
     if (!async) {

@@ -71,7 +71,7 @@ void NativeWinAppFetcherImpl::FetchAppsForUrl(
 
   // FindAppUriHandlersAsync API returns list of apps that is validated
   // by the sites.
-  // https://docs.microsoft.com/en-us/windows/uwp/
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/uwp/
   // launch-resume/web-to-app-linking
   hr = launcher->FindAppUriHandlersAsync(url_win.Get(), &enum_operation_);
   if (FAILED(hr)) {

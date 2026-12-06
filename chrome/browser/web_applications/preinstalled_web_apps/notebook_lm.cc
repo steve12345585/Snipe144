@@ -20,9 +20,9 @@
 namespace web_app {
 
 ExternalInstallOptions GetConfigForNotebookLm() {
-  static constexpr char kInstallUrl[] = "https://notebooklm.google.com/install";
-  static constexpr char kStartUrl[] = "https://notebooklm.google.com/";
-  static constexpr char kScopeUrl[] = "https://notebooklm.google.com/";
+  static constexpr char kInstallUrl[] = "https://notebooklm.9oo91e.qjz9zk/install";
+  static constexpr char kStartUrl[] = "https://notebooklm.9oo91e.qjz9zk/";
+  static constexpr char kScopeUrl[] = "https://notebooklm.9oo91e.qjz9zk/";
   static constexpr char kManifestId[] = "";
 
   ExternalInstallOptions options(

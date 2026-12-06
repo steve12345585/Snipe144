@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Bookmarks histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -26,8 +26,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>johntlee@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>johntlee@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     Logs when a user action triggers a command in the bookmark manager. Commands
     can be triggered by keyboard shortcuts, menu items or other buttons in the
@@ -43,8 +43,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BookmarkManager.ResultsRenderedTime" units="ms"
     expires_after="2026-05-10">
-  <owner>johntlee@chromium.org</owner>
-  <owner>dpapad@chromium.org</owner>
+  <owner>johntlee@ch40m1um.qjz9zk</owner>
+  <owner>dpapad@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time taken to load the bookmarks Web UI and render. This is
     roughly equivalent to 'time to first meaningful paint' for the bookmark
@@ -54,8 +54,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.AddBookmarkType" enum="BookmarkType"
     expires_after="2026-05-17">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the bookmark entry is a user bookmark or a partner bookmark
     when it is added. Only recorded on Android.
@@ -64,8 +64,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.AddedPerProfileType" enum="BrowserProfileType"
     expires_after="2026-05-03">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-privacy-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-privacy-core@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records when a bookmark is added sliced on profile type.
 
@@ -76,16 +76,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Android.BackendLoaded"
     enum="JavaBookmarkBridgeBackends" expires_after="2026-05-17">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>Recorded when a bookmark bridge backend successfully loads.</summary>
 </histogram>
 
 <histogram
     name="Bookmarks.Android.BackendLoadTime.{JavaBookmarkBackendClients}"
     units="ms" expires_after="2026-09-14">
-  <owner>wylieb@chromium.org</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@ch40m1um.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     How long it takes to load the given backends in the java bookmark bridge.
     Time is measured from when the bridge singleton is instantiated to when each
@@ -103,8 +103,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Android.LoadedState"
     enum="JavaBookmarkBridgeLoadedState" expires_after="2026-05-17">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when the aggregated BookmarkBridge loading state changes. This is
     recorded when the java bridge is created, and again when all the different
@@ -115,8 +115,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Bookmarks.AttachedBar.CurrentTab.TimeToFirstVisuallyNonEmptyPaint"
     units="ms" expires_after="2024-01-31">
-  <owner>tluk@chromium.org</owner>
-  <owner>chrome-cros@google.com</owner>
+  <owner>tluk@ch40m1um.qjz9zk</owner>
+  <owner>chrome-cros@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the time between when the user first launches a bookmark from the
     attached bookmark bar into the current tab to when we receive the first
@@ -127,8 +127,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.AverageNodeSize" units="Bytes"
     expires_after="2026-01-11">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the average size of bookmark nodes on disk. Approximated by dividing
     the total size on disk by the number of non-folder nodes. Recorded at
@@ -138,9 +138,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkAllTabsWithTabsCount.Incognito" units="tabs"
     expires_after="2023-01-01">
-  <owner>roagarwal@chromium.org</owner>
-  <owner>sideyilmaz@chromium.org</owner>
-  <owner>chrome-incognito@google.com</owner>
+  <owner>roagarwal@ch40m1um.qjz9zk</owner>
+  <owner>sideyilmaz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-incognito@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records the count of tabs when a user bookmarks all open
     tabs, in incognito mode.
@@ -149,9 +149,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkAllTabsWithTabsCount.Regular" units="tabs"
     expires_after="2023-03-19">
-  <owner>roagarwal@chromium.org</owner>
-  <owner>sideyilmaz@chromium.org</owner>
-  <owner>chrome-incognito@google.com</owner>
+  <owner>roagarwal@ch40m1um.qjz9zk</owner>
+  <owner>sideyilmaz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-incognito@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records the count of tabs when a user bookmarks all open
     tabs, in regular mode.
@@ -160,9 +160,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkBar.Android.ShownOnStartUp"
     enum="BooleanShown" expires_after="2026-05-03">
-  <owner>mschillaci@google.com</owner>
-  <owner>eleanorlee@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>eleanorlee@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the bookmark bar is shown at startup or not. This records
     true (enabled/shown) when the user has a Desktop Profile pref and is on a
@@ -183,9 +183,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkBar.Android.ShownOnStartUpReason"
     enum="BookmarkBarShownReason" expires_after="2026-05-03">
-  <owner>mschillaci@google.com</owner>
-  <owner>eleanorlee@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>eleanorlee@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason that the bookmark bar is shown/not shown on start-up,
     which can be because of a Profile pref, device preference, or environment
@@ -202,9 +202,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkBar.Click" enum="BookmarkBarClickType"
     expires_after="2026-05-03">
-  <owner>mschillaci@google.com</owner>
-  <owner>eleanorlee@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>eleanorlee@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when users click on an item that is part of the bookmark bar or its
     anchored pop-up menu. Emits an enum corresponding to the type of click that
@@ -215,8 +215,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Bookmarks.BookmarkBar.NavigationOrActivationToFirstContentfulPaint"
     units="ms" expires_after="2026-05-24">
-  <owner>robertlin@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>robertlin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time from navigation start or prerender activation to first
     contentful paint for bookmark bar. Refer to
@@ -227,8 +227,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Bookmarks.BookmarkBar.NavigationOrActivationToFirstMeaningfulPaint"
     units="ms" expires_after="2026-05-17">
-  <owner>robertlin@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>robertlin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time from navigation start or prerender activation to first
     meaningful paint for bookmark bar. Refer to
@@ -240,8 +240,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Bookmarks.BookmarkBar.NavigationOrActivationToLargestContentfulPaint"
     units="ms" expires_after="2026-05-24">
-  <owner>robertlin@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>robertlin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time from navigation start or prerender activation to largest
     contentful paint for bookmark bar. Refer to
@@ -251,8 +251,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkBar.PrerenderNavigationToActivation"
     units="ms" expires_after="2026-06-14">
-  <owner>robertlin@chromium.org</owner>
-  <owner>chrome-prerendering@google.com</owner>
+  <owner>robertlin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-prerendering@9oo91e.qjz9zk</owner>
   <summary>
     Measures the time from the prerendering navigation starts to prerender
     activation. Refer to
@@ -262,8 +262,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkBar.Shown" enum="BooleanShown"
     expires_after="2026-05-24">
-  <owner>amelies@google.com</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>amelies@9oo91e.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     Records whether the bookmark bar is shown at startup or not.
 
@@ -279,9 +279,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkBar.ToggledByKeyboardShortcut"
     enum="BooleanEnabled" expires_after="2026-05-17">
-  <owner>mschillaci@google.com</owner>
-  <owner>eleanorlee@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>eleanorlee@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when users show/hide the bookmarks bar using the keyboard shortcut
     Ctrl+Shift+B. Emits enabled if the bar will be shown after the shortcut and
@@ -291,9 +291,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarkBar.ToggledInSettings" enum="BooleanEnabled"
     expires_after="2026-05-03">
-  <owner>mschillaci@google.com</owner>
-  <owner>eleanorlee@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>eleanorlee@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Emitted when users show/hide the bookmarks bar using the Appearance Settings
     page toggle. Emits enabled if the bar will be shown after the shortcut and
@@ -303,8 +303,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarksBar.DragDropType"
     enum="BookmarkBarDragDropType" expires_after="2026-05-24">
-  <owner>dfried@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>dfried@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a bookmarks bar drag-drop is from a URL (e.g. from the
     location bar) or from the bookmarks bar itself (which is effectively a
@@ -314,8 +314,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarksBarStatus.OnReadingListOpened"
     enum="BookmarkBarPrefAndState" expires_after="2022-08-28">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     This records the Boomarks bar pref state and status when the reading list is
     opened. This will help determine how often the reading list is accessed from
@@ -326,8 +326,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.BookmarksExistInStorageType.{SubtreeSelection}"
     enum="BookmarksExistInStorageType" expires_after="2026-05-03">
-  <owner>rsult@google.com</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>rsult@9oo91e.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the storage in which the bookmarks {SubtreeSelection} are stored in.
     Recorded every 24 hours or on the next startup. Recorded only if there exist
@@ -342,8 +342,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Clone.NumCloned" units="bookmarks"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of bookmarks that were selected when a clone operation
     starts. It doesn't include the children included in folder copies.
@@ -355,7 +355,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Count.OnProfileLoad3" units="bookmarks"
     expires_after="2026-05-03">
-  <owner>mamir@chromium.org</owner>
+  <owner>mamir@ch40m1um.qjz9zk</owner>
   <summary>
     The total number of bookmarks a user has saved, excluding folders. Recorded
     when a profile is opened - precisely, when bookmarks are loaded into storage
@@ -371,8 +371,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.EditLocation" enum="BookmarkLaunchLocation"
     expires_after="2026-05-24">
-  <owner>dfried@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>dfried@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Logs a UI location from which a bookmark is edited, after the user opts to
     edit or rename a bookmark or folder via a context menu, and immediately
@@ -382,8 +382,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.EditURLSource" enum="BookmarkEditSource"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the edit action users take on their bookmarks.
 
@@ -394,14 +394,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.EntryPoint" enum="BookmarksEntryPoint"
     expires_after="2026-05-24">
-  <owner>ianwen@chromium.org</owner>
+  <owner>ianwen@ch40m1um.qjz9zk</owner>
   <summary>How users add a new bookmark.</summary>
 </histogram>
 
 <histogram name="Bookmarks.IdsReassigned2.OnProfileLoad.{BookmarksFileType}"
     enum="BooleanReassigned" expires_after="2026-05-20">
-  <owner>mastiz@chromium.org</owner>
-  <owner>arthurmilchior@chromium.org</owner>
+  <owner>mastiz@ch40m1um.qjz9zk</owner>
+  <owner>arthurmilchior@ch40m1um.qjz9zk</owner>
   <summary>
     Logs whether or not bookmark node IDs were reassigned when loading the
     {BookmarksFileType}. Recorded on profile load. Note that older versions of
@@ -417,15 +417,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.LaunchLocation" enum="BookmarkLaunchLocation"
     expires_after="2026-05-03">
-  <owner>ianwen@chromium.org</owner>
+  <owner>ianwen@ch40m1um.qjz9zk</owner>
   <summary>Logs a UI location from which a bookmark is launched.</summary>
 </histogram>
 
 <histogram name="Bookmarks.MobileBookmarkManager.DisplayOptionUsed"
     enum="MobileBookmarkManagerBookmarkRowDisplayPref"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user interacts with the display options in the mobile
     bookmarks manager.
@@ -438,8 +438,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.MobileBookmarkManager.FilterShown"
     enum="MobileBookmarkManagerFilter" expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records when the filter options are shown to the user in mobile bookmarks
     manager. This isn't recorded in any particular interval, so the raw counts
@@ -449,8 +449,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.MobileBookmarkManager.FilterUsed2"
     enum="MobileBookmarkManagerFilter" expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user interacts with the filter options in the mobile
     bookmarks manager. Recorded for both on/off events.
@@ -459,9 +459,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.MobileBookmarkManager.OpenedURL" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>mschillaci@google.com</owner>
-  <owner>eleanorlee@google.com</owner>
-  <owner>clank-app-team@google.com</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>eleanorlee@9oo91e.qjz9zk</owner>
+  <owner>clank-app-team@9oo91e.qjz9zk</owner>
   <summary>
     Emitted whenever a user has opened a bookmark via any method within the
     application. This histogram provides a raw count of the amount of usage
@@ -471,8 +471,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.MobileBookmarkManager.SortOptionUsed"
     enum="MobileBookmarkManagerBookmarkRowSortOrder" expires_after="2026-04-05">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records when a user interacts with the sort options in the mobile bookmarks
     manager.
@@ -485,8 +485,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Bookmarks.MultipleOpened.OpenBookmarkTimeInterval2.{BookmarkType}"
     units="ms" expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the time interval between the time the bookmark was added/opened.
 
@@ -505,8 +505,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.MultipleOpened.OpenBookmarkType" enum="BookmarkType"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the bookmark entry is a user bookmark or a partner bookmark
     when it is opened.
@@ -521,8 +521,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.OpenBookmarkManager.PerProfileType"
     enum="BrowserProfileType" expires_after="2025-07-13">
-  <owner>roagarwal@chromium.org</owner>
-  <owner>chrome-incognito@google.com</owner>
+  <owner>roagarwal@ch40m1um.qjz9zk</owner>
+  <owner>chrome-incognito@9oo91e.qjz9zk</owner>
   <summary>
     This records the number of times the bookmark manager is opened from regular
     or Incognito tab. This histogram only records the count from
@@ -533,8 +533,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.OpenBookmarkTimeInterval2.{BookmarkType}" units="ms"
     expires_after="2026-05-24">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     A new version of Bookmarks.OpenBookmarkTimeInterval.{BookmarkType}, to rule
     out corrupted data introduced by a timestamp bug.
@@ -548,8 +548,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.OpenBookmarkType" enum="BookmarkType"
     expires_after="2026-05-17">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Logs whether the bookmark entry is a user bookmark or a partner bookmark
     when it is opened.
@@ -558,8 +558,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Opened.TimeSinceAdded" units="days"
     expires_after="2026-05-17">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records when a bookmark is added sliced by when it was added.
 
@@ -570,8 +570,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Opened.TimeSinceLastUsed" units="days"
     expires_after="2026-05-24">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records when a bookmark is added sliced by when it was last
     used.
@@ -583,8 +583,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.ParentFolderType" enum="BookmarkFolderType"
     expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     This histogram records the parent folder added to whenever a bookmark is
     created or moved.
@@ -593,8 +593,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.ReadingList.NumberOfItems" units="items"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Logs the total number of reading list items shown in the reading list on the
     Android Bookmarks page when it is opened.
@@ -603,8 +603,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.ReadingList.NumberOfReadItems" units="items"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Logs the number of read items shown in the reading list on the Android
     Bookmarks page when it is opened.
@@ -616,8 +616,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.ReadingList.NumberOfUnreadItems" units="items"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Logs the number of unread items shown in the reading list on the Android
     Bookmarks page when it is opened.
@@ -629,8 +629,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.RemovedLocation" enum="BookmarkLaunchLocation"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Logs a UI location from which one or more bookmarks are removed, after the
     user requests them to be removed via a menu and immediately before they are
@@ -640,8 +640,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.RemovedSource" enum="BookmarkEditSource"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the source when a bookmark is removed.
 
@@ -653,8 +653,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.ReorderDropTarget{ParentNode}"
     enum="BookmarkReorderDropTarget" expires_after="2026-05-10">
-  <owner>msalama@chromium.org</owner>
-  <owner>chrome-signin-team@google.com</owner>
+  <owner>msalama@ch40m1um.qjz9zk</owner>
+  <owner>chrome-signin-team@9oo91e.qjz9zk</owner>
   <summary>
     Records where a bookmark is dropped: on bookmark bar, bookmark menu or a UI
     that uses the bookmark manager API. Recorded everytime a bookmark is
@@ -677,8 +677,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.StarEntryPoint.ClickedAction"
     enum="StarEntryPointAction" expires_after="2022-08-28">
-  <owner>corising@chromium.org</owner>
-  <owner>top-chrome-desktop-ui@google.com</owner>
+  <owner>corising@ch40m1um.qjz9zk</owner>
+  <owner>top-chrome-desktop-ui@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when an action in the Bookmark icon menu is clicked.
   </summary>
@@ -686,8 +686,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Storage.FileSizeAtStartup2" units="KB"
     expires_after="2026-05-17">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Size of the bookmarks file, recorded when the bookmarks model is loaded.
 
@@ -700,8 +700,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Storage.TimeSinceLastScheduledSave" units="ms"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Time delta between bookmark file saves, recorded when a save occurs.
     Recorded on the first save as the time since startup.
@@ -714,8 +714,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Storage.TimeToLoadAtStartup2" units="ms"
     expires_after="2026-05-24">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Duration of loading bookmarks from disk, recorded when the bookmark model is
     loaded.
@@ -729,8 +729,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Times.OnProfileLoad.MostRecentlyAddedFolderInDays"
     units="days" expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records how long ago (in days) the most recently added folder was added.
     Only emitted if the user has a folder with at least one child. Days are
@@ -753,8 +753,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Times.OnProfileLoad.MostRecentlySavedBookmarkInDays"
     units="days" expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records how long ago (in days) the most recently saved bookmark was saved.
     Only emitted if the user has a bookmark. Days are computed by comparing the
@@ -777,8 +777,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Times.OnProfileLoad.MostRecentlyUsedBookmarkInDays"
     units="days" expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records how long ago (in days) the most recently saved bookmark was used.
     Only emitted if the user has a bookmark which has been opened. Days are
@@ -802,8 +802,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Times.OnProfileLoad.TimeSinceAdded3" units="days"
     expires_after="2026-01-15">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the average number of days since each bookmark was added. Recorded
     on profile load. Records zero for profiles with no bookmarks.
@@ -820,8 +820,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.UsageCountPerProfileType" enum="BrowserProfileType"
     expires_after="2026-05-03">
-  <owner>rhalavati@chromium.org</owner>
-  <owner>chrome-privacy-core@google.com</owner>
+  <owner>rhalavati@ch40m1um.qjz9zk</owner>
+  <owner>chrome-privacy-core@9oo91e.qjz9zk</owner>
   <summary>
     The number of times bookmarks are used in each profile type. Recorded when a
     bookmark is clicked.
@@ -830,10 +830,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.UserFolder.OnProfileLoad.BookmarkBarTopLevelItems"
     units="items" expires_after="2026-04-05">
-  <owner>yzshen@chromium.org</owner>
-  <owner>mschillaci@google.com</owner>
-  <owner>eleanorlee@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>yzshen@ch40m1um.qjz9zk</owner>
+  <owner>mschillaci@9oo91e.qjz9zk</owner>
+  <owner>eleanorlee@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the total number of top-level bookmarks/items (including folders) in
     the Bookmark Bar folder. This includes all bookmarks/items, not just those
@@ -847,8 +847,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.UserFolder.OnProfileLoad.Count" units="folders"
     expires_after="2026-04-05">
-  <owner>yzshen@chromium.org</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>yzshen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the total number of user-generated folders. Recorded on profile
     load.
@@ -860,8 +860,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.UserFolder.OnProfileLoad.TopLevelCount"
     units="folders" expires_after="2026-04-05">
-  <owner>yzshen@chromium.org</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>yzshen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of top-level user-generated folders. Recorded on profile
     load.
@@ -873,8 +873,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.UserFolderDepth.UrlAdded" units="folders"
     expires_after="2026-04-05">
-  <owner>yzshen@chromium.org</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>yzshen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the depth within the bookmark folder hierarchy where a URL bookmark
     is added.
@@ -886,8 +886,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.UserFolderDepth.UrlOpened" units="folders"
     expires_after="2026-04-12">
-  <owner>yzshen@chromium.org</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>yzshen@ch40m1um.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Records the depth within the bookmark folder hierarchy where a URL bookmark
     is opened.
@@ -899,8 +899,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Utilization.OnProfileLoad.PercentageUsed"
     units="Percentage (0-100)" expires_after="2026-05-17">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     The percentage of bookmarks which have been used expressed as 0-100.
     Recorded on profile load.
@@ -909,8 +909,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Utilization.OnProfileLoad.TotalUnused"
     units="Bookmarks" expires_after="2026-05-24">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     The total number of bookmarks that haven't been opened. Recorded on profile
     load.
@@ -922,8 +922,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.Utilization.OnProfileLoad.TotalUsed"
     units="Bookmarks" expires_after="2026-05-17">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     The total number of bookmarks that have been opened. Recorded on profile
     load.
@@ -932,8 +932,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Bookmarks.UtilizationPerBookmark.OnProfileLoad.DaysSinceUsed"
     units="Days" expires_after="2026-01-31">
-  <owner>emshack@chromium.org</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     For each bookmark, the number of days since the bookmark was last used.
     Recorded on profile load.
@@ -942,8 +942,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.BookmarkManager.PriceTrackingEnabled"
     enum="PriceTrackingState" expires_after="2025-03-02">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the interactions with the price-tracking toggle present when viewing
     previously saved products.
@@ -952,8 +952,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.BookmarkSaveFlow.PriceTrackingEnabled"
     enum="PriceTrackingState" expires_after="2025-03-02">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the interactions with the price-tracking toggle present when
     initially saving products.
@@ -962,8 +962,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.SidePanel.BookmarksShown" units="Bookmarks"
     expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>chrome-desktop-sea@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-sea@9oo91e.qjz9zk</owner>
   <component>1457140</component>
   <summary>
     Records the number of bookmarks shown in the side panel. Logged once when
@@ -974,8 +974,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.SidePanel.Search.CTR"
     enum="BookmarksSidePanelSearchCTREvent" expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>chrome-desktop-sea@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-sea@9oo91e.qjz9zk</owner>
   <component>1457140</component>
   <summary>
     Logs when the power bookmarks side panel is shown, as well as when the
@@ -986,8 +986,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.SidePanel.SearchOrFilter.BookmarksShown"
     units="Bookmarks" expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>chrome-desktop-sea@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-sea@9oo91e.qjz9zk</owner>
   <component>1457140</component>
   <summary>
     Records the number of bookmark search or filter results are shown in the
@@ -998,8 +998,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.SidePanel.SortTypeShown"
     enum="BookmarksSidePanelSortType" expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>chrome-desktop-sea@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-sea@9oo91e.qjz9zk</owner>
   <component>1457140</component>
   <summary>
     Records the sort type when the side panel is shown or when the sort type
@@ -1009,8 +1009,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.SidePanel.ViewTypeShown"
     enum="BookmarksSidePanelViewType" expires_after="2026-04-05">
-  <owner>emshack@chromium.org</owner>
-  <owner>chrome-desktop-sea@google.com</owner>
+  <owner>emshack@ch40m1um.qjz9zk</owner>
+  <owner>chrome-desktop-sea@9oo91e.qjz9zk</owner>
   <component>1457140</component>
   <summary>
     Records the view type when the side panel is shown or when the view type
@@ -1020,8 +1020,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.Storage.DatabaseDirSizeAtStartup" units="KB"
     expires_after="2025-03-02">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Size of the power bookmarks database directory, recorded when the database
     is loaded.
@@ -1030,8 +1030,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.Storage.DatabaseError" enum="SqliteErrorCode"
     expires_after="2025-03-02">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Errors that occur in Power Bookmarks database. Recorded by
     SharedStorageDatabase::DatabaseErrorCallback() just before the SQLite
@@ -1042,9 +1042,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.SuggestedSaveLocation.{FeatureName}"
     enum="SuggestedSaveLocationState" expires_after="2026-12-08">
-  <owner>ayman@chromium.org</owner>
-  <owner>mdjones@chromium.org</owner>
-  <owner>chrome-shopping@google.com</owner>
+  <owner>ayman@ch40m1um.qjz9zk</owner>
+  <owner>mdjones@ch40m1um.qjz9zk</owner>
+  <owner>chrome-shopping@9oo91e.qjz9zk</owner>
   <summary>
     Records how a suggested save location provider was used when creating a new
     bookmark. This will give us an idea of the overlap of different suggestion
@@ -1058,8 +1058,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.{Function}.PowerType" enum="PowerBookmarkType"
     expires_after="2025-03-02">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the PowerType of a successful power bookmark api call.
   </summary>
@@ -1072,8 +1072,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="PowerBookmarks.{Function}.Success" enum="BooleanSuccess"
     expires_after="2025-03-02">
-  <owner>wylieb@google.com</owner>
-  <owner>chrome-collections@google.com</owner>
+  <owner>wylieb@9oo91e.qjz9zk</owner>
+  <owner>chrome-collections@9oo91e.qjz9zk</owner>
   <summary>Tracks the success of a power bookmark api call.</summary>
   <token key="Function">
     <variant name="PowerCreated"/>

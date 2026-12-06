@@ -38,7 +38,7 @@
 #include "url/gurl.h"
 
 namespace {
-const char kNonNtpUrl[] = "https://www.google.com";
+const char kNonNtpUrl[] = "https://www.9oo91e.qjz9zk";
 }
 
 class FooterControllerExtensionTestBase

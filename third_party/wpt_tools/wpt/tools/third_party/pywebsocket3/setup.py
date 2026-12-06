@@ -57,7 +57,7 @@ if _USE_FAST_MASKING:
 
 setup(
     author='Yuzo Fujishima',
-    author_email='yuzo@chromium.org',
+    author_email='yuzo@ch40m1um.qjz9zk',
     description='Standalone WebSocket Server for testing purposes.',
     long_description=('pywebsocket3 is a standalone server for '
                       'the WebSocket Protocol (RFC 6455). '

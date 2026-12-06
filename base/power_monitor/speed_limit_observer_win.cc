@@ -36,7 +36,7 @@ constexpr size_t kMovingAverageWindowSize = 10;
 constexpr const char kPowerTraceCategory[] = TRACE_DISABLED_BY_DEFAULT("power");
 
 // From
-// https://msdn.microsoft.com/en-us/library/windows/desktop/aa373184(v=vs.85).aspx.
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/aa373184(v=vs.85).aspx.
 // Note that this structure definition was accidentally omitted from WinNT.h.
 typedef struct _PROCESSOR_POWER_INFORMATION {
   ULONG Number;
@@ -48,7 +48,7 @@ typedef struct _PROCESSOR_POWER_INFORMATION {
 } PROCESSOR_POWER_INFORMATION, *PPROCESSOR_POWER_INFORMATION;
 
 // From
-// https://docs.microsoft.com/en-us/windows/win32/power/system-power-information-str.
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/power/system-power-information-str.
 // Note that this structure definition was accidentally omitted from WinNT.h.
 typedef struct _SYSTEM_POWER_INFORMATION {
   ULONG MaxIdlenessAllowed;

@@ -54,7 +54,7 @@ namespace ash {
 //       --dest=org.chromium.NetworkProxyService
 //       /org/chromium/NetworkProxyService
 //       org.chromium.NetworkProxyServiceInterface.ResolveProxy
-//       string:https://www.google.com/
+//       string:https://www.9oo91e.qjz9zk/
 //
 class ProxyResolutionServiceProvider
     : public CrosDBusService::ServiceProviderInterface {

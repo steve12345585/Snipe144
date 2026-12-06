@@ -320,7 +320,7 @@ TEST_F(ScannerProviderTest, ParseRpcStatusFromFailedResponse) {
   localize_message.set_locale("en");
 
   auto* detail = rpc_status.add_details();
-  detail->set_type_url("type.googleapis.com/google.rpc.LocalizedMessage");
+  detail->set_type_url("type.9oo91eapis.qjz9zk/google.rpc.LocalizedMessage");
   detail->set_value(localize_message.SerializeAsString());
 
   std::unique_ptr<FakeScannerProvider> scanner_provider =
@@ -349,9 +349,9 @@ TEST_F(ScannerProviderTest, ParseRpcStatusFromFailedResponse) {
   // status code.
   proto::RpcErrorInfo error_info;
   error_info.set_reason("RESTRICTED_COUNTRY");
-  error_info.set_domain("aratea-pa.googleapis.com");
+  error_info.set_domain("aratea-pa.9oo91eapis.qjz9zk");
   detail = rpc_status.add_details();
-  detail->set_type_url("type.googleapis.com/google.rpc.ErrorInfo");
+  detail->set_type_url("type.9oo91eapis.qjz9zk/google.rpc.ErrorInfo");
   detail->set_value(error_info.SerializeAsString());
 
   SetEndpointMockResponse(GURL{kMockEndpoint},

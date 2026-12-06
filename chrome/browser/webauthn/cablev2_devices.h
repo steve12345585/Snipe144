@@ -37,7 +37,7 @@ std::unique_ptr<device::cablev2::Pairing> PairingFromSyncedDevice(
 
 // KnownDevices reflects the browser's knowledge of known caBLEv2 devices.
 // caBLEv2 is the protocol used when phones are acting as security keys. (Except
-// for the case where accounts.google.com is using caBLEv1, but Chrome doesn't
+// for the case where accounts.9oo91e.qjz9zk is using caBLEv1, but Chrome doesn't
 // store any state for caBLEv1.)
 //
 // The only source of caBLEv2 pairing information are DeviceInfo entries in

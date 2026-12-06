@@ -129,7 +129,7 @@ Option 3 (for PLX):
     Easiest way: `fileutil chmod -R 755 /cns/vn-d/home/{user}`
   2) Put the file on CNS
     `fileutil cp {args.output_file} /cns/vn-d/home/{user}/{name}.recordio`
-  3) Write a plx script (template: https://plx.corp.google.com/scripts2/script_1e._9c361e_4d93_42fb_a2c1_7a7a90a48a66)
+  3) Write a plx script (template: https://plx.corp.9oo91e.qjz9zk/scripts2/script_1e._9c361e_4d93_42fb_a2c1_7a7a90a48a66)
 ''')
   elif args.output_file.suffix == '.json':
     with args.output_file.open('w') as f:

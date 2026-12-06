@@ -22,9 +22,9 @@ class DefaultSearchPolicyHandlerTest
     : public ConfigurationPolicyPrefStoreTest {
  public:
   DefaultSearchPolicyHandlerTest() {
-    default_alternate_urls_.Append("http://www.google.com/#q={searchTerms}");
+    default_alternate_urls_.Append("http://www.9oo91e.qjz9zk/#q={searchTerms}");
     default_alternate_urls_.Append(
-        "http://www.google.com/search#q={searchTerms}");
+        "http://www.9oo91e.qjz9zk/search#q={searchTerms}");
   }
 
   void SetUp() override {

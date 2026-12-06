@@ -314,6 +314,12 @@ inline constexpr base::FilePath::CharType
     kReadingModeGDocsHelperManifestFilename[] =
         FILE_PATH_LITERAL("reading_mode_gdocs_helper_manifest.json");
 #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC)
+// SnipeBrowser bundled uBlock Origin (MV2 component extension).
+inline constexpr char kSnipeUBlockOriginExtensionId[] =
+    "geolgjbfecnbeikbjeealbkmimejfone";
+// SnipeBrowser bundled Ruffle (MV3 component extension).
+inline constexpr char kSnipeRuffleExtensionId[] =
+    "gfgfcpnegbiejlfdeibldocokmolbime";
 // The extension id of the google tts engine extension to use on-device natural
 // Google voices.
 inline constexpr char kTTSEngineExtensionId[] =

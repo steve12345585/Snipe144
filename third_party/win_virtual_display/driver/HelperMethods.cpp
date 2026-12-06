@@ -12,7 +12,7 @@ inline void FillSignalInfo(DISPLAYCONFIG_VIDEO_SIGNAL_INFO& Mode,
   Mode.totalSize.cy = Mode.activeSize.cy = Height;
 
   // See
-  // https://docs.microsoft.com/en-us/windows/win32/api/wingdi/ns-wingdi-displayconfig_video_signal_info
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/wingdi/ns-wingdi-displayconfig_video_signal_info
   Mode.AdditionalSignalInfo.vSyncFreqDivider = bMonitorMode ? 0 : 1;
   Mode.AdditionalSignalInfo.videoStandard = 255;
 

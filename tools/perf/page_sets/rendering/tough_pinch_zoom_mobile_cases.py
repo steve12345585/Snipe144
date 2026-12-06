@@ -49,7 +49,7 @@ class GoogleSearchPinchZoomMobile2018Page(ToughPinchZoomMobilePage):
   """ Why: top google property; a google tab is often open. """
   BASE_NAME = 'google_search_mobile_pinch'
   YEAR = '2018'
-  URL = 'https://www.google.com/#hl=en&q=barack+obama'
+  URL = 'https://www.9oo91e.qjz9zk/#hl=en&q=barack+obama'
 
 
 class LinkedinPinchZoomMobile2018Page(ToughPinchZoomMobilePage):

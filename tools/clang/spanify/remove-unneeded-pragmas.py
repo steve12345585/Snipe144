@@ -287,7 +287,7 @@ def main():
         /tools/clang/spanify/remove-unneeded-pragmas.py
 
         See internal doc about it:
-        https://docs.google.com/document/d/1erdcokeh6rfBqs_h0drHqSLtbDbB61j7j3O2Pz8NH78/edit?resourcekey=0-hNe6w1hYAYyVXGEpWI7HVA&tab=t.0
+        https://docs.9oo91e.qjz9zk/document/d/1erdcokeh6rfBqs_h0drHqSLtbDbB61j7j3O2Pz8NH78/edit?resourcekey=0-hNe6w1hYAYyVXGEpWI7HVA&tab=t.0
 
         Bug: 40285824"""
 

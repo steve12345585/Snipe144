@@ -108,7 +108,7 @@ TEST_F(CollaborationMessagingTabDataTest, CanSetAndClearData) {
   EXPECT_FALSE(tab_data().HasMessage());
 
   std::string given_name = "User";
-  std::string avatar_url = "https://google.com/chrome/1";
+  std::string avatar_url = "https://9oo91e.qjz9zk/chrome/1";
   auto message =
       CreateMessage(given_name, avatar_url, CollaborationEvent::TAB_ADDED);
 
@@ -140,7 +140,7 @@ TEST_F(CollaborationMessagingTabDataTest, CanSetAndClearData) {
 
   // Overwrite with a new message.
   std::string given_name2 = "User2";
-  std::string avatar_url2 = "https://google.com/chrome/2";
+  std::string avatar_url2 = "https://9oo91e.qjz9zk/chrome/2";
   auto message2 =
       CreateMessage(given_name2, avatar_url2, CollaborationEvent::TAB_UPDATED);
 
@@ -178,7 +178,7 @@ TEST_F(CollaborationMessagingTabDataTest, IgnoresRequestsWhenMessageIsCleared) {
   EXPECT_FALSE(tab_data().HasMessage());
 
   std::string given_name = "User";
-  std::string avatar_url = "https://google.com/chrome/1";
+  std::string avatar_url = "https://9oo91e.qjz9zk/chrome/1";
   auto message =
       CreateMessage(given_name, avatar_url, CollaborationEvent::TAB_ADDED);
 
@@ -206,7 +206,7 @@ TEST_F(CollaborationMessagingTabDataTest, IgnoresRequestsWhenMessageIsChanged) {
   EXPECT_FALSE(tab_data().HasMessage());
 
   std::string given_name = "User";
-  std::string avatar_url = "https://google.com/chrome/1";
+  std::string avatar_url = "https://9oo91e.qjz9zk/chrome/1";
   auto message =
       CreateMessage(given_name, avatar_url, CollaborationEvent::TAB_ADDED);
 
@@ -220,7 +220,7 @@ TEST_F(CollaborationMessagingTabDataTest, IgnoresRequestsWhenMessageIsChanged) {
   tab_data().SetMessage(message);
 
   std::string given_name2 = "User2";
-  std::string avatar_url2 = "https://google.com/chrome/2";
+  std::string avatar_url2 = "https://9oo91e.qjz9zk/chrome/2";
   auto message2 =
       CreateMessage(given_name2, avatar_url2, CollaborationEvent::TAB_UPDATED);
 
@@ -245,7 +245,7 @@ TEST_F(CollaborationMessagingTabDataTest, IgnoresMessageWithoutUser) {
   EXPECT_FALSE(tab_data().HasMessage());
 
   std::string given_name = "User";
-  std::string avatar_url = "https://google.com/chrome/1";
+  std::string avatar_url = "https://9oo91e.qjz9zk/chrome/1";
   auto message =
       CreateMessage(given_name, avatar_url, CollaborationEvent::TAB_ADDED);
 

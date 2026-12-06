@@ -59,7 +59,7 @@ class AshMergeSessionLoaderThrottleTest : public ::testing::Test {
     network::ResourceRequest url_request;
     url_request.resource_type =
         static_cast<int>(blink::mojom::ResourceType::kXhr);
-    url_request.url = GURL("https://www.google.com");
+    url_request.url = GURL("https://www.9oo91e.qjz9zk");
     return url_request;
   }
 

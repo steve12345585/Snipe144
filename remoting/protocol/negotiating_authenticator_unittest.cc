@@ -45,8 +45,8 @@ const char kTestClientName[] = "client-name";
 const char kTestClientId[] = "client-id";
 const char kTestHostId[] = "12345678910123456";
 
-const char kClientJid[] = "alice@gmail.com/abc";
-const char kHostJid[] = "alice@gmail.com/123";
+const char kClientJid[] = "alice@9ma1l.qjz9zk/abc";
+const char kHostJid[] = "alice@9ma1l.qjz9zk/123";
 
 const char kTestPairedSecret[] = "1111-2222-3333";
 const char kTestPairedSecretBad[] = "4444-5555-6666";

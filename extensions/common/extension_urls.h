@@ -20,7 +20,7 @@ class Origin;
 namespace extensions {
 
 // Determine whether or not a source came from an extension. `source` can link
-// to a page or a script, and can be external (e.g., "http://www.google.com"),
+// to a page or a script, and can be external (e.g., "http://www.9oo91e.qjz9zk"),
 // extension-related (e.g., "chrome-extension://<extension_id>/background.js"),
 // or internal (e.g., "event_bindings" or "schemaUtils").
 bool IsSourceFromAnExtension(const std::u16string& source);
@@ -127,7 +127,7 @@ bool IsWebstoreOrigin(const url::Origin& origin);
 bool IsWebstoreUpdateUrl(const GURL& update_url);
 
 // Returns whether the URL is the same origin with the Webstore API URL
-// (https://chromewebstore.googleapis.com/).
+// (https://chromewebstore.9oo91eapis.qjz9zk/).
 bool IsWebstoreApiUrl(const GURL& url);
 
 // Returns true if the URL points to an extension blocklist.

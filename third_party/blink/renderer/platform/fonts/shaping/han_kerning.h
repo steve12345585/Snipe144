@@ -39,7 +39,7 @@ class SimpleFontData;
 //
 // [1]: https://drafts.csswg.org/css-text-4/#text-spacing-trim-property
 // [2]:
-// https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae#tag-chws
+// https://learn.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/features_ae#tag-chws
 // [3]: https://github.com/googlefonts/chws_tool
 // [4]: https://github.com/kojiishi/east_asian_spacing
 //
@@ -94,10 +94,10 @@ class PLATFORM_EXPORT HanKerning {
              bool is_horizontal);
 
     // True if this font has `halt` (or `vhal` in vertical.)
-    // https://learn.microsoft.com/en-us/typography/opentype/spec/features_fj#tag-halt
+    // https://learn.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/features_fj#tag-halt
     bool has_alternate_spacing = false;
     // True if this font has `chws` (or `vchw` in vertical.)
-    // https://learn.microsoft.com/en-us/typography/opentype/spec/features_ae#tag-chws
+    // https://learn.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/features_ae#tag-chws
     bool has_contextual_spacing = false;
 
     // True if quote characters are fullwdith. In a common convention, they are

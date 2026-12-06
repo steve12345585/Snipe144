@@ -1495,7 +1495,7 @@ TEST_P(PDFiumEngineDrawSelectionTest, DrawTextSelectionsBigtableMicro) {
   engine->PluginSizeUpdated({500, 500});
 
   engine->SelectAll();
-  EXPECT_EQ("{fay,jeff,sanjay,wilsonh,kerr,m3b,tushar,k es,gruber}@google.com",
+  EXPECT_EQ("{fay,jeff,sanjay,wilsonh,kerr,m3b,tushar,k es,gruber}@9oo91e.qjz9zk",
             engine->GetSelectedText());
   DrawSelectionAndCompareWithPlatformExpectations(
       *engine, /*page_index=*/0, "bigtable_micro_selection.png");
@@ -1603,7 +1603,7 @@ TEST_P(PDFiumEngineTabbingTest, LinkUnderCursor) {
   }
 
   // Tab to Link annotation.
-  EXPECT_CALL(client, SetLinkUnderCursor("https://www.google.com/"));
+  EXPECT_CALL(client, SetLinkUnderCursor("https://www.9oo91e.qjz9zk/"));
   ASSERT_TRUE(HandleTabEvent(engine.get(), /*modifiers=*/0));
 
   // Tab to previous annotation.
@@ -1640,7 +1640,7 @@ TEST_P(PDFiumEngineTabbingTest, LinkUnderCursorAfterTabAndRightClick) {
   ASSERT_TRUE(HandleTabEvent(engine.get(), /*modifiers=*/0));
 
   // Tab to Link annotation.
-  EXPECT_CALL(client, SetLinkUnderCursor("https://www.google.com/"));
+  EXPECT_CALL(client, SetLinkUnderCursor("https://www.9oo91e.qjz9zk/"));
   ASSERT_TRUE(HandleTabEvent(engine.get(), /*modifiers=*/0));
 
   // Right click somewhere far away should reset the link.
@@ -1651,7 +1651,7 @@ TEST_P(PDFiumEngineTabbingTest, LinkUnderCursorAfterTabAndRightClick) {
 
   // Right click on the link should set it again.
   constexpr gfx::PointF kLinkPosition(170, 595);
-  EXPECT_CALL(client, SetLinkUnderCursor("https://www.google.com/"));
+  EXPECT_CALL(client, SetLinkUnderCursor("https://www.9oo91e.qjz9zk/"));
   EXPECT_FALSE(engine->HandleInputEvent(
       CreateRightClickWebMouseEventAtPosition(kLinkPosition)));
 }

@@ -46,10 +46,10 @@ const char* kProductName_2 = "Google Product B";
 const char* kProductName_3 = "Google Product C";
 
 // USB device landing page.
-const char* kLandingPage_1 = "https://www.google.com/A";
-const char* kLandingPage_2 = "https://www.google.com/B";
-const char* kLandingPage_3 = "https://www.google.com/C";
-const char* kLandingPage_1_fuzzed = "https://www.google.com/A/fuzzy";
+const char* kLandingPage_1 = "https://www.9oo91e.qjz9zk/A";
+const char* kLandingPage_2 = "https://www.9oo91e.qjz9zk/B";
+const char* kLandingPage_3 = "https://www.9oo91e.qjz9zk/C";
+const char* kLandingPage_1_fuzzed = "https://www.9oo91e.qjz9zk/A/fuzzy";
 
 }  // namespace
 
@@ -139,7 +139,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest, UsbDeviceAddedAndRemoved) {
   ASSERT_TRUE(notification);
   std::u16string expected_title = u"Google Product A detected";
   EXPECT_EQ(expected_title, notification->title());
-  std::u16string expected_message = u"Go to www.google.com to connect.";
+  std::u16string expected_message = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message, notification->message());
   EXPECT_TRUE(notification->delegate() != nullptr);
   // Device is removed, so notification should be removed too.
@@ -246,7 +246,7 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_TRUE(notification);
   std::u16string expected_title = u"Google Product B detected";
   EXPECT_EQ(expected_title, notification->title());
-  std::u16string expected_message = u"Go to www.google.com to connect.";
+  std::u16string expected_message = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message, notification->message());
   EXPECT_TRUE(notification->delegate() != nullptr);
   RemoveDeviceAndWaitNoNotification(device_2);
@@ -269,7 +269,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest, ThreeUsbDevicesAddedAndRemoved) {
   ASSERT_TRUE(notification_1);
   std::u16string expected_title_1 = u"Google Product A detected";
   EXPECT_EQ(expected_title_1, notification_1->title());
-  std::u16string expected_message_1 = u"Go to www.google.com to connect.";
+  std::u16string expected_message_1 = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message_1, notification_1->message());
   EXPECT_TRUE(notification_1->delegate() != nullptr);
   RemoveDeviceAndWaitNoNotification(device_1);
@@ -279,7 +279,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest, ThreeUsbDevicesAddedAndRemoved) {
   ASSERT_TRUE(notification_2);
   std::u16string expected_title_2 = u"Google Product B detected";
   EXPECT_EQ(expected_title_2, notification_2->title());
-  std::u16string expected_message_2 = u"Go to www.google.com to connect.";
+  std::u16string expected_message_2 = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message_2, notification_2->message());
   EXPECT_TRUE(notification_2->delegate() != nullptr);
   RemoveDeviceAndWaitNoNotification(device_2);
@@ -289,7 +289,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest, ThreeUsbDevicesAddedAndRemoved) {
   ASSERT_TRUE(notification_3);
   std::u16string expected_title_3 = u"Google Product C detected";
   EXPECT_EQ(expected_title_3, notification_3->title());
-  std::u16string expected_message_3 = u"Go to www.google.com to connect.";
+  std::u16string expected_message_3 = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message_3, notification_3->message());
   EXPECT_TRUE(notification_3->delegate() != nullptr);
   RemoveDeviceAndWaitNoNotification(device_3);
@@ -313,7 +313,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest,
   ASSERT_TRUE(notification_1);
   std::u16string expected_title_1 = u"Google Product A detected";
   EXPECT_EQ(expected_title_1, notification_1->title());
-  std::u16string expected_message_1 = u"Go to www.google.com to connect.";
+  std::u16string expected_message_1 = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message_1, notification_1->message());
   EXPECT_TRUE(notification_1->delegate() != nullptr);
   AddDeviceWithNotificationExpectation(device_2, true);
@@ -322,7 +322,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest,
   ASSERT_TRUE(notification_2);
   std::u16string expected_title_2 = u"Google Product B detected";
   EXPECT_EQ(expected_title_2, notification_2->title());
-  std::u16string expected_message_2 = u"Go to www.google.com to connect.";
+  std::u16string expected_message_2 = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message_2, notification_2->message());
   EXPECT_TRUE(notification_2->delegate() != nullptr);
   RemoveDeviceAndWaitNoNotification(device_2);
@@ -332,7 +332,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest,
   ASSERT_TRUE(notification_3);
   std::u16string expected_title_3 = u"Google Product C detected";
   EXPECT_EQ(expected_title_3, notification_3->title());
-  std::u16string expected_message_3 = u"Go to www.google.com to connect.";
+  std::u16string expected_message_3 = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message_3, notification_3->message());
   EXPECT_TRUE(notification_3->delegate() != nullptr);
   RemoveDeviceAndWaitNoNotification(device_1);
@@ -462,7 +462,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest,
   ASSERT_TRUE(notification_1);
   std::u16string expected_title_1 = u"Google Product A detected";
   EXPECT_EQ(expected_title_1, notification_1->title());
-  std::u16string expected_message_1 = u"Go to www.google.com to connect.";
+  std::u16string expected_message_1 = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message_1, notification_1->message());
   EXPECT_TRUE(notification_1->delegate() != nullptr);
   AddDeviceWithNotificationExpectation(device_2, false);
@@ -474,7 +474,7 @@ IN_PROC_BROWSER_TEST_F(WebUsbDetectorTest,
   ASSERT_TRUE(notification_2);
   std::u16string expected_title_2 = u"Google Product B detected";
   EXPECT_EQ(expected_title_2, notification_2->title());
-  std::u16string expected_message_2 = u"Go to www.google.com to connect.";
+  std::u16string expected_message_2 = u"Go to www.9oo91e.qjz9zk to connect.";
   EXPECT_EQ(expected_message_2, notification_2->message());
   EXPECT_TRUE(notification_2->delegate() != nullptr);
   RemoveDeviceAndWaitNoNotification(device_2);

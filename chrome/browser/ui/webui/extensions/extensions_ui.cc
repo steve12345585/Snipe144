@@ -450,7 +450,7 @@ content::WebUIDataSource* CreateAndAddExtensionsSource(Profile* profile,
       base::ASCIIToUTF16(
           google_util::AppendGoogleLocaleParam(
               extension_urls::AppendUtmSource(
-                  extension_urls::GetWebstoreExtensionsCategoryURL(),
+                  extension_urls::GetNewWebstoreLaunchURL(),
                   extension_urls::kExtensionsSidebarUtmSource),
               g_browser_process->GetApplicationLocale())
               .spec()));

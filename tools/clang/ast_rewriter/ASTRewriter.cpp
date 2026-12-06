@@ -5,7 +5,7 @@
 // Clang tool to perform simple rewrites of C++ code using clang's AST matchers.
 // For more general documentation, as well as building & running instructions,
 // see
-// https://chromium.googlesource.com/chromium/src/+/HEAD/docs/clang_tool_refactoring.md
+// https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/clang_tool_refactoring.md
 //
 // As implemented, this tool looks for instances of `b ? "true" : "false"` and
 // replaces them with calls to `base::ToString`.

@@ -154,7 +154,7 @@ TEST_F(AttestationCAClientTest, EnrollRequest) {
   client.SendEnrollRequest(
       "enroll", base::BindOnce(&AttestationCAClientTest::DataCallback,
                                base::Unretained(this)));
-  CheckURLAndSendResponse(GURL("https://chromeos-ca.gstatic.com/enroll"),
+  CheckURLAndSendResponse(GURL("https://chromeos-ca.95tat1c.qjz9zk/enroll"),
                           net::OK, net::HTTP_OK);
 
   EXPECT_EQ(1, num_invocations_);
@@ -167,7 +167,7 @@ TEST_F(AttestationCAClientTest, CertificateRequest) {
   client.SendCertificateRequest(
       "certificate", base::BindOnce(&AttestationCAClientTest::DataCallback,
                                     base::Unretained(this)));
-  CheckURLAndSendResponse(GURL("https://chromeos-ca.gstatic.com/sign"), net::OK,
+  CheckURLAndSendResponse(GURL("https://chromeos-ca.95tat1c.qjz9zk/sign"), net::OK,
                           net::HTTP_OK);
 
   EXPECT_EQ(1, num_invocations_);
@@ -222,7 +222,7 @@ TEST_F(AttestationCAClientAttestationServerTest, DefaultEnrollRequest) {
   client.SendEnrollRequest(
       "enroll", base::BindOnce(&AttestationCAClientTest::DataCallback,
                                base::Unretained(this)));
-  CheckURLAndSendResponse(GURL("https://chromeos-ca.gstatic.com/enroll"),
+  CheckURLAndSendResponse(GURL("https://chromeos-ca.95tat1c.qjz9zk/enroll"),
                           net::OK, net::HTTP_OK);
 
   EXPECT_EQ(1, num_invocations_);
@@ -237,7 +237,7 @@ TEST_F(AttestationCAClientAttestationServerTest, DefaultCertificateRequest) {
   client.SendCertificateRequest(
       "certificate", base::BindOnce(&AttestationCAClientTest::DataCallback,
                                     base::Unretained(this)));
-  CheckURLAndSendResponse(GURL("https://chromeos-ca.gstatic.com/sign"), net::OK,
+  CheckURLAndSendResponse(GURL("https://chromeos-ca.95tat1c.qjz9zk/sign"), net::OK,
                           net::HTTP_OK);
 
   EXPECT_EQ(1, num_invocations_);
@@ -252,7 +252,7 @@ TEST_F(AttestationCAClientAttestationServerTest, TestEnrollRequest) {
   client.SendEnrollRequest(
       "enroll", base::BindOnce(&AttestationCAClientTest::DataCallback,
                                base::Unretained(this)));
-  CheckURLAndSendResponse(GURL("https://asbestos-qa.corp.google.com/enroll"),
+  CheckURLAndSendResponse(GURL("https://asbestos-qa.corp.9oo91e.qjz9zk/enroll"),
                           net::OK, net::HTTP_OK);
 
   EXPECT_EQ(1, num_invocations_);
@@ -267,7 +267,7 @@ TEST_F(AttestationCAClientAttestationServerTest, TestCertificateRequest) {
   client.SendCertificateRequest(
       "certificate", base::BindOnce(&AttestationCAClientTest::DataCallback,
                                     base::Unretained(this)));
-  CheckURLAndSendResponse(GURL("https://asbestos-qa.corp.google.com/sign"),
+  CheckURLAndSendResponse(GURL("https://asbestos-qa.corp.9oo91e.qjz9zk/sign"),
                           net::OK, net::HTTP_OK);
 
   EXPECT_EQ(1, num_invocations_);
@@ -279,10 +279,10 @@ TEST_F(AttestationCAClientAttestationServerTest, ProxyPresentForDefaultCA) {
   base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(
       chromeos::switches::kAttestationServer, "default");
   StrictMock<MockNetworkContext> network_context;
-  network_context.SetProxyPresence(GURL("https://chromeos-ca.gstatic.com"),
+  network_context.SetProxyPresence(GURL("https://chromeos-ca.95tat1c.qjz9zk"),
                                    true);
   EXPECT_CALL(network_context,
-              LookUpProxyForURL(GURL("https://chromeos-ca.gstatic.com"), _, _));
+              LookUpProxyForURL(GURL("https://chromeos-ca.95tat1c.qjz9zk"), _, _));
   AttestationCAClient client;
   client.set_network_context_for_testing(&network_context);
   bool is_proxy_present = false;
@@ -297,11 +297,11 @@ TEST_F(AttestationCAClientAttestationServerTest, ProxyPresentForTestCA) {
   base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(
       chromeos::switches::kAttestationServer, "test");
   StrictMock<MockNetworkContext> network_context;
-  network_context.SetProxyPresence(GURL("https://asbestos-qa.corp.google.com"),
+  network_context.SetProxyPresence(GURL("https://asbestos-qa.corp.9oo91e.qjz9zk"),
                                    true);
   EXPECT_CALL(
       network_context,
-      LookUpProxyForURL(GURL("https://asbestos-qa.corp.google.com"), _, _));
+      LookUpProxyForURL(GURL("https://asbestos-qa.corp.9oo91e.qjz9zk"), _, _));
   AttestationCAClient client;
   client.set_network_context_for_testing(&network_context);
   bool is_proxy_present = false;
@@ -316,10 +316,10 @@ TEST_F(AttestationCAClientAttestationServerTest, ProxyNotPresentForDefaultCA) {
   base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(
       chromeos::switches::kAttestationServer, "default");
   StrictMock<MockNetworkContext> network_context;
-  network_context.SetProxyPresence(GURL("https://chromeos-ca.gstatic.com"),
+  network_context.SetProxyPresence(GURL("https://chromeos-ca.95tat1c.qjz9zk"),
                                    false);
   EXPECT_CALL(network_context,
-              LookUpProxyForURL(GURL("https://chromeos-ca.gstatic.com"), _, _));
+              LookUpProxyForURL(GURL("https://chromeos-ca.95tat1c.qjz9zk"), _, _));
   AttestationCAClient client;
   client.set_network_context_for_testing(&network_context);
   bool is_proxy_present = true;
@@ -334,11 +334,11 @@ TEST_F(AttestationCAClientAttestationServerTest, ProxyNotPresentForTestCA) {
   base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(
       chromeos::switches::kAttestationServer, "test");
   StrictMock<MockNetworkContext> network_context;
-  network_context.SetProxyPresence(GURL("https://asbestos-qa.corp.google.com"),
+  network_context.SetProxyPresence(GURL("https://asbestos-qa.corp.9oo91e.qjz9zk"),
                                    false);
   EXPECT_CALL(
       network_context,
-      LookUpProxyForURL(GURL("https://asbestos-qa.corp.google.com"), _, _));
+      LookUpProxyForURL(GURL("https://asbestos-qa.corp.9oo91e.qjz9zk"), _, _));
   AttestationCAClient client;
   client.set_network_context_for_testing(&network_context);
   bool is_proxy_present = true;
@@ -367,10 +367,10 @@ TEST_F(AttestationCAClientAttestationServerTest, CheckProxyMultipleCalls) {
   base::CommandLine::ForCurrentProcess()->AppendSwitchASCII(
       chromeos::switches::kAttestationServer, "default");
   StrictMock<MockNetworkContext> network_context;
-  network_context.SetProxyPresence(GURL("https://chromeos-ca.gstatic.com"),
+  network_context.SetProxyPresence(GURL("https://chromeos-ca.95tat1c.qjz9zk"),
                                    true);
   EXPECT_CALL(network_context,
-              LookUpProxyForURL(GURL("https://chromeos-ca.gstatic.com"), _, _))
+              LookUpProxyForURL(GURL("https://chromeos-ca.95tat1c.qjz9zk"), _, _))
       .Times(2);
   AttestationCAClient client;
   client.set_network_context_for_testing(&network_context);

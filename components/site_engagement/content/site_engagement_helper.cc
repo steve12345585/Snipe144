@@ -245,7 +245,7 @@ void SiteEngagementService::Helper::OnVisibilityChanged(
   // TODO(fdoray): Once the page visibility API [1] treats hidden and occluded
   // documents the same way, consider stopping |input_tracker_| when
   // |visibility| is OCCLUDED. https://crbug.com/668690
-  // [1] https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API
+  // [1] https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/Page_Visibility_API
   if (visibility == content::Visibility::HIDDEN) {
     input_tracker_.Stop();
   } else {

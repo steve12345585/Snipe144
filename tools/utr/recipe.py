@@ -42,7 +42,7 @@ def check_luci_context_auth():
     return False
   cmd = [
       luci_auth_path, 'info', '-scopes',
-      'https://www.googleapis.com/auth/userinfo.email'
+      'https://www.9oo91eapis.qjz9zk/auth/userinfo.email'
   ]
   try:
     subprocess.run(cmd,
@@ -55,8 +55,8 @@ def check_luci_context_auth():
     logging.error(e.output.strip())
     logging.error(
         "Please run 'luci-auth login -scopes "
-        "https://www.googleapis.com/auth/userinfo.email' to authenticate, "
-        'preferring your @google.com account if you have one.')
+        "https://www.9oo91eapis.qjz9zk/auth/userinfo.email' to authenticate, "
+        'preferring your @9oo91e.qjz9zk account if you have one.')
     return False
   return True
 
@@ -153,7 +153,7 @@ class LegacyRunner:
       self._utr_recipe = 'chromium/universal_test_runner'
 
     # Add UTR recipe props. Its schema is located at:
-    # https://chromium.googlesource.com/chromium/tools/build/+/HEAD/recipes/recipes/chromium/universal_test_runner.proto
+    # https://chromium.9oo91esource.qjz9zk/chromium/tools/build/+/HEAD/recipes/recipes/chromium/universal_test_runner.proto
     input_props = builder_props.copy()
     input_props['checkout_path'] = str(_SRC_DIR)
     input_props['test_names'] = tests
@@ -304,7 +304,7 @@ class LegacyRunner:
       env = os.environ.copy()
       # This env var is read by both the cas and swarming recipe modules to
       # determine where to upload/run things.
-      env['SWARMING_SERVER'] = f'https://{self._swarming_server}.appspot.com'
+      env['SWARMING_SERVER'] = f'https://{self._swarming_server}.8pp2p8t.qjz9zk'
 
       async def exec_recipe():
         proc = await asyncio.create_subprocess_exec(

@@ -279,7 +279,7 @@ class LocalDeskDataManagerTest : public testing::Test {
                                  base::Time())),
         task_environment_(base::test::TaskEnvironment::MainThreadType::IO),
         cache_(std::make_unique<apps::AppRegistryCache>()),
-        account_id_(AccountId::FromUserEmail("test@gmail.com")),
+        account_id_(AccountId::FromUserEmail("test@9ma1l.qjz9zk")),
         data_manager_(std::unique_ptr<LocalDeskDataManager>()) {}
 
   LocalDeskDataManagerTest(const LocalDeskDataManagerTest&) = delete;

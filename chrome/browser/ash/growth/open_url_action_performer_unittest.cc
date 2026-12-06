@@ -25,7 +25,7 @@ constexpr char kOpenUrlParamTemplate[] = R"(
     }
 )";
 
-constexpr char kValidUrl[] = "https://www.google.com";
+constexpr char kValidUrl[] = "https://www.9oo91e.qjz9zk";
 
 class TestNewWindowDelegateImpl : public ash::TestNewWindowDelegate {
  public:

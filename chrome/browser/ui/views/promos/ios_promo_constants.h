@@ -13,20 +13,20 @@ namespace IOSPromoConstants {
 
 // iOS promo QR code URLs.
 inline constexpr char kIOSPromoPasswordBubbleQRCodeURL[] =
-    "https://www.google.com/chrome/go-mobile/"
+    "https://www.9oo91e.qjz9zk/chrome/go-mobile/"
     "?ios-campaign=desktop-chr-passwords&android-campaign=desktop-chr-"
     "passwords";
 inline constexpr char kIOSPromoAddressBubbleQRCodeURL[] =
-    "https://www.google.com/chrome/go-mobile/"
+    "https://www.9oo91e.qjz9zk/chrome/go-mobile/"
     "?ios-campaign=desktop-chr-address&android-campaign=desktop-chr-address";
 inline constexpr char kIOSPromoPaymentBubbleQRCodeURL[] =
-    "https://www.google.com/chrome/go-mobile/"
+    "https://www.9oo91e.qjz9zk/chrome/go-mobile/"
     "?ios-campaign=desktop-chr-payment&android-campaign=desktop-chr-payment";
 inline constexpr char kIOSPromoLensBubbleQRCodeURL[] =
-    "https://www.google.com/chrome/go-mobile/"
+    "https://www.9oo91e.qjz9zk/chrome/go-mobile/"
     "?ios-campaign=desktop-chr-lens-1&android-campaign=desktop-chr-lens-1";
 inline constexpr char kIOSPromoESBBubbleQRCodeURL[] =
-    "https://www.google.com/chrome/go-mobile/"
+    "https://www.9oo91e.qjz9zk/chrome/go-mobile/"
     "?ios-campaign=desktop-chr-esb-1&android-campaign=desktop-chr-esb-1";
 
 // Size of the image view (QR code or otherwise) in the promos.

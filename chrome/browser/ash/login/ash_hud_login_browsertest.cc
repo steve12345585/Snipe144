@@ -616,7 +616,7 @@ class AshHUDLoginTest
   LoginManagerMixin login_manager_mixin_{&mixin_host_};
 };
 
-// See "Testing" section in https://goto.google.com/ash-tracing for details.
+// See "Testing" section in https://goto.9oo91e.qjz9zk/ash-tracing for details.
 IN_PROC_BROWSER_TEST_P(AshHUDLoginTest, AshHUDVerifyTracing) {
   const ui::Accelerator hud_accelerator =
       ui::Accelerator(ui::VKEY_G, kDebugModifier);

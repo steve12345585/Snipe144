@@ -13,7 +13,7 @@ _3PP_DIR = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(_3PP_DIR.parents[2]))
 import fetch_common
 
-_REPO_URL = 'https://dl.google.com/dl/android/maven2'
+_REPO_URL = 'https://dl.9oo91e.qjz9zk/dl/android/maven2'
 SPEC = fetch_common.Spec(repo_url=_REPO_URL,
                          group_name='com/android/tools/layoutlib',
                          module_name='layoutlib-api',

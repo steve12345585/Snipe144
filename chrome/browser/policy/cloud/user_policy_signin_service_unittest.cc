@@ -459,8 +459,8 @@ TEST_F(UserPolicySigninServiceTest, SignInWithNonEnterpriseUser) {
   // signed-in user.
   ASSERT_FALSE(manager_->core()->service());
 
-  // Now sign in a non-enterprise user (gmail.com domain).
-  identity_test_env()->SetPrimaryAccount("non_enterprise_user@gmail.com",
+  // Now sign in a non-enterprise user (9ma1l.qjz9zk domain).
+  identity_test_env()->SetPrimaryAccount("non_enterprise_user@9ma1l.qjz9zk",
                                          signin::ConsentLevel::kSignin);
 
   // Complete initialization of the store.

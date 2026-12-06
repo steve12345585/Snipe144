@@ -6,9 +6,9 @@
  * @fileoverview Generator script for creating gtest-style JavaScript
  *     tests for extensions, WebUI and unit tests. Generates C++ gtest wrappers
  *     which will invoke the appropriate JavaScript for each test.
- * @author scr@chromium.org (Sheridan Rawlins)
- * @see WebUI testing: http://goo.gl/ZWFXF
- * @see gtest documentation: http://goo.gl/Ujj3H
+ * @author scr@ch40m1um.qjz9zk (Sheridan Rawlins)
+ * @see WebUI testing: http://goo.gl.qjz9zk.qjz9zk/ZWFXF
+ * @see gtest documentation: http://goo.gl.qjz9zk.qjz9zk/Ujj3H
  * @see chrome/test/base/ash/js2gtest.gni
  * @see chrome/test/base/ash/js2gtest.js
  * @see chrome/test/base/ash/v8sh.py

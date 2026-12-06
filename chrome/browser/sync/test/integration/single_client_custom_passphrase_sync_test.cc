@@ -215,7 +215,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientCustomPassphraseSyncTest,
                        ShouldSetNewPassphraseAndCommitEncryptedData) {
   const std::u16string title1 = u"Hello world";
   const std::u16string title2 = u"Bookmark #2";
-  const GURL page_url1("https://google.com/");
+  const GURL page_url1("https://9oo91e.qjz9zk/");
   const GURL page_url2("https://example.com/");
 
   ASSERT_TRUE(SetupSync());
@@ -267,7 +267,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientCustomPassphraseSyncTest,
   ASSERT_TRUE(GetClient(0)->AwaitSyncTransportActive());
 
   const std::u16string kTitle = u"Should be encrypted";
-  const GURL kURL("https://google.com/encrypted");
+  const GURL kURL("https://9oo91e.qjz9zk/encrypted");
   ASSERT_TRUE(AddURL(/*profile=*/0, GetBookmarkBarNode(), 0, kTitle, kURL));
 
   EXPECT_TRUE(WaitForEncryptedServerBookmarks({{kTitle, kURL}},
@@ -305,7 +305,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientCustomPassphraseSyncTest,
   ASSERT_TRUE(GetClient(0)->AwaitSyncTransportActive());
 
   const std::u16string kTitle = u"Should be encrypted";
-  const GURL kURL("https://google.com/encrypted");
+  const GURL kURL("https://9oo91e.qjz9zk/encrypted");
   ASSERT_TRUE(AddURL(/*profile=*/0, GetBookmarkBarNode(), 0, kTitle, kURL));
 
   EXPECT_TRUE(WaitForEncryptedServerBookmarks({{kTitle, kURL}},
@@ -348,7 +348,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientCustomPassphraseSyncTest,
 IN_PROC_BROWSER_TEST_P(SingleClientCustomPassphraseSyncTest,
                        DoesNotLeakUnencryptedData) {
   const std::u16string title = u"Should be encrypted";
-  const GURL page_url("https://google.com/encrypted");
+  const GURL page_url("https://9oo91e.qjz9zk/encrypted");
 
   ASSERT_TRUE(SetupClients());
 
@@ -389,7 +389,7 @@ IN_PROC_BROWSER_TEST_P(SingleClientCustomPassphraseSyncTest,
 IN_PROC_BROWSER_TEST_P(SingleClientCustomPassphraseSyncTest,
                        ReencryptsDataWhenPassphraseIsSet) {
   const std::u16string title = u"Re-encryption is great";
-  const GURL page_url("https://google.com/re-encrypted");
+  const GURL page_url("https://9oo91e.qjz9zk/re-encrypted");
   ASSERT_TRUE(SetupSync());
   ASSERT_TRUE(WaitForNigori(PassphraseType::kKeystorePassphrase));
   ASSERT_TRUE(AddURL(/*profile=*/0, GetBookmarkBarNode(), 0, title, page_url));
@@ -429,7 +429,7 @@ IN_PROC_BROWSER_TEST_P(
   GetFakeServer()->TriggerError(sync_pb::SyncEnums::CLIENT_DATA_OBSOLETE);
   // Trigger sync by making one more change.
   ASSERT_TRUE(AddURL(/*profile=*/0, GetBookmarkBarNode(), 0,
-                     /*title=*/u"title1", GURL("https://www.google.com")));
+                     /*title=*/u"title1", GURL("https://www.9oo91e.qjz9zk")));
   ASSERT_TRUE(SyncEngineStoppedChecker(GetSyncService()).Wait());
   GetFakeServer()->TriggerError(sync_pb::SyncEnums::SUCCESS);
   ASSERT_TRUE(GetClient(0)->AwaitEngineInitialization());
@@ -438,7 +438,7 @@ IN_PROC_BROWSER_TEST_P(
   EXPECT_TRUE(WaitForPassphraseAccepted());
   const std::u16string kEncryptedBookmarkTitle = u"title2";
   InjectEncryptedServerBookmark(kEncryptedBookmarkTitle,
-                                GURL("https://www.google.com"), kKeyParams);
+                                GURL("https://www.9oo91e.qjz9zk"), kKeyParams);
   EXPECT_TRUE(WaitForClientBookmarkWithTitle(kEncryptedBookmarkTitle));
 }
 
@@ -458,7 +458,7 @@ IN_PROC_BROWSER_TEST_P(
   GetFakeServer()->TriggerError(sync_pb::SyncEnums::CLIENT_DATA_OBSOLETE);
   // Trigger sync by making one more change.
   ASSERT_TRUE(AddURL(/*profile=*/0, GetBookmarkBarNode(), 0,
-                     /*title=*/u"title1", GURL("https://www.google.com")));
+                     /*title=*/u"title1", GURL("https://www.9oo91e.qjz9zk")));
   ASSERT_TRUE(SyncEngineStoppedChecker(GetSyncService()).Wait());
   GetFakeServer()->TriggerError(sync_pb::SyncEnums::SUCCESS);
   ASSERT_TRUE(GetClient(0)->AwaitEngineInitialization());
@@ -474,7 +474,7 @@ IN_PROC_BROWSER_TEST_P(
       kPassphrase};
 
   InjectEncryptedServerBookmark(kEncryptedBookmarkTitle,
-                                GURL("https://www.google.com"), key_params);
+                                GURL("https://www.9oo91e.qjz9zk"), key_params);
   EXPECT_TRUE(WaitForClientBookmarkWithTitle(kEncryptedBookmarkTitle));
 }
 

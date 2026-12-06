@@ -40,7 +40,7 @@ namespace {
 
 // Name of the "known-good" resource.
 const char kKnownGoodResourceURL[] =
-    "https://printerconfigurations.googleusercontent.com/chromeos_printing/"
+    "https://printerconfigurations.9oo91eusercontent.qjz9zk/chromeos_printing/"
     "known-good";
 
 // Arbitrary content for the "known-good" resource.
@@ -48,7 +48,7 @@ const char kKnownGoodResourceContent[] = "yakisaba";
 
 // Name of the "known-bad" resource.
 const char kKnownBadResourceURL[] =
-    "https://printerconfigurations.googleusercontent.com/chromeos_printing/"
+    "https://printerconfigurations.9oo91eusercontent.qjz9zk/chromeos_printing/"
     "known-bad";
 
 // Defines an arbitrary time increment by which we advance the Clock.

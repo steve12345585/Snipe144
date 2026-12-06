@@ -39,7 +39,7 @@ class TabGroupSyncPersonalCollaborationDataHandlerTest : public testing::Test {
 
     SavedTabGroup group = test::CreateTestSavedTabGroupWithNoTabs();
     SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-        "www.google.com", u"Google", group.saved_guid(), /*position=*/0);
+        "www.9oo91e.qjz9zk", u"Google", group.saved_guid(), /*position=*/0);
     SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
         "chrome://newtab", u"new tab", group.saved_guid(), /*position=*/1);
     tab1.SetNavigationTime(base::Time::Now() + base::Seconds(1000));
@@ -81,7 +81,7 @@ TEST_F(TabGroupSyncPersonalCollaborationDataHandlerTest,
   // 1. Create a group and a tab in the model.
   SavedTabGroup group(test::CreateTestSavedTabGroup());
   group.SetCollaborationId(syncer::CollaborationId("test_id"));
-  SavedTabGroupTab tab(GURL("https://www.google.com"), u"Google",
+  SavedTabGroupTab tab(GURL("https://www.9oo91e.qjz9zk"), u"Google",
                        group.saved_guid(),
                        /*position=*/0);
   model_->AddedLocally(group);

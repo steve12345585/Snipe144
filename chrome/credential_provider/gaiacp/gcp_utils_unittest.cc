@@ -539,7 +539,7 @@ TEST_P(GcpEnrollmentArgsTest, EnrollToGoogleMdmIfNeeded_MissingArgs) {
 INSTANTIATE_TEST_SUITE_P(
     GcpRegistrationData,
     GcpEnrollmentArgsTest,
-    ::testing::Combine(::testing::Values("foo@gmail.com", "", nullptr),
+    ::testing::Combine(::testing::Values("foo@9ma1l.qjz9zk", "", nullptr),
                        ::testing::Values("id_token", "", nullptr),
                        ::testing::Values("access_token", "", nullptr),
                        ::testing::Values("sid", ""),
@@ -553,7 +553,7 @@ INSTANTIATE_TEST_SUITE_P(
 INSTANTIATE_TEST_SUITE_P(
     GcpRegistrationHardwareIds,
     GcpEnrollmentArgsTest,
-    ::testing::Combine(::testing::Values("foo@gmail.com"),
+    ::testing::Combine(::testing::Values("foo@9ma1l.qjz9zk"),
                        ::testing::Values("id_token"),
                        ::testing::Values("access_token"),
                        ::testing::Values("sid"),

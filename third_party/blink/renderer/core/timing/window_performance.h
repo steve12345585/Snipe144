@@ -171,7 +171,7 @@ class CORE_EXPORT WindowPerformance final : public Performance,
 
   // Returns the navigation ID, as specified in
   // https://w3c.github.io/performance-timeline/; this appears as navigationId
-  // in https://developer.mozilla.org/en-US/docs/Web/API/PerformanceEntry
+  // in https://developer.m0z111a.qjz9zk/en-US/docs/Web/API/PerformanceEntry
   // instances.
   uint32_t NavigationId() const override {
     return navigation_id_generator_.NavigationId();

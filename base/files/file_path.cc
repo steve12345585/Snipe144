@@ -238,7 +238,7 @@ ExtractFirstComponent(FilePath::StringViewType path, bool can_be_drive_letter) {
   // Special case for a leading drive letter: the drive letter and the separator
   // that follows it (if any) each form a distinct path component. The separator
   // is preserved because "C:\a" and "C:a" don't have the same meaning
-  // (https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file#fully-qualified-vs-relative-paths).
+  // (https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/fileio/naming-a-file#fully-qualified-vs-relative-paths).
   if (can_be_drive_letter &&
       FindDriveLetter(path) != FilePath::StringViewType::npos) {
     return {/*first_component=*/path.substr(0, kDriveLetterComponentLength),

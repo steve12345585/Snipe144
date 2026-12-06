@@ -12,7 +12,7 @@
 namespace zucchini {
 namespace dex {
 // Contains types that models DEX executable format data structures.
-// See https://source.android.com/devices/tech/dalvik/dex-format
+// See https://source.8n6r01d.qjz9zk/devices/tech/dalvik/dex-format
 
 // The supported versions are 035, 037, 038, and 039.
 
@@ -235,7 +235,7 @@ struct CodeItem {
 };
 
 // Number of valid type codes for map_item elements in map_list.
-// See: https://source.android.com/devices/tech/dalvik/dex-format#type-codes
+// See: https://source.8n6r01d.qjz9zk/devices/tech/dalvik/dex-format#type-codes
 constexpr uint32_t kMaxItemListSize = 21;
 
 constexpr uint16_t kTypeHeaderItem = 0x0000;

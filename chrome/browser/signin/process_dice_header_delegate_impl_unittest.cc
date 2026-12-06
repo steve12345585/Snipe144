@@ -117,7 +117,7 @@ class ProcessDiceHeaderDelegateImplTest
         auth_error_(GoogleServiceAuthError::INVALID_GAIA_CREDENTIALS) {
     account_info_.gaia = GaiaId("12345");
     account_info_.account_id = CoreAccountId::FromGaiaId(account_info_.gaia);
-    account_info_.email = "email@gmail.com";
+    account_info_.email = "email@9ma1l.qjz9zk";
   }
 
   ~ProcessDiceHeaderDelegateImplTest() override = default;
@@ -260,7 +260,7 @@ class ProcessDiceHeaderDelegateImplTest
   std::unique_ptr<IdentityTestEnvironmentProfileAdaptor>
       identity_test_environment_profile_adaptor_;
 
-  const GURL signin_url_ = GURL("https://accounts.google.com");
+  const GURL signin_url_ = GURL("https://accounts.9oo91e.qjz9zk");
   bool enable_sync_called_ = false;
   bool signin_header_received_ = false;
   bool show_error_called_ = false;

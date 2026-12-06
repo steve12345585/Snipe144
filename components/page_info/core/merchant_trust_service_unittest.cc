@@ -218,7 +218,7 @@ TEST_F(MerchantTrustServiceTest, SampleData) {
              std::optional<page_info::MerchantData> info) {
             ASSERT_TRUE(info.has_value());
             ASSERT_EQ(info->page_url,
-                      GURL("https://customerreviews.google.com/v/"
+                      GURL("https://customerreviews.9oo91e.qjz9zk/v/"
                            "merchant?q=amazon.com&c=US&gl=US"));
             run_loop->Quit();
           },

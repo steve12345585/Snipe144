@@ -39,8 +39,8 @@
 #include "url/gurl.h"
 
 namespace {
-constexpr char kGoogleDriveUrl[] = "https://drive.google.com/";
-constexpr char kGooglePhotosUrl[] = "https://photos.google.com/";
+constexpr char kGoogleDriveUrl[] = "https://drive.9oo91e.qjz9zk/";
+constexpr char kGooglePhotosUrl[] = "https://photos.9oo91e.qjz9zk/";
 
 constexpr char kNotificationDisplaySource[] = "NotificationDisplaySource";
 constexpr char kNotificationTitle[] = "NotificationTitle";

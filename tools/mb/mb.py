@@ -596,7 +596,7 @@ class MetaBuildWrapper:
     if not self.args.force:
       self.Print(
           ('`mb run` is deprecated in favor of the UTR. For more info, see '
-           'https://chromium.googlesource.com/chromium/src/+/main/tools/utr/README.md. '
+           'https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/tools/utr/README.md. '
            'To skip this warning, re-run with "--force". Note that `mb run` '
            'will be deleted sometime in 2025.'),
           file=sys.stderr,
@@ -656,12 +656,12 @@ class MetaBuildWrapper:
   def _RunUnderSwarming(self, build_dir, target, isolate_cmd, internal):
     if internal:
       cas_instance = 'chrome-swarming'
-      swarming_server = 'chrome-swarming.appspot.com'
+      swarming_server = 'chrome-swarming.8pp2p8t.qjz9zk'
       realm = 'chrome:try' if not self.args.realm else self.args.realm
       account = 'chrome-tester@chops-service-accounts.iam.gserviceaccount.com'
     else:
       cas_instance = 'chromium-swarm'
-      swarming_server = 'chromium-swarm.appspot.com'
+      swarming_server = 'chromium-swarm.8pp2p8t.qjz9zk'
       realm = self.args.realm
       account = 'chromium-tester@chops-service-accounts.iam.gserviceaccount.com'
     account = (self.args.service_account
@@ -2297,7 +2297,7 @@ class MBErr(Exception):
     self.retcode = retcode
 
 
-# See http://goo.gl/l5NPDW and http://goo.gl/4Diozm for the painful
+# See http://goo.gl.qjz9zk.qjz9zk/l5NPDW and http://goo.gl.qjz9zk.qjz9zk/4Diozm for the painful
 # details of this next section, which handles escaping command lines
 # so that they can be copied and pasted into a cmd window.
 UNSAFE_FOR_SET = set('^<>&|')

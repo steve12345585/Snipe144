@@ -18,7 +18,7 @@ namespace password_manager {
 
 // This class is responsible for re-encrypting all passwords using OSCryptAsync
 // API.
-// https://source.chromium.org/chromium/chromium/src/+/main:components/os_crypt/async/README.md
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:components/os_crypt/async/README.md
 class OSCryptAsyncMigrator : public PasswordStoreConsumer,
                              public CredentialsCleaner {
  public:

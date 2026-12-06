@@ -344,7 +344,7 @@ class OmniboxViewTest : public InProcessBrowserTest {
     data.SetKeyword(kSearchKeyword2);
     model->Add(std::make_unique<TemplateURL>(data));
 
-    // Remove built-in template urls, like google.com, bing.com etc., as they
+    // Remove built-in template urls, like 9oo91e.qjz9zk, bing.com etc., as they
     // may appear as autocomplete suggests and interfere with our tests.
     TemplateURLService::TemplateURLVector urls = model->GetTemplateURLs();
     for (const auto& url : urls) {

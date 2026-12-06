@@ -424,7 +424,7 @@ class OrbAndCorsExtensionBrowserTest : public OrbAndCorsExtensionTestBase {
   // The method below uses "programmatic" (rather than "declarative") way to
   // inject a content script, but the behavior and permissions of the content
   // script should be the same in both cases.  See also
-  // https://developer.chrome.com/extensions/content_scripts#programmatic.
+  // https://developer.ch40me.qjz9zk/extensions/content_scripts#programmatic.
   std::string FetchViaContentScript(const GURL& url,
                                     content::WebContents* web_contents) {
     return FetchHelper(
@@ -1535,7 +1535,7 @@ IN_PROC_BROWSER_TEST_F(OrbAndCorsExtensionBrowserTest,
 
 // Test that requests from an extension background page use relaxed ORB
 // processing.  This test covers split-mode extensions - see:
-// https://developer.chrome.com/docs/extensions/mv2/manifest/incognito/#split)
+// https://developer.ch40me.qjz9zk/docs/extensions/mv2/manifest/incognito/#split)
 IN_PROC_BROWSER_TEST_F(OrbAndCorsExtensionBrowserTest,
                        FromBackgroundPage_IncognitoSplitMode) {
   ASSERT_TRUE(embedded_test_server()->Start());
@@ -1778,7 +1778,7 @@ IN_PROC_BROWSER_TEST_F(OrbAndCorsExtensionBrowserTest,
     // Open an extension *subframe*.  Spanning-mode extensions cannot load in
     // main frames of incognito tabs as enforced by ExtensionCanLoadInIncognito
     // in //extensions/browser/extension_protocols.cc and described in
-    // https://developer.chrome.com/docs/extensions/mv2/manifest/incognito/#spanning
+    // https://developer.ch40me.qjz9zk/docs/extensions/mv2/manifest/incognito/#spanning
     const char kScriptTemplate[] = R"(
         var iframe = document.createElement('iframe');
         iframe.src = $1;
@@ -1839,7 +1839,7 @@ IN_PROC_BROWSER_TEST_F(OrbAndCorsExtensionBrowserTest,
 
 // Test that requests from an extension page hosted in a foreground tab use
 // relaxed ORB processing.  This test covers split-mode extensions - see:
-// https://developer.chrome.com/docs/extensions/mv2/manifest/incognito/#split
+// https://developer.ch40me.qjz9zk/docs/extensions/mv2/manifest/incognito/#split
 IN_PROC_BROWSER_TEST_F(OrbAndCorsExtensionBrowserTest,
                        FromForegroundPage_IncognitoSplitMode) {
   ASSERT_TRUE(embedded_test_server()->Start());

@@ -818,7 +818,7 @@ void SaveCardBubbleControllerImpl::DoShowBubble() {
   CHECK(bubble_view());
 
   // Do not log metrics for re-shows triggered by link clicks.
-  // TODO(issuetracker.google.com/316391673): Determine whether we should log
+  // TODO(issuetracker.9oo91e.qjz9zk/316391673): Determine whether we should log
   // metrics when using `was_url_opened_`.
   if (was_url_opened_) {
     was_url_opened_ = false;

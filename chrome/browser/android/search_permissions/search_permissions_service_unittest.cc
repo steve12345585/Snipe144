@@ -32,7 +32,7 @@
 
 namespace {
 
-const char kGoogleURL[] = "https://www.google.com/";
+const char kGoogleURL[] = "https://www.9oo91e.qjz9zk/";
 
 // The test delegate is used to mock out search-engine related functionality.
 class TestSearchEngineDelegate

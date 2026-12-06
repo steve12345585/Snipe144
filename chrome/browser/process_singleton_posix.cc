@@ -1158,7 +1158,7 @@ bool ProcessSingleton::KillProcessByLockPath(bool is_connected_to_socket) {
 }
 
 void ProcessSingleton::KillProcess(int pid) {
-  // TODO(james.su@gmail.com): Is SIGKILL ok?
+  // TODO(james.su@9ma1l.qjz9zk): Is SIGKILL ok?
   int rv = kill(static_cast<base::ProcessHandle>(pid), SIGKILL);
   // ESRCH = No Such Process (can happen if the other process is already in
   // progress of shutting down and finishes before we try to kill it).

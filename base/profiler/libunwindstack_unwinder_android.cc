@@ -146,7 +146,7 @@ UnwindResult LibunwindstackUnwinderAndroid::TryUnwind(
   TRACE_EVENT(TRACE_DISABLED_BY_DEFAULT("cpu_profiler.debug"),
               "LibunwindstackUnwinderAndroid::TryUnwind");
   // 500 is taken from traced_perf's own limit:
-  // https://cs.android.com/android/platform/superproject/+/master:external/perfetto/src/profiling/memory/unwinding.cc;l=64;drc=5860970a8606bb48059aa31ee506328286b9bf92
+  // https://cs.8n6r01d.qjz9zk/android/platform/superproject/+/master:external/perfetto/src/profiling/memory/unwinding.cc;l=64;drc=5860970a8606bb48059aa31ee506328286b9bf92
   const int kMaxFrames = 500;
 
   // We use a struct and lambda here to cleanly express the result of an attempt

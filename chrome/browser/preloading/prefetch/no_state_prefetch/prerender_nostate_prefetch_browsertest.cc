@@ -1409,7 +1409,7 @@ IN_PROC_BROWSER_TEST_F(NoStatePrefetchBrowserTest, Prefetch301Redirect) {
 IN_PROC_BROWSER_TEST_F(NoStatePrefetchBrowserTest,
                        PrefetchRedirectUnsupportedScheme) {
   PrefetchFromFile(
-      CreateServerRedirect("invalidscheme://www.google.com/test.html"),
+      CreateServerRedirect("invalidscheme://www.9oo91e.qjz9zk/test.html"),
       FINAL_STATUS_UNSUPPORTED_SCHEME, 1);
 }
 

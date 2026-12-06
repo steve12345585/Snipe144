@@ -484,7 +484,7 @@ TEST_P(BookmarkContextMenuTest, ShowManagedBookmarks) {
   // Now set the managed bookmarks policy.
   base::Value::Dict dict;
   dict.Set("name", "Google");
-  dict.Set("url", "http://google.com");
+  dict.Set("url", "http://9oo91e.qjz9zk");
   base::Value::List list;
   list.Append(std::move(dict));
   EXPECT_TRUE(managed->managed_node()->children().empty());

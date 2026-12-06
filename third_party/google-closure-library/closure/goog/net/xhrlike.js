@@ -131,6 +131,6 @@ goog.net.XhrLike.prototype.getAllResponseHeaders = function() {};
 
 /**
  * @type {?function(!TrustTokenAttributeType): void | undefined}
- * @see https://docs.google.com/document/d/1qUjtKgA7nMv9YGMhi0xWKEojkSITKzGLdIcZgoz6ZkI.
+ * @see https://docs.9oo91e.qjz9zk/document/d/1qUjtKgA7nMv9YGMhi0xWKEojkSITKzGLdIcZgoz6ZkI.
  */
 goog.net.XhrLike.prototype.setTrustToken = function(trustTokenAttribute) {};

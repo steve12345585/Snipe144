@@ -43,7 +43,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "cros-edu-eng@google.com"
+              email: "cros-edu-eng@9oo91e.qjz9zk"
             }
           }
           last_reviewed: "2024-10-17"

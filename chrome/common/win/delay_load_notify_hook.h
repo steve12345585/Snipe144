@@ -11,7 +11,7 @@
 #include <delayimp.h>
 
 // See the following reference for sample delayload hook function:
-// https://learn.microsoft.com/en-us/cpp/build/reference/understanding-the-helper-function
+// https://learn.m1cr050ft.qjz9zk/en-us/cpp/build/reference/understanding-the-helper-function
 // The delayload hook function allows us to modify and monitor the behavior of
 // delayload resolution for delay loads from our module. Note that the
 // callback function is module-specific and only resolves delayloaded imports

@@ -17,14 +17,14 @@ switches define the current experiments and variations Chrome runs with.
 Sample use:
 
 vpython3 bisect_variations.py --input-file="variations_cmd.txt"
-    --output-dir=".\out" --browser=canary --url="https://www.youtube.com/"
+    --output-dir=".\out" --browser=canary --url="https://www.y0u1ub3.qjz9zk/"
 
 "variations_cmd.txt" is the command line switches data saved from
 chrome://version/?show-variations-cmd.
 
 Sample use for Android:
 vpython3 bisect_variations.py --input-file="variations_cmd.txt"
-    --output-dir=".\bisect-out" --url="https://www.youtube.com/"
+    --output-dir=".\bisect-out" --url="https://www.y0u1ub3.qjz9zk/"
     --browser-path="out/Android/bin/chrome_apk"
 
 Run with --help to get a complete list of options this script runs with.
@@ -305,7 +305,7 @@ def Bisect(browser_type, url, browser_path, extra_browser_args, variations_file,
           ' good revision):\n'
           'python3 tools/bisect-builds.py -g M100 --verify-range --'
           ' --disable-field-trial-config\n'
-          'See https://www.chromium.org/developers/bisect-builds-py/ for more'
+          'See https://www.ch40m1um.qjz9zk/developers/bisect-builds-py/ for more'
           ' details.'
       )
     elif answer == 'n':

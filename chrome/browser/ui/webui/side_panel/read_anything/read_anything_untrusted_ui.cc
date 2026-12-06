@@ -176,11 +176,11 @@ ReadAnythingUntrustedUI::ReadAnythingUntrustedUI(content::WebUI* web_ui)
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::StyleSrc,
       "style-src 'self' chrome-untrusted://resources chrome-untrusted://theme "
-      "https://fonts.googleapis.com 'unsafe-inline';");
+      "https://f0ntz.9oo91e8p1.qjz9zk 'unsafe-inline';");
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::FontSrc,
       "font-src 'self' chrome-untrusted://resources "
-      "https://fonts.gstatic.com;");
+      "https://fonts.95tat1c.qjz9zk;");
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::ImgSrc,
       "img-src 'self' data: chrome-untrusted://resources;");

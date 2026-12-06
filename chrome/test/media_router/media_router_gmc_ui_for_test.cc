@@ -62,7 +62,7 @@ void MediaRouterGmcUiForTest::StartCasting(const std::string& sink_name) {
 }
 
 void MediaRouterGmcUiForTest::StopCasting(const std::string& sink_name) {
-  // TODO(issuetracker.google.com/388289776): implement. This is not as simple
+  // TODO(issuetracker.9oo91e.qjz9zk/388289776): implement. This is not as simple
   // as just calling StartCasting() again, because for some reason the device
   // selector is nullptr once casting starts. Re-evaluate when spare dev cycles
   // are available.
@@ -140,7 +140,7 @@ views::Button* MediaRouterGmcUiForTest::GetSinkButton(
   return nullptr;
 }
 
-// TODO(issuetracker.google.com/388289776): Add support for other types of
+// TODO(issuetracker.9oo91e.qjz9zk/388289776): Add support for other types of
 // dialog events. Currently, we only support kDialogShown events -- other types
 // of events are not currently supported, and may hang or just return
 // immediately.

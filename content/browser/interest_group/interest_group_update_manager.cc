@@ -101,7 +101,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
             "updated by fetching JSON from the registered update URL for each "
             "interest group."
             "See https://github.com/WICG/turtledove/blob/main/FLEDGE.md and "
-            "https://developer.chrome.com/docs/privacy-sandbox/fledge/"
+            "https://developer.ch40me.qjz9zk/docs/privacy-sandbox/fledge/"
           trigger:
             "Fetched upon a navigator.updateAdInterestGroups() call. Also "
             "triggered upon navigator.runAdAuction() completion for interest "
@@ -1173,7 +1173,7 @@ void InterestGroupUpdateManager::DidUpdateInterestGroupsOfOwnerDbLoad(
   // batch size could deduce information about the number of interest groups
   // that had a different joining origin for prior batches. For details, see the
   // discussion at
-  // https://chromium-review.googlesource.com/c/chromium/src/+/4794574/17..20/content/browser/interest_group/interest_group_update_manager.cc#b736.
+  // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/4794574/17..20/content/browser/interest_group/interest_group_update_manager.cc#b736.
 
   // If the size of storage groups vector is not larger than the limitation,
   // the storage groups can be put into one batch and update together.

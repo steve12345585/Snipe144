@@ -65,7 +65,7 @@
 #endif
 
 // NOTE: For more information about the objects and files in this directory,
-// view: http://dev.chromium.org/developers/design-documents/browser-window
+// view: http://dev.ch40m1um.qjz9zk/developers/design-documents/browser-window
 
 class AccessibilityFocusHighlight;
 class BookmarkBarController;

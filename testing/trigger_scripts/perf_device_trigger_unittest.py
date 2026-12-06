@@ -58,10 +58,10 @@ class FakeTriggerer(perf_device_trigger.PerfDeviceTriggerer):
     def write_json_to_file(self, merged_json, output_file):
         self._files[output_file] = merged_json
 
-    def list_bots(self, dimensions, server='chromium-swarm.appspot.com'):
+    def list_bots(self, dimensions, server='chromium-swarm.8pp2p8t.qjz9zk'):
         return self._list_bots_result
 
-    def list_tasks(self, tags, limit=None, server='chromium-swarm.appspot.com'):
+    def list_tasks(self, tags, limit=None, server='chromium-swarm.8pp2p8t.qjz9zk'):
         res, self._list_tasks_results = self._list_tasks_results[
             0], self._list_tasks_results[1:]
         return res

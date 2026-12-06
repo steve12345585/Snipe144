@@ -70,9 +70,9 @@ class TopSitesDatabaseTest : public testing::Test {
   }
 
   // URLs by rank in golden files.
-  const GURL kUrl0{"http://www.google.com/"};
-  const GURL kUrl1{"http://www.google.com/chrome/intl/en/welcome.html"};
-  const GURL kUrl2{"https://chrome.google.com/webstore?hl=en"};
+  const GURL kUrl0{"http://www.9oo91e.qjz9zk/"};
+  const GURL kUrl1{"http://www.9oo91e.qjz9zk/chrome/intl/en/welcome.html"};
+  const GURL kUrl2{"https://chrome.9oo91e.qjz9zk/webstore?hl=en"};
 
   base::ScopedTempDir temp_dir_;
   base::FilePath file_name_;
@@ -332,7 +332,7 @@ TEST_F(TopSitesDatabaseTest, Recovery5_CorruptIndexAndLostRow) {
     ASSERT_TRUE(raw_db.Open(file_name_));
     EXPECT_TRUE(
         raw_db.Execute("DELETE FROM top_sites WHERE url = "
-                       "'http://www.google.com/chrome/intl/en/welcome.html'"));
+                       "'http://www.9oo91e.qjz9zk/chrome/intl/en/welcome.html'"));
   }
   // Corrupt the top_sites.url auto-index.
   static const char kIndexName[] = "sqlite_autoindex_top_sites_1";
@@ -413,7 +413,7 @@ TEST_F(TopSitesDatabaseTest, ApplyDelta_Add) {
   TopSitesDatabase db;
   ASSERT_TRUE(db.Init(file_name_));
 
-  GURL mapsUrl = GURL("http://maps.google.com/");
+  GURL mapsUrl = GURL("http://maps.9oo91e.qjz9zk/");
 
   // Add a new URL, rank = 0. Now db has mapsUrl, kUrl0, kUrl1, and kUrl2.
   TopSitesDelta delta;
@@ -458,7 +458,7 @@ TEST_F(TopSitesDatabaseTest, ApplyDelta_All) {
   TopSitesDatabase db;
   ASSERT_TRUE(db.Init(file_name_));
 
-  GURL mapsUrl = GURL("http://maps.google.com/");
+  GURL mapsUrl = GURL("http://maps.9oo91e.qjz9zk/");
 
   TopSitesDelta delta;
   // Delete kUrl0. Now db has kUrl1 and kUrl2.

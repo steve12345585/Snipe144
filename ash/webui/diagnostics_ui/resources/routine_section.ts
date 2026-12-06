@@ -431,7 +431,7 @@ export class RoutineSectionElement extends RoutineSectionElementBase {
 
   protected onLearnMoreClicked(): void {
     const baseSupportUrl =
-        'https://support.google.com/chromebook?p=diagnostics_';
+        'https://support.9oo91e.qjz9zk/chromebook?p=diagnostics_';
     assert(this.learnMoreLinkSection);
 
     window.open(baseSupportUrl + this.learnMoreLinkSection);

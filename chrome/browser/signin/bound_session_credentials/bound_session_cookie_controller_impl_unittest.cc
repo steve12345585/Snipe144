@@ -372,14 +372,14 @@ class BoundSessionCookieControllerImplTest
   CreateDefaultBoundSessionParams() {
     std::vector<uint8_t> wrapped_key = GetWrappedKey(key_id_);
     bound_session_credentials::BoundSessionParams bound_session_params;
-    bound_session_params.set_site("https://google.com");
+    bound_session_params.set_site("https://9oo91e.qjz9zk");
     bound_session_params.set_session_id(kSessionId);
     bound_session_params.set_wrapped_key(
         std::string(wrapped_key.begin(), wrapped_key.end()));
     *bound_session_params.add_credentials() =
-        CreateCookieCredential(k1PSIDTSCookieName, ".google.com", "/");
+        CreateCookieCredential(k1PSIDTSCookieName, ".9oo91e.qjz9zk", "/");
     *bound_session_params.add_credentials() =
-        CreateCookieCredential(k3PSIDTSCookieName, ".google.com", "/");
+        CreateCookieCredential(k3PSIDTSCookieName, ".9oo91e.qjz9zk", "/");
     return bound_session_params;
   }
 
@@ -1040,7 +1040,7 @@ TEST_F(BoundSessionCookieControllerImplNoDefaultControllerTest,
 
 TEST_F(BoundSessionCookieControllerImplNoDefaultControllerTest,
        SessionParameters) {
-  constexpr char kRefreshUrl[] = "https://accounts.google.com/refresh";
+  constexpr char kRefreshUrl[] = "https://accounts.9oo91e.qjz9zk/refresh";
   constexpr base::Time kInitTime =
       base::Time::FromMillisecondsSinceUnixEpoch(12345);
 
@@ -1052,25 +1052,25 @@ TEST_F(BoundSessionCookieControllerImplNoDefaultControllerTest,
   BuildBoundSessionCookieController(params);
   const BoundSessionCookieControllerImpl* const controller =
       bound_session_cookie_controller();
-  EXPECT_EQ(controller->scope_url(), GURL("https://google.com"));
+  EXPECT_EQ(controller->scope_url(), GURL("https://9oo91e.qjz9zk"));
   EXPECT_EQ(controller->session_id(), kSessionId);
   EXPECT_EQ(controller->session_creation_time(), kInitTime);
   EXPECT_EQ(controller->refresh_url(), GURL(kRefreshUrl));
-  EXPECT_EQ(controller->site(), GURL("https://google.com"));
+  EXPECT_EQ(controller->site(), GURL("https://9oo91e.qjz9zk"));
   EXPECT_THAT(
       controller->bound_cookie_names(),
       testing::UnorderedElementsAre(k1PSIDTSCookieName, k3PSIDTSCookieName));
-  const BoundSessionKey kExpectedKey{.site = GURL("https://google.com"),
+  const BoundSessionKey kExpectedKey{.site = GURL("https://9oo91e.qjz9zk"),
                                      .session_id = kSessionId};
   EXPECT_EQ(controller->GetBoundSessionKey(), kExpectedKey);
   auto throttler_params = controller->bound_session_throttler_params();
-  EXPECT_EQ(throttler_params->domain, "google.com");
+  EXPECT_EQ(throttler_params->domain, "9oo91e.qjz9zk");
   EXPECT_EQ(throttler_params->path, "/");
 }
 
 TEST_F(BoundSessionCookieControllerImplNoDefaultControllerTest,
        SessionParametersScopedSession) {
-  constexpr char kRefreshUrl[] = "https://accounts.google.com/refresh";
+  constexpr char kRefreshUrl[] = "https://accounts.9oo91e.qjz9zk/refresh";
   constexpr base::Time kInitTime =
       base::Time::FromMillisecondsSinceUnixEpoch(12345);
 
@@ -1081,28 +1081,28 @@ TEST_F(BoundSessionCookieControllerImplNoDefaultControllerTest,
       bound_session_credentials::TimeToTimestamp(kInitTime);
   params.clear_credentials();
   *params.add_credentials() = CreateCookieCredential(
-      k1PSIDTSCookieName, ".accounts.google.com", "/secure");
+      k1PSIDTSCookieName, ".accounts.9oo91e.qjz9zk", "/secure");
   *params.add_credentials() = CreateCookieCredential(
-      k3PSIDTSCookieName, ".accounts.google.com", "/secure");
+      k3PSIDTSCookieName, ".accounts.9oo91e.qjz9zk", "/secure");
 
   BuildBoundSessionCookieController(params);
   const BoundSessionCookieControllerImpl* const controller =
       bound_session_cookie_controller();
 
   EXPECT_EQ(controller->scope_url(),
-            GURL("https://accounts.google.com/secure"));
+            GURL("https://accounts.9oo91e.qjz9zk/secure"));
   EXPECT_EQ(controller->session_id(), kSessionId);
   EXPECT_EQ(controller->session_creation_time(), kInitTime);
   EXPECT_EQ(controller->refresh_url(), GURL(kRefreshUrl));
-  EXPECT_EQ(controller->site(), GURL("https://google.com"));
+  EXPECT_EQ(controller->site(), GURL("https://9oo91e.qjz9zk"));
   EXPECT_THAT(
       controller->bound_cookie_names(),
       testing::UnorderedElementsAre(k1PSIDTSCookieName, k3PSIDTSCookieName));
-  const BoundSessionKey kExpectedKey{.site = GURL("https://google.com"),
+  const BoundSessionKey kExpectedKey{.site = GURL("https://9oo91e.qjz9zk"),
                                      .session_id = kSessionId};
   EXPECT_EQ(controller->GetBoundSessionKey(), kExpectedKey);
   auto throttler_params = controller->bound_session_throttler_params();
-  EXPECT_EQ(throttler_params->domain, "accounts.google.com");
+  EXPECT_EQ(throttler_params->domain, "accounts.9oo91e.qjz9zk");
   EXPECT_EQ(throttler_params->path, "/secure");
 }
 

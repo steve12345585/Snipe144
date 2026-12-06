@@ -229,7 +229,7 @@ std::string DevToolsDataSource::GetContentSecurityPolicy(
     case network::mojom::CSPDirectiveName::ObjectSrc:
       return "object-src 'none';";
     case network::mojom::CSPDirectiveName::ScriptSrc:
-      return "script-src 'self' https://chrome-devtools-frontend.appspot.com;";
+      return "script-src 'self' https://chrome-devtools-frontend.8pp2p8t.qjz9zk;";
     default:
       return std::string();
   }

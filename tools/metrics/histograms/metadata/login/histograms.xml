@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Login histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -24,9 +24,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.AllowlistCOILFallback" enum="Boolean"
     expires_after="2026-10-24">
-  <owner>emaamari@google.com</owner>
-  <owner>cros-lurs@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>emaamari@9oo91e.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS histogram that keeps track of cases where the user_allowlist
     policy is not present, forcing us to use the user_whitelist policy instead.
@@ -42,9 +42,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.BrowserShutdownTime" units="ms"
     expires_after="2026-09-15">
-  <owner>hidehiko@chromium.org</owner>
-  <owner>junis@google.com</owner>
-  <owner>cros-oac@google.com</owner>
+  <owner>hidehiko@ch40m1um.qjz9zk</owner>
+  <owner>junis@9oo91e.qjz9zk</owner>
+  <owner>cros-oac@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the browser process shutdown time from when SIGTERM is sent to the
     browser process to when the browser process group exits (or gets killed by
@@ -54,8 +54,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.CryptohomePasswordlessRecoveryResult"
     enum="CryptohomeRecoveryResult" expires_after="2026-03-08">
-  <owner>iscsi@google.com</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>iscsi@9oo91e.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the result of the cryptohome recovery and the failure reason for
     passwordless users. Recorded when the recovery attempt finished.
@@ -64,8 +64,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.CryptohomeRecoveryDuration.{Result}" units="ms"
     expires_after="2026-11-09">
-  <owner>yunkez@google.com</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>yunkez@9oo91e.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Records the time taken for the Cryptohome recovery when it {Result}.
   </summary>
@@ -77,8 +77,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.CryptohomeRecoveryResult"
     enum="CryptohomeRecoveryResult" expires_after="2026-05-10">
-  <owner>yunkez@google.com</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>yunkez@9oo91e.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the result of the cryptohome recovery and the failure reason.
     Recorded when the recovery attempt finished.
@@ -89,8 +89,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: monitors 'black screen on login' user experience. -->
 
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     A set of chrome flags that triggered browser restart on Chrome OS after user
     sign in. Chrome needs to be restarted if the device owner set of flags is
@@ -101,8 +101,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.DevicePolicyState" enum="DevicePoliciesState"
     expires_after="2026-03-01">
-  <owner>igorcov@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@chromium.org</owner>
+  <owner>igorcov@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@ch40m1um.qjz9zk</owner>
   <summary>
     Reports the device ownership, the state of the device policy and the state
     of the owner key. Logged only for the devices that have ownership taken as
@@ -112,15 +112,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.FailureReason" enum="LoginFailureReason"
     expires_after="2026-05-10">
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>Chrome OS login failure reason.</summary>
 </histogram>
 
 <histogram name="Login.Flow.{UserVisibility}.{UserCount}"
     enum="LoginFlowUserLoginType" expires_after="2026-03-29">
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Report the type of user login and the number of it on a device. It is
     triggered when a login is successful
@@ -140,7 +140,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.InvalidCombinationsOfAllowedUsersPolicies"
     enum="AllowedUsersPoliciesInvalidState" expires_after="2026-10-25">
-  <owner>emaamari@google.com</owner>
+  <owner>emaamari@9oo91e.qjz9zk</owner>
   <owner>src/chromeos/ash/components/policy/OWNERS</owner>
   <summary>
     Chrome OS histogram that keeps track of cases where devices have an invalid
@@ -154,8 +154,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.IsTokenHandleInSyncWithRefreshToken" enum="Boolean"
     expires_after="2026-05-17">
-  <owner>sinhak@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>sinhak@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Boolean histogram that indicates if token handle is in sync with the user's
     current refresh token - i.e. if token handle checks are performed for token
@@ -168,8 +168,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.IsTokenHandleInSyncWithRefreshTokenPostRefactoring"
     enum="Boolean" expires_after="2025-12-31">
-  <owner>emaamari@google.com</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>emaamari@9oo91e.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Boolean histogram that indicates if token handle is in sync with the user's
     current refresh token - i.e. if token handle checks are performed for token
@@ -185,15 +185,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.NewUserPriorityPrefsSyncResult"
     enum="NewUserPriorityPrefsSyncResult" expires_after="2026-10-01">
-  <owner>mslus@chromium.org</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>mslus@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>Records whether a new user's priority prefs sync timed out.</summary>
 </histogram>
 
 <histogram name="Login.NewUserPriorityPrefsSyncTime" units="ms"
     expires_after="2026-10-01">
-  <owner>mslus@chromium.org</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>mslus@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>
     Time spent waiting for priority preferences to sync after new user sign in.
     The operation will time out after 10s.
@@ -202,8 +202,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.NumberOfUsersOnLoginScreen" units="units"
     expires_after="2026-05-24">
-  <owner>mslus@chromium.org</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>mslus@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>
     Records the number of users the login screen was initialized with. It is
     emitted on processing the user list before displaying the screen. The count
@@ -213,8 +213,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.OfflineLoginWithHiddenUserPods"
     enum="ChromeOSHiddenUserPodsOfflineLogin" expires_after="2026-04-05">
-  <owner>mslus@chromium.org</owner>
-  <owner>chromeos-commercial-identity@google.com</owner>
+  <owner>mslus@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-identity@9oo91e.qjz9zk</owner>
   <summary>
     Records offline login attempts with user pods hidden on the login screen.
 
@@ -225,9 +225,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.PageLoad.DetectionType" enum="LoginDetectionType"
     expires_after="2026-05-30">
-  <owner>tbansal@chromium.org</owner>
-  <owner>yigu@chromium.org</owner>
-  <owner>web-identity-eng@google.com</owner>
+  <owner>tbansal@ch40m1um.qjz9zk</owner>
+  <owner>yigu@ch40m1um.qjz9zk</owner>
+  <owner>web-identity-eng@9oo91e.qjz9zk</owner>
   <summary>
     Type of login detected for a page load based on different heuristics.
     Recorded once per page load.
@@ -236,8 +236,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.PasswordChanged.ReauthReason" enum="LoginReauthReasons"
     expires_after="2026-05-10">
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the reason why a user was sent through the GAIA re-auth flow which
     caused the local password change.
@@ -246,8 +246,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.PasswordNotChanged.ReauthReason"
     enum="LoginReauthReasons" expires_after="2026-05-10">
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Tracks the reason why a user was sent through the GAIA re-auth flow which
     did not cause the local password change.
@@ -256,8 +256,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.PasswordStoreSites.InitializedBeforeQuery"
     enum="Boolean" expires_after="2022-11-30">
-  <owner>rajendrant@chromium.org</owner>
-  <owner>mcrouse@chromium.org</owner>
+  <owner>rajendrant@ch40m1um.qjz9zk</owner>
+  <owner>mcrouse@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the passworded sites list is initialized when the query for
     sites happens. This is used to measure how many queries happened before the
@@ -268,9 +268,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.PromptToCompleteLoginTime" units="ms"
     expires_after="2026-05-10">
-  <owner>antrim@chromium.org</owner>
-  <owner>achuith@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>achuith@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Time from first display of the login prompt until the user completes signing
     in.
@@ -278,9 +278,9 @@ chromium-metrics-reviews@google.com.
 </histogram>
 
 <histogram name="Login.PromptToLoginTime" units="ms" expires_after="2026-05-10">
-  <owner>khmel@chromium.org</owner>
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>khmel@ch40m1um.qjz9zk</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Time from first display of the login prompt until the existing user
     completes signing in.
@@ -289,8 +289,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.ReauthToken.FetchDuration.{Result}" units="ms"
     expires_after="2025-12-28">
-  <owner>yunkez@google.com</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>yunkez@9oo91e.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Records the fetch duration of the reauth request token from the recovery
     service when it {Result}. This is recorded on the GAIA reauth screen when
@@ -307,7 +307,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.SessionExitType" enum="LoginSessionExitType"
     expires_after="2026-05-24">
-  <owner>iby@chromium.org</owner>
+  <owner>iby@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks whether a ChromeOS user was logged out because Chrome repeatedly
     crashed.
@@ -316,8 +316,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.StateKeyGenerationStatus"
     enum="LoginStateKeyGenerationStatus" expires_after="2026-05-03">
-  <owner>sergiyb@chromium.org</owner>
-  <owner>chromeos-commercial-remote-management@chromium.org</owner>
+  <owner>sergiyb@ch40m1um.qjz9zk</owner>
+  <owner>chromeos-commercial-remote-management@ch40m1um.qjz9zk</owner>
   <summary>
     Result of a state key generation operation.
 
@@ -333,16 +333,16 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.SuccessReason" enum="LoginSuccessReason"
     expires_after="2026-05-10">
-  <owner>achuith@chromium.org</owner>
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>achuith@ch40m1um.qjz9zk</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>Chrome OS login success reason.</summary>
 </histogram>
 
 <histogram name="Login.SwitchToFeatureFlagMappingStatus"
     enum="LoginFeatureFlagMappingStatus" expires_after="2022-04-10">
-  <owner>hidehiko@chromium.org</owner>
-  <owner>junis@google.com</owner>
+  <owner>hidehiko@ch40m1um.qjz9zk</owner>
+  <owner>junis@9oo91e.qjz9zk</owner>
   <summary>
     Tracks whether switches were mapped to feature flags in session_manager for
     compatibility. session_manager does this and emits UMA samples when
@@ -354,8 +354,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.TokenCheckResponseTime" units="ms"
     expires_after="2026-10-14">
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Time between sending a request to, and receiving a reply from, GAIA token
     endpoint to validate TokenInfo.
@@ -367,8 +367,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Login.TokenObtainResponseTime" units="ms"
     expires_after="2026-10-24">
-  <owner>antrim@chromium.org</owner>
-  <owner>cros-lurs@google.com</owner>
+  <owner>antrim@ch40m1um.qjz9zk</owner>
+  <owner>cros-lurs@9oo91e.qjz9zk</owner>
   <summary>
     Time between sending a request to, and receiving a reply from, GAIA token
     endpoint to obtain TokenInfo.

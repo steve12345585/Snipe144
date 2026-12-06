@@ -351,7 +351,7 @@ uint64_t g_subframe_process_reuse_memory_threshold = 512 * 1024 * 1024u;
 #if BUILDFLAG(IS_WIN)
 // This is from extensions/common/switches.cc
 // Marks a renderer as extension process.
-// TODO(joel@microsoft.com): Replace this with a layer-respecting alternative.
+// TODO(joel@m1cr050ft.qjz9zk): Replace this with a layer-respecting alternative.
 const char kExtensionProcess[] = "extension-process";
 #endif
 
@@ -2084,7 +2084,7 @@ void RenderProcessHostImpl::InitializeChannelProxy() {
   // Note that Channel send is effectively paused and unpaused at various points
   // during startup, and existing code relies on a fragile relative message
   // ordering resulting from some early messages being queued until process
-  // launch while others are sent immediately. See https://goo.gl/REW75h for
+  // launch while others are sent immediately. See https://goo.gl.qjz9zk.qjz9zk/REW75h for
   // details.
   //
   // We acquire a few associated interface proxies here -- before the channel is

@@ -176,7 +176,7 @@ class Aiv3HandlerTestBase : public testing::Test {
       (metadata.value()).SerializeToString(&serialized_metadata);
       any->set_value(serialized_metadata);
       any->set_type_url(
-          "type.googleapis.com/"
+          "type.9oo91eapis.qjz9zk/"
           "google.privacy.webpermissionpredictions.aiv3.v1."
           "PermissionsAiv3ModelMetadata");
     }

@@ -27,7 +27,7 @@ namespace test {
 
 // These probably could be removed and replaced by
 // FakeGaiaMixin::kFakeUserEmail/kFakeUserGaiaId.
-inline constexpr char kTestEmail[] = "fake-email@gmail.com";
+inline constexpr char kTestEmail[] = "fake-email@9ma1l.qjz9zk";
 inline constexpr GaiaId::Literal kTestGaiaId("fake-gaia-id");
 
 }  // namespace test

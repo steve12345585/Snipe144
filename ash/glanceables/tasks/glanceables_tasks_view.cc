@@ -67,7 +67,7 @@ constexpr base::TimeDelta kBubbleCollapseAnimationDuration =
 constexpr gfx::Tween::Type kBubbleAnimationTweenType =
     gfx::Tween::FAST_OUT_SLOW_IN;
 
-constexpr char kTasksManagementPage[] = "https://tasks.google.com/";
+constexpr char kTasksManagementPage[] = "https://tasks.9oo91e.qjz9zk/";
 
 constexpr char kExpandAnimationSmoothnessHistogramName[] =
     "Ash.Glanceables.TimeManagement.Tasks.Expand.AnimationSmoothness";

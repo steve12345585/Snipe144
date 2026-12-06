@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of File histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -173,7 +173,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DriveCommon.Lifecycle.FirstLaunchTime" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     How long did it take to launch Google Drive for the first time.
@@ -182,14 +182,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DriveCommon.Lifecycle.Mount" enum="DriveMountStatus"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>Records outcomes of attempts to mount Google Drive.</summary>
 </histogram>
 
 <histogram name="DriveCommon.Lifecycle.MountTime.{DriveCommonTimings}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     How long did it take to mount Google Drive. {DriveCommonTimings}
@@ -198,7 +198,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DriveCommon.Lifecycle.Unmount" enum="DriveMountStatus"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>Records outcomes of attempts to unmount Google Drive.</summary>
 </histogram>
@@ -206,7 +206,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="DriveCommon.LocalSearch.OfflineSearchTime.{DriveCommonTimings}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     How long did it take to perform a lookup of pinned files in local Google
@@ -216,7 +216,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DriveCommon.LocalSearch.SharedSearchTime.{DriveCommonTimings}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     How long did it take to perform a search of shared files in local Google
@@ -226,7 +226,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DriveCommon.LocalSearch.TextSearchTime.{DriveCommonTimings}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     How long did it take to search a title in local Google Drive cache.
@@ -237,7 +237,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="DriveCommon.RemoteSearch.SharedSearchTime.{DriveCommonTimings}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     How long did it take to perform a search of shared files in online Google
@@ -247,7 +247,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="DriveCommon.RemoteSearch.TextSearchTime.{DriveCommonTimings}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     How long did it take to perform a search in online Google Drive.
@@ -257,7 +257,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ChangeDirectory.RootType"
     enum="FileManagerRootType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Counts the number of directory-changed events,
@@ -267,7 +267,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ComputersCount" units="Computers"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: number of Computers a user has available in the
@@ -279,7 +279,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DirectoryListLoad.{RootType}.{NumFiles}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Tracks the user perceived load time for the directory list. Measured from
@@ -302,7 +302,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DirectoryScan" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: time to scan a directory. Measured on every File
@@ -312,7 +312,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DirectoryTree.Expand.{RootType}" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     How long it takes to expand a directory. Measured each time a directory is
@@ -324,7 +324,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DownloadDestination.IsGoogleDrive.Changed"
     enum="BooleanEnabled" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Tracks whether download destination is set to a Google Drive folder when the
@@ -334,7 +334,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DownloadDestination.IsGoogleDrive.Started"
     enum="BooleanEnabled" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Tracks whether download destination is set to a Google Drive folder on
@@ -344,7 +344,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Downloads.DirectoryPercentageOfDiskUsage"
     units="%" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The size of the space consumed by a user's files in the 'MyFiles' folder and
@@ -355,7 +355,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Downloads.DirectorySizeMiB" units="MiB"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The total size of all of the user's files stored in the 'MyFiles' folder and
@@ -365,7 +365,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DownloadsCount" units="units"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: number of files and directories in the Downloads
@@ -376,7 +376,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DriveHostedFilePinSuccess" enum="BooleanSuccess"
     expires_after="2026-07-01">
-  <owner>austinct@chromium.org</owner>
+  <owner>austinct@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>Tracks success rate of pinning hosted files in Drive.</summary>
 </histogram>
@@ -384,7 +384,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.DriveOfflineHostedCount.{OpenIsAvailable}.AvailablePercent"
     units="%" expires_after="2026-07-01">
-  <owner>joelhockey@google.com</owner>
+  <owner>joelhockey@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Percent of total Drive hosted files that are available offline, recorded
@@ -399,7 +399,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.DriveOfflineHostedCount.{OpenIsAvailable}.{DocsOfflineCounts}"
     units="Files" expires_after="2026-07-01">
-  <owner>joelhockey@google.com</owner>
+  <owner>joelhockey@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Count of Drive hosted files that are or are not available offline, recorded
@@ -422,7 +422,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DriveOfflineOpen.{OpenIsAvailable}"
     enum="ViewFileType" expires_after="2026-07-01">
-  <owner>joelhockey@google.com</owner>
+  <owner>joelhockey@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     File types that are or are not available offline when opened, recorded when
@@ -436,21 +436,21 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.DrivePinSuccess" enum="BooleanSuccess"
     expires_after="2026-07-01">
-  <owner>austinct@chromium.org</owner>
+  <owner>austinct@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>Tracks success rate of pinning files in Drive.</summary>
 </histogram>
 
 <histogram name="FileBrowser.ExtractTask.Status"
     enum="FileManagerExtractStatus" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>Tracks success/error rate of extracting archive contents.</summary>
 </histogram>
 
 <histogram name="FileBrowser.FileSystemProviderMounted"
     enum="FileSystemProviderMountType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The type of file system provider that has been mounted. This metric is
@@ -460,7 +460,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.FolderShortcut.Add" units="Shortcuts"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: this is recorded when the user adds a folder
@@ -470,7 +470,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.FolderShortcut.Count" units="Shortcuts"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: number of saved folder shorcuts. This is recorded
@@ -480,7 +480,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.FolderShortcut.Navigate" units="Navigations"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: this is recorded when the user clicks or selects a
@@ -490,7 +490,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.FolderShortcut.Remove" units="Shortcuts"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: this is recorded when the user removes a folder
@@ -500,7 +500,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.FormatFileSystemType"
     enum="FileManagerFormatFileSystemType" expires_after="2026-07-01">
-  <owner>austinct@chromium.org</owner>
+  <owner>austinct@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: this records the filesystem selected when formatting
@@ -510,7 +510,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Glitch" enum="FileManagerGlitch"
     expires_after="2026-07-01">
-  <owner>majewski@chromium.org</owner>
+  <owner>majewski@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: this records errors and rejected promises that
@@ -525,7 +525,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.GoogleDrive.BulkPinning.CHOOBEScreenInitializations"
     units="intializations" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     During CHOOBE (CHoose your own Out-Of-Box Experience) the Drive bulk pinning
@@ -540,7 +540,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.CHOOBEScreenStage"
     enum="GoogleDrive.BulkPinning.Stage" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The stage the bulk pinning feature was at when the CHOOBE (CHoose your own
@@ -552,7 +552,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.Enabled"
     enum="BooleanEnabled" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Tracks whether the Google Drive bulk-pinning feature is enabled on eligible
@@ -563,7 +563,7 @@ chromium-metrics-reviews@google.com.
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.Enabled.Source"
     enum="FileManagerGoogleDriveBulkPinningEnabledSource"
     expires_after="2026-07-01">
-  <owner>joelhockey@google.com</owner>
+  <owner>joelhockey@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records which UI surface was used to enable bulk
@@ -573,7 +573,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.EnableDocsOffline"
     enum="DocsOfflineEnableStatus" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Result returned when trying to enable Docs offline functionality as part of
@@ -583,7 +583,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.Listing.Error"
     enum="GoogleDrive.BulkPinning.Stage" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The final error state that the Google Drive bulk-pinning feature reached
@@ -594,14 +594,14 @@ chromium-metrics-reviews@google.com.
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.MultipleMountFailures"
     enum="GoogleDrive.BulkPinning.MountFailureReason"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>Records the reason DriveFS fails to mount consecutively</summary>
 </histogram>
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.OfflineOpen"
     enum="ViewFileType" expires_after="2026-07-01">
-  <owner>joelhockey@google.com</owner>
+  <owner>joelhockey@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: File types that a user attempts to open for users
@@ -612,7 +612,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.PinnedFiles"
     enum="BooleanPinned" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Counts each file that gets succesfully pinned or not by the Google Drive
@@ -622,7 +622,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.Pinning.Error"
     enum="DriveFileError" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Error returned by DriveFS when the bulk-pinning manager tries to pin a file.
@@ -632,7 +632,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.GoogleDrive.BulkPinning.StateWhenCacheVolumeRemoved"
     enum="BooleanEnabled" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     If the LVM cache volume was identified as having been removed, this metric
@@ -643,7 +643,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.Syncing.Error"
     enum="GoogleDrive.BulkPinning.Stage" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The final error state that the Google Drive bulk-pinning feature reached
@@ -653,7 +653,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.TimeSpentListing"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Time spent listing eligible files in a users Google Drive. The listing of
@@ -668,7 +668,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.BulkPinning.ToDownloadMiB" units="MiB"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Total amount of data that the Google Drive bulk-pinning feature is about to
@@ -681,7 +681,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.DailyDSSAvailabilityPercentage"
     units="%" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Percentage of Docs/Sheets/Slides that are available offline compared to the
@@ -695,7 +695,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.GoogleDrive.DSSAvailabilityPercentage" units="%"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Percentage of Docs/Sheets/Slides that are available offline compared to the
@@ -711,8 +711,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.HoldingSpace.TimeFromFirstWelcomeBannerShowToFirstPin"
     units="ms" expires_after="2026-07-01">
-  <owner>dmblack@google.com</owner>
-  <owner>tbarzic@chromium.org</owner>
+  <owner>dmblack@9oo91e.qjz9zk</owner>
+  <owner>tbarzic@ch40m1um.qjz9zk</owner>
   <summary>
     Chrome OS Files App: Records the time from when the holding space welcome
     banner was first shown to when the user first pinned an item to holding
@@ -723,7 +723,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Load{FileBrowserLoad}" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser is an built-in extension without a background page.
@@ -762,7 +762,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Location.OnEntryExpandedOrCollapsed.NonTopLevel"
     enum="FileManagerRootType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS Files App: The locations (root types) of non-top-level entries
@@ -773,7 +773,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Location.OnEntryExpandedOrCollapsed.TopLevel"
     enum="FileManagerRootType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS Files App: The locations (root types) of top-level entries (root
@@ -784,7 +784,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Location.OnEntrySelected.NonTopLevel"
     enum="FileManagerRootType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS Files App: The locations (root types) of non-top-level entries
@@ -795,7 +795,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Location.OnEntrySelected.TopLevel"
     enum="FileManagerRootType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS Files App: The locations (root types) of top-level entries (root
@@ -806,7 +806,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.MenuItemSelected" enum="FileManagerMenuCommands"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS Files App: The commands selected in the menu by the files app.
@@ -815,7 +815,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Notification.Show"
     enum="FileManagerNotificationType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Notification types what were shown to the user.
@@ -824,7 +824,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Notification.UserAction"
     enum="FileManagerNotificationUserAction" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The action a user takes when shown a notification.
@@ -833,7 +833,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Errors.Drive"
     enum="OfficeDriveOpenErrors" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Errors that can occur when opening an Office file on
@@ -843,7 +843,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Errors.OneDrive"
     enum="OfficeOneDriveOpenErrors" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Errors that can occur when opening an Office file on
@@ -853,7 +853,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Errors.{CloudProvider}.MetricState"
     enum="MetricState" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The state of the FileBrowser.OfficeFiles.Errors.{CloudProvider} metric.
@@ -864,7 +864,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.FileHandler.{RootType}.{ConnectionStatus}"
     enum="OfficeFileHandler" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Counts the number of times each file handler is used
@@ -883,7 +883,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.FileOpen.Time.{Transfer}.{Size}.To.{CloudProvider}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File app: Latency to open a Office file in the {CloudProvider}.
@@ -915,7 +915,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.AuthAttempt"
     enum="OfficeOneDriveAuthAttemptType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: OneDrive OAuth flow attempts. Recorded at the start
@@ -925,8 +925,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.AuthResult.Automated"
     enum="OfficeOneDriveAuthResultAutomated" expires_after="2026-07-01">
-  <owner>lmasopust@google.com</owner>
-  <owner>cros-commercial-clippy-eng@google.com</owner>
+  <owner>lmasopust@9oo91e.qjz9zk</owner>
+  <owner>cros-commercial-clippy-eng@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS File Browser: OneDrive automated OAuth flow result. Recorded
     during the fully automated OneDrive setup flow (initiated by an enterprise
@@ -936,7 +936,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.AuthResult.Interactive"
     enum="OfficeOneDriveAuthResultInteractive" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: OneDrive interactive OAuth flow result. Recorded at
@@ -946,7 +946,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.AuthResult.NonInteractive"
     enum="OfficeOneDriveAuthResultNonInteractive" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: OneDrive non-interactive OAuth flow result. Recorded
@@ -956,8 +956,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.AutomatedMountResult"
     enum="OfficeOneDriveAutomatedMountResult" expires_after="2026-07-01">
-  <owner>lmasopust@google.com</owner>
-  <owner>cros-commercial-clippy-eng@google.com</owner>
+  <owner>lmasopust@9oo91e.qjz9zk</owner>
+  <owner>cros-commercial-clippy-eng@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS File Browser: OneDrive automated mount result. Recorded during the
     fully automated OneDrive setup flow (initiated by an enterprise policy) at
@@ -967,7 +967,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.DriveType"
     enum="OfficeOneDriveType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: type of the user's Drive, according to the Graph
@@ -977,7 +977,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.FileSize.{Direction}" units="KiB"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: size of files transfered to/from ODFS.
@@ -991,7 +991,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.ODFS.FileSystemProvider.Completion.{API-FSP}"
     enum="FileSystemProviderOperationCompletion" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Breakdown of how many times ODFS
@@ -1004,7 +1004,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.ODFS.FileSystemProvider.Error.{API-FSP}"
     enum="PlatformFileError" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Result returned by ODFS fileSystemProviderHandler
@@ -1016,7 +1016,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.ODFS.FileSystemProvider.ExtendedError.{ExtendedFSPOperation}"
     enum="FileSystemProviderExtendedODFSError" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: FSP requests error results, recorded from ODFS.
@@ -1027,7 +1027,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.ODFS.FileSystemProvider.Time.{API-FSP}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: ODFS fileSystemProviderHandler handler execution
@@ -1038,7 +1038,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.GraphAPI.DeltaSize.{Case}"
     units="count" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: number of entries returned in one Graph API delta
@@ -1054,7 +1054,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.ODFS.GraphAPI.LastResponseCode.{GetDeltaCallType}"
     enum="OfficeGraphAPIResult" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records the status code of the last request in a
@@ -1067,7 +1067,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.ODFS.GraphAPI.ResponseCode.{GraphAPIMethod}"
     enum="OfficeGraphAPIResult" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: HTTP response code of select Microsoft GraphAPI
@@ -1080,7 +1080,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.ODFS.GraphAPI.ResponseCodeSparse.{GraphAPIMethod}"
     enum="OfficeGraphAPIResult" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: HTTP response code of select Microsoft GraphAPI
@@ -1091,7 +1091,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.GraphAPI.Time.{GraphAPIMethod}"
     units="ms" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: latency of select Microsoft GraphAPI calls.
@@ -1101,7 +1101,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.MimeType.{Direction}"
     enum="DownloadMimeTypeResult" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: type of files transferred to/from ODFS.
@@ -1114,7 +1114,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.MountStatePostRestore"
     enum="MountStatePostRestore" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: ODFS mount state in Chrome and local storage after
@@ -1124,7 +1124,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.MountStatePreRestore"
     enum="MountStatePreRestore" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: ODFS mount state in Chrome and local storage before
@@ -1134,8 +1134,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.ThirdPartyAuthResult"
     enum="OfficeOneDriveThirdPartyAuthResult" expires_after="2026-07-01">
-  <owner>lmasopust@google.com</owner>
-  <owner>cros-commercial-clippy-eng@google.com</owner>
+  <owner>lmasopust@9oo91e.qjz9zk</owner>
+  <owner>cros-commercial-clippy-eng@9oo91e.qjz9zk</owner>
   <summary>
     Chrome OS File Browser: OneDrive automated third party authentication flow
     result. Recorded during the fully automated OneDrive setup flow using a
@@ -1146,7 +1146,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.Throughput.{Direction}"
     units="KiB/s" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: ODFS file transfer speed to/from Microsoft OneDrive.
@@ -1159,7 +1159,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.Version" units="version"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: version of the ODFS extension on service worker
@@ -1170,7 +1170,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.ODFS.WebUrlFormat" enum="WebUrlFormat"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: the format of webUrl in a OneDrive item returned by
@@ -1180,7 +1180,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Open.CloudProvider"
     enum="CloudProvider" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records the initial cloud provider selected to open
@@ -1192,7 +1192,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Open.FileType.{CloudProvider}"
     enum="OfficeOpenExtensions" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records the extension of office files that are being
@@ -1204,7 +1204,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.Open.IOTaskError.{CloudProvider}.{Transfer}"
     enum="PlatformFileError" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records the error during upload in the &quot;upload
@@ -1224,7 +1224,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.Open.IOTaskError.{CloudProvider}.{Transfer}.MetricState"
     enum="MetricState" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The state of the
@@ -1241,7 +1241,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Open.NumberOfFiles.{CloudProvider}"
     units="count" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records the initial number of files selected when
@@ -1252,7 +1252,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Open.SourceVolume.{CloudProvider}"
     enum="OfficeFilesSourceVolume" expires_after="2026-07-01">
-  <owner>austinct@chromium.org</owner>
+  <owner>austinct@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records the source volume an office file is opened
@@ -1274,7 +1274,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.Open.SourceVolume.{CloudProvider}.MetricState"
     enum="MetricState" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The state of the FileBrowser.OfficeFiles.Open.SourceVolume.{CloudProvider}
@@ -1285,7 +1285,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Open.TransferRequired.{CloudProvider}"
     enum="OfficeFilesTransferRequired" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records whether an office file must be transferred
@@ -1297,7 +1297,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.Open.TransferRequired.{CloudProvider}.MetricState"
     enum="MetricState" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The state of the
@@ -1308,7 +1308,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Open.UploadResult.{CloudProvider}"
     enum="OfficeFilesUploadResult" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records the upload result of the &quot;upload and
@@ -1320,7 +1320,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.Open.UploadResult.{CloudProvider}.MetricState"
     enum="MetricState" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The state of the FileBrowser.OfficeFiles.Open.UploadResult.{CloudProvider}
@@ -1331,7 +1331,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Setup.CancelPage"
     enum="OfficeSetupPage" expires_after="2026-07-01">
-  <owner>austinct@chromium.org</owner>
+  <owner>austinct@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records the page at which the user cancels Office
@@ -1342,7 +1342,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Setup.FileHandlerSelection"
     enum="OfficeSetupFileHandler" expires_after="2026-07-01">
-  <owner>austinct@chromium.org</owner>
+  <owner>austinct@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The file handler the user selects to open an Office
@@ -1353,7 +1353,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.Setup.FirstTimeMicrosoft365Availability"
     enum="Microsoft365Availability" expires_after="2026-07-01">
-  <owner>austinct@chromium.org</owner>
+  <owner>austinct@ch40m1um.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The state of MS365 PWA and ODFS on first setup
@@ -1363,7 +1363,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Setup.ODFSAvailability"
     enum="BooleanAvailable" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Availability of the ODFS extension when mount is
@@ -1373,7 +1373,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Setup.OfficeWebAppInstallation"
     enum="WebAppInstallResultCode" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records installation result code for the
@@ -1384,7 +1384,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.Setup.OfficeWebAppOfflineInstallation"
     enum="WebAppInstallResultCode" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: Records installation result code for the offline
@@ -1395,7 +1395,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.TaskResult.{CloudProvider}"
     enum="OfficeTaskResult" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The result of the task that opens an Office file
@@ -1414,7 +1414,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="FileBrowser.OfficeFiles.TaskResult.{CloudProvider}.MetricState"
     enum="MetricState" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     The state of the FileBrowser.OfficeFiles.TaskResult.{CloudProvider} metric.
@@ -1424,7 +1424,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OfficeFiles.UseOutsideDrive"
     enum="OfficeFilesUseOutsideDriveHook" expires_after="2026-07-01">
-  <owner>cassycc@google.com</owner>
+  <owner>cassycc@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: When a user uses a MS Office file outside of Drive,
@@ -1435,7 +1435,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.OpenFiles.RootType" enum="FileManagerRootType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The locations (root types) of files which are opened
@@ -1445,7 +1445,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.QuickView.DialogType" enum="FileDialogType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     File dialog type (e.g. Full page, Save as file) when quick view is launched.
@@ -1454,35 +1454,35 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.QuickView.FileType" enum="ViewFileType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>File types that were tried to be opened with quick view.</summary>
 </histogram>
 
 <histogram name="FileBrowser.QuickView.FileTypeOnLaunch" enum="ViewFileType"
     expires_after="2026-07-03">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>File types that were selected when quick view is launched.</summary>
 </histogram>
 
 <histogram name="FileBrowser.QuickView.VolumeType" enum="FileManagerVolumeType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>The volume type where quick view is opened.</summary>
 </histogram>
 
 <histogram name="FileBrowser.QuickView.WayToOpen"
     enum="FileManagerQuickViewWayToOpen" expires_after="2026-07-03">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>How quick view was opened.</summary>
 </histogram>
 
 <histogram name="FileBrowser.Recent.FilterByType"
     enum="FileManagerRecentFilterType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     This is recorded when different filter buttons in Recent view are clicked.
@@ -1491,7 +1491,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Recent.LoadArcMedia" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Time to load a recently modified file list from Media Views. It is triggered
@@ -1501,7 +1501,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Recent.LoadCrostini" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Time to load a recently modified file list from Crostini. It is triggered
@@ -1511,7 +1511,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Recent.LoadDownloads" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Time to load a recently modified file list from Downloads. It is triggered
@@ -1521,7 +1521,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Recent.LoadDrive" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Time to load a recently modified file list from Drive. It is triggered when
@@ -1531,7 +1531,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Recent.LoadFileSystemProvider" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Time to load a recently modified file list from a FileSystemProvider file
@@ -1542,7 +1542,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Recent.LoadTotal" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Time to load a recently modified file list from all sources. It is triggered
@@ -1552,7 +1552,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Search.ResultCount" units="count"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     ChromeOS File Browser: The number of results returned by a search query.
@@ -1561,7 +1561,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Search.RootType" enum="SearchRootType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     ChromeOS File Browser: the root type in which search opened. Search can be
@@ -1571,7 +1571,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Search.{Source}.Latency" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     ChromeOS File Browser: The time it took to complete user search request.
@@ -1587,7 +1587,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.SWA.Create" enum="FileDialogType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The mode in which the Files app SWA was opened.
@@ -1596,7 +1596,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.TeamDrivesCount" units="Team Drives"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: number of Team Drives a user has available in the
@@ -1608,7 +1608,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ToggleFileListType" enum="FileManagerListType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS Files App: Recorded when the Grid View/List View toggle menu icon
@@ -1618,7 +1618,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Trash.DirectorySetupFailed"
     enum="FileManagerTrashDirectorySetupFailedStep" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Recorded when failing to create the trash folder (e.g. .Trash) and it's
@@ -1628,7 +1628,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Trash.FailedTrashing" enum="FailedTrashingType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Recorded when an item is attempted to be sent to the trash but fails.
@@ -1637,7 +1637,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.Trash.RestoreFailedNoParent"
     enum="RestoreFailedNoParentType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Recorded when an item is attempted to be restored but the parent folder it
@@ -1647,7 +1647,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.TrashAutoCleanup.Errors"
     enum="TrashAutoCleanupError" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Records individual errors encountered during a Trash auto cleanup iteration.
@@ -1656,7 +1656,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.TrashAutoCleanup.FileCount" units="Files"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Records the number of files involved in an iteration of the Trash auto
@@ -1666,7 +1666,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.TrashAutoCleanup.Time" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Records the time taken by a successful, non-empty iteration of the Trash
@@ -1676,7 +1676,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.TrashFiles.{RootType}" units="units"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Recorded when the Trash directory is loaded and all files for the {RootType}
@@ -1691,7 +1691,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.UpdateAvailableApps.{NumApps}" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Tracks the user perceived load time for the available apps (aka file tasks)
@@ -1709,7 +1709,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingFileType" enum="ViewFileType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     File types that were tried to be viewed through browser. This is recorded
@@ -1719,7 +1719,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingFileType.Offline" enum="ViewFileType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     File types that were tried to be viewed through browser while the user is
@@ -1730,7 +1730,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingFileType.Online" enum="ViewFileType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     File types that were tried to be viewed through browser while the user is
@@ -1741,7 +1741,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingNavigationSurface.{FilesAppMode}"
     enum="FileManagerNavigationSurface" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS Files app: The navigation surface used by the user to reach the
@@ -1752,7 +1752,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingRootType" enum="FileManagerRootType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The locations (root types) of files which are opened
@@ -1762,7 +1762,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingRootType.Offline"
     enum="FileManagerRootType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The locations (root types) of files which are opened
@@ -1773,7 +1773,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingRootType.Online" enum="FileManagerRootType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The locations (root types) of files which are opened
@@ -1784,7 +1784,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingTaskType" enum="FileManagerTaskType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The type of the handler to be used to open files.
@@ -1794,7 +1794,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingTaskType.Offline"
     enum="FileManagerTaskType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The type of the handler to be used to open files
@@ -1805,7 +1805,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingTaskType.Online" enum="FileManagerTaskType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: The type of the handler to be used to open files
@@ -1816,7 +1816,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ViewingVolumeType.{FilesAppMode}"
     enum="FileManagerVolumeType" expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS Files app: The volume type where the file lives at the time that
@@ -1829,7 +1829,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.VolumeType" enum="FileManagerVolumeType"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Chrome OS File Browser: counts the number of times volumes are mounted for
@@ -1839,7 +1839,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ZipMountTime.{RootType}" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Tracks the time to mount a ZIP archive. Times are only recorded on success.
@@ -1855,7 +1855,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="FileBrowser.ZipTask.Time" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     Time for the execution of a zipping task. Times are only reported on
@@ -1867,8 +1867,8 @@ chromium-metrics-reviews@google.com.
     enum="FileSystemDatabaseInitResult" expires_after="never">
 <!-- expires-never: core storage metric; consumed in separate dashboard (go/chrome-storage-dashboard) -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwnall@chromium.org</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwnall@ch40m1um.qjz9zk</owner>
   <summary>The result of FileSystemDirectoryDatabase initialization.</summary>
 </histogram>
 
@@ -1876,14 +1876,14 @@ chromium-metrics-reviews@google.com.
     enum="FileSystemDatabaseInitResult" expires_after="never">
 <!-- expires-never: core storage metric; consumed in separate dashboard (go/chrome-storage-dashboard) -->
 
-  <owner>dmurph@chromium.org</owner>
-  <owner>pwnall@chromium.org</owner>
+  <owner>dmurph@ch40m1um.qjz9zk</owner>
+  <owner>pwnall@ch40m1um.qjz9zk</owner>
   <summary>The result of FileSystemOriginDatabase initialization.</summary>
 </histogram>
 
 <histogram name="Unzipper.DetectEncoding.Result" enum="ContentEncoding"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     ZIP file path encoding, as detected by the Unzipper service.
@@ -1892,14 +1892,14 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Unzipper.DetectEncoding.Time" units="ms"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>Time to detect ZIP file path encoding.</summary>
 </histogram>
 
 <histogram name="ZipFileCreator.Result" enum="ZipFileCreator.Result"
     expires_after="2026-07-01">
-  <owner>simmonsjosh@google.com</owner>
+  <owner>simmonsjosh@9oo91e.qjz9zk</owner>
   <owner>src/ui/file_manager/OWNERS</owner>
   <summary>
     ZipFileCreator service: Result of a ZIP file creation (success, error or

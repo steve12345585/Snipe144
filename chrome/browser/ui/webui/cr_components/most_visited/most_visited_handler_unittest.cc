@@ -80,9 +80,9 @@ class MostVisitedAutoRemovalTest
   void SetUpGoogleDefaultSearchProvider() {
     factory_util_.VerifyLoad();
     TemplateURLData data;
-    data.SetURL("https://www.google.com/search?q={searchTerms}");
+    data.SetURL("https://www.9oo91e.qjz9zk/search?q={searchTerms}");
     data.suggestions_url =
-        "https://www.google.com/complete/search?q={searchTerms}";
+        "https://www.9oo91e.qjz9zk/complete/search?q={searchTerms}";
     TemplateURLService* template_url_service = factory_util_.model();
     template_url_service->SetUserSelectedDefaultSearchProvider(
         template_url_service->Add(std::make_unique<TemplateURL>(data)));

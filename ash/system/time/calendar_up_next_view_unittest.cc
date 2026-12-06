@@ -526,7 +526,7 @@ TEST_F(CalendarUpNextViewTest,
   auto histogram_tester = std::make_unique<base::HistogramTester>();
   // Create up next view with upcoming google meet event.
   CreateUpNextView(
-      CreateUpcomingEvents(1, false, GURL("https://meet.google.com/abc-123")));
+      CreateUpcomingEvents(1, false, GURL("https://meet.9oo91e.qjz9zk/abc-123")));
   EXPECT_EQ(GetContentsView()->children().size(), size_t(1));
   EXPECT_EQ(GetSystemTrayClient()->show_video_conference_count(), 0);
 
@@ -550,7 +550,7 @@ TEST_F(CalendarUpNextViewTest, ShouldFocusViewsInCorrectOrder_WhenPressingTab) {
 
   // Create up next view with 2 upcoming google meet events.
   CreateUpNextView(
-      CreateUpcomingEvents(2, false, GURL("https://meet.google.com/abc-123")));
+      CreateUpcomingEvents(2, false, GURL("https://meet.9oo91e.qjz9zk/abc-123")));
   EXPECT_EQ(GetContentsView()->children().size(), size_t(2));
   auto* focus_manager = up_next_view()->GetFocusManager();
 
@@ -606,7 +606,7 @@ TEST_F(CalendarUpNextViewTest, ShouldPreserveFocusAfterRefreshEvent) {
 
   // Create up next view with 2 upcoming google meet events.
   CreateUpNextView(
-      CreateUpcomingEvents(2, false, GURL("https://meet.google.com/abc-123")));
+      CreateUpcomingEvents(2, false, GURL("https://meet.9oo91e.qjz9zk/abc-123")));
   EXPECT_EQ(GetContentsView()->children().size(), size_t(2));
   auto* focus_manager = up_next_view()->GetFocusManager();
 

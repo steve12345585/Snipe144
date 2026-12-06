@@ -43,7 +43,7 @@ using testing::Field;
 constexpr std::string_view kErrorResponseHeader =
     "HTTP/1.1 500 Internal Server Error\nContent-Type: application/json\n\n";
 constexpr std::string_view kParentFolderUrl =
-    "https://www.googleapis.com/drive/v3beta/"
+    "https://www.9oo91eapis.qjz9zk/drive/v3beta/"
     "files?create_as_client_folder=true";
 constexpr std::string_view kSuccessFulResponseHeader =
     "HTTP/1.1 200 OK\nContent-Type: text/html\n\n";

@@ -49,40 +49,40 @@ INSTANTIATE_TEST_SUITE_P(All,
                                          kDynamicUserScript));
 
 TEST_P(UserScriptMatchesTest, Glob_HostString) {
-  script()->add_glob("*mail.google.com*");
+  script()->add_glob("*mail.9oo91e.qjz9zk*");
   script()->add_glob("*mail.yahoo.com*");
   script()->add_glob("*mail.msn.com*");
 
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.google.com")));
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.google.com/foo")));
-  EXPECT_TRUE(script()->MatchesURL(GURL("https://mail.google.com/foo")));
-  EXPECT_TRUE(script()->MatchesURL(GURL("ftp://mail.google.com/foo")));
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://woo.mail.google.com/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("https://mail.9oo91e.qjz9zk/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("ftp://mail.9oo91e.qjz9zk/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://woo.mail.9oo91e.qjz9zk/foo")));
   EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.yahoo.com/bar")));
   EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.msn.com/baz")));
   EXPECT_FALSE(script()->MatchesURL(GURL("http://www.hotmail.com")));
 
   script()->add_exclude_glob("*foo*");
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.google.com")));
-  EXPECT_FALSE(script()->MatchesURL(GURL("http://mail.google.com/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk")));
+  EXPECT_FALSE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk/foo")));
 }
 
 TEST_P(UserScriptMatchesTest, Glob_TrailingSlash) {
-  script()->add_glob("*mail.google.com/");
+  script()->add_glob("*mail.9oo91e.qjz9zk/");
 
   // GURL normalizes the URL to have a trailing "/"
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.google.com")));
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.google.com/")));
-  EXPECT_FALSE(script()->MatchesURL(GURL("http://mail.google.com/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk/")));
+  EXPECT_FALSE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk/foo")));
 }
 
 TEST_P(UserScriptMatchesTest, Glob_TrailingSlashStar) {
-  script()->add_glob("http://mail.google.com/*");
+  script()->add_glob("http://mail.9oo91e.qjz9zk/*");
 
   // GURL normalizes the URL to have a trailing "/"
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.google.com")));
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.google.com/foo")));
-  EXPECT_FALSE(script()->MatchesURL(GURL("https://mail.google.com/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://mail.9oo91e.qjz9zk/foo")));
+  EXPECT_FALSE(script()->MatchesURL(GURL("https://mail.9oo91e.qjz9zk/foo")));
 }
 
 TEST_P(UserScriptMatchesTest, Glob_Star) {
@@ -189,36 +189,36 @@ TEST_P(UserScriptMatchesTest, UrlPatternAndExcludeGlobs) {
 TEST_P(UserScriptMatchesTest, UrlPatternGlobInteraction) {
   URLPattern pattern(kAllSchemes);
   ASSERT_EQ(URLPattern::ParseResult::kSuccess,
-            pattern.Parse("http://www.google.com/*"));
+            pattern.Parse("http://www.9oo91e.qjz9zk/*"));
   script()->add_url_pattern(pattern);
   script()->add_glob("*bar*");
 
   if (script()->GetSource() == UserScript::Source::kDynamicUserScript) {
     // Match, because it matches the url pattern. User scripts only need to
     // match url patterns OR include globs.
-    EXPECT_TRUE(script()->MatchesURL(GURL("http://www.google.com/foo")));
+    EXPECT_TRUE(script()->MatchesURL(GURL("http://www.9oo91e.qjz9zk/foo")));
 
   } else {
     // No match, because it doesn't match the glob. Other scripts need to match
     // url patterns AND include globs.
-    EXPECT_FALSE(script()->MatchesURL(GURL("http://www.google.com/foo")));
+    EXPECT_FALSE(script()->MatchesURL(GURL("http://www.9oo91e.qjz9zk/foo")));
   }
 
   script()->add_exclude_glob("*baz*");
 
   // No match, because it matches the exclude glob.
-  EXPECT_FALSE(script()->MatchesURL(GURL("http://www.google.com/baz")));
+  EXPECT_FALSE(script()->MatchesURL(GURL("http://www.9oo91e.qjz9zk/baz")));
 
   // Match, because it matches the glob, doesn't match the exclude glob.
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://www.google.com/bar")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://www.9oo91e.qjz9zk/bar")));
 
   // Try with just a single exclude glob.
   script()->clear_globs();
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://www.google.com/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://www.9oo91e.qjz9zk/foo")));
 
   // Try with no globs or exclude globs.
   script()->clear_exclude_globs();
-  EXPECT_TRUE(script()->MatchesURL(GURL("http://www.google.com/foo")));
+  EXPECT_TRUE(script()->MatchesURL(GURL("http://www.9oo91e.qjz9zk/foo")));
 }
 
 TEST(ExtensionUserScriptTest, Pickle) {

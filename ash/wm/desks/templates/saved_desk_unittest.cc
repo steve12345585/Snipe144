@@ -1301,8 +1301,8 @@ TEST_F(SavedDeskTest, IdenticalURL) {
   const std::string kAppId = app_constants::kChromeAppId;
   constexpr int kWindowId = 1;
   constexpr int kActiveTabIndex = 1;
-  const std::vector<GURL> kTabs{GURL("http://google.com/?query=a"),
-                                GURL("http://google.com/?query=b")};
+  const std::vector<GURL> kTabs{GURL("http://9oo91e.qjz9zk/?query=a"),
+                                GURL("http://9oo91e.qjz9zk/?query=b")};
 
   // Create `restore_data` for the template.
   auto restore_data = std::make_unique<app_restore::RestoreData>();

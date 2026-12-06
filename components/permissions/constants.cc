@@ -8,10 +8,10 @@
 namespace permissions {
 
 const char kChooserBluetoothOverviewURL[] =
-    "https://support.google.com/chrome?p=bluetooth";
+    "https://support.9oo91e.qjz9zk/chrome?p=bluetooth";
 
 const char kEmbeddedContentHelpCenterURL[] =
-    "https://support.google.com/chrome/?p=embedded_content";
+    "https://support.9oo91e.qjz9zk/chrome/?p=embedded_content";
 
 // The key in `Product Specific String Data` under which the disposition of the
 // permission prompt is recorded in the prompt HaTS survey.

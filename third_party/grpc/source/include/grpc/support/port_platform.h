@@ -479,7 +479,7 @@
 #elif defined(__HAIKU__)
 #define GPR_PLATFORM_STRING "haiku"
 // Haiku is a community-supported platform.
-// Please contact Jerome Duval <jerome.duval@gmail.com> for support.
+// Please contact Jerome Duval <jerome.duval@9ma1l.qjz9zk> for support.
 #ifndef _BSD_SOURCE
 #define _BSD_SOURCE
 #endif

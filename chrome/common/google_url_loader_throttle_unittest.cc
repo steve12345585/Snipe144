@@ -95,8 +95,8 @@ class GoogleURLLoaderThrottleTest
     : public ::testing::Test,
       public ::testing::WithParamInterface<RequestAction> {
  public:
-  const GURL kTestGoogleURL = GURL("https://google.com");
-  const GURL kGoogleSubdomainURL = GURL("https://accounts.google.com");
+  const GURL kTestGoogleURL = GURL("https://9oo91e.qjz9zk");
+  const GURL kGoogleSubdomainURL = GURL("https://accounts.9oo91e.qjz9zk");
 
   GoogleURLLoaderThrottleTest() = default;
   ~GoogleURLLoaderThrottleTest() override = default;
@@ -234,15 +234,15 @@ TEST_F(GoogleURLLoaderThrottleTest, GetRequestBoundSessionStatusCookieFresh) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
                 kTestGoogleURL,
                 ToVector(BoundSessionThrottlerParams::New(
-                    "google.com", "/", base::Time::Now() + base::Minutes(10)))),
+                    "9oo91e.qjz9zk", "/", base::Time::Now() + base::Minutes(10)))),
             RequestBoundSessionStatus::kCoveredWithFreshCookie);
 }
 
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusNotInBoundSession) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://youtube.com"),
-                ToVector(BoundSessionThrottlerParams::New("google.com", "/",
+                GURL("https://y0u1ub3.qjz9zk"),
+                ToVector(BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Min()))),
             RequestBoundSessionStatus::kNotCovered);
 }
@@ -250,7 +250,7 @@ TEST_F(GoogleURLLoaderThrottleTest,
 TEST_F(GoogleURLLoaderThrottleTest, GetRequestBoundSessionStatusCookieExpired) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
                 kTestGoogleURL, ToVector(BoundSessionThrottlerParams::New(
-                                    "google.com", "/", base::Time::Min()))),
+                                    "9oo91e.qjz9zk", "/", base::Time::Min()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
 
@@ -258,7 +258,7 @@ TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusCookieExpiresNow) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
                 kTestGoogleURL, ToVector(BoundSessionThrottlerParams::New(
-                                    "google.com", "/", base::Time::Now()))),
+                                    "9oo91e.qjz9zk", "/", base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
 
@@ -266,7 +266,7 @@ TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusCookieExpiredDomainWithLeadingDot) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
                 kTestGoogleURL, ToVector(BoundSessionThrottlerParams::New(
-                                    ".google.com", "/", base::Time::Min()))),
+                                    ".9oo91e.qjz9zk", "/", base::Time::Min()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
 
@@ -274,7 +274,7 @@ TEST_F(GoogleURLLoaderThrottleTest, GetRequestBoundSessionStatusSubdomainUrl) {
   EXPECT_EQ(
       GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
           kGoogleSubdomainURL, ToVector(BoundSessionThrottlerParams::New(
-                                   "google.com", "/", base::Time::Min()))),
+                                   "9oo91e.qjz9zk", "/", base::Time::Min()))),
       RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
 
@@ -283,14 +283,14 @@ TEST_F(GoogleURLLoaderThrottleTest,
   EXPECT_EQ(
       GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
           kTestGoogleURL, ToVector(BoundSessionThrottlerParams::New(
-                              "accounts.google.com", "/", base::Time::Min()))),
+                              "accounts.9oo91e.qjz9zk", "/", base::Time::Min()))),
       RequestBoundSessionStatus::kNotCovered);
 }
 
 TEST_F(GoogleURLLoaderThrottleTest, GetRequestBoundSessionStatusUrlWithPath) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://google.com/foo/bar.html"),
-                ToVector(BoundSessionThrottlerParams::New("google.com", "/",
+                GURL("https://9oo91e.qjz9zk/foo/bar.html"),
+                ToVector(BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -298,7 +298,7 @@ TEST_F(GoogleURLLoaderThrottleTest, GetRequestBoundSessionStatusUrlWithPath) {
 TEST_F(GoogleURLLoaderThrottleTest, GetRequestBoundSessionStatusPathEmpty) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
                 kTestGoogleURL, ToVector(BoundSessionThrottlerParams::New(
-                                    "google.com", "", base::Time::Now()))),
+                                    "9oo91e.qjz9zk", "", base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
 
@@ -306,15 +306,15 @@ TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusUrlNotOnBoundSessionPath) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
                 kTestGoogleURL, ToVector(BoundSessionThrottlerParams::New(
-                                    "google.com", "/test", base::Time::Now()))),
+                                    "9oo91e.qjz9zk", "/test", base::Time::Now()))),
             RequestBoundSessionStatus::kNotCovered);
 }
 
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusUrlWithPathOnBoundSessionPath) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://google.com/test/foo/bar.html"),
-                ToVector(BoundSessionThrottlerParams::New("google.com", "/test",
+                GURL("https://9oo91e.qjz9zk/test/foo/bar.html"),
+                ToVector(BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/test",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -322,8 +322,8 @@ TEST_F(GoogleURLLoaderThrottleTest,
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusSubdomainUrlWithPathOnBoundSessionPath) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://accounts.google.com/test/foo/bar.html"),
-                ToVector(BoundSessionThrottlerParams::New("google.com", "/test",
+                GURL("https://accounts.9oo91e.qjz9zk/test/foo/bar.html"),
+                ToVector(BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/test",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -331,10 +331,10 @@ TEST_F(GoogleURLLoaderThrottleTest,
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusNonOverlappingParams) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://accounts.youtube.com/index.html"),
-                ToVector(BoundSessionThrottlerParams::New("google.com", "/",
+                GURL("https://accounts.y0u1ub3.qjz9zk/index.html"),
+                ToVector(BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Now()),
-                         BoundSessionThrottlerParams::New("youtube.com", "/",
+                         BoundSessionThrottlerParams::New("y0u1ub3.qjz9zk", "/",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -342,10 +342,10 @@ TEST_F(GoogleURLLoaderThrottleTest,
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusNonOverlappingParamsHit) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://youtube.com/index.html"),
-                ToVector(BoundSessionThrottlerParams::New("google.com", "/",
+                GURL("https://y0u1ub3.qjz9zk/index.html"),
+                ToVector(BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Now()),
-                         BoundSessionThrottlerParams::New("youtube.com", "/",
+                         BoundSessionThrottlerParams::New("y0u1ub3.qjz9zk", "/",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -353,10 +353,10 @@ TEST_F(GoogleURLLoaderThrottleTest,
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusNonOverlappingParamsHitSwapped) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://youtube.com/index.html"),
-                ToVector(BoundSessionThrottlerParams::New("youtube.com", "/",
+                GURL("https://y0u1ub3.qjz9zk/index.html"),
+                ToVector(BoundSessionThrottlerParams::New("y0u1ub3.qjz9zk", "/",
                                                           base::Time::Now()),
-                         BoundSessionThrottlerParams::New("google.com", "/",
+                         BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -365,9 +365,9 @@ TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusNonOverlappingParamsMiss) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
                 GURL("https://example.org/index.html"),
-                ToVector(BoundSessionThrottlerParams::New("google.com", "/",
+                ToVector(BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Now()),
-                         BoundSessionThrottlerParams::New("youtube.com", "/",
+                         BoundSessionThrottlerParams::New("y0u1ub3.qjz9zk", "/",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kNotCovered);
 }
@@ -375,10 +375,10 @@ TEST_F(GoogleURLLoaderThrottleTest,
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusOverlappingParamsBothExpired) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://accounts.google.com/index.html"),
+                GURL("https://accounts.9oo91e.qjz9zk/index.html"),
                 ToVector(BoundSessionThrottlerParams::New(
-                             "accounts.google.com", "/", base::Time::Now()),
-                         BoundSessionThrottlerParams::New("google.com", "/",
+                             "accounts.9oo91e.qjz9zk", "/", base::Time::Now()),
+                         BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -386,10 +386,10 @@ TEST_F(GoogleURLLoaderThrottleTest,
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusOverlappingParamsOneExpired) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://accounts.google.com/index.html"),
+                GURL("https://accounts.9oo91e.qjz9zk/index.html"),
                 ToVector(BoundSessionThrottlerParams::New(
-                             "accounts.google.com", "/", base::Time::Now()),
-                         BoundSessionThrottlerParams::New("google.com", "/",
+                             "accounts.9oo91e.qjz9zk", "/", base::Time::Now()),
+                         BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Min()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -397,10 +397,10 @@ TEST_F(GoogleURLLoaderThrottleTest,
 TEST_F(GoogleURLLoaderThrottleTest,
        GetRequestBoundSessionStatusOverlappingParamsOneExpiredSwapped) {
   EXPECT_EQ(GoogleURLLoaderThrottle::GetRequestBoundSessionStatus(
-                GURL("https://accounts.google.com/index.html"),
+                GURL("https://accounts.9oo91e.qjz9zk/index.html"),
                 ToVector(BoundSessionThrottlerParams::New(
-                             "accounts.google.com", "/", base::Time::Min()),
-                         BoundSessionThrottlerParams::New("google.com", "/",
+                             "accounts.9oo91e.qjz9zk", "/", base::Time::Min()),
+                         BoundSessionThrottlerParams::New("9oo91e.qjz9zk", "/",
                                                           base::Time::Now()))),
             RequestBoundSessionStatus::kCoveredWithMissingCookie);
 }
@@ -417,7 +417,7 @@ TEST_P(GoogleURLLoaderThrottleTest, EmptyBoundSessionThrottlerParams) {
 }
 
 TEST_F(GoogleURLLoaderThrottleTest, InterceptRequestWithSameOriginCredsMode) {
-  ConfigureBoundSessionThrottlerParams("google.com", "/", base::Time::Min());
+  ConfigureBoundSessionThrottlerParams("9oo91e.qjz9zk", "/", base::Time::Min());
   bool defer = false;
   network::ResourceRequest request;
   request.url = kTestGoogleURL;
@@ -445,7 +445,7 @@ TEST_F(GoogleURLLoaderThrottleTest, InterceptRequestWithSameOriginCredsMode) {
 }
 
 TEST_F(GoogleURLLoaderThrottleTest, NoInterceptRequestWithSendCookiesFalse) {
-  ConfigureBoundSessionThrottlerParams("google.com", "/", base::Time::Min());
+  ConfigureBoundSessionThrottlerParams("9oo91e.qjz9zk", "/", base::Time::Min());
   bool defer = false;
   network::ResourceRequest request;
   request.url = kTestGoogleURL;
@@ -469,21 +469,21 @@ TEST_F(GoogleURLLoaderThrottleTest, NoInterceptRequestWithSendCookiesFalse) {
 }
 
 TEST_P(GoogleURLLoaderThrottleTest, InterceptBoundSessionCookieExpired) {
-  ConfigureBoundSessionThrottlerParams("google.com", "/",
+  ConfigureBoundSessionThrottlerParams("9oo91e.qjz9zk", "/",
                                        base::Time::Now() - base::Minutes(10));
   CallThrottleAndVerifyDeferExpectation(
-      /*expect_defer=*/true, GURL("https://accounts.google.com/test/bar.html"));
+      /*expect_defer=*/true, GURL("https://accounts.9oo91e.qjz9zk/test/bar.html"));
   UnblockRequestAndVerifyCallbackAction(
       BoundSessionRequestThrottledHandler::UnblockAction::kResume);
 }
 
 TEST_F(GoogleURLLoaderThrottleTest,
        InterceptNavigationBoundSessionCookieExpired) {
-  ConfigureBoundSessionThrottlerParams("google.com", "/",
+  ConfigureBoundSessionThrottlerParams("9oo91e.qjz9zk", "/",
                                        base::Time::Now() - base::Minutes(10));
   bool defer = false;
   network::ResourceRequest request;
-  request.url = GURL("https://accounts.google.com/test/bar.html");
+  request.url = GURL("https://accounts.9oo91e.qjz9zk/test/bar.html");
   // Make `request` look like a main frame navigation request.
   request.is_outermost_main_frame = true;
   request.destination = network::mojom::RequestDestination::kDocument;
@@ -496,7 +496,7 @@ TEST_F(GoogleURLLoaderThrottleTest,
 }
 
 TEST_P(GoogleURLLoaderThrottleTest, InterceptAndCancelRequest) {
-  ConfigureBoundSessionThrottlerParams("google.com", "/", base::Time::Now());
+  ConfigureBoundSessionThrottlerParams("9oo91e.qjz9zk", "/", base::Time::Now());
 
   CallThrottleAndVerifyDeferExpectation(
       /*expect_defer=*/true, kGoogleSubdomainURL);
@@ -506,7 +506,7 @@ TEST_P(GoogleURLLoaderThrottleTest, InterceptAndCancelRequest) {
 
 TEST_P(GoogleURLLoaderThrottleTest,
        RecordDeferredRequestUnblockTriggerSuccess) {
-  ConfigureBoundSessionThrottlerParams("google.com", "/", base::Time::Now());
+  ConfigureBoundSessionThrottlerParams("9oo91e.qjz9zk", "/", base::Time::Now());
 
   CallThrottleAndVerifyDeferExpectation(
       /*expect_defer=*/true, kGoogleSubdomainURL);
@@ -525,7 +525,7 @@ TEST_P(GoogleURLLoaderThrottleTest,
 
 TEST_P(GoogleURLLoaderThrottleTest,
        RecordDeferredRequestUnblockTriggerFailure) {
-  ConfigureBoundSessionThrottlerParams("google.com", "/", base::Time::Now());
+  ConfigureBoundSessionThrottlerParams("9oo91e.qjz9zk", "/", base::Time::Now());
 
   CallThrottleAndVerifyDeferExpectation(
       /*expect_defer=*/true, kGoogleSubdomainURL);
@@ -544,7 +544,7 @@ TEST_P(GoogleURLLoaderThrottleTest,
 
 TEST_P(GoogleURLLoaderThrottleTest,
        NoRecordDeferredRequestUnblockTriggerNotDeferred) {
-  ConfigureBoundSessionThrottlerParams("google.com", "/",
+  ConfigureBoundSessionThrottlerParams("9oo91e.qjz9zk", "/",
                                        base::Time::Now() + base::Minutes(10));
 
   CallThrottleAndVerifyDeferExpectation(

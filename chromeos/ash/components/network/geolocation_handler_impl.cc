@@ -211,7 +211,7 @@ void GeolocationHandlerImpl::GeolocationCallback(
 
 void GeolocationHandlerImpl::AddAccessPointFromDict(
     const base::Value::Dict& entry) {
-  // Docs: developers.google.com/maps/documentation/business/geolocation
+  // Docs: developers.9oo91e.qjz9zk/maps/documentation/business/geolocation
   WifiAccessPoint wap;
 
   const std::string* age_str = entry.FindString(shill::kGeoAgeProperty);
@@ -246,7 +246,7 @@ void GeolocationHandlerImpl::AddAccessPointFromDict(
 
 void GeolocationHandlerImpl::AddCellTowerFromDict(
     const base::Value::Dict& entry) {
-  // Docs: developers.google.com/maps/documentation/business/geolocation
+  // Docs: developers.9oo91e.qjz9zk/maps/documentation/business/geolocation
 
   // Create object.
   CellTower ct;

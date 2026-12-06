@@ -175,9 +175,9 @@ std::string GetPolicyWithTwoTemplates() {
          "\"window_"
          "bound\":{\"left\":0,\"top\":1,\"height\":121,\"width\":120},\"window_"
          "state\":\"NORMAL\",\"z_index\":1,\"app_type\":\"BROWSER\",\"tabs\":[{"
-         "\"url\":\"https://google.com\",\"title\":\"Example "
+         "\"url\":\"https://9oo91e.qjz9zk\",\"title\":\"Example "
          "2\"},{\"url\":\"https://"
-         "gmail.com.com/"
+         "9ma1l.qjz9zk.com/"
          "2\",\"title\":\"Example2\"}],\"active_tab_index\":1,\"first_non_"
          "pinned_"
          "tab_index\":1,\"window_id\":0,"
@@ -588,7 +588,7 @@ class DeskSyncBridgeTest : public testing::Test {
   DeskSyncBridgeTest()
       : store_(DataTypeStoreTestUtil::CreateInMemoryStoreForTest()),
         cache_(std::make_unique<apps::AppRegistryCache>()),
-        account_id_(AccountId::FromUserEmail("test@gmail.com")) {}
+        account_id_(AccountId::FromUserEmail("test@9ma1l.qjz9zk")) {}
 
   void CreateBridge() {
     ON_CALL(mock_processor_, IsTrackingMetadata()).WillByDefault(Return(true));

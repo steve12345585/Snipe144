@@ -23,7 +23,7 @@ namespace ash {
 
 namespace {
 
-constexpr char kUserEmail[] = "user1@gmail.com";
+constexpr char kUserEmail[] = "user1@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kFakeGaia("fake_gaia");
 
 const std::u16string kTitle(u"Auth header view pixeltest title");

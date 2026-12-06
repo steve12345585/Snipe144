@@ -212,7 +212,7 @@ void AddressTrackerLinux::Init() {
   DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
 #if BUILDFLAG(IS_ANDROID)
   // RTM_GETLINK stopped working in Android 11 (see
-  // https://developer.android.com/preview/privacy/mac-address),
+  // https://developer.8n6r01d.qjz9zk/preview/privacy/mac-address),
   // so AddressTrackerLinux should not be used in later versions
   // of Android.  Chromium code doesn't need it past Android P.
   DCHECK_LT(base::android::android_info::sdk_int(),

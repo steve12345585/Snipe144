@@ -15,12 +15,12 @@
 
 namespace {
 
-constexpr char kGAIAHost[] = "accounts.google.com";
+constexpr char kGAIAHost[] = "accounts.9oo91e.qjz9zk";
 
 }  // namespace
 
 // static
-const char FakeGaiaMixin::kFakeUserEmail[] = "fake-email@gmail.com";
+const char FakeGaiaMixin::kFakeUserEmail[] = "fake-email@9ma1l.qjz9zk";
 const char FakeGaiaMixin::kFakeUserPassword[] = "fake-password";
 const GaiaId::Literal FakeGaiaMixin::kFakeUserGaiaId("fake-gaia-id");
 const char FakeGaiaMixin::kFakeAuthCode[] = "fake-auth-code";

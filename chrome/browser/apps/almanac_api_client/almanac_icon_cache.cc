@@ -32,7 +32,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           "or searching for an app."
         internal {
           contacts {
-            email: "cros-apps-foundation-system@google.com"
+            email: "cros-apps-foundation-system@9oo91e.qjz9zk"
           }
         }
         user_data: {

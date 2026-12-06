@@ -667,7 +667,7 @@ void GetTextureInfo(ID3D11Texture2D* texture,
   }
 
   // According to
-  // https://learn.microsoft.com/en-us/windows/win32/api/d3d11/ne-d3d11-d3d11_resource_misc_flag,
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/d3d11/ne-d3d11-d3d11_resource_misc_flag,
   // D3D11_RESOURCE_MISC_RESTRICT_SHARED_RESOURCE and
   // D3D11_RESOURCE_MISC_RESTRICT_SHARED_RESOURCE_DRIVER only support shared
   // texture on same process.
@@ -2812,7 +2812,7 @@ VideoCaptureDeviceMFWin::GetBackgroundBlurState() {
   // KSPROPERTY_CAMERACONTROL_EXTENDED_BACKGROUNDSEGMENTATION is supported in
   // Windows 10 version 20H2. It was updated in Windows 11 version 22H2 to
   // support optional shallow focus capability (according to
-  // https://docs.microsoft.com/en-us/windows-hardware/drivers/stream/ksproperty-cameracontrol-extended-backgroundsegmentation)
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/stream/ksproperty-cameracontrol-extended-backgroundsegmentation)
   // but that support is not needed here.
   HRESULT hr = extended_camera_controller_->GetExtendedCameraControl(
       MF_CAPTURE_ENGINE_MEDIASOURCE,

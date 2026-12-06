@@ -4,7 +4,7 @@
  * @fileoverview This file defines the input tool, included IME and virtual
  *     keyboard.
  *
- * @author wuyingbing@google.com (Yingbing Wu)
+ * @author wuyingbing@9oo91e.qjz9zk (Yingbing Wu)
  */
 
 goog.provide('i18n.input.lang.InputTool');

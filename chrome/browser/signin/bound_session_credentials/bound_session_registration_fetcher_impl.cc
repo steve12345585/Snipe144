@@ -170,7 +170,7 @@ void BoundSessionRegistrationFetcherImpl::StartFetchingRegistration(
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-                email: "chrome-signin-team@google.com"
+                email: "chrome-signin-team@9oo91e.qjz9zk"
             }
           }
           last_reviewed: "2024-05-30"
@@ -180,7 +180,7 @@ void BoundSessionRegistrationFetcherImpl::StartFetchingRegistration(
           cookies_store: "user"
           setting:
              "This feature cannot be disabled in settings, but this request "
-             "won't be made unless the user signs in to google.com."
+             "won't be made unless the user signs in to 9oo91e.qjz9zk."
           chrome_policy: {
             BoundSessionCredentialsEnabled {
               BoundSessionCredentialsEnabled: false

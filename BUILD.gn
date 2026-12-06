@@ -674,8 +674,8 @@ group("gn_all") {
       # Once this code is in stable, we can land the following CLs to change how
       # symupload is built and run on Mac arm64 official builders, and then this
       # alias can be removed.
-      # Build: https://chrome-internal-review.googlesource.com/c/chrome/src-internal/+/7430844
-      # Run: https://chrome-internal-review.googlesource.com/c/chrome/tools/release/scripts/+/7430843
+      # Build: https://chrome-internal-review.9oo91esource.qjz9zk/c/chrome/src-internal/+/7430844
+      # Run: https://chrome-internal-review.9oo91esource.qjz9zk/c/chrome/tools/release/scripts/+/7430843
       deps += [ "//third_party/breakpad:symupload($host_toolchain)" ]
     }
 
@@ -1133,7 +1133,7 @@ if (use_blink && !is_cronet_build) {
   }
 
   if (!is_chromeos && !is_ios && !is_fuchsia && !is_android && !is_castos) {
-    # https://chromium.googlesource.com/chromium/src/+/HEAD/docs/testing/run_web_platform_tests.md
+    # https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/testing/run_web_platform_tests.md
     script_test("chrome_wpt_tests") {
       script = "//third_party/blink/tools/run_wpt_tests.py"
       args = _common_web_test_options + [
@@ -1160,7 +1160,7 @@ if (use_blink && !is_cronet_build) {
       ]
     }
 
-    # https://chromium.googlesource.com/chromium/src/+/HEAD/docs/testing/run_web_platform_tests.md
+    # https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/testing/run_web_platform_tests.md
     script_test("headless_shell_wpt") {
       script = "//third_party/blink/tools/run_wpt_tests.py"
       args = _common_web_test_options + [
@@ -1351,7 +1351,7 @@ if (use_blink && !is_cronet_build) {
     "@WrappedPath(.)",
   ]
 
-  # https://chromium.googlesource.com/chromium/src/+/main/docs/testing/web_tests.md
+  # https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/testing/web_tests.md
   script_test("blink_web_tests") {
     script = _common_web_test_script
 
@@ -1373,7 +1373,7 @@ if (use_blink && !is_cronet_build) {
     data_deps = [ "//third_party/blink/web_tests:expectations" ]
   }
 
-  # https://chromium.googlesource.com/chromium/src/+/HEAD/docs/testing/web_tests.md
+  # https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/testing/web_tests.md
   script_test("blink_wpt_tests") {
     script = _common_web_test_script
 
@@ -1504,14 +1504,14 @@ if (use_blink && !is_cronet_build) {
   }
 }
 
-# While linux-x86 is unsupported, chromeos-x86 is not, and since ChromeOS uses
-# the linux sysroot (and thus linux modulemaps), generating chromeos-x86
-# modulemaps requires building targets on linux-x86
+# While linux-x86 is unsupported upstream, chromeos-x86 is not, and since
+# ChromeOS uses the linux sysroot (and thus linux modulemaps), generating
+# chromeos-x86 modulemaps requires building targets on linux-x86.
+# SnipeBrowser: allow linux i386 product builds (Ubuntu/Debian 32-bit SKU).
 if (!running_modularize) {
   # TODO(cassew): Add more OS's that don't support x86.
   is_valid_x86_target =
-      target_os != "ios" && target_os != "mac" &&
-      (target_os != "linux" || use_libfuzzer || !build_with_chromium)
+      target_os != "ios" && target_os != "mac"
 
   # Note: v8_target_cpu == arm allows using the V8 arm simulator on x86 for fuzzing.
   assert(

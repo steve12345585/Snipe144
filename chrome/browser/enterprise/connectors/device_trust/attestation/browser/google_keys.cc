@@ -10,7 +10,7 @@ namespace enterprise_connectors {
 
 namespace {
 // VA server instance for prod.
-// http://test-dvproxy-server.sandbox.google.com
+// http://test-dvproxy-server.sandbox.9oo91e.qjz9zk
 constexpr char kDefaultVASigningPublicKey[] =
     "bf7fefa3a661437b26aed0801db64d7ba8b58875c351d3bdc9f653847d4a67b3"
     "b67479327724d56aa0f71a3f57c2290fdc1ff05df80589715e381dfbbda2c4ac"
@@ -32,7 +32,7 @@ constexpr char kDefaultVAEncryptionPublicKey[] =
 constexpr char kDefaultVAEncryptionPublicKeyID[] = "\x00\x4a\xe2\xdc\xae";
 
 // VA server instance for QA.
-// https://qa-dvproxy-server-gws.sandbox.google.com
+// https://qa-dvproxy-server-gws.sandbox.9oo91e.qjz9zk
 constexpr char kTestVASigningPublicKey[] =
     "baab3e277518c65b1b98290bb55061df9a50b9f32a4b0ff61c7c61c51e966fcd"
     "c891799a39ee0b7278f204a2b45a7e615080ff8f69f668e05adcf3486b319f80"

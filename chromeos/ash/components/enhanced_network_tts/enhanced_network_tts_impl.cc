@@ -54,7 +54,7 @@ const net::NetworkTrafficAnnotationTag traffic_annotation =
       destination: GOOGLE_OWNED_SERVICE
       internal {
         contacts {
-          email: "chrome-a11y-core@google.com"
+          email: "chrome-a11y-core@9oo91e.qjz9zk"
         }
       }
       last_reviewed: "2023-04-05"

@@ -92,7 +92,7 @@ TEST_F(PasswordManagerNavigationThrottleTest,
 TEST_F(PasswordManagerNavigationThrottleTest,
        DoesntCreateNavigationThrottleWhenURLDoesntMatch_HelpSite) {
   EXPECT_FALSE(CreateNavigationThrottle({
-      .url = GURL("https://passwords.google.com/help"),
+      .url = GURL("https://passwords.9oo91e.qjz9zk/help"),
       .page_transition = ui::PAGE_TRANSITION_LINK,
       .initiator_origin =
           url::Origin::Create(GURL(password_manager::kReferrerURL)),
@@ -102,7 +102,7 @@ TEST_F(PasswordManagerNavigationThrottleTest,
 TEST_F(PasswordManagerNavigationThrottleTest,
        DoesntCreateNavigationThrottleWhenURLDoesntMatch_PGC) {
   EXPECT_FALSE(CreateNavigationThrottle({
-      .url = GURL("https://passwords.google.com/help"),
+      .url = GURL("https://passwords.9oo91e.qjz9zk/help"),
       .page_transition = ui::PAGE_TRANSITION_LINK,
       .initiator_origin =
           url::Origin::Create(GURL(password_manager::kManageMyPasswordsURL)),

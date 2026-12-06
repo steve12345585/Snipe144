@@ -116,37 +116,37 @@ class SupervisedUserURLFilterTest : public ::testing::Test,
 };
 
 TEST_F(SupervisedUserURLFilterTest, Basic) {
-  supervised_user_test_environment_.SetManualFilterForHost("*.google.com",
+  supervised_user_test_environment_.SetManualFilterForHost("*.9oo91e.qjz9zk",
                                                            true);
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kCertainSites);
 
-  EXPECT_EQ(GetFilteringBehavior("http://google.com"),
+  EXPECT_EQ(GetFilteringBehavior("http://9oo91e.qjz9zk"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("http://google.com/whatever"),
+  EXPECT_EQ(GetFilteringBehavior("http://9oo91e.qjz9zk/whatever"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://google.com/"),
-            FilteringBehavior::kAllow);
-
-  EXPECT_EQ(GetFilteringBehavior("http://mail.google.com"),
-            FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("http://x.mail.google.com"),
-            FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://x.mail.google.com/"),
-            FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("http://x.y.google.com/a/b"),
+  EXPECT_EQ(GetFilteringBehavior("https://9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
 
-  EXPECT_EQ(GetFilteringBehavior("http://youtube.com/"),
+  EXPECT_EQ(GetFilteringBehavior("http://mail.9oo91e.qjz9zk"),
+            FilteringBehavior::kAllow);
+  EXPECT_EQ(GetFilteringBehavior("http://x.mail.9oo91e.qjz9zk"),
+            FilteringBehavior::kAllow);
+  EXPECT_EQ(GetFilteringBehavior("https://x.mail.9oo91e.qjz9zk/"),
+            FilteringBehavior::kAllow);
+  EXPECT_EQ(GetFilteringBehavior("http://x.y.9oo91e.qjz9zk/a/b"),
+            FilteringBehavior::kAllow);
+
+  EXPECT_EQ(GetFilteringBehavior("http://y0u1ub3.qjz9zk/"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("http://notgoogle.com/"),
+  EXPECT_EQ(GetFilteringBehavior("http://not9oo91e.qjz9zk/"),
             FilteringBehavior::kBlock);
 
-  EXPECT_EQ(GetFilteringBehavior("bogus://youtube.com/"),
+  EXPECT_EQ(GetFilteringBehavior("bogus://y0u1ub3.qjz9zk/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("chrome://youtube.com/"),
+  EXPECT_EQ(GetFilteringBehavior("chrome://y0u1ub3.qjz9zk/"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior("chrome://extensions/"),
             FilteringBehavior::kAllow);
@@ -201,84 +201,84 @@ TEST_F(SupervisedUserURLFilterTest, EffectiveURL) {
             FilteringBehavior::kBlock);
 
   // Google AMP viewer URLs.
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com/amp/"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk/amp/"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com/amp/example.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk/amp/example.com"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com/amp/www.example.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk/amp/www.example.com"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com/amp/s/example.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk/amp/s/example.com"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(
-      GetFilteringBehavior("https://www.google.com/amp/s/example.com/path"),
+      GetFilteringBehavior("https://www.9oo91e.qjz9zk/amp/s/example.com/path"),
       FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com/amp/other.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk/amp/other.com"),
             FilteringBehavior::kBlock);
 
   // Google web cache URLs.
-  EXPECT_EQ(GetFilteringBehavior("https://webcache.googleusercontent.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://webcache.9oo91eusercontent.qjz9zk"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(
-      GetFilteringBehavior("https://webcache.googleusercontent.com/search"),
+      GetFilteringBehavior("https://webcache.9oo91eusercontent.qjz9zk/search"),
       FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://webcache.googleusercontent.com/search?q=example.com"),
+                "https://webcache.9oo91eusercontent.qjz9zk/search?q=example.com"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(
       GetFilteringBehavior(
-          "https://webcache.googleusercontent.com/search?q=cache:example.com"),
+          "https://webcache.9oo91eusercontent.qjz9zk/search?q=cache:example.com"),
       FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://webcache.googleusercontent.com/"
+  EXPECT_EQ(GetFilteringBehavior("https://webcache.9oo91eusercontent.qjz9zk/"
                                  "search?q=cache:example.com+search_query"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://webcache.googleusercontent.com/"
+                "https://webcache.9oo91eusercontent.qjz9zk/"
                 "search?q=cache:123456789-01:example.com+search_query"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(
       GetFilteringBehavior(
-          "https://webcache.googleusercontent.com/search?q=cache:other.com"),
+          "https://webcache.9oo91eusercontent.qjz9zk/search?q=cache:other.com"),
       FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("https://webcache.googleusercontent.com/"
+  EXPECT_EQ(GetFilteringBehavior("https://webcache.9oo91eusercontent.qjz9zk/"
                                  "search?q=cache:other.com+example.com"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(
-      GetFilteringBehavior("https://webcache.googleusercontent.com/"
+      GetFilteringBehavior("https://webcache.9oo91eusercontent.qjz9zk/"
                            "search?q=cache:123456789-01:other.com+example.com"),
       FilteringBehavior::kBlock);
 
   // Google Translate URLs.
-  EXPECT_EQ(GetFilteringBehavior("https://translate.google.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://translate.9oo91e.qjz9zk"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("https://translate.googleusercontent.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://translate.9oo91eusercontent.qjz9zk"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://translate.google.com/translate?u=example.com"),
+                "https://translate.9oo91e.qjz9zk/translate?u=example.com"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(
       GetFilteringBehavior(
-          "https://translate.googleusercontent.com/translate?u=example.com"),
+          "https://translate.9oo91eusercontent.qjz9zk/translate?u=example.com"),
       FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://translate.google.com/translate?u=www.example.com"),
+                "https://translate.9oo91e.qjz9zk/translate?u=www.example.com"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://translate.google.com/translate?u=https://example.com"),
+                "https://translate.9oo91e.qjz9zk/translate?u=https://example.com"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://translate.google.com/translate?u=other.com"),
+                "https://translate.9oo91e.qjz9zk/translate?u=other.com"),
             FilteringBehavior::kBlock);
 }
 
 TEST_F(SupervisedUserURLFilterTest, Inactive) {
-  supervised_user_test_environment_.SetManualFilterForHost("google.com", true);
+  supervised_user_test_environment_.SetManualFilterForHost("9oo91e.qjz9zk", true);
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kAllowAllSites);
 
   // If the filter is inactive, every URL should be allowed.
-  EXPECT_EQ(GetFilteringBehavior("http://google.com"),
+  EXPECT_EQ(GetFilteringBehavior("http://9oo91e.qjz9zk"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior("https://www.example.com"),
             FilteringBehavior::kAllow);
@@ -370,20 +370,20 @@ TEST_F(SupervisedUserURLFilterTest, UrlWithNonStandardUrlSchemeAllowed) {
 }
 
 TEST_F(SupervisedUserURLFilterTest, HostMatchesPattern) {
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.google.com",
-                                                          "google.com"));
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.google.com",
-                                                          "*.google.com"));
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("google.com",
-                                                          "*.google.com"));
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("accounts.google.com",
-                                                          "*.google.com"));
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk",
+                                                          "9oo91e.qjz9zk"));
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk",
+                                                          "*.9oo91e.qjz9zk"));
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("9oo91e.qjz9zk",
+                                                          "*.9oo91e.qjz9zk"));
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("accounts.9oo91e.qjz9zk",
+                                                          "*.9oo91e.qjz9zk"));
   EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.google.de",
-                                                           "*.google.com"));
-  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("notgoogle.com",
-                                                           "*.google.com"));
+                                                           "*.9oo91e.qjz9zk"));
+  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("not9oo91e.qjz9zk",
+                                                           "*.9oo91e.qjz9zk"));
 
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.google.com",
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk",
                                                           "www.google.*"));
   EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.google.de",
                                                           "www.google.*"));
@@ -393,22 +393,22 @@ TEST_F(SupervisedUserURLFilterTest, HostMatchesPattern) {
       "www.google.blogspot.com", "www.google.*"));
   EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.google",
                                                            "www.google.*"));
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("google.com",
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("9oo91e.qjz9zk",
                                                           "www.google.*"));
-  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("mail.google.com",
+  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("mail.9oo91e.qjz9zk",
                                                            "www.google.*"));
-  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.googleplex.com",
+  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91eplex.qjz9zk",
                                                            "www.google.*"));
   EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.googleco.uk",
                                                            "www.google.*"));
 
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.google.com",
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk",
                                                           "*.google.*"));
   EXPECT_TRUE(
-      SupervisedUserURLFilter::HostMatchesPattern("google.com", "*.google.*"));
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("accounts.google.com",
+      SupervisedUserURLFilter::HostMatchesPattern("9oo91e.qjz9zk", "*.google.*"));
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("accounts.9oo91e.qjz9zk",
                                                           "*.google.*"));
-  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("mail.google.com",
+  EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("mail.9oo91e.qjz9zk",
                                                           "*.google.*"));
   EXPECT_TRUE(SupervisedUserURLFilter::HostMatchesPattern("www.google.de",
                                                           "*.google.*"));
@@ -418,57 +418,57 @@ TEST_F(SupervisedUserURLFilterTest, HostMatchesPattern) {
       "google.blogspot.com", "*.google.*"));
   EXPECT_FALSE(
       SupervisedUserURLFilter::HostMatchesPattern("google", "*.google.*"));
-  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("notgoogle.com",
+  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("not9oo91e.qjz9zk",
                                                            "*.google.*"));
-  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.googleplex.com",
+  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91eplex.qjz9zk",
                                                            "*.google.*"));
 
   // Now test a few invalid patterns. They should never match.
   EXPECT_FALSE(
-      SupervisedUserURLFilter::HostMatchesPattern("www.google.com", ""));
+      SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk", ""));
   EXPECT_FALSE(
-      SupervisedUserURLFilter::HostMatchesPattern("www.google.com", "."));
+      SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk", "."));
   EXPECT_FALSE(
-      SupervisedUserURLFilter::HostMatchesPattern("www.google.com", "*"));
+      SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk", "*"));
   EXPECT_FALSE(
-      SupervisedUserURLFilter::HostMatchesPattern("www.google.com", ".*"));
+      SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk", ".*"));
   EXPECT_FALSE(
-      SupervisedUserURLFilter::HostMatchesPattern("www.google.com", "*."));
+      SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk", "*."));
   EXPECT_FALSE(
-      SupervisedUserURLFilter::HostMatchesPattern("www.google.com", "*.*"));
+      SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk", "*.*"));
   EXPECT_FALSE(
       SupervisedUserURLFilter::HostMatchesPattern("www.google..com", "*..*"));
   EXPECT_FALSE(
-      SupervisedUserURLFilter::HostMatchesPattern("www.google.com", "*.*.com"));
+      SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk", "*.*.com"));
   EXPECT_FALSE(
-      SupervisedUserURLFilter::HostMatchesPattern("www.google.com", "www.*.*"));
-  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.google.com",
+      SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk", "www.*.*"));
+  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk",
                                                            "*.goo.*le.*"));
-  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.google.com",
+  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk",
                                                            "*google*"));
-  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.google.com",
-                                                           "www.*.google.com"));
+  EXPECT_FALSE(SupervisedUserURLFilter::HostMatchesPattern("www.9oo91e.qjz9zk",
+                                                           "www.*.9oo91e.qjz9zk"));
 }
 
 TEST_F(SupervisedUserURLFilterTest, PatternsWithoutConflicts) {
   // The third rule is redundant with the first, but it's not a conflict
   // since they have the same value (allow).
-  supervised_user_test_environment_.SetManualFilterForHost("*.google.com",
+  supervised_user_test_environment_.SetManualFilterForHost("*.9oo91e.qjz9zk",
                                                            true);
   supervised_user_test_environment_.SetManualFilterForHost(
-      "calendar.google.com", false);
-  supervised_user_test_environment_.SetManualFilterForHost("mail.google.com",
+      "calendar.9oo91e.qjz9zk", false);
+  supervised_user_test_environment_.SetManualFilterForHost("mail.9oo91e.qjz9zk",
                                                            true);
 
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kCertainSites);
 
-  EXPECT_EQ(GetFilteringBehavior("http://www.google.com/foo/"),
+  EXPECT_EQ(GetFilteringBehavior("http://www.9oo91e.qjz9zk/foo/"),
             FilteringBehavior::kAllow)
       << "Manual allow list should take precendence";
-  EXPECT_EQ(GetFilteringBehavior("http://calendar.google.com/bar/"),
+  EXPECT_EQ(GetFilteringBehavior("http://calendar.9oo91e.qjz9zk/bar/"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("http://mail.google.com/moose/"),
+  EXPECT_EQ(GetFilteringBehavior("http://mail.9oo91e.qjz9zk/moose/"),
             FilteringBehavior::kAllow)
       << "Manual allow list should take precendence";
   EXPECT_EQ(GetFilteringBehavior("http://www.google.co.uk/blurp/"),
@@ -477,12 +477,12 @@ TEST_F(SupervisedUserURLFilterTest, PatternsWithoutConflicts) {
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kAllowAllSites);
 
-  EXPECT_EQ(GetFilteringBehavior("http://www.google.com/foo/"),
+  EXPECT_EQ(GetFilteringBehavior("http://www.9oo91e.qjz9zk/foo/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("http://calendar.google.com/bar/"),
+  EXPECT_EQ(GetFilteringBehavior("http://calendar.9oo91e.qjz9zk/bar/"),
             FilteringBehavior::kBlock)
       << "Manual block list should take precendence";
-  EXPECT_EQ(GetFilteringBehavior("http://mail.google.com/moose/"),
+  EXPECT_EQ(GetFilteringBehavior("http://mail.9oo91e.qjz9zk/moose/"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior("http://www.google.co.uk/blurp/"),
             FilteringBehavior::kAllow);
@@ -493,33 +493,33 @@ TEST_F(SupervisedUserURLFilterTest, PatternsWithConflicts) {
   base::HistogramTester histogram_tester;
 
   // First and second rule always conflicting.
-  // The fourth rule conflicts with the first for "www.google.com" host.
+  // The fourth rule conflicts with the first for "www.9oo91e.qjz9zk" host.
   // Blocking then takes precedence.
-  supervised_user_test_environment_.SetManualFilterForHost("*.google.com",
+  supervised_user_test_environment_.SetManualFilterForHost("*.9oo91e.qjz9zk",
                                                            true);
   supervised_user_test_environment_.SetManualFilterForHost(
-      "calendar.google.com", false);
-  supervised_user_test_environment_.SetManualFilterForHost("mail.google.com",
+      "calendar.9oo91e.qjz9zk", false);
+  supervised_user_test_environment_.SetManualFilterForHost("mail.9oo91e.qjz9zk",
                                                            true);
   supervised_user_test_environment_.SetManualFilterForHost("www.google.*",
                                                            false);
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kCertainSites);
 
-  EXPECT_EQ(GetFilteringBehavior("http://www.google.com/foo/"),
+  EXPECT_EQ(GetFilteringBehavior("http://www.9oo91e.qjz9zk/foo/"),
             FilteringBehavior::kBlock);
   histogram_tester.ExpectBucketCount(
       SupervisedUserURLFilter::GetManagedSiteListConflictHistogramNameForTest(),
       1, 1);
   // Match with conflicting first and second rule.
-  EXPECT_EQ(GetFilteringBehavior("http://calendar.google.com/bar/"),
+  EXPECT_EQ(GetFilteringBehavior("http://calendar.9oo91e.qjz9zk/bar/"),
             FilteringBehavior::kBlock);
   histogram_tester.ExpectBucketCount(
       SupervisedUserURLFilter::GetManagedSiteListConflictHistogramNameForTest(),
       1, 2);
 
   // Match with first and third rule both allowed, no conflict.
-  EXPECT_EQ(GetFilteringBehavior("http://mail.google.com/moose/"),
+  EXPECT_EQ(GetFilteringBehavior("http://mail.9oo91e.qjz9zk/moose/"),
             FilteringBehavior::kAllow);
   histogram_tester.ExpectBucketCount(
       SupervisedUserURLFilter::GetManagedSiteListConflictHistogramNameForTest(),
@@ -535,11 +535,11 @@ TEST_F(SupervisedUserURLFilterTest, PatternsWithConflicts) {
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kAllowAllSites);
 
-  EXPECT_EQ(GetFilteringBehavior("http://www.google.com/foo/"),
+  EXPECT_EQ(GetFilteringBehavior("http://www.9oo91e.qjz9zk/foo/"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("http://calendar.google.com/bar/"),
+  EXPECT_EQ(GetFilteringBehavior("http://calendar.9oo91e.qjz9zk/bar/"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("http://mail.google.com/moose/"),
+  EXPECT_EQ(GetFilteringBehavior("http://mail.9oo91e.qjz9zk/moose/"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior("http://www.google.co.uk/blurp/"),
             FilteringBehavior::kBlock);
@@ -551,7 +551,7 @@ TEST_F(SupervisedUserURLFilterTest, PatternsWithConflicts) {
       0, 4);
 
   // No known rule, the metric is not recorded.
-  EXPECT_EQ(GetFilteringBehavior("https://youtube.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://y0u1ub3.qjz9zk"),
             FilteringBehavior::kAllow);
   histogram_tester.ExpectTotalCount(
       SupervisedUserURLFilter::GetManagedSiteListConflictHistogramNameForTest(),
@@ -559,68 +559,68 @@ TEST_F(SupervisedUserURLFilterTest, PatternsWithConflicts) {
 }
 
 TEST_F(SupervisedUserURLFilterTest, Reason) {
-  supervised_user_test_environment_.SetManualFilterForHost("youtube.com", true);
+  supervised_user_test_environment_.SetManualFilterForHost("y0u1ub3.qjz9zk", true);
   supervised_user_test_environment_.SetManualFilterForHost("*.google.*", true);
   supervised_user_test_environment_.SetManualFilterForUrl(
-      "https://youtube.com/robots.txt", false);
+      "https://y0u1ub3.qjz9zk/robots.txt", false);
   supervised_user_test_environment_.SetManualFilterForUrl(
       "https://google.co.uk/robots.txt", false);
 
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kCertainSites);
 
-  ExpectURLInDefaultDenylist("https://m.youtube.com/feed/trending");
+  ExpectURLInDefaultDenylist("https://m.y0u1ub3.qjz9zk/feed/trending");
   ExpectURLInDefaultDenylist("https://com.google");
-  ExpectURLInManualAllowlist("https://youtube.com/feed/trending");
-  ExpectURLInManualAllowlist("https://google.com/humans.txt");
-  ExpectURLInManualDenylist("https://youtube.com/robots.txt");
+  ExpectURLInManualAllowlist("https://y0u1ub3.qjz9zk/feed/trending");
+  ExpectURLInManualAllowlist("https://9oo91e.qjz9zk/humans.txt");
+  ExpectURLInManualDenylist("https://y0u1ub3.qjz9zk/robots.txt");
   ExpectURLInManualDenylist("https://google.co.uk/robots.txt");
 
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kAllowAllSites);
 
-  ExpectURLInManualAllowlist("https://youtube.com/feed/trending");
-  ExpectURLInManualAllowlist("https://google.com/humans.txt");
-  ExpectURLInManualDenylist("https://youtube.com/robots.txt");
+  ExpectURLInManualAllowlist("https://y0u1ub3.qjz9zk/feed/trending");
+  ExpectURLInManualAllowlist("https://9oo91e.qjz9zk/humans.txt");
+  ExpectURLInManualDenylist("https://y0u1ub3.qjz9zk/robots.txt");
   ExpectURLInManualDenylist("https://google.co.uk/robots.txt");
 }
 
 TEST_F(SupervisedUserURLFilterTest, UrlsNotRequiringGuardianApprovalAllowed) {
   supervised_user_test_environment_.SetWebFilterType(
       WebFilterType::kCertainSites);
-  EXPECT_EQ(GetFilteringBehavior("https://families.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://families.9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://families.google.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://families.9oo91e.qjz9zk"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://families.google.com/something"),
+  EXPECT_EQ(GetFilteringBehavior("https://families.9oo91e.qjz9zk/something"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("http://families.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("http://families.9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://subdomain.families.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://subdomain.families.9oo91e.qjz9zk/"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("https://myaccount.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://myaccount.9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://accounts.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://accounts.9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://familylink.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://familylink.9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://policies.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://policies.9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://support.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://support.9oo91e.qjz9zk/"),
             FilteringBehavior::kAllow);
 
   // Chrome sync dashboard URLs (base initial URL, plus the version with locale
   // appended, and the redirect URL with locale appended).
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com/settings/chrome/sync"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk/settings/chrome/sync"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com/settings/chrome/data"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk/settings/chrome/data"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://www.google.com/settings/chrome/sync?hl=en-US"),
+                "https://www.9oo91e.qjz9zk/settings/chrome/sync?hl=en-US"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://chrome.google.com/sync?hl=en-US"),
+  EXPECT_EQ(GetFilteringBehavior("https://chrome.9oo91e.qjz9zk/sync?hl=en-US"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://chrome.google.com/data?hl=en-US"),
+  EXPECT_EQ(GetFilteringBehavior("https://chrome.9oo91e.qjz9zk/data?hl=en-US"),
             FilteringBehavior::kAllow);
 }
 
@@ -629,39 +629,39 @@ TEST_F(SupervisedUserURLFilterTest, PlayTermsAlwaysAllowed) {
       WebFilterType::kCertainSites);
   EXPECT_EQ(GetFilteringBehavior("https://play.google/play-terms"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://play.google.com/about/play-terms"),
+  EXPECT_EQ(GetFilteringBehavior("https://play.9oo91e.qjz9zk/about/play-terms"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior("https://play.google/play-terms/"),
             FilteringBehavior::kAllow);
-  EXPECT_EQ(GetFilteringBehavior("https://play.google.com/about/play-terms/"),
+  EXPECT_EQ(GetFilteringBehavior("https://play.9oo91e.qjz9zk/about/play-terms/"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(
       GetFilteringBehavior("https://play.google/intl/pt-BR_pt/play-terms/"),
       FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://play.google.com/intl/pt-BR_pt/about/play-terms/"),
+                "https://play.9oo91e.qjz9zk/intl/pt-BR_pt/about/play-terms/"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior("https://play.google/play-terms/index.html"),
             FilteringBehavior::kAllow);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://play.google.com/about/play-terms/index.html"),
+                "https://play.9oo91e.qjz9zk/about/play-terms/index.html"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior("http://play.google/play-terms/"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("http://play.google.com/about/play-terms/"),
+  EXPECT_EQ(GetFilteringBehavior("http://play.9oo91e.qjz9zk/about/play-terms/"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior("https://subdomain.play.google/play-terms/"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior(
-                "https://subdomain.play.google.com/about/play-terms/"),
+                "https://subdomain.play.9oo91e.qjz9zk/about/play-terms/"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior("https://play.google/"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("https://play.google.com/"),
+  EXPECT_EQ(GetFilteringBehavior("https://play.9oo91e.qjz9zk/"),
             FilteringBehavior::kBlock);
   EXPECT_EQ(GetFilteringBehavior("https://play.google/about"),
             FilteringBehavior::kBlock);
-  EXPECT_EQ(GetFilteringBehavior("https://play.google.com/about"),
+  EXPECT_EQ(GetFilteringBehavior("https://play.9oo91e.qjz9zk/about"),
             FilteringBehavior::kBlock);
 }
 
@@ -711,7 +711,7 @@ TEST_P(SupervisedUserURLFilteringWithConflictsTest,
   supervised_user_test_environment_.SetManualFilterForHosts(
       std::get<0>(GetParam()));
 
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk"),
             FilteringBehavior::kBlock);
 
   if (conflict_type.has_value()) {
@@ -735,9 +735,9 @@ TEST_F(SupervisedUserURLFilteringWithConflictsTest,
   base::HistogramTester histogram_tester;
   // The host map is empty but the url map contains an exact match.
   supervised_user_test_environment_.SetManualFilterForUrl(
-      "https://www.google.com", true);
+      "https://www.9oo91e.qjz9zk", true);
 
-  EXPECT_EQ(GetFilteringBehavior("https://www.google.com"),
+  EXPECT_EQ(GetFilteringBehavior("https://www.9oo91e.qjz9zk"),
             FilteringBehavior::kAllow);
 
   // When there is no conflict, no entries as recorded in the conflict type
@@ -758,12 +758,12 @@ INSTANTIATE_TEST_SUITE_P(
         /* Only trivial subdomain conflicts: */
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"www.google.com", true}, {"https://google.com", false}}),
+                {{"www.9oo91e.qjz9zk", true}, {"https://9oo91e.qjz9zk", false}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kTrivialSubdomainConflictOnly),
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"www.google.com", false}, {"https://google.com", true}}),
+                {{"www.9oo91e.qjz9zk", false}, {"https://9oo91e.qjz9zk", true}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kTrivialSubdomainConflictOnly),
         std::make_tuple(
@@ -773,78 +773,78 @@ INSTANTIATE_TEST_SUITE_P(
                 kTrivialSubdomainConflictOnly),
         std::make_tuple(
             // The collision happens because of the trivial subdomain collision
-            // between google.com and other entries.
+            // between 9oo91e.qjz9zk and other entries.
             /* host_map= */ std::map<std::string, bool>(
-                {{"https://www.google.com", false},
-                 {"google.com", true},
-                 {"www.google.com", false},
-                 {"http://www.google.com", false}}),
+                {{"https://www.9oo91e.qjz9zk", false},
+                 {"9oo91e.qjz9zk", true},
+                 {"www.9oo91e.qjz9zk", false},
+                 {"http://www.9oo91e.qjz9zk", false}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kTrivialSubdomainConflictOnly),
         std::make_tuple(
             // The collision happens because of the trivial subdomain collision
-            // between https://google.com and www.google.com.
+            // between https://9oo91e.qjz9zk and www.9oo91e.qjz9zk.
             /* host_map= */ std::map<std::string, bool>(
-                {{"https://google.com", false},
-                 {"www.google.com", true},
+                {{"https://9oo91e.qjz9zk", false},
+                 {"www.9oo91e.qjz9zk", true},
                  {"*.google.*", false}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kTrivialSubdomainConflictOnly),
         std::make_tuple(
             // The collision happens because of the trivial subdomain collision
-            // between https://google.com and www.google.com.
-            std::map<std::string, bool>({{"https://www.google.com", false},
+            // between https://9oo91e.qjz9zk and www.9oo91e.qjz9zk.
+            std::map<std::string, bool>({{"https://www.9oo91e.qjz9zk", false},
                                          {"www.google.*", false},
-                                         {"google.com", true}}),
+                                         {"9oo91e.qjz9zk", true}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kTrivialSubdomainConflictOnly),
         /* Only other conflicts: */
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"http://www.google.com", false}, {"*.google.*", true}}),
+                {{"http://www.9oo91e.qjz9zk", false}, {"*.google.*", true}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kOtherConflictOnly),
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"*.google.com", false}, {"www.google.com", true}}),
+                {{"*.9oo91e.qjz9zk", false}, {"www.9oo91e.qjz9zk", true}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kOtherConflictOnly),
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"http://www.google.com", false}, {"www.google.*", true}}),
+                {{"http://www.9oo91e.qjz9zk", false}, {"www.google.*", true}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kOtherConflictOnly),
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"http://google.com", false},
-                 {"https://google.com", true},
-                 {"*.google.com", true}}),
+                {{"http://9oo91e.qjz9zk", false},
+                 {"https://9oo91e.qjz9zk", true},
+                 {"*.9oo91e.qjz9zk", true}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kOtherConflictOnly),
         /* No conflicts: */
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"http://google.com", false}, {"www.google.com", false}}),
+                {{"http://9oo91e.qjz9zk", false}, {"www.9oo91e.qjz9zk", false}}),
             std::nullopt),
         /* Mix of www-subdomain conflicts and other conflicts */
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"https://google.com", false},
-                 {"www.google.com", true},
-                 {"*.google.com", true}}),  // Other conflict entry
+                {{"https://9oo91e.qjz9zk", false},
+                 {"www.9oo91e.qjz9zk", true},
+                 {"*.9oo91e.qjz9zk", true}}),  // Other conflict entry
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kTrivialSubdomainConflictAndOtherConflict),
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"https://google.com", true},
-                 {"www.google.com", false},
+                {{"https://9oo91e.qjz9zk", true},
+                 {"www.9oo91e.qjz9zk", false},
                  {"*.google.*", true}}),  // Other conflict entry
             SupervisedUserURLFilter::FilteringSubdomainConflictType::
                 kTrivialSubdomainConflictAndOtherConflict),
         std::make_tuple(
             /* host_map= */ std::map<std::string, bool>(
-                {{"https://www.google.com", true},
-                 {"google.com", false},
+                {{"https://www.9oo91e.qjz9zk", true},
+                 {"9oo91e.qjz9zk", false},
                  {"google.*", true},  // Other conflict entry
                  {"*.google.*", false}}),
             SupervisedUserURLFilter::FilteringSubdomainConflictType::

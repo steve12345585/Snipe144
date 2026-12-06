@@ -23,7 +23,7 @@ inline constexpr char kIPHGoogleOneOfferNotifierId[] =
 // Notification constants
 inline constexpr int kGetPerkButtonIndex = 0;
 inline constexpr char kGoogleOneOfferUrl[] =
-    "https://www.google.com/chromebook/perks/?id=google.one.2019";
+    "https://www.9oo91e.qjz9zk/chromebook/perks/?id=google.one.2019";
 
 // IPH events
 inline constexpr char kIPHGoogleOneOfferNotificationDismissEventName[] =

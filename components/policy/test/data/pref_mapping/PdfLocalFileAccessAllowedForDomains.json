@@ -19,13 +19,13 @@
       {
         "policies": {
           "PdfLocalFileAccessAllowedForDomains": [
-            "google.com"
+            "9oo91e.qjz9zk"
           ]
         },
         "prefs": {
           "pdf_local_file_access_allowed_for_domains": {
             "value": [
-              "google.com"
+              "9oo91e.qjz9zk"
             ]
           }
         }

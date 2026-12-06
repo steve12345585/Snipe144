@@ -42,7 +42,7 @@ if os.getcwd() != self_dir:
 java_cmd = [java_path]
 
 # https://github.com/iBotPeaches/Apktool/issues/3174
-# https://chromium-review.googlesource.com/c/chromium/src/+/4697557/3
+# https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/4697557/3
 java_cmd += ['-Djdk.util.zip.disableZip64ExtraFieldValidation=true']
 
 # This is a simple argparser for jvm, jar, and classpath arguments.

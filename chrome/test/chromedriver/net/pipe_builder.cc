@@ -138,7 +138,7 @@ Status PipeBuilder::SetUpPipes(base::LaunchOptions* options,
   // We use the fact that inherited handles in the child process have the same
   // value and access rights as in the parent process.
   // See:
-  // https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessa
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-createprocessa
   command->AppendSwitchASCII("remote-debugging-io-pipes",
                              in_pipe_name + "," + out_pipe_name);
   options->handles_to_inherit.push_back(child_read.get());

@@ -3,7 +3,7 @@
 # found in the LICENSE file.
 """Presubmit checks for //components/resources
 
-See https://www.chromium.org/developers/how-tos/depottools/presubmit-scripts
+See https://www.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts
 for more details about the presubmit API built into depot_tools.
 """
 

@@ -61,7 +61,7 @@ void StartupInformationHelper::SetStdHandles(HANDLE stdout_handle,
 }
 
 void StartupInformationHelper::AddInheritedHandle(HANDLE handle) {
-  // https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute
   // "These handles must be created as inheritable handles and must not include
   // pseudo handles such as those returned by the GetCurrentProcess or
   // GetCurrentThread function."

@@ -30,7 +30,7 @@ namespace {
 
 constexpr char kExpectedGupdateProtocol[] = "2.0";
 constexpr char kExpectedGupdateXmlns[] =
-    "http://www.google.com/update2/response";
+    "http://www.9oo91e.qjz9zk/update2/response";
 
 // Helper function that reads in values for a single <app> tag. It returns a
 // boolean indicating success or failure. On failure, it writes a error message

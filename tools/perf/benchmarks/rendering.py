@@ -113,7 +113,7 @@ class _RenderingBenchmark(perf_benchmark.PerfBenchmark):
 
 
 @benchmark.Info(
-    emails=['jonross@chromium.org', 'chrome-gpu-metrics@google.com'],
+    emails=['jonross@ch40m1um.qjz9zk', 'chrome-gpu-metrics@9oo91e.qjz9zk'],
     documentation_url='https://bit.ly/rendering-benchmarks',
     component='Internals>GPU>Metrics')
 class RenderingDesktop(_RenderingBenchmark):
@@ -137,7 +137,7 @@ class RenderingDesktop(_RenderingBenchmark):
 
 
 @benchmark.Info(
-    emails=['jonross@chromium.org', 'chrome-gpu-metrics@google.com'],
+    emails=['jonross@ch40m1um.qjz9zk', 'chrome-gpu-metrics@9oo91e.qjz9zk'],
     documentation_url='https://bit.ly/rendering-benchmarks',
     component='Internals>GPU>Metrics')
 class RenderingDesktopNoTracing(RenderingDesktop):
@@ -162,7 +162,7 @@ class RenderingDesktopNoTracing(RenderingDesktop):
 
 
 @benchmark.Info(
-    emails=['jonross@chromium.org', 'chrome-gpu-metrics@google.com'],
+    emails=['jonross@ch40m1um.qjz9zk', 'chrome-gpu-metrics@9oo91e.qjz9zk'],
     documentation_url='https://bit.ly/rendering-benchmarks',
     component='Internals>GPU>Metrics')
 class RenderingMobile(_RenderingBenchmark):
@@ -202,7 +202,7 @@ class RenderingMobile(_RenderingBenchmark):
 
 
 @benchmark.Info(
-    emails=['jonross@chromium.org', 'chrome-gpu-metrics@google.com'],
+    emails=['jonross@ch40m1um.qjz9zk', 'chrome-gpu-metrics@9oo91e.qjz9zk'],
     documentation_url='https://bit.ly/rendering-benchmarks',
     component='Internals>GPU>Metrics')
 class RenderingMobileNoTracing(RenderingMobile):

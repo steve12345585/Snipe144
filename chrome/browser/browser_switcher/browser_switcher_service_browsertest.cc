@@ -52,7 +52,7 @@ const char kAnInvalidUrl[] = "the quick brown fox jumps over the lazy dog";
 const char kSitelistXml[] = R"(
   <rules version="1">
     <docMode>
-      <domain docMode="9">docs.google.com</domain>
+      <domain docMode="9">docs.9oo91e.qjz9zk</domain>
     </docMode>
   </rules>
 )";
@@ -280,13 +280,13 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
   auto* service = GetService();
 
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
   EXPECT_FALSE(ShouldSwitch(service, GURL("http://yahoo.com/")));
 
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
   EXPECT_TRUE(ShouldSwitch(service, GURL("http://yahoo.com/")));
 }
 
@@ -313,13 +313,13 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
   auto* service = GetService();
 
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
   EXPECT_FALSE(ShouldSwitch(service, GURL("http://yahoo.com/")));
 
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 }
 
 IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
@@ -332,14 +332,14 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
 
   auto* service = GetService();
 
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 
   SetExternalUrl(kAValidUrl);
   WaitForRefresh();
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 
   SetExternalUrl(kAnInvalidUrl);
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 }
 
 // Check that changing the BrowserSwitcherParsingMode policy triggers a
@@ -418,8 +418,8 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest, ExternalFileUrl) {
   auto* service = GetService();
 
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 }
 
 IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
@@ -433,8 +433,8 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
   auto* service = GetService();
 
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 }
 
 IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
@@ -475,8 +475,8 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
   // Execute everything and make sure the rules are applied correctly.
   auto* service = GetService();
   WaitForRefresh();
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
   EXPECT_TRUE(ShouldSwitch(service, GURL("http://yahoo.com/")));
 }
 
@@ -490,8 +490,8 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
   // Execute everything and make sure the rules are applied correctly.
   auto* service = GetService();
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
   EXPECT_FALSE(ShouldSwitch(service, GURL("http://yahoo.com/")));
 }
 
@@ -506,8 +506,8 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
   auto* service = GetService();
   // No timeout here, since we're checking that the rules get applied *before*
   // downloading.
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
   EXPECT_FALSE(ShouldSwitch(service, GURL("http://yahoo.com/")));
 }
 
@@ -545,8 +545,8 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
   // Execute everything and make sure the rules are applied correctly.
   auto* service = GetService();
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 }
 
 IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest, IeemIgnoresFailedDownload) {
@@ -560,8 +560,8 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest, IeemIgnoresFailedDownload) {
   auto* service = GetService();
 
   WaitForRefresh();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://google.com/")));
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://9oo91e.qjz9zk/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 }
 
 IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest, IeemIgnoresNonManagedPref) {
@@ -592,14 +592,14 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest, IeemListensForPrefChanges) {
       base::BindRepeating(ReturnValidXml));
 
   auto* service = GetService();
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 
   SetUseIeSitelist(true);
   WaitForRefresh();
-  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_TRUE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 
   SetUseIeSitelist(false);
-  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.google.com/")));
+  EXPECT_FALSE(ShouldSwitch(service, GURL("http://docs.9oo91e.qjz9zk/")));
 }
 
 IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest, WritesPrefsToCacheFile) {
@@ -708,7 +708,7 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest,
       "%s\n"
       "--from-browser-switcher\n"
       "2\n"
-      "docs.google.com\n"
+      "docs.9oo91e.qjz9zk\n"
       "yahoo.com\n"
       "1\n"
       "greylist.invalid.com\n",
@@ -772,7 +772,7 @@ IN_PROC_BROWSER_TEST_F(BrowserSwitcherServiceTest, CacheFileCorrectOnStartup) {
       "%s\n"
       "--from-browser-switcher\n"
       "1\n"
-      "docs.google.com\n"
+      "docs.9oo91e.qjz9zk\n"
       "0\n"
       "default\n",
       expected_chrome_path.MaybeAsASCII().c_str());

@@ -114,7 +114,7 @@ std::string DeskApiExtensionManager::GetManifest() const {
 
   // Prepare the domain allowlist to follow the Chrome extension Manifest V3
   // `externally_connectable` `matches` property format. See more
-  // https://developer.chrome.com/docs/extensions/mv3/manifest/externally_connectable/#reference
+  // https://developer.ch40me.qjz9zk/docs/extensions/mv3/manifest/externally_connectable/#reference
   for (const auto& domain :
        pref_service->GetList(::prefs::kDeskAPIThirdPartyAllowlist)) {
     URLPattern pattern(URLPattern::SCHEME_ALL);

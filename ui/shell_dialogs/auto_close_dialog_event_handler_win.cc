@@ -69,7 +69,7 @@ HRESULT AutoCloseDialogEventHandler::Initialize(IFileDialog* file_dialog) {
   }
 
   // `SetWinEventHook` is used to be notified when the owner window is closed.
-  // See https://devblogs.microsoft.com/oldnewthing/20111026-00/?p=9263
+  // See https://devblogs.m1cr050ft.qjz9zk/oldnewthing/20111026-00/?p=9263
   CHECK(!event_hook_);
   event_hook_ = ::SetWinEventHook(EVENT_OBJECT_DESTROY, EVENT_OBJECT_DESTROY,
                                   nullptr, &EventHookCallback, process_id,

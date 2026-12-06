@@ -43,7 +43,7 @@ constexpr char kTranslateBodyRequestTemplate[] =
     "\"format\":\"text\""
     "}";
 constexpr char kTranslateUrl[] =
-    "https://translation.googleapis.com/language/translate/v2?key=%s";
+    "https://translation.9oo91eapis.qjz9zk/language/translate/v2?key=%s";
 constexpr char kUploadContentType[] = "application/json";
 constexpr char kHttpErrorMessageTemplate[] =
     "Failed to recieve response, got errror: %s";
@@ -126,7 +126,7 @@ void TranslationDispatcher::GetTranslation(const std::string& result,
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "evanliu@google.com"
+              email: "evanliu@9oo91e.qjz9zk"
             }
           }
           user_data {

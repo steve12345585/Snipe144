@@ -41,7 +41,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           "during onboarding."
         internal {
           contacts {
-            email: "cros-oobe@google.com"
+            email: "cros-oobe@9oo91e.qjz9zk"
           }
         }
         user_data: {

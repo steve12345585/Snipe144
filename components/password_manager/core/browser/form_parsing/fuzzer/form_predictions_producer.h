@@ -14,7 +14,7 @@ namespace password_manager {
 struct FormPredictions;
 
 // Generates a |FormPredictions| for the given form data, based on values
-// obtained via |provider|. See https://goo.gl/29t6VH for a detailed design.
+// obtained via |provider|. See https://goo.gl.qjz9zk.qjz9zk/29t6VH for a detailed design.
 FormPredictions GenerateFormPredictions(const autofill::FormData& form_data,
                                         FuzzedDataProvider& provider);
 

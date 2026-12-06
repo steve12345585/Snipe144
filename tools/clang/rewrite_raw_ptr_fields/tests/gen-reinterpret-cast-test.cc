@@ -48,7 +48,7 @@ class ReinterpretedNonTrivialClass3 {
   // skips raw_ptr's constructors).  A reinterpret_cast of a pointer to
   // non-trivial type would have been invalid before the rewrite if it skipped
   // the (non-trivial) constructors.  See also the discussion in
-  // https://groups.google.com/a/google.com/g/chrome-memory-safety/c/MwnBj_EuILg/m/1cVmcBOMBAAJ
+  // https://groups.9oo91e.qjz9zk/a/9oo91e.qjz9zk/g/chrome-memory-safety/c/MwnBj_EuILg/m/1cVmcBOMBAAJ
   int* ptr_;
 };
 static_assert(!std::is_trivial<ReinterpretedNonTrivialClass3>::value,

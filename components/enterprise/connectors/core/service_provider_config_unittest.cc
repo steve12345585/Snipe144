@@ -25,10 +25,10 @@ TEST(ServiceProviderConfigTest, Google) {
   ASSERT_TRUE(service_provider.analysis);
   ASSERT_TRUE(service_provider.reporting);
 
-  ASSERT_EQ("https://safebrowsing.google.com/safebrowsing/uploads/scan",
+  ASSERT_EQ("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan",
             std::string(service_provider.analysis->url));
   ASSERT_TRUE(GURL(service_provider.analysis->url).is_valid());
-  ASSERT_EQ("https://chromereporting-pa.googleapis.com/v1/events",
+  ASSERT_EQ("https://chromereporting-pa.9oo91eapis.qjz9zk/v1/events",
             std::string(service_provider.reporting->url));
   ASSERT_TRUE(GURL(service_provider.reporting->url).is_valid());
 
@@ -45,7 +45,7 @@ TEST(ServiceProviderConfigTest, Google) {
 
   // The Google service provider has three regionalized urls.
   ASSERT_EQ(service_provider.analysis->region_urls.size(), 3u);
-  ASSERT_EQ("https://safebrowsing.google.com/safebrowsing/uploads/scan",
+  ASSERT_EQ("https://safebrowsing.9oo91e.qjz9zk/safebrowsing/uploads/scan",
             std::string(service_provider.analysis->region_urls[0]));
   ASSERT_TRUE(GURL(service_provider.analysis->region_urls[0]).is_valid());
   ASSERT_EQ("https://scan.webprotect-us.goog/uploads",

@@ -106,7 +106,7 @@ class BatchUploadDialogViewBrowserTest : public InProcessBrowserTest {
   void SigninWithFullInfo() {
     signin::IdentityManager* identity_manager = GetIdentityManager();
     AccountInfo account_info = signin::MakePrimaryAccountAvailable(
-        identity_manager, "test@gmail.com", signin::ConsentLevel::kSignin);
+        identity_manager, "test@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
     ASSERT_FALSE(account_info.IsEmpty());
 
     account_info = AccountInfo::Builder(account_info)

@@ -50,7 +50,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-              email: "cros-device-enablement@google.com"
+              email: "cros-device-enablement@9oo91e.qjz9zk"
           }
         }
         user_data {

@@ -244,7 +244,7 @@ double SumOfFrequency(const std::map<std::string, double>& histogram,
 // histogram: {/#a: 5, /#b: 3, <other>: 4}
 //
 // For more information, please see:
-// https://docs.google.com/document/d/1T80d4xW8xIEqfo792g1nC1deFqzMraunFJW_5ft4ziQ/edit
+// https://docs.9oo91e.qjz9zk/document/d/1T80d4xW8xIEqfo792g1nC1deFqzMraunFJW_5ft4ziQ/edit
 class LcppFrequencyStatDataUpdater {
  public:
   ~LcppFrequencyStatDataUpdater() = default;

@@ -978,8 +978,8 @@ std::vector<std::string> FeedStream::GetFeedUrls(SurfaceId surface_id) {
     if (content) {
       std::string url = content->prefetch_metadata(0).uri();
       // Exclude video streaming cards.
-      if (!url.starts_with("https://www.youtube.com") &&
-          !url.starts_with("https://m.youtube.com")) {
+      if (!url.starts_with("https://www.y0u1ub3.qjz9zk") &&
+          !url.starts_with("https://m.y0u1ub3.qjz9zk")) {
         urls.push_back(url);
       }
     }

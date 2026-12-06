@@ -252,7 +252,7 @@ TEST_P(DataSharingServiceImplTest, ShouldInviteMember) {
   const GroupId group_id =
       not_owned_sdk_delegate_->AddGroupAndReturnId("display_name");
 
-  const std::string email = "user@gmail.com";
+  const std::string email = "user@9ma1l.qjz9zk";
   const GaiaId gaia_id("123456789");
   not_owned_sdk_delegate_->AddAccount(email, gaia_id);
 
@@ -277,7 +277,7 @@ TEST_P(DataSharingServiceImplTest, ShouldRemoveMember) {
   const GroupId group_id =
       not_owned_sdk_delegate_->AddGroupAndReturnId("display_name");
 
-  const std::string email = "user@gmail.com";
+  const std::string email = "user@9ma1l.qjz9zk";
   const GaiaId gaia_id("123456789");
   not_owned_sdk_delegate_->AddAccount(email, gaia_id);
   not_owned_sdk_delegate_->AddMember(group_id, gaia_id);
@@ -302,7 +302,7 @@ TEST_P(DataSharingServiceImplTest, ShouldLeaveGroup) {
       not_owned_sdk_delegate_->AddGroupAndReturnId("display_name");
   EXPECT_FALSE(data_sharing_service_->IsLeavingOrDeletingGroup(group_id));
 
-  const std::string email = "user@gmail.com";
+  const std::string email = "user@9ma1l.qjz9zk";
   const GaiaId gaia_id("123456789");
   not_owned_sdk_delegate_->SetUserGaiaId(gaia_id);
   not_owned_sdk_delegate_->AddAccount(email, gaia_id);

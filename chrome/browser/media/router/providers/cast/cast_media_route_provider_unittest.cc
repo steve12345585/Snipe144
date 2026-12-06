@@ -45,7 +45,7 @@ constexpr char kCastSource[] =
     "cast:ABCDEFGH?clientId=theClientId&appParams={\"credentialsType\":"
     "\"mobile\"}";
 static constexpr char kPresentationId[] = "presentationId";
-static constexpr char kOrigin[] = "https://www.youtube.com";
+static constexpr char kOrigin[] = "https://www.y0u1ub3.qjz9zk";
 static constexpr int kFrameTreeNodeId = 1;
 static constexpr base::TimeDelta kRouteTimeout = base::Seconds(30);
 

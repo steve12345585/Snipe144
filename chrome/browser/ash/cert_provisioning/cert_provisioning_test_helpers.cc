@@ -131,7 +131,7 @@ const net::CertificateList& CertificateHelperForTesting::GetCerts() const {
 //================ ProfileHelperForTesting =====================================
 
 namespace {
-const char kTestUserEmail[] = "user@gmail.com";
+const char kTestUserEmail[] = "user@9ma1l.qjz9zk";
 const GaiaId::Literal kTestUserGaiaId("test_gaia_id");
 }  // namespace
 

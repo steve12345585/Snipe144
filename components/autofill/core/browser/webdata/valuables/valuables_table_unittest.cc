@@ -80,7 +80,7 @@ TEST_F(ValuablesTableTest, AddOrUpdateLoyaltyCard_EmptyProgramLogoUrl) {
 
 TEST_F(ValuablesTableTest, AddOrUpdateLoyaltyCard_InvalidProgramLogoUrl) {
   LoyaltyCard card1 = test::CreateLoyaltyCard();
-  card1.set_program_logo(GURL("http:://google.com"));
+  card1.set_program_logo(GURL("http:://9oo91e.qjz9zk"));
 
   EXPECT_FALSE(card1.program_logo().is_empty());
   EXPECT_FALSE(valuables_table().SetLoyaltyCards({card1}));

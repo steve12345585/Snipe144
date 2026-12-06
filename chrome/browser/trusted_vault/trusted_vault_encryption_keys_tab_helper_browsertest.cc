@@ -336,7 +336,7 @@ class TrustedVaultEncryptionKeysTabHelperBrowserTest
   }
 
   void SetUp() override {
-    https_server()->SetCertHostnames({"accounts.google.com"});
+    https_server()->SetCertHostnames({"accounts.9oo91e.qjz9zk"});
     ASSERT_TRUE(https_server_.InitializeAndListen());
     PlatformBrowserTest::SetUp();
   }
@@ -346,7 +346,7 @@ class TrustedVaultEncryptionKeysTabHelperBrowserTest
     // server.
     command_line->AppendSwitchASCII(
         ::switches::kGaiaUrl,
-        https_server()->GetURL("accounts.google.com", "/").spec());
+        https_server()->GetURL("accounts.9oo91e.qjz9zk", "/").spec());
     PlatformBrowserTest::SetUpCommandLine(command_line);
   }
 
@@ -376,7 +376,7 @@ class TrustedVaultEncryptionKeysTabHelperBrowserTest
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldNotBindEncryptionKeysApiOnAndroid) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
@@ -434,7 +434,7 @@ void ExecJsSetClientEncryptionKeysWithMultipleKeys(
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldBindSyncEncryptionKeysApiInMainFrame) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
@@ -478,7 +478,7 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldBindClientEncryptionKeysApiInMainFrame) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
@@ -527,7 +527,7 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ClientEncryptionKeysApiShouldSetMultipleKeys) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
@@ -575,7 +575,7 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        SetPasskeysKeyInEnclaveManager) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
@@ -642,7 +642,7 @@ IN_PROC_BROWSER_TEST_F(
     TrustedVaultEncryptionKeysTabHelperBrowserTest,
     ShouldIgnoreClientEncryptionKeysForInvalidSecurityDomain) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
@@ -684,7 +684,7 @@ IN_PROC_BROWSER_TEST_F(
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldIgnoreClientEncryptionKeysWithIllformedArgs) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
@@ -724,12 +724,12 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldBindSyncEncryptionKeysApiInFencedFrame) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   ASSERT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
 
-  const GURL main_url = https_server()->GetURL("accounts.google.com",
+  const GURL main_url = https_server()->GetURL("accounts.9oo91e.qjz9zk",
                                                "/fenced_frames/title1.html");
   auto* fenced_frame_host = fenced_frame_test_helper().CreateFencedFrame(
       web_contents()->GetPrimaryMainFrame(), main_url);
@@ -764,12 +764,12 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldBindClientEncryptionKeysApiInFencedFrame) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   ASSERT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
 
-  const GURL main_url = https_server()->GetURL("accounts.google.com",
+  const GURL main_url = https_server()->GetURL("accounts.9oo91e.qjz9zk",
                                                "/fenced_frames/title1.html");
   auto* fenced_frame_host = fenced_frame_test_helper().CreateFencedFrame(
       web_contents()->GetPrimaryMainFrame(), main_url);
@@ -796,7 +796,7 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldIgnoreSyncEncryptionsKeysInIncognito) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
 
   Browser* incognito_browser =
       OpenURLOffTheRecord(browser()->profile(), initial_url);
@@ -850,7 +850,7 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldIgnoreClientEncryptionsKeysInIncognito) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
 
   Browser* incognito_browser =
       OpenURLOffTheRecord(browser()->profile(), initial_url);
@@ -908,7 +908,7 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldIgnoreRecoveryMethodInIncognito) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
 
   Browser* incognito_browser =
       OpenURLOffTheRecord(browser()->profile(), initial_url);
@@ -940,11 +940,11 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldNotSetKeysIfCallingFrameIsDeleted_364338802) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/iframe.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/iframe.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
 
   const GURL frame_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   EXPECT_TRUE(NavigateIframeToURL(web_contents(), "test", frame_url));
   content::RenderFrameHost* child_frame =
       ChildFrameAt(web_contents()->GetPrimaryMainFrame(), 0);
@@ -986,7 +986,7 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
                        ShouldPropagateUserActionTriggerForMetrics) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   content::NavigationController::LoadURLParams params(initial_url);
 
   content::TestNavigationObserver same_tab_observer(
@@ -1045,7 +1045,7 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 #endif  // !BUILDFLAG(IS_ANDROID)
 
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is created for the primary page as the origin is allowed.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
@@ -1098,13 +1098,13 @@ IN_PROC_BROWSER_TEST_F(TrustedVaultEncryptionKeysTabHelperBrowserTest,
 
   base::HistogramTester histogram_tester;
   const GURL signin_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), signin_url));
   // EncryptionKeysApi is created for the primary page.
   EXPECT_TRUE(HasEncryptionKeysApi(web_contents()->GetPrimaryMainFrame()));
 
   const GURL prerendering_url =
-      https_server()->GetURL("accounts.google.com", "/simple.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/simple.html");
 
   content::FrameTreeNodeId host_id =
       prerender_helper().AddPrerender(prerendering_url);
@@ -1183,7 +1183,7 @@ IN_PROC_BROWSER_TEST_F(
     TrustedVaultEncryptionKeysTabHelperWithoutAllowedOriginBrowserTest,
     ShouldNotBindEncryptionKeys) {
   const GURL initial_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(content::NavigateToURL(web_contents(), initial_url));
   // EncryptionKeysApi is NOT created for the primary page as the origin is
   // disallowed.

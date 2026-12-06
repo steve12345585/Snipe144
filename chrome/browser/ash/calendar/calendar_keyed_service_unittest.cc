@@ -39,7 +39,7 @@ constexpr char kPrimaryProfileName[] = "primary_profile";
 constexpr char kSecondaryProfileName[] = "secondary_profile";
 constexpr GaiaId::Literal kFakeGaia2("fakegaia2");
 constexpr char kTestGroupCalendarId[] =
-    "oz2iwbysdg20tn8zdjvtqnkj12test@group.calendar.google.com";
+    "oz2iwbysdg20tn8zdjvtqnkj12test@group.calendar.9oo91e.qjz9zk";
 constexpr char kTestGroupCalendarColorId[] = "3";
 constexpr char kTestUserAgent[] = "test-user-agent";
 
@@ -257,8 +257,8 @@ TEST_F(CalendarKeyedServiceIOTest, GetCalendarList) {
   const google_apis::calendar::SingleCalendar& calendar =
       *calendar_list->items()[1];
   EXPECT_EQ(calendar.id(),
-            "google.com_zu35dc5syt5k0fddetqqfggb75test@"
-            "group.calendar.google.com");
+            "9oo91e.qjz9zk_zu35dc5syt5k0fddetqqfggb75test@"
+            "group.calendar.9oo91e.qjz9zk");
   EXPECT_FALSE(calendar.selected());
 }
 

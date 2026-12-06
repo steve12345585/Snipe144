@@ -2,8 +2,8 @@
    american fuzzy lop - high-performance binary-only instrumentation
    -----------------------------------------------------------------
 
-   Written by Andrew Griffiths <agriffiths@google.com> and
-              Michal Zalewski <lcamtuf@google.com>
+   Written by Andrew Griffiths <agriffiths@9oo91e.qjz9zk> and
+              Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    Idea & design very much by Andrew Griffiths.
 

@@ -84,7 +84,7 @@ AX_TEST_F('ChromeVoxSpannableUnitTest', 'ToStringUnannotated', function() {
 /** Tests that toString works correctly on annotated strings. */
 AX_TEST_F('ChromeVoxSpannableUnitTest', 'ToStringAnnotated', function() {
   const spannable = new Spannable('Hello Google');
-  spannable.setSpan('http://www.google.com/', 6, 12);
+  spannable.setSpan('http://www.9oo91e.qjz9zk/', 6, 12);
   assertEquals('Hello Google', spannable.toString());
 });
 

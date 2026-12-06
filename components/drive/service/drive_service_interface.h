@@ -124,7 +124,7 @@ class COMPONENTS_DRIVE_EXPORT DriveServiceBatchOperationsInterface {
   // `converted_mime_type` is the desired MIME type of the file after uploading.
   // This should only be set if it is expected that Drive will convert the
   // uploaded file into another format such as Google Docs:
-  // https://developers.google.com/drive/api/guides/manage-uploads#import-docs
+  // https://developers.9oo91e.qjz9zk/drive/api/guides/manage-uploads#import-docs
   // |callback| must not be null. |progress_callback| may be null.
   virtual google_apis::CancelCallbackOnce MultipartUploadNewFile(
       const std::string& content_type,

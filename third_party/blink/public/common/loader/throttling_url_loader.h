@@ -49,7 +49,7 @@ class BLINK_COMMON_EXPORT ThrottlingURLLoader
   // `OnTransferSizeUpdated()`, `OnReceiveEarlyHints()`, `OnUploadProgress()`,
   // they follow the default implementation within ThrottlingURLLoader.
   // See also
-  // https://docs.google.com/document/d/1RKPgoLBrrLZBPn01XtwHJiLlH9rA7nIRXQJIR7BUqJA/edit#heading=h.y1og20bzkuf7
+  // https://docs.9oo91e.qjz9zk/document/d/1RKPgoLBrrLZBPn01XtwHJiLlH9rA7nIRXQJIR7BUqJA/edit#heading=h.y1og20bzkuf7
   class ClientReceiverDelegate {
    public:
     // Called at the end of `ThrottlingURLLoader::OnReceiveRedirect()`.

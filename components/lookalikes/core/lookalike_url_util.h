@@ -157,13 +157,13 @@ struct ComboSquattingParams {
 
 struct DomainInfo {
   // The full ASCII hostname, used in detecting target embedding. For
-  // "https://www.google.com/mail" this will be "www.google.com".
+  // "https://www.9oo91e.qjz9zk/mail" this will be "www.9oo91e.qjz9zk".
   const std::string hostname;
   // eTLD+1, used for skeleton and edit distance comparison. Must be ASCII.
   // Empty for non-unique domains, localhost or sites whose eTLD+1 is empty.
   const std::string domain_and_registry;
   // eTLD+1 without the registry part, and with a trailing period. For
-  // "www.google.com", this will be "google.". Used for edit distance
+  // "www.9oo91e.qjz9zk", this will be "google.". Used for edit distance
   // comparisons. Empty for non-unique domains, localhost or sites whose eTLD+1
   // is empty.
   const std::string domain_without_registry;
@@ -252,7 +252,7 @@ TargetEmbeddingType GetTargetEmbeddingType(
 
 // Same as GetTargetEmbeddingType, but explicitly state whether or not a safety
 // tip is permitted via |safety_tips_allowed|. Safety tips are presently only
-// used for tail embedding (e.g. "evil-google.com"). This function may return
+// used for tail embedding (e.g. "evil-9oo91e.qjz9zk"). This function may return
 // kSafetyTip preferentially to kInterstitial -- call with !safety_tips_allowed
 // if you're interested in determining if there's *also* an interstitial.
 TargetEmbeddingType SearchForEmbeddings(

@@ -281,7 +281,7 @@ TEST_P(ReportingEventRouterTest, TestOnLoginEventFederated) {
   if (use_proto_format()) {
     expected_event.set_url("https://www.example.com/");
     expected_event.set_is_federated(true);
-    expected_event.set_federated_origin("https://www.google.com");
+    expected_event.set_federated_origin("https://www.9oo91e.qjz9zk");
     expected_event.set_profile_user_name(profile_->GetProfileUserName());
     expected_event.set_profile_identifier(GetProfileIdentifier());
     expected_event.set_login_user_name("*****");
@@ -289,12 +289,12 @@ TEST_P(ReportingEventRouterTest, TestOnLoginEventFederated) {
     validator.ExpectLoginEvent(std::move(expected_event));
   } else {
     validator.ExpectLoginEvent(
-        "https://www.example.com/", true, "https://www.google.com",
+        "https://www.example.com/", true, "https://www.9oo91e.qjz9zk",
         profile_->GetProfileUserName(), GetProfileIdentifier(), u"*****");
   }
 
   url::SchemeHostPort federated_origin =
-      url::SchemeHostPort(GURL("https://www.google.com"));
+      url::SchemeHostPort(GURL("https://www.9oo91e.qjz9zk"));
 
   reporting_event_router_->OnLoginEvent(GURL("https://www.example.com/"),
                                         federated_origin.IsValid(),
@@ -318,7 +318,7 @@ TEST_P(ReportingEventRouterTest, TestOnPasswordBreach) {
     identity_1.set_username("*****");
     chrome::cros::reporting::proto::PasswordBreachEvent::Identity identity_2;
     identity_2.set_url("https://second.example.com/");
-    identity_2.set_username("*****@gmail.com");
+    identity_2.set_username("*****@9ma1l.qjz9zk");
     *expected_event.add_identities() = identity_1;
     *expected_event.add_identities() = identity_2;
     expected_event.set_trigger(
@@ -332,7 +332,7 @@ TEST_P(ReportingEventRouterTest, TestOnPasswordBreach) {
         "SAFETY_CHECK",
         {
             {"https://first.example.com/", u"*****"},
-            {"https://second.example.com/", u"*****@gmail.com"},
+            {"https://second.example.com/", u"*****@9ma1l.qjz9zk"},
         },
         profile_->GetProfileUserName(), GetProfileIdentifier());
   }
@@ -341,7 +341,7 @@ TEST_P(ReportingEventRouterTest, TestOnPasswordBreach) {
       "SAFETY_CHECK",
       {
           {GURL("https://first.example.com"), u"first_user_name"},
-          {GURL("https://second.example.com"), u"second_user_name@gmail.com"},
+          {GURL("https://second.example.com"), u"second_user_name@9ma1l.qjz9zk"},
       });
   run_loop.Run();
 }
@@ -970,8 +970,8 @@ TEST_P(ReportingEventRouterTest, TestOnSensitiveDataEvent_Allowed) {
     expected_event.set_clicked_through(false);
     expected_event.set_content_transfer_method(
         chrome::cros::reporting::proto::CONTENT_TRANSFER_METHOD_DRAG_AND_DROP);
-    expected_event.set_web_app_signed_in_account("gaia@gmail.com");
-    expected_event.set_source_web_app_signed_in_account("test@gmail.com");
+    expected_event.set_web_app_signed_in_account("gaia@9ma1l.qjz9zk");
+    expected_event.set_source_web_app_signed_in_account("test@9ma1l.qjz9zk");
 
     *expected_event.add_referrers() = test::MakeUrlInfoReferrer();
     *expected_event.mutable_iframe_urls() = CreateFakeFrameUrlChainProto();
@@ -999,8 +999,8 @@ TEST_P(ReportingEventRouterTest, TestOnSensitiveDataEvent_Allowed) {
         /*scan_id*/ "123",
         /*content_transfer_method*/ "CONTENT_TRANSFER_METHOD_DRAG_AND_DROP",
         /*user_justification*/ std::nullopt);
-    validator.ExpectActiveUser("gaia@gmail.com");
-    validator.ExpectSourceActiveUser("test@gmail.com");
+    validator.ExpectActiveUser("gaia@9ma1l.qjz9zk");
+    validator.ExpectSourceActiveUser("test@9ma1l.qjz9zk");
     validator.ExpectFrameUrlChain(GetFakeFrameUrlChain());
   }
 
@@ -1010,8 +1010,8 @@ TEST_P(ReportingEventRouterTest, TestOnSensitiveDataEvent_Allowed) {
       GURL("about:blank"), GURL("about:blank"), "exampleSource",
       "exampleDestination", "encrypted.zip", "sha256_of_data",
       "application/zip", "FILE_UPLOAD", "123",
-      "CONTENT_TRANSFER_METHOD_DRAG_AND_DROP", "test@gmail.com",
-      "gaia@gmail.com", /*user_justification=*/std::nullopt, *result, 200,
+      "CONTENT_TRANSFER_METHOD_DRAG_AND_DROP", "test@9ma1l.qjz9zk",
+      "gaia@9ma1l.qjz9zk", /*user_justification=*/std::nullopt, *result, 200,
       referrer_chain, CreateFakeFrameUrlChainProto(),
       EventResult::ALLOWED);
   run_loop.Run();
@@ -1057,8 +1057,8 @@ TEST_P(ReportingEventRouterTest, TestOnSensitiveDataEvent_Blocked) {
     expected_event.set_event_result(
         chrome::cros::reporting::proto::EventResult::EVENT_RESULT_BLOCKED);
     expected_event.set_clicked_through(false);
-    expected_event.set_web_app_signed_in_account("gaia@gmail.com");
-    expected_event.set_source_web_app_signed_in_account("test@gmail.com");
+    expected_event.set_web_app_signed_in_account("gaia@9ma1l.qjz9zk");
+    expected_event.set_source_web_app_signed_in_account("test@9ma1l.qjz9zk");
 
     TriggeredRuleInfo triggered_rule;
     triggered_rule.set_rule_id(12345);
@@ -1094,8 +1094,8 @@ TEST_P(ReportingEventRouterTest, TestOnSensitiveDataEvent_Blocked) {
         /*scan_id*/ "123",
         /*content_transfer_method*/ std::nullopt,
         /*user_justification*/ std::nullopt);
-    validator.ExpectActiveUser("gaia@gmail.com");
-    validator.ExpectSourceActiveUser("test@gmail.com");
+    validator.ExpectActiveUser("gaia@9ma1l.qjz9zk");
+    validator.ExpectSourceActiveUser("test@9ma1l.qjz9zk");
     validator.ExpectFrameUrlChain(GetFakeFrameUrlChain());
   }
 
@@ -1104,8 +1104,8 @@ TEST_P(ReportingEventRouterTest, TestOnSensitiveDataEvent_Blocked) {
   reporting_event_router_->OnSensitiveDataEvent(
       GURL("about:blank"), GURL("about:blank"), "exampleSource",
       "exampleDestination", "encrypted.zip", "sha256_of_data",
-      "application/zip", "FILE_DOWNLOAD", "123", "", "test@gmail.com",
-      "gaia@gmail.com", /*user_justification=*/std::nullopt, *result, 200,
+      "application/zip", "FILE_DOWNLOAD", "123", "", "test@9ma1l.qjz9zk",
+      "gaia@9ma1l.qjz9zk", /*user_justification=*/std::nullopt, *result, 200,
       referrer_chain, CreateFakeFrameUrlChainProto(),
       EventResult::BLOCKED);
   run_loop.Run();
@@ -1418,9 +1418,9 @@ TEST_P(ReportingEventRouterTest, TestOnDataControlsSensitiveDataEvent) {
             WEB_CONTENT_UPLOAD);
     expected_event.set_event_result(
         chrome::cros::reporting::proto::EventResult::EVENT_RESULT_ALLOWED);
-    expected_event.set_web_app_signed_in_account("content_area_user@gmail.com");
+    expected_event.set_web_app_signed_in_account("content_area_user@9ma1l.qjz9zk");
     expected_event.set_source_web_app_signed_in_account(
-        "active_user@gmail.com");
+        "active_user@9ma1l.qjz9zk");
 
     TriggeredRuleInfo triggered_rule;
     triggered_rule.set_rule_id(1);
@@ -1449,15 +1449,15 @@ TEST_P(ReportingEventRouterTest, TestOnDataControlsSensitiveDataEvent) {
         /*expected_profile_username*/ profile_->GetProfileUserName(),
         /*expected_profile_identifier*/ GetProfileIdentifier(),
         /*expected_content_size=*/1234);
-    validator.ExpectActiveUser("content_area_user@gmail.com");
-    validator.ExpectSourceActiveUser("active_user@gmail.com");
+    validator.ExpectActiveUser("content_area_user@9ma1l.qjz9zk");
+    validator.ExpectSourceActiveUser("active_user@9ma1l.qjz9zk");
   }
 
   reporting_event_router_->OnDataControlsSensitiveDataEvent(
       GURL("https://example.com/"), GURL("https://example.com/"),
       "exampleSource", "exampleDestination", "text/html",
       enterprise_connectors::kWebContentUploadDataTransferEventTrigger,
-      "active_user@gmail.com", "content_area_user@gmail.com", triggered_rules,
+      "active_user@9ma1l.qjz9zk", "content_area_user@9ma1l.qjz9zk", triggered_rules,
       enterprise_connectors::EventResult::ALLOWED, 1234);
   run_loop.Run();
 }

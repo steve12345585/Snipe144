@@ -39,7 +39,7 @@ class _JetStream2Base(press._PressBenchmark):  # pylint:disable=protected-access
 
 
 @benchmark.Info(
-    emails=['vahl@chromium.org', 'cbruni@chromium.org'],
+    emails=['vahl@ch40m1um.qjz9zk', 'cbruni@ch40m1um.qjz9zk'],
     component='Blink>JavaScript',
     documentation_url='https://browserbench.org/JetStream2.0/in-depth.html')
 class JetStream20(_JetStream2Base):
@@ -53,7 +53,7 @@ class JetStream20(_JetStream2Base):
 
 
 @benchmark.Info(
-    emails=['vahl@chromium.org', 'cbruni@chromium.org'],
+    emails=['vahl@ch40m1um.qjz9zk', 'cbruni@ch40m1um.qjz9zk'],
     component='Blink>JavaScript',
     documentation_url='https://browserbench.org/JetStream2.1/in-depth.html')
 class JetStream21(_JetStream2Base):
@@ -67,7 +67,7 @@ class JetStream21(_JetStream2Base):
 
 
 @benchmark.Info(
-    emails=['vahl@chromium.org', 'cbruni@chromium.org'],
+    emails=['vahl@ch40m1um.qjz9zk', 'cbruni@ch40m1um.qjz9zk'],
     component='Blink>JavaScript',
     documentation_url='https://browserbench.org/JetStream2.2/in-depth.html')
 class JetStream22(_JetStream2Base):
@@ -82,7 +82,7 @@ class JetStream22(_JetStream2Base):
 
 
 @benchmark.Info(
-    emails=['vahl@chromium.org', 'cbruni@chromium.org'],
+    emails=['vahl@ch40m1um.qjz9zk', 'cbruni@ch40m1um.qjz9zk'],
     component='Blink>JavaScript',
     documentation_url='https://browserbench.org/JetStream2.0/in-depth.html')
 class JetStream2(_JetStream2Base):
@@ -96,7 +96,7 @@ class JetStream2(_JetStream2Base):
 
 
 @benchmark.Info(
-    emails=['omerkatz@chromium.org'],
+    emails=['omerkatz@ch40m1um.qjz9zk'],
     component='Blink>JavaScript>GarbageCollection',
     documentation_url='https://browserbench.org/JetStream2.0/in-depth.html')
 class JetStream2MinorMS(JetStream2):
@@ -113,7 +113,7 @@ class JetStream2MinorMS(JetStream2):
 
 
 @benchmark.Info(
-    emails=['vahl@chromium.org', 'cbruni@chromium.org'],
+    emails=['vahl@ch40m1um.qjz9zk', 'cbruni@ch40m1um.qjz9zk'],
     component='Blink>JavaScript',
     documentation_url='https://browserbench.org/JetStream2.0/in-depth.html')
 class JetStream2NoFieldTrial(JetStream2):

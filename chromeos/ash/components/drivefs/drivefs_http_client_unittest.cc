@@ -138,7 +138,7 @@ network::mojom::URLResponseHeadPtr CreateURLResponseHead(
 }
 
 TEST_F(DriveFsHttpClientTest, RequestHandlesRequestData) {
-  constexpr char kTestURL[] = "https://drive.google.com";
+  constexpr char kTestURL[] = "https://drive.9oo91e.qjz9zk";
   constexpr std::string_view kTestRequestData = "Test Request Data";
   const HttpHeadersInitializerList kTestRequestHeaders = {
       {"Test-Request-Header", "Test-Value"},
@@ -183,7 +183,7 @@ TEST_F(DriveFsHttpClientTest, RequestHandlesRequestData) {
 }
 
 TEST_F(DriveFsHttpClientTest, RequestHandlesResponseData) {
-  constexpr char kTestURL[] = "https://drive.google.com";
+  constexpr char kTestURL[] = "https://drive.9oo91e.qjz9zk";
   constexpr std::string_view kTestResponseData = "Test Response Data";
   const HttpHeadersInitializerList kTestResponseHeaders = {
       {"Test-Response-Header", "Test-Value"},
@@ -217,11 +217,11 @@ TEST_F(DriveFsHttpClientTest, RequestHandlesResponseData) {
 }
 
 TEST_F(DriveFsHttpClientTest, RequestCancelledOnRedirect) {
-  constexpr char kTestURL[] = "https://drive.google.com";
+  constexpr char kTestURL[] = "https://drive.9oo91e.qjz9zk";
   // Populate the URLLoaderFactory with a redirect.
   net::RedirectInfo redirect;
   redirect.status_code = 301;
-  redirect.new_url = GURL("https://not_a_virus.google.com/");
+  redirect.new_url = GURL("https://not_a_virus.9oo91e.qjz9zk/");
   network::TestURLLoaderFactory::Redirects redirects;
   redirects.push_back({redirect, network::mojom::URLResponseHead::New()});
   test_url_loader_factory_.AddResponse(

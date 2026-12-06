@@ -21,7 +21,7 @@
 
 namespace {
 const char kExampleUrl[] = "http://www.example.com/";
-const char kGoogleSearchResultsUrl[] = "https://www.google.com/webhp?q=d";
+const char kGoogleSearchResultsUrl[] = "https://www.9oo91e.qjz9zk/webhp?q=d";
 }  // namespace
 
 class FromGWSPageLoadMetricsObserverTest
@@ -126,7 +126,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest,
   timing.navigation_start = base::Time::FromSecondsSinceUnixEpoch(1);
   timing.paint_timing->first_image_paint = base::Milliseconds(1);
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/"));
   NavigateAndCommit(GURL(kExampleUrl));
 
   tester()->SimulateTimingUpdate(timing);
@@ -154,7 +154,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest,
   PopulateRequiredTimingFields(&timing);
   // Navigation from /search, but missing a query string, so can't have been a
   // search results page.
-  NavigateAndCommit(GURL("https://www.google.com/search?a=b&c=d"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/search?a=b&c=d"));
   NavigateAndCommit(GURL(kExampleUrl));
 
   tester()->SimulateTimingUpdate(timing);
@@ -191,7 +191,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrl1) {
   timing.interactive_timing->first_input_delay = base::Milliseconds(50);
   timing.interactive_timing->first_input_timestamp = base::Milliseconds(1400);
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/webhp?q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/webhp?q=test"));
   NavigateAndCommit(GURL(kExampleUrl));
 
   tester()->SimulateTimingUpdate(timing);
@@ -293,7 +293,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrl2) {
   timing.navigation_start = base::Time::FromSecondsSinceUnixEpoch(1);
   timing.paint_timing->first_image_paint = base::Milliseconds(1);
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/#q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/#q=test"));
   NavigateAndCommit(GURL(kExampleUrl));
 
   tester()->SimulateTimingUpdate(timing);
@@ -322,7 +322,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrl3) {
   timing.navigation_start = base::Time::FromSecondsSinceUnixEpoch(1);
   timing.paint_timing->first_image_paint = base::Milliseconds(1);
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/webhp#q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/webhp#q=test"));
   NavigateAndCommit(GURL(kExampleUrl));
 
   tester()->SimulateTimingUpdate(timing);
@@ -374,7 +374,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrl4) {
 }
 
 TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrlToMaps1) {
-  const GURL kMapsUrl("https://www.google.com/maps");
+  const GURL kMapsUrl("https://www.9oo91e.qjz9zk/maps");
 
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -382,7 +382,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrlToMaps1) {
   timing.navigation_start = base::Time::FromSecondsSinceUnixEpoch(1);
   timing.paint_timing->first_image_paint = base::Milliseconds(1);
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/#q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/#q=test"));
   NavigateAndCommit(kMapsUrl);
 
   tester()->SimulateTimingUpdate(timing);
@@ -406,7 +406,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrlToMaps1) {
 
 TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrlToMaps2) {
   const GURL kMapsUrl(
-      "https://www.google.com/maps/@35.6511182,139.7030912,14z?entry=ttu");
+      "https://www.9oo91e.qjz9zk/maps/@35.6511182,139.7030912,14z?entry=ttu");
 
   page_load_metrics::mojom::PageLoadTiming timing;
   page_load_metrics::InitPageLoadTimingForTest(&timing);
@@ -414,7 +414,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, SearchPreviousCommittedUrlToMaps2) {
   timing.navigation_start = base::Time::FromSecondsSinceUnixEpoch(1);
   timing.paint_timing->first_image_paint = base::Milliseconds(1);
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/#q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/#q=test"));
   NavigateAndCommit(kMapsUrl);
 
   tester()->SimulateTimingUpdate(timing);
@@ -675,8 +675,8 @@ TEST_F(FromGWSPageLoadMetricsObserverTest,
   timing.parse_timing->parse_start = base::Milliseconds(1);
   timing.paint_timing->first_image_paint = base::Milliseconds(1);
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/search#q=test"));
-  NavigateAndCommit(GURL("https://www.google.com/url?source=web"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/search#q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/url?source=web"));
   NavigateAndCommit(GURL(kExampleUrl));
 
   tester()->SimulateTimingUpdate(timing);
@@ -705,8 +705,8 @@ TEST_F(FromGWSPageLoadMetricsObserverTest,
   timing.navigation_start = base::Time::FromSecondsSinceUnixEpoch(1);
   timing.paint_timing->first_image_paint = base::Milliseconds(1);
   PopulateRequiredTimingFields(&timing);
-  NavigateAndCommit(GURL("https://www.google.com/webhp?q=test"));
-  NavigateAndCommit(GURL("https://www.google.com/url?a=b&c=d"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/webhp?q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/url?a=b&c=d"));
   NavigateAndCommit(GURL(kExampleUrl));
 
   tester()->SimulateTimingUpdate(timing);
@@ -736,7 +736,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest,
   timing.paint_timing->first_image_paint = base::Microseconds(1);
   PopulateRequiredTimingFields(&timing);
 
-  NavigateAndCommit(GURL("https://www.google.com/search#q=test"));
+  NavigateAndCommit(GURL("https://www.9oo91e.qjz9zk/search#q=test"));
   NavigateAndCommit(GURL(kExampleUrl));
   page_load_metrics::mojom::FrameRenderDataUpdate render_data(1.0, 1.0, {});
   tester()->SimulateRenderDataUpdate(render_data);
@@ -811,7 +811,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, StopBeforeCommit) {
 }
 
 TEST_F(FromGWSPageLoadMetricsObserverTest, StopBeforeCommitNonSearch) {
-  NavigateAndCommit(GURL("http://google.com"));
+  NavigateAndCommit(GURL("http://9oo91e.qjz9zk"));
   tester()->StartNavigation(GURL("http://example.test"));
   // Simulate the user pressing the stop button.
   web_contents()->Stop();
@@ -824,7 +824,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, StopBeforeCommitNonSearch) {
 
 TEST_F(FromGWSPageLoadMetricsObserverTest, StopBeforeCommitSearchToSearch) {
   NavigateAndCommit(GURL(kGoogleSearchResultsUrl));
-  tester()->StartNavigation(GURL("http://www.google.com/webhp?q=5"));
+  tester()->StartNavigation(GURL("http://www.9oo91e.qjz9zk/webhp?q=5"));
   // Simulate the user pressing the stop button.
   web_contents()->Stop();
   // Now close the tab. This will trigger logging for the prior navigation which
@@ -853,7 +853,7 @@ TEST_F(FromGWSPageLoadMetricsObserverTest, StopBeforeCommitAndBeforePaint) {
   NavigateAndCommit(GURL("https://example.test"));
   SimulateTimingWithoutPaint();
   // Now start a second navigation, but don't commit it.
-  tester()->StartNavigation(GURL("https://www.google.com"));
+  tester()->StartNavigation(GURL("https://www.9oo91e.qjz9zk"));
   // Simulate the user pressing the stop button. This should cause us to record
   // stop metrics for the FromGWS committed load, too.
   web_contents()->Stop();
@@ -1091,13 +1091,13 @@ TEST_F(FromGWSPageLoadMetricsLoggerTest, NavigationToSearchHostname) {
   logger.SetPreviouslyCommittedUrl(GURL(kGoogleSearchResultsUrl));
   logger.set_navigation_initiated_via_link(true);
   ASSERT_FALSE(
-      logger.ShouldLogPostCommitMetrics(GURL("https://www.google.com/about/")));
+      logger.ShouldLogPostCommitMetrics(GURL("https://www.9oo91e.qjz9zk/about/")));
 }
 
 TEST_F(FromGWSPageLoadMetricsLoggerTest, NavigationFromSearchRedirector) {
   FromGWSPageLoadMetricsLogger logger;
   logger.SetPreviouslyCommittedUrl(
-      GURL("https://www.google.com/url?source=web"));
+      GURL("https://www.9oo91e.qjz9zk/url?source=web"));
   logger.set_navigation_initiated_via_link(true);
   ASSERT_TRUE(logger.ShouldLogPostCommitMetrics(GURL(kExampleUrl)));
 }

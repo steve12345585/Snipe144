@@ -1044,7 +1044,7 @@ optimization_guide::proto::AXRole AXRoleToProto(ax::mojom::Role role) {
 
 proto::Any AnyWrapProto(const google::protobuf::MessageLite& m) {
   optimization_guide::proto::Any any;
-  any.set_type_url(base::StrCat({"type.googleapis.com/", m.GetTypeName()}));
+  any.set_type_url(base::StrCat({"type.9oo91eapis.qjz9zk/", m.GetTypeName()}));
   m.SerializeToString(any.mutable_value());
   return any;
 }

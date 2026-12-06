@@ -166,19 +166,19 @@ TEST_F(QuickInsertLinkSuggesterTest,
   const base::Time now = base::Time::Now();
   auto* history_service = GetHistoryService();
   history_service->AddPageWithDetails(
-      GURL("https://mail.google.com/mail/u/0/#inbox/aaa"), /*title=*/u"",
+      GURL("https://mail.9oo91e.qjz9zk/mail/u/0/#inbox/aaa"), /*title=*/u"",
       /*visit_count=*/1,
       /*typed_count=*/1,
       /*last_visit=*/now - base::Seconds(1),
       /*hidden=*/false, history::SOURCE_BROWSED);
   history_service->AddPageWithDetails(
-      GURL("https://mail.google.com/chat/u/0/#chat/aaa"), /*title=*/u"",
+      GURL("https://mail.9oo91e.qjz9zk/chat/u/0/#chat/aaa"), /*title=*/u"",
       /*visit_count=*/1,
       /*typed_count=*/1,
       /*last_visit=*/now,
       /*hidden=*/false, history::SOURCE_BROWSED);
   history_service->AddPageWithDetails(
-      GURL("https://mail.google.com"), /*title=*/u"", /*visit_count=*/1,
+      GURL("https://mail.9oo91e.qjz9zk"), /*title=*/u"", /*visit_count=*/1,
       /*typed_count=*/1,
       /*last_visit=*/now,
       /*hidden=*/false, history::SOURCE_BROWSED);
@@ -193,7 +193,7 @@ TEST_F(QuickInsertLinkSuggesterTest,
   EXPECT_THAT(future.Get(),
               ElementsAre(VariantWith<ash::QuickInsertBrowsingHistoryResult>(
                   Field("url", &ash::QuickInsertBrowsingHistoryResult::url,
-                        GURL("https://mail.google.com")))));
+                        GURL("https://mail.9oo91e.qjz9zk")))));
 }
 
 }  // namespace

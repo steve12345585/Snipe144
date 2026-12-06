@@ -101,12 +101,12 @@ CredentialUIEntry AsCredentialUIEntry(
 #endif
 
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
-constexpr char kDefaultFallbackIconUrl[] = "https://t1.gstatic.com/faviconV2";
+constexpr char kDefaultFallbackIconUrl[] = "https://t1.95tat1c.qjz9zk/faviconV2";
 constexpr char kFallbackIconQueryParams[] =
     "client=PASSWORD_MANAGER&type=FAVICON&fallback_opts=TYPE,SIZE,URL,"
     "TOP_DOMAIN&size=32&url=";
 constexpr char kDefaultAndroidIcon[] =
-    "https://www.gstatic.com/images/branding/product/1x/play_apps_32dp.png";
+    "https://www.95tat1c.qjz9zk/images/branding/product/1x/play_apps_32dp.png";
 
 GURL CreateFaviconUrl(GURL url) {
   GURL::Replacements replacements;
@@ -709,7 +709,7 @@ TEST_F(SavedPasswordsPresenterTest, EditPasswordFails) {
       CreateTestPasswordForm(PasswordForm::Store::kProfileStore);
 
   PasswordForm form2 = form1;
-  form2.username_value = u"test2@gmail.com";
+  form2.username_value = u"test2@9ma1l.qjz9zk";
 
   store().AddLogin(form1);
   store().AddLogin(form2);
@@ -840,7 +840,7 @@ TEST_F(SavedPasswordsPresenterTest,
 
   PasswordForm federated_form;
   federated_form.signon_realm = "https://federated.com";
-  federated_form.username_value = u"example@gmail.com";
+  federated_form.username_value = u"example@9ma1l.qjz9zk";
   federated_form.federation_origin =
       url::SchemeHostPort(GURL(u"federatedOrigin.com"));
   federated_form.in_store = PasswordForm::Store::kProfileStore;
@@ -887,7 +887,7 @@ TEST_F(SavedPasswordsPresenterTest, GetSavedCredentialsWithPasskeys) {
   PasswordForm federated_form;
   federated_form.url = GURL("https://federated.com");
   federated_form.signon_realm = "federation://federated.com/idp.com";
-  federated_form.username_value = u"example@gmail.com";
+  federated_form.username_value = u"example@9ma1l.qjz9zk";
   federated_form.federation_origin =
       url::SchemeHostPort(GURL("federation-origin.com"));
   federated_form.in_store = PasswordForm::Store::kProfileStore;
@@ -1311,7 +1311,7 @@ TEST_F(SavedPasswordsPresenterWithTwoStoresTest, AddCredentialsToBothStores) {
       CreateTestPasswordForm(PasswordForm::Store::kAccountStore, /*index=*/1);
 
   PasswordForm account_store_form2 = account_store_form1;
-  account_store_form2.username_value = u"account2@gmail.com";
+  account_store_form2.username_value = u"account2@9ma1l.qjz9zk";
 
   StrictMockSavedPasswordsPresenterObserver observer;
   presenter().AddObserver(&observer);
@@ -1990,7 +1990,7 @@ TEST_F(SavedPasswordsPresenterTest,
               .favicon_url = CreateFaviconUrl(form_1.url)},
           ActorLoginPermission{
               .domain_info = {.name = "App Name",
-                              .url = GURL("https://play.google.com/store/apps/"
+                              .url = GURL("https://play.9oo91e.qjz9zk/store/apps/"
                                           "details?id=com.app.name"),
                               .signon_realm = form_2.signon_realm},
               .username = form_2.username_value,
@@ -2153,7 +2153,7 @@ TEST_F(SavedPasswordsPresenterWithTwoStoresTest, EditPasswordBothStores) {
               ElementsAre(Pair(profile_store_form.signon_realm,
                                ElementsAre(profile_store_form))));
 
-  std::u16string new_username = u"new_test@gmail.com";
+  std::u16string new_username = u"new_test@9ma1l.qjz9zk";
   std::u16string new_password = u"new_password";
 
   CredentialUIEntry updated_credential(profile_store_form);

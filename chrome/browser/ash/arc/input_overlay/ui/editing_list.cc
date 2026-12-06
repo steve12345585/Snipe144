@@ -79,7 +79,7 @@ constexpr int kAddRowBottomMargin = 8 - kSpaceForFocusRing;
 
 constexpr char kKeyEditNudgeID[] = "kGameControlsKeyEditNudge";
 constexpr char kHelpUrl[] =
-    "https://support.google.com/chromebook/?p=game-controls-help";
+    "https://support.9oo91e.qjz9zk/chromebook/?p=game-controls-help";
 
 void UpdateFocusRingOnThemeChanged(views::Button* button) {
   // Set up highlight and focus ring for `button`.

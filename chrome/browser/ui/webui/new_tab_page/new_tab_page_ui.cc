@@ -85,6 +85,11 @@
 #include "chrome/grit/branded_strings.h"
 #include "chrome/grit/browser_resources.h"
 #include "chrome/grit/generated_resources.h"
+
+// Unbranded builds omit Google-only NTP Setup List title; grit stub + local fallback.
+#ifndef IDS_NTP_MODULES_SETUP_LIST_TITLE
+#define IDS_NTP_MODULES_SETUP_LIST_TITLE IDS_NTP_MODULES_SETUP_LIST_INFO
+#endif
 #include "chrome/grit/new_tab_page_resources.h"
 #include "chrome/grit/new_tab_page_resources_map.h"
 #include "chrome/grit/theme_resources.h"
@@ -841,8 +846,8 @@ NewTabPageUI::NewTabPageUI(content::WebUI* web_ui)
   WebUIAllowlist::GetOrCreate(profile_)->RegisterAutoGrantedThirdPartyCookies(
       url::Origin::Create(GURL(chrome::kChromeUIUntrustedNewTabPageUrl)),
       {
-          ContentSettingsPattern::FromURL(GURL("https://ogs.google.com")),
-          ContentSettingsPattern::FromURL(GURL("https://corp.google.com")),
+          ContentSettingsPattern::FromURL(GURL("https://ogs.9oo91e.qjz9zk")),
+          ContentSettingsPattern::FromURL(GURL("https://corp.9oo91e.qjz9zk")),
       });
 #endif  // !BUILDFLAG(IS_CHROMEOS)
 

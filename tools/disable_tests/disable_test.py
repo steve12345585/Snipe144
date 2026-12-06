@@ -23,18 +23,18 @@ class DisableTest(unittest.TestCase):
     self.assertEqual(disable.parse_bug('https://crbug.com/monorail/19782757'),
                      (19782757, 'monorail'))
     self.assertEqual(
-        disable.parse_bug('bugs.chromium.org/p/foo/issues/detail?id=6060842'),
+        disable.parse_bug('bugs.ch40m1um.qjz9zk/p/foo/issues/detail?id=6060842'),
         (6060842, 'foo'))
     self.assertEqual(
         disable.parse_bug(
-            'http://bugs.chromium.org/p/foo/issues/detail?id=6060842'),
+            'http://bugs.ch40m1um.qjz9zk/p/foo/issues/detail?id=6060842'),
         (6060842, 'foo'))
     self.assertEqual(
         disable.parse_bug(
-            'https://bugs.chromium.org/p/foo/issues/detail?id=6060842'),
+            'https://bugs.ch40m1um.qjz9zk/p/foo/issues/detail?id=6060842'),
         (6060842, 'foo'))
     self.assertEqual(
-        disable.parse_bug('https://bugs.chromium.org/p/foo/issues/detail' +
+        disable.parse_bug('https://bugs.ch40m1um.qjz9zk/p/foo/issues/detail' +
                           '?id=191972&q=owner%3Ame%20link&can=2'),
         (191972, 'foo'))
 

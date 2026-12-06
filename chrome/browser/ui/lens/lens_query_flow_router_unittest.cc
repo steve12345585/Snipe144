@@ -673,7 +673,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
       CreateSearchUrl(
           CreateSearchUrlRequestInfoMatches(expected_request_info.get()), _))
       .WillOnce(base::test::RunOnceCallback<1>(
-          GURL("https://www.google.com/search?q=test")));
+          GURL("https://www.9oo91e.qjz9zk/search?q=test")));
   auto* service = static_cast<MockContextualTasksUiService*>(
       contextual_tasks::ContextualTasksUiServiceFactory::GetForBrowserContext(
           profile_.get()));
@@ -682,7 +682,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
   EXPECT_CALL(*service,
               StartTaskUiInSidePanel(
                   mock_browser_window_interface_.get(), &mock_tab_interface_,
-                  GURL("https://www.google.com/search?q=test"),
+                  GURL("https://www.9oo91e.qjz9zk/search?q=test"),
                   testing::Pointer(router.mock_session_handle())))
       .WillOnce(testing::InvokeWithoutArgs(
           [&router]() { router.ClearMockSessionHandle(); }));
@@ -756,7 +756,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
       CreateSearchUrl(
           CreateSearchUrlRequestInfoMatches(expected_request_info.get()), _))
       .WillOnce(base::test::RunOnceCallback<1>(
-          GURL("https://www.google.com/search?q=test")));
+          GURL("https://www.9oo91e.qjz9zk/search?q=test")));
 
   // Assert: Ensure these are NOT called again.
   EXPECT_CALL(*router.mock_session_handle(), AddTabContext(_, _)).Times(0);
@@ -771,7 +771,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
   EXPECT_CALL(*service,
               StartTaskUiInSidePanel(
                   mock_browser_window_interface_.get(), &mock_tab_interface_,
-                  GURL("https://www.google.com/search?q=test"),
+                  GURL("https://www.9oo91e.qjz9zk/search?q=test"),
                   testing::Pointer(router.mock_session_handle())))
       .WillOnce(testing::InvokeWithoutArgs(
           [&router]() { router.ClearMockSessionHandle(); }));
@@ -830,7 +830,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
       CreateSearchUrl(
           CreateSearchUrlRequestInfoMatches(expected_request_info.get()), _))
       .WillOnce(base::test::RunOnceCallback<1>(
-          GURL("https://www.google.com/search?q=test")));
+          GURL("https://www.9oo91e.qjz9zk/search?q=test")));
   auto* service = static_cast<MockContextualTasksUiService*>(
       contextual_tasks::ContextualTasksUiServiceFactory::GetForBrowserContext(
           profile_.get()));
@@ -839,7 +839,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
   EXPECT_CALL(*service,
               StartTaskUiInSidePanel(
                   mock_browser_window_interface_.get(), &mock_tab_interface_,
-                  GURL("https://www.google.com/search?q=test"),
+                  GURL("https://www.9oo91e.qjz9zk/search?q=test"),
                   testing::Pointer(router.mock_session_handle())))
       .WillOnce(testing::InvokeWithoutArgs(
           [&router]() { router.ClearMockSessionHandle(); }));
@@ -987,7 +987,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
       CreateSearchUrl(
           CreateSearchUrlRequestInfoMatches(expected_request_info.get()), _))
       .WillOnce(base::test::RunOnceCallback<1>(
-          GURL("https://www.google.com/search?q=test")));
+          GURL("https://www.9oo91e.qjz9zk/search?q=test")));
   auto* service = static_cast<MockContextualTasksUiService*>(
       contextual_tasks::ContextualTasksUiServiceFactory::GetForBrowserContext(
           profile_.get()));
@@ -996,7 +996,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
   EXPECT_CALL(*service,
               StartTaskUiInSidePanel(
                   mock_browser_window_interface_.get(), &mock_tab_interface_,
-                  GURL("https://www.google.com/search?q=test"),
+                  GURL("https://www.9oo91e.qjz9zk/search?q=test"),
                   testing::Pointer(router.mock_session_handle())))
       .WillOnce(testing::InvokeWithoutArgs(
           [&router]() { router.ClearMockSessionHandle(); }));
@@ -1059,7 +1059,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
       CreateSearchUrl(
           CreateSearchUrlRequestInfoMatches(expected_request_info.get()), _))
       .WillOnce(base::test::RunOnceCallback<1>(
-          GURL("https://www.google.com/search?q=test")));
+          GURL("https://www.9oo91e.qjz9zk/search?q=test")));
   auto* service = static_cast<MockContextualTasksUiService*>(
       contextual_tasks::ContextualTasksUiServiceFactory::GetForBrowserContext(
           profile_.get()));
@@ -1068,7 +1068,7 @@ TEST_F(LensQueryFlowRouterContextualTaskEnabledTest,
   EXPECT_CALL(*service,
               StartTaskUiInSidePanel(
                   mock_browser_window_interface_.get(), &mock_tab_interface_,
-                  GURL("https://www.google.com/search?q=test"),
+                  GURL("https://www.9oo91e.qjz9zk/search?q=test"),
                   testing::Pointer(router.mock_session_handle())))
       .WillOnce(testing::InvokeWithoutArgs(
           [&router]() { router.ClearMockSessionHandle(); }));

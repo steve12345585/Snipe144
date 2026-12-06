@@ -301,7 +301,7 @@ IN_PROC_BROWSER_TEST_F(CreatePopupRowViewTest, FreeformFooter) {
 IN_PROC_BROWSER_TEST_F(CreatePopupRowViewTest, PasswordWithFaviconPlaceholder) {
   Suggestion suggestion = CreatePasswordSuggestion(u"Password_entry");
   suggestion.custom_icon =
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"));
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"));
   CreateRowView(std::move(suggestion), /*selected_cell=*/std::nullopt,
                 /*filter_match=*/std::nullopt);
   ShowAndVerifyUi();
@@ -321,7 +321,7 @@ IN_PROC_BROWSER_TEST_F(CreatePopupRowViewTest, PasswordCustomIconLoader) {
   Suggestion suggestion("Password_entry", minor_texts, "label",
                         Suggestion::Icon::kKey, SuggestionType::kPasswordEntry);
   suggestion.custom_icon =
-      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://google.com"));
+      Suggestion::FaviconDetails(/*domain_url=*/GURL("https://9oo91e.qjz9zk"));
   CreateRowView(std::move(suggestion),
                 /*selected_cell=*/std::nullopt, /*filter_match=*/std::nullopt);
   ShowAndVerifyUi();

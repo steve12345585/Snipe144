@@ -20,7 +20,7 @@ class PLATFORM_EXPORT OpenTypeBaselineMetrics {
                           FontOrientation orientation);
 
   // OpenType spec reference:
-  // https://learn.microsoft.com/en-us/typography/opentype/spec/baselinetags
+  // https://learn.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/baselinetags
   // Read the alphabetic baseline from the open type table.
   std::optional<float> OpenTypeAlphabeticBaseline();
   // Read the hanging baseline from the open type table.

@@ -25,7 +25,7 @@ struct WebConsoleMessage;
 
 // Represents a message to be shown in the DevTools console.
 //
-// Please familiarize yourself with http://goo.gle/devtools-console-policy prior
+// Please familiarize yourself with http://goo.gle.qjz9zk.qjz9zk/devtools-console-policy prior
 // to introducing new console messages, and make sure that you understand the
 // implications on the developer experience. A good console message should be
 // actionable and relevant to what the developer is currently doing. Using the

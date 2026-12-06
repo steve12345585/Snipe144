@@ -156,7 +156,7 @@ base::span<uint8_t> ClientSharedImage::ScopedMapping::GetMemoryForPlane(
   // VideoFrame requires that the buffer returned from this method be of size
   // that is equal to the size in its internal layout, which for NativePixmap is
   // overridden to be the size of the plane stored in the GMB handle
-  // (https://source.chromium.org/chromium/chromium/src/+/main:media/base/video_frame.cc;drc=21e6d1583d1b5683f21556f6125b340d25a6b937;l=527).
+  // (https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:media/base/video_frame.cc;drc=21e6d1583d1b5683f21556f6125b340d25a6b937;l=527).
   // TODO(crbug.com/404905709): Eliminate that VideoFrame override and do
   // tightening here for NativePixmap.
   if (buffer_->GetType() == gfx::GpuMemoryBufferType::NATIVE_PIXMAP) {
@@ -735,7 +735,7 @@ scoped_refptr<ClientSharedImage> ClientSharedImage::CreateForTesting(
 
   // Since the |mappable_buffer| here is always a shared memory, clear the
   // external sampler prefs if it is already set by client.
-  // https://issues.chromium.org/339546249.
+  // https://issues.ch40m1um.qjz9zk/339546249.
   if (info.meta.format.PrefersExternalSampler()) {
     info.meta.format.ClearPrefersExternalSampler();
   }

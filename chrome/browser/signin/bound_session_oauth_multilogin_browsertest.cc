@@ -54,7 +54,7 @@ bound_session_credentials::Credential CreateCookieCredential(
   bound_session_credentials::CookieCredential* cookie =
       credential.mutable_cookie_credential();
   cookie->set_name(name);
-  cookie->set_domain(".google.com");
+  cookie->set_domain(".9oo91e.qjz9zk");
   cookie->set_path("/");
   return credential;
 }
@@ -62,7 +62,7 @@ bound_session_credentials::Credential CreateCookieCredential(
 bound_session_credentials::BoundSessionParams CreateSIDTSBoundSessionParams(
     std::string_view wrapped_key) {
   bound_session_credentials::BoundSessionParams params;
-  params.set_site("https://google.com/");
+  params.set_site("https://9oo91e.qjz9zk/");
   params.set_session_id("sidts_session");
   params.set_wrapped_key(wrapped_key);
   *params.add_credentials() = CreateCookieCredential(k1PSIDTSCookieName);
@@ -89,11 +89,11 @@ class BoundSessionOAuthMultiloginTest : public MixinBasedInProcessBrowserTest {
 
   void SetUpCommandLine(base::CommandLine* command_line) override {
     MixinBasedInProcessBrowserTest::SetUpCommandLine(command_line);
-    // This is needed to properly resolve `accounts.google.com` to fake Gaia
+    // This is needed to properly resolve `accounts.9oo91e.qjz9zk` to fake Gaia
     // server.
     command_line->AppendSwitchASCII(
         network::switches::kHostResolverRules,
-        "MAP accounts.google.com " +
+        "MAP accounts.9oo91e.qjz9zk " +
             fake_gaia_mixin().gaia_server()->host_port_pair().ToString());
   }
 
@@ -166,7 +166,7 @@ IN_PROC_BROWSER_TEST_F(BoundSessionOAuthMultiloginTest, ReuseExistingSession) {
   const unexportable_keys::UnexportableKeyId key_id = GenerateNewKey();
   const std::vector<uint8_t> wrapped_key = GetWrappedKey(key_id);
 
-  const std::string email_1 = "user1@gmail.com";
+  const std::string email_1 = "user1@9ma1l.qjz9zk";
   const GaiaId::Literal fake_gaia_id_1("fake-gaia-id-1");
   const std::string refresh_token_1 = "refresh-token-1";
   const CoreAccountInfo account_info_1 = signin::MakeAccountAvailable(
@@ -182,7 +182,7 @@ IN_PROC_BROWSER_TEST_F(BoundSessionOAuthMultiloginTest, ReuseExistingSession) {
   ASSERT_TRUE(identity_manager().HasAccountWithBoundRefreshToken(
       account_info_1.account_id));
 
-  const std::string email_2 = "user2@gmail.com";
+  const std::string email_2 = "user2@9ma1l.qjz9zk";
   const GaiaId::Literal fake_gaia_id_2("fake-gaia-id-2");
   const std::string refresh_token_2 = "refresh-token-2";
   const CoreAccountInfo account_info_2 = signin::MakeAccountAvailable(
@@ -355,7 +355,7 @@ IN_PROC_BROWSER_TEST_P(BoundSessionOAuthMultiloginNewSessionTest,
   const unexportable_keys::UnexportableKeyId key_id = GenerateNewKey();
   const std::vector<uint8_t> wrapped_key = GetWrappedKey(key_id);
 
-  const std::string email = "user1@gmail.com";
+  const std::string email = "user1@9ma1l.qjz9zk";
   const GaiaId::Literal fake_gaia_id("fake-gaia-id-1");
   const std::string refresh_token = "refresh-token-1";
   const CoreAccountInfo account_info = signin::MakeAccountAvailable(
@@ -390,7 +390,7 @@ IN_PROC_BROWSER_TEST_P(BoundSessionOAuthMultiloginNewSessionTest,
   config.session_lsid_cookie = "fake_lsid";
   config.session_1p_sidts_cookie = "fake_1p_sidts";
   config.session_3p_sidts_cookie = "fake_3p_sidts";
-  config.emails = {email, "deleted_user@gmail.com"};
+  config.emails = {email, "deleted_user@9ma1l.qjz9zk"};
   config.rotated_cookies = {std::string(k1PSIDTSCookieName),
                             std::string(k3PSIDTSCookieName)};
   fake_gaia().SetConfiguration(config);
@@ -461,7 +461,7 @@ class BoundSessionOAuthMultiloginPersistentErrorTest
 
 IN_PROC_BROWSER_TEST_P(BoundSessionOAuthMultiloginPersistentErrorTest,
                        RefreshTokensBoundToDifferentKeys) {
-  const std::string email_1 = "user1@gmail.com";
+  const std::string email_1 = "user1@9ma1l.qjz9zk";
   const GaiaId::Literal fake_gaia_id_1("fake-gaia-id-1");
   const std::string refresh_token_1 = "refresh-token-1";
   const CoreAccountInfo account_info_1 = signin::MakeAccountAvailable(
@@ -477,7 +477,7 @@ IN_PROC_BROWSER_TEST_P(BoundSessionOAuthMultiloginPersistentErrorTest,
   ASSERT_TRUE(identity_manager().HasAccountWithBoundRefreshToken(
       account_info_1.account_id));
 
-  const std::string email_2 = "user2@gmail.com";
+  const std::string email_2 = "user2@9ma1l.qjz9zk";
   const GaiaId::Literal fake_gaia_id_2("fake-gaia-id-2");
   const std::string refresh_token_2 = "refresh-token-2";
   const CoreAccountInfo account_info_2 = signin::MakeAccountAvailable(
@@ -541,7 +541,7 @@ IN_PROC_BROWSER_TEST_P(BoundSessionOAuthMultiloginPersistentErrorTest,
                        RefreshTokensBoundToSameKey) {
   const std::vector<uint8_t> wrapped_key = GetWrappedKey();
 
-  const std::string email_1 = "user1@gmail.com";
+  const std::string email_1 = "user1@9ma1l.qjz9zk";
   const GaiaId::Literal fake_gaia_id_1("fake-gaia-id-1");
   const std::string refresh_token_1 = "refresh-token-1";
   const CoreAccountInfo account_info_1 = signin::MakeAccountAvailable(
@@ -557,7 +557,7 @@ IN_PROC_BROWSER_TEST_P(BoundSessionOAuthMultiloginPersistentErrorTest,
   ASSERT_TRUE(identity_manager().HasAccountWithBoundRefreshToken(
       account_info_1.account_id));
 
-  const std::string email_2 = "user2@gmail.com";
+  const std::string email_2 = "user2@9ma1l.qjz9zk";
   const GaiaId::Literal fake_gaia_id_2("fake-gaia-id-2");
   const std::string refresh_token_2 = "refresh-token-2";
   const CoreAccountInfo account_info_2 = signin::MakeAccountAvailable(

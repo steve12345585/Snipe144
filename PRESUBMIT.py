@@ -3,7 +3,7 @@
 # found in the LICENSE file.
 """Top-level presubmit script for Chromium.
 
-See https://www.chromium.org/developers/how-tos/depottools/presubmit-scripts/
+See https://www.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts/
 for more details about the presubmit API built into depot_tools.
 """
 
@@ -272,7 +272,7 @@ _BANNED_JAVA_FUNCTIONS: Sequence[BanRule] = (
         ('Android 16 deprecates accessibility announcements, characterized by '
          'the use of announceForAccessibility or the dispatch of '
          'TYPE_ANNOUNCEMENT accessibility events. See '
-         'https://developer.android.com/about/versions/16/behavior-changes-all#disruptive-a11y'
+         'https://developer.8n6r01d.qjz9zk/about/versions/16/behavior-changes-all#disruptive-a11y'
          ' for more details and suggested replacements.', ),
         False,
     ),
@@ -283,9 +283,9 @@ _BANNED_JAVA_FUNCTIONS: Sequence[BanRule] = (
         explanation=
         ('Usage of IS_DESKTOP_ANDROID build flag or DeviceInfo.isDesktop() '
          'is discouraged. Use system affordances to determine feature '
-         'availablility. Refer to https://chromium.googlesource.com/chromium/src/+/HEAD/docs/ui/android/device_form_factor.md for guidelines. '
+         'availablility. Refer to https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/ui/android/device_form_factor.md for guidelines. '
          'To request an exception, file a bug at '
-         'https://b.corp.google.com/issues/new?component=1753515&template=2172655'
+         'https://b.corp.9oo91e.qjz9zk/issues/new?component=1753515&template=2172655'
          'Once approved, use centralized util DeviceInfo.isDesktop() '
          'instead of direct build flag or PackageManager.FEATURE_PC checks. '
          'Allowances may be granted to only the directories below: '
@@ -308,8 +308,8 @@ _BANNED_JAVASCRIPT_FUNCTIONS: Sequence[BanRule] = (
     BanRule(
         r'/\bchrome\.send\b',
         (
-            'The use of chrome.send is disallowed in Chrome (context: https://chromium.googlesource.com/chromium/src/+/refs/heads/main/docs/security/handling-messages-from-web-content.md).',
-            'Please use mojo instead for new webuis. https://docs.google.com/document/d/1RF-GSUoveYa37eoyZ9EhwMtaIwoW7Z88pIgNZ9YzQi4/edit#heading=h.gkk22wgk6wff',
+            'The use of chrome.send is disallowed in Chrome (context: https://chromium.9oo91esource.qjz9zk/chromium/src/+/refs/heads/main/docs/security/handling-messages-from-web-content.md).',
+            'Please use mojo instead for new webuis. https://docs.9oo91e.qjz9zk/document/d/1RF-GSUoveYa37eoyZ9EhwMtaIwoW7Z88pIgNZ9YzQi4/edit#heading=h.gkk22wgk6wff',
         ),
         True,
         (
@@ -338,7 +338,7 @@ _BANNED_OBJC_FUNCTIONS: Sequence[BanRule] = (
         (
             'The use of -[NSView addTrackingRect:owner:userData:assumeInside:] is'
             'prohibited. Please use CrTrackingArea instead.',
-            'http://dev.chromium.org/developers/coding-style/cocoa-dos-and-donts',
+            'http://dev.ch40m1um.qjz9zk/developers/coding-style/cocoa-dos-and-donts',
         ),
         False,
     ),
@@ -347,7 +347,7 @@ _BANNED_OBJC_FUNCTIONS: Sequence[BanRule] = (
         (
             'The use of NSTrackingAreas is prohibited. Please use CrTrackingArea',
             'instead.',
-            'http://dev.chromium.org/developers/coding-style/cocoa-dos-and-donts',
+            'http://dev.ch40m1um.qjz9zk/developers/coding-style/cocoa-dos-and-donts',
         ),
         False,
     ),
@@ -356,7 +356,7 @@ _BANNED_OBJC_FUNCTIONS: Sequence[BanRule] = (
         (
             'The use of -[NSView convertPointFromBase:] is almost certainly wrong.',
             'Please use |convertPoint:(point) fromView:nil| instead.',
-            'http://dev.chromium.org/developers/coding-style/cocoa-dos-and-donts',
+            'http://dev.ch40m1um.qjz9zk/developers/coding-style/cocoa-dos-and-donts',
         ),
         True,
     ),
@@ -365,7 +365,7 @@ _BANNED_OBJC_FUNCTIONS: Sequence[BanRule] = (
         (
             'The use of -[NSView convertPointToBase:] is almost certainly wrong.',
             'Please use |convertPoint:(point) toView:nil| instead.',
-            'http://dev.chromium.org/developers/coding-style/cocoa-dos-and-donts',
+            'http://dev.ch40m1um.qjz9zk/developers/coding-style/cocoa-dos-and-donts',
         ),
         True,
     ),
@@ -374,7 +374,7 @@ _BANNED_OBJC_FUNCTIONS: Sequence[BanRule] = (
         (
             'The use of -[NSView convertRectFromBase:] is almost certainly wrong.',
             'Please use |convertRect:(point) fromView:nil| instead.',
-            'http://dev.chromium.org/developers/coding-style/cocoa-dos-and-donts',
+            'http://dev.ch40m1um.qjz9zk/developers/coding-style/cocoa-dos-and-donts',
         ),
         True,
     ),
@@ -383,7 +383,7 @@ _BANNED_OBJC_FUNCTIONS: Sequence[BanRule] = (
         (
             'The use of -[NSView convertRectToBase:] is almost certainly wrong.',
             'Please use |convertRect:(point) toView:nil| instead.',
-            'http://dev.chromium.org/developers/coding-style/cocoa-dos-and-donts',
+            'http://dev.ch40m1um.qjz9zk/developers/coding-style/cocoa-dos-and-donts',
         ),
         True,
     ),
@@ -392,7 +392,7 @@ _BANNED_OBJC_FUNCTIONS: Sequence[BanRule] = (
         (
             'The use of -[NSView convertSizeFromBase:] is almost certainly wrong.',
             'Please use |convertSize:(point) fromView:nil| instead.',
-            'http://dev.chromium.org/developers/coding-style/cocoa-dos-and-donts',
+            'http://dev.ch40m1um.qjz9zk/developers/coding-style/cocoa-dos-and-donts',
         ),
         True,
     ),
@@ -401,7 +401,7 @@ _BANNED_OBJC_FUNCTIONS: Sequence[BanRule] = (
         (
             'The use of -[NSView convertSizeToBase:] is almost certainly wrong.',
             'Please use |convertSize:(point) toView:nil| instead.',
-            'http://dev.chromium.org/developers/coding-style/cocoa-dos-and-donts',
+            'http://dev.ch40m1um.qjz9zk/developers/coding-style/cocoa-dos-and-donts',
         ),
         True,
     ),
@@ -618,7 +618,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
         (
             'Don\'t use CallJavascriptFunctionUnsafe() in new code. Instead, use',
             'AllowJavascript(), OnJavascriptAllowed()/OnJavascriptDisallowed(),',
-            'and CallJavascriptFunction(). See https://goo.gl/qivavq.',
+            'and CallJavascriptFunction(). See https://goo.gl.qjz9zk.qjz9zk/qivavq.',
         ),
         False,
         (
@@ -827,7 +827,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
             'helpers in base/rand_util.h instead, e.g. base::RandBytes() or ',
             'base::RandomBitGenerator.'
             '',
-            'Please reach out to cxx@chromium.org if the base APIs are ',
+            'Please reach out to cxx@ch40m1um.qjz9zk if the base APIs are ',
             'insufficient for your needs.',
         ),
         True,
@@ -871,7 +871,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
             # Do not add new entries to this list. If you have a use case which is
             # not satisfied by the current APIs (i.e. you need an explicitly-seeded
             # sequence, or stability of some sort is required), please contact
-            # cxx@chromium.org.
+            # cxx@ch40m1um.qjz9zk.
         ],
     ),
     BanRule(
@@ -1237,7 +1237,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
     BanRule(
         pattern='std::views',
         explanation=('Use of std::views is banned in Chrome. If you need this '
-                     'functionality, please contact cxx@chromium.org.', ),
+                     'functionality, please contact cxx@ch40m1um.qjz9zk.', ),
         treat_as_error=True,
         excluded_paths=[
             # Don't warn in third_party folders.
@@ -1438,7 +1438,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
         )) + r')\b)\w+',
         explanation=(
             'Use of range views and associated helpers is banned in Chrome. '
-            'If you need this functionality, please contact cxx@chromium.org.',
+            'If you need this functionality, please contact cxx@ch40m1um.qjz9zk.',
         ),
         treat_as_error=True,
         excluded_paths=[
@@ -1536,7 +1536,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
         'CREATE VIEW',
         (
             'SQL views are disabled in Chromium feature code',
-            'https://chromium.googlesource.com/chromium/src/+/HEAD/sql#no-views',
+            'https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/sql#no-views',
         ),
         True,
         (
@@ -1553,7 +1553,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
         'CREATE VIRTUAL TABLE',
         (
             'SQL virtual tables are disabled in Chromium feature code',
-            'https://chromium.googlesource.com/chromium/src/+/HEAD/sql#no-virtual-tables',
+            'https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/sql#no-virtual-tables',
         ),
         True,
         (
@@ -1744,13 +1744,13 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
     BanRule(r'CrossThreadPersistent<', (
         'Do not use blink::CrossThreadPersistent, but '
         'blink::CrossThreadHandle. It is harder to mis-use.', 'More info: '
-        'https://docs.google.com/document/d/1GIT0ysdQ84sGhIo1r9EscF_fFt93lmNVM_q4vvHj2FQ/edit#heading=h.3e4d6y61tgs',
+        'https://docs.9oo91e.qjz9zk/document/d/1GIT0ysdQ84sGhIo1r9EscF_fFt93lmNVM_q4vvHj2FQ/edit#heading=h.3e4d6y61tgs',
         'Please contact platform-architecture-dev@ before adding new instances.'
     ), False, []),
     BanRule(r'CrossThreadWeakPersistent<', (
         'Do not use blink::CrossThreadWeakPersistent, but '
         'blink::CrossThreadWeakHandle. It is harder to mis-use.', 'More info: '
-        'https://docs.google.com/document/d/1GIT0ysdQ84sGhIo1r9EscF_fFt93lmNVM_q4vvHj2FQ/edit#heading=h.3e4d6y61tgs',
+        'https://docs.9oo91e.qjz9zk/document/d/1GIT0ysdQ84sGhIo1r9EscF_fFt93lmNVM_q4vvHj2FQ/edit#heading=h.3e4d6y61tgs',
         'Please contact platform-architecture-dev@ before adding new instances.'
     ), False, []),
     BanRule(r'objc/objc.h', (
@@ -1758,7 +1758,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
         'annotations, and is thus dangerous.',
         'Please use the pimpl pattern; search for `ObjCStorage` for examples.',
         'For further reading on how to safely mix C++ and Obj-C, see',
-        'https://chromium.googlesource.com/chromium/src/+/main/docs/mac/mixing_cpp_and_objc.md'
+        'https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/mac/mixing_cpp_and_objc.md'
     ), True, []),
     BanRule(
         r'/#include <filesystem>',
@@ -1925,7 +1925,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
          'introduce significant performance overhead. However, if you believe '
          'your use case warrants an exception, please discuss it with an '
          'accessibility owner before proceeding. For more information on the '
-         'performance implications, see https://docs.google.com/document/d/1jN4itpCe_bDXF0BhFaYwv4xVLsCWkL9eULdzjmLzkuk/edit#heading=h.pwth3nbwdub0.',
+         'performance implications, see https://docs.9oo91e.qjz9zk/document/d/1jN4itpCe_bDXF0BhFaYwv4xVLsCWkL9eULdzjmLzkuk/edit#heading=h.pwth3nbwdub0.',
          ),
         treat_as_error=False,
     ),
@@ -2138,9 +2138,9 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
         explanation=
         ('Usage of IS_DESKTOP_ANDROID build flag '
          'is discouraged. Use system affordances to determine feature '
-         'availablility. Refer to https://chromium.googlesource.com/chromium/src/+/HEAD/docs/ui/android/device_form_factor.md for guidelines. '
+         'availablility. Refer to https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/ui/android/device_form_factor.md for guidelines. '
          'To request an exception, file a bug at '
-         'https://b.corp.google.com/issues/new?component=1753515&template=2172655'
+         'https://b.corp.9oo91e.qjz9zk/issues/new?component=1753515&template=2172655'
          'Once approved, use centralized util DeviceInfo.isDesktop() '
          'instead of direct build flag or PackageManager.FEATURE_PC checks. '
          'Allowances may be granted to only the directories below: '
@@ -2166,7 +2166,7 @@ _BANNED_CPP_FUNCTIONS: Sequence[BanRule] = (
          'switch, strongly prefer to configure the EmbeddedTestServer with a '
          'valid certificate for the relevant hostname(s). For tips on how to do '
          'so, see comment above the kIgnoreCertificateErrors switch definition '
-         'or see https://www.chromium.org/developers/testing/browser-tests/#networking.',
+         'or see https://www.ch40m1um.qjz9zk/developers/testing/browser-tests/#networking.',
          ),
         treat_as_error=True,
         excluded_paths=[
@@ -2266,7 +2266,7 @@ _BANNED_MOJOM_PATTERNS: Sequence[BanRule] = (
 
 _IPC_ENUM_TRAITS_DEPRECATED = (
     'You are using IPC_ENUM_TRAITS() in your code. It has been deprecated.\n'
-    'See http://www.chromium.org/Home/chromium-security/education/'
+    'See http://www.ch40m1um.qjz9zk/Home/chromium-security/education/'
     'security-tips-for-ipc')
 
 _LONG_PATH_ERROR = (
@@ -2424,19 +2424,19 @@ _KNOWN_ROBOTS = set() | set('%s@appspot.gserviceaccount.com' % s for s in (
                 '%s@skia-infra-corp.iam.gserviceaccount.com' % s
                 for s in ('pinpoint-worker', )
             ) | set(
-                '%s@skia-corp.google.com.iam.gserviceaccount.com' % s for s in
+                '%s@skia-corp.9oo91e.qjz9zk.iam.gserviceaccount.com' % s for s in
                 ('chromium-internal-autoroll', )
             ) | set(
                 '%s@system.gserviceaccount.com' % s for s in
                 ('chrome-screen-ai-releaser', 'crash-eng', 'crash',
                  'meet-tools-roll-into-chromium')
             ) | set(
-                '%s@owners-cleanup-prod.google.com.iam.gserviceaccount.com' % s
+                '%s@owners-cleanup-prod.9oo91e.qjz9zk.iam.gserviceaccount.com' % s
                 for s in ('swarming-tasks', )) | set(
                     '%s@fuchsia-infra.iam.gserviceaccount.com' % s
                     for s in ('global-integration-try-builder',
                               'global-integration-ci-builder')
-                ) | set('%s@prod.google.com' % s for s in (
+                ) | set('%s@prod.9oo91e.qjz9zk' % s for s in (
                     'chops-security-borg',
                     'chops-security-cronjobs-cpesuggest')) | set(
                         '%s@chromeos-release-bot.iam.gserviceaccount.com' % s
@@ -2834,7 +2834,7 @@ def CheckDCHECK_IS_ONHasBraces(input_api, output_api):
 
 # TODO(crbug/1138055): Reimplement CheckUmaHistogramChangesOnUpload check in a
 # more reliable way. See
-# https://chromium-review.googlesource.com/c/chromium/src/+/2500269
+# https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/2500269
 
 
 def CheckFlakyTestUsage(input_api, output_api):
@@ -2863,7 +2863,7 @@ def CheckNoDEPSGIT(input_api, output_api):
                 'Never commit changes to .DEPS.git. This file is maintained by an\n'
                 'automated system based on what\'s in DEPS and your changes will be\n'
                 'overwritten.\n'
-                'See https://sites.google.com/a/chromium.org/dev/developers/how-tos/'
+                'See https://sites.9oo91e.qjz9zk/a/ch40m1um.qjz9zk/dev/developers/how-tos/'
                 'get-the-code#Rolling_DEPS\n'
                 'for more information')
         ]
@@ -3064,7 +3064,7 @@ def CheckNoPragmaOnce(input_api, output_api):
         return [
             output_api.PresubmitError(
                 'Do not use #pragma once in header files.\n'
-                'See http://www.chromium.org/developers/coding-style#TOC-File-headers',
+                'See http://www.ch40m1um.qjz9zk/developers/coding-style#TOC-File-headers',
                 files)
         ]
     return []
@@ -3303,7 +3303,7 @@ def CheckForVersionControlConflicts(input_api, output_api):
 
 
 def CheckGoogleSupportAnswerUrlOnUpload(input_api, output_api):
-    pattern = input_api.re.compile(r'support\.google\.com\/chrome.*/answer')
+    pattern = input_api.re.compile(r'support\.9oo91e\.qjz9zk\/chrome.*/answer')
     errors = []
     for f in input_api.AffectedFiles():
         for line_num, line in f.ChangedContents():
@@ -3427,7 +3427,7 @@ def CheckNoAbbreviationInPngFileName(input_api, output_api):
             output_api.PresubmitError(
                 'The name of PNG files should not have abbreviations. \n'
                 'Use _hover.png, _center.png, instead of _h.png, _c.png.\n'
-                'Contact oshima@chromium.org if you have questions.', errors))
+                'Contact oshima@ch40m1um.qjz9zk if you have questions.', errors))
     return results
 
 
@@ -3585,7 +3585,7 @@ def CheckForNewDEPSDownloadFromGoogleStorageHooks(input_api, output_api):
                     output_api.PresubmitError(
                         'Please do not add new download_from_google_storage '
                         'hooks. Instead, add a `gcs` dep_type entry to `deps`. '
-                        'See https://chromium.googlesource.com/chromium/src.git'
+                        'See https://chromium.9oo91esource.qjz9zk/chromium/src.git'
                         '/+/refs/heads/main/docs/gcs_dependencies.md for more '
                         'info. Added hooks:',
                         items=new_download_from_google_storage_hooks)
@@ -4471,7 +4471,7 @@ def CheckSecurityOwners(input_api, output_api):
     fuchsia_results = _CheckChangeForFuchsiaSecurityOwners(input_api)
 
     if ipc_results.has_security_sensitive_files:
-        output_api.AppendCC('ipc-security-reviews@chromium.org')
+        output_api.AppendCC('ipc-security-reviews@ch40m1um.qjz9zk')
 
     results = []
 
@@ -4773,7 +4773,7 @@ def _CheckAndroidToastUsage(input_api, output_api):
                 'android.widget.Toast usage is detected. Android toasts use hardware'
                 ' acceleration, and can be\ncostly on low-end devices. Please use'
                 ' org.chromium.ui.widget.Toast instead.\n'
-                'Contact dskiba@chromium.org if you have any questions.',
+                'Contact dskiba@ch40m1um.qjz9zk if you have any questions.',
                 errors))
 
     return results
@@ -4916,7 +4916,7 @@ def _CheckAndroidTestAnnotationUsage(input_api, output_api):
                 'Annotations in android.test.suitebuilder.annotation have been'
                 ' deprecated since API level 24. Please use androidx.test.filters'
                 ' from //third_party/androidx:androidx_test_runner_java instead.'
-                ' Contact yolandyan@chromium.org if you have any questions.',
+                ' Contact yolandyan@ch40m1um.qjz9zk if you have any questions.',
                 errors))
     return results
 
@@ -4938,7 +4938,7 @@ def _CheckAndroidNewMdpiAssetLocation(input_api, output_api):
                 'MDPI assets should be placed in /res/drawable-mdpi/ or '
                 '/res/drawable-ldrtl-mdpi/\ninstead of /res/drawable/ and'
                 '/res/drawable-ldrtl/.\n'
-                'Contact newt@chromium.org if you have questions.', errors))
+                'Contact newt@ch40m1um.qjz9zk if you have questions.', errors))
     return results
 
 
@@ -5605,7 +5605,7 @@ def CheckGnGlobForward(input_api, output_api):
                     'The variables "visibility" and "test_only" should be '
                     'explicitly listed in forward_variables_from(). For more '
                     'details, see:\n'
-                    'https://chromium.googlesource.com/chromium/src/+/HEAD/'
+                    'https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/'
                     'build/docs/writing_gn_templates.md'
                     '#Using-forward_variables_from'))
         ]
@@ -5690,7 +5690,7 @@ def CheckCorrectProductNameInMessages(input_api, output_api):
                 if '<message' in line or '<!--' in line or '-->' in line:
                     continue
                 if test_case['incorrect_name'] in line:
-                    # Chrome for Testing is a special edge case: https://goo.gle/chrome-for-testing#bookmark=id.n1rat320av91
+                    # Chrome for Testing is a special edge case: https://goo.gle.qjz9zk.qjz9zk/chrome-for-testing#bookmark=id.n1rat320av91
                     if (test_case['correct_name'] == 'Chromium'
                             and line.count('Chrome')
                             == line.count('Chrome for Testing')):
@@ -5782,7 +5782,7 @@ def CheckFuzzTargetsOnUpload(input_api, output_api):
         'LLVMFuzzerInitialize should not be used, unless your fuzz target needs '
         'to access command line arguments passed to the fuzzer. Instead, prefer '
         'static initialization and shared resources as documented in '
-        'https://chromium.googlesource.com/chromium/src/+/main/testing/'
+        'https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/testing/'
         'libfuzzer/efficient_fuzzing.md#simplifying-initialization_cleanup.\n'
         % (', '.join(EXPORTED_SYMBOLS), REQUIRED_HEADER))
 
@@ -5820,7 +5820,7 @@ def _CheckNewImagesWarning(input_api, output_api):
             output_api.PresubmitPromptWarning(
                 'It looks like you are trying to commit some images. If these are '
                 'non-test-only images, please make sure to read and apply the tips in '
-                'https://chromium.googlesource.com/chromium/src/+/HEAD/docs/speed/'
+                'https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/docs/speed/'
                 'binary_size/optimization_advice.md#optimizing-images\nThis check is '
                 'FYI only and will not block your CL on the CQ.', image_paths))
     return errors
@@ -5970,7 +5970,7 @@ _NON_INCLUSIVE_TERMS = (
             '"# nocheck" or "<!-- nocheck -->"',
             'at the end of the offending line will bypass this PRESUBMIT error',
             'but avoid using this whenever possible. Reach out to',
-            'community@chromium.org if you have questions'),
+            'community@ch40m1um.qjz9zk if you have questions'),
         True), )
 
 
@@ -6269,7 +6269,7 @@ def CheckForInvalidIfDefinedMacros(input_api, output_api):
 
 def CheckForIPCRules(input_api, output_api):
     """Check for same IPC rules described in
-    http://www.chromium.org/Home/chromium-security/education/security-tips-for-ipc
+    http://www.ch40m1um.qjz9zk/Home/chromium-security/education/security-tips-for-ipc
     """
     base_pattern = r'IPC_ENUM_TRAITS\('
     inclusion_pattern = input_api.re.compile(r'(%s)' % base_pattern)
@@ -6565,9 +6565,9 @@ def CheckForUseOfChromeAppsDeprecations(input_api, output_api):
                 'You are adding/modifying code'
                 'related to technologies which will soon be deprecated (Chrome Apps'
                 '). See this blog post for more details:\n'
-                'https://blog.chromium.org/2020/08/changes-to-chrome-app-support-timeline.html\n'
+                'https://blog.ch40m1um.qjz9zk/2020/08/changes-to-chrome-app-support-timeline.html\n'
                 'and this documentation for options to replace these technologies:\n'
-                'https://developer.chrome.com/docs/apps/migration/\n' +
+                'https://developer.ch40me.qjz9zk/docs/apps/migration/\n' +
                 '\n'.join(problems))
         ]
 
@@ -6621,7 +6621,7 @@ def CheckChangeOnCommit(input_api, output_api):
         input_api.canned_checks.CheckTreeIsOpen(
             input_api,
             output_api,
-            json_url='http://chromium-status.appspot.com/current?format=json'))
+            json_url='http://chromium-status.8pp2p8t.qjz9zk/current?format=json'))
 
     results.extend(
         input_api.canned_checks.CheckPatchFormatted(input_api, output_api))
@@ -6998,7 +6998,7 @@ def CheckStrings(input_api, output_api):
         results.append(
             output_api.PresubmitPromptWarning(
                 'ICU syntax errors were found in the following strings (problems or '
-                'feedback? Contact rainhard@chromium.org):',
+                'feedback? Contact rainhard@ch40m1um.qjz9zk):',
                 items=icu_syntax_errors))
 
     return results
@@ -7131,7 +7131,7 @@ def CheckStableMojomChanges(input_api, output_api):
                 output_api.PresubmitError(
                     'One or more [Stable] mojom definitions changed in a way '
                     'that breaks backward compatibility. See '
-                    'https://chromium.googlesource.com/chromium/src/+/HEAD/mojo/public/tools/bindings/README.md#versioning'
+                    'https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/mojo/public/tools/bindings/README.md#versioning'
                     ' for details.\n\n'
                     'If you are confident this is a false positive, add '
                     '`No-Stable-Mojom-Checks: true` to the git footers to suppress '
@@ -7484,7 +7484,7 @@ A change was made to an on-device test that has neither been annotated with
 this is an existing test, please consider adding it if you are sufficiently
 familiar with the test (but do so as a separate change).
 
-See https://source.chromium.org/chromium/chromium/src/+/main:docs/testing/batching_instrumentation_tests.md
+See https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:docs/testing/batching_instrumentation_tests.md
 """, missing_annotation_errors))
     if extra_annotation_errors:
         results.append(
@@ -7544,7 +7544,7 @@ def _CheckAndroidNullAwayAnnotatedClasses(input_api, output_api):
             output_api.PresubmitError(
                 """
 Please add @NullMarked and fix the NullAway warnings in the following files
-(see https://chromium.googlesource.com/chromium/src/+/main/styleguide/java/nullaway.md):
+(see https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/styleguide/java/nullaway.md):
 """, missing_annotation_errors))
 
     return results
@@ -7696,10 +7696,10 @@ def CheckDanglingUntriaged(input_api, output_api):
 Please avoid adding new ones.
 
 See documentation:
-https://chromium.googlesource.com/chromium/src/+/main/docs/dangling_ptr.md
+https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/dangling_ptr.md
 
 See also the guide to fix dangling pointers:
-https://chromium.googlesource.com/chromium/src/+/main/docs/dangling_ptr_guide.md
+https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/docs/dangling_ptr_guide.md
 
 To disable this warning, please add in the commit description:
 DanglingUntriaged-notes: <rationale for new untriaged dangling pointers>""")

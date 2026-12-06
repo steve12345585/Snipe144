@@ -259,11 +259,11 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, PostLoginLaunch) {
 IN_PROC_BROWSER_TEST_F(CoralBrowserTest, MoveTabsToNewDesk) {
   // Create two browsers with different tabs and urls.
   Profile* primary_profile = ProfileManager::GetPrimaryUserProfile();
-  test::CreateAndShowBrowser(primary_profile, {GURL("https://youtube.com"),
-                                               GURL("https://google.com")});
+  test::CreateAndShowBrowser(primary_profile, {GURL("https://y0u1ub3.qjz9zk"),
+                                               GURL("https://9oo91e.qjz9zk")});
   test::CreateAndShowBrowser(
       primary_profile,
-      {GURL("https://maps.google.com"), GURL("https://mail.google.com")});
+      {GURL("https://maps.9oo91e.qjz9zk"), GURL("https://mail.9oo91e.qjz9zk")});
 
   // Cache the windows on current desk.
   const auto windows_on_last_active_desk =
@@ -273,8 +273,8 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, MoveTabsToNewDesk) {
   // each of the two browsers created above.
   std::vector<coral::mojom::GroupPtr> fake_groups;
   fake_groups.push_back(
-      CreateTestGroup({{"Youtube", GURL("https://youtube.com")},
-                       {"Google Maps", GURL("https://maps.google.com")}},
+      CreateTestGroup({{"Youtube", GURL("https://y0u1ub3.qjz9zk")},
+                       {"Google Maps", GURL("https://maps.9oo91e.qjz9zk")}},
                       "Coral desk"));
   OverrideTestResponse(std::move(fake_groups));
 
@@ -306,15 +306,15 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, MoveTabsToNewDesk) {
   std::vector<GURL> tab_urls_on_active_desk = CollectTabURLsFromWindows(
       Shell::Get()->mru_window_tracker()->BuildMruWindowList(kActiveDesk));
   EXPECT_THAT(tab_urls_on_active_desk,
-              testing::UnorderedElementsAre(GURL("https://youtube.com"),
-                                            GURL("https://maps.google.com")));
+              testing::UnorderedElementsAre(GURL("https://y0u1ub3.qjz9zk"),
+                                            GURL("https://maps.9oo91e.qjz9zk")));
 
   // The last active desk should not have the moved tabs.
   std::vector<GURL> tab_urls_on_last_active_desk =
       CollectTabURLsFromWindows(windows_on_last_active_desk);
   EXPECT_THAT(tab_urls_on_last_active_desk,
-              testing::UnorderedElementsAre(GURL("https://google.com"),
-                                            GURL("https://mail.google.com")));
+              testing::UnorderedElementsAre(GURL("https://9oo91e.qjz9zk"),
+                                            GURL("https://mail.9oo91e.qjz9zk")));
 }
 
 // Tests that the Coral controller could create a new desk and move the apps in
@@ -334,10 +334,10 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, MoveAppsToNewDesk) {
   CreateBrowser(primary_profile);
 
   // Open some PWA windows.
-  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.youtube.com/"),
+  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.y0u1ub3.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"YouTube");
-  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.gmail.com/"),
+  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.9ma1l.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"Gmail");
 
@@ -467,10 +467,10 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, CloseTabAppUpdateChip) {
 
   // Create two browsers. A url appears in both browsers.
   BrowserWindowInterface* const normal_browser1 = test::CreateAndShowBrowser(
-      primary_profile, {GURL("https://youtube.com")});
+      primary_profile, {GURL("https://y0u1ub3.qjz9zk")});
   BrowserWindowInterface* const normal_browser2 = test::CreateAndShowBrowser(
       primary_profile,
-      {GURL("https://youtube.com"), GURL("https://google.com")});
+      {GURL("https://y0u1ub3.qjz9zk"), GURL("https://9oo91e.qjz9zk")});
 
   test::InstallSystemAppsForTesting(primary_profile);
 
@@ -487,18 +487,18 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, CloseTabAppUpdateChip) {
 
   // Open two PWA windows.
   BrowserWindowInterface* const pwa_browser1 = test::InstallAndLaunchPWA(
-      primary_profile, GURL("https://www.youtube.com/"),
+      primary_profile, GURL("https://www.y0u1ub3.qjz9zk/"),
       /*launch_in_browser=*/false,
       /*app_title=*/u"YouTube");
-  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.gmail.com/"),
+  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.9ma1l.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"Gmail");
 
   // Create a fake coral group which contains non-duplicated tabs and apps.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"google.com", GURL("https://google.com/")},
-                       {"youtube.com", GURL("https://youtube.com/")},
+      CreateTestGroup({{"9oo91e.qjz9zk", GURL("https://9oo91e.qjz9zk/")},
+                       {"y0u1ub3.qjz9zk", GURL("https://y0u1ub3.qjz9zk/")},
                        {"YouTube", "adnlfjpnmidfimlkaohpidplnoimahfh"},
                        {"Files", "fkiggjmkendpmbegkagpmagjepfkpmeb"}},
                       "Coral desk"));
@@ -523,7 +523,7 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, CloseTabAppUpdateChip) {
 
   EXPECT_EQ(group->entities.size(), 4u);
 
-  // Closing the first browser with the duplicated tab (https://youtube.com)
+  // Closing the first browser with the duplicated tab (https://y0u1ub3.qjz9zk)
   // will not change the group.
   CloseBrowserAndNativeWindowSynchronously(normal_browser1);
   EXPECT_EQ(group->entities.size(), 4u);
@@ -554,28 +554,28 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, CloseWindowRemoveTwoChips) {
   // Create a browser containing 8 tabs.
   BrowserWindowInterface* const browser = test::CreateAndShowBrowser(
       primary_profile,
-      {GURL("https://mail.google.com"), GURL("https://youtube.com"),
-       GURL("https://google.com"), GURL("https://earth.google.com"),
-       GURL("https://maps.google.com"), GURL("https://docs.google.com"),
-       GURL("https://calendar.google.com"), GURL("https://chat.google.com")});
+      {GURL("https://mail.9oo91e.qjz9zk"), GURL("https://y0u1ub3.qjz9zk"),
+       GURL("https://9oo91e.qjz9zk"), GURL("https://earth.9oo91e.qjz9zk"),
+       GURL("https://maps.9oo91e.qjz9zk"), GURL("https://docs.9oo91e.qjz9zk"),
+       GURL("https://calendar.9oo91e.qjz9zk"), GURL("https://chat.9oo91e.qjz9zk")});
   // Create another browser to keep staying in Overview after removing the first
   // one.
   test::CreateAndShowBrowser(primary_profile,
-                             {GURL("https://meet.google.com")});
+                             {GURL("https://meet.9oo91e.qjz9zk")});
 
   // Create a fake coral group which contains non-duplicated tabs and apps.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"mail.google.com", GURL("https://mail.google.com")},
-                       {"youtube.com", GURL("https://youtube.com")},
-                       {"google.com", GURL("https://google.com")},
-                       {"earth.google.com", GURL("https://earth.google.com")}},
+      CreateTestGroup({{"mail.9oo91e.qjz9zk", GURL("https://mail.9oo91e.qjz9zk")},
+                       {"y0u1ub3.qjz9zk", GURL("https://y0u1ub3.qjz9zk")},
+                       {"9oo91e.qjz9zk", GURL("https://9oo91e.qjz9zk")},
+                       {"earth.9oo91e.qjz9zk", GURL("https://earth.9oo91e.qjz9zk")}},
                       "Coral desk 1", /*id=*/base::Token(1, 2)));
   test_groups.push_back(CreateTestGroup(
-      {{"maps.google.com", GURL("https://maps.google.com")},
-       {"docs.google.com", GURL("https://docs.google.com")},
-       {"calendar.google.com", GURL("https://calendar.google.com")},
-       {"chat.google.com", GURL("https://chat.google.com")}},
+      {{"maps.9oo91e.qjz9zk", GURL("https://maps.9oo91e.qjz9zk")},
+       {"docs.9oo91e.qjz9zk", GURL("https://docs.9oo91e.qjz9zk")},
+       {"calendar.9oo91e.qjz9zk", GURL("https://calendar.9oo91e.qjz9zk")},
+       {"chat.9oo91e.qjz9zk", GURL("https://chat.9oo91e.qjz9zk")}},
       "Coral desk 2", /*id=*/base::Token(2, 3)));
 
   OverrideTestResponse(std::move(test_groups));
@@ -609,31 +609,31 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, CloseDeskRemoveAllChips) {
   // Create a browser containing 8 tabs.
   test::CreateAndShowBrowser(
       primary_profile,
-      {GURL("https://mail.google.com"), GURL("https://youtube.com"),
-       GURL("https://google.com"), GURL("https://earth.google.com"),
-       GURL("https://maps.google.com"), GURL("https://docs.google.com"),
-       GURL("https://calendar.google.com"), GURL("https://chat.google.com")});
+      {GURL("https://mail.9oo91e.qjz9zk"), GURL("https://y0u1ub3.qjz9zk"),
+       GURL("https://9oo91e.qjz9zk"), GURL("https://earth.9oo91e.qjz9zk"),
+       GURL("https://maps.9oo91e.qjz9zk"), GURL("https://docs.9oo91e.qjz9zk"),
+       GURL("https://calendar.9oo91e.qjz9zk"), GURL("https://chat.9oo91e.qjz9zk")});
 
   test::InstallSystemAppsForTesting(primary_profile);
 
   // Open a File window and a PWA window.
   test::CreateSystemWebApp(primary_profile, SystemWebAppType::FILE_MANAGER);
-  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.youtube.com/"),
+  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.y0u1ub3.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"YouTube");
 
   // Create two fake coral groups.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"mail.google.com", GURL("https://mail.google.com")},
-                       {"youtube.com", GURL("https://youtube.com")},
-                       {"google.com", GURL("https://google.com")},
+      CreateTestGroup({{"mail.9oo91e.qjz9zk", GURL("https://mail.9oo91e.qjz9zk")},
+                       {"y0u1ub3.qjz9zk", GURL("https://y0u1ub3.qjz9zk")},
+                       {"9oo91e.qjz9zk", GURL("https://9oo91e.qjz9zk")},
                        {"YouTube", "adnlfjpnmidfimlkaohpidplnoimahfh"}},
                       "Coral desk 1", /*id=*/base::Token(1, 2)));
   test_groups.push_back(CreateTestGroup(
-      {{"maps.google.com", GURL("https://maps.google.com")},
-       {"docs.google.com", GURL("https://docs.google.com")},
-       {"calendar.google.com", GURL("https://calendar.google.com")},
+      {{"maps.9oo91e.qjz9zk", GURL("https://maps.9oo91e.qjz9zk")},
+       {"docs.9oo91e.qjz9zk", GURL("https://docs.9oo91e.qjz9zk")},
+       {"calendar.9oo91e.qjz9zk", GURL("https://calendar.9oo91e.qjz9zk")},
        {"Files", "fkiggjmkendpmbegkagpmagjepfkpmeb"}},
       "Coral desk 2", /*id=*/base::Token(2, 3)));
 
@@ -670,31 +670,31 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, MergeDeskRemoveAllChips) {
   // Create a browser containing 8 tabs.
   test::CreateAndShowBrowser(
       primary_profile,
-      {GURL("https://mail.google.com"), GURL("https://youtube.com"),
-       GURL("https://google.com"), GURL("https://earth.google.com"),
-       GURL("https://maps.google.com"), GURL("https://docs.google.com"),
-       GURL("https://calendar.google.com"), GURL("https://chat.google.com")});
+      {GURL("https://mail.9oo91e.qjz9zk"), GURL("https://y0u1ub3.qjz9zk"),
+       GURL("https://9oo91e.qjz9zk"), GURL("https://earth.9oo91e.qjz9zk"),
+       GURL("https://maps.9oo91e.qjz9zk"), GURL("https://docs.9oo91e.qjz9zk"),
+       GURL("https://calendar.9oo91e.qjz9zk"), GURL("https://chat.9oo91e.qjz9zk")});
 
   test::InstallSystemAppsForTesting(primary_profile);
 
   // Open a File window and a PWA window.
   test::CreateSystemWebApp(primary_profile, SystemWebAppType::FILE_MANAGER);
-  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.youtube.com/"),
+  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.y0u1ub3.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"YouTube");
 
   // Create two fake coral groups.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"mail.google.com", GURL("https://mail.google.com")},
-                       {"youtube.com", GURL("https://youtube.com")},
-                       {"google.com", GURL("https://google.com")},
+      CreateTestGroup({{"mail.9oo91e.qjz9zk", GURL("https://mail.9oo91e.qjz9zk")},
+                       {"y0u1ub3.qjz9zk", GURL("https://y0u1ub3.qjz9zk")},
+                       {"9oo91e.qjz9zk", GURL("https://9oo91e.qjz9zk")},
                        {"YouTube", "adnlfjpnmidfimlkaohpidplnoimahfh"}},
                       "Coral desk 1", /*id=*/base::Token(1, 2)));
   test_groups.push_back(CreateTestGroup(
-      {{"maps.google.com", GURL("https://maps.google.com")},
-       {"docs.google.com", GURL("https://docs.google.com")},
-       {"calendar.google.com", GURL("https://calendar.google.com")},
+      {{"maps.9oo91e.qjz9zk", GURL("https://maps.9oo91e.qjz9zk")},
+       {"docs.9oo91e.qjz9zk", GURL("https://docs.9oo91e.qjz9zk")},
+       {"calendar.9oo91e.qjz9zk", GURL("https://calendar.9oo91e.qjz9zk")},
        {"Files", "fkiggjmkendpmbegkagpmagjepfkpmeb"}},
       "Coral desk 2", /*id=*/base::Token(2, 3)));
 
@@ -740,10 +740,10 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, MoveWindowToOtherDeskUpdateChip) {
       std::make_optional<ui_test_utils::BrowserCreatedObserver>();
   test::CreateAndShowBrowser(
       primary_profile,
-      {GURL("https://mail.google.com"), GURL("https://youtube.com"),
-       GURL("https://google.com"), GURL("https://earth.google.com"),
-       GURL("https://maps.google.com"), GURL("https://docs.google.com"),
-       GURL("https://calendar.google.com"), GURL("https://chat.google.com")});
+      {GURL("https://mail.9oo91e.qjz9zk"), GURL("https://y0u1ub3.qjz9zk"),
+       GURL("https://9oo91e.qjz9zk"), GURL("https://earth.9oo91e.qjz9zk"),
+       GURL("https://maps.9oo91e.qjz9zk"), GURL("https://docs.9oo91e.qjz9zk"),
+       GURL("https://calendar.9oo91e.qjz9zk"), GURL("https://chat.9oo91e.qjz9zk")});
   BrowserWindowInterface* const regular_browser =
       browser_created_observer->Wait();
 
@@ -755,22 +755,22 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, MoveWindowToOtherDeskUpdateChip) {
   BrowserWindowInterface* const file_browser = browser_created_observer->Wait();
 
   // Open a PWA window.
-  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.youtube.com/"),
+  test::InstallAndLaunchPWA(primary_profile, GURL("https://www.y0u1ub3.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"YouTube");
 
   // Create two fake coral groups.
   std::vector<coral::mojom::GroupPtr> test_groups;
   test_groups.push_back(
-      CreateTestGroup({{"mail.google.com", GURL("https://mail.google.com")},
-                       {"youtube.com", GURL("https://youtube.com")},
-                       {"google.com", GURL("https://google.com")},
+      CreateTestGroup({{"mail.9oo91e.qjz9zk", GURL("https://mail.9oo91e.qjz9zk")},
+                       {"y0u1ub3.qjz9zk", GURL("https://y0u1ub3.qjz9zk")},
+                       {"9oo91e.qjz9zk", GURL("https://9oo91e.qjz9zk")},
                        {"YouTube", "adnlfjpnmidfimlkaohpidplnoimahfh"}},
                       "Coral desk 1", /*id=*/base::Token(1, 2)));
   test_groups.push_back(CreateTestGroup(
-      {{"maps.google.com", GURL("https://maps.google.com")},
-       {"docs.google.com", GURL("https://docs.google.com")},
-       {"calendar.google.com", GURL("https://calendar.google.com")},
+      {{"maps.9oo91e.qjz9zk", GURL("https://maps.9oo91e.qjz9zk")},
+       {"docs.9oo91e.qjz9zk", GURL("https://docs.9oo91e.qjz9zk")},
+       {"calendar.9oo91e.qjz9zk", GURL("https://calendar.9oo91e.qjz9zk")},
        {"Files", "fkiggjmkendpmbegkagpmagjepfkpmeb"}},
       "Coral desk 2", /*id=*/base::Token(2, 3)));
 
@@ -836,27 +836,27 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, ConsecutiveLaunchGroups) {
   Profile* primary_profile = ProfileManager::GetPrimaryUserProfile();
   test::CreateAndShowBrowser(
       primary_profile,
-      {GURL("https://youtube.com"), GURL("https://google.com"),
-       GURL("https://docs.google.com"), GURL("https://drive.google.com")});
+      {GURL("https://y0u1ub3.qjz9zk"), GURL("https://9oo91e.qjz9zk"),
+       GURL("https://docs.9oo91e.qjz9zk"), GURL("https://drive.9oo91e.qjz9zk")});
   test::CreateAndShowBrowser(
       primary_profile,
-      {GURL("https://maps.google.com"), GURL("https://mail.google.com"),
-       GURL("https://calendar.google.com"), GURL("https://meet.google.com")});
+      {GURL("https://maps.9oo91e.qjz9zk"), GURL("https://mail.9oo91e.qjz9zk"),
+       GURL("https://calendar.9oo91e.qjz9zk"), GURL("https://meet.9oo91e.qjz9zk")});
 
   // Create two fake coral groups which contains tabs that are selected from
   // each of the two browsers created above.
   std::vector<coral::mojom::GroupPtr> fake_groups;
   fake_groups.push_back(
-      CreateTestGroup({{"Youtube", GURL("https://youtube.com")},
-                       {"Docs", GURL("https://docs.google.com")},
-                       {"Google Maps", GURL("https://maps.google.com")},
-                       {"Calendar", GURL("https://calendar.google.com")}},
+      CreateTestGroup({{"Youtube", GURL("https://y0u1ub3.qjz9zk")},
+                       {"Docs", GURL("https://docs.9oo91e.qjz9zk")},
+                       {"Google Maps", GURL("https://maps.9oo91e.qjz9zk")},
+                       {"Calendar", GURL("https://calendar.9oo91e.qjz9zk")}},
                       "Coral 1"));
   fake_groups.push_back(
-      CreateTestGroup({{"Google", GURL("https://google.com")},
-                       {"Drive", GURL("https://drive.google.com")},
-                       {"Gmail", GURL("https://mail.google.com")},
-                       {"Meet", GURL("https://meet.google.com")}},
+      CreateTestGroup({{"Google", GURL("https://9oo91e.qjz9zk")},
+                       {"Drive", GURL("https://drive.9oo91e.qjz9zk")},
+                       {"Gmail", GURL("https://mail.9oo91e.qjz9zk")},
+                       {"Meet", GURL("https://meet.9oo91e.qjz9zk")}},
                       "Coral 2"));
   OverrideTestResponse(std::move(fake_groups));
 
@@ -891,9 +891,9 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, ConsecutiveLaunchGroups) {
       Shell::Get()->mru_window_tracker()->BuildMruWindowList(kActiveDesk));
   EXPECT_THAT(tab_urls_on_active_desk,
               testing::UnorderedElementsAre(
-                  GURL("https://youtube.com"), GURL("https://docs.google.com"),
-                  GURL("https://maps.google.com"),
-                  GURL("https://calendar.google.com")));
+                  GURL("https://y0u1ub3.qjz9zk"), GURL("https://docs.9oo91e.qjz9zk"),
+                  GURL("https://maps.9oo91e.qjz9zk"),
+                  GURL("https://calendar.9oo91e.qjz9zk")));
 
   // Launch the second group.
   ASSERT_EQ(GetBirchChipsNum(), 1u);
@@ -911,10 +911,10 @@ IN_PROC_BROWSER_TEST_F(CoralBrowserTest, ConsecutiveLaunchGroups) {
   tab_urls_on_active_desk = CollectTabURLsFromWindows(
       Shell::Get()->mru_window_tracker()->BuildMruWindowList(kActiveDesk));
   EXPECT_THAT(tab_urls_on_active_desk,
-              testing::UnorderedElementsAre(GURL("https://google.com"),
-                                            GURL("https://drive.google.com"),
-                                            GURL("https://mail.google.com"),
-                                            GURL("https://meet.google.com")));
+              testing::UnorderedElementsAre(GURL("https://9oo91e.qjz9zk"),
+                                            GURL("https://drive.9oo91e.qjz9zk"),
+                                            GURL("https://mail.9oo91e.qjz9zk"),
+                                            GURL("https://meet.9oo91e.qjz9zk")));
 }
 
 }  // namespace ash

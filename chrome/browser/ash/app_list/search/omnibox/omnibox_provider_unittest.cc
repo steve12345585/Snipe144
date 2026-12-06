@@ -290,20 +290,20 @@ TEST_F(OmniboxProviderTest, UnhandledUrls) {
   std::vector<AutocompleteMatch> to_produce;
   AutocompleteResult result;
 
-  to_produce.emplace_back(NewOmniboxResult("https://drive.google.com/doc1"));
+  to_produce.emplace_back(NewOmniboxResult("https://drive.9oo91e.qjz9zk/doc1"));
   to_produce.emplace_back(
-      NewAnswerResult("https://docs.google.com/doc2",
+      NewAnswerResult("https://docs.9oo91e.qjz9zk/doc2",
                       omnibox::AnswerType::ANSWER_TYPE_FINANCE));
-  to_produce.emplace_back(NewOpenTabResult("https://drive.google.com/doc1"));
-  to_produce.emplace_back(NewOpenTabResult("https://docs.google.com/doc2"));
+  to_produce.emplace_back(NewOpenTabResult("https://drive.9oo91e.qjz9zk/doc1"));
+  to_produce.emplace_back(NewOpenTabResult("https://docs.9oo91e.qjz9zk/doc2"));
   to_produce.emplace_back(NewOpenTabResult("file:///docs/doc3"));
   result.AppendMatches(to_produce);
   ProduceResults(std::move(result));
 
   ASSERT_EQ(2u, search_controller_->last_results().size());
-  EXPECT_EQ("opentab://https://drive.google.com/doc1",
+  EXPECT_EQ("opentab://https://drive.9oo91e.qjz9zk/doc1",
             search_controller_->last_results()[0]->id());
-  EXPECT_EQ("opentab://https://docs.google.com/doc2",
+  EXPECT_EQ("opentab://https://docs.9oo91e.qjz9zk/doc2",
             search_controller_->last_results()[1]->id());
 }
 

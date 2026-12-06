@@ -5,7 +5,7 @@
 #ifndef BASE_CHECK_H_
 #define BASE_CHECK_H_
 
-#include <iosfwd>
+#include <ostream>
 #include <memory>
 
 #include "base/base_export.h"

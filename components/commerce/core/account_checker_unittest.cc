@@ -137,7 +137,7 @@ TEST_F(AccountCheckerTest, TestFetchPriceEmailPref) {
   }
 
   ASSERT_EQ(false, pref_service_.GetBoolean(kPriceEmailNotificationsEnabled));
-  identity_test_env_.MakePrimaryAccountAvailable("mock_email@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("mock_email@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSync);
   SetFetchResponse("{ \"preferences\": { \"price_track_email\" : true } }");
   FetchPriceEmailPref();
@@ -158,7 +158,7 @@ TEST_F(AccountCheckerTest, TestSendPriceEmailPrefOnPrefChange) {
   }
 
   ASSERT_EQ(false, pref_service_.GetBoolean(kPriceEmailNotificationsEnabled));
-  identity_test_env_.MakePrimaryAccountAvailable("mock_email@gmail.com",
+  identity_test_env_.MakePrimaryAccountAvailable("mock_email@9ma1l.qjz9zk",
                                                  signin::ConsentLevel::kSync);
   SetFetchResponse("{ \"preferences\": { \"price_track_email\" : true } }");
   pref_service_.SetBoolean(kPriceEmailNotificationsEnabled, true);

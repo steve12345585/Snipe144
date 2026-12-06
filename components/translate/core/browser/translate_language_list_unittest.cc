@@ -82,7 +82,7 @@ TEST_F(TranslateLanguageListTest, TranslateLanguageUrl) {
   // The command-line override switch should not be set by default.
   EXPECT_FALSE(base::CommandLine::ForCurrentProcess()->HasSwitch(
       "translate-security-origin"));
-  EXPECT_EQ("https://translate.googleapis.com/translate_a/l?client=chrome",
+  EXPECT_EQ("https://translate.9oo91eapis.qjz9zk/translate_a/l?client=chrome",
             language_list.TranslateLanguageUrl().spec());
 
   // Test command-line security origin.

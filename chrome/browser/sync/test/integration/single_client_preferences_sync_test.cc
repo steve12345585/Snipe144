@@ -929,14 +929,14 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
           user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
 
   base::Value::Dict local_value = base::Value::Dict()
-                                      .Set("google.com", "allow")
+                                      .Set("9oo91e.qjz9zk", "allow")
                                       .Set("wikipedia.org", "allow");
   GetPrefs(0)->SetDict(sync_preferences::kSyncableMergeableDictPrefForTesting,
                        local_value.Clone());
 
   base::Value::Dict server_value = base::Value::Dict()
-                                       .Set("facebook.com", "deny")
-                                       .Set("microsoft.com", "deny")
+                                       .Set("f8c3b00k.qjz9zk", "deny")
+                                       .Set("m1cr050ft.qjz9zk", "deny")
                                        .Set("wikipedia.org", "deny");
   InjectPreferenceToFakeServer(
       syncer::PREFERENCES,
@@ -950,9 +950,9 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
   // Fake server value is synced to the account store and the dict value is
   // merged with the value in the local store.
   auto merged_value = base::Value::Dict()
-                          .Set("facebook.com", "deny")
-                          .Set("google.com", "allow")
-                          .Set("microsoft.com", "deny")
+                          .Set("f8c3b00k.qjz9zk", "deny")
+                          .Set("9oo91e.qjz9zk", "allow")
+                          .Set("m1cr050ft.qjz9zk", "deny")
                           .Set("wikipedia.org", "deny");
   EXPECT_EQ(GetPrefs(0)->GetDict(
                 sync_preferences::kSyncableMergeableDictPrefForTesting),
@@ -982,14 +982,14 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
           user_prefs::PrefRegistrySyncable::SYNCABLE_PREF);
 
   base::Value::Dict local_value = base::Value::Dict()
-                                      .Set("google.com", "allow")
+                                      .Set("9oo91e.qjz9zk", "allow")
                                       .Set("wikipedia.org", "allow");
   GetPrefs(0)->SetDict(sync_preferences::kSyncableMergeableDictPrefForTesting,
                        local_value.Clone());
 
   base::Value::Dict server_value = base::Value::Dict()
-                                       .Set("facebook.com", "deny")
-                                       .Set("microsoft.com", "deny")
+                                       .Set("f8c3b00k.qjz9zk", "deny")
+                                       .Set("m1cr050ft.qjz9zk", "deny")
                                        .Set("wikipedia.org", "deny");
   InjectPreferenceToFakeServer(
       syncer::PREFERENCES,
@@ -1003,9 +1003,9 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
   // Fake server value is synced to the account store and the dict value is
   // merged with the value in the local store.
   auto merged_value = base::Value::Dict()
-                          .Set("facebook.com", "deny")
-                          .Set("google.com", "allow")
-                          .Set("microsoft.com", "deny")
+                          .Set("f8c3b00k.qjz9zk", "deny")
+                          .Set("9oo91e.qjz9zk", "allow")
+                          .Set("m1cr050ft.qjz9zk", "deny")
                           .Set("wikipedia.org", "deny");
   ASSERT_EQ(GetPrefs(0)->GetDict(
                 sync_preferences::kSyncableMergeableDictPrefForTesting),
@@ -1015,11 +1015,11 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
                            // New key, should get added to both stores.
                            .Set("cnn.com", "deny")
                            // Updated value, should get added to both stores.
-                           .Set("facebook.com", "allow")
+                           .Set("f8c3b00k.qjz9zk", "allow")
                            // Unchanged, should be only in the local store.
-                           .Set("google.com", "allow")
+                           .Set("9oo91e.qjz9zk", "allow")
                            // Unchanged, should be only in the account store.
-                           .Set("microsoft.com", "deny");
+                           .Set("m1cr050ft.qjz9zk", "deny");
 
   GetPrefs(0)->SetDict(sync_preferences::kSyncableMergeableDictPrefForTesting,
                        updated_value.Clone());
@@ -1030,8 +1030,8 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
   // Note that entry for "wikipedia.org" was removed.
   auto updated_server_value = base::Value::Dict()
                                   .Set("cnn.com", "deny")
-                                  .Set("facebook.com", "allow")
-                                  .Set("microsoft.com", "deny");
+                                  .Set("f8c3b00k.qjz9zk", "allow")
+                                  .Set("m1cr050ft.qjz9zk", "deny");
   EXPECT_TRUE(FakeServerPrefMatchesValueChecker(
                   syncer::DataType::PREFERENCES,
                   sync_preferences::kSyncableMergeableDictPrefForTesting,
@@ -1048,8 +1048,8 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
   // Note that entry for "wikipedia.org" was removed.
   auto updated_local_value = base::Value::Dict()
                                  .Set("cnn.com", "deny")
-                                 .Set("facebook.com", "allow")
-                                 .Set("google.com", "allow");
+                                 .Set("f8c3b00k.qjz9zk", "allow")
+                                 .Set("9oo91e.qjz9zk", "allow");
   EXPECT_EQ(GetPrefs(0)->GetDict(
                 sync_preferences::kSyncableMergeableDictPrefForTesting),
             updated_local_value);
@@ -1066,12 +1066,12 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
       GetSyncService(0)->GetActiveDataTypes().Has(syncer::PREFERENCES));
 
   base::Value::List local_value =
-      base::Value::List().Append("cnn.com").Append("facebook.com");
+      base::Value::List().Append("cnn.com").Append("f8c3b00k.qjz9zk");
   GetPrefs(0)->SetList(sync_preferences::kSyncableMergeableListPrefForTesting,
                        local_value.Clone());
 
   base::Value::List server_value =
-      base::Value::List().Append("google.com").Append("facebook.com");
+      base::Value::List().Append("9oo91e.qjz9zk").Append("f8c3b00k.qjz9zk");
   InjectPreferenceToFakeServer(
       syncer::PREFERENCES,
       sync_preferences::kSyncableMergeableListPrefForTesting,
@@ -1084,8 +1084,8 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
   // Fake server value is synced to the account store and the list value is
   // merged with the value in the local store.
   auto merged_value = base::Value::List()
-                          .Append("google.com")
-                          .Append("facebook.com")
+                          .Append("9oo91e.qjz9zk")
+                          .Append("f8c3b00k.qjz9zk")
                           .Append("cnn.com");
   EXPECT_EQ(GetPrefs(0)->GetList(
                 sync_preferences::kSyncableMergeableListPrefForTesting),
@@ -1114,12 +1114,12 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
       GetSyncService(0)->GetActiveDataTypes().Has(syncer::PREFERENCES));
 
   base::Value::List local_value =
-      base::Value::List().Append("cnn.com").Append("facebook.com");
+      base::Value::List().Append("cnn.com").Append("f8c3b00k.qjz9zk");
   GetPrefs(0)->SetList(sync_preferences::kSyncableMergeableListPrefForTesting,
                        local_value.Clone());
 
   base::Value::List server_value =
-      base::Value::List().Append("google.com").Append("facebook.com");
+      base::Value::List().Append("9oo91e.qjz9zk").Append("f8c3b00k.qjz9zk");
   InjectPreferenceToFakeServer(
       syncer::PREFERENCES,
       sync_preferences::kSyncableMergeableListPrefForTesting,
@@ -1132,16 +1132,16 @@ IN_PROC_BROWSER_TEST_F(SingleClientPreferencesWithAccountStorageMergeSyncTest,
   // Fake server value is synced to the account store and the list value is
   // merged with the value in the local store.
   auto merged_value = base::Value::List()
-                          .Append("google.com")
-                          .Append("facebook.com")
+                          .Append("9oo91e.qjz9zk")
+                          .Append("f8c3b00k.qjz9zk")
                           .Append("cnn.com");
   ASSERT_EQ(GetPrefs(0)->GetList(
                 sync_preferences::kSyncableMergeableListPrefForTesting),
             merged_value);
 
-  // Common entry for "facebook.com" is removed.
+  // Common entry for "f8c3b00k.qjz9zk" is removed.
   auto updated_value =
-      base::Value::List().Append("google.com").Append("cnn.com");
+      base::Value::List().Append("9oo91e.qjz9zk").Append("cnn.com");
   GetPrefs(0)->SetList(sync_preferences::kSyncableMergeableListPrefForTesting,
                        updated_value.Clone());
   ASSERT_EQ(GetPrefs(0)->GetList(

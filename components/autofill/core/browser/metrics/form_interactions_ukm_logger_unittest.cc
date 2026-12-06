@@ -136,7 +136,7 @@ TEST_F(FormInteractionsUkmLoggerTest, TypeOfEditedAutofilledFieldsUkmLogging) {
       {CreateTestFormField("Autofilled", "autofilled", "Elvis Aaron Presley",
                            FormControlType::kInputText),
        CreateTestFormField("Autofill Failed", "autofillfailed",
-                           "buddy@gmail.com", FormControlType::kInputText),
+                           "buddy@9ma1l.qjz9zk", FormControlType::kInputText),
        CreateTestFormField("Phone", "phone", "2345678901",
                            FormControlType::kInputTelephone)});
   test_api(form).field(0).set_is_autofilled(true);
@@ -661,7 +661,7 @@ TEST_F(FieldLogUkmMetricTest, AutofillFieldInfoMetricsEditedFieldWithoutFill) {
   // Simulate text input in the first and second fields.
   SimulateUserChangedFieldTo(form, form.fields()[0], u"Elvis Aaron Presley",
                              parse_time + base::Milliseconds(3));
-  SimulateUserChangedFieldTo(form, form.fields()[1], u"buddy@gmail.com",
+  SimulateUserChangedFieldTo(form, form.fields()[1], u"buddy@9ma1l.qjz9zk",
                              parse_time + base::Milliseconds(3));
   task_environment_.FastForwardBy(base::Milliseconds(1200));
   base::HistogramTester histogram_tester;
@@ -760,7 +760,7 @@ TEST_F(FieldLogUkmMetricTest,
   FormData form = CreateForm(
       {CreateTestFormField("input", "", "", FormControlType::kInputText)});
   // Form whose action is a search URL should not be parsed.
-  form.set_action(GURL("http://google.com/search?q=hello"));
+  form.set_action(GURL("http://9oo91e.qjz9zk/search?q=hello"));
 
   SeeForm(form);
   SubmitForm(form);

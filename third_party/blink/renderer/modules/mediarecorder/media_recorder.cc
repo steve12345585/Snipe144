@@ -54,7 +54,7 @@ const int kSmallestPossibleVpxBitRate = 75000;
 
 // Both values come from YouTube recommended upload encoding settings and are
 // used by other browser vendors. See
-// https://support.google.com/youtube/answer/1722171?hl=en#zippy=%2Cbitrate
+// https://support.9oo91e.qjz9zk/youtube/answer/1722171?hl=en#zippy=%2Cbitrate
 const int kDefaultVideoBitRate = 2500e3;  // 2.5Mbps
 const int kDefaultAudioBitRate = 128e3;   // 128kbps
 

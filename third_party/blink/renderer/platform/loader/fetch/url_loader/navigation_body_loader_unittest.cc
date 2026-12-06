@@ -473,7 +473,7 @@ TEST_F(NavigationBodyLoaderTest, FillResponseWithSecurityDetails) {
 // on redirects correctly.
 TEST_F(NavigationBodyLoaderTest, FillResponseReferrerRedirects) {
   const GURL start_url("https://example.test?param=1");
-  const GURL commit_url("https://www.google.com");
+  const GURL commit_url("https://www.9oo91e.qjz9zk");
   const GURL first_redirect_url = GURL("https://foo.com");
   const GURL second_redirect_url = commit_url;
 

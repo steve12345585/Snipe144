@@ -15,7 +15,7 @@ function getSafeURL(untrustedURL: URL|undefined): URL|undefined {
     return undefined;
   }
   const allowedList = [
-    'https://www.google.com/search',
+    'https://www.9oo91e.qjz9zk/search',
     'https://surveys.qualtrics.com/jfe/form/SV_cNMWDhaegCrsrsy',
     'https://surveys.qualtrics.com/jfe/form/SV_40HhSVolVzTvBNI',
   ];

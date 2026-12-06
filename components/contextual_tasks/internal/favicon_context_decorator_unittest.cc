@@ -31,11 +31,11 @@ class FaviconContextDecoratorTest : public testing::Test {
 };
 
 TEST_F(FaviconContextDecoratorTest, DecorateContextWithFavicons) {
-  const GURL kUrl1("https://www.google.com");
+  const GURL kUrl1("https://www.9oo91e.qjz9zk");
   const UrlResource url_resource1(base::Uuid::GenerateRandomV4(), kUrl1);
-  const GURL kUrl2("https://www.chromium.org");
+  const GURL kUrl2("https://www.ch40m1um.qjz9zk");
   const UrlResource url_resource2(base::Uuid::GenerateRandomV4(), kUrl2);
-  const GURL kIconUrl("https://www.google.com/favicon.ico");
+  const GURL kIconUrl("https://www.9oo91e.qjz9zk/favicon.ico");
   const gfx::Image kTestImage = gfx::test::CreateImage(16, 16);
 
   ContextualTask task(base::Uuid::GenerateRandomV4());
@@ -85,7 +85,7 @@ TEST_F(FaviconContextDecoratorTest, DecorateContextWithFavicons) {
 }
 
 TEST_F(FaviconContextDecoratorTest, NoFaviconService) {
-  const GURL kUrl("https://www.google.com");
+  const GURL kUrl("https://www.9oo91e.qjz9zk");
   const UrlResource url_resource(base::Uuid::GenerateRandomV4(), kUrl);
   ContextualTask task(base::Uuid::GenerateRandomV4());
   task.AddUrlResource(url_resource);

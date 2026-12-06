@@ -41,7 +41,7 @@ constexpr net::NetworkTrafficAnnotationTag kCardArtImageTrafficAnnotation =
         destination: GOOGLE_OWNED_SERVICE
         internal {
           contacts {
-            email: "chrome-payments-team@google.com"
+            email: "chrome-payments-team@9oo91e.qjz9zk"
           }
         }
         last_reviewed: "2025-04-14"

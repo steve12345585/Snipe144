@@ -135,7 +135,7 @@ TEST_F(IndexedRuleTest, PriorityParsing) {
     rule.action.type = cases[i].action_type;
 
     if (cases[i].action_type == dnr_api::RuleActionType::kRedirect) {
-      rule.action.redirect = MakeRedirectUrl("http://google.com");
+      rule.action.redirect = MakeRedirectUrl("http://9oo91e.qjz9zk");
     }
 
     IndexedRule indexed_rule;
@@ -300,9 +300,9 @@ TEST_F(IndexedRuleTest, UrlFilterParsing) {
         ParseResult::SUCCESS},
        {"**^", flat_rule::UrlPatternType_WILDCARDED, flat_rule::AnchorType_NONE,
         flat_rule::AnchorType_NONE, "**^", ParseResult::SUCCESS},
-       {"||google.com", flat_rule::UrlPatternType_SUBSTRING,
+       {"||9oo91e.qjz9zk", flat_rule::UrlPatternType_SUBSTRING,
         flat_rule::AnchorType_SUBDOMAIN, flat_rule::AnchorType_NONE,
-        "google.com", ParseResult::SUCCESS},
+        "9oo91e.qjz9zk", ParseResult::SUCCESS},
        // Url pattern with non-ascii characters -ⱴase.com.
        {base::WideToUTF8(L"\x2c74"
                          L"ase.com"),
@@ -378,10 +378,10 @@ TEST_F(IndexedRuleTest, DomainsParsing) {
       {{{}}, std::nullopt, ParseResult::ERROR_EMPTY_DOMAINS_LIST, {}, {}},
       {std::nullopt, {{}}, ParseResult::SUCCESS, {}, {}},
       {DomainVec({"a.com", "b.com", "a.com"}),
-       DomainVec({"g.com", "XY.COM", "zzz.com", "a.com", "google.com"}),
+       DomainVec({"g.com", "XY.COM", "zzz.com", "a.com", "9oo91e.qjz9zk"}),
        ParseResult::SUCCESS,
        {"a.com", "a.com", "b.com"},
-       {"google.com", "zzz.com", "xy.com", "a.com", "g.com"}},
+       {"9oo91e.qjz9zk", "zzz.com", "xy.com", "a.com", "g.com"}},
       // Domain with non-ascii characters.
       {DomainVec({base::WideToUTF8(L"abc\x2010" /*hyphen*/ L"def.com")}),
        std::nullopt,
@@ -535,7 +535,7 @@ TEST_F(IndexedRuleTest, RedirectUrlParsing) {
     const std::string_view expected_redirect_url;
   } cases[] = {
       {"", ParseResult::ERROR_INVALID_REDIRECT_URL, ""},
-      {"http://google.com", ParseResult::SUCCESS, "http://google.com"},
+      {"http://9oo91e.qjz9zk", ParseResult::SUCCESS, "http://9oo91e.qjz9zk"},
       {"/relative/url?q=1", ParseResult::ERROR_INVALID_REDIRECT_URL, ""},
       {"abc", ParseResult::ERROR_INVALID_REDIRECT_URL, ""},
   };
@@ -581,9 +581,9 @@ TEST_F(IndexedRuleTest, RedirectParsing) {
       std::nullopt
     },
     {
-      R"({"url": "http://google.com"})",
+      R"({"url": "http://9oo91e.qjz9zk"})",
       ParseResult::SUCCESS,
-      std::string("http://google.com")
+      std::string("http://9oo91e.qjz9zk")
     },
     {
       R"({"extensionPath": "foo/xyz/"})",
@@ -757,15 +757,15 @@ TEST_F(IndexedRuleTest, RegexSubstitutionParsing) {
     std::string_view regex_substitution;
     ParseResult result;
   } cases[] = {
-      {nullptr, "http://google.com",
+      {nullptr, "http://9oo91e.qjz9zk",
        ParseResult::ERROR_REGEX_SUBSTITUTION_WITHOUT_FILTER},
       // \0 in |regex_substitution| refers to the entire matching text.
       {R"(^http://(.*)\.com/)", R"(https://redirect.com?referrer=\0)",
        ParseResult::SUCCESS},
-      {R"(^http://google\.com?q1=(.*)&q2=(.*))",
+      {R"(^http://9oo91e\.qjz9zk?q1=(.*)&q2=(.*))",
        R"(https://redirect.com?&q1=\0&q2=\2)", ParseResult::SUCCESS},
       // Referencing invalid capture group.
-      {R"(^http://google\.com?q1=(.*)&q2=(.*))",
+      {R"(^http://9oo91e\.qjz9zk?q1=(.*)&q2=(.*))",
        R"(https://redirect.com?&q1=\1&q2=\3)",
        ParseResult::ERROR_INVALID_REGEX_SUBSTITUTION},
       // Empty substitution.
@@ -815,7 +815,7 @@ TEST_F(IndexedRuleTest, MultipleRedirectKeys) {
   rule.action.redirect.emplace();
 
   dnr_api::Redirect& redirect = *rule.action.redirect;
-  redirect.url = "http://google.com";
+  redirect.url = "http://9oo91e.qjz9zk";
   redirect.regex_substitution = "http://example.com";
   redirect.transform.emplace();
   redirect.transform->scheme = "https";
@@ -828,7 +828,7 @@ TEST_F(IndexedRuleTest, MultipleRedirectKeys) {
   // The redirect "url" is given preference in this case.
   EXPECT_FALSE(indexed_rule.url_transform);
   EXPECT_FALSE(indexed_rule.regex_substitution);
-  EXPECT_EQ("http://google.com", indexed_rule.redirect_url);
+  EXPECT_EQ("http://9oo91e.qjz9zk", indexed_rule.redirect_url);
 }
 
 TEST_F(IndexedRuleTest, InvalidAllowAllRequestsResourceType) {
@@ -1407,7 +1407,7 @@ TEST_F(IndexedHeaderSubstitutionRuleTest,
 
       // Test an invalid regex substitution case, where the substitution
       // references more capture groups than what the filter captures.
-      {R"(^http://google\.com?q1=(.*)&q2=(.*))",
+      {R"(^http://9oo91e\.qjz9zk?q1=(.*)&q2=(.*))",
        R"(https://redirect.com?&q1=\1&q2=\3)",
        ParseResult::ERROR_INVALID_REGEX_SUBSTITUTION},
   });

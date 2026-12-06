@@ -21,7 +21,7 @@ from py_utils import retry_util  # pylint: disable=import-error
 # Some services pad JSON responses with a security prefix to prevent against
 # XSSI attacks. If found, the prefix is stripped off before attempting to parse
 # a JSON response.
-# See e.g.: https://gerrit-review.googlesource.com/Documentation/rest-api.html#output
+# See e.g.: https://gerrit-review.9oo91esource.qjz9zk/Documentation/rest-api.html#output
 JSON_SECURITY_PREFIX = ")]}'"
 
 

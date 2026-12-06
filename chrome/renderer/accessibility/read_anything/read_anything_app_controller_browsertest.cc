@@ -161,7 +161,7 @@ class ReadAnythingAppControllerTest : public ChromeRenderViewTest {
       const ReadAnythingAppControllerTest&) = delete;
 
   const std::string DOCS_URL =
-      "https://docs.google.com/document/d/"
+      "https://docs.9oo91e.qjz9zk/document/d/"
       "1t6x1PQaQWjE8wb9iyYmFaoK1XAEgsl8G1Hx3rzfpoKA/"
       "edit?ouid=103677288878638916900&usp=docs_home&ths=true";
 
@@ -586,14 +586,14 @@ TEST_F(ReadAnythingAppControllerTest, OnUrlInformationSet_LogsReload) {
   ui::AXTreeUpdate update1;
   ui::AXTreeID id_1 = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update1, id_1);
-  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.google.com");
+  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.9oo91e.qjz9zk");
   update1.root_id = root1.id;
   update1.nodes = {std::move(root1)};
 
   ui::AXTreeUpdate update2;
   ui::AXTreeID id_2 = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update2, id_2);
-  ui::AXNodeData root2 = test::LinkNode(/* id= */ 5, "https://www.google.com");
+  ui::AXNodeData root2 = test::LinkNode(/* id= */ 5, "https://www.9oo91e.qjz9zk");
   update2.root_id = root2.id;
   update2.nodes = {std::move(root2)};
   base::HistogramTester histogram_tester;
@@ -620,7 +620,7 @@ TEST_F(ReadAnythingAppControllerTest, OnUrlInformationSet_LogsNewPage) {
   ui::AXTreeUpdate update1;
   ui::AXTreeID id_1 = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update1, id_1);
-  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.google.com");
+  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.9oo91e.qjz9zk");
   update1.root_id = root1.id;
   update1.nodes = {std::move(root1)};
 
@@ -652,7 +652,7 @@ TEST_F(ReadAnythingAppControllerTest,
   ui::AXTreeUpdate update1;
   ui::AXTreeID id_1 = ui::AXTreeID::CreateNewAXTreeID();
   test::SetUpdateTreeID(&update1, id_1);
-  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.google.com");
+  ui::AXNodeData root1 = test::LinkNode(/* id= */ 1, "https://www.9oo91e.qjz9zk");
   update1.root_id = root1.id;
   update1.nodes = {std::move(root1)};
 
@@ -1355,7 +1355,7 @@ TEST_F(ReadAnythingAppControllerTest,
   node2.AddStringAttribute(ax::mojom::StringAttribute::kName,
                            more_text_content);
 
-  ui::AXNodeData root = test::LinkNode(/* id= */ 1, "https://www.google.com");
+  ui::AXNodeData root = test::LinkNode(/* id= */ 1, "https://www.9oo91e.qjz9zk");
   root.child_ids = {node1.id, node2.id};
   root.role = ax::mojom::Role::kParagraph;
   update.root_id = root.id;
@@ -1386,8 +1386,8 @@ TEST_F(ReadAnythingAppControllerTest, GetDisplayNameForLocale) {
 }
 
 TEST_F(ReadAnythingAppControllerTest, GetUrl) {
-  std::string http_url = "http://www.google.com";
-  std::string https_url = "https://www.google.com";
+  std::string http_url = "http://www.9oo91e.qjz9zk";
+  std::string https_url = "https://www.9oo91e.qjz9zk";
   std::string invalid_url = "cats";
   std::string missing_url = "";
   std::string js = "javascript:alert(origin)";
@@ -1781,7 +1781,7 @@ TEST_F(ReadAnythingAppControllerTest, IsGoogleDocs) {
   test::SetUpdateTreeID(&update, id_1);
   update.root_id = 1;
 
-  ui::AXNodeData node = test::LinkNode(/*id = */ 1, "www.google.com");
+  ui::AXNodeData node = test::LinkNode(/*id = */ 1, "www.9oo91e.qjz9zk");
   update.nodes = {std::move(node)};
   AccessibilityEventReceived({std::move(update)});
   EXPECT_TRUE(
@@ -2191,7 +2191,7 @@ TEST_F(ReadAnythingAppControllerTest, ScrollToTargetNode_ScrollsIfGoogleDocs) {
   root.id = 1;
   root.AddStringAttribute(
       ax::mojom::StringAttribute::kUrl,
-      "https://docs.google.com/document/d/"
+      "https://docs.9oo91e.qjz9zk/document/d/"
       "1t6x1PQaQWjE8wb9iyYmFaoK1XAEgsl8G1Hx3rzfpoKA/"
       "edit?ouid=103677288878638916900&usp=docs_home&ths=true");
   node.id = 2;
@@ -2224,7 +2224,7 @@ TEST_F(ReadAnythingAppControllerTest,
 
   root.id = 1;
   root.AddStringAttribute(ax::mojom::StringAttribute::kUrl,
-                          "https://www.google.com/");
+                          "https://www.9oo91e.qjz9zk/");
   node.id = 2;
   root.child_ids = {node.id};
   update.root_id = root.id;

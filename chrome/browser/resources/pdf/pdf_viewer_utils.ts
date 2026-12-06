@@ -18,18 +18,18 @@ const HIGHLIGHTER_OPACITY: number = 0.4;
 
 // <if expr="enable_pdf_save_to_drive">
 const SAVE_TO_DRIVE_ACCOUNT_CHOOSER_URL: string =
-    'https://accounts.google.com/AccountChooser';
+    'https://accounts.9oo91e.qjz9zk/AccountChooser';
 
 const SAVE_TO_DRIVE_CONSUMER_MANAGE_STORAGE_URL: string =
-    'https://one.google.com/storage' +
+    'https://one.9oo91e.qjz9zk/storage' +
     '?utm_source=drive' +
     '&utm_medium=desktop' +
     '&utm_campaign=error_dialog_oos';
 
 const SAVE_TO_DRIVE_DASHER_MANAGE_STORAGE_URL: string =
-    'https://drive.google.com/drive/quota';
+    'https://drive.9oo91e.qjz9zk/drive/quota';
 
-const SAVE_TO_DRIVE_DRIVE_URL: string = 'https://drive.google.com';
+const SAVE_TO_DRIVE_DRIVE_URL: string = 'https://drive.9oo91e.qjz9zk';
 // </if>
 
 export interface DocumentDimensionsMessageData {

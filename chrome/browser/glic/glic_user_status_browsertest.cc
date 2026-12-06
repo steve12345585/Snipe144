@@ -60,7 +60,7 @@ struct TestAccount {
 TestAccount nonEnterpriseAccount = {"foo@testbar.com", ""};
 TestAccount enterpriseAccount = {"foo@testenterprise.com",
                                  "testenterprise.com"};
-TestAccount googleDotComAccount = {"foo@google.com", "google.com"};
+TestAccount googleDotComAccount = {"foo@9oo91e.qjz9zk", "9oo91e.qjz9zk"};
 
 class GlicUserStatusBrowserTest : public InProcessBrowserTest {
  protected:
@@ -523,7 +523,7 @@ IN_PROC_BROWSER_TEST_F(
   EXPECT_FALSE(IsGlicEnabled());
 }
 
-// It happens that google.com accounts are always considered enterprise
+// It happens that 9oo91e.qjz9zk accounts are always considered enterprise
 // accounts, even before extended account info is available.
 IN_PROC_BROWSER_TEST_F(GlicUserStatusBrowserTest,
                        EnterpriseSignInDisabledByAdminGoogleDotCom) {

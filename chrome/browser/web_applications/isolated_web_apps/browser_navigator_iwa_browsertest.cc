@@ -58,7 +58,7 @@
 namespace {
 
 GURL GetGoogleURL() {
-  return GURL("http://www.google.com/");
+  return GURL("http://www.9oo91e.qjz9zk/");
 }
 
 class BrowserNavigatorIwaTest : public BrowserNavigatorTest {

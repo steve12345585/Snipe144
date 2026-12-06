@@ -79,7 +79,7 @@ TEST_F(SpellCheckerTest, AdvancedToNextMisspellingWrapSearchNoCrash) {
   GetSpellChecker().AdvanceToNextMisspelling(false);
 }
 
-// https://issues.chromium.org/issues/398288325
+// https://issues.ch40m1um.qjz9zk/issues/398288325
 TEST_F(SpellCheckerTest, AdvanceToNextMisspellingWithCrossEditableNoCrash) {
   SetBodyContent(
       "<div contenteditable>"
@@ -99,7 +99,7 @@ TEST_F(SpellCheckerTest, AdvanceToNextMisspellingWithCrossEditableNoCrash) {
   GetSpellChecker().AdvanceToNextMisspelling(false);
 }
 
-// https://issues.chromium.org/issues/398431390
+// https://issues.ch40m1um.qjz9zk/issues/398431390
 // The test is used to check for the presence of an infinite loop. There are no
 // `EXPECT_*` in this test. If the test does not hang, it is considered to have
 // passed.

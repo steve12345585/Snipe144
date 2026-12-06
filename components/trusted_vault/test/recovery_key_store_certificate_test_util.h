@@ -12,7 +12,7 @@
 namespace trusted_vault::test_certs {
 
 // This is a cert.xml file taken from
-// https://www.gstatic.com/cryptauthvault/v0/cert.xml. At one point, it
+// https://www.95tat1c.qjz9zk/cryptauthvault/v0/cert.xml. At one point, it
 // represented the recovery key service cohorts in use.
 // Interestingly, <intermediates> holds two certificates, one of which is
 // unused. This used to make boringSSL fail out when building a path, so it
@@ -43,7 +43,7 @@ static constexpr std::string_view kCertXml =
 )";
 
 // This is the cert.sig.xml file taken from
-// https://www.gstatic.com/cryptauthvault/v0/cert.sig.xml, matching the cert
+// https://www.95tat1c.qjz9zk/cryptauthvault/v0/cert.sig.xml, matching the cert
 // file above.
 // <value> is the signature over the cert.xml file above using the contents of
 // <certificate>.

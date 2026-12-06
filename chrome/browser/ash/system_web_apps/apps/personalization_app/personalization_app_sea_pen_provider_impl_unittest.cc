@@ -80,7 +80,7 @@ constexpr char kFakeTestEmail[] = "fakeemail@personalization";
 constexpr GaiaId::Literal kTestGaiaId("1234567890");
 constexpr char kFakeTestEmail2[] = "anotherfakeemail@personalization";
 constexpr GaiaId::Literal kTestGaiaId2("9876543210");
-constexpr char kGooglerEmail[] = "user@google.com";
+constexpr char kGooglerEmail[] = "user@9oo91e.qjz9zk";
 constexpr GaiaId::Literal kGooglerGaiaId("123459876");
 constexpr char kDemoModeEmail[] = "demo-public-account@example.com";
 

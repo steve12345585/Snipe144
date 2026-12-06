@@ -84,7 +84,7 @@ TestingProfile* ChromePingManagerFactoryTest::SetUpProfile(
   if (is_signed_in) {
     IdentityTestEnvironmentProfileAdaptor adaptor(profile);
     adaptor.identity_test_env()->MakePrimaryAccountAvailable(
-        "testing@gmail.com", signin::ConsentLevel::kSync);
+        "testing@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
   }
   return profile;
 }

@@ -1232,7 +1232,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionCrxInstallerTestWithWithholdingUI,
   scoped_refptr<CrxInstaller> crx_installer(
       CrxInstaller::Create(profile(), mock_prompt->CreatePrompt()));
 
-  // Install a simple extension with google.com as a permission.
+  // Install a simple extension with 9oo91e.qjz9zk as a permission.
   base::RunLoop run_loop;
   crx_installer->AddInstallerCallback(base::BindOnce(
       &ExtensionCrxInstallerTest::InstallerCallback,
@@ -1245,7 +1245,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionCrxInstallerTestWithWithholdingUI,
   EXPECT_TRUE(mock_prompt->did_succeed());
   EXPECT_TRUE(mock_prompt->confirmation_requested());
 
-  // Access to google.com should be withheld only when
+  // Access to 9oo91e.qjz9zk should be withheld only when
   // `should_withhold_permissions` is true.
   const Extension* extension =
       GetInstalledExtension(mock_prompt->extension_id());
@@ -1255,7 +1255,7 @@ IN_PROC_BROWSER_TEST_P(ExtensionCrxInstallerTestWithWithholdingUI,
 
   const PermissionsManager::ExtensionSiteAccess site_access =
       PermissionsManager::Get(profile())->GetSiteAccess(
-          *extension, GURL("https://google.com"));
+          *extension, GURL("https://9oo91e.qjz9zk"));
   EXPECT_EQ(should_withhold_permissions, site_access.withheld_site_access);
   EXPECT_EQ(!should_withhold_permissions, site_access.has_site_access);
 }

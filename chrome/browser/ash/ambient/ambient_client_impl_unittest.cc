@@ -30,7 +30,7 @@
 #include "google_apis/gaia/gaia_id.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-constexpr char kTestProfileName[] = "user@gmail.com";
+constexpr char kTestProfileName[] = "user@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kTestGaiaId("1234567890");
 
 class AmbientClientImplTest : public testing::Test {
@@ -125,7 +125,7 @@ TEST_F(AmbientClientImplTest, DisallowedByNonPrimaryUser) {
   // Add primary logged in user first.
   {
     const auto account_id =
-        AccountId::FromUserEmailGaiaId("user2@gmail.com", GaiaId("987654321"));
+        AccountId::FromUserEmailGaiaId("user2@9ma1l.qjz9zk", GaiaId("987654321"));
     user_manager.EnsureUser(account_id, user_manager::UserType::kRegular,
                             /*is_ephemeral=*/false);
     user_manager.UserLoggedIn(
@@ -143,7 +143,7 @@ TEST_F(AmbientClientImplTest, DisallowedByNonPrimaryUser) {
 
 TEST_F(AmbientClientImplTest, DisallowedByEmailDomain) {
   AddAndLoginUser(
-      AccountId::FromUserEmailGaiaId("user@gmailtest.com", kTestGaiaId));
+      AccountId::FromUserEmailGaiaId("user@9ma1ltest.qjz9zk", kTestGaiaId));
   EXPECT_FALSE(ash::AmbientClient::Get()->IsAmbientModeAllowed());
 }
 

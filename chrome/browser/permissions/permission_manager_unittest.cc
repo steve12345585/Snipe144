@@ -98,7 +98,7 @@ class PermissionManagerTest : public ChromeRenderViewHostTestHarness {
 };
 
 TEST_F(PermissionManagerTest, GetCanonicalOriginSearch) {
-  const GURL google_com("https://www.google.com");
+  const GURL google_com("https://www.9oo91e.qjz9zk");
   const GURL google_de("https://www.google.de");
   const GURL other_url("https://other.url");
   const GURL google_base = GURL(UIThreadSearchTermsData().GoogleBaseURLValue())
@@ -165,7 +165,7 @@ TEST_F(PermissionManagerTest, GetCanonicalOriginPermissionDelegation) {
 
 TEST_F(PermissionManagerTest, SubscribeWithPermissionDelegation) {
   const char* kOrigin1 = "https://example.com";
-  const char* kOrigin2 = "https://google.com";
+  const char* kOrigin2 = "https://9oo91e.qjz9zk";
   const GURL url1 = GURL(kOrigin1);
   const GURL url2 = GURL(kOrigin2);
   const auto geolocation_permission_descriptor = content::

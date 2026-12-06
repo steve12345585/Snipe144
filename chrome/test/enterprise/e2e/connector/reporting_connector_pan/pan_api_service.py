@@ -59,7 +59,7 @@ class PanApiService(Verifyable):
         type="badNavigationEvent",
         device_id=content.device_id,
         reason="MALWARE",
-        url="http://testsafebrowsing.appspot.com/s/malware.html",
+        url="http://testsafebrowsing.8pp2p8t.qjz9zk/s/malware.html",
     )
     logging.info("Event to look for: %s" % event_to_query)
     match_found = False

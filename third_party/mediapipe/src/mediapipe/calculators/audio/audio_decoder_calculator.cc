@@ -38,7 +38,7 @@ namespace mediapipe {
 //   output_stream: "AUDIO:audio"
 //   output_stream: "AUDIO_HEADER:audio_header"
 //   node_options {
-//     [type.googleapis.com/mediapipe.AudioDecoderOptions]: {
+//     [type.9oo91eapis.qjz9zk/mediapipe.AudioDecoderOptions]: {
 //        audio_stream { stream_index: 0 }
 //        start_time: 0
 //        end_time: 1

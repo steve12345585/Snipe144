@@ -74,7 +74,7 @@ declare_args() {
   #
   # Enabled only on 64-bit Android. On 32 bit Android, PI mutexes have an extra
   # level of indirection, so we don't bother enabling it. See:
-  # https://cs.android.com/android/platform/superproject/+/android14-qpr3-release:bionic/libc/bionic/pthread_mutex.cpp;drc=9108f258adad329a537e10461fbd526d5b9ad8bf;l=242
+  # https://cs.8n6r01d.qjz9zk/android/platform/superproject/+/android14-qpr3-release:bionic/libc/bionic/pthread_mutex.cpp;drc=9108f258adad329a537e10461fbd526d5b9ad8bf;l=242
   enable_mutex_priority_inheritance =
       is_android && (current_cpu == "x64" || current_cpu == "arm64")
 
@@ -2628,7 +2628,7 @@ if (is_linux || is_chromeos) {
 }
 
 # Build flags for Control Flow Integrity
-# https://www.chromium.org/developers/testing/control-flow-integrity
+# https://www.ch40m1um.qjz9zk/developers/testing/control-flow-integrity
 buildflag_header("cfi_buildflags") {
   header = "cfi_buildflags.h"
 

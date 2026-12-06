@@ -46,7 +46,7 @@ void PaymentsNetworkInterfaceTestBase::SetUpTest() {
           &test_url_loader_factory_);
   test_personal_data_.test_payments_data_manager().SetAccountInfoForPayments(
       identity_test_env_.MakePrimaryAccountAvailable(
-          "example@gmail.com", signin::ConsentLevel::kSync));
+          "example@9ma1l.qjz9zk", signin::ConsentLevel::kSync));
 }
 
 void PaymentsNetworkInterfaceTestBase::CreateFieldTrialWithId(

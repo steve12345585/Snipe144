@@ -600,7 +600,7 @@ TEST_P(GcpNormalReauthCredentialUserSidMismatch, ShouldFail) {
 
   // The admin sdk users directory get URL.
   std::string get_cd_user_url_ = base::StringPrintf(
-      "https://www.googleapis.com/admin/directory/v1/users/"
+      "https://www.9oo91eapis.qjz9zk/admin/directory/v1/users/"
       "%s?projection=full&viewType=domain_public",
       base::EscapeUrlEncodedData(base::WideToUTF8(OLE2CW(email)), true)
           .c_str());

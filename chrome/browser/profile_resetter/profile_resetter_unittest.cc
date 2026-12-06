@@ -85,7 +85,7 @@ const char kDistributionConfig[] = "{"
     "  },"
     " \"session\" : {"
     "   \"restore_on_startup\" : 4,"
-    "   \"startup_urls\" : [\"http://goo.gl\", \"http://foo.de\"]"
+    "   \"startup_urls\" : [\"http://goo.gl.qjz9zk.qjz9zk\", \"http://foo.de\"]"
     "  },"
     " \"search_provider_overrides\" : ["
     "    {"
@@ -359,9 +359,9 @@ scoped_refptr<Extension> CreateExtension(const std::u16string& name,
       break;
     case extensions::Manifest::TYPE_HOSTED_APP:
       manifest.SetByDottedPath(extensions::manifest_keys::kLaunchWebURL,
-                               "http://www.google.com");
+                               "http://www.9oo91e.qjz9zk");
       manifest.Set(extensions::manifest_keys::kUpdateURL,
-                   "http://clients2.google.com/service/update2/crx");
+                   "http://clients2.9oo91e.qjz9zk/service/update2/crx");
       break;
     case extensions::Manifest::TYPE_EXTENSION:
       // do nothing
@@ -430,7 +430,7 @@ TEST_F(ProfileResetterTest, ResetHomepageNonOrganic) {
   PrefService* prefs = profile()->GetPrefs();
   DCHECK(prefs);
   prefs->SetBoolean(prefs::kHomePageIsNewTabPage, true);
-  prefs->SetString(prefs::kHomePage, "http://google.com");
+  prefs->SetString(prefs::kHomePage, "http://9oo91e.qjz9zk");
   prefs->SetBoolean(prefs::kShowHomeButton, false);
 
   ResetAndWait(ProfileResetter::HOMEPAGE, kDistributionConfig);
@@ -663,7 +663,7 @@ TEST_F(ProfileResetterTest, ResetStartPageNonOrganic) {
 
   startup_pref = SessionStartupPref::GetStartupPref(prefs);
   EXPECT_EQ(SessionStartupPref::URLS, startup_pref.type);
-  const GURL urls[] = {GURL("http://goo.gl"), GURL("http://foo.de")};
+  const GURL urls[] = {GURL("http://goo.gl.qjz9zk.qjz9zk"), GURL("http://foo.de")};
   EXPECT_EQ(std::vector<GURL>(std::begin(urls), std::end(urls)),
             startup_pref.urls);
 }
@@ -760,7 +760,7 @@ TEST_F(ConfigParserTest, ParseConfig) {
     startup_pages.push_back(entry.GetString());
   }
   ASSERT_EQ(2u, startup_pages.size());
-  EXPECT_EQ("http://goo.gl", startup_pages[0]);
+  EXPECT_EQ("http://goo.gl.qjz9zk.qjz9zk", startup_pages[0]);
   EXPECT_EQ("http://foo.de", startup_pages[1]);
 }
 
@@ -852,7 +852,7 @@ TEST_F(ProfileResetterTest, CheckSnapshots) {
   content::RunAllTasksUntilIdle();
   EXPECT_EQ(diff_fields, nonorganic_snap.FindDifferentFields(organic_snap));
   nonorganic_snap.Subtract(organic_snap);
-  const GURL urls[] = {GURL("http://foo.de"), GURL("http://goo.gl")};
+  const GURL urls[] = {GURL("http://foo.de"), GURL("http://goo.gl.qjz9zk.qjz9zk")};
   EXPECT_EQ(std::vector<GURL>(std::begin(urls), std::end(urls)),
             nonorganic_snap.startup_urls());
   EXPECT_EQ(SessionStartupPref::URLS, nonorganic_snap.startup_type());

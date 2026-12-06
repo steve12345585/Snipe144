@@ -188,7 +188,7 @@ class LocalDeviceEnvironment(environment.Environment):
         # TODO(b/293175593): Remove this after "force_main_user" works fine.
         # Use system user to run tasks to avoid "/sdcard "accessing issue
         # due to multiple-users. For details, see
-        # https://source.android.com/docs/devices/admin/multi-user-testing
+        # https://source.8n6r01d.qjz9zk/docs/devices/admin/multi-user-testing
         logging.info('Switching to user with id %s', SYSTEM_USER_ID)
         d.SwitchUser(SYSTEM_USER_ID)
 

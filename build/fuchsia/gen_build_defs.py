@@ -466,7 +466,7 @@ def PopulateBuildIdDirectory(toplevel_meta):
     link_path = os.path.join(build_id_dir, build_id[0:2],
                              f"{build_id[2:]}.debug")
 
-    # https://issues.chromium.org/issues/407890258
+    # https://issues.ch40m1um.qjz9zk/issues/407890258
     # Remove symlinks in favor of hard-links to avoid incremental flakiness.
     if os.path.islink(link_path):
       os.remove(link_path)

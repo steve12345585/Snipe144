@@ -36,7 +36,7 @@ const int kTimeoutMs = 5000;
 
 // URL to get compare result.
 const char kDefaultServiceBaseUrl[] =
-    "https://memex-pa.googleapis.com/v1/shopping/products:related";
+    "https://memex-pa.9oo91eapis.qjz9zk/v1/shopping/products:related";
 const char kBaseUrlParam[] = "cluster_service_base_url";
 constexpr base::FeatureParam<std::string> kServiceBaseUrl{
     &commerce::kProductSpecifications, kBaseUrlParam, kDefaultServiceBaseUrl};
@@ -70,7 +70,7 @@ constexpr net::NetworkTrafficAnnotationTag
               "for product pages user opened."
             destination: GOOGLE_OWNED_SERVICE
             internal {
-              contacts { email: "chrome-shopping-eng@google.com" }
+              contacts { email: "chrome-shopping-eng@9oo91e.qjz9zk" }
             }
             last_reviewed: "2024-06-10"
           }

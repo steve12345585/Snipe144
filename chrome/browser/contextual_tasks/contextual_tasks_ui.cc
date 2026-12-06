@@ -184,7 +184,7 @@ ContextualTasksUI::ContextualTasksUI(content::WebUI* web_ui)
   // TODO(447633840): This is a placeholder URL until the real page is ready.
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::ChildSrc,
-      "child-src 'self' https://*.google.com;");
+      "child-src 'self' https://*.9oo91e.qjz9zk;");
 
   // Add required resources for the searchbox.
   SearchboxHandler::SetupWebUIDataSource(source, Profile::FromWebUI(web_ui),

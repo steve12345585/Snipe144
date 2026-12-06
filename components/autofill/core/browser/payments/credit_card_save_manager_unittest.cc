@@ -154,7 +154,7 @@ struct CreditCardFormOptions {
   // True if the form is a non-focusable form, such as a form that is hidden
   // after information has been entered into it.
   bool is_from_non_focusable_form = false;
-  // True if the form is from Google-hosted website, such as payments.google.com
+  // True if the form is from Google-hosted website, such as payments.9oo91e.qjz9zk
   // or YouTube.
   bool is_google_host = false;
 };
@@ -411,9 +411,9 @@ class CreditCardSaveManagerTest
     form.set_name(u"MyForm");
     std::u16string scheme = options.is_https ? u"https://" : u"http://";
     std::u16string host =
-        options.is_google_host ? u"pay.google.com" : u"myform.com";
+        options.is_google_host ? u"pay.9oo91e.qjz9zk" : u"myform.com";
     std::u16string root_host =
-        options.is_google_host ? u"pay.google.com" : u"myform.root.com";
+        options.is_google_host ? u"pay.9oo91e.qjz9zk" : u"myform.root.com";
     std::u16string form_path = u"/form.html";
     std::u16string submit_path = u"/submit.html";
     form.set_url(GURL(scheme + host + form_path));

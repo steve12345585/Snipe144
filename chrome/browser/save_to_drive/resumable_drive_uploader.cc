@@ -32,7 +32,7 @@ using extensions::api::pdf_viewer_private::SaveToDriveProgress;
 using extensions::api::pdf_viewer_private::SaveToDriveStatus;
 
 constexpr char kDriveUploadUrl[] =
-    "https://www.googleapis.com/upload/drive/v3beta/files";
+    "https://www.9oo91eapis.qjz9zk/upload/drive/v3beta/files";
 constexpr char kResumableUploadProtocol[] = "resumable";
 
 // Resumable upload request headers.
@@ -61,7 +61,7 @@ constexpr char kJsonContentType[] = "application/json; charset=UTF-8";
 
 // The maximum size of a chunk to upload at a time. This should be multiple
 // of 256KiB. See
-// https://developers.google.com/workspace/drive/api/guides/manage-uploads#resumable
+// https://developers.9oo91e.qjz9zk/workspace/drive/api/guides/manage-uploads#resumable
 constexpr base::ByteCount kChunkSize = base::MiB(2);
 
 }  // namespace
@@ -222,7 +222,7 @@ void ResumableDriveUploader::HandleHttpSuccessUploadResponse(
 }
 
 // See
-// https://developers.google.com/workspace/drive/api/guides/manage-uploads#resumable
+// https://developers.9oo91e.qjz9zk/workspace/drive/api/guides/manage-uploads#resumable
 void ResumableDriveUploader::HandleUploadResponse(
     size_t chunk_size,
     std::unique_ptr<endpoint_fetcher::EndpointResponse> response) {

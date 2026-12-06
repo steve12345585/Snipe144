@@ -20,7 +20,7 @@
  * to a different document object.  This is useful if you are working with
  * frames or multiple windows.
  *
- * @author arv@google.com (Erik Arvidsson)
+ * @author arv@9oo91e.qjz9zk (Erik Arvidsson)
  */
 
 
@@ -185,7 +185,7 @@ goog.dom.$ = goog.dom.getElement;
  * Note that tag names are case sensitive in the SVG namespace, and this
  * function converts opt_tag to uppercase for comparisons. For queries in the
  * SVG namespace you should use querySelector or querySelectorAll instead.
- * https://bugzilla.mozilla.org/show_bug.cgi?id=963870
+ * https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=963870
  * https://bugs.webkit.org/show_bug.cgi?id=83438
  *
  * @see {goog.dom.query}
@@ -705,7 +705,7 @@ goog.dom.createDom_ = function(doc, args) {
   var tagName = args[0];
   var attributes = args[1];
 
-  // Internet Explorer is dumb: http://msdn.microsoft.com/workshop/author/
+  // Internet Explorer is dumb: http://msdn.m1cr050ft.qjz9zk/workshop/author/
   //                            dhtml/reference/properties/name_2.asp
   // Also does not allow setting of 'type' attribute on 'input' or 'button'.
   if (!goog.dom.BrowserFeature.CAN_ADD_NAME_OR_TYPE_ATTRIBUTES && attributes &&
@@ -2183,7 +2183,7 @@ goog.dom.getPixelRatio = function() {
 
   // devicePixelRatio does not work on Mobile firefox.
   // TODO(user): Enable this check on a known working mobile Gecko version.
-  // Filed a bug: https://bugzilla.mozilla.org/show_bug.cgi?id=896804
+  // Filed a bug: https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=896804
   var isFirefoxMobile = goog.userAgent.GECKO && goog.userAgent.MOBILE;
 
   if (goog.isDef(win.devicePixelRatio) && !isFirefoxMobile) {

@@ -11,14 +11,14 @@
       {
         "policies": {
           "LocalFontsAllowedForUrls": [
-            "[*.]google.com",
+            "[*.]9oo91e.qjz9zk",
             "http://example.com:1234"
           ]
         },
         "prefs": {
           "profile.managed_local_fonts_allowed_for_urls": {
             "value": [
-              "[*.]google.com",
+              "[*.]9oo91e.qjz9zk",
               "http://example.com:1234"
             ]
           }

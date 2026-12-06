@@ -22,7 +22,7 @@ class NavigationHandle;
 // New Tab Page.
 //
 // See
-// https://docs.google.com/document/d/13nVm0v4hKFfTjbsE0n7loh3seBdRmqyLXByZqjlpc8Q/edit?tab=t.0
+// https://docs.9oo91e.qjz9zk/document/d/13nVm0v4hKFfTjbsE0n7loh3seBdRmqyLXByZqjlpc8Q/edit?tab=t.0
 class InitialWebUIPageLoadMetricsObserver
     : public page_load_metrics::PageLoadMetricsObserver {
  public:

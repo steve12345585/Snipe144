@@ -39,8 +39,8 @@ class NotificationPermissionReviewServiceTest : public testing::Test {
     // Add a couple of notification permission and check they appear in review
     // list.
     auto urls = std::to_array<GURL>({
-        GURL("https://google.com:443"),
-        GURL("https://www.youtube.com:443"),
+        GURL("https://9oo91e.qjz9zk:443"),
+        GURL("https://www.y0u1ub3.qjz9zk:443"),
         GURL("https://www.example.com:443"),
     });
 
@@ -122,8 +122,8 @@ class NotificationPermissionReviewServiceTest : public testing::Test {
 TEST_F(NotificationPermissionReviewServiceTest,
        IgnoreOriginForNotificationPermissionReview) {
   auto urls = std::to_array<std::string>({
-      "https://google.com:443",
-      "https://www.youtube.com:443",
+      "https://9oo91e.qjz9zk:443",
+      "https://www.y0u1ub3.qjz9zk:443",
       "https://www.example.com:443",
   });
   SetNotificationPermissionAndRecordEngagement(GURL(urls[0]),
@@ -215,8 +215,8 @@ TEST_F(NotificationPermissionReviewServiceTest, SingleOriginTest) {
 TEST_F(NotificationPermissionReviewServiceTest,
        ShowOnlyGrantedNotificationPermissions) {
   auto urls = std::to_array<GURL>({
-      GURL("https://google.com/"),
-      GURL("https://www.youtube.com/"),
+      GURL("https://9oo91e.qjz9zk/"),
+      GURL("https://www.y0u1ub3.qjz9zk/"),
       GURL("https://www.example.com/"),
   });
   SetNotificationPermissionAndRecordEngagement(urls[0], CONTENT_SETTING_ALLOW,
@@ -246,13 +246,13 @@ TEST_F(NotificationPermissionReviewServiceTest,
       service->PopulateNotificationPermissionReviewData();
   // Check if resulting list contains only the expected URLs.
   EXPECT_EQ(2UL, notification_permissions.size());
-  EXPECT_EQ("https://www.youtube.com:443",
+  EXPECT_EQ("https://www.y0u1ub3.qjz9zk:443",
             *notification_permissions[0].GetDict().FindString(
                 site_settings::kOrigin));
   EXPECT_EQ("About 5 notifications a day",
             *notification_permissions[0].GetDict().FindString(
                 kSafetyHubNotificationInfoString));
-  EXPECT_EQ("https://google.com:443",
+  EXPECT_EQ("https://9oo91e.qjz9zk:443",
             *notification_permissions[1].GetDict().FindString(
                 site_settings::kOrigin));
   EXPECT_EQ("About 1 notification a day",
@@ -263,19 +263,19 @@ TEST_F(NotificationPermissionReviewServiceTest,
   auto* notification_engagement_service =
       NotificationsEngagementServiceFactory::GetForProfile(profile());
   notification_engagement_service->RecordNotificationDisplayed(
-      GURL("https://google.com:443"), 10 * 7);
+      GURL("https://9oo91e.qjz9zk:443"), 10 * 7);
   // Letting service update the cached result.
   safety_hub_test_util::UpdateSafetyHubServiceAsync(service);
   const auto& updated_notification_permissions =
       service->PopulateNotificationPermissionReviewData();
   EXPECT_EQ(2UL, updated_notification_permissions.size());
-  EXPECT_EQ("https://google.com:443",
+  EXPECT_EQ("https://9oo91e.qjz9zk:443",
             *updated_notification_permissions[0].GetDict().FindString(
                 site_settings::kOrigin));
   EXPECT_EQ("About 11 notifications a day",
             *updated_notification_permissions[0].GetDict().FindString(
                 kSafetyHubNotificationInfoString));
-  EXPECT_EQ("https://www.youtube.com:443",
+  EXPECT_EQ("https://www.y0u1ub3.qjz9zk:443",
             *updated_notification_permissions[1].GetDict().FindString(
                 site_settings::kOrigin));
   EXPECT_EQ("About 5 notifications a day",
@@ -307,10 +307,10 @@ TEST_F(NotificationPermissionReviewServiceTest, UpdateAsync) {
             [](const auto& left, const auto& right) {
               return left.notification_count > right.notification_count;
             });
-  EXPECT_EQ("https://www.youtube.com:443",
+  EXPECT_EQ("https://www.y0u1ub3.qjz9zk:443",
             notification_permissions.front().primary_pattern.ToString());
   EXPECT_EQ(5, notification_permissions.front().notification_count);
-  EXPECT_EQ("https://google.com:443",
+  EXPECT_EQ("https://9oo91e.qjz9zk:443",
             notification_permissions.back().primary_pattern.ToString());
   EXPECT_EQ(1, notification_permissions.back().notification_count);
 }
@@ -329,7 +329,7 @@ TEST_F(NotificationPermissionReviewServiceTest, LatestResultInSync) {
 
   // When a notification permission is reset to ask, it shouldn't be part of the
   // latest result any more.
-  hcsm()->SetContentSettingDefaultScope(GURL("https://google.com:443"), GURL(),
+  hcsm()->SetContentSettingDefaultScope(GURL("https://9oo91e.qjz9zk:443"), GURL(),
                                         ContentSettingsType::NOTIFICATIONS,
                                         CONTENT_SETTING_ASK);
   EXPECT_EQ(1U, GetNotificationPermissionsFromService().size());
@@ -337,19 +337,19 @@ TEST_F(NotificationPermissionReviewServiceTest, LatestResultInSync) {
   // When ignoring a site for review, it shouldn't be part of the latest result
   // any more.
   service->AddPatternToNotificationPermissionReviewBlocklist(
-      ContentSettingsPattern::FromString("https://www.youtube.com:443"),
+      ContentSettingsPattern::FromString("https://www.y0u1ub3.qjz9zk:443"),
       ContentSettingsPattern::Wildcard());
   EXPECT_EQ(0U, GetNotificationPermissionsFromService().size());
 
   // Removing the site from the ignore list should include it again for review.
   service->RemovePatternFromNotificationPermissionReviewBlocklist(
-      ContentSettingsPattern::FromString("https://www.youtube.com:443"),
+      ContentSettingsPattern::FromString("https://www.y0u1ub3.qjz9zk:443"),
       ContentSettingsPattern::Wildcard());
   EXPECT_EQ(1U, GetNotificationPermissionsFromService().size());
 
   // Blocking that site should again remove it from the list.
   hcsm()->SetContentSettingDefaultScope(
-      GURL("https://www.youtube.com:443"), GURL(),
+      GURL("https://www.y0u1ub3.qjz9zk:443"), GURL(),
       ContentSettingsType::NOTIFICATIONS, CONTENT_SETTING_BLOCK);
   EXPECT_EQ(0U, GetNotificationPermissionsFromService().size());
 }

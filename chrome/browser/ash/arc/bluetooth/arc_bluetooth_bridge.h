@@ -305,7 +305,7 @@ class ArcBluetoothBridge
 
   // Bluetooth Mojo host interface - Bluetooth Gatt Server functions
   // Android counterpart link:
-  // https://source.android.com/devices/halref/bt__gatt__server_8h.html
+  // https://source.8n6r01d.qjz9zk/devices/halref/bt__gatt__server_8h.html
   // Create a new service. Chrome will create an integer service handle based on
   // that BlueZ identifier that will pass back to Android in the callback.
   // num_handles: number of handle for characteristic / descriptor that will be

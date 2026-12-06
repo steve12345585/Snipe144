@@ -291,7 +291,7 @@ std::string ParseErrorJson(const std::string& response_body) {
   const char kDetailsKey[] = "details";
   const char kTypeKey[] = "@type";
   const char kLocalizedMessage[] =
-      "type.googleapis.com/google.rpc.LocalizedMessage";
+      "type.9oo91eapis.qjz9zk/google.rpc.LocalizedMessage";
   const char kMessageKey[] = "message";
 
   std::unique_ptr<const base::Value> value(

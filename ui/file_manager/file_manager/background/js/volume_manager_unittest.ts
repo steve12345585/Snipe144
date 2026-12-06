@@ -121,7 +121,7 @@ export function setUp() {
       source: Source.SYSTEM,
     } as chrome.fileManagerPrivate.VolumeMetadata,
     {
-      volumeId: 'drive:drive-foobar%40chromium.org-hash',
+      volumeId: 'drive:drive-foobar%40ch40m1um.qjz9zk-hash',
       volumeLabel: '',
       volumeType: VolumeType.DRIVE,
       isReadOnly: false,
@@ -143,13 +143,13 @@ export function setUp() {
   ];
   mockData.fileSystemMap_ = {
     'download:Downloads': new MockFileSystem('download:Downloads'),
-    'drive:drive-foobar%40chromium.org-hash':
-        new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+    'drive:drive-foobar%40ch40m1um.qjz9zk-hash':
+        new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
     'android_files:0': new MockFileSystem('android_files:0'),
   };
 
   const driveFs =
-      mockData.fileSystemMap_['drive:drive-foobar%40chromium.org-hash']!;
+      mockData.fileSystemMap_['drive:drive-foobar%40ch40m1um.qjz9zk-hash']!;
   driveFs.populate(['/root/', '/team_drives/', '/Computers/']);
 
   // Mock window.webkitResolveLocalFileSystemURL to return entries for DriveFS.
@@ -189,7 +189,7 @@ async function waitAllVolumes(volumeManager: VolumeManager) {
 function getMockProfile():
     {displayName: string, isCurrentProfile: boolean, profileId: string} {
   return {
-    displayName: 'foobar@chromium.org',
+    displayName: 'foobar@ch40m1um.qjz9zk',
     isCurrentProfile: true,
     profileId: '',
   };
@@ -410,7 +410,7 @@ export async function testGetCurrentProfileVolumeInfo(done: VoidCallback) {
       volumeManager.getCurrentProfileVolumeInfo(VolumeType.DRIVE);
   assert(volumeInfo);
 
-  assertEquals('drive:drive-foobar%40chromium.org-hash', volumeInfo.volumeId);
+  assertEquals('drive:drive-foobar%40ch40m1um.qjz9zk-hash', volumeInfo.volumeId);
   assertEquals(VolumeType.DRIVE, volumeInfo.volumeType);
 
   done();
@@ -430,7 +430,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertFalse(downloadLocationInfo.isRootEntry);
 
   const driveEntry = MockFileEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'), '/root');
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'), '/root');
   const driveLocationInfo = volumeManager.getLocationInfo(driveEntry);
   assert(driveLocationInfo);
   assertEquals(RootType.DRIVE, driveLocationInfo.rootType);
@@ -439,7 +439,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertTrue(driveLocationInfo.isRootEntry);
 
   const teamDrivesGrandRoot = MockFileEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
       '/team_drives');
   const teamDrivesGrandRootLocationInfo =
       volumeManager.getLocationInfo(teamDrivesGrandRoot);
@@ -452,7 +452,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertTrue(teamDrivesGrandRootLocationInfo.isRootEntry);
 
   const teamDrive = MockFileEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
       '/team_drives/MyTeamDrive');
   const teamDriveLocationInfo = volumeManager.getLocationInfo(teamDrive);
   assert(teamDriveLocationInfo);
@@ -462,7 +462,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertTrue(teamDriveLocationInfo.isRootEntry);
 
   const driveFilesByIdDirectoryEntry = MockDirectoryEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
       '/.files-by-id/123');
   const driveFilesByIdDirectoryLocationInfo =
       volumeManager.getLocationInfo(driveFilesByIdDirectoryEntry);
@@ -475,7 +475,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertFalse(driveFilesByIdDirectoryLocationInfo.isRootEntry);
 
   const driveFilesByIdEntry = MockFileEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
       '/.files-by-id/123/foo.txt');
   const driveFilesByIdLocationInfo =
       volumeManager.getLocationInfo(driveFilesByIdEntry);
@@ -487,7 +487,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertFalse(driveFilesByIdLocationInfo.isRootEntry);
 
   const driveShortcutTargetsByIdDirectoryEntry = MockDirectoryEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
       '/.shortcut-targets-by-id/abcdef');
   const driveShortcutTargetsByIdDirectoryLocationInfo =
       volumeManager.getLocationInfo(driveShortcutTargetsByIdDirectoryEntry);
@@ -500,7 +500,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertFalse(driveShortcutTargetsByIdDirectoryLocationInfo.isRootEntry);
 
   const driveShortcutTargetsByIdEntry = MockDirectoryEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
       '/.shortcut-targets-by-id/abcdef/foo');
   const driveShortcutTargetsByIdLocationInfo =
       volumeManager.getLocationInfo(driveShortcutTargetsByIdEntry);
@@ -528,7 +528,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertFalse(androidSubFolderLocationInfo.isRootEntry);
 
   const computersGrandRoot = MockFileEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
       '/Computers');
   const computersGrandRootLocationInfo =
       volumeManager.getLocationInfo(computersGrandRoot);
@@ -540,7 +540,7 @@ export async function testGetLocationInfo(done: VoidCallback) {
   assertTrue(computersGrandRootLocationInfo.isRootEntry);
 
   const computer = MockFileEntry.create(
-      new MockFileSystem('drive:drive-foobar%40chromium.org-hash'),
+      new MockFileSystem('drive:drive-foobar%40ch40m1um.qjz9zk-hash'),
       '/Computers/MyComputer');
   const computerLocationInfo = volumeManager.getLocationInfo(computer);
   assert(computerLocationInfo);
@@ -600,7 +600,7 @@ export async function testDriveMountedDuringInitialization(done: VoidCallback) {
     eventType: 'mount',
     status: 'success',
     volumeMetadata: {
-      volumeId: 'drive:drive-foobar%40chromium.org-hash',
+      volumeId: 'drive:drive-foobar%40ch40m1um.qjz9zk-hash',
       volumeType: VolumeType.DRIVE,
       sourcePath: '/drive',
       profile: getMockProfile(),

@@ -41,7 +41,7 @@ using base::android::ScopedJavaLocalRef;
 namespace chrome::android {
 namespace {
 
-const char kTestEmail[] = "test@gmail.com";
+const char kTestEmail[] = "test@9ma1l.qjz9zk";
 const char kFeedbackTagParentalControlSitesChild[] =
     "Parental_Control_Sites_Child";
 

@@ -267,7 +267,7 @@ TEST_F(HistoryClustersTabHelperTest, TwoNavigationsWith0HistoryVisits) {
   helper_->OnUpdatedHistoryForNavigation(0, MakeTime(1),
                                          GURL{"https://github.com"});
   helper_->OnUpdatedHistoryForNavigation(1, MakeTime(2),
-                                         GURL{"https://google.com"});
+                                         GURL{"https://9oo91e.qjz9zk"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
   EXPECT_TRUE(GetVisits().empty());
 }
@@ -283,18 +283,18 @@ TEST_F(HistoryClustersTabHelperTest, TwoNavigationsWith0HistoryVisits) {
 TEST_F(HistoryClustersTabHelperTest, TwoNavigationsWith2HistoryVisits) {
   AddToHistory(GURL{"https://github.com"}, MakeTime(1));
   AddToHistory(GURL{"https://github.com"}, MakeTime(5));
-  AddToHistory(GURL{"https://google.com"}, MakeTime(10));
-  AddToHistory(GURL{"https://google.com"}, MakeTime(18));
+  AddToHistory(GURL{"https://9oo91e.qjz9zk"}, MakeTime(10));
+  AddToHistory(GURL{"https://9oo91e.qjz9zk"}, MakeTime(18));
   helper_->OnUpdatedHistoryForNavigation(0, MakeTime(5),
                                          GURL{"https://github.com"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
   // 4 visits are in History, but they don't have context annotations.
   auto visits = GetVisits();
   ASSERT_EQ(visits.size(), 4u);
-  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[0].context_annotations.duration_since_last_visit.InSeconds(),
             -1);
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[1].context_annotations.duration_since_last_visit.InSeconds(),
             -1);
   EXPECT_EQ(visits[2].url_row.url(), GURL{"https://github.com"});
@@ -305,7 +305,7 @@ TEST_F(HistoryClustersTabHelperTest, TwoNavigationsWith2HistoryVisits) {
             -1);
 
   helper_->OnUpdatedHistoryForNavigation(1, MakeTime(18),
-                                         GURL{"https://google.com"});
+                                         GURL{"https://9oo91e.qjz9zk"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
   visits = GetVisits();
   ASSERT_EQ(visits.size(), 4u);
@@ -361,21 +361,21 @@ TEST_F(HistoryClustersTabHelperTest, HistoryResolvedAfterDestroy) {
 // 3) `WebContentsDestroyed()` is invoked.
 // Then: 2 context annotations should be committed.
 TEST_F(HistoryClustersTabHelperTest, HistoryResolvedAfter2ndNavigation) {
-  AddToHistory(GURL{"https://google.com"}, MakeTime(1));
+  AddToHistory(GURL{"https://9oo91e.qjz9zk"}, MakeTime(1));
   AddToHistory(GURL{"https://github.com"}, MakeTime(2));
   helper_->OnUpdatedHistoryForNavigation(0, MakeTime(1),
-                                         GURL{"https://google.com"});
+                                         GURL{"https://9oo91e.qjz9zk"});
   helper_->OnUpdatedHistoryForNavigation(1, MakeTime(2),
                                          GURL{"https://github.com"});
 
   // Bookmarked after navigation ends, but before its history request resolved.
-  AddBookmark(GURL{"https://google.com"});
+  AddBookmark(GURL{"https://9oo91e.qjz9zk"});
 
   auto visits = GetVisits();
   ASSERT_EQ(visits.size(), 2u);
   EXPECT_EQ(visits[0].url_row.url(), GURL{"https://github.com"});
   EXPECT_FALSE(visits[0].context_annotations.is_new_bookmark);
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_FALSE(visits[1].context_annotations.is_new_bookmark);
 
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
@@ -402,42 +402,42 @@ TEST_F(HistoryClustersTabHelperTest, HistoryResolvedAfter2ndNavigation) {
 //       `omnibox_url_copied` true.
 TEST_F(HistoryClustersTabHelperTest, UrlsCopied) {
   AddToHistory(GURL{"https://github.com"}, MakeTime(1));
-  AddToHistory(GURL{"https://google.com"}, MakeTime(2));
-  AddToHistory(GURL{"https://gmail.com"}, MakeTime(3));
+  AddToHistory(GURL{"https://9oo91e.qjz9zk"}, MakeTime(2));
+  AddToHistory(GURL{"https://9ma1l.qjz9zk"}, MakeTime(3));
   helper_->OnUpdatedHistoryForNavigation(0, MakeTime(1),
                                          GURL{"https://github.com"});
   helper_->OnOmniboxUrlCopied();
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
   auto visits = GetVisits();
   ASSERT_EQ(visits.size(), 3u);
-  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://gmail.com"});
+  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://9ma1l.qjz9zk"});
   EXPECT_FALSE(visits[0].context_annotations.omnibox_url_copied);
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_FALSE(visits[1].context_annotations.omnibox_url_copied);
   EXPECT_EQ(visits[2].url_row.url(), GURL{"https://github.com"});
   EXPECT_FALSE(visits[2].context_annotations.omnibox_url_copied);
 
   helper_->OnUpdatedHistoryForNavigation(1, MakeTime(2),
-                                         GURL{"https://google.com"});
+                                         GURL{"https://9oo91e.qjz9zk"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
   visits = GetVisits();
   ASSERT_EQ(visits.size(), 3u);
-  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://gmail.com"});
+  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://9ma1l.qjz9zk"});
   EXPECT_FALSE(visits[0].context_annotations.omnibox_url_copied);
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_FALSE(visits[1].context_annotations.omnibox_url_copied);
   EXPECT_EQ(visits[2].url_row.url(), GURL{"https://github.com"});
   EXPECT_TRUE(visits[2].context_annotations.omnibox_url_copied);
 
   helper_->OnUpdatedHistoryForNavigation(2, MakeTime(3),
-                                         GURL{"https://gmail.com"});
+                                         GURL{"https://9ma1l.qjz9zk"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
   helper_->OnOmniboxUrlCopied();
   visits = GetVisits();
   ASSERT_EQ(visits.size(), 3u);
-  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://gmail.com"});
+  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://9ma1l.qjz9zk"});
   EXPECT_FALSE(visits[0].context_annotations.omnibox_url_copied);
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_FALSE(visits[1].context_annotations.omnibox_url_copied);
   EXPECT_EQ(visits[2].url_row.url(), GURL{"https://github.com"});
   EXPECT_TRUE(visits[2].context_annotations.omnibox_url_copied);
@@ -445,9 +445,9 @@ TEST_F(HistoryClustersTabHelperTest, UrlsCopied) {
   DeleteContents();
   visits = GetVisits();
   ASSERT_EQ(visits.size(), 3u);
-  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://gmail.com"});
+  EXPECT_EQ(visits[0].url_row.url(), GURL{"https://9ma1l.qjz9zk"});
   EXPECT_TRUE(visits[0].context_annotations.omnibox_url_copied);
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_FALSE(visits[1].context_annotations.omnibox_url_copied);
   EXPECT_EQ(visits[2].url_row.url(), GURL{"https://github.com"});
   EXPECT_TRUE(visits[2].context_annotations.omnibox_url_copied);
@@ -607,7 +607,7 @@ TEST_F(HistoryClustersTabHelperTest,
 //.      should have a `page_end_reason`.
 TEST_F(HistoryClustersTabHelperTest,
        TwoNavigationsWith1stUkmBefore2ndNavigation) {
-  AddToHistory(GURL{"https://google.com"}, MakeTime(1));
+  AddToHistory(GURL{"https://9oo91e.qjz9zk"}, MakeTime(1));
   AddToHistory(GURL{"https://github.com"}, MakeTime(2));
   helper_->OnUpdatedHistoryForNavigation(0, MakeTime(2),
                                          GURL{"https://github.com"});
@@ -618,13 +618,13 @@ TEST_F(HistoryClustersTabHelperTest,
   ASSERT_EQ(visits.size(), 2u);
   EXPECT_EQ(visits[0].url_row.url(), GURL{"https://github.com"});
   EXPECT_EQ(visits[0].context_annotations.page_end_reason, 0);
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[1].context_annotations.page_end_reason, 0);
   helper_->OnUkmNavigationComplete(0, base::Seconds(20),
                                    page_load_metrics::PageEndReason::END_OTHER);
 
   helper_->OnUpdatedHistoryForNavigation(1, MakeTime(1),
-                                         GURL{"https://google.com"});
+                                         GURL{"https://9oo91e.qjz9zk"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
 
   DeleteContents();
@@ -635,7 +635,7 @@ TEST_F(HistoryClustersTabHelperTest,
             page_load_metrics::PageEndReason::END_OTHER);
   EXPECT_EQ(visits[0].context_annotations.total_foreground_duration,
             base::Seconds(20));
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[1].context_annotations.page_end_reason, 0);
 }
 
@@ -651,20 +651,20 @@ TEST_F(HistoryClustersTabHelperTest,
 //.      should have a `page_end_reason`.
 TEST_F(HistoryClustersTabHelperTest,
        TwoNavigationsWith1stUkmAfter2ndNavigation) {
-  AddToHistory(GURL{"https://google.com"}, MakeTime(1));
+  AddToHistory(GURL{"https://9oo91e.qjz9zk"}, MakeTime(1));
   AddToHistory(GURL{"https://github.com"}, MakeTime(2));
   helper_->OnUpdatedHistoryForNavigation(0, MakeTime(2),
                                          GURL{"https://github.com"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
   helper_->TagNavigationAsExpectingUkmNavigationComplete(0);
   helper_->OnUpdatedHistoryForNavigation(1, MakeTime(1),
-                                         GURL{"https://google.com"});
+                                         GURL{"https://9oo91e.qjz9zk"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
   auto visits = GetVisits();
   ASSERT_EQ(visits.size(), 2u);
   EXPECT_EQ(visits[0].url_row.url(), GURL{"https://github.com"});
   EXPECT_EQ(visits[0].context_annotations.page_end_reason, 0);
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[1].context_annotations.page_end_reason, 0);
 
   helper_->OnUkmNavigationComplete(0, base::Seconds(20),
@@ -676,7 +676,7 @@ TEST_F(HistoryClustersTabHelperTest,
             page_load_metrics::PageEndReason::END_OTHER);
   EXPECT_EQ(visits[0].context_annotations.total_foreground_duration,
             base::Seconds(20));
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[1].context_annotations.page_end_reason, 0);
   EXPECT_EQ(visits[1].context_annotations.total_foreground_duration,
             base::Seconds(-1));
@@ -689,7 +689,7 @@ TEST_F(HistoryClustersTabHelperTest,
             page_load_metrics::PageEndReason::END_OTHER);
   EXPECT_EQ(visits[0].context_annotations.total_foreground_duration,
             base::Seconds(20));
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[1].context_annotations.page_end_reason, 0);
   EXPECT_EQ(visits[1].context_annotations.total_foreground_duration,
             base::Seconds(-1));
@@ -706,7 +706,7 @@ TEST_F(HistoryClustersTabHelperTest,
 // Then: 2 context annotations should be committed after steps 2 and 5; the 2nd
 //.      should have a `page_end_reason`.
 TEST_F(HistoryClustersTabHelperTest, TwoNavigations2ndUkmBefore2ndNavigation) {
-  AddToHistory(GURL{"https://google.com"}, MakeTime(1));
+  AddToHistory(GURL{"https://9oo91e.qjz9zk"}, MakeTime(1));
   AddToHistory(GURL{"https://github.com"}, MakeTime(2));
   helper_->OnUpdatedHistoryForNavigation(0, MakeTime(2),
                                          GURL{"https://github.com"});
@@ -717,7 +717,7 @@ TEST_F(HistoryClustersTabHelperTest, TwoNavigations2ndUkmBefore2ndNavigation) {
   EXPECT_EQ(visits[0].context_annotations.page_end_reason, 0);
   EXPECT_EQ(visits[0].context_annotations.total_foreground_duration,
             base::Seconds(-1));
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[1].context_annotations.page_end_reason, 0);
   EXPECT_EQ(visits[1].context_annotations.total_foreground_duration,
             base::Seconds(-1));
@@ -726,7 +726,7 @@ TEST_F(HistoryClustersTabHelperTest, TwoNavigations2ndUkmBefore2ndNavigation) {
   EXPECT_EQ(GetVisits().size(), 2u);
 
   helper_->OnUpdatedHistoryForNavigation(1, MakeTime(1),
-                                         GURL{"https://google.com"});
+                                         GURL{"https://9oo91e.qjz9zk"});
   history::BlockUntilHistoryProcessesPendingRequests(history_service_);
 
   // Invoke `OnUkmNavigationComplete()` after `WebContentsDestroyed()` is
@@ -747,7 +747,7 @@ TEST_F(HistoryClustersTabHelperTest, TwoNavigations2ndUkmBefore2ndNavigation) {
   EXPECT_EQ(visits[0].context_annotations.page_end_reason, 0);
   EXPECT_EQ(visits[0].context_annotations.total_foreground_duration,
             base::Seconds(-1));
-  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://google.com"});
+  EXPECT_EQ(visits[1].url_row.url(), GURL{"https://9oo91e.qjz9zk"});
   EXPECT_EQ(visits[1].context_annotations.page_end_reason,
             page_load_metrics::PageEndReason::END_OTHER);
   EXPECT_EQ(visits[1].context_annotations.total_foreground_duration,

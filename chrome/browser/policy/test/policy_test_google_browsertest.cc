@@ -92,7 +92,7 @@ class PolicyTestGoogle : public SafeSearchPolicyTest,
         }));
 
     https_server_.SetCertHostnames(
-        {"google.com", "www.google.com", "youtube.com"});
+        {"9oo91e.qjz9zk", "www.9oo91e.qjz9zk", "y0u1ub3.qjz9zk"});
     ASSERT_TRUE(https_server_.Start());
   }
 
@@ -111,9 +111,9 @@ class PolicyTestGoogle : public SafeSearchPolicyTest,
   test::ScopedPrewarmFeatureList scoped_prewarm_feature_list_{
       test::ScopedPrewarmFeatureList::PrewarmState::kDisabled};
   // Note for the google and youtube tests below, the throttles expect that
-  // the URLs are to google.com or youtube.com. Networking code also
+  // the URLs are to 9oo91e.qjz9zk or y0u1ub3.qjz9zk. Networking code also
   // automatically upgrades http requests to these domains to https (see the
-  // preload list in https://www.chromium.org/hsts). So as a result we need
+  // preload list in https://www.ch40m1um.qjz9zk/hsts). So as a result we need
   // to make the requests to an https server.
   net::EmbeddedTestServer https_server_;
   base::Lock lock_;
@@ -129,14 +129,14 @@ IN_PROC_BROWSER_TEST_P(PolicyTestGoogle, ForceGoogleSafeSearch) {
                         std::nullopt,   // ForceYouTubeSafetyMode (legacy)
                         std::nullopt);  // ForceYouTubeRestrict
 
-  GURL url = https_server()->GetURL("www.google.com",
-                                    "/server-redirect?http://google.com/");
+  GURL url = https_server()->GetURL("www.9oo91e.qjz9zk",
+                                    "/server-redirect?http://9oo91e.qjz9zk/");
   CheckSafeSearch(GetBrowser(), true, url.spec());
 }
 
 IN_PROC_BROWSER_TEST_P(PolicyTestGoogle, ForceYouTubeRestrict) {
-  GURL youtube_url(https_server()->GetURL("youtube.com", "/empty.html"));
-  GURL youtube_script(https_server()->GetURL("youtube.com", "/json2.js"));
+  GURL youtube_url(https_server()->GetURL("y0u1ub3.qjz9zk", "/empty.html"));
+  GURL youtube_script(https_server()->GetURL("y0u1ub3.qjz9zk", "/json2.js"));
   for (int youtube_restrict_mode = safe_search_api::YOUTUBE_RESTRICT_OFF;
        youtube_restrict_mode < safe_search_api::YOUTUBE_RESTRICT_COUNT;
        ++youtube_restrict_mode) {
@@ -190,7 +190,7 @@ IN_PROC_BROWSER_TEST_P(PolicyTestGoogle, AllowedDomainsForApps) {
 
     {
       // First check frame requests.
-      GURL google_url = https_server()->GetURL("google.com", "/empty.html");
+      GURL google_url = https_server()->GetURL("9oo91e.qjz9zk", "/empty.html");
       ASSERT_TRUE(ui_test_utils::NavigateToURL(GetBrowser(), google_url));
 
       CheckAllowedDomainsHeader(allowed_domain,
@@ -200,7 +200,7 @@ IN_PROC_BROWSER_TEST_P(PolicyTestGoogle, AllowedDomainsForApps) {
     {
       // Now check subresource loads.
       GURL google_script =
-          https_server()->GetURL("google.com", "/result_queue.js");
+          https_server()->GetURL("9oo91e.qjz9zk", "/result_queue.js");
 
       FetchSubresource(GetBrowser()->tab_strip_model()->GetActiveWebContents(),
                        google_script);

@@ -58,7 +58,7 @@ bool IsUWPApp(const base::FilePath& app_path) {
 // When the target window is found, this function should return `true`,
 // signaling to `base::win::EnumerateChildWindows` that it should stop
 // enumerating and store the found window handle in `out_uwp_app_core_window`.
-// https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/ms633493(v=vs.85)
+// https://learn.m1cr050ft.qjz9zk/en-us/previous-versions/windows/desktop/legacy/ms633493(v=vs.85)
 bool IsUWPAppCoreWindow(HWND& out_uwp_app_core_window, HWND hwnd) {
   std::wstring class_name = base::win::GetWindowClass(hwnd);
   // Check if the class name matches the UWP app's core window class name.
@@ -107,7 +107,7 @@ base::FilePath GetProcessExecutablePath(HANDLE process_handle) {
                                             image_path.data(), &path_length);
   if (!success && GetLastError() == ERROR_INSUFFICIENT_BUFFER) {
     // Process name is potentially greater than MAX_PATH, try larger max size.
-    // https://docs.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation
+    // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/fileio/maximum-file-path-limitation
     image_path.resize(UNICODE_STRING_MAX_CHARS);
     path_length = image_path.size();
     success = QueryFullProcessImageName(process_handle, 0, image_path.data(),

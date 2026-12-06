@@ -41,8 +41,8 @@ class AppRegistryCacheWrapperTest : public testing::Test,
 
  private:
   AccountId last_account_id_;
-  AccountId account_id_1_ = AccountId::FromUserEmail("fake_email@gmail.com");
-  AccountId account_id_2_ = AccountId::FromUserEmail("fake_email2@gmail.com");
+  AccountId account_id_1_ = AccountId::FromUserEmail("fake_email@9ma1l.qjz9zk");
+  AccountId account_id_2_ = AccountId::FromUserEmail("fake_email2@9ma1l.qjz9zk");
 };
 
 TEST_F(AppRegistryCacheWrapperTest, OneAccount) {

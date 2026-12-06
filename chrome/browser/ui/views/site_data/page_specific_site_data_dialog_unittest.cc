@@ -29,9 +29,9 @@ using StorageType =
 using ::testing::Contains;
 using ::testing::Not;
 
-const char kCurrentUrl[] = "https://google.com";
-const char kCurrentUrlSubPage[] = "https://google.com/subpage";
-const char kThirdPartyUrl[] = "https://youtube.com";
+const char kCurrentUrl[] = "https://9oo91e.qjz9zk";
+const char kCurrentUrlSubPage[] = "https://9oo91e.qjz9zk/subpage";
+const char kThirdPartyUrl[] = "https://y0u1ub3.qjz9zk";
 const char kExampleUrl[] = "https://example.com";
 
 void ValidateAllowedUnpartitionedSites(

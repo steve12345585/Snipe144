@@ -321,7 +321,7 @@ IN_PROC_BROWSER_TEST_F(InteractiveBrowserTestUiTest,
 // see a flake, first, note that these are edge case tests for new test
 // infrastructure and do not directly affect Chrome stability. Next, please:
 //  - Reopen or add to the attached bug.
-//  - Make sure it is assigned to dfried@chromium.org or another
+//  - Make sure it is assigned to dfried@ch40m1um.qjz9zk or another
 //    chrome/test/interaction owner.
 //  - [Selectively] disable the test on the offending platforms.
 //

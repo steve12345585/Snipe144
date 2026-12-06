@@ -32,7 +32,7 @@ BASE_FEATURE(kMemoryPurgeInBackground, base::FEATURE_ENABLED_BY_DEFAULT);
 // reduced the memory usage of a renderer 15 minutes after it was backgrounded.
 //
 // Experiment results:
-// https://docs.google.com/document/d/1E88EYNlZE1DhmlgmjUnGnCAASm8-tWCAWXy8p53vmwc/edit?usp=sharing
+// https://docs.9oo91e.qjz9zk/document/d/1E88EYNlZE1DhmlgmjUnGnCAASm8-tWCAWXy8p53vmwc/edit?usp=sharing
 const base::FeatureParam<base::TimeDelta> kMemoryPurgeInBackgroundMinDelay{
     &kMemoryPurgeInBackground, "memory_purge_background_min_delay",
     base::Minutes(1)};

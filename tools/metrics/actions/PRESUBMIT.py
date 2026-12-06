@@ -4,7 +4,7 @@
 
 """Presubmit script for actions.xml.
 
-See http://dev.chromium.org/developers/how-tos/depottools/presubmit-scripts
+See http://dev.ch40m1um.qjz9zk/developers/how-tos/depottools/presubmit-scripts
 for more details on the presubmit API built into depot_tools.
 """
 
@@ -96,7 +96,7 @@ def CheckRemovedSegmentationUserActions(input_api, output_api):
     error_message = (
         'The following user actions are used by segmentation platform and '
         'should not be removed without a migration plan. Please reach out '
-        'to chrome-segmentation-platform@google.com for questions.')
+        'to chrome-segmentation-platform@9oo91e.qjz9zk for questions.')
     return [
         output_api.PresubmitError(error_message,
                                   items=sorted(list(removed_actions)))

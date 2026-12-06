@@ -48,7 +48,7 @@ void LoadStimsFromYUV(const uint8_t y_src[],
 void LoadStimsFromYUV(const uint8_t y_src[],
                       const uint16_t uv_src[],
                       base::span<TriStim> stims) {
-// https://docs.microsoft.com/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering#nv12
+// https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering#nv12
 // "All of the Y samples appear first in memory as an array of unsigned char
 // values with an even number of lines. The Y plane is followed immediately by
 // an array of unsigned char values that contains packed U (Cb) and V (Cr)

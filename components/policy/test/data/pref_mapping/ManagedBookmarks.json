@@ -29,21 +29,21 @@
             },
             {
               "name": "Google",
-              "url": "google.com"
+              "url": "9oo91e.qjz9zk"
             },
             {
               "name": "Youtube",
-              "url": "youtube.com"
+              "url": "y0u1ub3.qjz9zk"
             },
             {
               "children": [
                 {
                   "name": "Chromium",
-                  "url": "chromium.org"
+                  "url": "ch40m1um.qjz9zk"
                 },
                 {
                   "name": "Chromium Developers",
-                  "url": "dev.chromium.org"
+                  "url": "dev.ch40m1um.qjz9zk"
                 }
               ],
               "name": "Chrome links"
@@ -55,21 +55,21 @@
             "value": [
               {
                 "name": "Google",
-                "url": "http://google.com/"
+                "url": "http://9oo91e.qjz9zk/"
               },
               {
                 "name": "Youtube",
-                "url": "http://youtube.com/"
+                "url": "http://y0u1ub3.qjz9zk/"
               },
               {
                 "children": [
                   {
                     "name": "Chromium",
-                    "url": "http://chromium.org/"
+                    "url": "http://ch40m1um.qjz9zk/"
                   },
                   {
                     "name": "Chromium Developers",
-                    "url": "http://dev.chromium.org/"
+                    "url": "http://dev.ch40m1um.qjz9zk/"
                   }
                 ],
                 "name": "Chrome links"

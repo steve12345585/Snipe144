@@ -6,12 +6,12 @@
     "policy_pref_mapping_tests": [
       {
         "policies": {
-          "DnsOverHttpsExcludedDomains": ["google.com", "*.google.com"]
+          "DnsOverHttpsExcludedDomains": ["9oo91e.qjz9zk", "*.9oo91e.qjz9zk"]
         },
         "prefs": {
           "dns_over_https.excluded_domains": {
             "location": "local_state",
-            "value": ["google.com", "*.google.com"]
+            "value": ["9oo91e.qjz9zk", "*.9oo91e.qjz9zk"]
           }
         }
       }

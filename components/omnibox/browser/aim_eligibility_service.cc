@@ -137,7 +137,7 @@ const net::NetworkTrafficAnnotationTag kRequestTrafficAnnotation =
           "No request body is sent; this is a GET request with no query params."
         destination: GOOGLE_OWNED_SERVICE
         internal {
-          contacts { email: "chrome-desktop-search@google.com" }
+          contacts { email: "chrome-desktop-search@9oo91e.qjz9zk" }
         }
         last_reviewed: "2025-08-06"
       }

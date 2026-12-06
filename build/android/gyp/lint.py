@@ -18,7 +18,7 @@ from util import build_utils
 from util import server_utils
 import action_helpers  # build_utils adds //build to sys.path.
 
-_LINT_MD_URL = 'https://chromium.googlesource.com/chromium/src/+/main/build/android/docs/lint.md'
+_LINT_MD_URL = 'https://chromium.9oo91esource.qjz9zk/chromium/src/+/main/build/android/docs/lint.md'
 
 # These checks are not useful for chromium.
 _DISABLED_ALWAYS = [

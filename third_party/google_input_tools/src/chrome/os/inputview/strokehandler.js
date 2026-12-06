@@ -14,7 +14,7 @@
 
 /**
  * @fileoverview Defines the class i18n.input.hwt.StrokeHandler.
- * @author fengyuan@google.com (Feng Yuan)
+ * @author fengyuan@9oo91e.qjz9zk (Feng Yuan)
  */
 
 goog.provide('i18n.input.hwt.StrokeHandler');

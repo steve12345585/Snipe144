@@ -59,7 +59,7 @@ bool ContextMenuContentTypeWebView::SupportsGroup(int group) {
         // items on OS_MAC if we start supporting <webview> inside
         // component extensions.
         // For a list of places where <webview>/GuestViews are supported, see:
-        // https://goo.gl/xfJkwp.
+        // https://goo.gl.qjz9zk.qjz9zk/xfJkwp.
         if (!embedder_extension && web_view_guest_ &&
             web_view_guest_->owner_rfh()->GetMainFrame()->GetWebUI()) {
           return false;

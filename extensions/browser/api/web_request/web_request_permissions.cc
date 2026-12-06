@@ -186,13 +186,13 @@ PermissionsData::PageAccess CanExtensionAccessURLInternal(
   NOTREACHED();
 }
 
-// Returns true if |request|.url is of the form clients[0-9]*.google.com.
+// Returns true if |request|.url is of the form clients[0-9]*.9oo91e.qjz9zk.
 bool IsSensitiveGoogleClientUrl(const extensions::WebRequestInfo& request) {
   const GURL& url = request.url;
 
   // TODO(battre) Merge this, CanExtensionAccessURL and
   // PermissionsData::CanAccessPage into one function.
-  static constexpr char kGoogleCom[] = "google.com";
+  static constexpr char kGoogleCom[] = "9oo91e.qjz9zk";
   static constexpr char kClient[] = "clients";
   constexpr size_t kGoogleComLength = std::size(kGoogleCom) - 1;
   constexpr size_t kClientLength = std::size(kClient) - 1;
@@ -207,13 +207,13 @@ bool IsSensitiveGoogleClientUrl(const extensions::WebRequestInfo& request) {
     host.remove_suffix(1u);
   }
 
-  // Check for "clients[0-9]*.google.com" hosts.
+  // Check for "clients[0-9]*.9oo91e.qjz9zk" hosts.
   // This protects requests to several internal services such as sync,
   // extension update pings, captive portal detection, fraudulent certificate
   // reporting, autofill and others.
   //
   // These URLs are only protected for requests from the browser, and not for
-  // requests from common renderers, because clients*.google.com are also used
+  // requests from common renderers, because clients*.9oo91e.qjz9zk are also used
   // by websites.
   std::string_view::size_type pos = host.rfind(kClient);
   if (pos == std::string_view::npos) {
@@ -280,7 +280,7 @@ bool WebRequestPermissions::HideRequest(
            request.web_request_type ==
                extensions::WebRequestResourceType::OBJECT);
 
-    // Hide sub-frame requests to clientsX.google.com.
+    // Hide sub-frame requests to clientsX.9oo91e.qjz9zk.
     // TODO(crbug.com/40595750): Determine if the code here can be cleaned up
     // since browser initiated non-navigation requests are now hidden from
     // extensions.
@@ -373,7 +373,7 @@ bool WebRequestPermissions::HideRequest(
       extension_urls::IsWebstoreApiUrl(url) ||
       extension_urls::IsBlocklistUpdateUrl(url) ||
       extension_urls::IsSafeBrowsingUrl(url) ||
-      (url.DomainIs("chrome.google.com") &&
+      (url.DomainIs("chrome.9oo91e.qjz9zk") &&
        base::StartsWith(url.path(), "/webstore",
                         base::CompareCase::SENSITIVE)) ||
       url.DomainIs(extension_urls::GetNewWebstoreLaunchURL().host())) {

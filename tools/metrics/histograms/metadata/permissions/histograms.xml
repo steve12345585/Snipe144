@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Permissions histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -255,7 +255,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserDialogs.ExternalProtocol.BlockState"
     enum="BlockStateMetric" expires_after="2026-04-27">
-  <owner>rsesek@chromium.org</owner>
+  <owner>rsesek@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     The observance of external protocol schemes that are denied or allowed by
@@ -271,10 +271,10 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserDialogs.ExternalProtocol.HandleState"
     enum="HandleStateType" expires_after="2023-05-01">
-  <owner>engedy@chromium.org</owner>
-  <owner>ravjit@chromium.org</owner>
-  <owner>dominickn@chromium.org</owner>
-  <owner>meacer@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>ravjit@ch40m1um.qjz9zk</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
+  <owner>meacer@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Whether or not the user checked the option in the external protocol dialog
@@ -286,8 +286,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="BrowserDialogs.ExternalProtocol.Scheme"
     enum="ExternalProtocolScheme" expires_after="2026-05-17">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the scheme of an external protocol request. Only logs schemes listed
     among the enum ExternalProtocolScheme. This is logged once for each request
@@ -297,9 +297,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Action.WithDisposition.{DispositionType}"
     enum="PermissionAction" expires_after="2026-04-26">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks the action that a user had taken per permission prompt UI
@@ -342,7 +342,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Action.{PermissionType}.CrossOriginFrame"
     enum="PermissionAction" expires_after="2026-04-26">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when a permission prompt has been resolved and the permission
@@ -355,7 +355,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Action.{PermissionType}.CrossOriginFrame.TopLevelHeaderPolicy"
     enum="PermissionsPolicyConfiguration" expires_after="2026-04-26">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a permission prompt is shown to the user which was
@@ -374,7 +374,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Primary metrics for monitoring capability usage and trends. -->
 
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks user interactions on permission prompts, aggregated across all UI
@@ -397,7 +397,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.ActivityIndicator.{Disposition}.{PermissionType}.{Action}"
     enum="ActivityIndicatorState" expires_after="2026-06-24">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when a permission activity indicator has been shown from in the
@@ -419,8 +419,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AIv4.ComputeEmbeddingsDuration" units="ms"
     expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the time it took for the permissions prediction service to inquire
@@ -433,8 +433,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AIv4.ComputeEmbeddingsStatus"
     enum="ComputeEmbeddingsStatus" expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the status of passage embeddings model computation for rendered_text
@@ -446,8 +446,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AIv4.EmbedderMetadataValid" enum="BooleanValid"
     expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the passage embedder metadata was valid when the AIv4
@@ -458,8 +458,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AIv4.FinishedPassageEmbeddingsTaskOutdated"
     enum="BooleanSuccess" expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether a returning passage embeddings task was outdated, i.e. a new
@@ -472,8 +472,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AIv4.LanguageDetectionStatus"
     enum="LanguageDetectionStatus" expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the status of asynchronous language detection required during the
@@ -484,8 +484,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AIv4.PassageEmbeddingsComputationTimeout"
     enum="Boolean" expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether a passage embeddings computation task ran into the timeout.
@@ -497,8 +497,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AIv4.TryCancelPreviousEmbeddingsModelExecution"
     enum="BooleanSuccess" expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether there still is an ongoing execution of the passage
@@ -511,7 +511,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.AndroidSystemLevel.{SystemPermissionType}.Prompt.Shown"
     enum="Boolean" expires_after="2026-05-10">
-  <owner>ravjit@chromium.org</owner>
+  <owner>ravjit@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This histogram is logged whenever the Android system level permission prompt
@@ -535,7 +535,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.API.CreatedPermissionStatusObjects" units="units"
     expires_after="2026-01-13">
-  <owner>andypaicu@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the number of PermissionStatus handles that have been created by a
@@ -547,7 +547,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AutoBlocker.EmbargoPromptSuppression"
     enum="PermissionEmbargoStatus" expires_after="2026-05-10">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     For every permission request that would show a prompt to the user, this
@@ -567,7 +567,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.AutoBlocker.EmbargoStatus"
     enum="PermissionEmbargoStatus" expires_after="2026-04-27">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks the reason that an (origin, permission) pair has been placed under
@@ -581,7 +581,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.ClapperLoud.MessageUI.Dismiss" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the dismiss action whenever a loud notification permission prompt in
@@ -593,7 +593,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.ClapperLoud.MessageUI.Manage" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records when the user clicks on the Manage action in the message UI for the
@@ -605,7 +605,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.ClapperLoud.PageInfo.Closed" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the close action whenever the user closes the PageInfo Permissions
@@ -617,7 +617,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.ClapperLoud.PageInfo.Reset" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the reset action whenever the user clicks the Reset permission
@@ -629,7 +629,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.ClapperLoud.PageInfo.Subscribed" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the accept action whenever the user taps on the subscrube button in
@@ -639,8 +639,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.CPSS.SiteSettingsChanged.{Flavor}"
     enum="ContentType" expires_after="2026-05-10">
-  <owner>lyf@chromium.org</owner>
-  <owner>elklm@chromium.org</owner>
+  <owner>lyf@ch40m1um.qjz9zk</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Record when CPSS setting is changed by users in the site settings page, what
@@ -655,7 +655,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.CrowdDeny.DidHoldbackQuietUi" enum="Boolean"
     expires_after="2026-05-03">
-  <owner>andypaicu@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Whenever a notification permission prompt is to be displayed, crowd deny
@@ -670,7 +670,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.CrowdDeny.PreloadData.DelayedPushNotification"
     units="ms" expires_after="2026-05-24">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Record, for each incoming push notification, a delay caused by loading Crowd
@@ -685,9 +685,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.CrowdDeny.PreloadData.NotificationUxQuality"
     enum="CrowdDenyNotificationUxQuality" expires_after="2026-05-24">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <summary>
     Records, each time a notification permission prompt is about to be shown,
     the NotificationUxQuality result for the requesting origin.
@@ -696,7 +696,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.CrowdDeny.PreloadData.VersionAtAbuseCheckTime"
     units="date" expires_after="2026-05-03">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records, each time abusive origin verification is performed, the version of
@@ -706,9 +706,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.CrowdDeny.SafeBrowsing.RequestDuration" units="ms"
     expires_after="2026-02-22">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <summary>
     Records, each time a Safe Browsing request is made in response to a website
     requesting the notification permission, how long that Safe Browsing request
@@ -718,7 +718,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.CrowdDeny.SafeBrowsing.Verdict"
     enum="CrowdDenySafeBrowsingVerdict" expires_after="2026-05-24">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records, each time a Safe Browsing request is made in response to a website
@@ -730,7 +730,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.DSE.AutoPermissionRevertTransition{PermissionTypes}"
     enum="AutoDSEPermissionRevertTransition" expires_after="2026-03-01">
-  <owner>andypaicu@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the Default Search Engine automatic permission grant is
@@ -746,7 +746,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.DSE.EffectiveSetting{PermissionTypes}"
     enum="ContentSetting" expires_after="2026-03-01">
-  <owner>andypaicu@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded at initialization and when the Default Search Engine origin is
@@ -762,7 +762,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Engagement.AcceptedOnce{PermissionRequestTypes}"
     units="%" expires_after="2022-08-25">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the user accepts the one time permission prompt. It tracks the
@@ -776,7 +776,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Engagement.Accepted{PermissionRequestTypes}"
     units="%" expires_after="2026-04-05">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the user accepts the permission prompt. It tracks the Site
@@ -790,7 +790,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Engagement.Denied{PermissionRequestTypes}"
     units="%" expires_after="2023-03-05">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the user denies the permission prompt. It tracks the Site
@@ -804,7 +804,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Engagement.Dismissed{PermissionRequestTypes}"
     units="%" expires_after="2026-05-10">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the user dismisses the permission prompt. It tracks the Site
@@ -818,7 +818,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Engagement.Ignored{PermissionRequestTypes}"
     units="%" expires_after="2023-07-02">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the user ignores the permission prompt. It tracks the Site
@@ -833,7 +833,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Experimental.PrimaryMainNavigationFinished.{PermissionType}.TopLevelHeaderPolicy"
     enum="PermissionsPolicyConfiguration" expires_after="2026-04-26">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a navigation finished in a primary main frame. Records
@@ -850,7 +850,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Experimental.Usage.{PermissionType}.CrossOriginFrame.TopLevelHeaderPolicy"
     enum="PermissionsPolicyConfiguration" expires_after="2026-04-26">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a permission is used in a cross-origin frame. Records what
@@ -867,7 +867,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Experimental.Usage.{PermissionType}.IsBlockedDueToActuation"
     enum="Boolean" expires_after="2026-06-01">
-  <owner>michelleabreo@chromium.org</owner>
+  <owner>michelleabreo@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded on each permission status check for a user-prompted permission
@@ -882,7 +882,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Experimental.Usage.{PermissionType}.IsCrossOriginFrame"
     enum="Boolean" expires_after="2026-04-26">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a permission is used. Records whether the permission is
@@ -893,7 +893,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.GetLastCommittedOriginAsURL.IsFileURL"
     enum="Boolean" expires_after="2026-05-10">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a RenderFrameHost is used to fetch an origin for
@@ -907,9 +907,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.MissingOSLevelPermission.Action{PermissionTypes}"
     enum="PermissionAction" expires_after="2026-05-03">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <summary>
     Recorded when the &quot;Chrome needs permission...&quot; infobar is
     resolved. Records the resulting action that was taken. Suffixed by
@@ -924,9 +924,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.MissingOSLevelPermission.ShouldShow{PermissionTypes}"
     enum="Boolean" expires_after="2026-04-12">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the &quot;Chrome needs permission...&quot; infobar might be
@@ -945,7 +945,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.OneTimePermission.Android.NegativeButtonOutOfScreen"
     enum="Boolean" expires_after="2026-05-10">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever the negative button is shown on one time permission prompt
@@ -955,7 +955,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.OneTimePermission.{PermissionType}.Event"
     enum="OneTimePermissionEvent" expires_after="2026-05-17">
-  <owner>fjacky@chromium.org</owner>
+  <owner>fjacky@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Logs granting, revocation, and expiry behaviors of one time permissions.
@@ -979,7 +979,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.OneTimePermission.{PermissionType}.GrantOTPCount"
     units="count" expires_after="2026-01-15">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the number of times a one-time permission was granted for a site
@@ -994,7 +994,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.OneTimePermission.{PermissionType}.OneTimeGrant"
     units="count" expires_after="2026-01-15">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the number of times a one-time Geolocation permission has been
@@ -1011,7 +1011,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PageInfo.Changed.{PermissionType}.Reallowed.Outcome"
     enum="PermissionChangeInfo" expires_after="2026-05-17">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records if a user manually reallowed permission state via PageInfo. Recorded
@@ -1024,7 +1024,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PageInfo.Changed.{PermissionType}.{ReloadInfoBar}"
     enum="PermissionChangeAction" expires_after="2026-04-12">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric measures how often and in what way users change permissions
@@ -1044,7 +1044,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PageInfo.ChangedWithin1m.{PermissionType}"
     enum="PermissionChangeAction" expires_after="2026-01-15">
-  <owner>fjacky@chromium.org</owner>
+  <owner>fjacky@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric measures how often and in what way users change their mind
@@ -1058,7 +1058,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.Action.{PermissionType}.{Likelihood}.{Prominence}"
     enum="PermissionAction" expires_after="2026-09-30">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the user action on a permission prompt when the prediction service
@@ -1078,7 +1078,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.Action.{PermissionType}{Gesture}.{Prominence}"
     enum="PermissionAction" expires_after="2026-09-30">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the user action on a permission prompt based on user gesture and
@@ -1094,8 +1094,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PredictionService.ConcurrentRequests"
     enum="PermissionPredictionSupportedType" expires_after="2026-01-13">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a notifications or geolocation permission is sent to the
@@ -1105,8 +1105,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PredictionService.MSBB" enum="BooleanEnabled"
     expires_after="2026-03-29">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a notifications or geolocation permission is sent to the
@@ -1118,7 +1118,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.NoMSBB.{PermissionType}{Gesture}"
     enum="PermissionRequestLikelihood" expires_after="2026-09-30">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the prediction service's likelihood prediction for a permission
@@ -1131,7 +1131,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PredictionService.SignatureModel.Mismatch"
     enum="Boolean" expires_after="2026-04-28">
-  <owner>ravjit@chromium.org</owner>
+  <owner>ravjit@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the client does the on-device permission prediction using the
@@ -1144,8 +1144,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PredictionService.TFLiteLibAvailable"
     enum="BooleanAvailable" expires_after="2026-03-29">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a permission is sent to the prediction service. Records
@@ -1155,8 +1155,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PredictionService.Timeout" enum="BooleanTimedOut"
     expires_after="2026-05-17">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the overall timeout for the prediction service is reached.
@@ -1169,7 +1169,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PostPromptSessionDuration"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session up to 1 hour on a given origin
@@ -1182,7 +1182,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PostPromptSessionDuration10m"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session between 5 minutes and 10
@@ -1196,7 +1196,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PostPromptSessionDuration10s"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session up to 10 seconds on a given
@@ -1209,7 +1209,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PostPromptSessionDuration1m"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session between 11 seconds and 1 minute
@@ -1223,7 +1223,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PostPromptSessionDuration30m"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session between 10 minutes and 30
@@ -1237,7 +1237,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PostPromptSessionDuration5m"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session between 1 minute and 5 minutes
@@ -1251,7 +1251,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PrePromptSessionDuration1h"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session between 5 minutes and up to 1
@@ -1264,7 +1264,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PrePromptSessionDuration1m"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session up to 1 minute on a given
@@ -1277,7 +1277,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.PredictionService.{PermissionType}.PrePromptSessionDuration5m"
     units="ms" expires_after="2026-10-27">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the duration of the browsing session between 1 minute and up to 5
@@ -1289,7 +1289,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PredictionService.{PermissionType}{Gesture}"
     enum="PermissionRequestLikelihood" expires_after="2026-09-30">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the grant likelihood of a permission request based on whether a
@@ -1302,8 +1302,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.PredictionServiceSource.{PermissionType}"
     enum="PermissionPredictionSource" expires_after="2026-05-17">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a permission is sent to the prediction service. Records
@@ -1315,7 +1315,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.Accepted.PriorDismissCount2{PermissionTypes}"
     units="units" expires_after="2026-01-15">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt accept, records the
@@ -1335,7 +1335,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.Accepted.PriorIgnoreCount2{PermissionTypes}"
     units="units" expires_after="2026-05-03">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt accept, records the
@@ -1355,7 +1355,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.AcceptedOnce.PriorDismissCount2{PermissionTypes}"
     units="units" expires_after="2026-01-13">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt one-time accept,
@@ -1375,7 +1375,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.AcceptedOnce.PriorIgnoreCount2{PermissionTypes}"
     units="units" expires_after="2026-01-13">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt one-time accept,
@@ -1394,7 +1394,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.AcceptedOnce{PermissionRequestGesture}"
     enum="PermissionRequestType" expires_after="2026-05-10">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the user clicks on the one-time allow button of the permission
@@ -1412,7 +1412,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Accepted{PermissionRequestGesture}"
     enum="PermissionRequestType" expires_after="2026-05-03">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks the permission bubbles (merged and non-merged) that are accepted.
@@ -1426,7 +1426,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Denied.PriorDismissCount2{PermissionTypes}"
     units="units" expires_after="2026-01-13">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt deny, records the
@@ -1445,7 +1445,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Denied.PriorIgnoreCount2{PermissionTypes}"
     units="units" expires_after="2026-03-08">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt deny, records the
@@ -1464,7 +1464,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Denied{PermissionRequestGesture}"
     enum="PermissionRequestType" expires_after="2026-03-01">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks the permission bubbles (merged and non-merged) that are denied.
@@ -1479,7 +1479,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.Dismissed.PriorDismissCount2{PermissionTypes}"
     units="units" expires_after="2026-05-10">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt dismiss, records
@@ -1499,7 +1499,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.Dismissed.PriorIgnoreCount2{PermissionTypes}"
     units="units" expires_after="2026-01-13">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt dismiss, records
@@ -1518,8 +1518,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Geolocation.{Action}.Accuracy"
     enum="GeolocationAccuracy" expires_after="2026-10-15">
-  <owner>tommasin@chromium.org</owner>
-  <owner>antoniosartori@chromium.org</owner>
+  <owner>tommasin@ch40m1um.qjz9zk</owner>
+  <owner>antoniosartori@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when a geolocation permission prompt is resolved. This tracks
@@ -1533,8 +1533,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Has{FaviconType}Favicon" enum="Boolean"
     expires_after="2024-08-30">
-  <owner>dullweber@chromium.org</owner>
-  <owner>fsenra@chromium.org</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
+  <owner>fsenra@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether a permission prompt for a two origin scoped permission (e.g.
     StorageAccess) has successfully loaded a favicon. Recorded when a permission
@@ -1549,7 +1549,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.Ignored.PriorDismissCount2{PermissionTypes}"
     units="units" expires_after="2026-01-13">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt ignore, records the
@@ -1568,7 +1568,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Ignored.PriorIgnoreCount2{PermissionTypes}"
     units="units" expires_after="2026-01-13">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     This metric, recorded at the time of a permission prompt ignore, records the
@@ -1587,7 +1587,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Notifications.EnabledAppLevel"
     enum="Boolean" expires_after="2026-04-19">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether chrome has notifications already enabled at the app level or
@@ -1600,7 +1600,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.Shown{PermissionRequestGesture}"
     enum="PermissionRequestType" expires_after="2026-04-26">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks how many times permission prompts are shown to users.
@@ -1614,7 +1614,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.BrowserAlwaysActiveWhileShowing"
     enum="Boolean" expires_after="2026-03-22">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the browser was always active while the {PermissionType}
@@ -1626,7 +1626,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.ElementAnchoredBubble.BrowserAlwaysActiveWhileShowing"
     enum="Boolean" expires_after="2026-01-20">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the browser was always active while the {PermissionType}
@@ -1640,7 +1640,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.ElementAnchoredBubble.DismissedReason"
     enum="DismissedReason" expires_after="2026-05-03">
-  <owner>hkamila@chromium.org</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks how a {PermissionType} prompt was dismissed by the user. Tracked when
@@ -1653,7 +1653,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.ElementAnchoredBubble.ShownInActiveBrowser"
     enum="Boolean" expires_after="2026-01-20">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the browser was active at the time the {PermissionType}
@@ -1667,7 +1667,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.ElementAnchoredBubble.Variant"
     enum="ElementAnchoredBubbleVariant" expires_after="2026-05-10">
-  <owner>hkamila@chromium.org</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records which screen was shown to the user as part of an
@@ -1682,7 +1682,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.ElementAnchoredBubble.{OsScreen}.OsScreenAction"
     enum="OsScreenAction" expires_after="2026-05-03">
-  <owner>hkamila@chromium.org</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks the action taken on a {PermissionType} screen that informs the user
@@ -1697,7 +1697,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.ElementAnchoredBubble.{OsScreen}.{OsScreenAction}.TimeToAction"
     units="ms" expires_after="2026-03-01">
-  <owner>hkamila@chromium.org</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks the time until an action is taken on a {PermissionType} screen that
@@ -1712,7 +1712,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.{PermissionType}.ShownInActiveBrowser"
     enum="Boolean" expires_after="2026-05-24">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the browser was active at the time the {PermissionType}
@@ -1723,7 +1723,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.{PermissionType}.{Action}.WithBrowser"
     enum="BooleanBrowserAlwaysActive" expires_after="2026-05-10">
-  <owner>tungnh@chromium.org</owner>
+  <owner>tungnh@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when the user resolves the {PermissionType} permission prompt.
@@ -1741,7 +1741,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.{PermissionType}.{Disposition}.Action"
     enum="PermissionAction" expires_after="2026-05-24">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks the action that a user had taken for a {PermissionType} permission
@@ -1767,7 +1767,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.{Disposition}.Dismissed.Method"
     enum="PermissionPromptDismissMethod" expires_after="2026-05-10">
-  <owner>fjacky@chromium.org</owner>
+  <owner>fjacky@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Tracks how the user dismissed the {PermissionType} permission prompt with
@@ -1781,7 +1781,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.{Disposition}.Ignored.DidShowBubble"
     enum="Boolean" expires_after="2026-06-24">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records if a permission prompt bubble of type {PermissionType} was displayed
@@ -1811,7 +1811,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.{Disposition}.IgnoredReason"
     enum="PermissionRequestIgnoredReason" expires_after="2026-05-17">
-  <owner>fjacky@chromium.org</owner>
+  <owner>fjacky@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Permission requests are categorized as ignored when the user failed to take
@@ -1828,7 +1828,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.{Disposition}.{Action}.TimeToAction"
     units="ms" expires_after="2026-05-10">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records how long it takes for the user to take the {Action} action on a
@@ -1869,7 +1869,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Prompt.{PermissionType}.{Disposition}.{Action}.{ButtonClick}"
     enum="Boolean" expires_after="2026-01-13">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records {ButtonClick} if a user clicked on &quot;Learn More&quot; or
@@ -1899,7 +1899,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Prompt.{PermissionType}.{Gesture}.Attempt"
     enum="Boolean" expires_after="2026-04-12">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded when a permission prompt creation is in progress.
@@ -1918,7 +1918,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Query.QueryResponseTime" units="ms"
     expires_after="2026-01-11">
-  <owner>pbirk@chromium.org</owner>
+  <owner>pbirk@ch40m1um.qjz9zk</owner>
   <owner>src/android_webview/OWNERS</owner>
   <summary>
     Measure the response time of permissions.query as seen by Blink. This
@@ -1933,8 +1933,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Query.TopLevelStorageAccess" enum="BooleanEnabled"
     expires_after="2026-03-08">
-  <owner>selya@google.com</owner>
-  <owner>mtaylor@chromium.org</owner>
+  <owner>selya@9oo91e.qjz9zk</owner>
+  <owner>mtaylor@ch40m1um.qjz9zk</owner>
   <summary>
     Records if the permission being queried is
     &quot;top-level-storage-access&quot; permission.
@@ -1944,9 +1944,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.QuietNotificationPrompts.EnabledStateInPrefsChangedTo"
     enum="BooleanEnabled" expires_after="2026-01-20">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records when the quiet notification permission UI state changes, that is, it
@@ -1957,9 +1957,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.QuietNotificationPrompts.{RegularProfileFiltered}IsEnabledInPrefs"
     enum="BooleanEnabled" expires_after="2026-01-13">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the quiet notification permission UI is enabled in
@@ -1974,7 +1974,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.QuietPrompt.Preignore" enum="PermissionType"
     expires_after="2026-06-25">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records when a permission request was preignored because it will be shown as
@@ -1984,8 +1984,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.QuietPrompt.Preignore.PageReloadInfoBar"
     enum="BooleanShown" expires_after="2026-03-29">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records when the 'Reload this page' info bar is shown after a quiet
@@ -1997,7 +1997,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Request.CrossOrigin" enum="PermissionType"
     expires_after="2026-04-13">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a permission request is made by a cross-origin site, and
@@ -2008,7 +2008,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Request.SameOrigin.{FrameLevel}"
     enum="PermissionType" expires_after="2026-05-17">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a permission request is made by a same-origin site, and
@@ -2024,7 +2024,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Revocation.ElapsedTimeSinceGrant{PermissionTypes}"
     units="seconds" expires_after="2026-01-13">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the time elapsed since the grant of the permission until it's
@@ -2034,8 +2034,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Revocation.Notifications.DidRecordUkm"
     enum="Boolean" expires_after="2026-05-10">
-  <owner>engedy@chromium.org</owner>
-  <owner>willxu@google.com</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>willxu@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records, each time when the notification permission is revoked, whether a
@@ -2045,8 +2045,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Revocation.Notifications.SourceUI"
     enum="PermissionSourceUI" expires_after="2026-05-17">
-  <owner>engedy@chromium.org</owner>
-  <owner>willxu@google.com</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>willxu@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     When revoking the notification from a website for push messaging, this
@@ -2058,7 +2058,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Used to monitor user interaction with the Web Serial API. -->
 
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/content/browser/serial/OWNERS</owner>
   <summary>
     Records the reason why the Serial API chooser, triggered by a call to
@@ -2070,15 +2070,15 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Used to monitor user interaction with the Web Serial API. -->
 
-  <owner>reillyg@chromium.org</owner>
+  <owner>reillyg@ch40m1um.qjz9zk</owner>
   <owner>src/content/browser/serial/OWNERS</owner>
   <summary>Records when permission to access a serial port is revoked.</summary>
 </histogram>
 
 <histogram name="Permissions.SiteSettingsChanged" enum="ContentType"
     expires_after="2026-10-01">
-  <owner>lyf@chromium.org</owner>
-  <owner>elklm@chromium.org</owner>
+  <owner>lyf@ch40m1um.qjz9zk</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records when and what content setting is changed in the site setting's page.
@@ -2092,8 +2092,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.SiteSettingsChanged.{ContentSettingType}"
     enum="ContentType" expires_after="2026-10-01">
-  <owner>lyf@chromium.org</owner>
-  <owner>elklm@chromium.org</owner>
+  <owner>lyf@ch40m1um.qjz9zk</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records which content setting value a user has selected for a particular
@@ -2112,8 +2112,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Status.Notifications.EnabledAppLevel"
     enum="Boolean" expires_after="2026-10-31">
-  <owner>antoniosartori@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
+  <owner>antoniosartori@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether chrome has notifications already enabled at the app level or
@@ -2126,7 +2126,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.Usage.ElapsedTimeSinceGrant.{PermissionType}.{Source}"
     units="seconds" expires_after="2026-01-13">
-  <owner>fjacky@chromium.org</owner>
+  <owner>fjacky@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the time elapsed since the grant of the permission until it's latest
@@ -2140,7 +2140,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Usage.ElapsedTimeSinceGrant{PermissionTypes}"
     units="seconds" expires_after="2026-05-03">
-  <owner>engedy@chromium.org</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the time elapsed since the grant of the permission until it's latest
@@ -2151,8 +2151,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Usage.ElapsedTimeSinceLastUsage.{PermissionType}"
     units="ms" expires_after="2026-04-26">
-  <owner>lyf@chromium.org</owner>
-  <owner>elklm@chromium.org</owner>
+  <owner>lyf@ch40m1um.qjz9zk</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Record each time when a site uses PermissionType. Duration represents
@@ -2167,8 +2167,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.Usage.Notifications.DidRecordUkm" enum="Boolean"
     expires_after="2026-04-22">
-  <owner>engedy@chromium.org</owner>
-  <owner>willxu@google.com</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>willxu@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records, each time when the notification permission is used, whether a UKM
@@ -2178,8 +2178,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.WebHid.ChooserClosed" enum="WebHidChooserClosed"
     expires_after="2026-01-13">
-  <owner>mattreynolds@chromium.org</owner>
-  <owner>deviceapi-team@google.com</owner>
+  <owner>mattreynolds@ch40m1um.qjz9zk</owner>
+  <owner>deviceapi-team@9oo91e.qjz9zk</owner>
   <summary>
     Records the reason why the WebHID device chooser was closed.
   </summary>
@@ -2187,8 +2187,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.WindowManagementApi.Android.Allowed"
     enum="BooleanAllowed" expires_after="M150">
-  <owner>renkens@google.com</owner>
-  <owner>lt-web-apps-team@google.com</owner>
+  <owner>renkens@9oo91e.qjz9zk</owner>
+  <owner>lt-web-apps-team@9oo91e.qjz9zk</owner>
   <summary>
     Reports whether a usage of the Window Management API on Android was allowed
     or blocked (when AndroidWindowManagementWebApi feature flag is enabled).
@@ -2203,7 +2203,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.{PredictionModel}.InquiryDuration" units="ms"
     expires_after="2026-05-17">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the time it took for the permissions prediction service to inquire
@@ -2214,8 +2214,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.{PredictionModel}.ModelExecutionAlreadyInProgress"
     enum="BooleanSuccess" expires_after="2026-04-26">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the {PredictionModel} model execution is already in progress
@@ -2227,8 +2227,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.{PredictionModel}.ModelExecutionTimeout"
     enum="BooleanSuccess" expires_after="2026-04-12">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the {PredictionModel} model execution took longer than the
@@ -2239,8 +2239,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.{PredictionModel}.RenderedTextAcquireSuccess"
     enum="BooleanSuccess" expires_after="2026-01-13">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the rendered text was fetched successfully and was suitable
@@ -2252,9 +2252,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.{PredictionModel}.Response.{PermissionType}"
     enum="BooleanIgnored" expires_after="2026-05-17">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
-  <owner>ravjit@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
+  <owner>ravjit@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Recorded whenever a {PredictionModel} responds to a {PermissionType}
@@ -2266,8 +2266,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.{PredictionModel}.SnapshotTaken"
     enum="BooleanSuccess" expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records whether the snapshot needed as input for the {PredictionModel} model
@@ -2279,8 +2279,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Permissions.{PredictionModel}.SnapshotTakenDuration"
     units="ms" expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the time it took for the permissions prediction service to fetch the
@@ -2292,7 +2292,7 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.{PredictionModel}.{PermissionType}.PermissionRequestRelevance"
     enum="PermissionRequestRelevance" expires_after="2026-05-10">
-  <owner>elklm@chromium.org</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the generated relevance signal after a successful execution of the
@@ -2308,8 +2308,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Permissions.{PredictionModel}.{PermissionType}.RenderedTextSize"
     units="characters" expires_after="2026-04-05">
-  <owner>elklm@chromium.org</owner>
-  <owner>hempjudith@google.com</owner>
+  <owner>elklm@ch40m1um.qjz9zk</owner>
+  <owner>hempjudith@9oo91e.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Records the size of the rendered text when it was fetched successfully and
@@ -2323,8 +2323,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteEngagementService.EngagementScore" units="units"
     expires_after="2026-03-22">
-  <owner>calamity@chromium.org</owner>
-  <owner>dominickn@chromium.org</owner>
+  <owner>calamity@ch40m1um.qjz9zk</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
   <summary>
     Distribution of the engagement scores accumulated by a user, recorded at
     startup per non-incognito profile, and then upon the first
@@ -2334,8 +2334,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteEngagementService.EngagementType"
     enum="SiteEngagementServiceEngagementType" expires_after="2026-03-15">
-  <owner>calamity@chromium.org</owner>
-  <owner>dominickn@chromium.org</owner>
+  <owner>calamity@ch40m1um.qjz9zk</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
   <summary>
     The type of engagement (navigation, user input, etc.) which led to an
     accumulation in site engagement.
@@ -2344,8 +2344,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteEngagementService.MeanEngagement" units="units"
     expires_after="2026-03-22">
-  <owner>jdeblasio@chromium.org</owner>
-  <owner>chrome-secure-web-and-net@chromium.org</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
+  <owner>chrome-secure-web-and-net@ch40m1um.qjz9zk</owner>
   <summary>
     The mean site engagement per origin accumulated by this profile, recorded at
     startup per non-incognito profile, and then upon the first
@@ -2358,8 +2358,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteEngagementService.MedianEngagement" units="units"
     expires_after="2026-03-22">
-  <owner>calamity@chromium.org</owner>
-  <owner>dominickn@chromium.org</owner>
+  <owner>calamity@ch40m1um.qjz9zk</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
   <summary>
     The median site engagement per origin accumulated by this profile, recorded
     at startup per non-incognito profile, and then upon the first
@@ -2369,8 +2369,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="SiteEngagementService.OriginsEngaged" units="units"
     expires_after="2026-03-22">
-  <owner>calamity@chromium.org</owner>
-  <owner>dominickn@chromium.org</owner>
+  <owner>calamity@ch40m1um.qjz9zk</owner>
+  <owner>dominickn@ch40m1um.qjz9zk</owner>
   <summary>
     The total number of origins with a non-zero site engagement score for this
     profile, recorded at startup per non-incognito profile, and then upon the
@@ -2380,8 +2380,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebsiteSettings.Action" enum="WebsiteSettingsAction"
     expires_after="2026-05-24">
-  <owner>estark@chromium.org</owner>
-  <owner>dullweber@chromium.org</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
+  <owner>dullweber@ch40m1um.qjz9zk</owner>
   <summary>
     Tracks actions with the website setting (a.k.a. page info / origin info)
     bubble, such as opening it up or clicking on the Connection tab.
@@ -2390,8 +2390,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebsiteSettings.AllSitesAction2"
     enum="WebSiteSettingsAllSitesAction2" expires_after="2026-04-05">
-  <owner>sauski@google.com</owner>
-  <owner>alimariam@google.com</owner>
+  <owner>sauski@9oo91e.qjz9zk</owner>
+  <owner>alimariam@9oo91e.qjz9zk</owner>
   <summary>
     Tracks actions with the &quot;All Sites&quot; page in website settings
     starting in M82. No data available for M94, was temporarily expired. Values
@@ -2401,9 +2401,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebsiteSettings.OriginInfo.PermissionChanged"
     enum="ContentType" expires_after="2026-05-17">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Count of how often a specific content type (permission) is changed using the
@@ -2416,7 +2416,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebsiteSettings.OriginInfo.PermissionChanged.Allowed"
     enum="ContentType" expires_after="2026-05-10">
-  <owner>andypaicu@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Count of how often a specific content type (permission) is set to 'Allowed'
@@ -2429,9 +2429,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebsiteSettings.OriginInfo.PermissionChanged.Blocked"
     enum="ContentType" expires_after="2026-05-24">
-  <owner>andypaicu@chromium.org</owner>
-  <owner>engedy@chromium.org</owner>
-  <owner>hkamila@chromium.org</owner>
+  <owner>andypaicu@ch40m1um.qjz9zk</owner>
+  <owner>engedy@ch40m1um.qjz9zk</owner>
+  <owner>hkamila@ch40m1um.qjz9zk</owner>
   <owner>src/components/permissions/PERMISSIONS_OWNERS</owner>
   <summary>
     Count of how often a specific content type (permission) is set to 'Blocked'

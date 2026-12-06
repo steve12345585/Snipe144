@@ -27,12 +27,12 @@ namespace ash {
 
 namespace {
 
-constexpr char kTestUserEmail[] = "testuser1@gmail.com";
+constexpr char kTestUserEmail[] = "testuser1@9ma1l.qjz9zk";
 const char kVideoFileId[] = "video_file_id";
 const char kResourceKey[] = "resource_key";
 
 constexpr char kTestXhrUrl[] =
-    "https://www.googleapis.com/drive/v3/files/fileID";
+    "https://www.9oo91eapis.qjz9zk/drive/v3/files/fileID";
 constexpr char kTestXhrUnsupportedUrl[] = "https://www.example.com";
 constexpr ash::projector::mojom::RequestType kTestXhrMethod =
     ash::projector::mojom::RequestType::kPost;

@@ -730,12 +730,12 @@ std::vector<std::wstring> TokenizeString(const std::wstring& str,
 std::vector<std::wstring> TokenizeCommandLineToArray(
     const std::wstring& command_line) {
   // This is baroquely complex to do properly, see e.g.
-  // https://blogs.msdn.microsoft.com/oldnewthing/20100917-00/?p=12833
+  // https://blogs.msdn.m1cr050ft.qjz9zk/oldnewthing/20100917-00/?p=12833
   // http://www.windowsinspired.com/how-a-windows-programs-splits-its-command-line-into-individual-arguments/
   // and many others. We cannot use CommandLineToArgvW() in chrome_elf, because
   // it's in shell32.dll. Previously, __wgetmainargs() in the CRT was available,
   // and it's still documented for VS 2015 at
-  // https://msdn.microsoft.com/en-us/library/ff770599.aspx but unfortunately,
+  // https://msdn.m1cr050ft.qjz9zk/en-us/library/ff770599.aspx but unfortunately,
   // isn't actually available.
   //
   // This parsing matches CommandLineToArgvW()s for arguments, rather than the

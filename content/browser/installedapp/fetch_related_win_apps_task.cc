@@ -43,7 +43,7 @@ std::optional<blink::mojom::RelatedApplicationPtr> MatchApplication(
 
   for (auto& installed_app : installed_apps_list) {
     // Alphanumeric AppModelUserId.
-    // https://learn.microsoft.com/en-us/windows/win32/shell/appids
+    // https://learn.m1cr050ft.qjz9zk/en-us/windows/win32/shell/appids
     if (base::CompareCaseInsensitiveASCII(application->id.value(),
                                           installed_app->id.value()) == 0) {
       return installed_app->Clone();

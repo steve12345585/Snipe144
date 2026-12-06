@@ -48,7 +48,7 @@ except ImportError:
   pass
 
 
-RESULTS_URL = 'https://chromeperf.appspot.com'
+RESULTS_URL = 'https://chromeperf.8pp2p8t.qjz9zk'
 
 # Until we are migrated to LUCI, we will be utilizing a hard
 # coded master name based on what is passed in in the build properties.
@@ -145,7 +145,7 @@ def _upload_perf_results(json_to_upload, name, configuration_name,
   if (configuration_name == 'linux-perf-fyi'
       and name == 'system_health.common_desktop'):
     try:
-      RESULTS_URL_STAGE = 'https://chromeperf-stage.uc.r.appspot.com'
+      RESULTS_URL_STAGE = 'https://chromeperf-stage.uc.r.8pp2p8t.qjz9zk'
       staging_args = [(s if s != RESULTS_URL else RESULTS_URL_STAGE)
                       for s in args]
       result = upload_results_to_perf_dashboard.main(staging_args)

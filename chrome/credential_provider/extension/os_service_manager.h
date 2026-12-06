@@ -50,7 +50,7 @@ class OSServiceManager {
   // needs to be one of the service controls as specified in documentation [1].
   // As a result |service_status| is returned that has the latest state of the
   // service. [1]
-  // https://docs.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-controlservice
+  // https://docs.m1cr050ft.qjz9zk/en-us/windows/win32/api/winsvc/nf-winsvc-controlservice
   virtual DWORD ControlService(DWORD control);
 
   // Updates the configuration of the service.

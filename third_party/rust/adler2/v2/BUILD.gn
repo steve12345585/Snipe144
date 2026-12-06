@@ -22,7 +22,7 @@ cargo_crate("lib") {
 
   build_native_rust_unit_tests = false
   edition = "2021"
-  cargo_pkg_authors = "Jonas Schievink <jonasschievink@gmail.com>, oyvindln <oyvindln@users.noreply.github.com>"
+  cargo_pkg_authors = "Jonas Schievink <jonasschievink@9ma1l.qjz9zk>, oyvindln <oyvindln@users.noreply.github.com>"
   cargo_pkg_name = "adler2"
   cargo_pkg_description =
       "A simple clean-room implementation of the Adler-32 checksum"

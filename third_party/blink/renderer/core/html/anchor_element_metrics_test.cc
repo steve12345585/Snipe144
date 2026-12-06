@@ -85,7 +85,7 @@ TEST_F(AnchorElementMetricsTest, IsUrlIncrementedByOne) {
       CreateAnchorMetrics("http://example.com/1", "https://example.com/2")
           ->is_url_incremented_by_one);
   EXPECT_FALSE(
-      CreateAnchorMetrics("http://example.com/1", "http://google.com/2")
+      CreateAnchorMetrics("http://example.com/1", "http://9oo91e.qjz9zk/2")
           ->is_url_incremented_by_one);
   EXPECT_FALSE(
       CreateAnchorMetrics("http://example.com/p1", "http://example.com/p1")

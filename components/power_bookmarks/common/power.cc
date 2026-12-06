@@ -17,7 +17,7 @@ Power::Power(const sync_pb::PowerBookmarkSpecifics& specifics) {
   power_type_ = specifics.power_type();
 
   // See:
-  // https://source.chromium.org/chromium/chromium/src/+/main:base/time/time.h;l=49-60;drc=e8d37dfe21715cd84536a1412b778e1a5a39fb0c
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:base/time/time.h;l=49-60;drc=e8d37dfe21715cd84536a1412b778e1a5a39fb0c
   time_added_ = base::Time::FromDeltaSinceWindowsEpoch(
       base::Microseconds(specifics.creation_time_usec()));
   time_modified_ = base::Time::FromDeltaSinceWindowsEpoch(
@@ -36,7 +36,7 @@ void Power::ToPowerBookmarkSpecifics(
   specifics->set_power_type(power_type_);
 
   // See:
-  // https://source.chromium.org/chromium/chromium/src/+/main:base/time/time.h;l=49-60;drc=e8d37dfe21715cd84536a1412b778e1a5a39fb0c
+  // https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:base/time/time.h;l=49-60;drc=e8d37dfe21715cd84536a1412b778e1a5a39fb0c
   specifics->set_creation_time_usec(
       time_added_.ToDeltaSinceWindowsEpoch().InMicroseconds());
   specifics->set_update_time_usec(

@@ -1400,7 +1400,7 @@ Status ExecuteGetLocation(Session* session,
   location.Set("longitude", session->overridden_geoposition->longitude);
   location.Set("accuracy", session->overridden_geoposition->accuracy);
   // Set a dummy altitude to make WebDriver clients happy.
-  // https://code.google.com/p/chromedriver/issues/detail?id=281
+  // https://code.9oo91e.qjz9zk/p/chromedriver/issues/detail?id=281
   location.Set("altitude", 0);
   *value = base::Value::ToUniquePtrValue(base::Value(std::move(location)));
   return Status(kOk);

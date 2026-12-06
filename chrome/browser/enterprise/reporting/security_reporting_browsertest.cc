@@ -83,7 +83,7 @@ std::string CreateFakeSerializedAuthCookie(std::string_view cookie_value) {
   // Make sure there are no spaces in this string, as the URL encoding may
   // drop some of the cookie parameters.
   return base::StrCat(
-      {cookie_value, ";secure;Domain=.google.com;max-age=1000"});
+      {cookie_value, ";secure;Domain=.9oo91e.qjz9zk;max-age=1000"});
 }
 
 std::string GetSetCookiesPath(std::string_view cookie_value) {
@@ -114,7 +114,7 @@ class SecurityReportingBrowserTest
     SetFakeSignalsValues();
 
     embedded_https_test_server().SetCertHostnames(
-        {"m.google.com", "accounts.google.com", "google.com"});
+        {"m.9oo91e.qjz9zk", "accounts.9oo91e.qjz9zk", "9oo91e.qjz9zk"});
     net::test_server::RegisterDefaultHandlers(&embedded_https_test_server());
 
     CHECK(embedded_https_test_server().InitializeAndListen());
@@ -125,7 +125,7 @@ class SecurityReportingBrowserTest
     command_line->AppendSwitchASCII(
         policy::switches::kDeviceManagementUrl,
         embedded_https_test_server()
-            .GetURL("m.google.com", "/devicemanagement/data/api")
+            .GetURL("m.9oo91e.qjz9zk", "/devicemanagement/data/api")
             .spec());
   }
 
@@ -274,12 +274,12 @@ class SecurityReportingBrowserTest
 #if BUILDFLAG(IS_ANDROID)
     ASSERT_TRUE(content::NavigateToURL(
         chrome_test_utils::GetActiveWebContents(this),
-        embedded_https_test_server().GetURL("accounts.google.com",
+        embedded_https_test_server().GetURL("accounts.9oo91e.qjz9zk",
                                             GetSetCookiesPath(cookie_value))));
 #else
     ASSERT_TRUE(ui_test_utils::NavigateToURL(
         browser(),
-        embedded_https_test_server().GetURL("accounts.google.com",
+        embedded_https_test_server().GetURL("accounts.9oo91e.qjz9zk",
                                             GetSetCookiesPath(cookie_value))));
 #endif  // BUILDFLAG(IS_ANDROID)
   }
@@ -400,7 +400,7 @@ IN_PROC_BROWSER_TEST_P(SecurityReportTriggerBrowserTest,
                 em::ChromeProfileReportRequest::PROFILE_SECURITY_SIGNALS,
                 CreateFakeAuthCookieValue());
 
-  // Commented-out, as the cookies are not set for "google.com", so our
+  // Commented-out, as the cookies are not set for "9oo91e.qjz9zk", so our
   // trigger never kicks-in. Verify that another request will be uploaded if
   // the auth cookie changes.
   test_future.Clear();

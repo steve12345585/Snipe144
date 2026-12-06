@@ -69,8 +69,8 @@
       <div>
 
 <if expr="not is_chromeos">
-        <template is="dom-if" if="[[shouldShowSyncAccountControl_(
-            syncStatus.syncSystemEnabled, syncStatus.signedInStatus)]]" restamp>
+        <!-- SnipeBrowser Wave 4: hide Gaia sign-in promo -->
+        <template is="dom-if" if="[[false]]" restamp>
           <settings-sync-account-control
               sync-status="[[syncStatus]]"
               prefs="{{prefs}}"
@@ -108,8 +108,7 @@
         </template>
 
         <cr-link-row id="account-subpage-row" on-click="onAccountClick_"
-            hidden="[[!shouldLinkToAccountSettingsPage_(
-              syncStatus.signedInState)]]">
+            hidden>
           <div id="profile-icon"
               style="background-image: [[getIconImageSet_(
                   primaryAccountIconUrl_)]]">
@@ -128,19 +127,19 @@
             label="$i18n{syncAndNonPersonalizedServices}"
             on-click="onSyncClick_"
             role-description="$i18n{subpageArrowRoleDescription}"
-            hidden="[[shouldHideSyncSetupLinkRow_(syncStatus)]]">
+            hidden>
         </cr-link-row>
         <cr-link-row id="google-services"
             label="$i18n{googleServicesPageTitle}"
             on-click="onGoogleServicesClick_"
             role-description="$i18n{subpageArrowRoleDescription}"
-            hidden="[[!shouldHideSyncSetupLinkRow_(syncStatus)]]">
+            hidden>
         </cr-link-row>
 
         <template is="dom-if" if="[[signinAllowed_]]">
           <cr-link-row id="manage-google-account"
               label="$i18n{manageGoogleAccount}"
-              hidden="[[!shouldShowGoogleAccount_]]"
+              hidden
               on-click="openGoogleAccount_" external></cr-link-row>
 
           <cr-link-row id="edit-profile"

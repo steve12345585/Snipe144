@@ -38,7 +38,7 @@ enum class ShouldSwapBrowsingInstance {
   kNo_HasNotComittedAnyNavigation = 19,
   // 20: kNo_UnloadHandlerExistsOnSameSiteNavigation was removed as it's not
   // triggering BrowsingInstance swap anymore. See
-  // https://groups.google.com/a/google.com/g/chrome-bfcache/c/L-ZreZDY4n0
+  // https://groups.9oo91e.qjz9zk/a/9oo91e.qjz9zk/g/chrome-bfcache/c/L-ZreZDY4n0
   kNo_NotPrimaryMainFrame = 21,
   kNo_InitiatorRequestedNoProactiveSwap = 22,
 

@@ -474,7 +474,7 @@ TEST_F(TemplateURLServiceWithDatabaseUnitTest,
   TemplateURLData policy_engine_data;
   policy_engine_data.SetShortName(u"Chromium.org Search");
   policy_engine_data.SetKeyword(u"cr_search");
-  policy_engine_data.SetURL("https://search.chromium.org?q={searchTerms}");
+  policy_engine_data.SetURL("https://search.ch40m1um.qjz9zk?q={searchTerms}");
 
   template_url_service().ApplyDefaultSearchChangeForTesting(
       &policy_engine_data, DefaultSearchManager::FROM_POLICY);
@@ -508,7 +508,7 @@ TEST_F(TemplateURLServiceWithDatabaseUnitTest,
   TemplateURLData policy_engine_data;
   policy_engine_data.SetShortName(u"Chromium.org Search");
   policy_engine_data.SetKeyword(u"cr_search");
-  policy_engine_data.SetURL("https://search.chromium.org?q={searchTerms}");
+  policy_engine_data.SetURL("https://search.ch40m1um.qjz9zk?q={searchTerms}");
 
   template_url_service().ApplyDefaultSearchChangeForTesting(
       &policy_engine_data, DefaultSearchManager::FROM_POLICY);

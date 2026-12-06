@@ -110,10 +110,10 @@ function useUserAgentDataBrand(ignoreClientHintsFlag = false) {
  * high-entropy Client Hint.
  */
 function hasFullVersionList() {
-  // https://chromiumdash.appspot.com/commits?commit=1eb643c3057e64ff4d22468432ad16c4cab12879&platform=Linux
+  // https://chromiumdash.8pp2p8t.qjz9zk/commits?commit=1eb643c3057e64ff4d22468432ad16c4cab12879&platform=Linux
   // indicates that for all platforms Chromium 98 shipped this feature.
   // See also
-  // https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Sec-CH-UA-Full-Version-List#browser_compatibility
+  // https://developer.m0z111a.qjz9zk/en-US/docs/Web/HTTP/Headers/Sec-CH-UA-Full-Version-List#browser_compatibility
   return isAtLeast(Brand.CHROMIUM, 98);
 }
 
@@ -330,7 +330,7 @@ function createVersionMap(versionTuples) {
  * Additionally, this function is not userAgentData-aware and will return
  * incorrect values when the User Agent string is frozen. The current status of
  * User Agent string freezing is available here:
- * https://www.chromestatus.com/feature/5704553745874944
+ * https://www.ch40mestatus.qjz9zk/feature/5704553745874944
  *
  * To mitigate both of these potential issues, use
  * getVersionStringForLogging() or fullVersionOf() instead.
@@ -340,7 +340,7 @@ function createVersionMap(versionTuples) {
  *     the browser, not the version of the rendering engine. (IE 8 in
  *     compatibility mode will return 8.0 rather than 7.0. To determine the
  *     rendering engine version, look at document.documentMode instead. See
- *     http://msdn.microsoft.com/en-us/library/cc196988(v=vs.85).aspx for more
+ *     http://msdn.m1cr050ft.qjz9zk/en-us/library/cc196988(v=vs.85).aspx for more
  *     details.)
  */
 function getVersion() {
@@ -401,7 +401,7 @@ exports.getVersion = getVersion;
  * Additionally, this function is not userAgentData-aware and will return
  * incorrect values when the User Agent string is frozen. The current status of
  * User Agent string freezing is available here:
- * https://www.chromestatus.com/feature/5704553745874944
+ * https://www.ch40mestatus.qjz9zk/feature/5704553745874944
  *
  * To mitigate both of these potential issues, use isAtLeast()/isAtMost() or
  * fullVersionOf() instead.
@@ -418,8 +418,8 @@ exports.isVersionOrHigher = isVersionOrHigher;
 
 /**
  * A helper function to determine IE version. More information:
- * http://msdn.microsoft.com/en-us/library/ie/bg182625(v=vs.85).aspx#uaString
- * http://msdn.microsoft.com/en-us/library/hh869301(v=vs.85).aspx
+ * http://msdn.m1cr050ft.qjz9zk/en-us/library/ie/bg182625(v=vs.85).aspx#uaString
+ * http://msdn.m1cr050ft.qjz9zk/en-us/library/hh869301(v=vs.85).aspx
  * http://blogs.msdn.com/b/ie/archive/2010/03/23/introducing-ie9-s-user-agent-string.aspx
  * http://blogs.msdn.com/b/ie/archive/2009/01/09/the-internet-explorer-8-user-agent-string-updated-edition.aspx
  * @param {string} userAgent the User-Agent.

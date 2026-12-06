@@ -39,7 +39,7 @@ HttpAuth::AuthorizationResult HttpAuthHandlerNTLM::HandleAnotherChallengeImpl(
 std::string HttpAuthHandlerNTLM::CreateSPN(
     const url::SchemeHostPort& scheme_host_port) {
   // The service principal name of the destination server.  See
-  // http://msdn.microsoft.com/en-us/library/ms677949%28VS.85%29.aspx
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/ms677949%28VS.85%29.aspx
   std::string target("HTTP/");
   target.append(GetHostAndOptionalPort(scheme_host_port));
   return target;

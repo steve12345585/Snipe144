@@ -3,7 +3,7 @@
 //
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file or at
-// https://developers.google.com/open-source/licenses/bsd
+// https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 // Internal JSON tokenization utilities; not public API.
 #ifndef GOOGLE_PROTOBUF_JSON_INTERNAL_LEXER_H__

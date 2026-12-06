@@ -54,7 +54,7 @@ const net::NetworkTrafficAnnotationTag kTrafficAnnotation =
       destination: GOOGLE_OWNED_SERVICE
       internal {
         contacts {
-          email: "chromeos-apps-foundation-team@google.com"
+          email: "chromeos-apps-foundation-team@9oo91e.qjz9zk"
         }
       }
       user_data {

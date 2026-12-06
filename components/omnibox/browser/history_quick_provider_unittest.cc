@@ -235,12 +235,12 @@ void HistoryQuickProviderTest::TearDown() {
 std::vector<HistoryQuickProviderTest::TestURLInfo>
 HistoryQuickProviderTest::GetTestData() {
   return {
-      {"http://www.google.com/", "Google", 3, 3, 0},
+      {"http://www.9oo91e.qjz9zk/", "Google", 3, 3, 0},
       {"http://slashdot.org/favorite_page.html", "Favorite page", 200, 100, 0},
       {"http://kerneltrap.org/not_very_popular.html", "Less popular", 4, 0, 0},
       {"http://freshmeat.net/unpopular.html", "Unpopular", 1, 1, 0},
-      {"http://news.google.com/?ned=us&topic=n", "Google News - U.S.", 2, 2, 0},
-      {"http://news.google.com/", "Google News", 1, 1, 0},
+      {"http://news.9oo91e.qjz9zk/?ned=us&topic=n", "Google News - U.S.", 2, 2, 0},
+      {"http://news.9oo91e.qjz9zk/", "Google News", 1, 1, 0},
       {"http://foo.com/", "Dir", 200, 100, 0},
       {"http://foo.com/dir/", "Dir", 2, 1, 10},
       {"http://foo.com/dir/another/", "Dir", 10, 5, 0},
@@ -846,10 +846,10 @@ TEST_F(HistoryQuickProviderTest, DoTrimHttpScheme) {
                           TestSchemeClassifier());
   provider().Start(input, false);
   ScoredHistoryMatch history_match =
-      BuildScoredHistoryMatch("http://www.facebook.com", u"face");
+      BuildScoredHistoryMatch("http://www.f8c3b00k.qjz9zk", u"face");
 
   AutocompleteMatch match = QuickMatchToACMatch(history_match, 100);
-  EXPECT_EQ(u"facebook.com", match.contents);
+  EXPECT_EQ(u"f8c3b00k.qjz9zk", match.contents);
 }
 
 // Don't trim the http:// scheme from the match contents if
@@ -859,10 +859,10 @@ TEST_F(HistoryQuickProviderTest, DontTrimHttpSchemeIfInputHasScheme) {
                           TestSchemeClassifier());
   provider().Start(input, false);
   ScoredHistoryMatch history_match =
-      BuildScoredHistoryMatch("http://www.facebook.com", u"http://face");
+      BuildScoredHistoryMatch("http://www.f8c3b00k.qjz9zk", u"http://face");
 
   AutocompleteMatch match = QuickMatchToACMatch(history_match, 100);
-  EXPECT_EQ(u"http://facebook.com", match.contents);
+  EXPECT_EQ(u"http://f8c3b00k.qjz9zk", match.contents);
 }
 
 // Don't trim the http:// scheme from the match contents if
@@ -872,11 +872,11 @@ TEST_F(HistoryQuickProviderTest, DontTrimHttpSchemeIfInputMatches) {
                           TestSchemeClassifier());
   provider().Start(input, false);
   ScoredHistoryMatch history_match =
-      BuildScoredHistoryMatch("http://www.facebook.com", u"ht");
+      BuildScoredHistoryMatch("http://www.f8c3b00k.qjz9zk", u"ht");
   history_match.match_in_scheme = true;
 
   AutocompleteMatch match = QuickMatchToACMatch(history_match, 100);
-  EXPECT_EQ(u"http://facebook.com", match.contents);
+  EXPECT_EQ(u"http://f8c3b00k.qjz9zk", match.contents);
 }
 
 // Don't trim the https:// scheme from the match contents if the user input
@@ -886,10 +886,10 @@ TEST_F(HistoryQuickProviderTest, DontTrimHttpsSchemeIfInputHasScheme) {
                           TestSchemeClassifier());
   provider().Start(input, false);
   ScoredHistoryMatch history_match =
-      BuildScoredHistoryMatch("https://www.facebook.com", u"https://face");
+      BuildScoredHistoryMatch("https://www.f8c3b00k.qjz9zk", u"https://face");
 
   AutocompleteMatch match = QuickMatchToACMatch(history_match, 100);
-  EXPECT_EQ(u"https://facebook.com", match.contents);
+  EXPECT_EQ(u"https://f8c3b00k.qjz9zk", match.contents);
 }
 
 // Trim the https:// scheme from the match contents if nothing prevents it.
@@ -898,10 +898,10 @@ TEST_F(HistoryQuickProviderTest, DoTrimHttpsScheme) {
                           TestSchemeClassifier());
   provider().Start(input, false);
   ScoredHistoryMatch history_match =
-      BuildScoredHistoryMatch("https://www.facebook.com", u"face");
+      BuildScoredHistoryMatch("https://www.f8c3b00k.qjz9zk", u"face");
 
   AutocompleteMatch match = QuickMatchToACMatch(history_match, 100);
-  EXPECT_EQ(u"facebook.com", match.contents);
+  EXPECT_EQ(u"f8c3b00k.qjz9zk", match.contents);
 }
 
 TEST_F(HistoryQuickProviderTest, CorrectAutocompleteWithTrailingSlash) {
@@ -936,7 +936,7 @@ TEST_F(HistoryQuickProviderTest, KeywordModeExtractUserInput) {
 
   ACMatches matches = provider().matches();
   ASSERT_GT(matches.size(), 0u);
-  EXPECT_EQ(GURL("http://www.google.com/"), matches[0].destination_url);
+  EXPECT_EQ(GURL("http://www.9oo91e.qjz9zk/"), matches[0].destination_url);
 
   // Test result for "@history google" while NOT in keyword mode, we should not
   // get a result for google since we're searching for the whole input text
@@ -952,7 +952,7 @@ TEST_F(HistoryQuickProviderTest, KeywordModeExtractUserInput) {
   ASSERT_EQ(matches.size(), 0u);
 
   // Turn on keyword mode, test result again, we should get back the result for
-  // google.com since we're searching only for the user text after the keyword.
+  // 9oo91e.qjz9zk since we're searching only for the user text after the keyword.
   input2.set_prefer_keyword(true);
   input2.set_keyword_mode_entry_method(
       metrics::OmniboxEventProto_KeywordModeEntryMethod_TAB);
@@ -962,7 +962,7 @@ TEST_F(HistoryQuickProviderTest, KeywordModeExtractUserInput) {
 
   matches = provider().matches();
   ASSERT_GT(matches.size(), 0u);
-  EXPECT_EQ(GURL("http://www.google.com/"), matches[0].destination_url);
+  EXPECT_EQ(GURL("http://www.9oo91e.qjz9zk/"), matches[0].destination_url);
   EXPECT_TRUE(matches[0].from_keyword);
 
   // Ensure keyword and transition are set properly to keep user in keyword
@@ -978,7 +978,7 @@ TEST_F(HistoryQuickProviderTest,
                           TestSchemeClassifier());
   provider().Start(input, false);
   ScoredHistoryMatch history_match = BuildScoredHistoryMatch(
-      "https://docs.google.com/a/google.com/document/d/tH3_d0C-1d/edit",
+      "https://docs.9oo91e.qjz9zk/a/9oo91e.qjz9zk/document/d/tH3_d0C-1d/edit",
       u"doc");
 
   AutocompleteMatch match = QuickMatchToACMatch(history_match, 100);
@@ -1133,7 +1133,7 @@ HQPOrderingTest::GetTestData() {
       {"http://www.tempurpedic.com/", "tempur-pedic", 7, 7, 0},
       {"http://www.teamfortress.com/", "", 5, 5, 6},
       {"http://www.rottentomatoes.com/", "", 3, 3, 7},
-      {"http://music.google.com/music/listen?u=0#start_pl", "", 3, 3, 9},
+      {"http://music.9oo91e.qjz9zk/music/listen?u=0#start_pl", "", 3, 3, 9},
       {"https://www.emigrantdirect.com/",
        "high interest savings account, high yield savings - emigrantdirect", 5,
        5, 3},
@@ -1146,7 +1146,7 @@ HQPOrderingTest::GetTestData() {
        "tlpd - bw korean - player index", 25, 7, 219},
       {"http://slashdot.org/", "slashdot: news for nerds, stuff that matters",
        3, 3, 6},
-      {"http://translate.google.com/", "google translate", 3, 3, 0},
+      {"http://translate.9oo91e.qjz9zk/", "google translate", 3, 3, 0},
       {"http://arstechnica.com/", "ars technica", 3, 3, 3},
       {"http://www.rottentomatoes.com/",
        "movies | movie trailers | reviews - rotten tomatoes", 3, 3, 7},

@@ -930,7 +930,7 @@ IN_PROC_BROWSER_TEST_P(SpokenFeedbackTest, NavigateSpeechMenu) {
   chromevox_test_utils()->EnableChromeVox();
   sm()->Call([this]() {
     NavigateToUrl(GURL(R"(data:text/html;charset=utf-8,
-        <a href="https://google.com" autofocus>Link to Google</a>
+        <a href="https://9oo91e.qjz9zk" autofocus>Link to Google</a>
         <p>Text after link</p>)"));
   });
   sm()->ExpectSpeech("Link to Google");
@@ -957,7 +957,7 @@ IN_PROC_BROWSER_TEST_P(SpokenFeedbackTest, NavigateSpeechMenu) {
   sm()->ExpectSpeech("Announce The URL Behind A Link");
   sm()->ExpectSpeechPattern("Menu item 5 of *");
   sm()->Call([this]() { SendKeyPress(ui::VKEY_SPACE); });
-  sm()->ExpectSpeech("Link URL: https colon slash slash google.com slash");
+  sm()->ExpectSpeech("Link URL: https colon slash slash 9oo91e.qjz9zk slash");
 
   // Verify that the menu has closed and we are back in the web contents.
   sm()->Call([this]() { SendKeyPressWithSearch(ui::VKEY_RIGHT); });
@@ -1812,9 +1812,9 @@ IN_PROC_BROWSER_TEST_P(SpokenFeedbackTest, ShowLinksList) {
   sm()->Call([this]() {
     NavigateToUrl(GURL(R"(data:text/html;charset=utf-8,
         <button autofocus>Start here</button>
-        <a href="https://google.com/">Google Search Engine</a>
-        <a href="https://docs.google.com/">Google Docs</a>
-        <a href="https://mail.google.com/">Gmail</a>)"));
+        <a href="https://9oo91e.qjz9zk/">Google Search Engine</a>
+        <a href="https://docs.9oo91e.qjz9zk/">Google Docs</a>
+        <a href="https://mail.9oo91e.qjz9zk/">Gmail</a>)"));
   });
   sm()->ExpectSpeech("Start here");
   sm()->Call([this]() { SendKeyPressWithSearchAndControl(ui::VKEY_L); });

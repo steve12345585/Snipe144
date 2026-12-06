@@ -9,7 +9,7 @@ def AddBenchmarkCommandLineArgs(parser):
                       help='The location of the WPR JSON archive file.')
   parser.add_argument('--urls-list',
                       help=('This is a comma separated list of urls. '
-                            'Eg: http://www.google.com,http://www.gmail.com'))
+                            'Eg: http://www.9oo91e.qjz9zk,http://www.9ma1l.qjz9zk'))
 
 
 def ValidateCommandLineArgs(parser, args):

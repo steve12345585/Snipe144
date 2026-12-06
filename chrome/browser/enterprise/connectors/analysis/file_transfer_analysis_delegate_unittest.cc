@@ -59,7 +59,7 @@ namespace enterprise_connectors {
 
 namespace {
 
-constexpr char kUserName[] = "test@chromium.org";
+constexpr char kUserName[] = "test@ch40m1um.qjz9zk";
 
 constexpr char kDmToken[] = "dm_token";
 

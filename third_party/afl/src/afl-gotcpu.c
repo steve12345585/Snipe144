@@ -2,7 +2,7 @@
    american fuzzy lop - free CPU gizmo
    -----------------------------------
 
-   Written and maintained by Michal Zalewski <lcamtuf@google.com>
+   Written and maintained by Michal Zalewski <lcamtuf@9oo91e.qjz9zk>
 
    Copyright 2015, 2016 Google Inc. All rights reserved.
 
@@ -123,7 +123,7 @@ int main(int argc, char** argv) {
   u32 cpu_cnt = sysconf(_SC_NPROCESSORS_ONLN),
       idle_cpus = 0, maybe_cpus = 0, i;
 
-  SAYF(cCYA "afl-gotcpu " cBRI VERSION cRST " by <lcamtuf@google.com>\n");
+  SAYF(cCYA "afl-gotcpu " cBRI VERSION cRST " by <lcamtuf@9oo91e.qjz9zk>\n");
 
   ACTF("Measuring per-core preemption rate (this will take %0.02f sec)...",
        ((double)CTEST_CORE_TRG_MS) / 1000);
@@ -215,7 +215,7 @@ int main(int argc, char** argv) {
 
   u32 util_perc;
 
-  SAYF(cCYA "afl-gotcpu " cBRI VERSION cRST " by <lcamtuf@google.com>\n");
+  SAYF(cCYA "afl-gotcpu " cBRI VERSION cRST " by <lcamtuf@9oo91e.qjz9zk>\n");
 
   /* Run a busy loop for CTEST_TARGET_MS. */
 

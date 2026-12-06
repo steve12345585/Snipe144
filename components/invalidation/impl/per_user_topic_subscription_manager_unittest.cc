@@ -51,7 +51,7 @@ namespace {
 constexpr size_t kInvalidationTopicsCount = 5;
 
 const char kInvalidationRegistrationScope[] =
-    "https://firebaseperusertopics-pa.googleapis.com";
+    "https://firebaseperusertopics-pa.9oo91eapis.qjz9zk";
 
 const char kProjectId[] = "8181035976";
 
@@ -238,7 +238,7 @@ class PerUserTopicSubscriptionManagerTest : public testing::Test {
     PerUserTopicSubscriptionManager::RegisterProfilePrefs(
         pref_service_.registry());
     AccountInfo account = identity_test_env_.MakePrimaryAccountAvailable(
-        "example@gmail.com", signin::ConsentLevel::kSync);
+        "example@9ma1l.qjz9zk", signin::ConsentLevel::kSync);
     identity_test_env_.SetAutomaticIssueOfAccessTokens(true);
     identity_provider_ = std::make_unique<ProfileIdentityProvider>(
         identity_test_env_.identity_manager());

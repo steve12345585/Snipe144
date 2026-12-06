@@ -6,6 +6,7 @@ import("//base/trace_event/tracing.gni")
 import("//build/buildflag_header.gni")
 import("//build/compiled_action.gni")
 import("//build/config/compiler/compiler.gni")
+import("//build/config/features.gni")
 import("//build/config/ui.gni")
 import("//build/nocompile.gni")
 import("//media/media_options.gni")
@@ -235,6 +236,7 @@ group("blink_platform_public_deps") {
     "//third_party/blink/renderer/platform/network:make_generated",
     "//third_party/blink/renderer/platform/wtf",
     "//third_party/boringssl",
+    "//third_party/libpng",
     "//third_party/libwebp",
     "//third_party/ots",
     "//ui/gfx/animation/keyframe",
@@ -347,7 +349,10 @@ source_set("image_headers") {
 
 component("platform") {
   visibility = []  # Allow re-assignment of list.
-  visibility = [ "//third_party/blink/*" ]
+  visibility = [
+    "//third_party/blink/*",
+    "//tools/privacy_budget/font_indexer:*",
+  ]
   output_name = "blink_platform"
 
   sources = [
@@ -1734,8 +1739,6 @@ component("platform") {
     sources += [
       "fonts/win/dwrite_font_format_support.cc",
       "fonts/win/dwrite_font_format_support.h",
-      "fonts/win/fallback_family_style_cache_win.cc",
-      "fonts/win/fallback_family_style_cache_win.h",
       "fonts/win/font_cache_skia_win.cc",
       "fonts/win/font_fallback_win.cc",
       "fonts/win/font_fallback_win.h",
@@ -1754,7 +1757,9 @@ component("platform") {
     "//third_party/blink/renderer:non_test_config",
   ]
 
-  include_dirs = []
+  include_dirs = [
+    "//third_party/skia/include/private", # For shuffler in graphics/static_bitmap_image.cc
+  ]
 
   allow_circular_includes_from = [
     "//third_party/blink/renderer/platform/blob",
@@ -1804,7 +1809,6 @@ component("platform") {
     "//cc",
     "//cc/ipc",
     "//cc/mojo_embedder",
-    "//components/input",
     "//components/language_detection/content/common",
     "//components/language_detection/content/common:common_blink",
     "//components/language_detection/content/renderer",
@@ -1812,6 +1816,7 @@ component("platform") {
     "//components/paint_preview/common",
     "//components/search_engines:search_engine_utils",
     "//components/translate/core/language_detection",
+    "//components/ungoogled:ungoogled_switches",
     "//components/viz/client",
     "//components/viz/common",
     "//components/webrtc:net_address_utils",
@@ -1839,6 +1844,7 @@ component("platform") {
     "//third_party/blink/renderer/platform/wtf",
     "//third_party/ced",
     "//third_party/emoji-segmenter",
+    "//build/config/freetype",
     "//third_party/harfbuzz-ng",
     "//third_party/highway:libhwy",
     "//third_party/icu",
@@ -1984,7 +1990,10 @@ component("platform") {
 }
 
 static_library("test_support") {
-  visibility += [ "//third_party/blink/*" ]
+  visibility += [
+    "//third_party/blink/*",
+    "//tools/privacy_budget/font_indexer:*",
+  ]
   testonly = true
 
   defines = [ "BLINK_PLATFORM_TEST_IMPLEMENTATION" ]
@@ -2163,7 +2172,6 @@ if (enable_nocompile_tests) {
   nocompile_source_set("blink_platform_nocompile_tests") {
     sources = [
       "heap/test/heap_bind_nocompile.nc",
-      "wtf/cross_thread_functional_nocompile.nc",
       "wtf/functional_nocompile.nc",
       "wtf/text/string_view_nocompile.nc",
     ]
@@ -2456,7 +2464,6 @@ source_set("blink_platform_unittests_sources") {
     "//base/test:test_support",
     "//cc",
     "//cc:test_support",
-    "//components/input",
     "//components/viz/common/resources:shared_image_format",
     "//gin",
     "//media:test_support",
@@ -2497,6 +2504,7 @@ source_set("blink_platform_unittests_sources") {
     "//ui/gfx",
     "//ui/gfx:test_support",
     "//ui/gfx/geometry",
+    "//ui/gfx/geometry/mojom:mojom_blink",
     "//ui/gfx/mojom:test_interfaces_blink",
     "//url",
     "//url:url_test_support",
@@ -2715,7 +2723,7 @@ source_set("blink_image_decoder_fuzzer_test_support") {
   deps = [ ":platform" ]
 }
 
-# Fuzzer for blink::unicode::MathVariant.
+# Fuzzer for WTF::unicode::MathVariant.
 fuzzer_test("math_transform_fuzzer") {
   sources = [ "math_transform_fuzzer.cc" ]
   deps = [
@@ -2868,6 +2876,7 @@ fuzzer_test("blink_png_decoder_fuzzer") {
     ":blink_fuzzer_test_support",
     ":blink_image_decoder_fuzzer_test_support",
     ":platform",
+    "//third_party/libpng",
   ]
   dict = "//testing/libfuzzer/fuzzers/dicts/png.dict"
   seed_corpuses = [

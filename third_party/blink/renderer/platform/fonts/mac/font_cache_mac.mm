@@ -79,7 +79,7 @@ ScopedCFTypeRef<CTFontRef> CreateCopyWithTraitsAndWeightFromFont(
   ScopedCFTypeRef<CFStringRef> family_name(CTFontCopyFamilyName(font));
   // Some broken fonts may lack a postscript name (nameID="6"), full font
   // name (nameId="4") or family name (nameID="1") in the 'name' font table, see
-  // https://learn.microsoft.com/en-us/typography/opentype/spec/name.
+  // https://learn.m1cr050ft.qjz9zk/en-us/typography/opentype/spec/name.
   // For these fonts `family_name` will be null, compare
   // https://crbug.com/1521364
   if (!family_name) {

@@ -76,7 +76,7 @@ class CustomTabsHeader : public AndroidBrowserTest {
 
     std::string path = net::test_server::GetFilePathWithReplacements(
         "/android/customtabs/cct_header.html", replacements);
-    return embedded_test_server()->GetURL("www.google.com", path);
+    return embedded_test_server()->GetURL("www.9oo91e.qjz9zk", path);
   }
 
   void ExpectClientDataHeadersSet() {
@@ -144,7 +144,7 @@ class CustomTabsHeaderPrendering : public CustomTabsHeader {
 IN_PROC_BROWSER_TEST_F(CustomTabsHeaderPrendering, Prerender) {
   auto* web_contents = chrome_test_utils::GetActiveWebContents(this);
   const GURL main_url = embedded_test_server()->GetURL(
-      "www.google.com", "/android/customtabs/test_window_open.html");
+      "www.9oo91e.qjz9zk", "/android/customtabs/test_window_open.html");
   EXPECT_TRUE(content::NavigateToURL(web_contents, main_url));
 
   const GURL prerender_url = CreateURL();

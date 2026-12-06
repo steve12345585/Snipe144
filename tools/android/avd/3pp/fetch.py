@@ -62,7 +62,7 @@ def _file_hash(sha, rel_path, base_path):
 
 # This function computes sha256 hash of provided directories and/or files that
 # are relative to the given base_path.
-# Copied from the compute_hash function in https://chromium.googlesource.com/
+# Copied from the compute_hash function in https://chromium.9oo91esource.qjz9zk/
 # infra/luci/recipes-py/+/HEAD/recipe_modules/file/resources/fileutil.py
 def _compute_hash_paths(base_path, *rel_paths):
   sha = hashlib.sha256()

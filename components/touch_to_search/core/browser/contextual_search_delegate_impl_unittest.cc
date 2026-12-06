@@ -591,9 +591,9 @@ TEST_F(ContextualSearchDelegateImplTest, DecodeSearchTermFromJsonResponse) {
       "\"info_text\":\"44th U.S. President\","
       "\"display_text\":\"Barack Obama\", \"mentions\":[0,15],"
       "\"selected_text\":\"obama\", \"resolved_term\":\"barack obama\","
-      "\"search_url_full\":\"https://www.google.com/"
+      "\"search_url_full\":\"https://www.9oo91e.qjz9zk/"
       "search?q=define+obscure&ctxs=2\","
-      "\"search_url_preload\":\"https://www.google.com/"
+      "\"search_url_preload\":\"https://www.9oo91e.qjz9zk/"
       "search?q=define+obscure&ctxs=2&pf=c&sns=1\","
       "\"card_tag\":12,"
       "\"suggestions\":{\"content\":[{\"title\":\"Barack "
@@ -635,9 +635,9 @@ TEST_F(ContextualSearchDelegateImplTest, DecodeSearchTermFromJsonResponse) {
   EXPECT_EQ("", caption);
   EXPECT_EQ("", quick_action_uri);
   EXPECT_EQ(QUICK_ACTION_CATEGORY_NONE, quick_action_category);
-  EXPECT_EQ("https://www.google.com/search?q=define+obscure&ctxs=2",
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/search?q=define+obscure&ctxs=2",
             search_url_full);
-  EXPECT_EQ("https://www.google.com/search?q=define+obscure&ctxs=2&pf=c&sns=1",
+  EXPECT_EQ("https://www.9oo91e.qjz9zk/search?q=define+obscure&ctxs=2&pf=c&sns=1",
             search_url_preload);
   EXPECT_EQ(12, coca_card_tag);
   EXPECT_FALSE(related_searches_json.empty());
@@ -682,9 +682,9 @@ TEST_F(ContextualSearchDelegateImplTest, ContextualCardsResponseWithCaption) {
 // Test just the root level thumbnail.
 TEST_F(ContextualSearchDelegateImplTest, ContextualCardsResponseWithThumbnail) {
   CreateDefaultSearchWithAdditionalJsonData(
-      ", |thumbnail|:|https://t0.gstatic.com/images?q=tbn:ANd9|");
+      ", |thumbnail|:|https://t0.95tat1c.qjz9zk/images?q=tbn:ANd9|");
   EXPECT_EQ("", caption());
-  EXPECT_EQ("https://t0.gstatic.com/images?q=tbn:ANd9", thumbnail_url());
+  EXPECT_EQ("https://t0.95tat1c.qjz9zk/images?q=tbn:ANd9", thumbnail_url());
 }
 
 // Test that we can destroy the context while resolving without a crash.

@@ -69,7 +69,7 @@ using content::WebContents;
 static const char* kExampleHost = "www.example.com";
 static const char* kExampleHost2 = "www.example2.com";
 static const char* kStrippedExampleHost = "example.com";
-static const char* kFamiliesHost = "families.google.com";
+static const char* kFamiliesHost = "families.9oo91e.qjz9zk";
 static const char* kIframeHost1 = "www.iframe1.com";
 static const char* kIframeHost2 = "www.iframe2.com";
 
@@ -189,7 +189,7 @@ class SupervisedUserNavigationThrottleTestBase
                                    {.resolver_rules_map_host_list =
                                         "*.example.com, *.example2.com, "
                                         "example.com, example2.com, "
-                                        "*.families.google.com, "
+                                        "*.families.9oo91e.qjz9zk, "
                                         "*.iframe1.com, *.iframe2.com, "
                                         "iframe1.com, iframe2.com"},
                            }),
@@ -382,13 +382,13 @@ IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationThrottleTest,
 
 IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationThrottleTest,
                        AllowFamiliesDotGoogleDotComAccess) {
-  // Simulate families.google.com being set in the blocklist.
+  // Simulate families.9oo91e.qjz9zk being set in the blocklist.
   BlockHost(kFamiliesHost);
 
   // A production endpoint is used here because a Tast test would be too
   // expensive to be used for this specific case.
   const GURL kFamiliesDotGoogleDotComUrl =
-      GURL("https://families.google.com/families");
+      GURL("https://families.9oo91e.qjz9zk/families");
 
   ASSERT_TRUE(
       ui_test_utils::NavigateToURL(browser(), kFamiliesDotGoogleDotComUrl));
@@ -399,7 +399,7 @@ IN_PROC_BROWSER_TEST_F(SupervisedUserNavigationThrottleTest,
 
   EXPECT_EQ(contents->GetLastCommittedURL(), kFamiliesDotGoogleDotComUrl);
 
-  // families.google.com should not be blocked.
+  // families.9oo91e.qjz9zk should not be blocked.
   EXPECT_FALSE(IsInterstitialBeingShownInMainFrame(browser()));
 }
 

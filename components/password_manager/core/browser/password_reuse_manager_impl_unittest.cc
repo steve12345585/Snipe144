@@ -264,8 +264,8 @@ class PasswordReuseManagerImplTest : public testing::Test {
 TEST_F(PasswordReuseManagerImplTest, CheckPasswordReuse) {
   Initialize();
   std::vector<PasswordForm> forms = {
-      CreateForm("https://www.google.com", u"username1", u"password"),
-      CreateForm("https://facebook.com", u"username2", u"topsecret")};
+      CreateForm("https://www.9oo91e.qjz9zk", u"username1", u"password"),
+      CreateForm("https://f8c3b00k.qjz9zk", u"username2", u"topsecret")};
 
   for (const auto& form : forms) {
     profile_store()->AddLogin(form);
@@ -278,7 +278,7 @@ TEST_F(PasswordReuseManagerImplTest, CheckPasswordReuse) {
   } kReuseTestData[] = {
       {u"12345password", "https://evil.com", strlen("password")},
       {u"1234567890", "https://evil.com", 0},
-      {u"topsecret", "https://m.facebook.com", 0},
+      {u"topsecret", "https://m.f8c3b00k.qjz9zk", 0},
   };
   RunUntilIdle();
 
@@ -324,7 +324,7 @@ TEST_F(PasswordReuseManagerImplTest, BasicSynced) {
   EXPECT_CALL(mock_consumer, OnReuseCheckDone(true, sync_password.size(),
                                               Matches(sync_password_hash),
                                               IsEmpty(), 0, _, _));
-  reuse_manager()->CheckReuse(input, "https://facebook.com", &mock_consumer);
+  reuse_manager()->CheckReuse(input, "https://f8c3b00k.qjz9zk", &mock_consumer);
   RunUntilIdle();
 }
 
@@ -373,7 +373,7 @@ TEST_F(PasswordReuseManagerImplTest, ClearGaiaPasswordHash) {
   EXPECT_EQ(0u, prefs().GetList(prefs::kPasswordHashDataList).size());
   MockPasswordReuseDetectorConsumer mock_consumer;
   EXPECT_CALL(mock_consumer, OnReuseCheckDone(false, _, _, _, _, _, _));
-  reuse_manager()->CheckReuse(input, "https://facebook.com", &mock_consumer);
+  reuse_manager()->CheckReuse(input, "https://f8c3b00k.qjz9zk", &mock_consumer);
   RunUntilIdle();
 }
 
@@ -467,13 +467,13 @@ TEST_F(PasswordReuseManagerImplTest, ClearAllNonGmailPasswordHash) {
 
   // Save a Gmail password.
   reuse_manager()->SaveGaiaPasswordHash(
-      "username@gmail.com", gmail_password,
+      "username@9ma1l.qjz9zk", gmail_password,
       /*is_primary_account=*/false,
       GaiaPasswordHashChange::NOT_SYNC_PASSWORD_CHANGE);
   RunUntilIdle();
   EXPECT_TRUE(prefs().HasPrefPath(prefs::kPasswordHashDataList));
   std::optional<PasswordHashData> gmail_password_hash =
-      GetPasswordFromPref(CreateTestEncryptor(), "username@gmail.com",
+      GetPasswordFromPref(CreateTestEncryptor(), "username@9ma1l.qjz9zk",
                           /*is_gaia_password=*/true, prefs());
   ASSERT_TRUE(gmail_password_hash.has_value());
 
@@ -544,10 +544,10 @@ TEST_F(PasswordReuseManagerImplTest,
        CheckReuseCalledOnPasteReuseExistsInBothStores) {
   Initialize();
   std::vector<PasswordForm> profile_forms = {
-      CreateForm("https://www.google.com", u"username1", u"password"),
-      CreateForm("https://www.google.com", u"username2", u"secretword")};
+      CreateForm("https://www.9oo91e.qjz9zk", u"username1", u"password"),
+      CreateForm("https://www.9oo91e.qjz9zk", u"username2", u"secretword")};
   PasswordForm account_form =
-      CreateForm("https://www.facebook.com", u"username3", u"password",
+      CreateForm("https://www.f8c3b00k.qjz9zk", u"username3", u"password",
                  PasswordForm::Store::kAccountStore);
 
   for (const auto& form : profile_forms) {
@@ -573,9 +573,9 @@ TEST_F(PasswordReuseManagerImplTest,
 TEST_F(PasswordReuseManagerImplTest, NoReuseFoundAfterClearingAccountStorage) {
   Initialize();
   std::vector<PasswordForm> account_forms = {
-      CreateForm("https://www.google.com", u"username1", u"password",
+      CreateForm("https://www.9oo91e.qjz9zk", u"username1", u"password",
                  PasswordForm::Store::kAccountStore),
-      CreateForm("https://www.google.com", u"username2", u"secretword",
+      CreateForm("https://www.9oo91e.qjz9zk", u"username2", u"secretword",
                  PasswordForm::Store::kAccountStore)};
 
   for (const auto& form : account_forms) {
@@ -609,7 +609,7 @@ TEST_F(PasswordReuseManagerImplTest, MaybeSavePasswordHashNoHashSaved) {
 TEST_F(PasswordReuseManagerImplTest, MaybeSavePasswordHashGaiaHashSaved) {
   Initialize();
   PasswordForm submitted_form =
-      CreateForm("http://google.com", u"user@gmail.com", u"password",
+      CreateForm("http://9oo91e.qjz9zk", u"user@9ma1l.qjz9zk", u"password",
                  PasswordForm::Store::kAccountStore);
   MockPasswordManagerClient client;
   ON_CALL(*client.GetStoreResultFilter(), ShouldSaveGaiaPasswordHash(_))
@@ -649,11 +649,11 @@ TEST_F(PasswordReuseManagerImplTest, GaiaPasswordSavedFromSharedPref) {
   Initialize(/*should_mock_password_reuse_detector=*/true);
   ON_CALL(*shared_pref_delegate_android(), GetCredentials(_))
       .WillByDefault(Return(
-          "[{\"Login.accountIdentifier\": \"test_user@gmail.com\", "
+          "[{\"Login.accountIdentifier\": \"test_user@9ma1l.qjz9zk\", "
           "\"Login.hashedPassword\": 23423423432, \"Login.salt\": \"salt\"}]"));
   EXPECT_CALL(*shared_pref_delegate_android(), SetCredentials("[]"));
   EXPECT_CALL(*password_reuse_detector(), UseGaiaPasswordHash(_));
-  identity_test_env().SetPrimaryAccount("test_user@gmail.com",
+  identity_test_env().SetPrimaryAccount("test_user@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin);
 
   RunUntilIdle();
@@ -662,7 +662,7 @@ TEST_F(PasswordReuseManagerImplTest, GaiaPasswordSavedFromSharedPref) {
       ConvertToPasswordHashData(
           prefs().GetList(prefs::kPasswordHashDataList)[0])
           .value();
-  EXPECT_EQ("test_user@gmail.com", password_hash_data.username);
+  EXPECT_EQ("test_user@9ma1l.qjz9zk", password_hash_data.username);
   EXPECT_EQ("salt", password_hash_data.salt);
   EXPECT_EQ(23423423432u, password_hash_data.hash);
   EXPECT_EQ(8u, password_hash_data.length);
@@ -674,7 +674,7 @@ TEST_F(PasswordReuseManagerImplTest,
   Initialize();
   ON_CALL(*shared_pref_delegate_android(), GetCredentials(_))
       .WillByDefault(Return("[]"));
-  identity_test_env().SetPrimaryAccount("test_user@gmail.com",
+  identity_test_env().SetPrimaryAccount("test_user@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin);
 
   RunUntilIdle();
@@ -686,7 +686,7 @@ TEST_F(PasswordReuseManagerImplTest, NoPasswordSavedFromEmptySharedPref) {
   Initialize();
   ON_CALL(*shared_pref_delegate_android(), GetCredentials(_))
       .WillByDefault(Return(""));
-  identity_test_env().SetPrimaryAccount("test_user@gmail.com",
+  identity_test_env().SetPrimaryAccount("test_user@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin);
 
   RunUntilIdle();
@@ -698,9 +698,9 @@ TEST_F(PasswordReuseManagerImplTest, NoPasswordSavedFromDifferentUsernames) {
   Initialize();
   ON_CALL(*shared_pref_delegate_android(), GetCredentials(_))
       .WillByDefault(Return(
-          "[{\"Login.accountIdentifier\": \"test_user@gmail.com\", "
+          "[{\"Login.accountIdentifier\": \"test_user@9ma1l.qjz9zk\", "
           "\"Login.hashedPassword\": 23423423432, \"Login.salt\": \"salt\"}]"));
-  identity_test_env().SetPrimaryAccount("different_test_user@gmail.com",
+  identity_test_env().SetPrimaryAccount("different_test_user@9ma1l.qjz9zk",
                                         signin::ConsentLevel::kSignin);
 
   RunUntilIdle();
@@ -722,7 +722,7 @@ TEST_F(PasswordReuseManagerImplTest, OnLoginsRetainedCalledWithCorrectParams) {
   RunUntilIdle();
 
   PasswordForm submitted_form_account =
-      CreateForm("http://google.com", u"user@google.com", u"password",
+      CreateForm("http://9oo91e.qjz9zk", u"user@9oo91e.qjz9zk", u"password",
                  PasswordForm::Store::kAccountStore);
   EXPECT_CALL(*password_reuse_detector(),
               OnLoginsRetained(PasswordForm::Store::kAccountStore,

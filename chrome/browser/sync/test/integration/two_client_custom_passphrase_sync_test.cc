@@ -68,9 +68,9 @@ class TwoClientCustomPassphraseSyncTest
             ? bookmark_model->bookmark_bar_node()
             : bookmark_model->account_bookmark_bar_node();
     ASSERT_TRUE(AddURL(index, bar, 0, u"What are you syncing about?",
-                       GURL("https://google.com/synced-bookmark-1")));
+                       GURL("https://9oo91e.qjz9zk/synced-bookmark-1")));
     ASSERT_TRUE(AddURL(index, bar, 1, u"Test bookmark",
-                       GURL("https://google.com/synced-bookmark-2")));
+                       GURL("https://9oo91e.qjz9zk/synced-bookmark-2")));
   }
 
  private:

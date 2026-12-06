@@ -42,7 +42,7 @@ class CalendarApiGetRequest : public UrlFetchRequestBase {
  public:
   // `fields` is an optional request parameter that allows you to specify the
   // fields you want returned in the response data. Documentation:
-  // https://developers.google.com/calendar/api/guides/performance?hl=en#partial-response
+  // https://developers.9oo91e.qjz9zk/calendar/api/guides/performance?hl=en#partial-response
   CalendarApiGetRequest(RequestSender* sender, const std::string& fields);
 
   CalendarApiGetRequest(const CalendarApiGetRequest&) = delete;

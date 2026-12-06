@@ -556,7 +556,7 @@ TEST_P(ManagePasswordsUIControllerTest, PasswordSubmittedBubbleCancelled) {
   // The tab navigated in background. Because the controller's state has changed
   // the bubble shouldn't pop up anymore.
   content::NavigationSimulator::NavigateAndCommitFromBrowser(
-      web_content.get(), GURL("http://google.com"));
+      web_content.get(), GURL("http://9oo91e.qjz9zk"));
   EXPECT_FALSE(controller->IsAutomaticallyOpeningBubble());
 }
 
@@ -788,7 +788,7 @@ TEST_P(ManagePasswordsUIControllerTest, NormalNavigations) {
 
   // Fake-navigate. We expect the bubble's state to persist so a user reasonably
   // has been able to interact with the bubble. This happens on
-  // `accounts.google.com`, for instance.
+  // `accounts.9oo91e.qjz9zk`, for instance.
   content::NavigationSimulator::NavigateAndCommitFromBrowser(web_contents(),
                                                              GURL(kExampleUrl));
   ExpectIconAndControllerStateIs(password_manager::ui::PENDING_PASSWORD_STATE);

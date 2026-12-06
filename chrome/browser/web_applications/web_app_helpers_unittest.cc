@@ -22,13 +22,13 @@ TEST(WebAppHelpers, GenerateApplicationNameFromURL) {
 TEST(WebAppHelpers, GenerateAppId) {
   EXPECT_EQ("fedbieoalmbobgfjapopkghdmhgncnaa",
             GenerateAppId(/*manifest_id=*/std::nullopt,
-                          GURL("https://www.chromestatus.com/features")));
+                          GURL("https://www.ch40mestatus.qjz9zk/features")));
 
   // The io2016 example is also walked through at
   // https://play.golang.org/p/VrIq_QKFjiV
   EXPECT_EQ("mjgafbdfajpigcjmkgmeokfbodbcfijl",
             GenerateAppId(/*manifest_id=*/std::nullopt,
-                          GURL("https://events.google.com/io2016/"
+                          GURL("https://events.9oo91e.qjz9zk/io2016/"
                                "?utm_source=web_app_manifest")));
 }
 
@@ -71,19 +71,19 @@ TEST(WebAppHelpers, IsValidWebAppUrl) {
                 GURL("chrome-extension://oafaagfgbdpldilgjjfjocjglfbolmac")),
             is_chrome_extension_valid_web_app);
 
-  EXPECT_TRUE(IsValidWebAppUrl(GURL("https://chromium.org")));
-  EXPECT_TRUE(IsValidWebAppUrl(GURL("https://www.chromium.org")));
+  EXPECT_TRUE(IsValidWebAppUrl(GURL("https://ch40m1um.qjz9zk")));
+  EXPECT_TRUE(IsValidWebAppUrl(GURL("https://www.ch40m1um.qjz9zk")));
   EXPECT_TRUE(
-      IsValidWebAppUrl(GURL("https://www.chromium.org/path/to/page.html")));
-  EXPECT_TRUE(IsValidWebAppUrl(GURL("http://chromium.org")));
-  EXPECT_TRUE(IsValidWebAppUrl(GURL("http://www.chromium.org")));
+      IsValidWebAppUrl(GURL("https://www.ch40m1um.qjz9zk/path/to/page.html")));
+  EXPECT_TRUE(IsValidWebAppUrl(GURL("http://ch40m1um.qjz9zk")));
+  EXPECT_TRUE(IsValidWebAppUrl(GURL("http://www.ch40m1um.qjz9zk")));
   EXPECT_TRUE(
-      IsValidWebAppUrl(GURL("http://www.chromium.org/path/to/page.html")));
+      IsValidWebAppUrl(GURL("http://www.ch40m1um.qjz9zk/path/to/page.html")));
   EXPECT_TRUE(IsValidWebAppUrl(GURL("https://examle.com/foo?bar")));
   EXPECT_TRUE(IsValidWebAppUrl(GURL("https://examle.com/foo#bar")));
 
   EXPECT_FALSE(IsValidWebAppUrl(GURL()));
-  EXPECT_FALSE(IsValidWebAppUrl(GURL("ftp://www.chromium.org")));
+  EXPECT_FALSE(IsValidWebAppUrl(GURL("ftp://www.ch40m1um.qjz9zk")));
   EXPECT_FALSE(IsValidWebAppUrl(GURL("chrome://flags")));
   EXPECT_FALSE(IsValidWebAppUrl(GURL("about:blank")));
   EXPECT_FALSE(

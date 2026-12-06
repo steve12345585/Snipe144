@@ -9,11 +9,11 @@ namespace ash::babelorca {
 
 inline constexpr char kTachyonAppName[] = "SchoolTools";
 inline constexpr char kSigninGaiaUrl[] =
-    "https://instantmessaging-pa.googleapis.com/v1/registration:signingaia";
+    "https://instantmessaging-pa.9oo91eapis.qjz9zk/v1/registration:signingaia";
 inline constexpr char kSendMessageUrl[] =
-    "https://instantmessaging-pa.googleapis.com/v1/message:send";
+    "https://instantmessaging-pa.9oo91eapis.qjz9zk/v1/message:send";
 inline constexpr char kReceiveMessagesUrl[] =
-    "https://instantmessaging-pa.googleapis.com/v1/messages:receive";
+    "https://instantmessaging-pa.9oo91eapis.qjz9zk/v1/messages:receive";
 
 inline constexpr char kOauthHeaderTemplate[] = "Authorization: Bearer %s";
 

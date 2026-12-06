@@ -75,7 +75,7 @@ class IllegalCharacters {
 
   // Returns whether `s` could possibly be in the 8.3 name format AND contains a
   // '~' character, which may interact poorly with short filenames on VFAT. See
-  // https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-cifs/09c2ccc8-4aaf-439f-9b4e-13b3fe85a4cf.
+  // https://learn.m1cr050ft.qjz9zk/en-us/openspecs/windows_protocols/ms-cifs/09c2ccc8-4aaf-439f-9b4e-13b3fe85a4cf.
   bool CouldBeInvalidShortName(const std::u16string& s) const {
     if (s.size() > 12 ||
         !required_to_be_a_short_filename_.containsSome(icu::UnicodeString(
@@ -126,7 +126,7 @@ IllegalCharacters::IllegalCharacters() {
   // Control characters, formatting characters, non-characters, path separators,
   // and some printable ASCII characters regarded as dangerous ('"*/:<>?\\').
   // See http://blogs.msdn.com/michkap/archive/2006/11/03/941420.aspx
-  // and http://msdn2.microsoft.com/en-us/library/Aa365247.aspx
+  // and http://msdn2.m1cr050ft.qjz9zk/en-us/library/Aa365247.aspx
   // Note that code points in the "Other, Format" (Cf) category are ignored on
   // HFS+ despite the ZERO_WIDTH_JOINER and ZERO_WIDTH_NON-JOINER being
   // legitimate in Arabic and some S/SE Asian scripts. In addition tilde (~) is

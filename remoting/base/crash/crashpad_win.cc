@@ -21,7 +21,7 @@ namespace remoting {
 constexpr wchar_t kChromotingCrashpadHandler[] =
     L"remoting_crashpad_handler.exe";
 constexpr char kDefaultCrashpadUploadUrl[] =
-    "https://clients2.google.com/cr/report";
+    "https://clients2.9oo91e.qjz9zk/cr/report";
 
 CrashpadWin::CrashpadWin() : database_(*this) {}
 

@@ -101,20 +101,20 @@ TEST_F(LoadingDataCollectorTest, ShouldRecordMainFrameLoad) {
   auto* page_request_summary =
       collector_->inflight_navigations_.begin()->second.get();
 
-  auto http_request = CreateResourceLoadInfo("http://www.google.com");
+  auto http_request = CreateResourceLoadInfo("http://www.9oo91e.qjz9zk");
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(*http_request),
             Result::kYes);
 
-  auto https_request = CreateResourceLoadInfo("https://www.google.com");
+  auto https_request = CreateResourceLoadInfo("https://www.9oo91e.qjz9zk");
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(*https_request),
             Result::kYes);
 
-  auto file_request = CreateResourceLoadInfo("file://www.google.com");
+  auto file_request = CreateResourceLoadInfo("file://www.9oo91e.qjz9zk");
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(*file_request),
             Result::kNo);
 
   auto https_request_with_port =
-      CreateResourceLoadInfo("https://www.google.com:666");
+      CreateResourceLoadInfo("https://www.9oo91e.qjz9zk:666");
   EXPECT_EQ(
       page_request_summary->ShouldRecordResourceLoad(*https_request_with_port),
       Result::kNo);
@@ -122,7 +122,7 @@ TEST_F(LoadingDataCollectorTest, ShouldRecordMainFrameLoad) {
 
 TEST_F(LoadingDataCollectorTest, ShouldRecordSubresourceLoadAfterLoadComplete) {
   auto navigation_id = GetNextId();
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   collector_->RecordStartNavigation(navigation_id, ukm::SourceId(), url,
                                     base::TimeTicks::Now());
@@ -133,7 +133,7 @@ TEST_F(LoadingDataCollectorTest, ShouldRecordSubresourceLoadAfterLoadComplete) {
   collector_->RecordMainFrameLoadComplete(navigation_id);
 
   auto http_image_request =
-      CreateResourceLoadInfo("http://www.google.com/cat.png",
+      CreateResourceLoadInfo("http://www.9oo91e.qjz9zk/cat.png",
                              network::mojom::RequestDestination::kImage);
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(*http_image_request),
             PageRequestSummary::ShouldRecordResourceLoadResult::kLowPriority);
@@ -153,54 +153,54 @@ TEST_F(LoadingDataCollectorTest, ShouldRecordSubresourceLoad) {
 
   // Protocol.
   auto low_priority_http_image_request = CreateLowPriorityResourceLoadInfo(
-      "http://www.google.com/cat.png",
+      "http://www.9oo91e.qjz9zk/cat.png",
       network::mojom::RequestDestination::kImage);
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(
                 *low_priority_http_image_request),
             Result::kLowPriority);
 
   auto http_image_request =
-      CreateResourceLoadInfo("http://www.google.com/cat.png",
+      CreateResourceLoadInfo("http://www.9oo91e.qjz9zk/cat.png",
                              network::mojom::RequestDestination::kImage);
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(*http_image_request),
             Result::kYes);
 
   auto https_image_request =
-      CreateResourceLoadInfo("https://www.google.com/cat.png",
+      CreateResourceLoadInfo("https://www.9oo91e.qjz9zk/cat.png",
                              network::mojom::RequestDestination::kImage);
   EXPECT_EQ(
       page_request_summary->ShouldRecordResourceLoad(*https_image_request),
       Result::kYes);
 
   auto https_image_request_with_port =
-      CreateResourceLoadInfo("https://www.google.com:666/cat.png",
+      CreateResourceLoadInfo("https://www.9oo91e.qjz9zk:666/cat.png",
                              network::mojom::RequestDestination::kImage);
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(
                 *https_image_request_with_port),
             Result::kNo);
 
   auto file_image_request =
-      CreateResourceLoadInfo("file://www.google.com/cat.png",
+      CreateResourceLoadInfo("file://www.9oo91e.qjz9zk/cat.png",
                              network::mojom::RequestDestination::kImage);
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(*file_image_request),
             Result::kNo);
 
   // Request destination.
   auto sub_frame_request =
-      CreateResourceLoadInfo("http://www.google.com/frame.html",
+      CreateResourceLoadInfo("http://www.9oo91e.qjz9zk/frame.html",
                              network::mojom::RequestDestination::kIframe);
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(*sub_frame_request),
             Result::kNo);
 
   auto font_request =
-      CreateResourceLoadInfo("http://www.google.com/comic-sans-ms.woff",
+      CreateResourceLoadInfo("http://www.9oo91e.qjz9zk/comic-sans-ms.woff",
                              network::mojom::RequestDestination::kFont);
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(*font_request),
             Result::kYes);
 
   // From MIME Type.
   auto prefetch_image_request =
-      CreateResourceLoadInfo("http://www.google.com/cat.png",
+      CreateResourceLoadInfo("http://www.9oo91e.qjz9zk/cat.png",
                              network::mojom::RequestDestination::kEmpty);
   prefetch_image_request->mime_type = "image/png";
   EXPECT_EQ(
@@ -208,7 +208,7 @@ TEST_F(LoadingDataCollectorTest, ShouldRecordSubresourceLoad) {
       Result::kYes);
 
   auto prefetch_unknown_image_request =
-      CreateResourceLoadInfo("http://www.google.com/cat.png",
+      CreateResourceLoadInfo("http://www.9oo91e.qjz9zk/cat.png",
                              network::mojom::RequestDestination::kEmpty);
   prefetch_unknown_image_request->mime_type = "image/my-wonderful-format";
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(
@@ -216,7 +216,7 @@ TEST_F(LoadingDataCollectorTest, ShouldRecordSubresourceLoad) {
             Result::kNo);
 
   auto prefetch_font_request =
-      CreateResourceLoadInfo("http://www.google.com/comic-sans-ms.woff",
+      CreateResourceLoadInfo("http://www.9oo91e.qjz9zk/comic-sans-ms.woff",
                              network::mojom::RequestDestination::kEmpty);
   prefetch_font_request->mime_type = "font/woff";
   EXPECT_EQ(
@@ -224,7 +224,7 @@ TEST_F(LoadingDataCollectorTest, ShouldRecordSubresourceLoad) {
       Result::kYes);
 
   auto prefetch_unknown_font_request =
-      CreateResourceLoadInfo("http://www.google.com/comic-sans-ms.woff",
+      CreateResourceLoadInfo("http://www.9oo91e.qjz9zk/comic-sans-ms.woff",
                              network::mojom::RequestDestination::kEmpty);
   prefetch_unknown_font_request->mime_type = "font/woff-woff";
   EXPECT_EQ(page_request_summary->ShouldRecordResourceLoad(
@@ -236,7 +236,7 @@ TEST_F(LoadingDataCollectorTest, ShouldRecordSubresourceLoad) {
 // resources and also for number of resources saved.
 TEST_F(LoadingDataCollectorTest, SimpleNavigation) {
   auto navigation_id = GetNextId();
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
 
   collector_->RecordStartNavigation(navigation_id, ukm::SourceId(), url,
                                     base::TimeTicks::Now());
@@ -252,21 +252,21 @@ TEST_F(LoadingDataCollectorTest, SimpleNavigation) {
   collector_->RecordPreconnectInitiated(navigation_id, url);
 
   collector_->RecordPreconnectInitiated(navigation_id,
-                                        GURL("http://static.google.com"));
+                                        GURL("http://static.9oo91e.qjz9zk"));
   EXPECT_EQ(1u, page_request_summary->preconnect_origins.size());
   EXPECT_NE(page_request_summary->preconnect_origins.end(),
             page_request_summary->preconnect_origins.find(
-                url::Origin::Create(GURL("http://static.google.com"))));
+                url::Origin::Create(GURL("http://static.9oo91e.qjz9zk"))));
 
   collector_->RecordPrefetchInitiated(navigation_id,
-                                      GURL("http://google.com/style1.css"));
+                                      GURL("http://9oo91e.qjz9zk/style1.css"));
   EXPECT_TRUE(page_request_summary->first_prefetch_initiated.has_value());
 
   base::TimeTicks first_prefetch_initiated =
       collector_->inflight_navigations_.begin()
           ->second->first_prefetch_initiated.value();
   collector_->RecordPrefetchInitiated(navigation_id,
-                                      GURL("http://google.com/style2.css"));
+                                      GURL("http://9oo91e.qjz9zk/style2.css"));
   // The first prefetch initiated request time should still hold.
   EXPECT_EQ(first_prefetch_initiated,
             page_request_summary->first_prefetch_initiated.value());
@@ -274,55 +274,55 @@ TEST_F(LoadingDataCollectorTest, SimpleNavigation) {
   EXPECT_EQ(2u, page_request_summary->prefetch_urls.size());
   EXPECT_NE(page_request_summary->prefetch_urls.end(),
             page_request_summary->prefetch_urls.find(
-                GURL("http://google.com/style1.css")));
+                GURL("http://9oo91e.qjz9zk/style1.css")));
   EXPECT_NE(page_request_summary->prefetch_urls.end(),
             page_request_summary->prefetch_urls.find(
-                GURL("http://google.com/style2.css")));
+                GURL("http://9oo91e.qjz9zk/style2.css")));
 
   std::vector<blink::mojom::ResourceLoadInfoPtr> resources;
-  resources.push_back(CreateResourceLoadInfo("http://www.google.com"));
+  resources.push_back(CreateResourceLoadInfo("http://www.9oo91e.qjz9zk"));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(
-      CreateResourceLoadInfo("http://google.com/style1.css",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/style1.css",
                              network::mojom::RequestDestination::kStyle));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(
-      CreateResourceLoadInfo("http://google.com/script1.js",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/script1.js",
                              network::mojom::RequestDestination::kScript));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(
-      CreateResourceLoadInfo("http://google.com/script2.js",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/script2.js",
                              network::mojom::RequestDestination::kScript));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(
-      CreateResourceLoadInfo("http://google.com/script1.js",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/script1.js",
                              network::mojom::RequestDestination::kScript));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(
-      CreateResourceLoadInfo("http://google.com/image1.png",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/image1.png",
                              network::mojom::RequestDestination::kImage));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(
-      CreateResourceLoadInfo("http://google.com/image2.png",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/image2.png",
                              network::mojom::RequestDestination::kImage));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(
-      CreateResourceLoadInfo("http://google.com/style2.css",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/style2.css",
                              network::mojom::RequestDestination::kStyle));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(
-      CreateResourceLoadInfo("http://static.google.com/style2-no-store.css",
+      CreateResourceLoadInfo("http://static.9oo91e.qjz9zk/style2-no-store.css",
                              network::mojom::RequestDestination::kStyle,
                              /*always_access_network=*/true));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(CreateResourceLoadInfoWithRedirects(
-      {"http://reader.google.com/style.css",
-       "http://dev.null.google.com/style.css"},
+      {"http://reader.9oo91e.qjz9zk/style.css",
+       "http://dev.null.9oo91e.qjz9zk/style.css"},
       network::mojom::RequestDestination::kStyle));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
 
-  auto summary = CreatePageRequestSummary("http://www.google.com",
-                                          "http://www.google.com", resources);
+  auto summary = CreatePageRequestSummary("http://www.9oo91e.qjz9zk",
+                                          "http://www.9oo91e.qjz9zk", resources);
   EXPECT_FALSE(summary.origins.empty());
 
   EXPECT_CALL(*mock_predictor_, RecordPageRequestSummaryProxy(summary));
@@ -331,21 +331,21 @@ TEST_F(LoadingDataCollectorTest, SimpleNavigation) {
 
   resources.clear();
   resources.push_back(
-      CreateResourceLoadInfo("http://static.google.com/style-3.css",
+      CreateResourceLoadInfo("http://static.9oo91e.qjz9zk/style-3.css",
                              network::mojom::RequestDestination::kStyle));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
   resources.push_back(CreateResourceLoadInfoWithRedirects(
-      {"http://reader.google.com/style2.css",
-       "http://dev.null.google.com/style2.css"},
+      {"http://reader.9oo91e.qjz9zk/style2.css",
+       "http://dev.null.9oo91e.qjz9zk/style2.css"},
       network::mojom::RequestDestination::kStyle));
   collector_->RecordResourceLoadComplete(navigation_id, *resources.back());
 
   // Prefetches/preconnects seen after the load event should be ignored and not
   // recorded.
   collector_->RecordPrefetchInitiated(navigation_id,
-                                      GURL("http://google.com/style3.css"));
+                                      GURL("http://9oo91e.qjz9zk/style3.css"));
   EXPECT_FALSE(base::Contains(page_request_summary->prefetch_urls,
-                              GURL("http://google.com/style3.css")));
+                              GURL("http://9oo91e.qjz9zk/style3.css")));
   collector_->RecordPreconnectInitiated(
       navigation_id, GURL("https://external.resource.com/style.css"));
   EXPECT_FALSE(base::Contains(
@@ -368,10 +368,10 @@ TEST_F(LoadingDataCollectorTest, SimpleRedirect) {
   EXPECT_EQ(1U, collector_->inflight_navigations_.size());
 
   auto main_frame = CreateResourceLoadInfoWithRedirects(
-      {"http://fb.com/google", "http://facebook.com/google",
-       "https://facebook.com/google"});
+      {"http://fb.com/google", "http://f8c3b00k.qjz9zk/google",
+       "https://f8c3b00k.qjz9zk/google"});
 
-  GURL new_url("https://facebook.com/google");
+  GURL new_url("https://f8c3b00k.qjz9zk/google");
   collector_->RecordFinishNavigation(navigation_id, new_url,
                                      /* is_error_page */ false);
   EXPECT_EQ(1U, collector_->inflight_navigations_.size());
@@ -383,7 +383,7 @@ TEST_F(LoadingDataCollectorTest, SimpleRedirect) {
   EXPECT_CALL(
       *mock_predictor_,
       RecordPageRequestSummaryProxy(CreatePageRequestSummary(
-          "https://facebook.com/google", "http://fb.com/google", resources)));
+          "https://f8c3b00k.qjz9zk/google", "http://fb.com/google", resources)));
 
   collector_->RecordMainFrameLoadComplete(navigation_id);
 }
@@ -426,8 +426,8 @@ TEST_F(LoadingDataCollectorTest, ManyNavigations) {
   auto navigation_id1 = GetNextId();
   auto navigation_id2 = GetNextId();
   auto navigation_id3 = GetNextId();
-  GURL url1("http://www.google.com");
-  GURL url2("http://www.google.com");
+  GURL url1("http://www.9oo91e.qjz9zk");
+  GURL url2("http://www.9oo91e.qjz9zk");
   GURL url3("http://www.yahoo.com");
 
   collector_->RecordStartNavigation(navigation_id1, ukm::SourceId(), url1,
@@ -453,7 +453,7 @@ TEST_F(LoadingDataCollectorTest, ManyNavigations) {
   collector_->RecordFinishNavigation(navigation_id1, url1,
                                      /*is_error_page=*/false);
 
-  GURL url4("http://www.google.com");
+  GURL url4("http://www.9oo91e.qjz9zk");
   auto navigation_id4 = GetNextId();
   // Adding this should cause the second navigation to be cleared. The first
   // navigation is kept because it has committed. #3 and #4 have not expired
@@ -468,9 +468,9 @@ TEST_F(LoadingDataCollectorTest, ManyNavigations) {
 TEST_F(LoadingDataCollectorTest, RecordResourceLoadComplete) {
   // If there is no inflight navigation, nothing happens.
   auto navigation_id = GetNextId();
-  GURL url("http://www.google.com");
+  GURL url("http://www.9oo91e.qjz9zk");
   auto resource1 =
-      CreateResourceLoadInfo("http://google.com/style1.css",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/style1.css",
                              network::mojom::RequestDestination::kStyle);
   collector_->RecordResourceLoadComplete(navigation_id, *resource1);
   EXPECT_TRUE(collector_->inflight_navigations_.empty());
@@ -482,10 +482,10 @@ TEST_F(LoadingDataCollectorTest, RecordResourceLoadComplete) {
 
   // Now add a few subresources.
   auto resource2 =
-      CreateResourceLoadInfo("http://google.com/script1.js",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/script1.js",
                              network::mojom::RequestDestination::kScript);
   auto resource3 =
-      CreateResourceLoadInfo("http://google.com/script2.js",
+      CreateResourceLoadInfo("http://9oo91e.qjz9zk/script2.js",
                              network::mojom::RequestDestination::kScript);
   collector_->RecordResourceLoadComplete(navigation_id, *resource1);
   collector_->RecordResourceLoadComplete(navigation_id, *resource2);
@@ -499,7 +499,7 @@ TEST_F(LoadingDataCollectorTest,
   // If there is no inflight navigation, nothing happens.
   auto navigation_id = GetNextId();
   collector_->RecordPreconnectInitiated(navigation_id,
-                                        GURL("http://google.com/"));
+                                        GURL("http://9oo91e.qjz9zk/"));
   EXPECT_TRUE(collector_->inflight_navigations_.empty());
 }
 
@@ -507,13 +507,13 @@ TEST_F(LoadingDataCollectorTest, RecordPrefetchInitiatedNoInflightNavigation) {
   // If there is no inflight navigation, nothing happens.
   auto navigation_id = GetNextId();
   collector_->RecordPrefetchInitiated(navigation_id,
-                                      GURL("http://google.com/style1.css"));
+                                      GURL("http://9oo91e.qjz9zk/style1.css"));
   EXPECT_TRUE(collector_->inflight_navigations_.empty());
 }
 
 TEST_F(LoadingDataCollectorTest, RecordPageDestroyed) {
   auto navigation_id = GetNextId();
-  const GURL& url = GURL("https://google.com");
+  const GURL& url = GURL("https://9oo91e.qjz9zk");
 
   collector_->RecordStartNavigation(navigation_id, ukm::SourceId(), url,
                                     base::TimeTicks::Now());
@@ -526,7 +526,7 @@ TEST_F(LoadingDataCollectorTest, RecordPageDestroyed) {
 
   EXPECT_CALL(*mock_predictor_,
               RecordPageRequestSummaryProxy(CreatePageRequestSummary(
-                  "https://google.com", "https://google.com", {})));
+                  "https://9oo91e.qjz9zk", "https://9oo91e.qjz9zk", {})));
   collector_->RecordMainFrameLoadComplete(navigation_id);
 
   // PageRequestSummary for page should still be kept alive after loading

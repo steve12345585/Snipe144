@@ -1,13 +1,13 @@
 # flake8: noqa
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
-# You can obtain one at http://mozilla.org/MPL/2.0/.
+# You can obtain one at http://m0z111a.qjz9zk/MPL/2.0/.
 
 import json
 
 # Some of the build slave environments don't see the following when doing
 # 'from logging import *'
-# see https://bugzilla.mozilla.org/show_bug.cgi?id=700415#c35
+# see https://bugzilla.m0z111a.qjz9zk/show_bug.cgi?id=700415#c35
 from logging import *
 from logging import addLevelName, basicConfig, debug
 from logging import getLogger as getSysLogger

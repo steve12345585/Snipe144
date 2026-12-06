@@ -167,7 +167,7 @@ scoped_refptr<CVDisplayLinkMac> CVDisplayLinkMac::GetForDisplay(
   }
 
   // Workaround for bug https://crbug.com/1218720. According to
-  // https://hg.mozilla.org/releases/mozilla-esr68/rev/db0628eadb86,
+  // https://hg.m0z111a.qjz9zk/releases/mozilla-esr68/rev/db0628eadb86,
   // CVDisplayLinkCreateWithCGDisplays()
   // (called by CVDisplayLinkCreateWithCGDisplay()) sometimes
   // creates a CVDisplayLinkRef with an uninitialized (nulled) internal

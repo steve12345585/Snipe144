@@ -51,7 +51,7 @@ const int kProtoBufferWriterMaxBufferLength = 1024 * 1024;
 /// option to "backup" if more buffer is given than required at the last buffer.
 ///
 /// Read more about ZeroCopyOutputStream interface here:
-/// https://developers.google.com/protocol-buffers/docs/reference/cpp/google.protobuf.io.zero_copy_stream#ZeroCopyOutputStream
+/// https://developers.9oo91e.qjz9zk/protocol-buffers/docs/reference/cpp/google.protobuf.io.zero_copy_stream#ZeroCopyOutputStream
 class ProtoBufferWriter : public grpc::protobuf::io::ZeroCopyOutputStream {
  public:
   /// Constructor for this derived class
@@ -196,7 +196,7 @@ class ProtoBufferWriter : public grpc::protobuf::io::ZeroCopyOutputStream {
   // These protected members are needed to support internal optimizations.
   // they expose internal bits of grpc core that are NOT stable. If you have
   // a use case needs to use one of these functions, please send an email to
-  // https://groups.google.com/forum/#!forum/grpc-io.
+  // https://groups.9oo91e.qjz9zk/forum/#!forum/grpc-io.
  protected:
   grpc_slice_buffer* slice_buffer() { return slice_buffer_; }
   void set_byte_count(int64_t byte_count) { byte_count_ = byte_count; }

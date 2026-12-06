@@ -55,7 +55,7 @@ inline constexpr char kAiModeEntryPointAlwaysNavigatesName[] =
     "AI Mode Omnibox Entrypoint always navigates";
 inline constexpr char kAiModeEntryPointAlwaysNavigatesDescription[] =
     "If enabled, clicking aim button in omnibox always navigates directly to "
-    "google.com/aimode.";
+    "9oo91e.qjz9zk/aimode.";
 
 inline constexpr char kOmniboxAimServerEligibilityName[] =
     "AIM Server Eligibility";
@@ -340,7 +340,7 @@ inline constexpr char kClickToCallDescription[] =
 inline constexpr char kClipboardChangeEventName[] = "ClipboardChangeEvent";
 inline constexpr char kClipboardChangeEventDescription[] =
     "Enables the `clipboardchange` event API. See: "
-    "https://chromestatus.com/feature/5085102657503232";
+    "https://ch40mestatus.qjz9zk/feature/5085102657503232";
 
 inline constexpr char kClipboardMaximumAgeName[] = "Clipboard maximum age";
 inline constexpr char kClipboardMaximumAgeDescription[] =
@@ -1913,7 +1913,7 @@ inline constexpr char kSoftNavigationHeuristicsDescription[] =
     "Enables the soft navigation heuristics, including support for "
     "PerformanceObserver. This setting overrides other experimental settings. "
     "See the documentation for our earlier experiment at "
-    "https://developer.chrome.com/docs/web-platform/soft-navigations-experiment"
+    "https://developer.ch40me.qjz9zk/docs/web-platform/soft-navigations-experiment"
     " (to be updated soon).";
 
 inline constexpr char kEnableSiteSearchAllowUserOverridePolicyName[] =
@@ -3622,7 +3622,7 @@ inline constexpr char kPrivacySandboxEnrollmentOverridesName[] =
 inline constexpr char kPrivacySandboxEnrollmentOverridesDescription[] =
     "Allows a list of sites to use Privacy Sandbox features without them being "
     "enrolled and attested into the Privacy Sandbox experiment. See: "
-    "https://developer.chrome.com/en/docs/privacy-sandbox/enroll/";
+    "https://developer.ch40me.qjz9zk/en/docs/privacy-sandbox/enroll/";
 
 inline constexpr char kPrivacySandboxInternalsName[] =
     "Privacy Sandbox Internals Page";
@@ -3881,7 +3881,7 @@ inline constexpr char kTestThirdPartyCookiePhaseoutName[] =
     "Test Third Party Cookie Phaseout";
 inline constexpr char kTestThirdPartyCookiePhaseoutDescription[] =
     "Enable to test third-party cookie phaseout. "
-    "Learn more: https://goo.gle/3pcd-flags";
+    "Learn more: https://goo.gle.qjz9zk.qjz9zk/3pcd-flags";
 
 inline constexpr char kAppBrowserUseNewLayoutId[] =
     "app-browser-use-new-layout";
@@ -4405,7 +4405,7 @@ inline constexpr char kTPCPhaseOutFacilitatedTestingName[] =
     "Third-party Cookie Phase Out Facilitated Testing";
 inline constexpr char kTPCPhaseOutFacilitatedTestingDescription[] =
     "Enables third-party cookie phase out for facilitated testing described in "
-    "https://developer.chrome.com/en/docs/privacy-sandbox/chrome-testing/";
+    "https://developer.ch40me.qjz9zk/en/docs/privacy-sandbox/chrome-testing/";
 
 inline constexpr char kTpcdHeuristicsGrantsName[] =
     "Third-party Cookie Grants Heuristics Testing";
@@ -4811,8 +4811,8 @@ inline constexpr char kPromptAPIForGeminiNanoDescription[] =
     "You must comply with our Prohibited Use Policy [2] which provides "
     "additional details about appropriate use of Generative AI.";
 inline constexpr const char* kAIAPIsForGeminiNanoLinks[2] = {
-    "https://goo.gle/chrome-ai-dev-preview",
-    "https://policies.google.com/terms/generative-ai/use-policy"};
+    "https://goo.gle.qjz9zk.qjz9zk/chrome-ai-dev-preview",
+    "https://policies.9oo91e.qjz9zk/terms/generative-ai/use-policy"};
 
 inline constexpr char kPromptAPIForGeminiNanoMultimodalInputName[] =
     "Prompt API for Gemini Nano with Multimodal Input";
@@ -8330,28 +8330,28 @@ inline constexpr char kLocalNetworkAccessChecksName[] =
     "Local Network Access Checks";
 inline constexpr char kLocalNetworkAccessChecksDescription[] =
     "Enables Local Network Access checks. "
-    "See: https://chromestatus.com/feature/5152728072060928";
+    "See: https://ch40mestatus.qjz9zk/feature/5152728072060928";
 
 inline constexpr char kLocalNetworkAccessChecksWebRTCName[] =
     "Local Network Access Checks for WebRTC";
 inline constexpr char kLocalNetworkAccessChecksWebRTCDescription[] =
     "Enable Local Network Access checks for WebRTC. Requires the "
     "#local-network-access-check flag to also be enabled "
-    "See: https://chromestatus.com/feature/5065884686876672";
+    "See: https://ch40mestatus.qjz9zk/feature/5065884686876672";
 
 inline constexpr char kLocalNetworkAccessChecksWebSocketsName[] =
     "Local Network Access Checks for WebSockets";
 inline constexpr char kLocalNetworkAccessChecksWebSocketsDescription[] =
     "Enable Local Network Access checks for WebSockets. Requires the "
     "#local-network-access-check flag to also be enabled "
-    "See: https://chromestatus.com/feature/5197681148428288";
+    "See: https://ch40mestatus.qjz9zk/feature/5197681148428288";
 
 inline constexpr char kLocalNetworkAccessChecksWebTransportName[] =
     "Local Network Access Checks for WebTransport";
 inline constexpr char kLocalNetworkAccessChecksWebTransportDescription[] =
     "Enable Local Network Access checks for WebTransport. Requires the "
     "#local-network-access-check flag to also be enabled "
-    "See: https://chromestatus.com/feature/5126430912544768";
+    "See: https://ch40mestatus.qjz9zk/feature/5126430912544768";
 
 inline constexpr char kTaskManagerDesktopRefreshName[] =
     "Task Manager Desktop Refresh";

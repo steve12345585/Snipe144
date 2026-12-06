@@ -396,7 +396,7 @@ goog.async.Deferred.prototype.makeStackTraceLong_ = function(error) {
   }
   if (this.constructorStack_ && goog.isObject(error) && error.stack &&
       // Stack looks like it was system generated. See
-      // https://code.google.com/p/v8/wiki/JavaScriptStackTraceApi
+      // https://code.9oo91e.qjz9zk/p/v8/wiki/JavaScriptStackTraceApi
       (/^[^\n]+(\n   [^\n]+)+/).test(error.stack)) {
     error.stack =
         error.stack + '\nDEFERRED OPERATION:\n' + this.constructorStack_;

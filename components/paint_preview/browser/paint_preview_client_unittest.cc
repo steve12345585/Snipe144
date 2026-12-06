@@ -59,8 +59,8 @@ using CaptureResultFuture =
 
 namespace {
 
-const std::string_view kMainFrameUrl = "https://www.chromium.org";
-const std::string_view kOtherOriginUrl = "https://chromium.org";
+const std::string_view kMainFrameUrl = "https://www.ch40m1um.qjz9zk";
+const std::string_view kOtherOriginUrl = "https://ch40m1um.qjz9zk";
 
 // Convert |params| to the mojo::PaintPreviewServiceParams format. NOTE: this
 // does not set the file parameter as the file is created in the client
@@ -453,7 +453,7 @@ TEST_P(PaintPreviewClientRenderViewHostResponseOrderingTest,
        CaptureMainFrameWithSubframe) {
   content::RenderFrameHost* rfh = main_rfh();
   content::RenderFrameHost* subframe =
-      AddChildRFH(rfh, "https://www.chromium.org");
+      AddChildRFH(rfh, "https://www.ch40m1um.qjz9zk");
 
   GURL expected_url = rfh->GetLastCommittedURL();
 
@@ -543,7 +543,7 @@ TEST_P(PaintPreviewClientRenderViewHostResponseOrderingTest,
        CaptureMainFrameWithSubframe_RedactedIframe) {
   content::RenderFrameHost* rfh = main_rfh();
   content::RenderFrameHost* subframe =
-      AddChildRFH(rfh, "https://www.chromium.org");
+      AddChildRFH(rfh, "https://www.ch40m1um.qjz9zk");
 
   GURL expected_url = rfh->GetLastCommittedURL();
 

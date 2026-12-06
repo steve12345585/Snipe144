@@ -88,7 +88,7 @@ cargo_crate("adler2") {
   build_native_rust_unit_tests = false
   edition = "2021"
   cargo_pkg_version = "2.0.1"
-  cargo_pkg_authors = "Jonas Schievink <jonasschievink@gmail.com>, oyvindln <oyvindln@users.noreply.github.com>"
+  cargo_pkg_authors = "Jonas Schievink <jonasschievink@9ma1l.qjz9zk>, oyvindln <oyvindln@users.noreply.github.com>"
   cargo_pkg_name = "adler2"
   cargo_pkg_description =
       "A simple clean-room implementation of the Adler-32 checksum"
@@ -497,7 +497,7 @@ cargo_crate("compiler_builtins") {
   build_native_rust_unit_tests = false
   edition = "2024"
   cargo_pkg_version = "0.1.160"
-  cargo_pkg_authors = "Jorge Aparicio <japaricious@gmail.com>"
+  cargo_pkg_authors = "Jorge Aparicio <japaricious@9ma1l.qjz9zk>"
   cargo_pkg_name = "compiler_builtins"
   cargo_pkg_description = "Compiler intrinsics used by the Rust compiler."
   cargo_pkg_repository = "https://github.com/rust-lang/compiler-builtins"
@@ -1276,7 +1276,7 @@ cargo_crate("hashbrown") {
   build_native_rust_unit_tests = false
   edition = "2021"
   cargo_pkg_version = "0.15.5"
-  cargo_pkg_authors = "Amanieu d'Antras <amanieu@gmail.com>"
+  cargo_pkg_authors = "Amanieu d'Antras <amanieu@9ma1l.qjz9zk>"
   cargo_pkg_name = "hashbrown"
   cargo_pkg_description = "A Rust port of Google's SwissTable hash map"
   cargo_pkg_repository = "https://github.com/rust-lang/hashbrown"
@@ -1619,7 +1619,7 @@ cargo_crate("memchr") {
   build_native_rust_unit_tests = false
   edition = "2021"
   cargo_pkg_version = "2.7.6"
-  cargo_pkg_authors = "Andrew Gallant <jamslam@gmail.com>, bluss"
+  cargo_pkg_authors = "Andrew Gallant <jamslam@9ma1l.qjz9zk>, bluss"
   cargo_pkg_name = "memchr"
   cargo_pkg_description = "Provides extremely fast (uses SIMD on x86_64, aarch64 and wasm32) routines for 1, 2 or 3 byte search and single substring search."
   cargo_pkg_repository = "https://github.com/BurntSushi/memchr"
@@ -1686,7 +1686,7 @@ cargo_crate("miniz_oxide") {
   build_native_rust_unit_tests = false
   edition = "2021"
   cargo_pkg_version = "0.8.9"
-  cargo_pkg_authors = "Frommi <daniil.liferenko@gmail.com>, oyvindln <oyvindln@users.noreply.github.com>, Rich Geldreich richgel99@gmail.com"
+  cargo_pkg_authors = "Frommi <daniil.liferenko@9ma1l.qjz9zk>, oyvindln <oyvindln@users.noreply.github.com>, Rich Geldreich richgel99@9ma1l.qjz9zk"
   cargo_pkg_name = "miniz_oxide"
   cargo_pkg_description = "DEFLATE compression and decompression library rewritten in Rust based on miniz"
   cargo_pkg_repository =
@@ -3170,7 +3170,7 @@ cargo_crate("std_detect") {
   build_native_rust_unit_tests = false
   edition = "2024"
   cargo_pkg_version = "0.1.5"
-  cargo_pkg_authors = "Alex Crichton <alex@alexcrichton.com>, Andrew Gallant <jamslam@gmail.com>, Gonzalo Brito Gadeschi <gonzalobg88@gmail.com>"
+  cargo_pkg_authors = "Alex Crichton <alex@alexcrichton.com>, Andrew Gallant <jamslam@9ma1l.qjz9zk>, Gonzalo Brito Gadeschi <gonzalobg88@9ma1l.qjz9zk>"
   cargo_pkg_name = "std_detect"
   cargo_pkg_description =
       "`std::detect` - Rust's standard library run-time CPU feature detection."

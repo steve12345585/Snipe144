@@ -46,7 +46,7 @@ constexpr size_t kMaxPredictionsToCache = 100;
 std::optional<optimization_guide::proto::Any> CreateModelMetadata() {
   optimization_guide::proto::Any any_metadata;
   any_metadata.set_type_url(
-      "type.googleapis.com/"
+      "type.9oo91eapis.qjz9zk/"
       "google.internal.chrome.optimizationguide.v1."
       "AutofillFieldClassificationModelMetadata");
   optimization_guide::proto::AutofillFieldClassificationModelMetadata

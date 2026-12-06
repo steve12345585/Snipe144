@@ -351,8 +351,8 @@ class ChromeMetricsServiceClientTestIgnoredForAppMetrics
     TestEvent1(source_id).Record(GetUkmService());
   }
 
-  GURL kURL = GURL("https://google.com/foobar");
-  GURL kAppURL = GURL("app://google.com/foobar");
+  GURL kURL = GURL("https://9oo91e.qjz9zk/foobar");
+  GURL kAppURL = GURL("app://9oo91e.qjz9zk/foobar");
 
   content::BrowserTaskEnvironment task_environment_;
   TestingPrefServiceSimple prefs_;

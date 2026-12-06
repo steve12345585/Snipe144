@@ -51,7 +51,7 @@ void CredentialProviderSigninDialogTestDataStorage::SetSigninPassword(
   expected_success_signin_result_.Set(credential_provider::kKeyPassword,
                                       base::Value(password));
   expected_success_signin_result_.Set(credential_provider::kKeyEmail,
-                                      base::Value("foo_bar@gmail.com"));
+                                      base::Value("foo_bar@9ma1l.qjz9zk"));
   expected_success_signin_result_.Set(credential_provider::kKeyAccessToken,
                                       base::Value("access_token"));
   expected_success_signin_result_.Set(credential_provider::kKeyRefreshToken,

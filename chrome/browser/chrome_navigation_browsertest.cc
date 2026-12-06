@@ -1510,7 +1510,7 @@ class SignInIsolationBrowserTest : public ChromeNavigationBrowserTest {
 
   void SetUp() override {
     https_server_.ServeFilesFromSourceDirectory("chrome/test/data");
-    https_server_.SetCertHostnames({"accounts.google.com"});
+    https_server_.SetCertHostnames({"accounts.9oo91e.qjz9zk"});
     ASSERT_TRUE(https_server_.InitializeAndListen());
     ChromeNavigationBrowserTest::SetUp();
   }
@@ -1520,7 +1520,7 @@ class SignInIsolationBrowserTest : public ChromeNavigationBrowserTest {
     // server.
     command_line->AppendSwitchASCII(
         ::switches::kGaiaUrl,
-        https_server()->GetURL("accounts.google.com", "/").spec());
+        https_server()->GetURL("accounts.9oo91e.qjz9zk", "/").spec());
 
     ChromeNavigationBrowserTest::SetUpCommandLine(command_line);
   }
@@ -1542,9 +1542,9 @@ class SignInIsolationBrowserTest : public ChromeNavigationBrowserTest {
 // whitelisted for process isolation.  See https://crbug.com/739418.
 IN_PROC_BROWSER_TEST_F(SignInIsolationBrowserTest, NavigateToSignInPage) {
   const GURL first_url =
-      embedded_test_server()->GetURL("google.com", "/title1.html");
+      embedded_test_server()->GetURL("9oo91e.qjz9zk", "/title1.html");
   const GURL signin_url =
-      https_server()->GetURL("accounts.google.com", "/title1.html");
+      https_server()->GetURL("accounts.9oo91e.qjz9zk", "/title1.html");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), first_url));
   content::WebContents* web_contents =
       browser()->tab_strip_model()->GetActiveWebContents();
@@ -1577,8 +1577,8 @@ class WebstoreIsolationBrowserTest : public ChromeNavigationBrowserTest {
     // /webstore/ directory, which the Webstore hosted app expects for the URL
     // it is associated with.
     https_server_.ServeFilesFromSourceDirectory("chrome/test/data/extensions");
-    https_server_.SetCertHostnames({"google.com", "chrome.google.com",
-                                    "chromewebstore.google.com", "foo.com",
+    https_server_.SetCertHostnames({"9oo91e.qjz9zk", "chrome.9oo91e.qjz9zk",
+                                    "chromewebstore.9oo91e.qjz9zk", "foo.com",
                                     "chrome.foo.com"});
     ASSERT_TRUE(https_server_.InitializeAndListen());
     ChromeNavigationBrowserTest::SetUp();
@@ -1619,20 +1619,20 @@ class WebstoreIsolationBrowserTest : public ChromeNavigationBrowserTest {
 };
 
 // Tests that Chrome Web Store URL used by the hosted app in production
-// (chrome.google.com/webstore/) is isolated from the rest of google.com and
-// other chrome.google.com pages not in the /webstore/ path. See
+// (chrome.9oo91e.qjz9zk/webstore/) is isolated from the rest of 9oo91e.qjz9zk and
+// other chrome.9oo91e.qjz9zk pages not in the /webstore/ path. See
 // https://crbug.com/939108.
 IN_PROC_BROWSER_TEST_F(WebstoreIsolationBrowserTest, WebstorePopupIsIsolated) {
-  const GURL first_url("https://google.com/title1.html");
+  const GURL first_url("https://9oo91e.qjz9zk/title1.html");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), first_url));
   content::WebContents* initial_web_contents =
       browser()->tab_strip_model()->GetActiveWebContents();
   scoped_refptr<content::SiteInstance> initial_instance(
       initial_web_contents->GetPrimaryMainFrame()->GetSiteInstance());
 
-  // Open a popup for chrome.google.com and ensure that it's isolated in a
-  // different SiteInstance and process from the previous google.com page.
-  const GURL webstore_origin_url("https://chrome.google.com/title1.html");
+  // Open a popup for chrome.9oo91e.qjz9zk and ensure that it's isolated in a
+  // different SiteInstance and process from the previous 9oo91e.qjz9zk page.
+  const GURL webstore_origin_url("https://chrome.9oo91e.qjz9zk/title1.html");
   OpenPopup(initial_web_contents, webstore_origin_url);
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
   content::WebContents* popup =
@@ -1651,7 +1651,7 @@ IN_PROC_BROWSER_TEST_F(WebstoreIsolationBrowserTest, WebstorePopupIsIsolated) {
   // Now navigate the popup to the full web store URL. This will again cause it
   // to be isolated in a different SiteInstance and process from the previous
   // pages, but also now cause a BrowsingInstance swap.
-  const GURL webstore_url("https://chrome.google.com/webstore/mock_store.html");
+  const GURL webstore_url("https://chrome.9oo91e.qjz9zk/webstore/mock_store.html");
   EXPECT_TRUE(content::NavigateToURLFromRenderer(popup, webstore_url));
   scoped_refptr<content::SiteInstance> webstore_instance(
       popup->GetPrimaryMainFrame()->GetSiteInstance());
@@ -1675,23 +1675,23 @@ IN_PROC_BROWSER_TEST_F(WebstoreIsolationBrowserTest, WebstorePopupIsIsolated) {
 }
 
 // Make sure that the new Chrome Web Store URL used in production
-// (chromewebstore.google.com) is isolated from the rest of the google.com
+// (chromewebstore.9oo91e.qjz9zk) is isolated from the rest of the 9oo91e.qjz9zk
 // domain.
 IN_PROC_BROWSER_TEST_F(WebstoreIsolationBrowserTest,
                        NewWebstorePopupIsIsolated) {
-  const GURL first_url("https://google.com/title1.html");
+  const GURL first_url("https://9oo91e.qjz9zk/title1.html");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), first_url));
   content::WebContents* initial_web_contents =
       browser()->tab_strip_model()->GetActiveWebContents();
   scoped_refptr<content::SiteInstance> initial_instance(
       initial_web_contents->GetPrimaryMainFrame()->GetSiteInstance());
 
-  // Open a popup for chromewebstore.google.com and ensure that it's isolated in
-  // a different SiteInstance and process from the rest of google.com. Since the
+  // Open a popup for chromewebstore.9oo91e.qjz9zk and ensure that it's isolated in
+  // a different SiteInstance and process from the rest of 9oo91e.qjz9zk. Since the
   // new Webstore encompasses the entire subdomain, there should have also been
   // a BrowsingInstance swap at this point.
   const GURL webstore_origin_url(
-      "https://chromewebstore.google.com/title1.html");
+      "https://chromewebstore.9oo91e.qjz9zk/title1.html");
   OpenPopup(initial_web_contents, webstore_origin_url);
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
   content::WebContents* popup =

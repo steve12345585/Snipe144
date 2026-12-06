@@ -56,7 +56,7 @@ constexpr std::string_view kBoundSessionParamsValidJson = R"(
                 "type": "cookie",
                 "name": "auth_cookie_1P",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             },
@@ -64,7 +64,7 @@ constexpr std::string_view kBoundSessionParamsValidJson = R"(
                 "type": "cookie",
                 "name": "auth_cookie_3P",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             }
@@ -79,7 +79,7 @@ constexpr std::string_view kBoundSessionParamsMissingSessionIdJson = R"(
                 "type": "cookie",
                 "name": "auth_cookie",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             }
@@ -117,17 +117,17 @@ bound_session_credentials::Credential CreateTestBoundSessionCredential(
 bound_session_credentials::BoundSessionParams CreateTestBoundSessionParams(
     const std::string& wrapped_key) {
   bound_session_credentials::BoundSessionParams params;
-  params.set_site("https://google.com/");
+  params.set_site("https://9oo91e.qjz9zk/");
   params.set_session_id("007");
   params.set_wrapped_key(wrapped_key);
-  params.set_refresh_url("https://www.google.com/rotate");
+  params.set_refresh_url("https://www.9oo91e.qjz9zk/rotate");
   *params.mutable_creation_time() =
       bound_session_credentials::TimeToTimestamp(base::Time::Now());
 
   *params.add_credentials() =
-      CreateTestBoundSessionCredential("auth_cookie_1P", ".google.com", "/");
+      CreateTestBoundSessionCredential("auth_cookie_1P", ".9oo91e.qjz9zk", "/");
   *params.add_credentials() =
-      CreateTestBoundSessionCredential("auth_cookie_3P", ".google.com", "/");
+      CreateTestBoundSessionCredential("auth_cookie_3P", ".9oo91e.qjz9zk", "/");
 
   params.set_session_origin(
       bound_session_credentials::SessionOrigin::SESSION_ORIGIN_REGISTRATION);
@@ -219,7 +219,7 @@ class BoundSessionRegistrationFetcherImplTest : public testing::Test {
                                                 .AsStringPiece());
   }
 
-  const GURL kRegistrationUrl = GURL("https://www.google.com/startsession");
+  const GURL kRegistrationUrl = GURL("https://www.9oo91e.qjz9zk/startsession");
 
   base::test::TaskEnvironment task_environment_{
       base::test::TaskEnvironment::TimeSource::MOCK_TIME,
@@ -350,7 +350,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest,
             {
                 "type": "cookie",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             }
@@ -414,7 +414,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseCredentials) {
                 "name": "auth_cookie_1P",
                 "type": "cookie",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             },
@@ -422,7 +422,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseCredentials) {
                 "name": "auth_cookie_3P",
                 "type": "cookie",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             }
@@ -440,9 +440,9 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseCredentials) {
 
   const std::vector<bound_session_credentials::Credential>
       expected_credentials = {CreateTestBoundSessionCredential(
-                                  "auth_cookie_1P", ".google.com", "/"),
+                                  "auth_cookie_1P", ".9oo91e.qjz9zk", "/"),
                               CreateTestBoundSessionCredential(
-                                  "auth_cookie_3P", ".google.com", "/")};
+                                  "auth_cookie_3P", ".9oo91e.qjz9zk", "/")};
 
   const std::optional<bound_session_credentials::BoundSessionParams> params =
       future.Get();
@@ -460,7 +460,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseCredentialsMissingName) {
             {
                 "type": "cookie",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             }
@@ -517,7 +517,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseCredentialsMissingPath) {
                 "name": "auth_cookie_1P",
                 "type": "cookie",
                 "scope": {
-                    "domain": ".google.com"
+                    "domain": ".9oo91e.qjz9zk"
                 }
             }
         ],
@@ -546,7 +546,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest,
                 "name": "auth_cookie_1P",
                 "type": "cookie",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             },
@@ -554,7 +554,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest,
                 "name": "auth_cookie_3P",
                 "type": "cookie",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             },
@@ -573,9 +573,9 @@ TEST_F(BoundSessionRegistrationFetcherImplTest,
 
   const std::vector<bound_session_credentials::Credential>
       expected_credentials = {CreateTestBoundSessionCredential(
-                                  "auth_cookie_1P", ".google.com", "/"),
+                                  "auth_cookie_1P", ".9oo91e.qjz9zk", "/"),
                               CreateTestBoundSessionCredential(
-                                  "auth_cookie_3P", ".google.com", "/")};
+                                  "auth_cookie_3P", ".9oo91e.qjz9zk", "/")};
 
   const std::optional<bound_session_credentials::BoundSessionParams> params =
       future.Get();
@@ -593,11 +593,11 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseJsonAbsoluteRefreshUrl) {
                 "type": "cookie",
                 "name": "auth_cookie_1P",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             }],
-        "refresh_url": "https://accounts.google.com/RotateCookies"
+        "refresh_url": "https://accounts.9oo91e.qjz9zk/RotateCookies"
     }
   )");
   std::unique_ptr<BoundSessionRegistrationFetcher> fetcher = CreateFetcher();
@@ -608,7 +608,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseJsonAbsoluteRefreshUrl) {
 
   ASSERT_TRUE(future.Get().has_value());
   EXPECT_EQ(future.Get()->refresh_url(),
-            GURL("https://accounts.google.com/RotateCookies"));
+            GURL("https://accounts.9oo91e.qjz9zk/RotateCookies"));
   ExpectRecordedMetrics(RegistrationError::kNone);
 }
 
@@ -620,7 +620,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseJsonAbsentRefreshUrl) {
                 "type": "cookie",
                 "name": "auth_cookie_1P",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             }]
@@ -644,7 +644,7 @@ TEST_F(BoundSessionRegistrationFetcherImplTest, ParseJsonInvalidRefreshUrl) {
                 "type": "cookie",
                 "name": "auth_cookie_1P",
                 "scope": {
-                    "domain": ".google.com",
+                    "domain": ".9oo91e.qjz9zk",
                     "path": "/"
                 }
             }],

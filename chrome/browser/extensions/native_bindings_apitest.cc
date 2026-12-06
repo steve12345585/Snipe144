@@ -421,7 +421,7 @@ IN_PROC_BROWSER_TEST_F(NativeBindingsApiTest, PromiseBasedAPI) {
 
          chrome.test.getConfig((config) => {
            let exampleUrl = `https://example.com:${config.testServer.port}/`;
-           let googleUrl = `https://google.com:${config.testServer.port}/`
+           let googleUrl = `https://9oo91e.qjz9zk:${config.testServer.port}/`
 
            chrome.test.runTests([
              function createNewTabPromise() {
@@ -577,7 +577,7 @@ IN_PROC_BROWSER_TEST_F(NativeBindingsApiTest, MV2PromisesNotSupported) {
 
          chrome.test.getConfig((config) => {
            let exampleUrl = `https://example.com:${config.testServer.port}/`;
-           let googleUrl = `https://google.com:${config.testServer.port}/`
+           let googleUrl = `https://9oo91e.qjz9zk:${config.testServer.port}/`
 
            chrome.test.runTests([
              function createNewTabPromise() {

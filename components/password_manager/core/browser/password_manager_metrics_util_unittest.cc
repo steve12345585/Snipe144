@@ -23,7 +23,7 @@ using NewPasswordUkmEntry = ukm::builders::PasswordManager_NewlySavedPassword;
 using SavedPasswordUkmEntry = ukm::builders::PasswordManager_SavedPassword;
 
 const autofill::Suggestion PasswordEntry(
-    const std::u16string& username = u"samsunanligg@gmail.com") {
+    const std::u16string& username = u"samsunanligg@9ma1l.qjz9zk") {
   return autofill::Suggestion(username,
                               autofill::SuggestionType::kPasswordEntry);
 }

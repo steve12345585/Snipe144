@@ -41,7 +41,7 @@ TEST(AccountRepositoryTest, GetFamilyByFeature) {
         "members": [
           {
             "role": "PARENT",
-            "username": "jan.nowak@gmail.com",
+            "username": "jan.nowak@9ma1l.qjz9zk",
             "password": "password"
           }
         ]
@@ -51,7 +51,7 @@ TEST(AccountRepositoryTest, GetFamilyByFeature) {
         "members": [
           {
             "role": "HEAD_OF_HOUSEHOLD",
-            "username": "jan.kowalski@gmail.com",
+            "username": "jan.kowalski@9ma1l.qjz9zk",
             "password": "password"
           }
         ]
@@ -69,7 +69,7 @@ TEST(AccountRepositoryTest, GetFamilyByFeature) {
   EXPECT_THAT(family->members, ::testing::SizeIs(1));
   EXPECT_EQ(family->members[0]->role,
             kidsmanagement::FamilyRole::HEAD_OF_HOUSEHOLD);
-  EXPECT_EQ(family->members[0]->username, "jan.kowalski@gmail.com");
+  EXPECT_EQ(family->members[0]->username, "jan.kowalski@9ma1l.qjz9zk");
   EXPECT_EQ(family->members[0]->password, "password");
 }
 
@@ -82,12 +82,12 @@ TEST(AccountRepositoryTest, GetFamilyMember) {
         "members": [
           {
             "role": "PARENT",
-            "username": "jan.nowak@gmail.com",
+            "username": "jan.nowak@9ma1l.qjz9zk",
             "password": "password"
           },
           {
             "role": "CHILD",
-            "username": "monika.nowak@gmail.com",
+            "username": "monika.nowak@9ma1l.qjz9zk",
             "password": "password"
           }
         ]
@@ -97,7 +97,7 @@ TEST(AccountRepositoryTest, GetFamilyMember) {
         "members": [
           {
             "role": "HEAD_OF_HOUSEHOLD",
-            "username": "jan.kowalski@gmail.com",
+            "username": "jan.kowalski@9ma1l.qjz9zk",
             "password": "password"
           }
         ]
@@ -119,7 +119,7 @@ TEST(AccountRepositoryTest, GetFamilyMember) {
       GetFirstFamilyMemberByRole(*family, kidsmanagement::FamilyRole::CHILD);
 
   EXPECT_EQ(child->role, kidsmanagement::FamilyRole::CHILD);
-  EXPECT_EQ(child->username, "monika.nowak@gmail.com");
+  EXPECT_EQ(child->username, "monika.nowak@9ma1l.qjz9zk");
   EXPECT_EQ(child->password, "password");
 }
 

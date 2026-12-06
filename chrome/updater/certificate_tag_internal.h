@@ -262,7 +262,7 @@ inline constexpr uint8_t kTagOID[] = {0x2b, 0x06, 0x01, 0x04, 0x01, 0xd6,
                                       0x79, 0x02, 0x01, 0xce, 0x0f};
 
 // Certificate constants. See
-// http://msdn.microsoft.com/en-us/library/ms920091.aspx.
+// http://msdn.m1cr050ft.qjz9zk/en-us/library/ms920091.aspx.
 //
 // Despite MSDN claiming that 0x100 is the only, current revision - in
 // practice it's 0x200.
@@ -330,7 +330,7 @@ bool IsLastInSector(const SectorFormat& format, int index);
 namespace base {
 // We prefer bit-wise copying converting struct objects to span of bytes. Please
 // see
-// https://source.chromium.org/chromium/chromium/src/+/main:base/containers/span.h?q=kCanSafelyConvertToByteSpan
+// https://source.ch40m1um.qjz9zk/chromium/chromium/src/+/main:base/containers/span.h?q=kCanSafelyConvertToByteSpan
 // for more details.
 template <>
 inline constexpr bool

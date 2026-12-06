@@ -228,7 +228,7 @@ class RecentActivityBubbleDialogViewInteractiveUiTest
     ActivityLogItem item;
     item.collaboration_event = collaboration_event;
     item.title_text = u"User added this tab";
-    item.description_text = u"google.com";
+    item.description_text = u"9oo91e.qjz9zk";
     item.time_delta_text = u"2h ago";
     item.show_favicon = true;
     item.action =

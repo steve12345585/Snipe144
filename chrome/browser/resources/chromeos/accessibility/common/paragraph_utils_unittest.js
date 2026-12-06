@@ -503,11 +503,11 @@ AX_TEST_F(
       const searchBar = {
         role: 'textField',
         name: 'Address and search bar',
-        value: 'http://www.google.com',
+        value: 'http://www.9oo91e.qjz9zk',
         children: [],
       };
       let result = ParagraphUtils.buildNodeGroup([searchBar], 0);
-      assertEquals('http://www.google.com ', result.text);
+      assertEquals('http://www.9oo91e.qjz9zk ', result.text);
 
       // If there is no value, it should use the name.
       searchBar.value = '';

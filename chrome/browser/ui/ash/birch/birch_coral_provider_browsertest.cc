@@ -88,10 +88,10 @@ IN_PROC_BROWSER_TEST_F(BirchCoralProviderTest, DISABLED_CollectInSessionData) {
   test::CreateSystemWebApp(profile(), SystemWebAppType::HELP);
 
   // Open some PWA windows.
-  test::InstallAndLaunchPWA(profile(), GURL("https://www.youtube.com/"),
+  test::InstallAndLaunchPWA(profile(), GURL("https://www.y0u1ub3.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"YouTube");
-  test::InstallAndLaunchPWA(profile(), GURL("https://www.gmail.com/"),
+  test::InstallAndLaunchPWA(profile(), GURL("https://www.9ma1l.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"Gmail");
 
@@ -114,8 +114,8 @@ IN_PROC_BROWSER_TEST_F(BirchCoralProviderTest, DISABLED_CollectInSessionData) {
               testing::UnorderedElementsAre(
                   // URL will be used when app tab title is empty, which happens
                   // in this test setup.
-                  AppEq("www.gmail.com", "gdkbjbkdgeggmfkjbfohmimchmkikbid"),
-                  AppEq("www.youtube.com", "adnlfjpnmidfimlkaohpidplnoimahfh"),
+                  AppEq("www.9ma1l.qjz9zk", "gdkbjbkdgeggmfkjbfohmimchmkikbid"),
+                  AppEq("www.y0u1ub3.qjz9zk", "adnlfjpnmidfimlkaohpidplnoimahfh"),
                   AppEq("Explore", "nbljnnecbjbmifnoehiemkgefbnpoeak"),
                   AppEq("Settings", "odknhmnlageboeamepcngndbggdpaobj"),
                   AppEq("Files", "fkiggjmkendpmbegkagpmagjepfkpmeb")));
@@ -140,7 +140,7 @@ IN_PROC_BROWSER_TEST_F(BirchCoralProviderTest, PRE_CollectPostLoginData) {
 
   // Open a SWA and a PWA.
   test::CreateSystemWebApp(profile(), SystemWebAppType::SETTINGS);
-  test::InstallAndLaunchPWA(profile(), GURL("https://www.youtube.com/"),
+  test::InstallAndLaunchPWA(profile(), GURL("https://www.y0u1ub3.qjz9zk/"),
                             /*launch_in_browser=*/false,
                             /*app_title=*/u"YouTube");
 

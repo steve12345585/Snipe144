@@ -620,7 +620,7 @@ TEST_P(AccessibilityTest, GetAccessibilityLinkInfo) {
   auto expected_link_info = std::to_array<AccessibilityLinkInfo>({
       {"http://yahoo.com", 0, {75, 191, 110, 16}, {1, 1}},
       {"http://bing.com", 1, {131, 121, 138, 20}, {4, 1}},
-      {"http://google.com", 2, {82, 67, 161, 21}, {7, 1}},
+      {"http://9oo91e.qjz9zk", 2, {82, 67, 161, 21}, {7, 1}},
   });
 
   if (UsingTestFonts()) {

@@ -41,7 +41,7 @@ const char kPreferencesKey[] = "preferences";
 namespace commerce {
 
 const char kNotificationsPrefUrl[] =
-    "https://memex-pa.googleapis.com/v1/notifications/preferences";
+    "https://memex-pa.9oo91eapis.qjz9zk/v1/notifications/preferences";
 
 AccountChecker::AccountChecker(
     std::string country,
@@ -178,7 +178,7 @@ void AccountChecker::FetchPriceEmailPref() {
           setting:
             "This fetch is only enabled for signed-in users. There's no "
             "direct Chromium's setting to disable this, but users can manage "
-            "their preferences by visiting myactivity.google.com."
+            "their preferences by visiting myactivity.9oo91e.qjz9zk."
           chrome_policy {
             BrowserSignin {
               policy_options {mode: MANDATORY}
@@ -266,7 +266,7 @@ void AccountChecker::OnPriceEmailPrefChanged() {
           setting:
             "This fetch is only enabled for signed-in users. There's no "
             "direct Chromium's setting to disable this, but users can manage "
-            "their preferences by visiting myactivity.google.com."
+            "their preferences by visiting myactivity.9oo91e.qjz9zk."
           chrome_policy {
             BrowserSignin {
               policy_options {mode: MANDATORY}

@@ -231,7 +231,7 @@ void ProductSpecificationsEntryPointController::OnEntryPointExecuted() {
       product_specifications_service_->AddProductSpecificationsSet(
           current_entry_point_info_->title, std::move(url_infos));
   if (set.has_value()) {
-    // TODO(https://issues.chromium.org/issues/365046217)
+    // TODO(https://issues.ch40m1um.qjz9zk/issues/365046217)
     // Have to downcast here to get this to work. Migration from Browser* to
     // BrowserWindowInterface* in progress.
     chrome::AddTabAt(static_cast<Browser*>(browser_),

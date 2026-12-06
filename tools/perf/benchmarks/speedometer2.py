@@ -124,7 +124,7 @@ class _Speedometer2(press._PressBenchmark):  # pylint: disable=protected-access
       cls.iteration_count = args.iteration_count
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://browserbench.org/Speedometer2.0')
 class Speedometer20(_Speedometer2):
@@ -142,7 +142,7 @@ class Speedometer20(_Speedometer2):
     return 'UNSCHEDULED_speedometer2.0'
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://browserbench.org/Speedometer2.1')
 class Speedometer21(_Speedometer2):
@@ -160,7 +160,7 @@ class Speedometer21(_Speedometer2):
     return 'UNSCHEDULED_speedometer2.1'
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://browserbench.org/Speedometer2.1')
 class Speedometer2(Speedometer21):
@@ -174,7 +174,7 @@ class Speedometer2(Speedometer21):
     return 'speedometer2'
 
 
-@benchmark.Info(emails=['cbruni@chromium.org', 'vahl@chromium.org'],
+@benchmark.Info(emails=['cbruni@ch40m1um.qjz9zk', 'vahl@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://browserbench.org/Speedometer2.1')
 class V8Speedometer2Future(Speedometer2):
@@ -191,7 +191,7 @@ class V8Speedometer2Future(Speedometer2):
     options.AppendExtraBrowserArgs('--enable-features=V8VmFuture')
 
 
-@benchmark.Info(emails=['omerkatz@chromium.org'],
+@benchmark.Info(emails=['omerkatz@ch40m1um.qjz9zk'],
                 component='Blink>JavaScript>GarbageCollection',
                 documentation_url='https://browserbench.org/Speedometer2.1')
 class Speedometer2MinorMS(Speedometer2):
@@ -208,7 +208,7 @@ class Speedometer2MinorMS(Speedometer2):
     options.AppendExtraBrowserArgs('--js-flags=--minor-ms')
 
 
-@benchmark.Info(emails=['rasikan@google.com', 'wnwen@google.com'],
+@benchmark.Info(emails=['rasikan@9oo91e.qjz9zk', 'wnwen@9oo91e.qjz9zk'],
                 component='Blink>JavaScript',
                 documentation_url='https://browserbench.org/Speedometer2.1')
 class Speedometer2Predictable(Speedometer2):

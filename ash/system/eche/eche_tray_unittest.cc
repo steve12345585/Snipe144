@@ -186,7 +186,7 @@ TEST_F(EcheTrayTest, EcheTrayShowBubbleAndTapTwice) {
 
   eche_tray()->SetVisiblePreferred(true);
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -225,7 +225,7 @@ TEST_F(EcheTrayTest, EcheTrayShowBubbleAndTapTwice) {
 TEST_F(EcheTrayTest, EcheTrayIconResize) {
   eche_tray()->SetVisiblePreferred(true);
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -247,7 +247,7 @@ TEST_F(EcheTrayTest, EcheTrayIconResize) {
 
 TEST_F(EcheTrayTest, OnStatusAreaAnchoredBubbleVisibilityChanged) {
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -270,7 +270,7 @@ TEST_F(EcheTrayTest, OnStatusAreaAnchoredBubbleVisibilityChanged) {
 // and hence should be ignored.
 TEST_F(EcheTrayTest, OnStatusAreaAnchoredBubbleVisibilityChanged_SameWidget) {
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -288,7 +288,7 @@ TEST_F(EcheTrayTest, OnStatusAreaAnchoredBubbleVisibilityChanged_SameWidget) {
 // but the visible parameter is false, hence we should not do anything.
 TEST_F(EcheTrayTest, OnStatusAreaAnchoredBubbleVisibilityChanged_NonVisible) {
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -314,7 +314,7 @@ TEST_F(EcheTrayTest, EcheTrayCreatesBubbleButHideFirst) {
   // Allow us to create the bubble but it is not visible until we need this
   // bubble to show up.
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
 
@@ -344,7 +344,7 @@ TEST_F(EcheTrayTest, EcheTrayCreatesBubbleButStreamStatusChanged) {
   // Allow us to create the bubble but it is not visible until we need this
   // bubble to show up.
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
 
@@ -374,7 +374,7 @@ TEST_F(EcheTrayTest, EcheTrayCreatesBubbleButStreamStatusChanged) {
 
 TEST_F(EcheTrayTest, EcheTrayMinimizeButtonClicked) {
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -393,7 +393,7 @@ TEST_F(EcheTrayTest, EcheTrayCloseButtonClicked) {
   ResetUnloadWebContent();
   eche_tray()->SetGracefulCloseCallback(base::BindOnce(&UnloadWebContent));
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -408,7 +408,7 @@ TEST_F(EcheTrayTest, EcheTrayBackButtonClicked) {
   eche_tray()->SetGracefulGoBackCallback(
       base::BindRepeating(&WebContentGoBack));
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -424,7 +424,7 @@ TEST_F(EcheTrayTest, EcheTrayBackButtonClicked) {
 
 TEST_F(EcheTrayTest, AcceleratorKeyHandled_Minimize) {
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -453,7 +453,7 @@ TEST_F(EcheTrayTest, AcceleratorKeyHandled_Ctrl_W) {
   ResetUnloadWebContent();
   eche_tray()->SetGracefulCloseCallback(base::BindOnce(&UnloadWebContent));
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -473,7 +473,7 @@ TEST_F(EcheTrayTest, AcceleratorKeyHandled_BROWSER_BACK_KEY) {
   eche_tray()->SetGracefulGoBackCallback(
       base::BindRepeating(&WebContentGoBack));
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -487,7 +487,7 @@ TEST_F(EcheTrayTest, AcceleratorKeyHandled_Esc) {
   ResetUnloadWebContent();
   eche_tray()->SetGracefulCloseCallback(base::BindOnce(&UnloadWebContent));
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -506,7 +506,7 @@ TEST_F(EcheTrayTest, EcheTrayOnDisplayConfigurationChanged) {
   UpdateDisplay("800x600");
   gfx::Size expected_eche_size = eche_tray()->CalculateSizeForEche();
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -532,7 +532,7 @@ TEST_F(EcheTrayTest, EcheTrayOnDisplayConfigurationChanged) {
 TEST_F(EcheTrayTest, EcheTrayKeyboardShowHideUpdateBubbleBounds) {
   gfx::Size expected_eche_size = eche_tray()->CalculateSizeForEche();
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -564,7 +564,7 @@ TEST_F(EcheTrayTest, EcheTrayKeyboardShowHideUpdateBubbleBounds) {
 TEST_F(EcheTrayTest, EcheTrayOnStreamOrientationChanged) {
   gfx::Size expected_eche_size = eche_tray()->CalculateSizeForEche();
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();
@@ -660,7 +660,7 @@ TEST_F(EcheTrayTest, AccessibleNames) {
   }
 
   eche_tray()->LoadBubble(
-      GURL("http://google.com"), CreateTestImage(), u"app 1", u"your phone",
+      GURL("http://9oo91e.qjz9zk"), CreateTestImage(), u"app 1", u"your phone",
       eche_app::mojom::ConnectionStatus::kConnectionStatusDisconnected,
       eche_app::mojom::AppStreamLaunchEntryPoint::APPS_LIST);
   eche_tray()->ShowBubble();

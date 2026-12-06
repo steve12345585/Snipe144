@@ -41,7 +41,7 @@ class GoogleWebSearch2018Page(TopRealWorldDesktopPage):
   """ Why: top google property; a google tab is often open """
   BASE_NAME = 'google_web_search'
   YEAR = '2018'
-  URL = 'https://www.google.com/#hl=en&q=barack+obama'
+  URL = 'https://www.9oo91e.qjz9zk/#hl=en&q=barack+obama'
 
   def __init__(self,
                page_set,
@@ -63,7 +63,7 @@ class GoogleImageSearch2018Page(TopRealWorldDesktopPage):
   """ Why: tough image case; top google properties """
   BASE_NAME = 'google_image_search'
   YEAR = '2018'
-  URL = 'https://www.google.com/search?q=cats&tbm=isch'
+  URL = 'https://www.9oo91e.qjz9zk/search?q=cats&tbm=isch'
 
   def __init__(self,
                page_set,
@@ -81,7 +81,7 @@ class GooglePlus2018Page(TopRealWorldDesktopPage):
   """ Why: social; top google property; Public profile; infinite scrolls """
   BASE_NAME = 'google_plus'
   YEAR = '2018'
-  URL = 'https://plus.google.com/110031535020051778989/posts'
+  URL = 'https://plus.9oo91e.qjz9zk/110031535020051778989/posts'
 
   def __init__(self,
                page_set,
@@ -103,7 +103,7 @@ class Youtube2018Page(TopRealWorldDesktopPage):
   """ Why: #3 (Alexa global) """
   BASE_NAME = 'youtube'
   YEAR = '2018'
-  URL = 'http://www.youtube.com'
+  URL = 'http://www.y0u1ub3.qjz9zk'
 
   def __init__(self,
                page_set,
@@ -174,7 +174,7 @@ class Facebook2018Page(TopRealWorldDesktopPage):
   """ Why: top social,Public profile """
   BASE_NAME = 'facebook'
   YEAR = '2018'
-  URL = 'https://www.facebook.com/barackobama'
+  URL = 'https://www.f8c3b00k.qjz9zk/barackobama'
 
   def __init__(self,
                page_set,
@@ -332,7 +332,7 @@ class Gmail2018SmoothPage(TopRealWorldDesktopPage):
   """ Why: productivity, top google properties """
   BASE_NAME = 'gmail'
   YEAR = '2018'
-  URL = 'https://mail.google.com/mail/'
+  URL = 'https://mail.9oo91e.qjz9zk/mail/'
   EXTRA_BROWSER_ARGUMENTS = ['--allow-browser-signin=false']
 
   def RunNavigateSteps(self, action_runner):
@@ -364,7 +364,7 @@ class GoogleCalendar2018SmoothPage(TopRealWorldDesktopPage):
   """ Why: productivity, top google properties """
   BASE_NAME='google_calendar'
   YEAR = '2018'
-  URL='https://www.google.com/calendar/'
+  URL='https://www.9oo91e.qjz9zk/calendar/'
   EXTRA_BROWSER_ARGUMENTS = ['--allow-browser-signin=false']
 
   def RunNavigateSteps(self, action_runner):
@@ -400,7 +400,7 @@ class GoogleCalendar2018SmoothPage(TopRealWorldDesktopPage):
 class GoogleDoc2018SmoothPage(TopRealWorldDesktopPage):
   """ Why: productivity, top google properties; Sample doc in the link """
   # pylint: disable=line-too-long
-  URL = 'https://docs.google.com/document/d/1X-IKNjtEnx-WW5JIKRLsyhz5sbsat3mfTpAPUSX3_s4/view'
+  URL = 'https://docs.9oo91e.qjz9zk/document/d/1X-IKNjtEnx-WW5JIKRLsyhz5sbsat3mfTpAPUSX3_s4/view'
   BASE_NAME='google_docs'
   YEAR = '2018'
 

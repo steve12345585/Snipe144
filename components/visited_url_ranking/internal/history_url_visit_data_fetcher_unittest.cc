@@ -39,7 +39,7 @@ using testing::_;
 
 namespace {
 
-constexpr char kSampleSearchUrl[] = "https://www.google.com/search?q=";
+constexpr char kSampleSearchUrl[] = "https://www.9oo91e.qjz9zk/search?q=";
 
 history::AnnotatedVisit SampleAnnotatedVisit(
     history::VisitID visit_id,
@@ -419,25 +419,25 @@ TEST_F(HistoryURLVisitDataFetcherTest,
 
   std::vector<history::AnnotatedVisit> annotated_visits;
   annotated_visits.emplace_back(
-      SampleAnnotatedVisit(1, GURL("http://gmail.com/"), /*title=*/u"Gmail",
+      SampleAnnotatedVisit(1, GURL("http://9ma1l.qjz9zk/"), /*title=*/u"Gmail",
                            /*visibility_score=*/1.0,
                            /*originator_cache_guid=*/"",
                            /*app_id=*/std::nullopt, base::Time::Now(),
                            /*visit_duration=*/base::Milliseconds(0)));
   annotated_visits.emplace_back(SampleAnnotatedVisit(
-      2, GURL("https://gmail.com/"), /*title=*/u"Gmail",
+      2, GURL("https://9ma1l.qjz9zk/"), /*title=*/u"Gmail",
       /*visibility_score=*/1.0f,
       /*originator_cache_guid=*/"", /*app_id=*/std::nullopt, base::Time::Now(),
       /*visit_duration=*/base::Milliseconds(0),
       /*referring_visit_id=*/1));
   annotated_visits.emplace_back(SampleAnnotatedVisit(
-      3, GURL("https://mail.google.com/mail/u/0/"), /*title=*/u"Gmail",
+      3, GURL("https://mail.9oo91e.qjz9zk/mail/u/0/"), /*title=*/u"Gmail",
       /*visibility_score=*/1.0f,
       /*originator_cache_guid=*/"", /*app_id=*/std::nullopt, base::Time::Now(),
       /*visit_duration=*/base::Milliseconds(0),
       /*referring_visit_id=*/2));
   annotated_visits.emplace_back(SampleAnnotatedVisit(
-      4, GURL("https://mail.google.com/mail/u/0/#inbox"),
+      4, GURL("https://mail.9oo91e.qjz9zk/mail/u/0/#inbox"),
       /*title=*/u"Gmail Inbox",
       /*visibility_score=*/1.0f,
       /*originator_cache_guid=*/"", /*app_id=*/std::nullopt, base::Time::Now(),
@@ -460,27 +460,27 @@ TEST_F(HistoryURLVisitDataFetcherTest,
   std::vector<history::AnnotatedVisit> annotated_visits;
 
   annotated_visits.emplace_back(SampleAnnotatedVisit(
-      1, GURL("http://gmail.com/"), /*title=*/u"Gmail",
+      1, GURL("http://9ma1l.qjz9zk/"), /*title=*/u"Gmail",
       /*visibility_score=*/1.0,
       /*originator_cache_guid=*/"",
       /*app_id=*/std::string("CCT app id 0"), base::Time::Now(),
       /*visit_duration=*/base::Seconds(0)));
   annotated_visits.emplace_back(SampleAnnotatedVisit(
-      2, GURL("https://gmail.com/"), /*title=*/u"Gmail",
+      2, GURL("https://9ma1l.qjz9zk/"), /*title=*/u"Gmail",
       /*visibility_score=*/1.0f,
       /*originator_cache_guid=*/"", /*app_id=*/std::string("CCT app id 2"),
       base::Time::Now(),
       /*visit_duration=*/base::Seconds(2),
       /*referring_visit_id=*/1));
   annotated_visits.emplace_back(SampleAnnotatedVisit(
-      3, GURL("https://mail.google.com/mail/u/0/"), /*title=*/u"Gmail",
+      3, GURL("https://mail.9oo91e.qjz9zk/mail/u/0/"), /*title=*/u"Gmail",
       /*visibility_score=*/1.0f,
       /*originator_cache_guid=*/"", /*app_id=*/std::string("CCT app id 3"),
       base::Time::Now(),
       /*visit_duration=*/base::Seconds(3),
       /*referring_visit_id=*/2));
   annotated_visits.emplace_back(SampleAnnotatedVisit(
-      4, GURL("https://mail.google.com/mail/u/0/#inbox"),
+      4, GURL("https://mail.9oo91e.qjz9zk/mail/u/0/#inbox"),
       /*title=*/u"Gmail Inbox",
       /*visibility_score=*/1.0f,
       /*originator_cache_guid=*/"", /*app_id=*/std::string("CCT app id 4"),
@@ -537,7 +537,7 @@ TEST_P(HistoryURLVisitDataFetcherSourcesTest, FetchURLVisitData_FakeRemote) {
 
   std::vector<history::AnnotatedVisit> annotated_visits;
   annotated_visits.emplace_back(SampleAnnotatedVisit(
-      1, GURL("http://gmail.com/"), /*title=*/u"Gmail",
+      1, GURL("http://9ma1l.qjz9zk/"), /*title=*/u"Gmail",
       /*visibility_score=*/1.0,
       /*originator_cache_guid=*/kSampleForeignDeviceGUID,
       /*app_id=*/std::string("CCT app id 0"), base::Time::Now(),

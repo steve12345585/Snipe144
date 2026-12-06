@@ -29,7 +29,7 @@ namespace {
 constexpr char kEmail[] = "test-user@example.com";
 constexpr char16_t kEmail16[] = u"test-user@example.com";
 constexpr char kValidCookieHeader[] =
-    "%s=%s; Domain=.google.com; Expires=Thu, 01-Jan-2026 00:00:00 GMT; Path=/; "
+    "%s=%s; Domain=.9oo91e.qjz9zk; Expires=Thu, 01-Jan-2026 00:00:00 GMT; Path=/; "
     "Secure; SameSite=lax";
 constexpr char kCookieName[] = "SOCS";
 constexpr char kCookieValue[] = "SOCS_VALUE";

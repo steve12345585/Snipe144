@@ -22,10 +22,10 @@ namespace {
 // notification permission in JavaScript and the state of the browser settings
 // UI.
 // Contacts:
-// * permissions-core@google.com
-// * engedy@google.com - TL permissions team
-// * gabormagda@google.com - Tast test author
-// * jamescook@google.com - Ported Tast test to browser test
+// * permissions-core@9oo91e.qjz9zk
+// * engedy@9oo91e.qjz9zk - TL permissions team
+// * gabormagda@9oo91e.qjz9zk - Tast test author
+// * jamescook@9oo91e.qjz9zk - Ported Tast test to browser test
 // Bug Component: "crbug:Internals>Permissions"
 class DefaultNotificationsSettingBrowserTest
     : public policy::PolicyTest,

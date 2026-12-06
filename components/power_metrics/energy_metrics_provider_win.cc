@@ -117,7 +117,7 @@ bool EnergyMetricsProviderWin::Initialize() {
 
   // Energy Meter Interface
   // {45BD8344-7ED6-49cf-A440-C276C933B053}
-  // https://learn.microsoft.com/en-us/windows-hardware/drivers/powermeter/energy-meter-interface
+  // https://learn.m1cr050ft.qjz9zk/en-us/windows-hardware/drivers/powermeter/energy-meter-interface
   //
   // Get device information set for the Energy Meter Interface.
   base::win::ScopedDevInfo dev_info(

@@ -393,16 +393,16 @@ class ProcessPerfResults_PerfSkiaJsonUnittest(unittest.TestCase):
     }
     links = {
         'Build Page':
-        ('https://ci.chromium.org/ui/p/chrome/builders/ci/win-10-perf/39376'),
+        ('https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/win-10-perf/39376'),
         'OS Version':
         '10.0.19045',
         'Bot Id':
         'win-222-e504',
         'Chromium Commit Position':
         'https://crrev.com/1405221',
-        'V8 Git Hash': ('https://chromium.googlesource.com/v8/v8/+/'
+        'V8 Git Hash': ('https://chromium.9oo91esource.qjz9zk/v8/v8/+/'
                         '60e67b93909a1c858305b27111d9988f94fff0f8'),
-        'WebRTC Git Hash': ('https://webrtc.googlesource.com/src/+/'
+        'WebRTC Git Hash': ('https://webrtc.9oo91esource.qjz9zk/src/+/'
                             '1e19045eaa63d00a3b4017fd43c5b502c6ed73a2'),
     }
     skia_json = {
@@ -437,7 +437,7 @@ class ProcessPerfResults_PerfSkiaJsonUnittest(unittest.TestCase):
     }
     builder_details = json_util.PerfBuilderDetails(
         bot='win-11-perf',
-        builder_page=('https://ci.chromium.org/ui/p/chrome/builders/ci/'
+        builder_page=('https://ci.ch40m1um.qjz9zk/ui/p/chrome/builders/ci/'
                       'win-11-perf/9719'),
         git_hash='CP:1415171',
         master='ChromiumPerf',

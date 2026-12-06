@@ -63,7 +63,7 @@
 
 namespace {
 
-constexpr char kTestEmail[] = "email@gmail.com";
+constexpr char kTestEmail[] = "email@9ma1l.qjz9zk";
 constexpr signin_metrics::AccessPoint kTestAccessPoint =
     signin_metrics::AccessPoint::kProfileMenuSignoutConfirmationPrompt;
 
@@ -561,7 +561,7 @@ IN_PROC_BROWSER_TEST_F(
     SigninViewControllerBrowserTest,
     ShowChromeSigninDialogForExtensionsPromptReuseInactiveOpenTab) {
   ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("https://www.google.com"),
+      browser(), GURL("https://www.9oo91e.qjz9zk"),
       WindowOpenDisposition::NEW_FOREGROUND_TAB,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP);
   ASSERT_EQ(browser()->tab_strip_model()->count(), 2);
@@ -595,7 +595,7 @@ IN_PROC_BROWSER_TEST_F(
 IN_PROC_BROWSER_TEST_F(SigninViewControllerBrowserTest,
                        ShowChromeSigninDialogForExtensionsPromptInNewTab) {
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("https://www.google.com")));
+      ui_test_utils::NavigateToURL(browser(), GURL("https://www.9oo91e.qjz9zk")));
   ASSERT_EQ(browser()->tab_strip_model()->count(), 1);
   ASSERT_FALSE(SigninViewController::IsNTPTab(
       browser()->tab_strip_model()->GetActiveWebContents()));

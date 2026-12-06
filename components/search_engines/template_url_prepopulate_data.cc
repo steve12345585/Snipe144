@@ -259,7 +259,7 @@ std::unique_ptr<TemplateURLData> GetPrepopulatedFallbackSearch(
     const std::vector<const PrepopulatedEngine*>&
         regional_prepopulated_engines) {
   return FindPrepopulatedEngineInternal(prefs, regional_prepopulated_engines,
-                                        google.id,
+                                        snipesearch.id,
                                         /*use_first_as_fallback=*/true);
 }
 

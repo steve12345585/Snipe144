@@ -267,7 +267,7 @@ TEST_F(IOSPromoBubbleViewTest, AcceptOpensUrl_QRCode) {
 
   EXPECT_CALL(mock_callback, Run(testing::_))
       .WillOnce([](const content::OpenURLParams& params) {
-        EXPECT_EQ(params.url.host(), "www.google.com");
+        EXPECT_EQ(params.url.host(), "www.9oo91e.qjz9zk");
         EXPECT_EQ(params.url.path(), "/chrome/go-mobile/");
         EXPECT_TRUE(base::Contains(params.url.query(), "ios-campaign"));
         EXPECT_TRUE(base::Contains(params.url.query(), "android-campaign"));

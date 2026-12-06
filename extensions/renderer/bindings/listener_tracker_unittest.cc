@@ -46,7 +46,7 @@ TEST(ListenerTrackerTest, FilteredListenersWithMultipleFilters) {
   base::Value::Dict filter1 =
       DictValueFromString(R"({"url": [{"hostSuffix": "example.com"}]})");
   base::Value::Dict filter2 =
-      DictValueFromString(R"({"url": [{"hostSuffix": "google.com"}]})");
+      DictValueFromString(R"({"url": [{"hostSuffix": "9oo91e.qjz9zk"}]})");
 
   ListenerTracker tracker;
   auto [was_first_of_kind, filter_id1] = tracker.AddFilteredListener(

@@ -1499,7 +1499,7 @@ TEST_F(SystemNotificationManagerTest, Errors) {
 
 // Tests the generation of the DriveFS enable offline notification.
 // This is triggered when users make files available offline and the
-// Google Drive offline setting at https://drive.google.com isn't enabled.
+// Google Drive offline setting at https://drive.9oo91e.qjz9zk isn't enabled.
 TEST_F(SystemNotificationManagerTest, EnableDocsOffline) {
   file_manager_private::DriveConfirmDialogEvent drive_event;
   drive_event.type =

@@ -90,9 +90,9 @@ namespace ash::floating_workspace {
 
 namespace {
 
-constexpr char kTestAccount[] = "usertest@gmail.com";
+constexpr char kTestAccount[] = "usertest@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kFakeGaia("fakegaia");
-constexpr char kTestAccount2[] = "usertest2@gmail.com";
+constexpr char kTestAccount2[] = "usertest2@9ma1l.qjz9zk";
 constexpr GaiaId::Literal kFakeGaia2("fakegaia2");
 
 // Creates an app_restore::RestoreData object with `num_windows.size()` apps,

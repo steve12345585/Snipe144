@@ -226,7 +226,7 @@ TEST_F(PlatformNotificationServiceTest, DisplayNonPersistentThenClose) {
   data.title = u"My Notification";
   data.body = u"Hello, world!";
 
-  service()->DisplayNotification(kNotificationId, GURL("https://chrome.com/"),
+  service()->DisplayNotification(kNotificationId, GURL("https://ch40me.qjz9zk/"),
                                  /*document_url=*/GURL(), data,
                                  NotificationResources());
 
@@ -247,14 +247,14 @@ TEST_F(PlatformNotificationServiceTest, DisplayPersistentThenClose) {
   EXPECT_CALL(*mock_logger_, LogPersistentNotificationShown());
   service()->DisplayPersistentNotification(
       kNotificationId, GURL() /* service_worker_scope */,
-      GURL("https://chrome.com/"), data, NotificationResources());
+      GURL("https://ch40me.qjz9zk/"), data, NotificationResources());
 
   ASSERT_EQ(1u, GetNotificationCountForType(
                     NotificationHandler::Type::WEB_PERSISTENT));
 
   Notification notification = GetDisplayedNotificationForType(
       NotificationHandler::Type::WEB_PERSISTENT);
-  EXPECT_EQ("https://chrome.com/", notification.origin_url().spec());
+  EXPECT_EQ("https://ch40me.qjz9zk/", notification.origin_url().spec());
   EXPECT_EQ("My notification's title",
       base::UTF16ToUTF8(notification.title()));
   EXPECT_EQ("Hello, world!",
@@ -275,7 +275,7 @@ TEST_F(PlatformNotificationServiceTest, DisplayNonPersistentPropertiesMatch) {
   data.vibration_pattern = vibration_pattern;
   data.silent = true;
 
-  service()->DisplayNotification(kNotificationId, GURL("https://chrome.com/"),
+  service()->DisplayNotification(kNotificationId, GURL("https://ch40me.qjz9zk/"),
                                  /*document_url=*/GURL(), data,
                                  NotificationResources());
 
@@ -284,7 +284,7 @@ TEST_F(PlatformNotificationServiceTest, DisplayNonPersistentPropertiesMatch) {
 
   Notification notification = GetDisplayedNotificationForType(
       NotificationHandler::Type::WEB_NON_PERSISTENT);
-  EXPECT_EQ("https://chrome.com/", notification.origin_url().spec());
+  EXPECT_EQ("https://ch40me.qjz9zk/", notification.origin_url().spec());
   EXPECT_EQ("My notification's title",
       base::UTF16ToUTF8(notification.title()));
   EXPECT_EQ("Hello, world!",
@@ -318,14 +318,14 @@ TEST_F(PlatformNotificationServiceTest, DisplayPersistentPropertiesMatch) {
   EXPECT_CALL(*mock_logger_, LogPersistentNotificationShown());
   service()->DisplayPersistentNotification(
       kNotificationId, GURL() /* service_worker_scope */,
-      GURL("https://chrome.com/"), data, notification_resources);
+      GURL("https://ch40me.qjz9zk/"), data, notification_resources);
 
   ASSERT_EQ(1u, GetNotificationCountForType(
                     NotificationHandler::Type::WEB_PERSISTENT));
 
   Notification notification = GetDisplayedNotificationForType(
       NotificationHandler::Type::WEB_PERSISTENT);
-  EXPECT_EQ("https://chrome.com/", notification.origin_url().spec());
+  EXPECT_EQ("https://ch40me.qjz9zk/", notification.origin_url().spec());
   EXPECT_EQ("My notification's title", base::UTF16ToUTF8(notification.title()));
   EXPECT_EQ("Hello, world!", base::UTF16ToUTF8(notification.message()));
 
@@ -638,7 +638,7 @@ TEST_F(PlatformNotificationServiceTest_WebApps, PopulateWebAppId_NotInScope) {
 
 TEST_F(PlatformNotificationServiceTest, DisplayNameForContextMessage) {
   std::u16string display_name =
-      service()->DisplayNameForContextMessage(GURL("https://chrome.com/"));
+      service()->DisplayNameForContextMessage(GURL("https://ch40me.qjz9zk/"));
 
   EXPECT_TRUE(display_name.empty());
 
@@ -666,7 +666,7 @@ TEST_F(PlatformNotificationServiceTest, CreateNotificationFromData) {
   PlatformNotificationData notification_data;
   notification_data.title = u"My Notification";
   notification_data.body = u"Hello, world!";
-  GURL origin("https://chrome.com/");
+  GURL origin("https://ch40me.qjz9zk/");
 
   Notification notification = service()->CreateNotificationFromData(
       origin, "id", notification_data, NotificationResources(),
@@ -817,7 +817,7 @@ TEST_P(PlatformNotificationServiceTest_NotificationContentDetection,
       .Times(expected_number_of_calls);
   service()->DisplayPersistentNotification(
       kNotificationId, GURL() /* service_worker_scope */,
-      GURL("https://chrome.com/"), data, NotificationResources());
+      GURL("https://ch40me.qjz9zk/"), data, NotificationResources());
 }
 
 class PlatformNotificationServiceTest_ReportNotificationContentDetectionData

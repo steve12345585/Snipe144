@@ -173,7 +173,7 @@ TEST(LibunwindstackUnwinderAndroidTest, OtherLibrary) {
 TEST(LibunwindstackUnwinderAndroidTest, JavaFunction) {
   // Due to varying availability of compiled/JITed java unwind tables, unwinding
   // is only expected to reliably succeed on Android P+
-  // https://android.googlesource.com/platform/system/unwinding/+/refs/heads/master/libunwindstack/AndroidVersions.md#android-9-pie_api-level-28
+  // https://android.9oo91esource.qjz9zk/platform/system/unwinding/+/refs/heads/master/libunwindstack/AndroidVersions.md#android-9-pie_api-level-28
   // The libunwindstack doc mentions in Android 9 it got the support for
   // unwinding through JIT'd frames.
   bool can_unwind = base::android::android_info::sdk_int() >=

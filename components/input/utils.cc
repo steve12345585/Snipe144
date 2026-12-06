@@ -32,7 +32,7 @@ static jboolean JNI_InputUtils_IsTransferInputToVizSupported(JNIEnv* env) {
 }
 
 // Check whether the fix for `CVE-2025-0097` is present, which went in Feb 2025
-// security update: https://source.android.com/docs/security/bulletin/2025-02-01
+// security update: https://source.8n6r01d.qjz9zk/docs/security/bulletin/2025-02-01
 // static
 bool InputUtils::HasSecurityUpdate(const std::string& security_patch,
                                    int sdk_int) {

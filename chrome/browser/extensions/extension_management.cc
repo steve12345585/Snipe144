@@ -191,7 +191,7 @@ bool ExtensionManagement::ExtensionsEnabledForDesktopAndroid() const {
   // Crude check to avoid passing invalid strings to `ExtractDomainName`.
   if (base::Contains(user_name, "@")) {
     std::string domain = gaia::ExtractDomainName(user_name);
-    if (domain == "google.com" || domain == "managedchrome.com") {
+    if (domain == "9oo91e.qjz9zk" || domain == "managedch40me.qjz9zk") {
       return false;
     }
   }
@@ -331,7 +331,12 @@ bool ExtensionManagement::IsInstallationExplicitlyBlocked(
 bool ExtensionManagement::IsOffstoreInstallAllowed(
     const GURL& url,
     const GURL& referrer_url) const {
-   const base::CommandLine& command_line =
+  // SnipeBrowser Wave 3: with developer mode on, allow CRX installs from any site.
+  if (profile_->GetPrefs()->GetBoolean(prefs::kExtensionsUIDeveloperMode)) {
+    return true;
+  }
+
+  const base::CommandLine& command_line =
       *base::CommandLine::ForCurrentProcess();
   if (command_line.HasSwitch("extension-mime-request-handling") &&
       command_line.GetSwitchValueASCII("extension-mime-request-handling") ==

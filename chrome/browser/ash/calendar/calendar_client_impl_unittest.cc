@@ -142,7 +142,7 @@ TEST_F(CalendarClientImplTest, IsDisabledByAdmin_DisabledCalendarApp) {
 TEST_F(CalendarClientImplTest, IsDisabledByAdmin_BlockedCalendarUrl) {
   auto prefs = GetDefaultPrefs();
   base::Value::List blocklist;
-  blocklist.Append("calendar.google.com");
+  blocklist.Append("calendar.9oo91e.qjz9zk");
   prefs->SetManagedPref(policy::policy_prefs::kUrlBlocklist,
                         std::move(blocklist));
 

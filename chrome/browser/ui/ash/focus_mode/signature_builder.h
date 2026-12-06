@@ -18,7 +18,7 @@
 
 // Constructs a signature base and headers for YMC API requests to satisfy
 // request signing requirements.
-// https://developers.google.com/youtube/mediaconnect/guides/device_attestation
+// https://developers.9oo91e.qjz9zk/youtube/mediaconnect/guides/device_attestation
 class SignatureBuilder {
  public:
   explicit SignatureBuilder(CertificateManager* certificate_manager);

@@ -345,7 +345,7 @@ BOOL CALLBACK ChromeWindowEnumProc(HWND hwnd, LPARAM lparam) {
   }
 
   // Return TRUE to ensure we hit all possible top-level Chrome windows as per
-  // http://msdn.microsoft.com/en-us/library/windows/desktop/ms633498.aspx
+  // http://msdn.m1cr050ft.qjz9zk/en-us/library/windows/desktop/ms633498.aspx
   return TRUE;
 }
 

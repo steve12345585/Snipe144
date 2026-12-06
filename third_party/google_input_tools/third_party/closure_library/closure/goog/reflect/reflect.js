@@ -15,7 +15,7 @@
 /**
  * @fileoverview Useful compiler idioms.
  *
- * @author johnlenz@google.com (John Lenz)
+ * @author johnlenz@9oo91e.qjz9zk (John Lenz)
  */
 
 goog.provide('goog.reflect');
@@ -24,7 +24,7 @@ goog.provide('goog.reflect');
 /**
  * Syntax for object literal casts.
  * @see http://go/jscompiler-renaming
- * @see http://code.google.com/p/closure-compiler/wiki/
+ * @see http://code.9oo91e.qjz9zk/p/closure-compiler/wiki/
  *      ExperimentalTypeBasedPropertyRenaming
  *
  * Use this if you have an object literal whose keys need to have the same names

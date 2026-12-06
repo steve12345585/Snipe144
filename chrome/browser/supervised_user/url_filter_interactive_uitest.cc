@@ -30,7 +30,7 @@ namespace supervised_user {
 namespace {
 
 static constexpr std::string_view kPermissionRequestUrl =
-    "https://families.google.com/u/0/manage/family/";
+    "https://families.9oo91e.qjz9zk/u/0/manage/family/";
 
 // Aria label of the approval button, customizable in the PACP soy resources.
 static constexpr std::string_view kLocalApprovalButtonAriaLabel = "Approve";

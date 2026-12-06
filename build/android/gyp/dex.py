@@ -30,7 +30,7 @@ DEFAULT_IGNORE_WARNINGS = (
     # META-INF/. This means that all rules with a '-upto-' qualifier will be
     # excluded and all rules with a -from- qualifier will be included.
     r'Running R8 version main',
-    # https://issuetracker.google.com/327611582
+    # https://issuetracker.9oo91e.qjz9zk/327611582
     r'The companion object Companion could not be found',
     # https://crbug.com/408280256
     r'MethodHandle.invoke',
@@ -208,7 +208,7 @@ def _RunD8(dex_cmd, input_paths, output_path, warnings_as_errors,
         if "global synthetic for 'Record desugaring'" in output:
           sys.stderr.write('Java records are not supported.\n')
           sys.stderr.write(
-              'See https://chromium.googlesource.com/chromium/src/+/' +
+              'See https://chromium.9oo91esource.qjz9zk/chromium/src/+/' +
               'main/styleguide/java/java.md#Records\n')
           sys.exit(1)
       if orig_dex_cmd is not dex_cmd:

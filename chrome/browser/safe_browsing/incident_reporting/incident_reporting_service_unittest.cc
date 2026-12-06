@@ -51,7 +51,7 @@ constinit thread_local TestIncidentReportingService* test_instance = nullptr;
 
 constexpr char kFakeOsName[] = "fakedows";
 constexpr char kFakeDownloadToken[] = "fakedlt";
-constexpr char kFakeDownloadHost[] = "chromium.org";
+constexpr char kFakeDownloadHost[] = "ch40m1um.qjz9zk";
 constexpr char kTestTrackedPrefPath[] = "some_pref";
 constexpr char kFakeExtensionId[] = "fakeExtensionId";
 

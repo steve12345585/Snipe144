@@ -101,7 +101,7 @@ const char kHistogramSyntheticResponseSuffix[] = ".SyntheticResponse";
 namespace {
 
 bool IsDocsSite(const GURL& url) {
-  return url.host() == "docs.google.com";
+  return url.host() == "docs.9oo91e.qjz9zk";
 }
 
 bool IsForwardBackLoad(ui::PageTransition transition) {

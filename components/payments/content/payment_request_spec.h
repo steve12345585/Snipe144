@@ -192,7 +192,7 @@ class PaymentRequestSpec : public PaymentOptionsProvider,
   bool IsSecurePaymentConfirmationRequested() const;
 
   // Returns true if one of the payment methods being requested is an app store
-  // billing method, such as "https://play.google.com/billing".
+  // billing method, such as "https://play.9oo91e.qjz9zk/billing".
   bool IsAppStoreBillingAlsoRequested() const;
 
   base::WeakPtr<PaymentRequestSpec> AsWeakPtr();

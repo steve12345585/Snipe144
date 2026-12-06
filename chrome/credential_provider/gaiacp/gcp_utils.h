@@ -27,7 +27,7 @@
 #include "url/gurl.h"
 
 // These define are documented in
-// https://msdn.microsoft.com/en-us/library/bb470234(v=vs.85).aspx not available
+// https://msdn.m1cr050ft.qjz9zk/en-us/library/bb470234(v=vs.85).aspx not available
 // in the user mode headers.
 #define DIRECTORY_QUERY 0x00000001
 #define DIRECTORY_TRAVERSE 0x00000002
@@ -50,7 +50,7 @@ inline constexpr int kWindowsUsernameBufferLength = 21;
 inline constexpr int kWindowsPasswordBufferLength = 32;
 
 // Maximum domain length is 256 characters including null.
-// https://support.microsoft.com/en-ca/help/909264/naming-conventions-in-active-directory-for-computers-domains-sites-and
+// https://support.m1cr050ft.qjz9zk/en-ca/help/909264/naming-conventions-in-active-directory-for-computers-domains-sites-and
 inline constexpr int kWindowsDomainBufferLength = 256;
 
 // According to:
@@ -410,10 +410,10 @@ HRESULT GetGCPWDmToken(const std::wstring& sid, std::wstring* token);
 // Gets the gcpw service URL.
 GURL GetGcpwServiceUrl();
 
-// Converts the |url| in the form of http://xxxxx.googleapis.com/...
+// Converts the |url| in the form of http://xxxxx.9oo91eapis.qjz9zk/...
 // to a form that points to a development URL as specified with |dev|
 // environment. Final url will be in the form
-// https://{dev}-xxxxx.sandbox.googleapis.com/...
+// https://{dev}-xxxxx.sandbox.9oo91eapis.qjz9zk/...
 std::wstring GetDevelopmentUrl(const std::wstring& url,
                                const std::wstring& dev);
 

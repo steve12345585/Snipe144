@@ -696,11 +696,11 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldAddRemoteTabsAtInitialSync) {
   change_list.push_back(
       CreateAddEntityChange(group_specifics, kCollaborationId));
   change_list.push_back(CreateAddEntityChange(
-      MakeTabSpecifics("tab title 1", GURL("https://google.com/1"), group_id,
+      MakeTabSpecifics("tab title 1", GURL("https://9oo91e.qjz9zk/1"), group_id,
                        GenerateRandomUniquePosition()),
       kCollaborationId));
   change_list.push_back(CreateAddEntityChange(
-      MakeTabSpecifics("tab title 2", GURL("https://google.com/2"), group_id,
+      MakeTabSpecifics("tab title 2", GURL("https://9oo91e.qjz9zk/2"), group_id,
                        GenerateRandomUniquePosition()),
       kCollaborationId));
 
@@ -714,8 +714,8 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldAddRemoteTabsAtInitialSync) {
   // Expect both tabs to be a part of the group.
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
               UnorderedElementsAre(
-                  HasTabMetadata("tab title 1", "https://google.com/1"),
-                  HasTabMetadata("tab title 2", "https://google.com/2")));
+                  HasTabMetadata("tab title 1", "https://9oo91e.qjz9zk/1"),
+                  HasTabMetadata("tab title 2", "https://9oo91e.qjz9zk/2")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest, AddRemoteTabsWithUnsupportedURL) {
@@ -731,7 +731,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, AddRemoteTabsWithUnsupportedURL) {
   change_list.push_back(
       CreateAddEntityChange(group_specifics, kCollaborationId));
   change_list.push_back(CreateAddEntityChange(
-      MakeTabSpecifics("tab title 1", GURL("https://google.com/1"), group_id,
+      MakeTabSpecifics("tab title 1", GURL("https://9oo91e.qjz9zk/1"), group_id,
                        GenerateRandomUniquePosition()),
       kCollaborationId));
   change_list.push_back(CreateAddEntityChange(
@@ -745,7 +745,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, AddRemoteTabsWithUnsupportedURL) {
   // Expect both tabs to be a part of the group.
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
               UnorderedElementsAre(
-                  HasTabMetadata("tab title 1", "https://google.com/1"),
+                  HasTabMetadata("tab title 1", "https://9oo91e.qjz9zk/1"),
                   HasTabMetadata("", kChromeSavedTabGroupUnsupportedURL)));
 }
 
@@ -788,11 +788,11 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   change_list.push_back(
       CreateAddEntityChange(group_specifics, kCollaborationId));
   change_list.push_back(CreateAddEntityChange(
-      MakeTabSpecifics("tab title 1", GURL("https://google.com/1"), kGroupId,
+      MakeTabSpecifics("tab title 1", GURL("https://9oo91e.qjz9zk/1"), kGroupId,
                        GenerateRandomUniquePosition()),
       kCollaborationId));
   change_list.push_back(CreateAddEntityChange(
-      MakeTabSpecifics("tab title 2", GURL("https://google.com/2"), kGroupId,
+      MakeTabSpecifics("tab title 2", GURL("https://9oo91e.qjz9zk/2"), kGroupId,
                        GenerateRandomUniquePosition()),
       kCollaborationId));
 
@@ -806,8 +806,8 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   // Expect both tabs to be a part of the group.
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
               UnorderedElementsAre(
-                  HasTabMetadata("tab title 1", "https://google.com/1"),
-                  HasTabMetadata("tab title 2", "https://google.com/2")));
+                  HasTabMetadata("tab title 1", "https://9oo91e.qjz9zk/1"),
+                  HasTabMetadata("tab title 2", "https://9oo91e.qjz9zk/2")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest,
@@ -854,7 +854,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
       base::Uuid::ParseLowercase(group_specifics.guid());
 
   sync_pb::SharedTabGroupDataSpecifics tab_to_update_specifics =
-      MakeTabSpecifics("tab title 1", GURL("https://google.com/1"), group_id,
+      MakeTabSpecifics("tab title 1", GURL("https://9oo91e.qjz9zk/1"), group_id,
                        GenerateRandomUniquePosition());
 
   syncer::EntityChangeList change_list;
@@ -863,7 +863,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   change_list.push_back(
       CreateAddEntityChange(tab_to_update_specifics, kCollaborationId));
   change_list.push_back(CreateAddEntityChange(
-      MakeTabSpecifics("tab title 2", GURL("https://google.com/2"),
+      MakeTabSpecifics("tab title 2", GURL("https://9oo91e.qjz9zk/2"),
                        /*group_id=*/group_id, GenerateRandomUniquePosition()),
       kCollaborationId));
 
@@ -879,8 +879,8 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   ASSERT_EQ(model()->Count(), 1);
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
               UnorderedElementsAre(
-                  HasTabMetadata("updated title", "https://google.com/1"),
-                  HasTabMetadata("tab title 2", "https://google.com/2")));
+                  HasTabMetadata("updated title", "https://9oo91e.qjz9zk/1"),
+                  HasTabMetadata("tab title 2", "https://9oo91e.qjz9zk/2")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest,
@@ -916,10 +916,10 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   SavedTabGroup group(u"group title", tab_groups::TabGroupColorId::kBlue,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
-  SavedTabGroupTab tab_to_delete(GURL("https://google.com/1"), u"title 1",
+  SavedTabGroupTab tab_to_delete(GURL("https://9oo91e.qjz9zk/1"), u"title 1",
                                  group.saved_guid(), /*position=*/std::nullopt);
   group.AddTabLocally(tab_to_delete);
-  group.AddTabLocally(SavedTabGroupTab(GURL("https://google.com/2"), u"title 2",
+  group.AddTabLocally(SavedTabGroupTab(GURL("https://9oo91e.qjz9zk/2"), u"title 2",
                                        group.saved_guid(),
                                        /*position=*/std::nullopt));
   model()->AddedLocally(group);
@@ -932,7 +932,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   ASSERT_EQ(model()->Count(), 1);
   EXPECT_THAT(
       model()->saved_tab_groups().front().saved_tabs(),
-      UnorderedElementsAre(HasTabMetadata("title 2", "https://google.com/2")));
+      UnorderedElementsAre(HasTabMetadata("title 2", "https://9oo91e.qjz9zk/2")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldCheckValidEntities) {
@@ -978,9 +978,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldNotifyObserversOnDisableSync) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk", u"tab 2", group.saved_guid(), /*position=*/1);
 
   model()->AddedLocally(group);
   model()->AddTabToGroupLocally(group.saved_guid(), tab1);
@@ -1012,9 +1012,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReturnGroupDataForCommit) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk", u"tab 2", group.saved_guid(), /*position=*/1);
 
   model()->AddedLocally(group);
   model()->AddTabToGroupLocally(group.saved_guid(), tab1);
@@ -1037,9 +1037,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReturnTabDataForCommit) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
 
   model()->AddedLocally(group);
   model()->AddTabToGroupLocally(group.saved_guid(), tab1);
@@ -1054,8 +1054,8 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReturnTabDataForCommit) {
   EXPECT_THAT(
       entity_data_list,
       UnorderedElementsAre(
-          HasTabEntityData("tab 2", "http://google.com/2", "collaboration"),
-          HasTabEntityData("tab 1", "http://google.com/1", "collaboration")));
+          HasTabEntityData("tab 2", "http://9oo91e.qjz9zk/2", "collaboration"),
+          HasTabEntityData("tab 1", "http://9oo91e.qjz9zk/1", "collaboration")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest, ReturnUnsupportedURLForCommit) {
@@ -1085,9 +1085,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReturnAllDataForDebugging) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
 
   model()->AddedLocally(group);
   model()->AddTabToGroupLocally(group.saved_guid(), tab1);
@@ -1101,8 +1101,8 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReturnAllDataForDebugging) {
   EXPECT_THAT(
       entity_data_list,
       UnorderedElementsAre(
-          HasTabEntityData("tab 2", "http://google.com/2", "collaboration"),
-          HasTabEntityData("tab 1", "http://google.com/1", "collaboration"),
+          HasTabEntityData("tab 2", "http://9oo91e.qjz9zk/2", "collaboration"),
+          HasTabEntityData("tab 1", "http://9oo91e.qjz9zk/1", "collaboration"),
           HasGroupEntityData("title", sync_pb::SharedTabGroup_Color_GREY,
                              "collaboration")));
 }
@@ -1118,21 +1118,21 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncNewGroupWithTabs) {
   group.SetOriginatingTabGroupGuid(kOriginatingSavedTabGroupGuid,
                                    /*use_originating_tab_group_guid=*/true);
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
 
   group.AddTabLocally(tab1);
   group.AddTabLocally(tab2);
 
   EXPECT_CALL(mock_processor(),
               Put(_,
-                  Pointee(HasTabEntityData("tab 2", "http://google.com/2",
+                  Pointee(HasTabEntityData("tab 2", "http://9oo91e.qjz9zk/2",
                                            "collaboration")),
                   _));
   EXPECT_CALL(mock_processor(),
               Put(_,
-                  Pointee(HasTabEntityData("tab 1", "http://google.com/1",
+                  Pointee(HasTabEntityData("tab 1", "http://9oo91e.qjz9zk/1",
                                            "collaboration")),
                   _));
   EXPECT_CALL(mock_processor(),
@@ -1158,9 +1158,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncUpdatedGroupMetadata) {
                       test::GenerateRandomTabGroupID());
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
 
   group.AddTabLocally(tab1);
   group.AddTabLocally(tab2);
@@ -1193,7 +1193,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncNewLocalTab) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
 
   group.AddTabLocally(tab);
   model()->AddedLocally(group);
@@ -1201,7 +1201,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncNewLocalTab) {
   ASSERT_EQ(model()->Get(group.saved_guid())->saved_tabs().size(), 1u);
 
   SavedTabGroupTab new_tab = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"new tab", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"new tab", group.saved_guid(), /*position=*/1);
 
   syncer::EntityData captured_entity_data;
   EXPECT_CALL(mock_processor(), Put)
@@ -1214,7 +1214,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncNewLocalTab) {
 
   EXPECT_THAT(
       captured_entity_data,
-      HasTabEntityData("new tab", "http://google.com/2", "collaboration"));
+      HasTabEntityData("new tab", "http://9oo91e.qjz9zk/2", "collaboration"));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncRemovedLocalTab) {
@@ -1224,9 +1224,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncRemovedLocalTab) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab_to_remove =
-      test::CreateSavedTabGroupTab("http://google.com/2", u"tab to remove",
+      test::CreateSavedTabGroupTab("http://9oo91e.qjz9zk/2", u"tab to remove",
                                    group.saved_guid(), /*position=*/1);
 
   group.AddTabLocally(tab1);
@@ -1248,9 +1248,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncUpdatedLocalTab) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab_to_update = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
 
   group.AddTabLocally(tab1);
   group.AddTabLocally(tab_to_update);
@@ -1265,13 +1265,13 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncUpdatedLocalTab) {
                          std::unique_ptr<syncer::EntityData> entity_data) {
             captured_entity_data = std::move(*entity_data);
           }));
-  tab_to_update.SetURL(GURL("http://google.com/updated"));
+  tab_to_update.SetURL(GURL("http://9oo91e.qjz9zk/updated"));
   tab_to_update.SetTitle(u"updated tab");
   model()->UpdateTabInGroup(group.saved_guid(), tab_to_update,
                             /*notify_observers=*/true);
 
   EXPECT_THAT(captured_entity_data,
-              HasTabEntityData("updated tab", "http://google.com/updated",
+              HasTabEntityData("updated tab", "http://9oo91e.qjz9zk/updated",
                                "collaboration"));
 }
 
@@ -1282,9 +1282,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldSendToSyncRemovedLocalGroup) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
 
   group.AddTabLocally(tab1);
   group.AddTabLocally(tab2);
@@ -1311,10 +1311,10 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReloadDataOnBrowserRestart) {
   group.SetCollaborationId(kCollaborationId);
   group.SetUpdatedByAttribution(kDefaultGaiaId);
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   tab1.SetUpdatedByAttribution(kDefaultGaiaId);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
   tab2.SetUpdatedByAttribution(kDefaultGaiaId);
 
   group.AddTabLocally(tab1);
@@ -1339,8 +1339,8 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReloadDataOnBrowserRestart) {
               UnorderedElementsAre(
                   HasSharedAttribution(kDefaultGaiaId, kDefaultGaiaId)));
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 1", "http://google.com/1"),
-                          HasTabMetadata("tab 2", "http://google.com/2")));
+              ElementsAre(HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2")));
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
               Each(HasSharedAttribution(kDefaultGaiaId, kDefaultGaiaId)));
 }
@@ -1357,7 +1357,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   group.SetCollaborationId(kCollaborationId);
   group.SetUpdatedByAttribution(kDefaultGaiaId);
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   tab1.SetUpdatedByAttribution(kDefaultGaiaId);
   group.AddTabLocally(tab1);
 
@@ -1380,7 +1380,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
 
   const SavedTabGroup* loaded_group = model()->Get(group.saved_guid());
   EXPECT_THAT(loaded_group->saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 1", "http://google.com/1")));
+              ElementsAre(HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1")));
 
   // Local group ID should have been cleared after restart.
   EXPECT_FALSE(loaded_group->local_group_id().has_value());
@@ -1397,7 +1397,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
 
   loaded_group = model()->Get(group.saved_guid());
   EXPECT_THAT(loaded_group->saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 1", "http://google.com/1")));
+              ElementsAre(HasTabMetadata("tab 1", "http://9oo91e.qjz9zk/1")));
 
   // Local group ID should not be cleared after restart on supported platforms.
   EXPECT_EQ(AreLocalIdsPersisted(), loaded_group->local_group_id().has_value());
@@ -1414,7 +1414,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
 
   // Verify that tabs without unique position returns default proto.
   *specifics.mutable_shared_tab_group_data() =
-      MakeTabSpecifics("title", GURL("https://google.com/1"),
+      MakeTabSpecifics("title", GURL("https://9oo91e.qjz9zk/1"),
                        /*group_id=*/base::Uuid::GenerateRandomV4(),
                        GenerateRandomUniquePosition());
   specifics.mutable_shared_tab_group_data()
@@ -1454,9 +1454,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
   group.AddTabLocally(tab1);
   group.AddTabLocally(tab2);
 
@@ -1505,7 +1505,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   sync_pb::UniquePosition unique_position =
       GenerateRandomUniquePosition().ToProto();
   SavedTabGroupTab new_tab = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"new tab", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"new tab", group.saved_guid(), /*position=*/0);
   EXPECT_CALL(mock_processor(),
               UniquePositionForInitialEntity(HasClientTagHashForTab(new_tab)))
       .WillOnce(Return(unique_position));
@@ -1525,7 +1525,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab", group.saved_guid(), /*position=*/0);
   group.AddTabLocally(tab);
   model()->AddedLocally(group);
 
@@ -1533,7 +1533,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   sync_pb::UniquePosition unique_position =
       GenerateRandomUniquePosition().ToProto();
   SavedTabGroupTab new_tab = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"new tab", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/2", u"new tab", group.saved_guid(), /*position=*/0);
   EXPECT_CALL(mock_processor(),
               UniquePositionBefore(StorageKeyForTab(tab),
                                    HasClientTagHashForTab(new_tab)))
@@ -1562,7 +1562,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab", group.saved_guid(), /*position=*/0);
   group.AddTabLocally(tab);
   model()->AddedLocally(group);
 
@@ -1570,7 +1570,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   sync_pb::UniquePosition unique_position =
       GenerateRandomUniquePosition().ToProto();
   SavedTabGroupTab new_tab = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"new tab", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"new tab", group.saved_guid(), /*position=*/1);
   EXPECT_CALL(mock_processor(),
               UniquePositionAfter(StorageKeyForTab(tab),
                                   HasClientTagHashForTab(new_tab)))
@@ -1599,9 +1599,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(CollaborationId("collaboration"));
   SavedTabGroupTab tab_before = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab before", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab before", group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab_after = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab after", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab after", group.saved_guid(), /*position=*/1);
   group.AddTabLocally(tab_before);
   group.AddTabLocally(tab_after);
   model()->AddedLocally(group);
@@ -1610,7 +1610,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   sync_pb::UniquePosition unique_position =
       GenerateRandomUniquePosition().ToProto();
   SavedTabGroupTab new_tab = test::CreateSavedTabGroupTab(
-      "http://google.com/3", u"new tab", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/3", u"new tab", group.saved_guid(), /*position=*/1);
   EXPECT_CALL(mock_processor(),
               UniquePositionBetween(StorageKeyForTab(tab_before),
                                     StorageKeyForTab(tab_after),
@@ -1644,10 +1644,10 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
   SavedTabGroupTab tab_to_move =
-      test::CreateSavedTabGroupTab("http://google.com/1", u"tab to move",
+      test::CreateSavedTabGroupTab("http://9oo91e.qjz9zk/1", u"tab to move",
                                    group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab_2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group.saved_guid(), /*position=*/1);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group.saved_guid(), /*position=*/1);
   group.AddTabLocally(tab_to_move);
   group.AddTabLocally(tab_2);
   model()->AddedLocally(group);
@@ -1672,8 +1672,8 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
 
   EXPECT_THAT(
       model()->saved_tab_groups().front().saved_tabs(),
-      ElementsAre(HasTabMetadata("tab 2", "http://google.com/2"),
-                  HasTabMetadata("tab to move", "http://google.com/1")));
+      ElementsAre(HasTabMetadata("tab 2", "http://9oo91e.qjz9zk/2"),
+                  HasTabMetadata("tab to move", "http://9oo91e.qjz9zk/1")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldUpdatePositionOnRemoteUpdate) {
@@ -1688,7 +1688,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldUpdatePositionOnRemoteUpdate) {
   // the beginning, to the end and in the middle.
   for (size_t i = 0; i < 3; ++i) {
     group.AddTabLocally(test::CreateSavedTabGroupTab(
-        "https://google.com/" + base::NumberToString(i),
+        "https://9oo91e.qjz9zk/" + base::NumberToString(i),
         u"tab " + base::NumberToString16(i), group.saved_guid(),
         /*position=*/i));
   }
@@ -1696,14 +1696,14 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldUpdatePositionOnRemoteUpdate) {
   model()->AddedLocally(group);
 
   ASSERT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 0", "https://google.com/0"),
-                          HasTabMetadata("tab 1", "https://google.com/1"),
-                          HasTabMetadata("tab 2", "https://google.com/2")));
+              ElementsAre(HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0"),
+                          HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2")));
 
   // Use "tab 1" for the following remote updates.
   base::Uuid tab_guid_to_update = group.saved_tabs()[1].saved_tab_guid();
   sync_pb::SharedTabGroupDataSpecifics tab_1_specifics = MakeTabSpecifics(
-      "tab 1", GURL("https://google.com/1"),
+      "tab 1", GURL("https://9oo91e.qjz9zk/1"),
       /*group_id=*/group.saved_guid(), GenerateRandomUniquePosition());
   tab_1_specifics.set_guid(tab_guid_to_update.AsLowercaseString());
 
@@ -1715,9 +1715,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldUpdatePositionOnRemoteUpdate) {
       CreateUpdateEntityChange(tab_1_specifics, kCollaborationId));
 
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 0", "https://google.com/0"),
-                          HasTabMetadata("tab 2", "https://google.com/2"),
-                          HasTabMetadata("tab 1", "https://google.com/1")));
+              ElementsAre(HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0"),
+                          HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2"),
+                          HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1")));
 
   // Move "tab 1" to the beginning, before "tab 0".
   UpdateAndMockUniquePositionForTabSpecifics(
@@ -1727,9 +1727,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldUpdatePositionOnRemoteUpdate) {
       CreateUpdateEntityChange(tab_1_specifics, kCollaborationId));
 
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 1", "https://google.com/1"),
-                          HasTabMetadata("tab 0", "https://google.com/0"),
-                          HasTabMetadata("tab 2", "https://google.com/2")));
+              ElementsAre(HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0"),
+                          HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2")));
 
   // Move "tab 1" in the middle, between "tab 0" and "tab 2".
   UpdateAndMockUniquePositionForTabSpecifics(
@@ -1740,9 +1740,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldUpdatePositionOnRemoteUpdate) {
       CreateUpdateEntityChange(tab_1_specifics, kCollaborationId));
 
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 0", "https://google.com/0"),
-                          HasTabMetadata("tab 1", "https://google.com/1"),
-                          HasTabMetadata("tab 2", "https://google.com/2")));
+              ElementsAre(HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0"),
+                          HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2")));
 
   // Keep "tab 1" in the middle, between "tab 0" and "tab 2".
   UpdateAndMockUniquePositionForTabSpecifics(
@@ -1753,9 +1753,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldUpdatePositionOnRemoteUpdate) {
       CreateUpdateEntityChange(tab_1_specifics, kCollaborationId));
 
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 0", "https://google.com/0"),
-                          HasTabMetadata("tab 1", "https://google.com/1"),
-                          HasTabMetadata("tab 2", "https://google.com/2")));
+              ElementsAre(HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0"),
+                          HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2")));
 }
 
 // This test verifies that the model remains stable from the tab positions POV
@@ -1773,25 +1773,25 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   // Create 3 local tabs and update only 2 of them (but without any moves).
   for (size_t i = 0; i < 3; ++i) {
     group.AddTabLocally(test::CreateSavedTabGroupTab(
-        "https://google.com/" + base::NumberToString(i),
+        "https://9oo91e.qjz9zk/" + base::NumberToString(i),
         u"tab " + base::NumberToString16(i), group.saved_guid(),
         /*position=*/i));
   }
   GenerateUniquePositionsForTabsInGroup(group);
   model()->AddedLocally(group);
   ASSERT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 0", "https://google.com/0"),
-                          HasTabMetadata("tab 1", "https://google.com/1"),
-                          HasTabMetadata("tab 2", "https://google.com/2")));
+              ElementsAre(HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0"),
+                          HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2")));
 
   EXPECT_CALL(mock_model_observer(), SavedTabGroupUpdatedFromSync)
       .Times(2)
       .WillRepeatedly(InvokeWithoutArgs([this]() {
         // Verify that tab updates do not reorder them within a group.
         EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-                    ElementsAre(HasTabUrl("https://google.com/0"),
-                                HasTabUrl("https://google.com/1"),
-                                HasTabUrl("https://google.com/2")));
+                    ElementsAre(HasTabUrl("https://9oo91e.qjz9zk/0"),
+                                HasTabUrl("https://9oo91e.qjz9zk/1"),
+                                HasTabUrl("https://9oo91e.qjz9zk/2")));
       }));
 
   // Apply updates for the 2 first tabs keeping their unique positions. Keep tab
@@ -1809,9 +1809,9 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   // Verify that the order hasn't changed but updates were applied.
   ASSERT_THAT(
       model()->saved_tab_groups().front().saved_tabs(),
-      ElementsAre(HasTabMetadata("updated tab 0", "https://google.com/0"),
-                  HasTabMetadata("updated tab 1", "https://google.com/1"),
-                  HasTabMetadata("tab 2", "https://google.com/2")));
+      ElementsAre(HasTabMetadata("updated tab 0", "https://9oo91e.qjz9zk/0"),
+                  HasTabMetadata("updated tab 1", "https://9oo91e.qjz9zk/1"),
+                  HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest,
@@ -1827,7 +1827,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   // is deleted, tab 1 is moved, tab 2 stays intact.
   for (size_t i = 0; i < 3; ++i) {
     group.AddTabLocally(test::CreateSavedTabGroupTab(
-        "https://google.com/" + base::NumberToString(i),
+        "https://9oo91e.qjz9zk/" + base::NumberToString(i),
         u"tab " + base::NumberToString16(i), group.saved_guid(),
         /*position=*/i));
   }
@@ -1835,14 +1835,14 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   model()->AddedLocally(group);
 
   ASSERT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 0", "https://google.com/0"),
-                          HasTabMetadata("tab 1", "https://google.com/1"),
-                          HasTabMetadata("tab 2", "https://google.com/2")));
+              ElementsAre(HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0"),
+                          HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2")));
 
   // Move tab 1 to the end, and remove tab 0.
   base::Uuid tab_guid_to_update = group.saved_tabs()[1].saved_tab_guid();
   sync_pb::SharedTabGroupDataSpecifics tab_1_specifics = MakeTabSpecifics(
-      "tab 1", GURL("https://google.com/1"),
+      "tab 1", GURL("https://9oo91e.qjz9zk/1"),
       /*group_id=*/group.saved_guid(), GenerateRandomUniquePosition());
   tab_1_specifics.set_guid(tab_guid_to_update.AsLowercaseString());
 
@@ -1864,8 +1864,8 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                                         std::move(change_list));
 
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 2", "https://google.com/2"),
-                          HasTabMetadata("tab 1", "https://google.com/1")));
+              ElementsAre(HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2"),
+                          HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest, UpdateExistingTabWithUnsupportedURL) {
@@ -1878,7 +1878,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, UpdateExistingTabWithUnsupportedURL) {
       base::Uuid::ParseLowercase(group_specifics.guid());
 
   sync_pb::SharedTabGroupDataSpecifics tab_to_update_specifics =
-      MakeTabSpecifics("tab title 1", GURL("https://google.com/1"), group_id,
+      MakeTabSpecifics("tab title 1", GURL("https://9oo91e.qjz9zk/1"), group_id,
                        GenerateRandomUniquePosition());
 
   syncer::EntityChangeList change_list;
@@ -1901,7 +1901,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, UpdateExistingTabWithUnsupportedURL) {
   ASSERT_EQ(model()->Count(), 1);
   EXPECT_THAT(
       model()->saved_tab_groups().front().saved_tabs(),
-      ElementsAre(HasTabMetadata("tab title 1", "https://google.com/1")));
+      ElementsAre(HasTabMetadata("tab title 1", "https://9oo91e.qjz9zk/1")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest,
@@ -1914,13 +1914,13 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
   group.AddTabLocally(test::CreateSavedTabGroupTab(
-      "https://google.com/0", u"tab 0", group.saved_guid(), /*position=*/0));
+      "https://9oo91e.qjz9zk/0", u"tab 0", group.saved_guid(), /*position=*/0));
 
   GenerateUniquePositionsForTabsInGroup(group);
   model()->AddedLocally(group);
 
   ASSERT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 0", "https://google.com/0")));
+              ElementsAre(HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0")));
 
   // Delete the tab from sync. It should result in creating a pending NTP which
   // is never synced.
@@ -1961,7 +1961,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldAssignLocalGroupId) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
   group.AddTabLocally(test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab", group.saved_guid(), /*position=*/0));
+      "http://9oo91e.qjz9zk/1", u"tab", group.saved_guid(), /*position=*/0));
   model()->AddedLocally(group);
 
   LocalTabGroupID local_group_id = test::GenerateRandomTabGroupID();
@@ -2000,7 +2000,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
   group.AddTabLocally(test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab", group.saved_guid(), /*position=*/0));
+      "http://9oo91e.qjz9zk/1", u"tab", group.saved_guid(), /*position=*/0));
   model()->AddedLocally(group);
 
   sync_pb::SharedTabGroupDataSpecifics group_update_specifics =
@@ -2012,7 +2012,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
             std::nullopt);
 
   sync_pb::SharedTabGroupDataSpecifics tab_update_specifics = MakeTabSpecifics(
-      "tab", GURL("http://google.com/1"),
+      "tab", GURL("http://9oo91e.qjz9zk/1"),
       /*group_id=*/group.saved_guid(), GenerateRandomUniquePosition());
   tab_update_specifics.set_guid(
       group.saved_tabs()[0].saved_tab_guid().AsLowercaseString());
@@ -2091,7 +2091,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
   SavedTabGroupTab tab = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab", group.saved_guid(), /*position=*/0);
   group.AddTabLocally(tab);
 
   EXPECT_CALL(mock_processor(),
@@ -2220,7 +2220,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   group.SetUpdatedByAttribution(kUpdatedBy1);
 
   SavedTabGroupTab tab = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab", group.saved_guid(), /*position=*/0);
   tab.SetCreatedByAttribution(kDefaultGaiaId);
   tab.SetUpdatedByAttribution(kUpdatedBy1);
   group.AddTabLocally(tab);
@@ -2249,13 +2249,13 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldKeepGroupWhenAllTabsAreUpdated) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(kCollaborationId);
   SavedTabGroupTab tab = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"Tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"Tab 1", group.saved_guid(), /*position=*/0);
   group.AddTabLocally(tab);
   model()->AddedLocally(group);
 
   // Remote update replaces the existing tab with a new one.
   sync_pb::SharedTabGroupDataSpecifics new_tab_specifics =
-      MakeTabSpecifics("Tab 2", GURL("http://google.com/2"), group.saved_guid(),
+      MakeTabSpecifics("Tab 2", GURL("http://9oo91e.qjz9zk/2"), group.saved_guid(),
                        GenerateRandomUniquePosition());
   syncer::EntityChangeList change_list;
   change_list.push_back(CreateDeleteEntityChange(StorageKeyForTab(tab)));
@@ -2270,7 +2270,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldKeepGroupWhenAllTabsAreUpdated) {
       ElementsAre(HasSharedGroupMetadata(
           "title", tab_groups::TabGroupColorId::kGrey, kCollaborationId)));
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("Tab 2", "http://google.com/2")));
+              ElementsAre(HasTabMetadata("Tab 2", "http://9oo91e.qjz9zk/2")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldNotifyWhenCommittedNewTabGroup) {
@@ -2282,10 +2282,10 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldNotifyWhenCommittedNewTabGroup) {
   SavedTabGroup shared_group =
       saved_group.CloneAsSharedTabGroup(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 =
-      test::CreateSavedTabGroupTab("http://google.com/1", u"tab 1",
+      test::CreateSavedTabGroupTab("http://9oo91e.qjz9zk/1", u"tab 1",
                                    shared_group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 =
-      test::CreateSavedTabGroupTab("http://google.com/2", u"tab 2",
+      test::CreateSavedTabGroupTab("http://9oo91e.qjz9zk/2", u"tab 2",
                                    shared_group.saved_guid(), /*position=*/1);
   shared_group.AddTabLocally(tab1);
   shared_group.AddTabLocally(tab2);
@@ -2328,10 +2328,10 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   SavedTabGroup shared_group =
       saved_group.CloneAsSharedTabGroup(CollaborationId("collaboration"));
   SavedTabGroupTab tab1 =
-      test::CreateSavedTabGroupTab("http://google.com/1", u"tab 1",
+      test::CreateSavedTabGroupTab("http://9oo91e.qjz9zk/1", u"tab 1",
                                    shared_group.saved_guid(), /*position=*/0);
   SavedTabGroupTab tab2 =
-      test::CreateSavedTabGroupTab("http://google.com/2", u"tab 2",
+      test::CreateSavedTabGroupTab("http://9oo91e.qjz9zk/2", u"tab 2",
                                    shared_group.saved_guid(), /*position=*/1);
   shared_group.AddTabLocally(tab1);
   shared_group.AddTabLocally(tab2);
@@ -2358,7 +2358,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReturnTabsMissingGroups) {
   ASSERT_TRUE(InitializeBridgeAndModel());
 
   sync_pb::SharedTabGroupDataSpecifics tab_specifics =
-      MakeTabSpecifics("tab title", GURL("http://google.com/1"),
+      MakeTabSpecifics("tab title", GURL("http://9oo91e.qjz9zk/1"),
                        kMissingGroupGuid, GenerateRandomUniquePosition());
 
   syncer::EntityChangeList change_list;
@@ -2372,7 +2372,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReturnTabsMissingGroups) {
 
   EXPECT_THAT(entity_data_list,
               UnorderedElementsAre(HasTabEntityDataWithVersion(
-                  "tab title", "http://google.com/1", kCollaborationId, 0)));
+                  "tab title", "http://9oo91e.qjz9zk/1", kCollaborationId, 0)));
 
   // Simulate browser restart and verify that the tab missing group is loaded.
   StoreMetadataAndReset();
@@ -2385,7 +2385,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, ShouldReturnTabsMissingGroups) {
       ExtractEntityDataFromBatch(bridge()->GetAllDataForDebugging());
   EXPECT_THAT(entity_data_list,
               UnorderedElementsAre(HasTabEntityDataWithVersion(
-                  "tab title", "http://google.com/1", kCollaborationId, 0)));
+                  "tab title", "http://9oo91e.qjz9zk/1", kCollaborationId, 0)));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest, UntrackEntitiesForCollaboration) {
@@ -2396,7 +2396,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, UntrackEntitiesForCollaboration) {
                       /*urls=*/{}, /*position=*/std::nullopt);
   group.SetCollaborationId(collaboration);
   SavedTabGroupTab tab1 = test::CreateSavedTabGroupTab(
-      "http://google.com/1", u"tab 1", group.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/1", u"tab 1", group.saved_guid(), /*position=*/0);
 
   group.AddTabLocally(tab1);
   model()->AddedLocally(group);
@@ -2405,7 +2405,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest, UntrackEntitiesForCollaboration) {
                        /*urls=*/{}, /*position=*/std::nullopt);
   group2.SetCollaborationId(CollaborationId("collaboration2"));
   SavedTabGroupTab tab2 = test::CreateSavedTabGroupTab(
-      "http://google.com/2", u"tab 2", group2.saved_guid(), /*position=*/0);
+      "http://9oo91e.qjz9zk/2", u"tab 2", group2.saved_guid(), /*position=*/0);
   model()->AddedLocally(group2);
 
   StoreSharedSyncMetadataBasedOnModel();
@@ -2451,7 +2451,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
 
   // Add a tab missing group remotely.
   sync_pb::SharedTabGroupDataSpecifics tab_specifics =
-      MakeTabSpecifics("tab title", GURL("http://google.com/1"),
+      MakeTabSpecifics("tab title", GURL("http://9oo91e.qjz9zk/1"),
                        kMissingGroupGuid, GenerateRandomUniquePosition());
   tab_specifics.set_version(999);
 
@@ -2464,7 +2464,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   // Verify that the model is still empty but the tab missing group is stored.
   ASSERT_THAT(entity_data_list,
               UnorderedElementsAre(HasTabEntityDataWithVersion(
-                  "tab title", "http://google.com/1", kCollaborationId, 999)));
+                  "tab title", "http://9oo91e.qjz9zk/1", kCollaborationId, 999)));
   ASSERT_THAT(model()->saved_tab_groups(), IsEmpty());
 
   // Add the missing group entry remotely.
@@ -2480,7 +2480,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
                   "group title", tab_groups::TabGroupColorId::kCyan,
                   kCollaborationId)));
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab title", "http://google.com/1")));
+              ElementsAre(HasTabMetadata("tab title", "http://9oo91e.qjz9zk/1")));
 }
 
 TEST_F(SharedTabGroupDataSyncBridgeTest,
@@ -2539,7 +2539,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
       remote_tab_specifics.mutable_shared_tab_group_data();
   tab_specifics->set_guid("guid");
   tab_specifics->set_update_time_windows_epoch_micros(1234567890);
-  tab_specifics->mutable_tab()->set_url("http://google.com/1");
+  tab_specifics->mutable_tab()->set_url("http://9oo91e.qjz9zk/1");
   tab_specifics->mutable_tab()->set_title("title");
   tab_specifics->mutable_tab()->set_shared_tab_group_guid("group_guid");
   *tab_specifics->mutable_tab()->mutable_unique_position() =
@@ -2557,7 +2557,7 @@ TEST_F(SharedTabGroupDataSyncBridgeTest,
   sync_pb::test_utils::SharedTabGroupDataSpecifics extended_tab_specifics;
   extended_tab_specifics.set_guid("guid");
   extended_tab_specifics.set_update_time_windows_epoch_micros(1234567890);
-  extended_tab_specifics.mutable_tab()->set_url("http://google.com/1");
+  extended_tab_specifics.mutable_tab()->set_url("http://9oo91e.qjz9zk/1");
   extended_tab_specifics.mutable_tab()->set_title("title");
   extended_tab_specifics.mutable_tab()->set_shared_tab_group_guid("group_guid");
   *extended_tab_specifics.mutable_tab()->mutable_unique_position() =
@@ -2735,7 +2735,7 @@ TEST_P(SharedTabGroupDataSyncBridgeRemoteUpdateOrderTest,
   for (size_t i = 0; i < kNumTabsForOrderTest; ++i) {
     sync_pb::SharedTabGroupDataSpecifics tab_specifics =
         MakeTabSpecifics("tab " + base::NumberToString(i),
-                         GURL("https://google.com/" + base::NumberToString(i)),
+                         GURL("https://9oo91e.qjz9zk/" + base::NumberToString(i)),
                          /*group_id=*/group.saved_guid(), next_unique_position);
     ON_CALL(mock_processor(),
             GetUniquePositionForStorageKey(tab_specifics.guid()))
@@ -2754,11 +2754,11 @@ TEST_P(SharedTabGroupDataSyncBridgeRemoteUpdateOrderTest,
 
   // Expect the tabs added in the correct order.
   EXPECT_THAT(model()->saved_tab_groups().front().saved_tabs(),
-              ElementsAre(HasTabMetadata("tab 0", "https://google.com/0"),
-                          HasTabMetadata("tab 1", "https://google.com/1"),
-                          HasTabMetadata("tab 2", "https://google.com/2"),
-                          HasTabMetadata("tab 3", "https://google.com/3"),
-                          HasTabMetadata("tab 4", "https://google.com/4")));
+              ElementsAre(HasTabMetadata("tab 0", "https://9oo91e.qjz9zk/0"),
+                          HasTabMetadata("tab 1", "https://9oo91e.qjz9zk/1"),
+                          HasTabMetadata("tab 2", "https://9oo91e.qjz9zk/2"),
+                          HasTabMetadata("tab 3", "https://9oo91e.qjz9zk/3"),
+                          HasTabMetadata("tab 4", "https://9oo91e.qjz9zk/4")));
 }
 
 INSTANTIATE_TEST_SUITE_P(All,

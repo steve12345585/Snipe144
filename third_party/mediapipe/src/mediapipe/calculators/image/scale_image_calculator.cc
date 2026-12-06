@@ -108,7 +108,7 @@ void CropImageFrame(const ImageFrame& original, int col_start, int row_start,
 //   input_stream: "raw_frames"
 //   output_stream: "scaled_frames"
 //   node_options {
-//     [type.googleapis.com/mediapipe.ScaleImageCalculatorOptions] {
+//     [type.9oo91eapis.qjz9zk/mediapipe.ScaleImageCalculatorOptions] {
 //       target_width: 320
 //       target_height: 320
 //       preserve_aspect_ratio: true
@@ -129,7 +129,7 @@ void CropImageFrame(const ImageFrame& original, int col_start, int row_start,
 //   output_stream: "FRAMES:srgb_frames"
 //   output_stream: "VIDEO_HEADER:srgb_frames_header"  # Independently Optional.
 //   node_options {
-//     [type.googleapis.com/mediapipe.ScaleImageCalculatorOptions] {
+//     [type.9oo91eapis.qjz9zk/mediapipe.ScaleImageCalculatorOptions] {
 //       target_width: 320
 //       target_height: 320
 //       preserve_aspect_ratio: true

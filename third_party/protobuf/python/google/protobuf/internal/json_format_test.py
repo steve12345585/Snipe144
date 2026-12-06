@@ -3,11 +3,11 @@
 #
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file or at
-# https://developers.google.com/open-source/licenses/bsd
+# https://developers.9oo91e.qjz9zk/open-source/licenses/bsd
 
 """Test for google.protobuf.json_format."""
 
-__author__ = 'jieluo@google.com (Jie Luo)'
+__author__ = 'jieluo@9oo91e.qjz9zk (Jie Luo)'
 
 import json
 import math
@@ -226,7 +226,7 @@ class JsonFormatTest(JsonFormatBase):
   def testJsonParseDictToAnyDoesNotAlterInput(self):
     orig_dict = {
         'int32Value': 20,
-        '@type': 'type.googleapis.com/proto3.TestMessage',
+        '@type': 'type.9oo91eapis.qjz9zk/proto3.TestMessage',
     }
     copied_dict = json.loads(json.dumps(orig_dict))
     parsed_message = any_pb2.Any()
@@ -759,15 +759,15 @@ class JsonFormatTest(JsonFormatBase):
         json.loads(
             '{\n'
             '  "repeatedValue": [ {\n'
-            '    "@type": "type.googleapis.com/proto3.MessageType",\n'
+            '    "@type": "type.9oo91eapis.qjz9zk/proto3.MessageType",\n'
             '    "value": 1234\n'
             '  }, {\n'
-            '    "@type": "type.googleapis.com/proto3.MessageType",\n'
+            '    "@type": "type.9oo91eapis.qjz9zk/proto3.MessageType",\n'
             '    "value": 5678\n'
             '  },\n'
             '  {}],\n'
             '  "value": {\n'
-            '    "@type": "type.googleapis.com/proto3.MessageType",\n'
+            '    "@type": "type.9oo91eapis.qjz9zk/proto3.MessageType",\n'
             '    "value": 1234\n'
             '  }\n'
             '}\n'
@@ -793,7 +793,7 @@ class JsonFormatTest(JsonFormatBase):
         )[0:68],
         '{\n'
         '  "value": {\n'
-        '    "@type": "type.googleapis.com/proto3.TestMessage"',
+        '    "@type": "type.9oo91eapis.qjz9zk/proto3.TestMessage"',
     )
 
   def testAnyMessageDescriptorPoolMissingType(self):
@@ -810,7 +810,7 @@ class JsonFormatTest(JsonFormatBase):
       )
     self.assertEqual(
         'Can not find message descriptor by type_url:'
-        ' type.googleapis.com/proto2_unittest.OneString',
+        ' type.9oo91eapis.qjz9zk/proto2_unittest.OneString',
         str(cm.exception),
     )
 
@@ -827,7 +827,7 @@ class JsonFormatTest(JsonFormatBase):
         ),
         json.loads(
             '{\n'
-            '  "@type": "type.googleapis.com/google.protobuf.Int32Value",\n'
+            '  "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Int32Value",\n'
             '  "value": 1234\n'
             '}\n'
         ),
@@ -845,7 +845,7 @@ class JsonFormatTest(JsonFormatBase):
         ),
         json.loads(
             '{\n'
-            '  "@type": "type.googleapis.com/google.protobuf.Timestamp",\n'
+            '  "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Timestamp",\n'
             '  "value": "1970-01-01T00:00:00Z"\n'
             '}\n'
         ),
@@ -863,7 +863,7 @@ class JsonFormatTest(JsonFormatBase):
         ),
         json.loads(
             '{\n'
-            '  "@type": "type.googleapis.com/google.protobuf.Duration",\n'
+            '  "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Duration",\n'
             '  "value": "1s"\n'
             '}\n'
         ),
@@ -882,7 +882,7 @@ class JsonFormatTest(JsonFormatBase):
         ),
         json.loads(
             '{\n'
-            '  "@type": "type.googleapis.com/google.protobuf.FieldMask",\n'
+            '  "@type": "type.9oo91eapis.qjz9zk/google.protobuf.FieldMask",\n'
             '  "value": "foo.bar,bar"\n'
             '}\n'
         ),
@@ -900,7 +900,7 @@ class JsonFormatTest(JsonFormatBase):
         ),
         json.loads(
             '{\n'
-            '  "@type": "type.googleapis.com/google.protobuf.Struct",\n'
+            '  "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Struct",\n'
             '  "value": {"name": "Jim"}\n'
             '}\n'
         ),
@@ -919,9 +919,9 @@ class JsonFormatTest(JsonFormatBase):
         ),
         json.loads(
             '{\n'
-            '  "@type": "type.googleapis.com/google.protobuf.Any",\n'
+            '  "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Any",\n'
             '  "value": {\n'
-            '    "@type": "type.googleapis.com/google.protobuf.Int32Value",\n'
+            '    "@type": "type.9oo91eapis.qjz9zk/google.protobuf.Int32Value",\n'
             '    "value": 5678\n'
             '  }\n'
             '}\n'
@@ -1189,7 +1189,7 @@ class JsonFormatTest(JsonFormatBase):
     text = (
         '{\n'
         '  "repeatedValue": [ {\n'
-        '    "@type": "type.googleapis.com/proto3.MessageType",\n'
+        '    "@type": "type.9oo91eapis.qjz9zk/proto3.MessageType",\n'
         '    "unknownName": 1\n'
         '  }]\n'
         '}\n'
@@ -1527,7 +1527,7 @@ class JsonFormatTest(JsonFormatBase):
 
   def testInvalidAny(self):
     message = any_pb2.Any()
-    text = '{"@type": "type.googleapis.com/google.protobuf.Int32Value"}'
+    text = '{"@type": "type.9oo91eapis.qjz9zk/google.protobuf.Int32Value"}'
     self.assertRaisesRegex(
         json_format.ParseError,
         "KeyError: 'value'",
@@ -1543,18 +1543,18 @@ class JsonFormatTest(JsonFormatBase):
         text,
         message,
     )
-    text = '{"@type": "type.googleapis.com/MessageNotExist", "value": 1234}'
+    text = '{"@type": "type.9oo91eapis.qjz9zk/MessageNotExist", "value": 1234}'
     self.assertRaisesRegex(
         json_format.ParseError,
         'Can not find message descriptor by type_url: '
-        'type.googleapis.com/MessageNotExist at Any',
+        'type.9oo91eapis.qjz9zk/MessageNotExist at Any',
         json_format.Parse,
         text,
         message,
     )
     # Only last part is to be used: b/25630112
     text = (
-        r'{"@type": "incorrect.googleapis.com/google.protobuf.Int32Value",'
+        r'{"@type": "incorrect.9oo91eapis.qjz9zk/google.protobuf.Int32Value",'
         r'"value": 1234}'
     )
     json_format.Parse(text, message)
@@ -1653,7 +1653,7 @@ class JsonFormatTest(JsonFormatBase):
     # Confirm that ParseDict does not raise ParseError with default pool
     js_dict = {
         'any_value': {
-            '@type': 'type.googleapis.com/proto3.MessageType',
+            '@type': 'type.9oo91eapis.qjz9zk/proto3.MessageType',
             'value': 1234,
         }
     }
@@ -1661,7 +1661,7 @@ class JsonFormatTest(JsonFormatBase):
     # Check ParseDict raises ParseError with empty pool
     js_dict = {
         'any_value': {
-            '@type': 'type.googleapis.com/proto3.MessageType',
+            '@type': 'type.9oo91eapis.qjz9zk/proto3.MessageType',
             'value': 1234,
         }
     }
@@ -1673,18 +1673,18 @@ class JsonFormatTest(JsonFormatBase):
     self.assertEqual(
         str(cm.exception),
         'Failed to parse any_value field: Can not find message descriptor by'
-        ' type_url: type.googleapis.com/proto3.MessageType at '
+        ' type_url: type.9oo91eapis.qjz9zk/proto3.MessageType at '
         'TestAny.any_value.',
     )
 
   def testParseDictNestedAnyDescriptorPoolMissingType(self):
     # Confirm that ParseDict nondestructive with empty pool
     js_dict = {
-        '@type': 'type.googleapis.com/google.protobuf.Any',
+        '@type': 'type.9oo91eapis.qjz9zk/google.protobuf.Any',
         'value': {
-            '@type': 'type.googleapis.com/proto2_unittest.TestAny',
+            '@type': 'type.9oo91eapis.qjz9zk/proto2_unittest.TestAny',
             'any_value': {
-                '@type': 'type.googleapis.com/UnknownMessageType',
+                '@type': 'type.9oo91eapis.qjz9zk/UnknownMessageType',
             },
         },
     }
@@ -1694,7 +1694,7 @@ class JsonFormatTest(JsonFormatBase):
     self.assertEqual(
         str(cm.exception),
         'Failed to parse any_value field: Can not find message descriptor by'
-        ' type_url: type.googleapis.com/UnknownMessageType at'
+        ' type_url: type.9oo91eapis.qjz9zk/UnknownMessageType at'
         ' Any.value.any_value.',
     )
     self.assertEqual(js_dict, js_dict_copy)

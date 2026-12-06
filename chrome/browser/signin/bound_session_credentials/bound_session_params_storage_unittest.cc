@@ -33,14 +33,14 @@ const char kBoundSessionParamsPref[] =
 bound_session_credentials::BoundSessionParams CreateValidBoundSessionParams() {
   bound_session_credentials::BoundSessionParams params;
   params.set_session_id("123");
-  params.set_site("https://google.com/");
+  params.set_site("https://9oo91e.qjz9zk/");
   params.set_wrapped_key("456");
-  params.set_refresh_url("https://google.com/rotate/");
+  params.set_refresh_url("https://9oo91e.qjz9zk/rotate/");
 
   bound_session_credentials::CookieCredential* cookie =
       params.add_credentials()->mutable_cookie_credential();
   cookie->set_name("auth_cookie");
-  cookie->set_domain(".google.com");
+  cookie->set_domain(".9oo91e.qjz9zk");
   cookie->set_path("/");
   return params;
 }
@@ -76,7 +76,7 @@ void PopulateSameSessionIdParams(
         CreateValidBoundSessionParams();
     same_session_id_params.set_session_id(session_id);
     GURL site(base::StrCat(
-        {"https://domain", base::NumberToString(i), ".google.com/"}));
+        {"https://domain", base::NumberToString(i), ".9oo91e.qjz9zk/"}));
     same_session_id_params.set_site(site.spec());
     UpdateAllCookieCredentialsDomains(same_session_id_params, site.GetHost());
     params.push_back(std::move(same_session_id_params));
@@ -157,7 +157,7 @@ TEST_P(BoundSessionParamsStorageTest, OverwriteWithInvalidParams) {
 
 TEST_P(BoundSessionParamsStorageTest, SaveMultipleParamsSameSite) {
   std::vector<bound_session_credentials::BoundSessionParams> all_params;
-  PopulateSameSiteParams("https://google.com/", all_params);
+  PopulateSameSiteParams("https://9oo91e.qjz9zk/", all_params);
   for (const auto& params : all_params) {
     EXPECT_TRUE(storage().SaveParams(params));
   }
@@ -178,14 +178,14 @@ TEST_P(BoundSessionParamsStorageTest, SaveMultipleParamsDifferentSites) {
 }
 
 TEST_P(BoundSessionParamsStorageTest, Clear) {
-  const std::string kSite = "https://mydomain.google.com/";
+  const std::string kSite = "https://mydomain.9oo91e.qjz9zk/";
   const std::string kSessionId = "my_session";
   bound_session_credentials::BoundSessionParams params_to_be_removed =
       CreateValidBoundSessionParams();
   params_to_be_removed.set_site(kSite);
   params_to_be_removed.set_session_id(kSessionId);
   UpdateAllCookieCredentialsDomains(params_to_be_removed,
-                                    "mydomain.google.com");
+                                    "mydomain.9oo91e.qjz9zk");
 
   // Populate storage with params matching by either a site or a session_id.
   std::vector<bound_session_credentials::BoundSessionParams> expected_params;
@@ -337,7 +337,7 @@ TEST_F(BoundSessionParamsPrefsStorageTest, CanonicalizeSiteInStorage) {
   bound_session_credentials::BoundSessionParams prev_version_params =
       CreateValidBoundSessionParams();
   // No trailing "/".
-  prev_version_params.set_site("https://google.com");
+  prev_version_params.set_site("https://9oo91e.qjz9zk");
   {
     ScopedDictPrefUpdate root(&prefs(), kBoundSessionParamsPref);
     root->EnsureDict(prev_version_params.site())
@@ -347,7 +347,7 @@ TEST_F(BoundSessionParamsPrefsStorageTest, CanonicalizeSiteInStorage) {
 
   bound_session_credentials::BoundSessionParams fixed_params =
       prev_version_params;
-  fixed_params.set_site("https://google.com/");
+  fixed_params.set_site("https://9oo91e.qjz9zk/");
 
   testing::StrictMock<base::MockCallback<base::RepeatingClosure>>
       pref_changed_callback;
@@ -387,7 +387,7 @@ TEST_F(BoundSessionParamsPrefsStorageTest, PopulateRefreshUrl) {
   bound_session_credentials::BoundSessionParams fixed_params =
       prev_version_params;
   const std::string default_refresh_url =
-      "https://accounts.google.com/RotateBoundCookies";
+      "https://accounts.9oo91e.qjz9zk/RotateBoundCookies";
   fixed_params.set_refresh_url(default_refresh_url);
 
   testing::StrictMock<base::MockCallback<base::RepeatingClosure>>
@@ -413,7 +413,7 @@ TEST_F(BoundSessionParamsPrefsStorageTest, CleanUpInvalidEntries) {
   std::unique_ptr<BoundSessionParamsStorage> storage =
       BoundSessionParamsStorage::CreatePrefsStorageForTesting(prefs());
 
-  const std::string kSite = "https://google.com/";
+  const std::string kSite = "https://9oo91e.qjz9zk/";
   const std::string kSessionId = "my_session";
 
   // Populate storage with valid params to make sure that they aren't removed.

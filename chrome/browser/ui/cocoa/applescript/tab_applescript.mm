@@ -57,7 +57,7 @@ void ResumeAppleEventAndSendReply(NSAppleEventManagerSuspensionID suspension_id,
 // Contains the temporary URL when a user creates a new folder/item with the URL
 // specified like:
 //
-//   make new tab with properties {URL:"http://google.com"}
+//   make new tab with properties {URL:"http://9oo91e.qjz9zk"}
 @property(nonatomic, copy) NSString* tempURL;
 
 - (bool)isJavaScriptEnabled;

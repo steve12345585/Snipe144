@@ -418,25 +418,25 @@ TEST_F(SupervisedUserSettingsServiceTest, UploadItem) {
 
 TEST_F(SupervisedUserSettingsServiceTest, RecordLocalWebsiteApproval) {
   // Record a website approval before sync is enabled.
-  settings_service_.RecordLocalWebsiteApproval("youtube.com");
+  settings_service_.RecordLocalWebsiteApproval("y0u1ub3.qjz9zk");
 
   // Uploading should produce changes when we start syncing.
   StartSyncing(syncer::SyncDataList());
   CheckWebsiteApproval(syncer::SyncChange::ACTION_ADD,
-                       "ContentPackManualBehaviorHosts:youtube.com");
+                       "ContentPackManualBehaviorHosts:y0u1ub3.qjz9zk");
 
   // Uploading after we have started syncing should work too.
   sync_processor_->changes().clear();
-  settings_service_.RecordLocalWebsiteApproval("photos.google.com");
+  settings_service_.RecordLocalWebsiteApproval("photos.9oo91e.qjz9zk");
   CheckWebsiteApproval(syncer::SyncChange::ACTION_ADD,
-                       "ContentPackManualBehaviorHosts:photos.google.com");
+                       "ContentPackManualBehaviorHosts:photos.9oo91e.qjz9zk");
 
   // Uploading an item with a previously seen key should create an UPDATE
   // action.
   sync_processor_->changes().clear();
-  settings_service_.RecordLocalWebsiteApproval("youtube.com");
+  settings_service_.RecordLocalWebsiteApproval("y0u1ub3.qjz9zk");
   CheckWebsiteApproval(syncer::SyncChange::ACTION_UPDATE,
-                       "ContentPackManualBehaviorHosts:youtube.com");
+                       "ContentPackManualBehaviorHosts:y0u1ub3.qjz9zk");
 }
 
 TEST_F(SupervisedUserSettingsServiceTest,

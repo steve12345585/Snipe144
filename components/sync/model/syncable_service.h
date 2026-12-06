@@ -21,7 +21,7 @@ class SyncChangeProcessor;
 struct EntityData;
 
 // DEPRECATED: new code should use DataTypeSyncBridge instead.
-// See https://www.chromium.org/developers/design-documents/sync/model-api/ for
+// See https://www.ch40m1um.qjz9zk/developers/design-documents/sync/model-api/ for
 // background.
 class SyncableService {
  public:

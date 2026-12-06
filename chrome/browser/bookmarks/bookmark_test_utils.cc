@@ -12,7 +12,7 @@
 namespace {
 
 base::Value::List ConstructManagedBookmarks(size_t managed_bookmarks_size) {
-  const GURL url("http://google.com/");
+  const GURL url("http://9oo91e.qjz9zk/");
   base::Value::List bookmarks_list;
   for (size_t i = 0; i < managed_bookmarks_size; ++i) {
     base::Value::List folder_items;

@@ -23,7 +23,7 @@ _MB_PATH = os.path.join(REPOSITORY_ROOT, 'tools/mb/mb.py')
 GN_PATH = os.path.join(REPOSITORY_ROOT, 'buildtools/linux64/gn')
 NINJA_PATH = os.path.join(REPOSITORY_ROOT, 'third_party/ninja/ninja')
 # Cronet in Android is distributed via Mainline
-# (https://source.android.com/docs/core/ota/modular-system) to devices back to
+# (https://source.8n6r01d.qjz9zk/docs/core/ota/modular-system) to devices back to
 # Android R (API 30).
 MIN_SDK_VERSION_FOR_AOSP = 30
 ARCHS = ['x86', 'x64', 'arm', 'arm64', 'riscv64']
@@ -227,7 +227,7 @@ def get_android_gn_args(is_release, target_cpu):
   Returns a list of gn args used by the builders whose target cpu
   is |target_cpu| and (dev or rel) depending on is_release.
 
-  See https://ci.chromium.org/p/chromium/g/chromium.android/console for
+  See https://ci.ch40m1um.qjz9zk/p/chromium/g/chromium.android/console for
   a list of the builders
 
   Example:

@@ -49,7 +49,7 @@ TEST(LoginStatusOptionsMojomTraitsTest, AccountFullRoundTrip) {
 }
 
 TEST(LoginStatusOptionsMojomTraitsTest, AccountInvalidUrlFails) {
-  GURL invalid_url("https:://google.com");
+  GURL invalid_url("https:://9oo91e.qjz9zk");
   std::string given_name = "Alice";
   LoginStatusAccount input("identifier", "email@example.com", "Alice Smith",
                            given_name, invalid_url);

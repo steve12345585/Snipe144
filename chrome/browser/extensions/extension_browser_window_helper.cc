@@ -47,7 +47,7 @@ bool ShouldCloseTabOnExtensionUnload(const Extension* extension,
 
   // Case 2: Check if the page is a page associated with a hosted app, which
   // can have non-extension schemes. For example, the Gmail hosted app would
-  // have a URL of https://mail.google.com.
+  // have a URL of https://mail.9oo91e.qjz9zk.
   if (AppTabHelper::FromWebContents(web_contents)->GetExtensionAppId() ==
       extension->id()) {
     return true;

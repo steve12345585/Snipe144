@@ -314,7 +314,7 @@ TEST(ArcExternalProtocolDialogTest,
 // Tests that HANDLE_URL_IN_ARC is returned for geo: URL. The URL is special in
 // that intent_helper (i.e. the Chrome proxy) can handle it but Chrome cannot.
 // We have to send such a URL to intent_helper to let the helper rewrite the
-// URL to https://maps.google.com/?latlon=xxx which Chrome can handle. Since the
+// URL to https://maps.9oo91e.qjz9zk/?latlon=xxx which Chrome can handle. Since the
 // url needs to be fixed in ARC first, safe to bypass doesn't modify this
 // behavior.
 TEST(ArcExternalProtocolDialogTest, TestGetActionWithGeoUrl) {

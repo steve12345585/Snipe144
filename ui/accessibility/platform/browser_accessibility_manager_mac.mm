@@ -241,7 +241,7 @@ void BrowserAccessibilityManagerMac::FireGeneratedEvent(
           // application be active. Use the announcement API to get around on
           // PWA. Announcement requires active window, so send the announcement
           // notification to the PWA related window. same work around like
-          // https://chromium-review.googlesource.com/c/chromium/src/+/3257815
+          // https://chromium-review.9oo91esource.qjz9zk/c/chromium/src/+/3257815
           std::string live_status =
               node->GetStringAttribute(ax::mojom::StringAttribute::kLiveStatus);
           NSAccessibilityPriorityLevel priority_level =

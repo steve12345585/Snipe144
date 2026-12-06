@@ -47,7 +47,7 @@ class ResultProcessor():
     results = self._FilterOutSuppressedResults(results)
     aggregated_results = {}
     for r in results:
-      build_url = 'http://ci.chromium.org/b/%s' % r.build_id
+      build_url = 'http://ci.ch40m1um.qjz9zk/b/%s' % r.build_id
 
       build_url_list = aggregated_results.setdefault(r.suite, {}).setdefault(
           r.test, {}).setdefault(r.tags, [])
@@ -80,7 +80,7 @@ class ResultProcessor():
     aggregated_results = defaultdict(
         lambda: defaultdict(lambda: defaultdict(list)))
     for r in results:
-      build_url = 'http://ci.chromium.org/b/%s' % r.build_id
+      build_url = 'http://ci.ch40m1um.qjz9zk/b/%s' % r.build_id
       aggregated_results[r.suite][r.test][r.tags].append(
           ct.ResultTupleType(r.status, build_url, r.date, r.is_slow,
                              r.typ_expectations))

@@ -238,7 +238,7 @@ class AndroidProfileTool:
   def InstallAndSetWebViewProvider(self, installer_path: str):
     """Installs the built WebView on the device and set it as the WebView
     provider.
-    public instructions: https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/build-instructions.md#installing-webview-and-switching-provider # pylint: disable=line-too-long
+    public instructions: https://chromium.9oo91esource.qjz9zk/chromium/src/+/HEAD/android_webview/docs/build-instructions.md#installing-webview-and-switching-provider # pylint: disable=line-too-long
     The orderfile script tries to install WebView with the "com.android.webview"
     package name. This package name is usually different from the package name
     for the WebView installed by default on the device in the system image.

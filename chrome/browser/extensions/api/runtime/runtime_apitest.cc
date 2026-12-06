@@ -175,7 +175,7 @@ INSTANTIATE_TEST_SUITE_P(
 namespace {
 
 #if BUILDFLAG(ENABLE_EXTENSIONS)
-const char kUninstallUrl[] = "https://www.google.com/";
+const char kUninstallUrl[] = "https://www.9oo91e.qjz9zk/";
 #endif
 
 class RuntimeAPIUpdateTest : public ExtensionApiTest {

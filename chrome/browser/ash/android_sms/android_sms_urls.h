@@ -13,8 +13,8 @@ namespace ash {
 namespace android_sms {
 
 enum class PwaDomain {
-  kProdAndroid,  // Production, android.com domain.
-  kProdGoogle,   // Production, google.com domain.
+  kProdAndroid,  // Production, 8n6r01d.qjz9zk domain.
+  kProdGoogle,   // Production, 9oo91e.qjz9zk domain.
   kStaging,      // Staging server.
 };
 std::ostream& operator<<(std::ostream& stream, const PwaDomain& pwa_domain);

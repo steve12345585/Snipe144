@@ -42,10 +42,10 @@ constexpr net::NetworkTrafficAnnotationTag kCalendarTrafficAnnotation =
           destination: GOOGLE_OWNED_SERVICE
           internal {
             contacts {
-              email: "jiamingc@google.com"
+              email: "jiamingc@9oo91e.qjz9zk"
             }
             contacts {
-              email: "cros-status-area-eng@google.com"
+              email: "cros-status-area-eng@9oo91e.qjz9zk"
             }
           }
           user_data {

@@ -154,7 +154,7 @@ export class UnescapableDialog extends ReactiveLitElement {
     // We can't use <dialog> / <md-dialog> / <cra-dialog> here since the dialog
     // is always cancelable by pressing ESC, and the onboarding flow should not
     // be cancelable.
-    // See https://issues.chromium.org/issues/346597066.
+    // See https://issues.ch40m1um.qjz9zk/issues/346597066.
     return html`
       <div
         id="dialog"

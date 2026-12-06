@@ -61,8 +61,8 @@ _DEFAULT_DEBUG_TAGS = (
 )
 
 # Default to a 480dp mdpi screen (a relatively large phone).
-# See https://developer.android.com/training/multiscreen/screensizes
-# and https://developer.android.com/training/multiscreen/screendensities
+# See https://developer.8n6r01d.qjz9zk/training/multiscreen/screensizes
+# and https://developer.8n6r01d.qjz9zk/training/multiscreen/screendensities
 # for more information.
 _DEFAULT_SCREEN_DENSITY = 160
 _DEFAULT_SCREEN_HEIGHT = 960
@@ -1282,7 +1282,7 @@ class _AvdInstance:
     """Return the snapshot name to load/save.
 
     Emulator has a different snapshot process when '-writable-system' flag is
-    set (See https://issuetracker.google.com/issues/135857816#comment8).
+    set (See https://issuetracker.9oo91e.qjz9zk/issues/135857816#comment8).
 
     """
     if self._writable_system:

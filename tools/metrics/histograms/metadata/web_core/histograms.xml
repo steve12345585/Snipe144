@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of WebCore histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -64,8 +64,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.DistillabilityUs" units="microseconds"
     expires_after="2026-03-29">
-  <owner>wychen@chromium.org</owner>
-  <owner>gilmanmh@google.com</owner>
+  <owner>wychen@ch40m1um.qjz9zk</owner>
+  <owner>gilmanmh@9oo91e.qjz9zk</owner>
   <summary>
     The time spent on collecting the statistics of the document in the main
     frame. These statistics would be used as features to classify whether the
@@ -81,8 +81,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Document.execCommand" enum="MappedEditingCommands"
     expires_after="2026-05-08">
-  <owner>kojii@chromium.org</owner>
-  <owner>tkent@chromium.org</owner>
+  <owner>kojii@ch40m1um.qjz9zk</owner>
+  <owner>tkent@ch40m1um.qjz9zk</owner>
   <summary>
     Counts the number of times each document.execCommand is executed. This
     doesn't count commands not supported by Blink.
@@ -91,8 +91,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Editing.Commands" enum="MappedEditingCommands"
     expires_after="2026-05-08">
-  <owner>kojii@chromium.org</owner>
-  <owner>tkent@chromium.org</owner>
+  <owner>kojii@ch40m1um.qjz9zk</owner>
+  <owner>tkent@ch40m1um.qjz9zk</owner>
   <summary>
     Counts the number of times each Editor::Command::execute is called. This
     doesn't count commands not supported by Blink.
@@ -102,8 +102,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebCore.Editing.SpellCheckUserActionLimitation.{Source}.{Action}"
     enum="Boolean" expires_after="2026-05-03">
-  <owner>arichiv@chromium.org</owner>
-  <owner>katabolism-finch@google.com</owner>
+  <owner>arichiv@ch40m1um.qjz9zk</owner>
+  <owner>katabolism-finch@9oo91e.qjz9zk</owner>
   <summary>
     Counts the number of invocations by the {Source}SpellChecker related to
     {Action} actions and whether they were allowed or denied. For more see:
@@ -122,7 +122,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.FindInPage.TaskDuration" units="ms"
     expires_after="2023-05-07">
-  <owner>rakina@chromium.org</owner>
+  <owner>rakina@ch40m1um.qjz9zk</owner>
   <summary>
     Records how long one find-in-page task took from invocation start to end.
     Emitted when a find-in-page task finished running.
@@ -131,8 +131,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Framebust.ClickThroughPosition"
     enum="ListItemPosition" expires_after="M110">
-  <owner>csharrison@chromium.org</owner>
-  <owner>japhet@chromium.org</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>japhet@ch40m1um.qjz9zk</owner>
   <summary>
     The position of the URL in the framebust UI list (desktop only) when it is
     clicked. Note that this UI surface is shared with the tab-under
@@ -144,8 +144,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Framebust.InterventionOutcome"
     enum="FramebustInterventionOutcome" expires_after="M110">
-  <owner>csharrison@chromium.org</owner>
-  <owner>japhet@chromium.org</owner>
+  <owner>csharrison@ch40m1um.qjz9zk</owner>
+  <owner>japhet@ch40m1um.qjz9zk</owner>
   <summary>
     The (android only) outcome of a particular framebust infobar. Recorded when
     the user either closes the infobar or declines the intervention by clicking
@@ -157,8 +157,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: indexeddb heartbeat metric; used for chirp alerts (go/chrome-indexeddb-heartbeat) -->
 
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records actions that take place in IndexedDB. These stats are used for
     normalization in formulas. See go/chrome-indexeddb-heartbeat
@@ -169,8 +169,8 @@ chromium-metrics-reviews@google.com.
     enum="LevelDBStatus" expires_after="never">
 <!-- expires-never: indexeddb heartbeat metric; used for chirp alerts (go/chrome-indexeddb-heartbeat) -->
 
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of trying to delete an IndexedDB database, per the user
     using the IDBFactory::DeleteDatabase API.
@@ -179,8 +179,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.BackingStore.OpenFailureTime" units="ms"
     expires_after="2025-04-13">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the time that it takes to fail to open IndexedDB's backing store.
   </summary>
@@ -190,8 +190,8 @@ chromium-metrics-reviews@google.com.
     enum="LevelDBStatus" expires_after="never">
 <!-- expires-never: indexeddb heartbeat metric; used for chirp alerts (go/chrome-indexeddb-heartbeat) -->
 
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the result of the FIRST attempt at opening the backing store for
     IndexedDB (i.e. retries are ignored). This is recorded when an API call
@@ -203,8 +203,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.BackingStore.OpenFirstTrySuccessTime"
     units="ms" expires_after="2025-05-04">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the time that it takes to open IndexedDB's backing store. This is
     only recorded if the backing store was opened successfully on the first
@@ -218,8 +218,8 @@ chromium-metrics-reviews@google.com.
 
 <!-- expires-never: indexeddb heartbeat metric; used for chirp alerts (go/chrome-indexeddb-heartbeat) -->
 
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Count of the different success and failure modes when opening an IndexedDB
     backing store - clean open, successful open with recovery, failed recovery,
@@ -231,19 +231,19 @@ chromium-metrics-reviews@google.com.
     enum="IDBLevelDBBackingStoreOpenResult" expires_after="never">
 <!-- expires-never: core storage metric; consumed in separate dashboard (go/chrome-storage-dashboard) -->
 
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Count of the different success and failure modes when opening an IndexedDB
     backing store - clean open, successful open with recovery, failed recovery,
-    etc. Only for docs.google.com.
+    etc. Only for docs.9oo91e.qjz9zk.
   </summary>
 </histogram>
 
 <histogram name="WebCore.IndexedDB.BackingStore.OpenSuccessTime" units="ms"
     expires_after="2025-06-22">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the time that it takes to succesfully open IndexedDB's backing
     store. Unlike OpenFirstTrySuccessTime, this is recorded regardless of
@@ -253,8 +253,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDB.CloseTime" units="ms"
     expires_after="2025-08-24">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time that it takes to close IndexedDB's LevelDB backing store.
   </summary>
@@ -262,8 +262,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDB.OpenTime" units="ms"
     expires_after="2025-08-24">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time that it takes to open IndexedDB's LevelDB backing store.
   </summary>
@@ -271,8 +271,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDB.WriteTime" units="ms"
     expires_after="2025-08-24">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time that it takes to write data to an IndexedDB's LevelDB backing
     store.
@@ -281,9 +281,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBOpenErrors" enum="LevelDBErrorTypes"
     expires_after="2026-05-01">
-  <owner>leimy@chromium.org</owner>
-  <owner>evanstade@microsoft.com</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>evanstade@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Error classes returned by LevelDB when it failed to open a database.
 
@@ -294,9 +294,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBOpenErrors.BFE{LevelDBBFEMethods}"
     enum="PlatformFileError" expires_after="2026-05-01">
-  <owner>leimy@chromium.org</owner>
-  <owner>evanstade@microsoft.com</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>evanstade@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Errors (base::File::Error) encountered by a single LevelDBEnv method when
     opening an IndexedDB instance. {LevelDBBFEMethods}
@@ -311,9 +311,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBOpenErrors.Corruption"
     enum="LevelDBCorruptionTypes" expires_after="2026-05-01">
-  <owner>leimy@chromium.org</owner>
-  <owner>evanstade@microsoft.com</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>evanstade@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Types of corruption that LevelDB encounters when opening a database.
 
@@ -324,9 +324,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBOpenErrors.EnvMethod"
     enum="LevelDBIOErrorMethods" expires_after="2026-05-01">
-  <owner>leimy@chromium.org</owner>
-  <owner>evanstade@microsoft.com</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>evanstade@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     LevelDBEnv methods that generated IO errors when opening a database.
 
@@ -337,8 +337,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBReadErrors" enum="LevelDBErrorTypes"
     expires_after="2025-04-13">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Error classes returned by LevelDB when it failed to read a database.
   </summary>
@@ -346,9 +346,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBReadErrors.BFE{LevelDBBFEMethods}"
     enum="PlatformFileError" expires_after="2025-02-24">
-  <owner>estade@chromium.org</owner>
-  <owner>cmumford@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>cmumford@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Errors (base::File::Error) encountered by a single LevelDBEnv method when
     reading from an IndexedDB instance. {LevelDBBFEMethods}
@@ -360,8 +360,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBReadErrors.Corruption"
     enum="LevelDBCorruptionTypes" expires_after="2025-04-13">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Types of corruption that LevelDB encounters when reading a database.
   </summary>
@@ -369,8 +369,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBReadErrors.EnvMethod"
     enum="LevelDBIOErrorMethods" expires_after="2025-02-24">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     LevelDBEnv methods that generated IO errors when reading a database.
   </summary>
@@ -378,8 +378,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBWriteErrors" enum="LevelDBErrorTypes"
     expires_after="2025-02-24">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Error classes returned by LevelDB when it failed to write to a database.
   </summary>
@@ -387,9 +387,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBWriteErrors.BFE{LevelDBBFEMethods}"
     enum="PlatformFileError" expires_after="2025-02-24">
-  <owner>estade@chromium.org</owner>
-  <owner>cmumford@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>cmumford@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Errors (base::File::Error) encountered by a single LevelDBEnv method when
     writing to an IndexedDB instance. {LevelDBBFEMethods}
@@ -401,8 +401,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBWriteErrors.Corruption"
     enum="LevelDBCorruptionTypes" expires_after="2025-06-22">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Types of corruption returned by LevelDB when it failed to write to a
     database.
@@ -411,8 +411,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.LevelDBWriteErrors.EnvMethod"
     enum="LevelDBIOErrorMethods" expires_after="2025-02-24">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     LevelDBEnv methods that generated IO errors when writing to a database.
   </summary>
@@ -420,8 +420,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.OpenTime.Cold" units="ms"
     expires_after="2025-06-22">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the full time it takes to open a database that isn't open yet (so
     files are loaded from disk, metadata checked, etc). The measurement happens
@@ -435,8 +435,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.OpenTime.Warm" units="ms"
     expires_after="2025-06-22">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records the full time it takes to open an already-open database. The
     measurement happens when a website calls &quot;indexedDB.open&quot;, and
@@ -449,8 +449,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.PutValueSize2" units="KB"
     expires_after="2025-02-28">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The size of the IndexedDB value used in an IndexedDB object store 'put'
     operation. Recorded for every 'put' operation.
@@ -459,8 +459,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.RequestDispatchOutcome.{RequestType}"
     enum="BooleanSuccess" expires_after="2024-12-04">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     When dispatching an event on IDBRequest, records whether that event is a
     success event or error event.
@@ -474,8 +474,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.RequestDuration2.{RequestType}" units="ms"
     expires_after="2026-05-17">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Records end to end duration of an IndexedDB operation. Unlike
     RequestDuration before it, this only records when an event is successfully
@@ -490,8 +490,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.RequestDuration2.{RequestType}.Foreground"
     units="ms" expires_after="2026-03-29">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Only recorded for foreground tabs, i.e. priority 0 clients, as of when the
     request started (not when it is completed, i.e. when the metric is
@@ -510,8 +510,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.SchedulingLifecycleState"
     enum="SchedulingLifecycleState" expires_after="2025-01-29">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The scheduling lifecycle state of the Execution Context for a request. This
     is recorded whenever metrics state is snapshotted for
@@ -521,9 +521,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.Transaction.{TransactionType}.TimeActive2"
     units="ms" expires_after="2026-11-02">
-  <owner>leimy@chromium.org</owner>
-  <owner>evanstade@microsoft.com</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>evanstade@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes for an IndexedDB transaction to commit, starting from when
     it starts executing tasks (when it reaches the front of the scheduling
@@ -535,9 +535,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebCore.IndexedDB.Transaction.{TransactionType}.TimeActive2.Foreground"
     units="ms" expires_after="2026-11-02">
-  <owner>leimy@chromium.org</owner>
-  <owner>evanstade@microsoft.com</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>leimy@ch40m1um.qjz9zk</owner>
+  <owner>evanstade@m1cr050ft.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Only recorded for foreground tabs, i.e. priority 0 clients, as of when the
     transaction became active (not when it stops being active, i.e. when the
@@ -552,8 +552,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.Transaction.{TransactionType}.TimeQueued"
     units="ms" expires_after="2026-05-17">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     The time it takes for an IndexedDB transaction to start after it's created.
     This is measured from the browser process. It represents the amount of time
@@ -566,8 +566,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="WebCore.IndexedDB.Transaction.{TransactionType}.TimeQueued.Foreground"
     units="ms" expires_after="2026-04-19">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Only recorded for foreground tabs, i.e. priority 0 clients, as of when the
     transaction was queued (not when it starts being processed, i.e. when the
@@ -583,8 +583,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.IndexedDB.TransactionAbortReason" enum="IDBException"
     expires_after="2026-05-17">
-  <owner>estade@chromium.org</owner>
-  <owner>chrome-owp-storage@google.com</owner>
+  <owner>estade@ch40m1um.qjz9zk</owner>
+  <owner>chrome-owp-storage@9oo91e.qjz9zk</owner>
   <summary>
     Recorded on the browser side (back end) when an IndexedDB transaction is
     aborted, specifically recording the reason for the abort. This can be
@@ -595,7 +595,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.ResourceFetcher.ActionUponResourceRequest"
     enum="ActionUponResourceRequest" expires_after="M85">
-  <owner>clamy@chromium.org</owner>
+  <owner>clamy@ch40m1um.qjz9zk</owner>
   <summary>
     The resulting action (e.g. load resource, use resource from in-memory
     cache...) upon a resource request.
@@ -604,7 +604,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.ResourceFetcher.ResourceHasClientUponCacheHit"
     enum="ResourceHasClient" expires_after="M85">
-  <owner>clamy@chromium.org</owner>
+  <owner>clamy@ch40m1um.qjz9zk</owner>
   <summary>
     Whether the resource in the cache is being used by at least one client (live
     resource) or not (dead resource) upon a cache hit.
@@ -613,8 +613,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.Async.NotStreamingReason"
     enum="NotStreamingReason" expires_after="2024-09-18">
-  <owner>leszeks@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     Reason for not streaming an async script.
 
@@ -625,15 +625,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.Async.StartedStreaming" enum="BooleanStreamed"
     expires_after="2023-08-08">
-  <owner>leszeks@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>Whether an async script was streamed or not.</summary>
 </histogram>
 
 <histogram name="WebCore.Scripts.Deferred.NotStreamingReason"
     enum="NotStreamingReason" expires_after="2024-09-18">
-  <owner>leszeks@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     Reason for not streaming a deferred script.
 
@@ -644,15 +644,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.Deferred.StartedStreaming"
     enum="BooleanStreamed" expires_after="2023-06-01">
-  <owner>leszeks@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>Whether a deferred script was streamed or not.</summary>
 </histogram>
 
 <histogram name="WebCore.Scripts.InlineStreamerTimedOut" enum="BooleanTimedOut"
     expires_after="2025-02-10">
-  <owner>cduvall@chromium.org</owner>
-  <owner>leszeks@chromium.org</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
   <summary>
     Whether waiting for the background compile for an inline script timed out on
     the main thread. This is recorded each time an inline script streamer is
@@ -665,8 +665,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.InlineStreamerWaitTime" units="microseconds"
     expires_after="2025-02-10">
-  <owner>cduvall@chromium.org</owner>
-  <owner>leszeks@chromium.org</owner>
+  <owner>cduvall@ch40m1um.qjz9zk</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
   <summary>
     Records the time the main thread is blocked while waiting for an inline
     script to finish compiling on a background thread. Recorded for each inline
@@ -681,8 +681,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.Other.NotStreamingReason"
     enum="NotStreamingReason" expires_after="2024-09-18">
-  <owner>leszeks@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     Reason for not streaming an other (not async, deferred or parser blocking)
     script.
@@ -694,8 +694,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.Other.StartedStreaming" enum="BooleanStreamed"
     expires_after="2023-06-01">
-  <owner>leszeks@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     Whether an other (not async, deferred or parser blocking) script was
     streamed or not.
@@ -704,8 +704,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.ParsingBlocking.NotStreamingReason"
     enum="NotStreamingReason" expires_after="2024-09-18">
-  <owner>leszeks@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     Reason for not streaming a parsing blocking script.
 
@@ -716,15 +716,15 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.ParsingBlocking.StartedStreaming"
     enum="BooleanStreamed" expires_after="2023-06-01">
-  <owner>leszeks@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>leszeks@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>Whether a parsing blocking script was streamed or not.</summary>
 </histogram>
 
 <histogram name="WebCore.Scripts.V8CodeCacheMetadata.Get"
     enum="V8CodeCacheGetMetadataType" expires_after="2025-10-12">
-  <owner>marja@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>marja@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     What type of cache metadata we retrieved for a script. Recorded when we are
     about to compile a script.
@@ -733,8 +733,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.V8CodeCacheMetadata.Set"
     enum="V8CodeCacheSetMetadataType" expires_after="2025-03-30">
-  <owner>marja@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>marja@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     What type of cache metadata we set for a script. If we set multiple metadata
     types for the same script, multiple samples are recorded. Recorded when we
@@ -744,9 +744,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.V8CompileHintsStatus"
     enum="V8CompileHintsStatus" expires_after="2025-03-30">
-  <owner>marja@chromium.org</owner>
-  <owner>v8-loading@google.com</owner>
-  <owner>chrome-intelligence-core@google.com</owner>
+  <owner>marja@ch40m1um.qjz9zk</owner>
+  <owner>v8-loading@9oo91e.qjz9zk</owner>
+  <owner>chrome-intelligence-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether we produced / consumed compile hints (either local or crowdsourced)
     for a script. Recorded when a script is compiled (either via streaming or
@@ -756,9 +756,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.V8CrowdsourcedCompileHints.ModelQuality"
     enum="V8CompileHintsModelQuality" expires_after="2025-05-25">
-  <owner>marja@chromium.org</owner>
-  <owner>v8-loading@google.com</owner>
-  <owner>chrome-intelligence-core@google.com</owner>
+  <owner>marja@ch40m1um.qjz9zk</owner>
+  <owner>v8-loading@9oo91e.qjz9zk</owner>
+  <owner>chrome-intelligence-core@9oo91e.qjz9zk</owner>
   <summary>
     Whether we got a V8CompileHints model and whether it was good quality.
   </summary>
@@ -766,8 +766,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.V8LocalCompileHintsGenerated"
     enum="V8LocalCompileHintsGenerated" expires_after="2025-02-10">
-  <owner>marja@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>marja@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     Whether we produced the non-final or the final version of local compile
     hints. This can be used for approximating how often we end up not generating
@@ -777,8 +777,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="WebCore.Scripts.V8LocalCompileHintsObsoletedByCodeCache"
     enum="BooleanYesNo" expires_after="2025-03-30">
-  <owner>marja@chromium.org</owner>
-  <owner>v8-runtime@google.com</owner>
+  <owner>marja@ch40m1um.qjz9zk</owner>
+  <owner>v8-runtime@9oo91e.qjz9zk</owner>
   <summary>
     Whether there already was a code cache when we tried to set local compile
     hints. Recorded when we set compile hints.

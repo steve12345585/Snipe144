@@ -248,7 +248,7 @@ class AdAuctionURLLoaderInterceptorTest : public RenderViewHostTestHarness {
         network::mojom::PermissionsPolicyFeature::kRunAdAuction,
         /*allowed_origins=*/
         std::vector{*network::OriginWithPossibleWildcards::FromOrigin(
-                        url::Origin::Create(GURL("https://google.com"))),
+                        url::Origin::Create(GURL("https://9oo91e.qjz9zk"))),
                     *network::OriginWithPossibleWildcards::FromOrigin(
                         url::Origin::Create(GURL("https://foo1.com")))},
         /*self_if_matches=*/std::nullopt,
@@ -318,7 +318,7 @@ class AdAuctionURLLoaderInterceptorTest : public RenderViewHostTestHarness {
 };
 
 TEST_F(AdAuctionURLLoaderInterceptorTest, RequestArrivedBeforeCommit) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -357,7 +357,7 @@ TEST_F(AdAuctionURLLoaderInterceptorTest, RequestArrivedBeforeCommit) {
 }
 
 TEST_F(AdAuctionURLLoaderInterceptorTest, RequestArrivedAfterCommit) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -402,7 +402,7 @@ TEST_F(AdAuctionURLLoaderInterceptorTest, RequestArrivedAfterCommit) {
 // Make sure that if a cloned pipe is created before the commit, but is used
 // after it, it still works.
 TEST_F(AdAuctionURLLoaderInterceptorTest, RequestOnClonedPipeBeforeCommit) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -453,7 +453,7 @@ TEST_F(AdAuctionURLLoaderInterceptorTest, RequestOnClonedPipeBeforeCommit) {
 }
 
 TEST_F(AdAuctionURLLoaderInterceptorTest, RequestFromMainFrame) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -496,14 +496,14 @@ TEST_F(AdAuctionURLLoaderInterceptorTest, RequestFromMainFrame) {
 }
 
 TEST_F(AdAuctionURLLoaderInterceptorTest, RequestFromSubframe) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   TestRenderFrameHost* initial_subframe = static_cast<TestRenderFrameHost*>(
       content::RenderFrameHostTester::For(web_contents()->GetPrimaryMainFrame())
           ->AppendChild("child0"));
 
   auto subframe_navigation = NavigationSimulator::CreateRendererInitiated(
-      GURL("https://google.com"), initial_subframe);
+      GURL("https://9oo91e.qjz9zk"), initial_subframe);
 
   subframe_navigation->Commit();
 
@@ -551,7 +551,7 @@ TEST_F(AdAuctionURLLoaderInterceptorTest, RequestFromSubframe) {
 
 TEST_F(AdAuctionURLLoaderInterceptorTest,
        RequestNotEligibleForAdAuctionHeadersDueToMissingFetchParam) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -602,7 +602,7 @@ TEST_F(AdAuctionURLLoaderInterceptorTest,
 
 TEST_F(AdAuctionURLLoaderInterceptorTest,
        HasRedirect_AdAuctionResultResponseIgnored) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory(
@@ -679,7 +679,7 @@ TEST_F(AdAuctionURLLoaderInterceptorTest,
 }
 
 TEST_F(AdAuctionURLLoaderInterceptorTest, AdAuctionSignalsResponseHeader) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -731,7 +731,7 @@ TEST_F(AdAuctionURLLoaderInterceptorTest, AdAuctionSignalsResponseHeader) {
 
 TEST_F(AdAuctionURLLoaderInterceptorTest,
        HasRedirect_AdAuctionSignalsResponseIgnored) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory(
@@ -815,7 +815,7 @@ TEST_F(AdAuctionURLLoaderInterceptorTest,
 }
 
 TEST_F(AdAuctionURLLoaderInterceptorTest, AdditionalBids) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -890,7 +890,7 @@ TEST_F(
     AdAuctionDisallowedBySettings_AdditionalBidResponseHeaderNotHandledAndRemoved) {
   browser_client_.set_interest_group_allowed_by_settings(false);
 
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory;
@@ -938,7 +938,7 @@ TEST_F(
 
 TEST_F(AdAuctionURLLoaderInterceptorTest,
        HasRedirect_AdditionalBidResponseHeaderIgnoredAndRemoved) {
-  NavigatePage(GURL("https://google.com"));
+  NavigatePage(GURL("https://9oo91e.qjz9zk"));
 
   mojo::Remote<network::mojom::URLLoaderFactory> remote_url_loader_factory;
   network::TestURLLoaderFactory proxied_url_loader_factory(

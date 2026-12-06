@@ -9,13 +9,13 @@ This file is used to generate a comprehensive list of Download histograms
 along with a detailed description for each histogram.
 
 For best practices on writing histogram descriptions, see
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
+https://chromium.9oo91esource.qjz9zk/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md
 
 Please follow the instructions in the OWNERS file in this directory to find a
 reviewer. If no OWNERS file exists, please consider signing up at
 go/reviewing-metrics (Googlers only), as all subdirectories are expected to
 have an OWNERS file. As a last resort you can send the CL to
-chromium-metrics-reviews@google.com.
+chromium-metrics-reviews@9oo91e.qjz9zk.
 -->
 
 <histogram-configuration>
@@ -100,8 +100,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Android.NotificationAttachEvent"
     enum="NotificationAttachEvent" expires_after="2026-05-10">
-  <owner>qinmin@chromium.org</owner>
-  <owner>shaktisahu@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
   <summary>
     Records events related to attaching a notification to a download job to keep
     the chrome running during a download. This is recorded either when the
@@ -112,8 +112,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Android.OpenDialog.Events"
     enum="OpenDownloadDialogEvent" expires_after="2026-05-17">
-  <owner>qinmin@chromium.org</owner>
-  <owner>dtrainor@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
   <summary>
     Records user interactions with the open download dialog on Android. Records
     when the dialog is shown, or when user clicks on a button or dismisses the
@@ -123,8 +123,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Android.OpenPdfFromDuplicates"
     enum="BooleanOpenFromDuplicates" expires_after="2024-12-31">
-  <owner>qinmin@chromium.org</owner>
-  <owner>dtrainor@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether opening a pdf download on Android triggers opening an
     existing downloaded file, instead of creating a new file. This metric is
@@ -135,8 +135,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Android.WarningBypassDialog.Events"
     enum="AndroidDownloadWarningBypassDialogEvent" expires_after="2026-05-30">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records events and user interactions with the download warning bypass dialog
     on Android. Records when the dialog is shown, or when the user takes an
@@ -146,8 +146,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.AndroidDownload.FileExtension"
     enum="SBClientDownloadExtensions" expires_after="2025-10-17">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the file extension of the suggested download filename, for downloads
     sent to the Android download manager. This is logged once per download made
@@ -157,9 +157,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.ApiFunctions" enum="DownloadFunctions"
     expires_after="2026-05-03">
-  <owner>dtrainor@chromium.org</owner>
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Downloads extension API function calls. Warning: this histogram was expired
     from 2020-03-08 to 2022-08-02; data may be missing.
@@ -170,8 +170,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors downloads system health -->
 
-  <owner>dtrainor@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Time taken to invoke IAttachmentExecute::Save() excluding the time taken to
     instantiate CLSID_AttachmentServices. Warning: this histogram was expired
@@ -181,7 +181,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.BandwidthOverallBytesPerSecond2" units="bytes/second"
     expires_after="2026-05-17">
-  <owner>qinmin@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Overall bandwidth seen for a completed download. This includes all file
     downloads going through the download subsystem, but excludes all the page
@@ -194,8 +194,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Blocked.ContentType.Automotive"
     enum="DownloadContentType" expires_after="2025-07-01">
-  <owner>twellington@chromium.org</owner>
-  <owner>clhager@google.com</owner>
+  <owner>twellington@ch40m1um.qjz9zk</owner>
+  <owner>clhager@9oo91e.qjz9zk</owner>
   <summary>
     Records the content type of downloads that have been blocked on automotive,
     as Chrome on automotive blocks any downloads that cannot be viewed natively
@@ -205,7 +205,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Bubble.DownloadCompletionToPartialViewShownLatency"
     units="ms" expires_after="2024-06-01">
-  <owner>kerenzhu@chromium.org</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
   <summary>
     Measures the time (in ms) from a successful download completion to when
     Download Bubble partial view becomes visible. Recorded only for Desktop
@@ -215,8 +215,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Bubble.ProcessedCommand2" enum="DownloadCommand"
     expires_after="2025-09-14">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records each time a download command is executed on download bubble. It is
     logged when a quick action is clicked on the primary view or a button or
@@ -229,8 +229,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Bubble.SubpageAction"
     enum="DownloadBubbleSubpageAction" expires_after="2026-05-24">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Record the user actions taken on the Download bubble warning subpage. The
     warning subpage is shown when the user sees a download warning on the full
@@ -241,8 +241,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Bubble.ToolbarButtonClickToFullViewShownLatency"
     units="ms" expires_after="2024-10-16">
-  <owner>kerenzhu@chromium.org</owner>
-  <owner>robliao@chromium.org</owner>
+  <owner>kerenzhu@ch40m1um.qjz9zk</owner>
+  <owner>robliao@ch40m1um.qjz9zk</owner>
   <summary>
     Measures the time (in ms) from download toolbar button click to when
     Download Bubble full view becomes visible. Recorded only for Desktop
@@ -252,8 +252,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Bubble.{DownloadBubbleViewType}ViewSize"
     units="items" expires_after="2025-10-12">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Measures the size of the full view (opened manually) or the partial view
     (opened by the browser for new and completed downloads). The full view
@@ -266,8 +266,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.CancelReason" enum="DownloadCancelReason"
     expires_after="2023-10-08">
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>Records why the download is canceled.</summary>
 </histogram>
 
@@ -275,8 +275,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>Types of audio files that are downloaded.</summary>
 </histogram>
 
@@ -284,7 +284,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>dtrainor@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
   <summary>Types of images that are downloaded.</summary>
 </histogram>
 
@@ -292,8 +292,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>Types of text files that are downloaded.</summary>
 </histogram>
 
@@ -301,15 +301,15 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>Types of video files that are downloaded.</summary>
 </histogram>
 
 <histogram name="Download.ContextMenuAction" enum="DownloadUiContextMenuAction"
     expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This histogram is used to record the different actions and events associated
     with the download UI context menu on desktop platforms, which can be shown
@@ -322,8 +322,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Counts.{ParallelizableDownload}"
     enum="DownloadCountType" expires_after="2025-11-16">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Various individual counts in the download system; see DownloadCountType for
     details. {ParallelizableDownload}
@@ -338,7 +338,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.DangerousDialog.Events"
     enum="DangerousDownloadDialogEvent" expires_after="2026-04-26">
-  <owner>qinmin@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records user interactions with the dangerous download dialog on Android.
     Records when the dialog is shown, or when user clicks on a button or
@@ -350,7 +350,7 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Helpful to track download database issue. -->
 
-  <owner>qinmin@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records whether the download database is available when database startup
     completes, before starting any pending downloads. If the database is
@@ -361,9 +361,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.DOMEvent" enum="DownloadDOMEvent"
     expires_after="2026-04-12">
-  <owner>dtrainor@chromium.org</owner>
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     User actions in chrome://downloads. Warning: this histogram was expired from
     M77 to 2022-09-20; data may be missing.
@@ -373,8 +373,8 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Download.DownloadDangerPrompt.{DownloadDangerTypeString}.{Action}"
     enum="SBClientDownloadExtensions" expires_after="2026-10-26">
-  <owner>vakh@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>vakh@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records when user {Action} while attempting to recover a blocked download
     from chrome://downloads, for a file of type {DownloadDangerTypeString}. This
@@ -393,8 +393,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Used for long term download system health monitoring. -->
 
-  <owner>dtrainor@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The size of successfully completed downloads. {Download_Parallelizable}
   </summary>
@@ -405,8 +405,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.DuplicatePdfDownloadTriggered"
     enum="BooleanOpenInline" expires_after="2026-04-19">
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a download is a duplicate when user triggers a pdf download.
     This is logged when the download starts, and is only recorded on Android.
@@ -418,8 +418,8 @@ chromium-metrics-reviews@google.com.
     enum="HttpResponseCode" expires_after="never">
 <!-- expires-never: Used to monitor download system health. -->
 
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The count of HTTP Response codes for download requests. {BackgroundDownload}
   </summary>
@@ -432,8 +432,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Incognito.Message" enum="IncognitoMessageEvent"
     expires_after="2023-06-30">
-  <owner>tommasin@chromium.org</owner>
-  <owner>chrome-incognito@google.com</owner>
+  <owner>tommasin@ch40m1um.qjz9zk</owner>
+  <owner>chrome-incognito@9oo91e.qjz9zk</owner>
   <summary>
     Records the clicks on Incognito download message in Android, when users
     click download or dismiss the message.
@@ -442,8 +442,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.InputStreamReadError"
     enum="DownloadInputStreamReadErrorType" expires_after="2024-01-14">
-  <owner>qinmin@chromium.org</owner>
-  <owner>shaktisahu@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
   <summary>
     Records errors when reading from the mojo input stream before a download
     completes.
@@ -453,9 +453,9 @@ chromium-metrics-reviews@google.com.
 <histogram
     name="Download.InsecureBlocking.Extensions.{InitiatorSecurity}.{DownloadSecurity}"
     enum="InsecureDownloadExtensions" expires_after="2024-02-25">
-  <owner>jdeblasio@chromium.org</owner>
-  <owner>estark@chromium.org</owner>
-  <owner>cthomp@chromium.org</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
   <summary>
     Records file extension of download to support analysis for mixed content
     file download blocking. Warning: this histogram was expired from M94 through
@@ -476,9 +476,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.InsecureBlocking.Totals"
     enum="InsecureDownloadSecurityStatus" expires_after="2025-01-26">
-  <owner>jdeblasio@chromium.org</owner>
-  <owner>estark@chromium.org</owner>
-  <owner>cthomp@chromium.org</owner>
+  <owner>jdeblasio@ch40m1um.qjz9zk</owner>
+  <owner>estark@ch40m1um.qjz9zk</owner>
+  <owner>cthomp@ch40m1um.qjz9zk</owner>
   <summary>
     Records security state of downloads to support analysis for mixed content
     file download blocking.
@@ -489,8 +489,8 @@ chromium-metrics-reviews@google.com.
     enum="InterruptReason" expires_after="never">
 <!-- expires-never: Core download metrics, used in go/chrome-download-dashboard. -->
 
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>The reason that a parallel download was interrupted.</summary>
 </histogram>
 
@@ -498,8 +498,8 @@ chromium-metrics-reviews@google.com.
     enum="InterruptReason" expires_after="never">
 <!-- expires-never: Core download metrics, used in go/chrome-download-dashboard. -->
 
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The reason that a download was interrupted. {DownloadSource}
   </summary>
@@ -507,8 +507,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Interstitial.UIAction"
     enum="DownloadInterstitialUIAction" expires_after="2026-12-08">
-  <owner>alexmitra@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>alexmitra@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Records any user action taken within a download interstitial. Download
     interstitials are shown only on Android inside CCTs.
@@ -517,9 +517,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadAppleWalletOrderFileUI"
     enum="DownloadAppleWalletOrderFileUI" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Result when the warning alert is presented before downloading a .order file
     on iOS. Values indicate if the user has continued the download workflow
@@ -531,9 +531,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadARModelState.USDZ"
     enum="DownloadARModelState" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Logged at different stages of downloading a USDZ MIME type AR model on iOS.
   </summary>
@@ -541,9 +541,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadBundledPassKitResult"
     enum="DownloadPassKitResult" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a user attempts to download a bundled PassKit file on iOS.
   </summary>
@@ -551,9 +551,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadCalendarFileUI"
     enum="DownloadCalendarFileUI" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Result when the warning alert is presented before downloading a .ics file on
     iOS. Values indicate if the user has continued the download workflow after
@@ -563,9 +563,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadedFileAction" enum="DownloadedFileAction"
     expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     The action that a user takes on a file after it has been successfully
     downloaded on iOS.
@@ -574,9 +574,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadedFileNetError" enum="NetErrorCodes"
     expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Positive net error codes that happen in the case of download content fetch
     failure.
@@ -585,9 +585,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadFileInBackground"
     enum="DownloadFileInBackground" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Logged when the download is completed (successfully or not) or in-progress
     download was cancelled because of the app termination. This histogram
@@ -598,17 +598,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadFileResult" enum="DownloadFileResult"
     expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>Result when a user attempts to download a file on iOS.</summary>
 </histogram>
 
 <histogram name="Download.IOSDownloadFileUI" enum="DownloadFileUI"
     expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Result when a user attempts to present the download UI on iOS. Looged when
     download is created.
@@ -617,9 +617,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadFileUIGoogleDrive"
     enum="DownloadFileUIGoogleDrive" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Result when the download UI is prexsented on iOS. Values indicate if Google
     Drive is installed and whether or not Install Google Drive promo was shown.
@@ -629,9 +629,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadMimeType" enum="DownloadMimeTypeResult"
     expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     MIME type of a download response. Logged when the download UI was offered by
     the browser to the user.
@@ -640,9 +640,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadMobileConfigFileUI"
     enum="DownloadMobileConfigFileUI" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Result when the warning alert is presented before downloading a
     .mobileconfig file on iOS. Values indicate if the user has continued the
@@ -652,9 +652,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadPassKitResult"
     enum="DownloadPassKitResult" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Recorded when a user attempts to download a PassKit file on iOS.
   </summary>
@@ -662,9 +662,9 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSDownloadReplaced" enum="BooleanReplaced"
     expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     The user discarded in-progress download and replaced with the new one. Only
     recorded after the user interacts with a dialog offering the choice between
@@ -675,17 +675,17 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.IOSPresentAddPassesDialogResult"
     enum="PresentAddPassesDialogResult" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>Result of an attempt to present Add Passes dialog on iOS.</summary>
 </histogram>
 
 <histogram name="Download.IOSPresentQLPreviewControllerResult"
     enum="PresentQLPreviewController" expires_after="2026-08-21">
-  <owner>qpubert@google.com</owner>
-  <owner>olivierrobin@chromium.org</owner>
-  <owner>bling-squid-squad@google.com</owner>
+  <owner>qpubert@9oo91e.qjz9zk</owner>
+  <owner>olivierrobin@ch40m1um.qjz9zk</owner>
+  <owner>bling-squid-squad@9oo91e.qjz9zk</owner>
   <summary>
     Result when a user attempts to present a USDZ MIME type AR model on iOS.
   </summary>
@@ -693,8 +693,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Later.ScheduledDownloadSize" units="Mb"
     expires_after="2022-05-01">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The size of downloads when the user tries to download at a scheduled time.
     Recorded when the positive button in download later dialog is clicked.
@@ -703,8 +703,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Later.UI.DialogChoice{DownloadDialogSource}"
     enum="DownloadLaterDialogChoice" expires_after="2022-10-09">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The user selection in the download later dialog. Recorded when the user
     starts a download, or clicking the change button on download infobar and
@@ -719,8 +719,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Later.UI.Events" enum="DownloadLaterUiEvent"
     expires_after="2022-10-16">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Records events for download later feature in download Android UI.
   </summary>
@@ -730,8 +730,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Download media parser stability metrics. -->
 
-  <owner>dtrainor@chromium.org</owner>
-  <owner>qinmin@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>Records events for local media metadata parsing.</summary>
 </histogram>
 
@@ -739,8 +739,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Download media parser stability metrics. -->
 
-  <owner>dtrainor@chromium.org</owner>
-  <owner>qinmin@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records events when using media parser to analyze local media files.
   </summary>
@@ -748,7 +748,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.NetworkConnectionType.StartNew{DownloadSource}"
     enum="NetworkConnectionType" expires_after="2023-06-04">
-  <owner>dtrainor@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
   <summary>
     Network connection type when starting a new download. {DownloadSource}
   </summary>
@@ -756,8 +756,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Open.ContentType" enum="DownloadContentType"
     expires_after="2026-05-24">
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Content types of the downloads being opened. This histogram is logged
     whenever a download is opened, whether from the shelf/bubble or
@@ -767,8 +767,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.OpenDownloads.OpenWithExternalAppsSource"
     enum="OpenDownloadWithExternalAppsSource" expires_after="2026-01-11">
-  <owner>shuyng@google.com</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shuyng@9oo91e.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Records the source when download is forwarding from Chrome to an external
     app to open. Recorded when the view intent is handled; even if the intent
@@ -779,8 +779,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.OpenDownloads.PerProfileType"
     enum="BrowserProfileType" expires_after="2026-01-18">
-  <owner>sideyilmaz@chromium.org</owner>
-  <owner>chrome-incognito@google.com</owner>
+  <owner>sideyilmaz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-incognito@9oo91e.qjz9zk</owner>
   <summary>
     Records the profile type for opening the Downloads page. This may be
     triggered by different entry points like mobile menu, notification or info
@@ -790,8 +790,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.OpenDownloadsFromMenu.PerProfileType"
     enum="BrowserProfileType" expires_after="2024-06-30">
-  <owner>sideyilmaz@chromium.org</owner>
-  <owner>chrome-incognito@google.com</owner>
+  <owner>sideyilmaz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-incognito@9oo91e.qjz9zk</owner>
   <summary>
     Records the profile type for opening the Downloads page from menu.
   </summary>
@@ -801,8 +801,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: part of top-line metric (internal: go/chrome-browser-nsm) -->
 
-  <owner>dtrainor@chromium.org</owner>
-  <owner>chrome-analysis-team@google.com</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>chrome-analysis-team@9oo91e.qjz9zk</owner>
   <summary>
     Invocation count for methods of opening a download. For some file types,
     Chrome defaults to opening the file in the browser instead of invoking the
@@ -817,9 +817,9 @@ chromium-metrics-reviews@google.com.
     enum="DownloadPathGenerationEvent" expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The download path generation behavior which happens before download path
     validation in download target determination process. {DownloadType}
@@ -830,8 +830,8 @@ chromium-metrics-reviews@google.com.
     enum="DownloadPathValidationResult" expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The download path validation result before the final download target is
     determined. {DownloadType}
@@ -840,7 +840,7 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.PolicyWarningDialog.Events"
     enum="PolicyWarningDialogEvent" expires_after="2026-12-01">
-  <owner>qinmin@chromium.org</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>
     Records user interactions with the policy warning dialog on Android. Records
     when the dialog is shown, or when user clicks on a button or dismisses the
@@ -850,8 +850,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Progress.InfoBar.Shown"
     enum="DownloadInfoBar.ShownState" expires_after="2023-06-25">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Records various types of messages representing the state of the downloads as
     they are shown on the download progress infobar on android.
@@ -862,8 +862,8 @@ chromium-metrics-reviews@google.com.
     units="KB" expires_after="never">
 <!-- expires-never: Download service stability metric. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@chromium.org</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@ch40m1um.qjz9zk</owner>
   <summary>
     The file size of completed background download. Recorded when background
     downloads are finished.
@@ -877,8 +877,8 @@ chromium-metrics-reviews@google.com.
     enum="Download.Service.ModelAction" expires_after="never">
 <!-- expires-never: Monitor background download system database stability. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>Records a failed database operation.</summary>
 </histogram>
 
@@ -886,8 +886,8 @@ chromium-metrics-reviews@google.com.
     enum="Download.Service.ModelAction" expires_after="never">
 <!-- expires-never: Monitor background download system database stability. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>Records a successful database operation.</summary>
 </histogram>
 
@@ -895,8 +895,8 @@ chromium-metrics-reviews@google.com.
     units="records" expires_after="never">
 <!-- expires-never: Monitors download service system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The total number of database records used by download service, and the
     number of records in each entry state. {Download_Service_EntryState}
@@ -914,8 +914,8 @@ chromium-metrics-reviews@google.com.
     enum="InterruptReason" expires_after="never">
 <!-- expires-never: Monitor background download system errors. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The interrupt reason for failed downloads in download service.
   </summary>
@@ -925,8 +925,8 @@ chromium-metrics-reviews@google.com.
     enum="Download.Service.EntryEvent" expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>dtrainor@chromium.org</owner>
-  <owner>shaktisahu@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
   <summary>
     An action the download service took on an active download. Note that this
     histogram was expired between M88 and 2023-03-03.
@@ -937,8 +937,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>dtrainor@chromium.org</owner>
-  <owner>shaktisahu@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
   <summary>
     Records how many attempts have taken place at the time of a retry for a
     download in the Download Service. This differs from
@@ -953,8 +953,8 @@ chromium-metrics-reviews@google.com.
     units="files" expires_after="never">
 <!-- expires-never: Monitors download service system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The number of files that have been deleted by external application or the
     user, when performing clean up tasks in download service.
@@ -967,8 +967,8 @@ chromium-metrics-reviews@google.com.
     units="attempts" expires_after="never">
 <!-- expires-never: Monitors download service system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The number of failed file deletion attempts, when performing clean up tasks
     in download service. {Download_Service_CleanUpReason}
@@ -980,8 +980,8 @@ chromium-metrics-reviews@google.com.
     units="files" expires_after="never">
 <!-- expires-never: Monitors download service system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The number of files successfully deleted, when performing clean up tasks in
     download service. {Download_Service_CleanUpReason}
@@ -992,8 +992,8 @@ chromium-metrics-reviews@google.com.
     enum="PlatformFileError" expires_after="never">
 <!-- expires-never: Download service stability metric. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The error code when failed to create the download directory.
   </summary>
@@ -1003,8 +1003,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Download service stability metric. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The lifestime of a download file, which begins from the download completion
     to the file being deleted by the clean up task.
@@ -1013,8 +1013,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Service.Finish.Type"
     enum="Download.Service.CompletionType" expires_after="2023-08-27">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>The completion type for downloads in download service.</summary>
 </histogram>
 
@@ -1022,7 +1022,7 @@ chromium-metrics-reviews@google.com.
     enum="Download.Service.PauseReason" expires_after="never">
 <!-- expires-never: Used for detecting anomalies in background download service. -->
 
-  <owner>shaktisahu@chromium.org</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
   <summary>
     The reason for suspending a download right after the upload data is received
     from the client. Every pause will result in two entries in the histogram:
@@ -1034,7 +1034,7 @@ chromium-metrics-reviews@google.com.
     enum="Download.Service.PauseReason" expires_after="never">
 <!-- expires-never: Used for detecting anomalies in background download service. -->
 
-  <owner>shaktisahu@chromium.org</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
   <summary>
     The reason for pausing an in-progress download. Every pause will result in
     two entries in the histogram: ANY and a more specific reason.
@@ -1046,8 +1046,8 @@ chromium-metrics-reviews@google.com.
     enum="Download.Service.ServiceApiAction" expires_after="never">
 <!-- expires-never: Monitors download service system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Records the API calls on download service. {Download_Service_Client}
   </summary>
@@ -1066,8 +1066,8 @@ chromium-metrics-reviews@google.com.
     enum="Download.Service.StartUpResult" expires_after="never">
 <!-- expires-never: Monitors download service system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The start up result of the download service. {Download_Service_StartUpStep}
   </summary>
@@ -1083,8 +1083,8 @@ chromium-metrics-reviews@google.com.
     enum="Download.Service.ScheduledTaskStatus" expires_after="never">
 <!-- expires-never: Monitors download service system health. -->
 
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The platform background tasks used by download service will invoke native
     functions after being scheduled. The tasks may be aborted or canceled. This
@@ -1099,8 +1099,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Shelf.DragInfo" enum="Download.DragInfo"
     expires_after="2023-11-22">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     This tracks drag events on a complete download on the shelf, and also
     general download completion on the shelf as a point of reference.
@@ -1111,8 +1111,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors warning bypass rate. -->
 
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     A download warning was shown in the shelf/bubble. Note that some downloads
     may not be shown on the shelf, e.g., if a download is not new, is transient,
@@ -1126,8 +1126,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.ShowedDownloadWarning.DownloadsPage"
     enum="DownloadItem.DangerType" expires_after="2025-09-08">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     A download warning was shown on the chrome://downloads page. This is logged
     once per dangerous or suspicious download, when it is shown for the first
@@ -1140,8 +1140,8 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Monitors download system health. -->
 
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     The initiation source (if initiated within the above-content layer of
     chrome) for a download.
@@ -1150,8 +1150,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Start.ContentType" enum="DownloadContentType"
     expires_after="M110">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>drubery@chromium.org</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
   <summary>
     Content types of the downloads. This histogram is logged when a download is
     started. Logged on Desktop platforms. Warning: This histogram had expired
@@ -1161,8 +1161,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Start.ContentType.NormalProfile"
     enum="DownloadContentType" expires_after="2025-07-13">
-  <owner>shaktisahu@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>shaktisahu@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Content types of the downloads that are started in non-incognito profile.
     This histogram is logged when a download is started. Logged on Desktop
@@ -1173,8 +1173,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Start.ContentType.NormalProfile.{TransientType}"
     enum="DownloadContentType" expires_after="2025-01-31">
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Records content types of the downloads that are started in non-incognito
     profile, divided by whether the download is transient. This histogram is
@@ -1185,8 +1185,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Start.ContentType.{TransientType}"
     enum="DownloadContentType" expires_after="2026-04-19">
-  <owner>qinmin@chromium.org</owner>
-  <owner>clank-downloads@google.com</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
+  <owner>clank-downloads@9oo91e.qjz9zk</owner>
   <summary>
     Records content types of the downloads, divided by whether the download is
     transient. This histogram is logged when a download is started. Logged on
@@ -1197,8 +1197,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.Start.PerProfileType" enum="BrowserProfileType"
     expires_after="2026-03-15">
-  <owner>sideyilmaz@chromium.org</owner>
-  <owner>chrome-incognito@google.com</owner>
+  <owner>sideyilmaz@ch40m1um.qjz9zk</owner>
+  <owner>chrome-incognito@9oo91e.qjz9zk</owner>
   <summary>
     The browser profile type for each download started, recorded just after
     download successfully started.
@@ -1209,8 +1209,8 @@ chromium-metrics-reviews@google.com.
     enum="DownloadItem.DangerType" expires_after="never">
 <!-- expires-never: Monitors warning bypass rate. -->
 
-  <owner>drubery@chromium.org</owner>
-  <owner>chrome-safebrowsing-team@chromium.org</owner>
+  <owner>drubery@ch40m1um.qjz9zk</owner>
+  <owner>chrome-safebrowsing-team@ch40m1um.qjz9zk</owner>
   <summary>
     User chose to save a download which was marked dangerous. Grouped by the
     type of danger.
@@ -1221,8 +1221,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.UserValidatedDangerousDownload.DownloadsPage"
     enum="DownloadItem.DangerType" expires_after="2026-04-26">
-  <owner>chlily@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>chlily@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     User chose to save a download which was marked dangerous or suspicious from
     the chrome://downloads page, or the bypass prompt triggered from there.
@@ -1234,15 +1234,15 @@ chromium-metrics-reviews@google.com.
     expires_after="never">
 <!-- expires-never: Download media parser stability metrics. -->
 
-  <owner>dtrainor@chromium.org</owner>
-  <owner>qinmin@chromium.org</owner>
+  <owner>dtrainor@ch40m1um.qjz9zk</owner>
+  <owner>qinmin@ch40m1um.qjz9zk</owner>
   <summary>Records events for local video thumbnail retrieval.</summary>
 </histogram>
 
 <histogram name="Download.WarningData.ActionAdded" enum="DownloadWarningAction"
     expires_after="2026-08-11">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the warning action that is successfully added in warning action
     event. Logged each time an action is taken on the download warning. For the
@@ -1254,8 +1254,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.WarningData.AddWarningActionEventOutcome2"
     enum="DownloadAddWarningActionEventOutcome" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records whether a download warning action event was sent, or if not, then
     why not. Logged each time an action is taken on the download warning.
@@ -1265,8 +1265,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.WarningData.SurfaceWithoutWarningShown"
     enum="DownloadWarningSurface" expires_after="2026-10-15">
-  <owner>xinghuilu@chromium.org</owner>
-  <owner>chrome-counter-abuse-alerts@google.com</owner>
+  <owner>xinghuilu@ch40m1um.qjz9zk</owner>
+  <owner>chrome-counter-abuse-alerts@9oo91e.qjz9zk</owner>
   <summary>
     Records the warning surface that does not have a warning shown event logged
     in advance. Logged each time an action is taken on the download warning and
@@ -1277,8 +1277,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.WebUi.DocumentLoadedInMainFrameTime" units="ms"
     expires_after="2025-06-08">
-  <owner>awado@google.com</owner>
-  <owner>jacastro@chromium.org</owner>
+  <owner>awado@9oo91e.qjz9zk</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time between starting the provisional load and fully loading
     the document in the main frame of the chrome://downloads page. This
@@ -1288,8 +1288,8 @@ chromium-metrics-reviews@google.com.
 
 <histogram name="Download.WebUi.LoadCompletedInMainFrame" units="ms"
     expires_after="2025-10-12">
-  <owner>awado@google.com</owner>
-  <owner>jacastro@chromium.org</owner>
+  <owner>awado@9oo91e.qjz9zk</owner>
+  <owner>jacastro@ch40m1um.qjz9zk</owner>
   <summary>
     The amount of time between starting the provisional load and having
     completed the onload handler in the main frame of the chrome://downloads

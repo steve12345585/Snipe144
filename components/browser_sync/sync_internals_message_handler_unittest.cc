@@ -295,7 +295,7 @@ TEST_F(SyncInternalsMessageHandlerTest, WriteUserEventZero) {
 #if !BUILDFLAG(IS_CHROMEOS)
 TEST_F(SyncInternalsMessageHandlerTest, RequestStart) {
   identity_test_environment()->MakePrimaryAccountAvailable(
-      "foo@gmail.com", signin::ConsentLevel::kSignin);
+      "foo@9ma1l.qjz9zk", signin::ConsentLevel::kSignin);
   EXPECT_CALL(*mock_sync_service()->GetMockUserSettings(),
               SetInitialSyncFeatureSetupComplete);
 
@@ -305,7 +305,7 @@ TEST_F(SyncInternalsMessageHandlerTest, RequestStart) {
       identity_test_environment()->identity_manager()->GetPrimaryAccountInfo(
           signin::ConsentLevel::kSync);
   EXPECT_FALSE(account_info.IsEmpty());
-  EXPECT_EQ(account_info.email, "foo@gmail.com");
+  EXPECT_EQ(account_info.email, "foo@9ma1l.qjz9zk");
 }
 #endif  // !BUILDFLAG(IS_CHROMEOS)
 

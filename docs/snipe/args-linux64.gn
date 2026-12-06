@@ -1,0 +1,64 @@
+# SnipeBrowser — GN args for Linux i386 (Supermium v144-r5, Chromium 144.0.7559.256)
+#
+# RECONSTRUCTED 2026-11-25 after the original args.gn content was lost when the
+# snipe-linux32-build container was deleted. Exact original contents unknown;
+# this rebuilds the intent from flags/args.gn (Win7 x64) + xp/args.gn (Win x86)
+# + README pin (target_os=linux, target_cpu=x86, is_chrome_branded=false).
+#
+# Copied to G:\snipe-linux32-out\args.gn by build.ps1, then:
+#   gn gen out/Linux32   (inside container snipe-linux32-build)
+#
+# NOTE: gn gen ERRORS on build args that resolve to no declare_arg(). If a flag
+# below is reported unused on the M144 linux path, comment it out and note it
+# in CHANGELOG_BUILD_FIXES.md.
+
+# --- Platform ---
+target_os = "linux"
+target_cpu = "x64"
+
+# --- Build type ---
+is_official_build = true
+is_component_build = false
+is_debug = false
+symbol_level = 0
+blink_symbol_level = 0
+v8_symbol_level = 0
+chrome_pgo_phase = 0
+treat_warnings_as_errors = false
+
+# NOTE: do NOT set concurrent_links — GN asserts: "can't explicitly set
+# concurrent_links with thinlto" (ThinLTO is on via is_official_build).
+
+# --- Branding (unbranded => Google-only IDS_* strings absent; the #ifndef
+# fallbacks in the tree cover the missing entrypoints) ---
+is_chrome_branded = false
+
+# --- Media ---
+ffmpeg_branding = "Chrome"
+proprietary_codecs = true
+enable_widevine = false
+
+# --- Rip out Google sync / reporting / component updater ---
+enable_mdns = false
+enable_remoting = false
+enable_reporting = false
+enable_service_discovery = false
+_google_chrome_for_testing = false
+enable_component_updater = false
+
+# --- Drop local AI / Optimization Guide ---
+# build_with_tflite_lib MUST stay true: media/webrtc depends unconditionally on
+# //components/optimization_guide/core/inference:op_resolver, which asserts on it.
+# Feature stays off via enable_optimization_guide = false.
+build_with_tflite_lib = true
+build_with_tflite = false
+enable_optimization_guide = false
+
+# --- Strip non-essential UI / services ---
+enable_vr = false
+enable_ar = false
+enable_hangout_services_extension = false
+
+# --- Privacy ---
+enable_safe_browsing = false
+enable_password_manager_credential_provider = false

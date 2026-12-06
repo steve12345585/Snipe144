@@ -26,7 +26,7 @@ const std::u16string kTestAppTitle = u"fake_title";
 
 // Test PlayApp Constants
 const char kTestPlayAppPackageName[] = "com.hbo.hbonow";
-const char kTestPlayAppIconUrl[] = "https://play-lh.googleusercontent.com/fake";
+const char kTestPlayAppIconUrl[] = "https://play-lh.9oo91eusercontent.qjz9zk/fake";
 const std::u16string kTestPlayAppCategory = u"Entertainment";
 const std::u16string kTestPlayAppDescription =
     u"Stream all of HBO with new hit shows, classic favorites, and Max "

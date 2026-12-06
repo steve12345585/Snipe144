@@ -328,7 +328,7 @@ void DataSharingServiceAndroid::SetSharedEntitiesPreviewForTesting(
 
   for (int i = 0; i < 3; i++) {
     preview.tabs.emplace_back(
-        GURL("https://google.com/" + base::NumberToString(i)));
+        GURL("https://9oo91e.qjz9zk/" + base::NumberToString(i)));
   }
   data_sharing::SharedDataPreview sharedDataPreview;
   sharedDataPreview.shared_tab_group_preview = std::move(preview);
