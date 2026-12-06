@@ -9,6 +9,11 @@ SnipeBrowser is a multi-architecture web browser built on the Supermium/Chromium
   names typed in the omnibox resolve through the distributed mesh rather than
   legacy DNS, with certificate trust anchored in signed mesh records (Ed25519
   SPKI pinning) instead of the certificate authority system.
+- **Manifest V2 fully restored.** Extensions built on the MV2 platform work
+  natively — no deprecation clock, no neutered webRequest. uBlock Origin ships
+  embedded, running at full capability.
+- **Flash lives.** Ruffle is embedded — Flash content runs out of the box,
+  no plugin hunting, no legacy browser required.
 - **Multi-architecture.** Built for Linux i386 and x86_64 from a single unified
   tree, alongside the Windows lineage inherited from the Supermium project.
 - **De-googled by construction.** Domain substitution applied tree-wide;
