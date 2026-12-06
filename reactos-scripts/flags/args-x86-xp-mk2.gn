@@ -1,0 +1,60 @@
+# SnipeBrowser - GN args for XP-MK2 experiment (code tag: xp-mk2)
+# Supermium (Chromium 144) tree — same sources as Vista SKU, separate out dir.
+#
+# Copy into: C:\supermium\src\out\XpMk2\args.gn
+# Usage: .\scripts\build-x86-xp-mk2.ps1
+
+# --- Platform (Windows, 32-bit) ---
+target_os = "win"
+target_cpu = "x86"
+
+# --- Build type ---
+is_official_build = true
+is_component_build = false
+is_debug = false
+symbol_level = 0
+chrome_pgo_phase = 0
+treat_warnings_as_errors = false
+
+# --- Branding ---
+is_chrome_branded = false
+
+# --- Media ---
+ffmpeg_branding = "Chrome"
+proprietary_codecs = true
+enable_widevine = true
+
+# --- Strip Google services / telemetry ---
+enable_mdns = false
+enable_remoting = false
+enable_reporting = false
+enable_service_discovery = false
+
+# --- Drop local AI / Optimization Guide weight ---
+# M144: leave tflite_lib on; disable higher-level guide only.
+enable_optimization_guide = false
+
+# --- Strip non-essential UI / services ---
+enable_vr = false
+enable_ar = false
+enable_hangout_services_extension = false
+
+# --- Privacy ---
+# Do NOT set safe_browsing_mode=0 on M144 (test BUILD.gn deps).
+enable_password_manager_credential_provider = false
+
+# --- TLS ---
+chrome_root_store_supported = true
+chrome_root_store_only = true
+
+# --- ReactOS fork: forced UA marker (was WinXP/2600 on XP SKU) ---
+# Product wording: ReactOS 0.3+
+snipe_forced_os_marker = "ReactOS/0.3"
+
+# Non-branded official builds still apply fieldtrial_testing_config.json unless
+# this is set. That config enables UsePersistentCacheForCodeCache → Schrödinger
+# CHECK_IS_TEST in CodeCacheWithPersistentCacheHost::FetchCachedCode (VC9).
+disable_fieldtrial_testing_config = true
+
+# Prefer classic ninja
+use_siso = false

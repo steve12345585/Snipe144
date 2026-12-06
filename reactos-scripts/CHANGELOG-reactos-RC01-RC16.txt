@@ -1,0 +1,2336 @@
+SnipeBrowser ReactOS x86 — portable RC changelog
+================================================
+Product : SnipeBrowser 144.0.7559.256 (Supermium Chromium tree)
+SKU     : ReactOS / NT 5.2 (forced OS marker ReactOS/0.3)
+Package : ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC0N-portable.zip
+Date    : 2026-09-12 (same calendar day for RC01–RC16)
+
+How to read this
+----------------
+Each RC is a patched + packaged portable zip for the ReactOS VM.
+“Bake” = flags forced in chrome.dll (chrome_main_delegate) so Snipe.exe
+works without relying on snipe-reactos.cmd for critical switches.
+Launcher (snipe-reactos.cmd) remains the DEV smoke / logging path.
+
+Rebuild accounting (required on every new RC from RC68+)
+--------------------------------------------------------
+Record under Outcome (from the successful `ninja -C out\ReactOS chrome -j1`):
+  Rebuild : dirty_steps=N  CXX=C  relink=<chrome.dll and/or chrome.exe>
+Where dirty_steps = denominator in ninja’s first `[1/N]` line (graph size for
+that incremental build). CXX = count of `] CXX ` lines. Relink = which final
+binaries were re-linked. Package-only / PE-patch zips: `Rebuild : package-only
+(no ninja)`. Older RCs (RC01–RC67): not recorded.
+
+Field bar (what we drag against) — see also ReactOS\README.md
+-------------------------------------------------------------
+  Chromium 4.0     — only listed *truly stable* Chrome on ReactOS
+  Chromium 49      — newest stable-with-tweaks
+  ~120 Supermium   — ~90% of tweaked forks ≈ 60% stable
+  Snipe 144        — this tree; judge RCs vs 49 (usable?) and ~120 (modern?)
+
+
+RC01
+----
+Goal    : First ReactOS-bootable package past early LoadLibrary / import failures.
+Changes :
+  - PE import rewrite (pwrp_k32 / p_* / pdxg wrappers) via package script
+  - Stub skip MDMRegistration.dll (STUB-MDM) — no ROS MDM
+  - Stub skip DXCore.dll (STUB-DXC) — no ROS DXCore
+  - Ship ANGLE libGLESv2/libEGL with dxgi→pdxg PE map
+Outcome : Crumbs show OK for libglesv2/libegl; past early DLL miss class.
+
+
+RC02
+----
+Goal    : Survive PrefService CHECK from Google Client-Side Detection.
+Changes :
+  - Hard-null ClientSideDetectionIntelligentScanDelegateFactory
+Outcome : Past Intelligent Scan crash; packaged.
+
+
+RC03
+----
+Goal    : Survive Safe Browsing Enhanced-pref CHECKs; bake sandbox/GPU flags.
+Changes :
+  - Hard-null ExtensionTelemetryServiceFactory
+  - Hard-null NotificationTelemetry factory (same Enhanced-pref class)
+  - Bake ReactOS/0.3: --no-sandbox, --disable-gpu (+ compositing companions)
+Outcome : BAKE crumb present; past SB Enhanced CHECK class.
+
+
+RC04
+----
+Goal    : Fix PrefService CHECK after ungoogled stripped SB pref registration.
+Changes :
+  - Re-add safe_browsing::RegisterProfilePrefs (and Local State prefs) in
+    browser_prefs.cc
+Outcome : Moved past SB prefs; next crash was GCPW sign-in.
+
+
+RC05
+----
+Goal    : Stop GCPW sign-in CHECK; keep a live browser HWND.
+Changes :
+  - Stub SigninWithCredentialProviderIfPossible (ungoogled removed
+    kSignedInWithCredentialProvider but left GetBoolean)
+Outcome : First live multi-process window — no Dr. Watson.
+          Soft MISS: mf.dll, optimization_guide_internal.dll (non-fatal).
+          Blank / wrong paint; stock Chrome branding icons.
+
+
+RC06
+----
+Goal    : Reliable chrome logging; diagnose blank window.
+Changes :
+  - Quote --log-file in launcher (Documents and Settings path was splitting
+    argv into fake startup URLs http://and/ and http://settings/...)
+Outcome : snipe_reactos_chrome.log appears.
+          Still restored/navigated to http://and/; EGL / SharedImageStub
+          fail loop from ANGLE/SwiftShader → blank window.
+
+
+RC07
+----
+Goal    : Escape ANGLE/SwiftShader blank-window loop.
+Changes :
+  - Force software path: --use-gl=disabled (no ANGLE / SwiftShader /
+    in-process-gpu for this SKU)
+Outcome : No EGL spam. Session restore / Untitled / CPU issues remain.
+
+
+RC08
+----
+Goal    : Align bake crumb with software Skia policy.
+Changes :
+  - Bake crumb: BAKE ReactOS/0.3 no-sandbox+sw-skia
+Outcome : Same paint/startup class; exe still showed Supermium Chrome logo.
+
+
+RC09
+----
+Goal    : Kill polluted session restore (http://and/).
+Changes :
+  - Harder wipe under %APPDATA%\Supermium\User Data\Default
+    (Current/Last Session|Tabs, Sessions, Session Storage) in launcher
+Outcome : Wipe helps but is incomplete alone (restore switches / prefs /
+          argv can still poison startup).
+
+
+RC10
+----
+Goal    : Correct Snipe branding icons on Snipe.exe / chrome.exe.
+Changes :
+  - Classic BMP ICO from branding/source/snipe-icon.png
+  - Install into chromium/google_chrome win theme icos + product logos
+  - Relink chrome.exe resources; package verifies ExtractAssociatedIcon = radar
+Outcome : Icons OK. Startup still wrong; paint still broken.
+
+
+RC11
+----
+Goal    : Always open custom Snipe New Tab (chrome://snipe-newtab/).
+Changes :
+  - Bake: strip --restore-last-session / --restart; drop junk positional argv;
+    --snipe-force-newtab; homepage = chrome://snipe-newtab/
+  - StartupBrowserCreator: force SessionStartupPref::DEFAULT when switch set
+  - Launcher: relative then TEMP log path; no "start" (quote mangling);
+    pass chrome://snipe-newtab/
+Outcome : Navigates to chrome://snipe-newtab/.
+          Bug: naive argv filter also dropped --log-file *values* → no chrome.log.
+
+
+RC12
+----
+Goal    : Restore logging; keep NTP force.
+Changes :
+  - Rebuild argv from CommandLine switch map (preserve --log-file=values)
+  - Log to %TEMP%\snipe_reactos_chrome.log; copy into logs\ on exit
+Outcome : Logs return. Window still invisible but click-stealing
+          (taskbar "New Tab - Snipe").
+
+
+RC13
+----
+Goal    : Stop Win11/DWM glass paths on ReactOS.
+Changes :
+  - base::win: map GetVersionEx major==42 (ReactOS 0.4.x) → SERVER_2003
+    (was WIN_LAST → Win11-only gates)
+  - Skip DwmExtendFrameIntoClientArea on pre-Win8 hosts
+  - Bake --disable-direct-composition / vulkan / gpu-sandbox;
+    merge CalculateNativeWinOcclusion into --disable-features
+Outcome : No more "Unsupported version: 42.4.16".
+          Window still invisible.
+
+
+RC14
+----
+Goal    : Stop SOFTWARE_GL rewriting --use-gl to SwiftShader.
+Changes :
+  - Bake --disable-software-rasterizer → DISPLAY_COMPOSITOR mode
+  - Skip vk_swiftshader.dll preload when use-gl=disabled / no software GL
+  - Force SoftwareOutputDeviceWinDirect (GDI BitBlt) under
+    --disable-gpu-compositing
+  - Quiet UAO "file invalid" spam when uao file absent
+Outcome : No OK:vk_swiftshader. Console quieter. Still invisible HWND.
+
+
+RC15
+----
+Goal    : Prove GDI vs viz; move viz onto in-process GPU.
+Changes :
+  - Bake --in-process-gpu
+  - SNIPE_GDI_PROBE: one-shot blue FillRect on Show (NT5-class)
+  - SNIPE_GPUCH_OK/NULL logs in OnEstablishedGpuChannel
+  - SNIPE_PAINT logs in SoftwareOutputDeviceWinDirect::EndPaint
+Outcome : SNIPE_GDI_PROBE succeeded (e.g. 1050x816, exstyle=WS_EX_WINDOWEDGE).
+          No SNIPE_GPUCH_* / SNIPE_PAINT (GPU channel never completed).
+          Later sessions: browser chrome painted; New Tab → Page Unresponsive
+          then Aw, Snap! RESULT_CODE_HUNG.
+          Force-close of a hang ≠ crash → Doctor Watson does not start.
+
+
+RC16
+----
+Goal    : Unblock viz BitBlt after GDI probe proved HWND paint works.
+Changes :
+  - Software CreateLayerTreeFrameSink uses EstablishGpuChannelSync
+    (async channel hung forever while in-proc GPU Init stalled)
+  - Skip CollectBasicGraphicsInfo / DXGI when use-gl=disabled
+    (DXGI via pdxg stalled in-proc GPU thread)
+  - WM_PAINT holds blue FillRect until first viz BitBlt sets
+    HWND prop SNIPE_VIZ_PAINTED
+  - Bake crumb: display-comp+inproc+sync-gpuch+ntp
+Outcome : Packaged; VM stuck on solid blue forever.
+          Log: DXGI skip OK → GDI blue probe → SNIPE_LTFS → silence.
+          Sync EstablishGpuChannelSync on UI thread deadlocked
+          (UI waits for GPU; GPU Init still not answering).
+          Blue hold kept redrawing forever. No SNIPE_GPUCH_*/PAINT.
+
+
+RC17 — Unstick UI (async GPUCH + GPU Init fast-path)
+------------------------------------------------------
+Goal    : Leave the blue forever-state; get past LTFS to paint again.
+Changes :
+  - Revert software LTFS to async EstablishGpuChannel (no Sync on UI)
+  - GpuInit::InitializeInProcess fast-path when use-gl=disabled:
+    skip CollectBasicGraphicsInfo + InitializeGLNoExtensionsOneOff;
+    force disabled GL bindings; still run Dawn/Skia/UMA tail
+  - Blue WM_PAINT hold times out after ~3s (GetTickCount)
+  - Log SNIPE_INPROC_INIT begin/end around in-proc GPU Init
+  - Bake crumb: display-comp+inproc+gpufast+ntp
+Outcome : Hard crash (Doctor Watson). EXCEPTION_BREAKPOINT in
+          gl::init::InitializeStaticGLBindings — Win switch has no
+          kGLImplementationDisabled case (NOTREACHED). Log stopped after
+          SNIPE_GPU_INIT fast-path begin; never fast-path done / INPROC end.
+
+
+RC18 — Fix GPU fast-path disabled GL set
+----------------------------------------
+Goal    : Survive in-proc GPU Init with use-gl=disabled.
+Changes :
+  - SetGLImplementation(kGLImplementationDisabled) instead of
+    InitializeStaticGLBindingsImplementation(disabled)
+  - Bake crumb: display-comp+inproc+gpufast2+ntp
+Outcome : GPU fast-path OK (INPROC end ok=1). Browser chrome painted
+          (white NTP + Restore pages?). Child processes hard-crash
+          EXCEPTION_BREAKPOINT in TakeHandleOfType — ReactOS NtQueryObject
+          type name != L"Section" for field-trial shared memory.
+
+
+RC19 — Soft field-trial SHM + graphics breadcrumbs
+---------------------------------------------------
+Goal    : Let renderer/utility survive; denser gfx crumbs.
+Changes :
+  - Skip field-trial-handle deserialize pre-Vista (features via cmdline)
+  - TakeHandleOfType soft-fail type mismatch pre-Vista (no CHECK)
+  - Crumbs FT0..FT3, CH0..CH5 around child FieldTrial/Mojo
+  - LOG SNIPE_LTFS/GPUCH/SWOUT/DRAW/GDI_HOLD denser
+  - Bake crumb: display-comp+inproc+ftskip+ntp
+Outcome : No Doctor Watson. Children survive FT0..FT3/CH5a.
+          Browser chrome draws; page never loads → Page Unresponsive /
+          Aw Snap RESULT_CODE_HUNG. Script returns 128 faster than direct
+          Snipe.exe. Chrome log still no SNIPE_LTFS/GPUCH/PAINT.
+          Launcher wiped Supermium profile only; real profile is Snipe\.
+          RC19 TakeHandleOfType rejected mistyped Section handles →
+          child SHM (tiles/mojo) starved while browser UI still painted.
+
+
+RC20 — Adopt mistyped Section handles + wipe Snipe sessions
+------------------------------------------------------------
+Goal    : Unblock renderer shared memory; stop dirty session restore.
+Changes :
+  - TakeHandleOfType: pre-Vista type mismatch → ADOPT handle (not reject)
+  - Re-enable field-trial SHM deserialize (tolerate error pre-Vista)
+  - Launcher wipes Snipe\User Data sessions (and legacy Supermium)
+  - Bake crumb: display-comp+inproc+shmadopt+ntp
+Outcome : Packaged; awaiting VM.
+          Expect chrome.log: SNIPE_SHM_ADOPT (got=… want=Section).
+          crumb_short: SHM-ADOPT / FT3. Prefer snipe-reactos.cmd (now wipes
+          Snipe\ sessions). Watch for SNIPE_LTFS → SNIPE_PAINT / real NTP.
+
+
+RC21 — Dense compositor / SHM / nav / hang crumbs
+-------------------------------------------------
+Goal    : Data-gather why no LTFS + what ReactOS calls Sections + hang path.
+Changes :
+  - TakeHandleOfType: crumb every FAIL/ADOPT/MISMATCH + first 40 OK
+    (got/want/status in short + detail logs)
+  - Compositor: CMP-VIS / CMP-WGT / CMP-REQ / CMP-LTFS / CMP-WAIT /
+    CMP-SINK / CMP-FAIL
+  - Navigation: NAV-START / NAV-RTC / NAV-FIN
+  - Hang: HANG / HANG-OK / HANG-DLG / RPH-DIED:exit
+  - Bake crumb: display-comp+inproc+shmadopt+crumbs
+Outcome : Packaged; VM breakthrough.
+          CMP-WGT→REQ→LTFS→SINK OK. NAV-START→RTC→FIN:CO OK.
+          Icons+logo paint. Page text blank; then HANG/HANG-DLG.
+          SHM-ADOPT got=[Semaphore] want=[Section] — ReactOS misnames
+          Section objects (adopt is correct). Later SHM-FAIL 0xC0000008
+          (STATUS_INVALID_HANDLE) on some children.
+          DNS registry watch / WSALookupServiceBegin = soft noise, not
+          launcher cmd failure.
+
+
+RC22 — Enable DirectWrite for Blink text
+----------------------------------------
+Goal    : Restore NTP/page text glyphs; reduce hang after partial paint.
+Changes :
+  - Stop baking/passing --disable-direct-write (use bundled dwrite.dll)
+  - Bake still RemoveSwitch("disable-direct-write") if launcher adds it
+  - SNIPE_FONT mgr=DirectWrite|GDI families=N crumb
+  - Bake crumb: display-comp+inproc+dwrite+crumbs
+Outcome : Regression vs RC21.
+          Script: open then crash (return 128) — familiar.
+          Direct Snipe.exe: stayed up; blank white New Tab; "Page
+          Unresponsive / Wait" for minutes; first time exit via window X
+          worked (no Doctor Watson). Console: Failed to create shared
+          context for virtualization (gpu_channel_manager.cc). No NTP
+          icons (RC21 had icons). SNIPE_FONT never appeared in logs.
+
+
+RC23 — Revert DWrite; soft-skip SCS; XP font stack
+--------------------------------------------------
+Goal    : Restore RC21 paint (icons); stop shared-context CreateGLContext
+          under use-gl=disabled; give Blink faces ReactOS actually has.
+Changes :
+  - Re-bake --disable-direct-write (GDI SkFontMgr)
+  - GetSharedContextState early-out when GL disabled (SNIPE_SCS skip)
+  - NTP CSS: Tahoma / MS Sans Serif / Arial (drop Segoe UI)
+  - Bake crumb: display-comp+inproc+gdi+scs+crumbs
+Outcome : Packaged; superseded by RC24 dense crumbs before VM try.
+
+
+RC24 — Dense breadcrumbs around fail/adjacent paths
+---------------------------------------------------
+Goal    : Never miss a stall point; short+full crumbs 5 deep around
+          SCS / raster / SIS / LTFS / paint / fonts / hang.
+Changes :
+  - SCS: ENTER/CACHE/SKIP/CREATE/FAIL/CURRENT/GL/SKIA/OK
+  - RCB-INIT / RCB-SCS-* / RCB-DEC-*
+  - SIS-INIT / SIS-NOGL / SIS-SCS-* / SIS-OK
+  - LTFS-BEGIN/GPUCH/SCHED/CB/ROOT/SII/SINK/DONE + GPUCH-*
+  - FONT-FACT/GDI/DW + first 40 TF OK/MISS name crumbs
+  - PAINT-DRAW / PAINT-OK / PAINT-NULL / PAINT-DC-FAIL
+  - HANG-WAIT / HANG-KILL / HANG-CLOSE
+  - Bake: display-comp+inproc+gdi+scs+dense
+Outcome : Back to RC21-class: NTP images/icons paint; no page text;
+          soft hang (HANG:0 input-ack, HANG:1 nav-commit); no hard crash.
+          SCS-SKIP/SIS-NOGL/LTFS-DONE/PAINT-OK OK. Renderer TFMISS:Arial
+          + monospace. Continuous full-window PAINT. Script return 128.
+          Root cause for blank text: renderer still called
+          InitializeDWriteFontProxy() after --disable-direct-write and
+          OverrideDefaultSkFontMgr(DWrite).
+
+
+RC25 — Gate DWrite proxy; LCD off; skip first-run
+-------------------------------------------------
+Goal    : Real GDI Blink glyphs; less hang from DWrite + first-run tab.
+Changes :
+  - renderer_main_platform_delegate_win: only InitializeDWriteFontProxy
+    when ShouldUseDirectWrite(); crumbs RNDR-GDI / RNDR-NODW
+  - Bake --disable-lcd-text
+  - Skip chrome://ungoogled-first-run when snipe-force-newtab
+  - NTP: -webkit-font-smoothing:none; FONT-FACT before override check;
+    FONT-SET-OVR crumb; throttle PAINT crumbs
+  - Bake: display-comp+inproc+gdi+nodw+dense
+Outcome : **SUCCESS text+images** on NTP (Arial via FONT-GDI:30).
+          Then soft freeze (hover highlight stuck); Doctor Watson
+          EXCEPTION_BREAKPOINT (0x80000003) in utility Snipe.exe pid=1172.
+          Crumbs: RNDR-GDI/NODW, NAV-FIN:CO, PAINT-OK, SHM-ADOPT:File,
+          no HANG-*. Browser FONT-SET-OVR still ran (InitializeDirectWrite
+          ignored disable-direct-write). Full-window BitBlt storm.
+          dwrite.dll still in Watson module list. Script return 128.
+
+
+RC26 — Throttle BitBlt; GDI-only browser fonts
+----------------------------------------------
+Goal    : Stay interactive after full NTP paint; stop breakpoint from
+          DWrite factory NOTREACHED; cut BitBlt storm.
+Changes :
+  - InitializeDirectWrite respects ShouldUseDirectWrite → GDI only
+  - CreateDWriteFactory: soft-fail HRESULT (no NOTREACHED)
+  - Software BitBlt 10Hz cap on large damage (PAINT-THROTTLE)
+  - SHM adopt only Semaphore|File → Section (REJECT others)
+  - NTP: drop CSS transitions/transform
+  - Bake: gdi+nodw+throttle
+  - NOTE: RC26 briefly skipped uBlock/Ruffle without approval; restored
+    immediately as RC27 — never strip bundled extensions without asking.
+Outcome : Pending VM (use RC27).
+
+
+RC27 — Restore uBlock + Ruffle (mandatory)
+-----------------------------------------
+Goal    : Undo unapproved extension skip; keep RC26 hang mitigations.
+Changes :
+  - Re-enable bundled uBlock Origin + Ruffle on ReactOS SKU
+  - Bake: gdi+nodw+throttle
+Outcome : Packaged; superseded by RC28 EXT crumbs before relying on dump.
+
+
+RC28 — Dense breadcrumbs on extension bring-up
+-----------------------------------------------
+Goal    : See exactly where UBO/Ruffle/PDF component path stalls or dies.
+Changes :
+  - EXT-LOADALL / EXT-LOAD / EXT-ADDED / EXT-UBO / EXT-RUFFLE
+  - EXT-REG / EXT-INSTALL / EXT-ACT
+  - EXT-BG* background host create/deny
+  - EXT-HOST-RNDR / EXT-HOST-OK / EXT-HOST-DIE
+  - EXT-SW-ACT / EXT-SW-REG / EXT-SW-OK / EXT-SW-FAIL
+  - Bake: gdi+nodw+throttle+extcrumbs
+Outcome : VM — full NTP paint then soft hang (no Doctor Watson).
+  EXT install path healthy; EXT-HOST-RNDR then never HOST-OK;
+  EXT-SW-REG then never SW-OK/FAIL; BitBlt n→1200 with zero PAINT-THROTTLE;
+  HANG-DLG storm during slow child boot.
+
+
+RC29 — Expand crumbs around RC28 failpoints (no feature stripping)
+------------------------------------------------------------------
+Goal    : Diagnose where UBO bg / Ruffle SW / BitBlt / hang-dialog stall.
+Changes :
+  - EXT-HOST: SOON/QUEUE/LOAD/BGMF/READY/RF/RPR/DOM/NAV+/COMMIT/NAV!/FAIL
+  - EXT-Q: ADD/POST/RUN/RM/EMPTY (ExtensionHostQueue)
+  - EXT-SW: REGCALL/REGOK/REGFAIL/REGDONE/REGERR/START/STARTFAIL/VERIFY…
+  - PAINT-BLIT + denser PAINT-THROTTLE (with delta_ms)
+  - HANG-DLG sampled + SUP/DUP/NOBR/BG/SHOW early-out crumbs
+  - Bake: gdi+nodw+throttle+failmap
+  - Extensions remain loaded (breadcrumb-only diagnosis)
+Outcome : VM — cmd launch hard-dies return 128 at EXT-HOST-RNDR (no LOAD);
+  direct Snipe.exe gets full NTP then soft freeze (0% CPU); exit_type=Crashed.
+  Cmd truncated crumb logs so direct-run crumbs were wiped from dump.
+
+
+RC30 — CreateRendererNow micro-crumbs + UI heartbeat + keep crumb history
+-----------------------------------------------------------------------
+Goal    : Pin cmd hard-crash vs direct soft-freeze; prove UI thread alive/dead.
+Changes :
+  - EXT-HOST-RDY? / RDY / LOAD! / LOADURL / LOADURL! / BGMF! / EXT-Q-DONE
+  - UI-SHOW + UI-HB:N every 2s (BrowserView::Show) — stops = UI wedged
+  - CMDLEN at bake (argv length / switch count)
+  - snipe-reactos.cmd APPENDS session markers (no longer truncates crumbs)
+  - Bake: gdi+nodw+throttle+failmap+hb
+Outcome : Direct — UI-HB→43 (UI alive) but active=0; UBO NAV+ then never
+  COMMIT/HOST-OK; SW REGCALL never REGOK; BitBlt continues; exit_type=Crashed.
+  Cmd CMDLEN=1106 return 128 after UI-HB:0 (before EXT-Q-RUN).
+
+
+RC31 — Activation / stuck-ext-nav / SW content / input crumbs
+------------------------------------------------------------
+Goal    : Explain active=0 + UBO nav stall + Ruffle SW silence + dead clicks.
+Changes :
+  - ACT+/ACT- (WM_ACTIVATE) + ACT-HOST± (DesktopWindowTreeHost)
+  - EXTNAV+/RTC/FIN + NAV-FAIL; EXT-HOST-STALL polls at 5/15/30/60/120s
+  - SW-REG-WRAP/CORE/JOB/DONE/FAIL/CB-* (content ServiceWorker path)
+  - INPUT-KEY sample; UI-HB adds fg= (GetForegroundWindow match)
+  - Bake: gdi+nodw+throttle+failmap+hb+act
+Outcome : Dual VM dump.
+  Direct EXE (pid 1524, CMDLEN~124): UI-HB→47 with visible=1 active=1 fg=1
+  (RC30 active=0 was a red herring on this run). UBO EXTNAV+ then stalls
+  at 5/15/30/60s with live=1 — never EXTNAV-RTC / HOST-OK / HOST-DOM.
+  NTP gets NAV-RTC; later EXT-HOST-RPR + HANG-SHOW then HANG-OK/CLOSE.
+  Ruffle SW-REG-WRAP/CORE/JOB then silence (no DONE). No INPUT-KEY.
+  Soft freeze with UI pump alive; exit_type=Crashed.
+  Cmd (CMDLEN=1106 switches=33): reaches UI-HB:0 + EXT-Q-RUN
+  (ProcessOneHost remaining=1) then hard death return 128 — no
+  EXT-HOST-RNDR / EXT-Q-DONE. Child renderer starts then browser dies.
+
+
+RC32 — Ext nav / SW job / input / slim cmd argv
+-----------------------------------------------
+Goal    : Pin UBO stall between DidStart and RTC; Ruffle after SW-REG-JOB;
+          whether soft-freeze gets HWND input; stop cmd 1106-char kill.
+Changes :
+  - EXT-HOST-ENTER + EXT-Q-CALL (around CreateRendererNow death window)
+  - NAV-EXT-WILL/START/RESP/BLOCK/FAIL (chrome-extension NavigationRequest)
+  - SW-JOB-START/IMPL/FIND/CONT/NEW/REG + SW-FIND/MOJO/DONE
+  - INPUT-MOUSE / INPUT-RAWKEY (HWND OnWndProc sample)
+  - snipe-reactos.cmd: drop duplicated bake FLAGS (logging + NTP only)
+  - Bake: gdi+nodw+throttle+failmap+hb+act+nav32
+Outcome : Dual VM dump. Cmd argv slim worked (1106→243); both paths now
+  reach the same soft-freeze class.
+  Direct: UI-HB→42 fg=1; UBO NAV-EXT-WILL+START (action=0) then never
+  NAV-EXT-RESP; stalls live=1; SW through FIND/CONT/NEW/REG then silence
+  at CreateNewRegistration; no INPUT-*; HANG then RPR.
+  Cmd: same CreateRendererNow+NAV-EXT-START path (no early 128 at ENTER);
+  dump ends soon after LTFS/children (launcher ERRORLEVEL blank).
+
+
+RC33 — Ext URLLoader + SW CreateNewRegistration crumbs
+------------------------------------------------------
+Goal    : Pin UBO after START (loader/factory/response) and Ruffle after
+          CreateNewRegistration (quota/mojo id).
+Changes :
+  - NAV-EXT-LSTART/LOAD/NONET/THROT/RECV
+  - EXT-URL-CREATE/START/DONE (ExtensionURLLoader)
+  - SW-NEW-REG/BUCKET/ID/ID-DONE/OK
+  - Bake: …+nav33
+Outcome : Dual dump. Direct: UBO through EXT-URL-START + NAV-EXT-RECV
+  (body=1) then NEVER NAV-EXT-RESP — stuck between URLLoader response and
+  NavigationRequest::OnResponseStarted (ParseHeaders / plugin / interceptor).
+  Ruffle: SW-NEW-OK id=0 then EXT-URL-START for background.js; no DONE.
+  Soft freeze UI-HB→58 fg=1; stalls to 120s; no INPUT. Cmd same through
+  THROT! then dies/ends after LTFS (no EXT-URL yet).
+
+
+RC34 — Post-RECV ParseHeaders laser + ExtURL file + SW update
+-------------------------------------------------------------
+Goal    : Pin NAV-EXT-RECV→RESP gap; confirm FileURL handoff; SW after NEW-OK.
+Changes :
+  - NAV-EXT-MAYBE/MIME/CALL/PLUGIN/PARSE*/NOTIFY
+  - EXT-URL-ALLOW/DIR/LOAD/FILE/FILE!
+  - SW-NEW-CONT / SW-UPD* / SW-FETCH*
+  - Bake: …+nav34
+Outcome : Dual dump. **Smoking gun:** UBO `NAV-EXT-RECV` → MIME text/html
+  200 → CALL → PARSE → **PARSE-IPC** then never PARSE-CB/NOTIFY/RESP.
+  Out-of-process NetworkService ParseHeaders hung on ReactOS.
+  Ruffle reached SW-FETCH-DONE (script fetch ok). Soft freeze UI-HB→43.
+  Cmd still ends after THROT!/CreateRendererNow.
+
+
+RC35 — Fix ext ParseHeaders hang + bake NS in-proc
+--------------------------------------------------
+Goal    : Unblock UBO bg commit after RC34 PARSE-IPC stall.
+Changes :
+  - NAV-EXT-PARSE-FORCE: local PopulateParsedHeaders for chrome-extension
+  - Bake NetworkServiceInProcess2 (was only on old long cmd argv)
+  - SW-START / START! / START-DONE / INSTALL crumbs
+  - Bake: …+nav35
+Outcome : **REGRESSION** — hard crash both types, no visuals.
+  NetworkServiceInProcess2 bake was the culprit (switches 20→21).
+  EXE: UI-SHOW/HB:0 then died after NAV-EXT-LOAD/NONET (no THROT);
+  cmd return 128 even earlier. PARSE-FORCE never reached.
+
+
+RC36 — Revert NS in-proc; keep PARSE-FORCE only
+-----------------------------------------------
+Goal    : Restore RC34 boot (visuals + soft-freeze class) while still
+          skipping the hung chrome-extension ParseHeaders IPC.
+Changes :
+  - Remove baked NetworkServiceInProcess2
+  - Keep NAV-EXT-PARSE-FORCE
+  - NAV-EXT-RESET/RESET! around loader_holder_.Reset
+  - Bake: …+nav36
+Outcome : **EXE breakthrough** — PARSE-FORCE→RESP→HOST-OK; NTP paints;
+  stable until SnipeSearch tile click (then hang; mouseovers worked).
+  Focus lost by UI-HB:2 (ACT-); HANG-DLG→HANG-BG (inactive). Ruffle
+  SW-START! never START-DONE. **Cmd:** blue box; THROT!/EXT-Q-DONE then
+  silence (no RECV/PARSE/UI-HB:1).
+
+
+RC37 — Tile-click + cmd blue-box laser crumbs
+---------------------------------------------
+Goal    : RC36 EXE painted + UBO HOST-OK; hung on SnipeSearch NTP tile
+          click (mouseovers OK until click). Cmd = full-page blue box,
+          stall after EXT-Q-DONE / NAV-EXT-THROT! (no RECV/PARSE/UI-HB:1).
+Changes :
+  - RWHV-DOWN/UP/FWD (renderer HWND mouse; frame INPUT-MOUSE missed click)
+  - OPEN-URL (Browser::OpenURLFromTab for tile navigations)
+  - SW-START-STALL (5/15/30/60s if StartWorker never START-DONE)
+  - NAV-EXT-STALL (no OnReceiveResponse after THROT!)
+  - EXT-Q-ALIVE (UI pump probe after CreateRendererNow)
+  - UI-HB fg_hwnd/fg_cls; HANG url=; richer HANG-BG
+  - Bake: …+nav37
+Outcome : Dual class confirmed. EXE paints + HOST-OK + active=1/fg=1, but
+  **HANG:0 (input ack) → HANG-SHOW** then dead clicks (zero INPUT-MOUSE /
+  RWHV). Ruffle SW-START-STALL phase=UPDATE. First EXE session / CMD:
+  UI wedge after EXT-Q-DONE (no EXT-Q-ALIVE); cmd CMDLEN=243 with --v=1.
+  First EXE attempt also BSOD SPIN_LOCK_ALREADY_OWNED (ReactOS ntoskrnl).
+
+
+RC38 — Stop hang dialog eating clicks; slim cmd logging
+-------------------------------------------------------
+Goal    : Restore clickability on painted NTP; test whether --v=1 causes
+          cmd blue-box UI wedge.
+Changes :
+  - Bake --disable-hang-monitor
+  - HANG-SKIP: no HungRenderer modal when nohang baked (commit-timeout path)
+  - INPUT-MOVE sample (pointer reaches frame HWND?)
+  - snipe-reactos.cmd: no --v=1 unless SNIPE_DEV_LOG=1
+  - Bake: …+nohang+nav38
+Outcome : **EXE click works.** RWHV→OPEN-URL→NAV-START https://ttwrite.4up.eu/
+  Omnibox updates; page frozen. Immediate **CMP-VIS:0**; no NAV-RTC /
+  WillStartRequest for https; new renderer spawns. nohang confirmed (no
+  HANG-SHOW). Cmd still blue-box after EXT-Q-DONE at CMDLEN=149 (slim
+  --v=1 did NOT fix cmd alone).
+
+
+RC39 — Laser crumbs on https nav stall + compositor hide
+--------------------------------------------------------
+Goal    : Locate where ttwrite nav dies between DidStart and network, and
+          who hides the compositor (RC38 CMP-VIS:0).
+Changes :
+  - NAV-STALL (https primary; state= after 3/8/20/45s if no READY_TO_COMMIT)
+  - NAV-WILL / NAV-STARTCHK / NAV-BLOCK / NAV-LSTART(!) for http(s)
+  - RWHV-HIDE
+  - Richer CMP-VIS detail on every hide
+  - Keep nohang; bake …+nohang+nav39
+Outcome : EXE paints + HOST-OK + active=1, but **zero RWHV/OPEN-URL**
+  (soft-freeze click class). HANG:1 empty url with **no HANG-DLG** →
+  invisible WC hang (HANG-INVIS). 477 EXT-URL crumbs with per-write
+  FlushFileBuffers. Cmd still blue; LTFS-SCHED, never GPUCH-CB.
+
+
+RC40 — Stop crumb I/O starving UI; sample EXT-URL; GPUCH-STALL
+--------------------------------------------------------------
+Goal    : Restore RC38-class clickability by removing self-inflicted UI
+          stalls from breadcrumb flushing during UBO filter-list storm.
+Changes :
+  - FlushFileBuffers only every 40 writes (not every crumb)
+  - EXT-URL crumbs sampled (first 24, then every 100th)
+  - HANG-IGN / HANG-INVIS / HANG-NOINIT
+  - GPUCH-STALL on ThreadPool if no GPUCH-CB after LTFS-SCHED
+  - Bake: …+nohang+nav40
+Outcome : Flush/sample worked (EXT-URL ~28 vs 477) but **soft-freeze
+  remains** — UI-HB stops at 13, zero clicks. Flush was not root cause.
+  Cmd: LTFS-SCHED, no GPUCH-CB, blue box; launcher blank ERRORLEVEL.
+  EXE LTFS completes; CMD dies on same call after EXT-Q-DONE.
+
+
+RC41 — Defer ext hosts 15s; cmd argv match EXE
+----------------------------------------------
+Goal    : Give NTP LTFS/paint/click window before UBO CreateRendererNow;
+          make cmd launch argv identical to EXE (bake owns NTP URL).
+Changes :
+  - EXT-Q-DELAY: ExtensionHostQueue delay_=15s when nohang baked
+  - snipe-reactos.cmd: no duplicate chrome://snipe-newtab/
+  - Bake: …+nohang+nav41
+Outcome : Packaged as RC41; VM confirmation pending (EXT-Q-DELAY + CMDLEN≈124).
+
+
+RC42 — Dense ROI crumbs for soft-freeze / GPU / SW / nav
+-------------------------------------------------------
+Goal    : Instrument the five highest-ROI hang zones so one dual-launch dump
+          can place the wedge (UI vs GPU vs SW vs hide vs https state).
+Changes :
+  - GPUCH-*: ENTER/LOST/CANCEL/JOIN/CREATE/PEND/INST/REUSE/EST/NOHOST/
+    HOST/MOJO/ONEST/RETRY/PIPE/NOPIPE/FIN/FINMAIN/WAIT/WAIT!
+  - NAV-ST:N sampled SetState for primary http(s)/chrome/chrome-extension
+  - RWHV-HIDE! (cause + occlusion + url) / RWHV-HIDE?
+  - SW-VER-*: START/FIND/REGOK/GO/ONSTARTING/MSGSENT/STARTED/FIN (+fails)
+  - UI-HB-STALL ThreadPool watchdog at 8/20/40s if heartbeat stalls
+  - Bake: …+nohang+nav42
+Outcome : EXE paints + hover ~10–15s then soft-freeze (time, not click).
+  UI-HB stops at **n=12 (~24s)**; last UI crumb **EXT-URL-LOAD** (UBO)
+  with no OnResourceInfoRead. EXT-Q-DELAY worked (NTP window OK);
+  UBO HOST commits (PARSE-FORCE); Ruffle SW-START-STALL phase=3 after
+  SW-VER-MSGSENT. GPUCH-STALL after 2nd LTFS is false-positive (REUSE
+  already CB). CMD: blue box — GPUCH-MOJO sent, SharedImageStub OK,
+  never GPUCH-ONEST/CB; CMDLEN=126.
+
+
+RC43 — Laser crumbs inside LoadExtension
+----------------------------------------
+Goal    : Pin where UI dies after EXT-URL-LOAD (RC42: no OnResourceInfoRead).
+Changes :
+  - One sample gate per LoadExtension; stages share it:
+    LOAD → POL → TOK → (BG|FAV) | HDR → (BUNDLE|NOBUNDLE) → REL →
+    (META|) → VER → POST (after ThreadPool ReadResourceInfo post)
+  - LOAD/POST/REL include url/path detail
+  - Bake: …+nohang+nav43
+Outcome : **LoadExtension cleared.** Full stage chain reached POST+FILE
+  (lz4 etc.); not a sync hang inside LoadExtension. Click dump: EXE lived
+  to UI-HB:17 + EXT-HOST-OK, then click → https://snipesearch.video/
+  (gesture=1): DidStart/WILL/loader Start → CMP-VIS:0 → UI dead.
+  **No-click dump:** 0 OpenURL/mouse; UI-HB to **n=31 (~62s)** still
+  pumping + EXT-HOST-OK — idle is NOT a hard UI-thread death. From HB:3
+  (~6s) fg stolen by **#32770 dialog** (active=0 for rest of session) —
+  looks frozen while pump alive. CMD still blue (GPUCH-MOJO, no CB).
+
+
+RC44 — Dense crumbs: dialog title + HTTPS dark zone + GPUCH reply
+---------------------------------------------------------------
+Goal    : Fish #32770 identity; pin HTTPS after LSTART!; pin CMD MOJO→CB gap.
+Changes :
+  - UI-FG-DLG + fg_title= via GetWindowTextA when fg!=self or #32770
+  - HTTPS mirror of NAV-EXT: NAV-LOAD/NET/THROT(!)/HSTALL/RECV/REDIR/
+    COMPLETE/PARSE(!)/NOTIFY/REQFAIL + NAV-RESP/FAILREQ + NAV-SSL
+  - GPUCH after MOJO: HOSTREQ/HOSTSEND/HOSTCB/HOSTMISS/HOSTRUN +
+    SVCIO/SVCPST/SVCMAIN/SVCFAIL/SVCREPLY + CHEST/CHOK/CHFAIL +
+    DIDINIT + RUNCB
+  - Bake: …+nohang+nav44 (crumbs only; no speculative NetworkServiceInProcess2)
+Outcome : Dual dump (EXE+CMD). **GPU dark zone cracked on CMD:** path reaches
+  HOSTSEND→SVCIO→SVCMAIN→CHEST→CHOK→SVCPST→**SVCREPLY** then **never
+  HOSTCB/ONEST/CB** (Mojo reply GPU→browser UI missing). EXE completes full
+  HOSTCB→HOSTRUN→ONEST→RUNCB→CB. EXE: no #32770 this run; HB→14 + HOST-OK;
+  no https click in dump (no NAV-HSTALL). UI-FG-DLG unused (title empty, fg=Chrome).
+
+
+RC45 — Dense ±50 crumbs around DidStopLoading (post-HOST-OK wedge)
+--------------------------------------------------------------------
+Goal    : Pin exact call after EXT-HOST-OK where UI pump dies (RC44: HB:14 then
+  HOST-OK then zero UI crumbs; ThreadPool watchdog still fired).
+Changes :
+  - EXT-DSL-I:00..49 — 50 inbound RFHI state probes at DidStopLoading ENTER
+  - EXT-DSL-B:00..19 — RFHI→FTN→FrameTree→WC call-chain
+  - EXT-DSL-W:NN / W:NN! — per WebContentsObserver DidStopLoading BEGIN/END
+  - EXT-DSL-B:20..49 — ExtensionHost::DidStopLoading + first-load observers
+  - EXT-DSL-B:50..99 / EXT-DSL-T:* — Registry + LazyBG ProcessPendingTasks
+  - EXT-DSL-A:00..49 — 50 UI PostTasks after first-load path (pump alive?)
+  - Bake: …+nohang+nav45 (crumbs only)
+Outcome : Dual dump. **EXE: DidStopLoading is NOT the wedge.** Full chain
+  EXT-DSL-I:00..49 → B:* → W:00..24 → HOST-OK → LazyBG T:00/01 → A:00..49
+  all complete; UI-HB continues to **21** (~42s wall = Task Manager “42s”
+  CPU Time stuck). After HB:21 **zero** more UI crumbs; children keep
+  spawning (utility/renderer). Watchdog blipped at hb=19 then recovered.
+  **CMD blue-box unchanged:** GPU reaches SharedImageStub OK + callback.Run
+  (channel pipe) but never HOSTCB/ONEST/CB; HB stops at 0; screenshot shows
+  single Snipe.exe @ 1s CPU (log did briefly attach child pids 700/1860).
+
+
+RC46 — Dense UI message-pump crumbs after A:49 / HB:20 (hone exact hang)
+------------------------------------------------------------------------
+Goal    : Pin whether EXE soft-freeze is inside MsgWait / DoWork /
+  DispatchMessage / delayed task queue after DidStopLoading cleared.
+Changes :
+  - UI-PUMP-ARM on EXT-DSL-A:49 and UI-HB:20
+  - UI-P:NNN pump crumbs: PEEK/DOW/IDLE/WAIT/DISP (+ ! exits)
+  - EXT-DSL-P:00..49 immediate + EXT-DSL-D:00..49 @100ms after A:49
+  - Armed HB ticks every 200ms (was 2s) for sub-second last-HB
+  - Bake: …+nohang+nav46 (crumbs only)
+Outcome : Dual dump. **Pump laser misfired:** UI-PUMP-ARM + P:00..49 +
+  D:00..12 all on UI thread, but **zero UI-P:*** — arm flag was
+  header-`static` (per-TU); message_pump_win never saw armed. EXE froze
+  earlier this run at **HB:12** (Task Manager fg #32770); last UI crumb
+  D:12 (~1.2s after A:49). CMD blue-box same: HOSTSEND then never HOSTCB;
+  single Snipe @ 0s CPU / blue box.
+
+
+RC47 — Fix process-wide pump-arm + arm at HB:10
+-----------------------------------------------
+Goal    : Actually emit UI-P WAIT/DOW/DISP crumbs through the freeze.
+Changes :
+  - Arm flag via inline function local-static (shared across TUs)
+  - UI-PUMP-ARM also at UI-HB:10 (RC46 froze before HB:20)
+  - Bake: …+nohang+nav47
+Outcome : Dual dump. **UI-P laser works** (153 short tokens). EXE soft-freeze
+  unchanged (expected). Last UI crumbs: **D:08 → HB:15 → DOW!imm n=285**,
+  then zero UI; children keep spawning. Hang is **right after a completed
+  DoWork(immediate)** — next PEEK/DoWork never logs (sampling every 5 after
+  n=120 may hide 286–289). No DISP crumbs (not stuck in DispatchMessage).
+  One INFINITE MsgWait enter (n=180) earlier did eventually continue.
+  CMD: callback.Run×2, still **0 HOSTCB/ONEST/CB**; blue-box / 1s CPU.
+
+
+RC48 — Every pump step + RunTask enter/exit (name the wedging task)
+-------------------------------------------------------------------
+Goal    : After RC47 DOW!imm n=285 silence, identify the next task / pump
+  step that never returns (sampling hid 286–289).
+Changes :
+  - UI-P: no every-5 skip; cap 800
+  - UI-T:NNN / UI-T:NNN! around SequenceManager RunTask (file:line func)
+  - Bake: …+nohang+nav48 (crumbs only)
+Outcome : Dual dump. Soft-freeze unchanged (expected). **Laser half-worked:**
+  UI-P/UI-T hit cap 800 → ENTER logging stopped; EXIT spam (~182k lines)
+  with stale n=800 polluted the log. Real UI trail: HB→19 then UI tid
+  drowned in **proto_database_impl.h:293 ParseLoadedKeysAndEntries**
+  (dominant EXIT site), last UI crumbs ~line 5669 then silence; other
+  threads keep EXIT-spamming to EOF.   CMD: callback.Run×2, **0 HOSTCB**.
+
+
+RC49 — MEGA crumbs: UI-tid-only + ProtoDB ParseLoadedKeys laser
+----------------------------------------------------------------
+Goal    : Name the exact ProtoDatabase/UI task that never returns after
+  RC48 drowned UI in ParseLoadedKeysAndEntries (cap broke the trail).
+Changes :
+  - Arm stores UI tid; UI-P/UI-T only on that tid (no cross-thread spam)
+  - Cap raised to 10000; paired enter/exit stack; arm at HB:5
+  - PDB-KE/KK/KE!/KCB/KCB! around ParseLoadedKeysAndEntries + client CB
+  - PDB-ENT/KEY/CB for ParseLoadedEntries; PDB-INIT/LOAD; SDICT*
+  - Bake: …+nohang+nav49
+  - Fix: PDB crumbs out-of-line (snipe_reactos_pdb_crumb*) — early_log
+    Windows.h must not enter proto_database_impl.h (breaks
+    chrome_content_browser_client windows_h_disallowed)
+Outcome : Packaged RC49
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC49-portable.zip
+  Read dump: last PDB-KCB without PDB-KCB!; last unpaired UI-T; last UI-P
+  phase; CMD still HOSTCB gap after callback.Run.
+
+
+RC50 — Thin ~90% of pre-first-paint crumbs
+------------------------------------------
+Goal    : Keep enough early trail to spot regressions; stop drowning
+  post-paint mega crumbs (RC49) in DLL/EXT/NAV noise.
+Changes :
+  - FP-ARM at PAINT-OK (SnipeReactosMarkFirstPaint)
+  - Pre-FP: allowlist milestones/fails/GPU*; else keep 80 then every 10th
+  - Post-FP: full density (UI-P/UI-T/PDB unchanged)
+  - Bake: …+nohang+nav50
+Outcome : Packaged RC50
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC50-portable.zip
+  Expect FP-ARM after PAINT-OK; pre-FP short log much thinner; post-FP
+  UI-P/UI-T/PDB still dense.
+
+
+RC51 — OnProcessLaunched / ObjectWatcher laser crumbs (no speculative fix)
+------------------------------------------------------------------------
+Goal    : RC50 EXE soft-freeze = unpaired UI-T:951 OnProcessLaunched.
+  Name the exact step (WATCH / DUP / DEL / TRACE / OW-REG / OW-WAIT).
+Changes :
+  - CPL-ENTER/WATCH/DUP/DEL/NOTIFY/TRACE/BGT/DONE in
+    BrowserChildProcessHostImpl::OnProcessLaunched
+  - OW-REG/REGW/REG!/CB/SIG/STOP/UNREG/WAIT in ObjectWatcher
+  - GPL-*/UPL-*/RPL-* on GPU/utility/renderer OnProcessLaunched
+  - Pre-FP allowlist CPL-/OW-/RPL-/GPL-/UPL-
+  - Bake: …+nohang+nav51
+Outcome : Packaged RC51
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC51-portable.zip
+  Read: last CPL-* / OW-* without matching ! — that step is the wedge.
+
+
+RC52 — Trim RC≤40 crumbs behind OnProcessLaunched
+-------------------------------------------------
+Goal    : Cut success/microstep noise from RC40-or-earlier crumbs once
+  soft-freeze is pinned at OnProcessLaunched (keep milestones/fails/GPU).
+Changes :
+  - Drop: SHM-OK, TFOK, PAINT-DRAW, E0a–e, E1a–i, E2b/c, FT1/2*, CH1/2/4/5a
+  - Drop: EXT-LOADALL/REG/INSTALL*, EXT-HOST ladder, EXT-Q-ADD/POST/RM,
+    EXT-URL intermediates, SW-JOB/FIND/NEW intermediates, HANG-SUP/DUP/…
+    ACT±/INPUT-KEY/MOVE, SCS/RCB/SIS success steps, CMP-WGT/VIS:1, FONT-OVR
+  - Keep: PAINT-OK/BLIT, UI-HB, LTFS/GPUCH, EXT-HOST-OK/STALL, EXT-Q-RUN,
+    CPL/OW/RPL/UI-P/UI-T/PDB, fails/stalls
+  - Bake: …+nohang+nav52
+Outcome : Packaged RC52
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC52-portable.zip
+  Still read: last CPL-/OW-* without ! for OnProcessLaunched wedge.
+
+
+RC53 — Fix ObjectWatcher UnregisterWait hang (ReactOS/NT5)
+------------------------------------------------------
+Goal    : RC52 EXE soft-freeze = UI-T simple_watcher Notify → OW-WAIT
+  (UnregisterWaitEx completion event never signals). 0 OW-WAIT! in dump.
+Changes :
+  - StopWatching: if GetVersion()<VISTA use UnregisterWait (no event.Wait)
+  - Crumbs: OW-FIX-NT5 / OW-FIX-NT5! around the NT5 path; keep OW-WAIT on
+    Vista+ path; OW-UNREG! after Reset
+  - Bake: …+nohang+nav53
+Outcome : Packaged RC53
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC53-portable.zip
+  Success trail: OW-FIX-NT5 → OW-FIX-NT5! → OW-UNREG! (no stuck OW-WAIT).
+  Failure: OW-FIX-NT5 without OW-FIX-NT5! / OW-UNREG!.
+
+
+RC54 — NetworkService DNS/TCP/TLS crumbs after NAV-THROT!
+--------------------------------------------------------
+Goal    : RC53 HTTPS stall = NAV-THROT! then NAV-HSTALL (UI alive); never
+  OnReceiveResponse. Laser whether gap is DNS, TCP, or TLS inside
+  NetworkService after ThrottlingURLLoader::Start. Crumbs only — no
+  NetworkServiceInProcess2, no speculative networking fixes.
+Changes :
+  - url_loader: NS-START / NS-RESP / NS-SSLERR / NS-DONE / NS-REDIR (http(s))
+  - transport_connect_job: NS-DNS / NS-DNS! / NS-TCP / NS-TCP!
+  - ssl_connect_job: NS-SSL / NS-SSL!
+  - PreFpAlwaysKeep: add "NS-" (base + chrome/common + content/app sync)
+  - Bake: …+nohang+nav54
+Outcome : Packaged RC54
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC54-portable.zip
+  Finding: **NetworkService never emitted NS-START** after NAV-THROT!;
+  utility process trail stops at **B1** (no NS-DNS/TCP/SSL). HTTPS stall
+  is before/outside the NS laser path — not a DNS/TCP/TLS mid-handshake
+  wedge named by these crumbs.
+
+
+RC55 — Crumb trim + Mojo/NS gap + menu opacity laser (package)
+--------------------------------------------------------------
+Goal    : Ship one build with (1) RC≤45 crumb halve, (2) Mojo→NS gap
+  laser after RC54 zero-NS finding, (3) menu black-square opacity laser.
+Changes :
+  - Drop/thin RC≤45 noise (CMP-SINK, GPUCH-PEND/REUSE, HANG-DLG/IGN/
+    NOINIT, SW-JOB leftovers, FONT-DW success); thin NAV-ST / OW-REG*
+  - Short-log harden (one WriteFile + NUL-safe tok_copy)
+  - Mojo/NS: NAV-MOJO/!, NS-LAUNCH/INPROC/QVER/!, NS-INIT/BIND, NS-CORS,
+    NS-DEFER, UT-ENTER, B1!
+  - Menu opacity: MENU-INIT (op/bub/rad/sw), MENU-STYLE, MENU-CREATE
+    (xlu/dwm), MENU-NEED, MENU-ULW / MENU-ULW! around UpdateLayeredWindow
+  - PreFp keep: UT-, NAV-MOJO, MENU-
+  - Bake: …+nohang+nav57
+Outcome : Packaged RC55
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC55-portable.zip
+  Read short log on menu open: MENU-INIT→STYLE→CREATE→NEED→ULW
+  (black square likely ULW_ALPHA / WS_EX_LAYERED on ReactOS).
+  HTTPS: expect NAV-MOJO then NS-* or stall named before TLS.
+  Note: bake has --disable-gpu-compositing, so MENU-ULW may never fire
+  (Direct BitBlt path). RC56 adds MENU-SWOUT-D / MENU-BLIT for that fork.
+
+
+RC56 — Menu Direct BitBlt fork (disable-gpu-compositing)
+--------------------------------------------------------
+Goal    : With baked --disable-gpu-compositing, CreateSoftwareOutputDeviceWin
+  always takes Direct BitBlt — never LayeredWindowUpdater / MENU-ULW.
+  That BitBlt of translucent menu shadow alpha → opaque black square.
+Changes :
+  - MENU-SWOUT-D / SWOUT-D when Direct forced by disable-gpu-compositing
+  - MENU-SWOUT-L if Layered path taken; SWOUT-SC for swapchain
+  - MENU-BLIT when EndPaint BitBlts a kWindowTranslucent HWND
+  - PreFp keep: SWOUT-
+  - Bake: …+nohang+nav58
+Outcome : Packaged RC56
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC56-portable.zip
+  Menu trail: MENU-INIT→CREATE→MENU-SWOUT-D xlu=1→MENU-BLIT (no ULW)
+
+
+RC56 dump (Downloads\snipe_reactos_breadcrumb (1)) — findings
+--------------------------------------------------------------
+Bake: nohang+nav58. Session: 2nd tab, settings, menus, HTTPS toot fail.
+
+Menu black square — CONFIRMED:
+  MENU-INIT op=xlu bub=1 rad=12 sw=1 → MENU-CREATE xlu=1 dwm=0
+  → MENU-SWOUT-D xlu=1 → MENU-BLIT; **0× MENU-ULW / MENU-SWOUT-L**
+  Cause: translucent bubble-shadow menu + baked --disable-gpu-compositing
+  → Direct BitBlt (no ULW_ALPHA) → opaque black halo.
+
+HTTPS — still not TLS; Mojo reaches NS pipe but NS never lives:
+  OPEN-URL → NAV-NET → NAV-THROT → NAV-MOJO → NAV-MOJO! → NAV-HSTALL
+  → NAV-FIN:XO
+  **1144× NS-LAUNCH + 1144× NS-QVER, 0× NS-QVER! / NS-INIT / NS-BIND /
+  NS-CORS / NS-START / DNS / TCP / SSL**
+  Utilities that actually started: storage + ProcessorMetrics only
+  (**no network.mojom.NetworkService process / UT-ENTER**).
+  Browser keeps re-Launching Network Service; QueryVersion never answers.
+
+
+Current status (after RC56 dump)
+------------------------------
+Done / mostly done:
+  - Boot, NTP paint, DidStopLoading cleared, pump arm fixed
+  - OW-FIX-NT5 UnregisterWait path (RC53)
+  - RC49–RC54 soft-freeze + NS DNS/TCP/TLS lasers
+  - RC55/56 menu lasers; RC56 dump confirms Direct BitBlt black square
+
+Open:
+  - EXE: Network Service never comes up (NS-LAUNCH storm, no NS process)
+  - Menu: fix translucent→opaque / skip bubble shadow on ReactOS
+  - Cmd blue-box: GPUCH HOSTSEND→SVCREPLY then never HOSTCB
+
+
+RC57 — Opaque menus + NetworkService Launch laser
+-------------------------------------------------
+Goal    : (1) Fix menu black square confirmed in RC56 dump. (2) Laser why
+  ServiceProcessHost::Launch never yields a live NetworkService utility
+  (1144× NS-LAUNCH, 0× UT-ENTER network, 0× NS-QVER!).
+Changes :
+  - menu_config_win: if --disable-gpu-compositing → corner_radius=0,
+    use_bubble_border=false
+  - MenuHost: same switch → force opaque, no shadow, no rounded_corners
+  - NS-SPH / NS-SPH-OK / NS-SPH! around LaunchServiceProcess
+  - NS-UPH / NS-UPH-OK / NS-UPH! / NS-UPH-LAUNCH in UtilityProcessHost::Start
+  - NS-THRASH / NS-REBIND when GetNetworkService resets bound-but-not-
+    connected remote (likely launch thrash)
+  - NS-GONE on OnNetworkServiceProcessGone
+  - PreFp: SPH, UPH
+  - Bake: …+nohang+nav59
+Outcome : Packaged RC57
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC57-portable.zip
+  Menu expect: MENU-INIT op=opq bub=0 (no MENU-SWOUT-D xlu=1)
+  NS expect: NS-SPH→NS-UPH→NS-UPH-LAUNCH→CPL/UT-ENTER network… or
+  NS-THRASH storm / NS-UPH! naming the gap
+
+
+Current status (after RC57)
+------------------------------
+Done / mostly done:
+  - Boot, NTP paint, DidStopLoading, OW-FIX-NT5
+  - Menu black square fix (opaque under disable-gpu-compositing)
+  - NS Launch laser (SPH/UPH/THRASH)
+
+Open:
+  - EXE: Network Service never comes up — confirm via RC57 crumbs
+  - Cmd blue-box: GPUCH HOSTSEND→SVCREPLY then never HOSTCB
+
+
+RC58 — Network Job/AppContainer spawn lasers (post-explore)
+-----------------------------------------------------------
+Goal    : RC57 covers SPH/UPH/THRASH; explore says Network-only fail is
+  likely CreateUnsandboxedJob / AppContainer NetworkInitializeConfig /
+  OnProcessLaunchFailed (previously empty). Fill that gap.
+Changes :
+  - NS-UPH-FAIL on UtilityProcessHost::OnProcessLaunchFailed (err code)
+  - NS-AC-INIT / NS-AC-INIT! / NS-AC-INIT-OK in NetworkInitializeConfig
+  - NS-JOB-NEED when Network requires unsandboxed Job
+  - NS-JOB-CREATE / NS-JOB-CREATE! / NS-JOB-SPAWN! in LaunchWithoutSandbox
+  - Bake: …+nohang+nav60
+Outcome : Packaged RC58
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC58-portable.zip
+
+
+Current status (after RC58)
+------------------------------
+Done / mostly done:
+  - Menu opaque fix (RC57)
+  - NS Launch + Job/AppContainer lasers (RC57–58)
+
+Open:
+  - EXE: Network Service spawn — read NS-THRASH / NS-JOB-* / NS-AC-* / NS-UPH-FAIL
+  - Cmd blue-box: GPUCH HOSTSEND→SVCREPLY then never HOSTCB
+
+
+RC58 dump finding + RC59 trim + NT5 Network Job skip
+----------------------------------------------------
+RC58 dump (Downloads\RC58\RC58), bake nav60:
+  Menu: MENU-INIT op=opq bub=0 — black square FIXED.
+  HTTPS: NS-JOB-NEED → NS-JOB-CREATE OK → **NS-JOB-SPAWN! gle=1**
+    → NS-UPH-FAIL err=63 (SBOX_ERROR_CANNOT_LAUNCH_UNSANDBOXED_PROCESS)
+    → NS-GONE / NS-THRASH storm. No network UT-ENTER.
+  Volume: UI-T~20k UI-P~10k PDB~1k (pre-RC55 noise).
+
+RC59 changes:
+  - FIX: NT5 skip Network unsandboxed Job (LaunchProcess+job → gle=1)
+    crumb NS-JOB-SKIP
+  - Drop: UI-P/UI-T (soft-freeze solved), PDB, INPUT-*, NAV-ST,
+    OW-REG/REGW/REG!/SIG/DEL/STOP success spam, MENU-BLIT/SWOUT
+  - Thin: NS-SPH/UPH/LAUNCH/GONE/JOB-NEED success + fail storms
+  - Keep: all NS failure lasers, OW-FIX-NT5/UNREG/WAIT, GPUCH blue-box,
+    NAV-NET/MOJO/HSTALL, MENU-INIT, UT-ENTER, CPL/UPL
+  - Bake: …+nohang+nav61
+Outcome : Packaged RC59
+  Dist: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC59-portable.zip
+  Expect: NS-JOB-SKIP → UT-ENTER network.mojom.NetworkService → NS-QVER!
+
+
+Current status (after RC59)
+------------------------------
+Done:
+  - Menu opaque (RC57)
+  - Network Job spawn root cause named (RC58) + NT5 skip fix (RC59)
+  - Crumb volume cut (UI/PDB/INPUT/OW-REG)
+
+Open:
+  - EXE: confirm NetworkService lives after NS-JOB-SKIP
+  - Cmd blue-box: GPUCH HOSTSEND→SVCREPLY then never HOSTCB
+
+
+RC59 dump — DrWtsn after NS-JOB-SKIP (EXCEPTION_BREAKPOINT)
+-----------------------------------------------------------
+NS-JOB-SKIP worked: UT-ENTER network.mojom.NetworkService → NS-INIT/BIND
+  → NS-QVER!. Then Network Service (and browser) hit ImmediateCrash /
+  EXCEPTION_BREAKPOINT (0x80000003) — stack shows "utility" string.
+  Newly reachable CHECK inside NS bring-up, not a soft hang.
+
+
+RC60 — Revert Job skip (recover from Watson); keep crumb trim
+-------------------------------------------------------------
+Goal    : Soft-fail Network spawn again (NS-JOB-SPAWN!) instead of DrWtsn.
+  Keep RC59 crumb volume cuts. Start local git branch snipe-reactos-local.
+Changes :
+  - Restore Network unsandboxed Job assignment (undo NS-JOB-SKIP)
+  - Bake: …+nohang+nav62
+  - Rollback artifact if needed: dist …-RC58-portable.zip (last no-crash)
+Outcome : Packaged RC60
+
+
+RC60 dump — soft-fail restored (no Watson)
+-------------------------------------------
+Confirmed bake nav62. NS-JOB-SPAWN! gle=1 ×300 (no SKIP). UI lives
+(UI-HB:200+). HTTPS NAV-START→NAV-MOJO→NAV-STALL. Menus OK. NS thrash
+UPH-FAIL err=63. Session exited cleanly (E1j); no DrWtsn.
+
+
+RC61 dump — NS lives then browser dies (same RC59 cliff)
+------------------------------------------------------
+NS-JOB-ASSIGN! gle=1 → NetworkService UT-ENTER → NS-BIND/INIT → NS-QVER!
+worked. Browser pid then goes silent after SharedImageStub::Initialize
+(no E1j on browser = ImmediateCrash). No Appcrash in dump folder.
+Second session reached paint; Task Manager was foreground (possible kill).
+
+
+RC63 dump — cascade complete through SW device; AV after LTFS-DONE
+-------------------------------------------------------------------
+Bake nav65. Full software path visible:
+  GPL-INPROC→IGPU-*→GPUCH-OK→LTFS-ROOT→FS-ROOT→FSM-CREATE→RCFS-*→
+  OSP-SW→OSP-SWDEV!→SWOUT-D→LTFS-DONE→FSM-CREATE!
+Then NS-QVER! and VEH AV eip=1002C76D acc=7080003C (pwrp_k32; same site
+as RC62). No PAINT. First session died earlier mid-CPL; second got the
+full cascade. VEH rate-limit readable.
+
+
+Current status (after RC63 dump)
+--------------------------------
+Done:
+  - Cascade lasers prove software frame-sink + SWOUT device create OK
+  - Crash is after LTFS-DONE, still pwrp_k32+0x2C76D @ fixed acc=7080003C
+
+Open:
+  - EXE: what runs after FSM-CREATE!/LTFS-DONE before first PAINT
+    (Display draw / first BitBlt / concurrent Interlocked*)
+  - Fix or bypass pwrp_k32 Interlocked path at that site
+  - Cmd blue-box GPUCH (separate)
+
+
+RC64 — pwrp TLS Vista-skip + DISP lasers + VEH regs
+---------------------------------------------------
+Root cause (RC63): AV eip=pwrp+0x2C76D acc=7080003C is NOT InterlockedAdd.
+  Internal TLS helper: GetVersion(); if <6 walk PE TLS via [ebx+0x3C].
+  Junk HMODULE ebx=0x70800000 → read 0x7080003C. Vista+ path is pure no-op ret.
+Changes:
+  - Package: one-byte patch pwrp_k32 cmp al,6 → mov al,6 (force Vista no-op)
+    ReactOS/scripts/patch-pwrp-k32-tls-vista-skip.py (hooked in package script)
+  - VEH-REG: first 3 AVs log ebx/esi/edi/eax/esp/[esp]
+  - DISP-DRAW / DISP-BEG / DISP-END / DISP-SWAP lasers (post-LTFS → PAINT)
+  - Bake: …+nohang+nav66
+Outcome : Build/package RC64
+
+
+RC64 dump — Vista-skip broke TLS; AV right after B1
+-------------------------------------------------
+Bake nav66 confirmed. Dies immediately after B1 with DrWtsn:
+  VEH AV eip=chrome+… acc=0C00000B
+  VEH-REG ebx=1 esi=pwrp!GetCurrentProcess edi=-1 eax=0 ret=…
+  Watson: ecx=0C000007 — chrome TLS read [ecx+4] via fs:[0x2C]
+  Thread also in LdrpCallTlsInitializers / LdrShutdownThread.
+Root cause: RC64 forced Vista no-op skipped NT5 IMAGE_TLS bring-up
+  that ReactOS still needs → garbage TLS slots → hard crash.
+  Old 7080003C gone, but regress vs RC63 cascade.
+
+
+RC65 — MZ-guard only (keep NT5 TLS walk for real modules)
+---------------------------------------------------------
+Changes:
+  - Revert Vista-force; replace GetVersion/cmp/jae with:
+      cmp word [ebx],'MZ' / jne vista_ret / mov eax,[ebx+3Ch]
+    Junk HMODULE (no MZ) → no-op; real PE → TLS walk runs.
+  - Same chrome (nav66 + DISP lasers); package-only pwrp patch.
+Outcome : Packaged RC65 (BAD — cmp-word length miscount; do not use)
+
+
+RC66 — repair MZ-guard byte count (cmp word = 5, not 6)
+-------------------------------------------------------
+RC65 patch wrote 16 bytes and left a stray 3C before push esi
+(corrupting the TLS helper). Fixed signature is 17 bytes with
+3 nops + jne rel=0xC9 so mov/[ebx+3Ch] and push esi stay aligned.
+Outcome : Packaged RC66
+
+
+Key paths
+---------
+Tree build     : C:\supermium\src\out\ReactOS
+Bake           : chrome\app\chrome_main_delegate.cc (ReactOS/0.3 block)
+Launcher       : ReactOS\xp-sku\snipe-reactos.cmd
+Package script : ReactOS\scripts\package-snipe-x86-reactos-patched.ps1
+Dist zips      : ReactOS\dist\SnipeBrowser-*-reactos-RC0N-portable.zip
+Living notes   : Chromium2003DLL\FILL-IN.md
+Git SOP        : C:\supermium\src branch snipe-reactos-local (+ dist RC zips)
+
+
+Notes
+-----
+- Distro must not require the .cmd for critical flags; bake owns those.
+- Do not replace ReactOS system32 with MS DLLs; app-local / OCA only.
+- ThinLTO builds use ninja -j 1 to avoid OOM.
+- Doctor Watson only appears on hard crashes; hung renderer + Task Manager
+  End Process will not produce a Watson dump.
+- Skip RC65 zip if already copied; use RC66.
+
+
+RC66 dump — almost UI; MZ probe still AVs on junk ebx
+-----------------------------------------------------
+Bake nav66. Got UI-HB visible, DidStartNavigation, GPUCH establish,
+NS-QVER path — closest to paint yet. Then VEH AV eip=pwrp+0x2C75F
+acc=70800000 (the cmp [ebx],'MZ' itself). ebx=70800000 unmapped;
+probe derefs → same bullet, different instruction. No PAINT/DISP.
+More crumbs NOT needed — fix is safe reject without deref.
+
+
+RC67 — cmp ebx,0x70800000 (no memory read) then TLS walk
+--------------------------------------------------------
+Replace MZ-guard with register compare against known junk base;
+je vista_ret, else mov eax,[ebx+3Ch] + original walk. Package-only.
+Outcome : Packaged RC67
+
+
+RC67 dump — PAINT-OK + clickable UI; crash on edi TLS twin; HTTPS TCP hang
+-------------------------------------------------------------------------
+Bake nav66. Breakthrough: PAINT-OK / DISP-* / UI-HB / NTP rendered and
+stayed clickable after Appcrash dialog (fg=Chrome_WidgetWin_1).
+Crash moved: eip=pwrp+0x2C648 acc=7080003C — sibling TLS helper using
+edi (not ebx). VEH-REG edi=70800000. Entry reject only covered ebx site.
+HTTPS toot: NAV-NET→NAV-THROT!→stall; later NS-DNS result=0 + NS-TCP
+but never NS-TCP!/NS-SSL/NAV-RECV — DNS works, TCP connect hangs.
+
+
+RC68 — all pwrp TLS sites + full net chain crumbs
+-------------------------------------------------
+Changes:
+  - Package: safe-reject 0x70800000 on ALL 3 GetVersion+PE-walk sites
+    (1× ebx, 2× edi)
+  - Crumbs: NS-GAI/GAI! (getaddrinfo), NS-DNS! +first IP, NS-TCP-A/A!
+    (subjob), NS-SOCK/SOCK! (TCPClientSocket)
+  - Bake: …+nohang+nav67
+Outcome : Build/package RC68
+  Rebuild : not recorded (pre-accounting SOP)
+
+
+PROTECTED BREADCRUMBS — see ReactOS\PROTECTED-BREADCRUMBS.md
+-------------------------------------------------------------
+Canonical answer-annotated list (exact short tokens that named wedges or
+proved fixes, RC54→RC71). Do not drop those when thinning. See the .md —
+no wildcards; `UI-HB:N` is the only numbered form.
+
+
+Key paths
+---------
+Tree build     : C:\supermium\src\out\ReactOS
+Bake           : chrome\app\chrome_main_delegate.cc (ReactOS/0.3 block)
+Launcher       : ReactOS\xp-sku\snipe-reactos.cmd
+Package script : ReactOS\scripts\package-snipe-x86-reactos-patched.ps1
+Dist zips      : ReactOS\dist\SnipeBrowser-*-reactos-RC0N-portable.zip
+Living notes   : Chromium2003DLL\FILL-IN.md
+Protected crumbs: ReactOS\PROTECTED-BREADCRUMBS.md
+Git SOP        : C:\supermium\src branch snipe-reactos-local (+ dist RC zips)
+
+
+Notes
+-----
+- Distro must not require the .cmd for critical flags; bake owns those.
+- Do not replace ReactOS system32 with MS DLLs; app-local / OCA only.
+- ThinLTO builds use ninja -j 1 to avoid OOM.
+- From RC68+: record Rebuild dirty_steps/CXX/relink on each Outcome (see header).
+- Doctor Watson only appears on hard crashes; hung renderer + Task Manager
+  End Process will not produce a Watson dump.
+- Skip RC65; RC67 painted but still crashes — use RC68+.
+
+
+RC68 dump — paint solid; HTTPS partial; settings BSOD; ttwrite SSL die
+----------------------------------------------------------------------
+Bake nav67 + all-site pwrp TLS reject. Dump: C:\Users\drive\Downloads\rc68\
+
+Paint: PAINT-OK x2, DISP-*, UI-HB to 200+, NTP fine. VEH AV once
+(eip=1791FC7E null, wait-thread after OW DoneWaiting) — survived.
+
+HTTPS: filter lists OK (yoyo.org, github.io malware-filter) net_error=0
+full chain NS-GAI→DNS→TCP→SOCK→SSL→RESP→DONE. Real remote works.
+
+ttwrite.4up.eu: DNS OK (188.114.97.9 CF), TCP sock done rv=0 after long
+stalls (3/8/20/45s), then SSL fail → net_error=-15 ERR_SOCKET_NOT_CONNECTED
+(ssl=0). Not a DNS problem — post-TCP TLS to Cloudflare dies on ReactOS.
+
+Settings: UI reachable (screenshot “You and Google”); chrome://settings
+not logged via OpenURL. Idle/settings and ttwrite both ended in ReactOS
+BSOD STOP 0x0000001E (0x80000003, …) ntoskrnl — STATUS_BREAKPOINT /
+kernel ASSERT, not user-mode pwrp AV. Trail ends mid-GPU after nav fail;
+BSOD itself is ReactOS under Snipe memory/settings load.
+
+Branding: IDS_SETTINGS_PEOPLE still “You and Google”.
+
+
+RC69 — TLS1.2 bake + settings branding + SSL-fail crumb
+-------------------------------------------------------
+Changes:
+  - Bake: --ssl-version-max=tls1.2, --renderer-process-limit=3
+    (…+tls12+rlim3+nav68)
+  - Crumb: NS-SSL-F when handshake result!=OK (was always NS-SSL!)
+  - Branding: package patches en-US.pak “You and Google” → “You and Snipe!”
+    (same UTF-8 length; avoids grit rebuild). Source .grdp left for later.
+Outcome : Packaged RC69
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC69-portable.zip
+  Rebuild : dirty_steps=340  CXX=1  relink=chrome.dll+chrome.exe
+  (aborted grit cascade earlier hit dirty_steps=2767 — do not count that)
+
+
+PROTECTED BREADCRUMBS — see ReactOS\PROTECTED-BREADCRUMBS.md (canonical)
+
+
+RC69 dump — connection closed; HTTP stall; BSOD; then won't start (0xB7)
+----------------------------------------------------------------------
+Bake tls12+rlim3+nav68 confirmed. PAINT-OK.
+
+ttwrite: UI “connection terminated” = net_error=-100 ERR_CONNECTION_CLOSED
+(also -15). DNS+TCP still OK; TLS1.2 did not fix Cloudflare — peer closes.
+NS-SSL-F x5 / NS-SSL! x4.
+
+Second site http://snipeoffice-xp.neocities.org/ (plain HTTP) also stalled
+3/8/20/45s with no response — not TLS-only. uBlock filter storm concurrent.
+Then same ReactOS BSOD STOP 0x1E (0x80000003) ntoskrnl.
+
+After BSOD: relaunch loops E2FAIL. debug.log:
+  Failed to load chrome.dll: Cannot create a file when that file already
+  exists. (0xB7 = ERROR_ALREADY_EXISTS). Cause: PreReadFile maps chrome.dll
+  as READ_CODE_IMAGE then PrefetchVirtualMemory; ReactOS leaves image
+  section wedged so LoadLibraryExW fails.
+
+
+RC70 — skip PreReadFile on ReactOS (fix won't-start after BSOD)
+-------------------------------------------------------------
+Changes:
+  - main_dll_loader_win.cc: ALWAYS skip PreReadFile in chrome.exe loader
+    (chrome_initial lacks SNIPE_FORCED_OS_MARKER — ifdef path was a no-op);
+    crumb E2-NOPR; E2FAIL logs gle=0x…
+Outcome : Packaged as RC71 (RC70 zip was a dud — ifdef never fired in chrome.exe)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC71-portable.zip
+  Skip RC70 zip if present.
+  Rebuild : dirty_steps=3  CXX=1 (main_dll_loader_win)  relink=chrome.exe
+  (RC70 dud + RC71 good share the same tiny exe-only rebuild)
+
+
+RC71 dump — relaunch fixed; pages still dead (post-connect I/O)
+-------------------------------------------------------------
+E2-NOPR + E2OK, E2FAIL=0 — PreRead skip works; survived relaunch; no BSOD.
+PAINT-OK x2. Bake tls12+rlim3+nav68.
+
+Nothing loads:
+  https://toot.snipesearch.co.uk — DNS OK, sock done :443 rv=0, then
+    net_error=-7 ERR_TIMED_OUT ssl=0 (SSL handshake never finishes).
+  http://snipeoffice-xp.neocities.org — DNS OK, sock done :80 rv=0, then
+    net_error=-15 ERR_SOCKET_NOT_CONNECTED (plain HTTP!).
+So failure is after TCP connect on both TLS and cleartext — ReactOS
+socket watch / overlapped wait (OW-FIX-NT5 path) not delivering usable
+I/O. Not a DNS problem. Next: post-connect socket watcher.
+
+Protected crumbs (answered SSL/net only): ReactOS\PROTECTED-BREADCRUMBS.md
+
+
+RC72 — silence pre-67 noise; SK-* socket laser; MEM-* memory
+-------------------------------------------------------------
+SOP: keep protected tokens; gate emission so non-protected pre-RC67 crumbs
+no longer write (call sites remain but SnipeReactosShouldWriteCrumb drops
+them). Add socket-loss + memory probes.
+
+Changes:
+  - early_log: IsProtectedOrProbeCrumb allowlist (NS-/VEH-/UI-HB/DISP-/OW-FIX/
+    OW-UNREG/OW-CB/P: + exact protect + SK-/MEM-)
+  - tcp_socket_win: SK-CONN/CONN!/WSA/RD/RD!/WR/WR!/FDCL/CLOSE (R/W sampled)
+  - tcp_client_socket: SK-DISC
+  - browser_view UI-HB: MEM-HB every 5 beats (ws/priv/tabs/sys)
+  - RenderProcessHostImpl: MEM-RPH+ / MEM-RPH-
+  - Bake: …+nav72
+Outcome : Packaged RC72
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC72-portable.zip
+  Rebuild : dirty_steps=350  CXX=6  relink=chrome.dll+chrome.exe
+  (failed intermediate build dirty_steps=682 CXX≈183 — psapi.h include order;
+   not the shipped count)
+  Expect short log: E2-NOPR/E2OK, protect NS-/NAV-/OW-, plus SK-* and MEM-HB.
+  Noise (RPL/GPL/EXT-URL/UI-P) should be absent.
+
+
+RC72 dump — did load; SSL-F→DISC→CLOSE; same BSOD
+-------------------------------------------------
+Bake nav72. E2-NOPR/E2OK. PAINT-OK. UI-HB→200. Gate worked (thin short log).
+
+Loaded: yes. Nav to toot.snipesearch.co.uk.
+Socket laser trail (twice):
+  SK-CONN → SK-RD → SK-CONN! → NS-SOCK! → NS-TCP! → NS-SSL → SK-WR →
+  SK-WSA → NS-SSL-F (result=-100 ERR_CONNECTION_CLOSED) → SK-DISC → SK-CLOSE
+So Chromium sees handshake fail then tears down cleanly — not a silent
+socket vanish. Still no usable page.
+
+MEM-HB: browser wsK 55M→72M over HB 0..200; sysAvailPhysM 2141→1950;
+tabs=1. Mild climb, not a runaway before BSOD. privK/pagefileK=0 on
+ReactOS (GetProcessMemoryInfo EX fields empty — fix later).
+
+Then same ReactOS BSOD STOP 0x1E (0x80000003) ntoskrnl while UI still
+BitBlt’ing. Kernel ASSERT under Snipe net/paint load — not new to RC72.
+
+
+RC73 — deep SSL discovery (why -100 after ClientHello)
+------------------------------------------------------
+Goal: name the TLS failure mode that RC72 only located (NS-SSL-F -100).
+Changes:
+  - ssl_client_socket_impl: SSL-CONN (host+vmin/vmax), SSL-WANT (sampled),
+    SSL-HS-F (ssl_get_error + net + OpenSSL lib/reason), SSL-HS!,
+    SSL-MSG-S/R (handshake type+len), SSL-ALRT-S/R (level+desc),
+    SSL-CERT / SSL-CERT!
+  - socket_bio_adapter: SSL-BIO-RD/WR (always on err/EOF; sampled ok)
+  - ssl_connect_job: NS-SSL-F/! detail += ErrorToShortString + host + ms
+  - early_log gate: allow SSL- prefix; protect list updated
+  - Bake: …+ssl73 (same tls12 bake; discovery only)
+Outcome : Packaged RC73
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC73-portable.zip
+  Rebuild : dirty_steps=684  CXX=190  relink=chrome.dll+chrome.exe
+  (early_log SSL- gate touch cascaded many TUs; ThinLTO -j1)
+  Expect short trail vs RC72:
+    NS-SSL → SSL-CONN → SSL-MSG-S ClientHello → SSL-BIO-WR →
+    then either SSL-MSG-R ServerHello… or SSL-BIO-RD rv=-100 /
+    SSL-ALRT-R / SSL-HS-F reason=… → NS-SSL-F
+  That distinguishes peer FIN before any TLS record vs alert vs
+  OpenSSL protocol reject vs cert path.
+
+
+RC73 dump — TLS reaches Certificate then dies; page never paints; same BSOD
+--------------------------------------------------------------------------
+Bake ssl73. UI paints (PAINT-OK, UI-HB→200+). MEM mild (wsK≈55→71M).
+
+Nav https://toot.snipesearch.co.uk/@tootsnipe:
+  DNS OK (late — ~HB105). TCP connect very slow (SK-CONN…SK-CONN! ~HB156→194).
+  First TLS attempt (sock 0x708):
+    SSL-CONN vmin=vmax=0x303 (TLS1.2-only bake)
+    SSL-MSG-S ClientHello → SSL-BIO-RD rv=2880 → SSL-MSG-R ServerHello
+    → SSL-BIO-RD rv=1630 → SSL-MSG-R Certificate → SSL-CERT
+    **never SSL-CERT! / SSL-HS! / SSL-ALRT-*** — stuck in cert verify
+  Parallel 2nd TLS (sock 0x79c): ClientHello → SSL-BIO-RD rv=-100 →
+    SSL-HS-F ssl=SSL net=-100 → NS-SSL-F ms≈26s
+  Page: net_error=-7 ERR_TIMED_OUT (NS-RESP/NS-DONE fire on complete-fail).
+  ublockorigin.github.io:443: ClientHello → immediate BIO-RD -100 (no ServerHello).
+
+Diagnosis: TLS protocol path works far enough to receive ServerHello+Certificate.
+Wedge is **after Certificate / inside CertVerifier** (async never returns), plus
+painfully slow ReactOS TCP connect. Peer FIN (-100) is the retry/timeout face,
+not the root of the first attempt. BSOD STOP 0x1E (0x80000003) ntoskrnl ASSERT
+unchanged — kills the ~10–15min paint session; not the “no page” cause.
+
+Next: cert-verify path crumbs (Verify enter/async/complete) + consider
+--ignore-certificate-errors / system-trust bypass experiment; separately
+attack connect latency (OW/connect).
+
+
+RC74 — cert-verify laser (ThreadPool / worker / builtin)
+--------------------------------------------------------
+Goal: name where RC73 stuck after SSL-CERT (no SSL-CERT!).
+Changes:
+  - multi_threaded_cert_verifier: SSL-CV-POST (ThreadPool post),
+    SSL-CV-WORK / SSL-CV-WORK! (worker enter/exit + ms),
+    SSL-CV-DONE (reply / orphan / cancelled)
+  - ssl_client_socket_impl: SSL-CV-PEND / SSL-CV-SYNC after Verify(),
+    SSL-CV! on OnVerifyComplete
+  - cert_verify_proc_builtin: SSL-CV-PROC / SSL-CV-PROC! (path build)
+  - PROTECTED-BREADCRUMBS: RC73 answer tokens kept; SSL-CV-* added;
+    table updated (MSG/BIO/CERT answered ServerHello+Certificate wedge)
+  - Bake: …+cv74
+Outcome : Packaged RC74
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC74-portable.zip
+  Rebuild : dirty_steps=389  CXX=5  relink=chrome.dll+chrome.exe
+  Expect after SSL-CERT:
+    SSL-CV-PEND → SSL-CV-POST → (SSL-CV-WORK → SSL-CV-PROC … SSL-CV-PROC!
+    → SSL-CV-WORK! → SSL-CV-DONE → SSL-CV! → SSL-CERT!)
+  Forks:
+    POST only, no WORK → ThreadPool never runs worker
+    WORK, no PROC! → hung inside builtin path/AIA
+    WORK!+DONE but no CV! → reply/callback lost
+
+
+RC74 dump — cert path OK; HTTPS works; toot peer-FIN; same BSOD
+----------------------------------------------------------------
+Bake cv74. PAINT-OK. UI-HB→200+.
+
+Cert-verify laser (ublockorigin.pages.dev and others): full chain fired
+  SSL-CERT → SSL-CV-PEND → SSL-CV-POST → SSL-CV-WORK → SSL-CV-PROC →
+  SSL-CV-PROC! (err=0 ms≈11) → SSL-CV-WORK! → SSL-CV-DONE → SSL-CV! →
+  SSL-CERT! → … → SSL-HS! (TLSv1.2 ECDHE-ECDSA-AES128-GCM-SHA256) → NS-SSL!
+So ThreadPool + builtin path + reply are healthy. RC73 “stuck in verify”
+was not a permanent CertVerifier hang (or was race/load-specific).
+
+Real HTTPS completed (net_error=0): ublockorigin.pages.dev, jsdelivr,
+ublockorigin.github.io CDN, publicsuffix.org, gorhill uBlock assets.
+NS-RESP / NS-DONE many times.
+
+toot.snipesearch.co.uk/@tootsnipe: DNS+TCP OK (51.79.96.87:443), then
+  ClientHello → SSL-BIO-RD rv=-100 → SSL-HS-F → NS-SSL-F (ms≈5s / ≈37s)
+  **no ServerHello** — peer FIN after ClientHello (unlike RC73 which got
+  Certificate). NAV-STALL/HSTALL; page never paints.
+
+BSOD: same STOP 0x1E (0x80000003) ntoskrnl @805AF770 — ASSERT, not OOM.
+
+Diagnosis: Chromium TLS+cert stack on ReactOS can complete HTTPS.
+Remaining: (1) toot-specific / intermittent peer close after ClientHello;
+(2) ReactOS kernel ASSERT under sustained UI+net; (3) slow connect still.
+Protected: SSL-CV-* answered “cert path works”.
+
+
+RC74b dump — multi-domain scoreboard; HTTP -15; HTTPS -100; BSOD same
+----------------------------------------------------------------------
+User tried many hosts; screenshots: ERR_SOCKET_NOT_CONNECTED on plain HTTP
+(httpforever.com, old.vintage2000.org); same STOP 0x1E @805AF770 after ~10min.
+
+Scoreboard (tab navigations vs background):
+  http://68.news/                 DNS fail -105
+  https://snipesearch.info/       TCP OK → ClientHello → peer FIN -100 (×3)
+  https://maps.snipesearch.net/   same -100 (Cloudflare 104.21…)
+  https://ark.snipesearch.net/    same -100
+  http://old.vintage2000.org/     TCP OK → net_error=-15 ERR_SOCKET_NOT_CONNECTED
+  http://httpforever.com/         same -15 repeated (5×); never paints
+  ublock CDN HTTPS                sometimes -100 first, then SSL-HS!/NS-SSL!/NS-RESP=0
+                                  (background only — not a tab)
+
+HTTP smoking gun (httpforever / vintage):
+  Connect→…:80 → sock done rv=0 → immediately second Connect→…
+  → net_error=-15 → Close first sock → second sock done later
+  **No WatchForWrite / HTTP bytes** before -15. Connected-looking socket is
+  unusable for I/O (ReactOS post-connect / dual-connect race). Matches UI
+  ERR_SOCKET_NOT_CONNECTED.
+
+HTTPS tab hosts: TCP+SK-CONN! OK, ClientHello, peer closes (-100) before
+ServerHello (snipesearch.*). Intermittent success only on some CF CDN hosts.
+
+BSOD: identical ASSERT; MEM mild; not from a successful page paint.
+
+Next wedge: post-connect socket usability (-15) + why dual connect races;
+not cert-verify. Consider disable Happy Eyeballs / single-connect experiment
++ deeper Write-after-connect crumbs for port 80.
+
+
+RC75 — single-connect + skip MSG_PEEK (-15 fix experiment)
+-----------------------------------------------------------
+Goal: kill HTTP ERR_SOCKET_NOT_CONNECTED after sock done rv=0.
+Changes:
+  - tcp_socket_win IsConnected/IsConnectedAndIdle: on NT5/ReactOS skip
+    MSG_PEEK (false 0 → !IsConnected → GetPeerAddress -15). SK-NPEEK crumb.
+  - GetPeerAddress: SK-15 if still !IsConnected
+  - Write: SK-WR sampled with peer
+  - transport_connect_job: NS-1CONN — one family, one address, no HE
+    IPv6→IPv4 fallback timer
+  - Bake: …+1conn75
+  - Protect: NS-1CONN, SK-15, SK-NPEEK
+Outcome : Packaged RC75
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC75-portable.zip
+  Rebuild : dirty_steps=389  CXX=5  relink=chrome.dll+chrome.exe
+  Expect httpforever/vintage: NS-1CONN → SK-CONN! → SK-NPEEK → SK-WR →
+  page (not -15). Absence of SK-15 = fix landed. HTTPS tabs may still
+  -100 until proven otherwise.
+
+
+RC75 dump — MSG_PEEK skip OK (no -15); HTTPS still -100; reopen 0xB7; BSOD
+---------------------------------------------------------------------------
+Bake 1conn75. One nav: https://snipesearch.info/
+
+Trail:
+  NS-1CONN (v4=1 v6=0) → SK-CONN! → SK-NPEEK (skip-peek) → NS-SSL →
+  SSL-MSG-S ClientHello → SK-WR → SSL-BIO-RD → SSL-HS-F / NS-SSL-F
+  result=-100 ms≈90s. **No SK-15** in log.
+
+So RC75 fixed the IsConnected/MSG_PEEK → -15 class enough to *write*
+ClientHello. Page still fails: peer FIN after ClientHello (same HTTPS
+face as RC74b tabs). HTTP (httpforever) never tested — session died.
+
+After BSOD (same STOP 0x1E @805AF770): relaunch E2-NOPR then E2FAIL;
+debug.log 0xB7 “Cannot create a file when that file already exists” on
+chrome.dll LoadLibrary — ReactOS file lock / PreRead remnant. That’s
+why it “wouldn’t reopen.”
+
+Next: HTTPS post-ClientHello -100 (not -15); harden relaunch vs 0xB7;
+BSOD still separate.
+
+
+RC76 — relaunch harden (0xB7) + allow TLS1.3 (ECH off)
+------------------------------------------------------
+Goal: survive reopen after BSOD; bigger ClientHello for CF hosts.
+Changes:
+  - main_dll_loader: after E2-NOPR fail → E2RETRY (sleep+LoadLibraryW) →
+    E2COPY (TEMP\snipe-dll-PID\chrome.dll) → E2OK / E2FAIL
+  - Bake: remove ssl-version-max=tls1.2; disable EncryptedClientHello;
+    …+tls13+ld76 (keep 1conn75 / MSG_PEEK skip)
+  - Protect: E2RETRY, E2COPY
+Outcome : packaged
+  Rebuild : dirty_steps=686  CXX=190  relink=chrome.dll+chrome.exe
+  Zip     : ReactOS\dist\…-RC76-portable.zip
+  Expect: relaunch after crash shows E2RETRY and/or E2COPY then E2OK.
+  HTTPS: BAKE …+tls13+ld76 (no tls1.2 cap); larger ClientHello; hope
+  ServerHello instead of -100. HTTP: still expect no SK-15.
+  Smoke: kill after BSOD → reopen; httpforever; snipesearch HTTPS tab.
+
+
+RC76 dump — 3 attempts, 3× same BSOD; TLS1.3 win; tabs still stall
+------------------------------------------------------------------
+Bake …+tls13+1conn75+ld76 confirmed. Three P:browser sessions (pids
+1340 / 772 (+ relaunches)); each ends in identical ReactOS STOP:
+
+  0x0000001E (0x80000003, 0x805AF770, …, 0) ntoskrnl.exe
+  STATUS_BREAKPOINT / kernel ASSERT @ ntoskrnl+0x1AF770
+  (param3 varies AE2B2560 / AE370560 / AE393560; DateStamp 6a92741e)
+
+Not OOM: last MEM-HB wsK≈72M, sysAvailPhysM≈2810 / 3583, load≈21.
+E2RETRY/E2COPY never fired (E2-NOPR→E2OK only) — VM reboot cleared
+the RC75 0xB7 chrome.dll lock each time.
+
+Net scoreboard (big step vs RC75):
+  - ClientHello len≈1717–1823, vmax=0x304 (TLS1.3) — was ~198B under tls1.2
+  - SK-NPEEK present, SK-15=0 — RC75 MSG_PEEK fix held
+  - NS-SSL-F / SSL-HS-F / -100 = 0 this dump
+  - Background HTTPS complete: pgl.yoyo / github.io / ublock / jsdelivr
+    → ServerHello → SSL-CV! → SSL-CERT! → SSL-HS! → NS-SSL! → net_error=0
+  - Tab https://ttwrite.4up.eu + https://play.snipesearch.co.uk:
+    NS-1CONN → SK-NPEEK → ClientHello+SK-WR → NAV-STALL 3/8/20/45s —
+    **no ServerHello** before session dies / BSOD
+  - Tab http://httpforever.com: past -15; sock done rv=0 then second
+    Connect → net_error=-324 ERR_EMPTY_RESPONSE (no page)
+
+So RC76 fixed the tiny-ClientHello / peer-FIN class for many hosts;
+filter/update HTTPS works. Tab snipesearch-class still hangs after
+ClientHello. BSOD is unchanged ASSERT under sustained UI+OW+net —
+primary blocker for longer smoke (3/3 attempts).
+
+Next: BSOD load (paint/OW/background fetches) so tabs can wait for
+ServerHello; then laser tab-only stall after ClientHello vs -324 HTTP.
+
+
+RC77 — cool-down vs ntoskrnl ASSERT (give tabs time for ServerHello)
+-------------------------------------------------------------------
+Goal: survive past ~60–90s without STOP 0x1E @805AF770 so tab TLS can
+finish (RC76: ClientHello written, ServerHello never arrives before BSOD).
+Changes:
+  - BitBlt large-damage cap 100ms→500ms (~2 Hz); PAINT-THROTTLE gated
+  - Bake: renderer-process-limit=1; disable-background-networking;
+    …+rlim1+cool77 (keep tls13/1conn75/ld76)
+  - component_loader: EXT-DEFER — uBlock+Ruffle Add delayed +90s on
+    ReactOS (snipe-force-newtab); still mandatory, just not at t=0
+  - object_watcher NT5: ERROR_IO_PENDING → Sleep(10)×retry up to ~200ms
+    + 5ms cool after UnregisterWait; sample OW crumbs (cut log FS load)
+  - Protect: EXT-DEFER, PAINT-THROTTLE
+Outcome : packaged
+  Rebuild : dirty_steps=694  CXX=199  relink=chrome.dll+chrome.exe
+  Zip     : ReactOS\dist\…-RC77-portable.zip
+  Expect: BAKE …+cool77; EXT-DEFER at start; no EXT-UBO until ~90s;
+  fewer BitBlt/OW; tab play/ttwrite may reach ServerHello/SSL-HS! before
+  ASSERT. HTTP: watch -324. Smoke one long session preferred over 3×
+  rapid relaunch.
+
+
+RC77 dump — shitshow: BSOD + open crash; crumbs also show HS then -100
+--------------------------------------------------------------------
+Correction: Steve reports **BSOD did happen** (screenshot not in dump).
+Prior note “NO kernel BSOD / cool77 helped ASSERT” was wrong — absence of
+a PNG is not evidence. Same STOP class as RC72–76 until proven otherwise.
+
+Appcrash on opening (in the dump; not a footnote):
+  Appcrash_2026-09-18_09-07-05.txt  pid=768
+  Appcrash_2026-09-18_09-07-09.txt  pid=824
+  EXCEPTION_IN_PAGE_ERROR 0xC0000006 @ pwrp_k32 TLS PE-walk
+  fault VA **0x207CEC18** (junk HMODULE — NOT the old 0x70800000)
+  Stack: pwrp → chrome.dll load / EntryPoint (VEH not installed yet)
+  Crumbs end: E2-NOPR → E2RETRY gle=0x3E7 (no E2COPY / no E2OK)
+  = **will not stay open** after the session died / BSOD reboot.
+
+Earlier in the same crumb log (pid=820 session before death):
+  Bake cool77+rlim1; EXT-DEFER; PAINT-THROTTLE; MEM-HB→200
+  Tab https://music.snipesearch.net/: TLS1.3 HS OK (SSL-HS! / NS-SSL!
+  alpn=2 HTTP/2, ~13s) then -100 + NAV-REQFAIL; SK-NPEEK false-alive
+  after peer FIN. That progress does **not** redeem open-crash + BSOD.
+
+Position: RC77 failed the smoke bar (open reliably + no BSOD). Net HS
+crumb is useful for RC78 (disable-http2, peek grace, pwrp align) but
+cool77 is **not** a proven BSOD fix.
+
+
+
+RC78 — HTTP/1.1 + peek grace + pwrp align (after RC77 shitshow)
+----------------------------------------------------------------
+Goal: keep tab TLS1.3 HS; survive post-HS; relaunch without IN_PAGE.
+Changes:
+  - Bake disable-http2 (…+h1.78) — RC77 music HS used alpn=2 then -100
+  - tcp_socket_win: MSG_PEEK grace 2.5s only (SK-NPEEK); after → real peek
+    (SK-PEEK0 on EOF) — fixes false-alive after peer FIN
+  - pwrp patch: test reg,0xFFFF / jnz (64KB align) instead of single junk VA
+  - Protect: SK-PEEK0
+Outcome : packaged
+  Rebuild : dirty_steps=471  CXX=79  relink=chrome.dll+chrome.exe
+  Zip     : ReactOS\dist\…-RC78-portable.zip
+  Expect: BAKE …+h1.78; tab HS with alpn=1; SK-PEEK0 if peer FINs;
+  open after kill/BSOD without Appcrash @ pwrp TLS (align reject).
+  cool77 kept for load cut — **not** claimed as BSOD fix.
+  Smoke: must *open*; then music/play — SSL-HS! + page bytes, not -100.
+
+
+RC79 — open after BSOD (E2SKIP→COPY) + harder present/ext cool
+--------------------------------------------------------------
+Goal: crash-on-open was the RC77 failure bar; BSOD still unsolved — cut
+load harder and never LoadLibrary the locked chrome.dll path again.
+Changes:
+  - main_dll_loader: on first gle 0xB7/0x3E7 → E2SKIP (no in-place retry)
+    → E2COPY TEMP load immediately (RC77 died in TLS before COPY)
+  - Crumbs: E2SKIP, E2COPY begin/ok, E2COPY! on fail — protect all
+  - BitBlt large-damage 1000ms (~1 Hz); EXT-DEFER 90s→180s
+  - Bake: …+open79 (keep h1.78 / cool77 / pwrp align from RC78)
+Outcome : packaged
+  Rebuild : dirty_steps=686  CXX≈190  relink=chrome.dll+chrome.exe
+  Zip     : ReactOS\dist\…-RC79-portable.zip
+  Smoke bar: **opens** after kill/BSOD (E2SKIP→E2COPY→E2OK). Then net.
+  BSOD: not claimed fixed — 1 Hz + longer EXT-DEFER only.
+
+
+RC79 dump — barely paints: pwrp 0x70800000 VEH storm (align regression)
+----------------------------------------------------------------------
+Bake open79. E2OK (no E2SKIP — clean open). EXT-DEFER. **Zero PAINT-OK /
+BitBlt / DISP-*** — UI never presented.
+
+Trail ends: P:renderer → VEH-CRASH×22 → VEH-REG **ebx=70800000** (×2).
+RC78 align-only pwrp patch (`test reg,0xFFFF`) does **not** reject
+0x70800000 (it is 64KB-aligned) → TLS walk AVs again → VEH storm → no
+paint. 1 Hz BitBlt never reached. Not “slow paint” — paint never started.
+
+Next: restore junk-VA reject; BitBlt ~5 Hz (200ms); keep E2SKIP/COPY.
+
+
+RC80 — restore pwrp junk reject + usable BitBlt (~5 Hz)
+-------------------------------------------------------
+Goal: paint again; keep open79 loader path.
+Changes:
+  - pwrp patch: revert RC78 align → RC68 cmp 0x70800000 (auto-revert align)
+  - BitBlt large-damage 200ms (~5 Hz); bake …+paint80
+  - Keep E2SKIP→E2COPY, h1.78, peek grace, EXT-DEFER 180s
+Outcome : packaged
+  Rebuild : dirty_steps=340  CXX=2  relink=chrome.dll (+pwrp package patch)
+  Zip     : ReactOS\dist\…-RC80-portable.zip
+  Expect: BAKE …+paint80; PAINT-OK; no VEH-REG ebx=70800000 storm.
+  Smoke: NTP paints; open after kill still E2SKIP/COPY if 0xB7/0x3E7.
+
+
+RC80 dump — so close: pages load; same BSOD; tab ~4GB; crumb spam
+----------------------------------------------------------------
+Bake paint80. VEH-CRASH=0 (junk reject restored). PAINT-OK. Field:
+  httpforever — full page OK
+  snipesearch — mostly loaded then BSOD (STOP 0x1E @805AF770 same)
+  diaspora — HTML without images/frames
+  mastodon — mostly OK after ~3 tries; cache helps cold→warm
+  UI tooltip: **High memory usage: 4.0 GB** on toot tab
+Crumbs: SSL-HS!×53 alpn=1; net_error=0 ×61; SK-PEEK0×24.
+  Spam: SSL-MSG-R×315 DISP-*×165 NAV-MOJO×105 — answered nothing new,
+  burned FS while slow. MEM-HB browser wsK≈67MB (lied; need tree sum).
+
+Next: silence answered probes; MEM treeWsK + MEM-LOW; cap V8 heap.
+
+
+RC81 — thin crumbs + mem visibility + V8 cap (after RC80 near-miss)
+-------------------------------------------------------------------
+Goal: less FS/CPU from logging; see real RAM; stop 4GB JS heaps.
+Changes:
+  - Gate: drop DISP-*, SSL-MSG/BIO/WANT/CONN, NAV-MOJO, NS-CORS/START,
+    non-bang DNS/TCP; keep HS!/SSL-F/peek/mem/E2/PAINT/NS outcomes
+  - MEM-HB: sum Snipe/chrome process WS (treeWsK); MEM-LOW if avail<400M
+    or load≥85; UI-HB sampled
+  - Bake: js-flags --max-old-space-size=256; disable-smooth-scrolling;
+    wm-window-animations-disabled; …+mem81
+  - Protect doc updated; keep disk cache (helps warm loads)
+Outcome : packaged
+  Rebuild : dirty_steps=679  CXX=192  relink=chrome.dll+chrome.exe
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC81-portable.zip
+  Verified in zip: bake …+paint80+mem81; js-flags max-old-space-size=256; pwrp_k32
+  Expect: short log far smaller; MEM-HB treeWsK tracks tab RAM;
+  MEM-LOW before BSOD if phys tight; Mastodon less likely to hit 4GB.
+  Smoke: httpforever + snipesearch; watch MEM-LOW / treeWsK vs BSOD.
+    Confirm BAKE …+mem81; no SSL-MSG / DISP / NAV-MOJO spam.
+
+
+RC81 dump — Mastodon OK then same BSOD; reopen AV (no paint)
+-----------------------------------------------------------
+Bake mem81. Gate worked (short ~650 lines, no MSG/DISP spam). MEM-HB
+  treeWsK peak≈200MB, avail≥2304MB, MEM-LOW=0 — **not OOM**.
+First URL: https://toot.snipesearch.co.uk/@tootsnipe
+  SSL-HS!×8 TLS1.3 alpn=1; net_error=0 for css/js/api/images; PAINT-OK.
+  Then peer -100 (ERR_CONNECTION_CLOSED) ×3 after SK-PEEK0; still BitBlt.
+BSOD: same STOP 0x1E (0x80000003, 0x805AF770, …) ntoskrnl ASSERT.
+Reopen (×2): EXT-DEFER → VEH AV eip=18DF0977 acc=0000004C (ebx=1) —
+  **not** junk 0x70800000. No PAINT-OK after. Log ends mid NetworkService.
+Next: name VEH module+RVA; force-clean ExitType; cut SW/push; BitBlt 400ms.
+
+
+RC82 — reopen after BSOD + name AV + cut Mastodon background
+------------------------------------------------------------
+Goal: open after dirty ExitType; identify null+0x4C; less concurrent load.
+Changes:
+  - VEH-CRASH detail adds mod=leaf+RVA (GetModuleHandleEx FROM_ADDRESS)
+  - ExitTypeService: snipe-force-newtab → EXIT-ACK force-clean (no restore)
+  - Bake: disable-notifications; DisableFeatures ServiceWorker/
+    BackgroundFetch/PushMessaging/PeriodicBackgroundSync; …+reopen82
+  - BitBlt large damage throttle 200→400ms (~2.5 Hz)
+Outcome : packaged
+  Rebuild : dirty_steps=610  CXX=149  relink=chrome.dll+chrome.exe
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC82-portable.zip
+  Verified: bake …+reopen82
+  Expect: BAKE …+reopen82; after BSOD relaunch EXIT-ACK + PAINT-OK;
+  if AV returns: mod=chrome.dll+0x… (or named DLL).
+  Smoke: NTP → httpforever → one Mastodon try; kill/reopen must paint.
+
+
+RC82 dump — pages OK then uBlock storm + 8GB tab; reopen CopyFile ASSERT
+----------------------------------------------------------------------
+Bake reopen82. SSL-HS!×40 (toot/diaspora/snipebrowser/…). PAINT-OK.
+  EXT-DEFER fired → pgl.yoyo / ublockorigin / curbengh filter CDN storm.
+  UI: diaspora tab High memory 8.0 GB. MEM-HB treeWsK≈159MB (still blind).
+BSOD: same STOP 0x1E @805AF770.
+Reopen: E2RETRY 0x3E7 → E2SKIP → CopyFileW gle=0x80000003 → E2FAIL 0xB7.
+  debug.log: ALREADY_EXISTS 0xB7. No EXIT-ACK / no PAINT (never loaded dll).
+Next: never load UBO on ReactOS; reopen via chrome_boot.dll (no Copy under lock).
+
+
+RC83 — local uBlock lists + boot-dll reopen (after RC82; no EXT-OFF)
+--------------------------------------------------------------------
+Goal: stop filter CDN storm WITHOUT disabling UBO/Ruffle (RC27 mandatory).
+  RC83 briefly tried EXT-OFF — reverted; never strip bundled exts without ask.
+Changes:
+  - Keep EXT-DEFER 180s + AddSnipeBundledExtensions (UBO+Ruffle stay on)
+  - Package: strip https contentURL from ublock assets.json (local lists only)
+  - Runtime EXT-LOCALISTS https=N — field proof strip worked (https=0) or not (!)
+  - Gate re-allows EXT-UBO/SNIPE/RUFFLE (RC81 had silenced them)
+  - E2: chrome_boot.dll sibling + sleep-retry; CopyFileW last resort only
+  - Bake …+localists83
+Outcome : RC83 zip was bad (still linked EXT-OFF). Correct ship is RC84.
+  Rebuild : dirty_steps~685  CXX~relink chrome.dll+chrome.exe
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC84-portable.zip
+  Verified in zip: bake …+localists83; EXT-LOCALISTS present; no EXT-OFF;
+    chrome_boot.dll staged; ublock assets.json https=0
+  Expect after ~180s: EXT-SNIPE → EXT-LOCALISTS https=0 → EXT-UBO → EXT-RUFFLE.
+  Fail: EXT-LOCALISTS! or host=yoyo/ublockorigin in full log = strip missed.
+  Reopen: E2BOOT→E2OK (not E2COPY! 0x80000003).
+  Smoke: diaspora+toot past 3min; no filter CDN; kill/reopen paints.
+
+Do not deploy RC83 portable zip (EXT-OFF binary). Use RC84.
+
+
+RC84 dump — localists OK; still BSOD on 4GB Mastodon; reopen VEH in chrome.dll
+------------------------------------------------------------------------------
+Bake localists83. EXT-LOCALISTS https=0; EXT-UBO+RUFFLE loaded; yoyo/ublock CDN=0.
+  SSL-HS!×38; pages OK. Update check shows ReactOS. UI: Mastodon tab 4.0 GB.
+  MEM-HB treeWsK≈200MB avail≥1674 — WS still blind to commit.
+BSOD: same STOP 0x1E @805AF770.
+Reopen: E2OK (dll load fixed!); EXIT-ACK; then EXT-DEFER → VEH AV
+  eip mod=chrome.dll+0x6DEE117 acc=0x4C (same null+0x4C class as RC81).
+  No E2FAIL. "Wouldn't open" = AV after chrome.dll loaded, not 0xB7.
+Next: MEM treePfK + MEM-KILL tabs; dirty reopen skip UBO schedule; fonts/js cut.
+
+
+RC85 — memkill + dirty-reopen EXT-WAIT (after RC84)
+--------------------------------------------------
+Goal: shed tabs before kernel ASSERT; dirty reopen must paint (no VEH).
+Changes:
+  - MEM-HB adds treePfK (PagefileUsage commit); MEM-LOW earlier
+    (avail<600 / load≥70 / treePfK≥1.8GB); MEM-KILL closes non-active tabs
+  - EXIT-ACK: force NTP startup prefs; set dirty_reopen flag
+  - EXT-WAIT: dirty reopen skips UBO PostDelayedTask (AV was right after
+    EXT-DEFER); clean boots still EXT-DEFER→UBO (RC27)
+  - EXT-DEFER 180s→30s (localists proven; 3min wait only slowed field triage)
+  - Bake: js-flags 128; disable-remote-fonts; …+memkill85
+Outcome : Packaged.
+  Rebuild : ninja -j1 chrome; package-snipe-x86-reactos-patched.ps1
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC85-portable.zip
+  Verified in zip: bake …+memkill85; EXT-WAIT; MEM-KILL; +30s; no +180s;
+    EXT-LOCALISTS; no EXT-OFF.
+  Expect: MEM-LOW/MEM-KILL before BSOD on multi-tab; after BSOD reopen
+  EXIT-ACK+EXT-WAIT+PAINT-OK (no VEH); clean boot EXT-UBO by ~30s.
+  Smoke: one Mastodon tab only; watch treePfK; kill OS; reopen must paint.
+
+
+RC85 dump — EXT-WAIT OK; VEH still chrome.dll null+0x4C (not UBO)
+-----------------------------------------------------------------
+Bake memkill85. Two dirty reopens only (no clean browse session in log).
+  EXIT-ACK → EXT-WAIT → VEH AV eip=chrome.dll+0x6DEE767 acc=0x4C
+  (ebx=1 esi=0) — same null+0x4C class as RC81/RC84.
+  llvm-symbolizer: ExtensionKeybindingRegistryViews::OnHostActivationChanged
+  asm: mov edi,[ecx+0x4C] with ecx=null (profile_ load).
+Root: BrowserView::OnWidgetActivationChanged calls
+  extension_keybinding_registry()->… with registry still null (widget
+  activates before BrowserWindowFeatures creates it / after tear-down).
+  Skipping UBO schedule was correct but not the AV cause.
+Next: null-guard + KBIND-SKIP crumb; bake kbind86.
+
+
+RC86 — null-guard extension keybinding on activate (after RC85)
+---------------------------------------------------------------
+Goal: dirty reopen must paint past widget activation (no VEH).
+Changes:
+  - BrowserView::OnWidgetActivationChanged: null-check registry before
+    OnHostActivationChanged; KBIND-SKIP when null (ReactOS)
+  - Keep EXT-WAIT / MEM-KILL / +30s defer / localists
+  - Bake …+kbind86
+Outcome : Packaged.
+  Rebuild : ninja -j1 chrome; package-snipe-x86-reactos-patched.ps1
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC86-portable.zip
+  Verified in zip: bake …+kbind86; KBIND-SKIP; memkill85; EXT-WAIT; +30s; no EXT-OFF.
+  Expect: EXIT-ACK → EXT-WAIT → KBIND-SKIP (or later real registry call) →
+  PAINT-OK; no VEH-CRASH at chrome.dll+…4C.
+  Smoke: kill OS; reopen twice; must paint NTP; then one Mastodon tab.
+
+
+RC86 dump — reopen WIN; BSOD still STOP 0x1E @805AF770 (mem blind)
+------------------------------------------------------------------
+Bake kbind86. Dirty reopen ×2: EXIT-ACK → EXT-WAIT → KBIND-SKIP → PAINT-OK.
+  VEH-CRASH=0 (RC86 fixed). No EXT-UBO (dirty skip). Net/paint healthy.
+  UI: Snipesocial tab "High memory usage: 8.0 GB" (hover); TTWrite active.
+  MEM-HB: treePfK=0 always; treeWsK≈200MB; avail≥1.5GB load≤56 — never
+  tripped MEM-LOW/MEM-KILL (0). UI-HB stops at n=200 so probe dies before
+  the 8GB climb. Same kernel ASSERT class as RC72–85.
+Next: keep HB forever; pressure from Chrome tabMemM/maxTabM; MEM-DISCARD.
+
+
+RC87 — tab footprint MEM (after RC86)
+-------------------------------------
+Goal: shed/discard fat tabs before STOP 0x1E; reopen win kept.
+Changes:
+  - UI-HB no longer stops at n=200 (MEM probe forever)
+  - MEM-HB adds tabMemM/maxTabM/highTabs (TabResourceUsageTabHelper)
+  - Pressure: maxTabM≥900 / tabMemM≥1500 / highTabs≥1 (OS pf still blind)
+  - MEM-KILL closes inactive; MEM-DISCARD URGENT on fat active (≥900MiB)
+  - EXT-DEFER 30s→20s (field: 30 still slow for triage; localists proven)
+  - Bake …+tabmem87
+Outcome : Packaged (tabmem); EXT-DEFER still +30s in zip — 20s missed compile.
+  Rebuild : ninja -j1 chrome; package-snipe-x86-reactos-patched.ps1
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC87-portable.zip
+  Verified in zip: bake …+tabmem87; MEM-DISCARD; tabMemM=; kbind86; +30s (not +20s).
+  Expect: MEM-HB shows rising tabMemM; before BSOD MEM-LOW → MEM-KILL
+  and/or MEM-DISCARD; reopen still KBIND-SKIP+PAINT-OK; clean EXT-UBO ~20s.
+  Smoke: two tabs (Mastodon+other); watch hover GB drop after kill/discard.
+  Follow-up: RC88 for +20s defer only.
+
+
+RC88 — EXT-DEFER 20s (after RC87 missed compile)
+------------------------------------------------
+Goal: same as RC87 + field-requested 20s plugin defer.
+Changes:
+  - EXT-DEFER +30s→+20s only (tabmem87 already in RC87)
+Outcome : Packaged.
+  Rebuild : ninja -j1 chrome; package-snipe-x86-reactos-patched.ps1
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC88-portable.zip
+  Verified in zip: +20s; no +30s; tabmem87; MEM-DISCARD; tabMemM=; kbind86.
+  Expect: clean EXT-UBO ~20s; MEM-LOW/KILL/DISCARD on fat tabs; reopen KBIND-SKIP+PAINT-OK.
+  Smoke: prefer RC88 over RC87.
+
+
+RC88 dump — no BSOD; white page = MEM-DISCARD; DrWatson 0x80000003
+-----------------------------------------------------------------
+Bake tabmem87 +20s. Reopen OK. EXT-LOCALISTS https=0; EXT-UBO+RUFFLE load.
+  Timeline: PAINT-OK → MEM-DISCARD activeM=4095 → later EXT-UBO (not plugins).
+  tabMemM stuck 4095 (uint32 MiB saturate); MEM-LOW×84; MEM-DISCARD×3.
+  White page = discarded active renderer. New tab paints (user confirmed).
+  Crash to desktop: DrWatson EXCEPTION_BREAKPOINT @ chrome.dll+0x4400299
+  = tabs::TabCollection::GetTabAtIndexRecursive (after MEM-KILL).
+  VEH same eip. No kernel BSOD this run.
+Next: drop active MEM-DISCARD; cooldown MEM-KILL; EXT-DEFER 10s.
+
+
+RC89 — no active discard; EXT-DEFER 10s (after RC88)
+----------------------------------------------------
+Goal: stop white-page self-hit; keep inactive MEM-KILL; plugins sooner.
+Changes:
+  - Remove MEM-DISCARD of active tab (RC88 white page cause)
+  - Skip WasDiscarded tabs in tabMemM; raise trip to 1500/2500 MiB
+  - MEM-KILL cooldown ~60s after close (stop 4095 storm + GetTab crash fuel)
+  - EXT-DEFER 20s→10s
+  - Bake …+nodisc89
+Outcome : Packaged.
+  Rebuild : ninja -j1 chrome; package-snipe-x86-reactos-patched.ps1
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC89-portable.zip
+  Verified in zip: bake …+nodisc89; +10s; no +20/+30; no MEM-DISCARD activeM=.
+  Expect: no MEM-DISCARD; Mastodon stays painted; EXT-UBO ~10s; MEM-KILL
+  only when tabs>1 then quiet; crash rate down vs RC88.
+  Smoke: one Mastodon tab 2min; open NTP tab — both paint; no white flash at ~10s.
+
+
+RC89-Correct dump — clean boot OK; false MEM-KILL; BSOD not OOM
+----------------------------------------------------------------
+Fresh profile. EXT-DEFER+10s → PAINT-OK → EXT-LOCALISTS → UBO+Ruffle.
+  Long session (hb~935); video OK; SSL/paint healthy. treeWsK peak≈384MB.
+  tabMemM 4095/8191/12287 lie; TM commit~0.5GB; CPU 100% in shots.
+  MEM-LOW×169 all fake_tabMem (real_os=0); MEM-KILL×4 closed inactive
+  tabs while avail~2.7GB → "new tab closes old". MEM-DISCARD=0.
+  BSOD same STOP 0x1E @805AF770; reopen EXIT-ACK→EXT-WAIT→KBIND→PAINT-OK.
+Next: EXT immediate; kill only on OS pressure; fix PMF badge; CPU crumbs.
+
+
+RC90 — EXT-NOW; OS-only MEM-KILL; PMF→WS badge; CPU-HB (after RC89)
+--------------------------------------------------------------------
+Goal: stop false tab closes; honest memory badge; CPU trail for BSOD.
+Changes:
+  - EXT-DEFER removed on clean boot → EXT-NOW immediate UBO+Ruffle
+  - MEM-KILL only avail<600 / load≥70 / treeWs≥1.8GB (not tabMemM)
+  - TabResourceUsageCollector: ReactOS replace absurd PMF with renderer WS
+    (MEM-PMF crumb); badge should track Task Manager
+  - CPU-HB / CPU-HOT from GetSystemTimes + GetProcessTimes
+  - Bake …+cpu90
+Outcome : Packaged.
+  Rebuild : ninja -j1 chrome; package-snipe-x86-reactos-patched.ps1
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC90-portable.zip
+  Verified in zip: bake …+cpu90; EXT-NOW; MEM-PMF; CPU-HOT; CPU-HB; no +10s.
+  Expect: EXT-NOW→EXT-UBO; no MEM-KILL on 2 tabs with avail~2.7GB;
+  hover GB ≈ WS; CPU-HOT before BSOD if CPU path.
+  Smoke: wipe profile; 2 tabs stay; hover not 4–8GB; note CPU-HOT near die.
+
+
+RC90 dump — uptime 02h 56m 40s; CPU-HOT BSOD; EXT-WAIT left user unprotected
+-----------------------------------------------------------------------
+Bake cpu90. Clean: EXT-NOW→LOCALISTS→UBO; PAINT-OK; MEM-KILL=0; MEM-PMF
+  rawM=4–10GiB→wsM=47–161 (badge ~61MB).
+  Uptime (crumb-exact): UI-HB reached hb=3470 on pid 1916; MEM-HB samples
+  hb=0…3470. Default post-tick delay is 2s → wall **02h 56m 40s**
+  (3470×2s). If early dense 200ms armed for hb 5–199 only: 02h 50m 49s.
+  Field: System Properties at 12:21 showed OS uptime 0d 02:54:12 (matches).
+  Last: CPU-HOT sysPct=100 procPct=91 avail~1.5GB tabMemM=79 — not OOM.
+  BSOD same STOP 0x1E @805AF770. Reopen: EXT-WAIT skip UBO (no shield).
+Next: load UBO on dirty reopen; thin pre-87 crumb spam; sample CPU-HOT.
+
+
+RC91 — dirty UBO load; thin pre-87 crumbs; CPU-HOT ÷10 (after RC90)
+-------------------------------------------------------------------
+Goal: protected surfing after BSOD; readable logs; keep RC87+ mem/cpu.
+Changes:
+  - Dirty reopen: EXT-NOW + AddSnipeBundledExtensions (no EXT-WAIT skip)
+  - Gate: drop NS-DONE/RESP, SK-CONN!/DISC, PAINT-THROTTLE/BLIT, OW-*, UI-HB,
+    SSL-CERT non-bang (pre-RC87 volume). MEM-/CPU-/EXT-/KBIND unchanged.
+  - CPU-HOT only every 10th HB while hot
+  - Bake …+thin91
+Outcome : Packaged.
+  Rebuild : ninja -j1 chrome (retry after host clang OOM on logging.obj)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC91-portable.zip
+  Verified in zip: bake …+thin91; EXT-NOW dirty reopen; no EXT-WAIT skip UBO;
+    cpu90; MEM-PMF.
+  Expect: after BSOD reopen EXT-NOW→EXT-UBO (shield on); short log much
+  smaller; CPU-HOT still present near die if CPU path.
+  Smoke: crash/reopen; UBO icon; open 2 tabs (no false kill); long surf.
+Outcome : Field dump @Downloads\RC91 (20 Sep 2026).
+  Bake thin91 OK. Clean: EXT-NOW→LOCALISTS→UBO; PAINT-OK; MEM-KILL=0.
+  Browse ~10m50s (UI-HB→325) with hosts incl. snipe.pics / toot / diaspora;
+  CPU-HOT×23 sysPct=100 treeWs~300MB avail~1.8GB → STOP 0x1E @805AF770.
+  Dirty reopen: EXT-NOW UBO mid chrome_boot → VEH chrome_boot+0x197E93;
+  Appcrash IN_PAGE ntdll; PAINT-OK=1 only; KBIND-SKIP=0 — would not come up.
+Next: paint-first UBO on dirty; HOST-PICS + decode cap for snipe.pics.
+
+
+RC92 — dirty UBO after paint; Snipe Pics laser (after RC91)
+-----------------------------------------------------------
+Goal: reopen past chrome_boot VEH; mark/cut image storm on snipe.pics.
+Changes:
+  - Dirty reopen: EXT-PAINT defer; UI-HB loads UBO after PAINT-OK (HB:15 fallback)
+  - HOST-PICS crumb when NS-1CONN host contains snipe.pics
+  - Bake max-decoded-image-size-mb=24; …+paint92
+Outcome : Packaged.
+  Rebuild : dirty_steps=688 CXX≈relink chrome.dll+chrome.exe (ninja -j1;
+    resume 359 after ComponentLoader public API fix)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC92-portable.zip
+  Verified in zip: bake …+paint92; EXT-PAINT; HOST-PICS; max-decoded-image-size-mb.
+  Expect: dirty EXIT-ACK→EXT-PAINT→PAINT-OK→EXT-NOW→EXT-UBO; clean EXT-NOW
+  immediate; HOST-PICS on Snipe Pics; less CPU-HOT under image feeds.
+  Smoke: BSOD reopen (UBO after paint); open snipe.pics; watch HOST-PICS+CPU.
+Outcome : Field dump @Downloads\RC92 (20 Sep 2026).
+  Bake paint92 OK. Clean EXT-NOW; EXT-PAINT on dirty (no UBO VEH).
+  Endurance UI-HB→1020 ≈34m; HOST-PICS×11; CPU-HOT 100% hb~850–1020
+  treeWs 244→425MB avail~1.7GB → STOP 0x1E @805AF770 (not OOM).
+  Reopen: EXT-PAINT then no PAINT-OK; Watson IN_PAGE (0xC0000006) ntdll
+  LdrFindResource via chrome_boot ("memory management").
+Next: PICS-THROT BitBlt + decode/sockets; E2 primary-settle before boot.
+
+
+RC93 — pics BitBlt/net throttle; E2 reopen settle (after RC92)
+--------------------------------------------------------------
+Goal: stop snipe.pics CPU ASSERT; get PAINT-OK after dirty E2BOOT.
+Changes:
+  - HOST-PICS arms cross-proc tick file; viz PICS-THROT ~1 Hz mid+ damage ≤3m
+  - Bake max-decoded-image-size-mb=8; max-connections-per-host=2; …+pics93
+  - E2: primary chrome.dll sleep-retry before chrome_boot; E2SETTLE +2s after boot
+Outcome : Packaged.
+  Rebuild : dirty_steps=688 CXX≈relink chrome.dll+chrome.exe (ninja -j1;
+    header order fix then resume to completion)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC93-portable.zip
+  Verified in zip: bake …+pics93; PICS-THROT; E2SETTLE; max-decoded=8;
+    max-connections-per-host=2.
+  Expect: HOST-PICS→PICS-THROT; less CPU-HOT on pics; dirty E2OK primary or
+  E2BOOT→E2SETTLE→PAINT-OK→EXT-NOW→UBO.
+  Smoke: open snipe.pics long; force dirty reopen after crash.
+Outcome : Field dump @Downloads\RC93 (20 Sep 2026).
+  Bake pics93 OK. PICS-THROT×11 fired (min=1000). Session1 ~10.5m then BSOD;
+  reopen Preferences corrupt dialog (no EXIT-ACK); session2 saw pics then
+  CPU-HOT 100% hb10–130 (~4m) → STOP 0x1E. BitBlt throttle alone insufficient.
+Next: universal REQ-PACE 25ms; pics image kill-switch; PREF-BAD silent recover.
+
+
+RC94 — universal request pace; pics kill-switch; pref recover (after RC93)
+-------------------------------------------------------------------------
+Goal: give CPU time between inbound requests; survive Preferences tear.
+Changes:
+  - URLRequest::Start: ReactOS REQ-PACE 25ms universal; 100ms/150ms when
+    HOST-PICS (+ image-like paths)
+  - Prefs: restore Preferences.bak after JSON quarantine; PREF-BAD crumb;
+    skip corrupt dialog on ReactOS
+  - Decode cap 4MB; PICS-THROT BitBlt min 1500ms; bake …+pace94
+Outcome : Packaged.
+  Rebuild : dirty_steps≈654 CXX≈relink chrome.dll+chrome.exe (ninja -j1;
+    string_view fix then resume)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC94-portable.zip
+  Verified in zip: bake …+pace94; REQ-PACE; PREF-BAD; decode 4MB.
+  Expect: REQ-PACE in short log; no prefs dialog after BSOD; pics loads slower
+  without sustained CPU-HOT→ASSERT.
+  Smoke: wipe/corrupt Preferences; open snipe.pics + toot/diaspora long.
+Outcome : Field dump @Downloads\RC94 (20 Sep 2026). Bake pace94 OK.
+  REQ-PACE×23 (gap=25; pics gap=150×2); HOST-PICS×19→PICS-THROT×98;
+  PREF-BAD=0. Session1 ~9m @~3.5GB then EXIT-ACK; session2 dirty EXT-PAINT
+  ~29m @3GB — multi-site+video OK then CPU-HOT 100% (avail~2.3GB) →
+  MEM-RPH+ → STOP 0x1E @805AF770. 25ms bought headroom; death still CPU.
+Next: universal REQ-PACE 50ms (keep pics 100/150 + PICS-THROT).
+
+
+RC95 — REQ-PACE 50ms universal (after RC94)
+-------------------------------------------
+Goal: more Start gap after 25ms proved useful but still CPU ASSERT.
+Changes:
+  - URLRequest::Start: ReactOS base gap 25→50ms (pics 100/150 unchanged)
+  - bake …+pace95
+Outcome : Packaged.
+  Rebuild : dirty_steps=387  CXX≈url_request+chrome_main_delegate  relink=chrome.dll+chrome.exe
+    (ninja -j1 ThinLTO; ~7.7m)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC95-portable.zip
+  Verified in zip: bake …+pace95; REQ-PACE present.
+  Expect: REQ-PACE gap=50 in crumbs; longer before CPU-HOT→ASSERT; sites
+  feel a bit slower to populate.
+  Smoke: same multi-site + snipe.pics + video; watch CPU-HOT vs uptime.
+Outcome : Field dump @Downloads\RC95 (20–21 Sep 2026). Bake pace95 OK.
+  REQ-PACE×61 (gap=50×60; gap=100×1). Session1 ~85m @3GB then CPU-HOT 100%
+  (avail~1.27GB) → STOP 0x1E @805AF770 in adclicks; EXIT-ACK+EXT-PAINT
+  reopen OK; PREF-BAD=0. CF challenges.cloudflare.com TLS OK but bot stuck;
+  video spinner under Snipe~71%/sys 100%. 50ms bought uptime; strained CF/media.
+Next: REQ-PACE 40ms; silence ≤RC80 non-essential crumbs (SSL-CV/NS-bring-up).
+
+
+RC96 — pace 40ms + ≤RC80 crumb thin (after RC95)
+-------------------------------------------------
+Goal: CF/video headroom vs 50ms; cut crumb I/O without losing BSOD sentinels.
+Changes:
+  - URLRequest::Start: ReactOS base gap 50→40ms (pics 100/150 unchanged)
+  - Crumb gate: silence SSL-CV-*, NS-LAUNCH/SPH/UPH/JOB/BIND/INIT/REBIND,
+    FP-ARM, CM-RUN (call sites may remain; do not write)
+  - Keep: BAKE/boot/EXT/SK/VEH/E2, NS-1CONN+NS-SSL!, SSL-HS!/CERT!, MEM/CPU,
+    REQ-PACE/PICS/HOST/PREF/EXIT-ACK/EXT-PAINT
+  - bake …+pace96
+Outcome : Packaged.
+  Rebuild : dirty_steps≈394→680 (triplicate early_log headers + pace);
+    CXX≈url_request+chrome_main_delegate+base/content consumers;
+    relink=chrome.dll+chrome.exe (ninja -j1 ThinLTO; lld OOM×2 then OK ~22m)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC96-portable.zip
+  Verified in zip: bake …+pace96; REQ-PACE present.
+  Expect: REQ-PACE gap=40; no SSL-CV-* / NS-LAUNCH in short log; smaller
+  Documents writes; CF/video better than RC95; uptime between RC94 and RC95.
+  Smoke: cloudflare-gated snipe site + video + multi-site endurance.
+Outcome : Field dump @Downloads\RC96 (21 Sep 2026). Three failures:
+  (1) STOP 0xD1 fastfat.sys IRQL — FAT write path under crumb I/O.
+  (2) Video (snipesearch.video): TLS hb≈1955–1965 then peer
+      video.expiredpopsicle.com; CPU-HOT sys=100% procPct 74→91% sustained
+      hb≈2000–2110 (treeWsK~385MB, tabs=2) — media/CPU peg in same session
+      (no mid-log reboot gap; continuous to hb≈2145 / ~71m).
+  (3) Reopen Watson IN_PAGE 0xC0000006 in pwrp_k32 after E2SKIP gle=0x3E7
+      (died mid primary-retry; no E2BOOT/E2OK). Crumb thin OK (SSL-CV=0;
+      full log ~67% of RC95). CF challenges still stuck at 40ms.
+Next: pace 35ms; MEM/CPU-HB thin; E2SKIP → boot sooner.
+
+
+RC97 — pace 35ms + heartbeat thin + E2 boot-first (after RC96)
+--------------------------------------------------------------
+Goal: CF headroom; cut FAT crumb writes; survive post-BSOD reopen.
+Changes:
+  - URLRequest::Start: base gap 40→35ms (pics 100/150 unchanged)
+  - MEM-HB every 10th hb (~20s) or under pressure; CPU-HB every 10th;
+    CPU-HOT kept (÷10 when hot)
+  - E2 section-lock: 3 short primary retries then chrome_boot immediately
+    (RC96 Watson IN_PAGE mid 10× primary settle)
+  - bake …+hb97
+Outcome : Packaged.
+  Rebuild : dirty_steps≈700  CXX≈logging+url_request+main_dll_loader+browser_view
+    relink=chrome.dll+chrome.exe (ninja -j1 ThinLTO ~28m)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC97-portable.zip
+  Verified in zip: bake …+hb97; REQ-PACE; E2 short-primary→boot path in loader.
+  Expect: gap=35; far fewer MEM-HB/CPU-HB; after BSOD see E2BOOT/E2SETTLE
+    not just E2SKIP; less fastfat risk; CF slightly better.
+  Smoke: video play + multi-site; intentional dirty reopen after kill.
+Outcome : Field dump @Downloads\RC97 (21 Sep 2026). Bake hb97; gap=35 (×21;
+  pics 100×4 / 150×1). HB thin OK: MEM-HB=CPU-HB=248 (~÷10).
+  Uptime (browser MEM-HB×2s): session1 pid=836 **63m 40s** (hb=1910) then
+  EXIT-ACK+EXT-PAINT+EXT-NOW (UBO+Ruffle OK; E2SKIP=0 healthy map);
+  session2 pid=764 **18m 20s** (hb=550). OS Properties shots ~31m–59m during
+  sess1 (video/social/toot); user ~1h wall. CF×12 + video (snipesearch.video
+  ×102, stackgui/blueben peers) worked at 35ms. Pics: HOST-PICS×38
+  PICS-THROT×155; CPU-HOT×146 (sess1 maxProc=100; sess2 maxProc=98 under
+  pics). Close-while-loading → OS BSOD (trail: PICS-THROT+CPU-HOT 95–97%
+  +SSL-HS-F then relaunch). Cache warm: partial then full pics load on retry.
+Next: pace 35→36ms; universal decode+BitBlt delay; pics extras; crumb thin.
+
+
+RC98 — pace 36ms + universal decode/BitBlt + pics extras (after RC97)
+--------------------------------------------------------------------
+Goal: keep CF/video at ~36ms; brake decode+paint globally (not host-only);
+  harden pics storm path; cut crumb FAT writes further.
+Changes:
+  - URLRequest::Start: base gap 35→36ms; pics 100/150 unchanged; REQ-PACE
+    sample ≤3 / %80
+  - SoftwareImageDecodeCacheUtils::DoDecodeImage: DEC-PACE Sleep 25ms
+    universal; 80ms while HOST-PICS hot
+  - BitBlt: universal large-damage floor 400→600ms (area 640×480);
+    pics-hot 1500→2000ms + area 320×240; PICS-THROT sample ≤8 / %100
+  - HOST-PICS: always arm tick; crumb sample keep5 / every20
+  - bake …+dec98; DEC-PACE protected
+Outcome : Packaged.
+  Rebuild : dirty_steps≈677 then resume≈484 after lld OOM on
+    code_cache_generator; CXX≈logging+url_request+software_image_decode+
+    software_output_device_win+transport_connect_job+chrome_main_delegate
+    (+early_log header) relink=chrome.dll+chrome.exe (ninja -j1 ThinLTO)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC98-portable.zip
+  Verified in zip: bake …+dec98; REQ-PACE; DEC-PACE; BitBlt 600/2000 path.
+  Expect: gap=36; DEC-PACE under image load; fewer HOST-PICS/PICS-THROT/
+    REQ-PACE lines; pics less CPU-HOT; CF/video still OK.
+  Smoke: CF challenge + video play + snipe.pics scroll; dirty reopen.
+Outcome : Field dump @Downloads\RC98 (21 Sep 2026). Bake …+dec98.
+  Confirmed: REQ-PACE gap=36 (+pics 100); DEC-PACE gap=25 / pics 80 (×37
+  sampled); PICS-THROT min=2000 (skipped BitBlt counter→4101); crumb thin
+  OK (full log ~151KB; HOST-PICS×10 sampled; REQ-PACE×14).
+  Browser uptime (MEM-HB×2s):
+    sess1 pid=1084 **11m 20s** (hb=340) clean EXT-NOW+UBO+Ruffle — pics
+      storm end: CPU-HOT sys=100 proc=90–97 avail~1.3GB + BitBlt skip;
+    sess2 pid=1544 **12m 40s** (hb=380) clean EXT-NOW — same class end
+      CPU-HOT proc=96–98 + BitBlt n=4101;
+    sess3 pid=760 **10m 00s** (hb=300) dirty EXT-PAINT+KBIND-SKIP+EXT-NOW
+      (force-clean dirty ExitType) — CPU-HOT proc~79–81;
+    sess4 pid=768 **16m 20s** (hb=490) dirty EXT-PAINT path — end sys=100
+      but procPct=0–4 (tabs=2); maxProc this sess only 60.
+  OS Properties (shots mid long boot): uptime **01:22:07** and **01:25:44**;
+    idle NTP CPU 0% / mem~1443MB / tab hover 47.9MB (not the storm peak).
+  OS Event Log (systemlog-21-09-2026.evt): **no BugCheck/STOP records**
+    (ReactOS does not write 0x1E to EVT). Crash evidence = EventLog
+    6005/6009 reboot pairs. Sep21 boots include 13:18:31 → next 16:15:33
+    (**177m** OS uptime) then 16:35:26 (**~20m**) — match BSOD screenshot
+    wall times. Application Popup×2 empty body; Disk retry only on Sep16.
+  BSOD shots: STOP **0x0000001E** (0x80000003, **0x805AF770**, …)
+    ntoskrnl.exe — same ASSERT class as RC72–97. VEH-CRASH=0 EXIT-ACK=0.
+  Definitive pics sit: brakes fire; storm still pegs CPU → kernel ASSERT;
+    not OOM (avail≥1.2GB; treeWsK~290MB). Browser vs OS: during storm
+    procPct 90–98 + sysPct 100 (browser-led); EVT only sees reboots after.
+Next: assess-only — harden further only if Steve says go (decode/BitBlt
+  still not enough alone at current gaps).
+
+
+RC99 — decode pause-when-hot + serialize + pics image 300 (after RC98)
+---------------------------------------------------------------------
+Goal: stop decode pile-up that RC98 only slowed; keep CF/video at 36ms.
+Changes:
+  - DoDecodeImage: mutex (one decode at a time); DEC-PAUSE while
+    sysPct storm (≥85 on / <70 off), wait up to ~5s; DEC-PACE 50ms
+    universal / 150ms pics-hot (was 25/80)
+  - REQ-PACE: base 36 unchanged; pics image-like 150→300ms
+  - Bake max-decoded-image-size-mb 4→2; …+dec99; DEC-PAUSE protected
+Outcome : Packaged.
+  Rebuild : dirty_steps≈677→670; CXX≈logging+url_request+software_image_decode+
+    chrome_main_delegate (+early_log); relink=chrome.dll+chrome.exe
+    (ninja -j1 ThinLTO ~22m, no lld OOM)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC99-portable.zip
+  Verified in zip: bake …+dec99; DEC-PAUSE; max-decoded-image-size-mb.
+  Expect: DEC-PAUSE under pics sit; gap=36 / img=300; fewer CPU-HOT peaks.
+  Smoke: sit on snipe.pics until calm or crash; CF+video smoke; dirty reopen.
+Outcome : Field dump @Downloads\rc99\logs (21 Sep 2026). Bake …+dec99.
+  Browser uptime (MEM-HB×2s): pid=364 **12m 20s** (hb=370) clean EXT-NOW+
+    UBO+Ruffle. OS Properties shot earlier **01:17:27** (longer OS boot;
+    crumbs are the pics-sit browser session).
+  Brakes fired: DEC-PAUSE×9; DEC-PACE gap=50 then pics **150**; PICS-THROT
+    min=2000 skip n→**4801**; REQ-PACE gap=36 then pics 100.
+  DEC-PAUSE truth: early waits cooled (waited=630–2729 **storm=0**); under
+    pics decode pid=1404 waits **5069–6433 storm=1** — **5s give-up while
+    still hot**, then decode continues. Matches stagger UX + sustained 100%.
+  End trail: media.snipe.pics TLS OK ms≈**66–69s**/req + CPU-HOT sys=100
+    proc=96–98 avail~1147 treeWsK~292MB + BitBlt skip. Not OOM.
+  BSOD shot: STOP **0x1E** (0x80000003, **0x805AF770**) — same ASSERT.
+  newlog.evt: boot **18:02:04** (post-BSOD) EventLog 6005/6009 + SCM only;
+    no BugCheck record (ReactOS EVT as before).
+Next: hard-stop decode while storm (no 5s give-up) and/or brake media
+  fetch / non-decode CPU — assess before code; Steve says go.
+
+
+RC100 — DEC-PAUSE 5s→10s (after RC99)
+-------------------------------------
+Goal: one-variable test — does a longer soft pause cool under pics, or
+  still timeout storm=1?
+Changes:
+  - DoDecodeImage DEC-PAUSE max wait 5000→10000ms; bake …+dec100
+Outcome : Packaged.
+  Rebuild : dirty_steps≈384→376; CXX software_image_decode_cache_utils +
+    chrome_main_delegate; relink chrome.dll+exe (ninja -j1 ~7m)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC100-portable.zip
+  Verified in zip: bake …+dec100.
+  Expect: DEC-PAUSE waited up to ~10s; look for storm=0 vs storm=1 at timeout.
+  Smoke: sit on snipe.pics; compare DEC-PAUSE crumbs to RC99.
+Outcome : Field dump @Downloads\rc100\logs (21 Sep 2026). Bake …+dec100.
+  Browser uptimes (MEM-HB×2s), reopen→pics after each crash:
+    sess1 pid=1200 **9m 20s** dirty EXT-PAINT; maxProc=89
+    sess2 pid=344 **10m 00s** clean EXT-NOW; maxProc=64
+    sess3 pid=768 **13m 40s** dirty EXT-PAINT; maxProc=98
+    sess4 pid=784 **8m 00s** dirty EXT-PAINT; maxProc=84
+  OS Properties shots: uptime **01:30:13** / **01:30:47** (CPU back to
+    0–34% on NTP after spikes — calm mid-boot, not storm peak).
+  DEC-PAUSE×38: **storm=0 only 7** (avg wait ~2.4s; one cool at 9447ms);
+    **storm=1 = 31** all waited **≥10s** (avg ~10.3s, max 14.6s) then
+    decoded anyway. **10s did not fix the storm** — same soft-timeout
+    failure mode as RC99 5s, just longer wait before giving up.
+  BSOD shots: STOP **0x1E @805AF770** (same ASSERT). EVT laterlogs:
+    boots 19:40:31, 19:49:34, 19:54:26 (post-crash) — no BugCheck text.
+Next: soft pause longer is exhausted; need hard-stop and/or non-decode
+  brakes (media/JS) — Steve says go.
+
+
+RC101 — DEC-PAUSE hard-stop until cool (after RC100)
+----------------------------------------------------
+Goal: no soft give-up; decode only after sysPct storm clears (<70).
+Changes:
+  - DoDecodeImage: remove 10s timeout; wait while SnipeReactosCpuStormNow();
+    crumb every ~5s (storm=1 hard=1) + release (storm=0 hard=1); bake …+dec101
+Outcome : Packaged.
+  Rebuild : dirty_steps≈384→376; CXX software_image_decode_cache_utils +
+    chrome_main_delegate; relink chrome.dll+exe (ninja -j1 ~7m)
+  Zip: ReactOS\dist\SnipeBrowser-144.0.7559.256-win-x86-reactos-RC101-portable.zip
+  Verified in zip: bake …+dec101.
+  Expect: DEC-PAUSE hard=1; no storm=1 release crumbs; feed may stall until
+    CPU drops. If never cools, images stay pending (proves need non-decode brake).
+  Smoke: reopen→pics sit; watch DEC-PAUSE waited= and whether CPU leaves 100%.
+Outcome : Field dump @Downloads\rc101\rc101 (21 Sep 2026). Bake …+dec101.
+  **Biggest win yet:** pics survived. Browser pid=1156 (matches TM shot)
+    **82m 00s** (hb=2460) clean EXT-NOW+UBO+Ruffle; HOST-PICS/media.snipe.pics
+    in log; user: got through pics. TM: snipe.exe PID 1156 ~86% CPU / 0:20:07.
+  Other browser sessions (organic close/open): pid=1568 **6m 40s**; pid=1684
+    **40m 00s** (toot/diaspora/social/video CF in crumbs); pid=764 **9m 20s**
+    dirty EXT-PAINT (post-crash reopen).
+  OS Properties shots: **01:46:18** (pics), **02:26:17** / **02:30:43**
+    (toot/diaspora). EVT 6005: long span **19:54→23:07 ≈ 3h 13m** OS uptime
+    between boots (organic browsing); then crash-loop boots **23:07→23:13**
+    (~6m) — matches “impatient click / just loading page” after reboot.
+  Sites in crumbs: snipe.pics×64, media.snipe.pics×29, snipesearch.video×56,
+    challenges.cloudflare×12, snipesocial×30, diaspora×20, toot×28,
+    ttwrite×24, snipebrowser.com×8.
+  DEC-PAUSE hard=1×542: storm=1×502 (avg wait ~**7.8m**, max ~**20.7m** —
+    held until cool or death); storm=0×40 releases (some after long waits).
+  BSOD shot: still STOP **0x1E @805AF770**. Not OOM (avail~1.2GB).
+  Read: hard pause let pics complete; multi-site ~40m–82m browser /
+    ~1.5–3h OS. Remaining deaths = same kernel ASSERT under burst load
+    (click storm / cold page load) — diminishing returns on more decode-only.
+Next: feedback only unless Steve asks — optional click/nav throttle or
+  accept intermittent ASSERT as ReactOS+Chromium limit for now.
+
+
+RC102 — Ship: silent crumbs + Inno installer
+--------------------------------------------
+Goal    : Field-shippable ReactOS SKU — no FAT crumb storm by default;
+          portable zip + setup.exe.
+Why rebuild: ship102 bake + SnipeReactosCrumbsEnabled gate in early_log
+  (base / chrome/common / content/app).
+Changes :
+  - Crumbs OFF unless env SNIPE_REACTOS_CRUMBS=1 or --snipe-reactos-crumbs
+  - VEH-CRASH still always written (rare crash eip)
+  - Protect/probe list unchanged when crumbs opted in
+  - Bake …+ship102
+  - ReactOS\scripts\build-installer-x86-reactos.ps1 (IS 5.6.1 + pwrp gate)
+Rebuild: ninja -C out\ReactOS chrome (ship crumbs + bake)
+Outcome : Packaged RC102 portable + Inno setup.exe (IS 5.6.1).
+  Zip: ReactOS\dist\…-RC102-portable.zip
+  Setup: ReactOS\dist\…-reactos-setup.exe
+  Field: crumbs silent unless SNIPE_REACTOS_CRUMBS=1 / --snipe-reactos-crumbs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

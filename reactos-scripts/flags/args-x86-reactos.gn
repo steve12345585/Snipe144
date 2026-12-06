@@ -1,0 +1,60 @@
+# SnipeBrowser - GN args for ReactOS x86 (forked from XP-MK2)
+# Supermium (Chromium 144) tree — separate out dir from XP / Vista.
+#
+# Copy into: C:\supermium\src\out\ReactOS\args.gn
+# Marker: ReactOS/0.3  (means ReactOS 0.3+)
+
+# --- Platform (Windows-compatible, 32-bit) ---
+target_os = "win"
+target_cpu = "x86"
+
+# --- Build type ---
+is_official_build = true
+is_component_build = false
+is_debug = false
+symbol_level = 0
+chrome_pgo_phase = 0
+treat_warnings_as_errors = false
+
+# --- Branding ---
+is_chrome_branded = false
+
+# --- Media ---
+ffmpeg_branding = "Chrome"
+proprietary_codecs = true
+enable_widevine = true
+
+# --- Strip Google services / telemetry ---
+enable_mdns = false
+enable_remoting = false
+enable_reporting = false
+enable_service_discovery = false
+
+# --- Drop local AI / Optimization Guide weight ---
+enable_optimization_guide = false
+
+# --- Strip non-essential UI / services ---
+enable_vr = false
+enable_hangout_services_extension = false
+
+# --- Privacy ---
+enable_password_manager_credential_provider = false
+
+# --- TLS ---
+chrome_root_store_supported = true
+chrome_root_store_only = true
+
+# --- ReactOS: forced UA marker ---
+# Product wording: ReactOS 0.3+
+# Build token (same family as WinXP/2600, Win2003/3790):
+snipe_forced_os_marker = "ReactOS/0.3"
+
+# --- PE linker subsystem: NT 5.2 (Server 2003 / ReactOS tech) ---
+# ReactOS is NOT XP 5.01. Force /SUBSYSTEM:*,5.02 via:
+#   ReactOS\scripts\apply-reactos-subsystem-5.02.ps1
+# Verify: dumpbin /headers Snipe.exe | findstr /i subsystem
+# See ReactOS\SUBSYSTEM.md
+
+disable_fieldtrial_testing_config = true
+use_siso = false
+

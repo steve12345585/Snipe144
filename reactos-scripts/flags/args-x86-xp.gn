@@ -1,0 +1,63 @@
+# SnipeBrowser - GN args for Windows XP / Server 2003 x86 (32-bit)
+# Copy or merge into: C:\chromium\src\out\Win32\args.gn
+#
+# LEGACY (C:\chromium\src / M140-era). Prefer the Supermium experiment:
+#   flags\args-x86-xp-mk2.gn  +  .\scripts\build-deploy-x86-xp-mk2.ps1
+#   code tag: xp-mk2  |  tree: C:\supermium\src  |  out: out\XpMk2
+#
+# Same flags as flags/args-x86.gn plus a build-time UA OS marker.
+# OCA reports NT 10.0 at runtime, so XP cannot be detected via GetVersion().
+#
+# Usage: .\scripts\build-x86.ps1 -Xp
+
+# --- Platform (Windows, 32-bit) ---
+target_os = "win"
+target_cpu = "x86"
+
+# --- Build type ---
+is_official_build = true
+is_component_build = false
+is_debug = false
+symbol_level = 0
+chrome_pgo_phase = 0
+treat_warnings_as_errors = false
+
+# --- Branding (SnipeBrowser; wired via patches + branding/BRANDING) ---
+is_chrome_branded = false
+
+# --- Media (Win7 patch repo recommends these for broad codec support) ---
+ffmpeg_branding = "Chrome"
+proprietary_codecs = true
+
+enable_widevine = true
+
+# --- Rip out Google Account Sync, Identity APIs, profile tracking ---
+enable_mdns = false
+enable_remoting = false
+enable_reporting = false
+enable_service_discovery = false
+_google_chrome_for_testing = false
+
+# --- Drop local AI / Optimization Guide weight ---
+build_with_tflite = false
+build_with_tflite_lib = false
+enable_optimization_guide = false
+
+# --- Strip non-essential UI / services ---
+enable_vr = false
+enable_ar = false
+enable_hangout_services_extension = false
+
+# --- Privacy & localization stack (see README §6) ---
+enable_safe_browsing = false
+safe_browsing_mode = 0
+enable_password_manager_credential_provider = false
+
+# --- TLS: prefer host OS trust store ---
+use_system_libcrypto = true
+chrome_root_store_supported = true
+chrome_root_store_only = true
+
+# --- ReactOS fork: forced UA marker (was WinXP/2600 on XP SKU) ---
+# Product wording: ReactOS 0.3+
+snipe_forced_os_marker = "ReactOS/0.3"
